@@ -33,7 +33,7 @@
   "scene": {
     "main": "路口立着倒三角让行牌，一条虚线箭头自己拐向侧边，把正路让了出来",
     "sub": "yield 来自古英语 gieldan（支付、回报）→ 付出后收回产量，也在压力前让出一步：产出、屈服、让路。",
-    "template": "x_yield",
+    "template": "yield",
     "labels": ["让路", "屈从"]
   },
   "collocations": [

@@ -33,7 +33,7 @@
   "scene": {
     "main": "四个方向的小箭头同时汇进中央一点，再拧成一支粗箭头朝右边推出去",
     "sub": "uni（一）+ -fy（使…）→ 使多成为一：统一、使一致。",
-    "template": "x_unify",
+    "template": "unify",
     "labels": ["统一", "同转"]
   },
   "collocations": [

@@ -33,7 +33,7 @@
   "scene": {
     "main": "五级台阶一级级往上垒，一条虚线沿着台阶蜿蜒爬升，旁边的刻痕一道道累加",
     "sub": "per-（始终）+ sist（站立）→ 一直站着不倒下：坚持、持续。",
-    "template": "x_persist",
+    "template": "persist",
     "labels": ["不停", "累积"]
   },
   "collocations": [

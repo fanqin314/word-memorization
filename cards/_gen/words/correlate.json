@@ -33,7 +33,7 @@
   "scene": {
     "main": "一张坐标纸上，七个点一路朝右上爬，虚线把它们串成一条上升的趋势线，可谁也点不动谁",
     "sub": "cor-（共同）+ relate（联系）→ 一起变化、彼此相关；但相关不等于因果。",
-    "template": "x_correlate",
+    "template": "correlate",
     "labels": ["同向", "非因果"]
   },
   "collocations": [

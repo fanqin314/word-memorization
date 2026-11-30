@@ -33,7 +33,7 @@
   "scene": {
     "main": "三层圆角方框由小到大一圈圈撑开，四个角还在往外顶",
     "sub": "ex-（向外）+ pand（展开）→ 向外摊开：扩大、扩张。",
-    "template": "x_expand",
+    "template": "expand",
     "labels": ["扩散", "扩大"]
   },
   "collocations": [

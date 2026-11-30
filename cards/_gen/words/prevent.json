@@ -33,7 +33,7 @@
   "scene": {
     "main": "道闸已经落下横在路中，危险标志被挡在身后，一支下坠的箭头停在半空",
     "sub": "pre-（在前）+ vent（来）→ 先来一步挡住：阻止、预防。",
-    "template": "x_prevent",
+    "template": "prevent",
     "labels": ["挡住", "预防"]
   },
   "collocations": [

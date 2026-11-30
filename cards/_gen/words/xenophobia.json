@@ -33,7 +33,7 @@
   "scene": {
     "main": "一堵砖墙配一扇关死的大门，墙外一排记号，飞来的箭头刚碰到门就被弹回去",
     "sub": "xeno（外来）+ phobia（恐惧）→ 对外来者和外国人的恐惧与排斥：排外、仇外。",
-    "template": "x_xenophobia",
+    "template": "xenophobia",
     "labels": ["外来", "排斥"]
   },
   "collocations": [

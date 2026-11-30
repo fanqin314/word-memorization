@@ -33,7 +33,7 @@
   "scene": {
     "main": "五只鸟排成人字队形往前飞，翅膀一开一合，谁也不肯单独行动",
     "sub": "greg（羊群）+ -arious（有…性质的）→ 像羊群一样凑在一起：群居的、爱交际的。",
-    "template": "x_gregarious",
+    "template": "gregarious",
     "labels": ["成群", "亲近"]
   },
   "collocations": [

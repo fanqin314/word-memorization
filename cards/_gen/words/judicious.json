@@ -33,7 +33,7 @@
   "scene": {
     "main": "一架天平略略倾斜，两头秤盘各压着一块砝码，中间支点死死撑住，先称过才落笔",
     "sub": "jud（判断）+ -icious（充满…的）→ 凡事都先掂量、再下判断：明智的、审慎的。",
-    "template": "x_judicious",
+    "template": "judicious",
     "labels": ["权衡", "慎断"]
   },
   "collocations": [

@@ -33,7 +33,7 @@
   "scene": {
     "main": "左边一个气泡说“往东”，右边一个气泡说“往西”，中间劈下一道电光",
     "sub": "contra（相反）+ dict（说）→ 说相反的话：反驳、与…矛盾。",
-    "template": "x_contradict",
+    "template": "contradict",
     "labels": ["相反", "矛盾"]
   },
   "collocations": [

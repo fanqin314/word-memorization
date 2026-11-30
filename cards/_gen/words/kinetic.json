@@ -33,7 +33,7 @@
   "scene": {
     "main": "小球顺着斜坡越滚越低、越滚越快，身后的速度线一根比一根长",
     "sub": "kinet（运动）+ -ic（…的）→ 和运动、动能有关的：运动的、动能的。",
-    "template": "x_kinetic",
+    "template": "kinetic",
     "labels": ["运动", "加速"]
   },
   "collocations": [
