@@ -342,10 +342,10 @@ const SCENES = {
     <path d="M158 214h44" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
     <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
     <path d="M96 246v8M160 246v8M224 246v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <path d="M58 116q-18 46 20 68q28 16 54 10" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
-    <path d="M148 195l-16 1l-4-12z" fill="var(--cb-accent)"/>
+    <path d="M58 112q-20 50 22 74q26 14 56 12" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+    <path d="M136 198l-18-2M136 198l-1-18" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
     ${chip(74, 40, L1(L, 0, '让路'))}
-    ${chip(300, 250, L1(L, 1, '屈从'))}${link(288, 240, 240, 214)}`,
+    ${chip(300, 250, L1(L, 1, '屈从'))}${link(288, 240, 236, 216)}`,
 
   /* 矛盾：两个气泡各说反话，中间劈下一道电光 */
   x_contradict: L => `
@@ -442,17 +442,14 @@ const SCENES = {
 
   /* 运动：小球顺着斜坡越滚越快，拖尾越来越长 */
   x_kinetic: L => `
-    <path d="M52 74L306 214" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-    <g stroke="var(--sc-line)" stroke-width="2" opacity=".45" stroke-linecap="round">
-      <path d="M108 104l-12 10M168 138l-12 10M228 172l-12 10M288 206l-12 10"/>
-    </g>
+    <path d="M52 66L306 206v26L52 92z" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
     <g fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round">
-      <path d="M64 100l14 8"/><path d="M130 130l24 14"/><path d="M186 162l40 22"/>
+      <path d="M77 69l14 8"/><path d="M137 101l22 12"/><path d="M199 135l35 19"/>
     </g>
     <g fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3">
-      <circle cx="95" cy="109" r="10"/>
-      <circle cx="167" cy="149" r="10"/>
-      <circle cx="247" cy="193" r="10"/>
+      <circle cx="105" cy="84" r="10"/>
+      <circle cx="177" cy="123" r="10"/>
+      <circle cx="257" cy="167" r="10"/>
     </g>
     ${chip(72, 40, L1(L, 0, '运动'))}
     ${chip(298, 54, L1(L, 1, '加速'))}`,
@@ -467,8 +464,8 @@ const SCENES = {
       <rect x="242" y="80" width="48" height="144"/>
     </g>
     <path d="M52 194h44M100 166h44M148 138h44M196 110h44M244 82h44" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round"/>
-    <path d="M52 150q22-26 50-20t50-16t50-18t50-20" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
-    <path d="M252 76l-11 2M252 76l1 11" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M52 140q22-26 50-20t50-16t50-18t50-20" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+    <path d="M252 66l-12 3M252 66l1 12" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
     <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round">
       <path d="M64 238v20M72 238v20M80 238v20M88 238v20M62 252l28-16"/>
     </g>
