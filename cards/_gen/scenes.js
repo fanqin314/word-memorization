@@ -309,12 +309,12 @@ const SCENES = {
     <path d="M180 244V92" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round"/>
     <path d="M104 84L256 96" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
     <circle cx="180" cy="90" r="7" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2.5"/>
-    <path d="M104 84L92 114M104 84l12 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
-    <path d="M84 114h40a20 16 0 0 1-40 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-    <rect x="97" y="96" width="26" height="18" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-    <path d="M256 96l-12 30M256 96l12 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
-    <path d="M236 126h40a20 16 0 0 1-40 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-    <rect x="249" y="104" width="26" height="22" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+    <path d="M104 84L88 114M104 84l16 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
+    <path d="M76 114h56a28 20 0 0 1-56 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="92" y="96" width="24" height="18" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+    <path d="M256 96l-16 30M256 96l16 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
+    <path d="M228 126h56a28 20 0 0 1-56 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="244" y="106" width="24" height="20" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
     <path d="M140 252h80" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
     ${chip(74, 46, L1(L, 0, '权衡'))}${link(90, 58, 108, 80)}
     ${chip(300, 62, L1(L, 1, '慎断'))}${link(288, 74, 264, 94)}`,
@@ -323,8 +323,8 @@ const SCENES = {
   x_adverse: L => `
     <path d="M252 52v182" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
     <path d="M234 234h36" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-    <path d="M252 56q-66 4-120 28q36 32 120 34z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M250 68q-56 8-100 24" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".5"/>
+    <path d="M252 56Q198 62 148 74q-10 12 4 20q-14 8-2 18Q208 116 252 124z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M250 70q-48 10-90 16M250 110q-46-10-86-6" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".45"/>
     <g stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
       <path d="M156 140q-30 4-58-2M98 138l12-5M98 138l11 6"/>
       <path d="M150 164q-32 6-62-2M88 162l12-5M88 162l11 6"/>
@@ -337,16 +337,15 @@ const SCENES = {
 
   /* 让路：路口立着倒三角让行牌，一条虚线箭头自己拐向侧边 */
   x_yield: L => `
-    <path d="M128 68h104l-52 92z" fill="rgba(251,246,236,.10)" stroke="var(--cb-accent)" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M148 82h64l-32 58z" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".7" stroke-linejoin="round"/>
-    <path d="M180 160v54" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-    <path d="M162 216h36" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M120 66h120l-60 96z" fill="rgba(251,246,236,.10)" stroke="var(--cb-accent)" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M180 162v52" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M158 214h44" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
     <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
-    <path d="M96 244v8M160 244v8M224 244v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <path d="M52 132q-14 44 22 68q46 30 118 8" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
-    <path d="M192 208l-14-1M192 208l-2-13" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round"/>
-    ${chip(74, 44, L1(L, 0, '让路'))}
-    ${chip(300, 186, L1(L, 1, '屈从'))}${link(288, 190, 234, 202)}`,
+    <path d="M96 246v8M160 246v8M224 246v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    <path d="M58 116q-18 46 20 68q28 16 54 10" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+    <path d="M132 194l-13-2M132 194l2-13" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round"/>
+    ${chip(74, 40, L1(L, 0, '让路'))}
+    ${chip(300, 250, L1(L, 1, '屈从'))}${link(288, 240, 240, 214)}`,
 
   /* 矛盾：两个气泡各说反话，中间劈下一道电光 */
   x_contradict: L => `
