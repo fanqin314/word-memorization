@@ -183,7 +183,7 @@
   --word-shadow:#D2703A;
   --hero-pad:88px 56px 68px;
 }
-.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#D2703A;transform:skewX(-12deg);z-index:1;pointer-events:none;}.hero::after{content:"群";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(36,28,22,0.07);pointer-events:none;z-index:1;}
+.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#D2703A;transform:skewX(-12deg);z-index:1;pointer-events:none;}
 .hero .ipa-anim,.hero .spell-hint{color:#241C16;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,18 +243,24 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">gregarious</span> = 几个齿轮咬在一起，一个开始转，旁边的立刻跟着转，谁也不肯掉队。</p>
+          <p class="ic-main"><span class="hl">gregarious</span> = 五只鸟排成人字队形往前飞，翅膀一开一合，谁也不肯单独行动。</p>
           <p class="ic-sub">greg（羊群）+ -arious（有…性质的）→ 像羊群一样凑在一起：群居的、爱交际的。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-link" d="M180 104V58M142 140H120M218 140h22M180 196v34"/>
-          <g class="sc-pop" style="animation-delay:0s"><circle cx="180" cy="148" r="52" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 148)"/><circle cx="180" cy="148" r="18.72" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
-          <g class="sc-pop" style="animation-delay:-0.4s"><circle cx="110" cy="92" r="26" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 110 92)"/><circle cx="110" cy="92" r="9.36" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
-          <g class="sc-pop" style="animation-delay:-0.8s"><circle cx="250" cy="92" r="26" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 250 92)"/><circle cx="250" cy="92" r="9.36" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
-          <g class="sc-pop" style="animation-delay:-1.2s"><circle cx="180" cy="230" r="22" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 230)"/><circle cx="180" cy="230" r="7.92" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
-          <g class="sc-label"><rect x="160" y="23" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="38" text-anchor="middle">成群</text></g>
-          <g class="sc-label"><rect x="54" y="189" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="74" y="204" text-anchor="middle">亲近</text></g></svg>
+          <path d="M180 74L110 148M180 74l70 74" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="4 7"/>
+          <g fill="none" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M160 68q10 -13 20 0q10 -13 20 0"/>
+            <path d="M126 108q9 -11.700000000000001 18 0q9 -11.700000000000001 18 0"/>
+            <path d="M198 108q9 -11.700000000000001 18 0q9 -11.700000000000001 18 0"/>
+            <path d="M92 148q8 -10.4 16 0q8 -10.4 16 0"/>
+            <path d="M236 148q8 -10.4 16 0q8 -10.4 16 0"/>
+          </g>
+          <g fill="var(--cb-3)">
+            <circle cx="80" cy="184" r="2.6"/><circle cx="284" cy="184" r="2.6"/><circle cx="180" cy="196" r="2.6"/>
+          </g>
+          <g class="sc-label"><rect x="52" y="29" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="44" text-anchor="middle">成群</text></g>
+          <g class="sc-label"><rect x="278" y="225" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="298" y="240" text-anchor="middle">亲近</text></g><path class="sc-link" d="M286 226L236 160"/></svg>
         </div>
       </div>
     </section>
@@ -385,7 +391,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 gregarious 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 gregarious / sociable / outgoing</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 greg 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述草原羊群的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述人字队鸟群的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

@@ -6,7 +6,7 @@
   "gloss": "相互关联 · 使相关 · 有相关性",
   "skin": {
     "name": "仪表联读", "hero": "dark", "font": "mono", "motif": "grid",
-    "align": "left", "watermark": "关", "wordSize": 96,
+    "align": "left", "wordSize": 96,
     "palette": {
       "paper": "#F0F2EF", "paper2": "#E1E5E0",
       "accent": "#2A8FB0", "accentSoft": "#D6EAF1",
@@ -31,10 +31,10 @@
     { "pos": "adj.", "w": "interrelated", "p": "/ˌɪntərɪˈleɪtɪd/", "m": "相互关联的" }
   ],
   "scene": {
-    "main": "两根温度计的水银柱总是一起上升、一起下降，却谁也不决定谁",
+    "main": "一张坐标纸上，七个点一路朝右上爬，虚线把它们串成一条上升的趋势线，可谁也点不动谁",
     "sub": "cor-（共同）+ relate（联系）→ 一起变化、彼此相关；但相关不等于因果。",
-    "template": "gauges",
-    "labels": ["同升", "同降"]
+    "template": "x_correlate",
+    "labels": ["同向", "非因果"]
   },
   "collocations": [
     { "pattern": "correlate with", "meaning": "与…相关" },
@@ -107,7 +107,7 @@
     "说出 correlate 的 3 个搭配",
     "用 correlation 不等于 causation 说一句话",
     "默写 relat 词族 8 个词",
-    "遮住释义，复述两根温度计的画面"
+    "遮住释义，复述散点沿趋势线爬升的画面"
   ],
   "writeSample": "Screen time correlates with poor sleep, but that does not prove cause."
 }

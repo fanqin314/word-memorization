@@ -6,7 +6,7 @@
   "gloss": "清晰易懂的 · 神志清醒的",
   "skin": {
     "name": "澄光", "hero": "split", "font": "sans", "motif": "waves",
-    "align": "left", "watermark": "明", "wordSize": 98,
+    "align": "left", "wordSize": 98,
     "palette": {
       "paper": "#F2F8F8", "paper2": "#DCEBEA",
       "accent": "#2C8C86", "accentSoft": "#D2EDEA",

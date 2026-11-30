@@ -183,7 +183,7 @@
   --word-shadow:#A33B32;
   --hero-pad:94px 56px 70px;
 }
-.hero .word-anim{background:rgba(163,59,50,0.18);box-shadow:0 0 0 20px rgba(163,59,50,0.18);}.hero::after{content:"额";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(30,27,25,0.07);pointer-events:none;z-index:1;}
+.hero .word-anim{background:rgba(163,59,50,0.18);box-shadow:0 0 0 20px rgba(163,59,50,0.18);}
 .hero .ipa-anim,.hero .spell-hint{color:#1E1B19;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -242,21 +242,27 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">quota</span> = 一道盾牌立在限额线上，箭一支支飞来都被挡住，怎么也越不过这条线。</p>
+          <p class="ic-main"><span class="hl">quota</span> = 一根竖向刻度条正好填到虚线画出的上限，旁边摞着三枚筹码，一枚也不多。</p>
           <p class="ic-sub">quot（多少）→ 事先算好的那一份数量：配额、定额、限额。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-pop" d="M180 54l62 20v56c0 44-26 76-62 94-36-18-62-50-62-94V74z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3.5" stroke-linejoin="round"/>
-          <path d="M180 86v70M152 118h56" stroke="var(--cb-accent)" stroke-width="5" stroke-linecap="round"/>
-          <g class="sc-float" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M300 96h-32M268 96l10-6M268 96l10 6"/>
-            <path d="M310 146h-38M272 146l10-6M272 146l10 6"/>
-            <path d="M296 196h-26M270 196l10-6M270 196l10 6"/>
+          <rect x="104" y="56" width="58" height="168" rx="29" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
+          <rect class="sc-float" x="110" y="104" width="46" height="112" rx="23" fill="var(--cb-accent)"/>
+          <path d="M96 98h84" stroke="var(--cb-2)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+          <circle cx="96" cy="98" r="3.5" fill="var(--cb-2)"/>
+          <g stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round">
+            <path d="M92 130h10M92 160h10M92 190h10"/>
           </g>
-          <g class="sc-label"><rect x="282" y="55" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="302" y="70" text-anchor="middle">上限</text></g>
-          <g class="sc-label"><rect x="50" y="199" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="214" text-anchor="middle">定额</text></g>
-          <path class="sc-link" d="M84 198L116 172"/></svg>
+          <path d="M256 132v16" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+          <g stroke="var(--sc-line)" stroke-width="2.5">
+            <ellipse cx="256" cy="164" rx="26" ry="10" fill="var(--cb-accent-soft)"/>
+            <ellipse cx="256" cy="186" rx="26" ry="10" fill="var(--cb-2-soft)"/>
+            <ellipse cx="256" cy="208" rx="26" ry="10" fill="var(--cb-accent-soft)"/>
+          </g>
+          <path d="M92 232h82" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="50" y="61" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="76" text-anchor="middle">上限</text></g><path class="sc-link" d="M84 84L96 96"/>
+          <g class="sc-label"><rect x="280" y="239" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="254" text-anchor="middle">定额</text></g><path class="sc-link" d="M288 240L282 218"/></svg>
         </div>
       </div>
     </section>
@@ -387,7 +393,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 quota 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 quota / share / allowance</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 quot 词族 7 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述木箱刻度线的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述刻度填到上限的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

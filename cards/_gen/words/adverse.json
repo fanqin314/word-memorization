@@ -6,7 +6,7 @@
   "gloss": "不利的 · 有害的 · 相反的",
   "skin": {
     "name": "逆风海面", "hero": "dark", "font": "condensed", "motif": "waves",
-    "align": "left", "watermark": "逆",
+    "align": "left",
     "palette": {
       "paper": "#EFF1EC", "paper2": "#DFE4DE",
       "accent": "#3D8CA0", "accentSoft": "#D9E8EC",
@@ -31,9 +31,9 @@
     { "pos": "n.", "w": "controversy", "p": "/ˈkɒntrəvɜːsi/", "m": "争议；争论" }
   ],
   "scene": {
-    "main": "顺风行驶的船突然被一阵逆风顶住帆，速度一下子掉了下来",
+    "main": "旗杆上的大旗被一阵强风顶得整个倒向左边，本来要往右走的那一步只剩一条虚线",
     "sub": "ad-（朝向）+ vers（转）→ 风转过来对着你吹：不利的、有害的。",
-    "template": "headwind",
+    "template": "x_adverse",
     "labels": ["逆风", "受阻"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 adverse 的 3 个搭配",
     "区分 adverse / averse 各造 1 句",
     "默写 vers 词族 8 个词",
-    "遮住释义，复述逆风顶帆的画面"
+    "遮住释义，复述大旗被顶向左侧的画面"
   ],
   "writeSample": "Lack of sleep has adverse effects on memory and mood."
 }

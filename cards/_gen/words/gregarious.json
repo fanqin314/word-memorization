@@ -6,7 +6,7 @@
   "gloss": "群居的 · 爱交际的",
   "skin": {
     "name": "篝火围坐", "hero": "split", "font": "rounded", "motif": "dots",
-    "align": "left", "watermark": "群", "wordSize": 92,
+    "align": "left", "wordSize": 92,
     "palette": {
       "paper": "#FAF3E7", "paper2": "#EFE2CC",
       "accent": "#D2703A", "accentSoft": "#FBE2D2",
@@ -31,9 +31,9 @@
     { "pos": "n.", "w": "congregation", "p": "/ˌkɒŋɡrɪˈɡeɪʃn/", "m": "聚集的人群；会众" }
   ],
   "scene": {
-    "main": "几个齿轮咬在一起，一个开始转，旁边的立刻跟着转，谁也不肯掉队",
+    "main": "五只鸟排成人字队形往前飞，翅膀一开一合，谁也不肯单独行动",
     "sub": "greg（羊群）+ -arious（有…性质的）→ 像羊群一样凑在一起：群居的、爱交际的。",
-    "template": "gears",
+    "template": "x_gregarious",
     "labels": ["成群", "亲近"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 gregarious 的 3 个搭配",
     "区分 gregarious / sociable / outgoing",
     "默写 greg 词族 8 个词",
-    "遮住释义，复述草原羊群的画面"
+    "遮住释义，复述人字队鸟群的画面"
   ],
   "writeSample": "A gregarious learner joins study groups and turns practice into conversation."
 }

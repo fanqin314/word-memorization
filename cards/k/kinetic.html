@@ -183,7 +183,7 @@
   --word-shadow:rgba(242,194,48,0.85);
   --hero-pad:96px 56px 72px;
 }
-.hero::after{content:"动";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(255,250,242,.07);pointer-events:none;z-index:1;}
+
 .hero .ipa-anim,.hero .spell-hint{color:#10171A;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#10171A;}
@@ -243,19 +243,25 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">kinetic</span> = 小球在环形轨道上一圈圈加速，箭头始终顺着同一个方向推着它。</p>
+          <p class="ic-main"><span class="hl">kinetic</span> = 小球顺着斜坡越滚越低、越滚越快，身后的速度线一根比一根长。</p>
           <p class="ic-sub">kinet（运动）+ -ic（…的）→ 和运动、动能有关的：运动的、动能的。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-pop" d="M180 74a66 66 0 1 1-46-17" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M134 57l-4 22 22-6" fill="none" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle class="sc-float" cx="180" cy="74" r="8" fill="var(--cb-accent)"/>
-          <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round" opacity=".55">
-            <path d="M180 120v14M180 176v14M124 150h-14M250 150h-14"/>
+          <path d="M52 74L306 214" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <g stroke="var(--sc-line)" stroke-width="2" opacity=".45" stroke-linecap="round">
+            <path d="M108 104l-12 10M168 138l-12 10M228 172l-12 10M288 206l-12 10"/>
           </g>
-          <g class="sc-label"><rect x="160" y="227" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="242" text-anchor="middle">运动</text></g>
-          <g class="sc-label"><rect x="272" y="81" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="96" text-anchor="middle">加速</text></g></svg>
+          <g fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round">
+            <path d="M64 100l14 8"/><path d="M130 130l24 14"/><path d="M186 162l40 22"/>
+          </g>
+          <g fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3">
+            <circle cx="95" cy="109" r="10"/>
+            <circle cx="167" cy="149" r="10"/>
+            <circle cx="247" cy="193" r="10"/>
+          </g>
+          <g class="sc-label"><rect x="52" y="29" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="44" text-anchor="middle">运动</text></g>
+          <g class="sc-label"><rect x="278" y="43" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="298" y="58" text-anchor="middle">加速</text></g></svg>
         </div>
       </div>
     </section>
@@ -386,7 +392,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 kinetic 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 kinetic / dynamic / energetic</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 kinet 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述小球加速的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述小球滚斜坡的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

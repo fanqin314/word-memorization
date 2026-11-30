@@ -183,7 +183,7 @@
   --word-shadow:#2F5D8A;
   --hero-pad:84px 56px 62px;
 }
-.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#2F5D8A;z-index:3;pointer-events:none;}.hero::after{content:"断";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(23,32,42,0.07);pointer-events:none;z-index:1;}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#2F5D8A;z-index:3;pointer-events:none;}
 .hero .ipa-anim,.hero .spell-hint{color:#17202A;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,19 +243,24 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">judicious</span> = 两支温度计并排立着，一支升一支降，法官盯着两边读数反复比较，才肯落笔。</p>
+          <p class="ic-main"><span class="hl">judicious</span> = 一架天平略略倾斜，两头秤盘各压着一块砝码，中间支点死死撑住，先称过才落笔。</p>
           <p class="ic-sub">jud（判断）+ -icious（充满…的）→ 凡事都先掂量、再下判断：明智的、审慎的。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <rect x="100" y="66" width="46" height="150" rx="23" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect class="sc-float" x="106" y="152" width="34" height="58" rx="17" fill="var(--cb-accent)"/>
-          <rect x="214" y="66" width="46" height="150" rx="23" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect class="sc-float" style="animation-delay:-1.4s" x="220" y="118" width="34" height="92" rx="17" fill="var(--cb-2)"/>
-          <path class="sc-link" d="M132 146L232 112"/>
-          <circle cx="132" cy="146" r="4" fill="var(--cb-accent)"/><circle cx="232" cy="112" r="4" fill="var(--cb-2)"/>
-          <g class="sc-label"><rect x="108" y="33" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="128" y="48" text-anchor="middle">权衡</text></g><path class="sc-link" d="M128 54L128 66"/>
-          <g class="sc-label"><rect x="208" y="235" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="228" y="250" text-anchor="middle">慎断</text></g><path class="sc-link" d="M228 236L228 216"/></svg>
+          <path d="M152 244h56" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M180 244V92" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M104 84L256 96" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="180" cy="90" r="7" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M104 84L92 114M104 84l12 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
+          <path d="M84 114h40a20 16 0 0 1-40 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="97" y="96" width="26" height="18" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M256 96l-12 30M256 96l12 30" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".8"/>
+          <path d="M236 126h40a20 16 0 0 1-40 0z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="249" y="104" width="26" height="22" rx="4" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M140 252h80" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="54" y="35" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="74" y="50" text-anchor="middle">权衡</text></g><path class="sc-link" d="M90 58L108 80"/>
+          <g class="sc-label"><rect x="280" y="51" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="66" text-anchor="middle">慎断</text></g><path class="sc-link" d="M288 74L264 94"/></svg>
         </div>
       </div>
     </section>
@@ -386,7 +391,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 judicious 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 judicious / prudent / cautious</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 jud 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述法官称证据的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述天平两头称砝码的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

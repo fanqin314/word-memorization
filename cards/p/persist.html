@@ -183,7 +183,7 @@
   --word-shadow:#6B8A4A;
   --hero-pad:94px 56px 70px;
 }
-.hero .word-anim{background:rgba(107,138,74,0.18);box-shadow:0 0 0 20px rgba(107,138,74,0.18);}.hero::after{content:"续";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(28,33,26,0.07);pointer-events:none;z-index:1;}
+.hero .word-anim{background:rgba(107,138,74,0.18);box-shadow:0 0 0 20px rgba(107,138,74,0.18);}
 .hero .ipa-anim,.hero .spell-hint{color:#1C211A;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,19 +243,26 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">persist</span> = 一个人在环形跑道上绕圈，脚步不停，圈数一点点累积。</p>
+          <p class="ic-main"><span class="hl">persist</span> = 五级台阶一级级往上垒，一条虚线沿着台阶蜿蜒爬升，旁边的刻痕一道道累加。</p>
           <p class="ic-sub">per-（始终）+ sist（站立）→ 一直站着不倒下：坚持、持续。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-pop" d="M180 74a66 66 0 1 1-46-17" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M134 57l-4 22 22-6" fill="none" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle class="sc-float" cx="180" cy="74" r="8" fill="var(--cb-accent)"/>
-          <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round" opacity=".55">
-            <path d="M180 120v14M180 176v14M124 150h-14M250 150h-14"/>
+          <g fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3">
+            <rect x="50" y="192" width="48" height="32"/>
+            <rect x="98" y="164" width="48" height="60"/>
+            <rect x="146" y="136" width="48" height="88"/>
+            <rect x="194" y="108" width="48" height="116"/>
+            <rect x="242" y="80" width="48" height="144"/>
           </g>
-          <g class="sc-label"><rect x="160" y="227" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="242" text-anchor="middle">不停</text></g>
-          <g class="sc-label"><rect x="272" y="81" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="96" text-anchor="middle">累积</text></g></svg>
+          <path d="M52 194h44M100 166h44M148 138h44M196 110h44M244 82h44" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M52 150q22-26 50-20t50-16t50-18t50-20" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+          <path d="M252 76l-11 2M252 76l1 11" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
+          <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round">
+            <path d="M64 238v20M72 238v20M80 238v20M88 238v20M62 252l28-16"/>
+          </g>
+          <g class="sc-label"><rect x="52" y="25" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="40" text-anchor="middle">不停</text></g>
+          <g class="sc-label"><rect x="280" y="235" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="250" text-anchor="middle">累积</text></g></svg>
         </div>
       </div>
     </section>
@@ -386,7 +393,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 persist 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 persist / insist / persevere</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 sist 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述跑道绕圈的画​面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述台阶爬升的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

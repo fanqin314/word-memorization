@@ -6,7 +6,7 @@
   "gloss": "产出 · 屈服 · 让路 · 产量",
   "skin": {
     "name": "麦田让路", "hero": "split", "font": "serif", "motif": "contour",
-    "align": "left", "watermark": "收", "wordSize": 108,
+    "align": "left", "wordSize": 108,
     "palette": {
       "paper": "#F6EFE0", "paper2": "#E9DCC2",
       "accent": "#B98A3C", "accentSoft": "#F4E5C8",
@@ -31,10 +31,10 @@
     { "pos": "n.", "w": "guild", "p": "/ɡɪld/", "m": "行会；协会（同源：缴纳会费的组织）" }
   ],
   "scene": {
-    "main": "帆船不再硬顶逆风，收起半帆侧过船身，顺着风势让出一步，反而稳稳向前",
+    "main": "路口立着倒三角让行牌，一条虚线箭头自己拐向侧边，把正路让了出来",
     "sub": "yield 来自古英语 gieldan（支付、回报）→ 付出后收回产量，也在压力前让出一步：产出、屈服、让路。",
-    "template": "headwind",
-    "labels": ["逆风", "让路"]
+    "template": "x_yield",
+    "labels": ["让路", "屈从"]
   },
   "collocations": [
     { "pattern": "yield results", "meaning": "产生结果" },
@@ -107,7 +107,7 @@
     "说出 yield 的 3 个搭配",
     "区分 yield / surrender / submit",
     "默写 yield 词族 8 个词",
-    "遮住释义，复述麦田弯腰的画面"
+    "遮住释义，复述让行牌前拐弯的画面"
   ],
   "writeSample": "Good questions yield better answers than confident guesses."
 }

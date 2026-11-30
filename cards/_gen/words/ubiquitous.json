@@ -6,7 +6,7 @@
   "gloss": "无处不在的 · 普遍存在的",
   "skin": {
     "name": "网格青金", "hero": "dark", "font": "mono", "motif": "grid",
-    "align": "left", "watermark": "遍", "wordSize": 100,
+    "align": "left", "wordSize": 100,
     "palette": {
       "paper": "#EEF1F2", "paper2": "#D9E0E2",
       "accent": "#55A9A3", "accentSoft": "#CFEAE7",

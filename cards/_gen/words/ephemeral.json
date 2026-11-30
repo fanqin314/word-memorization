@@ -6,7 +6,7 @@
   "gloss": "短暂的 · 转瞬即逝的",
   "skin": {
     "name": "晨雾浅青", "hero": "paper", "font": "serif", "motif": "contour",
-    "align": "center", "watermark": "瞬", "wordSize": 108,
+    "align": "center", "wordSize": 108,
     "palette": {
       "paper": "#F5F7F6", "paper2": "#E4EAE7",
       "accent": "#7FA99B", "accentSoft": "#DDEAE5",

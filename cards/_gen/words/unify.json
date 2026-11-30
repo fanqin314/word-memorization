@@ -31,9 +31,9 @@
     { "pos": "adj.", "w": "unanimous", "p": "/juˈnænɪməs/", "m": "一致同意的" }
   ],
   "scene": {
-    "main": "许多散落的齿轮被一根轴串起来，朝同一个方向同时转动",
+    "main": "四个方向的小箭头同时汇进中央一点，再拧成一支粗箭头朝右边推出去",
     "sub": "uni（一）+ -fy（使…）→ 使多成为一：统一、使一致。",
-    "template": "gears",
+    "template": "x_unify",
     "labels": ["统一", "同转"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 unify 的 3 个搭配",
     "区分 unify / unite / merge 各造 1 句",
     "默写 uni 词族 8 个词",
-    "遮住释义，复述齿轮同轴的画面"
+    "遮住释义，复述四箭归一再推出去的画面"
   ],
   "writeSample": "A shared goal can unify a team that speaks different languages."
 }

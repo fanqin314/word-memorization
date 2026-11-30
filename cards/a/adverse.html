@@ -183,7 +183,7 @@
   --word-shadow:rgba(61,140,160,0.85);
   --hero-pad:96px 56px 72px;
 }
-.hero::after{content:"逆";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(255,250,242,.07);pointer-events:none;z-index:1;}
+
 .hero .ipa-anim,.hero .spell-hint{color:#17242A;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,22 +243,24 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">adverse</span> = 顺风行驶的船突然被一阵逆风顶住帆，速度一下子掉了下来。</p>
+          <p class="ic-main"><span class="hl">adverse</span> = 旗杆上的大旗被一阵强风顶得整个倒向左边，本来要往右走的那一步只剩一条虚线。</p>
           <p class="ic-sub">ad-（朝向）+ vers（转）→ 风转过来对着你吹：不利的、有害的。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g transform="rotate(-8 150 180)">
-            <path d="M92 196h118l-18 30H112z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-            <line x1="152" y1="196" x2="152" y2="92" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round"/>
-            <path d="M157 98l62 86h-62z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M252 52v182" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M234 234h36" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M252 56q-66 4-120 28q36 32 120 34z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M250 68q-56 8-100 24" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".5"/>
+          <g stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
+            <path d="M156 140q-30 4-58-2M98 138l12-5M98 138l11 6"/>
+            <path d="M150 164q-32 6-62-2M88 162l12-5M88 162l11 6"/>
+            <path d="M156 188q-30 4-58-2M98 186l12-5M98 186l11 6"/>
           </g>
-          <g class="sc-pop" stroke="var(--cb-accent)" stroke-width="3" fill="none" stroke-linecap="round">
-            <path d="M300 96q-26-18-50-6"/><path d="M310 124q-30-20-58-6"/><path d="M298 152q-24-16-44-6"/>
-          </g>
-          <path class="sc-float" d="M64 236q20-13 40 0t40 0 40 0 40 0" fill="none" stroke="var(--sc-line)" stroke-width="2.5" opacity=".65" stroke-linecap="round"/>
-          <g class="sc-label"><rect x="272" y="61" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="76" text-anchor="middle">逆风</text></g><path class="sc-link" d="M276 84L252 96"/>
-          <g class="sc-label"><rect x="58" y="85" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="78" y="100" text-anchor="middle">受阻</text></g><path class="sc-link" d="M94 106L112 120"/></svg>
+          <path d="M92 216h108" stroke="var(--cb-2)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+          <path d="M200 216l-12-6M200 216l-12 6" fill="none" stroke="var(--cb-2)" stroke-width="3" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="50" y="47" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="62" text-anchor="middle">逆风</text></g>
+          <g class="sc-label"><rect x="280" y="203" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="218" text-anchor="middle">受阻</text></g><path class="sc-link" d="M288 204L210 214"/></svg>
         </div>
       </div>
     </section>
@@ -389,7 +391,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 adverse 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 adverse / averse 各造 1 句</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 vers 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述逆风顶帆的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述大旗被顶向左侧的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

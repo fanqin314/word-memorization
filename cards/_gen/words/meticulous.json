@@ -6,7 +6,7 @@
   "gloss": "一丝不苟的 · 极其细致的",
   "skin": {
     "name": "钢尺蓝图", "hero": "band", "font": "condensed", "motif": "blueprint",
-    "align": "left", "watermark": "精", "wordSize": 104,
+    "align": "left", "wordSize": 104,
     "palette": {
       "paper": "#F3F1E9", "paper2": "#E5E1D4",
       "accent": "#2F4F6F", "accentSoft": "#D9E2EA",

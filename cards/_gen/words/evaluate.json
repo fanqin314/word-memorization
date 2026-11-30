@@ -6,7 +6,7 @@
   "gloss": "评估 · 评价 · 估算",
   "skin": {
     "name": "荧光仪表", "hero": "dark", "font": "mono", "motif": "blueprint",
-    "align": "left", "watermark": "评", "wordSize": 100,
+    "align": "left", "wordSize": 100,
     "palette": {
       "paper": "#EFF2F0", "paper2": "#DFE5E1",
       "accent": "#3DBE7E", "accentSoft": "#D7F2E4",
@@ -31,9 +31,9 @@
     { "pos": "adj.", "w": "equivalent", "p": "/ɪˈkwɪvələnt/", "m": "等价的；相当的" }
   ],
   "scene": {
-    "main": "两只量筒并排对照同一批样品，最后在评分表上逐项打分",
+    "main": "一块带夹子的评分板，三行小方框逐个打勾，条形有长有短，右栏一排分数刻度",
     "sub": "e-（向外）+ valu（价值）+ -ate → 把价值一项项算清楚：评估、评价。",
-    "template": "gauges",
+    "template": "x_evaluate",
     "labels": ["打分", "对照"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 evaluate 的 3 个搭配",
     "区分 evaluate / assess / estimate",
     "默写 valu 词族 8 个词",
-    "遮住释义，复述两只量筒对照的画面"
+    "遮住释义，复述评板上打勾量分的画面"
   ],
   "writeSample": "Evaluate the process, not just the result."
 }

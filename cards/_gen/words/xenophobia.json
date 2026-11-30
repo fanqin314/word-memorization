@@ -6,7 +6,7 @@
   "gloss": "排外 · 仇外 · 恐外",
   "skin": {
     "name": "冷墙灰紫", "hero": "paper", "font": "sans", "motif": "vlines",
-    "align": "center", "watermark": "壁", "wordSize": 88,
+    "align": "center", "wordSize": 88,
     "palette": {
       "paper": "#EEEBEF", "paper2": "#DDD8E0",
       "accent": "#6C5B7B", "accentSoft": "#E3DCE8",
@@ -31,9 +31,9 @@
     { "pos": "n.", "w": "hydrophobia", "p": "/ˌhaɪdrəˈfəʊbiə/", "m": "恐水症；狂犬病" }
   ],
   "scene": {
-    "main": "东边一堵墙，西边来了一群陌生人，两边隔空喊话，谁也不敢先跨过中间那条线",
+    "main": "一堵砖墙配一扇关死的大门，墙外一排记号，飞来的箭头刚碰到门就被弹回去",
     "sub": "xeno（外来）+ phobia（恐惧）→ 对外来者和外国人的恐惧与排斥：排外、仇外。",
-    "template": "duel",
+    "template": "x_xenophobia",
     "labels": ["外来", "排斥"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 xenophobia 的 3 个搭配",
     "区分 xenophobia / racism / prejudice",
     "默写 phobia 词族 8 个词",
-    "遮住释义，复述高墙内外的画面"
+    "遮住释义，复述砖墙大门挡在外面的画面"
   ],
   "writeSample": "Travel is the quietest way to dissolve xenophobia, one conversation at a time."
 }

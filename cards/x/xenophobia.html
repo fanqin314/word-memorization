@@ -183,7 +183,7 @@
   --word-shadow:#6C5B7B;
   --hero-pad:84px 56px 62px;
 }
-.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#6C5B7B;z-index:3;pointer-events:none;}.hero::after{content:"壁";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(27,25,32,0.07);pointer-events:none;z-index:1;}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#6C5B7B;z-index:3;pointer-events:none;}
 .hero .ipa-anim,.hero .spell-hint{color:#1B1920;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -242,27 +242,26 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">xenophobia</span> = 东边一堵墙，西边来了一群陌生人，两边隔空喊话，谁也不敢先跨过中间那条线。</p>
+          <p class="ic-main"><span class="hl">xenophobia</span> = 一堵砖墙配一扇关死的大门，墙外一排记号，飞来的箭头刚碰到门就被弹回去。</p>
           <p class="ic-sub">xeno（外来）+ phobia（恐惧）→ 对外来者和外国人的恐惧与排斥：排外、仇外。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g class="sc-pop">
-            <rect x="30" y="70" width="118" height="64" rx="18" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-            <path d="M148 118l24 18-9-26z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-            <text x="89" y="115" text-anchor="middle" font-size="30" font-weight="900" fill="var(--ink)">东</text>
+          <rect x="104" y="58" width="164" height="170" rx="6" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path d="M104 96h164M104 134h164M104 172h164M104 210h164" stroke="var(--sc-dim)" stroke-width="1.8"/>
+          <path d="M140 58v38M196 58v38M252 58v38M118 96v38M170 96v38M226 96v38M140 134v38M196 134v38M118 172v38M170 172v38M226 172v38" stroke="var(--sc-dim)" stroke-width="1.8"/>
+          <rect x="152" y="128" width="68" height="100" rx="4" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path d="M169 134v88M186 134v88M203 134v88" stroke="var(--sc-line)" stroke-width="2" opacity=".55"/>
+          <circle cx="180" cy="182" r="4" fill="var(--cb-2)"/>
+          <g fill="var(--cb-accent)">
+            <circle cx="66" cy="118" r="5.5" opacity=".55"/><circle cx="66" cy="148" r="5.5" opacity=".7"/>
+            <circle cx="66" cy="178" r="5.5" opacity=".5"/><circle cx="66" cy="208" r="5.5" opacity=".65"/>
           </g>
-          <g class="sc-pop" style="animation-delay:-.5s">
-            <rect x="212" y="70" width="118" height="64" rx="18" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-            <path d="M212 118l-24 18 9-26z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-            <text x="271" y="115" text-anchor="middle" font-size="30" font-weight="900" fill="var(--ink)">西</text>
-          </g>
-          <g class="sc-float" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M126 178h62M126 178l11-6M126 178l11 6"/>
-            <path d="M234 178h-62M234 178l-11-6M234 178l-11 6"/>
-          </g>
-          <g class="sc-label"><rect x="69" y="217" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="89" y="232" text-anchor="middle">外来</text></g><path class="sc-link" d="M89 217L89 138"/>
-          <g class="sc-label"><rect x="251" y="217" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="271" y="232" text-anchor="middle">排斥</text></g><path class="sc-link" d="M271 217L271 138"/></svg>
+          <path d="M40 78h52M92 78l-11-6M92 78l-11 6" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M98 88l-42-26" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+          <path d="M56 62l14 2M56 62l1 14" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="50" y="29" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="44" text-anchor="middle">外来</text></g>
+          <g class="sc-label"><rect x="280" y="235" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="250" text-anchor="middle">排斥</text></g><path class="sc-link" d="M288 236L268 220"/></svg>
         </div>
       </div>
     </section>
@@ -393,7 +392,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 xenophobia 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 xenophobia / racism / prejudice</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 phobia 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述高墙内外的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述砖墙大门挡在外面的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

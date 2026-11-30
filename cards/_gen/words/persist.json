@@ -6,7 +6,7 @@
   "gloss": "坚持 · 持续存在",
   "skin": {
     "name": "苔绿循环", "hero": "band", "font": "serif", "motif": "dots",
-    "align": "center", "watermark": "续", "wordSize": 100,
+    "align": "center", "wordSize": 100,
     "palette": {
       "paper": "#F3F1E6", "paper2": "#E5E2D2",
       "accent": "#6B8A4A", "accentSoft": "#E4EDD6",
@@ -31,9 +31,9 @@
     { "pos": "v.", "w": "subsist", "p": "/səbˈsɪst/", "m": "维持生存" }
   ],
   "scene": {
-    "main": "一个人在环形跑道上绕圈，脚步不停，圈数一点点累积",
+    "main": "五级台阶一级级往上垒，一条虚线沿着台阶蜿蜒爬升，旁边的刻痕一道道累加",
     "sub": "per-（始终）+ sist（站立）→ 一直站着不倒下：坚持、持续。",
-    "template": "loop",
+    "template": "x_persist",
     "labels": ["不停", "累积"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 persist 的 3 个搭配",
     "区分 persist / insist / persevere",
     "默写 sist 词族 8 个词",
-    "遮住释义，复述跑道绕圈的画​面"
+    "遮住释义，复述台阶爬升的画面"
   ],
   "writeSample": "If you persist in small daily efforts, the results will persist."
 }

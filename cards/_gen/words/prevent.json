@@ -6,7 +6,7 @@
   "gloss": "阻止 · 预防 · 妨碍",
   "skin": {
     "name": "警戒盾线", "hero": "dark", "font": "condensed", "motif": "hazard",
-    "align": "left", "watermark": "止",
+    "align": "left",
     "palette": {
       "paper": "#F4F1E6", "paper2": "#E6E0CF",
       "accent": "#D3A61F", "accentSoft": "#F7EBC6",
@@ -31,9 +31,9 @@
     { "pos": "v.", "w": "intervene", "p": "/ˌɪntəˈviːn/", "m": "干预；介入" }
   ],
   "scene": {
-    "main": "门卫先一步跨到门口，把冲过来的人稳稳拦住",
+    "main": "道闸已经落下横在路中，危险标志被挡在身后，一支下坠的箭头停在半空",
     "sub": "pre-（在前）+ vent（来）→ 先来一步挡住：阻止、预防。",
-    "template": "shield",
+    "template": "x_prevent",
     "labels": ["挡住", "预防"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 prevent 的 3 个搭配",
     "区分 prevent / stop / avoid",
     "默写 vent 词族 8 个词",
-    "遮住释义，复述门卫拦人的画面"
+    "遮住释义，复述道闸拦下落物的画面"
   ],
   "writeSample": "Clear rules prevent small mistakes from becoming big problems."
 }

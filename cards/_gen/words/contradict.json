@@ -31,9 +31,9 @@
     { "pos": "v.", "w": "dedicate", "p": "/ˈdedɪkeɪt/", "m": "奉献；致力于" }
   ],
   "scene": {
-    "main": "两个人站在长桌两端，一个说“向东”，另一个立刻说“向西”",
+    "main": "左边一个气泡说“往东”，右边一个气泡说“往西”，中间劈下一道电光",
     "sub": "contra（相反）+ dict（说）→ 说相反的话：反驳、与…矛盾。",
-    "template": "duel",
+    "template": "x_contradict",
     "labels": ["相反", "矛盾"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 contradict 的 3 个搭配",
     "区分 contradict / refute / deny",
     "默写 dict 词族 8 个词",
-    "遮住释义，复述两人对桌喊话的画面"
+    "遮住释义，复述两口气泡加电光的画面"
   ],
   "writeSample": "His calm answer contradicted the angry tone of his email."
 }

@@ -183,7 +183,7 @@
   --word-shadow:rgba(61,190,126,0.85);
   --hero-pad:96px 56px 72px;
 }
-.hero::after{content:"评";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(255,250,242,.07);pointer-events:none;z-index:1;}
+
 .hero .ipa-anim,.hero .spell-hint{color:#12181A;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,19 +243,30 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">evaluate</span> = 两只量筒并排对照同一批样品，最后在评分表上逐项打分。</p>
+          <p class="ic-main"><span class="hl">evaluate</span> = 一块带夹子的评分板，三行小方框逐个打勾，条形有长有短，右栏一排分数刻度。</p>
           <p class="ic-sub">e-（向外）+ valu（价值）+ -ate → 把价值一项项算清楚：评估、评价。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <rect x="100" y="66" width="46" height="150" rx="23" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect class="sc-float" x="106" y="152" width="34" height="58" rx="17" fill="var(--cb-accent)"/>
-          <rect x="214" y="66" width="46" height="150" rx="23" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect class="sc-float" style="animation-delay:-1.4s" x="220" y="118" width="34" height="92" rx="17" fill="var(--cb-2)"/>
-          <path class="sc-link" d="M132 146L232 112"/>
-          <circle cx="132" cy="146" r="4" fill="var(--cb-accent)"/><circle cx="232" cy="112" r="4" fill="var(--cb-2)"/>
-          <g class="sc-label"><rect x="108" y="33" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="128" y="48" text-anchor="middle">打分</text></g><path class="sc-link" d="M128 54L128 66"/>
-          <g class="sc-label"><rect x="208" y="235" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="228" y="250" text-anchor="middle">对照</text></g><path class="sc-link" d="M228 236L228 216"/></svg>
+          <rect x="66" y="48" width="228" height="184" rx="12" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3"/>
+          <rect x="150" y="34" width="60" height="22" rx="7" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path d="M164 41h32" stroke="var(--sc-line)" stroke-width="3" stroke-linecap="round"/>
+          <rect x="86" y="72" width="20" height="20" rx="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M91 82l4 5 9-12" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="118" y="77" width="88" height="10" rx="5" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2"/>
+          <rect x="86" y="116" width="20" height="20" rx="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M91 126l4 5 9-12" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="118" y="121" width="124" height="10" rx="5" fill="var(--cb-2)" stroke="var(--sc-line)" stroke-width="2"/>
+          <rect x="86" y="160" width="20" height="20" rx="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          <path d="M91 170l4 5 9-12" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="118" y="165" width="62" height="10" rx="5" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2"/>
+          <g stroke="var(--sc-line)" stroke-width="2" stroke-linecap="round" opacity=".6">
+            <path d="M248 72h12M248 96h12M248 120h12M248 144h12M248 168h12"/>
+          </g>
+          <path d="M86 206h132" stroke="var(--sc-dim)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M86 206h78" stroke="var(--cb-accent)" stroke-width="5" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="40" y="19" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="60" y="34" text-anchor="middle">打分</text></g><path class="sc-link" d="M76 44L96 66"/>
+          <g class="sc-label"><rect x="276" y="239" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="296" y="254" text-anchor="middle">对照</text></g><path class="sc-link" d="M284 240L254 216"/></svg>
         </div>
       </div>
     </section>
@@ -386,7 +397,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 evaluate 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 evaluate / assess / estimate</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 valu 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述两只量筒对照的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述评板上打勾量分的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

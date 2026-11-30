@@ -6,7 +6,7 @@
   "gloss": "配额 · 定额 · 限额",
   "skin": {
     "name": "票券烙印", "hero": "band", "font": "mono", "motif": "blueprint",
-    "align": "center", "watermark": "额", "wordSize": 112,
+    "align": "center", "wordSize": 112,
     "palette": {
       "paper": "#F1EEE9", "paper2": "#E0DAD1",
       "accent": "#A33B32", "accentSoft": "#F2DAD6",
@@ -30,9 +30,9 @@
     { "pos": "v.", "w": "unquote", "p": "/ˌʌnˈkwəʊt/", "m": "结束引文" }
   ],
   "scene": {
-    "main": "一道盾牌立在限额线上，箭一支支飞来都被挡住，怎么也越不过这条线",
+    "main": "一根竖向刻度条正好填到虚线画出的上限，旁边摞着三枚筹码，一枚也不多",
     "sub": "quot（多少）→ 事先算好的那一份数量：配额、定额、限额。",
-    "template": "shield",
+    "template": "x_quota",
     "labels": ["上限", "定额"]
   },
   "collocations": [
@@ -106,7 +106,7 @@
     "说出 quota 的 3 个搭配",
     "区分 quota / share / allowance",
     "默写 quot 词族 7 个词",
-    "遮住释义，复述木箱刻度线的画面"
+    "遮住释义，复述刻度填到上限的画面"
   ],
   "writeSample": "A fair quota gives everyone a clear share without rewarding those who shout loudest."
 }

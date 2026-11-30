@@ -183,7 +183,7 @@
   --word-shadow:rgba(214,64,43,0.85);
   --hero-pad:96px 56px 72px;
 }
-.hero::after{content:"燃";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(255,250,242,.07);pointer-events:none;z-index:1;}
+
 .hero .ipa-anim,.hero .spell-hint{color:#201311;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,23 +243,24 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">zeal</span> = 一个人举着火把冲在最前面，火苗一圈圈向外蔓延，把身后的人一个个点亮。</p>
+          <p class="ic-main"><span class="hl">zeal</span> = 一支火把烧得正旺，火苗蹿得老高，火星一路飞向四周。</p>
           <p class="ic-sub">zel（热忱）→ 心里烧着火一样的热度：热情、热忱，走到极处就成了狂热。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <circle class="sc-pop" cx="150" cy="150" r="24" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <circle class="sc-float" cx="150" cy="150" r="48" fill="none" stroke="var(--sc-line)" stroke-width="2.5" opacity=".8"/>
-          <circle cx="150" cy="150" r="74" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".55"/>
-          <circle cx="150" cy="150" r="100" fill="none" stroke="var(--sc-line)" stroke-width="1.5" opacity=".3"/>
-          <g class="sc-pop" style="animation-delay:-.6s" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round" fill="none">
-            <path d="M282 88l14-10M296 78l-3 16"/>
-            <path d="M298 206l-16-10M282 196l2 16"/>
-            <path d="M56 72l-12 12M44 84l16 2"/>
+          <rect x="168" y="176" width="24" height="58" rx="8" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path d="M160 176h40" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M180 62q30 44 16 84q-7 22-16 22t-16-22q-14-40 16-84z" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M180 104q13 24 6 42q-3 8-6 8t-6-8q-7-18 6-42z" fill="var(--sc-line)" opacity=".55"/>
+          <g fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2">
+            <circle cx="112" cy="74" r="4.5"/><circle cx="250" cy="66" r="5"/>
+            <circle cx="98" cy="134" r="4"/><circle cx="264" cy="142" r="4.5"/>
           </g>
-          <g class="sc-label"><rect x="268" y="47" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="288" y="62" text-anchor="middle">热情</text></g>
-          <g class="sc-label"><rect x="46" y="97" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="66" y="112" text-anchor="middle">蔓延</text></g>
-          <path class="sc-link" d="M78 118L106 134"/></svg>
+          <g fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round">
+            <path d="M134 96l-16-12"/><path d="M228 102l16-14"/><path d="M230 166l20 12"/>
+          </g>
+          <g class="sc-label"><rect x="52" y="31" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="46" text-anchor="middle">热情</text></g>
+          <g class="sc-label"><rect x="278" y="221" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="298" y="236" text-anchor="middle">蔓延</text></g><path class="sc-link" d="M286 222L214 196"/></svg>
         </div>
       </div>
     </section>
@@ -390,7 +391,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 zeal 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 zeal / enthusiasm / passion</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 zel 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述火把蔓延的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述火把溅出火星的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

@@ -183,7 +183,7 @@
   --word-shadow:#B98A3C;
   --hero-pad:88px 56px 68px;
 }
-.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#B98A3C;transform:skewX(-12deg);z-index:1;pointer-events:none;}.hero::after{content:"收";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(34,26,18,0.07);pointer-events:none;z-index:1;}
+.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#B98A3C;transform:skewX(-12deg);z-index:1;pointer-events:none;}
 .hero .ipa-anim,.hero .spell-hint{color:#221A12;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
@@ -243,22 +243,21 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">yield</span> = 帆船不再硬顶逆风，收起半帆侧过船身，顺着风势让出一步，反而稳稳向前。</p>
+          <p class="ic-main"><span class="hl">yield</span> = 路口立着倒三角让行牌，一条虚线箭头自己拐向侧边，把正路让了出来。</p>
           <p class="ic-sub">yield 来自古英语 gieldan（支付、回报）→ 付出后收回产量，也在压力前让出一步：产出、屈服、让路。</p>
         </div>
         <div class="ic-svg" aria-hidden="true">
       <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g transform="rotate(-8 150 180)">
-            <path d="M92 196h118l-18 30H112z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-            <line x1="152" y1="196" x2="152" y2="92" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round"/>
-            <path d="M157 98l62 86h-62z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-          </g>
-          <g class="sc-pop" stroke="var(--cb-accent)" stroke-width="3" fill="none" stroke-linecap="round">
-            <path d="M300 96q-26-18-50-6"/><path d="M310 124q-30-20-58-6"/><path d="M298 152q-24-16-44-6"/>
-          </g>
-          <path class="sc-float" d="M64 236q20-13 40 0t40 0 40 0 40 0" fill="none" stroke="var(--sc-line)" stroke-width="2.5" opacity=".65" stroke-linecap="round"/>
-          <g class="sc-label"><rect x="272" y="61" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="76" text-anchor="middle">逆风</text></g><path class="sc-link" d="M276 84L252 96"/>
-          <g class="sc-label"><rect x="58" y="85" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="78" y="100" text-anchor="middle">让路</text></g><path class="sc-link" d="M94 106L112 120"/></svg>
+          <path d="M128 68h104l-52 92z" fill="rgba(251,246,236,.10)" stroke="var(--cb-accent)" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M148 82h64l-32 58z" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".7" stroke-linejoin="round"/>
+          <path d="M180 160v54" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M162 216h36" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
+          <path d="M96 244v8M160 244v8M224 244v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+          <path d="M52 132q-14 44 22 68q46 30 118 8" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+          <path d="M192 208l-14-1M192 208l-2-13" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="54" y="33" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="74" y="48" text-anchor="middle">让路</text></g>
+          <g class="sc-label"><rect x="280" y="175" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="190" text-anchor="middle">屈从</text></g><path class="sc-link" d="M288 190L234 202"/></svg>
         </div>
       </div>
     </section>
@@ -389,7 +388,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 yield 的 3 个搭配</div></div>
         <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 yield / surrender / submit</div></div>
         <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 yield 词族 8 个词</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述麦田弯腰的画面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述让行牌前拐弯的画面</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

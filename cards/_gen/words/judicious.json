@@ -6,7 +6,7 @@
   "gloss": "明智的 · 审慎的",
   "skin": {
     "name": "天平冷蓝", "hero": "paper", "font": "serif", "motif": "grid",
-    "align": "center", "watermark": "断", "wordSize": 98,
+    "align": "center", "wordSize": 98,
     "palette": {
       "paper": "#F1F3F4", "paper2": "#DFE4E7",
       "accent": "#2F5D8A", "accentSoft": "#D9E5F0",
@@ -31,9 +31,9 @@
     { "pos": "n. · v.", "w": "judge", "p": "/dʒʌdʒ/", "m": "法官；判断" }
   ],
   "scene": {
-    "main": "两支温度计并排立着，一支升一支降，法官盯着两边读数反复比较，才肯落笔",
+    "main": "一架天平略略倾斜，两头秤盘各压着一块砝码，中间支点死死撑住，先称过才落笔",
     "sub": "jud（判断）+ -icious（充满…的）→ 凡事都先掂量、再下判断：明智的、审慎的。",
-    "template": "gauges",
+    "template": "x_judicious",
     "labels": ["权衡", "慎断"]
   },
   "collocations": [
@@ -107,7 +107,7 @@
     "说出 judicious 的 3 个搭配",
     "区分 judicious / prudent / cautious",
     "默写 jud 词族 8 个词",
-    "遮住释义，复述法官称证据的画面"
+    "遮住释义，复述天平两头称砝码的画面"
   ],
   "writeSample": "A judicious answer is often slower, but it is rarely regretted."
 }
