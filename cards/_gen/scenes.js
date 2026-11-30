@@ -342,8 +342,8 @@ const SCENES = {
     <path d="M158 214h44" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
     <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
     <path d="M96 246v8M160 246v8M224 246v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <path d="M58 112q-20 50 22 74q26 14 56 12" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
-    <path d="M136 198l-18-2M136 198l-1-18" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M58 112q-20 50 22 74q26 14 70 10" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+    <path d="M150 196l-14-7M150 196l-14 7" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
     ${chip(74, 40, L1(L, 0, '让路'))}
     ${chip(300, 250, L1(L, 1, '屈从'))}${link(288, 240, 236, 216)}`,
 
@@ -492,8 +492,8 @@ const SCENES = {
   x_quota: L => `
     <rect x="104" y="56" width="58" height="168" rx="29" fill="rgba(251,246,236,.08)" stroke="var(--sc-line)" stroke-width="3"/>
     <rect class="sc-float" x="110" y="104" width="46" height="112" rx="23" fill="var(--cb-accent)"/>
-    <path d="M96 98h84" stroke="var(--cb-2)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
-    <circle cx="96" cy="98" r="3.5" fill="var(--cb-2)"/>
+    <path d="M96 98h84" stroke="var(--cb-3)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
+    <circle cx="96" cy="98" r="3.5" fill="var(--cb-3)"/>
     <g stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round">
       <path d="M92 130h10M92 160h10M92 190h10"/>
     </g>
