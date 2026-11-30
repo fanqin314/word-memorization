@@ -393,10 +393,10 @@ const SCENES = {
 
   /* 热情：火把烧得正旺，火星一路飞向四周 */
   x_zeal: L => `
-    <rect x="168" y="176" width="24" height="58" rx="8" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-    <path d="M160 176h40" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-    <path d="M180 62q30 44 16 84q-7 22-16 22t-16-22q-14-40 16-84z" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M180 104q13 24 6 42q-3 8-6 8t-6-8q-7-18 6-42z" fill="var(--sc-line)" opacity=".55"/>
+    <rect x="172" y="184" width="16" height="52" rx="7" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+    <path d="M164 186h32l-5-18h-22z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M180 58q34 44 18 86q-8 24-18 24t-18-24q-16-42 18-86z" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M180 104q14 26 6 44q-3 8-6 8t-6-8q-8-18 6-44z" fill="var(--sc-line)" opacity=".55"/>
     <g fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2">
       <circle cx="112" cy="74" r="4.5"/><circle cx="250" cy="66" r="5"/>
       <circle cx="98" cy="134" r="4"/><circle cx="264" cy="142" r="4.5"/>
