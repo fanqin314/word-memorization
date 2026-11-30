@@ -8,6 +8,7 @@
 let libBuilt = false;
 let libFilter = '';
 let libMst = 'all';             /* 掌握度筛选：all / '0' 未学 / '1' 学习中 / '2' 已掌握 */
+
 let libGroups = new Map();      /* 当前过滤结果：字母 → 词[] */
 let libCurrent = null;          /* 已展开的字母 */
 let libLetterMst = 'all';       /* 详情层里该字母自己的分类：all / '0' / '1' / '2' */
@@ -101,7 +102,7 @@ function libMstWords(q){
   return libMst === 'all' ? base : base.filter(w => String(masteryOf(w.word)) === libMst);
 }
 
-/* 某个字母的全部词：只跟关键词走，不套外面那行的掌握度筛选——
+/* 某个字母的全部词：跟关键词走，不套外面那行的掌握度筛选——
    详情层有自己的分类条，打开一个字母就是翻开它自己那一页 */
 function libLetterWords(L){
   return libSearchWords(libFilter).filter(w => ((w.word[0] || '#').toUpperCase()) === L);
@@ -252,11 +253,12 @@ function renderLibGrid(q){
   const grid = document.getElementById('libGrid');
   if(!grid) return;
   if(!used.length){
+    const scope = libFilter ? '「' + esc(libFilter) + '」里' : '';
     grid.innerHTML = '<div class="wempty">' +
       (libMst === 'all'
-        ? '没有匹配的词，换个关键词试试'
-        : (libFilter
-          ? '「' + esc(libFilter) + '」里没有' + MST_LABEL[Number(libMst)] + '的词'
+        ? (scope ? scope + '没有匹配的词，换个条件试试' : '没有匹配的词，换个关键词试试')
+        : (scope
+          ? scope + '没有' + MST_LABEL[Number(libMst)] + '的词'
           : '这一类还没有词，换个掌握度试试')) + '</div>';
     return;
   }

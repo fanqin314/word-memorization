@@ -5,6 +5,7 @@
    ============================================================ */
 let quizBuilt = false;
 let quizOpen = false;
+let quizReady = false;   /* 题库分片是否已到位 */
 let quizPopIgnore = 0;   /* 自己发起的 back() 触发的 popstate，不重复处理 */
 const quiz = {list:[], idx:0, right:0, wrong:0, answered:false};
 
@@ -30,20 +31,42 @@ function startQuiz(){
   renderQuizQuestion();
 }
 
+/* 题库分片没到位时的占位，避免抽屉空着像坏掉 */
+function showQuizLoading(){
+  const wrap = document.getElementById('quizWrap');
+  if(!wrap) return;
+  if(!quizBuilt){ quizBuilt = true; wrap.innerHTML = quizHeadHtml(); }
+  const body = document.getElementById('quizBody');
+  if(body) body.innerHTML = '<div class="quiz-card"><span class="q-kicker">准备中</span>' +
+      '<p class="q-result-sub">正在加载题库…</p></div>';
+}
+
+function quizHeadHtml(){
+  return '<div class="quiz-head"><span id="quizProg">首字母填空</span><span>✓ <b id="quizRight">0</b>　✗ <b id="quizWrong">0</b></span></div>' +
+      '<div id="quizBody"></div>';
+}
+
 function renderQuiz(){
   const wrap = document.getElementById('quizWrap');
   if(!wrap) return;
   if(!quizBuilt){
     quizBuilt = true;
-    wrap.innerHTML = '<div class="quiz-head"><span id="quizProg">首字母填空</span><span>✓ <b id="quizRight">0</b>　✗ <b id="quizWrong">0</b></span></div>' +
-        '<div id="quizBody"></div>';
+    wrap.innerHTML = quizHeadHtml();
   }
   if(!quiz.list.length) startQuiz();
 }
 
-/* 顶栏按钮把自测抽屉从上方拉下来 */
+/* 顶栏按钮把自测抽屉从上方拉下来；题库按需加载，到位后自动出题 */
 function openQuiz(){
-  renderQuiz();
+  if(!quizReady && !quiz.list.length) showQuizLoading();
+  openQuizSheet();
+  ensureQuiz().then(() => {
+    quizReady = true;
+    if(quizOpen) renderQuiz();
+  });
+}
+
+function openQuizSheet(){
   const sheet = document.getElementById('quizSheet');
   if(!sheet || quizOpen) return;
   quizOpen = true;

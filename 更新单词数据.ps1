@@ -412,6 +412,25 @@ if($shouldWrite){
 Write-Host ""
 Write-Host ("完成：共 " + $words.Count + " 张卡片 -> " + $outFile) -ForegroundColor Green
 
+# ---------- 同步手机端分片（首屏索引 + 意象 + 题库） ----------
+$nodeCmd = Get-Command node -ErrorAction SilentlyContinue
+if($nodeCmd){
+  # 分片与全局数据同源；node 报错只提示，不中断后面的提交推送
+  $prevEap2 = $ErrorActionPreference
+  $ErrorActionPreference = 'Continue'
+  $splitOut = & node "$dir\cards\_gen\split-data.js" 2>&1
+  $splitCode = $LASTEXITCODE
+  $ErrorActionPreference = $prevEap2
+  if($splitCode -eq 0){
+    $splitOut | ForEach-Object { Write-Host $_ -ForegroundColor DarkGray }
+  } else {
+    Write-Host "手机分片生成失败（words-data.js 已更新，可稍后手动重试）：" -ForegroundColor Yellow
+    $splitOut | ForEach-Object { Write-Host $_ -ForegroundColor Yellow }
+  }
+} else {
+  Write-Host "未找到 node，跳过手机端分片（mobile/data 需手动更新）" -ForegroundColor Yellow
+}
+
 # ---------- 同步到 GitHub（让线上站点自动更新） ----------
 if(-not $NoSync){
 $prevEap = $ErrorActionPreference

@@ -1,0 +1,128 @@
+#!/usr/bin/env node
+/* ==========================================================================
+   手机端数据拆分 split-data.js —— 把 words-data.js 拆成首屏轻量索引 + 按需分片
+   --------------------------------------------------------------------------
+   生成：
+     mobile/data/index.js        window.WORDS_INDEX（词表，q 只留第 1 条）
+     mobile/data/art/<字母>.js   window.WORDS_ART（意象 svg + css + mst，按首字母分片）
+     mobile/data/quiz.js         window.WORDS_QUIZ（每个词的全部 q）
+   可重复执行：同样的 words-data.js 一定得到同样的输出（不写时间戳）。
+   用法：node cards/_gen/split-data.js
+   ========================================================================== */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const SRC = path.join(ROOT, 'words-data.js');
+const OUT = path.join(ROOT, 'mobile', 'data');
+const OUT_ART = path.join(OUT, 'art');
+
+/* 文件头注释，标明是生成物 */
+const banner = '/* 由 cards/_gen/split-data.js 从 words-data.js 生成，请勿手工编辑。 */\n';
+
+function die(msg){
+  console.error('拆分失败：' + msg);
+  process.exit(1);
+}
+
+/* 读 words-data.js：在沙箱里执行，拿到 window.WORDS_DATA */
+function loadData(file){
+  if(!fs.existsSync(file)) die('找不到 ' + file);
+  const code = fs.readFileSync(file, 'utf8');
+  const sandbox = {window: {}};
+  vm.createContext(sandbox);
+  try{ vm.runInContext(code, sandbox, {filename: file}); }
+  catch(e){ die('words-data.js 解析失败：' + e.message); }
+  const D = sandbox.window.WORDS_DATA;
+  if(!D || !Array.isArray(D.words)) die('words-data.js 里没有 WORDS_DATA.words');
+  return D;
+}
+
+/* 统一写 UTF-8 无 BOM，换行用 \n，保证跨平台内容一致 */
+function writeFile(file, text){
+  fs.mkdirSync(path.dirname(file), {recursive: true});
+  fs.writeFileSync(file, text, 'utf8');
+}
+function kb(n){ return (n / 1024).toFixed(1); }
+
+function main(){
+  const D = loadData(SRC);
+  const words = (D.words || []).filter(w => w && w.word);
+  const art = D.art || {};
+  const artCss = D.artCss || {};
+  const mst = D.mst || {};
+
+  fs.mkdirSync(OUT_ART, {recursive: true});
+
+  /* ---------- 1. 首屏索引：只留展示字段，q 只留第 1 条（deck 背面例句） ---------- */
+  const indexWords = words.map(w => {
+    const q = Array.isArray(w.q) ? w.q.slice(0, 1) : [];
+    return {
+      word: w.word,
+      gloss: w.gloss,
+      ipa: w.ipa,
+      pos: w.pos,
+      file: w.file,
+      roots: w.roots,
+      morph: w.morph,
+      scene: w.scene,
+      q: q
+    };
+  });
+  const indexJs = banner +
+    'window.WORDS_INDEX = ' + JSON.stringify({generated: D.generated || '', words: indexWords}) + ';\n';
+  const indexPath = path.join(OUT, 'index.js');
+  const prevIndexSize = fs.existsSync(indexPath) ? fs.statSync(indexPath).size : 0;
+  writeFile(indexPath, indexJs);
+
+  /* ---------- 2. 意象分片：每个首字母一个文件，没有意象的词跳过 ---------- */
+  const shards = {};
+  words.forEach(w => {
+    if(!art[w.word]) return;
+    const letter = w.word.charAt(0).toLowerCase();
+    if(!/^[a-z]$/.test(letter)) return;
+    (shards[letter] = shards[letter] || {})[w.word] = {
+      svg: art[w.word],
+      css: artCss[w.word] || '',
+      mst: mst[w.word] || ''
+    };
+  });
+  let artBytes = 0;
+  const letters = Object.keys(shards).sort();
+  letters.forEach(letter => {
+    const js = banner +
+      'window.WORDS_ART = Object.assign(window.WORDS_ART || {}, ' + JSON.stringify(shards[letter]) + ');\n';
+    artBytes += Buffer.byteLength(js, 'utf8');
+    writeFile(path.join(OUT_ART, letter + '.js'), js);
+  });
+  /* 清掉不再需要的旧分片，避免字母墙边角上残留过期文件 */
+  fs.readdirSync(OUT_ART).forEach(name => {
+    const m = /^([a-z])\.js$/.exec(name);
+    if(m && letters.indexOf(m[1]) < 0) fs.unlinkSync(path.join(OUT_ART, name));
+  });
+
+  /* ---------- 3. 题库：每个词的全部 q，自测打开时才加载 ---------- */
+  const quizMap = {};
+  words.forEach(w => {
+    if(Array.isArray(w.q) && w.q.length) quizMap[w.word] = w.q;
+  });
+  const quizJs = banner + 'window.WORDS_QUIZ = ' + JSON.stringify(quizMap) + ';\n';
+  writeFile(path.join(OUT, 'quiz.js'), quizJs);
+
+  /* ---------- 报告 ---------- */
+  const srcSize = fs.statSync(SRC).size;
+  const indexSize = Buffer.byteLength(indexJs, 'utf8');
+  const quizSize = Buffer.byteLength(quizJs, 'utf8');
+  const delta = indexSize - prevIndexSize;
+  console.log('已拆分 -> ' + path.relative(ROOT, OUT));
+  console.log('  index.js  ' + kb(indexSize) + ' KB（较上次 ' + (delta >= 0 ? '+' : '') + (delta / 1024).toFixed(2) + ' KB）');
+  console.log('  quiz.js   ' + kb(quizSize) + ' KB');
+  console.log('  art/      ' + letters.length + ' 个文件，共 ' + kb(artBytes) + ' KB（字母：' + letters.join('') + '）');
+  console.log('  原文件    ' + kb(srcSize) + ' KB；首屏体积 ' + kb(indexSize) + ' KB（省 ' +
+    (100 - indexSize / srcSize * 100).toFixed(0) + '%）');
+}
+
+main();

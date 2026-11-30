@@ -81,7 +81,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
 
-<script src="../words-data.js"></script>
+<!-- 首屏只加载轻量索引；意象与题库由 core.js 按需注入 -->
+<script src="data/index.js"></script>
 <!-- 脚本按依赖顺序加载：数据层 → 各 tab 页 → 导航与启动 -->
 <script src="js/core.js"></script>
 <script src="js/deck.js"></script>

@@ -3,14 +3,71 @@
 /* ============================================================
    数据层：全部读写与 index.html 相同的那几个 localStorage 键
    ============================================================ */
-const D = window.WORDS_DATA || {};
+const D = window.WORDS_INDEX || window.WORDS_DATA || {};
 const WORDS = (D.words || []).filter(w => w && w.word);
-const ART = D.art || {};
-const ARTCSS = D.artCss || {};
-const MSTCSS = D.mst || {};
+/* 意象/配色/题库改为按需加载：先给空对象，加载后原地填充，引用不变 */
+const ART = {};
+const ARTCSS = {};
+const MSTCSS = {};
+
+/* ============================================================
+   按需加载：用 <script> 标签注入（file:// 下也能用），路径相对 mobile/index.html
+   ============================================================ */
+const scriptCache = {};
+function loadScript(src){
+  if(scriptCache[src]) return scriptCache[src];
+  return (scriptCache[src] = new Promise(resolve => {
+    const el = document.createElement('script');
+    el.src = src;
+    el.onload = () => resolve(true);
+    el.onerror = () => resolve(false);   /* 加载失败也 resolve，不能卡住界面 */
+    document.head.appendChild(el);
+  }));
+}
+
+/* 把新注入分片里的意象并进 ART/ARTCSS/MSTCSS */
+const palCache = {};
+function mergeArtSlice(){
+  const slice = window.WORDS_ART || {};
+  Object.keys(slice).forEach(word => {
+    const item = slice[word] || {};
+    ART[word] = item.svg || '';
+    if(item.css) ARTCSS[word] = item.css;
+    if(item.mst) MSTCSS[word] = item.mst;
+    delete palCache[word];   /* 配色取自 mst，分片到位要重新算 */
+  });
+}
+
+const artPromises = {};
+/* 按首字母取该词所在分片，同一分片只注入一次 */
+function ensureArt(word){
+  const letter = String(word || '').charAt(0).toLowerCase();
+  if(!/^[a-z]$/.test(letter)) return Promise.resolve(false);
+  if(ART[word]) return Promise.resolve(true);
+  if(artPromises[letter]) return artPromises[letter];
+  return (artPromises[letter] = loadScript('data/art/' + letter + '.js').then(ok => {
+    if(ok) mergeArtSlice();
+    return ok;
+  }));
+}
+
+let quizPromise = null;
+/* 自测打开时再取完整题库，合并回 WORDS 的 q 字段 */
+function ensureQuiz(){
+  if(quizPromise) return quizPromise;
+  return (quizPromise = loadScript('data/quiz.js').then(ok => {
+    const full = window.WORDS_QUIZ || {};
+    if(ok){
+      WORDS.forEach(w => {
+        const list = full[w.word];
+        if(list && list.length) w.q = list;
+      });
+    }
+    return ok;
+  }));
+}
 
 /* 背面用该词卡自己的配色：从卡片页 :root 收敛出的 --mst-* 里取纸色/墨色/强调色 */
-const palCache = {};
 function paletteOf(word){
   if(palCache[word]) return palCache[word];
   const css = MSTCSS[word] || '';

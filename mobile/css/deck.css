@@ -226,8 +226,8 @@
 .deck-stage.pick-open .deck-shelf .sect{opacity:1;transform:none;}
 .deck-stage.pick-open .deck-shelf .sect-deck{transition-delay:.1s;}
 .deck-stage.pick-open .deck-shelf .sect-mst{transition-delay:.17s;}
-.deck-stage.pick-open .deck-shelf .sect-ltr{transition-delay:.24s;}
-/* 每节一个自己的主题色：牌组雾青、掌握度琥珀、首字母靛蓝 */
+.deck-stage.pick-open .deck-shelf .sect-ltr{transition-delay:.26s;}
+/* 每节一个自己的主题色：牌组雾青、掌握度琥珀、考试紫、首字母靛蓝 */
 .deck-shelf .sect-deck{--sect:var(--ac);}
 .deck-shelf .sect-mst{--sect:var(--amber);}
 .deck-shelf .sect-ltr{--sect:var(--indigo);}

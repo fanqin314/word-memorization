@@ -121,6 +121,26 @@ function ensureArtCss(word){
   document.head.appendChild(st);
 }
 
+/* 意象分片到位后：只补当前卡里的 .di-art 与该词 CSS，不重建卡片、不动翻转和评分状态 */
+function fillArt(word){
+  const svg = ART[word];
+  const card = document.querySelector('#cardStack .swipe-card[data-word="' + word + '"]');
+  if(!card) return;                       /* 已经翻到别的词，丢掉即可 */
+  const box = card.querySelector('[data-art="' + word + '"]');
+  if(box && svg) box.innerHTML = svg;
+  ensureArtCss(word);
+  /* 纸色/墨色/强调色来自该词的 mst，分片到位后补回（不重渲染） */
+  const pal = paletteOf(word);
+  if(pal.paper) card.style.setProperty('--mp', pal.paper);
+  if(pal.ink) card.style.setProperty('--mi', pal.ink);
+  if(pal.accent){
+    card.style.setProperty('--ma', pal.accent);
+    const appEl = document.querySelector('.app');
+    if(appEl) appEl.style.setProperty('--ac', pal.accent);
+  }
+  card.style.setProperty('--ctint', pal.tint);
+}
+
 /* ------------------------------------------------------------
    合成音效（WebAudio，无外部音频资源）
    静音状态单独存 wc_sound_v1，不动既有的几个数据键
@@ -580,6 +600,8 @@ function renderCard(plainInner){
   const pal = paletteOf(w.word);
   if(appEl && pal.accent) appEl.style.setProperty('--ac', pal.accent);
   host.innerHTML = cardHtml(w, plainInner);
+  /* 意象按首字母异步取；到了就就地补，没到也不影响首屏 */
+  ensureArt(w.word).then(() => fillArt(w.word));
   preloadAudio(w.word);
   preloadAudio(queue[pos + 1] && queue[pos + 1].word);
 }
@@ -1132,6 +1154,7 @@ function pickDeck(key){
     const list = WORDS.filter(w => (w.word[0] || '#').toUpperCase() === L);
     if(!list.length){ toast('没有 ' + L + ' 开头的词'); return; }
     queueWords(L + ' 组', list);
+    return;
   }
 }
 
