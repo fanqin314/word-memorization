@@ -382,6 +382,7 @@ const SCENES = {
     <rect x="96" y="58" width="168" height="164" rx="18" fill="none" stroke="var(--sc-line)" stroke-width="2.5" opacity=".55"/>
     <rect x="124" y="86" width="112" height="108" rx="14" fill="none" stroke="var(--sc-line)" stroke-width="3" opacity=".8"/>
     <rect x="152" y="114" width="56" height="52" rx="10" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+    <path d="M180 96v-8M180 192v8M138 140h-8M230 140h-8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
     <g fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round">
       <path d="M90 52l-18-18M72 34h13M72 34v13"/>
       <path d="M270 52l18-18M288 34h-13M288 34v13"/>
@@ -443,6 +444,7 @@ const SCENES = {
   /* 运动：小球顺着斜坡越滚越快，拖尾越来越长 */
   x_kinetic: L => `
     <path d="M52 66L306 206v26L52 92z" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M110 118l-9 13M204 170l-9 13" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".6"/>
     <g fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round">
       <path d="M77 69l14 8"/><path d="M137 101l22 12"/><path d="M199 135l35 19"/>
     </g>
