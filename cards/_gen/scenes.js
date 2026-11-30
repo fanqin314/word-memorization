@@ -343,7 +343,7 @@ const SCENES = {
     <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
     <path d="M96 246v8M160 246v8M224 246v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
     <path d="M58 116q-18 46 20 68q28 16 54 10" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
-    <path d="M132 194l-13-2M132 194l2-13" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M148 195l-16 1l-4-12z" fill="var(--cb-accent)"/>
     ${chip(74, 40, L1(L, 0, '让路'))}
     ${chip(300, 250, L1(L, 1, '屈从'))}${link(288, 240, 240, 214)}`,
 
@@ -368,12 +368,12 @@ const SCENES = {
     <path d="M169 134v88M186 134v88M203 134v88" stroke="var(--sc-line)" stroke-width="2" opacity=".55"/>
     <circle cx="180" cy="182" r="4" fill="var(--cb-2)"/>
     <g fill="var(--cb-accent)">
-      <circle cx="66" cy="118" r="5.5" opacity=".55"/><circle cx="66" cy="148" r="5.5" opacity=".7"/>
-      <circle cx="66" cy="178" r="5.5" opacity=".5"/><circle cx="66" cy="208" r="5.5" opacity=".65"/>
+      <circle cx="66" cy="132" r="5.5" opacity=".55"/><circle cx="66" cy="156" r="5.5" opacity=".7"/>
+      <circle cx="66" cy="180" r="5.5" opacity=".5"/><circle cx="66" cy="204" r="5.5" opacity=".65"/>
     </g>
-    <path d="M40 78h52M92 78l-11-6M92 78l-11 6" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M98 88l-42-26" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
-    <path d="M56 62l14 2M56 62l1 14" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M40 112h56M96 112l-11-6M96 112l-11 6" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M98 120l-40-32" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <path d="M58 88l13 2M58 88l1 13" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
     ${chip(70, 40, L1(L, 0, '外来'))}
     ${chip(300, 246, L1(L, 1, '排斥'))}${link(288, 236, 268, 220)}`,
 
