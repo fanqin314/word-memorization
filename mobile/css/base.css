@@ -161,5 +161,11 @@ body{
 .main::-webkit-scrollbar-track{background:transparent;}
 .view{display:none;}
 .view.active{display:block;}
+/* 按需加载的页（如期末）：数据没到位时的一行占位 */
+.view-loading{
+  padding:2.4rem 0;text-align:center;
+  font-family:var(--mono);font-size:.62rem;font-weight:900;letter-spacing:.06em;
+  color:color-mix(in srgb,var(--ink) 42%,transparent);
+}
 .view.deck.active{display:flex;flex-direction:column;min-height:100%;}
 

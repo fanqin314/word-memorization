@@ -1,4 +1,4 @@
-/* 刷词：队列、朗读、音效、遮答案、词卡渲染、评分、撤回、牌组选择面板 */
+﻿/* 刷词：队列、朗读、音效、遮答案、词卡渲染、评分、撤回、牌组选择面板 */
 
 /* ------------------------------------------------------------
    刷词队列：按到期日排序（到期早的先刷），同日按掌握度，再按字母序
@@ -780,10 +780,9 @@ function deckPickHtml(){
     {key:'review', name:'今天复习', n:rated.size, accent:'var(--rose)', icon:'复', status:rated.size ? '今日已评' : '今日未评'}
   ];
   const mColors = ['#8F9296', 'var(--amber)', 'var(--moss)'];
-  /* 期末填空球：和题库首页同一口径的「空」数，和首字母球一起漂在同一个框里 */
-  const examN = (typeof EXAM_GROUPS !== 'undefined')
-    ? EXAM_GROUPS.reduce((n, g) => n + g.items.length, 0)
-    : 0;
+  /* 期末填空球：空数来自首屏索引里的小数字，题库正文不为了一个数字下载 */
+  const examMeta = (window.WORDS_INDEX && window.WORDS_INDEX.exam) || null;
+  const examN = examMeta ? examMeta.blanks : '·';
 
   return '<div class="shelf-aura" aria-hidden="true"><i></i><i></i><i></i></div>' +
     '<div class="shelf-tip"><i></i>点选牌组，立即开刷</div>' +
@@ -1166,11 +1165,11 @@ function queueLibLetter(L, list){
 
 /* 按当前筛选（关键词 + 掌握度）整批刷 */
 function queueLibMst(){
-  const list = libSorted(libMstWords(libFilter));
+  const list = libSorted(libMstWords(libQuery));
   if(!list.length) return;
-  const label = libMst === 'all'
-    ? (libFilter ? '含 “' + libFilter + '”' : '全部词')
-    : MST_LABEL[Number(libMst)];
+  const label = libMstKind === 'all'
+    ? (libQuery ? '含 “' + libQuery + '”' : '全部词')
+    : MST_LABEL[Number(libMstKind)];
   queueWords(label, list);
 }
 

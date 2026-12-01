@@ -48,6 +48,24 @@ function writeFile(file, text){
 }
 function kb(n){ return (n / 1024).toFixed(1); }
 
+/* 期末题库的小数字（组数 / 空数 / 翻译段数）写进首屏索引：
+   牌架上的期末球要显示空数，但不值得为此先下载 45 KB 的题库正文 */
+function examMeta(){
+  const file = path.join(OUT, 'exam.js');
+  if(!fs.existsSync(file)) return null;
+  const sandbox = {window: {}};
+  vm.createContext(sandbox);
+  try{ vm.runInContext(fs.readFileSync(file, 'utf8'), sandbox, {filename: file}); }
+  catch(e){ console.warn('exam.js 解析失败，期末球不显示空数：' + e.message); return null; }
+  const d = sandbox.window.EXAM_DATA;
+  if(!d || !Array.isArray(d.groups)) return null;
+  return {
+    groups: d.groups.length,
+    blanks: d.groups.reduce((n, g) => n + ((g.items && g.items.length) || 0), 0),
+    trans: Array.isArray(d.trans) ? d.trans.length : 0
+  };
+}
+
 function main(){
   const D = loadData(SRC);
   const words = (D.words || []).filter(w => w && w.word);
@@ -73,7 +91,7 @@ function main(){
     };
   });
   const indexJs = banner +
-    'window.WORDS_INDEX = ' + JSON.stringify({generated: D.generated || '', words: indexWords}) + ';\n';
+    'window.WORDS_INDEX = ' + JSON.stringify({generated: D.generated || '', exam: examMeta(), words: indexWords}) + ';\n';
   const indexPath = path.join(OUT, 'index.js');
   const prevIndexSize = fs.existsSync(indexPath) ? fs.statSync(indexPath).size : 0;
   writeFile(indexPath, indexJs);

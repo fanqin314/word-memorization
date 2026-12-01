@@ -1,4 +1,4 @@
-/* 数据层：词库数据、存储键读写、复习节奏、日期与统计、队列存档 */
+﻿/* 数据层：词库数据、存储键读写、复习节奏、日期与统计、队列存档 */
 
 /* ============================================================
    数据层：全部读写与 index.html 相同的那几个 localStorage 键
@@ -22,6 +22,87 @@ function loadScript(src){
     el.onload = () => resolve(true);
     el.onerror = () => resolve(false);   /* 加载失败也 resolve，不能卡住界面 */
     document.head.appendChild(el);
+  }));
+}
+/* 样式同样按需注入：只给「不进也不影响首屏」的页用 */
+const styleCache = {};
+function loadStyle(href){
+  if(styleCache[href]) return styleCache[href];
+  return (styleCache[href] = new Promise(resolve => {
+    const el = document.createElement('link');
+    el.rel = 'stylesheet';
+    el.href = href;
+    el.onload = () => resolve(true);
+    el.onerror = () => resolve(false);
+    document.head.appendChild(el);
+  }));
+}
+
+/* ------------------------------------------------------------
+   词库筛选：词库页与刷词牌架共用，所以放在常驻的 core 里
+   ------------------------------------------------------------ */
+let libQuery = '';             /* 词库当前关键词 */
+let libMstKind = 'all';             /* 掌握度筛选：all / '0' 未学 / '1' 学习中 / '2' 已掌握 */
+/* 关键词过滤（匹配单词或释义） */
+function libSearchWords(q){
+  const s = (q || '').toLowerCase();
+  if(!s) return WORDS.slice();
+  return WORDS.filter(w => w.word.toLowerCase().includes(s) || (w.gloss || '').toLowerCase().includes(s));
+}
+/* 关键词 + 掌握度过滤后的全部词 */
+function libMstWords(q){
+  const base = libSearchWords(q);
+  return libMstKind === 'all' ? base : base.filter(w => String(masteryOf(w.word)) === libMstKind);
+}
+/* 按掌握度、再按字母序排 */
+function libSorted(list){
+  return list.slice().sort((a, b) =>
+    masteryOf(a.word) - masteryOf(b.word) || a.word.localeCompare(b.word));
+}
+
+/* 词库：渲染量大，脚本与样式都按需取 */
+let libBundle = null;
+function ensureLib(){
+  if(libBundle) return libBundle;
+  return (libBundle = Promise.all([
+    loadStyle('css/lib.css'),
+    loadScript('js/lib.js')
+  ]).then(res => {
+    if(!res[1]) libBundle = null;                /* 失败允许下次重试 */
+    return !!res[1];
+  }));
+}
+
+/* 词根图谱：只服务「词根」一页，脚本与样式都按需取 */
+let rootsBundle = null;
+function ensureRoots(){
+  if(rootsBundle) return rootsBundle;
+  return (rootsBundle = Promise.all([
+    loadStyle('css/roots.css'),
+    loadScript('js/roots.js')
+  ]).then(res => {
+    if(!res[1]) rootsBundle = null;              /* 失败允许下次重试 */
+    return !!res[1];
+  }));
+}
+
+/* ------------------------------------------------------------
+   期末题库整包按需加载：样式 + 逻辑 + 题库数据（合计约 180 KB），
+   首屏只留导航；切到「期末」页或点牌架里的期末球时才取
+   ------------------------------------------------------------ */
+let examInRun = false;        /* 期末答题进行中：底部导航隐藏（导航与期末页共用） */
+let examBundle = null;
+function ensureExam(){
+  if(examBundle) return examBundle;
+  return (examBundle = Promise.all([
+    loadStyle('css/exam.css'),
+    loadScript('js/exam.js')
+  ]).then(res => {
+    if(!res[1]) return false;                    /* 逻辑没下来：数据也不用取了 */
+    return ensureExamData();
+  }).then(ok => {
+    if(!ok) examBundle = null;                   /* 失败允许下次重试 */
+    return ok;
   }));
 }
 

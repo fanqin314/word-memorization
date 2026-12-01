@@ -3,9 +3,25 @@
 /* ============================================================
    导航与交互（每个容器只绑定一次）
    ============================================================ */
+/* 词库 / 数据两页的样式不进首屏：先等页面空闲再悄悄取（styleCache 保证只取一次） */
+const TAB_CSS = {stat:'css/stat.css'};
+const tabCssLoaded = {};
+const tabCssPromise = {};
+function ensureTabCss(name){
+  const href = TAB_CSS[name];
+  if(!href) return Promise.resolve(true);
+  if(!tabCssPromise[name]) tabCssPromise[name] = loadStyle(href);
+  return tabCssPromise[name];
+}
+
 function switchTab(name){
   /* 自测改成顶栏抽屉：不再是一个独立 tab */
   if(name === 'quiz'){ openQuiz(); return; }
+  /* 样式还没落地就先等它，再走正常的切页，避免一帧裸样式闪过去 */
+  if(TAB_CSS[name] && !tabCssLoaded[name]){
+    ensureTabCss(name).then(() => { tabCssLoaded[name] = true; switchTab(name); });
+    return;
+  }
   /* 答题到一半切走：底部导航恢复，顺手退掉那条历史记录 */
   if(name !== 'exam' && examInRun){
     examInRun = false;
@@ -17,22 +33,64 @@ function switchTab(name){
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   const view = document.getElementById('view-' + name);
   if(view) view.classList.add('active');
-  if(name === 'lib'){
-    renderLib();
-    /* 从别的页回到字母墙，从第一张样本看起 */
-    const lg = document.getElementById('libGrid');
-    if(lg) lg.scrollTop = 0;
-  }
-  if(name === 'roots') renderRoots();
-  if(name === 'exam') renderExam();
+  if(name === 'lib') openLibTab();
+  if(name === 'roots') openRootsTab();
+  if(name === 'exam') openExamTab();
   if(name === 'stat') renderStat();
-  if(name !== 'lib') hardCloseLib();
+  if(name !== 'lib' && typeof hardCloseLib === 'function') hardCloseLib();
   const main = document.querySelector('.main');
   if(main){
     main.scrollTop = 0;
     main.classList.toggle('lib-on', name === 'lib');
   }
   syncKeyboardBar();
+}
+
+/* 词库页：脚本与样式按需加载，取完再渲染；先摆一行占位 */
+function openLibTab(){
+  if(typeof renderLib === 'function'){
+    renderLib();
+    /* 从别的页回到字母墙，从第一张样本看起 */
+    const lg = document.getElementById('libGrid');
+    if(lg) lg.scrollTop = 0;
+    return;
+  }
+  const view = document.getElementById('view-lib');
+  if(!view) return;
+  if(!view.firstChild) view.innerHTML = '<p class="view-loading">载入词库…</p>';
+  ensureLib().then(ok => {
+    if(!view.classList.contains('active')) return;   /* 加载中已经切走了 */
+    if(!ok){ view.innerHTML = '<p class="view-loading">词库没加载下来，检查网络后再点一次「词库」</p>'; return; }
+    renderLib();
+    const lg = document.getElementById('libGrid');
+    if(lg) lg.scrollTop = 0;
+  });
+}
+
+/* 词根页：脚本与样式都按需加载，取完再渲染；先摆一行占位 */
+function openRootsTab(){
+  const view = document.getElementById('view-roots');
+  if(!view) return;
+  if(typeof renderRoots === 'function'){ renderRoots(); return; }
+  if(!view.firstChild) view.innerHTML = '<p class="view-loading">载入词根图谱…</p>';
+  ensureRoots().then(ok => {
+    if(!view.classList.contains('active')) return;   /* 加载中已经切走了 */
+    if(ok) renderRoots();
+    else view.innerHTML = '<p class="view-loading">词根图谱没加载下来，检查网络后再点一次「词根」</p>';
+  });
+}
+
+/* 期末页：样式、逻辑、题库数据都按需加载，取完再渲染；先摆一行占位，不让页面空着 */
+function openExamTab(){
+  const view = document.getElementById('view-exam');
+  if(!view) return;
+  if(window.EXAM_DATA){ renderExam(); return; }
+  if(!view.firstChild) view.innerHTML = '<p class="view-loading">载入题库…</p>';
+  ensureExam().then(ok => {
+    if(!view.classList.contains('active')) return;   /* 加载中已经切走了 */
+    if(ok) renderExam();
+    else view.innerHTML = '<p class="view-loading">题库没加载下来，检查网络后再点一次「期末」</p>';
+  });
 }
 
 document.querySelectorAll('.tab').forEach(btn => {
@@ -102,7 +160,8 @@ document.getElementById('view-deck').addEventListener('click', (e) => {
   }
   if(e.target.closest('[data-exam-ball]')){
     e.preventDefault(); e.stopPropagation();
-    startExamFromShelf();
+    /* 期末填空球在牌架里也能点：题库还没下载就先取，取完再装卡 */
+    ensureExam().then(ok => { if(ok) startExamFromShelf(); });
     return;
   }
   if(e.target.closest('#deckPick')) return; /* 面板留白处不翻面 */
@@ -589,3 +648,8 @@ deckScopeLabel = restored.label || '';   /* 复习模式等非分组的卡组名
 savePos();          /* 把队列与当前下标同步回存档 */
 renderDeckShell();
 refreshHeader();
+
+/* 首屏画完再空闲取另外两页的样式：点进去时通常已经就位，不占首屏带宽 */
+const idleWarm = () => { ensureTabCss('stat'); };
+if('requestIdleCallback' in window) requestIdleCallback(idleWarm, {timeout: 2500});
+else setTimeout(idleWarm, 900);

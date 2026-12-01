@@ -1,4 +1,4 @@
-/* 词库：字母方块、飞入详情、搜索与筛选、刷这组 */
+﻿/* 词库：字母方块、飞入详情、搜索与筛选、刷这组 */
 
 /* ============================================================
    词库：字母方块 + 分组详情
@@ -6,9 +6,6 @@
    搜索按单词/释义过滤；「刷这组」把刷词队列临时换成该组。
    ============================================================ */
 let libBuilt = false;
-let libFilter = '';
-let libMst = 'all';             /* 掌握度筛选：all / '0' 未学 / '1' 学习中 / '2' 已掌握 */
-
 let libGroups = new Map();      /* 当前过滤结果：字母 → 词[] */
 let libCurrent = null;          /* 已展开的字母 */
 let libLetterMst = 'all';       /* 详情层里该字母自己的分类：all / '0' / '1' / '2' */
@@ -45,7 +42,7 @@ function renderLib(){
     clearBtn.addEventListener('click', () => {
       qEl.value = '';
       clearBtn.hidden = true;
-      libFilter = '';
+      libQuery = '';
       if(libCurrent) hardCloseLib();
       renderLibGrid('');
       qEl.focus();
@@ -56,10 +53,10 @@ function renderLib(){
       const chip = e.target.closest('.m-chip');
       if(chip){
         const v = chip.dataset.mst;
-        if(v === libMst) return;
-        libMst = v;
+        if(v === libMstKind) return;
+        libMstKind = v;
         if(libCurrent) hardCloseLib();
-        renderLibGrid(libFilter);
+        renderLibGrid(libQuery);
         return;
       }
       if(e.target.closest('#libMstBrush')) queueLibMst();
@@ -86,26 +83,13 @@ function renderLib(){
     });
   }
   if(libCurrent) hardCloseLib();
-  renderLibGrid(libFilter);
-}
-
-/* 关键词过滤（匹配单词或释义） */
-function libSearchWords(q){
-  const s = (q || '').toLowerCase();
-  if(!s) return WORDS.slice();
-  return WORDS.filter(w => w.word.toLowerCase().includes(s) || (w.gloss || '').toLowerCase().includes(s));
-}
-
-/* 关键词 + 掌握度过滤后的全部词 */
-function libMstWords(q){
-  const base = libSearchWords(q);
-  return libMst === 'all' ? base : base.filter(w => String(masteryOf(w.word)) === libMst);
+  renderLibGrid(libQuery);
 }
 
 /* 某个字母的全部词：跟关键词走，不套外面那行的掌握度筛选——
    详情层有自己的分类条，打开一个字母就是翻开它自己那一页 */
 function libLetterWords(L){
-  return libSearchWords(libFilter).filter(w => ((w.word[0] || '#').toUpperCase()) === L);
+  return libSearchWords(libQuery).filter(w => ((w.word[0] || '#').toUpperCase()) === L);
 }
 
 /* 按首字母分组 */
@@ -219,14 +203,9 @@ function libSpecSize(n){
   return {w, fs, h: Math.round(fs * 1.08) + 48};
 }
 
-function libSorted(list){
-  return list.slice().sort((a, b) =>
-    masteryOf(a.word) - masteryOf(b.word) || a.word.localeCompare(b.word));
-}
-
 function renderLibGrid(q){
-  libFilter = q || '';
-  libGroups = libGroupsOf(libFilter);
+  libQuery = q || '';
+  libGroups = libGroupsOf(libQuery);
   const used = Array.from(libGroups.keys()).sort();
   const total = used.reduce((n, L) => n + libGroups.get(L).length, 0);
   const cEl = document.getElementById('libStatCount');
@@ -235,7 +214,7 @@ function renderLibGrid(q){
   if(lEl) lEl.textContent = used.length;
 
   /* 掌握度分类栏：数字按当前关键词过滤后的口径统计 */
-  const base = libSearchWords(libFilter);
+  const base = libSearchWords(libQuery);
   const mrow = document.getElementById('libMst');
   if(mrow){
     const chips = [
@@ -245,7 +224,7 @@ function renderLibGrid(q){
       ['2', '已掌握', base.filter(w => masteryOf(w.word) === 2).length]
     ];
     mrow.innerHTML = chips.map(c =>
-      '<button class="m-chip' + (libMst === c[0] ? ' on' : '') + '" type="button" data-mst="' + c[0] + '">' +
+      '<button class="m-chip' + (libMstKind === c[0] ? ' on' : '') + '" type="button" data-mst="' + c[0] + '">' +
         c[1] + '<b>' + c[2] + '</b></button>').join('') +
       '<button class="m-brush" type="button" id="libMstBrush"' + (total ? '' : ' hidden') + '>刷这些</button>';
   }
@@ -253,16 +232,16 @@ function renderLibGrid(q){
   const grid = document.getElementById('libGrid');
   if(!grid) return;
   if(!used.length){
-    const scope = libFilter ? '「' + esc(libFilter) + '」里' : '';
+    const scope = libQuery ? '「' + esc(libQuery) + '」里' : '';
     grid.innerHTML = '<div class="wempty">' +
-      (libMst === 'all'
+      (libMstKind === 'all'
         ? (scope ? scope + '没有匹配的词，换个条件试试' : '没有匹配的词，换个关键词试试')
         : (scope
-          ? scope + '没有' + MST_LABEL[Number(libMst)] + '的词'
+          ? scope + '没有' + MST_LABEL[Number(libMstKind)] + '的词'
           : '这一类还没有词，换个掌握度试试')) + '</div>';
     return;
   }
-  grid.classList.toggle('no-anim', !!libFilter);
+  grid.classList.toggle('no-anim', !!libQuery);
   grid.innerHTML = used.map((L, i) => {
     const list = libGroups.get(L);
     const n = list.length;
