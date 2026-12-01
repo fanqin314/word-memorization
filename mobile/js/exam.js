@@ -882,35 +882,68 @@ function renderTyping(){
   const refs = examTransRefTokens(step);
   const done = ins.split(/\s+/).filter(Boolean);
   const fresh = examTransRun.lastCommitPos >= 0 && !examTransRun.freshDone;
-  let html = done.map((w, k) =>
+  /* 已提交的词单独占上面一行：可换行、全都看得见，也不再把光标一路往右推 */
+  const doneHtml = done.map((w, k) =>
     '<span class="ex-tr-slot done' + (fresh && k === examTransRun.lastCommitPos ? ' fresh' : '') + '">' +
       esc(w) + '</span>').join('');
+  const doneBox = document.querySelector('#view-exam .ex-tr-done');
+  if(doneBox) doneBox.innerHTML = doneHtml;
   const ref = refs[done.length] || '';
   let letters = '';
   for(let k = 0; k < cur.length; k++){
     const ok = cur[k].toLowerCase() === (ref[k] || '').toLowerCase();
     letters += '<span class="ex-tr-ltr' + (ok ? '' : ' bad') + '">' + esc(cur[k]) + '</span>';
   }
-  html += '<span class="ex-tr-slot current">' + letters + '<i class="ex-tr-car-caret"></i></span>';
-  box.innerHTML = html;
+  /* 输入行里只留正在拼的这个词，长度再怎么变都停在框的正中 */
+  box.innerHTML = '<span class="ex-tr-slot current">' + letters + '<i class="ex-tr-car-caret"></i></span>';
   examTransStaticPaint();
   examTransRun.freshDone = true;
-  /* 同步摆一次，保证每敲一个字母当前词都在 34px 处；下一帧再校正一次布局 */
+  /* 同步摆一次，保证每敲一个字母整行都在框内；下一帧再校正一次布局 */
   examTransScrollCurrent();
+  examTransClearRefresh();
   if(window.requestAnimationFrame) window.requestAnimationFrame(examTransScrollCurrent);
 }
-/* 把当前词滚到距容器左侧 34px（34px 是 .ex-tr-carousel 的左内边距） */
+/* 当前词右端固定在框中线上；超过半框宽就等比缩小，保证左端不越界 */
 function examTransScrollCurrent(){
-  const cur = document.querySelector('#view-exam .ex-tr-car-view .ex-tr-slot.current');
-  if(!cur) return;
-  const box = cur.closest ? cur.closest('.ex-tr-car-view') : null;
-  if(!box) return;
-  const wrapRect = box.getBoundingClientRect();
-  const curRect = cur.getBoundingClientRect();
-  /* 滚动容器左边缘已经让出 34px，所以当前词贴住容器左边缘即可 */
-  const target = Math.max(0, curRect.left - wrapRect.left + box.scrollLeft);
-  if(Math.abs(box.scrollLeft - target) <= 2) return;
-  box.scrollLeft = target;
+  const view = document.querySelector('#view-exam .ex-tr-car-view');
+  if(!view) return;
+  const car = view.querySelector('.ex-tr-car');
+  if(!car) return;
+  car.style.transform = '';
+  const avail = view.clientWidth;
+  const w = car.scrollWidth;
+  if(!avail || !w) return;
+  const limit = avail * .62;
+  if(w <= limit) return;
+  car.style.transform = 'scale(' + Math.max(.4, limit / w).toFixed(3) + ')';
+}
+/* 清空按钮：写过东西才露出来 */
+function examTransClearRefresh(){
+  const btn = document.querySelector('#view-exam [data-ex-tr-clear]');
+  if(!btn) return;
+  const step = examTransRun.idx;
+  const ins = String((examTransRun.inputs || [])[step] || '').trim();
+  const cur = String((examTransRun.currentWord || [])[step] || '').trim();
+  btn.hidden = !(ins || cur);
+}
+/* 整句清空重来：已提交的词、正在拼的词、textarea 一起清掉 */
+function examTransClearLine(){
+  const step = examTransRun.idx;
+  if((examTransRun.checked || [])[step]) return;
+  (examTransRun.inputs || [])[step] = '';
+  (examTransRun.currentWord || [])[step] = '';
+  examTransRun.lastCommitPos = -1;
+  examTransRun.freshDone = true;
+  clearTimeout(examTransAutoTimer);
+  clearTimeout(examTransFreshTimer);
+  const ta = document.querySelector('#view-exam .ex-tr-ta');
+  if(ta){
+    ta.value = '';
+    ta.focus();            /* 点按钮会把焦点抢走，这里交还给输入框，键盘不收起 */
+    examTransFocus(ta);
+  }
+  examTransSave();
+  examTransPaintLocal();
 }
 function examTransKbSync(){
   const vv = window.visualViewport;
@@ -918,6 +951,8 @@ function examTransKbSync(){
   if(document.documentElement && document.documentElement.style){
     document.documentElement.style.setProperty('--kb', kb + 'px');
   }
+  /* 键盘收起后可视宽度会变，整行内容按新宽度重新居中 */
+  examTransScrollCurrent();
 }
 function examTransFocus(el){
   const box = el && el.closest ? el.closest('.ex-tr-carousel') : null;
@@ -1414,6 +1449,8 @@ function renderExamTrans(){
         '<div class="ex-tr-hint" style="display:none;"></div>';
     }
     body += '<div class="ex-tr-carousel">' +
+        '<button class="ex-tr-clear" type="button" data-ex-tr-clear hidden>清空</button>' +
+        '<div class="ex-tr-done"></div>' +
         '<div class="ex-tr-car-view">' +
           '<div class="ex-tr-car-static placeholder">点击开始输入</div>' +
           '<div class="ex-tr-car"></div>' +
@@ -2262,6 +2299,11 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
   if(unsortBtn){
     e.preventDefault(); e.stopPropagation();
     examTransUnpick(Number(unsortBtn.dataset.exUnsort));
+    return;
+  }
+  if(t.closest('[data-ex-tr-clear]')){
+    e.preventDefault(); e.stopPropagation();
+    examTransClearLine();
     return;
   }
   if(t.closest('[data-ex-check]')){
