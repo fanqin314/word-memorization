@@ -48,6 +48,27 @@ if(quizToggleBtn){
   quizToggleBtn.addEventListener('click', () => {
     if(quizOpen) closeQuiz(); else openQuiz();
   });
+
+  /* 下拉把手：向下拖 14px 直接展开自测，轻点仍按点击处理 */
+  let grabY = null;
+  quizToggleBtn.addEventListener('pointerdown', (e) => {
+    grabY = e.clientY;
+    quizToggleBtn.classList.add('dragging');
+  });
+  quizToggleBtn.addEventListener('pointermove', (e) => {
+    if(grabY == null) return;
+    if(e.clientY - grabY > 14){
+      grabY = null;
+      quizToggleBtn.classList.remove('dragging');
+      if(!quizOpen) openQuiz();
+    }
+  });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => {
+    quizToggleBtn.addEventListener(type, () => {
+      grabY = null;
+      quizToggleBtn.classList.remove('dragging');
+    });
+  });
 }
 
 /* 贡献墙：点一格看当天的刷词记录 */

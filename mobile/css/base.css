@@ -104,28 +104,25 @@ body{
 /* ---------------- 顶部状态条 ---------------- */
 .hero{
   position:relative;flex-shrink:0;
-  padding:.46rem 1rem .62rem;
+  padding:.34rem 1rem .4rem;
   /* 刘海屏 / 挖孔屏：顶部再让出状态栏高度，状态条不被遮住 */
-  padding-top:calc(.46rem + env(safe-area-inset-top, 0px));
+  padding-top:calc(.34rem + env(safe-area-inset-top, 0px));
   background:var(--paper-2);
   border-bottom:1px solid var(--rule);
   overflow:hidden;z-index:2;
 }
 .hero-bar{
   position:relative;z-index:1;
-  display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
 }
 .hero-bar .hk{
-  color:var(--ink);font-family:var(--mono);font-size:.68rem;font-weight:900;
+  color:var(--ink);font-family:var(--mono);font-size:.62rem;font-weight:900;
   letter-spacing:.02em;white-space:nowrap;
 }
-.hero-bar .hk b{font-family:var(--display);font-size:1.16rem;letter-spacing:-.02em;margin:0 .1rem;color:var(--ac-deep);}
-.hero-bar .hk i{font-style:normal;color:color-mix(in srgb,var(--ink) 42%,transparent);font-size:.72rem;}
-.hero-tip{
-  color:color-mix(in srgb,var(--ink) 55%,transparent);font-size:.64rem;font-weight:700;text-align:right;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  flex:1;min-width:0;
-}
+.hero-bar .hk b{font-family:var(--display);font-size:1rem;letter-spacing:-.02em;margin:0 .1rem;color:var(--ac-deep);}
+.hero-bar .hk i{font-style:normal;color:color-mix(in srgb,var(--ink) 42%,transparent);font-size:.66rem;}
+/* 顶栏只留「今日进度 + 自测」两件事；提示语收起，避免三行文案抢视线 */
+.hero-tip{display:none;}
 /* 「遮住答案」开关：与撤回、音效开关同一规格，样式统一写在 .deck-tools 那段 */
 /* 进度条压成状态条底边的 2px 强调线，不再单独占一行 */
 .hero-fill{

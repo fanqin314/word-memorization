@@ -1142,13 +1142,20 @@ function examTransRefTokens(step){
   return String((examTransRun.refs || [])[step] || '').split(/\s+/).filter(Boolean);
 }
 function examTransCleanWord(w){
-  return String(w || '').toLowerCase().replace(/[^a-z']/g, '');
+  /* 数字要保留：年份 1997、1990s 也是需要排序的词块 */
+  return String(w || '').toLowerCase().replace(/[^a-z0-9']/g, '');
+}
+/* 纯标点块（如 — 或 ,）清完为空，退回原文比较，避免永远判错 */
+function examTransRawWord(w){
+  return String(w || '').trim().toLowerCase();
 }
 /* 完全一致（忽略大小写与标点），自动提交用这个，不做前缀容忍 */
 function examTransExact(a, b){
   const ca = examTransCleanWord(a);
   const cb = examTransCleanWord(b);
-  return !!ca && ca === cb;
+  if(ca || cb) return !!ca && ca === cb;
+  const ra = examTransRawWord(a);
+  return !!ra && ra === examTransRawWord(b);
 }
 /* 清理后完全相同，或前 5 个字母相同（两者都至少 5 个字母） */
 function examTransWordHit(a, b){

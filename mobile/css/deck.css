@@ -10,46 +10,31 @@
   color:color-mix(in srgb,var(--ink) 48%,transparent);flex:none;
 }
 .deck-meta b{color:var(--ink);display:inline-block;}
-/* 当前卡组：点开切换牌组；固定墨色，不跟词卡强调色变 */
+.deck-pos{
+  text-align:center;
+  font-family:var(--mono);font-size:.54rem;font-weight:900;letter-spacing:.04em;
+  color:color-mix(in srgb,var(--ink) 42%,transparent);
+  white-space:nowrap;
+}
+/* 当前卡组：一枚安静的浅色胶囊，名字 + 小箭头，点开换「收起」 */
 .deck-scope{
   position:relative;
-  justify-self:start;min-width:0;max-width:100%;
-  display:inline-flex;align-items:center;gap:7px;
-  padding:3px 10px 3px 6px;border-radius:9px;
-  border:1px solid rgba(255,255,255,.12);
-  font-family:var(--mono);font-size:.53rem;font-weight:900;letter-spacing:.05em;
-  color:#F5F6F4;cursor:pointer;-webkit-tap-highlight-color:transparent;
-  /* 深色药丸：石墨底 + 更淡的白色波点，压在白色状态条上有分量又不抢词卡 */
-  background-color:#23272D;
-  background-image:radial-gradient(circle,rgba(255,255,255,.07) 1px,transparent 1.3px);
-  background-size:6px 6px;background-position:1px 1px;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 2px 8px -4px rgba(32,36,42,.55);
-  transition:transform .16s var(--spring),background-color .16s,border-color .16s;
+  justify-self:start;min-width:0;max-width:min(52vw,200px);
+  display:inline-flex;align-items:center;gap:5px;
+  padding:4px 8px;
+  border:1px solid var(--rule-2);border-radius:999px;
+  background:var(--card);color:var(--ink);
+  cursor:pointer;-webkit-tap-highlight-color:transparent;
+  transition:transform .16s var(--spring),background .16s,color .16s,border-color .16s;
 }
-/* 按下去先缩一下，松开回弹：给指尖一个明确的「按到了」的回应 */
-.deck-scope:active{transform:scale(.93);}
-.deck-scope:active .deck-dots{transform:scale(.86);}
+.deck-scope:active{transform:scale(.95);}
 .deck-scope.open{
-  background-color:#15181C;
-  border-color:rgba(255,255,255,.24);
+  background:var(--ink);border-color:var(--ink);color:#fff;
 }
-/* 点开时一圈墨色涟漪从按钮边缘荡开（每次加 .open 都会重播） */
-.deck-scope::after{
-  content:'';position:absolute;inset:-2px;border-radius:11px;
-  pointer-events:none;opacity:0;
-}
-.deck-scope.open::after{animation:scopeRipple .52s ease-out;}
-@keyframes scopeRipple{
-  0%{opacity:.85;box-shadow:0 0 0 0 color-mix(in srgb,var(--ink) 24%,transparent);}
-  100%{opacity:0;box-shadow:0 0 0 12px transparent;}
-}
-/* 文案区：平时是牌组名，点开后原地淡出换成「返回」；
-   两层叠在同一个位置，按钮宽度不会跳 */
-/* 卡组名用正排轻字重、字距拉开：比等宽粗体安静，压得住深色底又不吵 */
 .deck-scope .scope-name{
-  position:relative;display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-  font-family:var(--sans);font-size:.56rem;font-weight:700;
-  letter-spacing:.18em;margin-right:-.18em;
+  position:relative;display:inline-block;flex:0 1 auto;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-family:var(--sans);font-size:.57rem;font-weight:800;letter-spacing:.02em;
 }
 .deck-scope .scope-name .nm{display:inline-block;transition:opacity .16s var(--ease);}
 .deck-scope .scope-name .bk{
@@ -58,32 +43,11 @@
 }
 .deck-scope.open .scope-name .nm{opacity:0;}
 .deck-scope.open .scope-name .bk{opacity:1;}
-/* 左侧四点「牌堆」小标：点开后淡出，把位置让给返回箭头 */
-.deck-scope .deck-dots{
-  flex:none;display:grid;grid-template-columns:repeat(2,4px);grid-auto-rows:4px;gap:2px;
-  padding:3px;border-radius:6px;
-  background:rgba(255,255,255,.1);
-  transition:transform .2s var(--spring),opacity .16s var(--ease);
+.deck-scope .scope-chev{
+  flex:none;width:11px;height:11px;opacity:.48;
+  transition:transform .2s var(--ease),opacity .16s;
 }
-.deck-scope .deck-dots i{
-  border-radius:50%;background:rgba(255,255,255,.34);
-  transition:background .16s,transform .18s var(--spring);
-}
-.deck-scope .deck-dots i:nth-child(1),.deck-scope .deck-dots i:nth-child(4){transform:scale(.72);}
-.deck-scope.open .deck-dots{opacity:0;transform:scale(.6);}
-/* 返回箭头：和四点共用同一块位置，点开时从右侧转进来 */
-.deck-scope .scope-back{
-  position:absolute;left:6px;top:50%;width:16px;height:16px;margin-top:-8px;
-  pointer-events:none;opacity:0;
-  transform:translateX(6px) scale(.7);
-  transition:opacity .16s var(--ease),transform .26s var(--spring);
-}
-.deck-scope .scope-back::before{
-  content:'';position:absolute;left:5px;top:50%;width:7px;height:7px;margin-top:-3.5px;
-  border-left:1.6px solid #F5F6F4;border-bottom:1.6px solid #F5F6F4;
-  border-radius:1px;transform:rotate(45deg);
-}
-.deck-scope.open .scope-back{opacity:1;transform:none;}
+.deck-scope.open .scope-chev{transform:rotate(180deg);opacity:.8;}
 /* 牌组选择：遮罩 + 词卡收成右上角的小卡 + 从下方上浮的牌架 */
 /* 遮罩只用纯色：全屏 backdrop-filter 在手机上每帧都要重算，面板被拖慢 */
 .deck-mask{
@@ -432,31 +396,33 @@
   .deck-stage.pick-open .deck-icon i,
   .deck-stage.pick-open .mst-tile.current .dot::after,
   .deck-stage.pick-open .letter-tile.current::after,
-  .deck-stage.pick-open .letter-tile.exam-ball::after,
-  .deck-scope.open .deck-dots,
-  .deck-scope.open::after{animation:none !important;}
+  .deck-stage.pick-open .letter-tile.exam-ball::after{animation:none !important;}
 }
-.deck-tools{display:flex;align-items:center;gap:.32rem;flex:none;}
-/* 状态条右侧的四个小控件：共用同一套高度/圆角/描边/按压反馈，
-   文字钮与图标钮只差挨宽度，看起来才是一排东西 */
+/* 右侧控件合成一条分段胶囊，不再是一排各自带框的小方块 */
+.deck-tools{
+  display:inline-flex;align-items:stretch;flex:none;
+  border:1px solid var(--rule-2);border-radius:999px;
+  background:var(--card);overflow:hidden;
+}
 .undo-btn,.gloss-btn,.sfx-btn{
-  flex:none;height:28px;padding:0;
+  flex:none;height:27px;padding:0;
   display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
-  border:1px solid var(--rule-2);border-radius:8px;
-  background:var(--card);color:var(--ink);
-  transition:transform .14s var(--spring),background .16s,border-color .16s,color .16s;
+  border:0;border-radius:0;background:none;color:var(--ink);
+  transition:background .16s,color .16s,transform .12s var(--spring);
 }
-.undo-btn{padding:0 .52rem;font-family:var(--mono);font-size:.56rem;font-weight:900;letter-spacing:.05em;line-height:1;}
-/* 图标钮：与文字钮同高，做成正方形 */
-.gloss-btn,.sfx-btn{width:28px;}
-.gloss-btn svg,.sfx-btn svg{width:15px;height:15px;display:block;}
-.undo-btn:active,.gloss-btn:active,.sfx-btn:active{transform:scale(.94);}
-/* display 会盖掉 hidden 属性，这里显式还原 */
+.undo-btn{padding:0 .46rem;}
+/* 撤回改成图标钮：与遮答案 / 音效同宽 */
+.undo-btn.icon{width:27px;padding:0;}
+.undo-btn.icon svg{width:14px;height:14px;display:block;}
+.undo-btn{font-family:var(--mono);font-size:.54rem;font-weight:900;letter-spacing:.04em;line-height:1;}
+.gloss-btn,.sfx-btn{width:27px;}
+.gloss-btn svg,.sfx-btn svg{width:14px;height:14px;display:block;}
+.deck-tools > * + *{border-left:1px solid var(--rule);}
+.undo-btn[hidden] + *{border-left:0;}
+.undo-btn:active,.gloss-btn:active,.sfx-btn:active{transform:scale(.94);background:color-mix(in srgb,var(--ink) 7%,transparent);}
 .undo-btn[hidden]{display:none;}
-/* 两个图标开关共用一套状态语言：偏离默认才上淡墨底；关闭的音效再灰一档 */
 .gloss-btn.on,.sfx-btn.off{
   background:color-mix(in srgb,var(--ink) 8%,var(--paper-2));
-  border-color:var(--rule-2);
 }
 .sfx-btn.off{color:color-mix(in srgb,var(--ink) 55%,transparent);}
 .deck-stage{position:relative;flex:1;min-height:0;display:flex;}

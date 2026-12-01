@@ -471,17 +471,18 @@ function renderDeckShell(){
   view.innerHTML = '<div class="deck-wrap">' +
       '<div class="deck-meta">' +
         '<button class="deck-scope" id="deckScope" type="button" aria-haspopup="true" aria-expanded="false" title="切换牌组">' +
-          '<span class="scope-back" aria-hidden="true"></span>' +
-          '<span class="deck-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>' +
           '<span class="scope-name">' +
             '<span class="nm">' + esc(scopeName()) + '</span>' +
-            '<span class="bk" aria-hidden="true">返回</span>' +
+            '<span class="bk" aria-hidden="true">收起</span>' +
           '</span>' +
+          '<svg class="scope-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
         '</button>' +
-        '<span>第 <b id="deckPos">1</b> / <b id="deckTotal">' + (deckExam ? examRun.items.length : queue.length) + '</b> 张</span>' +
+        '<span class="deck-pos">第 <b id="deckPos">1</b> / <b id="deckTotal">' + (deckExam ? examRun.items.length : queue.length) + '</b> 张</span>' +
         '<span class="deck-tools">' +
         (deckScoped || deckExam ? '<button class="undo-btn" id="scopeExitBtn" type="button" aria-label="退出当前牌组">退出</button>' : '') +
-        '<button class="undo-btn" id="undoBtn" type="button" aria-label="撤回上一张" hidden>撤回</button>' +
+        '<button class="undo-btn icon" id="undoBtn" type="button" aria-label="撤回上一张" title="撤回上一张" hidden>' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h9a6 6 0 0 1 0 12h-2"/></svg>' +
+        '</button>' +
         '<button class="gloss-btn" id="hideGlossBtn" type="button" aria-label="遮住答案" aria-pressed="false" title="遮住答案"></button>' +
         sfxButtonHtml() + '</span>' +
         '</div>' +

@@ -1,21 +1,24 @@
 /* 自测：顶栏入口 + 从上方展开的抽屉 */
 
-/* ---------------- 顶栏自测按钮 ---------------- */
-.hero-quiz{
-  appearance:none;flex:none;cursor:pointer;align-self:center;
-  display:inline-flex;align-items:center;gap:.28rem;
-  padding:.26rem .52rem .28rem;border-radius:999px;
-  background:color-mix(in srgb,var(--ink) 7%,transparent);
-  border:1px solid var(--rule);
-  color:var(--ac-deep);
-  font-family:var(--mono);font-size:.6rem;font-weight:900;letter-spacing:.06em;
-  transition:transform .18s var(--spring),background .2s,color .2s,border-color .2s;
+/* ---------------- 顶栏下拉把手：三条横杠，下拉或点击打开自测 ---------------- */
+.hero-grab{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  width:56px;height:16px;padding:0;border:0;background:none;
+  cursor:grab;-webkit-tap-highlight-color:transparent;
 }
-.hero-quiz svg{width:14px;height:14px;}
-.hero-quiz:active{transform:scale(.94);}
-.hero-quiz[aria-expanded="true"]{
-  background:var(--ink);color:#fff;border-color:transparent;
+.hero-grab:active,.hero-grab.dragging{cursor:grabbing;}
+.hero-grab span{
+  display:block;height:2px;border-radius:2px;
+  background:color-mix(in srgb,var(--ink) 22%,transparent);
+  transition:width .18s var(--ease),background .18s var(--ease);
 }
+.hero-grab span:nth-child(1){width:18px;}
+.hero-grab span:nth-child(2){width:24px;}
+.hero-grab span:nth-child(3){width:18px;}
+.hero-grab:active span,
+.hero-grab.dragging span,
+.hero-grab[aria-expanded="true"] span{background:var(--ac-deep);}
 
 /* ---------------- 自测抽屉 ---------------- */
 .quiz-sheet{
