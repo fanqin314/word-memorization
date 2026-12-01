@@ -238,6 +238,7 @@
   min-height:26px;padding:0 .4rem;border:1px solid var(--rule-2);border-radius:2px;
   font-family:var(--mono);font-size:.55rem;font-weight:900;letter-spacing:.04em;
   color:color-mix(in srgb,var(--ink) 55%,transparent);
+  cursor:pointer;-webkit-user-select:none;user-select:none;
   transition:background .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease);
 }
 /* 小箭头：收起时指右，点开后转 90° 指下 */
@@ -278,6 +279,26 @@
 }
 .ex-mm-stem .ex-cue-hl .ex-blank{border-bottom-color:currentColor;}
 .ex-mm-row.open .ex-mm-p{font-size:.92rem;letter-spacing:.05em;}
+/* 看句时把答案填回空里：用该 Unit 的强调色加下划线 */
+.ex-mm-fill{
+  font-weight:900;color:var(--mm-accent,var(--ink));
+  border-bottom:2px solid currentColor;
+  padding:0 .06rem;
+}
+/* 原句下面的译文 */
+.ex-mm-trans{
+  display:block;margin:.1rem 0 .3rem;
+  font-size:.7rem;font-weight:600;line-height:1.7;
+  color:color-mix(in srgb,var(--ink) 62%,transparent);
+  word-break:break-word;
+}
+/* 记忆库顶栏：列表往上滑时锁在顶部，不跟着滚走 */
+.ex-bar-stick{
+  position:sticky;top:-.56rem;z-index:6;   /* 抵掉 .main 的上内边距，贴住状态条下沿 */
+  margin:0 -.12rem;padding:.34rem .12rem .34rem;
+  background:var(--paper-2);
+  border-bottom:1px solid var(--rule);
+}
 /* ============================================================
    汉译英：四档记忆（排序 / 全提示 / 首字母 / 回忆）
    只在 .ex-tr-page 作用域内定义颜色，不污染其他模块

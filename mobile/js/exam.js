@@ -438,7 +438,7 @@ function renderExam(){
 }
 
 /* ---------------- 记忆库页：默认遮住英文，点一下看词 ---------------- */
-let examMemoOpen = {};                    /* 展开状态只存内存，刷新不保留 */
+let examMemoOpen = {};                    /* 0/未记录=打码 · 1=看词 · 2=看句（原句+译文） */
 function examOpenMemo(){
   examEnterRun();
   examMemoOpen = {};
@@ -447,22 +447,30 @@ function examOpenMemo(){
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
 }
-function examMemoToggle(key){
-  if(examMemoOpen[key]) delete examMemoOpen[key];
-  else examMemoOpen[key] = 1;
-  /* 整块 innerHTML 重绘会让 .main 的高度瞬间归零，滚动位置被浏览器拉回顶部；
-     先存后还原，展开条目时视野停在原处 */
+/* 整块重绘会让 .main 高度瞬间归零、滚动被拉回顶部：先存后还原 */
+function examMemoRepaint(){
   const main = document.querySelector('.main');
   const top = main ? main.scrollTop : 0;
   renderExamMemo();
   if(main) main.scrollTop = top;
+}
+/* 点整行：只揭示被遮住的词；再点收起 */
+function examMemoToggle(key){
+  if(examMemoOpen[key]) delete examMemoOpen[key];
+  else examMemoOpen[key] = 1;
+  examMemoRepaint();
+}
+/* 点「看句」：才展开完整原句与译文；再点回到只看词 */
+function examMemoToggleLine(key){
+  examMemoOpen[key] = (examMemoOpen[key] >= 2) ? 1 : 2;
+  examMemoRepaint();
 }
 function renderExamMemo(){
   const view = document.getElementById('view-exam');
   if(!view) return;
   view.classList.remove('exam-card-on');
   let html = '<div class="ex-wrap">' +
-      '<div class="ex-bar">' +
+      '<div class="ex-bar ex-bar-stick">' +
         '<button class="ex-back" type="button" data-ex-back>← 题库</button>' +
         '<span class="ex-bar-mid">记忆库</span>' +
         '<span class="ex-bar-prog">' + examMemoCount() + ' 条</span>' +
@@ -478,25 +486,36 @@ function renderExamMemo(){
       html += '<div class="ex-mm-sec">' + (g.kind === 'word' ? '3 · Words in use' : '6 · Expressions in use') + '</div>';
       g.items.forEach((m, i) => {
         const key = g.id + ':' + m.q;
-        const open = !!examMemoOpen[key];
-        /* 展开的原题走绝对定位卡片浮在下一行上，行高不变，所以列表不会因为点开而位移 */
-        const it = open ? examGroupItem(g.id, m.q) : null;
-        const stem = it ? examStemCue(it.s, m.cue, () => '<span class="ex-blank"></span>') : '';
-        html += '<button class="ex-mm-row' + (open ? ' open' : '') + '" type="button" data-ex-mm-row="' + key + '" style="--mm-accent:' + accent + '">' +
+        const stage = examMemoOpen[key] || 0;   /* 0 打码 · 1 看词 · 2 看句 */
+        const seen = stage >= 1;
+        const open = stage >= 2;
+        /* 看句时给完整原句：把空填上答案，再配一句译文 */
+        let stem = '', zh = '';
+        if(open){
+          const it = examGroupItem(g.id, m.q);
+          if(it){
+            const ans = String((it.o && it.o[it.a]) || '');
+            stem = examStemCue(it.s, m.cue, () => '<b class="ex-mm-fill">' + esc(ans) + '</b>');
+          }
+          zh = examSentZh(g.id, m.q);
+        }
+        html += '<button class="ex-mm-row' + (seen ? ' seen' : '') + (open ? ' open' : '') + '" type="button" data-ex-mm-row="' + key + '" style="--mm-accent:' + accent + '">' +
             '<span class="ex-mm-idx">' + ('0' + (i + 1)).slice(-2) + '</span>' +
             '<span class="ex-mm-main">' +
               '<span class="ex-mm-wordline">' +
-                '<span class="ex-mm-p">' + (open ? examMemoW(m.w) : esc(examMemoMask(m.w))) + '</span>' +
-                '<span class="ex-mm-tag">' + (open ? '收起' : '看词') + '</span>' +
+                '<span class="ex-mm-p">' + (seen ? examMemoW(m.w) : esc(examMemoMask(m.w))) + '</span>' +
+                '<span class="ex-mm-tag" role="button" tabindex="0" data-ex-mm-tag="' + key + '">' + (open ? '收句' : '看句') + '</span>' +
               '</span>' +
               '<span class="ex-mm-meta">' +
                 '<span class="ex-mm-cue">' + esc(m.cue) + '</span>' +
                 '<span class="ex-mm-zh">' + examMemoZh(m.zh) + '</span>' +
               '</span>' +
             '</span>' +
-            (stem ? '<span class="ex-mm-detail">' +
-              '<span class="ex-mm-detail-k">原题</span>' +
-              '<span class="ex-mm-stem">' + stem + '</span>' +
+            (open ? '<span class="ex-mm-detail">' +
+              (stem ? '<span class="ex-mm-detail-k">原句</span>' +
+                '<span class="ex-mm-stem">' + stem + '</span>' : '') +
+              (zh ? '<span class="ex-mm-detail-k">译文</span>' +
+                '<span class="ex-mm-trans">' + esc(zh) + '</span>' : '') +
             '</span>' : '') +
           '</button>';
       });
@@ -2181,6 +2200,14 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
   if(t.closest('[data-ex-mm]')){
     e.preventDefault(); e.stopPropagation();
     examOpenMemo();
+    return;
+  }
+  /* 行上的「看句」：只展开原句与译文，不连带切换整行的词面 */
+  const mmTag = t.closest('[data-ex-mm-tag]');
+  if(mmTag){
+    e.preventDefault(); e.stopPropagation();
+    sfxPlay('tap');
+    examMemoToggleLine(mmTag.dataset.exMmTag);
     return;
   }
   const mmRow = t.closest('[data-ex-mm-row]');
