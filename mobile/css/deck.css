@@ -37,6 +37,8 @@
 /* 当前卡组：一枚安静的浅色胶囊，名字 + 小箭头，点开换「收起」 */
 .deck-scope{
   position:relative;
+  appearance:none;-webkit-appearance:none;   /* 去掉手机浏览器自带的按钮外观 */
+  outline:none;                              /* 点按后那圈焦点环不要（键盘操作另见 :focus-visible） */
   justify-self:start;min-width:0;max-width:min(52vw,200px);
   display:inline-flex;align-items:center;gap:5px;
   padding:4px 8px;
@@ -58,6 +60,8 @@
   box-shadow:none;
   -webkit-backdrop-filter:none;backdrop-filter:none;
 }
+/* 只有键盘 Tab 聚焦时才画焦点环；手指点按不再出现任何外圈 */
+.deck-scope:focus-visible{outline:2px solid var(--ac-deep);outline-offset:2px;}
 .deck-scope .scope-name{
   position:relative;display:inline-block;flex:0 1 auto;min-width:0;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
@@ -359,7 +363,10 @@
 /* 首字母：向上漂的球阵。球是绝对定位的，位置每帧由脚本写成 transform；
    球径按该字母的词量变化（--s） */
 .letters-grid{
-  position:relative;height:196px;
+  position:relative;
+  /* 球阵高度跟着屏幕走：矮屏保底 196px，长屏最高给到 340px，
+     多出来的高度全给球用，26 个字母才不会挤成一团 */
+  height:clamp(196px, 30vh, 340px);
   margin:.1rem -.05rem 0;
   border-radius:16px;border:1px solid var(--rule);
   background:
