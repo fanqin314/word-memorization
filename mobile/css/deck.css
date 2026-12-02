@@ -53,6 +53,10 @@
 .deck-scope:active{transform:scale(.95);}
 .deck-scope.open{
   background:var(--ink);border-color:var(--ink);color:#fff;
+  /* 打开后底是实墨色：去掉白高光和内层模糊，
+     否则玻璃的上沿高光会在黑底上显出一道亮环 */
+  box-shadow:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
 }
 .deck-scope .scope-name{
   position:relative;display:inline-block;flex:0 1 auto;min-width:0;
@@ -130,7 +134,7 @@
 /* 牌架：从下方抽出的抽屉面板，三节牌组/掌握度/首字母。
    外面套一层裁切壳，抽屉整块从槽口里往上抽出，不会有内容溢出到页面外 */
 .shelf-clip{
-  position:absolute;left:0;right:0;bottom:0;top:118px;z-index:2;
+  position:absolute;left:0;right:0;bottom:0;top:84px;z-index:2;
   overflow:hidden;pointer-events:none;
   border-radius:22px 22px 0 0;
   /* 把抽屉的布局与绘制圈在这一层里：内部重绘不外溢，

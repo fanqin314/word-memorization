@@ -100,7 +100,7 @@
 
 /* 第一张（最大的词族）：墨底反白，做视觉主角 */
 .rt-card.lead{
-  background:linear-gradient(150deg,#20242A 0%,#2C333A 100%);
+  background:linear-gradient(150deg,#2B3038 0%,#3A4149 100%);
   border-color:transparent;
   box-shadow:0 16px 34px -18px rgba(20,24,30,.65);
 }

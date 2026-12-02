@@ -12,9 +12,11 @@
 /* 手机端控件：不再等浏览器判定双击缩放，点下去就响应 */
 button,input{touch-action:manipulation;}
 :root{
-  /* 外层界面：瓷白 + 石墨灰的发丝线界面，不再沿用课程表的纸墨配色 */
-  --ink:#20242A;
-  --ink-2:#40464E;
+  /* 外层界面：瓷白 + 石墨灰的发丝线界面，不再沿用课程表的纸墨配色。
+     墨色不用纯黑压满：偏一点蓝的石墨灰（#2B3038）比 #20242A 更软，
+     白底仍有 13.3:1，深色底上反白也不会发涩 */
+  --ink:#2B3038;
+  --ink-2:#4A515A;
   --paper:#E7E9E7;
   --paper-2:#FCFCFB;
   --card:#FFFFFF;
@@ -24,11 +26,11 @@ button,input{touch-action:manipulation;}
 
   /* ---------------- 文字灰阶 ----------------
      只有两级，且都以可读性为准：
-     --ink-mute 65% 墨（白底 4.90:1 / 纸白底 4.85:1，过 WCAG AA 4.5:1），
+     --ink-mute 70% 墨（白底 5.11:1 / 雾青底 4.70:1，过 WCAG AA 4.5:1），
        所有「次要但仍是正文」的标注、计数、提示都用它；
-     --ink-faint 55% 墨（约 3.6:1）只允许用在非文本处：图标、发丝线、装饰底块。
+     --ink-faint 55% 墨只允许用在非文本处：图标、发丝线、装饰底块。
      层级靠字号、字重、字距拉，而不是把文字颜色洗淡 */
-  --ink-mute:color-mix(in srgb,var(--ink) 65%,transparent);
+  --ink-mute:color-mix(in srgb,var(--ink) 70%,transparent);
   --ink-faint:color-mix(in srgb,var(--ink) 55%,transparent);
 
   /* 旧名保留：统一指向新三档阴影，改一处即可全站生效 */

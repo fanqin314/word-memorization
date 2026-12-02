@@ -17,24 +17,29 @@
 .ex-pick{
   appearance:none;cursor:pointer;min-height:44px;
   display:flex;align-items:center;justify-content:center;gap:.24rem;
-  padding:0.5rem 0.75rem;border-radius:12px;border:1px solid var(--ink);
-  background:var(--ink);color:#fff;
+  padding:0.5rem 0.75rem;border-radius:12px;
+  /* 主按钮退一档到石墨灰（--ink-2，白字 8.0:1）：
+     满墨色压在浅纸上，一整块黑会把这页压得发闷 */
+  border:1px solid var(--ink-2);
+  background:var(--ink-2);color:#fff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14);
   font-family:var(--sans);font-size:var(--fs-13);font-weight:900;line-height:1.2;
 }
 .ex-pick.ghost{background:var(--g-clear);color:var(--ink);border-color:var(--g-clear-bd);box-shadow:var(--g-sheen);}
 .ex-pick[disabled]{opacity:.38;cursor:default;}
 .ex-pick:active{transform:scale(.985);}
 .ex-unit{margin-top:.5rem;}
-/* 每个 Unit 用大号编号 + 墨色粗线隔开，一眼能分清单元边界 */
+/* 每个 Unit 用大号编号 + 一条发丝线隔开：以前是 2px 满墨粗线，
+   五六条叠在一页上会显得很重，现在收成 1px 浅线，边界还认得出来 */
 .ex-unit-head{
   display:flex;align-items:center;gap:0.5rem;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.1em;
-  color:var(--ink);
-  padding:.5rem 0 .3rem;border-top:2px solid var(--ink);
+  color:var(--ink-mute);
+  padding:.5rem 0 .3rem;border-top:1px solid var(--rule-2);
 }
 .ex-unit-no{
   flex:none;font-style:normal;letter-spacing:-.02em;
-  font-family:var(--display);font-size:1.05rem;line-height:1;
+  font-family:var(--display);font-size:1.05rem;line-height:1;color:var(--ink-2);
 }
 .ex-row{
   appearance:none;cursor:pointer;width:100%;text-align:left;
@@ -45,14 +50,14 @@
   color:var(--ink);font-family:var(--sans);
 }
 .ex-row:active{background:color-mix(in srgb,var(--ink) 7%,transparent);}
-/* 题型徽标：单词填空实心墨底，短语/翻译/记忆留白描边，两种行一眼分开 */
+/* 题型徽标：单词填空用石墨灰实底，短语/翻译/记忆留白描边，两种行一眼分开 */
 .ex-row-tag{
   flex:none;display:inline-flex;align-items:center;justify-content:center;
   width:1.9rem;height:1.9rem;border-radius:8px;
   font-family:var(--mono);font-size:var(--fs-12);font-weight:900;letter-spacing:.02em;
-  background:var(--ink);color:#fff;
+  background:var(--ink-2);color:#fff;
 }
-.ex-row-tag.ghost{background:#fff;color:var(--ink);border:1px solid var(--ink);}
+.ex-row-tag.ghost{background:transparent;color:var(--ink-2);border:1px solid var(--rule-2);}
 .ex-row-main{flex:1;min-width:0;display:block;}
 .ex-row-t{display:block;font-size:var(--fs-14);font-weight:700;line-height:1.3;letter-spacing:.01em;}
 .ex-row-s{
@@ -64,8 +69,8 @@
 .ex-row-n{font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.02em;
   color:var(--ink-mute);}
 .ex-row-r{font-family:var(--mono);font-size:var(--fs-12);font-weight:900;}
-.ex-row-bar{display:block;width:100%;height:2px;background:var(--rule);}
-.ex-row-bar i{display:block;height:2px;background:var(--ink);}
+.ex-row-bar{display:block;width:100%;height:1px;background:var(--rule);}
+.ex-row-bar i{display:block;height:1px;background:var(--ink-2);}
 .ex-row-w{font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.02em;color:#A33A1E;}
 
 .ex-bar{display:flex;align-items:center;gap:.4rem;}
@@ -958,7 +963,7 @@
   justify-self:start;min-height:0;height:24px;padding:0 0.5rem;
   display:inline-flex;align-items:center;gap:5px;
   border:1px solid rgba(255,255,255,.12);border-radius:8px;
-  background-color:#23272D;color:#F5F6F4;
+  background-color:#2B3038;color:#F5F6F4;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.05em;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 2px 8px -4px rgba(32,36,42,.55);
   -webkit-tap-highlight-color:transparent;
