@@ -21,8 +21,19 @@ button,input{touch-action:manipulation;}
 
   --rule:rgba(32,36,42,.10);
   --rule-2:rgba(32,36,42,.18);
-  --soft:0 1px 2px rgba(32,36,42,.05),0 8px 20px -10px rgba(32,36,42,.20);
-  --soft-lg:0 2px 6px rgba(32,36,42,.05),0 26px 60px -24px rgba(32,36,42,.36);
+
+  /* ---------------- 文字灰阶 ----------------
+     只有两级，且都以可读性为准：
+     --ink-mute 65% 墨（白底 4.90:1 / 纸白底 4.85:1，过 WCAG AA 4.5:1），
+       所有「次要但仍是正文」的标注、计数、提示都用它；
+     --ink-faint 55% 墨（约 3.6:1）只允许用在非文本处：图标、发丝线、装饰底块。
+     层级靠字号、字重、字距拉，而不是把文字颜色洗淡 */
+  --ink-mute:color-mix(in srgb,var(--ink) 65%,transparent);
+  --ink-faint:color-mix(in srgb,var(--ink) 55%,transparent);
+
+  /* 旧名保留：统一指向新三档阴影，改一处即可全站生效 */
+  --soft:var(--sh-2);
+  --soft-lg:var(--sh-3);
   /* 界面强调色：默认雾青，刷词时会被当前词卡自己的强调色覆盖 */
   --ac:#5F7F86;
 
@@ -50,6 +61,59 @@ button,input{touch-action:manipulation;}
   --mono:'Courier New',monospace;
   /* 衬线字体：字母墙与词库详情页的样本字形用 */
   --serif:'Times New Roman',Georgia,'Songti SC',serif;
+
+  /* ---------------- 字号阶梯 ----------------
+     全站只允许这几级，最小 11px（手机上 9px 以下的字基本读不清）。
+     11 辅助标注 / 12 次要信息 / 13 小标题 / 14 正文 / 15 强调正文 /
+     17 区块标题 / 22 页面标题 / 28 大数字 */
+  --fs-11:11px;
+  --fs-12:12px;
+  --fs-13:13px;
+  --fs-14:14px;
+  --fs-15:15px;
+  --fs-17:17px;
+  --fs-22:22px;
+  --fs-28:28px;
+  /* ---------------- 行高（与上面字号一一配对）----------------
+     参照 iOS 的字号/行高配对，行高约为字号的 1.15~1.25 倍：
+     11/15 12/16 13/18 14/19 15/20 17/22 22/28 28/34。
+     正文类文字一律用配对值，不再各写各的 line-height */
+  --lh-11:15px;
+  --lh-12:16px;
+  --lh-13:18px;
+  --lh-14:19px;
+  --lh-15:20px;
+  --lh-17:22px;
+  --lh-22:28px;
+  --lh-28:34px;
+
+
+  /* ---------------- 圆角阶梯 ---------------- */
+  --r-xs:6px;    /* 徽标、小标签 */
+  --r-sm:8px;    /* 输入框、小按钮 */
+  --r-md:12px;   /* 卡片、面板 */
+  --r-lg:16px;   /* 抽屉、大卡 */
+  --r-xl:22px;   /* 上浮抽屉顶角 */
+  --r-pill:999px;
+
+  /* ---------------- 阴影三档 ----------------
+     1 贴地（列表项）/ 2 浮起（卡片、小卡）/ 3 悬浮层（抽屉、弹层） */
+  --sh-1:0 1px 2px rgba(32,36,42,.05),0 2px 6px -3px rgba(32,36,42,.10);
+  --sh-2:0 1px 2px rgba(32,36,42,.05),0 10px 24px -12px rgba(32,36,42,.24);
+  --sh-3:0 2px 6px rgba(32,36,42,.05),0 26px 60px -24px rgba(32,36,42,.36);
+
+  /* ---------------- 玻璃三材 ----------------
+     透明玻璃：小控件、胶囊、输入框——只透光，不糊底
+     磨砂玻璃：顶栏、底栏、自测面板——16~20px 模糊，背后的雾色透上来
+     波点磨砂：牌架抽屉——磨砂上再压一层 1px 网点，像磨砂纸的颗粒
+     只给「大面积、静态或只动不透明度」的表面用 backdrop-filter；
+     不支持时就退回半透明白，材质感差一点但排版不变 */
+  --g-clear:rgba(255,255,255,.42);
+  --g-clear-bd:rgba(255,255,255,.72);
+  --g-frost:rgba(255,255,255,.60);
+  --g-blur:blur(16px) saturate(150%);
+  /* 玻璃上沿的一道高光，是「有厚度」的关键，不能省 */
+  --g-sheen:inset 0 1px 0 rgba(255,255,255,.92);
 }
 
 body{
@@ -80,9 +144,15 @@ body{
 /* ---------------- APP 容器 ---------------- */
 .app{
   position:relative;z-index:1;
-  max-width:480px;width:100%;
+  max-width:480px;width:100%;min-width:0;
   height:100vh;height:100dvh;
-  background:var(--paper-2);
+  /* 留两成透明：外层的雾色光斑透进来，顶栏/底栏的磨砂才有东西可糊 */
+  background-color:color-mix(in srgb,var(--paper-2) 80%,transparent);
+  /* 纸面里再埋两团极淡的雾色：左上雾青、右下玫瑰，
+     正好落在顶栏和底栏后面，玻璃才有颜色可透，而不是一块白 */
+  background-image:
+    radial-gradient(120% 52% at 0% 0%,color-mix(in srgb,var(--ac) 12%,transparent),transparent 62%),
+    radial-gradient(110% 48% at 100% 100%,color-mix(in srgb,var(--rose) 10%,transparent),transparent 64%);
   border-left:1px solid var(--rule);
   border-right:1px solid var(--rule);
   display:flex;flex-direction:column;
@@ -92,7 +162,7 @@ body{
   --ac-deep:color-mix(in srgb,var(--ac) 30%,var(--ink));
 }
 @media (min-width:520px){
-  body{padding:18px 0;}
+  body{padding:1.25rem 0;}
   .app{
     height:min(920px,calc(100dvh - 36px));
     border:1px solid var(--rule);
@@ -107,20 +177,24 @@ body{
   padding:.34rem 1rem .4rem;
   /* 刘海屏 / 挖孔屏：顶部再让出状态栏高度，状态条不被遮住 */
   padding-top:calc(.34rem + env(safe-area-inset-top, 0px));
-  background:var(--paper-2);
-  border-bottom:1px solid var(--rule);
+  /* 磨砂玻璃顶栏：半透明白 + 背后的雾色光斑，下沿一道白高光当玻璃厚度 */
+  background:var(--g-frost);
+  -webkit-backdrop-filter:var(--g-blur);
+  backdrop-filter:var(--g-blur);
+  border-bottom:1px solid color-mix(in srgb,var(--ink) 8%,transparent);
+  box-shadow:var(--g-sheen);
   overflow:hidden;z-index:2;
 }
 .hero-bar{
   position:relative;z-index:1;
-  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  display:flex;align-items:center;justify-content:space-between;gap:0.5rem;
 }
 .hero-bar .hk{
-  color:var(--ink);font-family:var(--mono);font-size:.62rem;font-weight:900;
+  color:var(--ink);font-family:var(--mono);font-size:var(--fs-12);font-weight:900;
   letter-spacing:.02em;white-space:nowrap;
 }
 .hero-bar .hk b{font-family:var(--display);font-size:1rem;letter-spacing:-.02em;margin:0 .1rem;color:var(--ac-deep);}
-.hero-bar .hk i{font-style:normal;color:color-mix(in srgb,var(--ink) 42%,transparent);font-size:.66rem;}
+.hero-bar .hk i{font-style:normal;color:var(--ink-mute);font-size:var(--fs-12);}
 /* 顶栏只留「今日进度 + 自测」两件事；提示语收起，避免三行文案抢视线 */
 .hero-tip{display:none;}
 /* 「遮住答案」开关：与撤回、音效开关同一规格，样式统一写在 .deck-tools 那段 */
@@ -146,7 +220,7 @@ body{
 .main{
   flex:1;min-height:0;
   overflow-y:auto;overflow-x:hidden;
-  padding:.55rem .8rem 1rem;
+  padding:0.5rem 0.75rem 1rem;
   position:relative;
   -webkit-overflow-scrolling:touch;
   /* 滚到边界不再把回弹/滚动传给外层：词库详情下拉关闭的手势不被橡皮筋抢走 */
@@ -163,9 +237,9 @@ body{
 .view.active{display:block;}
 /* 按需加载的页（如期末）：数据没到位时的一行占位 */
 .view-loading{
-  padding:2.4rem 0;text-align:center;
-  font-family:var(--mono);font-size:.62rem;font-weight:900;letter-spacing:.06em;
-  color:color-mix(in srgb,var(--ink) 42%,transparent);
+  padding:2.5rem 0;text-align:center;
+  font-family:var(--mono);font-size:var(--fs-12);font-weight:900;letter-spacing:.06em;
+  color:var(--ink-mute);
 }
 .view.deck.active{display:flex;flex-direction:column;min-height:100%;}
 
@@ -175,18 +249,21 @@ body{
 .search-box{position:relative;flex:1;min-width:0;}
 .search-box svg{
   position:absolute;left:11px;top:50%;transform:translateY(-50%);
-  width:14px;height:14px;color:color-mix(in srgb,var(--ink) 45%,transparent);pointer-events:none;
+  width:14px;height:14px;color:var(--ink-mute);pointer-events:none;
 }
 .search-box input{
   width:100%;height:36px;
-  font-family:var(--serif);font-size:.92rem;font-weight:400;letter-spacing:.01em;color:var(--ink);
-  background:#FFFFFF;border:1px solid var(--rule-2);border-radius:2px;
-  padding:0 34px 0 33px;outline:none;
+  font-family:var(--serif);font-size:var(--fs-15);font-weight:400;letter-spacing:.01em;color:var(--ink);
+  background:var(--g-clear);border:1px solid var(--g-clear-bd);border-radius:2px;
+  -webkit-backdrop-filter:blur(10px) saturate(140%);
+  backdrop-filter:blur(10px) saturate(140%);
+  box-shadow:var(--g-sheen);
+  padding:0 2.25rem 0 2rem;outline:none;
   transition:border-color .16s,box-shadow .16s;
 }
 .search-box input::placeholder{
-  font-family:var(--mono);font-size:.62rem;font-weight:900;letter-spacing:.08em;
-  color:color-mix(in srgb,var(--ink) 34%,transparent);
+  font-family:var(--mono);font-size:var(--fs-12);font-weight:900;letter-spacing:.08em;
+  color:var(--ink-mute);
 }
 .search-box input::-webkit-search-cancel-button,
 .search-box input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none;}
@@ -198,7 +275,7 @@ body{
   position:absolute;right:7px;top:50%;transform:translateY(-50%);
   width:18px;height:18px;padding:0;border:1px solid var(--rule-2);border-radius:2px;
   background:#FFFFFF;color:var(--ink);cursor:pointer;
-  display:grid;place-items:center;font-size:11px;line-height:1;font-weight:700;
+  display:grid;place-items:center;font-size:var(--fs-12);line-height:1;font-weight:700;
   transition:background .16s,color .16s,border-color .16s;
 }
 .search-box .clear:active{background:var(--ink);color:#FFFFFF;border-color:var(--ink);}

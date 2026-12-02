@@ -5,25 +5,36 @@
   display:grid;grid-template-columns:repeat(5,1fr);gap:.2rem;
   flex:none;position:relative;z-index:5;
   padding:.42rem .5rem calc(.42rem + env(safe-area-inset-bottom,0px));
-  background:var(--paper-2);
-  border-top:1px solid var(--rule);
+  /* 磨砂玻璃底栏：与顶栏同一套材质，上下两条玻璃把中间的纸面「夹」透 */
+  background:var(--g-frost);
+  -webkit-backdrop-filter:var(--g-blur);
+  backdrop-filter:var(--g-blur);
+  border-top:1px solid color-mix(in srgb,var(--ink) 8%,transparent);
+  box-shadow:var(--g-sheen),0 -14px 30px -26px rgba(32,36,42,.5);
 }
 /* 期末答题时收起底部导航：整屏只留题干和选项，返回靠顶部的「← 题库」或手机返回键 */
 .app.exam-run .tabbar{display:none;}
 .tab{
-  appearance:none;cursor:pointer;
+  appearance:none;cursor:pointer;position:relative;
   background:transparent;border:0;border-radius:12px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.16rem;
   padding:.34rem 0 .3rem;
-  color:color-mix(in srgb,var(--ink) 45%,transparent);
-  font-family:var(--sans);font-size:.6rem;font-weight:900;
+  color:var(--ink-mute);
+  font-family:var(--sans);font-size:var(--fs-12);font-weight:900;
   transition:transform .22s var(--spring),background .2s,color .2s;
 }
 .tab svg{width:21px;height:21px;transition:color .2s;}
+/* 选中标记改成一枚短横，不再用一块灰底：少一层色块，图标和文字才立得住 */
+.tab::before{
+  content:'';position:absolute;left:50%;top:-3px;width:0;height:2px;border-radius:2px;
+  background:var(--ac-deep);transform:translateX(-50%);
+  transition:width .22s var(--ease);
+}
 .tab:active{transform:scale(.94);}
 .tab.active{
-  background:color-mix(in srgb,var(--ink) 6%,transparent);color:var(--ink);
+  background:transparent;color:var(--ink);
 }
+.tab.active::before{width:18px;}
 .tab.active svg{color:var(--ac-deep);}
 /* 键入时键盘占住下半屏：底栏收起，不跟着键盘一起上浮 */
 .app.kb-typing .tabbar{display:none;}
@@ -33,14 +44,28 @@
   position:absolute;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));
   transform:translate(-50%,12px);z-index:50;
   background:var(--ink);color:#fff;
-  font-size:.72rem;font-weight:800;letter-spacing:.01em;
-  padding:.5rem .9rem;border-radius:10px;border:0;
+  font-size:var(--fs-13);font-weight:800;letter-spacing:.01em;
+  padding:.5rem 1rem;border-radius:12px;border:0;
   box-shadow:0 10px 24px -10px rgba(32,36,42,.55);
   opacity:0;pointer-events:none;white-space:nowrap;
   max-width:calc(100% - 2rem);overflow:hidden;text-overflow:ellipsis;
   transition:opacity .2s var(--ease),transform .26s var(--spring);
 }
 .toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------------- 玻璃材质的兜底 ----------------
+   老 WebView 不认 backdrop-filter：退回实底，排版与配色不变，只是少了糊底
+   系统开了「降低透明度」：同样退回实底，别跟用户的选择对着干 */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .hero,.tabbar,.quiz-sheet-panel{background:var(--card);}
+  .hero,.tabbar,.quiz-sheet-panel{border-color:var(--rule);}
+}
+@media (prefers-reduced-transparency:reduce){
+  .hero,.tabbar,.quiz-sheet-panel{
+    background:var(--card);
+    -webkit-backdrop-filter:none;backdrop-filter:none;
+  }
+}
 
 /* 窄屏：高度按可用内宽反推，保证黄金矩形不横向溢出 */
 @media (max-width:389px){
@@ -49,13 +74,13 @@
 @media (max-width:350px){
   .word{font-size:1.7rem;}
   .scene,.morph{display:none;}
-  .rate{font-size:.7rem;padding:.52rem .1rem .54rem;}
+  .rate{font-size:var(--fs-12);padding:0.5rem .1rem 0.5rem;}
 }
 /* 矮屏逐级减负：保证一屏一张卡，不出现内部滚动 */
 @media (max-height:740px){
   .morph{display:none;}
   /* 矮屏背面收紧留白（字号不变），尽量一屏放下 */
-  .back-inner{padding:.42rem .62rem .48rem;}
+  .back-inner{padding:.42rem 0.5rem 0.5rem;}
   .back-head{margin-bottom:.3rem;padding:0;}
   .back-gloss{margin:.04rem 0 .3rem;}
   .back-block{padding:.34rem 0 .3rem;margin-bottom:0;}
@@ -65,11 +90,11 @@
 }
 @media (max-height:640px){
   .scene{display:none;}
-  .hero{padding-top:calc(.4rem + env(safe-area-inset-top, 0px));padding-bottom:.48rem;}
+  .hero{padding-top:calc(.4rem + env(safe-area-inset-top, 0px));padding-bottom:0.5rem;}
 }
 @media (max-height:560px){
   .art-frame{display:none;}
-  .gloss{font-size:.82rem;}
+  .gloss{font-size:var(--fs-14);}
   .word{font-size:1.55rem;}
 }
 @media (prefers-reduced-motion:reduce){

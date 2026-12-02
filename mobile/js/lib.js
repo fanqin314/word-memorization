@@ -197,10 +197,11 @@ function libGlyph(sty){
 }
 
 /* 字号与卡面尺寸随词量长大：1 词 56px 宽，9 词 128px 宽 */
+/* 块宽决定字号；最小 68px，底下注明最多两行字体名，所以高度多留 12px */
 function libSpecSize(n){
-  const w = 56 + (Math.min(Math.max(n, 1), 9) - 1) * 9;
+  const w = 68 + (Math.min(Math.max(n, 1), 9) - 1) * 9;
   const fs = Math.round(w * .86);
-  return {w, fs, h: Math.round(fs * 1.08) + 48};
+  return {w, fs, h: Math.round(fs * 1.08) + 60};
 }
 
 function renderLibGrid(q){
@@ -257,7 +258,7 @@ function renderLibGrid(q){
       ' aria-label="' + esc(L + ' 组，' + n + ' 个词，' + stateLabel + ' ' + done + '/' + n) + '">' +
       '<span class="glyph">' + libGlyph(sty) + '</span>' +
       '<span class="meta">' +
-        '<span class="spec-letter">' + esc(L) + ' · ' + sz.fs + ' PT</span>' +
+        '<span class="spec-letter">' + esc(L) + '</span>' +
         '<span class="spec-font">' + (LIB_FACE[sty] || LIB_FACE.o) + '</span>' +
         '<span class="spec-state">' +
           '<span class="st"><i></i>' + stateLabel + '</span>' +

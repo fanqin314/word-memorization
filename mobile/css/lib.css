@@ -2,20 +2,20 @@
 
 /* ---------------- 词库：字母方块 + 分组详情 ---------------- */
 #view-lib.active{display:flex;flex-direction:column;height:100%;}
-.main.lib-on{overflow:hidden;padding-bottom:.55rem;}
+.main.lib-on{overflow:hidden;padding-bottom:0.5rem;}
 .lib-stat{
   flex:none;display:flex;align-items:baseline;gap:.3rem;margin:0 .12rem .42rem;
-  font-family:var(--mono);font-size:.58rem;font-weight:900;letter-spacing:.06em;
-  color:color-mix(in srgb,var(--ink) 48%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.06em;
+  color:var(--ink-mute);
 }
 .lib-stat b{color:var(--ink);}
-.lib-top{display:flex;align-items:center;gap:.5rem;margin-bottom:.46rem;}
+.lib-top{display:flex;align-items:center;gap:.5rem;margin-bottom:0.5rem;}
 /* 检索栏的样式在 base.css：词库与词根两页共用，各自懒加载时都得有 */
 
 /* 掌握度分类栏：一条方角的分段索引条，中间用发丝线隔开，选中像盖了一枚墨块。
    字母墙外面用一整行；打开某个字母后，同样的索引条缩进详情层顶部 */
 .lib-mst{
-  display:flex;align-items:center;gap:0;margin:-.1rem 0 .55rem;flex:none;
+  display:flex;align-items:center;gap:0;margin:-.1rem 0 0.5rem;flex:none;
 }
 /* 打开某个字母时这一行直接收起：不动布局，测量和落点都不受影响 */
 .lib-mst.away{visibility:hidden;pointer-events:none;}
@@ -24,7 +24,7 @@
   display:inline-flex;align-items:center;justify-content:center;gap:.18rem;cursor:pointer;
   border:1px solid var(--rule-2);border-radius:0;margin-left:-1px;
   background:#FFFFFF;color:var(--ink);position:relative;z-index:1;
-  font-family:var(--mono);font-size:.56rem;font-weight:900;letter-spacing:.05em;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.05em;
   transition:background .16s,border-color .16s,color .16s;
 }
 .m-chip:first-child{margin-left:0;border-radius:2px 0 0 2px;}
@@ -36,9 +36,9 @@
 }
 .m-chip.on b{opacity:.72;}
 .lib-mst .m-brush{
-  flex:none;height:30px;padding:0 .62rem;cursor:pointer;margin-left:7px;
+  flex:none;height:30px;padding:0 0.5rem;cursor:pointer;margin-left:0.5rem;
   border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:#FFFFFF;
-  font-family:var(--mono);font-size:.56rem;font-weight:900;letter-spacing:.07em;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.07em;
   transition:transform .14s var(--spring),background .16s,color .16s;
 }
 .lib-mst .m-brush:active{transform:scale(.95);background:#FFFFFF;color:var(--ink);}
@@ -55,18 +55,18 @@
 .lib-grid{
   position:absolute;inset:0;
   overflow-y:auto;overflow-x:hidden;
-  padding:16px 14px 26px;
+  padding:16px 1rem 1.75rem;
   display:flex;flex-wrap:wrap;align-content:flex-start;
   /* 每行居中排，最后一行不满时两侧各留一半，不在右边堆出一条空白 */
   justify-content:center;
-  gap:16px 14px;
+  gap:16px 1rem;
   scrollbar-width:none;
   overscroll-behavior:contain;
   transition:opacity .26s var(--ease);
 }
 .lib-grid::-webkit-scrollbar{display:none;}
 .lib-grid.fade-out{opacity:0;pointer-events:none;}
-.lib-grid .wempty{flex:0 0 100%;color:color-mix(in srgb,var(--ink) 45%,transparent);}
+.lib-grid .wempty{flex:0 0 100%;color:var(--ink-mute);}
 /* 搜索时每次按键都会重排，此时不再重放入场，免得一直在闪 */
 .lib-grid.no-anim .spec{animation:none;}
 
@@ -103,14 +103,19 @@
   display:flex;flex-direction:column;gap:2px;
   width:100%;max-width:100%;overflow:hidden;
   text-align:center;
-  font-family:var(--mono);letter-spacing:.10em;text-transform:uppercase;
+  font-family:var(--mono);text-transform:uppercase;
+  /* 标本卡标注：块宽 56–128px 不等，字号跟着块宽走，窄块才不会把字裁掉 */
+  font-size:clamp(9px,calc(var(--w,64) * .09),11px);
+  letter-spacing:.04em;
   line-height:1.2;white-space:nowrap;
 }
-.spec .meta .spec-letter{font-size:7.5px;font-weight:900;color:color-mix(in srgb,var(--ink) 68%,transparent);}
+.spec .meta .spec-letter{font-size:inherit;font-weight:900;color:color-mix(in srgb,var(--ink) 68%,transparent);}
 .spec .meta .spec-font{
-  font-size:6px;font-weight:700;letter-spacing:.06em;
-  color:color-mix(in srgb,var(--ink) 50%,transparent);
-  overflow:hidden;text-overflow:ellipsis;
+  font-size:inherit;font-weight:700;letter-spacing:.02em;
+  color:var(--ink-mute);
+  white-space:normal;overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;
 }
 /* 每组的状态行：未学 / 学习中 / 已掌握 + 进度计数，下面压一条 2px 进度线 */
 .spec .meta .spec-state{
@@ -119,16 +124,16 @@
 }
 .spec-state .st{
   display:inline-flex;align-items:center;gap:3px;min-width:0;
-  font-size:7px;font-weight:800;
+  font-size:var(--fs-11);font-weight:800;
 }
 .spec-state .st i{
   width:5px;height:5px;border-radius:1px;flex:none;background:currentColor;
 }
 .spec-state .sn{
-  font-family:var(--mono);font-size:6.5px;font-weight:800;letter-spacing:0;
-  color:color-mix(in srgb,var(--ink) 40%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:0;
+  color:var(--ink-mute);
 }
-.spec[data-state="0"] .spec-state .st{color:color-mix(in srgb,var(--ink) 34%,transparent);}
+.spec[data-state="0"] .spec-state .st{color:var(--ink-mute);}
 .spec[data-state="0"] .spec-state .st i{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 34%,transparent);}
 .spec[data-state="1"] .spec-state .st{color:color-mix(in srgb,var(--ink) 72%,transparent);}
 .spec[data-state="1"] .spec-state .st i{background:color-mix(in srgb,var(--ink) 55%,transparent);}
@@ -176,7 +181,7 @@
 [data-style="y"] .gl{border-bottom:6px solid #3F6E73;padding-bottom:1px;}
 [data-style="z"] .gl{color:#7A3B3B;}
 
-.wempty{padding:1.6rem .8rem;text-align:center;color:color-mix(in srgb,var(--ink) 45%,transparent);font-size:.76rem;font-weight:700;}
+.wempty{padding:1.5rem 0.75rem;text-align:center;color:var(--ink-mute);font-size:var(--fs-13);font-weight:700;}
 
 /* 详情层：与字母墙同一张白纸的内页。
    左右顶到 section 的两边（.main 的水平内边距就是 .8rem），内容再按同一内边距收进来，
@@ -184,7 +189,7 @@
 .lib-detail{
   position:absolute;top:0;bottom:0;left:-.8rem;right:-.8rem;z-index:3;
   display:none;flex-direction:column;
-  padding:0 .8rem 0;
+  padding:0 0.75rem 0;
   background:var(--paper-2);
 }
 .lib-detail.show{display:flex;}
@@ -192,8 +197,8 @@
 /* 顶部条：和下面那排分类条用同一套规格——30px 高的方角发丝线块、7px 间隔。
    这一条只放本字母的分类索引和刷这组，返回交给下面标本牌左边那道折线箭头 */
 .detail-top{
-  flex:none;display:flex;align-items:center;gap:7px;
-  padding:0 0 9px;
+  flex:none;display:flex;align-items:center;gap:0.5rem;
+  padding:0 0 0.5rem;
   border-bottom:1px solid var(--rule-2);
 }
 /* 详情层顶部：本字母自己的分类索引条 + 刷这组 */
@@ -201,9 +206,9 @@
   flex:1;min-width:0;display:flex;align-items:center;gap:0;
 }
 .bulk-btn{
-  appearance:none;cursor:pointer;flex:none;height:30px;padding:0 .62rem;
+  appearance:none;cursor:pointer;flex:none;height:30px;padding:0 0.5rem;
   border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:#FFFFFF;
-  font-family:var(--mono);font-size:.56rem;font-weight:900;letter-spacing:.07em;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.07em;
   transition:transform .14s var(--spring),background .16s,color .16s;
 }
 .bulk-btn:active{transform:scale(.95);background:#FFFFFF;color:var(--ink);}
@@ -212,8 +217,8 @@
 
 /* 标本牌 + 标本标签栏 */
 .badge-wrap{
-  flex:none;display:flex;align-items:stretch;gap:14px;
-  padding:15px 0 13px;margin-bottom:14px;
+  flex:none;display:flex;align-items:stretch;gap:1rem;
+  padding:1rem 0 0.75rem;margin-bottom:1rem;
   border-bottom:1px solid var(--rule);
 }
 .badge{
@@ -243,38 +248,38 @@
 }
 .bm-row{display:grid;grid-template-columns:46px minmax(0,1fr);gap:8px;align-items:baseline;}
 .bm-k{
-  font-family:var(--mono);font-size:6.5px;font-weight:800;letter-spacing:.22em;
-  text-transform:uppercase;color:color-mix(in srgb,var(--ink) 40%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ink-mute);
 }
 .bm-v{
-  font-family:var(--mono);font-size:9px;font-weight:800;color:var(--ink);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;color:var(--ink);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .bm-bar{margin-top:4px;height:2px;background:var(--rule-2);position:relative;}
 .bm-bar i{position:absolute;left:0;top:0;bottom:0;display:block;}
 
 /* 词卡：统一的编辑版式 */
-.detail-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:22px;scrollbar-width:none;}
+.detail-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:1.5rem;scrollbar-width:none;}
 .detail-scroll::-webkit-scrollbar{display:none;}
-.w-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.w-grid{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;}
 
 .w-card{
   position:relative;overflow:hidden;cursor:pointer;
   background:#FFFFFF;
   border:1px solid var(--rule);
-  padding:11px 12px 10px;
+  padding:0.75rem 12px 0.75rem;
   min-height:142px;
   display:flex;flex-direction:column;
   opacity:0;
 }
 .w-card.in{animation:wcIn .46s cubic-bezier(.34,1.3,.64,1) both;}
 @keyframes wcIn{from{opacity:0;transform:translateY(14px) scale(.965);}to{opacity:1;transform:none;}}
-.w-card.lead{grid-column:span 2;padding:13px 16px 12px;min-height:172px;}
+.w-card.lead{grid-column:span 2;padding:0.75rem 16px 12px;min-height:172px;}
 
 .w-top{
   display:flex;justify-content:space-between;gap:8px;
-  font-family:var(--mono);font-size:6.5px;font-weight:800;letter-spacing:.2em;
-  text-transform:uppercase;color:color-mix(in srgb,var(--ink) 50%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ink-mute);
 }
 .w-word{
   font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.08;
@@ -282,40 +287,42 @@
   word-break:break-word;
 }
 .w-card.lead .w-word{
-  display:flex;align-items:flex-start;gap:9px;
+  display:flex;align-items:flex-start;gap:0.5rem;
   font-size:clamp(30px,8.6vw,40px);line-height:.95;letter-spacing:-.03em;
-  margin-top:11px;
+  margin-top:0.75rem;
 }
 .w-cap{
   flex:none;font-family:var(--serif);font-size:46px;font-weight:700;line-height:.8;
   color:var(--ink);transform:translateY(2px);
 }
 .w-ipa{
-  font-family:var(--mono);font-size:7px;font-weight:700;color:color-mix(in srgb,var(--ink) 45%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:700;color:var(--ink-mute);
   margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .w-gloss{
-  font-size:10.5px;font-weight:700;line-height:1.45;margin-top:6px;
+  font-size:var(--fs-11);font-weight:700;line-height:1.45;margin-top:6px;
   padding-left:8px;border-left:2px solid var(--rule-2);
   color:color-mix(in srgb,var(--ink) 78%,transparent);
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
 }
 .w-foot{
-  margin-top:auto;padding-top:7px;border-top:1px solid var(--rule);
+  margin-top:auto;padding-top:0.5rem;border-top:1px solid var(--rule);
   display:flex;align-items:center;justify-content:space-between;gap:6px;
 }
 .w-mst{
   display:inline-flex;align-items:center;gap:4px;
-  font-family:var(--mono);font-size:6.5px;font-weight:800;letter-spacing:.1em;
-  color:color-mix(in srgb,var(--ink) 55%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.1em;
+  line-height:var(--lh-11);
+  color:var(--ink-mute);
 }
 .w-mst i{width:6px;height:6px;background:currentColor;display:block;}
-.w-mst.m0{color:#8A8378;}
-.w-mst.m1{color:#9A7B34;}
+.w-mst.m0{color:#756E64;}
+.w-mst.m1{color:#86661F;}
 .w-mst.m2{color:#4C6B52;}
 .w-chk{
-  font-family:var(--mono);font-size:6.5px;font-weight:800;letter-spacing:.1em;
-  color:color-mix(in srgb,var(--ink) 35%,transparent);
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.1em;
+  line-height:var(--lh-11);
+  color:var(--ink-mute);
 }
 
 /* 飞行体只搬字形本体：透明底，不再画一个方块跟着变 */

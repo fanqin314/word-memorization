@@ -191,6 +191,27 @@ function renderRoots(){
       }
     });
 
+    /* 列表里每个词族的展开 / 收起，以及底部「单字词根」折叠区。
+       列表内容是整段重建的，所以委托挂在固定的 #rtList 容器上 */
+    document.getElementById('rtList').addEventListener('click', e => {
+      const head = e.target.closest('[data-toggle]');
+      if(head){
+        const key = head.getAttribute('data-toggle');
+        if(rtOpen.has(key)) rtOpen.delete(key); else rtOpen.add(key);
+        const card = head.closest('.rt-card');
+        if(card) card.classList.toggle('open', rtOpen.has(key));
+        sfxPlay('tap');
+        return;
+      }
+      const soloHead = e.target.closest('.rt-solo-head');
+      if(soloHead){
+        rtSoloOpen = !rtSoloOpen;
+        const box = soloHead.closest('.rt-solo');
+        if(box) box.classList.toggle('open', rtSoloOpen);
+        sfxPlay('tap');
+      }
+    });
+
     rtInitCanvas();
   }
 

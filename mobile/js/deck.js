@@ -477,7 +477,7 @@ function renderDeckShell(){
           '</span>' +
           '<svg class="scope-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
         '</button>' +
-        '<span class="deck-pos">第 <b id="deckPos">1</b> / <b id="deckTotal">' + (deckExam ? examRun.items.length : queue.length) + '</b> 张</span>' +
+        '<span class="deck-pos"><b id="deckPos">1</b><i aria-hidden="true">/</i><b id="deckTotal">' + (deckExam ? examRun.items.length : queue.length) + '</b></span>' +
         '<span class="deck-tools">' +
         (deckScoped || deckExam ? '<button class="undo-btn" id="scopeExitBtn" type="button" aria-label="退出当前牌组">退出</button>' : '') +
         '<button class="undo-btn icon" id="undoBtn" type="button" aria-label="撤回上一张" title="撤回上一张" hidden>' +
