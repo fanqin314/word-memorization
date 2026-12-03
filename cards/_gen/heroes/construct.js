@@ -2,8 +2,8 @@
 /* 眉头装饰场景：construct —— 三级台阶由下往上被"画"出来，最后一块砖落下定格。 */
 module.exports = {
   css: `
-.hero-construct{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
-.hero-construct svg{position:absolute;left:4%;bottom:8px;width:clamp(190px,30vw,320px);height:auto;display:block;}
+.hero-construct{position:absolute;left:4%;bottom:8px;width:clamp(190px,30vw,320px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-construct svg{display:block;width:100%;height:auto;}
 .hero-construct .hc-ground{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;opacity:.14;}
 .hero-construct .hc-stair{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.2;stroke-dasharray:340;stroke-dashoffset:340;animation:hcDraw 2.4s cubic-bezier(.4,0,.2,1) .1s forwards;}
 .hero-construct .hc-plumb{fill:none;stroke:currentColor;stroke-width:1;stroke-dasharray:3 5;opacity:.14;}

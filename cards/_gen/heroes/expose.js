@@ -2,8 +2,8 @@
 /* 眉头装饰场景：expose —— 一个框代表"本来藏着"，光斑在框内缓慢移动，经过处被点亮。 */
 module.exports = {
   css: `
-.hero-expose{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
-.hero-expose svg{position:absolute;right:3%;bottom:7%;width:clamp(140px,18vw,210px);height:auto;display:block;}
+.hero-expose{position:absolute;right:3%;bottom:7%;width:clamp(140px,18vw,210px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-expose svg{display:block;width:100%;height:auto;}
 .hero-expose .he-frame{fill:none;stroke:currentColor;stroke-width:1.4;opacity:.18;}
 .hero-expose .he-inner{fill:none;stroke:currentColor;stroke-width:1;stroke-dasharray:3 6;opacity:.13;}
 .hero-expose .he-block{fill:currentColor;fill-opacity:.11;}

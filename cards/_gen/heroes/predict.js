@@ -2,8 +2,8 @@
 /* 眉头装饰场景：predict —— 时间虚线：左侧实心已发生，右侧空心未发生，喇叭把话送到最远一点。 */
 module.exports = {
   css: `
-.hero-predict{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
-.hero-predict svg{position:absolute;left:0;bottom:6px;width:100%;height:auto;display:block;}
+.hero-predict{position:absolute;left:0;right:0;bottom:6px;z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-predict svg{display:block;width:100%;height:auto;}
 .hero-predict .hp-line{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:11 9;opacity:.17;animation:hpFlow 14s linear infinite;}
 .hero-predict .hp-dot{fill:currentColor;opacity:.2;}
 .hero-predict .hp-ring{fill:none;stroke:currentColor;stroke-width:1.3;stroke-dasharray:3 4;opacity:.2;}
