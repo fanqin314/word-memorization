@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>construct · 建造 · 构筑 · 构思</title>
+
+<link rel="stylesheet" href="file:///D:/apt/%E8%8B%B1%E8%AF%AD%E5%8D%95%E8%AF%8D/card-base.css">
+
+<style>
+/* ==========================================================================
+   construct —— 由 _gen/build.js 生成（theme: skin:拱券合拢）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：拱券合拢 —— hero:paper / font:serif / motif:blueprint */
+:root{
+  --paper:#F5EFE6;
+  --paper-2:#E7DCCB;
+  --cb-accent:#A44B2F;
+  --cb-accent-soft:#F2DCD2;
+  --cb-2:#4A5F6E;
+  --cb-2-soft:#DCE3E8;
+  --cb-3:#7A7B45;
+  --cb-3-soft:#E8E8D2;
+  --ink:#1E1714;
+  --deep:#3A2419;
+  --cb-deep:#3A2419;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:left;
+  --hero-justify:flex-start;
+  --word-size:104px;
+  --word-size-sm:50px;
+  --hero-bg:radial-gradient(58% 76% at 100% 100%,rgba(164,75,47,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(164,75,47,0.06) 0%,transparent 72%),#F5EFE6;
+  --hero-ink:#1E1714;
+  --hero-word:#1E1714;
+  --word-shadow:#A44B2F;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#A44B2F;z-index:3;pointer-events:none;}.hero::after{content:"筑";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(30,23,20,0.07);pointer-events:none;z-index:1;}
+.hero .ipa-anim,.hero .spell-hint{color:#1E1714;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(30,23,20,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,23,20,0.05) 1px,transparent 1px),linear-gradient(rgba(164,75,47,0.1) 1px,transparent 1px),linear-gradient(90deg,rgba(164,75,47,0.1) 1px,transparent 1px);background-size:24px 24px,24px 24px,120px 120px,120px 120px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-construct{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-construct svg{position:absolute;left:4%;bottom:8px;width:clamp(190px,30vw,320px);height:auto;display:block;}
+.hero-construct .hc-ground{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;opacity:.14;}
+.hero-construct .hc-stair{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.2;stroke-dasharray:340;stroke-dashoffset:340;animation:hcDraw 2.4s cubic-bezier(.4,0,.2,1) .1s forwards;}
+.hero-construct .hc-plumb{fill:none;stroke:currentColor;stroke-width:1;stroke-dasharray:3 5;opacity:.14;}
+.hero-construct .hc-tick{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;opacity:.14;}
+.hero-construct .hc-brick{fill:currentColor;fill-opacity:.16;stroke:currentColor;stroke-opacity:.22;stroke-width:1.2;opacity:0;animation:hcDrop .55s cubic-bezier(.34,1.56,.64,1) 1.85s forwards;}
+@keyframes hcDraw{to{stroke-dashoffset:0;}}
+@keyframes hcDrop{
+  0%{opacity:0;transform:translateY(-38px);}
+  60%{opacity:1;}
+  100%{opacity:1;transform:translateY(0);}
+}
+@media (max-width:640px){.hero-construct svg{left:2%;bottom:4px;}}
+@media (prefers-reduced-motion:reduce){
+  .hero-construct .hc-stair{animation:none;stroke-dashoffset:0;}
+  .hero-construct .hc-brick{animation:none;opacity:1;}
+}
+</style>
+<style>
+body{overflow-x:hidden}
+.word-anim .letter{opacity:1!important;animation:none!important;}
+.body-wrap{display:none!important}
+.page{transform:scale(1.5);transform-origin:0 0;margin:0!important}
+.progress-bar{display:none!important}
+.hc-stair{stroke-dashoffset:0!important;animation:none!important}
+.hc-brick{opacity:1!important;animation:none!important;transform:none!important}
+.hs-swing{transform:rotate(2deg)!important;animation:none!important}
+.hi-scan{animation:none!important;transform:translateY(78px)!important;opacity:.22!important}
+.he-spot{animation:none!important;transform:translateX(16px)!important}
+.hp-ripple{animation:none!important;opacity:.16!important}
+</style></head>
+
+<body data-word="construct">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-construct" aria-hidden="true">
+      <svg viewBox="0 0 320 170" role="presentation">
+        <path class="hc-ground" d="M8 158H312"/>
+        <path class="hc-stair" d="M24 158H104V110H184V62H264"/>
+        <path class="hc-plumb" d="M225 14V42"/>
+        <path class="hc-tick" d="M24 152v12M104 152v12M184 152v12M264 152v12"/>
+        <path class="hc-tick" d="M96 118h-8M176 70h-8"/>
+        <rect class="hc-brick" x="208" y="44" width="34" height="18" rx="2"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="construct"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">s</span><span class="letter l5">t</span><span class="letter l6">r</span><span class="letter l7">u</span><span class="letter l8">c</span><span class="letter l9">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /kənˈstrʌkt/ &nbsp;·&nbsp; 美 /kənˈstrʌkt/</div>
+        <div class="pos-anim">v. · n.</div>
+      </div>
+      <div class="spell-hint">construct &nbsp; 建造 · 构筑 · 构思</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">struct / stru</span>（拉丁 struere＝堆起、建造）&nbsp;→&nbsp; "con-（一起）+ struct（堆建）→ 把材料一件件垒到一起" → <b>建造</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">construct</div><div class="p">/kənˈstrʌkt/</div><div class="m">建造；构筑；构思</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">construction</div><div class="p">/kənˈstrʌkʃn/</div><div class="m">建造；建筑物</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">constructive</div><div class="p">/kənˈstrʌktɪv/</div><div class="m">建设性的；有益的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">constructor</div><div class="p">/kənˈstrʌktə/</div><div class="m">建造者；构造函数</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">reconstruct</div><div class="p">/ˌriːkənˈstrʌkt/</div><div class="m">重建；重构</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">structure</div><div class="p">/ˈstrʌktʃə/</div><div class="m">结构；构造（同源：堆建之物）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">instruct</div><div class="p">/ɪnˈstrʌkt/</div><div class="m">指导；教授（同源：在心里搭起）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">destroy</div><div class="p">/dɪˈstrɔɪ/</div><div class="m">毁坏（同源：de- 反向 + 堆建）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">construct</span> = 三级砖阶一级级码上去，吊钩把最后一块砖送到最高一级，落点先画好虚线框。</p>
+          <p class="ic-sub">con-（一起）+ struct（堆建）→ 砖一块块拼合才立得住：建造、构筑，也指把论点搭起来。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path d="M48 232H248" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <g class="sc-pop">
+            <rect x="56" y="196" width="182" height="36" rx="5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+            <path d="M56 214h182M98 196v18M140 196v18M182 196v18M76 214v18M118 214v18M160 214v18M202 214v18" stroke="var(--sc-line)" stroke-width="1.8" opacity=".45"/>
+          </g>
+          <g class="sc-pop" style="animation-delay:-.3s">
+            <rect x="116" y="160" width="122" height="36" rx="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+            <path d="M116 178h122M146 160v18M178 160v18M210 160v18M132 178v18M164 178v18M196 178v18M228 178v18" stroke="var(--sc-line)" stroke-width="1.8" opacity=".45"/>
+          </g>
+          <g class="sc-pop" style="animation-delay:-.6s">
+            <rect x="176" y="124" width="62" height="36" rx="5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+            <path d="M176 142h62M208 124v18M192 142v18M224 142v18" stroke="var(--sc-line)" stroke-width="1.8" opacity=".45"/>
+          </g>
+          <rect x="304" y="34" width="10" height="120" rx="4" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path d="M296 154h26" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M309 42H206" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M309 56L272 42" stroke="var(--sc-line)" stroke-width="2.2" opacity=".55"/>
+          <path d="M206 42V72" stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M206 72v8M206 80c0 9-13 9-13 1" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round"/>
+          <g class="sc-float">
+            <rect x="178" y="86" width="54" height="22" rx="4" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+            <path d="M205 86v22" stroke="var(--sc-line)" stroke-width="2" opacity=".45"/>
+          </g>
+          <rect x="176" y="110" width="58" height="14" rx="3" fill="none" stroke="var(--cb-accent)" stroke-width="2.5" stroke-dasharray="5 6"/>
+          <path class="sc-link" d="M68 62L60 190"/>
+          <g class="sc-label"><rect x="44.5" y="39" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="54" text-anchor="middle">堆起来</text></g>
+          <path class="sc-link" d="M262 228L242 208"/>
+          <g class="sc-label"><rect x="260" y="225" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="280" y="240" text-anchor="middle">拼合</text></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">construct a bridge</div><div class="meaning">建造桥梁</div></div>
+        <div class="collo"><div class="pattern">construct a theory</div><div class="meaning">构建理论</div></div>
+        <div class="collo"><div class="pattern">under construction</div><div class="meaning">正在施工</div></div>
+        <div class="collo"><div class="pattern">a construction site</div><div class="meaning">建筑工地</div></div>
+        <div class="collo"><div class="pattern">a constructive suggestion</div><div class="meaning">建设性的建议</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 考研 · 阅读</div>
+          <p class="en">Researchers <em class="hl">construct</em>ed a simple model to explain the data.</p>
+          <p class="cn">研究者构建了一个简单模型来解释这些数据。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 四级 · 翻译</div>
+          <p class="en">It took three years to <em class="hl">construct</em> the new library.</p>
+          <p class="cn">建成这座新图书馆花了三年时间。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 六级 · 写作</div>
+          <p class="en">Students should learn to <em class="hl">construct</em> clear arguments of their own.</p>
+          <p class="cn">学生应当学会构建自己清晰的论证。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 雅思 · 阅读</div>
+          <p class="en">The bridge was <em class="hl">construct</em>ed entirely of local stone.</p>
+          <p class="cn">这座桥完全用当地的石料建造。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          construct 是 con- + struct，中间是 -stru-，不要写成 constract。<br>
+          <span class="wrong">constract</span> → <span class="right">construct</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">发音</span>
+          作动词重音在第二音节 /kənˈstrʌkt/；作名词读 /ˈkɒnstrʌkt/，重音在前。<br>
+          <span class="wrong">/ˈkənstrʌkt/（动词）</span> → <span class="right">/kənˈstrʌkt/</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          construct 是及物动词，后面直接跟宾语，不说 construct up。<br>
+          <span class="wrong">construct up a bridge</span> → <span class="right">construct a bridge</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>construct</td><td>按图纸、按结构把整体搭起来</td><td class="chant">construct a bridge</td></tr>
+          <tr><td>build</td><td>最通用，具体抽象都能用</td><td class="chant">build a house</td></tr>
+          <tr><td>erect</td><td>竖立起高耸的建筑或标杆</td><td class="chant">erect a tower</td></tr>
+          <tr><td>establish</td><td>建立机构、制度、关系</td><td class="chant">establish a company</td></tr>
+          <tr><td>assemble</td><td>把零件组装成成品</td><td class="chant">assemble a machine</td></tr>
+          <tr><td>create</td><td>创造出原本没有的东西</td><td class="chant">create a style</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：盖楼说 build，依图搭建 construct，立起高塔 erect，装好零件 assemble。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Researchers <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onstruct</span>ed a simple model to explain the data.</p>
+          <p class="fill-hint">提示：<b>过去式由 -ed 给出，填原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">It took three years to <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onstruct</span> the new library.</p>
+          <p class="fill-hint">提示：<b>take time to do sth</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Students should learn to <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onstruct</span> clear arguments.</p>
+          <p class="fill-hint">提示：<b>learn to 后接原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The new gym is still under <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onstruction</span>.</p>
+          <p class="fill-hint">提示：<b>名词：施工</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Her advice was honest and <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onstructive</span>.</p>
+          <p class="fill-hint">提示：<b>形容词：建设性的</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>construct</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Good writers construct their arguments stone by stone."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 construct 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 construct / build / erect</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 struct 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述拱券合拢、自己站稳的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="file:///D:/apt/%E8%8B%B1%E8%AF%AD%E5%8D%95%E8%AF%8D/card-base.js"></script>
+
+</body>
+</html>
