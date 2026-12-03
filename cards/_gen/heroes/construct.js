@@ -15,7 +15,7 @@ module.exports = {
   60%{opacity:1;}
   100%{opacity:1;transform:translateY(0);}
 }
-@media (max-width:640px){.hero-construct{left:3%;bottom:2px;width:clamp(150px,44vw,220px);}}
+@media (max-width:640px){.hero-construct{left:3%;bottom:12px;width:clamp(150px,44vw,220px);}}
 @media (prefers-reduced-motion:reduce){
   .hero-construct .hc-stair{animation:none;stroke-dashoffset:0;}
   .hero-construct .hc-brick{animation:none;opacity:1;}
