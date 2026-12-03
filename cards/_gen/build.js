@@ -21,6 +21,7 @@ const GEN = __dirname;
 const ROOT = path.resolve(GEN, '..', '..');
 const WORDS = path.join(GEN, 'words');
 const THEMES = path.join(GEN, 'themes');
+const HEROES = path.join(GEN, 'heroes');
 const startedAt = Date.now();
 
 /* ---------------- 小工具 ---------------- */
@@ -55,6 +56,20 @@ function renderSVG(scene) {
   return '      ' + renderScene(scene).replace(/\n/g, '\n      ');
 }
 
+/* ---------------- 眉头装饰场景库 ---------------- */
+/* heroes/<word>.js 形如 { css:'…', html:'…' }；有则注入，没有就什么都不加。 */
+function loadHero(word) {
+  const file = path.join(HEROES, word + '.js');
+  if (!fs.existsSync(file)) return null;
+  const mod = require(file);
+  if (!mod || typeof mod.html !== 'string' || !mod.html.trim()) die(`heroes/${word}.js 缺少 html 字段`);
+  const html = mod.html.trim();
+  return {
+    css: typeof mod.css === 'string' ? mod.css.trim() : '',
+    html
+  };
+}
+
 /* ---------------- 主渲染 ---------------- */
 function render(data) {
   const w = must(data, 'word');
@@ -84,9 +99,11 @@ function render(data) {
   const fills = arr(data, 'fills', 5, 5);
   const review = arr(data, 'review', 4, 4);
 
+  const hero = loadHero(w);
   const css = fs.readFileSync(path.join(THEMES, '_hero.css'), 'utf8').trim()
     + '\n\n'
-    + skinCss;
+    + skinCss
+    + (hero && hero.css ? '\n\n' + hero.css : '');
 
   const famCards = family.map(f => `          <div class="fam-card"><div class="pos">${esc(f.pos)}</div><div class="w">${esc(f.w)}</div><div class="p">${esc(f.p || '')}</div><div class="m">${esc(f.m)}</div></div>`).join('\n');
 
@@ -148,7 +165,7 @@ ${css}
 <article class="page">
 
   <section class="hero">
-    <div class="hero-inner">
+${hero ? hero.html + '\n' : ''}    <div class="hero-inner">
       <div class="word-row">
         <span class="word-anim" aria-label="${esc(w)}">${letters(w)}</span>
         <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
