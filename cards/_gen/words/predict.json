@@ -33,8 +33,8 @@
   "scene": {
     "main": "一束白光射进棱镜，出射口分出几道早已排好的色带，结果在光里提前显形",
     "sub": "pre-（在前）+ dict（说）→ 还没发生就先说出来：预测、预言。",
-    "template": "prism",
-    "labels": ["一束白光", "结果分明"]
+    "template": "predict",
+    "labels": ["预言", "尚未发生"]
   },
   "collocations": [
     { "pattern": "predict the outcome", "meaning": "预测结果" },

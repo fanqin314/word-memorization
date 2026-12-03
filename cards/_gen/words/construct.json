@@ -33,8 +33,8 @@
   "scene": {
     "main": "拱券两侧的石头一块块垒上去，最后在顶端合拢，谁也没托谁，整座桥自己站稳",
     "sub": "con-（一起）+ struct（堆建）→ 材料合成一个整体：建造、构筑，也指把论点搭起来。",
-    "template": "arch",
-    "labels": ["一块块垒", "架起"]
+    "template": "construct",
+    "labels": ["堆起来", "拼合"]
   },
   "collocations": [
     { "pattern": "construct a bridge", "meaning": "建造桥梁" },

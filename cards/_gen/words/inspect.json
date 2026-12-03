@@ -33,8 +33,8 @@
   "scene": {
     "main": "放大镜压在钢尺上，一颗小螺丝被一格一格扫过，每个角落都要看清",
     "sub": "in-（向内）+ spect（看）→ 视线钻进细处：检查、视察。",
-    "template": "magnify",
-    "labels": ["细节", "逐一核对"]
+    "template": "inspect",
+    "labels": ["逐格查看", "细看"]
   },
   "collocations": [
     { "pattern": "inspect the goods", "meaning": "检验货物" },

@@ -33,8 +33,8 @@
   "scene": {
     "main": "整面墙是一张格子网，每个格子都亮着同一个记号，灯光一开，哪一处都藏不住",
     "sub": "ex-（向外）+ pos（放）→ 把东西摆到明处：暴露、揭露，也指让人直接接触到。",
-    "template": "everywhere",
-    "labels": ["无处可藏", "全露"]
+    "template": "expose",
+    "labels": ["摆到明处", "藏不住"]
   },
   "collocations": [
     { "pattern": "expose sb to sth", "meaning": "使某人接触（危险、文化等）" },

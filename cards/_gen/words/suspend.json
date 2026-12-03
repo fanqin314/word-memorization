@@ -33,8 +33,8 @@
   "scene": {
     "main": "吊桥的桥面全靠一根主缆吊着，脚下是空的，车流暂时停在桥头等风停",
     "sub": "sus-（在下）+ pend（挂）→ 挂在半空不着地：悬挂；挂而不办，就是暂停、停职。",
-    "template": "bridge",
-    "labels": ["吊在半空", "暂挂"]
+    "template": "suspend",
+    "labels": ["悬空", "暂挂"]
   },
   "collocations": [
     { "pattern": "suspend operations", "meaning": "暂停运营" },
