@@ -1,11 +1,10 @@
 ﻿const fs=require('fs'),path=require('path');
 const root='D:/apt/英语单词';
 const inject=`<style>
-body{overflow-x:hidden}
 .word-anim .letter{opacity:1!important;animation:none!important;}
 .body-wrap{display:none!important}
-.page{transform:scale(1.5);transform-origin:0 0;margin:0!important}
 .progress-bar{display:none!important}
+.page{margin-top:0!important;margin-bottom:0!important}
 .hc-stair{stroke-dashoffset:0!important;animation:none!important}
 .hc-brick{opacity:1!important;animation:none!important;transform:none!important}
 .hs-swing{transform:rotate(2deg)!important;animation:none!important}
@@ -20,4 +19,4 @@ for (const [w,p] of Object.entries({predict:'cards/p/predict.html',inspect:'card
      .replace('</head>',inject+'</head>');
   fs.writeFileSync(path.join(root,'_shot',w+'_zoom.html'),h,'utf8');
 }
-console.log('zoom ok');
+console.log('zoom v2 ok');
