@@ -2,7 +2,7 @@
 /* 眉头装饰场景：inspect —— 3×3 方格，一道扫描线自上而下，格子依次被点亮。 */
 module.exports = {
   css: `
-.hero-inspect{position:absolute;left:4%;top:12%;width:clamp(100px,15vw,158px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-inspect{position:absolute;left:3%;top:9%;width:clamp(108px,16vw,168px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
 .hero-inspect svg{display:block;width:100%;height:auto;}
 .hero-inspect .hi-cell{fill:none;stroke:currentColor;stroke-width:1;opacity:.14;animation:hiGlow 4s linear infinite;}
 .hero-inspect .hi-c1{animation-delay:0s;}

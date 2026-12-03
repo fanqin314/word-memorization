@@ -193,7 +193,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 @keyframes skDriftX{to{background-position:56px 0;}}
 
 
-.hero-construct{position:absolute;left:4%;bottom:8px;width:clamp(190px,30vw,320px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-construct{position:absolute;left:4%;bottom:6px;width:clamp(190px,28vw,300px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
 .hero-construct svg{display:block;width:100%;height:auto;}
 .hero-construct .hc-ground{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;opacity:.14;}
 .hero-construct .hc-stair{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.2;stroke-dasharray:340;stroke-dashoffset:340;animation:hcDraw 2.4s cubic-bezier(.4,0,.2,1) .1s forwards;}
@@ -222,13 +222,13 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 
   <section class="hero">
     <div class="hero-construct" aria-hidden="true">
-      <svg viewBox="0 0 320 170" role="presentation">
-        <path class="hc-ground" d="M8 158H312"/>
-        <path class="hc-stair" d="M24 158H104V110H184V62H264"/>
-        <path class="hc-plumb" d="M225 14V42"/>
-        <path class="hc-tick" d="M24 152v12M104 152v12M184 152v12M264 152v12"/>
-        <path class="hc-tick" d="M96 118h-8M176 70h-8"/>
-        <rect class="hc-brick" x="208" y="44" width="34" height="18" rx="2"/>
+      <svg viewBox="0 0 320 92" role="presentation">
+        <path class="hc-ground" d="M8 80H312"/>
+        <path class="hc-stair" d="M20 80H100V56H180V32H260"/>
+        <path class="hc-plumb" d="M222 2V12"/>
+        <path class="hc-tick" d="M20 74v12M100 74v12M180 74v12M260 74v12"/>
+        <path class="hc-tick" d="M194 44h-9M114 68h-9"/>
+        <rect class="hc-brick" x="204" y="14" width="36" height="18" rx="2"/>
       </svg>
     </div>
     <div class="hero-inner">

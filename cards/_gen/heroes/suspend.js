@@ -2,7 +2,7 @@
 /* 眉头装饰场景：suspend —— 横梁 + 垂线 + 方块，方块绕悬点极慢摆动。 */
 module.exports = {
   css: `
-.hero-suspend{position:absolute;right:6%;top:14px;width:clamp(78px,10vw,130px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
+.hero-suspend{position:absolute;right:6%;top:14px;width:clamp(90px,13vw,140px);z-index:0;pointer-events:none;color:var(--hero-ink,var(--ink));}
 .hero-suspend svg{display:block;width:100%;height:auto;}
 .hero-suspend .hs-beam{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;opacity:.18;}
 .hero-suspend .hs-pivot{fill:currentColor;opacity:.22;}
