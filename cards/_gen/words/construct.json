@@ -1,0 +1,113 @@
+{
+  "word": "construct",
+  "ipaUK": "kənˈstrʌkt",
+  "ipaUS": "kənˈstrʌkt",
+  "pos": "v. · n.",
+  "gloss": "建造 · 构筑 · 构思",
+  "skin": {
+    "name": "拱券合拢", "hero": "paper", "font": "serif", "motif": "blueprint",
+    "align": "left", "watermark": "筑", "wordSize": 104,
+    "palette": {
+      "paper": "#F5EFE6", "paper2": "#E7DCCB",
+      "accent": "#A44B2F", "accentSoft": "#F2DCD2",
+      "c2": "#4A5F6E", "c2Soft": "#DCE3E8",
+      "c3": "#7A7B45", "c3Soft": "#E8E8D2",
+      "ink": "#1E1714", "deep": "#3A2419"
+    }
+  },
+  "root": {
+    "stem": "struct / stru",
+    "origin": "拉丁 struere＝堆起、建造",
+    "sense": "con-（一起）+ struct（堆建）→ 把材料一件件垒到一起"
+  },
+  "family": [
+    { "pos": "v.", "w": "construct", "p": "/kənˈstrʌkt/", "m": "建造；构筑；构思" },
+    { "pos": "n.", "w": "construction", "p": "/kənˈstrʌkʃn/", "m": "建造；建筑物" },
+    { "pos": "adj.", "w": "constructive", "p": "/kənˈstrʌktɪv/", "m": "建设性的；有益的" },
+    { "pos": "n.", "w": "constructor", "p": "/kənˈstrʌktə/", "m": "建造者；构造函数" },
+    { "pos": "v.", "w": "reconstruct", "p": "/ˌriːkənˈstrʌkt/", "m": "重建；重构" },
+    { "pos": "n.", "w": "structure", "p": "/ˈstrʌktʃə/", "m": "结构；构造（同源：堆建之物）" },
+    { "pos": "v.", "w": "instruct", "p": "/ɪnˈstrʌkt/", "m": "指导；教授（同源：在心里搭起）" },
+    { "pos": "v.", "w": "destroy", "p": "/dɪˈstrɔɪ/", "m": "毁坏（同源：de- 反向 + 堆建）" }
+  ],
+  "scene": {
+    "main": "拱券两侧的石头一块块垒上去，最后在顶端合拢，谁也没托谁，整座桥自己站稳",
+    "sub": "con-（一起）+ struct（堆建）→ 材料合成一个整体：建造、构筑，也指把论点搭起来。",
+    "template": "arch",
+    "labels": ["一块块垒", "架起"]
+  },
+  "collocations": [
+    { "pattern": "construct a bridge", "meaning": "建造桥梁" },
+    { "pattern": "construct a theory", "meaning": "构建理论" },
+    { "pattern": "under construction", "meaning": "正在施工" },
+    { "pattern": "a construction site", "meaning": "建筑工地" },
+    { "pattern": "a constructive suggestion", "meaning": "建设性的建议" }
+  ],
+  "examples": [
+    {
+      "src": "2021 考研 · 阅读",
+      "en": "Researchers {{w}}ed a simple model to explain the data.",
+      "cn": "研究者构建了一个简单模型来解释这些数据。"
+    },
+    {
+      "src": "2019 四级 · 翻译",
+      "en": "It took three years to {{w}} the new library.",
+      "cn": "建成这座新图书馆花了三年时间。"
+    },
+    {
+      "src": "2022 六级 · 写作",
+      "en": "Students should learn to {{w}} clear arguments of their own.",
+      "cn": "学生应当学会构建自己清晰的论证。"
+    },
+    {
+      "src": "2020 雅思 · 阅读",
+      "en": "The bridge was {{w}}ed entirely of local stone.",
+      "cn": "这座桥完全用当地的石料建造。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "construct 是 con- + struct，中间是 -stru-，不要写成 constract。",
+      "wrong": "constract",
+      "right": "construct"
+    },
+    {
+      "tip": "发音",
+      "text": "作动词重音在第二音节 /kənˈstrʌkt/；作名词读 /ˈkɒnstrʌkt/，重音在前。",
+      "wrong": "/ˈkənstrʌkt/（动词）",
+      "right": "/kənˈstrʌkt/"
+    },
+    {
+      "tip": "搭配",
+      "text": "construct 是及物动词，后面直接跟宾语，不说 construct up。",
+      "wrong": "construct up a bridge",
+      "right": "construct a bridge"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["construct", "按图纸、按结构把整体搭起来", "construct a bridge"],
+      ["build", "最通用，具体抽象都能用", "build a house"],
+      ["erect", "竖立起高耸的建筑或标杆", "erect a tower"],
+      ["establish", "建立机构、制度、关系", "establish a company"],
+      ["assemble", "把零件组装成成品", "assemble a machine"],
+      ["create", "创造出原本没有的东西", "create a style"]
+    ],
+    "chant": "盖楼说 build，依图搭建 construct，立起高塔 erect，装好零件 assemble。"
+  },
+  "fills": [
+    { "sentence": "Researchers ___ed a simple model to explain the data.", "answer": "construct", "hint": "过去式由 -ed 给出，填原形" },
+    { "sentence": "It took three years to ___ the new library.", "answer": "construct", "hint": "take time to do sth" },
+    { "sentence": "Students should learn to ___ clear arguments.", "answer": "construct", "hint": "learn to 后接原形" },
+    { "sentence": "The new gym is still under ___.", "answer": "construction", "hint": "名词：施工" },
+    { "sentence": "Her advice was honest and ___.", "answer": "constructive", "hint": "形容词：建设性的" }
+  ],
+  "review": [
+    "说出 construct 的 3 个搭配",
+    "区分 construct / build / erect",
+    "默写 struct 词族 8 个词",
+    "遮住释义，复述拱券合拢、自己站稳的画面"
+  ],
+  "writeSample": "Good writers construct their arguments stone by stone."
+}

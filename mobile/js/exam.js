@@ -70,7 +70,16 @@ function examChrome(on){
   const app = document.querySelector('.app');
   if(app) app.classList.toggle('exam-run', on);
 }
+/* 进题前题库列表滚到哪：返回时滚回原位，不从第一条重新看起 */
+let examListScroll = 0;
+/* 刚点进去的那一项：返回时闪一下，让人知道自己落在哪一行 */
+let examLastEntry = '';
 function examEnterRun(){
+  /* 只在自己还没进题时记录：答题页内部再进一轮，不能拿答题页的滚动位置覆盖它 */
+  if(!examInRun){
+    const main = document.querySelector('.main');
+    if(main) examListScroll = main.scrollTop || 0;
+  }
   examInRun = true;
   examChrome(true);
   sfxPlay('panelOpen');
@@ -79,10 +88,30 @@ function examEnterRun(){
   examRun.flipped = false;
   if(!history.state || !history.state.examRun) history.pushState({examRun:1}, '');
 }
+/* 列表重建后画面会跳回顶部，这里把它送回进题前的位置 */
+function examRestoreListScroll(){
+  const main = document.querySelector('.main');
+  if(main) main.scrollTop = examListScroll;
+}
+/* 回来时让刚才那一项闪一下阴影：滚动位置对了，但眼睛还需要一个落点 */
+function examFlashEntry(){
+  if(!examLastEntry) return;
+  const el = document.querySelector(examLastEntry);
+  if(!el) return;
+  /* 等滚动落定再亮：两者同时发生会像画面在抖 */
+  setTimeout(() => {
+    el.classList.remove('flash');
+    void el.offsetWidth;        /* 先清掉再加，动画才会重新播一遍 */
+    el.classList.add('flash');
+    setTimeout(() => el.classList.remove('flash'), 1100);
+  }, 70);
+}
 function examLeaveRun(){
   examInRun = false;
   examChrome(false);
   renderExam();
+  examRestoreListScroll();
+  examFlashEntry();
   /* 退掉自己压的那条记录；popstate 里 examInRun 已是 false，不会再多绘一次 */
   if(history.state && history.state.examRun) history.back();
 }
@@ -472,19 +501,26 @@ function examMemoRowHtml(key){
       '<span class="ex-mm-main">' +
         '<span class="ex-mm-wordline">' +
           '<span class="ex-mm-p">' + (seen ? examMemoW(m.w) : esc(examMemoMask(m.w))) + '</span>' +
-          '<span class="ex-mm-tag" role="button" tabindex="0" data-ex-mm-tag="' + key + '">' + (open ? '收句' : '看句') + '</span>' +
+          '<span class="ex-mm-tag" role="button" tabindex="0" data-ex-mm-tag="' + key + '" aria-label="' + (open ? '收起原句' : '看原句') + '" title="' + (open ? '收起原句' : '看原句') + '">' +
+            (open
+              /* 已展开：向上的折角，点一下收回去 */
+              ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>'
+              /* 未展开：三行文字，表示这里能看整句 */
+              : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14"/><path d="M5 12h14"/><path d="M5 17h8"/></svg>') +
+          '</span>' +
         '</span>' +
         '<span class="ex-mm-meta">' +
           '<span class="ex-mm-cue">' + esc(m.cue) + '</span>' +
           '<span class="ex-mm-zh">' + examMemoZh(m.zh) + '</span>' +
         '</span>' +
+        /* 原句跟在词条下面一起长高，不再浮在下一行上面 */
+        (open ? '<span class="ex-mm-detail">' +
+          (stem ? '<span class="ex-mm-detail-k">原句</span>' +
+            '<span class="ex-mm-stem">' + stem + '</span>' : '') +
+          (zh ? '<span class="ex-mm-detail-k">译文</span>' +
+            '<span class="ex-mm-trans">' + esc(zh) + '</span>' : '') +
+        '</span>' : '') +
       '</span>' +
-      (open ? '<span class="ex-mm-detail">' +
-        (stem ? '<span class="ex-mm-detail-k">原句</span>' +
-          '<span class="ex-mm-stem">' + stem + '</span>' : '') +
-        (zh ? '<span class="ex-mm-detail-k">译文</span>' +
-          '<span class="ex-mm-trans">' + esc(zh) + '</span>' : '') +
-      '</span>' : '') +
     '</button>';
 }
 /* 只换掉被点的那一行：整页重绘会让 .main 闪一下黑，手机上看着就是「一闪一闪」 */
@@ -514,7 +550,7 @@ function renderExamMemo(){
   view.classList.remove('exam-card-on');
   let html = '<div class="ex-wrap">' +
       '<div class="ex-bar ex-bar-stick">' +
-        '<button class="ex-back" type="button" data-ex-back>← 题库</button>' +
+        '<button class="ex-back" type="button" data-ex-back aria-label="返回题库" title="返回题库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>' +
         '<span class="ex-bar-mid">记忆库</span>' +
         '<span class="ex-bar-prog">' + examMemoCount() + ' 条</span>' +
       '</div>';
@@ -1224,10 +1260,42 @@ function examStartTrans(id, restart){
   renderExamTrans();
 }
 /* 切换记忆等级：保留已写内容，只撤销当前句判分 */
+/* 换档时滑块要「滑」过去：换档会整块重绘，新节点已经在终点，
+   所以先无过渡地摆回上一档，再放开过渡滑到新档，才有惯性而不是瞬移 */
+function examTransPillGeom(box, i){
+  const b = box.querySelectorAll('.ex-tr-lvb')[i];
+  return b ? {x: b.offsetLeft, w: b.offsetWidth} : null;
+}
+function examTransPillPlace(pill, g, anim){
+  if(!anim) pill.classList.add('no-anim');
+  pill.style.width = g.w + 'px';
+  pill.style.transform = 'translateX(' + g.x + 'px)';
+  if(!anim){ void pill.offsetWidth; pill.classList.remove('no-anim'); }
+}
+/* 直接对齐当前档位（首次渲染、旋转屏幕时用，不要动画） */
+function examTransPillSync(){
+  const box = document.querySelector('#view-exam .ex-tr-lv');
+  if(!box) return;
+  const pill = box.querySelector('.ex-tr-lv-pill');
+  const g = examTransPillGeom(box, Math.max(0, (examTransRun.level || 1) - 1));
+  if(pill && g) examTransPillPlace(pill, g, false);
+}
+function examTransPillSlide(fromLv){
+  if(!fromLv || fromLv === examTransRun.level) return;
+  const box = document.querySelector('#view-exam .ex-tr-lv');
+  if(!box) return;
+  const pill = box.querySelector('.ex-tr-lv-pill');
+  const to = examTransPillGeom(box, Math.max(0, (examTransRun.level || 1) - 1));
+  const from = examTransPillGeom(box, Math.max(0, fromLv - 1));
+  if(!pill || !to || !from) return;
+  examTransPillPlace(pill, from, false);   /* 先落回上一档 */
+  examTransPillPlace(pill, to, true);      /* 再带过渡滑过去 */
+}
 function examTransSetLevel(lv){
   lv = Number(lv);
   if(lv !== 1 && lv !== 2 && lv !== 3 && lv !== 4) return;
   if(examTransRun.level === lv) return;
+  const prevLv = examTransRun.level;
   const step = examTransRun.idx;
   examTransRun.level = lv;
   examTransRun.checked[step] = false;
@@ -1243,6 +1311,7 @@ function examTransSetLevel(lv){
   clearTimeout(examTransAutoTimer);
   examTransSave();
   renderExamTrans();
+  examTransPillSlide(prevLv);
   /* 已写过内容时把光标接回末尾，切档后可以继续写 */
   if(lv >= 2 && String(examTransFullInput(step) || '').trim()){
     const ta = document.querySelector('#view-exam .ex-tr-ta');
@@ -1352,7 +1421,9 @@ function examTransTicks(){
 /* 四档记忆等级：排序 / 全提示 / 首字母 / 回忆 */
 function examTransLevelBar(level){
   const labels = ['排序', '全提示', '首字母', '回忆'];
-  return '<div class="ex-tr-lv">' + labels.map((lab, k) => {
+  return '<div class="ex-tr-lv">' +
+    '<span class="ex-tr-lv-pill" aria-hidden="true"></span>' +
+    labels.map((lab, k) => {
     const lv = k + 1;
     return '<button class="ex-tr-lvb' + (level === lv ? ' on' : '') + '" type="button" data-ex-lv="' + lv + '">' + lab + '</button>';
   }).join('') + '</div>';
@@ -1484,7 +1555,7 @@ function renderExamTrans(){
 
   view.innerHTML = '<div class="ex-wrap ex-tr-page">' +
       '<div class="ex-bar">' +
-        '<button class="ex-back" type="button" data-ex-back>← 题库</button>' +
+        '<button class="ex-back" type="button" data-ex-back aria-label="返回题库" title="返回题库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>' +
         '<span class="ex-bar-mid">Unit ' + t.unit + ' · 汉译英</span>' +
         '<span class="ex-bar-prog">' + (step + 1) + ' / ' + n + '</span>' +
       '</div>' +
@@ -1499,6 +1570,7 @@ function renderExamTrans(){
   examTransPlayPickAnim();
   examTransHintTick();
   examTransKbSync();
+  examTransPillSync();
 }
 function examTransReveal(){
   const t = examTrans(examTransRun.id);
@@ -1698,7 +1770,7 @@ function renderExamCard(){
 
   view.innerHTML = '<div class="ex-wrap ex-run ex-cardrun' + (flipped ? ' is-flipped' : '') + '" style="--ca:' + accent + '">' +
       '<div class="ex-bar">' +
-        '<button class="ex-back" type="button" data-ex-back>← 题库</button>' +
+        '<button class="ex-back" type="button" data-ex-back aria-label="返回题库" title="返回题库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>' +
         '<span class="ex-bar-mid">' + esc(examRun.title) + '</span>' +
         '<span class="ex-bar-prog">第 <b>' + (examRun.idx + 1) + '</b> / <b>' + examRun.items.length + '</b> 张</span>' +
       '</div>' +
@@ -2014,7 +2086,7 @@ function renderExamRun(){
 
   view.innerHTML = '<div class="ex-wrap ex-run' + judgeCls + '">' +
       '<div class="ex-bar">' +
-        '<button class="ex-back" type="button" data-ex-back>← 题库</button>' +
+        '<button class="ex-back" type="button" data-ex-back aria-label="返回题库" title="返回题库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>' +
         '<span class="ex-bar-mid">' + esc(examRun.title) + '</span>' +
         '<span class="ex-bar-prog">' + (examRun.idx + 1) + ' / ' + examRun.items.length + '</span>' +
       '</div>' +
@@ -2249,6 +2321,7 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
   const t = e.target;
   if(t.closest('[data-ex-mm]')){
     e.preventDefault(); e.stopPropagation();
+    examLastEntry = '[data-ex-mm]';
     examOpenMemo();
     return;
   }
@@ -2270,27 +2343,32 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
   const grp = t.closest('[data-ex-group]');
   if(grp){
     e.preventDefault(); e.stopPropagation();
+    examLastEntry = '[data-ex-group="' + grp.dataset.exGroup + '"]';
     examStartGroup(grp.dataset.exGroup);
     return;
   }
   if(t.closest('[data-ex-mix]')){
     e.preventDefault(); e.stopPropagation();
+    examLastEntry = '[data-ex-mix]';
     examStartMix();
     return;
   }
   const wb = t.closest('[data-ex-wrong]');
   if(wb){
     e.preventDefault(); e.stopPropagation();
-    if(!wb.disabled) examStartWrong();
+    if(!wb.disabled){
+      examLastEntry = '[data-ex-wrong]';
+      examStartWrong();
+    }
     return;
   }
   const tr = t.closest('[data-ex-tr]');
   if(tr){
     e.preventDefault(); e.stopPropagation();
+    examLastEntry = '[data-ex-tr="' + tr.dataset.exTr + '"]';
     examStartTrans(tr.dataset.exTr);
     return;
-  }
-  const lvBtn = t.closest('[data-ex-lv]');
+  }  const lvBtn = t.closest('[data-ex-lv]');
   if(lvBtn){
     e.preventDefault(); e.stopPropagation();
     examTransSetLevel(Number(lvBtn.dataset.exLv));
@@ -2394,3 +2472,5 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
     examLeaveRun();
   }
 });
+/* 旋屏或键盘收起后按钮宽度会变：把滑块无声地对准当前档 */
+window.addEventListener('resize', examTransPillSync);

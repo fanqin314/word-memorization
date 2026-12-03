@@ -1,0 +1,113 @@
+{
+  "word": "suspend",
+  "ipaUK": "səˈspend",
+  "ipaUS": "səˈspend",
+  "pos": "v.",
+  "gloss": "悬挂 · 暂停 · 停职",
+  "skin": {
+    "name": "吊桥半空", "hero": "split", "font": "sans", "motif": "vlines",
+    "align": "center", "watermark": "悬", "wordSize": 102,
+    "palette": {
+      "paper": "#F3F2EC", "paper2": "#E3E1D6",
+      "accent": "#3C5578", "accentSoft": "#DCE2EC",
+      "c2": "#8A7A4E", "c2Soft": "#EDE7D3",
+      "c3": "#8C5470", "c3Soft": "#EEDFE6",
+      "ink": "#171B21", "deep": "#22303F"
+    }
+  },
+  "root": {
+    "stem": "pend / pens",
+    "origin": "拉丁 pendere＝悬挂",
+    "sense": "sus-（=sub，在下）+ pend（挂）→ 挂在下面、脚不落地"
+  },
+  "family": [
+    { "pos": "v.", "w": "suspend", "p": "/səˈspend/", "m": "悬挂；暂停；停职" },
+    { "pos": "n.", "w": "suspense", "p": "/səˈspens/", "m": "悬念；悬而未决" },
+    { "pos": "n.", "w": "suspension", "p": "/səˈspenʃn/", "m": "暂停；悬挂系统" },
+    { "pos": "n.", "w": "pendant", "p": "/ˈpendənt/", "m": "垂饰；吊灯" },
+    { "pos": "n.", "w": "pendulum", "p": "/ˈpendjələm/", "m": "钟摆" },
+    { "pos": "adj.", "w": "pending", "p": "/ˈpendɪŋ/", "m": "待定的；即将发生的" },
+    { "pos": "v.", "w": "depend", "p": "/dɪˈpend/", "m": "依靠（同源：挂在下面）" },
+    { "pos": "v.", "w": "append", "p": "/əˈpend/", "m": "附加（同源：挂上去）" }
+  ],
+  "scene": {
+    "main": "吊桥的桥面全靠一根主缆吊着，脚下是空的，车流暂时停在桥头等风停",
+    "sub": "sus-（在下）+ pend（挂）→ 挂在半空不着地：悬挂；挂而不办，就是暂停、停职。",
+    "template": "bridge",
+    "labels": ["吊在半空", "暂挂"]
+  },
+  "collocations": [
+    { "pattern": "suspend operations", "meaning": "暂停运营" },
+    { "pattern": "suspend a student", "meaning": "令学生停学" },
+    { "pattern": "be suspended in mid-air", "meaning": "悬在半空" },
+    { "pattern": "suspend judgement", "meaning": "暂不下结论" },
+    { "pattern": "suspended from duty", "meaning": "被停职" }
+  ],
+  "examples": [
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "The company {{w}}ed all shipments to the region.",
+      "cn": "该公司暂停了运往该地区的全部货物。"
+    },
+    {
+      "src": "2018 六级 · 听力",
+      "en": "Two players were {{w}}ed for using banned drugs.",
+      "cn": "两名球员因使用违禁药物被停赛。"
+    },
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "A lamp {{w}}ed from the ceiling above the table.",
+      "cn": "桌子上方的天花板上悬挂着一盏灯。"
+    },
+    {
+      "src": "2021 雅思 · 写作",
+      "en": "The government decided to {{w}} the new tax until next year.",
+      "cn": "政府决定把这项新税推迟到明年再实施。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "suspend 开头是 sus-，不是 su-，结尾是 -pend，不是 -pent。别漏掉第一个 s。",
+      "wrong": "supend",
+      "right": "suspend"
+    },
+    {
+      "tip": "发音",
+      "text": "两个音节的重音都在后，读 /səˈspend/，第一个音节是轻读的 /sə/。",
+      "wrong": "/sʌsˈpend/",
+      "right": "/səˈspend/"
+    },
+    {
+      "tip": "搭配",
+      "text": "“暂停某事”直接跟宾语，“被停职”用 be suspended from duty，不用 stop from。",
+      "wrong": "be suspended in duty",
+      "right": "be suspended from duty"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["suspend", "由官方暂时叫停，可恢复", "suspend the service"],
+      ["pause", "短暂的停顿，随即继续", "pause for a moment"],
+      ["postpone", "推迟到以后的时间", "postpone the meeting"],
+      ["halt", "突然、彻底地止住", "halt the traffic"],
+      ["delay", "延误、晚点，不一定是叫停", "delay the flight"],
+      ["hang", "口语里的“挂”，多指实物", "hang a picture"]
+    ],
+    "chant": "官方叫停 suspend，歇一口气 pause，往后推延 postpone，突然止住 halt。"
+  },
+  "fills": [
+    { "sentence": "The company ___ed all shipments to the region.", "answer": "suspend", "hint": "过去式由 -ed 给出，填原形" },
+    { "sentence": "Two players were ___ed for using banned drugs.", "answer": "suspend", "hint": "被动语态，填原形" },
+    { "sentence": "A lamp ___ed from the ceiling above the table.", "answer": "suspend", "hint": "过去式由 -ed 给出，填原形" },
+    { "sentence": "The match was called off after his ___.", "answer": "suspension", "hint": "名词：停赛" },
+    { "sentence": "The ending kept the audience in ___.", "answer": "suspense", "hint": "名词：悬念" }
+  ],
+  "review": [
+    "说出 suspend 的 3 个搭配",
+    "区分 suspend / postpone / halt",
+    "默写 pend 词族 8 个词",
+    "遮住释义，复述吊桥悬在半空、车停桥头的画面"
+  ],
+  "writeSample": "Suspend judgement until you have heard both sides."
+}

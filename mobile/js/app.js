@@ -585,6 +585,8 @@ window.addEventListener('popstate', () => {
     examInRun = false;
     examChrome(false);
     renderExam();
+    examRestoreListScroll();   /* 手机返回键同样回到进题前的滚动位置 */
+    examFlashEntry();          /* 并让刚才那一项闪一下 */
     return;
   }
   /* 自己点遮罩/选牌组关闭时退记录，这一次 popstate 不处理，

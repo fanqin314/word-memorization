@@ -1,0 +1,113 @@
+{
+  "word": "inspect",
+  "ipaUK": "ɪnˈspekt",
+  "ipaUS": "ɪnˈspekt",
+  "pos": "v.",
+  "gloss": "检查 · 视察 · 审视",
+  "skin": {
+    "name": "钢尺逐寸", "hero": "band", "font": "mono", "motif": "grid",
+    "align": "left", "watermark": "查", "wordSize": 106,
+    "palette": {
+      "paper": "#F2F0E7", "paper2": "#E2DFD2",
+      "accent": "#176C6B", "accentSoft": "#D6E7E5",
+      "c2": "#A8763E", "c2Soft": "#EFE3D1",
+      "c3": "#6B4A6E", "c3Soft": "#E7DCE8",
+      "ink": "#16191C", "deep": "#173B3A"
+    }
+  },
+  "root": {
+    "stem": "spect / spec",
+    "origin": "拉丁 specere＝看",
+    "sense": "in-（向内）+ spect（看）→ 目光钻进去，一处一处看清"
+  },
+  "family": [
+    { "pos": "v.", "w": "inspect", "p": "/ɪnˈspekt/", "m": "检查；视察；审视" },
+    { "pos": "n.", "w": "inspection", "p": "/ɪnˈspekʃn/", "m": "检查；视察" },
+    { "pos": "n.", "w": "inspector", "p": "/ɪnˈspektə/", "m": "检查员；督察" },
+    { "pos": "n.", "w": "spectator", "p": "/spekˈteɪtə/", "m": "观众（同源：看的人）" },
+    { "pos": "n.", "w": "perspective", "p": "/pəˈspektɪv/", "m": "视角；观点（同源：看过去）" },
+    { "pos": "v.", "w": "expect", "p": "/ɪkˈspekt/", "m": "期待；预料（同源：向外看）" },
+    { "pos": "v.", "w": "respect", "p": "/rɪˈspekt/", "m": "尊重（同源：回头看）" },
+    { "pos": "v.", "w": "suspect", "p": "/səˈspekt/", "m": "怀疑（同源：从下往上看）" }
+  ],
+  "scene": {
+    "main": "放大镜压在钢尺上，一颗小螺丝被一格一格扫过，每个角落都要看清",
+    "sub": "in-（向内）+ spect（看）→ 视线钻进细处：检查、视察。",
+    "template": "magnify",
+    "labels": ["细节", "逐一核对"]
+  },
+  "collocations": [
+    { "pattern": "inspect the goods", "meaning": "检验货物" },
+    { "pattern": "inspect a school", "meaning": "视察学校" },
+    { "pattern": "carry out an inspection", "meaning": "进行检查" },
+    { "pattern": "a close inspection", "meaning": "仔细的检查" },
+    { "pattern": "on closer inspection", "meaning": "经进一步细看" }
+  ],
+  "examples": [
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Officials {{w}}ed the factory after several complaints from residents.",
+      "cn": "接到居民多次投诉后，官员视察了这家工厂。"
+    },
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "Buyers should {{w}} the goods carefully before paying.",
+      "cn": "买家在付款前应仔细检查货物。"
+    },
+    {
+      "src": "2018 六级 · 翻译",
+      "en": "The machine is {{w}}ed every six months for safety.",
+      "cn": "为安全起见，这台机器每六个月检查一次。"
+    },
+    {
+      "src": "2021 雅思 · 写作",
+      "en": "On closer {{w}}ion, the data reveal a very different trend.",
+      "cn": "进一步细看，数据呈现出另一种趋势。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "inspect 是 in- + spect，名词 inspection 中间是 -spect-，不要写成 inspaction。",
+      "wrong": "inspaction",
+      "right": "inspection"
+    },
+    {
+      "tip": "发音",
+      "text": "重音在第二个音节，读 /ɪnˈspekt/，词尾的 t 要清楚，不要吞掉。",
+      "wrong": "/ˈɪnspekt/",
+      "right": "/ɪnˈspekt/"
+    },
+    {
+      "tip": "搭配",
+      "text": "inspect 后面直接跟被检查的对象，不加 on 或 for。",
+      "wrong": "inspect on the goods",
+      "right": "inspect the goods"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["inspect", "亲自到场看实物，逐处查看", "inspect the goods"],
+      ["examine", "仔细查验，也可用于抽象证据", "examine the evidence"],
+      ["check", "快速核对，确认无误", "check the answers"],
+      ["investigate", "追查事件真相、责任", "investigate the case"],
+      ["review", "复查、审阅已有材料", "review the plan"],
+      ["survey", "大面积勘察、普查", "survey the land"]
+    ],
+    "chant": "亲眼查物 inspect，细究证据 examine，随手核对 check，追查真相 investigate。"
+  },
+  "fills": [
+    { "sentence": "Officials ___ed the factory after several complaints.", "answer": "inspect", "hint": "过去式由 -ed 给出，填原形" },
+    { "sentence": "Buyers should ___ the goods before paying.", "answer": "inspect", "hint": "情态动词后接原形" },
+    { "sentence": "The machine is ___ed every six months.", "answer": "inspect", "hint": "被动语态，填原形" },
+    { "sentence": "On closer ___, the data reveal another trend.", "answer": "inspection", "hint": "名词：细看" },
+    { "sentence": "A government ___ will visit the site tomorrow.", "answer": "inspector", "hint": "名词：检查员" }
+  ],
+  "review": [
+    "说出 inspect 的 3 个搭配",
+    "区分 inspect / examine / check",
+    "默写 spect 词族 8 个词",
+    "遮住释义，复述放大镜扫过钢尺刻度的画面"
+  ],
+  "writeSample": "Inspect what you buy before you sign, and inspect what you write before you send."
+}

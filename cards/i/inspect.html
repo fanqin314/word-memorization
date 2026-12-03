@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inspect · 检查 · 视察 · 审视</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   inspect —— 由 _gen/build.js 生成（theme: skin:钢尺逐寸）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：钢尺逐寸 —— hero:band / font:mono / motif:grid */
+:root{
+  --paper:#F2F0E7;
+  --paper-2:#E2DFD2;
+  --cb-accent:#176C6B;
+  --cb-accent-soft:#D6E7E5;
+  --cb-2:#A8763E;
+  --cb-2-soft:#EFE3D1;
+  --cb-3:#6B4A6E;
+  --cb-3-soft:#E7DCE8;
+  --ink:#16191C;
+  --deep:#173B3A;
+  --cb-deep:#173B3A;
+  --font-display:"Courier New",Consolas,monospace;
+  --hero-align:left;
+  --hero-justify:flex-start;
+  --word-size:106px;
+  --word-size-sm:51px;
+  --hero-bg:#F2F0E7;
+  --hero-ink:#16191C;
+  --hero-word:#16191C;
+  --word-shadow:#176C6B;
+  --hero-pad:94px 56px 70px;
+}
+.hero .word-anim{background:rgba(23,108,107,0.18);box-shadow:0 0 0 20px rgba(23,108,107,0.18);}.hero::after{content:"查";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(22,25,28,0.07);pointer-events:none;z-index:1;}
+.hero .ipa-anim,.hero .spell-hint{color:#16191C;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.01em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(22,25,28,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(22,25,28,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+</style>
+</head>
+
+<body data-word="inspect">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="inspect"><span class="letter l1">i</span><span class="letter l2">n</span><span class="letter l3">s</span><span class="letter l4">p</span><span class="letter l5">e</span><span class="letter l6">c</span><span class="letter l7">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ɪnˈspekt/ &nbsp;·&nbsp; 美 /ɪnˈspekt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">inspect &nbsp; 检查 · 视察 · 审视</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">spect / spec</span>（拉丁 specere＝看）&nbsp;→&nbsp; "in-（向内）+ spect（看）→ 目光钻进去，一处一处看清" → <b>检查</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">inspect</div><div class="p">/ɪnˈspekt/</div><div class="m">检查；视察；审视</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">inspection</div><div class="p">/ɪnˈspekʃn/</div><div class="m">检查；视察</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">inspector</div><div class="p">/ɪnˈspektə/</div><div class="m">检查员；督察</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">spectator</div><div class="p">/spekˈteɪtə/</div><div class="m">观众（同源：看的人）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">perspective</div><div class="p">/pəˈspektɪv/</div><div class="m">视角；观点（同源：看过去）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">expect</div><div class="p">/ɪkˈspekt/</div><div class="m">期待；预料（同源：向外看）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">respect</div><div class="p">/rɪˈspekt/</div><div class="m">尊重（同源：回头看）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">suspect</div><div class="p">/səˈspekt/</div><div class="m">怀疑（同源：从下往上看）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">inspect</span> = 放大镜压在钢尺上，一颗小螺丝被一格一格扫过，每个角落都要看清。</p>
+          <p class="ic-sub">in-（向内）+ spect（看）→ 视线钻进细处：检查、视察。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <rect x="58" y="132" width="244" height="92" rx="10" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3"/>
+          <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round">
+            <path d="M78 132v18M110 132v12M142 132v18M174 132v12M206 132v18M238 132v12M270 132v18"/>
+          </g>
+          <g class="sc-pop">
+            <path d="M196 146l15 9v18l-15 9l-15-9v-18z" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M187 164h18M196 155v18" stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <circle cx="190" cy="112" r="46" fill="rgba(251,246,236,.10)" stroke="var(--sc-line)" stroke-width="5"/>
+          <path d="M222 144l34 34" stroke="var(--sc-line)" stroke-width="10" stroke-linecap="round"/>
+          <path d="M246 168l12 12" stroke="var(--cb-accent)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M164 112h52M190 84v56" stroke="var(--cb-accent)" stroke-width="2" opacity=".75"/>
+          <path d="M276 74l10 10 18-22" fill="none" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="sc-label"><rect x="56" y="53" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="76" y="68" text-anchor="middle">细节</text></g>
+          <g class="sc-label"><rect x="267" y="233" width="62" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="298" y="248" text-anchor="middle">逐一核对</text></g>
+          <path class="sc-link" d="M96 76L146 104"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">inspect the goods</div><div class="meaning">检验货物</div></div>
+        <div class="collo"><div class="pattern">inspect a school</div><div class="meaning">视察学校</div></div>
+        <div class="collo"><div class="pattern">carry out an inspection</div><div class="meaning">进行检查</div></div>
+        <div class="collo"><div class="pattern">a close inspection</div><div class="meaning">仔细的检查</div></div>
+        <div class="collo"><div class="pattern">on closer inspection</div><div class="meaning">经进一步细看</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2020 考研 · 阅读</div>
+          <p class="en">Officials <em class="hl">inspect</em>ed the factory after several complaints from residents.</p>
+          <p class="cn">接到居民多次投诉后，官员视察了这家工厂。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 四级 · 阅读</div>
+          <p class="en">Buyers should <em class="hl">inspect</em> the goods carefully before paying.</p>
+          <p class="cn">买家在付款前应仔细检查货物。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 六级 · 翻译</div>
+          <p class="en">The machine is <em class="hl">inspect</em>ed every six months for safety.</p>
+          <p class="cn">为安全起见，这台机器每六个月检查一次。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 雅思 · 写作</div>
+          <p class="en">On closer <em class="hl">inspect</em>ion, the data reveal a very different trend.</p>
+          <p class="cn">进一步细看，数据呈现出另一种趋势。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          inspect 是 in- + spect，名词 inspection 中间是 -spect-，不要写成 inspaction。<br>
+          <span class="wrong">inspaction</span> → <span class="right">inspection</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">发音</span>
+          重音在第二个音节，读 /ɪnˈspekt/，词尾的 t 要清楚，不要吞掉。<br>
+          <span class="wrong">/ˈɪnspekt/</span> → <span class="right">/ɪnˈspekt/</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          inspect 后面直接跟被检查的对象，不加 on 或 for。<br>
+          <span class="wrong">inspect on the goods</span> → <span class="right">inspect the goods</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>inspect</td><td>亲自到场看实物，逐处查看</td><td class="chant">inspect the goods</td></tr>
+          <tr><td>examine</td><td>仔细查验，也可用于抽象证据</td><td class="chant">examine the evidence</td></tr>
+          <tr><td>check</td><td>快速核对，确认无误</td><td class="chant">check the answers</td></tr>
+          <tr><td>investigate</td><td>追查事件真相、责任</td><td class="chant">investigate the case</td></tr>
+          <tr><td>review</td><td>复查、审阅已有材料</td><td class="chant">review the plan</td></tr>
+          <tr><td>survey</td><td>大面积勘察、普查</td><td class="chant">survey the land</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：亲眼查物 inspect，细究证据 examine，随手核对 check，追查真相 investigate。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Officials <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nspect</span>ed the factory after several complaints.</p>
+          <p class="fill-hint">提示：<b>过去式由 -ed 给出，填原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Buyers should <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nspect</span> the goods before paying.</p>
+          <p class="fill-hint">提示：<b>情态动词后接原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The machine is <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nspect</span>ed every six months.</p>
+          <p class="fill-hint">提示：<b>被动语态，填原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">On closer <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nspection</span>, the data reveal another trend.</p>
+          <p class="fill-hint">提示：<b>名词：细看</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">A government <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nspector</span> will visit the site tomorrow.</p>
+          <p class="fill-hint">提示：<b>名词：检查员</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>inspect</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Inspect what you buy before you sign, and inspect what you write before you send."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 inspect 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 inspect / examine / check</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 spect 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述放大镜扫过钢尺刻度的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+{
+  "word": "expose",
+  "ipaUK": "ɪkˈspəʊz",
+  "ipaUS": "ɪkˈspoʊz",
+  "pos": "v.",
+  "gloss": "暴露 · 揭露 · 使接触",
+  "skin": {
+    "name": "灯火通明", "hero": "dark", "font": "rounded", "motif": "hazard",
+    "align": "left", "watermark": "露", "wordSize": 108,
+    "palette": {
+      "paper": "#F5F0EA", "paper2": "#E6DCD2",
+      "accent": "#A8325A", "accentSoft": "#F2DAE2",
+      "c2": "#2F6F63", "c2Soft": "#D8E8E3",
+      "c3": "#B07A2E", "c3Soft": "#F0E4CB",
+      "ink": "#1C1418", "deep": "#3A1626"
+    }
+  },
+  "root": {
+    "stem": "pos / pon",
+    "origin": "拉丁 ponere＝放置",
+    "sense": "ex-（向外）+ pos（放）→ 把东西摆到外面、摆到明处"
+  },
+  "family": [
+    { "pos": "v.", "w": "expose", "p": "/ɪkˈspəʊz/", "m": "暴露；揭露；使接触" },
+    { "pos": "n.", "w": "exposure", "p": "/ɪkˈspəʊʒə/", "m": "暴露；曝光" },
+    { "pos": "adj.", "w": "exposed", "p": "/ɪkˈspəʊzd/", "m": "无遮蔽的；易受攻击的" },
+    { "pos": "v.", "w": "pose", "p": "/pəʊz/", "m": "摆姿势；造成（同源：放置）" },
+    { "pos": "v.", "w": "compose", "p": "/kəmˈpəʊz/", "m": "组成；创作（同源：放在一起）" },
+    { "pos": "v.", "w": "deposit", "p": "/dɪˈpɒzɪt/", "m": "存放；押金（同源：放下）" },
+    { "pos": "n.", "w": "position", "p": "/pəˈzɪʃn/", "m": "位置；职位（同源：放的地方）" },
+    { "pos": "v.", "w": "dispose", "p": "/dɪˈspəʊz/", "m": "处理；处置（同源：分开摆放）" }
+  ],
+  "scene": {
+    "main": "整面墙是一张格子网，每个格子都亮着同一个记号，灯光一开，哪一处都藏不住",
+    "sub": "ex-（向外）+ pos（放）→ 把东西摆到明处：暴露、揭露，也指让人直接接触到。",
+    "template": "everywhere",
+    "labels": ["无处可藏", "全露"]
+  },
+  "collocations": [
+    { "pattern": "expose sb to sth", "meaning": "使某人接触（危险、文化等）" },
+    { "pattern": "expose the truth", "meaning": "揭露真相" },
+    { "pattern": "be exposed to sunlight", "meaning": "暴露在阳光下" },
+    { "pattern": "exposure to radiation", "meaning": "辐射暴露" },
+    { "pattern": "expose a lie", "meaning": "揭穿谎言" }
+  ],
+  "examples": [
+    {
+      "src": "2021 考研 · 阅读",
+      "en": "Children {{w}}d to too much screen time sleep poorly.",
+      "cn": "接触屏幕时间过长的孩子睡眠质量差。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "The report {{w}}d serious problems in the system.",
+      "cn": "这份报告揭露了该体系中的严重问题。"
+    },
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "Workers were {{w}}d to high levels of noise all day.",
+      "cn": "工人们整天暴露在高强度的噪声中。"
+    },
+    {
+      "src": "2020 雅思 · 写作",
+      "en": "Travel {{w}}s students to cultures very different from their own.",
+      "cn": "旅行让学生接触到与自己截然不同的文化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "expose 是 ex- + pose，中间没有多余的 u，结尾是 -ose。",
+      "wrong": "expouse",
+      "right": "expose"
+    },
+    {
+      "tip": "发音",
+      "text": "词尾的 s 读 /z/，读 /ɪkˈspəʊz/，不要读成 /ɪkˈspəʊs/。",
+      "wrong": "/ɪkˈspəʊs/",
+      "right": "/ɪkˈspəʊz/"
+    },
+    {
+      "tip": "搭配",
+      "text": "“使某人接触某物”用 expose sb to sth，to 不能省略。",
+      "wrong": "expose students different cultures",
+      "right": "expose students to different cultures"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["expose", "把人或物摆到无遮蔽处，常带风险", "expose to sunlight"],
+      ["reveal", "揭示原本隐藏的信息", "reveal the secret"],
+      ["disclose", "正式披露数据、内情", "disclose the figures"],
+      ["uncover", "掀开覆盖物，查出真相", "uncover the truth"],
+      ["betray", "背叛；无意中流露", "betray a secret"],
+      ["display", "陈列展示给人看", "display the goods"]
+    ],
+    "chant": "摆到明处 expose，揭出秘密 reveal，正式披露 disclose，掀开盖子 uncover。"
+  },
+  "fills": [
+    { "sentence": "Children ___d to too much screen time sleep poorly.", "answer": "expose", "hint": "过去分词作定语，填原形" },
+    { "sentence": "The report ___d serious problems in the system.", "answer": "expose", "hint": "过去式由 -d 给出，填原形" },
+    { "sentence": "Workers were ___d to high levels of noise.", "answer": "expose", "hint": "被动语态 + to" },
+    { "sentence": "Travel ___s students to different cultures.", "answer": "expose", "hint": "第三人称单数由 -s 给出，填原形" },
+    { "sentence": "Long ___ to the sun can damage your skin.", "answer": "exposure", "hint": "名词：暴露" }
+  ],
+  "review": [
+    "说出 expose 的 3 个搭配",
+    "区分 expose / reveal / disclose",
+    "默写 pos 词族 8 个词",
+    "遮住释义，复述格子墙灯火通明的画面"
+  ],
+  "writeSample": "Expose yourself to good English every day, and progress becomes unavoidable."
+}

@@ -137,14 +137,14 @@ function renderRoots(){
         '<div class="search-box">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>' +
           '<input id="rtSearch" type="search" placeholder="搜词根、单词或释义…" autocomplete="off" autocapitalize="off" spellcheck="false">' +
+          '<button class="rt-reset" id="rtGraphReset" type="button" aria-label="重置视图">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 2.3 6"/><path d="M4 4.5V10h5.5"/></svg>' +
+          '</button>' +
         '</div>' +
         '<div class="rt-sort" id="rtSort">' +
           '<button type="button" data-sort="count" class="on">按词数</button>' +
           '<button type="button" data-sort="alpha">按字母</button>' +
         '</div>' +
-        '<button class="rt-reset" id="rtGraphReset" type="button" aria-label="重置视图">' +
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 2.3 6"/><path d="M4 4.5V10h5.5"/></svg>' +
-        '</button>' +
       '</div>' +
       '<div class="rt-graph" id="rtGraph">' +
         '<canvas id="rtCanvas"></canvas>' +
@@ -348,27 +348,33 @@ function rtBuildGraph(){
   const groups = rootsGroups.filter(g => g.kind !== 'solo');
   const solo = rootsGroups.find(g => g.kind === 'solo');
   const list = groups.slice();
-  if(solo) list.push({ key: '__solo', kind: 'solo', label: '借词', meaning: '整体记忆', words: solo.words });
+  /* 单字词根（借词）不再挂成一个几十根刺的大星：
+     按 6 个一组拆成小簇，散到外圈，视觉上是外围的碎屑而不是扇面 */
+  const clumps = [];
+  if(solo && solo.words.length){
+    for(let i = 0; i < solo.words.length; i += 6){
+      clumps.push({ kind: 'solo', label: '', meaning: '整体记忆', words: solo.words.slice(i, i + 6) });
+    }
+  }
 
-  const R = 170;
-  list.forEach((g, i) => {
-    const ang = Math.random() * Math.PI * 2;
-    const rad = R * Math.sqrt(Math.random());
+  /* 一枚词根 + 环绕它的单词；ang/rad 是初始位置 */
+  const addCluster = (g, ang, rad, small) => {
     const root = {
       id: 'n' + (seq++),
       kind: g.kind === 'official' ? 'official' : (g.kind === 'solo' ? 'solo' : 'stem'),
-      label: g.label || '借词',
+      label: g.label || '',
       meaning: g.meaning || '',
       wlist: g.words.slice(),
       x: Math.cos(ang) * rad, y: Math.sin(ang) * rad,
       vx: 0, vy: 0,
-      r: 5 + Math.min(7, Math.sqrt(g.words.length) * 2.4)
+      r: small ? 3.4 : 5 + Math.min(7, Math.sqrt(g.words.length) * 2.4)
     };
     nodes.push(root);
     const n = g.words.length;
+    const spread = small ? .72 : .5;
     g.words.forEach((w, j) => {
-      const a2 = ang + (j - (n - 1) / 2) * 0.5 + (Math.random() - .5) * .8;
-      const d = 30 + Math.random() * 30;
+      const a2 = ang + (j - (n - 1) / 2) * spread + (Math.random() - .5) * .5;
+      const d = (small ? 24 : 30) + (j % 3) * 7;
       const wn = {
         id: 'n' + (seq++),
         kind: 'word',
@@ -379,9 +385,17 @@ function rtBuildGraph(){
         vx: 0, vy: 0, r: 3.6
       };
       nodes.push(wn);
-      rtG.links.push({ a: root, b: wn, len: 42 });
+      rtG.links.push({ a: root, b: wn, len: small ? 34 : 42 });
     });
-  });
+  };
+
+  /* 主词根用黄金角螺旋铺开：初始就不扎堆，力导向更容易收敛成一团 */
+  const GA = Math.PI * (3 - Math.sqrt(5));
+  const nMain = Math.max(1, list.length);
+  list.forEach((g, i) => addCluster(g, i * GA, 150 * Math.sqrt((i + .5) / nMain), false));
+  /* 借词小簇排在外圈：等距的一圈小点把主词根包在里面，
+     像一圈围边的「膜」，远看是轮廓、近看是散词 */
+  clumps.forEach((g, i) => addCluster(g, i * GA * 1.6 + .8, 232 + (i % 3) * 24, true));
 
   rtG.nodes = nodes;
   rtG.alpha = 1;
@@ -485,8 +499,9 @@ function rtSimStep(){
       let dx = q.x - p.x, dy = q.y - p.y;
       let d2 = dx * dx + dy * dy;
       if(d2 < .01){ dx = Math.random() - .5; dy = Math.random() - .5; d2 = .01; }
-      if(d2 > 40000) continue;
-      const f = 300 / d2 * a;
+      if(d2 > 90000) continue;
+      /* 斥力按节点体量加权：大词根互相推得更开，小点不占地方 */
+      const f = (250 + (p.r + q.r) * 30) / d2 * a;
       const fx = dx * f, fy = dy * f;
       p.vx -= fx; p.vy -= fy;
       q.vx += fx; q.vy += fy;
@@ -506,8 +521,8 @@ function rtSimStep(){
     p.vy -= p.y * .03 * a;
     /* 软边界：不让图散到画布外，保持团状轮廓 */
     const rr = Math.hypot(p.x, p.y);
-    if(rr > 220){
-      const f = (rr - 220) * .5 * a;
+    if(rr > 300){
+      const f = (rr - 300) * .5 * a;
       p.vx -= p.x / rr * f;
       p.vy -= p.y / rr * f;
     }
@@ -595,6 +610,7 @@ function rtDraw(){
   };
 
   const label = (nd, color, font, size) => {
+    if(!nd.label) return;                 /* 借词小簇没有名字，不占标签位 */
     const x = nd.x * k + tx, y = nd.y * k + ty;
     const r = (nd.kind === 'word' ? 3.6 : nd.r) * fs;
     ctx.font = font;
@@ -618,7 +634,8 @@ function rtDraw(){
     .sort((a, b) => b.wlist.length - a.wlist.length)
     .forEach(nd => {
       const major = nd.wlist.length >= 3 || nd.kind === 'official';
-      if(!major && k < .9 && nd.id !== sel) return;
+      /* 只有一两个词的小词根默认不标名字：它们数量多，标出来就是一片字 */
+      if(!major && k < 1.15 && nd.id !== sel) return;
       label(nd, nd.id === sel ? '#8A6420' : 'rgba(34,41,48,.9)', ROOT_FONT, 11);
     });
 

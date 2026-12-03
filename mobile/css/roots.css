@@ -67,7 +67,7 @@
 .rt-sort button:active{transform:scale(.94);}
 .rt-sort button.on{background:var(--ink);border-color:var(--ink);color:#fff;}
 
-/* 图谱模式下的重置按钮 */
+/* 图谱模式下的重置按钮：嵌在搜索框右端的一枚圆钮 */
 .rt-reset{
   display:none;flex:none;align-items:center;justify-content:center;
   width:30px;height:30px;padding:0;cursor:pointer;
@@ -77,6 +77,23 @@
 }
 .rt-reset svg{width:14px;height:14px;}
 .rt-reset:active{transform:scale(.92);color:var(--ink);}
+
+/* 词根页的搜索框：两端收成半圆的胶囊，重置键落到胶囊右端里 */
+.rt-tools .search-box input{border-radius:999px;}
+.rt-tools .search-box .rt-reset{
+  position:absolute;right:5px;top:50%;z-index:2;
+  width:26px;height:26px;padding:0;
+  transform:translateY(-50%);
+  border:0;border-radius:50%;background:transparent;box-shadow:none;
+}
+/* 放大镜那条 .search-box svg 的绝对定位也会落到这枚图标上，这里按回正常流 */
+.rt-tools .search-box .rt-reset svg{
+  position:static;left:auto;top:auto;transform:none;
+  width:13px;height:13px;
+}
+.rt-tools .search-box .rt-reset:active{transform:translateY(-50%) scale(.9);color:var(--ink);}
+/* 重置键出现时给输入框右侧让出位置，文字不会压到圆钮上 */
+#view-roots.rt-graph-on .rt-tools .search-box input{padding-right:2.55rem;}
 
 /* ---------------- 词族卡 ---------------- */
 .rt-list{display:flex;flex-direction:column;}
