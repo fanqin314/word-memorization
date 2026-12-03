@@ -62,7 +62,7 @@ function render(data) {
   let theme, skinCss;
   if (data.skin) {
     theme = 'skin:' + (data.skin.name || 'custom');
-    skinCss = renderSkin(data.skin);
+    skinCss = renderSkin(data.skin, w);
   } else {
     theme = data.theme || 'wine';
     const themeFile = path.join(THEMES, theme + '.css');

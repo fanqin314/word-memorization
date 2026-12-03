@@ -76,28 +76,70 @@ function bodyMotif(name, p) {
   }
 }
 
+/* ---------------- hero 逐词纹理 ---------------- */
+/* 词 → 稳定哈希（同一词永远同一结果，不随机） */
+function wordHash(word) {
+  const s = String(word || '').toLowerCase();
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+const HERO_TEX = ['dots', 'grid', 'rules', 'stripe', 'halo'];
+
+/* 返回一串 background-image 图层（含 position/size），直接拼进 --hero-bg 的最前面 */
+function heroTexture(word, p, dark) {
+  if (!word) return '';
+  const h = wordHash(word);
+  const kind = HERO_TEX[h % HERO_TEX.length];
+  const accent = p.accent || '#8C2F39';
+  const c = a => (dark ? `rgba(255,255,255,${a})` : rgba(accent, a));
+
+  switch (kind) {
+    case 'dots':
+      return `radial-gradient(circle,${c(.06)} 1px,transparent 1.4px) 0 0/11px 11px`;
+    case 'grid':
+      return `repeating-linear-gradient(0deg,${c(.05)} 0 1px,transparent 1px 26px),`
+        + `repeating-linear-gradient(90deg,${c(.05)} 0 1px,transparent 1px 26px)`;
+    case 'rules':
+      return `repeating-linear-gradient(180deg,${c(.07)} 0 1px,transparent 1px 22px)`;
+    case 'stripe':
+      return `repeating-linear-gradient(45deg,${c(.05)} 0 2px,transparent 2px 12px)`;
+    default: {
+      const corner = ['0% 0%', '100% 0%', '100% 100%', '0% 100%'][(h >>> 3) % 4];
+      return `radial-gradient(58% 76% at ${corner},${c(.10)} 0%,transparent 66%),`
+        + `radial-gradient(38% 52% at ${corner},${c(.06)} 0%,transparent 72%)`;
+    }
+  }
+}
+
 /* ---------------- hero 造型 ---------------- */
-function heroBlock(kind, p, skin) {
+function heroBlock(kind, p, skin, word) {
   const accent = p.accent, deep = p.deep || '#241F1A', ink = p.ink, paper = p.paper;
   const dark = kind === 'dark';
   const vars = [];
   let css = '';
+  /* 纹理在前、原背景在后：只叠 --hero-bg 一条值，不用 ::before/::after，零冲突 */
+  const tex = heroTexture(word, p, dark);
+  const bg = v => (tex ? `${tex},${v}` : v);
 
   if (dark) {
-    vars.push(`--hero-bg:radial-gradient(125% 125% at 82% 4%,${rgba(accent, .58)} 0%,${deep} 48%,${darken(deep, .3)} 100%)`);
+    const darkBg = `radial-gradient(125% 125% at 82% 4%,${rgba(accent, .58)} 0%,${deep} 48%,${darken(deep, .3)} 100%)`;
+    vars.push(`--hero-bg:${bg(darkBg)}`);
     vars.push('--hero-ink:#F7F0E4', '--hero-word:#FFF8EC', `--word-shadow:${rgba(accent, .85)}`);
     vars.push('--hero-pad:96px 56px 72px');
   } else if (kind === 'split') {
-    vars.push(`--hero-bg:linear-gradient(104deg,${paper} 0 62%,${rgba(accent, .20)} 62% 100%)`);
+    const splitBg = `linear-gradient(104deg,${paper} 0 62%,${rgba(accent, .20)} 62% 100%)`;
+    vars.push(`--hero-bg:${bg(splitBg)}`);
     vars.push(`--hero-ink:${ink}`, `--hero-word:${ink}`, `--word-shadow:${accent}`);
     vars.push('--hero-pad:88px 56px 68px');
     css += `.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:${accent};transform:skewX(-12deg);z-index:1;pointer-events:none;}`;
   } else if (kind === 'band') {
-    vars.push(`--hero-bg:${paper}`, `--hero-ink:${ink}`, `--hero-word:${ink}`, `--word-shadow:${accent}`);
+    vars.push(`--hero-bg:${bg(paper)}`, `--hero-ink:${ink}`, `--hero-word:${ink}`, `--word-shadow:${accent}`);
     vars.push('--hero-pad:94px 56px 70px');
     css += `.hero .word-anim{background:${rgba(accent, .18)};box-shadow:0 0 0 20px ${rgba(accent, .18)};}`;
   } else {
-    vars.push(`--hero-bg:${paper}`, `--hero-ink:${ink}`, `--hero-word:${ink}`, `--word-shadow:${accent}`);
+    vars.push(`--hero-bg:${bg(paper)}`, `--hero-ink:${ink}`, `--hero-word:${ink}`, `--word-shadow:${accent}`);
     vars.push('--hero-pad:84px 56px 62px');
     css += `.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:${accent};z-index:3;pointer-events:none;}`;
   }
@@ -113,13 +155,13 @@ function heroBlock(kind, p, skin) {
 }
 
 /* ---------------- 主入口 ---------------- */
-function renderSkin(skin) {
+function renderSkin(skin, word) {
   skin = skin || {};
   const p = skin.palette || {};
   const accent = p.accent || '#8C2F39';
   const ink = p.ink || '#211C18';
   const paper = p.paper || '#F6F1E7';
-  const hero = heroBlock(skin.hero || 'paper', p, skin);
+  const hero = heroBlock(skin.hero || 'paper', p, skin, word);
   const fontKey = FONTS[skin.font] ? skin.font : 'sans';
   const align = skin.align === 'left' ? 'left' : 'center';
   const wordSize = skin.wordSize || (skin.hero === 'split' ? 98 : 108);
