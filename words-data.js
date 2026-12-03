@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-03 22:40:35",
+    "generated":  "2026-12-03 22:43:30",
     "words":  [
                   {
                       "word":  "about",
@@ -554,7 +554,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "struct / stru（拉丁 struere＝堆起、建造） → \"con-（一起）+ struct（堆建）→ 把材料一件件垒到一起\" → 建造",
-                      "scene":  "construct = 拱券两侧的石头一块块垒上去，最后在顶端合拢，谁也没托谁，整座桥自己站稳。",
+                      "scene":  "construct = 三级砖阶一级级码上去，吊钩把最后一块砖送到最高一级，落点先画好虚线框。",
                       "q":  [
                                 {
                                     "q":  "Researchers \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed a simple model to explain the data.",
@@ -1413,7 +1413,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pos / pon（拉丁 ponere＝放置） → \"ex-（向外）+ pos（放）→ 把东西摆到外面、摆到明处\" → 暴露",
-                      "scene":  "expose = 整面墙是一张格子网，每个格子都亮着同一个记号，灯光一开，哪一处都藏不住。",
+                      "scene":  "expose = 抽屉被拉开一半，一道光柱从上面罩住里面竖起的东西，光柱外一片暗。",
                       "q":  [
                                 {
                                     "q":  "Children \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed to too much screen time sleep poorly.",
@@ -1793,7 +1793,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "spect / spec（拉丁 specere＝看） → \"in-（向内）+ spect（看）→ 目光钻进去，一处一处看清\" → 检查",
-                      "scene":  "inspect = 放大镜压在钢尺上，一颗小螺丝被一格一格扫过，每个角落都要看清。",
+                      "scene":  "inspect = 眼睛挤出一道锥形视线罩住右边 3×3 的方格，逐格验过去，把其中一格加粗圈出。",
                       "q":  [
                                 {
                                     "q":  "Officials \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the factory after several complaints.",
@@ -2261,7 +2261,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "dict / dic（拉丁 dicere＝说） → \"pre-（在前）+ dict（说）→ 事情没发生就先把它说出来\" → 预测",
-                      "scene":  "predict = 一束白光射进棱镜，出射口分出几道早已排好的色带，结果在光里提前显形。",
+                      "scene":  "predict = 时间轴上左边是已发生的实心点，右边是未来的空心点，话先从喇叭飞向最远那点。",
                       "q":  [
                                 {
                                     "q":  "Economists \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a modest recovery in consumer spending next year.",
@@ -2729,7 +2729,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pend / pens（拉丁 pendere＝悬挂） → \"sus-（=sub，在下）+ pend（挂）→ 挂在下面、脚不落地\" → 悬挂",
-                      "scene":  "suspend = 吊桥的桥面全靠一根主缆吊着，脚下是空的，车流暂时停在桥头等风停。",
+                      "scene":  "suspend = 横梁垂下一根绳吊住方块，脚下只有一条虚线地面，方块还在轻轻晃。",
                       "q":  [
                                 {
                                     "q":  "The company \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed all shipments to the region.",
