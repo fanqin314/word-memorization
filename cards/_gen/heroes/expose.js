@@ -15,7 +15,7 @@ module.exports = {
   0%,100%{transform:translateX(-42px);}
   50%{transform:translateX(42px);}
 }
-@media (max-width:640px){.hero-expose svg{right:2%;bottom:4%;}}
+@media (max-width:640px){.hero-expose{right:3%;bottom:2%;width:clamp(110px,32vw,160px);}}
 @media (prefers-reduced-motion:reduce){.hero-expose *{animation:none!important;}}
 `,
   html: `    <div class="hero-expose" aria-hidden="true">

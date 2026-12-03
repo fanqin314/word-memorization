@@ -14,7 +14,7 @@ module.exports = {
   0%,100%{transform:rotate(-3deg);}
   50%{transform:rotate(3deg);}
 }
-@media (max-width:640px){.hero-suspend svg{right:4%;top:10px;}}
+@media (max-width:640px){.hero-suspend{right:4%;top:8px;width:clamp(64px,20vw,96px);}}
 @media (prefers-reduced-motion:reduce){.hero-suspend *{animation:none!important;}}
 `,
   html: `    <div class="hero-suspend" aria-hidden="true">

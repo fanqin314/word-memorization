@@ -27,7 +27,7 @@ module.exports = {
   88%{opacity:.22;}
   100%{transform:translateY(150px);opacity:0;}
 }
-@media (max-width:640px){.hero-inspect svg{left:4%;top:16%;}}
+@media (max-width:640px){.hero-inspect{left:3%;top:6%;width:clamp(88px,26vw,130px);}}
 @media (prefers-reduced-motion:reduce){.hero-inspect *{animation:none!important;}}
 `,
   html: `    <div class="hero-inspect" aria-hidden="true">
