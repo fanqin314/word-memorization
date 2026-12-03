@@ -165,7 +165,7 @@ ${css}
 <article class="page">
 
   <section class="hero">
-${hero ? hero.html + '\n' : ''}    <div class="hero-inner">
+${hero ? '    ' + hero.html + '\n' : ''}    <div class="hero-inner">
       <div class="word-row">
         <span class="word-anim" aria-label="${esc(w)}">${letters(w)}</span>
         <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
