@@ -4,7 +4,7 @@ module.exports = {
   css: `
 .un-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
 .hero-unify{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
-.hero-unify::before{display:none!important;}
+.hero::before{display:none!important;}
 .hero-unify svg{position:absolute;left:0;right:0;bottom:6px;width:100%;height:auto;opacity:.82;}
 .hero-unify .un-gear{fill:var(--cb-2);fill-opacity:.24;stroke:var(--cb-2);stroke-width:1.7;transform-box:fill-box;transform-origin:center;animation:unTurn 9s linear infinite;}
 .hero-unify .un-gear.g2{animation-direction:reverse;animation-duration:6s;}

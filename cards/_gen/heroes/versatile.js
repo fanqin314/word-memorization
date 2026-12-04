@@ -19,15 +19,15 @@ module.exports = {
   html: `    <div class="ve-band" aria-hidden="true"></div>
     <div class="hero-versatile" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <rect class="ve-handle" x="150" y="98" width="110" height="16" rx="8"/>
-        <circle class="ve-pivot" cx="264" cy="106" r="8"/>
-        <g class="ve-tool"><path d="M264 100L330 54l14 8-66 46z"/></g>
-        <g class="ve-tool t2"><path d="M264 104h78l10 8-10 8h-78z"/></g>
-        <g class="ve-tool t3"><path d="M264 110l72 40-8 12-64-40z"/></g>
-        <g class="ve-tool t4"><path d="M264 106l60-56 12 6-58 58z"/></g>
-        <circle class="ve-spark" cx="352" cy="50" r="3"/>
-        <circle class="ve-spark" cx="356" cy="130" r="2.5"/>
-        <circle class="ve-spark" cx="340" cy="42" r="2"/>
+        <rect class="ve-handle" x="86" y="98" width="86" height="16" rx="8"/>
+        <circle class="ve-pivot" cx="176" cy="106" r="8"/>
+        <g class="ve-tool"><path d="M176 100L232 64l12 8-68 44z"/></g>
+        <g class="ve-tool t2"><path d="M176 104h58l9 8-9 8h-58z"/></g>
+        <g class="ve-tool t3"><path d="M176 110l56 36-8 12-56-38z"/></g>
+        <g class="ve-tool t4"><path d="M176 106l48-48 11 6-53 50z"/></g>
+        <circle class="ve-spark" cx="250" cy="60" r="3"/>
+        <circle class="ve-spark" cx="252" cy="132" r="2.5"/>
+        <circle class="ve-spark" cx="240" cy="50" r="2"/>
       </svg>
     </div>`
 };
