@@ -21,19 +21,20 @@ module.exports = {
     <div class="hero-prevent" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
         <path class="pv-base" d="M40 182H860"/>
-        <path class="pv-rib" d="M300 76Q380 52 470 40M300 112H480M300 148Q380 172 470 184" style="opacity:.26;stroke-dasharray:5 9"/>
+        <path class="pv-rib" d="M222 74Q420 40 700 30M222 108Q460 104 820 100M222 144Q420 176 700 186" style="opacity:.42;stroke-dasharray:6 10"/>
+        <path class="pv-rib" d="M300 88Q480 70 640 62M300 126Q480 142 640 150" style="opacity:.28;stroke-dasharray:4 12"/>
         <g class="pv-shot" style="animation-delay:0s">
-          <circle cx="186" cy="78" r="7"/><path d="M182 74l8 8M190 74l-8 8"/>
+          <circle cx="58" cy="78" r="7"/><path d="M54 74l8 8M62 74l-8 8"/>
         </g>
         <g class="pv-shot" style="animation-delay:1s">
-          <circle cx="186" cy="112" r="7"/><path d="M182 108l8 8M190 108l-8 8"/>
+          <circle cx="58" cy="112" r="7"/><path d="M54 108l8 8M62 108l-8 8"/>
         </g>
         <g class="pv-shot" style="animation-delay:2s">
-          <circle cx="186" cy="146" r="7"/><path d="M182 142l8 8M190 142l-8 8"/>
+          <circle cx="58" cy="146" r="7"/><path d="M54 142l8 8M62 142l-8 8"/>
         </g>
-        <path class="pv-shield" d="M300 50Q346 66 346 108Q346 156 300 178Q254 156 254 108Q254 66 300 50Z"/>
-        <path class="pv-rib" d="M300 66V160M272 96H328"/>
-        <path class="pv-flash" d="M300 50Q346 66 346 108Q346 156 300 178Q254 156 254 108Q254 66 300 50Z"/>
+        <path class="pv-shield" d="M172 50Q218 66 218 108Q218 156 172 178Q126 156 126 108Q126 66 172 50Z"/>
+        <path class="pv-rib" d="M172 66V160M144 96H200"/>
+        <path class="pv-flash" d="M172 50Q218 66 218 108Q218 156 172 178Q126 156 126 108Q126 66 172 50Z"/>
       </svg>
     </div>`,
   mirror: false
