@@ -6,7 +6,7 @@
   "gloss": "多才多艺的 · 多用途的 · 适应性强的",
   "skin": {
     "name": "军刀红", "hero": "paper", "font": "condensed", "motif": "confetti",
-    "align": "left", "watermark": "多",
+    "align": "center",
     "palette": {
       "paper": "#F5F2EA", "paper2": "#E8E3D6",
       "accent": "#C0392B", "accentSoft": "#F7DAD5",

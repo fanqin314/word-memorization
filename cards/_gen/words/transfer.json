@@ -6,7 +6,7 @@
   "gloss": "转移 · 转让 · 换乘",
   "skin": {
     "name": "夜桥换乘", "hero": "split", "font": "sans", "motif": "vlines",
-    "align": "left", "watermark": "移",
+    "align": "center",
     "palette": {
       "paper": "#F2F1EC", "paper2": "#E3E2DA",
       "accent": "#C8763E", "accentSoft": "#F6E3D2",

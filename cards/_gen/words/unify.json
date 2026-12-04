@@ -6,7 +6,7 @@
   "gloss": "统一 · 使成一体 · 使一致",
   "skin": {
     "name": "铜绿齿轮", "hero": "split", "font": "sans", "motif": "dots",
-    "align": "left", "watermark": "合",
+    "align": "center",
     "palette": {
       "paper": "#F4F1E7", "paper2": "#E7E1D2",
       "accent": "#A8792C", "accentSoft": "#F2E4C8",
