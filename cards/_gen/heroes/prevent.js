@@ -21,8 +21,8 @@ module.exports = {
     <div class="hero-prevent" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
         <path class="pv-base" d="M40 182H860"/>
-        <path class="pv-rib" d="M222 74Q420 40 700 30M222 108Q460 104 820 100M222 144Q420 176 700 186" style="opacity:.42;stroke-dasharray:6 10"/>
-        <path class="pv-rib" d="M300 88Q480 70 640 62M300 126Q480 142 640 150" style="opacity:.28;stroke-dasharray:4 12"/>
+        <path class="pv-rib" d="M222 74Q420 40 700 30M222 108Q460 104 820 100M222 144Q420 176 700 186" style="opacity:.5;stroke:var(--cb-accent);stroke-dasharray:6 10"/>
+        <path class="pv-rib" d="M300 88Q480 70 640 62M300 126Q480 142 640 150" style="opacity:.34;stroke:var(--cb-accent);stroke-dasharray:4 12"/>
         <g class="pv-shot" style="animation-delay:0s">
           <circle cx="58" cy="78" r="7"/><path d="M54 74l8 8M62 74l-8 8"/>
         </g>
