@@ -44,5 +44,6 @@ module.exports = {
         <circle class="co-mote" style="animation-delay:2.6s" cx="510" cy="54" r="2.8"/>
         <circle class="co-mote" style="animation-delay:3.8s" cx="690" cy="58" r="2.4"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

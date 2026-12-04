@@ -6,7 +6,7 @@
   "gloss": "运动的 · 动能的",
   "skin": {
     "name": "电弧蓝", "hero": "dark", "font": "condensed", "motif": "hazard",
-    "align": "left", "wordSize": 104,
+    "align": "center", "wordSize": 104,
     "palette": {
       "paper": "#EDF1F2", "paper2": "#D8E2E4",
       "accent": "#F2C230", "accentSoft": "#FBF0C6",

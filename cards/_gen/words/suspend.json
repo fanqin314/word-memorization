@@ -6,7 +6,7 @@
   "gloss": "悬挂 · 暂停 · 停职",
   "skin": {
     "name": "吊桥半空", "hero": "split", "font": "sans", "motif": "vlines",
-    "align": "center", "watermark": "悬", "wordSize": 102,
+    "align": "center", "wordSize": 102,
     "palette": {
       "paper": "#F3F2EC", "paper2": "#E3E1D6",
       "accent": "#3C5578", "accentSoft": "#DCE2EC",

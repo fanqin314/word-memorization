@@ -42,5 +42,6 @@ module.exports = {
         <circle class="ob-pulse" cx="450" cy="68" r="14"/>
         <circle class="ob-dot" cx="450" cy="68" r="3.5"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

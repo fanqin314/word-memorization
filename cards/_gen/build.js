@@ -57,13 +57,26 @@ function renderSVG(scene) {
 }
 
 /* ---------------- 眉头装饰场景库 ---------------- */
-/* heroes/<word>.js 形如 { css:'…', html:'…' }；有则注入，没有就什么都不加。 */
+/* heroes/<word>.js 形如 { css:'…', html:'…' }；有则注入，没有就什么都不加。
+   通用对称化：把 SVG 内容复制一份水平翻转到右侧，让画面铺满整个眉头。
+   mod.mirror === false 可关闭（已自带对称/铺满的卡）。 */
+function mirrorHeroSVG(html, word) {
+  return html.replace(/<svg\b([^>]*)>([\s\S]*?)<\/svg>/g, (whole, attrs, inner) => {
+    const vb = (attrs.match(/viewBox\s*=\s*["']([^"']+)["']/) || [])[1];
+    if (!vb || inner.includes('data-hero-mirror')) return whole;
+    const W = vb.trim().split(/\s+/)[2];
+    if (!W || +W <= 0) return whole;
+    const flipped = `<g data-hero-mirror="1" transform="translate(${W},0) scale(-1,1)" opacity=".5">${inner}</g>`;
+    return `<svg${attrs}>${inner}${flipped}</svg>`;
+  });
+}
 function loadHero(word) {
   const file = path.join(HEROES, word + '.js');
   if (!fs.existsSync(file)) return null;
   const mod = require(file);
   if (!mod || typeof mod.html !== 'string' || !mod.html.trim()) die(`heroes/${word}.js 缺少 html 字段`);
-  const html = mod.html.trim();
+  let html = mod.html.trim();
+  if (mod.mirror !== false) html = mirrorHeroSVG(html, word);
   return {
     css: typeof mod.css === 'string' ? mod.css.trim() : '',
     html

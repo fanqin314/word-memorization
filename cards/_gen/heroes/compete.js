@@ -49,5 +49,6 @@ module.exports = {
         </g>
        </g>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

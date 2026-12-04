@@ -6,7 +6,7 @@
   "gloss": "阻止 · 预防 · 妨碍",
   "skin": {
     "name": "警戒盾线", "hero": "dark", "font": "condensed", "motif": "hazard",
-    "align": "left",
+    "align": "center",
     "palette": {
       "paper": "#F4F1E6", "paper2": "#E6E0CF",
       "accent": "#D3A61F", "accentSoft": "#F7EBC6",

@@ -228,7 +228,19 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <circle class="cr-dot" style="animation-delay:-.5s" cx="225" cy="140" r="6"/>
         <circle class="cr-dot" style="animation-delay:-1.5s" cx="450" cy="140" r="6"/>
         <circle class="cr-dot" style="animation-delay:-2.5s" cx="675" cy="140" r="6"/>
-      </svg>
+      <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
+        <path class="cr-wave" d="M0 60Q112 20 225 60T450 60T675 60T900 60"/>
+        <path class="cr-wave b" d="M0 140Q112 100 225 140T450 140T675 140T900 140"/>
+        <g class="cr-link">
+          <path d="M225 60V140M450 60V140M675 60V140"/>
+        </g>
+        <circle class="cr-dot" cx="225" cy="60" r="6"/>
+        <circle class="cr-dot" style="animation-delay:-1s" cx="450" cy="60" r="6"/>
+        <circle class="cr-dot" style="animation-delay:-2s" cx="675" cy="60" r="6"/>
+        <circle class="cr-dot" style="animation-delay:-.5s" cx="225" cy="140" r="6"/>
+        <circle class="cr-dot" style="animation-delay:-1.5s" cx="450" cy="140" r="6"/>
+        <circle class="cr-dot" style="animation-delay:-2.5s" cx="675" cy="140" r="6"/>
+      </g></svg>
     </div>
     <div class="hero-inner">
       <div class="word-row">

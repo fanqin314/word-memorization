@@ -6,7 +6,7 @@
   "gloss": "预测 · 预言 · 预报",
   "skin": {
     "name": "棱镜先见", "hero": "dark", "font": "condensed", "motif": "waves",
-    "align": "center", "watermark": "预", "wordSize": 104,
+    "align": "center", "wordSize": 104,
     "palette": {
       "paper": "#F4F1EA", "paper2": "#E4DFD3",
       "accent": "#5D4A8A", "accentSoft": "#E4DDF1",
