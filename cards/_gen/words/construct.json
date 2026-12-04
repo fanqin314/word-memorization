@@ -6,7 +6,7 @@
   "gloss": "建造 · 构筑 · 构思",
   "skin": {
     "name": "拱券合拢", "hero": "paper", "font": "serif", "motif": "blueprint",
-    "align": "left", "watermark": "筑", "wordSize": 104,
+    "align": "left", "wordSize": 104,
     "palette": {
       "paper": "#F5EFE6", "paper2": "#E7DCCB",
       "accent": "#A44B2F", "accentSoft": "#F2DCD2",
