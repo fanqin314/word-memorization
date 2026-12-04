@@ -30,12 +30,15 @@ module.exports = {
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
         <path class="ab-water" d="M20 176q28-8 56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0"/>
         <path class="ab-water" d="M20 190q28 8 56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0" style="opacity:.12"/>
-        <path class="ab-step" d="M78 162q34-8 62-20t58-10"/>
-        <rect class="ab-case" x="132" y="130" width="30" height="24" rx="3"/>
-        <path class="ab-case" d="M140 130v-6h14v6" fill="none"/>
-        <path class="ab-hull" d="M392 150q28 18 56 0l-8 20h-40z"/>
-        <path class="ab-sail" d="M420 146V86l30 60z"/>
-        <path class="ab-sail" d="M420 96l-20 50z" opacity=".5"/>
+        <path class="ab-step" d="M72 162q30-8 54-18t56-8"/>
+        <rect class="ab-case" x="112" y="130" width="30" height="24" rx="3"/>
+        <path class="ab-case" d="M120 130v-6h14v6" fill="none"/>
+        <path class="ab-hull" d="M212 150q28 18 56 0l-8 20h-40z"/>
+        <path class="ab-sail" d="M240 146V86l30 60z"/>
+        <path class="ab-sail" d="M240 96l-20 50z" opacity=".5"/>
+        <circle class="ab-sail" cx="700" cy="96" r="26" style="fill-opacity:.14;stroke-opacity:.4"/>
+        <path class="ab-sail" d="M560 168q34-16 72-4t84 2" style="fill-opacity:.1;stroke-opacity:.3"/>
+        <path class="ab-sail" d="M470 70l12-5M478 82l7 4M520 58l12-4M528 70l7 4" style="fill:none;stroke-opacity:.35"/>
       </svg>
     </div>`,
   mirror: false
