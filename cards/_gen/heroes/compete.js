@@ -29,6 +29,7 @@ module.exports = {
   html: `    <div class="cp-band" aria-hidden="true"></div>
     <div class="hero-compete" aria-hidden="true">
       <svg viewBox="0 0 900 210" preserveAspectRatio="none" role="presentation">
+       <g transform="translate(0 46)">
         <path class="cp-rail" d="M36 150Q250 150 410 106"/>
         <path class="cp-rail" d="M864 150Q650 150 490 106"/>
         <path class="cp-stream" d="M36 150Q250 150 410 106"/>
@@ -46,6 +47,7 @@ module.exports = {
         <g class="cp-spark">
           <path d="M450 64V48M450 148v16M400 106h-16M500 106h16M416 72l-12-12M484 72l12-12M416 140l-12 12M484 140l12 12"/>
         </g>
+       </g>
       </svg>
     </div>`
 };
