@@ -1,0 +1,258 @@
+- article [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic "evaluate" [ref=e6]:
+        - generic [ref=e7]: e
+        - generic [ref=e8]: v
+        - generic [ref=e9]: a
+        - generic [ref=e10]: l
+        - generic [ref=e11]: u
+        - generic [ref=e12]: a
+        - generic [ref=e13]: t
+        - generic [ref=e14]: e
+      - button "朗读" [ref=e15] [cursor=pointer]: 🔊
+    - generic [ref=e16]:
+      - generic [ref=e17] [cursor=pointer]: 英 /ɪˈvæljueɪt/ · 美 /ɪˈvæljueɪt/
+      - generic [ref=e18]: v.
+    - generic [ref=e19]: evaluate 评估 · 评价 · 估算
+  - generic [ref=e20]:
+    - generic [ref=e21]:
+      - heading "1 词根 · 词族" [level=2] [ref=e22]:
+        - generic [ref=e23]: "1"
+        - generic [ref=e24]: 词根 · 词族
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: e- + valu + -ate
+          - text: （valere＝有价值） → "把价值算清楚" → 评估
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - generic [ref=e30]: v.
+            - generic [ref=e31]: evaluate
+            - generic [ref=e32]: /ɪˈvæljueɪt/
+            - generic [ref=e33]: 评估；评价
+          - generic [ref=e34]:
+            - generic [ref=e35]: n.
+            - generic [ref=e36]: evaluation
+            - generic [ref=e37]: /ɪˌvæljuˈeɪʃn/
+            - generic [ref=e38]: 评估；评价
+          - generic [ref=e39]:
+            - generic [ref=e40]: n.
+            - generic [ref=e41]: value
+            - generic [ref=e42]: /ˈvæljuː/
+            - generic [ref=e43]: 价值；重视
+          - generic [ref=e44]:
+            - generic [ref=e45]: adj.
+            - generic [ref=e46]: valuable
+            - generic [ref=e47]: /ˈvæljuəbl/
+            - generic [ref=e48]: 有价值的；宝贵的
+          - generic [ref=e49]:
+            - generic [ref=e50]: adj.
+            - generic [ref=e51]: invaluable
+            - generic [ref=e52]: /ɪnˈvæljuəbl/
+            - generic [ref=e53]: 无价的；极宝贵的
+          - generic [ref=e54]:
+            - generic [ref=e55]: adj.
+            - generic [ref=e56]: valid
+            - generic [ref=e57]: /ˈvælɪd/
+            - generic [ref=e58]: 有效的；合理的
+          - generic [ref=e59]:
+            - generic [ref=e60]: v.
+            - generic [ref=e61]: validate
+            - generic [ref=e62]: /ˈvælɪdeɪt/
+            - generic [ref=e63]: 验证；使生效
+          - generic [ref=e64]:
+            - generic [ref=e65]: adj.
+            - generic [ref=e66]: equivalent
+            - generic [ref=e67]: /ɪˈkwɪvələnt/
+            - generic [ref=e68]: 等价的；相当的
+    - generic [ref=e69]:
+      - heading "2 意象卡 · 一句话记住" [level=2] [ref=e70]:
+        - generic [ref=e71]: "2"
+        - generic [ref=e72]: 意象卡 · 一句话记住
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]: 核心画面
+          - paragraph [ref=e76]: evaluate = 一块带夹子的评分板，三行小方框逐个打勾，条形有长有短，右栏一排分数刻度。
+          - paragraph [ref=e77]: e-（向外）+ valu（价值）+ -ate → 把价值一项项算清楚：评估、评价。
+        - img [ref=e79]:
+          - generic [ref=e100]: 打分
+          - generic [ref=e104]: 对照
+    - generic [ref=e106]:
+      - heading "3 核心搭配 · 语块记忆" [level=2] [ref=e107]:
+        - generic [ref=e108]: "3"
+        - generic [ref=e109]: 核心搭配 · 语块记忆
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - generic [ref=e112]: evaluate the results
+          - generic [ref=e113]: 评估结果
+        - generic [ref=e114]:
+          - generic [ref=e115]: evaluate performance
+          - generic [ref=e116]: 评估表现
+        - generic [ref=e117]:
+          - generic [ref=e118]: a fair evaluation
+          - generic [ref=e119]: 公正的评价
+        - generic [ref=e120]:
+          - generic [ref=e121]: evaluate the impact
+          - generic [ref=e122]: 评估影响
+        - generic [ref=e123]:
+          - generic [ref=e124]: evaluate against
+          - generic [ref=e125]: 对照…进行评估
+    - generic [ref=e126]:
+      - heading "4 真题例句 · 语境记忆" [level=2] [ref=e127]:
+        - generic [ref=e128]: "4"
+        - generic [ref=e129]: 真题例句 · 语境记忆
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: 2020 考研 · 阅读
+          - paragraph [ref=e133]:
+            - text: We need more data to
+            - emphasis [ref=e134]: evaluate
+            - text: the policy's impact.
+          - paragraph [ref=e135]: 我们需要更多数据来评估这项政策的影响。
+        - generic [ref=e136]:
+          - generic [ref=e137]: 2019 六级 · 听力
+          - paragraph [ref=e138]:
+            - text: Each proposal will be
+            - emphasis [ref=e139]: evaluate
+            - text: d by an independent panel.
+          - paragraph [ref=e140]: 每份提案都将由一个独立小组评估。
+        - generic [ref=e141]:
+          - generic [ref=e142]: 2021 考研 · 翻译
+          - paragraph [ref=e143]:
+            - text: Teachers
+            - emphasis [ref=e144]: evaluate
+            - text: student work against a clear standard.
+          - paragraph [ref=e145]: 教师依据明确的标准评价学生作业。
+        - generic [ref=e146]:
+          - generic [ref=e147]: 2018 雅思 · 写作
+          - paragraph [ref=e148]:
+            - text: It is hard to
+            - emphasis [ref=e149]: evaluate
+            - text: progress without clear goals.
+          - paragraph [ref=e150]: 没有明确目标，很难评估进展。
+    - generic [ref=e151]:
+      - heading "5 易错提醒 · 先防错" [level=2] [ref=e152]:
+        - generic [ref=e153]: "5"
+        - generic [ref=e154]: 易错提醒 · 先防错
+      - generic [ref=e155]:
+        - generic [ref=e156]:
+          - generic [ref=e157]: 拼写
+          - text: evaluate 开头是 e-v-a-l，不要多写一个 i 变成 ivaluate。
+          - text: ivaluate → evaluate
+        - generic [ref=e159]:
+          - generic [ref=e160]: 词性
+          - text: 名词是 evaluation，不是 evalution。
+          - text: evalution → evaluation
+        - generic [ref=e162]:
+          - generic [ref=e163]: 搭配
+          - text: evaluate 是及物动词，直接跟宾语，不加 on。
+          - text: evaluate on the results → evaluate the results
+    - generic [ref=e165]:
+      - heading "6 易混辨析 · 一句话区分" [level=2] [ref=e166]:
+        - generic [ref=e167]: "6"
+        - generic [ref=e168]: 易混辨析 · 一句话区分
+      - table [ref=e169]:
+        - rowgroup [ref=e170]:
+          - row "evaluate★ 按标准衡量价值或效果 evaluate the results" [ref=e171]:
+            - cell "evaluate★" [ref=e172]
+            - cell "按标准衡量价值或效果" [ref=e173]
+            - cell "evaluate the results" [ref=e174]
+          - row "assess 评估状况、风险，偏专业 assess the risk" [ref=e175]:
+            - cell "assess" [ref=e176]
+            - cell "评估状况、风险，偏专业" [ref=e177]
+            - cell "assess the risk" [ref=e178]
+          - row "estimate 估算数量，不要求精确 estimate the cost" [ref=e179]:
+            - cell "estimate" [ref=e180]
+            - cell "估算数量，不要求精确" [ref=e181]
+            - cell "estimate the cost" [ref=e182]
+          - row "judge 下判断、评判人 judge by appearance" [ref=e183]:
+            - cell "judge" [ref=e184]
+            - cell "下判断、评判人" [ref=e185]
+            - cell "judge by appearance" [ref=e186]
+          - row "measure 测量具体数值 measure the length" [ref=e187]:
+            - cell "measure" [ref=e188]
+            - cell "测量具体数值" [ref=e189]
+            - cell "measure the length" [ref=e190]
+          - row "appraise 专业估价（房产、绩效） appraise the house" [ref=e191]:
+            - cell "appraise" [ref=e192]
+            - cell "专业估价（房产、绩效）" [ref=e193]
+            - cell "appraise the house" [ref=e194]
+      - paragraph [ref=e195]: 口诀：evaluate 看效果，assess 看风险，estimate 猜数值，measure 量尺寸。
+    - generic [ref=e196]:
+      - heading "7 首字母填空 · 提取练习" [level=2] [ref=e197]:
+        - generic [ref=e198]: "7"
+        - generic [ref=e199]: 首字母填空 · 提取练习
+      - paragraph [ref=e200]: 先自己想完整单词，再点空格看答案。想不出来的，在纸上写一遍。
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - paragraph [ref=e203]:
+            - text: We need more data to
+            - generic [ref=e204]: e
+            - generic [ref=e205] [cursor=pointer]: valuate
+            - text: the policy's impact.
+          - paragraph [ref=e206]: 提示：不定式后动词原形
+        - generic [ref=e207]:
+          - paragraph [ref=e208]:
+            - text: Each proposal will be
+            - generic [ref=e209]: e
+            - generic [ref=e210] [cursor=pointer]: valuated
+            - text: by an independent panel.
+          - paragraph [ref=e211]: 提示：被动语态：be + 过去分词
+        - generic [ref=e212]:
+          - paragraph [ref=e213]:
+            - text: The
+            - generic [ref=e214]: e
+            - generic [ref=e215] [cursor=pointer]: valuation
+            - text: of teachers' performance is a sensitive issue.
+          - paragraph [ref=e216]: 提示：名词：评估
+        - generic [ref=e217]:
+          - paragraph [ref=e218]:
+            - text: It is hard to
+            - generic [ref=e219]: e
+            - generic [ref=e220] [cursor=pointer]: valuate
+            - text: progress without clear standards.
+          - paragraph [ref=e221]: 提示：不定式后动词原形
+        - generic [ref=e222]:
+          - paragraph [ref=e223]:
+            - text: Researchers are
+            - generic [ref=e224]: e
+            - generic [ref=e225] [cursor=pointer]: valuating
+            - text: the effects of the new drug.
+          - paragraph [ref=e226]: 提示：are + -ing
+    - generic [ref=e227]:
+      - heading "8 造句练习 · 产出" [level=2] [ref=e228]:
+        - generic [ref=e229]: "8"
+        - generic [ref=e230]: 造句练习 · 产出
+      - generic [ref=e231]:
+        - paragraph [ref=e232]: 用 evaluate 造一句自己的句子，刻意用上今天学的一个搭配。
+        - textbox "Evaluate the process, not just the result." [ref=e233]
+        - generic [ref=e234]:
+          - button "💾 保存到本地" [ref=e235] [cursor=pointer]
+          - button "清空" [ref=e236] [cursor=pointer]
+          - generic [ref=e237]: ✓ 已保存
+    - generic [ref=e238]:
+      - heading "9 复习打卡 · 点击标记" [level=2] [ref=e239]:
+        - generic [ref=e240]: "9"
+        - generic [ref=e241]: 复习打卡 · 点击标记
+      - generic [ref=e242]:
+        - generic [ref=e243] [cursor=pointer]:
+          - generic [ref=e244]: D1
+          - generic [ref=e245]:
+            - text: 今天
+            - text: 说出 evaluate 的 3 个搭配
+        - generic [ref=e246] [cursor=pointer]:
+          - generic [ref=e247]: D3
+          - generic [ref=e248]:
+            - text: 三天后
+            - text: 区分 evaluate / assess / estimate
+        - generic [ref=e249] [cursor=pointer]:
+          - generic [ref=e250]: D7
+          - generic [ref=e251]:
+            - text: 一周后
+            - text: 默写 valu 词族 8 个词
+        - generic [ref=e252] [cursor=pointer]:
+          - generic [ref=e253]: D15
+          - generic [ref=e254]:
+            - text: 半月后
+            - text: 遮住释义，复述评板上打勾量分的画面
+      - paragraph [ref=e255]: 💡 打卡状态保存在本地浏览器，刷新不丢
