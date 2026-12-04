@@ -37,5 +37,6 @@ module.exports = {
         <circle class="sf-drop" cx="204" cy="86" r="3" style="animation-delay:1s"/>
         <path class="sf-mark" d="M268 120l10 10 18-22" stroke-width="2.4"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

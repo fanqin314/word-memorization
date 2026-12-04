@@ -28,6 +28,10 @@ module.exports = {
         <path class="ev-tick" d="M110 152l-5 9M136 138l-3 9M170 134v9M204 138l3 9M230 152l5 9"/>
         <path class="ev-post" d="M170 84V174"/>
         <rect class="ev-base" x="132" y="174" width="76" height="7" rx="3.5"/>
+        <path class="ev-scale" d="M40 190H860" style="opacity:.2"/>
+        <rect class="ev-load" x="640" y="176" width="26" height="14" rx="2" style="opacity:.35"/>
+        <rect class="ev-load" x="690" y="180" width="16" height="10" rx="2" style="opacity:.28"/>
+        <rect class="ev-load" x="760" y="178" width="20" height="12" rx="2" style="opacity:.22"/>
         <g class="ev-beam">
           <path d="M56 80H284"/>
           <circle cx="170" cy="80" r="5.5" class="ev-pan"/>
@@ -44,5 +48,6 @@ module.exports = {
           <path d="M164 160l6 10 6-10z"/>
         </g>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

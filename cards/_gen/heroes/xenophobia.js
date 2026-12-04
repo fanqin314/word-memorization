@@ -18,15 +18,17 @@ module.exports = {
   html: `    <div class="xp-band" aria-hidden="true"></div>
     <div class="hero-xenophobia" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <rect class="xp-wall" x="196" y="52" width="22" height="128" rx="3"/>
-        <path class="xp-brick" d="M196 84h22M196 116h22M196 148h22"/>
-        <path class="xp-bounce" d="M66 116Q130 96 190 112"/>
-        <path class="xp-bounce" d="M74 148Q136 132 190 144" opacity=".6"/>
+        <rect class="xp-wall" x="176" y="52" width="22" height="128" rx="3"/>
+        <path class="xp-brick" d="M176 84h22M176 116h22M176 148h22"/>
+        <path class="xp-bounce" d="M66 116Q120 96 170 112"/>
+        <path class="xp-bounce" d="M74 148Q126 132 170 144" opacity=".6"/>
         <circle class="xp-outsider" cx="60" cy="116" r="8"/>
         <circle class="xp-outsider o2" cx="70" cy="148" r="6"/>
-        <circle class="xp-inside" cx="248" cy="118" r="7"/>
-        <circle class="xp-inside" cx="270" cy="128" r="6"/>
-        <circle class="xp-inside" cx="262" cy="104" r="5"/>
+        <circle class="xp-inside" cx="204" cy="118" r="7"/>
+        <circle class="xp-inside" cx="216" cy="130" r="6"/>
+        <circle class="xp-inside" cx="210" cy="102" r="5"/>
+        <path class="xp-brick" d="M20 180H870" style="opacity:.22"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

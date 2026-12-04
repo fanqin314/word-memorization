@@ -28,14 +28,15 @@ module.exports = {
   html: `    <div class="ab-band" aria-hidden="true"></div>
     <div class="hero-abandon" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="ab-water" d="M40 176q28-8 56 0t56 0t56 0t56 0t56 0t56 0"/>
-        <path class="ab-water" d="M40 190q28 8 56 0t56 0t56 0t56 0t56 0t56 0" style="opacity:.12"/>
-        <path class="ab-step" d="M62 160q28-6 52-16t46-8"/>
-        <rect class="ab-case" x="98" y="130" width="30" height="24" rx="3"/>
-        <path class="ab-case" d="M106 130v-6h14v6" fill="none"/>
-        <path class="ab-hull" d="M196 150q28 18 56 0l-8 20h-40z"/>
-        <path class="ab-sail" d="M224 146V86l30 60z"/>
-        <path class="ab-sail" d="M224 96l-20 50z" opacity=".5"/>
+        <path class="ab-water" d="M20 176q28-8 56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0"/>
+        <path class="ab-water" d="M20 190q28 8 56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0t56 0" style="opacity:.12"/>
+        <path class="ab-step" d="M78 162q34-8 62-20t58-10"/>
+        <rect class="ab-case" x="132" y="130" width="30" height="24" rx="3"/>
+        <path class="ab-case" d="M140 130v-6h14v6" fill="none"/>
+        <path class="ab-hull" d="M392 150q28 18 56 0l-8 20h-40z"/>
+        <path class="ab-sail" d="M420 146V86l30 60z"/>
+        <path class="ab-sail" d="M420 96l-20 50z" opacity=".5"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

@@ -32,13 +32,15 @@ module.exports = {
   html: `    <div class="an-band" aria-hidden="true"></div>
     <div class="hero-anticipate" aria-hidden="true">
       <svg viewBox="0 0 900 210" preserveAspectRatio="none" role="presentation">
-        <path class="an-horizon" d="M30 158H330"/>
-        <path class="an-horizon" d="M30 178H330" style="opacity:.16"/>
+        <path class="an-horizon" d="M30 158H856"/>
+        <path class="an-horizon" d="M30 178H856" style="opacity:.16"/>
+        <path class="an-horizon" d="M560 158q46-16 84 0t80 0t92 0" style="opacity:.3"/>
         <circle class="an-sun" cx="176" cy="150" r="30"/>
         <path class="an-ray" d="M176 110V92M140 118l-10-12M212 118l10-12M124 150h-14M228 150h14"/>
         <path class="an-track" d="M96 200q40-30 80-42"/>
         <path class="an-figure" d="M118 150q8-16 20-16t20 16M138 134v-16M126 124l12-8 12 8"/>
         <path class="an-figure" d="M136 118l26-8" stroke-width="3"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

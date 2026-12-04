@@ -8,10 +8,10 @@ module.exports = {
 .hero-facilitate svg{position:absolute;left:0;right:0;bottom:6px;width:100%;height:auto;opacity:.82;}
 .hero-facilitate .fa-rough{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;opacity:.22;}
 .hero-facilitate .fa-smooth-base{fill:none;stroke:var(--cb-accent);stroke-width:2.2;stroke-linecap:round;opacity:.3;}
-.hero-facilitate .fa-smooth{fill:none;stroke:var(--cb-accent);stroke-width:2.4;stroke-linecap:round;opacity:.7;stroke-dasharray:160;stroke-dashoffset:160;animation:faDraw 4.5s ease-in-out infinite;}
+.hero-facilitate .fa-smooth{fill:none;stroke:var(--cb-accent);stroke-width:2.4;stroke-linecap:round;opacity:.7;stroke-dasharray:340;stroke-dashoffset:340;animation:faDraw 4.5s ease-in-out infinite;}
 .hero-facilitate .fa-arrow{fill:var(--cb-2);fill-opacity:.6;animation:faGo 4.5s ease-in-out infinite;}
 .hero-facilitate .fa-gap{fill:none;stroke:var(--cb-3);stroke-width:1.3;stroke-dasharray:3 6;opacity:.4;}
-@keyframes faDraw{0%,6%{stroke-dashoffset:160;}42%,85%{stroke-dashoffset:0;}100%{stroke-dashoffset:160;}}
+@keyframes faDraw{0%,6%{stroke-dashoffset:340;}42%,85%{stroke-dashoffset:0;}100%{stroke-dashoffset:340;}}
 @keyframes faGo{0%,8%{transform:translateX(-14px);opacity:.4;}45%,85%{transform:translateX(16px);opacity:1;}100%{transform:translateX(-14px);opacity:.4;}}
 /* —— 专属字母动画：顺轨道滑入归位 —— */
 .word-anim .letter{opacity:0;animation:faSlide 1.1s cubic-bezier(.25,.8,.3,1) forwards;}
@@ -31,11 +31,12 @@ module.exports = {
   html: `    <div class="fa-band" aria-hidden="true"></div>
     <div class="hero-facilitate" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="fa-rough" d="M44 158l18-14 18 16 18-20 18 18 18-12 18 16 18-18 18 14 18-10 18 12"/>
-        <path class="fa-gap" d="M44 182H300"/>
-        <path class="fa-smooth-base" d="M56 130Q168 112 280 130"/>
-        <path class="fa-smooth" d="M56 130Q168 112 280 130"/>
-        <path class="fa-arrow" d="M262 118l22 12-22 12z"/>
+        <path class="fa-rough" d="M44 158l18-14 18 16 18-20 18 18 18-12 18 16 18-18 18 14 18-10 18 12 18-14 18 16"/>
+        <path class="fa-gap" d="M40 182H860"/>
+        <path class="fa-smooth-base" d="M56 130Q450 92 856 130"/>
+        <path class="fa-smooth" d="M56 130Q450 92 856 130"/>
+        <path class="fa-arrow" d="M778 114l24 12-24 12z"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

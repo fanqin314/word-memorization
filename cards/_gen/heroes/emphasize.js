@@ -29,13 +29,14 @@ module.exports = {
   html: `    <div class="em-band" aria-hidden="true"></div>
     <div class="hero-emphasize" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="em-line" d="M56 78H300"/>
-        <path class="em-line" d="M56 106H300"/>
-        <path class="em-line hot" d="M126 134H236"/>
-        <path class="em-line" d="M56 162H300"/>
+        <path class="em-line" d="M56 78H856"/>
+        <path class="em-line" d="M56 106H856"/>
+        <path class="em-line hot" d="M126 134H236M560 134H856"/>
+        <path class="em-line" d="M56 162H856"/>
         <ellipse class="em-mark" cx="180" cy="106" rx="62" ry="30" transform="rotate(-4 180 106)"/>
         <circle class="em-ink" cx="248" cy="64" r="3"/>
         <circle class="em-ink" cx="72" cy="150" r="2.5"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

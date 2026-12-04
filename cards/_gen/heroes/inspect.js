@@ -48,5 +48,6 @@ module.exports = {
         <path class="in-gate" d="M438 148V98Q438 92 444 92H486Q492 92 492 98V148"/>
         <path class="in-scan" d="M444 104H486"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

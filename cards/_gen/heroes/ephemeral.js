@@ -26,6 +26,12 @@ module.exports = {
         <circle class="ep-mote" style="animation-delay:1.3s" cx="240" cy="118" r="2.5"/>
         <circle class="ep-mote" style="animation-delay:2.2s" cx="270" cy="134" r="3"/>
         <circle class="ep-mote" style="animation-delay:3.1s" cx="300" cy="116" r="2.2"/>
+        <circle class="ep-mote" style="animation-delay:.9s" cx="520" cy="104" r="2.6"/>
+        <circle class="ep-mote" style="animation-delay:1.8s" cx="600" cy="132" r="2.3"/>
+        <circle class="ep-mote" style="animation-delay:2.7s" cx="672" cy="98" r="2.8"/>
+        <circle class="ep-mote" style="animation-delay:3.6s" cx="740" cy="126" r="2.2"/>
+        <circle class="ep-mote" style="animation-delay:4.3s" cx="790" cy="92" r="2.5"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

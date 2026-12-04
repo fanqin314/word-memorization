@@ -38,5 +38,6 @@ module.exports = {
         <rect class="dl-sign" x="240" y="20" width="68" height="22" rx="3" style="fill-opacity:.2;"/>
         <path class="dl-foot" d="M160 176l-8-12m20 12 8-12m-14-4-8-12m20 12 8-12"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

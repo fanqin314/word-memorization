@@ -32,5 +32,6 @@ module.exports = {
         </g>
         <path class="cd-bolt" d="M394 22l-22 54h26l-20 64 48-74h-26l18-44z"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

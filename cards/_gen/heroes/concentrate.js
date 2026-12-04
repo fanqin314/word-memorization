@@ -36,10 +36,14 @@ module.exports = {
         <path class="cc-ray r2" d="M48 164L164 104"/>
         <path class="cc-ray r3" d="M48 104H164"/>
         <path class="cc-ray" d="M110 36L164 104"/>
+        <path class="cc-ray r3" d="M860 52L192 100" style="opacity:.22"/>
+        <path class="cc-ray r3" d="M860 156L192 110" style="opacity:.2"/>
+        <path class="cc-ray r2" d="M720 30L190 98" style="opacity:.16"/>
         <path class="cc-ray r2" d="M110 172L164 104"/>
         <circle class="cc-halo" cx="176" cy="104" r="26"/>
         <circle class="cc-halo" cx="176" cy="104" r="38" opacity=".2"/>
         <circle class="cc-focus" cx="176" cy="104" r="12" style="transform-box:fill-box;transform-origin:center;"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

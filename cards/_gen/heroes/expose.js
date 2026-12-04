@@ -40,5 +40,6 @@ module.exports = {
           <path class="ep-fold" d="M498 22V142M540 22V142M582 22V142M624 22V142M666 22V142M708 22V142"/>
         </g>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

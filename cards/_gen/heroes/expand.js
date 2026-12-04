@@ -20,7 +20,8 @@ module.exports = {
   html: `    <div class="xp-band" aria-hidden="true"></div>
     <div class="hero-expand" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="xp-ground" d="M34 172H314"/>
+        <path class="xp-ground" d="M34 172H856"/>
+        <path class="xp-ground" d="M520 146h300M560 196h250" style="opacity:.14"/>
         <g>
           <ellipse class="xp-ring r1" cx="170" cy="104" rx="62" ry="34"/>
           <ellipse class="xp-ring r2" cx="170" cy="104" rx="62" ry="34"/>
@@ -40,5 +41,6 @@ module.exports = {
           <line x1="192" y1="104" x2="222" y2="104"/><path d="M226 104l-12-7v14z"/>
         </g>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

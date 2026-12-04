@@ -20,17 +20,18 @@ module.exports = {
   html: `    <div class="pd-band" aria-hidden="true"></div>
     <div class="hero-predict" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="pd-grid" d="M30 160H300M30 40H300"/>
-        <path class="pd-real" d="M30 142L66 126L102 136L138 98L174 110L210 74"/>
+        <path class="pd-grid" d="M30 160H860M30 40H860"/>
+        <path class="pd-real" d="M40 142L112 122L184 136L256 90L328 106L420 62"/>
         <g>
-          <path class="pd-future" d="M210 74Q246 42 282 32"/>
-          <path class="pd-future" d="M210 74Q246 112 282 122"/>
-          <path class="pd-hi" d="M210 74Q248 72 288 70"/>
-          <circle class="pd-end dim" cx="282" cy="32" r="3.5"/>
-          <circle class="pd-end" cx="288" cy="70" r="5"/>
-          <circle class="pd-end dim" cx="282" cy="122" r="3.5"/>
+          <path class="pd-future" d="M420 62Q600 26 780 22"/>
+          <path class="pd-future" d="M420 62Q600 110 780 126"/>
+          <path class="pd-hi" d="M420 62Q610 58 800 56"/>
+          <circle class="pd-end dim" cx="780" cy="22" r="3.5"/>
+          <circle class="pd-end" cx="800" cy="56" r="5"/>
+          <circle class="pd-end dim" cx="780" cy="126" r="3.5"/>
         </g>
-        <circle class="pd-now" cx="210" cy="74" r="6"/>
+        <circle class="pd-now" cx="420" cy="62" r="6"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

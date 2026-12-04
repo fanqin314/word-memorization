@@ -29,5 +29,6 @@ module.exports = {
         <circle class="cr-dot" style="animation-delay:-1.5s" cx="450" cy="140" r="6"/>
         <circle class="cr-dot" style="animation-delay:-2.5s" cx="675" cy="140" r="6"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };

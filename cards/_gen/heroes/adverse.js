@@ -22,9 +22,10 @@ module.exports = {
         <path class="av-wave w2" d="M900 104Q780 80 660 104T420 104T180 104T-60 104"/>
         <path class="av-wave w3" d="M900 148Q780 124 660 148T420 148T180 148T-60 148"/>
         <path class="av-gust" d="M880 76H700M860 120H690M890 164H720"/>
-        <path class="av-hull" d="M300 92l-40 34 40 34z"/>
-        <path class="av-hull" d="M300 92l40 34-40 34z" style="fill-opacity:.1"/>
-        <circle class="av-spark" cx="276" cy="126" r="3"/>
+        <path class="av-hull" d="M410 92l-40 34 40 34z"/>
+        <path class="av-hull" d="M410 92l40 34-40 34z" style="fill-opacity:.1"/>
+        <circle class="av-spark" cx="386" cy="126" r="3"/>
       </svg>
-    </div>`
+    </div>`,
+  mirror: false
 };
