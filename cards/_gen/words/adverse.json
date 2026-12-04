@@ -6,7 +6,7 @@
   "gloss": "不利的 · 有害的 · 相反的",
   "skin": {
     "name": "逆风海面", "hero": "dark", "font": "condensed", "motif": "waves",
-    "align": "left",
+    "align": "center",
     "palette": {
       "paper": "#EFF1EC", "paper2": "#DFE4DE",
       "accent": "#3D8CA0", "accentSoft": "#D9E8EC",
