@@ -224,11 +224,16 @@ function renderLibGrid(q){
       ['1', '学习中', base.filter(w => masteryOf(w.word) === 1).length],
       ['2', '已掌握', base.filter(w => masteryOf(w.word) === 2).length]
     ];
+    /* 这一行每次都整体重建，先记下旧药丸的位置：新药丸从原地出发再滑过去 */
+    const oldOn = mrow.querySelector('.m-chip.on');
+    const from = oldOn ? {x: oldOn.offsetLeft, w: oldOn.offsetWidth} : null;
     mrow.classList.remove('rev');
-    mrow.innerHTML = chips.map(c =>
-      '<button class="m-chip' + (libMstKind === c[0] ? ' on' : '') + '" type="button" data-mst="' + c[0] + '">' +
-        c[1] + '<b>' + c[2] + '</b></button>').join('') +
+    mrow.innerHTML = '<i class="mst-pill" aria-hidden="true"></i>' +
+      chips.map(c =>
+        '<button class="m-chip' + (libMstKind === c[0] ? ' on' : '') + '" type="button" data-mst="' + c[0] + '">' +
+          c[1] + '<b>' + c[2] + '</b></button>').join('') +
       '<button class="m-brush" type="button" id="libMstBrush"' + (total ? '' : ' hidden') + '>刷这些</button>';
+    moveMstPill(mrow, from);
   }
 
   const grid = document.getElementById('libGrid');
@@ -269,6 +274,29 @@ function renderLibGrid(q){
       '</span>' +
     '</button>';
   }).join('');
+}
+
+/* 白药丸落到当前选中的那一档。给了 from（旧位置）就先原地摆好、强制重排，
+   再改成新位置——这一行刚重建，不这么做就没有可过渡的起点 */
+function moveMstPill(row, from){
+  const pill = row.querySelector('.mst-pill');
+  const on = row.querySelector('.m-chip.on');
+  if(!pill || !on) return;
+  if(from){
+    pill.classList.add('no-anim');
+    pill.style.width = from.w + 'px';
+    pill.style.transform = 'translateX(' + from.x + 'px)';
+    void pill.offsetWidth;
+    pill.classList.remove('no-anim');
+  } else {
+    pill.classList.add('no-anim');
+  }
+  pill.style.width = on.offsetWidth + 'px';
+  pill.style.transform = 'translateX(' + on.offsetLeft + 'px)';
+  if(!from){
+    void pill.offsetWidth;
+    pill.classList.remove('no-anim');
+  }
 }
 
 function renderLibDetail(L, list, hex, keepBadge){
@@ -341,6 +369,10 @@ function renderLibDetail(L, list, hex, keepBadge){
   if(keepBadge){
     const badge = document.getElementById('libBadge');
     if(badge) badge.style.visibility = 'visible';
+  } else {
+    /* 刚翻开这一个字母：分类条的数字从左往右依次落位 */
+    const mrow = document.getElementById('libDetailMst');
+    if(mrow) mrow.classList.add('enter');
   }
   /* 整页不再淡入，词卡各自错开一拍直接入场 */
   detail.querySelectorAll('.w-card').forEach((el, i) => {

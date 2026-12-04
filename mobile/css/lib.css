@@ -24,6 +24,7 @@
 }
 /* —— 列表页：胶囊凹槽 —— */
 .lib-mst{
+  position:relative;
   gap:4px;padding:3px;margin:0 0 .5rem;border-radius:999px;
   /* 与详情页顶栏同高同外距，翻页时这一行不会上下跳 */
   height:35px;box-sizing:border-box;
@@ -34,9 +35,22 @@
   -webkit-backdrop-filter:blur(10px) saturate(130%);
   backdrop-filter:blur(10px) saturate(130%);
 }
+/* 凹槽里那枚白色药丸：位置和宽度由 JS 量出选中芯片的真实盒子后写入，
+   换档时滑过去，末段略过冲，落位带回一点惯性 */
+.mst-pill{
+  position:absolute;left:0;top:3px;bottom:3px;width:0;
+  border-radius:999px;background:#FFFFFF;
+  box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 16%,transparent),
+             0 0 0 1px color-mix(in srgb,var(--ink) 6%,transparent),
+             inset 0 1px 0 rgba(255,255,255,.95);
+  transform:translateX(0);
+  transition:transform .46s cubic-bezier(.34,1.4,.5,1),width .46s cubic-bezier(.34,1.4,.5,1);
+  pointer-events:none;will-change:transform;
+}
+.mst-pill.no-anim{transition:none;}
 /* —— 详情页：一条底线上的分栏（与列表页同高同外距） —— */
 .detail-mst{
-  flex:1;min-width:0;margin:0;gap:2px;
+  flex:1;min-width:0;margin:0;gap:4px;
 }
 .lib-mst::-webkit-scrollbar,.detail-mst::-webkit-scrollbar{display:none;}
 /* 打开某个字母时这一行直接收起：不动布局，测量和落点都不受影响 */
@@ -45,7 +59,7 @@
   flex:1 1 auto;min-width:0;height:28px;padding:0 6px;
   display:inline-flex;align-items:center;justify-content:center;gap:.22rem;cursor:pointer;
   border:0;border-radius:0;background:transparent;color:var(--ink-mute);
-  position:relative;white-space:nowrap;-webkit-tap-highlight-color:transparent;
+  position:relative;z-index:1;white-space:nowrap;-webkit-tap-highlight-color:transparent;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.05em;
   transition:color .18s,background .18s var(--ease),box-shadow .18s;
 }
@@ -55,29 +69,32 @@
   letter-spacing:-.02em;font-variant-numeric:tabular-nums;
   color:color-mix(in srgb,var(--ink) 46%,transparent);
   transition:color .18s;
-  /* 每次切换筛选这一行都会重建，数字从左往右依次滑入 */
-  animation:numIn .3s var(--ease) both;
+  /* 切换筛选是原地换数，数字不做动画；只有从详情页退回时才滑入一次 */
 }
 @keyframes numIn{
   from{opacity:0;transform:translateX(-6px);}
   to{opacity:1;transform:none;}
 }
-.m-chip:nth-child(1) b{animation-delay:0ms;}
-.m-chip:nth-child(2) b{animation-delay:45ms;}
-.m-chip:nth-child(3) b{animation-delay:90ms;}
-.m-chip:nth-child(4) b{animation-delay:135ms;}
-/* 从详情页退回时反向：数字从右往左滑入，且最右一档先到 */
-.lib-mst.rev .m-chip b{animation-name:numInRev;}
 @keyframes numInRev{
   from{opacity:0;transform:translateX(6px);}
   to{opacity:1;transform:none;}
 }
+/* 翻开某个字母时，详情页这一行是新建的：数字从左往右依次落位。
+   在这一行里点分类切换不算「翻页」，不加这个类，数字原地换值 */
+.detail-mst.enter .m-chip b{animation:numIn .3s var(--ease) both;}
+.detail-mst.enter .m-chip:nth-child(1) b{animation-delay:0ms;}
+.detail-mst.enter .m-chip:nth-child(2) b{animation-delay:45ms;}
+.detail-mst.enter .m-chip:nth-child(3) b{animation-delay:90ms;}
+.detail-mst.enter .m-chip:nth-child(4) b{animation-delay:135ms;}
+/* 从详情页退回时反向：数字从右往左滑入，且最右一档先到 */
+.lib-mst.rev .m-chip b{animation:numInRev .3s var(--ease) both;}
 .lib-mst.rev .m-chip:nth-child(1) b{animation-delay:135ms;}
 .lib-mst.rev .m-chip:nth-child(2) b{animation-delay:90ms;}
 .lib-mst.rev .m-chip:nth-child(3) b{animation-delay:45ms;}
 .lib-mst.rev .m-chip:nth-child(4) b{animation-delay:0ms;}
 @media (prefers-reduced-motion:reduce){
   .m-chip b{animation:none !important;}
+  .mst-pill{transition:none;}
 }
 .m-chip.on b{color:var(--ink);}
 /* 详情页：脚下那截线，未选中透明，选中换成 2px 实墨 */
@@ -88,18 +105,14 @@
 .detail-mst .m-chip.on{color:var(--ink);}
 .detail-mst .m-chip.on::after{background:var(--ink);}
 .detail-mst .m-chip:active::after{background:color-mix(in srgb,var(--ink) 28%,transparent);}
-/* 列表页：选中浮起一枚白药丸 */
+/* 列表页：选中那一档只是把文字压深，白药丸由 .mst-pill 滑过来 */
 .lib-mst .m-chip,.detail-mst .m-chip{height:27px;padding:0 8px;}
 .lib-mst .m-chip{border-radius:999px;}
-.lib-mst .m-chip.on{
-  background:#FFFFFF;color:var(--ink);
-  box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 16%,transparent),
-             0 0 0 1px color-mix(in srgb,var(--ink) 6%,transparent),
-             inset 0 1px 0 rgba(255,255,255,.95);
-}
+.lib-mst .m-chip.on{color:var(--ink);}
 .lib-mst .m-chip:active{background:color-mix(in srgb,var(--ink) 7%,transparent);}
 /* 刷这些 / 刷这组：两页现在共用同一枚实心墨药丸，形状尺寸完全一致 */
 .lib-mst .m-brush,.bulk-btn{
+  position:relative;z-index:1;
   flex:none;height:27px;padding:0 11px;cursor:pointer;
   border:0;border-radius:999px;background:var(--ink-2);color:#FFFFFF;
   -webkit-tap-highlight-color:transparent;
@@ -277,10 +290,12 @@
    这一条只放本字母的分类索引和刷这组，返回交给下面标本牌左边那道折线箭头。
    这一条不做入场动画：切换时直接就位，只有白底涟漪在动。 */
 .detail-top{
-  flex:none;display:flex;align-items:center;gap:0.4rem;
-  /* 与列表页那排筛选同高同外距：35px、下边距 .5rem */
+  flex:none;display:flex;align-items:center;gap:4px;
+  /* 与列表页那排筛选同高同外距：35px、下边距 .5rem；
+     左右各让 4px（= 列表页的 1px 边框 + 3px 内边距），
+     四档文字在两页之间切换时不会横移 */
   height:35px;box-sizing:border-box;
-  padding:0 0 0;margin:0 0 .5rem;
+  padding:0 4px;margin:0 0 .5rem;
   border-bottom:1px solid var(--rule-2);
 }
 @media (prefers-reduced-motion:reduce){
