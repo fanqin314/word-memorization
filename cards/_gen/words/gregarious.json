@@ -6,7 +6,7 @@
   "gloss": "群居的 · 爱交际的",
   "skin": {
     "name": "篝火围坐", "hero": "split", "font": "rounded", "motif": "dots",
-    "align": "left", "wordSize": 92,
+    "align": "center", "wordSize": 92,
     "palette": {
       "paper": "#FAF3E7", "paper2": "#EFE2CC",
       "accent": "#D2703A", "accentSoft": "#FBE2D2",

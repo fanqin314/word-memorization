@@ -6,7 +6,7 @@
   "gloss": "扩大 · 扩张 · 展开",
   "skin": {
     "name": "湖面涟漪", "hero": "paper", "font": "sans", "motif": "ripple",
-    "align": "left",
+    "align": "center",
     "palette": {
       "paper": "#F2F4F2", "paper2": "#E2E7E4",
       "accent": "#2A7FA6", "accentSoft": "#D8EAF3",

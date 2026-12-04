@@ -6,7 +6,7 @@
   "gloss": "暴露 · 揭露 · 使接触",
   "skin": {
     "name": "灯火通明", "hero": "dark", "font": "rounded", "motif": "hazard",
-    "align": "left", "watermark": "露", "wordSize": 108,
+    "align": "center", "wordSize": 108,
     "palette": {
       "paper": "#F5F0EA", "paper2": "#E6DCD2",
       "accent": "#A8325A", "accentSoft": "#F2DAE2",

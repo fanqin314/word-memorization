@@ -6,7 +6,7 @@
   "gloss": "检查 · 视察 · 审视",
   "skin": {
     "name": "钢尺逐寸", "hero": "band", "font": "mono", "motif": "grid",
-    "align": "left", "watermark": "查", "wordSize": 106,
+    "align": "center", "wordSize": 106,
     "palette": {
       "paper": "#F2F0E7", "paper2": "#E2DFD2",
       "accent": "#176C6B", "accentSoft": "#D6E7E5",
