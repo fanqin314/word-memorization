@@ -1,0 +1,113 @@
+{
+  "word": "sufficient",
+  "ipaUK": "səˈfɪʃnt",
+  "ipaUS": "səˈfɪʃnt",
+  "pos": "adj.",
+  "gloss": "足够的 · 充分的",
+  "skin": {
+    "name": "满溢青釉", "hero": "paper", "font": "sans", "motif": "wave",
+    "align": "center", "wordSize": 96,
+    "palette": {
+      "paper": "#EDF2F0", "paper2": "#DCE6E1",
+      "accent": "#3F7A6A", "accentSoft": "#D5E9E2",
+      "c2": "#B4834A", "c2Soft": "#F0E1CB",
+      "c3": "#6B6A90", "c3Soft": "#E1E0EE",
+      "ink": "#1B2B27", "deep": "#263B35"
+    }
+  },
+  "root": {
+    "stem": "suf (下) + fic (做)",
+    "origin": "拉丁语 sufficere＝sub(在下面) + facere(做)",
+    "sense": "在底下托着做、供得上 → 数量足够、充分"
+  },
+  "family": [
+    { "pos": "adj.", "w": "sufficient", "p": "/səˈfɪʃnt/", "m": "足够的；充分的" },
+    { "pos": "n.", "w": "sufficiency", "p": "/səˈfɪʃnsi/", "m": "充足；充分" },
+    { "pos": "adv.", "w": "sufficiently", "p": "/səˈfɪʃntli/", "m": "足够地" },
+    { "pos": "adj.", "w": "insufficient", "p": "/ˌɪnsəˈfɪʃnt/", "m": "不足的" },
+    { "pos": "v.", "w": "suffice", "p": "/səˈfaɪs/", "m": "足够；满足需要" },
+    { "pos": "adj.", "w": "efficient", "p": "/ɪˈfɪʃnt/", "m": "高效的（fic 做同源）" },
+    { "pos": "n.", "w": "effect", "p": "/ɪˈfekt/", "m": "效果（fic 做同源）" },
+    { "pos": "v.", "w": "satisfy", "p": "/ˈsætɪsfaɪ/", "m": "满足（fac 做同源）" }
+  ],
+  "scene": {
+    "main": "一只容器被注满到刻度线之上、水正溢出，旁边一份清单全部打勾",
+    "sub": "suf-(下) + fic(做) → 底下供得上、量足有余：足够的、充分的。",
+    "template": "sufficient",
+    "labels": ["足量", "有余"]
+  },
+  "collocations": [
+    { "pattern": "sufficient for", "meaning": "对…足够" },
+    { "pattern": "sufficient to do sth", "meaning": "足够做某事" },
+    { "pattern": "be sufficient evidence", "meaning": "是充分证据" },
+    { "pattern": "more than sufficient", "meaning": "绰绰有余" },
+    { "pattern": "self-sufficient", "meaning": "自给自足的" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "The evidence is not {{w}} to prove his claim.",
+      "cn": "这些证据不足以证明他的说法。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "We have {{w}} time to finish the work.",
+      "cn": "我们有足够的时间完成工作。"
+    },
+    {
+      "src": "2022 四级 · 听力",
+      "en": "Two people are quite {{w}} for this task.",
+      "cn": "两个人做这项工作绰绰有余。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "The village became self-{{w}} after the reform.",
+      "cn": "改革后这个村子实现了自给自足。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「足够做某事」用 sufficient to do，不用 sufficient for do。",
+      "wrong": "sufficient for finish it",
+      "right": "sufficient to finish it"
+    },
+    {
+      "tip": "程度",
+      "text": "sufficient 语气比 enough 正式，且更强调「刚好达标」。",
+      "wrong": "口语中说 I have sufficient money 显得生硬",
+      "right": "口语用 enough，正式文体用 sufficient"
+    },
+    {
+      "tip": "拼写",
+      "text": "sufficient 双 f 双 c？是 suf + fic，各带一个 f/c。",
+      "wrong": "suficient / sufficient",
+      "right": "sufficient"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["sufficient", "正式，强调达到所需数量", "sufficient funds"],
+      ["enough", "普通用语，口语书面都常用", "enough time"],
+      ["adequate", "勉强够用、合格", "adequate standard"],
+      ["ample", "充裕有余", "ample evidence"],
+      ["plenty of", "大量，口语", "plenty of water"],
+      ["abundant", "丰富充足，量很大", "abundant resources"]
+    ],
+    "chant": "正式达标 sufficient，口语够用 enough，勉强合格 adequate，充裕有余 ample。"
+  },
+  "fills": [
+    { "sentence": "The evidence is not ___ to convict him.", "answer": "sufficient", "hint": "not ... to do 结构" },
+    { "sentence": "We have ___ time to catch the train.", "answer": "sufficient", "hint": "修饰名词 time" },
+    { "sentence": "The plan is ___ funded.", "answer": "sufficiently", "hint": "修饰过去分词用副词" },
+    { "sentence": "There is an ___ of evidence.", "answer": "abundance", "hint": "an ... of 接名词" },
+    { "sentence": "The supply proved ___.", "answer": "insufficient", "hint": "反义词：不足的" }
+  ],
+  "review": [
+    "说出 sufficient 的 3 个搭配",
+    "区分 sufficient / enough / adequate",
+    "默写 fic(做) 词族 8 个词",
+    "遮住释义，复述容器注满溢出与清单打勾的画面"
+  ],
+  "writeSample": "The data is sufficient to support our conclusion."
+}

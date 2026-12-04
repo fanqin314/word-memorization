@@ -1,0 +1,113 @@
+{
+  "word": "prospect",
+  "ipaUK": "ˈprɒspekt",
+  "ipaUS": "ˈprɑːspekt",
+  "pos": "n.",
+  "gloss": "前景 · 前途 · 展望",
+  "skin": {
+    "name": "远眺霞橙", "hero": "paper", "font": "sans", "motif": "contour",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F4EFE8", "paper2": "#E5DCCD",
+      "accent": "#B07142", "accentSoft": "#F0DDC9",
+      "c2": "#4E7186", "c2Soft": "#D8E5ED",
+      "c3": "#7B6A4E", "c3Soft": "#E8E0CF",
+      "ink": "#2A231B", "deep": "#3A2E20"
+    }
+  },
+  "root": {
+    "stem": "pro (向前) + spect (看)",
+    "origin": "拉丁语 prospectus＝pro(向前) + specere(看)",
+    "sense": "向前看 → 展望将来、前景"
+  },
+  "family": [
+    { "pos": "n.", "w": "prospect", "p": "/ˈprɒspekt/", "m": "前景；前途" },
+    { "pos": "adj.", "w": "prospective", "p": "/prəˈspektɪv/", "m": "未来的；预期的" },
+    { "pos": "v.", "w": "prospect", "p": "/prəˈspekt/", "m": "勘探；搜寻" },
+    { "pos": "n.", "w": "prospector", "p": "/prəˈspektə(r)/", "m": "勘探者" },
+    { "pos": "v.", "w": "inspect", "p": "/ɪnˈspekt/", "m": "检查（spect 看同源）" },
+    { "pos": "v.", "w": "respect", "p": "/rɪˈspekt/", "m": "尊重（spect 看同源）" },
+    { "pos": "v.", "w": "suspect", "p": "/səˈspekt/", "m": "怀疑（spect 看同源）" },
+    { "pos": "n.", "w": "spectacle", "p": "/ˈspektəkl/", "m": "景象；眼镜" }
+  ],
+  "scene": {
+    "main": "一个人站在高处向前方眺望，远处地平线上传来一束霞光，脚下道路向前延伸",
+    "sub": "pro-(向前) + spect(看) → 往前方看去：前景、展望。",
+    "template": "prospect",
+    "labels": ["向前", "望见"]
+  },
+  "collocations": [
+    { "pattern": "bright prospects", "meaning": "光明的前景" },
+    { "pattern": "job prospects", "meaning": "就业前景" },
+    { "pattern": "in prospect", "meaning": "在望；即将发生" },
+    { "pattern": "prospects for", "meaning": "…的前景" },
+    { "pattern": "prospective student", "meaning": "未来的学生" }
+  ],
+  "examples": [
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "Better education improves young people's job {{w}}s.",
+      "cn": "更好的教育改善年轻人的就业前景。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "With the new policy, there are bright {{w}}s for small businesses.",
+      "cn": "有了新政策，小企业前景光明。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "She is a {{w}}ive candidate for the position.",
+      "cn": "她是这个职位的潜在人选。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Further trouble is in {{w}} if nothing is done.",
+      "cn": "若不作为，更多麻烦就在眼前。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "prospect 作名词重音在前 /ˈprɒspekt/，作动词重音在后 /prəˈspekt/。",
+      "wrong": "名词读作 /prəˈspekt/",
+      "right": "名词重音在前，动词重音在后"
+    },
+    {
+      "tip": "数",
+      "text": "表示「前景/前途」时常用复数 prospects。",
+      "wrong": "The prospect for young people are good.",
+      "right": "The prospects for young people are good."
+    },
+    {
+      "tip": "搭配",
+      "text": "「…的前景」是 prospects for sth，不是 prospects of（后者多指「有望」）。",
+      "wrong": "prospects of education（想表达教育前景）",
+      "right": "prospects for education"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["prospect", "向前看的前景，常指机会", "job prospects"],
+      ["future", "泛指未来", "in the future"],
+      ["outlook", "展望，常搭配 weather/economic", "economic outlook"],
+      ["perspective", "看问题的角度，透视", "a different perspective"],
+      ["vision", "远见、愿景", "a clear vision"],
+      ["potential", "潜力，尚未发挥的能力", "reach your potential"]
+    ],
+    "chant": "向前看 prospect，角度看法 perspective，愿景远见 vision，未发潜能 potential。"
+  },
+  "fills": [
+    { "sentence": "The job ___ are quite good this year.", "answer": "prospects", "hint": "常以复数指就业前景" },
+    { "sentence": "There are bright ___ for small businesses.", "answer": "prospects", "hint": "bright 后接名词复数" },
+    { "sentence": "She is a ___ candidate for the job.", "answer": "prospective", "hint": "修饰 candidate 用形容词" },
+    { "sentence": "Further trouble is in ___.", "answer": "prospect", "hint": "in prospect 在望" },
+    { "sentence": "The company ___ed for gold in the hills.", "answer": "prospect", "hint": "动词：勘探" }
+  ],
+  "review": [
+    "说出 prospect 的 3 个搭配",
+    "区分 prospect / outlook / perspective",
+    "默写 spect(看) 词族 8 个词",
+    "遮住释义，复述登高远眺、霞光与延伸道路的画面"
+  ],
+  "writeSample": "The prospects for the new industry look promising."
+}

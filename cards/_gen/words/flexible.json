@@ -1,0 +1,113 @@
+{
+  "word": "flexible",
+  "ipaUK": "ˈfleksəbl",
+  "ipaUS": "ˈfleksəbl",
+  "pos": "adj.",
+  "gloss": "灵活的 · 可弯曲的 · 有弹性的",
+  "skin": {
+    "name": "柔韧竹青", "hero": "paper", "font": "sans", "motif": "contour",
+    "align": "center", "wordSize": 98,
+    "palette": {
+      "paper": "#EEF1E9", "paper2": "#DDE4D6",
+      "accent": "#5C7D4A", "accentSoft": "#DCE9D1",
+      "c2": "#B57C48", "c2Soft": "#F0DFC9",
+      "c3": "#57748A", "c3Soft": "#D8E4EE",
+      "ink": "#222B20", "deep": "#2E3A29"
+    }
+  },
+  "root": {
+    "stem": "flex (弯) + -ible (能…的)",
+    "origin": "拉丁语 flexibilis＝flectere(弯曲) + -ibilis(可…的)",
+    "sense": "能被弯折而不断 → 柔韧；能变通 → 灵活"
+  },
+  "family": [
+    { "pos": "adj.", "w": "flexible", "p": "/ˈfleksəbl/", "m": "灵活的；可弯曲的" },
+    { "pos": "n.", "w": "flexibility", "p": "/ˌfleksəˈbɪləti/", "m": "灵活性；柔韧性" },
+    { "pos": "v.", "w": "flex", "p": "/fleks/", "m": "弯曲；伸展（肌肉）" },
+    { "pos": "v.", "w": "reflect", "p": "/rɪˈflekt/", "m": "反射；反思（flect 同源）" },
+    { "pos": "v.", "w": "deflect", "p": "/dɪˈflekt/", "m": "使偏斜；转移" },
+    { "pos": "v.", "w": "inflect", "p": "/ɪnˈflekt/", "m": "弯曲；词形变化" },
+    { "pos": "n.", "w": "flexion", "p": "/ˈflekʃn/", "m": "弯曲（关节）" },
+    { "pos": "adj.", "w": "inflexible", "p": "/ɪnˈfleksəbl/", "m": "僵硬的；不灵活的" }
+  ],
+  "scene": {
+    "main": "一根竹竿被压弯成弧而不断，旁边一只手在不同角度调整它，地上留着多个可切换的卡位",
+    "sub": "flex(弯) + -ible(能…的) → 弯得动、变得通：柔韧的、灵活的。",
+    "template": "flexible",
+    "labels": ["能弯", "变通"]
+  },
+  "collocations": [
+    { "pattern": "flexible working hours", "meaning": "弹性工作时间" },
+    { "pattern": "be flexible about", "meaning": "对…灵活变通" },
+    { "pattern": "flexible schedule", "meaning": "灵活的日程" },
+    { "pattern": "a flexible approach", "meaning": "灵活的方法" },
+    { "pattern": "flexible plastic", "meaning": "柔性塑料" }
+  ],
+  "examples": [
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "The company offers {{w}} working hours to its staff.",
+      "cn": "公司为员工提供弹性工作时间。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "We need a more {{w}} approach to the problem.",
+      "cn": "我们需要一个更灵活的方法来处理这个问题。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "The schedule is {{w}} enough to change at short notice.",
+      "cn": "日程很灵活，可以临时更改。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Bamboo is strong yet {{w}}, bending without snapping.",
+      "cn": "竹子既结实又有韧性，能弯而不断。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「对某事灵活」用 be flexible about sth，不用 flexible to。",
+      "wrong": "be flexible to the plan",
+      "right": "be flexible about the plan"
+    },
+    {
+      "tip": "词义",
+      "text": "flexible 既可指物体柔韧，也可指人/制度灵活，靠语境区分。",
+      "wrong": "把 flexible 只理解成「柔软」",
+      "right": "泛指能弯、能变通"
+    },
+    {
+      "tip": "拼写",
+      "text": "flexible 结尾是 -ible 不是 -able。",
+      "wrong": "flexable",
+      "right": "flexible"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["flexible", "能弯能变通，人或物皆可", "flexible hours"],
+      ["plastic", "可塑的，能被塑形", "plastic material"],
+      ["adaptable", "善于适应新情况", "an adaptable person"],
+      ["elastic", "有弹性的，能回弹", "elastic band"],
+      ["supple", "柔软灵活（多指身体/皮革）", "supple leather"],
+      ["rigid", "反义：僵硬死板", "rigid rules"]
+    ],
+    "chant": "能弯变通 flexible，善应变化 adaptable，回弹有劲 elastic，死板不动 rigid。"
+  },
+  "fills": [
+    { "sentence": "The company offers ___ working hours.", "answer": "flexible", "hint": "修饰 working hours" },
+    { "sentence": "We should be ___ about the final date.", "answer": "flexible", "hint": "be ... about" },
+    { "sentence": "The bamboo bent without breaking, showing great ___.", "answer": "flexibility", "hint": "形容词后接名词" },
+    { "sentence": "The schedule is ___ enough to change.", "answer": "flexible", "hint": "足够灵活" },
+    { "sentence": "Rigid rules leave no room for ___.", "answer": "flexibility", "hint": "反义语境" }
+  ],
+  "review": [
+    "说出 flexible 的 3 个搭配",
+    "区分 flexible / adaptable / elastic",
+    "默写 flect/flex(弯) 词族 8 个词",
+    "遮住释义，复述竹竿弯而不断、多卡位切换的画面"
+  ],
+  "writeSample": "A flexible schedule helps us deal with unexpected changes."
+}

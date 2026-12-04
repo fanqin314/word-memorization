@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sufficient · 足够的 · 充分的</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   sufficient —— 由 _gen/build.js 生成（theme: skin:满溢青釉）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：满溢青釉 —— hero:paper / font:sans / motif:wave */
+:root{
+  --paper:#EDF2F0;
+  --paper-2:#DCE6E1;
+  --cb-accent:#3F7A6A;
+  --cb-accent-soft:#D5E9E2;
+  --cb-2:#B4834A;
+  --cb-2-soft:#F0E1CB;
+  --cb-3:#6B6A90;
+  --cb-3-soft:#E1E0EE;
+  --ink:#1B2B27;
+  --deep:#263B35;
+  --cb-deep:#263B35;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:96px;
+  --word-size-sm:46px;
+  --hero-bg:radial-gradient(58% 76% at 0% 100%,rgba(63,122,106,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,122,106,0.06) 0%,transparent 72%),#EDF2F0;
+  --hero-ink:#1B2B27;
+  --hero-word:#1B2B27;
+  --word-shadow:#3F7A6A;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#3F7A6A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1B2B27;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.sf-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.hero-sufficient{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-sufficient svg{position:absolute;left:0;right:0;bottom:4px;width:100%;height:auto;opacity:.85;}
+.hero-sufficient .sf-vessel{fill:none;stroke:currentColor;stroke-width:2;opacity:.55;}
+.hero-sufficient .sf-fill{fill:var(--cb-accent);fill-opacity:.3;stroke:none;transform-box:fill-box;transform-origin:bottom;animation:sfFill 5s ease-in-out infinite;}
+.hero-sufficient .sf-mark{fill:none;stroke:var(--cb-2);stroke-width:1.6;opacity:.7;}
+.hero-sufficient .sf-drop{fill:var(--cb-accent);opacity:.6;animation:sfDrop 3s ease-in infinite;}
+@keyframes sfFill{0%,12%{transform:scaleY(.45);}55%,85%{transform:scaleY(1);}100%{transform:scaleY(.45);}}
+@keyframes sfDrop{0%{opacity:0;transform:translateY(0);}40%{opacity:.7;}100%{opacity:0;transform:translateY(26px);}}
+/* —— 专属字母动画：逐字母被注满、从底浮起 —— */
+.word-anim .letter{opacity:0;animation:sfFloat 1s cubic-bezier(.2,.85,.3,1) forwards;}
+.word-anim .l1{animation-delay:.08s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.18s;color:var(--ink);}
+.word-anim .l3{animation-delay:.28s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:.38s;color:var(--ink);}
+.word-anim .l5{animation-delay:.48s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:.58s;color:var(--ink);}
+.word-anim .l7{animation-delay:.68s;color:var(--cb-accent);}
+.word-anim .l8{animation-delay:.78s;color:var(--ink);}
+.word-anim .l9{animation-delay:.88s;color:var(--cb-2);}
+@keyframes sfFloat{0%{opacity:0;transform:translateY(18px) scaleY(.6);}60%{opacity:1;transform:translateY(-2px) scaleY(1.04);}100%{opacity:1;transform:translate(0,0) scaleY(1);}}
+@media (max-width:640px){.hero-sufficient svg{width:150%;bottom:2px;}}
+@media (prefers-reduced-motion:reduce){.hero-sufficient *{animation:none!important;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="sufficient">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="sf-band" aria-hidden="true"></div>
+    <div class="hero-sufficient" aria-hidden="true">
+      <svg viewBox="0 0 900 210" preserveAspectRatio="none" role="presentation">
+        <path class="sf-vessel" d="M120 78V186q0 12 12 12h96q12 0 12-12V78"/>
+        <path class="sf-fill" d="M126 118h108v74q0 6-6 6h-96q-6 0-6-6z"/>
+        <path class="sf-mark" d="M120 118h-14M120 96h-10M132 190h96"/>
+        <circle class="sf-drop" cx="180" cy="80" r="4"/>
+        <circle class="sf-drop" cx="204" cy="86" r="3" style="animation-delay:1s"/>
+        <path class="sf-mark" d="M268 120l10 10 18-22" stroke-width="2.4"/>
+      <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
+        <path class="sf-vessel" d="M120 78V186q0 12 12 12h96q12 0 12-12V78"/>
+        <path class="sf-fill" d="M126 118h108v74q0 6-6 6h-96q-6 0-6-6z"/>
+        <path class="sf-mark" d="M120 118h-14M120 96h-10M132 190h96"/>
+        <circle class="sf-drop" cx="180" cy="80" r="4"/>
+        <circle class="sf-drop" cx="204" cy="86" r="3" style="animation-delay:1s"/>
+        <path class="sf-mark" d="M268 120l10 10 18-22" stroke-width="2.4"/>
+      </g></svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="sufficient"><span class="letter l1">s</span><span class="letter l2">u</span><span class="letter l3">f</span><span class="letter l4">f</span><span class="letter l5">i</span><span class="letter l6">c</span><span class="letter l7">i</span><span class="letter l8">e</span><span class="letter l9">n</span><span class="letter l10">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /səˈfɪʃnt/ &nbsp;·&nbsp; 美 /səˈfɪʃnt/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">sufficient &nbsp; 足够的 · 充分的</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">suf (下) + fic (做)</span>（拉丁语 sufficere＝sub(在下面) + facere(做)）&nbsp;→&nbsp; "在底下托着做、供得上 → 数量足够、充分" → <b>足够的</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">sufficient</div><div class="p">/səˈfɪʃnt/</div><div class="m">足够的；充分的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">sufficiency</div><div class="p">/səˈfɪʃnsi/</div><div class="m">充足；充分</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">sufficiently</div><div class="p">/səˈfɪʃntli/</div><div class="m">足够地</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">insufficient</div><div class="p">/ˌɪnsəˈfɪʃnt/</div><div class="m">不足的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">suffice</div><div class="p">/səˈfaɪs/</div><div class="m">足够；满足需要</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">efficient</div><div class="p">/ɪˈfɪʃnt/</div><div class="m">高效的（fic 做同源）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">effect</div><div class="p">/ɪˈfekt/</div><div class="m">效果（fic 做同源）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">satisfy</div><div class="p">/ˈsætɪsfaɪ/</div><div class="m">满足（fac 做同源）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">sufficient</span> = 一只容器被注满到刻度线之上、水正溢出，旁边一份清单全部打勾。</p>
+          <p class="ic-sub">suf-(下) + fic(做) → 底下供得上、量足有余：足够的、充分的。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path d="M124 84V216q0 12 12 12h88q12 0 12-12V84" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3"/>
+          <path class="sc-pop" d="M130 132h100v80q0 6-6 6h-88q-6 0-6-6z" fill="var(--cb-accent)" opacity=".48"/>
+          <path d="M124 132h-18M124 108h-12M136 228h88" fill="none" stroke="var(--cb-2)" stroke-width="2.5"/>
+          <g class="sc-pop" style="animation-delay:-.5s" fill="var(--cb-accent)" opacity=".8">
+            <circle cx="164" cy="104" r="5"/><circle cx="188" cy="96" r="4"/><circle cx="208" cy="108" r="3.5"/>
+          </g>
+          <g class="sc-pop" style="animation-delay:-.9s">
+            <path d="M262 120h-14v92h14z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+            <path d="M256 138l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M256 166l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+            <path d="M256 194l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/>
+          </g>
+          <g class="sc-label"><rect x="52" y="65" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="80" text-anchor="middle">足量</text></g><path class="sc-link" d="M98 90L122 124"/>
+          <g class="sc-label"><rect x="272" y="55" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="70" text-anchor="middle">有余</text></g><path class="sc-link" d="M274 80L244 96"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">sufficient for</div><div class="meaning">对…足够</div></div>
+        <div class="collo"><div class="pattern">sufficient to do sth</div><div class="meaning">足够做某事</div></div>
+        <div class="collo"><div class="pattern">be sufficient evidence</div><div class="meaning">是充分证据</div></div>
+        <div class="collo"><div class="pattern">more than sufficient</div><div class="meaning">绰绰有余</div></div>
+        <div class="collo"><div class="pattern">self-sufficient</div><div class="meaning">自给自足的</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 四级 · 阅读</div>
+          <p class="en">The evidence is not <em class="hl">sufficient</em> to prove his claim.</p>
+          <p class="cn">这些证据不足以证明他的说法。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 六级 · 翻译</div>
+          <p class="en">We have <em class="hl">sufficient</em> time to finish the work.</p>
+          <p class="cn">我们有足够的时间完成工作。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 四级 · 听力</div>
+          <p class="en">Two people are quite <em class="hl">sufficient</em> for this task.</p>
+          <p class="cn">两个人做这项工作绰绰有余。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 考研 · 阅读</div>
+          <p class="en">The village became self-<em class="hl">sufficient</em> after the reform.</p>
+          <p class="cn">改革后这个村子实现了自给自足。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「足够做某事」用 sufficient to do，不用 sufficient for do。<br>
+          <span class="wrong">sufficient for finish it</span> → <span class="right">sufficient to finish it</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">程度</span>
+          sufficient 语气比 enough 正式，且更强调「刚好达标」。<br>
+          <span class="wrong">口语中说 I have sufficient money 显得生硬</span> → <span class="right">口语用 enough，正式文体用 sufficient</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          sufficient 双 f 双 c？是 suf + fic，各带一个 f/c。<br>
+          <span class="wrong">suficient / sufficient</span> → <span class="right">sufficient</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>sufficient</td><td>正式，强调达到所需数量</td><td class="chant">sufficient funds</td></tr>
+          <tr><td>enough</td><td>普通用语，口语书面都常用</td><td class="chant">enough time</td></tr>
+          <tr><td>adequate</td><td>勉强够用、合格</td><td class="chant">adequate standard</td></tr>
+          <tr><td>ample</td><td>充裕有余</td><td class="chant">ample evidence</td></tr>
+          <tr><td>plenty of</td><td>大量，口语</td><td class="chant">plenty of water</td></tr>
+          <tr><td>abundant</td><td>丰富充足，量很大</td><td class="chant">abundant resources</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：正式达标 sufficient，口语够用 enough，勉强合格 adequate，充裕有余 ample。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The evidence is not <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">ufficient</span> to convict him.</p>
+          <p class="fill-hint">提示：<b>not ... to do 结构</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We have <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">ufficient</span> time to catch the train.</p>
+          <p class="fill-hint">提示：<b>修饰名词 time</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The plan is <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">ufficiently</span> funded.</p>
+          <p class="fill-hint">提示：<b>修饰过去分词用副词</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">There is an <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">bundance</span> of evidence.</p>
+          <p class="fill-hint">提示：<b>an ... of 接名词</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The supply proved <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nsufficient</span>.</p>
+          <p class="fill-hint">提示：<b>反义词：不足的</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>sufficient</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The data is sufficient to support our conclusion."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 sufficient 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 sufficient / enough / adequate</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 fic(做) 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述容器注满溢出与清单打勾的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

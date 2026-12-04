@@ -1,0 +1,113 @@
+{
+  "word": "reflect",
+  "ipaUK": "rɪˈflekt",
+  "ipaUS": "rɪˈflekt",
+  "pos": "v.",
+  "gloss": "反射 · 反映 · 反思",
+  "skin": {
+    "name": "镜湖暮紫", "hero": "paper", "font": "sans", "motif": "contour",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F0EEF3", "paper2": "#DFDBE8",
+      "accent": "#6A5C86", "accentSoft": "#E0DAEC",
+      "c2": "#B07050", "c2Soft": "#F0DDD1",
+      "c3": "#4E7A72", "c3Soft": "#D6E7E2",
+      "ink": "#232030", "deep": "#302B42"
+    }
+  },
+  "root": {
+    "stem": "re (回) + flect (弯)",
+    "origin": "拉丁语 reflectere＝re(回) + flectere(弯曲)",
+    "sense": "把光线弯回来 → 反射；把心思转回来 → 反思"
+  },
+  "family": [
+    { "pos": "v.", "w": "reflect", "p": "/rɪˈflekt/", "m": "反射；反映；反思" },
+    { "pos": "n.", "w": "reflection", "p": "/rɪˈflekʃn/", "m": "反射；倒影；反思" },
+    { "pos": "adj.", "w": "reflective", "p": "/rɪˈflektɪv/", "m": "反射的；沉思的" },
+    { "pos": "v.", "w": "flex", "p": "/fleks/", "m": "弯曲（flect 同源）" },
+    { "pos": "adj.", "w": "flexible", "p": "/ˈfleksəbl/", "m": "灵活的；可弯曲的" },
+    { "pos": "v.", "w": "deflect", "p": "/dɪˈflekt/", "m": "使偏斜；转移" },
+    { "pos": "v.", "w": "inflect", "p": "/ɪnˈflekt/", "m": "使弯曲；词形变化" },
+    { "pos": "n.", "w": "Genuflect", "p": "/ˈdʒenjuːflekt/", "m": "屈膝（genu 膝 + flect 弯）" }
+  ],
+  "scene": {
+    "main": "一束光斜射到平静水面又折返回来，水中映出倒立的岸景，旁边一个人低头沉思",
+    "sub": "re-(回) + flect(弯) → 光线弯回来是反射，心思弯回来是反思。",
+    "template": "reflect",
+    "labels": ["折返", "映照"]
+  },
+  "collocations": [
+    { "pattern": "reflect on/upon sth", "meaning": "反思某事" },
+    { "pattern": "reflect light", "meaning": "反射光线" },
+    { "pattern": "be reflected in", "meaning": "反映在…中" },
+    { "pattern": "reflect reality", "meaning": "反映现实" },
+    { "pattern": "reflect well on sb", "meaning": "给某人增光" }
+  ],
+  "examples": [
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "Take a moment to {{w}} on what you have learned.",
+      "cn": "花点时间反思一下你学到的东西。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "The lake {{w}}s the mountains at sunset.",
+      "cn": "日落时湖面映出群山的倒影。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "The results {{w}} a change in public opinion.",
+      "cn": "结果反映了公众舆论的变化。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "White walls {{w}} sunlight and keep the room cool.",
+      "cn": "白墙反射阳光，让房间保持凉爽。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「反思某事」是 reflect on sth，不能直接 reflect sth。",
+      "wrong": "reflect the mistake（想表达反思）",
+      "right": "reflect on the mistake"
+    },
+    {
+      "tip": "词性",
+      "text": "reflection 既是「反射/倒影」，也是「反思」，靠语境区分。",
+      "wrong": "混淆 physical reflection 与 self-reflection",
+      "right": "按语境判断是反射还是反思"
+    },
+    {
+      "tip": "拼写",
+      "text": "reflect 双 f？不，是 re + flect，只有一个 f 在 flect 开头。",
+      "wrong": "refelect",
+      "right": "reflect"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["reflect", "反射光线；也指深入反思", "reflect on life"],
+      ["mirror", "像镜子一样映照（具体）", "the lake mirrored the sky"],
+      ["consider", "一般考虑，不强调回头深想", "consider the options"],
+      ["ponder", "仔细琢磨，语气比 reflect 重", "ponder a question"],
+      ["think over", "口语，反复想", "think it over"],
+      ["meditate", "冥想，专注于内心", "meditate on a problem"]
+    ],
+    "chant": "光线折返 reflect，镜面映照 mirror，仔细琢磨 ponder，口语想想 think over。"
+  },
+  "fills": [
+    { "sentence": "Please ___ on the question before answering.", "answer": "reflect", "hint": "reflect on 反思" },
+    { "sentence": "The water ___ed the full moon.", "answer": "reflect", "hint": "水面映出月光" },
+    { "sentence": "Her essay shows deep ___.", "answer": "reflection", "hint": "形容词后接名词" },
+    { "sentence": "The mirror ___s the image back to us.", "answer": "reflect", "hint": "镜面反射" },
+    { "sentence": "This is a ___ moment in the mirror.", "answer": "reflective", "hint": "修饰 moment 用形容词" }
+  ],
+  "review": [
+    "说出 reflect 的 3 个搭配",
+    "区分 reflect / mirror / ponder",
+    "默写 flect(弯) 词族 8 个词",
+    "遮住释义，复述水面折返与倒影沉思的画面"
+  ],
+  "writeSample": "We should reflect on our mistakes before moving on."
+}

@@ -18,6 +18,11 @@
 - 所有动画带 `@media (prefers-reduced-motion:reduce)` 降级；「生长/脉冲/呼吸」类动画最低态保持 ≥.7 存在感，避免截图/低点看不见。
 - 「流动/扫描」类动画先画一条完整静态淡底轮廓再叠高亮流动段，避免静态截图只捕到残段。
 
+### 意象卡 SVG 必须专属，不能回退默认刺球（2026-12-04 用户指出后固化）
+- **规则**：新卡 JSON 的 `scene.template` 若写成词名（如 `"abandon"`），必须同时创建 `cards/_gen/scenes/<word>.js`（导出 `L => svg片段`，可用 scene-kit 的 chip/link/L1）；否则 scenes.js 的 `CUSTOM[name] || SCENES[name] || SCENES.gears` 会回退到默认 gears「带刺圆球」，跟 `scene.main` 文案完全不符。
+- 生成后自检：意象卡里不应出现 `transform="rotate(45"`（默认刺球特征），且画面要能对上 `scene.main`。
+- 截图自检注意：playwright 连续 `goto` 多页后立刻截图，CSS 可能未加载完（截到浅米底裸 HTML），需每页单独 open + 等待 ≥2s 再截，避免误判配色问题。
+
 ## 常用操作
 - 生成卡片：`cd D:/apt/英语单词 && node cards/_gen/build.js <词...> --force`（`--dry` 可先校验契约；`--force` 覆盖生成）。
 - 刷新索引（仅本地，不推送）：`& "D:\apt\英语单词\更新单词数据.ps1" -NoSync`。
