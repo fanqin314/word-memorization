@@ -29,15 +29,15 @@ module.exports = {
   html: `    <div class="dl-band" aria-hidden="true"></div>
     <div class="hero-dilemma" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="dl-road" d="M172 182V128Q172 112 156 100L70 74"/>
-        <path class="dl-road" d="M172 128Q172 112 188 100L274 74"/>
-        <path class="dl-dash" d="M172 174V130Q172 112 156 100L74 78"/>
-        <path class="dl-dash" d="M172 130Q172 112 188 100L270 78"/>
-        <path class="dl-post" d="M70 74v-32M274 74v-32" fill="none"/>
-        <rect class="dl-sign" x="36" y="20" width="68" height="22" rx="3"/>
-        <rect class="dl-sign" x="240" y="20" width="68" height="22" rx="3" style="fill-opacity:.2;"/>
-        <path class="dl-foot" d="M160 176l-8-12m20 12 8-12m-14-4-8-12m20 12 8-12"/>
-      </svg>
+        <path class="dl-road" d="M450 192V150Q450 118 396 96T250 66"/>
+        <path class="dl-road" d="M450 150Q450 118 504 96T650 66"/>
+        <path class="dl-dash" d="M450 186V150Q450 118 398 98T256 70"/>
+        <path class="dl-dash" d="M450 150Q450 118 502 98T644 70"/>
+        <path class="dl-post" d="M250 66v-38M650 66v-38" fill="none"/>
+        <rect class="dl-sign" x="196" y="8" width="88" height="24" rx="3"/>
+        <rect class="dl-sign" x="616" y="8" width="88" height="24" rx="3" style="fill-opacity:.2;"/>
+        <path class="dl-foot" d="M436 186l-8-12m28 12 8-12m-16-6-8-12m24 12 8-12"/>
+        </svg>
     </div>`,
   mirror: false
 };
