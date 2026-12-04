@@ -224,6 +224,7 @@ function renderLibGrid(q){
       ['1', '学习中', base.filter(w => masteryOf(w.word) === 1).length],
       ['2', '已掌握', base.filter(w => masteryOf(w.word) === 2).length]
     ];
+    mrow.classList.remove('rev');
     mrow.innerHTML = chips.map(c =>
       '<button class="m-chip' + (libMstKind === c[0] ? ' on' : '') + '" type="button" data-mst="' + c[0] + '">' +
         c[1] + '<b>' + c[2] + '</b></button>').join('') +
@@ -294,21 +295,19 @@ function renderLibDetail(L, list, hex, keepBadge){
     const m = masteryOf(w.word);
     const chk = reviewDone(w.word);
     const isLead = withLead && i === 0;
-    const idx = i + 1 < 10 ? '0' + (i + 1) : String(i + 1);
     const cap = (w.word.charAt(0) || '').toUpperCase();
     const wordHtml = isLead
       ? '<span class="w-cap">' + esc(cap) + '</span><span class="w-word-txt">' + esc(w.word) + '</span>'
       : esc(w.word);
     return '<div class="w-card' + (isLead ? ' lead' : '') + '" data-word="' + esc(w.word) + '"' +
       ' style="--i:' + i + '">' +
-      '<div class="w-top"><span>No.' + idx + '</span><span>' + esc(L) + '</span></div>' +
+      '<i class="w-dot m' + m + '" role="img" aria-label="' + MST_LABEL[m] + '" title="' + MST_LABEL[m] + '"></i>' +
       '<div class="w-word">' + wordHtml + '</div>' +
       '<div class="w-ipa">' + esc(w.ipa || '') + '</div>' +
       '<div class="w-gloss">' + esc(w.gloss) + '</div>' +
-      '<div class="w-foot">' +
-        '<span class="w-mst m' + m + '"><i></i>' + MST_LABEL[m] + '</span>' +
-        '<span class="w-chk">' + (chk ? '打卡 ' + chk + '/4' : '') + '</span>' +
-      '</div></div>';
+      /* 没有打卡记录就不画那条页脚横线，避免卡片底部只剩一道空线 */
+      (chk ? '<div class="w-foot"><span class="w-chk">打卡 ' + chk + '/4</span></div>' : '') +
+      '</div>';
   }).join('');
 
   detail.dataset.style = sty;
@@ -458,6 +457,18 @@ function libMstAway(away){
   if(row) row.classList.toggle('away', !!away);
 }
 
+/* 分类条数字的入场方向：false = 从左往右（重建筛选行），
+   true = 从右往左（从某个字母退回列表）。退回时那一行没有重建，
+   所以要先摘掉再挂上 .rev 强制重播；重建时会自己摘掉，不会带到下一次 */
+function libNumAnim(rev){
+  const row = document.getElementById('libMst');
+  if(!row) return;
+  row.classList.remove('rev');
+  if(!rev) return;
+  void row.offsetWidth;      /* 强制重排，动画才会重新播一次 */
+  row.classList.add('rev');
+}
+
 function openLibLetter(L){
   if(libAnimating) return;
   const grid = document.getElementById('libGrid');
@@ -477,6 +488,7 @@ function openLibLetter(L){
   grid.classList.add('fade-out');
   /* 外面那行直接收起，不淡出 */
   libMstAway(true);
+  libNumAnim(false);
 
   /* 这一页不做淡入：翻开就是翻开，只留下字形自己飞过去、词卡错开入场 */
   renderLibDetail(L, list, hex);
@@ -521,6 +533,8 @@ function closeLibLetter(){
   detail.dataset.style = '';
   detail.style.top = '';
   libMstAway(false);
+  /* 退回列表：这一行的数字换成从右往左滑入 */
+  libNumAnim(true);
 
   libFlyEnd(f, () => {
     if(f) f.remove();
@@ -544,21 +558,10 @@ function hardCloseLib(){
     grid.querySelectorAll('.spec.hide').forEach(el => el.classList.remove('hide'));
   }
   libMstAway(false);
+  libNumAnim(false);
   libCurrent = null;
   libAnimating = false;
 }
 
-/* 刷这一组：临时替换刷词队列，不写全局进度存档 */
-function queueWords(label, list){
-  if(!list || !list.length || animating) return;
-  if(!deckScoped) deckBackup = {queue: queue.slice(), pos: pos, undoSnap: undoSnap, label: deckScopeLabel};
-  deckScoped = true;
-  deckScopeLabel = label;
-  queue = libSorted(list);
-  pos = 0;
-  undoSnap = null;
-  hardCloseLib();
-  renderDeckShell();
-  switchTab('deck');
-  toast('已切到 ' + label + ' · ' + queue.length + ' 个词');
-}
+/* queueWords 已移到 deck.js：本文件是进词库页才懒加载的，
+   而刷词页的牌架（掌握度/首字母）也要用它，放在这里会 undefined。 */

@@ -14,42 +14,109 @@
 
 /* 掌握度分类栏：一条方角的分段索引条，中间用发丝线隔开，选中像盖了一枚墨块。
    字母墙外面用一整行；打开某个字母后，同样的索引条缩进详情层顶部 */
-.lib-mst{
-  display:flex;align-items:center;gap:0;margin:-.1rem 0 0.5rem;flex:none;
+/* 掌握度筛选：两页共用同一套字级和高度，状态表达各自不同——
+   列表页（.lib-mst）是凹槽 + 浮起的白药丸，详情页（.detail-mst）是底线分栏。
+   详情页之所以不走药丸：它紧贴标本牌，药丸会和下面的卡抢注意力。 */
+.lib-mst,.detail-mst{
+  display:flex;align-items:stretch;flex:none;
+  overflow-x:auto;overflow-y:hidden;
+  scrollbar-width:none;
 }
+/* —— 列表页：胶囊凹槽 —— */
+.lib-mst{
+  gap:4px;padding:3px;margin:0 0 .5rem;border-radius:999px;
+  /* 与详情页顶栏同高同外距，翻页时这一行不会上下跳 */
+  height:35px;box-sizing:border-box;
+  background:color-mix(in srgb,var(--paper-2) 42%,transparent);
+  border:1px solid color-mix(in srgb,var(--ink) 7%,transparent);
+  box-shadow:inset 0 1px 2px color-mix(in srgb,var(--ink) 8%,transparent),
+             inset 0 -1px 0 rgba(255,255,255,.75);
+  -webkit-backdrop-filter:blur(10px) saturate(130%);
+  backdrop-filter:blur(10px) saturate(130%);
+}
+/* —— 详情页：一条底线上的分栏（与列表页同高同外距） —— */
+.detail-mst{
+  flex:1;min-width:0;margin:0;gap:2px;
+}
+.lib-mst::-webkit-scrollbar,.detail-mst::-webkit-scrollbar{display:none;}
 /* 打开某个字母时这一行直接收起：不动布局，测量和落点都不受影响 */
 .lib-mst.away{visibility:hidden;pointer-events:none;}
 .m-chip{
-  flex:1;min-width:0;height:30px;padding:0 4px;
-  display:inline-flex;align-items:center;justify-content:center;gap:.18rem;cursor:pointer;
-  border:1px solid var(--rule-2);border-radius:0;margin-left:-1px;
-  background:#FFFFFF;color:var(--ink);position:relative;z-index:1;
+  flex:1 1 auto;min-width:0;height:28px;padding:0 6px;
+  display:inline-flex;align-items:center;justify-content:center;gap:.22rem;cursor:pointer;
+  border:0;border-radius:0;background:transparent;color:var(--ink-mute);
+  position:relative;white-space:nowrap;-webkit-tap-highlight-color:transparent;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.05em;
-  transition:background .16s,border-color .16s,color .16s;
+  transition:color .18s,background .18s var(--ease),box-shadow .18s;
 }
-.m-chip:first-child{margin-left:0;border-radius:2px 0 0 2px;}
-.m-chip:nth-child(4){border-radius:0 2px 2px 0;}
-.m-chip b{font-weight:900;opacity:.42;}
-.m-chip:active{background:color-mix(in srgb,var(--ink) 8%,#FFFFFF);}
-.m-chip.on{
-  background:var(--ink);border-color:var(--ink);color:#FFFFFF;z-index:2;
+.m-chip b{
+  display:inline-block;
+  font-family:var(--display);font-weight:900;font-size:.78rem;line-height:1;
+  letter-spacing:-.02em;font-variant-numeric:tabular-nums;
+  color:color-mix(in srgb,var(--ink) 46%,transparent);
+  transition:color .18s;
+  /* 每次切换筛选这一行都会重建，数字从左往右依次滑入 */
+  animation:numIn .3s var(--ease) both;
 }
-.m-chip.on b{opacity:.72;}
-.lib-mst .m-brush{
-  flex:none;height:30px;padding:0 0.5rem;cursor:pointer;margin-left:0.5rem;
-  border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:#FFFFFF;
+@keyframes numIn{
+  from{opacity:0;transform:translateX(-6px);}
+  to{opacity:1;transform:none;}
+}
+.m-chip:nth-child(1) b{animation-delay:0ms;}
+.m-chip:nth-child(2) b{animation-delay:45ms;}
+.m-chip:nth-child(3) b{animation-delay:90ms;}
+.m-chip:nth-child(4) b{animation-delay:135ms;}
+/* 从详情页退回时反向：数字从右往左滑入，且最右一档先到 */
+.lib-mst.rev .m-chip b{animation-name:numInRev;}
+@keyframes numInRev{
+  from{opacity:0;transform:translateX(6px);}
+  to{opacity:1;transform:none;}
+}
+.lib-mst.rev .m-chip:nth-child(1) b{animation-delay:135ms;}
+.lib-mst.rev .m-chip:nth-child(2) b{animation-delay:90ms;}
+.lib-mst.rev .m-chip:nth-child(3) b{animation-delay:45ms;}
+.lib-mst.rev .m-chip:nth-child(4) b{animation-delay:0ms;}
+@media (prefers-reduced-motion:reduce){
+  .m-chip b{animation:none !important;}
+}
+.m-chip.on b{color:var(--ink);}
+/* 详情页：脚下那截线，未选中透明，选中换成 2px 实墨 */
+.detail-mst .m-chip::after{
+  content:'';position:absolute;left:6px;right:6px;bottom:-1px;height:2px;
+  background:transparent;transition:background .18s var(--ease);
+}
+.detail-mst .m-chip.on{color:var(--ink);}
+.detail-mst .m-chip.on::after{background:var(--ink);}
+.detail-mst .m-chip:active::after{background:color-mix(in srgb,var(--ink) 28%,transparent);}
+/* 列表页：选中浮起一枚白药丸 */
+.lib-mst .m-chip,.detail-mst .m-chip{height:27px;padding:0 8px;}
+.lib-mst .m-chip{border-radius:999px;}
+.lib-mst .m-chip.on{
+  background:#FFFFFF;color:var(--ink);
+  box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 16%,transparent),
+             0 0 0 1px color-mix(in srgb,var(--ink) 6%,transparent),
+             inset 0 1px 0 rgba(255,255,255,.95);
+}
+.lib-mst .m-chip:active{background:color-mix(in srgb,var(--ink) 7%,transparent);}
+/* 刷这些 / 刷这组：两页现在共用同一枚实心墨药丸，形状尺寸完全一致 */
+.lib-mst .m-brush,.bulk-btn{
+  flex:none;height:27px;padding:0 11px;cursor:pointer;
+  border:0;border-radius:999px;background:var(--ink-2);color:#FFFFFF;
+  -webkit-tap-highlight-color:transparent;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.07em;
+  box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 26%,transparent),
+             inset 0 1px 0 rgba(255,255,255,.16);
   transition:transform .14s var(--spring),background .16s,color .16s;
 }
-.lib-mst .m-brush:active{transform:scale(.95);background:#FFFFFF;color:var(--ink);}
+.lib-mst .m-brush:active,.bulk-btn:active{transform:scale(.95);background:#FFFFFF;color:var(--ink);}
 .lib-mst .m-brush[hidden]{display:none;}
 
 .lib-stage{
   position:relative;flex:1;min-height:0;
   /* 详情层要从分类条那一行的位置展开、把它盖住，所以这一层不裁切上方 */
   margin-top:.1rem;
-  /* 和整体界面同一张白纸：字母墙不再单独铺米色新闻纸 */
-  background:var(--paper-2);
+  /* 不铺底色：让字母墙直接落在整页那张纸上，不再是一块贴上去的白板 */
+  background:transparent;
 }
 /* 字母墙：像字体样本册一样一张张排开，字号与宽度随词量变化 */
 .lib-grid{
@@ -190,30 +257,43 @@
   position:absolute;top:0;bottom:0;left:-.8rem;right:-.8rem;z-index:3;
   display:none;flex-direction:column;
   padding:0 0.75rem 0;
-  background:var(--paper-2);
+  /* 底色交给 ::before 的白层，本层保持透明 */
+  background:transparent;
 }
+/* 白底：整层淡入。用 inset:0 铺满，四个角一定被盖住——
+   之前用 clip-path 圆形扩散，半径算小了就会露出底下的字母墙 */
+.lib-detail::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:var(--paper-2);
+  opacity:0;
+}
+.lib-detail.show::before{animation:libBgIn .38s var(--ease) both;}
+@keyframes libBgIn{from{opacity:0;}to{opacity:1;}}
+/* 内容压在白层之上 */
+.lib-detail > *{position:relative;z-index:1;}
 .lib-detail.show{display:flex;}
 
-/* 顶部条：和下面那排分类条用同一套规格——30px 高的方角发丝线块、7px 间隔。
-   这一条只放本字母的分类索引和刷这组，返回交给下面标本牌左边那道折线箭头 */
+/* 顶部条：和列表页那排分类条同一套规格（胶囊凹槽 + 白药丸 + 墨药丸主行动）。
+   这一条只放本字母的分类索引和刷这组，返回交给下面标本牌左边那道折线箭头。
+   这一条不做入场动画：切换时直接就位，只有白底涟漪在动。 */
 .detail-top{
-  flex:none;display:flex;align-items:center;gap:0.5rem;
-  padding:0 0 0.5rem;
+  flex:none;display:flex;align-items:center;gap:0.4rem;
+  /* 与列表页那排筛选同高同外距：35px、下边距 .5rem */
+  height:35px;box-sizing:border-box;
+  padding:0 0 0;margin:0 0 .5rem;
   border-bottom:1px solid var(--rule-2);
+}
+@media (prefers-reduced-motion:reduce){
+  /* 不做淡入时白底直接铺满，否则 opacity 停在 0 会整页透明 */
+  .lib-detail.show::before{animation:none;opacity:1;}
 }
 /* 详情层顶部：本字母自己的分类索引条 + 刷这组 */
 .detail-mst{
-  flex:1;min-width:0;display:flex;align-items:center;gap:0;
+  flex:1;min-width:0;
 }
-.bulk-btn{
-  appearance:none;cursor:pointer;flex:none;height:30px;padding:0 0.5rem;
-  border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:#FFFFFF;
-  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.07em;
-  transition:transform .14s var(--spring),background .16s,color .16s;
-}
-.bulk-btn:active{transform:scale(.95);background:#FFFFFF;color:var(--ink);}
-.bulk-btn[disabled]{opacity:.32;cursor:default;}
-.bulk-btn[disabled]:active{transform:none;background:var(--ink);color:#FFFFFF;}
+.bulk-btn{appearance:none;}
+.bulk-btn[disabled]{opacity:.3;cursor:default;}
+.bulk-btn[disabled]:active{transform:none;}
 
 /* 标本牌 + 标本标签栏 */
 .badge-wrap{
@@ -267,29 +347,36 @@
   position:relative;overflow:hidden;cursor:pointer;
   background:#FFFFFF;
   border:1px solid var(--rule);
-  padding:0.75rem 12px 0.75rem;
-  min-height:142px;
+  /* 高度跟着内容走：去掉编号行之后，原来 142px 的下限会空出一大截 */
+  padding:0.8rem 12px 0.7rem;
   display:flex;flex-direction:column;
   opacity:0;
 }
 .w-card.in{animation:wcIn .46s cubic-bezier(.34,1.3,.64,1) both;}
 @keyframes wcIn{from{opacity:0;transform:translateY(14px) scale(.965);}to{opacity:1;transform:none;}}
-.w-card.lead{grid-column:span 2;padding:0.75rem 16px 12px;min-height:172px;}
+.w-card.lead{grid-column:span 2;padding:0.9rem 16px 0.8rem;}
 
-.w-top{
-  display:flex;justify-content:space-between;gap:8px;
-  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.2em;
-  text-transform:uppercase;color:var(--ink-mute);
+/* 掌握度指示：右上角一颗小圆点——灰=未学、琥珀=学习中、苔绿=已掌握。
+   位置就是原来那个多余字母所在的地方，不再单开一行说明 */
+.w-dot{
+  position:absolute;top:12px;right:12px;
+  width:7px;height:7px;border-radius:50%;
+  background:currentColor;
+  box-shadow:0 0 0 3px color-mix(in srgb,currentColor 18%,transparent);
 }
+.w-dot.m0{color:#8F9296;}
+.w-dot.m1{color:var(--amber);}
+.w-dot.m2{color:var(--moss);}
+.w-card.lead .w-dot{top:16px;right:16px;width:8px;height:8px;}
 .w-word{
-  font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.08;
-  letter-spacing:-.01em;margin-top:8px;color:var(--ink);
+  font-family:var(--serif);font-size:20px;font-weight:700;line-height:1.12;
+  letter-spacing:-.01em;margin-top:0;padding-right:14px;color:var(--ink);
   word-break:break-word;
 }
 .w-card.lead .w-word{
   display:flex;align-items:flex-start;gap:0.5rem;
   font-size:clamp(30px,8.6vw,40px);line-height:.95;letter-spacing:-.03em;
-  margin-top:0.75rem;
+  margin-top:0.35rem;
 }
 .w-cap{
   flex:none;font-family:var(--serif);font-size:46px;font-weight:700;line-height:.8;
@@ -309,16 +396,6 @@
   margin-top:auto;padding-top:0.5rem;border-top:1px solid var(--rule);
   display:flex;align-items:center;justify-content:space-between;gap:6px;
 }
-.w-mst{
-  display:inline-flex;align-items:center;gap:4px;
-  font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.1em;
-  line-height:var(--lh-11);
-  color:var(--ink-mute);
-}
-.w-mst i{width:6px;height:6px;background:currentColor;display:block;}
-.w-mst.m0{color:#756E64;}
-.w-mst.m1{color:#86661F;}
-.w-mst.m2{color:#4C6B52;}
 .w-chk{
   font-family:var(--mono);font-size:var(--fs-11);font-weight:800;letter-spacing:.1em;
   line-height:var(--lh-11);

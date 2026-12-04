@@ -78,8 +78,8 @@
 .rt-reset svg{width:14px;height:14px;}
 .rt-reset:active{transform:scale(.92);color:var(--ink);}
 
-/* 词根页的搜索框：两端收成半圆的胶囊，重置键落到胶囊右端里 */
-.rt-tools .search-box input{border-radius:999px;}
+/* 词根页的搜索框：胶囊圆角已统一到 base.css 的 .search-box input，
+   这里只负责把重置键落到胶囊右端里 */
 .rt-tools .search-box .rt-reset{
   position:absolute;right:5px;top:50%;z-index:2;
   width:26px;height:26px;padding:0;

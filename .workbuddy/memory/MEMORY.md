@@ -12,8 +12,11 @@
 
 ### 眉头通用规范（已固化到生成器，见 build.js / heroes/*.js）
 - 单词统一居中（`align:center`），去掉大字水印（`watermark`）。
-- 图案左右对称铺满：build.js 的 `mirrorHeroSVG()` 自动把 hero SVG 水平翻转复制到右侧（`opacity=.5`，`data-hero-mirror` 幂等）；自带对称/铺满的卡在 hero.js 导出 `mirror:false`。
-- 每张卡一套专属动态 SVG 画面，贴合词义和原皮肤，主体放左侧（镜像补右），带顶部三色彩条。
+- **镜像对称不是默认，必须按词义判断（2026-12-04 用户明确纠正）**：用户先要「图案铺满/对称」，但又指出「不能不论适合不适合都对称」。分两类：
+  - **保留镜像（`mirror` 默认开）**：物件本身可成对/重复出现才自然——齿轮、拱桥、麦穗、火焰、群点、工具、换乘、飞轮、吊桥、竹、涟漪（construct/flexible/gregarious/judicious/kinetic/lucid/mitigate/persist/suspend/sustain/transfer/ubiquitous/unify/versatile/yield/zeal）。
+  - **必须 `mirror:false`（单幅横贯）**：有方向性、唯一主体、线性过程的词——船离岸(abandon)、逆风船头(adverse)、时间线(predict)、远眺(prospect)、铺路(facilitate)、传送带(inspect)、尺子(meticulous)、配额格(quota)、盾牌(prevent)、光路折返(reflect)、重点圈(emphasize)、露珠(ephemeral)、冷墙(xenophobia)、太阳(anticipate)、剂量刻度(sufficient)、天平(evaluate)、单焦点(concentrate)、左右对峙气泡与岔路(contradict/dilemma)、幕布(expose)、扩散中心(expand)、放大镜(observe)、双向汇聚(compete)、资源条(consume)。
+  - **做法**：关镜像后**不能只留左侧**（会空荡），要改成「环境元素横贯全宽 + 主体单份」：水波/地平线/桌面线/刻度/传送带延长到 x≈20~860，主体留在文字之外的安全区（viewBox 900 时，屏幕大字约覆盖 viewBox 225~675，安全区是 x<225 与 x>675），右侧用远方景物（小岛、远山、光晕、稀疏人群、散开气流）填满。
+  - 辅助线在深色皮肤上别用 `currentColor`/低 opacity（会看不见），改用 `var(--cb-accent)`；浅色皮肤用 `var(--ink)` + opacity≥.3。
 - **split 皮肤去斜线**：凡 JSON 里 `"hero":"split"`，hero.js 的 css 第一行必须写 `.hero::before{display:none!important}`（注意是 `.hero` 不是 `.hero-<word>`，已踩坑三次）。
 - 所有动画带 `@media (prefers-reduced-motion:reduce)` 降级；「生长/脉冲/呼吸」类动画最低态保持 ≥.7 存在感，避免截图/低点看不见。
 - 「流动/扫描」类动画先画一条完整静态淡底轮廓再叠高亮流动段，避免静态截图只捕到残段。

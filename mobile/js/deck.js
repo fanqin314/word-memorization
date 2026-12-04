@@ -1158,6 +1158,25 @@ function pickDeck(key){
   }
 }
 
+/* 刷这一组：临时替换刷词队列，不写全局进度存档。
+   放在 deck.js 而不是 lib.js：lib.js 是进词库页才懒加载的，
+   在刷词页点牌架的「掌握度」「首字母」时它可能还没下载到，
+   函数会是 undefined，点了没有任何反应。 */
+function queueWords(label, list){
+  if(!list || !list.length || animating) return;
+  if(!deckScoped) deckBackup = {queue: queue.slice(), pos: pos, undoSnap: undoSnap, label: deckScopeLabel};
+  deckScoped = true;
+  deckScopeLabel = label;
+  queue = libSorted(list);
+  pos = 0;
+  undoSnap = null;
+  /* hardCloseLib 在 lib.js 里，没加载过就跳过（此时词库页也没开过，没有要收的东西） */
+  if(typeof hardCloseLib === 'function') hardCloseLib();
+  renderDeckShell();
+  switchTab('deck');
+  toast('已切到 ' + label + ' · ' + queue.length + ' 个词');
+}
+
 /* 字母方块里的「刷这组」 */
 function queueLibLetter(L, list){
   queueWords(L + ' 组', list);
