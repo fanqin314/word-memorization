@@ -1,0 +1,113 @@
+{
+  "word": "facilitate",
+  "ipaUK": "fəˈsɪlɪteɪt",
+  "ipaUS": "fəˈsɪləteɪt",
+  "pos": "v.",
+  "gloss": "促进 · 使便利 · 使容易",
+  "skin": {
+    "name": "顺途青", "hero": "paper", "font": "sans", "motif": "grid",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#EFF3F0", "paper2": "#DFE7E1",
+      "accent": "#3E8A6E", "accentSoft": "#D5EADF",
+      "c2": "#B07A38", "c2Soft": "#F1E2C9",
+      "c3": "#4B6E93", "c3Soft": "#D9E4EF",
+      "ink": "#18241D", "deep": "#22362B"
+    }
+  },
+  "root": {
+    "stem": "fac / fic",
+    "origin": "拉丁 facilis＝容易的（fac 做 + -ilis 能…的）→ facere 做",
+    "sense": "使某事更容易做 → 促进、使便利"
+  },
+  "family": [
+    { "pos": "v.", "w": "facilitate", "p": "/fəˈsɪlɪteɪt/", "m": "促进；使便利" },
+    { "pos": "n.", "w": "facilitation", "p": "/fəˌsɪlɪˈteɪʃn/", "m": "促进；便利化" },
+    { "pos": "n.", "w": "facilitator", "p": "/fəˈsɪlɪteɪtə/", "m": "促进者；引导者" },
+    { "pos": "adj.", "w": "facile", "p": "/ˈfæsaɪl/", "m": "容易做到的；浅薄的" },
+    { "pos": "n.", "w": "facility", "p": "/fəˈsɪləti/", "m": "设施；便利" },
+    { "pos": "adj.", "w": "difficult", "p": "/ˈdɪfɪkəlt/", "m": "困难的（dif- 不 + fic 做）" },
+    { "pos": "v.", "w": "affect", "p": "/əˈfekt/", "m": "影响（af- 向 + fect 做）" },
+    { "pos": "n.", "w": "factory", "p": "/ˈfæktri/", "m": "工厂（做东西的地方）" }
+  ],
+  "scene": {
+    "main": "一条原本坑洼的路被铺平，箭头顺畅通过，路边障碍被移开",
+    "sub": "fac(做) + -ilit(容易) → 让事情更容易做成：促进、使便利。",
+    "template": "facilitate",
+    "labels": ["铺平", "顺畅通过"]
+  },
+  "collocations": [
+    { "pattern": "facilitate communication", "meaning": "促进沟通" },
+    { "pattern": "facilitate trade", "meaning": "促进贸易" },
+    { "pattern": "facilitate the process", "meaning": "使过程更顺畅" },
+    { "pattern": "facilitate access to", "meaning": "使更容易获得" },
+    { "pattern": "designed to facilitate", "meaning": "旨在促进" }
+  ],
+  "examples": [
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "The app was designed to {{w}} communication between team members.",
+      "cn": "这个应用旨在促进团队成员之间的沟通。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "The new policy will {{w}} trade with neighboring countries.",
+      "cn": "新政策将促进与邻国的贸易。"
+    },
+    {
+      "src": "2021 考研 · 阅读",
+      "en": "Technology can {{w}} access to information for rural students.",
+      "cn": "技术能让农村学生更容易获取信息。"
+    },
+    {
+      "src": "2020 四级 · 听力",
+      "en": "Good design should {{w}} rather than complicate daily life.",
+      "cn": "好的设计应该让生活更便利，而不是更复杂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "facilitate 中间是 -ilit-，别漏掉第二个 i。",
+      "wrong": "facilitate / faciliate",
+      "right": "facilitate"
+    },
+    {
+      "tip": "搭配",
+      "text": "facilitate 是及物动词，后面直接跟宾语，不加 with 或 for。",
+      "wrong": "facilitate with the work",
+      "right": "facilitate the work"
+    },
+    {
+      "tip": "词性",
+      "text": "「促进」名词是 facilitation；「促进者」是 facilitator。",
+      "wrong": "facilitation (指人)",
+      "right": "facilitator (指人)"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["facilitate", "使过程更容易、更顺畅", "facilitate communication"],
+      ["promote", "推动、促进发展或支持", "promote growth"],
+      ["ease", "减轻困难，使轻松", "ease the burden"],
+      ["assist", "协助某人做某事", "assist the teacher"],
+      ["enable", "使能够，赋予能力或条件", "enable users to share"],
+      ["simplify", "简化，使不复杂", "simplify the procedure"]
+    ],
+    "chant": "铺平道路 facilitate，推动发展 promote，减轻负担 ease，简化步骤 simplify。"
+  },
+  "fills": [
+    { "sentence": "The app was designed to ___ communication between team members.", "answer": "facilitate", "hint": "to 后接动词原形" },
+    { "sentence": "The new policy will ___ trade with neighboring countries.", "answer": "facilitate", "hint": "will 后接动词原形" },
+    { "sentence": "Technology can ___ access to information for rural students.", "answer": "facilitate", "hint": "及物动词，access 作宾语" },
+    { "sentence": "The ___ of the meeting helped everyone speak freely.", "answer": "facilitator", "hint": "名词：引导者" },
+    { "sentence": "Good design should ___ rather than complicate daily life.", "answer": "facilitate", "hint": "与 complicate 相对" }
+  ],
+  "review": [
+    "说出 facilitate 的 3 个搭配",
+    "区分 facilitate / promote / enable",
+    "记住 fac(做) 词根与 facility/factory 的关系",
+    "遮住释义，复述坑洼路被铺平、箭头顺畅通过的画面"
+  ],
+  "writeSample": "Clear instructions facilitate learning for everyone."
+}

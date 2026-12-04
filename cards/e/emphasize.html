@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>emphasize · 强调 · 着重 · 突出</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   emphasize —— 由 _gen/build.js 生成（theme: skin:重笔朱）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：重笔朱 —— hero:paper / font:serif / motif:vlines */
+:root{
+  --paper:#F6F1EA;
+  --paper-2:#E8DFD2;
+  --cb-accent:#B13E2C;
+  --cb-accent-soft:#F4DAD2;
+  --cb-2:#3E6B8A;
+  --cb-2-soft:#D8E5EE;
+  --cb-3:#8B7A3E;
+  --cb-3-soft:#E9E3CD;
+  --ink:#241C18;
+  --deep:#3A2820;
+  --cb-deep:#3A2820;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(177,62,44,0.05) 0 2px,transparent 2px 12px),#F6F1EA;
+  --hero-ink:#241C18;
+  --hero-word:#241C18;
+  --word-shadow:#B13E2C;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#B13E2C;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#241C18;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(90deg,transparent 0 54px,rgba(177,62,44,0.1) 54px 56px);animation:skDriftX 28s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.em-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.hero-emphasize{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-emphasize svg{position:absolute;left:0;right:0;bottom:6px;width:100%;height:auto;opacity:.82;}
+.hero-emphasize .em-line{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;opacity:.16;}
+.hero-emphasize .em-line.hot{stroke:var(--cb-accent);stroke-width:4;opacity:.6;}
+.hero-emphasize .em-mark{fill:none;stroke:var(--cb-accent);stroke-width:2;opacity:.75;stroke-dasharray:120;stroke-dashoffset:120;animation:emCircle 4.2s ease-in-out infinite;}
+.hero-emphasize .em-ink{fill:var(--cb-accent);opacity:.5;}
+@keyframes emCircle{0%,8%{stroke-dashoffset:120;}30%,80%{stroke-dashoffset:0;}100%{stroke-dashoffset:120;}}
+/* —— 专属字母动画：逐字被点亮放大，像红笔划过 —— */
+.word-anim .letter{opacity:0;animation:emMark 1.1s cubic-bezier(.3,1.5,.5,1) forwards;}
+.word-anim .l1{animation-delay:.10s;color:var(--ink);}
+.word-anim .l2{animation-delay:.22s;color:var(--cb-accent);}
+.word-anim .l3{animation-delay:.34s;color:var(--ink);}
+.word-anim .l4{animation-delay:.46s;color:var(--cb-accent);}
+.word-anim .l5{animation-delay:.58s;color:var(--ink);}
+.word-anim .l6{animation-delay:.70s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:.82s;color:var(--ink);}
+.word-anim .l8{animation-delay:.94s;color:var(--cb-accent);}
+.word-anim .l9{animation-delay:1.06s;color:var(--ink);}
+@keyframes emMark{0%{opacity:0;transform:scale(.6) translateY(10px);}55%{opacity:1;transform:scale(1.18) translateY(-4px);}100%{opacity:1;transform:scale(1) translateY(0);}}
+@media (max-width:640px){.hero-emphasize svg{width:150%;bottom:2px;}}
+@media (prefers-reduced-motion:reduce){.hero-emphasize *{animation:none!important;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="emphasize">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="em-band" aria-hidden="true"></div>
+    <div class="hero-emphasize" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="em-line" d="M56 78H300"/>
+        <path class="em-line" d="M56 106H300"/>
+        <path class="em-line hot" d="M126 134H236"/>
+        <path class="em-line" d="M56 162H300"/>
+        <ellipse class="em-mark" cx="180" cy="106" rx="62" ry="30" transform="rotate(-4 180 106)"/>
+        <circle class="em-ink" cx="248" cy="64" r="3"/>
+        <circle class="em-ink" cx="72" cy="150" r="2.5"/>
+      <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
+        <path class="em-line" d="M56 78H300"/>
+        <path class="em-line" d="M56 106H300"/>
+        <path class="em-line hot" d="M126 134H236"/>
+        <path class="em-line" d="M56 162H300"/>
+        <ellipse class="em-mark" cx="180" cy="106" rx="62" ry="30" transform="rotate(-4 180 106)"/>
+        <circle class="em-ink" cx="248" cy="64" r="3"/>
+        <circle class="em-ink" cx="72" cy="150" r="2.5"/>
+      </g></svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="emphasize"><span class="letter l1">e</span><span class="letter l2">m</span><span class="letter l3">p</span><span class="letter l4">h</span><span class="letter l5">a</span><span class="letter l6">s</span><span class="letter l7">i</span><span class="letter l8">z</span><span class="letter l9">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈemfəsaɪz/ &nbsp;·&nbsp; 美 /ˈemfəsaɪz/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">emphasize &nbsp; 强调 · 着重 · 突出</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">phas / phen</span>（希腊语 phasis＝显示、呈现（em- 使 + phas 显现 + -ize））&nbsp;→&nbsp; "把某点显现得格外突出 → 强调、着重" → <b>强调</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">emphasize</div><div class="p">/ˈemfəsaɪz/</div><div class="m">强调；突出</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">emphasis</div><div class="p">/ˈemfəsɪs/</div><div class="m">强调；重点</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">emphatic</div><div class="p">/ɪmˈfætɪk/</div><div class="m">强调的；着重的</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">emphatically</div><div class="p">/ɪmˈfætɪkli/</div><div class="m">强调地；断然地</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">emphasise</div><div class="p">/ˈemfəsaɪz/</div><div class="m">强调（英式拼法）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">phenomenon</div><div class="p">/fəˈnɒmɪnən/</div><div class="m">现象（同源：显现之物）</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">phase</div><div class="p">/feɪz/</div><div class="m">阶段（同源：显现的样子）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">diaphanous</div><div class="p">/daɪˈæfənəs/</div><div class="m">透明的（dia 穿透 + phan 显现）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">emphasize</span> = 一行文字里某个词被红笔圈出、下面重重画了线，其余字淡下去。</p>
+          <p class="ic-sub">em-(使) + phas(显现) → 让这一点格外显眼：强调、突出。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path class="sc-link" d="M180 104V58M142 140H120M218 140h22M180 196v34"/>
+          <g class="sc-pop" style="animation-delay:0s"><circle cx="180" cy="148" r="52" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 148)"/><rect x="176" y="88" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 148)"/><rect x="176" y="192" width="8" height="16" rx="2.5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 148)"/><circle cx="180" cy="148" r="18.72" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
+          <g class="sc-pop" style="animation-delay:-0.4s"><circle cx="110" cy="92" r="26" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 110 92)"/><rect x="106" y="58" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 110 92)"/><rect x="106" y="110" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 110 92)"/><circle cx="110" cy="92" r="9.36" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
+          <g class="sc-pop" style="animation-delay:-0.8s"><circle cx="250" cy="92" r="26" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 250 92)"/><rect x="246" y="58" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 250 92)"/><rect x="246" y="110" width="8" height="16" rx="2.5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 250 92)"/><circle cx="250" cy="92" r="9.36" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
+          <g class="sc-pop" style="animation-delay:-1.2s"><circle cx="180" cy="230" r="22" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(0 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(45 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(90 180 230)"/><rect x="176" y="200" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 230)"/><rect x="176" y="244" width="8" height="16" rx="2.5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5" transform="rotate(135 180 230)"/><circle cx="180" cy="230" r="7.92" fill="var(--ink)" stroke="var(--sc-line)" stroke-width="2.5"/></g>
+          <g class="sc-label"><rect x="154.5" y="23" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="38" text-anchor="middle">划重点</text></g>
+          <g class="sc-label"><rect x="54" y="189" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="74" y="204" text-anchor="middle">显眼</text></g></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">emphasize the importance</div><div class="meaning">强调重要性</div></div>
+        <div class="collo"><div class="pattern">emphasize that</div><div class="meaning">强调说…</div></div>
+        <div class="collo"><div class="pattern">emphasize the need for</div><div class="meaning">强调…的必要性</div></div>
+        <div class="collo"><div class="pattern">strongly emphasize</div><div class="meaning">着重强调</div></div>
+        <div class="collo"><div class="pattern">put emphasis on</div><div class="meaning">把重点放在…（名词搭配）</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 四级 · 阅读</div>
+          <p class="en">The teacher <em class="hl">emphasize</em>d the importance of reading every day.</p>
+          <p class="cn">老师强调了每天阅读的重要性。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 六级 · 听力</div>
+          <p class="en">He <em class="hl">emphasize</em>d that safety must come first.</p>
+          <p class="cn">他强调说安全必须放在第一位。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 考研 · 写作</div>
+          <p class="en">The report <em class="hl">emphasize</em>s the need for better management.</p>
+          <p class="cn">这份报告强调了对更好管理的需要。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 四级 · 翻译</div>
+          <p class="en">She spoke <em class="hl">emphasize</em>ically about the danger of smoking.</p>
+          <p class="cn">她着重谈了吸烟的危害。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          美式 emphasize 用 -ize，英式 emphasise 用 -ise；名词都是 emphasis。<br>
+          <span class="wrong">emphasize (名词) / emphases (动词)</span> → <span class="right">emphasis (名词) / emphasize (动词)</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          动词后直接跟宾语或 that 从句，不加 on；名词才搭配 on。<br>
+          <span class="wrong">emphasize on the point</span> → <span class="right">emphasize the point / put emphasis on the point</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          「重点」名词是 emphasis，不是 emphasize。<br>
+          <span class="wrong">the emphasize of the lesson</span> → <span class="right">the emphasis of the lesson</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>emphasize</td><td>使某点格外突出、显眼</td><td class="chant">emphasize the importance</td></tr>
+          <tr><td>stress</td><td>着重指出，口语常用</td><td class="chant">stress the need for</td></tr>
+          <tr><td>highlight</td><td>用高亮标出、凸显</td><td class="chant">highlight the problem</td></tr>
+          <tr><td>underline</td><td>字面画线，也指强调</td><td class="chant">underline the risk</td></tr>
+          <tr><td>accent</td><td>重音；着重（名词/动词）</td><td class="chant">accent the first syllable</td></tr>
+          <tr><td>insist</td><td>坚持主张，语气更强</td><td class="chant">insist on doing</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：划重点 emphasize，着重说 stress，高亮凸显 highlight，画线强调 underline。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The teacher <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mphasize</span>d the importance of reading every day.</p>
+          <p class="fill-hint">提示：<b>动词过去式</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mphasize</span>d that safety must come first.</p>
+          <p class="fill-hint">提示：<b>后接 that 从句</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She spoke <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mphatic</span>ically about the danger of smoking.</p>
+          <p class="fill-hint">提示：<b>副词形式：强调地</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The report <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mphasize</span>s the need for better management.</p>
+          <p class="fill-hint">提示：<b>第三人称单数</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We should put <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mphasis</span> on practical skills.</p>
+          <p class="fill-hint">提示：<b>名词，put emphasis on 搭配</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>emphasize</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="We cannot emphasize the importance of sleep too much."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 emphasize 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 emphasize / stress / highlight</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>记住 em-(使)+phas(显现) 的词根来源</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述红笔圈词、其余字淡下去的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

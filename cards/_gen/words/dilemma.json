@@ -1,0 +1,113 @@
+{
+  "word": "dilemma",
+  "ipaUK": "dɪˈlemə",
+  "ipaUS": "dəˈlemə",
+  "pos": "n.",
+  "gloss": "困境 · 两难 · 进退维谷",
+  "skin": {
+    "name": "岔路赭", "hero": "split", "font": "serif", "motif": "contour",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E6", "paper2": "#E7DFCE",
+      "accent": "#A2642E", "accentSoft": "#F1DFC7",
+      "c2": "#5C7C6A", "c2Soft": "#D9E5DC",
+      "c3": "#8A4B43", "c3Soft": "#EED8D2",
+      "ink": "#25201A", "deep": "#3A2C22"
+    }
+  },
+  "root": {
+    "stem": "lemma",
+    "origin": "希腊语 lemma＝前提、命题（di- 双 + lemma 命题）",
+    "sense": "两个命题都成立、却只能选一个 → 进退两难的困境"
+  },
+  "family": [
+    { "pos": "n.", "w": "dilemma", "p": "/dɪˈlemə/", "m": "两难；困境" },
+    { "pos": "n.", "w": "lemma", "p": "/ˈlemə/", "m": "辅助定理；命题（同源）" },
+    { "pos": "adj.", "w": "dilemmatic", "p": "/ˌdɪləˈmætɪk/", "m": "进退两难的" },
+    { "pos": "n.", "w": "problem", "p": "/ˈprɒbləm/", "m": "问题（类比：难解之事）" },
+    { "pos": "n.", "w": "predicament", "p": "/prɪˈdɪkəmənt/", "m": "窘境（近义）" },
+    { "pos": "n.", "w": "plight", "p": "/plaɪt/", "m": "困境；苦境（近义）" },
+    { "pos": "n.", "w": "quandary", "p": "/ˈkwɒndəri/", "m": "困惑；进退两难（近义）" },
+    { "pos": "adj.", "w": "ambiguous", "p": "/æmˈbɪɡjuəs/", "m": "模棱两可的（ambi 双 + ag 走）" }
+  ],
+  "scene": {
+    "main": "一个人站在岔路口，两条路各有一块路牌，脚下画着犹豫的脚印",
+    "sub": "di-(二) + lemma(命题) → 两条路都想走、却只能选一条：两难。",
+    "template": "dilemma",
+    "labels": ["两难", "只能选一个"]
+  },
+  "collocations": [
+    { "pattern": "face a dilemma", "meaning": "面临两难" },
+    { "pattern": "a moral dilemma", "meaning": "道德困境" },
+    { "pattern": "be in a dilemma", "meaning": "陷入两难" },
+    { "pattern": "solve a dilemma", "meaning": "破解困境" },
+    { "pattern": "a difficult dilemma", "meaning": "艰难的抉择" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "She faced a {{w}}: accept the offer or stay with her family.",
+      "cn": "她面临两难：接受这份工作，还是留在家人身边。"
+    },
+    {
+      "src": "2022 六级 · 听力",
+      "en": "The doctor was in a moral {{w}} about telling the truth.",
+      "cn": "医生在是否说出真相上陷入道德困境。"
+    },
+    {
+      "src": "2019 考研 · 阅读",
+      "en": "Companies often face the {{w}} of cost versus quality.",
+      "cn": "公司常常面临成本与质量的两难。"
+    },
+    {
+      "src": "2021 四级 · 翻译",
+      "en": "It put him in a {{w}} where neither choice was ideal.",
+      "cn": "这让他陷入两难，两个选择都不理想。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "发音",
+      "text": "重音在第二音节 /dɪˈlemə/，别读成 /ˈdaɪlemə/。",
+      "wrong": "/ˈdaɪlemə/",
+      "right": "/dɪˈlemə/"
+    },
+    {
+      "tip": "拼写",
+      "text": "dilemma 双 m、双 l，别写成 dilema。",
+      "wrong": "dilema / dilemna",
+      "right": "dilemma"
+    },
+    {
+      "tip": "搭配",
+      "text": "「面临两难」用 face a dilemma 或 be in a dilemma，不用 meet。",
+      "wrong": "meet a dilemma",
+      "right": "face a dilemma"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["dilemma", "两个都不完美的选择中取舍", "a moral dilemma"],
+      ["predicament", "泛指尴尬难堪的处境", "in a awkward predicament"],
+      ["plight", "艰难困苦的处境，含同情", "the plight of refugees"],
+      ["quandary", "拿不定主意的困惑状态", "in a quandary"],
+      ["problem", "泛指需要解决的问题", "solve a problem"],
+      ["crisis", "危急关头、转折点", "a financial crisis"]
+    ],
+    "chant": "两难取舍 dilemma，尴尬处境 predicament，可怜遭遇 plight，拿不准 quandary。"
+  },
+  "fills": [
+    { "sentence": "She faced a ___: accept the offer or stay with her family.", "answer": "dilemma", "hint": "名词：两难" },
+    { "sentence": "The doctor was in a moral ___ about telling the truth.", "answer": "dilemma", "hint": "moral 后接名词" },
+    { "sentence": "It put him in a ___ where neither choice was ideal.", "answer": "dilemma", "hint": "in a + 名词" },
+    { "sentence": "Companies often face the ___ of cost versus quality.", "answer": "dilemma", "hint": "face the + 名词" },
+    { "sentence": "They finally managed to solve the ___.", "answer": "dilemma", "hint": "solve 后接名词作宾语" }
+  ],
+  "review": [
+    "说出 dilemma 的 3 个搭配",
+    "区分 dilemma / predicament / plight",
+    "记住 di-(二)+lemma(命题) 的词根来源",
+    "遮住释义，复述岔路口两块路牌、脚印犹豫的画面"
+  ],
+  "writeSample": "Choosing between two good options can still be a dilemma."
+}

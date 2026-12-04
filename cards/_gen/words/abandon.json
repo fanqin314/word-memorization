@@ -1,0 +1,113 @@
+{
+  "word": "abandon",
+  "ipaUK": "əˈbændən",
+  "ipaUS": "əˈbændən",
+  "pos": "v.",
+  "gloss": "放弃 · 抛弃 · 遗弃",
+  "skin": {
+    "name": "弃岸暮蓝", "hero": "paper", "font": "sans", "motif": "contour",
+    "align": "center", "wordSize": 104,
+    "palette": {
+      "paper": "#F1F0EC", "paper2": "#E0E3E6",
+      "accent": "#4B6B8A", "accentSoft": "#DBE4EE",
+      "c2": "#B0684E", "c2Soft": "#F0DED4",
+      "c3": "#8A8560", "c3Soft": "#E8E5D2",
+      "ink": "#1B222B", "deep": "#26313F"
+    }
+  },
+  "root": {
+    "stem": "band / ban",
+    "origin": "古法语 abandoner＝交出、任凭处置（a-+bandon 支配权）",
+    "sense": "把支配权彻底交出去 → 放手不管、遗弃"
+  },
+  "family": [
+    { "pos": "v.", "w": "abandon", "p": "/əˈbændən/", "m": "放弃；抛弃" },
+    { "pos": "n.", "w": "abandonment", "p": "/əˈbændənmənt/", "m": "抛弃；放弃" },
+    { "pos": "adj.", "w": "abandoned", "p": "/əˈbændənd/", "m": "被遗弃的；废弃的" },
+    { "pos": "n.", "w": "abandon", "p": "/əˈbændən/", "m": "放纵；肆意（名词义）" },
+    { "pos": "v.", "w": "ban", "p": "/bæn/", "m": "禁止（同源：支配/限制）" },
+    { "pos": "n.", "w": "ban", "p": "/bæn/", "m": "禁令" },
+    { "pos": "v.", "w": "band", "p": "/bænd/", "m": "捆绑；结伙（同源：束缚）" },
+    { "pos": "n.", "w": "banner", "p": "/ˈbænə/", "m": "旗帜（同源：布条）" }
+  ],
+  "scene": {
+    "main": "一艘小船离岸远去，岸上留下一串脚印和一件被落下的行李",
+    "sub": "a-(去) + bandon(支配权) → 把东西交出去、撒手不管：放弃、遗弃。",
+    "template": "abandon",
+    "labels": ["撒手", "留在岸上"]
+  },
+  "collocations": [
+    { "pattern": "abandon hope", "meaning": "放弃希望" },
+    { "pattern": "abandon the plan", "meaning": "放弃计划" },
+    { "pattern": "abandon ship", "meaning": "弃船" },
+    { "pattern": "be abandoned to", "meaning": "听任…摆布" },
+    { "pattern": "abandon oneself to", "meaning": "沉溺于…" }
+  ],
+  "examples": [
+    {
+      "src": "2022 四级 · 阅读",
+      "en": "They had to {{w}} the plan when the funding ran out.",
+      "cn": "资金耗尽后，他们不得不放弃这个计划。"
+    },
+    {
+      "src": "2019 六级 · 翻译",
+      "en": "The baby was {{w}}ed at the door of the hospital.",
+      "cn": "那个婴儿被遗弃在了医院门口。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Never {{w}} hope, however dark the situation looks.",
+      "cn": "无论处境多么艰难，都不要放弃希望。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "The crew was forced to {{w}} ship in the storm.",
+      "cn": "暴风雨中船员被迫弃船。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "abandon 双 n 结尾，别漏写一个。",
+      "wrong": "abandon / abandone",
+      "right": "abandon"
+    },
+    {
+      "tip": "搭配",
+      "text": "「放弃做某事」是 abandon doing sth，不是 abandon to do。",
+      "wrong": "abandon to do it",
+      "right": "abandon doing it"
+    },
+    {
+      "tip": "词性",
+      "text": "abandon 也可作名词表示「放纵」，如 with abandon。",
+      "wrong": "with abandonment 表示放纵",
+      "right": "with abandon 表示放纵"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["abandon", "彻底撒手、永久放弃", "abandon the plan"],
+      ["desert", "擅离岗位或抛弃家人，含贬义", "desert the army"],
+      ["forsake", "书面语，断绝关系或戒除", "forsake old habits"],
+      ["quit", "口语，中途退出或辞职", "quit smoking"],
+      ["give up", "最口语，泛指不再尝试", "give up trying"],
+      ["drop", "中途停止、放弃课程或话题", "drop the course"]
+    ],
+    "chant": "彻底撒手 abandon，开小差叫 desert，戒掉旧习 forsake，中途退出 quit。"
+  },
+  "fills": [
+    { "sentence": "They had to ___ the plan when the funding ran out.", "answer": "abandon", "hint": "had to 后接动词原形" },
+    { "sentence": "The baby was ___ed at the door of the hospital.", "answer": "abandon", "hint": "被动语态，填过去分词" },
+    { "sentence": "Never ___ hope, however dark the situation looks.", "answer": "abandon", "hint": "祈使句用动词原形" },
+    { "sentence": "He abandoned ___ when he realized it was hopeless.", "answer": "trying", "hint": "abandon doing sth" },
+    { "sentence": "The ___ed house stood alone on the hill.", "answer": "abandoned", "hint": "形容词：被遗弃的" }
+  ],
+  "review": [
+    "说出 abandon 的 3 个搭配",
+    "区分 abandon / desert / quit",
+    "默写 band/ban 词族 8 个词",
+    "遮住释义，复述小船离岸、行李留在岸上的画面"
+  ],
+  "writeSample": "We should never abandon hope even in the darkest moment."
+}

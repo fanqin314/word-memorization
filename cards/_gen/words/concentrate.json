@@ -1,0 +1,113 @@
+{
+  "word": "concentrate",
+  "ipaUK": "ˈkɒnsntreɪt",
+  "ipaUS": "ˈkɑːnsntreɪt",
+  "pos": "v.",
+  "gloss": "集中 · 专注 · 浓缩",
+  "skin": {
+    "name": "聚光靛", "hero": "dark", "font": "condensed", "motif": "rays",
+    "align": "center", "wordSize": 96,
+    "palette": {
+      "paper": "#EFEFF3", "paper2": "#DEDFE8",
+      "accent": "#3F5FA8", "accentSoft": "#DBE2F4",
+      "c2": "#C08A32", "c2Soft": "#F3E5C8",
+      "c3": "#53857C", "c3Soft": "#D6E8E3",
+      "ink": "#191E2E", "deep": "#232B48"
+    }
+  },
+  "root": {
+    "stem": "cent / centr",
+    "origin": "拉丁 centrum＝中心（con- 一起 + centr 中心 + -ate）",
+    "sense": "把散在各处的都拉到同一个中心 → 集中、专注"
+  },
+  "family": [
+    { "pos": "v.", "w": "concentrate", "p": "/ˈkɒnsntreɪt/", "m": "集中；专注" },
+    { "pos": "n.", "w": "concentration", "p": "/ˌkɒnsnˈtreɪʃn/", "m": "专注；浓度" },
+    { "pos": "adj.", "w": "concentrated", "p": "/ˈkɒnsntreɪtɪd/", "m": "集中的；浓缩的" },
+    { "pos": "n.", "w": "center / centre", "p": "/ˈsentə/", "m": "中心（同源：centr）" },
+    { "pos": "adj.", "w": "central", "p": "/ˈsentrəl/", "m": "中心的；主要的" },
+    { "pos": "v.", "w": "focus", "p": "/ˈfəʊkəs/", "m": "聚焦（近义：集中到一点）" },
+    { "pos": "n.", "w": "centralization", "p": "/ˌsentrəlaɪˈzeɪʃn/", "m": "集中化" },
+    { "pos": "adj.", "w": "eccentric", "p": "/ɪkˈsentrɪk/", "m": "古怪的（ec- 外 + centr 中心）" }
+  ],
+  "scene": {
+    "main": "四散的光线从各方汇向一点，光束交叠处最亮，四周暗下去",
+    "sub": "con-(一起) + centr(中心) → 把精力都聚到一点：专注、集中。",
+    "template": "concentrate",
+    "labels": ["聚焦", "一点"]
+  },
+  "collocations": [
+    { "pattern": "concentrate on", "meaning": "专注于…" },
+    { "pattern": "concentrate one's attention", "meaning": "集中注意力" },
+    { "pattern": "concentrate on the task", "meaning": "专心于任务" },
+    { "pattern": "highly concentrated", "meaning": "高度浓缩的" },
+    { "pattern": "concentrate fully", "meaning": "全神贯注" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "It is hard to {{w}} on your work with so much noise.",
+      "cn": "这么吵，很难专心工作。"
+    },
+    {
+      "src": "2019 六级 · 听力",
+      "en": "The course asks students to {{w}} on one topic in depth.",
+      "cn": "这门课要求学生深入研究一个主题。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "We need to {{w}} our efforts on the most urgent problem.",
+      "cn": "我们需要把精力集中到最紧迫的问题上。"
+    },
+    {
+      "src": "2020 四级 · 翻译",
+      "en": "The solution is a highly {{w}}d form of the original.",
+      "cn": "这个溶液是原液的浓缩形式。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「专注于」是 concentrate on，不用 concentrate in 或 concentrate at。",
+      "wrong": "concentrate in your work",
+      "right": "concentrate on your work"
+    },
+    {
+      "tip": "拼写",
+      "text": "concentrate 中间是 centr（中心），别写成 centrate 漏掉 con。",
+      "wrong": "centrate",
+      "right": "concentrate"
+    },
+    {
+      "tip": "词性",
+      "text": "「注意力」是 concentration（名词），不是 concentrateness。",
+      "wrong": "concentrativeness",
+      "right": "concentration"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["concentrate", "把精力聚到一点，后接 on", "concentrate on study"],
+      ["focus", "镜头/注意力对准，搭配 on/upon", "focus on details"],
+      ["center", "以…为中心、集中（较正式）", "center on the issue"],
+      ["gather", "把人或物聚到一起，物理义", "gather the guests"],
+      ["crowd", "挤满，含拥挤感", "crowd into the hall"],
+      ["condense", "浓缩液体或文字，使紧凑", "condense the article"]
+    ],
+    "chant": "聚精会神 concentrate on，镜头对准 focus on，挤成一团是 crowd，压缩文字 condense。"
+  },
+  "fills": [
+    { "sentence": "It is hard to ___ on your work with so much noise.", "answer": "concentrate", "hint": "to 后接动词原形，搭配 on" },
+    { "sentence": "We need to ___ our efforts on the urgent problem.", "answer": "concentrate", "hint": "及物动词，efforts 作宾语" },
+    { "sentence": "The solution is a highly ___d form of the original.", "answer": "concentrate", "hint": "过去分词作形容词" },
+    { "sentence": "She lacks ___ and often gets distracted.", "answer": "concentration", "hint": "名词：专注力" },
+    { "sentence": "This is a ___ed juice, dilute it before drinking.", "answer": "concentrated", "hint": "形容词：浓缩的" }
+  ],
+  "review": [
+    "说出 concentrate 的 3 个搭配",
+    "区分 concentrate / focus / condense",
+    "默写 cent/centr 词族 8 个词",
+    "遮住释义，复述四束光汇聚到一点、四周变暗的画面"
+  ],
+  "writeSample": "I need to concentrate on one thing at a time."
+}

@@ -1,0 +1,113 @@
+{
+  "word": "emphasize",
+  "ipaUK": "ˈemfəsaɪz",
+  "ipaUS": "ˈemfəsaɪz",
+  "pos": "v.",
+  "gloss": "强调 · 着重 · 突出",
+  "skin": {
+    "name": "重笔朱", "hero": "paper", "font": "serif", "motif": "vlines",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1EA", "paper2": "#E8DFD2",
+      "accent": "#B13E2C", "accentSoft": "#F4DAD2",
+      "c2": "#3E6B8A", "c2Soft": "#D8E5EE",
+      "c3": "#8B7A3E", "c3Soft": "#E9E3CD",
+      "ink": "#241C18", "deep": "#3A2820"
+    }
+  },
+  "root": {
+    "stem": "phas / phen",
+    "origin": "希腊语 phasis＝显示、呈现（em- 使 + phas 显现 + -ize）",
+    "sense": "把某点显现得格外突出 → 强调、着重"
+  },
+  "family": [
+    { "pos": "v.", "w": "emphasize", "p": "/ˈemfəsaɪz/", "m": "强调；突出" },
+    { "pos": "n.", "w": "emphasis", "p": "/ˈemfəsɪs/", "m": "强调；重点" },
+    { "pos": "adj.", "w": "emphatic", "p": "/ɪmˈfætɪk/", "m": "强调的；着重的" },
+    { "pos": "adv.", "w": "emphatically", "p": "/ɪmˈfætɪkli/", "m": "强调地；断然地" },
+    { "pos": "v.", "w": "emphasise", "p": "/ˈemfəsaɪz/", "m": "强调（英式拼法）" },
+    { "pos": "n.", "w": "phenomenon", "p": "/fəˈnɒmɪnən/", "m": "现象（同源：显现之物）" },
+    { "pos": "adj.", "w": "phase", "p": "/feɪz/", "m": "阶段（同源：显现的样子）" },
+    { "pos": "n.", "w": "diaphanous", "p": "/daɪˈæfənəs/", "m": "透明的（dia 穿透 + phan 显现）" }
+  ],
+  "scene": {
+    "main": "一行文字里某个词被红笔圈出、下面重重画了线，其余字淡下去",
+    "sub": "em-(使) + phas(显现) → 让这一点格外显眼：强调、突出。",
+    "template": "emphasize",
+    "labels": ["划重点", "显眼"]
+  },
+  "collocations": [
+    { "pattern": "emphasize the importance", "meaning": "强调重要性" },
+    { "pattern": "emphasize that", "meaning": "强调说…" },
+    { "pattern": "emphasize the need for", "meaning": "强调…的必要性" },
+    { "pattern": "strongly emphasize", "meaning": "着重强调" },
+    { "pattern": "put emphasis on", "meaning": "把重点放在…（名词搭配）" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "The teacher {{w}}d the importance of reading every day.",
+      "cn": "老师强调了每天阅读的重要性。"
+    },
+    {
+      "src": "2019 六级 · 听力",
+      "en": "He {{w}}d that safety must come first.",
+      "cn": "他强调说安全必须放在第一位。"
+    },
+    {
+      "src": "2022 考研 · 写作",
+      "en": "The report {{w}}s the need for better management.",
+      "cn": "这份报告强调了对更好管理的需要。"
+    },
+    {
+      "src": "2020 四级 · 翻译",
+      "en": "She spoke {{w}}ically about the danger of smoking.",
+      "cn": "她着重谈了吸烟的危害。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "美式 emphasize 用 -ize，英式 emphasise 用 -ise；名词都是 emphasis。",
+      "wrong": "emphasize (名词) / emphases (动词)",
+      "right": "emphasis (名词) / emphasize (动词)"
+    },
+    {
+      "tip": "搭配",
+      "text": "动词后直接跟宾语或 that 从句，不加 on；名词才搭配 on。",
+      "wrong": "emphasize on the point",
+      "right": "emphasize the point / put emphasis on the point"
+    },
+    {
+      "tip": "词性",
+      "text": "「重点」名词是 emphasis，不是 emphasize。",
+      "wrong": "the emphasize of the lesson",
+      "right": "the emphasis of the lesson"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["emphasize", "使某点格外突出、显眼", "emphasize the importance"],
+      ["stress", "着重指出，口语常用", "stress the need for"],
+      ["highlight", "用高亮标出、凸显", "highlight the problem"],
+      ["underline", "字面画线，也指强调", "underline the risk"],
+      ["accent", "重音；着重（名词/动词）", "accent the first syllable"],
+      ["insist", "坚持主张，语气更强", "insist on doing"]
+    ],
+    "chant": "划重点 emphasize，着重说 stress，高亮凸显 highlight，画线强调 underline。"
+  },
+  "fills": [
+    { "sentence": "The teacher ___d the importance of reading every day.", "answer": "emphasize", "hint": "动词过去式" },
+    { "sentence": "He ___d that safety must come first.", "answer": "emphasize", "hint": "后接 that 从句" },
+    { "sentence": "She spoke ___ically about the danger of smoking.", "answer": "emphatic", "hint": "副词形式：强调地" },
+    { "sentence": "The report ___s the need for better management.", "answer": "emphasize", "hint": "第三人称单数" },
+    { "sentence": "We should put ___ on practical skills.", "answer": "emphasis", "hint": "名词，put emphasis on 搭配" }
+  ],
+  "review": [
+    "说出 emphasize 的 3 个搭配",
+    "区分 emphasize / stress / highlight",
+    "记住 em-(使)+phas(显现) 的词根来源",
+    "遮住释义，复述红笔圈词、其余字淡下去的画面"
+  ],
+  "writeSample": "We cannot emphasize the importance of sleep too much."
+}
