@@ -4,7 +4,7 @@ module.exports = {
   css: `
 .yi-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
 .hero-yield{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
-.hero-yield::before{display:none!important;}
+.hero::before{display:none!important;}
 .hero-yield svg{position:absolute;left:0;right:0;bottom:6px;width:100%;height:auto;opacity:.84;}
 .hero-yield .yi-stem{fill:none;stroke:var(--cb-2);stroke-width:2;stroke-linecap:round;transform-box:fill-box;transform-origin:center bottom;animation:yiBow 4.5s ease-in-out infinite;}
 .hero-yield .yi-stem.s2{animation-delay:.8s;}
