@@ -27,7 +27,14 @@ module.exports = {
         <circle class="xp-inside" cx="204" cy="118" r="7"/>
         <circle class="xp-inside" cx="216" cy="130" r="6"/>
         <circle class="xp-inside" cx="210" cy="102" r="5"/>
-        <path class="xp-brick" d="M20 180H870" style="opacity:.22"/>
+        <path class="xp-brick" d="M20 182H870" style="opacity:.22"/>
+        <circle class="xp-inside" cx="330" cy="150" r="5" style="opacity:.5"/>
+        <circle class="xp-inside" cx="392" cy="158" r="4" style="opacity:.42"/>
+        <circle class="xp-inside" cx="560" cy="152" r="5" style="opacity:.34"/>
+        <circle class="xp-inside" cx="640" cy="160" r="4" style="opacity:.3"/>
+        <circle class="xp-inside" cx="740" cy="148" r="5" style="opacity:.26"/>
+        <circle class="xp-inside" cx="820" cy="158" r="4" style="opacity:.22"/>
+        <path class="xp-brick" d="M300 168h80M520 172h120M700 164h150" style="opacity:.16"/>
       </svg>
     </div>`,
   mirror: false

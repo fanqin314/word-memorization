@@ -33,8 +33,8 @@ module.exports = {
         <path class="em-line" d="M56 106H856"/>
         <path class="em-line hot" d="M126 134H236M560 134H856"/>
         <path class="em-line" d="M56 162H856"/>
-        <ellipse class="em-mark" cx="180" cy="106" rx="62" ry="30" transform="rotate(-4 180 106)"/>
-        <circle class="em-ink" cx="248" cy="64" r="3"/>
+        <ellipse class="em-mark" cx="150" cy="112" rx="54" ry="26" transform="rotate(-4 150 112)"/>
+        <circle class="em-ink" cx="228" cy="68" r="3"/>
         <circle class="em-ink" cx="72" cy="150" r="2.5"/>
       </svg>
     </div>`,
