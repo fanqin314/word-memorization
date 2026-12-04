@@ -4,7 +4,7 @@ module.exports = {
   css: `
 .hero-observe{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
 .hero-observe svg{display:block;width:100%;height:100%;}
-.hero-observe .ob-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.ob-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
 .hero-observe .ob-grid{fill:none;stroke:currentColor;stroke-width:1;opacity:.07;}
 .hero-observe .ob-rule{stroke:currentColor;stroke-width:1.2;opacity:.16;stroke-linecap:round;}
 .hero-observe .ob-tick{stroke:currentColor;stroke-width:1.2;opacity:.18;}
@@ -19,8 +19,8 @@ module.exports = {
 @media (max-width:640px){.hero-observe{height:96px;}}
 @media (prefers-reduced-motion:reduce){.hero-observe *{animation:none!important;}}
 `,
-  html: `    <div class="hero-observe" aria-hidden="true">
-      <div class="ob-band"></div>
+  html: `    <div class="ob-band" aria-hidden="true"></div>
+    <div class="hero-observe" aria-hidden="true">
       <svg viewBox="0 0 900 150" preserveAspectRatio="xMidYMax slice" role="presentation">
         <g class="ob-grid">
           <path d="M0 30H900M0 70H900M0 110H900"/>

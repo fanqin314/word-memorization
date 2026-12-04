@@ -21,6 +21,7 @@ module.exports = {
 @keyframes cpClimb{0%{transform:translateY(150px);opacity:0;}25%{opacity:.65;}80%,100%{transform:translateY(0);opacity:.4;}}
 @keyframes cpFlash{0%,70%{opacity:0;}82%{opacity:.75;}100%{opacity:0;}}
 @keyframes cpDash{0%{opacity:0;transform:translateX(0);}20%{opacity:.5;}100%{opacity:0;transform:translateX(200vw);}}
+.hero .pos-anim{background:var(--cb-accent-soft);color:var(--ink);}
 @media (max-width:640px){.hero-compete svg{width:180%;}}
 @media (prefers-reduced-motion:reduce){.hero-compete *{animation:none!important;}}
 `,
