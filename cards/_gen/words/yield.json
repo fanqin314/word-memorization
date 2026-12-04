@@ -6,7 +6,7 @@
   "gloss": "产出 · 屈服 · 让路 · 产量",
   "skin": {
     "name": "麦田让路", "hero": "split", "font": "serif", "motif": "contour",
-    "align": "left", "wordSize": 108,
+    "align": "center", "wordSize": 108,
     "palette": {
       "paper": "#F6EFE0", "paper2": "#E9DCC2",
       "accent": "#B98A3C", "accentSoft": "#F4E5C8",
