@@ -6,7 +6,7 @@
   "gloss": "竞争 · 比赛 · 对抗",
   "skin": {
     "name": "竞逐赤陶", "hero": "dark", "font": "condensed", "motif": "hazard",
-    "align": "center", "watermark": "竞", "wordSize": 108,
+    "align": "center", "wordSize": 108,
     "palette": {
       "paper": "#F7F2E8", "paper2": "#E9E1D2",
       "accent": "#986C57", "accentSoft": "#EDE0D8",

@@ -6,7 +6,7 @@
   "gloss": "观察 · 注意到 · 遵守",
   "skin": {
     "name": "静察蓝灰", "hero": "split", "font": "serif", "motif": "grid",
-    "align": "center", "watermark": "察", "wordSize": 100,
+    "align": "center", "wordSize": 100,
     "palette": {
       "paper": "#F3F4F0", "paper2": "#E3E7E5",
       "accent": "#4A6B82", "accentSoft": "#DDE7ED",
