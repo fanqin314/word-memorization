@@ -4,7 +4,7 @@
 module.exports = {
   css: `
 .dl-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
-.hero-dilemma::before{display:none!important;}
+.hero::before{display:none!important;}
 .hero-dilemma{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
 .hero-dilemma svg{position:absolute;left:0;right:0;bottom:6px;width:100%;height:auto;opacity:.82;}
 .hero-dilemma .dl-road{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;opacity:.4;}
@@ -29,13 +29,13 @@ module.exports = {
   html: `    <div class="dl-band" aria-hidden="true"></div>
     <div class="hero-dilemma" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="dl-road" d="M172 182V128Q172 112 156 100L96 70"/>
-        <path class="dl-road" d="M172 128Q172 112 188 100L248 70"/>
-        <path class="dl-dash" d="M172 174V130Q172 112 156 100L100 74"/>
-        <path class="dl-dash" d="M172 130Q172 112 188 100L244 74"/>
-        <path class="dl-post" d="M96 70v-30M248 70v-30" fill="none"/>
-        <rect class="dl-sign" x="62" y="24" width="68" height="22" rx="3"/>
-        <rect class="dl-sign" x="214" y="24" width="68" height="22" rx="3" style="fill-opacity:.2;"/>
+        <path class="dl-road" d="M172 182V128Q172 112 156 100L70 74"/>
+        <path class="dl-road" d="M172 128Q172 112 188 100L274 74"/>
+        <path class="dl-dash" d="M172 174V130Q172 112 156 100L74 78"/>
+        <path class="dl-dash" d="M172 130Q172 112 188 100L270 78"/>
+        <path class="dl-post" d="M70 74v-32M274 74v-32" fill="none"/>
+        <rect class="dl-sign" x="36" y="20" width="68" height="22" rx="3"/>
+        <rect class="dl-sign" x="240" y="20" width="68" height="22" rx="3" style="fill-opacity:.2;"/>
         <path class="dl-foot" d="M160 176l-8-12m20 12 8-12m-14-4-8-12m20 12 8-12"/>
       </svg>
     </div>`
