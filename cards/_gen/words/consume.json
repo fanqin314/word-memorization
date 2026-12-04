@@ -1,0 +1,113 @@
+{
+  "word": "consume",
+  "ipaUK": "kənˈsjuːm",
+  "ipaUS": "kənˈsuːm",
+  "pos": "v.",
+  "gloss": "消耗 · 消费 · 吃喝",
+  "skin": {
+    "name": "渐耗赭石", "hero": "paper", "font": "rounded", "motif": "dots",
+    "align": "center", "watermark": "耗", "wordSize": 104,
+    "palette": {
+      "paper": "#F3EFEA", "paper2": "#E5DFD8",
+      "accent": "#8A6A52", "accentSoft": "#E9DED2",
+      "c2": "#6E7E80", "c2Soft": "#DDE6E6",
+      "c3": "#8B7180", "c3Soft": "#EADFE6",
+      "ink": "#23201D", "deep": "#332B26"
+    }
+  },
+  "root": {
+    "stem": "sum / sumere",
+    "origin": "拉丁 sumere＝拿取、用尽",
+    "sense": "con-（完全）+ sume（拿）→ 把东西整个拿走用光 → 消耗、消费"
+  },
+  "family": [
+    { "pos": "v.", "w": "consume", "p": "/kənˈsjuːm/", "m": "消耗；消费；吃喝" },
+    { "pos": "n.", "w": "consumption", "p": "/kənˈsʌmpʃn/", "m": "消耗；消费量" },
+    { "pos": "n.", "w": "consumer", "p": "/kənˈsjuːmə/", "m": "消费者" },
+    { "pos": "adj.", "w": "consumable", "p": "/kənˈsjuːməbl/", "m": "可消耗的；消耗品" },
+    { "pos": "v.", "w": "assume", "p": "/əˈsjuːm/", "m": "假定；承担（as- 靠近 + sume 拿）" },
+    { "pos": "v.", "w": "resume", "p": "/rɪˈzjuːm/", "m": "恢复；重新开始（re- 再 + sume 拿）" },
+    { "pos": "v.", "w": "presume", "p": "/prɪˈzjuːm/", "m": "推测；假定（pre- 先 + sume 拿）" },
+    { "pos": "n.", "w": "assumption", "p": "/əˈsʌmpʃn/", "m": "假设；假定" }
+  ],
+  "scene": {
+    "main": "叶片上的水珠被太阳一点点晒散，最后只剩一道浅浅的水痕",
+    "sub": "con-（完全）+ sume（拿）→ 把资源整个拿走用光：消耗、消费。水珠越小，剩下的越少。",
+    "template": "dew",
+    "labels": ["用掉", "渐少"]
+  },
+  "collocations": [
+    { "pattern": "consume energy / resources", "meaning": "消耗能源／资源" },
+    { "pattern": "consume a lot of time", "meaning": "耗费大量时间" },
+    { "pattern": "energy consumption", "meaning": "能源消耗量" },
+    { "pattern": "consumer goods", "meaning": "消费品" },
+    { "pattern": "be consumed with / by", "meaning": "被（情绪）吞噬" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读",
+      "en": "Cars {{w}} far more fuel than bicycles do.",
+      "cn": "汽车消耗的燃料远多于自行车。"
+    },
+    {
+      "src": "四级 · 听力",
+      "en": "The project {{w}}d too much of our limited budget.",
+      "cn": "这个项目耗费了我们有限预算中的很大一部分。"
+    },
+    {
+      "src": "六级 · 阅读",
+      "en": "Energy {{w}}ption has risen sharply over the past decade.",
+      "cn": "过去十年能源消耗急剧上升。"
+    },
+    {
+      "src": "四级 · 写作",
+      "en": "Fast fashion encourages people to {{w}} more than they need.",
+      "cn": "快时尚鼓励人们消费超出自身需要的东西。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "发音",
+      "text": "重音在第二音节，英式 /kənˈsjuːm/、美式 /kənˈsuːm/，别读成 /ˈkɒnsjuːm/。",
+      "wrong": "/ˈkɒnsjuːm/",
+      "right": "/kənˈsjuːm/"
+    },
+    {
+      "tip": "拼写",
+      "text": "动词 consume 变名词是 consumption，中间是 -sump-，不是 -sum-。",
+      "wrong": "consumation / consumtion",
+      "right": "consumption"
+    },
+    {
+      "tip": "搭配",
+      "text": "consume 是及物动词，后面直接跟宾语，不加 on 或 in。",
+      "wrong": "consume on resources",
+      "right": "consume resources"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["consume", "把资源用掉、吃光，最通用", "consume energy"],
+      ["exhaust", "耗尽，强调用到一点不剩", "exhaust the supply"],
+      ["use up", "用完，口语化", "use up the milk"],
+      ["devour", "狼吞虎咽地吃；吞噬", "devour a meal"],
+      ["spend", "花时间或金钱，主语通常是人", "spend money"],
+      ["waste", "浪费，白费", "waste time"]
+    ],
+    "chant": "用掉资源 consume，一点不剩 exhaust，随口说完 use up，胡乱花掉才是 waste。"
+  },
+  "fills": [
+    { "sentence": "This old fridge ___s a lot of electricity.", "answer": "consume", "hint": "第三人称单数，加 -s" },
+    { "sentence": "We should reduce energy ___ in our daily life.", "answer": "consumption", "hint": "动词 reduce 后接名词" },
+    { "sentence": "The meeting ___d two whole hours.", "answer": "consume", "hint": "过去式加 -d：耗费" },
+    { "sentence": "A healthy ___ knows how to compare prices.", "answer": "consumer", "hint": "名词：消费者" },
+    { "sentence": "Don't ___ your time on meaningless games.", "answer": "consume", "hint": "祈使句用动词原形" }
+  ],
+  "review": [
+    "说出 consume 的 3 个搭配",
+    "区分 consume / exhaust / use up / waste",
+    "默写 sum 词族 8 个词",
+    "遮住释义，复述水珠被一点点晒散的画面"
+  ],
+  "writeSample": "I try to consume less and save more every month."
+}

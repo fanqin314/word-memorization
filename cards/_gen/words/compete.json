@@ -1,0 +1,113 @@
+{
+  "word": "compete",
+  "ipaUK": "kəmˈpiːt",
+  "ipaUS": "kəmˈpiːt",
+  "pos": "v.",
+  "gloss": "竞争 · 比赛 · 对抗",
+  "skin": {
+    "name": "竞逐赤陶", "hero": "dark", "font": "condensed", "motif": "hazard",
+    "align": "center", "watermark": "竞", "wordSize": 108,
+    "palette": {
+      "paper": "#F7F2E8", "paper2": "#E9E1D2",
+      "accent": "#986C57", "accentSoft": "#EDE0D8",
+      "c2": "#6F7F5F", "c2Soft": "#E4E9DC",
+      "c3": "#7C6A8A", "c3Soft": "#E8E2ED",
+      "ink": "#28221C", "deep": "#3B2A22"
+    }
+  },
+  "root": {
+    "stem": "pet / petere",
+    "origin": "拉丁 petere＝追求、奔向",
+    "sense": "com-（一起）+ pet（追求）→ 大家奔向同一个目标 → 竞争"
+  },
+  "family": [
+    { "pos": "v.", "w": "compete", "p": "/kəmˈpiːt/", "m": "竞争；比赛" },
+    { "pos": "n.", "w": "competition", "p": "/ˌkɒmpəˈtɪʃn/", "m": "竞争；比赛" },
+    { "pos": "adj.", "w": "competitive", "p": "/kəmˈpetətɪv/", "m": "竞争的；有竞争力的" },
+    { "pos": "n.", "w": "competitor", "p": "/kəmˈpetɪtə/", "m": "竞争者；对手" },
+    { "pos": "adj.", "w": "competent", "p": "/ˈkɒmpɪtənt/", "m": "有能力的；胜任的" },
+    { "pos": "n.", "w": "petition", "p": "/pəˈtɪʃn/", "m": "请愿；申请书" },
+    { "pos": "n.", "w": "appetite", "p": "/ˈæpɪtaɪt/", "m": "食欲；欲望" },
+    { "pos": "v.", "w": "repeat", "p": "/rɪˈpiːt/", "m": "重复（re- 再 + pet 追求）" }
+  ],
+  "scene": {
+    "main": "两个人同时盯住中间那面锦旗，各自把手伸向同一个目标",
+    "sub": "com-（一起）+ pet（追求）→ 大伙奔同一样东西去，你快我更快，就成了竞争。",
+    "template": "duel",
+    "labels": ["同目标", "争高下"]
+  },
+  "collocations": [
+    { "pattern": "compete with / against sb", "meaning": "与某人竞争" },
+    { "pattern": "compete for sth", "meaning": "为某物争夺" },
+    { "pattern": "compete in a competition", "meaning": "参加比赛" },
+    { "pattern": "fierce / intense competition", "meaning": "激烈竞争" },
+    { "pattern": "competitive advantage", "meaning": "竞争优势" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读",
+      "en": "Small shops find it hard to {{w}} with big supermarkets.",
+      "cn": "小商店发现很难与大超市竞争。"
+    },
+    {
+      "src": "四级 · 听力",
+      "en": "Students from ten universities {{w}}d in the final round.",
+      "cn": "来自十所大学的学生在决赛中同场竞技。"
+    },
+    {
+      "src": "六级 · 阅读",
+      "en": "The two firms are {{w}}ing for the same group of customers.",
+      "cn": "这两家公司正为同一批客户展开争夺。"
+    },
+    {
+      "src": "四级 · 写作",
+      "en": "In a {{w}}itive world, cooperation matters as much as winning.",
+      "cn": "在竞争激烈的世界里，合作和取胜同样重要。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "compete 是不及物动词：跟对手用 with/against，争夺的目标用 for。",
+      "wrong": "compete the prize",
+      "right": "compete for the prize"
+    },
+    {
+      "tip": "词性",
+      "text": "competition 是名词，competitive 是形容词，修饰名词要用形容词。",
+      "wrong": "a competition advantage",
+      "right": "a competitive advantage"
+    },
+    {
+      "tip": "拼写",
+      "text": "名词是 competition（pet 后接 ition），别写成 competetion。",
+      "wrong": "competetion / competative",
+      "right": "competition / competitive"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["compete", "为同一目标努力争取，中性说法", "compete for a prize"],
+      ["contest", "争夺并力争取得，较正式", "contest a title"],
+      ["rival", "与…匹敌，及物动词", "rival each other"],
+      ["match", "与…相配、势均力敌", "match the standard"],
+      ["fight", "争斗，带对抗色彩", "fight for freedom"],
+      ["struggle", "艰难挣扎着争取", "struggle to survive"]
+    ],
+    "chant": "同目标去争 compete，正式较量 contest，势均力敌 rival，硬碰硬才 fight。"
+  },
+  "fills": [
+    { "sentence": "Local shops cannot ___ with big chains on price.", "answer": "compete", "hint": "cannot 后动词原形；与…竞争用 with" },
+    { "sentence": "There is fierce ___ for places at top universities.", "answer": "competition", "hint": "形容词 fierce 后接名词" },
+    { "sentence": "Our prices are highly ___ in this market.", "answer": "competitive", "hint": "be 动词后接形容词" },
+    { "sentence": "She ___d in the 800-metre race last year.", "answer": "compete", "hint": "last year 用过去式，加 -d" },
+    { "sentence": "A good ___ never gives up before the final whistle.", "answer": "competitor", "hint": "名词：竞争者" }
+  ],
+  "review": [
+    "说出 compete 的 3 个搭配",
+    "区分 compete / contest / rival / fight",
+    "默写 pet 词族 8 个词",
+    "遮住释义，复述两人同奔一个目标的对喊画面"
+  ],
+  "writeSample": "I don't want to compete with others; I just want to be better than myself."
+}

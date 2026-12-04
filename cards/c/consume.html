@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>consume · 消耗 · 消费 · 吃喝</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   consume —— 由 _gen/build.js 生成（theme: skin:渐耗赭石）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：渐耗赭石 —— hero:paper / font:rounded / motif:dots */
+:root{
+  --paper:#F3EFEA;
+  --paper-2:#E5DFD8;
+  --cb-accent:#8A6A52;
+  --cb-accent-soft:#E9DED2;
+  --cb-2:#6E7E80;
+  --cb-2-soft:#DDE6E6;
+  --cb-3:#8B7180;
+  --cb-3-soft:#EADFE6;
+  --ink:#23201D;
+  --deep:#332B26;
+  --cb-deep:#332B26;
+  --font-display:"Trebuchet MS",Verdana,"Segoe UI",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:104px;
+  --word-size-sm:50px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(138,106,82,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,82,0.05) 0 1px,transparent 1px 26px),#F3EFEA;
+  --hero-ink:#23201D;
+  --hero-word:#23201D;
+  --word-shadow:#8A6A52;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#8A6A52;z-index:3;pointer-events:none;}.hero::after{content:"耗";position:absolute;right:26px;top:50%;transform:translateY(-50%) rotate(-8deg);font-family:var(--font-display);font-size:180px;font-weight:900;line-height:1;letter-spacing:0;color:rgba(35,32,29,0.07);pointer-events:none;z-index:1;}
+.hero .ipa-anim,.hero .spell-hint{color:#23201D;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.02em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(35,32,29,0.13) 1.1px,transparent 1.6px);background-size:22px 22px;animation:skDrift 42s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+</style>
+</head>
+
+<body data-word="consume">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="consume"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">s</span><span class="letter l5">u</span><span class="letter l6">m</span><span class="letter l7">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /kənˈsjuːm/ &nbsp;·&nbsp; 美 /kənˈsuːm/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">consume &nbsp; 消耗 · 消费 · 吃喝</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">sum / sumere</span>（拉丁 sumere＝拿取、用尽）&nbsp;→&nbsp; "con-（完全）+ sume（拿）→ 把东西整个拿走用光 → 消耗、消费" → <b>消耗</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">consume</div><div class="p">/kənˈsjuːm/</div><div class="m">消耗；消费；吃喝</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">consumption</div><div class="p">/kənˈsʌmpʃn/</div><div class="m">消耗；消费量</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">consumer</div><div class="p">/kənˈsjuːmə/</div><div class="m">消费者</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">consumable</div><div class="p">/kənˈsjuːməbl/</div><div class="m">可消耗的；消耗品</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">assume</div><div class="p">/əˈsjuːm/</div><div class="m">假定；承担（as- 靠近 + sume 拿）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">resume</div><div class="p">/rɪˈzjuːm/</div><div class="m">恢复；重新开始（re- 再 + sume 拿）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">presume</div><div class="p">/prɪˈzjuːm/</div><div class="m">推测；假定（pre- 先 + sume 拿）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">assumption</div><div class="p">/əˈsʌmpʃn/</div><div class="m">假设；假定</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">consume</span> = 叶片上的水珠被太阳一点点晒散，最后只剩一道浅浅的水痕。</p>
+          <p class="ic-sub">con-（完全）+ sume（拿）→ 把资源整个拿走用光：消耗、消费。水珠越小，剩下的越少。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path d="M104 192Q128 146 190 148Q206 176 176 198Q136 214 104 192Z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M112 196Q146 176 190 152" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".6"/>
+          <path d="M100 196q-8 8-6 18" fill="none" stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round"/>
+          <g class="sc-float">
+            <circle cx="154" cy="176" r="12" fill="#FBF6EC" stroke="var(--sc-line)" stroke-width="2.5"/>
+            <circle cx="149" cy="171" r="3.5" fill="#FFFFFF" opacity=".9"/>
+          </g>
+          <circle cx="284" cy="64" r="19" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="3"/>
+          <g stroke="var(--cb-accent)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".85">
+            <path d="M284 34v-8M284 102v-8M254 64h-8M314 64h8M263 43l-6-6M305 85l6 6M305 43l6-6M263 85l-6 6"/>
+          </g>
+          <g fill="var(--sc-line)">
+            <circle cx="236" cy="152" r="5" opacity=".55"/>
+            <circle cx="256" cy="140" r="4" opacity=".4"/>
+            <circle cx="274" cy="131" r="3" opacity=".26"/>
+            <circle cx="290" cy="124" r="2.2" opacity=".16"/>
+          </g>
+          <path d="M52 224h256" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
+          <g class="sc-label"><rect x="64" y="81" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="84" y="96" text-anchor="middle">用掉</text></g>
+          <g class="sc-label"><rect x="280" y="175" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="190" text-anchor="middle">渐少</text></g>
+          <path class="sc-link" d="M104 104L128 152"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">consume energy / resources</div><div class="meaning">消耗能源／资源</div></div>
+        <div class="collo"><div class="pattern">consume a lot of time</div><div class="meaning">耗费大量时间</div></div>
+        <div class="collo"><div class="pattern">energy consumption</div><div class="meaning">能源消耗量</div></div>
+        <div class="collo"><div class="pattern">consumer goods</div><div class="meaning">消费品</div></div>
+        <div class="collo"><div class="pattern">be consumed with / by</div><div class="meaning">被（情绪）吞噬</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 阅读</div>
+          <p class="en">Cars <em class="hl">consume</em> far more fuel than bicycles do.</p>
+          <p class="cn">汽车消耗的燃料远多于自行车。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力</div>
+          <p class="en">The project <em class="hl">consume</em>d too much of our limited budget.</p>
+          <p class="cn">这个项目耗费了我们有限预算中的很大一部分。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">六级 · 阅读</div>
+          <p class="en">Energy <em class="hl">consume</em>ption has risen sharply over the past decade.</p>
+          <p class="cn">过去十年能源消耗急剧上升。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作</div>
+          <p class="en">Fast fashion encourages people to <em class="hl">consume</em> more than they need.</p>
+          <p class="cn">快时尚鼓励人们消费超出自身需要的东西。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">发音</span>
+          重音在第二音节，英式 /kənˈsjuːm/、美式 /kənˈsuːm/，别读成 /ˈkɒnsjuːm/。<br>
+          <span class="wrong">/ˈkɒnsjuːm/</span> → <span class="right">/kənˈsjuːm/</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          动词 consume 变名词是 consumption，中间是 -sump-，不是 -sum-。<br>
+          <span class="wrong">consumation / consumtion</span> → <span class="right">consumption</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          consume 是及物动词，后面直接跟宾语，不加 on 或 in。<br>
+          <span class="wrong">consume on resources</span> → <span class="right">consume resources</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>consume</td><td>把资源用掉、吃光，最通用</td><td class="chant">consume energy</td></tr>
+          <tr><td>exhaust</td><td>耗尽，强调用到一点不剩</td><td class="chant">exhaust the supply</td></tr>
+          <tr><td>use up</td><td>用完，口语化</td><td class="chant">use up the milk</td></tr>
+          <tr><td>devour</td><td>狼吞虎咽地吃；吞噬</td><td class="chant">devour a meal</td></tr>
+          <tr><td>spend</td><td>花时间或金钱，主语通常是人</td><td class="chant">spend money</td></tr>
+          <tr><td>waste</td><td>浪费，白费</td><td class="chant">waste time</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：用掉资源 consume，一点不剩 exhaust，随口说完 use up，胡乱花掉才是 waste。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">This old fridge <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onsume</span>s a lot of electricity.</p>
+          <p class="fill-hint">提示：<b>第三人称单数，加 -s</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We should reduce energy <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onsumption</span> in our daily life.</p>
+          <p class="fill-hint">提示：<b>动词 reduce 后接名词</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The meeting <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onsume</span>d two whole hours.</p>
+          <p class="fill-hint">提示：<b>过去式加 -d：耗费</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">A healthy <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onsumer</span> knows how to compare prices.</p>
+          <p class="fill-hint">提示：<b>名词：消费者</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Don't <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onsume</span> your time on meaningless games.</p>
+          <p class="fill-hint">提示：<b>祈使句用动词原形</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>consume</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="I try to consume less and save more every month."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 consume 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 consume / exhaust / use up / waste</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 sum 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述水珠被一点点晒散的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

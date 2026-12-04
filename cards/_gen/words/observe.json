@@ -1,0 +1,113 @@
+{
+  "word": "observe",
+  "ipaUK": "əbˈzɜːv",
+  "ipaUS": "əbˈzɜːrv",
+  "pos": "v.",
+  "gloss": "观察 · 注意到 · 遵守",
+  "skin": {
+    "name": "静察蓝灰", "hero": "split", "font": "serif", "motif": "grid",
+    "align": "center", "watermark": "察", "wordSize": 100,
+    "palette": {
+      "paper": "#F3F4F0", "paper2": "#E3E7E5",
+      "accent": "#4A6B82", "accentSoft": "#DDE7ED",
+      "c2": "#7A8B79", "c2Soft": "#E5EBE2",
+      "c3": "#B08A63", "c3Soft": "#F0E5D7",
+      "ink": "#1E2429", "deep": "#243642"
+    }
+  },
+  "root": {
+    "stem": "serv / serve",
+    "origin": "拉丁 servare＝保持、看守",
+    "sense": "ob-（朝向）+ serve（保持）→ 把目光一直保持在对象上 → 观察、注视"
+  },
+  "family": [
+    { "pos": "v.", "w": "observe", "p": "/əbˈzɜːv/", "m": "观察；注意到；遵守" },
+    { "pos": "n.", "w": "observation", "p": "/ˌɒbzəˈveɪʃn/", "m": "观察；评论" },
+    { "pos": "n.", "w": "observer", "p": "/əbˈzɜːvə/", "m": "观察者；目击者" },
+    { "pos": "adj.", "w": "observant", "p": "/əbˈzɜːvənt/", "m": "善于观察的；机警的" },
+    { "pos": "n.", "w": "observance", "p": "/əbˈzɜːvəns/", "m": "遵守；惯例" },
+    { "pos": "v.", "w": "preserve", "p": "/prɪˈzɜːv/", "m": "保护；保存（同根：保持）" },
+    { "pos": "v.", "w": "reserve", "p": "/rɪˈzɜːv/", "m": "保留；预订" },
+    { "pos": "v.", "w": "conserve", "p": "/kənˈzɜːv/", "m": "保护；节约" }
+  ],
+  "scene": {
+    "main": "放大镜压住一枚小螺丝，刻度尺在旁边核对分毫，目光一直没离开",
+    "sub": "ob-（朝向）+ serv（保持）→ 目光保持在细节上＝观察；注意力保持在规则上＝遵守。",
+    "template": "magnify",
+    "labels": ["细看", "守规矩"]
+  },
+  "collocations": [
+    { "pattern": "observe sb do sth", "meaning": "观察到某人做了某事" },
+    { "pattern": "be observed to do", "meaning": "被观察到做某事" },
+    { "pattern": "under observation", "meaning": "在观察中；被监视" },
+    { "pattern": "observe the rules", "meaning": "遵守规则" },
+    { "pattern": "observe a custom", "meaning": "遵循习俗" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读",
+      "en": "Researchers {{w}}d that children who read daily performed better in school.",
+      "cn": "研究人员观察到，每天阅读的孩子在学校表现更好。"
+    },
+    {
+      "src": "四级 · 听力",
+      "en": "Passengers are required to {{w}} the safety rules on board.",
+      "cn": "乘客被要求遵守机上的安全规则。"
+    },
+    {
+      "src": "考研 · 阅读",
+      "en": "The phenomenon has been {{w}}d in several European countries.",
+      "cn": "这一现象在几个欧洲国家都被观察到了。"
+    },
+    {
+      "src": "四级 · 翻译",
+      "en": "We should {{w}} traditional customs while welcoming new ideas.",
+      "cn": "我们应当在接纳新观念的同时遵循传统习俗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "中间是 -serv-，名词 observation 比动词多出 -ation，别漏 a。",
+      "wrong": "obseve / observtion",
+      "right": "observe / observation"
+    },
+    {
+      "tip": "搭配",
+      "text": "observe sb do 强调整个过程；observe sb doing 强调正在发生，不加 to。",
+      "wrong": "observe him to cross the street",
+      "right": "observe him cross / crossing the street"
+    },
+    {
+      "tip": "词性",
+      "text": "observance 是名词「遵守」，observant 是形容词「机警的」，别混用。",
+      "wrong": "an observance student",
+      "right": "an observant student"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["observe", "有目的、仔细地看，还兼表「遵守」", "observe the rules"],
+      ["notice", "无意中注意到，强调结果", "notice a change"],
+      ["watch", "持续观看会动的东西", "watch a game"],
+      ["see", "看见，强调视觉能力或结果", "see a bird"],
+      ["look", "主动把视线移过去，不及物", "look at the sky"],
+      ["witness", "亲眼目睹重大事件", "witness an accident"]
+    ],
+    "chant": "有目的细看 observe，无意撞见 notice，盯住动态 watch，亲眼见证 witness。"
+  },
+  "fills": [
+    { "sentence": "Scientists ___ that the birds changed their migration route.", "answer": "observed", "hint": "that 从句前用过去式动词" },
+    { "sentence": "All drivers must ___ the traffic rules.", "answer": "observe", "hint": "must 后接动词原形：遵守" },
+    { "sentence": "The patient is still under ___ in the hospital.", "answer": "observation", "hint": "介词 under 后接名词" },
+    { "sentence": "She is a very ___ person and never misses a detail.", "answer": "observant", "hint": "形容词：善于观察的" },
+    { "sentence": "The custom has been ___ed for centuries.", "answer": "observe", "hint": "被动 be done，填过去分词" }
+  ],
+  "review": [
+    "说出 observe 的 3 个搭配",
+    "区分 observe / notice / watch / witness",
+    "默写 serv 词族 8 个词",
+    "遮住释义，复述放大镜核对分毫的画面"
+  ],
+  "writeSample": "I like to observe how people behave when they think no one is watching."
+}

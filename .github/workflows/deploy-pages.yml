@@ -12,7 +12,11 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # 不能开 cancel-in-progress：新推送取消上一次部署时，被取消那次的
+  # github-pages 产物会被清掉，紧接着的部署就会报
+  # "No artifacts named github-pages were found for this workflow run"。
+  # 改成排队执行，宁可晚几十秒，也不出现假失败。
+  cancel-in-progress: false
 
 jobs:
   deploy:
