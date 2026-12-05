@@ -40,6 +40,10 @@ let pickIgnorePop = 0;      /* 自己发起的 back() 会触发 popstate，用�
    文件缺失或不支持播放时再退回系统朗读
    ------------------------------------------------------------ */
 const AUDIO_BASE = 'audio/';
+/* 真有 mp3 的词白名单（由 split-data.js 扫 audio 目录写进索引）。
+   早期版本对每个词都预取 mp3，缺音频的词一律 404，而 GitHub Pages 的 404
+   页面有 9 KB 正文，等于每翻一张卡白烧两次往返——这是首屏卡顿的主因之一 */
+const AUDIO_HAVE = new Set((window.WORDS_INDEX && window.WORDS_INDEX.audio) || []);
 let speakAudio = null;
 let speakBtn = null;
 function stopSpeak(){
@@ -71,21 +75,47 @@ function speakFallback(word, btn){
   };
   window.speechSynthesis.speak(u);
 }
-/* 预取当前卡和下一张卡的发音，滑卡后按下就能立刻出声 */
+/* 首屏稳住后，在空闲时把接下来几张的插画悄悄取进 SW 缓存。
+   只对已装 SW 的页面做——没装的话预取纯属白烧流量。
+   一次 8 张 × 约 27 KB ≈ 220 KB，比翻一张卡干等 2~3 秒划算 */
+const warmed = new Set();
+function warmArt(){
+  if(!navigator.serviceWorker || !navigator.serviceWorker.controller) return;
+  const idle = window.requestIdleCallback
+    ? (fn) => window.requestIdleCallback(fn, {timeout: 2500})
+    : (fn) => setTimeout(fn, 1400);
+  idle(() => {
+    let n = 0;
+    for(let i = 1; i <= 12 && pos + i < queue.length && n < 8; i++){
+      const w = queue[pos + i].word;
+      if(!ART_IMG.has(w) || warmed.has(w)) continue;
+      warmed.add(w);
+      setTimeout(() => {
+        const im = new Image();
+        im.decoding = 'async';
+        im.src = 'img/atlas/' + w + '.webp';
+      }, n++ * 200);
+    }
+  });
+}
+
+/* 预取当前卡和下一张卡的发音，滑卡后按下就能立刻出声。
+   只取白名单里的词，且只取元数据——首屏不该为听不到的音频抢带宽 */
 const audioPreload = new Map();
 const audioMiss = new Set();
 function preloadAudio(word){
-  if(!word || audioPreload.has(word)) return;
+  if(!word || audioPreload.has(word) || !AUDIO_HAVE.has(word)) return;
   if(audioPreload.size > 6) audioPreload.clear();
   const a = new Audio();
-  a.preload = 'auto';
+  a.preload = 'metadata';
   a.src = AUDIO_BASE + encodeURIComponent(word) + '.mp3';
   audioPreload.set(word, a);
 }
 function speakWord(word, btn){
   if(!word) return;
   stopSpeak();
-  if(audioMiss.has(word)){ speakFallback(word, btn); return; }
+  /* 白名单外的词根本没 mp3，直接朗读；别为了确认这一点再烧一次 404 */
+  if(!AUDIO_HAVE.has(word) || audioMiss.has(word)){ speakFallback(word, btn); return; }
   if('speechSynthesis' in window) window.speechSynthesis.cancel();
   if(!speakAudio){ speakAudio = new Audio(); speakAudio.preload = 'auto'; }
   const a = speakAudio;
@@ -121,29 +151,17 @@ function ensureArtCss(word){
   document.head.appendChild(st);
 }
 
-/* 试接「词光 Word Atlas」插画（CC BY 4.0）：这几个词有图就用图，
-   其余词继续用手画的 SVG 意象，两边互不打扰 */
-const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate',
-  'anticipate', 'comply', 'contrast', 'dilemma', 'emphasize', 'enable', 'evolve',
-  'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo',
-  'about', 'accordingly', 'advance', 'ahead', 'anniversary', 'annual', 'approach',
-  'approve', 'assume', 'astronaut', 'comprise', 'conform', 'construct', 'consume',
-  'contradict', 'contrary', 'contribute', 'controversy',
-  'convert', 'convince', 'derive', 'deserve', 'develop', 'distinguish', 'distribute',
-  'diverse', 'eliminate', 'enhance', 'enlarge', 'enrich', 'establish', 'evaluate',
-  'expand', 'expose', 'facilitate', 'fasten',
-  'flexible', 'form', 'format', 'formation', 'formula', 'formulate', 'improve',
-  'inspect', 'involve', 'loose', 'maintain', 'meticulous', 'mitigate', 'nasty',
-  'observe', 'ongoing', 'predict', 'prevent',
-  'proof', 'prospect', 'quota', 'reduce', 'reform', 'reverse', 'satellite', 'space',
-  'sufficient', 'survive', 'tight', 'transfer', 'uniform', 'unify', 'union', 'unite',
-  'versatile', 'watertight', 'weave', 'yield', 'zeal']);
+/* 有插画的词由索引给出：split-data.js 扫 mobile/img/atlas 得到，和构建时
+   「有图就用图」是同一个判据。旧版本这里是一份手工维护的 93 词白名单，
+   后来新做的卡即使有插画也走不进来，白白用回手绘 SVG——别再改回硬编码 */
+const ART_IMG = new Set((window.WORDS_INDEX && window.WORDS_INDEX.img) || []);
 /* AI 补画的词：和词光插画区分署名 */
 const ART_AI = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
   'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
 function artHtml(word){
   return ART_IMG.has(word)
-    ? '<img class="di-photo" src="img/atlas/' + word + '.webp" alt="" loading="lazy" decoding="async">'
+    /* 这张图就画在当前卡上，是首屏内容：不要 lazy，并给高优先级 */
+    ? '<img class="di-photo" src="img/atlas/' + word + '.webp" alt="" loading="eager" fetchpriority="high" decoding="async">'
     : '';
 }
 
@@ -634,6 +652,7 @@ function renderCard(plainInner){
   ensureArt(w.word).then(() => fillArt(w.word));
   preloadAudio(w.word);
   preloadAudio(queue[pos + 1] && queue[pos + 1].word);
+  warmArt();
 }
 
 /* 间隔按「天」算，统一落到当天 0 点 */

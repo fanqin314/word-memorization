@@ -8,6 +8,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="随身刷词">
 <title>随身刷词 · 手机版</title>
+  <!-- 内联图标：省掉一次 /favicon.ico 的 404（那条在实测里要多花 1.8 秒才收尾） -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FCFCFB' stroke='%23D9DED9'/%3E%3Ctext x='16' y='23' font-size='19' font-family='Georgia,serif' text-anchor='middle' fill='%235E8C7A'%3EW%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/deck.css">
   <link rel="stylesheet" href="css/chrome.css">
@@ -89,6 +91,19 @@
 <script src="js/deck.js"></script>
 <script src="js/stat.js"></script>
 <script src="js/app.js"></script>
+<script>
+/* 离线加速：GitHub Pages 一次往返 2~3 秒，这条串行链装缓存在本地后就只剩第一次。
+   只在 https / 本机调试端口注册；失败也不影响页面，静默忽略。 */
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  var ok = location.protocol === 'https:' ||
+           location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if(!ok) return;
+  /* 立刻注册：sw.js 只有 3 KB 且 install 阶段不预下载，不会抢首屏带宽；
+     挂在 load 里反而要等插画下完才装，第一次访问就白慢了 */
+  navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).catch(function(){});
+})();
+</script>
 </body>
 </html>
 

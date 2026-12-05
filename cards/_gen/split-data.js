@@ -66,6 +66,31 @@ function examMeta(){
   };
 }
 
+/* 首屏音频清单：只有真存在 mp3 的词才让 deck 预取。
+   否则每翻一张卡白跑两个 404，而 GitHub Pages 的 404 页自带 9 KB 正文明细，
+   比很多 mp3 本身还大，在高延迟链路上等于白烧一次往返 */
+function audioWords(){
+  const dir = path.join(ROOT, 'mobile', 'audio');
+  if(!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir)
+    .filter(f => /\.mp3$/i.test(f))
+    .map(f => f.replace(/\.mp3$/i, ''))
+    .sort();
+}
+
+/* 有插画的词：扫 mobile/img/atlas 自己认，别再手工维护白名单。
+   原来手机端硬编码了 93 个词，新增的卡即使有插画也走不进去，白画了一张；
+   这里和 build.js「有图就用图」用同一个判据（文件在不在），永远不会对不上 */
+function imgWords(keep){
+  const dir = path.join(ROOT, 'mobile', 'img', 'atlas');
+  if(!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir)
+    .filter(f => /\.webp$/i.test(f))
+    .map(f => f.replace(/\.webp$/i, ''))
+    .filter(w => !keep || keep.has(w))
+    .sort();
+}
+
 function main(){
   const D = loadData(SRC);
   const words = (D.words || []).filter(w => w && w.word);
@@ -91,7 +116,7 @@ function main(){
     };
   });
   const indexJs = banner +
-    'window.WORDS_INDEX = ' + JSON.stringify({generated: D.generated || '', exam: examMeta(), words: indexWords}) + ';\n';
+    'window.WORDS_INDEX = ' + JSON.stringify({generated: D.generated || '', exam: examMeta(), audio: audioWords(), img: imgWords(new Set(indexWords.map(w => w.word))), words: indexWords}) + ';\n';
   const indexPath = path.join(OUT, 'index.js');
   const prevIndexSize = fs.existsSync(indexPath) ? fs.statSync(indexPath).size : 0;
   writeFile(indexPath, indexJs);

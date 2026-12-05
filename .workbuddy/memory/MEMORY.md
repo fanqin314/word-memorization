@@ -38,6 +38,9 @@
   2. `.pos-anim` 默认是 `background:var(--deep);color:var(--paper)`，而 dark 的 palette.paper 本身是深色 → 深底深字隐形。已在 `skins.js` dark 分支加覆盖，勿再删。
   3. **字母色绝不能用 `--cb-accent`（2026-12-05 第三轮推翻旧结论）**：accent 为了压亮斑必须调暗，字母跟着变暗就直接糊进深底——congress / officer / represent / career 四张一起翻车，「officer」里的 ffi 几乎看不见。改用**实色浅色**：米白 `#FFF8EC`、浅金 `#DFBB7C`、浅青 `#9EC0CC`、浅绿 `#B6CAA3`、浅绯 `#D08E8E`。hero-kit 现在支持直接写色值（`#` / `rgb` / `hsl` 开头原样输出，其余当变量名包 `var()`）。
   4. 深底卡即使 accent 调暗，右上角仍会留一块淡雾；只要字母是浅实色就能压住，不必再往下压 accent。
+  5. **palette 里的 `accentSoft / c2Soft / c3Soft` 必须当"浅纸上的淡块"来写，深底卡也不例外（2026-12-05 固化）**：这三个色被 `.root-line`、`.ipa-anim` 等浅纸区当背景用，父底是 #FFFCF5。深底卡若按"深色系"填实色深调，正文立刻变深底深字（power 词根块整块不可读，30 多张旧 dark 卡同病）。`skins.js` 已对 dark 强制 `rgba(c,.16)`，**不要在 JSON 里再写实色深调**。
+  6. **`.root-line .stem` 词素胶囊字色按 accent 亮度自动定（同批修）**：base 写死 `accent 底 + ink 字`，只为中明度 accent 设计；`skins.js` 现在按 `lum(accent) > 0.42` 自动在 ink / 米白之间切。
+  7. 深底卡的 `.ipa-anim` / `.spell-hint` / `.pos-anim` 三件套默认都靠 `*soft` 或 deep 做底，深底 hero 上全糊；`skins.js` dark 分支已统一覆盖成浅底深字，别再手写覆盖。
 - **band 皮肤的字母配色**：会给 `.word-anim` 垫 accent 18% 底色块，字母不能掺 `--cb-3` 这类中明度色（在灰绿块上发灰），只用 `--hero-word` / `--cb-2` 才清楚。
 - **`ribbon` 构型在浅底上一定发灰（第三次踩，2026-12-05）**：两侧 accent 面积块在米底上呈灰色抹布状，campaign / throw / control 全中招。浅底要「两侧有东西」改用 `grid` 或 `hills`，别用 ribbon。
 - **长词（≥10 字母）**：颜色循环别超过 3 色，否则整词发花；`wordSize` 控制在 68~76，避免大字贴到 IPA 胶囊。
@@ -61,10 +64,23 @@
 - 眉头图案安全区经验：释义胶囊在 hero 里大约压住 viewBox y 111~161、x 225~675，横贯底部的道具（日历、文件）会与胶囊打架，实体道具放两侧或 y>165 的底带。
 
 ### 四级词卡选词依据（2026-12-05 实测数据）
-- **不能用索引词数当有图数**：索引 7298 词只是词表，抽样 60 词实测**仅 83% 真有图**（accommodate / accumulate / accuse / sneaker / united-kingdom 等都是 404）。判断某词能不能做，必须对 `.../img/<word>.webp` 发 HEAD 请求实测。
+- **不能用索引词数当有图数**：索引 7298 词只是词表，抽样 60 词实测**仅 83% 真有图**（accommodate / accumulate / accuse / sneaker / united-kingdom 等都是 404）。判断某词能不能做，必须对 `.../public/atlas/img/<word>.webp` 发 HEAD 请求实测（注意路径里有 `atlas/`，漏了会全 404 误判）。
+- **网络会整体挂（2026-12-05）**：`raw.githubusercontent.com`、`cdn.jsdelivr.net`、`gh-proxy`、`gitmirror` 同时 502/tunnel failed，`pip install` 也失败——此时**任何新图都下不了**。离线选词法：`mobile/img/atlas/*.webp` 与 `cards/*/*.html` 求差集，就是「有图但还没做卡」的词。2026-12-05 一次跑出 44 个，做完 25 个后剩 19 个：actually adopt aggressive alter alternative amaze apparent appreciate attain attend avoid benefit capable cease major per policy republican simply——网络恢复前只能靠这 19 个续命。
 - CET-4 词表：`https://raw.githubusercontent.com/mahavivo/english-wordlists/master/CET4_edited.txt`（4615 行，解析出 4531 词）。
 - CET-4 ∩ 索引 = 3959 词（87%）；按 83% 折算实际可做约 3300，其中已做 67 → 仍有 3200+ 可做，完全够用。
 - 外部免费图库**不用**：unDraw / Open Peeps / Humaaans / ManyPixels / Storyset / DrawKit 都是 SaaS 场景导向，词义对不上且风格（极简扁平线性、黑白线稿）与现有复古厚涂编辑插画冲突。
+
+## 移动端（mobile/）加载性能
+
+- **瓶颈是往返延迟不是带宽**（2026-12-05 实测）：GitHub Pages 到本机 TLS 0.9s、TTFB 2.2s、单张 39KB 图 2.7s。优化只认「减少往返次数/串行台阶」，压字节收益极小。
+- **`mobile/sw.js` 必须保留**：图片/音频 cache-first、`data/` network-first(2s)、页面脚本 SWR。删了就等于每次打开重付 2.2s×N。
+  - 写缓存只能挂在 dispatch 同步阶段的 `event.waitUntil`；放 `await` 之后 SW 会提前退出、缓存静默写不进去。
+  - 导航请求要用 `c.put(req.url, res)`（URL 字符串 key），用 Request 对象存不进。
+  - 测 SW 是否真生效：unregister 后第一次 goto 不算，**必须再导航一次**；再断网 reload 验证。
+- **`ART_IMG` 由索引 `WORDS_INDEX.img` 提供**（split-data.js 扫 `mobile/img/atlas`），不要再手写白名单——写白名单会让新卡有图也用不到。
+- 音频同理：只有 `WORDS_INDEX.audio`（扫 audio 目录）里的词才预取 mp3，否则每卡 2 个 404，而 GitHub Pages 的 404 页自带 9KB 正文。
+- favicon 用内联 SVG data URI，别再让浏览器去请求 `/favicon.ico`。
+- 首次访问（无 SW）仍 4~5 秒，代码层到顶；要再快得换托管/上 CDN。
 
 ## 常用操作
 - 生成卡片：`cd D:/apt/英语单词 && node cards/_gen/build.js <词...> --force`（`--dry` 可先校验契约；`--force` 覆盖生成）。
