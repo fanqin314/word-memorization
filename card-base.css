@@ -168,6 +168,10 @@ body::after{
 .image-card .ic-sub{font-size:14.5px;opacity:.9;line-height:1.9;margin:0;}
 .image-card .ic-svg{position:relative;z-index:1;width:360px;height:280px;}
 .image-card .ic-svg svg{width:100%;height:100%;overflow:visible;}
+/* 照片插画：与 SVG 同占右列，正方形画面居中收圆角 */
+.image-card .ic-photo{position:relative;z-index:1;width:360px;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 
 /* ============ 3 核心搭配 ============ */
 .collocations{display:flex;flex-direction:column;gap:14px;}

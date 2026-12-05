@@ -123,7 +123,9 @@ function ensureArtCss(word){
 
 /* 试接「词光 Word Atlas」插画（CC BY 4.0）：这几个词有图就用图，
    其余词继续用手画的 SVG 意象，两边互不打扰 */
-const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate']);
+const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate',
+  'anticipate', 'comply', 'contrast', 'dilemma', 'emphasize', 'enable', 'evolve',
+  'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
 function artHtml(word){
   return ART_IMG.has(word)
     ? '<img class="di-photo" src="img/atlas/' + word + '.webp" alt="" loading="lazy" decoding="async">'

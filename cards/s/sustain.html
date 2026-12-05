@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -282,20 +294,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">sustain</span> = 双手从下方托住一根不断下沉的横梁，不让它落地。</p>
-          <p class="ic-sub">sus-（在下）+ tain（握住）→ 在下面一直握住：维持住、支撑住，也顺势引申为“承受住伤害”。</p>
+          <p class="ic-main"><span class="hl">sustain</span> = 小树靠着木桩站直，根在土里铺开，两只手提着陶壶往根部浇水。</p>
+          <p class="ic-sub">sus-（在下）+ tain（握持）→ 从下面一直托着：维持、支撑。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-pop" d="M98 218V152a82 82 0 0 1 164 0v66" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <rect class="sc-pop" style="animation-delay:-.4s" x="152" y="58" width="56" height="26" rx="6" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect class="sc-float" x="126" y="96" width="108" height="18" rx="5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-          <g stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M150 24v16M210 24v16"/><path d="M150 40l-5-6M150 40l5-6M210 40l-5-6M210 40l5-6"/>
-          </g>
-          <line x1="72" y1="222" x2="288" y2="222" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
-          <path class="sc-link" d="M284 66L212 70"/><g class="sc-label"><rect x="292" y="49" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="312" y="64" text-anchor="middle">承重</text></g>
-          <g class="sc-label"><rect x="56" y="121" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="76" y="136" text-anchor="middle">托住</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/sustain.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

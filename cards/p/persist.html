@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -288,26 +300,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">persist</span> = 五级台阶一级级往上垒，一条虚线沿着台阶蜿蜒爬升，旁边的刻痕一道道累加。</p>
-          <p class="ic-sub">per-（始终）+ sist（站立）→ 一直站着不倒下：坚持、持续。</p>
+          <p class="ic-main"><span class="hl">persist</span> = 风雪的山脊上，橙衣的人弓着身拄冰镐往上顶，身后拖着一长串脚印。</p>
+          <p class="ic-sub">per-（始终）+ sist（站）→ 一直站在那儿不动摇：坚持、持续。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3">
-            <rect x="50" y="192" width="48" height="32"/>
-            <rect x="98" y="164" width="48" height="60"/>
-            <rect x="146" y="136" width="48" height="88"/>
-            <rect x="194" y="108" width="48" height="116"/>
-            <rect x="242" y="80" width="48" height="144"/>
-          </g>
-          <path d="M52 194h44M100 166h44M148 138h44M196 110h44M244 82h44" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M52 140q22-26 50-20t50-16t50-18t50-20" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
-          <path d="M252 66l-12 3M252 66l1 12" fill="none" stroke="var(--cb-2)" stroke-width="2.5" stroke-linecap="round"/>
-          <g stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round">
-            <path d="M64 238v20M72 238v20M80 238v20M88 238v20M62 252l28-16"/>
-          </g>
-          <g class="sc-label"><rect x="52" y="25" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="40" text-anchor="middle">不停</text></g>
-          <g class="sc-label"><rect x="280" y="235" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="250" text-anchor="middle">累积</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/persist.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

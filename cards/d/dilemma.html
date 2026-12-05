@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -279,31 +291,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">dilemma</span> = 一个人站在岔路口，两条路各有一块路牌，脚下画着犹豫的脚印。</p>
-          <p class="ic-sub">di-(二) + lemma(命题) → 两条路都想走、却只能选一条：两难。</p>
+          <p class="ic-main"><span class="hl">dilemma</span> = 岔路口，她被左右两条路夹在中间，手扶着背包带来回看，眉头拧着。</p>
+          <p class="ic-sub">di-（二）+ lemma（命题）→ 两个命题都摆在面前、选哪个都难：两难、困境。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path d="M180 252V192" fill="none" stroke="var(--sc-line)" stroke-width="5" stroke-linecap="round" opacity=".7"/>
-          <path d="M180 192Q172 160 116 122" fill="none" stroke="var(--sc-line)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M180 192Q188 160 244 122" fill="none" stroke="var(--sc-line)" stroke-width="5" stroke-linecap="round" opacity=".55"/>
-          <path d="M180 188Q170 158 120 126M180 188Q190 158 240 126" fill="none" stroke="var(--cb-accent)" stroke-width="1.8" stroke-dasharray="6 8"/>
-          <g class="sc-pop">
-            <path d="M100 78v44" stroke="var(--sc-line)" stroke-width="3"/>
-            <rect x="62" y="56" width="76" height="26" rx="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <path d="M80 69h40" stroke="var(--sc-line)" stroke-width="2"/>
-          </g>
-          <g class="sc-pop" style="animation-delay:-.5s">
-            <path d="M260 78v44" stroke="var(--sc-line)" stroke-width="3"/>
-            <rect x="222" y="56" width="76" height="26" rx="5" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <path d="M240 69h40" stroke="var(--sc-line)" stroke-width="2"/>
-          </g>
-          <g fill="var(--sc-line)" opacity=".6">
-            <ellipse cx="168" cy="226" rx="4" ry="6"/><ellipse cx="192" cy="214" rx="4" ry="6"/>
-            <ellipse cx="170" cy="202" rx="4" ry="6" opacity=".6"/>
-          </g>
-          <g class="sc-label"><rect x="160" y="19" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="34" text-anchor="middle">两难</text></g>
-          <g class="sc-label"><rect x="143.5" y="253" width="73" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="268" text-anchor="middle">只能选一个</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/dilemma.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

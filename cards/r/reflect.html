@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -276,26 +288,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">reflect</span> = 一束光斜射到平静水面又折返回来，水中映出倒立的岸景，旁边一个人低头沉思。</p>
-          <p class="ic-sub">re-(回) + flect(弯) → 光线弯回来是反射，心思弯回来是反思。</p>
+          <p class="ic-main"><span class="hl">reflect</span> = 黄昏的湖边，橙衣的人低头站在岸上，水面把人影和山影原样翻回去。</p>
+          <p class="ic-sub">re-（回）+ flect（弯）→ 光弯回来，念头也折回自己：反射；反思。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path class="sc-pop" d="M74 88L180 172L286 88" fill="none" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M74 88L180 172L286 88" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5"/>
-          <path d="M48 174H312" fill="none" stroke="var(--sc-line)" stroke-width="3" opacity=".75"/>
-          <path d="M76 192H284M112 210H248" fill="none" stroke="var(--sc-dim)" stroke-width="1.8" opacity=".5"/>
-          <circle class="sc-pop" cx="180" cy="172" r="9" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2.5" style="animation-delay:-.4s"/>
-          <g class="sc-pop" style="animation-delay:-.7s" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5">
-            <path d="M180 184l-16 44h32z"/>
-            <path d="M180 184v44" stroke-width="1.5" opacity=".5"/>
-          </g>
-          <g fill="var(--sc-line)" opacity=".35">
-            <circle cx="118" cy="186" r="3"/><circle cx="242" cy="186" r="3"/>
-            <circle cx="148" cy="204" r="2.5"/><circle cx="212" cy="204" r="2.5"/>
-          </g>
-          <g class="sc-label"><rect x="60" y="45" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="80" y="60" text-anchor="middle">折返</text></g><path class="sc-link" d="M96 70L150 110"/>
-          <g class="sc-label"><rect x="268" y="225" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="288" y="240" text-anchor="middle">映照</text></g><path class="sc-link" d="M272 222L208 196"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/reflect.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
