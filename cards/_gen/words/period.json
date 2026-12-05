@@ -1,0 +1,116 @@
+{
+  "word": "period",
+  "ipaUK": "ˈpɪəriəd",
+  "ipaUS": "ˈpɪriəd",
+  "pos": "n.",
+  "gloss": "时期 · 阶段 | 一节课 | 句号",
+  "skin": {
+    "name": "桌上那只沙漏",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#FAF4E8", "paper2": "#E7D9C0",
+      "accent": "#8C6A3C", "accentSoft": "#EFE2CB",
+      "c2": "#41646F", "c2Soft": "#D6E2E7",
+      "c3": "#9A5F48", "c3Soft": "#F0DACD",
+      "ink": "#1B1916", "deep": "#242019"
+    }
+  },
+  "root": {
+    "stem": "希腊 peri-（周围）+ hodos（路）→ periodos（绕一圈）",
+    "origin": "希腊 periodos＝绕行一圈的路，引申为「循环一周所需的时间」；经拉丁 periodus 进入英语",
+    "sense": "绕一圈用的时间 → 一段时期；课堂绕完一圈 → 一节课；句子走到头停一下 → 句号"
+  },
+  "family": [
+    { "pos": "adj.", "w": "periodic", "p": "/ˌpɪəriˈɒdɪk/", "m": "周期性的" },
+    { "pos": "adj.", "w": "periodical", "p": "/ˌpɪəriˈɒdɪkl/", "m": "定期出版的；期刊" },
+    { "pos": "adv.", "w": "periodically", "p": "/ˌpɪəriˈɒdɪkli/", "m": "定期地、间歇地" },
+    { "pos": "adj.", "w": "periodic table", "p": "/ˈteɪbl/", "m": "元素周期表" },
+    { "pos": "n.", "w": "periods", "p": "/ˈpɪəriədz/", "m": "各时期；课时（复数）" },
+    { "pos": "n.", "w": "era", "p": "/ˈɪərə/", "m": "时代（近义，尺度更大）" }
+  ],
+  "scene": {
+    "main": "窗边桌上摆着一只沙漏，细沙正从上层往下漏，旁边两盆花一株盛开一株枯垂，女子提着水壶俯身浇灌，日历挂在墙上——沙漏漏完就是一段",
+    "sub": "peri-（周围）+ hodos（路）→ 绕一圈的时间：一段时期",
+    "template": "dots",
+    "labels": ["漏完就是一段"]
+  },
+  "collocations": [
+    { "pattern": "a period of time", "meaning": "一段时间" },
+    { "pattern": "in the period of", "meaning": "在……时期" },
+    { "pattern": "the colonial period", "meaning": "殖民时期" },
+    { "pattern": "a free period", "meaning": "空课、自习课" },
+    { "pattern": "over a long period", "meaning": "在很长一段时间里"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sales rose sharply over a short {{w}}.",
+      "cn": "销售额在短期内急剧上升。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This was the most difficult {{w}} of her life.",
+      "cn": "这是她一生中最艰难的时期。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "We have two free {{w}}s on Friday afternoon.",
+      "cn": "我们周五下午有两节空课。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The museum covers the {{w}} from 1800 to 1900.",
+      "cn": "这座博物馆涵盖 1800 到 1900 年这段时期。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「在一段时期内」用 in / during the period，不用 on。",
+      "wrong": "Prices doubled on that period.",
+      "right": "Prices doubled during that period."
+    },
+    {
+      "tip": "形近",
+      "text": "periodic 是「周期性的」，periodical 多作名词「期刊」，副词是 periodically。",
+      "wrong": "The magazine is a monthly periodic.",
+      "right": "The magazine is a monthly periodical."
+    },
+    {
+      "tip": "句号",
+      "text": "「句号」英式说 full stop，美式说 period；说「一节课」是 a period，不是 a lesson（可通用但不等义）。",
+      "wrong": "There are six lessons in the timetable? （更常见 periods 指课时）",
+      "right": "We have six periods a day."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["period", "一段时期；课时", "a difficult period"],
+      ["era", "时代（尺度更大，含特征）", "the internet era"],
+      ["age", "时代（历史分期）", "the Stone Age"],
+      ["stage", "阶段（过程中的一步）", "the final stage"],
+      ["term", "学期；期限", "the spring term"],
+      ["phase", "阶段（发展的一段）", "a new phase"]
+    ],
+    "chant": "一段时期 period，大时代 era，历史分期 age，过程一步 stage，学期期限 term，发展阶段 phase。"
+  },
+  "fills": [
+    { "sentence": "Prices rose sharply over a short ___.", "answer": "period", "hint": "名词：时期" },
+    { "sentence": "This was the hardest ___ of his life.", "answer": "period", "hint": "名词：时期" },
+    { "sentence": "We have a free ___ after lunch.", "answer": "period", "hint": "名词：一节课" },
+    { "sentence": "The machine is checked ___ ically.", "answer": "period", "hint": "副词：定期地（periodically）" },
+    { "sentence": "She writes for a weekly ___ al.", "answer": "period", "hint": "名词：期刊（periodical）" }
+  ],
+  "review": [
+    "记住 during the period 的介词",
+    "区分 period / era / stage / phase",
+    "说出 period 的三种意思",
+    "复述窗边沙漏的画面"
+  ],
+  "writeSample": "On the windowsill an hourglass lets its sand run from the upper bulb to the lower, one potted plant in bloom and another drooping beside it, a woman leaning in with a watering can while a calendar hangs on the wall—when the sand runs out, one stretch of time is over."
+}

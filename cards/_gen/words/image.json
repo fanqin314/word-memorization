@@ -1,0 +1,116 @@
+{
+  "word": "image",
+  "ipaUK": "ˈɪmɪdʒ",
+  "ipaUS": "ˈɪmɪdʒ",
+  "pos": "n. & v.",
+  "gloss": "图像 · 影像 | 形象 | 意象",
+  "skin": {
+    "name": "取景框里的那只鸟",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#FAF4E8", "paper2": "#E7D9C2",
+      "accent": "#42657A", "accentSoft": "#D6E2E8",
+      "c2": "#A9613C", "c2Soft": "#F2DBC9",
+      "c3": "#7B713C", "c3Soft": "#EAE3C5",
+      "ink": "#1A1B18", "deep": "#232521"
+    }
+  },
+  "root": {
+    "stem": "拉丁 imitari（模仿、仿照）→ imago（影像）",
+    "origin": "拉丁 imago＝画像、影像，源自 imitari（模仿）；经古法语 image 进入英语",
+    "sense": "照着某物做出来的样子 → 图像、影像；别人心里照着你做出来的样子 → 形象"
+  },
+  "family": [
+    { "pos": "n.", "w": "imagination", "p": "/ɪˌmædʒɪˈneɪʃn/", "m": "想象力" },
+    { "pos": "v.", "w": "imagine", "p": "/ɪˈmædʒɪn/", "m": "想象；设想" },
+    { "pos": "adj.", "w": "imaginary", "p": "/ɪˈmædʒɪnəri/", "m": "虚构的、想象中的" },
+    { "pos": "adj.", "w": "imaginative", "p": "/ɪˈmædʒɪnətɪv/", "m": "富有想象力的" },
+    { "pos": "adj.", "w": "imaginable", "p": "/ɪˈmædʒɪnəbl/", "m": "可想象到的" },
+    { "pos": "n.", "w": "imagery", "p": "/ˈɪmɪdʒəri/", "m": "意象（总称）" }
+  ],
+  "scene": {
+    "main": "湖边观景台上，女子举着相机对准枝头那只鸟，屏幕里已经框住鸟的身影，围巾被风吹起来，脚边放着相机包——照着它做出来的一份样子",
+    "sub": "imago（影像）源自 imitari（模仿）→ 照着做出来的样子：图像、形象",
+    "template": "grid",
+    "labels": ["照着做出来的"]
+  },
+  "collocations": [
+    { "pattern": "public image", "meaning": "公众形象" },
+    { "pattern": "a mirror image", "meaning": "镜像、翻版" },
+    { "pattern": "digital image", "meaning": "数字图像" },
+    { "pattern": "improve one's image", "meaning": "改善形象" },
+    { "pattern": "in the image of", "meaning": "照着……的样子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The camera stores every {{w}} as a small file.",
+      "cn": "相机把每一张图像都存成一个小文件。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company spent years rebuilding its public {{w}}.",
+      "cn": "这家公司花了好几年重建公众形象。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "The lake was a mirror {{w}} of the mountains.",
+      "cn": "湖面是群山的镜像。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} on the screen was not sharp enough.",
+      "cn": "屏幕上的图像不够清晰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近",
+      "text": "imaginary 是「虚构的」，imaginative 是「有想象力的」，imaginable 是「能想到的」，三个都从 imagine 来。",
+      "wrong": "She is a very imaginary writer.",
+      "right": "She is a very imaginative writer."
+    },
+    {
+      "tip": "词性",
+      "text": "image 是名词，imagine 是动词，别把 image 当动词用。",
+      "wrong": "I can image what he felt.",
+      "right": "I can imagine what he felt."
+    },
+    {
+      "tip": "可数",
+      "text": "image 指一张具体图像时可数；指「形象」这一概念时多不可数。",
+      "wrong": "The ad damaged the company's public images.",
+      "right": "The ad damaged the company's public image."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["image", "图像；形象", "public image"],
+      ["picture", "照片；图画（具体一张）", "take a picture"],
+      ["photo", "照片（口语）", "a family photo"],
+      ["figure", "数字；人物；图形", "official figures"],
+      ["imaginary", "虚构的", "an imaginary friend"],
+      ["imaginative", "富有想象力的", "an imaginative design"]
+    ],
+    "chant": "图像形象 image，照片图画 picture，随手一拍 photo，数字人物 figure，虚构 imaginary，有想象力 imaginative。"
+  },
+  "fills": [
+    { "sentence": "The ___ on the screen is too dark to see.", "answer": "image", "hint": "名词：图像" },
+    { "sentence": "The star works hard to protect her public ___.", "answer": "image", "hint": "名词：形象" },
+    { "sentence": "Can you ___ what life was like then?", "answer": "imagine", "hint": "动词：想象" },
+    { "sentence": "The story is set in an ___ country.", "answer": "imaginary", "hint": "形容词：虚构的" },
+    { "sentence": "Children need ___ play to grow.", "answer": "imaginative", "hint": "形容词：有想象力的" }
+  ],
+  "review": [
+    "区分 imaginary / imaginative / imaginable",
+    "说明 image 何时可数",
+    "用 public image 造句",
+    "复述取景框里那只鸟的画面"
+  ],
+  "writeSample": "On a lakeside viewing deck a woman raises her camera toward a bird on a branch, the bird already framed on the screen, her scarf lifted by the wind and a camera bag at her feet—a copy made of the thing itself."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "evidence",
+  "ipaUK": "ˈevɪdəns",
+  "ipaUS": "ˈevɪdəns",
+  "pos": "n. & v.",
+  "gloss": "证据 · 证明 | 迹象 | 证明",
+  "skin": {
+    "name": "墙上的那串脚印",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F2E5", "paper2": "#E5D6BC",
+      "accent": "#6B4A3A", "accentSoft": "#EADDD2",
+      "c2": "#3E5F70", "c2Soft": "#D6E2E8",
+      "c3": "#7A7138", "c3Soft": "#E9E1C2",
+      "ink": "#191714", "deep": "#231F1A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 e-（向外）+ videre（看）→ evidentia（显而易见）",
+    "origin": "拉丁 evidens＝看得出来的（e- 向外 + videre 看），evidentia＝明显可见的性质",
+    "sense": "摆出来就能看见的东西 → 证据；事情浮出水面的样子 → 迹象"
+  },
+  "family": [
+    { "pos": "adj.", "w": "evident", "p": "/ˈevɪdənt/", "m": "明显的" },
+    { "pos": "adv.", "w": "evidently", "p": "/ˈevɪdəntli/", "m": "显然；据说" },
+    { "pos": "adj.", "w": "evidential", "p": "/ˌevɪˈdenʃl/", "m": "证据的" },
+    { "pos": "adj.", "w": "self-evident", "p": "/ˌself ˈevɪdənt/", "m": "不言而喻的" },
+    { "pos": "adj.", "w": "in evidence", "p": "/ɪn ˈevɪdəns/", "m": "看得见的、显眼的" },
+    { "pos": "n.", "w": "evidence-based", "p": "/ˈbeɪst/", "m": "以证据为基础的" }
+  ],
+  "scene": {
+    "main": "书房地毯上留着一串泥脚印，戴帽子的男人蹲下来，举着放大镜贴近看，另一只手捏着笔记本，窗帘半开、阳光斜进来——摆在那里、看得见的东西",
+    "sub": "e-（向外）+ videre（看）→ 摆出来就能看见：证据",
+    "template": "lines",
+    "labels": ["看得见才作数"]
+  },
+  "collocations": [
+    { "pattern": "evidence of", "meaning": "……的证据" },
+    { "pattern": "evidence for", "meaning": "支持……的证据" },
+    { "pattern": "scientific evidence", "meaning": "科学证据" },
+    { "pattern": "give evidence", "meaning": "作证" },
+    { "pattern": "there is little evidence that", "meaning": "几乎没有证据表明"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is little {{w}} that the diet works.",
+      "cn": "几乎没有证据表明这种饮食有效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The study offers strong {{w}} for the new theory.",
+      "cn": "这项研究为新理论提供了有力证据。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "He was released for lack of {{w}}.",
+      "cn": "由于证据不足，他被释放了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The footprints were the only {{w}} at the scene.",
+      "cn": "脚印是现场唯一的证据。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数",
+      "text": "evidence 是不可数名词，不说 an evidence 或 evidences；要计数用 a piece of evidence。",
+      "wrong": "The police found two evidences at the scene.",
+      "right": "The police found two pieces of evidence at the scene."
+    },
+    {
+      "tip": "介词",
+      "text": "「……的证据」用 evidence of 或 evidence for，不用 evidence about。",
+      "wrong": "There is no evidence about his guilt.",
+      "right": "There is no evidence of his guilt."
+    },
+    {
+      "tip": "形近",
+      "text": "evident 是形容词「明显的」，evidence 是名词，别把形容词当名词用。",
+      "wrong": "It is evidence that he is lying.",
+      "right": "It is evident that he is lying."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["evidence", "证据（不可数）", "strong evidence of"],
+      ["proof", "证明（可数，结论性强）", "a proof of identity"],
+      ["witness", "目击者；见证", "a witness in court"],
+      ["clue", "线索（待追查）", "a clue to the mystery"],
+      ["sign", "迹象、标志", "a sign of trouble"],
+      ["data", "数据（复数概念）", "the data show"]
+    ],
+    "chant": "证据 evidence 不可数，铁证 proof 可数，目击证人 witness，待查线索 clue，迹象标志 sign，数据 data。"
+  },
+  "fills": [
+    { "sentence": "There is no ___ that he took the money.", "answer": "evidence", "hint": "名词：证据（不可数）" },
+    { "sentence": "She gave ___ in court last week.", "answer": "evidence", "hint": "固定搭配：作证" },
+    { "sentence": "The police collected three pieces of ___.", "answer": "evidence", "hint": "名词：证据（配 pieces of）" },
+    { "sentence": "It was ___ that the plan would fail.", "answer": "evident", "hint": "形容词：明显的" },
+    { "sentence": "The answer is ___ -evident.", "answer": "self", "hint": "复合词：不言而喻（self-evident）" }
+  ],
+  "review": [
+    "记住 evidence 不可数，计数用 a piece of",
+    "区分 evidence / proof / clue",
+    "说明 evidence of 与 evidence for 的差别",
+    "复述放大镜看脚印的画面"
+  ],
+  "writeSample": "A trail of muddy footprints crosses the study carpet; a man in a hat crouches over them with a magnifying glass held close, a notebook pinched in his other hand, the curtain half open and sunlight slanting in—the thing laid out where it can be seen."
+}

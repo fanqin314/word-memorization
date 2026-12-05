@@ -1,0 +1,115 @@
+{
+  "word": "catch",
+  "ipaUK": "kætʃ",
+  "ipaUS": "kætʃ",
+  "pos": "v. & n.",
+  "gloss": "接住 · 抓住 | 赶上（车） | 染上（病） | 听清",
+  "skin": {
+    "name": "扔过去的那只球",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#FBF5E9", "paper2": "#E9DBC2",
+      "accent": "#B0623C", "accentSoft": "#F2DCCA",
+      "c2": "#43667A", "c2Soft": "#D7E3E8",
+      "c3": "#7C7440", "c3Soft": "#EBE4C7",
+      "ink": "#1A1B17", "deep": "#23241F"
+    }
+  },
+  "root": {
+    "stem": "古法语 cachier（追、抓）→ 拉丁 captare（抓取）",
+    "origin": "拉丁 capere（拿住）的反复形 captare＝使劲去抓；经古法语 cachier 进入英语",
+    "sense": "伸手把那东西拿住 → 接住、抓住；把车拿住 → 赶上；把病拿住 → 染上；把话拿住 → 听清"
+  },
+  "family": [
+    { "pos": "n.", "w": "catcher", "p": "/ˈkætʃə(r)/", "m": "接球手；捕捉者" },
+    { "pos": "adj.", "w": "catching", "p": "/ˈkætʃɪŋ/", "m": "传染性的；吸引人的" },
+    { "pos": "n.", "w": "catch-up", "p": "/ˈkætʃ ʌp/", "m": "追赶；叙旧" },
+    { "pos": "n.", "w": "capture", "p": "/ˈkæptʃə(r)/", "m": "俘获（同源，更正式）" },
+    { "pos": "n.", "w": "captive", "p": "/ˈkæptɪv/", "m": "俘虏（同源）" },
+    { "pos": "n.", "w": "capacity", "p": "/kəˈpæsəti/", "m": "容量（同源 capere 拿得住多少）" }
+  ],
+  "scene": {
+    "main": "草地上，女孩把黄球抛出去，男孩张开两手迎上去接，球正悬在两人之间，远处湖边还有人坐着——伸手把那东西拿住",
+    "sub": "capere（拿住）→ 伸手把它拿住：接住、抓住、赶上",
+    "template": "confetti",
+    "labels": ["伸手拿住"]
+  },
+  "collocations": [
+    { "pattern": "catch a bus", "meaning": "赶公交" },
+    { "pattern": "catch a cold", "meaning": "感冒" },
+    { "pattern": "catch sight of", "meaning": "瞥见" },
+    { "pattern": "catch sb doing", "meaning": "撞见某人正在做" },
+    { "pattern": "catch up with", "meaning": "赶上；追上" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Hurry up, or we won't {{w}} the last train.",
+      "cn": "快点，不然我们赶不上末班车了。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "She {{w}} a cold after standing in the rain.",
+      "cn": "她在雨里站过之后感冒了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}}t cheating in the exam.",
+      "cn": "他考试作弊被当场抓住。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I couldn't {{w}} what the speaker said.",
+      "cn": "我听不清讲的人在说什么。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不规则变化",
+      "text": "catch 的过去式和过去分词都是 caught，不写 catched。",
+      "wrong": "He catched the ball with one hand.",
+      "right": "He caught the ball with one hand."
+    },
+    {
+      "tip": "catch sb doing",
+      "text": "「撞见某人正在做」用 catch sb doing sth，不用 catch sb to do。",
+      "wrong": "The teacher caught him to copy answers.",
+      "right": "The teacher caught him copying answers."
+    },
+    {
+      "tip": "搭配",
+      "text": "「感冒」是 catch a cold，cold 前必须有 a；「赶上」用 catch up with。",
+      "wrong": "I caught cold yesterday.",
+      "right": "I caught a cold yesterday."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["catch", "接住；赶上；染上", "catch a bus"],
+      ["seize", "抓住（用力、突然）", "seize the chance"],
+      ["grab", "一把抓过（口语）", "grab a seat"],
+      ["hold", "握住（持续）", "hold the rope"],
+      ["capture", "俘获（正式，人或画面）", "capture the moment"],
+      ["reach", "伸手够到（强调距离）", "reach the top shelf"]
+    ],
+    "chant": "接住赶上 catch，用力抓 seize，一把抓过 grab，握住不放 hold，俘获画面 capture，够得着 reach。"
+  },
+  "fills": [
+    { "sentence": "Run, or you won't ___ the train.", "answer": "catch", "hint": "动词：赶上" },
+    { "sentence": "He ___ the ball with both hands.", "answer": "caught", "hint": "动词过去式" },
+    { "sentence": "She ___ a cold last week.", "answer": "caught", "hint": "动词过去式：染上（配 a cold）" },
+    { "sentence": "The teacher ___ him copying answers.", "answer": "caught", "hint": "动词过去式：撞见" },
+    { "sentence": "I have to ___ up with my reading.", "answer": "catch", "hint": "固定搭配：赶上" }
+  ],
+  "review": [
+    "记住 catch 的过去式是 caught",
+    "区分 catch / seize / grab / capture",
+    "说出 catch sb doing 的用法",
+    "复述草地上抛接球的画面"
+  ],
+  "writeSample": "On the grass a girl has just thrown a yellow ball and a boy steps forward with both hands open to meet it, the ball hanging between them, someone sitting by the lake in the distance—reaching out to take hold of the thing."
+}

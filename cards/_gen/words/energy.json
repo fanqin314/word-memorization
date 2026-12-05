@@ -1,0 +1,116 @@
+{
+  "word": "energy",
+  "ipaUK": "ˈenədʒi",
+  "ipaUS": "ˈenərdʒi",
+  "pos": "n.",
+  "gloss": "精力 · 活力 | 能源 | 能量",
+  "skin": {
+    "name": "方块上跳过去的那个孩子",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#FBF5E9", "paper2": "#E8DAC0",
+      "accent": "#C2762F", "accentSoft": "#F5E0C9",
+      "c2": "#3F6675", "c2Soft": "#D6E3E7",
+      "c3": "#78803C", "c3Soft": "#E9E6C5",
+      "ink": "#1B1A16", "deep": "#24231C"
+    }
+  },
+  "root": {
+    "stem": "希腊 en-（在内）+ ergon（工作）",
+    "origin": "希腊 energeia＝在做事的状态，源自 ergon（工作、功）；亚里士多德用它指「由潜能变为现实」",
+    "sense": "身体里那股正在做功的劲 → 精力、能量；煤、电这类能做出功的东西 → 能源"
+  },
+  "family": [
+    { "pos": "adj.", "w": "energetic", "p": "/ˌenəˈdʒetɪk/", "m": "精力充沛的" },
+    { "pos": "adv.", "w": "energetically", "p": "/ˌenəˈdʒetɪkli/", "m": "有力地、积极地" },
+    { "pos": "v.", "w": "energize", "p": "/ˈenədʒaɪz/", "m": "给……能量、激励" },
+    { "pos": "adj.", "w": "renewable", "p": "/rɪˈnjuːəbl/", "m": "可再生的（常与 energy 搭配）" },
+    { "pos": "n.", "w": "energies", "p": "/ˈenədʒiz/", "m": "精力（复数，指多方面努力）" },
+    { "pos": "adj.", "w": "energetics", "p": "/ˌenəˈdʒetɪks/", "m": "能量学（学科名）" }
+  ],
+  "scene": {
+    "main": "游乐场上，小孩从一个木方块跨到另一个方块，身体前倾、两臂甩开，滑梯和秋千在后面，长椅上有人坐着看——身体里那股往外跑的劲",
+    "sub": "en-（在内）+ ergon（功）→ 能做出功的那股劲：能量",
+    "template": "confetti",
+    "labels": ["往外跑的劲"]
+  },
+  "collocations": [
+    { "pattern": "renewable energy", "meaning": "可再生能源" },
+    { "pattern": "save energy", "meaning": "节省能源" },
+    { "pattern": "full of energy", "meaning": "精力充沛" },
+    { "pattern": "energy costs", "meaning": "能源成本" },
+    { "pattern": "put energy into", "meaning": "把精力投入……"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The country is investing heavily in renewable {{w}}.",
+      "cn": "这个国家在可再生能源上投入很大。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children seem to have more {{w}} than adults.",
+      "cn": "孩子似乎比大人精力更充沛。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "We should put our {{w}} into what really matters.",
+      "cn": "我们应当把精力投入真正重要的事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turning off the lights saves both {{w}} and money.",
+      "cn": "关灯既省能源又省钱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数",
+      "text": "energy 指「精力、能源」时不可数，不说 an energy 或 energies（复数只指多方面精力）。",
+      "wrong": "He has a great energy today.",
+      "right": "He has a lot of energy today."
+    },
+    {
+      "tip": "形近",
+      "text": "energetic 是「精力充沛的」，energize 是动词「给能量」，别混。",
+      "wrong": "She is a very energize teacher.",
+      "right": "She is a very energetic teacher."
+    },
+    {
+      "tip": "搭配",
+      "text": "「把精力投入」用 put energy into 或 spend energy on，介词不同不能混。",
+      "wrong": "He put a lot of energy on this project.",
+      "right": "He put a lot of energy into this project."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["energy", "精力；能源（不可数）", "renewable energy"],
+      ["energetic", "精力充沛的", "an energetic child"],
+      ["power", "力量；电力（也可指权力）", "electric power"],
+      ["strength", "力气（肌肉的力量）", "physical strength"],
+      ["force", "力（物理）；强制力", "the force of the wind"],
+      ["fuel", "燃料（具体物质）", "fossil fuel"]
+    ],
+    "chant": "精力能源 energy，人精力旺 energetic，电力力量 power，肌肉力气 strength，物理的力 force，具体燃料 fuel。"
+  },
+  "fills": [
+    { "sentence": "Solar ___ is cheaper than it used to be.", "answer": "energy", "hint": "名词：能源" },
+    { "sentence": "The children are full of ___.", "answer": "energy", "hint": "名词：精力（不可数）" },
+    { "sentence": "She is an ___ ic dancer.", "answer": "energy", "hint": "形容词：精力充沛的（energetic）" },
+    { "sentence": "We must ___ the whole team before the match.", "answer": "energize", "hint": "动词：激励" },
+    { "sentence": "Wind is a kind of ___ able resource.", "answer": "renew", "hint": "形容词：可再生的（renewable）" }
+  ],
+  "review": [
+    "记住 energy 不可数",
+    "区分 energy / power / strength",
+    "用 put energy into 造句",
+    "复述游乐场上跨方块的画面"
+  ],
+  "writeSample": "On the playground a child leaps from one wooden block to the next, body tipped forward and arms swinging, slides and a swing behind, someone on a bench watching—the force inside running outward."
+}
