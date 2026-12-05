@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -281,29 +293,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">versatile</span> = 同一把瑞士军刀，一会儿当剪刀，一会儿当螺丝刀，一会儿当开瓶器。</p>
+          <p class="ic-main"><span class="hl">versatile</span> = 一只炒锅、一层蒸笼、几个砂锅，她轮着用，什么菜都做得出来。</p>
           <p class="ic-sub">vers（转）+ -atile（能…的）→ 能随时转向不同用途：多才多艺的、多用途的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g transform="rotate(-10 96 120)"><g class="sc-pop">
-            <path d="M96 150L74 76M96 150l26-74" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round" fill="none"/>
-            <circle cx="78" cy="166" r="11" fill="none" stroke="var(--cb-accent)" stroke-width="3.5"/>
-            <circle cx="112" cy="166" r="11" fill="none" stroke="var(--cb-accent)" stroke-width="3.5"/>
-            <circle cx="96" cy="150" r="3" fill="var(--sc-line)"/>
-          </g></g>
-          <g class="sc-pop" style="animation-delay:-.45s">
-            <rect x="168" y="146" width="20" height="52" rx="9" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-            <line x1="178" y1="146" x2="178" y2="94" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-            <rect x="171" y="84" width="14" height="12" rx="2" fill="var(--cb-accent)" stroke="var(--sc-line)" stroke-width="2.5"/>
-          </g>
-          <g class="sc-pop" style="animation-delay:-.9s">
-            <path d="M256 92a18 18 0 1 1 8 34h-8l-9 24" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M250 118h10" stroke="var(--cb-accent)" stroke-width="4" stroke-linecap="round"/>
-          </g>
-          <g class="sc-label"><rect x="70" y="229" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="90" y="244" text-anchor="middle">剪刀</text></g>
-          <g class="sc-label"><rect x="152.5" y="229" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="178" y="244" text-anchor="middle">螺丝刀</text></g>
-          <g class="sc-label"><rect x="236.5" y="229" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="262" y="244" text-anchor="middle">开瓶器</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/versatile.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

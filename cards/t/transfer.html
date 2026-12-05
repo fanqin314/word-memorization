@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -275,21 +287,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">transfer</span> = 一座桥把左边仓库的货物一件件送到右边的车上。</p>
+          <p class="ic-main"><span class="hl">transfer</span> = 她把汤从大锅倒进小锅，一滴不洒地换了个容器。</p>
           <p class="ic-sub">trans-（越过）+ fer（携带）→ 带着东西越过边界：转移、转让、换乘。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path d="M36 212h68M256 212h68" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round" opacity=".75"/>
-          <path class="sc-pop" d="M104 212a76 76 0 0 1 152 0" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M104 212v-24M180 136v76M256 212v-24" stroke="var(--sc-line)" stroke-width="2.5" opacity=".5"/>
-          <g class="sc-float" stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M96 180h150"/><path d="M246 180l-14-7M246 180l-14 7"/>
-          </g>
-          <rect class="sc-pop" style="animation-delay:-.5s" x="148" y="150" width="28" height="22" rx="4" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-          <g class="sc-label"><rect x="268" y="65" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="288" y="80" text-anchor="middle">转移</text></g>
-          <g class="sc-label"><rect x="46" y="77" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="66" y="92" text-anchor="middle">过渡</text></g>
-          <path class="sc-link" d="M74 100L104 122"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/transfer.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -278,25 +290,12 @@
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">sufficient</span> = 一只容器被注满到刻度线之上、水正溢出，旁边一份清单全部打勾。</p>
-          <p class="ic-sub">suf-(下) + fic(做) → 底下供得上、量足有余：足够的、充分的。</p>
+          <p class="ic-main"><span class="hl">sufficient</span> = 面包一盘盘端上桌，每个人都分到，谁也不缺这一口。</p>
+          <p class="ic-sub">suf-（下）+ fic（做）→ 底下供得上、量足有余：足够的、充分的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path d="M124 84V216q0 12 12 12h88q12 0 12-12V84" fill="rgba(251,246,236,.07)" stroke="var(--sc-line)" stroke-width="3"/>
-          <path class="sc-pop" d="M130 132h100v80q0 6-6 6h-88q-6 0-6-6z" fill="var(--cb-accent)" opacity=".48"/>
-          <path d="M124 132h-18M124 108h-12M136 228h88" fill="none" stroke="var(--cb-2)" stroke-width="2.5"/>
-          <g class="sc-pop" style="animation-delay:-.5s" fill="var(--cb-accent)" opacity=".8">
-            <circle cx="164" cy="104" r="5"/><circle cx="188" cy="96" r="4"/><circle cx="208" cy="108" r="3.5"/>
-          </g>
-          <g class="sc-pop" style="animation-delay:-.9s">
-            <path d="M262 120h-14v92h14z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <path d="M256 138l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M256 166l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
-            <path d="M256 194l8 10 14-16" fill="none" stroke="var(--cb-2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/>
-          </g>
-          <g class="sc-label"><rect x="52" y="65" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="80" text-anchor="middle">足量</text></g><path class="sc-link" d="M98 90L122 124"/>
-          <g class="sc-label"><rect x="272" y="55" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="70" text-anchor="middle">有余</text></g><path class="sc-link" d="M274 80L244 96"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/sufficient.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
