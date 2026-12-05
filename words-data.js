@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:22:24",
+    "generated":  "2026-12-05 21:23:51",
     "words":  [
                   {
                       "word":  "abandon",
@@ -2886,6 +2886,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "economy",
+                      "gloss":  "经济 | 节约 | （形容词）经济的、廉价的",
+                      "ipa":  "/ɪˈkɒnəmi/",
+                      "pos":  "n.",
+                      "file":  "cards/e/economy.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "希腊 oikos（家）+ nomos（管理规则）→ oikonomia（治家）（oikos 是「家宅、家产」，nomos 是「规矩、管理」，合起来 oikonomia 就是「把家管好、把家产用在刀口上」；后来尺度从一家扩到一国，就成了「经济」） → \"把家产管好 → 节约；把一国的物产、买卖管好 → 经济；花钱少而合用 → 经济的、廉价的\" → 经济 | 节约 | （形容词）经济的、廉价的",
+                      "scene":  "economy = 露天市场里摊子一字排开，摊主把番茄、胡萝卜摆成小堆，主妇提着篮子挑拣，远处一辆马车正卸货——有人种、有人运、有人买，一整条街就这样转起来。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is growing faster than expected.",
+                                    "a":  "conomy",
+                                    "h":  "名词：经济"
+                                },
+                                {
+                                    "q":  "We travelled \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e class to save money.",
+                                    "a":  "conomy",
+                                    "h":  "名词：经济舱"
+                                },
+                                {
+                                    "q":  "This heater is more \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ical than the old one.",
+                                    "a":  "conom",
+                                    "h":  "形容词：省钱的（economical）"
+                                },
+                                {
+                                    "q":  "She studied \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s at university.",
+                                    "a":  "conomic",
+                                    "h":  "名词：经济学（economics）"
+                                },
+                                {
+                                    "q":  "The government reported strong \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e growth.",
+                                    "a":  "conomic",
+                                    "h":  "形容词：经济的"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "effect",
                       "gloss":  "效果 · 影响 · 作用",
                       "ipa":  "/ɪˈfekt/",
@@ -4904,6 +4943,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "medical",
+                      "gloss":  "医学的 · 医疗的 | n. 体格检查",
+                      "ipa":  "/ˈmedɪkl/",
+                      "pos":  "adj.",
+                      "file":  "cards/m/medical.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 mederi（治疗）+ -ical（……的）← medicus（医生）（mederi 是「照看、医治」，medicus 就是「治病的人」；加 -ical 变成形容词，专指「与治病这门事有关的」） → \"与治病有关 → 医学的、医疗的；医生做的那套检查 → 体格检查\" → 医学的",
+                      "scene":  "medical = 诊室里医生把听诊器贴上病人的胸口，病人坐在检查床边上，身后柜子里排着一叠病历，窗边摆着绿植——一件一件看、一项一项记，才叫诊治。",
+                      "q":  [
+                                {
+                                    "q":  "Everyone should have access to basic \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e care.",
+                                    "a":  "edical",
+                                    "h":  "形容词：医疗的"
+                                },
+                                {
+                                    "q":  "She is a student at a \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e school.",
+                                    "a":  "edical",
+                                    "h":  "形容词：医学的"
+                                },
+                                {
+                                    "q":  "Take this \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e three times a day.",
+                                    "a":  "edicine",
+                                    "h":  "名词：药（medicine）"
+                                },
+                                {
+                                    "q":  "He is on \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for high blood pressure.",
+                                    "a":  "edication",
+                                    "h":  "名词：药物（medication）"
+                                },
+                                {
+                                    "q":  "The new drug is still in \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e trials.",
+                                    "a":  "linical",
+                                    "h":  "形容词：临床的（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "meticulous",
                       "gloss":  "一丝不苟的 · 极其细致的",
                       "ipa":  "/məˈtɪkjələs/",
@@ -5173,6 +5251,45 @@ window.WORDS_DATA = {
                                     "q":  "May I \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you a cup of tea?",
                                     "a":  "ffer",
                                     "h":  "动词：给你来一杯"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "officer",
+                      "gloss":  "官员 | 军官 · 警官 | 高级职员",
+                      "ipa":  "/ˈɒfɪsə/",
+                      "pos":  "n.",
+                      "file":  "cards/o/officer.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 officium（职责、公务）→ 古法语 officer（担任公务的人）（officium 指「该尽的职分、该办的公事」；担任某项 officium 的人就是 officer，因此这个词从头就带「有职衔、有职责」的意思） → \"担任公职的人 → 官员；带兵、带警的职衔 → 军官、警官；机构里管事的人 → 高级职员\" → 官员 | 军官",
+                      "scene":  "officer = 公园小径上，穿制服的警察微微弯腰，与一位蹲着的母亲说话，孩子站在旁边仰头看，湖与桥在远处——帽檐和臂章说明他是谁，也说明这事归他管。",
+                      "q":  [
+                                {
+                                    "q":  "A police \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e waved us to stop.",
+                                    "a":  "fficer",
+                                    "h":  "名词：警官"
+                                },
+                                {
+                                    "q":  "He served as an army \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for ten years.",
+                                    "a":  "fficer",
+                                    "h":  "名词：军官"
+                                },
+                                {
+                                    "q":  "The customs \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e checked our bags.",
+                                    "a":  "fficer",
+                                    "h":  "名词：海关人员"
+                                },
+                                {
+                                    "q":  "A government \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e gave the opening speech.",
+                                    "a":  "fficial",
+                                    "h":  "名词：官员（辨析）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in charge took notes.",
+                                    "a":  "fficer",
+                                    "h":  "固定搭配：带班负责人"
                                 }
                             ]
                   },
@@ -5602,6 +5719,45 @@ window.WORDS_DATA = {
                                     "q":  "The government promised to \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the crisis from worsening.",
                                     "a":  "revent",
                                     "h":  "prevent sth from doing"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "private",
+                      "gloss":  "私人的 · 私密的 | 私立的 | n. 士兵",
+                      "ipa":  "/ˈpraɪvət/",
+                      "pos":  "adj.",
+                      "file":  "cards/p/private.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 privatus（个人的、非公职的）← privare（分出、剥夺）（privare 是「把某物从整体中分出去」，privatus 因此指「不属于公家、被划到个人名下的」；罗马人把不当公职、只管家事的人叫 privatus） → \"从公家中划出来的 → 私人的；只给自己看的 → 私密的；不靠公家办的 → 私立的\" → 私人的",
+                      "scene":  "private = 矮墙围起的小花园里，女子靠着藤椅读书，帽檐遮住半张脸，旁边只放着一杯水，篱笆外看不见任何人——一道墙隔开，这一小块就只属于她。",
+                      "q":  [
+                                {
+                                    "q":  "May I speak to you in \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ?",
+                                    "a":  "rivate",
+                                    "h":  "固定搭配：私下"
+                                },
+                                {
+                                    "q":  "She teaches at a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e school.",
+                                    "a":  "rivate",
+                                    "h":  "形容词：私立的"
+                                },
+                                {
+                                    "q":  "Everyone has a right to \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "rivacy",
+                                    "h":  "名词：隐私（privacy）"
+                                },
+                                {
+                                    "q":  "This is my \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e opinion, not the team\u0027s.",
+                                    "a":  "ersonal",
+                                    "h":  "形容词：个人的（辨析）"
+                                },
+                                {
+                                    "q":  "The report is strictly \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "onfidential",
+                                    "h":  "形容词：机密的（近义）"
                                 }
                             ]
                   },
@@ -6226,6 +6382,45 @@ window.WORDS_DATA = {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e phone can work even in remote mountains.",
                                     "a":  "atellite",
                                     "h":  "satellite phone，卫星电话"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "security",
+                      "gloss":  "安全 · 保障 | 安保措施 | 证券",
+                      "ipa":  "/sɪˈkjʊərəti/",
+                      "pos":  "n.",
+                      "file":  "cards/s/security.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 se-（无）+ cura（忧虑）→ securus（无忧的）→ securitas（cura 是「忧虑、挂心」，加 se-（脱离）就是「不必挂心」；罗马人说 securus 是「心里没事、睡得着」，引申为「有保障、不受威胁」） → \"心里不必挂心 → 安全；把威胁挡在门外的手段 → 安保；可以放心押上的凭据 → 证券\" → 安全",
+                      "scene":  "security = 女子站在自家门口，一手扶着门把、一手在门边的门禁上按键，门楣上装着摄像头，走廊空无一人——门一锁上，外面的事就进不来。",
+                      "q":  [
+                                {
+                                    "q":  "The airport has tightened its \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e checks.",
+                                    "a":  "ecurity",
+                                    "h":  "名词：安检"
+                                },
+                                {
+                                    "q":  "He works as a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e guard at the mall.",
+                                    "a":  "ecurity",
+                                    "h":  "名词：保安（security guard）"
+                                },
+                                {
+                                    "q":  "Please fasten your \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e belt.",
+                                    "a":  "afety",
+                                    "h":  "名词：安全带（近义辨析）"
+                                },
+                                {
+                                    "q":  "Make sure the window is \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ly closed.",
+                                    "a":  "ecure",
+                                    "h":  "副词：牢固地（securely）"
+                                },
+                                {
+                                    "q":  "She felt \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about her English.",
+                                    "a":  "nsecure",
+                                    "h":  "形容词：缺乏自信的（insecure）"
                                 }
                             ]
                   },
@@ -7652,6 +7847,7 @@ window.WORDS_DATA = {
                 "drive":  ".card.m1[data-word=\"drive\"]{--mst-ink:#1B1813;--mst-accent:#9E4A38;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(45deg,rgba(158,74,56,0.05) 0 2px,transparent 2px 12px),#F5F1E7);}",
                 "drug":  ".card.m1[data-word=\"drug\"]{--mst-ink:#1A1C18;--mst-accent:#3F6B62;--mst-paper:#F6F3E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(63,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,107,98,0.06) 0%,transparent 72%),#F6F3E8);}",
                 "economic":  ".card.m1[data-word=\"economic\"]{--mst-ink:#1A1C1B;--mst-accent:#4F6B6E;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(79,107,110,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
+                "economy":  ".card.m1[data-word=\"economy\"]{--mst-ink:#1C1915;--mst-accent:#A85A2C;--mst-paper:#FAF2E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,90,44,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,90,44,0.05) 0 1px,transparent 1px 26px),#FAF2E2);}",
                 "effect":  ".card.m1[data-word=\"effect\"]{--mst-ink:#1A1C1E;--mst-accent:#3F5E78;--mst-paper:#F6F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),#F6F2E7);}",
                 "effort":  ".card.m1[data-word=\"effort\"]{--mst-ink:#1B1A14;--mst-accent:#A65A32;--mst-paper:#F6F2E8;--mst-hero:repeating-linear-gradient(0deg,rgba(166,90,50,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(166,90,50,0.05) 0 1px,transparent 1px 26px),#F6F2E8);}",
                 "eliminate":  ".card.m1[data-word=\"eliminate\"]{--mst-ink:#1F1718;--mst-accent:#8C4A4A;--mst-paper:#F2EFEE;--mst-hero:repeating-linear-gradient(180deg,rgba(140,74,74,0.07) 0 1px,transparent 1px 22px),#F2EFEE);}",
@@ -7704,6 +7900,7 @@ window.WORDS_DATA = {
                 "manufacture":  ".card.m1[data-word=\"manufacture\"]{--mst-ink:#171C20;--mst-accent:#445A6B;--mst-paper:#F4F2E9;--mst-hero:#F4F2E9;}",
                 "material":  ".card.m1[data-word=\"material\"]{--mst-ink:#1A1A18;--mst-accent:#3E6470;--mst-paper:#F8F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(62,100,112,0.05) 0 2px,transparent 2px 12px),#F8F1E4);}",
                 "mean":  ".card.m1[data-word=\"mean\"]{--mst-ink:#1C1A17;--mst-accent:#B0512F;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(180deg,rgba(176,81,47,0.07) 0 1px,transparent 1px 22px),#FAF4E8);}",
+                "medical":  ".card.m1[data-word=\"medical\"]{--mst-ink:#1A1B1A;--mst-accent:#3E6470;--mst-paper:#F8F4E9;--mst-hero:repeating-linear-gradient(0deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),#F8F4E9);}",
                 "meticulous":  ".card.m1[data-word=\"meticulous\"]{--mst-ink:#161A1C;--mst-accent:#2F4F6F;--mst-paper:#F3F1E9;--mst-hero:repeating-linear-gradient(45deg,rgba(47,79,111,0.05) 0 2px,transparent 2px 12px),#F3F1E9);}",
                 "military":  ".card.m1[data-word=\"military\"]{--mst-ink:#1A1C17;--mst-accent:#5C6B3C;--mst-paper:#F5F2E7;--mst-hero:#F5F2E7;}",
                 "mitigate":  ".card.m1[data-word=\"mitigate\"]{--mst-ink:#221C17;--mst-accent:#B5714F;--mst-paper:#F5F0E9;--mst-hero:repeating-linear-gradient(180deg,rgba(181,113,79,0.07) 0 1px,transparent 1px 22px),#F5F0E9);}",
@@ -7711,6 +7908,7 @@ window.WORDS_DATA = {
                 "negotiate":  ".card.m1[data-word=\"negotiate\"]{--mst-ink:#241F1B;--mst-accent:#9A5B3C;--mst-paper:#F4EFE8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,60,0.05) 0 2px,transparent 2px 12px),#F4EFE8);}",
                 "observe":  ".card.m1[data-word=\"observe\"]{--mst-ink:#1E2429;--mst-accent:#4A6B82;--mst-paper:#F3F4F0;--mst-hero:radial-gradient(circle,rgba(74,107,130,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F3F4F0 0 62%,rgba(74,107,130,0.2) 62% 100%));}",
                 "offer":  ".card.m1[data-word=\"offer\"]{--mst-ink:#1B1A17;--mst-accent:#3F6478;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(circle,rgba(63,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E6);}",
+                "officer":  ".card.m1[data-word=\"officer\"]{--mst-ink:#191A18;--mst-accent:#4E6070;--mst-paper:#F4EEE1;--mst-hero:#F4EEE1;}",
                 "official":  ".card.m1[data-word=\"official\"]{--mst-ink:#191B1C;--mst-accent:#3C566F;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(60,86,111,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
                 "ongoing":  ".card.m1[data-word=\"ongoing\"]{--mst-ink:#0A1A18;--mst-accent:#0C3634;--mst-paper:#EFF5F2;--mst-hero:#EFF5F2;--mst-band:repeating-linear-gradient(90deg, #2AA198 0 22px, transparent 22px 24px, #F0A93C 24px 46px, transparent 46px 48px, #7B5EA7 48px 70px, transparent 70px 72px, #E86A5A 72px 94px, transparent 94px 96px);}",
                 "organization":  ".card.m1[data-word=\"organization\"]{--mst-ink:#1B1A16;--mst-accent:#5F7248;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),#F8F2E5);}",
@@ -7722,6 +7920,7 @@ window.WORDS_DATA = {
                 "predict":  ".card.m1[data-word=\"predict\"]{--mst-ink:#1B1720;--mst-accent:#5D4A8A;--mst-paper:#F4F1EA;--mst-hero:#F4F1EA;}",
                 "president":  ".card.m1[data-word=\"president\"]{--mst-ink:#1B1815;--mst-accent:#7A3B3B;--mst-paper:#F5F2E9;--mst-hero:repeating-linear-gradient(180deg,rgba(122,59,59,0.07) 0 1px,transparent 1px 22px),#F5F2E9);}",
                 "prevent":  ".card.m1[data-word=\"prevent\"]{--mst-ink:#161A1E;--mst-accent:#D3A61F;--mst-paper:#F4F1E6;--mst-hero:#F4F1E6;}",
+                "private":  ".card.m1[data-word=\"private\"]{--mst-ink:#1B1A16;--mst-accent:#5F7248;--mst-paper:#F7F2E5;--mst-hero:radial-gradient(circle,rgba(95,114,72,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F2E5);}",
                 "process":  ".card.m1[data-word=\"process\"]{--mst-ink:#1C1A14;--mst-accent:#9A6038;--mst-paper:#F7F2E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(154,96,56,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(154,96,56,0.06) 0%,transparent 72%),#F7F2E9);}",
                 "product":  ".card.m1[data-word=\"product\"]{--mst-ink:#1D1A15;--mst-accent:#B4622C;--mst-paper:#FAF3E4;--mst-hero:repeating-linear-gradient(0deg,rgba(180,98,44,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(180,98,44,0.05) 0 1px,transparent 1px 26px),#FAF3E4);}",
                 "program":  ".card.m1[data-word=\"program\"]{--mst-ink:#F2EFE6;--mst-accent:#4E7A55;--mst-paper:#1E2422;--mst-hero:#1E2422;}",
@@ -7738,6 +7937,7 @@ window.WORDS_DATA = {
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#0B1626;--mst-accent:#3D6FB8;--mst-paper:#F1EFE7;--mst-hero:#F1EFE7;--mst-band:repeating-linear-gradient(90deg, #3D6FB8 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #5DD3D6 48px 70px, transparent 70px 72px, #C8CCD4 72px 94px, transparent 94px 96px);}",
+                "security":  ".card.m1[data-word=\"security\"]{--mst-ink:#1A1B1A;--mst-accent:#465F6E;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(circle,rgba(70,95,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F3E8);}",
                 "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
                 "site":  ".card.m1[data-word=\"site\"]{--mst-ink:#1B1916;--mst-accent:#8A5A32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",

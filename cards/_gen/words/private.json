@@ -1,0 +1,115 @@
+{
+  "word": "private",
+  "ipaUK": "ˈpraɪvət",
+  "ipaUS": "ˈpraɪvət",
+  "pos": "adj.",
+  "gloss": "私人的 · 私密的 | 私立的 | n. 士兵",
+  "skin": {
+    "name": "围墙里那一小块",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F2E5", "paper2": "#E4DAC2",
+      "accent": "#5F7248", "accentSoft": "#DDE5D0",
+      "c2": "#A8702E", "c2Soft": "#F2E1C5",
+      "c3": "#4A6472", "c3Soft": "#D8E3E7",
+      "ink": "#1B1A16", "deep": "#242720"
+    }
+  },
+  "root": {
+    "stem": "拉丁 privatus（个人的、非公职的）← privare（分出、剥夺）",
+    "origin": "privare 是「把某物从整体中分出去」，privatus 因此指「不属于公家、被划到个人名下的」；罗马人把不当公职、只管家事的人叫 privatus",
+    "sense": "从公家中划出来的 → 私人的；只给自己看的 → 私密的；不靠公家办的 → 私立的"
+  },
+  "family": [
+    { "pos": "n.", "w": "privacy", "p": "/ˈprɪvəsi/", "m": "隐私、不被打扰" },
+    { "pos": "adv.", "w": "privately", "p": "/ˈpraɪvətli/", "m": "私下地、以私人身份" },
+    { "pos": "v.", "w": "privatize", "p": "/ˈpraɪvətaɪz/", "m": "私有化" },
+    { "pos": "n.", "w": "privatization", "p": "/ˌpraɪvətaɪˈzeɪʃn/", "m": "私有化（过程）" },
+    { "pos": "n.", "w": "private sector", "p": "/ˈpraɪvət ˈsektə/", "m": "私营部门" },
+    { "pos": "adj.", "w": "personal", "p": "/ˈpɜːsənl/", "m": "个人的（近义）" }
+  ],
+  "scene": {
+    "main": "矮墙围起的小花园里，女子靠着藤椅读书，帽檐遮住半张脸，旁边只放着一杯水，篱笆外看不见任何人——一道墙隔开，这一小块就只属于她",
+    "sub": "privare＝从公家中分出来：只归自己的一块",
+    "template": "private",
+    "labels": ["只归自己一块"]
+  },
+  "collocations": [
+    { "pattern": "in private", "meaning": "私下、单独地" },
+    { "pattern": "a private school", "meaning": "私立学校" },
+    { "pattern": "private life", "meaning": "私生活" },
+    { "pattern": "a private company", "meaning": "私营公司" },
+    { "pattern": "private property", "meaning": "私有财产" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could we talk about this in {{w}}?",
+      "cn": "这件事我们能私下谈吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sent his son to a {{w}} school in the city.",
+      "cn": "他把儿子送到城里的一所私立学校。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Famous people have very little {{w}} life left.",
+      "cn": "名人的私生活所剩无几。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The land behind the fence is {{w}} property.",
+      "cn": "栅栏后面的地是私有财产。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词组",
+      "text": "in private 是「私下地」；in person 是「亲自到场」，两个不能混。",
+      "wrong": "She told me the news in person, with nobody else around.（想说私下）",
+      "right": "She told me the news in private, with nobody else around."
+    },
+    {
+      "tip": "private / personal",
+      "text": "private 强调「不公开、不许别人介入」；personal 强调「属于我这个人的」（personal opinion, personal belongings）。",
+      "wrong": "This is my private opinion, not the company's.",
+      "right": "This is my personal opinion, not the company's."
+    },
+    {
+      "tip": "名词",
+      "text": "「隐私」用名词 privacy，没有 privateness 这个常用词。",
+      "wrong": "Everyone has a right to private.",
+      "right": "Everyone has a right to privacy."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["private", "私人的（不公开、不属公家）", "a private garden"],
+      ["personal", "个人的（属于我本人的）", "personal opinion"],
+      ["individual", "个体的（与集体相对）", "individual needs"],
+      ["confidential", "机密的（不可外传）", "a confidential report"],
+      ["secret", "秘密的（刻意隐藏）", "a secret plan"],
+      ["intimate", "亲密的、私密的", "intimate friends"]
+    ],
+    "chant": "不公开 private，属于本人 personal，与集体相对 individual，不可外传 confidential，刻意隐藏 secret，亲密私密 intimate。"
+  },
+  "fills": [
+    { "sentence": "May I speak to you in ___ ?", "answer": "private", "hint": "固定搭配：私下" },
+    { "sentence": "She teaches at a ___ school.", "answer": "private", "hint": "形容词：私立的" },
+    { "sentence": "Everyone has a right to ___ .", "answer": "privacy", "hint": "名词：隐私（privacy）" },
+    { "sentence": "This is my ___ opinion, not the team's.", "answer": "personal", "hint": "形容词：个人的（辨析）" },
+    { "sentence": "The report is strictly ___ .", "answer": "confidential", "hint": "形容词：机密的（近义）" }
+  ],
+  "review": [
+    "复述花园里读书的画面",
+    "区分 in private 与 in person",
+    "区分 private / personal",
+    "用 private property 造一句话"
+  ],
+  "writeSample": "Inside a low-walled garden she leans back in a wicker chair with a book, the brim of her hat shading half her face, a single glass of water beside her and nobody in sight beyond the hedge—a wall sets this small patch aside, and it belongs to her alone."
+}

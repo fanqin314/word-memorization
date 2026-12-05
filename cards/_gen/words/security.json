@@ -1,0 +1,115 @@
+{
+  "word": "security",
+  "ipaUK": "sɪˈkjʊərəti",
+  "ipaUS": "sɪˈkjʊrəti",
+  "pos": "n.",
+  "gloss": "安全 · 保障 | 安保措施 | 证券",
+  "skin": {
+    "name": "门锁扣上的那一声",
+    "hero": "band",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F3E8", "paper2": "#E3DBC6",
+      "accent": "#465F6E", "accentSoft": "#D7E2E8",
+      "c2": "#A8702E", "c2Soft": "#F1E0C4",
+      "c3": "#6B5E45", "c3Soft": "#E9E0CC",
+      "ink": "#1A1B1A", "deep": "#20262A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 se-（无）+ cura（忧虑）→ securus（无忧的）→ securitas",
+    "origin": "cura 是「忧虑、挂心」，加 se-（脱离）就是「不必挂心」；罗马人说 securus 是「心里没事、睡得着」，引申为「有保障、不受威胁」",
+    "sense": "心里不必挂心 → 安全；把威胁挡在门外的手段 → 安保；可以放心押上的凭据 → 证券"
+  },
+  "family": [
+    { "pos": "adj.", "w": "secure", "p": "/sɪˈkjʊə/", "m": "安全的；牢固的" },
+    { "pos": "v.", "w": "secure", "p": "/sɪˈkjʊə/", "m": "获得；使牢固" },
+    { "pos": "adv.", "w": "securely", "p": "/sɪˈkjʊəli/", "m": "牢固地、稳妥地" },
+    { "pos": "adj.", "w": "insecure", "p": "/ˌɪnsɪˈkjʊə/", "m": "不安全的；缺乏自信的" },
+    { "pos": "n.", "w": "securities", "p": "/sɪˈkjʊərətiz/", "m": "证券（复数）" },
+    { "pos": "n.", "w": "safety", "p": "/ˈseɪfti/", "m": "安全（免于伤害，近义）" }
+  ],
+  "scene": {
+    "main": "女子站在自家门口，一手扶着门把、一手在门边的门禁上按键，门楣上装着摄像头，走廊空无一人——门一锁上，外面的事就进不来",
+    "sub": "se-（无）+ cura（忧虑）：不必挂心，就是安全",
+    "template": "security",
+    "labels": ["锁上就进不来"]
+  },
+  "collocations": [
+    { "pattern": "national security", "meaning": "国家安全" },
+    { "pattern": "a security guard", "meaning": "保安" },
+    { "pattern": "social security", "meaning": "社会保障" },
+    { "pattern": "a security check", "meaning": "安检" },
+    { "pattern": "job security", "meaning": "工作稳定性" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Airport {{w}} has become much stricter since then.",
+      "cn": "自那以后机场安检严格了许多。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many young people worry about job {{w}} more than salary.",
+      "cn": "许多年轻人担心工作稳定性胜过薪水。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please show your pass at the {{w}} desk.",
+      "cn": "请在安保处出示通行证。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The family moved for the {{w}} of a quieter street.",
+      "cn": "这家人搬走是为了住到更安静的街上，图个安心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "security / safety",
+      "text": "security 偏「防威胁、防入侵」（安保、治安）；safety 偏「免于受伤、出事」（操作安全）。",
+      "wrong": "Please fasten your security belt.",
+      "right": "Please fasten your safety belt."
+    },
+    {
+      "tip": "不可数",
+      "text": "泛指「安全」时不可数，不加 a；指「证券」时必须用复数 securities。",
+      "wrong": "The building has a good security.",
+      "right": "The building has good security."
+    },
+    {
+      "tip": "词形",
+      "text": "形容词和动词都是 secure；副词是 securely；「不安全的」是 insecure。",
+      "wrong": "The door was security locked.",
+      "right": "The door was securely locked."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["security", "安保、安全（防威胁）", "national security"],
+      ["safety", "安全（免于受伤）", "road safety"],
+      ["protection", "保护（免受损害）", "sun protection"],
+      ["defence", "防御（军事）", "national defence"],
+      ["guarantee", "担保（承诺负责）", "a money-back guarantee"],
+      ["assurance", "保证（让对方安心）", "quality assurance"]
+    ],
+    "chant": "防威胁 security，免受伤 safety，免受损害 protection，军事防御 defence，承诺负责 guarantee，让对方安心 assurance。"
+  },
+  "fills": [
+    { "sentence": "The airport has tightened its ___ checks.", "answer": "security", "hint": "名词：安检" },
+    { "sentence": "He works as a ___ guard at the mall.", "answer": "security", "hint": "名词：保安（security guard）" },
+    { "sentence": "Please fasten your ___ belt.", "answer": "safety", "hint": "名词：安全带（近义辨析）" },
+    { "sentence": "Make sure the window is ___ ly closed.", "answer": "secure", "hint": "副词：牢固地（securely）" },
+    { "sentence": "She felt ___ about her English.", "answer": "insecure", "hint": "形容词：缺乏自信的（insecure）" }
+  ],
+  "review": [
+    "复述门口锁门的画面",
+    "区分 security / safety",
+    "记住 securities 指证券",
+    "用 job security 造一句话"
+  ],
+  "writeSample": "At her own front door she keeps one hand on the handle and presses the code panel beside it with the other, a camera fixed above the lintel and the corridor empty behind her—once the lock clicks shut, whatever is outside stays outside."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "medical",
+  "ipaUK": "ˈmedɪkl",
+  "ipaUS": "ˈmedɪkl",
+  "pos": "adj.",
+  "gloss": "医学的 · 医疗的 | n. 体格检查",
+  "skin": {
+    "name": "听诊器贴上去那一下",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F8F4E9", "paper2": "#E3DCC9",
+      "accent": "#3E6470", "accentSoft": "#D5E3E8",
+      "c2": "#A85A2C", "c2Soft": "#F1DDC9",
+      "c3": "#5F7248", "c3Soft": "#DDE5CF",
+      "ink": "#1A1B1A", "deep": "#212726"
+    }
+  },
+  "root": {
+    "stem": "拉丁 mederi（治疗）+ -ical（……的）← medicus（医生）",
+    "origin": "mederi 是「照看、医治」，medicus 就是「治病的人」；加 -ical 变成形容词，专指「与治病这门事有关的」",
+    "sense": "与治病有关 → 医学的、医疗的；医生做的那套检查 → 体格检查"
+  },
+  "family": [
+    { "pos": "n.", "w": "medicine", "p": "/ˈmedsn/", "m": "医学；药" },
+    { "pos": "n.", "w": "medication", "p": "/ˌmedɪˈkeɪʃn/", "m": "药物（治疗用）" },
+    { "pos": "adv.", "w": "medically", "p": "/ˈmedɪkli/", "m": "医学上、医疗上" },
+    { "pos": "v.", "w": "medicate", "p": "/ˈmedɪkeɪt/", "m": "给……用药" },
+    { "pos": "n.", "w": "medic", "p": "/ˈmedɪk/", "m": "（口语）医生；急救员" },
+    { "pos": "n.", "w": "medicinal", "p": "/məˈdɪsɪnl/", "m": "药用的（adj.）" }
+  ],
+  "scene": {
+    "main": "诊室里医生把听诊器贴上病人的胸口，病人坐在检查床边上，身后柜子里排着一叠病历，窗边摆着绿植——一件一件看、一项一项记，才叫诊治",
+    "sub": "拉丁 mederi＝医治：与治病有关的那一套",
+    "template": "medical",
+    "labels": ["一件一件看"]
+  },
+  "collocations": [
+    { "pattern": "medical care", "meaning": "医疗服务、医疗照护" },
+    { "pattern": "medical school", "meaning": "医学院" },
+    { "pattern": "medical treatment", "meaning": "治疗" },
+    { "pattern": "free medical care", "meaning": "免费医疗" },
+    { "pattern": "a medical examination", "meaning": "体检" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Millions of people still lack basic {{w}} care.",
+      "cn": "仍有数百万人得不到基本医疗服务。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You need a {{w}} certificate before you join the team.",
+      "cn": "入队前你需要一份体检证明。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} costs have risen faster than incomes.",
+      "cn": "医疗费用的上涨速度快于收入。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She dropped out of {{w}} school in her third year.",
+      "cn": "她在医学院读到第三年退学了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "medical 是形容词，「吃药」不能说 take medical，要说 take medicine。",
+      "wrong": "He takes medical twice a day.",
+      "right": "He takes medicine twice a day."
+    },
+    {
+      "tip": "medicine / medication",
+      "text": "medicine 泛指「药、医学」；medication 指医生开的、长期服用的药物，更正式。",
+      "wrong": "She is on several medicines for her heart.",
+      "right": "She is on several medications for her heart."
+    },
+    {
+      "tip": "搭配",
+      "text": "「体检」是 a medical examination 或 a medical，不说 a body check（中式说法）。",
+      "wrong": "I had a body check last week.",
+      "right": "I had a medical examination last week."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["medical", "医学的、医疗的（形容词）", "medical care"],
+      ["medicine", "医学；药（名词）", "study medicine"],
+      ["medication", "药物（医生开的）", "heart medication"],
+      ["clinical", "临床的", "clinical trials"],
+      ["health", "健康（状态）", "health insurance"],
+      ["physical", "身体的；物理的", "physical exercise"]
+    ],
+    "chant": "医疗的 medical，医学与药 medicine，医生开的 medication，临床的 clinical，健康状态 health，身体 physical。"
+  },
+  "fills": [
+    { "sentence": "Everyone should have access to basic ___ care.", "answer": "medical", "hint": "形容词：医疗的" },
+    { "sentence": "She is a student at a ___ school.", "answer": "medical", "hint": "形容词：医学的" },
+    { "sentence": "Take this ___ three times a day.", "answer": "medicine", "hint": "名词：药（medicine）" },
+    { "sentence": "He is on ___ for high blood pressure.", "answer": "medication", "hint": "名词：药物（medication）" },
+    { "sentence": "The new drug is still in ___ trials.", "answer": "clinical", "hint": "形容词：临床的（近义辨析）" }
+  ],
+  "review": [
+    "复述听诊的画面",
+    "记住 take medicine 不是 take medical",
+    "区分 medicine / medication",
+    "用 medical care 造一句话"
+  ],
+  "writeSample": "In the clinic the doctor presses the stethoscope against the patient's chest while the man sits on the edge of the examination bed, folders of records stacked behind them and a plant on the sill—one part at a time, one line at a time, and that is what treating someone means."
+}

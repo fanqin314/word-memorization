@@ -1,0 +1,116 @@
+{
+  "word": "officer",
+  "ipaUK": "ˈɒfɪsə",
+  "ipaUS": "ˈɑːfɪsər",
+  "pos": "n.",
+  "gloss": "官员 | 军官 · 警官 | 高级职员",
+  "skin": {
+    "name": "帽檐下那句嘱咐",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F4EEE1", "paper2": "#DCD0B7",
+      "accent": "#4E6070", "accentSoft": "#2A3540",
+      "c2": "#8A6A3C", "c2Soft": "#3A3022",
+      "c3": "#5F6B4A", "c3Soft": "#2C3325",
+      "ink": "#191A18", "deep": "#1E2429"
+    }
+  },
+  "root": {
+    "stem": "拉丁 officium（职责、公务）→ 古法语 officer（担任公务的人）",
+    "origin": "officium 指「该尽的职分、该办的公事」；担任某项 officium 的人就是 officer，因此这个词从头就带「有职衔、有职责」的意思",
+    "sense": "担任公职的人 → 官员；带兵、带警的职衔 → 军官、警官；机构里管事的人 → 高级职员"
+  },
+  "family": [
+    { "pos": "n.", "w": "office", "p": "/ˈɒfɪs/", "m": "办公室；职务" },
+    { "pos": "adj.", "w": "official", "p": "/əˈfɪʃl/", "m": "官方的；正式的" },
+    { "pos": "n.", "w": "official", "p": "/əˈfɪʃl/", "m": "官员" },
+    { "pos": "adv.", "w": "officially", "p": "/əˈfɪʃəli/", "m": "官方地、正式地" },
+    { "pos": "n.", "w": "officers", "p": "/ˈɒfɪsəz/", "m": "军官、警官（复数）" },
+    { "pos": "n.", "w": "officer in charge", "p": "/ɪn tʃɑːdʒ/", "m": "主管警官、带班负责人" }
+  ],
+  "scene": {
+    "main": "公园小径上，穿制服的警察微微弯腰，与一位蹲着的母亲说话，孩子站在旁边仰头看，湖与桥在远处——帽檐和臂章说明他是谁，也说明这事归他管",
+    "sub": "拉丁 officium＝该尽的职分：有职衔、有职责的人",
+    "template": "officer",
+    "labels": ["这事归他管"]
+  },
+  "collocations": [
+    { "pattern": "a police officer", "meaning": "警察" },
+    { "pattern": "an army officer", "meaning": "陆军军官" },
+    { "pattern": "a customs officer", "meaning": "海关人员" },
+    { "pattern": "the officer in charge", "meaning": "带班负责人" },
+    { "pattern": "a medical officer", "meaning": "卫生官员、军医"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A police {{w}} stopped us and asked for our papers.",
+      "cn": "一名警察拦住我们，要求出示证件。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} in charge said the road would reopen by noon.",
+      "cn": "带班负责人说这条路中午前会重新开放。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her father was an army {{w}} for twenty years.",
+      "cn": "她父亲当了二十年陆军军官。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The customs {{w}} opened every bag in the line.",
+      "cn": "海关人员把队伍里每个包都打开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "officer / official",
+      "text": "officer 多指有职衔的军警或具体岗位人员；official 指政府、机构的官员，或作形容词「官方的」。",
+      "wrong": "A government officer announced the new policy.（宜用 official）",
+      "right": "A government official announced the new policy."
+    },
+    {
+      "tip": "搭配",
+      "text": "「警察」说 a police officer 或 a policeman，不说 a police（police 是集合名词，指整个警队）。",
+      "wrong": "A police helped the old man cross the road.",
+      "right": "A police officer helped the old man cross the road."
+    },
+    {
+      "tip": "重音",
+      "text": "officer 三个音节，重音在首，读 /ˈɒfɪsə/，不是 /ɒˈfɪsə/。",
+      "wrong": "of-FI-cer",
+      "right": "OF-fi-cer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["officer", "有职衔的军警；具体岗位人员", "a police officer"],
+      ["official", "政府或机构的官员", "a government official"],
+      ["clerk", "职员（办事、登记）", "a bank clerk"],
+      ["guard", "守卫、保安", "a security guard"],
+      ["soldier", "士兵（不带队）", "a young soldier"],
+      ["agent", "代理人；特工", "a travel agent"]
+    ],
+    "chant": "带衔军警 officer，政府官员 official，办事职员 clerk，看守保安 guard，普通士兵 soldier，代理特工 agent。"
+  },
+  "fills": [
+    { "sentence": "A police ___ waved us to stop.", "answer": "officer", "hint": "名词：警官" },
+    { "sentence": "He served as an army ___ for ten years.", "answer": "officer", "hint": "名词：军官" },
+    { "sentence": "The customs ___ checked our bags.", "answer": "officer", "hint": "名词：海关人员" },
+    { "sentence": "A government ___ gave the opening speech.", "answer": "official", "hint": "名词：官员（辨析）" },
+    { "sentence": "The ___ in charge took notes.", "answer": "officer", "hint": "固定搭配：带班负责人" }
+  ],
+  "review": [
+    "复述公园里警察的画面",
+    "区分 officer / official",
+    "记住 a police officer 不能说 a police",
+    "用 the officer in charge 造句"
+  ],
+  "writeSample": "On a park path the uniformed officer bends slightly to speak with a crouching mother, the child at her side looking up at him, a lake and a bridge far behind—the cap and the badge say who he is and whose business this is."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "economy",
+  "ipaUK": "ɪˈkɒnəmi",
+  "ipaUS": "ɪˈkɑːnəmi",
+  "pos": "n.",
+  "gloss": "经济 | 节约 | （形容词）经济的、廉价的",
+  "skin": {
+    "name": "一整条街的买卖",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#FAF2E2", "paper2": "#E7D6B8",
+      "accent": "#A85A2C", "accentSoft": "#F2DBC4",
+      "c2": "#456B5C", "c2Soft": "#D6E3DC",
+      "c3": "#8C6A3C", "c3Soft": "#ECE0C6",
+      "ink": "#1C1915", "deep": "#2A2116"
+    }
+  },
+  "root": {
+    "stem": "希腊 oikos（家）+ nomos（管理规则）→ oikonomia（治家）",
+    "origin": "oikos 是「家宅、家产」，nomos 是「规矩、管理」，合起来 oikonomia 就是「把家管好、把家产用在刀口上」；后来尺度从一家扩到一国，就成了「经济」",
+    "sense": "把家产管好 → 节约；把一国的物产、买卖管好 → 经济；花钱少而合用 → 经济的、廉价的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "economic", "p": "/ˌiːkəˈnɒmɪk/", "m": "经济的（与国家、社会有关）" },
+    { "pos": "adj.", "w": "economical", "p": "/ˌiːkəˈnɒmɪkl/", "m": "节约的、划算的" },
+    { "pos": "n.", "w": "economics", "p": "/ˌiːkəˈnɒmɪks/", "m": "经济学" },
+    { "pos": "n.", "w": "economist", "p": "/ɪˈkɒnəmɪst/", "m": "经济学家" },
+    { "pos": "v.", "w": "economize", "p": "/ɪˈkɒnəmaɪz/", "m": "节省开支" },
+    { "pos": "n.", "w": "economies", "p": "/ɪˈkɒnəmɪz/", "m": "节约措施；经济体（复数）" }
+  ],
+  "scene": {
+    "main": "露天市场里摊子一字排开，摊主把番茄、胡萝卜摆成小堆，主妇提着篮子挑拣，远处一辆马车正卸货——有人种、有人运、有人买，一整条街就这样转起来",
+    "sub": "oikos（家）+ nomos（管理）：把一家、一国的东西管好",
+    "template": "economy",
+    "labels": ["一整条街转起来"]
+  },
+  "collocations": [
+    { "pattern": "the global economy", "meaning": "全球经济" },
+    { "pattern": "a market economy", "meaning": "市场经济" },
+    { "pattern": "economy class", "meaning": "（飞机）经济舱" },
+    { "pattern": "fuel economy", "meaning": "燃油经济性、省油" },
+    { "pattern": "make economies", "meaning": "采取节约措施" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} grew by three percent last year.",
+      "cn": "去年经济增长了百分之三。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Small firms are the backbone of the local {{w}}.",
+      "cn": "小企业是当地经济的支柱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We flew {{w}} class to save money.",
+      "cn": "为了省钱我们坐的经济舱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new engine gives better fuel {{w}}.",
+      "cn": "新发动机更省油。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形容词",
+      "text": "economic 是「经济（层面）的」，economical 是「省钱、划算的」，两者不能换。",
+      "wrong": "This car is very economic on fuel.",
+      "right": "This car is very economical on fuel."
+    },
+    {
+      "tip": "词性",
+      "text": "economy 是名词；说「经济问题」用 economic problems，不能说 economy problems。",
+      "wrong": "The country faces serious economy problems.",
+      "right": "The country faces serious economic problems."
+    },
+    {
+      "tip": "可数",
+      "text": "指「节约措施」时用复数 economies（make economies）；指「经济体」也可数（major economies）。",
+      "wrong": "The family had to make economy.",
+      "right": "The family had to make economies."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["economy", "经济（体系）；节约", "the global economy"],
+      ["economic", "经济的（形容词）", "economic growth"],
+      ["economical", "省钱的、划算的", "an economical car"],
+      ["finance", "金融；财政", "the finance ministry"],
+      ["commerce", "商业（买卖活动）", "chamber of commerce"],
+      ["business", "生意；企业", "do business"]
+    ],
+    "chant": "经济体系 economy，经济层面 economic，省钱划算 economical，金融财政 finance，买卖商业 commerce，生意企业 business。"
+  },
+  "fills": [
+    { "sentence": "The ___ is growing faster than expected.", "answer": "economy", "hint": "名词：经济" },
+    { "sentence": "We travelled ___ class to save money.", "answer": "economy", "hint": "名词：经济舱" },
+    { "sentence": "This heater is more ___ ical than the old one.", "answer": "econom", "hint": "形容词：省钱的（economical）" },
+    { "sentence": "She studied ___ s at university.", "answer": "economic", "hint": "名词：经济学（economics）" },
+    { "sentence": "The government reported strong ___ growth.", "answer": "economic", "hint": "形容词：经济的" }
+  ],
+  "review": [
+    "复述露天市场的画面",
+    "区分 economic / economical",
+    "记住 make economies 的复数",
+    "用 the global economy 造一句"
+  ],
+  "writeSample": "Under striped awnings the stalls line the square, the seller stacking tomatoes and carrots into neat pyramids, a shopper weighing a basket of produce, a cart unloading in the distance—someone grows, someone carries, someone buys, and the whole street keeps turning."
+}
