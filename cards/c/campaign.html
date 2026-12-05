@@ -240,11 +240,16 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 <article class="page">
 
   <section class="hero">
-    <div class="hero-art hero-art--ribbon" aria-hidden="true">
+    <div class="hero-art hero-art--grid" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="kit-soft mid" d="M-30 26L204 -6v42L-30 74z"/>
-        <path class="kit-soft mid" d="M930 26L696 -6v42L930 74z"/>
-        <path class="kit-line dim" d="M-30 74L204 36M930 74L696 36"/>
+        <g class="kit-line dim">
+          <path d="M30 30h22M30 56h14M30 82h22M848 30h22M856 56h14M848 82h22"/>
+        </g>
+        <g class="kit-soft mid">
+          <circle cx="72" cy="30" r="2.4"/><circle cx="72" cy="56" r="2.4"/><circle cx="72" cy="82" r="2.4"/>
+          <circle cx="828" cy="30" r="2.4"/><circle cx="828" cy="56" r="2.4"/><circle cx="828" cy="82" r="2.4"/>
+        </g>
+        <path class="kit-line" d="M0 170H900"/>
       </svg>
     </div>
     <div class="hero-inner">
