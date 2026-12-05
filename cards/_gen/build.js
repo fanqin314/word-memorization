@@ -113,8 +113,12 @@ function render(data) {
   const review = arr(data, 'review', 4, 4);
 
   const hero = loadHero(w);
-  /* 有「词光 Word Atlas」的插画就换成照片，没有继续用场景 SVG */
+  /* 有插画就换成照片，没有继续用场景 SVG；
+     词光那批是 CC BY，AI 补的那几个只需标「AI 生成」 */
   const scenePhoto = fs.existsSync(path.join(ROOT, 'mobile', 'img', 'atlas', w + '.webp'));
+  const AI_ART = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
+    'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
+  const artCredit = AI_ART.has(w) ? '插画 · AI 生成' : '插画 · Word Atlas Contributors / CC BY 4.0';
   const css = fs.readFileSync(path.join(THEMES, '_hero.css'), 'utf8').trim()
     + '\n\n'
     + skinCss
@@ -219,7 +223,7 @@ ${famCards}
         </div>
         <div class="${scenePhoto ? 'ic-photo' : 'ic-svg'}"${scenePhoto ? '' : ' aria-hidden="true"'}>
 ${scenePhoto ? `      <img src="../../mobile/img/atlas/${w}.webp" alt="" loading="lazy" decoding="async">
-      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>` : renderSVG(scene)}
+      <span class="ic-credit">${artCredit}</span>` : renderSVG(scene)}
         </div>
       </div>
     </section>

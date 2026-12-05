@@ -126,6 +126,9 @@ function ensureArtCss(word){
 const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate',
   'anticipate', 'comply', 'contrast', 'dilemma', 'emphasize', 'enable', 'evolve',
   'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
+/* AI 补画的词：和词光插画区分署名 */
+const ART_AI = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
+  'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
 function artHtml(word){
   return ART_IMG.has(word)
     ? '<img class="di-photo" src="img/atlas/' + word + '.webp" alt="" loading="lazy" decoding="async">'
@@ -539,7 +542,7 @@ function cardHtml(w, plain){
             '<div class="meta rv3"><span class="ipa">' + (w.ipa || '') + '</span>' +
               (w.pos ? '<span class="pos">' + w.pos + '</span>' : '') + '</div>' +
             '<div class="art-frame rv4"><div class="di-art" data-art="' + w.word + '">' + art + '</div>' +
-              '<span class="art-tag">' + (imgArt ? '插画 · 词光 CC BY' : (w.scene ? '意象' : '词卡')) + (rep ? ' · 打卡 ' + rep + '/4' : '') + '</span></div>' +
+              '<span class="art-tag">' + (imgArt ? (ART_AI.has(w.word) ? '插画 · AI 生成' : '插画 · 词光 CC BY') : (w.scene ? '意象' : '词卡')) + (rep ? ' · 打卡 ' + rep + '/4' : '') + '</span></div>' +
             '<p class="scene rv5">' + (w.scene || '') + '</p>' +
             '<p class="morph rv5b"><b>词根</b>' + (w.morph || '') + '</p>' +
           '</div>' +
