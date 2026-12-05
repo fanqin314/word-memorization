@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>spend · 花费 · 度过</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   spend —— 由 _gen/build.js 生成（theme: skin:钱出手）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：钱出手 —— hero:paper / font:rounded / motif:dots */
+:root{
+  --paper:#F7F1E6;
+  --paper-2:#E8DEC9;
+  --cb-accent:#9E5A33;
+  --cb-accent-soft:#F1DACC;
+  --cb-2:#45695E;
+  --cb-2-soft:#DAE6E1;
+  --cb-3:#8A7440;
+  --cb-3-soft:#ECE3CA;
+  --ink:#1D1812;
+  --deep:#2A2013;
+  --cb-deep:#2A2013;
+  --font-display:"Trebuchet MS",Verdana,"Segoe UI",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:114px;
+  --word-size-sm:55px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(158,90,51,0.05) 0 2px,transparent 2px 12px),#F7F1E6;
+  --hero-ink:#1D1812;
+  --hero-word:#1D1812;
+  --word-shadow:#9E5A33;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#9E5A33;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1D1812;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.02em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(29,24,18,0.13) 1.1px,transparent 1.6px);background-size:22px 22px;animation:skDrift 42s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kspeDrop .94s cubic-bezier(.36,1.4,.5,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--hero-word);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-3);}
+.word-anim .l4{animation-delay:0.25s;color:var(--hero-word);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-2);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--hero-word);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-3);}
+.word-anim .l9{animation-delay:0.60s;color:var(--hero-word);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-2);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-accent);}
+.word-anim .l12{animation-delay:0.81s;color:var(--hero-word);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-3);}
+.word-anim .l14{animation-delay:0.95s;color:var(--hero-word);}
+@keyframes kspeDrop{0%{opacity:0;transform:translateY(-22px) scale(.9);}52%{opacity:1;transform:translateY(4px) scaleX(1.08) scaleY(.9);}78%{transform:translateY(-2px) scale(1);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="spend">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--grid" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line dim">
+          <path d="M30 30h22M30 56h14M30 82h22M848 30h22M856 56h14M848 82h22"/>
+        </g>
+        <g class="kit-soft mid">
+          <circle cx="72" cy="30" r="2.4"/><circle cx="72" cy="56" r="2.4"/><circle cx="72" cy="82" r="2.4"/>
+          <circle cx="828" cy="30" r="2.4"/><circle cx="828" cy="56" r="2.4"/><circle cx="828" cy="82" r="2.4"/>
+        </g>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="spend"><span class="letter l1">s</span><span class="letter l2">p</span><span class="letter l3">e</span><span class="letter l4">n</span><span class="letter l5">d</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /spend/ &nbsp;·&nbsp; 美 /spend/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">spend &nbsp; 花费 · 度过</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">spend-（付出、用尽），拉丁 expendere</span>（拉丁 ex-（出）+ pendere（称重、偿付）→ expendere＝称出银子付账；古英语 spendan 借入后泛指「用掉」）&nbsp;→&nbsp; "把银子称出去 → 钱花出去；时间也一样「用出去」→ 度过" → <b>花费</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">spend</div><div class="p">/spend/</div><div class="m">花费（钱、时间）；度过</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">spending</div><div class="p">/ˈspendɪŋ/</div><div class="m">开支；支出（government spending）</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">spent</div><div class="p">/spent/</div><div class="m">用尽的；精疲力竭的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">spender</div><div class="p">/ˈspendə/</div><div class="m">花钱的人（big spender）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">overspend</div><div class="p">/ˌəʊvəˈspend/</div><div class="m">超支；花费过多</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">spendthrift</div><div class="p">/ˈspendθrɪft/</div><div class="m">挥霍者</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">spend</span> = 市场摊位前女子从钱包里数出几张钞票递过去，果篮已经装得冒尖，摊主低头找零，旁边还有人在挑——钱从手里出去，换回一篮东西：花费。</p>
+          <p class="ic-sub">ex-（出）+ pendere（称付）→ 把银子称出去：花钱；时间同理：度过。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/spend.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">spend money on sth</div><div class="meaning">把钱花在某物上</div></div>
+        <div class="collo"><div class="pattern">spend time (in) doing sth</div><div class="meaning">花时间做某事</div></div>
+        <div class="collo"><div class="pattern">spend the night</div><div class="meaning">过夜；留宿</div></div>
+        <div class="collo"><div class="pattern">spending power</div><div class="meaning">购买力</div></div>
+        <div class="collo"><div class="pattern">spend heavily on</div><div class="meaning">在……上大量投入</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 常考句式</div>
+          <p class="en">She spent the whole afternoon preparing for the interview.</p>
+          <p class="cn">她花了一整个下午准备面试。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Families now <em class="hl">spend</em> far more on housing than a decade ago.</p>
+          <p class="cn">如今家庭在住房上的支出比十年前多得多。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Students should <em class="hl">spend</em> less time on short videos.</p>
+          <p class="cn">学生应当少花些时间在短视频上。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">He spent two nights in a small hotel by the station.</p>
+          <p class="cn">他在车站旁的小旅馆住了两晚。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">句式</span>
+          「花时间做某事」用 spend time (in) doing，不用 to do。<br>
+          <span class="wrong">I spent two hours to finish it.</span> → <span class="right">I spent two hours finishing it.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">介词</span>
+          「花钱在某物」用 on + 名词；用 doing 时则省 on。<br>
+          <span class="wrong">She spent 200 yuan in the dress.</span> → <span class="right">She spent 200 yuan on the dress.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">形近</span>
+          spent 同时是过去式和形容词「用尽的、累垮的」，别漏读这层意思。<br>
+          <span class="wrong">After the trip he was very spend.</span> → <span class="right">After the trip he was completely spent.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>spend</td><td>（人）花费钱／时间</td><td class="chant">spend money on books</td></tr>
+          <tr><td>cost</td><td>（物）花费某人多少钱</td><td class="chant">the book cost me 50 yuan</td></tr>
+          <tr><td>take</td><td>（事）花费多少时间</td><td class="chant">it took two hours</td></tr>
+          <tr><td>pay</td><td>付钱给某人、为某物付款</td><td class="chant">pay the waiter</td></tr>
+          <tr><td>waste</td><td>浪费（含贬义）</td><td class="chant">waste time</td></tr>
+          <tr><td>consume</td><td>消耗（资源、能源）</td><td class="chant">consume energy</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：人花钱用 spend，物值多少 cost，事耗时间 take，付账给钱 pay，白扔是 waste，耗资源 consume。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">They <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">pent</span> three days travelling around the lake.</p>
+          <p class="fill-hint">提示：<b>过去式：度过</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Don't <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">pend</span> so much money on shoes.</p>
+          <p class="fill-hint">提示：<b>动词原形：花费</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The government will increase <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">pending</span> on education.</p>
+          <p class="fill-hint">提示：<b>名词：支出</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">After the marathon he was utterly <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">pent</span>.</p>
+          <p class="fill-hint">提示：<b>形容词：精疲力竭</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">They always <span class="first-letter">o</span><span class="blank" onclick="this.classList.toggle('revealed')">verspend</span> at the end of the month.</p>
+          <p class="fill-hint">提示：<b>动词：超支</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>spend</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="At the market stall a woman counts out notes from her purse; the fruit basket is heaped, the seller looks down for change, others wait to buy—money leaves the hand and a basket comes back."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 spend 的 3 个固定搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 spend / cost / take / pay</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>从 pendere（称付）推出本义</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复述市场摊位前数钱找零的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "word": "force",
+  "ipaUK": "fɔːs",
+  "ipaUS": "fɔːrs",
+  "pos": "n. & v.",
+  "gloss": "力量 · 武力 · 迫使",
+  "skin": {
+    "name": "逆风撑伞",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 120,
+    "palette": {
+      "paper": "#F5F1E7", "paper2": "#E4DCC8",
+      "accent": "#A8623A", "accentSoft": "#F2DBCB",
+      "c2": "#3F5A6B", "c2Soft": "#D9E4EA",
+      "c3": "#7C7A42", "c3Soft": "#EAE7CA",
+      "ink": "#1B1813", "deep": "#241E14"
+    }
+  },
+  "root": {
+    "stem": "fort-（强壮），拉丁 fortis",
+    "origin": "拉丁 fortis（强壮）→ 俗拉丁 forcia（强力）→ 古法语 force；同根还有 fort（堡垒）、effort（努力）",
+    "sense": "一股强得能把人推走的东西 → 力、力量；用这股力压人 → 武力、迫使"
+  },
+  "family": [
+    { "pos": "n.", "w": "force", "p": "/fɔːs/", "m": "力量；武力；（有组织的）队伍" },
+    { "pos": "v.", "w": "force", "p": "/fɔːs/", "m": "迫使；强行（打开）" },
+    { "pos": "adj.", "w": "forced", "p": "/fɔːst/", "m": "被迫的；勉强的" },
+    { "pos": "adj.", "w": "forceful", "p": "/ˈfɔːsfl/", "m": "强有力的；有说服力的" },
+    { "pos": "v.", "w": "enforce", "p": "/ɪnˈfɔːs/", "m": "执行（法律）；强制施行" },
+    { "pos": "v.", "w": "reinforce", "p": "/ˌriːɪnˈfɔːs/", "m": "加强；增援" }
+  ],
+  "scene": {
+    "main": "风雨里女子侧身撑着伞，伞面已被风掀得翻过去，头发和衣角全被吹向一侧，树叶横飞过水洼，她一手死死护住领口——有股力推着人走：力量",
+    "sub": "fortis（强壮）→ 一股强得能把人推走的力：力量、武力。",
+    "template": "gears",
+    "labels": ["推着人走的那股力"]
+  },
+  "collocations": [
+    { "pattern": "force sb to do sth", "meaning": "迫使某人做某事" },
+    { "pattern": "by force", "meaning": "用武力；强行" },
+    { "pattern": "in force", "meaning": "（法律）生效中；大批地" },
+    { "pattern": "the force of", "meaning": "……的力量（冲击、论证）" },
+    { "pattern": "come into force", "meaning": "（法律）开始生效" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The storm forced us to spend the night in the village.",
+      "cn": "暴风雨迫使我们在这个村子里过夜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new law came into {{w}} at the beginning of the year.",
+      "cn": "这项新法律在年初开始生效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nobody should be {{w}}d to give up their own language.",
+      "cn": "不应强迫任何人放弃自己的语言。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The door had been {{w}}d open during the night.",
+      "cn": "门在夜里被人强行打开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句型",
+      "text": "force sb to do sth 必带 to；不能像 make 那样省 to。",
+      "wrong": "They forced him leave.",
+      "right": "They forced him to leave."
+    },
+    {
+      "tip": "短语",
+      "text": "in force 指「（法律）生效」或「大批地」，不表示「用力」。",
+      "wrong": "He pushed the door in force.",
+      "right": "He pushed the door with force."
+    },
+    {
+      "tip": "词义分工",
+      "text": "force 偏「外力、强制」；strength 偏「（人、物的）内在强度」。",
+      "wrong": "He lost his force after the illness.",
+      "right": "He lost his strength after the illness."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["force", "外力；强制力", "the force of the wind"],
+      ["power", "能力；权力；动力", "the power of speech"],
+      ["strength", "（人、物）内在强度", "physical strength"],
+      ["energy", "能量；精力", "solar energy"],
+      ["might", "（书面）强大力量、权势", "with all his might"],
+      ["pressure", "压力（持续的推挤）", "blood pressure"]
+    ],
+    "chant": "外来之力是 force，能力权力 power，内在强度 strength，能量精力 energy，全力之势 might，持续挤压 pressure。"
+  },
+  "fills": [
+    { "sentence": "Bad weather ___ them to cancel the flight.", "answer": "forced", "hint": "过去式：迫使" },
+    { "sentence": "The rule is still in ___ in many schools.", "answer": "force", "hint": "in force：生效中" },
+    { "sentence": "They broke the door open by ___.", "answer": "force", "hint": "by force：用武力" },
+    { "sentence": "The new tax will come into ___ next month.", "answer": "force", "hint": "come into force：生效" },
+    { "sentence": "He gave a ___ argument for the plan.", "answer": "forceful", "hint": "形容词：有说服力的" }
+  ],
+  "review": [
+    "说出 force 的 3 个固定搭配",
+    "区分 force / power / strength",
+    "从 fortis（强壮）推出本义",
+    "复述风雨里伞被掀翻的画面"
+  ],
+  "writeSample": "In the storm a woman leans into the wind, her umbrella turned inside out, hair and coat torn to one side, leaves skidding over puddles—some power is pushing her along."
+}

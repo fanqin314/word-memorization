@@ -1,0 +1,115 @@
+{
+  "word": "consider",
+  "ipaUK": "kənˈsɪdə",
+  "ipaUS": "kənˈsɪdər",
+  "pos": "v.",
+  "gloss": "考虑 · 认为",
+  "skin": {
+    "name": "窗前摊图",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F2E8", "paper2": "#E6DECB",
+      "accent": "#4B6180", "accentSoft": "#DCE2EC",
+      "c2": "#9A5F3C", "c2Soft": "#F0DCCD",
+      "c3": "#6E7A48", "c3Soft": "#E5E8D2",
+      "ink": "#1A1B18", "deep": "#25241A"
+    }
+  },
+  "root": {
+    "stem": "consider-（仔细端详），拉丁 considerare",
+    "origin": "拉丁 com-（加强）+ sidus（星辰、星象）→ considerare＝盯着星象细看以定吉凶",
+    "sense": "像看星象那样把一件事翻来覆去细看 → 考虑；细看后得出看法 → 认为"
+  },
+  "family": [
+    { "pos": "v.", "w": "consider", "p": "/kənˈsɪdə/", "m": "考虑；认为；顾及" },
+    { "pos": "n.", "w": "consideration", "p": "/kənˌsɪdəˈreɪʃn/", "m": "考虑；需考虑的因素；体贴" },
+    { "pos": "adj.", "w": "considerate", "p": "/kənˈsɪdərət/", "m": "体贴的；为他人着想的" },
+    { "pos": "adj.", "w": "considerable", "p": "/kənˈsɪdərəbl/", "m": "相当大的；可观的" },
+    { "pos": "adv.", "w": "considerably", "p": "/kənˈsɪdərəbli/", "m": "相当地；大大地" },
+    { "pos": "prep.", "w": "considering", "p": "/kənˈsɪdərɪŋ/", "m": "考虑到；就……而言" }
+  ],
+  "scene": {
+    "main": "女子靠在窗边，桌上摊着一张大比例地图，一根手指停在某条线上，另一只手撑着下巴，铅笔搁在一旁，杯里的茶已经凉了——把几条走法在心里过一遍：考虑",
+    "sub": "com-（加强）+ sidus（星辰）→ 像看星象那样细看：考虑。",
+    "template": "gears",
+    "labels": ["手指停住的那条线"]
+  },
+  "collocations": [
+    { "pattern": "consider doing sth", "meaning": "考虑做某事" },
+    { "pattern": "consider sb/sth (to be) ...", "meaning": "认为某人／某物是……" },
+    { "pattern": "take sth into consideration", "meaning": "把某事考虑进去" },
+    { "pattern": "under consideration", "meaning": "正在考虑中" },
+    { "pattern": "all things considered", "meaning": "从各方面考虑下来" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "We are {{w}}ing moving to a smaller flat.",
+      "cn": "我们正在考虑搬到一套小一点的公寓。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is widely {{w}}ed to be the best candidate.",
+      "cn": "人们普遍认为她是最佳人选。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Schools must take students' mental health into {{w}}ation.",
+      "cn": "学校必须把学生的心理健康考虑在内。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "All things {{w}}ed, the plan is still worth trying.",
+      "cn": "从各方面考虑下来，这个计划仍值得一试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句式",
+      "text": "consider 后面接动名词，不接不定式。",
+      "wrong": "We are considering to move.",
+      "right": "We are considering moving."
+    },
+    {
+      "tip": "赘词",
+      "text": "consider sb (to be) sth 里习惯不加 as，加 as 属冗余。",
+      "wrong": "He is considered as a genius.",
+      "right": "He is considered a genius."
+    },
+    {
+      "tip": "形近",
+      "text": "considerate 是「体贴的」，considerable 是「相当大的」，两个词只差两个字母。",
+      "wrong": "The price rose by a considerate amount.",
+      "right": "The price rose by a considerable amount."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["consider", "细看后权衡；正式「认为」", "consider the options"],
+      ["think about", "（口语）想一想", "think about it"],
+      ["contemplate", "长时间沉思（书面）", "contemplate a change"],
+      ["regard", "把……看作（多带 as）", "regard him as a friend"],
+      ["weigh", "权衡利弊（比喻天平）", "weigh the pros and cons"],
+      ["deliberate", "（郑重）商议、斟酌", "the jury deliberated"]
+    ],
+    "chant": "反复端详 consider，随口想想 think about，长久沉思 contemplate，看作 regard，权衡利弊 weigh，郑重商议 deliberate。"
+  },
+  "fills": [
+    { "sentence": "They are ___ buying a second-hand car.", "answer": "considering", "hint": "consider doing 结构" },
+    { "sentence": "He is ___ one of the finest writers alive.", "answer": "considered", "hint": "被动：被认为" },
+    { "sentence": "Please take my suggestion into ___.", "answer": "consideration", "hint": "take into consideration" },
+    { "sentence": "It was very ___ of you to call.", "answer": "considerate", "hint": "形容词：体贴的" },
+    { "sentence": "The project cost a ___ sum of money.", "answer": "considerable", "hint": "形容词：相当多的" }
+  ],
+  "review": [
+    "说出 consider 的 3 个固定搭配",
+    "区分 considerate 与 considerable",
+    "从 sidus（星辰）推出本义",
+    "复述窗前摊开地图的画面"
+  ],
+  "writeSample": "A woman leans by the window, a large map spread out, one finger resting on a route, chin propped on her other hand, pencil laid aside, tea gone cold—several ways of going, all walked through in her head."
+}

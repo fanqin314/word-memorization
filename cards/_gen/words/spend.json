@@ -1,0 +1,115 @@
+{
+  "word": "spend",
+  "ipaUK": "spend",
+  "ipaUS": "spend",
+  "pos": "v.",
+  "gloss": "花费 · 度过",
+  "skin": {
+    "name": "钱出手",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 114,
+    "palette": {
+      "paper": "#F7F1E6", "paper2": "#E8DEC9",
+      "accent": "#9E5A33", "accentSoft": "#F1DACC",
+      "c2": "#45695E", "c2Soft": "#DAE6E1",
+      "c3": "#8A7440", "c3Soft": "#ECE3CA",
+      "ink": "#1D1812", "deep": "#2A2013"
+    }
+  },
+  "root": {
+    "stem": "spend-（付出、用尽），拉丁 expendere",
+    "origin": "拉丁 ex-（出）+ pendere（称重、偿付）→ expendere＝称出银子付账；古英语 spendan 借入后泛指「用掉」",
+    "sense": "把银子称出去 → 钱花出去；时间也一样「用出去」→ 度过"
+  },
+  "family": [
+    { "pos": "v.", "w": "spend", "p": "/spend/", "m": "花费（钱、时间）；度过" },
+    { "pos": "n.", "w": "spending", "p": "/ˈspendɪŋ/", "m": "开支；支出（government spending）" },
+    { "pos": "adj.", "w": "spent", "p": "/spent/", "m": "用尽的；精疲力竭的" },
+    { "pos": "n.", "w": "spender", "p": "/ˈspendə/", "m": "花钱的人（big spender）" },
+    { "pos": "v.", "w": "overspend", "p": "/ˌəʊvəˈspend/", "m": "超支；花费过多" },
+    { "pos": "n.", "w": "spendthrift", "p": "/ˈspendθrɪft/", "m": "挥霍者" }
+  ],
+  "scene": {
+    "main": "市场摊位前女子从钱包里数出几张钞票递过去，果篮已经装得冒尖，摊主低头找零，旁边还有人在挑——钱从手里出去，换回一篮东西：花费",
+    "sub": "ex-（出）+ pendere（称付）→ 把银子称出去：花钱；时间同理：度过。",
+    "template": "gears",
+    "labels": ["递出去的那几张"]
+  },
+  "collocations": [
+    { "pattern": "spend money on sth", "meaning": "把钱花在某物上" },
+    { "pattern": "spend time (in) doing sth", "meaning": "花时间做某事" },
+    { "pattern": "spend the night", "meaning": "过夜；留宿" },
+    { "pattern": "spending power", "meaning": "购买力" },
+    { "pattern": "spend heavily on", "meaning": "在……上大量投入" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "She spent the whole afternoon preparing for the interview.",
+      "cn": "她花了一整个下午准备面试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Families now {{w}} far more on housing than a decade ago.",
+      "cn": "如今家庭在住房上的支出比十年前多得多。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students should {{w}} less time on short videos.",
+      "cn": "学生应当少花些时间在短视频上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He spent two nights in a small hotel by the station.",
+      "cn": "他在车站旁的小旅馆住了两晚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句式",
+      "text": "「花时间做某事」用 spend time (in) doing，不用 to do。",
+      "wrong": "I spent two hours to finish it.",
+      "right": "I spent two hours finishing it."
+    },
+    {
+      "tip": "介词",
+      "text": "「花钱在某物」用 on + 名词；用 doing 时则省 on。",
+      "wrong": "She spent 200 yuan in the dress.",
+      "right": "She spent 200 yuan on the dress."
+    },
+    {
+      "tip": "形近",
+      "text": "spent 同时是过去式和形容词「用尽的、累垮的」，别漏读这层意思。",
+      "wrong": "After the trip he was very spend.",
+      "right": "After the trip he was completely spent."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["spend", "（人）花费钱／时间", "spend money on books"],
+      ["cost", "（物）花费某人多少钱", "the book cost me 50 yuan"],
+      ["take", "（事）花费多少时间", "it took two hours"],
+      ["pay", "付钱给某人、为某物付款", "pay the waiter"],
+      ["waste", "浪费（含贬义）", "waste time"],
+      ["consume", "消耗（资源、能源）", "consume energy"]
+    ],
+    "chant": "人花钱用 spend，物值多少 cost，事耗时间 take，付账给钱 pay，白扔是 waste，耗资源 consume。"
+  },
+  "fills": [
+    { "sentence": "They ___ three days travelling around the lake.", "answer": "spent", "hint": "过去式：度过" },
+    { "sentence": "Don't ___ so much money on shoes.", "answer": "spend", "hint": "动词原形：花费" },
+    { "sentence": "The government will increase ___ on education.", "answer": "spending", "hint": "名词：支出" },
+    { "sentence": "After the marathon he was utterly ___.", "answer": "spent", "hint": "形容词：精疲力竭" },
+    { "sentence": "They always ___ at the end of the month.", "answer": "overspend", "hint": "动词：超支" }
+  ],
+  "review": [
+    "说出 spend 的 3 个固定搭配",
+    "区分 spend / cost / take / pay",
+    "从 pendere（称付）推出本义",
+    "复述市场摊位前数钱找零的画面"
+  ],
+  "writeSample": "At the market stall a woman counts out notes from her purse; the fruit basket is heaped, the seller looks down for change, others wait to buy—money leaves the hand and a basket comes back."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "within",
+  "ipaUK": "wɪˈðɪn",
+  "ipaUS": "wɪˈðɪn",
+  "pos": "prep.",
+  "gloss": "在……之内 · 不超过",
+  "skin": {
+    "name": "栏内不出",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F6F3E9", "paper2": "#E5DECB",
+      "accent": "#A2543C", "accentSoft": "#F1DACD",
+      "c2": "#4C6A57", "c2Soft": "#DCE7DD",
+      "c3": "#7C6E9A", "c3Soft": "#E6E1EF",
+      "ink": "#1C1A14", "deep": "#292417"
+    }
+  },
+  "root": {
+    "stem": "with-（相对、靠近）+ in（在内），古英语 wiðinnan",
+    "origin": "古英语 wið（对着、靠近）+ innan（里面）→ wiðinnan＝从内侧、在里面；中古英语并入 within",
+    "sense": "四边都在里面不出界 → 在……之内（空间）；不超过（时间、数量、能力）"
+  },
+  "family": [
+    { "pos": "prep.", "w": "within", "p": "/wɪˈðɪn/", "m": "在……之内；不超过" },
+    { "pos": "adv.", "w": "within", "p": "/wɪˈðɪn/", "m": "在里面；在内心" },
+    { "pos": "adj.", "w": "inner", "p": "/ˈɪnə/", "m": "内部的；内心的" },
+    { "pos": "adj.", "w": "inward", "p": "/ˈɪnwəd/", "m": "向内的；内心的" },
+    { "pos": "adv.", "w": "inwardly", "p": "/ˈɪnwədli/", "m": "内心里；暗自" },
+    { "pos": "prep.", "w": "inside", "p": "/ˌɪnˈsaɪd/", "m": "在……里面" }
+  ],
+  "scene": {
+    "main": "一只小狗坐在红色木栅栏围出的圆圈里，栅栏四角钉得齐整，球滚到栏边停住，圈外的草地一直铺到树下——四边都在里面，出不去：在……之内",
+    "sub": "wið（靠近）+ innan（里面）→ 四边不出界：在……之内。",
+    "template": "gears",
+    "labels": ["四边围住的范围"]
+  },
+  "collocations": [
+    { "pattern": "within a week / an hour", "meaning": "一周／一小时之内（不超过）" },
+    { "pattern": "within reach", "meaning": "够得着；在能力范围内" },
+    { "pattern": "within walking distance", "meaning": "步行可达" },
+    { "pattern": "within limits", "meaning": "在一定限度内" },
+    { "pattern": "within one's power", "meaning": "在某人力所能及的范围" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Please reply {{w}} three days of receiving the letter.",
+      "cn": "请在收到信后三天内回复。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The station is {{w}} walking distance of the campus.",
+      "cn": "车站离校园步行可达。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good habit can be formed {{w}} a month of practice.",
+      "cn": "一个好习惯通过一个月的练习就能养成。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Keep all medicine {{w}} reach of children.",
+      "cn": "把所有药品放在儿童够不到的地方。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "时态辨析",
+      "text": "in a week 是「一周之后」（将来），within a week 是「一周之内」（期限）。",
+      "wrong": "Finish it in a week, or you'll fail.（本意「一周内」）",
+      "right": "Finish it within a week, or you'll fail."
+    },
+    {
+      "tip": "搭配",
+      "text": "「够得着」说 within reach，不加 the 或 a。",
+      "wrong": "within the reach of my hand",
+      "right": "within reach of my hand"
+    },
+    {
+      "tip": "词性",
+      "text": "within 是介词，后面必须带宾语，不能单独作副词收句。",
+      "wrong": "The dog stayed within.",
+      "right": "The dog stayed within the fence."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["within", "在……之内（不超出范围或期限）", "within two hours"],
+      ["in", "在……里面；（将来）多久之后", "in two hours"],
+      ["inside", "在……内部（空间，更具体）", "inside the box"],
+      ["by", "到……为止（截止时点）", "by Friday"],
+      ["during", "在……期间（时间段内某时）", "during the war"],
+      ["under", "在……之下（位置或条件）", "under the table"]
+    ],
+    "chant": "期限内用 within，将来之后 in，箱柜内部 inside，截止时点 by，期间之内 during，下方条件 under。"
+  },
+  "fills": [
+    { "sentence": "You must hand in the essay ___ Friday.", "answer": "within", "hint": "介词：在……之内" },
+    { "sentence": "The beach is ___ easy reach of the hotel.", "answer": "within", "hint": "within reach 固定搭配" },
+    { "sentence": "He finished the task ___ two days.", "answer": "within", "hint": "介词：不超过" },
+    { "sentence": "Such behaviour is not ___ the rules.", "answer": "within", "hint": "在规则之内" },
+    { "sentence": "Keep your voice ___ limits in the library.", "answer": "within", "hint": "在限度内" }
+  ],
+  "review": [
+    "说出 within 的 3 个固定搭配",
+    "区分 in a week 与 within a week",
+    "从 wið + innan 推出本义",
+    "复述小狗被栅栏围住的画面"
+  ],
+  "writeSample": "A small dog sits inside a ring of red wooden fence, its ball stopped at the rail, grass running on outside all the way to the trees—four sides closed, nothing gets out."
+}

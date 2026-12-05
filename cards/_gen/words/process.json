@@ -1,0 +1,115 @@
+{
+  "word": "process",
+  "ipaUK": "ˈprəʊses",
+  "ipaUS": "ˈprɑːses",
+  "pos": "n. & v.",
+  "gloss": "过程 · 工序 · 处理",
+  "skin": {
+    "name": "从面团到面包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F2E9", "paper2": "#E7DFCD",
+      "accent": "#9A6038", "accentSoft": "#F0DBCB",
+      "c2": "#4A6357", "c2Soft": "#DCE6DF",
+      "c3": "#7B6B96", "c3Soft": "#E5E0EE",
+      "ink": "#1C1A14", "deep": "#292217"
+    }
+  },
+  "root": {
+    "stem": "process-（向前走），拉丁 procedere",
+    "origin": "拉丁 pro-（向前）+ cedere（走）→ procedere＝往前走；processus 是「前进、进程」",
+    "sense": "一步一步往前走的过程 → 过程、工序；把东西一步步处理完 → 加工、处理"
+  },
+  "family": [
+    { "pos": "n.", "w": "process", "p": "/ˈprəʊses/", "m": "过程；工序；流程" },
+    { "pos": "v.", "w": "process", "p": "/ˈprəʊses/", "m": "加工；处理（数据、原料）" },
+    { "pos": "v.", "w": "proceed", "p": "/prəˈsiːd/", "m": "继续进行；前往" },
+    { "pos": "n.", "w": "procedure", "p": "/prəˈsiːdʒə/", "m": "程序；手续；步骤" },
+    { "pos": "n.", "w": "procession", "p": "/prəˈseʃn/", "m": "队伍；游行行列" },
+    { "pos": "n.", "w": "processor", "p": "/ˈprəʊsesə/", "m": "处理器；加工者" }
+  ],
+  "scene": {
+    "main": "厨房长桌上几步并排：左边是一团生面，中间是发起来的面团，右边是刚出炉的面包，桌沿还摆着称和面粉袋——一步一步走完才算成：过程",
+    "sub": "pro-（向前）+ cedere（走）→ 一步步往前走：过程。",
+    "template": "gears",
+    "labels": ["三步并排摆开"]
+  },
+  "collocations": [
+    { "pattern": "in the process of doing", "meaning": "在做某事的过程中" },
+    { "pattern": "a long / slow process", "meaning": "漫长／缓慢的过程" },
+    { "pattern": "process data", "meaning": "处理数据" },
+    { "pattern": "the learning process", "meaning": "学习过程" },
+    { "pattern": "due process", "meaning": "正当程序" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Learning a language is a slow {{w}}.",
+      "cn": "学一门语言是个缓慢的过程。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory {{w}}es thousands of tons of waste every year.",
+      "cn": "这家工厂每年处理数千吨废物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We are still in the {{w}} of collecting the data.",
+      "cn": "我们仍在收集数据的过程中。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Your application is being {{w}}ed at the moment.",
+      "cn": "你的申请目前正在处理中。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「在……过程中」用 in the process of doing，of 后面接动名词。",
+      "wrong": "in the process to build it",
+      "right": "in the process of building it"
+    },
+    {
+      "tip": "形近",
+      "text": "procedure 是「程序、手续」（该走哪些步骤），process 是「过程」（走完的整段）。",
+      "wrong": "Applying for a visa is a long procedure of waiting.",
+      "right": "Applying for a visa is a long process."
+    },
+    {
+      "tip": "词性",
+      "text": "process 作动词是「处理」，主语多为机构或机器，不用于「人思考」。",
+      "wrong": "Let me process about it.",
+      "right": "Let me think about it."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["process", "从起点到终点的整段", "the ageing process"],
+      ["procedure", "该走的步骤、手续", "customs procedures"],
+      ["progress", "进展、进步（结果向好）", "make progress"],
+      ["course", "进程；课程", "in the course of"],
+      ["step", "单个步骤", "the first step"],
+      ["method", "方法、办法", "a teaching method"]
+    ],
+    "chant": "整段走完 process，该走步骤 procedure，向前进展 progress，进程课程 course，单步一步 step，具体办法 method。"
+  },
+  "fills": [
+    { "sentence": "Making cheese is a long, slow ___.", "answer": "process", "hint": "名词：过程" },
+    { "sentence": "We are in the ___ of moving house.", "answer": "process", "hint": "in the process of" },
+    { "sentence": "Follow the correct ___ when applying.", "answer": "procedure", "hint": "名词：程序" },
+    { "sentence": "The computer ___es millions of records a day.", "answer": "process", "hint": "动词：处理" },
+    { "sentence": "Please ___ with your report.", "answer": "proceed", "hint": "动词：继续进行" }
+  ],
+  "review": [
+    "说出 process 的 3 个固定搭配",
+    "区分 process / procedure / progress",
+    "从 pro-（向前）+ cedere（走）推出本义",
+    "复述桌上生面团到面包的三步"
+  ],
+  "writeSample": "Along the kitchen table three stages sit side by side: a lump of raw dough, a risen one, a loaf just out of the oven; scales and a flour bag at the edge—only the whole walk through counts."
+}
