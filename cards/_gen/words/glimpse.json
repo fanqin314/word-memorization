@@ -1,0 +1,117 @@
+{
+  "word": "glimpse",
+  "ipaUK": "ɡlɪmps",
+  "ipaUS": "ɡlɪmps",
+  "pos": "n. & v.",
+  "gloss": "一瞥 · 一眼 · 瞥见",
+  "skin": {
+    "name": "车窗松绿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F2F0E9", "paper2": "#E0DDD1",
+      "accent": "#3F6B5C", "accentSoft": "#D8E5DE",
+      "c2": "#B07B3E", "c2Soft": "#F0E1C8",
+      "c3": "#5A6B78", "c3Soft": "#DCE3E9",
+      "ink": "#22201B", "deep": "#2C3A33"
+    }
+  },
+  "root": {
+    "stem": "glim（微光一闪）",
+    "origin": "中古英语 glimsen，与 gleam、glow 同源，本义「闪一下光」",
+    "sense": "光只闪了一下 → 能看到的时间极短 → 瞥见、一眼"
+  },
+  "family": [
+    { "pos": "n./v.", "w": "glimpse", "p": "/ɡlɪmps/", "m": "一瞥；瞥见" },
+    { "pos": "n./v.", "w": "glance", "p": "/ɡlɑːns/", "m": "瞥一眼；扫视" },
+    { "pos": "n./v.", "w": "gleam", "p": "/ɡliːm/", "m": "微光；闪烁" },
+    { "pos": "v.", "w": "glimmer", "p": "/ˈɡlɪmə(r)/", "m": "隐约闪烁；微光" },
+    { "pos": "v.", "w": "glitter", "p": "/ˈɡlɪtə(r)/", "m": "闪闪发光" },
+    { "pos": "v./n.", "w": "glow", "p": "/ɡləʊ/", "m": "发红光；灼热感" },
+    { "pos": "v.", "w": "glare", "p": "/ɡleə(r)/", "m": "怒视；强光刺眼" },
+    { "pos": "adj.", "w": "glossy", "p": "/ˈɡlɒsi/", "m": "有光泽的；光面的" }
+  ],
+  "scene": {
+    "main": "火车贴着湖走，窗框一闪，一只鹿正抬头站在林间——只看清了一眼：一瞥",
+    "sub": "本义是「光闪一下」：能看见的时间只有一瞬，所以是瞥见、一眼。",
+    "template": "glimpse",
+    "labels": ["车窗", "一瞬"]
+  },
+  "collocations": [
+    { "pattern": "catch a glimpse of", "meaning": "瞥见；看一眼" },
+    { "pattern": "a fleeting glimpse", "meaning": "匆匆一瞥" },
+    { "pattern": "a glimpse into the future", "meaning": "对未来的一瞥" },
+    { "pattern": "at first glimpse", "meaning": "乍一看" },
+    { "pattern": "get a glimpse of life", "meaning": "窥见生活的一角" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "Passengers may catch a {{w}} of the lake from the train.",
+      "cn": "乘客从火车上能瞥见那片湖。"
+    },
+    {
+      "src": "2019 四级 · 听力",
+      "en": "She caught only a {{w}} of the letter before it was taken away.",
+      "cn": "信被拿走前她只瞥到一眼。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "The exhibition offers a {{w}} into village life.",
+      "cn": "这个展览让人窥见乡村生活的一角。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "At first {{w}}, the plan looks quite simple.",
+      "cn": "乍一看，这个计划相当简单。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「瞥见某物」是 catch a glimpse of，介词固定用 of。",
+      "wrong": "I caught a glimpse at the deer.",
+      "right": "I caught a glimpse of the deer."
+    },
+    {
+      "tip": "词性",
+      "text": "glimpse 本身可作动词，直接接宾语，不用再加 at。",
+      "wrong": "She glimpsed at the deer.",
+      "right": "She glimpsed the deer."
+    },
+    {
+      "tip": "辨析",
+      "text": "glimpse 是被动看到一眼；glance 是主动瞥一眼，两者别互换。",
+      "wrong": "He glimpsed at his watch.",
+      "right": "He glanced at his watch."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["glimpse", "无意间看到一眼，时间极短", "catch a glimpse of"],
+      ["glance", "主动瞥一眼", "glance at his watch"],
+      ["stare", "长时间盯着看", "stare at the screen"],
+      ["gaze", "出神地凝视", "gaze at the stars"],
+      ["peep", "偷看；从缝里看", "peep through the keyhole"],
+      ["peek", "快速偷瞄", "peek at the answer"]
+    ],
+    "chant": "被动一眼 glimpse，主动一瞥 glance，长时间盯 stare，出神凝视 gaze。"
+  },
+  "fills": [
+    { "sentence": "We caught a ___ of the mountain from the window.", "answer": "glimpse", "hint": "catch a glimpse of" },
+    { "sentence": "He ___ at his watch and hurried off.", "answer": "glanced", "hint": "主动瞥一眼" },
+    { "sentence": "Don't ___ at people like that; it is rude.", "answer": "stare", "hint": "长时间盯着看" },
+    { "sentence": "She ___ at the stars for a long time.", "answer": "gazed", "hint": "出神凝视" },
+    { "sentence": "The child ___ through the keyhole.", "answer": "peeped", "hint": "从缝里偷看" }
+  ],
+  "review": [
+    "说出 catch a glimpse of 等 3 个搭配",
+    "区分 glimpse / glance / stare / gaze",
+    "默写 gl- 光词族 6 个词",
+    "遮住释义，复述车窗一闪见鹿的画面"
+  ],
+  "writeSample": "From the train I caught a glimpse of a deer by the lake."
+}

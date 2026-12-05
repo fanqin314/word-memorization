@@ -1,0 +1,117 @@
+{
+  "word": "distinguish",
+  "ipaUK": "dɪˈstɪŋɡwɪʃ",
+  "ipaUS": "dɪˈstɪŋɡwɪʃ",
+  "pos": "v.",
+  "gloss": "区分 · 辨别 · 使显著",
+  "skin": {
+    "name": "苗圃苔绿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F3F1E6", "paper2": "#E2DFCC",
+      "accent": "#55703F", "accentSoft": "#DDE6D2",
+      "c2": "#A8752E", "c2Soft": "#F0E0C6",
+      "c3": "#6E6A78", "c3Soft": "#E2E0E8",
+      "ink": "#22251D", "deep": "#2F3A28"
+    }
+  },
+  "root": {
+    "stem": "dis-（分开）+ stingu（刺、做记号）",
+    "origin": "拉丁语 distinguere＝dis(分开) + stinguere(刺、标记)",
+    "sense": "给两样东西各做上记号分开 → 辨出差别"
+  },
+  "family": [
+    { "pos": "v.", "w": "distinguish", "p": "/dɪˈstɪŋɡwɪʃ/", "m": "区分；辨别" },
+    { "pos": "adj.", "w": "distinguished", "p": "/dɪˈstɪŋɡwɪʃt/", "m": "杰出的；有尊严的" },
+    { "pos": "n.", "w": "distinction", "p": "/dɪˈstɪŋkʃn/", "m": "区别；卓越" },
+    { "pos": "adj.", "w": "distinct", "p": "/dɪˈstɪŋkt/", "m": "明显的；不同的" },
+    { "pos": "adj.", "w": "distinctive", "p": "/dɪˈstɪŋktɪv/", "m": "独特的；有辨识度的" },
+    { "pos": "adj.", "w": "indistinguishable", "p": "/ˌɪndɪˈstɪŋɡwɪʃəbl/", "m": "难以分辨的" },
+    { "pos": "v.", "w": "extinguish", "p": "/ɪkˈstɪŋɡwɪʃ/", "m": "熄灭；扑灭" },
+    { "pos": "n.", "w": "instinct", "p": "/ˈɪnstɪŋkt/", "m": "本能；直觉" }
+  ],
+  "scene": {
+    "main": "她一手一片叶子举到眼前，叶脉一疏一密——哪片是哪株，看清了：区分",
+    "sub": "dis-（分开）+ stingu（记号）→ 给两样东西各做记号分开：辨别。",
+    "template": "distinguish",
+    "labels": ["对照", "辨出"]
+  },
+  "collocations": [
+    { "pattern": "distinguish A from B", "meaning": "把 A 与 B 区分开" },
+    { "pattern": "distinguish between A and B", "meaning": "分辨 A 与 B" },
+    { "pattern": "distinguish oneself", "meaning": "使自己出众" },
+    { "pattern": "a fine distinction", "meaning": "细微的区别" },
+    { "pattern": "be distinguished for", "meaning": "因…而著名" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "Children learn to {{w}} left from right at an early age.",
+      "cn": "孩子在很小的时候就学会分辨左右。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "It is hard to {{w}} between the two brands.",
+      "cn": "很难分辨这两个品牌。"
+    },
+    {
+      "src": "2018 六级 · 翻译",
+      "en": "He {{w}}ed himself in the national competition.",
+      "cn": "他在全国比赛中表现突出。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "The two theories are hard to {{w}}.",
+      "cn": "这两种理论很难区分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "distinguish A from B，介词用 from，不用 with。",
+      "wrong": "distinguish fact with opinion",
+      "right": "distinguish fact from opinion"
+    },
+    {
+      "tip": "词性",
+      "text": "形容词是 distinct（不同的）/ distinctive（独特的），不是 distinguish。",
+      "wrong": "a distinguish feature",
+      "right": "a distinctive feature"
+    },
+    {
+      "tip": "拼写",
+      "text": "中间是 -stingu-，别把 u 漏掉。",
+      "wrong": "distingish",
+      "right": "distinguish"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["distinguish", "辨出两者的差别", "distinguish fact from opinion"],
+      ["differentiate", "强调使有区别、区别对待", "differentiate between the two"],
+      ["discriminate", "区别；歧视（贬义常用）", "discriminate against"],
+      ["tell apart", "口语：分得清", "hard to tell them apart"],
+      ["identify", "认出是什么、找出身份", "identify the cause"],
+      ["recognize", "认得出（以前见过）", "recognize her voice"]
+    ],
+    "chant": "辨出差别 distinguish，区别对待 differentiate，认出是谁 identify，认得出 recognize。"
+  },
+  "fills": [
+    { "sentence": "Can you ___ a diamond from glass?", "answer": "distinguish", "hint": "distinguish A from B" },
+    { "sentence": "Each region has its own ___ style.", "answer": "distinctive", "hint": "独特的（形容词）" },
+    { "sentence": "There is a clear ___ between the two words.", "answer": "distinction", "hint": "名词：区别" },
+    { "sentence": "Please ___ the candle before you leave.", "answer": "extinguish", "hint": "熄灭" },
+    { "sentence": "Birds build nests by ___.", "answer": "instinct", "hint": "本能" }
+  ],
+  "review": [
+    "说出 distinguish 的 3 个搭配",
+    "区分 distinguish / differentiate / identify",
+    "默写 stingu 词族 6 个词",
+    "遮住释义，复述两片叶子的画面"
+  ],
+  "writeSample": "Good readers distinguish fact from opinion."
+}

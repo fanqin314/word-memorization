@@ -1,0 +1,117 @@
+{
+  "word": "illustrate",
+  "ipaUK": "ˈɪləstreɪt",
+  "ipaUS": "ˈɪləstreɪt",
+  "pos": "v.",
+  "gloss": "说明 · 举例 · 加插图",
+  "skin": {
+    "name": "课堂杏黄",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F5F1E4", "paper2": "#E6DEC8",
+      "accent": "#B0821F", "accentSoft": "#F1E3C2",
+      "c2": "#4E7A6A", "c2Soft": "#DAE7DE",
+      "c3": "#A05B4A", "c3Soft": "#EFDCD3",
+      "ink": "#26221A", "deep": "#3A3020"
+    }
+  },
+  "root": {
+    "stem": "il-（使）+ lustr（光）",
+    "origin": "拉丁语 illustrare＝in(使) + lustrare(照亮)，本义「照亮」",
+    "sense": "把光打到道理上 → 让人看清 → 说明、例证"
+  },
+  "family": [
+    { "pos": "v.", "w": "illustrate", "p": "/ˈɪləstreɪt/", "m": "说明；举例；加插图" },
+    { "pos": "n.", "w": "illustration", "p": "/ˌɪləˈstreɪʃn/", "m": "插图；例证" },
+    { "pos": "n.", "w": "illustrator", "p": "/ˈɪləstreɪtə(r)/", "m": "插画师" },
+    { "pos": "adj.", "w": "illustrative", "p": "/ɪˈlʌstrətɪv/", "m": "说明性的；作例证的" },
+    { "pos": "adj.", "w": "illustrious", "p": "/ɪˈlʌstriəs/", "m": "辉煌的；著名的" },
+    { "pos": "v.", "w": "illuminate", "p": "/ɪˈluːmɪneɪt/", "m": "照亮；阐明" },
+    { "pos": "n.", "w": "luster", "p": "/ˈlʌstə(r)/", "m": "光泽；光彩" },
+    { "pos": "adj.", "w": "translucent", "p": "/trænsˈluːsnt/", "m": "半透明的（透光）" }
+  ],
+  "scene": {
+    "main": "她把水依次倒进三只装着沙、土和豆子的杯子，孩子围着桌边看——不用多讲，一眼就懂：说明",
+    "sub": "il-（使）+ lustr（光）→ 给道理打上光：用图或例子把它讲清楚。",
+    "template": "illustrate",
+    "labels": ["演示", "讲清"]
+  },
+  "collocations": [
+    { "pattern": "illustrate a point", "meaning": "说明一个观点" },
+    { "pattern": "illustrate with examples", "meaning": "举例说明" },
+    { "pattern": "as illustrated above", "meaning": "如上图所示" },
+    { "pattern": "a vivid illustration of", "meaning": "…的生动例证" },
+    { "pattern": "for illustration", "meaning": "用作例证" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "The teacher {{w}}d the rule with a simple example.",
+      "cn": "老师用一个简单的例子说明了这条规则。"
+    },
+    {
+      "src": "2021 四级 · 写作",
+      "en": "The chart {{w}}s the changes in family income.",
+      "cn": "这张图说明了家庭收入的变化。"
+    },
+    {
+      "src": "2018 六级 · 翻译",
+      "en": "This story is a good {{w}}ion of the team spirit.",
+      "cn": "这个故事是团队精神的生动例证。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "As {{w}}d above, the trend is quite clear.",
+      "cn": "如上所示，趋势相当明显。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "illustrate 是动词，名词要用 illustration，别把动词当名词。",
+      "wrong": "This is a good illustrate.",
+      "right": "This is a good illustration."
+    },
+    {
+      "tip": "搭配",
+      "text": "「用…来说明」是 illustrate sth with sth，不用 by。",
+      "wrong": "He illustrated it by an example.",
+      "right": "He illustrated it with an example."
+    },
+    {
+      "tip": "拼写",
+      "text": "illustrate 有两个 l：开头 il- 一个，词干 illustr- 一个。",
+      "wrong": "ilustrate",
+      "right": "illustrate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["illustrate", "用图或例子把抽象道理讲明白", "illustrate a point"],
+      ["explain", "解释原因和道理，最通用", "explain why it happened"],
+      ["demonstrate", "当场演示操作，或用证据证明", "demonstrate the method"],
+      ["exemplify", "作为…的典型例子", "exemplify the trend"],
+      ["depict", "描绘画面内容", "depict a winter scene"],
+      ["clarify", "澄清，消除误解", "clarify the rule"]
+    ],
+    "chant": "举例讲明 illustrate，解释缘由 explain，当场演示 demonstrate，刻画画面 depict。"
+  },
+  "fills": [
+    { "sentence": "Let me ___ this with a picture.", "answer": "illustrate", "hint": "illustrate sth with sth" },
+    { "sentence": "The book has fifty colour ___.", "answer": "illustrations", "hint": "名词：插图" },
+    { "sentence": "The teacher ___ how to use the tool.", "answer": "demonstrated", "hint": "当场演示" },
+    { "sentence": "The painting ___ a winter morning.", "answer": "depicts", "hint": "描绘画面" },
+    { "sentence": "Could you ___ what you mean?", "answer": "clarify", "hint": "澄清一下" }
+  ],
+  "review": [
+    "说出 illustrate 的 3 个搭配",
+    "区分 illustrate / demonstrate / depict",
+    "默写 lustr(光) 词族 6 个词",
+    "遮住释义，复述三只杯子演示的画面"
+  ],
+  "writeSample": "The chart illustrates how family spending has changed."
+}

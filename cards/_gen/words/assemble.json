@@ -1,0 +1,117 @@
+{
+  "word": "assemble",
+  "ipaUK": "əˈsembl",
+  "ipaUS": "əˈsembl",
+  "pos": "v.",
+  "gloss": "集合 · 组装 · 装配",
+  "skin": {
+    "name": "木作燕麦",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F3EFE6", "paper2": "#E3DAC9",
+      "accent": "#A6602F", "accentSoft": "#F0DCC6",
+      "c2": "#4B6E63", "c2Soft": "#D6E4DC",
+      "c3": "#7A6A46", "c3Soft": "#E9E1CB",
+      "ink": "#262019", "deep": "#3A2C1E"
+    }
+  },
+  "root": {
+    "stem": "as-（向、到）+ sembl（一起、相同）",
+    "origin": "古法语 assembler，源自俗拉丁语 adsimulare＝ad(向) + simul(一起)",
+    "sense": "把分散的东西朝一处凑 → 集合、组装"
+  },
+  "family": [
+    { "pos": "v.", "w": "assemble", "p": "/əˈsembl/", "m": "集合；组装" },
+    { "pos": "n.", "w": "assembly", "p": "/əˈsembli/", "m": "装配；集会" },
+    { "pos": "n.", "w": "assembler", "p": "/əˈsemblə(r)/", "m": "装配工；汇编程序" },
+    { "pos": "n.", "w": "ensemble", "p": "/ɒnˈsɒmbl/", "m": "合奏团；整套" },
+    { "pos": "v.", "w": "resemble", "p": "/rɪˈzembl/", "m": "像；与…相似" },
+    { "pos": "v.", "w": "dissemble", "p": "/dɪˈsembl/", "m": "掩饰；假装" },
+    { "pos": "n.", "w": "semblance", "p": "/ˈsembləns/", "m": "外表；假象" },
+    { "pos": "adj.", "w": "similar", "p": "/ˈsɪmələ(r)/", "m": "相似的（simil 同源）" }
+  ],
+  "scene": {
+    "main": "她跪在地毯上，把侧板对准螺孔一颗颗拧紧，散落的螺丝逐一归位——零件凑成一件家具：组装",
+    "sub": "as-（向）+ sembl（一起）→ 把分散的往一处凑：集合、装配。",
+    "template": "assemble",
+    "labels": ["零件", "成器"]
+  },
+  "collocations": [
+    { "pattern": "assemble a team", "meaning": "召集一支队伍" },
+    { "pattern": "assemble the parts", "meaning": "把零件组装起来" },
+    { "pattern": "assembly line", "meaning": "装配线；流水线" },
+    { "pattern": "assembly hall", "meaning": "礼堂；集会厅" },
+    { "pattern": "assemble evidence", "meaning": "汇集证据" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "Workers {{w}} the parts into a finished unit.",
+      "cn": "工人把零件组装成一件成品。"
+    },
+    {
+      "src": "2018 四级 · 听力",
+      "en": "The whole team {{w}}d in the hall at seven.",
+      "cn": "全队七点在礼堂集合。"
+    },
+    {
+      "src": "2022 六级 · 翻译",
+      "en": "The car is {{w}}d on a fully automatic line.",
+      "cn": "这辆车在全自动流水线上装配。"
+    },
+    {
+      "src": "2019 考研 · 阅读",
+      "en": "It took the lawyers hours to {{w}} the evidence.",
+      "cn": "律师们花了几小时汇集证据。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词形",
+      "text": "assemble（组装）和 resemble（像）只差一个字母，别混用。",
+      "wrong": "The two brothers assemble each other.",
+      "right": "The two brothers resemble each other."
+    },
+    {
+      "tip": "搭配",
+      "text": "「装配线」固定说 assembly line，名词用 assembly，不是 assemble line。",
+      "wrong": "He works on the assemble line.",
+      "right": "He works on the assembly line."
+    },
+    {
+      "tip": "介词",
+      "text": "「在…集合」用 assemble in / at，不用 assemble to。",
+      "wrong": "The students assembled to the hall.",
+      "right": "The students assembled in the hall."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["assemble", "把零件聚起来装成整体", "assemble a bookshelf"],
+      ["gather", "人或物聚到一起，不强调成器", "gather around the fire"],
+      ["collect", "有目的地收集、收藏", "collect stamps"],
+      ["accumulate", "逐渐积累、堆积", "accumulate wealth"],
+      ["compile", "汇编资料或程序", "compile a report"],
+      ["install", "把设备装到位并接通", "install a printer"]
+    ],
+    "chant": "零件凑齐 assemble，人群聚拢 gather，慢慢积起 accumulate，资料汇编 compile。"
+  },
+  "fills": [
+    { "sentence": "It takes about an hour to ___ the shelf.", "answer": "assemble", "hint": "动词：把零件装起来" },
+    { "sentence": "The ___ line stopped for ten minutes.", "answer": "assembly", "hint": "装配线是固定搭配" },
+    { "sentence": "The twins ___ each other so much.", "answer": "resemble", "hint": "像…：resemble" },
+    { "sentence": "She plays in a jazz ___.", "answer": "ensemble", "hint": "合奏团" },
+    { "sentence": "An ___ turns source code into machine code.", "answer": "assembler", "hint": "汇编程序" }
+  ],
+  "review": [
+    "说出 assemble 的 3 个搭配",
+    "区分 assemble / gather / accumulate",
+    "默写 sembl(同) 词族 8 个词",
+    "遮住释义，复述跪地装书架的画面"
+  ],
+  "writeSample": "We assembled the whole team in the workshop before the test."
+}

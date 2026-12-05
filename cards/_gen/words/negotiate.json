@@ -1,0 +1,117 @@
+{
+  "word": "negotiate",
+  "ipaUK": "nɪˈɡəʊʃieɪt",
+  "ipaUS": "nɪˈɡoʊʃieɪt",
+  "pos": "v.",
+  "gloss": "谈判 · 协商 · 谈成",
+  "skin": {
+    "name": "会议赭褐",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F4EFE8", "paper2": "#E5DCCC",
+      "accent": "#9A5B3C", "accentSoft": "#EFD9C9",
+      "c2": "#46685C", "c2Soft": "#D6E3DC",
+      "c3": "#A0803E", "c3Soft": "#EFE3C6",
+      "ink": "#241F1B", "deep": "#33261D"
+    }
+  },
+  "root": {
+    "stem": "neg-（否定）+ oti（闲暇）+ -ate",
+    "origin": "拉丁语 negotium＝nec(不) + otium(闲暇)＝「没空闲」，即事务；negotiari＝做交易、办交涉",
+    "sense": "办正经事务 → 为条件来回交涉 → 谈判"
+  },
+  "family": [
+    { "pos": "v.", "w": "negotiate", "p": "/nɪˈɡəʊʃieɪt/", "m": "谈判；协商；谈成" },
+    { "pos": "n.", "w": "negotiation", "p": "/nɪˌɡəʊʃiˈeɪʃn/", "m": "谈判；协商" },
+    { "pos": "n.", "w": "negotiator", "p": "/nɪˈɡəʊʃieɪtə(r)/", "m": "谈判者" },
+    { "pos": "adj.", "w": "negotiable", "p": "/nɪˈɡəʊʃiəbl/", "m": "可协商的；可兑现的" },
+    { "pos": "v.", "w": "renegotiate", "p": "/ˌriːnɪˈɡəʊʃieɪt/", "m": "重新谈判" },
+    { "pos": "adj.", "w": "non-negotiable", "p": "/ˌnɒnnɪˈɡəʊʃiəbl/", "m": "不可谈判的；没商量余地" },
+    { "pos": "n.", "w": "mediator", "p": "/ˈmiːdieɪtə(r)/", "m": "调解人（居中撮合）" },
+    { "pos": "v.", "w": "bargain", "p": "/ˈbɑːɡən/", "m": "讨价还价" }
+  ],
+  "scene": {
+    "main": "两人隔着木桌对坐，中间摊着报价单和计算器，手指在桌面上来回比划——一条条往下谈：谈判",
+    "sub": "拉丁语「没空闲」→ 办正事、做交易：为条件来回交涉，就是谈判。",
+    "template": "negotiate",
+    "labels": ["开条件", "谈成"]
+  },
+  "collocations": [
+    { "pattern": "negotiate a deal", "meaning": "谈成一笔交易" },
+    { "pattern": "negotiate with sb", "meaning": "与某人谈判" },
+    { "pattern": "negotiate on sth", "meaning": "就某事进行协商" },
+    { "pattern": "enter into negotiations", "meaning": "开始谈判" },
+    { "pattern": "a negotiating team", "meaning": "谈判小组" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "The two sides are trying to {{w}} a new contract.",
+      "cn": "双方正努力谈成一份新合同。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "We are {{w}}ing with the supplier over the price.",
+      "cn": "我们正就价格与供应商谈判。"
+    },
+    {
+      "src": "2018 六级 · 翻译",
+      "en": "After months of {{w}}ion, they reached an agreement.",
+      "cn": "经过数月谈判，他们达成了协议。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "The company refused to {{w}} with the workers.",
+      "cn": "公司拒绝与工人谈判。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「与某人谈判」是 negotiate with sb，不用 to。",
+      "wrong": "We negotiated to the supplier.",
+      "right": "We negotiated with the supplier."
+    },
+    {
+      "tip": "词性",
+      "text": "名词是 negotiation，别把动词直接当名词用。",
+      "wrong": "They entered into a negotiate.",
+      "right": "They entered into a negotiation."
+    },
+    {
+      "tip": "拼写",
+      "text": "中间是 -tiat-，别写成 -ciat-；过去式 negotiated 不双写 t。",
+      "wrong": "negociated",
+      "right": "negotiated"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["negotiate", "为达成协议来回谈条件", "negotiate a deal"],
+      ["bargain", "讨价还价，强调把价压下来", "bargain over the price"],
+      ["consult", "向人请教、征求意见", "consult a lawyer"],
+      ["discuss", "讨论，不一定求结果", "discuss the plan"],
+      ["mediate", "居间调解，第三方撮合", "mediate between the two sides"],
+      ["compromise", "妥协，各让一步", "reach a compromise"]
+    ],
+    "chant": "双方谈条件 negotiate，讨价还价 bargain，居间调停 mediate，各让一步 compromise。"
+  },
+  "fills": [
+    { "sentence": "They agreed to ___ a new contract.", "answer": "negotiate", "hint": "动词原形" },
+    { "sentence": "The ___ lasted three days.", "answer": "negotiation", "hint": "名词：谈判" },
+    { "sentence": "She is a skilled ___.", "answer": "negotiator", "hint": "谈判者" },
+    { "sentence": "The price is still ___.", "answer": "negotiable", "hint": "可协商的" },
+    { "sentence": "He tried to ___ between the two sides.", "answer": "mediate", "hint": "居间调解" }
+  ],
+  "review": [
+    "说出 negotiate 的 3 个搭配",
+    "区分 negotiate / bargain / mediate",
+    "默写 negoti 词族 5 个词",
+    "遮住释义，复述隔桌对谈的画面"
+  ],
+  "writeSample": "We negotiated a better price with the supplier."
+}

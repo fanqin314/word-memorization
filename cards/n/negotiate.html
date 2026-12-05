@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>negotiate · 谈判 · 协商 · 谈成</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   negotiate —— 由 _gen/build.js 生成（theme: skin:会议赭褐）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：会议赭褐 —— hero:paper / font:sans / motif:blueprint */
+:root{
+  --paper:#F4EFE8;
+  --paper-2:#E5DCCC;
+  --cb-accent:#9A5B3C;
+  --cb-accent-soft:#EFD9C9;
+  --cb-2:#46685C;
+  --cb-2-soft:#D6E3DC;
+  --cb-3:#A0803E;
+  --cb-3-soft:#EFE3C6;
+  --ink:#241F1B;
+  --deep:#33261D;
+  --cb-deep:#33261D;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:92px;
+  --word-size-sm:44px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(154,91,60,0.05) 0 2px,transparent 2px 12px),#F4EFE8;
+  --hero-ink:#241F1B;
+  --hero-word:#241F1B;
+  --word-shadow:#9A5B3C;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#9A5B3C;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#241F1B;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(36,31,27,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(36,31,27,0.05) 1px,transparent 1px),linear-gradient(rgba(154,91,60,0.1) 1px,transparent 1px),linear-gradient(90deg,rgba(154,91,60,0.1) 1px,transparent 1px);background-size:24px 24px,24px 24px,120px 120px,120px 120px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.ng-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.hero-negotiate{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-negotiate svg{position:absolute;left:0;right:0;bottom:4px;width:100%;height:auto;opacity:.9;}
+.hero-negotiate .ng-table{fill:none;stroke:currentColor;stroke-width:1.4;opacity:.22;}
+.hero-negotiate .ng-seat{fill:var(--cb-3-soft);fill-opacity:.5;stroke:var(--cb-3);stroke-width:1.8;opacity:.7;}
+.hero-negotiate .ng-body{fill:var(--cb-accent-soft);fill-opacity:.85;stroke:var(--cb-accent);stroke-width:2.4;}
+.hero-negotiate .ng-body.b{fill:var(--cb-2-soft);stroke:var(--cb-2);}
+.hero-negotiate .ng-doc{fill:#FFFDF6;fill-opacity:.55;stroke:currentColor;stroke-width:1.4;opacity:.35;}
+.hero-negotiate .ng-line{fill:none;stroke:var(--cb-3);stroke-width:1.2;opacity:.45;}
+.hero-negotiate .ng-swap{fill:none;stroke:var(--cb-accent);stroke-width:1.8;stroke-dasharray:5 7;opacity:.6;animation:ngSwap 4.6s linear infinite;}
+.hero-negotiate .ng-head{fill:var(--cb-accent);fill-opacity:.75;}
+.hero-negotiate .ng-head.b{fill:var(--cb-2);}
+@keyframes ngSwap{to{stroke-dashoffset:-48;}}
+/* —— 专属字母动画：先右后左摆一摆，谈拢才落定 —— */
+.word-anim .letter{opacity:0;animation:ngBargain 1.15s cubic-bezier(.3,.85,.35,1) forwards;}
+.word-anim .l1{animation-delay:.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:.18s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:.25s;color:var(--ink);}
+.word-anim .l5{animation-delay:.32s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:.39s;color:var(--ink);}
+.word-anim .l7{animation-delay:.46s;color:var(--cb-accent);}
+.word-anim .l8{animation-delay:.53s;color:var(--ink);}
+.word-anim .l9{animation-delay:.60s;color:var(--cb-2);}
+@keyframes ngBargain{0%{opacity:0;transform:translateX(16px) scale(.9);filter:blur(4px);}32%{opacity:1;filter:blur(0);transform:translateX(-10px) scale(1.02);}58%{transform:translateX(6px) scale(1);}80%{transform:translateX(-2px);}100%{opacity:1;transform:translateX(0) scale(1);}}
+@media (max-width:640px){.hero-negotiate svg{width:150%;bottom:2px;}}
+@media (prefers-reduced-motion:reduce){.hero-negotiate *{animation:none!important;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="negotiate">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="ng-band" aria-hidden="true"></div>
+    <div class="hero-negotiate" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="ng-body">
+          <circle cx="106" cy="84" r="14"/>
+          <path d="M86 170v-44q0-18 20-18t20 18v44"/>
+          <path d="M126 130l20 12"/>
+        </g>
+        <g class="ng-body b">
+          <circle cx="792" cy="86" r="14"/>
+          <path d="M772 170v-42q0-18 20-18t20 18v42"/>
+          <path d="M816 116q12-6 12-18"/>
+        </g>
+        <path class="ng-table" d="M0 186H900" style="stroke-width:2.8;opacity:.46"/>
+        <g class="ng-doc"><rect x="150" y="152" width="88" height="34" rx="3"/><path d="M194 152v34" style="stroke:currentColor;stroke-width:1.6;opacity:.25"/></g>
+        <g class="ng-line"><path d="M160 164h24M160 172h30M160 180h16M204 164h24M204 172h26M204 180h14"/></g>
+        <g class="ng-doc"><rect x="626" y="154" width="70" height="32" rx="3"/></g>
+        <g class="ng-line"><path d="M634 162h36M634 170h12M652 170h12M670 170h16M634 178h36"/></g>
+        <path class="ng-table" d="M0 196H900" style="opacity:.12"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="negotiate"><span class="letter l1">n</span><span class="letter l2">e</span><span class="letter l3">g</span><span class="letter l4">o</span><span class="letter l5">t</span><span class="letter l6">i</span><span class="letter l7">a</span><span class="letter l8">t</span><span class="letter l9">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /nɪˈɡəʊʃieɪt/ &nbsp;·&nbsp; 美 /nɪˈɡoʊʃieɪt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">negotiate &nbsp; 谈判 · 协商 · 谈成</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">neg-（否定）+ oti（闲暇）+ -ate</span>（拉丁语 negotium＝nec(不) + otium(闲暇)＝「没空闲」，即事务；negotiari＝做交易、办交涉）&nbsp;→&nbsp; "办正经事务 → 为条件来回交涉 → 谈判" → <b>谈判</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">negotiate</div><div class="p">/nɪˈɡəʊʃieɪt/</div><div class="m">谈判；协商；谈成</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">negotiation</div><div class="p">/nɪˌɡəʊʃiˈeɪʃn/</div><div class="m">谈判；协商</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">negotiator</div><div class="p">/nɪˈɡəʊʃieɪtə(r)/</div><div class="m">谈判者</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">negotiable</div><div class="p">/nɪˈɡəʊʃiəbl/</div><div class="m">可协商的；可兑现的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">renegotiate</div><div class="p">/ˌriːnɪˈɡəʊʃieɪt/</div><div class="m">重新谈判</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">non-negotiable</div><div class="p">/ˌnɒnnɪˈɡəʊʃiəbl/</div><div class="m">不可谈判的；没商量余地</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">mediator</div><div class="p">/ˈmiːdieɪtə(r)/</div><div class="m">调解人（居中撮合）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">bargain</div><div class="p">/ˈbɑːɡən/</div><div class="m">讨价还价</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">negotiate</span> = 两人隔着木桌对坐，中间摊着报价单和计算器，手指在桌面上来回比划——一条条往下谈：谈判。</p>
+          <p class="ic-sub">拉丁语「没空闲」→ 办正事、做交易：为条件来回交涉，就是谈判。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/negotiate.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">negotiate a deal</div><div class="meaning">谈成一笔交易</div></div>
+        <div class="collo"><div class="pattern">negotiate with sb</div><div class="meaning">与某人谈判</div></div>
+        <div class="collo"><div class="pattern">negotiate on sth</div><div class="meaning">就某事进行协商</div></div>
+        <div class="collo"><div class="pattern">enter into negotiations</div><div class="meaning">开始谈判</div></div>
+        <div class="collo"><div class="pattern">a negotiating team</div><div class="meaning">谈判小组</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2019 四级 · 阅读</div>
+          <p class="en">The two sides are trying to <em class="hl">negotiate</em> a new contract.</p>
+          <p class="cn">双方正努力谈成一份新合同。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 四级 · 听力</div>
+          <p class="en">We are <em class="hl">negotiate</em>ing with the supplier over the price.</p>
+          <p class="cn">我们正就价格与供应商谈判。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 六级 · 翻译</div>
+          <p class="en">After months of <em class="hl">negotiate</em>ion, they reached an agreement.</p>
+          <p class="cn">经过数月谈判，他们达成了协议。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 考研 · 阅读</div>
+          <p class="en">The company refused to <em class="hl">negotiate</em> with the workers.</p>
+          <p class="cn">公司拒绝与工人谈判。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">介词</span>
+          「与某人谈判」是 negotiate with sb，不用 to。<br>
+          <span class="wrong">We negotiated to the supplier.</span> → <span class="right">We negotiated with the supplier.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          名词是 negotiation，别把动词直接当名词用。<br>
+          <span class="wrong">They entered into a negotiate.</span> → <span class="right">They entered into a negotiation.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          中间是 -tiat-，别写成 -ciat-；过去式 negotiated 不双写 t。<br>
+          <span class="wrong">negociated</span> → <span class="right">negotiated</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>negotiate</td><td>为达成协议来回谈条件</td><td class="chant">negotiate a deal</td></tr>
+          <tr><td>bargain</td><td>讨价还价，强调把价压下来</td><td class="chant">bargain over the price</td></tr>
+          <tr><td>consult</td><td>向人请教、征求意见</td><td class="chant">consult a lawyer</td></tr>
+          <tr><td>discuss</td><td>讨论，不一定求结果</td><td class="chant">discuss the plan</td></tr>
+          <tr><td>mediate</td><td>居间调解，第三方撮合</td><td class="chant">mediate between the two sides</td></tr>
+          <tr><td>compromise</td><td>妥协，各让一步</td><td class="chant">reach a compromise</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：双方谈条件 negotiate，讨价还价 bargain，居间调停 mediate，各让一步 compromise。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">They agreed to <span class="first-letter">n</span><span class="blank" onclick="this.classList.toggle('revealed')">egotiate</span> a new contract.</p>
+          <p class="fill-hint">提示：<b>动词原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The <span class="first-letter">n</span><span class="blank" onclick="this.classList.toggle('revealed')">egotiation</span> lasted three days.</p>
+          <p class="fill-hint">提示：<b>名词：谈判</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She is a skilled <span class="first-letter">n</span><span class="blank" onclick="this.classList.toggle('revealed')">egotiator</span>.</p>
+          <p class="fill-hint">提示：<b>谈判者</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The price is still <span class="first-letter">n</span><span class="blank" onclick="this.classList.toggle('revealed')">egotiable</span>.</p>
+          <p class="fill-hint">提示：<b>可协商的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He tried to <span class="first-letter">m</span><span class="blank" onclick="this.classList.toggle('revealed')">ediate</span> between the two sides.</p>
+          <p class="fill-hint">提示：<b>居间调解</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>negotiate</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="We negotiated a better price with the supplier."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 negotiate 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 negotiate / bargain / mediate</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 negoti 词族 5 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述隔桌对谈的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>
