@@ -42,9 +42,8 @@ module.exports = {
         </g>
         <path class="ad-spout" d="M110 89l9-6"/>
         <path class="ad-pour" d="M114 88q10 16 8 34"/>
-        <ellipse class="ad-pool" cx="150" cy="180" rx="70" ry="10"/>
-        <ellipse class="ad-pool2" cx="150" cy="180" rx="50" ry="6.5"/>
-        <ellipse class="ad-pool2" cx="150" cy="180" rx="34" ry="4"/>
+        <ellipse class="ad-pool" cx="148" cy="182" rx="66" ry="7.5"/>
+        <ellipse class="ad-pool2" cx="140" cy="181" rx="34" ry="3.6"/>
         <ellipse class="ad-ripple" cx="152" cy="180" rx="40" ry="5.5"/>
         <ellipse class="ad-ripple b" cx="152" cy="180" rx="52" ry="7"/>
         <circle class="ad-drop" cx="120" cy="128" r="2"/>
