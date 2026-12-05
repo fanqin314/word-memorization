@@ -125,7 +125,10 @@ function ensureArtCss(word){
    其余词继续用手画的 SVG 意象，两边互不打扰 */
 const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate',
   'anticipate', 'comply', 'contrast', 'dilemma', 'emphasize', 'enable', 'evolve',
-  'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
+  'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo',
+  'about', 'accordingly', 'advance', 'ahead', 'anniversary', 'annual', 'approach',
+  'approve', 'assume', 'astronaut', 'comprise', 'conform', 'construct', 'consume',
+  'contradict', 'contrary', 'contribute', 'controversy']);
 /* AI 补画的词：和词光插画区分署名 */
 const ART_AI = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
   'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
