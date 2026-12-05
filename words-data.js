@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 14:11:25",
+    "generated":  "2026-12-05 14:26:48",
     "words":  [
                   {
                       "word":  "abandon",
@@ -51,7 +51,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "古英语 a-（在…周围） + būtan（外面） → \"在四周\" → 环绕 · 大约 · 关于",
-                      "scene":  "about = 两个人蹲在礁石边，捧着一枚贝壳聊起那片海，头顶的气泡里已经浮出一整片沙滩。",
+                      "scene":  "about = 两个人蹲在礁石边，捧着一枚贝壳聊起那片海——话题绕来绕去都围着它：关于。",
                       "q":  [
                                 {
                                     "q":  "The movie is \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the life of a scientist.",
@@ -632,7 +632,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "com-（拉丁语 com-，完全、一起）+ ply（拉丁语 plere，填满） → \"把要求完全填满\" → 遵守；服从；顺从",
-                      "scene":  "comply = 队伍里每个人都退回地上的白线后，穿制服的人抬起手示意，没人越线。",
+                      "scene":  "comply = 队伍里每个人退回地上的白线后，没人越线——线画在哪，脚就停在哪：遵守。",
                       "q":  [
                                 {
                                     "q":  "All staff must \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with the safety rules.",
@@ -749,7 +749,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "con-（拉丁语 con-，共同、一起）+ form（拉丁语 forma，形状、模子） → \"使形状共同\" → 遵守；符合；使一致",
-                      "scene":  "conform = 几个人在门口戴上一样的安全帽和护目镜，一个接一个走进车间。",
+                      "scene":  "conform = 几个人在门口戴上一样的安全帽和护目镜，一个接一个进车间——人人取同一个样子：符合、一致。",
                       "q":  [
                                 {
                                     "q":  "All new products must \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the safety standards.",
@@ -1257,7 +1257,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "de-（去掉，解开） + velop（包裹） → \"解开包裹\" → 展开 → 发展 · 开发 · 逐渐形成",
-                      "scene":  "develop = 父亲扶着车座跟着跑，辅助轮已经卸在地上，孩子自己骑出去一截。",
+                      "scene":  "develop = 辅助轮卸在地上，孩子自己骑了出去——从扶着到放手，本事一点点长出来：发展。",
                       "q":  [
                                 {
                                     "q":  "It takes time to \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a good habit.",
@@ -1530,7 +1530,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "en-（使）+ able（能够的） → \"使……能够\" → 使能够 · 使成为可能 · 启用",
-                      "scene":  "enable = 一只手把黄铜钥匙插进木门转开，门缝里漏出一线暖光照到石地上。",
+                      "scene":  "enable = 钥匙插进木门一转，门开了，光落在石地上——门一开，路就通了：使成为可能。",
                       "q":  [
                                 {
                                     "q":  "The scholarship \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her to study abroad.",
@@ -1803,7 +1803,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "e-（= ex-，向外） + volve（卷，转） → \"向外展开卷起的东西\" → 进化 · 演变 · 逐渐发展",
-                      "scene":  "evolve = 一条上扬的弧线上排着四个身影：鱼、撑起短腿的鱼、小蜥蜴、直立的小兽。",
+                      "scene":  "evolve = 同一条弧线上排着鱼、撑起短腿的鱼、小蜥蜴和直立的小兽——一代代往前变形：进化。",
                       "q":  [
                                 {
                                     "q":  "Birds are believed to have \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from dinosaurs.",
@@ -3119,7 +3119,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "re-（重新，再） + form（形式，形状 · 拉丁语 forma） → \"重新赋予形式\" → 改革 · 改良 · 重塑",
-                      "scene":  "reform = 大厅里排起长队，她站出来把人一队队分到窗口，秩序慢慢理顺。",
+                      "scene":  "reform = 大厅里排起长队，她把人一队队分到窗口，秩序慢慢理顺——把乱掉的样子重做一遍：改革。",
                       "q":  [
                                 {
                                     "q":  "The new government promised to \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the tax system.",
@@ -3738,7 +3738,7 @@ window.WORDS_DATA = {
                                     "un"
                                 ],
                       "morph":  "拉丁语 unus（一） + -ion（名词后缀） → \"成为一体的状态\" → 联盟 · 工会 · 联合",
-                      "scene":  "union = 工人们和负责人围坐一桌，把安全帽和手套摊在桌上一块儿商量。",
+                      "scene":  "union = 工人们和负责人围坐一桌，安全帽和手套摊在桌上一起商量——各自的人结成一方：工会、联合。",
                       "q":  [
                                 {
                                     "q":  "The trade \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e called for a strike to protest the new policy.",
