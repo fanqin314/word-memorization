@@ -1,0 +1,115 @@
+{
+  "word": "social",
+  "ipaUK": "ˈsəʊʃl",
+  "ipaUS": "ˈsoʊʃl",
+  "pos": "adj.",
+  "gloss": "社会的 · 社交的",
+  "skin": {
+    "name": "邻里搭手",
+    "hero": "dark",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F5F2E8", "paper2": "#E5DECB",
+      "accent": "#7C5A9E", "accentSoft": "#E6DDF0",
+      "c2": "#4A6B4F", "c2Soft": "#DDE8DE",
+      "c3": "#A2603E", "c3Soft": "#F0DCD0",
+      "ink": "#1B1913", "deep": "#261F14"
+    }
+  },
+  "root": {
+    "stem": "soci-（同伴、结伴），拉丁 socius",
+    "origin": "拉丁 socius（同伴、盟友）+ -alis → socialis＝同伴之间的；societas 即「结成的团体」",
+    "sense": "人跟人结成伴 → 关于人与人相处的：社会的、社交的"
+  },
+  "family": [
+    { "pos": "n.", "w": "society", "p": "/səˈsaɪəti/", "m": "社会；社团" },
+    { "pos": "adj.", "w": "social", "p": "/ˈsəʊʃl/", "m": "社会的；社交的" },
+    { "pos": "adv.", "w": "socially", "p": "/ˈsəʊʃəli/", "m": "在社会上；在社交上" },
+    { "pos": "adj.", "w": "sociable", "p": "/ˈsəʊʃəbl/", "m": "好交际的；友善的" },
+    { "pos": "v.", "w": "socialize", "p": "/ˈsəʊʃəlaɪz/", "m": "社交；使社会化" },
+    { "pos": "n.", "w": "socialism", "p": "/ˈsəʊʃəlɪzəm/", "m": "社会主义" }
+  ],
+  "scene": {
+    "main": "院子里邻居们正一起收拾花圃：一个弯腰搬花盆，一个递工具，站着的那位顺口搭话，孩子蹲在旁边看——活是各干各的，话是彼此接的：社交的",
+    "sub": "socius（同伴）+ -alis → 人与人之间的：社会的、社交的。",
+    "template": "gears",
+    "labels": ["一边干活一边搭话"]
+  },
+  "collocations": [
+    { "pattern": "social media", "meaning": "社交媒体" },
+    { "pattern": "social problems", "meaning": "社会问题" },
+    { "pattern": "social skills", "meaning": "社交能力" },
+    { "pattern": "social status", "meaning": "社会地位" },
+    { "pattern": "social life", "meaning": "社交生活" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "{{w}} media has changed how young people make friends.",
+      "cn": "社交媒体改变了年轻人交朋友的方式。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Loneliness has become a serious {{w}} problem in big cities.",
+      "cn": "孤独已成为大城市里严重的社会问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Group work helps students develop {{w}} skills.",
+      "cn": "小组合作有助于学生培养社交能力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has a busy {{w}} life but few close friends.",
+      "cn": "他社交生活繁忙，但知心朋友很少。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "social 是形容词，society 是名词，不能说 a social 表示「一个社会」。",
+      "wrong": "We live in a modern social.",
+      "right": "We live in a modern society."
+    },
+    {
+      "tip": "形近",
+      "text": "sociable 是「人好相处、爱交际」，social 是「与社交／社会有关」。",
+      "wrong": "She is very social and makes friends easily.",
+      "right": "She is very sociable and makes friends easily."
+    },
+    {
+      "tip": "搭配",
+      "text": "「社交媒体」是 social media，media 不用复数形式。",
+      "wrong": "social medias",
+      "right": "social media"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["social", "（形）社会的、社交的", "social skills"],
+      ["sociable", "（形）爱交际的、好相处的", "a sociable neighbour"],
+      ["society", "（名）社会；社团", "modern society"],
+      ["societal", "（形）社会层面的（书面）", "societal change"],
+      ["socialist", "（名/形）社会主义者（的）", "a socialist country"],
+      ["public", "（形）公共的、公众的", "public transport"]
+    ],
+    "chant": "社会社交是 social，爱交朋友 sociable，社会本体 society，书面社会 societal，社会主义 socialist，公共大众 public。"
+  },
+  "fills": [
+    { "sentence": "Spending hours on ___ media harms sleep.", "answer": "social", "hint": "形容词：社交的" },
+    { "sentence": "Poverty is a ___ problem, not a personal one.", "answer": "social", "hint": "形容词：社会的" },
+    { "sentence": "He is a ___ man who talks to everyone.", "answer": "sociable", "hint": "形容词：好交际的" },
+    { "sentence": "We live in a rapidly changing ___.", "answer": "society", "hint": "名词：社会" },
+    { "sentence": "Children learn to ___ through play.", "answer": "socialize", "hint": "动词：社交" }
+  ],
+  "review": [
+    "说出 social 的 3 个固定搭配",
+    "区分 social / sociable / society",
+    "从 socius（同伴）推出 social 的本义",
+    "复述院子里邻居搭话干活的画面"
+  ],
+  "writeSample": "In the yard neighbours work the flower beds together: one hauls a pot, one hands over a trowel, one talks while standing—each doing his own job, all answering each other."
+}

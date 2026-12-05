@@ -1,0 +1,115 @@
+{
+  "word": "add",
+  "ipaUK": "æd",
+  "ipaUS": "æd",
+  "pos": "v.",
+  "gloss": "加 · 添加 · 补充说",
+  "skin": {
+    "name": "下锅再加一把",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 126,
+    "palette": {
+      "paper": "#F8F3E8", "paper2": "#E9E0CB",
+      "accent": "#B0563A", "accentSoft": "#F3DCD0",
+      "c2": "#4F6B50", "c2Soft": "#DDE8DE",
+      "c3": "#8A7038", "c3Soft": "#EDE4C9",
+      "ink": "#1E1913", "deep": "#2B2116"
+    }
+  },
+  "root": {
+    "stem": "add-（给上去），拉丁 addere",
+    "origin": "拉丁 ad-（向）+ dare（给）→ addere＝往上给、添上去",
+    "sense": "往已有的东西上再给一份 → 添加、加上；说话时往上添一句：补充说"
+  },
+  "family": [
+    { "pos": "v.", "w": "add", "p": "/æd/", "m": "添加；加上；补充说" },
+    { "pos": "n.", "w": "addition", "p": "/əˈdɪʃn/", "m": "增加；加法；增加物" },
+    { "pos": "adj.", "w": "additional", "p": "/əˈdɪʃənl/", "m": "额外的；附加的" },
+    { "pos": "adv.", "w": "additionally", "p": "/əˈdɪʃənəli/", "m": "此外；另外" },
+    { "pos": "n.", "w": "additive", "p": "/ˈædətɪv/", "m": "添加剂" },
+    { "pos": "adj.", "w": "added", "p": "/ˈædɪd/", "m": "附加的；额外的" }
+  ],
+  "scene": {
+    "main": "厨房里女子把切好的胡萝卜倒进已经咕嘟的锅里，旁边的碗还备着洋葱和香料，砧板上留着切痕——锅里本来就有东西，又添一把：添加",
+    "sub": "ad-（向）+ dare（给）→ 往已有的里再给：添加。",
+    "template": "gears",
+    "labels": ["再添一把"]
+  },
+  "collocations": [
+    { "pattern": "add sth to sth", "meaning": "把某物加到某物里" },
+    { "pattern": "add to", "meaning": "增加（某种感受、困难）" },
+    { "pattern": "add up", "meaning": "加起来；说得通" },
+    { "pattern": "add up to", "meaning": "总计达；意味着" },
+    { "pattern": "in addition (to)", "meaning": "此外；除……之外" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "{{w}} a little salt to the soup before serving.",
+      "cn": "上桌前往汤里加一点盐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bad weather only {{w}}ed to our difficulties.",
+      "cn": "糟糕的天气只是增加了我们的困难。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These small costs {{w}} up to a surprising sum.",
+      "cn": "这些小额花费加起来是笔惊人的数目。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She paused, then {{w}}ed that she might be late.",
+      "cn": "她顿了顿，又补充说自己可能会迟到。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「把 A 加到 B」是 add A to B；只说 add to 时意为「增加（难度、乐趣）」而不带宾语 A。",
+      "wrong": "Please add some sugar in the tea.",
+      "right": "Please add some sugar to the tea."
+    },
+    {
+      "tip": "短语",
+      "text": "add up to 是「总计达」，add up 是「加总、说得通」，两者不同。",
+      "wrong": "The bill added up 300 yuan.",
+      "right": "The bill added up to 300 yuan."
+    },
+    {
+      "tip": "拼写",
+      "text": "addition 有两个 d，additional 也是；别写成 adition。",
+      "wrong": "in adition to",
+      "right": "in addition to"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["add", "往已有的里再放一份", "add milk to coffee"],
+      ["increase", "使数量、程度变大", "increase prices"],
+      ["append", "（在文末）附加、增补", "append a note"],
+      ["attach", "附上、系上（文件、物件）", "attach a file"],
+      ["plus", "（介）加上；而且", "two plus three"],
+      ["total", "合计为（强调结果）", "totals 500 yuan"]
+    ],
+    "chant": "再添一份是 add，数量变大 increase，文末追加 append，附上文件 attach，介词加号用 plus，合计多少 total。"
+  },
+  "fills": [
+    { "sentence": "___ some water to the pot and boil again.", "answer": "Add", "hint": "动词：添加（句首大写）" },
+    { "sentence": "The rain only ___ed to their misery.", "answer": "add", "hint": "add to：增加" },
+    { "sentence": "All these numbers ___ up to exactly 100.", "answer": "add", "hint": "add up to：总计" },
+    { "sentence": "In ___ to English, she speaks French.", "answer": "addition", "hint": "固定搭配：in addition to" },
+    { "sentence": "There will be an ___ charge for delivery.", "answer": "additional", "hint": "形容词：额外的" }
+  ],
+  "review": [
+    "说出 add 的 3 个固定搭配",
+    "区分 add to / add up / add up to",
+    "从 ad-（向）+ dare（给）推出本义",
+    "复述往锅里倒胡萝卜的画面"
+  ],
+  "writeSample": "In the kitchen a woman tips chopped carrots into a pot already simmering; onions and spices wait in a bowl nearby, knife marks still on the board—something was already there, and in goes one more handful."
+}

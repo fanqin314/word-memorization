@@ -1,0 +1,115 @@
+{
+  "word": "create",
+  "ipaUK": "kriˈeɪt",
+  "ipaUS": "kriˈeɪt",
+  "pos": "v.",
+  "gloss": "创造 · 创作 · 引起",
+  "skin": {
+    "name": "捏土成形",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F7F2E7", "paper2": "#E8DFCB",
+      "accent": "#A85C3A", "accentSoft": "#F2DCD0",
+      "c2": "#4C6355", "c2Soft": "#DCE6DD",
+      "c3": "#7E6A9A", "c3Soft": "#E6DFEF",
+      "ink": "#1D1913", "deep": "#2A2116"
+    }
+  },
+  "root": {
+    "stem": "creat-（造出、生出），拉丁 creare",
+    "origin": "拉丁 creare（生育、造就），与 crescere（生长）同源，本义「让东西长出来」",
+    "sense": "让本不存在的东西长出来 → 创造、创作；引申为「造成（后果）」"
+  },
+  "family": [
+    { "pos": "v.", "w": "create", "p": "/kriˈeɪt/", "m": "创造；创作；引起" },
+    { "pos": "n.", "w": "creation", "p": "/kriˈeɪʃn/", "m": "创造；创作物；宇宙" },
+    { "pos": "n.", "w": "creator", "p": "/kriˈeɪtə/", "m": "创造者；创作者" },
+    { "pos": "adj.", "w": "creative", "p": "/kriˈeɪtɪv/", "m": "有创造力的" },
+    { "pos": "n.", "w": "creativity", "p": "/ˌkriːeɪˈtɪvəti/", "m": "创造力" },
+    { "pos": "n.", "w": "creature", "p": "/ˈkriːtʃə/", "m": "生物；（贬）家伙" }
+  ],
+  "scene": {
+    "main": "女孩坐在桌前把一团陶土捏成小动物，桌上摆着刻刀、木尺和两个捏坏的半成品，脚边散着泥屑——本来只是一团土：创作",
+    "sub": "creare（使生长）→ 让本没有的东西长出来：创造、创作。",
+    "template": "gears",
+    "labels": ["从一团土开始"]
+  },
+  "collocations": [
+    { "pattern": "create jobs", "meaning": "创造就业岗位" },
+    { "pattern": "create a problem", "meaning": "造成问题" },
+    { "pattern": "create an impression", "meaning": "给人留下印象" },
+    { "pattern": "creative thinking", "meaning": "创造性思维" },
+    { "pattern": "create awareness", "meaning": "唤起意识" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The new factory will {{w}} hundreds of jobs.",
+      "cn": "这家新工厂将创造数百个就业岗位。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Online shopping has {{w}}d fierce competition among small shops.",
+      "cn": "网购在小店之间造成了激烈竞争。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Schools should encourage students to think creatively.",
+      "cn": "学校应当鼓励学生进行创造性思考。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She creatively turned old boxes into shelves.",
+      "cn": "她很有创意地把旧箱子改成了书架。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "及物性",
+      "text": "create 是及物动词，后面必须带宾语。",
+      "wrong": "He likes to create in his free time.",
+      "right": "He likes to create new designs in his free time."
+    },
+    {
+      "tip": "词义",
+      "text": "create 的宾语可以是抽象后果（creating problems），不限于艺术品。",
+      "wrong": "The delay created him a lot of trouble.（语序错）",
+      "right": "The delay created a lot of trouble for him."
+    },
+    {
+      "tip": "拼写",
+      "text": "creative 是形容词，creativity 是名词，别混着写 creativeness（少见）。",
+      "wrong": "She has great creative.",
+      "right": "She has great creativity."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["create", "从无到有地造出（含抽象）", "create jobs"],
+      ["make", "制作、做出（最通用）", "make a cake"],
+      ["produce", "生产出（强调产量、成果）", "produce steel"],
+      ["invent", "发明（此前不存在的东西）", "invent the wheel"],
+      ["design", "设计（先有图纸）", "design a bridge"],
+      ["generate", "产生（能量、收益、想法）", "generate electricity"]
+    ],
+    "chant": "从无到有 create，随手做出用 make，批量产出 produce，前所未有 invent，先画图纸 design，产生能量 generate。"
+  },
+  "fills": [
+    { "sentence": "The project will ___ many jobs for local people.", "answer": "create", "hint": "动词：创造" },
+    { "sentence": "Her ___ of the garden took three years.", "answer": "creation", "hint": "名词：创作" },
+    { "sentence": "He is the ___ of this comic series.", "answer": "creator", "hint": "名词：创作者" },
+    { "sentence": "We need more ___ solutions, not old ones.", "answer": "creative", "hint": "形容词：有创造力的" },
+    { "sentence": "That strange ___ lives deep in the sea.", "answer": "creature", "hint": "名词：生物" }
+  ],
+  "review": [
+    "说出 create 的 3 个固定搭配",
+    "区分 create / invent / produce",
+    "从 creare（使生长）推出本义",
+    "复述女孩捏陶土的画面"
+  ],
+  "writeSample": "A girl at the table turns a lump of clay into a small animal; chisels, a wooden ruler and two failed pieces lie around her, clay dust on the floor—what began as a lump of earth."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "president",
+  "ipaUK": "ˈprezɪdənt",
+  "ipaUS": "ˈprezɪdənt",
+  "pos": "n.",
+  "gloss": "总统 · 主席 · 校长",
+  "skin": {
+    "name": "阶前检阅",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F2E9", "paper2": "#E3DECD",
+      "accent": "#7A3B3B", "accentSoft": "#EFD9D6",
+      "c2": "#3E5060", "c2Soft": "#DCE3E9",
+      "c3": "#8A7434", "c3Soft": "#EBE3C9",
+      "ink": "#1B1815", "deep": "#2A211B"
+    }
+  },
+  "root": {
+    "stem": "presid-（坐在前面），拉丁 praesidere",
+    "origin": "拉丁 prae-（在前）+ sedere（坐）→ praesidere＝坐在最前面主持；president 即「坐在前头的那位」",
+    "sense": "开会时坐在最前头、主持全场的人 → 总统、主席、校长（美式）"
+  },
+  "family": [
+    { "pos": "v.", "w": "preside", "p": "/prɪˈzaɪd/", "m": "主持（preside over）" },
+    { "pos": "n.", "w": "president", "p": "/ˈprezɪdənt/", "m": "总统；主席；校长" },
+    { "pos": "n.", "w": "presidency", "p": "/ˈprezɪdənsi/", "m": "总统职位；任期" },
+    { "pos": "adj.", "w": "presidential", "p": "/ˌprezɪˈdenʃl/", "m": "总统的；总统制的" },
+    { "pos": "n.", "w": "vice-president", "p": "/ˌvaɪs ˈprezɪdənt/", "m": "副总统；副总裁" },
+    { "pos": "n.", "w": "presidents", "p": "/ˈprezɪdənts/", "m": "历任总统（复数）" }
+  ],
+  "scene": {
+    "main": "台阶前仪仗队列成两排，一位穿深色礼服的人从门里走出来，两侧的人同时立正注目——走在最前、被众人看着的那一位：总统",
+    "sub": "prae-（前）+ sedere（坐）→ 坐在最前主持的人：总统、主席。",
+    "template": "gears",
+    "labels": ["走在最前"]
+  },
+  "collocations": [
+    { "pattern": "the president of sth", "meaning": "……的总统／主席／校长" },
+    { "pattern": "vice president", "meaning": "副总统；副总裁" },
+    { "pattern": "former president", "meaning": "前总统" },
+    { "pattern": "elect a president", "meaning": "选举总统" },
+    { "pattern": "presidential election", "meaning": "总统选举" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The {{w}} will address the nation tonight.",
+      "cn": "总统今晚将向全国发表讲话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was elected {{w}} of the students' union.",
+      "cn": "她当选为学生会主席。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the company announced a major reform.",
+      "cn": "公司总裁宣布了一项重大改革。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} of the university gave the opening speech.",
+      "cn": "大学校长致开幕辞。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "冠词",
+      "text": "头衔紧贴人名作同位语时不加冠词；单独指职位时加 the。",
+      "wrong": "The President Lincoln was shot in 1865.",
+      "right": "President Lincoln was shot in 1865."
+    },
+    {
+      "tip": "介词",
+      "text": "「某机构的主席」用 the president of，不用 the president in。",
+      "wrong": "the president in our club",
+      "right": "the president of our club"
+    },
+    {
+      "tip": "词义",
+      "text": "president 在美式英语里也指大学校长，别一律翻成「总统」。",
+      "wrong": "The president of Harvard is a politician.",
+      "right": "The president of Harvard is an academic."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["president", "共和国的元首；机构最高负责人", "the president of France"],
+      ["chairman", "（会议、董事会的）主席", "chairman of the board"],
+      ["principal", "（中小学）校长；主要当事人", "the school principal"],
+      ["headmaster", "（英式）中小学校长", "a strict headmaster"],
+      ["premier", "总理；首相", "the Chinese premier"],
+      ["chancellor", "（德、英）总理；大学名誉校长", "the Chancellor of Germany"]
+    ],
+    "chant": "元首总裁 president，董事会议 chairman，中小校长 principal，英式校长 headmaster，政府总理 premier，德国总理 chancellor。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the club opened the meeting.", "answer": "president", "hint": "名词：主席" },
+    { "sentence": "She will ___ over the ceremony tomorrow.", "answer": "preside", "hint": "动词：主持（preside over）" },
+    { "sentence": "His ___ lasted only one year.", "answer": "presidency", "hint": "名词：任期" },
+    { "sentence": "The ___ election drew worldwide attention.", "answer": "presidential", "hint": "形容词：总统的" },
+    { "sentence": "The ___ made no comment on the plan.", "answer": "president", "hint": "名词：总裁" }
+  ],
+  "review": [
+    "说出 president 的 3 个固定搭配",
+    "区分 president / chairman / principal",
+    "从 prae-（前）+ sedere（坐）推出本义",
+    "复述台阶前仪仗队立正的画面"
+  ],
+  "writeSample": "Two rows of guards line the steps; a figure in dark formal dress comes out of the door, and every head turns at once—the one who walks in front."
+}

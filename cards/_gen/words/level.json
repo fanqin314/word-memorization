@@ -1,0 +1,115 @@
+{
+  "word": "level",
+  "ipaUK": "ˈlevl",
+  "ipaUS": "ˈlevl",
+  "pos": "n. & adj. & v.",
+  "gloss": "水平 · 层次 · 平的",
+  "skin": {
+    "name": "桥下平水",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F4F2EA", "paper2": "#E1DFD2",
+      "accent": "#42607A", "accentSoft": "#DAE3EB",
+      "c2": "#8A6A3E", "c2Soft": "#EDE1CB",
+      "c3": "#5C6B4A", "c3Soft": "#E1E7D5",
+      "ink": "#1A1D1E", "deep": "#22282A"
+    }
+  },
+  "root": {
+    "stem": "level（小天平），拉丁 libella",
+    "origin": "拉丁 libra（秤、天平的砝码）→ 指小形式 libella（小天平）→ 古法语 livel → 英语 level",
+    "sense": "天平两端齐平 → 不高不低、齐平的一条线：水平（面）；引申为「层次、等级」"
+  },
+  "family": [
+    { "pos": "n.", "w": "level", "p": "/ˈlevl/", "m": "水平（面）；层次；等级" },
+    { "pos": "adj.", "w": "level", "p": "/ˈlevl/", "m": "平的；同高的；势均力敌的" },
+    { "pos": "v.", "w": "level", "p": "/ˈlevl/", "m": "把……弄平；夷平" },
+    { "pos": "n.", "w": "levels", "p": "/ˈlevlz/", "m": "各级；多个层级（复数）" },
+    { "pos": "n.", "w": "levelling", "p": "/ˈlevəlɪŋ/", "m": "找平；（英）拉平" },
+    { "pos": "adj.", "w": "level-headed", "p": "/ˌlevl ˈhedɪd/", "m": "头脑冷静的" }
+  ],
+  "scene": {
+    "main": "运河流出石桥的涵洞，水面平得像拉出来的一条直线，对岸山影倒映其上，岸边石墙的缝也横得笔直——不高不低、齐平：水平",
+    "sub": "libella（小天平）→ 两端齐平：水平面、层次。",
+    "template": "gears",
+    "labels": ["齐平的那条水线"]
+  },
+  "collocations": [
+    { "pattern": "at the level of", "meaning": "在……的层面／级别" },
+    { "pattern": "sea level", "meaning": "海平面" },
+    { "pattern": "a high level of", "meaning": "高水平的（技能、质量）" },
+    { "pattern": "level off", "meaning": "（增长后）趋于平稳" },
+    { "pattern": "on a level with", "meaning": "与……处于同一水平" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Students at every {{w}} should have access to the library.",
+      "cn": "各个层次的学生都应能使用图书馆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Air pollution in the city is well above safe {{w}}s.",
+      "cn": "该市的空气污染远高于安全水平。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The rise in food prices has finally begun to {{w}} off.",
+      "cn": "食品价格的上涨终于开始趋于平稳。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The whole town is only a few metres above sea {{w}}.",
+      "cn": "整个镇子只比海平面高几米。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "表示「在某个层面」用 at the level of，不用 in the level。",
+      "wrong": "in the level of government",
+      "right": "at the level of government"
+    },
+    {
+      "tip": "短语动词",
+      "text": "level off 是「趋于平稳」，不是「关掉水平」。",
+      "wrong": "Sales levelled off the machine.",
+      "right": "Sales levelled off after the holiday."
+    },
+    {
+      "tip": "可数性",
+      "text": "指具体「层面、级别」时可数；指抽象「水准」时可不可数。",
+      "wrong": "different level of skills",
+      "right": "different levels of skill"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["level", "齐平的；层次、级别", "sea level"],
+      ["flat", "表面无起伏的；平淡的", "a flat roof"],
+      ["even", "均匀的；势均力敌的", "an even surface"],
+      ["horizontal", "（几何）水平的，与地面平行", "a horizontal line"],
+      ["standard", "标准、规格（质量线）", "living standards"],
+      ["degree", "程度；（温度的）度", "a degree of caution"]
+    ],
+    "chant": "齐平等高是 level，无起伏叫 flat，均匀对等用 even，几何水平 horizontal，质量标准 standard，程度度数 degree。"
+  },
+  "fills": [
+    { "sentence": "Food prices have risen to an alarming ___.", "answer": "level", "hint": "名词：水平" },
+    { "sentence": "The stadium is 20 metres above sea ___.", "answer": "level", "hint": "固定搭配：海平面" },
+    { "sentence": "Growth began to ___ off in the third quarter.", "answer": "level", "hint": "短语：level off" },
+    { "sentence": "He is ___ with the best players in the league.", "answer": "level", "hint": "形容词：同一水平" },
+    { "sentence": "She stayed ___ even in a crisis.", "answer": "level-headed", "hint": "形容词：冷静的" }
+  ],
+  "review": [
+    "说出 level 的 3 个固定搭配",
+    "区分 level / flat / even / standard",
+    "从 libella（小天平）推出本义",
+    "复述桥洞下平如直线的水面"
+  ],
+  "writeSample": "Water runs out of the culvert under the stone bridge, stretched into one straight line, hills mirrored in it, the joints of the stone wall dead level—no higher, no lower."
+}
