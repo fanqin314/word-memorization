@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 20:18:16",
+    "generated":  "2026-12-05 20:44:33",
     "words":  [
                   {
                       "word":  "abandon",
@@ -4670,6 +4670,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "system",
+                      "gloss":  "系统 · 体系 · 制度",
+                      "ipa":  "/ˈsɪstəm/",
+                      "pos":  "n.",
+                      "file":  "cards/s/system.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "system-（组合体），希腊 systēma（希腊 syn-（一起）+ histanai（放置）→ systēma＝摆在一起的一整套，经拉丁 systema 进入英语） → \"把零件摆到一处、接成一体 → 互相咬合的一整套：系统、体系、制度\" → 系统",
+                      "scene":  "system = 房子的剖面图，每层房间都亮着灯，地下室的锅炉伸出管线，一路分叉钻进每个房间的墙里——看不见的管子把整栋楼接成一个整体：系统。",
+                      "q":  [
+                                {
+                                    "q":  "The new \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was designed to cut waiting times.",
+                                    "a":  "ystem",
+                                    "h":  "名词：系统"
+                                },
+                                {
+                                    "q":  "She works in a very \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e way, never skipping a step.",
+                                    "a":  "ystematic",
+                                    "h":  "形容词：有条理的"
+                                },
+                                {
+                                    "q":  "We must \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the data before drawing conclusions.",
+                                    "a":  "ystematize",
+                                    "h":  "动词：使系统化"
+                                },
+                                {
+                                    "q":  "The disease turned out to be \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e rather than local.",
+                                    "a":  "ystemic",
+                                    "h":  "形容词：全身的"
+                                },
+                                {
+                                    "q":  "A single \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the whole building controls the lights.",
+                                    "a":  "ystem",
+                                    "h":  "a system of 结构"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "tight",
                       "gloss":  "紧的 · 紧绷 · 紧身 · 严格",
                       "ipa":  "/taɪt/",
@@ -5358,6 +5397,7 @@ window.WORDS_DATA = {
                 "survive":  ".card.m1[data-word=\"survive\"]{--mst-ink:#2A241C;--mst-accent:#A8794A;--mst-paper:#F3EDE2;--mst-hero:#F3EDE2;}",
                 "suspend":  ".card.m1[data-word=\"suspend\"]{--mst-ink:#171B21;--mst-accent:#3C5578;--mst-paper:#F3F2EC;--mst-hero:repeating-linear-gradient(0deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),linear-gradient(104deg,#F3F2EC 0 62%,rgba(60,85,120,0.2) 62% 100%));}",
                 "sustain":  ".card.m1[data-word=\"sustain\"]{--mst-ink:#1F1D18;--mst-accent:#7A8B7E;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),#F5F1E7);}",
+                "system":  ".card.m1[data-word=\"system\"]{--mst-ink:#1C1A16;--mst-accent:#A0522D;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(160,82,45,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
                 "tight":  ".card.m1[data-word=\"tight\"]{--mst-ink:#0E0A14;--mst-accent:#1A1024;--mst-paper:#F2EEE6;--mst-hero:#F2EEE6;--mst-band:repeating-linear-gradient(90deg, #E53935 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #7A8AA0 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "transfer":  ".card.m1[data-word=\"transfer\"]{--mst-ink:#1A1E20;--mst-accent:#C8763E;--mst-paper:#F2F1EC;--mst-hero:repeating-linear-gradient(180deg,rgba(200,118,62,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F2F1EC 0 62%,rgba(200,118,62,0.2) 62% 100%));}",
                 "ubiquitous":  ".card.m1[data-word=\"ubiquitous\"]{--mst-ink:#0F181C;--mst-accent:#55A9A3;--mst-paper:#EEF1F2;--mst-hero:#EEF1F2;}",

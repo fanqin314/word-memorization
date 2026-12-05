@@ -1,0 +1,115 @@
+{
+  "word": "service",
+  "ipaUK": "ˈsɜːvɪs",
+  "ipaUS": "ˈsɜːrvɪs",
+  "pos": "n. & v.",
+  "gloss": "服务 · 服役 · 公共设施",
+  "skin": {
+    "name": "湖畔待客",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F6F1E6", "paper2": "#E7DECB",
+      "accent": "#9B7A3F", "accentSoft": "#EFE3C9",
+      "c2": "#3F5F5A", "c2Soft": "#D9E4E0",
+      "c3": "#8C5348", "c3Soft": "#EEDAD5",
+      "ink": "#1C1913", "deep": "#26200F"
+    }
+  },
+  "root": {
+    "stem": "serv-（服侍、看守），拉丁 servus 奴隶",
+    "origin": "拉丁 servus（奴仆）+ -itium → servitium（仆役之职），古法语 servise，本义「仆人对主人的侍奉」",
+    "sense": "被人差遣、替人做事 → 替别人做的事：服务；引申为「服役」「（餐厅、交通等）提供的服务设施」"
+  },
+  "family": [
+    { "pos": "v.", "w": "serve", "p": "/sɜːv/", "m": "服务；供应；任职" },
+    { "pos": "n.", "w": "service", "p": "/ˈsɜːvɪs/", "m": "服务；服役；服务性行业" },
+    { "pos": "n.", "w": "servant", "p": "/ˈsɜːvənt/", "m": "仆人；公务员（public servant）" },
+    { "pos": "adj.", "w": "serviceable", "p": "/ˈsɜːvɪsəbl/", "m": "尚可用的；耐用的" },
+    { "pos": "n.", "w": "disservice", "p": "/ˌdɪsˈsɜːvɪs/", "m": "帮倒忙；损害" },
+    { "pos": "n.", "w": "servicing", "p": "/ˈsɜːvɪsɪŋ/", "m": "（机器）保养、检修" }
+  ],
+  "scene": {
+    "main": "湖畔的露天餐厅，服务员端着托盘从桌椅间穿过，一位客人抬手示意加一杯水，远处遮阳伞下还坐着人——有人在做事，有人在受用：服务",
+    "sub": "servus（仆人）→ 替人做事：服务；被服务的场所：公共设施。",
+    "template": "gears",
+    "labels": ["端过去的那一份"]
+  },
+  "collocations": [
+    { "pattern": "provide / offer a service", "meaning": "提供服务" },
+    { "pattern": "customer service", "meaning": "客户服务" },
+    { "pattern": "in service", "meaning": "在使用中；在服役" },
+    { "pattern": "the service industry", "meaning": "服务业" },
+    { "pattern": "do sb a service", "meaning": "帮某人一个忙" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The hotel is famous for its excellent {{w}}.",
+      "cn": "这家酒店以优质服务著称。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Rural areas still lack basic medical {{w}}s.",
+      "cn": "农村地区仍然缺乏基本医疗服务。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} industry now employs more people than manufacturing.",
+      "cn": "服务业现在雇佣的人比制造业还多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This bus has been in {{w}} for over twenty years.",
+      "cn": "这辆公交车已经服役二十多年了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数性",
+      "text": "泛指「服务」时不可数；说 a service 指「一项具体的服务」。",
+      "wrong": "They gave us a very good services.",
+      "right": "They gave us very good service."
+    },
+    {
+      "tip": "词性",
+      "text": "「为某人服务」动词用 serve sb，不用 service sb（service 作动词是「保养机器」）。",
+      "wrong": "The waiter serviced us quickly.",
+      "right": "The waiter served us quickly."
+    },
+    {
+      "tip": "搭配",
+      "text": "「帮某人一个忙」是 do sb a service，介词用 to 时要说 provide a service to sb。",
+      "wrong": "He did a service for me.",
+      "right": "He did me a service."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["service", "替人做的事；服务性设施", "after-sales service"],
+      ["serve", "（动词）为……服务、供应", "serve the guests"],
+      ["assistance", "协助（偏具体帮助）", "offer assistance"],
+      ["facility", "供使用的场所、设备", "sports facilities"],
+      ["ministry", "（政府的）部", "the Ministry of Health"],
+      ["duty", "职责、本分", "on duty"]
+    ],
+    "chant": "替人做事是 service，动词服务用 serve，具体帮忙 assistance，场所设备 facility，政府之部 ministry，份内之责 duty。"
+  },
+  "fills": [
+    { "sentence": "The restaurant offers free ___ to guests.", "answer": "service", "hint": "不可数：服务" },
+    { "sentence": "She has ___ in the army for ten years.", "answer": "served", "hint": "动词：服役（过去分词）" },
+    { "sentence": "Good ___ is what keeps customers coming back.", "answer": "service", "hint": "不可数名词" },
+    { "sentence": "The old machine is still ___ after repairs.", "answer": "serviceable", "hint": "形容词：可用的" },
+    { "sentence": "Spreading that rumour did him a great ___.", "answer": "disservice", "hint": "帮倒忙：disservice" }
+  ],
+  "review": [
+    "说出 service 的 3 个固定搭配",
+    "区分 service（名词）与 serve（动词）",
+    "从 servus（仆人）推出 service 的本义",
+    "复述湖畔餐厅里服务员穿行的画面"
+  ],
+  "writeSample": "By the lake an open-air restaurant hums: a waiter threads between tables with a tray, a guest lifts a hand for more water—someone is doing, someone is being done for."
+}

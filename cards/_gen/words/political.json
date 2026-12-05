@@ -1,0 +1,115 @@
+{
+  "word": "political",
+  "ipaUK": "pəˈlɪtɪkl",
+  "ipaUS": "pəˈlɪtɪkl",
+  "pos": "adj.",
+  "gloss": "政治的 · 政党的",
+  "skin": {
+    "name": "议会表决",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F4F2EC", "paper2": "#E1DED4",
+      "accent": "#3E4E6B", "accentSoft": "#DCE0EA",
+      "c2": "#8B6234", "c2Soft": "#EEE0CB",
+      "c3": "#7A4A46", "c3Soft": "#EDD9D6",
+      "ink": "#191B20", "deep": "#232732"
+    }
+  },
+  "root": {
+    "stem": "politic-（城邦事务），希腊 polis 城邦",
+    "origin": "希腊 polis（城邦）→ ta politika（城邦之事）→ 拉丁 politicus → 法语 politique → 英语 political",
+    "sense": "管一座城邦的事 → 众人共处如何安排权力与资源：政治的"
+  },
+  "family": [
+    { "pos": "n.", "w": "politics", "p": "/ˈpɒlətɪks/", "m": "政治；政治学；政见" },
+    { "pos": "adj.", "w": "political", "p": "/pəˈlɪtɪkl/", "m": "政治的；政党的" },
+    { "pos": "adv.", "w": "politically", "p": "/pəˈlɪtɪkli/", "m": "政治上地" },
+    { "pos": "n.", "w": "politician", "p": "/ˌpɒləˈtɪʃn/", "m": "政治家；政客" },
+    { "pos": "adj.", "w": "politic", "p": "/ˈpɒlətɪk/", "m": "（古）精明的、得当的" },
+    { "pos": "n.", "w": "policy", "p": "/ˈpɒləsi/", "m": "政策；方针" }
+  ],
+  "scene": {
+    "main": "阶梯式的议会大厅，议员们从座位上举起手，主席台居中，后排的人站着也在表态——同一件事，众人用举手来定：政治的",
+    "sub": "polis（城邦）→ 管城邦之事：政治的。（politic 才是「精明的」，别混）",
+    "template": "gears",
+    "labels": ["举手定事"]
+  },
+  "collocations": [
+    { "pattern": "political party", "meaning": "政党" },
+    { "pattern": "political power", "meaning": "政治权力" },
+    { "pattern": "political system", "meaning": "政治体制" },
+    { "pattern": "a political issue", "meaning": "政治议题" },
+    { "pattern": "political correctness", "meaning": "政治正确（用语）" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The decision was purely {{w}}, not economic.",
+      "cn": "这个决定纯粹是政治性的，与经济无关。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Young people are increasingly active in {{w}} debate.",
+      "cn": "年轻人在政治讨论中越来越积极。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Social media has changed the way {{w}} campaigns are run.",
+      "cn": "社交媒体改变了政治竞选的方式。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He refused to comment on the {{w}} situation.",
+      "cn": "他拒绝评论政治局势。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近",
+      "text": "political 是「政治的」，politic 是「精明的、得当的」，只差两个字母，意思完全不同。",
+      "wrong": "It was a political move to stay silent.",
+      "right": "It was a politic move to stay silent.（若指「明智」，用 politic）"
+    },
+    {
+      "tip": "词性",
+      "text": "politics 是名词，political 是形容词，不能说 a politics issue。",
+      "wrong": "a politics issue",
+      "right": "a political issue"
+    },
+    {
+      "tip": "拼写",
+      "text": "politician 是「政治家／政客」，不是「政治的」；拼写别丢第二个 i。",
+      "wrong": "He is a famous politic.",
+      "right": "He is a famous politician."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["political", "（形）与政治有关的", "political reform"],
+      ["politic", "（形）精明的、得体的", "a politic answer"],
+      ["politics", "（名）政治；政治学", "study politics"],
+      ["policy", "政策、方针（具体的）", "a new tax policy"],
+      ["politician", "从事政治的人", "a senior politician"],
+      ["statesman", "有远见的政治家（褒）", "a respected statesman"]
+    ],
+    "chant": "与政相关 political，精明得体是 politic，政治学问 politics，具体政策叫 policy，从政之人 politician，远见卓识 statesman。"
+  },
+  "fills": [
+    { "sentence": "The two sides reached a ___ compromise.", "answer": "political", "hint": "形容词：政治的" },
+    { "sentence": "She studied ___ at university.", "answer": "politics", "hint": "名词：政治学" },
+    { "sentence": "It would be ___ to wait a little longer.", "answer": "politic", "hint": "形容词：明智的（politic）" },
+    { "sentence": "The ___ promised to cut taxes.", "answer": "politician", "hint": "名词：政客" },
+    { "sentence": "They argued about the ___ of the new tax.", "answer": "politics", "hint": "名词：政治运作" }
+  ],
+  "review": [
+    "说出 political 的 3 个固定搭配",
+    "区分 political / politic / politician",
+    "从 polis（城邦）推出 political 的本义",
+    "复述议会大厅举手表决的画面"
+  ],
+  "writeSample": "In the tiered hall of parliament, hands go up row by row, the speaker's desk at the centre, latecomers standing to vote—one matter, settled by raised hands: political."
+}

@@ -1,0 +1,114 @@
+{
+  "word": "issue",
+  "ipaUK": "ˈɪʃuː",
+  "ipaUS": "ˈɪʃuː",
+  "pos": "n. & v.",
+  "gloss": "问题 · 议题 · 发行",
+  "skin": {
+    "name": "沙盘争议",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 114,
+    "palette": {
+      "paper": "#F6F3EA", "paper2": "#E4DFD0",
+      "accent": "#4F6B4A", "accentSoft": "#DCE6D8",
+      "c2": "#8A5A3B", "c2Soft": "#EDDDD2",
+      "c3": "#6A6E8A", "c3Soft": "#E2E3EC",
+      "ink": "#1A1D18", "deep": "#24291F"
+    }
+  },
+  "root": {
+    "stem": "issu-（流出、出去），古法语 issue",
+    "origin": "拉丁 exire＝ex-（出）+ ire（走），古法语 issue 意为「出口、流出的东西」",
+    "sense": "从里头流出来的那个东西 → 结果、后果 → 摆到台面上的争议点：议题、问题；作动词即「发出去」：发行、发放"
+  },
+  "family": [
+    { "pos": "n.", "w": "issue", "p": "/ˈɪʃuː/", "m": "问题；议题；（报刊）期号" },
+    { "pos": "v.", "w": "issue", "p": "/ˈɪʃuː/", "m": "发布；发放；发行" },
+    { "pos": "n.", "w": "issuer", "p": "/ˈɪʃuə/", "m": "发行方；发卡机构" },
+    { "pos": "n.", "w": "issuance", "p": "/ˈɪʃuəns/", "m": "（正式）发放、签发" },
+    { "pos": "v.", "w": "reissue", "p": "/ˌriːˈɪʃuː/", "m": "重新发行" }
+  ],
+  "scene": {
+    "main": "五个人围着一张城市规划沙盘，一个指着某片街区，一个拿着图纸反驳，旁边的人抱臂听着——同一块地，各人有各人的说法：议题",
+    "sub": "ex-（出）+ ire（走）→ 流出来的结果 → 摆上桌面待争的事：议题。",
+    "template": "gears",
+    "labels": ["争的那块地"]
+  },
+  "collocations": [
+    { "pattern": "a key / major issue", "meaning": "关键／重大问题" },
+    { "pattern": "the issue of sth", "meaning": "关于……的问题" },
+    { "pattern": "raise an issue", "meaning": "提出问题" },
+    { "pattern": "address / tackle an issue", "meaning": "处理、应对问题" },
+    { "pattern": "issue a statement", "meaning": "发布声明" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Climate change is the most urgent {{w}} of our time.",
+      "cn": "气候变化是我们这个时代最紧迫的问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The report raised several {{w}}s that had long been ignored.",
+      "cn": "这份报告提出了几个长期被忽视的问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "To address this {{w}}, schools and families must work together.",
+      "cn": "要解决这一问题，学校和家庭必须合作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bank will {{w}} a new card to you within a week.",
+      "cn": "银行将在一周内给你发一张新卡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词义",
+      "text": "issue 作「问题」时多指公众关注、有待讨论的事；个人生活里的小麻烦用 problem。",
+      "wrong": "I have an issue with my toothache.",
+      "right": "I have a problem with my toothache."
+    },
+    {
+      "tip": "介词",
+      "text": "「关于……的问题」用 the issue of，不用 the issue about。",
+      "wrong": "the issue about housing",
+      "right": "the issue of housing"
+    },
+    {
+      "tip": "动词",
+      "text": "issue 作动词是「发出、发放」，主语通常是机构，不用于个人说话。",
+      "wrong": "He issued that he would resign.",
+      "right": "He announced that he would resign."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["issue", "公众关注、待争的议题", "the issue of waste"],
+      ["problem", "需要解决的麻烦", "a maths problem"],
+      ["matter", "泛指一件事（中性）", "a matter of time"],
+      ["question", "待回答、待表决的问题", "the question of funding"],
+      ["topic", "谈话、写作的主题", "the topic of the essay"],
+      ["subject", "学科；讨论的对象", "change the subject"]
+    ],
+    "chant": "众议待争是 issue，要解麻烦 problem，中性一事叫 matter，待答待决 question，谈话主题 topic，学科对象 subject。"
+  },
+  "fills": [
+    { "sentence": "Housing has become a major ___ in big cities.", "answer": "issue", "hint": "名词：议题" },
+    { "sentence": "The government will ___ a formal apology.", "answer": "issue", "hint": "动词：发布" },
+    { "sentence": "They raised the ___ of equal pay at the meeting.", "answer": "issue", "hint": "the issue of 结构" },
+    { "sentence": "This is not a personal ___ but a social one.", "answer": "issue", "hint": "名词：问题" },
+    { "sentence": "The ___ of the magazine comes out every Friday.", "answer": "issue", "hint": "名词：期号" }
+  ],
+  "review": [
+    "说出 issue 的 3 个固定搭配",
+    "区分 issue / problem / matter",
+    "从 ex-（出）+ ire（走）推出 issue 的本义",
+    "复述沙盘前五个人争执的画面"
+  ],
+  "writeSample": "Five people lean over a city model; one jabs a finger at a block, another waves a blueprint back—the same piece of land, and everyone has a different issue with it."
+}

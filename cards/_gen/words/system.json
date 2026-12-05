@@ -1,0 +1,115 @@
+{
+  "word": "system",
+  "ipaUK": "ˈsɪstəm",
+  "ipaUS": "ˈsɪstəm",
+  "pos": "n.",
+  "gloss": "系统 · 体系 · 制度",
+  "skin": {
+    "name": "管线剖面",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F5F2EA", "paper2": "#E3DED2",
+      "accent": "#A0522D", "accentSoft": "#F0DCD0",
+      "c2": "#40596B", "c2Soft": "#DDE4E8",
+      "c3": "#7E7040", "c3Soft": "#EAE3CE",
+      "ink": "#1C1A16", "deep": "#2B2721"
+    }
+  },
+  "root": {
+    "stem": "system-（组合体），希腊 systēma",
+    "origin": "希腊 syn-（一起）+ histanai（放置）→ systēma＝摆在一起的一整套，经拉丁 systema 进入英语",
+    "sense": "把零件摆到一处、接成一体 → 互相咬合的一整套：系统、体系、制度"
+  },
+  "family": [
+    { "pos": "n.", "w": "system", "p": "/ˈsɪstəm/", "m": "系统；体系；制度" },
+    { "pos": "adj.", "w": "systematic", "p": "/ˌsɪstəˈmætɪk/", "m": "有系统的；有条理的" },
+    { "pos": "adv.", "w": "systematically", "p": "/ˌsɪstəˈmætɪkli/", "m": "系统地；按部就班地" },
+    { "pos": "v.", "w": "systematize", "p": "/ˈsɪstəmətaɪz/", "m": "使系统化" },
+    { "pos": "adj.", "w": "systemic", "p": "/sɪˈstemɪk/", "m": "全身的；体制性的" },
+    { "pos": "n.", "w": "subsystem", "p": "/ˈsʌbsɪstəm/", "m": "子系统" }
+  ],
+  "scene": {
+    "main": "房子的剖面图，每层房间都亮着灯，地下室的锅炉伸出管线，一路分叉钻进每个房间的墙里——看不见的管子把整栋楼接成一个整体：系统",
+    "sub": "syn-（一起）+ histanai（放）→ 摆成一整套：系统、体系。",
+    "template": "gears",
+    "labels": ["连成一体的管子"]
+  },
+  "collocations": [
+    { "pattern": "a system of sth", "meaning": "一套……的系统／制度" },
+    { "pattern": "the education / transport system", "meaning": "教育／交通系统" },
+    { "pattern": "operate / run a system", "meaning": "运行一套系统" },
+    { "pattern": "the immune system", "meaning": "免疫系统" },
+    { "pattern": "system of government", "meaning": "政体；政府体制" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The city's transport {{w}} is far from satisfactory.",
+      "cn": "这座城市的交通系统远不能令人满意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists are still trying to understand how the immune {{w}} works.",
+      "cn": "科学家们仍在设法弄清免疫系统是如何运作的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A sound education {{w}} should give every child a fair start.",
+      "cn": "一套健全的教育制度应当给每个孩子公平的起点。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The heating {{w}} broke down again last night.",
+      "cn": "供暖系统昨晚又坏了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数性",
+      "text": "system 是可数名词，泛指一类系统时用复数或加冠词。",
+      "wrong": "System is important in modern life.",
+      "right": "Systems are important in modern life."
+    },
+    {
+      "tip": "形近",
+      "text": "systematic 是「有条理的」，systemic 是「全身的、体制性的」，考试常拿来对照。",
+      "wrong": "The problem is systematic in the whole economy.",
+      "right": "The problem is systemic in the whole economy."
+    },
+    {
+      "tip": "搭配",
+      "text": "「运行系统」用 operate / run，不用 open。",
+      "wrong": "They open the system every morning.",
+      "right": "They operate the system every morning."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["system", "互相咬合的一整套", "the transport system"],
+      ["scheme", "为某目的设计的方案", "a pension scheme"],
+      ["structure", "各部分的比例与构造", "the structure of society"],
+      ["network", "点与点连成的网", "a network of roads"],
+      ["mechanism", "起作用的机件、机制", "the mechanism of pain"],
+      ["institution", "长期存在的机构、制度", "a financial institution"]
+    ],
+    "chant": "咬合成套是 system，为达目的设 scheme，骨架构造成 structure，点线连网叫 network，机件运转 mechanism，机构制度 institution。"
+  },
+  "fills": [
+    { "sentence": "The new ___ was designed to cut waiting times.", "answer": "system", "hint": "名词：系统" },
+    { "sentence": "She works in a very ___ way, never skipping a step.", "answer": "systematic", "hint": "形容词：有条理的" },
+    { "sentence": "We must ___ the data before drawing conclusions.", "answer": "systematize", "hint": "动词：使系统化" },
+    { "sentence": "The disease turned out to be ___ rather than local.", "answer": "systemic", "hint": "形容词：全身的" },
+    { "sentence": "A single ___ of the whole building controls the lights.", "answer": "system", "hint": "a system of 结构" }
+  ],
+  "review": [
+    "说出 system 的 3 个固定搭配",
+    "区分 systematic 与 systemic",
+    "从 syn-（一起）推出 system 的本义",
+    "复述房屋剖面的画面：管子怎么把整栋楼连起来"
+  ],
+  "writeSample": "In the cutaway of the house, one boiler in the basement sends pipes into every wall; nobody sees them, yet all the rooms are joined into a single system."
+}

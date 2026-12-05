@@ -1,0 +1,115 @@
+{
+  "word": "community",
+  "ipaUK": "kəˈmjuːnəti",
+  "ipaUS": "kəˈmjuːnəti",
+  "pos": "n.",
+  "gloss": "社区 · 群体 · 共同体",
+  "skin": {
+    "name": "共耕一园",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F3E8", "paper2": "#E7E0CD",
+      "accent": "#5C7A3F", "accentSoft": "#DEE8D5",
+      "c2": "#A15A3C", "c2Soft": "#F1DCD1",
+      "c3": "#4F6B78", "c3Soft": "#DCE7EC",
+      "ink": "#1D1E16", "deep": "#2A2A1C"
+    }
+  },
+  "root": {
+    "stem": "commun-（共同的），拉丁 communis",
+    "origin": "拉丁 com-（共同）+ munus（义务、差役）→ communis＝共担义务的；communicare 意为「分享、共有」",
+    "sense": "共担一份义务的一群人 → 同一片地方、共守一套规矩的人：社区、共同体"
+  },
+  "family": [
+    { "pos": "n.", "w": "community", "p": "/kəˈmjuːnəti/", "m": "社区；群体；共同体" },
+    { "pos": "adj.", "w": "communal", "p": "/kəˈmjuːnl/", "m": "公用的；集体的" },
+    { "pos": "v.", "w": "communicate", "p": "/kəˈmjuːnɪkeɪt/", "m": "交流；传达；相通" },
+    { "pos": "n.", "w": "commune", "p": "/ˈkɒmjuːn/", "m": "公社；（法国）市镇" },
+    { "pos": "n.", "w": "communism", "p": "/ˈkɒmjunɪzəm/", "m": "共产主义" },
+    { "pos": "adj.", "w": "communicable", "p": "/kəˈmjuːnɪkəbl/", "m": "（疾病）可传染的" }
+  ],
+  "scene": {
+    "main": "住宅楼围出的一块菜园：老人提壶浇水，孩子蹲着摘豆，中年人翻土，三拨人各干各的，却共用这一片土地——共守一处的人：社区",
+    "sub": "com-（共同）+ munus（义务）→ 共担一份义务：社区、共同体。",
+    "template": "gears",
+    "labels": ["共用的那块地"]
+  },
+  "collocations": [
+    { "pattern": "the local community", "meaning": "当地社区" },
+    { "pattern": "community service", "meaning": "社区服务；公益劳动" },
+    { "pattern": "a sense of community", "meaning": "归属感、集体感" },
+    { "pattern": "the international community", "meaning": "国际社会" },
+    { "pattern": "community centre", "meaning": "社区活动中心" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The whole {{w}} turned out to clean the river.",
+      "cn": "整个社区的人都出来清理河道。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small shops play an important role in keeping a {{w}} alive.",
+      "cn": "小店对维持社区的活力起着重要作用。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Volunteering helps students build a strong sense of {{w}}.",
+      "cn": "志愿服务帮助学生建立强烈的归属感。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The library is open to the whole {{w}}.",
+      "cn": "图书馆向整个社区开放。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数性",
+      "text": "community 是可数名词，指「某个社区」要加冠词。",
+      "wrong": "Community here is very friendly.",
+      "right": "The community here is very friendly."
+    },
+    {
+      "tip": "词义",
+      "text": "英文 community 落脚在「人」，中文「小区」那种建筑群其实是 neighbourhood。",
+      "wrong": "I live in a quiet community with ten buildings.",
+      "right": "I live in a quiet neighbourhood with ten buildings."
+    },
+    {
+      "tip": "搭配",
+      "text": "「归属感」固定说 a sense of community，不用 feeling of community。",
+      "wrong": "a feeling of community",
+      "right": "a sense of community"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["community", "共居一处、共守规矩的人群", "the farming community"],
+      ["society", "整个社会（更大、更抽象）", "modern society"],
+      ["neighbourhood", "街区、小区（地理范围）", "a quiet neighbourhood"],
+      ["group", "任意一群人", "a group of students"],
+      ["public", "公众（与私人相对）", "the general public"],
+      ["association", "有章程的社团", "a residents' association"]
+    ],
+    "chant": "共守一处 community，整个社会 society，街坊地界 neighbourhood，任意一群 group，公众大众 public，立有章程 association。"
+  },
+  "fills": [
+    { "sentence": "The new library serves the whole ___.", "answer": "community", "hint": "名词：社区" },
+    { "sentence": "They share a ___ kitchen on each floor.", "answer": "communal", "hint": "形容词：公用的" },
+    { "sentence": "We must ___ clearly with our team.", "answer": "communicate", "hint": "动词：沟通" },
+    { "sentence": "Doing ___ service taught him a lot.", "answer": "community", "hint": "固定搭配：社区服务" },
+    { "sentence": "The disease is highly ___.", "answer": "communicable", "hint": "形容词：可传染的" }
+  ],
+  "review": [
+    "说出 community 的 3 个固定搭配",
+    "区分 community 与 neighbourhood",
+    "从 com-（共同）+ munus（义务）推出本义",
+    "复述菜园里三拨人的画面"
+  ],
+  "writeSample": "A vegetable plot ringed by apartment blocks: an old man waters, a child picks beans, a woman turns the soil—strangers sharing one patch and one set of rules."
+}
