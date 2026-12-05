@@ -401,6 +401,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-arrows,.hero-loop,.page-rewinds,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="reverse">
@@ -488,78 +491,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">reverse</span> = 把方向<strong>反着转回来</strong>。
-          </p>
-          <p class="ic-sub">
-            车挂倒档 → 往后开；判决被推翻 → 反转结果；卡带倒放 → 回到起点；正反两面 → 完全相反。
-          </p>
+          <p class="ic-main"><span class="hl">reverse</span> = 车子挂上倒挡，从车库里一点点退出来，方向正好相反。</p>
+          <p class="ic-sub">re-（向后）+ vers（转）→ 转过来朝反方向：颠倒、倒车；the reverse 指相反的一面。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 320 240">
-            <defs>
-              <radialGradient id="reverseGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FF6B6B" stop-opacity=".45"/>
-                <stop offset="60%" stop-color="#6B4EE6" stop-opacity=".15"/>
-                <stop offset="100%" stop-color="#6B4EE6" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 光晕 -->
-            <circle class="rv-glow" cx="160" cy="120" r="95" fill="url(#reverseGlow)"/>
-
-            <!-- 反向轨道粒子（逆时针） -->
-            <g class="rv-particles">
-              <circle cx="160" cy="30"  r="6" fill="var(--violet)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="250" cy="120" r="6" fill="var(--coral)"  stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="160" cy="210" r="6" fill="var(--mustard)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="70"  cy="120" r="6" fill="var(--teal)"   stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-
-            <!-- 中心双向箭头底 -->
-            <g class="rv-loop">
-              <!-- 回环圆 -->
-              <circle cx="160" cy="120" r="60" fill="none"
-                      stroke="var(--ink)" stroke-width="2.5" opacity=".35"/>
-              <!-- 左侧半弧（走反向） -->
-              <path class="rv-trail" d="M 100 90 A 60 60 0 0 0 100 150"
-                    fill="none" stroke="var(--coral)" stroke-width="3"
-                    stroke-dasharray="6 6" stroke-linecap="round"/>
-              <!-- 右侧半弧（走正向） -->
-              <path d="M 220 90 A 60 60 0 0 1 220 150"
-                    fill="none" stroke="var(--teal)" stroke-width="3"
-                    stroke-linecap="round" opacity=".5"/>
-            </g>
-
-            <!-- 中心翻转物体 -->
-            <rect class="rv-object" x="130" y="90" width="60" height="60" rx="6"
-                  fill="var(--teal)" stroke="var(--ink)" stroke-width="3"/>
-
-            <!-- 翻转文字 A / B -->
-            <text class="rv-text-a" x="160" y="127" text-anchor="middle"
-                  font-family="Georgia" font-size="22" font-weight="bold"
-                  fill="var(--paper)" pointer-events="none">A</text>
-            <text class="rv-text-b" x="160" y="127" text-anchor="middle"
-                  font-family="Georgia" font-size="22" font-weight="bold"
-                  fill="var(--paper)" pointer-events="none">B</text>
-
-            <!-- 向右方向箭头（起始方向） -->
-            <g class="rv-arrow-forward">
-              <line x1="50" y1="120" x2="90" y2="120" stroke="var(--teal)" stroke-width="3.5" stroke-linecap="round"/>
-              <polygon points="90,115 100,120 90,125" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 向左方向箭头（反转方向） -->
-            <g class="rv-arrow-back">
-              <line x1="270" y1="120" x2="230" y2="120" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/>
-              <polygon points="230,115 220,120 230,125" fill="var(--coral)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 顶部反向虚线 -->
-            <path class="rv-trail" d="M 60 60 Q 160 30 260 60"
-                  fill="none" stroke="var(--violet)" stroke-width="2.5"
-                  stroke-dasharray="6 6" stroke-linecap="round" opacity=".55"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/reverse.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

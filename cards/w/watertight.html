@@ -526,6 +526,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-porthole,.hero-waterfall,.hero-splash,.hero-dry-indicator,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="watertight">
@@ -626,86 +629,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">watertight</span> = 潜艇的<strong>舷窗</strong>，外面下着暴雨、海水拍打，<strong>里面依然干燥</strong>。
-          </p>
-          <p class="ic-sub">
-            物理义：水密舱 / 防水表（watertight watch）；<br>
-            比喻义：watertight argument（<b>无懈可击的</b>论证）—— 逻辑滴水不漏。<br>
-            核心：<b>"一个缝隙都没有，水一滴也进不来"</b>——既是物理防水，也是逻辑严密。
-          </p>
+          <p class="ic-main"><span class="hl">watertight</span> = 相机装进透明密封箱漂在水面上，一滴水也钻不进去。</p>
+          <p class="ic-sub">water（水）+ tight（紧）→ 紧到水都钻不进：防水的；引申为严密无缝的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="wtGlassGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#3CB8D4" stop-opacity=".3"/>
-                <stop offset="100%" stop-color="#1B5C8A" stop-opacity=".15"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 外部水膜（舷窗外侧） -->
-            <circle cx="190" cy="150" r="96" fill="var(--cyan)" opacity=".15"/>
-
-            <!-- 舷窗外圈黄铜框 -->
-            <circle class="wt-frame" cx="190" cy="150" r="90"/>
-
-            <!-- 密封橡胶圈 -->
-            <circle class="wt-seal" cx="190" cy="150" r="78"/>
-
-            <!-- 内部玻璃区域 -->
-            <circle class="wt-glass" cx="190" cy="150" r="70"/>
-
-            <!-- 玻璃内部的水滴/气泡（象征"内部"其实是没有水的，只是为了对比） -->
-            <g opacity=".5">
-              <circle cx="175" cy="130" r="3" fill="var(--cyan)" opacity=".5"/>
-              <circle cx="205" cy="175" r="2" fill="var(--cyan)" opacity=".4"/>
-              <circle cx="220" cy="140" r="2.5" fill="var(--cyan)" opacity=".5"/>
-            </g>
-
-            <!-- 玻璃上的高光（滑过） -->
-            <path class="wt-glass-shine" d="M 145 110 Q 165 100 185 115 Q 170 120 155 120 Z"/>
-
-            <!-- 玻璃内部中心的绿色"DRY"指示灯 -->
-            <g class="wt-dry">
-              <circle cx="190" cy="150" r="32" fill="var(--ok)" opacity=".18"/>
-              <circle cx="190" cy="150" r="22" fill="none" stroke="var(--ok)" stroke-width="2"/>
-              <text x="190" y="155" text-anchor="middle"
-                    font-family="Helvetica" font-size="9" font-weight="900"
-                    fill="var(--ok)" letter-spacing="1">DRY</text>
-            </g>
-
-            <!-- 外部从上方流下的水线 -->
-            <rect class="wt-water" x="148" y="30" width="4" height="40" rx="2"/>
-            <rect class="wt-water w2" x="188" y="26" width="5" height="46" rx="2"/>
-            <rect class="wt-water w3" x="228" y="32" width="4" height="40" rx="2"/>
-
-            <!-- 水击打框边缘后向外溅射的小水花 -->
-            <circle class="wt-splash" cx="94" cy="100" r="3" fill="var(--cyan)" style="--sx:-30px;--sy:-20px"/>
-            <circle class="wt-splash s2" cx="286" cy="100" r="3" fill="var(--cyan)" style="--sx:30px;--sy:-20px"/>
-            <circle class="wt-splash s3" cx="94" cy="200" r="2.5" fill="var(--cyan)" style="--sx:-25px;--sy:20px"/>
-            <circle class="wt-splash s4" cx="286" cy="200" r="2.5" fill="var(--cyan)" style="--sx:25px;--sy:20px"/>
-
-            <!-- 舷窗表面被水击打产生的涟漪 -->
-            <circle class="wt-ripple" cx="190" cy="150" r="90"/>
-            <circle class="wt-ripple r2" cx="190" cy="150" r="90"/>
-
-            <!-- 底部：无懈可击的论证盾牌（比喻义） -->
-            <g class="wt-shield">
-              <path d="M 140 250 L 190 235 L 240 250 L 240 275 Q 190 290 140 275 Z"
-                    fill="var(--ok)" opacity=".25" stroke="var(--ok)" stroke-width="2"/>
-              <path d="M 165 262 L 182 275 L 220 250"
-                    fill="none" stroke="var(--ok)" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 底部 WATERPROOF 文字 -->
-            <g class="wt-text">
-              <text x="190" y="290" text-anchor="middle"
-                    font-family="Helvetica" font-size="9" font-weight="900"
-                    fill="var(--ocean)" letter-spacing="3">WATERTIGHT</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/watertight.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

@@ -578,6 +578,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-grid,.hero-glow,.hero-anvil,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="reform">
@@ -704,95 +707,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">reform</span> = 一块<strong>裂痕斑斑的旧砖</strong>在炉火中被烧红、裂纹愈合、边缘归整，最后<strong>冷却成一块新铸的规整砖</strong>。
-          </p>
-          <p class="ic-sub">
-            动词 → 改革制度、改良习惯；<br>
-            名词 → 一项改革、一系列改革；<br>
-            词源 → re-（重新）+ form（形式）= <b>重新成形</b>。<br>
-            核心：<b>"不推倒重来，而是在原有形态上重新塑形"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">reform</span> = 大厅里排起长队，她站出来把人一队队分到窗口，秩序慢慢理顺。</p>
+          <p class="ic-sub">re-（重新）+ form（形式）→ 重新塑形：改革、改造、改良。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="rfHeatGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFCB6E" stop-opacity=".95"/>
-                <stop offset="45%" stop-color="#D98A24" stop-opacity=".55"/>
-                <stop offset="100%" stop-color="#A8452F" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 网格 -->
-            <g class="rf-grid" stroke="#F4EEE2" stroke-width="0.7">
-              <line x1="20" y1="60" x2="360" y2="60"/>
-              <line x1="20" y1="110" x2="360" y2="110"/>
-              <line x1="20" y1="160" x2="360" y2="160"/>
-              <line x1="20" y1="210" x2="360" y2="210"/>
-              <line x1="95" y1="30" x2="95" y2="250"/>
-              <line x1="190" y1="30" x2="190" y2="250"/>
-              <line x1="285" y1="30" x2="285" y2="250"/>
-            </g>
-
-            <!-- 顶部公式 -->
-            <g class="rf-prefix">
-              <text x="190" y="40" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="10.5" font-weight="900"
-                    letter-spacing="3" fill="#D98A24">RE- + FORM</text>
-              <text x="190" y="54" text-anchor="middle"
-                    font-family="Georgia" font-size="8.5" font-style="italic"
-                    fill="#F4EEE2" opacity=".55">give it a new form</text>
-            </g>
-
-            <!-- 铁砧底座 -->
-            <path class="rf-anvil" d="M 60 236 L 320 236 L 310 250 L 70 250 Z"/>
-            <line class="rf-base" x1="30" y1="262" x2="350" y2="262"
-                  stroke="#D98A24" stroke-width="2.2" stroke-linecap="round"/>
-
-            <!-- 炉火加热光晕 -->
-            <circle class="rf-heat" cx="190" cy="185" r="95" fill="url(#rfHeatGrad)"/>
-
-            <!-- 旧砖本体（形态随时间变化） -->
-            <path class="rf-brick" d="M 130 150 L 250 150 L 250 214 L 130 214 Z"
-                  fill="#A8452F" stroke="#1A1610" stroke-width="2.5" stroke-linejoin="round"/>
-
-            <!-- 裂纹（前半段可见，中段愈合） -->
-            <path class="rf-crack" d="M 152 154 L 168 178 L 148 196 L 172 210"/>
-            <path class="rf-crack" d="M 214 156 L 226 178 L 212 194 L 228 208"/>
-
-            <!-- 碎边缺口（左、上、右） -->
-            <path class="rf-chip" d="M 130 150 L 138 150 L 132 160 L 130 160 Z"/>
-            <path class="rf-chip" d="M 195 150 L 205 150 L 200 158 Z"/>
-            <path class="rf-chip" d="M 250 178 L 244 178 L 250 190 L 250 186 Z"/>
-
-            <!-- 内部灼热纹理 -->
-            <path class="rf-hot" d="M 138 178 Q 168 168 198 178 T 244 178"/>
-            <path class="rf-hot h2" d="M 138 192 Q 168 182 198 192 T 244 192"/>
-            <path class="rf-hot h3" d="M 138 206 Q 168 196 198 206 T 244 206"/>
-
-            <!-- 冒出的火星 -->
-            <circle class="rf-ember" cx="150" cy="150" r="2.4" style="--sx:8px"/>
-            <circle class="rf-ember e2" cx="180" cy="150" r="2.2" style="--sx:-10px"/>
-            <circle class="rf-ember e3" cx="200" cy="150" r="2.6" style="--sx:14px"/>
-            <circle class="rf-ember e4" cx="220" cy="150" r="2.2" style="--sx:-8px"/>
-            <circle class="rf-ember e5" cx="240" cy="150" r="2.4" style="--sx:10px"/>
-
-            <!-- 冷却后的高光 -->
-            <path class="rf-shine" d="M 140 158 L 240 158"/>
-
-            <!-- 底部状态文字（before / after 交替） -->
-            <g class="rf-before">
-              <text x="190" y="284" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                    letter-spacing="2.5" fill="#A8452F">OLD · CRACKED</text>
-            </g>
-            <g class="rf-after">
-              <text x="190" y="284" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                    letter-spacing="2.5" fill="#2E8B7F">NEW · REFORMED</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/reform.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

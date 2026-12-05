@@ -557,6 +557,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-magnifier,.hero-scan,.hero-fp-grid,.hero-evidence,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="proof">
@@ -658,142 +661,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">proof</span> = 侦探的<strong>放大镜在证据文件上移动</strong>，指纹在镜片中逐一浮现。
-          </p>
-          <p class="ic-sub">
-            侦探收集证据 → 指纹、照片、文件；<br>
-            放大镜审视 → 细节逐渐清晰；<br>
-            证据链连成 → 结论水落石出。<br>
-            核心：<b>"经过仔细检验，确认为真"</b>——不是盖章，而是查出真相。
-          </p>
+          <p class="ic-main"><span class="hl">proof</span> = 花盆翻倒，泥点一路铺到狗爪子边，她一指，谁都赖不掉。</p>
+          <p class="ic-sub">proof（证明、检验）→ 能拿出来对得上的凭据：证据、证明。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="prLensGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#2DD4BF" stop-opacity=".18"/>
-                <stop offset="80%" stop-color="#2DD4BF" stop-opacity=".06"/>
-                <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="prFileGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#F5F2E8"/>
-                <stop offset="100%" stop-color="#E0DAC6"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 背景档案袋 -->
-            <rect x="20" y="180" width="340" height="100" rx="6"
-                  fill="var(--archive)" stroke="var(--ink)" stroke-width="2.5"/>
-            <text x="40" y="210" font-family="Helvetica" font-size="9" font-weight="900"
-                  fill="var(--uv)" letter-spacing="2">CASE FILE</text>
-            <text x="40" y="228" font-family="Georgia" font-size="8"
-                  fill="var(--paper)" opacity=".6">No. 2024 - 0912</text>
-            <!-- 封条 -->
-            <rect x="290" y="195" width="60" height="24" rx="3"
-                  fill="var(--seal-red)" stroke="var(--ink)" stroke-width="2"/>
-            <text x="320" y="212" text-anchor="middle"
-                  font-family="Georgia" font-size="8" font-weight="900"
-                  fill="var(--paper)">SEALED</text>
-
-            <!-- 底部三份证物 -->
-            <g class="pr-file">
-              <!-- 照片 -->
-              <rect x="60" y="175" width="50" height="60" rx="3"
-                    fill="url(#prFileGrad)" stroke="var(--ink)" stroke-width="2"/>
-              <rect x="66" y="181" width="38" height="30" fill="var(--archive-soft)" stroke="var(--ink)" stroke-width="1"/>
-              <text x="85" y="228" text-anchor="middle"
-                    font-family="Georgia" font-size="7" font-weight="900"
-                    fill="var(--ink)">SUSPECT</text>
-
-              <!-- 指纹卡 -->
-              <rect x="165" y="175" width="50" height="60" rx="3"
-                    fill="url(#prFileGrad)" stroke="var(--ink)" stroke-width="2"/>
-              <g transform="translate(190, 200)">
-                <ellipse cx="0" cy="0" rx="12" ry="16" fill="none" stroke="var(--amber)" stroke-width="1.2"/>
-                <ellipse cx="0" cy="0" rx="8" ry="12" fill="none" stroke="var(--amber)" stroke-width="1.2"/>
-                <ellipse cx="0" cy="0" rx="4" ry="7" fill="none" stroke="var(--amber)" stroke-width="1.2"/>
-              </g>
-              <text x="190" y="228" text-anchor="middle"
-                    font-family="Georgia" font-size="7" font-weight="900"
-                    fill="var(--ink)">FINGERPRINT</text>
-
-              <!-- 证词文件 -->
-              <rect x="270" y="175" width="50" height="60" rx="3"
-                    fill="url(#prFileGrad)" stroke="var(--ink)" stroke-width="2"/>
-              <line x1="278" y1="188" x2="312" y2="188" stroke="var(--ink)" stroke-width="1"/>
-              <line x1="278" y1="196" x2="312" y2="196" stroke="var(--ink)" stroke-width="1"/>
-              <line x1="278" y1="204" x2="305" y2="204" stroke="var(--ink)" stroke-width="1"/>
-              <line x1="278" y1="212" x2="312" y2="212" stroke="var(--ink)" stroke-width="1"/>
-              <text x="295" y="228" text-anchor="middle"
-                    font-family="Georgia" font-size="7" font-weight="900"
-                    fill="var(--ink)">TESTIMONY</text>
-            </g>
-
-            <!-- 证据链（从三份证物连向放大镜） -->
-            <path class="pr-link l1" d="M 85 175 Q 100 130 160 115"/>
-            <path class="pr-link l2" d="M 190 175 Q 190 140 190 115"/>
-            <path class="pr-link l3" d="M 295 175 Q 280 130 220 115"/>
-
-            <!-- 大放大镜（倾斜的）-->
-            <g class="pr-magnifier">
-              <!-- 放大镜手柄 -->
-              <line x1="240" y1="155" x2="300" y2="215"
-                    stroke="var(--kraft)" stroke-width="14" stroke-linecap="round"/>
-              <line x1="240" y1="155" x2="300" y2="215"
-                    stroke="var(--ink)" stroke-width="14" stroke-linecap="round"
-                    opacity=".35"/>
-              <!-- 手柄金属环 -->
-              <circle cx="240" cy="155" r="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 手柄外描边 -->
-              <line x1="240" y1="155" x2="300" y2="215"
-                    stroke="var(--ink)" stroke-width="3" stroke-linecap="round" opacity="0"/>
-
-              <!-- 镜片外圈（持续旋转的虚线） -->
-              <g class="pr-lens-ring">
-                <circle cx="190" cy="110" r="72" fill="none" stroke="var(--uv)"
-                        stroke-width="2" stroke-dasharray="4 6"/>
-              </g>
-
-              <!-- 镜片玻璃 -->
-              <circle cx="190" cy="110" r="64" fill="url(#prLensGrad)"
-                      stroke="var(--uv)" stroke-width="3"/>
-              <circle cx="190" cy="110" r="64" fill="none" stroke="var(--ink)" stroke-width="1" opacity=".3"/>
-
-              <!-- 镜片内：指纹（逐渐显现） -->
-              <g clip-path="circle(64px at 190px 110px)">
-                <ellipse class="pr-fingerprint f1" cx="190" cy="110" rx="52" ry="58"/>
-                <ellipse class="pr-fingerprint f2" cx="190" cy="110" rx="44" ry="50"/>
-                <ellipse class="pr-fingerprint f3" cx="190" cy="110" rx="36" ry="42"/>
-                <ellipse class="pr-fingerprint f4" cx="190" cy="110" rx="28" ry="34"/>
-                <ellipse class="pr-fingerprint f5" cx="190" cy="110" rx="20" ry="26"/>
-                <ellipse class="pr-fingerprint f6" cx="190" cy="110" rx="12" ry="18"/>
-              </g>
-
-              <!-- 镜片内的扫描光 -->
-              <g clip-path="circle(64px at 190px 110px)">
-                <rect class="pr-lens-scan" x="130" y="90" width="120" height="6"
-                      fill="var(--uv)" opacity=".5"/>
-              </g>
-
-              <!-- 镜片上的高光 -->
-              <ellipse class="pr-lens-shine" cx="168" cy="86" rx="18" ry="10"
-                       fill="var(--paper)" opacity=".3"/>
-
-              <!-- 紫外线扫描点（镜片右上角） -->
-              <circle class="pr-scan-dot" cx="255" cy="85" r="3" fill="var(--uv)"/>
-            </g>
-
-            <!-- 底部结论文字 -->
-            <g class="pr-conclusion">
-              <text x="190" y="288" text-anchor="middle"
-                    font-family="Helvetica" font-size="11" font-weight="900"
-                    fill="var(--uv)" letter-spacing="3">EVIDENCE CONFIRMED</text>
-            </g>
-
-            <!-- 结论勾 -->
-            <path class="pr-check" d="M 285 285 L 293 293 L 308 275"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/proof.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

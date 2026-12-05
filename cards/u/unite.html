@@ -472,6 +472,9 @@ body::before{
   .reveal,.reveal-left,.reveal-right,.reveal-scale{opacity:1;transform:none;}
   .compare-table tbody tr,.review-day{opacity:1;transform:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="unite">
@@ -545,41 +548,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">unite</span> = 五湖四海的人，<strong>汇聚成一股绳</strong>。
-          </p>
-          <p class="ic-sub">
-            不同颜色的小点 → 汇聚成中心核心；不同立场的人 → 团结成一个整体。<br>
-            更近一层：<b>united</b> 联合的、<b>unity</b> 团结、<b>union</b> 联盟。
-          </p>
+          <p class="ic-main"><span class="hl">unite</span> = 河两岸的人一起拉住绳子，把同一根木梁合到桥墩上。</p>
+          <p class="ic-sub">uni（一）+ -ite（动词）→ 使成为一体：联合、团结。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 260 240">
-            <!-- 中心核心 -->
-            <circle class="center-pulse" cx="130" cy="120" r="30" fill="var(--gold)" stroke="var(--ink)" stroke-width="3"/>
-            <circle cx="130" cy="120" r="16" fill="var(--cinnabar)" stroke="var(--ink)" stroke-width="2.5"/>
-            <text x="130" y="125" text-anchor="middle" font-family="Georgia" font-size="11" font-weight="bold" fill="var(--paper)">unite</text>
-
-            <!-- 五个汇聚的小点 -->
-            <g class="gather-dot gd1" style="--px:60px;--py:50px;">
-              <circle cx="60" cy="50" r="10" fill="var(--cinnabar)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-            <g class="gather-dot gd2" style="--px:200px;--py:55px;">
-              <circle cx="200" cy="55" r="10" fill="var(--sage)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-            <g class="gather-dot gd3" style="--px:55px;--py:185px;">
-              <circle cx="55" cy="185" r="10" fill="var(--indigo)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-            <g class="gather-dot gd4" style="--px:205px;--py:190px;">
-              <circle cx="205" cy="190" r="10" fill="var(--plum)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-            <g class="gather-dot gd5" style="--px:130px;--py:30px;">
-              <circle cx="130" cy="30" r="10" fill="var(--gold)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-
-            <!-- 外围小虚线环 -->
-            <circle cx="130" cy="120" r="90" fill="none" stroke="var(--cinnabar)" stroke-width="1.5" stroke-dasharray="4 6" opacity=".35"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/unite.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

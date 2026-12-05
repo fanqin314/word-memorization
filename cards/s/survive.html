@@ -314,6 +314,9 @@ body::before{
   .hero{padding:90px 64px 66px;}
   .word-anim{font-size:130px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -365,22 +368,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">survive</span> = 灾难过去了，你还在；年轮又多了一圈。</p>
-          <p class="ic-sub">三层意思：<b>活下来</b>（survive the accident）、<b>挺过</b>（survive the winter）、<b>比…活得久</b>（She survived her husband）。<br>它是及物动词，灾难直接作宾语，不加 from / in。</p>
+          <p class="ic-main"><span class="hl">survive</span> = 大火把树烧成焦黑，中间却抽出一株嫩绿的新芽，还活着。</p>
+          <p class="ic-sub">sur-（超过）+ vive（活）→ 活得比灾难更久：幸存、存活。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 300 300" role="img" aria-label="树桩年轮一圈圈长开，一株幼苗破土而出">
-            <circle class="sv-ring sv-r1" cx="150" cy="150" r="74"/>
-            <circle class="sv-ring sv-r2" cx="150" cy="150" r="54"/>
-            <circle class="sv-ring sv-r3" cx="150" cy="150" r="34"/>
-            <circle class="sv-ring sv-r4" cx="150" cy="150" r="14"/>
-            <circle class="sv-core" cx="150" cy="150" r="4"/>
-            <path class="sv-sprout" d="M150 236 v-52"/>
-            <path class="sv-leaf" d="M150 196 c-26 -2 -34 -20 -32 -34 c16 0 32 12 32 34z"/>
-            <path class="sv-leaf lf2" d="M150 182 c24 -3 31 -19 29 -32 c-15 0 -29 11 -29 32z"/>
-            <path class="sv-ground" d="M36 244 h228"/>
-            <text class="sv-note" x="150" y="278" text-anchor="middle">ONE MORE RING</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/survive.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

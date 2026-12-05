@@ -504,6 +504,9 @@ body::before{
   .reveal,.reveal-left,.reveal-right,.reveal-scale{opacity:1;transform:none;}
   .compare-table tbody tr,.review-day{opacity:1;transform:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="union">
@@ -582,40 +585,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">union</span> = 五个环<strong>环环相扣</strong>，串成一条不断裂的链。
-          </p>
-          <p class="ic-sub">
-            工人 link 工人 → 工会；国家 link 国家 → 联盟；两个人 link → 婚姻（a union）。<br>
-            名词形式强调"联合后的<b>实体/组织</b>"。
-          </p>
+          <p class="ic-main"><span class="hl">union</span> = 工人们和负责人围坐一桌，把安全帽和手套摊在桌上一块儿商量。</p>
+          <p class="ic-sub">uni（一）+ -on（名词后缀）→ 合成一个：联合、工会、联盟。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 280 240">
-            <!-- 五个彩色环，围成一圈环环相扣 -->
-            <circle class="ring-chain rc1" cx="140" cy="60" r="22" />
-            <circle class="ring-chain rc2" cx="210" cy="110" r="22" />
-            <circle class="ring-chain rc3" cx="185" cy="185" r="22" />
-            <circle class="ring-chain rc4" cx="95" cy="185" r="22" />
-            <circle class="ring-chain rc5" cx="70" cy="110" r="22" />
-
-            <!-- 中心动态环 -->
-            <circle class="center-ring" cx="140" cy="120" r="38" />
-            <circle class="center-ring" cx="140" cy="120" r="52" style="animation-delay:-10s" />
-
-            <!-- 中心文字 -->
-            <circle cx="140" cy="120" r="30" fill="var(--mustard)" stroke="var(--ink)" stroke-width="3"/>
-            <text x="140" y="126" text-anchor="middle" font-family="Georgia" font-size="14" font-weight="bold" fill="var(--ink)">union</text>
-
-            <!-- 连接线（象征环环相扣） -->
-            <g opacity=".55">
-              <line x1="140" y1="82" x2="140" y2="90" stroke="var(--mustard)" stroke-width="2.5" stroke-dasharray="3 4"/>
-              <line x1="188" y1="110" x2="180" y2="113" stroke="var(--brick)" stroke-width="2.5" stroke-dasharray="3 4"/>
-              <line x1="175" y1="170" x2="165" y2="163" stroke="var(--olive)" stroke-width="2.5" stroke-dasharray="3 4"/>
-              <line x1="105" y1="170" x2="115" y2="163" stroke="var(--slate)" stroke-width="2.5" stroke-dasharray="3 4"/>
-              <line x1="92" y1="110" x2="100" y2="113" stroke="var(--plum)" stroke-width="2.5" stroke-dasharray="3 4"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/union.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

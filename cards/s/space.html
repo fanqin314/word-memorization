@@ -509,6 +509,9 @@ body::before{
   .reveal,.reveal-left,.reveal-right,.reveal-scale{opacity:1;transform:none;}
   .compare-table tbody tr,.review-day{opacity:1;transform:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="space">
@@ -583,43 +586,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">space</span> = 一切事物之间<strong>空出来的位置</strong>。
-          </p>
-          <p class="ic-sub">
-            星际之间 → 太空；字句之间 → 留白；人与人之间 → 私人空间。
-          </p>
+          <p class="ic-main"><span class="hl">space</span> = 同一副车架两端各停一辆车，中间空出一大段距离。</p>
+          <p class="ic-sub">space（空间）→ 中间空出来的地方：空间、空地；宇宙也叫 space。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 240 220">
-            <!-- 中心行星 -->
-            <circle cx="120" cy="110" r="34" fill="var(--nebula)" stroke="var(--ink)" stroke-width="3"/>
-            <ellipse cx="120" cy="110" rx="34" ry="8" fill="none" stroke="var(--ink)" stroke-width="1.5" opacity=".5"/>
-            <ellipse cx="120" cy="110" rx="8" ry="34" fill="none" stroke="var(--ink)" stroke-width="1.5" opacity=".5"/>
-            <circle cx="108" cy="100" r="4" fill="var(--star)" opacity=".7"/>
-            <circle cx="130" cy="118" r="6" fill="var(--star)" opacity=".5"/>
-            <circle cx="118" cy="122" r="3" fill="var(--star)" opacity=".6"/>
-
-            <!-- 轨道环 -->
-            <ellipse class="planet-orbit" cx="120" cy="110" rx="95" ry="45"/>
-            <ellipse class="planet-orbit" cx="120" cy="110" rx="70" ry="70" style="animation-delay:-3s"/>
-
-            <!-- 卫星绕行 -->
-            <g class="satellite-small">
-              <circle cx="215" cy="110" r="7" fill="var(--sol)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-            <g class="satellite-small" style="animation-delay:-5s">
-              <circle cx="190" cy="110" r="5" fill="var(--comet)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-
-            <!-- 远处星星 -->
-            <circle class="star-pulse" cx="30" cy="40" r="2.5" fill="var(--star)"/>
-            <circle class="star-pulse" cx="200" cy="30" r="2" fill="var(--star)" style="animation-delay:1s"/>
-            <circle class="star-pulse" cx="210" cy="180" r="3" fill="var(--star)" style="animation-delay:2s"/>
-            <circle class="star-pulse" cx="40" cy="190" r="2" fill="var(--star)" style="animation-delay:.5s"/>
-            <circle class="star-pulse" cx="20" cy="120" r="2" fill="var(--star)" style="animation-delay:1.5s"/>
-            <circle class="star-pulse" cx="220" cy="70" r="1.5" fill="var(--star)" style="animation-delay:2.5s"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/space.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

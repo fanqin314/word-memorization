@@ -526,6 +526,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-rope,.hero-strings,.hero-spring,.hero-fist,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="tight">
@@ -631,94 +634,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">tight</span> = 一根橡皮筋从<strong>松弛的波浪</strong>被拉到<strong>笔直绷紧</strong>。
-          </p>
-          <p class="ic-sub">
-            物理紧：tight lid（拧紧的盖子）、tight shoes（挤脚的鞋）；<br>
-            时间紧：a tight schedule（紧凑的日程）；<br>
-            金钱紧：money is tight（手头紧）；<br>
-            关系紧：a tight-knit family（关系紧密的家庭）。<br>
-            核心：<b>"几乎没有余量的紧"</b>——可触、可见、可感。
-          </p>
+          <p class="ic-main"><span class="hl">tight</span> = 他用力把扣子往扣眼里按，外套紧紧裹着，扣子几乎合不上。</p>
+          <p class="ic-sub">tight（紧）→ 绷得没有余量：紧的、紧绷的；时间紧、手头紧也用它。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="tgBandGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#E8C9A8"/>
-                <stop offset="50%" stop-color="#F5B93F"/>
-                <stop offset="100%" stop-color="#E53935"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 左侧固定桩 -->
-            <g>
-              <circle class="tg-anchor-left" cx="35" cy="150" r="14"/>
-              <circle cx="35" cy="150" r="5" fill="var(--ink)"/>
-            </g>
-
-            <!-- 右侧固定桩 -->
-            <g>
-              <circle class="tg-anchor-right" cx="345" cy="150" r="14"/>
-              <circle cx="345" cy="150" r="5" fill="var(--ink)"/>
-            </g>
-
-            <!-- 张力波纹（绷紧时从中心扩散） -->
-            <circle class="tg-ring" cx="190" cy="150" r="50"/>
-            <circle class="tg-stress" cx="190" cy="150" r="30"/>
-            <circle class="tg-stress s2" cx="190" cy="150" r="30"/>
-            <circle class="tg-stress s3" cx="190" cy="150" r="30"/>
-
-            <!-- 两侧张力线（从锚点向中心闪） -->
-            <line class="tg-pull" x1="49" y1="150" x2="150" y2="150"/>
-            <line class="tg-pull" x1="331" y1="150" x2="230" y2="150" style="animation-delay:-2s"/>
-
-            <!-- 主橡皮筋（从波浪到绷直） -->
-            <path class="tg-band"
-                  d="M 35 150 Q 90 90 145 150 Q 200 210 255 150 Q 300 90 345 150"
-                  fill="none" stroke="url(#tgBandGrad)" stroke-width="8" stroke-linecap="round"/>
-
-            <!-- 绷紧时的高光（中间闪一下） -->
-            <g class="tg-shine">
-              <rect x="120" y="145" width="140" height="10" rx="5" fill="var(--paper)" opacity=".35"/>
-            </g>
-
-            <!-- 中间拉手（拉紧动作） -->
-            <g class="tg-handle">
-              <!-- 钩子形状 -->
-              <path d="M 190 130 Q 200 130 200 140 L 200 160 Q 200 170 190 170"
-                    fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="190" cy="150" r="5" fill="var(--tension)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-
-            <!-- 张力百分比 -->
-            <g class="tg-percent">
-              <text x="330" y="60" text-anchor="middle"
-                    font-family="Helvetica" font-size="14" font-weight="900"
-                    fill="var(--tension)">100%</text>
-              <text x="330" y="78" text-anchor="middle"
-                    font-family="Georgia" font-size="9" font-weight="700"
-                    fill="var(--ink)" opacity=".7">TENSION</text>
-            </g>
-
-            <!-- 顶部 TIGHT 文字弹出 -->
-            <g class="tg-text">
-              <text x="190" y="270" text-anchor="middle"
-                    font-family="Helvetica" font-size="14" font-weight="900"
-                    fill="var(--tension)" letter-spacing="4">TIGHT</text>
-              <line x1="140" y1="278" x2="240" y2="278"
-                    stroke="var(--tension)" stroke-width="1.5" opacity=".7"/>
-            </g>
-
-            <!-- 两侧刻度（表示"没有余量"） -->
-            <g opacity=".5">
-              <line x1="35" y1="185" x2="35" y2="215" stroke="var(--ink)" stroke-width="1.5"/>
-              <line x1="345" y1="185" x2="345" y2="215" stroke="var(--ink)" stroke-width="1.5"/>
-              <text x="35" y="228" text-anchor="middle" font-family="Georgia" font-size="9" fill="var(--ink)" opacity=".7">0</text>
-              <text x="345" y="228" text-anchor="middle" font-family="Georgia" font-size="9" fill="var(--ink)" opacity=".7">0</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/tight.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

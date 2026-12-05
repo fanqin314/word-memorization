@@ -315,6 +315,9 @@ body::before{
   .hero{padding:90px 64px 66px;}
   .word-anim{font-size:136px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -366,25 +369,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">reduce</span> = 把数量往回带，一路走低；走到最后就"归纳"成一个结论。</p>
-          <p class="ic-sub">三个高频义：<b>减少</b>数量、<b>降低</b>程度、<b>归纳为</b>（reduce A to B）。<br>搭配方向别混：reduce <b>by</b> 10% 是"降了 10%"，reduce <b>to</b> 10% 是"降到 10%"。</p>
+          <p class="ic-main"><span class="hl">reduce</span> = 她给第二只盘子少盛了一勺，饭量就这么一点点减下来。</p>
+          <p class="ic-sub">re-（向后）+ duc（引）→ 往回引、往下拉：减少、降低。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280" role="img" aria-label="柱状图逐级下降，趋势线画出下降百分之三十二">
-            <path class="rd-grid" d="M26 226 h292"/>
-            <path class="rd-grid" d="M26 172 h292"/>
-            <path class="rd-grid" d="M26 118 h292"/>
-            <path class="rd-grid" d="M26 64 h292"/>
-            <rect class="rd-bar rd-b1" x="34" y="92" width="34" height="134" rx="3"/>
-            <rect class="rd-bar rd-b2" x="92" y="112" width="34" height="114" rx="3"/>
-            <rect class="rd-bar rd-b3" x="150" y="136" width="34" height="90" rx="3"/>
-            <rect class="rd-bar rd-b4" x="208" y="158" width="34" height="68" rx="3"/>
-            <rect class="rd-bar hot rd-b5" x="266" y="180" width="34" height="46" rx="3"/>
-            <path class="rd-trend" d="M51 78 L109 98 L167 122 L225 146 L283 168"/>
-            <rect class="rd-tag" x="220" y="24" width="86" height="34" rx="4"/>
-            <text class="rd-tagtxt" x="263" y="47" text-anchor="middle">-32%</text>
-            <text class="rd-note" x="170" y="262" text-anchor="middle">KEEP BRINGING IT DOWN</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/reduce.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

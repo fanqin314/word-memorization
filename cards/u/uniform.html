@@ -464,6 +464,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-grid,.hero-glow,.hero-coat,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="uniform">
@@ -578,90 +581,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">uniform</span> = 三个原本<strong>高矮不一、衣着各异</strong>的人，套上同一件制服后，<strong>齐刷刷站成一排</strong>。
-          </p>
-          <p class="ic-sub">
-            名词 → 制服：让一个群体"形式上统一"的衣服；<br>
-            形容词 → 统一的：标准、速度、颜色完全一致；<br>
-            词源 → uni（一）+ form（形式）= 只有一个形式。<br>
-            核心：<b>"抹平差异，归于一体"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">uniform</span> = 仓库里几个人穿着同一种深蓝工装，同样的帽子、同样的袖口。</p>
+          <p class="ic-sub">uni（一）+ form（形式）→ 大家同一个形式：制服；样式一致：统一的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="ufGlowGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#C8923C" stop-opacity=".30"/>
-                <stop offset="100%" stop-color="#28365C" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 背景网格 -->
-            <g class="uf-grid" stroke="var(--paper)" stroke-width="0.7">
-              <line x1="20" y1="76" x2="360" y2="76"/>
-              <line x1="20" y1="126" x2="360" y2="126"/>
-              <line x1="20" y1="176" x2="360" y2="176"/>
-              <line x1="95" y1="40" x2="95" y2="248"/>
-              <line x1="190" y1="40" x2="190" y2="248"/>
-              <line x1="285" y1="40" x2="285" y2="248"/>
-            </g>
-
-            <!-- 顶部光晕 -->
-            <rect x="20" y="40" width="340" height="120" fill="url(#ufGlowGrad)" opacity=".5"/>
-
-            <!-- 头顶公式标注 -->
-            <g class="uf-caption">
-              <text x="190" y="34" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="11" font-weight="900"
-                    letter-spacing="3" fill="var(--brass)">UNI- + FORM</text>
-            </g>
-
-            <!-- 人形之间的等距虚线 -->
-            <line class="uf-equal" x1="95" y1="60" x2="285" y2="60"/>
-
-            <!-- 地面基线 -->
-            <line class="uf-base" x1="26" y1="232" x2="354" y2="232"
-                  stroke="var(--brass)" stroke-width="2.5" stroke-linecap="round"/>
-
-            <!-- ===== 人形 1 ===== -->
-            <g class="uf-fig f1" style="--coat0:#8A8A67">
-              <rect class="cap" x="81" y="132" width="28" height="9" rx="2"/>
-              <circle class="head" cx="95" cy="158" r="13"/>
-              <path class="coat" d="M 78 232 L 82 182 Q 95 174 108 182 L 112 232 Z"/>
-              <rect class="ep" x="80" y="180" width="30" height="5" rx="1.5"/>
-              <circle class="badge" cx="95" cy="202" r="3.5"/>
-            </g>
-
-            <!-- ===== 人形 2 ===== -->
-            <g class="uf-fig f2" style="--coat0:#A5382F">
-              <rect class="cap" x="176" y="132" width="28" height="9" rx="2"/>
-              <circle class="head" cx="190" cy="158" r="13"/>
-              <path class="coat" d="M 173 232 L 177 182 Q 190 174 203 182 L 207 232 Z"/>
-              <rect class="ep" x="175" y="180" width="30" height="5" rx="1.5"/>
-              <circle class="badge" cx="190" cy="202" r="3.5"/>
-            </g>
-
-            <!-- ===== 人形 3 ===== -->
-            <g class="uf-fig f3" style="--coat0:#5C7FA8">
-              <rect class="cap" x="271" y="132" width="28" height="9" rx="2"/>
-              <circle class="head" cx="285" cy="158" r="13"/>
-              <path class="coat" d="M 268 232 L 272 182 Q 285 174 298 182 L 302 232 Z"/>
-              <rect class="ep" x="270" y="180" width="30" height="5" rx="1.5"/>
-              <circle class="badge" cx="285" cy="202" r="3.5"/>
-            </g>
-
-            <!-- 底部等距标尺：统一后依次点亮 -->
-            <line x1="60" y1="252" x2="320" y2="252"
-                  stroke="var(--paper)" stroke-width="1.5" opacity=".5"/>
-            <line class="uf-tick t1" x1="95"  y1="246" x2="95"  y2="258"/>
-            <line class="uf-tick t2" x1="190" y1="246" x2="190" y2="258"/>
-            <line class="uf-tick t3" x1="285" y1="246" x2="285" y2="258"/>
-
-            <text x="190" y="278" text-anchor="middle"
-                  font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                  letter-spacing="2.5" fill="var(--paper)" opacity=".55">SAME FORM · SAME DISTANCE</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/uniform.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

@@ -432,6 +432,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-orbit,.hero-planet,.hero-sat-side,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="satellite">
@@ -571,77 +574,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">satellite</span> = 一颗<strong>绕着行星转、还不停往下发信号</strong>的小机器。
-          </p>
-          <p class="ic-sub">
-            绕着地球转 → 人造卫星；绕着木星转 → 木星的天然卫星；绕着强国转 → 附属国（satellite state）。<br>
-            核心：<b>"绕着某物转"</b> + <b>"附属关系"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">satellite</span> = 卫星张开两块太阳能板，在云层上方一圈圈绕着地球转。</p>
+          <p class="ic-sub">satelles（拉丁语“随从”）→ 一直跟着行星转的随从：卫星、人造卫星。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280">
-            <defs>
-              <radialGradient id="stPlanetGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#5D8FE0"/>
-                <stop offset="80%" stop-color="#3D6FB8"/>
-                <stop offset="100%" stop-color="#1E3060"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 背景星点 -->
-            <circle class="st-star" cx="40" cy="40" r="2" fill="var(--paper)"/>
-            <circle class="st-star s2" cx="300" cy="50" r="2.5" fill="var(--paper)"/>
-            <circle class="st-star s3" cx="290" cy="240" r="2" fill="var(--paper)"/>
-            <circle class="st-star s4" cx="50" cy="250" r="2.5" fill="var(--paper)"/>
-            <circle class="st-star s5" cx="120" cy="30" r="1.5" fill="var(--paper)"/>
-            <circle class="st-star s2" cx="220" cy="260" r="1.8" fill="var(--paper)"/>
-
-            <!-- 中央行星 -->
-            <g class="st-planet">
-              <circle cx="170" cy="140" r="45" fill="url(#stPlanetGlow)" stroke="var(--ink)" stroke-width="2.5"/>
-              <!-- 大陆 -->
-              <ellipse cx="155" cy="128" rx="12" ry="8" fill="var(--space)" opacity=".55"/>
-              <ellipse cx="180" cy="150" rx="10" ry="12" fill="var(--space)" opacity=".55"/>
-              <ellipse cx="165" cy="165" rx="8" ry="5" fill="var(--space)" opacity=".5"/>
-              <!-- 高光 -->
-              <ellipse cx="152" cy="122" rx="8" ry="5" fill="var(--paper)" opacity=".3"/>
-            </g>
-
-            <!-- 卫星公转轨道（虚线） -->
-            <circle cx="170" cy="140" r="100" fill="none"
-                    stroke="var(--paper)" stroke-width="1.5"
-                    stroke-dasharray="4 6" opacity=".4" class="st-trail"/>
-
-            <!-- 卫星公转中的本体 -->
-            <g class="st-satellite-orbit">
-              <g class="st-satellite-body">
-                <!-- 卫星本体 -->
-                <rect x="255" y="128" width="24" height="24" rx="3" fill="var(--titanium)" stroke="var(--ink)" stroke-width="2"/>
-                <!-- 太阳能板（左） -->
-                <rect class="st-panel" x="228" y="132" width="26" height="16" rx="2" fill="var(--panel-cyan)" stroke="var(--ink)" stroke-width="1.8"/>
-                <line x1="234" y1="132" x2="234" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <line x1="240" y1="132" x2="240" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <line x1="246" y1="132" x2="246" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <!-- 太阳能板（右） -->
-                <rect class="st-panel p2" x="280" y="132" width="26" height="16" rx="2" fill="var(--panel-cyan)" stroke="var(--ink)" stroke-width="1.8"/>
-                <line x1="286" y1="132" x2="286" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <line x1="292" y1="132" x2="292" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <line x1="298" y1="132" x2="298" y2="148" stroke="var(--ink)" stroke-width="1" opacity=".5"/>
-                <!-- 天线 -->
-                <line x1="267" y1="128" x2="267" y2="112" stroke="var(--ink)" stroke-width="2"/>
-                <circle cx="267" cy="108" r="3.5" fill="var(--signal-gold)" stroke="var(--ink)" stroke-width="1.5"/>
-                <!-- 信号波纹 -->
-                <circle class="st-signal" cx="267" cy="108" r="10" fill="none" stroke="var(--signal-gold)" stroke-width="1.5"/>
-                <circle class="st-signal s2" cx="267" cy="108" r="10" fill="none" stroke="var(--signal-gold)" stroke-width="1.5"/>
-                <circle class="st-signal s3" cx="267" cy="108" r="10" fill="none" stroke="var(--signal-gold)" stroke-width="1.5"/>
-              </g>
-            </g>
-
-            <!-- 轨道上的其他小点 -->
-            <circle cx="170" cy="40" r="3" fill="var(--signal-gold)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle cx="170" cy="240" r="3" fill="var(--panel-cyan)" stroke="var(--ink)" stroke-width="1.5"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/satellite.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
