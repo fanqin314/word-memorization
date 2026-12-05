@@ -1,0 +1,115 @@
+{
+  "word": "site",
+  "ipaUK": "saɪt",
+  "ipaUS": "saɪt",
+  "pos": "n. & v.",
+  "gloss": "地点 · 场地 | 网站 | 选址",
+  "skin": {
+    "name": "围栏里的那一片工地",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#FAF4E7", "paper2": "#E7D9C0",
+      "accent": "#8A5A32", "accentSoft": "#EFDAC6",
+      "c2": "#3F6169", "c2Soft": "#D7E3E6",
+      "c3": "#7C7139", "c3Soft": "#EBE3C4",
+      "ink": "#1B1916", "deep": "#242019"
+    }
+  },
+  "root": {
+    "stem": "拉丁 situs（位置、地点）",
+    "origin": "拉丁 situs＝放置处、位置，源自 sinere（放下、安置）；经古法语 site 进入英语，先指「建筑所在的那块地」",
+    "sense": "东西被安置的那一处 → 地点、场地；把网页安放的那一处 → 网站"
+  },
+  "family": [
+    { "pos": "n.", "w": "website", "p": "/ˈwebsaɪt/", "m": "网站" },
+    { "pos": "n.", "w": "situation", "p": "/ˌsɪtʃuˈeɪʃn/", "m": "情况；处境" },
+    { "pos": "v.", "w": "situate", "p": "/ˈsɪtʃueɪt/", "m": "使位于" },
+    { "pos": "adj.", "w": "situated", "p": "/ˈsɪtʃueɪtɪd/", "m": "位于……的" },
+    { "pos": "n.", "w": "siting", "p": "/ˈsaɪtɪŋ/", "m": "选址" },
+    { "pos": "n.", "w": "campsite", "p": "/ˈkæmpsaɪt/", "m": "营地" }
+  ],
+  "scene": {
+    "main": "围栏圈起一片红土空地，塔吊的臂伸到半空，钢筋和模板堆在角落，两个戴黄帽的人站在坑边对图纸，围栏外还有一排待拆的旧屋——被选定的那一块地",
+    "sub": "situs（位置）→ 东西被安放的那一处：地点、场地",
+    "template": "grid",
+    "labels": ["选定的那块地"]
+  },
+  "collocations": [
+    { "pattern": "a building site", "meaning": "建筑工地" },
+    { "pattern": "the site of", "meaning": "……的所在地" },
+    { "pattern": "on site", "meaning": "在现场、在工地" },
+    { "pattern": "a website", "meaning": "网站" },
+    { "pattern": "choose a site", "meaning": "选址" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory was built on the {{w}} of an old mill.",
+      "cn": "这座工厂建在一座旧磨坊的旧址上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "All workers must wear helmets on {{w}}.",
+      "cn": "所有工人在工地上都必须戴安全帽。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The town has chosen a {{w}} for the new hospital.",
+      "cn": "镇上已为新医院选好地址。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "You can find the timetable on the school {{w}}.",
+      "cn": "课程表可以在学校网站上找到。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "同音",
+      "text": "site（地点）、sight（视力、景象）、cite（引用）读音相同，写作时要按意思选词。",
+      "wrong": "The building sight was covered with mud.",
+      "right": "The building site was covered with mud."
+    },
+    {
+      "tip": "介词",
+      "text": "「在工地上」用 on site 或 on the site，不用 in site。",
+      "wrong": "The engineers are in site today.",
+      "right": "The engineers are on site today."
+    },
+    {
+      "tip": "词形",
+      "text": "site 是名词，situate 才是动词「使位于」，别把 site 当动词随意用。",
+      "wrong": "The school is sited near the river.（少见）",
+      "right": "The school is situated near the river."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["site", "地点、场地（可指工地、网站）", "a building site"],
+      ["sight", "视力；景象", "a wonderful sight"],
+      ["cite", "引用（动）", "cite a study"],
+      ["location", "位置（偏地理坐标）", "an ideal location"],
+      ["spot", "（具体的）一点、地点", "a quiet spot"],
+      ["venue", "（活动）举办地", "the concert venue"]
+    ],
+    "chant": "场地是 site，景象视力 sight，引用叫 cite，坐标位置 location，一个点是 spot，活动场地 venue。"
+  },
+  "fills": [
+    { "sentence": "The new library will be built on this ___.", "answer": "site", "hint": "名词：地点" },
+    { "sentence": "Visitors must report to the office on ___.", "answer": "site", "hint": "固定搭配：在现场" },
+    { "sentence": "The school is ___ d near the river.", "answer": "situate", "hint": "动词：位于（situated）" },
+    { "sentence": "The current economic ___ is rather difficult.", "answer": "situation", "hint": "名词：形势" },
+    { "sentence": "You can book tickets on the ___ site.", "answer": "web", "hint": "复合词：网站（website）" }
+  ],
+  "review": [
+    "区分 site / sight / cite 三个同音词",
+    "记住 on site 的介词",
+    "说明 site 与 situation 的关系",
+    "复述围栏里那片工地的画面"
+  ],
+  "writeSample": "A fence rings a stretch of red earth where a crane arm hangs overhead, steel bars and formwork stacked in a corner, two workers in yellow helmets standing at the edge of the pit with drawings, and a row of old houses waiting to come down outside—the chosen patch of ground."
+}

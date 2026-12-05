@@ -1,0 +1,115 @@
+{
+  "word": "support",
+  "ipaUK": "səˈpɔːt",
+  "ipaUS": "səˈpɔːrt",
+  "pos": "v. & n.",
+  "gloss": "支持 · 支撑 | 供养 | 支持（者）",
+  "skin": {
+    "name": "扶住车后座的那只手",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#FBF5E9", "paper2": "#E9DBC2",
+      "accent": "#41697B", "accentSoft": "#D6E4E9",
+      "c2": "#A9603C", "c2Soft": "#F2DBCA",
+      "c3": "#77713E", "c3Soft": "#EAE3C6",
+      "ink": "#1A1C1A", "deep": "#232620"
+    }
+  },
+  "root": {
+    "stem": "拉丁 sub-（在下）+ portare（拿、扛）",
+    "origin": "拉丁 supportare＝从下面往上托；sub（在下）+ portare（扛）→ 在底下扛住",
+    "sense": "从底下托住 → 支撑；托住一个人 → 供养；托住一句话 → 支持、赞成"
+  },
+  "family": [
+    { "pos": "n.", "w": "supporter", "p": "/səˈpɔːtə(r)/", "m": "支持者；拥护者" },
+    { "pos": "adj.", "w": "supportive", "p": "/səˈpɔːtɪv/", "m": "支持的；给予帮助的" },
+    { "pos": "adj.", "w": "supporting", "p": "/səˈpɔːtɪŋ/", "m": "配角的；支撑的" },
+    { "pos": "n.", "w": "support", "p": "/səˈpɔːt/", "m": "支撑物；支持" },
+    { "pos": "adv.", "w": "supportively", "p": "/səˈpɔːtɪvli/", "m": "支持地" },
+    { "pos": "n.", "w": "unsupported", "p": "/ˌʌnsəˈpɔːtɪd/", "m": "未获支持的；无支撑的" }
+  ],
+  "scene": {
+    "main": "湖边小路上，大人一手扶着小孩自行车后座，一手护着车把，小孩踩着踏板往前晃，车轮后还带着辅助轮，草地上横着一辆车——底下托住的那只手",
+    "sub": "sub-（在下）+ portare（扛）→ 在底下扛住：支撑、支持",
+    "template": "waves",
+    "labels": ["在底下托住"]
+  },
+  "collocations": [
+    { "pattern": "support sb in sth", "meaning": "在某事上支持某人" },
+    { "pattern": "give support to", "meaning": "给予支持" },
+    { "pattern": "financial support", "meaning": "经济支持" },
+    { "pattern": "in support of", "meaning": "为支持……" },
+    { "pattern": "a support system", "meaning": "支撑体系" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Parents should {{w}} their children's own choices.",
+      "cn": "父母应当支持孩子自己的选择。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bridge is {{w}}ed by two stone pillars.",
+      "cn": "这座桥由两根石柱支撑。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "She works two jobs to {{w}} her family.",
+      "cn": "她打两份工养家。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thank you for your {{w}} during a hard year.",
+      "cn": "谢谢你在这艰难的一年里的支持。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "support 作名词不可数，不说 a support；要数量可说 some support / a lot of support。",
+      "wrong": "He gave me a great support.",
+      "right": "He gave me a lot of support."
+    },
+    {
+      "tip": "介词",
+      "text": "「支持某人做某事」用 support sb in doing sth 或 support sb's doing，不用 support sb to do。",
+      "wrong": "They supported me to start the business.",
+      "right": "They supported me in starting the business."
+    },
+    {
+      "tip": "形近",
+      "text": "supportive 是「给予支持的」，supporting 多指「配角的、支撑的」，别混用。",
+      "wrong": "My family has been very supporting.",
+      "right": "My family has been very supportive."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["support", "支持、支撑（最常用）", "support a plan"],
+      ["back", "支持（口语，带背书意味）", "back the proposal"],
+      ["assist", "协助（提供具体帮助）", "assist the teacher"],
+      ["sustain", "维持、支撑（长期承载）", "sustain growth"],
+      ["sponsor", "赞助（出钱）", "sponsor a team"],
+      ["bear", "承受（重量、压力）", "bear the weight"]
+    ],
+    "chant": "支持支撑 support，口头支持 back，具体协助 assist，长期维持 sustain，出钱赞助 sponsor，承重承受 bear。"
+  },
+  "fills": [
+    { "sentence": "Her family fully ___ s her decision.", "answer": "support", "hint": "动词第三人称：支持" },
+    { "sentence": "The roof is ___ ed by four wooden beams.", "answer": "support", "hint": "动词：支撑" },
+    { "sentence": "He works hard to ___ his parents.", "answer": "support", "hint": "动词：供养" },
+    { "sentence": "They signed the letter in ___ of the plan.", "answer": "support", "hint": "固定搭配：in support of" },
+    { "sentence": "My teachers were always very ___ ive.", "answer": "support", "hint": "形容词：支持的（supportive）" }
+  ],
+  "review": [
+    "记住 support sb in doing 的搭配",
+    "区分 support / back / sustain",
+    "说明 support 为什么不可数",
+    "复述扶住自行车后座的画面"
+  ],
+  "writeSample": "On a lakeside path an adult steadies the back of a child's bicycle with one hand and guards the handlebar with the other, the child wobbling forward on the pedals, training wheels still on, a second bike lying on the grass—the hand underneath holding it up."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "ground",
+  "ipaUK": "ɡraʊnd",
+  "ipaUS": "ɡraʊnd",
+  "pos": "n. & v.",
+  "gloss": "地面 · 土地 | 理由 · 依据 | （使）停飞",
+  "skin": {
+    "name": "菜园里的那一小片土",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#FAF5E9", "paper2": "#E8DAC1",
+      "accent": "#6E7A3E", "accentSoft": "#E2E7CE",
+      "c2": "#9C5E3C", "c2Soft": "#F1DBCA",
+      "c3": "#4A6675", "c3Soft": "#D8E3E8",
+      "ink": "#1A1B16", "deep": "#23241D"
+    }
+  },
+  "root": {
+    "stem": "古英语 grund（底面、深处）",
+    "origin": "古英语 grund＝底、地表，与德语 Grund（地面、理由）同源；由「脚下的底」引申出「立论的底」",
+    "sense": "脚踩着的那一层 → 地面、土地；话站得住的那一层 → 理由、依据；把人按在地上 → 停飞、禁足"
+  },
+  "family": [
+    { "pos": "n.", "w": "grounds", "p": "/ɡraʊndz/", "m": "理由；场地（复数）" },
+    { "pos": "n.", "w": "background", "p": "/ˈbækɡraʊnd/", "m": "背景" },
+    { "pos": "n.", "w": "playground", "p": "/ˈpleɪɡraʊnd/", "m": "操场" },
+    { "pos": "n.", "w": "underground", "p": "/ˈʌndəɡraʊnd/", "m": "地下的；地铁" },
+    { "pos": "adj.", "w": "groundless", "p": "/ˈɡraʊndləs/", "m": "毫无根据的" },
+    { "pos": "n.", "w": "grounding", "p": "/ˈɡraʊndɪŋ/", "m": "基础训练；接地" }
+  ],
+  "scene": {
+    "main": "小孩蹲在菜园的一小片松土上，两手把土扒开往小坑里塞种子，旁边铺着野餐垫和水壶，远处湖面发亮——脚底下这层能种出东西的土",
+    "sub": "grund（底）→ 脚下的那一层：地面；话站得住的那一层：理由",
+    "template": "dots",
+    "labels": ["脚下这层土"]
+  },
+  "collocations": [
+    { "pattern": "on the ground", "meaning": "在地上；在现场" },
+    { "pattern": "grounds for", "meaning": "……的理由" },
+    { "pattern": "on the grounds that", "meaning": "以……为理由" },
+    { "pattern": "break new ground", "meaning": "开辟新领域" },
+    { "pattern": "ground floor", "meaning": "一楼（英式）" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are no {{w}}s for refusing the request.",
+      "cn": "没有理由拒绝这个请求。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He was fired on the {{w}}s that he often came late.",
+      "cn": "他因经常迟到被解雇。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ball rolled along the {{w}} and stopped at the fence.",
+      "cn": "球顺着地面滚过去，停在栅栏边。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "The plane was {{w}}ed for two days by the storm.",
+      "cn": "暴风雨使这架飞机停飞了两天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数",
+      "text": "表「理由」时常用复数 grounds，且搭配 for 或 on the grounds that。",
+      "wrong": "There is no ground to complain.",
+      "right": "There are no grounds for complaint."
+    },
+    {
+      "tip": "介词",
+      "text": "「在地上」用 on the ground，「在地里（埋着）」才用 in the ground。",
+      "wrong": "The keys were lying in the ground.",
+      "right": "The keys were lying on the ground."
+    },
+    {
+      "tip": "动词义",
+      "text": "ground 作动词是「使停飞、禁足」，不是「落地」；落地是 land。",
+      "wrong": "The plane grounded safely at last.",
+      "right": "The plane landed safely at last."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["ground", "地面；理由；使停飞", "on the grounds that"],
+      ["floor", "（室内的）地板", "the kitchen floor"],
+      ["land", "陆地；土地（可耕、可拥有）", "a piece of land"],
+      ["earth", "泥土；地球", "wet earth"],
+      ["soil", "土壤（农学视角）", "rich soil"],
+      ["basis", "基础、依据（抽象）", "on a regular basis"]
+    ],
+    "chant": "室外地面 ground，室内地板 floor，可耕土地 land，泥土地球 earth，农作物 soil，抽象依据 basis。"
+  },
+  "fills": [
+    { "sentence": "There are no ___ s for such a claim.", "answer": "ground", "hint": "名词复数：理由（grounds）" },
+    { "sentence": "He refused on the ___ s that he was too busy.", "answer": "ground", "hint": "固定搭配：on the grounds that" },
+    { "sentence": "The children sat on the ___ and shared a picnic.", "answer": "ground", "hint": "名词：地面" },
+    { "sentence": "All flights were ___ ed by the heavy snow.", "answer": "ground", "hint": "动词：使停飞（grounded）" },
+    { "sentence": "The accusation is completely ___ less.", "answer": "ground", "hint": "形容词：毫无根据的（groundless）" }
+  ],
+  "review": [
+    "记住 grounds for 与 on the grounds that",
+    "区分 ground / floor / land / soil",
+    "说明 ground 作动词的意思",
+    "复述菜园里扒土下种的画面"
+  ],
+  "writeSample": "A child crouches on a patch of loosened soil in the vegetable garden, both hands scraping earth into a small hole to drop in seeds, a picnic mat and a water bottle beside her and the lake shining beyond—the layer underfoot that grows things."
+}

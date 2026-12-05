@@ -1,0 +1,115 @@
+{
+  "word": "official",
+  "ipaUK": "əˈfɪʃl",
+  "ipaUS": "əˈfɪʃl",
+  "pos": "adj. & n.",
+  "gloss": "官方的 · 正式的 | 官员",
+  "skin": {
+    "name": "桌前签字的那位",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F8F2E6", "paper2": "#E6D8C0",
+      "accent": "#3C566F", "accentSoft": "#D5E0E7",
+      "c2": "#9A6238", "c2Soft": "#F0DBC9",
+      "c3": "#7A733C", "c3Soft": "#EAE3C6",
+      "ink": "#191B1C", "deep": "#222528"
+    }
+  },
+  "root": {
+    "stem": "拉丁 officium（职务、本分）+ -al",
+    "origin": "拉丁 officium＝职责、公务，源自 opus（工作）+ facere（做）＝该做的事；officialis＝办差的人",
+    "sense": "按职责办的那一套 → 官方的、正式的；办差的那个人 → 官员"
+  },
+  "family": [
+    { "pos": "n.", "w": "officer", "p": "/ˈɒfɪsə(r)/", "m": "军官；警官；官员" },
+    { "pos": "n.", "w": "office", "p": "/ˈɒfɪs/", "m": "办公室；职务" },
+    { "pos": "adv.", "w": "officially", "p": "/əˈfɪʃəli/", "m": "正式地；官方地" },
+    { "pos": "adj.", "w": "unofficial", "p": "/ˌʌnəˈfɪʃl/", "m": "非官方的" },
+    { "pos": "n.", "w": "officialdom", "p": "/əˈfɪʃldəm/", "m": "官场；官僚" },
+    { "pos": "n.", "w": "officiate", "p": "/əˈfɪʃieɪt/", "m": "主持（仪式、比赛）" }
+  ],
+  "scene": {
+    "main": "桌前坐着一位穿深色外套的办事人，手持笔在文件末尾签名，另一个人站在旁边递上材料，身后是拱窗和市镇建筑，桌上摊着印章与卷宗——按职责办事的那一套",
+    "sub": "officium（职责）+ -al → 按职责办的：官方的、正式的",
+    "template": "lines",
+    "labels": ["按职责办事"]
+  },
+  "collocations": [
+    { "pattern": "an official statement", "meaning": "官方声明" },
+    { "pattern": "official language", "meaning": "官方语言" },
+    { "pattern": "a government official", "meaning": "政府官员" },
+    { "pattern": "official figures", "meaning": "官方数据" },
+    { "pattern": "on official business", "meaning": "因公、出差" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} figures show a slight fall in unemployment.",
+      "cn": "官方数据显示失业率略有下降。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "English is not the {{w}} language of the country.",
+      "cn": "英语不是这个国家的官方语言。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A local {{w}} explained the new rules to us.",
+      "cn": "一位当地官员向我们解释了新规定。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "The news has not been {{w}}ly confirmed yet.",
+      "cn": "这条消息尚未得到官方证实。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近",
+      "text": "official 是「官方的、正式的」，officious 是「爱管闲事的」，两个词别混。",
+      "wrong": "He is an official little man who interferes everywhere.",
+      "right": "He is an officious little man who interferes everywhere."
+    },
+    {
+      "tip": "officer / official",
+      "text": "officer 多指军官、警官；official 指政府、机构的官员。",
+      "wrong": "A police official stopped the car.",
+      "right": "A police officer stopped the car."
+    },
+    {
+      "tip": "词性",
+      "text": "official 作名词是「官员」；「办公室」是 office，两词不能混用。",
+      "wrong": "She works in a small official near the station.",
+      "right": "She works in a small office near the station."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["official", "官方的；官员", "an official statement"],
+      ["officer", "军官、警官", "a police officer"],
+      ["officially", "正式地、官方地", "officially opened"],
+      ["formal", "正式的（礼节、场合）", "a formal dinner"],
+      ["unofficial", "非官方的", "unofficial results"],
+      ["authority", "当局；权威", "the local authority"]
+    ],
+    "chant": "官方的 official，军官警官 officer，正式地 officially，礼节上的 formal，非官方 unofficial，当局 authority。"
+  },
+  "fills": [
+    { "sentence": "The ___ report will be published on Friday.", "answer": "official", "hint": "形容词：官方的" },
+    { "sentence": "A government ___ gave a short speech.", "answer": "official", "hint": "名词：官员" },
+    { "sentence": "The store was ___ ly opened last week.", "answer": "official", "hint": "副词：正式地（officially）" },
+    { "sentence": "Two police ___ s arrived within minutes.", "answer": "officer", "hint": "名词复数：警官" },
+    { "sentence": "This is his ___ al duty, not a favour.", "answer": "official", "hint": "形容词：职务上的" }
+  ],
+  "review": [
+    "区分 official / officer / office",
+    "说明 official 为什么容易被误用成「办公室」",
+    "用 an official statement 造句",
+    "复述桌前签字那幅画面"
+  ],
+  "writeSample": "Behind the desk a man in a dark coat signs the last page of a document while someone beside him hands over more papers, an arched window and a row of town buildings behind, seals and files spread across the table—the whole business of doing one's duty."
+}

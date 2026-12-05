@@ -1,0 +1,115 @@
+{
+  "word": "player",
+  "ipaUK": "ˈpleɪə(r)",
+  "ipaUS": "ˈpleɪər",
+  "pos": "n.",
+  "gloss": "运动员 · 选手 | 演奏者 | 播放器",
+  "skin": {
+    "name": "草地上带球的那个人",
+    "hero": "split",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F3EEE2", "paper2": "#E3D7C1",
+      "accent": "#2F6B4F", "accentSoft": "#D2E4D8",
+      "c2": "#B05C3A", "c2Soft": "#F1DAC9",
+      "c3": "#78703C", "c3Soft": "#E9E2C5",
+      "ink": "#181B18", "deep": "#20261F"
+    }
+  },
+  "root": {
+    "stem": "古英语 plegan（活动、玩耍）+ -er（人）",
+    "origin": "古英语 plegian＝活动身体、玩；play 加 -er 指「做这件事的人」，从「玩耍者」到「参赛者」再到「演奏者」",
+    "sense": "在场上动手的那个人 → 选手；动手弹的那个人 → 演奏者；机器上放东西的那台 → 播放器"
+  },
+  "family": [
+    { "pos": "v./n.", "w": "play", "p": "/pleɪ/", "m": "玩；比赛；戏剧" },
+    { "pos": "n.", "w": "player", "p": "/ˈpleɪə(r)/", "m": "选手；演奏者；播放器" },
+    { "pos": "n.", "w": "playground", "p": "/ˈpleɪɡraʊnd/", "m": "操场；游乐场" },
+    { "pos": "n.", "w": "playmate", "p": "/ˈpleɪmeɪt/", "m": "玩伴" },
+    { "pos": "adj.", "w": "playful", "p": "/ˈpleɪfl/", "m": "爱玩的；玩笑的" },
+    { "pos": "n.", "w": "playoff", "p": "/ˈpleɪɒf/", "m": "季后赛、附加赛" }
+  ],
+  "scene": {
+    "main": "草地上，穿蓝白球衣的球员正低头护球往前趟，两名对手从侧后追上来伸脚，远处球门和看台的白线还在——场上动手的那个人",
+    "sub": "plegan（玩）+ -er（人）→ 在场上玩的那个人：选手",
+    "template": "lines",
+    "labels": ["场上那个人"]
+  },
+  "collocations": [
+    { "pattern": "a football player", "meaning": "足球运动员" },
+    { "pattern": "a key player", "meaning": "关键人物（引申）" },
+    { "pattern": "a team player", "meaning": "善于配合的人" },
+    { "pattern": "a record player", "meaning": "电唱机" },
+    { "pattern": "player of the match", "meaning": "本场最佳球员" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has been a {{w}} since he was six.",
+      "cn": "他六岁起就是一名球员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small firms are key {{w}}s in the local economy.",
+      "cn": "小企业是本地经济的关键参与者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} listens to the team, not just the coach.",
+      "cn": "好球员听队友的，不只听教练的。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "The injured {{w}} was carried off the field.",
+      "cn": "受伤的球员被抬下了场。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "引申义",
+      "text": "key player、team player 是「关键人物」「善于配合的人」，不是「运动员」。",
+      "wrong": "She is a key player on the football field.（想说她是骨干却成了球员）",
+      "right": "She is a key player in the negotiation."
+    },
+    {
+      "tip": "搭配",
+      "text": "说「踢足球的人」用 football player，英式也说 footballer；不用 football man。",
+      "wrong": "He is a football man.",
+      "right": "He is a football player."
+    },
+    {
+      "tip": "词性",
+      "text": "player 是名词，指人；「播放」这个动作要用 play 或动词短语。",
+      "wrong": "The video is player now.",
+      "right": "The video is playing now."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["player", "选手；演奏者；播放器", "a basketball player"],
+      ["athlete", "运动员（田径等，正式）", "a professional athlete"],
+      ["competitor", "参赛者、竞争者", "a strong competitor"],
+      ["contestant", "（比赛、选秀的）选手", "a contestant on the show"],
+      ["performer", "表演者", "a street performer"],
+      ["play", "（动）玩、比赛；（名）戏剧", "play football"]
+    ],
+    "chant": "场上选手 player，田径运动员 athlete，赛场对手 competitor，选秀选手 contestant，登台表演 performer，玩球才是 play。"
+  },
+  "fills": [
+    { "sentence": "He is the best ___ on our team.", "answer": "player", "hint": "名词：球员" },
+    { "sentence": "Small businesses are key ___ s in the economy.", "answer": "player", "hint": "名词：参与者" },
+    { "sentence": "She is a talented piano ___.", "answer": "player", "hint": "名词：演奏者" },
+    { "sentence": "The children ran to the ___ after lunch.", "answer": "playground", "hint": "名词：操场" },
+    { "sentence": "The team reached the ___ s for the first time.", "answer": "playoff", "hint": "名词：季后赛" }
+  ],
+  "review": [
+    "说出 player 的三个不同意思",
+    "区分 player / athlete / competitor",
+    "用 a key player 造一句",
+    "复述球场上护球前趟的画面"
+  ],
+  "writeSample": "On the grass a player in a blue and white shirt crouches over the ball and pushes it forward, two opponents closing in from behind with a leg outstretched, the white lines of the pitch and the far goal still ahead—the one doing the playing."
+}

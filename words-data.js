@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:04:48",
+    "generated":  "2026-12-05 21:06:04",
     "words":  [
                   {
                       "word":  "abandon",
@@ -3812,6 +3812,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "ground",
+                      "gloss":  "地面 · 土地 | 理由 · 依据 | （使）停飞",
+                      "ipa":  "/ɡraʊnd/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/g/ground.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 grund（底面、深处）（古英语 grund＝底、地表，与德语 Grund（地面、理由）同源；由「脚下的底」引申出「立论的底」） → \"脚踩着的那一层 → 地面、土地；话站得住的那一层 → 理由、依据；把人按在地上 → 停飞、禁足\" → 地面",
+                      "scene":  "ground = 小孩蹲在菜园的一小片松土上，两手把土扒开往小坑里塞种子，旁边铺着野餐垫和水壶，远处湖面发亮——脚底下这层能种出东西的土。",
+                      "q":  [
+                                {
+                                    "q":  "There are no \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s for such a claim.",
+                                    "a":  "round",
+                                    "h":  "名词复数：理由（grounds）"
+                                },
+                                {
+                                    "q":  "He refused on the \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s that he was too busy.",
+                                    "a":  "round",
+                                    "h":  "固定搭配：on the grounds that"
+                                },
+                                {
+                                    "q":  "The children sat on the \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and shared a picnic.",
+                                    "a":  "round",
+                                    "h":  "名词：地面"
+                                },
+                                {
+                                    "q":  "All flights were \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed by the heavy snow.",
+                                    "a":  "round",
+                                    "h":  "动词：使停飞（grounded）"
+                                },
+                                {
+                                    "q":  "The accusation is completely \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e less.",
+                                    "a":  "round",
+                                    "h":  "形容词：毫无根据的（groundless）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "heaven",
                       "gloss":  "天堂 · 天国 · 乐土",
                       "ipa":  "/ˈhevn/",
@@ -4709,6 +4748,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "official",
+                      "gloss":  "官方的 · 正式的 | 官员",
+                      "ipa":  "/əˈfɪʃl/",
+                      "pos":  "adj. \u0026 n.",
+                      "file":  "cards/o/official.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 officium（职务、本分）+ -al（拉丁 officium＝职责、公务，源自 opus（工作）+ facere（做）＝该做的事；officialis＝办差的人） → \"按职责办的那一套 → 官方的、正式的；办差的那个人 → 官员\" → 官方的",
+                      "scene":  "official = 桌前坐着一位穿深色外套的办事人，手持笔在文件末尾签名，另一个人站在旁边递上材料，身后是拱窗和市镇建筑，桌上摊着印章与卷宗——按职责办事的那一套。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e report will be published on Friday.",
+                                    "a":  "fficial",
+                                    "h":  "形容词：官方的"
+                                },
+                                {
+                                    "q":  "A government \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e gave a short speech.",
+                                    "a":  "fficial",
+                                    "h":  "名词：官员"
+                                },
+                                {
+                                    "q":  "The store was \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ly opened last week.",
+                                    "a":  "fficial",
+                                    "h":  "副词：正式地（officially）"
+                                },
+                                {
+                                    "q":  "Two police \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s arrived within minutes.",
+                                    "a":  "fficer",
+                                    "h":  "名词复数：警官"
+                                },
+                                {
+                                    "q":  "This is his \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e al duty, not a favour.",
+                                    "a":  "fficial",
+                                    "h":  "形容词：职务上的"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "ongoing",
                       "gloss":  "持续进行的 · 不断发展的",
                       "ipa":  "/ˈɒnɡəʊɪŋ/",
@@ -4783,6 +4861,45 @@ window.WORDS_DATA = {
                                     "q":  "Old habits can \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e long after they are formed.",
                                     "a":  "ersist",
                                     "h":  "情态动词后用原形"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "player",
+                      "gloss":  "运动员 · 选手 | 演奏者 | 播放器",
+                      "ipa":  "/ˈpleɪə(r)/",
+                      "pos":  "n.",
+                      "file":  "cards/p/player.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 plegan（活动、玩耍）+ -er（人）（古英语 plegian＝活动身体、玩；play 加 -er 指「做这件事的人」，从「玩耍者」到「参赛者」再到「演奏者」） → \"在场上动手的那个人 → 选手；动手弹的那个人 → 演奏者；机器上放东西的那台 → 播放器\" → 运动员",
+                      "scene":  "player = 草地上，穿蓝白球衣的球员正低头护球往前趟，两名对手从侧后追上来伸脚，远处球门和看台的白线还在——场上动手的那个人。",
+                      "q":  [
+                                {
+                                    "q":  "He is the best \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on our team.",
+                                    "a":  "layer",
+                                    "h":  "名词：球员"
+                                },
+                                {
+                                    "q":  "Small businesses are key \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s in the economy.",
+                                    "a":  "layer",
+                                    "h":  "名词：参与者"
+                                },
+                                {
+                                    "q":  "She is a talented piano \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "layer",
+                                    "h":  "名词：演奏者"
+                                },
+                                {
+                                    "q":  "The children ran to the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after lunch.",
+                                    "a":  "layground",
+                                    "h":  "名词：操场"
+                                },
+                                {
+                                    "q":  "The team reached the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s for the first time.",
+                                    "a":  "layoff",
+                                    "h":  "名词：季后赛"
                                 }
                             ]
                   },
@@ -5567,6 +5684,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "site",
+                      "gloss":  "地点 · 场地 | 网站 | 选址",
+                      "ipa":  "/saɪt/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/s/site.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 situs（位置、地点）（拉丁 situs＝放置处、位置，源自 sinere（放下、安置）；经古法语 site 进入英语，先指「建筑所在的那块地」） → \"东西被安置的那一处 → 地点、场地；把网页安放的那一处 → 网站\" → 地点",
+                      "scene":  "site = 围栏圈起一片红土空地，塔吊的臂伸到半空，钢筋和模板堆在角落，两个戴黄帽的人站在坑边对图纸，围栏外还有一排待拆的旧屋——被选定的那一块地。",
+                      "q":  [
+                                {
+                                    "q":  "The new library will be built on this \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ite",
+                                    "h":  "名词：地点"
+                                },
+                                {
+                                    "q":  "Visitors must report to the office on \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ite",
+                                    "h":  "固定搭配：在现场"
+                                },
+                                {
+                                    "q":  "The school is \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e d near the river.",
+                                    "a":  "ituate",
+                                    "h":  "动词：位于（situated）"
+                                },
+                                {
+                                    "q":  "The current economic \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is rather difficult.",
+                                    "a":  "ituation",
+                                    "h":  "名词：形势"
+                                },
+                                {
+                                    "q":  "You can book tickets on the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e site.",
+                                    "a":  "eb",
+                                    "h":  "复合词：网站（website）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "social",
                       "gloss":  "社会的 · 社交的",
                       "ipa":  "/ˈsəʊʃl/",
@@ -5719,6 +5875,45 @@ window.WORDS_DATA = {
                                     "q":  "The supply proved \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "nsufficient",
                                     "h":  "反义词：不足的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "support",
+                      "gloss":  "支持 · 支撑 | 供养 | 支持（者）",
+                      "ipa":  "/səˈpɔːt/",
+                      "pos":  "v. \u0026 n.",
+                      "file":  "cards/s/support.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 sub-（在下）+ portare（拿、扛）（拉丁 supportare＝从下面往上托；sub（在下）+ portare（扛）→ 在底下扛住） → \"从底下托住 → 支撑；托住一个人 → 供养；托住一句话 → 支持、赞成\" → 支持",
+                      "scene":  "support = 湖边小路上，大人一手扶着小孩自行车后座，一手护着车把，小孩踩着踏板往前晃，车轮后还带着辅助轮，草地上横着一辆车——底下托住的那只手。",
+                      "q":  [
+                                {
+                                    "q":  "Her family fully \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s her decision.",
+                                    "a":  "upport",
+                                    "h":  "动词第三人称：支持"
+                                },
+                                {
+                                    "q":  "The roof is \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed by four wooden beams.",
+                                    "a":  "upport",
+                                    "h":  "动词：支撑"
+                                },
+                                {
+                                    "q":  "He works hard to \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e his parents.",
+                                    "a":  "upport",
+                                    "h":  "动词：供养"
+                                },
+                                {
+                                    "q":  "They signed the letter in \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the plan.",
+                                    "a":  "upport",
+                                    "h":  "固定搭配：in support of"
+                                },
+                                {
+                                    "q":  "My teachers were always very \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ive.",
+                                    "a":  "upport",
+                                    "h":  "形容词：支持的（supportive）"
                                 }
                             ]
                   },
@@ -6701,6 +6896,7 @@ window.WORDS_DATA = {
                 "frequent":  ".card.m1[data-word=\"frequent\"]{--mst-ink:#1C1A15;--mst-accent:#96544E;--mst-paper:#F6F3E9;--mst-hero:repeating-linear-gradient(180deg,rgba(150,84,78,0.07) 0 1px,transparent 1px 22px),#F6F3E9);}",
                 "glimpse":  ".card.m1[data-word=\"glimpse\"]{--mst-ink:#22201B;--mst-accent:#3F6B5C;--mst-paper:#F2F0E9;--mst-hero:repeating-linear-gradient(0deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),#F2F0E9);}",
                 "gregarious":  ".card.m1[data-word=\"gregarious\"]{--mst-ink:#241C16;--mst-accent:#D2703A;--mst-paper:#FAF3E7;--mst-hero:radial-gradient(circle,rgba(210,112,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#FAF3E7 0 62%,rgba(210,112,58,0.2) 62% 100%));}",
+                "ground":  ".card.m1[data-word=\"ground\"]{--mst-ink:#1A1B16;--mst-accent:#6E7A3E;--mst-paper:#FAF5E9;--mst-hero:radial-gradient(circle,rgba(110,122,62,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FAF5E9);}",
                 "heaven":  ".card.m1[data-word=\"heaven\"]{--mst-ink:#1E2544;--mst-accent:#7CB8F0;--mst-paper:#F7F3EA;--mst-hero:linear-gradient(180deg, #CFE4FA 0%, #F4E8D5 55%, #FBF2E0 100%);--mst-band:repeating-linear-gradient(90deg, #7CB8F0 0 22px, transparent 22px 24px, #F2C14E 24px 46px, transparent 46px 48px, #E8DCF0 48px 70px, transparent 70px 72px, #F5A6C7 72px 94px, transparent 94px 96px);}",
                 "identify":  ".card.m1[data-word=\"identify\"]{--mst-ink:#1A1D18;--mst-accent:#4A6B4E;--mst-paper:#F5F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(74,107,78,0.07) 0 1px,transparent 1px 22px),#F5F2E7);}",
                 "illustrate":  ".card.m1[data-word=\"illustrate\"]{--mst-ink:#26221A;--mst-accent:#B0821F;--mst-paper:#F5F1E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(176,130,31,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(176,130,31,0.06) 0%,transparent 72%),#F5F1E4);}",
@@ -6724,8 +6920,10 @@ window.WORDS_DATA = {
                 "negotiate":  ".card.m1[data-word=\"negotiate\"]{--mst-ink:#241F1B;--mst-accent:#9A5B3C;--mst-paper:#F4EFE8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,60,0.05) 0 2px,transparent 2px 12px),#F4EFE8);}",
                 "observe":  ".card.m1[data-word=\"observe\"]{--mst-ink:#1E2429;--mst-accent:#4A6B82;--mst-paper:#F3F4F0;--mst-hero:radial-gradient(circle,rgba(74,107,130,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F3F4F0 0 62%,rgba(74,107,130,0.2) 62% 100%));}",
                 "offer":  ".card.m1[data-word=\"offer\"]{--mst-ink:#1B1A17;--mst-accent:#3F6478;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(circle,rgba(63,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E6);}",
+                "official":  ".card.m1[data-word=\"official\"]{--mst-ink:#191B1C;--mst-accent:#3C566F;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(60,86,111,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
                 "ongoing":  ".card.m1[data-word=\"ongoing\"]{--mst-ink:#0A1A18;--mst-accent:#0C3634;--mst-paper:#EFF5F2;--mst-hero:#EFF5F2;--mst-band:repeating-linear-gradient(90deg, #2AA198 0 22px, transparent 22px 24px, #F0A93C 24px 46px, transparent 46px 48px, #7B5EA7 48px 70px, transparent 70px 72px, #E86A5A 72px 94px, transparent 94px 96px);}",
                 "persist":  ".card.m1[data-word=\"persist\"]{--mst-ink:#1C211A;--mst-accent:#6B8A4A;--mst-paper:#F3F1E6;--mst-hero:radial-gradient(circle,rgba(107,138,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F1E6);}",
+                "player":  ".card.m1[data-word=\"player\"]{--mst-ink:#181B18;--mst-accent:#2F6B4F;--mst-paper:#F3EEE2;--mst-hero:repeating-linear-gradient(45deg,rgba(47,107,79,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F3EEE2 0 62%,rgba(47,107,79,0.2) 62% 100%));}",
                 "political":  ".card.m1[data-word=\"political\"]{--mst-ink:#191B20;--mst-accent:#3E4E6B;--mst-paper:#F4F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(62,78,107,0.07) 0 1px,transparent 1px 22px),#F4F2EC);}",
                 "postpone":  ".card.m1[data-word=\"postpone\"]{--mst-ink:#232729;--mst-accent:#4C6E86;--mst-paper:#F1F2F0;--mst-hero:repeating-linear-gradient(180deg,rgba(76,110,134,0.07) 0 1px,transparent 1px 22px),#F1F2F0);}",
                 "predict":  ".card.m1[data-word=\"predict\"]{--mst-ink:#1B1720;--mst-accent:#5D4A8A;--mst-paper:#F4F1EA;--mst-hero:#F4F1EA;}",
@@ -6746,10 +6944,12 @@ window.WORDS_DATA = {
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#0B1626;--mst-accent:#3D6FB8;--mst-paper:#F1EFE7;--mst-hero:#F1EFE7;--mst-band:repeating-linear-gradient(90deg, #3D6FB8 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #5DD3D6 48px 70px, transparent 70px 72px, #C8CCD4 72px 94px, transparent 94px 96px);}",
                 "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
+                "site":  ".card.m1[data-word=\"site\"]{--mst-ink:#1B1916;--mst-accent:#8A5A32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",
                 "social":  ".card.m1[data-word=\"social\"]{--mst-ink:#1B1913;--mst-accent:#7C5A9E;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;}",
                 "space":  ".card.m1[data-word=\"space\"]{--mst-ink:#0B0F1E;--mst-accent:#F5EFE0;--mst-paper:#F5EFE0;--mst-hero:#F5EFE0;--mst-band:repeating-linear-gradient(90deg, #B77BC9 0 20px, transparent 20px 22px, #F4A340 22px 42px, transparent 42px 44px, #78D9E0 44px 64px, transparent 64px 66px, #E85D4A 66px 86px, transparent 86px 88px);}",
                 "spend":  ".card.m1[data-word=\"spend\"]{--mst-ink:#1D1812;--mst-accent:#9E5A33;--mst-paper:#F7F1E6;--mst-hero:repeating-linear-gradient(45deg,rgba(158,90,51,0.05) 0 2px,transparent 2px 12px),#F7F1E6);}",
                 "sufficient":  ".card.m1[data-word=\"sufficient\"]{--mst-ink:#1B2B27;--mst-accent:#3F7A6A;--mst-paper:#EDF2F0;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(63,122,106,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,122,106,0.06) 0%,transparent 72%),#EDF2F0);}",
+                "support":  ".card.m1[data-word=\"support\"]{--mst-ink:#1A1C1A;--mst-accent:#41697B;--mst-paper:#FBF5E9;--mst-hero:repeating-linear-gradient(45deg,rgba(65,105,123,0.05) 0 2px,transparent 2px 12px),#FBF5E9);}",
                 "survive":  ".card.m1[data-word=\"survive\"]{--mst-ink:#2A241C;--mst-accent:#A8794A;--mst-paper:#F3EDE2;--mst-hero:#F3EDE2;}",
                 "suspend":  ".card.m1[data-word=\"suspend\"]{--mst-ink:#171B21;--mst-accent:#3C5578;--mst-paper:#F3F2EC;--mst-hero:repeating-linear-gradient(0deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),linear-gradient(104deg,#F3F2EC 0 62%,rgba(60,85,120,0.2) 62% 100%));}",
                 "sustain":  ".card.m1[data-word=\"sustain\"]{--mst-ink:#1F1D18;--mst-accent:#7A8B7E;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),#F5F1E7);}",
