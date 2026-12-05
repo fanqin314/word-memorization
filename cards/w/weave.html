@@ -468,6 +468,9 @@ body::before{
   .reveal,.reveal-left,.reveal-right,.reveal-scale{opacity:1;transform:none;}
   .compare-table tbody tr,.review-day{opacity:1;transform:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="weave">
@@ -551,24 +554,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">weave</span> = 把东西<strong>交叉着穿过去</strong>，编到一起。
-          </p>
-          <p class="ic-sub">
-            线交叉 → 织布；信息交叉 → 编故事；车交叉 → 穿行于车流。
-          </p>
+          <p class="ic-main"><span class="hl">weave</span> = 她坐在湖边，把一根根草茎穿过已经编好的圈，篮子一点点成型。</p>
+          <p class="ic-sub">weave（编织）→ 经纬交错成一片：编织；把线索串起来讲：weave a story。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 180 180">
-            <path class="thread t1" d="M 20 20 Q 30 90 20 160" />
-            <path class="thread t2" d="M 60 20 Q 70 90 60 160" />
-            <path class="thread t3" d="M 100 20 Q 110 90 100 160" />
-            <path class="thread t4" d="M 140 20 Q 150 90 140 160" />
-            <path class="thread t5" d="M 10 60 Q 90 50 170 60" />
-            <path class="thread t1" d="M 10 100 Q 90 110 170 100" />
-            <path class="thread t3" d="M 10 140 Q 90 130 170 140" />
-            <circle class="weave-pulse" cx="90" cy="90" r="8" fill="var(--turmeric)" stroke="var(--ink)" stroke-width="2"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/weave.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
