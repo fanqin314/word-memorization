@@ -1,0 +1,115 @@
+{
+  "word": "offer",
+  "ipaUK": "ˈɒfə(r)",
+  "ipaUS": "ˈɔːfər",
+  "pos": "v. & n.",
+  "gloss": "提供 · 主动给予 | 提议 · 报价",
+  "skin": {
+    "name": "车厢里让出的座位",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F9F3E6", "paper2": "#E7DAC2",
+      "accent": "#3F6478", "accentSoft": "#D7E2E7",
+      "c2": "#B26A3C", "c2Soft": "#F2DCCB",
+      "c3": "#7E7642", "c3Soft": "#EAE3C7",
+      "ink": "#1B1A17", "deep": "#242220"
+    }
+  },
+  "root": {
+    "stem": "拉丁 oferre（献上、呈到面前）",
+    "origin": "拉丁 ob-（向着）+ ferre（拿、带）→ offerre＝拿到对方面前；古英语借入作 offrian，本指向上帝献祭",
+    "sense": "把东西拿到别人面前请他接 → 主动提供、提议；名词就是「递过去的那个东西」"
+  },
+  "family": [
+    { "pos": "n./v.", "w": "offer", "p": "/ˈɒfə(r)/", "m": "提供；提议；报价" },
+    { "pos": "n.", "w": "offering", "p": "/ˈɒfərɪŋ/", "m": "提供之物；祭品" },
+    { "pos": "v.", "w": "proffer", "p": "/ˈprɒfə(r)/", "m": "（正式）呈上、提供" },
+    { "pos": "n.", "w": "offertory", "p": "/ˈɒfətəri/", "m": "（教堂）奉献礼" },
+    { "pos": "n.", "w": "offeror", "p": "/ˈɒfərə/", "m": "（法律）要约人" },
+    { "pos": "n.", "w": "offeree", "p": "/ˌɒfəˈriː/", "m": "（法律）受要约人" }
+  ],
+  "scene": {
+    "main": "车厢里，女子伸手按住身旁的空座，背包客拎着箱子刚走过来，肩上还挂着水壶，行李箱还没塞进行李架——座位被主动递了过去",
+    "sub": "拉丁 oferre（献上）→ 拿到对方面前请他接：提供、提议",
+    "template": "frame",
+    "labels": ["主动递过去"]
+  },
+  "collocations": [
+    { "pattern": "offer sb sth", "meaning": "给某人提供某物" },
+    { "pattern": "offer to do sth", "meaning": "主动提出做某事" },
+    { "pattern": "an offer of help", "meaning": "提供帮助" },
+    { "pattern": "turn down an offer", "meaning": "拒绝提议" },
+    { "pattern": "a job offer", "meaning": "工作邀约" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed me a seat on the crowded train.",
+      "cn": "在拥挤的火车上她把座位让给了我。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "He {{w}}ed to drive us to the station.",
+      "cn": "他主动提出开车送我们去车站。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They turned down our {{w}} without a word.",
+      "cn": "他们一声不响地拒绝了我们的提议。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company made him a generous {{w}}.",
+      "cn": "公司给了他一份优厚的报价。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "offer 后面接不定式，表示「主动提出做」，不能接动名词。",
+      "wrong": "She offered helping us with the bags.",
+      "right": "She offered to help us with the bags."
+    },
+    {
+      "tip": "可数",
+      "text": "offer 作名词是可数的，单数前要有冠词或限定词。",
+      "wrong": "He made offer of help.",
+      "right": "He made an offer of help."
+    },
+    {
+      "tip": "双宾",
+      "text": "offer 可接双宾语：offer sb sth；若用 provide，则要 provide sb with sth。",
+      "wrong": "They provided him a new job.",
+      "right": "They provided him with a new job."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["offer", "主动提供、提议（可名可动）", "offer sb a job"],
+      ["provide", "提供（生活、物资所需）", "provide sb with sth"],
+      ["supply", "供应（批量、持续）", "supply water to the town"],
+      ["propose", "提议（正式、会议场合）", "propose a plan"],
+      ["suggest", "建议（语气最轻）", "suggest taking a break"],
+      ["present", "呈上、颁发", "present a prize"]
+    ],
+    "chant": "主动递过去 offer，供给日用 provide，批量供应 supply，会上提议 propose，随口建议 suggest，颁奖呈上 present。"
+  },
+  "fills": [
+    { "sentence": "He ___ to carry my bags upstairs.", "answer": "offered", "hint": "动词过去式：主动提出" },
+    { "sentence": "They ___ us free drinks at the hotel.", "answer": "offered", "hint": "动词过去式：提供" },
+    { "sentence": "She turned down the job ___ politely.", "answer": "offer", "hint": "名词：邀约" },
+    { "sentence": "The school ___ students with free lunch.", "answer": "provides", "hint": "动词：提供（配 with）" },
+    { "sentence": "May I ___ you a cup of tea?", "answer": "offer", "hint": "动词：给你来一杯" }
+  ],
+  "review": [
+    "说出 offer to do 与 offer sb sth 两种句式",
+    "区分 offer / provide / supply 的搭配",
+    "用 turn down an offer 造句",
+    "复述车厢里让座的画面"
+  ],
+  "writeSample": "In the carriage a woman presses her hand on the empty seat beside her while a backpacker with a suitcase and a water bottle steps over—the seat is offered before he even asks."
+}

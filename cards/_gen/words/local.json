@@ -1,0 +1,115 @@
+{
+  "word": "local",
+  "ipaUK": "ˈləʊkl",
+  "ipaUS": "ˈloʊkl",
+  "pos": "adj. & n.",
+  "gloss": "本地的 · 当地的 | 当地人",
+  "skin": {
+    "name": "街角那家面包店",
+    "hero": "band",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#FBF5EA", "paper2": "#E8DBC4",
+      "accent": "#5E7A4E", "accentSoft": "#DDE7D4",
+      "c2": "#A9653C", "c2Soft": "#F3DCCA",
+      "c3": "#7C6E3C", "c3Soft": "#EBE3C6",
+      "ink": "#1A1B17", "deep": "#23251F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 locus（地方）+ -al",
+    "origin": "拉丁 locus＝地方、位置，派生 localis＝属于某地方的；经古法语 local 进入英语",
+    "sense": "属于这个地方的 → 本地的、当地的；名词化就是「本地人」，口语里常加 s 指街坊"
+  },
+  "family": [
+    { "pos": "adv.", "w": "locally", "p": "/ˈləʊkəli/", "m": "在本地；当地地" },
+    { "pos": "n.", "w": "locality", "p": "/ləʊˈkæləti/", "m": "地区；所在地" },
+    { "pos": "v.", "w": "locate", "p": "/ləʊˈkeɪt/", "m": "坐落于；找出位置" },
+    { "pos": "n.", "w": "location", "p": "/ləʊˈkeɪʃn/", "m": "位置；地点" },
+    { "pos": "v.", "w": "localize", "p": "/ˈləʊkəlaɪz/", "m": "使本地化；定位" },
+    { "pos": "n.", "w": "localism", "p": "/ˈləʊkəlɪzəm/", "m": "地方主义；方言特色" }
+  ],
+  "scene": {
+    "main": "街角小面包店，老板站在门口把纸袋递出去，女人挎着菜篮回头招手，窗口里还摆着一排刚出炉的面包，隔壁老人坐在台阶上看街——一条街上的人彼此都认识",
+    "sub": "locus（地方）+ -al → 属于这个地方的：本地的",
+    "template": "dots",
+    "labels": ["这条街的人"]
+  },
+  "collocations": [
+    { "pattern": "local people", "meaning": "当地人" },
+    { "pattern": "local government", "meaning": "地方政府" },
+    { "pattern": "local news", "meaning": "本地新闻" },
+    { "pattern": "a local school", "meaning": "本地学校" },
+    { "pattern": "local produce", "meaning": "本地农产品" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} bakery opens at six every morning.",
+      "cn": "街角那家面包店每天早上六点开门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} farmers sell their vegetables at the weekend market.",
+      "cn": "当地农民在周末集市上卖菜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The new library is funded by the {{w}} government.",
+      "cn": "新图书馆由地方政府出资。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "We stopped a {{w}} to ask for directions.",
+      "cn": "我们拦下一位当地人问路。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词用法",
+      "text": "local 作名词是「当地人」，指一群人时要加 s，不说 the local。",
+      "wrong": "The local here are very friendly.",
+      "right": "The locals here are very friendly."
+    },
+    {
+      "tip": "副词",
+      "text": "修饰动词要用 locally，不能用形容词 local。",
+      "wrong": "The bread is baked local every morning.",
+      "right": "The bread is baked locally every morning."
+    },
+    {
+      "tip": "词形",
+      "text": "locate 是动词「坐落、找到」，location 才是名词「位置」。",
+      "wrong": "The locate of the shop is near the river.",
+      "right": "The location of the shop is near the river."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["local", "本地的；当地人", "local people"],
+      ["locally", "在本地（副词）", "grown locally"],
+      ["locate", "（动）坐落；找到", "be located in"],
+      ["location", "（名）位置、地点", "a quiet location"],
+      ["regional", "区域的（比 local 范围大）", "regional differences"],
+      ["native", "土生的、本地的（指人、物种）", "a native speaker"]
+    ],
+    "chant": "本地的是 local，本地地 locally，定位叫 locate，位置 location，地区性 regional，土生的 native。"
+  },
+  "fills": [
+    { "sentence": "The ___ market is held every Saturday.", "answer": "local", "hint": "形容词：本地的" },
+    { "sentence": "The vegetables are grown ___ by farmers nearby.", "answer": "locally", "hint": "副词：在当地" },
+    { "sentence": "The school is ___ d in the north of the city.", "answer": "locate", "hint": "动词：坐落（be located in）" },
+    { "sentence": "The ___ of the hotel is perfect for tourists.", "answer": "location", "hint": "名词：位置" },
+    { "sentence": "The ___ here gave us a warm welcome.", "answer": "locals", "hint": "名词复数：当地人" }
+  ],
+  "review": [
+    "区分 local / locally / locate / location 四个词",
+    "记住 the locals 的用法",
+    "说出 local government 与 local news 的意思",
+    "复述街角面包店的画面"
+  ],
+  "writeSample": "At the corner bakery the owner hands a paper bag across the counter, a woman with a shopping basket waves back, fresh loaves fill the window, and an old man sits on the step watching the street—everyone here knows everyone."
+}

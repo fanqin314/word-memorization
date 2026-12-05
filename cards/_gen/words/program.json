@@ -1,0 +1,115 @@
+{
+  "word": "program",
+  "ipaUK": "ˈprəʊɡræm",
+  "ipaUS": "ˈproʊɡræm",
+  "pos": "n. & v.",
+  "gloss": "节目 · 程序 · 计划 | 编程",
+  "skin": {
+    "name": "摊满照片的书桌",
+    "hero": "dark",
+    "font": "mono",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#1E2422", "paper2": "#2B322F",
+      "accent": "#8FBF8A", "accentSoft": "#33422F",
+      "c2": "#E0A566", "c2Soft": "#463526",
+      "c3": "#8FA8C4", "c3Soft": "#2E3A46",
+      "ink": "#F2EFE6", "deep": "#161A18"
+    }
+  },
+  "root": {
+    "stem": "希腊 pro-（在前）+ gramma（写下的东西）",
+    "origin": "希腊 programma＝事先写出的公告，经晚期拉丁 programma 进入英语，本指贴在墙上的通知单",
+    "sense": "先写在纸上、照着念的次序 → 节目单、计划；再到给机器看的一串指令：程序"
+  },
+  "family": [
+    { "pos": "n.", "w": "programme", "p": "/ˈprəʊɡræm/", "m": "英式拼写，同义" },
+    { "pos": "n.", "w": "programmer", "p": "/ˈprəʊɡræmə(r)/", "m": "程序员" },
+    { "pos": "n.", "w": "programming", "p": "/ˈprəʊɡræmɪŋ/", "m": "编程；节目编排" },
+    { "pos": "adj.", "w": "programmable", "p": "/ˈprəʊɡræməbl/", "m": "可编程的" },
+    { "pos": "adj.", "w": "programmatic", "p": "/ˌprəʊɡrəˈmætɪk/", "m": "纲领性的、有计划的" },
+    { "pos": "n.", "w": "programmer's", "p": "/ˈprəʊɡræməz/", "m": "程序员的（所属）" }
+  ],
+  "scene": {
+    "main": "书桌摊满旅行照片，屏幕里也是一格一格的相册页，女子把散落的照片一张张拖进格子里，相机和咖啡杯挤在桌角，猫趴在椅背上看着——把乱的一堆排成有序的一套",
+    "sub": "pro-（在前）+ gramma（写下的东西）→ 事先写好的次序：节目、程序",
+    "template": "grid",
+    "labels": ["把乱的排成一套"]
+  },
+  "collocations": [
+    { "pattern": "a TV program", "meaning": "电视节目" },
+    { "pattern": "a computer program", "meaning": "计算机程序" },
+    { "pattern": "a training program", "meaning": "培训计划" },
+    { "pattern": "run a program", "meaning": "运行程序" },
+    { "pattern": "a program of study", "meaning": "课程计划" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts at eight and lasts about an hour.",
+      "cn": "这个节目八点开始，持续大约一小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote a small {{w}} to sort the photos by date.",
+      "cn": "她写了个小程序，按日期给照片排序。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The city has launched a new {{w}} for young readers.",
+      "cn": "这座城市为年轻读者推出了一项新计划。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "He is learning to {{w}} in Python this term.",
+      "cn": "这学期他在学用 Python 编程。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "英美拼写不同：英式 programme，美式 program；但动词两边都写 program，且过去式双写 m。",
+      "wrong": "He programmeed the app last night.",
+      "right": "He programmed the app last night."
+    },
+    {
+      "tip": "介词",
+      "text": "说「在电视节目上看到」要用 on a program，不用 in。",
+      "wrong": "I saw it in a TV program.",
+      "right": "I saw it on a TV program."
+    },
+    {
+      "tip": "词义",
+      "text": "program 指「（课程、培训的）计划」，不等于「专业、学科」。",
+      "wrong": "My program is English literature.",
+      "right": "My major is English literature."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["program", "节目；程序；计划（美式拼写）", "a computer program"],
+      ["programme", "英式拼写，词义相同", "a training programme"],
+      ["programmer", "程序员", "a software programmer"],
+      ["programming", "编程；节目编排", "a programming language"],
+      ["schedule", "时间表、日程安排", "a busy schedule"],
+      ["agenda", "议程（会议要讨论的事项）", "the meeting agenda"]
+    ],
+    "chant": "英式 programme 美式 program，写程序的人 programmer，写代码叫 programming，可编程 programmable，时间表却叫 schedule。"
+  },
+  "fills": [
+    { "sentence": "She watched a cooking ___ on TV last night.", "answer": "program", "hint": "名词：节目" },
+    { "sentence": "The ___ crashed when I opened the file.", "answer": "program", "hint": "名词：程序" },
+    { "sentence": "He wants to become a ___ and work in games.", "answer": "programmer", "hint": "名词：程序员" },
+    { "sentence": "Python is a popular ___ language.", "answer": "programming", "hint": "名词作定语：编程" },
+    { "sentence": "The school runs a ___ for new students.", "answer": "program", "hint": "名词：计划" }
+  ],
+  "review": [
+    "区分 program 的「节目 / 程序 / 计划」三种意思",
+    "说出英式与美式拼写的差别",
+    "注意动词过去式要双写 m",
+    "复述书桌前整理照片的画面"
+  ],
+  "writeSample": "Travel photos lie scattered across the desk, the screen shows the same images in tidy grid boxes, and she drags them one by one into place while a camera and a coffee cup crowd the corner—a mess turned into an ordered set."
+}

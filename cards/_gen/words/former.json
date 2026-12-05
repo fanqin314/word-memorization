@@ -1,0 +1,115 @@
+{
+  "word": "former",
+  "ipaUK": "ˈfɔːmə(r)",
+  "ipaUS": "ˈfɔːrmər",
+  "pos": "adj. & n.",
+  "gloss": "以前的 · 前任的 | 前者",
+  "skin": {
+    "name": "窗边那只旧相框",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "stars",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#1F2326", "paper2": "#2C3237",
+      "accent": "#C9A063", "accentSoft": "#3B3225",
+      "c2": "#8FA9BE", "c2Soft": "#2C3843",
+      "c3": "#B58A8A", "c3Soft": "#3A2C2C",
+      "ink": "#F3EFE5", "deep": "#171A1C"
+    }
+  },
+  "root": {
+    "stem": "中古英语 forme（最早的）+ -er（比较）",
+    "origin": "中古英语 forme 源自 Old English forma＝最前的、第一的，加比较级 -er → former＝更早的那一个",
+    "sense": "两个里面更早出现的那个 → 以前的、前任的；the former 就是「前者」，与 the latter 成对"
+  },
+  "family": [
+    { "pos": "adj.", "w": "former", "p": "/ˈfɔːmə(r)/", "m": "以前的；前任的" },
+    { "pos": "adv.", "w": "formerly", "p": "/ˈfɔːməli/", "m": "以前、从前" },
+    { "pos": "adj.", "w": "foremost", "p": "/ˈfɔːməʊst/", "m": "最重要的；最前的" },
+    { "pos": "n.", "w": "the former", "p": "/ðə ˈfɔːmə(r)/", "m": "前者" },
+    { "pos": "n.", "w": "the latter", "p": "/ðə ˈlætə(r)/", "m": "后者（对照词）" },
+    { "pos": "adj.", "w": "first", "p": "/fɜːst/", "m": "第一的（同源序数）" }
+  ],
+  "scene": {
+    "main": "老人坐在窗边，手里捧着旧相框，照片里是年轻时的自己站在一座旧屋前，狗趴在他膝边，桌上还摆着泛黄的相册——看的全是以前",
+    "sub": "forme（最早的）+ -er（比较）→ 更早的那个：以前的、前者",
+    "template": "stars",
+    "labels": ["看的都是从前"]
+  },
+  "collocations": [
+    { "pattern": "the former president", "meaning": "前总统" },
+    { "pattern": "in former times", "meaning": "在过去" },
+    { "pattern": "a former student", "meaning": "以前的学生、校友" },
+    { "pattern": "the former ... the latter", "meaning": "前者……后者……" },
+    { "pattern": "formerly known as", "meaning": "旧称、曾名为" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} president still lives in the same city.",
+      "cn": "这位前总统仍住在同一座城市。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "She is a {{w}} student of this school.",
+      "cn": "她曾是这所学校的学生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Of the two plans, I prefer the {{w}}.",
+      "cn": "两个方案中，我更喜欢前者。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The building was formerly a railway station.",
+      "cn": "这栋楼以前是个火车站。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "位置",
+      "text": "former 只能作定语放在名词前，不能单独作表语说「他是以前的」。",
+      "wrong": "He is former, but he still comes to meetings.",
+      "right": "He is a former member, but he still comes to meetings."
+    },
+    {
+      "tip": "the former",
+      "text": "the former 只用于两者对比，出现三方以上就不能用。",
+      "wrong": "There are three choices; the former is the cheapest.",
+      "right": "There are two choices; the former is the cheaper one."
+    },
+    {
+      "tip": "形近",
+      "text": "formerly 是「以前」，formally 是「正式地」，拼写只差一个 r。",
+      "wrong": "He was formally a teacher here.",
+      "right": "He was formerly a teacher here."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["former", "以前的；前任的（只作定语）", "the former manager"],
+      ["formerly", "以前、从前（副词）", "formerly known as"],
+      ["foremost", "最重要的、最前的", "one of the foremost experts"],
+      ["previous", "上一个的（时间紧邻）", "the previous chapter"],
+      ["prior", "先前的（含「优先」义）", "prior experience"],
+      ["the latter", "后者（与 the former 成对）", "the former and the latter"]
+    ],
+    "chant": "以前的 former，从前 formerly，最重要 foremost，上一个 previous，先前的 prior，正式的 formally 别混。"
+  },
+  "fills": [
+    { "sentence": "The ___ manager now runs a small shop.", "answer": "former", "hint": "形容词：前任的" },
+    { "sentence": "The theatre was ___ ly a church.", "answer": "former", "hint": "副词：以前（formerly）" },
+    { "sentence": "Of the two answers, the ___ is correct.", "answer": "former", "hint": "名词：前者" },
+    { "sentence": "She is one of the country's ___ experts on birds.", "answer": "foremost", "hint": "形容词：最杰出的" },
+    { "sentence": "Please compare it with the ___ chapter.", "answer": "previous", "hint": "形容词：上一个" }
+  ],
+  "review": [
+    "记住 former 只能作定语，不能作表语",
+    "区分 former / formerly / formally",
+    "说明 the former 与 the latter 的对应",
+    "复述窗边看旧照片的画面"
+  ],
+  "writeSample": "An old man sits by the window holding a framed photograph of his younger self standing before an old house, a dog asleep at his knee and a yellowed album open on the table—everything he looks at belongs to earlier days."
+}
