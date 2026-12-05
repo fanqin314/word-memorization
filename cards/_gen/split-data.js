@@ -99,7 +99,9 @@ function main(){
   /* ---------- 2. 意象分片：每个首字母一个文件，没有意象的词跳过 ---------- */
   const shards = {};
   words.forEach(w => {
-    if(!art[w.word]) return;
+    /* 没有 svg 但有 mst 的词也要进分片：卡片配色就装在 mst 里，
+       全部 93 个插画词都靠它，不能因为换了插画就丢配色 */
+    if(!art[w.word] && !mst[w.word]) return;
     const letter = w.word.charAt(0).toLowerCase();
     if(!/^[a-z]$/.test(letter)) return;
     (shards[letter] = shards[letter] || {})[w.word] = {

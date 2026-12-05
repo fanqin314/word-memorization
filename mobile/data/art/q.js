@@ -1,0 +1,2 @@
+/* 由 cards/_gen/split-data.js 从 words-data.js 生成，请勿手工编辑。 */
+window.WORDS_ART = Object.assign(window.WORDS_ART || {}, {"quota":{"css":"","mst":".card.m1[data-word=\"quota\"]{--mst-ink:#1E1B19;--mst-accent:#A33B32;--mst-paper:#F1EEE9;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(163,59,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(163,59,50,0.06) 0%,transparent 72%),#F1EEE9);}"}});

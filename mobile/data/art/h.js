@@ -1,0 +1,2 @@
+/* 由 cards/_gen/split-data.js 从 words-data.js 生成，请勿手工编辑。 */
+window.WORDS_ART = Object.assign(window.WORDS_ART || {}, {"heaven":{"css":"","mst":".card.m1[data-word=\"heaven\"]{--mst-ink:#1E2544;--mst-accent:#7CB8F0;--mst-paper:#F7F3EA;--mst-hero:linear-gradient(180deg, #CFE4FA 0%, #F4E8D5 55%, #FBF2E0 100%);--mst-band:repeating-linear-gradient(90deg, #7CB8F0 0 22px, transparent 22px 24px, #F2C14E 24px 46px, transparent 46px 48px, #E8DCF0 48px 70px, transparent 70px 72px, #F5A6C7 72px 94px, transparent 94px 96px);}"}});

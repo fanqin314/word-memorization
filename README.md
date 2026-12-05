@@ -63,8 +63,10 @@
 ## 新增一张单词卡
 
 1. 复制 `cards/_card-template.html` 为 `单词.html`（或让 AI 基于它生成）。
-2. 填好 `:root` 配色、hero、意象 SVG 与动画、9 段文案。
-3. 保存到本目录根下（或下载目录）—— 常驻监听进程约 2 秒后自动完成：按单词首字母归入 `cards/<字母>/`、修正公共资源相对路径、生成数据、提交、推送。
+2. 先按「意象图来源优先级」找图（开源插画 → AI 生成 → 手绘 SVG，详见下方提示词第三节）：
+   找到插画就存成 `mobile/img/atlas/<单词>.webp`，意象区用 `.ic-photo` 结构。
+3. 填好 `:root` 配色、hero、9 段文案（没有插画时才画意象 SVG 与动画）。
+4. 保存到本目录根下（或下载目录）—— 常驻监听进程约 2 秒后自动完成：按单词首字母归入 `cards/<字母>/`、修正公共资源相对路径、生成数据、提交、推送。
 
    > 新卡若由 AI 直接生成，卡内公共资源引用请写成 `../../card-base.css`、`../../card-base.js`（卡片在 `cards/<字母>/` 下，比根目录深两级）；即使写成 `card-base.css` 或 `../card-base.css`，脚本归位时也会自动改成 `../../`。
 
@@ -101,10 +103,29 @@ card-base.css / card-base.js 的说明。请为单词 [单词] 生成**一个完
 4. hero：大字 span（每个字母一个 .letter，类名 l1/l2/l3… 依次递增）、
    .ipa-anim 里第一个 /…/ 是音标、.pos-anim 词性、
    .spell-hint 里 &nbsp; 之后写释义、.hero 与 .hero-band 的 background 换成新配色。
-5. 意象卡：<div class="ic-svg"> 的**第一个子元素**必须是 <svg viewBox="0 0 360 280">。
+5. 意象卡：优先换成 <div class="ic-photo">…插画（见第三节）；
+   没有插画时才保留 <div class="ic-svg">，且其**第一个子元素**必须是 <svg viewBox="0 0 360 280">。
 6. 9 个 section 的文案。
 
-# 三、意象卡 SVG（最重要）
+# 三、意象图：先搜，再画（顺序不能颠倒）
+前一步能解决就不要用后一步，跳过搜索直接自绘或生成视为不合格。
+
+1. 开源插画库（首选）。先查词光 Word Atlas 的索引：
+   https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/index.json
+   命中就下载 https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/img/[单词].webp
+   存成 mobile/img/atlas/[单词].webp，意象区改成：
+   <div class="ic-photo"><img src="../../mobile/img/atlas/[单词].webp" alt="" loading="lazy" decoding="async">
+   <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span></div>
+   .ic-photo / .ic-credit 的样式 card-base.css 里已有，不要重复写。
+2. 其它 CC0 / CC BY 图库：词光没有再去搜，用前确认可商用且能署名，署名写实际来源。
+3. AI 生成：仍没有才生成 512×512 方图，裁掉右下角水印，转 WebP（约 20–60KB），
+   署名「插画 · AI 生成」。
+4. 手绘 SVG：以上全部落空才用，且必须满足下面「手绘 SVG」一节的动画要求。
+
+- 无论用哪种图，.ic-main 一律写「先描述画面，结尾点出词义」，例如
+  「海风掀着浪，他蹲下去把帐篷每根绳重新钉牢——环境一变，做法就跟着改：适应。」
+
+# 四、手绘 SVG（仅在没有插画时使用）
 - 把词义变成**一个具体的可视图景**：主体 + 动作 + 结果，而不是图标堆砌或纯文字排版。
 - 动画类名用该单词专属前缀（fm- / im- / pr- …），前缀不能与模板示例重复。
 - 每个动画类必须真的出现在 SVG 元素上，并在 <style> 里用同一类名写规则；
@@ -113,7 +134,7 @@ card-base.css / card-base.js 的说明。请为单词 [单词] 生成**一个完
   cubic-bezier(.34,1.56,.64,1)）、颗粒飘落、标注虚线流动、高光闪烁。
 - 时长 3–5s、infinite，用 animation-delay 错峰；SVG 内颜色一律用 var(--cb-…) 引用。
 
-# 四、内容要求（数量不能少）
+# 五、内容要求（数量不能少）
 1 词根·词族：.root-line 写「词根（原义）→ 引申 → 释义」+ 8 张 .fam-card
 2 意象卡：.ic-main 一句话核心画面（单词用 .hl 包住）+ .ic-sub 2~3 行拆解
 3 核心搭配：5 条 .collo
@@ -125,13 +146,16 @@ card-base.css / card-base.js 的说明。请为单词 [单词] 生成**一个完
 8 造句练习：.write-practice + textarea#mySentence
 9 复习打卡：4 个 .review-day，data-day 必须是 d1 / d3 / d7 / d15
 
-# 五、输出前自检
+# 六、输出前自检
+[ ] 意象图按「开源插画 → AI 生成 → 手绘 SVG」的顺序取用，没有跳过搜索
+[ ] 用了插画就有 .ic-photo 与 .ic-credit，署名与来源一致
+[ ] .ic-main 是「画面 + 词义」句式，不是纯画面描述
 [ ] <title> 用 · 分隔单词与释义
 [ ] body 上有 data-word
 [ ] spell-hint 里有 &nbsp;，释义在其后
 [ ] ipa-anim 里第一个 /…/ 是音标
-[ ] ic-svg 的第一个子元素是 <svg>
-[ ] SVG 里每个动画类都有对应 CSS 规则，keyframes 均被引用
+[ ] ic-svg 的第一个子元素是 <svg>（用插画替换了整个意象区时可没有 ic-svg）
+[ ] 用手绘 SVG 时，每个动画类都有对应 CSS 规则，keyframes 均被引用
 [ ] 没有重复输出公共版式样式与脚本
 [ ] hero / hero-band 用 background:（不是 background-image）
 [ ] --cb-accent 写在 --ink 之前
