@@ -209,8 +209,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .ap-band{position:absolute;top:0;left:0;right:0;height:12px;z-index:3;pointer-events:none;background:linear-gradient(90deg,var(--cb-accent) 0 59%,var(--cb-2) 59% 100%);opacity:.75;}
 .hero-appoint{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
 .hero-appoint svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.95;}
-.hero-appoint .ap-chair{fill:none;stroke:var(--paper);stroke-width:2.4;stroke-linejoin:round;opacity:.92;}
-.hero-appoint .ap-chair.seat{fill:var(--paper);fill-opacity:.18;}
+.hero-appoint .ap-chair{fill:none;stroke:var(--cb-accent);stroke-width:2.8;stroke-linejoin:round;opacity:.92;}
+.hero-appoint .ap-chair.seat{fill:var(--cb-accent);fill-opacity:.2;stroke:var(--cb-accent);}
 .hero-appoint .ap-pad{fill:var(--cb-2);fill-opacity:.55;stroke:var(--cb-2);stroke-width:1.6;}
 .hero-appoint .ap-man{fill:var(--cb-accent);fill-opacity:.28;stroke:var(--cb-accent);stroke-width:2.2;}
 .hero-appoint .ap-arm{fill:none;stroke:var(--cb-accent);stroke-width:2.4;stroke-linecap:round;}
@@ -246,12 +246,14 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
         <path class="ap-floor" d="M0 188H900"/>
         <g class="ap-chair">
-          <path d="M84 188v-92q0-8 8-8h40q8 0 8 8v92"/>
-          <path d="M96 188v-58h40v58"/>
+          <path d="M66 188V78q0-11 11-11h58q11 0 11 11v110"/>
+          <path d="M78 188v-42M134 188v-42"/>
+          <path d="M58 146h100"/>
+          <path d="M58 146v-18M158 146v-18"/>
         </g>
-        <path class="ap-chair seat" d="M92 130h48v10H92z"/>
-        <path class="ap-pad" d="M100 116h32v12h-32z"/>
-        <circle class="ap-halo" cx="116" cy="108" r="26"/>
+        <path class="ap-chair seat" d="M76 132h60v14H76z"/>
+        <path class="ap-pad" d="M86 114h40v16H86z"/>
+        <circle class="ap-halo" cx="108" cy="94" r="35"/>
         <g class="ap-man">
           <circle cx="772" cy="84" r="13"/>
           <path d="M752 188v-62q0-16 20-16t20 16v62z"/>

@@ -39,13 +39,11 @@ module.exports = {
         <path class="as-rim" d="M120 94a38 38 0 1 0 .1 0"/>
         <circle class="as-hub" cx="120" cy="132" r="7"/>
         <g class="as-spoke"><path d="M120 88v88M76 132h88M89 101l62 62M151 101l-62 62M120 100v64M100 132h40"/></g>
-        <path class="as-sheet" d="M756 50h116v100h-116z"/>
-        <path class="as-sheet" d="M756 50h116v16h-116z" style="fill:var(--cb-accent);fill-opacity:.22;"/>
-        <g class="as-scan"><path d="M756 50v100"/></g>
-        <g class="as-line"><path d="M770 82h56M770 98h84M770 114h42M770 130h70"/></g>
-        <g class="as-check"><path d="M772 140l6 7 13-15"/></g>
-        <path class="as-wrench" d="M250 190h58l6-9h-70z"/>
-        <path class="as-wrench" d="M640 190h52l5-9h-62z"/>
+        <path class="as-sheet" d="M744 44h128v108h-128z"/>
+        <path class="as-sheet" d="M744 44h128v18h-128z" style="fill:var(--cb-accent);fill-opacity:.22;"/>
+        <g class="as-scan"><path d="M744 44v108"/></g>
+        <g class="as-line"><path d="M760 82h58M760 98h94M760 114h44M760 130h76"/></g>
+        <g class="as-check"><path d="M762 140l6 8 14-16"/></g>
         <g class="as-line" style="opacity:.28"><path d="M336 190v-8M352 190v-5M368 190v-8M384 190v-5M400 190v-8M416 190v-5M432 190v-8"/></g>
       </svg>
     </div>`,

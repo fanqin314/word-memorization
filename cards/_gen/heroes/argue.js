@@ -45,9 +45,9 @@ module.exports = {
           <path d="M772 190v-66q0-16 20-16t20 16v66z"/>
         </g>
         <path class="ag-fold" d="M764 130l28 8M764 138l28-8"/>
-        <path class="ag-clash" d="M400 118l16-16 7 15 15-21 7 17 15-13 8 14 14-10"/>
-        <circle class="ag-spark" cx="452" cy="78" r="2.4"/>
-        <circle class="ag-spark" cx="478" cy="96" r="1.8" style="animation-delay:-1.2s"/>
+        <path class="ag-clash" d="M400 88l16-16 7 15 15-21 7 17 15-13 8 14 14-10"/>
+        <circle class="ag-spark" cx="452" cy="48" r="2.4"/>
+        <circle class="ag-spark" cx="478" cy="66" r="1.8" style="animation-delay:-1.2s"/>
         <g class="ag-tick" style="opacity:.22"><path d="M320 190v-8M400 190v-5M480 190v-8M560 190v-5"/></g>
       </svg>
     </div>`,

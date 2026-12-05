@@ -211,7 +211,9 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .hero-apply .apl-sheet{fill:var(--paper);fill-opacity:.2;stroke:var(--paper);stroke-width:2.2;stroke-linejoin:round;}
 .hero-apply .apl-sheet.back{fill:var(--cb-2);fill-opacity:.3;stroke:var(--cb-2);}
 .hero-apply .apl-line{fill:none;stroke:var(--paper);stroke-width:1.5;opacity:.75;}
-.hero-apply .apl-hand{fill:var(--cb-accent);fill-opacity:.25;stroke:var(--cb-accent);stroke-width:2.4;stroke-linejoin:round;}
+.hero-apply .apl-hand{fill:var(--cb-accent);fill-opacity:.22;stroke:var(--cb-accent);stroke-width:2.4;}
+.hero-apply .apl-finger{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;}
+.hero-apply .apl-cuff{fill:none;stroke:var(--cb-3);stroke-width:3;stroke-linecap:round;}
 .hero-apply .apl-desk{fill:none;stroke:var(--cb-accent);stroke-width:2.4;opacity:.55;}
 .hero-apply .apl-wing{fill:none;stroke:var(--cb-2);stroke-width:1.8;stroke-dasharray:6 9;opacity:.6;animation:aplFly 3.4s linear infinite;}
 .hero-apply .apl-wave{fill:none;stroke:var(--cb-accent);stroke-width:1.6;opacity:.3;animation:aplWave 6s linear infinite;}
@@ -246,8 +248,9 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <path class="apl-wing" d="M152 132q30-14 62 0"/>
         <path class="apl-desk" d="M0 186H900"/>
         <g class="apl-hand">
-          <path d="M700 158h72v12h-72z"/>
-          <path d="M772 158l26-10"/>
+          <ellipse cx="796" cy="160" rx="28" ry="18"/>
+          <path class="apl-finger" d="M772 148h-20M770 158h-24M774 170h-19M786 176l-13 11"/>
+          <path class="apl-cuff" d="M824 166l22 10"/>
         </g>
         <path class="apl-wave" d="M0 193q45-11 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
         <g class="apl-desk" style="opacity:.2"><path d="M300 194h70M420 194h70M540 194h70M660 194h70"/></g>

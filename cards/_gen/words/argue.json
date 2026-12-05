@@ -6,9 +6,9 @@
   "gloss": "争论 · 主张 · 论证",
   "skin": {
     "name": "隔盘对峙",
-    "hero": "band",
+    "hero": "paper",
     "font": "condensed",
-    "motif": "hazard",
+    "motif": "confetti",
     "align": "center",
     "wordSize": 118,
     "palette": {

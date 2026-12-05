@@ -214,8 +214,9 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .hero-attract .at-bud{fill:var(--cb-3);fill-opacity:.55;stroke:var(--cb-3);stroke-width:1.6;}
 .hero-attract .at-petal{fill:var(--cb-3-soft);stroke:var(--cb-3);stroke-width:1.2;opacity:.8;}
 .hero-attract .at-soil{fill:none;stroke:var(--cb-3);stroke-width:1.6;stroke-dasharray:13 11;opacity:.35;}
-.hero-attract .at-bfly{fill:var(--cb-accent);fill-opacity:.35;stroke:var(--cb-accent);stroke-width:1.8;stroke-linejoin:round;transform-box:fill-box;transform-origin:center;animation:atFly 5.4s ease-in-out infinite;}
-.hero-attract .at-bfly.b{fill:var(--cb-3);fill-opacity:.4;stroke:var(--cb-3);animation-duration:6.4s;animation-delay:-1.6s;}
+.hero-attract .at-bfly{fill:var(--cb-accent);fill-opacity:.3;stroke:var(--cb-accent);stroke-width:1.6;stroke-linejoin:round;transform-box:fill-box;transform-origin:center;animation:atFly 5.4s ease-in-out infinite;}
+.hero-attract .at-bfly.b{fill:var(--cb-3);fill-opacity:.38;stroke:var(--cb-3);animation-duration:6.4s;animation-delay:-1.6s;}
+.hero-attract .at-body{fill:none;stroke:var(--cb-ink,var(--ink));stroke-width:1.6;stroke-linecap:round;opacity:.75;}
 .hero-attract .at-dust{fill:var(--cb-3);opacity:.55;animation:atDust 4.2s ease-in-out infinite;}
 .hero-attract .at-path{fill:none;stroke:var(--cb-accent);stroke-width:1.4;stroke-dasharray:5 9;opacity:.4;animation:atTrail 4.6s linear infinite;}
 @keyframes atBloom{0%,100%{transform:scale(1) rotate(0);}50%{transform:scale(1.08) rotate(3deg);}}
@@ -256,9 +257,27 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <circle class="at-petal" cx="96" cy="92" r="5"/>
         <g class="at-bud"><circle cx="140" cy="128" r="7"/><circle cx="156" cy="112" r="5"/></g>
         <path class="at-path" d="M196 108q50 24 96 4"/>
-        <g class="at-bfly"><path d="M214 72q-17-13-4-23t17 7q4-17 17-8t-4 25z"/><path d="M214 73v9"/></g>
-        <g class="at-bfly b"><path d="M300 40q-13-10-3-18t13 5q3-13 13-7t-3 20z"/><path d="M300 41v7"/></g>
-        <g class="at-bfly b" style="animation-delay:-3.1s"><path d="M372 78q-11-9-3-16t11 4q3-11 11-6t-2 17z"/></g>
+        <g transform="translate(214 74)"><g class="at-bfly">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
+        <g transform="translate(302 42) scale(.82)"><g class="at-bfly b">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
+        <g transform="translate(376 84) scale(.68)"><g class="at-bfly b" style="animation-delay:-3.1s">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
         <g class="at-dust"><circle cx="182" cy="58" r="1.8"/><circle cx="258" cy="30" r="1.5"/><circle cx="336" cy="98" r="1.6"/><circle cx="406" cy="52" r="1.3"/><circle cx="152" cy="30" r="1.2"/></g>
       <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
         <path class="at-soil" d="M0 192H900"/>
@@ -270,9 +289,27 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <circle class="at-petal" cx="96" cy="92" r="5"/>
         <g class="at-bud"><circle cx="140" cy="128" r="7"/><circle cx="156" cy="112" r="5"/></g>
         <path class="at-path" d="M196 108q50 24 96 4"/>
-        <g class="at-bfly"><path d="M214 72q-17-13-4-23t17 7q4-17 17-8t-4 25z"/><path d="M214 73v9"/></g>
-        <g class="at-bfly b"><path d="M300 40q-13-10-3-18t13 5q3-13 13-7t-3 20z"/><path d="M300 41v7"/></g>
-        <g class="at-bfly b" style="animation-delay:-3.1s"><path d="M372 78q-11-9-3-16t11 4q3-11 11-6t-2 17z"/></g>
+        <g transform="translate(214 74)"><g class="at-bfly">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
+        <g transform="translate(302 42) scale(.82)"><g class="at-bfly b">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
+        <g transform="translate(376 84) scale(.68)"><g class="at-bfly b" style="animation-delay:-3.1s">
+          <ellipse cx="-10" cy="-5" rx="11" ry="7.5" transform="rotate(-24 -10 -5)"/>
+          <ellipse cx="10" cy="-5" rx="11" ry="7.5" transform="rotate(24 10 -5)"/>
+          <ellipse cx="-8" cy="7" rx="7.5" ry="5" transform="rotate(-12 -8 7)"/>
+          <ellipse cx="8" cy="7" rx="7.5" ry="5" transform="rotate(12 8 7)"/>
+          <path class="at-body" d="M0-9v19M-1-11l-5-6M1-11l5-6"/>
+        </g></g>
         <g class="at-dust"><circle cx="182" cy="58" r="1.8"/><circle cx="258" cy="30" r="1.5"/><circle cx="336" cy="98" r="1.6"/><circle cx="406" cy="52" r="1.3"/><circle cx="152" cy="30" r="1.2"/></g>
       </g></svg>
     </div>

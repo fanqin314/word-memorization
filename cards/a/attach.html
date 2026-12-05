@@ -212,7 +212,10 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .hero-attach .atc-hole{fill:var(--paper,#fff);fill-opacity:.7;stroke:var(--cb-accent);stroke-width:1.6;}
 .hero-attach .atc-bolt{fill:none;stroke:var(--cb-2);stroke-width:2.6;stroke-linecap:round;transform-box:fill-box;transform-origin:center;animation:atcTurn 4.4s ease-in-out infinite;}
 .hero-attach .atc-nut{fill:var(--cb-2);fill-opacity:.5;stroke:var(--cb-2);stroke-width:1.8;transform-box:fill-box;transform-origin:center;animation:atcTurn 4.4s ease-in-out infinite;}
-.hero-attach .atc-wrench{fill:none;stroke:var(--cb-accent);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;transform-box:fill-box;transform-origin:20% 100%;animation:atcWrench 4.4s ease-in-out infinite;}
+.hero-attach .atc-boltbig{fill:var(--cb-2);fill-opacity:.35;stroke:var(--cb-2);stroke-width:2.4;stroke-linejoin:round;transform-box:fill-box;transform-origin:center;animation:atcTurn 4.4s ease-in-out infinite;}
+.hero-attach .atc-thread{fill:none;stroke:var(--cb-2);stroke-width:2;stroke-linecap:round;opacity:.75;}
+.hero-attach .atc-spin{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;opacity:.7;transform-box:fill-box;transform-origin:center;animation:atcTurn 4.4s ease-in-out infinite;}
+.hero-attach .atc-head{fill:var(--cb-accent);opacity:.9;}
 .hero-attach .atc-path{fill:none;stroke:var(--cb-2);stroke-width:1.8;stroke-dasharray:6 8;opacity:.55;animation:atcPath 3.6s linear infinite;}
 .hero-attach .atc-bench{fill:none;stroke:var(--cb-accent);stroke-width:1.6;opacity:.25;}
 .hero-attach .atc-mark{fill:none;stroke:var(--cb-accent);stroke-width:1.4;opacity:.35;}
@@ -253,11 +256,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <g class="atc-nut"><path d="M120 137h14v16h-14z"/></g>
         <path class="atc-bolt" d="M127 137v-16M120 121h14"/>
         <path class="atc-path" d="M146 145H430"/>
-        <g class="atc-wrench">
-          <path d="M812 96l-34 40"/>
-          <path d="M812 96a10 10 0 1 0-2 14"/>
-          <path d="M786 132a9 9 0 1 1-10 2"/>
+        <g class="atc-boltbig">
+          <path d="M798 92l16-9 16 9v18l-16 9-16-9z"/>
         </g>
+        <path class="atc-thread" d="M804 120v54M814 120v54M824 120v54"/>
+        <path class="atc-spin" d="M766 104a30 30 0 1 0 14-22"/>
+        <path class="atc-head" d="M776 82l8-3-3 9z"/>
         <g class="atc-bench" style="opacity:.18"><path d="M470 194h80M590 194h80M710 194h80"/></g>
       </svg>
     </div>

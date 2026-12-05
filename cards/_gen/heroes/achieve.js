@@ -8,10 +8,10 @@ module.exports = {
 .hero-achieve svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.92;}
 .hero-achieve .ah-ridge{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linejoin:round;opacity:.85;}
 .hero-achieve .ah-ridge.b{fill:none;stroke:var(--cb-3);stroke-width:1.6;opacity:.5;}
-.hero-achieve .ah-trail{fill:none;stroke:var(--cb-3);stroke-width:1.8;stroke-linecap:round;opacity:.55;animation:ahTrail 4.8s linear infinite;}
+.hero-achieve .ah-trail{fill:none;stroke:var(--cb-3);stroke-width:2.8;stroke-linecap:round;opacity:.85;animation:ahTrail 4.8s linear infinite;}
 .hero-achieve .ah-sun{fill:var(--cb-accent);fill-opacity:.55;stroke:var(--cb-accent);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ahSun 6s ease-in-out infinite;}
 .hero-achieve .ah-ray{fill:none;stroke:var(--cb-accent);stroke-width:2;stroke-linecap:round;opacity:.6;transform-box:fill-box;transform-origin:center;animation:ahRay 5.2s ease-in-out infinite;}
-.hero-achieve .ah-star{fill:var(--cb-3);opacity:.6;}
+.hero-achieve .ah-star{fill:var(--cb-2);opacity:.85;}
 .hero-achieve .ah-star.b{animation:ahTwinkle 3.2s ease-in-out infinite;}
 .hero-achieve .ah-step{fill:none;stroke:var(--cb-accent);stroke-width:1.4;opacity:.3;}
 .hero-achieve .ah-flag{fill:var(--cb-2);stroke:var(--cb-2);stroke-width:2;opacity:.8;}
@@ -35,12 +35,12 @@ module.exports = {
   html: `    <div class="ah-band" aria-hidden="true"></div>
     <div class="hero-achieve" aria-hidden="true">
       <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
-        <path class="ah-ridge" d="M0 184L108 156L196 176L318 172L446 184L556 170L676 180L790 142L900 176"/>
+        <path class="ah-ridge" d="M0 184L108 156L196 176L268 168L340 180L420 166L500 182L580 168L676 180L790 142L900 176"/>
         <path class="ah-ridge b" d="M0 196L118 178L214 190L340 186L470 196L600 184L714 192L820 166L900 190"/>
         <path class="ah-trail" d="M58 180q24-20 16-40t24-28q10-10 6-22" stroke-dasharray="5 9"/>
         <circle class="ah-sun" cx="756" cy="58" r="23"/>
         <g class="ah-ray"><path d="M756 20v-13M756 119v13M719 58h-13M806 58h13M730 32l-9-9M791 93l9 9M791 32l-9 9M730 93l9-9"/></g>
-        <g class="ah-star"><circle cx="212" cy="40" r="1.8"/><circle cx="300" cy="24" r="1.4"/><circle cx="624" cy="30" r="1.6"/></g>
+        <g class="ah-star"><circle cx="212" cy="40" r="2.4"/><circle cx="300" cy="24" r="2"/><circle cx="624" cy="30" r="2.2"/></g>
         <circle class="ah-star b" cx="868" cy="34" r="1.5"/>
         <path class="ah-flag" d="M666 138v-22"/><path class="ah-flag" d="M666 116h28l-8 8 8 8h-28z"/>
         <path class="ah-step" d="M92 198h62M330 198h72M556 198h58M800 198h54"/>

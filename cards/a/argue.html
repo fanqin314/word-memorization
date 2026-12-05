@@ -171,7 +171,7 @@
   .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
 
-/* 皮肤：隔盘对峙 —— hero:band / font:condensed / motif:hazard */
+/* 皮肤：隔盘对峙 —— hero:paper / font:condensed / motif:confetti */
 :root{
   --paper:#F6F1E8;
   --paper-2:#E6DECD;
@@ -193,14 +193,14 @@
   --hero-ink:#1A1614;
   --hero-word:#1A1614;
   --word-shadow:#A83E4A;
-  --hero-pad:94px 56px 70px;
+  --hero-pad:84px 56px 62px;
 }
-.hero .word-anim{background:rgba(168,62,74,0.18);box-shadow:0 0 0 20px rgba(168,62,74,0.18);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#A83E4A;z-index:3;pointer-events:none;}
 .hero .ipa-anim,.hero .spell-hint{color:#1A1614;}
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
 .word-anim{font-weight:900;letter-spacing:-.035em;}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(45deg,transparent 0 16px,rgba(168,62,74,0.12) 16px 30px);animation:skDrift 34s linear infinite;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(168,62,74,0.3) 2px,transparent 2.6px),radial-gradient(circle,rgba(42,48,56,0.26) 1.8px,transparent 2.4px),radial-gradient(circle,rgba(138,106,69,0.24) 1.6px,transparent 2.2px);background-size:92px 92px,70px 70px,116px 116px;background-position:0 0,34px 40px,64px 12px;}
 @keyframes skDrift{to{background-position:64px 64px;}}
 @keyframes skDriftX{to{background-position:56px 0;}}
 
@@ -254,9 +254,9 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
           <path d="M772 190v-66q0-16 20-16t20 16v66z"/>
         </g>
         <path class="ag-fold" d="M764 130l28 8M764 138l28-8"/>
-        <path class="ag-clash" d="M400 118l16-16 7 15 15-21 7 17 15-13 8 14 14-10"/>
-        <circle class="ag-spark" cx="452" cy="78" r="2.4"/>
-        <circle class="ag-spark" cx="478" cy="96" r="1.8" style="animation-delay:-1.2s"/>
+        <path class="ag-clash" d="M400 88l16-16 7 15 15-21 7 17 15-13 8 14 14-10"/>
+        <circle class="ag-spark" cx="452" cy="48" r="2.4"/>
+        <circle class="ag-spark" cx="478" cy="66" r="1.8" style="animation-delay:-1.2s"/>
         <g class="ag-tick" style="opacity:.22"><path d="M320 190v-8M400 190v-5M480 190v-8M560 190v-5"/></g>
       </svg>
     </div>
