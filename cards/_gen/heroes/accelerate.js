@@ -13,8 +13,8 @@ module.exports = {
 .hero-accelerate .ac-tree{fill:none;stroke:var(--cb-2);stroke-width:3.4;stroke-linecap:round;transform-box:fill-box;transform-origin:0% 100%;animation:acBend 2.2s ease-in-out infinite alternate;}
 .hero-accelerate .ac-crown{fill:var(--cb-2-soft);stroke:var(--cb-2);stroke-width:1.8;opacity:.85;}
 .hero-accelerate .ac-post{fill:none;stroke:var(--cb-3);stroke-width:2.4;opacity:.8;}
-.hero-accelerate .ac-wheel{fill:none;stroke:var(--cb-accent);stroke-width:2.2;opacity:.6;}
-.hero-accelerate .ac-spoke{fill:none;stroke:var(--cb-accent);stroke-width:1.2;opacity:.4;transform-box:fill-box;transform-origin:center;animation:acSpin .5s linear infinite;}
+.hero-accelerate .ac-wheel{fill:none;stroke:var(--cb-accent);stroke-width:3;opacity:.88;}
+.hero-accelerate .ac-spoke{fill:none;stroke:var(--cb-accent);stroke-width:1.6;opacity:.6;transform-box:fill-box;transform-origin:center;animation:acSpin .5s linear infinite;}
 @keyframes acStreak{from{stroke-dashoffset:318;}to{stroke-dashoffset:0;}}
 @keyframes acBend{from{transform:rotate(0deg);}to{transform:rotate(-6deg);}}
 @keyframes acSpin{to{transform:rotate(360deg);}}
@@ -73,6 +73,9 @@ module.exports = {
         <path class="ac-streak c" d="M180 120H380" style="animation-delay:-1.25s"/>
         <path class="ac-streak" d="M640 126H890" style="animation-delay:-.42s"/>
         <path class="ac-streak b" d="M600 44H842" style="animation-delay:-.66s"/>
+        <path class="ac-streak" d="M232 144H416" style="animation-delay:-.9s"/>
+        <path class="ac-streak b" d="M700 108H888" style="animation-delay:-.5s"/>
+        <path class="ac-streak c" d="M330 68H500" style="animation-delay:-1.35s"/>
       </svg>
     </div>`,
   mirror: false

@@ -63,8 +63,8 @@ module.exports = {
         </g>
         <path class="acr-cursor" d="M828 122v48"/>
         <path class="acr-tick" d="M828 122v-6M828 170v-6" style="opacity:.7"/>
-        <path class="acr-guide" d="M256 132h120"/>
-        <path class="acr-guide" d="M520 132h150"/>
+        <path class="acr-guide" d="M244 142h96"/>
+        <path class="acr-guide" d="M564 142h132"/>
         <g class="acr-tick" style="opacity:.35"><path d="M268 190v-10M290 190v-6M312 190v-10M334 190v-6M356 190v-10M378 190v-6M400 190v-10"/></g>
       </svg>
     </div>`,
