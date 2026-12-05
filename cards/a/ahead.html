@@ -533,87 +533,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">ahead</span> = 站在路中间，<strong>看着前方地平线上的太阳</strong>。
-          </p>
-          <p class="ic-sub">
-            位置：走在队伍 ahead → 走在前头；<br>
-            时间：提前做好 ahead of time → 事先；<br>
-            进度：领先对手 → be ahead of one's competitors。<br>
-            核心：<b>"在某个参照物的前方"</b>——空间、时间、进度通用。
-          </p>
+          <p class="ic-main"><span class="hl">ahead</span> = 两个背包客走过木桥往雪山去，戴帽子的人走在前面，小路一直往前延伸。</p>
+          <p class="ic-sub">a-（在）+ head（头、前端）→ 处在队伍最前端：在前面；时间上朝前：提前。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 280">
-            <defs>
-              <radialGradient id="ahSun" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFE080" stop-opacity="1"/>
-                <stop offset="60%" stop-color="#FFC93C" stop-opacity=".65"/>
-                <stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="ahSkyGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#1A1A3D"/>
-                <stop offset="60%" stop-color="#5A2A3A"/>
-                <stop offset="100%" stop-color="#C4421A"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 天空背景 -->
-            <rect x="0" y="0" width="360" height="200" fill="url(#ahSkyGrad)"/>
-
-            <!-- 远处星星 -->
-            <circle class="ah-star" cx="60" cy="40" r="1.8" fill="var(--paper)"/>
-            <circle class="ah-star s2" cx="120" cy="25" r="1.5" fill="var(--paper)"/>
-            <circle class="ah-star s3" cx="260" cy="35" r="2" fill="var(--paper)"/>
-            <circle class="ah-star s4" cx="320" cy="55" r="1.6" fill="var(--paper)"/>
-
-            <!-- 太阳光晕（地平线上） -->
-            <ellipse class="ah-rays" cx="180" cy="195" rx="110" ry="60" fill="url(#ahSun)"/>
-            <!-- 太阳本体 -->
-            <circle class="ah-sun" cx="180" cy="195" r="34" fill="var(--dawn)" stroke="var(--ink)" stroke-width="2.5"/>
-
-            <!-- 地平线 -->
-            <line x1="20" y1="215" x2="340" y2="215" stroke="var(--paper)" stroke-width="2" opacity=".75"/>
-
-            <!-- 透视道路（从底向地平线收缩） -->
-            <path d="M 60 280 L 150 218 L 210 218 L 300 280 Z" fill="var(--ink)" opacity=".45"/>
-            <path d="M 60 280 L 150 218" stroke="var(--paper)" stroke-width="2.5" opacity=".7"/>
-            <path d="M 300 280 L 210 218" stroke="var(--paper)" stroke-width="2.5" opacity=".7"/>
-            <!-- 道路中虚线 -->
-            <path class="ah-road" d="M 180 280 L 180 218" stroke="var(--dawn)" stroke-width="3"
-                  stroke-dasharray="10 10" stroke-linecap="round"/>
-
-            <!-- 路边里程碑 3 个 -->
-            <rect class="ah-mile m1" x="98" y="245" width="10" height="22" rx="2"
-                  fill="var(--horizon-soft)" stroke="var(--ink)" stroke-width="1.8"/>
-            <rect class="ah-mile m2" x="130" y="232" width="8" height="18" rx="2"
-                  fill="var(--horizon-soft)" stroke="var(--ink)" stroke-width="1.8"/>
-            <rect class="ah-mile m3" x="152" y="222" width="7" height="14" rx="2"
-                  fill="var(--horizon-soft)" stroke="var(--ink)" stroke-width="1.8"/>
-
-            <!-- 前景箭头（向前推进） -->
-            <g class="ah-arrow">
-              <polygon points="45,265 70,250 45,235 55,250"
-                       fill="var(--dawn)" stroke="var(--ink)" stroke-width="2.5"
-                       stroke-linejoin="round"/>
-            </g>
-            <!-- 速度拖尾 -->
-            <g class="ah-trail">
-              <line x1="30" y1="250" x2="20" y2="250" stroke="var(--dawn)" stroke-width="2.5" stroke-linecap="round"/>
-              <line x1="15" y1="250" x2="8" y2="250" stroke="var(--horizon)" stroke-width="2" stroke-linecap="round" opacity=".6"/>
-            </g>
-
-            <!-- 小时间钟，指示"提前" -->
-            <circle cx="290" cy="252" r="16" fill="var(--dawn)" stroke="var(--ink)" stroke-width="2.5" opacity=".9"/>
-            <g class="ah-clock-hand">
-              <line x1="290" y1="252" x2="290" y2="242" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
-              <line x1="290" y1="252" x2="298" y2="252" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
-            </g>
-            <circle cx="290" cy="252" r="2.5" fill="var(--ink)"/>
-
-            <!-- 底部地面 -->
-            <line x1="0" y1="272" x2="360" y2="272" stroke="var(--paper)" stroke-width="1.5" opacity=".35"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/ahead.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

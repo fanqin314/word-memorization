@@ -561,83 +561,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">astronaut</span> = 戴着大头盔，在<strong>星星之间"航行"的人</strong>。
-          </p>
-          <p class="ic-sub">
-            星星（astro）+ 航海者（naut）= 在星海航行的人 = 宇航员。<br>
-            面罩内映射星空与地球，头盔外漂浮着气泡与卫星。
-          </p>
+          <p class="ic-main"><span class="hl">astronaut</span> = 宇航员系着安全绳漂在舱外，一侧是飞船，脚下是整颗蓝色地球。</p>
+          <p class="ic-sub">astro-（星）+ naut（船、航行者）→ 在星际之间航行的人：宇航员。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 320 280">
-            <defs>
-              <radialGradient id="astVisor" cx="50%" cy="50%" r="60%">
-                <stop offset="0%" stop-color="#FFD880"/>
-                <stop offset="60%" stop-color="#F5B93F"/>
-                <stop offset="100%" stop-color="#C47F0E"/>
-              </radialGradient>
-              <radialGradient id="astEarthIn" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#7AD6F2"/>
-                <stop offset="100%" stop-color="#4FC3E8"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 漂浮的气泡背景 -->
-            <circle class="ast-bubble" cx="70" cy="60" r="5" fill="none" stroke="var(--cosmiccyan)" stroke-width="1.5"/>
-            <circle class="ast-bubble b2" cx="250" cy="80" r="4" fill="none" stroke="var(--nasagold)" stroke-width="1.5"/>
-            <circle class="ast-bubble b3" cx="270" cy="220" r="6" fill="none" stroke="var(--nasaorange)" stroke-width="1.5"/>
-
-            <!-- 头盔主体 -->
-            <g class="ast-helmet-float">
-              <!-- 头盔外壳 -->
-              <circle cx="160" cy="130" r="85" fill="var(--suitsilver)" stroke="var(--ink)" stroke-width="3.5"/>
-
-              <!-- 头盔顶部高光弧 -->
-              <path d="M 95 100 Q 120 70 160 68 Q 200 70 225 100"
-                    fill="none" stroke="var(--paper)" stroke-width="4" opacity=".7" stroke-linecap="round"/>
-
-              <!-- 面罩 -->
-              <ellipse cx="160" cy="130" rx="68" ry="58" fill="url(#astVisor)" stroke="var(--ink)" stroke-width="3"/>
-
-              <!-- 面罩内的星空 -->
-              <circle class="ast-star" cx="120" cy="105" r="2.5" fill="var(--paper)"/>
-              <circle class="ast-star s2" cx="200" cy="100" r="2" fill="var(--paper)"/>
-              <circle class="ast-star s3" cx="140" cy="90" r="1.8" fill="var(--paper)"/>
-              <circle class="ast-star s2" cx="220" cy="120" r="2" fill="var(--paper)"/>
-              <circle class="ast-star s3" cx="180" cy="92" r="1.5" fill="var(--paper)"/>
-              <circle class="ast-star" cx="195" cy="150" r="2" fill="var(--paper)"/>
-              <circle class="ast-star s2" cx="130" cy="155" r="1.8" fill="var(--paper)"/>
-
-              <!-- 面罩内的小地球 -->
-              <g class="ast-earth-in">
-                <circle cx="160" cy="160" r="18" fill="url(#astEarthIn)" stroke="var(--ink)" stroke-width="2"/>
-                <ellipse cx="155" cy="156" rx="5" ry="4" fill="var(--deepspace)" opacity=".6"/>
-                <ellipse cx="168" cy="164" rx="4" ry="5" fill="var(--deepspace)" opacity=".6"/>
-              </g>
-
-              <!-- 面罩上扫过的反光 -->
-              <ellipse class="ast-visor-shine" cx="130" cy="108" rx="12" ry="5" fill="var(--paper)" opacity="0"/>
-
-              <!-- 头盔顶部信号灯 -->
-              <circle cx="160" cy="60" r="4" fill="var(--nasaorange)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle class="ast-signal" cx="160" cy="60" r="8" fill="none" stroke="var(--nasaorange)" stroke-width="1.5"/>
-
-              <!-- 头盔两侧天线 -->
-              <line x1="90" y1="120" x2="70" y2="110" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="66" cy="106" r="3" fill="var(--nasagold)" stroke="var(--ink)" stroke-width="1.5"/>
-              <line x1="230" y1="120" x2="250" y2="110" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="254" cy="106" r="3" fill="var(--nasagold)" stroke="var(--ink)" stroke-width="1.5"/>
-
-              <!-- 头盔底部颈圈 -->
-              <ellipse cx="160" cy="208" rx="55" ry="10" fill="var(--suitsilver)" stroke="var(--ink)" stroke-width="3"/>
-              <line x1="105" y1="208" x2="215" y2="208" stroke="var(--ink)" stroke-width="1.5" opacity=".5"/>
-            </g>
-
-            <!-- 底部漂浮的星星 -->
-            <circle class="ast-star" cx="50" cy="240" r="3" fill="var(--nasagold)"/>
-            <circle class="ast-star s2" cx="280" cy="250" r="2.5" fill="var(--cosmiccyan)"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/astronaut.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

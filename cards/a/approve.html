@@ -535,100 +535,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">approve</span> = 一枚<strong>沉重的金色印章从上方砸下</strong>，在文件上盖章"通过"。
-          </p>
-          <p class="ic-sub">
-            官方审核通过 → approve the plan；<br>
-            对某人不赞成 → not approve of sb；<br>
-            上级批准 → The committee approved the proposal.<br>
-            核心：<b>"权威给出的正式认可"</b>——不是"觉得不错"，而是"盖章通过"。
-          </p>
+          <p class="ic-main"><span class="hl">approve</span> = 老板在图纸上盖下一枚红章，戴安全帽的人笑着接过图纸，窗外的新楼正往上长。</p>
+          <p class="ic-sub">ap-（向）+ prove（证明、认可）→ 对一件事点头说“可以”：批准、赞成。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 280">
-            <defs>
-              <linearGradient id="apFileGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#FFFFFF"/>
-                <stop offset="100%" stop-color="#F5EEDC"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 底部文件（倾斜摆放） -->
-            <g class="ap-file">
-              <!-- 文件阴影 -->
-              <rect x="72" y="168" width="220" height="90" rx="6"
-                    fill="rgba(15,24,48,.15)"/>
-              <!-- 主文件 -->
-              <rect x="68" y="162" width="220" height="90" rx="6"
-                    fill="url(#apFileGrad)" stroke="var(--ink)" stroke-width="2.5"/>
-              <!-- 文件内的横线 -->
-              <line x1="88" y1="185" x2="270" y2="185" stroke="var(--ink)" stroke-width="1.2" opacity=".35"/>
-              <line x1="88" y1="200" x2="260" y2="200" stroke="var(--ink)" stroke-width="1.2" opacity=".35"/>
-              <line x1="88" y1="215" x2="250" y2="215" stroke="var(--ink)" stroke-width="1.2" opacity=".35"/>
-              <line x1="88" y1="230" x2="230" y2="230" stroke="var(--ink)" stroke-width="1.2" opacity=".35"/>
-
-              <!-- 文件上留下的小印章痕迹（盖章后渐现） -->
-              <circle class="ap-paper-ink" cx="240" cy="225" r="18" fill="none"
-                      stroke="var(--stamp)" stroke-width="2" opacity=".5"/>
-              <text class="ap-paper-ink" x="240" y="228" text-anchor="middle"
-                    font-family="Georgia" font-size="8" font-weight="900" fill="var(--stamp)">OK</text>
-
-              <!-- 文件右上角的小勾叉标记（其他已审文件） -->
-              <g class="ap-mark-mini">
-                <text x="200" y="178" font-size="10" fill="var(--approve)" font-weight="900">✓</text>
-              </g>
-              <g class="ap-mark-mini m2">
-                <text x="218" y="178" font-size="10" fill="var(--approve)" font-weight="900">✓</text>
-              </g>
-              <g class="ap-mark-mini m3">
-                <text x="236" y="178" font-size="10" fill="var(--reject)" font-weight="900">✕</text>
-              </g>
-            </g>
-
-            <!-- 印章外冲击波（盖章瞬间） -->
-            <circle class="ap-shockwave" cx="180" cy="130" r="80"
-                    fill="none" stroke="var(--stamp)" stroke-width="2.5"/>
-
-            <!-- 主印章（从上方砸下） -->
-            <g class="ap-stamp">
-              <!-- 印章外圈虚线（持续旋转） -->
-              <g class="ap-seal-ring">
-                <circle cx="180" cy="130" r="60"
-                        fill="none" stroke="var(--stamp)" stroke-width="2"
-                        stroke-dasharray="5 7"/>
-              </g>
-
-              <!-- 印章主体（金圆） -->
-              <g class="ap-seal-core">
-                <circle cx="180" cy="130" r="52"
-                        fill="var(--stamp)" stroke="var(--ink)" stroke-width="3"/>
-                <circle cx="180" cy="130" r="42"
-                        fill="none" stroke="var(--ink)" stroke-width="1.5" opacity=".5"/>
-              </g>
-
-              <!-- 印章内的"APPROVED"文字 -->
-              <g class="ap-text">
-                <text x="180" y="122" text-anchor="middle"
-                      font-family="Helvetica" font-size="11" font-weight="900"
-                      fill="var(--ink)" letter-spacing="1">APPROVED</text>
-                <line x1="128" y1="128" x2="232" y2="128"
-                      stroke="var(--ink)" stroke-width="1.5"/>
-                <text x="180" y="142" text-anchor="middle"
-                      font-family="Georgia" font-size="9" font-weight="900"
-                      fill="var(--ink)" letter-spacing="2">✓ 通过</text>
-              </g>
-
-              <!-- 印章顶部的把手（3D 感） -->
-              <rect x="165" y="62" width="30" height="20" rx="4"
-                    fill="var(--ink)" stroke="var(--ink)" stroke-width="2"/>
-              <circle cx="180" cy="72" r="6" fill="var(--stamp)"/>
-            </g>
-
-            <!-- 主大勾（一笔画出） -->
-            <path class="ap-check"
-                  d="M 130 190 L 160 215 L 230 145"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/approve.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

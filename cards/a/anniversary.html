@@ -521,96 +521,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">anniversary</span> = 时间转了一圈，<strong>又回到同一个日子</strong>。
-          </p>
-          <p class="ic-sub">
-            地球绕太阳转一圈 → 一年 → 又到同一天 → 周年纪念。<br>
-            结婚纪念日 → wedding anniversary；公司成立纪念日 → company anniversary。
-          </p>
+          <p class="ic-main"><span class="hl">anniversary</span> = 餐桌点着蜡烛，他把一束花递过去，身后相框里是两人的结婚照——今天正是纪念日。</p>
+          <p class="ic-sub">ann（年）+ vers（转）+ -ary → 时间每年转回同一天：周年纪念日。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 320 240">
-            <defs>
-              <radialGradient id="anGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#D4A028" stop-opacity=".55"/>
-                <stop offset="60%" stop-color="#E85A7C" stop-opacity=".18"/>
-                <stop offset="100%" stop-color="#8B1E3F" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 中心光晕 -->
-            <circle class="an-halo" cx="160" cy="120" r="95" fill="url(#anGlow)"/>
-
-            <!-- 年度环（12 个月环绕） -->
-            <g class="an-calendar-ring">
-              <!-- 外环 -->
-              <circle cx="160" cy="120" r="95" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 6" opacity=".4"/>
-
-              <!-- 12 个点代表 12 个月 -->
-              <circle cx="160" cy="25"  r="4" fill="var(--wine)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="207" cy="37"  r="4" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="243" cy="73"  r="4" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="255" cy="120" r="4" fill="var(--plum)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="243" cy="167" r="4" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="207" cy="203" r="4" fill="var(--wine)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="160" cy="215" r="4" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="113" cy="203" r="4" fill="var(--plum)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="77"  cy="167" r="4" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="65"  cy="120" r="4" fill="var(--wine)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="77"  cy="73"  r="4" fill="var(--rose)" stroke="ink)" stroke-width="1.5" stroke="var(--ink)"/>
-              <circle cx="113" cy="37"  r="4" fill="var(--plum)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 中心日历页（翻页效果） -->
-            <g class="an-page-flip">
-              <!-- 日历底座 -->
-              <rect x="115" y="80" width="90" height="80" rx="6"
-                    fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 顶部红条 -->
-              <rect x="115" y="80" width="90" height="20" rx="6"
-                    fill="var(--wine)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 两个挂钩 -->
-              <rect x="135" y="74" width="4" height="10" rx="2" fill="var(--ink)"/>
-              <rect x="181" y="74" width="4" height="10" rx="2" fill="var(--ink)"/>
-              <!-- 大号日期数字 -->
-              <text class="an-date" x="160" y="140" text-anchor="middle"
-                    font-family="Georgia,serif" font-size="42" font-weight="900"
-                    fill="var(--ink)">1</text>
-            </g>
-
-            <!-- 顶部蜡烛 -->
-            <g>
-              <!-- 蜡烛身体 -->
-              <rect x="152" y="55" width="16" height="20" rx="3"
-                    fill="var(--cream)" stroke="var(--ink)" stroke-width="2"/>
-              <rect x="152" y="55" width="16" height="4" rx="2"
-                    fill="var(--wine)" stroke="var(--ink)" stroke-width="1"/>
-              <!-- 火焰 -->
-              <path class="an-flame" d="M 160 45 Q 155 52 160 55 Q 165 52 160 45 Z"
-                    fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 环绕的香槟气泡 -->
-            <g class="an-bubbles">
-              <circle cx="160" cy="15"  r="3.5" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="255" cy="120" r="3.5" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="160" cy="225" r="3.5" fill="var(--wine)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="65"  cy="120" r="3.5" fill="var(--plum)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 飘落的彩带 -->
-            <rect class="an-confetti c1" x="70"  y="30" width="6" height="12" rx="1"
-                  fill="var(--rose)" stroke="var(--ink)" stroke-width="1"/>
-            <rect class="an-confetti c2" x="240" y="40" width="6" height="12" rx="1"
-                  fill="var(--gold)" stroke="var(--ink)" stroke-width="1"/>
-            <circle class="an-confetti c3" cx="90" cy="50" r="4"
-                  fill="var(--wine)" stroke="var(--ink)" stroke-width="1"/>
-            <circle class="an-confetti c4" cx="230" cy="60" r="4"
-                  fill="var(--plum)" stroke="var(--ink)" stroke-width="1"/>
-            <rect class="an-confetti c5" x="150" y="40" width="6" height="12" rx="1"
-                  fill="var(--rose)" stroke="var(--ink)" stroke-width="1"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/anniversary.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

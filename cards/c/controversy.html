@@ -478,92 +478,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">controversy</span> = 两方观点<strong>迎头相撞</strong>，火花四溅。
-          </p>
-          <p class="ic-sub">
-            红方 vs 蓝方 → 各持己见 → 争论不休；媒体争相报道 → public controversy；政策引发讨论 → cause controversy。<br>
-            核心：<b>对立</b> + <b>激烈</b> = 争议。
-          </p>
+          <p class="ic-main"><span class="hl">controversy</span> = 桌上摆着一座建筑模型，有人张手赞成，有人抬手反对，吵成一片。</p>
+          <p class="ic-sub">contro-（相反）+ vers（转）→ 两种说法反着打转、争不出结果：争论、争议。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 260">
-            <defs>
-              <radialGradient id="cvBurstGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFB627" stop-opacity=".9"/>
-                <stop offset="40%" stop-color="#E63946" stop-opacity=".35"/>
-                <stop offset="100%" stop-color="#3A7BD5" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 背景虚线分割线 -->
-            <line x1="170" y1="30" x2="170" y2="230"
-                  stroke="var(--ink)" stroke-width="1.5"
-                  stroke-dasharray="4 6" opacity=".3"/>
-
-            <!-- 红方拳头（从左向右冲） -->
-            <g class="cv-fist-red">
-              <!-- 拳头 -->
-              <path d="M 30 110 Q 40 100 60 100 L 95 100 Q 110 100 110 115 L 110 145 Q 110 160 95 160 L 60 160 Q 40 160 30 150 Z"
-                    fill="var(--clash-red)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 手腕线 -->
-              <line x1="30" y1="115" x2="30" y2="145" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
-              <!-- 指节线 -->
-              <line x1="70" y1="105" x2="70" y2="155" stroke="var(--ink)" stroke-width="2"/>
-              <line x1="85" y1="105" x2="85" y2="155" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 红方标签 -->
-              <text class="cv-label" x="70" y="88" text-anchor="middle" font-family="Georgia" font-size="12" font-weight="900" fill="var(--clash-red)">A</text>
-            </g>
-
-            <!-- 蓝方拳头（从右向左冲） -->
-            <g class="cv-fist-blue">
-              <!-- 拳头镜像 -->
-              <path d="M 310 110 Q 300 100 280 100 L 245 100 Q 230 100 230 115 L 230 145 Q 230 160 245 160 L 280 160 Q 300 160 310 150 Z"
-                    fill="var(--clash-blue)" stroke="var(--ink)" stroke-width="3"/>
-              <line x1="310" y1="115" x2="310" y2="145" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
-              <line x1="270" y1="105" x2="270" y2="155" stroke="var(--ink)" stroke-width="2"/>
-              <line x1="255" y1="105" x2="255" y2="155" stroke="var(--ink)" stroke-width="2"/>
-              <text class="cv-label" x="270" y="88" text-anchor="middle" font-family="Georgia" font-size="12" font-weight="900" fill="var(--clash-blue)">B</text>
-            </g>
-
-            <!-- 中心爆炸光点（相撞瞬间闪现） -->
-            <circle class="cv-burst" cx="170" cy="130" r="30" fill="url(#cvBurstGlow)"/>
-            <circle class="cv-burst" cx="170" cy="130" r="12" fill="var(--spark)" stroke="var(--ink)" stroke-width="2.5"/>
-
-            <!-- 冲击波 -->
-            <circle class="cv-shockwave" cx="170" cy="130" r="40"
-                    fill="none" stroke="var(--spark)" stroke-width="3" opacity="0"/>
-
-            <!-- 飞散的火花 -->
-            <g>
-              <line class="cv-spark sp1" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:40px;--sy:-40px"/>
-              <line class="cv-spark sp2" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:-40px;--sy:-40px"/>
-              <line class="cv-spark sp3" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:40px;--sy:40px"/>
-              <line class="cv-spark sp4" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:-40px;--sy:40px"/>
-              <line class="cv-spark sp5" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:0px;--sy:-55px"/>
-              <line class="cv-spark sp6" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:55px;--sy:0px"/>
-              <line class="cv-spark sp7" x1="170" y1="130" x2="170" y2="130"
-                    stroke="var(--spark)" stroke-width="3" stroke-linecap="round"
-                    style="--sx:-55px;--sy:0px"/>
-            </g>
-
-            <!-- 底部火花星星 -->
-            <text class="cv-spark sp2" x="170" y="220" text-anchor="middle"
-                  font-size="20" fill="var(--spark)" stroke="var(--ink)" stroke-width="1"
-                  style="--sx:0;--sy:0">✦</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/controversy.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

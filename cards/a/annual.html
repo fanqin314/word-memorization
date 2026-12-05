@@ -474,80 +474,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">annual</span> = 一棵树，<strong>一年长出一圈年轮</strong>。
-          </p>
-          <p class="ic-sub">
-            地球绕太阳转一圈 → 一年过去；树长一圈 → 一岁；春→夏→秋→冬 → 一年四季。<br>
-            每年发生的 → annual event；每年出版的 → annual report。
-          </p>
+          <p class="ic-main"><span class="hl">annual</span> = 一棵树从春花、夏荫到秋叶、冬雪围成一圈，一家人在树下野餐——一年刚好走完一轮。</p>
+          <p class="ic-sub">ann（年）+ -ual（形容词后缀）→ 每年发生一次的：每年的、年度的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280">
-            <defs>
-              <radialGradient id="anSunGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#F5B93F" stop-opacity=".6"/>
-                <stop offset="60%" stop-color="#F5B93F" stop-opacity=".15"/>
-                <stop offset="100%" stop-color="#F5B93F" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 太阳光晕 -->
-            <circle class="an-sun" cx="170" cy="140" r="105" fill="url(#anSunGlow)"/>
-
-            <!-- 四季轮盘（持续旋转） -->
-            <g class="season-wheel">
-              <!-- 外圈虚线 -->
-              <circle cx="170" cy="140" r="100" fill="none"
-                      stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 7" opacity=".4"/>
-
-              <!-- 春夏秋冬四个扇形 -->
-              <path d="M 170 140 L 170 40 A 100 100 0 0 1 270 140 Z"
-                    fill="var(--spring)" opacity=".35" stroke="var(--ink)" stroke-width="2"/>
-              <path d="M 170 140 L 270 140 A 100 100 0 0 1 170 240 Z"
-                    fill="var(--summer)" opacity=".35" stroke="var(--ink)" stroke-width="2"/>
-              <path d="M 170 140 L 170 240 A 100 100 0 0 1 70 140 Z"
-                    fill="var(--autumn)" opacity=".35" stroke="var(--ink)" stroke-width="2"/>
-              <path d="M 170 140 L 70 140 A 100 100 0 0 1 170 40 Z"
-                    fill="var(--winter)" opacity=".35" stroke="var(--ink)" stroke-width="2"/>
-
-              <!-- 四季分界点 -->
-              <circle cx="170" cy="40"  r="6" fill="var(--spring)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="270" cy="140" r="6" fill="var(--summer)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="170" cy="240" r="6" fill="var(--autumn)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="70"  cy="140" r="6" fill="var(--winter)" stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-
-            <!-- 中心树干+年轮 -->
-            <g class="tree-rings">
-              <circle cx="170" cy="140" r="70" fill="none"
-                      stroke="var(--ink)" stroke-width="2.5" opacity=".55"/>
-              <circle cx="170" cy="140" r="55" fill="none"
-                      stroke="var(--ink)" stroke-width="2" opacity=".6"/>
-              <circle cx="170" cy="140" r="40" fill="none"
-                      stroke="var(--ink)" stroke-width="2" opacity=".7"/>
-              <circle cx="170" cy="140" r="25" fill="none"
-                      stroke="var(--ink)" stroke-width="2" opacity=".8"/>
-            </g>
-
-            <!-- 树干核心 -->
-            <circle class="tree-core" cx="170" cy="140" r="14"
-                    fill="var(--autumn)" stroke="var(--ink)" stroke-width="3"/>
-            <circle cx="170" cy="140" r="5"
-                    fill="var(--summer)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <!-- 飘落的树叶（四季代表） -->
-            <ellipse class="an-leaf l1" cx="80" cy="60" rx="7" ry="11"
-                     fill="var(--spring)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="an-leaf l2" cx="250" cy="70" rx="7" ry="11"
-                     fill="var(--summer)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="an-leaf l3" cx="100" cy="200" rx="7" ry="11"
-                     fill="var(--autumn)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="an-leaf l4" cx="240" cy="210" rx="7" ry="11"
-                     fill="var(--winter)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="an-leaf l5" cx="170" cy="30" rx="7" ry="11"
-                     fill="var(--spring)" stroke="var(--ink)" stroke-width="1.5"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/annual.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

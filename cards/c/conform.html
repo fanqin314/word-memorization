@@ -828,6 +828,9 @@ body::before{
   .hero-band{height:24px;}
   .word-anim{font-size:140px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -880,45 +883,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">conform</span> = 一团圆泥被压进方模子，照着模子的形状改变自己。</p>
-          <p class="ic-sub">模子是什么形，泥就变成什么形 —— 这叫"照模子来"。<br>规则、习俗就是模子，人去贴合它，就是 conform to。</p>
+          <p class="ic-main"><span class="hl">conform</span> = 几个人在门口戴上一样的安全帽和护目镜，一个接一个走进车间。</p>
+          <p class="ic-sub">con-（共同）+ form（形式）→ 和大家取同一个形状：遵守、符合。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 280">
-            <!-- 地面阴影 -->
-            <ellipse cx="180" cy="238" rx="92" ry="9" fill="var(--cb-accent-soft)" opacity=".55"/>
-
-            <!-- 模子外框 -->
-            <rect class="cf-frame" x="100" y="72" width="160" height="148" rx="14"
-                  fill="none" stroke="var(--ink)" stroke-width="3.5"/>
-
-            <!-- 模子内虚线 -->
-            <rect class="cf-inner" x="116" y="88" width="128" height="116" rx="8"
-                  fill="none" stroke="var(--cb-accent)" stroke-width="2" stroke-dasharray="7 6"/>
-
-            <!-- 泥团：圆角 → 直角 -->
-            <rect class="cf-dough" x="128" y="108" width="104" height="84" rx="42"
-                  fill="var(--cb-accent)" stroke="var(--ink)" stroke-width="3"/>
-
-            <!-- 高光 -->
-            <ellipse class="cf-shine" cx="160" cy="130" rx="16" ry="9"
-                     fill="var(--paper)" opacity=".7"/>
-
-            <!-- 颗粒飘落 -->
-            <circle class="cf-grain g1" cx="118" cy="62" r="3.5" fill="var(--cb-3)"/>
-            <circle class="cf-grain g2" cx="180" cy="50" r="3" fill="var(--cb-2)"/>
-            <circle class="cf-grain g3" cx="242" cy="64" r="3.5" fill="var(--cb-3)"/>
-
-            <!-- 标注：模子 -->
-            <path class="cf-arrow" d="M270 146 L298 146" stroke="var(--ink)" stroke-width="2"
-                  stroke-dasharray="5 4" fill="none"/>
-            <text x="304" y="150" font-family="Georgia,serif" font-size="13" fill="var(--deep)">模子</text>
-
-            <!-- 标注：泥团 -->
-            <path class="cf-arrow" d="M92 130 L64 130" stroke="var(--ink)" stroke-width="2"
-                  stroke-dasharray="5 4" fill="none"/>
-            <text x="22" y="134" font-family="Georgia,serif" font-size="13" fill="var(--deep)">泥团</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/conform.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
