@@ -1,0 +1,117 @@
+{
+  "word": "accurate",
+  "ipaUK": "ˈækjərət",
+  "ipaUS": "ˈækjərət",
+  "pos": "adj.",
+  "gloss": "准确的 · 精确的 · 如实的",
+  "skin": {
+    "name": "黄铜称量",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F4EFE4", "paper2": "#E3DACA",
+      "accent": "#3A5A6E", "accentSoft": "#D6E2E9",
+      "c2": "#B08A33", "c2Soft": "#EFE2BE",
+      "c3": "#A8563A", "c3Soft": "#EFD7CB",
+      "ink": "#242019", "deep": "#2E2419"
+    }
+  },
+  "root": {
+    "stem": "ac-（向）+ cur（关心、用心）",
+    "origin": "拉丁语 accuratus＝ad(向) + curare(关心)，cura 是「照料、用心」",
+    "sense": "用心对待每个细节 → 分毫不差：准确"
+  },
+  "family": [
+    { "pos": "adj.", "w": "accurate", "p": "/ˈækjərət/", "m": "准确的；精确的" },
+    { "pos": "n.", "w": "accuracy", "p": "/ˈækjərəsi/", "m": "准确性；精确度" },
+    { "pos": "adv.", "w": "accurately", "p": "/ˈækjərətli/", "m": "准确地" },
+    { "pos": "adj.", "w": "inaccurate", "p": "/ɪnˈækjərət/", "m": "不准确的" },
+    { "pos": "n.", "w": "inaccuracy", "p": "/ɪnˈækjərəsi/", "m": "不准确之处" },
+    { "pos": "adj.", "w": "curious", "p": "/ˈkjʊəriəs/", "m": "好奇的（cur 关心 → 想知道）" },
+    { "pos": "n.", "w": "curiosity", "p": "/ˌkjʊəriˈɒsəti/", "m": "好奇心" },
+    { "pos": "n.", "w": "curator", "p": "/kjʊˈreɪtə(r)/", "m": "策展人（照管藏品者）" }
+  ],
+  "scene": {
+    "main": "她一勺一勺往左盘添面粉，右盘摆着黄铜砝码，指针刚回到正中就停手——分毫不差：准确",
+    "sub": "ac-（向）+ cur（用心照料）→ 每个细节都用心掂过：准确、精确。",
+    "template": "accurate",
+    "labels": ["称准", "添到齐"]
+  },
+  "collocations": [
+    { "pattern": "accurate data", "meaning": "准确的数据" },
+    { "pattern": "accurate description", "meaning": "如实的描述" },
+    { "pattern": "accurate to", "meaning": "精确到…" },
+    { "pattern": "highly accurate", "meaning": "高度精确的" },
+    { "pattern": "accurate measurement", "meaning": "精确的测量" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "The report gives {{w}} figures for each city.",
+      "cn": "这份报告给出了每个城市的准确数据。"
+    },
+    {
+      "src": "2018 四级 · 听力",
+      "en": "Even {{w}} figures can mislead when the sample is small.",
+      "cn": "即使数据准确，样本太小时也会误导。"
+    },
+    {
+      "src": "2022 六级 · 翻译",
+      "en": "He described the scene {{w}}ly.",
+      "cn": "他如实地描述了当时的场景。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "The forecast proved {{w}} to two decimal places.",
+      "cn": "预报精确到小数点后两位，结果无误。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "accurate 讲「对不对」，precise 讲「细不细」，精确到小数位用 precise。",
+      "wrong": "The clock is accurate to the millisecond.",
+      "right": "The clock is precise to the millisecond."
+    },
+    {
+      "tip": "搭配",
+      "text": "「精确到某位」用 accurate to，不用 accurate at。",
+      "wrong": "The figure is accurate at two decimals.",
+      "right": "The figure is accurate to two decimals."
+    },
+    {
+      "tip": "词性",
+      "text": "「准确性」是名词 accuracy，不是 accurateness。",
+      "wrong": "The accurateness of the test is high.",
+      "right": "The accuracy of the test is high."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["accurate", "与事实相符、没有错误", "an accurate report"],
+      ["precise", "细节精细、分辨率高", "precise measurements"],
+      ["exact", "完全一致、一字不差", "the exact words"],
+      ["correct", "符合正确答案或规则", "the correct answer"],
+      ["faithful", "忠实于原件或原意", "a faithful translation"],
+      ["reliable", "稳定可信，强调可依赖", "reliable data"]
+    ],
+    "chant": "对得上事实 accurate，细到小数 precise，一字不差 exact，答对规矩 correct。"
+  },
+  "fills": [
+    { "sentence": "The report gives ___ figures for each city.", "answer": "accurate", "hint": "形容词：准确的" },
+    { "sentence": "We must check the ___ of the data.", "answer": "accuracy", "hint": "名词：准确性" },
+    { "sentence": "He described the scene ___ .", "answer": "accurately", "hint": "副词：准确地" },
+    { "sentence": "The weather forecast proved ___ .", "answer": "inaccurate", "hint": "反义：不准确的" },
+    { "sentence": "The figure is ___ to two decimal places.", "answer": "accurate", "hint": "accurate to：精确到" }
+  ],
+  "review": [
+    "说出 accurate 的 3 个搭配",
+    "区分 accurate / precise / exact",
+    "默写 cur(用心) 词族 8 个词",
+    "遮住释义，复述称面粉到指针回正的画面"
+  ],
+  "writeSample": "She added flour spoon by spoon until the pointer came back to the centre—that is what accurate means."
+}

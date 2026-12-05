@@ -1,0 +1,117 @@
+{
+  "word": "accompany",
+  "ipaUK": "əˈkʌmpəni",
+  "ipaUS": "əˈkʌmpəni",
+  "pos": "v.",
+  "gloss": "陪伴 · 伴随 · 为…伴奏",
+  "skin": {
+    "name": "暮色同行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F5EFE6", "paper2": "#E5DACA",
+      "accent": "#C4643C", "accentSoft": "#F2D9C9",
+      "c2": "#31586E", "c2Soft": "#D2E0E6",
+      "c3": "#8E8A52", "c3Soft": "#E8E5C8",
+      "ink": "#26221C", "deep": "#332A1E"
+    }
+  },
+  "root": {
+    "stem": "ac-（向）+ company（同伴）",
+    "origin": "古法语 acompaignier，源自 compaign（同伴）← 拉丁 com(一起) + panis(面包)：同吃面包的人",
+    "sense": "跟某人吃同一条面包、走同一段路 → 陪伴、伴随"
+  },
+  "family": [
+    { "pos": "v.", "w": "accompany", "p": "/əˈkʌmpəni/", "m": "陪伴；伴随；伴奏" },
+    { "pos": "n.", "w": "company", "p": "/ˈkʌmpəni/", "m": "公司；陪伴" },
+    { "pos": "n.", "w": "companion", "p": "/kəmˈpæniən/", "m": "同伴；伴侣" },
+    { "pos": "n.", "w": "companionship", "p": "/kəmˈpæniənʃɪp/", "m": "陪伴；友谊" },
+    { "pos": "n.", "w": "accompaniment", "p": "/əˈkʌmpənimənt/", "m": "伴奏；伴随物" },
+    { "pos": "n.", "w": "accompanist", "p": "/əˈkʌmpənɪst/", "m": "伴奏者" },
+    { "pos": "adj.", "w": "unaccompanied", "p": "/ˌʌnəˈkʌmpənid/", "m": "无人陪伴的" },
+    { "pos": "adj.", "w": "companionable", "p": "/kəmˈpæniənəbl/", "m": "好相处的" }
+  ],
+  "scene": {
+    "main": "她一手托着老人的手臂，一手替他提着布袋，两人一前一后走进玻璃门——有人陪你走这一段：陪伴",
+    "sub": "ac-（向）+ company（同吃面包的人）→ 一起走、一起在场：陪伴、伴随。",
+    "template": "accompany",
+    "labels": ["同行", "扶行"]
+  },
+  "collocations": [
+    { "pattern": "accompany sb to", "meaning": "陪某人去…" },
+    { "pattern": "be accompanied by", "meaning": "由…陪同；伴随…" },
+    { "pattern": "accompany sb on the piano", "meaning": "为某人钢琴伴奏" },
+    { "pattern": "accompanied by thunder", "meaning": "伴有雷声" },
+    { "pattern": "accompany a meal", "meaning": "佐餐（配餐饮用）" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 听力",
+      "en": "A teacher must {{w}} the class on the trip.",
+      "cn": "旅行中必须有一名老师陪同全班。"
+    },
+    {
+      "src": "2017 四级 · 阅读",
+      "en": "Thunder and lightning can {{w}} a heavy storm.",
+      "cn": "雷电常常伴随暴雨而来。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "She will {{w}} her mother to the clinic.",
+      "cn": "她会陪母亲去诊所。"
+    },
+    {
+      "src": "2022 考研 · 完形",
+      "en": "He can {{w}} the singer on the piano.",
+      "cn": "他能用钢琴为那位歌手伴奏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "accompany 是及物动词，直接接人，不加 with。",
+      "wrong": "I will accompany with you.",
+      "right": "I will accompany you."
+    },
+    {
+      "tip": "被动",
+      "text": "「伴有某情况」用 be accompanied by，by 后接伴随物。",
+      "wrong": "The rain was accompanied with wind.",
+      "right": "The rain was accompanied by wind."
+    },
+    {
+      "tip": "词性",
+      "text": "「同伴」是 companion，company 是公司或「陪伴」这件事。",
+      "wrong": "He is my good company on the trip.",
+      "right": "He is my good companion on the trip."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["accompany", "正式用词，陪人同行或事物伴随", "accompany sb to the door"],
+      ["go with", "最日常的说法，口语", "go with her to school"],
+      ["escort", "一路护送，带保护或礼仪色彩", "escort the guest out"],
+      ["attend", "陪同上级或要人，含随从义", "attend the queen"],
+      ["companion", "名词，同行的人本身", "a travel companion"],
+      ["company", "名词，陪伴这种状态或公司", "keep sb company"]
+    ],
+    "chant": "陪人同行 accompany，日常口语 go with，护送要人 escort，随从上级 attend。"
+  },
+  "fills": [
+    { "sentence": "She ___ her mother to the hospital.", "answer": "accompanied", "hint": "过去式：双写前先变 y" },
+    { "sentence": "Children must be ___ by an adult.", "answer": "accompanied", "hint": "被动：be ___ by" },
+    { "sentence": "He ___ the singer on the piano.", "answer": "accompanied", "hint": "为…伴奏" },
+    { "sentence": "The storm was ___ by heavy rain.", "answer": "accompanied", "hint": "伴有…" },
+    { "sentence": "Traveling alone, she had no ___.", "answer": "companion", "hint": "名词：同伴" }
+  ],
+  "review": [
+    "说出 accompany 的 3 个搭配",
+    "区分 accompany / escort / attend",
+    "默写 compan(面包、同伴) 词族 8 个词",
+    "遮住释义，复述扶老人进门的画面"
+  ],
+  "writeSample": "She accompanied her mother to the clinic and stayed by her side all morning."
+}

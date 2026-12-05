@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>accomplish · 完成 · 实现 · 达成</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   accomplish —— 由 _gen/build.js 生成（theme: skin:木工深蓝）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：木工深蓝 —— hero:paper / font:sans / motif:grid */
+:root{
+  --paper:#F3EDE2;
+  --paper-2:#E2D8C6;
+  --cb-accent:#8C5A33;
+  --cb-accent-soft:#EBD8C2;
+  --cb-2:#2F4A5C;
+  --cb-2-soft:#D2DFE4;
+  --cb-3:#7E8557;
+  --cb-3-soft:#E3E7CE;
+  --ink:#231F1A;
+  --deep:#33261B;
+  --cb-deep:#33261B;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:90px;
+  --word-size-sm:43px;
+  --hero-bg:radial-gradient(circle,rgba(140,90,51,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3EDE2;
+  --hero-ink:#231F1A;
+  --hero-word:#231F1A;
+  --word-shadow:#8C5A33;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#8C5A33;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#231F1A;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(35,31,26,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(35,31,26,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.acm-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 36px,transparent 36px 38px,var(--cb-3) 38px 46px,transparent 46px 48px,var(--cb-2) 48px 52px,transparent 52px 54px);}
+.hero-accomplish{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-accomplish svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.92;}
+.hero-accomplish .acm-bench{fill:none;stroke:var(--cb-accent);stroke-width:2.6;opacity:.75;}
+.hero-accomplish .acm-bench.thin{stroke-width:1.4;opacity:.32;}
+.hero-accomplish .acm-plank{fill:var(--cb-3-soft);stroke:var(--cb-3);stroke-width:1.8;opacity:.85;}
+.hero-accomplish .acm-plane{fill:var(--cb-2-soft);fill-opacity:.6;stroke:var(--cb-2);stroke-width:2;}
+.hero-accomplish .acm-shave{fill:none;stroke:var(--cb-3);stroke-width:1.6;stroke-linecap:round;opacity:0;animation:acmShave 3.2s ease-in infinite;}
+.hero-accomplish .acm-shave.b{animation-delay:-1.6s;stroke:var(--cb-accent);}
+.hero-accomplish .acm-chair{fill:var(--cb-accent-soft);fill-opacity:.5;stroke:var(--cb-accent);stroke-width:2.6;stroke-dasharray:400;stroke-dashoffset:400;animation:acmDraw 5.4s ease-out infinite;}
+.hero-accomplish .acm-slat{fill:none;stroke:var(--cb-accent);stroke-width:1.8;opacity:.55;}
+.hero-accomplish .acm-dust{fill:var(--cb-3);opacity:.35;animation:acmDust 4.4s ease-in-out infinite;}
+@keyframes acmShave{0%{opacity:0;transform:translateY(0) rotate(0deg);}18%{opacity:.8;}100%{opacity:0;transform:translateY(22px) rotate(38deg);}}
+@keyframes acmDraw{0%{stroke-dashoffset:400;fill-opacity:0;}55%{stroke-dashoffset:0;fill-opacity:0;}80%{fill-opacity:.5;}100%{stroke-dashoffset:0;fill-opacity:.5;}}
+@keyframes acmDust{0%,100%{opacity:.2;}50%{opacity:.45;}}
+/* —— 专属字母动画：一件件装到位，由虚变实，落定时轻顿 —— */
+.word-anim .letter{opacity:0;animation:acmFit 1.05s cubic-bezier(.34,1.4,.62,1) forwards;}
+.word-anim .l1{animation-delay:.03s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:.19s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:.27s;color:var(--ink);}
+.word-anim .l5{animation-delay:.35s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:.43s;color:var(--ink);}
+.word-anim .l7{animation-delay:.51s;color:var(--cb-accent);}
+.word-anim .l8{animation-delay:.59s;color:var(--ink);}
+.word-anim .l9{animation-delay:.67s;color:var(--cb-2);}
+.word-anim .l10{animation-delay:.75s;color:var(--ink);}
+@keyframes acmFit{0%{opacity:0;transform:translateY(-9px) scale(.9);filter:blur(2px);}40%{opacity:.45;filter:blur(1px);}70%{opacity:1;transform:translateY(2px) scale(1.02);filter:blur(0);}88%{transform:translateY(-1px) scale(.995);}100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0);}}
+@media (max-width:640px){.hero-accomplish svg{width:156%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-accomplish *{animation:none!important;}.hero-accomplish .acm-chair{stroke-dashoffset:0;fill-opacity:.5;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="accomplish">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="acm-band" aria-hidden="true"></div>
+    <div class="hero-accomplish" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="acm-bench" d="M0 178H900"/>
+        <path class="acm-bench thin" d="M0 192H900"/>
+        <g class="acm-plank">
+          <rect x="36" y="150" width="118" height="26" rx="2"/>
+          <rect x="52" y="132" width="86" height="16" rx="2"/>
+        </g>
+        <g class="acm-plane">
+          <path d="M60 132h74l-10-14H70z"/>
+          <path d="M96 118v-12" stroke-linecap="round"/>
+        </g>
+        <path class="acm-shave" d="M126 116q10 8 6 18"/>
+        <path class="acm-shave b" d="M138 112q12 10 8 22"/>
+        <g class="acm-dust"><circle cx="176" cy="168" r="1.8"/><circle cx="196" cy="172" r="1.4"/><circle cx="212" cy="166" r="1.6"/></g>
+        <g class="acm-chair">
+          <path d="M706 176v-56q0-8 8-8h24"/>
+          <path d="M706 138h84q6 0 6 6v32"/>
+          <path d="M796 176v-38"/>
+          <path d="M714 176l-8-38h44l6 38"/>
+          <path d="M752 176l6-38h36l-8 38"/>
+        </g>
+        <g class="acm-slat">
+          <path d="M714 102v36M726 102v36M738 102v36M750 102v36"/>
+          <path d="M712 176h96"/>
+        </g>
+        <path class="acm-bench thin" d="M700 178h196" style="opacity:.2"/>
+        <g class="acm-dust"><circle cx="292" cy="180" r="1.6"/><circle cx="330" cy="184" r="1.4"/><circle cx="376" cy="180" r="1.8"/><circle cx="614" cy="182" r="1.5"/></g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="accomplish"><span class="letter l1">a</span><span class="letter l2">c</span><span class="letter l3">c</span><span class="letter l4">o</span><span class="letter l5">m</span><span class="letter l6">p</span><span class="letter l7">l</span><span class="letter l8">i</span><span class="letter l9">s</span><span class="letter l10">h</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈkʌmplɪʃ/ &nbsp;·&nbsp; 美 /əˈkɑːmplɪʃ/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">accomplish &nbsp; 完成 · 实现 · 达成</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">ac-（加强）+ compl（填满）</span>（拉丁语 complere＝com(完全) + plere(填满)，与 complete / complement 同根）&nbsp;→&nbsp; "把空缺彻底填满 → 事情做到没有缺：完成、达成" → <b>完成</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">accomplish</div><div class="p">/əˈkʌmplɪʃ/</div><div class="m">完成；实现</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">accomplishment</div><div class="p">/əˈkʌmplɪʃmənt/</div><div class="m">成就；完成</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">accomplished</div><div class="p">/əˈkʌmplɪʃt/</div><div class="m">技艺高超的；已完成的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">complete</div><div class="p">/kəmˈpliːt/</div><div class="m">完整的；完全的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">completion</div><div class="p">/kəmˈpliːʃn/</div><div class="m">完成；竣工</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">complement</div><div class="p">/ˈkɒmplɪmənt/</div><div class="m">补足物；补语</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">comply</div><div class="p">/kəmˈplaɪ/</div><div class="m">遵从（把要求填满）</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">incomplete</div><div class="p">/ˌɪnkəmˈpliːt/</div><div class="m">不完整的</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">accomplish</span> = 他放下刨子，扶着刚做好的扶手椅转了一圈看接缝，木屑还挂在围裙上没拍——一件东西做成了：完成。</p>
+          <p class="ic-sub">ac-（加强）+ compl（填满）→ 空缺全填满，事情才叫完成。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/accomplish.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">accomplish a task</div><div class="meaning">完成一项任务</div></div>
+        <div class="collo"><div class="pattern">accomplish the goal</div><div class="meaning">达成目标</div></div>
+        <div class="collo"><div class="pattern">accomplish nothing</div><div class="meaning">一事无成</div></div>
+        <div class="collo"><div class="pattern">accomplish a great deal</div><div class="meaning">完成很多事</div></div>
+        <div class="collo"><div class="pattern">a sense of accomplishment</div><div class="meaning">成就感</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2020 四级 · 阅读</div>
+          <p class="en">She <em class="hl">accomplish</em>ed the whole task in two hours.</p>
+          <p class="cn">她两小时就完成了整项任务。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 四级 · 听力</div>
+          <p class="en">We can <em class="hl">accomplish</em> nothing without your help.</p>
+          <p class="cn">没有你的帮助，我们一事无成。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 六级 · 翻译</div>
+          <p class="en">He <em class="hl">accomplish</em>ed the goal he had set at twenty.</p>
+          <p class="cn">他实现了二十岁时定下的目标。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 考研 · 阅读</div>
+          <p class="en">Teamwork lets us <em class="hl">accomplish</em> more than we could alone.</p>
+          <p class="cn">协作让我们完成个人做不到的事。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">宾语</span>
+          accomplish 接任务、目标、工作，不接「人」。<br>
+          <span class="wrong">She accomplished her brother to finish it.</span> → <span class="right">She helped her brother finish it.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          finish 只讲「做完了」，accomplish 强调「取得成果」。<br>
+          <span class="wrong">He finished nothing in ten years.</span> → <span class="right">He accomplished nothing in ten years.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词形</span>
+          形容词 accomplished 是「有造诣的」，不是「被完成的」。<br>
+          <span class="wrong">The work is very accomplished.</span> → <span class="right">She is a very accomplished pianist.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>accomplish</td><td>完成任务/目标并取得成果，正式</td><td class="chant">accomplish a mission</td></tr>
+          <tr><td>complete</td><td>把没做完的部分补齐，强调完整</td><td class="chant">complete the form</td></tr>
+          <tr><td>finish</td><td>最日常的「做完」，不带成果评价</td><td class="chant">finish the homework</td></tr>
+          <tr><td>achieve</td><td>经过努力达到目标，多接目标、地位</td><td class="chant">achieve success</td></tr>
+          <tr><td>fulfill</td><td>满足要求、履行承诺、实现愿望</td><td class="chant">fulfill a promise</td></tr>
+          <tr><td>attain</td><td>达到某水平或标准，书面</td><td class="chant">attain a high level</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：做出成果 accomplish，补齐做全 complete，简单做完 finish，努力达成 achieve。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccomplished</span> the task in two hours.</p>
+          <p class="fill-hint">提示：<b>过去式：-ed</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">It was a great <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccomplishment</span> for such a young team.</p>
+          <p class="fill-hint">提示：<b>名词：成就</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The project is now <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">omplete</span> and ready to ship.</p>
+          <p class="fill-hint">提示：<b>形容词：完整的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He is an <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccomplished</span> musician with thirty years on stage.</p>
+          <p class="fill-hint">提示：<b>形容词：有造诣的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We must <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccomplish</span> the goal by June.</p>
+          <p class="fill-hint">提示：<b>must 后接原形</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>accomplish</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="He accomplished the goal he had set at twenty, and the chair in the corner proved it."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 accomplish 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 accomplish / complete / achieve</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 plere(填满) 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述刨完椅子转圈看缝的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

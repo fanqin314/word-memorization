@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>accurate · 准确的 · 精确的 · 如实的</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   accurate —— 由 _gen/build.js 生成（theme: skin:黄铜称量）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：黄铜称量 —— hero:paper / font:serif / motif:lines */
+:root{
+  --paper:#F4EFE4;
+  --paper-2:#E3DACA;
+  --cb-accent:#3A5A6E;
+  --cb-accent-soft:#D6E2E9;
+  --cb-2:#B08A33;
+  --cb-2-soft:#EFE2BE;
+  --cb-3:#A8563A;
+  --cb-3-soft:#EFD7CB;
+  --ink:#242019;
+  --deep:#2E2419;
+  --cb-deep:#2E2419;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:96px;
+  --word-size-sm:46px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(58,90,110,0.05) 0 2px,transparent 2px 12px),#F4EFE4;
+  --hero-ink:#242019;
+  --hero-word:#242019;
+  --word-shadow:#3A5A6E;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#3A5A6E;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#242019;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.acr-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 2px,transparent 2px 9px,var(--cb-accent) 9px 11px,transparent 11px 18px,var(--cb-2) 18px 20px,transparent 20px 27px);opacity:.85;}
+.hero-accurate{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-accurate svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.92;}
+.hero-accurate .acr-ruler{fill:none;stroke:var(--cb-3);stroke-width:1.8;opacity:.5;}
+.hero-accurate .acr-tick{fill:none;stroke:var(--cb-3);stroke-width:1.4;stroke-linecap:round;opacity:.45;}
+.hero-accurate .acr-base{fill:var(--cb-accent);fill-opacity:.35;stroke:var(--cb-accent);stroke-width:2.2;}
+.hero-accurate .acr-beam{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;transform-box:fill-box;transform-origin:center;animation:acrLevel 4.6s ease-in-out infinite;}
+.hero-accurate .acr-pan{fill:var(--cb-2-soft);fill-opacity:.55;stroke:var(--cb-2);stroke-width:2;}
+.hero-accurate .acr-needle{fill:none;stroke:var(--cb-2);stroke-width:2.2;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:acrNeedle 4.6s ease-in-out infinite;}
+.hero-accurate .acr-flour{fill:var(--cb-2-soft);stroke:var(--cb-2);stroke-width:1;opacity:.7;}
+.hero-accurate .acr-weight{fill:var(--cb-3);fill-opacity:.5;stroke:var(--cb-3);stroke-width:1.6;}
+.hero-accurate .acr-cursor{fill:var(--cb-accent);opacity:.75;animation:acrSlide 6s ease-in-out infinite;}
+.hero-accurate .acr-guide{fill:none;stroke:var(--cb-accent);stroke-width:1.4;stroke-dasharray:5 7;opacity:.4;animation:acrGuide 4s linear infinite;}
+@keyframes acrLevel{0%,100%{transform:rotate(-.8deg);}50%{transform:rotate(.9deg);}}
+@keyframes acrNeedle{0%{transform:rotate(-4deg);}40%{transform:rotate(3deg);}62%{transform:rotate(-1.2deg);}80%,100%{transform:rotate(0deg);}}
+@keyframes acrSlide{0%,100%{transform:translateX(0);}50%{transform:translateX(26px);}}
+@keyframes acrGuide{to{stroke-dashoffset:-48;}}
+/* —— 专属字母动画：先各自错位，再逐个校正、对齐落定 —— */
+.word-anim .letter{opacity:0;animation:acrAlign 1.1s cubic-bezier(.3,1.4,.5,1) forwards;}
+.word-anim .l1{animation-delay:.04s;color:var(--ink);}
+.word-anim .l2{animation-delay:.12s;color:var(--cb-accent);}
+.word-anim .l3{animation-delay:.20s;color:var(--ink);}
+.word-anim .l4{animation-delay:.28s;color:var(--cb-2);}
+.word-anim .l5{animation-delay:.36s;color:var(--ink);}
+.word-anim .l6{animation-delay:.44s;color:var(--cb-3);}
+.word-anim .l7{animation-delay:.52s;color:var(--ink);}
+.word-anim .l8{animation-delay:.60s;color:var(--cb-accent);}
+@keyframes acrAlign{0%{opacity:0;transform:translateY(-14px) rotate(-2deg);}35%{opacity:.6;transform:translateY(6px) rotate(.8deg);}58%{opacity:1;transform:translateY(-3px) rotate(-.4deg);}78%{transform:translateY(1.5px) rotate(.15deg);}100%{opacity:1;transform:translateY(0) rotate(0);}}
+@media (max-width:640px){.hero-accurate svg{width:158%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-accurate *{animation:none!important;}.hero-accurate .acr-guide{stroke-dasharray:none;opacity:.35;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="accurate">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="acr-band" aria-hidden="true"></div>
+    <div class="hero-accurate" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="acr-ruler" d="M0 172H900"/>
+        <path class="acr-ruler" d="M0 186H900" style="opacity:.22"/>
+        <g class="acr-tick"><path d="M24 172v-8M48 172v-5M72 172v-8M96 172v-5M120 172v-8M144 172v-5M168 172v-8M192 172v-5M216 172v-8M240 172v-5M264 172v-8M288 172v-5M312 172v-8M336 172v-5M360 172v-8M384 172v-5M408 172v-8M432 172v-5M456 172v-8M480 172v-5M504 172v-8M528 172v-5M552 172v-8M576 172v-5M600 172v-8M624 172v-5M648 172v-8M672 172v-5M696 172v-8M720 172v-5M744 172v-8M768 172v-5M792 172v-8M816 172v-5M840 172v-8M864 172v-5M888 172v-8"/></g>
+        <g class="acr-base"><path d="M60 170h124v-16H60z"/><path d="M118 154v-52"/></g>
+        <path class="acr-beam" d="M54 102h138"/>
+        <path class="acr-needle" d="M122 104v34"/>
+        <path class="acr-pan" d="M54 106l-18 26h36z"/>
+        <path class="acr-pan" d="M192 106l-18 26h36z"/>
+        <g class="acr-flour"><path d="M38 132h32l-4 16H42z"/></g>
+        <g class="acr-weight"><rect x="176" y="118" width="16" height="14" rx="1"/><rect x="196" y="124" width="12" height="8" rx="1"/></g>
+        <path class="acr-guide" d="M204 96h64"/>
+        <g class="acr-weight"><rect x="700" y="150" width="22" height="18" rx="1"/><rect x="730" y="156" width="16" height="12" rx="1"/><rect x="754" y="160" width="12" height="8" rx="1"/></g>
+        <path class="acr-weight" d="M706 150h28" style="fill:none;stroke-width:1.4;opacity:.5"/>
+        <g class="acr-cursor"><path d="M804 118v50" stroke-width="3" fill="none"/></g>
+        <path class="acr-tick" d="M804 118h44" style="opacity:.28"/>
+        <path class="acr-ruler" d="M700 172h172" style="opacity:.28"/>
+        <g class="acr-tick" style="opacity:.3"><path d="M268 186v-10M290 186v-6M312 186v-10M334 186v-6M356 186v-10M378 186v-6M400 186v-10"/></g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="accurate"><span class="letter l1">a</span><span class="letter l2">c</span><span class="letter l3">c</span><span class="letter l4">u</span><span class="letter l5">r</span><span class="letter l6">a</span><span class="letter l7">t</span><span class="letter l8">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈækjərət/ &nbsp;·&nbsp; 美 /ˈækjərət/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">accurate &nbsp; 准确的 · 精确的 · 如实的</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">ac-（向）+ cur（关心、用心）</span>（拉丁语 accuratus＝ad(向) + curare(关心)，cura 是「照料、用心」）&nbsp;→&nbsp; "用心对待每个细节 → 分毫不差：准确" → <b>准确的</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">accurate</div><div class="p">/ˈækjərət/</div><div class="m">准确的；精确的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">accuracy</div><div class="p">/ˈækjərəsi/</div><div class="m">准确性；精确度</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">accurately</div><div class="p">/ˈækjərətli/</div><div class="m">准确地</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">inaccurate</div><div class="p">/ɪnˈækjərət/</div><div class="m">不准确的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">inaccuracy</div><div class="p">/ɪnˈækjərəsi/</div><div class="m">不准确之处</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">curious</div><div class="p">/ˈkjʊəriəs/</div><div class="m">好奇的（cur 关心 → 想知道）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">curiosity</div><div class="p">/ˌkjʊəriˈɒsəti/</div><div class="m">好奇心</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">curator</div><div class="p">/kjʊˈreɪtə(r)/</div><div class="m">策展人（照管藏品者）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">accurate</span> = 她一勺一勺往左盘添面粉，右盘摆着黄铜砝码，指针刚回到正中就停手——分毫不差：准确。</p>
+          <p class="ic-sub">ac-（向）+ cur（用心照料）→ 每个细节都用心掂过：准确、精确。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/accurate.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">accurate data</div><div class="meaning">准确的数据</div></div>
+        <div class="collo"><div class="pattern">accurate description</div><div class="meaning">如实的描述</div></div>
+        <div class="collo"><div class="pattern">accurate to</div><div class="meaning">精确到…</div></div>
+        <div class="collo"><div class="pattern">highly accurate</div><div class="meaning">高度精确的</div></div>
+        <div class="collo"><div class="pattern">accurate measurement</div><div class="meaning">精确的测量</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 四级 · 阅读</div>
+          <p class="en">The report gives <em class="hl">accurate</em> figures for each city.</p>
+          <p class="cn">这份报告给出了每个城市的准确数据。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 四级 · 听力</div>
+          <p class="en">Even <em class="hl">accurate</em> figures can mislead when the sample is small.</p>
+          <p class="cn">即使数据准确，样本太小时也会误导。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 六级 · 翻译</div>
+          <p class="en">He described the scene <em class="hl">accurate</em>ly.</p>
+          <p class="cn">他如实地描述了当时的场景。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 考研 · 阅读</div>
+          <p class="en">The forecast proved <em class="hl">accurate</em> to two decimal places.</p>
+          <p class="cn">预报精确到小数点后两位，结果无误。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          accurate 讲「对不对」，precise 讲「细不细」，精确到小数位用 precise。<br>
+          <span class="wrong">The clock is accurate to the millisecond.</span> → <span class="right">The clock is precise to the millisecond.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「精确到某位」用 accurate to，不用 accurate at。<br>
+          <span class="wrong">The figure is accurate at two decimals.</span> → <span class="right">The figure is accurate to two decimals.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          「准确性」是名词 accuracy，不是 accurateness。<br>
+          <span class="wrong">The accurateness of the test is high.</span> → <span class="right">The accuracy of the test is high.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>accurate</td><td>与事实相符、没有错误</td><td class="chant">an accurate report</td></tr>
+          <tr><td>precise</td><td>细节精细、分辨率高</td><td class="chant">precise measurements</td></tr>
+          <tr><td>exact</td><td>完全一致、一字不差</td><td class="chant">the exact words</td></tr>
+          <tr><td>correct</td><td>符合正确答案或规则</td><td class="chant">the correct answer</td></tr>
+          <tr><td>faithful</td><td>忠实于原件或原意</td><td class="chant">a faithful translation</td></tr>
+          <tr><td>reliable</td><td>稳定可信，强调可依赖</td><td class="chant">reliable data</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：对得上事实 accurate，细到小数 precise，一字不差 exact，答对规矩 correct。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The report gives <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccurate</span> figures for each city.</p>
+          <p class="fill-hint">提示：<b>形容词：准确的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We must check the <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccuracy</span> of the data.</p>
+          <p class="fill-hint">提示：<b>名词：准确性</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He described the scene <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccurately</span> .</p>
+          <p class="fill-hint">提示：<b>副词：准确地</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The weather forecast proved <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">naccurate</span> .</p>
+          <p class="fill-hint">提示：<b>反义：不准确的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The figure is <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ccurate</span> to two decimal places.</p>
+          <p class="fill-hint">提示：<b>accurate to：精确到</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>accurate</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="She added flour spoon by spoon until the pointer came back to the centre—that is what accurate means."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 accurate 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 accurate / precise / exact</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 cur(用心) 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述称面粉到指针回正的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

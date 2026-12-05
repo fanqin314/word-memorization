@@ -26,6 +26,14 @@
 - 生成后自检：意象卡里不应出现 `transform="rotate(45"`（默认刺球特征），且画面要能对上 `scene.main`。
 - 截图自检注意：playwright 连续 `goto` 多页后立刻截图，CSS 可能未加载完（截到浅米底裸 HTML），需每页单独 open + 等待 ≥2s 再截，避免误判配色问题。
 
+### 意象卡改用插画（2026-12-05 用户更新规则，优先于上一条）
+- **取图顺序不能颠倒**：① Word Atlas 开源插画（CC BY 4.0，索引 `https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/index.json`，图 `.../img/<word>.webp`，现存 7298 词）→ ② 其它 CC0/CC BY 图库 → ③ AI 生成 512×512（裁右下角水印、转 WebP 20~60KB）→ ④ 才手绘 SVG。
+- 图片一律存 `mobile/img/atlas/<word>.webp`。`build.js` 构建时检测到图就输出 `.ic-photo` + `<img>` + `.ic-credit`（AI_ART 集合里的词写「AI 生成」，其余写「Word Atlas Contributors / CC BY 4.0」），检测不到才回退 `renderSVG(scene)`。
+- `.ic-photo` / `.ic-credit` 样式在 `card-base.css`，不要在卡里重写。
+- 索引脚本只抓 `ic-svg`，因此图卡显示「意象卡=无」属正常；words-data.js / mobile index 本来就没有缩略图字段。
+- 仍用手绘 SVG 的旧卡：buckle / correlate / ephemeral / gregarious / judicious / kinetic / lucid / reunite / revolve / ubiquitous / xenophobia（Word Atlas 均无对应图，需 AI 生成才能统一）。
+- 眉头图案安全区经验：释义胶囊在 hero 里大约压住 viewBox y 111~161、x 225~675，横贯底部的道具（日历、文件）会与胶囊打架，实体道具放两侧或 y>165 的底带。
+
 ## 常用操作
 - 生成卡片：`cd D:/apt/英语单词 && node cards/_gen/build.js <词...> --force`（`--dry` 可先校验契约；`--force` 覆盖生成）。
 - 刷新索引（仅本地，不推送）：`& "D:\apt\英语单词\更新单词数据.ps1" -NoSync`。

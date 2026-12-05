@@ -1,0 +1,117 @@
+{
+  "word": "abundant",
+  "ipaUK": "əˈbʌndənt",
+  "ipaUS": "əˈbʌndənt",
+  "pos": "adj.",
+  "gloss": "丰富的 · 充裕的 · 大量的",
+  "skin": {
+    "name": "果园丰实",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F6EFE2", "paper2": "#E8DCC7",
+      "accent": "#B5482C", "accentSoft": "#F1D6C8",
+      "c2": "#4E7256", "c2Soft": "#D8E5D2",
+      "c3": "#C8963E", "c3Soft": "#F0E2BE",
+      "ink": "#28211A", "deep": "#3B2A1C"
+    }
+  },
+  "root": {
+    "stem": "ab-（离开、向外）+ und（波浪）",
+    "origin": "拉丁语 abundare＝ab(向外) + undare(涌流)，unda 即「波浪」",
+    "sense": "水浪往外涌、溢出来 → 多到装不下：丰富"
+  },
+  "family": [
+    { "pos": "adj.", "w": "abundant", "p": "/əˈbʌndənt/", "m": "丰富的；充裕的" },
+    { "pos": "n.", "w": "abundance", "p": "/əˈbʌndəns/", "m": "丰富；大量" },
+    { "pos": "adv.", "w": "abundantly", "p": "/əˈbʌndəntli/", "m": "大量地；非常清楚地" },
+    { "pos": "v.", "w": "abound", "p": "/əˈbaʊnd/", "m": "大量存在；充满" },
+    { "pos": "v.", "w": "undulate", "p": "/ˈʌndjuleɪt/", "m": "起伏；波动" },
+    { "pos": "v.", "w": "inundate", "p": "/ˈɪnʌndeɪt/", "m": "淹没；使应接不暇" },
+    { "pos": "adj.", "w": "redundant", "p": "/rɪˈdʌndənt/", "m": "多余的；冗余的" },
+    { "pos": "v.", "w": "surround", "p": "/səˈraʊnd/", "m": "围绕（sur- 外加 und 涌流）" }
+  ],
+  "scene": {
+    "main": "枝头被果子压得垂到肩高，地上二十只木箱装满红苹果还盖不上盖，她抱着满筐仰头再摘一个——多到装不下：丰富",
+    "sub": "ab-（向外）+ und（波浪）→ 像水浪往外涌，溢出来才叫 abundant。",
+    "template": "abundant",
+    "labels": ["满枝", "满箱"]
+  },
+  "collocations": [
+    { "pattern": "abundant evidence", "meaning": "大量证据" },
+    { "pattern": "abundant resources", "meaning": "丰富的资源" },
+    { "pattern": "be abundant in", "meaning": "富于…；…很丰富" },
+    { "pattern": "in abundant supply", "meaning": "供应充足" },
+    { "pattern": "abundant rainfall", "meaning": "充沛的降雨" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "The region is {{w}} in coal and iron.",
+      "cn": "该地区煤炭和铁矿资源丰富。"
+    },
+    {
+      "src": "2017 四级 · 听力",
+      "en": "There is {{w}} evidence that exercise helps memory.",
+      "cn": "有大量证据表明运动有助于记忆。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "Cheap labour was {{w}} in that period.",
+      "cn": "那个时期廉价劳动力十分充裕。"
+    },
+    {
+      "src": "2019 考研 · 阅读",
+      "en": "Food was {{w}}, yet many still went hungry.",
+      "cn": "食物是充裕的，可仍有许多人挨饿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「富于某物」固定用 be abundant in，不用 be abundant with。",
+      "wrong": "The area is abundant with fish.",
+      "right": "The area is abundant in fish."
+    },
+    {
+      "tip": "词性",
+      "text": "「大量」作名词用 abundance，不能说 an abundant of。",
+      "wrong": "There is an abundant of water.",
+      "right": "There is an abundance of water."
+    },
+    {
+      "tip": "辨析",
+      "text": "abundant 强调「多」，不等于「够」；只够用是 sufficient。",
+      "wrong": "We have abundant food, just enough for tonight.",
+      "right": "We have sufficient food, just enough for tonight."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["abundant", "数量多、充沛，常修饰资源与证据", "abundant rainfall"],
+      ["plentiful", "多得有余，偏口语、偏具体物", "a plentiful harvest"],
+      ["ample", "足够且留有余地，程度弱于 abundant", "ample time"],
+      ["sufficient", "刚好够用，只讲够不够", "sufficient funds"],
+      ["adequate", "达到最低要求，勉强合格", "adequate housing"],
+      ["rich", "富含某成分，常说 rich in", "rich in vitamins"]
+    ],
+    "chant": "多到溢出来 abundant，多得有余 plentiful，够用就好 sufficient，刚够标准 adequate。"
+  },
+  "fills": [
+    { "sentence": "The region is ___ in oil and gas.", "answer": "abundant", "hint": "be ___ in：富于…" },
+    { "sentence": "There is an ___ of fruit this year.", "answer": "abundance", "hint": "名词：an ___ of" },
+    { "sentence": "Fish ___ in this river.", "answer": "abound", "hint": "动词：大量存在" },
+    { "sentence": "It is ___ clear that he is lying.", "answer": "abundantly", "hint": "固定说法：___ clear" },
+    { "sentence": "That sentence is ___ and can be cut.", "answer": "redundant", "hint": "多余的、冗余的" }
+  ],
+  "review": [
+    "说出 be abundant in 与 an abundance of 的区别",
+    "区分 abundant / sufficient / adequate",
+    "默写 und(波浪) 词族 8 个词",
+    "遮住释义，复述满枝满箱的画面"
+  ],
+  "writeSample": "The valley is abundant in fruit, and every autumn the baskets overflow."
+}

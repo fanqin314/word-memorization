@@ -1,0 +1,116 @@
+{
+  "word": "accelerate",
+  "ipaUK": "əkˈseləreɪt",
+  "ipaUS": "əkˈseləreɪt",
+  "pos": "v.",
+  "gloss": "加速 · 促进 · 提前",
+  "skin": {
+    "name": "疾风赤陶",
+    "hero": "split",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F4EEE3", "paper2": "#E4D9C8",
+      "accent": "#C2542D", "accentSoft": "#F2D8C8",
+      "c2": "#3F6E8C", "c2Soft": "#D3E2EB",
+      "c3": "#C9A24A", "c3Soft": "#F1E4C2",
+      "ink": "#241E19", "deep": "#33251A"
+    }
+  },
+  "root": {
+    "stem": "ac-（向、使）+ celer（快）",
+    "origin": "拉丁语 accelerare＝ad(向) + celer(迅速)，celer 是「快」的形容词根",
+    "sense": "让某件事朝「更快」去 → 加速、促进"
+  },
+  "family": [
+    { "pos": "v.", "w": "accelerate", "p": "/əkˈseləreɪt/", "m": "加速；促进" },
+    { "pos": "n.", "w": "acceleration", "p": "/əkˌseləˈreɪʃn/", "m": "加速；加速度" },
+    { "pos": "n.", "w": "accelerator", "p": "/əkˈseləreɪtə(r)/", "m": "油门；加速器" },
+    { "pos": "v.", "w": "decelerate", "p": "/ˌdiːˈseləreɪt/", "m": "减速" },
+    { "pos": "n.", "w": "deceleration", "p": "/ˌdiːseləˈreɪʃn/", "m": "减速" },
+    { "pos": "n.", "w": "celerity", "p": "/səˈlerəti/", "m": "迅速；敏捷" },
+    { "pos": "n.", "w": "accelerant", "p": "/əkˈselərənt/", "m": "促进剂；助燃剂" }
+  ],
+  "scene": {
+    "main": "她把身子压到车把上，围巾和长发被风向后扯成一条直线，车轮辐条糊成一圈影子——越快越糊：加速",
+    "sub": "ac-（使）+ celer（快）→ 不是本来就快，而是让它变快：加速。",
+    "template": "accelerate",
+    "labels": ["俯冲", "拖影"]
+  },
+  "collocations": [
+    { "pattern": "accelerate the process", "meaning": "加快进程" },
+    { "pattern": "accelerate growth", "meaning": "加速增长" },
+    { "pattern": "accelerate the pace of", "meaning": "加快…的步伐" },
+    { "pattern": "accelerate economic development", "meaning": "加快经济发展" },
+    { "pattern": "sharply accelerate", "meaning": "急剧加快" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "New technology has {{w}}d the pace of change.",
+      "cn": "新技术加快了变革的步伐。"
+    },
+    {
+      "src": "2018 四级 · 听力",
+      "en": "The car {{w}}d as it left the bridge.",
+      "cn": "汽车离开大桥后开始加速。"
+    },
+    {
+      "src": "2022 六级 · 翻译",
+      "en": "Policies were designed to {{w}} economic growth.",
+      "cn": "这些政策旨在加速经济增长。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Cheap credit {{w}}d the housing bubble.",
+      "cn": "廉价信贷加速了房地产泡沫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "accelerate 是双 c 单 l 再双 l？不——是 ac + celer，写 acc- 开头，但只有一组 l。",
+      "wrong": "The car accellerated suddenly.",
+      "right": "The car accelerated suddenly."
+    },
+    {
+      "tip": "语义",
+      "text": "accelerate 指变快的过程，不表示「超速行驶」；超速用 speed。",
+      "wrong": "He accelerated over the limit.",
+      "right": "He sped over the limit."
+    },
+    {
+      "tip": "词性",
+      "text": "名词是 acceleration，不是 acceleratement。",
+      "wrong": "The acceleratement was sudden.",
+      "right": "The acceleration was sudden."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["accelerate", "让速度或进程变快，书面、可指抽象进程", "accelerate growth"],
+      ["speed up", "最口语的「变快」，可带 up 短语", "speed up the work"],
+      ["hasten", "促使某事提早发生，带「催」的意味", "hasten his death"],
+      ["quicken", "节奏或脚步变快，偏文学", "quicken one's steps"],
+      ["expedite", "加快办事流程，多用于公文商务", "expedite the shipment"],
+      ["promote", "促进发展，重点在推动而非提速", "promote trade"]
+    ],
+    "chant": "速度变快 accelerate，促成提早 hasten，流程加快 expedite，发展推动 promote。"
+  },
+  "fills": [
+    { "sentence": "The government hopes to ___ economic growth.", "answer": "accelerate", "hint": "动词：加快" },
+    { "sentence": "The car's ___ was measured at 3 m/s².", "answer": "acceleration", "hint": "名词：加速度" },
+    { "sentence": "He pressed the ___ to the floor.", "answer": "accelerator", "hint": "油门" },
+    { "sentence": "The train began to ___ as it left the station.", "answer": "accelerate", "hint": "开始加速" },
+    { "sentence": "New technology has ___ the pace of change.", "answer": "accelerated", "hint": "现在完成，用过去分词" }
+  ],
+  "review": [
+    "说出 accelerate 的 3 个搭配",
+    "区分 accelerate / hasten / expedite",
+    "默写 celer(快) 词族 7 个词",
+    "遮住释义，复述俯身飞驰的画面"
+  ],
+  "writeSample": "Cheap credit accelerated the bubble, and the crash came sooner than anyone expected."
+}

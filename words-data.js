@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 18:06:32",
+    "generated":  "2026-12-05 18:46:48",
     "words":  [
                   {
                       "word":  "abandon",
@@ -81,6 +81,162 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "abundant",
+                      "gloss":  "丰富的 · 充裕的 · 大量的",
+                      "ipa":  "/əˈbʌndənt/",
+                      "pos":  "adj.",
+                      "file":  "cards/a/abundant.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ab-（离开、向外）+ und（波浪）（拉丁语 abundare＝ab(向外) + undare(涌流)，unda 即「波浪」） → \"水浪往外涌、溢出来 → 多到装不下：丰富\" → 丰富的",
+                      "scene":  "abundant = 枝头被果子压得垂到肩高，地上二十只木箱装满红苹果还盖不上盖，她抱着满筐仰头再摘一个——多到装不下：丰富。",
+                      "q":  [
+                                {
+                                    "q":  "The region is \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in oil and gas.",
+                                    "a":  "bundant",
+                                    "h":  "be ___ in：富于…"
+                                },
+                                {
+                                    "q":  "There is an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of fruit this year.",
+                                    "a":  "bundance",
+                                    "h":  "名词：an ___ of"
+                                },
+                                {
+                                    "q":  "Fish \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in this river.",
+                                    "a":  "bound",
+                                    "h":  "动词：大量存在"
+                                },
+                                {
+                                    "q":  "It is \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e clear that he is lying.",
+                                    "a":  "bundantly",
+                                    "h":  "固定说法：___ clear"
+                                },
+                                {
+                                    "q":  "That sentence is \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and can be cut.",
+                                    "a":  "edundant",
+                                    "h":  "多余的、冗余的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "accelerate",
+                      "gloss":  "加速 · 促进 · 提前",
+                      "ipa":  "/əkˈseləreɪt/",
+                      "pos":  "v.",
+                      "file":  "cards/a/accelerate.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ac-（向、使）+ celer（快）（拉丁语 accelerare＝ad(向) + celer(迅速)，celer 是「快」的形容词根） → \"让某件事朝「更快」去 → 加速、促进\" → 加速",
+                      "scene":  "accelerate = 她把身子压到车把上，围巾和长发被风向后扯成一条直线，车轮辐条糊成一圈影子——越快越糊：加速。",
+                      "q":  [
+                                {
+                                    "q":  "The government hopes to \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e economic growth.",
+                                    "a":  "ccelerate",
+                                    "h":  "动词：加快"
+                                },
+                                {
+                                    "q":  "The car\u0027s \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was measured at 3 m/s².",
+                                    "a":  "cceleration",
+                                    "h":  "名词：加速度"
+                                },
+                                {
+                                    "q":  "He pressed the \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the floor.",
+                                    "a":  "ccelerator",
+                                    "h":  "油门"
+                                },
+                                {
+                                    "q":  "The train began to \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as it left the station.",
+                                    "a":  "ccelerate",
+                                    "h":  "开始加速"
+                                },
+                                {
+                                    "q":  "New technology has \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the pace of change.",
+                                    "a":  "ccelerated",
+                                    "h":  "现在完成，用过去分词"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "accompany",
+                      "gloss":  "陪伴 · 伴随 · 为…伴奏",
+                      "ipa":  "/əˈkʌmpəni/",
+                      "pos":  "v.",
+                      "file":  "cards/a/accompany.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ac-（向）+ company（同伴）（古法语 acompaignier，源自 compaign（同伴）← 拉丁 com(一起) + panis(面包)：同吃面包的人） → \"跟某人吃同一条面包、走同一段路 → 陪伴、伴随\" → 陪伴",
+                      "scene":  "accompany = 她一手托着老人的手臂，一手替他提着布袋，两人一前一后走进玻璃门——有人陪你走这一段：陪伴。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her mother to the hospital.",
+                                    "a":  "ccompanied",
+                                    "h":  "过去式：双写前先变 y"
+                                },
+                                {
+                                    "q":  "Children must be \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by an adult.",
+                                    "a":  "ccompanied",
+                                    "h":  "被动：be ___ by"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the singer on the piano.",
+                                    "a":  "ccompanied",
+                                    "h":  "为…伴奏"
+                                },
+                                {
+                                    "q":  "The storm was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by heavy rain.",
+                                    "a":  "ccompanied",
+                                    "h":  "伴有…"
+                                },
+                                {
+                                    "q":  "Traveling alone, she had no \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ompanion",
+                                    "h":  "名词：同伴"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "accomplish",
+                      "gloss":  "完成 · 实现 · 达成",
+                      "ipa":  "/əˈkʌmplɪʃ/",
+                      "pos":  "v.",
+                      "file":  "cards/a/accomplish.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ac-（加强）+ compl（填满）（拉丁语 complere＝com(完全) + plere(填满)，与 complete / complement 同根） → \"把空缺彻底填满 → 事情做到没有缺：完成、达成\" → 完成",
+                      "scene":  "accomplish = 他放下刨子，扶着刚做好的扶手椅转了一圈看接缝，木屑还挂在围裙上没拍——一件东西做成了：完成。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the task in two hours.",
+                                    "a":  "ccomplished",
+                                    "h":  "过去式：-ed"
+                                },
+                                {
+                                    "q":  "It was a great \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for such a young team.",
+                                    "a":  "ccomplishment",
+                                    "h":  "名词：成就"
+                                },
+                                {
+                                    "q":  "The project is now \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and ready to ship.",
+                                    "a":  "omplete",
+                                    "h":  "形容词：完整的"
+                                },
+                                {
+                                    "q":  "He is an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e musician with thirty years on stage.",
+                                    "a":  "ccomplished",
+                                    "h":  "形容词：有造诣的"
+                                },
+                                {
+                                    "q":  "We must \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the goal by June.",
+                                    "a":  "ccomplish",
+                                    "h":  "must 后接原形"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "accordingly",
                       "gloss":  "相应地 · 因此",
                       "ipa":  "/əˈkɔːdɪŋli/",
@@ -116,6 +272,45 @@ window.WORDS_DATA = {
                                     "q":  "The rules vary \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the region.",
                                     "a":  "ccording to",
                                     "h":  "⚠️ 同理：vary according to，根据…不同"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "accurate",
+                      "gloss":  "准确的 · 精确的 · 如实的",
+                      "ipa":  "/ˈækjərət/",
+                      "pos":  "adj.",
+                      "file":  "cards/a/accurate.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ac-（向）+ cur（关心、用心）（拉丁语 accuratus＝ad(向) + curare(关心)，cura 是「照料、用心」） → \"用心对待每个细节 → 分毫不差：准确\" → 准确的",
+                      "scene":  "accurate = 她一勺一勺往左盘添面粉，右盘摆着黄铜砝码，指针刚回到正中就停手——分毫不差：准确。",
+                      "q":  [
+                                {
+                                    "q":  "The report gives \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e figures for each city.",
+                                    "a":  "ccurate",
+                                    "h":  "形容词：准确的"
+                                },
+                                {
+                                    "q":  "We must check the \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the data.",
+                                    "a":  "ccuracy",
+                                    "h":  "名词：准确性"
+                                },
+                                {
+                                    "q":  "He described the scene \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "ccurately",
+                                    "h":  "副词：准确地"
+                                },
+                                {
+                                    "q":  "The weather forecast proved \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "naccurate",
+                                    "h":  "反义：不准确的"
+                                },
+                                {
+                                    "q":  "The figure is \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to two decimal places.",
+                                    "a":  "ccurate",
+                                    "h":  "accurate to：精确到"
                                 }
                             ]
                   },
@@ -4265,7 +4460,12 @@ window.WORDS_DATA = {
     "mst":  {
                 "abandon":  ".card.m1[data-word=\"abandon\"]{--mst-ink:#1B222B;--mst-accent:#4B6B8A;--mst-paper:#F1F0EC;--mst-hero:repeating-linear-gradient(45deg,rgba(75,107,138,0.05) 0 2px,transparent 2px 12px),#F1F0EC);}",
                 "about":  ".card.m1[data-word=\"about\"]{--mst-ink:#2E3548;--mst-accent:#7BA8C4;--mst-paper:#F7F2EA;--mst-hero:linear-gradient(180deg, #FFFCF5 0%, #F7F2EA 100%);--mst-band:radial-gradient(circle at 10% 100%, #F2A88E 0 8px, transparent 8px), radial-gradient(circle at 20% 100%, #FFD97D 0 8px, transparent 8px), radial-gradient(circle at 30% 100%, #7BA8C4 0 8px, transparent 8px), radial-gradient(circle at 40% 100%, #8AB59E 0 8px, transparent 8px), radial-gradient(circle at 50% 100%, #F2A88E 0 8px, transparent 8px), radial-gradient(circle at 60% 100%, #FFD97D 0 8px, transparent 8px), radial-gradient(circle at 70% 100%, #7BA8C4 0 8px, transparent 8px), radial-gradient(circle at 80% 100%, #8AB59E 0 8px, transparent 8px), radial-gradient(circle at 90% 100%, #F2A88E 0 8px, transparent 8px);}",
+                "abundant":  ".card.m1[data-word=\"abundant\"]{--mst-ink:#28211A;--mst-accent:#B5482C;--mst-paper:#F6EFE2;--mst-hero:repeating-linear-gradient(45deg,rgba(181,72,44,0.05) 0 2px,transparent 2px 12px),#F6EFE2);}",
+                "accelerate":  ".card.m1[data-word=\"accelerate\"]{--mst-ink:#241E19;--mst-accent:#C2542D;--mst-paper:#F4EEE3;--mst-hero:repeating-linear-gradient(0deg,rgba(194,84,45,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(194,84,45,0.05) 0 1px,transparent 1px 26px),linear-gradient(104deg,#F4EEE3 0 62%,rgba(194,84,45,0.2) 62% 100%));}",
+                "accompany":  ".card.m1[data-word=\"accompany\"]{--mst-ink:#26221C;--mst-accent:#C4643C;--mst-paper:#F5EFE6;--mst-hero:repeating-linear-gradient(45deg,rgba(196,100,60,0.05) 0 2px,transparent 2px 12px),#F5EFE6);}",
+                "accomplish":  ".card.m1[data-word=\"accomplish\"]{--mst-ink:#231F1A;--mst-accent:#8C5A33;--mst-paper:#F3EDE2;--mst-hero:radial-gradient(circle,rgba(140,90,51,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3EDE2);}",
                 "accordingly":  ".card.m1[data-word=\"accordingly\"]{--mst-ink:#1C2A3A;--mst-accent:#3DB9A5;--mst-paper:#F8F4EC;--mst-hero:linear-gradient(180deg, #FFFBF0 0%, #F8F4EC 100%);--mst-band:repeating-linear-gradient(90deg, #FF6E5B 0 12px, transparent 12px 14px, #FFD166 14px 26px, transparent 26px 28px, #3DB9A5 28px 40px, transparent 40px 42px, #8E7CC3 42px 54px, transparent 54px 56px);}",
+                "accurate":  ".card.m1[data-word=\"accurate\"]{--mst-ink:#242019;--mst-accent:#3A5A6E;--mst-paper:#F4EFE4;--mst-hero:repeating-linear-gradient(45deg,rgba(58,90,110,0.05) 0 2px,transparent 2px 12px),#F4EFE4);}",
                 "adapt":  ".card.m1[data-word=\"adapt\"]{--mst-ink:#1C241D;--mst-accent:#5F7F52;--mst-paper:#F2F3EE;--mst-hero:repeating-linear-gradient(180deg,rgba(95,127,82,0.07) 0 1px,transparent 1px 22px),#F2F3EE);}",
                 "advance":  ".card.m1[data-word=\"advance\"]{--mst-ink:#101726;--mst-accent:#0A1220;--mst-paper:#F2F4EA;--mst-hero:#F2F4EA;--mst-band:repeating-linear-gradient(90deg, #2E6BFF 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #FF6B35 48px 70px, transparent 70px 72px, #5FBF35 72px 94px, transparent 94px 96px);}",
                 "adverse":  ".card.m1[data-word=\"adverse\"]{--mst-ink:#17242A;--mst-accent:#3D8CA0;--mst-paper:#EFF1EC;--mst-hero:#EFF1EC;}",

@@ -1,0 +1,117 @@
+{
+  "word": "accomplish",
+  "ipaUK": "əˈkʌmplɪʃ",
+  "ipaUS": "əˈkɑːmplɪʃ",
+  "pos": "v.",
+  "gloss": "完成 · 实现 · 达成",
+  "skin": {
+    "name": "木工深蓝",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F3EDE2", "paper2": "#E2D8C6",
+      "accent": "#8C5A33", "accentSoft": "#EBD8C2",
+      "c2": "#2F4A5C", "c2Soft": "#D2DFE4",
+      "c3": "#7E8557", "c3Soft": "#E3E7CE",
+      "ink": "#231F1A", "deep": "#33261B"
+    }
+  },
+  "root": {
+    "stem": "ac-（加强）+ compl（填满）",
+    "origin": "拉丁语 complere＝com(完全) + plere(填满)，与 complete / complement 同根",
+    "sense": "把空缺彻底填满 → 事情做到没有缺：完成、达成"
+  },
+  "family": [
+    { "pos": "v.", "w": "accomplish", "p": "/əˈkʌmplɪʃ/", "m": "完成；实现" },
+    { "pos": "n.", "w": "accomplishment", "p": "/əˈkʌmplɪʃmənt/", "m": "成就；完成" },
+    { "pos": "adj.", "w": "accomplished", "p": "/əˈkʌmplɪʃt/", "m": "技艺高超的；已完成的" },
+    { "pos": "adj.", "w": "complete", "p": "/kəmˈpliːt/", "m": "完整的；完全的" },
+    { "pos": "n.", "w": "completion", "p": "/kəmˈpliːʃn/", "m": "完成；竣工" },
+    { "pos": "n.", "w": "complement", "p": "/ˈkɒmplɪmənt/", "m": "补足物；补语" },
+    { "pos": "v.", "w": "comply", "p": "/kəmˈplaɪ/", "m": "遵从（把要求填满）" },
+    { "pos": "adj.", "w": "incomplete", "p": "/ˌɪnkəmˈpliːt/", "m": "不完整的" }
+  ],
+  "scene": {
+    "main": "他放下刨子，扶着刚做好的扶手椅转了一圈看接缝，木屑还挂在围裙上没拍——一件东西做成了：完成",
+    "sub": "ac-（加强）+ compl（填满）→ 空缺全填满，事情才叫完成。",
+    "template": "accomplish",
+    "labels": ["成器", "收工"]
+  },
+  "collocations": [
+    { "pattern": "accomplish a task", "meaning": "完成一项任务" },
+    { "pattern": "accomplish the goal", "meaning": "达成目标" },
+    { "pattern": "accomplish nothing", "meaning": "一事无成" },
+    { "pattern": "accomplish a great deal", "meaning": "完成很多事" },
+    { "pattern": "a sense of accomplishment", "meaning": "成就感" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "She {{w}}ed the whole task in two hours.",
+      "cn": "她两小时就完成了整项任务。"
+    },
+    {
+      "src": "2018 四级 · 听力",
+      "en": "We can {{w}} nothing without your help.",
+      "cn": "没有你的帮助，我们一事无成。"
+    },
+    {
+      "src": "2022 六级 · 翻译",
+      "en": "He {{w}}ed the goal he had set at twenty.",
+      "cn": "他实现了二十岁时定下的目标。"
+    },
+    {
+      "src": "2019 考研 · 阅读",
+      "en": "Teamwork lets us {{w}} more than we could alone.",
+      "cn": "协作让我们完成个人做不到的事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "宾语",
+      "text": "accomplish 接任务、目标、工作，不接「人」。",
+      "wrong": "She accomplished her brother to finish it.",
+      "right": "She helped her brother finish it."
+    },
+    {
+      "tip": "辨析",
+      "text": "finish 只讲「做完了」，accomplish 强调「取得成果」。",
+      "wrong": "He finished nothing in ten years.",
+      "right": "He accomplished nothing in ten years."
+    },
+    {
+      "tip": "词形",
+      "text": "形容词 accomplished 是「有造诣的」，不是「被完成的」。",
+      "wrong": "The work is very accomplished.",
+      "right": "She is a very accomplished pianist."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["accomplish", "完成任务/目标并取得成果，正式", "accomplish a mission"],
+      ["complete", "把没做完的部分补齐，强调完整", "complete the form"],
+      ["finish", "最日常的「做完」，不带成果评价", "finish the homework"],
+      ["achieve", "经过努力达到目标，多接目标、地位", "achieve success"],
+      ["fulfill", "满足要求、履行承诺、实现愿望", "fulfill a promise"],
+      ["attain", "达到某水平或标准，书面", "attain a high level"]
+    ],
+    "chant": "做出成果 accomplish，补齐做全 complete，简单做完 finish，努力达成 achieve。"
+  },
+  "fills": [
+    { "sentence": "She ___ the task in two hours.", "answer": "accomplished", "hint": "过去式：-ed" },
+    { "sentence": "It was a great ___ for such a young team.", "answer": "accomplishment", "hint": "名词：成就" },
+    { "sentence": "The project is now ___ and ready to ship.", "answer": "complete", "hint": "形容词：完整的" },
+    { "sentence": "He is an ___ musician with thirty years on stage.", "answer": "accomplished", "hint": "形容词：有造诣的" },
+    { "sentence": "We must ___ the goal by June.", "answer": "accomplish", "hint": "must 后接原形" }
+  ],
+  "review": [
+    "说出 accomplish 的 3 个搭配",
+    "区分 accomplish / complete / achieve",
+    "默写 plere(填满) 词族 8 个词",
+    "遮住释义，复述刨完椅子转圈看缝的画面"
+  ],
+  "writeSample": "He accomplished the goal he had set at twenty, and the chair in the corner proved it."
+}
