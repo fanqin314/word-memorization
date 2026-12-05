@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 14:26:48",
+    "generated":  "2026-12-05 14:27:06",
     "words":  [
                   {
                       "word":  "abandon",
@@ -129,7 +129,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "apt（拉丁 aptus＝合适的、接上的（ad- 向 + aptare 使适合）） → \"把自己接到环境上 → 适应；把作品接到新用途上 → 改编\" → 适应",
-                      "scene":  "adapt = 海风卷着浪拍上礁石，一个人蹲在斜坡上把帐篷的每根绳重新钉牢。",
+                      "scene":  "adapt = 海风掀着浪，他蹲下去把帐篷每根绳重新钉牢——环境一变，做法就跟着改：适应。",
                       "q":  [
                                 {
                                     "q":  "Children \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e quickly to a new school.",
@@ -207,7 +207,7 @@ window.WORDS_DATA = {
                                     "vers"
                                 ],
                       "morph":  "vers / vert（拉丁 vertere＝转） → \"转过来挡在你面前\" → 不利的",
-                      "scene":  "adverse = 暴雨里雨伞被吹翻在积水边，骑车人仍低着头顶风蹬过水洼。",
+                      "scene":  "adverse = 暴雨把伞吹翻，骑车人仍低着头蹬过水洼——风、雨、水全在跟他作对：不利的。",
                       "q":  [
                                 {
                                     "q":  "The drug may cause \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e reactions in some patients.",
@@ -1491,7 +1491,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "phas / phen（希腊语 phasis＝显示、呈现（em- 使 + phas 显现 + -ize）） → \"把某点显现得格外突出 → 强调、着重\" → 强调",
-                      "scene":  "emphasize = 一盘青苹果里，只有中间那只赭红色的被顶光打亮，其余都沉进暗处。",
+                      "scene":  "emphasize = 一盘青苹果里只有中间那只被顶光打亮，其余都沉进暗处——被单独拎出来：强调、突出。",
                       "q":  [
                                 {
                                     "q":  "The teacher \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed the importance of reading every day.",
@@ -2963,7 +2963,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pro (向前) + spect (看)（拉丁语 prospectus＝pro(向前) + specere(看)） → \"向前看 → 展望将来、前景\" → 前景",
-                      "scene":  "prospect = 行李已经收好，她托着腮想着沙滩城堡——假期就在眼前。",
+                      "scene":  "prospect = 行李已经收好，她托着腮想着沙滩城堡——往前看，假期就在眼前：前景。",
                       "q":  [
                                 {
                                     "q":  "The job \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e are quite good this year.",
