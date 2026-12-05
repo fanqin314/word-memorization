@@ -33,6 +33,12 @@
   - **做法**：关镜像后**不能只留左侧**（会空荡），要改成「环境元素横贯全宽 + 主体单份」：水波/地平线/桌面线/刻度/传送带延长到 x≈20~860，主体留在文字之外的安全区（viewBox 900 时，屏幕大字约覆盖 viewBox 225~675，安全区是 x<225 与 x>675），右侧用远方景物（小岛、远山、光晕、稀疏人群、散开气流）填满。
   - 辅助线在深色皮肤上别用 `currentColor`/低 opacity（会看不见），改用 `var(--cb-accent)`；浅色皮肤用 `var(--ink)` + opacity≥.3。
 - **split 皮肤去斜线**：凡 JSON 里 `"hero":"split"`，hero.js 的 css 第一行必须写 `.hero::before{display:none!important}`（注意是 `.hero` 不是 `.hero-<word>`，已踩坑三次）。
+- **dark 皮肤三条硬规则（2026-12-05 修全局 bug 后固化）**：
+  1. `palette.accent` 别选亮的：hero 背景是「右上角 accent 58% → deep」的径向渐变，accent 一白就在右上糊出一块亮斑（program #8FBF8A、industry #C39A5F 都翻过车）。判据：先想 58% 铺在深底上会不会太白，暗一档即可。
+  2. `.pos-anim` 默认是 `background:var(--deep);color:var(--paper)`，而 dark 的 palette.paper 本身是深色 → 深底深字隐形。已在 `skins.js` dark 分支加覆盖，勿再删。
+  3. 字母色在 dark 上可自由用 `--cb-accent`（浅底才要避开）。
+- **band 皮肤的字母配色**：会给 `.word-anim` 垫 accent 18% 底色块，字母不能掺 `--cb-3` 这类中明度色（在灰绿块上发灰），只用 `--hero-word` / `--cb-2` 才清楚。
+- **长词（≥10 字母）**：颜色循环别超过 3 色，否则整词发花；`wordSize` 控制在 68~76，避免大字贴到 IPA 胶囊。
 - 所有动画带 `@media (prefers-reduced-motion:reduce)` 降级；「生长/脉冲/呼吸」类动画最低态保持 ≥.7 存在感，避免截图/低点看不见。
 - 「流动/扫描」类动画先画一条完整静态淡底轮廓再叠高亮流动段，避免静态截图只捕到残段。
 
@@ -65,3 +71,4 @@
 - 整页截图前必须让所有区块可见，否则中间大片空白：`playwright-cli eval "(()=>{const a=document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale');a.forEach(e=>e.classList.add('visible'));return a.length})()"`。`eval` 多语句要用 IIFE 包，分号分隔会报错。
 - `/tmp` 在两次 Bash 调用之间不持久，临时文件放项目内 `.tmp/`。
 - 例句 `{{w}}` 只替换原词，变形自己写后缀；y 结尾动词（accompany）不能写 `{{w}}ied`，改用 must/will/can + 原形。
+- **占位符只有 `{{w}}` 一种（2026-12-05 又踩一次，共 8 处存量 bug）**：`{{s}}`/`{{d}}`/`{{ed}}`/`{{ing}}`/`{{ged}}`/`{{ly}}`/`{{t}}` 全部无效、会原样输出到页面。写完必跑 `grep -rho '{{[a-z]*}}' cards/_gen/words/*.json | sort | uniq -c`，结果只能有 `{{w}}`。
