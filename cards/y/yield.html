@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -304,20 +316,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">yield</span> = 路口立着倒三角让行牌，一条虚线箭头自己拐向侧边，把正路让了出来。</p>
+          <p class="ic-main"><span class="hl">yield</span> = 藤上红透的番茄一摘就是一篮，两筐装得满满当当——这季的收成。</p>
           <p class="ic-sub">yield 来自古英语 gieldan（支付、回报）→ 付出后收回产量，也在压力前让出一步：产出、屈服、让路。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path d="M120 66h120l-60 96z" fill="rgba(251,246,236,.10)" stroke="var(--cb-accent)" stroke-width="6" stroke-linejoin="round"/>
-          <path d="M180 162v52" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M158 214h44" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M58 234h244" stroke="var(--sc-dim)" stroke-width="2.5" stroke-dasharray="16 12" stroke-linecap="round"/>
-          <path d="M96 246v8M160 246v8M224 246v8" stroke="var(--sc-dim)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-          <path d="M58 112q-20 50 22 74q26 14 70 10" fill="none" stroke="var(--cb-accent)" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
-          <path d="M150 196l-14-7M150 196l-14 7" fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round"/>
-          <g class="sc-label"><rect x="54" y="29" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="74" y="44" text-anchor="middle">让路</text></g>
-          <g class="sc-label"><rect x="280" y="239" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="254" text-anchor="middle">屈从</text></g><path class="sc-link" d="M288 240L236 216"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/yield.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

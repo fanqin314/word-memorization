@@ -137,7 +137,7 @@ const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate'
   'observe', 'ongoing', 'predict', 'prevent',
   'proof', 'prospect', 'quota', 'reduce', 'reform', 'reverse', 'satellite', 'space',
   'sufficient', 'survive', 'tight', 'transfer', 'uniform', 'unify', 'union', 'unite',
-  'versatile', 'watertight']);
+  'versatile', 'watertight', 'weave', 'yield', 'zeal']);
 /* AI 补画的词：和词光插画区分署名 */
 const ART_AI = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
   'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
