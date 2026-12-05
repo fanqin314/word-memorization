@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>hero-kit demo</title>
+<style>
+/* 主题：酒红典籍 —— 深红渐变 hero + 双线装饰 + 竖向细纹 */
+:root{
+  --paper:#F6F0E7;--paper-2:#EADFD2;
+  --cb-accent:#8C2F39;--cb-accent-soft:#F1DEE1;
+  --cb-2:#3D5661;--cb-2-soft:#DFE7E9;
+  --cb-3:#8A7446;--cb-3-soft:#EEE6D3;
+  --ink:#251A18;--deep:#3C1F25;--cb-deep:#3C1F25;
+  --hero-bg:radial-gradient(130% 130% at 80% 8%,#A94A52 0%,#8C2F39 50%,#651E27 100%);
+  --hero-ink:#F8EFE5;--hero-word:#FCF5EB;--word-shadow:#3C1F25;
+  --hero-pad:88px 58px 66px;
+  --word-size:118px;--word-size-sm:56px;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:repeating-linear-gradient(90deg,transparent 0 58px,rgba(140,47,57,.055) 58px 60px);
+  animation:mtDrift 26s linear infinite;
+}
+@keyframes mtDrift{to{background-position:60px 0;}}
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:14px;
+  background:repeating-linear-gradient(45deg,var(--cb-accent) 0 12px,transparent 12px 26px);
+  opacity:.45;
+}
+.hero::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:6px;
+  background:linear-gradient(90deg,transparent,var(--cb-3),transparent);
+}
+.word-anim{filter:drop-shadow(8px 8px 0 #3C1F25);}
+.spell-hint{color:#3C1F25;box-shadow:3px 3px 0 #3C1F25;}
+.ipa-anim{color:#3C1F25;box-shadow:3px 3px 0 #3C1F25;}
+
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:#2b2b2b;font-family:system-ui,sans-serif;}
+.card-wrap{width:900px;margin:24px auto 40px;box-shadow:0 10px 40px rgba(0,0,0,.5);}
+.kit-label{background:#111;color:#9fe;font:600 13px/1 monospace;padding:8px 12px;letter-spacing:.1em;}
+</style></head><body>
+<div class="card-wrap">
+<section class="hero">
+    <div class="hero-art hero-art--horizon" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M0 170H900"/>
+        <path class="kit-line faint" d="M0 187H900"/>
+        <path class="kit-soft c3" d="M0 170q46-30 104-18t86 18z"/>
+        <path class="kit-soft c2" d="M0 170q96-22 180-10t120 10z" opacity=".6"/>
+        <path class="kit-soft c3" d="M900 170q-46-30-104-18t-86 18z"/>
+        <path class="kit-soft c2" d="M900 170q-96-22-180-10t-120 10z" opacity=".6"/>
+        <g class="kit-line c2 faint">
+          <path d="M58 170v-26"/><path d="M82 170v-16"/><path d="M842 170v-28"/><path d="M866 170v-17"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="abundant"><span class="letter l1">a</span><span class="letter l2">b</span><span class="letter l3">u</span><span class="letter l4">n</span><span class="letter l5">d</span><span class="letter l6">a</span><span class="letter l7">n</span><span class="letter l8">t</span></span>
+        <button class="speak-btn" title="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim">英 /əˈbʌndənt/ &nbsp;·&nbsp; 美 /əˈbʌndənt/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">abundant &nbsp; 丰富的 · 充裕的 · 大量的</div>
+    </div>
+</section>
+<div class="kit-label">horizon</div>
+<style>.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:var(--ink);stroke-width:1.7;opacity:.26;stroke-linecap:round;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);}
+.hero-art .kit-line.c2{stroke:var(--cb-2);}
+.hero-art .kit-line.c3{stroke:var(--cb-3);}
+.hero-art .kit-line.faint{opacity:.15;}
+.hero-art .kit-soft{stroke:none;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.16;}
+.hero-art .kit-soft.c2{fill:var(--cb-2);fill-opacity:.16;}
+.hero-art .kit-soft.c3{fill:var(--cb-3);fill-opacity:.18;}
+.word-anim .letter{opacity:0;animation:kabuRise .86s cubic-bezier(.22,1,.36,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:0.25s;color:var(--ink);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--ink);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:0.60s;color:var(--ink);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-3);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-accent);}
+.word-anim .l12{animation-delay:0.81s;color:var(--ink);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-2);}
+.word-anim .l14{animation-delay:0.95s;color:var(--ink);}
+@keyframes kabuRise{0%{opacity:0;transform:translateY(16px);}68%{opacity:1;transform:translateY(-2px);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}</style></div>
+<div class="card-wrap">
+<section class="hero">
+    <div class="hero-art hero-art--hills" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft c3" d="M0 170q70-54 150-32t124 32z"/>
+        <path class="kit-soft c2" d="M0 170q92-32 178-16t112 16z" opacity=".7"/>
+        <path class="kit-soft c3" d="M900 170q-70-54-150-32t-124 32z"/>
+        <path class="kit-soft c2" d="M900 170q-92-32-178-16t-112 16z" opacity=".7"/>
+        <path class="kit-line faint" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="abundant"><span class="letter l1">a</span><span class="letter l2">b</span><span class="letter l3">u</span><span class="letter l4">n</span><span class="letter l5">d</span><span class="letter l6">a</span><span class="letter l7">n</span><span class="letter l8">t</span></span>
+        <button class="speak-btn" title="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim">英 /əˈbʌndənt/ &nbsp;·&nbsp; 美 /əˈbʌndənt/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">abundant &nbsp; 丰富的 · 充裕的 · 大量的</div>
+    </div>
+</section>
+<div class="kit-label">hills</div>
+<style>.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:var(--ink);stroke-width:1.7;opacity:.26;stroke-linecap:round;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);}
+.hero-art .kit-line.c2{stroke:var(--cb-2);}
+.hero-art .kit-line.c3{stroke:var(--cb-3);}
+.hero-art .kit-line.faint{opacity:.15;}
+.hero-art .kit-soft{stroke:none;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.16;}
+.hero-art .kit-soft.c2{fill:var(--cb-2);fill-opacity:.16;}
+.hero-art .kit-soft.c3{fill:var(--cb-3);fill-opacity:.18;}
+.word-anim .letter{opacity:0;animation:kabuRise .86s cubic-bezier(.22,1,.36,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:0.25s;color:var(--ink);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--ink);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:0.60s;color:var(--ink);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-3);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-accent);}
+.word-anim .l12{animation-delay:0.81s;color:var(--ink);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-2);}
+.word-anim .l14{animation-delay:0.95s;color:var(--ink);}
+@keyframes kabuRise{0%{opacity:0;transform:translateY(16px);}68%{opacity:1;transform:translateY(-2px);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}</style></div>
+<div class="card-wrap">
+<section class="hero">
+    <div class="hero-art hero-art--ripple" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line c2">
+          <path d="M0 172q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0" opacity=".32"/>
+          <path d="M0 182q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0" opacity=".22"/>
+          <path d="M0 192q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0" opacity=".14"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="abundant"><span class="letter l1">a</span><span class="letter l2">b</span><span class="letter l3">u</span><span class="letter l4">n</span><span class="letter l5">d</span><span class="letter l6">a</span><span class="letter l7">n</span><span class="letter l8">t</span></span>
+        <button class="speak-btn" title="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim">英 /əˈbʌndənt/ &nbsp;·&nbsp; 美 /əˈbʌndənt/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">abundant &nbsp; 丰富的 · 充裕的 · 大量的</div>
+    </div>
+</section>
+<div class="kit-label">ripple</div>
+<style>.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:var(--ink);stroke-width:1.7;opacity:.26;stroke-linecap:round;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);}
+.hero-art .kit-line.c2{stroke:var(--cb-2);}
+.hero-art .kit-line.c3{stroke:var(--cb-3);}
+.hero-art .kit-line.faint{opacity:.15;}
+.hero-art .kit-soft{stroke:none;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.16;}
+.hero-art .kit-soft.c2{fill:var(--cb-2);fill-opacity:.16;}
+.hero-art .kit-soft.c3{fill:var(--cb-3);fill-opacity:.18;}
+.word-anim .letter{opacity:0;animation:kabuRise .86s cubic-bezier(.22,1,.36,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:0.25s;color:var(--ink);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--ink);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:0.60s;color:var(--ink);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-3);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-accent);}
+.word-anim .l12{animation-delay:0.81s;color:var(--ink);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-2);}
+.word-anim .l14{animation-delay:0.95s;color:var(--ink);}
+@keyframes kabuRise{0%{opacity:0;transform:translateY(16px);}68%{opacity:1;transform:translateY(-2px);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}</style></div>
+<div class="card-wrap">
+<section class="hero">
+    <div class="hero-art hero-art--arch" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line c2" d="M118 200V92q0-48 48-48h568q48 0 48 48v108"/>
+        <path class="kit-line faint" d="M138 200V96q0-30 30-30h564q30 0 30 30v104"/>
+        <path class="kit-line c1 faint" d="M118 200h20M762 200h20"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="abundant"><span class="letter l1">a</span><span class="letter l2">b</span><span class="letter l3">u</span><span class="letter l4">n</span><span class="letter l5">d</span><span class="letter l6">a</span><span class="letter l7">n</span><span class="letter l8">t</span></span>
+        <button class="speak-btn" title="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim">英 /əˈbʌndənt/ &nbsp;·&nbsp; 美 /əˈbʌndənt/</div>
+        <div class="pos-anim">adj.</div>
+      </div>
+      <div class="spell-hint">abundant &nbsp; 丰富的 · 充裕的 · 大量的</div>
+    </div>
+</section>
+<div class="kit-label">arch</div>
+<style>.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:var(--ink);stroke-width:1.7;opacity:.26;stroke-linecap:round;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);}
+.hero-art .kit-line.c2{stroke:var(--cb-2);}
+.hero-art .kit-line.c3{stroke:var(--cb-3);}
+.hero-art .kit-line.faint{opacity:.15;}
+.hero-art .kit-soft{stroke:none;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.16;}
+.hero-art .kit-soft.c2{fill:var(--cb-2);fill-opacity:.16;}
+.hero-art .kit-soft.c3{fill:var(--cb-3);fill-opacity:.18;}
+.word-anim .letter{opacity:0;animation:kabuRise .86s cubic-bezier(.22,1,.36,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:0.25s;color:var(--ink);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--ink);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:0.60s;color:var(--ink);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-3);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-accent);}
+.word-anim .l12{animation-delay:0.81s;color:var(--ink);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-2);}
+.word-anim .l14{animation-delay:0.95s;color:var(--ink);}
+@keyframes kabuRise{0%{opacity:0;transform:translateY(16px);}68%{opacity:1;transform:translateY(-2px);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}</style></div>
+</body></html>
