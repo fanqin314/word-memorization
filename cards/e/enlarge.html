@@ -492,6 +492,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-frames,.hero-corners,.hero-push,.hero-viewfinder,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="enlarge">
@@ -601,96 +604,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">enlarge</span> = 一个相机取景框<strong>不断向外撑开</strong>，画面从 100% 放大到 400%。
-          </p>
-          <p class="ic-sub">
-            放大照片 → enlarge a photo；<br>
-            扩建房子 → enlarge a house；<br>
-            扩充词汇 → enlarge one's vocabulary；<br>
-            详述观点 → enlarge on a point。<br>
-            核心：<b>"尺寸/范围的扩大"</b>——不是变好，也不是变多，而是<b>变得更大</b>。
-          </p>
+          <p class="ic-main"><span class="hl">enlarge</span> = 她把一张小照片举到大画布旁边比对，同一只狗，尺寸放大了好几倍。</p>
+          <p class="ic-sub">en-（使）+ large（大）→ 使变大：放大、扩大。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="enGlowGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#5BA8E8" stop-opacity=".35"/>
-                <stop offset="100%" stop-color="#5BA8E8" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 背景光晕 -->
-            <circle cx="190" cy="150" r="120" fill="url(#enGlowGrad)"/>
-
-            <!-- 目标大框（虚线，固定不动） -->
-            <rect class="en-target" x="70" y="30" width="240" height="240" rx="6"/>
-
-            <!-- 四角标尺（跟随内部框一起扩展） -->
-            <g class="en-corner">
-              <path d="M 70 60 L 70 30 L 100 30" stroke-linecap="round"/>
-              <path d="M 310 60 L 310 30 L 280 30" stroke-linecap="round"/>
-              <path d="M 70 240 L 70 270 L 100 270" stroke-linecap="round"/>
-              <path d="M 310 240 L 310 270 L 280 270" stroke-linecap="round"/>
-            </g>
-
-            <!-- 内部实框（从小到大） -->
-            <rect class="en-frame" x="70" y="30" width="240" height="240" rx="6"/>
-
-            <!-- 框内的花（随框变大而变清晰） -->
-            <g class="en-flower">
-              <!-- 花瓣 -->
-              <ellipse cx="190" cy="120" rx="14" ry="24" fill="var(--coral)" stroke="var(--ink)" stroke-width="2"/>
-              <ellipse cx="190" cy="180" rx="14" ry="24" fill="var(--coral)" stroke="var(--ink)" stroke-width="2"/>
-              <ellipse cx="160" cy="150" rx="24" ry="14" fill="var(--coral)" stroke="var(--ink)" stroke-width="2"/>
-              <ellipse cx="220" cy="150" rx="24" ry="14" fill="var(--coral)" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 花心 -->
-              <circle cx="190" cy="150" r="16" fill="var(--lime)" stroke="var(--ink)" stroke-width="2"/>
-              <circle cx="190" cy="150" r="6" fill="var(--ink)"/>
-            </g>
-
-            <!-- 向外推的四个箭头 -->
-            <g>
-              <polygon class="en-push p1" points="190,22 200,42 195,42 195,60 185,60 185,42 180,42"/>
-              <polygon class="en-push p2" points="358,150 338,160 338,155 320,155 320,145 338,145 338,140"/>
-              <polygon class="en-push p3" points="190,278 180,258 185,258 185,240 195,240 195,258 200,258"/>
-              <polygon class="en-push p4" points="22,150 42,140 42,145 60,145 60,155 42,155 42,160"/>
-            </g>
-
-            <!-- 从中心向外的小粒子 -->
-            <circle class="en-spark" cx="190" cy="150" r="3" fill="var(--lime)" style="--sx:60px; --sy:-60px"/>
-            <circle class="en-spark s2" cx="190" cy="150" r="2.5" fill="var(--coral)" style="--sx:80px; --sy:0px"/>
-            <circle class="en-spark s3" cx="190" cy="150" r="3" fill="var(--sky)" style="--sx:60px; --sy:60px"/>
-            <circle class="en-spark s4" cx="190" cy="150" r="2.5" fill="var(--violet)" style="--sx:0px; --sy:80px"/>
-            <circle class="en-spark s5" cx="190" cy="150" r="3" fill="var(--coral)" style="--sx:-60px; --sy:60px"/>
-            <circle class="en-spark s6" cx="190" cy="150" r="2.5" fill="var(--lime)" style="--sx:-80px; --sy:0px"/>
-
-            <!-- 顶部百分比刻度 -->
-            <g class="en-percent">
-              <text x="320" y="60" text-anchor="end"
-                    font-family="Helvetica" font-size="12" font-weight="900"
-                    fill="var(--lime)" letter-spacing="1">400%</text>
-              <line x1="270" y1="55" x2="322" y2="55" stroke="var(--lime)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 左侧刻度尺 -->
-            <g class="en-ruler">
-              <line x1="40" y1="30" x2="40" y2="270" stroke="var(--cream)" stroke-width="1.5" opacity=".6"/>
-              <line x1="35" y1="30" x2="45" y2="30" stroke="var(--cream)" stroke-width="1.5"/>
-              <line x1="35" y1="90" x2="45" y2="90" stroke="var(--cream)" stroke-width="1.5"/>
-              <line x1="35" y1="150" x2="45" y2="150" stroke="var(--cream)" stroke-width="1.5"/>
-              <line x1="35" y1="210" x2="45" y2="210" stroke="var(--cream)" stroke-width="1.5"/>
-              <line x1="35" y1="270" x2="45" y2="270" stroke="var(--cream)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 底部 ENLARGED 文字 -->
-            <g class="en-text">
-              <text x="190" y="290" text-anchor="middle"
-                    font-family="Helvetica" font-size="10" font-weight="900"
-                    fill="var(--cream)" letter-spacing="3">ENLARGED</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/enlarge.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

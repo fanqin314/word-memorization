@@ -418,6 +418,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-vine,.hero-soil,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="develop">
@@ -511,65 +514,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">develop</span> = 一颗种子<strong>解开包裹，慢慢展开</strong>，长成藤蔓与花。
-          </p>
-          <p class="ic-sub">
-            习惯 develop → 慢慢养成；技能 develop → 逐渐掌握；产品 develop → 从想法到成品；国家 develop → 从落后到发达。<br>
-            核心动作：<b>"一层一层展开"</b>——不是突然出现，而是逐渐展开。
-          </p>
+          <p class="ic-main"><span class="hl">develop</span> = 父亲扶着车座跟着跑，辅助轮已经卸在地上，孩子自己骑出去一截。</p>
+          <p class="ic-sub">de-（去掉）+ velop（包裹）→ 一层层展开：发展、成长；把底片显出来也叫 develop。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280">
-            <defs>
-              <radialGradient id="dvSunGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFE082" stop-opacity=".9"/>
-                <stop offset="100%" stop-color="#FFC107" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 顶部阳光 -->
-            <circle class="dv-sun" cx="170" cy="30" r="30" fill="url(#dvSunGlow)"/>
-            <circle cx="170" cy="30" r="12" fill="var(--sun)" stroke="var(--ink)" stroke-width="2"/>
-
-            <!-- 底部泥土 -->
-            <g class="dv-soil">
-              <path d="M 40 240 Q 100 225 170 235 Q 240 245 300 230 L 300 270 L 40 270 Z" fill="var(--soil)" opacity=".5"/>
-              <path d="M 50 255 Q 120 245 170 252 Q 220 258 290 248 L 290 270 L 50 270 Z" fill="var(--soil)" opacity=".8"/>
-              <!-- 土粒 -->
-              <circle cx="80" cy="245" r="2" fill="var(--ink)" opacity=".4"/>
-              <circle cx="120" cy="252" r="1.5" fill="var(--ink)" opacity=".4"/>
-              <circle cx="220" cy="248" r="2" fill="var(--ink)" opacity=".4"/>
-              <circle cx="260" cy="254" r="1.5" fill="var(--ink)" opacity=".4"/>
-            </g>
-
-            <!-- 种子 -->
-            <ellipse class="dv-seed" cx="170" cy="232" rx="10" ry="6" fill="var(--soil)" stroke="var(--ink)" stroke-width="2"/>
-
-            <!-- 主藤蔓生长 -->
-            <path class="dv-stem" d="M 170 232 Q 160 200 175 175 Q 190 150 170 120 Q 155 95 170 75"/>
-
-            <!-- 叶片依次展开 -->
-            <ellipse class="dv-leaf l1" cx="145" cy="200" rx="16" ry="10" fill="var(--sprout)" stroke="var(--ink)" stroke-width="2"/>
-            <ellipse class="dv-leaf l2" cx="200" cy="170" rx="16" ry="10" fill="var(--sprout)" stroke="var(--ink)" stroke-width="2"/>
-            <ellipse class="dv-leaf l3" cx="140" cy="145" rx="15" ry="9" fill="var(--leaf)" stroke="var(--ink)" stroke-width="2"/>
-            <ellipse class="dv-leaf l4" cx="205" cy="120" rx="15" ry="9" fill="var(--leaf)" stroke="var(--ink)" stroke-width="2"/>
-
-            <!-- 顶部花朵绽放 -->
-            <g class="dv-flower">
-              <circle cx="170" cy="80" r="6" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.5"/>
-              <ellipse cx="170" cy="66" rx="6" ry="9" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.5"/>
-              <ellipse cx="170" cy="94" rx="6" ry="9" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.5"/>
-              <ellipse cx="156" cy="80" rx="9" ry="6" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.5"/>
-              <ellipse cx="184" cy="80" rx="9" ry="6" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="170" cy="80" r="4" fill="var(--leaf)" stroke="var(--ink)" stroke-width="1"/>
-            </g>
-
-            <!-- 水滴从叶片滑落 -->
-            <ellipse class="dv-drop" cx="145" cy="215" rx="3" ry="5" fill="var(--sky)" stroke="var(--ink)" stroke-width="1"/>
-            <ellipse class="dv-drop d2" cx="200" cy="185" rx="3" ry="5" fill="var(--sky)" stroke="var(--ink)" stroke-width="1"/>
-            <ellipse class="dv-drop d3" cx="140" cy="160" rx="2.5" ry="4" fill="var(--sky)" stroke="var(--ink)" stroke-width="1"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/develop.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

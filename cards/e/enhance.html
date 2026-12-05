@@ -506,6 +506,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-aura,.hero-gem-glow,.hero-sparkles,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="enhance">
@@ -606,102 +609,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">enhance</span> = 一颗<strong>朴素银宝石</strong>被一层层<strong>金色光晕包裹</strong>，逐渐闪耀。
-          </p>
-          <p class="ic-sub">
-            增强效果 → enhance the effect；<br>
-            提升价值 → enhance the value；<br>
-            提升形象 → enhance the image；<br>
-            提升能力 → enhance the ability。<br>
-            核心：<b>"在原有的基础上叠加价值/光泽"</b>——不是"从无到有"，而是"更上一层"。
-          </p>
+          <p class="ic-main"><span class="hl">enhance</span> = 他在汤上挤了几滴柠檬汁，热气里味道一下子亮了，对面的人笑起来。</p>
+          <p class="ic-sub">en-（使）+ hance（高）→ 让它再高一层：提高、增强。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="enhCore" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFE080" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#FFE080" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="enhGemGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#F5EEDC"/>
-                <stop offset="100%" stop-color="#D0CCC8"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 背景装饰环（缓慢旋转的虚线） -->
-            <circle class="enh-setting" cx="190" cy="150" r="100"/>
-
-            <!-- 中心核心光（光束从中心发出） -->
-            <circle class="enh-core-glow" cx="190" cy="150" r="80" fill="url(#enhCore)"/>
-
-            <!-- 三层光晕（向外扩散） -->
-            <circle class="enh-aura-1" cx="190" cy="150" r="50"/>
-            <circle class="enh-aura-2" cx="190" cy="150" r="70"/>
-            <circle class="enh-aura-3" cx="190" cy="150" r="90"/>
-
-            <!-- 朴素宝石主体（多边形） -->
-            <g class="enh-gem">
-              <polygon points="190,100 230,140 190,190 150,140"
-                       fill="url(#enhGemGrad)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-              <!-- 内部折射线 -->
-              <line x1="190" y1="100" x2="190" y2="190" stroke="var(--ink)" stroke-width="1.5" opacity=".4"/>
-              <line x1="150" y1="140" x2="230" y2="140" stroke="var(--ink)" stroke-width="1.5" opacity=".4"/>
-              <line x1="170" y1="120" x2="210" y2="170" stroke="var(--ink)" stroke-width="1" opacity=".3"/>
-              <line x1="210" y1="120" x2="170" y2="170" stroke="var(--ink)" stroke-width="1" opacity=".3"/>
-            </g>
-
-            <!-- 宝石内部金箔闪片（镀金后显现） -->
-            <g class="enh-facet">
-              <polygon points="190,105 210,140 190,175" fill="var(--gold)" opacity=".6"/>
-            </g>
-            <g class="enh-facet f2">
-              <polygon points="155,145 190,110 190,150" fill="var(--rose)" opacity=".5"/>
-            </g>
-            <g class="enh-facet f3">
-              <polygon points="190,150 225,145 190,180" fill="var(--teal)" opacity=".5"/>
-            </g>
-
-            <!-- 宝石外圈镶座（金环，虚线流动） -->
-            <circle cx="190" cy="150" r="62" fill="none" stroke="var(--gold)" stroke-width="2"
-                    stroke-dasharray="3 5" opacity=".5"/>
-
-            <!-- 顶部闪耀星（宝石闪光） -->
-            <g class="enh-spark">
-              <text x="240" y="110" text-anchor="middle" font-size="14" fill="var(--gold)">✦</text>
-            </g>
-            <g class="enh-spark s2">
-              <text x="140" y="115" text-anchor="middle" font-size="10" fill="var(--rose)">✦</text>
-            </g>
-            <g class="enh-spark s3">
-              <text x="250" y="200" text-anchor="middle" font-size="11" fill="var(--teal)">✦</text>
-            </g>
-            <g class="enh-spark s4">
-              <text x="130" y="195" text-anchor="middle" font-size="9" fill="var(--gold)">✦</text>
-            </g>
-
-            <!-- 底部三根上升箭头（价值提升） -->
-            <path class="enh-arrow a1" d="M 100 260 L 100 245 M 95 250 L 100 245 L 105 250"/>
-            <path class="enh-arrow a2" d="M 120 265 L 120 245 M 115 250 L 120 245 L 125 250"/>
-            <path class="enh-arrow a3" d="M 140 260 L 140 245 M 135 250 L 140 245 L 145 250"/>
-
-            <!-- 顶部标签 ELEVATED -->
-            <g class="enh-label">
-              <text x="190" y="60" text-anchor="middle"
-                    font-family="Helvetica" font-size="10" font-weight="900"
-                    fill="var(--gold)" letter-spacing="3">ELEVATED</text>
-              <line x1="140" y1="66" x2="240" y2="66" stroke="var(--gold)" stroke-width="1" opacity=".6"/>
-            </g>
-
-            <!-- 底部价值刻度（从低到高） -->
-            <g opacity=".5">
-              <line x1="270" y1="220" x2="270" y2="180" stroke="var(--gold)" stroke-width="2"/>
-              <line x1="285" y1="220" x2="285" y2="160" stroke="var(--rose)" stroke-width="2"/>
-              <line x1="300" y1="220" x2="300" y2="140" stroke="var(--teal)" stroke-width="2"/>
-              <line x1="315" y1="220" x2="315" y2="120" stroke="var(--gold)" stroke-width="2"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/enhance.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

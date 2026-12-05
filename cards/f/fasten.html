@@ -496,6 +496,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-zipper,.hero-buckles,.hero-bolt,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="fasten">
@@ -586,112 +589,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">fasten</span> = 上下两片<strong>安全带从两侧夹过来，咔哒一声扣紧</strong>。
-          </p>
-          <p class="ic-sub">
-            系安全带 → fasten the seat belt；<br>
-            扣纽扣 → fasten a button；<br>
-            锁门 → fasten the door；<br>
-            抓牢 → fasten one's attention on。<br>
-            核心：<b>"把原本松开的东西紧紧扣在一起"</b>——不是粘，不是绑，而是"扣合/固定"。
-          </p>
+          <p class="ic-main"><span class="hl">fasten</span> = 两只手把插扣对准，“咔”一声扣上，安全带贴紧身体不再晃。</p>
+          <p class="ic-sub">fast（牢固）+ -en（使动）→ 使变得牢固：系紧、扣住、固定。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="faBeltTop" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#2A3A5E"/>
-                <stop offset="100%" stop-color="#141C2E"/>
-              </linearGradient>
-              <linearGradient id="faBeltBottom" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#141C2E"/>
-                <stop offset="100%" stop-color="#0A1220"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 上片安全带 -->
-            <g class="fa-belt-top">
-              <rect x="70" y="60" width="240" height="55" rx="6"
-                    fill="url(#faBeltTop)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 安全带上的铆钉（两个） -->
-              <circle cx="100" cy="87" r="6" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-              <circle cx="280" cy="87" r="6" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 中间的扣合件 -->
-              <rect x="170" y="75" width="40" height="25" rx="3"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="2.5"/>
-              <rect x="175" y="80" width="30" height="15" rx="2" fill="var(--bolt)"/>
-            </g>
-
-            <!-- 下片安全带 -->
-            <g class="fa-belt-bottom">
-              <rect x="70" y="185" width="240" height="55" rx="6"
-                    fill="url(#faBeltBottom)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 铆钉 -->
-              <circle cx="100" cy="212" r="6" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-              <circle cx="280" cy="212" r="6" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 卡扣插槽 -->
-              <rect x="170" y="200" width="40" height="25" rx="3"
-                    fill="var(--safety)" stroke="var(--ink)" stroke-width="2.5"/>
-              <rect x="175" y="205" width="30" height="15" rx="2" fill="var(--ink)"/>
-            </g>
-
-            <!-- 中间的金属扣合件（会缩放） -->
-            <g class="fa-buckle-metal">
-              <circle cx="190" cy="150" r="14"
-                      fill="var(--steel)" stroke="var(--ink)" stroke-width="3"/>
-              <circle cx="190" cy="150" r="6" fill="var(--bolt)"/>
-            </g>
-
-            <!-- 扣合瞬间的绿色闪光 -->
-            <circle class="fa-flash" cx="190" cy="150" r="24" fill="var(--ok)" opacity="0"/>
-
-            <!-- 扣合瞬间向外扩散的光环 -->
-            <circle class="fa-ring" cx="190" cy="150" r="30"/>
-
-            <!-- CLICK 音效文字 -->
-            <g class="fa-click">
-              <text x="260" y="145" text-anchor="middle"
-                    font-family="Helvetica" font-size="11" font-weight="900"
-                    fill="var(--ok)" letter-spacing="2">CLICK!</text>
-            </g>
-
-            <!-- 顶部两个正在降落的铆钉 -->
-            <g class="fa-rivet">
-              <circle cx="90" cy="20" r="5" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-            <g class="fa-rivet r2">
-              <circle cx="290" cy="20" r="5" fill="var(--bolt)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-
-            <!-- 金属齿纹咬合（左侧三条小齿） -->
-            <g>
-              <rect class="fa-zip-tooth" x="35" y="140" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect class="fa-zip-tooth t2" x="35" y="152" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect class="fa-zip-tooth t3" x="35" y="164" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-            <!-- 右侧三条小齿 -->
-            <g>
-              <rect class="fa-zip-tooth t4" x="331" y="140" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect class="fa-zip-tooth t5" x="331" y="152" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect class="fa-zip-tooth t4" x="331" y="164" width="14" height="10" rx="2"
-                    fill="var(--steel)" stroke="var(--ink)" stroke-width="1.5" style="animation-delay:.5s"/>
-            </g>
-
-            <!-- FASTENED 文字 -->
-            <g class="fa-text">
-              <text x="190" y="278" text-anchor="middle"
-                    font-family="Helvetica" font-size="10" font-weight="900"
-                    fill="var(--ok)" letter-spacing="3">FASTENED</text>
-              <line x1="140" y1="284" x2="240" y2="284"
-                    stroke="var(--ok)" stroke-width="1.2" opacity=".7"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/fasten.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

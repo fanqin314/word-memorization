@@ -485,6 +485,9 @@ body::before{
   .word-anim{font-size:128px;}
   .collocations{display:flex!important;flex-direction:column!important;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -536,43 +539,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">deserve</span> = 一杆天平：左边放你做的事，右边放你得到的回报。</p>
-          <p class="ic-sub">付出够了，秤杆自然平——这就叫<b>应得</b>。<br>de-（完全）+ serv（服务）：服务到位，报酬就该到位；<br>欠下的认可、惩罚、休息，都记在这本账上。</p>
+          <p class="ic-main"><span class="hl">deserve</span> = 他捧起奖杯递到她面前，篱笆外的邻里一起鼓掌——这份辛苦本来就该她得。</p>
+          <p class="ic-sub">de-（加强）+ serve（服务、尽力）→ 尽了力就该得到：应得、值得。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280" role="img" aria-label="天平左盘是付出，右盘是回报，摆动后归于水平">
-            <circle class="ds-glow" cx="170" cy="150" r="112"/>
-            <!-- 底座与立柱 -->
-            <line class="ds-metal" x1="112" y1="252" x2="228" y2="252"/>
-            <line class="ds-metal" x1="170" y1="250" x2="170" y2="64"/>
-            <circle class="ds-base" cx="170" cy="63" r="5.5"/>
-            <!-- 指针 -->
-            <g class="ds-needle">
-              <line class="ds-metal" x1="170" y1="68" x2="170" y2="104"/>
-              <path class="ds-base" d="M170 112 l-6 -11 h12 z"/>
-            </g>
-            <!-- 横梁与两盘：一次性摆平 -->
-            <g class="ds-beam">
-              <line class="ds-metal" x1="62" y1="74" x2="278" y2="74"/>
-              <circle class="ds-base" cx="62" cy="74" r="3.4"/>
-              <circle class="ds-base" cx="278" cy="74" r="3.4"/>
-            </g>
-            <g class="ds-pan-l">
-              <line class="ds-metal-thin" x1="62" y1="76" x2="46" y2="150"/>
-              <line class="ds-metal-thin" x1="62" y1="76" x2="78" y2="150"/>
-              <path class="ds-pan" d="M36 148 h52 q-6 26 -26 26 q-20 0 -26 -26 z"/>
-              <text class="ds-lab" x="62" y="200" text-anchor="middle">deed</text>
-              <text class="ds-lab-cn" x="62" y="218" text-anchor="middle">付出</text>
-            </g>
-            <g class="ds-pan-r">
-              <line class="ds-metal-thin" x1="278" y1="76" x2="262" y2="150"/>
-              <line class="ds-metal-thin" x1="278" y1="76" x2="294" y2="150"/>
-              <path class="ds-pan" d="M252 148 h52 q-6 26 -26 26 q-20 0 -26 -26 z"/>
-              <text class="ds-lab" x="278" y="200" text-anchor="middle">reward</text>
-              <text class="ds-lab-cn" x="278" y="218" text-anchor="middle">回报</text>
-            </g>
-            <line class="ds-metal-thin" x1="96" y1="238" x2="244" y2="238" opacity=".35"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/deserve.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

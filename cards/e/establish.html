@@ -678,6 +678,9 @@ body::before{
   .word-anim{font-size:118px;}
   .section-title .num{width:30px!important;height:30px!important;font-size:15px!important;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -745,22 +748,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">establish</span> = 三根柱子稳稳立起，横梁压住，再盖上一枚红章。</p>
-          <p class="ic-sub">柱子 = stabl（站立、稳固）；横梁搭好，结构才算立住。<br>所以 establish 的宾语常是 <b>制度、关系、事实、声誉</b>——要经得起时间。<br>章一盖上，就是"已经确立、有据可查"。</p>
+          <p class="ic-main"><span class="hl">establish</span> = 两扇橙门一起推开，人们陆续走进这间刚建好的社区空间。</p>
+          <p class="ic-sub">e-（出）+ stabl（站立）+ -ish → 让某样东西稳稳站住：建立、创办、确立。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 320 300" role="img" aria-label="三根立柱升起、横梁落下，最后盖上红章">
-            <rect class="es-floor" x="26" y="246" width="268" height="9" rx="1"/>
-            <rect class="es-pillar es-p1" x="72" y="140" width="34" height="106"/>
-            <rect class="es-pillar es-p2" x="143" y="140" width="34" height="106"/>
-            <rect class="es-pillar es-p3" x="214" y="140" width="34" height="106"/>
-            <rect class="es-beam" x="52" y="118" width="216" height="22"/>
-            <g class="es-seal-img">
-              <circle cx="160" cy="212" r="36" fill="rgba(168,50,42,.10)" stroke="rgba(168,50,42,.34)" stroke-width="2"/>
-              <circle cx="160" cy="212" r="27" fill="none" stroke="#A8322A" stroke-width="3"/>
-              <polygon points="160,197 164.4,208.9 177.1,208.9 166.8,216.5 170.6,228.7 160,221 149.4,228.7 153.2,216.5 142.9,208.9 155.6,208.9" fill="#A8322A"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/establish.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

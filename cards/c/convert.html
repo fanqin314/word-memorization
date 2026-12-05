@@ -357,6 +357,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-morph,.hero-spin,.page-transforms,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="convert">
@@ -442,59 +445,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">convert</span> = 一个东西<strong>转到另一个形态</strong>。
-          </p>
-          <p class="ic-sub">
-            仓库 → 改造成画廊；太阳能 → 转换成电能；美元 → 兑换成欧元；异教徒 → 皈依成信徒。<br>
-            "转向"的核心 → 从一种形态到另一种形态。
-          </p>
+          <p class="ic-main"><span class="hl">convert</span> = 他把沙发推车推进刚腾空的房间，她正抬手挂窗帘——旧屋正在被改成新家。</p>
+          <p class="ic-sub">con-（完全）+ vert（转）→ 整个转过来：改变、转换；把房子转作别的用途：改造。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 320 240">
-            <defs>
-              <radialGradient id="convertGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#F0A93C" stop-opacity=".55"/>
-                <stop offset="60%" stop-color="#F0A93C" stop-opacity=".15"/>
-                <stop offset="100%" stop-color="#F0A93C" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <circle class="cv-glow" cx="160" cy="120" r="90" fill="url(#convertGlow)"/>
-
-            <circle class="cv-orbit" cx="160" cy="120" r="80"
-                    fill="none" stroke="var(--ink)" stroke-width="1.5"
-                    stroke-dasharray="4 8" opacity=".35"/>
-
-            <g class="cv-particles">
-              <circle cx="160" cy="40"  r="6" fill="var(--teal)"  stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="240" cy="120" r="6" fill="var(--amber)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="160" cy="200" r="6" fill="var(--coral)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="80"  cy="120" r="6" fill="var(--deep)"  stroke="var(--ink)" stroke-width="2.5"/>
-            </g>
-
-            <path class="cv-arrow" d="M 128 46 A 60 60 0 0 1 192 46"
-                  fill="none" stroke="var(--amber)" stroke-width="2.5"
-                  stroke-dasharray="6 6" stroke-linecap="round"/>
-            <polygon class="cv-arrow-head" points="190,42 198,46 190,50"
-                     fill="var(--amber)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <rect class="cv-square" x="120" y="80" width="80" height="80" rx="4"
-                  fill="var(--deep)" stroke="var(--ink)" stroke-width="3"/>
-
-            <circle class="cv-circle" cx="160" cy="120" r="40"
-                    fill="var(--amber)" stroke="var(--ink)" stroke-width="3"/>
-
-            <text class="cv-text-a" x="160" y="127" text-anchor="middle"
-                  font-family="Georgia" font-size="20" font-weight="bold"
-                  fill="var(--paper)" pointer-events="none">A</text>
-
-            <text class="cv-text-b" x="160" y="127" text-anchor="middle"
-                  font-family="Georgia" font-size="20" font-weight="bold"
-                  fill="var(--ink)" pointer-events="none">B</text>
-
-            <circle class="cv-core" cx="160" cy="120" r="6" fill="#FFFFFF"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/convert.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

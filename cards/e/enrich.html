@@ -481,6 +481,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-ink,.hero-drips,.hero-ripples,.hero-palette,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="enrich">
@@ -589,102 +592,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">enrich</span> = 一罐清水，<strong>滴入几滴彩色墨水</strong>，整罐水被染成浓郁丰富的色彩。
-          </p>
-          <p class="ic-sub">
-            丰富生活 → enrich one's life；<br>
-            充实知识 → enrich one's knowledge；<br>
-            增加营养 → enriched flour（营养强化面粉）；<br>
-            使富裕 → enrich a nation。<br>
-            核心：<b>"往原有的事物里加入更多内容，让它更丰盛"</b>——比 enrich 更高一层的丰富。
-          </p>
+          <p class="ic-main"><span class="hl">enrich</span> = 她把小兔、小鹿和一条小溪一样样摆进泥板里，这块小地方越来越热闹。</p>
+          <p class="ic-sub">en-（使）+ rich（富）→ 使更丰富：充实、使富裕；给食物加营养也叫 enrich。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="erLiquidGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#F5B93F" stop-opacity=".7"/>
-                <stop offset="50%" stop-color="#D94F70" stop-opacity=".55"/>
-                <stop offset="100%" stop-color="#3DB5A0" stop-opacity=".8"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 罐子主体（透明玻璃） -->
-            <path class="er-jar" d="M 60 90 L 60 245 Q 60 280 190 280 Q 320 280 320 245 L 320 90"/>
-            <!-- 罐口 -->
-            <rect x="50" y="78" width="280" height="14" rx="4" fill="none"
-                  stroke="var(--cream)" stroke-width="3"/>
-            <!-- 玻璃高光 -->
-            <path class="er-jar-shine" d="M 75 100 Q 75 240 90 265" stroke="var(--cream)" stroke-width="2"/>
-
-            <!-- 液体填充（clip 到罐内区域） -->
-            <clipPath id="jarClip">
-              <path d="M 62 92 L 62 245 Q 62 278 190 278 Q 318 278 318 245 L 318 92 Z"/>
-            </clipPath>
-
-            <g clip-path="url(#jarClip)">
-              <!-- 主液体 -->
-              <rect class="er-liquid" x="62" y="130" width="256" height="150" fill="url(#erLiquidGrad)" opacity=".15"/>
-
-              <!-- 漂浮的墨云 -->
-              <g class="er-cloud c1">
-                <ellipse cx="130" cy="200" rx="42" ry="22" fill="var(--amber)" opacity=".6"/>
-              </g>
-              <g class="er-cloud c2">
-                <ellipse cx="250" cy="220" rx="45" ry="18" fill="var(--rose)" opacity=".6"/>
-              </g>
-              <g class="er-cloud c3">
-                <ellipse cx="180" cy="245" rx="35" ry="15" fill="var(--teal)" opacity=".55"/>
-              </g>
-              <g class="er-cloud c4">
-                <ellipse cx="265" cy="180" rx="28" ry="12" fill="var(--violet)" opacity=".55"/>
-              </g>
-
-              <!-- 底部沉淀的彩色层（富足堆积） -->
-              <rect class="er-settled" x="62" y="255" width="256" height="25"
-                    fill="var(--amber)" opacity=".5"/>
-              <rect class="er-settled" x="62" y="268" width="256" height="12"
-                    fill="var(--rose)" opacity=".6" style="animation-delay:.4s"/>
-
-              <!-- 金色颗粒悬浮 -->
-              <circle class="er-grain" cx="100" cy="190" r="2.5" fill="var(--amber)"/>
-              <circle class="er-grain g2" cx="160" cy="210" r="2" fill="var(--amber)"/>
-              <circle class="er-grain g3" cx="220" cy="240" r="2.5" fill="var(--amber)"/>
-              <circle class="er-grain g4" cx="280" cy="200" r="2" fill="var(--amber)"/>
-            </g>
-
-            <!-- 水面（不 clip，单独画在顶部） -->
-            <ellipse class="er-surface" cx="190" cy="130" rx="128" ry="8"
-                     fill="none" stroke="var(--cream)" stroke-width="2"/>
-            <ellipse cx="190" cy="130" rx="128" ry="8"
-                     fill="var(--amber)" opacity=".1"/>
-
-            <!-- 从顶部滴入的三滴墨水 -->
-            <g class="er-drop d1">
-              <ellipse cx="120" cy="60" rx="5" ry="8" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-            <g class="er-drop d2">
-              <ellipse cx="200" cy="60" rx="5" ry="8" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-            <g class="er-drop d3">
-              <ellipse cx="270" cy="60" rx="5" ry="8" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 水面涟漪（墨滴落下时） -->
-            <ellipse class="er-ripple r1" cx="120" cy="130" rx="24" ry="5" stroke="var(--amber)"/>
-            <ellipse class="er-ripple r2" cx="200" cy="130" rx="24" ry="5" stroke="var(--rose)"/>
-            <ellipse class="er-ripple r3" cx="270" cy="130" rx="24" ry="5" stroke="var(--teal)"/>
-
-            <!-- ENRICHED 文字 -->
-            <g class="er-text">
-              <text x="190" y="42" text-anchor="middle"
-                    font-family="Helvetica" font-size="10" font-weight="900"
-                    fill="var(--amber)" letter-spacing="3">ENRICHED</text>
-              <line x1="145" y1="48" x2="235" y2="48"
-                    stroke="var(--amber)" stroke-width="1" opacity=".6"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/enrich.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

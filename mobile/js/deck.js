@@ -620,8 +620,10 @@ function renderCard(plainInner){
   const pal = paletteOf(w.word);
   if(appEl && pal.accent) appEl.style.setProperty('--ac', pal.accent);
   host.innerHTML = cardHtml(w, plainInner);
-  /* 意象按首字母异步取；到了就就地补，没到也不影响首屏 */
-  ensureArt(w.word).then(() => fillArt(w.word));
+  /* 意象按首字母异步取；到了就就地补，没到也不影响首屏。
+     已有插画的词直接就地补，不再去拉那一片 SVG 分片（首字母 a 已经没有分片了） */
+  if(ART_IMG.has(w.word)) fillArt(w.word);
+  else ensureArt(w.word).then(() => fillArt(w.word));
   preloadAudio(w.word);
   preloadAudio(queue[pos + 1] && queue[pos + 1].word);
 }
