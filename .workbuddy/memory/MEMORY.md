@@ -10,6 +10,21 @@
 - **生成器现状**：`_hero.css` 里 `.letter` 统一用 `mtLetter`，`.letter:nth-child(n)` 固定 .05/.13/.21… 递增——这是「没独特感」的根因。
 - **执行**：以后新建/重做卡片时，在 `cards/_gen/heroes/<word>.js` 的 css 段里覆盖 `.word-anim .letter` 与 `.lN`，写该词专属的关键帧和逐字母配色/节奏（如同现在覆盖眉头一样）。已有 28 张优化过的卡不返工，用户明确说「之前没做的就不用改了，以后注意就行」。
 
+### 眉头改用轻量档 hero-kit（2026-12-05 用户明确要求，优先于上一条的手绘部分）
+- **用户原话**：「眉头以后做得简单点吧，感觉工作量比以前做意象还要多」。意象改成贴图后，眉头 40 行手绘 SVG 成了唯一重活，必须简化。
+- **做法**：`cards/_gen/hero-kit.js` —— 一张卡 8 行：
+  ```js
+  const { hero } = require('../hero-kit');
+  module.exports = hero({ word:'x', art:'horizon', letters:{ preset:'drop', colors:[...] } });
+  ```
+  - 8 个构型：`horizon`（默认，地平线+低丘）/`hills`/`ripple`/`arch`/`ribbon`/`beam`/`grid`/`frame`，全部内置，天然避开胶囊安全区。
+  - 8 个字母动效原型：`rise`/`drop`/`type`/`pop`/`slide`/`stamp`/`tilt`/`fade`；keyframes 名带词前缀（`k`+word前3字母），逐字母 delay/配色仍可自定义 —— **「每词独特」收窄为：字母动效的配色与节奏保持专属，画面图案用构型库，不再每词手绘**。
+  - 输出 CSS 约 25 行 / 1.7KB（原来手写 60~92 行）。
+- **颜色铁律**：构型的线/淡填充一律 `currentColor`（继承 `--hero-ink`），这样深底主题（wine/neon/radio）自动米白、浅底（puzzle/seal/swiss）自动深墨，不用逐主题调。**`--cb-accent` 在深红底（wine）上等于隐形**，只能当面积块，不能画细线/角标——已在 ribbon/frame 上踩过一次。
+- **mirror 固定 false**：构型本身横贯全宽，不需要 build.js 的镜像复制，也不再逐词判断镜像。build.js 未改动，靠 hero() 返回 `mirror:false` 生效。
+- 存量 30 多张手绘眉头不返工；只有词义画面感强到构型表达不了时才手写全 SVG。说明写在 `cards/_gen/heroes/README.md`。
+- 演示页工具：`.tmp/gen-kit-demo.js`（跑完即删），一次性把 8 个构型渲成真实 hero 截图对比。
+
 ### 眉头通用规范（已固化到生成器，见 build.js / heroes/*.js）
 - 单词统一居中（`align:center`），去掉大字水印（`watermark`）。
 - **镜像对称不是默认，必须按词义判断（2026-12-04 用户明确纠正）**：用户先要「图案铺满/对称」，但又指出「不能不论适合不适合都对称」。分两类：
