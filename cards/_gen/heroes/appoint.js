@@ -42,7 +42,6 @@ module.exports = {
           <path d="M58 146v-18M158 146v-18"/>
         </g>
         <path class="ap-chair seat" d="M76 132h60v14H76z"/>
-        <path class="ap-pad" d="M86 114h40v16H86z"/>
         <circle class="ap-halo" cx="108" cy="94" r="35"/>
         <g class="ap-man">
           <circle cx="772" cy="84" r="13"/>

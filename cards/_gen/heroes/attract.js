@@ -42,8 +42,15 @@ module.exports = {
         <path class="at-stem" d="M62 168q-16-8-20-24"/>
         <path class="at-leaf" d="M36 146q14-10 22 2-12 10-22-2z"/>
         <path class="at-leaf" d="M78 158q16-8 24 4-14 9-24-4z"/>
-        <g class="at-bloom"><circle cx="96" cy="92" r="14"/><circle cx="82" cy="104" r="9"/><circle cx="110" cy="104" r="9"/><circle cx="104" cy="78" r="8"/></g>
-        <circle class="at-petal" cx="96" cy="92" r="5"/>
+        <g class="at-bloom">
+          <ellipse cx="96" cy="78" rx="7" ry="11"/>
+          <ellipse cx="110" cy="86" rx="7" ry="11" transform="rotate(60 110 86)"/>
+          <ellipse cx="108" cy="102" rx="7" ry="11" transform="rotate(120 108 102)"/>
+          <ellipse cx="96" cy="106" rx="7" ry="11"/>
+          <ellipse cx="84" cy="102" rx="7" ry="11" transform="rotate(-120 84 102)"/>
+          <ellipse cx="82" cy="86" rx="7" ry="11" transform="rotate(-60 82 86)"/>
+        </g>
+        <circle class="at-petal" cx="96" cy="92" r="6.5"/>
         <g class="at-bud"><circle cx="140" cy="128" r="7"/><circle cx="156" cy="112" r="5"/></g>
         <path class="at-path" d="M196 108q50 24 96 4"/>
         <g transform="translate(214 74)"><g class="at-bfly">

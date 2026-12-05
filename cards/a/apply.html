@@ -211,14 +211,16 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .hero-apply .apl-sheet{fill:var(--paper);fill-opacity:.2;stroke:var(--paper);stroke-width:2.2;stroke-linejoin:round;}
 .hero-apply .apl-sheet.back{fill:var(--cb-2);fill-opacity:.3;stroke:var(--cb-2);}
 .hero-apply .apl-line{fill:none;stroke:var(--paper);stroke-width:1.5;opacity:.75;}
-.hero-apply .apl-hand{fill:var(--cb-accent);fill-opacity:.22;stroke:var(--cb-accent);stroke-width:2.4;}
-.hero-apply .apl-finger{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;}
-.hero-apply .apl-cuff{fill:none;stroke:var(--cb-3);stroke-width:3;stroke-linecap:round;}
+.hero-apply .apl-form{fill:var(--cb-accent);fill-opacity:.1;stroke:var(--cb-accent);stroke-width:2.2;}
+.hero-apply .apl-sign{fill:none;stroke:var(--cb-accent);stroke-width:1.6;stroke-dasharray:4 5;opacity:.7;}
+.hero-apply .apl-pen{fill:var(--cb-3);fill-opacity:.85;stroke:var(--cb-3);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:100% 0%;animation:aplPen 3.4s ease-in-out infinite;}
+.hero-apply .apl-pen circle{fill:var(--cb-3);stroke:none;}
 .hero-apply .apl-desk{fill:none;stroke:var(--cb-accent);stroke-width:2.4;opacity:.55;}
 .hero-apply .apl-wing{fill:none;stroke:var(--cb-2);stroke-width:1.8;stroke-dasharray:6 9;opacity:.6;animation:aplFly 3.4s linear infinite;}
 .hero-apply .apl-wave{fill:none;stroke:var(--cb-accent);stroke-width:1.6;opacity:.3;animation:aplWave 6s linear infinite;}
 @keyframes aplFly{to{stroke-dashoffset:-60;}}
 @keyframes aplWave{to{stroke-dashoffset:-96;}}
+@keyframes aplPen{0%,100%{transform:translate(0,0);}55%{transform:translate(-4px,4px);}72%{transform:translate(0,0);}}
 /* —— 专属字母动画：从右侧推进来，像把材料一份份递到桌上 —— */
 .word-anim .letter{opacity:0;animation:aplSlide 1s cubic-bezier(.26,1.14,.48,1) forwards;}
 .word-anim .l1{animation-delay:.02s;color:var(--cb-accent);}
@@ -247,10 +249,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <g class="apl-line"><path d="M86 114h46M86 128h46M86 142h30"/></g>
         <path class="apl-wing" d="M152 132q30-14 62 0"/>
         <path class="apl-desk" d="M0 186H900"/>
-        <g class="apl-hand">
-          <ellipse cx="796" cy="160" rx="28" ry="18"/>
-          <path class="apl-finger" d="M772 148h-20M770 158h-24M774 170h-19M786 176l-13 11"/>
-          <path class="apl-cuff" d="M824 166l22 10"/>
+        <path class="apl-form" d="M676 146h104v38H676z"/>
+        <path class="apl-sign" d="M688 172h52"/>
+        <g class="apl-pen">
+          <path d="M818 118l-40 46"/>
+          <path d="M778 164l14 4-8 11z"/>
+          <circle cx="781" cy="173" r="1.8"/>
         </g>
         <path class="apl-wave" d="M0 193q45-11 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
         <g class="apl-desk" style="opacity:.2"><path d="M300 194h70M420 194h70M540 194h70M660 194h70"/></g>

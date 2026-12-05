@@ -15,6 +15,7 @@ module.exports = {
 .hero-admit .ad-ripple.b{animation-delay:-2.1s;}
 .hero-admit .ad-kid{fill:var(--cb-accent);fill-opacity:.25;stroke:var(--cb-accent);stroke-width:2.2;}
 .hero-admit .ad-arm{fill:none;stroke:var(--cb-accent);stroke-width:2.2;stroke-linecap:round;}
+.hero-admit .ad-pool2{fill:none;stroke:var(--cb-2);stroke-width:1.4;opacity:.45;}
 .hero-admit .ad-floor{fill:none;stroke:var(--cb-accent);stroke-width:1.4;opacity:.2;}
 .hero-admit .ad-drop{fill:var(--cb-2);opacity:.6;animation:adDrop 2.6s ease-in infinite;}
 @keyframes adPour{to{stroke-dashoffset:-45;}}
@@ -42,12 +43,15 @@ module.exports = {
         <path class="ad-spout" d="M110 89l9-6"/>
         <path class="ad-pour" d="M114 88q10 16 8 34"/>
         <ellipse class="ad-pool" cx="150" cy="180" rx="70" ry="10"/>
+        <ellipse class="ad-pool2" cx="150" cy="180" rx="50" ry="6.5"/>
+        <ellipse class="ad-pool2" cx="150" cy="180" rx="34" ry="4"/>
         <ellipse class="ad-ripple" cx="152" cy="180" rx="40" ry="5.5"/>
         <ellipse class="ad-ripple b" cx="152" cy="180" rx="52" ry="7"/>
         <circle class="ad-drop" cx="120" cy="128" r="2"/>
         <circle class="ad-drop" cx="132" cy="140" r="1.6" style="animation-delay:-1.1s"/>
         <g class="ad-kid">
-          <circle cx="776" cy="98" r="13"/>
+          <circle cx="776" cy="104" r="13"/>
+          <path class="ad-arm" d="M769 96q7-7 14 0"/>
           <path d="M758 186v-52q0-15 18-15t18 15v52z"/>
         </g>
         <path class="ad-arm" d="M758 128l-9 13M794 128l9 13"/>
