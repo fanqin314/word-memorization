@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -282,25 +294,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">expand</span> = 三层圆角方框由小到大一圈圈撑开，四个角还在往外顶。</p>
-          <p class="ic-sub">ex-（向外）+ pand（展开）→ 向外摊开：扩大、扩张。</p>
+          <p class="ic-main"><span class="hl">expand</span> = 面团在盆里一点点鼓起，把盖布顶出一道弧，眼看就要装不下。</p>
+          <p class="ic-sub">ex-（向外）+ pand（展开）→ 往外摊开：扩大、膨胀。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <rect x="96" y="58" width="168" height="164" rx="18" fill="none" stroke="var(--sc-line)" stroke-width="2.5" opacity=".55"/>
-          <rect x="124" y="86" width="112" height="108" rx="14" fill="none" stroke="var(--sc-line)" stroke-width="3" opacity=".8"/>
-          <rect x="152" y="114" width="56" height="52" rx="10" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <g fill="var(--cb-3)" opacity=".85">
-            <circle cx="76" cy="140" r="3.2"/><circle cx="284" cy="140" r="3.2"/>
-          </g>
-          <g fill="none" stroke="var(--cb-accent)" stroke-width="3.5" stroke-linecap="round">
-            <path d="M90 52l-18-18M72 34h13M72 34v13"/>
-            <path d="M270 52l18-18M288 34h-13M288 34v13"/>
-            <path d="M90 228l-18 18M72 246h13M72 246v-13"/>
-            <path d="M270 228l18 18M288 246h-13M288 246v-13"/>
-          </g>
-          <g class="sc-label"><rect x="160" y="15" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="30" text-anchor="middle">扩散</text></g>
-          <g class="sc-label"><rect x="160" y="243" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="180" y="258" text-anchor="middle">扩大</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/expand.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

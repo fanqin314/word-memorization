@@ -128,7 +128,10 @@ const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate'
   'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo',
   'about', 'accordingly', 'advance', 'ahead', 'anniversary', 'annual', 'approach',
   'approve', 'assume', 'astronaut', 'comprise', 'conform', 'construct', 'consume',
-  'contradict', 'contrary', 'contribute', 'controversy']);
+  'contradict', 'contrary', 'contribute', 'controversy',
+  'convert', 'convince', 'derive', 'deserve', 'develop', 'distinguish', 'distribute',
+  'diverse', 'eliminate', 'enhance', 'enlarge', 'enrich', 'establish', 'evaluate',
+  'expand', 'expose', 'facilitate', 'fasten']);
 /* AI 补画的词：和词光插画区分署名 */
 const ART_AI = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
   'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);

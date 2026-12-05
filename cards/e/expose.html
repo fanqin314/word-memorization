@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -282,30 +294,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">expose</span> = 抽屉被拉开一半，一道光柱从上面罩住里面竖起的东西，光柱外一片暗。</p>
+          <p class="ic-main"><span class="hl">expose</span> = 正午太阳下她撑着伞，仍把手掌伸到光里，晒得发烫也不收回。</p>
           <p class="ic-sub">ex-（向外）+ pos（放）→ 把东西向外摆到明处：暴露、揭露，也指让人直接接触到。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <rect x="186" y="92" width="120" height="104" rx="8" fill="rgba(251,246,236,.06)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect x="194" y="100" width="104" height="88" fill="var(--ink)" opacity=".16"/>
-          <rect x="98" y="138" width="126" height="54" rx="6" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <rect x="106" y="146" width="110" height="38" fill="var(--ink)" opacity=".14"/>
-          <rect x="86" y="130" width="16" height="70" rx="5" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <path d="M94 156v18" stroke="var(--sc-line)" stroke-width="3" stroke-linecap="round"/>
-          <path d="M150 34H198L238 186H112Z" fill="var(--cb-accent-soft)" opacity=".4"/>
-          <path d="M150 34L112 186M198 34L238 186" fill="none" stroke="var(--cb-accent)" stroke-width="2" stroke-dasharray="8 7" opacity=".7"/>
-          <rect x="148" y="20" width="52" height="14" rx="7" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <g class="sc-pop">
-            <rect x="146" y="88" width="30" height="86" rx="12" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-            <path d="M146 114h30" stroke="var(--cb-accent)" stroke-width="2.5"/>
-            <circle cx="154" cy="100" r="3" fill="var(--ink)" opacity=".3"/>
-          </g>
-          <rect x="106" y="146" width="14" height="38" fill="var(--ink)" opacity=".18"/>
-          <path class="sc-link" d="M100 64L134 96"/>
-          <g class="sc-label"><rect x="41" y="41" width="62" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="72" y="56" text-anchor="middle">摆到明处</text></g>
-          <path class="sc-link" d="M272 224L244 196"/>
-          <g class="sc-label"><rect x="262.5" y="225" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="288" y="240" text-anchor="middle">藏不住</text></g></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/expose.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
