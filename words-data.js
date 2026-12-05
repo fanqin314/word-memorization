@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:03:30",
+    "generated":  "2026-12-05 21:04:48",
     "words":  [
                   {
                       "word":  "abandon",
@@ -3354,6 +3354,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "finally",
+                      "gloss":  "终于 · 最后 | 最后一点（列举）",
+                      "ipa":  "/ˈfaɪnəli/",
+                      "pos":  "adv.",
+                      "file":  "cards/f/finally.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 finis（终点、界限）+ -al + -ly（拉丁 finis＝终点、边界 → finalis（终点的）→ final，加 -ly 成 finally＝在终点处） → \"走到尽头那一步 → 终于、最后；列举时放句首，等于「最后还有一点」\" → 终于",
+                      "scene":  "finally = 山脊尽头，登山者背着包站上最后一块岩顶，双臂张开，脚下是层层退远的山谷和湖，太阳正压在山后——走了很久，终于到了。",
+                      "q":  [
+                                {
+                                    "q":  "After two hours of walking, we \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e reached the top.",
+                                    "a":  "inally",
+                                    "h":  "副词：终于"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eF\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, I want to thank my parents.",
+                                    "a":  "inally",
+                                    "h":  "句首：最后一点"
+                                },
+                                {
+                                    "q":  "She has \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e finished her report.",
+                                    "a":  "inally",
+                                    "h":  "副词：终于（配完成时）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e decision was made last week.",
+                                    "a":  "inal",
+                                    "h":  "形容词：最终的"
+                                },
+                                {
+                                    "q":  "We need to \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the plan before Friday.",
+                                    "a":  "inalize",
+                                    "h":  "动词：最终确定"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "flexible",
                       "gloss":  "灵活的 · 可弯曲的 · 有弹性的",
                       "ipa":  "/ˈfleksəbl/",
@@ -5255,6 +5294,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "relationship",
+                      "gloss":  "关系 · 联系 | 亲属关系",
+                      "ipa":  "/rɪˈleɪʃnʃɪp/",
+                      "pos":  "n.",
+                      "file":  "cards/r/relationship.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "re-（回）+ late（带、运）+ -ion + -ship（状态）（拉丁 relatus＝被带回的，relate＝把两件事连回一起；-ship 表状态，relationship＝彼此连着的状态） → \"两条线被拉回绑在一处 → 关系、联系；加了 -ship 就成可数的「一段关系」\" → 关系",
+                      "scene":  "relationship = 窗边沙发上，母女俩靠在一起，母亲的手搭在女儿肩上，女儿的头偏过去靠住，茶几上摊着相册，猫在扶手上睡着——两个人之间那条看不见的线。",
+                      "q":  [
+                                {
+                                    "q":  "The study looks at the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e between diet and health.",
+                                    "a":  "elationship",
+                                    "h":  "名词：关系"
+                                },
+                                {
+                                    "q":  "She has a close \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with her grandmother.",
+                                    "a":  "elationship",
+                                    "h":  "名词：亲密关系"
+                                },
+                                {
+                                    "q":  "The two countries broke off diplomatic \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s.",
+                                    "a":  "elation",
+                                    "h":  "名词复数：国家间关系"
+                                },
+                                {
+                                    "q":  "These two problems are closely \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to each other.",
+                                    "a":  "elated",
+                                    "h":  "形容词：相关的"
+                                },
+                                {
+                                    "q":  "Prices here are \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ly low.",
+                                    "a":  "elative",
+                                    "h":  "副词：相对地（relatively）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "reunite",
                       "gloss":  "重聚 · 重逢 · 再度联合",
                       "ipa":  "/ˌriːjuˈnaɪt/",
@@ -5801,6 +5879,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "tax",
+                      "gloss":  "税 · 税款 | 征税 | 使负担沉重",
+                      "ipa":  "/tæks/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/t/tax.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 taxare（估量、责难）（拉丁 taxare＝反复触碰、估价 → 中世纪拉丁 taxa＝被评定的数额 → 古法语 taxer → 英语 tax） → \"先由官府估出该交多少 → 税；引申为「被强加的重负」：体力、耐心被抽走\" → 税",
+                      "scene":  "tax = 村口广场上，一口大陶缸摆在正中，农妇把一捧谷物倒进去，赶车人和面包师也各捧一把排着队，缸后的教堂、学校和远处的巴士都等着这份公粮——大家凑出来的那一份。",
+                      "q":  [
+                                {
+                                    "q":  "The government has promised to cut income \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ax",
+                                    "h":  "名词：所得税"
+                                },
+                                {
+                                    "q":  "There is a heavy \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on imported cars.",
+                                    "a":  "ax",
+                                    "h":  "名词：配 on"
+                                },
+                                {
+                                    "q":  "Every \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e should know where the money goes.",
+                                    "a":  "axpayer",
+                                    "h":  "名词：纳税人"
+                                },
+                                {
+                                    "q":  "The long journey \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed the children\u0027s patience.",
+                                    "a":  "ax",
+                                    "h":  "动词：耗费（taxed）"
+                                },
+                                {
+                                    "q":  "These goods are \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e -free in the airport shop.",
+                                    "a":  "ax",
+                                    "h":  "形容词：免税的"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "tight",
                       "gloss":  "紧的 · 紧绷 · 紧身 · 严格",
                       "ipa":  "/taɪt/",
@@ -6108,6 +6225,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "value",
+                      "gloss":  "价值 · 价格 | 重视 · 估价",
+                      "ipa":  "/ˈvæljuː/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/v/value.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 valere（有价值、强健）（拉丁 valere＝有力、值得 → valere 的现在分词 valens → 古法语 value → 英语 value） → \"称得上有分量 → 值多少：价值；心里掂量出分量 → 重视；同源的 valid、prevail 都带「有力」的意思\" → 价值",
+                      "scene":  "value = 面包师俯在天平前，用镊子往一端夹一小块黄油，另一端压着一堆金币，眼睛盯着指针，柜台上还排着刚称好的小包——一块东西值多少，得称过才算。",
+                      "q":  [
+                                {
+                                    "q":  "Your help has been \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to us.",
+                                    "a":  "nvaluable",
+                                    "h":  "形容词：极宝贵的"
+                                },
+                                {
+                                    "q":  "The ring was \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e d at ten thousand dollars.",
+                                    "a":  "alue",
+                                    "h":  "动词：估价（valued at）"
+                                },
+                                {
+                                    "q":  "This course is good \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for money.",
+                                    "a":  "alue",
+                                    "h":  "名词：物有所值"
+                                },
+                                {
+                                    "q":  "We must \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e our limited water supply.",
+                                    "a":  "alue",
+                                    "h":  "动词：珍惜"
+                                },
+                                {
+                                    "q":  "The teacher \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e d each student\u0027s work fairly.",
+                                    "a":  "valuate",
+                                    "h":  "动词：评估（evaluated）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "versatile",
                       "gloss":  "多才多艺的 · 多用途的 · 适应性强的",
                       "ipa":  "/ˈvɜːsətaɪl/",
@@ -6143,6 +6299,45 @@ window.WORDS_DATA = {
                                     "q":  "His \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as a teacher and writer opened many doors.",
                                     "a":  "ersatility",
                                     "h":  "名词：多面手能力"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "view",
+                      "gloss":  "景色 · 视野 | 看法 · 观点 | 观看",
+                      "ipa":  "/vjuː/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/v/view.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 videre（看）→ vista / view（拉丁 videre＝看见，过去分词 visus → 古法语 veue（看见、视线）→ 英语 view） → \"眼睛看到的那一片 → 景色、视野；再引申为「心里看到的样子」：看法、观点\" → 景色",
+                      "scene":  "view = 两个人俯身在沙盘上方，一个用指节敲着河道，一个捏起一小片绿地换个位置，头顶各浮着一个想象中的景象——同一片地形，两个人看到的不一样。",
+                      "q":  [
+                                {
+                                    "q":  "From my \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, the price is too high.",
+                                    "a":  "iew",
+                                    "h":  "名词：看法"
+                                },
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e him as a fair judge.",
+                                    "a":  "iew",
+                                    "h":  "动词：把……看作"
+                                },
+                                {
+                                    "q":  "The window offers a clear \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the lake.",
+                                    "a":  "iew",
+                                    "h":  "名词：景色"
+                                },
+                                {
+                                    "q":  "We should respect other people\u0027s \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s.",
+                                    "a":  "iew",
+                                    "h":  "名词复数：观点"
+                                },
+                                {
+                                    "q":  "The film has had good \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s online.",
+                                    "a":  "eview",
+                                    "h":  "名词：评论（同族）"
                                 }
                             ]
                   },
@@ -6494,6 +6689,7 @@ window.WORDS_DATA = {
                 "facilitate":  ".card.m1[data-word=\"facilitate\"]{--mst-ink:#18241D;--mst-accent:#3E8A6E;--mst-paper:#EFF3F0;--mst-hero:radial-gradient(circle,rgba(62,138,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#EFF3F0);}",
                 "fall":  ".card.m1[data-word=\"fall\"]{--mst-ink:#1D1912;--mst-accent:#A8493A;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(circle,rgba(168,73,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E6);}",
                 "fasten":  ".card.m1[data-word=\"fasten\"]{--mst-ink:#0A1220;--mst-accent:#141C2E;--mst-paper:#F1EFEA;--mst-hero:#F1EFEA;--mst-band:repeating-linear-gradient(90deg, #F08A24 0 22px, transparent 22px 24px, #F5C042 24px 46px, transparent 46px 48px, #8A98AD 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
+                "finally":  ".card.m1[data-word=\"finally\"]{--mst-ink:#F2EEE4;--mst-accent:#D9A05B;--mst-paper:#1D2226;--mst-hero:#1D2226;}",
                 "flexible":  ".card.m1[data-word=\"flexible\"]{--mst-ink:#222B20;--mst-accent:#5C7D4A;--mst-paper:#EEF1E9;--mst-hero:repeating-linear-gradient(180deg,rgba(92,125,74,0.07) 0 1px,transparent 1px 22px),#EEF1E9);}",
                 "force":  ".card.m1[data-word=\"force\"]{--mst-ink:#1B1813;--mst-accent:#A8623A;--mst-paper:#F5F1E7;--mst-hero:#F5F1E7;}",
                 "form":  ".card.m1[data-word=\"form\"]{--mst-ink:#24201B;--mst-accent:#C97B4A;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg, #F4E3D4 0%, #EDD3BE 45%, #E2C2A6 100%);--mst-band:repeating-linear-gradient(90deg, #C97B4A 0 22px, transparent 22px 24px, #7E8E9B 24px 46px, transparent 46px 48px, #7A8B5C 48px 70px, transparent 70px 72px, #C97B4A 72px 94px, transparent 94px 96px);}",
@@ -6543,6 +6739,7 @@ window.WORDS_DATA = {
                 "reduce":  ".card.m1[data-word=\"reduce\"]{--mst-ink:#262423;--mst-accent:#B5533C;--mst-paper:#F5EDE8;--mst-hero:#F5EDE8;}",
                 "reflect":  ".card.m1[data-word=\"reflect\"]{--mst-ink:#232030;--mst-accent:#6A5C86;--mst-paper:#F0EEF3;--mst-hero:repeating-linear-gradient(180deg,rgba(106,92,134,0.07) 0 1px,transparent 1px 22px),#F0EEF3);}",
                 "reform":  ".card.m1[data-word=\"reform\"]{--mst-ink:#1A1610;--mst-accent:#A8452F;--mst-paper:#F4EEE2;--mst-hero:linear-gradient(180deg, #F6E6CE 0%, #EFD9BC 40%, #E2C9A5 100%);--mst-band:repeating-linear-gradient(90deg, #A8452F 0 22px, transparent 22px 24px, #D98A24 24px 46px, transparent 46px 48px, #2E8B7F 48px 70px, transparent 70px 72px, #3E4E66 72px 94px, transparent 94px 96px);}",
+                "relationship":  ".card.m1[data-word=\"relationship\"]{--mst-ink:#1C1917;--mst-accent:#8E5A6B;--mst-paper:#FAF3E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(142,90,107,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(142,90,107,0.06) 0%,transparent 72%),#FAF3E7);}",
                 "reunite":  ".card.m1[data-word=\"reunite\"]{--mst-ink:#2A1F1A;--mst-accent:#E05C6E;--mst-paper:#FCF6EE;--mst-hero:linear-gradient(180deg, #FFFCF5 0%, #FBE9EC 45%, #FCF6EE 100%);--mst-band:repeating-linear-gradient(90deg, #E05C6E 0 22px, transparent 22px 24px, #E9A93C 24px 46px, transparent 46px 48px, #5D8BD9 48px 70px, transparent 70px 72px, #3FA599 72px 94px, transparent 94px 96px);}",
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
@@ -6557,6 +6754,7 @@ window.WORDS_DATA = {
                 "suspend":  ".card.m1[data-word=\"suspend\"]{--mst-ink:#171B21;--mst-accent:#3C5578;--mst-paper:#F3F2EC;--mst-hero:repeating-linear-gradient(0deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(60,85,120,0.05) 0 1px,transparent 1px 26px),linear-gradient(104deg,#F3F2EC 0 62%,rgba(60,85,120,0.2) 62% 100%));}",
                 "sustain":  ".card.m1[data-word=\"sustain\"]{--mst-ink:#1F1D18;--mst-accent:#7A8B7E;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,139,126,0.05) 0 1px,transparent 1px 26px),#F5F1E7);}",
                 "system":  ".card.m1[data-word=\"system\"]{--mst-ink:#1C1A16;--mst-accent:#A0522D;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(160,82,45,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
+                "tax":  ".card.m1[data-word=\"tax\"]{--mst-ink:#1B1815;--mst-accent:#9A5B33;--mst-paper:#FBF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,51,0.05) 0 2px,transparent 2px 12px),#FBF4E8);}",
                 "tight":  ".card.m1[data-word=\"tight\"]{--mst-ink:#0E0A14;--mst-accent:#1A1024;--mst-paper:#F2EEE6;--mst-hero:#F2EEE6;--mst-band:repeating-linear-gradient(90deg, #E53935 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #7A8AA0 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "transfer":  ".card.m1[data-word=\"transfer\"]{--mst-ink:#1A1E20;--mst-accent:#C8763E;--mst-paper:#F2F1EC;--mst-hero:repeating-linear-gradient(180deg,rgba(200,118,62,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F2F1EC 0 62%,rgba(200,118,62,0.2) 62% 100%));}",
                 "ubiquitous":  ".card.m1[data-word=\"ubiquitous\"]{--mst-ink:#0F181C;--mst-accent:#55A9A3;--mst-paper:#EEF1F2;--mst-hero:#EEF1F2;}",
@@ -6565,7 +6763,9 @@ window.WORDS_DATA = {
                 "unify":  ".card.m1[data-word=\"unify\"]{--mst-ink:#1C1F1B;--mst-accent:#A8792C;--mst-paper:#F4F1E7;--mst-hero:radial-gradient(circle,rgba(168,121,44,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F1E7 0 62%,rgba(168,121,44,0.2) 62% 100%));}",
                 "union":  ".card.m1[data-word=\"union\"]{--mst-ink:#1F1B16;--mst-accent:#E8B33C;--mst-paper:#FAF3E4;--mst-hero:radial-gradient(ellipse at 50% 100%, rgba(232,179,60,.22) 0%, #FCF7EA 60%);--mst-band:repeating-linear-gradient(90deg, #E8B33C 0 22px, transparent 22px 24px, #C9524A 24px 46px, transparent 46px 48px, #6B8E5A 48px 70px, transparent 70px 72px, #4A6B8A 72px 94px, transparent 94px 96px);}",
                 "unite":  ".card.m1[data-word=\"unite\"]{--mst-ink:#2B1A15;--mst-accent:#E85D4A;--mst-paper:#FAF3E8;--mst-hero:radial-gradient(ellipse at 50% 100%, rgba(232,93,74,.25) 0%, #FCF5EA 60%);--mst-band:repeating-linear-gradient(90deg, #E85D4A 0 22px, transparent 22px 24px, #F5A623 24px 46px, transparent 46px 48px, #3DB88C 48px 70px, transparent 70px 72px, #4A6CF7 72px 94px, transparent 94px 96px);}",
+                "value":  ".card.m1[data-word=\"value\"]{--mst-ink:#1B1916;--mst-accent:#8A6A2F;--mst-paper:#F9F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),#F9F2E5);}",
                 "versatile":  ".card.m1[data-word=\"versatile\"]{--mst-ink:#1C1F1C;--mst-accent:#C0392B;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(192,57,43,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
+                "view":  ".card.m1[data-word=\"view\"]{--mst-ink:#1A1B18;--mst-accent:#4A6E5A;--mst-paper:#FAF5EA;--mst-hero:repeating-linear-gradient(45deg,rgba(74,110,90,0.05) 0 2px,transparent 2px 12px),#FAF5EA);}",
                 "watertight":  ".card.m1[data-word=\"watertight\"]{--mst-ink:#06101A;--mst-accent:#0A1626;--mst-paper:#EEF2F4;--mst-hero:#EEF2F4;--mst-band:repeating-linear-gradient(90deg, #F2B233 0 22px, transparent 22px 24px, #3CB8D4 24px 46px, transparent 46px 48px, #1B5C8A 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "weave":  ".card.m1[data-word=\"weave\"]{--mst-ink:#2B2118;--mst-accent:#FAF2E0;--mst-hero:linear-gradient(180deg, #FFF8E8 0%, #FAF2E0 100%);--mst-band:repeating-linear-gradient(90deg, #B33A1F 0 24px, #E9A324 24px 48px, #1B3A5F 48px 72px, #2A7E6B 72px 96px);}",
                 "within":  ".card.m1[data-word=\"within\"]{--mst-ink:#1C1A14;--mst-accent:#A2543C;--mst-paper:#F6F3E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(162,84,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(162,84,60,0.06) 0%,transparent 72%),#F6F3E9);}",

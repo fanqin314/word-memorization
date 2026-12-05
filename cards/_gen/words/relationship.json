@@ -1,0 +1,115 @@
+{
+  "word": "relationship",
+  "ipaUK": "rɪˈleɪʃnʃɪp",
+  "ipaUS": "rɪˈleɪʃnʃɪp",
+  "pos": "n.",
+  "gloss": "关系 · 联系 | 亲属关系",
+  "skin": {
+    "name": "长椅上挨着的两个人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#FAF3E7", "paper2": "#E7D9C2",
+      "accent": "#8E5A6B", "accentSoft": "#EEDCE0",
+      "c2": "#3F6478", "c2Soft": "#D7E2E7",
+      "c3": "#7C723E", "c3Soft": "#EAE3C6",
+      "ink": "#1C1917", "deep": "#252120"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ late（带、运）+ -ion + -ship（状态）",
+    "origin": "拉丁 relatus＝被带回的，relate＝把两件事连回一起；-ship 表状态，relationship＝彼此连着的状态",
+    "sense": "两条线被拉回绑在一处 → 关系、联系；加了 -ship 就成可数的「一段关系」"
+  },
+  "family": [
+    { "pos": "v.", "w": "relate", "p": "/rɪˈleɪt/", "m": "使有联系；讲述" },
+    { "pos": "adj.", "w": "related", "p": "/rɪˈleɪtɪd/", "m": "相关的；有亲缘的" },
+    { "pos": "n.", "w": "relation", "p": "/rɪˈleɪʃn/", "m": "关系；亲属" },
+    { "pos": "n.", "w": "relationship", "p": "/rɪˈleɪʃnʃɪp/", "m": "关系；联系" },
+    { "pos": "adj.", "w": "relative", "p": "/ˈrelətɪv/", "m": "相对的；亲戚" },
+    { "pos": "adv.", "w": "relatively", "p": "/ˈrelətɪvli/", "m": "相对地" }
+  ],
+  "scene": {
+    "main": "窗边沙发上，母女俩靠在一起，母亲的手搭在女儿肩上，女儿的头偏过去靠住，茶几上摊着相册，猫在扶手上睡着——两个人之间那条看不见的线",
+    "sub": "re-（回）+ late（带）+ -ship（状态）→ 彼此连着的状态：关系",
+    "template": "dots",
+    "labels": ["那条看不见的线"]
+  },
+  "collocations": [
+    { "pattern": "a close relationship", "meaning": "亲密关系" },
+    { "pattern": "build a relationship", "meaning": "建立关系" },
+    { "pattern": "the relationship between A and B", "meaning": "A 与 B 之间的关系" },
+    { "pattern": "a working relationship", "meaning": "工作关系" },
+    { "pattern": "in a relationship", "meaning": "在恋爱中" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Researchers study the {{w}} between sleep and memory.",
+      "cn": "研究者研究睡眠与记忆之间的关系。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good teacher builds a close {{w}} with students.",
+      "cn": "好老师会和学生建立亲密关系。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They have kept a friendly {{w}} for thirty years.",
+      "cn": "他们保持了三十年的友好关系。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Money problems often damage family {{w}}s.",
+      "cn": "钱的问题常常伤害家庭关系。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「A 与 B 之间的关系」用 between，不用 of 或 with。",
+      "wrong": "the relationship of diet and health",
+      "right": "the relationship between diet and health"
+    },
+    {
+      "tip": "可数",
+      "text": "relationship 指一段具体关系时可数，泛指「关系」这一概念时也可不加冠词，但不能说 a relationships。",
+      "wrong": "They have a good relationships.",
+      "right": "They have a good relationship."
+    },
+    {
+      "tip": "relation",
+      "text": "两国、机构之间多用 relations（复数）；人与人之间多用 relationship。",
+      "wrong": "The two countries have a friendly relationship.",
+      "right": "The two countries have friendly relations."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["relationship", "（人、事物之间的）关系", "a close relationship"],
+      ["relation", "关系；亲属", "in relation to"],
+      ["relations", "（国家、机构间的）关系", "diplomatic relations"],
+      ["connection", "联系、连接（偏客观）", "a connection between two events"],
+      ["bond", "纽带、情感联结", "a strong family bond"],
+      ["relative", "亲戚；相对的", "a distant relative"]
+    ],
+    "chant": "人与人是 relationship，国家之间 relations，客观联系 connection，情感纽带 bond，亲戚 relative，相关 related。"
+  },
+  "fills": [
+    { "sentence": "The study looks at the ___ between diet and health.", "answer": "relationship", "hint": "名词：关系" },
+    { "sentence": "She has a close ___ with her grandmother.", "answer": "relationship", "hint": "名词：亲密关系" },
+    { "sentence": "The two countries broke off diplomatic ___ s.", "answer": "relation", "hint": "名词复数：国家间关系" },
+    { "sentence": "These two problems are closely ___ to each other.", "answer": "related", "hint": "形容词：相关的" },
+    { "sentence": "Prices here are ___ ly low.", "answer": "relative", "hint": "副词：相对地（relatively）" }
+  ],
+  "review": [
+    "区分 relationship 与 relations 的使用场合",
+    "记住 between A and B 的固定搭配",
+    "用 build a relationship 造句",
+    "复述长椅上母女相依的画面"
+  ],
+  "writeSample": "On the sofa by the window mother and daughter lean into each other, her hand resting on the girl's shoulder, the girl's head tipped against her, an open album on the low table and a cat asleep on the armrest—an invisible line drawn between the two."
+}

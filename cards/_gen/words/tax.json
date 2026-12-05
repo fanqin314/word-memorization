@@ -1,0 +1,115 @@
+{
+  "word": "tax",
+  "ipaUK": "tæks",
+  "ipaUS": "tæks",
+  "pos": "n. & v.",
+  "gloss": "税 · 税款 | 征税 | 使负担沉重",
+  "skin": {
+    "name": "村口那口公缸",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 116,
+    "palette": {
+      "paper": "#FBF4E8", "paper2": "#E9DAC0",
+      "accent": "#9A5B33", "accentSoft": "#F0DBC8",
+      "c2": "#42605F", "c2Soft": "#D8E4E2",
+      "c3": "#7D6A38", "c3Soft": "#ECE3C4",
+      "ink": "#1B1815", "deep": "#252016"
+    }
+  },
+  "root": {
+    "stem": "拉丁 taxare（估量、责难）",
+    "origin": "拉丁 taxare＝反复触碰、估价 → 中世纪拉丁 taxa＝被评定的数额 → 古法语 taxer → 英语 tax",
+    "sense": "先由官府估出该交多少 → 税；引申为「被强加的重负」：体力、耐心被抽走"
+  },
+  "family": [
+    { "pos": "n.", "w": "taxation", "p": "/tækˈseɪʃn/", "m": "征税；税制" },
+    { "pos": "adj.", "w": "taxable", "p": "/ˈtæksəbl/", "m": "应纳税的" },
+    { "pos": "n.", "w": "taxpayer", "p": "/ˈtækspeɪə(r)/", "m": "纳税人" },
+    { "pos": "n.", "w": "taxi", "p": "/ˈtæksi/", "m": "出租车（同源，原指计程收费）" },
+    { "pos": "n.", "w": "tax exemption", "p": "/ɪɡˈzempʃn/", "m": "免税" },
+    { "pos": "adj.", "w": "tax-free", "p": "/ˌtæks ˈfriː/", "m": "免税的" }
+  ],
+  "scene": {
+    "main": "村口广场上，一口大陶缸摆在正中，农妇把一捧谷物倒进去，赶车人和面包师也各捧一把排着队，缸后的教堂、学校和远处的巴士都等着这份公粮——大家凑出来的那一份",
+    "sub": "taxare（估价）→ 官府评定该交的那一份：税",
+    "template": "confetti",
+    "labels": ["大家凑一份"]
+  },
+  "collocations": [
+    { "pattern": "income tax", "meaning": "所得税" },
+    { "pattern": "raise taxes", "meaning": "增税" },
+    { "pattern": "tax on sth", "meaning": "对……征税" },
+    { "pattern": "tax cuts", "meaning": "减税" },
+    { "pattern": "pay taxes", "meaning": "纳税" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government plans to cut income {{w}} next year.",
+      "cn": "政府计划明年削减所得税。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Higher {{w}}s on tobacco may reduce smoking.",
+      "cn": "提高烟草税也许能减少吸烟。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Reading small print can {{w}} your patience.",
+      "cn": "读那些小字很耗耐心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The price includes {{w}} and service charge.",
+      "cn": "这个价格包含税费和服务费。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「对某物征税」用 a tax on sth，不用 a tax of sth。",
+      "wrong": "They put a new tax of sugar.",
+      "right": "They put a new tax on sugar."
+    },
+    {
+      "tip": "可数",
+      "text": "tax 指具体税种时可数，说「纳税」这一行为时不可数：pay tax。",
+      "wrong": "Everyone must pay taxes to the state.（指行为时更常说 pay tax）",
+      "right": "Everyone must pay tax on their income."
+    },
+    {
+      "tip": "动词义",
+      "text": "tax 作动词除「征税」外还有「使费力、考验」，常用于 tax one's patience / memory。",
+      "wrong": "The long wait taxed my patient.",
+      "right": "The long wait taxed my patience."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["tax", "税（政府征收）", "income tax"],
+      ["taxation", "征税制度（不可数）", "the taxation system"],
+      ["duty", "关税、税（进出口）", "customs duty"],
+      ["fee", "服务费、手续费", "an entrance fee"],
+      ["fare", "车费、票价", "bus fare"],
+      ["charge", "收费（一次具体费用）", "a service charge"]
+    ],
+    "chant": "政府收 tax，税制 taxation，进出口 duty，服务费 fee，车票钱 fare，一次收费 charge。"
+  },
+  "fills": [
+    { "sentence": "The government has promised to cut income ___.", "answer": "tax", "hint": "名词：所得税" },
+    { "sentence": "There is a heavy ___ on imported cars.", "answer": "tax", "hint": "名词：配 on" },
+    { "sentence": "Every ___ should know where the money goes.", "answer": "taxpayer", "hint": "名词：纳税人" },
+    { "sentence": "The long journey ___ ed the children's patience.", "answer": "tax", "hint": "动词：耗费（taxed）" },
+    { "sentence": "These goods are ___ -free in the airport shop.", "answer": "tax", "hint": "形容词：免税的" }
+  ],
+  "review": [
+    "记住 a tax on sth 的介词",
+    "区分 tax / duty / fee / fare",
+    "说出 tax 作动词的第二义",
+    "复述村口大缸收公粮的画面"
+  ],
+  "writeSample": "In the village square a great clay jar stands at the centre; a farmer's wife tips in a scoop of grain, a carter and a baker queue behind her each holding a handful, while the church, the school and a bus in the distance all wait on that shared portion."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "view",
+  "ipaUK": "vjuː",
+  "ipaUS": "vjuː",
+  "pos": "n. & v.",
+  "gloss": "景色 · 视野 | 看法 · 观点 | 观看",
+  "skin": {
+    "name": "沙盘上方的两张脸",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#FAF5EA", "paper2": "#E8DBC5",
+      "accent": "#4A6E5A", "accentSoft": "#D8E5DC",
+      "c2": "#B0673C", "c2Soft": "#F3DCC9",
+      "c3": "#7B7040", "c3Soft": "#EBE4C7",
+      "ink": "#1A1B18", "deep": "#23251F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 videre（看）→ vista / view",
+    "origin": "拉丁 videre＝看见，过去分词 visus → 古法语 veue（看见、视线）→ 英语 view",
+    "sense": "眼睛看到的那一片 → 景色、视野；再引申为「心里看到的样子」：看法、观点"
+  },
+  "family": [
+    { "pos": "n.", "w": "viewer", "p": "/ˈvjuːə(r)/", "m": "观众；观看者" },
+    { "pos": "n.", "w": "viewpoint", "p": "/ˈvjuːpɔɪnt/", "m": "观点；视角" },
+    { "pos": "v.", "w": "review", "p": "/rɪˈvjuː/", "m": "回顾；评论（re- 再 + view 看）" },
+    { "pos": "v.", "w": "interview", "p": "/ˈɪntəvjuː/", "m": "面试；采访" },
+    { "pos": "v./n.", "w": "preview", "p": "/ˈpriːvjuː/", "m": "预看；预告" },
+    { "pos": "adj.", "w": "viewable", "p": "/ˈvjuːəbl/", "m": "可观看的" }
+  ],
+  "scene": {
+    "main": "两个人俯身在沙盘上方，一个用指节敲着河道，一个捏起一小片绿地换个位置，头顶各浮着一个想象中的景象——同一片地形，两个人看到的不一样",
+    "sub": "videre（看）→ 眼里那一片：景色；心里那一片：看法",
+    "template": "grid",
+    "labels": ["看到的不一样"]
+  },
+  "collocations": [
+    { "pattern": "point of view", "meaning": "观点、立场" },
+    { "pattern": "in my view", "meaning": "在我看来" },
+    { "pattern": "a room with a view", "meaning": "看得见风景的房间" },
+    { "pattern": "take a view on", "meaning": "对……形成看法" },
+    { "pattern": "view sth as", "meaning": "把……看作" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "From my {{w}}, the plan is too expensive.",
+      "cn": "在我看来，这个方案太贵了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many people {{w}} failure as a chance to start again.",
+      "cn": "很多人把失败看作重新开始的机会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The hotel room has a fine {{w}} of the harbour.",
+      "cn": "这个酒店房间能看到漂亮的海港景色。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Her {{w}}s on the subject have changed a lot.",
+      "cn": "她对这个问题的看法变了很多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「在我看来」是 in my view 或 from my point of view，不能把两者拼在一起。",
+      "wrong": "In my point of view, this is wrong.",
+      "right": "In my view, this is wrong."
+    },
+    {
+      "tip": "view as",
+      "text": "view ... as ... 后面接名词或形容词，不接 that 从句。",
+      "wrong": "They view that he is honest.",
+      "right": "They view him as honest."
+    },
+    {
+      "tip": "词性",
+      "text": "view 作名词可数，「一种看法」要说 a view，不能裸用。",
+      "wrong": "I have different view on it.",
+      "right": "I have a different view on it."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["view", "景色；看法（兼具体与抽象）", "a point of view"],
+      ["sight", "景象；视力（看到的东西本身）", "a sad sight"],
+      ["scene", "现场；场景（事件发生处）", "the scene of the accident"],
+      ["scenery", "风景（不可数，指整体）", "beautiful scenery"],
+      ["opinion", "意见（个人判断）", "in my opinion"],
+      ["perspective", "视角（看问题的角度）", "a fresh perspective"]
+    ],
+    "chant": "看法景色都是 view，眼前景象 sight，事故现场 scene，整体风景 scenery，个人意见 opinion，看问题的角度 perspective。"
+  },
+  "fills": [
+    { "sentence": "From my ___, the price is too high.", "answer": "view", "hint": "名词：看法" },
+    { "sentence": "They ___ him as a fair judge.", "answer": "view", "hint": "动词：把……看作" },
+    { "sentence": "The window offers a clear ___ of the lake.", "answer": "view", "hint": "名词：景色" },
+    { "sentence": "We should respect other people's ___ s.", "answer": "view", "hint": "名词复数：观点" },
+    { "sentence": "The film has had good ___ s online.", "answer": "review", "hint": "名词：评论（同族）" }
+  ],
+  "review": [
+    "分清 view 的「景色」与「看法」两种用法",
+    "说出 in my view 与 from my point of view 的区别",
+    "用 view ... as 造句",
+    "复述沙盘上方两个人各想一套的画面"
+  ],
+  "writeSample": "Two people lean over a model landscape, one tapping the river channel with a knuckle, the other lifting a patch of green to set it somewhere else, and above each head floats a different imagined scene—same ground, two different pictures."
+}

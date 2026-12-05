@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tax · 税 · 税款 | 征税 | 使负担沉重</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   tax —— 由 _gen/build.js 生成（theme: skin:村口那口公缸）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：村口那口公缸 —— hero:paper / font:sans / motif:confetti */
+:root{
+  --paper:#FBF4E8;
+  --paper-2:#E9DAC0;
+  --cb-accent:#9A5B33;
+  --cb-accent-soft:#F0DBC8;
+  --cb-2:#42605F;
+  --cb-2-soft:#D8E4E2;
+  --cb-3:#7D6A38;
+  --cb-3-soft:#ECE3C4;
+  --ink:#1B1815;
+  --deep:#252016;
+  --cb-deep:#252016;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:116px;
+  --word-size-sm:56px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(154,91,51,0.05) 0 2px,transparent 2px 12px),#FBF4E8;
+  --hero-ink:#1B1815;
+  --hero-word:#1B1815;
+  --word-shadow:#9A5B33;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#9A5B33;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1B1815;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(154,91,51,0.3) 2px,transparent 2.6px),radial-gradient(circle,rgba(66,96,95,0.26) 1.8px,transparent 2.4px),radial-gradient(circle,rgba(125,106,56,0.24) 1.6px,transparent 2.2px);background-size:92px 92px,70px 70px,116px 116px;background-position:0 0,34px 40px,64px 12px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:ktaxType .42s steps(2,end) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.14s;color:var(--hero-word);}
+.word-anim .l3{animation-delay:0.24s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:0.34s;color:var(--cb-accent);}
+.word-anim .l5{animation-delay:0.44s;color:var(--hero-word);}
+.word-anim .l6{animation-delay:0.54s;color:var(--cb-2);}
+.word-anim .l7{animation-delay:0.64s;color:var(--cb-accent);}
+.word-anim .l8{animation-delay:0.74s;color:var(--hero-word);}
+.word-anim .l9{animation-delay:0.84s;color:var(--cb-2);}
+.word-anim .l10{animation-delay:0.94s;color:var(--cb-accent);}
+.word-anim .l11{animation-delay:1.04s;color:var(--hero-word);}
+.word-anim .l12{animation-delay:1.14s;color:var(--cb-2);}
+.word-anim .l13{animation-delay:1.24s;color:var(--cb-accent);}
+.word-anim .l14{animation-delay:1.34s;color:var(--hero-word);}
+@keyframes ktaxType{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="tax">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--grid" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line dim">
+          <path d="M30 30h22M30 56h14M30 82h22M848 30h22M856 56h14M848 82h22"/>
+        </g>
+        <g class="kit-soft mid">
+          <circle cx="72" cy="30" r="2.4"/><circle cx="72" cy="56" r="2.4"/><circle cx="72" cy="82" r="2.4"/>
+          <circle cx="828" cy="30" r="2.4"/><circle cx="828" cy="56" r="2.4"/><circle cx="828" cy="82" r="2.4"/>
+        </g>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="tax"><span class="letter l1">t</span><span class="letter l2">a</span><span class="letter l3">x</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /tæks/ &nbsp;·&nbsp; 美 /tæks/</div>
+        <div class="pos-anim">n. &amp; v.</div>
+      </div>
+      <div class="spell-hint">tax &nbsp; 税 · 税款 | 征税 | 使负担沉重</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">拉丁 taxare（估量、责难）</span>（拉丁 taxare＝反复触碰、估价 → 中世纪拉丁 taxa＝被评定的数额 → 古法语 taxer → 英语 tax）&nbsp;→&nbsp; "先由官府估出该交多少 → 税；引申为「被强加的重负」：体力、耐心被抽走" → <b>税</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">n.</div><div class="w">taxation</div><div class="p">/tækˈseɪʃn/</div><div class="m">征税；税制</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">taxable</div><div class="p">/ˈtæksəbl/</div><div class="m">应纳税的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">taxpayer</div><div class="p">/ˈtækspeɪə(r)/</div><div class="m">纳税人</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">taxi</div><div class="p">/ˈtæksi/</div><div class="m">出租车（同源，原指计程收费）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">tax exemption</div><div class="p">/ɪɡˈzempʃn/</div><div class="m">免税</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">tax-free</div><div class="p">/ˌtæks ˈfriː/</div><div class="m">免税的</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">tax</span> = 村口广场上，一口大陶缸摆在正中，农妇把一捧谷物倒进去，赶车人和面包师也各捧一把排着队，缸后的教堂、学校和远处的巴士都等着这份公粮——大家凑出来的那一份。</p>
+          <p class="ic-sub">taxare（估价）→ 官府评定该交的那一份：税</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/tax.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">income tax</div><div class="meaning">所得税</div></div>
+        <div class="collo"><div class="pattern">raise taxes</div><div class="meaning">增税</div></div>
+        <div class="collo"><div class="pattern">tax on sth</div><div class="meaning">对……征税</div></div>
+        <div class="collo"><div class="pattern">tax cuts</div><div class="meaning">减税</div></div>
+        <div class="collo"><div class="pattern">pay taxes</div><div class="meaning">纳税</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The government plans to cut income <em class="hl">tax</em> next year.</p>
+          <p class="cn">政府计划明年削减所得税。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Higher <em class="hl">tax</em>s on tobacco may reduce smoking.</p>
+          <p class="cn">提高烟草税也许能减少吸烟。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 常考句式</div>
+          <p class="en">Reading small print can <em class="hl">tax</em> your patience.</p>
+          <p class="cn">读那些小字很耗耐心。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The price includes <em class="hl">tax</em> and service charge.</p>
+          <p class="cn">这个价格包含税费和服务费。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">介词</span>
+          「对某物征税」用 a tax on sth，不用 a tax of sth。<br>
+          <span class="wrong">They put a new tax of sugar.</span> → <span class="right">They put a new tax on sugar.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">可数</span>
+          tax 指具体税种时可数，说「纳税」这一行为时不可数：pay tax。<br>
+          <span class="wrong">Everyone must pay taxes to the state.（指行为时更常说 pay tax）</span> → <span class="right">Everyone must pay tax on their income.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">动词义</span>
+          tax 作动词除「征税」外还有「使费力、考验」，常用于 tax one's patience / memory。<br>
+          <span class="wrong">The long wait taxed my patient.</span> → <span class="right">The long wait taxed my patience.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>tax</td><td>税（政府征收）</td><td class="chant">income tax</td></tr>
+          <tr><td>taxation</td><td>征税制度（不可数）</td><td class="chant">the taxation system</td></tr>
+          <tr><td>duty</td><td>关税、税（进出口）</td><td class="chant">customs duty</td></tr>
+          <tr><td>fee</td><td>服务费、手续费</td><td class="chant">an entrance fee</td></tr>
+          <tr><td>fare</td><td>车费、票价</td><td class="chant">bus fare</td></tr>
+          <tr><td>charge</td><td>收费（一次具体费用）</td><td class="chant">a service charge</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：政府收 tax，税制 taxation，进出口 duty，服务费 fee，车票钱 fare，一次收费 charge。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The government has promised to cut income <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">ax</span>.</p>
+          <p class="fill-hint">提示：<b>名词：所得税</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">There is a heavy <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">ax</span> on imported cars.</p>
+          <p class="fill-hint">提示：<b>名词：配 on</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Every <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">axpayer</span> should know where the money goes.</p>
+          <p class="fill-hint">提示：<b>名词：纳税人</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The long journey <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">ax</span> ed the children's patience.</p>
+          <p class="fill-hint">提示：<b>动词：耗费（taxed）</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">These goods are <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">ax</span> -free in the airport shop.</p>
+          <p class="fill-hint">提示：<b>形容词：免税的</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>tax</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="In the village square a great clay jar stands at the centre; a farmer's wife tips in a scoop of grain, a carter and a baker queue behind her each holding a handful, while the church, the school and a bus in the distance all wait on that shared portion."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>记住 a tax on sth 的介词</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 tax / duty / fee / fare</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>说出 tax 作动词的第二义</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复述村口大缸收公粮的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

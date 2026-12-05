@@ -1,0 +1,115 @@
+{
+  "word": "value",
+  "ipaUK": "ˈvæljuː",
+  "ipaUS": "ˈvæljuː",
+  "pos": "n. & v.",
+  "gloss": "价值 · 价格 | 重视 · 估价",
+  "skin": {
+    "name": "天平上的那点分量",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F9F2E5", "paper2": "#E6D7BF",
+      "accent": "#8A6A2F", "accentSoft": "#EFE4CA",
+      "c2": "#3E5F6E", "c2Soft": "#D6E3E8",
+      "c3": "#9A6647", "c3Soft": "#F0DCCC",
+      "ink": "#1B1916", "deep": "#242019"
+    }
+  },
+  "root": {
+    "stem": "拉丁 valere（有价值、强健）",
+    "origin": "拉丁 valere＝有力、值得 → valere 的现在分词 valens → 古法语 value → 英语 value",
+    "sense": "称得上有分量 → 值多少：价值；心里掂量出分量 → 重视；同源的 valid、prevail 都带「有力」的意思"
+  },
+  "family": [
+    { "pos": "adj.", "w": "valuable", "p": "/ˈvæljuəbl/", "m": "贵重的；有价值的" },
+    { "pos": "adj.", "w": "invaluable", "p": "/ɪnˈvæljuəbl/", "m": "无价的（不是「没价值」）" },
+    { "pos": "adj.", "w": "valueless", "p": "/ˈvæljuːləs/", "m": "没有价值的" },
+    { "pos": "n.", "w": "valuation", "p": "/ˌvæljuˈeɪʃn/", "m": "估价；评价" },
+    { "pos": "v.", "w": "evaluate", "p": "/ɪˈvæljueɪt/", "m": "评估、评价" },
+    { "pos": "n.", "w": "values", "p": "/ˈvæljuːz/", "m": "价值观" }
+  ],
+  "scene": {
+    "main": "面包师俯在天平前，用镊子往一端夹一小块黄油，另一端压着一堆金币，眼睛盯着指针，柜台上还排着刚称好的小包——一块东西值多少，得称过才算",
+    "sub": "valere（有力、值得）→ 称得出分量才叫有价值",
+    "template": "lines",
+    "labels": ["称过才算"]
+  },
+  "collocations": [
+    { "pattern": "of great value", "meaning": "很有价值" },
+    { "pattern": "value for money", "meaning": "物有所值" },
+    { "pattern": "market value", "meaning": "市场价值" },
+    { "pattern": "value sth at", "meaning": "把……估价为" },
+    { "pattern": "family values", "meaning": "家庭观念" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The house was {{w}}d at twice what they paid.",
+      "cn": "这房子的估价是他们买价的两倍。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} the time we spend with family.",
+      "cn": "我们应当珍惜和家人共处的时间。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "This old map is of little {{w}} now.",
+      "cn": "这幅旧地图现在没什么价值了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shop offers good {{w}} for money.",
+      "cn": "这家店的东西很物有所值。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近易错",
+      "text": "invaluable 是「无价的、极宝贵」，不是「没价值」；「没价值」是 valueless。",
+      "wrong": "Her advice was invaluable, so nobody listened.",
+      "right": "Her advice was invaluable, so everyone listened."
+    },
+    {
+      "tip": "动词搭配",
+      "text": "value 作动词是及物动词，直接接宾语，不说 value to。",
+      "wrong": "I value to my free time.",
+      "right": "I value my free time."
+    },
+    {
+      "tip": "可数",
+      "text": "value 指「价值」多作不可数；values 指「价值观」才用复数。",
+      "wrong": "Honesty is one of his most important value.",
+      "right": "Honesty is one of his most important values."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["value", "价值；重视", "of great value"],
+      ["valuable", "有价值的、贵重的", "valuable advice"],
+      ["invaluable", "无价的、极宝贵的", "an invaluable friend"],
+      ["valueless", "毫无价值的", "a valueless stamp"],
+      ["price", "价格（标出来的数）", "a low price"],
+      ["worth", "值……（表语用法）", "worth a try"]
+    ],
+    "chant": "价值是 value，贵重 valuable，无价 invaluable，没价值 valueless，标价 price，值多少 worth。"
+  },
+  "fills": [
+    { "sentence": "Your help has been ___ to us.", "answer": "invaluable", "hint": "形容词：极宝贵的" },
+    { "sentence": "The ring was ___ d at ten thousand dollars.", "answer": "value", "hint": "动词：估价（valued at）" },
+    { "sentence": "This course is good ___ for money.", "answer": "value", "hint": "名词：物有所值" },
+    { "sentence": "We must ___ our limited water supply.", "answer": "value", "hint": "动词：珍惜" },
+    { "sentence": "The teacher ___ d each student's work fairly.", "answer": "evaluate", "hint": "动词：评估（evaluated）" }
+  ],
+  "review": [
+    "记住 invaluable 不是「没价值」",
+    "区分 value / valuable / valueless",
+    "说明 values 为什么用复数",
+    "复述天平上称黄油的画面"
+  ],
+  "writeSample": "The baker bends over the scales, dropping a sliver of butter on one pan with tweezers while a heap of coins weighs down the other, eyes fixed on the needle, small wrapped packets lined up on the counter—nothing counts as worth until it has been weighed."
+}

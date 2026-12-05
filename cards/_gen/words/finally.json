@@ -1,0 +1,115 @@
+{
+  "word": "finally",
+  "ipaUK": "ˈfaɪnəli",
+  "ipaUS": "ˈfaɪnəli",
+  "pos": "adv.",
+  "gloss": "终于 · 最后 | 最后一点（列举）",
+  "skin": {
+    "name": "山顶那口气",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#1D2226", "paper2": "#2A3138",
+      "accent": "#D9A05B", "accentSoft": "#3E3223",
+      "c2": "#8FB4C4", "c2Soft": "#2B3942",
+      "c3": "#B98F8F", "c3Soft": "#3A2C2E",
+      "ink": "#F2EEE4", "deep": "#15181B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 finis（终点、界限）+ -al + -ly",
+    "origin": "拉丁 finis＝终点、边界 → finalis（终点的）→ final，加 -ly 成 finally＝在终点处",
+    "sense": "走到尽头那一步 → 终于、最后；列举时放句首，等于「最后还有一点」"
+  },
+  "family": [
+    { "pos": "adj.", "w": "final", "p": "/ˈfaɪnl/", "m": "最后的；最终的" },
+    { "pos": "adv.", "w": "finally", "p": "/ˈfaɪnəli/", "m": "终于；最后" },
+    { "pos": "v.", "w": "finalize", "p": "/ˈfaɪnəlaɪz/", "m": "最终确定" },
+    { "pos": "n.", "w": "finale", "p": "/fɪˈnɑːli/", "m": "（演出、比赛的）终场" },
+    { "pos": "n.", "w": "finalist", "p": "/ˈfaɪnəlɪst/", "m": "决赛选手" },
+    { "pos": "n.", "w": "finish", "p": "/ˈfɪnɪʃ/", "m": "结束；终点（同源）" }
+  ],
+  "scene": {
+    "main": "山脊尽头，登山者背着包站上最后一块岩顶，双臂张开，脚下是层层退远的山谷和湖，太阳正压在山后——走了很久，终于到了",
+    "sub": "finis（终点）→ final → finally＝在终点处：终于",
+    "template": "lines",
+    "labels": ["终于到顶"]
+  },
+  "collocations": [
+    { "pattern": "finally arrive", "meaning": "终于到达" },
+    { "pattern": "finally decide", "meaning": "最终决定" },
+    { "pattern": "and finally", "meaning": "最后（列举收尾）" },
+    { "pattern": "finally get it", "meaning": "终于弄懂" },
+    { "pattern": "finally, but not least", "meaning": "最后但同样重要" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "After three delays, the train {{w}} arrived at midnight.",
+      "cn": "延误了三次之后，火车终于在半夜到站。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Researchers {{w}} found the cause of the problem.",
+      "cn": "研究人员最终找到了问题的原因。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}, we should remember that cheap is not always good.",
+      "cn": "最后，我们应当记住便宜未必是好事。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "It took him a year, but he {{w}} passed the test.",
+      "cn": "他花了一年，终于通过了考试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "时态",
+      "text": "finally 强调「经过等待之后才」，句子多用过去时或完成时，很少配现在进行时。",
+      "wrong": "He is finally passing the test now.",
+      "right": "He has finally passed the test."
+    },
+    {
+      "tip": "位置",
+      "text": "列举时 finally 放句首并加逗号；句中不加逗号，否则意思变成「最终」。",
+      "wrong": "He, finally, agreed to come.",
+      "right": "He finally agreed to come."
+    },
+    {
+      "tip": "与 at last",
+      "text": "at last 情感更强，常用于感叹，finally 更中性；正式写作里少用 at last。",
+      "wrong": "Finally! I found my keys!",
+      "right": "At last! I found my keys!"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["finally", "终于；最后（中性）", "finally arrived"],
+      ["at last", "终于（带感慨，口语）", "At last, you're here!"],
+      ["eventually", "最终（强调过程漫长）", "eventually gave up"],
+      ["in the end", "到头来（可含转折）", "In the end, nobody came"],
+      ["lastly", "最后（仅用于列举）", "Lastly, a word of thanks"],
+      ["at the end", "在……末尾（指位置或时间点）", "at the end of the book"]
+    ],
+    "chant": "中性终于 finally，带感叹 at last，漫长过程 eventually，到头来 in the end，列举收尾 lastly，末尾处 at the end。"
+  },
+  "fills": [
+    { "sentence": "After two hours of walking, we ___ reached the top.", "answer": "finally", "hint": "副词：终于" },
+    { "sentence": "___, I want to thank my parents.", "answer": "Finally", "hint": "句首：最后一点" },
+    { "sentence": "She has ___ finished her report.", "answer": "finally", "hint": "副词：终于（配完成时）" },
+    { "sentence": "The ___ decision was made last week.", "answer": "final", "hint": "形容词：最终的" },
+    { "sentence": "We need to ___ the plan before Friday.", "answer": "finalize", "hint": "动词：最终确定" }
+  ],
+  "review": [
+    "区分 finally / at last / eventually",
+    "说明 finally 用于列举时为什么要加逗号",
+    "用「经过等待之后」造一句 finally",
+    "复述登山者站上岩顶的画面"
+  ],
+  "writeSample": "At the end of the ridge the climber plants both boots on the last slab of rock and throws his arms open, valleys and a lake falling away below, the sun pressed against the far peaks—after a long climb, this is the end."
+}
