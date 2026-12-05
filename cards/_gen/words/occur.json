@@ -1,0 +1,115 @@
+{
+  "word": "occur",
+  "ipaUK": "əˈkɜː",
+  "ipaUS": "əˈkɜːr",
+  "pos": "v.",
+  "gloss": "发生（事情自己冒出来） | 出现、存在 | occur to sb 想到、想起",
+  "skin": {
+    "name": "一道闪电劈在窗外",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "stars",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F5F1E6", "paper2": "#DED7C4",
+      "accent": "#5E6E86", "accentSoft": "rgba(94,110,134,.16)",
+      "c2": "#C0A05C", "c2Soft": "rgba(192,160,92,.16)",
+      "c3": "#8A9B7A", "c3Soft": "rgba(138,155,122,.16)",
+      "ink": "#1D2026", "deep": "#222833"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ob-（朝向）+ currere（跑）→ occurrere＝跑过来、迎上来",
+    "origin": "currere 是「跑」（current 水流、course 路程都同根）。oc-currere 是「跑着迎上去、撞上」。一件事就这样撞到你面前——不是你安排的，是它自己跑过来的。所以 occur 天生被动：事情发生，人没法点单。另一条支线更有意思：一个念头「跑到你脑子里」，也是 occur to sb，中文说「我忽然想到」——那个「忽然」，正是它自己跑过来的。",
+    "sense": "跑过来 → 迎面撞上 → （事情）发生、出现 → （念头）跑到脑中（occur to sb）"
+  },
+  "family": [
+    { "pos": "n.", "w": "occurrence", "p": "/əˈkʌrəns/", "m": "发生；事件" },
+    { "pos": "adj.", "w": "recur", "p": "/rɪˈkɜː/", "m": "再次发生（同词根）" },
+    { "pos": "n.", "w": "current", "p": "/ˈkʌrənt/", "m": "水流；当前的（同词根）" },
+    { "pos": "n.", "w": "course", "p": "/kɔːs/", "m": "过程；课程（同词根）" },
+    { "pos": "v.", "w": "happen", "p": "/ˈhæpən/", "m": "发生（最通用）" },
+    { "pos": "v.", "w": "arise", "p": "/əˈraɪz/", "m": "产生（问题、情况）" }
+  ],
+  "scene": {
+    "main": "雷雨夜的餐厅：一家四口围着餐桌吃饭，父亲抬头看窗外，母亲和孩子也顺着望过去；窗外的天是深蓝的，一道闪电正劈下来，树影被照白了一瞬——这事不是谁安排的，是它自己撞上来的",
+    "sub": "currere＝跑：一件事跑过来撞上你，就是 occur",
+    "template": "occur",
+    "labels": ["自己跑过来的"]
+  },
+  "collocations": [
+    { "pattern": "occur to sb", "meaning": "某人想到（主意）" },
+    { "pattern": "occur naturally", "meaning": "自然发生、天然存在" },
+    { "pattern": "frequently occur", "meaning": "时常发生" },
+    { "pattern": "occur in nature", "meaning": "存在于自然界" },
+    { "pattern": "the occurrence of", "meaning": "……的发生" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The accident {{w}}red just after midnight.",
+      "cn": "事故就发生在午夜刚过。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It never {{w}}red to me that he might be lying.",
+      "cn": "我从没想到他可能在撒谎。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Such storms {{w}} only twice a year here.",
+      "cn": "这样的暴风雨这里一年只出现两次。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Errors like this {{w}} in every large company.",
+      "cn": "这种错误每家的大公司都有。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "occur 没有被动",
+      "text": "occur 是不及物动词，没有 be occurred 这种说法，也没有 occur sth。",
+      "wrong": "The accident was occurred last night.",
+      "right": "The accident occurred last night."
+    },
+    {
+      "tip": "occur to sb 的主语",
+      "text": "occur to sb 的主语是「念头」，不是「人」。人不能 occur to 一个想法。",
+      "wrong": "I occurred a good idea.",
+      "right": "A good idea occurred to me. / It occurred to me that ..."
+    },
+    {
+      "tip": "occur / happen",
+      "text": "happen 最通用，还可表示「碰巧」（happen to do）；occur 更书面，多用于事故、现象、问题。",
+      "wrong": "I occurred to meet him at the gate.",
+      "right": "I happened to meet him at the gate."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["occur", "发生（书面，多指事故现象）", "the accident occurred"],
+      ["happen", "发生（通用）；碰巧", "happen to do"],
+      ["take place", "举行、发生（有计划）", "the match took place"],
+      ["arise", "产生（问题、情况）", "problems arise"],
+      ["appear", "出现（看得见的）", "a man appeared"],
+      ["break out", "爆发（战争、火灾）", "war broke out"]
+    ],
+    "chant": "书面发生 occur，通用碰巧 happen，按计划举行 take place，问题产生 arise，看得见出现 appear，突然爆发 break out。"
+  },
+  "fills": [
+    { "sentence": "The earthquake ___red at 3 a.m.", "answer": "occur", "hint": "动词：发生（填词根）" },
+    { "sentence": "It never ___red to me to check the date.", "answer": "occur", "hint": "固定搭配：occur to sb 想到" },
+    { "sentence": "These plants ___ only in wet areas.", "answer": "occur", "hint": "动词：存在、出现" },
+    { "sentence": "The meeting will ___ place on Friday.", "answer": "take", "hint": "辨析：按计划举行（take place）" },
+    { "sentence": "I ___ to meet her at the station.", "answer": "happened", "hint": "辨析：碰巧（happen to do）" }
+  ],
+  "review": [
+    "复述雷雨夜餐桌旁看窗外的画面",
+    "记住 currere＝跑，occur 是事情自己撞上来",
+    "记住 occur 没有被动、不接宾语",
+    "背 It occurred to me that ..."
+  ],
+  "writeSample": "On a stormy night a family of four sits at the dinner table, the father lifting his eyes to the window, the mother and children turning the same way; outside the sky is deep blue and a bolt of lightning is coming down, whitening the trees for an instant."
+}

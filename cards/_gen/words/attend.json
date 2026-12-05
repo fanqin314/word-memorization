@@ -1,0 +1,115 @@
+{
+  "word": "attend",
+  "ipaUK": "əˈtend",
+  "ipaUS": "əˈtend",
+  "pos": "v.",
+  "gloss": "出席 · 参加（会议、课、婚礼） | 照料、看护（attend to） | 注意（attend to）",
+  "skin": {
+    "name": "一排排都坐满了",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F8F3E4", "paper2": "#E5DBC0",
+      "accent": "#8A6237", "accentSoft": "#EFDDCA",
+      "c2": "#4D6D62", "c2Soft": "#D9E5DE",
+      "c3": "#6A6A85", "c3Soft": "#E3E3EF",
+      "ink": "#211E19", "deep": "#2A231B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ tendere（伸）→ attendere＝把心思伸向那儿",
+    "origin": "tendere 是「拉开、伸展」（tent 帐篷就是把布撑开）。attendere 是「把精神往某个方向伸过去」——身子到、心也到。所以这个词同时管两件事：人到了场（出席），心思也伸过去（注意、照料）。中文「出席」只讲了身子，「照看病人」只讲了心思，拉丁语一个词把两样都包了：都是「伸过去」。",
+    "sense": "伸向 → 到场（出席）→ 心思伸过去（注意）→ 伸手照应（照料）→ attendance＝到场人数"
+  },
+  "family": [
+    { "pos": "n.", "w": "attendance", "p": "/əˈtendəns/", "m": "出席；出席人数" },
+    { "pos": "n.", "w": "attendant", "p": "/əˈtendənt/", "m": "服务员、随从" },
+    { "pos": "n.", "w": "attention", "p": "/əˈtenʃn/", "m": "注意（同 tendere 词根）" },
+    { "pos": "v.", "w": "extend", "p": "/ɪkˈstend/", "m": "延伸、扩展" },
+    { "pos": "n.", "w": "tension", "p": "/ˈtenʃn/", "m": "紧张（拉紧）" },
+    { "pos": "v.", "w": "tend", "p": "/tend/", "m": "倾向于；照料" }
+  ],
+  "scene": {
+    "main": "教室里，讲台上老师正把一个太阳系模型举起来，另一只手指着模型上的小球；底下四五排学生都坐在长桌后，胳膊搭在桌上，脸朝着讲台；后排靠窗的位置也坐着人——该到的都到了，眼睛也都跟着那双手",
+    "sub": "tendere＝伸：人伸到场里，心也伸过去",
+    "template": "attend",
+    "labels": ["人到了，心也到了"]
+  },
+  "collocations": [
+    { "pattern": "attend a meeting", "meaning": "出席会议" },
+    { "pattern": "attend school", "meaning": "上学（在读）" },
+    { "pattern": "attend to sth", "meaning": "处理、照料某事" },
+    { "pattern": "attend a lecture", "meaning": "听讲座" },
+    { "pattern": "attendance rate", "meaning": "出勤率" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All students must {{w}} the safety lecture on Friday.",
+      "cn": "所有学生周五必须参加安全讲座。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "More than 200 people {{w}}ed the meeting.",
+      "cn": "两百多人出席了这次会议。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have to {{w}} to an urgent matter first.",
+      "cn": "我得先处理一件急事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Nurses {{w}} to the patients day and night.",
+      "cn": "护士昼夜照看病人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "attend 不加 to（出席）",
+      "text": "「出席会议/上课」直接接宾语，不加 to、不用 join。attend to 是另一个意思（处理、照料）。",
+      "wrong": "I attended to the meeting yesterday.",
+      "right": "I attended the meeting yesterday. / I attended to the problem."
+    },
+    {
+      "tip": "attend / join / take part in",
+      "text": "attend 偏「到场出席」（较正式）；join 是「加入某个组织/一起做」；take part in 是「实际参与其中动手」。",
+      "wrong": "He attended the club last year.",
+      "right": "He joined the club last year. / He attended the club meeting."
+    },
+    {
+      "tip": "attend 不接人",
+      "text": "不能说 attend sb（那是「陪伴」的旧用法，现代英语不用）；照料病人说 attend to the patient 或 take care of。",
+      "wrong": "She attended him in hospital.",
+      "right": "She attended to him in hospital. / She took care of him."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["attend", "出席（到场，正式）", "attend a meeting"],
+      ["join", "加入（组织、群体）", "join the army"],
+      ["take part in", "参与（动手做）", "take part in a debate"],
+      ["be present at", "在场（强调人在）", "be present at the ceremony"],
+      ["go to", "去（最口语）", "go to the party"],
+      ["attend to", "处理；照料（另一义）", "attend to a patient"]
+    ],
+    "chant": "到场出席 attend，加入组织 join，动手参与 take part in，强调在场 be present at，口语就去 go to，处理照料 attend to。"
+  },
+  "fills": [
+    { "sentence": "All members must ___ the annual meeting.", "answer": "attend", "hint": "动词：出席（不加 to）" },
+    { "sentence": "Over three hundred people ___ed the ceremony.", "answer": "attend", "hint": "动词过去式：出席" },
+    { "sentence": "I must ___ to that email before lunch.", "answer": "attend", "hint": "attend to：处理" },
+    { "sentence": "She ___ed the drama club last term.", "answer": "join", "hint": "辨析：加入组织用 join" },
+    { "sentence": "Only half the class was ___ at the lecture.", "answer": "present", "hint": "辨析：be present at 在场" }
+  ],
+  "review": [
+    "复述教室里举着太阳系模型的画面",
+    "记住 tendere＝伸，attend 是人和心都伸过去",
+    "分清 attend / join / take part in",
+    "记牢 attend to（处理、照料）"
+  ],
+  "writeSample": "In a classroom the teacher lifts a model of the solar system at the front, the other hand pointing at one of the small spheres; four or five rows of students sit behind long desks with their arms resting on them, faces turned toward the platform, and there are people in the window seats at the back too."
+}

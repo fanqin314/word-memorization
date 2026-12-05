@@ -1,0 +1,115 @@
+{
+  "word": "individual",
+  "ipaUK": "ˌɪndɪˈvɪdʒuəl",
+  "ipaUS": "ˌɪndɪˈvɪdʒuəl",
+  "pos": "adj. / n.",
+  "gloss": "adj. 个人的、单独的；独特的 | n. 个人、个体",
+  "skin": {
+    "name": "一个孩子一张纸",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F3E4", "paper2": "#E6DCC3",
+      "accent": "#B0713C", "accentSoft": "#F0DCCB",
+      "c2": "#4E6F62", "c2Soft": "#D9E5DE",
+      "c3": "#6B5F86", "c3Soft": "#E4E0EF",
+      "ink": "#211D19", "deep": "#2B231C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 in-（不）+ dividere（分）→ individuus＝不可再分的",
+    "origin": "dividere 是「分开」（divide 就是它）。加上否定前缀，individuus 是「分不开的」——一块东西小到不能再切，再切就不是它了。这个「不能再分的那一个」，就是 individual：一个人、一只动物、一件具体的东西。所以这个词的重心不在「个人」，而在「不可替换的最小单位」——每一个都独立、都只有一份。",
+    "sense": "不可再分 → 最小的一份 → 个体、个人 → （形容词）个人的、单独的、独特的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "individualistic", "p": "/ˌɪndɪˌvɪdʒuəˈlɪstɪk/", "m": "个人主义的" },
+    { "pos": "n.", "w": "individuality", "p": "/ˌɪndɪˌvɪdʒuˈæləti/", "m": "个性、独特性" },
+    { "pos": "adv.", "w": "individually", "p": "/ˌɪndɪˈvɪdʒuəli/", "m": "逐个地、单独地" },
+    { "pos": "v.", "w": "divide", "p": "/dɪˈvaɪd/", "m": "分开（同词根）" },
+    { "pos": "n.", "w": "division", "p": "/dɪˈvɪʒn/", "m": "划分；部门" },
+    { "pos": "n.", "w": "person", "p": "/ˈpɜːsn/", "m": "人（个体的人）" }
+  ],
+  "scene": {
+    "main": "长桌边坐着四个孩子，各占一个位置：每人面前一张自己的纸、一套自己的彩笔，一个在涂色、一个在画房子、一个在剪、一个在贴；狗趴在桌子底下——同一张桌子，四份分不开的活，谁也不替谁画",
+    "sub": "dividere＝分：不能再分的那一份，就是 individual",
+    "template": "individual",
+    "labels": ["一人一份"]
+  },
+  "collocations": [
+    { "pattern": "individual needs", "meaning": "个人需求" },
+    { "pattern": "each individual", "meaning": "每一个个体" },
+    { "pattern": "individual rights", "meaning": "个人权利" },
+    { "pattern": "individual differences", "meaning": "个体差异" },
+    { "pattern": "as an individual", "meaning": "作为个人" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Teachers should pay attention to {{w}} differences.",
+      "cn": "老师应当注意个体差异。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Each {{w}} in the group was asked to speak for two minutes.",
+      "cn": "组里每个人被要求讲两分钟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The course is adapted to {{w}} needs.",
+      "cn": "这门课按个人需求做了调整。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Society is made up of {{w}}s, not of numbers.",
+      "cn": "社会是由一个个个体组成的，不是由数字组成的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "individual / personal",
+      "text": "individual 强调「单独的那一个」（与群体相对）；personal 强调「属于私人的」（与公家、公开相对）。",
+      "wrong": "This is my individual opinion. （想说私人看法）",
+      "right": "This is my personal opinion. / Each individual case is different."
+    },
+    {
+      "tip": "individual 可数",
+      "text": "作名词时是个可数名词，指一个人/个体；不能当不可数的「个人」用。",
+      "wrong": "Individual is important. （想泛指）",
+      "right": "The individual is important. / Individuals matter."
+    },
+    {
+      "tip": "拼写",
+      "text": "中间的 -vid- 是 video 那个 vid（分），不是 -vide-；结尾是 -ual，不是 -al。",
+      "wrong": "individal / individuel",
+      "right": "individual"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["individual", "个体的；单独的", "individual needs"],
+      ["personal", "私人的、本人的", "personal opinion"],
+      ["private", "私密的（不公开）", "private life"],
+      ["single", "单个的（数量一个）", "a single room"],
+      ["separate", "分开的、各自的", "separate rooms"],
+      ["unique", "独特的（独一无二）", "a unique style"]
+    ],
+    "chant": "单独个体 individual，本人私人 personal，不公开 private，数量一个 single，各自分开 separate，独一无二 unique。"
+  },
+  "fills": [
+    { "sentence": "Each ___ student gets a different task.", "answer": "individual", "hint": "形容词：单独的、每个" },
+    { "sentence": "The plan should suit ___ needs.", "answer": "individual", "hint": "形容词：个人的（需求）" },
+    { "sentence": "Every ___ has a right to be heard.", "answer": "individual", "hint": "名词：个体（注意可数）" },
+    { "sentence": "This is my ___ opinion, not the company's.", "answer": "personal", "hint": "辨析：私人的（不是 individual）" },
+    { "sentence": "They live in ___ rooms on the same floor.", "answer": "separate", "hint": "辨析：各自分开的" }
+  ],
+  "review": [
+    "复述四个孩子各画一张纸的画面",
+    "记住 dividere＝分，individual＝不能再分的那一份",
+    "分清 individual 与 personal",
+    "记牢 individual needs / differences"
+  ],
+  "writeSample": "Four children sit along a long table, each with a place of their own: one sheet of paper and one set of coloured pens apiece, one colouring, one drawing a house, one cutting, one pasting, a dog lying under the table — one table, four pieces of work nobody does for anybody else."
+}

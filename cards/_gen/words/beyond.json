@@ -1,0 +1,115 @@
+{
+  "word": "beyond",
+  "ipaUK": "bɪˈjɒnd",
+  "ipaUS": "bɪˈjɑːnd",
+  "pos": "prep. / adv.",
+  "gloss": "在……之外 · 越过 | 超出（能力、理解、范围） | 晚于（时间） | adv. 在更远处",
+  "skin": {
+    "name": "手指着那道海岸线",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 98,
+    "palette": {
+      "paper": "#F6F3E4", "paper2": "#E2DBC1",
+      "accent": "#3F6A82", "accentSoft": "#D7E4EC",
+      "c2": "#B17A3E", "c2Soft": "#EFDFC8",
+      "c3": "#6E7546", "c3Soft": "#E6E8D2",
+      "ink": "#1D2226", "deep": "#202B33"
+    }
+  },
+  "root": {
+    "stem": "古英语 begeondan＝be（by）+ geond（越过、穿过）→ 在那边、越过",
+    "origin": "geond 是古英语里「穿过、越过那片地方」的意思，begeondan 就是「过了那条线的那一边」。所以这个词天生带一条「线」：山的那边、海的那一头、能力的那个上限。凡是 after「这边」的一切，都归 beyond 管——位置上的那边、范围外的那些、时间上的更晚。它不描述距离多远，只描述「已经越过了某条界」。",
+    "sense": "越过那条线 → 在……之外 → 超出（能力、范围）→ 晚于（时间）→ 远处（副词）"
+  },
+  "family": [
+    { "pos": "prep.", "w": "above", "p": "/əˈbʌv/", "m": "在……上方（不越界）" },
+    { "pos": "prep.", "w": "across", "p": "/əˈkrɒs/", "m": "穿过、横过" },
+    { "pos": "prep.", "w": "past", "p": "/pɑːst/", "m": "经过；（时间）过了" },
+    { "pos": "adj.", "w": "distant", "p": "/ˈdɪstənt/", "m": "遥远的" },
+    { "pos": "adj.", "w": "remote", "p": "/rɪˈməʊt/", "m": "偏远的" },
+    { "pos": "adv.", "w": "farther", "p": "/ˈfɑːðə/", "m": "更远（距离）" }
+  ],
+  "scene": {
+    "main": "海边的山坡上，背包客停住脚，抬起一只手指向远处那道海岸线；近处是黄的干的草坡和几丛灌木，再往前是蓝绿色的海湾，天边还有一层更淡的陆地和太阳——他指的不是脚下这片，是越过这片之后的那一头",
+    "sub": "geond＝越过：过了这条线的那一边，全是 beyond",
+    "template": "beyond",
+    "labels": ["越过这条线"]
+  },
+  "collocations": [
+    { "pattern": "beyond doubt", "meaning": "毫无疑问" },
+    { "pattern": "beyond one's control", "meaning": "超出某人控制" },
+    { "pattern": "beyond belief", "meaning": "难以置信" },
+    { "pattern": "beyond the reach of", "meaning": "够不到、触及不到" },
+    { "pattern": "beyond recognition", "meaning": "面目全非、认不出" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village lies {{w}} the river, about two miles away.",
+      "cn": "村子在河的那一边，大约两英里外。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The price is {{w}} what most students can afford.",
+      "cn": "这价格超出多数学生的承受范围。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Sorry, that question is {{w}} me.",
+      "cn": "抱歉，那个问题超出我的能力。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city has changed {{w}} recognition in ten years.",
+      "cn": "这座城市十年间变得认不出来了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beyond / behind",
+      "text": "beyond 是「越过某物、到那一边」，behind 是「在某物的后面」——一个往远，一个往后。",
+      "wrong": "The sun went down behind the mountains and beyond. （混用）",
+      "right": "The sun went down behind the mountains. / Beyond the mountains lies a lake."
+    },
+    {
+      "tip": "beyond 不加 to",
+      "text": "beyond 本身就是介词，后面直接接名词，不需要 to。",
+      "wrong": "beyond to the river",
+      "right": "beyond the river"
+    },
+    {
+      "tip": "beyond 表「超出」时不接句子",
+      "text": "说「超出我的理解」用 beyond my understanding，别接从句。要接句子改用 more than。",
+      "wrong": "It is beyond that I can understand.",
+      "right": "It is beyond my understanding. / It is more than I can understand."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["beyond", "越过、在……之外", "beyond the river"],
+      ["behind", "在……后面", "behind the door"],
+      ["across", "横过、穿过", "across the street"],
+      ["past", "经过；过了（时间）", "past midnight"],
+      ["above", "在……上方（不接触）", "above the clouds"],
+      ["over", "在……正上方；越过", "over the bridge"]
+    ],
+    "chant": "越过那线 beyond，后面 behind，横过 across，经过过去 past，上方 above，正上越过 over。"
+  },
+  "fills": [
+    { "sentence": "The farm is ___ the hills, about an hour's walk.", "answer": "beyond", "hint": "介词：越过、在……那边" },
+    { "sentence": "This is ___ my ability — I can't do it.", "answer": "beyond", "hint": "介词：超出（能力）" },
+    { "sentence": "The town has changed ___ recognition.", "answer": "beyond", "hint": "固定搭配：beyond recognition" },
+    { "sentence": "The cat is hiding ___ the sofa.", "answer": "behind", "hint": "辨析：在后面（不是越过）" },
+    { "sentence": "He walked ___ the bridge to the other bank.", "answer": "across", "hint": "辨析：横过、穿过" }
+  ],
+  "review": [
+    "复述山坡上指着海岸线的画面",
+    "记住 geond＝越过，beyond 永远带一条「界」",
+    "分清 beyond / behind / across",
+    "背 beyond doubt / beyond one's control / beyond recognition"
+  ],
+  "writeSample": "On a slope above the sea a backpacker stops short and lifts one arm to point at the far coastline; near at hand the grass is dry and yellow with a few low shrubs, then the blue-green bay, and at the horizon one paler strip of land under the sun."
+}

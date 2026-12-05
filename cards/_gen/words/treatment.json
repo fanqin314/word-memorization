@@ -1,0 +1,115 @@
+{
+  "word": "treatment",
+  "ipaUK": "ˈtriːtmənt",
+  "ipaUS": "ˈtriːtmənt",
+  "pos": "n.",
+  "gloss": "治疗 · 疗法 | 对待、待遇 | 处理（废水、材料）",
+  "skin": {
+    "name": "蹲下来包那只脚踝",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F6F4EA", "paper2": "#E0DCC8",
+      "accent": "#3E6E7E", "accentSoft": "#D6E5EA",
+      "c2": "#B3763F", "c2Soft": "#EFDFC7",
+      "c3": "#6A7A52", "c3Soft": "#E2E7D3",
+      "ink": "#1C2224", "deep": "#1F2C32"
+    }
+  },
+  "root": {
+    "stem": "拉丁 trahere（拉、拖）→ tractare（反复处理）→ treatment",
+    "origin": "trahere 是「拉」，tractare 是它的反复态——一遍一遍地拉、一遍一遍地摆弄。所以 treat 的本义是「处理、对付」，不是「请客」也不是「治疗」：你把手上的东西翻来覆去弄，就是 treat 它。伤口要反复上药换布，那是 treatment；一个人你反复怎么对他，也是 treatment。医疗、态度、工艺，三条义项都是从「反复处理」这一个动作长出来的。",
+    "sense": "反复摆弄 → 处理 → 医治（治疗）→ 怎么待人（对待、待遇）→ 工艺处理"
+  },
+  "family": [
+    { "pos": "v.", "w": "treat", "p": "/triːt/", "m": "对待；治疗；请客" },
+    { "pos": "n.", "w": "treaty", "p": "/ˈtriːti/", "m": "条约（谈成的东西）" },
+    { "pos": "n.", "w": "retreat", "p": "/rɪˈtriːt/", "m": "撤退（同 trahere 词根）" },
+    { "pos": "v.", "w": "extract", "p": "/ɪkˈstrækt/", "m": "提取（往外拉）" },
+    { "pos": "n.", "w": "therapy", "p": "/ˈθerəpi/", "m": "疗法（近义）" },
+    { "pos": "n.", "w": "cure", "p": "/kjʊə/", "m": "治愈（结果）" }
+  ],
+  "scene": {
+    "main": "诊所的诊疗床边，护士穿着白衣蹲下来，一手托着病人的脚踝、一手把绷带绕过脚背；男病人坐在床沿，双手撑在身后，低头看着；脚边的小凳上放着药盘和剪刀——同一处伤，一遍一遍地换药，才叫 treatment",
+    "sub": "tractare＝反复摆弄：反反复复地处理，就是治疗",
+    "template": "treatment",
+    "labels": ["一遍一遍地处理"]
+  },
+  "collocations": [
+    { "pattern": "medical treatment", "meaning": "医疗、治疗" },
+    { "pattern": "receive treatment", "meaning": "接受治疗" },
+    { "pattern": "equal treatment", "meaning": "平等对待" },
+    { "pattern": "water treatment", "meaning": "水处理" },
+    { "pattern": "under treatment", "meaning": "正在治疗中" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is still under {{w}} for a back injury.",
+      "cn": "他还在接受背部伤的治疗。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "All employees should receive equal {{w}}.",
+      "cn": "所有员工都应受到平等对待。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The new {{w}} worked better than the old one.",
+      "cn": "新疗法比旧的有效。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city has built a new water {{w}} plant.",
+      "cn": "这座城市新建了一座污水处理厂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "treatment / treat",
+      "text": "treatment 是名词，treat 是动词。说「接受治疗」用 receive treatment，不要说 receive treat。",
+      "wrong": "He is receiving a treat in hospital.",
+      "right": "He is receiving treatment in hospital."
+    },
+    {
+      "tip": "treatment of / for",
+      "text": "「对……的治疗」多用 treatment for（针对病）；「对某人的对待」用 treatment of（针对人）。",
+      "wrong": "a new treatment of cancer",
+      "right": "a new treatment for cancer / the treatment of prisoners"
+    },
+    {
+      "tip": "treatment 可数不可数",
+      "text": "泛指治疗不可数（receive treatment）；指一种具体的疗法可数（a new treatment）。",
+      "wrong": "He received a treatment last week. （泛指时不必加 a）",
+      "right": "He received treatment last week. / She is trying a new treatment."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["treatment", "治疗（过程、方案）", "under treatment"],
+      ["cure", "治愈（结果）；疗法", "find a cure"],
+      ["therapy", "疗法（康复、心理）", "physical therapy"],
+      ["remedy", "补救办法；偏方", "a home remedy"],
+      ["care", "照护（日常照料）", "medical care"],
+      ["service", "服务", "after-sales service"]
+    ],
+    "chant": "治疗过程 treatment，治愈结果 cure，康复疗法 therapy，补救偏方 remedy，日常照护 care，服务 service。"
+  },
+  "fills": [
+    { "sentence": "She is still under ___ for her knee.", "answer": "treatment", "hint": "名词：under treatment 治疗中" },
+    { "sentence": "Everyone deserves equal ___.", "answer": "treatment", "hint": "名词：平等对待" },
+    { "sentence": "They are testing a new ___ for the disease.", "answer": "treatment", "hint": "名词：疗法（treatment for）" },
+    { "sentence": "The ___ plant cleans the city's waste water.", "answer": "treatment", "hint": "名词：水处理厂" },
+    { "sentence": "Doctors still cannot find a ___ for that virus.", "answer": "cure", "hint": "辨析：治愈的结果（不是过程）" }
+  ],
+  "review": [
+    "复述护士蹲下包脚踝的画面",
+    "记住 tractare＝反复摆弄，所以 treatment 是「过程」",
+    "分清 treatment 与 cure",
+    "记牢 under treatment / treatment for"
+  ],
+  "writeSample": "Beside a clinic bed a nurse in white kneels, one hand supporting the patient's ankle while the other winds a bandage around the arch of his foot; the man sits on the edge with both hands braced behind him, watching; on a low stool sit a dressing tray and scissors."
+}

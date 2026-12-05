@@ -1,0 +1,115 @@
+{
+  "word": "quality",
+  "ipaUK": "ˈkwɒləti",
+  "ipaUS": "ˈkwɑːləti",
+  "pos": "n.",
+  "gloss": "质量 · 品质 | 特性、（人的）品德 | adj. 优质的（quality food）",
+  "skin": {
+    "name": "拿起来看一看再放下",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F7F2E3", "paper2": "#E2D8BE",
+      "accent": "#8A5F3C", "accentSoft": "#EFDCCB",
+      "c2": "#4F6E63", "c2Soft": "#DAE5DF",
+      "c3": "#6D6A82", "c3Soft": "#E4E3EE",
+      "ink": "#211D18", "deep": "#2A221B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 qualis＝什么样的 → qualitas＝「怎样」这件事本身",
+    "origin": "qualis 是疑问词「什么样的」，回答它，得到的就是 qualitas——「它是什么样的」。所以 quality 问的不是「有多少」，而是「成色如何」：同样三把椅子，做工、木料、榫口合不合，才是 quality。这条「问什么样」的路，还长出两个兄弟：quality 指特性与成色，quantity（quantus＝多少）指数量。中文明明是两个字，拉丁语里就是两个疑问词。",
+    "sense": "什么样的 → 成色、质地 → 质量 → （人的）品德、特性 → 优质的"
+  },
+  "family": [
+    { "pos": "n.", "w": "quantity", "p": "/ˈkwɒntəti/", "m": "数量（对立面）" },
+    { "pos": "adj.", "w": "qualitative", "p": "/ˈkwɒlɪtətɪv/", "m": "定性的（质的）" },
+    { "pos": "adj.", "w": "quantitative", "p": "/ˈkwɒntɪtətɪv/", "m": "定量的（量的）" },
+    { "pos": "v.", "w": "qualify", "p": "/ˈkwɒlɪfaɪ/", "m": "使合格；取得资格（同词根）" },
+    { "pos": "n.", "w": "qualification", "p": "/ˌkwɒlɪfɪˈkeɪʃn/", "m": "资格、学历" },
+    { "pos": "n.", "w": "property", "p": "/ˈprɒpəti/", "m": "性质、特性" }
+  ],
+  "scene": {
+    "main": "木工房里，年纪大的匠人蹲在两条木椅之间：一手搭在椅背上，另一手顺着榫口摸过去，眼睛盯着接缝；旁边那条已经上过油、颜色更沉，脚边散着刨花和木屑——他看的不是有几条椅子，是这一条的活儿够不够细",
+    "sub": "qualis＝什么样的：问成色，就是 quality",
+    "template": "quality",
+    "labels": ["看成色"]
+  },
+  "collocations": [
+    { "pattern": "high quality", "meaning": "高质量" },
+    { "pattern": "quality of life", "meaning": "生活质量" },
+    { "pattern": "air quality", "meaning": "空气质量" },
+    { "pattern": "quality control", "meaning": "质量控制" },
+    { "pattern": "a quality product", "meaning": "优质产品" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Air {{w}} in the city has improved since last year.",
+      "cn": "这座城市的空气质量比去年好了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We care more about {{w}} than about price.",
+      "cn": "我们更看重质量而不是价格。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} of the recording is poor.",
+      "cn": "这段录音的音质很差。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Patience is a {{w}} every teacher needs.",
+      "cn": "耐心是每个老师都需要的一种品质。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "quality / quantity",
+      "text": "quality 是「质」，quantity 是「量」。多一个 n，意思全变，作文里最易错。",
+      "wrong": "We need both quality and qualitity. （拼错）",
+      "right": "We need both quality and quantity."
+    },
+    {
+      "tip": "quality 作名词可数不可数",
+      "text": "指「质量、成色」不可数（high quality）；指「一种品质、特性」可数（a good quality）。",
+      "wrong": "Honesty is a high quality. （混了两种用法）",
+      "right": "Honesty is a good quality. / The quality is high."
+    },
+    {
+      "tip": "quality 当形容词",
+      "text": "quality 作定语（quality food）是口语化的商业用法；作文里说「优质的」更稳的是 of high quality。",
+      "wrong": "This is a quality food.",
+      "right": "This is food of high quality. / high-quality food"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["quality", "质量、成色", "high quality"],
+      ["quantity", "数量", "a large quantity of"],
+      ["property", "性质（物理、化学）", "the properties of metal"],
+      ["feature", "特点（外观、功能）", "a key feature"],
+      ["standard", "标准（衡量用的尺）", "meet the standard"],
+      ["grade", "等级（分档）", "top grade"]
+    ],
+    "chant": "成色 quality，数量 quantity，物性 property，特点 feature，衡量标准 standard，分档等级 grade。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the air has got worse this winter.", "answer": "quality", "hint": "名词：质量（air quality）" },
+    { "sentence": "We buy in large ___ to save money.", "answer": "quantity", "hint": "辨析：数量（不是 quality）" },
+    { "sentence": "Honesty is a ___ I value most.", "answer": "quality", "hint": "名词：一种品质（可数）" },
+    { "sentence": "The factory has strict ___ control.", "answer": "quality", "hint": "名词定语：质量控制" },
+    { "sentence": "Their ___ of life improved after moving.", "answer": "quality", "hint": "固定搭配：quality of life" }
+  ],
+  "review": [
+    "复述木匠蹲着摸榫口的画面",
+    "记住 qualis＝什么样的，问成色不问数量",
+    "分清 quality 与 quantity",
+    "记牢 quality of life / air quality / quality control"
+  ],
+  "writeSample": "In a workshop an older craftsman crouches between two wooden chairs, one hand resting on a backrest, the other tracing along a joint, his eyes fixed on the seam; the chair beside it has been oiled and sits darker, shavings and sawdust scattered at his feet."
+}

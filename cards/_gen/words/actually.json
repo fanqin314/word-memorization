@@ -1,0 +1,116 @@
+{
+  "word": "actually",
+  "ipaUK": "ˈæktʃuəli",
+  "ipaUS": "ˈæktʃuəli",
+  "pos": "adv.",
+  "gloss": "实际上 · 其实 | 竟然（表意外）",
+  "skin": {
+    "name": "抬手就托起一块石盘",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "wave",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E2", "paper2": "#E2DAC4",
+      "accent": "#5E7C63", "accentSoft": "#DCE6D9",
+      "c2": "#B0743E", "c2Soft": "#EFDFC8",
+      "c3": "#4D6773", "c3Soft": "#DCE4E7",
+      "ink": "#20241F", "deep": "#2A312A"
+    }
+  },
+  "root": {
+    "stem": "act（做、行动）→ actual（实际发生的）+ -ly",
+    "origin": "拉丁 actus 是「做出来的事」，actualis 是「真做出来的、确实存在的」。英语给 actualis 加 -ly 得到 actually：不是在讲道理，而是在讲「事情真做出来以后是什么样」。所以它站在「看上去」的对立面——嘴上说的是一回事，actually 后面才是实情。中文「实际上」三个字，正好是它的骨架。",
+    "sense": "做出来的 → 真实的 → 实际上、其实；语气一转，用来纠正对方的预期，所以也常译「竟然」"
+  },
+  "family": [
+    { "pos": "adj.", "w": "actual", "p": "/ˈæktʃuəl/", "m": "实际的、真实的" },
+    { "pos": "n.", "w": "actuality", "p": "/ˌæktʃuˈæləti/", "m": "现实、实际情况" },
+    { "pos": "v.", "w": "act", "p": "/ækt/", "m": "行动；表演" },
+    { "pos": "n.", "w": "action", "p": "/ˈækʃn/", "m": "行动" },
+    { "pos": "adj.", "w": "active", "p": "/ˈæktɪv/", "m": "活跃的、积极的" },
+    { "pos": "n.", "w": "actor", "p": "/ˈæktə/", "m": "演员" },
+    { "pos": "v.", "w": "react", "p": "/riˈækt/", "m": "反应" }
+  ],
+  "scene": {
+    "main": "湖边草地上，女人单手把一整块石盘举过头顶，姿态轻松得像只是抬了下手；一旁的男人盘腿坐着抬头看，眉头皱着——看上去毫不费力，其实那块石盘压得她手腕发紧",
+    "sub": "actual＝真做出来的：看起来一回事，做出来另一回事，中间那个落差就是 actually",
+    "template": "actually",
+    "labels": ["看着轻，其实重"]
+  },
+  "collocations": [
+    { "pattern": "actually happen", "meaning": "真的发生" },
+    { "pattern": "actually mean", "meaning": "实际意思是" },
+    { "pattern": "actually quite + adj.", "meaning": "其实相当……" },
+    { "pattern": "not actually", "meaning": "其实并不" },
+    { "pattern": "actually, ... ", "meaning": "（句首）其实呢……" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I thought the test was easy, but it was {{w}} quite hard.",
+      "cn": "我以为这考试很简单，其实相当难。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "People often say they are busy, but they {{w}} spend hours on short videos.",
+      "cn": "人们常说忙，其实花好几个小时刷短视频。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What {{w}} matters is not the price but the quality.",
+      "cn": "真正重要的不是价格，而是质量。"
+    },
+    {
+      "src": "四级 · 口语纠正式",
+      "en": "— Do you like coffee? — {{w}}, I can't drink it at all.",
+      "cn": "——你喜欢咖啡吗？——其实我根本喝不了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "actually / currently",
+      "text": "actually 是「实际上」，currently 是「目前」。两个都带 -ally/-ly，中文一个「实」一个「现」，写作文时最容易互换。",
+      "wrong": "Actually, I am studying in Deyang. （想说「目前」）",
+      "right": "Currently, I am studying in Deyang."
+    },
+    {
+      "tip": "actually 不表示「现在」",
+      "text": "它讲的是「与预期相反的事实」，不承担时间信息。要表达「眼下来看」用 at present / right now。",
+      "wrong": "He is actually in Beijing this week. （想说他这周人在北京）",
+      "right": "He is in Beijing this week. / He is actually in Beijing, not Shanghai."
+    },
+    {
+      "tip": "位置",
+      "text": "放句首要加逗号、当插入语；放句中要落在助动词之后、实义动词之前。放句末是口语，作文里少用。",
+      "wrong": "I actually don't know him very well. （不算错，但更稳的是 don't actually）",
+      "right": "Actually, I don't know him very well. / I don't actually know him very well."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["actually", "实际上（纠正预期）", "actually quite hard"],
+      ["in fact", "事实上（补充证据，更书面）", "in fact, the opposite is true"],
+      ["really", "真的（强调程度或真假）", "Do you really mean it?"],
+      ["indeed", "确实（顺着对方加强）", "It is indeed a problem"],
+      ["as a matter of fact", "不瞒你说（口语，引出更正）", "As a matter of fact, I do"],
+      ["currently", "目前（时间）", "currently working"]
+    ],
+    "chant": "纠正预期 actually，补充证据 in fact，强调真假 really，顺着加强 indeed，口语更正 as a matter of fact，眼下时间 currently。"
+  },
+  "fills": [
+    { "sentence": "It looks small, but it's ___ a very big room.", "answer": "actually", "hint": "副词：实际上（纠正常识）" },
+    { "sentence": "___ , I've never been to Chengdu.", "answer": "Actually", "hint": "句首插入语，注意首字母与逗号" },
+    { "sentence": "The machine doesn't ___ work that way.", "answer": "actually", "hint": "副词：其实（落在助动词后）" },
+    { "sentence": "She said she was fine, but ___ she was crying.", "answer": "actually", "hint": "副词：其实（与前面相反）" },
+    { "sentence": "He is ___ looking for a job in Chengdu.", "answer": "currently", "hint": "易混辨析：目前（不是「实际上」）" }
+  ],
+  "review": [
+    "复述湖边托举石盘的画面",
+    "记住 actually 是「纠正预期」，不是「现在」",
+    "分清 actually 与 currently",
+    "背下句首插入语的写法与逗号"
+  ],
+  "writeSample": "On a lawn by the lake a woman lifts a whole stone disc overhead with one hand, as casually as if she were raising a hand, while a man sitting cross-legged looks up with a frown — it looks effortless, yet the disc is heavy enough to tighten her wrist."
+}

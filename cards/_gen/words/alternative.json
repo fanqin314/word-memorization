@@ -1,0 +1,115 @@
+{
+  "word": "alternative",
+  "ipaUK": "ɔːlˈtɜːnətɪv",
+  "ipaUS": "ɔːlˈtɜːrnətɪv",
+  "pos": "n. / adj.",
+  "gloss": "n. 替代方案 · 另一种选择 | adj. 可替代的、另一套的 | 非传统的（替代能源、替代医学）",
+  "skin": {
+    "name": "车挤不上，还有一辆车",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 74,
+    "palette": {
+      "paper": "#F4F2E6", "paper2": "#DFDAC6",
+      "accent": "#3E6B8C", "accentSoft": "#D8E5EF",
+      "c2": "#B27A3E", "c2Soft": "#EFDFC8",
+      "c3": "#7A6A4C", "c3Soft": "#EAE1CC",
+      "ink": "#1D2328", "deep": "#202A33"
+    }
+  },
+  "root": {
+    "stem": "alter（另一个）+ -native → 可以换的那一个",
+    "origin": "alter 是「两者中的另一个」。把那个「另一个」做成可以拿出来用的一件东西，就是 alternative：不是唯一的路，是另一条也能走的路。所以它天然带「选择」的意思——有 alternative，说明你手上不止一个方案。往下延伸出去，凡是非主流的、另起一套的（alternative energy、alternative medicine），也用这个词。",
+    "sense": "另一个 → 可以替换的那个 → 替代方案、另一种选择 → （形容词）另一套的、非传统的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "alternate", "p": "/ɔːlˈtɜːnət/", "m": "交替的（形近词）" },
+    { "pos": "adv.", "w": "alternatively", "p": "/ɔːlˈtɜːnətɪvli/", "m": "或者、作为另一种选择" },
+    { "pos": "v.", "w": "alter", "p": "/ˈɔːltə/", "m": "改变" },
+    { "pos": "n.", "w": "option", "p": "/ˈɒpʃn/", "m": "选择（可选之一）" },
+    { "pos": "n.", "w": "choice", "p": "/tʃɔɪs/", "m": "选择（权利、机会）" },
+    { "pos": "n.", "w": "substitute", "p": "/ˈsʌbstɪtjuːt/", "m": "替代品、替补" }
+  ],
+  "scene": {
+    "main": "河边的车站，一群人正往公交车门口挤，车厢里已经站满了；栏杆边停着一辆旧自行车，车把朝外，链条上还挂着油——公交车是那一条路，这辆车是另一条也能到",
+    "sub": "alter＝另一个：另一条能走的路，就是 alternative",
+    "template": "alternative",
+    "labels": ["另一条路"]
+  },
+  "collocations": [
+    { "pattern": "an alternative to", "meaning": "……的替代品" },
+    { "pattern": "have no alternative but to", "meaning": "别无选择只能……" },
+    { "pattern": "alternative energy", "meaning": "替代能源" },
+    { "pattern": "alternative plan / route", "meaning": "备用方案、备选路线" },
+    { "pattern": "there are several alternatives", "meaning": "有好几个可选方案" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Cycling is a healthy {{w}} to driving for short trips.",
+      "cn": "短途出行，骑车是开车之外的健康选择。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had no {{w}} but to wait for the next bus.",
+      "cn": "我们别无选择，只能等下一班公交。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Solar power is one {{w}} source of energy.",
+      "cn": "太阳能是一种替代能源。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Before you decide, look at all the {{w}}s.",
+      "cn": "下决定前，把所有可选方案都看一看。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "alternative / alternate",
+      "text": "alternative 是「可替换的那个」（名词/形容词）；alternate 是「交替的」（形容词）或「轮流做」（动词）。两个词中间差一个 -ate，考试常设套。",
+      "wrong": "We meet on alternative Mondays. （想说过一个周一见一次）",
+      "right": "We meet on alternate Mondays."
+    },
+    {
+      "tip": "alternative / choice",
+      "text": "choice 指「选择的权利/机会」，alternative 指「具体的另外那个方案」。说「有选择」用 choice，说「还有别的办法」用 alternative。",
+      "wrong": "I have no alternative. （语法没错，但不地道）",
+      "right": "I have no choice. / There is no alternative."
+    },
+    {
+      "tip": "an alternative to",
+      "text": "「A 是 B 的替代品」用 an alternative to B，不用 for、不用 of。",
+      "wrong": "an alternative of sugar",
+      "right": "an alternative to sugar"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["alternative", "替代方案（另一条路）", "an alternative to driving"],
+      ["option", "可选项（清单上的一项）", "the cheapest option"],
+      ["choice", "选择（权利、机会）", "have no choice"],
+      ["substitute", "替代品（顶替上去的）", "a sugar substitute"],
+      ["backup", "备份、后援", "a backup plan"],
+      ["alternate", "交替的、轮流的", "on alternate days"]
+    ],
+    "chant": "另一条路 alternative，清单一项 option，选择权利 choice，顶替上去 substitute，留着备用 backup，轮流交替 alternate。"
+  },
+  "fills": [
+    { "sentence": "Is there an ___ to this expensive method?", "answer": "alternative", "hint": "名词：替代方案（注意 to）" },
+    { "sentence": "We had no ___ but to cancel the trip.", "answer": "alternative", "hint": "固定搭配：no alternative but to" },
+    { "sentence": "Wind and solar are ___ sources of energy.", "answer": "alternative", "hint": "形容词：替代的（能源）" },
+    { "sentence": "They meet on ___ Fridays, not every week.", "answer": "alternate", "hint": "形近辨析：隔周、交替" },
+    { "sentence": "Honey can be a healthy ___ to sugar.", "answer": "alternative", "hint": "名词：替代品（an alternative to）" }
+  ],
+  "review": [
+    "复述车站挤公交与那辆自行车的画面",
+    "记住 alter＝另一个，alternative＝另一条能走的路",
+    "分清 alternative 与 alternate",
+    "背 an alternative to 与 have no alternative but to"
+  ],
+  "writeSample": "At a riverside stop a crowd presses toward the bus door, the aisle already full; by the railing stands an old bicycle facing outward, a smear of oil still on its chain — the bus is one way there, the bike is another that gets there too."
+}

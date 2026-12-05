@@ -1,0 +1,115 @@
+{
+  "word": "determine",
+  "ipaUK": "dɪˈtɜːmɪn",
+  "ipaUS": "dɪˈtɜːrmɪn",
+  "pos": "v.",
+  "gloss": "决定（做某事） | 查明、确定（原因、事实） | 决定、支配（结果）",
+  "skin": {
+    "name": "蹲下来一格一格地试",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F3E6", "paper2": "#DFDAC4",
+      "accent": "#3F6B80", "accentSoft": "#D7E3EA",
+      "c2": "#AE763E", "c2Soft": "#EFDFC8",
+      "c3": "#6E7150", "c3Soft": "#E5E7D5",
+      "ink": "#1D2327", "deep": "#202A31"
+    }
+  },
+  "root": {
+    "stem": "拉丁 de-（彻底）+ terminare（划界）→ determinare＝把界线划死",
+    "origin": "terminus 是「界石、终点」——一条路的尽头，一根埋在地里的石头。determinare 就是「把界线划到底」：事情从此定下了，不再摇摆。所以 determine 有两层，其实是同一件事的两面——把事实划清楚（查明原因），把选择划死（决定去做），把结果划好（决定成败）。中文「定」这个字，三义都盖得住。",
+    "sense": "划界 → 定死 → 查明（把事实划清）→ 决定（把选择划死）→ 支配（把结果划好）"
+  },
+  "family": [
+    { "pos": "adj.", "w": "determined", "p": "/dɪˈtɜːmɪnd/", "m": "坚决的、下定决心的" },
+    { "pos": "n.", "w": "determination", "p": "/dɪˌtɜːmɪˈneɪʃn/", "m": "决心；确定" },
+    { "pos": "adj.", "w": "determinant", "p": "/dɪˈtɜːmɪnənt/", "m": "决定因素" },
+    { "pos": "n.", "w": "terminus", "p": "/ˈtɜːmɪnəs/", "m": "终点（同词根）" },
+    { "pos": "v.", "w": "decide", "p": "/dɪˈsaɪd/", "m": "决定（更常用）" },
+    { "pos": "n.", "w": "decision", "p": "/dɪˈsɪʒn/", "m": "决定" }
+  ],
+  "scene": {
+    "main": "修车铺门口，师傅蹲在自行车边，一只手抬起车轮、一只手捏着螺丝刀在辐条接头处一格一格试；地上摊着扳手和几颗螺丝，他眉头和眼睛都跟着手走——不是凭感觉拧，是把到底哪儿松了先定下来",
+    "sub": "terminare＝划界：把界线划死，才叫 determine",
+    "template": "determine",
+    "labels": ["先把界线划清"]
+  },
+  "collocations": [
+    { "pattern": "be determined to do", "meaning": "下定决心做" },
+    { "pattern": "determine whether", "meaning": "确定是否……" },
+    { "pattern": "determine the cause", "meaning": "查明原因" },
+    { "pattern": "determine the price", "meaning": "决定价格" },
+    { "pattern": "largely determine", "meaning": "在很大程度上决定" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Hard work largely {{w}}s whether you succeed.",
+      "cn": "努力在很大程度上决定你能否成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Doctors are trying to {{w}} the cause of the fever.",
+      "cn": "医生正设法查明发烧的原因。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She was {{w}}d to finish the race.",
+      "cn": "她下定决心要跑完这场比赛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Tests can help {{w}} how much progress has been made.",
+      "cn": "测验有助于确定取得了多少进展。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "determine to / be determined to",
+      "text": "「下定决心」的固定说法是 be determined to do；determine to do 也能用但书面、少用。写作里用前者更稳。",
+      "wrong": "He determined to go abroad. （能用但生硬）",
+      "right": "He was determined to go abroad."
+    },
+    {
+      "tip": "determine 的宾语",
+      "text": "determine 后面接「被确定的东西」（原因、事实、价格），不能接人；「他对某事下定决心」用 be determined to。",
+      "wrong": "I will determine him to help.",
+      "right": "I am determined to get his help."
+    },
+    {
+      "tip": "determine / decide",
+      "text": "decide 是「选一个」（在几个选项里拍板）；determine 更强调「定下来、查清楚」，常用于原因、因素、结果。",
+      "wrong": "The weather will decide the price of rice. （可用，但学术写作多用 determine）",
+      "right": "The weather will determine the price of rice."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["determine", "确定、查明；决定结果", "determine the cause"],
+      ["decide", "做出决定（拍板）", "decide to go"],
+      ["determined", "坚决的（形容词）", "be determined to"],
+      ["settle", "解决；安顿下来", "settle a dispute"],
+      ["identify", "辨认出、认定", "identify the problem"],
+      ["resolve", "决心；解决", "resolve a conflict"]
+    ],
+    "chant": "划定界线 determine，拍板决定 decide，坚决到底 determined，解决安顿 settle，辨认认定 identify，决心解决 resolve。"
+  },
+  "fills": [
+    { "sentence": "The weather will largely ___ the harvest.", "answer": "determine", "hint": "动词：决定（结果）" },
+    { "sentence": "Police are trying to ___ the cause of the fire.", "answer": "determine", "hint": "动词：查明（原因）" },
+    { "sentence": "She is ___d to become a doctor.", "answer": "determine", "hint": "be determined to（填词根）" },
+    { "sentence": "We must ___ which route is shorter.", "answer": "determine", "hint": "动词：确定、判明" },
+    { "sentence": "I can't ___ which one to buy.", "answer": "decide", "hint": "辨析：在选项里拍板（更常用 decide）" }
+  ],
+  "review": [
+    "复述修车师傅蹲着试辐条的画面",
+    "记住 terminare＝划界，determine 是「定死」",
+    "分清 determine 与 decide",
+    "记牢 be determined to / determine the cause"
+  ],
+  "writeSample": "Outside a repair shed a mechanic crouches by a bicycle, one hand lifting the wheel and the other working a screwdriver around the nipples of the spokes, testing one after another; spanners and a few screws lie on the ground, his eyes following his hands."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "amaze",
+  "ipaUK": "əˈmeɪz",
+  "ipaUS": "əˈmeɪz",
+  "pos": "v.",
+  "gloss": "使惊奇 · 使大为惊讶 | be amazed at 对……感到吃惊",
+  "skin": {
+    "name": "帽子里变出一整束花",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "stars",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F7F1E4", "paper2": "#E3D9C2",
+      "accent": "#9C6B3F", "accentSoft": "rgba(156,107,63,.16)",
+      "c2": "#C8A24E", "c2Soft": "rgba(200,162,78,.16)",
+      "c3": "#7D8F7A", "c3Soft": "rgba(125,143,122,.16)",
+      "ink": "#241D16", "deep": "#2B2018"
+    }
+  },
+  "root": {
+    "stem": "古英语 amasian＝使发懵、使糊涂 → 使惊讶",
+    "origin": "amasian 的本义接近「把人打懵」：眼前发生的事超出了能想通的范围，人就愣在那儿。后来这层「懵」被磨成了「惊」——不是害怕，是脑子一时转不过来。所以 amaze 的对象永远是人：事情 amaze 你，你 be amazed at 它。它不描述事物多厉害，只描述你被震住的那一下。",
+    "sense": "使发懵 → 使惊讶 → be amazed at / to do（对……感到吃惊）"
+  },
+  "family": [
+    { "pos": "adj.", "w": "amazing", "p": "/əˈmeɪzɪŋ/", "m": "令人惊叹的（修饰物）" },
+    { "pos": "adj.", "w": "amazed", "p": "/əˈmeɪzd/", "m": "感到惊讶的（修饰人）" },
+    { "pos": "n.", "w": "amazement", "p": "/əˈmeɪzmənt/", "m": "惊讶（in amazement）" },
+    { "pos": "adv.", "w": "amazingly", "p": "/əˈmeɪzɪŋli/", "m": "惊人地" },
+    { "pos": "adj.", "w": "astonishing", "p": "/əˈstɒnɪʃɪŋ/", "m": "令人震惊的（近义）" },
+    { "pos": "v.", "w": "surprise", "p": "/səˈpraɪz/", "m": "使意外（程度更轻）" }
+  ],
+  "scene": {
+    "main": "深色客厅里，穿燕尾服的魔术师把高礼帽往上一托，帽口涌出一大束橙红的花，花瓣和亮片在灯下散开；四五个孩子仰着头张着嘴，眼睛睁得圆圆的，没人说话——超出了他们能想通的那一步",
+    "sub": "amasian＝把人打懵：想不通的那一下，就是 amaze",
+    "template": "amaze",
+    "labels": ["想不通的那一下"]
+  },
+  "collocations": [
+    { "pattern": "be amazed at / by", "meaning": "对……感到惊讶" },
+    { "pattern": "be amazed to find", "meaning": "惊讶地发现" },
+    { "pattern": "to one's amazement", "meaning": "令某人吃惊的是" },
+    { "pattern": "an amazing performance", "meaning": "精彩的表演" },
+    { "pattern": "amaze the audience", "meaning": "令观众惊叹" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We were {{w}}d at how quickly the little town had changed.",
+      "cn": "我们惊讶于这个小镇变化之快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What {{w}}s me most is how calm she stayed.",
+      "cn": "最让我吃惊的是她竟那么镇定。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The magician {{w}}d the whole room with one trick.",
+      "cn": "魔术师一个戏法就惊住了全场。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "To our {{w}}ment, the door was already open.",
+      "cn": "令我们吃惊的是，门已经开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "amazing / amazed",
+      "text": "-ing 修饰「让人惊的东西」，-ed 修饰「被惊到的人」。这是四级最容易丢分的一条。",
+      "wrong": "I am amazing at the news.",
+      "right": "I am amazed at the news. / The news is amazing."
+    },
+    {
+      "tip": "amaze 的主语",
+      "text": "主语是「让人惊的事物」，不是被惊的人。人被惊到要用被动 be amazed。",
+      "wrong": "I amazed at his answer.",
+      "right": "His answer amazed me. / I was amazed at his answer."
+    },
+    {
+      "tip": "amaze / surprise",
+      "text": "surprise 是「没想到」，程度轻；amaze 是「想不通、被震住」，程度重。夸人表演用 amazing，不用 surprising。",
+      "wrong": "The show was very surprised.",
+      "right": "The show was amazing."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["amaze", "使惊叹（想不通）", "be amazed at"],
+      ["surprise", "使意外（没想到）", "be surprised at"],
+      ["astonish", "使震惊（更书面）", "an astonishing result"],
+      ["impress", "给人留下深刻印象", "be impressed by"],
+      ["shock", "使震惊（多指坏消息）", "be shocked by"],
+      ["puzzle", "使困惑（想不明白）", "be puzzled by"]
+    ],
+    "chant": "想不通 amaze，没想到 surprise，书面震惊 astonish，留下印象 impress，坏消息 shock，想不明白 puzzle。"
+  },
+  "fills": [
+    { "sentence": "We were ___d at the size of the hall.", "answer": "amaze", "hint": "动词：be amazed at（填词根）" },
+    { "sentence": "Her voice is ___ — I've never heard anything like it.", "answer": "amazing", "hint": "-ing 修饰物：令人惊叹" },
+    { "sentence": "To my ___ , he remembered my name.", "answer": "amazement", "hint": "名词：to one's amazement" },
+    { "sentence": "The children watched in ___ as the hat produced flowers.", "answer": "amazement", "hint": "名词：in amazement 惊讶地" },
+    { "sentence": "I was ___ to find the door unlocked.", "answer": "amazed", "hint": "-ed 修饰人：感到惊讶" }
+  ],
+  "review": [
+    "复述帽子里涌出花束的画面",
+    "记住 amasian＝把人打懵",
+    "分清 amazing 与 amazed",
+    "背 to one's amazement"
+  ],
+  "writeSample": "In a dim drawing room a magician in a tailcoat tips his top hat upward and a whole bouquet of orange-red flowers pours out of the brim, petals and sequins scattering in the lamplight, while four or five children stare up open-mouthed, eyes round, not one of them speaking."
+}

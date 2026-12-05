@@ -1,0 +1,115 @@
+{
+  "word": "alter",
+  "ipaUK": "ˈɔːltə",
+  "ipaUS": "ˈɔːltər",
+  "pos": "v.",
+  "gloss": "改变 · 改动（多指小改、局部改） | 改（衣服）尺寸",
+  "skin": {
+    "name": "把花盆重新挪一遍",
+    "hero": "grid",
+    "font": "condensed",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F7F2E6", "paper2": "#E5DCC7",
+      "accent": "#6B5B8A", "accentSoft": "#E2DBEF",
+      "c2": "#A9713F", "c2Soft": "#F0DFCA",
+      "c3": "#4E6E5C", "c3Soft": "#DCE6DE",
+      "ink": "#221F25", "deep": "#2A2433"
+    }
+  },
+  "root": {
+    "stem": "拉丁 alter＝两者中的另一个 → alterare＝变成另一个",
+    "origin": "alter 在拉丁语里是「两个里的另一个」。一对东西，你指了其中一个说「那个」，剩下的就是 alter。把一件事「变成另一个」，就是 alterare。所以这个词天生带「另」的意思：不是推倒重来，而是让它变成另一个样子。英文里它多数指局部、小幅的改动——改一行字、改一件衣服的腰身。",
+    "sense": "另一个 → 变成另一个 → 改动（局部）→ 改衣服尺寸；（同源 alternative＝可以换的那一个）"
+  },
+  "family": [
+    { "pos": "n.", "w": "alteration", "p": "/ˌɔːltəˈreɪʃn/", "m": "改动、修改" },
+    { "pos": "adj.", "w": "alternate", "p": "/ɔːlˈtɜːnət/", "m": "交替的（形近，别混）" },
+    { "pos": "n.", "w": "alternative", "p": "/ɔːlˈtɜːnətɪv/", "m": "替代方案" },
+    { "pos": "v.", "w": "modify", "p": "/ˈmɒdɪfaɪ/", "m": "修改（更书面）" },
+    { "pos": "v.", "w": "change", "p": "/tʃeɪndʒ/", "m": "改变（最通用）" },
+    { "pos": "v.", "w": "adjust", "p": "/əˈdʒʌst/", "m": "调整（调到合适）" }
+  ],
+  "scene": {
+    "main": "午后的花园小径上，女人弯着腰，把石板路两侧的陶盆一盆一盆挪位置：左手边刚摆成一排，右手边还空着两格；她把一只开着蓝花的花盆提起来，换到对面去——东西还是那些东西，只是位置换了",
+    "sub": "alter＝变成另一个：不改本质，只让它换个样子",
+    "template": "alter",
+    "labels": ["挪一挪，换个样"]
+  },
+  "collocations": [
+    { "pattern": "alter a plan", "meaning": "改动计划" },
+    { "pattern": "alter the course of", "meaning": "改变……的走向" },
+    { "pattern": "have sth altered", "meaning": "让人把（衣服）改一下" },
+    { "pattern": "significantly alter", "meaning": "显著改变" },
+    { "pattern": "alter one's mind", "meaning": "改变主意（更常说 change）" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Nothing will {{w}} the fact that he was there that night.",
+      "cn": "什么也改变不了他那晚在场这个事实。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The internet has greatly {{w}}ed the way we read.",
+      "cn": "互联网大大改变了我们的阅读方式。"
+    },
+    {
+      "src": "四级 · 生活场景",
+      "en": "She took the dress to be {{w}}ed at the waist.",
+      "cn": "她把裙子拿去把腰身改小一点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Even a small change in temperature can {{w}} the result.",
+      "cn": "哪怕温度小幅变化，也能改变结果。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "alter / change",
+      "text": "change 最通用，可以完全换掉；alter 通常指在原有基础上改一部分，常用于计划、尺寸、行程、事实。",
+      "wrong": "I altered my phone last year. （想说换新手机）",
+      "right": "I changed my phone last year."
+    },
+    {
+      "tip": "alter / altar",
+      "text": "altar 是教堂里的「祭坛」，同音不同拼。写作时手滑漏个 r 就换了词。",
+      "wrong": "They stood before the alter.",
+      "right": "They stood before the altar."
+    },
+    {
+      "tip": "alter / alternate",
+      "text": "alternate 是「交替、轮流」（alternate days 隔天），不是「改变」。",
+      "wrong": "We need to alternate the schedule. （想说改计划）",
+      "right": "We need to alter the schedule. / The two of them alternate."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["alter", "改动（局部、小幅）", "alter a plan"],
+      ["change", "改变（通用，可彻底换）", "change jobs"],
+      ["modify", "修改（技术、书面）", "modify the design"],
+      ["adjust", "调整（调到合适）", "adjust the volume"],
+      ["transform", "彻底转变（性质变了）", "transform the industry"],
+      ["revise", "修订（文字、条款）", "revise the draft"]
+    ],
+    "chant": "局部小改 alter，通用改变 change，技术修改 modify，调到合适 adjust，脱胎换骨 transform，逐条修订 revise。"
+  },
+  "fills": [
+    { "sentence": "Nothing can ___ what happened that day.", "answer": "alter", "hint": "动词：改变（事实）" },
+    { "sentence": "The tailor ___ed the trousers to fit him.", "answer": "alter", "hint": "动词过去式：改尺寸" },
+    { "sentence": "We had to ___ our travel plans because of the storm.", "answer": "alter", "hint": "动词：改动（计划）" },
+    { "sentence": "Please ___ the volume — it's too loud.", "answer": "adjust", "hint": "辨析：调到合适（不是 alter）" },
+    { "sentence": "The two nurses ___ shifts every twelve hours.", "answer": "alternate", "hint": "形近辨析：交替、轮流" }
+  ],
+  "review": [
+    "复述挪花盆的画面",
+    "记住 alter＝变成另一个，但不推翻本质",
+    "分清 alter / change / adjust",
+    "记住 have sth altered（拿去改衣服）"
+  ],
+  "writeSample": "On a garden path in the afternoon a woman bends over the pots lining both sides of the flagstones, shifting them one by one: the left row is set, two gaps remain on the right, and she lifts a pot of blue flowers over to the other side — the same pots, only rearranged."
+}

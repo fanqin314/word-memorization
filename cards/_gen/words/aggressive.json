@@ -1,0 +1,115 @@
+{
+  "word": "aggressive",
+  "ipaUK": "əˈɡresɪv",
+  "ipaUS": "əˈɡresɪv",
+  "pos": "adj.",
+  "gloss": "有攻击性的 · 好斗的 | 气势逼人的、积极进取的（营销、策略）",
+  "skin": {
+    "name": "铁门里那条狗",
+    "hero": "split",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F2E6", "paper2": "#E3DBC6",
+      "accent": "#A6503A", "accentSoft": "#F0DBD2",
+      "c2": "#546B4E", "c2Soft": "#DCE6D5",
+      "c3": "#5E6B74", "c3Soft": "#DDE4E7",
+      "ink": "#221F1C", "deep": "#2B211C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ gradi（走）→ aggressus＝走上前去（先动手）",
+    "origin": "gradi 是「迈步、走」，ag-gredi 是「朝某人走过去」。中性地说就是走近；可一旦是带着刀、带着火气走过去，这个「向前一步」就变成了「进攻」。所以 aggressive 的底色不是「凶」，而是「主动压上去」——赛场上叫积极进攻，商场上叫强势扩张，同样是「往前多迈了那一步」。",
+    "sense": "朝前走 → 逼近 → 动手进攻 → 好斗、有攻击性 → （不带贬义时）积极进取、强势"
+  },
+  "family": [
+    { "pos": "n.", "w": "aggression", "p": "/əˈɡreʃn/", "m": "侵略；攻击行为" },
+    { "pos": "n.", "w": "aggressor", "p": "/əˈɡresə/", "m": "侵略者" },
+    { "pos": "adv.", "w": "aggressively", "p": "/əˈɡresɪvli/", "m": "气势汹汹地" },
+    { "pos": "adj.", "w": "passive", "p": "/ˈpæsɪv/", "m": "被动的（反义）" },
+    { "pos": "n.", "w": "degree", "p": "/dɪˈɡriː/", "m": "度；学位（同 gradi 词根）" },
+    { "pos": "v.", "w": "progress", "p": "/prəˈɡres/", "m": "前进（同词根 pro- 向前）" }
+  ],
+  "scene": {
+    "main": "白色石墙围着的小院，铁艺大门半掩，一只黄褐色的狗卡在门缝里，前爪抓着栏杆、脖子前伸冲着街面低吼；门外穿白衫绿裙的女人停下脚步，一只手下意识护住手袋，侧身准备绕开",
+    "sub": "gradi＝走：它朝你多走的这一步，就是 aggression",
+    "template": "aggressive",
+    "labels": ["拦在门内的凶"]
+  },
+  "collocations": [
+    { "pattern": "aggressive behaviour", "meaning": "攻击性行为" },
+    { "pattern": "an aggressive dog", "meaning": "凶狗" },
+    { "pattern": "aggressive marketing", "meaning": "强势营销" },
+    { "pattern": "become aggressive", "meaning": "变得好斗" },
+    { "pattern": "aggressive driving", "meaning": "路怒式驾驶" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The dog becomes {{w}} when strangers come near its gate.",
+      "cn": "有陌生人靠近大门时，那条狗就变得凶起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Some companies use {{w}} advertising to win young customers.",
+      "cn": "有些公司用强势的广告争夺年轻顾客。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His {{w}} tone made the whole room quiet.",
+      "cn": "他咄咄逼人的语气让全场安静了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Researchers link {{w}} behaviour in children to too much screen time.",
+      "cn": "研究者把儿童的好斗行为与过多屏幕时间联系起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "褒贬看语境",
+      "text": "说人 aggressive 通常是贬义（咄咄逼人）；说策略、销售、打法时是褒义（积极进取）。写作文夸人别用，容易被读成「凶」。",
+      "wrong": "She is a very aggressive student. （想夸她积极）",
+      "right": "She is a very active / driven student."
+    },
+    {
+      "tip": "aggressive / angry",
+      "text": "angry 是一时的情绪（生气），aggressive 是长期的行为倾向（爱动手、爱压人）。",
+      "wrong": "He got aggressive at me yesterday. （想说「生我气」）",
+      "right": "He got angry with me yesterday."
+    },
+    {
+      "tip": "介词",
+      "text": "形容「对谁凶」用 aggressive towards / toward，不用 to。",
+      "wrong": "The dog is aggressive to strangers.",
+      "right": "The dog is aggressive towards strangers."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["aggressive", "好斗的；强势的", "an aggressive dog"],
+      ["violent", "暴力的（已动手伤人）", "a violent attack"],
+      ["hostile", "敌意的（态度冷硬）", "a hostile look"],
+      ["assertive", "坚定的（褒义，敢表态）", "an assertive leader"],
+      ["fierce", "猛烈的（竞争、动物）", "fierce competition"],
+      ["angry", "生气的（一时情绪）", "angry with sb"]
+    ],
+    "chant": "爱动手 aggressive，已伤人 violent，冷着脸 hostile，敢表态 assertive，拼得猛 fierce，一时气 angry。"
+  },
+  "fills": [
+    { "sentence": "Keep away from that gate — the dog is ___.", "answer": "aggressive", "hint": "形容词：凶、有攻击性" },
+    { "sentence": "The company launched an ___ ad campaign.", "answer": "aggressive", "hint": "形容词：强势的（营销）" },
+    { "sentence": "He becomes ___ towards anyone who disagrees.", "answer": "aggressive", "hint": "形容词：好斗（注意 towards）" },
+    { "sentence": "The team played ___ly in the second half.", "answer": "aggressive", "hint": "副词形式：aggressively（填词根）" },
+    { "sentence": "She was ___ with me for being late.", "answer": "angry", "hint": "辨析：一时生气（不是好斗）" }
+  ],
+  "review": [
+    "复述铁门里那条狗低吼的画面",
+    "记住 gradi＝走，aggressive 是「多迈一步压上去」",
+    "分清褒义用法（强势营销）与贬义用法（凶）",
+    "记牢 aggressive towards"
+  ],
+  "writeSample": "Behind a white stone wall an iron gate stands ajar, a tan dog wedged in the gap with its paws on the bars and its neck stretched out, growling at the street; outside, a woman in a white blouse and green skirt stops short, one hand guarding her bag, turning to walk around."
+}

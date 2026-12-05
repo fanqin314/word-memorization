@@ -1,0 +1,115 @@
+{
+  "word": "fund",
+  "ipaUK": "fʌnd",
+  "ipaUS": "fʌnd",
+  "pos": "n. / v.",
+  "gloss": "n. 资金 · 基金 · 储备 | v. 资助、为……提供资金",
+  "skin": {
+    "name": "院子里那只玻璃罐",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 116,
+    "palette": {
+      "paper": "#F7F3E3", "paper2": "#E5DCC2",
+      "accent": "#8C6239", "accentSoft": "#EFDDCB",
+      "c2": "#4F6E58", "c2Soft": "#DAE5DC",
+      "c3": "#6A6B84", "c3Soft": "#E3E3EE",
+      "ink": "#211E19", "deep": "#2A231B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 fundus＝底、底部（地产的底子）→ 底钱 → 资金",
+    "origin": "fundus 是「底」——一块地的底、一只碗的底。古罗马人讲家产，说的是「底子」：有这块底，才有上面的收成。于是「底钱」叫 fund，公司留着不动的那笔底也叫 fund。再往下一步，把钱垫在某个事情底下、让它能立起来，就是动词 fund（资助）。所以资金和资助，说的是同一件事：给一样东西垫个底。",
+    "sense": "底 → 底钱、本钱 → 资金、基金、储备 → 垫钱托起来（资助）"
+  },
+  "family": [
+    { "pos": "n.", "w": "funding", "p": "/ˈfʌndɪŋ/", "m": "（拨给的）经费" },
+    { "pos": "n.", "w": "refund", "p": "/ˈriːfʌnd/", "m": "退款（退回去的底钱）" },
+    { "pos": "adj.", "w": "fundamental", "p": "/ˌfʌndəˈmentl/", "m": "根本的（同 fundus 词根）" },
+    { "pos": "n.", "w": "foundation", "p": "/faʊnˈdeɪʃn/", "m": "地基；基金会（同词根）" },
+    { "pos": "n.", "w": "capital", "p": "/ˈkæpɪtl/", "m": "资本" },
+    { "pos": "n.", "w": "budget", "p": "/ˈbʌdʒɪt/", "m": "预算" }
+  ],
+  "scene": {
+    "main": "院子里的木桌旁，一家人围着一只大玻璃罐：爸爸捏着纸币往罐口送，两个孩子踮脚往里看，妈妈扶着罐身；罐底已经铺了一层硬币和纸币，旁边草地上架着秋千——这一罐不是为了花，是为了攒出一个底",
+    "sub": "fundus＝底：给一件事垫个底的钱，就是 fund",
+    "template": "fund",
+    "labels": ["垫个底的钱"]
+  },
+  "collocations": [
+    { "pattern": "raise funds", "meaning": "筹集资金" },
+    { "pattern": "a fund for", "meaning": "为……设立的基金" },
+    { "pattern": "government funding", "meaning": "政府拨款" },
+    { "pattern": "fund a project", "meaning": "资助一个项目" },
+    { "pattern": "be short of funds", "meaning": "资金短缺" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school {{w}}ed the trip with money from parents.",
+      "cn": "学校用家长的钱资助了这次出行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The project was delayed for lack of {{w}}s.",
+      "cn": "这个项目因资金不足而推迟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They are raising {{w}}s for a new library.",
+      "cn": "他们在为新图书馆筹款。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Research in this field depends on public {{w}}ing.",
+      "cn": "这一领域的研究靠公共经费支持。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fund / fond",
+      "text": "fund 是资金；fond 是「喜爱的」（be fond of）。只差一个字母，作文里常写错。",
+      "wrong": "I am very fund of music.",
+      "right": "I am very fond of music."
+    },
+    {
+      "tip": "可数不可数",
+      "text": "泛指「资金」用复数 funds 或不可数 funding；指「一项基金」可数，用 a fund。",
+      "wrong": "The project needs more fund.",
+      "right": "The project needs more funds / more funding. / set up a fund"
+    },
+    {
+      "tip": "动词不接 to",
+      "text": "fund 是及物动词，直接接被资助的对象，不加 to、for。",
+      "wrong": "They funded to the research.",
+      "right": "They funded the research."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["fund", "资金；基金（垫底的钱）", "raise funds"],
+      ["funding", "经费（拨付的行为/款项）", "government funding"],
+      ["capital", "资本（用于生利的本钱）", "working capital"],
+      ["budget", "预算（计划好的开支）", "on a tight budget"],
+      ["scholarship", "奖学金", "win a scholarship"],
+      ["donation", "捐款", "make a donation"]
+    ],
+    "chant": "垫底的钱 fund，拨付经费 funding，生利本钱 capital，计划开支 budget，奖学 scholarship，捐赠 donation。"
+  },
+  "fills": [
+    { "sentence": "They are raising ___s to build a new library.", "answer": "fund", "hint": "名词复数：筹集资金" },
+    { "sentence": "The programme is ___ed by the city government.", "answer": "fund", "hint": "动词：资助（被动）" },
+    { "sentence": "We are short of ___ at the moment.", "answer": "funds", "hint": "名词复数：资金短缺" },
+    { "sentence": "She is very ___ of old films.", "answer": "fond", "hint": "形近辨析：be fond of 喜爱" },
+    { "sentence": "The company keeps a ___ for emergencies.", "answer": "fund", "hint": "名词：一笔基金" }
+  ],
+  "review": [
+    "复述院子里往玻璃罐投钱的画面",
+    "记住 fundus＝底，fund 是给事情垫底的钱",
+    "分清 fund 与 fond",
+    "记牢 raise funds / be short of funds"
+  ],
+  "writeSample": "Around a wooden table in a yard a family gathers over a big glass jar: the father feeds a note toward the mouth of it, two children rise on tiptoe to look in, the mother steadies the jar; coins and notes already line the bottom, and a swing frame stands on the grass behind."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "sign",
+  "ipaUK": "saɪn",
+  "ipaUS": "saɪn",
+  "pos": "n. / v.",
+  "gloss": "n. 迹象 · 征兆 | 招牌、标牌 | 手势、信号 | v. 签名；签约",
+  "skin": {
+    "name": "抬头看见那层乌云",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 118,
+    "palette": {
+      "paper": "#F4F2E6", "paper2": "#DDDAC6",
+      "accent": "#59687A", "accentSoft": "#DCE2E9",
+      "c2": "#A9743C", "c2Soft": "#EFDECA",
+      "c3": "#6C7A52", "c3Soft": "#E3E7D5",
+      "ink": "#1E2226", "deep": "#242B33"
+    }
+  },
+  "root": {
+    "stem": "拉丁 signum＝记号、标记（军旗、印章、星座都用它）",
+    "origin": "signum 在拉丁语里是一块「做上去的记号」：队伍前面的旗、封蜡上的印、天上认得出的星。凡是「能让人认出点什么」的东西，都是 sign。所以它一手伸向「证据」——乌云是雨的 sign；一手伸向「招牌」——店门口挂的那块；还有一手伸向「手势」——手一比划，就是个记号。动词「签名」也是同一层：签下去，就是留下你的记号。",
+    "sense": "记号 → 征兆、迹象 → 招牌、标牌 → 手势、信号 → 留下记号（签名、签约）"
+  },
+  "family": [
+    { "pos": "n.", "w": "signal", "p": "/ˈsɪɡnəl/", "m": "信号（传出去的记号）" },
+    { "pos": "n.", "w": "signature", "p": "/ˈsɪɡnətʃə/", "m": "签名" },
+    { "pos": "adj.", "w": "significant", "p": "/sɪɡˈnɪfɪkənt/", "m": "重要的、有意义的（同词根）" },
+    { "pos": "n.", "w": "design", "p": "/dɪˈzaɪn/", "m": "设计（画上记号）" },
+    { "pos": "n.", "w": "symptom", "p": "/ˈsɪmptəm/", "m": "症状（病的迹象）" },
+    { "pos": "n.", "w": "symbol", "p": "/ˈsɪmbl/", "m": "象征、符号" }
+  ],
+  "scene": {
+    "main": "旷野里，女人背着包站住，一只手压在包带上，仰头往天上看；头顶的云层压得很低、颜色一块深一块更深，风把她的头发和衣角都往一边吹——雨还没落下来，可征兆已经挂在天上了",
+    "sub": "signum＝记号：天上那块记号，就是雨的先声",
+    "template": "sign",
+    "labels": ["先声"]
+  },
+  "collocations": [
+    { "pattern": "a sign of", "meaning": "……的迹象" },
+    { "pattern": "sign up for", "meaning": "报名参加" },
+    { "pattern": "sign a contract", "meaning": "签合同" },
+    { "pattern": "no sign of", "meaning": "没有……的迹象" },
+    { "pattern": "a warning sign", "meaning": "警告标志" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Dark clouds are often a {{w}} of rain.",
+      "cn": "乌云常常是下雨的征兆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is no {{w}} that the price will fall.",
+      "cn": "没有迹象表明价格会下跌。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I've ___ed up for the evening class.",
+      "cn": "我报了晚班课。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Both sides ___ed the agreement on Monday.",
+      "cn": "双方在周一签署了协议。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sign / sigh",
+      "text": "sign 是记号、签名；sigh 是叹气。拼写只差一个字母，读音也不同（/saɪn/ 对 /saɪ/）。",
+      "wrong": "He gave a deep sign.",
+      "right": "He gave a deep sigh."
+    },
+    {
+      "tip": "a sign of / a sign for",
+      "text": "「……的迹象」用 a sign of；「给……的牌子/指示」用 a sign for。",
+      "wrong": "a sign of the exit",
+      "right": "a sign for the exit / a sign of trouble"
+    },
+    {
+      "tip": "sign up 的介词",
+      "text": "报名参加课程、活动用 sign up for；加入组织用 sign up with。",
+      "wrong": "I signed up the course.",
+      "right": "I signed up for the course."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["sign", "迹象；招牌；签名", "a sign of rain"],
+      ["signal", "信号（有意发出的）", "a phone signal"],
+      ["symptom", "症状（病的表现）", "flu symptoms"],
+      ["symbol", "象征（代表某个概念）", "a symbol of peace"],
+      ["mark", "痕迹；标记", "a mark on the wall"],
+      ["evidence", "证据（能证明的）", "evidence of change"]
+    ],
+    "chant": "征兆招牌 sign，有意发出 signal，病的表现 symptom，代表概念 symbol，留下的痕 mark，能证明的 evidence。"
+  },
+  "fills": [
+    { "sentence": "There is no ___ of improvement yet.", "answer": "sign", "hint": "名词：迹象（no sign of）" },
+    { "sentence": "Please ___ your name at the bottom.", "answer": "sign", "hint": "动词：签名" },
+    { "sentence": "She ___ed up for the swimming class.", "answer": "sign", "hint": "动词：sign up for 报名" },
+    { "sentence": "He let out a long ___.", "answer": "sigh", "hint": "形近辨析：叹气（不是 sign）" },
+    { "sentence": "A red light is a ___ to stop.", "answer": "signal", "hint": "辨析：有意发出的信号" }
+  ],
+  "review": [
+    "复述旷野里抬头看乌云的女人",
+    "记住 signum＝记号，sign 可以是证据也可以是招牌",
+    "分清 sign 与 sigh",
+    "记牢 sign up for / a sign of"
+  ],
+  "writeSample": "Out in the open country a woman with a pack stops, one hand pressed to the strap, and lifts her face to the sky; the cloud above is low and blotched dark over darker, and the wind has pushed her hair and the hem of her coat to one side — the rain has not fallen, but the mark of it is already overhead."
+}

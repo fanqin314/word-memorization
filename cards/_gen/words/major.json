@@ -1,0 +1,115 @@
+{
+  "word": "major",
+  "ipaUK": "ˈmeɪdʒə",
+  "ipaUS": "ˈmeɪdʒər",
+  "pos": "adj. / n. / v.",
+  "gloss": "adj. 主要的、重大的 | n. 专业；少校 | v. 主修（major in）",
+  "skin": {
+    "name": "塌下来的那片屋顶",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F7F2E3", "paper2": "#E4DBC4",
+      "accent": "#8A5A3C", "accentSoft": "#EFDCD0",
+      "c2": "#4E6F65", "c2Soft": "#DAE6E0",
+      "c3": "#6E6A48", "c3Soft": "#E8E4CE",
+      "ink": "#211D19", "deep": "#2A221D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 magnus（大）的比较级 maior → major＝更大的",
+    "origin": "magnus 是「大」，maior 是「更大」——两个里挑得出的那个大的。所以 major 天生是比较出来的：不是「大」，是「相比之下更大」。一片屋顶塌了，别的都还好，塌的这片就是 major 的那部分损失。军队里 major 是少校，也是同一根：比上尉「更大」一级。大学里 major 是主修，指你那门「分量更大」的学问。",
+    "sense": "更大 → 主要的、重大的 → （军衔）少校 → （学业）主修"
+  },
+  "family": [
+    { "pos": "n.", "w": "majority", "p": "/məˈdʒɒrəti/", "m": "多数（the majority of）" },
+    { "pos": "adj.", "w": "minor", "p": "/ˈmaɪnə/", "m": "次要的（反义）" },
+    { "pos": "n.", "w": "minority", "p": "/maɪˈnɒrəti/", "m": "少数" },
+    { "pos": "adj.", "w": "maximum", "p": "/ˈmæksɪməm/", "m": "最大的（同 magnus 词根）" },
+    { "pos": "n.", "w": "magnitude", "p": "/ˈmæɡnɪtjuːd/", "m": "大小；重要性" },
+    { "pos": "v.", "w": "magnify", "p": "/ˈmæɡnɪfaɪ/", "m": "放大" }
+  ],
+  "scene": {
+    "main": "郊外一栋平房，屋顶整片塌了下来，木梁和瓦片堆在客厅上方，墙面裂到窗框；一个男人站在院子里抬头看，手里还捏着电话，脚边是掉下来的断枝和碎瓦——房子别处都还好，塌的只是这一片，可这一片就是全部的损失",
+    "sub": "maior＝更大：几处损坏里最大的那处，才叫 major",
+    "template": "major",
+    "labels": ["最大的那一处"]
+  },
+  "collocations": [
+    { "pattern": "a major problem", "meaning": "重大问题" },
+    { "pattern": "major in", "meaning": "主修（专业）" },
+    { "pattern": "the major cause of", "meaning": "……的主要原因" },
+    { "pattern": "major cities", "meaning": "主要城市" },
+    { "pattern": "a major role", "meaning": "重要作用" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Traffic jams are a {{w}} problem in big cities.",
+      "cn": "堵车是大城市的一个重大问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s in computer science at that university.",
+      "cn": "她在那所大学主修计算机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Lack of sleep is a {{w}} cause of poor grades.",
+      "cn": "缺觉是成绩差的一个主要原因。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The storm caused {{w}} damage to the roof.",
+      "cn": "暴风雨给屋顶造成了重大损坏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "major 后面不加 than",
+      "text": "它已经从比较级来，但现代英语里作形容词时不再接 than，要比较用 larger / more important。",
+      "wrong": "This problem is major than that one.",
+      "right": "This problem is bigger than that one. / This is the major problem."
+    },
+    {
+      "tip": "major / majority",
+      "text": "major 是形容词（主要的），the majority of 是「大多数」。写「大多数学生」别写 the major of students。",
+      "wrong": "The major of students passed.",
+      "right": "The majority of students passed."
+    },
+    {
+      "tip": "主修的介词",
+      "text": "major in + 专业；名词用法说 my major is ...，不加 in。",
+      "wrong": "My major is in English.",
+      "right": "I major in English. / My major is English."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["major", "主要的、重大的", "a major problem"],
+      ["main", "主要的（数量上居首）", "the main reason"],
+      ["chief", "首要的（地位最高）", "the chief engineer"],
+      ["minor", "次要的、轻微的", "a minor injury"],
+      ["primary", "首要的、初级的", "primary concern"],
+      ["significant", "显著的（有统计学分量）", "a significant rise"]
+    ],
+    "chant": "分量重大 major，数量居首 main，地位最高 chief，轻微次要 minor，首要初级 primary，显著可观 significant。"
+  },
+  "fills": [
+    { "sentence": "Cost is the ___ reason we chose this one.", "answer": "major", "hint": "形容词：主要的" },
+    { "sentence": "He ___s in mechanical engineering.", "answer": "major", "hint": "动词：major in 主修" },
+    { "sentence": "The ___ity of students live on campus.", "answer": "major", "hint": "名词形式：majority（填词根）" },
+    { "sentence": "The accident caused ___ damage to the bridge.", "answer": "major", "hint": "形容词：重大的（损坏）" },
+    { "sentence": "She had a ___ injury, nothing serious.", "answer": "minor", "hint": "反义辨析：轻微的" }
+  ],
+  "review": [
+    "复述塌屋顶的那栋平房",
+    "记住 maior＝更大，major 是比较出来的",
+    "分清 major / majority / minor",
+    "记牢 major in 与 my major is"
+  ],
+  "writeSample": "On the edge of town a low house has lost its whole roof: beams and tiles heaped above the sitting room, a crack running down the wall to the window frame; a man stands in the yard looking up, a phone still in his hand, broken branches and shattered tiles at his feet."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "adopt",
+  "ipaUK": "əˈdɒpt",
+  "ipaUS": "əˈdɑːpt",
+  "pos": "v.",
+  "gloss": "收养 | 采纳、采用 | 承袭（说法、姿态）",
+  "skin": {
+    "name": "把苗挪进自己园子",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F7F3E4", "paper2": "#E6DEC6",
+      "accent": "#587B4E", "accentSoft": "#DAE6D3",
+      "c2": "#B4783C", "c2Soft": "#F1E1C8",
+      "c3": "#5A6E76", "c3Soft": "#DEE6E8",
+      "ink": "#1F241E", "deep": "#28331F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 adoptare＝ad（向）+ optare（挑选）→ 挑过来归自己",
+    "origin": "optare 是「挑、选」，adoptare 是「把挑中的东西往自己这边拿」。古罗马人立嗣，就是在一群孩子里挑一个，法律上认作自己的——这是 adopt 最古老的一层：挑中，然后归我。后来不止孩子：一个办法、一种制度、一句说法，只要被挑过来、往自己身上用，都叫 adopt。中文「采纳」的「采」，正是「摘下来带走」。",
+    "sense": "挑中 → 领回家（收养）→ 挑来为我所用（采纳、采用）→ 连说法姿态都照搬（承袭）"
+  },
+  "family": [
+    { "pos": "n.", "w": "adoption", "p": "/əˈdɒpʃn/", "m": "收养；采用" },
+    { "pos": "adj.", "w": "adopted", "p": "/əˈdɒptɪd/", "m": "被收养的；采用的" },
+    { "pos": "adj.", "w": "adoptive", "p": "/əˈdɒptɪv/", "m": "收养关系的（adoptive parents）" },
+    { "pos": "v.", "w": "adapt", "p": "/əˈdæpt/", "m": "适应；改编（形近词）" },
+    { "pos": "v.", "w": "opt", "p": "/ɒpt/", "m": "选择（opt for）" },
+    { "pos": "n.", "w": "option", "p": "/ˈɒpʃn/", "m": "选项" },
+    { "pos": "adj.", "w": "optional", "p": "/ˈɒpʃənl/", "m": "可选的" }
+  ],
+  "scene": {
+    "main": "正午的菜园里，戴草帽的农妇蹲在一排幼苗前，一手扶苗一手用小铲把土压实，脚边放着一只长嘴浇水壶；旁边是整好的空垄——这些苗是从别处起出来，挪到她自己这块地里养",
+    "sub": "optare＝挑：挑中的苗，挪进自家园子，就是 adopt",
+    "template": "adopt",
+    "labels": ["挪过来归自己"]
+  },
+  "collocations": [
+    { "pattern": "adopt a child", "meaning": "收养孩子" },
+    { "pattern": "adopt a policy / measure", "meaning": "采取政策、措施" },
+    { "pattern": "adopt an approach", "meaning": "采用某种方法" },
+    { "pattern": "adopt a resolution", "meaning": "通过决议" },
+    { "pattern": "be widely adopted", "meaning": "被广泛采用" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school {{w}}ed a new rule on mobile phones last term.",
+      "cn": "学校上学期采用了一条关于手机的新规。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "More and more cities are {{w}}ing green building standards.",
+      "cn": "越来越多的城市在采用绿色建筑标准。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}}ed a girl from the same town.",
+      "cn": "他们收养了一个同镇的姑娘。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The method was first {{w}}ed in Japan and later spread to Europe.",
+      "cn": "这一方法先在日本被采用，后来传到欧洲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "adopt / adapt",
+      "text": "adopt 是「拿过来用」，adapt 是「改一改让它合适」。形近但方向相反：一个是取，一个是改。",
+      "wrong": "It takes time to adopt to a new city. （应为 adapt）",
+      "right": "It takes time to adapt to a new city."
+    },
+    {
+      "tip": "adopt / adopt to",
+      "text": "adopt 直接接宾语，不加 to、不加 from。它是及物动词，宾语就是被拿过来的东西。",
+      "wrong": "We adopted to the new system.",
+      "right": "We adopted the new system."
+    },
+    {
+      "tip": "收养的两种说法",
+      "text": "血缘上讲「被收养的」用 adopted（adopted son）；讲父母这一方用 adoptive（adoptive parents）。",
+      "wrong": "His adoptive son is ten. （想说孩子）",
+      "right": "His adopted son is ten. / His adoptive parents live in Chengdu."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["adopt", "采用（拿来当自己的）", "adopt a plan"],
+      ["adapt", "改编、适应（改到合适）", "adapt to noise"],
+      ["apply", "应用（把原理用到某处）", "apply theory to practice"],
+      ["employ", "使用（工具、手段）", "employ a method"],
+      ["take up", "开始从事；占（时间空间）", "take up yoga"],
+      ["accept", "接受（别人给的）", "accept an offer"]
+    ],
+    "chant": "拿来我用 adopt，改到合适 adapt，原理落地 apply，使用工具 employ，开始从事 take up，别人给我 accept。"
+  },
+  "fills": [
+    { "sentence": "The committee voted to ___ the new safety rules.", "answer": "adopt", "hint": "动词：采纳（规则）" },
+    { "sentence": "They ___ a boy from the neighbouring town.", "answer": "adopted", "hint": "动词过去式：收养" },
+    { "sentence": "Many schools have ___ this teaching method.", "answer": "adopted", "hint": "动词过去分词：被采用" },
+    { "sentence": "It took her a year to ___ to the cold weather.", "answer": "adapt", "hint": "形近辨析：适应（不是 adopt）" },
+    { "sentence": "We should ___ a more practical approach.", "answer": "adopt", "hint": "动词：采用（方法）" }
+  ],
+  "review": [
+    "复述菜园移苗的画面",
+    "记住 optare＝挑，adopt 是挑过来归自己",
+    "分清 adopt 与 adapt",
+    "背下 three collocations：adopt a policy / an approach / a child"
+  ],
+  "writeSample": "At noon in a kitchen garden a woman in a straw hat kneels before a row of seedlings, steadying one with a hand while pressing the soil down with a trowel, a long-spouted watering can at her feet and a freshly dug empty bed beside her — these seedlings were lifted elsewhere and moved into her own plot."
+}

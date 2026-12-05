@@ -1,0 +1,115 @@
+{
+  "word": "simply",
+  "ipaUK": "ˈsɪmpli",
+  "ipaUS": "ˈsɪmpli",
+  "pos": "adv.",
+  "gloss": "仅仅 · 只不过 | 简单地、朴素地 | 简直、实在（加强语气）",
+  "skin": {
+    "name": "一桌不讲究的早饭",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F8F3E5", "paper2": "#E7DDC5",
+      "accent": "#A8734A", "accentSoft": "#F0DDCE",
+      "c2": "#5A7160", "c2Soft": "#DCE6DE",
+      "c3": "#7A6B4E", "c3Soft": "#EAE2CC",
+      "ink": "#211E1A", "deep": "#2C241D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 simplex（一层的、不折叠的）→ simple + -ly",
+    "origin": "simplex 拆开是 sim-（一）+ plex（折）——只有一层、没有折叠。一件东西不折叠、不多层，就是「简单」。所以 simple 的底色不是「容易」，而是「不复杂」：一层就是一层。simply 顺着这条路走：一是「只是、仅仅」（没有别的层），二是「简单地、朴素地」（不加装饰），三是往语气上使力——「简直是」（没有回旋余地）。",
+    "sense": "一层不折 → 不复杂（简单）→ 没有别的（仅仅）→ 不加装饰（朴素）→ 语气到底（简直）"
+  },
+  "family": [
+    { "pos": "adj.", "w": "simple", "p": "/ˈsɪmpl/", "m": "简单的；朴素的" },
+    { "pos": "n.", "w": "simplicity", "p": "/sɪmˈplɪsəti/", "m": "简单、朴素" },
+    { "pos": "v.", "w": "simplify", "p": "/ˈsɪmplɪfaɪ/", "m": "简化" },
+    { "pos": "adj.", "w": "complex", "p": "/ˈkɒmpleks/", "m": "复杂的（反义，同 plex 词根）" },
+    { "pos": "adj.", "w": "complicated", "p": "/ˈkɒmplɪkeɪtɪd/", "m": "复杂难懂的" },
+    { "pos": "adv.", "w": "merely", "p": "/ˈmɪəli/", "m": "仅仅（更书面）" }
+  ],
+  "scene": {
+    "main": "窗边的餐桌，桌布是素色的：一篮面包、一小碟水果、一杯黑咖啡、一块切开的蛋糕，没有花、没有烛台；女人一手托着腮，另一手搭在桌沿，安安静静看着这一桌——什么都不讲究，够吃就行",
+    "sub": "simplex＝只有一层：不加层、不加装饰，就是 simple",
+    "template": "simply",
+    "labels": ["一层，不加装饰"]
+  },
+  "collocations": [
+    { "pattern": "simply because", "meaning": "仅仅因为" },
+    { "pattern": "put it simply", "meaning": "简单说吧" },
+    { "pattern": "simply put", "meaning": "简而言之" },
+    { "pattern": "quite simply the best", "meaning": "简直是最好的" },
+    { "pattern": "live simply", "meaning": "过简朴的生活" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He left {{w}} because he was tired of the noise.",
+      "cn": "他离开，仅仅因为他厌倦了那些吵闹。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} put, the plan costs too much.",
+      "cn": "简单说吧，这方案太贵了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} couldn't believe my eyes.",
+      "cn": "我简直不敢相信自己的眼睛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live {{w}}, growing most of their own food.",
+      "cn": "他们过得很朴素，大部分吃的自己种。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "simply / simple",
+      "text": "simply 是副词，修饰动词或形容词；simple 是形容词，修饰名词。写作里最常见的错是拿 simply 修饰名词。",
+      "wrong": "It is a simply question.",
+      "right": "It is a simple question. / It is simply a question."
+    },
+    {
+      "tip": "simply 的两个位置，意思不同",
+      "text": "放动词前是「仅仅」；放形容词/动词前加强语气是「简直」。simply because 永远是「仅仅因为」。",
+      "wrong": "He simply is tired. （位置散了，读起来别扭）",
+      "right": "He is simply tired. / He left simply because he was tired."
+    },
+    {
+      "tip": "别用 very simply",
+      "text": "simply 自己已经到底，不再加 very；要强调说 quite simply。",
+      "wrong": "It is very simply done.",
+      "right": "It is quite simply done. / It is done very simply."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["simply", "仅仅；简单地；简直", "simply because"],
+      ["only", "只（限定数量）", "only two of us"],
+      ["merely", "仅仅（书面，轻蔑感）", "merely a guess"],
+      ["just", "只是；刚刚（口语）", "just a minute"],
+      ["purely", "纯粹地（不含别的成分）", "purely by chance"],
+      ["plainly", "明白地；朴素地", "plainly dressed"]
+    ],
+    "chant": "仅仅 simply，限定数量 only，书面轻蔑 merely，口语只是 just，纯粹不含 purely，朴素明白 plainly。"
+  },
+  "fills": [
+    { "sentence": "I did it ___ because you asked me to.", "answer": "simply", "hint": "副词：仅仅（simply because）" },
+    { "sentence": "___ put, we don't have enough money.", "answer": "Simply", "hint": "固定说法：simply put 简而言之" },
+    { "sentence": "The room was ___ furnished — a bed and a chair.", "answer": "simply", "hint": "副词：朴素地" },
+    { "sentence": "That was ___ the best meal I've had.", "answer": "simply", "hint": "副词：简直（加强语气）" },
+    { "sentence": "It's a ___ question, no need to worry.", "answer": "simple", "hint": "辨析：形容词 simple（不是 simply）" }
+  ],
+  "review": [
+    "复述窗边那桌不讲究的早饭",
+    "记住 simplex＝只有一层，simple 的本义不是「容易」",
+    "分清 simply 与 simple 的词性",
+    "背 simply put / simply because"
+  ],
+  "writeSample": "At a window table the cloth is plain: a basket of bread, a small dish of fruit, a cup of black coffee, a slice of cake, no flowers and no candlesticks; a woman rests her cheek on one hand, the other on the table edge, looking quietly at the meal."
+}

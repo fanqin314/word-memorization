@@ -1,0 +1,115 @@
+{
+  "word": "central",
+  "ipaUK": "ˈsentrəl",
+  "ipaUS": "ˈsentrəl",
+  "pos": "adj.",
+  "gloss": "中心的 · 中央的 | 主要的、至关重要的",
+  "skin": {
+    "name": "全镇的水都汇在这一点",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F3E3", "paper2": "#E6DCC2",
+      "accent": "#9A6A3C", "accentSoft": "#F0DEC8",
+      "c2": "#4E6C63", "c2Soft": "#DAE5DF",
+      "c3": "#6C6A82", "c3Soft": "#E4E3EE",
+      "ink": "#221E19", "deep": "#2B231C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 centrum（圆心、中心点）← 希腊 kentron（圆规的尖脚）",
+    "origin": "kentron 是圆规扎下去的那只尖脚——所有半径都从它出发。所以 central 的画面感很强：四周的东西朝着一个点收拢，或者从一个点铺开。地理上它是「城中心」，道理上它是「要害」：一件事 central，就是说别的都围着它转。中文「中心」两个字，一半是位置，一半是分量。",
+    "sense": "圆心 → 中间的位置 → 起枢纽作用 → 主要的、至关重要的"
+  },
+  "family": [
+    { "pos": "n.", "w": "centre / center", "p": "/ˈsentə/", "m": "中心（英/美拼写）" },
+    { "pos": "v.", "w": "concentrate", "p": "/ˈkɒnsntreɪt/", "m": "集中（同词根）" },
+    { "pos": "adj.", "w": "concentric", "p": "/kənˈsentrɪk/", "m": "同心的（同心圆）" },
+    { "pos": "adv.", "w": "centrally", "p": "/ˈsentrəli/", "m": "在中心地" },
+    { "pos": "adj.", "w": "eccentric", "p": "/ɪkˈsentrɪk/", "m": "古怪的（偏离圆心）" },
+    { "pos": "n.", "w": "centimetre", "p": "/ˈsentɪmiːtə/", "m": "厘米（百分之一米）" }
+  ],
+  "scene": {
+    "main": "从高处俯瞰一座南欧小镇：圆形的广场正落在正中，一座喷泉立在圆心，八条石子路从喷泉朝八方散出去；广场四周是对称修剪的绿篱、长椅和橘色屋顶的房子——所有路都从这里出发，也都回到这里",
+    "sub": "kentron＝圆规的尖脚：一切都从这一点量起",
+    "template": "central",
+    "labels": ["都从这一点量起"]
+  },
+  "collocations": [
+    { "pattern": "central heating", "meaning": "集中供暖" },
+    { "pattern": "the central idea", "meaning": "中心思想" },
+    { "pattern": "play a central role", "meaning": "起核心作用" },
+    { "pattern": "central government", "meaning": "中央政府" },
+    { "pattern": "in central China", "meaning": "在华中枢地区" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel is very {{w}} — you can walk to the station.",
+      "cn": "这家酒店位置很中心，走到车站就行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading plays a {{w}} role in learning a language.",
+      "cn": "阅读在语言学习中起核心作用。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} idea of the passage is easy to find.",
+      "cn": "这篇文章的中心思想很容易找。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most {{w}} banks cut interest rates last month.",
+      "cn": "多数中央银行上个月降了息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "central / middle",
+      "text": "middle 是「中间的位置」，纯粹的方位词；central 除了位置，还带「枢纽、重要」的意思。说位置重要用 central。",
+      "wrong": "He sat in the central of the row.",
+      "right": "He sat in the middle of the row. / a central position"
+    },
+    {
+      "tip": "英式拼写",
+      "text": "英式 centre、美式 center；但形容词两边都是 central，别写成 centrel。",
+      "wrong": "centrel",
+      "right": "central"
+    },
+    {
+      "tip": "central 不接 to 之外的介词",
+      "text": "「对……至关重要」用 central to，这是固定搭配。",
+      "wrong": "Trust is central for a team.",
+      "right": "Trust is central to a team."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["central", "中心的；核心的", "a central role"],
+      ["middle", "中间（位置）", "the middle of the road"],
+      ["main", "主要的（最大那个）", "the main road"],
+      ["key", "关键的（起决定作用）", "a key factor"],
+      ["core", "核心的（最里面那层）", "core values"],
+      ["inner", "内部的", "the inner circle"]
+    ],
+    "chant": "枢纽中心 central，位置中间 middle，最大主要 main，起决定 key，最里那层 core，内里 inner。"
+  },
+  "fills": [
+    { "sentence": "The station is in a very ___ part of the city.", "answer": "central", "hint": "形容词：中心的（位置）" },
+    { "sentence": "Trust is ___ to any team.", "answer": "central", "hint": "固定搭配：central to" },
+    { "sentence": "What is the ___ idea of this paragraph?", "answer": "central", "hint": "形容词：中心思想" },
+    { "sentence": "He sat in the ___ of the front row.", "answer": "middle", "hint": "辨析：方位「中间」（不是 central）" },
+    { "sentence": "They ___ed all the files in one folder.", "answer": "concentrate", "hint": "同根动词：concentrate（集中）" }
+  ],
+  "review": [
+    "复述俯瞰小镇圆形广场的画面",
+    "记住 kentron＝圆规尖脚，一切都从这点量起",
+    "分清 central 与 middle",
+    "记牢 central to"
+  ],
+  "writeSample": "Seen from above, a southern European town places its round square dead centre, a fountain at the middle of it and eight gravel paths fanning outward; clipped hedges, benches and orange roofs ring the square — every road starts here and every road returns."
+}

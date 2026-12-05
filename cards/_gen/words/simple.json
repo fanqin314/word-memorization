@@ -1,0 +1,115 @@
+{
+  "word": "simple",
+  "ipaUK": "ˈsɪmpl",
+  "ipaUS": "ˈsɪmpl",
+  "pos": "adj.",
+  "gloss": "简单的 · 不复杂的 | 朴素的、不讲究的 | 单纯的、plain 的（simple truth）",
+  "skin": {
+    "name": "一个人拼一幅拼图",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 116,
+    "palette": {
+      "paper": "#F8F3E4", "paper2": "#E6DCC3",
+      "accent": "#7B6A46", "accentSoft": "#EAE3CE",
+      "c2": "#4E6F62", "c2Soft": "#D9E5DE",
+      "c3": "#A9723E", "c3Soft": "#EFDFC9",
+      "ink": "#211E19", "deep": "#2A241C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 simplex＝sim-（一）+ plex（折）→ 只有一层，不折叠",
+    "origin": "plex 是「折叠」，duplex 是「双折的」（ duplex 公寓就是一层叠一层）。simplex 只有一折都没有——平平展展的一层。所以 simple 的本义是「结构上不层叠」，不是「做起来容易」。一幅拼图块数少、一张桌子四条腿，都是 simple；而「容易」是它的结果，不是它的本义。分清这一点，才好理解 simple 为什么还能表示「朴素」——不加层、不加装饰。",
+    "sense": "一层不折 → 结构简单 → 容易 → 不加装饰（朴素）→ 不复杂（单纯）"
+  },
+  "family": [
+    { "pos": "adv.", "w": "simply", "p": "/ˈsɪmpli/", "m": "仅仅；简单地" },
+    { "pos": "n.", "w": "simplicity", "p": "/sɪmˈplɪsəti/", "m": "简单、朴素" },
+    { "pos": "v.", "w": "simplify", "p": "/ˈsɪmplɪfaɪ/", "m": "简化" },
+    { "pos": "n.", "w": "duplex", "p": "/ˈdjuːpleks/", "m": "双层的（同 plex 词根）" },
+    { "pos": "adj.", "w": "complex", "p": "/ˈkɒmpleks/", "m": "复杂的（反义）" },
+    { "pos": "adj.", "w": "easy", "p": "/ˈiːzi/", "m": "容易的（强调不费力）" }
+  ],
+  "scene": {
+    "main": "男孩趴在桌前拼一幅拼图：已经拼好的大半是一幅山与湖的小风景，块数不多、色块也大；他手里捏着一块正要放进去，桌角摊着剩下的碎片和盒子——一层一层对上就行，不用拐弯",
+    "sub": "simplex＝只有一层：不折叠、不层叠，就是 simple",
+    "template": "simple",
+    "labels": ["不折，就一层"]
+  },
+  "collocations": [
+    { "pattern": "a simple question", "meaning": "一个简单的问题" },
+    { "pattern": "simple-minded", "meaning": "头脑简单的（贬义）" },
+    { "pattern": "keep it simple", "meaning": "保持简单" },
+    { "pattern": "the simple truth", "meaning": "明摆着的事实" },
+    { "pattern": "simple life", "meaning": "朴素的生活" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The answer is {{w}}: he forgot to bring the key.",
+      "cn": "答案很简单：他忘了带钥匙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should keep the design {{w}} and useful.",
+      "cn": "设计应当保持简单、好用。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It's a {{w}} matter of time and money.",
+      "cn": "这不过是时间和钱的问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live a {{w}} life in the countryside.",
+      "cn": "他们在乡下过着朴素的生活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "simple / easy",
+      "text": "simple 讲「结构不复杂」，easy 讲「做起来不费力」。一道题可以 simple 却不容易做对；一件事 easy 但结构未必简单。",
+      "wrong": "The exam was very simple, I finished it in ten minutes. （想说容易）",
+      "right": "The exam was very easy, I finished it in ten minutes."
+    },
+    {
+      "tip": "simple / simplistic",
+      "text": "simplistic 是贬义「过于简单化、想得太浅」，别拿来夸人想法简洁。",
+      "wrong": "Her solution is very simplistic. （想夸）",
+      "right": "Her solution is very simple / elegant."
+    },
+    {
+      "tip": "simple 修饰人",
+      "text": "说人 simple 常读作「头脑简单」，不太礼貌；夸人纯粹用 straightforward / easy-going。",
+      "wrong": "He is a very simple person. （容易听成贬义）",
+      "right": "He is a very straightforward person."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["simple", "结构不复杂；朴素", "a simple rule"],
+      ["easy", "容易（不费力）", "an easy test"],
+      ["plain", "朴素的；明白的", "plain English"],
+      ["basic", "基本的（最底层那套）", "basic skills"],
+      ["straightforward", "直截了当的", "a straightforward answer"],
+      ["simplistic", "过于简单化的（贬义）", "a simplistic view"]
+    ],
+    "chant": "结构简单 simple，不费力 easy，朴素明白 plain，最底层 basic，直截了当 straightforward，想得太浅 simplistic。"
+  },
+  "fills": [
+    { "sentence": "The rule is ___ — just sign and date it.", "answer": "simple", "hint": "形容词：简单（不复杂）" },
+    { "sentence": "It's an ___ test; you'll finish in ten minutes.", "answer": "easy", "hint": "辨析：容易（不费力）" },
+    { "sentence": "They lead a ___ life without much money.", "answer": "simple", "hint": "形容词：朴素的" },
+    { "sentence": "Let's ___ the form down to three questions.", "answer": "simplify", "hint": "动词形式：简化（填词根）" },
+    { "sentence": "His view of history is rather ___.", "answer": "simplistic", "hint": "贬义辨析：过于简单化" }
+  ],
+  "review": [
+    "复述男孩拼拼图的画面",
+    "记住 simplex＝只有一层，simple 的本义不是「容易」",
+    "分清 simple / easy / simplistic",
+    "记牢 keep it simple / the simple truth"
+  ],
+  "writeSample": "A boy lies over the table working a jigsaw: most of it is done, a small landscape of hill and lake, the pieces few and the colour blocks large; he holds one piece ready to drop in, the rest and the box spread at the corner of the table."
+}

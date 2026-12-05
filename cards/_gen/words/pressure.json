@@ -1,0 +1,115 @@
+{
+  "word": "pressure",
+  "ipaUK": "ˈpreʃə",
+  "ipaUS": "ˈpreʃər",
+  "pos": "n. / v.",
+  "gloss": "n. 压力（物理的、心理的） | 压强 | v. 施压、催促",
+  "skin": {
+    "name": "桌上越堆越高的书",
+    "hero": "split",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F5F2E7", "paper2": "#DFD9C6",
+      "accent": "#8E4F42", "accentSoft": "#EFDAD5",
+      "c2": "#4F6D63", "c2Soft": "#DAE5DF",
+      "c3": "#6C687F", "c3Soft": "#E3E2EE",
+      "ink": "#211D1D", "deep": "#2A2222"
+    }
+  },
+  "root": {
+    "stem": "拉丁 premere（压、挤）→ pressura＝压下去的那股劲",
+    "origin": "premere 是「用手往下按」（print 印刷也是它：把字压进纸里）。pressura 就是按下去的那股力。所以 pressure 一开始纯是物理的：挤、压、压强。后来人把「压」从手上搬到心上——事情一件一件压过来，喘不上气，也叫 pressure。中文「压力」两个字，恰好也同时管这两件事：气压和心气。",
+    "sense": "往下按 → 挤压的力 → 压强 → （事情）压在身上 → 心理压力 → 施压"
+  },
+  "family": [
+    { "pos": "v.", "w": "press", "p": "/pres/", "m": "按；压；新闻界" },
+    { "pos": "n.", "w": "expression", "p": "/ɪkˈspreʃn/", "m": "表达（压出来）" },
+    { "pos": "v.", "w": "compress", "p": "/kəmˈpres/", "m": "压缩" },
+    { "pos": "v.", "w": "depress", "p": "/dɪˈpres/", "m": "使沮丧；压下" },
+    { "pos": "v.", "w": "impress", "p": "/ɪmˈpres/", "m": "给……留下印象（压印上去）" },
+    { "pos": "n.", "w": "stress", "p": "/stres/", "m": "压力（心理，更常用）" }
+  ],
+  "scene": {
+    "main": "书桌前，女人双手抱住头，胳膊肘撑在两摞书上；桌上、手边到处摊着摊开的书和笔记，身后两个人还在往她桌上递新的本子——不是一本压下来，是一本接一本，越积越高",
+    "sub": "premere＝压：一层一层压上来，就是 pressure",
+    "template": "pressure",
+    "labels": ["一本接一本压上来"]
+  },
+  "collocations": [
+    { "pattern": "under pressure", "meaning": "在压力之下" },
+    { "pattern": "put pressure on", "meaning": "对……施压" },
+    { "pattern": "blood pressure", "meaning": "血压" },
+    { "pattern": "peer pressure", "meaning": "同辈压力" },
+    { "pattern": "relieve the pressure", "meaning": "缓解压力" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many students work better under {{w}}.",
+      "cn": "很多学生在压力下反而做得更好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Parents should not put too much {{w}} on children.",
+      "cn": "家长不该给孩子太大压力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His blood {{w}} is a little high.",
+      "cn": "他的血压有点高。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government is under {{w}} to cut spending.",
+      "cn": "政府正承受削减开支的压力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pressure / stress",
+      "text": "pressure 可指物理压强，也可指外部施加的压力；stress 多指人心里那种紧绷，还可指「强调」。学业压力两个都能说，但 stress 更口语。",
+      "wrong": "The stress of the water broke the pipe. （物理压强）",
+      "right": "The pressure of the water broke the pipe."
+    },
+    {
+      "tip": "pressure 不可数",
+      "text": "泛指压力时不可数，别加 a；指「一次具体的施压」才可数。",
+      "wrong": "He is under a great pressure.",
+      "right": "He is under great pressure."
+    },
+    {
+      "tip": "介词",
+      "text": "「在……压力下」用 under pressure；「对……施压」用 put pressure on。",
+      "wrong": "under the pressure of work （多说 under pressure from work）",
+      "right": "under pressure from work / put pressure on him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["pressure", "压力（外部施加；压强）", "under pressure"],
+      ["stress", "压力（心理紧绷）；强调", "suffer from stress"],
+      ["burden", "负担（长期扛着的重）", "a heavy burden"],
+      ["tension", "紧张（关系、气氛）", "rising tension"],
+      ["strain", "过度的负荷、拉伤", "the strain of overwork"],
+      ["load", "负荷（承担的量）", "a heavy load"]
+    ],
+    "chant": "外部施压 pressure，心里紧绷 stress，长期扛着 burden，关系紧张 tension，拉伤超载 strain，承担分量 load。"
+  },
+  "fills": [
+    { "sentence": "She is under a lot of ___ at work.", "answer": "pressure", "hint": "名词：under pressure" },
+    { "sentence": "Don't put too much ___ on your child.", "answer": "pressure", "hint": "固定搭配：put pressure on" },
+    { "sentence": "The doctor checked his blood ___.", "answer": "pressure", "hint": "名词：血压" },
+    { "sentence": "He is suffering from ___ after months of overtime.", "answer": "stress", "hint": "辨析：心理紧绷（更常用 stress）" },
+    { "sentence": "The ___ of work made her ill.", "answer": "pressure", "hint": "名词：工作压力" }
+  ],
+  "review": [
+    "复述书桌前抱头、身后还在递本子的画面",
+    "记住 premere＝压，pressure 从手上搬到心上",
+    "分清 pressure 与 stress",
+    "记牢 under pressure / put pressure on"
+  ],
+  "writeSample": "At a desk a woman grips her head with both hands, elbows braced on two stacks of books; open books and notebooks lie everywhere and behind her two people are still handing new ones onto the desk — not one weight coming down, but one after another, piling higher."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "despite",
+  "ipaUK": "dɪˈspaɪt",
+  "ipaUS": "dɪˈspaɪt",
+  "pos": "prep.",
+  "gloss": "尽管 · 虽然（后接名词或动名词） | despite oneself 不由自主地",
+  "skin": {
+    "name": "风把伞吹歪了，人还在走",
+    "hero": "split",
+    "font": "condensed",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F4F2E6", "paper2": "#DEDBC8",
+      "accent": "#456A78", "accentSoft": "#D8E4E9",
+      "c2": "#B07A42", "c2Soft": "#EFDFC9",
+      "c3": "#6C7050", "c3Soft": "#E4E7D4",
+      "ink": "#1E2224", "deep": "#223037"
+    }
+  },
+  "root": {
+    "stem": "拉丁 despicere＝de（向下）+ specere（看）→ 俯视、轻视 → despite＝不顾",
+    "origin": "despicere 是「从上面往下看」——看轻一个人，就是眼睛往下扫。古法语 despit 保留了这股「不放在眼里」的劲。英语把它做成介词 despite：后面跟的那件事明明摆在那儿、明明该拦着你，你却「不把它放在眼里」，照旧往前走。所以 despite 后面接的永远是「不利条件」，而主句永远在说「还是做了」。中文的「尽管」，正是这一俯一行的姿态。",
+    "sense": "俯视 → 看轻 → 不放在眼里 → 尽管（不利条件）→ in spite of 同义"
+  },
+  "family": [
+    { "pos": "n.", "w": "spite", "p": "/spaɪt/", "m": "恶意（in spite of 尽管）" },
+    { "pos": "adj.", "w": "despiteful", "p": "/dɪˈspaɪtfʊl/", "m": "恶意的（少用）" },
+    { "pos": "prep.", "w": "notwithstanding", "p": "/ˌnɒtwɪθˈstændɪŋ/", "m": "尽管（更正式）" },
+    { "pos": "conj.", "w": "although", "p": "/ɔːlˈðəʊ/", "m": "虽然（接句子）" },
+    { "pos": "conj.", "w": "though", "p": "/ðəʊ/", "m": "虽然（接句子，口语）" },
+    { "pos": "prep.", "w": "regardless of", "p": "/rɪˈɡɑːdləs əv/", "m": "不管（不理会）" }
+  ],
+  "scene": {
+    "main": "风雨正横着扫过来，女人把伞面压得低低的，伞骨已经被吹歪一只角，另一手抓紧领口；脚下是泥泞的碎石路，前面的小路一直伸到远处的山脚下——雨没停，她还是往前走",
+    "sub": "despicere＝往下看：不把这场雨放在眼里",
+    "template": "despite",
+    "labels": ["不放在眼里"]
+  },
+  "collocations": [
+    { "pattern": "despite the fact that", "meaning": "尽管……（后接完整句子）" },
+    { "pattern": "despite difficulties", "meaning": "尽管有困难" },
+    { "pattern": "despite all this", "meaning": "尽管如此" },
+    { "pattern": "despite oneself", "meaning": "不由自主地" },
+    { "pattern": "despite repeated warnings", "meaning": "尽管多次警告" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} the heavy rain, the match went on as planned.",
+      "cn": "尽管下着大雨，比赛还是照计划进行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} all his efforts, the project failed.",
+      "cn": "尽管他竭尽全力，项目还是失败了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She went to class {{w}} feeling ill.",
+      "cn": "她尽管不舒服，还是去上课了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the fact that he was tired, he kept driving.",
+      "cn": "尽管他很累，还是继续开车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "despite / although",
+      "text": "despite 是介词，后面只能跟名词或动名词；although 是连词，后面跟完整句子。这是四级最常考的一条，写作里错得最多。",
+      "wrong": "Despite he was ill, he came.",
+      "right": "Despite his illness, he came. / Although he was ill, he came."
+    },
+    {
+      "tip": "despite of",
+      "text": "没有 despite of。要么 despite，要么 in spite of，两个不能混。",
+      "wrong": "despite of the rain",
+      "right": "despite the rain / in spite of the rain"
+    },
+    {
+      "tip": "despite the fact that",
+      "text": "要接句子，就用 despite the fact that，这是固定说法，the fact 不能省。",
+      "wrong": "despite that he was late",
+      "right": "despite the fact that he was late"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["despite", "尽管（介词 + 名词）", "despite the rain"],
+      ["in spite of", "尽管（同义，更口语）", "in spite of the rain"],
+      ["although", "虽然（连词 + 句子）", "although it rained"],
+      ["though", "虽然（连词，口语/句末）", "though it rained"],
+      ["even so", "即便如此（副词，另起一句）", "Even so, we went"],
+      ["regardless of", "不管（不顾及）", "regardless of cost"]
+    ],
+    "chant": "介词 despite，同义 in spite of，连词 although，口语 though，另起 even so，不顾 regardless of。"
+  },
+  "fills": [
+    { "sentence": "___ the bad weather, they reached the top.", "answer": "Despite", "hint": "介词：尽管（后接名词）" },
+    { "sentence": "He kept working ___ feeling tired.", "answer": "despite", "hint": "介词：后接动名词" },
+    { "sentence": "___ the fact that she was late, she was allowed in.", "answer": "Despite", "hint": "固定说法：despite the fact that" },
+    { "sentence": "___ he was ill, he came to the meeting.", "answer": "Although", "hint": "辨析：连词接句子（不是 despite）" },
+    { "sentence": "___ of the noise, I fell asleep at once.", "answer": "In spite", "hint": "同义短语：in spite of" }
+  ],
+  "review": [
+    "复述风雨中撑伞前行的画面",
+    "记住 despicere＝往下看，despite＝不放在眼里",
+    "分清 despite（介词）与 although（连词）",
+    "记牢 despite the fact that / in spite of"
+  ],
+  "writeSample": "Rain sweeps in sideways as a woman presses the canopy of her umbrella low, one rib already bent out of shape, her other hand clutching her collar; the footing is muddy gravel and the path ahead runs straight to the foot of the far hills — the rain has not stopped and she keeps walking."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "appreciate",
+  "ipaUK": "əˈpriːʃieɪt",
+  "ipaUS": "əˈpriːʃieɪt",
+  "pos": "v.",
+  "gloss": "感激 · 感谢 | 欣赏、赏识 | 理解、意识到 | （财产）增值",
+  "skin": {
+    "name": "门口那一次握手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 80,
+    "palette": {
+      "paper": "#F6F3E4", "paper2": "#E2DBC4",
+      "accent": "#4F6E5A", "accentSoft": "#D9E5DC",
+      "c2": "#AE7440", "c2Soft": "#F0DFC8",
+      "c3": "#6B5F7C", "c3Soft": "#E4DFEE",
+      "ink": "#1E2320", "deep": "#242C26"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ pretium（价钱）→ appretiare＝给个价",
+    "origin": "pretium 就是「价钱」，是 price 的祖先。appretiare 的本义是「估出它值多少」——先给东西定个价。定得出价，说明你看得出它的分量；看得出分量，才会觉得珍贵、才会谢。所以 appreciate 一路从「估价」走到「赏识」，再走到「感激」：本质都是「我掂量出你值多少」。房子涨价也叫 appreciate，因为它的「价」上去了——这条义项和前面几层，其实是同一根。",
+    "sense": "估价 → 看出分量（欣赏）→ 领情（感激）→ 明白（意识到）→ 价格上去（增值）"
+  },
+  "family": [
+    { "pos": "n.", "w": "appreciation", "p": "/əˌpriːʃiˈeɪʃn/", "m": "感激；欣赏；升值" },
+    { "pos": "adj.", "w": "appreciative", "p": "/əˈpriːʃətɪv/", "m": "感激的、赏识的" },
+    { "pos": "v.", "w": "depreciate", "p": "/dɪˈpriːʃieɪt/", "m": "贬值（反义）" },
+    { "pos": "n.", "w": "price", "p": "/praɪs/", "m": "价格（同 pretium 词根）" },
+    { "pos": "n.", "w": "precious", "p": "/ˈpreʃəs/", "m": "珍贵的（同词根）" },
+    { "pos": "v.", "w": "value", "p": "/ˈvæljuː/", "m": "重视；估价" }
+  ],
+  "scene": {
+    "main": "门口玄关，行李已经拉到脚边：戴帽的男人一手握箱把、一手伸出去与人相握，女主人侧身站着回握，另一只手扶在门框上；两侧摆着高高的绿植盆栽，门外的光铺进来——握这一下，是把这几天的照应掂量清楚、然后谢出来",
+    "sub": "pretium＝价钱：掂量出对方值多少，就是 appreciate",
+    "template": "appreciate",
+    "labels": ["掂量出那份好"]
+  },
+  "collocations": [
+    { "pattern": "I would appreciate it if ...", "meaning": "如果……我将不胜感激" },
+    { "pattern": "appreciate your help", "meaning": "感谢你的帮助" },
+    { "pattern": "appreciate the difference", "meaning": "看出差别" },
+    { "pattern": "greatly appreciate", "meaning": "非常感谢" },
+    { "pattern": "appreciate in value", "meaning": "增值（房产）" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "I would {{w}} it if you could reply before Friday.",
+      "cn": "如果您能在周五前回复，我将不胜感激。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We really {{w}} everything you did for us.",
+      "cn": "我们真的很感谢你为我们做的一切。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Only later did she {{w}} how much her parents had sacrificed.",
+      "cn": "直到后来她才明白父母牺牲了多少。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Houses in this area have {{w}}d by 20% in five years.",
+      "cn": "这一带的房子五年里涨了两成。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "I would appreciate it if",
+      "text": "这句里的 it 不能省——它是形式宾语，真正的内容在后面 if 从句里。这是四级写作最常考的固定句式。",
+      "wrong": "I would appreciate if you could help.",
+      "right": "I would appreciate it if you could help."
+    },
+    {
+      "tip": "宾语是人还是事",
+      "text": "appreciate 后面直接接「事」或「帮助」；要谢「人」得说 thank sb。",
+      "wrong": "I appreciate you for your help.",
+      "right": "I appreciate your help. / Thank you for your help."
+    },
+    {
+      "tip": "程度副词",
+      "text": "不用 very appreciate，用 greatly / really appreciate。very 不修饰动词。",
+      "wrong": "I very appreciate your time.",
+      "right": "I greatly appreciate your time."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["appreciate", "感激（掂量出分量）", "appreciate your help"],
+      ["thank", "道谢（直接对人）", "thank you for"],
+      ["admire", "钦佩（仰望某人）", "admire her courage"],
+      ["enjoy", "享受（乐在其中）", "enjoy the music"],
+      ["value", "重视（认为有价值）", "value your advice"],
+      ["recognize", "认出；承认", "recognize the effort"]
+    ],
+    "chant": "掂出分量 appreciate，对人道谢 thank，仰望钦佩 admire，乐在其中 enjoy，认为有价值 value，认出承认 recognize。"
+  },
+  "fills": [
+    { "sentence": "I would ___ it if you could send it today.", "answer": "appreciate", "hint": "动词：appreciate it if（别丢 it）" },
+    { "sentence": "We greatly ___ your patience.", "answer": "appreciate", "hint": "动词：非常感谢" },
+    { "sentence": "She came to ___ why her father had been so strict.", "answer": "appreciate", "hint": "动词：后来才明白" },
+    { "sentence": "Their flat has ___d by a third since 2020.", "answer": "appreciate", "hint": "动词：增值（房产）" },
+    { "sentence": "___ you for coming all this way.", "answer": "Thank", "hint": "辨析：对人道谢用 thank" }
+  ],
+  "review": [
+    "复述门口握手告别的画面",
+    "记住 pretium＝价钱，appreciate 一路从「估价」走到「领情」",
+    "背 I would appreciate it if（it 不能丢）",
+    "分清 appreciate 与 thank"
+  ],
+  "writeSample": "In the entrance hall the suitcase is already at his feet: a hatted man grips the handle with one hand and reaches out with the other, the hostess turns to take it while steadying herself on the door frame, tall potted plants flanking them and daylight spilling in from outside."
+}

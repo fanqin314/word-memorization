@@ -1,0 +1,115 @@
+{
+  "word": "apparent",
+  "ipaUK": "əˈpærənt",
+  "ipaUS": "əˈpærənt",
+  "pos": "adj.",
+  "gloss": "明显的 · 显而易见的 | 表面上的、貌似的（未必真如此）",
+  "skin": {
+    "name": "满屋子都看得出",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F7F2E5", "paper2": "#E5DCC5",
+      "accent": "#A5643C", "accentSoft": "#F1DED2",
+      "c2": "#5C6E7B", "c2Soft": "#DEE5E9",
+      "c3": "#6B7A4E", "c3Soft": "#E2E7D6",
+      "ink": "#221E1B", "deep": "#2C2320"
+    }
+  },
+  "root": {
+    "stem": "拉丁 apparere（显出来、露面）→ apparent＝露在外面的",
+    "origin": "apparere 是「出现在眼前」——幽灵现身、太阳露面都用它。所以 apparent 的第一层是「看得见的、摆在那儿的」，也就是「明显」。但凡是「只见其表」的东西，都可能是假的：一层漆盖住锈，一张笑脸盖住怒火。于是这个词长出第二层意思——「表面上的」，中文「貌似」正是它。同一个词，一半是「明白无误」，一半是「未必如此」，靠上下文分。",
+    "sense": "显现 → 看得见的（明显）→ 只在表面上的（貌似、未必真）→ apparently＝据说、看来"
+  },
+  "family": [
+    { "pos": "adv.", "w": "apparently", "p": "/əˈpærəntli/", "m": "看来、据说（未必属实）" },
+    { "pos": "v.", "w": "appear", "p": "/əˈpɪə/", "m": "出现；显得" },
+    { "pos": "n.", "w": "appearance", "p": "/əˈpɪərəns/", "m": "出现；外表" },
+    { "pos": "adj.", "w": "transparent", "p": "/trænsˈpærənt/", "m": "透明的（同 apparere 词根）" },
+    { "pos": "adj.", "w": "obvious", "p": "/ˈɒbviəs/", "m": "明显的（毫无遮掩）" },
+    { "pos": "adj.", "w": "evident", "p": "/ˈevɪdənt/", "m": "明显的（有据可查）" }
+  ],
+  "scene": {
+    "main": "客厅刚拆完礼物：男孩蹦起来，两只胳膊举得高高的；妈妈摊着手站在旁边；爸爸坐在沙发上扶着额头；地上散着包装纸和纸盒，一只猫蹲在盒子边——这屋里发生了什么，一眼就看得出，用不着问",
+    "sub": "apparere＝显出来：摆在外面的，就是 apparent",
+    "template": "apparent",
+    "labels": ["一眼就看得出"]
+  },
+  "collocations": [
+    { "pattern": "it is apparent that", "meaning": "很明显……" },
+    { "pattern": "for no apparent reason", "meaning": "没有明显原因" },
+    { "pattern": "become apparent", "meaning": "变得明显、显露出来" },
+    { "pattern": "apparent cause", "meaning": "表面上的原因" },
+    { "pattern": "apparent success", "meaning": "表面上的成功" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It soon became {{w}} that the plan would not work.",
+      "cn": "很快就看明白了，这计划行不通。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "For no {{w}} reason, sales dropped by half in May.",
+      "cn": "五月销量掉了一半，看不出明显原因。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His calm was only {{w}}; inside he was furious.",
+      "cn": "他的平静只是表面上的，心里气坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was {{w}} from her face that she had cried.",
+      "cn": "从她脸上就能看出她哭过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "apparent / obviously",
+      "text": "apparent 是形容词，别当副词用。想修饰句子用 apparently（据说、看来）或 obviously（显然）。",
+      "wrong": "Apparent, he didn't know the rule.",
+      "right": "Apparently, he didn't know the rule."
+    },
+    {
+      "tip": "两层意思会打架",
+      "text": "apparent 后面跟上负面信息时，常读作「表面上的」；写作文夸人「明显优秀」别用它，容易被读成「只是看起来」。",
+      "wrong": "Her talent is apparent. （想夸「才华明显」）",
+      "right": "Her talent is obvious / clear. / an apparent improvement（表面上的改善）"
+    },
+    {
+      "tip": "apparent / appearent",
+      "text": "拼写只有两个 p，中间是 -ar-，不是 -ea-。同源词 appear 有两个 p，容易带错。",
+      "wrong": "appearent",
+      "right": "apparent"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["apparent", "明显的；表面上的", "for no apparent reason"],
+      ["obvious", "显而易见的（一目了然）", "an obvious mistake"],
+      ["evident", "明显的（有证据支撑）", "it is evident that"],
+      ["clear", "清楚的（最通用）", "a clear answer"],
+      ["seeming", "表面上的（更书面）", "seeming calm"],
+      ["apparently", "看来、据说（副词）", "apparently he left"]
+    ],
+    "chant": "可见 apparent，一目了然 obvious，有据 evident，最通用 clear，书面貌似 seeming，据说是 apparently。"
+  },
+  "fills": [
+    { "sentence": "It was ___ that she had been crying.", "answer": "apparent", "hint": "形容词：明显（It was apparent that）" },
+    { "sentence": "The car broke down for no ___ reason.", "answer": "apparent", "hint": "固定搭配：for no apparent reason" },
+    { "sentence": "His confidence was only ___ — he was shaking.", "answer": "apparent", "hint": "形容词：表面上的" },
+    { "sentence": "___ , the meeting has been put off till Friday.", "answer": "Apparently", "hint": "副词：看来、据说（句首）" },
+    { "sentence": "The mistake was ___ to everyone in the room.", "answer": "obvious", "hint": "近义辨析：一目了然（不是 apparent）" }
+  ],
+  "review": [
+    "复述客厅拆礼物的乱局",
+    "记住 apparere＝显出来，所以既「明显」又「只是表面」",
+    "分清 apparent 与 apparently",
+    "背 for no apparent reason / it is apparent that"
+  ],
+  "writeSample": "The living room is just after the presents were torn open: a boy springs up with both arms high, his mother stands with her palms spread, his father sits on the sofa rubbing his forehead, wrapping paper and boxes scattered on the floor and a cat crouched beside one of them — what happened here needs no asking."
+}

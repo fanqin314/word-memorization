@@ -1,0 +1,115 @@
+{
+  "word": "attain",
+  "ipaUK": "əˈteɪn",
+  "ipaUS": "əˈteɪn",
+  "pos": "v.",
+  "gloss": "达到 · 获得（目标、标准、水平） | 到达（某年龄、某数量）",
+  "skin": {
+    "name": "终于站到那道山脊上",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "wave",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F7F2E2", "paper2": "#E3D9BF",
+      "accent": "#B0673A", "accentSoft": "#F1DCCC",
+      "c2": "#4E6E74", "c2Soft": "#D9E5E8",
+      "c3": "#7C7040", "c3Soft": "#EAE4C8",
+      "ink": "#201D18", "deep": "#2A231B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ tangere（碰）→ attingere＝碰到、触及",
+    "origin": "tangere 是「碰、摸」（tactile 触摸同根）。attingere 就是「伸手够到、碰到」。够到的那一下，动作就结束了——所以 attain 天生带「完成」「到手」的味道：不是朝着目标走，而是手已经搭在目标上了。英文里它多接抽象宾语：目标、标准、水平、年龄。你 attain 的是那个「点」，不是「路」。",
+    "sense": "碰到 → 够到 → 达到（某点）→ 获得（目标、地位）→ 到达（某年龄、数量）"
+  },
+  "family": [
+    { "pos": "adj.", "w": "attainable", "p": "/əˈteɪnəbl/", "m": "可达到的" },
+    { "pos": "n.", "w": "attainment", "p": "/əˈteɪnmənt/", "m": "成就；达到" },
+    { "pos": "v.", "w": "obtain", "p": "/əbˈteɪn/", "m": "获得（拿到手）" },
+    { "pos": "v.", "w": "contain", "p": "/kənˈteɪn/", "m": "包含（同 tain 词根）" },
+    { "pos": "v.", "w": "maintain", "p": "/meɪnˈteɪn/", "m": "维持（同词根）" },
+    { "pos": "n.", "w": "contact", "p": "/ˈkɒntækt/", "m": "接触（同 tangere 词根）" }
+  ],
+  "scene": {
+    "main": "日出刚过山脊，一个人背着包站在最高那块岩石上，两只胳膊向上张开，风把外套吹得鼓起来；脚下是层层叠叠的山谷和一条盘到半山的公路——走了那么长的路，为的就是手能碰到这道脊线",
+    "sub": "tangere＝碰：够到的那一下，就是 attain",
+    "template": "attain",
+    "labels": ["够到了"]
+  },
+  "collocations": [
+    { "pattern": "attain a goal", "meaning": "达到目标" },
+    { "pattern": "attain a standard", "meaning": "达到标准" },
+    { "pattern": "attain the age of", "meaning": "达到……岁" },
+    { "pattern": "attain success", "meaning": "取得成功" },
+    { "pattern": "hard to attain", "meaning": "难以达到" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Few people {{w}} the top of that mountain in winter.",
+      "cn": "冬天很少有人能登上那座山的顶峰。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The country has {{w}}ed a high level of literacy.",
+      "cn": "这个国家已达到很高的识字率水平。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Such speed is hard to {{w}} without training.",
+      "cn": "不经训练很难达到这样的速度。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed the age of eighty last May.",
+      "cn": "去年五月他满八十岁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "attain / obtain",
+      "text": "attain 强调「达到某个点或水平」（目标、标准、年龄）；obtain 强调「把东西拿到手」（许可、学位、信息）。",
+      "wrong": "You need to attain a visa first.",
+      "right": "You need to obtain a visa first."
+    },
+    {
+      "tip": "attain 不接人",
+      "text": "不能说 attain sb。要表达「影响、波及某人」用 reach。",
+      "wrong": "The news attained everyone.",
+      "right": "The news reached everyone."
+    },
+    {
+      "tip": "拼写",
+      "text": "双 t 单 n：attain。别写成 attainn 或 atain。同根词 contain / maintain 都是 -tain。",
+      "wrong": "atain / attainn",
+      "right": "attain"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["attain", "达到（某点、某水平）", "attain a goal"],
+      ["obtain", "获得（拿到具体东西）", "obtain a licence"],
+      ["achieve", "实现（完成一件事）", "achieve success"],
+      ["reach", "到达；波及", "reach the station"],
+      ["accomplish", "完成（任务）", "accomplish a task"],
+      ["gain", "取得（逐步积累）", "gain experience"]
+    ],
+    "chant": "够到那点 attain，拿到东西 obtain，事情做成 achieve，走到某处 reach，任务完成 accomplish，逐步取得 gain。"
+  },
+  "fills": [
+    { "sentence": "She ___ed her goal after three years of study.", "answer": "attain", "hint": "动词：达到（目标）" },
+    { "sentence": "The factory must ___ a safety standard first.", "answer": "attain", "hint": "动词：达到（标准）" },
+    { "sentence": "You have to ___ a work permit before you start.", "answer": "obtain", "hint": "辨析：拿到具体的东西（不是 attain）" },
+    { "sentence": "He ___ed the age of sixty last month.", "answer": "attain", "hint": "动词：达到某年龄" },
+    { "sentence": "Such a level is ___able with daily practice.", "answer": "attain", "hint": "形容词形式：attainable（填词根）" }
+  ],
+  "review": [
+    "复述山顶张臂的画面",
+    "记住 tangere＝碰，attain 是「够到了」",
+    "分清 attain 与 obtain",
+    "记牢 attain a goal / a standard / the age of"
+  ],
+  "writeSample": "Just after sunrise a hiker stands on the highest rock of the ridge with both arms flung wide, the wind filling out his jacket, valleys layered below him and a road winding halfway up the slope."
+}

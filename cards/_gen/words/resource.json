@@ -1,0 +1,115 @@
+{
+  "word": "resource",
+  "ipaUK": "rɪˈsɔːs",
+  "ipaUS": "ˈriːsɔːrs",
+  "pos": "n.",
+  "gloss": "资源 · 物力财力 | 办法、对策（常复数） | 资料（学习资源）",
+  "skin": {
+    "name": "池边那一桶水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "wave",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F3E4", "paper2": "#E1DAC1",
+      "accent": "#3F6C7C", "accentSoft": "#D7E4EA",
+      "c2": "#B07A40", "c2Soft": "#EFDFC9",
+      "c3": "#6F7546", "c3Soft": "#E6E8D2",
+      "ink": "#1D2224", "deep": "#202B30"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（再、回）+ surgere（升起）→ resurgere＝重新涌起 → ressource＝可再涌出的源头",
+    "origin": "surgere 是「升起来、涌出来」（source 泉水就是它）。加上 re-，resurgere 是「再次涌出」——像一口泉，舀了还有。所以 resource 的本义不是「东西」，而是「能再冒出来的那个源头」。煤、水、人力之所以叫 resource，是因为用掉了还能补上、还能撑着往下走。中文「资源」的「源」，正是这口泉。",
+    "sense": "再涌出 → 可再取的源头 → 资源（物力、人力、财力）→ 手头可用的办法 → 学习资料"
+  },
+  "family": [
+    { "pos": "n.", "w": "source", "p": "/sɔːs/", "m": "源头（同词根）" },
+    { "pos": "v.", "w": "resort", "p": "/rɪˈzɔːt/", "m": "诉诸、求助（resort to）" },
+    { "pos": "adj.", "w": "resourceful", "p": "/rɪˈsɔːsfl/", "m": "足智多谋的、有办法的" },
+    { "pos": "n.", "w": "surge", "p": "/sɜːdʒ/", "m": "涌起、激增（同词根）" },
+    { "pos": "adj.", "w": "natural", "p": "/ˈnætʃrəl/", "m": "自然的（natural resources）" },
+    { "pos": "n.", "w": "material", "p": "/məˈtɪəriəl/", "m": "材料、素材" }
+  ],
+  "scene": {
+    "main": "地中海边的小镇外，蓄水池的石沿上放着两只陶罐，一个女人弯下腰把桶沉进水里提上来；池子那头连着一条引水的渠，再远处是梯田、屋顶和山——这一池水不是一次用完的，是每天都能再来舀的",
+    "sub": "surgere＝涌出：舀了还有的那口源头，才是 resource",
+    "template": "resource",
+    "labels": ["舀了还有"]
+  },
+  "collocations": [
+    { "pattern": "natural resources", "meaning": "自然资源" },
+    { "pattern": "human resources", "meaning": "人力资源" },
+    { "pattern": "a waste of resources", "meaning": "浪费资源" },
+    { "pattern": "resource sharing", "meaning": "资源共享" },
+    { "pattern": "be short of resources", "meaning": "资源短缺" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must use water and other natural {{w}}s wisely.",
+      "cn": "我们必须合理使用水和其他自然资源。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school has limited {{w}}s but good teachers.",
+      "cn": "这所学校资源有限，但老师很好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The website is a useful {{w}} for learners.",
+      "cn": "这个网站对学习者来说是个有用的资源。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sharing {{w}}s between schools saves money.",
+      "cn": "学校之间共享资源能省钱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "resource / source",
+      "text": "source 是「源头」（消息来源、水源）；resource 是「资源」（可被利用的东西）。差一个 re-，方向相反：一个指从哪里来，一个指能拿来用。",
+      "wrong": "The ___ of the news is unknown. （填 resource 就错了）",
+      "right": "The source of the news is unknown."
+    },
+    {
+      "tip": "常用复数",
+      "text": "指物力财力、资源总量时用复数 resources；指一门具体资源（一个网站、一份资料）用单数 a resource。",
+      "wrong": "The country is rich in natural resource.",
+      "right": "The country is rich in natural resources. / a useful resource"
+    },
+    {
+      "tip": "resort to",
+      "text": "「诉诸、不得已采用」是 resort to，不是 resource to。这两个词形近，作文里常混。",
+      "wrong": "They had to resource to force.",
+      "right": "They had to resort to force."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["resource", "资源（可再利用的）", "natural resources"],
+      ["source", "源头（从哪里来）", "the source of the river"],
+      ["material", "材料（做成东西的）", "building materials"],
+      ["supply", "供应量", "water supply"],
+      ["asset", "资产、有利条件", "a valuable asset"],
+      ["fund", "资金", "raise funds"]
+    ],
+    "chant": "可用资源 resource，来处源头 source，做成材料 material，可供之量 supply，资产优势 asset，垫底资金 fund。"
+  },
+  "fills": [
+    { "sentence": "The country is rich in natural ___.", "answer": "resources", "hint": "名词复数：自然资源" },
+    { "sentence": "We are short of ___ at the moment.", "answer": "resources", "hint": "名词复数：资源短缺" },
+    { "sentence": "The ___ of the river is high in the mountains.", "answer": "source", "hint": "辨析：源头（不是 resource）" },
+    { "sentence": "This dictionary is a great ___ for students.", "answer": "resource", "hint": "名词单数：一份有用的资源" },
+    { "sentence": "They had to ___ to legal action.", "answer": "resort", "hint": "形近辨析：resort to 诉诸" }
+  ],
+  "review": [
+    "复述池边提水的那一幕",
+    "记住 surgere＝涌出，resource 是「舀了还有」的源头",
+    "分清 resource 与 source / resort",
+    "记牢 natural resources / human resources"
+  ],
+  "writeSample": "Outside a small town on the Mediterranean, two clay jars sit on the stone rim of a cistern while a woman bends to sink a bucket and draw it up; a channel feeds the pool from beyond, and further off lie terraced fields, roofs and hills."
+}
