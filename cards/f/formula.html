@@ -444,6 +444,9 @@ body::before{
   .hero{padding:92px 64px 62px;}
   .word-anim{font-size:138px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -497,39 +500,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">formula</span> = 把几个输入按固定步骤过一遍，每次都能倒出同一个结果。</p>
-          <p class="ic-sub">form（形状）+ -ula（小）——一个被定死的小形状。<br>化学式 H₂O、数学式 E=mc²、成功公式，本质都是"照做就不会错"。<br>和 recipe 不同，formula 更强调<b>精确、可重复</b>。</p>
+          <p class="ic-main"><span class="hl">formula</span> = 她把方块按行摆好，用尺子比齐，一行几块、摆几行，算式就出来了。</p>
+          <p class="ic-sub">form（形式）+ -ula（小）→ 一个固定的小格式：公式、配方、方案。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 620 300" role="img" aria-label="三个输入按固定步骤合成一条公式，得到同一个结果">
-            <g class="fq-ing fq-i1">
-              <rect class="fq-box" x="42" y="54" width="140" height="56" rx="8"/>
-              <text class="fq-lab" x="112" y="89" text-anchor="middle">a</text>
-            </g>
-            <text class="fq-plus" x="212" y="90" text-anchor="middle">+</text>
-            <g class="fq-ing fq-i2">
-              <rect class="fq-box" x="242" y="54" width="140" height="56" rx="8"/>
-              <text class="fq-lab" x="312" y="89" text-anchor="middle">b</text>
-            </g>
-            <text class="fq-plus" x="412" y="90" text-anchor="middle">+</text>
-            <g class="fq-ing fq-i3">
-              <rect class="fq-box" x="442" y="54" width="140" height="56" rx="8"/>
-              <text class="fq-lab" x="512" y="89" text-anchor="middle">c</text>
-            </g>
-
-            <path class="fq-arrow" d="M112 118 v56"/>
-            <path class="fq-arrow" d="M312 118 v56"/>
-            <path class="fq-arrow" d="M512 118 v56"/>
-
-            <rect class="fq-outbox" x="192" y="192" width="240" height="58" rx="10"/>
-            <text class="fq-outlab" x="312" y="231" text-anchor="middle">F</text>
-
-            <circle class="fq-dust d1" cx="204" cy="192" r="2.4"/>
-            <circle class="fq-dust d2" cx="420" cy="188" r="2.8"/>
-            <circle class="fq-dust d3" cx="330" cy="184" r="2.1"/>
-
-            <text class="fq-note" x="312" y="282" text-anchor="middle">SAME INPUT · SAME STEPS · SAME ANSWER</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/formula.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

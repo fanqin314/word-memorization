@@ -403,6 +403,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-drip-bg,.hero-slime,.page-drips,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="nasty">
@@ -497,68 +500,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">nasty</span> = 一团冒着绿气、滴着黏液的<strong>腐烂怪东西</strong>。
-          </p>
-          <p class="ic-sub">
-            气味难闻 → nasty smell；行为恶劣 → nasty behavior；言语下流 → nasty language；伤口严重 → nasty wound。<br>
-            所有含义共用一种感觉：<b>"令人下意识皱眉"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">nasty</span> = 垃圾桶盖一掀开，一股味道冲上来，她捂住鼻子退了半步。</p>
+          <p class="ic-sub">nasty 本义“脏、令人不快”→ 味道、天气、手段都能用它：恶心的、糟糕的、恶劣的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 260">
-            <defs>
-              <radialGradient id="nstGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#7CB518" stop-opacity=".6"/>
-                <stop offset="60%" stop-color="#4A1942" stop-opacity=".3"/>
-                <stop offset="100%" stop-color="#6B4423" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <circle class="nst-skull" cx="170" cy="130" r="100" fill="url(#nstGlow)"/>
-
-            <circle class="nst-gas" cx="140" cy="90" r="10" fill="var(--toxic)" opacity=".35"/>
-            <circle class="nst-gas g2" cx="180" cy="80" r="8" fill="var(--toxic)" opacity=".35"/>
-            <circle class="nst-gas g3" cx="160" cy="95" r="6" fill="var(--toxic)" opacity=".35"/>
-
-            <g class="nst-blob">
-              <path d="M 170 60 Q 230 70 245 130 Q 250 190 200 215 Q 150 235 110 210 Q 70 180 80 130 Q 90 70 170 60 Z"
-                    fill="var(--toxic)" stroke="var(--ink)" stroke-width="3.5"/>
-              <circle cx="130" cy="120" r="10" fill="var(--mud)" opacity=".6"/>
-              <circle cx="200" cy="160" r="8" fill="var(--bruise)" opacity=".5"/>
-              <circle cx="160" cy="190" r="6" fill="var(--dirty)" opacity=".6"/>
-              <circle cx="215" cy="120" r="5" fill="var(--mud)" opacity=".55"/>
-              <circle cx="140" cy="115" r="12" fill="var(--ink)"/>
-              <circle cx="200" cy="115" r="12" fill="var(--ink)"/>
-              <circle cx="143" cy="112" r="3" fill="var(--paper)" opacity=".7"/>
-              <circle cx="203" cy="112" r="3" fill="var(--paper)" opacity=".7"/>
-              <path d="M 162 145 L 168 158 L 174 145 Z" fill="var(--ink)"/>
-              <rect x="140" y="165" width="8" height="14" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect x="152" y="165" width="8" height="16" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect x="164" y="165" width="8" height="14" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect x="176" y="165" width="8" height="16" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect x="188" y="165" width="8" height="14" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <ellipse class="nst-drip" cx="120" cy="230" rx="5" ry="8" fill="var(--toxic)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="nst-drip d2" cx="170" cy="235" rx="5" ry="8" fill="var(--toxic)" stroke="var(--ink)" stroke-width="1.5"/>
-            <ellipse class="nst-drip d3" cx="220" cy="230" rx="5" ry="8" fill="var(--toxic)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <circle class="nst-bubble" cx="130" cy="135" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5" opacity=".7"/>
-            <circle class="nst-bubble b2" cx="185" cy="170" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5" opacity=".7"/>
-            <circle class="nst-bubble b3" cx="210" cy="145" r="4" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5" opacity=".7"/>
-
-            <g class="nst-fly">
-              <ellipse cx="170" cy="30" rx="6" ry="4" fill="var(--ink)"/>
-              <ellipse cx="164" cy="28" rx="4" ry="2" fill="var(--bruise)" opacity=".7"/>
-              <ellipse cx="176" cy="28" rx="4" ry="2" fill="var(--bruise)" opacity=".7"/>
-            </g>
-            <g class="nst-fly" style="animation-delay:-4s">
-              <ellipse cx="170" cy="230" rx="5" ry="3" fill="var(--ink)"/>
-              <ellipse cx="165" cy="228" rx="3" ry="1.5" fill="var(--bruise)" opacity=".7"/>
-              <ellipse cx="175" cy="228" rx="3" ry="1.5" fill="var(--bruise)" opacity=".7"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/nasty.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

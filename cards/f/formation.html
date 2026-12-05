@@ -491,6 +491,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-grid,.hero-glow,.hero-flock,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="formation">
@@ -608,77 +611,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">formation</span> = 散乱的个体<strong>依次飞入、排成 V 字编队</strong>；地表之下，岩层也正<strong>一层层沉积</strong>。
-          </p>
-          <p class="ic-sub">
-            名词 → 形成的过程：习惯的形成、政府的组建；<br>
-            名词 → 队形编队：鸟儿排成 V 字、士兵列队；<br>
-            名词 → 地质地层：岩层、地貌构造。<br>
-            核心：<b>"从零散无序，到有形的组合"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">formation</span> = 冷夜里水面从外向里结出一圈圈冰晶，慢慢围成一整片。</p>
+          <p class="ic-sub">form（形成）+ -ation（名词后缀）→ 形成的过程，或形成后的样子：构成、编队、形成。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="fmSkyGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#4A5A6A" stop-opacity=".18"/>
-                <stop offset="100%" stop-color="#4A5A6A" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 天空底 -->
-            <rect x="0" y="0" width="380" height="210" fill="url(#fmSkyGrad)"/>
-
-            <!-- 网格 -->
-            <g class="fm-grid" stroke="#F4EFE3" stroke-width="0.7">
-              <line x1="20" y1="56" x2="360" y2="56"/>
-              <line x1="20" y1="106" x2="360" y2="106"/>
-              <line x1="20" y1="156" x2="360" y2="156"/>
-              <line x1="95" y1="20" x2="95" y2="200"/>
-              <line x1="190" y1="20" x2="190" y2="200"/>
-              <line x1="285" y1="20" x2="285" y2="200"/>
-            </g>
-
-            <!-- 顶部公式 -->
-            <g class="fm-caption">
-              <text x="190" y="26" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="10" font-weight="900"
-                    letter-spacing="3" fill="#C08A2E">FORM + ATION</text>
-            </g>
-
-            <!-- V 字队形连线 -->
-            <path class="fm-wing" d="M 190 60 L 70 180"/>
-            <path class="fm-wing w2" d="M 190 60 L 310 180"/>
-
-            <!-- 编队圆点：散乱 → 归位 -->
-            <circle class="fm-dot d1" cx="190" cy="60"  r="8"  fill="#8A97A6"/>
-            <circle class="fm-dot d2" cx="150" cy="100" r="7"  fill="#8A97A6"/>
-            <circle class="fm-dot d3" cx="230" cy="100" r="7"  fill="#8A97A6"/>
-            <circle class="fm-dot d4" cx="110" cy="140" r="6.5" fill="#8A97A6"/>
-            <circle class="fm-dot d5" cx="270" cy="140" r="6.5" fill="#8A97A6"/>
-            <circle class="fm-dot d6" cx="70"  cy="180" r="6"  fill="#8A97A6"/>
-            <circle class="fm-dot d7" cx="310" cy="180" r="6"  fill="#8A97A6"/>
-
-            <!-- 地层：三层波浪 -->
-            <line class="fm-fine" x1="20" y1="216" x2="360" y2="216"/>
-            <line class="fm-fine" x1="20" y1="244" x2="360" y2="244"/>
-            <line class="fm-fine" x1="20" y1="272" x2="360" y2="272"/>
-
-            <path class="fm-stratum s1"
-                  d="M 20 218 Q 60 210 100 218 T 180 218 T 260 218 T 360 218"/>
-            <path class="fm-stratum s2"
-                  d="M 20 246 Q 60 238 100 246 T 180 246 T 260 246 T 360 246"/>
-            <path class="fm-stratum s3"
-                  d="M 20 274 Q 60 266 100 274 T 180 274 T 260 274 T 360 274"/>
-
-            <!-- 底部标注 -->
-            <g class="fm-note">
-              <text x="190" y="294" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                    letter-spacing="2.5" fill="#C08A2E">IN FORMATION</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/formation.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

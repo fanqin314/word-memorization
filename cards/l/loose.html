@@ -541,6 +541,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-slack,.hero-cloth,.hero-pendulum,.hero-knot,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="loose">
@@ -646,95 +649,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">loose</span> = 一根绳子<strong>两端固定却大幅松垂</strong>，中间晃来晃去——<strong>余量充足</strong>。
-          </p>
-          <p class="ic-sub">
-            物理松：loose clothes（宽松衣服）、loose screw（松动的螺丝）；<br>
-            抽象松：a loose translation（意译，不严格）、loose morals（放荡）；<br>
-            短语：break loose（挣脱）、let loose（释放）、hang loose（放松点）。<br>
-            核心：<b>"有余量、不受束缚、可以晃动"</b>——正好是 tight 的反面。
-          </p>
+          <p class="ic-main"><span class="hl">loose</span> = 手一推椅腿就晃，那颗螺丝已经松出去半圈。</p>
+          <p class="ic-sub">loose（松开、不紧）→ 没上紧、不牢靠：松的；衣服宽大也叫 loose。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <linearGradient id="lsBandGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#D9C9A8"/>
-                <stop offset="50%" stop-color="#7BC8A4"/>
-                <stop offset="100%" stop-color="#4A9EB8"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 两侧固定桩 -->
-            <g>
-              <circle class="ls-anchor-left" cx="35" cy="100" r="14"/>
-              <circle cx="35" cy="100" r="5" fill="var(--ink)"/>
-            </g>
-            <g>
-              <circle class="ls-anchor-right" cx="345" cy="100" r="14"/>
-              <circle cx="345" cy="100" r="5" fill="var(--ink)"/>
-            </g>
-
-            <!-- 松弛下垂的绳子（大幅弯曲） -->
-            <path class="ls-band"
-                  d="M 40 100 Q 110 240 190 250 Q 270 240 340 100"
-                  fill="none" stroke="url(#lsBandGrad)" stroke-width="7" stroke-linecap="round"/>
-
-            <!-- 中段余量弧线（虚线，表示"这条松垂的弧"） -->
-            <path class="ls-slack-arc"
-                  d="M 60 120 Q 120 220 190 228 Q 260 220 320 120"/>
-
-            <!-- 两侧的余量标签 -->
-            <rect class="ls-slack-tag" x="50" y="70" width="50" height="22" rx="11"/>
-            <text x="75" y="86" text-anchor="middle"
-                  font-family="Helvetica" font-size="10" font-weight="900" fill="var(--ink)">+30</text>
-
-            <rect class="ls-slack-tag" x="280" y="70" width="50" height="22" rx="11"/>
-            <text x="305" y="86" text-anchor="middle"
-                  font-family="Helvetica" font-size="10" font-weight="900" fill="var(--ink)">+30</text>
-
-            <!-- 悬挂在中间的重物（因为松，所以会晃动） -->
-            <g class="ls-weight">
-              <line x1="190" y1="250" x2="190" y2="270" stroke="var(--ink)" stroke-width="2"/>
-              <rect x="170" y="270" width="40" height="20" rx="3"
-                    fill="var(--lilac)" stroke="var(--ink)" stroke-width="2.5"/>
-              <text x="190" y="284" text-anchor="middle"
-                    font-family="Helvetica" font-size="9" font-weight="900"
-                    fill="var(--paper)">LOAD</text>
-            </g>
-
-            <!-- 两侧悬挂的铃铛（会左右摆） -->
-            <g class="ls-ball">
-              <line x1="100" y1="180" x2="100" y2="215" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="100" cy="225" r="8" fill="var(--mint)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-            <g class="ls-ball b2">
-              <line x1="280" y1="180" x2="280" y2="215" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="280" cy="225" r="8" fill="var(--lake)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-
-            <!-- 空气流线（暗示宽松/轻盈） -->
-            <path class="ls-air" d="M 40 250 Q 100 240 160 250 T 340 250"/>
-
-            <!-- 底部宽松布料轮廓（词义2） -->
-            <g class="ls-cloth">
-              <path d="M 120 295 Q 130 260 160 255 L 220 255 Q 250 260 260 295 Z"
-                    fill="var(--lilac)" opacity=".35" stroke="var(--ink)" stroke-width="1.5"/>
-              <path class="ls-fold" d="M 145 290 Q 150 270 155 258"/>
-              <path class="ls-fold f2" d="M 175 293 Q 180 272 185 256"/>
-              <path class="ls-fold f3" d="M 210 291 Q 215 270 220 257"/>
-            </g>
-
-            <!-- 底部 LOOSE 文字 -->
-            <g class="ls-text">
-              <text x="190" y="35" text-anchor="middle"
-                    font-family="Helvetica" font-size="11" font-weight="900"
-                    fill="var(--mint)" letter-spacing="4">LOOSE</text>
-              <line x1="145" y1="42" x2="235" y2="42"
-                    stroke="var(--mint)" stroke-width="1" opacity=".7"/>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/loose.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

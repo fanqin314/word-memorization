@@ -434,6 +434,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-track,.hero-infinity,.hero-pulse-dots,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="ongoing">
@@ -520,100 +523,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">ongoing</span> = 一条<strong>无限符号的轨道上，光点永不停歇地跑</strong>。
-          </p>
-          <p class="ic-sub">
-            一场 ongoing debate → 持续进行的辩论；<br>
-            一项 ongoing research → 仍在进行的研究；<br>
-            一段 ongoing process → 不断推进的过程。<br>
-            核心：<b>"还没有结束，仍然在跑"</b>——比 continuous 更强调"目前仍在继续"。
-          </p>
+          <p class="ic-main"><span class="hl">ongoing</span> = 砖墙砌到二楼，脚手架还架着，这活儿从早到晚一直没停。</p>
+          <p class="ic-sub">on（继续）+ going（进行）→ 还在进行中的：持续的、不间断的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 280">
-            <defs>
-              <radialGradient id="ogGlow" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#2AA198" stop-opacity=".55"/>
-                <stop offset="100%" stop-color="#2AA198" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 中心光晕 -->
-            <circle class="og-core" cx="180" cy="140" r="90" fill="url(#ogGlow)"/>
-
-            <!-- 水平持续流动的光点（左右各一组） -->
-            <circle class="og-horizontal-dot" cx="0" cy="60" r="4"
-                    fill="var(--amber)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="og-horizontal-dot h2" cx="0" cy="80" r="3"
-                    fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="og-horizontal-dot h3" cx="0" cy="220" r="4"
-                    fill="var(--violet)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <!-- 无限符号本体（主轨道） -->
-            <path class="og-inf-path"
-                  d="M 180 140
-                     Q 220 90 270 140
-                     Q 320 190 270 190
-                     Q 220 190 180 140
-                     Q 140 90 90 140
-                     Q 40 190 90 190
-                     Q 140 190 180 140 Z"/>
-
-            <!-- 无限符号发光层 -->
-            <path class="og-inf-path glow"
-                  d="M 180 140
-                     Q 220 90 270 140
-                     Q 320 190 270 190
-                     Q 220 190 180 140
-                     Q 140 90 90 140
-                     Q 40 190 90 190
-                     Q 140 190 180 140 Z"/>
-
-            <!-- 中心节点 -->
-            <circle cx="180" cy="140" r="12" fill="var(--ink)" stroke="var(--amber)" stroke-width="2.5"/>
-            <circle cx="180" cy="140" r="5" fill="var(--amber)"/>
-
-            <!-- 三个光点沿无限符号移动 -->
-            <g class="og-dot">
-              <circle cx="180" cy="80" r="6" fill="var(--teal)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-            <g class="og-dot d2">
-              <circle cx="180" cy="200" r="6" fill="var(--amber)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-            <g class="og-dot d3">
-              <circle cx="320" cy="140" r="6" fill="var(--violet)" stroke="var(--ink)" stroke-width="2"/>
-            </g>
-
-            <!-- 外围进度弧（持续旋转） -->
-            <g class="og-progress">
-              <path d="M 180 30 A 110 110 0 0 1 290 140" fill="none"
-                    stroke="var(--teal)" stroke-width="3"
-                    stroke-linecap="round" stroke-dasharray="8 10"/>
-              <circle cx="290" cy="140" r="4" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 外圈轨道点（逆向旋转） -->
-            <g class="og-orbit">
-              <circle cx="180" cy="25" r="3" fill="var(--violet)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="335" cy="140" r="3" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="180" cy="255" r="3" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="25" cy="140" r="3" fill="var(--coral)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 小计时器（"持续进行"的时间感） -->
-            <circle cx="320" cy="240" r="16" fill="var(--amber)" stroke="var(--ink)" stroke-width="2.5"/>
-            <g class="og-timer">
-              <line x1="320" y1="240" x2="320" y2="228" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
-              <line x1="320" y1="240" x2="330" y2="240" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
-            </g>
-            <circle cx="320" cy="240" r="2.5" fill="var(--ink)"/>
-
-            <!-- 顶部小标签 "ONGOING" -->
-            <text x="180" y="18" text-anchor="middle"
-                  font-family="Helvetica" font-size="10" font-weight="900"
-                  fill="var(--paper)" letter-spacing="2">ONGOING</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/ongoing.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

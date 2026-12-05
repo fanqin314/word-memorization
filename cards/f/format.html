@@ -527,6 +527,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-grid,.hero-glow,.hero-proof,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="format">
@@ -668,77 +671,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">format</span> = 一堆<strong>散乱的内容块</strong>飞入一张方格稿纸，<strong>被红框逐一钉住</strong>，最终排成整齐的版面。
-          </p>
-          <p class="ic-sub">
-            名词 → 文本格式（PDF / DOCX）、版式、开本；<br>
-            动词 → 格式化磁盘、按格式排版；<br>
-            词源 → form（形式）+ -at → 被规定下来的"形式"。<br>
-            核心：<b>"内容还是原来的内容，只是被摆成了规定的样子"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">format</span> = 她把同一组照片排进网格和长条两种版式，来回比较哪个更顺眼。</p>
+          <p class="ic-sub">form（形式）+ -at → 把内容摆成固定样式：格式、版式；给磁盘做初始化也叫 format。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <!-- 页面外框：稿纸 -->
-            <rect class="fm-page" x="30" y="40" width="320" height="230" rx="6"/>
-
-            <!-- 内部方格 -->
-            <g class="fm-grid-line">
-              <line x1="30"  y1="80"  x2="350" y2="80"/>
-              <line x1="30"  y1="120" x2="350" y2="120"/>
-              <line x1="30"  y1="160" x2="350" y2="160"/>
-              <line x1="30"  y1="200" x2="350" y2="200"/>
-              <line x1="30"  y1="240" x2="350" y2="240"/>
-              <line x1="110" y1="40"  x2="110" y2="270"/>
-              <line x1="190" y1="40"  x2="190" y2="270"/>
-              <line x1="270" y1="40"  x2="270" y2="270"/>
-            </g>
-
-            <!-- 内容块：散乱 → 对齐 -->
-            <rect class="fm-block b1" x="42"  y="52"  width="140" height="20" rx="2"/>
-            <rect class="fm-block b2" x="42"  y="92"  width="60"  height="20" rx="2"/>
-            <rect class="fm-block b3" x="112" y="92"  width="220" height="20" rx="2"/>
-            <rect class="fm-block b4" x="42"  y="132" width="180" height="20" rx="2"/>
-            <rect class="fm-block b5" x="232" y="132" width="100" height="20" rx="2"/>
-            <rect class="fm-block b6" x="42"  y="172" width="290" height="20" rx="2"/>
-
-            <!-- 对齐扫描线 -->
-            <line class="fm-scan" x1="30" y1="124" x2="350" y2="124"/>
-
-            <!-- 四角裁切标 -->
-            <path class="fm-crop"    d="M 30 52 L 30 40 L 42 40"/>
-            <path class="fm-crop c2" d="M 350 52 L 350 40 L 338 40"/>
-            <path class="fm-crop c3" d="M 30 258 L 30 270 L 42 270"/>
-            <path class="fm-crop c4" d="M 350 258 L 350 270 L 338 270"/>
-
-            <!-- 顶部"FORMAT"文字 -->
-            <g class="fm-caption">
-              <text x="190" y="30" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="10" font-weight="900"
-                    letter-spacing="3" fill="var(--kraft)">FORMAT</text>
-            </g>
-
-            <!-- 右下角红校对戳 -->
-            <g class="fm-stamp">
-              <circle cx="300" cy="238" r="16" fill="none"
-                      stroke="var(--punch)" stroke-width="1.6" opacity=".9"/>
-              <path d="M 292 238 L 298 244 L 308 232" fill="none"
-                    stroke="var(--punch)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 底部状态 -->
-            <g class="fm-before">
-              <text x="190" y="290" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                    letter-spacing="2.5" fill="var(--slate)">SCATTERED · RAW</text>
-            </g>
-            <g class="fm-after">
-              <text x="190" y="290" text-anchor="middle"
-                    font-family="Helvetica, Arial" font-size="9" font-weight="800"
-                    letter-spacing="2.5" fill="var(--punch)">ALIGNED · FORMATTED</text>
-            </g>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/format.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

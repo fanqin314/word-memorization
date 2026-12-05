@@ -446,6 +446,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-grid,.hero-glow,.hero-mold,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="form">
@@ -555,100 +558,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">form</span> = 一团软泥被<strong>木质模具</strong>压出规整的方形与圆形。
-          </p>
-          <p class="ic-sub">
-            表格 form → 有固定格子的模板；<br>
-            形式 form → 内容被"框"出来的样子；<br>
-            形成 form → 习惯慢慢被压出形状。<br>
-            核心：<b>"有模子，才有形的样子"</b>——从无定形到<b>定形</b>。
-          </p>
+          <p class="ic-main"><span class="hl">form</span> = 女孩指着天上一朵云，那团云正巧是一只兔子的形状。</p>
+          <p class="ic-sub">form（形状、形式）→ 看得见的轮廓：形状；把材料做出轮廓：形成。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 280">
-            <defs>
-              <linearGradient id="fmMoldGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#F3DFD0"/>
-                <stop offset="100%" stop-color="#E2C2A6"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 图纸网格 -->
-            <g class="fm-grid" stroke="var(--paper)" stroke-width="0.6">
-              <line x1="20" y1="60" x2="340" y2="60"/>
-              <line x1="20" y1="110" x2="340" y2="110"/>
-              <line x1="20" y1="160" x2="340" y2="160"/>
-              <line x1="20" y1="210" x2="340" y2="210"/>
-              <line x1="60" y1="30" x2="60" y2="250"/>
-              <line x1="160" y1="30" x2="160" y2="250"/>
-              <line x1="260" y1="30" x2="260" y2="250"/>
-            </g>
-
-            <!-- 工作台基线 -->
-            <line class="fm-baseline" x1="20" y1="244" x2="340" y2="244"
-                  stroke="var(--paper)" stroke-width="2" opacity=".55"/>
-
-            <!-- 模具外框（描边逐段画出） -->
-            <rect class="fm-frame" x="148" y="46" width="172" height="184" rx="12"
-                  fill="url(#fmMoldGrad)" fill-opacity=".18"/>
-
-            <!-- 左侧无定形软泥 -->
-            <path class="fm-blob"
-                  d="M 78 118 C 100 104, 116 124, 112 146 C 108 168, 86 180, 68 168 C 50 156, 54 132, 78 118 Z"
-                  fill="var(--clay)" stroke="var(--ink)" stroke-width="2.5" opacity=".9"/>
-
-            <!-- 压印杆：从上方周期性压下 -->
-            <g class="fm-press">
-              <rect x="200" y="6" width="66" height="22" rx="5"
-                    fill="var(--stone)" stroke="var(--ink)" stroke-width="2.5"/>
-              <line x1="233" y1="28" x2="233" y2="56"
-                    stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
-            </g>
-
-            <!-- 落下的粉末颗粒 -->
-            <circle class="fm-particle p1" cx="214" cy="70" r="3" fill="var(--clay)" stroke="var(--ink)" stroke-width="1"/>
-            <circle class="fm-particle p2" cx="234" cy="70" r="2.5" fill="var(--stone)" stroke="var(--ink)" stroke-width="1"/>
-            <circle class="fm-particle p3" cx="254" cy="70" r="3.2" fill="var(--moss)" stroke="var(--ink)" stroke-width="1"/>
-            <circle class="fm-particle p4" cx="242" cy="70" r="2.2" fill="var(--clay)" stroke="var(--ink)" stroke-width="1"/>
-
-            <!-- 压出的成品：方形 -->
-            <g class="fm-shape-square">
-              <rect x="186" y="88" width="88" height="88" rx="8"
-                    fill="var(--clay-soft)" stroke="var(--ink)" stroke-width="3"/>
-              <text x="230" y="138" text-anchor="middle"
-                    font-family="Georgia" font-size="26" font-weight="900"
-                    fill="var(--ink)">方</text>
-            </g>
-
-            <!-- 压出的成品：圆形 -->
-            <g class="fm-shape-circle">
-              <circle cx="196" cy="196" r="34"
-                      fill="var(--stone-soft)" stroke="var(--ink)" stroke-width="3"/>
-              <text x="196" y="204" text-anchor="middle"
-                    font-family="Georgia" font-size="22" font-weight="900"
-                    fill="var(--ink)">圆</text>
-            </g>
-
-            <!-- 成品高光印记 -->
-            <g class="fm-stamp">
-              <path d="M 268 96 L 280 108 L 300 84"
-                    fill="none" stroke="var(--moss)" stroke-width="5"
-                    stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 尺寸标注虚线 -->
-            <path class="fm-measure" d="M 148 40 L 320 40" />
-            <path class="fm-measure" d="M 326 46 L 326 230" />
-
-            <!-- 标注文字 -->
-            <text class="fm-caption" x="234" y="30" text-anchor="middle"
-                  font-family="Helvetica, Arial" font-size="11" font-weight="800"
-                  letter-spacing="2" fill="var(--paper)">MOLD</text>
-            <text class="fm-caption" x="66" y="196" text-anchor="middle"
-                  font-family="Helvetica, Arial" font-size="10" font-weight="800"
-                  letter-spacing="1.5" fill="var(--stone)">RAW</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/form.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

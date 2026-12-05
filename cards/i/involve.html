@@ -385,6 +385,9 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-vortex,.hero-eye,.page-floats,.progress-bar{display:none;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="involve">
@@ -480,68 +483,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">involve</span> = 一个漩涡把周围的东西<strong>卷进去</strong>。
-          </p>
-          <p class="ic-sub">
-            一件事 involve 很多人 → 涉及很多人；<br>
-            一份工作 involve 出差 → 包含出差（必然需要）；<br>
-            一场事故 involve 三辆车 → 牵涉三辆车。<br>
-            核心：<b>"卷进来"</b>——不是"顺带提到"，而是"必须包含在内"。
-          </p>
+          <p class="ic-main"><span class="hl">involve</span> = 抹面、打发、筛糖粉，做一只蛋糕要牵进这么多材料和工序。</p>
+          <p class="ic-sub">in-（进入）+ volve（卷）→ 把人或事卷进来：涉及、包含、使参与。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280">
-            <defs>
-              <radialGradient id="ivHalo" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#2AA198" stop-opacity=".85"/>
-                <stop offset="55%" stop-color="#0E3B3A" stop-opacity=".35"/>
-                <stop offset="100%" stop-color="#081A18" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 中心光晕 -->
-            <circle class="iv-halo" cx="170" cy="140" r="90" fill="url(#ivHalo)"/>
-
-            <!-- 漩涡（三条螺旋臂旋转） -->
-            <g class="iv-vortex">
-              <path class="iv-arm a1"
-                    d="M 170 140 Q 190 115 215 135 Q 245 160 225 195 Q 200 235 155 215 Q 110 190 130 140 Q 155 80 220 100"/>
-              <path class="iv-arm a2"
-                    d="M 170 140 Q 150 165 125 145 Q 95 120 115 85 Q 140 45 185 65 Q 230 90 210 140 Q 185 200 120 180"/>
-              <path class="iv-arm a3"
-                    d="M 170 140 Q 170 110 200 110 Q 240 110 240 150 Q 240 195 195 195 Q 145 195 145 145 Q 145 80 215 80"/>
-            </g>
-
-            <!-- 被卷入的方块（从外向内） -->
-            <rect class="iv-particle" x="240" y="60" width="14" height="14" rx="2"
-                  fill="var(--teal)" stroke="var(--ink)" stroke-width="2"
-                  style="--px:-70px; --py:80px;"/>
-            <rect class="iv-particle p2" x="90" y="70" width="12" height="12" rx="2"
-                  fill="var(--coral)" stroke="var(--ink)" stroke-width="2"
-                  style="--px:80px; --py:70px;"/>
-            <rect class="iv-particle p3" x="255" y="200" width="13" height="13" rx="2"
-                  fill="var(--cyan)" stroke="var(--ink)" stroke-width="2"
-                  style="--px:-85px; --py:-60px;"/>
-            <rect class="iv-particle p4" x="80" y="205" width="12" height="12" rx="2"
-                  fill="var(--gold)" stroke="var(--ink)" stroke-width="2"
-                  style="--px:90px; --py:-65px;"/>
-            <rect class="iv-particle p5" x="170" y="35" width="13" height="13" rx="2"
-                  fill="var(--teal)" stroke="var(--ink)" stroke-width="2"
-                  style="--px:0px; --py:105px;"/>
-
-            <!-- 中心漩涡眼 -->
-            <g class="iv-eye">
-              <circle cx="170" cy="140" r="34" fill="#081A18" stroke="var(--teal)" stroke-width="3"/>
-              <circle cx="170" cy="140" r="16" fill="var(--teal)"/>
-              <circle cx="170" cy="140" r="6" fill="#081A18"/>
-            </g>
-
-            <!-- 外圈轨道虚线 -->
-            <circle cx="170" cy="140" r="120" fill="none"
-                    stroke="var(--teal)" stroke-width="1.5"
-                    stroke-dasharray="4 8" opacity=".4"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/involve.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

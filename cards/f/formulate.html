@@ -359,6 +359,9 @@ body::before{
   .hero{padding:104px 80px 76px 96px;}
   .word-anim{font-size:150px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -412,32 +415,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">formulate</span> = 把散落的念头一滴滴倒进模具，压成一块有棱角的砖。</p>
-          <p class="ic-sub">form（形状）+ -ulate（使……）——先有原料，再定形状。<br>政策、计划、理论都是这样被"压"出来的：<b>formulate a plan</b>。<br>空想停在液态，formulate 才是让它凝固成形。</p>
+          <p class="ic-main"><span class="hl">formulate</span> = 几个人围着一座城市沙盘，她伸手点住河岸，把方案一条条讲出来。</p>
+          <p class="ic-sub">formula（公式）+ -ate（动词）→ 把事情整理成条理清楚的表达：制定、构想、阐述。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 620 300" role="img" aria-label="铁水从坩埚浇进模具，冷却成有形的方块">
-            <!-- 坩埚与铁水 -->
-            <path class="fp-crucible" d="M74 96 h72 l-12 46 h-48 z"/>
-            <path class="fp-crucible" d="M84 96 v-18 h52 v18"/>
-            <path class="fp-liquid" d="M80 98 h60 l-4 14 h-52 z"/>
-            <!-- 浇注流 -->
-            <path class="fp-stream" d="M120 126 C 124 162, 186 158, 196 186"/>
-            <!-- 模具 -->
-            <path class="fp-mold" d="M196 186 h224 v96 h-224 z"/>
-            <path class="fp-mold" d="M196 186 l28 -24 h224 l-28 24"/>
-            <!-- 冷却成型的方块 -->
-            <rect class="fp-block" x="226" y="222" width="164" height="44" rx="3"/>
-            <!-- 尺寸线 -->
-            <path class="fp-dim" d="M226 292 h164"/>
-            <path class="fp-dim" d="M434 222 v62"/>
-            <text class="fp-tag" x="232" y="308">mold → form</text>
-            <text class="fp-tag" x="58" y="66">IDEA</text>
-            <!-- 火花 -->
-            <circle class="fp-spark s1" cx="212" cy="180" r="3"/>
-            <circle class="fp-spark s2" cx="248" cy="172" r="2.5"/>
-            <circle class="fp-spark s3" cx="380" cy="180" r="3"/>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/formulate.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>

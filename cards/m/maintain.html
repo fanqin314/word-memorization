@@ -327,6 +327,9 @@ body::before{
   .hero{padding:88px 64px 68px;}
   .word-anim{font-size:122px;}
 }
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 
@@ -378,19 +381,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">maintain</span> = 手上一直握着，不让它掉、不让它坏。</p>
-          <p class="ic-sub">三件事都是"握着"：<b>维持</b>一种状态、<b>保养</b>一台机器、<b>坚称</b>一个说法。<br>名词是 maintenance，拼写里藏着 main + tenance，别写成 maintainance。</p>
+          <p class="ic-main"><span class="hl">maintain</span> = 天再热她也每天提着水壶来浇，花才一直开得这么齐。</p>
+          <p class="ic-sub">main（手）+ ten（握住）→ 一直握在手里不撒开：维持、保养；也指坚持某种说法。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 300 300" role="img" aria-label="两个齿轮持续啮合运转，油滴落下做保养">
-            <circle class="mt-gear" cx="118" cy="118" r="62"/>
-            <circle class="mt-gear g2" cx="212" cy="186" r="40"/>
-            <circle class="mt-hub" cx="118" cy="118" r="13"/>
-            <circle class="mt-hub" cx="212" cy="186" r="9"/>
-            <path class="mt-line" d="M24 250 h252"/>
-            <path class="mt-drop" d="M150 34 c8 12 14 19 14 26 a14 14 0 0 1 -28 0 c0 -7 6 -14 14 -26z"/>
-            <text class="mt-note" x="150" y="272" text-anchor="middle">KEEP IT RUNNING</text>
-          </svg>
+        <div class="ic-photo">
+          <img src="../../mobile/img/atlas/maintain.webp" alt="" loading="lazy" decoding="async">
+          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
