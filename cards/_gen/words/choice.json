@@ -1,0 +1,115 @@
+{
+  "word": "choice",
+  "ipaUK": "tʃɔɪs",
+  "ipaUS": "tʃɔɪs",
+  "pos": "n.",
+  "gloss": "选择 | 可选择的范围 | adj. 上等的",
+  "skin": {
+    "name": "两碗之间停住的那只手",
+    "hero": "band",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#FBF4E6", "paper2": "#E8D9BE",
+      "accent": "#9C6B3E", "accentSoft": "#F0E0C9",
+      "c2": "#3E6470", "c2Soft": "#D6E3E7",
+      "c3": "#8A5B70", "c3Soft": "#EEDCE2",
+      "ink": "#1C1915", "deep": "#292218"
+    }
+  },
+  "root": {
+    "stem": "法兰克语 *kausjan（挑选、检验）→ 古法语 chois → 英语 choice",
+    "origin": "日耳曼语 *kausjan 本指「尝一尝、试一试再决定」，经古法语 choisir 进入英语，一直保留「挑一个、舍一个」的意思",
+    "sense": "试过再挑 → 选择；摆出来可供挑的 → 选择范围；挑出来的那一个 → 上等的"
+  },
+  "family": [
+    { "pos": "v.", "w": "choose", "p": "/tʃuːz/", "m": "选择（动词）" },
+    { "pos": "v.", "w": "chose", "p": "/tʃəʊz/", "m": "choose 的过去式" },
+    { "pos": "adj.", "w": "chosen", "p": "/ˈtʃəʊzn/", "m": "被选中的；choose 的过去分词" },
+    { "pos": "adj.", "w": "choosy", "p": "/ˈtʃuːzi/", "m": "挑剔的、爱挑的" },
+    { "pos": "n.", "w": "chooser", "p": "/ˈtʃuːzə/", "m": "选择者" },
+    { "pos": "n.", "w": "alternative", "p": "/ɔːlˈtɜːnətɪv/", "m": "备选方案（近义）" }
+  ],
+  "scene": {
+    "main": "餐桌前女子托着下巴，一只手还悬在碗边没落下，面前一碗热汤、一盘沙拉并排放着，两样都好——只能端走其中一样",
+    "sub": "*kausjan＝试过再挑：两样摆在面前，只能拿一个",
+    "template": "choice",
+    "labels": ["只能拿一个"]
+  },
+  "collocations": [
+    { "pattern": "have no choice but to", "meaning": "别无选择只能……" },
+    { "pattern": "make a choice", "meaning": "做出选择" },
+    { "pattern": "a wide choice of", "meaning": "种类繁多的……" },
+    { "pattern": "by choice", "meaning": "出于自愿" },
+    { "pattern": "one's first choice", "meaning": "首选" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We had no {{w}} but to wait for the next bus.",
+      "cn": "我们别无选择，只能等下一班车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The menu offers a wide {{w}} of vegetarian dishes.",
+      "cn": "这份菜单提供多种素食。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Taking the earlier train was entirely her own {{w}}.",
+      "cn": "坐早一班车完全是她自己的选择。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Price was the main reason for their {{w}}.",
+      "cn": "价格是他们做出这一选择的主要原因。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句式",
+      "text": "have no choice but to do 里 but 后必须带 to，因为 but 前没有实义动词 do。",
+      "wrong": "We had no choice but wait.",
+      "right": "We had no choice but to wait."
+    },
+    {
+      "tip": "词性",
+      "text": "choice 是名词，choose 是动词；「做选择」说 make a choice 或 choose，不能说 make a choose。",
+      "wrong": "You must make a choose now.",
+      "right": "You must make a choice now."
+    },
+    {
+      "tip": "可数",
+      "text": "指「一个选择」要加 a；指「多种可选」用复数 choices 或 a wide choice of。",
+      "wrong": "It was difficult choice.",
+      "right": "It was a difficult choice."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["choice", "选择（做出的决定）", "a difficult choice"],
+      ["option", "选项（可挑的项）", "three options"],
+      ["alternative", "替代方案（另一条路）", "no alternative"],
+      ["selection", "挑选（过程）；精选品", "a selection of cheeses"],
+      ["preference", "偏好（更喜欢哪个）", "personal preference"],
+      ["decision", "决定（最终拍板）", "a final decision"]
+    ],
+    "chant": "做出的选择 choice，可挑的项 option，另一条路 alternative，挑选过程 selection，更喜欢 preference，最终拍板 decision。"
+  },
+  "fills": [
+    { "sentence": "We had no ___ but to accept the offer.", "answer": "choice", "hint": "名词：选择" },
+    { "sentence": "The shop offers a wide ___ of teas.", "answer": "choice", "hint": "名词：可选范围" },
+    { "sentence": "It is hard to ___ between the two jobs.", "answer": "choose", "hint": "动词：选择（choose）" },
+    { "sentence": "She was ___ n as team leader.", "answer": "chose", "hint": "动词：被选中（chosen）" },
+    { "sentence": "You have three ___ s: train, bus or bike.", "answer": "option", "hint": "名词：选项（近义）" }
+  ],
+  "review": [
+    "复述两碗之间犹豫的画面",
+    "记住 have no choice but to do",
+    "区分 choice / option / alternative",
+    "用 by choice 造一句话"
+  ],
+  "writeSample": "At the table she rests her chin on one hand, the other still hovering above the bowl, a hot soup and a cold salad set side by side in front of her—both good, and only one can be carried away."
+}

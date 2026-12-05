@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:21:00",
+    "generated":  "2026-12-05 21:22:24",
     "words":  [
                   {
                       "word":  "abandon",
@@ -428,6 +428,45 @@ window.WORDS_DATA = {
                                     "q":  "There will be an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e charge for delivery.",
                                     "a":  "dditional",
                                     "h":  "形容词：额外的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "administration",
+                      "gloss":  "管理 · 行政 | 政府 · 当局 | 管理部门",
+                      "ipa":  "/ədˌmɪnɪˈstreɪʃn/",
+                      "pos":  "n.",
+                      "file":  "cards/a/administration.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 ad-（向）+ ministrare（服务）→ administrare（为人办事、掌管）（ministrare 指「做仆役、提供服务」，加上 ad- 就是「为某人跑前跑后地办」，办的事一多就成了「掌管、管理」） → \"替人把事办妥 → 管理；办理公共事务的那一套 → 行政；办这些事的一班人 → 政府、当局\" → 管理",
+                      "scene":  "administration = 四人围坐在长桌前，居中的女子抱着厚厚一叠文件正分发，左右两边有人翻页、有人对着电脑，桌上摊满表格——事有人分、有人记，才办得下去。",
+                      "q":  [
+                                {
+                                    "q":  "She majors in business \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "dministration",
+                                    "h":  "名词：管理"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e promised to lower taxes.",
+                                    "a":  "dministration",
+                                    "h":  "名词：政府、当局"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s the fund for the whole region.",
+                                    "a":  "dminister",
+                                    "h":  "动词：管理（administer）"
+                                },
+                                {
+                                    "q":  "All \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ive costs were cut by ten percent.",
+                                    "a":  "dministr",
+                                    "h":  "形容词：行政的（administrative）"
+                                },
+                                {
+                                    "q":  "The hospital is under new \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "anagement",
+                                    "h":  "名词：管理方（近义）"
                                 }
                             ]
                   },
@@ -1403,6 +1442,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "campaign",
+                      "gloss":  "运动 · 宣传活动 | 战役 | v. 参加竞选",
+                      "ipa":  "/kæmˈpeɪn/",
+                      "pos":  "n.",
+                      "file":  "cards/c/campaign.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 campus（田野）→ 意大利 campagna（乡野）→ 法语 campagne（野外作战）（拉丁 campus 就是「田野」，意大利语把开阔的乡野叫 campagna；军队开到野外扎营打仗，一次出征就叫 una campagna，法语借去作 campagne，英语再借来指「一场有组织的行动」） → \"在旷野上打的一仗 → 战役；把打仗的组织方式搬到别处 → 运动、宣传活动；为选票奔走 → 参加竞选\" → 运动",
+                      "scene":  "campaign = 集市摊位前，女子把一张传单递到路人手里，同伴弯腰从大藤篮里再抽一叠，篮里全是印好的纸和布袋——一摊人、一篮材料，为一个目的连着跑好几天。",
+                      "q":  [
+                                {
+                                    "q":  "They launched a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to clean the river.",
+                                    "a":  "ampaign",
+                                    "h":  "名词：运动"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed for better pay for nurses.",
+                                    "a":  "ampaign",
+                                    "h":  "动词：奔走争取（campaigned）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e against smoking ran for a year.",
+                                    "a":  "ampaign",
+                                    "h":  "名词：反对……的运动"
+                                },
+                                {
+                                    "q":  "He led the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for mayor.",
+                                    "a":  "ampaign",
+                                    "h":  "名词：竞选活动"
+                                },
+                                {
+                                    "q":  "The green \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e began in the 1970s.",
+                                    "a":  "ovement",
+                                    "h":  "名词：社会运动（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "capture",
                       "gloss":  "捕获 · 夺得 · 记录",
                       "ipa":  "/ˈkæptʃə/",
@@ -1477,6 +1555,45 @@ window.WORDS_DATA = {
                                     "q":  "I have to \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up with my reading.",
                                     "a":  "atch",
                                     "h":  "固定搭配：赶上"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "choice",
+                      "gloss":  "选择 | 可选择的范围 | adj. 上等的",
+                      "ipa":  "/tʃɔɪs/",
+                      "pos":  "n.",
+                      "file":  "cards/c/choice.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "法兰克语 *kausjan（挑选、检验）→ 古法语 chois → 英语 choice（日耳曼语 *kausjan 本指「尝一尝、试一试再决定」，经古法语 choisir 进入英语，一直保留「挑一个、舍一个」的意思） → \"试过再挑 → 选择；摆出来可供挑的 → 选择范围；挑出来的那一个 → 上等的\" → 选择 | 可选择的范围 | adj. 上等的",
+                      "scene":  "choice = 餐桌前女子托着下巴，一只手还悬在碗边没落下，面前一碗热汤、一盘沙拉并排放着，两样都好——只能端走其中一样。",
+                      "q":  [
+                                {
+                                    "q":  "We had no \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e but to accept the offer.",
+                                    "a":  "hoice",
+                                    "h":  "名词：选择"
+                                },
+                                {
+                                    "q":  "The shop offers a wide \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of teas.",
+                                    "a":  "hoice",
+                                    "h":  "名词：可选范围"
+                                },
+                                {
+                                    "q":  "It is hard to \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e between the two jobs.",
+                                    "a":  "hoose",
+                                    "h":  "动词：选择（choose）"
+                                },
+                                {
+                                    "q":  "She was \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e n as team leader.",
+                                    "a":  "hose",
+                                    "h":  "动词：被选中（chosen）"
+                                },
+                                {
+                                    "q":  "You have three \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s: train, bus or bike.",
+                                    "a":  "ption",
+                                    "h":  "名词：选项（近义）"
                                 }
                             ]
                   },
@@ -1711,6 +1828,45 @@ window.WORDS_DATA = {
                                     "q":  "Everyone must \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the rules of the examination.",
                                     "a":  "onform",
                                     "h":  "conform to，遵守考试规则。"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "congress",
+                      "gloss":  "国会（美国）| 代表大会 | 议会",
+                      "ipa":  "/ˈkɒŋɡres/",
+                      "pos":  "n.",
+                      "file":  "cards/c/congress.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 con-（一起）+ gradi（走）→ congressus（走到一起）（gradi 是「迈步走」，加上 con- 就是「从各处走到一起来」；先指人群的聚会，后来专指代表们聚起来议事的那个机构） → \"大家从各处走到一起 → 集会；代表们聚起来议事 → 代表大会；美国的那个机构 → 国会\" → 国会（美国）| 代表大会 | 议会",
+                      "scene":  "congress = 圆形议事厅里一圈圈座位坐满代表，前方高台上有人站着发言，后方墙上是一面大圆徽——大家从各处走到一起，围成一圈说话。",
+                      "q":  [
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eC\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e will vote on the new budget.",
+                                    "a":  "ongress",
+                                    "h":  "专有名词：美国国会"
+                                },
+                                {
+                                    "q":  "She is a member of \u003cspan class=\"first-letter\"\u003eC\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "ongress",
+                                    "h":  "固定搭配：国会议员"
+                                },
+                                {
+                                    "q":  "Two thousand doctors joined the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "ongress",
+                                    "h":  "名词：大会（可小写）"
+                                },
+                                {
+                                    "q":  "The bill needs \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ional approval.",
+                                    "a":  "ongress",
+                                    "h":  "形容词：国会的（congressional）"
+                                },
+                                {
+                                    "q":  "The British \u003cspan class=\"first-letter\"\u003eP\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e meets in London.",
+                                    "a":  "arliament",
+                                    "h":  "名词：英国议会（近义辨析）"
                                 }
                             ]
                   },
@@ -4670,6 +4826,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "material",
+                      "gloss":  "材料 · 原料 | 资料 | adj. 物质的",
+                      "ipa":  "/məˈtɪəriəl/",
+                      "pos":  "n.",
+                      "file":  "cards/m/material.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 materia（木料、物质）→ materialis（由物质构成的）（materia 最初专指「造东西用的木头」，罗马人把盖房、造船的木料叫 materia；后来泛指一切可加工的东西，再抽象成「素材、资料」） → \"造东西用的木料 → 材料；写文章可加工的东西 → 资料；与精神相对的 → 物质的\" → 材料",
+                      "scene":  "material = 裁缝铺的长桌上摊着一卷深蓝布料，他一手按住布边、一手拿粉笔划线，旁边立着卷尺、剪刀和几个线轴，窗外是街道——布先摊平、量准，才裁得出衣服。",
+                      "q":  [
+                                {
+                                    "q":  "Steel is the main building \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the bridge.",
+                                    "a":  "aterial",
+                                    "h":  "名词：材料"
+                                },
+                                {
+                                    "q":  "The factory imports raw \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from abroad.",
+                                    "a":  "aterials",
+                                    "h":  "名词：原材料（复数）"
+                                },
+                                {
+                                    "q":  "She collected \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for her report all summer.",
+                                    "a":  "aterial",
+                                    "h":  "名词：资料（不可数）"
+                                },
+                                {
+                                    "q":  "He cares too much about \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e wealth.",
+                                    "a":  "aterial",
+                                    "h":  "形容词：物质的"
+                                },
+                                {
+                                    "q":  "Water is a simple chemical \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "ubstance",
+                                    "h":  "名词：物质（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "mean",
                       "gloss":  "意思是 · 意味着 | 吝啬的 · 平均的",
                       "ipa":  "/miːn/",
@@ -7394,6 +7589,7 @@ window.WORDS_DATA = {
                 "achieve":  ".card.m1[data-word=\"achieve\"]{--mst-ink:#1E1A14;--mst-accent:#C2762C;--mst-paper:#F2EEE4;--mst-hero:#F2EEE4;}",
                 "adapt":  ".card.m1[data-word=\"adapt\"]{--mst-ink:#1C241D;--mst-accent:#5F7F52;--mst-paper:#F2F3EE;--mst-hero:repeating-linear-gradient(180deg,rgba(95,127,82,0.07) 0 1px,transparent 1px 22px),#F2F3EE);}",
                 "add":  ".card.m1[data-word=\"add\"]{--mst-ink:#1E1913;--mst-accent:#B0563A;--mst-paper:#F8F3E8;--mst-hero:repeating-linear-gradient(180deg,rgba(176,86,58,0.07) 0 1px,transparent 1px 22px),#F8F3E8);}",
+                "administration":  ".card.m1[data-word=\"administration\"]{--mst-ink:#1B1B18;--mst-accent:#4A6472;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(74,100,114,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
                 "admit":  ".card.m1[data-word=\"admit\"]{--mst-ink:#1D2226;--mst-accent:#4A6E7C;--mst-paper:#F5F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(74,110,124,0.07) 0 1px,transparent 1px 22px),#F5F2EC);}",
                 "advance":  ".card.m1[data-word=\"advance\"]{--mst-ink:#101726;--mst-accent:#0A1220;--mst-paper:#F2F4EA;--mst-hero:#F2F4EA;--mst-band:repeating-linear-gradient(90deg, #2E6BFF 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #FF6B35 48px 70px, transparent 70px 72px, #5FBF35 72px 94px, transparent 94px 96px);}",
                 "adverse":  ".card.m1[data-word=\"adverse\"]{--mst-ink:#17242A;--mst-accent:#3D8CA0;--mst-paper:#EFF1EC;--mst-hero:#EFF1EC;}",
@@ -7419,14 +7615,17 @@ window.WORDS_DATA = {
                 "available":  ".card.m1[data-word=\"available\"]{--mst-ink:#1D1B14;--mst-accent:#8A7A3E;--mst-paper:#F7F3E6;--mst-hero:repeating-linear-gradient(0deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),#F7F3E6);}",
                 "balance":  ".card.m1[data-word=\"balance\"]{--mst-ink:#1B211F;--mst-accent:#3F6E72;--mst-paper:#F5F2E8;--mst-hero:radial-gradient(circle,rgba(63,110,114,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F5F2E8 0 62%,rgba(63,110,114,0.2) 62% 100%));}",
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
+                "campaign":  ".card.m1[data-word=\"campaign\"]{--mst-ink:#1C1915;--mst-accent:#A8552E;--mst-paper:#FAF2E3;--mst-hero:repeating-linear-gradient(45deg,rgba(168,85,46,0.05) 0 2px,transparent 2px 12px),#FAF2E3);}",
                 "capture":  ".card.m1[data-word=\"capture\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
                 "catch":  ".card.m1[data-word=\"catch\"]{--mst-ink:#1A1B17;--mst-accent:#B0623C;--mst-paper:#FBF5E9;--mst-hero:radial-gradient(circle,rgba(176,98,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5E9);}",
+                "choice":  ".card.m1[data-word=\"choice\"]{--mst-ink:#1C1915;--mst-accent:#9C6B3E;--mst-paper:#FBF4E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(156,107,62,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(156,107,62,0.06) 0%,transparent 72%),#FBF4E6);}",
                 "community":  ".card.m1[data-word=\"community\"]{--mst-ink:#1D1E16;--mst-accent:#5C7A3F;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(92,122,63,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(92,122,63,0.06) 0%,transparent 72%),#F7F3E8);}",
                 "compete":  ".card.m1[data-word=\"compete\"]{--mst-ink:#28221C;--mst-accent:#986C57;--mst-paper:#F7F2E8;--mst-hero:#F7F2E8;}",
                 "comply":  ".card.m1[data-word=\"comply\"]{--mst-ink:#24201B;--mst-accent:#4E7A8A;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#EAF3F6 0%,#DCE9EE 45%,#CFDFE6 100%);--mst-band:repeating-linear-gradient(90deg, #4E7A8A 0 22px, transparent 22px 24px, #7A8B5C 24px 46px, transparent 46px 48px, #7E8E9B 48px 70px, transparent 70px 72px);}",
                 "comprise":  ".card.m1[data-word=\"comprise\"]{--mst-ink:#191E26;--mst-accent:#4C6079;--mst-paper:#F1F2F4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(76,96,121,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(76,96,121,0.06) 0%,transparent 72%),#F1F2F4);}",
                 "concentrate":  ".card.m1[data-word=\"concentrate\"]{--mst-ink:#191E2E;--mst-accent:#3F5FA8;--mst-paper:#EFEFF3;--mst-hero:#EFEFF3;}",
                 "conform":  ".card.m1[data-word=\"conform\"]{--mst-ink:#24201B;--mst-accent:#B8734E;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#F4E3D4 0%,#EDD3BE 45%,#E2C2A6 100%);--mst-band:repeating-linear-gradient(90deg, #B8734E 0 22px, transparent 22px 24px, #7E8E9B 24px 46px, transparent 46px 48px, #7A8B5C 48px 70px, transparent 70px 72px);}",
+                "congress":  ".card.m1[data-word=\"congress\"]{--mst-ink:#1A1A18;--mst-accent:#5A6B7A;--mst-paper:#F5EFE2;--mst-hero:#F5EFE2;}",
                 "consider":  ".card.m1[data-word=\"consider\"]{--mst-ink:#1A1B18;--mst-accent:#4B6180;--mst-paper:#F6F2E8;--mst-hero:repeating-linear-gradient(45deg,rgba(75,97,128,0.05) 0 2px,transparent 2px 12px),#F6F2E8);}",
                 "construct":  ".card.m1[data-word=\"construct\"]{--mst-ink:#1E1714;--mst-accent:#A44B2F;--mst-paper:#F5EFE6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(164,75,47,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(164,75,47,0.06) 0%,transparent 72%),#F5EFE6);}",
                 "consume":  ".card.m1[data-word=\"consume\"]{--mst-ink:#23201D;--mst-accent:#8A6A52;--mst-paper:#F3EFEA;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,82,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,82,0.05) 0 1px,transparent 1px 26px),#F3EFEA);}",
@@ -7503,6 +7702,7 @@ window.WORDS_DATA = {
                 "lucid":  ".card.m1[data-word=\"lucid\"]{--mst-ink:#10201F;--mst-accent:#2C8C86;--mst-paper:#F2F8F8;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(44,140,134,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(44,140,134,0.06) 0%,transparent 72%),linear-gradient(104deg,#F2F8F8 0 62%,rgba(44,140,134,0.2) 62% 100%));}",
                 "maintain":  ".card.m1[data-word=\"maintain\"]{--mst-ink:#212729;--mst-accent:#4A6B72;--mst-paper:#ECEFEA;--mst-hero:#ECEFEA;}",
                 "manufacture":  ".card.m1[data-word=\"manufacture\"]{--mst-ink:#171C20;--mst-accent:#445A6B;--mst-paper:#F4F2E9;--mst-hero:#F4F2E9;}",
+                "material":  ".card.m1[data-word=\"material\"]{--mst-ink:#1A1A18;--mst-accent:#3E6470;--mst-paper:#F8F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(62,100,112,0.05) 0 2px,transparent 2px 12px),#F8F1E4);}",
                 "mean":  ".card.m1[data-word=\"mean\"]{--mst-ink:#1C1A17;--mst-accent:#B0512F;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(180deg,rgba(176,81,47,0.07) 0 1px,transparent 1px 22px),#FAF4E8);}",
                 "meticulous":  ".card.m1[data-word=\"meticulous\"]{--mst-ink:#161A1C;--mst-accent:#2F4F6F;--mst-paper:#F3F1E9;--mst-hero:repeating-linear-gradient(45deg,rgba(47,79,111,0.05) 0 2px,transparent 2px 12px),#F3F1E9);}",
                 "military":  ".card.m1[data-word=\"military\"]{--mst-ink:#1A1C17;--mst-accent:#5C6B3C;--mst-paper:#F5F2E7;--mst-hero:#F5F2E7;}",

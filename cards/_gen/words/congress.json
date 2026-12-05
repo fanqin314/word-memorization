@@ -1,0 +1,115 @@
+{
+  "word": "congress",
+  "ipaUK": "ˈkɒŋɡres",
+  "ipaUS": "ˈkɑːŋɡrəs",
+  "pos": "n.",
+  "gloss": "国会（美国）| 代表大会 | 议会",
+  "skin": {
+    "name": "一圈人围坐下来",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F5EFE2", "paper2": "#DFD3B9",
+      "accent": "#5A6B7A", "accentSoft": "#2E3944",
+      "c2": "#8A6A3C", "c2Soft": "#3B3123",
+      "c3": "#6B4A5A", "c3Soft": "#352630",
+      "ink": "#1A1A18", "deep": "#20242A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 con-（一起）+ gradi（走）→ congressus（走到一起）",
+    "origin": "gradi 是「迈步走」，加上 con- 就是「从各处走到一起来」；先指人群的聚会，后来专指代表们聚起来议事的那个机构",
+    "sense": "大家从各处走到一起 → 集会；代表们聚起来议事 → 代表大会；美国的那个机构 → 国会"
+  },
+  "family": [
+    { "pos": "adj.", "w": "congressional", "p": "/kənˈɡreʃənl/", "m": "国会的" },
+    { "pos": "n.", "w": "congressman", "p": "/ˈkɒŋɡrəsmən/", "m": "（美国）国会议员（男）" },
+    { "pos": "n.", "w": "congresswoman", "p": "/ˈkɒŋɡrəswʊmən/", "m": "（美国）女国会议员" },
+    { "pos": "v.", "w": "congregate", "p": "/ˈkɒŋɡrɪɡeɪt/", "m": "聚集（同源：grex 群）" },
+    { "pos": "n.", "w": "parliament", "p": "/ˈpɑːləmənt/", "m": "议会（英式，近义）" },
+    { "pos": "n.", "w": "senate", "p": "/ˈsenət/", "m": "参议院" }
+  ],
+  "scene": {
+    "main": "圆形议事厅里一圈圈座位坐满代表，前方高台上有人站着发言，后方墙上是一面大圆徽——大家从各处走到一起，围成一圈说话",
+    "sub": "con-（一起）+ gradi（走）：走到一起议事",
+    "template": "congress",
+    "labels": ["走到一起议事"]
+  },
+  "collocations": [
+    { "pattern": "a member of Congress", "meaning": "（美国）国会议员" },
+    { "pattern": "the US Congress", "meaning": "美国国会" },
+    { "pattern": "a medical congress", "meaning": "医学大会" },
+    { "pattern": "congressional election", "meaning": "国会选举" },
+    { "pattern": "address Congress", "meaning": "向国会发表讲话" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} will vote on the bill next week.",
+      "cn": "国会将于下周对该法案进行表决。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was elected to {{w}} at the age of thirty-six.",
+      "cn": "她三十六岁当选国会议员。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Doctors from forty countries attended the {{w}}.",
+      "cn": "来自四十个国家的医生参加了这次大会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library was built with {{w}}ional support.",
+      "cn": "这座图书馆是在国会支持下建成的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "大写",
+      "text": "指美国的那个机构时 Congress 首字母大写并常带 the；泛指「大会、代表大会」时小写。",
+      "wrong": "The congress passed the law last month.（特指美国国会宜大写）",
+      "right": "Congress passed the law last month."
+    },
+    {
+      "tip": "搭配",
+      "text": "「国会议员」是 a member of Congress，不说 a Congress member。",
+      "wrong": "He is a Congress member.",
+      "right": "He is a member of Congress."
+    },
+    {
+      "tip": "国别",
+      "text": "美国国会叫 Congress，英国议会叫 Parliament，不能混用。",
+      "wrong": "The British Congress voted yesterday.",
+      "right": "The British Parliament voted yesterday."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["congress", "（美国）国会；代表大会", "a member of Congress"],
+      ["parliament", "（英式）议会", "the British Parliament"],
+      ["senate", "参议院", "the Senate"],
+      ["council", "委员会；地方议会", "the city council"],
+      ["assembly", "集会；议会（部分国家）", "the state assembly"],
+      ["conference", "会议（几天、有议程）", "a press conference"]
+    ],
+    "chant": "美国国会 congress，英式议会 parliament，参议院 senate，地方议会 council，集会 assembly，几天议程 conference。"
+  },
+  "fills": [
+    { "sentence": "___ will vote on the new budget.", "answer": "Congress", "hint": "专有名词：美国国会" },
+    { "sentence": "She is a member of ___ .", "answer": "Congress", "hint": "固定搭配：国会议员" },
+    { "sentence": "Two thousand doctors joined the ___ .", "answer": "congress", "hint": "名词：大会（可小写）" },
+    { "sentence": "The bill needs ___ ional approval.", "answer": "congress", "hint": "形容词：国会的（congressional）" },
+    { "sentence": "The British ___ meets in London.", "answer": "Parliament", "hint": "名词：英国议会（近义辨析）" }
+  ],
+  "review": [
+    "复述圆形议事厅的画面",
+    "记住 a member of Congress 的搭配",
+    "区分 Congress / Parliament / Senate",
+    "判断何时该大写 Congress"
+  ],
+  "writeSample": "Beneath a great round emblem, rows of seats curve around the chamber and fill with delegates, one figure standing at the raised desk to speak—people who came from everywhere to sit in a circle and talk."
+}

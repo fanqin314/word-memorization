@@ -1,0 +1,115 @@
+{
+  "word": "administration",
+  "ipaUK": "ədˌmɪnɪˈstreɪʃn",
+  "ipaUS": "ədˌmɪnɪˈstreɪʃn",
+  "pos": "n.",
+  "gloss": "管理 · 行政 | 政府 · 当局 | 管理部门",
+  "skin": {
+    "name": "桌上摊开的那叠文件",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 72,
+    "palette": {
+      "paper": "#F7F2E7", "paper2": "#E4DAC6",
+      "accent": "#4A6472", "accentSoft": "#D9E3E8",
+      "c2": "#A8702E", "c2Soft": "#F2E1C5",
+      "c3": "#5F7248", "c3Soft": "#DDE5D1",
+      "ink": "#1B1B18", "deep": "#232725"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ ministrare（服务）→ administrare（为人办事、掌管）",
+    "origin": "ministrare 指「做仆役、提供服务」，加上 ad- 就是「为某人跑前跑后地办」，办的事一多就成了「掌管、管理」",
+    "sense": "替人把事办妥 → 管理；办理公共事务的那一套 → 行政；办这些事的一班人 → 政府、当局"
+  },
+  "family": [
+    { "pos": "v.", "w": "administer", "p": "/ədˈmɪnɪstə/", "m": "管理；施行（药物）" },
+    { "pos": "adj.", "w": "administrative", "p": "/ədˈmɪnɪstrətɪv/", "m": "行政的、管理的" },
+    { "pos": "n.", "w": "administrator", "p": "/ədˈmɪnɪstreɪtə/", "m": "管理者、行政人员" },
+    { "pos": "n.", "w": "admin", "p": "/ˈædmɪn/", "m": "（口语）行政工作；管理员" },
+    { "pos": "n.", "w": "minister", "p": "/ˈmɪnɪstə/", "m": "部长（同源：为人办事者）" },
+    { "pos": "n.", "w": "management", "p": "/ˈmænɪdʒmənt/", "m": "管理（近义，偏企业）" }
+  ],
+  "scene": {
+    "main": "四人围坐在长桌前，居中的女子抱着厚厚一叠文件正分发，左右两边有人翻页、有人对着电脑，桌上摊满表格——事有人分、有人记，才办得下去",
+    "sub": "ad + ministrare＝为人跑前跑后地办：掌管、管理",
+    "template": "administration",
+    "labels": ["有人分、有人记"]
+  },
+  "collocations": [
+    { "pattern": "the administration", "meaning": "（尤指美国的）政府、当局" },
+    { "pattern": "business administration", "meaning": "工商管理" },
+    { "pattern": "public administration", "meaning": "公共行政" },
+    { "pattern": "hospital administration", "meaning": "医院管理方" },
+    { "pattern": "under the administration of", "meaning": "在……的管理之下" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has promised to cut spending on travel.",
+      "cn": "政府已承诺削减差旅开支。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is studying business {{w}} at a university in Shanghai.",
+      "cn": "她正在上海的一所大学读工商管理。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please contact the {{w}} office for a new card.",
+      "cn": "办新卡请联系行政办公室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Good {{w}} matters as much as good teaching.",
+      "cn": "好的管理跟好的教学一样重要。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词形",
+      "text": "动词是 administer，不是 administrate（后者极少用）；形容词是 administrative。",
+      "wrong": "He administrates the fund.",
+      "right": "He administers the fund."
+    },
+    {
+      "tip": "大写",
+      "text": "特指某一届政府时 Administration 常大写（the Obama Administration）；泛指管理、行政时小写。",
+      "wrong": "She works in Administration at a school.（泛指，宜小写）",
+      "right": "She works in administration at a school."
+    },
+    {
+      "tip": "重音",
+      "text": "administration 重音在 streɪ，读 /ədˌmɪnɪˈstreɪʃn/，不是 ˈædmɪnɪstreɪʃn。",
+      "wrong": "AD-min-i-stra-tion",
+      "right": "ad-min-i-STRA-tion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["administration", "管理、行政；（政府）当局", "business administration"],
+      ["management", "管理（偏企业经营）", "senior management"],
+      ["government", "政府（政体、内阁）", "the local government"],
+      ["authority", "当局（有权力的机构）", "the health authority"],
+      ["supervision", "监督（看着别人做）", "under supervision"],
+      ["governance", "治理（制度层面）", "corporate governance"]
+    ],
+    "chant": "行政事务 administration，企业经营 management，政体内阁 government，有权机构 authority，看着别人做 supervision，制度治理 governance。"
+  },
+  "fills": [
+    { "sentence": "She majors in business ___ .", "answer": "administration", "hint": "名词：管理" },
+    { "sentence": "The ___ promised to lower taxes.", "answer": "administration", "hint": "名词：政府、当局" },
+    { "sentence": "He ___ s the fund for the whole region.", "answer": "administer", "hint": "动词：管理（administer）" },
+    { "sentence": "All ___ ive costs were cut by ten percent.", "answer": "administr", "hint": "形容词：行政的（administrative）" },
+    { "sentence": "The hospital is under new ___ .", "answer": "management", "hint": "名词：管理方（近义）" }
+  ],
+  "review": [
+    "复述围桌分发文件的画面",
+    "记住 administer 才是动词",
+    "区分 administration / management / government",
+    "用 under the administration of 造句"
+  ],
+  "writeSample": "Four people sit around a long table, the woman at the centre holding a thick stack of papers and handing them out, one colleague turning pages and another bent over a laptop, forms spread across the whole surface—work shared out and written down is work that actually gets done."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "campaign",
+  "ipaUK": "kæmˈpeɪn",
+  "ipaUS": "kæmˈpeɪn",
+  "pos": "n.",
+  "gloss": "运动 · 宣传活动 | 战役 | v. 参加竞选",
+  "skin": {
+    "name": "街口那摊传单",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#FAF2E3", "paper2": "#E7D7BB",
+      "accent": "#A8552E", "accentSoft": "#F2DCC8",
+      "c2": "#456B62", "c2Soft": "#D6E3DE",
+      "c3": "#8A6A3C", "c3Soft": "#ECE0C8",
+      "ink": "#1C1915", "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 campus（田野）→ 意大利 campagna（乡野）→ 法语 campagne（野外作战）",
+    "origin": "拉丁 campus 就是「田野」，意大利语把开阔的乡野叫 campagna；军队开到野外扎营打仗，一次出征就叫 una campagna，法语借去作 campagne，英语再借来指「一场有组织的行动」",
+    "sense": "在旷野上打的一仗 → 战役；把打仗的组织方式搬到别处 → 运动、宣传活动；为选票奔走 → 参加竞选"
+  },
+  "family": [
+    { "pos": "n.", "w": "campaigner", "p": "/kæmˈpeɪnə/", "m": "运动参与者、活动家" },
+    { "pos": "n.", "w": "campaigning", "p": "/kæmˈpeɪnɪŋ/", "m": "竞选活动、奔走宣传" },
+    { "pos": "n.", "w": "election campaign", "p": "/ɪˈlekʃn kæmˈpeɪn/", "m": "竞选活动" },
+    { "pos": "n.", "w": "advertising campaign", "p": "/ˈædvətaɪzɪŋ kæmˈpeɪn/", "m": "广告宣传活动" },
+    { "pos": "n.", "w": "camp", "p": "/kæmp/", "m": "营地（同源：同出 campus）" },
+    { "pos": "n.", "w": "movement", "p": "/ˈmuːvmənt/", "m": "运动（社会性的，近义）" }
+  ],
+  "scene": {
+    "main": "集市摊位前，女子把一张传单递到路人手里，同伴弯腰从大藤篮里再抽一叠，篮里全是印好的纸和布袋——一摊人、一篮材料，为一个目的连着跑好几天",
+    "sub": "拉丁 campus（田野）→ 野外作战 → 一场有组织的行动",
+    "template": "campaign",
+    "labels": ["为一个目的连着跑"]
+  },
+  "collocations": [
+    { "pattern": "launch a campaign", "meaning": "发起一场运动" },
+    { "pattern": "an election campaign", "meaning": "竞选活动" },
+    { "pattern": "campaign for", "meaning": "为……奔走、争取" },
+    { "pattern": "campaign against", "meaning": "反对……的运动" },
+    { "pattern": "an advertising campaign", "meaning": "广告宣传活动" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government launched a {{w}} to save water.",
+      "cn": "政府发起了一场节水运动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed for years against the new road.",
+      "cn": "她为反对这条新路奔走多年。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His {{w}} raised enough money to reopen the library.",
+      "cn": "他的宣传活动筹到了重开图书馆的钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lasted three months and reached ten million people.",
+      "cn": "这场宣传活动持续三个月，触达一千万人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「为某事前奔走」用 campaign for，「反对某事」用 campaign against，不能都用一个 for。",
+      "wrong": "They campaigned for banning the factory.",
+      "right": "They campaigned against the factory."
+    },
+    {
+      "tip": "可数",
+      "text": "campaign 是可数名词，说「一场运动」要加 a。",
+      "wrong": "They started campaign to plant trees.",
+      "right": "They started a campaign to plant trees."
+    },
+    {
+      "tip": "区分",
+      "text": "campaign 是「有组织、有期限的一轮行动」；movement 是「长期的社会运动」，规模更大、时间更长。",
+      "wrong": "The civil-rights campaign of the 1960s lasted twenty years.（宜用 movement）",
+      "right": "The civil-rights movement of the 1960s lasted twenty years."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["campaign", "一轮有组织的行动", "an election campaign"],
+      ["movement", "长期社会运动", "the green movement"],
+      ["drive", "集中发起的努力", "a blood drive"],
+      ["battle", "一场战斗（军事）", "a losing battle"],
+      ["promotion", "推广（商业）", "a sales promotion"],
+      ["crusade", "长期坚定的斗争", "a crusade for literacy"]
+    ],
+    "chant": "一轮行动 campaign，长期运动 movement，集中发力 drive，一场战斗 battle，商业推广 promotion，坚定斗争 crusade。"
+  },
+  "fills": [
+    { "sentence": "They launched a ___ to clean the river.", "answer": "campaign", "hint": "名词：运动" },
+    { "sentence": "She ___ ed for better pay for nurses.", "answer": "campaign", "hint": "动词：奔走争取（campaigned）" },
+    { "sentence": "The ___ against smoking ran for a year.", "answer": "campaign", "hint": "名词：反对……的运动" },
+    { "sentence": "He led the ___ for mayor.", "answer": "campaign", "hint": "名词：竞选活动" },
+    { "sentence": "The green ___ began in the 1970s.", "answer": "movement", "hint": "名词：社会运动（近义辨析）" }
+  ],
+  "review": [
+    "复述集市发传单的画面",
+    "记住 campaign for / against 的区别",
+    "区分 campaign / movement / drive",
+    "用 launch a campaign 造一句"
+  ],
+  "writeSample": "At a market stall she presses a leaflet into a passer-by's hand while her partner pulls another stack from the big wicker basket, printed sheets and cloth bags piled inside—a few people, one basket of paper, and days of running after a single aim."
+}

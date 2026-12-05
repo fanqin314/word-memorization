@@ -1,0 +1,115 @@
+{
+  "word": "material",
+  "ipaUK": "məˈtɪəriəl",
+  "ipaUS": "məˈtɪriəl",
+  "pos": "n.",
+  "gloss": "材料 · 原料 | 资料 | adj. 物质的",
+  "skin": {
+    "name": "桌上摊开的那卷布",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F1E4", "paper2": "#E5D8BE",
+      "accent": "#3E6470", "accentSoft": "#D6E3E7",
+      "c2": "#A8702E", "c2Soft": "#F2E1C5",
+      "c3": "#7C5A6A", "c3Soft": "#EBDCE2",
+      "ink": "#1A1A18", "deep": "#222524"
+    }
+  },
+  "root": {
+    "stem": "拉丁 materia（木料、物质）→ materialis（由物质构成的）",
+    "origin": "materia 最初专指「造东西用的木头」，罗马人把盖房、造船的木料叫 materia；后来泛指一切可加工的东西，再抽象成「素材、资料」",
+    "sense": "造东西用的木料 → 材料；写文章可加工的东西 → 资料；与精神相对的 → 物质的"
+  },
+  "family": [
+    { "pos": "n.", "w": "materials", "p": "/məˈtɪəriəlz/", "m": "材料（复数）；物资" },
+    { "pos": "n.", "w": "materialism", "p": "/məˈtɪəriəlɪzəm/", "m": "唯物主义；物质主义" },
+    { "pos": "adj.", "w": "materialistic", "p": "/məˌtɪəriəˈlɪstɪk/", "m": "崇尚物质的" },
+    { "pos": "adv.", "w": "materially", "p": "/məˈtɪəriəli/", "m": "在物质上；实质上" },
+    { "pos": "n.", "w": "raw material", "p": "/rɔː məˈtɪəriəl/", "m": "原料" },
+    { "pos": "n.", "w": "substance", "p": "/ˈsʌbstəns/", "m": "物质（近义）" }
+  ],
+  "scene": {
+    "main": "裁缝铺的长桌上摊着一卷深蓝布料，他一手按住布边、一手拿粉笔划线，旁边立着卷尺、剪刀和几个线轴，窗外是街道——布先摊平、量准，才裁得出衣服",
+    "sub": "拉丁 materia＝造东西的木料：可加工的东西",
+    "template": "material",
+    "labels": ["先摊平才裁得出"]
+  },
+  "collocations": [
+    { "pattern": "raw materials", "meaning": "原材料" },
+    { "pattern": "building materials", "meaning": "建筑材料" },
+    { "pattern": "reading material", "meaning": "阅读材料（不可数）" },
+    { "pattern": "material wealth", "meaning": "物质财富" },
+    { "pattern": "teaching materials", "meaning": "教学材料" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The price of raw {{w}}s has risen sharply this year.",
+      "cn": "今年原材料价格大幅上涨。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The teacher handed out extra {{w}} for the next unit.",
+      "cn": "老师发了下一单元的补充材料。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Happiness should not be measured by {{w}} wealth alone.",
+      "cn": "幸福不应只用物质财富来衡量。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bamboo is a cheap and strong building {{w}}.",
+      "cn": "竹子是一种便宜而结实的建筑材料。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数与否",
+      "text": "指「材料、物资」时常用复数 materials；指「资料、素材」时不可数，说 reading material，不说 reading materials（虽可见，但整体材料宜不可数）。",
+      "wrong": "I need more reading materials for the essay.（英式多用不可数）",
+      "right": "I need more reading material for the essay."
+    },
+    {
+      "tip": "词形",
+      "text": "materiel（军需品）没有第二个 i 后的 al，是另一个词，别混。",
+      "wrong": "The army lost much material in the retreat.（指军需品宜用 materiel）",
+      "right": "The army lost much materiel in the retreat."
+    },
+    {
+      "tip": "词性",
+      "text": "material 作形容词是「物质的」，不是「重要的」；「重要的」是 important。",
+      "wrong": "This is a material question for the exam.",
+      "right": "This is an important question for the exam."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["material", "材料（可加工的东西）", "building materials"],
+      ["substance", "物质（化学成分层面）", "a harmful substance"],
+      ["matter", "物质（与精神相对）", "mind and matter"],
+      ["fabric", "织物、布料", "a cotton fabric"],
+      ["ingredient", "成分（配方里的一样）", "the main ingredient"],
+      ["resource", "资源（可利用的总体）", "natural resources"]
+    ],
+    "chant": "可加工的材料 material，化学成分 substance，与精神相对 matter，织物布料 fabric，配方成分 ingredient，可用资源 resource。"
+  },
+  "fills": [
+    { "sentence": "Steel is the main building ___ of the bridge.", "answer": "material", "hint": "名词：材料" },
+    { "sentence": "The factory imports raw ___ from abroad.", "answer": "materials", "hint": "名词：原材料（复数）" },
+    { "sentence": "She collected ___ for her report all summer.", "answer": "material", "hint": "名词：资料（不可数）" },
+    { "sentence": "He cares too much about ___ wealth.", "answer": "material", "hint": "形容词：物质的" },
+    { "sentence": "Water is a simple chemical ___ .", "answer": "substance", "hint": "名词：物质（近义辨析）" }
+  ],
+  "review": [
+    "复述裁缝摊布划线的画面",
+    "区分材料（materials）与资料（material）",
+    "记住 material 作形容词是「物质的」",
+    "区分 material / substance / fabric"
+  ],
+  "writeSample": "On the tailor's long table a bolt of deep blue cloth lies spread out, one hand holding the edge flat while the other draws a chalk line, a tape measure, shears and spools of thread standing by the window—cloth must be laid flat and measured before anything can be cut."
+}
