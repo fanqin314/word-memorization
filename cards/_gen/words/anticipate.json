@@ -5,14 +5,23 @@
   "pos": "v.",
   "gloss": "预期 · 预料 · 期待",
   "skin": {
-    "name": "先见晨金", "hero": "paper", "font": "sans", "motif": "wave",
-    "align": "center", "wordSize": 88,
+    "name": "先见晨金",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "wave",
+    "align": "center",
+    "wordSize": 88,
     "palette": {
-      "paper": "#F4F0E7", "paper2": "#E4E0D2",
-      "accent": "#9A7530", "accentSoft": "#EFE4C6",
-      "c2": "#4F7364", "c2Soft": "#D8E6DF",
-      "c3": "#9A5A4A", "c3Soft": "#F0DDD5",
-      "ink": "#2A251C", "deep": "#37301F"
+      "paper": "#F4F0E7",
+      "paper2": "#E4E0D2",
+      "accent": "#9A7530",
+      "accentSoft": "#EFE4C6",
+      "c2": "#4F7364",
+      "c2Soft": "#D8E6DF",
+      "c3": "#9A5A4A",
+      "c3Soft": "#F0DDD5",
+      "ink": "#2A251C",
+      "deep": "#37301F"
     }
   },
   "root": {
@@ -21,27 +30,85 @@
     "sense": "提前拿到消息 → 事先预料、期待"
   },
   "family": [
-    { "pos": "v.", "w": "anticipate", "p": "/ænˈtɪsɪpeɪt/", "m": "预期；期待" },
-    { "pos": "n.", "w": "anticipation", "p": "/ænˌtɪsɪˈpeɪʃn/", "m": "预期；期待" },
-    { "pos": "adj.", "w": "anticipated", "p": "/ænˈtɪsɪpeɪtɪd/", "m": "预期的；预料中的" },
-    { "pos": "adj.", "w": "anticipatory", "p": "/ænˈtɪsɪpətəri/", "m": "预期的；预先的" },
-    { "pos": "v.", "w": "accept", "p": "/əkˈsept/", "m": "接受（cap 拿取同源）" },
-    { "pos": "v.", "w": "capture", "p": "/ˈkæptʃə(r)/", "m": "捕获（cap 抓取同源）" },
-    { "pos": "n.", "w": "capacity", "p": "/kəˈpæsəti/", "m": "容量；能力" },
-    { "pos": "v.", "w": "participate", "p": "/pɑːˈtɪsɪpeɪt/", "m": "参与（cip 拿取同源）" }
+    {
+      "pos": "v.",
+      "w": "anticipate",
+      "p": "/ænˈtɪsɪpeɪt/",
+      "m": "预期；期待"
+    },
+    {
+      "pos": "n.",
+      "w": "anticipation",
+      "p": "/ænˌtɪsɪˈpeɪʃn/",
+      "m": "预期；期待"
+    },
+    {
+      "pos": "adj.",
+      "w": "anticipated",
+      "p": "/ænˈtɪsɪpeɪtɪd/",
+      "m": "预期的；预料中的"
+    },
+    {
+      "pos": "adj.",
+      "w": "anticipatory",
+      "p": "/ænˈtɪsɪpətəri/",
+      "m": "预期的；预先的"
+    },
+    {
+      "pos": "v.",
+      "w": "accept",
+      "p": "/əkˈsept/",
+      "m": "接受（cap 拿取同源）"
+    },
+    {
+      "pos": "v.",
+      "w": "capture",
+      "p": "/ˈkæptʃə(r)/",
+      "m": "捕获（cap 抓取同源）"
+    },
+    {
+      "pos": "n.",
+      "w": "capacity",
+      "p": "/kəˈpæsəti/",
+      "m": "容量；能力"
+    },
+    {
+      "pos": "v.",
+      "w": "participate",
+      "p": "/pɑːˈtɪsɪpeɪt/",
+      "m": "参与（cip 拿取同源）"
+    }
   ],
   "scene": {
-    "main": "地平线尽头一轮太阳刚露出边缘，一个人提前举镜眺望，脚下足迹已朝那个方向延伸",
-    "sub": "anti-(前) + cip(拿) → 抢在事情发生前拿到风声：预料、期待。",
+    "main": "站台尽头，旅人前倾着身子望向铁轨，远处刚冒出车头的一点影子",
+    "sub": "anti-/ante-（前）+ cip（拿）→ 提前把还没到的事拿到眼前：预期、期待。",
     "template": "anticipate",
-    "labels": ["提前", "望见"]
+    "labels": [
+      "提前",
+      "望见"
+    ]
   },
   "collocations": [
-    { "pattern": "anticipate difficulties", "meaning": "预见困难" },
-    { "pattern": "anticipate doing sth", "meaning": "预期做某事" },
-    { "pattern": "as anticipated", "meaning": "如预期那样" },
-    { "pattern": "anticipate a change", "meaning": "预料变化" },
-    { "pattern": "look forward to = anticipate", "meaning": "期待（近义）" }
+    {
+      "pattern": "anticipate difficulties",
+      "meaning": "预见困难"
+    },
+    {
+      "pattern": "anticipate doing sth",
+      "meaning": "预期做某事"
+    },
+    {
+      "pattern": "as anticipated",
+      "meaning": "如预期那样"
+    },
+    {
+      "pattern": "anticipate a change",
+      "meaning": "预料变化"
+    },
+    {
+      "pattern": "look forward to = anticipate",
+      "meaning": "期待（近义）"
+    }
   ],
   "examples": [
     {
@@ -87,21 +154,65 @@
   ],
   "compare": {
     "rows": [
-      ["anticipate", "正式，提前预料并做准备", "anticipate problems"],
-      ["expect", "普通用语，期待或认为会发生", "expect a reply"],
-      ["foresee", "强调预见未来（常否定）", "foresee the consequences"],
-      ["predict", "基于数据或规律预测", "predict the weather"],
-      ["look forward to", "带有愉快期待的情绪", "look forward to the trip"],
-      ["await", "书面语，等候", "await instructions"]
+      [
+        "anticipate",
+        "正式，提前预料并做准备",
+        "anticipate problems"
+      ],
+      [
+        "expect",
+        "普通用语，期待或认为会发生",
+        "expect a reply"
+      ],
+      [
+        "foresee",
+        "强调预见未来（常否定）",
+        "foresee the consequences"
+      ],
+      [
+        "predict",
+        "基于数据或规律预测",
+        "predict the weather"
+      ],
+      [
+        "look forward to",
+        "带有愉快期待的情绪",
+        "look forward to the trip"
+      ],
+      [
+        "await",
+        "书面语，等候",
+        "await instructions"
+      ]
     ],
     "chant": "提前准备 anticipate，普通期待 expect，预见未来 foresee，数据推算 predict。"
   },
   "fills": [
-    { "sentence": "We did not ___ that it would rain so hard.", "answer": "anticipate", "hint": "did not 后接动词原形" },
-    { "sentence": "They anticipate ___ the project by June.", "answer": "finishing", "hint": "anticipate doing sth" },
-    { "sentence": "As ___, sales rose in spring.", "answer": "anticipated", "hint": "as anticipated 如预期" },
-    { "sentence": "The ___ of the audience was obvious.", "answer": "anticipation", "hint": "定冠词后接名词" },
-    { "sentence": "We need to ___ possible risks in advance.", "answer": "anticipate", "hint": "提前预料风险" }
+    {
+      "sentence": "We did not ___ that it would rain so hard.",
+      "answer": "anticipate",
+      "hint": "did not 后接动词原形"
+    },
+    {
+      "sentence": "They anticipate ___ the project by June.",
+      "answer": "finishing",
+      "hint": "anticipate doing sth"
+    },
+    {
+      "sentence": "As ___, sales rose in spring.",
+      "answer": "anticipated",
+      "hint": "as anticipated 如预期"
+    },
+    {
+      "sentence": "The ___ of the audience was obvious.",
+      "answer": "anticipation",
+      "hint": "定冠词后接名词"
+    },
+    {
+      "sentence": "We need to ___ possible risks in advance.",
+      "answer": "anticipate",
+      "hint": "提前预料风险"
+    }
   ],
   "review": [
     "说出 anticipate 的 3 个搭配",

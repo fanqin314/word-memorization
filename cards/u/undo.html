@@ -497,6 +497,10 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-rewind,.hero-tape,.hero-ribbon,.hero-trail,.page-floats,.progress-bar{display:none;}
 }
+
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="undo">
@@ -599,78 +603,13 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">undo</span> = 打<strong>一个绳结</strong>，然后又把它<strong>慢慢解开</strong>——"做过的，反过来"。
-          </p>
-          <p class="ic-sub">
-            物理：undo a knot / button（解开绳结/扣子）；<br>
-            抽象：undo the damage（消除损害）、undo a decision（撤销决定）；<br>
-            电脑：Ctrl+Z → undo（撤销）。<br>
-            核心：<b>"把之前做过的事反向取消"</b>——不是"不做"，而是"做了再撤销"。
-          </p>
+          <p class="ic-main"><span class="hl">undo</span> = 两只手抓住绳子的两端往外一扯，死结刚刚松开一个口。</p>
+          <p class="ic-sub">un-（相反）+ do（做）→ 把做过的事倒着做回去：解开、撤销。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="udGlowGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#C94F3D" stop-opacity=".25"/>
-                <stop offset="100%" stop-color="#C94F3D" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 背景回退光晕 -->
-            <circle cx="190" cy="200" r="90" fill="url(#udGlowGrad)"/>
-
-            <!-- 顶部方向虚线（从右往左回退） -->
-            <path class="ud-direction" d="M 340 70 L 60 70" fill="none"/>
-            <polygon points="55,70 70,62 70,78" fill="var(--rewind)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <!-- 主视觉1：右上方打结的绳子（逐渐解开） -->
-            <g>
-              <!-- 缠绕线（打结状态） -->
-              <path class="ud-wrap" d="M 240 100 Q 255 90 265 105 Q 275 120 260 130 Q 250 140 235 125"
-                    fill="none"/>
-              <!-- 主绳路径（从打结到解开） -->
-              <path class="ud-knot"
-                    d="M 240 100 Q 260 120 280 110 Q 300 100 290 80 Q 280 60 250 70 Q 230 80 240 100 Q 250 120 270 115"/>
-              <!-- 松开后的飘动末端 -->
-              <path class="ud-loose-end" d="M 280 110 Q 300 115 320 100"/>
-            </g>
-
-            <!-- 主视觉2：逆时针回退箭头（在下方中心） -->
-            <g class="ud-rewind">
-              <path d="M 190 260 A 40 40 0 1 1 190 180" fill="none" stroke="var(--rewind)" stroke-width="4"/>
-              <polygon points="190,170 210,185 190,200" fill="var(--rewind)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 回退轨迹上的小点 -->
-            <circle class="ud-dot" cx="240" cy="260" r="2.5"/>
-            <circle class="ud-dot d2" cx="270" cy="240" r="2.5"/>
-            <circle class="ud-dot d3" cx="280" cy="210" r="2.5"/>
-            <circle class="ud-dot d4" cx="270" cy="185" r="2.5"/>
-
-            <!-- 撤销成功的勾 -->
-            <path class="ud-check" d="M 130 130 L 145 145 L 175 110" fill="none"/>
-
-            <!-- UNDO 文字 -->
-            <g class="ud-text">
-              <text x="190" y="45" text-anchor="middle"
-                    font-family="Helvetica" font-size="12" font-weight="900"
-                    fill="var(--tape)" letter-spacing="4">UNDO</text>
-              <line x1="150" y1="52" x2="230" y2="52"
-                    stroke="var(--tape)" stroke-width="1" opacity=".7"/>
-            </g>
-
-            <!-- 底部"计算机撤销"图标提示 -->
-            <g class="ud-computer">
-              <rect x="60" y="220" width="50" height="30" rx="4"
-                    fill="none" stroke="var(--cyan)" stroke-width="2"/>
-              <text x="85" y="240" text-anchor="middle"
-                    font-family="Helvetica" font-size="10" font-weight="900"
-                    fill="var(--cyan)">Ctrl+Z</text>
-            </g>
-          </svg>
-        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/undo.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · AI 生成</span>
+    </div>
       </div>
     </section>
 

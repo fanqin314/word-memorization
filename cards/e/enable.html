@@ -466,6 +466,10 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-keyhole,.hero-sparks,.hero-key-deco,.page-floats,.progress-bar{display:none;}
 }
+
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="enable">
@@ -571,105 +575,13 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">enable</span> = 一把钥匙<strong>插进锁孔、转动、锁扣弹开</strong>——门打开了，光涌出来。
-          </p>
-          <p class="ic-sub">
-            技术 enable 新功能 → 使新功能成为可能；<br>
-            资金 enable 项目启动 → 让项目"可以开始"；<br>
-            好的政策 enable 发展 → 给发展创造条件。<br>
-            核心：<b>"把原本不可能的事变可能"</b>——不是锦上添花，而是"打开一扇原本打不开的门"。
-          </p>
+          <p class="ic-main"><span class="hl">enable</span> = 一只手把黄铜钥匙插进木门转开，门缝里漏出一线暖光照到石地上。</p>
+          <p class="ic-sub">en-（使…）+ able（能够）→ 递过去的那把钥匙：使能够、使成为可能。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 380 300">
-            <defs>
-              <radialGradient id="enBurstGrad" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFE8A8" stop-opacity="1"/>
-                <stop offset="40%" stop-color="#F5C042" stop-opacity=".6"/>
-                <stop offset="100%" stop-color="#F5C042" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="enLockGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#2A3A5E"/>
-                <stop offset="100%" stop-color="#1A2744"/>
-              </linearGradient>
-            </defs>
-
-            <!-- 背景光晕（从锁孔中心发出，一直存在） -->
-            <circle cx="200" cy="210" r="110" fill="url(#enBurstGrad)" opacity=".18"/>
-
-            <!-- 主锁体 -->
-            <g class="en-lock">
-              <!-- 锁体阴影 -->
-              <rect x="150" y="175" width="100" height="80" rx="10"
-                    fill="rgba(10,15,26,.35)" transform="translate(4 4)"/>
-              <!-- 锁体 -->
-              <rect x="150" y="175" width="100" height="80" rx="10"
-                    fill="url(#enLockGrad)" stroke="var(--ink)" stroke-width="3"/>
-              <!-- 锁体高光 -->
-              <rect x="160" y="185" width="40" height="6" rx="3"
-                    fill="var(--light)" opacity=".15"/>
-
-              <!-- 锁扣（U 型，会被弹开） -->
-              <path class="en-shackle"
-                    d="M 170 175 L 170 130 Q 170 105 200 105 Q 230 105 230 130 L 230 175"
-                    fill="none" stroke="var(--lock)" stroke-width="10" stroke-linecap="round"/>
-              <!-- 锁扣高光 -->
-              <path d="M 170 130 Q 170 105 200 105 Q 230 105 230 130"
-                    fill="none" stroke="var(--light)" stroke-width="2" opacity=".3" stroke-linecap="round"/>
-
-              <!-- 锁孔（金） -->
-              <circle cx="200" cy="205" r="12" fill="var(--keyhole)" stroke="var(--ink)" stroke-width="2"/>
-              <path d="M 194 210 L 206 210 L 208 232 L 192 232 Z"
-                    fill="var(--keyhole)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
-
-              <!-- 钥匙转动时光晕 -->
-              <circle class="en-key-glow" cx="200" cy="210" r="30"
-                      fill="none" stroke="var(--keyhole)" stroke-width="3" opacity="0"/>
-            </g>
-
-            <!-- 光爆发（从锁孔炸出） -->
-            <g class="en-light-burst">
-              <circle cx="200" cy="210" r="70" fill="url(#enBurstGrad)"/>
-              <circle cx="200" cy="210" r="20" fill="var(--light)"/>
-            </g>
-
-            <!-- 放射光线（六条从锁孔射出） -->
-            <line class="en-ray" x1="200" y1="210" x2="200" y2="130" stroke-dasharray="10 6"/>
-            <line class="en-ray r2" x1="200" y1="210" x2="270" y2="155" stroke-dasharray="10 6"/>
-            <line class="en-ray r3" x1="200" y1="210" x2="280" y2="230" stroke-dasharray="10 6"/>
-            <line class="en-ray r4" x1="200" y1="210" x2="120" y2="230" stroke-dasharray="10 6"/>
-            <line class="en-ray r5" x1="200" y1="210" x2="130" y2="155" stroke-dasharray="10 6"/>
-            <line class="en-ray r6" x1="200" y1="210" x2="200" y2="270" stroke-dasharray="10 6"/>
-
-            <!-- 钥匙（滑入 → 转动 → 退出） -->
-            <g class="en-key">
-              <!-- 钥匙柄（环） -->
-              <circle cx="60" cy="210" r="16" fill="var(--copper)" stroke="var(--ink)" stroke-width="2.5"/>
-              <circle cx="60" cy="210" r="7" fill="var(--deep)" stroke="var(--ink)" stroke-width="1.5"/>
-              <!-- 钥匙杆 -->
-              <rect x="72" y="206" width="90" height="8" fill="var(--copper)" stroke="var(--ink)" stroke-width="2"/>
-              <!-- 钥匙齿 -->
-              <rect x="142" y="212" width="8" height="10" fill="var(--copper)" stroke="var(--ink)" stroke-width="1.5"/>
-              <rect x="152" y="212" width="6" height="8" fill="var(--copper)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 从锁孔冒出的上升光点 -->
-            <circle class="en-emit" cx="200" cy="210" r="3" fill="var(--keyhole)"/>
-            <circle class="en-emit e2" cx="200" cy="210" r="2.5" fill="var(--light)"/>
-            <circle class="en-emit e3" cx="200" cy="210" r="2" fill="var(--copper)"/>
-            <circle class="en-emit e4" cx="200" cy="210" r="2.5" fill="var(--keyhole)"/>
-
-            <!-- UNLOCKED 文字（弹开后浮现） -->
-            <g class="en-text">
-              <text x="200" y="290" text-anchor="middle"
-                    font-family="Helvetica" font-size="12" font-weight="900"
-                    fill="var(--keyhole)" letter-spacing="3">UNLOCKED</text>
-              <line x1="150" y1="296" x2="250" y2="296"
-                    stroke="var(--keyhole)" stroke-width="1.5" opacity=".7"/>
-            </g>
-          </svg>
-        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/enable.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · AI 生成</span>
+    </div>
       </div>
     </section>
 

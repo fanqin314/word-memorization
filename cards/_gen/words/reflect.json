@@ -5,14 +5,23 @@
   "pos": "v.",
   "gloss": "反射 · 反映 · 反思",
   "skin": {
-    "name": "镜湖暮紫", "hero": "paper", "font": "sans", "motif": "contour",
-    "align": "center", "wordSize": 100,
+    "name": "镜湖暮紫",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
     "palette": {
-      "paper": "#F0EEF3", "paper2": "#DFDBE8",
-      "accent": "#6A5C86", "accentSoft": "#E0DAEC",
-      "c2": "#B07050", "c2Soft": "#F0DDD1",
-      "c3": "#4E7A72", "c3Soft": "#D6E7E2",
-      "ink": "#232030", "deep": "#302B42"
+      "paper": "#F0EEF3",
+      "paper2": "#DFDBE8",
+      "accent": "#6A5C86",
+      "accentSoft": "#E0DAEC",
+      "c2": "#B07050",
+      "c2Soft": "#F0DDD1",
+      "c3": "#4E7A72",
+      "c3Soft": "#D6E7E2",
+      "ink": "#232030",
+      "deep": "#302B42"
     }
   },
   "root": {
@@ -21,27 +30,85 @@
     "sense": "把光线弯回来 → 反射；把心思转回来 → 反思"
   },
   "family": [
-    { "pos": "v.", "w": "reflect", "p": "/rɪˈflekt/", "m": "反射；反映；反思" },
-    { "pos": "n.", "w": "reflection", "p": "/rɪˈflekʃn/", "m": "反射；倒影；反思" },
-    { "pos": "adj.", "w": "reflective", "p": "/rɪˈflektɪv/", "m": "反射的；沉思的" },
-    { "pos": "v.", "w": "flex", "p": "/fleks/", "m": "弯曲（flect 同源）" },
-    { "pos": "adj.", "w": "flexible", "p": "/ˈfleksəbl/", "m": "灵活的；可弯曲的" },
-    { "pos": "v.", "w": "deflect", "p": "/dɪˈflekt/", "m": "使偏斜；转移" },
-    { "pos": "v.", "w": "inflect", "p": "/ɪnˈflekt/", "m": "使弯曲；词形变化" },
-    { "pos": "n.", "w": "Genuflect", "p": "/ˈdʒenjuːflekt/", "m": "屈膝（genu 膝 + flect 弯）" }
+    {
+      "pos": "v.",
+      "w": "reflect",
+      "p": "/rɪˈflekt/",
+      "m": "反射；反映；反思"
+    },
+    {
+      "pos": "n.",
+      "w": "reflection",
+      "p": "/rɪˈflekʃn/",
+      "m": "反射；倒影；反思"
+    },
+    {
+      "pos": "adj.",
+      "w": "reflective",
+      "p": "/rɪˈflektɪv/",
+      "m": "反射的；沉思的"
+    },
+    {
+      "pos": "v.",
+      "w": "flex",
+      "p": "/fleks/",
+      "m": "弯曲（flect 同源）"
+    },
+    {
+      "pos": "adj.",
+      "w": "flexible",
+      "p": "/ˈfleksəbl/",
+      "m": "灵活的；可弯曲的"
+    },
+    {
+      "pos": "v.",
+      "w": "deflect",
+      "p": "/dɪˈflekt/",
+      "m": "使偏斜；转移"
+    },
+    {
+      "pos": "v.",
+      "w": "inflect",
+      "p": "/ɪnˈflekt/",
+      "m": "使弯曲；词形变化"
+    },
+    {
+      "pos": "n.",
+      "w": "Genuflect",
+      "p": "/ˈdʒenjuːflekt/",
+      "m": "屈膝（genu 膝 + flect 弯）"
+    }
   ],
   "scene": {
-    "main": "一束光斜射到平静水面又折返回来，水中映出倒立的岸景，旁边一个人低头沉思",
-    "sub": "re-(回) + flect(弯) → 光线弯回来是反射，心思弯回来是反思。",
+    "main": "黄昏的湖边，橙衣的人低头站在岸上，水面把人影和山影原样翻回去",
+    "sub": "re-（回）+ flect（弯）→ 光弯回来，念头也折回自己：反射；反思。",
     "template": "reflect",
-    "labels": ["折返", "映照"]
+    "labels": [
+      "折返",
+      "映照"
+    ]
   },
   "collocations": [
-    { "pattern": "reflect on/upon sth", "meaning": "反思某事" },
-    { "pattern": "reflect light", "meaning": "反射光线" },
-    { "pattern": "be reflected in", "meaning": "反映在…中" },
-    { "pattern": "reflect reality", "meaning": "反映现实" },
-    { "pattern": "reflect well on sb", "meaning": "给某人增光" }
+    {
+      "pattern": "reflect on/upon sth",
+      "meaning": "反思某事"
+    },
+    {
+      "pattern": "reflect light",
+      "meaning": "反射光线"
+    },
+    {
+      "pattern": "be reflected in",
+      "meaning": "反映在…中"
+    },
+    {
+      "pattern": "reflect reality",
+      "meaning": "反映现实"
+    },
+    {
+      "pattern": "reflect well on sb",
+      "meaning": "给某人增光"
+    }
   ],
   "examples": [
     {
@@ -87,21 +154,65 @@
   ],
   "compare": {
     "rows": [
-      ["reflect", "反射光线；也指深入反思", "reflect on life"],
-      ["mirror", "像镜子一样映照（具体）", "the lake mirrored the sky"],
-      ["consider", "一般考虑，不强调回头深想", "consider the options"],
-      ["ponder", "仔细琢磨，语气比 reflect 重", "ponder a question"],
-      ["think over", "口语，反复想", "think it over"],
-      ["meditate", "冥想，专注于内心", "meditate on a problem"]
+      [
+        "reflect",
+        "反射光线；也指深入反思",
+        "reflect on life"
+      ],
+      [
+        "mirror",
+        "像镜子一样映照（具体）",
+        "the lake mirrored the sky"
+      ],
+      [
+        "consider",
+        "一般考虑，不强调回头深想",
+        "consider the options"
+      ],
+      [
+        "ponder",
+        "仔细琢磨，语气比 reflect 重",
+        "ponder a question"
+      ],
+      [
+        "think over",
+        "口语，反复想",
+        "think it over"
+      ],
+      [
+        "meditate",
+        "冥想，专注于内心",
+        "meditate on a problem"
+      ]
     ],
     "chant": "光线折返 reflect，镜面映照 mirror，仔细琢磨 ponder，口语想想 think over。"
   },
   "fills": [
-    { "sentence": "Please ___ on the question before answering.", "answer": "reflect", "hint": "reflect on 反思" },
-    { "sentence": "The water ___ed the full moon.", "answer": "reflect", "hint": "水面映出月光" },
-    { "sentence": "Her essay shows deep ___.", "answer": "reflection", "hint": "形容词后接名词" },
-    { "sentence": "The mirror ___s the image back to us.", "answer": "reflect", "hint": "镜面反射" },
-    { "sentence": "This is a ___ moment in the mirror.", "answer": "reflective", "hint": "修饰 moment 用形容词" }
+    {
+      "sentence": "Please ___ on the question before answering.",
+      "answer": "reflect",
+      "hint": "reflect on 反思"
+    },
+    {
+      "sentence": "The water ___ed the full moon.",
+      "answer": "reflect",
+      "hint": "水面映出月光"
+    },
+    {
+      "sentence": "Her essay shows deep ___.",
+      "answer": "reflection",
+      "hint": "形容词后接名词"
+    },
+    {
+      "sentence": "The mirror ___s the image back to us.",
+      "answer": "reflect",
+      "hint": "镜面反射"
+    },
+    {
+      "sentence": "This is a ___ moment in the mirror.",
+      "answer": "reflective",
+      "hint": "修饰 moment 用形容词"
+    }
   ],
   "review": [
     "说出 reflect 的 3 个搭配",

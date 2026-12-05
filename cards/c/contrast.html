@@ -359,6 +359,10 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-split,.hero-divider,.page-shards,.progress-bar{display:none;}
 }
+
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="contrast">
@@ -436,90 +440,13 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">contrast</span> = 把<strong>暖色圆</strong>和<strong>冷色圆</strong>并排放，一眼就看得出不同。
-          </p>
-          <p class="ic-sub">
-            黑和白放一起 → 黑白对比；白天和黑夜放一起 → 昼夜反差；两种文化放一起 → 跨文化对比。<br>
-            核心：<b>放在一起</b> + <b>凸显差异</b>。
-          </p>
+          <p class="ic-main"><span class="hl">contrast</span> = 画面一分为二：左边晴照的果园坐着白猫，右边同一片果园下着冷雨，黑猫与它相对。</p>
+          <p class="ic-sub">contra-（相对）+ st（站）→ 两样东西对着站，差别一眼看出来：对比、反差。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 360 260">
-            <defs>
-              <radialGradient id="cntWarm" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#FFD580"/>
-                <stop offset="100%" stop-color="#F5A93D"/>
-              </radialGradient>
-              <radialGradient id="cntCool" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#7A9EE8"/>
-                <stop offset="100%" stop-color="#3A5FBF"/>
-              </radialGradient>
-              <radialGradient id="cntCore" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#E85A7C" stop-opacity="1"/>
-                <stop offset="100%" stop-color="#E85A7C" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 左侧暖色圆盘 -->
-            <g class="cnt-panel-left">
-              <circle cx="90" cy="130" r="62" fill="url(#cntWarm)" stroke="var(--ink)" stroke-width="3.5"/>
-              <!-- 暖色内部几何装饰 -->
-              <line x1="50" y1="130" x2="130" y2="130" stroke="var(--ink)" stroke-width="2" opacity=".5"/>
-              <line x1="90" y1="90" x2="90" y2="170" stroke="var(--ink)" stroke-width="2" opacity=".5"/>
-              <circle cx="90" cy="130" r="22" fill="none" stroke="var(--ink)" stroke-width="2" opacity=".6"/>
-              <text x="90" y="138" text-anchor="middle"
-                    font-family="Georgia" font-size="20" font-weight="900"
-                    fill="var(--ink)">A</text>
-            </g>
-
-            <!-- 右侧冷色圆盘 -->
-            <g class="cnt-panel-right">
-              <circle cx="270" cy="130" r="62" fill="url(#cntCool)" stroke="var(--ink)" stroke-width="3.5"/>
-              <!-- 冷色内部圆形网格装饰 -->
-              <circle cx="270" cy="130" r="42" fill="none" stroke="var(--paper)" stroke-width="2" opacity=".45"/>
-              <circle cx="270" cy="130" r="22" fill="none" stroke="var(--paper)" stroke-width="2" opacity=".55"/>
-              <circle cx="270" cy="130" r="8" fill="var(--paper)" opacity=".7"/>
-              <text x="270" y="138" text-anchor="middle"
-                    font-family="Georgia" font-size="20" font-weight="900"
-                    fill="var(--paper)">B</text>
-            </g>
-
-            <!-- 中央分割线（滑动） -->
-            <g class="cnt-slider">
-              <!-- 竖线 -->
-              <line x1="180" y1="30" x2="180" y2="230" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
-              <!-- 顶部三角形 -->
-              <polygon points="180,30 172,18 188,18" fill="var(--ink)"/>
-              <!-- 底部三角形 -->
-              <polygon points="180,230 172,242 188,242" fill="var(--ink)"/>
-              <!-- 中心圆 -->
-              <circle cx="180" cy="130" r="16" fill="var(--rose)" stroke="var(--ink)" stroke-width="3"/>
-              <line x1="172" y1="130" x2="188" y2="130" stroke="var(--paper)" stroke-width="2" stroke-linecap="round"/>
-            </g>
-
-            <!-- 中央光晕脉冲 -->
-            <circle class="cnt-core" cx="180" cy="130" r="40" fill="url(#cntCore)" opacity=".5"/>
-
-            <!-- 上下 "对比" 标记 -->
-            <g class="cnt-mark m1">
-              <text x="90" y="30" text-anchor="middle"
-                    font-family="Georgia" font-size="11" font-weight="900"
-                    fill="var(--warm-deep)">暖 / WARM</text>
-            </g>
-            <g class="cnt-mark m2">
-              <text x="270" y="30" text-anchor="middle"
-                    font-family="Georgia" font-size="11" font-weight="900"
-                    fill="var(--cool-deep)">冷 / COOL</text>
-            </g>
-
-            <!-- 底部动态刻度 -->
-            <line x1="40" y1="240" x2="320" y2="240" stroke="var(--ink)" stroke-width="2" opacity=".4"/>
-            <line x1="40" y1="236" x2="40" y2="244" stroke="var(--ink)" stroke-width="2" opacity=".6"/>
-            <line x1="180" y1="234" x2="180" y2="246" stroke="var(--ink)" stroke-width="3"/>
-            <line x1="320" y1="236" x2="320" y2="244" stroke="var(--ink)" stroke-width="2" opacity=".6"/>
-          </svg>
-        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/contrast.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · AI 生成</span>
+    </div>
       </div>
     </section>
 

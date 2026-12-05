@@ -413,6 +413,10 @@ body::before{
 @media print{body::before,body::after{display:none;}
 .hero-dna,.hero-spiral,.page-floats,.progress-bar{display:none;}
 }
+
+.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
+.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
 </style>
 </head>
 <body data-word="evolve">
@@ -513,67 +517,13 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main">
-            <span class="hl">evolve</span> = 一条螺旋<strong>缓慢向外卷开</strong>，转出越来越复杂的形态。
-          </p>
-          <p class="ic-sub">
-            单细胞 → 多细胞 → 鱼 → 两栖 → 爬行 → 鸟 → 哺乳 → 人类；<br>
-            想法也 evolve，习惯也 evolve——核心是<b>"慢慢转出新形态"</b>。
-          </p>
+          <p class="ic-main"><span class="hl">evolve</span> = 一条上扬的弧线上排着四个身影：鱼、撑起短腿的鱼、小蜥蜴、直立的小兽。</p>
+          <p class="ic-sub">e-（向外）+ volv（卷、转）→ 一点点卷开、转出新的形态：演化、逐步发展。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-          <svg viewBox="0 0 340 280">
-            <defs>
-              <radialGradient id="evCore" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#F5B93F" stop-opacity="1"/>
-                <stop offset="60%" stop-color="#8B5CF6" stop-opacity=".5"/>
-                <stop offset="100%" stop-color="#1E2D5A" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- 中心光晕 -->
-            <circle class="ev-core" cx="170" cy="140" r="80" fill="url(#evCore)"/>
-
-            <!-- 主螺旋（缓慢自转） -->
-            <g class="ev-spiral">
-              <!-- 螺旋路径（向内到外，逐渐变粗） -->
-              <path class="ev-spiral-path" d="M 170 140 Q 185 130 190 140 Q 195 155 180 160 Q 160 165 155 145 Q 150 120 175 115 Q 205 110 215 140 Q 220 175 190 185 Q 150 195 135 165 Q 120 130 155 105 Q 195 85 225 115"
-                    fill="none" stroke="var(--teal)" stroke-width="3" stroke-linecap="round" opacity=".9"/>
-
-              <!-- 第二段（紫色） -->
-              <path class="ev-spiral-path" d="M 225 115 Q 260 150 235 185 Q 205 220 165 205 Q 120 185 125 140 Q 130 95 180 85 Q 235 80 255 125"
-                    fill="none" stroke="var(--violet)" stroke-width="2.5" stroke-linecap="round" opacity=".8" style="animation-delay:-1.5s"/>
-
-              <!-- 最外层（金色） -->
-              <path class="ev-spiral-path" d="M 255 125 Q 280 180 240 215 Q 195 250 145 225 Q 95 195 105 140 Q 115 80 180 65 Q 250 55 270 115"
-                    fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" opacity=".7" style="animation-delay:-3s"/>
-            </g>
-
-            <!-- 外圈轨道（缓慢逆时针） -->
-            <g class="ev-orbit">
-              <circle cx="170" cy="140" r="100" fill="none"
-                      stroke="var(--coral)" stroke-width="1.5" stroke-dasharray="4 8" opacity=".5"/>
-              <circle cx="170" cy="40" r="4" fill="var(--coral)" stroke="var(--ink)" stroke-width="1.5"/>
-            </g>
-
-            <!-- 五个进化节点（从中心向外，依次亮起） -->
-            <circle class="ev-node n1" cx="170" cy="140" r="6" fill="var(--deep)" stroke="var(--paper)" stroke-width="1.5"/>
-            <circle class="ev-node n2" cx="190" cy="140" r="6" fill="var(--teal)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="ev-node n3" cx="215" cy="115" r="6" fill="var(--violet)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="ev-node n4" cx="240" cy="140" r="6" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-            <circle class="ev-node n5" cx="240" cy="215" r="6" fill="var(--coral)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <!-- 中心粒子 -->
-            <circle cx="170" cy="140" r="4" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.5"/>
-
-            <!-- 阶段字母标注 -->
-            <text class="ev-stage s1" x="170" y="160" text-anchor="middle" font-family="Georgia" font-size="9" font-weight="bold" fill="var(--deep)">A</text>
-            <text class="ev-stage s2" x="202" y="148" text-anchor="middle" font-family="Georgia" font-size="9" font-weight="bold" fill="var(--teal)">B</text>
-            <text class="ev-stage s3" x="225" y="105" text-anchor="middle" font-family="Georgia" font-size="9" font-weight="bold" fill="var(--violet)">C</text>
-            <text class="ev-stage s4" x="252" y="140" text-anchor="middle" font-family="Georgia" font-size="9" font-weight="bold" fill="var(--gold)">D</text>
-            <text class="ev-stage s5" x="252" y="222" text-anchor="middle" font-family="Georgia" font-size="9" font-weight="bold" fill="var(--coral)">E</text>
-          </svg>
-        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/evolve.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · AI 生成</span>
+    </div>
       </div>
     </section>
 

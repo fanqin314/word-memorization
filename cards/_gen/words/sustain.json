@@ -5,14 +5,23 @@
   "pos": "v.",
   "gloss": "维持 · 支撑 · 遭受",
   "skin": {
-    "name": "石桥承重", "hero": "paper", "font": "serif", "motif": "contour",
-    "align": "center", "wordSize": 100,
+    "name": "石桥承重",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
     "palette": {
-      "paper": "#F5F1E7", "paper2": "#E8E1D2",
-      "accent": "#7A8B7E", "accentSoft": "#E3EADF",
-      "c2": "#A9743F", "c2Soft": "#F1E1CE",
-      "c3": "#4A5D6B", "c3Soft": "#DCE3E8",
-      "ink": "#1F1D18", "deep": "#2A3630"
+      "paper": "#F5F1E7",
+      "paper2": "#E8E1D2",
+      "accent": "#7A8B7E",
+      "accentSoft": "#E3EADF",
+      "c2": "#A9743F",
+      "c2Soft": "#F1E1CE",
+      "c3": "#4A5D6B",
+      "c3Soft": "#DCE3E8",
+      "ink": "#1F1D18",
+      "deep": "#2A3630"
     }
   },
   "root": {
@@ -21,27 +30,85 @@
     "sense": "一直握住不放"
   },
   "family": [
-    { "pos": "v.", "w": "sustain", "p": "/səˈsteɪn/", "m": "维持；支撑；遭受" },
-    { "pos": "adj.", "w": "sustainable", "p": "/səˈsteɪnəbl/", "m": "可持续的；可承受的" },
-    { "pos": "n.", "w": "sustainability", "p": "/səˌsteɪnəˈbɪləti/", "m": "可持续性" },
-    { "pos": "v.", "w": "maintain", "p": "/meɪnˈteɪn/", "m": "维持；保养；主张" },
-    { "pos": "n.", "w": "maintenance", "p": "/ˈmeɪntənəns/", "m": "维护；保养；生活费" },
-    { "pos": "v.", "w": "retain", "p": "/rɪˈteɪn/", "m": "保留；留住；记住" },
-    { "pos": "v.", "w": "contain", "p": "/kənˈteɪn/", "m": "包含；容纳；抑制" },
-    { "pos": "n.", "w": "tenant", "p": "/ˈtenənt/", "m": "房客；租户" }
+    {
+      "pos": "v.",
+      "w": "sustain",
+      "p": "/səˈsteɪn/",
+      "m": "维持；支撑；遭受"
+    },
+    {
+      "pos": "adj.",
+      "w": "sustainable",
+      "p": "/səˈsteɪnəbl/",
+      "m": "可持续的；可承受的"
+    },
+    {
+      "pos": "n.",
+      "w": "sustainability",
+      "p": "/səˌsteɪnəˈbɪləti/",
+      "m": "可持续性"
+    },
+    {
+      "pos": "v.",
+      "w": "maintain",
+      "p": "/meɪnˈteɪn/",
+      "m": "维持；保养；主张"
+    },
+    {
+      "pos": "n.",
+      "w": "maintenance",
+      "p": "/ˈmeɪntənəns/",
+      "m": "维护；保养；生活费"
+    },
+    {
+      "pos": "v.",
+      "w": "retain",
+      "p": "/rɪˈteɪn/",
+      "m": "保留；留住；记住"
+    },
+    {
+      "pos": "v.",
+      "w": "contain",
+      "p": "/kənˈteɪn/",
+      "m": "包含；容纳；抑制"
+    },
+    {
+      "pos": "n.",
+      "w": "tenant",
+      "p": "/ˈtenənt/",
+      "m": "房客；租户"
+    }
   ],
   "scene": {
-    "main": "双手从下方托住一根不断下沉的横梁，不让它落地",
-    "sub": "sus-（在下）+ tain（握住）→ 在下面一直握住：维持住、支撑住，也顺势引申为“承受住伤害”。",
+    "main": "小树靠着木桩站直，根在土里铺开，两只手提着陶壶往根部浇水",
+    "sub": "sus-（在下）+ tain（握持）→ 从下面一直托着：维持、支撑。",
     "template": "arch",
-    "labels": ["承重", "托住"]
+    "labels": [
+      "承重",
+      "托住"
+    ]
   },
   "collocations": [
-    { "pattern": "sustain growth", "meaning": "维持增长（经济 · 业绩）" },
-    { "pattern": "sustain an injury", "meaning": "遭受（身体）伤害" },
-    { "pattern": "sustain life", "meaning": "维持生命" },
-    { "pattern": "sustain the weight", "meaning": "承受住重量" },
-    { "pattern": "sustain attention", "meaning": "保持注意力" }
+    {
+      "pattern": "sustain growth",
+      "meaning": "维持增长（经济 · 业绩）"
+    },
+    {
+      "pattern": "sustain an injury",
+      "meaning": "遭受（身体）伤害"
+    },
+    {
+      "pattern": "sustain life",
+      "meaning": "维持生命"
+    },
+    {
+      "pattern": "sustain the weight",
+      "meaning": "承受住重量"
+    },
+    {
+      "pattern": "sustain attention",
+      "meaning": "保持注意力"
+    }
   ],
   "examples": [
     {
@@ -87,21 +154,65 @@
   ],
   "compare": {
     "rows": [
-      ["sustain", "强调长时间托住、不让中断", "长跑要 sustain 配速"],
-      ["maintain", "维持现状、保养、主张", "maintain 设备与秩序"],
-      ["support", "支持人／观点，也可承重", "support 人，sustain 物"],
-      ["withstand", "抵住冲击、经得起", "withstand 压力与考验"],
-      ["preserve", "保存原样、防止腐坏", "preserve 文物与食物"],
-      ["bear", "承受重量／痛苦，偏口语", "bear 疼痛，sustain 伤害"]
+      [
+        "sustain",
+        "强调长时间托住、不让中断",
+        "长跑要 sustain 配速"
+      ],
+      [
+        "maintain",
+        "维持现状、保养、主张",
+        "maintain 设备与秩序"
+      ],
+      [
+        "support",
+        "支持人／观点，也可承重",
+        "support 人，sustain 物"
+      ],
+      [
+        "withstand",
+        "抵住冲击、经得起",
+        "withstand 压力与考验"
+      ],
+      [
+        "preserve",
+        "保存原样、防止腐坏",
+        "preserve 文物与食物"
+      ],
+      [
+        "bear",
+        "承受重量／痛苦，偏口语",
+        "bear 疼痛，sustain 伤害"
+      ]
     ],
     "chant": "人靠 support，物靠 sustain；状态靠 maintain，冲击靠 withstand。"
   },
   "fills": [
-    { "sentence": "Regular rainfall helps the region ___ its farming output.", "answer": "sustain", "hint": "help sb do sth，填动词原形" },
-    { "sentence": "The old bridge can no longer ___ the weight of heavy trucks.", "answer": "sustain", "hint": "can no longer 后接动词原形" },
-    { "sentence": "She ___ a serious leg injury during the match.", "answer": "sustained", "hint": "过去式：遭受伤害" },
-    { "sentence": "Solar power is one of the most ___ energy sources.", "answer": "sustainable", "hint": "形容词：可持续的" },
-    { "sentence": "Without steady income, the family had trouble ___ itself.", "answer": "sustaining", "hint": "have trouble doing，用 -ing" }
+    {
+      "sentence": "Regular rainfall helps the region ___ its farming output.",
+      "answer": "sustain",
+      "hint": "help sb do sth，填动词原形"
+    },
+    {
+      "sentence": "The old bridge can no longer ___ the weight of heavy trucks.",
+      "answer": "sustain",
+      "hint": "can no longer 后接动词原形"
+    },
+    {
+      "sentence": "She ___ a serious leg injury during the match.",
+      "answer": "sustained",
+      "hint": "过去式：遭受伤害"
+    },
+    {
+      "sentence": "Solar power is one of the most ___ energy sources.",
+      "answer": "sustainable",
+      "hint": "形容词：可持续的"
+    },
+    {
+      "sentence": "Without steady income, the family had trouble ___ itself.",
+      "answer": "sustaining",
+      "hint": "have trouble doing，用 -ing"
+    }
   ],
   "review": [
     "合上书，说出 3 个 sustain 搭配",
