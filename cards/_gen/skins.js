@@ -192,8 +192,12 @@ function renderSkin(skin, word) {
   ];
 
   const onAccent = lum(accent) > 0.62 ? ink : '#FBF5E9';
+  /* 词根行那个词素胶囊默认是 accent 底 + ink 字（base 里按 #C97B4A 那种中明度 accent 定的）。
+     accent 一旦调暗（深底卡全部、部分浅底卡也是），ink 字就糊进胶囊——按亮度改浅字。 */
+  const stemFg = lum(accent) > 0.42 ? ink : '#FFF8EC';
   const extra = [
     (skin.hero === 'dark' ? '' : `.hero .ipa-anim,.hero .spell-hint{color:${ink};}`),
+    `.root-line .stem{color:${stemFg};}`,
     `.section-title,.image-card .ic-label{font-family:var(--font-display);}`,
     `.image-card .ic-label,.image-card .ic-main .hl{color:${onAccent};}`,
     TYPE_CSS[fontKey],

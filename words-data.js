@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:52:01",
+    "generated":  "2026-12-05 21:53:10",
     "words":  [
                   {
                       "word":  "abandon",
@@ -3160,40 +3160,40 @@ window.WORDS_DATA = {
                   },
                   {
                       "word":  "distinguish",
-                      "gloss":  "区分 · 辨别 · 使杰出",
+                      "gloss":  "区分 · 辨别 · 使显著",
                       "ipa":  "/dɪˈstɪŋɡwɪʃ/",
                       "pos":  "v.",
                       "file":  "cards/d/distinguish.html",
                       "roots":  [
                                     "other"
                                 ],
-                      "morph":  "dis-（分开）+ stingu（刺、做记号） → 做上记号把两者分开 → 区分",
-                      "scene":  "distinguish = 她举起两片叶子并排比，一边叶缘有锯齿，一边是圆滑的，一眼就分清了。",
+                      "morph":  "dis-（分开）+ stingu（刺、做记号）（拉丁语 distinguere＝dis(分开) + stinguere(刺、标记)） → \"给两样东西各做上记号分开 → 辨出差别\" → 区分",
+                      "scene":  "distinguish = 她一手一片叶子举到眼前，叶脉一疏一密——哪片是哪株，看清了：区分。",
                       "q":  [
                                 {
-                                    "q":  "Good teachers help students \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e fact from opinion.",
+                                    "q":  "Can you \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a diamond from glass?",
                                     "a":  "istinguish",
-                                    "h":  "distinguish fact from opinion，分辨事实与观点。"
+                                    "h":  "distinguish A from B"
                                 },
                                 {
-                                    "q":  "What \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her from other candidates is her patience.",
-                                    "a":  "istinguishes",
-                                    "h":  "第三人称单数 distinguishes；distinguish A from B。"
+                                    "q":  "Each region has its own \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e style.",
+                                    "a":  "istinctive",
+                                    "h":  "独特的（形容词）"
                                 },
                                 {
-                                    "q":  "He is a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e scientist in the field of physics.",
-                                    "a":  "istinguished",
-                                    "h":  "a distinguished scientist，杰出的科学家。"
+                                    "q":  "There is a clear \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e between the two words.",
+                                    "a":  "istinction",
+                                    "h":  "名词：区别"
                                 },
                                 {
-                                    "q":  "The two shades are barely \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in dim light.",
-                                    "a":  "istinguishable",
-                                    "h":  "be distinguishable，可区分的。"
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the candle before you leave.",
+                                    "a":  "xtinguish",
+                                    "h":  "熄灭"
                                 },
                                 {
-                                    "q":  "The twins are almost \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from each other.",
-                                    "a":  "ndistinguishable",
-                                    "h":  "indistinguishable，难以区分的（in- 表否定）。"
+                                    "q":  "Birds build nests by \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "nstinct",
+                                    "h":  "本能"
                                 }
                             ]
                   },
@@ -9219,7 +9219,7 @@ window.WORDS_DATA = {
                 "develop":  ".card.m1[data-word=\"develop\"]{--mst-ink:#1A2B1A;--mst-accent:#7CB342;--mst-paper:#F2F1E4;--mst-hero:linear-gradient(180deg, #CFE8F4 0%, #EAF0D8 45%, #DCD3B8 85%, #C6B49A 100%);--mst-band:repeating-linear-gradient(90deg, #B3E5FC 0 22px, transparent 22px 24px, #7CB342 24px 46px, transparent 46px 48px, #FFC107 48px 70px, transparent 70px 72px, #2E7D32 72px 94px, transparent 94px 96px);}",
                 "development":  ".card.m1[data-word=\"development\"]{--mst-ink:#23281D;--mst-accent:#4F6B45;--mst-paper:#F6F1E2;--mst-hero:repeating-linear-gradient(0deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),#F6F1E2);}",
                 "dilemma":  ".card.m1[data-word=\"dilemma\"]{--mst-ink:#25201A;--mst-accent:#A2642E;--mst-paper:#F5F0E6;--mst-hero:repeating-linear-gradient(45deg,rgba(162,100,46,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F5F0E6 0 62%,rgba(162,100,46,0.2) 62% 100%));}",
-                "distinguish":  ".card.m1[data-word=\"distinguish\"]{--mst-ink:#1E2024;--mst-accent:#C2607A;--mst-paper:#FBFAF7;--mst-hero:#F0EEE9;}",
+                "distinguish":  ".card.m1[data-word=\"distinguish\"]{--mst-ink:#22251D;--mst-accent:#55703F;--mst-paper:#F3F1E6;--mst-hero:radial-gradient(circle,rgba(85,112,63,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F1E6);}",
                 "distribute":  ".card.m1[data-word=\"distribute\"]{--mst-ink:#221C14;--mst-accent:#8A6A3C;--mst-paper:#F3F0EA;--mst-hero:radial-gradient(circle,rgba(138,106,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F0EA);}",
                 "diverse":  ".card.m1[data-word=\"diverse\"]{--mst-ink:#1E1A26;--mst-accent:#F26B5B;--mst-paper:#FBF6EC;--mst-hero:radial-gradient(ellipse at 25% 30%, rgba(242,107,91,.22) 0%, transparent 55%), radial-gradient(ellipse at 75% 40%, rgba(77,141,232,.18) 0%, transparent 55%), radial-gradient(ellipse at 50% 90%, rgba(168,94,191,.16) 0%, transparent 60%), #FCF8EE;--mst-band:repeating-linear-gradient(90deg, #F26B5B 0 22px, transparent 22px 24px, #3CB8A8 24px 46px, transparent 46px 48px, #E9B53C 48px 70px, transparent 70px 72px, #A85EBF 72px 94px, transparent 94px 96px, #4D8DE8 94px 116px, transparent 116px 118px, #7BA85E 118px 140px, transparent 140px 142px);}",
                 "drive":  ".card.m1[data-word=\"drive\"]{--mst-ink:#1B1813;--mst-accent:#9E4A38;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(45deg,rgba(158,74,56,0.05) 0 2px,transparent 2px 12px),#F5F1E7);}",
