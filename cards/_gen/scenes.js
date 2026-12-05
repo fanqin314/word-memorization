@@ -306,4 +306,4 @@ function renderScene(scene) {
     + `</svg>`;
 }
 
-module.exports = { renderScene };
+module.exports = { renderScene, SCENES, CUSTOM };

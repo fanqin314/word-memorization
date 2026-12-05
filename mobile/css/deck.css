@@ -863,3 +863,19 @@
 }
 .deck-empty .big{font-family:var(--display);font-size:1.6rem;letter-spacing:-.02em;}
 .deck-empty .empty-actions{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:.2rem;}
+
+/* ============================================================
+   首屏骨架：index.js / deck.js 还在解析时先给结构，避免一段白屏
+   首卡渲染时 renderDeckShell 会把整块内容换掉
+   ============================================================ */
+.deck-skeleton{padding:14px 16px;display:flex;flex-direction:column;gap:12px;}
+.deck-skeleton .sk-bar{display:flex;gap:8px;}
+.deck-skeleton .sk-bar i{height:28px;border-radius:999px;background:rgba(0,0,0,.06);}
+.deck-skeleton .sk-bar i:first-child{width:104px;}
+.deck-skeleton .sk-bar i:last-child{width:56px;margin-left:auto;}
+.deck-skeleton .sk-card{height:min(58vh,420px);border-radius:26px;background:rgba(0,0,0,.05);}
+.deck-skeleton .sk-line{height:14px;width:72%;margin:4px auto 0;border-radius:999px;background:rgba(0,0,0,.05);}
+@media (prefers-reduced-motion:no-preference){
+  .deck-skeleton .sk-bar i,.deck-skeleton .sk-card{animation:skPulse 1.4s ease-in-out infinite;}
+}
+@keyframes skPulse{0%,100%{opacity:1;}50%{opacity:.55;}}

@@ -116,6 +116,21 @@ function render(data) {
   /* 有插画就换成照片，没有继续用场景 SVG；
      词光那批是 CC BY，AI 补的那几个只需标「AI 生成」 */
   const scenePhoto = fs.existsSync(path.join(ROOT, 'mobile', 'img', 'atlas', w + '.webp'));
+
+  /* 有插画时 renderScene() 不会被调用，scenes/<word>.js 只是兜底，保留但不再生效。
+     反向提醒：无图且 template 填的是词名却缺 scenes 文件，会静默回退成默认齿轮球。 */
+  const hasSceneFile = fs.existsSync(path.join(__dirname, 'scenes', w + '.js'));
+  if (scenePhoto && hasSceneFile) {
+    console.log(`  · ${w} 有插画，scenes/${w}.js 不生效（仅兜底）`);
+  }
+  if (!scenePhoto && !hasSceneFile) {
+    const { SCENES } = require('./scenes');
+    const tpl = scene.template;
+    if (!(tpl in SCENES)) {
+      die(`${w} 既无插画、也无 scenes/${w}.js，template="${tpl}" 会回退默认齿轮球；`
+        + `请补 scenes/${w}.js 或把 template 改成内置语义名`);
+    }
+  }
   const AI_ART = new Set(['anticipate', 'comply', 'contrast', 'dilemma', 'emphasize',
     'enable', 'evolve', 'heaven', 'persist', 'reflect', 'suspend', 'sustain', 'undo']);
   const artCredit = AI_ART.has(w) ? '插画 · AI 生成' : '插画 · Word Atlas Contributors / CC BY 4.0';
@@ -355,7 +370,7 @@ function buildOne(file, opt) {
   const letter = /^[a-z]$/.test(w[0]) ? w[0] : 'other';
   const outDir = path.join(ROOT, 'cards', letter);
   const outFile = path.join(outDir, w + '.html');
-  if (fs.existsSync(outFile) && !opt.force) {
+  if (fs.existsSync(outFile) && !opt.force && !opt.dry) {
     die(`${path.relative(ROOT, outFile)} 已存在；确认要覆盖请加 --force`);
   }
   if (!opt.dry) {

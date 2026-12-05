@@ -24,6 +24,9 @@
 ### 意象卡 SVG 必须专属，不能回退默认刺球（2026-12-04 用户指出后固化）
 - **规则**：新卡 JSON 的 `scene.template` 若写成词名（如 `"abandon"`），必须同时创建 `cards/_gen/scenes/<word>.js`（导出 `L => svg片段`，可用 scene-kit 的 chip/link/L1）；否则 scenes.js 的 `CUSTOM[name] || SCENES[name] || SCENES.gears` 会回退到默认 gears「带刺圆球」，跟 `scene.main` 文案完全不符。
 - 生成后自检：意象卡里不应出现 `transform="rotate(45"`（默认刺球特征），且画面要能对上 `scene.main`。
+- **有插画时不必写 scenes（2026-12-05 实测确认）**：`build.js` 用 `scenePhoto = fs.existsSync(mobile/img/atlas/<word>.webp)` 决定，为真时直接输出 `.ic-photo` + `<img>`，`renderScene()` 完全不调用，所以 `scenes/<word>.js` 是死代码、`scene.template` 填什么都无所谓。**两件套（JSON + hero.js）即可成卡。** 只有「无图」才需 scenes，且 template 填内置语义名（dew/prism/everywhere/gears/toolkit/shield/ripple/loop/bridge/magnify/spring/wave/scale/key/seed/orbit/arch/headwind/duel/gauges）时还能复用内置、连文件都不用写。
+- 已加守门：build.js 现在会对「无图 + 无 scenes + template 非内置名」直接 `die` 报错，不再静默回退齿轮；有图且存在 scenes 文件时会打印一行「仅兜底」提示。`--dry` 已改为不受「文件已存在」限制（原来 dry 无法校验已生成的词）。
+- `scenes/README.md` 写明了何时才需要建文件；目录里 41 个属于有图词的文件保留作图片失效时的兜底，不删（git 已全部提交，真要删可恢复）。
 - 截图自检注意：playwright 连续 `goto` 多页后立刻截图，CSS 可能未加载完（截到浅米底裸 HTML），需每页单独 open + 等待 ≥2s 再截，避免误判配色问题。
 
 ### 意象卡改用插画（2026-12-05 用户更新规则，优先于上一条）
@@ -31,10 +34,19 @@
 - 图片一律存 `mobile/img/atlas/<word>.webp`。`build.js` 构建时检测到图就输出 `.ic-photo` + `<img>` + `.ic-credit`（AI_ART 集合里的词写「AI 生成」，其余写「Word Atlas Contributors / CC BY 4.0」），检测不到才回退 `renderSVG(scene)`。
 - `.ic-photo` / `.ic-credit` 样式在 `card-base.css`，不要在卡里重写。
 - 索引脚本只抓 `ic-svg`，因此图卡显示「意象卡=无」属正常；words-data.js / mobile index 本来就没有缩略图字段。
-- 仍用手绘 SVG 的旧卡：buckle / correlate / ephemeral / gregarious / judicious / kinetic / lucid / reunite / revolve / ubiquitous / xenophobia（Word Atlas 均无对应图，需 AI 生成才能统一）。
+- 仍用手绘 SVG 的旧卡：buckle / correlate / ephemeral / gregarious / judicious / kinetic / lucid / reunite / revolve / ubiquitous / xenophobia（Word Atlas 均无对应图，需 AI 生成才能统一）。**用户 2026-12-05 明确：这些非四级词「其它的不用管」，优先只做四级考纲词。**
 - 眉头图案安全区经验：释义胶囊在 hero 里大约压住 viewBox y 111~161、x 225~675，横贯底部的道具（日历、文件）会与胶囊打架，实体道具放两侧或 y>165 的底带。
+
+### 四级词卡选词依据（2026-12-05 实测数据）
+- **不能用索引词数当有图数**：索引 7298 词只是词表，抽样 60 词实测**仅 83% 真有图**（accommodate / accumulate / accuse / sneaker / united-kingdom 等都是 404）。判断某词能不能做，必须对 `.../img/<word>.webp` 发 HEAD 请求实测。
+- CET-4 词表：`https://raw.githubusercontent.com/mahavivo/english-wordlists/master/CET4_edited.txt`（4615 行，解析出 4531 词）。
+- CET-4 ∩ 索引 = 3959 词（87%）；按 83% 折算实际可做约 3300，其中已做 67 → 仍有 3200+ 可做，完全够用。
+- 外部免费图库**不用**：unDraw / Open Peeps / Humaaans / ManyPixels / Storyset / DrawKit 都是 SaaS 场景导向，词义对不上且风格（极简扁平线性、黑白线稿）与现有复古厚涂编辑插画冲突。
 
 ## 常用操作
 - 生成卡片：`cd D:/apt/英语单词 && node cards/_gen/build.js <词...> --force`（`--dry` 可先校验契约；`--force` 覆盖生成）。
 - 刷新索引（仅本地，不推送）：`& "D:\apt\英语单词\更新单词数据.ps1" -NoSync`。
 - 截图自检：起 `python -m http.server 8765 --bind 127.0.0.1`，用 playwright-cli 以 msedge 打开 http 地址（file:// 被拦），截图后停服务并清理 `.playwright-cli/` 临时文件。
+- 整页截图前必须让所有区块可见，否则中间大片空白：`playwright-cli eval "(()=>{const a=document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale');a.forEach(e=>e.classList.add('visible'));return a.length})()"`。`eval` 多语句要用 IIFE 包，分号分隔会报错。
+- `/tmp` 在两次 Bash 调用之间不持久，临时文件放项目内 `.tmp/`。
+- 例句 `{{w}}` 只替换原词，变形自己写后缀；y 结尾动词（accompany）不能写 `{{w}}ied`，改用 must/will/can + 原形。

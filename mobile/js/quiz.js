@@ -4,7 +4,8 @@
    自测：从 q 字段抽 10 题，判题规则与 index.html 完全一致
    ============================================================ */
 let quizBuilt = false;
-let quizOpen = false;
+/* 用 var 挂到 window：本文件按需加载，未加载时 app.js 读到的是 undefined 而不是报错 */
+var quizOpen = false;
 let quizReady = false;   /* 题库分片是否已到位 */
 let quizPopIgnore = 0;   /* 自己发起的 back() 触发的 popstate，不重复处理 */
 const quiz = {list:[], idx:0, right:0, wrong:0, answered:false};

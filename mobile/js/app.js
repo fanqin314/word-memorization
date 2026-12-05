@@ -13,10 +13,32 @@ function ensureTabCss(name){
   if(!tabCssPromise[name]) tabCssPromise[name] = loadStyle(href);
   return tabCssPromise[name];
 }
+/* 自测的样式与脚本也不进首屏：点击时取，空闲时顺手预取；
+   首屏因此少解析一个 40KB 脚本，点开时通常已经就位 */
+let quizJsPromise = null;
+function ensureQuizJs(){
+  if(typeof openQuiz === 'function') return Promise.resolve(true);
+  if(!quizJsPromise){
+    quizJsPromise = loadStyle('css/quiz.css')
+      .then(() => loadScript('js/quiz.js'))
+      .then(ok => {
+        if(!ok) quizJsPromise = null;   /* 失败清空，下次点击重试 */
+        return ok;
+      });
+  }
+  return quizJsPromise;
+}
+function openQuizLazy(){
+  if(typeof openQuiz === 'function'){ openQuiz(); return; }
+  ensureQuizJs().then(ok => {
+    if(ok) openQuiz();
+    else toast('自测没加载下来，检查网络后再点一次');
+  });
+}
 
 function switchTab(name){
   /* 自测改成顶栏抽屉：不再是一个独立 tab */
-  if(name === 'quiz'){ openQuiz(); return; }
+  if(name === 'quiz'){ openQuizLazy(); return; }
   /* 样式还没落地就先等它，再走正常的切页，避免一帧裸样式闪过去 */
   if(TAB_CSS[name] && !tabCssLoaded[name]){
     ensureTabCss(name).then(() => { tabCssLoaded[name] = true; switchTab(name); });
@@ -28,7 +50,7 @@ function switchTab(name){
     examChrome(false);
     if(history.state && history.state.examRun) history.back();
   }
-  closeQuiz();
+  if(typeof closeQuiz === 'function') closeQuiz();
   document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   const view = document.getElementById('view-' + name);
@@ -104,7 +126,7 @@ document.querySelectorAll('.tab').forEach(btn => {
 const quizToggleBtn = document.getElementById('quizToggle');
 if(quizToggleBtn){
   quizToggleBtn.addEventListener('click', () => {
-    if(quizOpen) closeQuiz(); else openQuiz();
+    if(quizOpen) closeQuiz(); else openQuizLazy();
   });
 
   /* 下拉把手：向下拖 14px 直接展开自测，轻点仍按点击处理 */
@@ -118,7 +140,7 @@ if(quizToggleBtn){
     if(e.clientY - grabY > 14){
       grabY = null;
       quizToggleBtn.classList.remove('dragging');
-      if(!quizOpen) openQuiz();
+      if(!quizOpen) openQuizLazy();
     }
   });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => {
@@ -595,7 +617,10 @@ window.addEventListener('popstate', () => {
   /* 自测抽屉自己收回时压下的历史记录，同样忽略 */
   if(quizPopIgnore){ quizPopIgnore--; return; }
   /* 自测抽屉开着时按返回键：先收起抽屉 */
-  if(quizOpen){ closeQuiz(); return; }
+  if(quizOpen){
+    if(typeof closeQuiz === 'function') closeQuiz();
+    return;
+  }
   if(!deckPickOpen){
     /* 翻卡中按手机返回键：退回原来的刷词队列，不退出页面 */
     if(deckExam) exitExamDeck();
@@ -608,7 +633,10 @@ window.addEventListener('popstate', () => {
 
 /* 自测 */
 document.getElementById('quizSheet').addEventListener('click', (e) => {
-  if(e.target.closest('[data-quiz-close]')){ closeQuiz(); return; }
+  if(e.target.closest('[data-quiz-close]')){
+    if(typeof closeQuiz === 'function') closeQuiz();
+    return;
+  }
   if(e.target.closest('[data-hint]')){
     const hint = document.getElementById('qHint');
     if(hint) hint.hidden = false;
@@ -651,7 +679,7 @@ savePos();          /* 把队列与当前下标同步回存档 */
 renderDeckShell();
 refreshHeader();
 
-/* 首屏画完再空闲取另外两页的样式：点进去时通常已经就位，不占首屏带宽 */
-const idleWarm = () => { ensureTabCss('stat'); };
+/* 首屏画完再空闲取另外两页的样式与自测脚本：点进去时通常已经就位，不占首屏带宽 */
+const idleWarm = () => { ensureTabCss('stat'); ensureQuizJs(); };
 if('requestIdleCallback' in window) requestIdleCallback(idleWarm, {timeout: 2500});
 else setTimeout(idleWarm, 900);
