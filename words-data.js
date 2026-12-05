@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 23:02:25",
+    "generated":  "2026-12-05 23:03:16",
     "words":  [
                   {
                       "word":  "abandon",
@@ -10136,7 +10136,7 @@ window.WORDS_DATA = {
                 "ahead":  ".card.m1[data-word=\"ahead\"]{--mst-ink:#0F1A2A;--mst-accent:#FF8C42;--mst-paper:#F5EFE4;--mst-hero:#F5EFE4;--mst-band:repeating-linear-gradient(90deg, #FF8C42 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "alter":  ".card.m1[data-word=\"alter\"]{--mst-ink:#221F25;--mst-accent:#6B5B8A;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(0deg,rgba(107,91,138,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(107,91,138,0.05) 0 1px,transparent 1px 26px),#F7F2E6);}",
                 "alternative":  ".card.m1[data-word=\"alternative\"]{--mst-ink:#1D2328;--mst-accent:#3E6B8C;--mst-paper:#F4F2E6;--mst-hero:radial-gradient(circle,rgba(62,107,140,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F4F2E6);}",
-                "amaze":  ".card.m1[data-word=\"amaze\"]{--mst-ink:#241D16;--mst-accent:#9C6B3F;--mst-paper:#F7F1E4;--mst-hero:#F7F1E4;}",
+                "amaze":  ".card.m1[data-word=\"amaze\"]{--mst-ink:#241D16;--mst-accent:#6B4A2E;--mst-paper:#F7F1E4;--mst-hero:#F7F1E4;}",
                 "anniversary":  ".card.m1[data-word=\"anniversary\"]{--mst-ink:#2A1820;--mst-accent:#8B1E3F;--mst-paper:#FDF7EC;--mst-hero:linear-gradient(135deg, #FCF1E4 0%, #FBE3E8 55%, #F5E5C6 100%);--mst-band:repeating-linear-gradient(90deg, #8B1E3F 0 22px, transparent 22px 24px, #E85A7C 24px 46px, transparent 46px 48px, #D4A028 48px 70px, transparent 70px 72px, #5C1F3F 72px 94px, transparent 94px 96px);}",
                 "annual":  ".card.m1[data-word=\"annual\"]{--mst-ink:#26301C;--mst-accent:#7CB342;--mst-paper:#FAF4E6;--mst-hero:linear-gradient(180deg, #FBF6EA 0%, #F7F0DC 50%, #FAF4E6 100%);--mst-band:repeating-linear-gradient(90deg, #7CB342 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #D9551E 48px 70px, transparent 70px 72px, #5B8FC9 72px 94px, transparent 94px 96px);}",
                 "anticipate":  ".card.m1[data-word=\"anticipate\"]{--mst-ink:#2A251C;--mst-accent:#9A7530;--mst-paper:#F4F0E7;--mst-hero:repeating-linear-gradient(180deg,rgba(154,117,48,0.07) 0 1px,transparent 1px 22px),#F4F0E7);}",

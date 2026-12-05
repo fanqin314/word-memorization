@@ -13,9 +13,9 @@
     "wordSize": 108,
     "palette": {
       "paper": "#F7F1E4", "paper2": "#E3D9C2",
-      "accent": "#9C6B3F", "accentSoft": "rgba(156,107,63,.16)",
-      "c2": "#C8A24E", "c2Soft": "rgba(200,162,78,.16)",
-      "c3": "#7D8F7A", "c3Soft": "rgba(125,143,122,.16)",
+      "accent": "#6B4A2E", "accentSoft": "rgba(107,74,46,.16)",
+      "c2": "#A8813C", "c2Soft": "rgba(168,129,60,.16)",
+      "c3": "#5F6E5C", "c3Soft": "rgba(95,110,92,.16)",
       "ink": "#241D16", "deep": "#2B2018"
     }
   },
