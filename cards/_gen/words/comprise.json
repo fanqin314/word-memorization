@@ -1,0 +1,113 @@
+{
+  "word": "comprise",
+  "ipaUK": "kəmˈpraɪz",
+  "ipaUS": "kəmˈpraɪz",
+  "pos": "v.",
+  "gloss": "包含 · 由…组成 · 构成",
+  "skin": {
+    "name": "收拢铅蓝", "hero": "paper", "font": "sans", "motif": "grid",
+    "align": "center", "wordSize": 104,
+    "palette": {
+      "paper": "#F1F2F4", "paper2": "#DEE1E6",
+      "accent": "#4C6079", "accentSoft": "#DAE1EB",
+      "c2": "#A0654C", "c2Soft": "#EFDCD4",
+      "c3": "#6E6A45", "c3Soft": "#E7E4D0",
+      "ink": "#191E26", "deep": "#232C38"
+    }
+  },
+  "root": {
+    "stem": "prehend / pris",
+    "origin": "拉丁 comprehendere＝抓住、握住（com- 一起 + prehendere 抓）",
+    "sense": "把若干部分一起握进手里 → 包含、由…构成"
+  },
+  "family": [
+    { "pos": "v.", "w": "comprise", "p": "/kəmˈpraɪz/", "m": "包含；由…组成" },
+    { "pos": "v.", "w": "comprehend", "p": "/ˌkɒmprɪˈhend/", "m": "理解；领会" },
+    { "pos": "n.", "w": "comprehension", "p": "/ˌkɒmprɪˈhenʃn/", "m": "理解；理解力" },
+    { "pos": "adj.", "w": "comprehensive", "p": "/ˌkɒmprɪˈhensɪv/", "m": "全面的；综合的" },
+    { "pos": "adj.", "w": "comprehensible", "p": "/ˌkɒmprɪˈhensəbl/", "m": "可理解的" },
+    { "pos": "v.", "w": "apprehend", "p": "/ˌæprɪˈhend/", "m": "逮捕；领会" },
+    { "pos": "adj.", "w": "apprehensive", "p": "/ˌæprɪˈhensɪv/", "m": "担忧的；不安的" },
+    { "pos": "adj.", "w": "prehensile", "p": "/prɪˈhensaɪl/", "m": "能抓握的（如猴尾）" }
+  ],
+  "scene": {
+    "main": "一只敞口箱把大小不一的零件一件件收进去，合起来正好是整台机器",
+    "sub": "com-(一起) + prehend(抓) → 一把抓住全部：包含；把零件握在一起：构成。",
+    "template": "comprise",
+    "labels": ["全收进来", "凑成整机"]
+  },
+  "collocations": [
+    { "pattern": "be comprised of", "meaning": "由…组成" },
+    { "pattern": "comprise ten members", "meaning": "包括十名成员" },
+    { "pattern": "comprise the majority", "meaning": "占多数" },
+    { "pattern": "comprise three parts", "meaning": "分为三部分" },
+    { "pattern": "comprise a whole", "meaning": "构成一个整体" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "The course {{w}}s both theory and practice.",
+      "cn": "这门课既包含理论也包含实践。"
+    },
+    {
+      "src": "2020 四级 · 听力",
+      "en": "Women {{w}} 40 percent of the workforce here.",
+      "cn": "在这里，女性占劳动力的 40%。"
+    },
+    {
+      "src": "2021 四级 · 翻译",
+      "en": "The committee is {{w}}d of members from five countries.",
+      "cn": "该委员会由来自五个国家的成员组成。"
+    },
+    {
+      "src": "2018 考研 · 阅读",
+      "en": "The flat {{w}}s three bedrooms and a small study.",
+      "cn": "这套房子有三间卧室和一个小书房。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "comprise 本身已含「由…组成」，后面不接 of；只有 be comprised of 才用 of。",
+      "wrong": "comprise of five parts",
+      "right": "comprise five parts"
+    },
+    {
+      "tip": "语态",
+      "text": "主动语态下主语是整体，宾语是部分，不能用被动表示「包括」。",
+      "wrong": "The class is comprised five grades",
+      "right": "The class comprises five grades"
+    },
+    {
+      "tip": "易混",
+      "text": "comprise 是「整体包含部分」，compose 常倒过来说 be composed of。",
+      "wrong": "be comprised by steel",
+      "right": "be composed of steel"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["comprise", "整体包含部分，最正式", "comprise five parts"],
+      ["consist of", "同义，但必须带 of", "consist of five parts"],
+      ["be composed of", "强调由什么材料组成", "be composed of steel"],
+      ["include", "只列举其中一部分", "include two new members"],
+      ["contain", "容器里装着某物", "contain some water"],
+      ["make up", "部分构成整体（方向相反）", "make up the team"]
+    ],
+    "chant": "整体含部分 comprise，必须带 of 是 consist of，只列几项用 include，部分凑整体 make up。"
+  },
+  "fills": [
+    { "sentence": "The course ___s both theory and practice.", "answer": "comprise", "hint": "第三人称单数" },
+    { "sentence": "Women ___ 40 percent of the workforce here.", "answer": "comprise", "hint": "主语复数，动词原形" },
+    { "sentence": "The committee is ___d of members from five countries.", "answer": "comprise", "hint": "be comprised of" },
+    { "sentence": "The set consists ___ five separate parts.", "answer": "of", "hint": "consist of 固定搭配" },
+    { "sentence": "The team is ___ of players from six cities.", "answer": "composed", "hint": "be composed of＝由…组成" }
+  ],
+  "review": [
+    "说出 comprise 的两种正确结构",
+    "区分 comprise / compose / consist of",
+    "默写 prehend 词族 8 个词",
+    "遮住释义，复述箱子收零件、凑成整机的画面"
+  ],
+  "writeSample": "The exam comprises two written papers and an oral test."
+}

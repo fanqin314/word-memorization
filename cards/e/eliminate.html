@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eliminate · 消除 · 排除 · 淘汰</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   eliminate —— 由 _gen/build.js 生成（theme: skin:门槛墨红）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：门槛墨红 —— hero:paper / font:serif / motif:hazard */
+:root{
+  --paper:#F2EFEE;
+  --paper-2:#E2DAD8;
+  --cb-accent:#8C4A4A;
+  --cb-accent-soft:#EFDAD9;
+  --cb-2:#4A5C6B;
+  --cb-2-soft:#DCE3E9;
+  --cb-3:#7A7350;
+  --cb-3-soft:#EAE6D5;
+  --ink:#1F1718;
+  --deep:#2B2022;
+  --cb-deep:#2B2022;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(140,74,74,0.07) 0 1px,transparent 1px 22px),#F2EFEE;
+  --hero-ink:#1F1718;
+  --hero-word:#1F1718;
+  --word-shadow:#8C4A4A;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#8C4A4A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1718;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(45deg,transparent 0 16px,rgba(140,74,74,0.12) 16px 30px);animation:skDrift 34s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.el-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.hero-eliminate{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-eliminate svg{position:absolute;left:0;right:0;bottom:4px;width:100%;height:auto;opacity:.85;}
+.hero-eliminate .el-gate{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;opacity:.72;}
+.hero-eliminate .el-gate.thin{stroke-width:1.2;opacity:.4;}
+.hero-eliminate .el-name{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;opacity:.34;}
+.hero-eliminate .el-name.keep{stroke:var(--cb-3);opacity:.55;}
+.hero-eliminate .el-cut{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;animation:elFlash 3.6s ease-in-out infinite;}
+.hero-eliminate .el-hole{fill:none;stroke:var(--cb-accent);stroke-width:1.4;stroke-dasharray:5 6;opacity:.5;}
+.hero-eliminate .el-out{transform-box:fill-box;transform-origin:center;animation:elLeave 4.6s ease-in-out infinite;}
+.hero-eliminate .el-out circle{fill:var(--cb-accent);fill-opacity:.34;stroke:var(--cb-accent);stroke-width:1.8;}
+.hero-eliminate .el-base{fill:none;stroke:currentColor;stroke-width:1.1;opacity:.22;}
+.hero-eliminate .el-far{fill:none;stroke:var(--cb-3);stroke-width:1.4;stroke-linecap:round;opacity:.3;}
+@keyframes elFlash{0%,55%,100%{opacity:.85;}70%{opacity:.25;}}
+@keyframes elLeave{0%,20%{transform:translate(0,0);opacity:.9;}62%{transform:translate(64px,10px);opacity:.45;}90%,100%{transform:translate(84px,14px);opacity:0;}}
+/* —— 专属字母动画：从下往上裁切揭示 —— */
+.word-anim .letter{opacity:0;animation:elWipe .8s cubic-bezier(.3,.85,.35,1) forwards;clip-path:inset(100% 0 0 0);}
+.word-anim .l1{animation-delay:.06s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.14s;color:var(--ink);}
+.word-anim .l3{animation-delay:.22s;color:var(--cb-2);}
+.word-anim .l4{animation-delay:.30s;color:var(--ink);}
+.word-anim .l5{animation-delay:.38s;color:var(--cb-3);}
+.word-anim .l6{animation-delay:.46s;color:var(--ink);}
+.word-anim .l7{animation-delay:.54s;color:var(--cb-accent);}
+.word-anim .l8{animation-delay:.62s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:.70s;color:var(--cb-3);}
+@keyframes elWipe{0%{opacity:0;clip-path:inset(100% 0 0 0);transform:translateY(6px);}55%{opacity:1;}100%{opacity:1;clip-path:inset(0 0 0 0);transform:translateY(0);}}
+@media (max-width:640px){.hero-eliminate svg{width:148%;bottom:2px;}}
+@media (prefers-reduced-motion:reduce){.hero-eliminate *{animation:none!important;}.word-anim .letter{opacity:1;animation:none;clip-path:none;}}
+</style>
+</head>
+
+<body data-word="eliminate">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="el-band" aria-hidden="true"></div>
+    <div class="hero-eliminate" aria-hidden="true">
+      <svg viewBox="0 0 900 190" preserveAspectRatio="none" role="presentation">
+        <path class="el-base" d="M0 182H900"/>
+        <path class="el-gate" d="M190 44V180"/>
+        <path class="el-gate thin" d="M200 44V180"/>
+        <path class="el-name keep" d="M52 60h108"/>
+        <circle class="el-name keep" cx="40" cy="60" r="4"/>
+        <path class="el-name" d="M52 88h108"/>
+        <circle class="el-name" cx="40" cy="88" r="4"/>
+        <path class="el-name keep" d="M52 116h108"/>
+        <circle class="el-name keep" cx="40" cy="116" r="4"/>
+        <path class="el-cut" d="M48 80l18 16M66 80l-18 16"/>
+        <path class="el-cut" d="M134 80l14 16M148 80l-14 16" style="stroke:var(--cb-2);opacity:.5"/>
+        <path class="el-hole" d="M256 148h62v30h-62z"/>
+        <g class="el-out">
+          <circle cx="214" cy="118" r="11"/>
+          <path d="M214 129v24M214 136l-11 9M214 136l11 9M214 153l-9 14M214 153l9 14" fill="none" stroke="var(--cb-accent)" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <path class="el-cut" d="M300 138h34M300 118h22" style="stroke:var(--cb-3);opacity:.4;animation:none"/>
+        <path class="el-far" d="M700 52h96M700 76h64M700 100h84M760 124h36"/>
+        <path class="el-name keep" d="M688 46l6 7 12-14M688 70l6 7 12-14M688 94l6 7 12-14" style="stroke-width:2.2"/>
+        <path class="el-base" d="M320 60H540M320 84H500M320 108H470"/>
+        <path class="el-hole" d="M340 148h42v30h-42z" style="opacity:.34"/>
+        <path class="el-hole" d="M586 148h42v30h-42z" style="opacity:.26"/>
+        <path class="el-hole" d="M764 148h42v30h-42z" style="opacity:.18"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="eliminate"><span class="letter l1">e</span><span class="letter l2">l</span><span class="letter l3">i</span><span class="letter l4">m</span><span class="letter l5">i</span><span class="letter l6">n</span><span class="letter l7">a</span><span class="letter l8">t</span><span class="letter l9">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ɪˈlɪmɪneɪt/ &nbsp;·&nbsp; 美 /ɪˈlɪmɪneɪt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">eliminate &nbsp; 消除 · 排除 · 淘汰</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">limin</span>（拉丁 limen＝门槛；eliminare＝把人赶出门外）&nbsp;→&nbsp; "赶出门槛之外 → 清除、排除；从名单里划掉 → 淘汰" → <b>消除</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">eliminate</div><div class="p">/ɪˈlɪmɪneɪt/</div><div class="m">消除；排除；淘汰</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">elimination</div><div class="p">/ɪˌlɪmɪˈneɪʃn/</div><div class="m">消除；淘汰</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">eliminator</div><div class="p">/ɪˈlɪmɪneɪtə/</div><div class="m">淘汰者；消除器</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">preliminary</div><div class="p">/prɪˈlɪmɪnəri/</div><div class="m">初步的（门槛之前的）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">limit</div><div class="p">/ˈlɪmɪt/</div><div class="m">界限；限度</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">limitation</div><div class="p">/ˌlɪmɪˈteɪʃn/</div><div class="m">限制；局限</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">unlimited</div><div class="p">/ʌnˈlɪmɪtɪd/</div><div class="m">无限的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">delimit</div><div class="p">/diːˈlɪmɪt/</div><div class="m">划定界限</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">eliminate</span> = 名单上一个名字被划掉，人被请出门槛，门外空出一格。</p>
+          <p class="ic-sub">e-(出) + limen(门槛) → 赶出门槛之外：清除、排除、淘汰。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path d="M28 240H336" fill="none" stroke="var(--sc-dim)" stroke-width="2" stroke-dasharray="5 7"/>
+          <g class="sc-pop" style="animation-delay:-.2s">
+            <path d="M56 62h104M56 94h104M56 126h104" fill="none" stroke="var(--sc-line)" stroke-width="3" stroke-linecap="round" opacity=".62"/>
+            <circle cx="40" cy="62" r="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+            <circle cx="40" cy="94" r="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+            <circle cx="40" cy="126" r="5" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+          </g>
+          <path d="M70 84l24 20M94 84l-24 20" fill="none" stroke="var(--sc-line)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M70 84l24 20M94 84l-24 20" fill="none" stroke="var(--sc-line)" stroke-width="3" stroke-linecap="round" opacity=".45" transform="translate(52 0)"/>
+          <path d="M178 46V240" fill="none" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+          <path d="M188 46V240" fill="none" stroke="var(--sc-line)" stroke-width="1.6" opacity=".4"/>
+          <g class="sc-pop" style="animation-delay:-.9s">
+            <circle cx="216" cy="106" r="9" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
+            <path d="M216 115v22M216 122l-10 8M216 122l10 8M216 137l-8 14M216 137l8 14" fill="none" stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M200 110h-10M196 124h-12M200 138h-9" fill="none" stroke="var(--sc-line)" stroke-width="1.8" stroke-dasharray="3 4" opacity=".45"/>
+          </g>
+          <g class="sc-pop" style="animation-delay:-1.3s">
+            <path d="M244 66h86M244 92h58M244 118h72" fill="none" stroke="var(--sc-line)" stroke-width="2.6" stroke-linecap="round" opacity=".4"/>
+            <circle cx="232" cy="66" r="3.5" fill="var(--sc-line)" opacity=".5"/>
+            <circle cx="232" cy="92" r="3.5" fill="var(--sc-line)" opacity=".5"/>
+          </g>
+          <path d="M232 170h68v40h-68z" fill="none" stroke="var(--sc-line)" stroke-width="2.4" stroke-dasharray="6 6" opacity=".6"/>
+          <path d="M248 186l16 8M264 186l-16 8" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".25"/>
+          <g class="sc-label"><rect x="92" y="31" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="112" y="46" text-anchor="middle">划掉</text></g><path class="sc-link" d="M128 54L134 84"/>
+          <g class="sc-label"><rect x="249" y="225" width="62" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="280" y="240" text-anchor="middle">请出门外</text></g><path class="sc-link" d="M256 226L216 150"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">eliminate the possibility</div><div class="meaning">排除这种可能</div></div>
+        <div class="collo"><div class="pattern">eliminate waste</div><div class="meaning">消除浪费</div></div>
+        <div class="collo"><div class="pattern">be eliminated from</div><div class="meaning">从…中被淘汰</div></div>
+        <div class="collo"><div class="pattern">eliminate poverty</div><div class="meaning">消除贫困</div></div>
+        <div class="collo"><div class="pattern">eliminate the need for</div><div class="meaning">省去…的必要</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 四级 · 阅读</div>
+          <p class="en">Our team was <em class="hl">eliminate</em>d in the first round.</p>
+          <p class="cn">我们队在第一轮就被淘汰了。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 四级 · 听力</div>
+          <p class="en">New machines <em class="hl">eliminate</em> the need for manual work.</p>
+          <p class="cn">新机器省去了手工劳动的必要。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 四级 · 翻译</div>
+          <p class="en">We cannot <em class="hl">eliminate</em> the possibility of rain tomorrow.</p>
+          <p class="cn">我们不能排除明天下雨的可能性。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 考研 · 阅读</div>
+          <p class="en">The campaign helped <em class="hl">eliminate</em> the disease in that area.</p>
+          <p class="cn">这场运动帮助消除了该地区的这种疾病。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          eliminate 直接带宾语，不用再加 out；eliminate out 是口语误用。<br>
+          <span class="wrong">eliminate out errors</span> → <span class="right">eliminate errors</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          名词形式是 elimination，「消除浪费」说 elimination of waste。<br>
+          <span class="wrong">eliminate of waste</span> → <span class="right">elimination of waste</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">易混</span>
+          eliminate 是彻底清除，exclude 是拒之门外但不消灭，remove 只是移走。<br>
+          <span class="wrong">exclude the disease</span> → <span class="right">eliminate the disease</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>eliminate</td><td>彻底清除、消灭</td><td class="chant">eliminate errors</td></tr>
+          <tr><td>remove</td><td>把东西移走、去掉</td><td class="chant">remove the stain</td></tr>
+          <tr><td>exclude</td><td>排除在外，不让进入</td><td class="chant">exclude him from the list</td></tr>
+          <tr><td>delete</td><td>删掉文字或文件</td><td class="chant">delete the file</td></tr>
+          <tr><td>wipe out</td><td>口语，成批消灭</td><td class="chant">wipe out the whole team</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：彻底清除 eliminate，移走 remove，拒之门外 exclude，删掉文字 delete。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Our team was <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">liminate</span>d in the first round.</p>
+          <p class="fill-hint">提示：<b>被动语态，原形加 d</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">New machines <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">liminate</span> the need for manual work.</p>
+          <p class="fill-hint">提示：<b>主语复数，动词原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We cannot <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">liminate</span> the possibility of rain tomorrow.</p>
+          <p class="fill-hint">提示：<b>情态动词后接原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He was excluded <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">rom</span> the final list.</p>
+          <p class="fill-hint">提示：<b>exclude from＝把…排除在外</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">limination</span> of waste saves a lot of money.</p>
+          <p class="fill-hint">提示：<b>名词：消除</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>eliminate</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The new policy aims to eliminate waste in the supply chain."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 eliminate 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 eliminate / remove / exclude / delete</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 limin 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述名字被划掉、人被请出门槛的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

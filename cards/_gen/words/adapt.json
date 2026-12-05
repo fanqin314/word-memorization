@@ -1,0 +1,112 @@
+{
+  "word": "adapt",
+  "ipaUK": "əˈdæpt",
+  "ipaUS": "əˈdæpt",
+  "pos": "v.",
+  "gloss": "适应 · 改编 · 改写",
+  "skin": {
+    "name": "向光苔绿", "hero": "paper", "font": "sans", "motif": "vlines",
+    "align": "center", "wordSize": 108,
+    "palette": {
+      "paper": "#F2F3EE", "paper2": "#DFE4DA",
+      "accent": "#5F7F52", "accentSoft": "#DFE9D6",
+      "c2": "#A8863F", "c2Soft": "#EFE5CD",
+      "c3": "#3F6E72", "c3Soft": "#D8E6E6",
+      "ink": "#1C241D", "deep": "#26332A"
+    }
+  },
+  "root": {
+    "stem": "apt",
+    "origin": "拉丁 aptus＝合适的、接上的（ad- 向 + aptare 使适合）",
+    "sense": "把自己接到环境上 → 适应；把作品接到新用途上 → 改编"
+  },
+  "family": [
+    { "pos": "v.", "w": "adapt", "p": "/əˈdæpt/", "m": "适应；改编" },
+    { "pos": "n.", "w": "adaptation", "p": "/ˌædæpˈteɪʃn/", "m": "适应；改编本" },
+    { "pos": "adj.", "w": "adaptable", "p": "/əˈdæptəbl/", "m": "能适应的；可改编的" },
+    { "pos": "n.", "w": "adapter", "p": "/əˈdæptə/", "m": "适配器；改编者" },
+    { "pos": "adj.", "w": "adaptive", "p": "/əˈdæptɪv/", "m": "适应性的" },
+    { "pos": "adj.", "w": "apt", "p": "/æpt/", "m": "恰当的；易于…的" },
+    { "pos": "n.", "w": "aptitude", "p": "/ˈæptɪtjuːd/", "m": "天资；才能" },
+    { "pos": "adj.", "w": "adept", "p": "/əˈdept/", "m": "熟练的；内行的" }
+  ],
+  "scene": {
+    "main": "一株植物换了环境，叶片重新调整朝向，仍旧挺立",
+    "sub": "ad-(向) + apt(合适) → 把自己调到合适的位置：适应；把作品改到新用途：改编。",
+    "template": "adapt",
+    "labels": ["转个向", "照样活"]
+  },
+  "collocations": [
+    { "pattern": "adapt to", "meaning": "适应（新环境）" },
+    { "pattern": "adapt sth for", "meaning": "为…改编某物" },
+    { "pattern": "be adapted from", "meaning": "改编自…" },
+    { "pattern": "adapt oneself to", "meaning": "使自己适应" },
+    { "pattern": "be well adapted to", "meaning": "完全适应于" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "Children {{w}} quickly to a new school.",
+      "cn": "孩子们很快就能适应新学校。"
+    },
+    {
+      "src": "2018 四级 · 翻译",
+      "en": "The novel was {{w}}ed for the screen last year.",
+      "cn": "这部小说去年被改编成了电影。"
+    },
+    {
+      "src": "2020 四级 · 听力",
+      "en": "Plants {{w}} to the amount of light they receive.",
+      "cn": "植物会适应它们所获得的光量。"
+    },
+    {
+      "src": "2022 考研 · 完形",
+      "en": "Species must {{w}} or they will die out.",
+      "cn": "物种必须适应环境，否则就会灭绝。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "adapt to 里的 to 是介词，后面接名词或动名词，不接动词原形。",
+      "wrong": "adapt to live here",
+      "right": "adapt to living here"
+    },
+    {
+      "tip": "易混",
+      "text": "adapt 是「适应、改编」，adopt 是「采纳、收养」，只差一个字母。",
+      "wrong": "adopt to the new environment",
+      "right": "adapt to the new environment"
+    },
+    {
+      "tip": "拼写",
+      "text": "adapt 只有一个 d，别写成 addapt；名词是 adaptation。",
+      "wrong": "addapt / adaption",
+      "right": "adapt / adaptation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["adapt", "改变自己去适合新条件", "adapt to city life"],
+      ["adjust", "微调位置或数值，多指参数", "adjust the volume"],
+      ["accommodate", "迁就、让步，也指容纳", "accommodate his needs"],
+      ["fit", "尺寸正好合适", "the shoes fit me"],
+      ["suit", "合身、合意，适合某人", "the color suits you"]
+    ],
+    "chant": "改变自己 adapt，微调参数 adjust，迁就他人 accommodate，尺寸合适 fit。"
+  },
+  "fills": [
+    { "sentence": "Children ___ quickly to a new school.", "answer": "adapt", "hint": "主语复数，动词原形" },
+    { "sentence": "The novel was ___ed for the screen last year.", "answer": "adapt", "hint": "被动语态，填原形加 ed" },
+    { "sentence": "It takes time to adapt ___ a new culture.", "answer": "to", "hint": "adapt to 固定搭配" },
+    { "sentence": "She is highly ___able to change.", "answer": "adapt", "hint": "形容词 adaptable＝能适应的" },
+    { "sentence": "His ___ation to the climate took weeks.", "answer": "adapt", "hint": "名词 adaptation＝适应过程" }
+  ],
+  "review": [
+    "说出 adapt 的 3 个搭配",
+    "区分 adapt / adjust / adopt",
+    "默写 apt 词族 8 个词",
+    "遮住释义，复述植物换环境、叶片转向的画面"
+  ],
+  "writeSample": "It took him a month to adapt to the new schedule."
+}

@@ -1,0 +1,112 @@
+{
+  "word": "eliminate",
+  "ipaUK": "ɪˈlɪmɪneɪt",
+  "ipaUS": "ɪˈlɪmɪneɪt",
+  "pos": "v.",
+  "gloss": "消除 · 排除 · 淘汰",
+  "skin": {
+    "name": "门槛墨红", "hero": "paper", "font": "serif", "motif": "hazard",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F2EFEE", "paper2": "#E2DAD8",
+      "accent": "#8C4A4A", "accentSoft": "#EFDAD9",
+      "c2": "#4A5C6B", "c2Soft": "#DCE3E9",
+      "c3": "#7A7350", "c3Soft": "#EAE6D5",
+      "ink": "#1F1718", "deep": "#2B2022"
+    }
+  },
+  "root": {
+    "stem": "limin",
+    "origin": "拉丁 limen＝门槛；eliminare＝把人赶出门外",
+    "sense": "赶出门槛之外 → 清除、排除；从名单里划掉 → 淘汰"
+  },
+  "family": [
+    { "pos": "v.", "w": "eliminate", "p": "/ɪˈlɪmɪneɪt/", "m": "消除；排除；淘汰" },
+    { "pos": "n.", "w": "elimination", "p": "/ɪˌlɪmɪˈneɪʃn/", "m": "消除；淘汰" },
+    { "pos": "n.", "w": "eliminator", "p": "/ɪˈlɪmɪneɪtə/", "m": "淘汰者；消除器" },
+    { "pos": "adj.", "w": "preliminary", "p": "/prɪˈlɪmɪnəri/", "m": "初步的（门槛之前的）" },
+    { "pos": "n.", "w": "limit", "p": "/ˈlɪmɪt/", "m": "界限；限度" },
+    { "pos": "n.", "w": "limitation", "p": "/ˌlɪmɪˈteɪʃn/", "m": "限制；局限" },
+    { "pos": "adj.", "w": "unlimited", "p": "/ʌnˈlɪmɪtɪd/", "m": "无限的" },
+    { "pos": "v.", "w": "delimit", "p": "/diːˈlɪmɪt/", "m": "划定界限" }
+  ],
+  "scene": {
+    "main": "名单上一个名字被划掉，人被请出门槛，门外空出一格",
+    "sub": "e-(出) + limen(门槛) → 赶出门槛之外：清除、排除、淘汰。",
+    "template": "eliminate",
+    "labels": ["划掉", "请出门外"]
+  },
+  "collocations": [
+    { "pattern": "eliminate the possibility", "meaning": "排除这种可能" },
+    { "pattern": "eliminate waste", "meaning": "消除浪费" },
+    { "pattern": "be eliminated from", "meaning": "从…中被淘汰" },
+    { "pattern": "eliminate poverty", "meaning": "消除贫困" },
+    { "pattern": "eliminate the need for", "meaning": "省去…的必要" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "Our team was {{w}}d in the first round.",
+      "cn": "我们队在第一轮就被淘汰了。"
+    },
+    {
+      "src": "2020 四级 · 听力",
+      "en": "New machines {{w}} the need for manual work.",
+      "cn": "新机器省去了手工劳动的必要。"
+    },
+    {
+      "src": "2019 四级 · 翻译",
+      "en": "We cannot {{w}} the possibility of rain tomorrow.",
+      "cn": "我们不能排除明天下雨的可能性。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "The campaign helped {{w}} the disease in that area.",
+      "cn": "这场运动帮助消除了该地区的这种疾病。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "eliminate 直接带宾语，不用再加 out；eliminate out 是口语误用。",
+      "wrong": "eliminate out errors",
+      "right": "eliminate errors"
+    },
+    {
+      "tip": "词性",
+      "text": "名词形式是 elimination，「消除浪费」说 elimination of waste。",
+      "wrong": "eliminate of waste",
+      "right": "elimination of waste"
+    },
+    {
+      "tip": "易混",
+      "text": "eliminate 是彻底清除，exclude 是拒之门外但不消灭，remove 只是移走。",
+      "wrong": "exclude the disease",
+      "right": "eliminate the disease"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["eliminate", "彻底清除、消灭", "eliminate errors"],
+      ["remove", "把东西移走、去掉", "remove the stain"],
+      ["exclude", "排除在外，不让进入", "exclude him from the list"],
+      ["delete", "删掉文字或文件", "delete the file"],
+      ["wipe out", "口语，成批消灭", "wipe out the whole team"]
+    ],
+    "chant": "彻底清除 eliminate，移走 remove，拒之门外 exclude，删掉文字 delete。"
+  },
+  "fills": [
+    { "sentence": "Our team was ___d in the first round.", "answer": "eliminate", "hint": "被动语态，原形加 d" },
+    { "sentence": "New machines ___ the need for manual work.", "answer": "eliminate", "hint": "主语复数，动词原形" },
+    { "sentence": "We cannot ___ the possibility of rain tomorrow.", "answer": "eliminate", "hint": "情态动词后接原形" },
+    { "sentence": "He was excluded ___ the final list.", "answer": "from", "hint": "exclude from＝把…排除在外" },
+    { "sentence": "The ___ of waste saves a lot of money.", "answer": "elimination", "hint": "名词：消除" }
+  ],
+  "review": [
+    "说出 eliminate 的 3 个搭配",
+    "区分 eliminate / remove / exclude / delete",
+    "默写 limin 词族 8 个词",
+    "遮住释义，复述名字被划掉、人被请出门槛的画面"
+  ],
+  "writeSample": "The new policy aims to eliminate waste in the supply chain."
+}

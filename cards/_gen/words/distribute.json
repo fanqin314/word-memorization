@@ -1,0 +1,112 @@
+{
+  "word": "distribute",
+  "ipaUK": "dɪˈstrɪbjuːt",
+  "ipaUS": "dɪˈstrɪbjuːt",
+  "pos": "v.",
+  "gloss": "分配 · 分发 · 分布",
+  "skin": {
+    "name": "土黄货栈", "hero": "paper", "font": "sans", "motif": "dots",
+    "align": "center", "wordSize": 100,
+    "palette": {
+      "paper": "#F3F0EA", "paper2": "#E2DCD0",
+      "accent": "#8A6A3C", "accentSoft": "#EFE2CC",
+      "c2": "#4E6E55", "c2Soft": "#DCE7DC",
+      "c3": "#9A5F48", "c3Soft": "#F0DDD5",
+      "ink": "#221C14", "deep": "#2E2619"
+    }
+  },
+  "root": {
+    "stem": "trib",
+    "origin": "拉丁 tribuere＝分给、划拨（dis- 分开 + tribuere 给予）",
+    "sense": "把东西分开给出去 → 分配、分发；散开摆到各处 → 分布"
+  },
+  "family": [
+    { "pos": "v.", "w": "distribute", "p": "/dɪˈstrɪbjuːt/", "m": "分配；分发；分布" },
+    { "pos": "n.", "w": "distribution", "p": "/ˌdɪstrɪˈbjuːʃn/", "m": "分配；分布" },
+    { "pos": "n.", "w": "distributor", "p": "/dɪˈstrɪbjətə/", "m": "经销商；分发器" },
+    { "pos": "adj.", "w": "distributive", "p": "/dɪˈstrɪbjətɪv/", "m": "分配的" },
+    { "pos": "n.", "w": "tribute", "p": "/ˈtrɪbjuːt/", "m": "贡品；致敬" },
+    { "pos": "v.", "w": "contribute", "p": "/kənˈtrɪbjuːt/", "m": "贡献；促成" },
+    { "pos": "n.", "w": "contribution", "p": "/ˌkɒntrɪˈbjuːʃn/", "m": "贡献；捐款" },
+    { "pos": "v.", "w": "attribute", "p": "/əˈtrɪbjuːt/", "m": "把…归因于" }
+  ],
+  "scene": {
+    "main": "一摞物资被分成若干份，一份份送到排开的手里，各得一份",
+    "sub": "dis-(分开) + tribuere(给) → 分开给出去：分配、分发；散到各处：分布。",
+    "template": "distribute",
+    "labels": ["分开", "各得一份"]
+  },
+  "collocations": [
+    { "pattern": "distribute sth to sb", "meaning": "把某物分发给某人" },
+    { "pattern": "distribute among", "meaning": "在…之间分配" },
+    { "pattern": "be evenly distributed", "meaning": "均匀分布" },
+    { "pattern": "distribute leaflets", "meaning": "发传单" },
+    { "pattern": "distribution channel", "meaning": "分销渠道" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 听力",
+      "en": "Volunteers {{w}}d food to the flood victims.",
+      "cn": "志愿者把食物分发给了洪灾受灾群众。"
+    },
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "The species is widely {{w}}d across Asia.",
+      "cn": "该物种广泛分布于亚洲各地。"
+    },
+    {
+      "src": "2020 四级 · 翻译",
+      "en": "The company {{w}}s its products through local dealers.",
+      "cn": "这家公司通过当地经销商分销产品。"
+    },
+    {
+      "src": "2022 考研 · 阅读",
+      "en": "Profits are {{w}}d among the partners at year end.",
+      "cn": "年末利润在合伙人之间分配。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "分发对象用 to（个人）或 among（群体），不用 for。",
+      "wrong": "distribute food for victims",
+      "right": "distribute food to victims"
+    },
+    {
+      "tip": "词性",
+      "text": "distribute 是动词，名词要用 distribution，不能用动词顶替。",
+      "wrong": "the distribute of money",
+      "right": "the distribution of money"
+    },
+    {
+      "tip": "易混",
+      "text": "distribute 是「发出去」，contribute 是「贡献」，attribute 是「归因于」。",
+      "wrong": "distribute to the success",
+      "right": "contribute to the success"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["distribute", "按份分给多个对象", "distribute food to victims"],
+      ["assign", "指派任务或分配工作", "assign tasks to interns"],
+      ["allocate", "按计划划拨资金或资源", "allocate funds"],
+      ["divide", "把整体切成几份", "divide into groups"],
+      ["spread", "散开、铺开、传播", "spread the news"]
+    ],
+    "chant": "按份发出 distribute，派活 assign，拨款 allocate，切开 divide，传播 spread。"
+  },
+  "fills": [
+    { "sentence": "Volunteers ___d food to the flood victims.", "answer": "distribute", "hint": "过去式，原形加 d" },
+    { "sentence": "The species is widely ___d across Asia.", "answer": "distribute", "hint": "被动语态" },
+    { "sentence": "Profits are ___d among the partners at year end.", "answer": "distribute", "hint": "被动语态" },
+    { "sentence": "Please distribute the leaflets ___ the students.", "answer": "to", "hint": "分发给某人用 to" },
+    { "sentence": "The ___ of income is quite uneven.", "answer": "distribution", "hint": "名词：分配" }
+  ],
+  "review": [
+    "说出 distribute 的 3 个搭配",
+    "区分 distribute / contribute / attribute",
+    "默写 trib 词族 8 个词",
+    "遮住释义，复述物资分成多份送出去的画面"
+  ],
+  "writeSample": "The teacher distributed the worksheets to the whole class."
+}

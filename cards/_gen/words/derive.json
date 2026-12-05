@@ -1,0 +1,112 @@
+{
+  "word": "derive",
+  "ipaUK": "dɪˈraɪv",
+  "ipaUS": "dɪˈraɪv",
+  "pos": "v.",
+  "gloss": "获得 · 源自 · 派生",
+  "skin": {
+    "name": "河渠青灰", "hero": "paper", "font": "serif", "motif": "waves",
+    "align": "center", "wordSize": 108,
+    "palette": {
+      "paper": "#F0F2F1", "paper2": "#DCE2E0",
+      "accent": "#3F6E68", "accentSoft": "#D6E6E3",
+      "c2": "#8B6B45", "c2Soft": "#EBE0CF",
+      "c3": "#6C7F9B", "c3Soft": "#DFE4EC",
+      "ink": "#17201F", "deep": "#213029"
+    }
+  },
+  "root": {
+    "stem": "riv / rivus",
+    "origin": "拉丁 rivus＝小河；derivare＝把水从河道里引走",
+    "sense": "从主河道引一支水过来 → 从源头得到、派生出新的东西"
+  },
+  "family": [
+    { "pos": "v.", "w": "derive", "p": "/dɪˈraɪv/", "m": "得到；源自；派生" },
+    { "pos": "n.", "w": "derivation", "p": "/ˌderɪˈveɪʃn/", "m": "起源；派生过程" },
+    { "pos": "n.", "w": "derivative", "p": "/dɪˈrɪvətɪv/", "m": "衍生物；派生词" },
+    { "pos": "n.", "w": "river", "p": "/ˈrɪvə/", "m": "河流（同源：河道）" },
+    { "pos": "n.", "w": "rival", "p": "/ˈraɪvl/", "m": "对手（同源：共用水源的人）" },
+    { "pos": "v.", "w": "arrive", "p": "/əˈraɪv/", "m": "到达（ad- 向 + ripa 岸）" },
+    { "pos": "n.", "w": "rivulet", "p": "/ˈrɪvjələt/", "m": "小溪；细流" },
+    { "pos": "adj.", "w": "riparian", "p": "/raɪˈpeəriən/", "m": "河岸的" }
+  ],
+  "scene": {
+    "main": "一条支渠从主河道引出水来，顺着田垄一路流下去",
+    "sub": "de-(从…离开) + rivus(小河) → 从河里引一支水：源自、获得、派生。",
+    "template": "derive",
+    "labels": ["引一支", "源自上游"]
+  },
+  "collocations": [
+    { "pattern": "derive from", "meaning": "源自；从…而来" },
+    { "pattern": "be derived from", "meaning": "由…派生 / 改编而来" },
+    { "pattern": "derive pleasure from", "meaning": "从…中获得乐趣" },
+    { "pattern": "derive benefit from", "meaning": "从…中获益" },
+    { "pattern": "derive its name from", "meaning": "名字得自于…" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "Many English words {{w}} from Latin roots.",
+      "cn": "许多英语单词源自拉丁词根。"
+    },
+    {
+      "src": "2019 四级 · 翻译",
+      "en": "She {{w}}s great pleasure from painting.",
+      "cn": "她从绘画中获得极大的乐趣。"
+    },
+    {
+      "src": "2020 考研 · 阅读",
+      "en": "Most of their income is {{w}}d from tourism.",
+      "cn": "他们的大部分收入来自旅游业。"
+    },
+    {
+      "src": "2022 四级 · 听力",
+      "en": "The word is {{w}}d from an old Greek root.",
+      "cn": "这个词源自古希腊的一个词根。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "derive from 的 from 不能换成 of，from 才是「从…引出」。",
+      "wrong": "derive of Latin",
+      "right": "derive from Latin"
+    },
+    {
+      "tip": "语态",
+      "text": "「源自」多用主动 derive from；「由…派生/改编」用被动 be derived from。",
+      "wrong": "The film is derived of a novel",
+      "right": "The film is derived from a novel"
+    },
+    {
+      "tip": "词性",
+      "text": "derivative 是名词「衍生物、派生词」，别拿动词 derive 顶替。",
+      "wrong": "a derive of petroleum",
+      "right": "a derivative of petroleum"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["derive from", "从源头引出，较正式", "derive from Latin"],
+      ["originate from", "起源于某地或某习俗", "originate from a custom"],
+      ["stem from", "由…造成（多指问题原因）", "stem from poverty"],
+      ["result from", "由…导致（强调因果）", "result from carelessness"],
+      ["come from", "最口语的来源", "come from Sichuan"]
+    ],
+    "chant": "词源派生 derive from，习俗起源 originate from，问题起因 stem from，因果导致 result from。"
+  },
+  "fills": [
+    { "sentence": "Many English words ___ from Latin roots.", "answer": "derive", "hint": "主语复数，动词原形" },
+    { "sentence": "She ___s great pleasure from painting.", "answer": "derive", "hint": "第三人称单数" },
+    { "sentence": "The word is ___d from an old Greek root.", "answer": "derive", "hint": "被动语态，原形加 d" },
+    { "sentence": "His problems stem ___ poverty.", "answer": "from", "hint": "stem from＝源于" },
+    { "sentence": "Coffee is a popular ___ of the bean.", "answer": "derivative", "hint": "名词：衍生物" }
+  ],
+  "review": [
+    "说出 derive 的 3 个搭配",
+    "区分 derive / stem / originate 的 from",
+    "默写 riv 词族 8 个词",
+    "遮住释义，复述支渠从主河引水的画面"
+  ],
+  "writeSample": "The custom derives from an old harvest festival."
+}

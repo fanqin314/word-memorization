@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adapt · 适应 · 改编 · 改写</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   adapt —— 由 _gen/build.js 生成（theme: skin:向光苔绿）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：向光苔绿 —— hero:paper / font:sans / motif:vlines */
+:root{
+  --paper:#F2F3EE;
+  --paper-2:#DFE4DA;
+  --cb-accent:#5F7F52;
+  --cb-accent-soft:#DFE9D6;
+  --cb-2:#A8863F;
+  --cb-2-soft:#EFE5CD;
+  --cb-3:#3F6E72;
+  --cb-3-soft:#D8E6E6;
+  --ink:#1C241D;
+  --deep:#26332A;
+  --cb-deep:#26332A;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:108px;
+  --word-size-sm:52px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(95,127,82,0.07) 0 1px,transparent 1px 22px),#F2F3EE;
+  --hero-ink:#1C241D;
+  --hero-word:#1C241D;
+  --word-shadow:#5F7F52;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#5F7F52;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1C241D;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(90deg,transparent 0 54px,rgba(95,127,82,0.1) 54px 56px);animation:skDriftX 28s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.ad-band{position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;border-bottom:2.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 20px,transparent 20px 22px,var(--cb-2) 22px 42px,transparent 42px 44px,var(--cb-3) 44px 64px,transparent 64px 66px);}
+.hero-adapt{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-adapt svg{position:absolute;left:0;right:0;bottom:4px;width:100%;height:auto;opacity:.85;}
+.hero-adapt .ad-env{fill:none;stroke:currentColor;stroke-width:1.1;stroke-dasharray:3 9;opacity:.26;}
+.hero-adapt .ad-tick{fill:none;stroke:var(--cb-3);stroke-width:1.4;opacity:.42;}
+.hero-adapt .ad-lamp{fill:var(--cb-2);fill-opacity:.28;stroke:var(--cb-2);stroke-width:1.6;}
+.hero-adapt .ad-ray{fill:none;stroke:var(--cb-2);stroke-width:1.3;stroke-linecap:round;opacity:.5;animation:adRay 4.4s ease-in-out infinite;}
+.hero-adapt .ad-stem{fill:none;stroke:var(--cb-accent);stroke-width:2.6;stroke-linecap:round;}
+.hero-adapt .ad-leaf{fill:var(--cb-accent);fill-opacity:.22;stroke:var(--cb-accent);stroke-width:2;transform-box:fill-box;animation:adTurn 6s ease-in-out infinite;}
+.hero-adapt .ad-leaf.a{transform-origin:100% 55%;animation-delay:0s;}
+.hero-adapt .ad-leaf.b{transform-origin:0% 55%;animation-delay:.7s;}
+.hero-adapt .ad-leaf.c{transform-origin:100% 55%;animation-delay:1.4s;}
+.hero-adapt .ad-far{fill:var(--cb-3);fill-opacity:.16;stroke:var(--cb-3);stroke-width:1.4;opacity:.6;}
+.hero-adapt .ad-hill{fill:none;stroke:currentColor;stroke-width:1.2;opacity:.2;}
+@keyframes adTurn{0%,100%{transform:rotate(-11deg);}50%{transform:rotate(9deg);}}
+@keyframes adRay{0%,100%{opacity:.22;}50%{opacity:.62;}}
+/* —— 专属字母动画：压扁 → 回弹，像把自己调成合适的形状 —— */
+.word-anim .letter{opacity:0;animation:adFit .92s cubic-bezier(.2,.9,.3,1.15) forwards;}
+.word-anim .l1{animation-delay:.06s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.18s;color:var(--ink);}
+.word-anim .l3{animation-delay:.30s;color:var(--cb-3);}
+.word-anim .l4{animation-delay:.42s;color:var(--cb-2);}
+.word-anim .l5{animation-delay:.54s;color:var(--cb-accent);}
+@keyframes adFit{0%{opacity:0;transform:scaleX(.35) translateY(-9px);filter:blur(5px);}58%{opacity:1;transform:scaleX(1.16) translateY(2px);filter:blur(0);}100%{opacity:1;transform:scaleX(1) translateY(0);}}
+@media (max-width:640px){.hero-adapt svg{width:148%;bottom:2px;}}
+@media (prefers-reduced-motion:reduce){.hero-adapt *{animation:none!important;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="adapt">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="ad-band" aria-hidden="true"></div>
+    <div class="hero-adapt" aria-hidden="true">
+      <svg viewBox="0 0 900 190" preserveAspectRatio="none" role="presentation">
+        <path class="ad-env" d="M0 40H900"/>
+        <path class="ad-env" d="M0 166H900"/>
+        <path class="ad-tick" d="M300 40v-9M380 40v-14M460 40v-9M540 40v-14M620 40v-9M700 40v-14M780 40v-9M860 40v-14"/>
+        <path class="ad-tick" d="M300 166v9M380 166v14M460 166v9M540 166v14M620 166v9M700 166v14M780 166v9M860 166v14"/>
+        <circle class="ad-lamp" cx="46" cy="40" r="13"/>
+        <path class="ad-ray" d="M46 66v30M22 46l-12 9M70 46l12 9M30 22l-8-11M62 22l8-11"/>
+        <path class="ad-hill" d="M480 166q50-22 96-4t92 2"/>
+        <g class="ad-far">
+          <path d="M742 166V132M742 144l-16-8M742 152l14-7"/>
+          <path d="M812 166V140M812 150l-12-7"/>
+        </g>
+        <path class="ad-stem" d="M150 170V92"/>
+        <path class="ad-leaf a" d="M150 108Q116 100 108 76Q146 76 150 108Z"/>
+        <path class="ad-leaf b" d="M150 132Q184 122 190 98Q154 100 150 132Z"/>
+        <path class="ad-leaf c" d="M150 154Q120 150 112 128Q146 128 150 154Z"/>
+        <path class="ad-hill" d="M60 178h780" style="opacity:.14"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="adapt"><span class="letter l1">a</span><span class="letter l2">d</span><span class="letter l3">a</span><span class="letter l4">p</span><span class="letter l5">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈdæpt/ &nbsp;·&nbsp; 美 /əˈdæpt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">adapt &nbsp; 适应 · 改编 · 改写</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">apt</span>（拉丁 aptus＝合适的、接上的（ad- 向 + aptare 使适合））&nbsp;→&nbsp; "把自己接到环境上 → 适应；把作品接到新用途上 → 改编" → <b>适应</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">adapt</div><div class="p">/əˈdæpt/</div><div class="m">适应；改编</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">adaptation</div><div class="p">/ˌædæpˈteɪʃn/</div><div class="m">适应；改编本</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">adaptable</div><div class="p">/əˈdæptəbl/</div><div class="m">能适应的；可改编的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">adapter</div><div class="p">/əˈdæptə/</div><div class="m">适配器；改编者</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">adaptive</div><div class="p">/əˈdæptɪv/</div><div class="m">适应性的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">apt</div><div class="p">/æpt/</div><div class="m">恰当的；易于…的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">aptitude</div><div class="p">/ˈæptɪtjuːd/</div><div class="m">天资；才能</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">adept</div><div class="p">/əˈdept/</div><div class="m">熟练的；内行的</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">adapt</span> = 一株植物换了环境，叶片重新调整朝向，仍旧挺立。</p>
+          <p class="ic-sub">ad-(向) + apt(合适) → 把自己调到合适的位置：适应；把作品改到新用途：改编。</p>
+        </div>
+        <div class="ic-svg" aria-hidden="true">
+      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
+          <path d="M40 232H320" fill="none" stroke="var(--sc-dim)" stroke-width="2" stroke-dasharray="5 7"/>
+          <g opacity=".55">
+            <path d="M52 74l18 22M74 66l18 26M96 60l16 24" fill="none" stroke="var(--sc-dim)" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <g class="sc-pop">
+            <circle cx="294" cy="66" r="20" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3"/>
+            <path d="M294 34v-10M294 108v10M262 66h-10M336 66h10M272 44l-8-8M316 44l8-8M272 88l-8 8M316 88l8 8" fill="none" stroke="var(--sc-line)" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <g class="sc-pop" style="animation-delay:-.5s">
+            <path d="M170 232V124" fill="none" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M170 152Q204 134 214 110Q178 114 170 152Z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M170 182Q208 174 218 152Q182 154 170 182Z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M170 206Q136 202 126 180Q160 178 170 206Z" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+          <path d="M228 96Q204 82 188 92" fill="none" stroke="var(--sc-line)" stroke-width="2.2" stroke-dasharray="4 5" opacity=".7"/>
+          <path d="M188 92l-12 2 8 10z" fill="var(--sc-line)" opacity=".6"/>
+          <g class="sc-label"><rect x="32.5" y="97" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="58" y="112" text-anchor="middle">转个向</text></g><path class="sc-link" d="M84 118L150 148"/>
+          <g class="sc-label"><rect x="266.5" y="189" width="51" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="292" y="204" text-anchor="middle">照样活</text></g><path class="sc-link" d="M268 194L214 208"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">adapt to</div><div class="meaning">适应（新环境）</div></div>
+        <div class="collo"><div class="pattern">adapt sth for</div><div class="meaning">为…改编某物</div></div>
+        <div class="collo"><div class="pattern">be adapted from</div><div class="meaning">改编自…</div></div>
+        <div class="collo"><div class="pattern">adapt oneself to</div><div class="meaning">使自己适应</div></div>
+        <div class="collo"><div class="pattern">be well adapted to</div><div class="meaning">完全适应于</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2021 四级 · 阅读</div>
+          <p class="en">Children <em class="hl">adapt</em> quickly to a new school.</p>
+          <p class="cn">孩子们很快就能适应新学校。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 四级 · 翻译</div>
+          <p class="en">The novel was <em class="hl">adapt</em>ed for the screen last year.</p>
+          <p class="cn">这部小说去年被改编成了电影。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 四级 · 听力</div>
+          <p class="en">Plants <em class="hl">adapt</em> to the amount of light they receive.</p>
+          <p class="cn">植物会适应它们所获得的光量。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 考研 · 完形</div>
+          <p class="en">Species must <em class="hl">adapt</em> or they will die out.</p>
+          <p class="cn">物种必须适应环境，否则就会灭绝。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          adapt to 里的 to 是介词，后面接名词或动名词，不接动词原形。<br>
+          <span class="wrong">adapt to live here</span> → <span class="right">adapt to living here</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">易混</span>
+          adapt 是「适应、改编」，adopt 是「采纳、收养」，只差一个字母。<br>
+          <span class="wrong">adopt to the new environment</span> → <span class="right">adapt to the new environment</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">拼写</span>
+          adapt 只有一个 d，别写成 addapt；名词是 adaptation。<br>
+          <span class="wrong">addapt / adaption</span> → <span class="right">adapt / adaptation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>adapt</td><td>改变自己去适合新条件</td><td class="chant">adapt to city life</td></tr>
+          <tr><td>adjust</td><td>微调位置或数值，多指参数</td><td class="chant">adjust the volume</td></tr>
+          <tr><td>accommodate</td><td>迁就、让步，也指容纳</td><td class="chant">accommodate his needs</td></tr>
+          <tr><td>fit</td><td>尺寸正好合适</td><td class="chant">the shoes fit me</td></tr>
+          <tr><td>suit</td><td>合身、合意，适合某人</td><td class="chant">the color suits you</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：改变自己 adapt，微调参数 adjust，迁就他人 accommodate，尺寸合适 fit。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Children <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">dapt</span> quickly to a new school.</p>
+          <p class="fill-hint">提示：<b>主语复数，动词原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The novel was <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">dapt</span>ed for the screen last year.</p>
+          <p class="fill-hint">提示：<b>被动语态，填原形加 ed</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">It takes time to adapt <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">o</span> a new culture.</p>
+          <p class="fill-hint">提示：<b>adapt to 固定搭配</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She is highly <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">dapt</span>able to change.</p>
+          <p class="fill-hint">提示：<b>形容词 adaptable＝能适应的</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">His <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">dapt</span>ation to the climate took weeks.</p>
+          <p class="fill-hint">提示：<b>名词 adaptation＝适应过程</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>adapt</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="It took him a month to adapt to the new schedule."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 adapt 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 adapt / adjust / adopt</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 apt 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述植物换环境、叶片转向的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>
