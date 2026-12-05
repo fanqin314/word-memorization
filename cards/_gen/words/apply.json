@@ -1,0 +1,117 @@
+{
+  "word": "apply",
+  "ipaUK": "əˈplaɪ",
+  "ipaUS": "əˈplaɪ",
+  "pos": "v.",
+  "gloss": "申请 · 应用 · 涂抹",
+  "skin": {
+    "name": "递件握手",
+    "hero": "split",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 120,
+    "palette": {
+      "paper": "#F4F2EB", "paper2": "#E4E0D3",
+      "accent": "#35566B", "accentSoft": "#D5E3EC",
+      "c2": "#B8862F", "c2Soft": "#F0E1BE",
+      "c3": "#7A4A5B", "c3Soft": "#EBD6DE",
+      "ink": "#1A2026", "deep": "#1B2530"
+    }
+  },
+  "root": {
+    "stem": "ap-（向）+ ply（折叠、贴合，拉丁 plicare）",
+    "origin": "拉丁 applicare＝ad(向) + plicare(折叠)，本义「把东西贴上去」",
+    "sense": "贴上去 → 把材料递到某处（申请）、把方法用到事上（应用）、把药涂到皮肤上（涂抹）"
+  },
+  "family": [
+    { "pos": "v.", "w": "apply", "p": "/əˈplaɪ/", "m": "申请；应用；涂抹" },
+    { "pos": "n.", "w": "application", "p": "/ˌæplɪˈkeɪʃn/", "m": "申请；应用；涂抹" },
+    { "pos": "n.", "w": "applicant", "p": "/ˈæplɪkənt/", "m": "申请人" },
+    { "pos": "adj.", "w": "applicable", "p": "/əˈplɪkəbl/", "m": "适用的" },
+    { "pos": "n.", "w": "appliance", "p": "/əˈplaɪəns/", "m": "家用电器" },
+    { "pos": "adj.", "w": "applied", "p": "/əˈplaɪd/", "m": "应用的（applied science）" },
+    { "pos": "v.", "w": "imply", "p": "/ɪmˈplaɪ/", "m": "暗示（同源「折进去」）" },
+    { "pos": "v.", "w": "reply", "p": "/rɪˈplaɪ/", "m": "回复（折回去）" }
+  ],
+  "scene": {
+    "main": "她走进办公室，把一叠材料推过去，对方翻了两页就伸出手来握，桌上还压着另一份表格——把申请递上去：申请",
+    "sub": "ap-（向）+ ply（折叠、贴合）→ 把材料贴到对方桌上：申请、应用。",
+    "template": "apply",
+    "labels": ["递材料", "握手"]
+  },
+  "collocations": [
+    { "pattern": "apply for a job", "meaning": "申请工作" },
+    { "pattern": "apply to a company", "meaning": "向公司申请" },
+    { "pattern": "apply to", "meaning": "适用于" },
+    { "pattern": "apply sth to", "meaning": "把…涂/应用到…" },
+    { "pattern": "an application form", "meaning": "申请表" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 听力",
+      "en": "She will {{w}} for a scholarship next term.",
+      "cn": "她下学期要申请奖学金。"
+    },
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "This rule {{w}} to all students, not just freshmen.",
+      "cn": "这条规定适用于所有学生，不只是大一新生。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "You should {{w}} the cream twice a day.",
+      "cn": "这药膏你应该一天涂两次。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "They must {{w}} for permission before building.",
+      "cn": "动工前他们必须先申请许可。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "apply for 后接「想得到的东西」（职位、签证、奖学金）；apply to 后接「机构」或表示「适用于」。",
+      "wrong": "She applied to a scholarship.",
+      "right": "She applied for a scholarship."
+    },
+    {
+      "tip": "变形",
+      "text": "y 结尾，过去式和过去分词 applied（y 变 i），但现在分词 applying 保留 y。",
+      "wrong": "He applyed for two posts.",
+      "right": "He applied for two posts."
+    },
+    {
+      "tip": "搭配",
+      "text": "「把…应用到…」是 apply sth to sth，介词不能换成 on 或 in。",
+      "wrong": "Apply the rule in this case.",
+      "right": "Apply the rule to this case."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["apply", "递交申请；应用；涂抹", "apply for a visa"],
+      ["request", "提出请求，请人给", "request a day off"],
+      ["seek", "寻求（机会、帮助，较正式）", "seek advice"],
+      ["use", "使用（最通用）", "use a tool"],
+      ["employ", "采用（方法）、雇用", "employ a method"],
+      ["utilize", "正式，充分利用", "utilize resources"]
+    ],
+    "chant": "递交申请 apply，提出请求 request，寻求帮助 seek，尽量利用 utilize。"
+  },
+  "fills": [
+    { "sentence": "She has ___ for a scholarship.", "answer": "applied", "hint": "过去分词，y 变 i" },
+    { "sentence": "This rule ___ to everyone here.", "answer": "applies", "hint": "三单形式" },
+    { "sentence": "The ___ of the new method saved time.", "answer": "application", "hint": "名词：应用" },
+    { "sentence": "He is the only ___ for the post.", "answer": "applicant", "hint": "名词：申请人" },
+    { "sentence": "The rule is not ___ to part-time staff.", "answer": "applicable", "hint": "形容词：适用的" }
+  ],
+  "review": [
+    "说出 apply 的 3 个搭配",
+    "区分 apply for / apply to",
+    "默写 ply(折) 词族 8 个词",
+    "遮住释义，复述递材料握手的画面"
+  ],
+  "writeSample": "She walked in, slid the folder across the desk, and the man read two pages before holding out his hand—that is how you apply."
+}

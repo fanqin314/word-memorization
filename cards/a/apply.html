@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>apply · 申请 · 应用 · 涂抹</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   apply —— 由 _gen/build.js 生成（theme: skin:递件握手）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：递件握手 —— hero:split / font:sans / motif:waves */
+:root{
+  --paper:#F4F2EB;
+  --paper-2:#E4E0D3;
+  --cb-accent:#35566B;
+  --cb-accent-soft:#D5E3EC;
+  --cb-2:#B8862F;
+  --cb-2-soft:#F0E1BE;
+  --cb-3:#7A4A5B;
+  --cb-3-soft:#EBD6DE;
+  --ink:#1A2026;
+  --deep:#1B2530;
+  --cb-deep:#1B2530;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:120px;
+  --word-size-sm:58px;
+  --hero-bg:radial-gradient(circle,rgba(53,86,107,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F2EB 0 62%,rgba(53,86,107,0.2) 62% 100%);
+  --hero-ink:#1A2026;
+  --hero-word:#1A2026;
+  --word-shadow:#35566B;
+  --hero-pad:88px 56px 68px;
+}
+.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#35566B;transform:skewX(-12deg);z-index:1;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1A2026;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cpath d='M0 20q30-15 60 0t60 0' fill='none' stroke='%2335566B' stroke-opacity='0.16' stroke-width='2'/%3E%3C/svg%3E");background-size:120px 40px;animation:skDriftX 32s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero::before{display:none!important;}
+.apl-band{position:absolute;top:0;left:0;right:0;height:12px;z-index:3;pointer-events:none;background:linear-gradient(90deg,var(--cb-accent) 0 59%,var(--cb-3) 59% 100%);opacity:.7;}
+.hero-apply{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-apply svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.95;}
+.hero-apply .apl-sheet{fill:var(--paper);fill-opacity:.2;stroke:var(--paper);stroke-width:2.2;stroke-linejoin:round;}
+.hero-apply .apl-sheet.back{fill:var(--cb-2);fill-opacity:.3;stroke:var(--cb-2);}
+.hero-apply .apl-line{fill:none;stroke:var(--paper);stroke-width:1.5;opacity:.75;}
+.hero-apply .apl-hand{fill:var(--cb-accent);fill-opacity:.25;stroke:var(--cb-accent);stroke-width:2.4;stroke-linejoin:round;}
+.hero-apply .apl-desk{fill:none;stroke:var(--cb-accent);stroke-width:2.4;opacity:.55;}
+.hero-apply .apl-wing{fill:none;stroke:var(--cb-2);stroke-width:1.8;stroke-dasharray:6 9;opacity:.6;animation:aplFly 3.4s linear infinite;}
+.hero-apply .apl-wave{fill:none;stroke:var(--cb-accent);stroke-width:1.6;opacity:.3;animation:aplWave 6s linear infinite;}
+@keyframes aplFly{to{stroke-dashoffset:-60;}}
+@keyframes aplWave{to{stroke-dashoffset:-96;}}
+/* —— 专属字母动画：从右侧推进来，像把材料一份份递到桌上 —— */
+.word-anim .letter{opacity:0;animation:aplSlide 1s cubic-bezier(.26,1.14,.48,1) forwards;}
+.word-anim .l1{animation-delay:.02s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.10s;color:var(--ink);}
+.word-anim .l3{animation-delay:.18s;color:var(--ink);}
+.word-anim .l4{animation-delay:.26s;color:var(--cb-2);}
+.word-anim .l5{animation-delay:.36s;color:var(--cb-accent);}
+@keyframes aplSlide{0%{opacity:0;transform:translateX(56px) scaleX(1.08);}56%{opacity:.9;transform:translateX(-5px) scaleX(.985);}78%{transform:translateX(2px) scaleX(1.004);}100%{opacity:1;transform:translateX(0) scaleX(1);}}
+@media (max-width:640px){.hero-apply svg{width:158%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-apply *{animation:none!important;}.hero-apply .apl-wing,.hero-apply .apl-wave{stroke-dasharray:none;opacity:.4;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="apply">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="apl-band" aria-hidden="true"></div>
+    <div class="hero-apply" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="apl-sheet back" transform="rotate(-9 96 150)"><path d="M56 104h68v84H56z"/></g>
+        <g class="apl-sheet"><path d="M74 96h70v86H74z"/></g>
+        <g class="apl-line"><path d="M86 114h46M86 128h46M86 142h30"/></g>
+        <path class="apl-wing" d="M152 132q30-14 62 0"/>
+        <path class="apl-desk" d="M0 186H900"/>
+        <g class="apl-hand">
+          <path d="M700 158h72v12h-72z"/>
+          <path d="M772 158l26-10"/>
+        </g>
+        <path class="apl-wave" d="M0 193q45-11 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+        <g class="apl-desk" style="opacity:.2"><path d="M300 194h70M420 194h70M540 194h70M660 194h70"/></g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="apply"><span class="letter l1">a</span><span class="letter l2">p</span><span class="letter l3">p</span><span class="letter l4">l</span><span class="letter l5">y</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈplaɪ/ &nbsp;·&nbsp; 美 /əˈplaɪ/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">apply &nbsp; 申请 · 应用 · 涂抹</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">ap-（向）+ ply（折叠、贴合，拉丁 plicare）</span>（拉丁 applicare＝ad(向) + plicare(折叠)，本义「把东西贴上去」）&nbsp;→&nbsp; "贴上去 → 把材料递到某处（申请）、把方法用到事上（应用）、把药涂到皮肤上（涂抹）" → <b>申请</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">apply</div><div class="p">/əˈplaɪ/</div><div class="m">申请；应用；涂抹</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">application</div><div class="p">/ˌæplɪˈkeɪʃn/</div><div class="m">申请；应用；涂抹</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">applicant</div><div class="p">/ˈæplɪkənt/</div><div class="m">申请人</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">applicable</div><div class="p">/əˈplɪkəbl/</div><div class="m">适用的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">appliance</div><div class="p">/əˈplaɪəns/</div><div class="m">家用电器</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">applied</div><div class="p">/əˈplaɪd/</div><div class="m">应用的（applied science）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">imply</div><div class="p">/ɪmˈplaɪ/</div><div class="m">暗示（同源「折进去」）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">reply</div><div class="p">/rɪˈplaɪ/</div><div class="m">回复（折回去）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">apply</span> = 她走进办公室，把一叠材料推过去，对方翻了两页就伸出手来握，桌上还压着另一份表格——把申请递上去：申请。</p>
+          <p class="ic-sub">ap-（向）+ ply（折叠、贴合）→ 把材料贴到对方桌上：申请、应用。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/apply.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">apply for a job</div><div class="meaning">申请工作</div></div>
+        <div class="collo"><div class="pattern">apply to a company</div><div class="meaning">向公司申请</div></div>
+        <div class="collo"><div class="pattern">apply to</div><div class="meaning">适用于</div></div>
+        <div class="collo"><div class="pattern">apply sth to</div><div class="meaning">把…涂/应用到…</div></div>
+        <div class="collo"><div class="pattern">an application form</div><div class="meaning">申请表</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2020 四级 · 听力</div>
+          <p class="en">She will <em class="hl">apply</em> for a scholarship next term.</p>
+          <p class="cn">她下学期要申请奖学金。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 四级 · 阅读</div>
+          <p class="en">This rule <em class="hl">apply</em> to all students, not just freshmen.</p>
+          <p class="cn">这条规定适用于所有学生，不只是大一新生。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 六级 · 翻译</div>
+          <p class="en">You should <em class="hl">apply</em> the cream twice a day.</p>
+          <p class="cn">这药膏你应该一天涂两次。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 四级 · 完形</div>
+          <p class="en">They must <em class="hl">apply</em> for permission before building.</p>
+          <p class="cn">动工前他们必须先申请许可。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          apply for 后接「想得到的东西」（职位、签证、奖学金）；apply to 后接「机构」或表示「适用于」。<br>
+          <span class="wrong">She applied to a scholarship.</span> → <span class="right">She applied for a scholarship.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">变形</span>
+          y 结尾，过去式和过去分词 applied（y 变 i），但现在分词 applying 保留 y。<br>
+          <span class="wrong">He applyed for two posts.</span> → <span class="right">He applied for two posts.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「把…应用到…」是 apply sth to sth，介词不能换成 on 或 in。<br>
+          <span class="wrong">Apply the rule in this case.</span> → <span class="right">Apply the rule to this case.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>apply</td><td>递交申请；应用；涂抹</td><td class="chant">apply for a visa</td></tr>
+          <tr><td>request</td><td>提出请求，请人给</td><td class="chant">request a day off</td></tr>
+          <tr><td>seek</td><td>寻求（机会、帮助，较正式）</td><td class="chant">seek advice</td></tr>
+          <tr><td>use</td><td>使用（最通用）</td><td class="chant">use a tool</td></tr>
+          <tr><td>employ</td><td>采用（方法）、雇用</td><td class="chant">employ a method</td></tr>
+          <tr><td>utilize</td><td>正式，充分利用</td><td class="chant">utilize resources</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：递交申请 apply，提出请求 request，寻求帮助 seek，尽量利用 utilize。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She has <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">pplied</span> for a scholarship.</p>
+          <p class="fill-hint">提示：<b>过去分词，y 变 i</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">This rule <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">pplies</span> to everyone here.</p>
+          <p class="fill-hint">提示：<b>三单形式</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">pplication</span> of the new method saved time.</p>
+          <p class="fill-hint">提示：<b>名词：应用</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He is the only <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">pplicant</span> for the post.</p>
+          <p class="fill-hint">提示：<b>名词：申请人</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The rule is not <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">pplicable</span> to part-time staff.</p>
+          <p class="fill-hint">提示：<b>形容词：适用的</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>apply</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="She walked in, slid the folder across the desk, and the man read two pages before holding out his hand—that is how you apply."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 apply 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 apply for / apply to</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 ply(折) 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述递材料握手的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

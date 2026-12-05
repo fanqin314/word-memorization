@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>appoint · 任命 · 委派 · 约定</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   appoint —— 由 _gen/build.js 生成（theme: skin:礼桌握手）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：礼桌握手 —— hero:split / font:serif / motif:vlines */
+:root{
+  --paper:#F4F1EA;
+  --paper-2:#E4DFD2;
+  --cb-accent:#2F4A6B;
+  --cb-accent-soft:#D6E1EC;
+  --cb-2:#A8763E;
+  --cb-2-soft:#F0E0C6;
+  --cb-3:#6B3A4A;
+  --cb-3-soft:#EBD7DD;
+  --ink:#1B2028;
+  --deep:#1C2430;
+  --cb-deep:#1C2430;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(47,74,107,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F4F1EA 0 62%,rgba(47,74,107,0.2) 62% 100%);
+  --hero-ink:#1B2028;
+  --hero-word:#1B2028;
+  --word-shadow:#2F4A6B;
+  --hero-pad:88px 56px 68px;
+}
+.hero::before{content:"";position:absolute;top:-6%;bottom:-6%;left:59%;width:12px;background:#2F4A6B;transform:skewX(-12deg);z-index:1;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1B2028;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(90deg,transparent 0 54px,rgba(47,74,107,0.1) 54px 56px);animation:skDriftX 28s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero::before{display:none!important;}
+.ap-band{position:absolute;top:0;left:0;right:0;height:12px;z-index:3;pointer-events:none;background:linear-gradient(90deg,var(--cb-accent) 0 59%,var(--cb-2) 59% 100%);opacity:.75;}
+.hero-appoint{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-appoint svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.95;}
+.hero-appoint .ap-chair{fill:none;stroke:var(--paper);stroke-width:2.4;stroke-linejoin:round;opacity:.92;}
+.hero-appoint .ap-chair.seat{fill:var(--paper);fill-opacity:.18;}
+.hero-appoint .ap-pad{fill:var(--cb-2);fill-opacity:.55;stroke:var(--cb-2);stroke-width:1.6;}
+.hero-appoint .ap-man{fill:var(--cb-accent);fill-opacity:.28;stroke:var(--cb-accent);stroke-width:2.2;}
+.hero-appoint .ap-arm{fill:none;stroke:var(--cb-accent);stroke-width:2.4;stroke-linecap:round;}
+.hero-appoint .ap-dash{fill:none;stroke:var(--cb-2);stroke-width:2;stroke-dasharray:6 9;opacity:.75;animation:apLead 3.8s linear infinite;}
+.hero-appoint .ap-floor{fill:none;stroke:var(--cb-accent);stroke-width:1.4;opacity:.25;}
+.hero-appoint .ap-halo{fill:none;stroke:var(--cb-2);stroke-width:1.8;stroke-dasharray:4 8;opacity:.5;transform-box:fill-box;transform-origin:center;animation:apHalo 5.4s ease-in-out infinite;}
+@keyframes apLead{to{stroke-dashoffset:-60;}}
+@keyframes apHalo{0%,100%{transform:scale(1);opacity:.4;}50%{transform:scale(1.09);opacity:.68;}}
+/* —— 专属字母动画：字母先浮在上方，再一个一个坐定，最后一个稳稳压住 —— */
+.word-anim .letter{opacity:0;animation:apSeat 1.05s cubic-bezier(.3,1.16,.48,1) forwards;}
+.word-anim .l1{animation-delay:.02s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.11s;color:var(--ink);}
+.word-anim .l3{animation-delay:.20s;color:var(--ink);}
+.word-anim .l4{animation-delay:.29s;color:var(--cb-2);}
+.word-anim .l5{animation-delay:.38s;color:var(--ink);}
+.word-anim .l6{animation-delay:.47s;color:var(--cb-3);}
+.word-anim .l7{animation-delay:.60s;color:var(--ink);}
+@keyframes apSeat{0%{opacity:0;transform:translateY(-34px) scale(.95);}50%{opacity:.85;transform:translateY(3px) scale(1.01);}74%{transform:translateY(-1.6px) scale(1);}90%{transform:translateY(.6px);}100%{opacity:1;transform:translateY(0) scale(1);}}
+@media (max-width:640px){.hero-appoint svg{width:158%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-appoint *{animation:none!important;}.hero-appoint .ap-dash{stroke-dasharray:none;opacity:.6;}.hero-appoint .ap-halo{opacity:.55;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="appoint">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="ap-band" aria-hidden="true"></div>
+    <div class="hero-appoint" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="ap-floor" d="M0 188H900"/>
+        <g class="ap-chair">
+          <path d="M84 188v-92q0-8 8-8h40q8 0 8 8v92"/>
+          <path d="M96 188v-58h40v58"/>
+        </g>
+        <path class="ap-chair seat" d="M92 130h48v10H92z"/>
+        <path class="ap-pad" d="M100 116h32v12h-32z"/>
+        <circle class="ap-halo" cx="116" cy="108" r="26"/>
+        <g class="ap-man">
+          <circle cx="772" cy="84" r="13"/>
+          <path d="M752 188v-62q0-16 20-16t20 16v62z"/>
+        </g>
+        <path class="ap-arm" d="M744 126l-18 10"/>
+        <path class="ap-arm" d="M712 138l-14 4"/>
+        <path class="ap-dash" d="M330 158H690"/>
+        <g class="ap-floor" style="opacity:.18"><path d="M340 194h96M500 194h96M660 194h96"/></g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="appoint"><span class="letter l1">a</span><span class="letter l2">p</span><span class="letter l3">p</span><span class="letter l4">o</span><span class="letter l5">i</span><span class="letter l6">n</span><span class="letter l7">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈpɔɪnt/ &nbsp;·&nbsp; 美 /əˈpɔɪnt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">appoint &nbsp; 任命 · 委派 · 约定</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">ap-（向）+ point（点，拉丁 punctum）</span>（古法语 apointer＝a(向) + point(点)，本义「指到某一点上、把事定在某时某位」）&nbsp;→&nbsp; "把人或日期指到那个点上 → 任命、约定" → <b>任命</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">appoint</div><div class="p">/əˈpɔɪnt/</div><div class="m">任命；委派；约定</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">appointment</div><div class="p">/əˈpɔɪntmənt/</div><div class="m">任命；约会</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">reappoint</div><div class="p">/ˌriːəˈpɔɪnt/</div><div class="m">重新任命；连任</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">disappoint</div><div class="p">/ˌdɪsəˈpɔɪnt/</div><div class="m">使失望（离开那个点）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">disappointment</div><div class="p">/ˌdɪsəˈpɔɪntmənt/</div><div class="m">失望；令人失望的事</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">point</div><div class="p">/pɔɪnt/</div><div class="m">点；要点（同源）</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">punctual</div><div class="p">/ˈpʌŋktʃuəl/</div><div class="m">准时的（落在点上）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">appoint</span> = 董事会桌边，众人起身，把一位穿深色西装的人引到主位，两双手握在一起，另几位在旁边点头——点名到那个位置：任命。</p>
+          <p class="ic-sub">ap-（向）+ point（点）→ 指定到某一点上：任命、约定。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/appoint.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">appoint sb as</div><div class="meaning">任命某人为…</div></div>
+        <div class="collo"><div class="pattern">appoint a date</div><div class="meaning">约定日期</div></div>
+        <div class="collo"><div class="pattern">be appointed to</div><div class="meaning">被派到（某职位/机构）</div></div>
+        <div class="collo"><div class="pattern">an appointment with</div><div class="meaning">与…的预约</div></div>
+        <div class="collo"><div class="pattern">by appointment</div><div class="meaning">按预约</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2020 四级 · 阅读</div>
+          <p class="en">She was <em class="hl">appoint</em>ed as head of the department.</p>
+          <p class="cn">她被任命为部门负责人。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 六级 · 听力</div>
+          <p class="en">The board will <em class="hl">appoint</em> a new director next week.</p>
+          <p class="cn">董事会下周将任命一位新董事。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2019 四级 · 听力</div>
+          <p class="en">I have an <em class="hl">appoint</em>ment with the dentist at four.</p>
+          <p class="cn">我四点跟牙医有预约。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 四级 · 翻译</div>
+          <p class="en">They <em class="hl">appoint</em>ed a date for the next round of talks.</p>
+          <p class="cn">他们为下一轮会谈定了日期。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          appoint 是上级或机构「委任」；elect 是投票「选举」；name 较随意，指「指定、点名」。<br>
+          <span class="wrong">The staff appointed him by voting.</span> → <span class="right">The staff elected him by voting.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「任命某人为某职」用 appoint sb as / to be，不能说 appoint sb be。<br>
+          <span class="wrong">They appointed her be the manager.</span> → <span class="right">They appointed her as the manager.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">形近</span>
+          disappoint 是 dis-（离开）+ appoint，意思「使失望」，跟任命无关，别按字面猜。<br>
+          <span class="wrong">The result appointed everyone.</span> → <span class="right">The result disappointed everyone.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>appoint</td><td>上级或机构委任</td><td class="chant">appoint a director</td></tr>
+          <tr><td>elect</td><td>投票选举产生</td><td class="chant">elect a chairman</td></tr>
+          <tr><td>name</td><td>指定、点名（较随意）</td><td class="chant">name a successor</td></tr>
+          <tr><td>assign</td><td>分派任务给人</td><td class="chant">assign the task to her</td></tr>
+          <tr><td>nominate</td><td>提名（待确认）</td><td class="chant">nominate a candidate</td></tr>
+          <tr><td>designate</td><td>正式指定、划定</td><td class="chant">designate a zone</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：上级委任 appoint，投票选出 elect，随口指定 name，提名待定 nominate。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She was <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ppointed</span> as head of the department.</p>
+          <p class="fill-hint">提示：<b>被动语态</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">I have an <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ppointment</span> with the dentist at four.</p>
+          <p class="fill-hint">提示：<b>名词：预约</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The board will <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ppoint</span> a new director.</p>
+          <p class="fill-hint">提示：<b>动词原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The staff <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">lected</span> him by voting.</p>
+          <p class="fill-hint">提示：<b>投票选出（易混词）</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The ending <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">isappointed</span> everyone in the hall.</p>
+          <p class="fill-hint">提示：<b>使失望</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>appoint</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Everyone at the table stood up, led the man in the dark suit to the head seat and shook his hand—that is how a board appoints someone."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 appoint 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 appoint / elect / name</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 point(点) 词族 7 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述引到主位握手的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

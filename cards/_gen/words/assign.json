@@ -1,0 +1,116 @@
+{
+  "word": "assign",
+  "ipaUK": "əˈsaɪn",
+  "ipaUS": "əˈsaɪn",
+  "pos": "v.",
+  "gloss": "分配 · 指派 · 布置",
+  "skin": {
+    "name": "工地派工",
+    "hero": "dark",
+    "font": "mono",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F2EEE5", "paper2": "#E2DCCB",
+      "accent": "#B4553A", "accentSoft": "#F3DACE",
+      "c2": "#4A6B7C", "c2Soft": "#D7E3E8",
+      "c3": "#8C7A4A", "c3Soft": "#E9E2C8",
+      "ink": "#1D1A15", "deep": "#221A14"
+    }
+  },
+  "root": {
+    "stem": "as-（向）+ sign（记号，拉丁 signum）",
+    "origin": "拉丁 assignare＝ad(向) + signare(做记号)，本义「在人名下做个记号，标明归谁」",
+    "sense": "打上记号分到各人名下 → 分配、指派"
+  },
+  "family": [
+    { "pos": "v.", "w": "assign", "p": "/əˈsaɪn/", "m": "分配；指派；布置" },
+    { "pos": "n.", "w": "assignment", "p": "/əˈsaɪnmənt/", "m": "任务；作业；分配" },
+    { "pos": "v.", "w": "reassign", "p": "/ˌriːəˈsaɪn/", "m": "重新分配；改派" },
+    { "pos": "v.", "w": "design", "p": "/dɪˈzaɪn/", "m": "设计（de- 画出记号）" },
+    { "pos": "v.", "w": "resign", "p": "/rɪˈzaɪn/", "m": "辞职（re- 反向签字）" },
+    { "pos": "n.", "w": "sign", "p": "/saɪn/", "m": "记号；标志" },
+    { "pos": "n.", "w": "signature", "p": "/ˈsɪgnətʃə(r)/", "m": "签名" }
+  ],
+  "scene": {
+    "main": "工头站在梯子下，手指这边又指那边，两个工人一个去搬砖、一个去量墙，各自散开干活——分派到人头上：指派",
+    "sub": "as-（向）+ sign（记号）→ 在人名下划记号分活：分配、指派、布置。",
+    "template": "assign",
+    "labels": ["点名分活", "各干各的"]
+  },
+  "collocations": [
+    { "pattern": "assign a task to sb", "meaning": "把任务分给某人" },
+    { "pattern": "assign homework", "meaning": "布置作业" },
+    { "pattern": "assign sb to a team", "meaning": "把某人派到某组" },
+    { "pattern": "an assigned seat", "meaning": "指定座位" },
+    { "pattern": "a tough assignment", "meaning": "一项艰难的任务" }
+  ],
+  "examples": [
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "The teacher {{w}}ed each group a different topic.",
+      "cn": "老师给每个组分了一个不同的题目。"
+    },
+    {
+      "src": "2020 六级 · 听力",
+      "en": "She was {{w}}ed to the new project last month.",
+      "cn": "她上个月被派到了新项目。"
+    },
+    {
+      "src": "2019 四级 · 听力",
+      "en": "Students must hand in the {{w}}ment on Friday.",
+      "cn": "学生必须在周五交作业。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "He {{w}}s homework every Thursday.",
+      "cn": "他每周四布置作业。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "assign 分派的是「任务、工作、人」；distribute 分发的是「物品、资料」。",
+      "wrong": "The teacher assigned the test papers.",
+      "right": "The teacher distributed the test papers."
+    },
+    {
+      "tip": "搭配",
+      "text": "assign 可带双宾语：assign sb sth 或 assign sth to sb，两种都对。",
+      "wrong": "They assigned to him the task of cleaning.",
+      "right": "They assigned him the task of cleaning."
+    },
+    {
+      "tip": "形近",
+      "text": "design（设计）、resign（辞职）都由 sign 派生，重音和意思是两回事，不要混。",
+      "wrong": "He assigned from his post.",
+      "right": "He resigned from his post."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["assign", "分派任务、工作给人", "assign a task"],
+      ["allocate", "分配资源、名额（按计划）", "allocate funds"],
+      ["distribute", "分发物品、资料", "distribute handouts"],
+      ["appoint", "任命某职位", "appoint a manager"],
+      ["allot", "划出份额（较正式）", "allot a time slot"],
+      ["delegate", "把权力、任务下放", "delegate authority"]
+    ],
+    "chant": "分派任务 assign，调拨资源 allocate，分发物品 distribute，下放权力 delegate。"
+  },
+  "fills": [
+    { "sentence": "The teacher ___ each group a topic.", "answer": "assigned", "hint": "过去式" },
+    { "sentence": "She was ___ to the new project.", "answer": "assigned", "hint": "被动语态" },
+    { "sentence": "Students must hand in the ___ on Friday.", "answer": "assignment", "hint": "名词：作业" },
+    { "sentence": "The teacher ___ the test papers to the class.", "answer": "distributed", "hint": "分发物品（易混词）" },
+    { "sentence": "He ___ from his post last spring.", "answer": "resigned", "hint": "辞职（形近词）" }
+  ],
+  "review": [
+    "说出 assign 的 3 个搭配",
+    "区分 assign / allocate / distribute",
+    "默写 sign(记号) 词族 7 个词",
+    "遮住释义，复述工头指这边指那边的画面"
+  ],
+  "writeSample": "The foreman stood under the ladder, pointed left and then right, and the two workers split up—one toward the bricks, one toward the wall."
+}

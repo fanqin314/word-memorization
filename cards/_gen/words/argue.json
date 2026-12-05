@@ -1,0 +1,115 @@
+{
+  "word": "argue",
+  "ipaUK": "ˈɑːɡjuː",
+  "ipaUS": "ˈɑːrɡjuː",
+  "pos": "v.",
+  "gloss": "争论 · 主张 · 论证",
+  "skin": {
+    "name": "隔盘对峙",
+    "hero": "band",
+    "font": "condensed",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 118,
+    "palette": {
+      "paper": "#F6F1E8", "paper2": "#E6DECD",
+      "accent": "#A83E4A", "accentSoft": "#F2D8DB",
+      "c2": "#2A3038", "c2Soft": "#DCE0E4",
+      "c3": "#8A6A45", "c3Soft": "#EBDFCB",
+      "ink": "#1A1614", "deep": "#241418"
+    }
+  },
+  "root": {
+    "stem": "argu-（使清楚、证明，拉丁 arguere）",
+    "origin": "拉丁 arguere＝「使明白、证明」，古法语 arguer 引申为「争辩是非」",
+    "sense": "把道理摊开来讲清楚 → 各说各的理：争论、论证"
+  },
+  "family": [
+    { "pos": "v.", "w": "argue", "p": "/ˈɑːɡjuː/", "m": "争论；主张；论证" },
+    { "pos": "n.", "w": "argument", "p": "/ˈɑːɡjumənt/", "m": "争论；论点；理由" },
+    { "pos": "adj.", "w": "argumentative", "p": "/ˌɑːɡjuˈmentətɪv/", "m": "爱争辩的" },
+    { "pos": "adv.", "w": "arguably", "p": "/ˈɑːɡjuəbli/", "m": "可以说；大概" },
+    { "pos": "adj.", "w": "arguable", "p": "/ˈɑːɡjuəbl/", "m": "有争议的；可论证的" },
+    { "pos": "n.", "w": "argumentation", "p": "/ˌɑːɡjumənˈteɪʃn/", "m": "论证；说理" }
+  ],
+  "scene": {
+    "main": "两个孩子隔着一盘棋对坐，一个手指棋盘据理力争，一个抱臂往后一靠不肯让步——各说各的理：争论",
+    "sub": "argu-（使清楚、证明）→ 把道理摆出来争：争论、论证。",
+    "template": "argue",
+    "labels": ["指着棋盘", "抱臂不服"]
+  },
+  "collocations": [
+    { "pattern": "argue with sb", "meaning": "与某人争论" },
+    { "pattern": "argue about sth", "meaning": "为某事争吵" },
+    { "pattern": "argue that", "meaning": "主张（接从句）" },
+    { "pattern": "argue against", "meaning": "反对；论证不应…" },
+    { "pattern": "argue for", "meaning": "支持；主张应该…" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 听力",
+      "en": "They often {{w}} about money at the end of the month.",
+      "cn": "他们月底常为钱争吵。"
+    },
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "She {{w}}d that the plan was too costly.",
+      "cn": "她主张这个方案成本太高。"
+    },
+    {
+      "src": "2020 六级 · 翻译",
+      "en": "He {{w}}d with his boss and walked out.",
+      "cn": "他跟老板争了几句就摔门走了。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "There is a strong argument for change.",
+      "cn": "支持改变的理由很充分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "argue 是讲道理地争；quarrel 是情绪化吵架；debate 是正式辩论。",
+      "wrong": "The two teams argued in the hall according to the rules.",
+      "right": "The two teams debated in the hall according to the rules."
+    },
+    {
+      "tip": "搭配",
+      "text": "「为某事争论」用 argue about / over，不用 argue for（那是「主张、支持」）。",
+      "wrong": "They argued for the price all evening.",
+      "right": "They argued about the price all evening."
+    },
+    {
+      "tip": "拼写",
+      "text": "名词 argument 去掉 e（argue → argument），不是 arguement。",
+      "wrong": "That is a weak arguement.",
+      "right": "That is a weak argument."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["argue", "讲道理地争辩；主张", "argue about money"],
+      ["quarrel", "情绪化吵架", "quarrel over trifles"],
+      ["debate", "正式辩论（有规则）", "debate the motion"],
+      ["dispute", "对事实、权利有争议", "dispute the result"],
+      ["discuss", "讨论（不带火气）", "discuss the plan"],
+      ["claim", "声称（未必有据）", "claim to be first"]
+    ],
+    "chant": "说理争辩 argue，上火吵架 quarrel，正式辩论 debate，争议事实 dispute。"
+  },
+  "fills": [
+    { "sentence": "They often ___ about money.", "answer": "argue", "hint": "动词原形" },
+    { "sentence": "She ___ that the plan was too costly.", "answer": "argued", "hint": "过去式" },
+    { "sentence": "That is a weak ___ .", "answer": "argument", "hint": "名词：论点（去 e）" },
+    { "sentence": "The two sides ___ the motion for an hour.", "answer": "debated", "hint": "正式辩论（易混词）" },
+    { "sentence": "They ___ against the new rules.", "answer": "argued", "hint": "argue against：反对" }
+  ],
+  "review": [
+    "说出 argue 的 3 个搭配",
+    "区分 argue / quarrel / debate",
+    "默写 argu(使清楚) 词族 6 个词",
+    "遮住释义，复述隔棋盘对峙的画面"
+  ],
+  "writeSample": "The two children sat across a board game, one tapping the board with a finger, the other folding his arms and leaning back—that is an argument."
+}

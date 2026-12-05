@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arrange · 安排 · 整理 · 排列</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   arrange —— 由 _gen/build.js 生成（theme: skin:长桌摆位）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：长桌摆位 —— hero:paper / font:sans / motif:grid */
+:root{
+  --paper:#F7F3EA;
+  --paper-2:#E7DFCE;
+  --cb-accent:#8A6A45;
+  --cb-accent-soft:#EDE0CA;
+  --cb-2:#3E6B6B;
+  --cb-2-soft:#D8E7E5;
+  --cb-3:#B0453A;
+  --cb-3-soft:#F1D8D3;
+  --ink:#221C15;
+  --deep:#2A2016;
+  --cb-deep:#2A2016;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),#F7F3EA;
+  --hero-ink:#221C15;
+  --hero-word:#221C15;
+  --word-shadow:#8A6A45;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#8A6A45;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#221C15;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(34,28,21,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(34,28,21,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.ar-band{position:absolute;top:0;left:0;right:0;height:14px;z-index:3;pointer-events:none;border-bottom:2px solid var(--cb-accent);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 2px,transparent 2px 16px),repeating-linear-gradient(90deg,var(--cb-2) 0 2px,transparent 2px 16px);background-position:0 4px,8px 9px;background-size:100% 2px,100% 1px;opacity:.5;}
+.hero-arrange{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-arrange svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.92;}
+.hero-arrange .ar-table{fill:none;stroke:var(--cb-accent);stroke-width:2.8;opacity:.85;}
+.hero-arrange .ar-table.thin{stroke-width:1.4;opacity:.35;}
+.hero-arrange .ar-plate{fill:var(--cb-2-soft);fill-opacity:.6;stroke:var(--cb-2);stroke-width:2;}
+.hero-arrange .ar-cut{fill:none;stroke:var(--cb-accent);stroke-width:2;stroke-linecap:round;opacity:.7;}
+.hero-arrange .ar-glass{fill:var(--cb-2-soft);fill-opacity:.5;stroke:var(--cb-accent);stroke-width:1.8;}
+.hero-arrange .ar-chair{fill:none;stroke:var(--cb-3);stroke-width:2.2;stroke-linejoin:round;opacity:.6;}
+.hero-arrange .ar-vase{fill:var(--cb-accent);fill-opacity:.3;stroke:var(--cb-accent);stroke-width:1.8;transform-box:fill-box;transform-origin:50% 100%;animation:arVase 5.6s ease-in-out infinite;}
+.hero-arrange .ar-flower{fill:var(--cb-3);fill-opacity:.55;stroke:var(--cb-3);stroke-width:1.4;}
+.hero-arrange .ar-guide{fill:none;stroke:var(--cb-accent);stroke-width:1.5;stroke-dasharray:7 9;opacity:.42;animation:arGuide 4.2s linear infinite;}
+.hero-arrange .ar-tick{fill:none;stroke:var(--cb-accent);stroke-width:1.6;stroke-linecap:round;opacity:.4;}
+@keyframes arVase{0%,100%{transform:rotate(-1.2deg);}50%{transform:rotate(1.4deg);}}
+@keyframes arGuide{to{stroke-dashoffset:-64;}}
+/* —— 专属字母动画：先歪斜散乱，再逐个排齐到同一基线 —— */
+.word-anim .letter{opacity:0;animation:arLine 1.05s cubic-bezier(.32,1.12,.5,1) forwards;}
+.word-anim .l1{animation-delay:.02s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.10s;color:var(--ink);}
+.word-anim .l3{animation-delay:.18s;color:var(--cb-3);}
+.word-anim .l4{animation-delay:.26s;color:var(--ink);}
+.word-anim .l5{animation-delay:.34s;color:var(--cb-2);}
+.word-anim .l6{animation-delay:.42s;color:var(--ink);}
+.word-anim .l7{animation-delay:.50s;color:var(--cb-accent);}
+@keyframes arLine{0%{opacity:0;transform:translateY(20px) rotate(6deg);}46%{opacity:.8;transform:translateY(-4px) rotate(-1.8deg);}72%{transform:translateY(2px) rotate(.6deg);}88%{transform:translateY(-.6px) rotate(-.15deg);}100%{opacity:1;transform:translateY(0) rotate(0);}}
+@media (max-width:640px){.hero-arrange svg{width:158%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-arrange *{animation:none!important;}.hero-arrange .ar-guide{stroke-dasharray:none;opacity:.3;}.hero-arrange .ar-vase{opacity:1;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="arrange">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="ar-band" aria-hidden="true"></div>
+    <div class="hero-arrange" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="ar-table" d="M0 176H900"/>
+        <path class="ar-table thin" d="M0 186H900"/>
+        <g class="ar-chair"><path d="M20 176v-44q0-7 7-7h32"/><path d="M59 176v-20H22"/></g>
+        <g class="ar-plate"><ellipse cx="112" cy="172" rx="36" ry="9"/><ellipse cx="112" cy="167" rx="23" ry="4.5"/></g>
+        <path class="ar-cut" d="M58 158v16M53 158v7M63 158v7"/>
+        <path class="ar-cut" d="M166 156v18"/>
+        <g class="ar-glass"><path d="M196 148h17l-3 24h-11z"/></g>
+        <g class="ar-vase"><path d="M120 132h22l-4 34h-14z"/><path d="M131 132v-14"/></g>
+        <circle class="ar-flower" cx="126" cy="112" r="5"/>
+        <circle class="ar-flower" cx="136" cy="108" r="4"/>
+        <circle class="ar-flower" cx="131" cy="118" r="3.5"/>
+        <path class="ar-guide" d="M212 192H690"/>
+        <g class="ar-tick"><path d="M258 192v-7M330 192v-4M402 192v-7M474 192v-4M546 192v-7M618 192v-4"/></g>
+      <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
+        <path class="ar-table" d="M0 176H900"/>
+        <path class="ar-table thin" d="M0 186H900"/>
+        <g class="ar-chair"><path d="M20 176v-44q0-7 7-7h32"/><path d="M59 176v-20H22"/></g>
+        <g class="ar-plate"><ellipse cx="112" cy="172" rx="36" ry="9"/><ellipse cx="112" cy="167" rx="23" ry="4.5"/></g>
+        <path class="ar-cut" d="M58 158v16M53 158v7M63 158v7"/>
+        <path class="ar-cut" d="M166 156v18"/>
+        <g class="ar-glass"><path d="M196 148h17l-3 24h-11z"/></g>
+        <g class="ar-vase"><path d="M120 132h22l-4 34h-14z"/><path d="M131 132v-14"/></g>
+        <circle class="ar-flower" cx="126" cy="112" r="5"/>
+        <circle class="ar-flower" cx="136" cy="108" r="4"/>
+        <circle class="ar-flower" cx="131" cy="118" r="3.5"/>
+        <path class="ar-guide" d="M212 192H690"/>
+        <g class="ar-tick"><path d="M258 192v-7M330 192v-4M402 192v-7M474 192v-4M546 192v-7M618 192v-4"/></g>
+      </g></svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="arrange"><span class="letter l1">a</span><span class="letter l2">r</span><span class="letter l3">r</span><span class="letter l4">a</span><span class="letter l5">n</span><span class="letter l6">g</span><span class="letter l7">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈreɪndʒ/ &nbsp;·&nbsp; 美 /əˈreɪndʒ/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">arrange &nbsp; 安排 · 整理 · 排列</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">ar-（向）+ range（行列，古法语 rang）</span>（古法语 arengier＝a(向) + renc(行列、排)，本义「排成行」）&nbsp;→&nbsp; "把东西排成行、各就各位 → 安排、整理" → <b>安排</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">arrange</div><div class="p">/əˈreɪndʒ/</div><div class="m">安排；整理；排列</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">arrangement</div><div class="p">/əˈreɪndʒmənt/</div><div class="m">安排；布置；协议</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">rearrange</div><div class="p">/ˌriːəˈreɪndʒ/</div><div class="m">重新安排；重新排列</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">rearrangement</div><div class="p">/ˌriːəˈreɪndʒmənt/</div><div class="m">重新布置</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">range</div><div class="p">/reɪndʒ/</div><div class="m">范围；一系列（同源「排」）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">rank</div><div class="p">/ræŋk/</div><div class="m">等级；排（同源）</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">arranged</div><div class="p">/əˈreɪndʒd/</div><div class="m">已安排好的</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">arrange</span> = 她把餐盘、刀叉、花瓶一件件摆上长桌，摆完退后两步，歪头看两边是否齐平——把东西排到位：安排。</p>
+          <p class="ic-sub">ar-（向）+ range（行列）→ 件件排成行：安排、整理、排列。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/arrange.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">arrange a meeting</div><div class="meaning">安排会议</div></div>
+        <div class="collo"><div class="pattern">arrange for sb to do</div><div class="meaning">安排某人做某事</div></div>
+        <div class="collo"><div class="pattern">arrange the chairs</div><div class="meaning">摆放椅子</div></div>
+        <div class="collo"><div class="pattern">arrange flowers</div><div class="meaning">插花</div></div>
+        <div class="collo"><div class="pattern">by prior arrangement</div><div class="meaning">经事先约定</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2019 四级 · 听力</div>
+          <p class="en">I have <em class="hl">arrange</em>d a meeting for Friday afternoon.</p>
+          <p class="cn">我已经把会安排在周五下午了。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2018 四级 · 阅读</div>
+          <p class="en">She <em class="hl">arrange</em>d the books on the shelf by colour.</p>
+          <p class="cn">她按颜色把书架上的书排好。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 六级 · 翻译</div>
+          <p class="en">We will <em class="hl">arrange</em> for a car to pick you up.</p>
+          <p class="cn">我们会安排一辆车去接你。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 四级 · 完形</div>
+          <p class="en">The <em class="hl">arrange</em>ment was made months in advance.</p>
+          <p class="cn">这项安排是几个月前就定好的。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          arrange 侧重把次序、位置摆好；organize 侧重筹备、组织活动或人员。<br>
+          <span class="wrong">She arranged a protest march.</span> → <span class="right">She organized a protest march.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「安排某人做某事」是 arrange for sb to do，不能说 arrange sb to do。<br>
+          <span class="wrong">I arranged him to meet the manager.</span> → <span class="right">I arranged for him to meet the manager.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          「安排」的结果用名词 arrangement；arrange 本身不作名词。<br>
+          <span class="wrong">Everything is under good arrange.</span> → <span class="right">Everything is under good arrangement.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>arrange</td><td>把次序、位置摆好</td><td class="chant">arrange the seats</td></tr>
+          <tr><td>organize</td><td>筹备活动、组织人员</td><td class="chant">organize a trip</td></tr>
+          <tr><td>plan</td><td>事先设想步骤与目标</td><td class="chant">plan the budget</td></tr>
+          <tr><td>sort</td><td>按类别分拣</td><td class="chant">sort the mail</td></tr>
+          <tr><td>order</td><td>按顺序排、也可指点单</td><td class="chant">order the files</td></tr>
+          <tr><td>schedule</td><td>把事排进时间表</td><td class="chant">schedule a call</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：摆好位置 arrange，筹备组织 organize，分门别类 sort，排进日程 schedule。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">I have <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">rranged</span> a meeting for Friday.</p>
+          <p class="fill-hint">提示：<b>过去分词</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">rranged</span> the books by colour.</p>
+          <p class="fill-hint">提示：<b>过去式</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We will <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">rrange</span> for a car to pick you up.</p>
+          <p class="fill-hint">提示：<b>arrange for</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">rrangement</span> was made months in advance.</p>
+          <p class="fill-hint">提示：<b>名词：安排</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">I arranged <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">or</span> him to meet the manager.</p>
+          <p class="fill-hint">提示：<b>arrange for sb to do</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>arrange</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="She set out the plates, the forks and a vase of flowers, stepped back and tilted her head to check the line—that is how you arrange a table."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 arrange 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 arrange / organize / plan</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 range(行列) 词族 7 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述摆长桌退后看齐的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

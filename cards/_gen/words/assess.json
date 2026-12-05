@@ -1,0 +1,117 @@
+{
+  "word": "assess",
+  "ipaUK": "əˈses",
+  "ipaUS": "əˈses",
+  "pos": "v.",
+  "gloss": "评估 · 核定 · 判定",
+  "skin": {
+    "name": "检修单据",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F3F1E9", "paper2": "#E2DFD3",
+      "accent": "#3F5A6B", "accentSoft": "#D8E3E8",
+      "c2": "#B8873A", "c2Soft": "#EFE1C2",
+      "c3": "#8C4A3C", "c3Soft": "#EED8D1",
+      "ink": "#1F2429", "deep": "#20282D"
+    }
+  },
+  "root": {
+    "stem": "as-（向）+ sess（坐，拉丁 sedere）",
+    "origin": "中世纪拉丁 assessare＝assidere「坐在旁边」，指法官的助手坐在一旁核定税额",
+    "sense": "坐到一旁逐项核算 → 先看清楚再定价：评估"
+  },
+  "family": [
+    { "pos": "v.", "w": "assess", "p": "/əˈses/", "m": "评估；核定；判定" },
+    { "pos": "n.", "w": "assessment", "p": "/əˈsesmənt/", "m": "评估；估价" },
+    { "pos": "n.", "w": "assessor", "p": "/əˈsesə(r)/", "m": "评估员；核价员" },
+    { "pos": "v.", "w": "reassess", "p": "/ˌriːəˈses/", "m": "重新评估" },
+    { "pos": "n.", "w": "reassessment", "p": "/ˌriːəˈsesmənt/", "m": "重新评估" },
+    { "pos": "v.", "w": "possess", "p": "/pəˈzes/", "m": "拥有（同源：坐在上面）" },
+    { "pos": "n.", "w": "possession", "p": "/pəˈzeʃn/", "m": "所有物；拥有" },
+    { "pos": "n.", "w": "session", "p": "/ˈseʃn/", "m": "会期；一段时间（同源「坐」）" }
+  ],
+  "scene": {
+    "main": "修车师傅把车轮架起来，一圈圈拨着辐条、捏着刹车，边看边在单子上记下数字——先看清再定价：评估",
+    "sub": "as-（向）+ sess（坐）→ 坐在旁边一项项核定：评估、判定。",
+    "template": "assess",
+    "labels": ["逐项看", "记下来"]
+  },
+  "collocations": [
+    { "pattern": "assess the damage", "meaning": "评估损失" },
+    { "pattern": "assess the risk", "meaning": "评估风险" },
+    { "pattern": "assess performance", "meaning": "评估表现" },
+    { "pattern": "assess the impact", "meaning": "评估影响" },
+    { "pattern": "a formal assessment", "meaning": "正式评估" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "Experts were asked to {{w}} the damage to the bridge.",
+      "cn": "专家们被请来评估桥梁的受损情况。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "Teachers {{w}} students' progress twice a term.",
+      "cn": "老师每学期两次评估学生的进步。"
+    },
+    {
+      "src": "2020 六级 · 阅读",
+      "en": "The risk was {{w}}ed at thirty percent.",
+      "cn": "风险评估为百分之三十。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "We need a full {{w}}ment of the plan first.",
+      "cn": "我们得先对这个方案做一次全面评估。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "assess 侧重「核定程度、数值」，常带具体数字；evaluate 侧重「评好坏、判优劣」。",
+      "wrong": "They evaluated the damage at two million.",
+      "right": "They assessed the damage at two million."
+    },
+    {
+      "tip": "拼写",
+      "text": "assess 是两个 s 加两个 s（as-sess），写成 asess 是错的；名词 assessment 同理。",
+      "wrong": "We must asess the risk first.",
+      "right": "We must assess the risk first."
+    },
+    {
+      "tip": "搭配",
+      "text": "「对…的评估」用 assessment of，不用 assessment on。",
+      "wrong": "an assessment on the damage",
+      "right": "an assessment of the damage"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["assess", "核定程度、数值、损失", "assess the damage"],
+      ["evaluate", "评判好坏、优劣、效果", "evaluate the results"],
+      ["estimate", "估算，允许有误差", "estimate the cost"],
+      ["judge", "下判断，常指对人、作品", "judge by appearance"],
+      ["appraise", "专业估价，多用于房产、艺术品", "appraise the house"],
+      ["rate", "评级、打分", "rate the service"]
+    ],
+    "chant": "核定程度 assess，判好评坏 evaluate，粗算成本 estimate，专业估价 appraise。"
+  },
+  "fills": [
+    { "sentence": "Experts were asked to ___ the damage.", "answer": "assess", "hint": "动词原形：评估" },
+    { "sentence": "The risk was ___ at thirty percent.", "answer": "assessed", "hint": "过去分词" },
+    { "sentence": "We need a full ___ of the plan.", "answer": "assessment", "hint": "名词：评估" },
+    { "sentence": "The house was ___ by a professional.", "answer": "appraised", "hint": "专业估价（易混词）" },
+    { "sentence": "Do not ___ a book by its cover.", "answer": "judge", "hint": "下判断（易混词）" }
+  ],
+  "review": [
+    "说出 assess 的 3 个搭配",
+    "区分 assess / evaluate / estimate",
+    "默写 sess(坐) 词族 8 个词",
+    "遮住释义，复述师傅检车的画面"
+  ],
+  "writeSample": "The mechanic lifted the wheel, turned it spoke by spoke, squeezed the brake and wrote the numbers down—that is how you assess something."
+}

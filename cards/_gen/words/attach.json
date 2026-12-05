@@ -1,0 +1,116 @@
+{
+  "word": "attach",
+  "ipaUK": "əˈtætʃ",
+  "ipaUS": "əˈtætʃ",
+  "pos": "v.",
+  "gloss": "系上 · 附上 · 使依附",
+  "skin": {
+    "name": "扳手对孔",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F3F1E8", "paper2": "#E3DFD0",
+      "accent": "#3D6B55", "accentSoft": "#D6E7DE",
+      "c2": "#B07A32", "c2Soft": "#EFE0C2",
+      "c3": "#7A3B3B", "c3Soft": "#EBD5D5",
+      "ink": "#1C211D", "deep": "#1E2721"
+    }
+  },
+  "root": {
+    "stem": "at-（向）+ tach（钉、扣，古法语 tache「钉」）",
+    "origin": "古法语 atachier＝a(向) + tache(钉、固定物)，本义「钉上去」",
+    "sense": "钉上去、扣上去 → 使成为附属：系上、附上"
+  },
+  "family": [
+    { "pos": "v.", "w": "attach", "p": "/əˈtætʃ/", "m": "系上；附上；使依附" },
+    { "pos": "n.", "w": "attachment", "p": "/əˈtætʃmənt/", "m": "附件；依恋" },
+    { "pos": "adj.", "w": "attached", "p": "/əˈtætʃt/", "m": "附上的；依恋的" },
+    { "pos": "v.", "w": "detach", "p": "/dɪˈtætʃ/", "m": "拆下；分离" },
+    { "pos": "adj.", "w": "detached", "p": "/dɪˈtætʃt/", "m": "分离的；客观冷静的" },
+    { "pos": "n.", "w": "detachment", "p": "/dɪˈtætʃmənt/", "m": "分离；超然" },
+    { "pos": "adj.", "w": "detachable", "p": "/dɪˈtætʃəbl/", "m": "可拆卸的" }
+  ],
+  "scene": {
+    "main": "他蹲在车边，把新零件对准孔位，扳手一拧，零件就牢牢固定住了——钉上去、扣上去：系上、附上",
+    "sub": "at-（向）+ tach（钉）→ 钉在旁边成为一部分：系上、附上。",
+    "template": "attach",
+    "labels": ["对准孔", "拧紧"]
+  },
+  "collocations": [
+    { "pattern": "attach sth to", "meaning": "把…系到/附到…上" },
+    { "pattern": "attach importance to", "meaning": "重视…" },
+    { "pattern": "be attached to", "meaning": "依恋；附属于" },
+    { "pattern": "email attachment", "meaning": "邮件附件" },
+    { "pattern": "attach a file", "meaning": "附上文件" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 听力",
+      "en": "Please {{w}} your CV to the email.",
+      "cn": "请把简历附在邮件里。"
+    },
+    {
+      "src": "2019 四级 · 阅读",
+      "en": "A label was {{w}}ed to each box.",
+      "cn": "每个箱子上都系了一个标签。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "She is very {{w}}ed to her old bicycle.",
+      "cn": "她对那辆旧自行车很有感情。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "We {{w}} great importance to safety.",
+      "cn": "我们非常重视安全。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "attach 强调「使成为附属的一部分」；fasten 强调「固定牢」；tie 指用绳子「系」。",
+      "wrong": "Please attach the boat to the dock with a rope.",
+      "right": "Please tie the boat to the dock with a rope."
+    },
+    {
+      "tip": "搭配",
+      "text": "「重视…」是 attach importance to，介词只能用 to，不能用 on。",
+      "wrong": "We attach importance on safety.",
+      "right": "We attach importance to safety."
+    },
+    {
+      "tip": "反义",
+      "text": "拆下来是 detach（de- 离开）；detached 还可形容人「超然、不带感情」。",
+      "wrong": "You can attach the seat if you need more room.",
+      "right": "You can detach the seat if you need more room."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["attach", "使成为附属的一部分", "attach a file"],
+      ["fasten", "固定牢（扣、锁、拧）", "fasten the seat belt"],
+      ["tie", "用绳带系住", "tie the boat"],
+      ["connect", "连接（线路、通路）", "connect the printer"],
+      ["stick", "粘上、贴上", "stick a note on the door"],
+      ["join", "把两件接合在一起", "join the two pipes"]
+    ],
+    "chant": "成为附属 attach，固定牢靠 fasten，绳子系住 tie，线路相连 connect。"
+  },
+  "fills": [
+    { "sentence": "Please ___ your CV to the email.", "answer": "attach", "hint": "动词原形：附上" },
+    { "sentence": "A label was ___ to each box.", "answer": "attached", "hint": "被动语态" },
+    { "sentence": "She is very ___ to her old bicycle.", "answer": "attached", "hint": "be attached to" },
+    { "sentence": "We attach great importance ___ safety.", "answer": "to", "hint": "attach importance to" },
+    { "sentence": "The seat is ___ , so you can remove it.", "answer": "detachable", "hint": "形容词：可拆卸的" }
+  ],
+  "review": [
+    "说出 attach 的 3 个搭配",
+    "区分 attach / fasten / tie",
+    "默写 tach(钉) 词族 7 个词",
+    "遮住释义，复述蹲在车边拧零件的画面"
+  ],
+  "writeSample": "He crouched by the bike, lined the new part up with the holes and turned the wrench until it held—that is attaching something."
+}

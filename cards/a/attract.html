@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>attract · 吸引 · 招引 · 引起</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   attract —— 由 _gen/build.js 生成（theme: skin:阳台花蝶）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：阳台花蝶 —— hero:paper / font:rounded / motif:dots */
+:root{
+  --paper:#FBF5EC;
+  --paper-2:#EDE2D2;
+  --cb-accent:#C9603F;
+  --cb-accent-soft:#F7DCCF;
+  --cb-2:#4E7C5B;
+  --cb-2-soft:#DCEADF;
+  --cb-3:#C9A227;
+  --cb-3-soft:#F4EAC6;
+  --ink:#241C15;
+  --deep:#2A1C14;
+  --cb-deep:#2A1C14;
+  --font-display:"Trebuchet MS",Verdana,"Segoe UI",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:radial-gradient(circle,rgba(201,96,63,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5EC;
+  --hero-ink:#241C15;
+  --hero-word:#241C15;
+  --word-shadow:#C9603F;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#C9603F;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#241C15;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.02em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(36,28,21,0.13) 1.1px,transparent 1.6px);background-size:22px 22px;animation:skDrift 42s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.at-band{position:absolute;top:0;left:0;right:0;height:14px;z-index:3;pointer-events:none;border-bottom:2px solid var(--cb-accent);background:repeating-linear-gradient(90deg,var(--cb-accent) 0 10px,transparent 10px 24px,var(--cb-3) 24px 34px,transparent 34px 48px);opacity:.55;}
+.hero-attract{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-attract svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.92;}
+.hero-attract .at-stem{fill:none;stroke:var(--cb-2);stroke-width:2.4;stroke-linecap:round;opacity:.8;}
+.hero-attract .at-leaf{fill:var(--cb-2-soft);fill-opacity:.7;stroke:var(--cb-2);stroke-width:1.6;}
+.hero-attract .at-bloom{fill:var(--cb-accent);fill-opacity:.5;stroke:var(--cb-accent);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:atBloom 5s ease-in-out infinite;}
+.hero-attract .at-bud{fill:var(--cb-3);fill-opacity:.55;stroke:var(--cb-3);stroke-width:1.6;}
+.hero-attract .at-petal{fill:var(--cb-3-soft);stroke:var(--cb-3);stroke-width:1.2;opacity:.8;}
+.hero-attract .at-soil{fill:none;stroke:var(--cb-3);stroke-width:1.6;stroke-dasharray:13 11;opacity:.35;}
+.hero-attract .at-bfly{fill:var(--cb-accent);fill-opacity:.35;stroke:var(--cb-accent);stroke-width:1.8;stroke-linejoin:round;transform-box:fill-box;transform-origin:center;animation:atFly 5.4s ease-in-out infinite;}
+.hero-attract .at-bfly.b{fill:var(--cb-3);fill-opacity:.4;stroke:var(--cb-3);animation-duration:6.4s;animation-delay:-1.6s;}
+.hero-attract .at-dust{fill:var(--cb-3);opacity:.55;animation:atDust 4.2s ease-in-out infinite;}
+.hero-attract .at-path{fill:none;stroke:var(--cb-accent);stroke-width:1.4;stroke-dasharray:5 9;opacity:.4;animation:atTrail 4.6s linear infinite;}
+@keyframes atBloom{0%,100%{transform:scale(1) rotate(0);}50%{transform:scale(1.08) rotate(3deg);}}
+@keyframes atFly{0%,100%{transform:translate(0,0) rotate(0);}30%{transform:translate(-16px,-8px) rotate(-7deg);}65%{transform:translate(10px,7px) rotate(5deg);}}
+@keyframes atDust{0%,100%{opacity:.25;}50%{opacity:.8;}}
+@keyframes atTrail{to{stroke-dashoffset:-56;}}
+/* —— 专属字母动画：从外侧被吸进来，落定前略微过冲 —— */
+.word-anim .letter{opacity:0;animation:atDraw 1.1s cubic-bezier(.22,1.2,.5,1) forwards;}
+.word-anim .l1{animation-delay:.03s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:.12s;color:var(--ink);}
+.word-anim .l3{animation-delay:.21s;color:var(--ink);}
+.word-anim .l4{animation-delay:.30s;color:var(--cb-3);}
+.word-anim .l5{animation-delay:.39s;color:var(--ink);}
+.word-anim .l6{animation-delay:.48s;color:var(--cb-2);}
+.word-anim .l7{animation-delay:.57s;color:var(--ink);}
+@keyframes atDraw{0%{opacity:0;transform:translateX(-46px) rotate(-7deg) scale(.94);}52%{opacity:.82;transform:translateX(7px) rotate(2.4deg) scale(1.02);}76%{transform:translateX(-3px) rotate(-.8deg) scale(.998);}90%{transform:translateX(1px) rotate(.2deg);}100%{opacity:1;transform:translateX(0) rotate(0) scale(1);}}
+@media (max-width:640px){.hero-attract svg{width:158%;bottom:-2px;}}
+@media (prefers-reduced-motion:reduce){.hero-attract *{animation:none!important;}.hero-attract .at-path{stroke-dasharray:none;opacity:.3;}.hero-attract .at-dust{opacity:.45;}.hero-attract .at-bfly{opacity:.8;}.hero-attract .at-bloom{opacity:1;}.word-anim .letter{opacity:1;animation:none;}}
+</style>
+</head>
+
+<body data-word="attract">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="at-band" aria-hidden="true"></div>
+    <div class="hero-attract" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="at-soil" d="M0 192H900"/>
+        <path class="at-stem" d="M62 190v-56q0-18 16-28"/>
+        <path class="at-stem" d="M62 168q-16-8-20-24"/>
+        <path class="at-leaf" d="M36 146q14-10 22 2-12 10-22-2z"/>
+        <path class="at-leaf" d="M78 158q16-8 24 4-14 9-24-4z"/>
+        <g class="at-bloom"><circle cx="96" cy="92" r="14"/><circle cx="82" cy="104" r="9"/><circle cx="110" cy="104" r="9"/><circle cx="104" cy="78" r="8"/></g>
+        <circle class="at-petal" cx="96" cy="92" r="5"/>
+        <g class="at-bud"><circle cx="140" cy="128" r="7"/><circle cx="156" cy="112" r="5"/></g>
+        <path class="at-path" d="M196 108q50 24 96 4"/>
+        <g class="at-bfly"><path d="M214 72q-17-13-4-23t17 7q4-17 17-8t-4 25z"/><path d="M214 73v9"/></g>
+        <g class="at-bfly b"><path d="M300 40q-13-10-3-18t13 5q3-13 13-7t-3 20z"/><path d="M300 41v7"/></g>
+        <g class="at-bfly b" style="animation-delay:-3.1s"><path d="M372 78q-11-9-3-16t11 4q3-11 11-6t-2 17z"/></g>
+        <g class="at-dust"><circle cx="182" cy="58" r="1.8"/><circle cx="258" cy="30" r="1.5"/><circle cx="336" cy="98" r="1.6"/><circle cx="406" cy="52" r="1.3"/><circle cx="152" cy="30" r="1.2"/></g>
+      <g data-hero-mirror="1" transform="translate(900,0) scale(-1,1)" opacity=".5">
+        <path class="at-soil" d="M0 192H900"/>
+        <path class="at-stem" d="M62 190v-56q0-18 16-28"/>
+        <path class="at-stem" d="M62 168q-16-8-20-24"/>
+        <path class="at-leaf" d="M36 146q14-10 22 2-12 10-22-2z"/>
+        <path class="at-leaf" d="M78 158q16-8 24 4-14 9-24-4z"/>
+        <g class="at-bloom"><circle cx="96" cy="92" r="14"/><circle cx="82" cy="104" r="9"/><circle cx="110" cy="104" r="9"/><circle cx="104" cy="78" r="8"/></g>
+        <circle class="at-petal" cx="96" cy="92" r="5"/>
+        <g class="at-bud"><circle cx="140" cy="128" r="7"/><circle cx="156" cy="112" r="5"/></g>
+        <path class="at-path" d="M196 108q50 24 96 4"/>
+        <g class="at-bfly"><path d="M214 72q-17-13-4-23t17 7q4-17 17-8t-4 25z"/><path d="M214 73v9"/></g>
+        <g class="at-bfly b"><path d="M300 40q-13-10-3-18t13 5q3-13 13-7t-3 20z"/><path d="M300 41v7"/></g>
+        <g class="at-bfly b" style="animation-delay:-3.1s"><path d="M372 78q-11-9-3-16t11 4q3-11 11-6t-2 17z"/></g>
+        <g class="at-dust"><circle cx="182" cy="58" r="1.8"/><circle cx="258" cy="30" r="1.5"/><circle cx="336" cy="98" r="1.6"/><circle cx="406" cy="52" r="1.3"/><circle cx="152" cy="30" r="1.2"/></g>
+      </g></svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="attract"><span class="letter l1">a</span><span class="letter l2">t</span><span class="letter l3">t</span><span class="letter l4">r</span><span class="letter l5">a</span><span class="letter l6">c</span><span class="letter l7">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈtrækt/ &nbsp;·&nbsp; 美 /əˈtrækt/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">attract &nbsp; 吸引 · 招引 · 引起</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">at-（向）+ tract（拉，拉丁 trahere）</span>（拉丁 attrahere＝ad(向) + trahere(拉)，本义「往自己这边拉」）&nbsp;→&nbsp; "把东西往自己这边拉 → 被拉过去：吸引" → <b>吸引</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">attract</div><div class="p">/əˈtrækt/</div><div class="m">吸引；招引</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">attraction</div><div class="p">/əˈtrækʃn/</div><div class="m">吸引力；吸引人的事物</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">attractive</div><div class="p">/əˈtræktɪv/</div><div class="m">有吸引力的；好看的</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">attractively</div><div class="p">/əˈtræktɪvli/</div><div class="m">诱人地</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">unattractive</div><div class="p">/ˌʌnəˈtræktɪv/</div><div class="m">没有吸引力的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">distract</div><div class="p">/dɪˈstrækt/</div><div class="m">分心（dis- 拉开）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">extract</div><div class="p">/ɪkˈstrækt/</div><div class="m">抽出；提取（ex- 拉出）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">tractor</div><div class="p">/ˈtræktə(r)/</div><div class="m">拖拉机（拉东西的机器）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">attract</span> = 阳台上的花一开，蝴蝶一只接一只落下来，绕着她和花盆打转，久久不肯飞走——被拉过来：吸引。</p>
+          <p class="ic-sub">at-（向）+ tract（拉）→ 花香把蝴蝶往这边拉：吸引、引起。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/attract.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">attract attention</div><div class="meaning">引起注意</div></div>
+        <div class="collo"><div class="pattern">attract investment</div><div class="meaning">吸引投资</div></div>
+        <div class="collo"><div class="pattern">attract visitors</div><div class="meaning">吸引游客</div></div>
+        <div class="collo"><div class="pattern">be attracted to</div><div class="meaning">被…吸引</div></div>
+        <div class="collo"><div class="pattern">attract a crowd</div><div class="meaning">招来一群人</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">2018 四级 · 阅读</div>
+          <p class="en">The festival <em class="hl">attract</em>s thousands of visitors every year.</p>
+          <p class="cn">这个节日每年吸引成千上万的游客。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2021 四级 · 听力</div>
+          <p class="en">She was <em class="hl">attract</em>ed by the offer of free training.</p>
+          <p class="cn">她被免费培训的条件吸引住了。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2020 六级 · 翻译</div>
+          <p class="en">The shop front is designed to <em class="hl">attract</em> attention.</p>
+          <p class="cn">这个店面是特意设计来吸引眼球的。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">2022 四级 · 完形</div>
+          <p class="en">The idea has little <em class="hl">attract</em>ion for young people.</p>
+          <p class="cn">这个想法对年轻人没什么吸引力。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">辨析</span>
+          attract 是「把人或资金吸过来」，人作宾语；appeal to 是「对某人有吸引力」，人作 to 的宾语。<br>
+          <span class="wrong">The plan appeals investors.</span> → <span class="right">The plan appeals to investors.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「被…吸引」常用 be attracted to；attraction 后接 to 或 for。<br>
+          <span class="wrong">He was attracted by her smile at first sight.</span> → <span class="right">He was attracted to her smile at first sight.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">词性</span>
+          attractive 是形容词「有吸引力的」；attraction 是名词，也可指旅游景点。<br>
+          <span class="wrong">The city is a popular attract.</span> → <span class="right">The city is a popular attraction.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>attract</td><td>把人或物吸过来</td><td class="chant">attract tourists</td></tr>
+          <tr><td>appeal</td><td>对某人有吸引力（to）</td><td class="chant">appeal to the young</td></tr>
+          <tr><td>draw</td><td>吸引注意、人流（较口语）</td><td class="chant">draw a crowd</td></tr>
+          <tr><td>fascinate</td><td>使人着迷、挪不开眼</td><td class="chant">fascinated by stars</td></tr>
+          <tr><td>tempt</td><td>引诱去做某事</td><td class="chant">tempted to buy</td></tr>
+          <tr><td>interest</td><td>使感兴趣（程度较轻）</td><td class="chant">interest the kids</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：吸人过来 attract，对人而言 appeal，招来人流 draw，迷住不放 fascinate。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The festival <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ttracts</span> thousands of visitors.</p>
+          <p class="fill-hint">提示：<b>三单形式</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She was <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ttracted</span> to the offer of free training.</p>
+          <p class="fill-hint">提示：<b>be attracted to</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The design is meant to <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ttract</span> attention.</p>
+          <p class="fill-hint">提示：<b>动词原形</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The city is a popular tourist <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">ttraction</span> .</p>
+          <p class="fill-hint">提示：<b>名词：景点</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The plan appeals <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">o</span> young people.</p>
+          <p class="fill-hint">提示：<b>appeal to</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>attract</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The moment the flowers opened, butterflies came one after another and circled the pots—that is attraction at work."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 attract 的 3 个搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 attract / appeal to / draw</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>默写 tract(拉) 词族 8 个词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>遮住释义，复述花引蝴蝶的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

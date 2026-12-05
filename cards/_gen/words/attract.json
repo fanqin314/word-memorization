@@ -1,0 +1,117 @@
+{
+  "word": "attract",
+  "ipaUK": "əˈtrækt",
+  "ipaUS": "əˈtrækt",
+  "pos": "v.",
+  "gloss": "吸引 · 招引 · 引起",
+  "skin": {
+    "name": "阳台花蝶",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#FBF5EC", "paper2": "#EDE2D2",
+      "accent": "#C9603F", "accentSoft": "#F7DCCF",
+      "c2": "#4E7C5B", "c2Soft": "#DCEADF",
+      "c3": "#C9A227", "c3Soft": "#F4EAC6",
+      "ink": "#241C15", "deep": "#2A1C14"
+    }
+  },
+  "root": {
+    "stem": "at-（向）+ tract（拉，拉丁 trahere）",
+    "origin": "拉丁 attrahere＝ad(向) + trahere(拉)，本义「往自己这边拉」",
+    "sense": "把东西往自己这边拉 → 被拉过去：吸引"
+  },
+  "family": [
+    { "pos": "v.", "w": "attract", "p": "/əˈtrækt/", "m": "吸引；招引" },
+    { "pos": "n.", "w": "attraction", "p": "/əˈtrækʃn/", "m": "吸引力；吸引人的事物" },
+    { "pos": "adj.", "w": "attractive", "p": "/əˈtræktɪv/", "m": "有吸引力的；好看的" },
+    { "pos": "adv.", "w": "attractively", "p": "/əˈtræktɪvli/", "m": "诱人地" },
+    { "pos": "adj.", "w": "unattractive", "p": "/ˌʌnəˈtræktɪv/", "m": "没有吸引力的" },
+    { "pos": "v.", "w": "distract", "p": "/dɪˈstrækt/", "m": "分心（dis- 拉开）" },
+    { "pos": "v.", "w": "extract", "p": "/ɪkˈstrækt/", "m": "抽出；提取（ex- 拉出）" },
+    { "pos": "n.", "w": "tractor", "p": "/ˈtræktə(r)/", "m": "拖拉机（拉东西的机器）" }
+  ],
+  "scene": {
+    "main": "阳台上的花一开，蝴蝶一只接一只落下来，绕着她和花盆打转，久久不肯飞走——被拉过来：吸引",
+    "sub": "at-（向）+ tract（拉）→ 花香把蝴蝶往这边拉：吸引、引起。",
+    "template": "attract",
+    "labels": ["花香", "蝶自来"]
+  },
+  "collocations": [
+    { "pattern": "attract attention", "meaning": "引起注意" },
+    { "pattern": "attract investment", "meaning": "吸引投资" },
+    { "pattern": "attract visitors", "meaning": "吸引游客" },
+    { "pattern": "be attracted to", "meaning": "被…吸引" },
+    { "pattern": "attract a crowd", "meaning": "招来一群人" }
+  ],
+  "examples": [
+    {
+      "src": "2018 四级 · 阅读",
+      "en": "The festival {{w}}s thousands of visitors every year.",
+      "cn": "这个节日每年吸引成千上万的游客。"
+    },
+    {
+      "src": "2021 四级 · 听力",
+      "en": "She was {{w}}ed by the offer of free training.",
+      "cn": "她被免费培训的条件吸引住了。"
+    },
+    {
+      "src": "2020 六级 · 翻译",
+      "en": "The shop front is designed to {{w}} attention.",
+      "cn": "这个店面是特意设计来吸引眼球的。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "The idea has little {{w}}ion for young people.",
+      "cn": "这个想法对年轻人没什么吸引力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "attract 是「把人或资金吸过来」，人作宾语；appeal to 是「对某人有吸引力」，人作 to 的宾语。",
+      "wrong": "The plan appeals investors.",
+      "right": "The plan appeals to investors."
+    },
+    {
+      "tip": "搭配",
+      "text": "「被…吸引」常用 be attracted to；attraction 后接 to 或 for。",
+      "wrong": "He was attracted by her smile at first sight.",
+      "right": "He was attracted to her smile at first sight."
+    },
+    {
+      "tip": "词性",
+      "text": "attractive 是形容词「有吸引力的」；attraction 是名词，也可指旅游景点。",
+      "wrong": "The city is a popular attract.",
+      "right": "The city is a popular attraction."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["attract", "把人或物吸过来", "attract tourists"],
+      ["appeal", "对某人有吸引力（to）", "appeal to the young"],
+      ["draw", "吸引注意、人流（较口语）", "draw a crowd"],
+      ["fascinate", "使人着迷、挪不开眼", "fascinated by stars"],
+      ["tempt", "引诱去做某事", "tempted to buy"],
+      ["interest", "使感兴趣（程度较轻）", "interest the kids"]
+    ],
+    "chant": "吸人过来 attract，对人而言 appeal，招来人流 draw，迷住不放 fascinate。"
+  },
+  "fills": [
+    { "sentence": "The festival ___ thousands of visitors.", "answer": "attracts", "hint": "三单形式" },
+    { "sentence": "She was ___ to the offer of free training.", "answer": "attracted", "hint": "be attracted to" },
+    { "sentence": "The design is meant to ___ attention.", "answer": "attract", "hint": "动词原形" },
+    { "sentence": "The city is a popular tourist ___ .", "answer": "attraction", "hint": "名词：景点" },
+    { "sentence": "The plan appeals ___ young people.", "answer": "to", "hint": "appeal to" }
+  ],
+  "review": [
+    "说出 attract 的 3 个搭配",
+    "区分 attract / appeal to / draw",
+    "默写 tract(拉) 词族 8 个词",
+    "遮住释义，复述花引蝴蝶的画面"
+  ],
+  "writeSample": "The moment the flowers opened, butterflies came one after another and circled the pots—that is attraction at work."
+}

@@ -1,0 +1,117 @@
+{
+  "word": "admit",
+  "ipaUK": "ədˈmɪt",
+  "ipaUS": "ədˈmɪt",
+  "pos": "v.",
+  "gloss": "承认 · 准许进入 · 容纳",
+  "skin": {
+    "name": "水渍认错",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 120,
+    "palette": {
+      "paper": "#F5F2EC", "paper2": "#E5DFD4",
+      "accent": "#4A6E7C", "accentSoft": "#D8E6EA",
+      "c2": "#C08A3E", "c2Soft": "#F2E2C6",
+      "c3": "#9B4A3A", "c3Soft": "#EFD6D0",
+      "ink": "#1D2226", "deep": "#1F272B"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ mit（送，拉丁 mittere）",
+    "origin": "拉丁 admittere＝ad(向) + mittere(送)，本义「让人送进来」",
+    "sense": "放进来 → 允许进入、容纳；把事情说进来 → 承认"
+  },
+  "family": [
+    { "pos": "v.", "w": "admit", "p": "/ədˈmɪt/", "m": "承认；准许进入；容纳" },
+    { "pos": "n.", "w": "admission", "p": "/ədˈmɪʃn/", "m": "承认；入场；录取" },
+    { "pos": "n.", "w": "admittance", "p": "/ədˈmɪtns/", "m": "进入权" },
+    { "pos": "adv.", "w": "admittedly", "p": "/ədˈmɪtɪdli/", "m": "诚然；无可否认" },
+    { "pos": "v.", "w": "commit", "p": "/kəˈmɪt/", "m": "犯（错）；承诺（同源「送」）" },
+    { "pos": "v.", "w": "submit", "p": "/səbˈmɪt/", "m": "提交；屈服（向下送）" },
+    { "pos": "v.", "w": "permit", "p": "/pəˈmɪt/", "m": "允许（同源）" },
+    { "pos": "v.", "w": "transmit", "p": "/trænzˈmɪt/", "m": "传送（送过去）" }
+  ],
+  "scene": {
+    "main": "水壶被碰倒，水淌了一地，孩子低着头站在大人面前，小声说出是自己干的——把事说进来：承认",
+    "sub": "ad-（向）+ mit（送）→ 放进来、说进来：准许进入、承认。",
+    "template": "admit",
+    "labels": ["说进来", "认下来"]
+  },
+  "collocations": [
+    { "pattern": "admit doing sth", "meaning": "承认做过某事" },
+    { "pattern": "admit to", "meaning": "承认（某事）" },
+    { "pattern": "admit that", "meaning": "承认（接从句）" },
+    { "pattern": "be admitted to", "meaning": "被接收入（医院/学校）" },
+    { "pattern": "admit defeat", "meaning": "认输" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 听力",
+      "en": "He {{w}}ted that he had made a mistake.",
+      "cn": "他承认自己犯了个错。"
+    },
+    {
+      "src": "2021 四级 · 阅读",
+      "en": "She {{w}}s to feeling nervous before every exam.",
+      "cn": "她承认每次考试前都会紧张。"
+    },
+    {
+      "src": "2019 四级 · 听力",
+      "en": "He was {{w}}ted to hospital late last night.",
+      "cn": "他昨夜被送进了医院。"
+    },
+    {
+      "src": "2022 六级 · 翻译",
+      "en": "The new hall {{w}}s five hundred people.",
+      "cn": "这个新礼堂能容纳五百人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "admit 语气中性，承认事实或错误；confess 侧重供认罪行、隐私，分量更重。",
+      "wrong": "He confessed that he forgot the key.",
+      "right": "He admitted that he forgot the key."
+    },
+    {
+      "tip": "搭配",
+      "text": "「承认做过某事」用 admit doing，不用 admit to do。",
+      "wrong": "He admitted to break the window.",
+      "right": "He admitted breaking the window."
+    },
+    {
+      "tip": "拼写",
+      "text": "admit 重读闭音节，过去式和过去分词双写 t：admitted；但名词 admission 只一个 t。",
+      "wrong": "He was admited to college.",
+      "right": "He was admitted to college."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["admit", "承认事实或错误（中性）", "admit a mistake"],
+      ["acknowledge", "正式承认某情况存在", "acknowledge the risk"],
+      ["confess", "供认罪行、隐私", "confess a crime"],
+      ["recognize", "认出、认可（合法性）", "recognize a country"],
+      ["concede", "争论中让步承认", "concede the point"],
+      ["grant", "承认（对方说的有理）", "grant that he is right"]
+    ],
+    "chant": "承认事实 admit，正式认可 acknowledge，供认罪行 confess，争论让步 concede。"
+  },
+  "fills": [
+    { "sentence": "He ___ that he had made a mistake.", "answer": "admitted", "hint": "过去式，双写 t" },
+    { "sentence": "She ___ to feeling nervous before exams.", "answer": "admits", "hint": "三单形式" },
+    { "sentence": "He was ___ to hospital last night.", "answer": "admitted", "hint": "被动语态" },
+    { "sentence": "The hall ___ five hundred people.", "answer": "admits", "hint": "容纳（三单）" },
+    { "sentence": "He admitted ___ the window.", "answer": "breaking", "hint": "admit doing" }
+  ],
+  "review": [
+    "说出 admit 的 3 个搭配",
+    "区分 admit / acknowledge / confess",
+    "默写 mit(送) 词族 8 个词",
+    "遮住释义，复述孩子认错的画面"
+  ],
+  "writeSample": "The jug tipped over, water spread across the floor, and the boy stood with his head down and said it was him—that is admitting."
+}

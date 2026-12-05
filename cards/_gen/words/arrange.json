@@ -1,0 +1,116 @@
+{
+  "word": "arrange",
+  "ipaUK": "əˈreɪndʒ",
+  "ipaUS": "əˈreɪndʒ",
+  "pos": "v.",
+  "gloss": "安排 · 整理 · 排列",
+  "skin": {
+    "name": "长桌摆位",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F3EA", "paper2": "#E7DFCE",
+      "accent": "#8A6A45", "accentSoft": "#EDE0CA",
+      "c2": "#3E6B6B", "c2Soft": "#D8E7E5",
+      "c3": "#B0453A", "c3Soft": "#F1D8D3",
+      "ink": "#221C15", "deep": "#2A2016"
+    }
+  },
+  "root": {
+    "stem": "ar-（向）+ range（行列，古法语 rang）",
+    "origin": "古法语 arengier＝a(向) + renc(行列、排)，本义「排成行」",
+    "sense": "把东西排成行、各就各位 → 安排、整理"
+  },
+  "family": [
+    { "pos": "v.", "w": "arrange", "p": "/əˈreɪndʒ/", "m": "安排；整理；排列" },
+    { "pos": "n.", "w": "arrangement", "p": "/əˈreɪndʒmənt/", "m": "安排；布置；协议" },
+    { "pos": "v.", "w": "rearrange", "p": "/ˌriːəˈreɪndʒ/", "m": "重新安排；重新排列" },
+    { "pos": "n.", "w": "rearrangement", "p": "/ˌriːəˈreɪndʒmənt/", "m": "重新布置" },
+    { "pos": "n.", "w": "range", "p": "/reɪndʒ/", "m": "范围；一系列（同源「排」）" },
+    { "pos": "n.", "w": "rank", "p": "/ræŋk/", "m": "等级；排（同源）" },
+    { "pos": "adj.", "w": "arranged", "p": "/əˈreɪndʒd/", "m": "已安排好的" }
+  ],
+  "scene": {
+    "main": "她把餐盘、刀叉、花瓶一件件摆上长桌，摆完退后两步，歪头看两边是否齐平——把东西排到位：安排",
+    "sub": "ar-（向）+ range（行列）→ 件件排成行：安排、整理、排列。",
+    "template": "arrange",
+    "labels": ["排成行", "看齐平"]
+  },
+  "collocations": [
+    { "pattern": "arrange a meeting", "meaning": "安排会议" },
+    { "pattern": "arrange for sb to do", "meaning": "安排某人做某事" },
+    { "pattern": "arrange the chairs", "meaning": "摆放椅子" },
+    { "pattern": "arrange flowers", "meaning": "插花" },
+    { "pattern": "by prior arrangement", "meaning": "经事先约定" }
+  ],
+  "examples": [
+    {
+      "src": "2019 四级 · 听力",
+      "en": "I have {{w}}d a meeting for Friday afternoon.",
+      "cn": "我已经把会安排在周五下午了。"
+    },
+    {
+      "src": "2018 四级 · 阅读",
+      "en": "She {{w}}d the books on the shelf by colour.",
+      "cn": "她按颜色把书架上的书排好。"
+    },
+    {
+      "src": "2021 六级 · 翻译",
+      "en": "We will {{w}} for a car to pick you up.",
+      "cn": "我们会安排一辆车去接你。"
+    },
+    {
+      "src": "2020 四级 · 完形",
+      "en": "The {{w}}ment was made months in advance.",
+      "cn": "这项安排是几个月前就定好的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "arrange 侧重把次序、位置摆好；organize 侧重筹备、组织活动或人员。",
+      "wrong": "She arranged a protest march.",
+      "right": "She organized a protest march."
+    },
+    {
+      "tip": "搭配",
+      "text": "「安排某人做某事」是 arrange for sb to do，不能说 arrange sb to do。",
+      "wrong": "I arranged him to meet the manager.",
+      "right": "I arranged for him to meet the manager."
+    },
+    {
+      "tip": "词性",
+      "text": "「安排」的结果用名词 arrangement；arrange 本身不作名词。",
+      "wrong": "Everything is under good arrange.",
+      "right": "Everything is under good arrangement."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["arrange", "把次序、位置摆好", "arrange the seats"],
+      ["organize", "筹备活动、组织人员", "organize a trip"],
+      ["plan", "事先设想步骤与目标", "plan the budget"],
+      ["sort", "按类别分拣", "sort the mail"],
+      ["order", "按顺序排、也可指点单", "order the files"],
+      ["schedule", "把事排进时间表", "schedule a call"]
+    ],
+    "chant": "摆好位置 arrange，筹备组织 organize，分门别类 sort，排进日程 schedule。"
+  },
+  "fills": [
+    { "sentence": "I have ___ a meeting for Friday.", "answer": "arranged", "hint": "过去分词" },
+    { "sentence": "She ___ the books by colour.", "answer": "arranged", "hint": "过去式" },
+    { "sentence": "We will ___ for a car to pick you up.", "answer": "arrange", "hint": "arrange for" },
+    { "sentence": "The ___ was made months in advance.", "answer": "arrangement", "hint": "名词：安排" },
+    { "sentence": "I arranged ___ him to meet the manager.", "answer": "for", "hint": "arrange for sb to do" }
+  ],
+  "review": [
+    "说出 arrange 的 3 个搭配",
+    "区分 arrange / organize / plan",
+    "默写 range(行列) 词族 7 个词",
+    "遮住释义，复述摆长桌退后看齐的画面"
+  ],
+  "writeSample": "She set out the plates, the forks and a vase of flowers, stepped back and tilted her head to check the line—that is how you arrange a table."
+}

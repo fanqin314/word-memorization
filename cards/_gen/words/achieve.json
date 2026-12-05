@@ -1,0 +1,116 @@
+{
+  "word": "achieve",
+  "ipaUK": "əˈtʃiːv",
+  "ipaUS": "əˈtʃiːv",
+  "pos": "v.",
+  "gloss": "达成 · 实现 · 取得",
+  "skin": {
+    "name": "登顶日出",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "rays",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F2EEE4", "paper2": "#E3DAC8",
+      "accent": "#C2762C", "accentSoft": "#F2DFC4",
+      "c2": "#3B6B78", "c2Soft": "#D5E3E7",
+      "c3": "#7A6A48", "c3Soft": "#E7E0CC",
+      "ink": "#1E1A14", "deep": "#241A10"
+    }
+  },
+  "root": {
+    "stem": "a-（向）+ chieve（头、顶端，拉丁 caput）",
+    "origin": "古法语 achever＝a(向) + chief(头)，本义「把事做到头、收尾」",
+    "sense": "一路走到顶端 → 把事情做到头：达成、实现"
+  },
+  "family": [
+    { "pos": "v.", "w": "achieve", "p": "/əˈtʃiːv/", "m": "达成；实现；取得" },
+    { "pos": "n.", "w": "achievement", "p": "/əˈtʃiːvmənt/", "m": "成就；达成" },
+    { "pos": "adj.", "w": "achievable", "p": "/əˈtʃiːvəbl/", "m": "可实现的" },
+    { "pos": "n.", "w": "achiever", "p": "/əˈtʃiːvə(r)/", "m": "成功者；有成就的人" },
+    { "pos": "v.", "w": "underachieve", "p": "/ˌʌndərəˈtʃiːv/", "m": "未发挥出应有水平" },
+    { "pos": "n.", "w": "chief", "p": "/tʃiːf/", "m": "首领；主要的（同源「头」）" },
+    { "pos": "adv.", "w": "chiefly", "p": "/ˈtʃiːfli/", "m": "主要地" }
+  ],
+  "scene": {
+    "main": "他攀上最后一块岩脊，双臂举过头顶，脚下云海翻涌、太阳刚好跳出来——把目标一路走到头：达成",
+    "sub": "a-（向）+ chief（头、顶端）→ 走到顶端即完成：达成、实现。",
+    "template": "achieve",
+    "labels": ["登顶", "做到头"]
+  },
+  "collocations": [
+    { "pattern": "achieve a goal", "meaning": "达成目标" },
+    { "pattern": "achieve success", "meaning": "取得成功" },
+    { "pattern": "achieve a balance", "meaning": "取得平衡" },
+    { "pattern": "achieve results", "meaning": "取得成效" },
+    { "pattern": "a major achievement", "meaning": "一项重大成就" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "She {{w}}d her goal after years of training.",
+      "cn": "多年训练之后，她实现了自己的目标。"
+    },
+    {
+      "src": "2019 四级 · 听力",
+      "en": "The team {{w}}d a twenty percent cut in costs.",
+      "cn": "这个团队把成本降低了百分之二十。"
+    },
+    {
+      "src": "2021 六级 · 写作",
+      "en": "Nothing great is {{w}}d without patience.",
+      "cn": "没有耐心，就成不了大事。"
+    },
+    {
+      "src": "2022 四级 · 完形",
+      "en": "Winning the prize was her greatest {{w}}ment.",
+      "cn": "获得这个奖是她最大的成就。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "achieve 的对象是目标、成绩、结果；attain 更正式，多指达到某水平、状态或年龄。",
+      "wrong": "She attained the top score in the class.",
+      "right": "She achieved the top score in the class."
+    },
+    {
+      "tip": "辨析",
+      "text": "achieve 侧重「达成目标」，accomplish 侧重「把一件事做完、完成工作量」。",
+      "wrong": "We achieved the whole task by noon.",
+      "right": "We accomplished the whole task by noon."
+    },
+    {
+      "tip": "搭配",
+      "text": "achieve 后面直接跟名词，不加 to；说「取得某结果」用 a reduction / a rise 这类名词化形式。",
+      "wrong": "They achieved to reduce costs.",
+      "right": "They achieved a reduction in costs."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["achieve", "靠努力达成目标、成绩", "achieve success"],
+      ["attain", "正式，达到某水平、状态", "attain a high level"],
+      ["accomplish", "完成一项任务或工作量", "accomplish the task"],
+      ["fulfil", "实现承诺、抱负、条件", "fulfil a promise"],
+      ["reach", "到达某地、某数量、某阶段", "reach an agreement"],
+      ["realize", "实现计划、潜力；也指意识到", "realize one's potential"]
+    ],
+    "chant": "努力达标 achieve，正式达到 attain，干完任务 accomplish，兑现承诺 fulfil。"
+  },
+  "fills": [
+    { "sentence": "She ___ her goal after years of training.", "answer": "achieved", "hint": "过去式：达成" },
+    { "sentence": "Winning the prize was a great ___ .", "answer": "achievement", "hint": "名词：成就" },
+    { "sentence": "The plan is easily ___ within a month.", "answer": "achievable", "hint": "形容词：可实现的" },
+    { "sentence": "The team ___ a twenty percent cut in costs.", "answer": "achieved", "hint": "过去式" },
+    { "sentence": "He is a high ___ who never gives up.", "answer": "achiever", "hint": "名词：成功者" }
+  ],
+  "review": [
+    "说出 achieve 的 3 个搭配",
+    "区分 achieve / attain / accomplish",
+    "默写 a- 或 chief 词族 7 个词",
+    "遮住释义，复述登顶举双臂的画面"
+  ],
+  "writeSample": "He reached the last ridge, raised both arms above his head, and watched the sun break over the clouds—that is what it means to achieve a goal."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "appoint",
+  "ipaUK": "əˈpɔɪnt",
+  "ipaUS": "əˈpɔɪnt",
+  "pos": "v.",
+  "gloss": "任命 · 委派 · 约定",
+  "skin": {
+    "name": "礼桌握手",
+    "hero": "split",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F4F1EA", "paper2": "#E4DFD2",
+      "accent": "#2F4A6B", "accentSoft": "#D6E1EC",
+      "c2": "#A8763E", "c2Soft": "#F0E0C6",
+      "c3": "#6B3A4A", "c3Soft": "#EBD7DD",
+      "ink": "#1B2028", "deep": "#1C2430"
+    }
+  },
+  "root": {
+    "stem": "ap-（向）+ point（点，拉丁 punctum）",
+    "origin": "古法语 apointer＝a(向) + point(点)，本义「指到某一点上、把事定在某时某位」",
+    "sense": "把人或日期指到那个点上 → 任命、约定"
+  },
+  "family": [
+    { "pos": "v.", "w": "appoint", "p": "/əˈpɔɪnt/", "m": "任命；委派；约定" },
+    { "pos": "n.", "w": "appointment", "p": "/əˈpɔɪntmənt/", "m": "任命；约会" },
+    { "pos": "v.", "w": "reappoint", "p": "/ˌriːəˈpɔɪnt/", "m": "重新任命；连任" },
+    { "pos": "v.", "w": "disappoint", "p": "/ˌdɪsəˈpɔɪnt/", "m": "使失望（离开那个点）" },
+    { "pos": "n.", "w": "disappointment", "p": "/ˌdɪsəˈpɔɪntmənt/", "m": "失望；令人失望的事" },
+    { "pos": "n.", "w": "point", "p": "/pɔɪnt/", "m": "点；要点（同源）" },
+    { "pos": "adj.", "w": "punctual", "p": "/ˈpʌŋktʃuəl/", "m": "准时的（落在点上）" }
+  ],
+  "scene": {
+    "main": "董事会桌边，众人起身，把一位穿深色西装的人引到主位，两双手握在一起，另几位在旁边点头——点名到那个位置：任命",
+    "sub": "ap-（向）+ point（点）→ 指定到某一点上：任命、约定。",
+    "template": "appoint",
+    "labels": ["点名", "坐主位"]
+  },
+  "collocations": [
+    { "pattern": "appoint sb as", "meaning": "任命某人为…" },
+    { "pattern": "appoint a date", "meaning": "约定日期" },
+    { "pattern": "be appointed to", "meaning": "被派到（某职位/机构）" },
+    { "pattern": "an appointment with", "meaning": "与…的预约" },
+    { "pattern": "by appointment", "meaning": "按预约" }
+  ],
+  "examples": [
+    {
+      "src": "2020 四级 · 阅读",
+      "en": "She was {{w}}ed as head of the department.",
+      "cn": "她被任命为部门负责人。"
+    },
+    {
+      "src": "2021 六级 · 听力",
+      "en": "The board will {{w}} a new director next week.",
+      "cn": "董事会下周将任命一位新董事。"
+    },
+    {
+      "src": "2019 四级 · 听力",
+      "en": "I have an {{w}}ment with the dentist at four.",
+      "cn": "我四点跟牙医有预约。"
+    },
+    {
+      "src": "2022 四级 · 翻译",
+      "en": "They {{w}}ed a date for the next round of talks.",
+      "cn": "他们为下一轮会谈定了日期。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "appoint 是上级或机构「委任」；elect 是投票「选举」；name 较随意，指「指定、点名」。",
+      "wrong": "The staff appointed him by voting.",
+      "right": "The staff elected him by voting."
+    },
+    {
+      "tip": "搭配",
+      "text": "「任命某人为某职」用 appoint sb as / to be，不能说 appoint sb be。",
+      "wrong": "They appointed her be the manager.",
+      "right": "They appointed her as the manager."
+    },
+    {
+      "tip": "形近",
+      "text": "disappoint 是 dis-（离开）+ appoint，意思「使失望」，跟任命无关，别按字面猜。",
+      "wrong": "The result appointed everyone.",
+      "right": "The result disappointed everyone."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["appoint", "上级或机构委任", "appoint a director"],
+      ["elect", "投票选举产生", "elect a chairman"],
+      ["name", "指定、点名（较随意）", "name a successor"],
+      ["assign", "分派任务给人", "assign the task to her"],
+      ["nominate", "提名（待确认）", "nominate a candidate"],
+      ["designate", "正式指定、划定", "designate a zone"]
+    ],
+    "chant": "上级委任 appoint，投票选出 elect，随口指定 name，提名待定 nominate。"
+  },
+  "fills": [
+    { "sentence": "She was ___ as head of the department.", "answer": "appointed", "hint": "被动语态" },
+    { "sentence": "I have an ___ with the dentist at four.", "answer": "appointment", "hint": "名词：预约" },
+    { "sentence": "The board will ___ a new director.", "answer": "appoint", "hint": "动词原形" },
+    { "sentence": "The staff ___ him by voting.", "answer": "elected", "hint": "投票选出（易混词）" },
+    { "sentence": "The ending ___ everyone in the hall.", "answer": "disappointed", "hint": "使失望" }
+  ],
+  "review": [
+    "说出 appoint 的 3 个搭配",
+    "区分 appoint / elect / name",
+    "默写 point(点) 词族 7 个词",
+    "遮住释义，复述引到主位握手的画面"
+  ],
+  "writeSample": "Everyone at the table stood up, led the man in the dark suit to the head seat and shook his hand—that is how a board appoints someone."
+}

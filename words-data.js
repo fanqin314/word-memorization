@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 18:46:48",
+    "generated":  "2026-12-05 19:46:38",
     "words":  [
                   {
                       "word":  "abandon",
@@ -315,6 +315,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "achieve",
+                      "gloss":  "达成 · 实现 · 取得",
+                      "ipa":  "/əˈtʃiːv/",
+                      "pos":  "v.",
+                      "file":  "cards/a/achieve.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "a-（向）+ chieve（头、顶端，拉丁 caput）（古法语 achever＝a(向) + chief(头)，本义「把事做到头、收尾」） → \"一路走到顶端 → 把事情做到头：达成、实现\" → 达成",
+                      "scene":  "achieve = 他攀上最后一块岩脊，双臂举过头顶，脚下云海翻涌、太阳刚好跳出来——把目标一路走到头：达成。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her goal after years of training.",
+                                    "a":  "chieved",
+                                    "h":  "过去式：达成"
+                                },
+                                {
+                                    "q":  "Winning the prize was a great \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "chievement",
+                                    "h":  "名词：成就"
+                                },
+                                {
+                                    "q":  "The plan is easily \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e within a month.",
+                                    "a":  "chievable",
+                                    "h":  "形容词：可实现的"
+                                },
+                                {
+                                    "q":  "The team \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a twenty percent cut in costs.",
+                                    "a":  "chieved",
+                                    "h":  "过去式"
+                                },
+                                {
+                                    "q":  "He is a high \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e who never gives up.",
+                                    "a":  "chiever",
+                                    "h":  "名词：成功者"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "adapt",
                       "gloss":  "适应 · 改编 · 改写",
                       "ipa":  "/əˈdæpt/",
@@ -350,6 +389,45 @@ window.WORDS_DATA = {
                                     "q":  "His \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eation to the climate took weeks.",
                                     "a":  "dapt",
                                     "h":  "名词 adaptation＝适应过程"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "admit",
+                      "gloss":  "承认 · 准许进入 · 容纳",
+                      "ipa":  "/ədˈmɪt/",
+                      "pos":  "v.",
+                      "file":  "cards/a/admit.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ad-（向）+ mit（送，拉丁 mittere）（拉丁 admittere＝ad(向) + mittere(送)，本义「让人送进来」） → \"放进来 → 允许进入、容纳；把事情说进来 → 承认\" → 承认",
+                      "scene":  "admit = 水壶被碰倒，水淌了一地，孩子低着头站在大人面前，小声说出是自己干的——把事说进来：承认。",
+                      "q":  [
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that he had made a mistake.",
+                                    "a":  "dmitted",
+                                    "h":  "过去式，双写 t"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to feeling nervous before exams.",
+                                    "a":  "dmits",
+                                    "h":  "三单形式"
+                                },
+                                {
+                                    "q":  "He was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to hospital last night.",
+                                    "a":  "dmitted",
+                                    "h":  "被动语态"
+                                },
+                                {
+                                    "q":  "The hall \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e five hundred people.",
+                                    "a":  "dmits",
+                                    "h":  "容纳（三单）"
+                                },
+                                {
+                                    "q":  "He admitted \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the window.",
+                                    "a":  "reaking",
+                                    "h":  "admit doing"
                                 }
                             ]
                   },
@@ -584,6 +662,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "apply",
+                      "gloss":  "申请 · 应用 · 涂抹",
+                      "ipa":  "/əˈplaɪ/",
+                      "pos":  "v.",
+                      "file":  "cards/a/apply.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ap-（向）+ ply（折叠、贴合，拉丁 plicare）（拉丁 applicare＝ad(向) + plicare(折叠)，本义「把东西贴上去」） → \"贴上去 → 把材料递到某处（申请）、把方法用到事上（应用）、把药涂到皮肤上（涂抹）\" → 申请",
+                      "scene":  "apply = 她走进办公室，把一叠材料推过去，对方翻了两页就伸出手来握，桌上还压着另一份表格——把申请递上去：申请。",
+                      "q":  [
+                                {
+                                    "q":  "She has \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a scholarship.",
+                                    "a":  "pplied",
+                                    "h":  "过去分词，y 变 i"
+                                },
+                                {
+                                    "q":  "This rule \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to everyone here.",
+                                    "a":  "pplies",
+                                    "h":  "三单形式"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the new method saved time.",
+                                    "a":  "pplication",
+                                    "h":  "名词：应用"
+                                },
+                                {
+                                    "q":  "He is the only \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the post.",
+                                    "a":  "pplicant",
+                                    "h":  "名词：申请人"
+                                },
+                                {
+                                    "q":  "The rule is not \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to part-time staff.",
+                                    "a":  "pplicable",
+                                    "h":  "形容词：适用的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "appoint",
+                      "gloss":  "任命 · 委派 · 约定",
+                      "ipa":  "/əˈpɔɪnt/",
+                      "pos":  "v.",
+                      "file":  "cards/a/appoint.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ap-（向）+ point（点，拉丁 punctum）（古法语 apointer＝a(向) + point(点)，本义「指到某一点上、把事定在某时某位」） → \"把人或日期指到那个点上 → 任命、约定\" → 任命",
+                      "scene":  "appoint = 董事会桌边，众人起身，把一位穿深色西装的人引到主位，两双手握在一起，另几位在旁边点头——点名到那个位置：任命。",
+                      "q":  [
+                                {
+                                    "q":  "She was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as head of the department.",
+                                    "a":  "ppointed",
+                                    "h":  "被动语态"
+                                },
+                                {
+                                    "q":  "I have an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with the dentist at four.",
+                                    "a":  "ppointment",
+                                    "h":  "名词：预约"
+                                },
+                                {
+                                    "q":  "The board will \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a new director.",
+                                    "a":  "ppoint",
+                                    "h":  "动词原形"
+                                },
+                                {
+                                    "q":  "The staff \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e him by voting.",
+                                    "a":  "lected",
+                                    "h":  "投票选出（易混词）"
+                                },
+                                {
+                                    "q":  "The ending \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e everyone in the hall.",
+                                    "a":  "isappointed",
+                                    "h":  "使失望"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "approach",
                       "gloss":  "接近 · 方法 · 途径",
                       "ipa":  "/əˈprəʊtʃ/",
@@ -662,6 +818,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "argue",
+                      "gloss":  "争论 · 主张 · 论证",
+                      "ipa":  "/ˈɑːɡjuː/",
+                      "pos":  "v.",
+                      "file":  "cards/a/argue.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "argu-（使清楚、证明，拉丁 arguere）（拉丁 arguere＝「使明白、证明」，古法语 arguer 引申为「争辩是非」） → \"把道理摊开来讲清楚 → 各说各的理：争论、论证\" → 争论",
+                      "scene":  "argue = 两个孩子隔着一盘棋对坐，一个手指棋盘据理力争，一个抱臂往后一靠不肯让步——各说各的理：争论。",
+                      "q":  [
+                                {
+                                    "q":  "They often \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about money.",
+                                    "a":  "rgue",
+                                    "h":  "动词原形"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that the plan was too costly.",
+                                    "a":  "rgued",
+                                    "h":  "过去式"
+                                },
+                                {
+                                    "q":  "That is a weak \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "rgument",
+                                    "h":  "名词：论点（去 e）"
+                                },
+                                {
+                                    "q":  "The two sides \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the motion for an hour.",
+                                    "a":  "ebated",
+                                    "h":  "正式辩论（易混词）"
+                                },
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e against the new rules.",
+                                    "a":  "rgued",
+                                    "h":  "argue against：反对"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "arrange",
+                      "gloss":  "安排 · 整理 · 排列",
+                      "ipa":  "/əˈreɪndʒ/",
+                      "pos":  "v.",
+                      "file":  "cards/a/arrange.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ar-（向）+ range（行列，古法语 rang）（古法语 arengier＝a(向) + renc(行列、排)，本义「排成行」） → \"把东西排成行、各就各位 → 安排、整理\" → 安排",
+                      "scene":  "arrange = 她把餐盘、刀叉、花瓶一件件摆上长桌，摆完退后两步，歪头看两边是否齐平——把东西排到位：安排。",
+                      "q":  [
+                                {
+                                    "q":  "I have \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a meeting for Friday.",
+                                    "a":  "rranged",
+                                    "h":  "过去分词"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the books by colour.",
+                                    "a":  "rranged",
+                                    "h":  "过去式"
+                                },
+                                {
+                                    "q":  "We will \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a car to pick you up.",
+                                    "a":  "rrange",
+                                    "h":  "arrange for"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was made months in advance.",
+                                    "a":  "rrangement",
+                                    "h":  "名词：安排"
+                                },
+                                {
+                                    "q":  "I arranged \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e him to meet the manager.",
+                                    "a":  "or",
+                                    "h":  "arrange for sb to do"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "assemble",
                       "gloss":  "集合 · 组装 · 装配",
                       "ipa":  "/əˈsembl/",
@@ -697,6 +931,84 @@ window.WORDS_DATA = {
                                     "q":  "An \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e turns source code into machine code.",
                                     "a":  "ssembler",
                                     "h":  "汇编程序"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "assess",
+                      "gloss":  "评估 · 核定 · 判定",
+                      "ipa":  "/əˈses/",
+                      "pos":  "v.",
+                      "file":  "cards/a/assess.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "as-（向）+ sess（坐，拉丁 sedere）（中世纪拉丁 assessare＝assidere「坐在旁边」，指法官的助手坐在一旁核定税额） → \"坐到一旁逐项核算 → 先看清楚再定价：评估\" → 评估",
+                      "scene":  "assess = 修车师傅把车轮架起来，一圈圈拨着辐条、捏着刹车，边看边在单子上记下数字——先看清再定价：评估。",
+                      "q":  [
+                                {
+                                    "q":  "Experts were asked to \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the damage.",
+                                    "a":  "ssess",
+                                    "h":  "动词原形：评估"
+                                },
+                                {
+                                    "q":  "The risk was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at thirty percent.",
+                                    "a":  "ssessed",
+                                    "h":  "过去分词"
+                                },
+                                {
+                                    "q":  "We need a full \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the plan.",
+                                    "a":  "ssessment",
+                                    "h":  "名词：评估"
+                                },
+                                {
+                                    "q":  "The house was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by a professional.",
+                                    "a":  "ppraised",
+                                    "h":  "专业估价（易混词）"
+                                },
+                                {
+                                    "q":  "Do not \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a book by its cover.",
+                                    "a":  "udge",
+                                    "h":  "下判断（易混词）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "assign",
+                      "gloss":  "分配 · 指派 · 布置",
+                      "ipa":  "/əˈsaɪn/",
+                      "pos":  "v.",
+                      "file":  "cards/a/assign.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "as-（向）+ sign（记号，拉丁 signum）（拉丁 assignare＝ad(向) + signare(做记号)，本义「在人名下做个记号，标明归谁」） → \"打上记号分到各人名下 → 分配、指派\" → 分配",
+                      "scene":  "assign = 工头站在梯子下，手指这边又指那边，两个工人一个去搬砖、一个去量墙，各自散开干活——分派到人头上：指派。",
+                      "q":  [
+                                {
+                                    "q":  "The teacher \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e each group a topic.",
+                                    "a":  "ssigned",
+                                    "h":  "过去式"
+                                },
+                                {
+                                    "q":  "She was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the new project.",
+                                    "a":  "ssigned",
+                                    "h":  "被动语态"
+                                },
+                                {
+                                    "q":  "Students must hand in the \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on Friday.",
+                                    "a":  "ssignment",
+                                    "h":  "名词：作业"
+                                },
+                                {
+                                    "q":  "The teacher \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the test papers to the class.",
+                                    "a":  "istributed",
+                                    "h":  "分发物品（易混词）"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from his post last spring.",
+                                    "a":  "esigned",
+                                    "h":  "辞职（形近词）"
                                 }
                             ]
                   },
@@ -775,6 +1087,84 @@ window.WORDS_DATA = {
                                     "q":  "Neil Armstrong was the first \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to walk on the Moon.",
                                     "a":  "stronaut",
                                     "h":  "the first astronaut to do sth，首位做某事的宇航员"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "attach",
+                      "gloss":  "系上 · 附上 · 使依附",
+                      "ipa":  "/əˈtætʃ/",
+                      "pos":  "v.",
+                      "file":  "cards/a/attach.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "at-（向）+ tach（钉、扣，古法语 tache「钉」）（古法语 atachier＝a(向) + tache(钉、固定物)，本义「钉上去」） → \"钉上去、扣上去 → 使成为附属：系上、附上\" → 系上",
+                      "scene":  "attach = 他蹲在车边，把新零件对准孔位，扳手一拧，零件就牢牢固定住了——钉上去、扣上去：系上、附上。",
+                      "q":  [
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your CV to the email.",
+                                    "a":  "ttach",
+                                    "h":  "动词原形：附上"
+                                },
+                                {
+                                    "q":  "A label was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to each box.",
+                                    "a":  "ttached",
+                                    "h":  "被动语态"
+                                },
+                                {
+                                    "q":  "She is very \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to her old bicycle.",
+                                    "a":  "ttached",
+                                    "h":  "be attached to"
+                                },
+                                {
+                                    "q":  "We attach great importance \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e safety.",
+                                    "a":  "o",
+                                    "h":  "attach importance to"
+                                },
+                                {
+                                    "q":  "The seat is \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e , so you can remove it.",
+                                    "a":  "etachable",
+                                    "h":  "形容词：可拆卸的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "attract",
+                      "gloss":  "吸引 · 招引 · 引起",
+                      "ipa":  "/əˈtrækt/",
+                      "pos":  "v.",
+                      "file":  "cards/a/attract.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "at-（向）+ tract（拉，拉丁 trahere）（拉丁 attrahere＝ad(向) + trahere(拉)，本义「往自己这边拉」） → \"把东西往自己这边拉 → 被拉过去：吸引\" → 吸引",
+                      "scene":  "attract = 阳台上的花一开，蝴蝶一只接一只落下来，绕着她和花盆打转，久久不肯飞走——被拉过来：吸引。",
+                      "q":  [
+                                {
+                                    "q":  "The festival \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e thousands of visitors.",
+                                    "a":  "ttracts",
+                                    "h":  "三单形式"
+                                },
+                                {
+                                    "q":  "She was \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the offer of free training.",
+                                    "a":  "ttracted",
+                                    "h":  "be attracted to"
+                                },
+                                {
+                                    "q":  "The design is meant to \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e attention.",
+                                    "a":  "ttract",
+                                    "h":  "动词原形"
+                                },
+                                {
+                                    "q":  "The city is a popular tourist \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "ttraction",
+                                    "h":  "名词：景点"
+                                },
+                                {
+                                    "q":  "The plan appeals \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e young people.",
+                                    "a":  "o",
+                                    "h":  "appeal to"
                                 }
                             ]
                   },
@@ -4466,18 +4856,28 @@ window.WORDS_DATA = {
                 "accomplish":  ".card.m1[data-word=\"accomplish\"]{--mst-ink:#231F1A;--mst-accent:#8C5A33;--mst-paper:#F3EDE2;--mst-hero:radial-gradient(circle,rgba(140,90,51,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3EDE2);}",
                 "accordingly":  ".card.m1[data-word=\"accordingly\"]{--mst-ink:#1C2A3A;--mst-accent:#3DB9A5;--mst-paper:#F8F4EC;--mst-hero:linear-gradient(180deg, #FFFBF0 0%, #F8F4EC 100%);--mst-band:repeating-linear-gradient(90deg, #FF6E5B 0 12px, transparent 12px 14px, #FFD166 14px 26px, transparent 26px 28px, #3DB9A5 28px 40px, transparent 40px 42px, #8E7CC3 42px 54px, transparent 54px 56px);}",
                 "accurate":  ".card.m1[data-word=\"accurate\"]{--mst-ink:#242019;--mst-accent:#3A5A6E;--mst-paper:#F4EFE4;--mst-hero:repeating-linear-gradient(45deg,rgba(58,90,110,0.05) 0 2px,transparent 2px 12px),#F4EFE4);}",
+                "achieve":  ".card.m1[data-word=\"achieve\"]{--mst-ink:#1E1A14;--mst-accent:#C2762C;--mst-paper:#F2EEE4;--mst-hero:#F2EEE4;}",
                 "adapt":  ".card.m1[data-word=\"adapt\"]{--mst-ink:#1C241D;--mst-accent:#5F7F52;--mst-paper:#F2F3EE;--mst-hero:repeating-linear-gradient(180deg,rgba(95,127,82,0.07) 0 1px,transparent 1px 22px),#F2F3EE);}",
+                "admit":  ".card.m1[data-word=\"admit\"]{--mst-ink:#1D2226;--mst-accent:#4A6E7C;--mst-paper:#F5F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(74,110,124,0.07) 0 1px,transparent 1px 22px),#F5F2EC);}",
                 "advance":  ".card.m1[data-word=\"advance\"]{--mst-ink:#101726;--mst-accent:#0A1220;--mst-paper:#F2F4EA;--mst-hero:#F2F4EA;--mst-band:repeating-linear-gradient(90deg, #2E6BFF 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #FF6B35 48px 70px, transparent 70px 72px, #5FBF35 72px 94px, transparent 94px 96px);}",
                 "adverse":  ".card.m1[data-word=\"adverse\"]{--mst-ink:#17242A;--mst-accent:#3D8CA0;--mst-paper:#EFF1EC;--mst-hero:#EFF1EC;}",
                 "ahead":  ".card.m1[data-word=\"ahead\"]{--mst-ink:#0F1A2A;--mst-accent:#FF8C42;--mst-paper:#F5EFE4;--mst-hero:#F5EFE4;--mst-band:repeating-linear-gradient(90deg, #FF8C42 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "anniversary":  ".card.m1[data-word=\"anniversary\"]{--mst-ink:#2A1820;--mst-accent:#8B1E3F;--mst-paper:#FDF7EC;--mst-hero:linear-gradient(135deg, #FCF1E4 0%, #FBE3E8 55%, #F5E5C6 100%);--mst-band:repeating-linear-gradient(90deg, #8B1E3F 0 22px, transparent 22px 24px, #E85A7C 24px 46px, transparent 46px 48px, #D4A028 48px 70px, transparent 70px 72px, #5C1F3F 72px 94px, transparent 94px 96px);}",
                 "annual":  ".card.m1[data-word=\"annual\"]{--mst-ink:#26301C;--mst-accent:#7CB342;--mst-paper:#FAF4E6;--mst-hero:linear-gradient(180deg, #FBF6EA 0%, #F7F0DC 50%, #FAF4E6 100%);--mst-band:repeating-linear-gradient(90deg, #7CB342 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #D9551E 48px 70px, transparent 70px 72px, #5B8FC9 72px 94px, transparent 94px 96px);}",
                 "anticipate":  ".card.m1[data-word=\"anticipate\"]{--mst-ink:#2A251C;--mst-accent:#9A7530;--mst-paper:#F4F0E7;--mst-hero:repeating-linear-gradient(180deg,rgba(154,117,48,0.07) 0 1px,transparent 1px 22px),#F4F0E7);}",
+                "apply":  ".card.m1[data-word=\"apply\"]{--mst-ink:#1A2026;--mst-accent:#35566B;--mst-paper:#F4F2EB;--mst-hero:radial-gradient(circle,rgba(53,86,107,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F2EB 0 62%,rgba(53,86,107,0.2) 62% 100%));}",
+                "appoint":  ".card.m1[data-word=\"appoint\"]{--mst-ink:#1B2028;--mst-accent:#2F4A6B;--mst-paper:#F4F1EA;--mst-hero:repeating-linear-gradient(45deg,rgba(47,74,107,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F4F1EA 0 62%,rgba(47,74,107,0.2) 62% 100%));}",
                 "approach":  ".card.m1[data-word=\"approach\"]{--mst-ink:#242A22;--mst-accent:#3F6B4F;--mst-paper:#F1EFE4;--mst-hero:#F1EFE4;}",
                 "approve":  ".card.m1[data-word=\"approve\"]{--mst-ink:#0F1830;--mst-accent:#E0A82E;--mst-paper:#FAF6EA;--mst-hero:linear-gradient(180deg, #F5EEDC 0%, #FAF6EA 50%, #F5EDD5 100%);--mst-band:repeating-linear-gradient(90deg, #2D5AA0 0 22px, transparent 22px 24px, #E0A82E 24px 46px, transparent 46px 48px, #2AA85B 48px 70px, transparent 70px 72px, #D63C3C 72px 94px, transparent 94px 96px);}",
+                "argue":  ".card.m1[data-word=\"argue\"]{--mst-ink:#1A1614;--mst-accent:#A83E4A;--mst-paper:#F6F1E8;--mst-hero:repeating-linear-gradient(180deg,rgba(168,62,74,0.07) 0 1px,transparent 1px 22px),#F6F1E8);}",
+                "arrange":  ".card.m1[data-word=\"arrange\"]{--mst-ink:#221C15;--mst-accent:#8A6A45;--mst-paper:#F7F3EA;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),#F7F3EA);}",
                 "assemble":  ".card.m1[data-word=\"assemble\"]{--mst-ink:#262019;--mst-accent:#A6602F;--mst-paper:#F3EFE6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(166,96,47,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(166,96,47,0.06) 0%,transparent 72%),#F3EFE6);}",
+                "assess":  ".card.m1[data-word=\"assess\"]{--mst-ink:#1F2429;--mst-accent:#3F5A6B;--mst-paper:#F3F1E9;--mst-hero:repeating-linear-gradient(45deg,rgba(63,90,107,0.05) 0 2px,transparent 2px 12px),#F3F1E9);}",
+                "assign":  ".card.m1[data-word=\"assign\"]{--mst-ink:#1D1A15;--mst-accent:#B4553A;--mst-paper:#F2EEE5;--mst-hero:#F2EEE5;}",
                 "assume":  ".card.m1[data-word=\"assume\"]{--mst-ink:#232135;--mst-accent:#6C5B9E;--mst-paper:#F4F1F8;--mst-hero:#F4F1F8;}",
                 "astronaut":  ".card.m1[data-word=\"astronaut\"]{--mst-ink:#0A0E1A;--mst-accent:#D8D9E0;--mst-paper:#F0EFEA;--mst-hero:#F0EFEA;--mst-band:repeating-linear-gradient(90deg, #E85A20 0 22px, transparent 22px 24px, #D8D9E0 24px 46px, transparent 46px 48px, #F5B93F 48px 70px, transparent 70px 72px, #4FC3E8 72px 94px, transparent 94px 96px);}",
+                "attach":  ".card.m1[data-word=\"attach\"]{--mst-ink:#1C211D;--mst-accent:#3D6B55;--mst-paper:#F3F1E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(61,107,85,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(61,107,85,0.06) 0%,transparent 72%),#F3F1E8);}",
+                "attract":  ".card.m1[data-word=\"attract\"]{--mst-ink:#241C15;--mst-accent:#C9603F;--mst-paper:#FBF5EC;--mst-hero:radial-gradient(circle,rgba(201,96,63,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5EC);}",
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
                 "compete":  ".card.m1[data-word=\"compete\"]{--mst-ink:#28221C;--mst-accent:#986C57;--mst-paper:#F7F2E8;--mst-hero:#F7F2E8;}",
                 "comply":  ".card.m1[data-word=\"comply\"]{--mst-ink:#24201B;--mst-accent:#4E7A8A;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#EAF3F6 0%,#DCE9EE 45%,#CFDFE6 100%);--mst-band:repeating-linear-gradient(90deg, #4E7A8A 0 22px, transparent 22px 24px, #7A8B5C 24px 46px, transparent 46px 48px, #7E8E9B 48px 70px, transparent 70px 72px);}",
