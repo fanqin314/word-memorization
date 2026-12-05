@@ -173,11 +173,17 @@ function renderSkin(skin, word) {
   const align = skin.align === 'left' ? 'left' : 'center';
   const wordSize = skin.wordSize || (skin.hero === 'split' ? 98 : 108);
 
+  /* 深底卡的正文区仍是浅纸：#FFFCF5 (root-family)。palette 里那几个 *Soft 一旦写成实色深调，
+     正文的淡色块就变成深底深字（2026-12-05 在 power 词根块上踩到）。深底卡一律改成
+     accent 的低透明度色，叠在浅纸上自然是淡块。 */
+  const isDark = skin.hero === 'dark';
+  const soft = (c, alpha, given) => (isDark ? rgba(c, alpha) : (given || rgba(c, alpha)));
+
   const rootVars = [
     `--paper:${paper}`, `--paper-2:${p.paper2 || p.paper || paper}`,
-    `--cb-accent:${accent}`, `--cb-accent-soft:${p.accentSoft || rgba(accent, .16)}`,
-    `--cb-2:${p.c2 || '#3D5661'}`, `--cb-2-soft:${p.c2Soft || rgba(p.c2 || '#3D5661', .16)}`,
-    `--cb-3:${p.c3 || '#8A7446'}`, `--cb-3-soft:${p.c3Soft || rgba(p.c3 || '#8A7446', .16)}`,
+    `--cb-accent:${accent}`, `--cb-accent-soft:${soft(accent, .16, p.accentSoft)}`,
+    `--cb-2:${p.c2 || '#3D5661'}`, `--cb-2-soft:${soft(p.c2 || '#3D5661', .16, p.c2Soft)}`,
+    `--cb-3:${p.c3 || '#8A7446'}`, `--cb-3-soft:${soft(p.c3 || '#8A7446', .16, p.c3Soft)}`,
     `--ink:${ink}`, `--deep:${p.deep || ink}`, `--cb-deep:${p.deep || ink}`,
     `--font-display:${FONTS[fontKey]}`,
     `--hero-align:${align}`, `--hero-justify:${align === 'left' ? 'flex-start' : 'center'}`,
