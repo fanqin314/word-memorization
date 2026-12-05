@@ -10,7 +10,7 @@
     "font": "sans",
     "motif": "lines",
     "align": "center",
-    "wordSize": 92,
+    "wordSize": 84,
     "palette": {
       "paper": "#F4EEE3", "paper2": "#E4D9C8",
       "accent": "#C2542D", "accentSoft": "#F2D8C8",

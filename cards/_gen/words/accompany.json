@@ -10,7 +10,7 @@
     "font": "serif",
     "motif": "grid",
     "align": "center",
-    "wordSize": 92,
+    "wordSize": 86,
     "palette": {
       "paper": "#F5EFE6", "paper2": "#E5DACA",
       "accent": "#C4643C", "accentSoft": "#F2D9C9",

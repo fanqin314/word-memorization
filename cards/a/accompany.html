@@ -187,8 +187,8 @@
   --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
   --hero-align:center;
   --hero-justify:center;
-  --word-size:92px;
-  --word-size-sm:44px;
+  --word-size:86px;
+  --word-size-sm:41px;
   --hero-bg:repeating-linear-gradient(45deg,rgba(196,100,60,0.05) 0 2px,transparent 2px 12px),#F5EFE6;
   --hero-ink:#26221C;
   --hero-word:#26221C;
@@ -217,7 +217,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
 .hero-accompany .acp-arm{fill:none;stroke:var(--cb-accent);stroke-width:2.4;stroke-linecap:round;opacity:.85;}
 .hero-accompany .acp-leg{fill:none;stroke:var(--cb-2);stroke-width:2.4;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 0%;animation:acpStep 1.6s ease-in-out infinite;}
 .hero-accompany .acp-leg.b{stroke:var(--cb-accent);animation-delay:-.8s;}
-.hero-accompany .acp-door{fill:var(--cb-3-soft);stroke:var(--cb-3);stroke-width:2.4;opacity:.9;}
+.hero-accompany .acp-door{fill:none;stroke:var(--cb-3);stroke-width:2.8;opacity:.95;}
+.hero-accompany .acp-glass{fill:var(--cb-3-soft);fill-opacity:.9;stroke:none;}
 .hero-accompany .acp-lamp{fill:var(--cb-3);opacity:.55;animation:acpGlow 3.4s ease-in-out infinite;}
 .hero-accompany .acp-bag{fill:var(--cb-2);fill-opacity:.45;stroke:var(--cb-2);stroke-width:1.6;}
 @keyframes acpStep{0%,100%{transform:rotate(7deg);}50%{transform:rotate(-7deg);}}
@@ -253,26 +254,29 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
         <path class="acp-road" d="M0 176H900"/>
         <path class="acp-path" d="M0 190H900"/>
         <g class="acp-young">
-          <circle cx="96" cy="72" r="13"/>
-          <path d="M78 174v-58q0-20 18-20t18 20v58z"/>
+          <circle cx="86" cy="74" r="12"/>
+          <path d="M72 100h28l4 58H68z"/>
         </g>
         <g class="acp-elder">
-          <circle cx="152" cy="62" r="12.5"/>
-          <path d="M134 174v-54q0-19 18-19t18 19v54z"/>
+          <circle cx="148" cy="66" r="11.5"/>
+          <path d="M136 90h24l4 60h-32z"/>
         </g>
-        <g class="acp-head">
-          <path d="M134 48q18-10 36 0" fill="none" stroke-width="0"/>
-        </g>
-        <path class="acp-arm" d="M78 118q18 12 34 6"/>
-        <path class="acp-cane" d="M168 174v-52"/>
-        <path class="acp-leg" d="M88 174v14M106 174v14"/>
-        <path class="acp-leg b" d="M144 174v14M162 174v14"/>
-        <g class="acp-bag"><path d="M62 118h26l4 30H58z"/></g>
-        <ellipse class="acp-lamp" cx="790" cy="34" rx="26" ry="9"/>
+        <path class="acp-arm" d="M74 108q18 10 34 8"/>
+        <path class="acp-arm" d="M136 104q-12 8-28 10"/>
+        <path class="acp-cane" d="M164 148v38"/>
+        <path class="acp-leg" d="M78 158v26M96 158v26"/>
+        <path class="acp-leg b" d="M138 150v34M158 150v34"/>
+        <g class="acp-bag"><path d="M52 112h24l5 32H46z"/></g>
+        <path class="acp-cane" d="M56 96v-8" style="opacity:.5"/>
         <g class="acp-door">
-          <rect x="748" y="74" width="106" height="102" rx="3"/>
-          <path d="M801 74v102"/>
+          <rect x="744" y="62" width="112" height="116" rx="3"/>
+          <rect x="754" y="72" width="92" height="106" rx="2" class="acp-glass"/>
+          <path d="M800 72v106"/>
+          <circle cx="790" cy="126" r="2.6" fill="var(--cb-accent)" stroke="none"/>
         </g>
+        <path class="acp-cane" d="M764 0v34" style="stroke-width:1.6;opacity:.45"/>
+        <path class="acp-lamp" d="M752 34h48l-8 14h-32z"/>
+        <ellipse class="acp-lamp" cx="776" cy="48" rx="16" ry="4" style="opacity:.3"/>
         <path class="acp-road" d="M748 176h106" style="opacity:.3"/>
         <path class="acp-path" d="M300 184H700" style="opacity:.22;animation-duration:8s"/>
         <g class="acp-lamp" style="opacity:.3"><circle cx="452" cy="188" r="3"/><circle cx="512" cy="188" r="3"/><circle cx="572" cy="188" r="3"/></g>
