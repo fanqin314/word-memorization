@@ -130,6 +130,11 @@ function heroBlock(kind, p, skin, word) {
     vars.push('--hero-pad:96px 56px 72px');
     /* .pos-anim 默认是 deep 底 + paper 字；深底卡的 paper 本身是深色，会变成深底深字看不见 */
     css += `.hero .pos-anim{background:#F7F0E4;color:${deep};border-color:#F7F0E4;}`;
+    /* 音标胶囊 / 释义胶囊同理：默认拿 cb-2-soft、cb-3-soft 做底、拿 ink 描边，
+       深底卡上这两样都是深的，胶囊整体糊进背景。统一改成浅底深字。 */
+    css += `.hero .ipa-anim{background:#F2E8D2;color:${deep};border-color:#F7F0E4;box-shadow:3px 3px 0 ${rgba(accent, .9)};}`;
+    css += `.hero .spell-hint{background:#EBDFC5;color:${deep};border-color:#F7F0E4;box-shadow:3px 3px 0 ${rgba(accent, .7)};}`;
+    css += `.hero .speak-btn{border-color:#F7F0E4;}`;
   } else if (kind === 'split') {
     const splitBg = `linear-gradient(104deg,${paper} 0 62%,${rgba(accent, .20)} 62% 100%)`;
     vars.push(`--hero-bg:${bg(splitBg)}`);
@@ -182,7 +187,7 @@ function renderSkin(skin, word) {
 
   const onAccent = lum(accent) > 0.62 ? ink : '#FBF5E9';
   const extra = [
-    `.hero .ipa-anim,.hero .spell-hint{color:${ink};}`,
+    (skin.hero === 'dark' ? '' : `.hero .ipa-anim,.hero .spell-hint{color:${ink};}`),
     `.section-title,.image-card .ic-label{font-family:var(--font-display);}`,
     `.image-card .ic-label,.image-card .ic-main .hl{color:${onAccent};}`,
     TYPE_CSS[fontKey],
