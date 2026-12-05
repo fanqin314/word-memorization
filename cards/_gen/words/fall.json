@@ -1,0 +1,115 @@
+{
+  "word": "fall",
+  "ipaUK": "fɔːl",
+  "ipaUS": "fɔːl",
+  "pos": "v. & n.",
+  "gloss": "落下 · 跌倒 · 秋天（美）",
+  "skin": {
+    "name": "枝头脱手",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 126,
+    "palette": {
+      "paper": "#F8F3E6", "paper2": "#E9DFC8",
+      "accent": "#A8493A", "accentSoft": "#F2D8D2",
+      "c2": "#4F6B4E", "c2Soft": "#DCE7DA",
+      "c3": "#8A7038", "c3Soft": "#ECE3C8",
+      "ink": "#1D1912", "deep": "#2A2114"
+    }
+  },
+  "root": {
+    "stem": "fall-（落下），古英语 feallan",
+    "origin": "古英语 feallan（跌落），日耳曼语系共有，与德语 fallen 同源",
+    "sense": "抓不住了往下掉 → 落下、跌倒；（数量）往下走 → 下降；（美）落叶的季节 → 秋天"
+  },
+  "family": [
+    { "pos": "v.", "w": "fall", "p": "/fɔːl/", "m": "落下；跌倒；下降" },
+    { "pos": "n.", "w": "fall", "p": "/fɔːl/", "m": "跌落；下降；（美）秋天" },
+    { "pos": "adj.", "w": "fallen", "p": "/ˈfɔːlən/", "m": "落下的；阵亡的" },
+    { "pos": "adj.", "w": "falling", "p": "/ˈfɔːlɪŋ/", "m": "下降的；落下的" },
+    { "pos": "n.", "w": "downfall", "p": "/ˈdaʊnfɔːl/", "m": "垮台；衰落的原因" },
+    { "pos": "n.", "w": "rainfall", "p": "/ˈreɪnfɔːl/", "m": "降雨量" }
+  ],
+  "scene": {
+    "main": "男孩盘腿坐在树下的草地上仰着头，一颗苹果已从枝上脱开正往下坠，草叶被先落的那颗砸得晃了一下，树影铺在他脚边——抓不住了：落下",
+    "sub": "feallan（跌落）→ 抓不住往下掉：落下、跌倒、下降。",
+    "template": "gears",
+    "labels": ["脱开的那一颗"]
+  },
+  "collocations": [
+    { "pattern": "fall down", "meaning": "跌倒；倒塌" },
+    { "pattern": "fall asleep", "meaning": "入睡" },
+    { "pattern": "fall behind", "meaning": "落后；跟不上" },
+    { "pattern": "fall in love with", "meaning": "爱上" },
+    { "pattern": "fall into", "meaning": "陷入（某种状态）；分成" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Leaves {{w}} from the trees throughout October.",
+      "cn": "整个十月树叶不断从树上落下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} asleep the moment the film started.",
+      "cn": "电影一开始他就睡着了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students who skip classes quickly {{w}} behind.",
+      "cn": "缺课的学生很快就会落后。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Prices {{w}} sharply after the new policy.",
+      "cn": "新政策出台后价格急剧下跌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "及物性",
+      "text": "fall 是不及物动词，不能带宾语；「使某物落下」用 drop。",
+      "wrong": "He fell the book on the floor.",
+      "right": "He dropped the book on the floor."
+    },
+    {
+      "tip": "形近",
+      "text": "fell 既是 fall 的过去式，又是另一动词「砍倒」的原形。",
+      "wrong": "They fall the tree yesterday.",
+      "right": "They felled the tree yesterday."
+    },
+    {
+      "tip": "短语",
+      "text": "fall asleep 是「入睡」，不是「掉下来睡着」；类似的还有 fall ill（生病）。",
+      "wrong": "He fell to sleep at nine.",
+      "right": "He fell asleep at nine."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["fall", "（不及物）落下、跌倒、下降", "the apple fell"],
+      ["drop", "（及物或不及物）掉落、放下", "drop the keys"],
+      ["descend", "（正式）下降、下行", "descend the stairs"],
+      ["collapse", "（结构）倒塌；（人）昏倒", "the bridge collapsed"],
+      ["decline", "（数量、质量）逐渐下降", "sales declined"],
+      ["tumble", "翻滚着跌下", "tumble down the slope"]
+    ],
+    "chant": "不及物落下 fall，丢下东西 drop，正式下行 descend，整体塌掉 collapse，逐渐下滑 decline，翻滚跌落 tumble。"
+  },
+  "fills": [
+    { "sentence": "The vase ___ off the shelf and broke.", "answer": "fell", "hint": "过去式：落下" },
+    { "sentence": "She ___ asleep within minutes.", "answer": "fell", "hint": "fall asleep：入睡" },
+    { "sentence": "He ___ behind the rest of the class.", "answer": "fell", "hint": "fall behind：落后" },
+    { "sentence": "Rain___ in this area is very low.", "answer": "fall", "hint": "合成词：降雨量" },
+    { "sentence": "Greed brought about his ___.", "answer": "downfall", "hint": "名词：垮台" }
+  ],
+  "review": [
+    "说出 fall 的 3 个固定搭配",
+    "区分 fall / drop / descend",
+    "从 feallan（跌落）推出本义",
+    "复述男孩树下看苹果坠落的画面"
+  ],
+  "writeSample": "A boy sits cross-legged under the tree looking up; an apple has let go of the branch and is on its way down, the grass still swaying from the one before—no longer held."
+}

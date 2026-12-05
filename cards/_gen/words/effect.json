@@ -1,0 +1,115 @@
+{
+  "word": "effect",
+  "ipaUK": "ɪˈfekt",
+  "ipaUS": "ɪˈfekt",
+  "pos": "n. & v.",
+  "gloss": "效果 · 影响 · 作用",
+  "skin": {
+    "name": "一推倒一片",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F6F2E7", "paper2": "#E5DEC9",
+      "accent": "#3F5E78", "accentSoft": "#D9E4ED",
+      "c2": "#A05A36", "c2Soft": "#F1DBCC",
+      "c3": "#7A7440", "c3Soft": "#EAE6C8",
+      "ink": "#1A1C1E", "deep": "#22282B"
+    }
+  },
+  "root": {
+    "stem": "effect-（做出来的结果），拉丁 efficere",
+    "origin": "拉丁 ex-（出）+ facere（做）→ efficere＝做出来、完成；effectus 即「做出来的结果」",
+    "sense": "做出来落在别处的那个结果 → 效果、影响；作动词用只留「实现（目的）」一义"
+  },
+  "family": [
+    { "pos": "n.", "w": "effect", "p": "/ɪˈfekt/", "m": "效果；影响；作用" },
+    { "pos": "adj.", "w": "effective", "p": "/ɪˈfektɪv/", "m": "有效的；实际的" },
+    { "pos": "adv.", "w": "effectively", "p": "/ɪˈfektɪvli/", "m": "有效地；实际上" },
+    { "pos": "n.", "w": "effectiveness", "p": "/ɪˈfektɪvnəs/", "m": "有效性" },
+    { "pos": "v.", "w": "affect", "p": "/əˈfekt/", "m": "影响（动词）" },
+    { "pos": "adj.", "w": "ineffective", "p": "/ˌɪnɪˈfektɪv/", "m": "无效的" }
+  ],
+  "scene": {
+    "main": "孩子趴在桌前把多米诺骨牌排成一列，最前面几张已经倒下，正一张压向下一张，最后一块还立着，他的手刚离开——一张推一张，力气传到底：效应",
+    "sub": "ex-（出）+ facere（做）→ 做出来的结果：效果、影响。",
+    "template": "gears",
+    "labels": ["传到下一张的力"]
+  },
+  "collocations": [
+    { "pattern": "have an effect on", "meaning": "对……有影响" },
+    { "pattern": "in effect", "meaning": "实际上；（法律）有效" },
+    { "pattern": "take effect", "meaning": "（药、法律）开始生效" },
+    { "pattern": "side effect", "meaning": "副作用" },
+    { "pattern": "to no effect", "meaning": "毫无效果" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Screen time has a strong {{w}} on children's sleep.",
+      "cn": "看屏幕的时间对儿童睡眠有很大影响。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The medicine began to take {{w}} within half an hour.",
+      "cn": "药物在半小时内开始起效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The policy was {{w}}ively a tax on the poor.",
+      "cn": "这项政策实质上是对穷人的一种征税。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He tried again and again, but to no {{w}}.",
+      "cn": "他一次次尝试，却毫无效果。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近",
+      "text": "affect 是动词「影响」，effect 通常是名词「效果」；effect 作动词只剩「实现」一义。",
+      "wrong": "The weather effects my mood.",
+      "right": "The weather affects my mood."
+    },
+    {
+      "tip": "介词",
+      "text": "「对……有影响」用 have an effect on，不用 to 或 in。",
+      "wrong": "It has a great effect to students.",
+      "right": "It has a great effect on students."
+    },
+    {
+      "tip": "短语",
+      "text": "in effect 是「实际上」，take effect 是「开始生效」，两个不能互换。",
+      "wrong": "The new law took in effect last week.",
+      "right": "The new law took effect last week."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["effect", "（名）效果、影响", "the effect of noise"],
+      ["affect", "（动）影响", "noise affects sleep"],
+      ["influence", "（名/动）潜移默化的影响", "a good influence"],
+      ["impact", "（名）强烈冲击、重大影响", "environmental impact"],
+      ["result", "结果（不含因果强度）", "the result of the test"],
+      ["consequence", "（多指负面）后果", "serious consequences"]
+    ],
+    "chant": "结果效果 effect，动词影响 affect，潜移默化 influence，强冲击 impact，中性结果 result，负面后果 consequence。"
+  },
+  "fills": [
+    { "sentence": "Loud music has a bad ___ on concentration.", "answer": "effect", "hint": "名词：影响" },
+    { "sentence": "The drug may ___ your ability to drive.", "answer": "affect", "hint": "动词：影响" },
+    { "sentence": "The new rules take ___ from Monday.", "answer": "effect", "hint": "take effect：生效" },
+    { "sentence": "This method is far more ___ than the old one.", "answer": "effective", "hint": "形容词：有效的" },
+    { "sentence": "Dizziness is a common side ___ of the pill.", "answer": "effect", "hint": "side effect：副作用" }
+  ],
+  "review": [
+    "说出 effect 的 3 个固定搭配",
+    "区分 effect / affect / influence",
+    "从 facere（做）推出本义",
+    "复述多米诺骨牌一张推一张的画面"
+  ],
+  "writeSample": "A child lies on the table lining up dominoes; the first few have already gone down, tipping into the next, the last still standing, his hand just lifted—one push carries to the end."
+}

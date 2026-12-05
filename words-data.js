@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 20:47:56",
+    "generated":  "2026-12-05 20:49:23",
     "words":  [
                   {
                       "word":  "abandon",
@@ -697,6 +697,45 @@ window.WORDS_DATA = {
                                     "q":  "We need to \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e possible risks in advance.",
                                     "a":  "nticipate",
                                     "h":  "提前预料风险"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "appear",
+                      "gloss":  "出现 · 似乎 · 出庭",
+                      "ipa":  "/əˈpɪə/",
+                      "pos":  "v.",
+                      "file":  "cards/a/appear.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "appar-（显现），拉丁 apparere（拉丁 ad-（向）+ parere（露出、显现）→ apparere＝朝着人显现出来） → \"本来没在那儿，忽然露出来被人看见 → 出现；（看在眼里）→ 似乎、好像\" → 出现",
+                      "scene":  "appear = 孩子蹲在林间草丛边一动不动，一只野兔从草叶间探出半个身子，稍远处一只鹿也停下抬着头，光从树缝里斜下来——本来空着的，忽然露出来了：出现。",
+                      "q":  [
+                                {
+                                    "q":  "A boat \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on the horizon at dawn.",
+                                    "a":  "ppeared",
+                                    "h":  "过去式：出现"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to know nothing about it.",
+                                    "a":  "ppears",
+                                    "h":  "appear to do"
+                                },
+                                {
+                                    "q":  "It \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that they had already left.",
+                                    "a":  "ppears",
+                                    "h":  "it appears that"
+                                },
+                                {
+                                    "q":  "Her sudden \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e surprised everyone.",
+                                    "a":  "ppearance",
+                                    "h":  "名词：出现"
+                                },
+                                {
+                                    "q":  "The stain \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely came from red wine.",
+                                    "a":  "pparent",
+                                    "h":  "副词：看来（apparently）"
                                 }
                             ]
                   },
@@ -1949,6 +1988,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "control",
+                      "gloss":  "控制 · 管理 · 对照（实验）",
+                      "ipa":  "/kənˈtrəʊl/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/c/control.html",
+                      "roots":  [
+                                    "contra"
+                                ],
+                      "morph":  "contra-（对照）+ rotulus（卷册），中世纪拉丁 contrarotulus（中世纪拉丁 contra-（对照）+ rotulus（一卷账册）→ contrarotulus＝核对用的副本账册；后引申为「拿副本来核对、把住」） → \"手里握着那本对照账 → 说了算、把得住：控制、管理；实验里用来对照的一组也叫 control\" → 控制",
+                      "scene":  "control = 男孩站在坡上放风筝，双手交替收线，风筝在头顶打转，线绷得笔直，他没抬头看，只盯着手里的线——飞多高由这根线说了算：控制。",
+                      "q":  [
+                                {
+                                    "q":  "The crowd was finally brought under \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ontrol",
+                                    "h":  "under control：受控"
+                                },
+                                {
+                                    "q":  "The situation is completely out of \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ontrol",
+                                    "h":  "out of control：失控"
+                                },
+                                {
+                                    "q":  "She has no \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e over her own schedule.",
+                                    "a":  "ontrol",
+                                    "h":  "control over 搭配"
+                                },
+                                {
+                                    "q":  "He lost \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and shouted at everyone.",
+                                    "a":  "elf-control",
+                                    "h":  "名词：自我克制"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e group received no treatment.",
+                                    "a":  "ontrol",
+                                    "h":  "对照组"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "controversy",
                       "gloss":  "争议 · 争论 · 论战",
                       "ipa":  "/ˈkɒntrəvɜːsi/",
@@ -2453,6 +2531,45 @@ window.WORDS_DATA = {
                                     "q":  "Modern companies are trying to \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e their workforce.",
                                     "a":  "iversify",
                                     "h":  "⚠️ 陷阱：这里要动词 diversify（使多样化）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "effect",
+                      "gloss":  "效果 · 影响 · 作用",
+                      "ipa":  "/ɪˈfekt/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/e/effect.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "effect-（做出来的结果），拉丁 efficere（拉丁 ex-（出）+ facere（做）→ efficere＝做出来、完成；effectus 即「做出来的结果」） → \"做出来落在别处的那个结果 → 效果、影响；作动词用只留「实现（目的）」一义\" → 效果",
+                      "scene":  "effect = 孩子趴在桌前把多米诺骨牌排成一列，最前面几张已经倒下，正一张压向下一张，最后一块还立着，他的手刚离开——一张推一张，力气传到底：效应。",
+                      "q":  [
+                                {
+                                    "q":  "Loud music has a bad \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on concentration.",
+                                    "a":  "ffect",
+                                    "h":  "名词：影响"
+                                },
+                                {
+                                    "q":  "The drug may \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your ability to drive.",
+                                    "a":  "ffect",
+                                    "h":  "动词：影响"
+                                },
+                                {
+                                    "q":  "The new rules take \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from Monday.",
+                                    "a":  "ffect",
+                                    "h":  "take effect：生效"
+                                },
+                                {
+                                    "q":  "This method is far more \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e than the old one.",
+                                    "a":  "ffective",
+                                    "h":  "形容词：有效的"
+                                },
+                                {
+                                    "q":  "Dizziness is a common side \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the pill.",
+                                    "a":  "ffect",
+                                    "h":  "side effect：副作用"
                                 }
                             ]
                   },
@@ -2999,6 +3116,45 @@ window.WORDS_DATA = {
                                     "q":  "Good design should \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e rather than complicate daily life.",
                                     "a":  "acilitate",
                                     "h":  "与 complicate 相对"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "fall",
+                      "gloss":  "落下 · 跌倒 · 秋天（美）",
+                      "ipa":  "/fɔːl/",
+                      "pos":  "v. \u0026 n.",
+                      "file":  "cards/f/fall.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "fall-（落下），古英语 feallan（古英语 feallan（跌落），日耳曼语系共有，与德语 fallen 同源） → \"抓不住了往下掉 → 落下、跌倒；（数量）往下走 → 下降；（美）落叶的季节 → 秋天\" → 落下",
+                      "scene":  "fall = 男孩盘腿坐在树下的草地上仰着头，一颗苹果已从枝上脱开正往下坠，草叶被先落的那颗砸得晃了一下，树影铺在他脚边——抓不住了：落下。",
+                      "q":  [
+                                {
+                                    "q":  "The vase \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e off the shelf and broke.",
+                                    "a":  "ell",
+                                    "h":  "过去式：落下"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e asleep within minutes.",
+                                    "a":  "ell",
+                                    "h":  "fall asleep：入睡"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e behind the rest of the class.",
+                                    "a":  "ell",
+                                    "h":  "fall behind：落后"
+                                },
+                                {
+                                    "q":  "Rain\u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in this area is very low.",
+                                    "a":  "all",
+                                    "h":  "合成词：降雨量"
+                                },
+                                {
+                                    "q":  "Greed brought about his \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ownfall",
+                                    "h":  "名词：垮台"
                                 }
                             ]
                   },
@@ -4865,6 +5021,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "sense",
+                      "gloss":  "感觉 · 感官 · 意义",
+                      "ipa":  "/sens/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/s/sense.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "sens-（感知），拉丁 sentire（拉丁 sentire（感觉、察觉）→ 名词 sensus（感觉、意义）；同根还有 sentiment、sensitive） → \"身体先察觉到 → 感觉（视、听、嗅、味、触）；心里察觉到的意思 → 意义、道理\" → 感觉",
+                      "scene":  "sense = 女子闭着眼把橙子凑到鼻前，肩头松下来，嘴角微微上扬，桌上还摆着切开的半个——不用眼睛，鼻子先知道了：感觉。",
+                      "q":  [
+                                {
+                                    "q":  "This sentence doesn\u0027t make \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ense",
+                                    "h":  "make sense：讲得通"
+                                },
+                                {
+                                    "q":  "He has a sharp \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of smell.",
+                                    "a":  "ense",
+                                    "h":  "a sense of + 感官"
+                                },
+                                {
+                                    "q":  "It was \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of you to bring an umbrella.",
+                                    "a":  "ensible",
+                                    "h":  "形容词：明智的"
+                                },
+                                {
+                                    "q":  "Her skin is very \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to sunlight.",
+                                    "a":  "ensitive",
+                                    "h":  "形容词：敏感的"
+                                },
+                                {
+                                    "q":  "The news caused a great \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ensation",
+                                    "h":  "名词：轰动"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "service",
                       "gloss":  "服务 · 服役 · 公共设施",
                       "ipa":  "/ˈsɜːvɪs/",
@@ -5841,6 +6036,7 @@ window.WORDS_DATA = {
                 "anniversary":  ".card.m1[data-word=\"anniversary\"]{--mst-ink:#2A1820;--mst-accent:#8B1E3F;--mst-paper:#FDF7EC;--mst-hero:linear-gradient(135deg, #FCF1E4 0%, #FBE3E8 55%, #F5E5C6 100%);--mst-band:repeating-linear-gradient(90deg, #8B1E3F 0 22px, transparent 22px 24px, #E85A7C 24px 46px, transparent 46px 48px, #D4A028 48px 70px, transparent 70px 72px, #5C1F3F 72px 94px, transparent 94px 96px);}",
                 "annual":  ".card.m1[data-word=\"annual\"]{--mst-ink:#26301C;--mst-accent:#7CB342;--mst-paper:#FAF4E6;--mst-hero:linear-gradient(180deg, #FBF6EA 0%, #F7F0DC 50%, #FAF4E6 100%);--mst-band:repeating-linear-gradient(90deg, #7CB342 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #D9551E 48px 70px, transparent 70px 72px, #5B8FC9 72px 94px, transparent 94px 96px);}",
                 "anticipate":  ".card.m1[data-word=\"anticipate\"]{--mst-ink:#2A251C;--mst-accent:#9A7530;--mst-paper:#F4F0E7;--mst-hero:repeating-linear-gradient(180deg,rgba(154,117,48,0.07) 0 1px,transparent 1px 22px),#F4F0E7);}",
+                "appear":  ".card.m1[data-word=\"appear\"]{--mst-ink:#1C1D15;--mst-accent:#6E7A42;--mst-paper:#F7F3E8;--mst-hero:repeating-linear-gradient(45deg,rgba(110,122,66,0.05) 0 2px,transparent 2px 12px),#F7F3E8);}",
                 "apply":  ".card.m1[data-word=\"apply\"]{--mst-ink:#1A2026;--mst-accent:#35566B;--mst-paper:#F4F2EB;--mst-hero:radial-gradient(circle,rgba(53,86,107,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F2EB 0 62%,rgba(53,86,107,0.2) 62% 100%));}",
                 "appoint":  ".card.m1[data-word=\"appoint\"]{--mst-ink:#1B2028;--mst-accent:#2F4A6B;--mst-paper:#F4F1EA;--mst-hero:repeating-linear-gradient(45deg,rgba(47,74,107,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F4F1EA 0 62%,rgba(47,74,107,0.2) 62% 100%));}",
                 "approach":  ".card.m1[data-word=\"approach\"]{--mst-ink:#242A22;--mst-accent:#3F6B4F;--mst-paper:#F1EFE4;--mst-hero:#F1EFE4;}",
@@ -5873,6 +6069,7 @@ window.WORDS_DATA = {
                 "contrary":  ".card.m1[data-word=\"contrary\"]{--mst-ink:#1A1826;--mst-accent:#7B4EE6;--mst-paper:#F5F1E8;--mst-hero:linear-gradient(135deg, #EFE8FF 0%, #FBF6EA 50%, #FFF0D6 100%);--mst-band:repeating-linear-gradient(90deg, #7B4EE6 0 22px, transparent 22px 24px, #3ECFB2 24px 46px, transparent 46px 48px, #FFA53D 48px 70px, transparent 70px 72px, #3ECFB2 72px 94px, transparent 94px 96px);}",
                 "contrast":  ".card.m1[data-word=\"contrast\"]{--mst-ink:#1A1A2E;--mst-accent:#F5A93D;--mst-paper:#F5EFE4;--mst-hero:linear-gradient(90deg, #FBEED0 0%, #FBF5E8 48%, #FBF5E8 52%, #E2E8F7 100%);--mst-band:repeating-linear-gradient(90deg, #F5A93D 0 22px, transparent 22px 24px, #1A1A2E 24px 26px, transparent 26px 28px, #3A5FBF 28px 50px, transparent 50px 52px, #1A1A2E 52px 54px, transparent 54px 56px);}",
                 "contribute":  ".card.m1[data-word=\"contribute\"]{--mst-ink:#231A16;--mst-accent:#C2663F;--mst-paper:#F3EBDD;--mst-hero:#F3EBDD;}",
+                "control":  ".card.m1[data-word=\"control\"]{--mst-ink:#1A1D1E;--mst-accent:#3E6A78;--mst-paper:#F5F2E8;--mst-hero:repeating-linear-gradient(45deg,rgba(62,106,120,0.05) 0 2px,transparent 2px 12px),#F5F2E8);}",
                 "controversy":  ".card.m1[data-word=\"controversy\"]{--mst-ink:#1A1626;--mst-accent:#E63946;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(90deg, #FCE7E9 0%, #FBF6EA 48%, #FBF6EA 52%, #DEEAF8 100%);--mst-band:repeating-linear-gradient(90deg, #E63946 0 22px, transparent 22px 24px, #FFB627 24px 46px, transparent 46px 48px, #3A7BD5 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "convert":  ".card.m1[data-word=\"convert\"]{--mst-ink:#1C1A2E;--mst-accent:#3A4A94;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(120deg, #EEF2FB 0%, #FBF6EA 45%, #FCEFDC 100%);--mst-band:repeating-linear-gradient(90deg, #3A4A94 0 22px, transparent 22px 24px, #42C9B0 24px 46px, transparent 46px 48px, #F0A93C 48px 70px, transparent 70px 72px, #F26B5B 72px 94px, transparent 94px 96px);}",
                 "convince":  ".card.m1[data-word=\"convince\"]{--mst-ink:#141C24;--mst-accent:#37A3B8;--mst-paper:#F2F1EC;--mst-hero:#F2F1EC;}",
@@ -5886,6 +6083,7 @@ window.WORDS_DATA = {
                 "distinguish":  ".card.m1[data-word=\"distinguish\"]{--mst-ink:#1E2024;--mst-accent:#C2607A;--mst-paper:#FBFAF7;--mst-hero:#F0EEE9;}",
                 "distribute":  ".card.m1[data-word=\"distribute\"]{--mst-ink:#221C14;--mst-accent:#8A6A3C;--mst-paper:#F3F0EA;--mst-hero:radial-gradient(circle,rgba(138,106,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F0EA);}",
                 "diverse":  ".card.m1[data-word=\"diverse\"]{--mst-ink:#1E1A26;--mst-accent:#F26B5B;--mst-paper:#FBF6EC;--mst-hero:radial-gradient(ellipse at 25% 30%, rgba(242,107,91,.22) 0%, transparent 55%), radial-gradient(ellipse at 75% 40%, rgba(77,141,232,.18) 0%, transparent 55%), radial-gradient(ellipse at 50% 90%, rgba(168,94,191,.16) 0%, transparent 60%), #FCF8EE;--mst-band:repeating-linear-gradient(90deg, #F26B5B 0 22px, transparent 22px 24px, #3CB8A8 24px 46px, transparent 46px 48px, #E9B53C 48px 70px, transparent 70px 72px, #A85EBF 72px 94px, transparent 94px 96px, #4D8DE8 94px 116px, transparent 116px 118px, #7BA85E 118px 140px, transparent 140px 142px);}",
+                "effect":  ".card.m1[data-word=\"effect\"]{--mst-ink:#1A1C1E;--mst-accent:#3F5E78;--mst-paper:#F6F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),#F6F2E7);}",
                 "eliminate":  ".card.m1[data-word=\"eliminate\"]{--mst-ink:#1F1718;--mst-accent:#8C4A4A;--mst-paper:#F2EFEE;--mst-hero:repeating-linear-gradient(180deg,rgba(140,74,74,0.07) 0 1px,transparent 1px 22px),#F2EFEE);}",
                 "emphasize":  ".card.m1[data-word=\"emphasize\"]{--mst-ink:#241C18;--mst-accent:#B13E2C;--mst-paper:#F6F1EA;--mst-hero:repeating-linear-gradient(45deg,rgba(177,62,44,0.05) 0 2px,transparent 2px 12px),#F6F1EA);}",
                 "enable":  ".card.m1[data-word=\"enable\"]{--mst-ink:#0A0F1A;--mst-accent:#1A2744;--mst-paper:#F0EDE3;--mst-hero:#F0EDE3;--mst-band:repeating-linear-gradient(90deg, #C8853D 0 22px, transparent 22px 24px, #F5C042 24px 46px, transparent 46px 48px, #6B7A99 48px 70px, transparent 70px 72px, #FFF8E8 72px 94px, transparent 94px 96px);}",
@@ -5900,6 +6098,7 @@ window.WORDS_DATA = {
                 "expand":  ".card.m1[data-word=\"expand\"]{--mst-ink:#161B1E;--mst-accent:#2A7FA6;--mst-paper:#F2F4F2;--mst-hero:radial-gradient(circle,rgba(42,127,166,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F2F4F2);}",
                 "expose":  ".card.m1[data-word=\"expose\"]{--mst-ink:#1C1418;--mst-accent:#A8325A;--mst-paper:#F5F0EA;--mst-hero:#F5F0EA;}",
                 "facilitate":  ".card.m1[data-word=\"facilitate\"]{--mst-ink:#18241D;--mst-accent:#3E8A6E;--mst-paper:#EFF3F0;--mst-hero:radial-gradient(circle,rgba(62,138,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#EFF3F0);}",
+                "fall":  ".card.m1[data-word=\"fall\"]{--mst-ink:#1D1912;--mst-accent:#A8493A;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(circle,rgba(168,73,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E6);}",
                 "fasten":  ".card.m1[data-word=\"fasten\"]{--mst-ink:#0A1220;--mst-accent:#141C2E;--mst-paper:#F1EFEA;--mst-hero:#F1EFEA;--mst-band:repeating-linear-gradient(90deg, #F08A24 0 22px, transparent 22px 24px, #F5C042 24px 46px, transparent 46px 48px, #8A98AD 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "flexible":  ".card.m1[data-word=\"flexible\"]{--mst-ink:#222B20;--mst-accent:#5C7D4A;--mst-paper:#EEF1E9;--mst-hero:repeating-linear-gradient(180deg,rgba(92,125,74,0.07) 0 1px,transparent 1px 22px),#EEF1E9);}",
                 "force":  ".card.m1[data-word=\"force\"]{--mst-ink:#1B1813;--mst-accent:#A8623A;--mst-paper:#F5F1E7;--mst-hero:#F5F1E7;}",
@@ -5948,6 +6147,7 @@ window.WORDS_DATA = {
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#0B1626;--mst-accent:#3D6FB8;--mst-paper:#F1EFE7;--mst-hero:#F1EFE7;--mst-band:repeating-linear-gradient(90deg, #3D6FB8 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #5DD3D6 48px 70px, transparent 70px 72px, #C8CCD4 72px 94px, transparent 94px 96px);}",
+                "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
                 "social":  ".card.m1[data-word=\"social\"]{--mst-ink:#1B1913;--mst-accent:#7C5A9E;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;}",
                 "space":  ".card.m1[data-word=\"space\"]{--mst-ink:#0B0F1E;--mst-accent:#F5EFE0;--mst-paper:#F5EFE0;--mst-hero:#F5EFE0;--mst-band:repeating-linear-gradient(90deg, #B77BC9 0 20px, transparent 20px 22px, #F4A340 22px 42px, transparent 42px 44px, #78D9E0 44px 64px, transparent 64px 66px, #E85D4A 66px 86px, transparent 86px 88px);}",

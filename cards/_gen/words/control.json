@@ -1,0 +1,115 @@
+{
+  "word": "control",
+  "ipaUK": "kənˈtrəʊl",
+  "ipaUS": "kənˈtroʊl",
+  "pos": "n. & v.",
+  "gloss": "控制 · 管理 · 对照（实验）",
+  "skin": {
+    "name": "手里一根线",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F5F2E8", "paper2": "#E4DECB",
+      "accent": "#3E6A78", "accentSoft": "#D8E6EC",
+      "c2": "#A05E3C", "c2Soft": "#F0DCCE",
+      "c3": "#7E7A3E", "c3Soft": "#EAE7C9",
+      "ink": "#1A1D1E", "deep": "#212829"
+    }
+  },
+  "root": {
+    "stem": "contra-（对照）+ rotulus（卷册），中世纪拉丁 contrarotulus",
+    "origin": "中世纪拉丁 contra-（对照）+ rotulus（一卷账册）→ contrarotulus＝核对用的副本账册；后引申为「拿副本来核对、把住」",
+    "sense": "手里握着那本对照账 → 说了算、把得住：控制、管理；实验里用来对照的一组也叫 control"
+  },
+  "family": [
+    { "pos": "n.", "w": "control", "p": "/kənˈtrəʊl/", "m": "控制；管理；对照（组）" },
+    { "pos": "v.", "w": "control", "p": "/kənˈtrəʊl/", "m": "控制；支配；抑制" },
+    { "pos": "n.", "w": "controller", "p": "/kənˈtrəʊlə/", "m": "控制器；主管" },
+    { "pos": "adj.", "w": "controllable", "p": "/kənˈtrəʊləbl/", "m": "可控制的" },
+    { "pos": "adj.", "w": "uncontrolled", "p": "/ˌʌnkənˈtrəʊld/", "m": "不受控制的" },
+    { "pos": "n.", "w": "self-control", "p": "/ˌself kənˈtrəʊl/", "m": "自我克制" }
+  ],
+  "scene": {
+    "main": "男孩站在坡上放风筝，双手交替收线，风筝在头顶打转，线绷得笔直，他没抬头看，只盯着手里的线——飞多高由这根线说了算：控制",
+    "sub": "contra-（对照）+ rotulus（账册）→ 握着那本账：控制、管理。",
+    "template": "gears",
+    "labels": ["绷直的这一根"]
+  },
+  "collocations": [
+    { "pattern": "under control", "meaning": "在控制之下" },
+    { "pattern": "out of control", "meaning": "失控" },
+    { "pattern": "take control of", "meaning": "控制住、接管" },
+    { "pattern": "control over sb/sth", "meaning": "对……的控制权" },
+    { "pattern": "a control group", "meaning": "（实验）对照组" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The fire was soon brought under {{w}}.",
+      "cn": "火势很快被控制住了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car went out of {{w}} on the wet road.",
+      "cn": "汽车在湿滑路面上失控了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Parents cannot {{w}} every choice their children make.",
+      "cn": "父母无法控制孩子所做的每一个选择。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Half the patients formed the {{w}} group.",
+      "cn": "一半患者构成了对照组。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词搭配",
+      "text": "「对……的控制」用 control over，不用 control on。",
+      "wrong": "Parents have little control on their teens.",
+      "right": "Parents have little control over their teens."
+    },
+    {
+      "tip": "及物性",
+      "text": "control 作动词直接带宾语，不加 over。",
+      "wrong": "He controls over the budget.",
+      "right": "He controls the budget."
+    },
+    {
+      "tip": "语态",
+      "text": "「失控」固定说 out of control，不用 out of controlling。",
+      "wrong": "The situation is out of controlling.",
+      "right": "The situation is out of control."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["control", "握在手里、说了算", "control the speed"],
+      ["manage", "管理事务、应付得来", "manage a team"],
+      ["govern", "（依法、依制度）治理", "govern a country"],
+      ["regulate", "调节（温度、流量等）", "regulate body heat"],
+      ["command", "指挥（军队、局面）", "command the troops"],
+      ["check", "抑制、遏止（常指坏事物）", "check the spread"]
+    ],
+    "chant": "握在手里 control，打理事务 manage，依法治理 govern，调节流量 regulate，指挥局面 command，遏止蔓延 check。"
+  },
+  "fills": [
+    { "sentence": "The crowd was finally brought under ___.", "answer": "control", "hint": "under control：受控" },
+    { "sentence": "The situation is completely out of ___.", "answer": "control", "hint": "out of control：失控" },
+    { "sentence": "She has no ___ over her own schedule.", "answer": "control", "hint": "control over 搭配" },
+    { "sentence": "He lost ___ and shouted at everyone.", "answer": "self-control", "hint": "名词：自我克制" },
+    { "sentence": "The ___ group received no treatment.", "answer": "control", "hint": "对照组" }
+  ],
+  "review": [
+    "说出 control 的 3 个固定搭配",
+    "区分 control / manage / regulate",
+    "从 contrarotulus（对照账册）推出本义",
+    "复述男孩收线放风筝的画面"
+  ],
+  "writeSample": "A boy stands on the slope flying a kite, hands trading the line back and forth; the kite wheels overhead, the string pulled dead straight, and he watches only the string—how high it goes is up to that."
+}

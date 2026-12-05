@@ -1,0 +1,115 @@
+{
+  "word": "appear",
+  "ipaUK": "əˈpɪə",
+  "ipaUS": "əˈpɪr",
+  "pos": "v.",
+  "gloss": "出现 · 似乎 · 出庭",
+  "skin": {
+    "name": "草里探出头",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F7F3E8", "paper2": "#E7E0CC",
+      "accent": "#6E7A42", "accentSoft": "#E6EACF",
+      "c2": "#A05C3C", "c2Soft": "#F1DCD0",
+      "c3": "#506C7C", "c3Soft": "#DCE7ED",
+      "ink": "#1C1D15", "deep": "#292A1B"
+    }
+  },
+  "root": {
+    "stem": "appar-（显现），拉丁 apparere",
+    "origin": "拉丁 ad-（向）+ parere（露出、显现）→ apparere＝朝着人显现出来",
+    "sense": "本来没在那儿，忽然露出来被人看见 → 出现；（看在眼里）→ 似乎、好像"
+  },
+  "family": [
+    { "pos": "v.", "w": "appear", "p": "/əˈpɪə/", "m": "出现；似乎；出庭" },
+    { "pos": "n.", "w": "appearance", "p": "/əˈpɪərəns/", "m": "出现；外貌；出场" },
+    { "pos": "adj.", "w": "apparent", "p": "/əˈpærənt/", "m": "明显的；表面上的" },
+    { "pos": "adv.", "w": "apparently", "p": "/əˈpærəntli/", "m": "看来；据说" },
+    { "pos": "v.", "w": "disappear", "p": "/ˌdɪsəˈpɪə/", "m": "消失；不见" },
+    { "pos": "v.", "w": "reappear", "p": "/ˌriːəˈpɪə/", "m": "重新出现；再度露面" }
+  ],
+  "scene": {
+    "main": "孩子蹲在林间草丛边一动不动，一只野兔从草叶间探出半个身子，稍远处一只鹿也停下抬着头，光从树缝里斜下来——本来空着的，忽然露出来了：出现",
+    "sub": "ad-（向）+ parere（显现）→ 朝人露出来：出现。",
+    "template": "gears",
+    "labels": ["探出来的半个身子"]
+  },
+  "collocations": [
+    { "pattern": "appear in / on", "meaning": "出现在（某处、某刊物）" },
+    { "pattern": "appear to be / to do", "meaning": "似乎是；看来" },
+    { "pattern": "it appears that ...", "meaning": "看来……（形式主语）" },
+    { "pattern": "appear on stage", "meaning": "登台演出" },
+    { "pattern": "appear in court", "meaning": "出庭" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "A man suddenly {{w}}ed at the end of the street.",
+      "cn": "街尽头忽然出现了一个人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The results {{w}} to support the original theory.",
+      "cn": "结果看来支持原先的理论。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It {{w}}s that nobody had checked the figures.",
+      "cn": "看来没有人核对过这些数字。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She first {{w}}ed on screen at the age of six.",
+      "cn": "她六岁时首次出现在银幕上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句型",
+      "text": "appear 表「似乎」时后接 to do 或用 it appears that，不接 that 作宾语。",
+      "wrong": "He appears that he is tired.",
+      "right": "He appears to be tired."
+    },
+    {
+      "tip": "及物性",
+      "text": "appear 是不及物动词，不能说 appear sth。",
+      "wrong": "She appeared a smile.",
+      "right": "A smile appeared on her face."
+    },
+    {
+      "tip": "形近",
+      "text": "apparent 有两个意思：「明显的」和「表面的」。the apparent reason 常指「表面上的原因」。",
+      "wrong": "His apparent honesty was real, not apparent.",
+      "right": "His apparent honesty was only apparent, not real."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["appear", "从无到有地露出（中性）", "a man appeared"],
+      ["seem", "（凭印象）似乎", "it seems easy"],
+      ["look", "（凭外观）看起来", "you look tired"],
+      ["emerge", "从里面慢慢浮出、显露", "the sun emerged"],
+      ["show up", "（口语）露面、到场", "he never showed up"],
+      ["arise", "（问题）产生、发生", "problems arise"]
+    ],
+    "chant": "从无到有 appear，凭印象 seem，凭外观 look，慢慢浮出 emerge，口语到场 show up，问题发生 arise。"
+  },
+  "fills": [
+    { "sentence": "A boat ___ on the horizon at dawn.", "answer": "appeared", "hint": "过去式：出现" },
+    { "sentence": "He ___ to know nothing about it.", "answer": "appears", "hint": "appear to do" },
+    { "sentence": "It ___ that they had already left.", "answer": "appears", "hint": "it appears that" },
+    { "sentence": "Her sudden ___ surprised everyone.", "answer": "appearance", "hint": "名词：出现" },
+    { "sentence": "The stain ___ly came from red wine.", "answer": "apparent", "hint": "副词：看来（apparently）" }
+  ],
+  "review": [
+    "说出 appear 的 3 个固定搭配",
+    "区分 appear / seem / look",
+    "从 parere（显现）推出本义",
+    "复述草丛里兔子探头的画面"
+  ],
+  "writeSample": "A child crouches still by the grass; a hare pushes half its body out of the leaves, a deer lifts its head further off, light slanting through the trees—where nothing was, something shows."
+}

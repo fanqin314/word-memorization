@@ -1,0 +1,115 @@
+{
+  "word": "sense",
+  "ipaUK": "sens",
+  "ipaUS": "sens",
+  "pos": "n. & v.",
+  "gloss": "感觉 · 感官 · 意义",
+  "skin": {
+    "name": "闭眼闻香",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 118,
+    "palette": {
+      "paper": "#F8F3E6", "paper2": "#E9E0C9",
+      "accent": "#B2653A", "accentSoft": "#F4DDCE",
+      "c2": "#4E6A52", "c2Soft": "#DCE7DC",
+      "c3": "#7A6B9C", "c3Soft": "#E7E1F0",
+      "ink": "#1E1912", "deep": "#2B2114"
+    }
+  },
+  "root": {
+    "stem": "sens-（感知），拉丁 sentire",
+    "origin": "拉丁 sentire（感觉、察觉）→ 名词 sensus（感觉、意义）；同根还有 sentiment、sensitive",
+    "sense": "身体先察觉到 → 感觉（视、听、嗅、味、触）；心里察觉到的意思 → 意义、道理"
+  },
+  "family": [
+    { "pos": "n.", "w": "sense", "p": "/sens/", "m": "感觉；感官；意义；理智" },
+    { "pos": "v.", "w": "sense", "p": "/sens/", "m": "感觉到；察觉" },
+    { "pos": "adj.", "w": "sensible", "p": "/ˈsensəbl/", "m": "明智的；合情理的" },
+    { "pos": "adj.", "w": "sensitive", "p": "/ˈsensətɪv/", "m": "敏感的；灵敏的" },
+    { "pos": "n.", "w": "sensation", "p": "/senˈseɪʃn/", "m": "感觉；轰动" },
+    { "pos": "adj.", "w": "senseless", "p": "/ˈsensləs/", "m": "无意义的；失去知觉的" }
+  ],
+  "scene": {
+    "main": "女子闭着眼把橙子凑到鼻前，肩头松下来，嘴角微微上扬，桌上还摆着切开的半个——不用眼睛，鼻子先知道了：感觉",
+    "sub": "sentire（察觉）→ 身体先知道：感觉；心里明白的那层意思：意义。",
+    "template": "gears",
+    "labels": ["鼻子先知道"]
+  },
+  "collocations": [
+    { "pattern": "make sense", "meaning": "讲得通；有道理" },
+    { "pattern": "in a sense", "meaning": "从某种意义上说" },
+    { "pattern": "a sense of humour / duty", "meaning": "幽默感／责任感" },
+    { "pattern": "common sense", "meaning": "常识；常理" },
+    { "pattern": "the sense of sight", "meaning": "视觉（感官之一）" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "It makes no {{w}} to argue with him now.",
+      "cn": "现在跟他争辩没有意义。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In a {{w}}, the internet has made us less patient.",
+      "cn": "从某种意义上说，互联网让我们更没耐心了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good teacher has a strong {{w}} of responsibility.",
+      "cn": "好老师有强烈的责任感。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{d}} that something was wrong.",
+      "cn": "她察觉到有点不对劲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "短语",
+      "text": "make sense 是「讲得通、有道理」，不是「制造感觉」。",
+      "wrong": "His words made a sense to me.",
+      "right": "His words made sense to me."
+    },
+    {
+      "tip": "形近",
+      "text": "sensible 是「明智的」，sensitive 是「敏感的」，两个都从 sense 来但方向相反。",
+      "wrong": "She is very sensible to criticism.",
+      "right": "She is very sensitive to criticism."
+    },
+    {
+      "tip": "搭配",
+      "text": "「……感」用 a sense of + 名词，不加 the。",
+      "wrong": "He has the sense of humour.",
+      "right": "He has a sense of humour."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["sense", "五官之感；意义、道理", "a sense of smell"],
+      ["feel", "（动）觉得；摸起来", "feel cold"],
+      ["sensation", "（身心的）感觉、知觉；轰动", "a burning sensation"],
+      ["feeling", "情绪；感受（更主观）", "a feeling of guilt"],
+      ["meaning", "（词、句的）意思", "the meaning of the word"],
+      ["perception", "知觉；看法（书面）", "public perception"]
+    ],
+    "chant": "五官之感 sense，动词觉得 feel，身心知觉 sensation，主观情绪 feeling，词句之意 meaning，认知看法 perception。"
+  },
+  "fills": [
+    { "sentence": "This sentence doesn't make ___.", "answer": "sense", "hint": "make sense：讲得通" },
+    { "sentence": "He has a sharp ___ of smell.", "answer": "sense", "hint": "a sense of + 感官" },
+    { "sentence": "It was ___ of you to bring an umbrella.", "answer": "sensible", "hint": "形容词：明智的" },
+    { "sentence": "Her skin is very ___ to sunlight.", "answer": "sensitive", "hint": "形容词：敏感的" },
+    { "sentence": "The news caused a great ___.", "answer": "sensation", "hint": "名词：轰动" }
+  ],
+  "review": [
+    "说出 sense 的 3 个固定搭配",
+    "区分 sensible / sensitive / sensation",
+    "从 sentire（察觉）推出本义",
+    "复述女子闭眼闻橙子的画面"
+  ],
+  "writeSample": "A woman holds an orange to her nose with her eyes shut, shoulders dropping, the corner of her mouth lifting; half a fruit lies cut on the table—she knows it without looking."
+}
