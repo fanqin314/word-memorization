@@ -47,19 +47,19 @@ const ART = {
   arch: `
         <path class="kit-line" d="M118 200V92q0-48 48-48h568q48 0 48 48v108"/>
         <path class="kit-line dim" d="M138 200V96q0-30 30-30h564q30 0 30 30v104"/>
-        <g class="kit-line c1"><path d="M118 200h22"/><path d="M760 200h22"/></g>`,
+        <g class="kit-line"><path d="M118 200h24"/><path d="M758 200h24"/></g>`,
 
-  /* 斜带：左右顶部各一道色块，斜向切进来 */
+  /* 斜带：左右顶部各一道淡色带，斜向切进来 */
   ribbon: `
-        <path class="kit-soft c1" d="M-30 26L204 -6v42L-30 74z"/>
-        <path class="kit-soft c1" d="M930 26L696 -6v42L930 74z"/>
+        <path class="kit-soft mid" d="M-30 26L204 -6v42L-30 74z"/>
+        <path class="kit-soft mid" d="M930 26L696 -6v42L930 74z"/>
         <path class="kit-line dim" d="M-30 74L204 36M930 74L696 36"/>`,
 
-  /* 光束：两上角斜射下来的淡扇形 */
+  /* 光束：两上角斜射下来的光带（不是三角旗） */
   beam: `
-        <path class="kit-soft mid" d="M0 0h196L26 128z"/>
-        <path class="kit-soft mid" d="M900 0H704L874 128z"/>
-        <path class="kit-line dim" d="M196 0L26 128M704 0L874 128"/>`,
+        <path class="kit-soft" d="M0 0h156L62 122H0z"/>
+        <path class="kit-soft" d="M900 0H744L838 122h62z"/>
+        <path class="kit-line dim" d="M156 0L62 122M744 0L838 122"/>`,
 
   /* 刻度：两侧点阵 + 短刻度，度量感 */
   grid: `
@@ -76,7 +76,7 @@ const ART = {
   frame: `
         <path class="kit-line dim" d="M0 12H900"/>
         <path class="kit-line dim" d="M0 192H900"/>
-        <g class="kit-line c1">
+        <g class="kit-line">
           <path d="M30 12v18"/><path d="M870 12v18"/><path d="M30 192v-18"/><path d="M870 192v-18"/>
         </g>`
 };
@@ -119,11 +119,11 @@ const PRESETS = {
 
 const ART_CSS = `.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
 .hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
-.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.46;stroke-linecap:round;}
-.hero-art .kit-line.dim{opacity:.24;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
 .hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
-.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.11;}
-.hero-art .kit-soft.mid{fill-opacity:.2;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
 .hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}`;
 
 /* 默认字母配色：稳过深底与浅底两套主题。
