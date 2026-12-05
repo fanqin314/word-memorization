@@ -1,0 +1,115 @@
+{
+  "word": "source",
+  "ipaUK": "sɔːs",
+  "ipaUS": "sɔːrs",
+  "pos": "n.",
+  "gloss": "源头 · 水源 | 来源 | 出处",
+  "skin": {
+    "name": "溪水从山上下来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F6F1E4", "paper2": "#E2D9C4",
+      "accent": "#3C6E7A", "accentSoft": "#D2E2E6",
+      "c2": "#6B7A3E", "c2Soft": "#DFE4CB",
+      "c3": "#9A6A45", "c3Soft": "#EEDDCA",
+      "ink": "#1A1C1B", "deep": "#232A28"
+    }
+  },
+  "root": {
+    "stem": "拉丁 surgere（升起、涌出）→ 古法语 sourse（泉眼）",
+    "origin": "拉丁 surgere 指水从地下涌起，古法语把涌水的地方叫作 sourse，进入英语后泛指「东西涌出来的那一点」",
+    "sense": "水涌出来的地方 → 源头；消息涌出来的地方 → 来源；引文涌出来的地方 → 出处"
+  },
+  "family": [
+    { "pos": "n.", "w": "resource", "p": "/rɪˈsɔːs/", "m": "资源（可再涌出的东西）" },
+    { "pos": "adj.", "w": "resourceful", "p": "/rɪˈsɔːsfl/", "m": "足智多谋的" },
+    { "pos": "n.", "w": "sources", "p": "/ˈsɔːsɪz/", "m": "来源（复数）；消息人士" },
+    { "pos": "v.", "w": "source", "p": "/sɔːs/", "m": "采购、取得（原料）" },
+    { "pos": "n.", "w": "sourcing", "p": "/ˈsɔːsɪŋ/", "m": "采购、寻源" },
+    { "pos": "n.", "w": "source code", "p": "/sɔːs kəʊd/", "m": "源代码" }
+  ],
+  "scene": {
+    "main": "女子蹲在溪边用双手捧水，上游一道瀑布从岩壁跌下来，水沿石缝汇到她脚边——水涌出来的那一点，往下才成溪、成河",
+    "sub": "拉丁 surgere＝涌出：水涌出来的那一点",
+    "template": "source",
+    "labels": ["水从这里涌出"]
+  },
+  "collocations": [
+    { "pattern": "a source of", "meaning": "……的来源" },
+    { "pattern": "the source of the river", "meaning": "河流的源头" },
+    { "pattern": "a reliable source", "meaning": "可靠的消息来源" },
+    { "pattern": "source material", "meaning": "原始材料" },
+    { "pattern": "open source", "meaning": "开源的" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the river is a small spring in the mountains.",
+      "cn": "这条河的源头是山里的一个小泉眼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The internet has become a major {{w}} of information for students.",
+      "cn": "互联网已成为学生获取信息的主要来源。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Journalists must protect the identity of their {{w}}s.",
+      "cn": "记者必须保护消息来源的身份。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Stress is a common {{w}} of sleep problems.",
+      "cn": "压力是睡眠问题的常见来源。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「……的来源」用 a source of，不用 a source for；指具体某条河的源头用 the source of the river。",
+      "wrong": "Noise is a source for headaches.",
+      "right": "Noise is a source of headaches."
+    },
+    {
+      "tip": "可数",
+      "text": "source 是可数名词，泛指来源时要加 a 或用复数。",
+      "wrong": "We got the news from reliable source.",
+      "right": "We got the news from a reliable source."
+    },
+    {
+      "tip": "同族词",
+      "text": "resource 是「资源」，比 source 多一个 re-（反复），指可以反复取用的东西。",
+      "wrong": "Water is a limited source in this area.",
+      "right": "Water is a limited resource in this area."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["source", "源头（最初的出处）", "the source of the river"],
+      ["origin", "起源（时间上的起点）", "the origin of the word"],
+      ["resource", "资源（可反复取用）", "natural resources"],
+      ["root", "根源（问题的根）", "the root of the problem"],
+      ["cause", "原因（导致结果）", "the cause of the fire"],
+      ["reference", "参考出处", "a list of references"]
+    ],
+    "chant": "最初出处 source，时间起点 origin，可反复取用 resource，问题根源 root，导致结果 cause，参考出处 reference。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the Nile lies far to the south.", "answer": "source", "hint": "名词：源头" },
+    { "sentence": "This website is a good ___ of free material.", "answer": "source", "hint": "名词：来源（a source of）" },
+    { "sentence": "Please name the ___ of your quotation.", "answer": "source", "hint": "名词：出处" },
+    { "sentence": "Water is our most precious natural ___ .", "answer": "resource", "hint": "名词：资源（resource）" },
+    { "sentence": "The ___ of the fire is still unknown.", "answer": "cause", "hint": "名词：原因（近义替换）" }
+  ],
+  "review": [
+    "复述溪边捧水的画面",
+    "记住 a source of 的介词",
+    "区分 source / origin / resource",
+    "说出 source 的三种意思"
+  ],
+  "writeSample": "She crouches at the edge of the stream and cups the cold water in both hands, a fall dropping from the rock wall above her into the pool at her feet—the one point where the water comes out, before it runs down into creek and river."
+}

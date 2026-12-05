@@ -1,0 +1,115 @@
+{
+  "word": "product",
+  "ipaUK": "ˈprɒdʌkt",
+  "ipaUS": "ˈprɑːdʌkt",
+  "pos": "n.",
+  "gloss": "产品 · 产物 | 结果 | 乘积",
+  "skin": {
+    "name": "摆上货架的那一瓶",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#FAF3E4", "paper2": "#E8D8BE",
+      "accent": "#B4622C", "accentSoft": "#F3DDC7",
+      "c2": "#3F6656", "c2Soft": "#D5E4DC",
+      "c3": "#8C5A7A", "c3Soft": "#EEDCE5",
+      "ink": "#1D1A15", "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 pro-（向前）+ ducere（引导）→ producere（引出、带出）",
+    "origin": "拉丁 producere＝向前引出，指把东西从土地、原料里「引出来」；过去分词 productus 指「被带出来的东西」，17 世纪起专指生产出来的物品",
+    "sense": "向前引出来的东西 → 产品；努力引出来的结果 → 产物；乘法引出来的数 → 乘积"
+  },
+  "family": [
+    { "pos": "v.", "w": "produce", "p": "/prəˈdjuːs/", "m": "生产；produce /ˈprɒdjuːs/ 名词指农产品" },
+    { "pos": "n.", "w": "production", "p": "/prəˈdʌkʃn/", "m": "生产；产量" },
+    { "pos": "adj.", "w": "productive", "p": "/prəˈdʌktɪv/", "m": "多产的、富有成效的" },
+    { "pos": "n.", "w": "productivity", "p": "/ˌprɒdʌkˈtɪvəti/", "m": "生产率" },
+    { "pos": "n.", "w": "producer", "p": "/prəˈdjuːsə/", "m": "生产者；制片人" },
+    { "pos": "n.", "w": "by-product", "p": "/ˈbaɪ prɒdʌkt/", "m": "副产品" }
+  ],
+  "scene": {
+    "main": "杂货店的木架前，女子踮脚把一瓶果酱摆上货架，架上一层层排满罐子，每只都贴着手写标签——pro-（向前）+ ducere（引出）：被带出来、摆上架的东西",
+    "sub": "producere＝向前引出：从原料里引出来、摆上货架的那一件",
+    "template": "product",
+    "labels": ["带出来摆上架"]
+  },
+  "collocations": [
+    { "pattern": "a new product", "meaning": "新产品" },
+    { "pattern": "product quality", "meaning": "产品质量" },
+    { "pattern": "launch a product", "meaning": "推出一款产品" },
+    { "pattern": "dairy products", "meaning": "乳制品" },
+    { "pattern": "the product of", "meaning": "……的产物、结果" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company plans to launch a new {{w}} next spring.",
+      "cn": "公司计划明年春天推出新产品。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her success is the {{w}} of years of quiet effort.",
+      "cn": "她的成功是多年默默努力的结果。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Dairy {{w}}s should be kept in the fridge.",
+      "cn": "乳制品应当放在冰箱里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Consumers care more about {{w}} quality than about price.",
+      "cn": "消费者更在意产品质量，而不是价格。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数",
+      "text": "product 是可数名词，泛指「产品」时要用复数 products。",
+      "wrong": "The factory makes a lot of product every day.",
+      "right": "The factory makes a lot of products every day."
+    },
+    {
+      "tip": "重音",
+      "text": "produce 作动词读 /prəˈdjuːs/（重音在后），作名词指「农产品」读 /ˈprɒdjuːs/（重音在前），且不可数。",
+      "wrong": "The market sells fresh produces.",
+      "right": "The market sells fresh produce."
+    },
+    {
+      "tip": "词的形状",
+      "text": "「产量」是 production，「生产率」是 productivity，两者不能互换。",
+      "wrong": "New machines raised the production of each worker.",
+      "right": "New machines raised the productivity of each worker."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["product", "产品（可数，单个物件）", "a new product"],
+      ["produce", "农产品（不可数，统称）", "fresh produce"],
+      ["production", "生产（过程）；产量", "mass production"],
+      ["productivity", "生产率（单位投入的产出）", "raise productivity"],
+      ["merchandise", "商品（统称，不可数）", "sporting merchandise"],
+      ["output", "产出总量", "factory output"]
+    ],
+    "chant": "一件产品 product，农产品 produce，生产产量 production，生产率 productivity，统称商品 merchandise，产出总量 output。"
+  },
+  "fills": [
+    { "sentence": "They will launch a new ___ in May.", "answer": "product", "hint": "名词：产品" },
+    { "sentence": "This painting is the ___ of ten years' work.", "answer": "product", "hint": "名词：产物" },
+    { "sentence": "The farm sells fresh ___ at the gate.", "answer": "produce", "hint": "名词：农产品（不可数）" },
+    { "sentence": "Car ___ ion fell sharply last year.", "answer": "product", "hint": "名词：产量（production）" },
+    { "sentence": "New software raised ___ ivity by a third.", "answer": "product", "hint": "名词：生产率（productivity）" }
+  ],
+  "review": [
+    "复述货架前摆罐子的画面",
+    "区分 product / produce / production",
+    "用 the product of 造一句话",
+    "说出 product 的三种意思"
+  ],
+  "writeSample": "In a corner grocery she reaches up to set a jar of jam on the wooden shelf, rows of tins already lined up behind her, each one carrying a hand-written label—something drawn out of raw material and set out for sale."
+}

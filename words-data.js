@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:10:26",
+    "generated":  "2026-12-05 21:21:00",
     "words":  [
                   {
                       "word":  "abandon",
@@ -5060,6 +5060,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "organization",
+                      "gloss":  "组织 · 机构 | 组织工作 | 条理",
+                      "ipa":  "/ˌɔːɡənaɪˈzeɪʃn/",
+                      "pos":  "n.",
+                      "file":  "cards/o/organization.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "希腊 organon（工具、器官）→ 拉丁 organizare（使成器官）（希腊 organon 本指乐器、工具，也指身体的器官——每个器官各司其职、合起来才是一个活体；拉丁语 organizare 由此指「把零散的部分安排成有功能的整体」） → \"像器官那样各司其职 → 组织；这样构成的团体 → 机构；把事情安排得有条理 → 组织工作\" → 组织",
+                      "scene":  "organization = 鸟舍里三个人各管一摊：一人站在架前给鸟笼换水，一人蹲在地上撒食，还有一人在桌边登记鸟的名字，笼子排成整整齐齐的行——各管一处，合起来才转得动。",
+                      "q":  [
+                                {
+                                    "q":  "She works for a non-profit \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "rganization",
+                                    "h":  "名词：组织"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the trip took weeks.",
+                                    "a":  "rganization",
+                                    "h":  "名词：组织工作"
+                                },
+                                {
+                                    "q":  "He is the chief \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e er of the festival.",
+                                    "a":  "rganiz",
+                                    "h":  "名词：组织者（organizer）"
+                                },
+                                {
+                                    "q":  "The heart is a vital \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "rgan",
+                                    "h":  "名词：器官（近义辨析）"
+                                },
+                                {
+                                    "q":  "The lab is a famous research \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "nstitution",
+                                    "h":  "名词：机构（近义替换）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "period",
                       "gloss":  "时期 · 阶段 | 一节课 | 句号",
                       "ipa":  "/ˈpɪəriəd/",
@@ -5411,6 +5450,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "product",
+                      "gloss":  "产品 · 产物 | 结果 | 乘积",
+                      "ipa":  "/ˈprɒdʌkt/",
+                      "pos":  "n.",
+                      "file":  "cards/p/product.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 pro-（向前）+ ducere（引导）→ producere（引出、带出）（拉丁 producere＝向前引出，指把东西从土地、原料里「引出来」；过去分词 productus 指「被带出来的东西」，17 世纪起专指生产出来的物品） → \"向前引出来的东西 → 产品；努力引出来的结果 → 产物；乘法引出来的数 → 乘积\" → 产品",
+                      "scene":  "product = 杂货店的木架前，女子踮脚把一瓶果酱摆上货架，架上一层层排满罐子，每只都贴着手写标签——pro-（向前）+ ducere（引出）：被带出来、摆上架的东西。",
+                      "q":  [
+                                {
+                                    "q":  "They will launch a new \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in May.",
+                                    "a":  "roduct",
+                                    "h":  "名词：产品"
+                                },
+                                {
+                                    "q":  "This painting is the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of ten years\u0027 work.",
+                                    "a":  "roduct",
+                                    "h":  "名词：产物"
+                                },
+                                {
+                                    "q":  "The farm sells fresh \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the gate.",
+                                    "a":  "roduce",
+                                    "h":  "名词：农产品（不可数）"
+                                },
+                                {
+                                    "q":  "Car \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ion fell sharply last year.",
+                                    "a":  "roduct",
+                                    "h":  "名词：产量（production）"
+                                },
+                                {
+                                    "q":  "New software raised \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ivity by a third.",
+                                    "a":  "roduct",
+                                    "h":  "名词：生产率（productivity）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "program",
                       "gloss":  "节目 · 程序 · 计划 | 编程",
                       "ipa":  "/ˈprəʊɡræm/",
@@ -5602,6 +5680,45 @@ window.WORDS_DATA = {
                                     "q":  "He was accused of \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the minister out of context.",
                                     "a":  "isquoting",
                                     "h":  "介词 of 后用 -ing：错误引用"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "realize",
+                      "gloss":  "意识到 · 认识到 | 实现 | （钱）变现",
+                      "ipa":  "/ˈrɪəlaɪz/",
+                      "pos":  "v.",
+                      "file":  "cards/r/realize.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "real（真实的）+ -ize（使……化）→ 使成为真的（real 来自拉丁 realis（实有的），加上 -ize 就是「使成真、使落到实有」；17 世纪先有「把财产变现」的用法，再引申出「把想法看清、落实」） → \"使落到实有 → 实现；心里看清了实情 → 意识到；把资产变成现钱 → 变现\" → 意识到",
+                      "scene":  "realize = 男子停在半开的门口，手还扶着门框，脸侧浮起一只圆框，框里正是屋内的景象——他站在门外，忽然把屋里的事看明白了。",
+                      "q":  [
+                                {
+                                    "q":  "I suddenly \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that I had left my keys inside.",
+                                    "a":  "ealized",
+                                    "h":  "动词过去式：意识到"
+                                },
+                                {
+                                    "q":  "She worked hard to \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her dream.",
+                                    "a":  "ealize",
+                                    "h":  "动词：实现"
+                                },
+                                {
+                                    "q":  "Few people \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e how much water a farm uses.",
+                                    "a":  "ealize",
+                                    "h":  "动词：意识到"
+                                },
+                                {
+                                    "q":  "I didn\u0027t \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e him in the crowd at first.",
+                                    "a":  "ecognize",
+                                    "h":  "动词：认出（辨析）"
+                                },
+                                {
+                                    "q":  "After ten years his dream finally came \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "rue",
+                                    "h":  "形容词：come true（成真）"
                                 }
                             ]
                   },
@@ -6109,6 +6226,45 @@ window.WORDS_DATA = {
                                     "q":  "Children learn to \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e through play.",
                                     "a":  "ocialize",
                                     "h":  "动词：社交"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "source",
+                      "gloss":  "源头 · 水源 | 来源 | 出处",
+                      "ipa":  "/sɔːs/",
+                      "pos":  "n.",
+                      "file":  "cards/s/source.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 surgere（升起、涌出）→ 古法语 sourse（泉眼）（拉丁 surgere 指水从地下涌起，古法语把涌水的地方叫作 sourse，进入英语后泛指「东西涌出来的那一点」） → \"水涌出来的地方 → 源头；消息涌出来的地方 → 来源；引文涌出来的地方 → 出处\" → 源头",
+                      "scene":  "source = 女子蹲在溪边用双手捧水，上游一道瀑布从岩壁跌下来，水沿石缝汇到她脚边——水涌出来的那一点，往下才成溪、成河。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the Nile lies far to the south.",
+                                    "a":  "ource",
+                                    "h":  "名词：源头"
+                                },
+                                {
+                                    "q":  "This website is a good \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of free material.",
+                                    "a":  "ource",
+                                    "h":  "名词：来源（a source of）"
+                                },
+                                {
+                                    "q":  "Please name the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of your quotation.",
+                                    "a":  "ource",
+                                    "h":  "名词：出处"
+                                },
+                                {
+                                    "q":  "Water is our most precious natural \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "esource",
+                                    "h":  "名词：资源（resource）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the fire is still unknown.",
+                                    "a":  "ause",
+                                    "h":  "名词：原因（近义替换）"
                                 }
                             ]
                   },
@@ -6927,6 +7083,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "wall",
+                      "gloss":  "墙 · 墙壁 | 围墙 | 屏障",
+                      "ipa":  "/wɔːl/",
+                      "pos":  "n.",
+                      "file":  "cards/w/wall.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 vallum（壁垒、土垒）→ 古英语 weall（罗马人用 vallum 指军营外围的土垒与栅栏，这个词随拉丁语进入日耳曼语，古英语作 weall，一直指「垒起来挡住去路的东西」） → \"用土石垒起挡住去路的 → 墙；围住一座城的 → 城墙；看不见但挡人的 → 屏障\" → 墙",
+                      "scene":  "wall = 院子里男人弯腰把砖一块块砌上墙，砖缝对齐，旁边停着装满砖的手推车，墙已经齐到胸口——一块压一块，垒起来就挡住了去路。",
+                      "q":  [
+                                {
+                                    "q":  "They built a stone \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e around the yard.",
+                                    "a":  "all",
+                                    "h":  "名词：围墙"
+                                },
+                                {
+                                    "q":  "The photo hangs on the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e above the desk.",
+                                    "a":  "all",
+                                    "h":  "名词：墙（表面用 on）"
+                                },
+                                {
+                                    "q":  "We walked along the Great \u003cspan class=\"first-letter\"\u003eW\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for two hours.",
+                                    "a":  "all",
+                                    "h":  "专有名词：长城（首字母大写）"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed off one corner as a study.",
+                                    "a":  "all",
+                                    "h":  "动词：用墙隔开（walled off）"
+                                },
+                                {
+                                    "q":  "Cost was the biggest \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to change.",
+                                    "a":  "arrier",
+                                    "h":  "名词：屏障（近义替换）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "watertight",
                       "gloss":  "防水的 · 水密的 · 无懈可击",
                       "ipa":  "/ˈwɔːtətaɪt/",
@@ -7318,6 +7513,7 @@ window.WORDS_DATA = {
                 "offer":  ".card.m1[data-word=\"offer\"]{--mst-ink:#1B1A17;--mst-accent:#3F6478;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(circle,rgba(63,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E6);}",
                 "official":  ".card.m1[data-word=\"official\"]{--mst-ink:#191B1C;--mst-accent:#3C566F;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(60,86,111,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
                 "ongoing":  ".card.m1[data-word=\"ongoing\"]{--mst-ink:#0A1A18;--mst-accent:#0C3634;--mst-paper:#EFF5F2;--mst-hero:#EFF5F2;--mst-band:repeating-linear-gradient(90deg, #2AA198 0 22px, transparent 22px 24px, #F0A93C 24px 46px, transparent 46px 48px, #7B5EA7 48px 70px, transparent 70px 72px, #E86A5A 72px 94px, transparent 94px 96px);}",
+                "organization":  ".card.m1[data-word=\"organization\"]{--mst-ink:#1B1A16;--mst-accent:#5F7248;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),#F8F2E5);}",
                 "period":  ".card.m1[data-word=\"period\"]{--mst-ink:#1B1916;--mst-accent:#8C6A3C;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(140,106,60,0.05) 0 2px,transparent 2px 12px),#FAF4E8);}",
                 "persist":  ".card.m1[data-word=\"persist\"]{--mst-ink:#1C211A;--mst-accent:#6B8A4A;--mst-paper:#F3F1E6;--mst-hero:radial-gradient(circle,rgba(107,138,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F1E6);}",
                 "player":  ".card.m1[data-word=\"player\"]{--mst-ink:#181B18;--mst-accent:#2F6B4F;--mst-paper:#F3EEE2;--mst-hero:repeating-linear-gradient(45deg,rgba(47,107,79,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F3EEE2 0 62%,rgba(47,107,79,0.2) 62% 100%));}",
@@ -7327,11 +7523,13 @@ window.WORDS_DATA = {
                 "president":  ".card.m1[data-word=\"president\"]{--mst-ink:#1B1815;--mst-accent:#7A3B3B;--mst-paper:#F5F2E9;--mst-hero:repeating-linear-gradient(180deg,rgba(122,59,59,0.07) 0 1px,transparent 1px 22px),#F5F2E9);}",
                 "prevent":  ".card.m1[data-word=\"prevent\"]{--mst-ink:#161A1E;--mst-accent:#D3A61F;--mst-paper:#F4F1E6;--mst-hero:#F4F1E6;}",
                 "process":  ".card.m1[data-word=\"process\"]{--mst-ink:#1C1A14;--mst-accent:#9A6038;--mst-paper:#F7F2E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(154,96,56,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(154,96,56,0.06) 0%,transparent 72%),#F7F2E9);}",
+                "product":  ".card.m1[data-word=\"product\"]{--mst-ink:#1D1A15;--mst-accent:#B4622C;--mst-paper:#FAF3E4;--mst-hero:repeating-linear-gradient(0deg,rgba(180,98,44,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(180,98,44,0.05) 0 1px,transparent 1px 26px),#FAF3E4);}",
                 "program":  ".card.m1[data-word=\"program\"]{--mst-ink:#F2EFE6;--mst-accent:#4E7A55;--mst-paper:#1E2422;--mst-hero:#1E2422;}",
                 "project":  ".card.m1[data-word=\"project\"]{--mst-ink:#F2EFE6;--mst-accent:#C79A5B;--mst-paper:#1E2422;--mst-hero:#1E2422;}",
                 "proof":  ".card.m1[data-word=\"proof\"]{--mst-ink:#0A1A18;--mst-accent:#0E2E2A;--mst-paper:#F2EFE4;--mst-hero:#F2EFE4;--mst-band:repeating-linear-gradient(90deg, #2DD4BF 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #A3282A 48px 70px, transparent 70px 72px, #8B6F47 72px 94px, transparent 94px 96px);}",
                 "prospect":  ".card.m1[data-word=\"prospect\"]{--mst-ink:#2A231B;--mst-accent:#B07142;--mst-paper:#F4EFE8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(176,113,66,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(176,113,66,0.06) 0%,transparent 72%),#F4EFE8);}",
                 "quota":  ".card.m1[data-word=\"quota\"]{--mst-ink:#1E1B19;--mst-accent:#A33B32;--mst-paper:#F1EEE9;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(163,59,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(163,59,50,0.06) 0%,transparent 72%),#F1EEE9);}",
+                "realize":  ".card.m1[data-word=\"realize\"]{--mst-ink:#1D1915;--mst-accent:#A8702E;--mst-paper:#FAF3E3;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,112,46,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,112,46,0.06) 0%,transparent 72%),#FAF3E3);}",
                 "reduce":  ".card.m1[data-word=\"reduce\"]{--mst-ink:#262423;--mst-accent:#B5533C;--mst-paper:#F5EDE8;--mst-hero:#F5EDE8;}",
                 "reflect":  ".card.m1[data-word=\"reflect\"]{--mst-ink:#232030;--mst-accent:#6A5C86;--mst-paper:#F0EEF3;--mst-hero:repeating-linear-gradient(180deg,rgba(106,92,134,0.07) 0 1px,transparent 1px 22px),#F0EEF3);}",
                 "reform":  ".card.m1[data-word=\"reform\"]{--mst-ink:#1A1610;--mst-accent:#A8452F;--mst-paper:#F4EEE2;--mst-hero:linear-gradient(180deg, #F6E6CE 0%, #EFD9BC 40%, #E2C9A5 100%);--mst-band:repeating-linear-gradient(90deg, #A8452F 0 22px, transparent 22px 24px, #D98A24 24px 46px, transparent 46px 48px, #2E8B7F 48px 70px, transparent 70px 72px, #3E4E66 72px 94px, transparent 94px 96px);}",
@@ -7345,6 +7543,7 @@ window.WORDS_DATA = {
                 "site":  ".card.m1[data-word=\"site\"]{--mst-ink:#1B1916;--mst-accent:#8A5A32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",
                 "situation":  ".card.m1[data-word=\"situation\"]{--mst-ink:#F2EFE5;--mst-accent:#C89A62;--mst-paper:#1E2326;--mst-hero:#1E2326;}",
                 "social":  ".card.m1[data-word=\"social\"]{--mst-ink:#1B1913;--mst-accent:#7C5A9E;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;}",
+                "source":  ".card.m1[data-word=\"source\"]{--mst-ink:#1A1C1B;--mst-accent:#3C6E7A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(60,110,122,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "space":  ".card.m1[data-word=\"space\"]{--mst-ink:#0B0F1E;--mst-accent:#F5EFE0;--mst-paper:#F5EFE0;--mst-hero:#F5EFE0;--mst-band:repeating-linear-gradient(90deg, #B77BC9 0 20px, transparent 20px 22px, #F4A340 22px 42px, transparent 42px 44px, #78D9E0 44px 64px, transparent 64px 66px, #E85D4A 66px 86px, transparent 86px 88px);}",
                 "spend":  ".card.m1[data-word=\"spend\"]{--mst-ink:#1D1812;--mst-accent:#9E5A33;--mst-paper:#F7F1E6;--mst-hero:repeating-linear-gradient(45deg,rgba(158,90,51,0.05) 0 2px,transparent 2px 12px),#F7F1E6);}",
                 "sufficient":  ".card.m1[data-word=\"sufficient\"]{--mst-ink:#1B2B27;--mst-accent:#3F7A6A;--mst-paper:#EDF2F0;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(63,122,106,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,122,106,0.06) 0%,transparent 72%),#EDF2F0);}",
@@ -7366,6 +7565,7 @@ window.WORDS_DATA = {
                 "value":  ".card.m1[data-word=\"value\"]{--mst-ink:#1B1916;--mst-accent:#8A6A2F;--mst-paper:#F9F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),#F9F2E5);}",
                 "versatile":  ".card.m1[data-word=\"versatile\"]{--mst-ink:#1C1F1C;--mst-accent:#C0392B;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(192,57,43,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
                 "view":  ".card.m1[data-word=\"view\"]{--mst-ink:#1A1B18;--mst-accent:#4A6E5A;--mst-paper:#FAF5EA;--mst-hero:repeating-linear-gradient(45deg,rgba(74,110,90,0.05) 0 2px,transparent 2px 12px),#FAF5EA);}",
+                "wall":  ".card.m1[data-word=\"wall\"]{--mst-ink:#1C1915;--mst-accent:#A85436;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,84,54,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F7F0E2 0 62%,rgba(168,84,54,0.2) 62% 100%));}",
                 "watertight":  ".card.m1[data-word=\"watertight\"]{--mst-ink:#06101A;--mst-accent:#0A1626;--mst-paper:#EEF2F4;--mst-hero:#EEF2F4;--mst-band:repeating-linear-gradient(90deg, #F2B233 0 22px, transparent 22px 24px, #3CB8D4 24px 46px, transparent 46px 48px, #1B5C8A 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "weave":  ".card.m1[data-word=\"weave\"]{--mst-ink:#2B2118;--mst-accent:#FAF2E0;--mst-hero:linear-gradient(180deg, #FFF8E8 0%, #FAF2E0 100%);--mst-band:repeating-linear-gradient(90deg, #B33A1F 0 24px, #E9A324 24px 48px, #1B3A5F 48px 72px, #2A7E6B 72px 96px);}",
                 "within":  ".card.m1[data-word=\"within\"]{--mst-ink:#1C1A14;--mst-accent:#A2543C;--mst-paper:#F6F3E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(162,84,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(162,84,60,0.06) 0%,transparent 72%),#F6F3E9);}",

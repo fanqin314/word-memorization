@@ -1,0 +1,115 @@
+{
+  "word": "organization",
+  "ipaUK": "ˌɔːɡənaɪˈzeɪʃn",
+  "ipaUS": "ˌɔːrɡənəˈzeɪʃn",
+  "pos": "n.",
+  "gloss": "组织 · 机构 | 组织工作 | 条理",
+  "skin": {
+    "name": "各管一处，凑成一个整体",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 70,
+    "palette": {
+      "paper": "#F8F2E5", "paper2": "#E6DAC1",
+      "accent": "#5F7248", "accentSoft": "#DCE4CF",
+      "c2": "#B4622C", "c2Soft": "#F2DFC9",
+      "c3": "#3E6470", "c3Soft": "#D6E3E7",
+      "ink": "#1B1A16", "deep": "#25281E"
+    }
+  },
+  "root": {
+    "stem": "希腊 organon（工具、器官）→ 拉丁 organizare（使成器官）",
+    "origin": "希腊 organon 本指乐器、工具，也指身体的器官——每个器官各司其职、合起来才是一个活体；拉丁语 organizare 由此指「把零散的部分安排成有功能的整体」",
+    "sense": "像器官那样各司其职 → 组织；这样构成的团体 → 机构；把事情安排得有条理 → 组织工作"
+  },
+  "family": [
+    { "pos": "v.", "w": "organize", "p": "/ˈɔːɡənaɪz/", "m": "组织、安排" },
+    { "pos": "adj.", "w": "organized", "p": "/ˈɔːɡənaɪzd/", "m": "有条理的；有组织的" },
+    { "pos": "n.", "w": "organizer", "p": "/ˈɔːɡənaɪzə/", "m": "组织者" },
+    { "pos": "adj.", "w": "organizational", "p": "/ˌɔːɡənaɪˈzeɪʃənl/", "m": "组织上的" },
+    { "pos": "n.", "w": "organism", "p": "/ˈɔːɡənɪzəm/", "m": "生物体" },
+    { "pos": "n.", "w": "organ", "p": "/ˈɔːɡən/", "m": "器官；风琴" }
+  ],
+  "scene": {
+    "main": "鸟舍里三个人各管一摊：一人站在架前给鸟笼换水，一人蹲在地上撒食，还有一人在桌边登记鸟的名字，笼子排成整整齐齐的行——各管一处，合起来才转得动",
+    "sub": "organon＝器官：每部分各司其职，合起来才是一个整体",
+    "template": "organization",
+    "labels": ["各管一处"]
+  },
+  "collocations": [
+    { "pattern": "a non-profit organization", "meaning": "非营利组织" },
+    { "pattern": "an international organization", "meaning": "国际组织" },
+    { "pattern": "organizational structure", "meaning": "组织结构" },
+    { "pattern": "a student organization", "meaning": "学生组织、社团" },
+    { "pattern": "the organization of", "meaning": "……的组织安排" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works for an international {{w}} based in Geneva.",
+      "cn": "她在日内瓦的一家国际组织工作。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the whole event took three months.",
+      "cn": "整个活动的组织工作花了三个月。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He joined a student {{w}} in his first year.",
+      "cn": "他大一加入了一个学生社团。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Good {{w}} saves far more time than it costs.",
+      "cn": "良好的条理省下的时间远多于它花掉的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "英式拼 organization 与 organisation 都对；但同族动词是 organize / organise，名词词尾是 -ation，别写成 organizetion。",
+      "wrong": "She is the organizetion leader.",
+      "right": "She is the organization leader."
+    },
+    {
+      "tip": "重音",
+      "text": "organization 重音在倒数第二个音节 zeɪ，读 /ˌɔːɡənaɪˈzeɪʃn/，别读成 ˈɔːɡənaɪzeɪʃn。",
+      "wrong": "OR-gan-i-za-tion（重音在首）",
+      "right": "or-gan-i-ZA-tion（重音在 za）"
+    },
+    {
+      "tip": "近义",
+      "text": "organization 指「组织、机构」；organ 是「器官、风琴」，organism 是「生物体」，三者不能互换。",
+      "wrong": "The heart is an important organization.",
+      "right": "The heart is an important organ."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["organization", "组织、机构（有结构的团体）", "a non-profit organization"],
+      ["institution", "机构（公共、制度性）", "a research institution"],
+      ["association", "协会（自愿结成的）", "a football association"],
+      ["company", "公司（商业实体）", "a software company"],
+      ["agency", "代理机构（办事的）", "a travel agency"],
+      ["union", "工会；联盟", "a trade union"]
+    ],
+    "chant": "有结构的 organization，公共制度 institution，自愿结成 association，商业实体 company，办事代理 agency，工会联盟 union。"
+  },
+  "fills": [
+    { "sentence": "She works for a non-profit ___ .", "answer": "organization", "hint": "名词：组织" },
+    { "sentence": "The ___ of the trip took weeks.", "answer": "organization", "hint": "名词：组织工作" },
+    { "sentence": "He is the chief ___ er of the festival.", "answer": "organiz", "hint": "名词：组织者（organizer）" },
+    { "sentence": "The heart is a vital ___ .", "answer": "organ", "hint": "名词：器官（近义辨析）" },
+    { "sentence": "The lab is a famous research ___ .", "answer": "institution", "hint": "名词：机构（近义替换）" }
+  ],
+  "review": [
+    "复述鸟舍里三人分工的画面",
+    "记住 organization 的重音位置",
+    "区分 organization / institution / agency",
+    "用 a non-profit organization 造一句"
+  ],
+  "writeSample": "In the aviary three people each hold one corner of the work: one refills the water dishes along the shelf, one scatters seed on the floor, one writes every bird's name in a ledger, the cages standing in even rows behind them—each part minding its own job so the whole place keeps running."
+}

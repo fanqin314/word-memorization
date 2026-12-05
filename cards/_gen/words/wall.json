@@ -1,0 +1,115 @@
+{
+  "word": "wall",
+  "ipaUK": "wɔːl",
+  "ipaUS": "wɔːl",
+  "pos": "n.",
+  "gloss": "墙 · 墙壁 | 围墙 | 屏障",
+  "skin": {
+    "name": "一块砖一块砖垒起来",
+    "hero": "split",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F7F0E2", "paper2": "#E5D6BC",
+      "accent": "#A85436", "accentSoft": "#F0D8C8",
+      "c2": "#4A6B4E", "c2Soft": "#D8E3D4",
+      "c3": "#7C6A45", "c3Soft": "#EBE0C9",
+      "ink": "#1C1915", "deep": "#2B211A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 vallum（壁垒、土垒）→ 古英语 weall",
+    "origin": "罗马人用 vallum 指军营外围的土垒与栅栏，这个词随拉丁语进入日耳曼语，古英语作 weall，一直指「垒起来挡住去路的东西」",
+    "sense": "用土石垒起挡住去路的 → 墙；围住一座城的 → 城墙；看不见但挡人的 → 屏障"
+  },
+  "family": [
+    { "pos": "adj.", "w": "walled", "p": "/wɔːld/", "m": "有围墙的" },
+    { "pos": "n.", "w": "wallpaper", "p": "/ˈwɔːlpeɪpə/", "m": "墙纸" },
+    { "pos": "n.", "w": "firewall", "p": "/ˈfaɪəwɔːl/", "m": "防火墙" },
+    { "pos": "n.", "w": "wallboard", "p": "/ˈwɔːlbɔːd/", "m": "墙板、石膏板" },
+    { "pos": "v.", "w": "wall off", "p": "/wɔːl ɒf/", "m": "用墙隔开" },
+    { "pos": "n.", "w": "walls", "p": "/wɔːlz/", "m": "城墙；墙（复数）" }
+  ],
+  "scene": {
+    "main": "院子里男人弯腰把砖一块块砌上墙，砖缝对齐，旁边停着装满砖的手推车，墙已经齐到胸口——一块压一块，垒起来就挡住了去路",
+    "sub": "拉丁 vallum＝土垒：垒起来挡住去路的东西",
+    "template": "wall",
+    "labels": ["一块压一块"]
+  },
+  "collocations": [
+    { "pattern": "a brick wall", "meaning": "砖墙" },
+    { "pattern": "on the wall", "meaning": "在墙上（表面）" },
+    { "pattern": "the Great Wall", "meaning": "长城" },
+    { "pattern": "wall off", "meaning": "用墙隔开" },
+    { "pattern": "go to the wall", "meaning": "（企业）垮掉、失败" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A low brick {{w}} runs along the back of the garden.",
+      "cn": "花园后面有一道低矮的砖墙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a map of China on the {{w}} behind the door.",
+      "cn": "门后的墙上挂着一张中国地图。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old town is still ringed by its ancient {{w}}s.",
+      "cn": "这座古城仍被古老的城墙环绕。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Language should build bridges, not {{w}}s.",
+      "cn": "语言应当搭桥，而不是筑墙。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "挂在墙「表面」用 on the wall；嵌在墙体里（如壁橱、插座）用 in the wall。",
+      "wrong": "The clock is in the wall.",
+      "right": "The clock is on the wall."
+    },
+    {
+      "tip": "大写",
+      "text": "「长城」是专有名词，the Great Wall 三个词首字母都要大写，且必须带 the。",
+      "wrong": "We visited great wall last summer.",
+      "right": "We visited the Great Wall last summer."
+    },
+    {
+      "tip": "可数",
+      "text": "wall 是可数名词，说「一堵墙」要加 a；指整座城的城墙常用复数 walls。",
+      "wrong": "They built wall around the city.",
+      "right": "They built a wall around the city."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["wall", "墙（砖石砌成，实体）", "a brick wall"],
+      ["fence", "栅栏（木、铁，透空）", "a garden fence"],
+      ["barrier", "屏障（抽象或临时）", "a language barrier"],
+      ["partition", "隔断（室内分隔）", "a glass partition"],
+      ["hedge", "树篱", "a tall hedge"],
+      ["screen", "屏风；屏幕", "a folding screen"]
+    ],
+    "chant": "砖石砌的是 wall，木铁透空是 fence，抽象挡人是 barrier，室内隔断 partition，树篱 hedge，屏风 screen。"
+  },
+  "fills": [
+    { "sentence": "They built a stone ___ around the yard.", "answer": "wall", "hint": "名词：围墙" },
+    { "sentence": "The photo hangs on the ___ above the desk.", "answer": "wall", "hint": "名词：墙（表面用 on）" },
+    { "sentence": "We walked along the Great ___ for two hours.", "answer": "Wall", "hint": "专有名词：长城（首字母大写）" },
+    { "sentence": "He ___ ed off one corner as a study.", "answer": "wall", "hint": "动词：用墙隔开（walled off）" },
+    { "sentence": "Cost was the biggest ___ to change.", "answer": "barrier", "hint": "名词：屏障（近义替换）" }
+  ],
+  "review": [
+    "复述砌砖墙的画面",
+    "记住 on the wall / in the wall 的区别",
+    "区分 wall / fence / barrier",
+    "用 build bridges, not walls 造一句"
+  ],
+  "writeSample": "In the yard a man bends to set another brick on the course, tapping it level with the row below, a wheelbarrow of bricks waiting beside him and the wall already up to his chest—one block on another until the way is closed."
+}

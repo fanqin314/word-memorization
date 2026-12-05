@@ -1,0 +1,115 @@
+{
+  "word": "realize",
+  "ipaUK": "ˈrɪəlaɪz",
+  "ipaUS": "ˈriːəlaɪz",
+  "pos": "v.",
+  "gloss": "意识到 · 认识到 | 实现 | （钱）变现",
+  "skin": {
+    "name": "门槛上忽然想通",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "sparkle",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#FAF3E3", "paper2": "#E7D7BA",
+      "accent": "#A8702E", "accentSoft": "#F3E0C3",
+      "c2": "#4A6472", "c2Soft": "#D8E3E7",
+      "c3": "#8C4A5A", "c3Soft": "#EFD9DE",
+      "ink": "#1D1915", "deep": "#2A2318"
+    }
+  },
+  "root": {
+    "stem": "real（真实的）+ -ize（使……化）→ 使成为真的",
+    "origin": "real 来自拉丁 realis（实有的），加上 -ize 就是「使成真、使落到实有」；17 世纪先有「把财产变现」的用法，再引申出「把想法看清、落实」",
+    "sense": "使落到实有 → 实现；心里看清了实情 → 意识到；把资产变成现钱 → 变现"
+  },
+  "family": [
+    { "pos": "adj.", "w": "real", "p": "/rɪəl/", "m": "真实的" },
+    { "pos": "n.", "w": "reality", "p": "/riˈæləti/", "m": "现实" },
+    { "pos": "n.", "w": "realization", "p": "/ˌriːəlaɪˈzeɪʃn/", "m": "认识；实现" },
+    { "pos": "adv.", "w": "really", "p": "/ˈrɪəli/", "m": "真正地；确实" },
+    { "pos": "adj.", "w": "realistic", "p": "/ˌriːəˈlɪstɪk/", "m": "现实的、切合实际的" },
+    { "pos": "adj.", "w": "unreal", "p": "/ˌʌnˈrɪəl/", "m": "不真实的" }
+  ],
+  "scene": {
+    "main": "男子停在半开的门口，手还扶着门框，脸侧浮起一只圆框，框里正是屋内的景象——他站在门外，忽然把屋里的事看明白了",
+    "sub": "real + -ize＝使成真：心里一下看清实情",
+    "template": "realize",
+    "labels": ["忽然看清"]
+  },
+  "collocations": [
+    { "pattern": "realize that", "meaning": "意识到……" },
+    { "pattern": "realize one's dream", "meaning": "实现梦想" },
+    { "pattern": "come to realize", "meaning": "逐渐认识到" },
+    { "pattern": "hardly realize", "meaning": "几乎没意识到" },
+    { "pattern": "fail to realize", "meaning": "没有认识到" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I didn't {{w}} how late it was until the lights went out.",
+      "cn": "直到灯灭了，我才意识到已经这么晚。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}d her dream of opening a small bakery.",
+      "cn": "她实现了开一家小面包店的梦想。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Only later did we {{w}} the full cost of that decision.",
+      "cn": "我们后来才意识到那个决定的全代价。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Do you {{w}} that the deadline is tomorrow?",
+      "cn": "你知道截止日期是明天吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词义分工",
+      "text": "realize 是「意识到（想法上想通）」；recognize 是「认出（见过的人或物）」。在人群里认出朋友只能用 recognize。",
+      "wrong": "I realized her at once in the crowd.",
+      "right": "I recognized her at once in the crowd."
+    },
+    {
+      "tip": "主语",
+      "text": "「实现梦想」人作主语用 realize a dream；「梦想成真」梦作主语用 come true，不能混。",
+      "wrong": "His dream realized at last.",
+      "right": "He realized his dream at last. / His dream came true at last."
+    },
+    {
+      "tip": "时态",
+      "text": "表示「忽然想通」这一瞬间，用一般过去时最自然，不用进行时。",
+      "wrong": "I was realizing that I had lost my keys.",
+      "right": "I realized that I had lost my keys."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["realize", "意识到（想通一件事）", "realize the danger"],
+      ["recognize", "认出（认得的脸或物）", "recognize a face"],
+      ["understand", "理解（懂意思、懂道理）", "understand the rule"],
+      ["notice", "注意到（看见、察觉）", "notice a stain"],
+      ["come true", "（梦想）成真，梦作主语", "the dream came true"],
+      ["achieve", "达成（目标、成绩）", "achieve a goal"]
+    ],
+    "chant": "想通一件事 realize，认出熟脸 recognize，读懂道理 understand，看见察觉 notice，梦想成真 come true，达成目标 achieve。"
+  },
+  "fills": [
+    { "sentence": "I suddenly ___ that I had left my keys inside.", "answer": "realized", "hint": "动词过去式：意识到" },
+    { "sentence": "She worked hard to ___ her dream.", "answer": "realize", "hint": "动词：实现" },
+    { "sentence": "Few people ___ how much water a farm uses.", "answer": "realize", "hint": "动词：意识到" },
+    { "sentence": "I didn't ___ him in the crowd at first.", "answer": "recognize", "hint": "动词：认出（辨析）" },
+    { "sentence": "After ten years his dream finally came ___ .", "answer": "true", "hint": "形容词：come true（成真）" }
+  ],
+  "review": [
+    "复述门口顿悟的画面",
+    "区分 realize / recognize / notice",
+    "记住 realize a dream 与 come true 的主语差别",
+    "用 come to realize 造一句话"
+  ],
+  "writeSample": "He stops on the half-open threshold with one hand still on the frame, and beside his face a round panel opens onto the room inside—standing outside the door, he suddenly sees how the whole thing fits together."
+}
