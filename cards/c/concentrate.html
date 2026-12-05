@@ -133,7 +133,14 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;justify-content:center;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -284,28 +291,11 @@
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">concentrate</span> = 四散的光线从各方汇向一点，光束交叠处最亮，四周暗下去。</p>
-          <p class="ic-sub">con-(一起) + centr(中心) → 把精力都聚到一点：专注、集中。</p>
+          <p class="ic-main"><span class="hl">concentrate</span> = 戴耳机的孩子低头拼拼图，身后两个孩子和一只猫闹成一片也没抬头。</p>
+          <p class="ic-sub">con-(一起) + centr(中心) → 把散在各处的注意力拉回同一个点：集中、专注。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 6">
-            <path d="M84 78L166 128"/><path d="M276 78L194 128"/>
-            <path d="M84 206L166 156"/><path d="M276 206L194 156"/>
-          </g>
-          <g stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" class="sc-pop">
-            <path d="M96 86L170 134"/><path d="M264 86L190 134"/>
-            <path d="M96 198L170 150"/><path d="M264 198L190 150"/>
-          </g>
-          <circle cx="180" cy="142" r="34" fill="var(--cb-accent)" opacity=".18"/>
-          <circle class="sc-pop" cx="180" cy="142" r="20" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3"/>
-          <circle cx="180" cy="142" r="8" fill="var(--sc-line)"/>
-          <g fill="var(--sc-dim)" opacity=".5">
-            <circle cx="74" cy="142" r="2"/><circle cx="286" cy="142" r="2"/>
-            <circle cx="180" cy="56" r="2"/><circle cx="180" cy="228" r="2"/>
-          </g>
-          <g class="sc-label"><rect x="58" y="37" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="78" y="52" text-anchor="middle">聚焦</text></g><path class="sc-link" d="M90 62L132 108"/>
-          <g class="sc-label"><rect x="262" y="225" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="282" y="240" text-anchor="middle">一点</text></g><path class="sc-link" d="M268 222L214 172"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/concentrate.webp" alt="" loading="lazy" decoding="async">
         </div>
       </div>
     </section>

@@ -113,6 +113,8 @@ function render(data) {
   const review = arr(data, 'review', 4, 4);
 
   const hero = loadHero(w);
+  /* 有「词光 Word Atlas」的插画就换成照片，没有继续用场景 SVG */
+  const scenePhoto = fs.existsSync(path.join(ROOT, 'mobile', 'img', 'atlas', w + '.webp'));
   const css = fs.readFileSync(path.join(THEMES, '_hero.css'), 'utf8').trim()
     + '\n\n'
     + skinCss
@@ -215,8 +217,8 @@ ${famCards}
           <p class="ic-main"><span class="hl">${esc(w)}</span> = ${esc(scene.main)}。</p>
           <p class="ic-sub">${esc(scene.sub)}</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-${renderSVG(scene)}
+        <div class="${scenePhoto ? 'ic-photo' : 'ic-svg'}"${scenePhoto ? '' : ' aria-hidden="true"'}>
+${scenePhoto ? `      <img src="../../mobile/img/atlas/${w}.webp" alt="" loading="lazy" decoding="async">` : renderSVG(scene)}
         </div>
       </div>
     </section>

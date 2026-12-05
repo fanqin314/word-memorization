@@ -766,15 +766,22 @@
   overflow:hidden;background:var(--ci);
 }
 .art-frame .di-art{
+  position:relative;
   width:100%;height:100%;
   display:grid;place-items:center;
 }
 .art-frame .di-art svg{display:block;width:100%;height:100%;}
+/* 照片插画（词光 CC BY 4.0）：绝对定位铺满框子，cover 裁切，
+   百分比高度在这里要落在确定的高度上，否则会撑成图片的原始高度 */
+.art-frame .di-art img.di-photo{
+  position:absolute;inset:0;
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+}
 .art-frame .art-tag{
   position:absolute;left:8px;bottom:8px;z-index:2;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:700;letter-spacing:.1em;
   padding:.08rem .36rem .1rem;border-radius:999px;
-  background:rgba(255,255,255,.10);color:rgba(255,255,255,.86);backdrop-filter:blur(4px);
+  background:rgba(20,24,30,.42);color:rgba(255,255,255,.92);backdrop-filter:blur(4px);
 }
 
 .scene{

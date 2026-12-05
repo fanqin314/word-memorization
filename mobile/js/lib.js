@@ -410,10 +410,12 @@ function renderLibDetail(L, list, hex, keepBadge){
     const mrow = document.getElementById('libDetailMst');
     if(mrow) mrow.classList.add('enter');
   }
-  moveDetailBar(document.getElementById('libDetailMst'), barFrom);
-  /* 标本牌那块玻璃是浮在滚动层上面的，量出它的高度交给下面的 padding-top，
-     卡片才能从玻璃底下开始、滚动时从玻璃后面穿过去 */
+  /* 刚翻开时这一层还是 display:none，芯片宽度量出来是 0（墨线会消失），
+     所以连墨线的定位一起推到下一帧：那时 show 已经挂上，尺寸都在 */
   requestAnimationFrame(() => {
+    moveDetailBar(document.getElementById('libDetailMst'), barFrom);
+    /* 标本牌那块玻璃浮在滚动层上面，量出它的高度交给下面的 padding-top，
+       卡片才能从玻璃底下开始、滚动时从玻璃后面穿过去 */
     const bw = detail.querySelector('.badge-wrap');
     if(bw) detail.style.setProperty('--band-h', bw.offsetHeight + 'px');
   });

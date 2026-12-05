@@ -119,7 +119,14 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;justify-content:center;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}

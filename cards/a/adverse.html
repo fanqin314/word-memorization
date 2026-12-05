@@ -133,7 +133,14 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;justify-content:center;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -268,24 +275,11 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">adverse</span> = 旗杆上的大旗被一阵强风顶得整个倒向左边，本来要往右走的那一步只剩一条虚线。</p>
+          <p class="ic-main"><span class="hl">adverse</span> = 暴雨里雨伞被吹翻在积水边，骑车人仍低着头顶风蹬过水洼。</p>
           <p class="ic-sub">ad-（朝向）+ vers（转）→ 风转过来对着你吹：不利的、有害的。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <path d="M252 52v182" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M234 234h36" stroke="var(--sc-line)" stroke-width="4" stroke-linecap="round"/>
-          <path d="M252 56Q198 62 148 74q-10 12 4 20q-14 8-2 18Q208 116 252 124z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M250 70q-48 10-90 16M250 110q-46-10-86-6" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".45"/>
-          <g stroke="var(--cb-accent)" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M156 140q-30 4-58-2M98 138l12-5M98 138l11 6"/>
-            <path d="M150 164q-32 6-62-2M88 162l12-5M88 162l11 6"/>
-            <path d="M156 188q-30 4-58-2M98 186l12-5M98 186l11 6"/>
-          </g>
-          <path d="M92 216h108" stroke="var(--cb-2)" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
-          <path d="M200 216l-12-6M200 216l-12 6" fill="none" stroke="var(--cb-2)" stroke-width="3" stroke-linecap="round"/>
-          <g class="sc-label"><rect x="50" y="47" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="70" y="62" text-anchor="middle">逆风</text></g>
-          <g class="sc-label"><rect x="280" y="203" width="40" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="300" y="218" text-anchor="middle">受阻</text></g><path class="sc-link" d="M288 204L210 214"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/adverse.webp" alt="" loading="lazy" decoding="async">
         </div>
       </div>
     </section>

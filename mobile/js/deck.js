@@ -121,13 +121,23 @@ function ensureArtCss(word){
   document.head.appendChild(st);
 }
 
+/* 试接「词光 Word Atlas」插画（CC BY 4.0）：这几个词有图就用图，
+   其余词继续用手画的 SVG 意象，两边互不打扰 */
+const ART_IMG = new Set(['abandon', 'adapt', 'adverse', 'compete', 'concentrate']);
+function artHtml(word){
+  return ART_IMG.has(word)
+    ? '<img class="di-photo" src="img/atlas/' + word + '.webp" alt="" loading="lazy" decoding="async">'
+    : '';
+}
+
 /* 意象分片到位后：只补当前卡里的 .di-art 与该词 CSS，不重建卡片、不动翻转和评分状态 */
 function fillArt(word){
   const svg = ART[word];
   const card = document.querySelector('#cardStack .swipe-card[data-word="' + word + '"]');
   if(!card) return;                       /* 已经翻到别的词，丢掉即可 */
   const box = card.querySelector('[data-art="' + word + '"]');
-  if(box && svg) box.innerHTML = svg;
+  const img = artHtml(word);
+  if(box && (img || svg)) box.innerHTML = img || svg;
   ensureArtCss(word);
   /* 纸色/墨色/强调色来自该词的 mst，分片到位后补回（不重渲染） */
   const pal = paletteOf(word);
@@ -506,7 +516,8 @@ function cardHtml(w, plain){
   const m = masteryOf(w.word);
   const rt = rootOf(w);
   const rep = reviewDone(w.word);
-  const art = ART[w.word] || '';
+  const imgArt = artHtml(w.word);
+  const art = imgArt || ART[w.word] || '';
   const qa = (w.q && w.q.length) ? w.q[0] : null;
   const ex = qa && qa.q ? qa.q.replace('<span class="qz-blank"></span>', '<span class="bz-ans">' + (qa.a || '') + '</span>') : '';
   const pal = paletteOf(w.word);
@@ -526,7 +537,7 @@ function cardHtml(w, plain){
             '<div class="meta rv3"><span class="ipa">' + (w.ipa || '') + '</span>' +
               (w.pos ? '<span class="pos">' + w.pos + '</span>' : '') + '</div>' +
             '<div class="art-frame rv4"><div class="di-art" data-art="' + w.word + '">' + art + '</div>' +
-              '<span class="art-tag">' + (w.scene ? '意象' : '词卡') + (rep ? ' · 打卡 ' + rep + '/4' : '') + '</span></div>' +
+              '<span class="art-tag">' + (imgArt ? '插画 · 词光 CC BY' : (w.scene ? '意象' : '词卡')) + (rep ? ' · 打卡 ' + rep + '/4' : '') + '</span></div>' +
             '<p class="scene rv5">' + (w.scene || '') + '</p>' +
             '<p class="morph rv5b"><b>词根</b>' + (w.morph || '') + '</p>' +
           '</div>' +
