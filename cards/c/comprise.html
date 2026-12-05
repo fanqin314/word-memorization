@@ -133,7 +133,19 @@
   -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
   mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text,.image-card .ic-svg{position:relative;z-index:2;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
 
 /* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
 .ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
@@ -293,32 +305,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">comprise</span> = 一只敞口箱把大小不一的零件一件件收进去，合起来正好是整台机器。</p>
-          <p class="ic-sub">com-(一起) + prehend(抓) → 一把抓住全部：包含；把零件握在一起：构成。</p>
+          <p class="ic-main"><span class="hl">comprise</span> = 打开礼盒，三格分别装着肥皂、洗剂和毛巾，合起来才是一整套。</p>
+          <p class="ic-sub">com-（一起）+ pris（抓）→ 一把抓住全部：包含；把零件握在一起：构成。</p>
         </div>
-        <div class="ic-svg" aria-hidden="true">
-      <svg viewBox="0 0 360 280" role="img" aria-hidden="true"><circle cx="180" cy="142" r="112" fill="var(--cb-accent)" opacity=".13"/><circle cx="180" cy="142" r="104" fill="none" stroke="var(--sc-dim)" stroke-width="1.5" stroke-dasharray="3 8"/>
-          <g class="sc-pop" style="animation-delay:-.2s">
-            <path d="M56 150L70 234H186L200 150Z" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M48 150H208" fill="none" stroke="var(--sc-line)" stroke-width="3.5" stroke-linecap="round"/>
-            <rect x="80" y="184" width="30" height="26" rx="3" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <rect x="116" y="170" width="26" height="40" rx="3" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <rect x="148" y="190" width="22" height="22" rx="3" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-          </g>
-          <g class="sc-pop" style="animation-delay:-.9s">
-            <rect x="94" y="92" width="28" height="22" rx="3" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <path d="M108 120V142" fill="none" stroke="var(--sc-line)" stroke-width="2.2" stroke-dasharray="5 5"/>
-            <path d="M108 148l-6-9h12z" fill="var(--sc-line)" opacity=".75"/>
-          </g>
-          <path d="M208 154h30M238 154V232" fill="none" stroke="var(--sc-line)" stroke-width="2.2" stroke-dasharray="5 6" opacity=".6"/>
-          <path d="M238 166h14M238 198h14M238 226h14" fill="none" stroke="var(--sc-line)" stroke-width="2" opacity=".5"/>
-          <g class="sc-pop" style="animation-delay:-1.4s">
-            <rect x="256" y="154" width="26" height="22" rx="3" fill="var(--cb-2-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <rect x="256" y="186" width="20" height="24" rx="3" fill="var(--cb-3-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-            <rect x="256" y="216" width="24" height="20" rx="3" fill="var(--cb-accent-soft)" stroke="var(--sc-line)" stroke-width="2.5"/>
-          </g>
-          <g class="sc-label"><rect x="69" y="47" width="62" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="100" y="62" text-anchor="middle">全收进来</text></g><path class="sc-link" d="M120 70L130 84"/>
-          <g class="sc-label"><rect x="273" y="243" width="62" height="22" rx="11" fill="#FBF6EC" stroke="rgba(20,15,12,.18)"/><text x="304" y="258" text-anchor="middle">凑成整机</text></g><path class="sc-link" d="M288 244L276 214"/></svg>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/comprise.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
