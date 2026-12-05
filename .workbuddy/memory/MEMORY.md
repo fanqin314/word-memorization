@@ -36,8 +36,10 @@
 - **dark 皮肤三条硬规则（2026-12-05 修全局 bug 后固化）**：
   1. `palette.accent` 别选亮的：hero 背景是「右上角 accent 58% → deep」的径向渐变，accent 一白就在右上糊出一块亮斑（program #8FBF8A、industry #C39A5F 都翻过车）。判据：先想 58% 铺在深底上会不会太白，暗一档即可。
   2. `.pos-anim` 默认是 `background:var(--deep);color:var(--paper)`，而 dark 的 palette.paper 本身是深色 → 深底深字隐形。已在 `skins.js` dark 分支加覆盖，勿再删。
-  3. 字母色在 dark 上可自由用 `--cb-accent`（浅底才要避开）。
+  3. **字母色绝不能用 `--cb-accent`（2026-12-05 第三轮推翻旧结论）**：accent 为了压亮斑必须调暗，字母跟着变暗就直接糊进深底——congress / officer / represent / career 四张一起翻车，「officer」里的 ffi 几乎看不见。改用**实色浅色**：米白 `#FFF8EC`、浅金 `#DFBB7C`、浅青 `#9EC0CC`、浅绿 `#B6CAA3`、浅绯 `#D08E8E`。hero-kit 现在支持直接写色值（`#` / `rgb` / `hsl` 开头原样输出，其余当变量名包 `var()`）。
+  4. 深底卡即使 accent 调暗，右上角仍会留一块淡雾；只要字母是浅实色就能压住，不必再往下压 accent。
 - **band 皮肤的字母配色**：会给 `.word-anim` 垫 accent 18% 底色块，字母不能掺 `--cb-3` 这类中明度色（在灰绿块上发灰），只用 `--hero-word` / `--cb-2` 才清楚。
+- **`ribbon` 构型在浅底上一定发灰（第三次踩，2026-12-05）**：两侧 accent 面积块在米底上呈灰色抹布状，campaign / throw / control 全中招。浅底要「两侧有东西」改用 `grid` 或 `hills`，别用 ribbon。
 - **长词（≥10 字母）**：颜色循环别超过 3 色，否则整词发花；`wordSize` 控制在 68~76，避免大字贴到 IPA 胶囊。
 - 所有动画带 `@media (prefers-reduced-motion:reduce)` 降级；「生长/脉冲/呼吸」类动画最低态保持 ≥.7 存在感，避免截图/低点看不见。
 - 「流动/扫描」类动画先画一条完整静态淡底轮廓再叠高亮流动段，避免静态截图只捕到残段。
