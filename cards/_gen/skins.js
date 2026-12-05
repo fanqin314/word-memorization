@@ -128,6 +128,8 @@ function heroBlock(kind, p, skin, word) {
     vars.push(`--hero-bg:${bg(darkBg)}`);
     vars.push('--hero-ink:#F7F0E4', '--hero-word:#FFF8EC', `--word-shadow:${rgba(accent, .85)}`);
     vars.push('--hero-pad:96px 56px 72px');
+    /* .pos-anim 默认是 deep 底 + paper 字；深底卡的 paper 本身是深色，会变成深底深字看不见 */
+    css += `.hero .pos-anim{background:#F7F0E4;color:${deep};border-color:#F7F0E4;}`;
   } else if (kind === 'split') {
     const splitBg = `linear-gradient(104deg,${paper} 0 62%,${rgba(accent, .20)} 62% 100%)`;
     vars.push(`--hero-bg:${bg(splitBg)}`);
