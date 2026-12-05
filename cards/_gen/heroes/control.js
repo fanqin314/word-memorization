@@ -1,11 +1,9 @@
 'use strict';
-/* 眉头：左右斜带（绷紧的风筝线），字母略带倾斜落下。
-   浅底上斜带面积大容易发灰，单卡把填充压淡一档。 */
+/* 眉头：双层远山（风筝放上去的那道草坡），字母带倾斜落下，像线被风拽着。
+   注：原来用 ribbon，浅底上 accent 面积块会发灰（.kit-soft.c1 的特异性压住了单类覆盖），换坡线更干净。 */
 const { hero } = require('../hero-kit');
-const h = hero({
+module.exports = hero({
   word: 'control',
-  art: 'ribbon',
+  art: 'hills',
   letters: { preset: 'tilt', colors: ['--cb-accent', '--hero-word', '--cb-2', '--hero-word', '--cb-accent', '--hero-word', '--cb-3'], step: 0.05 }
 });
-h.css += '\n.hero-art .kit-soft{fill-opacity:.06}\n.hero-art .kit-line{opacity:.3}';
-module.exports = h;
