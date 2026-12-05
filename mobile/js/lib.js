@@ -299,6 +299,32 @@ function moveMstPill(row, from){
   }
 }
 
+/* 详情页顶部分类条底下那条 2px 墨线：跟着选中档左右滑。
+   给了 from 就先摆回旧位置再滑过去，切换才有可过渡的起点 */
+function moveDetailBar(row, from){
+  if(!row) return;
+  const bar = row.querySelector('.mst-bar');
+  const on = row.querySelector('.m-chip.on');
+  if(!bar || !on) return;
+  const w = Math.max(on.offsetWidth - 12, 0);
+  const x = on.offsetLeft + 6;
+  if(from){
+    bar.classList.add('no-anim');
+    bar.style.width = from.w + 'px';
+    bar.style.transform = 'translateX(' + from.x + 'px)';
+    void bar.offsetWidth;
+    bar.classList.remove('no-anim');
+  } else {
+    bar.classList.add('no-anim');
+  }
+  bar.style.width = w + 'px';
+  bar.style.transform = 'translateX(' + x + 'px)';
+  if(!from){
+    void bar.offsetWidth;
+    bar.classList.remove('no-anim');
+  }
+}
+
 function renderLibDetail(L, list, hex, keepBadge){
   const detail = document.getElementById('libDetail');
   const sty = libFaceKey(L);
@@ -339,9 +365,17 @@ function renderLibDetail(L, list, hex, keepBadge){
   }).join('');
 
   detail.dataset.style = sty;
+  /* 这一层会整体重建，先记下旧的那条墨线：新墨线从原位滑到新选中那一档 */
+  const oldMst = detail.querySelector('#libDetailMst');
+  let barFrom = null;
+  if(oldMst){
+    const oldOn = oldMst.querySelector('.m-chip.on');
+    if(oldOn) barFrom = {x: oldOn.offsetLeft + 6, w: Math.max(oldOn.offsetWidth - 12, 0)};
+  }
   detail.innerHTML =
     '<div class="detail-top">' +
       '<div class="detail-mst" id="libDetailMst">' +
+        '<i class="mst-bar" aria-hidden="true"></i>' +
         chips.map(c =>
           '<button class="m-chip' + (libLetterMst === c[0] ? ' on' : '') + '" type="button" data-lmst="' + c[0] + '">' +
             c[1] + '<b>' + c[2] + '</b></button>').join('') +
@@ -349,6 +383,8 @@ function renderLibDetail(L, list, hex, keepBadge){
       '<button class="bulk-btn" id="libBulk" type="button"' + (shown.length ? '' : ' disabled') + '>刷这组</button>' +
     '</div>' +
     '<div class="badge-wrap">' +
+      /* 玻璃后面垫一个虚化的大字母：没有它，一条白带放在白纸上永远不像「透」 */
+      '<span class="badge-ghost" aria-hidden="true">' + esc(L) + '</span>' +
       '<div class="badge" id="libBadge" role="button" tabindex="0" aria-label="返回字母">' + libGlyph(sty) + '</div>' +
       '<div class="badge-meta">' +
         '<div class="bm-row"><span class="bm-k">Letter</span><span class="bm-v">' + esc(L + ' · ' + n + ' W') + '</span></div>' +
@@ -374,6 +410,13 @@ function renderLibDetail(L, list, hex, keepBadge){
     const mrow = document.getElementById('libDetailMst');
     if(mrow) mrow.classList.add('enter');
   }
+  moveDetailBar(document.getElementById('libDetailMst'), barFrom);
+  /* 标本牌那块玻璃是浮在滚动层上面的，量出它的高度交给下面的 padding-top，
+     卡片才能从玻璃底下开始、滚动时从玻璃后面穿过去 */
+  requestAnimationFrame(() => {
+    const bw = detail.querySelector('.badge-wrap');
+    if(bw) detail.style.setProperty('--band-h', bw.offsetHeight + 'px');
+  });
   /* 整页不再淡入，词卡各自错开一拍直接入场 */
   detail.querySelectorAll('.w-card').forEach((el, i) => {
     el.style.animationDelay = (i * 24) + 'ms';

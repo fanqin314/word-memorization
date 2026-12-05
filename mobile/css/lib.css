@@ -2,7 +2,9 @@
 
 /* ---------------- 词库：字母方块 + 分组详情 ---------------- */
 #view-lib.active{display:flex;flex-direction:column;height:100%;}
-.main.lib-on{overflow:hidden;padding-bottom:0.5rem;}
+/* 进词库页时 main 不再滚动，那条为滚动条预留的 gutter 要一并收掉，
+   否则详情层铺到右边时会被它隔出一条白缝 */
+.main.lib-on{overflow:hidden;padding-bottom:0;scrollbar-gutter:auto;}
 .lib-stat{
   flex:none;display:flex;align-items:baseline;gap:.3rem;margin:0 .12rem .42rem;
   font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.06em;
@@ -50,8 +52,19 @@
 .mst-pill.no-anim{transition:none;}
 /* —— 详情页：一条底线上的分栏（与列表页同高同外距） —— */
 .detail-mst{
+  position:relative;
   flex:1;min-width:0;margin:0;gap:4px;
 }
+/* 选中档底下那条 2px 墨线：位置和宽度由 JS 量出芯片盒子后写入，
+   换档时左右滑过去，末段略过冲，和上面那枚白药丸同一套手感 */
+.mst-bar{
+  position:absolute;left:0;top:25px;height:2px;width:0;
+  background:var(--ink);pointer-events:none;
+  transform:translateX(0);
+  transition:transform .46s cubic-bezier(.34,1.4,.5,1),width .46s cubic-bezier(.34,1.4,.5,1);
+  will-change:transform;
+}
+.mst-bar.no-anim{transition:none;}
 .lib-mst::-webkit-scrollbar,.detail-mst::-webkit-scrollbar{display:none;}
 /* 打开某个字母时这一行直接收起：不动布局，测量和落点都不受影响 */
 .lib-mst.away{visibility:hidden;pointer-events:none;}
@@ -94,7 +107,7 @@
 .lib-mst.rev .m-chip:nth-child(4) b{animation-delay:0ms;}
 @media (prefers-reduced-motion:reduce){
   .m-chip b{animation:none !important;}
-  .mst-pill{transition:none;}
+  .mst-pill,.mst-bar{transition:none;}
 }
 .m-chip.on b{color:var(--ink);}
 /* 详情页：脚下那截线，未选中透明，选中换成 2px 实墨 */
@@ -103,7 +116,6 @@
   background:transparent;transition:background .18s var(--ease);
 }
 .detail-mst .m-chip.on{color:var(--ink);}
-.detail-mst .m-chip.on::after{background:var(--ink);}
 .detail-mst .m-chip:active::after{background:color-mix(in srgb,var(--ink) 28%,transparent);}
 /* 列表页：选中那一档只是把文字压深，白药丸由 .mst-pill 滑过来 */
 .lib-mst .m-chip,.detail-mst .m-chip{height:27px;padding:0 8px;}
@@ -310,12 +322,37 @@
 .bulk-btn[disabled]{opacity:.3;cursor:default;}
 .bulk-btn[disabled]:active{transform:none;}
 
-/* 标本牌 + 标本标签栏 */
+/* 标本牌 + 标本标签栏：一块浮在词卡上方的波点玻璃，卡片从它下面滑过。
+   底色压得很淡，靠网纹、反光、雾色和背后正在滚动的卡片透出来 */
 .badge-wrap{
-  flex:none;display:flex;align-items:stretch;gap:1rem;
-  padding:1rem 0 0.75rem;margin-bottom:1rem;
-  border-bottom:1px solid var(--rule);
+  position:absolute;left:-.75rem;right:-.75rem;top:43px;z-index:2;
+  overflow:hidden;
+  display:flex;align-items:stretch;gap:1rem;
+  /* 玻璃左右各探出内页边缘，内容再按「内页内边距 + 内页自己的内边距」收回来，
+     标本牌和词卡左右对齐 */
+  padding:1rem 1.5rem .75rem;
+  border-bottom:1px solid color-mix(in srgb,var(--ink) 8%,transparent);
+  background-color:color-mix(in srgb,var(--paper) 18%,transparent);
+  background-image:
+    radial-gradient(circle,color-mix(in srgb,var(--ink) 7%,transparent) 1px,transparent 1.35px),
+    linear-gradient(102deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,.06) 26%,transparent 46%),
+    radial-gradient(90% 140% at 6% -30%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 66%),
+    radial-gradient(80% 130% at 100% 130%,color-mix(in srgb,var(--rose) 12%,transparent),transparent 70%);
+  background-size:9px 9px,auto,auto,auto;
+  -webkit-backdrop-filter:blur(9px) saturate(155%);
+  backdrop-filter:blur(9px) saturate(155%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.92),
+             inset 0 -1px 0 rgba(255,255,255,.6);
 }
+/* 玻璃里那个虚化的大字母：透出来的东西，玻璃才成立 */
+.badge-ghost{
+  position:absolute;right:-.05rem;top:50%;transform:translateY(-50%);
+  z-index:0;pointer-events:none;
+  font-family:var(--serif);font-size:5.6rem;font-weight:900;line-height:.86;
+  color:color-mix(in srgb,var(--ink) 9%,transparent);
+  filter:blur(2.5px);
+}
+.badge-wrap > .badge,.badge-wrap > .badge-meta{position:relative;z-index:1;}
 .badge{
   position:relative;flex:none;cursor:pointer;
   width:84px;height:84px;border-radius:2px;
@@ -354,7 +391,14 @@
 .bm-bar i{position:absolute;left:0;top:0;bottom:0;display:block;}
 
 /* 词卡：统一的编辑版式 */
-.detail-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:1.5rem;scrollbar-width:none;}
+.detail-scroll{
+  flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
+  /* 顶部让出标本牌那块玻璃的高度（--band-h 由 JS 量出），卡片才能从玻璃下面滑过去；
+     底部留一段渐隐，收口不生硬 */
+  padding:calc(var(--band-h,113px) + 16px) 0 1.5rem;
+  -webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(180deg,#000 calc(100% - 26px),transparent 100%);
+}
 .detail-scroll::-webkit-scrollbar{display:none;}
 .w-grid{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;}
 
