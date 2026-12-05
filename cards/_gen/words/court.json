@@ -1,0 +1,115 @@
+{
+  "word": "court",
+  "ipaUK": "kɔːt",
+  "ipaUS": "kɔːrt",
+  "pos": "n. & v.",
+  "gloss": "法庭 · 法院 | 球场 | 宫廷 | 追求",
+  "skin": {
+    "name": "高台后面的那道门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 116,
+    "palette": {
+      "paper": "#F8F2E5", "paper2": "#E5D6BD",
+      "accent": "#5A4632", "accentSoft": "#E7DDCE",
+      "c2": "#8E4A3C", "c2Soft": "#EFD8CF",
+      "c3": "#4D6270", "c3Soft": "#D7E1E7",
+      "ink": "#1A1815", "deep": "#241F19"
+    }
+  },
+  "root": {
+    "stem": "拉丁 cohors（围起来的院子、随从）",
+    "origin": "拉丁 cohors＝围合的场院，后指贵族身边的随从队伍；古法语 cort＝国王的院子 → 英语 court",
+    "sense": "围起来的院子 → 宫廷（院里有国王）；审案的地方 → 法庭；比球的地方 → 球场；围着某人转 → 追求"
+  },
+  "family": [
+    { "pos": "n.", "w": "courtyard", "p": "/ˈkɔːtjɑːd/", "m": "庭院、院子" },
+    { "pos": "adj.", "w": "courteous", "p": "/ˈkɜːtiəs/", "m": "有礼貌的（宫廷式礼节）" },
+    { "pos": "n.", "w": "courtesy", "p": "/ˈkɜːtəsi/", "m": "礼貌；好意" },
+    { "pos": "n.", "w": "courtship", "p": "/ˈkɔːtʃɪp/", "m": "求爱、追求期" },
+    { "pos": "n.", "w": "courtroom", "p": "/ˈkɔːtruːm/", "m": "审判室" },
+    { "pos": "n.", "w": "courthouse", "p": "/ˈkɔːthaʊs/", "m": "法院大楼" }
+  ],
+  "scene": {
+    "main": "高台后坐着一位穿黑袍的审判者，台前两个木栏分开站立的人，一个正抬手指向另一个人，墙上挂着国徽，地上划着分界的线——审案的那间屋子",
+    "sub": "cohors（围合的院子）→ 院子里的宫廷、审案的法庭、比球的球场",
+    "template": "lines",
+    "labels": ["审案这间屋"]
+  },
+  "collocations": [
+    { "pattern": "take sb to court", "meaning": "起诉某人" },
+    { "pattern": "in court", "meaning": "在法庭上" },
+    { "pattern": "a tennis court", "meaning": "网球场" },
+    { "pattern": "the court ruled that", "meaning": "法庭裁定" },
+    { "pattern": "court case", "meaning": "案件" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} ruled that the company had broken the law.",
+      "cn": "法庭裁定这家公司违法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They decided to take the matter to {{w}}.",
+      "cn": "他们决定把这件事诉诸法庭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The tennis {{w}}s are free before nine in the morning.",
+      "cn": "网球场早上九点前免费。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "She appeared in {{w}} as a witness.",
+      "cn": "她作为证人出庭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「在法庭上」用 in court，不加冠词；「去法院（建筑）」才说 go to the court。",
+      "wrong": "He had to speak in the court.",
+      "right": "He had to speak in court."
+    },
+    {
+      "tip": "搭配",
+      "text": "「起诉某人」是 take sb to court，不是 bring sb to the court。",
+      "wrong": "She brought him to the court last year.",
+      "right": "She took him to court last year."
+    },
+    {
+      "tip": "词义",
+      "text": "court 除法庭外也指球场、宫廷，看修饰语判断：tennis court、royal court。",
+      "wrong": "They played basketball on the tennis court.",
+      "right": "They played basketball on the basketball court."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["court", "法庭；球场；宫廷", "take sb to court"],
+      ["courtroom", "审判室（那间屋子）", "a packed courtroom"],
+      ["courthouse", "法院大楼", "the county courthouse"],
+      ["courtyard", "庭院", "an inner courtyard"],
+      ["trial", "审判（过程）", "a fair trial"],
+      ["judge", "法官；判断", "the judge's decision"]
+    ],
+    "chant": "法庭球场都是 court，审案那间 courtroom，法院大楼 courthouse，院子 courtyard，审判过程 trial，法官 judge。"
+  },
+  "fills": [
+    { "sentence": "The case will be heard in ___ next month.", "answer": "court", "hint": "名词：法庭（不加冠词）" },
+    { "sentence": "They threatened to take him to ___.", "answer": "court", "hint": "固定搭配：起诉" },
+    { "sentence": "We booked a tennis ___ for Sunday.", "answer": "court", "hint": "名词：球场" },
+    { "sentence": "The ___ room was full of reporters.", "answer": "court", "hint": "复合词：审判室" },
+    { "sentence": "He answered with great ___ esy.", "answer": "court", "hint": "名词：礼貌（courtesy）" }
+  ],
+  "review": [
+    "记住 in court 不加冠词",
+    "区分 court / courtroom / courthouse",
+    "说出 court 的四个不同意思",
+    "复述高台前审案的画面"
+  ],
+  "writeSample": "Behind a raised bench sits a figure in black robes, two people stand in separate wooden enclosures below, one raising a hand to point at the other, an emblem on the wall and a line drawn across the floor—the room where cases are heard."
+}

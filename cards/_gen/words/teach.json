@@ -1,0 +1,115 @@
+{
+  "word": "teach",
+  "ipaUK": "tiːtʃ",
+  "ipaUS": "tiːtʃ",
+  "pos": "v.",
+  "gloss": "教 · 讲授 | 使懂得（教训）",
+  "skin": {
+    "name": "蹲下来系的那根鞋带",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#FAF4E8", "paper2": "#E8DAC1",
+      "accent": "#4A6E58", "accentSoft": "#D9E5DB",
+      "c2": "#B0663C", "c2Soft": "#F2DBC9",
+      "c3": "#7C7040", "c3Soft": "#EBE4C6",
+      "ink": "#1A1B18", "deep": "#23251F"
+    }
+  },
+  "root": {
+    "stem": "古英语 tæcan（指出、示范）",
+    "origin": "古英语 tæcan＝指给人看、示范，与 token（标记）同源，本义是「用手指给你看」",
+    "sense": "手指着做给你看 → 教；让人吃过一次亏就懂 → 给人教训"
+  },
+  "family": [
+    { "pos": "n.", "w": "teacher", "p": "/ˈtiːtʃə(r)/", "m": "教师" },
+    { "pos": "n.", "w": "teaching", "p": "/ˈtiːtʃɪŋ/", "m": "教学；教义" },
+    { "pos": "adj.", "w": "teachable", "p": "/ˈtiːtʃəbl/", "m": "可教的；善于学习的" },
+    { "pos": "n.", "w": "teachings", "p": "/ˈtiːtʃɪŋz/", "m": "学说、教诲" },
+    { "pos": "v.", "w": "coach", "p": "/kəʊtʃ/", "m": "（一对一）辅导、训练" },
+    { "pos": "v.", "w": "instruct", "p": "/ɪnˈstrʌkt/", "m": "指导、指示（正式）" }
+  ],
+  "scene": {
+    "main": "客厅地板上，父亲蹲下来与孩子齐高，捏着孩子的鞋带一步步绕圈、穿洞、拉紧，孩子低头盯着自己的手跟着做，旁边狗趴着——手指着做一遍给你看",
+    "sub": "tæcan（指出、示范）→ 手把手做给你看：教",
+    "template": "dots",
+    "labels": ["做一遍给你看"]
+  },
+  "collocations": [
+    { "pattern": "teach sb sth", "meaning": "教某人某物" },
+    { "pattern": "teach sb to do", "meaning": "教某人做某事" },
+    { "pattern": "teach a class", "meaning": "教一个班" },
+    { "pattern": "teach oneself", "meaning": "自学" },
+    { "pattern": "teach at a school", "meaning": "在某校任教" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "My father {{w}}es me how to tie my shoes.",
+      "cn": "我父亲教我系鞋带。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}es history at a local high school.",
+      "cn": "她在本地一所高中教历史。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Travel {{w}}es us to accept what we cannot change.",
+      "cn": "旅行教我们接受无法改变的事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}es himself to play the guitar at night.",
+      "cn": "他晚上自学弹吉他。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "teach 可接双宾语：teach sb sth；说「教某人做某事」用 teach sb to do，不用 teach sb doing。",
+      "wrong": "She taught me swimming last summer.",
+      "right": "She taught me to swim last summer."
+    },
+    {
+      "tip": "不规则变化",
+      "text": "teach 的过去式和过去分词都是 taught，不加 ed。",
+      "wrong": "He teached us English last year.",
+      "right": "He taught us English last year."
+    },
+    {
+      "tip": "teach / learn",
+      "text": "teach 是「教（给别人）」，learn 是「学（自己）」，主语不同不能换。",
+      "wrong": "I want to teach English from you.",
+      "right": "I want to learn English from you."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["teach", "教（传授知识）", "teach English"],
+      ["learn", "学（自己获得）", "learn English"],
+      ["train", "训练（技能、岗位）", "train new staff"],
+      ["coach", "（一对一）辅导", "coach a team"],
+      ["instruct", "指导、指示（正式）", "instruct students"],
+      ["educate", "教育（长期、全面）", "educate the young"]
+    ],
+    "chant": "传授知识 teach，自己获得 learn，岗位训练 train，一对一 coach，正式指导 instruct，全面教育 educate。"
+  },
+  "fills": [
+    { "sentence": "She ___ us English for three years.", "answer": "taught", "hint": "动词过去式" },
+    { "sentence": "My uncle ___ me to ride a bike.", "answer": "taught", "hint": "动词过去式：教（配 to do）" },
+    { "sentence": "He ___ es maths at a middle school.", "answer": "teach", "hint": "动词第三人称" },
+    { "sentence": "You can ___ yourself to cook with videos.", "answer": "teach", "hint": "动词：自学" },
+    { "sentence": "The mistake ___ him a lesson.", "answer": "taught", "hint": "动词：给（他一个教训）" }
+  ],
+  "review": [
+    "记住 teach 的过去式是 taught",
+    "区分 teach 与 learn 的主语",
+    "用 teach sb to do 造句",
+    "复述蹲下系鞋带的画面"
+  ],
+  "writeSample": "On the living-room floor a father crouches down to his child's height, looping the shoelace, threading it through, pulling it tight step by step, while the child watches his own hands and copies, a dog asleep nearby—showing by doing."
+}

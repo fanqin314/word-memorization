@@ -1,0 +1,115 @@
+{
+  "word": "project",
+  "ipaUK": "ˈprɒdʒekt",
+  "ipaUS": "ˈprɑːdʒekt",
+  "pos": "n. & v.",
+  "gloss": "项目 · 工程 | 课题 | 投射 · 预计",
+  "skin": {
+    "name": "山间那条木栈道",
+    "hero": "dark",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#1E2422", "paper2": "#2B322E",
+      "accent": "#C79A5B", "accentSoft": "#3E3222",
+      "c2": "#8FB0AE", "c2Soft": "#2C3B3A",
+      "c3": "#C08C85", "c3Soft": "#3C2D2B",
+      "ink": "#F2EFE6", "deep": "#161A18"
+    }
+  },
+  "root": {
+    "stem": "拉丁 pro-（向前）+ jacere（扔）",
+    "origin": "拉丁 proicere＝往前扔，过去分词 projectus；本指把想法往前抛出去，看它落在哪",
+    "sense": "把计划往前抛 → 项目、工程；把影子往前抛 → 投射；把数字推出去 → 预计"
+  },
+  "family": [
+    { "pos": "n.", "w": "projection", "p": "/prəˈdʒekʃn/", "m": "投射；预测；投影" },
+    { "pos": "n.", "w": "projector", "p": "/prəˈdʒektə(r)/", "m": "投影仪" },
+    { "pos": "adj.", "w": "projected", "p": "/prəˈdʒektɪd/", "m": "预计的；规划的" },
+    { "pos": "n.", "w": "projectile", "p": "/prəˈdʒektaɪl/", "m": "抛射物、弹丸（同源）" },
+    { "pos": "n.", "w": "project management", "p": "/ˈmænɪdʒmənt/", "m": "项目管理" },
+    { "pos": "adj.", "w": "project-based", "p": "/ˈbeɪst/", "m": "以项目为基础的" }
+  ],
+  "scene": {
+    "main": "山坡溪流边，几个人把一根根木料抬到石头上，有人蹲着钉木板，已经铺好的一段栈道顺着坡往上走，远山还在后面——一件要很多人一起往前推的事",
+    "sub": "pro-（向前）+ jacere（扔）→ 把计划往前抛出去：项目",
+    "template": "lines",
+    "labels": ["一起往前推"]
+  },
+  "collocations": [
+    { "pattern": "a research project", "meaning": "研究项目" },
+    { "pattern": "carry out a project", "meaning": "开展项目" },
+    { "pattern": "a project manager", "meaning": "项目经理" },
+    { "pattern": "the project is due", "meaning": "项目到期" },
+    { "pattern": "project onto", "meaning": "投射到……上" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The team finished the {{w}} two weeks ahead of time.",
+      "cn": "团队提前两周完成了这个项目。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students learn more from a {{w}} than from a lecture.",
+      "cn": "学生从项目中比从讲座中学到更多。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Sales are {{w}}ed to rise by five percent.",
+      "cn": "预计销售额将增长百分之五。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The light {{w}}s the map onto the wall.",
+      "cn": "灯光把地图投射到墙上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "重音",
+      "text": "名词读 /ˈprɒdʒekt/ 重音在前，动词读 /prəˈdʒekt/ 重音在后，考试听力常考。",
+      "wrong": "They pro-JECT-ed a small PRO-ject.",
+      "right": "They pro-JECT-ed a small PRO-ject.（名词在前重音，动词在后重音）"
+    },
+    {
+      "tip": "搭配",
+      "text": "「开展项目」用 carry out / work on a project，不用 do a project（口语可，书面少）。",
+      "wrong": "We did a project about water last term.",
+      "right": "We carried out a project on water last term."
+    },
+    {
+      "tip": "project onto",
+      "text": "「把……投射到」用 project sth onto sth，介词是 onto。",
+      "wrong": "The film was projected in the wall.",
+      "right": "The film was projected onto the wall."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["project", "项目、工程（有目标有期限）", "a research project"],
+      ["programme", "计划、节目（一整套安排）", "a training programme"],
+      ["plan", "计划（最普通）", "make a plan"],
+      ["scheme", "方案、计划（英式，含制度义）", "a pension scheme"],
+      ["task", "任务（单项工作）", "a simple task"],
+      ["assignment", "（布置的）作业、任务", "a written assignment"]
+    ],
+    "chant": "有期有目标是 project，整套安排 programme，普通计划叫 plan，制度方案 scheme，单项任务 task，布置作业 assignment。"
+  },
+  "fills": [
+    { "sentence": "Our class is working on a science ___ this term.", "answer": "project", "hint": "名词：项目" },
+    { "sentence": "The ___ was completed ahead of schedule.", "answer": "project", "hint": "名词：工程" },
+    { "sentence": "Costs are ___ ed to double next year.", "answer": "project", "hint": "动词：预计（projected）" },
+    { "sentence": "Images were ___ ed onto a large screen.", "answer": "project", "hint": "动词：投射" },
+    { "sentence": "She was named ___ manager of the team.", "answer": "project", "hint": "复合词：项目经理" }
+  ],
+  "review": [
+    "记住名词与动词的重音差别",
+    "区分 project / programme / scheme",
+    "用 carry out a project 造句",
+    "复述山间铺木栈道的画面"
+  ],
+  "writeSample": "By a stream on a hillside several people carry timber onto the stones, one crouches nailing boards down, and a finished stretch of walkway climbs the slope while the far mountains wait—a thing many hands push forward together."
+}

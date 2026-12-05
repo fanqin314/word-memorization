@@ -1,0 +1,115 @@
+{
+  "word": "industry",
+  "ipaUK": "ˈɪndəstri",
+  "ipaUS": "ˈɪndəstri",
+  "pos": "n.",
+  "gloss": "工业 · 产业 | 行业 | 勤勉",
+  "skin": {
+    "name": "车床前站着的那个人",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#1F2426", "paper2": "#2C3235",
+      "accent": "#C39A5F", "accentSoft": "#3B3123",
+      "c2": "#8AA8AC", "c2Soft": "#2B383A",
+      "c3": "#C08D84", "c3Soft": "#3C2D2A",
+      "ink": "#F2EFE6", "deep": "#171A1B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 industria（勤勉、努力）",
+    "origin": "拉丁 industria＝勤勉、用心；18 世纪工业革命后专指「靠机器大量生产的部门」",
+    "sense": "一群人持续下功夫 → 勤勉；这份功夫变成机器和厂房 → 工业、产业；某一门生意 → 行业"
+  },
+  "family": [
+    { "pos": "adj.", "w": "industrial", "p": "/ɪnˈdʌstriəl/", "m": "工业的" },
+    { "pos": "v.", "w": "industrialize", "p": "/ɪnˈdʌstriəlaɪz/", "m": "使工业化" },
+    { "pos": "adj.", "w": "industrious", "p": "/ɪnˈdʌstriəs/", "m": "勤勉的（人）" },
+    { "pos": "n.", "w": "industrialist", "p": "/ɪnˈdʌstriəlɪst/", "m": "实业家" },
+    { "pos": "n.", "w": "industrialization", "p": "/ɪnˌdʌstriəlaɪˈzeɪʃn/", "m": "工业化" },
+    { "pos": "n.", "w": "industries", "p": "/ˈɪndəstriz/", "m": "各行业（复数）" }
+  ],
+  "scene": {
+    "main": "车间里，女工戴着发网站在车床前，双手扶住一块金属件对准刀口，旁边架子上排着加工好的圆盘，背景是一长排同样的机床和窗户——一整排机器一直在转",
+    "sub": "industria（勤勉）→ 一群人下功夫的地方：工业、产业",
+    "template": "grid",
+    "labels": ["一整排机器"]
+  },
+  "collocations": [
+    { "pattern": "the car industry", "meaning": "汽车工业" },
+    { "pattern": "heavy industry", "meaning": "重工业" },
+    { "pattern": "the tourist industry", "meaning": "旅游业" },
+    { "pattern": "industry standards", "meaning": "行业标准" },
+    { "pattern": "work in industry", "meaning": "在工业界工作" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has created thousands of jobs in the region.",
+      "cn": "这个产业在该地区创造了数千个岗位。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Heavy {{w}} once dominated the north of the country.",
+      "cn": "重工业曾主导这个国家的北部。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "Tourism is now the island's main {{w}}.",
+      "cn": "旅游业现在是这个岛的主要产业。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has worked in the film {{w}} for ten years.",
+      "cn": "她在电影行业干了十年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数性",
+      "text": "industry 指「工业」这一整体时不可数，指「某个行业」时可数：an industry / industries。",
+      "wrong": "The tourist industry is one of the biggest industry here.",
+      "right": "The tourist industry is one of the biggest industries here."
+    },
+    {
+      "tip": "形近",
+      "text": "industrial 是「工业的」，industrious 是「人勤勉的」，两个词都有 -ous/-ial，别混。",
+      "wrong": "He is an industrial student who never idles.",
+      "right": "He is an industrious student who never idles."
+    },
+    {
+      "tip": "搭配",
+      "text": "「在某个行业工作」用 work in the ... industry，介词是 in。",
+      "wrong": "She works on the music industry.",
+      "right": "She works in the music industry."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["industry", "工业；行业；勤勉", "the car industry"],
+      ["industrial", "工业的（形容词）", "an industrial city"],
+      ["industrious", "勤勉的（形容人）", "an industrious worker"],
+      ["business", "生意；公司；商业", "do business"],
+      ["sector", "部门、板块（经济划分）", "the public sector"],
+      ["manufacturing", "制造业（具体生产环节）", "manufacturing jobs"]
+    ],
+    "chant": "工业行业 industry，工业的 industrial，人勤勉 industrious，生意公司 business，经济部门 sector，制造环节 manufacturing。"
+  },
+  "fills": [
+    { "sentence": "The car ___ employs ten thousand people here.", "answer": "industry", "hint": "名词：产业" },
+    { "sentence": "This region is famous for its heavy ___.", "answer": "industry", "hint": "名词：重工业" },
+    { "sentence": "The city grew quickly during ___ ization.", "answer": "industry", "hint": "名词：工业化（industrialization）" },
+    { "sentence": "She is an ___ ous worker who never wastes time.", "answer": "industry", "hint": "形容词：勤勉的（industrious）" },
+    { "sentence": "Air pollution is a serious ___ al problem.", "answer": "industry", "hint": "形容词：工业的（industrial）" }
+  ],
+  "review": [
+    "区分 industry / industrial / industrious",
+    "说明 industry 何时可数",
+    "用 work in the ... industry 造句",
+    "复述车间里车床前的画面"
+  ],
+  "writeSample": "In the workshop a woman in a hairnet stands at a lathe, both hands guiding a metal disc toward the cutter, finished rounds stacked on a rack beside her, and a long row of identical machines and windows behind—a whole line of machines turning."
+}

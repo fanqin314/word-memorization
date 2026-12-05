@@ -1,0 +1,115 @@
+{
+  "word": "situation",
+  "ipaUK": "ˌsɪtʃuˈeɪʃn",
+  "ipaUS": "ˌsɪtʃuˈeɪʃn",
+  "pos": "n.",
+  "gloss": "情况 · 形势 | 处境 | 位置",
+  "skin": {
+    "name": "掀开的引擎盖",
+    "hero": "dark",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#1E2326", "paper2": "#2B3236",
+      "accent": "#C89A62", "accentSoft": "#3C3224",
+      "c2": "#8FA9B8", "c2Soft": "#2C3740",
+      "c3": "#B98C86", "c3Soft": "#3A2C2B",
+      "ink": "#F2EFE5", "deep": "#161A1C"
+    }
+  },
+  "root": {
+    "stem": "situs（位置）+ -ation（状态）",
+    "origin": "拉丁 situs＝位置 → 中世纪拉丁 situatio＝所处的位置状态 → 法语 situation",
+    "sense": "人站在什么位置上 → 处境；事情摆在什么局面上 → 形势、情况"
+  },
+  "family": [
+    { "pos": "n.", "w": "site", "p": "/saɪt/", "m": "地点、场地（同源）" },
+    { "pos": "v.", "w": "situate", "p": "/ˈsɪtʃueɪt/", "m": "使位于" },
+    { "pos": "adj.", "w": "situated", "p": "/ˈsɪtʃueɪtɪd/", "m": "位于……的" },
+    { "pos": "adj.", "w": "situational", "p": "/ˌsɪtʃuˈeɪʃənl/", "m": "情境的、随情况而变的" },
+    { "pos": "n.", "w": "situationship", "p": "/ˌsɪtʃuˈeɪʃnʃɪp/", "m": "（口语）说不清的关系" },
+    { "pos": "n.", "w": "position", "p": "/pəˈzɪʃn/", "m": "位置；职位（近义）" }
+  ],
+  "scene": {
+    "main": "湖边山路上，一辆车停在路肩，引擎盖掀着冒白气，男人弯腰看里面，女人撑着一把伞站到旁边，行李箱还堆在车后，天色压下来——人正卡在什么局面里",
+    "sub": "situs（位置）→ 人站在什么位置上：处境、形势",
+    "template": "waves",
+    "labels": ["卡在什么局面"]
+  },
+  "collocations": [
+    { "pattern": "the current situation", "meaning": "目前形势" },
+    { "pattern": "an emergency situation", "meaning": "紧急情况" },
+    { "pattern": "get into a situation", "meaning": "陷入某种处境" },
+    { "pattern": "in this situation", "meaning": "在这种情况下" },
+    { "pattern": "improve the situation", "meaning": "改善局面" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The economic {{w}} has improved since spring.",
+      "cn": "自春天以来经济形势有所好转。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In this {{w}}, patience matters more than speed.",
+      "cn": "在这种情况下，耐心比速度更重要。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "He found himself in a difficult {{w}}.",
+      "cn": "他发觉自己陷入困境。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The police were trained for emergency {{w}}s.",
+      "cn": "这些警察受过应对紧急情况的训练。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数",
+      "text": "situation 是可数名词，指具体的一种情况时要加冠词。",
+      "wrong": "We are in difficult situation.",
+      "right": "We are in a difficult situation."
+    },
+    {
+      "tip": "介词",
+      "text": "「在……情况下」用 in this situation，不用 under。",
+      "wrong": "Under this situation, we must wait.",
+      "right": "In this situation, we must wait."
+    },
+    {
+      "tip": "定语从句",
+      "text": "situation 作先行词，从句用 where 或 in which，不用 which 直接接。",
+      "wrong": "We reached a situation which everyone was tired.",
+      "right": "We reached a situation where everyone was tired."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["situation", "情况、形势（整体局面）", "the current situation"],
+      ["condition", "状况（可指健康、物品状态）", "in good condition"],
+      ["state", "状态（偏客观、可量化）", "the state of the economy"],
+      ["circumstance", "情形（多作复数，外部条件）", "under no circumstances"],
+      ["position", "位置；职位；处境", "a difficult position"],
+      ["case", "具体事例、案子", "in that case"]
+    ],
+    "chant": "整体局面 situation，健康状况 condition，客观状态 state，外部条件 circumstance，位置职位 position，具体一例 case。"
+  },
+  "fills": [
+    { "sentence": "The ___ is worse than we expected.", "answer": "situation", "hint": "名词：形势" },
+    { "sentence": "We are in a difficult ___.", "answer": "situation", "hint": "名词：处境（加冠词）" },
+    { "sentence": "In this ___, nobody can help us.", "answer": "situation", "hint": "固定搭配：在这种情况下" },
+    { "sentence": "The house is ___ d on a quiet street.", "answer": "situate", "hint": "形容词：位于（situated）" },
+    { "sentence": "The old ___ of the battle is now a park.", "answer": "site", "hint": "名词：地点（同源）" }
+  ],
+  "review": [
+    "记住 in this situation 的介词",
+    "说明 situation 作先行词为什么要用 where",
+    "区分 situation / condition / circumstance",
+    "复述路边修车的画面"
+  ],
+  "writeSample": "On a lakeside road a car sits on the shoulder with its bonnet up and steam rising, a man bent over the engine, a woman holding an umbrella beside him, suitcases still stacked behind, the sky pressing low—someone stuck inside a situation."
+}
