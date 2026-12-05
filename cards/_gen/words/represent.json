@@ -1,0 +1,115 @@
+{
+  "word": "represent",
+  "ipaUK": "ˌreprɪˈzent",
+  "ipaUS": "ˌreprɪˈzent",
+  "pos": "v.",
+  "gloss": "代表 | 表现 · 描绘 | 象征",
+  "skin": {
+    "name": "站着说话的那个人",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F5EFE2", "paper2": "#DED2B8",
+      "accent": "#5A6B4A", "accentSoft": "#2C3325",
+      "c2": "#8A6A3C", "c2Soft": "#3A3022",
+      "c3": "#4E6070", "c3Soft": "#28313A",
+      "ink": "#191A18", "deep": "#20241E"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（再）+ praesentare（呈现）→ repraesentare（使重新在场）",
+    "origin": "praesentare 是「把东西摆到眼前」，加上 re- 就是「让不在眼前的东西重新出现」；一个人站到众人面前替别人说话，就是让那些人「重新在场」",
+    "sense": "让不在场的人重新在场 → 代表；把事物描出来 → 表现、描绘；用一个东西代替另一个意思 → 象征"
+  },
+  "family": [
+    { "pos": "n.", "w": "representative", "p": "/ˌreprɪˈzentətɪv/", "m": "代表（人）；典型的" },
+    { "pos": "n.", "w": "representation", "p": "/ˌreprɪzenˈteɪʃn/", "m": "代表；表现、描绘" },
+    { "pos": "adj.", "w": "representational", "p": "/ˌreprɪzenˈteɪʃənl/", "m": "具象的（艺术）" },
+    { "pos": "v.", "w": "misrepresent", "p": "/ˌmɪsˌreprɪˈzent/", "m": "歪曲、误传" },
+    { "pos": "adj.", "w": "representable", "p": "/ˌreprɪˈzentəbl/", "m": "可表现的" },
+    { "pos": "n.", "w": "delegate", "p": "/ˈdelɪɡət/", "m": "代表（会议派出的，近义）" }
+  ],
+  "scene": {
+    "main": "后排几位代表站成一排听着，前排几个人坐着、背对画面，一位女子站着伸手向众人说明，身后是落地窗和远处的塔楼——她不是为自己说话，是替那些人说话",
+    "sub": "re-（再）+ praesentare（呈现）：让不在场的人重新在场",
+    "template": "represent",
+    "labels": ["替别人说话"]
+  },
+  "collocations": [
+    { "pattern": "represent a country", "meaning": "代表一个国家" },
+    { "pattern": "represent the interests of", "meaning": "代表……的利益" },
+    { "pattern": "represent an idea", "meaning": "象征一种观念" },
+    { "pattern": "be represented by", "meaning": "由……代表" },
+    { "pattern": "represent a change", "meaning": "意味着一种变化" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was chosen to {{w}} her school at the debate.",
+      "cn": "她被选去代表学校参加辩论。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These figures {{w}} a serious loss for the company.",
+      "cn": "这些数字意味着公司遭受了严重损失。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The dove {{w}}s peace in many cultures.",
+      "cn": "在很多文化中，鸽子象征和平。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The painting {{w}}s a village fair in the 1800s.",
+      "cn": "这幅画描绘的是十九世纪的乡村集市。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「代表某人/某机构」直接跟宾语，不加 for；「由……代表」用 be represented by。",
+      "wrong": "He represents for the whole class.",
+      "right": "He represents the whole class."
+    },
+    {
+      "tip": "词形",
+      "text": "representative 是名词「代表」或形容词「典型的」；representation 是「代表行为、表现」。",
+      "wrong": "She is the class representation.",
+      "right": "She is the class representative."
+    },
+    {
+      "tip": "重音",
+      "text": "represent 重音在最后一个音节 zent，读 /ˌreprɪˈzent/。",
+      "wrong": "RE-pre-sent",
+      "right": "re-pre-SENT"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["represent", "代表（替人说话）", "represent a school"],
+      ["stand for", "代表（缩写、符号）", "UN stands for…"],
+      ["symbolize", "象征（抽象意义）", "symbolize peace"],
+      ["describe", "描述（用语言）", "describe a scene"],
+      ["depict", "描绘（画面、文字）", "depict village life"],
+      ["delegate", "代表（会议派出）", "a delegate to the talks"]
+    ],
+    "chant": "替人说话 represent，符号缩写 stand for，抽象象征 symbolize，语言描述 describe，画面描绘 depict，会议代表 delegate。"
+  },
+  "fills": [
+    { "sentence": "She will ___ our class at the meeting.", "answer": "represent", "hint": "动词：代表" },
+    { "sentence": "The dove ___ s peace.", "answer": "represent", "hint": "动词：象征" },
+    { "sentence": "This picture ___ s a winter morning.", "answer": "represent", "hint": "动词：描绘" },
+    { "sentence": "Each province sends a ___ to the congress.", "answer": "representative", "hint": "名词：代表（representative）" },
+    { "sentence": "The report gave a false ___ of the facts.", "answer": "representation", "hint": "名词：描述（representation）" }
+  ],
+  "review": [
+    "复述后排站立、前排围坐的画面",
+    "记住 represent 不加 for",
+    "区分 represent / stand for / symbolize",
+    "用 represent the interests of 造句"
+  ],
+  "writeSample": "Behind the seated row a line of delegates stands listening while one woman on her feet gestures toward them all, a tall window and a distant tower behind her—she is not speaking for herself but for the people she stands in place of."
+}

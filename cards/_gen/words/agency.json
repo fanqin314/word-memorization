@@ -1,0 +1,115 @@
+{
+  "word": "agency",
+  "ipaUK": "ˈeɪdʒənsi",
+  "ipaUS": "ˈeɪdʒənsi",
+  "pos": "n.",
+  "gloss": "代理机构 · 事务所 | 作用、能动性 | （政府）机构",
+  "skin": {
+    "name": "柜台后那台电脑",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F9F3E6", "paper2": "#E5D9C0",
+      "accent": "#456B62", "accentSoft": "#D6E3DE",
+      "c2": "#A8702E", "c2Soft": "#F2E1C5",
+      "c3": "#4A6472", "c3Soft": "#D8E3E7",
+      "ink": "#1B1A17", "deep": "#212723"
+    }
+  },
+  "root": {
+    "stem": "拉丁 agere（做、推动）→ agent-（做事的人）→ agentia（办事的机构）",
+    "origin": "agere 是「驱动、办理」，做这件事的人叫 agens（agent），他所承担的办事职能叫 agentia；一个替别人办事的机构就是 agency",
+    "sense": "替人办事的职能 → 代理；办这类事的机构 → 事务所、代理处；能推动事情发生的力量 → 能动性"
+  },
+  "family": [
+    { "pos": "n.", "w": "agent", "p": "/ˈeɪdʒənt/", "m": "代理人；特工；作用剂" },
+    { "pos": "n.", "w": "agencies", "p": "/ˈeɪdʒənsiz/", "m": "机构（复数）" },
+    { "pos": "n.", "w": "agenda", "p": "/əˈdʒendə/", "m": "议程（同源：要做的事）" },
+    { "pos": "adj.", "w": "agile", "p": "/ˈædʒaɪl/", "m": "敏捷的（同源 agere）" },
+    { "pos": "n.", "w": "a news agency", "p": "/njuːz ˈeɪdʒənsi/", "m": "通讯社" },
+    { "pos": "n.", "w": "bureau", "p": "/ˈbjʊərəʊ/", "m": "办事处、局（近义）" }
+  ],
+  "scene": {
+    "main": "小事务所的柜台后，职员对着电脑说话，两位顾客坐在对面椅子上听，桌上摆着地图和行程表，窗外是海边小镇——这间屋子替别人跑腿、订票、办手续",
+    "sub": "agere（办理）+ -cy：替别人办事的机构",
+    "template": "agency",
+    "labels": ["替别人跑腿"]
+  },
+  "collocations": [
+    { "pattern": "a travel agency", "meaning": "旅行社" },
+    { "pattern": "a news agency", "meaning": "通讯社" },
+    { "pattern": "through the agency of", "meaning": "通过……的作用" },
+    { "pattern": "a government agency", "meaning": "政府机构" },
+    { "pattern": "free agency", "meaning": "自由球员身份；自主行动" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We booked the flight through a travel {{w}}.",
+      "cn": "我们通过一家旅行社订了机票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Several government {{w}}s share the same building.",
+      "cn": "几个政府机构共用同一栋楼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The story was first reported by a foreign news {{w}}.",
+      "cn": "这条消息最初由一家外国通讯社报道。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children need a sense of {{w}} over their own lives.",
+      "cn": "孩子需要感到自己能主宰自己的生活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "agency / agent",
+      "text": "agency 是机构，agent 是里面办事的人；「找代理人」说 see an agent，不是 see an agency。",
+      "wrong": "Our agent is on the third floor.（指机构宜用 agency）",
+      "right": "Our agency is on the third floor."
+    },
+    {
+      "tip": "可数",
+      "text": "agency 是可数名词，泛指要加 a 或用复数 agencies。",
+      "wrong": "He works for travel agency.",
+      "right": "He works for a travel agency."
+    },
+    {
+      "tip": "词形",
+      "text": "复数 agencies 要把 y 变 i 再加 es，别写 agencys。",
+      "wrong": "Two travel agencys opened here.",
+      "right": "Two travel agencies opened here."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["agency", "代理机构（替人办事）", "a travel agency"],
+      ["agent", "代理人（办事的人）", "an insurance agent"],
+      ["bureau", "办事处、局", "the weather bureau"],
+      ["department", "部门（政府、公司内）", "the tax department"],
+      ["branch", "分支、分部", "a bank branch"],
+      ["firm", "商行、事务所", "a law firm"]
+    ],
+    "chant": "办事机构 agency，办事的人 agent，办事处 bureau，内部部门 department，分支分部 branch，商行 firm。"
+  },
+  "fills": [
+    { "sentence": "She works for a travel ___ in the city.", "answer": "agency", "hint": "名词：代理机构" },
+    { "sentence": "The news was released by a foreign ___ .", "answer": "agency", "hint": "名词：通讯社" },
+    { "sentence": "He is our ___ in Shanghai.", "answer": "agent", "hint": "名词：代理人（辨析）" },
+    { "sentence": "Two ___ s merged last year.", "answer": "agenc", "hint": "名词复数：机构（agencies）" },
+    { "sentence": "The tax ___ handles all refunds.", "answer": "department", "hint": "名词：部门（近义）" }
+  ],
+  "review": [
+    "复述柜台后办事的画面",
+    "区分 agency / agent",
+    "记住复数 agencies 的拼法",
+    "用 a travel agency 造一句话"
+  ],
+  "writeSample": "Behind the counter of a small office the clerk talks into a headset while two customers sit across from her, maps and timetables spread on the desk, a seaside town beyond the window—a room that runs errands, books tickets and fills in forms on other people's behalf."
+}

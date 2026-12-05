@@ -1,0 +1,115 @@
+{
+  "word": "concern",
+  "ipaUK": "kənˈsɜːn",
+  "ipaUS": "kənˈsɜːrn",
+  "pos": "n.",
+  "gloss": "担心 · 关切 | 关心的事 | v. 涉及；使担心",
+  "skin": {
+    "name": "弯腰扶住车把的那只手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 98,
+    "palette": {
+      "paper": "#F7F1E2", "paper2": "#E4D6BC",
+      "accent": "#3E6470", "accentSoft": "#D6E3E7",
+      "c2": "#A85A2E", "c2Soft": "#F1DCC7",
+      "c3": "#6B7A3E", "c3Soft": "#DFE4CB",
+      "ink": "#1B1A17", "deep": "#22261F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 con-（一起）+ cernere（筛、分辨）→ concernere（混在一起、有牵连）",
+    "origin": "cernere 是「筛、分辨清楚」，加上 con-（合在一起）反而成了「分不清地混在一块」，于是有「与我有关、牵连到我」的意思；牵到自己身上，才会挂心",
+    "sense": "与我牵连 → 涉及；牵到心里 → 使担心；牵在心上的事 → 关切的事"
+  },
+  "family": [
+    { "pos": "adj.", "w": "concerned", "p": "/kənˈsɜːnd/", "m": "担心的；有关的" },
+    { "pos": "prep.", "w": "concerning", "p": "/kənˈsɜːnɪŋ/", "m": "关于（介词）" },
+    { "pos": "adj.", "w": "unconcerned", "p": "/ˌʌnkənˈsɜːnd/", "m": "漠不关心的" },
+    { "pos": "n.", "w": "concerns", "p": "/kənˈsɜːnz/", "m": "顾虑（复数）" },
+    { "pos": "n.", "w": "worry", "p": "/ˈwʌri/", "m": "担心（近义，更口语）" },
+    { "pos": "n.", "w": "anxiety", "p": "/æŋˈzaɪəti/", "m": "焦虑（程度更重）" }
+  ],
+  "scene": {
+    "main": "小路上父亲弯着腰，一只手稳稳扶住自行车后座，孩子在车上歪着头握把，他眼睛一直盯着前轮——不是拦着她，是怕她摔",
+    "sub": "con-（一起）+ cernere（分辨）：牵连到心里，才会挂心",
+    "template": "concern",
+    "labels": ["不是拦，是怕摔"]
+  },
+  "collocations": [
+    { "pattern": "be concerned about", "meaning": "担心……" },
+    { "pattern": "as far as … is concerned", "meaning": "就……而言" },
+    { "pattern": "concern oneself with", "meaning": "关心、忙于……" },
+    { "pattern": "of concern", "meaning": "令人担忧的" },
+    { "pattern": "a major concern", "meaning": "一大顾虑" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many parents are {{w}}ed about the time children spend online.",
+      "cn": "许多家长担心孩子上网的时间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "As far as cost is {{w}}ed, the plan is still open.",
+      "cn": "就成本而言，这个方案还没定。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Air pollution is a growing {{w}} in many cities.",
+      "cn": "空气污染在许多城市正成为越来越大的隐忧。"
+    },
+    {
+      "src": "四级 · 常考句式",
+      "en": "This chapter {{w}}s the history of the city.",
+      "cn": "这一章讲的是这座城市的历史。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "be concerned about / for 是「担心」；be concerned with 是「与……有关、涉及」，两个意思差很远。",
+      "wrong": "The report is concerned about water quality.（想说得涉及）",
+      "right": "The report is concerned with water quality."
+    },
+    {
+      "tip": "介词词",
+      "text": "concerning 作介词是「关于」，等于 about，不表示「令人担心的」。",
+      "wrong": "Concerning your letter, I was very worried.（想说得关于）",
+      "right": "Concerning your letter, I have one question."
+    },
+    {
+      "tip": "句式",
+      "text": "as far as … is concerned 里必须带 is concerned，不能省。",
+      "wrong": "As far as I am, the plan works.",
+      "right": "As far as I am concerned, the plan works."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["concern", "关切、顾虑（理性层面）", "a major concern"],
+      ["worry", "担心（口语，心里发愁）", "a constant worry"],
+      ["anxiety", "焦虑（持续、较重）", "test anxiety"],
+      ["interest", "兴趣；利益", "of public interest"],
+      ["issue", "议题（要讨论的问题）", "a key issue"],
+      ["care", "在乎、照护", "health care"]
+    ],
+    "chant": "理性顾虑 concern，口语发愁 worry，持续焦虑 anxiety，兴趣利益 interest，待议议题 issue，在乎照护 care。"
+  },
+  "fills": [
+    { "sentence": "Parents are ___ ed about their children's safety.", "answer": "concern", "hint": "形容词：担心的（concerned）" },
+    { "sentence": "As far as I am ___ , the plan is fine.", "answer": "concerned", "hint": "固定句式：就我而言" },
+    { "sentence": "Cost is a major ___ for the family.", "answer": "concern", "hint": "名词：顾虑" },
+    { "sentence": "This chapter ___ s the history of tea.", "answer": "concern", "hint": "动词：涉及（concerns）" },
+    { "sentence": "He showed no ___ about the result.", "answer": "worry", "hint": "名词：担心（近义辨析）" }
+  ],
+  "review": [
+    "复述父亲扶车的画面",
+    "区分 be concerned about / with",
+    "记住 as far as … is concerned",
+    "用 a major concern 造一句话"
+  ],
+  "writeSample": "On the path the father walks bent over, one hand steady on the back of the bicycle seat while the child wobbles and grips the bars, his eyes fixed on the front wheel—he is not holding her back, he is afraid she will fall."
+}

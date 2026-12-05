@@ -1,0 +1,115 @@
+{
+  "word": "author",
+  "ipaUK": "ˈɔːθə",
+  "ipaUS": "ˈɔːθər",
+  "pos": "n.",
+  "gloss": "作者 · 作家 | 创始人 | v. 撰写",
+  "skin": {
+    "name": "稿纸堆到手腕那么高",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F8F1E1", "paper2": "#E5D6B9",
+      "accent": "#8C5A3C", "accentSoft": "#EFDCC9",
+      "c2": "#456B5C", "c2Soft": "#D6E3DC",
+      "c3": "#4A6472", "c3Soft": "#D8E3E7",
+      "ink": "#1C1915", "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 augere（使增长、使产生）+ -tor（做这事的人）→ auctor（创始者）",
+    "origin": "auctor 本指「使某物生长、让某事成立的人」——城邦的创建者、法案的提议人都叫 auctor；写书的人让一本书从无到有，也用这个词",
+    "sense": "使某物产生的人 → 作者；让一件事成立的人 → 创始人；把书稿写出来 → 撰写"
+  },
+  "family": [
+    { "pos": "n.", "w": "authority", "p": "/ɔːˈθɒrəti/", "m": "权威；当局（同源：auctor 的权力）" },
+    { "pos": "v.", "w": "authorize", "p": "/ˈɔːθəraɪz/", "m": "授权" },
+    { "pos": "n.", "w": "authorship", "p": "/ˈɔːθəʃɪp/", "m": "作者身份；著述" },
+    { "pos": "n.", "w": "co-author", "p": "/kəʊ ˈɔːθə/", "m": "合著者" },
+    { "pos": "n.", "w": "authoress", "p": "/ˈɔːθərəs/", "m": "女作家（旧式，少用）" },
+    { "pos": "n.", "w": "writer", "p": "/ˈraɪtə/", "m": "写作者（近义，更宽泛）" }
+  ],
+  "scene": {
+    "main": "书桌上一叠稿纸已经齐到手腕，女子伏案握笔，正写到一半停住想词，旁边压着一本翻开的旧书和一杯凉了的茶——一个字一个字写出来，书才从无到有",
+    "sub": "拉丁 auctor＝使某物产生的人：让书从无到有的那个",
+    "template": "author",
+    "labels": ["从无到有"]
+  },
+  "collocations": [
+    { "pattern": "the author of", "meaning": "《……》的作者；……的始作俑者" },
+    { "pattern": "a best-selling author", "meaning": "畅销书作家" },
+    { "pattern": "a co-author", "meaning": "合著者" },
+    { "pattern": "the author's name", "meaning": "作者姓名" },
+    { "pattern": "a children's author", "meaning": "儿童文学作家" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the report will speak at the meeting.",
+      "cn": "这份报告的作者将在会上发言。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She became a best-selling {{w}} at the age of forty.",
+      "cn": "她四十岁时成了畅销书作家。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} signed books for two hours.",
+      "cn": "作家签了两小时的书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is the {{w}} of several books on city life.",
+      "cn": "他是几本写城市生活的书的作者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "author / writer",
+      "text": "author 强调「书的著作人」，正式；writer 泛指写东西的人（记者、编剧、撰稿人）都用。",
+      "wrong": "She is a sports author for a daily paper.",
+      "right": "She is a sports writer for a daily paper."
+    },
+    {
+      "tip": "搭配",
+      "text": "「《X》的作者」用 the author of X，不用 the author of writing X。",
+      "wrong": "He is the author of writing that novel.",
+      "right": "He is the author of that novel."
+    },
+    {
+      "tip": "引申义",
+      "text": "the author of 也可指「某件坏事的始作俑者」，这时不是「作者」而是「制造者」。",
+      "wrong": "He was the writer of all this trouble.（宜用 author）",
+      "right": "He was the author of all this trouble."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["author", "著作人（正式，指书的作者）", "the author of the novel"],
+      ["writer", "写作者（泛指）", "a sports writer"],
+      ["novelist", "小说家", "a young novelist"],
+      ["poet", "诗人", "a Tang poet"],
+      ["editor", "编辑（改别人的稿）", "the chief editor"],
+      ["creator", "创造者（作品、品牌）", "the creator of the show"]
+    ],
+    "chant": "书的著作人 author，泛指写作者 writer，写长篇 novelist，写诗 poet，改稿编辑 editor，创造者 creator。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the book lives in Chengdu.", "answer": "author", "hint": "名词：作者" },
+    { "sentence": "She is a best-selling ___ of crime novels.", "answer": "author", "hint": "名词：作家" },
+    { "sentence": "He is the ___ of all this trouble.", "answer": "author", "hint": "名词：始作俑者" },
+    { "sentence": "The two of them are ___ s of the paper.", "answer": "co-author", "hint": "名词：合著者" },
+    { "sentence": "She works as a sports ___ for a daily.", "answer": "writer", "hint": "名词：撰稿人（辨析）" }
+  ],
+  "review": [
+    "复述伏案写作的画面",
+    "区分 author / writer",
+    "记住 the author of 的两种意思",
+    "用 a best-selling author 造句"
+  ],
+  "writeSample": "A stack of manuscript pages rises to her wrist as she bends over the desk with a pen, stopped halfway through a sentence to hunt for the word, an open old book and a cup of cold tea beside her—one word after another, and a book that did not exist begins to."
+}

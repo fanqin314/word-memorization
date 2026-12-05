@@ -1,0 +1,115 @@
+{
+  "word": "throw",
+  "ipaUK": "θrəʊ",
+  "ipaUS": "θroʊ",
+  "pos": "v.",
+  "gloss": "扔 · 投 · 抛 | 使陷入 | n. 投掷",
+  "skin": {
+    "name": "手腕一翻，球就出去了",
+    "hero": "band",
+    "font": "rounded",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#FAF3E3", "paper2": "#E7D7B9",
+      "accent": "#A85A2E", "accentSoft": "#F2DCC5",
+      "c2": "#3E6470", "c2Soft": "#D6E3E7",
+      "c3": "#6B7A3E", "c3Soft": "#DFE4CB",
+      "ink": "#1C1915", "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 þrāwan（扭、转）→ 中古英语 throwen（扭着甩出去）",
+    "origin": "古英语 þrāwan 本义是「拧、扭」，把手臂扭起来再放开，东西就飞出去了，于是「扭」变成了「抛」；今天只剩「扔」这一支",
+    "sense": "扭身一甩 → 扔、投；把人甩进某种处境 → 使陷入；甩出去那一下 → 投掷"
+  },
+  "family": [
+    { "pos": "v.", "w": "threw", "p": "/θruː/", "m": "throw 的过去式" },
+    { "pos": "adj.", "w": "thrown", "p": "/θrəʊn/", "m": "throw 的过去分词" },
+    { "pos": "n.", "w": "thrower", "p": "/ˈθrəʊə/", "m": "投掷者" },
+    { "pos": "v.", "w": "overthrow", "p": "/ˌəʊvəˈθrəʊ/", "m": "推翻" },
+    { "pos": "adj.", "w": "throwaway", "p": "/ˈθrəʊəweɪ/", "m": "用完就丢的" },
+    { "pos": "n.", "w": "pitch", "p": "/pɪtʃ/", "m": "投球（近义）" }
+  ],
+  "scene": {
+    "main": "湖边草地上男孩侧身、手臂拉到身后，正把彩球甩出去，女孩在几步外张开双手等球，球已经在半空——扭身、松手，东西就飞了",
+    "sub": "古英语 þrāwan＝扭：扭身一甩，东西飞出去",
+    "template": "throw",
+    "labels": ["扭身一甩"]
+  },
+  "collocations": [
+    { "pattern": "throw away", "meaning": "扔掉、丢弃" },
+    { "pattern": "throw off", "meaning": "摆脱；甩掉" },
+    { "pattern": "throw up", "meaning": "呕吐；突然建起" },
+    { "pattern": "throw light on", "meaning": "使……变得清楚" },
+    { "pattern": "throw a party", "meaning": "办一场聚会" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}} the ball so hard that it went over the fence.",
+      "cn": "他球扔得太用力，飞过了栅栏。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Don't {{w}} away food just because it looks ugly.",
+      "cn": "别只因为食物难看就把它扔掉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new evidence may {{w}} light on the case.",
+      "cn": "新证据可能会让这个案子清楚起来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}} a party for her last Friday.",
+      "cn": "上周五他们为她办了一场聚会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "throw sth to sb 是「扔给他接」，throw sth at sb 是「朝他扔（打他）」，意思完全不同。",
+      "wrong": "He threw the ball at me so I could catch it.",
+      "right": "He threw the ball to me so I could catch it."
+    },
+    {
+      "tip": "不规则",
+      "text": "三态是 throw – threw – thrown，别写成 throwed。",
+      "wrong": "She throwed the keys on the table.",
+      "right": "She threw the keys on the table."
+    },
+    {
+      "tip": "词性",
+      "text": "throw 是动词，名词「投掷」也是 a throw；但「一次投」多借 toss 或 a throw，别说 a throwing。",
+      "wrong": "It was a good throwing.",
+      "right": "It was a good throw."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["throw", "扔（用力、随意）", "throw a ball"],
+      ["toss", "轻抛、随手一丢", "toss a coin"],
+      ["cast", "投（线、网、目光）", "cast a net"],
+      ["pitch", "投球（棒球、垒球）", "pitch a strike"],
+      ["fling", "猛甩（带情绪）", "fling the door open"],
+      ["hurl", "狠掷（用尽全力）", "hurl a stone"]
+    ],
+    "chant": "用力扔 throw，轻抛 toss，撒网投 cast，棒球投 pitch，带气猛甩 fling，全力狠掷 hurl。"
+  },
+  "fills": [
+    { "sentence": "He ___ the ball over the fence.", "answer": "threw", "hint": "动词过去式：扔（threw）" },
+    { "sentence": "Please don't ___ away those old letters.", "answer": "throw", "hint": "动词：扔掉" },
+    { "sentence": "She ___ the keys to me across the room.", "answer": "threw", "hint": "动词过去式：扔给（throw to）" },
+    { "sentence": "The wind ___ ed the door shut.", "answer": "throw", "hint": "动词：使……砰地关上（threw）" },
+    { "sentence": "He ___ a coin to decide.", "answer": "tossed", "hint": "动词：轻抛（近义辨析）" }
+  ],
+  "review": [
+    "复述湖边扔球的画面",
+    "记住 throw to / throw at 的区别",
+    "背 throw – threw – thrown",
+    "用 throw light on 造一句话"
+  ],
+  "writeSample": "On the grass by the lake the boy turns his shoulder back and whips the striped ball away, the girl a few steps off holding both hands up for it, the ball already in the air—turn, let go, and off it flies."
+}

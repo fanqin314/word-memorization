@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:23:51",
+    "generated":  "2026-12-05 21:25:17",
     "words":  [
                   {
                       "word":  "abandon",
@@ -584,6 +584,45 @@ window.WORDS_DATA = {
                                     "q":  "Export earnings were \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e affected by the tariffs.",
                                     "a":  "dversely",
                                     "h":  "副词：不利地"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "agency",
+                      "gloss":  "代理机构 · 事务所 | 作用、能动性 | （政府）机构",
+                      "ipa":  "/ˈeɪdʒənsi/",
+                      "pos":  "n.",
+                      "file":  "cards/a/agency.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 agere（做、推动）→ agent-（做事的人）→ agentia（办事的机构）（agere 是「驱动、办理」，做这件事的人叫 agens（agent），他所承担的办事职能叫 agentia；一个替别人办事的机构就是 agency） → \"替人办事的职能 → 代理；办这类事的机构 → 事务所、代理处；能推动事情发生的力量 → 能动性\" → 代理机构",
+                      "scene":  "agency = 小事务所的柜台后，职员对着电脑说话，两位顾客坐在对面椅子上听，桌上摆着地图和行程表，窗外是海边小镇——这间屋子替别人跑腿、订票、办手续。",
+                      "q":  [
+                                {
+                                    "q":  "She works for a travel \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the city.",
+                                    "a":  "gency",
+                                    "h":  "名词：代理机构"
+                                },
+                                {
+                                    "q":  "The news was released by a foreign \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "gency",
+                                    "h":  "名词：通讯社"
+                                },
+                                {
+                                    "q":  "He is our \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in Shanghai.",
+                                    "a":  "gent",
+                                    "h":  "名词：代理人（辨析）"
+                                },
+                                {
+                                    "q":  "Two \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s merged last year.",
+                                    "a":  "genc",
+                                    "h":  "名词复数：机构（agencies）"
+                                },
+                                {
+                                    "q":  "The tax \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e handles all refunds.",
+                                    "a":  "epartment",
+                                    "h":  "名词：部门（近义）"
                                 }
                             ]
                   },
@@ -1325,6 +1364,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "author",
+                      "gloss":  "作者 · 作家 | 创始人 | v. 撰写",
+                      "ipa":  "/ˈɔːθə/",
+                      "pos":  "n.",
+                      "file":  "cards/a/author.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 augere（使增长、使产生）+ -tor（做这事的人）→ auctor（创始者）（auctor 本指「使某物生长、让某事成立的人」——城邦的创建者、法案的提议人都叫 auctor；写书的人让一本书从无到有，也用这个词） → \"使某物产生的人 → 作者；让一件事成立的人 → 创始人；把书稿写出来 → 撰写\" → 作者",
+                      "scene":  "author = 书桌上一叠稿纸已经齐到手腕，女子伏案握笔，正写到一半停住想词，旁边压着一本翻开的旧书和一杯凉了的茶——一个字一个字写出来，书才从无到有。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the book lives in Chengdu.",
+                                    "a":  "uthor",
+                                    "h":  "名词：作者"
+                                },
+                                {
+                                    "q":  "She is a best-selling \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of crime novels.",
+                                    "a":  "uthor",
+                                    "h":  "名词：作家"
+                                },
+                                {
+                                    "q":  "He is the \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of all this trouble.",
+                                    "a":  "uthor",
+                                    "h":  "名词：始作俑者"
+                                },
+                                {
+                                    "q":  "The two of them are \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s of the paper.",
+                                    "a":  "o-author",
+                                    "h":  "名词：合著者"
+                                },
+                                {
+                                    "q":  "She works as a sports \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a daily.",
+                                    "a":  "riter",
+                                    "h":  "名词：撰稿人（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "available",
                       "gloss":  "可获得的 · 可用的 · 有空的",
                       "ipa":  "/əˈveɪləbl/",
@@ -1789,6 +1867,45 @@ window.WORDS_DATA = {
                                     "q":  "This is a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed juice, dilute it before drinking.",
                                     "a":  "oncentrated",
                                     "h":  "形容词：浓缩的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "concern",
+                      "gloss":  "担心 · 关切 | 关心的事 | v. 涉及；使担心",
+                      "ipa":  "/kənˈsɜːn/",
+                      "pos":  "n.",
+                      "file":  "cards/c/concern.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 con-（一起）+ cernere（筛、分辨）→ concernere（混在一起、有牵连）（cernere 是「筛、分辨清楚」，加上 con-（合在一起）反而成了「分不清地混在一块」，于是有「与我有关、牵连到我」的意思；牵到自己身上，才会挂心） → \"与我牵连 → 涉及；牵到心里 → 使担心；牵在心上的事 → 关切的事\" → 担心",
+                      "scene":  "concern = 小路上父亲弯着腰，一只手稳稳扶住自行车后座，孩子在车上歪着头握把，他眼睛一直盯着前轮——不是拦着她，是怕她摔。",
+                      "q":  [
+                                {
+                                    "q":  "Parents are \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed about their children\u0027s safety.",
+                                    "a":  "oncern",
+                                    "h":  "形容词：担心的（concerned）"
+                                },
+                                {
+                                    "q":  "As far as I am \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e , the plan is fine.",
+                                    "a":  "oncerned",
+                                    "h":  "固定句式：就我而言"
+                                },
+                                {
+                                    "q":  "Cost is a major \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the family.",
+                                    "a":  "oncern",
+                                    "h":  "名词：顾虑"
+                                },
+                                {
+                                    "q":  "This chapter \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s the history of tea.",
+                                    "a":  "oncern",
+                                    "h":  "动词：涉及（concerns）"
+                                },
+                                {
+                                    "q":  "He showed no \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about the result.",
+                                    "a":  "orry",
+                                    "h":  "名词：担心（近义辨析）"
                                 }
                             ]
                   },
@@ -6230,6 +6347,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "represent",
+                      "gloss":  "代表 | 表现 · 描绘 | 象征",
+                      "ipa":  "/ˌreprɪˈzent/",
+                      "pos":  "v.",
+                      "file":  "cards/r/represent.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 re-（再）+ praesentare（呈现）→ repraesentare（使重新在场）（praesentare 是「把东西摆到眼前」，加上 re- 就是「让不在眼前的东西重新出现」；一个人站到众人面前替别人说话，就是让那些人「重新在场」） → \"让不在场的人重新在场 → 代表；把事物描出来 → 表现、描绘；用一个东西代替另一个意思 → 象征\" → 代表 | 表现",
+                      "scene":  "represent = 后排几位代表站成一排听着，前排几个人坐着、背对画面，一位女子站着伸手向众人说明，身后是落地窗和远处的塔楼——她不是为自己说话，是替那些人说话。",
+                      "q":  [
+                                {
+                                    "q":  "She will \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e our class at the meeting.",
+                                    "a":  "epresent",
+                                    "h":  "动词：代表"
+                                },
+                                {
+                                    "q":  "The dove \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s peace.",
+                                    "a":  "epresent",
+                                    "h":  "动词：象征"
+                                },
+                                {
+                                    "q":  "This picture \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e s a winter morning.",
+                                    "a":  "epresent",
+                                    "h":  "动词：描绘"
+                                },
+                                {
+                                    "q":  "Each province sends a \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the congress.",
+                                    "a":  "epresentative",
+                                    "h":  "名词：代表（representative）"
+                                },
+                                {
+                                    "q":  "The report gave a false \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the facts.",
+                                    "a":  "epresentation",
+                                    "h":  "名词：描述（representation）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "reunite",
                       "gloss":  "重聚 · 重逢 · 再度联合",
                       "ipa":  "/ˌriːjuˈnaɪt/",
@@ -7049,6 +7205,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "throw",
+                      "gloss":  "扔 · 投 · 抛 | 使陷入 | n. 投掷",
+                      "ipa":  "/θrəʊ/",
+                      "pos":  "v.",
+                      "file":  "cards/t/throw.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 þrāwan（扭、转）→ 中古英语 throwen（扭着甩出去）（古英语 þrāwan 本义是「拧、扭」，把手臂扭起来再放开，东西就飞出去了，于是「扭」变成了「抛」；今天只剩「扔」这一支） → \"扭身一甩 → 扔、投；把人甩进某种处境 → 使陷入；甩出去那一下 → 投掷\" → 扔",
+                      "scene":  "throw = 湖边草地上男孩侧身、手臂拉到身后，正把彩球甩出去，女孩在几步外张开双手等球，球已经在半空——扭身、松手，东西就飞了。",
+                      "q":  [
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the ball over the fence.",
+                                    "a":  "hrew",
+                                    "h":  "动词过去式：扔（threw）"
+                                },
+                                {
+                                    "q":  "Please don\u0027t \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e away those old letters.",
+                                    "a":  "hrow",
+                                    "h":  "动词：扔掉"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the keys to me across the room.",
+                                    "a":  "hrew",
+                                    "h":  "动词过去式：扔给（throw to）"
+                                },
+                                {
+                                    "q":  "The wind \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ed the door shut.",
+                                    "a":  "hrow",
+                                    "h":  "动词：使……砰地关上（threw）"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a coin to decide.",
+                                    "a":  "ossed",
+                                    "h":  "动词：轻抛（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "tight",
                       "gloss":  "紧的 · 紧绷 · 紧身 · 严格",
                       "ipa":  "/taɪt/",
@@ -7788,6 +7983,7 @@ window.WORDS_DATA = {
                 "admit":  ".card.m1[data-word=\"admit\"]{--mst-ink:#1D2226;--mst-accent:#4A6E7C;--mst-paper:#F5F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(74,110,124,0.07) 0 1px,transparent 1px 22px),#F5F2EC);}",
                 "advance":  ".card.m1[data-word=\"advance\"]{--mst-ink:#101726;--mst-accent:#0A1220;--mst-paper:#F2F4EA;--mst-hero:#F2F4EA;--mst-band:repeating-linear-gradient(90deg, #2E6BFF 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #FF6B35 48px 70px, transparent 70px 72px, #5FBF35 72px 94px, transparent 94px 96px);}",
                 "adverse":  ".card.m1[data-word=\"adverse\"]{--mst-ink:#17242A;--mst-accent:#3D8CA0;--mst-paper:#EFF1EC;--mst-hero:#EFF1EC;}",
+                "agency":  ".card.m1[data-word=\"agency\"]{--mst-ink:#1B1A17;--mst-accent:#456B62;--mst-paper:#F9F3E6;--mst-hero:repeating-linear-gradient(0deg,rgba(69,107,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(69,107,98,0.05) 0 1px,transparent 1px 26px),#F9F3E6);}",
                 "ahead":  ".card.m1[data-word=\"ahead\"]{--mst-ink:#0F1A2A;--mst-accent:#FF8C42;--mst-paper:#F5EFE4;--mst-hero:#F5EFE4;--mst-band:repeating-linear-gradient(90deg, #FF8C42 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "anniversary":  ".card.m1[data-word=\"anniversary\"]{--mst-ink:#2A1820;--mst-accent:#8B1E3F;--mst-paper:#FDF7EC;--mst-hero:linear-gradient(135deg, #FCF1E4 0%, #FBE3E8 55%, #F5E5C6 100%);--mst-band:repeating-linear-gradient(90deg, #8B1E3F 0 22px, transparent 22px 24px, #E85A7C 24px 46px, transparent 46px 48px, #D4A028 48px 70px, transparent 70px 72px, #5C1F3F 72px 94px, transparent 94px 96px);}",
                 "annual":  ".card.m1[data-word=\"annual\"]{--mst-ink:#26301C;--mst-accent:#7CB342;--mst-paper:#FAF4E6;--mst-hero:linear-gradient(180deg, #FBF6EA 0%, #F7F0DC 50%, #FAF4E6 100%);--mst-band:repeating-linear-gradient(90deg, #7CB342 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #D9551E 48px 70px, transparent 70px 72px, #5B8FC9 72px 94px, transparent 94px 96px);}",
@@ -7807,6 +8003,7 @@ window.WORDS_DATA = {
                 "attach":  ".card.m1[data-word=\"attach\"]{--mst-ink:#1C211D;--mst-accent:#3D6B55;--mst-paper:#F3F1E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(61,107,85,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(61,107,85,0.06) 0%,transparent 72%),#F3F1E8);}",
                 "attempt":  ".card.m1[data-word=\"attempt\"]{--mst-ink:#1E1915;--mst-accent:#9E5F45;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(158,95,69,0.07) 0 1px,transparent 1px 22px),#F7F2E6);}",
                 "attract":  ".card.m1[data-word=\"attract\"]{--mst-ink:#241C15;--mst-accent:#C9603F;--mst-paper:#FBF5EC;--mst-hero:radial-gradient(circle,rgba(201,96,63,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5EC);}",
+                "author":  ".card.m1[data-word=\"author\"]{--mst-ink:#1C1915;--mst-accent:#8C5A3C;--mst-paper:#F8F1E1;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(140,90,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(140,90,60,0.06) 0%,transparent 72%),#F8F1E1);}",
                 "available":  ".card.m1[data-word=\"available\"]{--mst-ink:#1D1B14;--mst-accent:#8A7A3E;--mst-paper:#F7F3E6;--mst-hero:repeating-linear-gradient(0deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),#F7F3E6);}",
                 "balance":  ".card.m1[data-word=\"balance\"]{--mst-ink:#1B211F;--mst-accent:#3F6E72;--mst-paper:#F5F2E8;--mst-hero:radial-gradient(circle,rgba(63,110,114,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F5F2E8 0 62%,rgba(63,110,114,0.2) 62% 100%));}",
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
@@ -7819,6 +8016,7 @@ window.WORDS_DATA = {
                 "comply":  ".card.m1[data-word=\"comply\"]{--mst-ink:#24201B;--mst-accent:#4E7A8A;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#EAF3F6 0%,#DCE9EE 45%,#CFDFE6 100%);--mst-band:repeating-linear-gradient(90deg, #4E7A8A 0 22px, transparent 22px 24px, #7A8B5C 24px 46px, transparent 46px 48px, #7E8E9B 48px 70px, transparent 70px 72px);}",
                 "comprise":  ".card.m1[data-word=\"comprise\"]{--mst-ink:#191E26;--mst-accent:#4C6079;--mst-paper:#F1F2F4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(76,96,121,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(76,96,121,0.06) 0%,transparent 72%),#F1F2F4);}",
                 "concentrate":  ".card.m1[data-word=\"concentrate\"]{--mst-ink:#191E2E;--mst-accent:#3F5FA8;--mst-paper:#EFEFF3;--mst-hero:#EFEFF3;}",
+                "concern":  ".card.m1[data-word=\"concern\"]{--mst-ink:#1B1A17;--mst-accent:#3E6470;--mst-paper:#F7F1E2;--mst-hero:repeating-linear-gradient(45deg,rgba(62,100,112,0.05) 0 2px,transparent 2px 12px),#F7F1E2);}",
                 "conform":  ".card.m1[data-word=\"conform\"]{--mst-ink:#24201B;--mst-accent:#B8734E;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#F4E3D4 0%,#EDD3BE 45%,#E2C2A6 100%);--mst-band:repeating-linear-gradient(90deg, #B8734E 0 22px, transparent 22px 24px, #7E8E9B 24px 46px, transparent 46px 48px, #7A8B5C 48px 70px, transparent 70px 72px);}",
                 "congress":  ".card.m1[data-word=\"congress\"]{--mst-ink:#1A1A18;--mst-accent:#5A6B7A;--mst-paper:#F5EFE2;--mst-hero:#F5EFE2;}",
                 "consider":  ".card.m1[data-word=\"consider\"]{--mst-ink:#1A1B18;--mst-accent:#4B6180;--mst-paper:#F6F2E8;--mst-hero:repeating-linear-gradient(45deg,rgba(75,97,128,0.05) 0 2px,transparent 2px 12px),#F6F2E8);}",
@@ -7933,6 +8131,7 @@ window.WORDS_DATA = {
                 "reflect":  ".card.m1[data-word=\"reflect\"]{--mst-ink:#232030;--mst-accent:#6A5C86;--mst-paper:#F0EEF3;--mst-hero:repeating-linear-gradient(180deg,rgba(106,92,134,0.07) 0 1px,transparent 1px 22px),#F0EEF3);}",
                 "reform":  ".card.m1[data-word=\"reform\"]{--mst-ink:#1A1610;--mst-accent:#A8452F;--mst-paper:#F4EEE2;--mst-hero:linear-gradient(180deg, #F6E6CE 0%, #EFD9BC 40%, #E2C9A5 100%);--mst-band:repeating-linear-gradient(90deg, #A8452F 0 22px, transparent 22px 24px, #D98A24 24px 46px, transparent 46px 48px, #2E8B7F 48px 70px, transparent 70px 72px, #3E4E66 72px 94px, transparent 94px 96px);}",
                 "relationship":  ".card.m1[data-word=\"relationship\"]{--mst-ink:#1C1917;--mst-accent:#6B3B48;--mst-paper:#FAF3E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(107,59,72,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(107,59,72,0.06) 0%,transparent 72%),#FAF3E7);}",
+                "represent":  ".card.m1[data-word=\"represent\"]{--mst-ink:#191A18;--mst-accent:#5A6B4A;--mst-paper:#F5EFE2;--mst-hero:#F5EFE2;}",
                 "reunite":  ".card.m1[data-word=\"reunite\"]{--mst-ink:#2A1F1A;--mst-accent:#E05C6E;--mst-paper:#FCF6EE;--mst-hero:linear-gradient(180deg, #FFFCF5 0%, #FBE9EC 45%, #FCF6EE 100%);--mst-band:repeating-linear-gradient(90deg, #E05C6E 0 22px, transparent 22px 24px, #E9A93C 24px 46px, transparent 46px 48px, #5D8BD9 48px 70px, transparent 70px 72px, #3FA599 72px 94px, transparent 94px 96px);}",
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
@@ -7954,6 +8153,7 @@ window.WORDS_DATA = {
                 "system":  ".card.m1[data-word=\"system\"]{--mst-ink:#1C1A16;--mst-accent:#A0522D;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(160,82,45,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
                 "tax":  ".card.m1[data-word=\"tax\"]{--mst-ink:#1B1815;--mst-accent:#9A5B33;--mst-paper:#FBF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,51,0.05) 0 2px,transparent 2px 12px),#FBF4E8);}",
                 "teach":  ".card.m1[data-word=\"teach\"]{--mst-ink:#1A1B18;--mst-accent:#4A6E58;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(180deg,rgba(74,110,88,0.07) 0 1px,transparent 1px 22px),#FAF4E8);}",
+                "throw":  ".card.m1[data-word=\"throw\"]{--mst-ink:#1C1915;--mst-accent:#A85A2E;--mst-paper:#FAF3E3;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(168,90,46,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(168,90,46,0.06) 0%,transparent 72%),#FAF3E3);}",
                 "tight":  ".card.m1[data-word=\"tight\"]{--mst-ink:#0E0A14;--mst-accent:#1A1024;--mst-paper:#F2EEE6;--mst-hero:#F2EEE6;--mst-band:repeating-linear-gradient(90deg, #E53935 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #7A8AA0 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
                 "transfer":  ".card.m1[data-word=\"transfer\"]{--mst-ink:#1A1E20;--mst-accent:#C8763E;--mst-paper:#F2F1EC;--mst-hero:repeating-linear-gradient(180deg,rgba(200,118,62,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F2F1EC 0 62%,rgba(200,118,62,0.2) 62% 100%));}",
                 "ubiquitous":  ".card.m1[data-word=\"ubiquitous\"]{--mst-ink:#0F181C;--mst-accent:#55A9A3;--mst-paper:#EEF1F2;--mst-hero:#EEF1F2;}",
