@@ -1,0 +1,116 @@
+{
+  "word": "significant",
+  "ipaUK": "sɪɡˈnɪfɪkənt",
+  "ipaUS": "sɪɡˈnɪfɪkənt",
+  "pos": "adj.",
+  "gloss": "重要的 · 重大的 | 显著的 | 有意义的",
+  "skin": {
+    "name": "顶住整块屋顶的那一根",
+    "hero": "band",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 78,
+    "palette": {
+      "paper": "#F7F2E6", "paper2": "#E3D8C1",
+      "accent": "#8A5E3C", "accentSoft": "#EEDCC8",
+      "c2": "#3E6470", "c2Soft": "#D6E3E7",
+      "c3": "#5F7248", "c3Soft": "#DDE5D0",
+      "ink": "#1B1A16", "deep": "#2A241C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 signum（记号）+ facere（做）→ significare（做记号表示）",
+    "origin": "significare 是「打个记号，让人明白这是什么意思」；一件事值得打个记号特别标出来，就说明它「有分量、不可忽略」",
+    "sense": "值得做个记号标出来 → 有意义的；分量重到不能忽略 → 重要的、重大的；差别大到看得见 → 显著的"
+  },
+  "family": [
+    { "pos": "n.", "w": "significance", "p": "/sɪɡˈnɪfɪkəns/", "m": "重要性；意义" },
+    { "pos": "adv.", "w": "significantly", "p": "/sɪɡˈnɪfɪkəntli/", "m": "显著地；意味深长地" },
+    { "pos": "v.", "w": "signify", "p": "/ˈsɪɡnɪfaɪ/", "m": "表示、意味着" },
+    { "pos": "adj.", "w": "insignificant", "p": "/ˌɪnsɪɡˈnɪfɪkənt/", "m": "微不足道的" },
+    { "pos": "n.", "w": "signification", "p": "/ˌsɪɡnɪfɪˈkeɪʃn/", "m": "含义" },
+    { "pos": "adj.", "w": "important", "p": "/ɪmˈpɔːtənt/", "m": "重要的（近义）" }
+  ],
+  "scene": {
+    "main": "海滨的长廊下只有一根粗柱子撑着整片平屋顶，四周空着，海面在远处——别处都能省，这一根不能少，少了屋顶就塌",
+    "sub": "signum（记号）+ facere（做）：值得特意标出来",
+    "template": "significant",
+    "labels": ["这一根不能少"]
+  },
+  "collocations": [
+    { "pattern": "a significant change", "meaning": "重大变化" },
+    { "pattern": "statistically significant", "meaning": "统计上显著的" },
+    { "pattern": "significant to / for", "meaning": "对……有重要意义" },
+    { "pattern": "a significant number of", "meaning": "数量可观的" },
+    { "pattern": "significantly higher", "meaning": "明显更高"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new rule made a {{w}} difference to waiting times.",
+      "cn": "新规定让等待时间有了明显改变。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This finding is {{w}} for anyone who teaches reading.",
+      "cn": "这个发现对任何教阅读的人都意义重大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Prices rose {{w}}ly over the past two years.",
+      "cn": "过去两年价格上涨明显。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} number of students now study part-time.",
+      "cn": "现在有相当数量的学生在半工半读。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "形容词是 significant，名词是 significance，副词是 significantly，三个词尾别混。",
+      "wrong": "The change was very significance.",
+      "right": "The change was very significant."
+    },
+    {
+      "tip": "介词",
+      "text": "「对……重要」用 significant to 或 for，不用 significant of。",
+      "wrong": "This date is significant of our history.",
+      "right": "This date is significant in our history."
+    },
+    {
+      "tip": "近义",
+      "text": "significant 偏「值得注意、有统计或实际分量」；important 更宽泛，只说「要紧」。学术与数据场景优先用 significant。",
+      "wrong": "The difference was important at the 5% level.（统计惯用 significant）",
+      "right": "The difference was significant at the 5% level."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["significant", "有分量的（可量化、值得注意）", "a significant rise"],
+      ["important", "重要的（宽泛）", "an important meeting"],
+      ["major", "主要的、重大的", "a major problem"],
+      ["notable", "值得注意的", "a notable success"],
+      ["considerable", "相当大的（量）", "considerable damage"],
+      ["meaningful", "有意义的（含意味）", "a meaningful talk"]
+    ],
+    "chant": "有分量 significant，宽泛重要 important，主要重大 major，值得注意 notable，量大 considerable，含意味 meaningful。"
+  },
+  "fills": [
+    { "sentence": "There was a ___ rise in house prices.", "answer": "significant", "hint": "形容词：显著的" },
+    { "sentence": "The results are ___ for public health.", "answer": "significant", "hint": "形容词：有重要意义的" },
+    { "sentence": "She spoke ___ ly faster than before.", "answer": "significant", "hint": "副词：明显地（significantly）" },
+    { "sentence": "Few people saw the ___ of that day.", "answer": "significance", "hint": "名词：重要性（significance）" },
+    { "sentence": "The sum was ___ compared with the total.", "answer": "insignificant", "hint": "形容词：微不足道的（insignificant）" }
+  ],
+  "review": [
+    "复述一根柱子撑屋顶的画面",
+    "记清 significant / significance / significantly",
+    "区分 significant / important / major",
+    "用 a significant change 造一句话"
+  ],
+  "writeSample": "Under the seaside colonnade a single thick pillar carries the whole flat roof, everything else left open around it and the water far off—other things could be trimmed away, but not this one; without it the roof comes down."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "similar",
+  "ipaUK": "ˈsɪmələ",
+  "ipaUS": "ˈsɪmələr",
+  "pos": "adj.",
+  "gloss": "相似的 · 类似的 | 差不多的",
+  "skin": {
+    "name": "一对花纹一样的杯子",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#FAF2E4", "paper2": "#E8D8BC",
+      "accent": "#A8702E", "accentSoft": "#F2E1C6",
+      "c2": "#456B62", "c2Soft": "#D6E3DE",
+      "c3": "#8C5A3C", "c3Soft": "#EFDCC9",
+      "ink": "#1D1915", "deep": "#2B2218"
+    }
+  },
+  "root": {
+    "stem": "拉丁 similis（相像的）→ 古法语 similaire → 英语 similar",
+    "origin": "similis 是「看起来像、同类」的意思，拉丁人用它形容面貌、出身相像的人；进入法语、英语后专指「不完全一样，但很像」",
+    "sense": "看起来像 → 相似；程度、性质差不多 → 类似的；差别不大 → 差不多的"
+  },
+  "family": [
+    { "pos": "n.", "w": "similarity", "p": "/ˌsɪməˈlærəti/", "m": "相似之处" },
+    { "pos": "adv.", "w": "similarly", "p": "/ˈsɪmələli/", "m": "同样地" },
+    { "pos": "adj.", "w": "dissimilar", "p": "/dɪˈsɪmələ/", "m": "不相似的" },
+    { "pos": "n.", "w": "simile", "p": "/ˈsɪməli/", "m": "明喻" },
+    { "pos": "adj.", "w": "alike", "p": "/əˈlaɪk/", "m": "相像的（作表语）" },
+    { "pos": "adj.", "w": "identical", "p": "/aɪˈdentɪkl/", "m": "完全相同的（程度更重）" }
+  ],
+  "scene": {
+    "main": "桌上并排放着两只陶杯，花纹、器形、釉色都一个样，只有杯沿的斑点上略有差别——不是同一只，却像是一套出来的",
+    "sub": "拉丁 similis＝相像：不完全一样，但很像",
+    "template": "similar",
+    "labels": ["不是同一只"]
+  },
+  "collocations": [
+    { "pattern": "be similar to", "meaning": "与……相似" },
+    { "pattern": "similar in size", "meaning": "大小相近" },
+    { "pattern": "in a similar way", "meaning": "以类似的方式" },
+    { "pattern": "similar results", "meaning": "类似的结果" },
+    { "pattern": "a similar problem", "meaning": "类似的问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their conclusions are {{w}} to ours.",
+      "cn": "他们的结论和我们的相似。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The two flats are {{w}} in size but not in price.",
+      "cn": "两套房子面积相近，价格却不同。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students from {{w}} backgrounds often face the same problem.",
+      "cn": "背景相似的学生常常面对同一个问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} pattern appeared in three other cities.",
+      "cn": "另外三个城市也出现了类似的模式。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「与……相似」用 similar to，不用 similar with。",
+      "wrong": "My answer is similar with yours.",
+      "right": "My answer is similar to yours."
+    },
+    {
+      "tip": "程度",
+      "text": "similar 是「相似但不相同」；identical 是「完全相同」；alike 多作表语（The two look alike）。",
+      "wrong": "The two copies are similar; you cannot tell them apart.",
+      "right": "The two copies are identical; you cannot tell them apart."
+    },
+    {
+      "tip": "冠词",
+      "text": "说「同样」用 the same，必须带 the；similar 不加 the。",
+      "wrong": "We go to same school.",
+      "right": "We go to the same school."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["similar", "相似（不完全一样）", "similar to mine"],
+      ["same", "同一个、完全相同（前加 the）", "the same book"],
+      ["identical", "一模一样（可完全重合）", "identical twins"],
+      ["alike", "相像（多作表语）", "they look alike"],
+      ["comparable", "可比的（量级相当）", "comparable salaries"],
+      ["equivalent", "等值的（作用、价值相当）", "an equivalent term"]
+    ],
+    "chant": "相似 similar，同一个 same，一模一样 identical，表语相像 alike，量级相当 comparable，等值 equivalent。"
+  },
+  "fills": [
+    { "sentence": "Her voice is ___ to her mother's.", "answer": "similar", "hint": "形容词：相似的" },
+    { "sentence": "The two towns are ___ in population.", "answer": "similar", "hint": "形容词：相近的" },
+    { "sentence": "They solved it in a ___ way.", "answer": "similar", "hint": "形容词：类似的" },
+    { "sentence": "I found several ___ ies between the two cases.", "answer": "similar", "hint": "名词：相似之处（similarities）" },
+    { "sentence": "We wear ___ same uniform.", "answer": "the", "hint": "冠词：the same（完全相同）" }
+  ],
+  "review": [
+    "复述两只陶杯的画面",
+    "记住 similar to 不是 with",
+    "区分 similar / identical / same",
+    "用 in a similar way 造一句话"
+  ],
+  "writeSample": "Two clay cups stand side by side on the table, the pattern, the shape and the glaze all matching, only the flecks along the rims slightly different—not one cup twice, but clearly turned out of the same set."
+}

@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:25:17",
+    "generated":  "2026-12-05 21:26:42",
     "words":  [
                   {
                       "word":  "abandon",
@@ -1594,6 +1594,45 @@ window.WORDS_DATA = {
                                     "q":  "Try to \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the moment before it fades.",
                                     "a":  "apture",
                                     "h":  "动词原形：抓住"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "career",
+                      "gloss":  "职业 · 生涯 | 事业 | v. 疾驰",
+                      "ipa":  "/kəˈrɪə/",
+                      "pos":  "n.",
+                      "file":  "cards/c/career.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 carrus（车）→ 法语 carrière（跑道、车道）（carrus 是「车」，carrière 原指跑马、行车的那条道；一个人一生的营生，就像一条要走几十年的跑道，于是「跑道」变成了「生涯」） → \"跑马的那条道 → 一生的跑道 → 职业、生涯；在这条道上一直往前 → 事业；车子全速跑 → 疾驰\" → 职业",
+                      "scene":  "career = 阶梯状的几层平台上各有人在忙：最底层在洗菜，上一层在案板上切配，再往上一层站在灶前掌勺，一级一级往上——同一条道，越走越高。",
+                      "q":  [
+                                {
+                                    "q":  "She began her \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in a small hospital.",
+                                    "a":  "areer",
+                                    "h":  "名词：职业生涯"
+                                },
+                                {
+                                    "q":  "He wants a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in engineering.",
+                                    "a":  "areer",
+                                    "h":  "名词：职业（a career in）"
+                                },
+                                {
+                                    "q":  "The course improves students\u0027 \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e prospects.",
+                                    "a":  "areer",
+                                    "h":  "名词：职业前景"
+                                },
+                                {
+                                    "q":  "She lost her \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last month.",
+                                    "a":  "ob",
+                                    "h":  "名词：工作（辨析）"
+                                },
+                                {
+                                    "q":  "Teaching was a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for her, not just a job.",
+                                    "a":  "ocation",
+                                    "h":  "名词：志业（近义）"
                                 }
                             ]
                   },
@@ -6542,6 +6581,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "scene",
+                      "gloss":  "场景 · 场面 | 现场 | （戏剧）一场；景色",
+                      "ipa":  "/siːn/",
+                      "pos":  "n.",
+                      "file":  "cards/s/scene.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "希腊 skēnē（帐篷、舞台后方的棚）→ 拉丁 scaena（舞台）（古希腊剧场在舞台后面搭一个棚子，演员从那里出来、戏在那里换景，这个棚子叫 skēnē；后来「台前一幕」也叫 scene，再泛指眼前这一片景象） → \"舞台上演的一段 → 一场；事情发生的地方 → 现场；眼前展开的一片 → 场景、景色\" → 场景",
+                      "scene":  "scene = 湖岸柳枝垂到水面，一家三口蹲在浅滩边玩水，孩子伸手去够鸭子，野餐布铺在草地上，对岸是一排房子——眼前这一片，就是一幅现成的景。",
+                      "q":  [
+                                {
+                                    "q":  "Police arrived at the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in minutes.",
+                                    "a":  "cene",
+                                    "h":  "名词：现场"
+                                },
+                                {
+                                    "q":  "The last \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the play made everyone cry.",
+                                    "a":  "cene",
+                                    "h":  "名词：一场"
+                                },
+                                {
+                                    "q":  "He does all the work behind the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "cenes",
+                                    "h":  "固定搭配：在幕后（复数）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the accident was closed off.",
+                                    "a":  "cene",
+                                    "h":  "名词：现场（the scene of）"
+                                },
+                                {
+                                    "q":  "The mountain \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e here is amazing.",
+                                    "a":  "cenery",
+                                    "h":  "名词：风景（不可数）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "security",
                       "gloss":  "安全 · 保障 | 安保措施 | 证券",
                       "ipa":  "/sɪˈkjʊərəti/",
@@ -6620,6 +6698,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "series",
+                      "gloss":  "系列 · 一连串 | 丛书、连续剧 | 串联",
+                      "ipa":  "/ˈsɪəriːz/",
+                      "pos":  "n.",
+                      "file":  "cards/s/series.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 serere（连接、编织）→ series（串起来的一列）（serere 是「把珠子、枝条串连起来」，由此得 series——一串按顺序连起来的东西；同一词根的 series 一直保留「连成一串」这个动作感） → \"串起来的一列 → 系列；按顺序连续出的 → 丛书、连续剧；电路首尾相接 → 串联\" → 系列",
+                      "scene":  "series = 木桌上十几张骨牌已经一张贴一张立成弧线，最前一张正斜下去，眼看要撞上第二张——它不倒，后面那一串都不会动。",
+                      "q":  [
+                                {
+                                    "q":  "They held a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of talks in May.",
+                                    "a":  "eries",
+                                    "h":  "名词：一系列"
+                                },
+                                {
+                                    "q":  "This \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has ten episodes.",
+                                    "a":  "eries",
+                                    "h":  "名词：连续剧"
+                                },
+                                {
+                                    "q":  "Two \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of tests were run.",
+                                    "a":  "eries",
+                                    "h":  "名词：系列（复数同形）"
+                                },
+                                {
+                                    "q":  "The cells are wired in \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
+                                    "a":  "eries",
+                                    "h":  "固定搭配：串联"
+                                },
+                                {
+                                    "q":  "The names must be in \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by date.",
+                                    "a":  "equence",
+                                    "h":  "名词：顺序（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "service",
                       "gloss":  "服务 · 服役 · 公共设施",
                       "ipa":  "/ˈsɜːvɪs/",
@@ -6655,6 +6772,84 @@ window.WORDS_DATA = {
                                     "q":  "Spreading that rumour did him a great \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "isservice",
                                     "h":  "帮倒忙：disservice"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "significant",
+                      "gloss":  "重要的 · 重大的 | 显著的 | 有意义的",
+                      "ipa":  "/sɪɡˈnɪfɪkənt/",
+                      "pos":  "adj.",
+                      "file":  "cards/s/significant.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 signum（记号）+ facere（做）→ significare（做记号表示）（significare 是「打个记号，让人明白这是什么意思」；一件事值得打个记号特别标出来，就说明它「有分量、不可忽略」） → \"值得做个记号标出来 → 有意义的；分量重到不能忽略 → 重要的、重大的；差别大到看得见 → 显著的\" → 重要的",
+                      "scene":  "significant = 海滨的长廊下只有一根粗柱子撑着整片平屋顶，四周空着，海面在远处——别处都能省，这一根不能少，少了屋顶就塌。",
+                      "q":  [
+                                {
+                                    "q":  "There was a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e rise in house prices.",
+                                    "a":  "ignificant",
+                                    "h":  "形容词：显著的"
+                                },
+                                {
+                                    "q":  "The results are \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for public health.",
+                                    "a":  "ignificant",
+                                    "h":  "形容词：有重要意义的"
+                                },
+                                {
+                                    "q":  "She spoke \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ly faster than before.",
+                                    "a":  "ignificant",
+                                    "h":  "副词：明显地（significantly）"
+                                },
+                                {
+                                    "q":  "Few people saw the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of that day.",
+                                    "a":  "ignificance",
+                                    "h":  "名词：重要性（significance）"
+                                },
+                                {
+                                    "q":  "The sum was \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e compared with the total.",
+                                    "a":  "nsignificant",
+                                    "h":  "形容词：微不足道的（insignificant）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "similar",
+                      "gloss":  "相似的 · 类似的 | 差不多的",
+                      "ipa":  "/ˈsɪmələ/",
+                      "pos":  "adj.",
+                      "file":  "cards/s/similar.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 similis（相像的）→ 古法语 similaire → 英语 similar（similis 是「看起来像、同类」的意思，拉丁人用它形容面貌、出身相像的人；进入法语、英语后专指「不完全一样，但很像」） → \"看起来像 → 相似；程度、性质差不多 → 类似的；差别不大 → 差不多的\" → 相似的",
+                      "scene":  "similar = 桌上并排放着两只陶杯，花纹、器形、釉色都一个样，只有杯沿的斑点上略有差别——不是同一只，却像是一套出来的。",
+                      "q":  [
+                                {
+                                    "q":  "Her voice is \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to her mother\u0027s.",
+                                    "a":  "imilar",
+                                    "h":  "形容词：相似的"
+                                },
+                                {
+                                    "q":  "The two towns are \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in population.",
+                                    "a":  "imilar",
+                                    "h":  "形容词：相近的"
+                                },
+                                {
+                                    "q":  "They solved it in a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e way.",
+                                    "a":  "imilar",
+                                    "h":  "形容词：类似的"
+                                },
+                                {
+                                    "q":  "I found several \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ies between the two cases.",
+                                    "a":  "imilar",
+                                    "h":  "名词：相似之处（similarities）"
+                                },
+                                {
+                                    "q":  "We wear \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e same uniform.",
+                                    "a":  "he",
+                                    "h":  "冠词：the same（完全相同）"
                                 }
                             ]
                   },
@@ -8009,6 +8204,7 @@ window.WORDS_DATA = {
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
                 "campaign":  ".card.m1[data-word=\"campaign\"]{--mst-ink:#1C1915;--mst-accent:#A8552E;--mst-paper:#FAF2E3;--mst-hero:repeating-linear-gradient(45deg,rgba(168,85,46,0.05) 0 2px,transparent 2px 12px),#FAF2E3);}",
                 "capture":  ".card.m1[data-word=\"capture\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
+                "career":  ".card.m1[data-word=\"career\"]{--mst-ink:#191A17;--mst-accent:#4A6252;--mst-paper:#F5EFE1;--mst-hero:#F5EFE1;}",
                 "catch":  ".card.m1[data-word=\"catch\"]{--mst-ink:#1A1B17;--mst-accent:#B0623C;--mst-paper:#FBF5E9;--mst-hero:radial-gradient(circle,rgba(176,98,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5E9);}",
                 "choice":  ".card.m1[data-word=\"choice\"]{--mst-ink:#1C1915;--mst-accent:#9C6B3E;--mst-paper:#FBF4E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(156,107,62,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(156,107,62,0.06) 0%,transparent 72%),#FBF4E6);}",
                 "community":  ".card.m1[data-word=\"community\"]{--mst-ink:#1D1E16;--mst-accent:#5C7A3F;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(92,122,63,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(92,122,63,0.06) 0%,transparent 72%),#F7F3E8);}",
@@ -8136,9 +8332,13 @@ window.WORDS_DATA = {
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#0B1626;--mst-accent:#3D6FB8;--mst-paper:#F1EFE7;--mst-hero:#F1EFE7;--mst-band:repeating-linear-gradient(90deg, #3D6FB8 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #5DD3D6 48px 70px, transparent 70px 72px, #C8CCD4 72px 94px, transparent 94px 96px);}",
+                "scene":  ".card.m1[data-word=\"scene\"]{--mst-ink:#1A1C1B;--mst-accent:#3E6470;--mst-paper:#F6F1E3;--mst-hero:repeating-linear-gradient(0deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),#F6F1E3);}",
                 "security":  ".card.m1[data-word=\"security\"]{--mst-ink:#1A1B1A;--mst-accent:#465F6E;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(circle,rgba(70,95,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F3E8);}",
                 "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
+                "series":  ".card.m1[data-word=\"series\"]{--mst-ink:#1C1915;--mst-accent:#8A5A3C;--mst-paper:#FAF3E4;--mst-hero:repeating-linear-gradient(0deg,rgba(138,90,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,90,60,0.05) 0 1px,transparent 1px 26px),#FAF3E4);}",
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
+                "significant":  ".card.m1[data-word=\"significant\"]{--mst-ink:#1B1A16;--mst-accent:#8A5E3C;--mst-paper:#F7F2E6;--mst-hero:radial-gradient(circle,rgba(138,94,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F2E6);}",
+                "similar":  ".card.m1[data-word=\"similar\"]{--mst-ink:#1D1915;--mst-accent:#A8702E;--mst-paper:#FAF2E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(168,112,46,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(168,112,46,0.06) 0%,transparent 72%),#FAF2E4);}",
                 "site":  ".card.m1[data-word=\"site\"]{--mst-ink:#1B1916;--mst-accent:#8A5A32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",
                 "situation":  ".card.m1[data-word=\"situation\"]{--mst-ink:#F2EFE5;--mst-accent:#C89A62;--mst-paper:#1E2326;--mst-hero:#1E2326;}",
                 "social":  ".card.m1[data-word=\"social\"]{--mst-ink:#1B1913;--mst-accent:#7C5A9E;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;}",

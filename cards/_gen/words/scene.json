@@ -1,0 +1,116 @@
+{
+  "word": "scene",
+  "ipaUK": "siːn",
+  "ipaUS": "siːn",
+  "pos": "n.",
+  "gloss": "场景 · 场面 | 现场 | （戏剧）一场；景色",
+  "skin": {
+    "name": "在柳荫下看见的那一片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F6F1E3", "paper2": "#E1D8C2",
+      "accent": "#3E6470", "accentSoft": "#D5E3E8",
+      "c2": "#6B7A3E", "c2Soft": "#DFE4CB",
+      "c3": "#9A6A45", "c3Soft": "#EEDDCA",
+      "ink": "#1A1C1B", "deep": "#232A28"
+    }
+  },
+  "root": {
+    "stem": "希腊 skēnē（帐篷、舞台后方的棚）→ 拉丁 scaena（舞台）",
+    "origin": "古希腊剧场在舞台后面搭一个棚子，演员从那里出来、戏在那里换景，这个棚子叫 skēnē；后来「台前一幕」也叫 scene，再泛指眼前这一片景象",
+    "sense": "舞台上演的一段 → 一场；事情发生的地方 → 现场；眼前展开的一片 → 场景、景色"
+  },
+  "family": [
+    { "pos": "n.", "w": "scenery", "p": "/ˈsiːnəri/", "m": "风景（不可数）" },
+    { "pos": "adj.", "w": "scenic", "p": "/ˈsiːnɪk/", "m": "景色优美的" },
+    { "pos": "n.", "w": "scenario", "p": "/səˈnɑːriəʊ/", "m": "设想的情况；剧本" },
+    { "pos": "n.", "w": "scenes", "p": "/siːnz/", "m": "场景（复数）" },
+    { "pos": "n.", "w": "sight", "p": "/saɪt/", "m": "景象（近义）" },
+    { "pos": "n.", "w": "setting", "p": "/ˈsetɪŋ/", "m": "背景、环境（故事发生的）" }
+  ],
+  "scene": {
+    "main": "湖岸柳枝垂到水面，一家三口蹲在浅滩边玩水，孩子伸手去够鸭子，野餐布铺在草地上，对岸是一排房子——眼前这一片，就是一幅现成的景",
+    "sub": "希腊 skēnē＝舞台后的棚：台前那一幕",
+    "template": "scene",
+    "labels": ["眼前这一片"]
+  },
+  "collocations": [
+    { "pattern": "on the scene", "meaning": "在现场" },
+    { "pattern": "behind the scenes", "meaning": "在幕后" },
+    { "pattern": "the scene of", "meaning": "……的现场" },
+    { "pattern": "a crime scene", "meaning": "犯罪现场" },
+    { "pattern": "the opening scene", "meaning": "开场那一幕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Police were on the {{w}} within ten minutes.",
+      "cn": "警察十分钟内就到了现场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The opening {{w}} of the film lasts eight minutes.",
+      "cn": "这部电影的开场戏长达八分钟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The market was a busy {{w}} on Sunday morning.",
+      "cn": "周日早上的集市是一片忙碌的景象。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most of the work behind the {{w}}s goes unnoticed.",
+      "cn": "大部分幕后工作都没人注意。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "scene / scenery",
+      "text": "scene 指「一个具体场面、一处景」，可数；scenery 指「（某地的）风景总称」，不可数，不能加 s。",
+      "wrong": "The sceneries here are beautiful.",
+      "right": "The scenery here is beautiful."
+    },
+    {
+      "tip": "介词",
+      "text": "「在现场」用 on the scene；「在幕后」用 behind the scenes（必须复数）。",
+      "wrong": "He works behind the scene.",
+      "right": "He works behind the scenes."
+    },
+    {
+      "tip": "可数",
+      "text": "scene 是可数名词，说「一个场面」要加 a。",
+      "wrong": "It was moving scene.",
+      "right": "It was a moving scene."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["scene", "一个场面、现场（可数）", "the scene of the accident"],
+      ["scenery", "风景（总称，不可数）", "mountain scenery"],
+      ["sight", "景象（看到的）", "a sad sight"],
+      ["view", "视野；景色（从一处望出去）", "a room with a view"],
+      ["setting", "背景（故事、事件的环境）", "the setting of the novel"],
+      ["landscape", "地貌、风景画", "a rural landscape"]
+    ],
+    "chant": "一个场面 scene，风景总称 scenery，看到的景象 sight，望出去的景色 view，故事背景 setting，地貌 landscape。"
+  },
+  "fills": [
+    { "sentence": "Police arrived at the ___ in minutes.", "answer": "scene", "hint": "名词：现场" },
+    { "sentence": "The last ___ of the play made everyone cry.", "answer": "scene", "hint": "名词：一场" },
+    { "sentence": "He does all the work behind the ___ .", "answer": "scenes", "hint": "固定搭配：在幕后（复数）" },
+    { "sentence": "The ___ of the accident was closed off.", "answer": "scene", "hint": "名词：现场（the scene of）" },
+    { "sentence": "The mountain ___ here is amazing.", "answer": "scenery", "hint": "名词：风景（不可数）" }
+  ],
+  "review": [
+    "复述湖边一家人玩水的画面",
+    "区分 scene / scenery",
+    "记住 behind the scenes 用复数",
+    "用 on the scene 造一句话"
+  ],
+  "writeSample": "Willow branches hang down to the water where a family of three crouches at the shallows, the child reaching for a duck, a picnic cloth spread on the grass, a row of houses on the far bank—all of it at once, a scene ready-made."
+}

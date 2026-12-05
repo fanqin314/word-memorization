@@ -1,0 +1,116 @@
+{
+  "word": "career",
+  "ipaUK": "kəˈrɪə",
+  "ipaUS": "kəˈrɪr",
+  "pos": "n.",
+  "gloss": "职业 · 生涯 | 事业 | v. 疾驰",
+  "skin": {
+    "name": "一层一层往上走",
+    "hero": "dark",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F5EFE1", "paper2": "#DDD1B7",
+      "accent": "#4A6252", "accentSoft": "#28322B",
+      "c2": "#8A6A3C", "c2Soft": "#3A3022",
+      "c3": "#6B4A5A", "c3Soft": "#352630",
+      "ink": "#191A17", "deep": "#1F2420"
+    }
+  },
+  "root": {
+    "stem": "拉丁 carrus（车）→ 法语 carrière（跑道、车道）",
+    "origin": "carrus 是「车」，carrière 原指跑马、行车的那条道；一个人一生的营生，就像一条要走几十年的跑道，于是「跑道」变成了「生涯」",
+    "sense": "跑马的那条道 → 一生的跑道 → 职业、生涯；在这条道上一直往前 → 事业；车子全速跑 → 疾驰"
+  },
+  "family": [
+    { "pos": "n.", "w": "careerist", "p": "/kəˈrɪərɪst/", "m": "一味往上爬的人" },
+    { "pos": "n.", "w": "career path", "p": "/kəˈrɪə pɑːθ/", "m": "职业发展路径" },
+    { "pos": "n.", "w": "career break", "p": "/kəˈrɪə breɪk/", "m": "职业中断期" },
+    { "pos": "n.", "w": "careers advice", "p": "/kəˈrɪəz ədˈvaɪs/", "m": "职业指导" },
+    { "pos": "n.", "w": "profession", "p": "/prəˈfeʃn/", "m": "职业（需专门训练）" },
+    { "pos": "n.", "w": "vocation", "p": "/vəʊˈkeɪʃn/", "m": "志业（觉得非做不可）" }
+  ],
+  "scene": {
+    "main": "阶梯状的几层平台上各有人在忙：最底层在洗菜，上一层在案板上切配，再往上一层站在灶前掌勺，一级一级往上——同一条道，越走越高",
+    "sub": "法语 carrière＝跑道：一个人要走几十年的那条道",
+    "template": "career",
+    "labels": ["越走越高"]
+  },
+  "collocations": [
+    { "pattern": "a career in", "meaning": "在……领域的职业" },
+    { "pattern": "career choice", "meaning": "职业选择" },
+    { "pattern": "career path", "meaning": "职业发展路径" },
+    { "pattern": "launch a career", "meaning": "开始一番事业" },
+    { "pattern": "career prospects", "meaning": "职业前景"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She began her {{w}} as a nurse in a small town.",
+      "cn": "她在一座小镇当护士，就这样开始了职业生涯。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many graduates change {{w}}s three or four times.",
+      "cn": "许多毕业生会换三四次职业方向。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He gave up a good {{w}} to look after his parents.",
+      "cn": "他为了照顾父母放弃了不错的事业。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The course prepares students for a {{w}} in design.",
+      "cn": "这门课程为学生从事设计职业做准备。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "career / job",
+      "text": "career 指「一生的职业道路、事业」；job 指「一份具体的工作」，可以换很多个 job，但 career 是一条线。",
+      "wrong": "He has had five careers in three years.",
+      "right": "He has had five jobs in three years."
+    },
+    {
+      "tip": "可数",
+      "text": "career 是可数名词，说「一番事业」要加 a。",
+      "wrong": "She has had long career in law.",
+      "right": "She has had a long career in law."
+    },
+    {
+      "tip": "搭配",
+      "text": "「从事……职业」用 a career in + 领域，不用 a career of。",
+      "wrong": "He wants a career of medicine.",
+      "right": "He wants a career in medicine."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["career", "职业道路、事业（长期的）", "a career in law"],
+      ["job", "一份具体工作（可换）", "a part-time job"],
+      ["profession", "专业职业（需资格）", "the medical profession"],
+      ["occupation", "职业（表格用语）", "state your occupation"],
+      ["vocation", "志业（发自内心的）", "teaching as a vocation"],
+      ["trade", "手艺行当", "learn a trade"]
+    ],
+    "chant": "长期事业 career，具体工作 job，需资格 profession，表格职业 occupation，内心志业 vocation，手艺行当 trade。"
+  },
+  "fills": [
+    { "sentence": "She began her ___ in a small hospital.", "answer": "career", "hint": "名词：职业生涯" },
+    { "sentence": "He wants a ___ in engineering.", "answer": "career", "hint": "名词：职业（a career in）" },
+    { "sentence": "The course improves students' ___ prospects.", "answer": "career", "hint": "名词：职业前景" },
+    { "sentence": "She lost her ___ last month.", "answer": "job", "hint": "名词：工作（辨析）" },
+    { "sentence": "Teaching was a ___ for her, not just a job.", "answer": "vocation", "hint": "名词：志业（近义）" }
+  ],
+  "review": [
+    "复述阶梯工位的画面",
+    "区分 career / job / profession",
+    "记住 a career in 的介词",
+    "用 career path 造一句话"
+  ],
+  "writeSample": "On stepped platforms people work at different heights: washing greens at the bottom, cutting at a board one level up, standing at the stove above them—one road only, and it climbs."
+}

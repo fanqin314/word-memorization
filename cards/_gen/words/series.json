@@ -1,0 +1,115 @@
+{
+  "word": "series",
+  "ipaUK": "ˈsɪəriːz",
+  "ipaUS": "ˈsɪriːz",
+  "pos": "n.",
+  "gloss": "系列 · 一连串 | 丛书、连续剧 | 串联",
+  "skin": {
+    "name": "一张推倒一张",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#FAF3E4", "paper2": "#E7D7BA",
+      "accent": "#8A5A3C", "accentSoft": "#EFDBC8",
+      "c2": "#456B5C", "c2Soft": "#D6E3DC",
+      "c3": "#4A6472", "c3Soft": "#D8E3E7",
+      "ink": "#1C1915", "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 serere（连接、编织）→ series（串起来的一列）",
+    "origin": "serere 是「把珠子、枝条串连起来」，由此得 series——一串按顺序连起来的东西；同一词根的 series 一直保留「连成一串」这个动作感",
+    "sense": "串起来的一列 → 系列；按顺序连续出的 → 丛书、连续剧；电路首尾相接 → 串联"
+  },
+  "family": [
+    { "pos": "adj.", "w": "serial", "p": "/ˈsɪəriəl/", "m": "连续的；连载的" },
+    { "pos": "n.", "w": "serial", "p": "/ˈsɪəriəl/", "m": "连续剧" },
+    { "pos": "adv.", "w": "serially", "p": "/ˈsɪəriəli/", "m": "连续地、按顺序地" },
+    { "pos": "v.", "w": "serialize", "p": "/ˈsɪəriəlaɪz/", "m": "连载、连播" },
+    { "pos": "n.", "w": "sequence", "p": "/ˈsiːkwəns/", "m": "顺序、一连串（近义）" },
+    { "pos": "n.", "w": "succession", "p": "/səkˈseʃn/", "m": "接连（一个接一个）" }
+  ],
+  "scene": {
+    "main": "木桌上十几张骨牌已经一张贴一张立成弧线，最前一张正斜下去，眼看要撞上第二张——它不倒，后面那一串都不会动",
+    "sub": "拉丁 serere＝串连：一张接一张串起来",
+    "template": "series",
+    "labels": ["一张接一张"]
+  },
+  "collocations": [
+    { "pattern": "a series of", "meaning": "一系列……" },
+    { "pattern": "a TV series", "meaning": "电视连续剧" },
+    { "pattern": "in series", "meaning": "串联（电路）" },
+    { "pattern": "a series of events", "meaning": "一连串事件" },
+    { "pattern": "a lecture series", "meaning": "系列讲座" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The team has won a {{w}} of difficult matches.",
+      "cn": "这支队伍连赢了几场硬仗。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} has eight episodes and one season.",
+      "cn": "这部剧共八集、一季。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} of small choices decides the final result.",
+      "cn": "一连串小选择决定了最后的结果。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bulbs are connected in {{w}}, so one failure kills all.",
+      "cn": "这些灯泡是串联的，坏一个就全灭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "单复数同形",
+      "text": "series 的复数是 series，不加 es；「两个系列」是 two series。",
+      "wrong": "She wrote three serieses of books.",
+      "right": "She wrote three series of books."
+    },
+    {
+      "tip": "主谓一致",
+      "text": "a series of + 复数名词作主语时，谓语用单数，因为中心词是 a series。",
+      "wrong": "A series of lectures were held last term.",
+      "right": "A series of lectures was held last term."
+    },
+    {
+      "tip": "近义",
+      "text": "series 强调「成套、同类的连续」；sequence 强调「先后顺序」，succession 强调「一个接一个不间断」。",
+      "wrong": "Please put the photos in series by date.（想说顺序）",
+      "right": "Please put the photos in sequence by date."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["series", "系列（成套、同类）", "a TV series"],
+      ["sequence", "顺序（先后次第）", "in the right sequence"],
+      ["succession", "接连（不间断）", "a succession of failures"],
+      ["set", "一套（成套的一组）", "a set of tools"],
+      ["chain", "连锁（一环扣一环）", "a chain of events"],
+      ["episode", "一集、一段", "the last episode"]
+    ],
+    "chant": "成套系列 series，先后顺序 sequence，接连不断 succession，成套一组 set，环环相扣 chain，一集一段 episode。"
+  },
+  "fills": [
+    { "sentence": "They held a ___ of talks in May.", "answer": "series", "hint": "名词：一系列" },
+    { "sentence": "This ___ has ten episodes.", "answer": "series", "hint": "名词：连续剧" },
+    { "sentence": "Two ___ of tests were run.", "answer": "series", "hint": "名词：系列（复数同形）" },
+    { "sentence": "The cells are wired in ___ .", "answer": "series", "hint": "固定搭配：串联" },
+    { "sentence": "The names must be in ___ by date.", "answer": "sequence", "hint": "名词：顺序（近义辨析）" }
+  ],
+  "review": [
+    "复述骨牌接连倒下的画面",
+    "记住 series 单复数同形",
+    "记住 a series of 后接单数谓语",
+    "区分 series / sequence / succession"
+  ],
+  "writeSample": "On the wooden table a dozen dominoes stand in a curve, each leaning close to the next, the first one tipping over right now—if it does not fall, nothing behind it moves either."
+}
