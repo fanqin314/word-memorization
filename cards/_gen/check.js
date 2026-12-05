@@ -34,7 +34,9 @@ for (const w of words) {
     .replace(/<text[\s\S]*?<\/text>/g, '')
     .replace(/<span[\s\S]*?<\/span>/g, '')
     .replace(/<p [\s\S]*?<\/p>/g, '');
-  const svg = (seg.match(/<svg[\s\S]*?<\/svg>/g) || []).join('|').replace(/\s+/g, ' ');
+  /* 换成照片插画的卡没有场景 SVG，用图片路径当签名，避免被当成重复 */
+  const photo = (seg.match(/<img src="([^"]+)"/) || [])[1];
+  const svg = photo || (seg.match(/<svg[\s\S]*?<\/svg>/g) || []).join('|').replace(/\s+/g, ' ');
   const k = crypto.createHash('md5').update(svg).digest('hex').slice(0, 8);
   if (!hashes.has(k)) hashes.set(k, []);
   hashes.get(k).push(w.word);

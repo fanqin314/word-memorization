@@ -218,7 +218,8 @@ ${famCards}
           <p class="ic-sub">${esc(scene.sub)}</p>
         </div>
         <div class="${scenePhoto ? 'ic-photo' : 'ic-svg'}"${scenePhoto ? '' : ' aria-hidden="true"'}>
-${scenePhoto ? `      <img src="../../mobile/img/atlas/${w}.webp" alt="" loading="lazy" decoding="async">` : renderSVG(scene)}
+${scenePhoto ? `      <img src="../../mobile/img/atlas/${w}.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>` : renderSVG(scene)}
         </div>
       </div>
     </section>
