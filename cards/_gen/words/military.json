@@ -1,0 +1,115 @@
+{
+  "word": "military",
+  "ipaUK": "ˈmɪlətri",
+  "ipaUS": "ˈmɪləteri",
+  "pos": "adj. & n.",
+  "gloss": "军事的 · 军队",
+  "skin": {
+    "name": "涉水登陆",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F5F2E7", "paper2": "#E3DDC9",
+      "accent": "#5C6B3C", "accentSoft": "#E4E8D2",
+      "c2": "#8A5C3E", "c2Soft": "#EFDDD1",
+      "c3": "#45596B", "c3Soft": "#DAE3EA",
+      "ink": "#1A1C17", "deep": "#22261C"
+    }
+  },
+  "root": {
+    "stem": "milit-（士兵），拉丁 miles / militis",
+    "origin": "拉丁 miles（士兵，属格 militis）→ militaris（士兵的）→ 法语 militaire → 英语 military",
+    "sense": "属于士兵的 → 军事的；作名词（the military）指整套军队"
+  },
+  "family": [
+    { "pos": "adj.", "w": "military", "p": "/ˈmɪlətri/", "m": "军事的；军队的" },
+    { "pos": "n.", "w": "military", "p": "/ˈmɪlətri/", "m": "（the military）军方、军队" },
+    { "pos": "n.", "w": "militia", "p": "/məˈlɪʃə/", "m": "民兵组织" },
+    { "pos": "n.", "w": "militarism", "p": "/ˈmɪlɪtərɪzəm/", "m": "军国主义" },
+    { "pos": "v.", "w": "militarize", "p": "/ˈmɪlɪtəraɪz/", "m": "使军事化" },
+    { "pos": "adj.", "w": "militant", "p": "/ˈmɪlɪtənt/", "m": "激进的；好斗的" }
+  ],
+  "scene": {
+    "main": "运输机贴着水面低飞，舱门打开，士兵一个接一个跳进浅水向滩头推进，远处停着几辆登陆车，天边还压着云——成建制地动起来：军事的",
+    "sub": "miles（士兵）→ 属于士兵的：军事的；the military＝军方。",
+    "template": "gears",
+    "labels": ["一个接一个下水"]
+  },
+  "collocations": [
+    { "pattern": "military service", "meaning": "兵役；服兵役" },
+    { "pattern": "military force", "meaning": "武力；军事力量" },
+    { "pattern": "military base", "meaning": "军事基地" },
+    { "pattern": "the military", "meaning": "军方；武装部队" },
+    { "pattern": "military training", "meaning": "军事训练；军训" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "All young men once had to do {{w}} service.",
+      "cn": "过去所有年轻男子都必须服兵役。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has taken over the airport.",
+      "cn": "军方已经接管了机场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The country spends far too much on {{w}} spending.",
+      "cn": "这个国家在军费上花得太多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Freshmen must complete two weeks of {{w}} training.",
+      "cn": "新生必须完成两周军训。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "集合名词",
+      "text": "the military 指「军方」整体，作主语时谓语可用单数或复数。",
+      "wrong": "Military has taken over the city.",
+      "right": "The military has taken over the city."
+    },
+    {
+      "tip": "形近",
+      "text": "military 是「军事的」，militant 是「激进的、好斗的」，词根同源但意思分家。",
+      "wrong": "a military group of protesters",
+      "right": "a militant group of protesters"
+    },
+    {
+      "tip": "搭配",
+      "text": "「服兵役」说 do military service，不加冠词 a。",
+      "wrong": "He did a military service for two years.",
+      "right": "He did military service for two years."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["military", "（形）军事的；the military 军方", "military base"],
+      ["army", "陆军；（一国的）军队", "join the army"],
+      ["troops", "（具体调动的）部队、士兵", "send in troops"],
+      ["forces", "（陆海空各）武装力量", "the armed forces"],
+      ["martial", "（书面）战争的、尚武的", "martial law"],
+      ["armed", "（形）武装的、带武器的", "armed police"]
+    ],
+    "chant": "军事整体 military，陆军 army，调动部队 troops，各军兵种 forces，战争尚武 martial，携带武器 armed。"
+  },
+  "fills": [
+    { "sentence": "He served two years of ___ service.", "answer": "military", "hint": "形容词：军事的" },
+    { "sentence": "The ___ has denied the report.", "answer": "military", "hint": "the military：军方" },
+    { "sentence": "Local ___ guarded the bridge.", "answer": "militia", "hint": "名词：民兵" },
+    { "sentence": "The area was completely ___.", "answer": "militarized", "hint": "过去分词：军事化" },
+    { "sentence": "A ___ crowd blocked the road.", "answer": "militant", "hint": "形容词：激进的" }
+  ],
+  "review": [
+    "说出 military 的 3 个固定搭配",
+    "区分 military / army / troops",
+    "从 miles（士兵）推出本义",
+    "复述士兵涉水登陆的画面"
+  ],
+  "writeSample": "A transport plane skims low over the water, its ramp down; soldiers drop one after another into the shallows and push for the beach, landing craft waiting beyond, cloud still hanging at the edge of the sky."
+}

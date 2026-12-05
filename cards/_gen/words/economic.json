@@ -1,0 +1,115 @@
+{
+  "word": "economic",
+  "ipaUK": "ˌiːkəˈnɒmɪk",
+  "ipaUS": "ˌiːkəˈnɑːmɪk",
+  "pos": "adj.",
+  "gloss": "经济的 · 经济学的",
+  "skin": {
+    "name": "集市与厂房",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F2E7", "paper2": "#E6DEC9",
+      "accent": "#4F6B6E", "accentSoft": "#DBE7E8",
+      "c2": "#A55C34", "c2Soft": "#F2DCCB",
+      "c3": "#8A7A3C", "c3Soft": "#ECE5C8",
+      "ink": "#1A1C1B", "deep": "#232724"
+    }
+  },
+  "root": {
+    "stem": "eco-（家）+ nom-（管理），希腊 oikonomia",
+    "origin": "希腊 oikos（家）+ nomos（管理、规则）→ oikonomia＝管家之道，经拉丁 oeconomia 进入英语",
+    "sense": "先把一个家管好 → 再把一国的钱货管好：经济的；economical 才是「节省的」"
+  },
+  "family": [
+    { "pos": "n.", "w": "economy", "p": "/ɪˈkɒnəmi/", "m": "经济；经济体；节约" },
+    { "pos": "adj.", "w": "economic", "p": "/ˌiːkəˈnɒmɪk/", "m": "经济的；经济学的" },
+    { "pos": "adj.", "w": "economical", "p": "/ˌiːkəˈnɒmɪkl/", "m": "节约的；省钱的" },
+    { "pos": "adv.", "w": "economically", "p": "/ˌiːkəˈnɒmɪkli/", "m": "经济上；节约地" },
+    { "pos": "n.", "w": "economics", "p": "/ˌiːkəˈnɒmɪks/", "m": "经济学" },
+    { "pos": "n.", "w": "economist", "p": "/ɪˈkɒnəmɪst/", "m": "经济学家" }
+  ],
+  "scene": {
+    "main": "集市通道挤满买卖的人，果摊菜摊一层压一层，货堆到齐胸高；远处矮坡上是冒着白烟的厂房，货车正往那边开——钱和货一直在转：经济的",
+    "sub": "oikos（家）+ nomos（管理）→ 管好钱货：经济的。（economical 才是「省的」）",
+    "template": "gears",
+    "labels": ["钱货在转"]
+  },
+  "collocations": [
+    { "pattern": "economic growth", "meaning": "经济增长" },
+    { "pattern": "economic development", "meaning": "经济发展" },
+    { "pattern": "economic crisis", "meaning": "经济危机" },
+    { "pattern": "economic policy", "meaning": "经济政策" },
+    { "pattern": "the economic situation", "meaning": "经济形势" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The country has enjoyed steady {{w}} growth for a decade.",
+      "cn": "这个国家十年来经济稳步增长。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small firms are the backbone of {{w}} development.",
+      "cn": "小企业是经济发展的中坚力量。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A small car is more {{w}}al for city driving.",
+      "cn": "在城市里开，小型车更省钱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She studied {{s}} at university and now works for a bank.",
+      "cn": "她在大学学经济学，现在在银行工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形近",
+      "text": "economic 是「经济的」（与国家、社会有关），economical 是「节约的、省钱的」，四级最爱的对照。",
+      "wrong": "This heater is very economic to run.",
+      "right": "This heater is very economical to run."
+    },
+    {
+      "tip": "单复数",
+      "text": "economics 作「经济学」讲时是单数，谓语用单数。",
+      "wrong": "Economics are my favourite subject.",
+      "right": "Economics is my favourite subject."
+    },
+    {
+      "tip": "词性",
+      "text": "economy 是名词，economic 是形容词，不能说 an economic 表「一个经济体」。",
+      "wrong": "China is a fast-growing economic.",
+      "right": "China is a fast-growing economy."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["economic", "经济的（宏观、国家层面）", "economic growth"],
+      ["economical", "节约的、省钱的", "an economical car"],
+      ["economy", "（名）经济；经济体；节约", "a market economy"],
+      ["financial", "财务的、金融的", "financial support"],
+      ["commercial", "商业的", "commercial value"],
+      ["fiscal", "（政府）财政的、税收的", "fiscal policy"]
+    ],
+    "chant": "国家经济 economic，省钱节约 economical，经济体是 economy，财务金融 financial，商业的 commercial，政府财政 fiscal。"
+  },
+  "fills": [
+    { "sentence": "The report predicts slow ___ growth this year.", "answer": "economic", "hint": "形容词：经济的" },
+    { "sentence": "This washing machine is very ___ with water.", "answer": "economical", "hint": "形容词：省水的" },
+    { "sentence": "The ___ is recovering faster than expected.", "answer": "economy", "hint": "名词：经济体" },
+    { "sentence": "He teaches ___ at a famous university.", "answer": "economics", "hint": "名词：经济学" },
+    { "sentence": "She works as an ___ for a newspaper.", "answer": "economist", "hint": "名词：经济学家" }
+  ],
+  "review": [
+    "说出 economic 的 3 个固定搭配",
+    "区分 economic / economical / economy",
+    "从 oikos + nomos 推出本义",
+    "复述集市与厂房同框的画面"
+  ],
+  "writeSample": "Market alleys packed with buyers and sellers, fruit and vegetable stalls stacked chest-high, and up the low slope a factory letting out white smoke while a lorry rolls toward it—money and goods never stop moving."
+}

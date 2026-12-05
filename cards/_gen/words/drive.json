@@ -1,0 +1,115 @@
+{
+  "word": "drive",
+  "ipaUK": "draɪv",
+  "ipaUS": "draɪv",
+  "pos": "v. & n.",
+  "gloss": "驾驶 · 驱使 · 动力",
+  "skin": {
+    "name": "山路握盘",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 118,
+    "palette": {
+      "paper": "#F5F1E7", "paper2": "#E3DCC7",
+      "accent": "#9E4A38", "accentSoft": "#F1D7D2",
+      "c2": "#3F5C6B", "c2Soft": "#D8E4EA",
+      "c3": "#7E7840", "c3Soft": "#EAE6C7",
+      "ink": "#1B1813", "deep": "#241E13"
+    }
+  },
+  "root": {
+    "stem": "driv-（推、赶），古英语 drifan",
+    "origin": "古英语 drifan（推动、驱赶牲畜），日耳曼语共有，与德语 treiben 同源",
+    "sense": "把牲口往前赶 → 驱赶、驱使；后来赶的是车 → 驾驶；（心里那股赶着你走的东西）→ 干劲、动力"
+  },
+  "family": [
+    { "pos": "v.", "w": "drive", "p": "/draɪv/", "m": "驾驶；驱赶；迫使" },
+    { "pos": "n.", "w": "drive", "p": "/draɪv/", "m": "驾车行程；干劲；驱动器" },
+    { "pos": "n.", "w": "driver", "p": "/ˈdraɪvə/", "m": "司机；驱动因素" },
+    { "pos": "n.", "w": "driving", "p": "/ˈdraɪvɪŋ/", "m": "驾驶；（adj.） driving force 驱动力" },
+    { "pos": "adj.", "w": "driven", "p": "/ˈdrɪvn/", "m": "有干劲的；由……驱动的" },
+    { "pos": "n.", "w": "driveway", "p": "/ˈdraɪvweɪ/", "m": "（住宅前的）车道" }
+  ],
+  "scene": {
+    "main": "女子双手搭在方向盘上，车窗外是盘着的山路，后座扔着一个背包，仪表盘的指针稳在中间——手在盘上，车跟着手动：驾驶",
+    "sub": "drifan（驱赶）→ 赶着往前走：驾驶、驱使、干劲。",
+    "template": "gears",
+    "labels": ["手底下的方向"]
+  },
+  "collocations": [
+    { "pattern": "drive sb mad / crazy", "meaning": "把某人逼疯" },
+    { "pattern": "drive to", "meaning": "开车去（某地）" },
+    { "pattern": "driving licence", "meaning": "驾驶证（英式拼写）" },
+    { "pattern": "drive sb to do sth", "meaning": "迫使某人做某事" },
+    { "pattern": "a driving force", "meaning": "驱动力、推动力量" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "He {{s}} forty minutes to work every morning.",
+      "cn": "他每天早上开车四十分钟去上班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The noise from the street was {{ing}} her mad.",
+      "cn": "街上的噪音快把她逼疯了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Curiosity is the {{ing}} force behind most discoveries.",
+      "cn": "好奇心是大多数发现背后的驱动力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Poverty {{s}} many young people to leave home.",
+      "cn": "贫困迫使许多年轻人离开家乡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不规则变化",
+      "text": "drive 的过去式是 drove，过去分词是 driven。",
+      "wrong": "He drived all night.",
+      "right": "He drove all night."
+    },
+    {
+      "tip": "词义",
+      "text": "drive sb to do sth 是「迫使」，不是「开车送某人去做某事」。",
+      "wrong": "He drove me to cry.（本意「逼我哭」）",
+      "right": "He drove me to tears."
+    },
+    {
+      "tip": "搭配",
+      "text": "「驱动力」说 a driving force，不用 driven force。",
+      "wrong": "the driven force of the economy",
+      "right": "the driving force of the economy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["drive", "驾驶（机动车）；驱使", "drive a car"],
+      ["ride", "骑（车、马）；乘坐", "ride a bike"],
+      ["steer", "掌舵、操纵方向", "steer the boat"],
+      ["pilot", "驾驶（飞机）", "pilot a plane"],
+      ["push", "推（物理动作）", "push the door"],
+      ["motivate", "激发动力（心理层面）", "motivate the staff"]
+    ],
+    "chant": "驾驶汽车 drive，骑车骑马 ride，掌舵转向 steer，开飞机 pilot，手上使劲 push，激发动力 motivate。"
+  },
+  "fills": [
+    { "sentence": "She ___ me to the airport last night.", "answer": "drove", "hint": "过去式：drive" },
+    { "sentence": "Don't ___ yourself so hard; take a break.", "answer": "drive", "hint": "动词：逼自己" },
+    { "sentence": "He is a careful ___ with twenty years' experience.", "answer": "driver", "hint": "名词：司机" },
+    { "sentence": "The car is ___ by electricity.", "answer": "driven", "hint": "过去分词：由……驱动" },
+    { "sentence": "Hunger ___ him to steal.", "answer": "drove", "hint": "drive sb to do：迫使" }
+  ],
+  "review": [
+    "说出 drive 的 3 个固定搭配",
+    "区分 drive / ride / steer",
+    "从 drifan（驱赶）推出本义",
+    "复述女子握着方向盘走山路的画面"
+  ],
+  "writeSample": "A woman's hands rest on the wheel; outside the window the mountain road coils, a backpack thrown on the back seat, the needle steady in the middle—the car goes where the hands go."
+}

@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 20:49:23",
+    "generated":  "2026-12-05 20:50:42",
     "words":  [
                   {
                       "word":  "abandon",
@@ -2535,6 +2535,123 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "drive",
+                      "gloss":  "驾驶 · 驱使 · 动力",
+                      "ipa":  "/draɪv/",
+                      "pos":  "v. \u0026 n.",
+                      "file":  "cards/d/drive.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "driv-（推、赶），古英语 drifan（古英语 drifan（推动、驱赶牲畜），日耳曼语共有，与德语 treiben 同源） → \"把牲口往前赶 → 驱赶、驱使；后来赶的是车 → 驾驶；（心里那股赶着你走的东西）→ 干劲、动力\" → 驾驶",
+                      "scene":  "drive = 女子双手搭在方向盘上，车窗外是盘着的山路，后座扔着一个背包，仪表盘的指针稳在中间——手在盘上，车跟着手动：驾驶。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me to the airport last night.",
+                                    "a":  "rove",
+                                    "h":  "过去式：drive"
+                                },
+                                {
+                                    "q":  "Don\u0027t \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e yourself so hard; take a break.",
+                                    "a":  "rive",
+                                    "h":  "动词：逼自己"
+                                },
+                                {
+                                    "q":  "He is a careful \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with twenty years\u0027 experience.",
+                                    "a":  "river",
+                                    "h":  "名词：司机"
+                                },
+                                {
+                                    "q":  "The car is \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by electricity.",
+                                    "a":  "riven",
+                                    "h":  "过去分词：由……驱动"
+                                },
+                                {
+                                    "q":  "Hunger \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e him to steal.",
+                                    "a":  "rove",
+                                    "h":  "drive sb to do：迫使"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "drug",
+                      "gloss":  "药物 · 毒品",
+                      "ipa":  "/drʌɡ/",
+                      "pos":  "n. \u0026 v.",
+                      "file":  "cards/d/drug.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "drug（药料、干草药），古法语 drogue（古法语 drogue（药料、干草药），来源不明，一说与中古荷兰语 droge（干的，指干草药）有关） → \"晒干的草药 → 药；能改变身心的那一类 → 毒品（语境决定是药还是毒）\" → 药物",
+                      "scene":  "drug = 药店里药剂师从柜台后递出一只小纸盒，顾客伸手接过，身后整面药柜分格排开、每格贴着标签——小小一盒，能治病也能上瘾：药物。",
+                      "q":  [
+                                {
+                                    "q":  "The doctor prescribed a new \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for her cough.",
+                                    "a":  "rug",
+                                    "h":  "名词：药物"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eD\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e abuse is a growing problem among teens.",
+                                    "a":  "rug",
+                                    "h":  "句首：drug abuse"
+                                },
+                                {
+                                    "q":  "You can buy it at any \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "rugstore",
+                                    "h":  "名词：药房"
+                                },
+                                {
+                                    "q":  "The drink had been \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e without his knowledge.",
+                                    "a":  "rugged",
+                                    "h":  "过去分词：被下药"
+                                },
+                                {
+                                    "q":  "This is a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e zone; no alcohol either.",
+                                    "a":  "rug-free",
+                                    "h":  "形容词：无毒的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "economic",
+                      "gloss":  "经济的 · 经济学的",
+                      "ipa":  "/ˌiːkəˈnɒmɪk/",
+                      "pos":  "adj.",
+                      "file":  "cards/e/economic.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "eco-（家）+ nom-（管理），希腊 oikonomia（希腊 oikos（家）+ nomos（管理、规则）→ oikonomia＝管家之道，经拉丁 oeconomia 进入英语） → \"先把一个家管好 → 再把一国的钱货管好：经济的；economical 才是「节省的」\" → 经济的",
+                      "scene":  "economic = 集市通道挤满买卖的人，果摊菜摊一层压一层，货堆到齐胸高；远处矮坡上是冒着白烟的厂房，货车正往那边开——钱和货一直在转：经济的。",
+                      "q":  [
+                                {
+                                    "q":  "The report predicts slow \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e growth this year.",
+                                    "a":  "conomic",
+                                    "h":  "形容词：经济的"
+                                },
+                                {
+                                    "q":  "This washing machine is very \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with water.",
+                                    "a":  "conomical",
+                                    "h":  "形容词：省水的"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is recovering faster than expected.",
+                                    "a":  "conomy",
+                                    "h":  "名词：经济体"
+                                },
+                                {
+                                    "q":  "He teaches \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at a famous university.",
+                                    "a":  "conomics",
+                                    "h":  "名词：经济学"
+                                },
+                                {
+                                    "q":  "She works as an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a newspaper.",
+                                    "a":  "conomist",
+                                    "h":  "名词：经济学家"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "effect",
                       "gloss":  "效果 · 影响 · 作用",
                       "ipa":  "/ɪˈfekt/",
@@ -2570,6 +2687,45 @@ window.WORDS_DATA = {
                                     "q":  "Dizziness is a common side \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the pill.",
                                     "a":  "ffect",
                                     "h":  "side effect：副作用"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "effort",
+                      "gloss":  "努力 · 尝试 · 力气",
+                      "ipa":  "/ˈefət/",
+                      "pos":  "n.",
+                      "file":  "cards/e/effort.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ef-（出）+ fort（强壮），拉丁 ex + fortis（拉丁 ex-（出）+ fortis（强壮）→ 俗拉丁 exfortiare＝把力气使出来；古法语 esforz） → \"把身上的劲儿使出来 → 努力、费力；（一次使劲）→ 一次尝试\" → 努力",
+                      "scene":  "effort = 两个人一前一后抬着一只大木箱往楼上挪，前面那位弓着背、脖子上的筋都绷起来，箱子一角卡在楼梯转角，谁也没松手——劲儿实实在在使出来了：努力。",
+                      "q":  [
+                                {
+                                    "q":  "Please make an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to arrive on time.",
+                                    "a":  "ffort",
+                                    "h":  "make an effort"
+                                },
+                                {
+                                    "q":  "They spared no \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to save the child.",
+                                    "a":  "ffort",
+                                    "h":  "spare no effort"
+                                },
+                                {
+                                    "q":  "She dances \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely, as if born to it.",
+                                    "a":  "ffortless",
+                                    "h":  "副词：毫不费力（effortlessly）"
+                                },
+                                {
+                                    "q":  "It was an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e climb in thin air.",
+                                    "a":  "ffortful",
+                                    "h":  "形容词：费力的"
+                                },
+                                {
+                                    "q":  "In an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to please, he lied.",
+                                    "a":  "ffort",
+                                    "h":  "in an effort to：为了"
                                 }
                             ]
                   },
@@ -4159,6 +4315,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of her notes made revision easy.",
                                     "a":  "eticulousness",
                                     "h":  "名词：细致"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "military",
+                      "gloss":  "军事的 · 军队",
+                      "ipa":  "/ˈmɪlətri/",
+                      "pos":  "adj. \u0026 n.",
+                      "file":  "cards/m/military.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "milit-（士兵），拉丁 miles / militis（拉丁 miles（士兵，属格 militis）→ militaris（士兵的）→ 法语 militaire → 英语 military） → \"属于士兵的 → 军事的；作名词（the military）指整套军队\" → 军事的",
+                      "scene":  "military = 运输机贴着水面低飞，舱门打开，士兵一个接一个跳进浅水向滩头推进，远处停着几辆登陆车，天边还压着云——成建制地动起来：军事的。",
+                      "q":  [
+                                {
+                                    "q":  "He served two years of \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e service.",
+                                    "a":  "ilitary",
+                                    "h":  "形容词：军事的"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has denied the report.",
+                                    "a":  "ilitary",
+                                    "h":  "the military：军方"
+                                },
+                                {
+                                    "q":  "Local \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e guarded the bridge.",
+                                    "a":  "ilitia",
+                                    "h":  "名词：民兵"
+                                },
+                                {
+                                    "q":  "The area was completely \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ilitarized",
+                                    "h":  "过去分词：军事化"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e crowd blocked the road.",
+                                    "a":  "ilitant",
+                                    "h":  "形容词：激进的"
                                 }
                             ]
                   },
@@ -6083,7 +6278,11 @@ window.WORDS_DATA = {
                 "distinguish":  ".card.m1[data-word=\"distinguish\"]{--mst-ink:#1E2024;--mst-accent:#C2607A;--mst-paper:#FBFAF7;--mst-hero:#F0EEE9;}",
                 "distribute":  ".card.m1[data-word=\"distribute\"]{--mst-ink:#221C14;--mst-accent:#8A6A3C;--mst-paper:#F3F0EA;--mst-hero:radial-gradient(circle,rgba(138,106,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F0EA);}",
                 "diverse":  ".card.m1[data-word=\"diverse\"]{--mst-ink:#1E1A26;--mst-accent:#F26B5B;--mst-paper:#FBF6EC;--mst-hero:radial-gradient(ellipse at 25% 30%, rgba(242,107,91,.22) 0%, transparent 55%), radial-gradient(ellipse at 75% 40%, rgba(77,141,232,.18) 0%, transparent 55%), radial-gradient(ellipse at 50% 90%, rgba(168,94,191,.16) 0%, transparent 60%), #FCF8EE;--mst-band:repeating-linear-gradient(90deg, #F26B5B 0 22px, transparent 22px 24px, #3CB8A8 24px 46px, transparent 46px 48px, #E9B53C 48px 70px, transparent 70px 72px, #A85EBF 72px 94px, transparent 94px 96px, #4D8DE8 94px 116px, transparent 116px 118px, #7BA85E 118px 140px, transparent 140px 142px);}",
+                "drive":  ".card.m1[data-word=\"drive\"]{--mst-ink:#1B1813;--mst-accent:#9E4A38;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(45deg,rgba(158,74,56,0.05) 0 2px,transparent 2px 12px),#F5F1E7);}",
+                "drug":  ".card.m1[data-word=\"drug\"]{--mst-ink:#1A1C18;--mst-accent:#3F6B62;--mst-paper:#F6F3E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(63,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,107,98,0.06) 0%,transparent 72%),#F6F3E8);}",
+                "economic":  ".card.m1[data-word=\"economic\"]{--mst-ink:#1A1C1B;--mst-accent:#4F6B6E;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(79,107,110,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
                 "effect":  ".card.m1[data-word=\"effect\"]{--mst-ink:#1A1C1E;--mst-accent:#3F5E78;--mst-paper:#F6F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),#F6F2E7);}",
+                "effort":  ".card.m1[data-word=\"effort\"]{--mst-ink:#1B1A14;--mst-accent:#A65A32;--mst-paper:#F6F2E8;--mst-hero:repeating-linear-gradient(0deg,rgba(166,90,50,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(166,90,50,0.05) 0 1px,transparent 1px 26px),#F6F2E8);}",
                 "eliminate":  ".card.m1[data-word=\"eliminate\"]{--mst-ink:#1F1718;--mst-accent:#8C4A4A;--mst-paper:#F2EFEE;--mst-hero:repeating-linear-gradient(180deg,rgba(140,74,74,0.07) 0 1px,transparent 1px 22px),#F2EFEE);}",
                 "emphasize":  ".card.m1[data-word=\"emphasize\"]{--mst-ink:#241C18;--mst-accent:#B13E2C;--mst-paper:#F6F1EA;--mst-hero:repeating-linear-gradient(45deg,rgba(177,62,44,0.05) 0 2px,transparent 2px 12px),#F6F1EA);}",
                 "enable":  ".card.m1[data-word=\"enable\"]{--mst-ink:#0A0F1A;--mst-accent:#1A2744;--mst-paper:#F0EDE3;--mst-hero:#F0EDE3;--mst-band:repeating-linear-gradient(90deg, #C8853D 0 22px, transparent 22px 24px, #F5C042 24px 46px, transparent 46px 48px, #6B7A99 48px 70px, transparent 70px 72px, #FFF8E8 72px 94px, transparent 94px 96px);}",
@@ -6125,6 +6324,7 @@ window.WORDS_DATA = {
                 "maintain":  ".card.m1[data-word=\"maintain\"]{--mst-ink:#212729;--mst-accent:#4A6B72;--mst-paper:#ECEFEA;--mst-hero:#ECEFEA;}",
                 "manufacture":  ".card.m1[data-word=\"manufacture\"]{--mst-ink:#171C20;--mst-accent:#445A6B;--mst-paper:#F4F2E9;--mst-hero:#F4F2E9;}",
                 "meticulous":  ".card.m1[data-word=\"meticulous\"]{--mst-ink:#161A1C;--mst-accent:#2F4F6F;--mst-paper:#F3F1E9;--mst-hero:repeating-linear-gradient(45deg,rgba(47,79,111,0.05) 0 2px,transparent 2px 12px),#F3F1E9);}",
+                "military":  ".card.m1[data-word=\"military\"]{--mst-ink:#1A1C17;--mst-accent:#5C6B3C;--mst-paper:#F5F2E7;--mst-hero:#F5F2E7;}",
                 "mitigate":  ".card.m1[data-word=\"mitigate\"]{--mst-ink:#221C17;--mst-accent:#B5714F;--mst-paper:#F5F0E9;--mst-hero:repeating-linear-gradient(180deg,rgba(181,113,79,0.07) 0 1px,transparent 1px 22px),#F5F0E9);}",
                 "nasty":  ".card.m1[data-word=\"nasty\"]{--mst-ink:#1A1A0E;--mst-accent:#7CB518;--mst-paper:#F0EADB;--mst-hero:linear-gradient(180deg, #E8E2CC 0%, #F0EADB 50%, #E0D8BE 100%);--mst-band:repeating-linear-gradient(90deg, #7CB518 0 22px, transparent 22px 24px, #4A1942 24px 46px, transparent 46px 48px, #C4A000 48px 70px, transparent 70px 72px, #6B4423 72px 94px, transparent 94px 96px);}",
                 "negotiate":  ".card.m1[data-word=\"negotiate\"]{--mst-ink:#241F1B;--mst-accent:#9A5B3C;--mst-paper:#F4EFE8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,60,0.05) 0 2px,transparent 2px 12px),#F4EFE8);}",

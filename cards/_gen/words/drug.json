@@ -1,0 +1,115 @@
+{
+  "word": "drug",
+  "ipaUK": "drʌɡ",
+  "ipaUS": "drʌɡ",
+  "pos": "n. & v.",
+  "gloss": "药物 · 毒品",
+  "skin": {
+    "name": "柜台递药",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 126,
+    "palette": {
+      "paper": "#F6F3E8", "paper2": "#E4DFCB",
+      "accent": "#3F6B62", "accentSoft": "#D8E7E2",
+      "c2": "#A25B3A", "c2Soft": "#F1DCCD",
+      "c3": "#7C6E3E", "c3Soft": "#EAE5C8",
+      "ink": "#1A1C18", "deep": "#222722"
+    }
+  },
+  "root": {
+    "stem": "drug（药料、干草药），古法语 drogue",
+    "origin": "古法语 drogue（药料、干草药），来源不明，一说与中古荷兰语 droge（干的，指干草药）有关",
+    "sense": "晒干的草药 → 药；能改变身心的那一类 → 毒品（语境决定是药还是毒）"
+  },
+  "family": [
+    { "pos": "n.", "w": "drug", "p": "/drʌɡ/", "m": "药物；毒品" },
+    { "pos": "n.", "w": "drugs", "p": "/drʌɡz/", "m": "药物（复数）；毒品" },
+    { "pos": "n.", "w": "druggist", "p": "/ˈdrʌɡɪst/", "m": "（美）药剂师" },
+    { "pos": "n.", "w": "drugstore", "p": "/ˈdrʌɡstɔː/", "m": "（美）药房兼杂货店" },
+    { "pos": "adj.", "w": "drugged", "p": "/drʌɡd/", "m": "被下了药的；神志不清的" },
+    { "pos": "adj.", "w": "drug-free", "p": "/ˌdrʌɡ ˈfriː/", "m": "无毒的；不含药物的" }
+  ],
+  "scene": {
+    "main": "药店里药剂师从柜台后递出一只小纸盒，顾客伸手接过，身后整面药柜分格排开、每格贴着标签——小小一盒，能治病也能上瘾：药物",
+    "sub": "drogue（干草药）→ 药；能改身心的那类：毒品。",
+    "template": "gears",
+    "labels": ["递出来的那一盒"]
+  },
+  "collocations": [
+    { "pattern": "take drugs", "meaning": "吸毒（多指成瘾性药物）" },
+    { "pattern": "drug abuse", "meaning": "滥用药物；吸毒" },
+    { "pattern": "prescription drug", "meaning": "处方药" },
+    { "pattern": "be on drugs", "meaning": "在服药；在吸毒" },
+    { "pattern": "drug addiction", "meaning": "毒瘾；药物依赖" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "This {{w}} must be taken after meals.",
+      "cn": "这种药必须饭后服用。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The campaign warns teenagers against {{w}} abuse.",
+      "cn": "这项活动警告青少年不要滥用药物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Some {{s}} can ease pain but also cause addiction.",
+      "cn": "有些药物能缓解疼痛，却也会导致成瘾。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He was clearly {{ged}} when the police found him.",
+      "cn": "警察找到他时，他显然被人下了药。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词义",
+      "text": "drug 可指「药」也可指「毒品」；说 take drugs 通常指吸毒，日常吃药该用 take medicine。",
+      "wrong": "I take drugs for my cold.",
+      "right": "I take medicine for my cold."
+    },
+    {
+      "tip": "搭配",
+      "text": "「处方药」是 prescription drug，不是 prescribed drug。",
+      "wrong": "prescribed drugs are cheaper here",
+      "right": "prescription drugs are cheaper here"
+    },
+    {
+      "tip": "形近",
+      "text": "drugged 是「被下药的、神志不清的」，不是「吸毒的」（那是 drug-addicted）。",
+      "wrong": "He is drugged and needs help.",
+      "right": "He is a drug addict and needs help."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["drug", "药物（含毒品义）", "a new drug for cancer"],
+      ["medicine", "药（日常、无害的那类）", "take your medicine"],
+      ["pill", "药丸、药片", "a sleeping pill"],
+      ["remedy", "疗法；补救办法", "a home remedy"],
+      ["medication", "（长期服用的）药物", "heart medication"],
+      ["substance", "物质（中性，含违禁物）", "a banned substance"]
+    ],
+    "chant": "药物毒品 drug，日常吃药 medicine，药丸药片 pill，疗法补救 remedy，长期用药 medication，中性物质 substance。"
+  },
+  "fills": [
+    { "sentence": "The doctor prescribed a new ___ for her cough.", "answer": "drug", "hint": "名词：药物" },
+    { "sentence": "___ abuse is a growing problem among teens.", "answer": "Drug", "hint": "句首：drug abuse" },
+    { "sentence": "You can buy it at any ___.", "answer": "drugstore", "hint": "名词：药房" },
+    { "sentence": "The drink had been ___ without his knowledge.", "answer": "drugged", "hint": "过去分词：被下药" },
+    { "sentence": "This is a ___ zone; no alcohol either.", "answer": "drug-free", "hint": "形容词：无毒的" }
+  ],
+  "review": [
+    "说出 drug 的 3 个固定搭配",
+    "区分 drug / medicine / medication",
+    "从 drogue（干草药）推出本义",
+    "复述药店柜台递药的画面"
+  ],
+  "writeSample": "Behind the counter a pharmacist hands over a small paper box; the customer reaches for it, and behind them a whole wall of drawers stands labelled, cell by cell—one small box: cure or habit."
+}

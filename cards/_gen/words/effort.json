@@ -1,0 +1,115 @@
+{
+  "word": "effort",
+  "ipaUK": "ˈefət",
+  "ipaUS": "ˈefərt",
+  "pos": "n.",
+  "gloss": "努力 · 尝试 · 力气",
+  "skin": {
+    "name": "抬箱上楼",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F6F2E8", "paper2": "#E4DEC9",
+      "accent": "#A65A32", "accentSoft": "#F2DBCC",
+      "c2": "#41607A", "c2Soft": "#D9E4EC",
+      "c3": "#7C7440", "c3Soft": "#EAE6C8",
+      "ink": "#1B1A14", "deep": "#25231A"
+    }
+  },
+  "root": {
+    "stem": "ef-（出）+ fort（强壮），拉丁 ex + fortis",
+    "origin": "拉丁 ex-（出）+ fortis（强壮）→ 俗拉丁 exfortiare＝把力气使出来；古法语 esforz",
+    "sense": "把身上的劲儿使出来 → 努力、费力；（一次使劲）→ 一次尝试"
+  },
+  "family": [
+    { "pos": "n.", "w": "effort", "p": "/ˈefət/", "m": "努力；费力；尝试" },
+    { "pos": "n.", "w": "efforts", "p": "/ˈefəts/", "m": "多方面的努力（复数）" },
+    { "pos": "adj.", "w": "effortless", "p": "/ˈefətləs/", "m": "毫不费力的" },
+    { "pos": "adv.", "w": "effortlessly", "p": "/ˈefətləsli/", "m": "轻松地；不费力地" },
+    { "pos": "adj.", "w": "effortful", "p": "/ˈefətfl/", "m": "费力的；需要使劲的" },
+    { "pos": "n.", "w": "effortlessness", "p": "/ˈefətləsnəs/", "m": "毫不费力" }
+  ],
+  "scene": {
+    "main": "两个人一前一后抬着一只大木箱往楼上挪，前面那位弓着背、脖子上的筋都绷起来，箱子一角卡在楼梯转角，谁也没松手——劲儿实实在在使出来了：努力",
+    "sub": "ex-（出）+ fortis（强壮）→ 把力气使出来：努力。",
+    "template": "gears",
+    "labels": ["卡在转角也不松手"]
+  },
+  "collocations": [
+    { "pattern": "make an effort", "meaning": "做出努力" },
+    { "pattern": "in an effort to do", "meaning": "为了做某事（作目的）" },
+    { "pattern": "spare no effort", "meaning": "不遗余力" },
+    { "pattern": "a great / huge effort", "meaning": "巨大的努力" },
+    { "pattern": "without effort", "meaning": "毫不费力" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "She made a real {{w}} to finish the report on time.",
+      "cn": "她确实下了功夫才按时完成报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school has spared no {{w}} to improve safety.",
+      "cn": "学校不遗余力地改善安全状况。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In an {{w}} to cut costs, the firm closed two offices.",
+      "cn": "为了削减成本，公司关掉了两个办事处。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He lifted the box with surprising {{w}}lessness.",
+      "cn": "他搬起那只箱子，轻松得令人意外。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「做出努力」用 make an effort，不用 do an effort。",
+      "wrong": "He did an effort to help.",
+      "right": "He made an effort to help."
+    },
+    {
+      "tip": "介词",
+      "text": "in an effort to do 表目的（为了），不是「在努力中」。",
+      "wrong": "In an effort of saving money, they moved.",
+      "right": "In an effort to save money, they moved."
+    },
+    {
+      "tip": "可数性",
+      "text": "指抽象「努力」时不可数，指「一次次努力」时可数用 efforts。",
+      "wrong": "It required a lot of efforts.",
+      "right": "It required a lot of effort."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["effort", "使出来的力气；一次尝试", "make an effort"],
+      ["attempt", "动手去做（常含未成）", "an attempt to escape"],
+      ["struggle", "艰难挣扎（时间更长）", "a struggle for freedom"],
+      ["labour", "（体力）劳动；劳工", "manual labour"],
+      ["exertion", "（书面）费力、劳累", "physical exertion"],
+      ["endeavour", "（郑重）努力、尽力", "a joint endeavour"]
+    ],
+    "chant": "使出力气 effort，动手一试 attempt，艰难挣扎 struggle，体力劳动 labour，书面费力 exertion，郑重尽力 endeavour。"
+  },
+  "fills": [
+    { "sentence": "Please make an ___ to arrive on time.", "answer": "effort", "hint": "make an effort" },
+    { "sentence": "They spared no ___ to save the child.", "answer": "effort", "hint": "spare no effort" },
+    { "sentence": "She dances ___ly, as if born to it.", "answer": "effortless", "hint": "副词：毫不费力（effortlessly）" },
+    { "sentence": "It was an ___ climb in thin air.", "answer": "effortful", "hint": "形容词：费力的" },
+    { "sentence": "In an ___ to please, he lied.", "answer": "effort", "hint": "in an effort to：为了" }
+  ],
+  "review": [
+    "说出 effort 的 3 个固定搭配",
+    "区分 effort / attempt / struggle",
+    "从 ex- + fortis 推出本义",
+    "复述两人抬箱卡在转角的画面"
+  ],
+  "writeSample": "Two people carry a heavy wooden crate upstairs, the front one bowed with cords standing out on his neck; a corner jams at the turn, and neither lets go—the strength is really being spent."
+}

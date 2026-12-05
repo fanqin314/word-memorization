@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drug · 药物 · 毒品</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   drug —— 由 _gen/build.js 生成（theme: skin:柜台递药）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：柜台递药 —— hero:paper / font:mono / motif:grid */
+:root{
+  --paper:#F6F3E8;
+  --paper-2:#E4DFCB;
+  --cb-accent:#3F6B62;
+  --cb-accent-soft:#D8E7E2;
+  --cb-2:#A25B3A;
+  --cb-2-soft:#F1DCCD;
+  --cb-3:#7C6E3E;
+  --cb-3-soft:#EAE5C8;
+  --ink:#1A1C18;
+  --deep:#222722;
+  --cb-deep:#222722;
+  --font-display:"Courier New",Consolas,monospace;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:126px;
+  --word-size-sm:60px;
+  --hero-bg:radial-gradient(58% 76% at 0% 0%,rgba(63,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,107,98,0.06) 0%,transparent 72%),#F6F3E8;
+  --hero-ink:#1A1C18;
+  --hero-word:#1A1C18;
+  --word-shadow:#3F6B62;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#3F6B62;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1A1C18;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.01em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(26,28,24,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,24,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kdruDrop .94s cubic-bezier(.36,1.4,.5,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.13s;color:var(--hero-word);}
+.word-anim .l3{animation-delay:0.22s;color:var(--cb-3);}
+.word-anim .l4{animation-delay:0.31s;color:var(--hero-word);}
+.word-anim .l5{animation-delay:0.40s;color:var(--cb-accent);}
+.word-anim .l6{animation-delay:0.49s;color:var(--hero-word);}
+.word-anim .l7{animation-delay:0.58s;color:var(--cb-3);}
+.word-anim .l8{animation-delay:0.67s;color:var(--hero-word);}
+.word-anim .l9{animation-delay:0.76s;color:var(--cb-accent);}
+.word-anim .l10{animation-delay:0.85s;color:var(--hero-word);}
+.word-anim .l11{animation-delay:0.94s;color:var(--cb-3);}
+.word-anim .l12{animation-delay:1.03s;color:var(--hero-word);}
+.word-anim .l13{animation-delay:1.12s;color:var(--cb-accent);}
+.word-anim .l14{animation-delay:1.21s;color:var(--hero-word);}
+@keyframes kdruDrop{0%{opacity:0;transform:translateY(-22px) scale(.9);}52%{opacity:1;transform:translateY(4px) scaleX(1.08) scaleY(.9);}78%{transform:translateY(-2px) scale(1);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="drug">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--grid" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line dim">
+          <path d="M30 30h22M30 56h14M30 82h22M848 30h22M856 56h14M848 82h22"/>
+        </g>
+        <g class="kit-soft mid">
+          <circle cx="72" cy="30" r="2.4"/><circle cx="72" cy="56" r="2.4"/><circle cx="72" cy="82" r="2.4"/>
+          <circle cx="828" cy="30" r="2.4"/><circle cx="828" cy="56" r="2.4"/><circle cx="828" cy="82" r="2.4"/>
+        </g>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="drug"><span class="letter l1">d</span><span class="letter l2">r</span><span class="letter l3">u</span><span class="letter l4">g</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /drʌɡ/ &nbsp;·&nbsp; 美 /drʌɡ/</div>
+        <div class="pos-anim">n. &amp; v.</div>
+      </div>
+      <div class="spell-hint">drug &nbsp; 药物 · 毒品</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">drug（药料、干草药），古法语 drogue</span>（古法语 drogue（药料、干草药），来源不明，一说与中古荷兰语 droge（干的，指干草药）有关）&nbsp;→&nbsp; "晒干的草药 → 药；能改变身心的那一类 → 毒品（语境决定是药还是毒）" → <b>药物</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">n.</div><div class="w">drug</div><div class="p">/drʌɡ/</div><div class="m">药物；毒品</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">drugs</div><div class="p">/drʌɡz/</div><div class="m">药物（复数）；毒品</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">druggist</div><div class="p">/ˈdrʌɡɪst/</div><div class="m">（美）药剂师</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">drugstore</div><div class="p">/ˈdrʌɡstɔː/</div><div class="m">（美）药房兼杂货店</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">drugged</div><div class="p">/drʌɡd/</div><div class="m">被下了药的；神志不清的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">drug-free</div><div class="p">/ˌdrʌɡ ˈfriː/</div><div class="m">无毒的；不含药物的</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">drug</span> = 药店里药剂师从柜台后递出一只小纸盒，顾客伸手接过，身后整面药柜分格排开、每格贴着标签——小小一盒，能治病也能上瘾：药物。</p>
+          <p class="ic-sub">drogue（干草药）→ 药；能改身心的那类：毒品。</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/drug.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">take drugs</div><div class="meaning">吸毒（多指成瘾性药物）</div></div>
+        <div class="collo"><div class="pattern">drug abuse</div><div class="meaning">滥用药物；吸毒</div></div>
+        <div class="collo"><div class="pattern">prescription drug</div><div class="meaning">处方药</div></div>
+        <div class="collo"><div class="pattern">be on drugs</div><div class="meaning">在服药；在吸毒</div></div>
+        <div class="collo"><div class="pattern">drug addiction</div><div class="meaning">毒瘾；药物依赖</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 常考句式</div>
+          <p class="en">This <em class="hl">drug</em> must be taken after meals.</p>
+          <p class="cn">这种药必须饭后服用。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The campaign warns teenagers against <em class="hl">drug</em> abuse.</p>
+          <p class="cn">这项活动警告青少年不要滥用药物。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Some {{s}} can ease pain but also cause addiction.</p>
+          <p class="cn">有些药物能缓解疼痛，却也会导致成瘾。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">He was clearly {{ged}} when the police found him.</p>
+          <p class="cn">警察找到他时，他显然被人下了药。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">词义</span>
+          drug 可指「药」也可指「毒品」；说 take drugs 通常指吸毒，日常吃药该用 take medicine。<br>
+          <span class="wrong">I take drugs for my cold.</span> → <span class="right">I take medicine for my cold.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">搭配</span>
+          「处方药」是 prescription drug，不是 prescribed drug。<br>
+          <span class="wrong">prescribed drugs are cheaper here</span> → <span class="right">prescription drugs are cheaper here</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">形近</span>
+          drugged 是「被下药的、神志不清的」，不是「吸毒的」（那是 drug-addicted）。<br>
+          <span class="wrong">He is drugged and needs help.</span> → <span class="right">He is a drug addict and needs help.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>drug</td><td>药物（含毒品义）</td><td class="chant">a new drug for cancer</td></tr>
+          <tr><td>medicine</td><td>药（日常、无害的那类）</td><td class="chant">take your medicine</td></tr>
+          <tr><td>pill</td><td>药丸、药片</td><td class="chant">a sleeping pill</td></tr>
+          <tr><td>remedy</td><td>疗法；补救办法</td><td class="chant">a home remedy</td></tr>
+          <tr><td>medication</td><td>（长期服用的）药物</td><td class="chant">heart medication</td></tr>
+          <tr><td>substance</td><td>物质（中性，含违禁物）</td><td class="chant">a banned substance</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：药物毒品 drug，日常吃药 medicine，药丸药片 pill，疗法补救 remedy，长期用药 medication，中性物质 substance。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The doctor prescribed a new <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">rug</span> for her cough.</p>
+          <p class="fill-hint">提示：<b>名词：药物</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence"><span class="first-letter">D</span><span class="blank" onclick="this.classList.toggle('revealed')">rug</span> abuse is a growing problem among teens.</p>
+          <p class="fill-hint">提示：<b>句首：drug abuse</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">You can buy it at any <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">rugstore</span>.</p>
+          <p class="fill-hint">提示：<b>名词：药房</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The drink had been <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">rugged</span> without his knowledge.</p>
+          <p class="fill-hint">提示：<b>过去分词：被下药</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">This is a <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">rug-free</span> zone; no alcohol either.</p>
+          <p class="fill-hint">提示：<b>形容词：无毒的</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>drug</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Behind the counter a pharmacist hands over a small paper box; the customer reaches for it, and behind them a whole wall of drawers stands labelled, cell by cell—one small box: cure or habit."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>说出 drug 的 3 个固定搭配</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>区分 drug / medicine / medication</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>从 drogue（干草药）推出本义</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复述药店柜台递药的画面</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>
