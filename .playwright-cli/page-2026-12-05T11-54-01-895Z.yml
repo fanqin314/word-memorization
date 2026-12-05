@@ -1,7 +1,0 @@
-- generic [active] [ref=e1]:
-  - figure "admit" [ref=e2]:
-    - img [ref=e3]
-    - generic [ref=e4]: admit
-  - figure "argue" [ref=e5]:
-    - img [ref=e6]
-    - generic [ref=e7]: argue
