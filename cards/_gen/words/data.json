@@ -1,0 +1,116 @@
+{
+  "word": "data",
+  "ipaUK": "ˈdeɪtə",
+  "ipaUS": "ˈdeɪtə",
+  "pos": "n.",
+  "gloss": "数据 · 资料（datum 的复数）",
+  "skin": {
+    "name": "摊开的那本图表册",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F8F4E8", "paper2": "#E4DAC4",
+      "accent": "#4A6478", "accentSoft": "#DAE3EA",
+      "c2": "#A9703C", "c2Soft": "#F0DFC9",
+      "c3": "#7A6E52", "c3Soft": "#E9E2CE",
+      "ink": "#20262A", "deep": "#28313A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 dare（给）→ datum（给出来的东西）→ 复数 data",
+    "origin": "dare 是「给」：edit（交出）、donate（赠予）、date（给定的时间）都从这里来。datum 是「被给出的那一样」——先摆出来的事实，不由你编。一样一样给出来，凑成一堆，就是 data：等着被数、被算、被看的那堆东西。",
+    "sense": "给出的事实 → 一条资料 → 复数 data：一堆资料、数据"
+  },
+  "family": [
+    { "pos": "n.", "w": "datum", "p": "/ˈdeɪtəm/", "m": "（单数）一条数据" },
+    { "pos": "n.", "w": "database", "p": "/ˈdeɪtəbeɪs/", "m": "数据库" },
+    { "pos": "n.", "w": "dataset", "p": "/ˈdeɪtəset/", "m": "数据集" },
+    { "pos": "n.", "w": "metadata", "p": "/ˈmetədeɪtə/", "m": "元数据" },
+    { "pos": "adj.", "w": "data-driven", "p": "/ˈdeɪtə drɪvn/", "m": "数据驱动的" },
+    { "pos": "n.", "w": "big data", "p": "/bɪɡ ˈdeɪtə/", "m": "大数据" },
+    { "pos": "n.", "w": "data processing", "p": "/ˈdeɪtə prəʊsesɪŋ/", "m": "数据处理" }
+  ],
+  "scene": {
+    "main": "书桌前堆着一摞打印稿，她伏在桌面上一页页翻，翻到的那页印着折线、柱状和一张地图；左手边是一盒按字母分格的卡片，右边摊着几张还没归档的表——先有这一堆，才有后面那句话",
+    "sub": "datum＝给出来的那一样：先摆事实，再谈结论",
+    "template": "data",
+    "labels": ["先有一堆"]
+  },
+  "collocations": [
+    { "pattern": "data on", "meaning": "关于……的数据" },
+    { "pattern": "collect data", "meaning": "收集数据" },
+    { "pattern": "raw data", "meaning": "原始数据" },
+    { "pattern": "data analysis", "meaning": "数据分析" },
+    { "pattern": "a piece of data", "meaning": "一条数据" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} show a clear rise in summer rainfall.",
+      "cn": "数据显示夏季降雨明显增加。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need more {{w}} before drawing any conclusion.",
+      "cn": "在下结论之前，我们需要更多数据。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "All the {{w}} is stored on the school server.",
+      "cn": "所有数据都存在学校服务器上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Researchers collected {{w}} from 2,000 families.",
+      "cn": "研究者从两千个家庭收集了数据。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "单复数",
+      "text": "data 是 datum 的复数，正式文体里作复数（data are）；日常和科技文本里常当不可数（data is）。两种都有人用，但一句话里要统一。",
+      "wrong": "This data are easy to read. （与前文 data is 混用）",
+      "right": "These data are easy to read. / This data is easy to read."
+    },
+    {
+      "tip": "不加 a",
+      "text": "data 是复数或不可数，不能说 a data；说「一条数据」用 a piece of data 或 a datum。",
+      "wrong": "I found a data about it.",
+      "right": "I found a piece of data about it."
+    },
+    {
+      "tip": "介词",
+      "text": "「关于……的数据」用 data on / about，不用 data of。",
+      "wrong": "We have data of student sleep.",
+      "right": "We have data on student sleep."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["data", "数据（待处理的原始记录）", "raw data"],
+      ["information", "信息（处理过、有意义）", "a piece of information"],
+      ["statistics", "统计（成体系的数字）", "official statistics"],
+      ["evidence", "证据（用来证明）", "evidence of change"],
+      ["records", "记录（存档的）", "medical records"],
+      ["figures", "数字（书面列出的）", "sales figures"]
+    ],
+    "chant": "待处理 data，有意义 information，成体系 statistics，作证明 evidence，存档的 records，书面数字 figures。"
+  },
+  "fills": [
+    { "sentence": "The ___ show that traffic doubled.", "answer": "data", "hint": "名词：数据" },
+    { "sentence": "We need more ___ on air quality.", "answer": "data", "hint": "名词：关于（data on）" },
+    { "sentence": "Every ___ was checked twice.", "answer": "datum", "hint": "名词：单数一条数据" },
+    { "sentence": "The ___ is stored in the cloud.", "answer": "data", "hint": "名词：数据（不可数用法）" },
+    { "sentence": "She gave me a useful piece of ___.", "answer": "information", "hint": "名词：信息（辨析）" }
+  ],
+  "review": [
+    "复述伏案翻图表册的画面",
+    "记住 a piece of data 的说法",
+    "分清 data 与 information",
+    "说出 data on 的介词"
+  ],
+  "writeSample": "At a desk piled with printouts she turns a page printed with a line chart, bars and a map, a card file at her left and loose sheets at her right."
+}

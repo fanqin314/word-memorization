@@ -1,0 +1,116 @@
+{
+  "word": "opportunity",
+  "ipaUK": "ˌɒpəˈtjuːnəti",
+  "ipaUS": "ˌɑːpərˈtuːnəti",
+  "pos": "n.",
+  "gloss": "机会 · 时机 | 机遇",
+  "skin": {
+    "name": "墙下递过来的那副带子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 72,
+    "palette": {
+      "paper": "#F7F0DF", "paper2": "#E3D5B6",
+      "accent": "#3E6B62", "accentSoft": "#D8E7E1",
+      "c2": "#C3613F", "c2Soft": "#F2DCD0",
+      "c3": "#8A6C48", "c3Soft": "#EDE0C9",
+      "ink": "#1F2624", "deep": "#27332F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ob-（朝向）+ portus（港口）→ opportunus「顺风进港的」",
+    "origin": "portus 是港口，opportunus 原本说的是「风正好，船可以进港」——早一步风没起，晚一步风过了，只有那一刻船才能顺顺当当靠岸。后来凡是「恰好赶上的那个当口」，都叫 opportunity。机会不是一直有，是那一阵风。",
+    "sense": "顺风进港 → 恰好的时机 → 机会、机遇"
+  },
+  "family": [
+    { "pos": "adj.", "w": "opportune", "p": "/ˈɒpətjuːn/", "m": "恰是时候的" },
+    { "pos": "adj.", "w": "inopportune", "p": "/ɪnˈɒpətjuːn/", "m": "不合时宜的" },
+    { "pos": "n.", "w": "opportunist", "p": "/ˌɒpəˈtjuːnɪst/", "m": "投机者" },
+    { "pos": "adj.", "w": "opportunistic", "p": "/ˌɒpətjuːˈnɪstɪk/", "m": "见机行事的；投机的" },
+    { "pos": "n.", "w": "opportunity cost", "p": "/ˌɒpəˈtjuːnəti kɒst/", "m": "机会成本" },
+    { "pos": "n.", "w": "chance", "p": "/tʃɑːns/", "m": "机会（也指偶然）" },
+    { "pos": "n.", "w": "opening", "p": "/ˈəʊpnɪŋ/", "m": "空缺、可乘之机" }
+  ],
+  "scene": {
+    "main": "攀岩墙下，教练蹲下来，把一副安全带双手递到女孩面前，扣环还晃着；女孩两手握在胸前，抬头看那面满是岩点的墙——墙一直在，可带子递到手里的这一刻才叫机会",
+    "sub": "opportunus＝顺风进港：风只在那阵子对",
+    "template": "opportunity",
+    "labels": ["风只对那一阵"]
+  },
+  "collocations": [
+    { "pattern": "take the opportunity to do", "meaning": "趁机做某事" },
+    { "pattern": "a good opportunity", "meaning": "好机会" },
+    { "pattern": "at the first opportunity", "meaning": "一有机会就" },
+    { "pattern": "equal opportunities", "meaning": "机会均等" },
+    { "pattern": "miss an opportunity", "meaning": "错过机会" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took the {{w}} to study abroad for a year.",
+      "cn": "她抓住机会出国学习了一年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every difficulty carries an {{w}} hidden inside it.",
+      "cn": "每一个困难里都藏着一个机会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There are few job {{w}}s in this small town.",
+      "cn": "这个小镇上工作机会很少。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He left at the first {{w}} and never came back.",
+      "cn": "他一有机会就走了，再没回来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "后接什么",
+      "text": "opportunity 后接 to do 或 of doing，不接 for doing。",
+      "wrong": "This is a good opportunity for learning English.",
+      "right": "This is a good opportunity to learn English."
+    },
+    {
+      "tip": "可数",
+      "text": "opportunity 可数，泛指要用 opportunities；说「一个机会」要带 an。",
+      "wrong": "There is little opportunity of work here.",
+      "right": "There are few opportunities for work here."
+    },
+    {
+      "tip": "opportunity / chance",
+      "text": "opportunity 偏「有利的时机」，多用于正式场合；chance 还可指「偶然、可能性」，甚至「运气」。",
+      "wrong": "There is an opportunity that it will rain. （表可能性）",
+      "right": "There is a chance that it will rain."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["opportunity", "有利的时机（正式）", "a chance to grow"],
+      ["chance", "机会；偶然；可能性", "by chance"],
+      ["occasion", "场合、时机（一次一次）", "on this occasion"],
+      ["opening", "空缺、可乘之机", "an opening in the market"],
+      ["possibility", "可能性", "a real possibility"],
+      ["luck", "运气", "good luck"]
+    ],
+    "chant": "有利时机 opportunity，偶然可能 chance，一次场合 occasion，空缺之机 opening，可能与否 possibility，纯属运气 luck。"
+  },
+  "fills": [
+    { "sentence": "She took the ___ to thank the whole team.", "answer": "opportunity", "hint": "名词：机会（take the opportunity to）" },
+    { "sentence": "This job gives young people real ___s.", "answer": "opportunity", "hint": "名词：机会（复数）" },
+    { "sentence": "He promised to write at the first ___.", "answer": "opportunity", "hint": "名词：一有机会就" },
+    { "sentence": "The firm offers equal ___s to all applicants.", "answer": "opportunity", "hint": "名词：机会均等" },
+    { "sentence": "There is a small ___ that the train is late.", "answer": "chance", "hint": "名词：可能性（辨析）" }
+  ],
+  "review": [
+    "复述教练递安全带的那一幕",
+    "记住 opportunity 后接 to do",
+    "分清 opportunity 与 chance",
+    "说出 opportunus 的本义"
+  ],
+  "writeSample": "At the foot of a climbing wall a coach kneels and holds out a harness with its buckles swinging, while the girl stands with both fists at her chest, looking up at the wall."
+}

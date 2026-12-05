@@ -1,0 +1,116 @@
+{
+  "word": "require",
+  "ipaUK": "rɪˈkwaɪə",
+  "ipaUS": "rɪˈkwaɪər",
+  "pos": "v.",
+  "gloss": "需要 | 要求（按规定） | 使成为必需",
+  "skin": {
+    "name": "每天那一壶水",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#FBF6E8", "paper2": "#E8DEC5",
+      "accent": "#7A8F4E", "accentSoft": "#E2E8CF",
+      "c2": "#C9793F", "c2Soft": "#F1DFCD",
+      "c3": "#5F7B84", "c3Soft": "#DCE7E8",
+      "ink": "#26291E", "deep": "#33402A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（再、反复）+ quaerere（寻求）→ requirere 追寻、索求",
+    "origin": "quaerere 是「找、问」——question、inquire、acquire 里都藏着它。加上 re-（一再），就是「一再地找、不肯放手地要」：一样东西老是缺，你就会一再去找它——那它 require 你。缺得越久，要求越硬，所以「需要」和「规定必须」是同一条线的两头。",
+    "sense": "一再寻求 → 需要 → （规定）要求 → 使……成为必需"
+  },
+  "family": [
+    { "pos": "n.", "w": "requirement", "p": "/rɪˈkwaɪəmənt/", "m": "要求；必备条件" },
+    { "pos": "adj.", "w": "required", "p": "/rɪˈkwaɪəd/", "m": "必需的、规定的" },
+    { "pos": "adj.", "w": "requisite", "p": "/ˈrekwɪzɪt/", "m": "必不可少的（正式）" },
+    { "pos": "n.", "w": "prerequisite", "p": "/ˌpriːˈrekwəzɪt/", "m": "先决条件" },
+    { "pos": "n.", "w": "request", "p": "/rɪˈkwest/", "m": "请求（客气地提）" },
+    { "pos": "v.", "w": "acquire", "p": "/əˈkwaɪə/", "m": "获得（同词根 quaerere）" },
+    { "pos": "v.", "w": "inquire", "p": "/ɪnˈkwaɪə/", "m": "询问、查问" }
+  ],
+  "scene": {
+    "main": "菜园边的石板地上，女人蹲下来，把铁皮水壶倾斜，细细一股水淋进陶盆；盆里的苗叶还耷拉着——它每天都要这一壶，少一天就撑不住",
+    "sub": "requirere＝一再地要：缺了就一再回来找",
+    "template": "require",
+    "labels": ["每天都得给"]
+  },
+  "collocations": [
+    { "pattern": "require sb to do", "meaning": "要求某人做某事" },
+    { "pattern": "be required to", "meaning": "被要求（规定）" },
+    { "pattern": "require attention", "meaning": "需要照料、需要关注" },
+    { "pattern": "as the law requires", "meaning": "按法律规定" },
+    { "pattern": "meet the requirements", "meaning": "符合要求" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All students are {{w}}d to attend the safety training.",
+      "cn": "所有学生都必须参加安全培训。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Learning a language {{w}}s patience rather than talent.",
+      "cn": "学一门语言需要的是耐心，而不是天赋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This job {{w}}s you to work on weekends.",
+      "cn": "这份工作要求你周末上班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old bridge {{w}}s urgent repairs.",
+      "cn": "这座老桥亟需抢修。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "require doing",
+      "text": "require 后接动名词是主动形式、被动意思：The floor requires cleaning ＝ 地板需要被打扫。别写成 requires to be cleaned 之外的怪结构，也别用 requires being cleaned。",
+      "wrong": "The floor requires being cleaned.",
+      "right": "The floor requires cleaning."
+    },
+    {
+      "tip": "that 从句用虚拟",
+      "text": "require that… 的从句里用 (should) + 动词原形，这是正式文体的规矩。",
+      "wrong": "The rules require that he stays outside.",
+      "right": "The rules require that he (should) stay outside."
+    },
+    {
+      "tip": "不接双宾",
+      "text": "require 不能说 require sb sth，要用 require sth of sb 或 require sb to do。",
+      "wrong": "The teacher required us an essay.",
+      "right": "The teacher required an essay of us."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["require", "需要；按规定要求（客观、硬）", "The job requires a licence."],
+      ["need", "需要（最日常）", "I need a rest."],
+      ["demand", "强烈要求（带气势）", "They demanded an answer."],
+      ["request", "请求（客气）", "request a copy"],
+      ["call for", "（形势）要求、需要", "This calls for a plan."],
+      ["necessitate", "使成为必需（书面）", "delay necessitated a new plan"]
+    ],
+    "chant": "客观硬要 require，日常需要 need，气势强求 demand，客气请求 request，形势所需 call for，书面必需 necessitate。"
+  },
+  "fills": [
+    { "sentence": "Visitors are ___d to sign in at the gate.", "answer": "require", "hint": "动词：规定要求（被动）" },
+    { "sentence": "The job ___s a lot of travelling.", "answer": "require", "hint": "动词：需要" },
+    { "sentence": "This plant ___s watering twice a week.", "answer": "require", "hint": "动词：需要（require doing）" },
+    { "sentence": "He did not meet the entry ___s.", "answer": "requirement", "hint": "名词：要求、条件" },
+    { "sentence": "She ___ed a copy of the report politely.", "answer": "request", "hint": "动词：请求（辨析）" }
+  ],
+  "review": [
+    "复述蹲下浇水的画面",
+    "记住 require doing 的被动含义",
+    "说出 that 从句要用虚拟",
+    "区分 require / demand / request"
+  ],
+  "writeSample": "A woman kneels on the flagstones, tipping a metal watering can over a clay pot whose leaves still droop—one can a day, or it will not hold on."
+}

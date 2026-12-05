@@ -1,0 +1,116 @@
+{
+  "word": "seek",
+  "ipaUK": "siːk",
+  "ipaUS": "siːk",
+  "pos": "v.",
+  "gloss": "寻找 | 寻求、争取 | seek to do 试图做",
+  "skin": {
+    "name": "引擎盖底下那一趟",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F6F0E2", "paper2": "#E2D6BC",
+      "accent": "#3F5568", "accentSoft": "#D9E1E8",
+      "c2": "#AD6B3B", "c2Soft": "#F0DECB",
+      "c3": "#6E7A4E", "c3Soft": "#E5E8D5",
+      "ink": "#1F2426", "deep": "#293134"
+    }
+  },
+  "root": {
+    "stem": "古英语 sēcan（寻找）——与拉丁 sagire（察觉）同出印欧词根 *sāg-",
+    "origin": "sēcan 就是「去找」。老英语里它常跟「追、访、求」连在一起：找一个人、找一条路、找一个说法。它跟拉丁 sagire（嗅觉灵敏、察觉）是远亲——找，本来是靠鼻子一路闻过去的。过去式 sought 还留着那条老路。",
+    "sense": "去找 → 寻找 → 寻求（帮助、意见、机会）→ seek to do：谋求去做"
+  },
+  "family": [
+    { "pos": "v.", "w": "sought", "p": "/sɔːt/", "m": "seek 的过去式、过去分词" },
+    { "pos": "n.", "w": "seeker", "p": "/ˈsiːkə/", "m": "寻找者、追求者" },
+    { "pos": "v.", "w": "seek out", "p": "/siːk aʊt/", "m": "找出、找到" },
+    { "pos": "n.", "w": "hide-and-seek", "p": "/ˌhaɪd ən ˈsiːk/", "m": "捉迷藏" },
+    { "pos": "adj.", "w": "job-seeking", "p": "/ˈdʒɒb siːkɪŋ/", "m": "求职的" },
+    { "pos": "n.", "w": "asylum seeker", "p": "/əˈsaɪləm ˈsiːkə/", "m": "寻求庇护者" },
+    { "pos": "v.", "w": "search", "p": "/sɜːtʃ/", "m": "搜查（更细、更彻底）" }
+  ],
+  "scene": {
+    "main": "停车场边，一辆老爷车的引擎盖整个掀起来；男人上半身探进去，手在管线之间一段一段地摸，女人提着包站在旁边，眉头皱着——不是在等修好，是在找那个坏掉的点",
+    "sub": "sēcan＝去找：一段一段摸过去，摸到为止",
+    "template": "seek",
+    "labels": ["一段一段摸"]
+  },
+  "collocations": [
+    { "pattern": "seek to do", "meaning": "试图、谋求做某事" },
+    { "pattern": "seek out", "meaning": "找出、寻到" },
+    { "pattern": "seek help", "meaning": "寻求帮助" },
+    { "pattern": "seek advice", "meaning": "征求意见" },
+    { "pattern": "seek a solution", "meaning": "寻求解决办法" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two sides are still {{w}}ing a peaceful solution.",
+      "cn": "双方仍在寻求和平的解决办法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "When in doubt, {{w}} advice rather than guess.",
+      "cn": "拿不准的时候，去征求意见，而不是瞎猜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s to finish the report before Friday.",
+      "cn": "他力争在周五前完成报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} out the quietest corner of the library.",
+      "cn": "她找到了图书馆里最安静的角落。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "及物",
+      "text": "seek 直接跟宾语，不加 for；说「找工作」是 seek a job，不是 seek for a job。",
+      "wrong": "He is seeking for a job.",
+      "right": "He is seeking a job."
+    },
+    {
+      "tip": "不规则变化",
+      "text": "seek 的过去式和过去分词都是 sought，不是 seeked。",
+      "wrong": "They seeked help from the police.",
+      "right": "They sought help from the police."
+    },
+    {
+      "tip": "seek to do",
+      "text": "seek to do 是「试图、谋求」，语气正式，不等于「寻找去做」。",
+      "wrong": "He seeks to find a job. （想说在找工作）",
+      "right": "He is looking for a job. / The company seeks to expand."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["seek", "寻求（正式，带目的）", "seek help / seek to do"],
+      ["look for", "找（最日常）", "looking for my keys"],
+      ["search", "搜查（彻底翻找）", "search the room"],
+      ["hunt", "搜寻、追猎", "hunt for a flat"],
+      ["pursue", "追求（长期目标）", "pursue a career"],
+      ["find", "找到（结果）", "find the answer"]
+    ],
+    "chant": "正式寻求 seek，日常来找 look for，彻底翻找 search，追猎搜寻 hunt，长期追求 pursue，有了结果 find。"
+  },
+  "fills": [
+    { "sentence": "They are ___ing a way out of the problem.", "answer": "seek", "hint": "动词：寻求" },
+    { "sentence": "The company ___s to cut costs by ten percent.", "answer": "seek", "hint": "动词：力图（seek to do）" },
+    { "sentence": "She ___ advice from her tutor last week.", "answer": "sought", "hint": "动词：seek 的过去式" },
+    { "sentence": "He ___ out the best doctor in the city.", "answer": "sought", "hint": "动词：找出（seek out）" },
+    { "sentence": "The police ___ed the whole building.", "answer": "search", "hint": "动词：彻底搜查（辨析）" }
+  ],
+  "review": [
+    "复述探进引擎盖找故障的画面",
+    "记住 seek 后不加 for",
+    "记住 sought 是不规则变化",
+    "区分 seek / search / look for"
+  ],
+  "writeSample": "At the edge of a car park an old car stands with its hood up; a man leans in, running his hand along the lines, while a woman with a bag waits beside him, frowning."
+}

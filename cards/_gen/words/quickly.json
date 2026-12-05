@@ -1,0 +1,116 @@
+{
+  "word": "quickly",
+  "ipaUK": "ˈkwɪkli",
+  "ipaUS": "ˈkwɪkli",
+  "pos": "adv.",
+  "gloss": "迅速地 · 很快地 | 立刻",
+  "skin": {
+    "name": "草地上那道红影",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F9F4E4", "paper2": "#E5D8BC",
+      "accent": "#B4503C", "accentSoft": "#F2DAD2",
+      "c2": "#4E7458", "c2Soft": "#DCE7DE",
+      "c3": "#7E6A45", "c3Soft": "#EBE2CA",
+      "ink": "#241F19", "deep": "#2E2A20"
+    }
+  },
+  "root": {
+    "stem": "古英语 cwic（活的、有生气的）→ 中古英语 quick（快）",
+    "origin": "cwic 本来是「活的」——the quick and the dead（活人与死者）里的 quick 就是这层意思。活的东西动得快，所以「活的」慢慢变成「快的」；quickly 就是「用一股活劲儿」。ly 加在形容词后，是「以……的方式」。",
+    "sense": "有生气 → 快 → 迅速地；不只速度快，也指「没过多久就」"
+  },
+  "family": [
+    { "pos": "adj.", "w": "quick", "p": "/kwɪk/", "m": "快的（形容词）" },
+    { "pos": "v.", "w": "quicken", "p": "/ˈkwɪkən/", "m": "加快" },
+    { "pos": "n.", "w": "quickness", "p": "/ˈkwɪknəs/", "m": "迅速、敏捷" },
+    { "pos": "adj.", "w": "quick-witted", "p": "/ˌkwɪk ˈwɪtɪd/", "m": "机敏的" },
+    { "pos": "adj.", "w": "quick-tempered", "p": "/ˌkwɪk ˈtempəd/", "m": "易怒的" },
+    { "pos": "adv.", "w": "rapidly", "p": "/ˈræpɪdli/", "m": "迅速地（书面）" },
+    { "pos": "adv.", "w": "soon", "p": "/suːn/", "m": "不久（时间点）" }
+  ],
+  "scene": {
+    "main": "草地上一抹红衣：小女孩撒开腿往前冲，头发和裙角都被风掀起来，一只彩球刚滚到前方；她的影子还没跟上，人已经跑出去几步——快，是看得见的速度",
+    "sub": "cwic＝活的：活的东西一动就快",
+    "template": "quickly",
+    "labels": ["影子还没跟上"]
+  },
+  "collocations": [
+    { "pattern": "as quickly as possible", "meaning": "尽快" },
+    { "pattern": "respond quickly", "meaning": "迅速回应" },
+    { "pattern": "quickly learn", "meaning": "很快学会" },
+    { "pattern": "quickly become", "meaning": "很快变成" },
+    { "pattern": "quickly and easily", "meaning": "又快又容易" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please reply as {{w}} as possible after the meeting.",
+      "cn": "会后请尽快回复。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}} realized that the plan would not work.",
+      "cn": "她很快意识到这个计划行不通。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The fire spread {{w}} through the dry grass.",
+      "cn": "火在干草中迅速蔓延开来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "New words are {{w}} forgotten if they are never used.",
+      "cn": "新词如果从不用，很快就会忘掉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "quickly / soon",
+      "text": "quickly 说「动作快」；soon 说「时间上不久之后」。别用 quickly 代替 soon。",
+      "wrong": "He will arrive quickly.",
+      "right": "He will arrive soon."
+    },
+    {
+      "tip": "quick / quickly",
+      "text": "quick 是形容词，修饰名词；修饰动词要用 quickly。",
+      "wrong": "He ran quick to the gate.",
+      "right": "He ran quickly to the gate."
+    },
+    {
+      "tip": "位置",
+      "text": "quickly 别插在动词和宾语中间；放在动词前、动词后或句首都行。",
+      "wrong": "She read quickly the letter.",
+      "right": "She quickly read the letter. / She read the letter quickly."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["quickly", "迅速地（速度）", "walk quickly"],
+      ["fast", "快（也可作形容词）", "a fast train"],
+      ["soon", "不久（时间点）", "come back soon"],
+      ["rapidly", "迅速地（书面，多指变化）", "rapidly rising prices"],
+      ["swiftly", "飞快地（文雅）", "swiftly move on"],
+      ["hurriedly", "匆匆忙忙地（带慌乱）", "leave hurriedly"]
+    ],
+    "chant": "速度快 quickly，形容词 fast，时间不久 soon，书面变化 rapidly，文雅飞快 swiftly，慌乱匆匆 hurriedly。"
+  },
+  "fills": [
+    { "sentence": "Send the form back as ___ as possible.", "answer": "quickly", "hint": "副词：尽快" },
+    { "sentence": "The children ___ got used to the new school.", "answer": "quickly", "hint": "副词：很快地" },
+    { "sentence": "He ___ understood what she meant.", "answer": "quickly", "hint": "副词：立刻、马上" },
+    { "sentence": "She walks much more ___ than I do.", "answer": "quickly", "hint": "副词：速度（比较级结构）" },
+    { "sentence": "The train will arrive ___, so wait here.", "answer": "soon", "hint": "副词：不久（辨析）" }
+  ],
+  "review": [
+    "复述草地上奔跑的画面",
+    "分清 quickly 与 soon",
+    "记住 quick 是形容词",
+    "说出 quickly 的三个位置"
+  ],
+  "writeSample": "Across a meadow a girl in red runs flat out, her hair and skirt lifted by the wind, a coloured ball just ahead of her, her shadow still trailing behind."
+}

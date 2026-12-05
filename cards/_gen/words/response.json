@@ -1,0 +1,116 @@
+{
+  "word": "response",
+  "ipaUK": "rɪˈspɒns",
+  "ipaUS": "rɪˈspɑːns",
+  "pos": "n.",
+  "gloss": "回答 · 回应 | 反应 | 响应",
+  "skin": {
+    "name": "递出去那碗果子",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#FAF5E5", "paper2": "#E6D9BF",
+      "accent": "#4A6D5E", "accentSoft": "#DAE7DF",
+      "c2": "#BF7A3C", "c2Soft": "#F3E1CD",
+      "c3": "#7A6A50", "c3Soft": "#EAE1CF",
+      "ink": "#22261F", "deep": "#2B332C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（回）+ spondere（许诺、答应）→ respondere 回话",
+    "origin": "spondere 是「郑重答应」——婚礼上的誓言、结盟时的许诺，都是这个词。加上 re-（回），就是在对方开口之后「回一句」。所以 response 不只是答话：一个眼神、一个动作、一次回击，只要是对着前面那一下来的，都是 response。responsibility 也出在这里：答应下来的事，就得担着。",
+    "sense": "回一句 → 回答 → 对某个刺激的回话 → 反应 → 对号召的回应 → 响应"
+  },
+  "family": [
+    { "pos": "v.", "w": "respond", "p": "/rɪˈspɒnd/", "m": "回答、回应" },
+    { "pos": "adj.", "w": "responsive", "p": "/rɪˈspɒnsɪv/", "m": "反应快的、responsive 体贴的" },
+    { "pos": "n.", "w": "respondent", "p": "/rɪˈspɒndənt/", "m": "回答者、受访者" },
+    { "pos": "n.", "w": "responsibility", "p": "/rɪˌspɒnsəˈbɪləti/", "m": "责任（同根 spondere）" },
+    { "pos": "n.", "w": "reply", "p": "/rɪˈplaɪ/", "m": "回复（多指口头或书面）" },
+    { "pos": "n.", "w": "reaction", "p": "/riˈækʃn/", "m": "反应（身体或情绪）" },
+    { "pos": "n.", "w": "feedback", "p": "/ˈfiːdbæk/", "m": "反馈（意见）" }
+  ],
+  "scene": {
+    "main": "果树下，女孩盘腿坐在毯子上，两手捧着一碗刚摘的果子，往狗那边一递；狗坐直了，头微微抬起，眼睛盯着她的手，尾巴在地上扫——她递出去，它回了这一眼",
+    "sub": "respondere＝回一句：一个动作换回另一个动作",
+    "template": "response",
+    "labels": ["一来一回"]
+  },
+  "collocations": [
+    { "pattern": "in response to", "meaning": "作为对……的回应" },
+    { "pattern": "a quick response", "meaning": "迅速的反应" },
+    { "pattern": "response rate", "meaning": "回复率、响应率" },
+    { "pattern": "no response", "meaning": "没有回应" },
+    { "pattern": "emergency response", "meaning": "应急响应" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In {{w}} to the flood, the town opened three shelters.",
+      "cn": "为应对洪水，镇上开放了三个避难所。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The advertisement drew a warm {{w}} from young readers.",
+      "cn": "这则广告在年轻读者中引起了热烈回应。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I sent two emails and got no {{w}} at all.",
+      "cn": "我发了两封邮件，一点回音都没有。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her quick {{w}} saved the driver's life.",
+      "cn": "她的迅速反应救了司机一命。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "response / respond",
+      "text": "response 是名词，respond 是动词；不要说 make a respond。",
+      "wrong": "He made no respond to my letter.",
+      "right": "He made no response to my letter."
+    },
+    {
+      "tip": "in response to",
+      "text": "「作为对……的回应」用 in response to，不用 in response of / for。",
+      "wrong": "In response of the news, prices rose.",
+      "right": "In response to the news, prices rose."
+    },
+    {
+      "tip": "可数",
+      "text": "response 可数，说「一个回应」要带 a；泛指「响应」时才不可数。",
+      "wrong": "There was not response from the company.",
+      "right": "There was no response from the company."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["response", "回应（对前面那一下的）", "in response to"],
+      ["answer", "答案、回答（对准问题的）", "answer the question"],
+      ["reply", "回复（书信、口头）", "reply to an email"],
+      ["reaction", "反应（身体、情绪的本能）", "an allergic reaction"],
+      ["feedback", "反馈（改进用的意见）", "ask for feedback"],
+      ["reception", "接待；反响（接收方的态度）", "a warm reception"]
+    ],
+    "chant": "对前一下 response，对准问题 answer，书面口头 reply，本能反应 reaction，改进意见 feedback，接收反响 reception。"
+  },
+  "fills": [
+    { "sentence": "In ___ to the letter, she called the office.", "answer": "response", "hint": "名词：作为回应（in response to）" },
+    { "sentence": "The film got a warm ___ from critics.", "answer": "response", "hint": "名词：反响" },
+    { "sentence": "We sent three letters and got no ___.", "answer": "response", "hint": "名词：回应、回音" },
+    { "sentence": "The ___ rate of the survey was only 20%.", "answer": "response", "hint": "名词：回复率" },
+    { "sentence": "He ___ed to my email within an hour.", "answer": "respond", "hint": "动词：回应（注意 -ed）" }
+  ],
+  "review": [
+    "复述递果子狗抬头的画面",
+    "记住 in response to 的介词",
+    "分清 response 与 respond",
+    "说出 response 与 reaction 的区别"
+  ],
+  "writeSample": "Under a fruit tree a girl sits cross-legged holding out a bowl of fruit to a dog, which sits up, lifts its head, fixes its eyes on her hand and sweeps its tail on the ground."
+}

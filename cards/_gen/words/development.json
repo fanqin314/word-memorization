@@ -1,0 +1,116 @@
+{
+  "word": "development",
+  "ipaUK": "dɪˈveləpmənt",
+  "ipaUS": "dɪˈveləpmənt",
+  "pos": "n.",
+  "gloss": "发展 · 发育 | 开发 | 进展 | 新建住宅区",
+  "skin": {
+    "name": "树苗边上那棵老树",
+    "hero": "band",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E2", "paper2": "#E2D8BE",
+      "accent": "#4F6B45", "accentSoft": "#DDE6D3",
+      "c2": "#8C6239", "c2Soft": "#EBDCC8",
+      "c3": "#7C6A54", "c3Soft": "#E6DDCB",
+      "ink": "#23281D", "deep": "#2F3A26"
+    }
+  },
+  "root": {
+    "stem": "古法语 desveloper：des-（去掉）+ voloper（包裹）→「把包着的展开」",
+    "origin": "voloper 是「裹、卷」。desveloper 就是拆开那层包布，把里面卷着的东西摊开来——一张地图、一颗种子里的树。摊开的过程，就是 development：本来缩在一小团里，一层一层展开，越长越大。",
+    "sense": "拆开包裹 → 展开 → （能力、事物）逐步展开 → 发展、发育 → 把地摊开建起来 → 开发、新楼盘"
+  },
+  "family": [
+    { "pos": "v.", "w": "develop", "p": "/dɪˈveləp/", "m": "发展；开发；患上（病）" },
+    { "pos": "n.", "w": "developer", "p": "/dɪˈveləpə/", "m": "开发商；开发者" },
+    { "pos": "adj.", "w": "developing", "p": "/dɪˈveləpɪŋ/", "m": "发展中的" },
+    { "pos": "adj.", "w": "developed", "p": "/dɪˈveləpt/", "m": "发达的" },
+    { "pos": "adj.", "w": "developmental", "p": "/dɪˌveləpˈmentl/", "m": "发育上的" },
+    { "pos": "n.", "w": "underdevelopment", "p": "/ˌʌndədɪˈveləpmənt/", "m": "发展不足" },
+    { "pos": "n.", "w": "research and development", "p": "/rɪˈsɜːtʃ ənd dɪˈveləpmənt/", "m": "研发（R&D）" }
+  ],
+  "scene": {
+    "main": "田边，一个人蹲在刚栽下的细树苗旁，用手把土一捧一捧培到根上；几步之外立着一棵枝叶铺开的老树——同一片土，一棵刚起头，一棵已经长了几十年",
+    "sub": "desveloper＝把包着的摊开：树从一粒种子里一层层展开",
+    "template": "development",
+    "labels": ["一层层展开"]
+  },
+  "collocations": [
+    { "pattern": "economic development", "meaning": "经济发展" },
+    { "pattern": "sustainable development", "meaning": "可持续发展" },
+    { "pattern": "in development", "meaning": "在开发中" },
+    { "pattern": "a development in", "meaning": "……方面的新进展" },
+    { "pattern": "child development", "meaning": "儿童发育" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The town's rapid {{w}} has brought both jobs and traffic.",
+      "cn": "这个镇的快速发展既带来了工作，也带来了拥堵。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading aloud matters a lot to a child's {{w}}.",
+      "cn": "朗读对孩子的发育非常重要。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a new {{w}} going up behind the station.",
+      "cn": "车站后面正在建一片新住宅区。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The software is still in {{w}} and not for sale.",
+      "cn": "这款软件仍在开发中，尚不出售。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数 / 不可数",
+      "text": "指「发展这个过程」时不可数；指「一件新进展、一件事」时可数，常用 a development。",
+      "wrong": "The country's developments are fast.",
+      "right": "The country's development is fast."
+    },
+    {
+      "tip": "词性",
+      "text": "development 是名词，句子里的谓语还得靠 develop；不要把 development 当动词用。",
+      "wrong": "The city developmented quickly.",
+      "right": "The city developed quickly."
+    },
+    {
+      "tip": "介词",
+      "text": "「……的发展」用 the development of；「在……方面的发展」用 development in。",
+      "wrong": "the development on science",
+      "right": "the development of science"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["development", "发展、开发（逐步展开）", "economic development"],
+      ["growth", "增长（数量变大）", "population growth"],
+      ["progress", "进步（往好里走）", "make progress"],
+      ["evolution", "演变（长期缓慢变化）", "the evolution of birds"],
+      ["expansion", "扩张（范围变大）", "business expansion"],
+      ["advance", "进展（往前一步）", "advances in medicine"]
+    ],
+    "chant": "逐步展开 development，数量变大 growth，往好里走 progress，长期演变 evolution，范围扩张 expansion，往前一步 advance。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the port changed the whole region.", "answer": "development", "hint": "名词：发展、开发" },
+    { "sentence": "The app is still in ___.", "answer": "development", "hint": "名词：开发中（in development）" },
+    { "sentence": "There has been an interesting new ___ in the talks.", "answer": "development", "hint": "名词：新进展（可数）" },
+    { "sentence": "Good sleep matters to a child's ___.", "answer": "development", "hint": "名词：发育" },
+    { "sentence": "The company spends a lot on research and ___.", "answer": "development", "hint": "名词：研发（R&D）" }
+  ],
+  "review": [
+    "复述树苗旁的老树画面",
+    "分清可数与不可数的用法",
+    "说出 the development of 的介词",
+    "区分 development / growth / progress"
+  ],
+  "writeSample": "At the edge of a field a man kneels by a thin sapling, packing soil around its root with both hands, while an old tree with a wide crown stands a few steps away."
+}

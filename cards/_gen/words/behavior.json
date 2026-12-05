@@ -1,0 +1,116 @@
+{
+  "word": "behavior",
+  "ipaUK": "bɪˈheɪvjə",
+  "ipaUS": "bɪˈheɪvjər",
+  "pos": "n.",
+  "gloss": "行为 · 举止 | 表现 | （机器的）性能",
+  "skin": {
+    "name": "门里门外那一眼",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#FAF4E6", "paper2": "#E6DAC0",
+      "accent": "#3B5A78", "accentSoft": "#D9E3EC",
+      "c2": "#BE6A3E", "c2Soft": "#F3DED0",
+      "c3": "#6F7B4F", "c3Soft": "#E6E9D6",
+      "ink": "#1F2328", "deep": "#28303A"
+    }
+  },
+  "root": {
+    "stem": "be-（彻底）+ have（持有）→ behave「把自己持住」→ behaviour 举止",
+    "origin": "have 是「有、拿着」。behave 原本是 behave oneself——「把自己拿稳」，一个人怎么端着自己，就是怎么待人接物。所以 behavior 说的不是心里怎么想，而是旁人看得见的那个「怎么做」。",
+    "sense": "把自己持住 → 举止 → 行为、表现 → 连机器的运转表现也叫 behavior"
+  },
+  "family": [
+    { "pos": "v.", "w": "behave", "p": "/bɪˈheɪv/", "m": "表现、举止（behave oneself 守规矩）" },
+    { "pos": "n.", "w": "behaviour", "p": "/bɪˈheɪvjə/", "m": "行为（英式拼写）" },
+    { "pos": "adj.", "w": "behavioral", "p": "/bɪˈheɪvjərəl/", "m": "行为的" },
+    { "pos": "v.", "w": "misbehave", "p": "/ˌmɪsbɪˈheɪv/", "m": "行为不端" },
+    { "pos": "adj.", "w": "well-behaved", "p": "/ˌwel bɪˈheɪvd/", "m": "守规矩的" },
+    { "pos": "n.", "w": "conduct", "p": "/ˈkɒndʌkt/", "m": "品行（正式）" },
+    { "pos": "n.", "w": "manner", "p": "/ˈmænə/", "m": "举止、礼貌" }
+  ],
+  "scene": {
+    "main": "门开着，穿驼色大衣的奶奶两手各拎一袋刚从集市买的东西，笑着跨进来；小男孩一手扶着门把，仰头看她，另一只手已经伸过去想接袋子——这一个动作，门内门外都看见了",
+    "sub": "behave＝把自己拿稳：怎么端着自己，旁人一眼看得出",
+    "template": "behavior",
+    "labels": ["门里门外都看见"]
+  },
+  "collocations": [
+    { "pattern": "good behavior", "meaning": "良好表现（也指狱中表现好）" },
+    { "pattern": "on one's best behavior", "meaning": "表现得格外规矩" },
+    { "pattern": "behavior towards", "meaning": "对……的态度、举止" },
+    { "pattern": "a pattern of behavior", "meaning": "一种行为模式" },
+    { "pattern": "change in behavior", "meaning": "行为的改变" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Teachers reward good {{w}} with small privileges.",
+      "cn": "老师用小小的特权奖励表现好的学生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children copy the {{w}} of adults far more than their words.",
+      "cn": "孩子模仿大人的行为，远多于模仿他们的话。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His {{w}} towards the staff was polite and quiet.",
+      "cn": "他对员工的态度礼貌而安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists studied the {{w}} of bees in a dark hive.",
+      "cn": "科学家研究了蜜蜂在黑暗蜂巢中的行为。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数 / 不可数",
+      "text": "泛指「行为」时不可数；指「一种行为、一次表现」时可数，用 a behavior。",
+      "wrong": "He showed a strange behaviors.",
+      "right": "He showed strange behavior."
+    },
+    {
+      "tip": "英式拼写",
+      "text": "英式写 behaviour，美式写 behavior；同一篇文章里要统一。",
+      "wrong": "The study looks at student behaviours. （美式文本里）",
+      "right": "The study looks at student behaviors."
+    },
+    {
+      "tip": "behavior / behave",
+      "text": "behavior 是名词，behave 是动词；不要说 someone's behave。",
+      "wrong": "His behave in class is good.",
+      "right": "His behavior in class is good. / He behaves well in class."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["behavior", "行为、举止（看得见的做法）", "good behavior"],
+      ["conduct", "品行（正式、带评价）", "professional conduct"],
+      ["manner", "举止、礼貌（待人方式）", "a gentle manner"],
+      ["action", "行动（一件事）", "take action"],
+      ["attitude", "态度（心里的倾向）", "a positive attitude"],
+      ["habit", "习惯（反复到自动）", "a daily habit"]
+    ],
+    "chant": "看得见 behavior，正式品行 conduct，待人举止 manner，一件行动 action，心里态度 attitude，反复习惯 habit。"
+  },
+  "fills": [
+    { "sentence": "The children were on their best ___ at the party.", "answer": "behavior", "hint": "名词：表现（on one's best behavior）" },
+    { "sentence": "His ___ towards his neighbours is always friendly.", "answer": "behavior", "hint": "名词：对……的举止" },
+    { "sentence": "The robot's ___ changed after the update.", "answer": "behavior", "hint": "名词：机器的表现" },
+    { "sentence": "She ___d very well at the interview.", "answer": "behave", "hint": "动词：表现（注意 -d）" },
+    { "sentence": "The teacher praised his ___ in class.", "answer": "conduct", "hint": "名词：品行（辨析）" }
+  ],
+  "review": [
+    "复述开门迎奶奶的画面",
+    "分清 behavior 与 behave",
+    "记住英式 behaviour 的拼写",
+    "说出 behavior 的不可数用法"
+  ],
+  "writeSample": "At an open door a grandmother in a camel coat steps in carrying two market bags, while a small boy holds the handle, looks up at her, and reaches out for a bag."
+}

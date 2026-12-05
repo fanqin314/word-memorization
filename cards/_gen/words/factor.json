@@ -1,0 +1,116 @@
+{
+  "word": "factor",
+  "ipaUK": "ˈfæktə",
+  "ipaUS": "ˈfæktər",
+  "pos": "n.",
+  "gloss": "因素 | 因子 | 系数",
+  "skin": {
+    "name": "手里捏着的那一盒",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F9F3E6", "paper2": "#E5D9C0",
+      "accent": "#3D5E72", "accentSoft": "#D8E3EA",
+      "c2": "#BE7440", "c2Soft": "#F2DFCC",
+      "c3": "#8A6E3E", "c3Soft": "#EEE3CE",
+      "ink": "#1F2429", "deep": "#283035"
+    }
+  },
+  "root": {
+    "stem": "拉丁 facere（做）→ factor「做事的人；起作用的东西」",
+    "origin": "facere 是「做」：factory 是做东西的地方，manufacture 是「用手做」，perfect 是「做透了」。factor 原来是「做事的那一位」，后来变成「起作用的那一项」——一件事成不成，要看这几项各自做了多少。数学里也一样：几个数相乘得出结果，那几个数就是 factor（因数）。",
+    "sense": "做事的人 → 起作用的东西 → 因素 → 因数、系数"
+  },
+  "family": [
+    { "pos": "n.", "w": "fact", "p": "/fækt/", "m": "事实（已经做成的）" },
+    { "pos": "n.", "w": "factory", "p": "/ˈfæktri/", "m": "工厂（做东西的地方）" },
+    { "pos": "n.", "w": "manufacture", "p": "/ˌmænjuˈfæktʃə/", "m": "制造" },
+    { "pos": "adj.", "w": "beneficial", "p": "/ˌbenɪˈfɪʃl/", "m": "有益的（facere 的另一支）" },
+    { "pos": "v.", "w": "factor in", "p": "/ˈfæktər ɪn/", "m": "把……算进去" },
+    { "pos": "adj.", "w": "decisive", "p": "/dɪˈsaɪsɪv/", "m": "起决定作用的" },
+    { "pos": "n.", "w": "element", "p": "/ˈelɪmənt/", "m": "要素、成分" }
+  ],
+  "scene": {
+    "main": "客厅中间，她站在两张沙发之间，把一个小圆盒凑到鼻尖前闻，另一只手托着下巴；身后墙上一幅色块画，旁边还摆着另一只瓶子——桌上摆着这么多件，她得挑出真正决定味道的那一件",
+    "sub": "factor＝起作用的那一项：结果往往是它做的主",
+    "template": "factor",
+    "labels": ["挑出一件"]
+  },
+  "collocations": [
+    { "pattern": "a key factor", "meaning": "关键因素" },
+    { "pattern": "factor in", "meaning": "把……考虑进去" },
+    { "pattern": "a contributing factor", "meaning": "一个促成因素" },
+    { "pattern": "risk factor", "meaning": "风险因素" },
+    { "pattern": "the deciding factor", "meaning": "决定性因素" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Price is not the only {{w}} in choosing a school.",
+      "cn": "价格不是择校的唯一因素。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} in the cost of repairs before buying.",
+      "cn": "买之前必须把修理费算进去。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Lack of sleep was a major {{w}} in his illness.",
+      "cn": "睡眠不足是他生病的一个主要因素。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Weather is the deciding {{w}} for most outdoor events.",
+      "cn": "对多数户外活动来说，天气是决定性因素。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "factor / element",
+      "text": "factor 强调「对结果起了作用」，常与 key / major / risk 搭配；element 强调「构成整体的成分」。",
+      "wrong": "Water is a key factor of the mixture. （说成分）",
+      "right": "Water is a key element of the mixture."
+    },
+    {
+      "tip": "可数",
+      "text": "factor 可数，泛指用 factors。",
+      "wrong": "Many factor affect the result.",
+      "right": "Many factors affect the result."
+    },
+    {
+      "tip": "factor in",
+      "text": "factor in 是短语动词，意思是「把……算进去」，不要理解成「因素在里面」。",
+      "wrong": "The factor in the price is high.",
+      "right": "You should factor in the price."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["factor", "起作用的因素", "a key factor"],
+      ["element", "构成成分", "an element of the design"],
+      ["cause", "原因（直接的）", "the cause of the fire"],
+      ["reason", "理由（有人给出的）", "the reason for leaving"],
+      ["feature", "特点、特征", "a useful feature"],
+      ["variable", "变量（会变的量）", "control the variables"]
+    ],
+    "chant": "起作用的 factor，构成本分的 element，直接原因 cause，讲出的理由 reason，特点特征 feature，会变之量 variable。"
+  },
+  "fills": [
+    { "sentence": "Cost is a key ___ in the decision.", "answer": "factor", "hint": "名词：因素" },
+    { "sentence": "You must ___ in the travel time.", "answer": "factor", "hint": "动词：算进去（factor in）" },
+    { "sentence": "Smoking is a major risk ___.", "answer": "factor", "hint": "名词：风险因素" },
+    { "sentence": "Several ___s made the plan fail.", "answer": "factor", "hint": "名词：因素（复数）" },
+    { "sentence": "Trust is an important ___ of a friendship.", "answer": "element", "hint": "名词：成分（辨析）" }
+  ],
+  "review": [
+    "复述在两张沙发间闻小盒的画面",
+    "记住 factor in 的意思",
+    "分清 factor 与 element",
+    "说出 factor 的拉丁词根"
+  ],
+  "writeSample": "Between two sofas a woman holds a small round box up to her nose and thinks, chin in hand, while a framed colour-block print and another bottle wait behind her."
+}

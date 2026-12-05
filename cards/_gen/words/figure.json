@@ -1,0 +1,116 @@
+{
+  "word": "figure",
+  "ipaUK": "ˈfɪɡə",
+  "ipaUS": "ˈfɪɡjər",
+  "pos": "n.",
+  "gloss": "数字 | 人物 | 身材 · 身影 | 图形 | v. 认为；figure out 弄明白",
+  "skin": {
+    "name": "桌上那摞金币",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F2E9D6", "paper2": "#D6C7A9",
+      "accent": "#6B5433", "accentSoft": "#3B3324",
+      "c2": "#8E4E3A", "c2Soft": "#3A2620",
+      "c3": "#4E5C58", "c3Soft": "#262D2C",
+      "ink": "#1A1611", "deep": "#241C15"
+    }
+  },
+  "root": {
+    "stem": "拉丁 fingere（捏、塑）→ figura（塑出来的形状）",
+    "origin": "fingere 是「用手捏、塑形」——陶土捏成人形，就是 figura。后来凡是「有形的东西」都叫 figure：图上画的形、人的身形、写在纸上的数字（数字本来就是一个个形状）。再往后，一个人在社会上有「形」，就是有分量的「人物」。一条线：捏出形 → 有形的数、有形的人。",
+    "sense": "捏出的形 → 图形、身影、身材 → 写出来的数 → 数字 → 有分量的人 → 人物；引申动词：估量、认为"
+  },
+  "family": [
+    { "pos": "v.", "w": "figure out", "p": "/ˈfɪɡə aʊt/", "m": "弄明白、想通" },
+    { "pos": "adj.", "w": "figurative", "p": "/ˈfɪɡərətɪv/", "m": "比喻的（非字面）" },
+    { "pos": "n.", "w": "figurehead", "p": "/ˈfɪɡəhed/", "m": "挂名首脑；船头雕像" },
+    { "pos": "n.", "w": "fiction", "p": "/ˈfɪkʃn/", "m": "虚构、小说（同根 fingere）" },
+    { "pos": "n.", "w": "configuration", "p": "/kənˌfɪɡəˈreɪʃn/", "m": "构造、配置" },
+    { "pos": "n.", "w": "digit", "p": "/ˈdɪdʒɪt/", "m": "（0~9 的）数字" },
+    { "pos": "n.", "w": "statistics", "p": "/stəˈtɪstɪks/", "m": "统计数据" }
+  ],
+  "scene": {
+    "main": "办公桌两头各坐一人，中间摊着账本，桌角一摞金币叠得整整齐齐；男人伸指点着本子上的某一栏，女人握着笔在旁边记——一桌子的数，两个人对着一个一个数过去",
+    "sub": "figura＝捏出来的形：数字本来就是一个一个有形状的记号",
+    "template": "figure",
+    "labels": ["一个一个数过去"]
+  },
+  "collocations": [
+    { "pattern": "figure out", "meaning": "弄明白、想出办法" },
+    { "pattern": "a public figure", "meaning": "公众人物" },
+    { "pattern": "sales figures", "meaning": "销售数据" },
+    { "pattern": "figure in", "meaning": "把……算进去" },
+    { "pattern": "a six-figure sum", "meaning": "六位数的金额" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It took me an hour to {{w}} out how the machine works.",
+      "cn": "我花了一个小时才弄明白这台机器怎么运转。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sales {{w}}s for last year were better than expected.",
+      "cn": "去年的销售数据好于预期。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is a well-known {{w}} in the local art world.",
+      "cn": "她是本地艺术圈里颇有名气的人物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A dark {{w}} stood at the end of the corridor.",
+      "cn": "走廊尽头站着一个黑影。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "figure out",
+      "text": "figure out 是「弄明白、想通」，不是「算出来」的字面相加。",
+      "wrong": "I finally figured out the answer on the paper.",
+      "right": "I finally figured out why he left."
+    },
+    {
+      "tip": "复数 figures",
+      "text": "表「数据、金额」时常用复数 figures；单数 figure 更常指「人物、身形、单个数字」。",
+      "wrong": "The figure show that sales are up.",
+      "right": "The figures show that sales are up."
+    },
+    {
+      "tip": "人物可数",
+      "text": "指「人物」时可数，且常与 public / key / leading 搭配。",
+      "wrong": "He is important figure in the party.",
+      "right": "He is an important figure in the party."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["figure", "数字（书面数）；人物；身形", "sales figures / a public figure"],
+      ["number", "数目（最泛）", "a large number of"],
+      ["digit", "0~9 的单个数字", "a five-digit code"],
+      ["statistic", "一项统计数字", "official statistics"],
+      ["shape", "形状（轮廓）", "in the shape of a heart"],
+      ["character", "字符；（作品的）人物", "Chinese characters"]
+    ],
+    "chant": "书面数字 figure，泛称数目 number，单个数字 digit，统计一项 statistic，轮廓形状 shape，字符人物 character。"
+  },
+  "fills": [
+    { "sentence": "I can't ___ out why the printer stops.", "answer": "figure", "hint": "动词：弄明白（figure out）" },
+    { "sentence": "The sales ___s for March were weak.", "answer": "figure", "hint": "名词：数据（复数 figures）" },
+    { "sentence": "She is a leading ___ in modern dance.", "answer": "figure", "hint": "名词：人物" },
+    { "sentence": "A tall ___ appeared at the gate.", "answer": "figure", "hint": "名词：身影" },
+    { "sentence": "Please write the answer in five ___s.", "answer": "digit", "hint": "名词：单个数字（辨析）" }
+  ],
+  "review": [
+    "复述两人对数一桌金币的画面",
+    "记住 figure out 的意思",
+    "分清 figure 与数字类词",
+    "说出 figure 的四个义项"
+  ],
+  "writeSample": "Two people sit across a desk with an open ledger between them and a stack of coins at the corner, one tapping a column while the other writes it down."
+}

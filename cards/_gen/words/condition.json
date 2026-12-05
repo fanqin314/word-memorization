@@ -1,0 +1,116 @@
+{
+  "word": "condition",
+  "ipaUK": "kənˈdɪʃn",
+  "ipaUS": "kənˈdɪʃn",
+  "pos": "n.",
+  "gloss": "状况 | 条件 | 病症 | v. 使习惯于；护理",
+  "skin": {
+    "name": "湖边那辆旧车",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F6F1E6", "paper2": "#E2D8C2",
+      "accent": "#4C607A", "accentSoft": "#DDE3EC",
+      "c2": "#B0723E", "c2Soft": "#F0DFCB",
+      "c3": "#6E7A55", "c3Soft": "#E4E8D8",
+      "ink": "#212426", "deep": "#2A2E33"
+    }
+  },
+  "root": {
+    "stem": "拉丁 con-（共同）+ dicere（说）→ condicio（讲定的条款）",
+    "origin": "dicere 是「说」：predict 是先说出、dictate 是口述。condicio 是「两边一起说定的事」——你要这匹马，得答应这几条。讲定的条款，就是「条件」；一件事眼下落在什么条款里，就是它的「状况」。医生看病人，也先看这人现在「在什么状况里」，于是 condition 又成了「病症」。",
+    "sense": "双方说定的条款 → 条件 → 眼下所处的境况 → 状况 → 身体所处的状况 → 病症；动词：使适应、护理"
+  },
+  "family": [
+    { "pos": "adj.", "w": "conditional", "p": "/kənˈdɪʃənl/", "m": "有条件的" },
+    { "pos": "adj.", "w": "unconditional", "p": "/ˌʌnkənˈdɪʃənl/", "m": "无条件的" },
+    { "pos": "n.", "w": "conditioner", "p": "/kənˈdɪʃənə/", "m": "护发素；调节器" },
+    { "pos": "n.", "w": "air conditioning", "p": "/ˈeə kəndɪʃənɪŋ/", "m": "空调" },
+    { "pos": "v.", "w": "precondition", "p": "/ˌpriːkənˈdɪʃn/", "m": "先决条件" },
+    { "pos": "n.", "w": "state", "p": "/steɪt/", "m": "状态（暂时的）" },
+    { "pos": "n.", "w": "circumstance", "p": "/ˈsɜːkəmstəns/", "m": "情形、境况" }
+  ],
+  "scene": {
+    "main": "湖边小路上停着两辆旧自行车：一辆支在脚架上，链条已经拆下来摊在地上；一个人蹲在旁边，手指顺着齿轮摸过去，另一辆就那样靠着树——同一条路骑过来，两辆车的「状况」不一样",
+    "sub": "condicio＝讲定的条款：落在什么条款里，就是什么状况",
+    "template": "condition",
+    "labels": ["两辆车不一样"]
+  },
+  "collocations": [
+    { "pattern": "on condition that", "meaning": "条件是……、只要" },
+    { "pattern": "in good condition", "meaning": "状况良好" },
+    { "pattern": "under these conditions", "meaning": "在这些条件下" },
+    { "pattern": "living conditions", "meaning": "生活条件" },
+    { "pattern": "a heart condition", "meaning": "心脏病" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bike is ten years old but still in good {{w}}.",
+      "cn": "这辆车十年了，状况还很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You may borrow it on {{w}} that you return it by Friday.",
+      "cn": "你可以借走，条件是周五之前还回来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor said his {{w}} is not serious.",
+      "cn": "医生说他这个病不严重。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Working {{w}}s in the factory have improved a lot.",
+      "cn": "这家工厂的劳动条件改善了很多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on condition that",
+      "text": "on condition that 引导的从句用一般现在时表将来，不用 will。",
+      "wrong": "You can go on condition that you will be back by nine.",
+      "right": "You can go on condition that you are back by nine."
+    },
+    {
+      "tip": "单复数",
+      "text": "指「状况」用单数 condition（in good condition）；指「环境、条件」多用复数 conditions。",
+      "wrong": "The workers live in a poor condition.",
+      "right": "The workers live in poor conditions."
+    },
+    {
+      "tip": "condition / state",
+      "text": "condition 偏「好坏程度、能不能用」；state 偏「此刻是什么样子」，中性。",
+      "wrong": "The car is in a poor state of repair. （可，但更常说 condition）",
+      "right": "The car is in poor condition."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["condition", "状况（好坏）；条件", "in good condition"],
+      ["state", "状态（此刻的样子）", "a state of shock"],
+      ["situation", "局势、处境（整体）", "the financial situation"],
+      ["terms", "条款（合同里的）", "the terms of the deal"],
+      ["status", "身份、状态（正式的）", "marital status"],
+      ["circumstance", "情形（周围的客观情况）", "under no circumstances"]
+    ],
+    "chant": "好坏状况 condition，此刻状态 state，整体处境 situation，合同条款 terms，正式身份 status，客观情形 circumstance。"
+  },
+  "fills": [
+    { "sentence": "The house is old but in good ___.", "answer": "condition", "hint": "名词：状况" },
+    { "sentence": "I'll lend you the book on ___ that you return it.", "answer": "condition", "hint": "名词：条件是（on condition that）" },
+    { "sentence": "Living ___s in the village are still hard.", "answer": "condition", "hint": "名词：条件（复数）" },
+    { "sentence": "He has a heart ___ and must rest.", "answer": "condition", "hint": "名词：病症" },
+    { "sentence": "The patient is in a stable ___.", "answer": "state", "hint": "名词：状态（辨析）" }
+  ],
+  "review": [
+    "复述湖边两辆车的画面",
+    "记住 on condition that 不用 will",
+    "分清 condition 单复数",
+    "说出 condition 的三个义项"
+  ],
+  "writeSample": "Two old bicycles stand on a lakeside path, one propped on its stand with the chain laid out on the ground while a man crouches running a finger along the gears, the other leaning against a tree."
+}

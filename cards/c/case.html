@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>case · 情况 · 案例 | 病例 | 案件 | 箱子</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   case —— 由 _gen/build.js 生成（theme: skin:温室里那一盆）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：温室里那一盆 —— hero:paper / font:serif / motif:lines */
+:root{
+  --paper:#F7F2E6;
+  --paper-2:#E6DCC6;
+  --cb-accent:#4C6B4A;
+  --cb-accent-soft:#DCE4D0;
+  --cb-2:#B4674A;
+  --cb-2-soft:#F0DED3;
+  --cb-3:#8A7A5C;
+  --cb-3-soft:#E8E0CE;
+  --ink:#22261F;
+  --deep:#2C3529;
+  --cb-deep:#2C3529;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:112px;
+  --word-size-sm:54px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(76,107,74,0.07) 0 1px,transparent 1px 22px),#F7F2E6;
+  --hero-ink:#22261F;
+  --hero-word:#22261F;
+  --word-shadow:#4C6B4A;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#4C6B4A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#22261F;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kcasType .42s steps(2,end) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--hero-word);}
+.word-anim .l2{animation-delay:0.11s;color:var(--cb-accent);}
+.word-anim .l3{animation-delay:0.18s;color:var(--hero-word);}
+.word-anim .l4{animation-delay:0.25s;color:var(--cb-c2);}
+.word-anim .l5{animation-delay:0.32s;color:var(--hero-word);}
+.word-anim .l6{animation-delay:0.39s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.46s;color:var(--hero-word);}
+.word-anim .l8{animation-delay:0.53s;color:var(--cb-c2);}
+.word-anim .l9{animation-delay:0.60s;color:var(--hero-word);}
+.word-anim .l10{animation-delay:0.67s;color:var(--cb-accent);}
+.word-anim .l11{animation-delay:0.74s;color:var(--hero-word);}
+.word-anim .l12{animation-delay:0.81s;color:var(--cb-c2);}
+.word-anim .l13{animation-delay:0.88s;color:var(--hero-word);}
+.word-anim .l14{animation-delay:0.95s;color:var(--cb-accent);}
+@keyframes kcasType{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="case">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--hills" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft mid" d="M0 170q70-54 150-32t124 32z"/>
+        <path class="kit-soft" d="M0 170q92-32 178-16t112 16z"/>
+        <path class="kit-soft mid" d="M900 170q-70-54-150-32t-124 32z"/>
+        <path class="kit-soft" d="M900 170q-92-32-178-16t-112 16z"/>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="case"><span class="letter l1">c</span><span class="letter l2">a</span><span class="letter l3">s</span><span class="letter l4">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /keɪs/ &nbsp;·&nbsp; 美 /keɪs/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">case &nbsp; 情况 · 案例 | 病例 | 案件 | 箱子</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">拉丁 casus（落下的事）← cadere 落下；箱义另出拉丁 capsa（盒）</span>（cadere 是「落」：事情落到你头上，就叫 casus——发生过的一桩事。后来法院里一桩一桩审，casus 成了「案件」；医生床头一例一例看，成了「病例」。至于「箱子」那个 case，是另一个词：capsa，装东西的盒子，和胶囊 capsule 同宗。一个拼写，两条来路。）&nbsp;→&nbsp; "落到头上的事 → 情况、事例 → 案件、病例 → 案例；另一条线：capsa 盒 → 箱子、匣子" → <b>情况</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">conj.</div><div class="w">in case</div><div class="p">/ɪn keɪs/</div><div class="m">以防万一（后接可能发生的事）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">case study</div><div class="p">/ˈkeɪs stʌdi/</div><div class="m">案例研究</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">case law</div><div class="p">/ˈkeɪs lɔː/</div><div class="m">判例法</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">instance</div><div class="p">/ˈɪnstəns/</div><div class="m">实例（一次具体发生）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">lawsuit</div><div class="p">/ˈlɔːsuːt/</div><div class="m">诉讼、官司</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">briefcase</div><div class="p">/ˈbriːfkeɪs/</div><div class="m">公文包</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">showcase</div><div class="p">/ˈʃəʊkeɪs/</div><div class="m">展示柜；展示</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">case</span> = 温室花店里，穿围裙的店主弯下腰，托着下巴端详一盆打蔫的植物；身后是层层木架上排开的龟背竹、虎皮兰、蕨与小金桔——满屋子长得好的，她只看这一盆。</p>
+          <p class="ic-sub">casus＝落到头上的那件事：一桩一桩，单独拎出来看</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/case.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">in that case</div><div class="meaning">那样的话、既然如此</div></div>
+        <div class="collo"><div class="pattern">a case in point</div><div class="meaning">恰当的例子</div></div>
+        <div class="collo"><div class="pattern">make a case for</div><div class="meaning">为……提出理由</div></div>
+        <div class="collo"><div class="pattern">a court case</div><div class="meaning">一桩法庭案件</div></div>
+        <div class="collo"><div class="pattern">in case of</div><div class="meaning">万一发生……时</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">In most <em class="hl">case</em>s, a short walk after dinner is enough.</p>
+          <p class="cn">多数情况下，饭后散一小会儿步就够了。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">This is a clear <em class="hl">case</em> of how small habits change a life.</p>
+          <p class="cn">这是一个清楚的例子，说明小习惯怎样改变人生。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Take an umbrella with you in <em class="hl">case</em> it rains.</p>
+          <p class="cn">带把伞吧，以防下雨。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The doctor said the <em class="hl">case</em> was not serious.</p>
+          <p class="cn">医生说这个病例不严重。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">in case / if</span>
+          in case 是「以防万一」，预防那件还没发生的事；if 是「如果」，先假设条件再谈结果。<br>
+          <span class="wrong">Take an umbrella if it rains later.</span> → <span class="right">Take an umbrella in case it rains later.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">可数</span>
+          case 表「情况、案例」时可数，泛指要用复数 cases。<br>
+          <span class="wrong">In most case, the answer is no.</span> → <span class="right">In most cases, the answer is no.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">两个 case</span>
+          「情况」的 case 和「箱子」的 case 是两条词源，意思差得远：in case 与 briefcase 里的 case 不是一回事。<br>
+          <span class="wrong">He put the papers in a case, in case he needed them. （同形不同义，别混着记）</span> → <span class="right">He put the papers in a briefcase. / Take a pen, in case you need one.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>case</td><td>情况、案例；也指箱子</td><td class="chant">in that case / a case of flu</td></tr>
+          <tr><td>instance</td><td>实例（一次具体发生）</td><td class="chant">for instance</td></tr>
+          <tr><td>example</td><td>例子（用来示范）</td><td class="chant">give an example</td></tr>
+          <tr><td>situation</td><td>局势（整体处境）</td><td class="chant">the present situation</td></tr>
+          <tr><td>lawsuit</td><td>诉讼（打官司）</td><td class="chant">file a lawsuit</td></tr>
+          <tr><td>box</td><td>盒子（普通容器）</td><td class="chant">a cardboard box</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：情况案例 case，一次发生 instance，示范例子 example，整体处境 situation，打官司 lawsuit，普通盒子 box。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">In that <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ase</span>, we should wait another week.</p>
+          <p class="fill-hint">提示：<b>名词：情况（in that case）</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">This is a typical <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ase</span> of bad planning.</p>
+          <p class="fill-hint">提示：<b>名词：案例、例子</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Bring a key, in <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ase</span> you arrive first.</p>
+          <p class="fill-hint">提示：<b>名词：以防万一（in case）</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ase</span> was brought to court last spring.</p>
+          <p class="fill-hint">提示：<b>名词：案件</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">For <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">nstance</span>, a bike costs less than a car.</p>
+          <p class="fill-hint">提示：<b>名词：实例（辨析）</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>case</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="In a plant shop a woman in an apron bends over one wilting pot, chin in hand, while rows of healthy palms and ferns stand behind her on wooden benches."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述温室里只看一盆的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>分清 case 与 instance / example</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>记住 in case 表「以防」不是「如果」</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>说出 case 的两条词源</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

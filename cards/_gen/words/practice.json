@@ -1,0 +1,116 @@
+{
+  "word": "practice",
+  "ipaUK": "ˈpræktɪs",
+  "ipaUS": "ˈpræktɪs",
+  "pos": "n.",
+  "gloss": "练习 | 惯例 · 做法 | （医生、律师的）业务、诊所",
+  "skin": {
+    "name": "手把手按那根弦",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#FBF5E7", "paper2": "#E7DCC4",
+      "accent": "#8C5A3C", "accentSoft": "#F0DFD0",
+      "c2": "#4E6B5A", "c2Soft": "#DDE7E0",
+      "c3": "#8A7742", "c3Soft": "#EDE5CE",
+      "ink": "#241F19", "deep": "#302720"
+    }
+  },
+  "root": {
+    "stem": "希腊 praktikos（实干的）← prassein（做、行动）",
+    "origin": "prassein 是「做」。希腊人把知识分成两类：光想不动的是理论，真去动手做的是 praktike。一件事反复做，手就记住了——所以 practice 既是「练习」这个动作，也是「一直这么做」的惯例，还是靠这门手艺吃饭的「业务」。",
+    "sense": "动手做 → 反复做 → 练习 → 一直这么做 → 惯例、做法 → 靠它吃饭 → 诊所、事务所"
+  },
+  "family": [
+    { "pos": "v.", "w": "practise", "p": "/ˈpræktɪs/", "m": "练习（英式动词拼写）" },
+    { "pos": "adj.", "w": "practical", "p": "/ˈpræktɪkl/", "m": "实用的；实际的" },
+    { "pos": "adv.", "w": "practically", "p": "/ˈpræktɪkli/", "m": "几乎；实际上" },
+    { "pos": "n.", "w": "practitioner", "p": "/prækˈtɪʃənə/", "m": "从业者（医生、律师）" },
+    { "pos": "adj.", "w": "impractical", "p": "/ɪmˈpræktɪkl/", "m": "不切实际的" },
+    { "pos": "n.", "w": "malpractice", "p": "/ˌmælˈpræktɪs/", "m": "渎职、医疗事故" },
+    { "pos": "n.", "w": "rehearsal", "p": "/rɪˈhɜːsl/", "m": "排练（为演出）" }
+  ],
+  "scene": {
+    "main": "屋里两个人各抱一把吉他对着坐：年长的那位伸手把年轻人的手指按到第三根弦上，年轻人低头盯着自己的左手，一遍一遍地压、放、再压——手指头记住了，才算会了",
+    "sub": "prassein＝做：手比脑子先记住",
+    "template": "practice",
+    "labels": ["一遍一遍"]
+  },
+  "collocations": [
+    { "pattern": "in practice", "meaning": "实际上、实践中" },
+    { "pattern": "put sth into practice", "meaning": "把……付诸实践" },
+    { "pattern": "practice makes perfect", "meaning": "熟能生巧" },
+    { "pattern": "out of practice", "meaning": "荒疏了、久未练习" },
+    { "pattern": "a doctor's practice", "meaning": "一家诊所" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In {{w}}, the new rule changed very little.",
+      "cn": "实际上，这条新规定几乎没有改变什么。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is one thing to know a rule, another to put it into {{w}}.",
+      "cn": "知道一条规则是一回事，把它付诸实践是另一回事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I'm out of {{w}}, so my English sounds rough.",
+      "cn": "我好久没练了，英语说得很生硬。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Daily {{w}} for twenty minutes beats a long session once a week.",
+      "cn": "每天练二十分钟，胜过一周猛练一次。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "practice / practise",
+      "text": "英式英语里名词写 practice、动词写 practise；美式英语动词也用 practice。写作时看清是名词还是动词。",
+      "wrong": "I need to practice my spelling. （英式应为 practise）",
+      "right": "I need to practise my spelling. / Practice makes perfect."
+    },
+    {
+      "tip": "不可数",
+      "text": "表「练习」时不可数，不说 a practice 或 practices；表「做法、惯例」时才可数。",
+      "wrong": "He does a practice every morning.",
+      "right": "He does some practice every morning."
+    },
+    {
+      "tip": "in practice",
+      "text": "in practice 是「实际上、实践中」，与 in theory 相对，不是「在练习中」。",
+      "wrong": "The plan looks good in practice, but fails in theory.",
+      "right": "The plan looks good in theory, but fails in practice."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["practice", "练习（反复做）；惯例", "daily practice"],
+      ["exercise", "练习（成套的习题、操）", "do the exercises"],
+      ["drill", "操练（重复到机械）", "a grammar drill"],
+      ["training", "训练（有教练、有系统）", "job training"],
+      ["rehearsal", "排练（为演出）", "a final rehearsal"],
+      ["habit", "习惯（不知不觉的）", "a bad habit"]
+    ],
+    "chant": "反复练 practice，成套习题 exercise，机械操练 drill，系统训练 training，演出排练 rehearsal，无意习惯 habit。"
+  },
+  "fills": [
+    { "sentence": "___ makes perfect, as the saying goes.", "answer": "Practice", "hint": "名词：练习" },
+    { "sentence": "The idea works well in ___ but not in theory.", "answer": "practice", "hint": "名词：实践中（in practice）" },
+    { "sentence": "We must put the plan into ___.", "answer": "practice", "hint": "名词：付诸实践" },
+    { "sentence": "I'm out of ___ after two months off.", "answer": "practice", "hint": "名词：荒疏（out of practice）" },
+    { "sentence": "She opened a small ___ near the market.", "answer": "practice", "hint": "名词：诊所、事务所" }
+  ],
+  "review": [
+    "复述手把手按弦的画面",
+    "分清 practice 与 practise",
+    "记住 in practice 的意思",
+    "说出 put into practice 的用法"
+  ],
+  "writeSample": "Two people sit facing each other with guitars; the older one guides the younger's fingers onto the third string, and the younger presses and releases it again and again."
+}

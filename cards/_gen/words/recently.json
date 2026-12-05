@@ -1,0 +1,116 @@
+{
+  "word": "recently",
+  "ipaUK": "ˈriːsntli",
+  "ipaUS": "ˈriːsntli",
+  "pos": "adv.",
+  "gloss": "最近 · 近来 | 不久前",
+  "skin": {
+    "name": "箱子还没拆完",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F8F2E4", "paper2": "#E4D8BE",
+      "accent": "#586B4A", "accentSoft": "#DEE5D4",
+      "c2": "#B47844", "c2Soft": "#F0E0CE",
+      "c3": "#5C7280", "c3Soft": "#DCE4E8",
+      "ink": "#22251C", "deep": "#2C3127"
+    }
+  },
+  "root": {
+    "stem": "拉丁 recens（新鲜的、刚出的）→ recent → recently",
+    "origin": "recens 说的是「刚弄出来的、还新鲜」——刚摘的果子、刚写好的信。时间上一「新」，就是「不久前」；所以 recent 指刚过去的那一段，recently 就是「近来」。它跟 fresh 的思路一样：新的就是近的。",
+    "sense": "还新鲜 → 时间上刚过去 → 最近的 → recently：近来、不久前"
+  },
+  "family": [
+    { "pos": "adj.", "w": "recent", "p": "/ˈriːsnt/", "m": "最近的、近来的" },
+    { "pos": "n.", "w": "recency", "p": "/ˈriːsnsi/", "m": "新近（少见）" },
+    { "pos": "adv.", "w": "lately", "p": "/ˈleɪtli/", "m": "近来（多与完成时连用）" },
+    { "pos": "adv.", "w": "currently", "p": "/ˈkʌrəntli/", "m": "目前（此刻）" },
+    { "pos": "adj.", "w": "up-to-date", "p": "/ˌʌp tə ˈdeɪt/", "m": "最新的" },
+    { "pos": "adv.", "w": "ago", "p": "/əˈɡəʊ/", "m": "（多久）以前" },
+    { "pos": "adj.", "w": "fresh", "p": "/freʃ/", "m": "新鲜的" }
+  ],
+  "scene": {
+    "main": "刚搬进来的屋子：几个纸箱还敞着口，她从其中一个里头把包着纸的花瓶捧出来，脚边一条地毯还卷着没铺；窗外路边停着一辆货车——事情就发生在这些天，还没收拾完",
+    "sub": "recens＝还新鲜的：新到还没收尾，就是「最近」",
+    "template": "recently",
+    "labels": ["还没收拾完"]
+  },
+  "collocations": [
+    { "pattern": "until recently", "meaning": "直到最近" },
+    { "pattern": "recently released", "meaning": "最近发布的" },
+    { "pattern": "as recently as", "meaning": "就在……（这么近的时候）" },
+    { "pattern": "only recently", "meaning": "直到最近才" },
+    { "pattern": "have recently done", "meaning": "最近做过" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library has {{w}} extended its opening hours.",
+      "cn": "图书馆最近延长了开放时间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Until {{w}}, few people had heard of the village.",
+      "cn": "直到最近，很少有人听说过这个村子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have {{w}} started learning the guitar.",
+      "cn": "我最近开始学吉他。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two countries reopened talks as {{w}} as last month.",
+      "cn": "两国就在上个月才重启会谈。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "时态",
+      "text": "recently 常与现在完成时或一般过去时连用；不要与表示将来的时间连用。",
+      "wrong": "Recently, he will move to Beijing.",
+      "right": "Recently, he has moved to Beijing."
+    },
+    {
+      "tip": "不与 ago 连用",
+      "text": "recently 本身已经指「近来」，不能再加 ago。",
+      "wrong": "He left recently two weeks ago.",
+      "right": "He left two weeks ago. / He left recently."
+    },
+    {
+      "tip": "位置",
+      "text": "recently 可放句首、动词前或句末；别放在动词和宾语之间。",
+      "wrong": "She bought recently a car.",
+      "right": "She recently bought a car."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["recently", "最近（刚过去的那段）", "until recently"],
+      ["lately", "近来（多与完成时）", "I haven't seen him lately."],
+      ["currently", "目前（此刻正在）", "currently working abroad"],
+      ["these days", "如今（这一阵子）", "these days, few walk"],
+      ["ago", "（多久）以前", "two years ago"],
+      ["soon", "不久之后（将来）", "see you soon"]
+    ],
+    "chant": "最近一段 recently，近来 lately，此刻正在 currently，这一阵子 these days，多久以前 ago，不久之后 soon。"
+  },
+  "fills": [
+    { "sentence": "The shop has ___ changed its manager.", "answer": "recently", "hint": "副词：最近" },
+    { "sentence": "Until ___, nobody knew the truth.", "answer": "recently", "hint": "副词：直到最近" },
+    { "sentence": "They met as ___ as last Friday.", "answer": "recently", "hint": "副词：就在（as recently as）" },
+    { "sentence": "I have ___ taken up swimming.", "answer": "recently", "hint": "副词：近来（完成时）" },
+    { "sentence": "She is ___ working in Shanghai.", "answer": "currently", "hint": "副词：目前（辨析）" }
+  ],
+  "review": [
+    "复述纸箱还没拆完的画面",
+    "记住 recently 的时态搭配",
+    "分清 recently 与 currently",
+    "说出 as recently as 的意思"
+  ],
+  "writeSample": "In a flat just moved into, boxes stand open, a wrapped vase comes out of one, and a rug lies still rolled on the floor, with a van parked outside the window."
+}

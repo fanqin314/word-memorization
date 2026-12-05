@@ -1,0 +1,116 @@
+{
+  "word": "acquire",
+  "ipaUK": "əˈkwaɪə",
+  "ipaUS": "əˈkwaɪər",
+  "pos": "v.",
+  "gloss": "获得 · 取得 | 学到 | 收购",
+  "skin": {
+    "name": "两个人抬一张桌子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F9F3E5", "paper2": "#E5D8BD",
+      "accent": "#47603F", "accentSoft": "#DDE5D6",
+      "c2": "#AE6A3D", "c2Soft": "#F0DECC",
+      "c3": "#5D7280", "c3Soft": "#DBE4E9",
+      "ink": "#20251C", "deep": "#2A3226"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ad-（向）+ quaerere（寻求）→ acquirere「求到手」",
+    "origin": "quaerere 是「找、求」：require 是「一再地要」，inquire 是「往里问」，acquire 是「朝着它求，直到拿到」——重点在那个「到手」的结果。东西可以 acquire，本事也可以：一门手艺求到手里，就长在身上了。",
+    "sense": "求得 → 拿到手 → 获得（东西、权利）→ 学到（技能、习惯）→ 买下、收购（公司）"
+  },
+  "family": [
+    { "pos": "n.", "w": "acquisition", "p": "/ˌækwɪˈzɪʃn/", "m": "获得；收购" },
+    { "pos": "adj.", "w": "acquired", "p": "/əˈkwaɪəd/", "m": "后天获得的（acquired taste 慢慢爱上的口味）" },
+    { "pos": "adj.", "w": "acquisitive", "p": "/əˈkwɪzətɪv/", "m": "贪求的（爱占有的）" },
+    { "pos": "v.", "w": "require", "p": "/rɪˈkwaɪə/", "m": "需要、要求（同根 quaerere）" },
+    { "pos": "v.", "w": "inquire", "p": "/ɪnˈkwaɪə/", "m": "询问、查问" },
+    { "pos": "v.", "w": "obtain", "p": "/əbˈteɪn/", "m": "获得（正式，靠努力）" },
+    { "pos": "n.", "w": "purchase", "p": "/ˈpɜːtʃəs/", "m": "购买（正式）" }
+  ],
+  "scene": {
+    "main": "门口，一位老先生和年轻女人一左一右抬着一张圆木桌往里挪，桌子侧着过门框，两人都低着头找角度；门里是新刷的墙和一屋子还没摆好的东西——这张桌子，从此是这家的了",
+    "sub": "acquirere＝朝着它求，直到拿到手里",
+    "template": "acquire",
+    "labels": ["从此是这家的"]
+  },
+  "collocations": [
+    { "pattern": "acquire knowledge", "meaning": "获取知识" },
+    { "pattern": "acquire a skill", "meaning": "学到一门技能" },
+    { "pattern": "acquire a company", "meaning": "收购一家公司" },
+    { "pattern": "an acquired taste", "meaning": "慢慢才爱上的口味" },
+    { "pattern": "acquire a habit", "meaning": "养成一个习惯" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children {{w}} language faster than adults do.",
+      "cn": "孩子习得语言比成年人快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading widely helps us {{w}} knowledge beyond the classroom.",
+      "cn": "广泛阅读帮我们获得课堂以外的知识。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The group {{w}}d three small firms last year.",
+      "cn": "这家集团去年收购了三家小公司。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Coffee is an {{w}}d taste for most children.",
+      "cn": "对多数孩子来说，咖啡是慢慢才接受的味道。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "及物",
+      "text": "acquire 直接跟宾语，不加 for。",
+      "wrong": "He acquired for a new house.",
+      "right": "He acquired a new house."
+    },
+    {
+      "tip": "acquire / require",
+      "text": "acquire 是「得到」，require 是「需要」；两个词只差一个字母，别写反。",
+      "wrong": "The job acquires a driving licence.",
+      "right": "The job requires a driving licence."
+    },
+    {
+      "tip": "acquire / get",
+      "text": "acquire 正式，多用于知识、技能、公司、名声；日常「拿到」用 get。",
+      "wrong": "I acquired a cup of coffee on the way.",
+      "right": "I got a cup of coffee on the way."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["acquire", "获得（正式；也指习得）", "acquire a skill"],
+      ["obtain", "取得（靠努力、办手续）", "obtain a visa"],
+      ["gain", "赢得（逐渐增加）", "gain experience"],
+      ["get", "拿到（最日常）", "get a ticket"],
+      ["purchase", "购买（正式、书面）", "purchase equipment"],
+      ["earn", "挣得（靠劳动）", "earn a living"]
+    ],
+    "chant": "正式获得 acquire，办到 obtain，渐渐赢得 gain，日常拿到 get，书面购买 purchase，劳动挣得 earn。"
+  },
+  "fills": [
+    { "sentence": "She ___d a good command of English in two years.", "answer": "acquire", "hint": "动词：习得（注意 -d）" },
+    { "sentence": "The firm ___d its main rival last spring.", "answer": "acquire", "hint": "动词：收购" },
+    { "sentence": "We ___ knowledge by asking questions.", "answer": "acquire", "hint": "动词：获取" },
+    { "sentence": "Olives are an ___d taste for many people.", "answer": "acquire", "hint": "形容词：慢慢爱上的（acquired taste）" },
+    { "sentence": "You must ___ a permit before building.", "answer": "obtain", "hint": "动词：取得（辨析）" }
+  ],
+  "review": [
+    "复述两人抬桌进门的画面",
+    "分清 acquire 与 require",
+    "记住 acquire 不用 for",
+    "说出 an acquired taste 的意思"
+  ],
+  "writeSample": "At a doorway an old man and a young woman carry a round wooden table in sideways, both heads down to find the angle, a freshly painted room and unpacked boxes behind them."
+}

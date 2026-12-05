@@ -1,0 +1,116 @@
+{
+  "word": "role",
+  "ipaUK": "rəʊl",
+  "ipaUS": "roʊl",
+  "pos": "n.",
+  "gloss": "角色 | 作用 · 职责 | 职位",
+  "skin": {
+    "name": "一人守着一口锅",
+    "hero": "split",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F8F3E6", "paper2": "#E4DAC2",
+      "accent": "#8E4A32", "accentSoft": "#F0DBCE",
+      "c2": "#3E5D6B", "c2Soft": "#DCE6E9",
+      "c3": "#9A7B42", "c3Soft": "#EFE4CB",
+      "ink": "#23201B", "deep": "#2C2620"
+    }
+  },
+  "root": {
+    "stem": "法语 rôle ← 古法语 rolle（纸卷）← 拉丁 rotulus（小卷）← rota（轮）",
+    "origin": "中世纪演戏，台上的人背不下来全部台词，就只抄自己那几段在一张小纸卷上——那张卷子叫 rolle。谁手里拿哪一卷，谁就演哪个人。papel、roll、rôle 都是「卷」这个词的后代。手里那卷台词，慢慢就成了「角色」，再引申成一个人该担的「职责」。",
+    "sense": "演员手里的台词卷 → 角色 → 一个人在事情里担的位置、作用、职责"
+  },
+  "family": [
+    { "pos": "n.", "w": "role model", "p": "/ˈrəʊl mɒdl/", "m": "榜样" },
+    { "pos": "n.", "w": "role play", "p": "/ˈrəʊl pleɪ/", "m": "角色扮演" },
+    { "pos": "n.", "w": "part", "p": "/pɑːt/", "m": "（戏里的）角色；部分" },
+    { "pos": "n.", "w": "character", "p": "/ˈkærəktə/", "m": "（故事里的）人物" },
+    { "pos": "v.", "w": "roll", "p": "/rəʊl/", "m": "卷；滚动（同源，只是拼写不同）" },
+    { "pos": "n.", "w": "function", "p": "/ˈfʌŋkʃn/", "m": "职能、功能" },
+    { "pos": "n.", "w": "duty", "p": "/ˈdjuːti/", "m": "本分、职责" }
+  ],
+  "scene": {
+    "main": "小馆子里正忙着：一个侍者端着盘子在桌间穿行，灶台后厨师低头翻锅，柜台边的人收钱记账，客人围着桌子等——一间屋子，每人守着一个位置，各干一段",
+    "sub": "rolle＝写着台词的纸卷：拿着哪一卷，就演哪一段",
+    "template": "role",
+    "labels": ["各守一个位置"]
+  },
+  "collocations": [
+    { "pattern": "play a role in", "meaning": "在……中起作用" },
+    { "pattern": "play the role of", "meaning": "扮演……的角色" },
+    { "pattern": "a leading role", "meaning": "主要角色、主导作用" },
+    { "pattern": "take on a role", "meaning": "承担一个角色" },
+    { "pattern": "the role of", "meaning": "……的作用" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Parents play a key {{w}} in shaping a child's habits.",
+      "cn": "父母在塑造孩子习惯上起关键作用。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Technology should play the {{w}} of a tool, not a master.",
+      "cn": "技术应当扮演工具的角色，而不是主人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She took on a new {{w}} in the sales team.",
+      "cn": "她在销售团队里承担了一个新角色。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The teacher's {{w}} is to guide, not to decide for us.",
+      "cn": "老师的作用是引导，而不是替我们做决定。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词",
+      "text": "「在……中起作用」是 play a role in，不用 on 或 at。",
+      "wrong": "Exercise plays an important role on health.",
+      "right": "Exercise plays an important role in health."
+    },
+    {
+      "tip": "role / roll",
+      "text": "role 是「角色」；roll 是「卷、滚动、名单」。读音一样，拼写和意思完全不同。",
+      "wrong": "She plays an important roll in the team.",
+      "right": "She plays an important role in the team."
+    },
+    {
+      "tip": "可数",
+      "text": "role 可数，泛指要用 roles；说「起作用」要带 a。",
+      "wrong": "He plays important role in this project.",
+      "right": "He plays an important role in this project."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["role", "角色；所起的作用", "play a role in"],
+      ["part", "（戏里的）角色；部分", "a small part in a play"],
+      ["character", "（作品中虚构的）人物", "the main character"],
+      ["position", "职位（单位里的）", "apply for a position"],
+      ["function", "职能（按设计该干的）", "the function of the liver"],
+      ["duty", "本分、当值该做的", "on duty"]
+    ],
+    "chant": "所起作用 role，戏里一份 part，虚构人物 character，单位职位 position，设计职能 function，当值本分 duty。"
+  },
+  "fills": [
+    { "sentence": "She plays an important ___ in the team.", "answer": "role", "hint": "名词：作用（play a role in）" },
+    { "sentence": "He took on the ___ of team leader.", "answer": "role", "hint": "名词：角色（the role of）" },
+    { "sentence": "Teachers are ___ models for many children.", "answer": "role", "hint": "名词：榜样（role model）" },
+    { "sentence": "The main ___ in the novel is a young doctor.", "answer": "character", "hint": "名词：人物（辨析）" },
+    { "sentence": "She applied for a ___ in the finance office.", "answer": "position", "hint": "名词：职位（辨析）" }
+  ],
+  "review": [
+    "复述小馆子里各守一位的画面",
+    "记住 play a role in 的介词",
+    "分清 role 与 roll 的拼写",
+    "用 role model 说一句"
+  ],
+  "writeSample": "In a small restaurant a waiter threads between tables with a tray, the cook bends over a wok, someone at the counter counts money, and guests wait at their table—one room, one post each."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "stock",
+  "ipaUK": "stɒk",
+  "ipaUS": "stɑːk",
+  "pos": "n.",
+  "gloss": "库存 · 存货 | 股票 | 高汤 | v. 储备、备货",
+  "skin": {
+    "name": "门后那一屋子货",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F8F2E3", "paper2": "#E4D7BD",
+      "accent": "#3F5D52", "accentSoft": "#D9E6DF",
+      "c2": "#B0753C", "c2Soft": "#F0DFCB",
+      "c3": "#7C6A4C", "c3Soft": "#EAE1CD",
+      "ink": "#1E2420", "deep": "#272F2A"
+    }
+  },
+  "root": {
+    "stem": "古英语 stocc（树干、木桩）→ 存货、本钱",
+    "origin": "stocc 原本是一根削平的木头、一根桩子。中世纪做买卖，货就堆在屋子后头的一根根木架、木桩上——「桩上那些东西」就是 stock。再往前一步：一家店的本钱、一个人攒下的家底，也叫 stock。后来公司把本钱切成一份一份卖，那份「家底」就是股票。高汤叫 stock，是因为它是一锅汤的「底子」。",
+    "sense": "木桩 → 堆在桩上的货 → 存货、库存 → 家底、本钱 → 股票 → 一锅的底子 → 高汤；动词：备货"
+  },
+  "family": [
+    { "pos": "n.", "w": "stock market", "p": "/ˈstɒk mɑːkɪt/", "m": "股票市场" },
+    { "pos": "v.", "w": "stock up", "p": "/stɒk ʌp/", "m": "囤货、备足" },
+    { "pos": "n.", "w": "stockpile", "p": "/ˈstɒkpaɪl/", "m": "储备物资" },
+    { "pos": "n.", "w": "livestock", "p": "/ˈlaɪvstɒk/", "m": "家畜" },
+    { "pos": "n.", "w": "stockholder", "p": "/ˈstɒkhəʊldə/", "m": "股东" },
+    { "pos": "n.", "w": "inventory", "p": "/ˈɪnvəntri/", "m": "库存清单" },
+    { "pos": "n.", "w": "share", "p": "/ʃeə/", "m": "股份（一份）" }
+  ],
+  "scene": {
+    "main": "储藏室的门被推开：一排排木架上码着瓶瓶罐罐、布袋、纸箱，连通道都摆满；穿围裙的女人扶着门框往里看，一只猫从通道深处走过来——这一屋子都是备着还没卖出去的",
+    "sub": "stocc＝木桩：货就堆在桩上，桩上就是存货",
+    "template": "stock",
+    "labels": ["还没卖出去的"]
+  },
+  "collocations": [
+    { "pattern": "in stock", "meaning": "有现货" },
+    { "pattern": "out of stock", "meaning": "缺货" },
+    { "pattern": "stock up on", "meaning": "囤积、备足" },
+    { "pattern": "the stock market", "meaning": "股市" },
+    { "pattern": "take stock of", "meaning": "盘点；评估" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The book is out of {{w}}, but we can order it.",
+      "cn": "这本书缺货，不过我们可以订。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Families should {{w}} up on water before a storm.",
+      "cn": "暴风雨来临前，家里该备足饮用水。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} market fell sharply on Monday.",
+      "cn": "股市周一大幅下跌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "At the end of the year, the manager took {{w}} of the shelves.",
+      "cn": "年底，经理盘点了货架。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stock / share",
+      "text": "美式说 stock 指股票、股份；英式更常说 share。别在同一句里混用两种体系。",
+      "wrong": "He bought ten stocks of the company. （混用）",
+      "right": "He bought ten shares of the company. / He bought stock in the company."
+    },
+    {
+      "tip": "in stock",
+      "text": "短语里不加冠词：in stock / out of stock。",
+      "wrong": "The item is in the stock.",
+      "right": "The item is in stock."
+    },
+    {
+      "tip": "可数 / 不可数",
+      "text": "泛指「存货」不可数；指「一批一批的储备」时可数，用 stocks of。",
+      "wrong": "We have a good stock of them. （可，但泛指写 stock）",
+      "right": "We keep a large stock of rice. / stocks of grain"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["stock", "存货；股票（美）；高汤", "in stock"],
+      ["share", "股份（一份）", "buy shares"],
+      ["inventory", "库存清单（清点用）", "take inventory"],
+      ["supply", "供应（可供的量）", "water supply"],
+      ["reserve", "储备（留着备用的）", "oil reserves"],
+      ["goods", "货物（商品）", "deliver the goods"]
+    ],
+    "chant": "存货股票 stock，一份股份 share，清点清单 inventory，可供之量 supply，留着备用 reserve，商品货物 goods。"
+  },
+  "fills": [
+    { "sentence": "That size is currently out of ___.", "answer": "stock", "hint": "名词：缺货（out of stock）" },
+    { "sentence": "We ___ed up on rice before the holiday.", "answer": "stock", "hint": "动词：囤货（stock up on）" },
+    { "sentence": "He put half his savings into the ___ market.", "answer": "stock", "hint": "名词：股市" },
+    { "sentence": "The shop keeps a large ___ of batteries.", "answer": "stock", "hint": "名词：存货" },
+    { "sentence": "She bought a few ___s in the railway company.", "answer": "share", "hint": "名词：股份（辨析）" }
+  ],
+  "review": [
+    "复述推开储藏室门的画面",
+    "记住 in stock / out of stock",
+    "分清 stock 与 share",
+    "说出 stock 的四条义项"
+  ],
+  "writeSample": "A storeroom door swings open onto shelves packed with jars, sacks and cartons, the aisle itself crowded, a woman in an apron holding the frame while a cat walks out of the depth."
+}

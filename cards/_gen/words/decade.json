@@ -1,0 +1,116 @@
+{
+  "word": "decade",
+  "ipaUK": "ˈdekeɪd",
+  "ipaUS": "ˈdekeɪd",
+  "pos": "n.",
+  "gloss": "十年 | 十年期",
+  "skin": {
+    "name": "树下读了十年报",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F7F1E0", "paper2": "#E3D5B9",
+      "accent": "#4E6644", "accentSoft": "#DDE6D6",
+      "c2": "#A9702F", "c2Soft": "#EFE0C9",
+      "c3": "#5F7482", "c3Soft": "#DCE5E9",
+      "ink": "#1F241B", "deep": "#2A3125"
+    }
+  },
+  "root": {
+    "stem": "希腊 deka（十）→ dekas（十的一组）→ 法语 décade → decade",
+    "origin": "deka 是「十」：decimal（十进制）、decathlon（十项全能）、decagon（十边形）都从这里来。deca 加一个「一组」的词尾，就是「十个凑成的一整组」；放到时间上，十个年头凑成的一组，就是十年。",
+    "sense": "十 → 十的一组 → 十个年头 → 十年"
+  },
+  "family": [
+    { "pos": "adj.", "w": "decade-long", "p": "/ˈdekeɪd lɒŋ/", "m": "长达十年的" },
+    { "pos": "adj.", "w": "decimal", "p": "/ˈdesɪml/", "m": "十进制的" },
+    { "pos": "n.", "w": "decathlon", "p": "/dɪˈkæθlɒn/", "m": "十项全能" },
+    { "pos": "n.", "w": "decagon", "p": "/ˈdekəɡən/", "m": "十边形" },
+    { "pos": "n.", "w": "century", "p": "/ˈsentʃəri/", "m": "百年（对比）" },
+    { "pos": "n.", "w": "era", "p": "/ˈɪərə/", "m": "时代（按特征划分）" },
+    { "pos": "n.", "w": "period", "p": "/ˈpɪəriəd/", "m": "时期（可长可短）" }
+  ],
+  "scene": {
+    "main": "湖边一棵老树，树干粗得要两人合抱；少年靠着树身站着，手里一张报纸摊开，身后是水面与远山——同一棵树，看过一茬又一茬人，十年对它只是一段树皮",
+    "sub": "deka＝十：十个年头凑成一组，就是一段",
+    "template": "decade",
+    "labels": ["十个年头一组"]
+  },
+  "collocations": [
+    { "pattern": "over the past decade", "meaning": "在过去十年里" },
+    { "pattern": "for decades", "meaning": "几十年来" },
+    { "pattern": "a decade of", "meaning": "十年的……" },
+    { "pattern": "in the last decade", "meaning": "在最近十年" },
+    { "pattern": "a decade-long study", "meaning": "一项长达十年的研究" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Over the past {{w}}, the city's population has doubled.",
+      "cn": "过去十年里，这座城市的人口翻了一倍。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It took nearly a {{w}} to rebuild the bridge.",
+      "cn": "重建这座桥花了将近十年。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has worked in the same lab for two {{w}}s.",
+      "cn": "她在同一个实验室干了二十年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}-long study followed 500 children.",
+      "cn": "这项历时十年的研究跟踪了五百个孩子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数",
+      "text": "decade 可数，说「二十年」要写 two decades，不能写 two decade。",
+      "wrong": "He worked there for two decade.",
+      "right": "He worked there for two decades."
+    },
+    {
+      "tip": "十年＝a decade",
+      "text": "a decade 就是十年，不必再说 a decade of ten years。",
+      "wrong": "The project lasted a decade of ten years.",
+      "right": "The project lasted a decade. / The project lasted ten years."
+    },
+    {
+      "tip": "介词",
+      "text": "「在过去十年里」用 over / in the past decade；decade 前不加 the 时表示「一个十年」。",
+      "wrong": "During past decade, prices rose.",
+      "right": "During the past decade, prices rose."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["decade", "十年", "the past decade"],
+      ["century", "一百年", "the 20th century"],
+      ["millennium", "一千年", "the third millennium"],
+      ["score", "二十年（古旧用法）", "three score years"],
+      ["era", "时代（按特征划分）", "the digital era"],
+      ["period", "时期（可长可短）", "a quiet period"]
+    ],
+    "chant": "十年 decade，百年 century，千年 millennium，二十年 score，特征时代 era，长短时期 period。"
+  },
+  "fills": [
+    { "sentence": "Over the past ___, wages barely moved.", "answer": "decade", "hint": "名词：十年" },
+    { "sentence": "The two firms have competed for two ___.", "answer": "decade", "hint": "名词：十年（复数）" },
+    { "sentence": "It was a ___ of rapid growth.", "answer": "decade", "hint": "名词：十年的……" },
+    { "sentence": "A ___-long survey ended last year.", "answer": "decade", "hint": "名词：长达十年（decade-long）" },
+    { "sentence": "The building is over a ___ old.", "answer": "century", "hint": "名词：一百年（辨析）" }
+  ],
+  "review": [
+    "复述老树与读报少年的画面",
+    "记住 two decades 的复数",
+    "分清 decade / century / era",
+    "说出 deka 的含义"
+  ],
+  "writeSample": "By a lake an old tree stands with a trunk two people wide, a boy leaning against it with an open newspaper, water and hills behind him."
+}

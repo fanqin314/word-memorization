@@ -1,0 +1,116 @@
+{
+  "word": "position",
+  "ipaUK": "pəˈzɪʃn",
+  "ipaUS": "pəˈzɪʃn",
+  "pos": "n.",
+  "gloss": "位置 | 职位 | 立场 | v. 安置、放置",
+  "skin": {
+    "name": "台灯往哪儿摆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#FAF5E9", "paper2": "#E7DCC3",
+      "accent": "#5B6E8C", "accentSoft": "#DFE4EC",
+      "c2": "#C08A4A", "c2Soft": "#F2E4CF",
+      "c3": "#7E6C58", "c3Soft": "#EAE1D1",
+      "ink": "#24241F", "deep": "#2E2E28"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ponere（放）+ 词尾 -tio → positio 放置、放下的地方",
+    "origin": "ponere 是「放」。compose 是「放到一起」，deposit 是「放下去」，position 就是「放好的那个点」——灯摆在几上、人坐在哪里、公司在行业里排第几、对一件事站哪一边。都是「放」的位置，只是放的东西不同。",
+    "sense": "放下的地方 → 位置 → 人所处的位置 → 职位 → 对事所站的位置 → 立场"
+  },
+  "family": [
+    { "pos": "n.", "w": "positional", "p": "/pəˈzɪʃənl/", "m": "位置的、方位上的" },
+    { "pos": "v.", "w": "reposition", "p": "/ˌriːpəˈzɪʃn/", "m": "重新摆放" },
+    { "pos": "n.", "w": "composition", "p": "/ˌkɒmpəˈzɪʃn/", "m": "组成；作文（同根 ponere）" },
+    { "pos": "n.", "w": "deposit", "p": "/dɪˈpɒzɪt/", "m": "存款；押金" },
+    { "pos": "n.", "w": "location", "p": "/ləʊˈkeɪʃn/", "m": "地点（地理上的）" },
+    { "pos": "n.", "w": "post", "p": "/pəʊst/", "m": "岗位、职位" },
+    { "pos": "n.", "w": "stance", "p": "/stæns/", "m": "立场、态度" }
+  ],
+  "scene": {
+    "main": "客厅里，她两手捧着台灯，先搁在沙发旁的边几上，退后半步眯眼比了比，又端起来往窗边挪——同一盏灯，摆哪儿，屋子的重心就跟着挪到哪儿",
+    "sub": "positio＝放好的那个点：灯放哪儿，哪儿就是重心",
+    "template": "position",
+    "labels": ["摆哪儿都有讲究"]
+  },
+  "collocations": [
+    { "pattern": "in position", "meaning": "在应有位置上、就位" },
+    { "pattern": "out of position", "meaning": "位置不对" },
+    { "pattern": "a key position", "meaning": "关键职位" },
+    { "pattern": "in a position to do", "meaning": "有条件做某事" },
+    { "pattern": "the position of", "meaning": "……的位置" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The camera was fixed in {{w}} before the race began.",
+      "cn": "比赛开始前，摄像机已固定到位。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Few students are in a {{w}} to pay such high fees.",
+      "cn": "很少有学生有能力付这么高的费用。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She applied for a {{w}} in the sales department.",
+      "cn": "她申请了销售部的一个职位。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company has strengthened its {{w}} in the market.",
+      "cn": "这家公司巩固了自己在市场中的地位。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in a position to",
+      "text": "in a position to do 不是「在位置上做」，是「有条件、有能力做」。",
+      "wrong": "I am in a position to the door.",
+      "right": "I am not in a position to help you now."
+    },
+    {
+      "tip": "可数",
+      "text": "表「职位、位置」时可数；说「一个职位」要带 a。",
+      "wrong": "He holds important position in the firm.",
+      "right": "He holds an important position in the firm."
+    },
+    {
+      "tip": "position / location",
+      "text": "position 侧重「相对于别的东西在哪儿、摆得对不对」；location 侧重「地点本身（地址、场地）」。",
+      "wrong": "The location of the chair should be closer to the window. （说摆放）",
+      "right": "The position of the chair should be closer to the window."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["position", "相对位置；职位；立场", "in position / a key position"],
+      ["location", "地点（地址、场地）", "a good location for the shop"],
+      ["place", "地方（最泛）", "a quiet place to read"],
+      ["post", "岗位（派任的）", "take up a post abroad"],
+      ["stance", "立场、姿态", "a firm stance on"],
+      ["situation", "处境（整体）", "the present situation"]
+    ],
+    "chant": "相对位置 position，地点场地 location，泛称地方 place，派任岗位 post，立场姿态 stance，整体处境 situation。"
+  },
+  "fills": [
+    { "sentence": "The lamp is now in ___ beside the sofa.", "answer": "position", "hint": "名词：位置（in position）" },
+    { "sentence": "He applied for a ___ as a lab assistant.", "answer": "position", "hint": "名词：职位" },
+    { "sentence": "I'm not in a ___ to lend you money.", "answer": "position", "hint": "名词：有条件（in a position to）" },
+    { "sentence": "The chair is out of ___; move it left.", "answer": "position", "hint": "名词：位置不对" },
+    { "sentence": "The shop sits in a good ___, near the station.", "answer": "location", "hint": "名词：地点（辨析）" }
+  ],
+  "review": [
+    "复述端灯比位置的画面",
+    "记住 in a position to 的含义",
+    "分清 position 与 location",
+    "说出 position 的三个义项"
+  ],
+  "writeSample": "In a living room she carries a lamp to the side table, steps back with narrowed eyes, then lifts it toward the window—where the lamp stands, the room's weight shifts with it."
+}

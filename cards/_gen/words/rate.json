@@ -1,0 +1,116 @@
+{
+  "word": "rate",
+  "ipaUK": "reɪt",
+  "ipaUS": "reɪt",
+  "pos": "n.",
+  "gloss": "比率 · 速率 | 价格、费率 | v. 评价、评级",
+  "skin": {
+    "name": "两只碗，一边满一边空",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F7F1E4", "paper2": "#E3D6BC",
+      "accent": "#3F6270", "accentSoft": "#D9E5E7",
+      "c2": "#B07A33", "c2Soft": "#F0E2CC",
+      "c3": "#7B6650", "c3Soft": "#E8E0D0",
+      "ink": "#1F2624", "deep": "#2A3334"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ratus（算定的）← reri（计算、判断）",
+    "origin": "reri 是「算、估、判断」。算定下来的那个数，就是 ratus——按比例定好的量：一小时流多少水、一笔钱收多少利、一件事值几分。所以 rate 既是「比率、速率」，也是「价格、费率」，动词还是「给……打分」。",
+    "sense": "算定的量 → 比率、速率 → 单价、费率 → 评定、评级"
+  },
+  "family": [
+    { "pos": "n.", "w": "rating", "p": "/ˈreɪtɪŋ/", "m": "评分、评级" },
+    { "pos": "n.", "w": "ratio", "p": "/ˈreɪʃiəʊ/", "m": "比例（两数相比）" },
+    { "pos": "v.", "w": "overrate", "p": "/ˌəʊvəˈreɪt/", "m": "高估" },
+    { "pos": "v.", "w": "underrate", "p": "/ˌʌndəˈreɪt/", "m": "低估" },
+    { "pos": "n.", "w": "birth rate", "p": "/ˈbɜːθ reɪt/", "m": "出生率" },
+    { "pos": "n.", "w": "exchange rate", "p": "/ɪksˈtʃeɪndʒ reɪt/", "m": "汇率" },
+    { "pos": "adv.", "w": "at any rate", "p": "/ət ˈeni reɪt/", "m": "无论如何、反正" }
+  ],
+  "scene": {
+    "main": "墙上一并排两个铜水龙头：左边那个开得大大的，水柱直冲进碗里，碗已经满了还在往外溢；右边那个只一滴一滴地落，碗底才刚积起一层——同样的时间，两只碗里的水差得远",
+    "sub": "ratus＝算定的量：同样的时间，各流了多少",
+    "template": "rate",
+    "labels": ["同样的时间"]
+  },
+  "collocations": [
+    { "pattern": "at a rate of", "meaning": "以……的速度" },
+    { "pattern": "at any rate", "meaning": "无论如何" },
+    { "pattern": "the rate of", "meaning": "……的比率" },
+    { "pattern": "rate sb/sth as", "meaning": "把……评为" },
+    { "pattern": "interest rates", "meaning": "利率" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The unemployment {{w}} fell to its lowest level in five years.",
+      "cn": "失业率降到了五年来的最低点。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "At any {{w}}, we should try our best before giving up.",
+      "cn": "无论如何，放弃之前我们都该尽力一试。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The hotel charges a fixed {{w}} per night.",
+      "cn": "这家旅馆每晚收固定费用。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Water flows out at a {{w}} of two litres a minute.",
+      "cn": "水以每分钟两升的速度流出。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rate / ratio",
+      "text": "rate 是「一段时间里发生的量」，常带 per；ratio 是「两个数相比」，写作 3:1。",
+      "wrong": "The ratio of accidents rose last year.",
+      "right": "The rate of accidents rose last year."
+    },
+    {
+      "tip": "at any rate",
+      "text": "at any rate 不是「以任何速率」，是「无论如何、反正」。",
+      "wrong": "The pump works at any rate. （想说「任何速度」）",
+      "right": "At any rate, the pump works. （无论如何，泵是好的）"
+    },
+    {
+      "tip": "动词搭配",
+      "text": "rate 作动词是「评为、看作」，后接 as 或直接跟名词，不加 to be。",
+      "wrong": "Critics rated the film to be excellent.",
+      "right": "Critics rated the film as excellent."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["rate", "一段时间里的发生量；费率", "birth rate / at a rate of"],
+      ["ratio", "两数相比的比例", "a ratio of 3 to 1"],
+      ["speed", "速度（走得快慢）", "at high speed"],
+      ["pace", "步速、节奏", "a slow pace"],
+      ["percentage", "百分比", "a high percentage"],
+      ["fare", "车费、票价", "bus fare"]
+    ],
+    "chant": "发生量 rate，两数比 ratio，快慢 speed，节奏 pace，百分比 percentage，票价 fare。"
+  },
+  "fills": [
+    { "sentence": "The birth ___ has fallen for ten years.", "answer": "rate", "hint": "名词：率（birth rate）" },
+    { "sentence": "Water came out at a ___ of one litre a minute.", "answer": "rate", "hint": "名词：速率（at a rate of）" },
+    { "sentence": "At any ___, we must finish by Friday.", "answer": "rate", "hint": "名词：无论如何（at any rate）" },
+    { "sentence": "Critics ___d the play as a success.", "answer": "rate", "hint": "动词：评为（rate as）" },
+    { "sentence": "The ___ of boys to girls is about 1 to 1.", "answer": "ratio", "hint": "名词：比例（辨析）" }
+  ],
+  "review": [
+    "复述两只碗一满一空的画面",
+    "分清 rate 与 ratio",
+    "记住 at any rate 的意思",
+    "说出 rate 作动词的搭配"
+  ],
+  "writeSample": "Two brass taps side by side: the left one pours a full stream into a bowl already brimming over, the right one only drips into a nearly empty bowl."
+}

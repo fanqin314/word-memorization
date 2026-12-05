@@ -1,0 +1,116 @@
+{
+  "word": "case",
+  "ipaUK": "keɪs",
+  "ipaUS": "keɪs",
+  "pos": "n.",
+  "gloss": "情况 · 案例 | 病例 | 案件 | 箱子",
+  "skin": {
+    "name": "温室里那一盆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F7F2E6", "paper2": "#E6DCC6",
+      "accent": "#4C6B4A", "accentSoft": "#DCE4D0",
+      "c2": "#B4674A", "c2Soft": "#F0DED3",
+      "c3": "#8A7A5C", "c3Soft": "#E8E0CE",
+      "ink": "#22261F", "deep": "#2C3529"
+    }
+  },
+  "root": {
+    "stem": "拉丁 casus（落下的事）← cadere 落下；箱义另出拉丁 capsa（盒）",
+    "origin": "cadere 是「落」：事情落到你头上，就叫 casus——发生过的一桩事。后来法院里一桩一桩审，casus 成了「案件」；医生床头一例一例看，成了「病例」。至于「箱子」那个 case，是另一个词：capsa，装东西的盒子，和胶囊 capsule 同宗。一个拼写，两条来路。",
+    "sense": "落到头上的事 → 情况、事例 → 案件、病例 → 案例；另一条线：capsa 盒 → 箱子、匣子"
+  },
+  "family": [
+    { "pos": "conj.", "w": "in case", "p": "/ɪn keɪs/", "m": "以防万一（后接可能发生的事）" },
+    { "pos": "n.", "w": "case study", "p": "/ˈkeɪs stʌdi/", "m": "案例研究" },
+    { "pos": "n.", "w": "case law", "p": "/ˈkeɪs lɔː/", "m": "判例法" },
+    { "pos": "n.", "w": "instance", "p": "/ˈɪnstəns/", "m": "实例（一次具体发生）" },
+    { "pos": "n.", "w": "lawsuit", "p": "/ˈlɔːsuːt/", "m": "诉讼、官司" },
+    { "pos": "n.", "w": "briefcase", "p": "/ˈbriːfkeɪs/", "m": "公文包" },
+    { "pos": "n.", "w": "showcase", "p": "/ˈʃəʊkeɪs/", "m": "展示柜；展示" }
+  ],
+  "scene": {
+    "main": "温室花店里，穿围裙的店主弯下腰，托着下巴端详一盆打蔫的植物；身后是层层木架上排开的龟背竹、虎皮兰、蕨与小金桔——满屋子长得好的，她只看这一盆",
+    "sub": "casus＝落到头上的那件事：一桩一桩，单独拎出来看",
+    "template": "case",
+    "labels": ["只看这一盆"]
+  },
+  "collocations": [
+    { "pattern": "in that case", "meaning": "那样的话、既然如此" },
+    { "pattern": "a case in point", "meaning": "恰当的例子" },
+    { "pattern": "make a case for", "meaning": "为……提出理由" },
+    { "pattern": "a court case", "meaning": "一桩法庭案件" },
+    { "pattern": "in case of", "meaning": "万一发生……时" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In most {{w}}s, a short walk after dinner is enough.",
+      "cn": "多数情况下，饭后散一小会儿步就够了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a clear {{w}} of how small habits change a life.",
+      "cn": "这是一个清楚的例子，说明小习惯怎样改变人生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take an umbrella with you in {{w}} it rains.",
+      "cn": "带把伞吧，以防下雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor said the {{w}} was not serious.",
+      "cn": "医生说这个病例不严重。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in case / if",
+      "text": "in case 是「以防万一」，预防那件还没发生的事；if 是「如果」，先假设条件再谈结果。",
+      "wrong": "Take an umbrella if it rains later.",
+      "right": "Take an umbrella in case it rains later."
+    },
+    {
+      "tip": "可数",
+      "text": "case 表「情况、案例」时可数，泛指要用复数 cases。",
+      "wrong": "In most case, the answer is no.",
+      "right": "In most cases, the answer is no."
+    },
+    {
+      "tip": "两个 case",
+      "text": "「情况」的 case 和「箱子」的 case 是两条词源，意思差得远：in case 与 briefcase 里的 case 不是一回事。",
+      "wrong": "He put the papers in a case, in case he needed them. （同形不同义，别混着记）",
+      "right": "He put the papers in a briefcase. / Take a pen, in case you need one."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["case", "情况、案例；也指箱子", "in that case / a case of flu"],
+      ["instance", "实例（一次具体发生）", "for instance"],
+      ["example", "例子（用来示范）", "give an example"],
+      ["situation", "局势（整体处境）", "the present situation"],
+      ["lawsuit", "诉讼（打官司）", "file a lawsuit"],
+      ["box", "盒子（普通容器）", "a cardboard box"]
+    ],
+    "chant": "情况案例 case，一次发生 instance，示范例子 example，整体处境 situation，打官司 lawsuit，普通盒子 box。"
+  },
+  "fills": [
+    { "sentence": "In that ___, we should wait another week.", "answer": "case", "hint": "名词：情况（in that case）" },
+    { "sentence": "This is a typical ___ of bad planning.", "answer": "case", "hint": "名词：案例、例子" },
+    { "sentence": "Bring a key, in ___ you arrive first.", "answer": "case", "hint": "名词：以防万一（in case）" },
+    { "sentence": "The ___ was brought to court last spring.", "answer": "case", "hint": "名词：案件" },
+    { "sentence": "For ___, a bike costs less than a car.", "answer": "instance", "hint": "名词：实例（辨析）" }
+  ],
+  "review": [
+    "复述温室里只看一盆的画面",
+    "分清 case 与 instance / example",
+    "记住 in case 表「以防」不是「如果」",
+    "说出 case 的两条词源"
+  ],
+  "writeSample": "In a plant shop a woman in an apron bends over one wilting pot, chin in hand, while rows of healthy palms and ferns stand behind her on wooden benches."
+}

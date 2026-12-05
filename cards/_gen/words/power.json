@@ -1,0 +1,116 @@
+{
+  "word": "power",
+  "ipaUK": "ˈpaʊə",
+  "ipaUS": "ˈpaʊər",
+  "pos": "n.",
+  "gloss": "力量 · 权力 | 动力、电力 | v. 为……供电",
+  "skin": {
+    "name": "举起的那根指挥棒",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F4EDDC", "paper2": "#D8CBB0",
+      "accent": "#3C4A6B", "accentSoft": "#2A3348",
+      "c2": "#A8743C", "c2Soft": "#3A2C1E",
+      "c3": "#7A5A6E", "c3Soft": "#33232E",
+      "ink": "#1A1E29", "deep": "#1B2233"
+    }
+  },
+  "root": {
+    "stem": "古法语 poeir ← 俗拉丁 potere（能够）",
+    "origin": "potere 就是「能、办得到」。一个人办得到的事越多，他手里的分量就越重——「能做到」慢慢变成了「有能力」，再变成「有权力」。后来蒸汽机、发电机出来，能推动机器的那个东西，也叫 power：动力、电力。",
+    "sense": "能办到 → 能力 → 权力 → 影响力；能推动机器的东西 → 动力、电力 → 动词：供电"
+  },
+  "family": [
+    { "pos": "adj.", "w": "powerful", "p": "/ˈpaʊəfl/", "m": "有权势的；强劲的" },
+    { "pos": "adj.", "w": "powerless", "p": "/ˈpaʊələs/", "m": "无能为力的" },
+    { "pos": "v.", "w": "empower", "p": "/ɪmˈpaʊə/", "m": "授权；使有能力" },
+    { "pos": "n.", "w": "power plant", "p": "/ˈpaʊə plɑːnt/", "m": "发电厂" },
+    { "pos": "n.", "w": "power cut", "p": "/ˈpaʊə kʌt/", "m": "停电" },
+    { "pos": "n.", "w": "horsepower", "p": "/ˈhɔːspaʊə/", "m": "马力" },
+    { "pos": "n.", "w": "willpower", "p": "/ˈwɪlpaʊə/", "m": "意志力" }
+  ],
+  "scene": {
+    "main": "乐团在台上排练，指挥背对众人抬起右臂，棒尖朝上一挑；一提琴、大提琴、吹管一个个跟着起身、弓子同时落下——他一个人抬手，满台的人都动了",
+    "sub": "potere＝办得到：能让别人跟着动，就是 power",
+    "template": "power",
+    "labels": ["一个人抬手"]
+  },
+  "collocations": [
+    { "pattern": "in power", "meaning": "执政、掌权" },
+    { "pattern": "come to power", "meaning": "上台掌权" },
+    { "pattern": "do everything in one's power", "meaning": "竭尽所能" },
+    { "pattern": "a power cut", "meaning": "一次停电" },
+    { "pattern": "the power of", "meaning": "……的力量" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The party has been in {{w}} for almost ten years.",
+      "cn": "这个政党执政已近十年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should do everything in our {{w}} to protect the river.",
+      "cn": "我们应竭尽所能保护这条河。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The storm left half the town without {{w}}.",
+      "cn": "这场暴风雨让半个镇子停了电。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Wind {{w}} now supplies a fifth of the country's electricity.",
+      "cn": "风电现在供应这个国家五分之一的电力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "power / strength / force",
+      "text": "power 偏「能支配、能推动」的力量，可指权力与电力；strength 是身体或材料本身的强度；force 是施加出来的、带方向的力。",
+      "wrong": "He lifted the box with great power.",
+      "right": "He lifted the box with great strength."
+    },
+    {
+      "tip": "不可数",
+      "text": "表「权力、电力」时 power 不可数，不加 a、不用 powers；说「权限」才用复数 powers。",
+      "wrong": "The president has a great power.",
+      "right": "The president has great power."
+    },
+    {
+      "tip": "动词用法",
+      "text": "power 作动词是「为……提供动力」，不是「施加力量」。",
+      "wrong": "He powered the nail into the wall.",
+      "right": "The engine is powered by solar cells."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["power", "支配力；动力、电力", "come to power / solar power"],
+      ["strength", "体力；强度", "the strength of the rope"],
+      ["force", "施加的力（有方向）", "the force of the wind"],
+      ["energy", "能量（可消耗）", "save energy"],
+      ["authority", "职权（制度给的）", "under the authority of"],
+      ["might", "强大的势力（文雅）", "with all his might"]
+    ],
+    "chant": "支配电气 power，体力强度 strength，方向之力 force，可耗能量 energy，制度职权 authority，文雅势力 might。"
+  },
+  "fills": [
+    { "sentence": "The government came to ___ in 2019.", "answer": "power", "hint": "名词：掌权（come to power）" },
+    { "sentence": "I'll do everything in my ___ to help.", "answer": "power", "hint": "名词：能力范围（in one's power）" },
+    { "sentence": "A sudden ___ cut stopped the machines.", "answer": "power", "hint": "名词：电力" },
+    { "sentence": "The car is ___ed by a small electric motor.", "answer": "power", "hint": "动词：为……提供动力" },
+    { "sentence": "He pushed the door with all his ___.", "answer": "might", "hint": "名词：力气（辨析）" }
+  ],
+  "review": [
+    "复述指挥抬手的画面",
+    "分清 power / strength / force",
+    "说出 power 不可数的两种情况",
+    "用 come to power 造一句"
+  ],
+  "writeSample": "On stage a conductor lifts his baton and the whole orchestra rises with the bow, one raised arm setting every player in motion."
+}

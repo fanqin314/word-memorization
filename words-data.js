@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-05 21:27:40",
+    "generated":  "2026-12-05 21:49:19",
     "words":  [
                   {
                       "word":  "abandon",
@@ -350,6 +350,45 @@ window.WORDS_DATA = {
                                     "q":  "He is a high \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e who never gives up.",
                                     "a":  "chiever",
                                     "h":  "名词：成功者"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "acquire",
+                      "gloss":  "获得 · 取得 | 学到 | 收购",
+                      "ipa":  "/əˈkwaɪə/",
+                      "pos":  "v.",
+                      "file":  "cards/a/acquire.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 ad-（向）+ quaerere（寻求）→ acquirere「求到手」（quaerere 是「找、求」：require 是「一再地要」，inquire 是「往里问」，acquire 是「朝着它求，直到拿到」——重点在那个「到手」的结果。东西可以 acquire，本事也可以：一门手艺求到手里，就长在身上了。） → \"求得 → 拿到手 → 获得（东西、权利）→ 学到（技能、习惯）→ 买下、收购（公司）\" → 获得",
+                      "scene":  "acquire = 门口，一位老先生和年轻女人一左一右抬着一张圆木桌往里挪，桌子侧着过门框，两人都低着头找角度；门里是新刷的墙和一屋子还没摆好的东西——这张桌子，从此是这家的了。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed a good command of English in two years.",
+                                    "a":  "cquire",
+                                    "h":  "动词：习得（注意 -d）"
+                                },
+                                {
+                                    "q":  "The firm \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed its main rival last spring.",
+                                    "a":  "cquire",
+                                    "h":  "动词：收购"
+                                },
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e knowledge by asking questions.",
+                                    "a":  "cquire",
+                                    "h":  "动词：获取"
+                                },
+                                {
+                                    "q":  "Olives are an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed taste for many people.",
+                                    "a":  "cquire",
+                                    "h":  "形容词：慢慢爱上的（acquired taste）"
+                                },
+                                {
+                                    "q":  "You must \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a permit before building.",
+                                    "a":  "btain",
+                                    "h":  "动词：取得（辨析）"
                                 }
                             ]
                   },
@@ -1481,6 +1520,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "behavior",
+                      "gloss":  "行为 · 举止 | 表现 | （机器的）性能",
+                      "ipa":  "/bɪˈheɪvjə/",
+                      "pos":  "n.",
+                      "file":  "cards/b/behavior.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "be-（彻底）+ have（持有）→ behave「把自己持住」→ behaviour 举止（have 是「有、拿着」。behave 原本是 behave oneself——「把自己拿稳」，一个人怎么端着自己，就是怎么待人接物。所以 behavior 说的不是心里怎么想，而是旁人看得见的那个「怎么做」。） → \"把自己持住 → 举止 → 行为、表现 → 连机器的运转表现也叫 behavior\" → 行为",
+                      "scene":  "behavior = 门开着，穿驼色大衣的奶奶两手各拎一袋刚从集市买的东西，笑着跨进来；小男孩一手扶着门把，仰头看她，另一只手已经伸过去想接袋子——这一个动作，门内门外都看见了。",
+                      "q":  [
+                                {
+                                    "q":  "The children were on their best \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the party.",
+                                    "a":  "ehavior",
+                                    "h":  "名词：表现（on one\u0027s best behavior）"
+                                },
+                                {
+                                    "q":  "His \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e towards his neighbours is always friendly.",
+                                    "a":  "ehavior",
+                                    "h":  "名词：对……的举止"
+                                },
+                                {
+                                    "q":  "The robot\u0027s \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e changed after the update.",
+                                    "a":  "ehavior",
+                                    "h":  "名词：机器的表现"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed very well at the interview.",
+                                    "a":  "ehave",
+                                    "h":  "动词：表现（注意 -d）"
+                                },
+                                {
+                                    "q":  "The teacher praised his \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in class.",
+                                    "a":  "onduct",
+                                    "h":  "名词：品行（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "blood",
+                      "gloss":  "血 · 血液 | 血统、血亲",
+                      "ipa":  "/blʌd/",
+                      "pos":  "n.",
+                      "file":  "cards/b/blood.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 blōd，与德语 Blut、荷兰语 bloed 同源（这个词从日耳曼老家一路传下来，几千年没换过：blōd。古人很早就会看血——流血不止就是死，血少就是虚，血的颜色是活的颜色。等到要讲「一家人」的时候，也没有别的说法比「同一条血」更实在，于是 blood 又成了「血统」。） → \"身上的血 → 血液 → 生命、血气 → 同一血脉 → 血统、血亲\" → 血",
+                      "scene":  "blood = 诊室里，护士把病人的袖子卷到肘上，绑带勒紧，一手举着一支小玻璃管对着光看，另一手按着棉球；病人靠在蓝椅上，头微微转开——几毫升血，能说出全身的事。",
+                      "q":  [
+                                {
+                                    "q":  "The nurse took my \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e pressure first.",
+                                    "a":  "lood",
+                                    "h":  "名词：血压"
+                                },
+                                {
+                                    "q":  "There was \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on his shirt.",
+                                    "a":  "lood",
+                                    "h":  "名词：血（不可数）"
+                                },
+                                {
+                                    "q":  "They are related by \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, not by marriage.",
+                                    "a":  "lood",
+                                    "h":  "名词：血统、血缘"
+                                },
+                                {
+                                    "q":  "His nose started to \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after the fall.",
+                                    "a":  "leed",
+                                    "h":  "动词：流血"
+                                },
+                                {
+                                    "q":  "The cut \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for ten minutes.",
+                                    "a":  "led",
+                                    "h":  "动词：bleed 的过去式"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "buckle",
                       "gloss":  "皮带扣 · 扣紧 · 弯曲屈服",
                       "ipa":  "/ˈbʌkl/",
@@ -1633,6 +1750,45 @@ window.WORDS_DATA = {
                                     "q":  "Teaching was a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for her, not just a job.",
                                     "a":  "ocation",
                                     "h":  "名词：志业（近义）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "case",
+                      "gloss":  "情况 · 案例 | 病例 | 案件 | 箱子",
+                      "ipa":  "/keɪs/",
+                      "pos":  "n.",
+                      "file":  "cards/c/case.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 casus（落下的事）← cadere 落下；箱义另出拉丁 capsa（盒）（cadere 是「落」：事情落到你头上，就叫 casus——发生过的一桩事。后来法院里一桩一桩审，casus 成了「案件」；医生床头一例一例看，成了「病例」。至于「箱子」那个 case，是另一个词：capsa，装东西的盒子，和胶囊 capsule 同宗。一个拼写，两条来路。） → \"落到头上的事 → 情况、事例 → 案件、病例 → 案例；另一条线：capsa 盒 → 箱子、匣子\" → 情况",
+                      "scene":  "case = 温室花店里，穿围裙的店主弯下腰，托着下巴端详一盆打蔫的植物；身后是层层木架上排开的龟背竹、虎皮兰、蕨与小金桔——满屋子长得好的，她只看这一盆。",
+                      "q":  [
+                                {
+                                    "q":  "In that \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, we should wait another week.",
+                                    "a":  "ase",
+                                    "h":  "名词：情况（in that case）"
+                                },
+                                {
+                                    "q":  "This is a typical \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of bad planning.",
+                                    "a":  "ase",
+                                    "h":  "名词：案例、例子"
+                                },
+                                {
+                                    "q":  "Bring a key, in \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you arrive first.",
+                                    "a":  "ase",
+                                    "h":  "名词：以防万一（in case）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was brought to court last spring.",
+                                    "a":  "ase",
+                                    "h":  "名词：案件"
+                                },
+                                {
+                                    "q":  "For \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, a bike costs less than a car.",
+                                    "a":  "nstance",
+                                    "h":  "名词：实例（辨析）"
                                 }
                             ]
                   },
@@ -1945,6 +2101,45 @@ window.WORDS_DATA = {
                                     "q":  "He showed no \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about the result.",
                                     "a":  "orry",
                                     "h":  "名词：担心（近义辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "condition",
+                      "gloss":  "状况 | 条件 | 病症 | v. 使习惯于；护理",
+                      "ipa":  "/kənˈdɪʃn/",
+                      "pos":  "n.",
+                      "file":  "cards/c/condition.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 con-（共同）+ dicere（说）→ condicio（讲定的条款）（dicere 是「说」：predict 是先说出、dictate 是口述。condicio 是「两边一起说定的事」——你要这匹马，得答应这几条。讲定的条款，就是「条件」；一件事眼下落在什么条款里，就是它的「状况」。医生看病人，也先看这人现在「在什么状况里」，于是 condition 又成了「病症」。） → \"双方说定的条款 → 条件 → 眼下所处的境况 → 状况 → 身体所处的状况 → 病症；动词：使适应、护理\" → 状况 | 条件 | 病症 | v. 使习惯于；护理",
+                      "scene":  "condition = 湖边小路上停着两辆旧自行车：一辆支在脚架上，链条已经拆下来摊在地上；一个人蹲在旁边，手指顺着齿轮摸过去，另一辆就那样靠着树——同一条路骑过来，两辆车的「状况」不一样。",
+                      "q":  [
+                                {
+                                    "q":  "The house is old but in good \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ondition",
+                                    "h":  "名词：状况"
+                                },
+                                {
+                                    "q":  "I\u0027ll lend you the book on \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that you return it.",
+                                    "a":  "ondition",
+                                    "h":  "名词：条件是（on condition that）"
+                                },
+                                {
+                                    "q":  "Living \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in the village are still hard.",
+                                    "a":  "ondition",
+                                    "h":  "名词：条件（复数）"
+                                },
+                                {
+                                    "q":  "He has a heart \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and must rest.",
+                                    "a":  "ondition",
+                                    "h":  "名词：病症"
+                                },
+                                {
+                                    "q":  "The patient is in a stable \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "tate",
+                                    "h":  "名词：状态（辨析）"
                                 }
                             ]
                   },
@@ -2613,6 +2808,123 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "current",
+                      "gloss":  "当前的 · 现行的 | n. 水流、电流、气流 | 潮流、趋势",
+                      "ipa":  "/ˈkʌrənt/",
+                      "pos":  "adj.",
+                      "file":  "cards/c/current.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 currere（跑）→ currens（正在跑的）（currere 是「跑」：水跑成流、电跑成流、时间跑成眼下的这一刻。currens 就是「正跑着的那一截」——水正流过的这一段叫 current，时间正流过的这一截也叫 current。currency（货币）也一样：它在市面上「跑」，才值钱。） → \"正在跑的 → 水流、电流、气流 → 眼下正过的 → 当前的、现行的 → 大家正往那边跑的 → 潮流\" → 当前的",
+                      "scene":  "current = 她窝在黄扶手椅里，两只脚缩在垫子上，捧着一杯热茶；头顶飘出一团气泡，里头是另一间空屋——窗、暖气片、地板上的一片光。人坐在此刻的椅子里，脑子却在别处。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e price is much higher than last year.",
+                                    "a":  "urrent",
+                                    "h":  "形容词：当前的"
+                                },
+                                {
+                                    "q":  "She is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e working in Chengdu.",
+                                    "a":  "urrently",
+                                    "h":  "副词：目前（currently）"
+                                },
+                                {
+                                    "q":  "The river has a strong \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after rain.",
+                                    "a":  "urrent",
+                                    "h":  "名词：水流"
+                                },
+                                {
+                                    "q":  "He follows \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e affairs every morning.",
+                                    "a":  "urrent",
+                                    "h":  "形容词：时事（current affairs）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of opinion has turned against the plan.",
+                                    "a":  "urrent",
+                                    "h":  "名词：潮流、趋势"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "data",
+                      "gloss":  "数据 · 资料（datum 的复数）",
+                      "ipa":  "/ˈdeɪtə/",
+                      "pos":  "n.",
+                      "file":  "cards/d/data.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 dare（给）→ datum（给出来的东西）→ 复数 data（dare 是「给」：edit（交出）、donate（赠予）、date（给定的时间）都从这里来。datum 是「被给出的那一样」——先摆出来的事实，不由你编。一样一样给出来，凑成一堆，就是 data：等着被数、被算、被看的那堆东西。） → \"给出的事实 → 一条资料 → 复数 data：一堆资料、数据\" → 数据",
+                      "scene":  "data = 书桌前堆着一摞打印稿，她伏在桌面上一页页翻，翻到的那页印着折线、柱状和一张地图；左手边是一盒按字母分格的卡片，右边摊着几张还没归档的表——先有这一堆，才有后面那句话。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e show that traffic doubled.",
+                                    "a":  "ata",
+                                    "h":  "名词：数据"
+                                },
+                                {
+                                    "q":  "We need more \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on air quality.",
+                                    "a":  "ata",
+                                    "h":  "名词：关于（data on）"
+                                },
+                                {
+                                    "q":  "Every \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was checked twice.",
+                                    "a":  "atum",
+                                    "h":  "名词：单数一条数据"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is stored in the cloud.",
+                                    "a":  "ata",
+                                    "h":  "名词：数据（不可数用法）"
+                                },
+                                {
+                                    "q":  "She gave me a useful piece of \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "nformation",
+                                    "h":  "名词：信息（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "decade",
+                      "gloss":  "十年 | 十年期",
+                      "ipa":  "/ˈdekeɪd/",
+                      "pos":  "n.",
+                      "file":  "cards/d/decade.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "希腊 deka（十）→ dekas（十的一组）→ 法语 décade → decade（deka 是「十」：decimal（十进制）、decathlon（十项全能）、decagon（十边形）都从这里来。deca 加一个「一组」的词尾，就是「十个凑成的一整组」；放到时间上，十个年头凑成的一组，就是十年。） → \"十 → 十的一组 → 十个年头 → 十年\" → 十年 | 十年期",
+                      "scene":  "decade = 湖边一棵老树，树干粗得要两人合抱；少年靠着树身站着，手里一张报纸摊开，身后是水面与远山——同一棵树，看过一茬又一茬人，十年对它只是一段树皮。",
+                      "q":  [
+                                {
+                                    "q":  "Over the past \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, wages barely moved.",
+                                    "a":  "ecade",
+                                    "h":  "名词：十年"
+                                },
+                                {
+                                    "q":  "The two firms have competed for two \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ecade",
+                                    "h":  "名词：十年（复数）"
+                                },
+                                {
+                                    "q":  "It was a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of rapid growth.",
+                                    "a":  "ecade",
+                                    "h":  "名词：十年的……"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e-long survey ended last year.",
+                                    "a":  "ecade",
+                                    "h":  "名词：长达十年（decade-long）"
+                                },
+                                {
+                                    "q":  "The building is over a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e old.",
+                                    "a":  "entury",
+                                    "h":  "名词：一百年（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "declare",
                       "gloss":  "宣布 · 声明 · 申报",
                       "ipa":  "/dɪˈkleə/",
@@ -2765,6 +3077,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of AI has changed many industries.",
                                     "a":  "evelopment",
                                     "h":  "⚠️ 陷阱：这里要名词 development（发展）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "development",
+                      "gloss":  "发展 · 发育 | 开发 | 进展 | 新建住宅区",
+                      "ipa":  "/dɪˈveləpmənt/",
+                      "pos":  "n.",
+                      "file":  "cards/d/development.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古法语 desveloper：des-（去掉）+ voloper（包裹）→「把包着的展开」（voloper 是「裹、卷」。desveloper 就是拆开那层包布，把里面卷着的东西摊开来——一张地图、一颗种子里的树。摊开的过程，就是 development：本来缩在一小团里，一层一层展开，越长越大。） → \"拆开包裹 → 展开 → （能力、事物）逐步展开 → 发展、发育 → 把地摊开建起来 → 开发、新楼盘\" → 发展",
+                      "scene":  "development = 田边，一个人蹲在刚栽下的细树苗旁，用手把土一捧一捧培到根上；几步之外立着一棵枝叶铺开的老树——同一片土，一棵刚起头，一棵已经长了几十年。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the port changed the whole region.",
+                                    "a":  "evelopment",
+                                    "h":  "名词：发展、开发"
+                                },
+                                {
+                                    "q":  "The app is still in \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "evelopment",
+                                    "h":  "名词：开发中（in development）"
+                                },
+                                {
+                                    "q":  "There has been an interesting new \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the talks.",
+                                    "a":  "evelopment",
+                                    "h":  "名词：新进展（可数）"
+                                },
+                                {
+                                    "q":  "Good sleep matters to a child\u0027s \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "evelopment",
+                                    "h":  "名词：发育"
+                                },
+                                {
+                                    "q":  "The company spends a lot on research and \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "evelopment",
+                                    "h":  "名词：研发（R\u0026D）"
                                 }
                             ]
                   },
@@ -3783,6 +4134,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "factor",
+                      "gloss":  "因素 | 因子 | 系数",
+                      "ipa":  "/ˈfæktə/",
+                      "pos":  "n.",
+                      "file":  "cards/f/factor.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 facere（做）→ factor「做事的人；起作用的东西」（facere 是「做」：factory 是做东西的地方，manufacture 是「用手做」，perfect 是「做透了」。factor 原来是「做事的那一位」，后来变成「起作用的那一项」——一件事成不成，要看这几项各自做了多少。数学里也一样：几个数相乘得出结果，那几个数就是 factor（因数）。） → \"做事的人 → 起作用的东西 → 因素 → 因数、系数\" → 因素 | 因子 | 系数",
+                      "scene":  "factor = 客厅中间，她站在两张沙发之间，把一个小圆盒凑到鼻尖前闻，另一只手托着下巴；身后墙上一幅色块画，旁边还摆着另一只瓶子——桌上摆着这么多件，她得挑出真正决定味道的那一件。",
+                      "q":  [
+                                {
+                                    "q":  "Cost is a key \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the decision.",
+                                    "a":  "actor",
+                                    "h":  "名词：因素"
+                                },
+                                {
+                                    "q":  "You must \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the travel time.",
+                                    "a":  "actor",
+                                    "h":  "动词：算进去（factor in）"
+                                },
+                                {
+                                    "q":  "Smoking is a major risk \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "actor",
+                                    "h":  "名词：风险因素"
+                                },
+                                {
+                                    "q":  "Several \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es made the plan fail.",
+                                    "a":  "actor",
+                                    "h":  "名词：因素（复数）"
+                                },
+                                {
+                                    "q":  "Trust is an important \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of a friendship.",
+                                    "a":  "lement",
+                                    "h":  "名词：成分（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "fall",
                       "gloss":  "落下 · 跌倒 · 秋天（美）",
                       "ipa":  "/fɔːl/",
@@ -3857,6 +4247,45 @@ window.WORDS_DATA = {
                                     "q":  "He pulled the zip and \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the bag shut.",
                                     "a":  "astened",
                                     "h":  "fasten ... shut，把……扣紧关好"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "figure",
+                      "gloss":  "数字 | 人物 | 身材 · 身影 | 图形 | v. 认为；figure out 弄明白",
+                      "ipa":  "/ˈfɪɡə/",
+                      "pos":  "n.",
+                      "file":  "cards/f/figure.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 fingere（捏、塑）→ figura（塑出来的形状）（fingere 是「用手捏、塑形」——陶土捏成人形，就是 figura。后来凡是「有形的东西」都叫 figure：图上画的形、人的身形、写在纸上的数字（数字本来就是一个个形状）。再往后，一个人在社会上有「形」，就是有分量的「人物」。一条线：捏出形 → 有形的数、有形的人。） → \"捏出的形 → 图形、身影、身材 → 写出来的数 → 数字 → 有分量的人 → 人物；引申动词：估量、认为\" → 数字 | 人物 | 身材",
+                      "scene":  "figure = 办公桌两头各坐一人，中间摊着账本，桌角一摞金币叠得整整齐齐；男人伸指点着本子上的某一栏，女人握着笔在旁边记——一桌子的数，两个人对着一个一个数过去。",
+                      "q":  [
+                                {
+                                    "q":  "I can\u0027t \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e out why the printer stops.",
+                                    "a":  "igure",
+                                    "h":  "动词：弄明白（figure out）"
+                                },
+                                {
+                                    "q":  "The sales \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es for March were weak.",
+                                    "a":  "igure",
+                                    "h":  "名词：数据（复数 figures）"
+                                },
+                                {
+                                    "q":  "She is a leading \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in modern dance.",
+                                    "a":  "igure",
+                                    "h":  "名词：人物"
+                                },
+                                {
+                                    "q":  "A tall \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e appeared at the gate.",
+                                    "a":  "igure",
+                                    "h":  "名词：身影"
+                                },
+                                {
+                                    "q":  "Please write the answer in five \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "igit",
+                                    "h":  "名词：单个数字（辨析）"
                                 }
                             ]
                   },
@@ -4237,6 +4666,45 @@ window.WORDS_DATA = {
                                     "q":  "Many writers \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e this quiet café.",
                                     "a":  "requent",
                                     "h":  "动词：常光顾"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "generate",
+                      "gloss":  "产生 · 生成 | 发（电） | 引起",
+                      "ipa":  "/ˈdʒenəreɪt/",
+                      "pos":  "v.",
+                      "file":  "cards/g/generate.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 genus（种、族类）→ generare（生出来、产生）（genus 是「种」：genetic（基因的）、gene（基因）、genius（天生的才）都从这里来。generare 就是「让某种东西生出来」——一炉面包生出一炉，一台机器生出一度电，一条政策生出一堆争论。凡是「本来没有，后来有了」，都可以用 generate。） → \"生出 → 产生（电、热、收入）→ 引起（兴趣、争论）→ 生成（内容）\" → 产生",
+                      "scene":  "generate = 面包房里热气还没散：戴白帽的师傅两手托着一个刚出炉的面包，隔着柜台递过去；女顾客抬手接着，柜台旁的藤篮里还堆着刚烤好的——炉子一出，就多出这么一批。",
+                      "q":  [
+                                {
+                                    "q":  "Solar panels \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e electricity even on cloudy days.",
+                                    "a":  "enerate",
+                                    "h":  "动词：发电"
+                                },
+                                {
+                                    "q":  "The show \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed a lot of interest online.",
+                                    "a":  "enerate",
+                                    "h":  "动词：引起（注意 -d）"
+                                },
+                                {
+                                    "q":  "Tourism \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es income for the whole town.",
+                                    "a":  "enerate",
+                                    "h":  "动词：带来（收入）"
+                                },
+                                {
+                                    "q":  "Friction \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es heat between the parts.",
+                                    "a":  "enerate",
+                                    "h":  "动词：产生（热）"
+                                },
+                                {
+                                    "q":  "This region \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es most of the country\u0027s wheat.",
+                                    "a":  "roduce",
+                                    "h":  "动词：生产（辨析）"
                                 }
                             ]
                   },
@@ -5528,6 +5996,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "opportunity",
+                      "gloss":  "机会 · 时机 | 机遇",
+                      "ipa":  "/ˌɒpəˈtjuːnəti/",
+                      "pos":  "n.",
+                      "file":  "cards/o/opportunity.html",
+                      "roots":  [
+                                    "un"
+                                ],
+                      "morph":  "拉丁 ob-（朝向）+ portus（港口）→ opportunus「顺风进港的」（portus 是港口，opportunus 原本说的是「风正好，船可以进港」——早一步风没起，晚一步风过了，只有那一刻船才能顺顺当当靠岸。后来凡是「恰好赶上的那个当口」，都叫 opportunity。机会不是一直有，是那一阵风。） → \"顺风进港 → 恰好的时机 → 机会、机遇\" → 机会",
+                      "scene":  "opportunity = 攀岩墙下，教练蹲下来，把一副安全带双手递到女孩面前，扣环还晃着；女孩两手握在胸前，抬头看那面满是岩点的墙——墙一直在，可带子递到手里的这一刻才叫机会。",
+                      "q":  [
+                                {
+                                    "q":  "She took the \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to thank the whole team.",
+                                    "a":  "pportunity",
+                                    "h":  "名词：机会（take the opportunity to）"
+                                },
+                                {
+                                    "q":  "This job gives young people real \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "pportunity",
+                                    "h":  "名词：机会（复数）"
+                                },
+                                {
+                                    "q":  "He promised to write at the first \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "pportunity",
+                                    "h":  "名词：一有机会就"
+                                },
+                                {
+                                    "q":  "The firm offers equal \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es to all applicants.",
+                                    "a":  "pportunity",
+                                    "h":  "名词：机会均等"
+                                },
+                                {
+                                    "q":  "There is a small \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that the train is late.",
+                                    "a":  "hance",
+                                    "h":  "名词：可能性（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "organization",
                       "gloss":  "组织 · 机构 | 组织工作 | 条理",
                       "ipa":  "/ˌɔːɡənaɪˈzeɪʃn/",
@@ -5723,6 +6230,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "position",
+                      "gloss":  "位置 | 职位 | 立场 | v. 安置、放置",
+                      "ipa":  "/pəˈzɪʃn/",
+                      "pos":  "n.",
+                      "file":  "cards/p/position.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 ponere（放）+ 词尾 -tio → positio 放置、放下的地方（ponere 是「放」。compose 是「放到一起」，deposit 是「放下去」，position 就是「放好的那个点」——灯摆在几上、人坐在哪里、公司在行业里排第几、对一件事站哪一边。都是「放」的位置，只是放的东西不同。） → \"放下的地方 → 位置 → 人所处的位置 → 职位 → 对事所站的位置 → 立场\" → 位置 | 职位 | 立场 | v. 安置、放置",
+                      "scene":  "position = 客厅里，她两手捧着台灯，先搁在沙发旁的边几上，退后半步眯眼比了比，又端起来往窗边挪——同一盏灯，摆哪儿，屋子的重心就跟着挪到哪儿。",
+                      "q":  [
+                                {
+                                    "q":  "The lamp is now in \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e beside the sofa.",
+                                    "a":  "osition",
+                                    "h":  "名词：位置（in position）"
+                                },
+                                {
+                                    "q":  "He applied for a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as a lab assistant.",
+                                    "a":  "osition",
+                                    "h":  "名词：职位"
+                                },
+                                {
+                                    "q":  "I\u0027m not in a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to lend you money.",
+                                    "a":  "osition",
+                                    "h":  "名词：有条件（in a position to）"
+                                },
+                                {
+                                    "q":  "The chair is out of \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e; move it left.",
+                                    "a":  "osition",
+                                    "h":  "名词：位置不对"
+                                },
+                                {
+                                    "q":  "The shop sits in a good \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, near the station.",
+                                    "a":  "ocation",
+                                    "h":  "名词：地点（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "postpone",
                       "gloss":  "推迟 · 延期 · 缓办",
                       "ipa":  "/pəˈspəʊn/",
@@ -5758,6 +6304,84 @@ window.WORDS_DATA = {
                                     "q":  "He asked to \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e payment for one month.",
                                     "a":  "efer",
                                     "h":  "正式延后付款"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "power",
+                      "gloss":  "力量 · 权力 | 动力、电力 | v. 为……供电",
+                      "ipa":  "/ˈpaʊə/",
+                      "pos":  "n.",
+                      "file":  "cards/p/power.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古法语 poeir ← 俗拉丁 potere（能够）（potere 就是「能、办得到」。一个人办得到的事越多，他手里的分量就越重——「能做到」慢慢变成了「有能力」，再变成「有权力」。后来蒸汽机、发电机出来，能推动机器的那个东西，也叫 power：动力、电力。） → \"能办到 → 能力 → 权力 → 影响力；能推动机器的东西 → 动力、电力 → 动词：供电\" → 力量",
+                      "scene":  "power = 乐团在台上排练，指挥背对众人抬起右臂，棒尖朝上一挑；一提琴、大提琴、吹管一个个跟着起身、弓子同时落下——他一个人抬手，满台的人都动了。",
+                      "q":  [
+                                {
+                                    "q":  "The government came to \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in 2019.",
+                                    "a":  "ower",
+                                    "h":  "名词：掌权（come to power）"
+                                },
+                                {
+                                    "q":  "I\u0027ll do everything in my \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to help.",
+                                    "a":  "ower",
+                                    "h":  "名词：能力范围（in one\u0027s power）"
+                                },
+                                {
+                                    "q":  "A sudden \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e cut stopped the machines.",
+                                    "a":  "ower",
+                                    "h":  "名词：电力"
+                                },
+                                {
+                                    "q":  "The car is \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed by a small electric motor.",
+                                    "a":  "ower",
+                                    "h":  "动词：为……提供动力"
+                                },
+                                {
+                                    "q":  "He pushed the door with all his \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ight",
+                                    "h":  "名词：力气（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "practice",
+                      "gloss":  "练习 | 惯例 · 做法 | （医生、律师的）业务、诊所",
+                      "ipa":  "/ˈpræktɪs/",
+                      "pos":  "n.",
+                      "file":  "cards/p/practice.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "希腊 praktikos（实干的）← prassein（做、行动）（prassein 是「做」。希腊人把知识分成两类：光想不动的是理论，真去动手做的是 praktike。一件事反复做，手就记住了——所以 practice 既是「练习」这个动作，也是「一直这么做」的惯例，还是靠这门手艺吃饭的「业务」。） → \"动手做 → 反复做 → 练习 → 一直这么做 → 惯例、做法 → 靠它吃饭 → 诊所、事务所\" → 练习 | 惯例",
+                      "scene":  "practice = 屋里两个人各抱一把吉他对着坐：年长的那位伸手把年轻人的手指按到第三根弦上，年轻人低头盯着自己的左手，一遍一遍地压、放、再压——手指头记住了，才算会了。",
+                      "q":  [
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eP\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e makes perfect, as the saying goes.",
+                                    "a":  "ractice",
+                                    "h":  "名词：练习"
+                                },
+                                {
+                                    "q":  "The idea works well in \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e but not in theory.",
+                                    "a":  "ractice",
+                                    "h":  "名词：实践中（in practice）"
+                                },
+                                {
+                                    "q":  "We must put the plan into \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ractice",
+                                    "h":  "名词：付诸实践"
+                                },
+                                {
+                                    "q":  "I\u0027m out of \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after two months off.",
+                                    "a":  "ractice",
+                                    "h":  "名词：荒疏（out of practice）"
+                                },
+                                {
+                                    "q":  "She opened a small \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e near the market.",
+                                    "a":  "ractice",
+                                    "h":  "名词：诊所、事务所"
                                 }
                             ]
                   },
@@ -6152,6 +6776,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "quickly",
+                      "gloss":  "迅速地 · 很快地 | 立刻",
+                      "ipa":  "/ˈkwɪkli/",
+                      "pos":  "adv.",
+                      "file":  "cards/q/quickly.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 cwic（活的、有生气的）→ 中古英语 quick（快）（cwic 本来是「活的」——the quick and the dead（活人与死者）里的 quick 就是这层意思。活的东西动得快，所以「活的」慢慢变成「快的」；quickly 就是「用一股活劲儿」。ly 加在形容词后，是「以……的方式」。） → \"有生气 → 快 → 迅速地；不只速度快，也指「没过多久就」\" → 迅速地",
+                      "scene":  "quickly = 草地上一抹红衣：小女孩撒开腿往前冲，头发和裙角都被风掀起来，一只彩球刚滚到前方；她的影子还没跟上，人已经跑出去几步——快，是看得见的速度。",
+                      "q":  [
+                                {
+                                    "q":  "Send the form back as \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as possible.",
+                                    "a":  "uickly",
+                                    "h":  "副词：尽快"
+                                },
+                                {
+                                    "q":  "The children \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e got used to the new school.",
+                                    "a":  "uickly",
+                                    "h":  "副词：很快地"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e understood what she meant.",
+                                    "a":  "uickly",
+                                    "h":  "副词：立刻、马上"
+                                },
+                                {
+                                    "q":  "She walks much more \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e than I do.",
+                                    "a":  "uickly",
+                                    "h":  "副词：速度（比较级结构）"
+                                },
+                                {
+                                    "q":  "The train will arrive \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, so wait here.",
+                                    "a":  "oon",
+                                    "h":  "副词：不久（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "quota",
                       "gloss":  "配额 · 定额 · 限额",
                       "ipa":  "/ˈkwəʊtə/",
@@ -6191,6 +6854,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "rate",
+                      "gloss":  "比率 · 速率 | 价格、费率 | v. 评价、评级",
+                      "ipa":  "/reɪt/",
+                      "pos":  "n.",
+                      "file":  "cards/r/rate.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 ratus（算定的）← reri（计算、判断）（reri 是「算、估、判断」。算定下来的那个数，就是 ratus——按比例定好的量：一小时流多少水、一笔钱收多少利、一件事值几分。所以 rate 既是「比率、速率」，也是「价格、费率」，动词还是「给……打分」。） → \"算定的量 → 比率、速率 → 单价、费率 → 评定、评级\" → 比率",
+                      "scene":  "rate = 墙上一并排两个铜水龙头：左边那个开得大大的，水柱直冲进碗里，碗已经满了还在往外溢；右边那个只一滴一滴地落，碗底才刚积起一层——同样的时间，两只碗里的水差得远。",
+                      "q":  [
+                                {
+                                    "q":  "The birth \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has fallen for ten years.",
+                                    "a":  "ate",
+                                    "h":  "名词：率（birth rate）"
+                                },
+                                {
+                                    "q":  "Water came out at a \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of one litre a minute.",
+                                    "a":  "ate",
+                                    "h":  "名词：速率（at a rate of）"
+                                },
+                                {
+                                    "q":  "At any \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, we must finish by Friday.",
+                                    "a":  "ate",
+                                    "h":  "名词：无论如何（at any rate）"
+                                },
+                                {
+                                    "q":  "Critics \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed the play as a success.",
+                                    "a":  "ate",
+                                    "h":  "动词：评为（rate as）"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of boys to girls is about 1 to 1.",
+                                    "a":  "atio",
+                                    "h":  "名词：比例（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "realize",
                       "gloss":  "意识到 · 认识到 | 实现 | （钱）变现",
                       "ipa":  "/ˈrɪəlaɪz/",
@@ -6226,6 +6928,45 @@ window.WORDS_DATA = {
                                     "q":  "After ten years his dream finally came \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e .",
                                     "a":  "rue",
                                     "h":  "形容词：come true（成真）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "recently",
+                      "gloss":  "最近 · 近来 | 不久前",
+                      "ipa":  "/ˈriːsntli/",
+                      "pos":  "adv.",
+                      "file":  "cards/r/recently.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 recens（新鲜的、刚出的）→ recent → recently（recens 说的是「刚弄出来的、还新鲜」——刚摘的果子、刚写好的信。时间上一「新」，就是「不久前」；所以 recent 指刚过去的那一段，recently 就是「近来」。它跟 fresh 的思路一样：新的就是近的。） → \"还新鲜 → 时间上刚过去 → 最近的 → recently：近来、不久前\" → 最近",
+                      "scene":  "recently = 刚搬进来的屋子：几个纸箱还敞着口，她从其中一个里头把包着纸的花瓶捧出来，脚边一条地毯还卷着没铺；窗外路边停着一辆货车——事情就发生在这些天，还没收拾完。",
+                      "q":  [
+                                {
+                                    "q":  "The shop has \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e changed its manager.",
+                                    "a":  "ecently",
+                                    "h":  "副词：最近"
+                                },
+                                {
+                                    "q":  "Until \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, nobody knew the truth.",
+                                    "a":  "ecently",
+                                    "h":  "副词：直到最近"
+                                },
+                                {
+                                    "q":  "They met as \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as last Friday.",
+                                    "a":  "ecently",
+                                    "h":  "副词：就在（as recently as）"
+                                },
+                                {
+                                    "q":  "I have \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e taken up swimming.",
+                                    "a":  "ecently",
+                                    "h":  "副词：近来（完成时）"
+                                },
+                                {
+                                    "q":  "She is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e working in Shanghai.",
+                                    "a":  "urrently",
+                                    "h":  "副词：目前（辨析）"
                                 }
                             ]
                   },
@@ -6425,6 +7166,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "require",
+                      "gloss":  "需要 | 要求（按规定） | 使成为必需",
+                      "ipa":  "/rɪˈkwaɪə/",
+                      "pos":  "v.",
+                      "file":  "cards/r/require.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 re-（再、反复）+ quaerere（寻求）→ requirere 追寻、索求（quaerere 是「找、问」——question、inquire、acquire 里都藏着它。加上 re-（一再），就是「一再地找、不肯放手地要」：一样东西老是缺，你就会一再去找它——那它 require 你。缺得越久，要求越硬，所以「需要」和「规定必须」是同一条线的两头。） → \"一再寻求 → 需要 → （规定）要求 → 使……成为必需\" → 需要 | 要求（按规定） | 使成为必需",
+                      "scene":  "require = 菜园边的石板地上，女人蹲下来，把铁皮水壶倾斜，细细一股水淋进陶盆；盆里的苗叶还耷拉着——它每天都要这一壶，少一天就撑不住。",
+                      "q":  [
+                                {
+                                    "q":  "Visitors are \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed to sign in at the gate.",
+                                    "a":  "equire",
+                                    "h":  "动词：规定要求（被动）"
+                                },
+                                {
+                                    "q":  "The job \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es a lot of travelling.",
+                                    "a":  "equire",
+                                    "h":  "动词：需要"
+                                },
+                                {
+                                    "q":  "This plant \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es watering twice a week.",
+                                    "a":  "equire",
+                                    "h":  "动词：需要（require doing）"
+                                },
+                                {
+                                    "q":  "He did not meet the entry \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "equirement",
+                                    "h":  "名词：要求、条件"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed a copy of the report politely.",
+                                    "a":  "equest",
+                                    "h":  "动词：请求（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "response",
+                      "gloss":  "回答 · 回应 | 反应 | 响应",
+                      "ipa":  "/rɪˈspɒns/",
+                      "pos":  "n.",
+                      "file":  "cards/r/response.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "拉丁 re-（回）+ spondere（许诺、答应）→ respondere 回话（spondere 是「郑重答应」——婚礼上的誓言、结盟时的许诺，都是这个词。加上 re-（回），就是在对方开口之后「回一句」。所以 response 不只是答话：一个眼神、一个动作、一次回击，只要是对着前面那一下来的，都是 response。responsibility 也出在这里：答应下来的事，就得担着。） → \"回一句 → 回答 → 对某个刺激的回话 → 反应 → 对号召的回应 → 响应\" → 回答",
+                      "scene":  "response = 果树下，女孩盘腿坐在毯子上，两手捧着一碗刚摘的果子，往狗那边一递；狗坐直了，头微微抬起，眼睛盯着她的手，尾巴在地上扫——她递出去，它回了这一眼。",
+                      "q":  [
+                                {
+                                    "q":  "In \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the letter, she called the office.",
+                                    "a":  "esponse",
+                                    "h":  "名词：作为回应（in response to）"
+                                },
+                                {
+                                    "q":  "The film got a warm \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from critics.",
+                                    "a":  "esponse",
+                                    "h":  "名词：反响"
+                                },
+                                {
+                                    "q":  "We sent three letters and got no \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "esponse",
+                                    "h":  "名词：回应、回音"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e rate of the survey was only 20%.",
+                                    "a":  "esponse",
+                                    "h":  "名词：回复率"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed to my email within an hour.",
+                                    "a":  "espond",
+                                    "h":  "动词：回应（注意 -ed）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "reunite",
                       "gloss":  "重聚 · 重逢 · 再度联合",
                       "ipa":  "/ˌriːjuˈnaɪt/",
@@ -6542,6 +7361,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "risk",
+                      "gloss":  "风险 · 危险 | v. 冒……的危险",
+                      "ipa":  "/rɪsk/",
+                      "pos":  "n.",
+                      "file":  "cards/r/risk.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "意大利语 risco（礁石、危难）——一说源自商船出海所冒的风浪与劫掠（中世纪地中海做生意，货装船出海，能不能回来没人敢打包票：礁石、风浪、海盗，哪一样撞上都血本无归。意大利商人把这一趟的不确定叫 risco。后来凡「可能赔本、可能受伤」的事，都叫 risk——它说的从来不是灾难本身，而是灾难可能落下来的那个概率。） → \"出海可能赔的那一趟 → 风险 → 危险 → 动词：拿……去冒险\" → 风险",
+                      "scene":  "risk = 木桌边沿上立着一只玻璃瓶，插着几枝红花，瓶底已经有半截探出桌沿；一只手正从椅背上抬起来，还没够到——它现在还没掉，可谁都知道下一秒会发生什么。",
+                      "q":  [
+                                {
+                                    "q":  "The village is at \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of flooding.",
+                                    "a":  "isk",
+                                    "h":  "名词：处于危险（at risk of）"
+                                },
+                                {
+                                    "q":  "She took a big \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by quitting her job.",
+                                    "a":  "isk",
+                                    "h":  "名词：冒险（take a risk）"
+                                },
+                                {
+                                    "q":  "You run the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of being late.",
+                                    "a":  "isk",
+                                    "h":  "名词：有……的危险"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed losing everything he had.",
+                                    "a":  "isk",
+                                    "h":  "动词：冒险做（risk doing）"
+                                },
+                                {
+                                    "q":  "Loose wires are a fire \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "azard",
+                                    "h":  "名词：隐患（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "role",
+                      "gloss":  "角色 | 作用 · 职责 | 职位",
+                      "ipa":  "/rəʊl/",
+                      "pos":  "n.",
+                      "file":  "cards/r/role.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "法语 rôle ← 古法语 rolle（纸卷）← 拉丁 rotulus（小卷）← rota（轮）（中世纪演戏，台上的人背不下来全部台词，就只抄自己那几段在一张小纸卷上——那张卷子叫 rolle。谁手里拿哪一卷，谁就演哪个人。papel、roll、rôle 都是「卷」这个词的后代。手里那卷台词，慢慢就成了「角色」，再引申成一个人该担的「职责」。） → \"演员手里的台词卷 → 角色 → 一个人在事情里担的位置、作用、职责\" → 角色 | 作用",
+                      "scene":  "role = 小馆子里正忙着：一个侍者端着盘子在桌间穿行，灶台后厨师低头翻锅，柜台边的人收钱记账，客人围着桌子等——一间屋子，每人守着一个位置，各干一段。",
+                      "q":  [
+                                {
+                                    "q":  "She plays an important \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the team.",
+                                    "a":  "ole",
+                                    "h":  "名词：作用（play a role in）"
+                                },
+                                {
+                                    "q":  "He took on the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of team leader.",
+                                    "a":  "ole",
+                                    "h":  "名词：角色（the role of）"
+                                },
+                                {
+                                    "q":  "Teachers are \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e models for many children.",
+                                    "a":  "ole",
+                                    "h":  "名词：榜样（role model）"
+                                },
+                                {
+                                    "q":  "The main \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the novel is a young doctor.",
+                                    "a":  "haracter",
+                                    "h":  "名词：人物（辨析）"
+                                },
+                                {
+                                    "q":  "She applied for a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the finance office.",
+                                    "a":  "osition",
+                                    "h":  "名词：职位（辨析）"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "satellite",
                       "gloss":  "卫星 · 人造卫星 · 附属",
                       "ipa":  "/ˈsætəlaɪt/",
@@ -6655,6 +7552,45 @@ window.WORDS_DATA = {
                                     "q":  "She felt \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about her English.",
                                     "a":  "nsecure",
                                     "h":  "形容词：缺乏自信的（insecure）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "seek",
+                      "gloss":  "寻找 | 寻求、争取 | seek to do 试图做",
+                      "ipa":  "/siːk/",
+                      "pos":  "v.",
+                      "file":  "cards/s/seek.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 sēcan（寻找）——与拉丁 sagire（察觉）同出印欧词根 *sāg-（sēcan 就是「去找」。老英语里它常跟「追、访、求」连在一起：找一个人、找一条路、找一个说法。它跟拉丁 sagire（嗅觉灵敏、察觉）是远亲——找，本来是靠鼻子一路闻过去的。过去式 sought 还留着那条老路。） → \"去找 → 寻找 → 寻求（帮助、意见、机会）→ seek to do：谋求去做\" → 寻找 | 寻求、争取 | seek to do 试图做",
+                      "scene":  "seek = 停车场边，一辆老爷车的引擎盖整个掀起来；男人上半身探进去，手在管线之间一段一段地摸，女人提着包站在旁边，眉头皱着——不是在等修好，是在找那个坏掉的点。",
+                      "q":  [
+                                {
+                                    "q":  "They are \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing a way out of the problem.",
+                                    "a":  "eek",
+                                    "h":  "动词：寻求"
+                                },
+                                {
+                                    "q":  "The company \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es to cut costs by ten percent.",
+                                    "a":  "eek",
+                                    "h":  "动词：力图（seek to do）"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e advice from her tutor last week.",
+                                    "a":  "ought",
+                                    "h":  "动词：seek 的过去式"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e out the best doctor in the city.",
+                                    "a":  "ought",
+                                    "h":  "动词：找出（seek out）"
+                                },
+                                {
+                                    "q":  "The police \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the whole building.",
+                                    "a":  "earch",
+                                    "h":  "动词：彻底搜查（辨析）"
                                 }
                             ]
                   },
@@ -7084,6 +8020,45 @@ window.WORDS_DATA = {
                                     "q":  "They always \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the end of the month.",
                                     "a":  "verspend",
                                     "h":  "动词：超支"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "stock",
+                      "gloss":  "库存 · 存货 | 股票 | 高汤 | v. 储备、备货",
+                      "ipa":  "/stɒk/",
+                      "pos":  "n.",
+                      "file":  "cards/s/stock.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "古英语 stocc（树干、木桩）→ 存货、本钱（stocc 原本是一根削平的木头、一根桩子。中世纪做买卖，货就堆在屋子后头的一根根木架、木桩上——「桩上那些东西」就是 stock。再往前一步：一家店的本钱、一个人攒下的家底，也叫 stock。后来公司把本钱切成一份一份卖，那份「家底」就是股票。高汤叫 stock，是因为它是一锅汤的「底子」。） → \"木桩 → 堆在桩上的货 → 存货、库存 → 家底、本钱 → 股票 → 一锅的底子 → 高汤；动词：备货\" → 库存",
+                      "scene":  "stock = 储藏室的门被推开：一排排木架上码着瓶瓶罐罐、布袋、纸箱，连通道都摆满；穿围裙的女人扶着门框往里看，一只猫从通道深处走过来——这一屋子都是备着还没卖出去的。",
+                      "q":  [
+                                {
+                                    "q":  "That size is currently out of \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "tock",
+                                    "h":  "名词：缺货（out of stock）"
+                                },
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed up on rice before the holiday.",
+                                    "a":  "tock",
+                                    "h":  "动词：囤货（stock up on）"
+                                },
+                                {
+                                    "q":  "He put half his savings into the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e market.",
+                                    "a":  "tock",
+                                    "h":  "名词：股市"
+                                },
+                                {
+                                    "q":  "The shop keeps a large \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of batteries.",
+                                    "a":  "tock",
+                                    "h":  "名词：存货"
+                                },
+                                {
+                                    "q":  "She bought a few \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in the railway company.",
+                                    "a":  "hare",
+                                    "h":  "名词：股份（辨析）"
                                 }
                             ]
                   },
@@ -8172,6 +9147,7 @@ window.WORDS_DATA = {
                 "accordingly":  ".card.m1[data-word=\"accordingly\"]{--mst-ink:#1C2A3A;--mst-accent:#3DB9A5;--mst-paper:#F8F4EC;--mst-hero:linear-gradient(180deg, #FFFBF0 0%, #F8F4EC 100%);--mst-band:repeating-linear-gradient(90deg, #FF6E5B 0 12px, transparent 12px 14px, #FFD166 14px 26px, transparent 26px 28px, #3DB9A5 28px 40px, transparent 40px 42px, #8E7CC3 42px 54px, transparent 54px 56px);}",
                 "accurate":  ".card.m1[data-word=\"accurate\"]{--mst-ink:#242019;--mst-accent:#3A5A6E;--mst-paper:#F4EFE4;--mst-hero:repeating-linear-gradient(45deg,rgba(58,90,110,0.05) 0 2px,transparent 2px 12px),#F4EFE4);}",
                 "achieve":  ".card.m1[data-word=\"achieve\"]{--mst-ink:#1E1A14;--mst-accent:#C2762C;--mst-paper:#F2EEE4;--mst-hero:#F2EEE4;}",
+                "acquire":  ".card.m1[data-word=\"acquire\"]{--mst-ink:#20251C;--mst-accent:#47603F;--mst-paper:#F9F3E5;--mst-hero:repeating-linear-gradient(0deg,rgba(71,96,63,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(71,96,63,0.05) 0 1px,transparent 1px 26px),#F9F3E5);}",
                 "adapt":  ".card.m1[data-word=\"adapt\"]{--mst-ink:#1C241D;--mst-accent:#5F7F52;--mst-paper:#F2F3EE;--mst-hero:repeating-linear-gradient(180deg,rgba(95,127,82,0.07) 0 1px,transparent 1px 22px),#F2F3EE);}",
                 "add":  ".card.m1[data-word=\"add\"]{--mst-ink:#1E1913;--mst-accent:#B0563A;--mst-paper:#F8F3E8;--mst-hero:repeating-linear-gradient(180deg,rgba(176,86,58,0.07) 0 1px,transparent 1px 22px),#F8F3E8);}",
                 "administration":  ".card.m1[data-word=\"administration\"]{--mst-ink:#1B1B18;--mst-accent:#4A6472;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(74,100,114,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
@@ -8201,10 +9177,13 @@ window.WORDS_DATA = {
                 "author":  ".card.m1[data-word=\"author\"]{--mst-ink:#1C1915;--mst-accent:#8C5A3C;--mst-paper:#F8F1E1;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(140,90,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(140,90,60,0.06) 0%,transparent 72%),#F8F1E1);}",
                 "available":  ".card.m1[data-word=\"available\"]{--mst-ink:#1D1B14;--mst-accent:#8A7A3E;--mst-paper:#F7F3E6;--mst-hero:repeating-linear-gradient(0deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,122,62,0.05) 0 1px,transparent 1px 26px),#F7F3E6);}",
                 "balance":  ".card.m1[data-word=\"balance\"]{--mst-ink:#1B211F;--mst-accent:#3F6E72;--mst-paper:#F5F2E8;--mst-hero:radial-gradient(circle,rgba(63,110,114,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F5F2E8 0 62%,rgba(63,110,114,0.2) 62% 100%));}",
+                "behavior":  ".card.m1[data-word=\"behavior\"]{--mst-ink:#1F2328;--mst-accent:#3B5A78;--mst-paper:#FAF4E6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(59,90,120,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(59,90,120,0.06) 0%,transparent 72%),#FAF4E6);}",
+                "blood":  ".card.m1[data-word=\"blood\"]{--mst-ink:#241E1A;--mst-accent:#8E3B33;--mst-paper:#FAF5E9;--mst-hero:repeating-linear-gradient(45deg,rgba(142,59,51,0.05) 0 2px,transparent 2px 12px),#FAF5E9);}",
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
                 "campaign":  ".card.m1[data-word=\"campaign\"]{--mst-ink:#1C1915;--mst-accent:#A8552E;--mst-paper:#FAF2E3;--mst-hero:repeating-linear-gradient(45deg,rgba(168,85,46,0.05) 0 2px,transparent 2px 12px),#FAF2E3);}",
                 "capture":  ".card.m1[data-word=\"capture\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
                 "career":  ".card.m1[data-word=\"career\"]{--mst-ink:#191A17;--mst-accent:#33463A;--mst-paper:#F5EFE1;--mst-hero:#F5EFE1;}",
+                "case":  ".card.m1[data-word=\"case\"]{--mst-ink:#22261F;--mst-accent:#4C6B4A;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(76,107,74,0.07) 0 1px,transparent 1px 22px),#F7F2E6);}",
                 "catch":  ".card.m1[data-word=\"catch\"]{--mst-ink:#1A1B17;--mst-accent:#B0623C;--mst-paper:#FBF5E9;--mst-hero:radial-gradient(circle,rgba(176,98,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5E9);}",
                 "choice":  ".card.m1[data-word=\"choice\"]{--mst-ink:#1C1915;--mst-accent:#9C6B3E;--mst-paper:#FBF4E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(156,107,62,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(156,107,62,0.06) 0%,transparent 72%),#FBF4E6);}",
                 "community":  ".card.m1[data-word=\"community\"]{--mst-ink:#1D1E16;--mst-accent:#5C7A3F;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(92,122,63,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(92,122,63,0.06) 0%,transparent 72%),#F7F3E8);}",
@@ -8213,6 +9192,7 @@ window.WORDS_DATA = {
                 "comprise":  ".card.m1[data-word=\"comprise\"]{--mst-ink:#191E26;--mst-accent:#4C6079;--mst-paper:#F1F2F4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(76,96,121,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(76,96,121,0.06) 0%,transparent 72%),#F1F2F4);}",
                 "concentrate":  ".card.m1[data-word=\"concentrate\"]{--mst-ink:#191E2E;--mst-accent:#3F5FA8;--mst-paper:#EFEFF3;--mst-hero:#EFEFF3;}",
                 "concern":  ".card.m1[data-word=\"concern\"]{--mst-ink:#1B1A17;--mst-accent:#3E6470;--mst-paper:#F7F1E2;--mst-hero:repeating-linear-gradient(45deg,rgba(62,100,112,0.05) 0 2px,transparent 2px 12px),#F7F1E2);}",
+                "condition":  ".card.m1[data-word=\"condition\"]{--mst-ink:#212426;--mst-accent:#4C607A;--mst-paper:#F6F1E6;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(76,96,122,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(76,96,122,0.06) 0%,transparent 72%),#F6F1E6);}",
                 "conform":  ".card.m1[data-word=\"conform\"]{--mst-ink:#24201B;--mst-accent:#B8734E;--mst-paper:#F6F1E7;--mst-hero:linear-gradient(180deg,#F4E3D4 0%,#EDD3BE 45%,#E2C2A6 100%);--mst-band:repeating-linear-gradient(90deg, #B8734E 0 22px, transparent 22px 24px, #7E8E9B 24px 46px, transparent 46px 48px, #7A8B5C 48px 70px, transparent 70px 72px);}",
                 "congress":  ".card.m1[data-word=\"congress\"]{--mst-ink:#1A1A18;--mst-accent:#3E4A56;--mst-paper:#F5EFE2;--mst-hero:#F5EFE2;}",
                 "consider":  ".card.m1[data-word=\"consider\"]{--mst-ink:#1A1B18;--mst-accent:#4B6180;--mst-paper:#F6F2E8;--mst-hero:repeating-linear-gradient(45deg,rgba(75,97,128,0.05) 0 2px,transparent 2px 12px),#F6F2E8);}",
@@ -8230,10 +9210,14 @@ window.WORDS_DATA = {
                 "correlate":  ".card.m1[data-word=\"correlate\"]{--mst-ink:#14191C;--mst-accent:#2A8FB0;--mst-paper:#F0F2EF;--mst-hero:#F0F2EF;}",
                 "court":  ".card.m1[data-word=\"court\"]{--mst-ink:#1A1815;--mst-accent:#5A4632;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(180deg,rgba(90,70,50,0.07) 0 1px,transparent 1px 22px),#F8F2E5);}",
                 "create":  ".card.m1[data-word=\"create\"]{--mst-ink:#1D1913;--mst-accent:#A85C3A;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(168,92,58,0.05) 0 2px,transparent 2px 12px),#F7F2E7);}",
+                "current":  ".card.m1[data-word=\"current\"]{--mst-ink:#23261F;--mst-accent:#5B6A46;--mst-paper:#F9F4E8;--mst-hero:radial-gradient(circle,rgba(91,106,70,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F4E8);}",
+                "data":  ".card.m1[data-word=\"data\"]{--mst-ink:#20262A;--mst-accent:#4A6478;--mst-paper:#F8F4E8;--mst-hero:radial-gradient(circle,rgba(74,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F4E8);}",
+                "decade":  ".card.m1[data-word=\"decade\"]{--mst-ink:#1F241B;--mst-accent:#4E6644;--mst-paper:#F7F1E0;--mst-hero:repeating-linear-gradient(45deg,rgba(78,102,68,0.05) 0 2px,transparent 2px 12px),#F7F1E0);}",
                 "declare":  ".card.m1[data-word=\"declare\"]{--mst-ink:#201915;--mst-accent:#96544E;--mst-paper:#F8F1E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(150,84,78,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(150,84,78,0.06) 0%,transparent 72%),#F8F1E4);}",
                 "derive":  ".card.m1[data-word=\"derive\"]{--mst-ink:#17201F;--mst-accent:#3F6E68;--mst-paper:#F0F2F1;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(63,110,104,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,110,104,0.06) 0%,transparent 72%),#F0F2F1);}",
                 "deserve":  ".card.m1[data-word=\"deserve\"]{--mst-ink:#211A1C;--mst-accent:#B0863F;--mst-paper:#F6EFE3;--mst-hero:#F6EFE3;}",
                 "develop":  ".card.m1[data-word=\"develop\"]{--mst-ink:#1A2B1A;--mst-accent:#7CB342;--mst-paper:#F2F1E4;--mst-hero:linear-gradient(180deg, #CFE8F4 0%, #EAF0D8 45%, #DCD3B8 85%, #C6B49A 100%);--mst-band:repeating-linear-gradient(90deg, #B3E5FC 0 22px, transparent 22px 24px, #7CB342 24px 46px, transparent 46px 48px, #FFC107 48px 70px, transparent 70px 72px, #2E7D32 72px 94px, transparent 94px 96px);}",
+                "development":  ".card.m1[data-word=\"development\"]{--mst-ink:#23281D;--mst-accent:#4F6B45;--mst-paper:#F6F1E2;--mst-hero:repeating-linear-gradient(0deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),#F6F1E2);}",
                 "dilemma":  ".card.m1[data-word=\"dilemma\"]{--mst-ink:#25201A;--mst-accent:#A2642E;--mst-paper:#F5F0E6;--mst-hero:repeating-linear-gradient(45deg,rgba(162,100,46,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F5F0E6 0 62%,rgba(162,100,46,0.2) 62% 100%));}",
                 "distinguish":  ".card.m1[data-word=\"distinguish\"]{--mst-ink:#1E2024;--mst-accent:#C2607A;--mst-paper:#FBFAF7;--mst-hero:#F0EEE9;}",
                 "distribute":  ".card.m1[data-word=\"distribute\"]{--mst-ink:#221C14;--mst-accent:#8A6A3C;--mst-paper:#F3F0EA;--mst-hero:radial-gradient(circle,rgba(138,106,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F0EA);}",
@@ -8260,8 +9244,10 @@ window.WORDS_DATA = {
                 "expand":  ".card.m1[data-word=\"expand\"]{--mst-ink:#161B1E;--mst-accent:#2A7FA6;--mst-paper:#F2F4F2;--mst-hero:radial-gradient(circle,rgba(42,127,166,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F2F4F2);}",
                 "expose":  ".card.m1[data-word=\"expose\"]{--mst-ink:#1C1418;--mst-accent:#A8325A;--mst-paper:#F5F0EA;--mst-hero:#F5F0EA;}",
                 "facilitate":  ".card.m1[data-word=\"facilitate\"]{--mst-ink:#18241D;--mst-accent:#3E8A6E;--mst-paper:#EFF3F0;--mst-hero:radial-gradient(circle,rgba(62,138,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#EFF3F0);}",
+                "factor":  ".card.m1[data-word=\"factor\"]{--mst-ink:#1F2429;--mst-accent:#3D5E72;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(61,94,114,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(61,94,114,0.06) 0%,transparent 72%),#F9F3E6);}",
                 "fall":  ".card.m1[data-word=\"fall\"]{--mst-ink:#1D1912;--mst-accent:#A8493A;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(circle,rgba(168,73,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E6);}",
                 "fasten":  ".card.m1[data-word=\"fasten\"]{--mst-ink:#0A1220;--mst-accent:#141C2E;--mst-paper:#F1EFEA;--mst-hero:#F1EFEA;--mst-band:repeating-linear-gradient(90deg, #F08A24 0 22px, transparent 22px 24px, #F5C042 24px 46px, transparent 46px 48px, #8A98AD 48px 70px, transparent 70px 72px, #2AA85B 72px 94px, transparent 94px 96px);}",
+                "figure":  ".card.m1[data-word=\"figure\"]{--mst-ink:#1A1611;--mst-accent:#6B5433;--mst-paper:#F2E9D6;--mst-hero:#F2E9D6;}",
                 "finally":  ".card.m1[data-word=\"finally\"]{--mst-ink:#F2EEE4;--mst-accent:#D9A05B;--mst-paper:#1D2226;--mst-hero:#1D2226;}",
                 "flexible":  ".card.m1[data-word=\"flexible\"]{--mst-ink:#222B20;--mst-accent:#5C7D4A;--mst-paper:#EEF1E9;--mst-hero:repeating-linear-gradient(180deg,rgba(92,125,74,0.07) 0 1px,transparent 1px 22px),#EEF1E9);}",
                 "force":  ".card.m1[data-word=\"force\"]{--mst-ink:#1B1813;--mst-accent:#A8623A;--mst-paper:#F5F1E7;--mst-hero:#F5F1E7;}",
@@ -8272,6 +9258,7 @@ window.WORDS_DATA = {
                 "formula":  ".card.m1[data-word=\"formula\"]{--mst-ink:#20241F;--mst-accent:#243329;--mst-paper:#F4EEE0;--mst-hero:#F4EEE0;}",
                 "formulate":  ".card.m1[data-word=\"formulate\"]{--mst-ink:#201C17;--mst-accent:#A85C2E;--mst-paper:#F5F0E6;--mst-hero:#F5F0E6;}",
                 "frequent":  ".card.m1[data-word=\"frequent\"]{--mst-ink:#1C1A15;--mst-accent:#96544E;--mst-paper:#F6F3E9;--mst-hero:repeating-linear-gradient(180deg,rgba(150,84,78,0.07) 0 1px,transparent 1px 22px),#F6F3E9);}",
+                "generate":  ".card.m1[data-word=\"generate\"]{--mst-ink:#241E15;--mst-accent:#B06A30;--mst-paper:#FAF3E1;--mst-hero:repeating-linear-gradient(180deg,rgba(176,106,48,0.07) 0 1px,transparent 1px 22px),#FAF3E1);}",
                 "glimpse":  ".card.m1[data-word=\"glimpse\"]{--mst-ink:#22201B;--mst-accent:#3F6B5C;--mst-paper:#F2F0E9;--mst-hero:repeating-linear-gradient(0deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),#F2F0E9);}",
                 "gregarious":  ".card.m1[data-word=\"gregarious\"]{--mst-ink:#241C16;--mst-accent:#D2703A;--mst-paper:#FAF3E7;--mst-hero:radial-gradient(circle,rgba(210,112,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#FAF3E7 0 62%,rgba(210,112,58,0.2) 62% 100%));}",
                 "ground":  ".card.m1[data-word=\"ground\"]{--mst-ink:#1A1B16;--mst-accent:#6E7A3E;--mst-paper:#FAF5E9;--mst-hero:radial-gradient(circle,rgba(110,122,62,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FAF5E9);}",
@@ -8305,12 +9292,16 @@ window.WORDS_DATA = {
                 "officer":  ".card.m1[data-word=\"officer\"]{--mst-ink:#191A18;--mst-accent:#3A4753;--mst-paper:#F4EEE1;--mst-hero:#F4EEE1;}",
                 "official":  ".card.m1[data-word=\"official\"]{--mst-ink:#191B1C;--mst-accent:#3C566F;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(60,86,111,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
                 "ongoing":  ".card.m1[data-word=\"ongoing\"]{--mst-ink:#0A1A18;--mst-accent:#0C3634;--mst-paper:#EFF5F2;--mst-hero:#EFF5F2;--mst-band:repeating-linear-gradient(90deg, #2AA198 0 22px, transparent 22px 24px, #F0A93C 24px 46px, transparent 46px 48px, #7B5EA7 48px 70px, transparent 70px 72px, #E86A5A 72px 94px, transparent 94px 96px);}",
+                "opportunity":  ".card.m1[data-word=\"opportunity\"]{--mst-ink:#1F2624;--mst-accent:#3E6B62;--mst-paper:#F7F0DF;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(62,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(62,107,98,0.06) 0%,transparent 72%),#F7F0DF);}",
                 "organization":  ".card.m1[data-word=\"organization\"]{--mst-ink:#1B1A16;--mst-accent:#5F7248;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),#F8F2E5);}",
                 "period":  ".card.m1[data-word=\"period\"]{--mst-ink:#1B1916;--mst-accent:#8C6A3C;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(140,106,60,0.05) 0 2px,transparent 2px 12px),#FAF4E8);}",
                 "persist":  ".card.m1[data-word=\"persist\"]{--mst-ink:#1C211A;--mst-accent:#6B8A4A;--mst-paper:#F3F1E6;--mst-hero:radial-gradient(circle,rgba(107,138,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F1E6);}",
                 "player":  ".card.m1[data-word=\"player\"]{--mst-ink:#181B18;--mst-accent:#2F6B4F;--mst-paper:#F3EEE2;--mst-hero:repeating-linear-gradient(45deg,rgba(47,107,79,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F3EEE2 0 62%,rgba(47,107,79,0.2) 62% 100%));}",
                 "political":  ".card.m1[data-word=\"political\"]{--mst-ink:#191B20;--mst-accent:#3E4E6B;--mst-paper:#F4F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(62,78,107,0.07) 0 1px,transparent 1px 22px),#F4F2EC);}",
+                "position":  ".card.m1[data-word=\"position\"]{--mst-ink:#24241F;--mst-accent:#5B6E8C;--mst-paper:#FAF5E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(91,110,140,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(91,110,140,0.06) 0%,transparent 72%),#FAF5E9);}",
                 "postpone":  ".card.m1[data-word=\"postpone\"]{--mst-ink:#232729;--mst-accent:#4C6E86;--mst-paper:#F1F2F0;--mst-hero:repeating-linear-gradient(180deg,rgba(76,110,134,0.07) 0 1px,transparent 1px 22px),#F1F2F0);}",
+                "power":  ".card.m1[data-word=\"power\"]{--mst-ink:#1A1E29;--mst-accent:#3C4A6B;--mst-paper:#F4EDDC;--mst-hero:#F4EDDC;}",
+                "practice":  ".card.m1[data-word=\"practice\"]{--mst-ink:#241F19;--mst-accent:#8C5A3C;--mst-paper:#FBF5E7;--mst-hero:repeating-linear-gradient(180deg,rgba(140,90,60,0.07) 0 1px,transparent 1px 22px),#FBF5E7);}",
                 "predict":  ".card.m1[data-word=\"predict\"]{--mst-ink:#1B1720;--mst-accent:#5D4A8A;--mst-paper:#F4F1EA;--mst-hero:#F4F1EA;}",
                 "president":  ".card.m1[data-word=\"president\"]{--mst-ink:#1B1815;--mst-accent:#7A3B3B;--mst-paper:#F5F2E9;--mst-hero:repeating-linear-gradient(180deg,rgba(122,59,59,0.07) 0 1px,transparent 1px 22px),#F5F2E9);}",
                 "prevent":  ".card.m1[data-word=\"prevent\"]{--mst-ink:#161A1E;--mst-accent:#D3A61F;--mst-paper:#F4F1E6;--mst-hero:#F4F1E6;}",
@@ -8321,19 +9312,27 @@ window.WORDS_DATA = {
                 "project":  ".card.m1[data-word=\"project\"]{--mst-ink:#F2EFE6;--mst-accent:#C79A5B;--mst-paper:#1E2422;--mst-hero:#1E2422;}",
                 "proof":  ".card.m1[data-word=\"proof\"]{--mst-ink:#0A1A18;--mst-accent:#0E2E2A;--mst-paper:#F2EFE4;--mst-hero:#F2EFE4;--mst-band:repeating-linear-gradient(90deg, #2DD4BF 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #A3282A 48px 70px, transparent 70px 72px, #8B6F47 72px 94px, transparent 94px 96px);}",
                 "prospect":  ".card.m1[data-word=\"prospect\"]{--mst-ink:#2A231B;--mst-accent:#B07142;--mst-paper:#F4EFE8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(176,113,66,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(176,113,66,0.06) 0%,transparent 72%),#F4EFE8);}",
+                "quickly":  ".card.m1[data-word=\"quickly\"]{--mst-ink:#241F19;--mst-accent:#B4503C;--mst-paper:#F9F4E4;--mst-hero:repeating-linear-gradient(0deg,rgba(180,80,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(180,80,60,0.05) 0 1px,transparent 1px 26px),#F9F4E4);}",
                 "quota":  ".card.m1[data-word=\"quota\"]{--mst-ink:#1E1B19;--mst-accent:#A33B32;--mst-paper:#F1EEE9;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(163,59,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(163,59,50,0.06) 0%,transparent 72%),#F1EEE9);}",
+                "rate":  ".card.m1[data-word=\"rate\"]{--mst-ink:#1F2624;--mst-accent:#3F6270;--mst-paper:#F7F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(63,98,112,0.05) 0 2px,transparent 2px 12px),#F7F1E4);}",
                 "realize":  ".card.m1[data-word=\"realize\"]{--mst-ink:#1D1915;--mst-accent:#A8702E;--mst-paper:#FAF3E3;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,112,46,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,112,46,0.06) 0%,transparent 72%),#FAF3E3);}",
+                "recently":  ".card.m1[data-word=\"recently\"]{--mst-ink:#22251C;--mst-accent:#586B4A;--mst-paper:#F8F2E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(88,107,74,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(88,107,74,0.06) 0%,transparent 72%),#F8F2E4);}",
                 "reduce":  ".card.m1[data-word=\"reduce\"]{--mst-ink:#262423;--mst-accent:#B5533C;--mst-paper:#F5EDE8;--mst-hero:#F5EDE8;}",
                 "reflect":  ".card.m1[data-word=\"reflect\"]{--mst-ink:#232030;--mst-accent:#6A5C86;--mst-paper:#F0EEF3;--mst-hero:repeating-linear-gradient(180deg,rgba(106,92,134,0.07) 0 1px,transparent 1px 22px),#F0EEF3);}",
                 "reform":  ".card.m1[data-word=\"reform\"]{--mst-ink:#1A1610;--mst-accent:#A8452F;--mst-paper:#F4EEE2;--mst-hero:linear-gradient(180deg, #F6E6CE 0%, #EFD9BC 40%, #E2C9A5 100%);--mst-band:repeating-linear-gradient(90deg, #A8452F 0 22px, transparent 22px 24px, #D98A24 24px 46px, transparent 46px 48px, #2E8B7F 48px 70px, transparent 70px 72px, #3E4E66 72px 94px, transparent 94px 96px);}",
                 "relationship":  ".card.m1[data-word=\"relationship\"]{--mst-ink:#1C1917;--mst-accent:#6B3B48;--mst-paper:#FAF3E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(107,59,72,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(107,59,72,0.06) 0%,transparent 72%),#FAF3E7);}",
                 "represent":  ".card.m1[data-word=\"represent\"]{--mst-ink:#191A18;--mst-accent:#3C4734;--mst-paper:#F5EFE2;--mst-hero:#F5EFE2;}",
+                "require":  ".card.m1[data-word=\"require\"]{--mst-ink:#26291E;--mst-accent:#7A8F4E;--mst-paper:#FBF6E8;--mst-hero:repeating-linear-gradient(0deg,rgba(122,143,78,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,143,78,0.05) 0 1px,transparent 1px 26px),#FBF6E8);}",
+                "response":  ".card.m1[data-word=\"response\"]{--mst-ink:#22261F;--mst-accent:#4A6D5E;--mst-paper:#FAF5E5;--mst-hero:repeating-linear-gradient(45deg,rgba(74,109,94,0.05) 0 2px,transparent 2px 12px),#FAF5E5);}",
                 "reunite":  ".card.m1[data-word=\"reunite\"]{--mst-ink:#2A1F1A;--mst-accent:#E05C6E;--mst-paper:#FCF6EE;--mst-hero:linear-gradient(180deg, #FFFCF5 0%, #FBE9EC 45%, #FCF6EE 100%);--mst-band:repeating-linear-gradient(90deg, #E05C6E 0 22px, transparent 22px 24px, #E9A93C 24px 46px, transparent 46px 48px, #5D8BD9 48px 70px, transparent 70px 72px, #3FA599 72px 94px, transparent 94px 96px);}",
                 "reverse":  ".card.m1[data-word=\"reverse\"]{--mst-ink:#1E1B3A;--mst-accent:#6B4EE6;--mst-paper:#F5EFE2;--mst-hero:linear-gradient(240deg, #EDE7FF 0%, #FBF5E8 45%, #FCE8E8 100%);--mst-band:repeating-linear-gradient(90deg, #6B4EE6 0 22px, transparent 22px 24px, #2EC4B6 24px 46px, transparent 46px 48px, #FF6B6B 48px 70px, transparent 70px 72px, #FFB627 72px 94px, transparent 94px 96px);}",
                 "revolve":  ".card.m1[data-word=\"revolve\"]{--mst-ink:#0A0E1A;--mst-accent:#F5B93F;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;--mst-band:repeating-linear-gradient(90deg, #F5B93F 0 22px, transparent 22px 24px, #E85A5A 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
+                "risk":  ".card.m1[data-word=\"risk\"]{--mst-ink:#191411;--mst-accent:#6A4438;--mst-paper:#F3EAD8;--mst-hero:#F3EAD8;}",
+                "role":  ".card.m1[data-word=\"role\"]{--mst-ink:#23201B;--mst-accent:#8E4A32;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(142,74,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(142,74,50,0.06) 0%,transparent 72%),linear-gradient(104deg,#F8F3E6 0 62%,rgba(142,74,50,0.2) 62% 100%));}",
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#0B1626;--mst-accent:#3D6FB8;--mst-paper:#F1EFE7;--mst-hero:#F1EFE7;--mst-band:repeating-linear-gradient(90deg, #3D6FB8 0 22px, transparent 22px 24px, #F5B93F 24px 46px, transparent 46px 48px, #5DD3D6 48px 70px, transparent 70px 72px, #C8CCD4 72px 94px, transparent 94px 96px);}",
                 "scene":  ".card.m1[data-word=\"scene\"]{--mst-ink:#1A1C1B;--mst-accent:#3E6470;--mst-paper:#F6F1E3;--mst-hero:repeating-linear-gradient(0deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),#F6F1E3);}",
                 "security":  ".card.m1[data-word=\"security\"]{--mst-ink:#1A1B1A;--mst-accent:#465F6E;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(circle,rgba(70,95,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F3E8);}",
+                "seek":  ".card.m1[data-word=\"seek\"]{--mst-ink:#1F2426;--mst-accent:#3F5568;--mst-paper:#F6F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(63,85,104,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,85,104,0.06) 0%,transparent 72%),#F6F0E2);}",
                 "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
                 "series":  ".card.m1[data-word=\"series\"]{--mst-ink:#1C1915;--mst-accent:#8A5A3C;--mst-paper:#FAF3E4;--mst-hero:repeating-linear-gradient(0deg,rgba(138,90,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,90,60,0.05) 0 1px,transparent 1px 26px),#FAF3E4);}",
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
@@ -8345,6 +9344,7 @@ window.WORDS_DATA = {
                 "source":  ".card.m1[data-word=\"source\"]{--mst-ink:#1A1C1B;--mst-accent:#3C6E7A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(60,110,122,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "space":  ".card.m1[data-word=\"space\"]{--mst-ink:#0B0F1E;--mst-accent:#F5EFE0;--mst-paper:#F5EFE0;--mst-hero:#F5EFE0;--mst-band:repeating-linear-gradient(90deg, #B77BC9 0 20px, transparent 20px 22px, #F4A340 22px 42px, transparent 42px 44px, #78D9E0 44px 64px, transparent 64px 66px, #E85D4A 66px 86px, transparent 86px 88px);}",
                 "spend":  ".card.m1[data-word=\"spend\"]{--mst-ink:#1D1812;--mst-accent:#9E5A33;--mst-paper:#F7F1E6;--mst-hero:repeating-linear-gradient(45deg,rgba(158,90,51,0.05) 0 2px,transparent 2px 12px),#F7F1E6);}",
+                "stock":  ".card.m1[data-word=\"stock\"]{--mst-ink:#1E2420;--mst-accent:#3F5D52;--mst-paper:#F8F2E3;--mst-hero:repeating-linear-gradient(45deg,rgba(63,93,82,0.05) 0 2px,transparent 2px 12px),#F8F2E3);}",
                 "sufficient":  ".card.m1[data-word=\"sufficient\"]{--mst-ink:#1B2B27;--mst-accent:#3F7A6A;--mst-paper:#EDF2F0;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(63,122,106,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,122,106,0.06) 0%,transparent 72%),#EDF2F0);}",
                 "support":  ".card.m1[data-word=\"support\"]{--mst-ink:#1A1C1A;--mst-accent:#41697B;--mst-paper:#FBF5E9;--mst-hero:repeating-linear-gradient(45deg,rgba(65,105,123,0.05) 0 2px,transparent 2px 12px),#FBF5E9);}",
                 "survive":  ".card.m1[data-word=\"survive\"]{--mst-ink:#2A241C;--mst-accent:#A8794A;--mst-paper:#F3EDE2;--mst-hero:#F3EDE2;}",

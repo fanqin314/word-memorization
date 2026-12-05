@@ -1,0 +1,116 @@
+{
+  "word": "generate",
+  "ipaUK": "ˈdʒenəreɪt",
+  "ipaUS": "ˈdʒenəreɪt",
+  "pos": "v.",
+  "gloss": "产生 · 生成 | 发（电） | 引起",
+  "skin": {
+    "name": "刚出炉的那个",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#FAF3E1", "paper2": "#E6D6B6",
+      "accent": "#B06A30", "accentSoft": "#F3DFC9",
+      "c2": "#4A6A62", "c2Soft": "#DAE6E2",
+      "c3": "#7B6242", "c3Soft": "#EADFC9",
+      "ink": "#241E15", "deep": "#2F2517"
+    }
+  },
+  "root": {
+    "stem": "拉丁 genus（种、族类）→ generare（生出来、产生）",
+    "origin": "genus 是「种」：genetic（基因的）、gene（基因）、genius（天生的才）都从这里来。generare 就是「让某种东西生出来」——一炉面包生出一炉，一台机器生出一度电，一条政策生出一堆争论。凡是「本来没有，后来有了」，都可以用 generate。",
+    "sense": "生出 → 产生（电、热、收入）→ 引起（兴趣、争论）→ 生成（内容）"
+  },
+  "family": [
+    { "pos": "n.", "w": "generation", "p": "/ˌdʒenəˈreɪʃn/", "m": "一代人；产生" },
+    { "pos": "n.", "w": "generator", "p": "/ˈdʒenəreɪtə/", "m": "发电机" },
+    { "pos": "adj.", "w": "generative", "p": "/ˈdʒenərətɪv/", "m": "能生成的（AI 里常说）" },
+    { "pos": "v.", "w": "regenerate", "p": "/rɪˈdʒenəreɪt/", "m": "再生、恢复" },
+    { "pos": "n.", "w": "gene", "p": "/dʒiːn/", "m": "基因（同根 genus）" },
+    { "pos": "adj.", "w": "genetic", "p": "/dʒəˈnetɪk/", "m": "遗传的" },
+    { "pos": "n.", "w": "power generation", "p": "/ˈpaʊə ˌdʒenəˈreɪʃn/", "m": "发电" }
+  ],
+  "scene": {
+    "main": "面包房里热气还没散：戴白帽的师傅两手托着一个刚出炉的面包，隔着柜台递过去；女顾客抬手接着，柜台旁的藤篮里还堆着刚烤好的——炉子一出，就多出这么一批",
+    "sub": "generare＝生出来：本来没有，炉子一开就有了",
+    "template": "generate",
+    "labels": ["一开炉就有了"]
+  },
+  "collocations": [
+    { "pattern": "generate electricity", "meaning": "发电" },
+    { "pattern": "generate income", "meaning": "带来收入" },
+    { "pattern": "generate interest", "meaning": "引起兴趣" },
+    { "pattern": "generate jobs", "meaning": "创造就业" },
+    { "pattern": "generate heat", "meaning": "产生热量" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plant can {{w}} enough power for 20,000 homes.",
+      "cn": "这座电厂发的电够两万户人家用。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The new factory will {{w}} hundreds of local jobs.",
+      "cn": "这家新工厂将为当地创造数百个就业岗位。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His talk {{w}}d a lot of interest among students.",
+      "cn": "他的讲座在学生中引起了很大兴趣。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Rubbing two sticks can {{w}} enough heat to start a fire.",
+      "cn": "搓两根木棍可以产生足够的热来生火。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "及物",
+      "text": "generate 必须带宾语：generate power / heat / income。不能单独说「generates」。",
+      "wrong": "The machine generates.",
+      "right": "The machine generates heat."
+    },
+    {
+      "tip": "generate / produce",
+      "text": "generate 多用于电、热、收入、兴趣这类「抽象产出」；produce 更泛，实物、农产品都常用。",
+      "wrong": "This farm generates 500 tons of rice a year.",
+      "right": "This farm produces 500 tons of rice a year."
+    },
+    {
+      "tip": "不用来说人",
+      "text": "「生孩子」不说 generate a baby，用 give birth to。",
+      "wrong": "She generated a baby last year.",
+      "right": "She gave birth to a baby last year."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["generate", "产生（电、热、收入、兴趣）", "generate electricity"],
+      ["produce", "生产（实物、农产品）", "produce steel"],
+      ["create", "创造（从无到有）", "create jobs"],
+      ["cause", "造成（多指坏结果）", "cause damage"],
+      ["yield", "产出（土地、投资）", "yield a profit"],
+      ["manufacture", "制造（工厂加工）", "manufacture cars"]
+    ],
+    "chant": "电气收入 generate，实物生产 produce，从无到有 create，坏结果 cause，土地投资 yield，工厂加工 manufacture。"
+  },
+  "fills": [
+    { "sentence": "Solar panels ___ electricity even on cloudy days.", "answer": "generate", "hint": "动词：发电" },
+    { "sentence": "The show ___d a lot of interest online.", "answer": "generate", "hint": "动词：引起（注意 -d）" },
+    { "sentence": "Tourism ___s income for the whole town.", "answer": "generate", "hint": "动词：带来（收入）" },
+    { "sentence": "Friction ___s heat between the parts.", "answer": "generate", "hint": "动词：产生（热）" },
+    { "sentence": "This region ___s most of the country's wheat.", "answer": "produce", "hint": "动词：生产（辨析）" }
+  ],
+  "review": [
+    "复述师傅递出炉面包的画面",
+    "记住 generate 必须带宾语",
+    "分清 generate 与 produce",
+    "说出 generare 的本义"
+  ],
+  "writeSample": "In a bakery still full of warmth a baker in a white cap holds out a fresh loaf across the counter, the woman reaching for it, baskets of new bread stacked beside."
+}

@@ -1,0 +1,116 @@
+{
+  "word": "risk",
+  "ipaUK": "rɪsk",
+  "ipaUS": "rɪsk",
+  "pos": "n.",
+  "gloss": "风险 · 危险 | v. 冒……的危险",
+  "skin": {
+    "name": "桌沿那只花瓶",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F3EAD8", "paper2": "#D8C9AA",
+      "accent": "#6A4438", "accentSoft": "#3B2A24",
+      "c2": "#7E6A3C", "c2Soft": "#3A3222",
+      "c3": "#4A5C5A", "c3Soft": "#262F2E",
+      "ink": "#191411", "deep": "#241A15"
+    }
+  },
+  "root": {
+    "stem": "意大利语 risco（礁石、危难）——一说源自商船出海所冒的风浪与劫掠",
+    "origin": "中世纪地中海做生意，货装船出海，能不能回来没人敢打包票：礁石、风浪、海盗，哪一样撞上都血本无归。意大利商人把这一趟的不确定叫 risco。后来凡「可能赔本、可能受伤」的事，都叫 risk——它说的从来不是灾难本身，而是灾难可能落下来的那个概率。",
+    "sense": "出海可能赔的那一趟 → 风险 → 危险 → 动词：拿……去冒险"
+  },
+  "family": [
+    { "pos": "adj.", "w": "risky", "p": "/ˈrɪski/", "m": "有风险的" },
+    { "pos": "adj.", "w": "risk-free", "p": "/ˈrɪsk friː/", "m": "无风险的" },
+    { "pos": "n.", "w": "risk-taking", "p": "/ˈrɪsk teɪkɪŋ/", "m": "冒险（行为）" },
+    { "pos": "n.", "w": "hazard", "p": "/ˈhæzəd/", "m": "隐患（具体危险源）" },
+    { "pos": "n.", "w": "danger", "p": "/ˈdeɪndʒə/", "m": "危险" },
+    { "pos": "n.", "w": "insurance", "p": "/ɪnˈʃʊərəns/", "m": "保险（把风险转出去）" },
+    { "pos": "n.", "w": "venture", "p": "/ˈventʃə/", "m": "冒险事业、创业" }
+  ],
+  "scene": {
+    "main": "木桌边沿上立着一只玻璃瓶，插着几枝红花，瓶底已经有半截探出桌沿；一只手正从椅背上抬起来，还没够到——它现在还没掉，可谁都知道下一秒会发生什么",
+    "sub": "risco＝出海那一趟的不确定：不是已经翻了，是可能会翻",
+    "template": "risk",
+    "labels": ["还没掉，但快了"]
+  },
+  "collocations": [
+    { "pattern": "at risk", "meaning": "处于危险中" },
+    { "pattern": "take a risk", "meaning": "冒一次险" },
+    { "pattern": "run the risk of", "meaning": "有……的危险" },
+    { "pattern": "at the risk of", "meaning": "冒着……的风险" },
+    { "pattern": "risk doing sth", "meaning": "冒险做某事" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children who skip breakfast are at greater {{w}} of poor grades.",
+      "cn": "不吃早饭的孩子成绩差的风险更大。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You run the {{w}} of losing everything if you bet it all.",
+      "cn": "如果全押上去，你就有输光一切的风险。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He risked his life to pull the driver out.",
+      "cn": "他冒着生命危险把司机拉了出来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company took a big {{w}} by entering that market.",
+      "cn": "这家公司进入那个市场是冒了很大风险的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "risk doing",
+      "text": "risk 后接动名词表「冒险做某事」，不接 to do。",
+      "wrong": "He risked to lose his job.",
+      "right": "He risked losing his job."
+    },
+    {
+      "tip": "at risk of",
+      "text": "「有……的危险」是 at risk of + 名词/动名词，不是 at risk to。",
+      "wrong": "The species is at risk to disappear.",
+      "right": "The species is at risk of disappearing."
+    },
+    {
+      "tip": "可数",
+      "text": "表「风险」时可数：a risk / risks；泛指「危险」时才不可数。",
+      "wrong": "Smoking carries many risk.",
+      "right": "Smoking carries many risks."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["risk", "风险（可能损失的概率）", "at risk of"],
+      ["danger", "危险（正在逼近的）", "in danger"],
+      ["hazard", "隐患（具体的危险源）", "a fire hazard"],
+      ["threat", "威胁（有人/有物要伤你）", "a threat to peace"],
+      ["peril", "危难（书面、严重）", "in great peril"],
+      ["chance", "可能性；偶然", "a chance of rain"]
+    ],
+    "chant": "可能损失 risk，正在逼近 danger，具体隐患 hazard，外来威胁 threat，书面危难 peril，偶然可能 chance。"
+  },
+  "fills": [
+    { "sentence": "The village is at ___ of flooding.", "answer": "risk", "hint": "名词：处于危险（at risk of）" },
+    { "sentence": "She took a big ___ by quitting her job.", "answer": "risk", "hint": "名词：冒险（take a risk）" },
+    { "sentence": "You run the ___ of being late.", "answer": "risk", "hint": "名词：有……的危险" },
+    { "sentence": "He ___ed losing everything he had.", "answer": "risk", "hint": "动词：冒险做（risk doing）" },
+    { "sentence": "Loose wires are a fire ___.", "answer": "hazard", "hint": "名词：隐患（辨析）" }
+  ],
+  "review": [
+    "复述桌沿花瓶的画面",
+    "记住 risk doing 的用法",
+    "分清 risk 与 danger / hazard",
+    "说出 at risk of 的搭配"
+  ],
+  "writeSample": "A glass vase of red flowers stands at the very edge of a wooden table, half its base already past the rim, while a hand rises from the chair back, not yet close enough."
+}

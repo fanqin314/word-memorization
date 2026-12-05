@@ -1,0 +1,116 @@
+{
+  "word": "blood",
+  "ipaUK": "blʌd",
+  "ipaUS": "blʌd",
+  "pos": "n.",
+  "gloss": "血 · 血液 | 血统、血亲",
+  "skin": {
+    "name": "袖口卷起来那一下",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#FAF5E9", "paper2": "#E6DBC3",
+      "accent": "#8E3B33", "accentSoft": "#F1DAD2",
+      "c2": "#4C6B72", "c2Soft": "#DAE6E7",
+      "c3": "#7B6B4C", "c3Soft": "#EAE2CE",
+      "ink": "#241E1A", "deep": "#2C201C"
+    }
+  },
+  "root": {
+    "stem": "古英语 blōd，与德语 Blut、荷兰语 bloed 同源",
+    "origin": "这个词从日耳曼老家一路传下来，几千年没换过：blōd。古人很早就会看血——流血不止就是死，血少就是虚，血的颜色是活的颜色。等到要讲「一家人」的时候，也没有别的说法比「同一条血」更实在，于是 blood 又成了「血统」。",
+    "sense": "身上的血 → 血液 → 生命、血气 → 同一血脉 → 血统、血亲"
+  },
+  "family": [
+    { "pos": "v.", "w": "bleed", "p": "/bliːd/", "m": "流血（过去式 bled）" },
+    { "pos": "adj.", "w": "bloody", "p": "/ˈblʌdi/", "m": "血淋淋的" },
+    { "pos": "adj.", "w": "bloodless", "p": "/ˈblʌdləs/", "m": "不流血的；无血色的" },
+    { "pos": "n.", "w": "bloodstream", "p": "/ˈblʌdstriːm/", "m": "血流、血液循环" },
+    { "pos": "n.", "w": "blood pressure", "p": "/ˈblʌd preʃə/", "m": "血压" },
+    { "pos": "n.", "w": "blood vessel", "p": "/ˈblʌd vesl/", "m": "血管" },
+    { "pos": "adj.", "w": "cold-blooded", "p": "/ˌkəʊld ˈblʌdɪd/", "m": "冷血的；冷酷的" }
+  ],
+  "scene": {
+    "main": "诊室里，护士把病人的袖子卷到肘上，绑带勒紧，一手举着一支小玻璃管对着光看，另一手按着棉球；病人靠在蓝椅上，头微微转开——几毫升血，能说出全身的事",
+    "sub": "blōd＝身上那条活的河：几毫升就能看出全身",
+    "template": "blood",
+    "labels": ["几毫升看全身"]
+  },
+  "collocations": [
+    { "pattern": "blood pressure", "meaning": "血压" },
+    { "pattern": "draw blood", "meaning": "抽血" },
+    { "pattern": "in cold blood", "meaning": "冷血地、蓄意地" },
+    { "pattern": "blood type", "meaning": "血型" },
+    { "pattern": "blood vessel", "meaning": "血管" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The nurse took a sample of {{w}} for testing.",
+      "cn": "护士取了血样去化验。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Regular exercise helps keep {{w}} pressure under control.",
+      "cn": "规律运动有助于控制血压。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His {{w}} type is O, so he can give to many.",
+      "cn": "他是 O 型血，可以输给很多人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two families are related by {{w}}.",
+      "cn": "这两家有血缘关系。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数",
+      "text": "blood 不可数，不说 a blood 或 bloods；说「一滴血」用 a drop of blood。",
+      "wrong": "There was a blood on the floor.",
+      "right": "There was blood on the floor."
+    },
+    {
+      "tip": "blood / bleed",
+      "text": "blood 是名词，bleed 是动词「流血」，过去式 bled。",
+      "wrong": "His hand was blooding.",
+      "right": "His hand was bleeding."
+    },
+    {
+      "tip": "搭配",
+      "text": "「量血压」是 take one's blood pressure；「抽血」是 draw blood 或 take a blood sample。",
+      "wrong": "The doctor counted my blood pressure.",
+      "right": "The doctor took my blood pressure."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["blood", "血（名词）", "blood pressure"],
+      ["bleed", "流血（动词）", "his nose is bleeding"],
+      ["vein", "静脉（血管）", "a blue vein"],
+      ["plasma", "血浆", "blood plasma"],
+      ["ancestry", "血统、祖先（书面）", "of Irish ancestry"],
+      ["gore", "（凝固的）血污（文学）", "covered in gore"]
+    ],
+    "chant": "身上之血 blood，正在流血 bleed，静脉血管 vein，血浆 plasma，书面血统 ancestry，文学血污 gore。"
+  },
+  "fills": [
+    { "sentence": "The nurse took my ___ pressure first.", "answer": "blood", "hint": "名词：血压" },
+    { "sentence": "There was ___ on his shirt.", "answer": "blood", "hint": "名词：血（不可数）" },
+    { "sentence": "They are related by ___, not by marriage.", "answer": "blood", "hint": "名词：血统、血缘" },
+    { "sentence": "His nose started to ___ after the fall.", "answer": "bleed", "hint": "动词：流血" },
+    { "sentence": "The cut ___ for ten minutes.", "answer": "bled", "hint": "动词：bleed 的过去式" }
+  ],
+  "review": [
+    "复述护士举着血管的画面",
+    "记住 blood 不可数",
+    "分清 blood 与 bleed",
+    "说出 take one's blood pressure"
+  ],
+  "writeSample": "In a clinic a nurse rolls a patient's sleeve to the elbow, tightens the band, and holds a small glass tube up to the light, while the patient turns his head away in the blue chair."
+}
