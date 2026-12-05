@@ -1,0 +1,115 @@
+{
+  "word": "contain",
+  "ipaUK": "kənˈteɪn",
+  "ipaUS": "kənˈteɪn",
+  "pos": "v.",
+  "gloss": "容纳 · 包含 · 控制住",
+  "skin": {
+    "name": "摊开的工具箱",
+    "hero": "band",
+    "font": "rounded",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F7F1E5", "paper2": "#E8DECB",
+      "accent": "#8C4A52", "accentSoft": "#F0DADD",
+      "c2": "#41645D", "c2Soft": "#DBE6E3",
+      "c3": "#8B7440", "c3Soft": "#EDE5CE",
+      "ink": "#1E1815", "deep": "#2A161A"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ tain-（握住），拉丁 tenere",
+    "origin": "拉丁 continere＝com-（一起）+ tenere（握住），本义「把东西拢在一处握住」",
+    "sense": "东西都在里面、跑不出去 → 容纳、包含；把情绪拢住 → 控制"
+  },
+  "family": [
+    { "pos": "v.", "w": "contain", "p": "/kənˈteɪn/", "m": "容纳；包含；控制" },
+    { "pos": "n.", "w": "container", "p": "/kənˈteɪnə/", "m": "容器；集装箱" },
+    { "pos": "n.", "w": "containment", "p": "/kənˈteɪnmənt/", "m": "控制；遏制" },
+    { "pos": "adj.", "w": "contained", "p": "/kənˈteɪnd/", "m": "被容纳的；克制的" },
+    { "pos": "v.", "w": "containerize", "p": "/kənˈteɪnəraɪz/", "m": "用集装箱运输" },
+    { "pos": "n.", "w": "containment policy", "p": "/kənˈteɪnmənt/", "m": "遏制政策" }
+  ],
+  "scene": {
+    "main": "一只木箱在桌上摊开，剪刀、线轴、卷尺各归其位，盖子半立着，里面还留着空档——东西都收在里面：容纳",
+    "sub": "tain-（握住）→ 统统拢在里头：容纳、包含、控制。",
+    "template": "gears",
+    "labels": ["各归其位", "盖子半立"]
+  },
+  "collocations": [
+    { "pattern": "contain sth", "meaning": "包含、装有某物" },
+    { "pattern": "contain oneself", "meaning": "克制自己" },
+    { "pattern": "be contained in", "meaning": "被包含在…之中" },
+    { "pattern": "a container of", "meaning": "一容器…" },
+    { "pattern": "contain the spread", "meaning": "遏制蔓延" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "This box {{w}}s all my old letters.",
+      "cn": "这个盒子里装着我所有的旧信。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The drink {{w}}s no sugar at all.",
+      "cn": "这款饮料完全不含糖。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Quick action helped {{w}} the spread of the disease.",
+      "cn": "快速行动有助于遏制疾病的蔓延。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She could hardly {{w}} her anger.",
+      "cn": "她几乎压不住怒火。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "辨析",
+      "text": "contain 是「里面有、装着」（整体容纳）；include 是「其中一项包含在内」（列举）。",
+      "wrong": "The price contains tax and service.",
+      "right": "The price includes tax and service."
+    },
+    {
+      "tip": "搭配",
+      "text": "「克制自己」用 contain oneself，不加反身代词以外的宾语。",
+      "wrong": "He contained his himself.",
+      "right": "He contained himself."
+    },
+    {
+      "tip": "词性",
+      "text": "container 是「容器」，containment 是「遏制」，别混用。",
+      "wrong": "the container of the virus",
+      "right": "the containment of the virus"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["contain", "容纳、装有（整体里有）", "the box contains books"],
+      ["include", "包含（作为其中一项）", "the price includes tax"],
+      ["hold", "装得下（容量）", "the hall holds 500 people"],
+      ["involve", "涉及（牵涉其中）", "the job involves travel"],
+      ["comprise", "由…组成（正式）", "the team comprises six members"],
+      ["cover", "涵盖（范围、内容）", "the book covers grammar"]
+    ],
+    "chant": "整体容纳 contain，其中一项 include，装得下 hold，牵涉到 involve，由…组成 comprise。"
+  },
+  "fills": [
+    { "sentence": "The jar ___ two litres of water.", "answer": "contains", "hint": "三单：容纳" },
+    { "sentence": "This soup ___ no meat at all.", "answer": "contains", "hint": "三单：含有" },
+    { "sentence": "He could not ___ his laughter.", "answer": "contain", "hint": "动词原形：克制" },
+    { "sentence": "Put the rice in a large ___ .", "answer": "container", "hint": "名词：容器" },
+    { "sentence": "The ___ of the fire took three days.", "answer": "containment", "hint": "名词：控制、遏制" }
+  ],
+  "review": [
+    "说出 contain 的 3 个搭配",
+    "区分 contain / include / hold",
+    "默写 tain- 词族 6 个词",
+    "遮住释义，复述摊开工具箱的画面"
+  ],
+  "writeSample": "A wooden toolbox lay open on the table, scissors, spools and a tape measure each in its slot, the lid half raised—it contains everything."
+}

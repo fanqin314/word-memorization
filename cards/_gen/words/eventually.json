@@ -1,0 +1,115 @@
+{
+  "word": "eventually",
+  "ipaUK": "ɪˈventʃuəli",
+  "ipaUS": "ɪˈventʃuəli",
+  "pos": "adv.",
+  "gloss": "最终 · 终于 · 后来",
+  "skin": {
+    "name": "登顶望远",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F4F1E7", "paper2": "#E3DDCB",
+      "accent": "#6B5578", "accentSoft": "#E4DBE8",
+      "c2": "#4A6355", "c2Soft": "#DBE6DC",
+      "c3": "#8E7148", "c3Soft": "#EDE4CE",
+      "ink": "#1D1A1C", "deep": "#241C2A"
+    }
+  },
+  "root": {
+    "stem": "event-（发生、结果），拉丁 eventus",
+    "origin": "拉丁 eventus＝结果、结局 ← evenire（出来、发生）；eventual 义为「最终的」",
+    "sense": "一件事绕了很多弯，最后落到的那个结局 → 最终、终于"
+  },
+  "family": [
+    { "pos": "adv.", "w": "eventually", "p": "/ɪˈventʃuəli/", "m": "最终；终于" },
+    { "pos": "adj.", "w": "eventual", "p": "/ɪˈventʃuəl/", "m": "最终的；最后的" },
+    { "pos": "n.", "w": "eventuality", "p": "/ɪˌventʃuˈæləti/", "m": "可能出现的情况" },
+    { "pos": "v.", "w": "eventuate", "p": "/ɪˈventʃueɪt/", "m": "最终发生；结果为（正式）" },
+    { "pos": "adj.", "w": "eventful", "p": "/ɪˈventfl/", "m": "多事的；经历丰富的" },
+    { "pos": "adj.", "w": "uneventful", "p": "/ˌʌnɪˈventfl/", "m": "平淡无事的" }
+  ],
+  "scene": {
+    "main": "人站在山顶把双臂张开，远处一层层雪山在阳光里铺开，风把衣角吹起——走了很久才站在这里：终于",
+    "sub": "event-（结局）→ 一路绕到最后：最终、终于。",
+    "template": "gears",
+    "labels": ["张开双臂", "远处雪山"]
+  },
+  "collocations": [
+    { "pattern": "eventually become", "meaning": "最终成为" },
+    { "pattern": "eventually lead to", "meaning": "最终导致" },
+    { "pattern": "eventually succeed", "meaning": "终于成功" },
+    { "pattern": "eventually replace", "meaning": "最终取代" },
+    { "pattern": "eventually give in", "meaning": "最终还是让步" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "After many tries, he {{w}} passed the test.",
+      "cn": "试了很多次之后，他终于通过了考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small savings {{w}} add up to a large sum.",
+      "cn": "一点点的积蓄最终会积成一大笔钱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Online learning may {{w}} replace part of classroom teaching.",
+      "cn": "线上学习也许最终会取代部分课堂教学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The noise {{w}} drove the whole street mad.",
+      "cn": "那噪音最终把整条街的人都逼疯了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词义",
+      "text": "eventually 是「最终」，不是「可能」；表可能性用 possibly / perhaps。",
+      "wrong": "Eventually he will come, but I am not sure.",
+      "right": "Perhaps he will come, but I am not sure."
+    },
+    {
+      "tip": "位置",
+      "text": "eventually 一般放实义动词前、be 动词后。",
+      "wrong": "He passed eventually the exam.",
+      "right": "He eventually passed the exam."
+    },
+    {
+      "tip": "辨析",
+      "text": "eventually 强调「经过一段过程之后」；finally 强调「列举中的最后一项」。",
+      "wrong": "Finally, after ten years, she finished the book.",
+      "right": "Eventually, after ten years, she finished the book."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["eventually", "最终（经过一段过程）", "eventually gave up"],
+      ["finally", "最后（列举收尾、也指终于）", "finally, let me thank you"],
+      ["at last", "终于（带情绪、盼到了）", "at last he arrived"],
+      ["in the end", "到头来（口语、总结）", "in the end it worked"],
+      ["ultimately", "根本上、最终（书面）", "ultimately responsible"],
+      ["sooner or later", "早晚（不确定何时）", "sooner or later you'll see"]
+    ],
+    "chant": "过后终于 eventually，列举最后 finally，盼到 at last，到头来 in the end，根本上 ultimately。"
+  },
+  "fills": [
+    { "sentence": "She ___ found a job she loved.", "answer": "eventually", "hint": "副词：最终" },
+    { "sentence": "The ___ result was a complete change of plan.", "answer": "eventual", "hint": "形容词：最终的" },
+    { "sentence": "We must prepare for every ___ .", "answer": "eventuality", "hint": "名词：可能情况" },
+    { "sentence": "It was an ___ journey with no surprises.", "answer": "uneventful", "hint": "形容词：平淡无事的" },
+    { "sentence": "The talks ___ in an agreement.", "answer": "eventuated", "hint": "正式动词：结果为" }
+  ],
+  "review": [
+    "说出 eventually 的 3 个常见搭配",
+    "区分 eventually / finally / at last",
+    "默写 event- 词族 6 个词",
+    "遮住释义，复述登顶远望的画面"
+  ],
+  "writeSample": "After hours of climbing he stood on the summit with his arms open, layer after layer of snowy peaks spread out below him—he had eventually arrived."
+}

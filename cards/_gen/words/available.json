@@ -1,0 +1,115 @@
+{
+  "word": "available",
+  "ipaUK": "əˈveɪləbl",
+  "ipaUS": "əˈveɪləbl",
+  "pos": "adj.",
+  "gloss": "可获得的 · 可用的 · 有空的",
+  "skin": {
+    "name": "取车点",
+    "hero": "band",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F3E6", "paper2": "#E8E1CD",
+      "accent": "#8A7A3E", "accentSoft": "#EDE7CB",
+      "c2": "#3D5D6B", "c2Soft": "#DBE5EA",
+      "c3": "#95574A", "c3Soft": "#EFDBD5",
+      "ink": "#1D1B14", "deep": "#2A2110"
+    }
+  },
+  "root": {
+    "stem": "vail-/val-（有价值、有用），拉丁 valere",
+    "origin": "拉丁 valere＝有力量、有价值；古法语 valoir。avail 是「有用」，available 即「拿得出来用的」",
+    "sense": "能派上用场的、随手能取到的 → 可获得的、有空的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "available", "p": "/əˈveɪləbl/", "m": "可获得的；可用的；有空的" },
+    { "pos": "n.", "w": "availability", "p": "/əˌveɪləˈbɪləti/", "m": "可获得性；可用性" },
+    { "pos": "adj.", "w": "unavailable", "p": "/ˌʌnəˈveɪləbl/", "m": "得不到的；没空的" },
+    { "pos": "n.", "w": "unavailability", "p": "/ˌʌnəˌveɪləˈbɪləti/", "m": "不可得；无法取得" },
+    { "pos": "v.", "w": "avail", "p": "/əˈveɪl/", "m": "有用；有助于（正式）" },
+    { "pos": "n.", "w": "avail", "p": "/əˈveɪl/", "m": "效用（of no avail 无济于事）" }
+  ],
+  "scene": {
+    "main": "树荫下的一排自行车齐齐停着，穿黄衣的人正推出一辆，斜对面还空着几个车位——随手就能取到：可获得的",
+    "sub": "val-（有价值）→ 拿得出来用：可获得的、有空的。",
+    "template": "gears",
+    "labels": ["推出一辆", "还空着车位"]
+  },
+  "collocations": [
+    { "pattern": "be available to sb", "meaning": "对某人可用；某人能拿到" },
+    { "pattern": "make sth available to", "meaning": "把某物提供出来" },
+    { "pattern": "be available for + 名词", "meaning": "可用于…；有空参加…" },
+    { "pattern": "available on request", "meaning": "索取即提供" },
+    { "pattern": "the availability of data", "meaning": "数据的可获得性" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "Tickets are {{w}} at the front desk.",
+      "cn": "门票在前台就能领到。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library makes its database {{w}} to all students.",
+      "cn": "图书馆的数据库向所有学生开放。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Online courses are {{w}} to anyone with a phone.",
+      "cn": "只要有手机，任何人都能上线上课程。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor is not {{w}} this afternoon.",
+      "cn": "医生今天下午没空。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "available 是形容词，别当动词用；句子缺 be 动词就散了。",
+      "wrong": "I will available tomorrow.",
+      "right": "I will be available tomorrow."
+    },
+    {
+      "tip": "搭配",
+      "text": "「提供给某人」用 make sth available to sb，介词是 to。",
+      "wrong": "They made the room available for us.",
+      "right": "They made the room available to us."
+    },
+    {
+      "tip": "辨析",
+      "text": "座位、房间「空着没人」用 available 或 free，不用 empty（empty 指里面什么都没有）。",
+      "wrong": "Is this seat empty?",
+      "right": "Is this seat available?"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["available", "可得到的、有空的", "seats are available"],
+      ["accessible", "可进入、可接触的", "accessible to the public"],
+      ["obtainable", "能弄到手的（正式）", "obtainable online"],
+      ["free", "空着的；免费的", "are you free tonight"],
+      ["vacant", "空缺的（职位、房间）", "a vacant room"],
+      ["ready", "准备好的", "ready to go"]
+    ],
+    "chant": "拿得到 available，进得去 accessible，弄得到 obtainable，人空 free，位子空 vacant。"
+  },
+  "fills": [
+    { "sentence": "Are there any rooms ___ tonight?", "answer": "available", "hint": "形容词：可订的" },
+    { "sentence": "The report is ___ on the school website.", "answer": "available", "hint": "形容词：可获取的" },
+    { "sentence": "We should check the ___ of clean water first.", "answer": "availability", "hint": "名词：可获得性" },
+    { "sentence": "He tried to argue, but to no ___ .", "answer": "avail", "hint": "of no avail：无济于事" },
+    { "sentence": "The manager is ___ until Friday.", "answer": "unavailable", "hint": "形容词：没空的" }
+  ],
+  "review": [
+    "说出 available 的 3 个搭配",
+    "区分 available / accessible / vacant",
+    "默写 val- 词族 6 个词",
+    "遮住释义，复述取车点的画面"
+  ],
+  "writeSample": "A row of bicycles stood ready under the trees, one already rolling out, several empty slots still waiting—everything is available."
+}

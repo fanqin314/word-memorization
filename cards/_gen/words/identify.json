@@ -1,0 +1,115 @@
+{
+  "word": "identify",
+  "ipaUK": "aɪˈdentɪfaɪ",
+  "ipaUS": "aɪˈdentɪfaɪ",
+  "pos": "v.",
+  "gloss": "辨认 · 确认 · 认同",
+  "skin": {
+    "name": "观鸟对图",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F5F2E7", "paper2": "#E5DFCC",
+      "accent": "#4A6B4E", "accentSoft": "#DCE7DD",
+      "c2": "#8A5D45", "c2Soft": "#EFDED4",
+      "c3": "#3F5C6B", "c3Soft": "#DCE4E9",
+      "ink": "#1A1D18", "deep": "#17241A"
+    }
+  },
+  "root": {
+    "stem": "ident-（同一、相同），拉丁 idem",
+    "origin": "拉丁 idem＝同一个；identitas 即「同一性」。identify 原义「确认是同一个东西」",
+    "sense": "把眼前的东西和记忆里的那个对上号 → 辨认、确认；把自己和别人看成一类 → 认同"
+  },
+  "family": [
+    { "pos": "v.", "w": "identify", "p": "/aɪˈdentɪfaɪ/", "m": "辨认；确认；认同" },
+    { "pos": "n.", "w": "identity", "p": "/aɪˈdentəti/", "m": "身份；特性" },
+    { "pos": "n.", "w": "identification", "p": "/aɪˌdentɪfɪˈkeɪʃn/", "m": "辨认；身份证明" },
+    { "pos": "adj.", "w": "identical", "p": "/aɪˈdentɪkl/", "m": "完全相同的" },
+    { "pos": "adj.", "w": "identifiable", "p": "/aɪˈdentɪfaɪəbl/", "m": "可辨认的" },
+    { "pos": "adj.", "w": "unidentified", "p": "/ˌʌnaɪˈdentɪfaɪd/", "m": "身份不明的" }
+  ],
+  "scene": {
+    "main": "女子一手举着鸟类图册，一手指着其中一页，抬头对照树梢上那只蓝背小鸟，望远镜还挂在胸前——认出它是哪一号：辨认",
+    "sub": "ident-（同一个）→ 对上号：辨认、确认、认同。",
+    "template": "gears",
+    "labels": ["翻图册", "对照树梢"]
+  },
+  "collocations": [
+    { "pattern": "identify sb/sth as", "meaning": "确认…是…" },
+    { "pattern": "identify with sb", "meaning": "与某人产生共鸣；认同" },
+    { "pattern": "identify the cause", "meaning": "找出原因" },
+    { "pattern": "be identified as", "meaning": "被认定为" },
+    { "pattern": "identify oneself", "meaning": "自报身份" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "It is not easy to {{w}} the twins at a distance.",
+      "cn": "隔着一段距离很难分清这对双胞胎。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Police were able to {{w}} the man from the video.",
+      "cn": "警方根据视频认出了那名男子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} the real cause before we act.",
+      "cn": "动手之前必须先找出真正的原因。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She can {{w}} every bird by its song.",
+      "cn": "她听叫声就能认出每一种鸟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写",
+      "text": "identify 是 y 结尾，过去式 identified，先变 i 再加 ed。",
+      "wrong": "He identifyed the problem.",
+      "right": "He identified the problem."
+    },
+    {
+      "tip": "搭配",
+      "text": "「与…产生共鸣」用 identify with；「被认定为」用 be identified as。",
+      "wrong": "I identify as his story.",
+      "right": "I identify with his story."
+    },
+    {
+      "tip": "辨析",
+      "text": "identify 是「认出是哪个人/哪种东西」；recognize 是「认得、想起来」。",
+      "wrong": "I did not identify him at the party.",
+      "right": "I did not recognize him at the party."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["identify", "辨认出是哪一种（需判断）", "identify the plant"],
+      ["recognize", "认得、想起（凭印象）", "recognize an old friend"],
+      ["distinguish", "区分两者的差别", "distinguish right from wrong"],
+      ["determine", "确定（结论、数值）", "determine the cause"],
+      ["confirm", "证实（已有信息）", "confirm the booking"],
+      ["detect", "察觉（细微、不易发现）", "detect a change"]
+    ],
+    "chant": "判断是哪一种 identify，凭印象认得 recognize，分清彼此 distinguish，定下结论 determine，证实消息 confirm。"
+  },
+  "fills": [
+    { "sentence": "Can you ___ the man in this photo?", "answer": "identify", "hint": "动词原形：认出" },
+    { "sentence": "The body was never ___ .", "answer": "identified", "hint": "过去分词：被确认身份" },
+    { "sentence": "Many readers ___ with the hero of the novel.", "answer": "identify", "hint": "identify with：共鸣" },
+    { "sentence": "Their bags are ___ in colour and size.", "answer": "identical", "hint": "形容词：完全相同的" },
+    { "sentence": "The ___ object was found on the beach.", "answer": "unidentified", "hint": "形容词：身份不明的" }
+  ],
+  "review": [
+    "说出 identify 的 3 个搭配",
+    "区分 identify / recognize / distinguish",
+    "默写 ident- 词族 6 个词（注意 identified 的拼写）",
+    "遮住释义，复述观鸟对图的画面"
+  ],
+  "writeSample": "She held the field guide open in one hand, pointing at a page, and looked up at the blue-backed bird on the branch—she was trying to identify it."
+}

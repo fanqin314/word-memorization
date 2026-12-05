@@ -1,0 +1,115 @@
+{
+  "word": "attempt",
+  "ipaUK": "əˈtempt",
+  "ipaUS": "əˈtempt",
+  "pos": "v. & n.",
+  "gloss": "尝试 · 企图 · 试图",
+  "skin": {
+    "name": "叠塔试探",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F7F2E6", "paper2": "#E7DFCB",
+      "accent": "#9E5F45", "accentSoft": "#F0DDD3",
+      "c2": "#3A5560", "c2Soft": "#DCE4E6",
+      "c3": "#8A7A48", "c3Soft": "#EDE6D2",
+      "ink": "#1E1915", "deep": "#2A1C16"
+    }
+  },
+  "root": {
+    "stem": "tempt-（试探、试手），拉丁 temptare",
+    "origin": "拉丁 attemptare＝ad-（朝向）+ temptare（试探），古法语 attenter 义为「伸手去够」",
+    "sense": "伸手去够一样够不着的东西 → 试着做做看：尝试、企图"
+  },
+  "family": [
+    { "pos": "v.", "w": "attempt", "p": "/əˈtempt/", "m": "尝试；企图" },
+    { "pos": "n.", "w": "attempt", "p": "/əˈtempt/", "m": "尝试；企图（make an attempt）" },
+    { "pos": "adj.", "w": "attempted", "p": "/əˈtemptɪd/", "m": "未遂的；试图的" },
+    { "pos": "v.", "w": "reattempt", "p": "/ˌriːəˈtempt/", "m": "再试一次" },
+    { "pos": "adj.", "w": "attemptable", "p": "/əˈtemptəbl/", "m": "可以尝试的" },
+    { "pos": "n.", "w": "attempts", "p": "/əˈtempts/", "m": "多次尝试（复数）" }
+  ],
+  "scene": {
+    "main": "孩子跪在桌边把木块一块块往上叠，塔已经歪了，他还伸着手去扶最后一块——伸手去够：尝试",
+    "sub": "tempt-（试探）→ 伸手试着做：尝试、企图。",
+    "template": "gears",
+    "labels": ["伸手去够"]
+  },
+  "collocations": [
+    { "pattern": "attempt to do sth", "meaning": "试图做某事" },
+    { "pattern": "make an attempt to do", "meaning": "做出尝试（名词搭配）" },
+    { "pattern": "in an attempt to", "meaning": "为了；试图（作目的状语）" },
+    { "pattern": "an attempt at (doing) sth", "meaning": "在某事上的尝试" },
+    { "pattern": "a failed attempt", "meaning": "一次失败的尝试" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "You should {{w}} to solve the problem on your own.",
+      "cn": "你应该试着自己解决这个问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made no {{w}} to hide his anger.",
+      "cn": "他丝毫没有掩饰自己的怒气。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In an {{w}} to save time, many students skip breakfast.",
+      "cn": "为了省时间，很多学生不吃早饭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her first {{w}} at the exam ended in failure.",
+      "cn": "她第一次参加那次考试的尝试以失败告终。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句型",
+      "text": "attempt 后面接不定式，不接 that 从句。",
+      "wrong": "He attempted that he would win.",
+      "right": "He attempted to win."
+    },
+    {
+      "tip": "搭配",
+      "text": "名词形式用 make an attempt，不用 do an attempt。",
+      "wrong": "She did an attempt to call him.",
+      "right": "She made an attempt to call him."
+    },
+    {
+      "tip": "辨析",
+      "text": "attempt 偏正式且常暗示「没做成」；try 更口语，成败都可用。",
+      "wrong": "I attempted to open the jar and it worked.",
+      "right": "I tried to open the jar and it worked."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["attempt", "尝试（正式，常指未成）", "attempt to escape"],
+      ["try", "试（口语，成败皆可）", "try again"],
+      ["endeavor", "努力（书面，郑重）", "endeavor to improve"],
+      ["strive", "奋斗（长期、用力）", "strive for success"],
+      ["manage", "设法做成（含成功）", "manage to finish"],
+      ["seek", "寻求（目的明确）", "seek help"]
+    ],
+    "chant": "正式尝试 attempt，随口一试 try，书面努力 endeavor，长期奋斗 strive，终于做成 manage。"
+  },
+  "fills": [
+    { "sentence": "He ___ to catch the last bus but failed.", "answer": "attempted", "hint": "过去式：尝试" },
+    { "sentence": "She made an ___ to explain her idea.", "answer": "attempt", "hint": "名词：尝试" },
+    { "sentence": "___ an attempt to look calm, he took a deep breath.", "answer": "In", "hint": "in an attempt to：为了" },
+    { "sentence": "The ___ robbery was caught on camera.", "answer": "attempted", "hint": "形容词：未遂的" },
+    { "sentence": "It is worth ___ at least once.", "answer": "attempting", "hint": "attempt at doing" }
+  ],
+  "review": [
+    "说出 attempt 的 3 个固定搭配",
+    "区分 attempt / try / manage",
+    "默写 tempt- 词族 6 个词",
+    "遮住释义，复述叠木塔的画面"
+  ],
+  "writeSample": "A child stacked the wooden blocks one by one until the tower leaned; he reached out to steady the last piece—that is an attempt."
+}

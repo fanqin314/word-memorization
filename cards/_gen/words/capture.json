@@ -1,0 +1,115 @@
+{
+  "word": "capture",
+  "ipaUK": "ˈkæptʃə",
+  "ipaUS": "ˈkæptʃər",
+  "pos": "v. & n.",
+  "gloss": "捕获 · 夺得 · 记录",
+  "skin": {
+    "name": "掌心留鸟",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F6F1E6", "paper2": "#E7DECB",
+      "accent": "#9B7A3F", "accentSoft": "#EFE3C9",
+      "c2": "#4A6350", "c2Soft": "#DDE7DD",
+      "c3": "#8C5348", "c3Soft": "#EEDAD5",
+      "ink": "#1C1913", "deep": "#26200F"
+    }
+  },
+  "root": {
+    "stem": "capt-（抓、拿），拉丁 capere",
+    "origin": "拉丁 capere＝抓住、拿住；capture 由「抓活的」引申为夺取、记录",
+    "sense": "一把抓住不放 → 捕获；把画面抓住 → 记录；把市场抓住 → 夺得"
+  },
+  "family": [
+    { "pos": "v.", "w": "capture", "p": "/ˈkæptʃə/", "m": "捕获；夺得；记录" },
+    { "pos": "n.", "w": "capture", "p": "/ˈkæptʃə/", "m": "捕获；捕获物" },
+    { "pos": "n.", "w": "captive", "p": "/ˈkæptɪv/", "m": "俘虏；被关住的" },
+    { "pos": "n.", "w": "captivity", "p": "/kæpˈtɪvəti/", "m": "囚禁；被关状态" },
+    { "pos": "n.", "w": "captor", "p": "/ˈkæptə/", "m": "捕获者；抓人的人" },
+    { "pos": "v.", "w": "recapture", "p": "/ˌriːˈkæptʃə/", "m": "重新捕获；再现" }
+  ],
+  "scene": {
+    "main": "女子双手拢着一只刚套上脚环的小鸟，低下头细看，鸟在她掌心安静下来——抓住了不放：捕获",
+    "sub": "capt-（抓）→ 抓住、抓住画面：捕获、夺得、记录。",
+    "template": "gears",
+    "labels": ["双手拢住", "脚环"]
+  },
+  "collocations": [
+    { "pattern": "capture one's attention", "meaning": "吸引某人的注意" },
+    { "pattern": "capture the market", "meaning": "占领市场" },
+    { "pattern": "capture sth on camera", "meaning": "用镜头拍下" },
+    { "pattern": "be captured by", "meaning": "被…俘获；被捕" },
+    { "pattern": "capture the moment", "meaning": "抓住那一刻" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The photo {{w}}s the joy of the whole family.",
+      "cn": "这张照片记录下了一家人的喜悦。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His speech {{w}}d the attention of everyone in the hall.",
+      "cn": "他的演讲吸引了全场所有人的注意。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Small shops find it hard to {{w}} a larger market.",
+      "cn": "小店很难占领更大的市场。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bird was {{w}}d and later set free.",
+      "cn": "那只鸟被捉住，后来又被放生了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「吸引注意」用 capture one's attention，主语是事物，不用人作主语去 capture。",
+      "wrong": "I captured his attention to the poster.",
+      "right": "The poster captured his attention."
+    },
+    {
+      "tip": "词性",
+      "text": "capture 作名词时多为不可数，指「捕获」这个行为。",
+      "wrong": "The capture of the city were celebrated.",
+      "right": "The capture of the city was celebrated."
+    },
+    {
+      "tip": "辨析",
+      "text": "capture 偏「抓住、夺得」，不用于日常随手拿东西。",
+      "wrong": "Could you capture me the salt?",
+      "right": "Could you pass me the salt?"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["capture", "捕获；夺取；记录（正式）", "capture the city"],
+      ["catch", "抓住（日常、用手）", "catch the ball"],
+      ["seize", "一把抓住（用力、突然）", "seize the chance"],
+      ["grab", "抢抓（口语、粗暴）", "grab a seat"],
+      ["arrest", "逮捕（依法）", "arrest the suspect"],
+      ["trap", "困住（设陷阱）", "trap the mice"]
+    ],
+    "chant": "正式捕获 capture，随手接住 catch，猛抓机会 seize，口语抢位 grab，依法逮捕 arrest。"
+  },
+  "fills": [
+    { "sentence": "The video ___ the beauty of the sunrise.", "answer": "captures", "hint": "三单：记录" },
+    { "sentence": "The city was ___ after a long siege.", "answer": "captured", "hint": "被动：被攻占" },
+    { "sentence": "Her smile instantly ___ my attention.", "answer": "captured", "hint": "过去式：吸引" },
+    { "sentence": "The ___ were kept in a camp for a year.", "answer": "captives", "hint": "名词：俘虏（复数）" },
+    { "sentence": "Try to ___ the moment before it fades.", "answer": "capture", "hint": "动词原形：抓住" }
+  ],
+  "review": [
+    "说出 capture 的 3 个搭配",
+    "区分 capture / catch / seize / arrest",
+    "默写 capt- 词族 6 个词",
+    "遮住释义，复述掌心留鸟的画面"
+  ],
+  "writeSample": "She cupped a small bird in both hands, its new ring glinting, and lowered her head to look—she had captured it and would let it go."
+}

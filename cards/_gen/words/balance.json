@@ -1,0 +1,115 @@
+{
+  "word": "balance",
+  "ipaUK": "ˈbæləns",
+  "ipaUS": "ˈbæləns",
+  "pos": "n. & v.",
+  "gloss": "平衡 · 余额 · 权衡",
+  "skin": {
+    "name": "独木找重心",
+    "hero": "split",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F5F2E8", "paper2": "#E4DECE",
+      "accent": "#3F6E72", "accentSoft": "#D6E5E4",
+      "c2": "#8A5B45", "c2Soft": "#EEDFD5",
+      "c3": "#7C7F45", "c3Soft": "#E8E8D2",
+      "ink": "#1B211F", "deep": "#152528"
+    }
+  },
+  "root": {
+    "stem": "bal-（两个秤盘），拉丁 bilanx",
+    "origin": "拉丁 bilanx＝bis（二）+ lanx（秤盘），本义是一架两只盘子的天平",
+    "sense": "两边分量相等、秤杆持平 → 平衡、余额、权衡"
+  },
+  "family": [
+    { "pos": "n.", "w": "balance", "p": "/ˈbæləns/", "m": "平衡；余额；天平" },
+    { "pos": "v.", "w": "balance", "p": "/ˈbæləns/", "m": "使平衡；权衡" },
+    { "pos": "adj.", "w": "balanced", "p": "/ˈbælənst/", "m": "均衡的；公平的" },
+    { "pos": "n.", "w": "imbalance", "p": "/ɪmˈbæləns/", "m": "不平衡；失调" },
+    { "pos": "adj.", "w": "unbalanced", "p": "/ʌnˈbælənst/", "m": "失衡的；偏颇的" },
+    { "pos": "n.", "w": "counterbalance", "p": "/ˈkaʊntəbæləns/", "m": "平衡物；抵消力量" }
+  ],
+  "scene": {
+    "main": "孩子张开双臂走在横木上，身子左右微晃着找重心，眼睛盯着脚下那一线——两只秤盘一样重：平衡",
+    "sub": "bal-（两只秤盘）→ 两边相等：平衡、余额、权衡。",
+    "template": "gears",
+    "labels": ["张开双臂", "找重心"]
+  },
+  "collocations": [
+    { "pattern": "keep one's balance", "meaning": "保持平衡" },
+    { "pattern": "lose one's balance", "meaning": "失去平衡" },
+    { "pattern": "balance A against B", "meaning": "权衡 A 与 B" },
+    { "pattern": "a balanced diet", "meaning": "均衡饮食" },
+    { "pattern": "on balance", "meaning": "总的来说；权衡之下" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "It is hard to {{w}} study and part-time work.",
+      "cn": "在学习和兼职之间很难取得平衡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She lost her {{w}} and fell off the beam.",
+      "cn": "她失去平衡，从横木上摔了下来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} diet and regular exercise keep us fit.",
+      "cn": "均衡的饮食和规律的锻炼让我们保持健康。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please check the {{w}} in your account.",
+      "cn": "请查一下你账户里的余额。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配",
+      "text": "「保持平衡」是 keep one's balance，用物主代词，不用 the。",
+      "wrong": "He kept the balance on the rope.",
+      "right": "He kept his balance on the rope."
+    },
+    {
+      "tip": "词性",
+      "text": "balance 作「余额」是可数名词，说 a balance / the balance。",
+      "wrong": "I checked balance of my card.",
+      "right": "I checked the balance of my card."
+    },
+    {
+      "tip": "辨析",
+      "text": "balanced 是「均衡的」；balancing 是动作，不能修饰 diet。",
+      "wrong": "She eats a balancing diet.",
+      "right": "She eats a balanced diet."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["balance", "平衡（日常、通用）", "keep one's balance"],
+      ["equilibrium", "平衡态（物理、经济）", "reach equilibrium"],
+      ["stability", "稳定（不易变）", "political stability"],
+      ["poise", "仪态从容、镇定", "she has poise"],
+      ["symmetry", "左右对称", "the symmetry of the design"],
+      ["harmony", "和谐（关系、声音）", "live in harmony"]
+    ],
+    "chant": "日常平衡 balance，物理平衡 equilibrium，稳定不动 stability，仪态镇定 poise，左右对称 symmetry。"
+  },
+  "fills": [
+    { "sentence": "He lost his ___ and fell into the water.", "answer": "balance", "hint": "名词：平衡" },
+    { "sentence": "Try to ___ work against family life.", "answer": "balance", "hint": "动词：权衡" },
+    { "sentence": "Children need a ___ diet.", "answer": "balanced", "hint": "形容词：均衡的" },
+    { "sentence": "The trade ___ is not in our favour.", "answer": "balance", "hint": "贸易差额" },
+    { "sentence": "There is a clear ___ between the two regions.", "answer": "imbalance", "hint": "不平衡（反义派生）" }
+  ],
+  "review": [
+    "说出 balance 的 3 个搭配",
+    "区分 balance / equilibrium / stability",
+    "默写 bal- 词族 6 个词",
+    "遮住释义，复述走横木的画面"
+  ],
+  "writeSample": "A child walked the narrow beam with both arms stretched wide, swaying a little to find the center of gravity—that is balance."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "declare",
+  "ipaUK": "dɪˈkleə",
+  "ipaUS": "dɪˈkler",
+  "pos": "v.",
+  "gloss": "宣布 · 声明 · 申报",
+  "skin": {
+    "name": "当众唱名",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 114,
+    "palette": {
+      "paper": "#F8F1E4", "paper2": "#E9DDC4",
+      "accent": "#96544E", "accentSoft": "#F0DAD6",
+      "c2": "#3B5566", "c2Soft": "#DBE3E8",
+      "c3": "#8B7A45", "c3Soft": "#EDE6D0",
+      "ink": "#201915", "deep": "#2B1714"
+    }
+  },
+  "root": {
+    "stem": "clar-（清楚、明亮），拉丁 clarus",
+    "origin": "拉丁 declarare＝de-（彻底）+ clarare（使明亮），本义「把话说得亮亮堂堂」",
+    "sense": "把话摊到明处、让所有人都听见 → 宣布、声明、申报"
+  },
+  "family": [
+    { "pos": "v.", "w": "declare", "p": "/dɪˈkleə/", "m": "宣布；声明；申报" },
+    { "pos": "n.", "w": "declaration", "p": "/ˌdekləˈreɪʃn/", "m": "宣告；宣言；申报单" },
+    { "pos": "adj.", "w": "declared", "p": "/dɪˈkleəd/", "m": "公开宣称的；申报过的" },
+    { "pos": "adj.", "w": "undeclared", "p": "/ˌʌndɪˈkleəd/", "m": "未申报的；未宣战的" },
+    { "pos": "adj.", "w": "declarative", "p": "/dɪˈklærətɪv/", "m": "陈述的（语法）" },
+    { "pos": "n.", "w": "declarer", "p": "/dɪˈkleərə/", "m": "申报者；宣告者" }
+  ],
+  "scene": {
+    "main": "草地上开着颁奖会，三个人举起奖杯和手臂，台下观众仰头看着，主持人正高声念出名字——当众把话说清：宣布",
+    "sub": "clar-（明亮）→ 把话说亮堂：宣布、声明、申报。",
+    "template": "gears",
+    "labels": ["举起奖杯", "当众唱名"]
+  },
+  "collocations": [
+    { "pattern": "declare war on", "meaning": "向…宣战" },
+    { "pattern": "declare that…", "meaning": "宣称（接从句）" },
+    { "pattern": "declare independence", "meaning": "宣布独立" },
+    { "pattern": "declare sth (to be) + 形容词", "meaning": "宣布某物为…" },
+    { "pattern": "declare sth at customs", "meaning": "在海关申报" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "The government {{w}}d a state of emergency.",
+      "cn": "政府宣布进入紧急状态。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The judge {{w}}d the contract invalid.",
+      "cn": "法官宣布这份合同无效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You must {{w}} any cash over ten thousand at customs.",
+      "cn": "超过一万元的现金必须在海关申报。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d that she would never give up.",
+      "cn": "她声明自己绝不放弃。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句型",
+      "text": "「宣布某物为…」用 declare sth (to be) + 形容词，补语不省略成名词。",
+      "wrong": "They declared him a winner yesterday.",
+      "right": "They declared him (to be) the winner yesterday."
+    },
+    {
+      "tip": "拼写",
+      "text": "名词是 declaration，中间是 -ara-，不是 -era-。",
+      "wrong": "a formal decleration",
+      "right": "a formal declaration"
+    },
+    {
+      "tip": "辨析",
+      "text": "declare 偏正式、官方；announce 只是「通知大家」，不带权威。",
+      "wrong": "The company declared its new phone to the press.",
+      "right": "The company announced its new phone to the press."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["declare", "正式宣布（官方、有权威）", "declare war"],
+      ["announce", "通知、公布（一般）", "announce the results"],
+      ["state", "陈述（平静地说清）", "state one's view"],
+      ["claim", "声称（未必属实）", "claim to be first"],
+      ["proclaim", "宣告（隆重、公开）", "proclaim a republic"],
+      ["assert", "断言（语气强硬）", "assert one's rights"]
+    ],
+    "chant": "官方宣布 declare，通知公布 announce，平静陈述 state，未必属实 claim，隆重宣告 proclaim。"
+  },
+  "fills": [
+    { "sentence": "They ___ independence in 1947.", "answer": "declared", "hint": "过去式：宣布" },
+    { "sentence": "Please ___ all goods you are carrying.", "answer": "declare", "hint": "动词原形：申报" },
+    { "sentence": "The ___ was read aloud to the crowd.", "answer": "declaration", "hint": "名词：宣言" },
+    { "sentence": "He ___ that the plan was unfair.", "answer": "declared", "hint": "过去式：宣称" },
+    { "sentence": "Any ___ income may be taxed later.", "answer": "undeclared", "hint": "形容词：未申报的" }
+  ],
+  "review": [
+    "说出 declare 的 3 个搭配",
+    "区分 declare / announce / claim",
+    "默写 clar- 词族 6 个词",
+    "遮住释义，复述颁奖唱名的画面"
+  ],
+  "writeSample": "On the lawn three people raised a trophy above their heads while the crowd looked up, and the host read their names out loud—they were declared the winners."
+}

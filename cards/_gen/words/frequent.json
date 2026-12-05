@@ -1,0 +1,115 @@
+{
+  "word": "frequent",
+  "ipaUK": "ˈfriːkwənt",
+  "ipaUS": "ˈfriːkwənt",
+  "pos": "adj. & v.",
+  "gloss": "频繁的 · 经常的 · 常去的",
+  "skin": {
+    "name": "班车密集",
+    "hero": "paper",
+    "font": "mono",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F6F3E9", "paper2": "#E6E0CE",
+      "accent": "#96544E", "accentSoft": "#F0DAD6",
+      "c2": "#3F5B62", "c2Soft": "#DCE5E6",
+      "c3": "#85804A", "c3Soft": "#E9E7D3",
+      "ink": "#1C1A15", "deep": "#2A1915"
+    }
+  },
+  "root": {
+    "stem": "frequent-（拥挤、反复出现），拉丁 frequens",
+    "origin": "拉丁 frequens 本义「挤满的、人群密集的」，密集就意味着「一次又一次」",
+    "sense": "挤在一起、反复出现 → 频繁的、经常的；动词义「常去某处」"
+  },
+  "family": [
+    { "pos": "adj.", "w": "frequent", "p": "/ˈfriːkwənt/", "m": "频繁的；经常的" },
+    { "pos": "v.", "w": "frequent", "p": "/friˈkwent/", "m": "常去；常光顾（重音后移）" },
+    { "pos": "n.", "w": "frequency", "p": "/ˈfriːkwənsi/", "m": "频率；频繁" },
+    { "pos": "adv.", "w": "frequently", "p": "/ˈfriːkwəntli/", "m": "经常地；频繁地" },
+    { "pos": "adj.", "w": "infrequent", "p": "/ɪnˈfriːkwənt/", "m": "不常发生的；稀少的" },
+    { "pos": "n.", "w": "infrequency", "p": "/ɪnˈfriːkwənsi/", "m": "罕见；不常有" }
+  ],
+  "scene": {
+    "main": "站台上人们排着队往车门走，一辆红色巴士刚停稳，后面的车灯已经跟上来了——班次密、来得勤：频繁的",
+    "sub": "frequens（挤满）→ 一次又一次出现：频繁的、常去的。",
+    "template": "gears",
+    "labels": ["排队上车", "后车紧跟"]
+  },
+  "collocations": [
+    { "pattern": "a frequent visitor", "meaning": "常客" },
+    { "pattern": "a frequent flyer", "meaning": "常坐飞机的人" },
+    { "pattern": "a frequent occurrence", "meaning": "常发生的事" },
+    { "pattern": "frequent complaints", "meaning": "频繁的抱怨" },
+    { "pattern": "at frequent intervals", "meaning": "每隔不久；频频" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "He is a {{w}} visitor to the city library.",
+      "cn": "他是市图书馆的常客。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Traffic jams are a {{w}} occurrence in big cities.",
+      "cn": "堵车在大城市是常有的事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students who make {{w}} reviews remember more than those who cram.",
+      "cn": "经常学习的学生比临时抱佛脚的记得多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The buses run at {{w}} intervals during rush hour.",
+      "cn": "高峰时段公交发车很密。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词性",
+      "text": "修饰动词要用副词 frequently，不能用 frequent。",
+      "wrong": "She visits frequent.",
+      "right": "She visits frequently."
+    },
+    {
+      "tip": "拼写",
+      "text": "名词是 frequency（-cy 结尾），不是 frequence。",
+      "wrong": "the frequence of storms",
+      "right": "the frequency of storms"
+    },
+    {
+      "tip": "重音",
+      "text": "形容词读 /ˈfriːkwənt/（重音在前）；动词「常去」读 /friˈkwent/（重音在后）。",
+      "wrong": "He ˈfriːkwənts the café.",
+      "right": "He friˈkwents the café."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["frequent", "频繁的（次数多）", "frequent visits"],
+      ["regular", "定期的（有规律）", "regular exercise"],
+      ["constant", "不断的（几乎不停）", "constant noise"],
+      ["recurrent", "反复出现的（同问题）", "recurrent pain"],
+      ["occasional", "偶尔的", "occasional rain"],
+      ["rare", "罕见的", "a rare bird"]
+    ],
+    "chant": "次数多 frequent，有规律 regular，不停歇 constant，老毛病 recurrent，偶尔来 occasional。"
+  },
+  "fills": [
+    { "sentence": "She is a ___ customer of this shop.", "answer": "frequent", "hint": "形容词：常来的" },
+    { "sentence": "The ___ of earthquakes here is low.", "answer": "frequency", "hint": "名词：频率" },
+    { "sentence": "He ___ checks his phone during class.", "answer": "frequently", "hint": "副词：频繁地" },
+    { "sentence": "Such errors are ___ but not serious.", "answer": "infrequent", "hint": "形容词：不常有的" },
+    { "sentence": "Many writers ___ this quiet café.", "answer": "frequent", "hint": "动词：常光顾" }
+  ],
+  "review": [
+    "说出 frequent 的 3 个搭配",
+    "区分 frequent / regular / constant",
+    "默写 frequent 词族 6 个词（注意形容词与动词重音）",
+    "遮住释义，复述站台等车的画面"
+  ],
+  "writeSample": "People queued along the platform as a red bus pulled in, the headlights of the next one already close behind—the service is frequent."
+}

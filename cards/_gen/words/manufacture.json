@@ -1,0 +1,115 @@
+{
+  "word": "manufacture",
+  "ipaUK": "ˌmænjuˈfæktʃə",
+  "ipaUS": "ˌmænjuˈfæktʃər",
+  "pos": "v. & n.",
+  "gloss": "制造 · 生产 · 制造业",
+  "skin": {
+    "name": "流水线装配",
+    "hero": "dark",
+    "font": "condensed",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 98,
+    "palette": {
+      "paper": "#F4F2E9", "paper2": "#E3DFCE",
+      "accent": "#445A6B", "accentSoft": "#D9E2E9",
+      "c2": "#8B5B3F", "c2Soft": "#EEDDD2",
+      "c3": "#7C7C46", "c3Soft": "#E8E7D1",
+      "ink": "#171C20", "deep": "#12191F"
+    }
+  },
+  "root": {
+    "stem": "manu-（手）+ fact-（做），拉丁 manu factus",
+    "origin": "拉丁 manu factus＝用手做成的；manufacture 原指「手工制作」，工业革命后变成机器批量生产",
+    "sense": "一双手把原料做成成品 → 制造、生产；引申为「编造（借口）」"
+  },
+  "family": [
+    { "pos": "v.", "w": "manufacture", "p": "/ˌmænjuˈfæktʃə/", "m": "制造；生产；编造" },
+    { "pos": "n.", "w": "manufacture", "p": "/ˌmænjuˈfæktʃə/", "m": "制造；制造业" },
+    { "pos": "n.", "w": "manufacturer", "p": "/ˌmænjuˈfæktʃərə/", "m": "制造商；厂商" },
+    { "pos": "n.", "w": "manufacturing", "p": "/ˌmænjuˈfæktʃərɪŋ/", "m": "制造业；生产" },
+    { "pos": "adj.", "w": "manufactured", "p": "/ˌmænjuˈfæktʃəd/", "m": "制造的；人造的" },
+    { "pos": "n.", "w": "manufactory", "p": "/ˌmænjuˈfæktəri/", "m": "工厂（旧称）" }
+  ],
+  "scene": {
+    "main": "车间里自行车架挂在传送带上往前挪，橙色机械臂从侧面伸出拧紧零件，戴护目镜的工人站在一旁查看——一件件做出来：制造",
+    "sub": "manu（手）+ fact（做）→ 做出来、造出来：制造、生产。",
+    "template": "gears",
+    "labels": ["传送带", "机械臂"]
+  },
+  "collocations": [
+    { "pattern": "manufacture goods", "meaning": "生产商品" },
+    { "pattern": "be manufactured in", "meaning": "在…制造（产地）" },
+    { "pattern": "a major manufacturer", "meaning": "主要制造商" },
+    { "pattern": "the manufacturing industry", "meaning": "制造业" },
+    { "pattern": "mass manufacture", "meaning": "大批量生产" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 常考句式",
+      "en": "These bikes are {{w}}d in a small town.",
+      "cn": "这些自行车是在一个小镇上制造的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company is the largest {{w}}r of toys in Asia.",
+      "cn": "这家公司是亚洲最大的玩具制造商。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Robots now do most of the {{w}} work in this plant.",
+      "cn": "如今这家工厂的制造工作大多由机器人完成。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d an excuse for being late.",
+      "cn": "他为迟到编了个借口。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "词义",
+      "text": "manufacture 指工厂批量制造；做饭、做手工不用它，用 make。",
+      "wrong": "She manufactured a cake for us.",
+      "right": "She made a cake for us."
+    },
+    {
+      "tip": "拼写",
+      "text": "manufacturer 是「制造商」，别和 manufacture（制造）混。",
+      "wrong": "This manufacture sells well.",
+      "right": "This manufacturer sells well."
+    },
+    {
+      "tip": "搭配",
+      "text": "说产地用 be manufactured in + 地点，不用 by。",
+      "wrong": "It is manufactured by China.",
+      "right": "It is manufactured in China."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["manufacture", "工厂批量制造", "manufacture cars"],
+      ["produce", "生产（广义，含农产品）", "produce wheat"],
+      ["make", "做（最通用）", "make a plan"],
+      ["assemble", "组装（把零件拼起来）", "assemble the parts"],
+      ["fabricate", "制作；也指编造", "fabricate evidence"],
+      ["construct", "建造（建筑、工程）", "construct a bridge"]
+    ],
+    "chant": "工厂制造 manufacture，广义生产 produce，随手做出 make，零件拼装 assemble，盖楼建桥 construct。"
+  },
+  "fills": [
+    { "sentence": "The factory ___ 2,000 bikes a day.", "answer": "manufactures", "hint": "三单：制造" },
+    { "sentence": "These shoes were ___ in Vietnam.", "answer": "manufactured", "hint": "被动：被制造" },
+    { "sentence": "She is a well-known ___ of medical devices.", "answer": "manufacturer", "hint": "名词：制造商" },
+    { "sentence": "The country's ___ sector is growing fast.", "answer": "manufacturing", "hint": "名词：制造业" },
+    { "sentence": "Do not ___ an excuse you cannot prove.", "answer": "manufacture", "hint": "动词：编造" }
+  ],
+  "review": [
+    "说出 manufacture 的 3 个搭配",
+    "区分 manufacture / produce / assemble",
+    "默写 manu- + fact- 词族 6 个词",
+    "遮住释义，复述流水线装配的画面"
+  ],
+  "writeSample": "Bike frames moved along the conveyor while an orange arm tightened each bolt and a worker in goggles checked the line—this is how they are manufactured."
+}
