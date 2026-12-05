@@ -138,7 +138,10 @@ function letterCss(p, o) {
   let css = `.word-anim .letter{opacity:0;animation:${P.anim};}\n`;
   for (let i = 1; i <= 14; i++) {
     const c = cols[(i - 1) % cols.length];
-    css += `.word-anim .l${i}{animation-delay:${(0.04 + step * (i - 1)).toFixed(2)}s;color:var(${c});}\n`;
+    /* 直接给 #hex / rgb() 就原样输出，给 --变量 名才包 var()；
+       深底卡上可用的浅色变量太少，允许逐字母写实色值。 */
+    const cv = /^(#|rgb|hsl)/.test(c) ? c : `var(${c})`;
+    css += `.word-anim .l${i}{animation-delay:${(0.04 + step * (i - 1)).toFixed(2)}s;color:${cv};}\n`;
   }
   css += P.kf + '\n';
   css += `@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}`;
