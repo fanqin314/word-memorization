@@ -1,0 +1,115 @@
+{
+  "word": "section",
+  "ipaUK": "ˈsekʃn",
+  "ipaUS": "ˈsekʃn",
+  "pos": "n. / v.",
+  "gloss": "部分、片段（整体切开的一块） | 部门、科 | 剖面（侧视图）",
+  "skin": {
+    "name": "一格一格分开卖",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F9F3E5", "paper2": "#E5D9BC",
+      "accent": "#B0673A", "accentSoft": "#F3DDCA",
+      "c2": "#43676A", "c2Soft": "#D8E5E4",
+      "c3": "#85803E", "c3Soft": "#ECE8CD",
+      "ink": "#211B15", "deep": "#2B2219"
+    }
+  },
+  "root": {
+    "stem": "拉丁 secare（切）→ sectio＝切下来的一块",
+    "origin": "secare 是拉丁语的「切、割」，sectio 是切下来的那一片。所以 section 的关键动作永远是「切」——报纸切成几叠是 section，乐队的乐手切成几组是 section，图册里把一个东西横向剖开画出来的那一张叫 cross-section。同一根 secare 还生出一大串：insect（in- 切进去，身体一节一节的虫）、dissect（一刀刀剖开）、segment（切开的一段）、sector（切出来的一扇形）。只要看到 sec-，脑子里就该响起刀落下的声音。",
+    "sense": "切 → 切下来的一块（部分）→ 机构里分出来的一格（部门、科）→ 横着剖开看（剖面）"
+  },
+  "family": [
+    { "pos": "n.", "w": "sector", "p": "/ˈsektə(r)/", "m": "部门、扇形（切出的一块）" },
+    { "pos": "v.", "w": "dissect", "p": "/daɪˈsekt/", "m": "解剖、剖析" },
+    { "pos": "n.", "w": "insect", "p": "/ˈɪnsekt/", "m": "昆虫（身体分节）" },
+    { "pos": "n.", "w": "segment", "p": "/ˈseɡmənt/", "m": "段、部分（切下的一段）" },
+    { "pos": "adj.", "w": "sectional", "p": "/ˈsekʃənl/", "m": "部分的；组合式的" },
+    { "pos": "n.", "w": "intersection", "p": "/ˌɪntəˈsekʃn/", "m": "交叉路口（两线切过之处）" }
+  ],
+  "scene": {
+    "main": "市集摊位上一整条长桌被分成好几格：左边一格码着圆面包，中间一格摊着干果，右边一格堆着青蔬，每格之间用木板隔开，标签斜插着；穿绿围裙的女子从中间那一格里捏起一颗干果看——整条街的东西，先被切成格，才卖得出去",
+    "sub": "secare＝切：切开一块，才分得清",
+    "template": "section",
+    "labels": ["切开一格，才卖这一格"]
+  },
+  "collocations": [
+    { "pattern": "a section of", "meaning": "……的一部分" },
+    { "pattern": "cross-section", "meaning": "横剖面、典型样本" },
+    { "pattern": "the sports section", "meaning": "（报纸）体育版" },
+    { "pattern": "in this section", "meaning": "在本节、在这一部分" },
+    { "pattern": "section by section", "meaning": "一部分一部分地" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The first {{w}} of the report deals with costs.",
+      "cn": "报告的第一部分讨论成本问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please read the whole text {{w}} by {{w}}.",
+      "cn": "请把全文一部分一部分读完。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You can find the timetable in the sports {{w}}.",
+      "cn": "你可以在体育版找到赛程。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The diagram is a cross-{{w}} of the engine.",
+      "cn": "这张图是发动机的横剖面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "section 与 part",
+      "text": "part 最泛，任何一块都行；section 强调「按结构切出来的一块」，如书的一节、报纸的一版、机构的一科。小零件一般用 part。",
+      "wrong": "a spare section of the machine",
+      "right": "a spare part of the machine"
+    },
+    {
+      "tip": "cross-section 拼写带连字符",
+      "text": "横剖面写作 cross-section（作名词时带连字符），不写 cross section，也不写 crossection。",
+      "wrong": "a cross section drawing",
+      "right": "a cross-section drawing"
+    },
+    {
+      "tip": "section 不等于「章节」的统称",
+      "text": "书里的一节可以是 section，也可以是 chapter（更完整的章）。考试里看到「第几章」一般是 chapter。",
+      "wrong": "Chapter 3 has four chapters.",
+      "right": "Chapter 3 has four sections."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["section", "切出来的一块（结构化）", "the first section"],
+      ["part", "部分（最泛）", "a spare part"],
+      ["sector", "（经济、社会的）部门", "the service sector"],
+      ["segment", "一段（线、群体的一段）", "a segment of the market"],
+      ["chapter", "（书的）章", "Chapter Two"],
+      ["portion", "一份（配给的量）", "a portion of rice"]
+    ],
+    "chant": "结构一块 section，泛称部分 part，行业部门 sector，切出一段 segment，书的章 chapter，配给一份 portion。"
+  },
+  "fills": [
+    { "sentence": "The last ___ of the book is about war.", "answer": "section", "hint": "书里的一节" },
+    { "sentence": "Please answer the questions in this ___.", "answer": "section", "hint": "本节、本部分" },
+    { "sentence": "The drawing is a cross-___ of the pipe.", "answer": "section", "hint": "横剖面" },
+    { "sentence": "The service ___ employs most people here.", "answer": "sector", "hint": "辨析：行业部门用 sector" },
+    { "sentence": "He bought a ___ for the broken machine.", "answer": "part", "hint": "辨析：小零件用 part" }
+  ],
+  "review": [
+    "复述长桌被木板隔成一格一格的摊位",
+    "记住 secare＝切，section 是切下来的那一块",
+    "分清 section / part / sector / chapter",
+    "记牢 cross-section 的写法"
+  ],
+  "writeSample": "A long market table is divided into compartments by boards: round loaves stacked in the left one, dried fruit spread in the middle, green vegetables piled in the right, with paper labels stuck in at an angle; a woman in a green apron picks up a piece of dried fruit from the middle section."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "analysis",
+  "ipaUK": "əˈnæləsɪs",
+  "ipaUS": "əˈnæləsɪs",
+  "pos": "n.",
+  "gloss": "分析、解析（把整体拆开看清） | 分析报告 | （复数 analyses）",
+  "skin": {
+    "name": "拆到看得见为止",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F9F3E6", "paper2": "#E4D8BE",
+      "accent": "#42636E", "accentSoft": "#D8E5E8",
+      "c2": "#9A5E38", "c2Soft": "#F0DDCC",
+      "c3": "#87803F", "c3Soft": "#ECE8CE",
+      "ink": "#1E2224", "deep": "#222E33"
+    }
+  },
+  "root": {
+    "stem": "希腊 ana-（彻底、往上）+ lysis（松开、解开）→ 一路解到底",
+    "origin": "lysis 是「松开」——绳子解开的那个动作；ana- 是「从上到下、彻底」。两个字一合，analysis 就是「把捆在一起的东西一层层解开，解到不能再解」。希腊人用它说几何证明：把一个图形拆成最小的部分，再一块块看清楚。这条线上长出了一大串词：paralysis 是「旁边松掉」（麻了），catalyst 是「松开束缚的那个东西」（催化剂），analyze 是动词形态。所以分析从来不是「看一眼」，而是「动手拆」。",
+    "sense": "彻底松开 → 拆成最小块 → 一块块看清（分析）→ 拆完写下的那份（分析报告）→ 复数 analyses"
+  },
+  "family": [
+    { "pos": "v.", "w": "analyze", "p": "/ˈænəlaɪz/", "m": "分析（英式拼 analyse）" },
+    { "pos": "adj.", "w": "analytical", "p": "/ˌænəˈlɪtɪkl/", "m": "分析的、善于分析的" },
+    { "pos": "n.", "w": "analyst", "p": "/ˈænəlɪst/", "m": "分析师" },
+    { "pos": "n.", "w": "paralysis", "p": "/pəˈræləsɪs/", "m": "瘫痪（旁边松掉）" },
+    { "pos": "v.", "w": "paralyze", "p": "/ˈpærəlaɪz/", "m": "使瘫痪" },
+    { "pos": "n.", "w": "catalyst", "p": "/ˈkætəlɪst/", "m": "催化剂（松开束缚者）" }
+  ],
+  "scene": {
+    "main": "白桌面上一只浅盘，盘里摊着几样东西：一小撮褐色碎末、几粒种子、一段干茎；她俯身凑近，右手举着放大镜对准其中那一撮，左手捏着镊子还没落下；旁边摊着一本翻开的记录本，页边画着小格子——先拆开，再一格一格填",
+    "sub": "ana-（彻底）+ lysis（松开）：解到不能再解",
+    "template": "analysis",
+    "labels": ["先拆开，再一格一格填"]
+  },
+  "collocations": [
+    { "pattern": "data analysis", "meaning": "数据分析" },
+    { "pattern": "a detailed analysis of", "meaning": "对……的详细分析" },
+    { "pattern": "in the final analysis", "meaning": "归根结底" },
+    { "pattern": "carry out an analysis", "meaning": "进行分析" },
+    { "pattern": "analysis and conclusion", "meaning": "分析与结论" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "A careful {{w}} of the data shows a clear trend.",
+      "cn": "对数据的仔细分析显示出一个明显的趋势。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In the final {{w}}, it is a question of money.",
+      "cn": "归根结底，这是个钱的问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The lab will carry out an {{w}} of the water.",
+      "cn": "实验室将对水质进行分析。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two independent {{w}}es reached the same conclusion.",
+      "cn": "两项独立分析得出了同样的结论。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 analyses",
+      "text": "analysis 来自希腊语，复数把 -is 改成 -es：analyses，读 /əˈnæləsiːz/。写成 analysiss 或 analysises 都错。",
+      "wrong": "three analysis / three analysises",
+      "right": "three analyses"
+    },
+    {
+      "tip": "「进行分析」用 carry out / make",
+      "text": "固定搭配是 carry out / conduct / make an analysis of，不用 do an analysis on（口语可，书面别）。",
+      "wrong": "They did an analysis on the soil.",
+      "right": "They carried out an analysis of the soil."
+    },
+    {
+      "tip": "analyze 是动词",
+      "text": "名词 analysis，动词 analyze（英式 analyse），别把 analysis 当动词用。",
+      "wrong": "We need to analysis the result.",
+      "right": "We need to analyze the result."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["analysis", "分析（拆开看清）", "a chemical analysis"],
+      ["analyze", "分析（动词）", "analyze the data"],
+      ["assessment", "评估（判断价值高低）", "risk assessment"],
+      ["evaluation", "评价（按标准打分）", "program evaluation"],
+      ["summary", "摘要（浓缩成几句）", "a summary of the report"],
+      ["review", "综述、回顾", "a literature review"]
+    ],
+    "chant": "拆开看清 analysis，动手去拆 analyze，判价值 assessment，按标准评 evaluation，浓缩成句 summary，回头综述 review。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the soil took two weeks.", "answer": "analysis", "hint": "分析（名词）" },
+    { "sentence": "We must ___ the results carefully.", "answer": "analyze", "hint": "动词：分析" },
+    { "sentence": "Three separate ___ gave the same answer.", "answer": "analyses", "hint": "复数形式" },
+    { "sentence": "In the final ___, hard work matters most.", "answer": "analysis", "hint": "in the final analysis 归根结底" },
+    { "sentence": "The report gives a ___ of the main findings.", "answer": "summary", "hint": "辨析：摘要用 summary" }
+  ],
+  "review": [
+    "复述桌上摊着碎末、举着放大镜俯身看的那一幕",
+    "记住 ana-（彻底）+ lysis（松开），analysis 是解到底",
+    "记住复数是 analyses",
+    "分清 analysis（拆）与 assessment（评）"
+  ],
+  "writeSample": "A shallow dish sits on a white table with a pinch of brown powder, a few seeds and a piece of dry stem spread across it; she leans in close, holding a magnifying glass over the powder with her right hand while tweezers wait in her left, and an open notebook with ruled boxes lies at the edge."
+}

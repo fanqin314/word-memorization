@@ -1,0 +1,115 @@
+{
+  "word": "staff",
+  "ipaUK": "stɑːf",
+  "ipaUS": "stæf",
+  "pos": "n. / v.",
+  "gloss": "全体职员、员工（集合名词） | 为……配备人员",
+  "skin": {
+    "name": "站成一排的那群人",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F7F3E9", "paper2": "#E4DCC8",
+      "accent": "#3B5765", "accentSoft": "#DCE5E9",
+      "c2": "#A26B3C", "c2Soft": "#F0DFCC",
+      "c3": "#75885C", "c3Soft": "#E1E8D6",
+      "ink": "#1E2024", "deep": "#243038"
+    }
+  },
+  "root": {
+    "stem": "古英语 stæf（杖、竿）→ 一根撑着的棍 → 一群人靠它撑住场面",
+    "origin": "stæf 本意是「棍子、手杖」，今天英语里 staff 还留着这一义（旗杆、权杖）。中世纪欧洲的管事手里握一根杖，那根杖就是他的职位和身份——于是「持杖的人」变成了「办事的那批人」，staff 也就从一根棍子长成了「全体职员」。德语里的 Stab 至今同义。这个词的隐含画面很实在：一根根棍子并排立着，整面墙才撑得住——所以 staff 是集合名词，前面不加 many，也不能说 a staff（一个人）。",
+    "sense": "杖 → 持杖办事的人 → 一整个机构的办事人员（集合）→ 动词：给某处配人 → staffing＝人员配备"
+  },
+  "family": [
+    { "pos": "n.", "w": "staffing", "p": "/ˈstɑːfɪŋ/", "m": "人员配备" },
+    { "pos": "n.", "w": "staffer", "p": "/ˈstɑːfə(r)/", "m": "（机构）职员、雇员" },
+    { "pos": "adj.", "w": "understaffed", "p": "/ˌʌndəˈstɑːft/", "m": "人手不足的" },
+    { "pos": "adj.", "w": "overstaffed", "p": "/ˌəʊvəˈstɑːft/", "m": "人浮于事的" },
+    { "pos": "n.", "w": "staffroom", "p": "/ˈstɑːfruːm/", "m": "教职员办公室" },
+    { "pos": "n.", "w": "flagstaff", "p": "/ˈflæɡstɑːf/", "m": "旗杆（本义「棍」）" }
+  ],
+  "scene": {
+    "main": "酒店大堂一侧的长台后，三个人并排站着：一位穿深色西装外套的女前台正在打电话，旁边穿同款制服的两个同事各自收拾台面、翻登记本；台前有一位背包客在等着办入住——制服一样、站位一样，一眼就知道他们是一伙的",
+    "sub": "一根根杖并排立着，整面墙才立得住",
+    "template": "staff",
+    "labels": ["制服一样，就是一伙"]
+  },
+  "collocations": [
+    { "pattern": "the hotel staff", "meaning": "酒店全体员工" },
+    { "pattern": "staff members", "meaning": "职员（个体说法）" },
+    { "pattern": "a member of staff", "meaning": "一名员工" },
+    { "pattern": "staff training", "meaning": "员工培训" },
+    { "pattern": "be short of staff", "meaning": "人手不足" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "All {{w}} must wear a name badge at work.",
+      "cn": "全体员工上班时必须佩戴胸牌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel is well known for its friendly {{w}}.",
+      "cn": "这家酒店以员工友善著称。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company plans to {{w}} the new office by March.",
+      "cn": "公司计划到三月为新办公室配齐人员。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We are short of {{w}} during the holiday season.",
+      "cn": "假期期间我们人手不足。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "staff 是集合名词",
+      "text": "staff 指一群人，不是一个。不能说 a staff 或 many staffs。要数人用 a member of staff / staff members。",
+      "wrong": "He is a staff of this hotel.",
+      "right": "He is a member of staff at this hotel."
+    },
+    {
+      "tip": "谓语单复数看整体",
+      "text": "英式英语里 the staff 后常跟复数动词（强调那一个个），美式常跟单数（当成一个整体）。考试两种都算对，但同一篇文章里别来回跳。",
+      "wrong": "The staff is all very helpful. / The staff are very helpful.（都对，但需统一）",
+      "right": "The staff are very helpful.（英式）/ The staff is very helpful.（美式）"
+    },
+    {
+      "tip": "staff 不指「干部、领导班子」",
+      "text": "中文「工作人员」范围很宽，但 staff 指的是一起干活的普通雇员；领导层是 management / executives，参谋性质的才是 staff officer。",
+      "wrong": "The staff decided to change the policy.",
+      "right": "The management decided to change the policy."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["staff", "全体员工（集合名词）", "the hotel staff"],
+      ["employee", "一名雇员（可数）", "three new employees"],
+      ["personnel", "人事、人员（更正式）", "personnel department"],
+      ["crew", "一组作业人员（船、机、剧组）", "a film crew"],
+      ["workforce", "劳动力总量（宏观）", "the local workforce"],
+      ["management", "管理层（对面那一方）", "senior management"]
+    ],
+    "chant": "一群人用 staff，一个人用 employee，正式文件用 personnel，船机剧组用 crew，宏观劳动力 workforce，管理层 management。"
+  },
+  "fills": [
+    { "sentence": "All ___ are required to attend the meeting.", "answer": "staff", "hint": "集合名词：全体员工" },
+    { "sentence": "She is a member of ___ in this company.", "answer": "staff", "hint": "a member of staff 一名员工" },
+    { "sentence": "The firm is short of ___ in winter.", "answer": "staff", "hint": "人手不足" },
+    { "sentence": "Two new ___ joined the team last week.", "answer": "employees", "hint": "辨析：一个个雇员用 employee" },
+    { "sentence": "The ___ department handles all hiring.", "answer": "personnel", "hint": "辨析：人事部门" }
+  ],
+  "review": [
+    "复述酒店前台三个人并排站着、制服一样的画面",
+    "记住 stæf＝杖，持杖办事的人成了一群职员",
+    "分清 staff（集合）与 employee（个体）",
+    "记牢 a member of staff 这一说法"
+  ],
+  "writeSample": "Behind the long counter in a hotel lobby three people stand side by side: a woman in a dark blazer is on the phone, and two colleagues in the same uniform tidy the counter and flip through a register, while a traveller with a backpack waits to check in."
+}

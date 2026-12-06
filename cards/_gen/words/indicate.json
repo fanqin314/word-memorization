@@ -1,0 +1,115 @@
+{
+  "word": "indicate",
+  "ipaUK": "ˈɪndɪkeɪt",
+  "ipaUS": "ˈɪndɪkeɪt",
+  "pos": "v.",
+  "gloss": "指示、指出（方向、位置） | 表明、显示（迹象）",
+  "skin": {
+    "name": "他抬手指出该往哪儿走",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F4E9", "paper2": "#E2DCC6",
+      "accent": "#4A6E5B", "accentSoft": "#DCE7DE",
+      "c2": "#B0733F", "c2Soft": "#F1E0CC",
+      "c3": "#42657D", "c3Soft": "#DAE5EC",
+      "ink": "#1D2420", "deep": "#22302A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 in-（向）+ dicare（宣告、指明）→ indicare＝朝某处指出来",
+    "origin": "dicare 是「宣告、郑重说出」，和 dicere（说）同根——我们今天说的 dictionary（词典）、dictate（口述）都在这条线上。前面加 in-（朝向），indicare 就是「朝着某处说：在那儿」。所以 indicate 天生是「手指的动作」：不是把话说满，而是把注意力引到一个点上。由此长出第二条路——不明显地说，而是拿迹象说：仪表指针偏了一点，就「表明」机器热了。指针之所以叫 indicator，正因为它替你把方向指出来。",
+    "sense": "朝某处宣告 → 用手指出（方向、位置）→ 用迹象表明（数据表明）→ indication＝迹象 → indicator＝指示器"
+  },
+  "family": [
+    { "pos": "n.", "w": "indication", "p": "/ˌɪndɪˈkeɪʃn/", "m": "迹象、表明" },
+    { "pos": "n.", "w": "indicator", "p": "/ˈɪndɪkeɪtə(r)/", "m": "指示器、指标" },
+    { "pos": "adj.", "w": "indicative", "p": "/ɪnˈdɪkətɪv/", "m": "表明……的（be indicative of）" },
+    { "pos": "n.", "w": "index", "p": "/ˈɪndeks/", "m": "索引；指数（同 dic 指）" },
+    { "pos": "v.", "w": "dictate", "p": "/dɪkˈteɪt/", "m": "口述；支配" },
+    { "pos": "n.", "w": "dictionary", "p": "/ˈdɪkʃənri/", "m": "词典（词都「说」在里面）" }
+  ],
+  "scene": {
+    "main": "山路上，走在前面的男人侧过身，抬起右臂往远处指：那边山脊豁开一道口子，路就从那儿翻过去；他身后的人背着包停下来顺着他手指看，另一个人已经在低头摊开地图——不用多说，手指的方向就是答案",
+    "sub": "in- 朝 + dicare 说：朝那里说，就是指出那里",
+    "template": "indicate",
+    "labels": ["手指到哪儿，就是哪儿"]
+  },
+  "collocations": [
+    { "pattern": "indicate that", "meaning": "表明……（接从句）" },
+    { "pattern": "as indicated above", "meaning": "如上所示" },
+    { "pattern": "be indicative of", "meaning": "表明、显示出" },
+    { "pattern": "indicate a direction", "meaning": "指示方向" },
+    { "pattern": "research indicates", "meaning": "研究表明" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The survey {{w}}s that most students sleep less than seven hours.",
+      "cn": "调查表明，大多数学生睡眠不足七小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "As {{w}}d above, the cost has risen sharply.",
+      "cn": "如上所示，成本已大幅上升。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The sign {{w}}s the way to the exit.",
+      "cn": "这块牌子指示通往出口的路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A sudden drop in sales may be {{w}}ive of a deeper problem.",
+      "cn": "销量骤降可能表明存在更深层的问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "indicate 后面接从句要用 that",
+      "text": "indicate 表「表明」时通常带 that 从句，口语里可省，但书面和考试里最好写出来，尤其主语是 research / data / study 时。",
+      "wrong": "The data indicate the plan works.",
+      "right": "The data indicate that the plan works."
+    },
+    {
+      "tip": "indicative 后面是 of",
+      "text": "形容词 indicative 不直接接 that，要用 be indicative of + 名词，表示「是……的迹象」。",
+      "wrong": "This is indicative that he is ill.",
+      "right": "This is indicative of his illness."
+    },
+    {
+      "tip": "indicate 不等于 say",
+      "text": "indicate 是「迹象指向某个结论」，语气客观、留有余地；直接「说」是 say，斩钉截铁地「证明」是 prove。写论文别把 indicate 用来表达确定结论。",
+      "wrong": "The result indicates clearly that we are right, no doubt.",
+      "right": "The result indicates that the method may be effective."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["indicate", "指向、表明（留余地）", "data indicate that…"],
+      ["show", "显示（更直接、更口语）", "the map shows the river"],
+      ["suggest", "暗示（语气最软）", "the evidence suggests…"],
+      ["prove", "证明（确定）", "prove his innocence"],
+      ["point out", "指出（有人主动说）", "point out the mistake"],
+      ["signal", "发信号、示意", "signal the driver to stop"]
+    ],
+    "chant": "迹象表明 indicate，直接显示 show，语气最软 suggest，铁证如山 prove，主动指出 point out，发出信号 signal。"
+  },
+  "fills": [
+    { "sentence": "The study ___s that exercise improves memory.", "answer": "indicate", "hint": "研究表明" },
+    { "sentence": "As ___ed above, the two cases are similar.", "answer": "indicate", "hint": "as indicated above 如上所示" },
+    { "sentence": "His silence was ___ of deep worry.", "answer": "indicative", "hint": "be indicative of" },
+    { "sentence": "The map ___s where the river bends.", "answer": "shows", "hint": "辨析：直接显示用 show" },
+    { "sentence": "The evidence clearly ___s that he was there.", "answer": "proves", "hint": "辨析：证明用 prove" }
+  ],
+  "review": [
+    "复述山路上抬手指向山口的那个人",
+    "记住 in-（朝）+ dicare（说）＝朝着那儿说",
+    "分清 indicate（留余地）与 prove（确定）",
+    "记牢 be indicative of 与 as indicated above"
+  ],
+  "writeSample": "On a mountain path the man in front turns sideways and raises his right arm toward the distance, where the ridge opens in a gap and the trail climbs through it; the walker behind him stops and follows the pointing hand, while another has already spread out a map."
+}

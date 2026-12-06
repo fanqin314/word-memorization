@@ -1,0 +1,115 @@
+{
+  "word": "lawyer",
+  "ipaUK": "ˈlɔːjə",
+  "ipaUS": "ˈlɔːjər",
+  "pos": "n.",
+  "gloss": "律师（出庭或提供法律意见）",
+  "skin": {
+    "name": "站在庭上替人说话",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 102,
+    "palette": {
+      "paper": "#F7F1E4", "paper2": "#E2D6BC",
+      "accent": "#6E3A34", "accentSoft": "#EEDAD6",
+      "c2": "#3A5668", "c2Soft": "#D7E1E7",
+      "c3": "#8B7539", "c3Soft": "#EDE6CD",
+      "ink": "#201916", "deep": "#2A1E1B"
+    }
+  },
+  "root": {
+    "stem": "law（法）+ -yer（古法语 loier 的施动后缀）→ 管法、用法的人",
+    "origin": "law 来自古诺斯语 lag，本义是「放下去的东西」——把规矩放下去、摆在那儿，大家就照着办，这就是「法」。后缀 -ier / -yer 出自古法语，表示「做这事的人」，和 soldier（当兵的人）、brazier（做炭盆的人）是同一个后缀。所以 lawyer 字面就是「法的人」：不是立法的人（那是 lawmaker），而是把现成的法拿来用、替当事人在庭上说话的人。英国人更正式的叫法是 solicitor（事务律师）和 barrister（出庭律师），lawyer 是统称。",
+    "sense": "把规矩放下去（law）→ 管法的人 → 替人打官司、出主意的人（lawyer）"
+  },
+  "family": [
+    { "pos": "adj.", "w": "lawful", "p": "/ˈlɔːfl/", "m": "合法的" },
+    { "pos": "adj.", "w": "unlawful", "p": "/ʌnˈlɔːfl/", "m": "违法的" },
+    { "pos": "n.", "w": "lawsuit", "p": "/ˈlɔːsuːt/", "m": "诉讼、官司" },
+    { "pos": "n.", "w": "lawmaker", "p": "/ˈlɔːmeɪkə/", "m": "立法者" },
+    { "pos": "n.", "w": "bylaw", "p": "/ˈbaɪlɔː/", "m": "地方法规、章程" },
+    { "pos": "n.", "w": "outlaw", "p": "/ˈaʊtlɔː/", "m": "逃犯；宣布……为非法" }
+  ],
+  "scene": {
+    "main": "法庭内，高台后面坐着穿黑袍的法官，头顶墙上挂着徽记；台前一侧，穿深色西装的男子站着，怀里抱着文件夹，正侧身向法官陈述；另一侧坐着当事人，双手交叠放在膝上——这个人说的话，就是替别人说的",
+    "sub": "law＋-yer：管法、用法的那个人",
+    "template": "lawyer",
+    "labels": ["替别人说话的那个人"]
+  },
+  "collocations": [
+    { "pattern": "hire a lawyer", "meaning": "聘请律师" },
+    { "pattern": "defense lawyer", "meaning": "辩护律师" },
+    { "pattern": "consult a lawyer", "meaning": "咨询律师" },
+    { "pattern": "a lawyer by training", "meaning": "科班出身的律师" },
+    { "pattern": "take a lawyer with you", "meaning": "带律师同去" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "You should talk to a {{w}} before signing anything.",
+      "cn": "签字之前你应该先找律师谈谈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} argued that the evidence was weak.",
+      "cn": "律师辩称证据不足。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her {{w}} advised her to settle the case out of court.",
+      "cn": "她的律师建议她庭外和解。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He works as a {{w}} in a small firm.",
+      "cn": "他在一家小事务所当律师。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lawyer 是统称",
+      "text": "英式英语里出庭辩护的是 barrister，办理文书、见当事人的是 solicitor，lawyer 是两者的统称。写作文用 lawyer 最安全。",
+      "wrong": "He is a barrister who only writes contracts.",
+      "right": "He is a solicitor who writes contracts. / He is a lawyer."
+    },
+    {
+      "tip": "lawyer 不是 judge",
+      "text": "judge 是法官（坐台上判的），lawyer 是律师（站台下辩的）。中文「法律工作者」不能一律译成 lawyer。",
+      "wrong": "The lawyer sentenced him to two years.",
+      "right": "The judge sentenced him to two years."
+    },
+    {
+      "tip": "「律师」不叫 lawer",
+      "text": "常见拼写错误 lawer。正确是 lawyer，字母 y 不能少。",
+      "wrong": "a lawer",
+      "right": "a lawyer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["lawyer", "律师（统称）", "consult a lawyer"],
+      ["judge", "法官（坐台上判）", "the judge ruled"],
+      ["attorney", "（美）律师、代理人", "district attorney"],
+      ["solicitor", "（英）事务律师", "a local solicitor"],
+      ["barrister", "（英）出庭律师", "a famous barrister"],
+      ["prosecutor", "公诉人、检察官", "the public prosecutor"]
+    ],
+    "chant": "统称律师 lawyer，台上判案 judge，美国 attorney，英国事务 solicitor，英国出庭 barrister，公诉一方 prosecutor。"
+  },
+  "fills": [
+    { "sentence": "She hired a ___ to defend her.", "answer": "lawyer", "hint": "律师（统称）" },
+    { "sentence": "The ___ gave him a light sentence.", "answer": "judge", "hint": "辨析：判刑的是法官" },
+    { "sentence": "The ___ argued that the evidence was weak.", "answer": "lawyer", "hint": "律师（庭上辩护）" },
+    { "sentence": "It is ___ to drive without a licence.", "answer": "unlawful", "hint": "违法的" },
+    { "sentence": "They settled the ___ out of court.", "answer": "lawsuit", "hint": "辨析：诉讼用 lawsuit" }
+  ],
+  "review": [
+    "复述法庭上站着陈述的西装男子与台上的法官",
+    "记住 law（法）＋-yer（做这事的人）",
+    "分清 lawyer / judge / attorney / barrister",
+    "记住拼写：lawyer 不是 lawer"
+  ],
+  "writeSample": "Inside a courtroom a judge in black robes sits behind a high bench with an emblem on the wall above; on one side of the floor a man in a dark suit stands holding a folder and turns to address the bench, while on the other side the client sits with both hands folded in his lap."
+}

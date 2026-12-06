@@ -1,0 +1,115 @@
+{
+  "word": "degree",
+  "ipaUK": "dɪˈɡriː",
+  "ipaUS": "dɪˈɡriː",
+  "pos": "n.",
+  "gloss": "程度、等级 | 度数（温度、角度） | 学位",
+  "skin": {
+    "name": "一步一级，走到台上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F9F3E4", "paper2": "#E5D9BE",
+      "accent": "#7A5C7E", "accentSoft": "#EADFEC",
+      "c2": "#9A7238", "c2Soft": "#F0E2CB",
+      "c3": "#436B62", "c3Soft": "#DAE7E1",
+      "ink": "#221D18", "deep": "#2A2320"
+    }
+  },
+  "root": {
+    "stem": "古法语 degré ← 拉丁 gradus（步、级、台阶）",
+    "origin": "gradus 是拉丁语的「步子」——一步一步走出来的那种「步」，也是台阶的一级、官阶的一级。古法语把它收成 degré，英语照抄。所以 degree 从头到尾只有一个意思：台阶。温度计上的一格是台阶（30 degrees），角度上的一格是台阶，学问一级一级爬到最后那一级，就是 degree（学位）；而「程度」不过是问「爬到第几级了」。graduate（毕业）、grade（年级、等级）、gradual（逐渐）全是这同一道台阶。",
+    "sense": "步子、台阶 → 一格一格（度数）→ 爬到哪一级（程度）→ 爬到顶那一级（学位）"
+  },
+  "family": [
+    { "pos": "n.", "w": "grade", "p": "/ɡreɪd/", "m": "等级；年级；（美）分数" },
+    { "pos": "v.", "w": "graduate", "p": "/ˈɡrædʒueɪt/", "m": "毕业" },
+    { "pos": "adj.", "w": "gradual", "p": "/ˈɡrædʒuəl/", "m": "逐渐的（一級一級来）" },
+    { "pos": "adv.", "w": "gradually", "p": "/ˈɡrædʒuəli/", "m": "逐渐地" },
+    { "pos": "n.", "w": "upgrade", "p": "/ˈʌpɡreɪd/", "m": "升级（往上跨一级）" },
+    { "pos": "v.", "w": "degrade", "p": "/dɪˈɡreɪd/", "m": "降级；使退化" }
+  ],
+  "scene": {
+    "main": "礼堂台上铺着深色地毯，一位穿学位袍的院长把卷起的证书递过去，接过它的年轻人同样一身黑袍、肩后垂着流苏；两人隔着一步远握手，台下第一排坐着一排同样装束的人——这条台阶，今天走到顶了",
+    "sub": "gradus＝步：一級一級爬，爬到顶就是学位",
+    "template": "degree",
+    "labels": ["爬到顶那一级"]
+  },
+  "collocations": [
+    { "pattern": "to some degree", "meaning": "在某种程度上" },
+    { "pattern": "a degree in law", "meaning": "法学学位" },
+    { "pattern": "bachelor's degree", "meaning": "学士学位" },
+    { "pattern": "high degree of", "meaning": "高度的……" },
+    { "pattern": "degrees Celsius", "meaning": "摄氏度" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "To some {{w}}, the problem is caused by poverty.",
+      "cn": "在某种程度上，这个问题是由贫困造成的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She earned a {{w}} in engineering last summer.",
+      "cn": "她去年夏天取得了工程学学位。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The temperature dropped to five {{w}}s below zero.",
+      "cn": "气温降到了零下五度。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a high {{w}} of trust between them.",
+      "cn": "他们之间有着高度的信任。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「在某种程度上」用 to",
+      "text": "固定说法是 to some degree / to a certain degree，介词用 to，不用 in 或 at。",
+      "wrong": "In some degree, he is right.",
+      "right": "To some degree, he is right."
+    },
+    {
+      "tip": "学位前用 in",
+      "text": "「某专业的学位」是 a degree in + 学科，不用 of：a degree in history。荣誉学位才是 an honorary degree。",
+      "wrong": "a degree of history",
+      "right": "a degree in history"
+    },
+    {
+      "tip": "度数单复数",
+      "text": "温度、角度后面直接跟数字时用复数：five degrees；但作定语修饰名词时用单数：a five-degree angle。",
+      "wrong": "a five-degrees angle",
+      "right": "a five-degree angle / five degrees"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["degree", "程度；度数；学位", "to some degree"],
+      ["grade", "等级；年级；（美）成绩", "grade three"],
+      ["level", "水平、层级", "a high level of skill"],
+      ["extent", "程度、范围（多大）", "to what extent"],
+      ["diploma", "毕业文凭（非学位）", "a high school diploma"],
+      ["certificate", "证书（培训结业）", "a birth certificate"]
+    ],
+    "chant": "程度度数学位 degree，等级年级 grade，水平层级 level，多大幅度 extent，文凭 diploma，证书 certificate。"
+  },
+  "fills": [
+    { "sentence": "To some ___, money is not the answer.", "answer": "degree", "hint": "to some degree 在某种程度上" },
+    { "sentence": "He has a ___ in computer science.", "answer": "degree", "hint": "学位（a degree in）" },
+    { "sentence": "Water boils at 100 ___s Celsius.", "answer": "degree", "hint": "度数（复数）" },
+    { "sentence": "The skill ___ of the team is very high.", "answer": "level", "hint": "辨析：水平用 level" },
+    { "sentence": "To what ___ do you agree with him?", "answer": "extent", "hint": "辨析：多大程度用 extent" }
+  ],
+  "review": [
+    "复述礼堂台上递过证书、两人握手的那一幕",
+    "记住 gradus＝步子，degree 就是一级台阶",
+    "分清 degree / grade / level / extent",
+    "记牢 to some degree 与 a degree in"
+  ],
+  "writeSample": "On a stage covered with dark carpet a dean in academic dress hands over a rolled certificate to a young man in the same black gown with tassels hanging behind his shoulder; they shake hands across a step's distance, and a row of people dressed the same way sits in the front seats below."
+}

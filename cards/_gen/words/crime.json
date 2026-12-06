@@ -1,0 +1,115 @@
+{
+  "word": "crime",
+  "ipaUK": "kraɪm",
+  "ipaUS": "kraɪm",
+  "pos": "n.",
+  "gloss": "犯罪、罪行（可数） | 犯罪活动（不可数）",
+  "skin": {
+    "name": "那只手正伸向锁",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#F6F1E6", "paper2": "#DDD5C2",
+      "accent": "#7A3B3B", "accentSoft": "#EBD8D6",
+      "c2": "#38565E", "c2Soft": "#D6E0E2",
+      "c3": "#7E7040", "c3Soft": "#E9E4CD",
+      "ink": "#1D1917", "deep": "#281D1C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 crimen（指控、罪名）← cernere（分辨、判定）",
+    "origin": "cernere 是拉丁语的「筛、分辨」——把谷子和糠分开，引申为「判定是非」。由它生出的 crimen，本义是「法庭上被判定出来的那件事」，也就是「罪名」。注意这个词起点在判决，不在行为：先有人指出来、再有人判定，那件事才成为 crimen。所以英语里 crime 既是「罪行」（a crime，可数）也是「犯罪这回事」（crime，不可数）；criminal 是那个人，incriminate 是「把罪名安到某人身上」，discriminate 原义「分辨开来」——全是同一把筛子。",
+    "sense": "分辨、判定 → 判定出的罪名 → 一桩罪行（可数）→ 犯罪现象（不可数）→ criminal＝罪犯的"
+  },
+  "family": [
+    { "pos": "n.", "w": "criminal", "p": "/ˈkrɪmɪnl/", "m": "罪犯；犯罪的" },
+    { "pos": "v.", "w": "incriminate", "p": "/ɪnˈkrɪmɪneɪt/", "m": "使显得有罪、归罪于" },
+    { "pos": "v.", "w": "discriminate", "p": "/dɪˈskrɪmɪneɪt/", "m": "区别对待；歧视" },
+    { "pos": "v.", "w": "discern", "p": "/dɪˈsɜːn/", "m": "分辨出、看出" },
+    { "pos": "n.", "w": "criminology", "p": "/ˌkrɪmɪˈnɒlədʒi/", "m": "犯罪学" },
+    { "pos": "adj.", "w": "criminalize", "p": "/ˈkrɪmɪnəlaɪz/", "m": "将……定为犯罪" }
+  ],
+  "scene": {
+    "main": "街边自行车架旁，一个男人半蹲着，身子压低，一只手正摸向车锁，另一只手扶着车把；他回头看了一眼街口；远处人行道上，一名警察正走过来，还没注意到这边——事情正在发生，而判定要等到之后",
+    "sub": "crimen＝判定出的罪名：先有指认，才有罪",
+    "template": "crime",
+    "labels": ["手已经伸过去了"]
+  },
+  "collocations": [
+    { "pattern": "commit a crime", "meaning": "犯罪（实施）" },
+    { "pattern": "crime rate", "meaning": "犯罪率" },
+    { "pattern": "fight crime", "meaning": "打击犯罪" },
+    { "pattern": "a crime scene", "meaning": "犯罪现场" },
+    { "pattern": "organized crime", "meaning": "有组织犯罪" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} rate in this area has fallen sharply.",
+      "cn": "这一带的犯罪率大幅下降。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He committed a serious {{w}} and was sent to prison.",
+      "cn": "他犯了重罪，被送进了监狱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Police were at the {{w}} scene within minutes.",
+      "cn": "警察几分钟内就到了犯罪现场。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Poverty is often said to be a cause of {{w}}.",
+      "cn": "人们常说贫困是犯罪的成因之一。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「犯罪」的动词是 commit",
+      "text": "实施犯罪是 commit a crime，不说 do a crime、make a crime。",
+      "wrong": "He did a crime last year.",
+      "right": "He committed a crime last year."
+    },
+    {
+      "tip": "crime 与 criminal",
+      "text": "crime 是「事」，criminal 是「人」（也可作形容词「犯罪的」）。说「他是个罪犯」用 He is a criminal。",
+      "wrong": "He is a crime.",
+      "right": "He is a criminal."
+    },
+    {
+      "tip": "不可数与可数",
+      "text": "泛指犯罪现象时不可数（a cause of crime），指一桩具体罪行时可数（two crimes）。别写成 a lot of crimes 表示「犯罪现象很多」。",
+      "wrong": "The city has much crimes.",
+      "right": "The city has a lot of crime. / There were three crimes last night."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["crime", "罪行、犯罪（法律层面）", "commit a crime"],
+      ["criminal", "罪犯（人）", "a known criminal"],
+      ["offence", "违法行为（可轻可重）", "a traffic offence"],
+      ["sin", "罪孽（宗教、道德）", "a sin against God"],
+      ["guilt", "罪责、内疚（心里那层）", "a sense of guilt"],
+      ["violation", "违反（规则、条例）", "a violation of rules"]
+    ],
+    "chant": "法律上的罪 crime，犯罪的人 criminal，违法 offence，道德罪孽 sin，心里的愧疚 guilt，违反规定 violation。"
+  },
+  "fills": [
+    { "sentence": "He committed a serious ___.", "answer": "crime", "hint": "commit a crime 犯罪" },
+    { "sentence": "The ___ rate has dropped this year.", "answer": "crime", "hint": "犯罪率" },
+    { "sentence": "Police are still at the ___ scene.", "answer": "crime", "hint": "犯罪现场" },
+    { "sentence": "The man was arrested as a ___.", "answer": "criminal", "hint": "辨析：罪犯是人" },
+    { "sentence": "He was fined for a traffic ___.", "answer": "offence", "hint": "辨析：违法行为用 offence" }
+  ],
+  "review": [
+    "复述街边半蹲着摸向车锁、回头张望的那个人",
+    "记住 crimen 是「判定出的罪名」，起点在指认",
+    "分清 crime（事）与 criminal（人）",
+    "记牢 commit a crime 的搭配"
+  ],
+  "writeSample": "Beside a bicycle rack on the street a man crouches low, one hand reaching for the lock while the other grips the handlebar, and he glances back toward the corner; further along the pavement a police officer is walking over, not yet looking his way."
+}

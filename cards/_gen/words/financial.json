@@ -1,0 +1,115 @@
+{
+  "word": "financial",
+  "ipaUK": "faɪˈnænʃl",
+  "ipaUS": "faɪˈnænʃl",
+  "pos": "adj.",
+  "gloss": "财政的、金融的 | 财务上的（钱方面）",
+  "skin": {
+    "name": "一笔一笔算了结",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F9F3E4", "paper2": "#E6D8BC",
+      "accent": "#4A6A3C", "accentSoft": "#DEE7D4",
+      "c2": "#9C6438", "c2Soft": "#F0DECB",
+      "c3": "#3F606E", "c3Soft": "#D7E3E8",
+      "ink": "#1F2318", "deep": "#28301E"
+    }
+  },
+  "root": {
+    "stem": "拉丁 finis（终点、了结）→ finare（把账了结）→ finance（结清的钱）",
+    "origin": "finis 是拉丁语的「终点、边界」——finish（结束）、final（最后的）、finite（有限的）都在这一根上。中世纪做买卖，账要「了结」：把欠款结清，那笔账才到 finis。于是 finare 变成「付清了」，finance 变成「了结债务的那笔钱」，再往后就成了「财政、金融」这一整套。所以 financial 的底色不是「钱多」，而是「账要算清、要了结」——凡是跟收支、结算有关的，都归它管。",
+    "sense": "终点、了结 → 把账结清 → 资金、财政 → financial＝跟钱账有关的"
+  },
+  "family": [
+    { "pos": "n.", "w": "finance", "p": "/ˈfaɪnæns/", "m": "金融；资金；为……提供资金" },
+    { "pos": "adv.", "w": "financially", "p": "/faɪˈnænʃəli/", "m": "在财务上" },
+    { "pos": "n.", "w": "financier", "p": "/faɪˈnænsiə(r)/", "m": "金融家" },
+    { "pos": "adj.", "w": "finite", "p": "/ˈfaɪnaɪt/", "m": "有限的（有边界的）" },
+    { "pos": "adj.", "w": "final", "p": "/ˈfaɪnl/", "m": "最后的（到终点了）" },
+    { "pos": "v.", "w": "finish", "p": "/ˈfɪnɪʃ/", "m": "结束、完成" }
+  ],
+  "scene": {
+    "main": "餐桌旁一家三口凑在一起看单子：父亲戴着眼镜，一手按着一叠账单，另一手在纸上点着数；母亲把几张收据摊开对齐，孩子趴在桌沿探头看；桌上还有一只小计算器和一个装硬币的铁盒——这个月的收支，要在今晚了结",
+    "sub": "finis＝终点：账要结清，才到终点",
+    "template": "financial",
+    "labels": ["这个月的账要了结"]
+  },
+  "collocations": [
+    { "pattern": "financial support", "meaning": "资金支持" },
+    { "pattern": "financial problems", "meaning": "财务困难" },
+    { "pattern": "the financial year", "meaning": "财政年度" },
+    { "pattern": "financial aid", "meaning": "助学金、经济援助" },
+    { "pattern": "in financial terms", "meaning": "从财务角度看" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many students depend on {{w}} support from their parents.",
+      "cn": "许多学生依靠父母的经济支持。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company is in serious {{w}} trouble.",
+      "cn": "这家公司陷入严重的财务困境。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Applications for {{w}} aid close on Friday.",
+      "cn": "助学金申请周五截止。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The project is not {{w}} viable at this stage.",
+      "cn": "这个项目在现阶段财务上不可行。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "financial 修饰名词，不修饰人",
+      "text": "financial 是「跟钱有关的」，可以修饰 problem、support、year，但不直接说 a financial man（那是 financier）。",
+      "wrong": "He is a financial man.",
+      "right": "He is a financier. / He has financial problems."
+    },
+    {
+      "tip": "economic 与 financial 别混",
+      "text": "economic 讲一个地区、国家的经济整体；financial 讲具体主体（人、公司）的钱账。economic growth 不说 financial growth。",
+      "wrong": "financial growth of the country",
+      "right": "economic growth of the country"
+    },
+    {
+      "tip": "拼写里没有 e",
+      "text": "常见错拼 financeial / finantial。正确是 financial：finance 去 e 加 -ial。",
+      "wrong": "finantial support",
+      "right": "financial support"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["financial", "钱账方面的（主体具体）", "financial aid"],
+      ["economic", "经济整体的", "economic growth"],
+      ["fiscal", "财政的（政府收支）", "fiscal policy"],
+      ["monetary", "货币的（币值、利率）", "monetary policy"],
+      ["commercial", "商业的（买卖性质）", "a commercial success"],
+      ["budget", "预算（那笔计划好的钱）", "a tight budget"]
+    ],
+    "chant": "钱账 financial，经济整体 economic，政府收支 fiscal，货币币值 monetary，买卖商业 commercial，计划好的钱 budget。"
+  },
+  "fills": [
+    { "sentence": "The family is in ___ difficulty.", "answer": "financial", "hint": "财务困难" },
+    { "sentence": "She applied for ___ aid at the university.", "answer": "financial", "hint": "助学金" },
+    { "sentence": "The country reported strong ___ growth.", "answer": "economic", "hint": "辨析：国家经济用 economic" },
+    { "sentence": "The government changed its ___ policy.", "answer": "fiscal", "hint": "辨析：财政政策用 fiscal" },
+    { "sentence": "The film was a ___ success.", "answer": "commercial", "hint": "辨析：商业上的成功" }
+  ],
+  "review": [
+    "复述餐桌旁一家人对着账单和收据算账的画面",
+    "记住 finis＝终点，financial 是「把账了结」这一路来的",
+    "分清 financial（具体主体）与 economic（经济整体）",
+    "记住拼写：financial 中间没有 e"
+  ],
+  "writeSample": "At the dining table a family of three leans over paperwork: the father in glasses presses one hand on a stack of bills and points at a figure with the other, the mother squares up several receipts, and the child rests his chin on the table edge watching; a small calculator and a tin of coins sit nearby."
+}

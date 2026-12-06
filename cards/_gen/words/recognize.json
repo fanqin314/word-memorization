@@ -1,0 +1,115 @@
+{
+  "word": "recognize",
+  "ipaUK": "ˈrekəɡnaɪz",
+  "ipaUS": "ˈrekəɡnaɪz",
+  "pos": "v.",
+  "gloss": "认出、辨认出（见过的人或物） | 承认、认可（事实、成绩、国家）",
+  "skin": {
+    "name": "一回头就认出来了",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F9F1E2", "paper2": "#E6D6BA",
+      "accent": "#B4653B", "accentSoft": "#F3DDCB",
+      "c2": "#3E6472", "c2Soft": "#D8E4E8",
+      "c3": "#8C7B45", "c3Soft": "#EDE6CE",
+      "ink": "#241C15", "deep": "#2F2318"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（再）+ cognoscere（认识）→ recognoscere＝再一次认识",
+    "origin": "cognoscere 是拉丁语「认识、了解」，前面加 re-（再），recognoscere 就是「重新认一遍」。这个「再」是关键：认得，是因为以前见过；认出一个人，等于把记忆里那张脸和眼前这张脸对上一次。所以 recognize 里藏着时间——先有过，后重逢。它后来往两个方向长：一个是眼睛的（认出这张脸、这条路），一个是嘴的（承认这件事、认可这个国家），两者都是「把原先不认的，改口认下来」。",
+    "sense": "再认识一次 → 眼睛认出（这张脸我见过）→ 口头承认（我认这件事）→ recognition＝认出／承认"
+  },
+  "family": [
+    { "pos": "n.", "w": "recognition", "p": "/ˌrekəɡˈnɪʃn/", "m": "认出；承认；表彰" },
+    { "pos": "adj.", "w": "recognizable", "p": "/ˈrekəɡnaɪzəbl/", "m": "可辨认出来的" },
+    { "pos": "adj.", "w": "cognitive", "p": "/ˈkɒɡnətɪv/", "m": "认知的" },
+    { "pos": "n.", "w": "cognition", "p": "/kɒɡˈnɪʃn/", "m": "认知、认识过程" },
+    { "pos": "v.", "w": "diagnose", "p": "/ˈdaɪəɡnəʊz/", "m": "诊断（dia-穿过 + 认识）" },
+    { "pos": "v.", "w": "ignore", "p": "/ɪɡˈnɔː(r)/", "m": "忽视（i-＝不 + 认识）" }
+  ],
+  "scene": {
+    "main": "街口人来人往，穿赭色连衣裙的女子忽然停住脚步、半转过身来，回头去看刚擦肩而过的那个背影；她一只手按在挎包带上，眉毛抬起来——那张侧脸她在哪儿见过，只是一时想不起名字，可人已经认出来了",
+    "sub": "re- 再 + 认识：以前见过，此刻重逢",
+    "template": "recognize",
+    "labels": ["这张脸，我见过"]
+  },
+  "collocations": [
+    { "pattern": "recognize sb at once", "meaning": "立刻认出某人" },
+    { "pattern": "recognize the importance of", "meaning": "认识到……的重要性" },
+    { "pattern": "be widely recognized as", "meaning": "被公认为" },
+    { "pattern": "recognize a problem", "meaning": "承认问题的存在" },
+    { "pattern": "gain recognition", "meaning": "获得认可" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I didn't {{w}} you with your new haircut.",
+      "cn": "你换了发型，我都没认出你来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government finally {{w}}d the problem.",
+      "cn": "政府终于承认了这个问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is widely {{w}}d as one of the best novels of the year.",
+      "cn": "它被公认为年度最好的小说之一。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must {{w}} the importance of daily practice.",
+      "cn": "我们必须认识到每日练习的重要性。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "recognize 不是「认识」",
+      "text": "「我认识他」是 I know him（一直认得）；recognize 是「这一次认出来了」，带一个从陌生到认出的瞬间，不能用来表示长期认识。",
+      "wrong": "I recognize him for ten years.",
+      "right": "I have known him for ten years. / I recognized him at once."
+    },
+    {
+      "tip": "recognize 的宾语可以是事",
+      "text": "除了认人认物，recognize 还常接 fact / problem / right / country，意思是「承认」。中文「承认错误」用 admit 或 recognize 都行，但「承认一个国家」只能用 recognize。",
+      "wrong": "They admitted the new country.",
+      "right": "They recognized the new country."
+    },
+    {
+      "tip": "被动形式很常用",
+      "text": "be recognized as / be recognized for 是固定说法，考试作文里好用，但 as 后面接身份、for 后面接原因，别互换。",
+      "wrong": "She is recognized as her hard work.",
+      "right": "She is recognized for her hard work. / She is recognized as a top teacher."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["recognize", "这一次认出来（有过重逢）", "recognize an old friend"],
+      ["know", "一直认识（状态）", "I know him well"],
+      ["identify", "确认身份（查证后）", "identify the body"],
+      ["realize", "意识到（心里转过弯）", "realize the mistake"],
+      ["admit", "承认（多指不情愿）", "admit the error"],
+      ["acknowledge", "承认（较正式、书面）", "acknowledge the fact"]
+    ],
+    "chant": "重逢认出 recognize，一直认识 know，查身份 identify，心里明白 realize，勉强承认 admit，书面承认 acknowledge。"
+  },
+  "fills": [
+    { "sentence": "She ___ed her old classmate across the street.", "answer": "recognize", "hint": "动词过去式：认出" },
+    { "sentence": "I have ___ him since primary school.", "answer": "known", "hint": "辨析：一直认识用 know" },
+    { "sentence": "The city is widely ___ as a cultural centre.", "answer": "recognized", "hint": "be recognized as 公认为" },
+    { "sentence": "We must ___ the importance of teamwork.", "answer": "recognize", "hint": "认识到……的重要性" },
+    { "sentence": "Police used fingerprints to ___ the man.", "answer": "identify", "hint": "辨析：确认身份用 identify" }
+  ],
+  "review": [
+    "复述街上忽然回头去看那个背影的女子",
+    "记住 re-（再）+ 认识，认出＝把记忆和眼前对一次",
+    "分清 recognize（这一次认出）与 know（一直认识）",
+    "记牢 be recognized as / for 两种搭配"
+  ],
+  "writeSample": "At a busy street corner a woman in an ochre dress suddenly stops and half turns, looking back at the figure that has just passed her; one hand rests on the strap of her bag and her eyebrows are lifted, as if she has seen that profile before and cannot yet place the name."
+}

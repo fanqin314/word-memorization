@@ -1,0 +1,115 @@
+{
+  "word": "loss",
+  "ipaUK": "lɒs",
+  "ipaUS": "lɔːs",
+  "pos": "n.",
+  "gloss": "丢失、丧失（不可数） | 损失、亏损 | 死亡、去世（a loss）",
+  "skin": {
+    "name": "手在包上摸了个空",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F8F1E6", "paper2": "#E3D7C0",
+      "accent": "#8C4C34", "accentSoft": "#F0DACF",
+      "c2": "#3F6068", "c2Soft": "#D8E2E4",
+      "c3": "#8A7443", "c3Soft": "#EDE4CD",
+      "ink": "#231A14", "deep": "#2D1F18"
+    }
+  },
+  "root": {
+    "stem": "古英语 losian（丧失、失散）← los＝毁灭 → lose 的名词形",
+    "origin": "古英语里 los 是「毁灭、消亡」，动词 losian 是「失掉、散掉」——一支队伍被打散、一样东西没了，都用这个词。它跟 lose 是同一个身子换了个词尾：lose 是「丢」这个动作，loss 是「丢了」这个结果和那个空出来的位置。所以 loss 天生不可数——丢这件事没有个数；只有具体指「一笔亏损」「一位逝者」时，才数得出来：a loss of 500 yuan, the loss of a friend。",
+    "sense": "毁灭、散失 → 丢失（动作的结果）→ 失去的量（损失、亏损）→ 失去的人（去世）→ at a loss＝不知所措"
+  },
+  "family": [
+    { "pos": "v.", "w": "lose", "p": "/luːz/", "m": "丢失；输掉" },
+    { "pos": "adj.", "w": "lost", "p": "/lɒst/", "m": "丢失的；迷路的" },
+    { "pos": "n.", "w": "loser", "p": "/ˈluːzə(r)/", "m": "失败者、输家" },
+    { "pos": "adj.", "w": "losing", "p": "/ˈluːzɪŋ/", "m": "亏损的；输的" },
+    { "pos": "adj.", "w": "loss-making", "p": "/ˈlɒs meɪkɪŋ/", "m": "亏损的（生意）" },
+    { "pos": "adj.", "w": "lossless", "p": "/ˈlɒsləs/", "m": "无损的（数据压缩）" }
+  ],
+  "scene": {
+    "main": "公交站牌下，穿红裙的女子一手提着布袋，另一只手正往自己肩侧和袋口上摸——摸了个空；她眉心拧着，头微微偏开，站牌上的线路一节节列着，车还没来，她已经顾不上看车了",
+    "sub": "los＝毁灭散失：东西没了，位置空了",
+    "template": "loss",
+    "labels": ["手摸过去，是空的"]
+  },
+  "collocations": [
+    { "pattern": "at a loss", "meaning": "不知所措、茫然" },
+    { "pattern": "loss of memory", "meaning": "失忆" },
+    { "pattern": "suffer heavy losses", "meaning": "遭受重大损失" },
+    { "pattern": "job losses", "meaning": "失业、岗位流失" },
+    { "pattern": "be at a loss for words", "meaning": "不知说什么好" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of his job changed everything for the family.",
+      "cn": "失去工作让这个家的一切都变了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I was at a {{w}} for words when she told me.",
+      "cn": "她告诉我时，我一时不知说什么好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company suffered heavy {{w}}es last year.",
+      "cn": "公司去年遭受了重大损失。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hearing {{w}} can make daily life much harder.",
+      "cn": "听力丧失会让日常生活困难得多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "loss 不可数（表抽象损失）",
+      "text": "泛指「丢失、丧失」时不可数，不说 a loss of money 里的 loss 加 s 表示「多次」。具体「一笔亏损」才可数：a loss of 200 yuan。",
+      "wrong": "He suffered many losses of memory.",
+      "right": "He suffered loss of memory. / He suffered heavy losses in business."
+    },
+    {
+      "tip": "lose 与 loss 别混",
+      "text": "lose 是动词，loss 是名词。中文都说「损失」，但英语不能把 loss 当动词用，也不能说 I loss my keys。",
+      "wrong": "I loss my keys yesterday.",
+      "right": "I lost my keys yesterday. / The loss of my keys upset me."
+    },
+    {
+      "tip": "at a loss 是固定短语",
+      "text": "at a loss 后面接 for words 或 to do，意思是「不知（说什么、怎么办）」，不表示「亏损」。",
+      "wrong": "The firm is at a loss this year.（想说亏损）",
+      "right": "The firm is operating at a loss. / I'm at a loss to explain it."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["loss", "丢失、损失（结果）", "the loss of a friend"],
+      ["lose", "丢（动作，动词）", "lose the match"],
+      ["damage", "损坏（物被弄坏）", "damage to the car"],
+      ["injury", "伤病（人受伤）", "a serious injury"],
+      ["deficit", "赤字（账上差的钱）", "a budget deficit"],
+      ["decline", "下降（数量走低）", "a decline in sales"]
+    ],
+    "chant": "丢了东西是 loss，动作是 lose，东西坏了 damage，人受伤 injury，账上缺口 deficit，数量走低 decline。"
+  },
+  "fills": [
+    { "sentence": "The ___ of her wallet ruined the whole trip.", "answer": "loss", "hint": "名词：丢失" },
+    { "sentence": "He ___ his way in the fog.", "answer": "lost", "hint": "辨析：动词用 lose 的过去式" },
+    { "sentence": "I was at a ___ for words.", "answer": "loss", "hint": "at a loss for words" },
+    { "sentence": "The factory suffered heavy ___es last year.", "answer": "loss", "hint": "亏损（可数复数）" },
+    { "sentence": "The storm caused serious ___ to the roofs.", "answer": "damage", "hint": "辨析：物被损坏用 damage" }
+  ],
+  "review": [
+    "复述站牌下往身上摸、摸了个空的红裙女子",
+    "记住 los＝毁灭散失，loss 是丢了之后空出来的那块",
+    "分清 lose（动词）与 loss（名词）",
+    "记牢 at a loss for words（不知说什么好）"
+  ],
+  "writeSample": "Under a bus-stop sign a woman in a red dress holds a cloth bag in one hand while her other hand pats the side of her shoulder and the mouth of the bag, finding nothing; her brows are drawn and her head is tilted slightly away, and the route numbers on the sign go on listing themselves unread."
+}

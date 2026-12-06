@@ -1,0 +1,115 @@
+{
+  "word": "standard",
+  "ipaUK": "ˈstændəd",
+  "ipaUS": "ˈstændərd",
+  "pos": "n. / adj.",
+  "gloss": "标准、水准（衡量对错的尺子） | 标准的、常规的",
+  "skin": {
+    "name": "那面旗立在那儿",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F7F4EA", "paper2": "#DEE2D6",
+      "accent": "#31556B", "accentSoft": "#D5E3EA",
+      "c2": "#9C6B3A", "c2Soft": "#EFDEC9",
+      "c3": "#6F8352", "c3Soft": "#E2EAD4",
+      "ink": "#1C2124", "deep": "#212C32"
+    }
+  },
+  "root": {
+    "stem": "古法语 estandart（军旗）→ 旗一立，全军以它为准",
+    "origin": "estandart 原本是战场上的旗。中世纪的军队没有无线电，旗手把旗往地上一插，那面旗所在的位置就是全军的坐标：队形照它排、进退看它动、散了朝它聚。所以「标准」这个概念从第一天起就是「拿什么当准」——不是抽象条文，而是一个插在那儿、所有人抬头就能看见的参照物。后来旗子退了场，词留下了：工厂里那件被当作样板的零件叫 standard，考试要求的那条线也叫 standard。standardize 就是「照旗子站齐」。",
+    "sense": "军旗（全军的坐标）→ 参照物（样板件）→ 衡量的尺度（标准、水准）→ 照它办的（标准的、常规的）"
+  },
+  "family": [
+    { "pos": "v.", "w": "standardize", "p": "/ˈstændədaɪz/", "m": "使标准化、统一规格" },
+    { "pos": "n.", "w": "standardization", "p": "/ˌstændədaɪˈzeɪʃn/", "m": "标准化" },
+    { "pos": "adj.", "w": "substandard", "p": "/ˌsʌbˈstændəd/", "m": "低于标准的、不合格的" },
+    { "pos": "adj.", "w": "nonstandard", "p": "/ˌnɒnˈstændəd/", "m": "非标准的" },
+    { "pos": "n.", "w": "standard-bearer", "p": "/ˈstændəd beərə/", "m": "旗手；领军者" },
+    { "pos": "n.", "w": "standard of living", "p": "/ˈstændəd əv ˈlɪvɪŋ/", "m": "生活水平" }
+  ],
+  "scene": {
+    "main": "实验室的长台上摆着一排仪器：穿白大褂的人一手举着锥形瓶对着光看液面，另一手把瓶底搁在一台天平上；台边立着一只玻璃标准砝码盒，盒盖上还贴着校验证；墙上挂着一排贴着日期标签的刻度尺——所有读数，都得先跟那几样东西对一对",
+    "sub": "estandart＝军旗：旗在哪儿，准就在哪儿",
+    "template": "standard",
+    "labels": ["先跟那面旗对一对"]
+  },
+  "collocations": [
+    { "pattern": "standard of living", "meaning": "生活水平" },
+    { "pattern": "meet the standard", "meaning": "达到标准" },
+    { "pattern": "by any standard", "meaning": "无论按什么标准看" },
+    { "pattern": "raise standards", "meaning": "提高水准" },
+    { "pattern": "standard practice", "meaning": "常规做法" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of living has risen steadily in this city.",
+      "cn": "这座城市的生活水平稳步提高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "By any {{w}}, the result is a great success.",
+      "cn": "无论按什么标准看，这都是巨大的成功。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The hotel rooms are clean but far from {{w}}.",
+      "cn": "房间干净，但远达不到标准。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All products must be {{w}}ized before they leave the factory.",
+      "cn": "所有产品出厂前必须标准化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "standard 与 standards",
+      "text": "指「某项具体标准」用单数：a safety standard；指「整体水准、风气」多用复数：teaching standards。同一句里别混。",
+      "wrong": "The teaching standard in this school is high.",
+      "right": "The teaching standards in this school are high."
+    },
+    {
+      "tip": "「达到标准」用 meet",
+      "text": "固定搭配是 meet / reach / maintain a standard，不用 arrive at the standard，也不用 get the standard。",
+      "wrong": "The goods got the standard.",
+      "right": "The goods met the standard."
+    },
+    {
+      "tip": "作定语时不变复数",
+      "text": "standard 修饰名词时保持单数：standard size、standard time，不说 standards size。",
+      "wrong": "a standards size room",
+      "right": "a standard-size room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["standard", "标准（衡量对错的尺）", "safety standards"],
+      ["level", "水平（高到哪一档）", "a high level of skill"],
+      ["criterion", "准则（判断依据，单数）", "the main criterion"],
+      ["norm", "常态、规范（大家都这样）", "social norms"],
+      ["quality", "质量（好不好）", "high quality"],
+      ["benchmark", "基准（对照着比的那个）", "a benchmark for others"]
+    ],
+    "chant": "衡量的尺 standard，高低档位 level，判断依据 criterion，大家都这样 norm，好不好 quality，拿来对照 benchmark。"
+  },
+  "fills": [
+    { "sentence": "The product must meet the safety ___.", "answer": "standard", "hint": "达到标准" },
+    { "sentence": "Their ___ of living has improved a lot.", "answer": "standard", "hint": "生活水平" },
+    { "sentence": "By any ___, he is a great writer.", "answer": "standard", "hint": "by any standard" },
+    { "sentence": "Students' ___ in maths have fallen.", "answer": "standards", "hint": "整体水准（复数）" },
+    { "sentence": "Foreign firms often set the ___ for quality.", "answer": "benchmark", "hint": "辨析：基准用 benchmark" }
+  ],
+  "review": [
+    "复述实验室里举着锥形瓶、旁边摆标准砝码的画面",
+    "记住 estandart＝军旗，旗在哪儿准就在哪儿",
+    "分清 standard（尺）与 level（档）、quality（质）",
+    "记牢 meet the standard 与 standard of living"
+  ],
+  "writeSample": "On a long laboratory bench a row of instruments is laid out: a person in a white coat holds a flask up to the light with one hand while setting its base on a balance with the other; a glass case of standard weights stands beside them with a calibration note stuck on the lid, and rulers labelled by date hang along the wall."
+}

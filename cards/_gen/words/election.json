@@ -1,0 +1,115 @@
+{
+  "word": "election",
+  "ipaUK": "ɪˈlekʃn",
+  "ipaUS": "ɪˈlekʃn",
+  "pos": "n.",
+  "gloss": "选举、投票（活动） | 当选（的资格）",
+  "skin": {
+    "name": "一个一个挑出来",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E6", "paper2": "#E1D5BC",
+      "accent": "#8E3D3A", "accentSoft": "#F1D9D6",
+      "c2": "#3E5F74", "c2Soft": "#D8E3EA",
+      "c3": "#8B763C", "c3Soft": "#EDE6CD",
+      "ink": "#221A16", "deep": "#2C1D1B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 e-（出）+ legere（挑、读）→ eligere＝从里面挑出来",
+    "origin": "legere 本义是「读、收集」——把字一路捡起来念，就是 read；把东西一样样挑出来，就是「选」。加 e-（向外），eligere 就是「从一群人里挑出去」：不是随便拿，而是看过、掂量过，然后把那一个点出来。所以 election 的核心画面不是「投票箱」，而是「手指从一列名字里落在其中一行」。更有意思的是，读完再挑，这两件事共用 legere 这一个词——collect（收集）、select（挑出）、lecture（讲读）、legible（可读的）都在这一根上。",
+    "sense": "挑、读 → 从里面挑出来 → 一群人挑一个（选举）→ 被挑中的那一刻（当选）"
+  },
+  "family": [
+    { "pos": "v.", "w": "elect", "p": "/ɪˈlekt/", "m": "选举、推选" },
+    { "pos": "n.", "w": "elector", "p": "/ɪˈlektə(r)/", "m": "选民、选举人" },
+    { "pos": "adj.", "w": "electoral", "p": "/ɪˈlektərəl/", "m": "选举的（electoral system）" },
+    { "pos": "v.", "w": "select", "p": "/sɪˈlekt/", "m": "挑选" },
+    { "pos": "v.", "w": "collect", "p": "/kəˈlekt/", "m": "收集（一路捡起来）" },
+    { "pos": "adj.", "w": "legible", "p": "/ˈledʒəbl/", "m": "字迹清楚的（可读的）" }
+  ],
+  "scene": {
+    "main": "社区大厅里，几张长桌拼成一排，桌后坐着戴工作牌的工作人员，正把选票一张张递出去；桌前站着一队人，有人低头核对身份证，有人已经拿到那张对折的纸往布帘后走；桌上摆着一只封了口的票箱——这一队人用手里那张纸，从几个人里挑出一个",
+    "sub": "e-（出）+ legere（挑）：从一群人里挑出去",
+    "template": "election",
+    "labels": ["从一列名字里挑一行"]
+  },
+  "collocations": [
+    { "pattern": "general election", "meaning": "大选" },
+    { "pattern": "win the election", "meaning": "赢得选举" },
+    { "pattern": "hold an election", "meaning": "举行选举" },
+    { "pattern": "election campaign", "meaning": "竞选活动" },
+    { "pattern": "run for election", "meaning": "参加竞选" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} will be held in May next year.",
+      "cn": "选举将于明年五月举行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She won the {{w}} by a narrow margin.",
+      "cn": "她以微弱优势赢得了选举。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every citizen has the right to vote in an {{w}}.",
+      "cn": "每个公民都有权在选举中投票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} campaign lasted almost three months.",
+      "cn": "竞选活动持续了将近三个月。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "election 与 elect 的词性",
+      "text": "election 是名词（选举这件事），elect 是动词（选出某人），electoral 是形容词。别说 make an elect。",
+      "wrong": "They will make an elect next month.",
+      "right": "They will hold an election next month."
+    },
+    {
+      "tip": "「被选为」的说法",
+      "text": "elect sb (as) + 职位，as 可省；职位前不加冠词。别用 elect sb to be。",
+      "wrong": "He was elected to be chairman.",
+      "right": "He was elected (as) chairman."
+    },
+    {
+      "tip": "election 前用冠词",
+      "text": "具体某次选举用 the election；泛指选举活动可不加或用 an。考试作文里 the coming election 最稳。",
+      "wrong": "He won election last year.",
+      "right": "He won the election last year."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["election", "选举（活动本身）", "hold an election"],
+      ["vote", "投票（那一票、那个动作）", "cast a vote"],
+      ["campaign", "竞选活动（拉票过程）", "an election campaign"],
+      ["selection", "挑选（挑的过程）", "a selection of books"],
+      ["poll", "民意调查；（投票）点票", "the latest poll"],
+      ["candidate", "候选人", "a strong candidate"]
+    ],
+    "chant": "选举办 election，投一票 vote，拉票叫 campaign，挑东西 selection，民调 poll，被挑的那位 candidate。"
+  },
+  "fills": [
+    { "sentence": "The ___ will be held next spring.", "answer": "election", "hint": "选举（名词）" },
+    { "sentence": "He was ___ as chairman last week.", "answer": "elected", "hint": "be elected as 被选为" },
+    { "sentence": "She cast her ___ before going to work.", "answer": "vote", "hint": "辨析：投一票用 vote" },
+    { "sentence": "The ___ campaign cost a fortune.", "answer": "election", "hint": "竞选活动" },
+    { "sentence": "The latest ___ shows him ahead.", "answer": "poll", "hint": "辨析：民调用 poll" }
+  ],
+  "review": [
+    "复述大厅里排队领票、票箱封着口的那一幕",
+    "记住 e-（出）+ legere（挑），elect 是把人挑出去",
+    "分清 election / vote / poll",
+    "记牢 be elected as chairman 的说法"
+  ],
+  "writeSample": "In a community hall several long tables are pushed into a row, and staff with name badges sit behind them handing out ballots one by one; a queue of people stands in front, some checking their ID cards, some already carrying the folded paper toward the curtain, and a sealed ballot box sits on the table."
+}

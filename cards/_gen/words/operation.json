@@ -1,0 +1,115 @@
+{
+  "word": "operation",
+  "ipaUK": "ˌɒpəˈreɪʃn",
+  "ipaUS": "ˌɑːpəˈreɪʃn",
+  "pos": "n.",
+  "gloss": "手术 | 运转、运作（机器、系统） | 行动、军事行动 | 经营、业务",
+  "skin": {
+    "name": "一群人一起做同一件事",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F7F4EA", "paper2": "#DEE4DA",
+      "accent": "#2F5D6B", "accentSoft": "#D3E3E8",
+      "c2": "#9E6A3B", "c2Soft": "#EFDEC9",
+      "c3": "#6E8152", "c3Soft": "#E2EAD4",
+      "ink": "#1B2224", "deep": "#212E33"
+    }
+  },
+  "root": {
+    "stem": "拉丁 opus（工作、劳作）→ operari（做事）→ operatio＝做这件事",
+    "origin": "opus 是拉丁语的「活儿」——一件做出来的作品叫 magnum opus（大作），做活儿的人是 operator。operatio 是「做活这件事本身」，不是一个产物，而是「在运转」的那个状态。所以 operation 天生带着「多个人、多种东西一起配合着动」：机器在转叫 in operation，一台手术是几位医生护士在同一张台子上把一套流程走完，一次军事行动是很多单位一起动。它的反义 inoperative 就是「不转了」。",
+    "sense": "做活 → 一起运转（机器运转）→ 配合着做的那件事（手术、行动）→ 经营、业务 → operational＝运转中的、可用的"
+  },
+  "family": [
+    { "pos": "v.", "w": "operate", "p": "/ˈɒpəreɪt/", "m": "操作；运转；做手术" },
+    { "pos": "n.", "w": "operator", "p": "/ˈɒpəreɪtə(r)/", "m": "操作员；接线员" },
+    { "pos": "v.", "w": "cooperate", "p": "/kəʊˈɒpəreɪt/", "m": "合作（一起做活）" },
+    { "pos": "adj.", "w": "operational", "p": "/ˌɒpəˈreɪʃənl/", "m": "运转中的；可使用的" },
+    { "pos": "n.", "w": "opera", "p": "/ˈɒprə/", "m": "歌剧（opus 的复数：作品集）" },
+    { "pos": "adj.", "w": "postoperative", "p": "/ˌpəʊstˈɒpərətɪv/", "m": "手术后的" }
+  ],
+  "scene": {
+    "main": "手术室里，无影灯从顶棚垂下来照在台面上，主刀医生戴着口罩和手套俯身操作，对面助手举着器械托在胸前，旁边一人盯着监护屏幕；三个人各守一段、动作互不碰——同一件事，靠几个人同时在做",
+    "sub": "opus＝活儿：不是做完的产物，是正在运转",
+    "template": "operation",
+    "labels": ["几个人同时在做一件事"]
+  },
+  "collocations": [
+    { "pattern": "in operation", "meaning": "在运转、在运行" },
+    { "pattern": "have an operation", "meaning": "做手术" },
+    { "pattern": "come into operation", "meaning": "开始生效" },
+    { "pattern": "rescue operation", "meaning": "救援行动" },
+    { "pattern": "operating costs", "meaning": "运营成本" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She will have an {{w}} on her knee next week.",
+      "cn": "她下周要做膝盖手术。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new law came into {{w}} last month.",
+      "cn": "新法律上个月开始生效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The factory has been in {{w}} for thirty years.",
+      "cn": "这家工厂已经运转了三十年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A rescue {{w}} began at dawn.",
+      "cn": "救援行动在黎明开始。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「做手术」用 have / undergo",
+      "text": "病人做手术是 have an operation 或 undergo an operation；医生给病人做手术才是 operate on sb。别把两个方向搞反。",
+      "wrong": "The doctor had an operation on the patient.",
+      "right": "The doctor operated on the patient. / The patient had an operation."
+    },
+    {
+      "tip": "in operation 与 in order",
+      "text": "in operation 是「在运转」；「出故障」是 out of order，不是 out of operation。",
+      "wrong": "The lift is out of operation today.",
+      "right": "The lift is out of order today. / The plant is not in operation."
+    },
+    {
+      "tip": "operation 与 surgery",
+      "text": "operation 可数（an operation）；surgery 在英式里多作不可数（have surgery）。两者可换，但别写 a surgery 表示「一台手术」。",
+      "wrong": "He had a surgery yesterday.",
+      "right": "He had an operation yesterday. / He had surgery yesterday."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["operation", "手术；运转；行动", "under an operation"],
+      ["operate", "操作、运转（动词）", "operate the machine"],
+      ["surgery", "外科；手术（不可数）", "have surgery"],
+      ["process", "流程（步骤走一遍）", "a learning process"],
+      ["procedure", "程序（规定的步骤）", "safety procedures"],
+      ["campaign", "（宣传、军事）战役", "a sales campaign"]
+    ],
+    "chant": "手术行动 operation，动手操作 operate，外科手术 surgery，流程 process，规定程序 procedure，战役 campaign。"
+  },
+  "fills": [
+    { "sentence": "The patient had an ___ on his heart.", "answer": "operation", "hint": "做手术（have an operation）" },
+    { "sentence": "The machine has been in ___ since 1990.", "answer": "operation", "hint": "在运转" },
+    { "sentence": "The new rule came into ___ in May.", "answer": "operation", "hint": "开始生效" },
+    { "sentence": "The doctor ___ed on his knee at once.", "answer": "operate", "hint": "辨析：operate on sb" },
+    { "sentence": "Follow the safety ___ exactly.", "answer": "procedures", "hint": "辨析：规定程序用 procedure" }
+  ],
+  "review": [
+    "复述手术室里三个人各守一段、互不碰手的画面",
+    "记住 opus＝活儿，operation 是「正在运转」",
+    "分清 have an operation（病人）与 operate on（医生）",
+    "记牢 in operation / come into operation"
+  ],
+  "writeSample": "In an operating theatre a lamp hangs from the ceiling onto the table, the surgeon leans over with mask and gloves at work while the assistant opposite holds up an instrument tray, and another person watches the monitor; the three keep to their own stations without touching."
+}

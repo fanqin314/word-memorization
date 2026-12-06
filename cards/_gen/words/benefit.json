@@ -1,0 +1,115 @@
+{
+  "word": "benefit",
+  "ipaUK": "ˈbenɪfɪt",
+  "ipaUS": "ˈbenɪfɪt",
+  "pos": "n. / v.",
+  "gloss": "好处、益处 | 福利、补助 | 使受益、得益于（benefit from）",
+  "skin": {
+    "name": "省下来的都算好处",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#FAF4E7", "paper2": "#E6DCC2",
+      "accent": "#6E7B3A", "accentSoft": "#E6EAD3",
+      "c2": "#A2683C", "c2Soft": "#F0DFCC",
+      "c3": "#3F6672", "c3Soft": "#D8E4E8",
+      "ink": "#212016", "deep": "#2A2818"
+    }
+  },
+  "root": {
+    "stem": "拉丁 bene（好）+ facere（做）→ benefactum＝做出来的好事",
+    "origin": "facere 是「做」，造出了一大批词：factory（做的地方）、fact（做过的事）、defect（做漏了）、perfect（做得透）。把它和 bene（好）拼起来，就是 benefactum——「做出来的那件好事」。所以 benefit 从一开始就带一个施动者：有个人做了件对你好的事，这件事落到你身上，就是好处。后来它长出两个方向：一是算得清的那种（福利、补助、账户里的进项），二是说不清但确实到手的那种（好处、益处）。benefactor 是做这事的人，beneficiary 是接这事的人，两个位置分得很清楚。",
+    "sense": "做好事 → 落到身上的好处 → 算得清的福利、补助 → 动词：使人受益 / benefit from 得益于"
+  },
+  "family": [
+    { "pos": "adj.", "w": "beneficial", "p": "/ˌbenɪˈfɪʃl/", "m": "有益的（be beneficial to）" },
+    { "pos": "n.", "w": "beneficiary", "p": "/ˌbenɪˈfɪʃəri/", "m": "受益人" },
+    { "pos": "n.", "w": "benefactor", "p": "/ˈbenɪfæktə(r)/", "m": "恩人、捐助者" },
+    { "pos": "adj.", "w": "beneficent", "p": "/bɪˈnefɪsnt/", "m": "行善的、慈善的" },
+    { "pos": "n.", "w": "benevolence", "p": "/bəˈnevələns/", "m": "善心、仁慈" },
+    { "pos": "n.", "w": "malefactor", "p": "/ˈmælɪfæktə(r)/", "m": "作恶者（反义对照）" }
+  ],
+  "scene": {
+    "main": "院门口，女子把一辆自行车整个扛在肩上侧身进门，车轮还悬在半空、链条轻轻晃；门外是骑行回来的一小段土路，门内是晾着的衣服和一张长凳——这辆车替她走完了那段路，省下的就是这些看不见的好处",
+    "sub": "bene（好）+ facere（做）：有人做了件好事，落到你身上",
+    "template": "benefit",
+    "labels": ["替她走完那段路的好处"]
+  },
+  "collocations": [
+    { "pattern": "benefit from", "meaning": "从……中受益" },
+    { "pattern": "be beneficial to", "meaning": "对……有益" },
+    { "pattern": "for the benefit of", "meaning": "为了……的利益" },
+    { "pattern": "health benefits", "meaning": "健康益处" },
+    { "pattern": "social benefits", "meaning": "社会福利" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students can {{w}} from regular exercise.",
+      "cn": "学生能从规律运动中受益。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Reading aloud is {{w}}ial to young children.",
+      "cn": "朗读对幼儿有益。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The new policy will {{w}} thousands of families.",
+      "cn": "新政策将使数千家庭受益。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The park was built for the {{w}} of local residents.",
+      "cn": "这座公园是为当地居民的利益而建的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "benefit from 别丢 from",
+      "text": "「从……中受益」是 benefit from sth；benefit 直接接宾语时意思是「使……受益」，主语一般是政策、措施。",
+      "wrong": "We will benefit the free lessons.",
+      "right": "We will benefit from the free lessons."
+    },
+    {
+      "tip": "beneficial 后面是 to",
+      "text": "形容词是 beneficial，不是 benefitial；搭配 be beneficial to sb/sth。",
+      "wrong": "Exercise is benefitial for health.",
+      "right": "Exercise is beneficial to health."
+    },
+    {
+      "tip": "benefit 可数吗",
+      "text": "指具体一项好处、福利时可数：the benefits of exercise；泛指「益处」时可不可数都用，但写作里用复数 benefits 更稳。",
+      "wrong": "There are many benefit of reading.",
+      "right": "There are many benefits of reading."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["benefit", "好处（到手的那份）", "the benefits of exercise"],
+      ["advantage", "优势（比别人强的地方）", "a clear advantage"],
+      ["profit", "利润（账上赚的）", "a profit of 30%"],
+      ["interest", "利益（立场上那一边）", "in your own interest"],
+      ["welfare", "福利（社会保障）", "social welfare"],
+      ["gain", "收益、增加", "a gain in speed"]
+    ],
+    "chant": "到手好处 benefit，强人一筹 advantage，账上赚的 profit，立场那一边 interest，社会保障 welfare，多出来的 gain。"
+  },
+  "fills": [
+    { "sentence": "Both sides will ___ from the agreement.", "answer": "benefit", "hint": "benefit from 受益" },
+    { "sentence": "Daily walking is ___ial to the heart.", "answer": "benefit", "hint": "be beneficial to（注意拼写 beneficial）" },
+    { "sentence": "The project is for the ___ of the whole village.", "answer": "benefit", "hint": "for the benefit of" },
+    { "sentence": "The firm made a large ___ last year.", "answer": "profit", "hint": "辨析：利润用 profit" },
+    { "sentence": "Cheaper labour gives them a clear ___.", "answer": "advantage", "hint": "辨析：优势用 advantage" }
+  ],
+  "review": [
+    "复述把自行车扛在肩上侧身进门的那一幕",
+    "记住 bene（好）+ facere（做），benefit 是做出来的那件好事",
+    "分清 benefit from（受益）与 benefit sb（使人受益）",
+    "记牢 be beneficial to 的拼写与搭配"
+  ],
+  "writeSample": "At a courtyard gate a woman carries a whole bicycle on her shoulder and turns sideways to get through, the wheels still hanging in the air and the chain swinging slightly; outside lies the short dirt track she has just ridden, and inside hang laundry and a long bench."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "stage",
+  "ipaUK": "steɪdʒ",
+  "ipaUS": "steɪdʒ",
+  "pos": "n. / v.",
+  "gloss": "阶段、时期 | 舞台 | 动词：举办、上演",
+  "skin": {
+    "name": "这一株走到哪一步",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 110,
+    "palette": {
+      "paper": "#FAF4E4", "paper2": "#E9DCC0",
+      "accent": "#6F7B33", "accentSoft": "#E6EBD1",
+      "c2": "#A85E36", "c2Soft": "#F2DBCA",
+      "c3": "#41646F", "c3Soft": "#D8E4E8",
+      "ink": "#212013", "deep": "#2A2A16"
+    }
+  },
+  "root": {
+    "stem": "古法语 estage（停留之处）← 拉丁 stare（站）→ statio＝站定的地方",
+    "origin": "stare 是拉丁语的「站」，由它生出的 staticum 是「站住的地方」——客栈、营帐、一个可以落脚的位置。古法语收成 estage，英语照抄。所以 stage 原义是「一个站着的地儿」，后来长成两层：一层是剧场里那块站上去表演的台子（舞台），一层是走一段就停一站的路程（阶段）。这两层其实是一回事——每一站都是一个「停下来的位置」。同一条 stare 线上还有 station（站）、statue（立着的人像）、status（站在什么位置＝地位）、stable（站得稳）、stance（站姿、立场）。",
+    "sense": "站定的地方 → 一站路程（阶段）→ 站上去演的地方（舞台）→ 动词：搬上台（举办、上演）→ staging＝分阶段安排"
+  },
+  "family": [
+    { "pos": "n.", "w": "station", "p": "/ˈsteɪʃn/", "m": "车站；岗位（站定之处）" },
+    { "pos": "n.", "w": "statue", "p": "/ˈstætʃuː/", "m": "雕像（立着的人）" },
+    { "pos": "n.", "w": "status", "p": "/ˈsteɪtəs/", "m": "地位、状态（站在哪一格）" },
+    { "pos": "adj.", "w": "stable", "p": "/ˈsteɪbl/", "m": "稳定的（站得住）" },
+    { "pos": "n.", "w": "stance", "p": "/stæns/", "m": "立场；站姿" },
+    { "pos": "n.", "w": "staging", "p": "/ˈsteɪdʒɪŋ/", "m": "分阶段进行；舞台布景" }
+  ],
+  "scene": {
+    "main": "菜畦的土刚松过，一位戴草帽的农妇蹲在两行番茄之间，一只手托起一株苗的顶芽细看，另一只手指尖拨开旁边的叶；身后一行苗才刚抽出真叶，前面几株已经挂上了青果，再远一点的那几棵果子开始转红——同一块地，三样光景",
+    "sub": "stare＝站：走一程停一站，一站就是一个阶段",
+    "template": "stage",
+    "labels": ["同一块地，三样光景"]
+  },
+  "collocations": [
+    { "pattern": "at this stage", "meaning": "在现阶段" },
+    { "pattern": "the early stages", "meaning": "初期阶段" },
+    { "pattern": "on stage", "meaning": "在舞台上" },
+    { "pattern": "stage a play", "meaning": "上演一部戏" },
+    { "pattern": "stage by stage", "meaning": "一步一步地" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "At this {{w}}, we cannot make a final decision.",
+      "cn": "在现阶段，我们还不能做出最终决定。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The disease is hard to spot in its early {{w}}s.",
+      "cn": "这种病在早期阶段很难被发现。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The play will be {{w}}d in the school hall.",
+      "cn": "这部戏将在学校礼堂上演。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was so nervous that she forgot her lines on {{w}}.",
+      "cn": "她紧张得在台上忘了台词。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「在台上」用 on",
+      "text": "在舞台上表演是 on stage（不加 the）；the stage 指那块台子本身。别写 in the stage。",
+      "wrong": "She sang in the stage.",
+      "right": "She sang on stage. / The stage was very small."
+    },
+    {
+      "tip": "阶段用 at，不用 in",
+      "text": "固定说法是 at this stage / at an early stage，介词用 at。",
+      "wrong": "In this stage, nothing is certain.",
+      "right": "At this stage, nothing is certain."
+    },
+    {
+      "tip": "stage 作动词是「举办」",
+      "text": "stage 当动词不是「搬上舞台」那么简单，还常用于 stage a protest / strike / comeback（组织、发起）。",
+      "wrong": "They staged a meeting quietly.（想表达「安排会议」时别扭）",
+      "right": "They staged a protest outside the factory."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["stage", "阶段；舞台", "at this stage"],
+      ["phase", "阶段（侧重一个时期的特征）", "the first phase"],
+      ["period", "时期（一段时间）", "a difficult period"],
+      ["step", "步骤（做的一步）", "the next step"],
+      ["platform", "平台、站台", "platform two"],
+      ["scene", "（戏剧的）一场；现场", "Act One, Scene Two"]
+    ],
+    "chant": "进程一段 stage，时期特征 phase，一段时间 period，做的一步 step，站台平台 platform，戏里一场 scene。"
+  },
+  "fills": [
+    { "sentence": "At this ___, we need more data.", "answer": "stage", "hint": "在现阶段" },
+    { "sentence": "The plan is still in its early ___s.", "answer": "stage", "hint": "初期阶段（复数）" },
+    { "sentence": "The actors walked onto the ___.", "answer": "stage", "hint": "舞台" },
+    { "sentence": "The project has entered a new ___.", "answer": "phase", "hint": "辨析：侧重时期的特征" },
+    { "sentence": "Learning a language is a step-by-___ process.", "answer": "step", "hint": "辨析：一步一个 step" }
+  ],
+  "review": [
+    "复述菜畦里三样光景：刚抽叶、挂青果、开始转红",
+    "记住 stare＝站，stage 是「一站一站」停下来的位置",
+    "分清 stage / phase / step",
+    "记牢 on stage 与 at this stage"
+  ],
+  "writeSample": "The soil of a vegetable bed has just been loosened, and a woman in a straw hat crouches between two rows of tomato plants, lifting the tip of one seedling with her fingers while parting the leaves beside it; behind her the newest row has only just put out true leaves, the rows ahead already carry green fruit, and further off a few are turning red."
+}

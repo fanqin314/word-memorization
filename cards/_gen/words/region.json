@@ -1,0 +1,115 @@
+{
+  "word": "region",
+  "ipaUK": "ˈriːdʒən",
+  "ipaUS": "ˈriːdʒən",
+  "pos": "n.",
+  "gloss": "地区、区域（有自然或行政边界的一片） | （身体）部位",
+  "skin": {
+    "name": "一条海岸划出的一片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 102,
+    "palette": {
+      "paper": "#F8F4E8", "paper2": "#DEE0CC",
+      "accent": "#3C6B74", "accentSoft": "#D7E7EA",
+      "c2": "#A2703C", "c2Soft": "#F0E0CA",
+      "c3": "#7B8A4E", "c3Soft": "#E4EAD3",
+      "ink": "#1D2321", "deep": "#22302E"
+    }
+  },
+  "root": {
+    "stem": "拉丁 regio（方向、界线之内的一片）← regere（划界、统治）",
+    "origin": "regere 是「把线拉直、划出界」，罗马人用它说治理，也用它说画地图。由它生出的 regio，就是「被划出来的那一片」——边界一画，里面就叫一个 region。所以这个词的重点不在「地方」，而在「界」：没有界，只是一片地；划了界，才成 region。今天 regional（地区的）、regime（政权）、regulate（按规矩管）、reign（统治）都还站在这根线上——全是「把线画直、照着管」的意思。",
+    "sense": "划界 → 界线内的一片（地区）→ 一个国家的某个大区 → 身体的一块（部位）→ regional＝地区的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "regional", "p": "/ˈriːdʒənl/", "m": "地区的、区域性的" },
+    { "pos": "adv.", "w": "regionally", "p": "/ˈriːdʒənəli/", "m": "在地区层面上" },
+    { "pos": "n.", "w": "regime", "p": "/reɪˈʒiːm/", "m": "政权；制度" },
+    { "pos": "v.", "w": "regulate", "p": "/ˈreɡjuleɪt/", "m": "管理、调节" },
+    { "pos": "n.", "w": "reign", "p": "/reɪn/", "m": "统治（期）" },
+    { "pos": "adj.", "w": "regular", "p": "/ˈreɡjələ/", "m": "规则的、定期的" }
+  ],
+  "scene": {
+    "main": "从高处望下去，一道海湾把陆地弯出一个大弧，山坡上一层层的房子顺着等高线排开，白墙红顶，越往水边越密；远处的岬角把海面截成两半——这一整片，从山脊到岸线，就是一个 region",
+    "sub": "regere＝划界：界线一画，里面才叫一片",
+    "template": "region",
+    "labels": ["界线之内，才算一片"]
+  },
+  "collocations": [
+    { "pattern": "in the region of", "meaning": "大约、在……左右" },
+    { "pattern": "mountainous region", "meaning": "山区" },
+    { "pattern": "the Asia-Pacific region", "meaning": "亚太地区" },
+    { "pattern": "regional differences", "meaning": "地区差异" },
+    { "pattern": "in this region", "meaning": "在这一带" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is famous for its tea and bamboo.",
+      "cn": "这一带以茶叶和竹子闻名。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The cost will be in the {{w}} of 5,000 yuan.",
+      "cn": "费用大约在五千元左右。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Rain is expected in the southern {{w}}s tonight.",
+      "cn": "今晚南部地区预计有雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are big {{w}}al differences in eating habits.",
+      "cn": "饮食习惯上存在很大的地区差异。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the region of 是「大约」",
+      "text": "这个短语常被误读成「在……地区」，实际是估数的说法，等于 about。看到它别往地理上想。",
+      "wrong": "He lives in the region of Beijing.（想表达居住地）",
+      "right": "He lives in the Beijing region. / It costs in the region of 200 yuan."
+    },
+    {
+      "tip": "region 与 area 的粗细",
+      "text": "region 通常指有自然或行政边界的一大片（西北地区、亚太地区）；area 可大可小，一小块地也叫 area。",
+      "wrong": "Please wait in the smoking region.",
+      "right": "Please wait in the smoking area."
+    },
+    {
+      "tip": "形容词是 regional",
+      "text": "「地区的」是 regional，不是 region 直接加 al 之外的变体，也别写成 regionary。",
+      "wrong": "regionary differences",
+      "right": "regional differences"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["region", "大区（有界线）", "the northwest region"],
+      ["area", "区域（可大可小）", "a parking area"],
+      ["district", "行政区、街区", "the business district"],
+      ["zone", "功能区（人为划定用途）", "a time zone"],
+      ["province", "省（行政单位）", "Sichuan Province"],
+      ["territory", "领土、地盘", "enemy territory"]
+    ],
+    "chant": "大片叫 region，小块叫 area，行政街区 district，功能划区 zone，省级 province，地盘 territory。"
+  },
+  "fills": [
+    { "sentence": "This ___ is rich in coal and iron.", "answer": "region", "hint": "地区（一大片）" },
+    { "sentence": "The repair will cost in the ___ of 800 yuan.", "answer": "region", "hint": "in the region of 大约" },
+    { "sentence": "Smoking is not allowed in this ___.", "answer": "area", "hint": "辨析：一小块地方用 area" },
+    { "sentence": "She works in the central business ___.", "answer": "district", "hint": "辨析：商业街区用 district" },
+    { "sentence": "The city has its own time ___.", "answer": "zone", "hint": "辨析：时区用 zone" }
+  ],
+  "review": [
+    "复述海湾弯出一个大弧、山坡上排满房子的全景",
+    "记住 regere＝划界，region 是界线之内那一片",
+    "分清 region / area / district / zone",
+    "记牢 in the region of＝大约"
+  ],
+  "writeSample": "Seen from above, a bay bends the coastline into a wide curve, and houses step up the hillside along the contours, white walls and red roofs growing denser toward the water; a headland in the distance cuts the sea in two, and the whole slope from ridge to shore makes up one region."
+}

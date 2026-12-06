@@ -1,0 +1,115 @@
+{
+  "word": "forward",
+  "ipaUK": "ˈfɔːwəd",
+  "ipaUS": "ˈfɔːrwərd",
+  "pos": "adv. / adj. / v.",
+  "gloss": "向前、朝前 | 前面的、未来的 | 转交、转发（邮件）",
+  "skin": {
+    "name": "朝里走，不回头",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F4E9", "paper2": "#DFE0CD",
+      "accent": "#3A6272", "accentSoft": "#D6E4E9",
+      "c2": "#A0723E", "c2Soft": "#EFE0CB",
+      "c3": "#76874F", "c3Soft": "#E3E9D5",
+      "ink": "#1D2325", "deep": "#223035"
+    }
+  },
+  "root": {
+    "stem": "古英语 foreweard ＝ fore（前）+ -weard（朝那个方向）",
+    "origin": "-weard 是古英语的一个方向后缀，意思是「朝着」：朝上是 upward，朝后是 backward，朝家是 homeward，朝前就是 foreweard。所以 forward 的骨架不是「前」，而是「朝」——它描述的是一个正在转向、正在去的动作，而不是一个静止的位置。这也解释了它为什么能当动词用：forward an email 是「把它朝你这边转过去」，信还在，只是方向改了。同一条线上还有 straightforward（径直朝前，不绕），也就是中文说的「直截了当」。",
+    "sense": "朝前那个方向 → 向前走（adv.）→ 在前面的、将来的（adj.）→ 把东西朝前转（forward 转交）"
+  },
+  "family": [
+    { "pos": "prep.", "w": "towards", "p": "/təˈwɔːdz/", "m": "朝、向着" },
+    { "pos": "adv.", "w": "backward", "p": "/ˈbækwəd/", "m": "向后；落后的" },
+    { "pos": "adv.", "w": "upward", "p": "/ˈʌpwəd/", "m": "向上" },
+    { "pos": "adj.", "w": "outward", "p": "/ˈaʊtwəd/", "m": "向外的、表面的" },
+    { "pos": "adj.", "w": "homeward", "p": "/ˈhəʊmwəd/", "m": "回家的" },
+    { "pos": "adj.", "w": "straightforward", "p": "/ˌstreɪtˈfɔːwəd/", "m": "径直的；直截了当的" }
+  ],
+  "scene": {
+    "main": "一道门廊自外向内，几个人排成松散的一列正往里走：打头的人已经跨过门槛，第二个回头招呼了一下又转正，后面两个前后错开、肩膀都朝着同一个方向；廊柱的影子在地上斜斜铺开，尽头是一片亮——没有人往回走",
+    "sub": "-weard＝朝：不是「在前」，是「朝着前」",
+    "template": "forward",
+    "labels": ["肩膀都朝那一头"]
+  },
+  "collocations": [
+    { "pattern": "look forward to", "meaning": "期待（后接名词或 doing）" },
+    { "pattern": "move forward", "meaning": "向前推进" },
+    { "pattern": "forward an email", "meaning": "转发邮件" },
+    { "pattern": "put forward", "meaning": "提出（建议、观点）" },
+    { "pattern": "from this day forward", "meaning": "从今往后" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "I look {{w}} to hearing from you soon.",
+      "cn": "期待很快收到你的回信。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The team moved {{w}} with the new plan.",
+      "cn": "团队按新计划向前推进。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} this email to the manager?",
+      "cn": "你能把这封邮件转给经理吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He put {{w}} a practical suggestion at the meeting.",
+      "cn": "他在会上提出了一个切实可行的建议。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "look forward to 后接 doing",
+      "text": "这里的 to 是介词，后面接名词或动名词，不接动词原形。考试高频错点。",
+      "wrong": "I look forward to see you.",
+      "right": "I look forward to seeing you."
+    },
+    {
+      "tip": "forward 与 forwards",
+      "text": "英式英语里 forwards 也可作副词，美式一律用 forward。作形容词、动词时只有 forward。",
+      "wrong": "He forwarded the box forwards.",
+      "right": "He moved forwards.（英式）/ He moved forward."
+    },
+    {
+      "tip": "put forward 是「提出」",
+      "text": "不是「往前放」。提出建议、观点、计划都用 put forward，等于 propose。",
+      "wrong": "He put forward the chair by the window.",
+      "right": "He put forward a new idea."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["forward", "向前（朝那个方向去）", "step forward"],
+      ["front", "前面（位置，静态）", "the front row"],
+      ["ahead", "在前方（距离上的先）", "go straight ahead"],
+      ["onward", "继续向前（不停）", "from noon onward"],
+      ["backward", "向后；落后", "a backward step"],
+      ["upward", "向上", "an upward trend"]
+    ],
+    "chant": "朝前走去 forward，静态前面是 front，距离在前用 ahead，继续向前 onward，往后落后 backward，往上走 upward。"
+  },
+  "fills": [
+    { "sentence": "I look ___ to your reply.", "answer": "forward", "hint": "look forward to 期待" },
+    { "sentence": "She ___ed the message to her teacher.", "answer": "forward", "hint": "动词：转发" },
+    { "sentence": "He ___ forward a bold plan.", "answer": "put", "hint": "put forward 提出" },
+    { "sentence": "Go straight ___ and turn left.", "answer": "ahead", "hint": "辨析：前方（距离）用 ahead" },
+    { "sentence": "Guests are seated in the ___ row.", "answer": "front", "hint": "辨析：静态位置用 front（前排）" }
+  ],
+  "review": [
+    "复述门廊里一列人肩膀都朝里走的样子",
+    "记住 -weard＝朝，forward 是「朝着前」不是「在前」",
+    "分清 forward / front / ahead",
+    "记牢 look forward to doing 与 put forward"
+  ],
+  "writeSample": "A covered walkway leads inward from the street, and several people walk along it in a loose line: the first has already crossed the threshold, the second half turns to wave and then faces front again, and the two behind are staggered but all their shoulders point the same way, with pillar shadows slanting across the floor toward a bright end."
+}

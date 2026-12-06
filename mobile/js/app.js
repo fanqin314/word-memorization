@@ -36,6 +36,74 @@ function openQuizLazy(){
   });
 }
 
+/* ============================================================
+   刷词两种模式：卡片 / 图片。长按底部「刷词」按钮切换，选择存本地
+   ============================================================ */
+const MODE_KEY = 'wc_mode_v1';
+let deckMode = (() => {
+  try{ return localStorage.getItem(MODE_KEY) === 'pic' ? 'pic' : 'card'; }catch(e){ return 'card'; }
+})();
+let picPromise = null;
+function ensurePic(){
+  if(typeof renderPic === 'function') return Promise.resolve(true);
+  if(!picPromise){
+    picPromise = loadStyle('css/pic.css')
+      .then(() => loadScript('js/picquiz.js'))
+      .then(ok => { if(!ok) picPromise = null; return ok; });
+  }
+  return picPromise;
+}
+/* 按当前模式渲染刷词页：卡片走 deck.js，图片走 picquiz.js */
+function renderDeckByMode(){
+  if(deckMode !== 'pic'){ renderDeckShell(); return; }
+  ensurePic().then(ok => {
+    if(ok){ renderPic(); return; }
+    deckMode = 'card';
+    try{ localStorage.setItem(MODE_KEY, 'card'); }catch(e){}
+    renderDeckShell();
+    toast('图片模式没加载下来，已切回卡片');
+  });
+}
+let modeSheet = null;
+function openModeSheet(){
+  if(!modeSheet){
+    modeSheet = document.createElement('div');
+    modeSheet.className = 'mode-sheet';
+    modeSheet.innerHTML =
+      '<div class="ms-mask" data-ms-close></div>' +
+      '<div class="ms-panel" role="dialog" aria-label="选择刷词模式">' +
+        '<div class="ms-title">选择刷词模式</div>' +
+        '<button class="ms-item" type="button" data-mode="card"><b>卡片模式</b><span>图文卡片，一屏一词，可翻面看构词、例句与拼写</span></button>' +
+        '<button class="ms-item" type="button" data-mode="pic"><b>图片模式</b><span>一词三题：看句选图 · 看词选图 · 英文选意</span></button>' +
+        '<button class="ms-cancel" type="button" data-ms-close>取消</button>' +
+      '</div>';
+    document.body.appendChild(modeSheet);
+    modeSheet.addEventListener('click', (e) => {
+      if(e.target.closest('[data-ms-close]')){ closeModeSheet(); return; }
+      const it = e.target.closest('[data-mode]');
+      if(!it) return;
+      closeModeSheet();
+      setDeckMode(it.dataset.mode);
+    });
+  }
+  modeSheet.classList.add('open');
+  sfxPlay('panelOpen');
+}
+function closeModeSheet(){
+  if(!modeSheet) return;
+  modeSheet.classList.remove('open');
+  sfxPlay('panelClose');
+}
+function setDeckMode(mode){
+  const next = mode === 'pic' ? 'pic' : 'card';
+  if(next === deckMode){ renderDeckByMode(); return; }
+  deckMode = next;
+  try{ localStorage.setItem(MODE_KEY, next); }catch(e){}
+  if(typeof picReset === 'function') picReset();
+  renderDeckByMode();
+  toast(next === 'pic' ? '图片模式：一词三题' : '卡片模式');
+}
+
 function switchTab(name){
   /* 自测改成顶栏抽屉：不再是一个独立 tab */
   if(name === 'quiz'){ openQuizLazy(); return; }
@@ -117,8 +185,27 @@ function openExamTab(){
 
 document.querySelectorAll('.tab').forEach(btn => {
   btn.addEventListener('click', () => {
+    /* 长按「刷词」已经弹过模式面板，抬手那一下的 click 不再切页 */
+    if(btn.dataset.tab === 'deck' && deckLongPress){ deckLongPress = false; return; }
     sfxPlay('tap');
     switchTab(btn.dataset.tab);
+  });
+});
+
+/* 长按底部「刷词」切换到图片模式 / 卡片模式 */
+let deckLongPress = false;
+let deckLpTimer = null;
+document.querySelectorAll('.tab[data-tab="deck"]').forEach(btn => {
+  btn.addEventListener('pointerdown', () => {
+    deckLongPress = false;
+    clearTimeout(deckLpTimer);
+    deckLpTimer = setTimeout(() => {
+      deckLongPress = true;
+      openModeSheet();
+    }, 520);
+  });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => {
+    btn.addEventListener(type, () => clearTimeout(deckLpTimer));
   });
 });
 
@@ -676,7 +763,7 @@ queue = restored.queue;
 pos = restored.pos;
 deckScopeLabel = restored.label || '';   /* 复习模式等非分组的卡组名跟着存档回来 */
 savePos();          /* 把队列与当前下标同步回存档 */
-renderDeckShell();
+renderDeckByMode();
 refreshHeader();
 
 /* 首屏画完再空闲取另外两页的样式与自测脚本：点进去时通常已经就位，不占首屏带宽 */

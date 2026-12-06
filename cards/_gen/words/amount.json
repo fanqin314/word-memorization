@@ -1,0 +1,115 @@
+{
+  "word": "amount",
+  "ipaUK": "əˈmaʊnt",
+  "ipaUS": "əˈmaʊnt",
+  "pos": "n. / v.",
+  "gloss": "数量 · 金额、总额 | 合计达、等于（amount to）",
+  "skin": {
+    "name": "这一碗到底放了多少",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#FAF4E6", "paper2": "#E8DCC2",
+      "accent": "#8F6A3C", "accentSoft": "#F0E2CA",
+      "c2": "#5B7A6E", "c2Soft": "#DCE8E1",
+      "c3": "#A8794B", "c3Soft": "#F1E2D2",
+      "ink": "#241F19", "deep": "#2C2418"
+    }
+  },
+  "root": {
+    "stem": "古法语 amonter ← 拉丁 ad montem（往山上去）＝ 往上累，累到某个高度",
+    "origin": "拉丁 mons 是「山」，ad montem 就是「朝山那边去」。古法语把这两个词捏成 amonter，说的不是登山，而是「一笔一笔往上加，加到某个高度」——账本上的数字一行行往上摞，摞到哪儿，那里就是总额。所以 amount 天生带两层：一是它「累加」的动作（amount to＝合计达），二是累加出来的那个高度（a large amount＝一大笔、一大堆）。中文译成「数量」只留了结果，把「往上摞」的过程丢了。",
+    "sense": "往山上加 → 往上累加（amount to 合计达）→ 累到的高度（数量、金额）→ 一笔钱（an amount of money）"
+  },
+  "family": [
+    { "pos": "v.", "w": "mount", "p": "/maʊnt/", "m": "登上、骑上；增加" },
+    { "pos": "n.", "w": "mountain", "p": "/ˈmaʊntən/", "m": "山（同一个 mons）" },
+    { "pos": "v.", "w": "surmount", "p": "/səˈmaʊnt/", "m": "克服（翻过那道坎）" },
+    { "pos": "adj.", "w": "paramount", "p": "/ˈpærəmaʊnt/", "m": "至高无上的（高过一切）" },
+    { "pos": "adj.", "w": "tantamount", "p": "/ˈtæntəmaʊnt/", "m": "等同于、无异于" },
+    { "pos": "v.", "w": "dismount", "p": "/dɪsˈmaʊnt/", "m": "下马、下车" }
+  ],
+  "scene": {
+    "main": "厨房的木桌上，她把面粉袋的口子对准一只大陶碗往里倒，白粉在碗里堆起一个小丘；旁边摊着蜂蜜罐、一只玻璃量杯和一小堆坚果，量杯上的刻度朝着光——这一碗到底放了多少，得靠那几道线说话",
+    "sub": "ad montem＝往山上累，累到多高就是多少",
+    "template": "amount",
+    "labels": ["堆到哪儿，就是多少"]
+  },
+  "collocations": [
+    { "pattern": "a large amount of", "meaning": "大量的（接不可数）" },
+    { "pattern": "the amount of", "meaning": "……的数量" },
+    { "pattern": "amount to", "meaning": "合计达；等同于" },
+    { "pattern": "in small amounts", "meaning": "少量地" },
+    { "pattern": "a certain amount of", "meaning": "一定量的" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of water in the tank drops quickly in summer.",
+      "cn": "夏天水箱里的水量下降得很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A large {{w}} of money was spent on the new road.",
+      "cn": "一大笔钱花在了这条新路上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His silence {{w}}ed to a refusal.",
+      "cn": "他的沉默等于拒绝。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small {{w}}s of salt are enough for this dish.",
+      "cn": "这道菜放少量的盐就够了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "amount of 接不可数",
+      "text": "amount 管的是「一堆、一片」这种不可数量，number 管可数的一个个。说「学生人数」用 number of students，说「水量」才用 amount of water。",
+      "wrong": "a large amount of students",
+      "right": "a large number of students / a large amount of water"
+    },
+    {
+      "tip": "amount to 的主语是整体",
+      "text": "amount to 是「加起来等于」，主语通常是账目、行为、事实，而不是「数量」本身。不能说 the amount amounts to。",
+      "wrong": "The amount of money amounts to 500 yuan.",
+      "right": "The bill amounts to 500 yuan."
+    },
+    {
+      "tip": "amount 与 sum 别混",
+      "text": "amount 偏「量的多少」（可大可小、不可数）；sum 偏「几笔加起来的那个总数」，多指钱。",
+      "wrong": "a large sum of water",
+      "right": "a large amount of water / a large sum of money"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["amount", "量（不可数）", "a large amount of water"],
+      ["number", "个数（可数）", "a number of books"],
+      ["quantity", "数量（较正式、可大可小）", "a quantity of goods"],
+      ["volume", "体积、流量", "the volume of traffic"],
+      ["sum", "金额总数", "a sum of money"],
+      ["amount to", "合计达；等同于", "amount to a refusal"]
+    ],
+    "chant": "不可数用 amount，可数用 number，正式说 quantity，体积流量 volume，钱的总数用 sum，合计等于 amount to。"
+  },
+  "fills": [
+    { "sentence": "A large ___ of rice is stored here every year.", "answer": "amount", "hint": "不可数名词：量" },
+    { "sentence": "The ___ of money they raised was surprising.", "answer": "amount", "hint": "金额、总额" },
+    { "sentence": "A large ___ of students joined the club.", "answer": "number", "hint": "辨析：可数用 number" },
+    { "sentence": "His answer ___ed to a clear no.", "answer": "amount", "hint": "amount to：等同于" },
+    { "sentence": "The ___ of traffic doubles at weekends.", "answer": "volume", "hint": "辨析：流量用 volume" }
+  ],
+  "review": [
+    "复述厨房里往大碗倒面粉、桌上摆着量杯的画面",
+    "记住 ad montem＝往山上去，amount 是往上累到某个高度",
+    "分清 amount（不可数）与 number（可数）",
+    "记牢 amount to（合计达、等同于）"
+  ],
+  "writeSample": "On a wooden kitchen table she tips a bag of flour into a big clay bowl, the white powder piling into a small hill inside it; beside the bowl lie a jar of honey, a glass measuring cup and a little heap of nuts, with the markings on the cup turned toward the light."
+}

@@ -1,0 +1,115 @@
+{
+  "word": "character",
+  "ipaUK": "ˈkærəktə",
+  "ipaUS": "ˈkærəktər",
+  "pos": "n.",
+  "gloss": "性格、品性 | （小说、戏剧里的）人物、角色 | 字符、字",
+  "skin": {
+    "name": "一块块拼出来的性子",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#FBF5E8", "paper2": "#EBDFC4",
+      "accent": "#A8562F", "accentSoft": "#F4DCCB",
+      "c2": "#3F6E74", "c2Soft": "#D8E6E7",
+      "c3": "#8A7A34", "c3Soft": "#EDE7C9",
+      "ink": "#221C15", "deep": "#2C2117"
+    }
+  },
+  "root": {
+    "stem": "希腊 kharassein（刻）→ kharakter＝刻下的印记",
+    "origin": "古希腊人铸币，模具上刻的那道记号就叫 kharakter——一块金子上刻什么，它就是什么成色。这个词后来被借去刻人：一个人身上被「刻」下的、改不掉的印记，就是他的 character（性格）。再往下走两步才有今天那两个熟义：作家在纸上刻一个「人」，那是书里的 character（角色）；字母被刻在石头上，那是 character（字符）。三个意思看着隔得远，其实都是同一件事——刻出来的那个记号，就是它本来的样子。",
+    "sense": "刻痕 → 铸币上的印记 → 刻在人身上的品性（性格）→ 书里刻出的人物（角色）→ 刻出来的符号（字符）"
+  },
+  "family": [
+    { "pos": "n.", "w": "characteristic", "p": "/ˌkærəktəˈrɪstɪk/", "m": "特征；典型的" },
+    { "pos": "v.", "w": "characterize", "p": "/ˈkærəktəraɪz/", "m": "是……的特征；描述特点" },
+    { "pos": "n.", "w": "characterization", "p": "/ˌkærəktəraɪˈzeɪʃn/", "m": "人物塑造；刻画" },
+    { "pos": "adj.", "w": "characterless", "p": "/ˈkærəktələs/", "m": "没有特色的、平淡的" },
+    { "pos": "adv.", "w": "characteristically", "p": "/ˌkærəktəˈrɪstɪkli/", "m": "典型地、一贯地" },
+    { "pos": "n.", "w": "character actor", "p": "/ˈkærəktə ˈæktə/", "m": "性格演员（专演怪角色）" }
+  ],
+  "scene": {
+    "main": "木地板上一大堆积木摊开，妈妈盘腿坐在旁边看着，两个孩子正各自搭：男孩把方块一层层垒成塔，女孩偏要从侧面斜插一块让塔歪着立；妈妈没伸手，只是笑着看——同样一堆木块，搭出两种脾气",
+    "sub": "kharakter＝刻痕：刻成什么样，就是什么性子",
+    "template": "character",
+    "labels": ["同一堆积木，两种性子"]
+  },
+  "collocations": [
+    { "pattern": "personal character", "meaning": "个人品性" },
+    { "pattern": "the main character", "meaning": "主角" },
+    { "pattern": "in character", "meaning": "符合一贯作风" },
+    { "pattern": "out of character", "meaning": "不像他平时的样子" },
+    { "pattern": "a strong character", "meaning": "性格坚强的人" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hard work had shaped his {{w}} since childhood.",
+      "cn": "辛苦劳作从小就塑造了他的性格。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The main {{w}} in the novel is a young doctor.",
+      "cn": "这部小说的主角是一位年轻医生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is quite out of {{w}} for him to be late.",
+      "cn": "迟到可完全不像他的作风。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please type your name in Chinese {{w}}s.",
+      "cn": "请用汉字输入你的姓名。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "character 可数吗",
+      "text": "指「性格」时不可数，不说 a character；指「角色」「字符」时可数：a character in the play / ten characters。",
+      "wrong": "He has a very strong character and a character of honesty.",
+      "right": "He has a very strong character. / She is a character in the play."
+    },
+    {
+      "tip": "「他是个怪人」是 a character",
+      "text": "a character 在口语里还可以指「有意思的怪人」，别一律理解成「角色」。",
+      "wrong": "He is a character in my office.（想说「怪人」时别扭）",
+      "right": "He's quite a character, isn't he?"
+    },
+    {
+      "tip": "characteristic 与 character",
+      "text": "character 是整体品性，characteristic 是具体某一项特征，可数。说「有一项特点是……」用 characteristic。",
+      "wrong": "One character of this city is its old streets.",
+      "right": "One characteristic of this city is its old streets."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["character", "品性（整体）", "a man of good character"],
+      ["characteristic", "特征（具体一项）", "a key characteristic"],
+      ["personality", "个性（外向内向那面）", "a lively personality"],
+      ["nature", "天性（天生如此）", "human nature"],
+      ["role", "角色（承担的位置）", "play the role of"],
+      ["symbol", "符号（约定记号）", "a chemical symbol"]
+    ],
+    "chant": "整体品性 character，具体特征 characteristic，外向内向 personality，天生本性 nature，戏里位置叫 role，约定记号 symbol。"
+  },
+  "fills": [
+    { "sentence": "Reading widely helps shape a child's ___.", "answer": "character", "hint": "性格（不可数）" },
+    { "sentence": "The main ___ of the story is a farmer.", "answer": "character", "hint": "角色（可数）" },
+    { "sentence": "Honesty is his finest ___.", "answer": "characteristic", "hint": "辨析：具体一项特征" },
+    { "sentence": "It is out of ___ for her to shout.", "answer": "character", "hint": "out of character 不像她的作风" },
+    { "sentence": "She played the ___ of a nurse in the film.", "answer": "role", "hint": "辨析：饰演角色用 role" }
+  ],
+  "review": [
+    "复述两个孩子用同一堆积木搭出两座不同的塔",
+    "记住 kharakter＝刻痕，性格就是刻在人身上的印记",
+    "分清 character（整体）与 characteristic（一项）",
+    "记牢 in / out of character 两个固定说法"
+  ],
+  "writeSample": "A heap of wooden blocks is spread over the floor, and the mother sits cross-legged beside them watching; the boy stacks cubes into a tower layer by layer, while the girl pushes one block in sideways so that her tower leans, and the mother only smiles without reaching out a hand."
+}

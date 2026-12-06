@@ -1,0 +1,116 @@
+{
+  "word": "skill",
+  "ipaUK": "skɪl",
+  "ipaUS": "skɪl",
+  "pos": "n.",
+  "gloss": "技能、技巧（练出来的手上功夫） | 熟练程度",
+  "skin": {
+    "name": "手在泥上说话",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#FAF3E3", "paper2": "#E8D9BC",
+      "accent": "#A2582F", "accentSoft": "#F2DCC9",
+      "c2": "#41666B", "c2Soft": "#D8E5E5",
+      "c3": "#8E8340", "c3Soft": "#EDE8CB",
+      "ink": "#231A12", "deep": "#2D2015"
+    }
+  },
+  "root": {
+    "stem": "古诺斯语 skil（辨别、判断）→ 分得清，才做得准",
+    "origin": "古诺斯语的 skil 是「分辨、判断」——能看出两样东西的差别，才谈得上把它做好。这个词跟着北欧人进了英语，先指「眼力、判断力」，后来落到手上，成了「练出来的功夫」。所以 skill 的根不在力气，在分辨：一个好陶工和一双手的区别不在谁更用力，而在他能从转动的泥里看出「这一圈厚了、那一圈该收」。这也解释了为什么 skill 是练出来的而不是学出来的——判断力只能靠一遍遍试。",
+    "sense": "分辨判断 → 眼力、门道 → 手上的功夫（技能）→ 整体的熟练（skilled 熟练的）→ 需要专门训练的能力"
+  },
+  "family": [
+    { "pos": "adj.", "w": "skilled", "p": "/skɪld/", "m": "熟练的、有技术的" },
+    { "pos": "adj.", "w": "skillful", "p": "/ˈskɪlfl/", "m": "技术娴熟的（英式 skilful）" },
+    { "pos": "adv.", "w": "skillfully", "p": "/ˈskɪlfəli/", "m": "熟练地" },
+    { "pos": "adj.", "w": "unskilled", "p": "/ˌʌnˈskɪld/", "m": "不熟练的、无需技能的" },
+    { "pos": "adj.", "w": "semiskilled", "p": "/ˌsemiˈskɪld/", "m": "半熟练的" },
+    { "pos": "n.", "w": "skill set", "p": "/ˈskɪl set/", "m": "技能组合" }
+  ],
+  "scene": {
+    "main": "陶艺轮嗡嗡转着，女子两手伸进湿泥里拢住那只正在成形的罐子，指节上全是泥浆，拇指一点点把器口往外带；轮边摆着几把刮刀和一碗水，地上堆着几件烧好的成品——同一团泥，在她手里才转得出这个形",
+    "sub": "skil＝分辨：看得出来，才做得准",
+    "template": "skill",
+    "labels": ["同一团泥，只她转得出这形"]
+  },
+  "collocations": [
+    { "pattern": "communication skills", "meaning": "沟通能力" },
+    { "pattern": "develop a skill", "meaning": "培养一项技能" },
+    { "pattern": "with great skill", "meaning": "非常熟练地" },
+    { "pattern": "skilled workers", "meaning": "熟练工人" },
+    { "pattern": "a skill set", "meaning": "一整套技能"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Teamwork is a {{w}} that must be practised.",
+      "cn": "合作是一种必须反复练的技能。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She plays the violin with great {{w}}.",
+      "cn": "她拉小提琴非常娴熟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The factory is short of {{w}}ed workers.",
+      "cn": "这家工厂缺少熟练工人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading widely helps develop language {{w}}s.",
+      "cn": "广泛阅读有助于培养语言能力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "skill 可数",
+      "text": "具体一项技能可数（a skill / skills），泛指「技艺水平」时不可数（with skill）。别一律加 s 或一律不加。",
+      "wrong": "He cooks with many skills.",
+      "right": "He cooks with great skill. / He has many skills."
+    },
+    {
+      "tip": "辨析 skill 与 ability",
+      "text": "skill 是练出来的、具体的动手能力；ability 偏天生的、整体上「能不能做到」。说「会游泳」是 the ability to swim，说「游得好」是 swimming skills。",
+      "wrong": "He has the skill to walk.",
+      "right": "He has the ability to walk. / He has good swimming skills."
+    },
+    {
+      "tip": "skill 后面接 in 或 at",
+      "text": "「在某方面的技能」用 skill in / at + 名词或动名词，不用 skill of doing。",
+      "wrong": "his skill of cooking",
+      "right": "his skill in cooking / his cooking skills"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["skill", "技能（练出来的手上功夫）", "communication skills"],
+      ["ability", "能力（能不能做到）", "the ability to focus"],
+      ["technique", "技法（具体做法、窍门）", "a painting technique"],
+      ["technician", "技术员（人）", "a lab technician"],
+      ["expertise", "专业知识（成体系的）", "medical expertise"],
+      ["talent", "天赋（生来就有）", "a talent for music"]
+    ],
+    "chant": "练出的功夫 skill，能不能做到 ability，具体做法 technique，成体系的是 expertise，天生带来 talent。"
+  },
+  "fills": [
+    { "sentence": "Driving is a ___ you never forget.", "answer": "skill", "hint": "一项技能（可数）" },
+    { "sentence": "He repaired the clock with great ___.", "answer": "skill", "hint": "熟练（不可数）" },
+    { "sentence": "The company needs ___ed engineers.", "answer": "skill", "hint": "skilled 熟练的" },
+    { "sentence": "She has the ___ to solve hard problems.", "answer": "ability", "hint": "辨析：能力用 ability" },
+    { "sentence": "He has a ___ for drawing.", "answer": "talent", "hint": "辨析：天赋用 talent" }
+  ],
+  "review": [
+    "复述陶艺轮上两手拢住湿泥、指节带泥的那一幕",
+    "记住 skil＝分辨，看得出差别才做得准",
+    "分清 skill（练出来的）与 ability（能不能）",
+    "记牢 with great skill 与 skilled workers"
+  ],
+  "writeSample": "The potter's wheel hums as a woman presses both hands into the wet clay to steady the jar taking shape, her knuckles coated with slip, her thumb drawing the rim outward little by little; scrapers and a bowl of water sit beside the wheel, and finished pots are stacked on the floor."
+}
