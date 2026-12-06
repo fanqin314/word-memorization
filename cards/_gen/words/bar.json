@@ -1,0 +1,211 @@
+{
+  "word": "bar",
+  "ipaUK": "bɑː(r)",
+  "ipaUS": "bɑːr",
+  "pos": "n./v.",
+  "gloss": "酒吧 · 条、杆 · 阻挡",
+  "skin": {
+    "name": "一根横木隔开里外",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F0E5",
+      "paper2": "#E4D5C0",
+      "accent": "#6E3B2E",
+      "accentSoft": "#EDDDD7",
+      "c2": "#A8894A",
+      "c2Soft": "#EFE5CC",
+      "c3": "#45625E",
+      "c3Soft": "#DAE5E1",
+      "ink": "#1E1714",
+      "deep": "#281C18"
+    }
+  },
+  "root": {
+    "stem": "古法语 barre（横杆、栅栏）",
+    "origin": "barre＝一根横着的杆子",
+    "sense": "一根杆，隔出里外两边"
+  },
+  "scene": {
+    "main": "酒馆柜台前端一根黄铜横木，脚踩上去正合适；里头的人擦杯子，外头的人靠着它说话，谁也没跨过去——一根杆，把两个世界分开",
+    "sub": "隔开的那一根，也是拦人的那一根",
+    "template": "bar",
+    "labels": [
+      "隔开里外"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "barrier",
+      "p": "/ˈbæriə(r)/",
+      "m": "障碍、屏障"
+    },
+    {
+      "pos": "v.",
+      "w": "bar",
+      "p": "/bɑː(r)/",
+      "m": "阻挡、禁止"
+    },
+    {
+      "pos": "n.",
+      "w": "barrel",
+      "p": "/ˈbærəl/",
+      "m": "桶（同根：箍起来的）"
+    },
+    {
+      "pos": "n.",
+      "w": "barricade",
+      "p": "/ˌbærɪˈkeɪd/",
+      "m": "路障"
+    },
+    {
+      "pos": "n.",
+      "w": "embargo",
+      "p": "/ɪmˈbɑːɡəʊ/",
+      "m": "禁运（拦在港口）"
+    },
+    {
+      "pos": "n.",
+      "w": "debar",
+      "p": "/dɪˈbɑː(r)/",
+      "m": "（罕）阻止、排除"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bar of chocolate",
+      "meaning": "一块巧克力"
+    },
+    {
+      "pattern": "behind bars",
+      "meaning": "在监狱里"
+    },
+    {
+      "pattern": "bar someone from",
+      "meaning": "禁止某人做某事"
+    },
+    {
+      "pattern": "snack bar",
+      "meaning": "小吃店"
+    },
+    {
+      "pattern": "raise the bar",
+      "meaning": "提高标准"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They met in a small {{w}} near the station.",
+      "cn": "他们在车站附近一家小酒吧见面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The new rule {{w}}s students from smoking.",
+      "cn": "新规定禁止学生吸烟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Give me a {{w}} of chocolate, please.",
+      "cn": "请给我一块巧克力。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The man spent three years behind {{w}}s.",
+      "cn": "那人坐了三年牢。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bar 作动词是「禁止」",
+      "text": "bar sb from doing sth：禁止某人做某事。不是「用杆子拦」的字面意思。",
+      "wrong": "He was barred to enter.",
+      "right": "He was barred from entering."
+    },
+    {
+      "tip": "「一块」用 a bar of",
+      "text": "巧克力、肥皂、金属用 a bar of：a bar of soap / chocolate / gold。",
+      "wrong": "a piece of chocolate bar",
+      "right": "a bar of chocolate"
+    },
+    {
+      "tip": "behind bars 是坐牢",
+      "text": "固定短语 behind bars = 在监狱里，不是「在酒吧后面」。",
+      "wrong": "He is behind the bars of the pub.",
+      "right": "He spent a year behind bars."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bar",
+        "酒吧；条、杆；阻挡",
+        "a bar of soap"
+      ],
+      [
+        "pub",
+        "酒馆（英式，更传统）",
+        "a village pub"
+      ],
+      [
+        "club",
+        "夜店、俱乐部",
+        "a dance club"
+      ],
+      [
+        "cafe",
+        "咖啡馆（也卖简餐）",
+        "a street cafe"
+      ],
+      [
+        "barrier",
+        "障碍物、屏障",
+        "a language barrier"
+      ],
+      [
+        "block",
+        "堵住（通道）",
+        "block the road"
+      ]
+    ],
+    "chant": "酒吧横杆 bar，老式酒馆 pub，夜店 club，咖啡馆 cafe，屏障 barrier，堵路 block。"
+  },
+  "fills": [
+    {
+      "sentence": "They had a drink at a ___ near the hotel.",
+      "answer": "bar",
+      "hint": "酒吧"
+    },
+    {
+      "sentence": "She bought a ___ of chocolate.",
+      "answer": "bar",
+      "hint": "一条/块"
+    },
+    {
+      "sentence": "The rule ___s visitors from taking photos.",
+      "answer": "bar",
+      "hint": "动词：禁止"
+    },
+    {
+      "sentence": "Language can be a real ___.",
+      "answer": "barrier",
+      "hint": "辨析：障碍"
+    },
+    {
+      "sentence": "The road was ___ed by fallen trees.",
+      "answer": "block",
+      "hint": "辨析：堵住"
+    }
+  ],
+  "review": [
+    "复述柜台前那根黄铜横木的画面",
+    "记住 barre＝横杆，bar 就是隔开里外的那一根",
+    "分清 bar / pub / barrier",
+    "记牢 be barred from、behind bars"
+  ],
+  "writeSample": "A brass rail runs along the front of the tavern counter at just the right height for a foot; those inside wipe glasses, those outside lean on it and talk, and nobody steps across — one rod keeps two worlds apart."
+}

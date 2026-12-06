@@ -1,0 +1,217 @@
+{
+  "word": "institution",
+  "ipaUK": "ˌɪnstɪˈtjuːʃn",
+  "ipaUS": "ˌɪnstɪˈtuːʃn",
+  "pos": "n.",
+  "gloss": "机构 · 制度 · 建立",
+  "skin": {
+    "name": "柱子还在，规矩也还在",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 78,
+    "palette": {
+      "paper": "#F6F2E9",
+      "paper2": "#DFD9CB",
+      "accent": "#6B6A60",
+      "accentSoft": "#E4E2DA",
+      "c2": "#8A4A3A",
+      "c2Soft": "#EDDDD8",
+      "c3": "#425F6B",
+      "c3Soft": "#DAE4E7",
+      "ink": "#1C1B18",
+      "deep": "#25231E"
+    }
+  },
+  "root": {
+    "stem": "in-（在上）+ stitu（立）+ -tion",
+    "origin": "statuere＝立起来，立住不动",
+    "sense": "立在那儿，一代代不倒"
+  },
+  "scene": {
+    "main": "老图书馆正门四根石柱，柱础上刻着建馆年份；一百年过去，柱子被摸得发亮，借书要登记这条规矩也还在——立住的东西，比人活得久",
+    "sub": "立起来容易，立住才叫机构",
+    "template": "institution",
+    "labels": [
+      "立了一百年"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "institute",
+      "p": "/ˈɪnstɪtjuːt/",
+      "m": "设立、建立；学院"
+    },
+    {
+      "pos": "adj.",
+      "w": "institutional",
+      "p": "/ˌɪnstɪˈtjuːʃənl/",
+      "m": "机构的、制度的"
+    },
+    {
+      "pos": "v.",
+      "w": "constitute",
+      "p": "/ˈkɒnstɪtjuːt/",
+      "m": "构成、组成"
+    },
+    {
+      "pos": "n.",
+      "w": "constitution",
+      "p": "/ˌkɒnstɪˈtjuːʃn/",
+      "m": "宪法、体质"
+    },
+    {
+      "pos": "v.",
+      "w": "substitute",
+      "p": "/ˈsʌbstɪtjuːt/",
+      "m": "代替（放到下面）"
+    },
+    {
+      "pos": "n.",
+      "w": "statute",
+      "p": "/ˈstætʃuːt/",
+      "m": "法规（同根「立」）"
+    },
+    {
+      "pos": "n.",
+      "w": "destination",
+      "p": "/ˌdestɪˈneɪʃn/",
+      "m": "目的地（立在远处）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "financial institution",
+      "meaning": "金融机构"
+    },
+    {
+      "pattern": "educational institution",
+      "meaning": "教育机构"
+    },
+    {
+      "pattern": "a national institution",
+      "meaning": "国家机构；国民象征"
+    },
+    {
+      "pattern": "institution of higher learning",
+      "meaning": "高等院校"
+    },
+    {
+      "pattern": "social institution",
+      "meaning": "社会制度"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Banks are financial {{w}}s.",
+      "cn": "银行是金融机构。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} has trained thousands of teachers.",
+      "cn": "这个机构培养了数千名教师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He works at a research {{w}} in Beijing.",
+      "cn": "他在北京一家研究机构工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Marriage is an old social {{w}}.",
+      "cn": "婚姻是一种古老的社会制度。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "institution 也指制度",
+      "text": "不只「机构」，还指「制度、习俗」：the institution of marriage。阅读里遇到别只理解成大楼。",
+      "wrong": "Marriage is an old building.",
+      "right": "Marriage is an old institution."
+    },
+    {
+      "tip": "institute 是动词/学院",
+      "text": "institute 作动词是「设立」，作名词是「研究所、学院」；institution 是「机构、制度」。",
+      "wrong": "He works at a research institution.（可以，但常说的是 institute 研究所）",
+      "right": "He works at a research institute."
+    },
+    {
+      "tip": "别和 constitution 混",
+      "text": "constitution 是「宪法、体质」，institution 是「机构、制度」，词根同为「立」但意思分岔。",
+      "wrong": "The country's institution protects free speech.",
+      "right": "The country's constitution protects free speech."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "institution",
+        "机构；制度",
+        "a financial institution"
+      ],
+      [
+        "institute",
+        "研究所、学院",
+        "a research institute"
+      ],
+      [
+        "organization",
+        "组织（有成员、有目标）",
+        "a charity organization"
+      ],
+      [
+        "agency",
+        "代理机构、部门",
+        "a travel agency"
+      ],
+      [
+        "system",
+        "体系、系统",
+        "the education system"
+      ],
+      [
+        "constitution",
+        "宪法；体质",
+        "the constitution"
+      ]
+    ],
+    "chant": "机构制度 institution，研究所 institute，成员组织 organization，代理部门 agency，整套体系 system，国家宪法 constitution。"
+  },
+  "fills": [
+    {
+      "sentence": "A bank is a financial ___.",
+      "answer": "institution",
+      "hint": "金融机构"
+    },
+    {
+      "sentence": "He studies at a research ___ in Shanghai.",
+      "answer": "institute",
+      "hint": "辨析：研究所"
+    },
+    {
+      "sentence": "She works for an international ___.",
+      "answer": "organization",
+      "hint": "辨析：组织"
+    },
+    {
+      "sentence": "We booked the tour through a travel ___.",
+      "answer": "agency",
+      "hint": "辨析：代理机构"
+    },
+    {
+      "sentence": "The ___ guarantees freedom of speech.",
+      "answer": "constitution",
+      "hint": "辨析：宪法"
+    }
+  ],
+  "review": [
+    "复述老图书馆石柱与借书规矩的画面",
+    "记住 statuere＝立起来，institution 是立住的东西",
+    "分清 institution / institute / organization",
+    "知道它还能指「制度」"
+  ],
+  "writeSample": "Four stone columns stand at the old library's entrance, the founding year cut into their bases; a hundred years on, the stone is worn bright by hands and the rule that you must sign to borrow still holds — what is set up outlives the people."
+}

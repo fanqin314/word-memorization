@@ -1,0 +1,211 @@
+{
+  "word": "throughout",
+  "ipaUK": "θruːˈaʊt",
+  "ipaUS": "θruːˈaʊt",
+  "pos": "prep./adv.",
+  "gloss": "遍及 · 自始至终 · 贯穿",
+  "skin": {
+    "name": "十二盏灯，一盏不漏",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F7F1E4",
+      "paper2": "#E4D7C0",
+      "accent": "#7A4038",
+      "accentSoft": "#EDDCDA",
+      "c2": "#A8863F",
+      "c2Soft": "#F0E5CB",
+      "c3": "#4C6A6E",
+      "c3Soft": "#DBE5E6",
+      "ink": "#1F1815",
+      "deep": "#281D19"
+    }
+  },
+  "root": {
+    "stem": "through（穿过）+ out（全、到处）",
+    "origin": "þurh ūt＝从这头穿到那头",
+    "sense": "一路走过去，一处没落下"
+  },
+  "scene": {
+    "main": "长走廊从这头排到那头，一共十二盏灯；管理员拎着钥匙一路走过去，一盏一盏按亮，走到尽头回头一看，整条廊子都亮着",
+    "sub": "走完一趟，处处都点到",
+    "template": "throughout",
+    "labels": [
+      "一处没落"
+    ]
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "through",
+      "p": "/θruː/",
+      "m": "穿过、通过"
+    },
+    {
+      "pos": "adv.",
+      "w": "throughout",
+      "p": "/θruːˈaʊt/",
+      "m": "（副词）始终、到处"
+    },
+    {
+      "pos": "n.",
+      "w": "throughput",
+      "p": "/ˈθruːpʊt/",
+      "m": "（一段时间的）产量、吞吐量"
+    },
+    {
+      "pos": "adj.",
+      "w": "throughout",
+      "p": "/θruːˈaʊt/",
+      "m": "（作定语）贯穿整个的"
+    },
+    {
+      "pos": "adv.",
+      "w": "all over",
+      "p": "/ɔːl ˈəʊvə(r)/",
+      "m": "到处（口语）"
+    },
+    {
+      "pos": "adv.",
+      "w": "everywhere",
+      "p": "/ˈevriweə(r)/",
+      "m": "处处、到处"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "throughout the world",
+      "meaning": "全世界、世界各地"
+    },
+    {
+      "pattern": "throughout the year",
+      "meaning": "一整年"
+    },
+    {
+      "pattern": "throughout history",
+      "meaning": "在整个历史上"
+    },
+    {
+      "pattern": "throughout the country",
+      "meaning": "全国各地"
+    },
+    {
+      "pattern": "throughout the process",
+      "meaning": "整个过程中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The custom is popular {{w}} the country.",
+      "cn": "这一习俗在全国各地都很流行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He remained calm {{w}} the whole process.",
+      "cn": "整个过程他都很镇定。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The museum is open {{w}} the year.",
+      "cn": "博物馆全年开放。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "English is taught {{w}} the world.",
+      "cn": "世界各地都在教英语。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "throughout 后面直接接名词",
+      "text": "throughout + 名词（the country / the year），不加 of：不说 throughout of the world。",
+      "wrong": "throughout of the world",
+      "right": "throughout the world"
+    },
+    {
+      "tip": "through 与 throughout 不同",
+      "text": "through 是「穿过某一条路径」，throughout 是「遍及全部、整段」。",
+      "wrong": "He walked throughout the tunnel.（想说过隧道）",
+      "right": "He walked through the tunnel."
+    },
+    {
+      "tip": "既作介词也作副词",
+      "text": "作介词要带宾语（throughout the year），作副词单独用（The house was clean throughout.）。",
+      "wrong": "It rained throughout.（想表达「一直下」时更常说 throughout the day）",
+      "right": "It rained throughout the day."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "throughout",
+        "遍及全部、自始至终",
+        "throughout the year"
+      ],
+      [
+        "through",
+        "穿过（一条路径）",
+        "walk through the door"
+      ],
+      [
+        "all over",
+        "到处（口语）",
+        "all over the city"
+      ],
+      [
+        "everywhere",
+        "处处（强调每个地方）",
+        "looked everywhere"
+      ],
+      [
+        "across",
+        "横过、在……各处",
+        "across the country"
+      ],
+      [
+        "during",
+        "在……期间",
+        "during the war"
+      ]
+    ],
+    "chant": "遍及全程 throughout，穿过去 through，口语到处 all over，每个地方 everywhere，横跨 across，其间的 during。"
+  },
+  "fills": [
+    {
+      "sentence": "The festival is celebrated ___ the country.",
+      "answer": "throughout",
+      "hint": "全国各地"
+    },
+    {
+      "sentence": "She stayed quiet ___ the meeting.",
+      "answer": "throughout",
+      "hint": "自始至终"
+    },
+    {
+      "sentence": "He walked ___ the long tunnel.",
+      "answer": "through",
+      "hint": "辨析：穿过"
+    },
+    {
+      "sentence": "I looked ___ but found nothing.",
+      "answer": "everywhere",
+      "hint": "辨析：到处"
+    },
+    {
+      "sentence": "Many people died ___ the war.",
+      "answer": "during",
+      "hint": "辨析：在……期间"
+    }
+  ],
+  "review": [
+    "复述管理员一路按亮十二盏灯的画面",
+    "记住 through + out＝从这头穿到那头",
+    "分清 throughout / through / during",
+    "记牢 throughout 后不加 of"
+  ],
+  "writeSample": "A long corridor runs end to end with twelve lamps above it; the caretaker walks its whole length with his keys, switching them on one by one, and at the far end turns round to see the entire passage lit."
+}

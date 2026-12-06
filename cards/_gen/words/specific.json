@@ -1,0 +1,211 @@
+{
+  "word": "specific",
+  "ipaUK": "spəˈsɪfɪk",
+  "ipaUS": "spəˈsɪfɪk",
+  "pos": "adj.",
+  "gloss": "具体的 · 特定的 · 明确的",
+  "skin": {
+    "name": "只认那一格抽屉",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F5F4EA",
+      "paper2": "#DDDCCB",
+      "accent": "#47624B",
+      "accentSoft": "#DEE7DC",
+      "c2": "#9A6B3E",
+      "c2Soft": "#EFE3D2",
+      "c3": "#4E5A78",
+      "c3Soft": "#DEE2EA",
+      "ink": "#1A211B",
+      "deep": "#212A22"
+    }
+  },
+  "root": {
+    "stem": "species（种类）+ fic（做）",
+    "origin": "specificus＝归到某一种上的",
+    "sense": "不是说一类，是指这一个"
+  },
+  "scene": {
+    "main": "药房一整面抽屉，每格贴着标签；药师扫一眼处方，抽出第三排第七格，别的碰都不碰——满墙的药，他只认这一格",
+    "sub": "不泛指，只认这一个",
+    "template": "specific",
+    "labels": [
+      "就这一格"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "specifically",
+      "p": "/spəˈsɪfɪkli/",
+      "m": "特别地；具体地"
+    },
+    {
+      "pos": "v.",
+      "w": "specify",
+      "p": "/ˈspesɪfaɪ/",
+      "m": "具体说明、明确规定"
+    },
+    {
+      "pos": "n.",
+      "w": "specification",
+      "p": "/ˌspesɪfɪˈkeɪʃn/",
+      "m": "规格、具体要求"
+    },
+    {
+      "pos": "n.",
+      "w": "species",
+      "p": "/ˈspiːʃiːz/",
+      "m": "物种（同一根）"
+    },
+    {
+      "pos": "adj.",
+      "w": "special",
+      "p": "/ˈspeʃl/",
+      "m": "特别的、专门的"
+    },
+    {
+      "pos": "n.",
+      "w": "specimen",
+      "p": "/ˈspesɪmən/",
+      "m": "标本、样品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "specific to",
+      "meaning": "只针对……的、……特有的"
+    },
+    {
+      "pattern": "a specific example",
+      "meaning": "一个具体的例子"
+    },
+    {
+      "pattern": "for a specific purpose",
+      "meaning": "为特定目的"
+    },
+    {
+      "pattern": "be specific about",
+      "meaning": "把……说清楚"
+    },
+    {
+      "pattern": "specific needs",
+      "meaning": "特定需求"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Could you give a {{w}} example?",
+      "cn": "你能举一个具体的例子吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The disease is specific to this region.",
+      "cn": "这种病是这一地区特有的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Be more {{w}} about what you need.",
+      "cn": "把你要什么说具体点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Each job has its own {{w}} requirements.",
+      "cn": "每份工作都有自己的具体要求。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "specific to 表示「特有」",
+      "text": "be specific to + 名词 = 只属于某处的，不是「对……具体」。",
+      "wrong": "This plant is specific for the desert.",
+      "right": "This plant is specific to the desert."
+    },
+    {
+      "tip": "别和 special 混",
+      "text": "specific 是「明确、具体、特定的」，special 是「特别的、特殊的」。要「具体例子」用 specific。",
+      "wrong": "a special example（想要「具体例子」）",
+      "right": "a specific example"
+    },
+    {
+      "tip": "specify 是动词",
+      "text": "「明确规定」用 specify：The rules specify the size. 不要用 specific 当动词。",
+      "wrong": "The rules specific the size.",
+      "right": "The rules specify the size."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "specific",
+        "具体的、特定的",
+        "a specific example"
+      ],
+      [
+        "special",
+        "特别的、专门的",
+        "a special day"
+      ],
+      [
+        "particular",
+        "特定的（强调某一个）",
+        "a particular reason"
+      ],
+      [
+        "general",
+        "一般的、笼统的",
+        "in general"
+      ],
+      [
+        "detailed",
+        "详细的（信息多）",
+        "a detailed report"
+      ],
+      [
+        "exact",
+        "精确的（一点不差）",
+        "the exact number"
+      ]
+    ],
+    "chant": "明确具体 specific，特别特殊 special，某一个 particular，笼统 general，信息详细 detailed，一点不差 exact。"
+  },
+  "fills": [
+    {
+      "sentence": "Please give a ___ example of the problem.",
+      "answer": "specific",
+      "hint": "具体的例子"
+    },
+    {
+      "sentence": "This bird is ___ to the island.",
+      "answer": "specific",
+      "hint": "specific to 特有"
+    },
+    {
+      "sentence": "Today is a ___ day for her.",
+      "answer": "special",
+      "hint": "辨析：特别的日子"
+    },
+    {
+      "sentence": "He left for a ___ reason.",
+      "answer": "particular",
+      "hint": "辨析：某个特定原因"
+    },
+    {
+      "sentence": "Give me the ___ number, not an estimate.",
+      "answer": "exact",
+      "hint": "辨析：精确数字"
+    }
+  ],
+  "review": [
+    "复述药师只抽第三排第七格抽屉的画面",
+    "记住 species＝种类，specific 就是归到某一种",
+    "分清 specific / special / particular",
+    "记牢 be specific to（特有）"
+  ],
+  "writeSample": "A chemist's wall is nothing but drawers, each with its own label; the pharmacist glances at the prescription and pulls open the seventh drawer of the third row, touching nothing else — a wall of medicine, and he honours only that one drawer."
+}

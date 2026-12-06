@@ -70,15 +70,9 @@
     },
     {
       "pos": "v.",
-      "w": "infect",
-      "p": "/ɪnˈfekt/",
-      "m": "感染（往里做一下）"
-    },
-    {
-      "pos": "n.",
-      "w": "affection",
-      "p": "/əˈfekʃn/",
-      "m": "爱意"
+      "w": "disinfect",
+      "p": "/ˌdɪsɪnˈfekt/",
+      "m": "消毒（把病菌做掉）"
     }
   ],
   "collocations": [

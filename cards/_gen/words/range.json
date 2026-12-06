@@ -1,0 +1,211 @@
+{
+  "word": "range",
+  "ipaUK": "reɪndʒ",
+  "ipaUS": "reɪndʒ",
+  "pos": "n./v.",
+  "gloss": "范围 · 一系列 · （山）脉",
+  "skin": {
+    "name": "枪口从近靶移到远靶",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 94,
+    "palette": {
+      "paper": "#F4F4EC",
+      "paper2": "#DCDCD0",
+      "accent": "#46586B",
+      "accentSoft": "#DDE2E8",
+      "c2": "#B08A4A",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6E7A62",
+      "c3Soft": "#E4E8DC",
+      "ink": "#1B1F24",
+      "deep": "#222932"
+    }
+  },
+  "root": {
+    "stem": "古法语 rang（一排列）",
+    "origin": "rang＝排成一行，一列一列站开",
+    "sense": "从这一头排到那一头"
+  },
+  "scene": {
+    "main": "射击场靶位一排立着，标着 50、100、200 米；射手把瞄准镜从近靶慢慢移到远靶，指头停在最远那个上——能打到的这一段，才算他的范围",
+    "sub": "排开的两头之间，就是范围",
+    "template": "range",
+    "labels": [
+      "从近到远"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "arrange",
+      "p": "/əˈreɪndʒ/",
+      "m": "安排、排列（排成行）"
+    },
+    {
+      "pos": "n.",
+      "w": "arrangement",
+      "p": "/əˈreɪndʒmənt/",
+      "m": "安排、布置"
+    },
+    {
+      "pos": "adj.",
+      "w": "ranged",
+      "p": "/reɪndʒd/",
+      "m": "排列好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "deranged",
+      "p": "/dɪˈreɪndʒd/",
+      "m": "精神错乱的（秩序乱了）"
+    },
+    {
+      "pos": "n.",
+      "w": "rank",
+      "p": "/ræŋk/",
+      "m": "行列、等级（同一根）"
+    },
+    {
+      "pos": "adv.",
+      "w": "ranging",
+      "p": "/ˈreɪndʒɪŋ/",
+      "m": "（分词）在……范围内变动"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wide range of",
+      "meaning": "各种各样的、大范围的"
+    },
+    {
+      "pattern": "range from … to …",
+      "meaning": "从……到……不等"
+    },
+    {
+      "pattern": "within range",
+      "meaning": "在射程/范围内"
+    },
+    {
+      "pattern": "mountain range",
+      "meaning": "山脉"
+    },
+    {
+      "pattern": "out of range",
+      "meaning": "超出范围"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop sells a wide {{w}} of goods.",
+      "cn": "这家店卖各种各样的商品。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Prices {{w}} from 20 to 200 yuan.",
+      "cn": "价格从 20 元到 200 元不等。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The target is out of {{w}} now.",
+      "cn": "目标现在超出射程了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A mountain {{w}} lies to the north of the city.",
+      "cn": "城北有一道山脉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a wide range of 后接复数",
+      "text": "a wide range of + 可数名词复数：a wide range of books/choices，不接单数。",
+      "wrong": "a wide range of book",
+      "right": "a wide range of books"
+    },
+    {
+      "tip": "range from A to B",
+      "text": "表示「从……到……不等」用 range from … to …，不要写成 range between A to B。",
+      "wrong": "Prices range between 20 to 200.",
+      "right": "Prices range from 20 to 200."
+    },
+    {
+      "tip": "range 和 rank 不同",
+      "text": "range 是「范围、幅度」，rank 是「等级、排位」——两个词同源但用法差别大。",
+      "wrong": "He holds a high range in the army.",
+      "right": "He holds a high rank in the army."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "range",
+        "范围、幅度；一系列",
+        "a wide range of"
+      ],
+      [
+        "scope",
+        "（活动、研究的）范围",
+        "beyond the scope of"
+      ],
+      [
+        "extent",
+        "程度、广度",
+        "to some extent"
+      ],
+      [
+        "rank",
+        "等级、排位",
+        "a high rank"
+      ],
+      [
+        "series",
+        "一连串（有先后）",
+        "a series of talks"
+      ],
+      [
+        "variety",
+        "多样、种类",
+        "a variety of"
+      ]
+    ],
+    "chant": "两头之间 range，管的宽度 scope，程度的 extent，排位高低 rank，一连串 series，多少种 variety。"
+  },
+  "fills": [
+    {
+      "sentence": "The store offers a wide ___ of services.",
+      "answer": "range",
+      "hint": "a wide range of"
+    },
+    {
+      "sentence": "Tickets ___ from 50 to 300 yuan.",
+      "answer": "range",
+      "hint": "range from … to …"
+    },
+    {
+      "sentence": "This question is beyond the ___ of our study.",
+      "answer": "scope",
+      "hint": "辨析：研究范围"
+    },
+    {
+      "sentence": "He rose to a high ___ in the company.",
+      "answer": "rank",
+      "hint": "辨析：等级"
+    },
+    {
+      "sentence": "They held a ___ of meetings last week.",
+      "answer": "series",
+      "hint": "辨析：一连串"
+    }
+  ],
+  "review": [
+    "复述瞄准镜从近靶移到远靶的画面",
+    "记住 rang＝排成一行，range 就是两头之间",
+    "分清 range / scope / rank / series",
+    "记牢 range from … to …"
+  ],
+  "writeSample": "A row of targets stands on the shooting range marked 50, 100 and 200 metres; the shooter slides the scope from the near plate to the far one and stops there — only what lies between the two ends counts as his range."
+}

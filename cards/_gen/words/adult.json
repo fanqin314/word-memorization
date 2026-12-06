@@ -1,0 +1,211 @@
+{
+  "word": "adult",
+  "ipaUK": "ˈædʌlt",
+  "ipaUS": "əˈdʌlt",
+  "pos": "n./adj.",
+  "gloss": "成年人 · 成年的 · 成熟的",
+  "skin": {
+    "name": "墙上那道刻痕",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F2E5",
+      "paper2": "#E5D8C1",
+      "accent": "#7A5A3A",
+      "accentSoft": "#EDE1D2",
+      "c2": "#5E7A6A",
+      "c2Soft": "#DFE8E2",
+      "c3": "#8A6A8E",
+      "c3Soft": "#E8DFEA",
+      "ink": "#201A13",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 adolescere（生长）→ adultus",
+    "origin": "adultus＝已经长成了的",
+    "sense": "长到头，不再往上蹿"
+  },
+  "scene": {
+    "main": "门框边一排铅笔刻痕，标着年份和身高；最新那道比去年高出两指，旁边贴的证件照已经换成短发——同一个门框，量了二十年",
+    "sub": "刻痕停住的那年，人算长成了",
+    "template": "adult",
+    "labels": [
+      "长到头了"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "adulthood",
+      "p": "/ˈædʌlthʊd/",
+      "m": "成年（时期）"
+    },
+    {
+      "pos": "adj.",
+      "w": "adolescent",
+      "p": "/ˌædəˈlesnt/",
+      "m": "青春期的；青少年"
+    },
+    {
+      "pos": "n.",
+      "w": "adolescence",
+      "p": "/ˌædəˈlesns/",
+      "m": "青春期"
+    },
+    {
+      "pos": "v.",
+      "w": "adolesce",
+      "p": "/ˌædəˈles/",
+      "m": "（罕）发育成熟"
+    },
+    {
+      "pos": "adj.",
+      "w": "grown-up",
+      "p": "/ˌɡrəʊn ˈʌp/",
+      "m": "成年的（口语）"
+    },
+    {
+      "pos": "adj.",
+      "w": "mature",
+      "p": "/məˈtʃʊə(r)/",
+      "m": "成熟的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "adult education",
+      "meaning": "成人教育"
+    },
+    {
+      "pattern": "young adult",
+      "meaning": "年轻人（18~30 岁）"
+    },
+    {
+      "pattern": "adult life",
+      "meaning": "成年生活"
+    },
+    {
+      "pattern": "adult ticket",
+      "meaning": "成人票"
+    },
+    {
+      "pattern": "become an adult",
+      "meaning": "成为成年人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} in the family works in the city.",
+      "cn": "家里每个成年人都进城工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Two {{w}} tickets and one child ticket, please.",
+      "cn": "两张成人票、一张儿童票。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s should set a good example for children.",
+      "cn": "成年人应该给孩子做榜样。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has worked here since he was a young {{w}}.",
+      "cn": "他从年轻时就在这里工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英美重音不同",
+      "text": "英音 /ˈædʌlt/ 重音在前，美音 /əˈdʌlt/ 重音在后——四级听力两种都可能出现。",
+      "wrong": "只认一种读法",
+      "right": "英 ˈædʌlt / 美 əˈdʌlt"
+    },
+    {
+      "tip": "adult 可作形容词",
+      "text": "adult 直接修饰名词：adult education、adult life，不用 adult's。",
+      "wrong": "adults' education",
+      "right": "adult education"
+    },
+    {
+      "tip": "别把 adolescent 当 adult",
+      "text": "adolescent 是「青春期的（13~18）」，adult 才是「成年」。写作里搞混会显得逻辑不清。",
+      "wrong": "Adolescents over 18 have the right to vote.",
+      "right": "Adults over 18 have the right to vote."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "adult",
+        "成年人（法律、生理上长成）",
+        "adult education"
+      ],
+      [
+        "adolescent",
+        "青少年（青春期）",
+        "adolescent behaviour"
+      ],
+      [
+        "grown-up",
+        "大人（口语、对孩子说的）",
+        "ask a grown-up"
+      ],
+      [
+        "mature",
+        "成熟的（心智、判断）",
+        "a mature attitude"
+      ],
+      [
+        "senior",
+        "年长的、资深的",
+        "senior citizens"
+      ],
+      [
+        "elder",
+        "长辈（家庭里）",
+        "respect the elders"
+      ]
+    ],
+    "chant": "长成的人 adult，青春期 adolescent，口语大人 grown-up，心智成熟 mature，资深年长 senior，家里长辈 elder。"
+  },
+  "fills": [
+    {
+      "sentence": "The film is only for ___s.",
+      "answer": "adult",
+      "hint": "成年人"
+    },
+    {
+      "sentence": "He took an ___ education course at night.",
+      "answer": "adult",
+      "hint": "成人教育"
+    },
+    {
+      "sentence": "She showed a ___ attitude toward the problem.",
+      "answer": "mature",
+      "hint": "辨析：心智成熟"
+    },
+    {
+      "sentence": "___ citizens can take the bus for free.",
+      "answer": "Senior",
+      "hint": "辨析：年长者"
+    },
+    {
+      "sentence": "Many ___s today spend hours on their phones.",
+      "answer": "adolescent",
+      "hint": "辨析：青少年"
+    }
+  ],
+  "review": [
+    "复述门框上一排身高刻痕的画面",
+    "记住 adultus＝已经长成的",
+    "分清 adult / adolescent / mature / senior",
+    "记牢英音与美音的重音差别"
+  ],
+  "writeSample": "Along the door frame run a row of pencil marks with years and heights beside them; the newest sits two fingers above last year's, and the ID photo next to it has been swapped for a short-haired one — one frame, measured for twenty years."
+}

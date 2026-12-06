@@ -1,0 +1,211 @@
+{
+  "word": "shoulder",
+  "ipaUK": "ˈʃəʊldə(r)",
+  "ipaUS": "ˈʃoʊldər",
+  "pos": "n./v.",
+  "gloss": "肩膀 · 承担 · 用肩推",
+  "skin": {
+    "name": "麻袋压在肩胛上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E8",
+      "paper2": "#E5D8C4",
+      "accent": "#8A6A4A",
+      "accentSoft": "#EEE2D5",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#5A5478",
+      "c3Soft": "#E2DFEA",
+      "ink": "#201A15",
+      "deep": "#2A211A"
+    }
+  },
+  "root": {
+    "stem": "古英语 sculdor（肩）",
+    "origin": "sculdor＝扛东西时顶住的那块",
+    "sense": "全身最吃劲的一处"
+  },
+  "scene": {
+    "main": "码头上一个人把麻袋往上颠了颠，肩胛骨顶住袋底，另一只手扶着袋口；走两步换个肩，袋子没落地——重量从没消失，只是换个地方压",
+    "sub": "压得住，才走得远",
+    "template": "shoulder",
+    "labels": [
+      "顶住袋底"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shoulder blade",
+      "p": "/ˈʃəʊldə bleɪd/",
+      "m": "肩胛骨"
+    },
+    {
+      "pos": "v.",
+      "w": "shoulder",
+      "p": "/ˈʃəʊldə(r)/",
+      "m": "承担（责任）"
+    },
+    {
+      "pos": "adj.",
+      "w": "broad-shouldered",
+      "p": "/ˌbrɔːd ˈʃəʊldəd/",
+      "m": "肩膀宽的"
+    },
+    {
+      "pos": "n.",
+      "w": "shrug",
+      "p": "/ʃrʌɡ/",
+      "m": "耸肩（表示不知道）"
+    },
+    {
+      "pos": "n.",
+      "w": "arm",
+      "p": "/ɑːm/",
+      "m": "手臂（邻近部位）"
+    },
+    {
+      "pos": "n.",
+      "w": "back",
+      "p": "/bæk/",
+      "m": "背部"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "shoulder to shoulder",
+      "meaning": "肩并肩、齐心协力"
+    },
+    {
+      "pattern": "shoulder the responsibility",
+      "meaning": "承担责任"
+    },
+    {
+      "pattern": "shrug one's shoulders",
+      "meaning": "耸耸肩"
+    },
+    {
+      "pattern": "over one's shoulder",
+      "meaning": "回头看、从肩后"
+    },
+    {
+      "pattern": "a shoulder to cry on",
+      "meaning": "可以依靠倾诉的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He carried the box on his {{w}}.",
+      "cn": "他把箱子扛在肩上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} the responsibility together.",
+      "cn": "我们必须一起承担责任。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She looked back over her {{w}}.",
+      "cn": "她回头看了一眼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two teams worked {{w}} to {{w}}.",
+      "cn": "两队肩并肩地合作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shoulder the blame 是动词用法",
+      "text": "shoulder 作动词是「承担（责任、费用）」，不是「用肩膀扛」的意思，但语气更抽象。",
+      "wrong": "He shouldered the box up the stairs.（更常说 carried）",
+      "right": "He shouldered the responsibility."
+    },
+    {
+      "tip": "on the shoulder 与 over the shoulder",
+      "text": "on one's shoulder 是「扛在肩上」，over one's shoulder 是「从肩后（回头）」，方向相反。",
+      "wrong": "He looked on his shoulder.",
+      "right": "He looked over his shoulder."
+    },
+    {
+      "tip": "shrug 只用于肩",
+      "text": "「耸肩」是 shrug one's shoulders 或直接 shrug，不用 shake shoulders。",
+      "wrong": "He shook his shoulders.",
+      "right": "He shrugged his shoulders."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shoulder",
+        "肩膀；承担",
+        "shoulder the blame"
+      ],
+      [
+        "arm",
+        "手臂",
+        "under his arm"
+      ],
+      [
+        "back",
+        "后背",
+        "on his back"
+      ],
+      [
+        "neck",
+        "脖子",
+        "around the neck"
+      ],
+      [
+        "chest",
+        "胸部",
+        "in the chest"
+      ],
+      [
+        "waist",
+        "腰部",
+        "around the waist"
+      ]
+    ],
+    "chant": "顶重的肩膀 shoulder，夹东西的手臂 arm，背着走的后背 back，连头的脖子 neck，胸 chest，腰 waist。"
+  },
+  "fills": [
+    {
+      "sentence": "He carried the bag on his ___.",
+      "answer": "shoulder",
+      "hint": "扛在肩上"
+    },
+    {
+      "sentence": "She looked over her ___ and smiled.",
+      "answer": "shoulder",
+      "hint": "回头看"
+    },
+    {
+      "sentence": "They stood ___ to ___ in the rain.",
+      "answer": "shoulder",
+      "hint": "肩并肩"
+    },
+    {
+      "sentence": "He ___ed the whole responsibility.",
+      "answer": "shoulder",
+      "hint": "动词：承担"
+    },
+    {
+      "sentence": "He ___ped his shoulders and said nothing.",
+      "answer": "shrug",
+      "hint": "辨析：耸肩"
+    }
+  ],
+  "review": [
+    "复述码头工人换肩扛麻袋的画面",
+    "记住 sculdor＝扛东西时顶住的那块",
+    "分清 on / over one's shoulder",
+    "记牢 shoulder the responsibility"
+  ],
+  "writeSample": "On the dock a man bounces a sack up a little, his shoulder blade taking the base of it, one hand steadying the opening; two steps on and he shifts it to the other side without letting it touch the ground — the weight never went away, it only moved."
+}

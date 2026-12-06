@@ -1,0 +1,211 @@
+{
+  "word": "property",
+  "ipaUK": "ˈprɒpəti",
+  "ipaUS": "ˈprɑːpərti",
+  "pos": "n.",
+  "gloss": "财产 · 房产 · 性质",
+  "skin": {
+    "name": "地契上圈出的那块",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F7F3E7",
+      "paper2": "#E6DCC6",
+      "accent": "#3E5B4A",
+      "accentSoft": "#DCE5DE",
+      "c2": "#9A6B3E",
+      "c2Soft": "#EFE3D2",
+      "c3": "#5A5478",
+      "c3Soft": "#E2DFEA",
+      "ink": "#1B201B",
+      "deep": "#232B24"
+    }
+  },
+  "root": {
+    "stem": "拉丁 proprius（自己的）+ -ty",
+    "origin": "proprietas＝属于我的那份",
+    "sense": "写着我的名字，别人动不得"
+  },
+  "scene": {
+    "main": "桌上摊开一张地契，红笔圈出的那块地四角插着界桩，桩上刷了白漆；邻居站在界线外张望，脚没有越过去——界线之内，说了算的是这张纸",
+    "sub": "写上名字的那一块，才叫财产",
+    "template": "property",
+    "labels": [
+      "界桩之内"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "proper",
+      "p": "/ˈprɒpə(r)/",
+      "m": "恰当的；本身的（同根）"
+    },
+    {
+      "pos": "adj.",
+      "w": "proprietary",
+      "p": "/prəˈpraɪətri/",
+      "m": "专有的、业主的"
+    },
+    {
+      "pos": "n.",
+      "w": "proprietor",
+      "p": "/prəˈpraɪətə(r)/",
+      "m": "业主、所有者"
+    },
+    {
+      "pos": "n.",
+      "w": "propriety",
+      "p": "/prəˈpraɪəti/",
+      "m": "得体、礼节"
+    },
+    {
+      "pos": "n.",
+      "w": "asset",
+      "p": "/ˈæset/",
+      "m": "资产（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "estate",
+      "p": "/ɪˈsteɪt/",
+      "m": "地产、庄园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "private property",
+      "meaning": "私有财产"
+    },
+    {
+      "pattern": "property prices",
+      "meaning": "房价"
+    },
+    {
+      "pattern": "intellectual property",
+      "meaning": "知识产权"
+    },
+    {
+      "pattern": "a property of",
+      "meaning": "……的一种性质"
+    },
+    {
+      "pattern": "personal property",
+      "meaning": "个人财产"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} prices in this city keep rising.",
+      "cn": "这座城市的房价持续上涨。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone has the right to own private {{w}}.",
+      "cn": "人人有权拥有私有财产。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This building is not our {{w}}.",
+      "cn": "这栋楼不是我们的房产。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hardness is a {{w}} of steel.",
+      "cn": "硬度是钢的一种性质。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "property 不可数（指房产时）",
+      "text": "说「房产、财产」不可数：He owns a lot of property；说「一处房产」用 a property。",
+      "wrong": "He owns many properties in the city.（可以，指多处房产时用复数）",
+      "right": "He owns a lot of property / several properties."
+    },
+    {
+      "tip": "「性质」也是 property",
+      "text": "化学、物理里「某种性质」用 a property of：the properties of metal。别只记「财产」。",
+      "wrong": "Metal has many properties such as hardness.（正确，但别理解成「金属有很多房产」）",
+      "right": "One property of metal is hardness."
+    },
+    {
+      "tip": "proper 不是 property",
+      "text": "proper 是形容词「恰当的、本身的」，property 是名词。",
+      "wrong": "Put it in the property place.",
+      "right": "Put it in the proper place."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "property",
+        "财产、房产；性质",
+        "private property"
+      ],
+      [
+        "asset",
+        "资产（可变现的东西）",
+        "total assets"
+      ],
+      [
+        "estate",
+        "地产、庄园",
+        "real estate"
+      ],
+      [
+        "wealth",
+        "财富（总称）",
+        "a man of wealth"
+      ],
+      [
+        "possession",
+        "所有物、占有",
+        "personal possessions"
+      ],
+      [
+        "belongings",
+        "随身物品",
+        "pack up your belongings"
+      ]
+    ],
+    "chant": "房产财产 property，可变现的 asset，大片地产 estate，总称财富 wealth，所有之物 possession，随身物品 belongings。"
+  },
+  "fills": [
+    {
+      "sentence": "___ prices rose 8% last year.",
+      "answer": "Property",
+      "hint": "房价"
+    },
+    {
+      "sentence": "The company sold all its ___s in Asia.",
+      "answer": "property",
+      "hint": "资产/房产"
+    },
+    {
+      "sentence": "Hardness is one ___ of steel.",
+      "answer": "property",
+      "hint": "性质"
+    },
+    {
+      "sentence": "He made his money in real ___.",
+      "answer": "estate",
+      "hint": "辨析：地产"
+    },
+    {
+      "sentence": "Please take your personal ___ings with you.",
+      "answer": "belong",
+      "hint": "辨析：随身物品（填词根）"
+    }
+  ],
+  "review": [
+    "复述地契圈地、界桩刷白漆的画面",
+    "记住 proprius＝自己的，property 就是属于我的那份",
+    "分清 property / asset / estate",
+    "知道「性质」也是 property"
+  ],
+  "writeSample": "A deed lies open on the table, a plot circled in red with white-painted stakes at its four corners; a neighbour looks in from beyond the line, feet outside it — inside that boundary, the paper is what speaks."
+}
