@@ -1,0 +1,117 @@
+{
+  "word": "cell",
+  "ipaUK": "sel",
+  "ipaUS": "sel",
+  "pos": "n.",
+  "gloss": "细胞 | 单人牢房、小室 | （电池的）电池单体 | 手机（cell phone）",
+  "skin": {
+    "name": "一格一格的小房间",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 118,
+    "palette": {
+      "paper": "#F8F3E8", "paper2": "#DEE4DC",
+      "accent": "#3E6A74", "accentSoft": "#D7E6E9",
+      "c2": "#A2713E", "c2Soft": "#EFE0CB",
+      "c3": "#7C8748", "c3Soft": "#E5EAD3",
+      "ink": "#1C2320", "deep": "#22302E"
+    }
+  },
+  "root": {
+    "stem": "拉丁 cella（小房间、储藏室）→ 一格一格的隔间",
+    "origin": "cella 在罗马人嘴里是「小屋、储物间」——一间间隔开，各放各的东西。这个词一路缩小下来，缩成了今天几个看似不相干的义：修道士在修道院里住的那一间小室叫 cell，监狱里关一个人的那一小间也叫 cell，电池里一个个隔开的反应小格还是 cell。而 1665 年，胡克用显微镜看软木薄片，看见的是一排排空着的小格子，像修道院的单间——于是他把生物的「格」也叫做 cell。中文译「细胞」，正是「细小的房间」这个本义。",
+    "sense": "小房间 → 修道院单间 → 牢房 → 电池小格 → 显微下的一格（细胞）→ 手机（cell phone）"
+  },
+  "family": [
+    { "pos": "n.", "w": "cellar", "p": "/ˈselə(r)/", "m": "地窖、酒窖（地下小屋）" },
+    { "pos": "adj.", "w": "cellular", "p": "/ˈseljələ(r)/", "m": "细胞的；蜂窝状的" },
+    { "pos": "n.", "w": "cell phone", "p": "/ˈsel fəʊn/", "m": "手机（美式）" },
+    { "pos": "n.", "w": "cell membrane", "p": "/ˈsel membreɪn/", "m": "细胞膜" },
+    { "pos": "n.", "w": "prison cell", "p": "/ˈprɪzn sel/", "m": "牢房" },
+    { "pos": "adj.", "w": "multicellular", "p": "/ˌmʌltiˈseljələ(r)/", "m": "多细胞的"
+    }
+  ],
+  "scene": {
+    "main": "实验室里，她把一片薄薄的标本压到载物台中央，一手调节粗准焦螺旋，另一手扶稳镜筒；目镜里透出一圈光，光里是一格一格排开的细小隔间，每个隔间中央还有一个小暗点——一片薄片，看成了一个一个房间",
+    "sub": "cella＝小房间：一格一格隔开的小间",
+    "template": "cell",
+    "labels": ["一片薄片，看成一间间房"]
+  },
+  "collocations": [
+    { "pattern": "cell membrane", "meaning": "细胞膜" },
+    { "pattern": "a prison cell", "meaning": "牢房" },
+    { "pattern": "solar cell", "meaning": "太阳能电池" },
+    { "pattern": "cell division", "meaning": "细胞分裂" },
+    { "pattern": "stem cell", "meaning": "干细胞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every living thing is made of {{w}}s.",
+      "cn": "一切生物都由细胞构成。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The prisoner was kept in a small {{w}}.",
+      "cn": "那名囚犯被关在一间小牢房里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Solar {{w}}s turn sunlight into electricity.",
+      "cn": "太阳能电池把阳光变成电。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists studied how the {{w}} divides.",
+      "cn": "科学家研究了这个细胞如何分裂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cell 与 cellular",
+      "text": "cell 是名词（细胞、牢房），cellular 是形容词（细胞的）。说「细胞结构」用 cellular structure。",
+      "wrong": "the cell structure of the body（可，但更常说 cellular）",
+      "right": "cellular structure / the structure of the cell"
+    },
+    {
+      "tip": "手机在英国不叫 cell",
+      "text": "美式用 cell phone 或 cell，英式用 mobile phone。考试里两种都认，但别把 cell 单独当「手机」用在正式写作里。",
+      "wrong": "He called me on his cell.（正式作文里）",
+      "right": "He called me on his mobile phone."
+    },
+    {
+      "tip": "cell 与 room",
+      "text": "cell 强调「隔开的小格」，多用于牢房、修道院、电池、生物；普通房间用 room。",
+      "wrong": "She rented a small cell near the station.",
+      "right": "She rented a small room near the station."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["cell", "细胞；小隔间；电池单体", "a prison cell"],
+      ["room", "房间（普通）", "a hotel room"],
+      ["cage", "笼子（有栅栏）", "a bird cage"],
+      ["battery", "电池（整块，由 cell 组成）", "a car battery"],
+      ["chamber", "室（正式，如心腔）", "the heart's chambers"],
+      ["compartment", "隔间（分区）", "a luggage compartment"]
+    ],
+    "chant": "细胞隔间 cell，普通房间 room，有栅栏的 cage，整块电池 battery，正式内腔 chamber，分区隔间 compartment。"
+  },
+  "fills": [
+    { "sentence": "All plants are made of ___s.", "answer": "cell", "hint": "细胞（复数）" },
+    { "sentence": "The prisoner sat alone in his ___.", "answer": "cell", "hint": "牢房" },
+    { "sentence": "A solar ___ turns light into power.", "answer": "cell", "hint": "太阳能电池" },
+    { "sentence": "The car needs a new ___ .", "answer": "battery", "hint": "辨析：整块电池用 battery" },
+    { "sentence": "She booked a ___ in a small hotel.", "answer": "room", "hint": "辨析：普通房间用 room" }
+  ],
+  "review": [
+    "复述显微镜里那一格一格带暗点的细小隔间",
+    "记住 cella＝小房间，细胞就是「细小的房间」",
+    "分清 cell（单体）与 battery（整块）",
+    "记牢 cell membrane 与 solar cell"
+  ],
+  "writeSample": "In a laboratory she presses a thin specimen onto the centre of the stage, turning the coarse focus knob with one hand while steadying the tube with the other; light comes up through the eyepiece in a ring, and inside it small compartments are lined up in rows, each with a dark dot at its centre."
+}

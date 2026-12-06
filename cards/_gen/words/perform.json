@@ -1,0 +1,117 @@
+{
+  "word": "perform",
+  "ipaUK": "pəˈfɔːm",
+  "ipaUS": "pərˈfɔːrm",
+  "pos": "v.",
+  "gloss": "表演、演出（当众做给人看） | 执行、履行（职责、任务） | 表现（表现得好坏）",
+  "skin": {
+    "name": "台上一盏灯，一个人",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "rays",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F7F1E4", "paper2": "#E2D8C2",
+      "accent": "#4E5E7E", "accentSoft": "#D8DEE9",
+      "c2": "#C09858", "c2Soft": "#F0E5CE",
+      "c3": "#7E8A93", "c3Soft": "#E2E7EA",
+      "ink": "#1A1D24", "deep": "#1A2030"
+    }
+  },
+  "root": {
+    "stem": "古法语 parfournir（彻底做到头）← par-（彻底）+ fournir（提供、完成）",
+    "origin": "fournir 是「供货、提供」，今天英语里的 furnish（配备家具）还是这个意思。前面加 par-（彻底、到底），parfournir 就是「一路供到底、做到最后一分」——一件事不缺环节地办完。所以 perform 的本义是「彻底完成」，先指把职责办到底（perform a duty），再指把一件事完整地做给别人看（perform a play），最后落到「做得怎么样」这层意思（perform well）。这三层其实是一条：都要「做到头」，只是看的人不同——自己交代、观众看、老板评价。",
+    "sense": "彻底供到底 → 把事情办完整（履行）→ 完整地做给人看（表演）→ 做得怎么样（表现）→ performance＝表演／表现"
+  },
+  "family": [
+    { "pos": "n.", "w": "performance", "p": "/pəˈfɔːməns/", "m": "表演；表现" },
+    { "pos": "n.", "w": "performer", "p": "/pəˈfɔːmə(r)/", "m": "表演者" },
+    { "pos": "v.", "w": "furnish", "p": "/ˈfɜːnɪʃ/", "m": "配备（家具）（同根 fournir）" },
+    { "pos": "n.", "w": "furniture", "p": "/ˈfɜːnɪtʃə(r)/", "m": "家具" },
+    { "pos": "adj.", "w": "performing", "p": "/pəˈfɔːmɪŋ/", "m": "表演的（performing arts）" },
+    { "pos": "n.", "w": "performativity", "p": "/pəˌfɔːməˈtɪvəti/", "m": "表演性（学术用）"
+    }
+  ],
+  "scene": {
+    "main": "昏暗的厅里只留一盏顶灯，光圈落在一名小提琴手身上：琴夹在下巴与肩之间，弓刚拉到一半，左手手指按在弦上；台下前几排观众只看得见后脑的轮廓，一起朝着那团光；四周暗下来，眼睛都被那一处牵着",
+    "sub": "par-（彻底）+ fournir（供到底）：做到头，才给人看",
+    "template": "perform",
+    "labels": ["四周暗下来，只剩那一处"]
+  },
+  "collocations": [
+    { "pattern": "perform well", "meaning": "表现良好" },
+    { "pattern": "perform a task", "meaning": "执行任务" },
+    { "pattern": "perform on stage", "meaning": "在台上演出" },
+    { "pattern": "perform an operation", "meaning": "做手术" },
+    { "pattern": "perform a duty", "meaning": "履行职责"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The group will {{w}} in the school hall tonight.",
+      "cn": "这个团体今晚将在学校礼堂演出。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Students who sleep well {{w}} better in exams.",
+      "cn": "睡眠好的学生在考试中表现更好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The doctor {{w}}ed the operation in less than an hour.",
+      "cn": "医生不到一小时就做完了这台手术。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone must {{w}} their duties faithfully.",
+      "cn": "每个人都必须忠实地履行职责。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "perform 与 performance",
+      "text": "perform 是动词，performance 是名词（表演、表现）。别说 give a good perform。",
+      "wrong": "She gave a good perform.",
+      "right": "She gave a good performance. / She performed well."
+    },
+    {
+      "tip": "「做手术」可以用 perform",
+      "text": "perform an operation 是正式说法（医生角度）。病人角度仍是 have an operation。",
+      "wrong": "The patient performed an operation.",
+      "right": "The surgeon performed the operation. / The patient had an operation."
+    },
+    {
+      "tip": "perform 不接双宾语",
+      "text": "「为某人表演」用 perform for sb，不能说 perform sb sth。",
+      "wrong": "They performed us a play.",
+      "right": "They performed a play for us."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["perform", "表演；履行；表现", "perform on stage"],
+      ["act", "演戏；行动", "act in a film"],
+      ["play", "演奏；扮演", "play the piano"],
+      ["behave", "行为举止（表现）", "behave well"],
+      ["execute", "执行（计划、命令）", "execute an order"],
+      ["achieve", "实现、达到", "achieve a goal"]
+    ],
+    "chant": "上台表演 perform，演戏行动 act，演奏扮演 play，举止表现 behave，执行计划 execute，达到目标 achieve。"
+  },
+  "fills": [
+    { "sentence": "They will ___ tonight at eight.", "answer": "perform", "hint": "演出" },
+    { "sentence": "She ___ed well in the final exam.", "answer": "perform", "hint": "表现" },
+    { "sentence": "The surgeon ___ed the operation at dawn.", "answer": "perform", "hint": "做手术（医生角度）" },
+    { "sentence": "He ___s the violin very well.", "answer": "play", "hint": "辨析：演奏乐器用 play" },
+    { "sentence": "The children ___ed well at the table.", "answer": "behave", "hint": "辨析：举止表现用 behave" }
+  ],
+  "review": [
+    "复述暗厅里那盏顶灯下的小提琴手与台下后脑的轮廓",
+    "记住 par-（彻底）+ fournir（供到底）＝做到头",
+    "分清 perform（动词）与 performance（名词）",
+    "记牢 perform for sb 与 perform an operation"
+  ],
+  "writeSample": "In a darkened hall a single lamp above throws a circle of light onto a violinist: the instrument is held between chin and shoulder, the bow is halfway through a stroke, and the fingers of the left hand press the strings; in the front rows only the backs of heads can be made out, all turned toward that one bright place."
+}

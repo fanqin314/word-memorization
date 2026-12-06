@@ -1,0 +1,117 @@
+{
+  "word": "firm",
+  "ipaUK": "fɜːm",
+  "ipaUS": "fɜːrm",
+  "pos": "n. / adj.",
+  "gloss": "公司、商号（合伙经营的） | 结实的、牢固的 | 坚定的（态度、决定）",
+  "skin": {
+    "name": "一家人守着一间铺子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#F9F3E4", "paper2": "#E4D8BE",
+      "accent": "#7C5A34", "accentSoft": "#EADFCD",
+      "c2": "#3E6656", "c2Soft": "#D8E6DF",
+      "c3": "#8A7440", "c3Soft": "#EDE5CC",
+      "ink": "#211C15", "deep": "#2B2218"
+    }
+  },
+  "root": {
+    "stem": "拉丁 firmus（坚固、牢靠）→ firmare（使牢固）",
+    "origin": "firmus 是「结实」——一块站得住的木头、一份不会反口的约定。由它生出的 firmare 是「使之牢靠」，拉丁语里签一份契、把约定钉死，就叫 firmare。中世纪的意大利商人在契约上写下自己的 firmare（签名确认），后来这个词就变成「商号」的名字——一家签了字、认这笔账的铺子，就是 a firm。所以 firm 的两层意思本来就长在一起：公司的分量来自「信得过、跑不掉」，人的坚定也是同一块 firmus。顺带一提：farm（农庄）也来自 firmare，原指「约定的固定租金」。",
+    "sense": "坚固 → 把约定钉死（签约）→ 签了字认账的商号（公司）→ 站得稳的（结实）→ 不动摇的（坚定）"
+  },
+  "family": [
+    { "pos": "v.", "w": "confirm", "p": "/kənˈfɜːm/", "m": "确认（一起钉牢）" },
+    { "pos": "v.", "w": "affirm", "p": "/əˈfɜːm/", "m": "断言、肯定" },
+    { "pos": "n.", "w": "firmness", "p": "/ˈfɜːmnəs/", "m": "坚固；坚定" },
+    { "pos": "adj.", "w": "infirm", "p": "/ɪnˈfɜːm/", "m": "体弱的（不结实）" },
+    { "pos": "n.", "w": "farm", "p": "/fɑːm/", "m": "农庄（原义「固定租金」）" },
+    { "pos": "n.", "w": "farmer", "p": "/ˈfɑːmə(r)/", "m": "农场主"
+    }
+  ],
+  "scene": {
+    "main": "小铺子的柜台后面，一家人围着一张矮桌坐着：父亲把账本摊平、手指按着一行数，母亲在旁边把几张票据对齐，一个年轻人靠着柜台听；柜台上一台老式秤、几摞纸盒和一块挂了多年的木牌——这家铺子是他们自己签下的",
+    "sub": "firmus＝坚固：签字认账，才站得住",
+    "template": "firm",
+    "labels": ["自己签下的，所以站得住"]
+  },
+  "collocations": [
+    { "pattern": "a law firm", "meaning": "律师事务所" },
+    { "pattern": "a small firm", "meaning": "小公司" },
+    { "pattern": "firm belief", "meaning": "坚定的信念" },
+    { "pattern": "stand firm", "meaning": "站稳立场、不让步" },
+    { "pattern": "firm ground", "meaning": "坚实的地面、可靠的依据"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works for a small {{w}} in the city.",
+      "cn": "她在城里一家小公司上班。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He holds a {{w}} belief that hard work pays.",
+      "cn": "他坚信努力会有回报。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ladder must stand on {{w}} ground.",
+      "cn": "梯子必须立在坚实的地面上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The union refused to give way and stood {{w}}.",
+      "cn": "工会拒绝让步，立场坚定。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "firm 作公司是可数",
+      "text": "a firm / two firms。别把它当集合名词用（不说 the firm are…，除非英式把 firm 当一群人）。",
+      "wrong": "He works for firm.",
+      "right": "He works for a firm."
+    },
+    {
+      "tip": "firm 与 company",
+      "text": "firm 多指合伙性质的专业机构（律所、会计所、咨询），company 泛指公司。说「律师事务所」用 law firm，不说 law company。",
+      "wrong": "a law company",
+      "right": "a law firm"
+    },
+    {
+      "tip": "stand firm 不加 ly",
+      "text": "「站稳立场」是 stand firm，firm 在这里是副词形态，不加 -ly。",
+      "wrong": "They stood firmly on the issue.",
+      "right": "They stood firm on the issue."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["firm", "商号（合伙性机构）", "a law firm"],
+      ["company", "公司（泛指）", "a tech company"],
+      ["business", "生意、企业", "a family business"],
+      ["corporation", "大公司、法人", "a multinational corporation"],
+      ["solid", "结实的（材料实心）", "solid wood"],
+      ["stable", "稳定的（不轻易变）", "a stable job"]
+    ],
+    "chant": "合伙商号 firm，泛指公司 company，一门生意 business，大法人 corporation，实心结实 solid，不易变 stable。"
+  },
+  "fills": [
+    { "sentence": "He joined a law ___ last year.", "answer": "firm", "hint": "律师事务所" },
+    { "sentence": "She has a ___ belief in education.", "answer": "firm", "hint": "坚定的信念" },
+    { "sentence": "They stood ___ against the plan.", "answer": "firm", "hint": "stand firm 站稳立场" },
+    { "sentence": "The table is made of ___ wood.", "answer": "solid", "hint": "辨析：实心结实用 solid" },
+    { "sentence": "He works for a large ___ in Shanghai.", "answer": "company", "hint": "辨析：泛指公司用 company" }
+  ],
+  "review": [
+    "复述小铺柜台后一家人围着账本的那一幕",
+    "记住 firmus＝坚固，签字认账的商号才站得住",
+    "分清 firm（合伙机构）与 company（泛指）",
+    "记牢 stand firm 不加 ly"
+  ],
+  "writeSample": "Behind the counter of a small shop a family sits around a low table: the father smooths open the ledger with a finger on one line, the mother squares up several receipts beside him, and a young man leans on the counter listening; an old scale, stacks of boxes and a weathered wooden sign sit on top."
+}

@@ -1,0 +1,117 @@
+{
+  "word": "legal",
+  "ipaUK": "ˈliːɡl",
+  "ipaUS": "ˈliːɡl",
+  "pos": "adj.",
+  "gloss": "法律的、法律上的 | 合法的（合于法）",
+  "skin": {
+    "name": "规矩摆在那儿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 106,
+    "palette": {
+      "paper": "#F7F1E3", "paper2": "#E0D5BC",
+      "accent": "#6E3B33", "accentSoft": "#EEDAD6",
+      "c2": "#34545F", "c2Soft": "#D4DFE3",
+      "c3": "#8A7638", "c3Soft": "#ECE5CB",
+      "ink": "#1F1916", "deep": "#291E1A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 lex / legis（法）→ legalis＝与法有关的",
+    "origin": "lex 是罗马人说的「成文的那一条」——不是习惯，而是写下来、刻在十二铜表上的条文。由它生出一大批：legislate（立法）、legislation（法律）、legitimate（合法的、正当的）、privilege（privata lex，为某个人单独立的一条法，所以是「特权」）、colleague（legare 派人，被派在一起办事的人）。legal 就是这条线的形容词形态。注意它有两层：一层是「跟法有关的」（legal advice 法律意见），一层是「合于法的」（legal age 法定年龄）——中文都译「法律」，但前者不涉对错，后者是判决的话。",
+    "sense": "成文的一条法 → 与法有关的（法律的）→ 合于法的（合法的）→ illegal＝非法的"
+  },
+  "family": [
+    { "pos": "v.", "w": "legislate", "p": "/ˈledʒɪsleɪt/", "m": "立法" },
+    { "pos": "n.", "w": "legislation", "p": "/ˌledʒɪsˈleɪʃn/", "m": "法律、立法" },
+    { "pos": "adj.", "w": "legitimate", "p": "/lɪˈdʒɪtɪmət/", "m": "合法的、正当的" },
+    { "pos": "adj.", "w": "illegal", "p": "/ɪˈliːɡl/", "m": "非法的" },
+    { "pos": "n.", "w": "privilege", "p": "/ˈprɪvəlɪdʒ/", "m": "特权（为某人立的法）" },
+    { "pos": "n.", "w": "legacy", "p": "/ˈleɡəsi/", "m": "遗产、遗留（legare 留下）"
+    }
+  ],
+  "scene": {
+    "main": "法庭里，穿深色西装的人站在台前，怀里抱着一叠文件，正对着高台上的法官说话；法官身后墙上挂着徽记，台面上一只木槌搁着；旁边的当事人坐着，桌上摊着几页条文——这屋子里每句话都要落到那几条上",
+    "sub": "lex＝成文的一条：写下来才算数",
+    "template": "legal",
+    "labels": ["每句话都落到条文上"]
+  },
+  "collocations": [
+    { "pattern": "legal advice", "meaning": "法律意见" },
+    { "pattern": "legal age", "meaning": "法定年龄" },
+    { "pattern": "take legal action", "meaning": "采取法律行动" },
+    { "pattern": "legal system", "meaning": "法律体系" },
+    { "pattern": "legal rights", "meaning": "法定权利"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You should get {{w}} advice before signing.",
+      "cn": "签字前你应该先咨询法律意见。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company may take {{w}} action against him.",
+      "cn": "公司可能会对他采取法律行动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} age for driving here is eighteen.",
+      "cn": "这里法定的驾驶年龄是十八岁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is not {{w}} to park on this street.",
+      "cn": "这条街上停车是不合法的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "legal 与 lawful",
+      "text": "legal 偏「与法律条文有关」（legal system、legal advice），lawful 偏「合乎法」（lawful business）。多数场合可换，但说「法律体系」只用 legal。",
+      "wrong": "the lawful system of this country",
+      "right": "the legal system of this country"
+    },
+    {
+      "tip": "legal 与 legitimate",
+      "text": "legal 是「不违法」，legitimate 是「正当、有理据」，范围更宽。一个合法的要求可能并不合理；一个合理的要求也可能不合法。",
+      "wrong": "It is legal to ask for a refund, but the shop may refuse.（想表达「合理」时）",
+      "right": "It is legitimate to ask for a refund, though the shop may refuse."
+    },
+    {
+      "tip": "副词是 legally",
+      "text": "「合法地」是 legally，不是 legaly。",
+      "wrong": "He acted legaly.",
+      "right": "He acted legally."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["legal", "法律的；合法的", "legal advice"],
+      ["lawful", "合乎法的", "a lawful order"],
+      ["legitimate", "正当的、有理据的", "a legitimate concern"],
+      ["illegal", "非法的", "illegal parking"],
+      ["judicial", "司法的（法院这一支）", "judicial power"],
+      ["legislative", "立法的（制定这一支）", "legislative body"]
+    ],
+    "chant": "法律的 legal，合乎法 lawful，正当的 legitimate，非法的 illegal，司法的 judicial，立法的 legislative。"
+  },
+  "fills": [
+    { "sentence": "She asked for ___ advice from a lawyer.", "answer": "legal", "hint": "法律意见" },
+    { "sentence": "It is ___ to drive at sixteen here.", "answer": "legal", "hint": "合法的" },
+    { "sentence": "They decided to take ___ action.", "answer": "legal", "hint": "采取法律行动" },
+    { "sentence": "He has a ___ reason to complain.", "answer": "legitimate", "hint": "辨析：正当的理由" },
+    { "sentence": "The court has ___ power over the case.", "answer": "judicial", "hint": "辨析：司法权" }
+  ],
+  "review": [
+    "复述法庭里抱着文件对法官说话的那个人",
+    "记住 lex＝成文的一条法，legal 是它的形容词",
+    "分清 legal（与法有关／不违法）与 legitimate（正当）",
+    "记牢 legal advice / legal age / take legal action"
+  ],
+  "writeSample": "In a courtroom a person in a dark suit stands before the bench holding a stack of papers and addressing the judge above; an emblem hangs on the wall behind, a wooden gavel rests on the bench, and the client sits to one side with several pages of clauses open on the table."
+}

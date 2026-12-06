@@ -1,0 +1,117 @@
+{
+  "word": "weapon",
+  "ipaUK": "ˈwepən",
+  "ipaUS": "ˈwepən",
+  "pos": "n.",
+  "gloss": "武器、兵器 | （比喻）手段、工具（用来对付某事的东西）",
+  "skin": {
+    "name": "隔着玻璃立在那儿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F6F1E5", "paper2": "#DBD4C1",
+      "accent": "#5A5348", "accentSoft": "#E3DED3",
+      "c2": "#7C4038", "c2Soft": "#EAD6D3",
+      "c3": "#4B6169", "c3Soft": "#D9E2E5",
+      "ink": "#1C1816", "deep": "#26211F"
+    }
+  },
+  "root": {
+    "stem": "古英语 wæpen（武器、兵器）→ 日耳曼语里就有的老词",
+    "origin": "wæpen 是英语里资格最老的一批词之一，和德语 Waffe、荷兰语 wapen 是同一个祖本——日耳曼人还没分家的时候，这个词就已经在说了。它的原始意思很窄：手上拿的那件能打的东西。后来它才抽象开去：辩论的武器是论据，谈判的武器是关税，治病的手段被称作「对抗疾病的武器」。有意思的是，英语里的「武器」和「工具」在古英语里用的是同一个词（工具那支后来变成 tool），这说明在造词的人看来，这两者本来就是一件事，只看你拿它对着谁。",
+    "sense": "手上能打的东西 → 兵器（具体）→ 用来对抗某事的一切手段（比喻）"
+  },
+  "family": [
+    { "pos": "n.", "w": "arm", "p": "/ɑːm/", "m": "（复数）武器；手臂" },
+    { "pos": "v.", "w": "arm", "p": "/ɑːm/", "m": "武装、配备武器" },
+    { "pos": "n.", "w": "army", "p": "/ˈɑːmi/", "m": "军队" },
+    { "pos": "n.", "w": "armour", "p": "/ˈɑːmə(r)/", "m": "盔甲、装甲" },
+    { "pos": "n.", "w": "ammunition", "p": "/ˌæmjuˈnɪʃn/", "m": "弹药" },
+    { "pos": "n.", "w": "arsenal", "p": "/ˈɑːsənl/", "m": "军械库；一套手段"
+    }
+  ],
+  "scene": {
+    "main": "博物馆的玻璃展柜里，一把长剑竖着立在支架上，剑身朝上、护手横着；柜前的女子侧身站着，一只手搭在包带上，脸微微仰起看剑柄；柜内一盏小灯从顶上打下来，把剑身照出一道亮线——它被摆在这里，正是因为它曾经不用被摆着",
+    "sub": "wæpen：手上那件能打的东西",
+    "template": "weapon",
+    "labels": ["它曾经不用被摆着"]
+  },
+  "collocations": [
+    { "pattern": "nuclear weapons", "meaning": "核武器" },
+    { "pattern": "a deadly weapon", "meaning": "致命武器" },
+    { "pattern": "use sth as a weapon", "meaning": "把某物当作武器" },
+    { "pattern": "weapon of mass destruction", "meaning": "大规模杀伤性武器" },
+    { "pattern": "an effective weapon against", "meaning": "对抗……的有效手段"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The police found a {{w}} in his car.",
+      "cn": "警方在他车里发现了一件武器。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Education is the best {{w}} against poverty.",
+      "cn": "教育是对抗贫困最好的武器。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The soldiers laid down their {{w}}s.",
+      "cn": "士兵们放下了武器。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Words can be a {{w}} as sharp as any blade.",
+      "cn": "言语可以是和刀锋一样利的武器。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "weapon 与 arm",
+      "text": "weapon 是可数名词（一件武器），arm 表示「武器」时通常用复数 arms（take up arms）。单数 arm 是「手臂」。",
+      "wrong": "He took up arm against them.",
+      "right": "He took up arms against them."
+    },
+    {
+      "tip": "「把某物当武器」用 as",
+      "text": "use sth as a weapon，不是 use sth for a weapon。",
+      "wrong": "He used a stone for a weapon.",
+      "right": "He used a stone as a weapon."
+    },
+    {
+      "tip": "weapon 的比喻义很常用",
+      "text": "作文里写「教育／科技／时间是武器」完全地道，不必只理解成刀枪。",
+      "wrong": "Time is not a weapon.（若想表达比喻）",
+      "right": "Time is a powerful weapon in learning."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["weapon", "武器（可数，可比喻）", "a deadly weapon"],
+      ["arms", "武器（军用，复数）", "take up arms"],
+      ["gun", "枪炮", "gun control"],
+      ["tool", "工具（干活用）", "a useful tool"],
+      ["instrument", "器具、手段", "a musical instrument"],
+      ["ammunition", "弹药（打出去的那批）", "short of ammunition"]
+    ],
+    "chant": "武器 weapon，军用武器 arms，枪炮 gun，干活工具 tool，器具手段 instrument，弹药 ammunition。"
+  },
+  "fills": [
+    { "sentence": "Police found a ___ near the door.", "answer": "weapon", "hint": "武器（一件）" },
+    { "sentence": "Education is a ___ against ignorance.", "answer": "weapon", "hint": "比喻：武器" },
+    { "sentence": "The rebels took up ___ against the king.", "answer": "arms", "hint": "辨析：take up arms" },
+    { "sentence": "He used a stick as a ___.", "answer": "weapon", "hint": "use as a weapon" },
+    { "sentence": "A hammer is a simple ___.", "answer": "tool", "hint": "辨析：干活工具用 tool" }
+  ],
+  "review": [
+    "复述展柜里竖立的长剑与柜前仰头看的女子",
+    "记住 wæpen 是英语最老的一批词，与德语 Waffe 同源",
+    "分清 weapon（一件）与 arms（军用复数）",
+    "记牢 use sth as a weapon"
+  ],
+  "writeSample": "Inside a glass museum case a long sword stands upright on a mount with the blade pointing up and the guard laid crosswise; a woman stands sideways before it with one hand on her bag strap and her face tilted slightly up toward the hilt, and a small lamp above throws a bright line down the steel."
+}

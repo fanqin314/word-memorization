@@ -1,0 +1,117 @@
+{
+  "word": "employee",
+  "ipaUK": "ɪmˈplɔɪiː",
+  "ipaUS": "ɪmˈplɔɪiː",
+  "pos": "n.",
+  "gloss": "雇员、员工（被雇来干活的人）",
+  "skin": {
+    "name": "被卷进来的那个人",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F9F3E5", "paper2": "#E6D9BD",
+      "accent": "#9C6236", "accentSoft": "#F0DDC9",
+      "c2": "#3F666A", "c2Soft": "#D8E4E5",
+      "c3": "#85803C", "c3Soft": "#ECE8CC",
+      "ink": "#211B14", "deep": "#2B2117"
+    }
+  },
+  "root": {
+    "stem": "法语 employer（使用、雇用）← 拉丁 implicare（卷进去）→ employé＝被卷进去的人",
+    "origin": "implicare 是「把东西折进去、缠进去」——imply（暗含）、implicate（牵连）、complex（缠在一起）都是这一根。法语把它说成 employer，意思是「用上一个人」：把他卷进这件事里，让他出力气。所以 employer 是「把人卷进来的人」，employee 是「被卷进来的那个人」——注意这个后缀：-ee 在法语里表示「被……的人」，和 -er 正好相对，就像 trainer/trainee、interviewer/interviewee。这也是为什么 employee 的结尾读 /iː/ 而不是 /e/。",
+    "sense": "折进去、缠进去 → 把人卷进活儿里（employ 雇用）→ 卷人的那一方（employer）→ 被卷进来的那一方（employee）"
+  },
+  "family": [
+    { "pos": "v.", "w": "employ", "p": "/ɪmˈplɔɪ/", "m": "雇用；使用" },
+    { "pos": "n.", "w": "employer", "p": "/ɪmˈplɔɪə(r)/", "m": "雇主" },
+    { "pos": "n.", "w": "employment", "p": "/ɪmˈplɔɪmənt/", "m": "就业；雇用" },
+    { "pos": "adj.", "w": "unemployed", "p": "/ˌʌnɪmˈplɔɪd/", "m": "失业的" },
+    { "pos": "v.", "w": "imply", "p": "/ɪmˈplaɪ/", "m": "暗示（折在里面）" },
+    { "pos": "adj.", "w": "complicated", "p": "/ˈkɒmplɪkeɪtɪd/", "m": "复杂的（缠在一起）"
+    }
+  ],
+  "scene": {
+    "main": "面包店后场的货架前，一个系围裙的年轻店员正把新出炉的面包一筐筐换上架，另一只手把空筐摞起来；柜台那头有人在结账，他抬头应了一声又低头干活；墙上挂着他的工牌和排班表——这间店每天开得起来，靠的是他把手伸进去",
+    "sub": "implicare＝卷进去：他被卷进这门生意里",
+    "template": "employee",
+    "labels": ["这间店靠他把手伸进去"]
+  },
+  "collocations": [
+    { "pattern": "a full-time employee", "meaning": "全职员工" },
+    { "pattern": "employee benefits", "meaning": "员工福利" },
+    { "pattern": "hire an employee", "meaning": "雇用一名员工" },
+    { "pattern": "employee training", "meaning": "员工培训" },
+    { "pattern": "a former employee", "meaning": "前员工"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company has more than five hundred {{w}}s.",
+      "cn": "这家公司有五百多名员工。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} receives two weeks of training.",
+      "cn": "每位员工都接受两周培训。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is a former {{w}} of this bank.",
+      "cn": "她曾是这家银行的员工。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The firm offers good {{w}} benefits.",
+      "cn": "公司提供良好的员工福利。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "employee 与 employer",
+      "text": "employee 是被雇的人（-ee＝被……者），employer 是雇主（-er＝做……者）。一个字母之差，方向完全相反。",
+      "wrong": "My employer pays me; I am his employer.",
+      "right": "My employer pays me; I am his employee."
+    },
+    {
+      "tip": "结尾读 /iː/",
+      "text": "employee 结尾的 -ee 读长音 /iː/，重音在最后一个音节。别读成 /ɪmˈplɔɪe/。",
+      "wrong": "读作 /ɪmˈplɔɪe/",
+      "right": "读作 /ɪmˈplɔɪiː/"
+    },
+    {
+      "tip": "employee 与 staff",
+      "text": "employee 是「一个人」（可数，可加 a、two）；staff 是「全体人员」（集合名词）。说「一名员工」用 an employee。",
+      "wrong": "He is a staff of the shop.",
+      "right": "He is an employee of the shop. / He is a member of staff."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["employee", "雇员（个体，被雇方）", "a new employee"],
+      ["employer", "雇主（出钱那一方）", "a fair employer"],
+      ["staff", "全体员工（集合）", "the hotel staff"],
+      ["worker", "工人（干活的人，较泛）", "factory workers"],
+      ["colleague", "同事（同层级）", "my colleague"],
+      ["boss", "上司（口语）", "my boss"]
+    ],
+    "chant": "被雇的人 employee，出钱的人 employer，全体员工 staff，干活的人 worker，同层同事 colleague，口语上司 boss。"
+  },
+  "fills": [
+    { "sentence": "The firm hired twenty new ___s.", "answer": "employee", "hint": "雇员（复数）" },
+    { "sentence": "Her ___ gave her a pay rise.", "answer": "employer", "hint": "辨析：雇主（出钱方）" },
+    { "sentence": "He is an ___ of the hotel.", "answer": "employee", "hint": "一名员工" },
+    { "sentence": "All ___ receive free lunch.", "answer": "staff", "hint": "辨析：全体员工用 staff" },
+    { "sentence": "She discussed it with a ___.", "answer": "colleague", "hint": "辨析：同事用 colleague" }
+  ],
+  "review": [
+    "复述面包店后场换架、摞空筐的那个店员",
+    "记住 implicare＝卷进去，employee 是被卷进来的那一方",
+    "分清 employee（-ee 被）与 employer（-er 做）",
+    "记牢结尾读 /iː/"
+  ],
+  "writeSample": "At the shelves in the back of a bakery a young employee in an apron swaps trays of freshly baked bread onto the rack while stacking the empty ones with his other hand; someone at the counter is paying, and he answers over his shoulder before bending back to work, with his badge and shift sheet hanging on the wall."
+}

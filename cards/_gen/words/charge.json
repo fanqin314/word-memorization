@@ -1,0 +1,117 @@
+{
+  "word": "charge",
+  "ipaUK": "tʃɑːdʒ",
+  "ipaUS": "tʃɑːrdʒ",
+  "pos": "v. / n.",
+  "gloss": "收费、索价 | 充电 | 指控、控告 | 负责、掌管（in charge of）| 费用",
+  "skin": {
+    "name": "扫一下，账就记上了",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F3E6", "paper2": "#E1D6BD",
+      "accent": "#A55F34", "accentSoft": "#F2DCC8",
+      "c2": "#3E6469", "c2Soft": "#D8E4E5",
+      "c3": "#8A7F3C", "c3Soft": "#EDE8CC",
+      "ink": "#211B14", "deep": "#2B2117"
+    }
+  },
+  "root": {
+    "stem": "拉丁 carrus（车）→ carricare（往车上装）→ 古法语 chargier＝装载",
+    "origin": "carrus 是「四轮车」，car（汽车）、carry（搬运）、cargo（货物）都从这一根上下来。carricare 是「往车上装东西」——装满了车就走，所以 carga 变成「负担」，再变成「要你担的那笔账」。这个词后来长出四条分支，其实都是同一个动作：装到你车上的是费用（charge you 10 yuan），装进电池的是电（charge the phone），装到你头上的是罪名（charge sb with murder），装到你肩上的是责任（in charge of）。四条都别觉得是「一词多义」，它们就是「装」。",
+    "sense": "装车 → 装上的负担 → 要你出的一笔钱（收费）→ 装进电池（充电）→ 装到你头上的罪名（指控）→ 装到你肩上的职责（主管）"
+  },
+  "family": [
+    { "pos": "v.", "w": "carry", "p": "/ˈkæri/", "m": "搬运（用车带走）" },
+    { "pos": "n.", "w": "cargo", "p": "/ˈkɑːɡəʊ/", "m": "货物（装船装的）" },
+    { "pos": "n.", "w": "car", "p": "/kɑː(r)/", "m": "汽车（车）" },
+    { "pos": "n.", "w": "charge", "p": "/tʃɑːdʒ/", "m": "费用；指控" },
+    { "pos": "adj.", "w": "charged", "p": "/tʃɑːdʒd/", "m": "带电的；被控的" },
+    { "pos": "n.", "w": "charger", "p": "/ˈtʃɑːdʒə(r)/", "m": "充电器"
+    }
+  ],
+  "scene": {
+    "main": "街边一排共享单车旁，男子一手扶着车把、另一手把手机举到车锁上方，屏幕亮着，正对着锁上的码；旁边女子也停车等着，手里捏着手机；远处路口的灯已经变绿——扫这一下，账就记到他头上了",
+    "sub": "carricare＝往车上装：装上的就是你要担的",
+    "template": "charge",
+    "labels": ["扫一下，账就记上了"]
+  },
+  "collocations": [
+    { "pattern": "in charge of", "meaning": "负责、掌管" },
+    { "pattern": "free of charge", "meaning": "免费" },
+    { "pattern": "charge sb with", "meaning": "指控某人（犯某事）" },
+    { "pattern": "charge a fee", "meaning": "收费" },
+    { "pattern": "charge the phone", "meaning": "给手机充电"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The museum is free of {{w}} on Sundays.",
+      "cn": "博物馆周日免费。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is in {{w}} of the whole project.",
+      "cn": "她负责整个项目。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}}d with stealing the money.",
+      "cn": "他被控偷了那笔钱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}} ten yuan for delivery.",
+      "cn": "他们收取十元配送费。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in charge of 才是「负责」",
+      "text": "负责某事是 be in charge of sth；charge 单独作动词是「收费、指控、充电」，不表示「负责」。",
+      "wrong": "She charges the project.",
+      "right": "She is in charge of the project."
+    },
+    {
+      "tip": "charge sb with 后接罪名",
+      "text": "指控用 charge sb with + 罪名/动名词，不用 charge sb of。",
+      "wrong": "They charged him of theft.",
+      "right": "They charged him with theft."
+    },
+    {
+      "tip": "free of charge 不加 the",
+      "text": "固定说法是 free of charge，不加冠词，也不说 free of charges。",
+      "wrong": "The ticket is free of the charge.",
+      "right": "The ticket is free of charge."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["charge", "收费；指控；充电；掌管", "charge a fee"],
+      ["cost", "花费（主语是物）", "it costs 20 yuan"],
+      ["pay", "付钱（主语是人）", "I paid 20 yuan"],
+      ["fee", "（服务）费用", "a service fee"],
+      ["accuse", "指责（accuse sb of）", "accuse him of lying"],
+      ["blame", "怪罪（blame sb for）", "blame me for it"]
+    ],
+    "chant": "收费指控 charge，物花钱 cost，人付钱 pay，服务费 fee，指责 accuse of，怪罪 blame for。"
+  },
+  "fills": [
+    { "sentence": "The repair is free of ___.", "answer": "charge", "hint": "免费" },
+    { "sentence": "He is in ___ of the sales team.", "answer": "charge", "hint": "in charge of 负责" },
+    { "sentence": "They ___ed him with fraud.", "answer": "charge", "hint": "指控某人" },
+    { "sentence": "The room ___s 300 yuan a night.", "answer": "costs", "hint": "辨析：物花钱用 cost" },
+    { "sentence": "Don't ___ me for your mistake.", "answer": "blame", "hint": "辨析：怪罪用 blame" }
+  ],
+  "review": [
+    "复述街边举手机扫车锁码的那个人",
+    "记住 carricare＝往车上装，四条词义都是「装」",
+    "分清 in charge of（负责）与 charge sb with（指控）",
+    "记牢 free of charge 不加冠词"
+  ],
+  "writeSample": "Beside a row of shared bicycles a man steadies the handlebar with one hand and holds his phone over the lock with the other, the screen lit and facing the code; a woman nearby has also stopped and waits with her phone in hand, while the light at the crossing beyond has turned green."
+}

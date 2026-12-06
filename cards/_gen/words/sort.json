@@ -1,0 +1,116 @@
+{
+  "word": "sort",
+  "ipaUK": "sɔːt",
+  "ipaUS": "sɔːrt",
+  "pos": "n. / v.",
+  "gloss": "种类、某一类 | 分类、整理（把混在一起的分开）",
+  "skin": {
+    "name": "一堆果子分成三堆",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 112,
+    "palette": {
+      "paper": "#FAF4E6", "paper2": "#E8DBBE",
+      "accent": "#B05B33", "accentSoft": "#F3DCC9",
+      "c2": "#40676B", "c2Soft": "#D8E5E5",
+      "c3": "#8A8138", "c3Soft": "#EDE9CB",
+      "ink": "#221B14", "deep": "#2C2016"
+    }
+  },
+  "root": {
+    "stem": "拉丁 sors（抽签、命运）→ 分到哪一堆，是签决定的",
+    "origin": "sors 是罗马人抽的签：一把签扔在坛子里，摇出来一支，你就归到那一堆去。所以这个词从一开始就带着「分堆」的动作——不是按什么规则分，而是「归到哪一类」。类比英语里的 sortition（抽签选官），那条线一直没断。由 sors 生出的 assortment 是「杂七杂八各来一点」，consort 是「结成同伙」（同一堆人），resort 是「去投奔的地方」（最后的去处）。而作动词的 sort，就是把混在一起的东西按类归堆。",
+    "sense": "抽签分堆 → 归到哪一类（种类）→ 把混的分开（分类、整理）→ sort out＝理清、解决"
+  },
+  "family": [
+    { "pos": "v.", "w": "assort", "p": "/əˈsɔːt/", "m": "把……分类；相配" },
+    { "pos": "n.", "w": "assortment", "p": "/əˈsɔːtmənt/", "m": "各式各样的一堆" },
+    { "pos": "v.", "w": "consort", "p": "/kənˈsɔːt/", "m": "结交、混在一起" },
+    { "pos": "n.", "w": "resort", "p": "/rɪˈzɔːt/", "m": "度假地；最后的办法" },
+    { "pos": "n.", "w": "sorting", "p": "/ˈsɔːtɪŋ/", "m": "分拣、整理" },
+    { "pos": "adj.", "w": "sorted", "p": "/ˈsɔːtɪd/", "m": "分好类的；已解决的" }
+  ],
+  "scene": {
+    "main": "市集的长桌上摊着一大堆刚摘的果子，两个女人一左一右站着：左边的把红的往一只筐里放，右边的把青的拣到另一只筐里，两手来回不停；中间还留着一小堆没分完的——先分成堆，才好卖、才好说价",
+    "sub": "sors＝抽签分堆：归到哪一堆，就是哪一类",
+    "template": "sort",
+    "labels": ["先分成堆，才好卖"]
+  },
+  "collocations": [
+    { "pattern": "this sort of", "meaning": "这一类、这种" },
+    { "pattern": "all sorts of", "meaning": "各种各样的" },
+    { "pattern": "sort out", "meaning": "理清、解决" },
+    { "pattern": "sort by", "meaning": "按……分类" },
+    { "pattern": "a sort of", "meaning": "一种（说不准的）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "I don't like this {{w}} of music.",
+      "cn": "我不喜欢这种音乐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We need to {{w}} the letters by date.",
+      "cn": "我们得按日期把这些信件分一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All {{w}}s of people came to the fair.",
+      "cn": "各种各样的人都来赶集。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Don't worry; I'll {{w}} it out tomorrow.",
+      "cn": "别担心，我明天把这事处理好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "this sort of + 复数也行",
+      "text": "this sort of thing 对，this sort of things 也常见，但更稳的是 these sorts of things。别写 this sort of a thing。",
+      "wrong": "this sort of a book",
+      "right": "this sort of book / a book of this sort"
+    },
+    {
+      "tip": "sort out 是「解决」",
+      "text": "sort out 除了「挑出来」，更常是「把乱的事理清楚、解决掉」。别只理解成物理分类。",
+      "wrong": "I sorted out the problem by throwing it away.（语义别扭）",
+      "right": "We sorted out the problem after a long talk."
+    },
+    {
+      "tip": "kind 与 sort",
+      "text": "两者常可换，kind 更中性、更正式；sort 略口语，且有时带「不太确定」的语气（a sort of…）。书面写作优先 kind。",
+      "wrong": "A sort of factors caused this.",
+      "right": "A kind of factor caused this. / Several kinds of factors caused this."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["sort", "种类（口语）；分类", "this sort of thing"],
+      ["kind", "种类（更中性）", "a kind of fish"],
+      ["type", "类型（有明确特征）", "blood type"],
+      ["category", "类别（正式划分）", "a product category"],
+      ["class", "等级、纲（有层级）", "a class of drugs"],
+      ["variety", "品种；多样", "a variety of apples"]
+    ],
+    "chant": "口语种类 sort，中性种类 kind，特征类型 type，正式归类 category，等级 class，品种 variety。"
+  },
+  "fills": [
+    { "sentence": "I've never seen this ___ of flower.", "answer": "sort", "hint": "this sort of 这一类" },
+    { "sentence": "Please ___ the papers by date.", "answer": "sort", "hint": "动词：分类" },
+    { "sentence": "She ___ed out the problem quickly.", "answer": "sort", "hint": "sort out 解决" },
+    { "sentence": "What ___ of car do you drive?", "answer": "kind", "hint": "辨析：更中性的种类" },
+    { "sentence": "The shop sells a ___ of teas.", "answer": "variety", "hint": "辨析：品种多、多样" }
+  ],
+  "review": [
+    "复述市集长桌上把红果青果分进两只筐的画面",
+    "记住 sors＝抽签分堆，归到哪堆就是哪类",
+    "分清 sort / kind / type / category",
+    "记牢 sort out＝理清、解决"
+  ],
+  "writeSample": "A long market table is heaped with freshly picked fruit, and two women stand at either end: the one on the left drops the red ones into a basket while the other picks the green ones into a second basket, both hands moving without pause, and a small unsorted pile still sits in the middle."
+}

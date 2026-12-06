@@ -1,0 +1,117 @@
+{
+  "word": "writer",
+  "ipaUK": "ˈraɪtə",
+  "ipaUS": "ˈraɪtər",
+  "pos": "n.",
+  "gloss": "作家、作者（写东西的人） | 撰写者（文件、报告）",
+  "skin": {
+    "name": "纸团堆在桌角",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F9F3E5", "paper2": "#E5D8BC",
+      "accent": "#A65A38", "accentSoft": "#F2DBC9",
+      "c2": "#3E6569", "c2Soft": "#D8E5E5",
+      "c3": "#8A7F3E", "c3Soft": "#EDE8CC",
+      "ink": "#221A14", "deep": "#2C2117"
+    }
+  },
+  "root": {
+    "stem": "古英语 writan（刻、划）→ 在木头上划出痕 → 写字 → 写东西的人",
+    "origin": "writan 一开始不是「写」，而是「划」——用尖东西在木片、石头上刻出一道痕。北欧人记账、记事就是往木条上刻，刻出来那道痕就是最原始的「字」。所以 write 的骨架是「留下痕迹」，而 writer 就是「刻字的人」。有意思的是这个词跟德语 ritzen（划、割）同源，比拉丁那条 line（写）的线更土、更硬。今天 writer 的范围很宽：小说家、撰稿人、文件的起草者，都是「把东西刻下来的人」。",
+    "sense": "划刻 → 留下痕迹 → 写字（write）→ 写东西的人（writer）→ 各类撰写者"
+  },
+  "family": [
+    { "pos": "v.", "w": "write", "p": "/raɪt/", "m": "写（过去式 wrote，过去分词 written）" },
+    { "pos": "n.", "w": "writing", "p": "/ˈraɪtɪŋ/", "m": "写作；文字" },
+    { "pos": "n.", "w": "writings", "p": "/ˈraɪtɪŋz/", "m": "著作、作品集" },
+    { "pos": "n.", "w": "typewriter", "p": "/ˈtaɪpraɪtə(r)/", "m": "打字机" },
+    { "pos": "n.", "w": "authorship", "p": "/ˈɔːθəʃɪp/", "m": "作者身份、著作归属" },
+    { "pos": "adj.", "w": "written", "p": "/ˈrɪtn/", "m": "书面的；写下的"
+    }
+  ],
+  "scene": {
+    "main": "书桌前，女子一手撑着下巴、一手捏着笔在摊开的本子上写，肩膀微微塌下去；桌上散着几个揉皱的纸团，旁边摞着几本书、一只马克杯和一支笔筒，台灯从右侧照下来，窗外的湖和树只是一片安静的蓝——写废的都比留下的多",
+    "sub": "writan＝划刻：留下痕迹的人",
+    "template": "writer",
+    "labels": ["写废的，比留下的多"]
+  },
+  "collocations": [
+    { "pattern": "a famous writer", "meaning": "著名作家" },
+    { "pattern": "a travel writer", "meaning": "旅行文学作家" },
+    { "pattern": "the writer of the report", "meaning": "报告的撰写人" },
+    { "pattern": "a writer's block", "meaning": "写作卡壳" },
+    { "pattern": "a ghost writer", "meaning": "代笔人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She became a {{w}} after years of teaching.",
+      "cn": "教了几年书之后，她成了作家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the report is an unknown engineer.",
+      "cn": "这份报告的撰写人是一位不知名的工程师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will sign books this afternoon.",
+      "cn": "这位作家今天下午将签名售书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many young {{w}}s struggle to earn a living.",
+      "cn": "许多年轻作家难以靠写作谋生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "writer 与 author",
+      "text": "writer 强调「写」这个职业或动作（记者、撰稿人、小说家都能叫）；author 强调「作品出自他手」，也用于非文字（author of the plan）。",
+      "wrong": "the author of this newspaper column（若指撰稿人）",
+      "right": "the writer of this column / the author of the novel"
+    },
+    {
+      "tip": "写东西的动词不规则",
+      "text": "write - wrote - written。别说 He writed a letter。",
+      "wrong": "He writed a letter.",
+      "right": "He wrote a letter. / The letter was written by him."
+    },
+    {
+      "tip": "writer 不只是「小说家」",
+      "text": "writer 范围很宽，报告起草人、词作者、专栏撰稿人都叫 writer。中文「作家」偏文学，英文 writer 不必。",
+      "wrong": "He is a writer of the insurance contract.（别扭）",
+      "right": "He drafted the insurance contract. / He is the writer of the report."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["writer", "写东西的人（宽）", "a travel writer"],
+      ["author", "作者（作品出自其手）", "the author of the novel"],
+      ["novelist", "小说家（专写长篇）", "a young novelist"],
+      ["journalist", "记者（跑新闻）", "a sports journalist"],
+      ["reporter", "报道者（采写）", "a TV reporter"],
+      ["editor", "编辑（改稿的人）", "the chief editor"]
+    ],
+    "chant": "写字的人 writer，作品作者 author，写小说的 novelist，跑新闻 journalist，采写的 reporter，改稿的 editor。"
+  },
+  "fills": [
+    { "sentence": "She is a well-known ___ of children's books.", "answer": "writer", "hint": "作家" },
+    { "sentence": "The ___ of the letter never signed it.", "answer": "writer", "hint": "写信的人" },
+    { "sentence": "He ___ three novels in five years.", "answer": "wrote", "hint": "write 的过去式" },
+    { "sentence": "The ___ of the novel died young.", "answer": "author", "hint": "辨析：作品作者用 author" },
+    { "sentence": "She works as a ___ for a daily paper.", "answer": "journalist", "hint": "辨析：跑新闻的记者" }
+  ],
+  "review": [
+    "复述书桌前撑腮写作、桌角堆着纸团的那一幕",
+    "记住 writan＝划刻，writer 是「留下痕迹的人」",
+    "记住 write - wrote - written",
+    "分清 writer（宽）与 author（作品归属）"
+  ],
+  "writeSample": "At a desk a woman writes in an open notebook with a pen in one hand while resting her chin on the other, her shoulders sloping slightly; crumpled balls of paper lie scattered around, with books stacked nearby, a mug and a pen holder, a lamp shining from the right, and the lake and trees outside the window a quiet blue."
+}

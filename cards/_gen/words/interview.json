@@ -1,0 +1,117 @@
+{
+  "word": "interview",
+  "ipaUK": "ˈɪntəvjuː",
+  "ipaUS": "ˈɪntərvjuː",
+  "pos": "n. / v.",
+  "gloss": "面试（招人时当面看） | 采访、访谈 | 动词：面试、采访",
+  "skin": {
+    "name": "两个人隔桌互相看",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F3E8", "paper2": "#DFD9C4",
+      "accent": "#3A5C6B", "accentSoft": "#D6E2E7",
+      "c2": "#A0733C", "c2Soft": "#EFE0C9",
+      "c3": "#78824B", "c3Soft": "#E5E9D3",
+      "ink": "#1C2023", "deep": "#222C31"
+    }
+  },
+  "root": {
+    "stem": "法语 entrevoir（互相看见）← inter-（之间）+ voir（看）→ 面对面看一次",
+    "origin": "voir 是法语的「看」，view（视野）、review（再看一遍）、preview（先看）、vision（看见的东西）、supervise（从上往下看）都是这一根。中间加 inter-（在两者之间），entrevoir 就是「你看见我、我看见你」。19 世纪这个词被报纸拿去用，指记者和当事人面对面谈一次，后来公司招人也这么办——所以 interview 的本义是「当面见一面」，重点不在「问问题」，而在「两个人互相看」。这也解释了为什么面试的第一印象那么重：这个动作本来就是「看」。",
+    "sense": "两者之间 + 看 → 当面见一次 → 记者对人（采访）→ 招人对人（面试）→ 那场会面本身（名词）"
+  },
+  "family": [
+    { "pos": "n.", "w": "view", "p": "/vjuː/", "m": "视野、看法" },
+    { "pos": "n.", "w": "review", "p": "/rɪˈvjuː/", "m": "回顾；评论（再看一遍）" },
+    { "pos": "n.", "w": "preview", "p": "/ˈpriːvjuː/", "m": "预展、预告" },
+    { "pos": "n.", "w": "vision", "p": "/ˈvɪʒn/", "m": "视力；远见" },
+    { "pos": "v.", "w": "supervise", "p": "/ˈsuːpəvaɪz/", "m": "监督（从上面看）" },
+    { "pos": "n.", "w": "interviewer", "p": "/ˈɪntəvjuːə(r)/", "m": "面试官、采访者"
+    }
+  ],
+  "scene": {
+    "main": "办公室里一张桌子两边各坐一人：这边的人穿深色外套，手里捏着一份摊开的简历，笔尖停在纸上；对面的人坐得略直，两手交叠在膝上，正抬眼看过来；桌上还有一只水杯和一台合着的电脑——两个人在互相看，谁也没先低头",
+    "sub": "inter-（之间）+ voir（看）：面对面看一次",
+    "template": "interview",
+    "labels": ["两个人在互相看"]
+  },
+  "collocations": [
+    { "pattern": "a job interview", "meaning": "求职面试" },
+    { "pattern": "have an interview", "meaning": "参加面试" },
+    { "pattern": "interview sb for a job", "meaning": "面试某人（招某职）" },
+    { "pattern": "an exclusive interview", "meaning": "独家采访" },
+    { "pattern": "a telephone interview", "meaning": "电话面试"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a job {{w}} at nine tomorrow.",
+      "cn": "她明天九点有一场求职面试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The manager {{w}}ed six people for the post.",
+      "cn": "经理为这个职位面试了六个人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He gave an {{w}} to a local newspaper.",
+      "cn": "他接受了当地一家报纸的采访。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Try not to be nervous during the {{w}}.",
+      "cn": "面试时尽量别紧张。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "interview 与 interviewer",
+      "text": "interview 是「那场会面」，interviewer 是「面试官/采访者」，interviewee 是「被面试/被采访的人」。三个词别混。",
+      "wrong": "The interview asked me three questions.",
+      "right": "The interviewer asked me three questions."
+    },
+    {
+      "tip": "「参加面试」用 have / attend",
+      "text": "求职者参加面试是 have an interview 或 go for an interview；公司面试某人用 interview sb。",
+      "wrong": "I interviewed the company yesterday.",
+      "right": "I had an interview with the company yesterday."
+    },
+    {
+      "tip": "介词：for 与 with",
+      "text": "「为某职位面试」用 for（interview sb for a post）；「和某人面谈」用 with。",
+      "wrong": "an interview of the job",
+      "right": "an interview for the job / an interview with the manager"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["interview", "面试；采访（当面见）", "a job interview"],
+      ["interviewee", "被面试/被采访的人", "the nervous interviewee"],
+      ["conversation", "交谈（双向日常）", "a short conversation"],
+      ["meeting", "会议（有议题）", "a team meeting"],
+      ["survey", "调查（问卷）", "a market survey"],
+      ["questionnaire", "问卷（那张表）", "fill in a questionnaire"]
+    ],
+    "chant": "当面见 interview，被见的人 interviewee，日常交谈 conversation，开会议 meeting，做调查 survey，填问卷 questionnaire。"
+  },
+  "fills": [
+    { "sentence": "She has a job ___ on Friday.", "answer": "interview", "hint": "求职面试" },
+    { "sentence": "They ___ed ten people for the post.", "answer": "interview", "hint": "动词：面试" },
+    { "sentence": "The ___ asked about his experience.", "answer": "interviewer", "hint": "辨析：面试官（做这事的人）" },
+    { "sentence": "We held a short ___ before lunch.", "answer": "meeting", "hint": "辨析：有议题的会议" },
+    { "sentence": "Please fill in this ___.", "answer": "questionnaire", "hint": "辨析：问卷那张表" }
+  ],
+  "review": [
+    "复述办公室里隔桌互相看的两个人",
+    "记住 inter-（之间）+ voir（看），重点是「见一面」",
+    "分清 interview / interviewer / interviewee",
+    "记牢 interview sb for a post 与 have an interview"
+  ],
+  "writeSample": "In an office two people sit on either side of a desk: the one here wears a dark jacket and holds an open CV with a pen resting on the page, while the one opposite sits a little straighter with both hands folded in his lap and lifts his eyes; a glass of water and a closed laptop sit between them."
+}

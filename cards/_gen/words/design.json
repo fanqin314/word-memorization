@@ -1,0 +1,116 @@
+{
+  "word": "design",
+  "ipaUK": "dɪˈzaɪn",
+  "ipaUS": "dɪˈzaɪn",
+  "pos": "n. / v.",
+  "gloss": "设计、图样（做之前先画出来） | 设计（动词） | 意图、用意",
+  "skin": {
+    "name": "先在纸上标出来",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 102,
+    "palette": {
+      "paper": "#FAF4E6", "paper2": "#E6DCC4",
+      "accent": "#A45A62", "accentSoft": "#F0DBDE",
+      "c2": "#3F6670", "c2Soft": "#D8E4E7",
+      "c3": "#8C7E3E", "c3Soft": "#EDE8CE",
+      "ink": "#211B1A", "deep": "#2B201F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 de-（出来）+ signare（做标记）→ designare＝把要做的标出来",
+    "origin": "signare 是「打记号」——sign（记号）、signal（信号）、signature（签名）、significant（有含义的）都是同一根。前面加 de-（出来），designare 就是「把心里那样东西标到外面来」：先在纸上画一道线、标一个点，东西还没做，形已经出来了。所以 design 的本义不是「好看」，而是「先标出来」——设计师做的事，是在动手之前就把东西在纸面上走一遍。另一条支流指向「意图」：这件事是「标好的」，那就是有意为之，by design 就是「故意」。",
+    "sense": "标出来 → 先画好的那张图（图样）→ 做这件事（设计）→ 事先标好的用意（意图）→ by design＝故意"
+  },
+  "family": [
+    { "pos": "n.", "w": "sign", "p": "/saɪn/", "m": "记号、标志；签名" },
+    { "pos": "n.", "w": "signal", "p": "/ˈsɪɡnəl/", "m": "信号" },
+    { "pos": "n.", "w": "signature", "p": "/ˈsɪɡnətʃə(r)/", "m": "签名" },
+    { "pos": "v.", "w": "designate", "p": "/ˈdezɪɡneɪt/", "m": "指定、命名" },
+    { "pos": "adj.", "w": "significant", "p": "/sɪɡˈnɪfɪkənt/", "m": "重要的；有含义的" },
+    { "pos": "v.", "w": "assign", "p": "/əˈsaɪn/", "m": "分配、指派" }
+  ],
+  "scene": {
+    "main": "裁缝台铺着一大张牛皮纸，女子一手按着软尺，另一手拿铅笔在纸上勾出一条弧线，纸上已经画满了领口、袖窿和虚线标记；旁边摊着一块布料、几枚别针和一把剪刀，角落里立着半件还没缝合的样衣——布还没剪，形已经在纸上了",
+    "sub": "de-（出来）+ signare（标记）：把心里的样子标出来",
+    "template": "design",
+    "labels": ["布还没剪，形先出来"]
+  },
+  "collocations": [
+    { "pattern": "by design", "meaning": "故意地" },
+    { "pattern": "design for", "meaning": "为……而设计" },
+    { "pattern": "a design for a poster", "meaning": "一张海报的设计" },
+    { "pattern": "interior design", "meaning": "室内设计" },
+    { "pattern": "be designed to do", "meaning": "旨在做某事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The course is {{w}}ed to help beginners.",
+      "cn": "这门课是为帮助初学者而设计的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The mistake was not an accident; it was by {{w}}.",
+      "cn": "这个错误不是意外，而是故意的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She studies fashion {{w}} in Milan.",
+      "cn": "她在米兰学时装设计。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The building's {{w}} won several prizes.",
+      "cn": "这座建筑的设计得了几项奖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be designed to do",
+      "text": "表示「旨在、用来做」用 be designed to do sth，不用 be designed for doing（口语可，书面别）。",
+      "wrong": "The tool is designed for opening cans.",
+      "right": "The tool is designed to open cans."
+    },
+    {
+      "tip": "by design 与 on purpose",
+      "text": "by design＝故意地，等于 on purpose 或 deliberately；反过来 by accident＝偶然。别把 by design 理解成「按设计」。",
+      "wrong": "He broke it by design.（若想表达「按图纸」）",
+      "right": "He broke it on purpose. / It was made by design."
+    },
+    {
+      "tip": "design 与 devise",
+      "text": "design 偏「外形、方案」上的设计；devise 偏「想出一套办法、计划」。设计一栋楼用 design，想出一个计策用 devise。",
+      "wrong": "They devised a beautiful garden.",
+      "right": "They designed a beautiful garden. / They devised a plan."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["design", "设计（先画出来）", "design a poster"],
+      ["devise", "想出（办法、方案）", "devise a strategy"],
+      ["plan", "计划（安排步骤）", "plan a trip"],
+      ["scheme", "方案（有时带贬义）", "a clever scheme"],
+      ["pattern", "图样、模式", "a knitting pattern"],
+      ["layout", "版面布局", "page layout"]
+    ],
+    "chant": "画出来 design，想出来 devise，安排步骤 plan，一套方案 scheme，图样 pattern，版面 layout。"
+  },
+  "fills": [
+    { "sentence": "The app is ___ed to save time.", "answer": "design", "hint": "be designed to 旨在" },
+    { "sentence": "It was no accident; it was by ___.", "answer": "design", "hint": "by design 故意地" },
+    { "sentence": "He ___ed a new kind of wheelchair.", "answer": "design", "hint": "动词过去式：设计" },
+    { "sentence": "They ___ed a way to cut costs.", "answer": "devise", "hint": "辨析：想出办法用 devise" },
+    { "sentence": "She studies interior ___ at college.", "answer": "design", "hint": "室内设计" }
+  ],
+  "review": [
+    "复述裁缝台上画满领口和袖窿的牛皮纸",
+    "记住 de-（出来）+ signare（标记），设计＝先标出来",
+    "分清 design（外形方案）与 devise（想出办法）",
+    "记牢 by design＝故意"
+  ],
+  "writeSample": "A large sheet of brown paper covers the tailoring table, and a woman holds a tape measure down with one hand while drawing an arc with a pencil, the sheet already marked with necklines, armholes and dashed lines; cloth, pins and scissors lie beside it, and a half-sewn sample stands in the corner."
+}

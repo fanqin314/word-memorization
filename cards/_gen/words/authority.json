@@ -1,0 +1,115 @@
+{
+  "word": "authority",
+  "ipaUK": "ɔːˈθɒrəti",
+  "ipaUS": "əˈθɔːrəti",
+  "pos": "n.",
+  "gloss": "权力、职权（管得住人的那种） | 权威（懂行、说话算数的人或机构） | 当局（the authorities）",
+  "skin": {
+    "name": "他一抬手，全场都停",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F7F3E7", "paper2": "#E0D9C2",
+      "accent": "#3A5560", "accentSoft": "#D6E1E4",
+      "c2": "#A4713A", "c2Soft": "#EFE0C9",
+      "c3": "#78824A", "c3Soft": "#E5E9D2",
+      "ink": "#1C2022", "deep": "#232C30"
+    }
+  },
+  "root": {
+    "stem": "拉丁 auctor（创始者、担保人）← augere（使增长）→ auctoritas＝让人长起来的力量",
+    "origin": "augere 是「使增长」——augment（增大）、auction（往上加价）都在这一根上。由它生出的 auctor，是「让某样东西长出来的人」：一本书的 auctor 是作者，一段关系的 auctor 是担保人。auctoritas 就是从这个人身上长出来的那股力量——不是职位给的，是他一开口，事情就往前长。所以 authority 有两副面孔：一副是「权力」（管得住、压得下），一副是「权威」（说得对、站得住）。后者才是词根的真意：能让人信、能让人跟着做。",
+    "sense": "使增长 → 使之生长的那个人 → 他身上那股力量（威信）→ 管得住人的职权 → 说话算数的机构（当局）"
+  },
+  "family": [
+    { "pos": "n.", "w": "author", "p": "/ˈɔːθə(r)/", "m": "作者（让书长出来的人）" },
+    { "pos": "v.", "w": "authorize", "p": "/ˈɔːθəraɪz/", "m": "授权、批准" },
+    { "pos": "adj.", "w": "authoritative", "p": "/ɔːˈθɒrətətɪv/", "m": "权威的、可信的" },
+    { "pos": "v.", "w": "augment", "p": "/ɔːɡˈment/", "m": "增加、增大" },
+    { "pos": "n.", "w": "auction", "p": "/ˈɔːkʃn/", "m": "拍卖（一路加价）" },
+    { "pos": "n.", "w": "authorization", "p": "/ˌɔːθəraɪˈzeɪʃn/", "m": "授权、批准" }
+  ],
+  "scene": {
+    "main": "工地上，钢筋和脚手架之间站着戴白色安全帽的男人，他抬起一只手臂，掌心朝前；周围几个工人立刻停下手里的活，抱着材料抬头看他；另一侧的塔吊吊臂停在半空——一个人抬手，一整片场地就安静下来",
+    "sub": "augere＝使增长：他的分量让人跟着动",
+    "template": "authority",
+    "labels": ["一个人抬手，一片场地安静"]
+  },
+  "collocations": [
+    { "pattern": "local authorities", "meaning": "地方当局" },
+    { "pattern": "have the authority to", "meaning": "有权做某事" },
+    { "pattern": "an authority on", "meaning": "……方面的权威" },
+    { "pattern": "in authority", "meaning": "掌权的、负责的" },
+    { "pattern": "under the authority of", "meaning": "在……的管辖下" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Only the manager has the {{w}} to sign the contract.",
+      "cn": "只有经理有权签这份合同。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is a leading {{w}} on ancient Chinese pottery.",
+      "cn": "她是中国古代陶器方面的权威。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The local {{w}}ies closed the old bridge.",
+      "cn": "当地政府封闭了那座旧桥。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The report comes from an {{w}}ative source.",
+      "cn": "这份报告来自一个权威来源。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「有权做」是 have the authority to do",
+      "text": "固定搭配 have the authority to do sth，或 be authorized to do sth。不说 have authority of doing。",
+      "wrong": "He has the authority of hiring staff.",
+      "right": "He has the authority to hire staff."
+    },
+    {
+      "tip": "「某方面的权威」用 on",
+      "text": "an authority on + 学科/领域，不用 in 或 of。这是四级常考点。",
+      "wrong": "an authority in Chinese history",
+      "right": "an authority on Chinese history"
+    },
+    {
+      "tip": "authority 可数与不可数",
+      "text": "指「权力」不可数（have authority）；指「权威人士」「当局」可数（an authority, the authorities）。别写 the authority 表示「政府」。",
+      "wrong": "The authority has warned us.",
+      "right": "The authorities have warned us."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["authority", "职权；权威（站得住的那股劲）", "an authority on law"],
+      ["power", "力量、权力（能压下去）", "the power to veto"],
+      ["right", "权利（该得的）", "the right to vote"],
+      ["control", "控制（抓在手里）", "take control of"],
+      ["influence", "影响力（能改变别人）", "a strong influence"],
+      ["expert", "专家（懂行的人）", "a computer expert"]
+    ],
+    "chant": "站得住的权威 authority，压得下的力量 power，该得的权利 right，抓在手里的控制 control，改变别人的影响 influence，懂行的人 expert。"
+  },
+  "fills": [
+    { "sentence": "Only the director has the ___ to decide.", "answer": "authority", "hint": "职权（have the authority to）" },
+    { "sentence": "He is an ___ on ancient coins.", "answer": "authority", "hint": "an authority on 某方面权威" },
+    { "sentence": "The local ___ies have promised to help.", "answer": "authority", "hint": "the authorities 当局" },
+    { "sentence": "The manager ___ed the payment last week.", "answer": "authorize", "hint": "辨析：动词授权" },
+    { "sentence": "She has a strong ___ over the team.", "answer": "influence", "hint": "辨析：影响力用 influence" }
+  ],
+  "review": [
+    "复述工地上抬手的白帽子与停下的塔吊",
+    "记住 augere＝使增长，authority 是「让人跟着动」的那股劲",
+    "记牢 an authority on 与 have the authority to",
+    "分清 the authorities（当局）要复数"
+  ],
+  "writeSample": "On a building site among steel bars and scaffolding stands a man in a white hard hat with one arm raised and palm facing forward; several workers stop at once and look up at him holding their materials, and the crane arm on the other side halts in mid-air."
+}

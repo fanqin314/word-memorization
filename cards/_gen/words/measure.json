@@ -1,0 +1,117 @@
+{
+  "word": "measure",
+  "ipaUK": "ˈmeʒə",
+  "ipaUS": "ˈmeʒər",
+  "pos": "v. / n.",
+  "gloss": "测量、量（拿尺子比出数） | 衡量、判定 | 措施、办法（take measures）| 尺度、程度（a measure of）",
+  "skin": {
+    "name": "一尺一尺对过去",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F9F3E4", "paper2": "#E4D9BE",
+      "accent": "#7B5A34", "accentSoft": "#EBDFCC",
+      "c2": "#3E6559", "c2Soft": "#D8E6E0",
+      "c3": "#41626F", "c3Soft": "#D8E4E8",
+      "ink": "#201C15", "deep": "#2A2319"
+    }
+  },
+  "root": {
+    "stem": "拉丁 mensura（量出来的尺）← metiri（测量）",
+    "origin": "metiri 是「拿一个标准去比」——不是随便估，而是手上有一把确定的尺，一段一段对过去。mensura 是这么比出来的结果，也就是「尺寸」；由它生出的 immense（不可量的，大到没边）、dimension（量出来的那几维）、meter/metre（量长度的那个单位），全在这条线上。所以 measure 的四种用法其实是同一个动作：量长度是 measure，衡量价值是 measure，措施是「量好了再出手的那一步」，而 a measure of 就是「量出来的那一点分寸」。",
+    "sense": "拿尺去比 → 量出数（测量）→ 衡量价值（判定）→ 量好之后的一步（措施）→ 量出来的那点（a measure of）"
+  },
+  "family": [
+    { "pos": "n.", "w": "measurement", "p": "/ˈmeʒəmənt/", "m": "测量；尺寸" },
+    { "pos": "adj.", "w": "measurable", "p": "/ˈmeʒərəbl/", "m": "可测量的" },
+    { "pos": "adj.", "w": "immense", "p": "/ɪˈmens/", "m": "巨大的（量不了的）" },
+    { "pos": "n.", "w": "dimension", "p": "/daɪˈmenʃn/", "m": "尺寸；维度" },
+    { "pos": "n.", "w": "meter", "p": "/ˈmiːtə(r)/", "m": "米；仪表" },
+    { "pos": "adj.", "w": "measured", "p": "/ˈmeʒəd/", "m": "经过斟酌的；量过的"
+    }
+  ],
+  "scene": {
+    "main": "木工台上摊着一块长木板，两个人各执卷尺的一端把它拉直：左边那人把尺头压在板端，右边那人俯身看刻度，指着一处；台边搁着铅笔、角尺和一张画了尺寸的纸——差一毫米，接上去就歪了",
+    "sub": "metiri＝拿一个标准去比",
+    "template": "measure",
+    "labels": ["差一毫米，接上去就歪"]
+  },
+  "collocations": [
+    { "pattern": "take measures", "meaning": "采取措施" },
+    { "pattern": "measure the length", "meaning": "测长度" },
+    { "pattern": "a measure of", "meaning": "一定程度的" },
+    { "pattern": "safety measures", "meaning": "安全措施" },
+    { "pattern": "in large measure", "meaning": "在很大程度上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The government took strong {{w}}s against pollution.",
+      "cn": "政府采取了有力措施治理污染。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} the width of the window?",
+      "cn": "你能量一下窗户的宽度吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her success is in large {{w}} due to luck.",
+      "cn": "她的成功在很大程度上归功于运气。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Money is not the only {{w}} of success.",
+      "cn": "金钱不是衡量成功的唯一尺度。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「采取措施」用 take measures",
+      "text": "固定搭配 take measures (to do sth)，measure 用复数。不用 make measures、do measures。",
+      "wrong": "They made measures to cut costs.",
+      "right": "They took measures to cut costs."
+    },
+    {
+      "tip": "measure 与 measurement",
+      "text": "measure 是「量这个动作」或「措施」；measurement 是「量出来的那个数、那组尺寸」。",
+      "wrong": "Please give me the measure of the room.",
+      "right": "Please give me the measurements of the room."
+    },
+    {
+      "tip": "measure 可数与不可数",
+      "text": "「措施」可数（measures）；「程度、分寸」不可数（a measure of 里 measure 用单数）；「尺寸」一般用复数 measurements。",
+      "wrong": "a measure of 里写 measures of success（想表达「一种尺度」）",
+      "right": "a measure of success / several measures"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["measure", "量；措施；尺度", "take measures"],
+      ["measurement", "量出的尺寸", "take measurements"],
+      ["weigh", "称重（用秤）", "weigh the parcel"],
+      ["assess", "评估（判断好坏）", "assess the risk"],
+      ["step", "步骤（做的一步）", "the first step"],
+      ["standard", "标准（衡量的尺）", "a safety standard"]
+    ],
+    "chant": "量一量 measure，量出的数 measurement，用秤称 weigh，判好坏 assess，做的一步 step，衡量的尺 standard。"
+  },
+  "fills": [
+    { "sentence": "They took ___ to protect the forest.", "answer": "measures", "hint": "采取措施（复数）" },
+    { "sentence": "Please ___ the table before we buy it.", "answer": "measure", "hint": "动词：量" },
+    { "sentence": "Give me the ___ of the room.", "answer": "measurements", "hint": "辨析：量出的尺寸" },
+    { "sentence": "The parcel ___s two kilos.", "answer": "weighs", "hint": "辨析：用秤称重" },
+    { "sentence": "We must ___ the risks first.", "answer": "assess", "hint": "辨析：评估用 assess" }
+  ],
+  "review": [
+    "复述木工台上两人各拉卷尺一端的那块长板",
+    "记住 metiri＝拿标准去比，四个义项都是「量」",
+    "分清 measure（动作/措施）与 measurement（尺寸）",
+    "记牢 take measures 用复数"
+  ],
+  "writeSample": "A long plank lies across a carpentry bench while two people each hold one end of a tape measure and pull it straight: the one on the left presses the hook against the plank's end, the other bends to read the scale and points at a mark, with a pencil, a square and a sheet of dimensions set at the edge."
+}

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>design · 设计、图样（做之前先画出来） | 设计（动词） | 意图、用意</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   design —— 由 _gen/build.js 生成（theme: skin:先在纸上标出来）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：先在纸上标出来 —— hero:paper / font:rounded / motif:grid */
+:root{
+  --paper:#FAF4E6;
+  --paper-2:#E6DCC4;
+  --cb-accent:#A45A62;
+  --cb-accent-soft:#F0DBDE;
+  --cb-2:#3F6670;
+  --cb-2-soft:#D8E4E7;
+  --cb-3:#8C7E3E;
+  --cb-3-soft:#EDE8CE;
+  --ink:#211B1A;
+  --deep:#2B201F;
+  --cb-deep:#2B201F;
+  --font-display:"Trebuchet MS",Verdana,"Segoe UI",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:102px;
+  --word-size-sm:49px;
+  --hero-bg:radial-gradient(58% 76% at 0% 100%,rgba(164,90,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(164,90,98,0.06) 0%,transparent 72%),#FAF4E6;
+  --hero-ink:#211B1A;
+  --hero-word:#211B1A;
+  --word-shadow:#A45A62;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#A45A62;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#211B1A;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:800;letter-spacing:-.02em;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(33,27,26,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(33,27,26,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kdesRise .86s cubic-bezier(.22,1,.36,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--cb-accent);}
+.word-anim .l2{animation-delay:0.11s;color:var(--hero-word);}
+.word-anim .l3{animation-delay:0.18s;color:var(--cb-3);}
+.word-anim .l4{animation-delay:0.25s;color:var(--hero-word);}
+.word-anim .l5{animation-delay:0.32s;color:var(--cb-accent);}
+.word-anim .l6{animation-delay:0.39s;color:var(--hero-word);}
+.word-anim .l7{animation-delay:0.46s;color:var(--cb-3);}
+.word-anim .l8{animation-delay:0.53s;color:var(--hero-word);}
+.word-anim .l9{animation-delay:0.60s;color:var(--cb-accent);}
+.word-anim .l10{animation-delay:0.67s;color:var(--hero-word);}
+.word-anim .l11{animation-delay:0.74s;color:var(--cb-3);}
+.word-anim .l12{animation-delay:0.81s;color:var(--hero-word);}
+.word-anim .l13{animation-delay:0.88s;color:var(--cb-accent);}
+.word-anim .l14{animation-delay:0.95s;color:var(--hero-word);}
+@keyframes kdesRise{0%{opacity:0;transform:translateY(16px);}68%{opacity:1;transform:translateY(-2px);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="design">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--arch" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M118 200V92q0-48 48-48h568q48 0 48 48v108"/>
+        <path class="kit-line dim" d="M138 200V96q0-30 30-30h564q30 0 30 30v104"/>
+        <g class="kit-line"><path d="M118 200h24"/><path d="M758 200h24"/></g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="design"><span class="letter l1">d</span><span class="letter l2">e</span><span class="letter l3">s</span><span class="letter l4">i</span><span class="letter l5">g</span><span class="letter l6">n</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /dɪˈzaɪn/ &nbsp;·&nbsp; 美 /dɪˈzaɪn/</div>
+        <div class="pos-anim">n. / v.</div>
+      </div>
+      <div class="spell-hint">design &nbsp; 设计、图样（做之前先画出来） | 设计（动词） | 意图、用意</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">拉丁 de-（出来）+ signare（做标记）→ designare＝把要做的标出来</span>（signare 是「打记号」——sign（记号）、signal（信号）、signature（签名）、significant（有含义的）都是同一根。前面加 de-（出来），designare 就是「把心里那样东西标到外面来」：先在纸上画一道线、标一个点，东西还没做，形已经出来了。所以 design 的本义不是「好看」，而是「先标出来」——设计师做的事，是在动手之前就把东西在纸面上走一遍。另一条支流指向「意图」：这件事是「标好的」，那就是有意为之，by design 就是「故意」。）&nbsp;→&nbsp; "标出来 → 先画好的那张图（图样）→ 做这件事（设计）→ 事先标好的用意（意图）→ by design＝故意" → <b>设计、图样（做之前先画出来） | 设计（动词） | 意图、用意</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">n.</div><div class="w">sign</div><div class="p">/saɪn/</div><div class="m">记号、标志；签名</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">signal</div><div class="p">/ˈsɪɡnəl/</div><div class="m">信号</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">signature</div><div class="p">/ˈsɪɡnətʃə(r)/</div><div class="m">签名</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">designate</div><div class="p">/ˈdezɪɡneɪt/</div><div class="m">指定、命名</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">significant</div><div class="p">/sɪɡˈnɪfɪkənt/</div><div class="m">重要的；有含义的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">assign</div><div class="p">/əˈsaɪn/</div><div class="m">分配、指派</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">design</span> = 裁缝台铺着一大张牛皮纸，女子一手按着软尺，另一手拿铅笔在纸上勾出一条弧线，纸上已经画满了领口、袖窿和虚线标记；旁边摊着一块布料、几枚别针和一把剪刀，角落里立着半件还没缝合的样衣——布还没剪，形已经在纸上了。</p>
+          <p class="ic-sub">de-（出来）+ signare（标记）：把心里的样子标出来</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/design.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">by design</div><div class="meaning">故意地</div></div>
+        <div class="collo"><div class="pattern">design for</div><div class="meaning">为……而设计</div></div>
+        <div class="collo"><div class="pattern">a design for a poster</div><div class="meaning">一张海报的设计</div></div>
+        <div class="collo"><div class="pattern">interior design</div><div class="meaning">室内设计</div></div>
+        <div class="collo"><div class="pattern">be designed to do</div><div class="meaning">旨在做某事</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">The course is <em class="hl">design</em>ed to help beginners.</p>
+          <p class="cn">这门课是为帮助初学者而设计的。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The mistake was not an accident; it was by <em class="hl">design</em>.</p>
+          <p class="cn">这个错误不是意外，而是故意的。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">She studies fashion <em class="hl">design</em> in Milan.</p>
+          <p class="cn">她在米兰学时装设计。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The building's <em class="hl">design</em> won several prizes.</p>
+          <p class="cn">这座建筑的设计得了几项奖。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">be designed to do</span>
+          表示「旨在、用来做」用 be designed to do sth，不用 be designed for doing（口语可，书面别）。<br>
+          <span class="wrong">The tool is designed for opening cans.</span> → <span class="right">The tool is designed to open cans.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">by design 与 on purpose</span>
+          by design＝故意地，等于 on purpose 或 deliberately；反过来 by accident＝偶然。别把 by design 理解成「按设计」。<br>
+          <span class="wrong">He broke it by design.（若想表达「按图纸」）</span> → <span class="right">He broke it on purpose. / It was made by design.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">design 与 devise</span>
+          design 偏「外形、方案」上的设计；devise 偏「想出一套办法、计划」。设计一栋楼用 design，想出一个计策用 devise。<br>
+          <span class="wrong">They devised a beautiful garden.</span> → <span class="right">They designed a beautiful garden. / They devised a plan.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>design</td><td>设计（先画出来）</td><td class="chant">design a poster</td></tr>
+          <tr><td>devise</td><td>想出（办法、方案）</td><td class="chant">devise a strategy</td></tr>
+          <tr><td>plan</td><td>计划（安排步骤）</td><td class="chant">plan a trip</td></tr>
+          <tr><td>scheme</td><td>方案（有时带贬义）</td><td class="chant">a clever scheme</td></tr>
+          <tr><td>pattern</td><td>图样、模式</td><td class="chant">a knitting pattern</td></tr>
+          <tr><td>layout</td><td>版面布局</td><td class="chant">page layout</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：画出来 design，想出来 devise，安排步骤 plan，一套方案 scheme，图样 pattern，版面 layout。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The app is <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">esign</span>ed to save time.</p>
+          <p class="fill-hint">提示：<b>be designed to 旨在</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">It was no accident; it was by <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">esign</span>.</p>
+          <p class="fill-hint">提示：<b>by design 故意地</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">esign</span>ed a new kind of wheelchair.</p>
+          <p class="fill-hint">提示：<b>动词过去式：设计</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">They <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">evise</span>ed a way to cut costs.</p>
+          <p class="fill-hint">提示：<b>辨析：想出办法用 devise</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She studies interior <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">esign</span> at college.</p>
+          <p class="fill-hint">提示：<b>室内设计</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>design</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="A large sheet of brown paper covers the tailoring table, and a woman holds a tape measure down with one hand while drawing an arc with a pencil, the sheet already marked with necklines, armholes and dashed lines; cloth, pins and scissors lie beside it, and a half-sewn sample stands in the corner."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述裁缝台上画满领口和袖窿的牛皮纸</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记住 de-（出来）+ signare（标记），设计＝先标出来</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>分清 design（外形方案）与 devise（想出办法）</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>记牢 by design＝故意</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

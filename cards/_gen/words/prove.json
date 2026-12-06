@@ -1,0 +1,117 @@
+{
+  "word": "prove",
+  "ipaUK": "pruːv",
+  "ipaUS": "pruːv",
+  "pos": "v.",
+  "gloss": "证明、证实（拿证据说清） | 结果是、证明是（prove (to be) + 形容词）",
+  "skin": {
+    "name": "土里挖出来的那一个",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grain",
+    "align": "center",
+    "wordSize": 102,
+    "palette": {
+      "paper": "#F9F3E4", "paper2": "#E5D8BC",
+      "accent": "#7A5B3A", "accentSoft": "#EADFCE",
+      "c2": "#3F6A5E", "c2Soft": "#D9E6E0",
+      "c3": "#8A7A3E", "c3Soft": "#EDE7CE",
+      "ink": "#211D16", "deep": "#2B231A"
+    }
+  },
+  "root": {
+    "stem": "拉丁 probare（检验、试出好坏）← probus（正直的、经得住验的）",
+    "origin": "probus 形容的是「过得了检验的东西」——一块好铁、一个诚实的人，都能拿出来试、试完还站得住。由它生出的 probare 是「试、验」，进而成了「证明」：不是嘴上保证，而是摆到台面上，让人试过之后不得不认。这条线在英语里铺得很长：probe（探针，伸进去试）、proof（证据，试出来的那份）、probable（试过之后看样子像）、probation（试用期）、approve（认可，往上头盖个验过的章）。所以证明的要害永远是「拿出来的那件东西」，不是「说的那句话」。",
+    "sense": "经得住验的 → 去验（试）→ 验完摆出来（证明）→ 结果验出来是（prove to be）→ proof＝证据"
+  },
+  "family": [
+    { "pos": "n.", "w": "proof", "p": "/pruːf/", "m": "证据；证明" },
+    { "pos": "v.", "w": "probe", "p": "/prəʊb/", "m": "探查、追问（伸进去试）" },
+    { "pos": "adj.", "w": "probable", "p": "/ˈprɒbəbl/", "m": "很可能的（试过觉得像）" },
+    { "pos": "n.", "w": "probation", "p": "/prəˈbeɪʃn/", "m": "试用期；缓刑" },
+    { "pos": "v.", "w": "approve", "p": "/əˈpruːv/", "m": "批准、认可" },
+    { "pos": "n.", "w": "approval", "p": "/əˈpruːvl/", "m": "批准、赞许"
+    }
+  ],
+  "scene": {
+    "main": "菜园松过的土上，一个小男孩踩出一只清晰的鞋印；父亲蹲在旁边，膝盖几乎着地，一只手撑在土面上，指尖正对着那只鞋印，抬眼看孩子；地上还散着几块挖出来的碎石和断瓦——找到了这一块，话就不用多说了",
+    "sub": "probus＝经得住验：摆出来，让人不得不认",
+    "template": "prove",
+    "labels": ["找到这一块，话就不用说"]
+  },
+  "collocations": [
+    { "pattern": "prove to be", "meaning": "证明是、结果是" },
+    { "pattern": "prove that", "meaning": "证明……（接从句）" },
+    { "pattern": "prove sb wrong", "meaning": "证明某人错了" },
+    { "pattern": "prove useful", "meaning": "证明有用" },
+    { "pattern": "burden of proof", "meaning": "举证责任"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The results {{w}} that the method works.",
+      "cn": "结果证明这个方法有效。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new tool {{w}}d to be far more useful than expected.",
+      "cn": "这个新工具结果比预想的要有用得多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} that you were at home that night?",
+      "cn": "你能证明那晚你在家吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is no {{w}} that he took the money.",
+      "cn": "没有证据表明他拿了那笔钱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "prove to be 后面接形容词",
+      "text": "「结果是……」用 prove (to be) + 形容词/名词，to be 可省。别写 prove as。",
+      "wrong": "The plan proved as a success.",
+      "right": "The plan proved (to be) a success."
+    },
+    {
+      "tip": "proof 是名词",
+      "text": "「证据」是名词 proof，不是 prove。a proof of… 或 there is no proof that…",
+      "wrong": "There is no prove that he did it.",
+      "right": "There is no proof that he did it."
+    },
+    {
+      "tip": "prove 不用进行时表「正在证明」",
+      "text": "prove 表结果时一般不用进行时。要强调过程用 show 或 demonstrate。",
+      "wrong": "The test is proving that he is right.",
+      "right": "The test proves that he is right. / The test is showing that…"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["prove", "证明（拿证据说清）", "prove his innocence"],
+      ["show", "显示（看得出）", "the data show a rise"],
+      ["demonstrate", "演示、论证（摆给人看）", "demonstrate the method"],
+      ["confirm", "确认（核实无误）", "confirm the booking"],
+      ["verify", "核实（查对一遍）", "verify the figures"],
+      ["indicate", "表明（留有余地）", "results indicate…"]
+    ],
+    "chant": "拿证据 prove，看得出 show，摆给人看 demonstrate，核实无误 confirm，查对一遍 verify，留余地 indicate。"
+  },
+  "fills": [
+    { "sentence": "The facts ___ that he was right.", "answer": "prove", "hint": "证明（接从句）" },
+    { "sentence": "The idea ___ed to be a great success.", "answer": "prove", "hint": "prove to be 结果是" },
+    { "sentence": "There is no ___ that she lied.", "answer": "proof", "hint": "辨析：名词证据" },
+    { "sentence": "Please ___ your booking by email.", "answer": "confirm", "hint": "辨析：确认用 confirm" },
+    { "sentence": "We need to ___ these numbers again.", "answer": "verify", "hint": "辨析：核实用 verify" }
+  ],
+  "review": [
+    "复述菜园土上那只鞋印与蹲着指它的父亲",
+    "记住 probus＝经得住验，prove 是把东西摆出来让人认",
+    "分清 prove（动词）与 proof（名词）",
+    "记牢 prove (to be) + 形容词"
+  ],
+  "writeSample": "On the loosened soil of a vegetable garden a small boy has left a clear footprint; his father crouches beside it with his knees nearly on the ground and one hand braced on the earth, fingertip pointing at the print as he looks up at the child, with broken tiles and stones dug out nearby."
+}

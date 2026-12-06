@@ -1,0 +1,117 @@
+{
+  "word": "statement",
+  "ipaUK": "ˈsteɪtmənt",
+  "ipaUS": "ˈsteɪtmənt",
+  "pos": "n.",
+  "gloss": "陈述、声明（正式说出来的话） | （银行）对账单 | 表达（一种态度）",
+  "skin": {
+    "name": "站起来说一句",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F8F3E7", "paper2": "#E0D8C1",
+      "accent": "#3B576A", "accentSoft": "#D7E1E7",
+      "c2": "#A0723D", "c2Soft": "#EFE0CA",
+      "c3": "#7C8449", "c3Soft": "#E5E9D3",
+      "ink": "#1C2024", "deep": "#222B31"
+    }
+  },
+  "root": {
+    "stem": "state（郑重陈述）+ -ment（这事的结果）← 拉丁 status（站立）",
+    "origin": "status 是「站着的状态」——站得住，就立得住。由它生出的 state 既指「国家」（立在那儿的一整个），也指「陈述」（把话立起来、摆明）。加上名词后缀 -ment，statement 就是「立起来的那句话」：不是随口一说，而是摆到台面上、可以被人引用、可以拿来对照的。所以新闻里的 statement 是官方口径，银行里的 statement 是账目摆给你看，法庭上的 statement 是可以当证据的。三处都在做同一件事：把话立住。",
+    "sense": "站立 → 立得住的状态（status）→ 把话立起来（state 陈述）→ 立住的那一句（statement）→ 对账单（账立在那儿）"
+  },
+  "family": [
+    { "pos": "n.", "w": "state", "p": "/steɪt/", "m": "状态；国家；陈述" },
+    { "pos": "n.", "w": "status", "p": "/ˈsteɪtəs/", "m": "地位、状态" },
+    { "pos": "n.", "w": "statue", "p": "/ˈstætʃuː/", "m": "雕像（立在那儿的）" },
+    { "pos": "adj.", "w": "static", "p": "/ˈstætɪk/", "m": "静止的" },
+    { "pos": "n.", "w": "estate", "p": "/ɪˈsteɪt/", "m": "地产、庄园" },
+    { "pos": "n.", "w": "statesman", "p": "/ˈsteɪtsmən/", "m": "政治家"
+    }
+  ],
+  "scene": {
+    "main": "会议室里一圈人围坐，靠里的一位把椅子往前挪了半步、上身立直，手里捏着一页纸却没有低头看；其他人或靠或坐，脸都朝向他，有人手里转着笔停了；茶几上一只杯子的水面还没平——这屋子里现在只有一个人在说",
+    "sub": "status＝站立：把话立起来，才立得住",
+    "template": "statement",
+    "labels": ["现在只有一个人在说"]
+  },
+  "collocations": [
+    { "pattern": "make a statement", "meaning": "发表声明" },
+    { "pattern": "a formal statement", "meaning": "正式声明" },
+    { "pattern": "bank statement", "meaning": "银行对账单" },
+    { "pattern": "a statement about", "meaning": "关于……的声明" },
+    { "pattern": "issue a statement", "meaning": "发布声明"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company issued a short {{w}} on Monday.",
+      "cn": "公司周一发布了一份简短声明。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} surprised everyone in the room.",
+      "cn": "他的陈述让屋里所有人都吃了一惊。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you send me last month's {{w}}?",
+      "cn": "你能把上个月的对账单发给我吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The police asked him to make a written {{w}}.",
+      "cn": "警方要求他做一份书面陈述。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "statement 与 state",
+      "text": "state 是动词（陈述）也是名词（状态、国家），statement 专指「那一句立住的话」。别说 He made a state about it。",
+      "wrong": "He made a state about it.",
+      "right": "He made a statement about it."
+    },
+    {
+      "tip": "「发表声明」用 make / issue",
+      "text": "固定搭配 make a statement 或 issue a statement，不用 say a statement、give a statement（口语 give 可，书面用前两个）。",
+      "wrong": "They said a statement yesterday.",
+      "right": "They issued a statement yesterday."
+    },
+    {
+      "tip": "statement 不等于 opinion",
+      "text": "statement 是「说出来的那句话」（可核对的），opinion 是「看法」（带主观）。写作文时别把个人观点标成 statement。",
+      "wrong": "In my statement, this film is boring.",
+      "right": "In my opinion, this film is boring."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["statement", "陈述、声明（立住的一句）", "issue a statement"],
+      ["state", "陈述（动词）；状态", "state the facts"],
+      ["announcement", "公告（通知大家）", "a public announcement"],
+      ["declaration", "宣言（正式宣告立场）", "a declaration of war"],
+      ["comment", "评论（随口一句）", "no comment"],
+      ["report", "报告（成篇的调查）", "a written report"]
+    ],
+    "chant": "立住的一句 statement，陈述 state，通知公告 announcement，宣言 declaration，随口评论 comment，成篇报告 report。"
+  },
+  "fills": [
+    { "sentence": "The firm issued a brief ___ on Monday.", "answer": "statement", "hint": "发表声明" },
+    { "sentence": "Please send me my bank ___.", "answer": "statement", "hint": "银行对账单" },
+    { "sentence": "He refused to make any ___ to the press.", "answer": "statement", "hint": "向媒体发表声明" },
+    { "sentence": "The judge asked him to ___ the facts.", "answer": "state", "hint": "辨析：动词陈述" },
+    { "sentence": "In my ___, the plan is too risky.", "answer": "opinion", "hint": "辨析：个人看法用 opinion" }
+  ],
+  "review": [
+    "复述会议室里挪前半步、捏着纸不看的那个发言者",
+    "记住 status＝站立，statement 是立起来的那句话",
+    "分清 statement（名词）与 state（动词）",
+    "记牢 issue / make a statement 与 bank statement"
+  ],
+  "writeSample": "A circle of people sit in a meeting room, and the one near the far end has moved his chair half a step forward and sits upright, a single sheet held in his hand without being read; the others lean or sit back with faces turned toward him, one stops spinning a pen, and the water in a cup on the table has not yet gone still."
+}

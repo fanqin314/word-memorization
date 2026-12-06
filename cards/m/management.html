@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>management · 管理、经营（把人财物安排好） | 管理层（做决定的那批人）</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   management —— 由 _gen/build.js 生成（theme: skin:手一挥，货就动起来）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：手一挥，货就动起来 —— hero:paper / font:sans / motif:grid */
+:root{
+  --paper:#F7F2E6;
+  --paper-2:#DED7C0;
+  --cb-accent:#3C5A64;
+  --cb-accent-soft:#D5E1E5;
+  --cb-2:#A0713C;
+  --cb-2-soft:#EFE0C9;
+  --cb-3:#75834B;
+  --cb-3-soft:#E4E9D2;
+  --ink:#1C2123;
+  --deep:#212C30;
+  --cb-deep:#212C30;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:84px;
+  --word-size-sm:40px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(60,90,100,0.07) 0 1px,transparent 1px 22px),#F7F2E6;
+  --hero-ink:#1C2123;
+  --hero-word:#1C2123;
+  --word-shadow:#3C5A64;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#3C5A64;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1C2123;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(28,33,35,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(28,33,35,0.055) 1px,transparent 1px);background-size:54px 54px;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kmanStamp .82s cubic-bezier(.3,1.2,.5,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--hero-word);}
+.word-anim .l2{animation-delay:0.08s;color:var(--cb-2);}
+.word-anim .l3{animation-delay:0.13s;color:var(--hero-word);}
+.word-anim .l4{animation-delay:0.18s;color:var(--cb-accent);}
+.word-anim .l5{animation-delay:0.22s;color:var(--hero-word);}
+.word-anim .l6{animation-delay:0.26s;color:var(--cb-2);}
+.word-anim .l7{animation-delay:0.31s;color:var(--hero-word);}
+.word-anim .l8{animation-delay:0.35s;color:var(--cb-accent);}
+.word-anim .l9{animation-delay:0.40s;color:var(--hero-word);}
+.word-anim .l10{animation-delay:0.44s;color:var(--cb-2);}
+.word-anim .l11{animation-delay:0.49s;color:var(--hero-word);}
+.word-anim .l12{animation-delay:0.54s;color:var(--cb-accent);}
+.word-anim .l13{animation-delay:0.58s;color:var(--hero-word);}
+.word-anim .l14{animation-delay:0.63s;color:var(--cb-2);}
+@keyframes kmanStamp{0%{opacity:0;transform:scale(1.45) translateY(-8px);}58%{opacity:1;transform:scale(.96) translateY(1px);}100%{opacity:1;transform:scale(1) translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="management">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--grid" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line dim">
+          <path d="M30 30h22M30 56h14M30 82h22M848 30h22M856 56h14M848 82h22"/>
+        </g>
+        <g class="kit-soft mid">
+          <circle cx="72" cy="30" r="2.4"/><circle cx="72" cy="56" r="2.4"/><circle cx="72" cy="82" r="2.4"/>
+          <circle cx="828" cy="30" r="2.4"/><circle cx="828" cy="56" r="2.4"/><circle cx="828" cy="82" r="2.4"/>
+        </g>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="management"><span class="letter l1">m</span><span class="letter l2">a</span><span class="letter l3">n</span><span class="letter l4">a</span><span class="letter l5">g</span><span class="letter l6">e</span><span class="letter l7">m</span><span class="letter l8">e</span><span class="letter l9">n</span><span class="letter l10">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈmænɪdʒmənt/ &nbsp;·&nbsp; 美 /ˈmænɪdʒmənt/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">management &nbsp; 管理、经营（把人财物安排好） | 管理层（做决定的那批人）</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">意大利 maneggiare（用手驾驭马）← 拉丁 manus（手）</span>（manus 是拉丁语的「手」，由它生出的 manual（手工的）、manuscript（手稿）、manipulate（用手摆弄）全在说「用手」。maneggiare 是意大利人训练战马的说法——手上有缰绳、身下有活物，你得同时握住方向和力道，这就是最早的「管理」。所以 management 的底色不是「发号施令」，而是「手上有一群活的东西要一起走」：马会乱、人会懒、货会错位，管理者做的是让它们朝一个方向动。）&nbsp;→&nbsp; "用手驾驭 → 掌控一群活的东西（管理）→ 把事安排着走 → 做这件事的那批人（管理层）" → <b>管理、经营（把人财物安排好） | 管理层（做决定的那批人）</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">manage</div><div class="p">/ˈmænɪdʒ/</div><div class="m">管理；设法做到</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">manager</div><div class="p">/ˈmænɪdʒə(r)/</div><div class="m">经理</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">managerial</div><div class="p">/ˌmænəˈdʒɪəriəl/</div><div class="m">管理的、经理的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">manual</div><div class="p">/ˈmænjuəl/</div><div class="m">手工的；手册</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">manuscript</div><div class="p">/ˈmænjuskrɪpt/</div><div class="m">手稿</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">manipulate</div><div class="p">/məˈnɪpjuleɪt/</div><div class="m">操控（用手摆弄）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">management</span> = 仓库里堆到半人高的纸箱排成几列，过道中间站着一个人，抬起一只手臂往左边一指；两个工人立刻弯腰搬起箱子转向那头，第三个人推着车跟上；货架上的标签一排排对齐，留出的通道刚好一辆车宽——有人把手一挥，这堆东西就都动起来了。</p>
+          <p class="ic-sub">manus（手）：一群活的东西，要一起走</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/management.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">time management</div><div class="meaning">时间管理</div></div>
+        <div class="collo"><div class="pattern">senior management</div><div class="meaning">高层管理层</div></div>
+        <div class="collo"><div class="pattern">management skills</div><div class="meaning">管理能力</div></div>
+        <div class="collo"><div class="pattern">under new management</div><div class="meaning">在新管理层之下（换了东家）</div></div>
+        <div class="collo"><div class="pattern">waste management</div><div class="meaning">废物处理</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Good <em class="hl">management</em> is the key to a small business.</p>
+          <p class="cn">良好的管理是小企业的关键。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The hotel is now under new <em class="hl">management</em>.</p>
+          <p class="cn">这家酒店现已换了管理方。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">She teaches a course on time <em class="hl">management</em>.</p>
+          <p class="cn">她教一门时间管理的课。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Senior <em class="hl">management</em> agreed to the plan at once.</p>
+          <p class="cn">高层管理立刻同意了这个计划。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">management 指人时可单可复</span>
+          作「管理层」时英式常配复数动词（The management are…），美式配单数（The management is…）。作文里用单数最稳。<br>
+          <span class="wrong">The management have changed its mind.（混用）</span> → <span class="right">The management has changed its mind.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">manage to do 是「设法做成」</span>
+          manage 不只「管理」，manage to do sth＝设法做成（往往有难度）。别把 manage 一律当「管理」。<br>
+          <span class="wrong">He managed the door open.</span> → <span class="right">He managed to open the door.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">management 不可数</span>
+          指「管理这件事」时不可数，不说 a management；要数「一种管理方式」才用 a style of management。<br>
+          <span class="wrong">They need a better management.</span> → <span class="right">They need better management.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>management</td><td>管理；管理层</td><td class="chant">time management</td></tr>
+          <tr><td>administration</td><td>行政管理（偏事务）</td><td class="chant">school administration</td></tr>
+          <tr><td>control</td><td>控制（抓在手里）</td><td class="chant">quality control</td></tr>
+          <tr><td>leadership</td><td>领导（带方向）</td><td class="chant">strong leadership</td></tr>
+          <tr><td>supervision</td><td>监督（看着别出错）</td><td class="chant">under supervision</td></tr>
+          <tr><td>operation</td><td>运营（机器、业务的运转）</td><td class="chant">daily operations</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：管理 management，行政事务 administration，抓控制 control，带方向 leadership，盯着 supervision，日常运转 operation。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Good <span class="first-letter">m</span><span class="blank" onclick="this.classList.toggle('revealed')">anagement</span> saves both time and money.</p>
+          <p class="fill-hint">提示：<b>管理（不可数）</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The firm is under new <span class="first-letter">m</span><span class="blank" onclick="this.classList.toggle('revealed')">anagement</span> now.</p>
+          <p class="fill-hint">提示：<b>under new management</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">She <span class="first-letter">m</span><span class="blank" onclick="this.classList.toggle('revealed')">anage</span>ed to finish the report on time.</p>
+          <p class="fill-hint">提示：<b>辨析：manage to do 设法做成</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Strong <span class="first-letter">l</span><span class="blank" onclick="this.classList.toggle('revealed')">eadership</span> turned the team around.</p>
+          <p class="fill-hint">提示：<b>辨析：领导力用 leadership</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The children worked under close <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">upervision</span>.</p>
+          <p class="fill-hint">提示：<b>辨析：监督用 supervision</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>management</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="In a warehouse cartons stacked half a person high are lined up in rows, and a figure stands in the aisle with one arm raised pointing to the left; two workers bend at once to lift boxes and turn that way while a third pushes a trolley after them, the shelf labels aligned and the passage left just wide enough for one cart."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述仓库里抬手一指、工人立刻转向的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记住 manus＝手，管理是「用手驾驭一群活物」</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>分清 management（管理）与 manage to do（设法做成）</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>记牢 under new management</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

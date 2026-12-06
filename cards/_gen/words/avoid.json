@@ -1,0 +1,117 @@
+{
+  "word": "avoid",
+  "ipaUK": "əˈvɔɪd",
+  "ipaUS": "əˈvɔɪd",
+  "pos": "v.",
+  "gloss": "避开、躲开（不碰上） | 避免（不让它发生） | 回避（不谈、不见）",
+  "skin": {
+    "name": "脚下那一步绕过去",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 102,
+    "palette": {
+      "paper": "#FAF4E7", "paper2": "#E6DAC0",
+      "accent": "#A5663A", "accentSoft": "#F2DECB",
+      "c2": "#3F686B", "c2Soft": "#D8E5E5",
+      "c3": "#8A8140", "c3Soft": "#EDE8CD",
+      "ink": "#221C15", "deep": "#2C2218"
+    }
+  },
+  "root": {
+    "stem": "古法语 esvuidier（把地方腾空）→ avoid＝把身前那块地方空出来",
+    "origin": "esvuidier 是「腾空」——把一间屋子清出来、把一条路让出来。它的芯子是 vuide（空的），也就是今天英语里的 void（空白、无效）。所以 avoid 的原画面很具体：你往前走，前面有东西，你把那块空间空出来，人绕过去。后来「空间上的让开」变成了「时间上的不让它发生」（avoid mistakes），再变成「关系上的躲开」（avoid him）。三层的动作是同一个：先腾出空间，再走。",
+    "sense": "腾空、让路 → 空间上绕开 → 时间上不让发生（避免）→ 关系上躲着（回避）→ unavoidable＝不可避免的"
+  },
+  "family": [
+    { "pos": "n.", "w": "avoidance", "p": "/əˈvɔɪdəns/", "m": "避免、回避" },
+    { "pos": "adj.", "w": "avoidable", "p": "/əˈvɔɪdəbl/", "m": "可以避免的" },
+    { "pos": "adj.", "w": "unavoidable", "p": "/ˌʌnəˈvɔɪdəbl/", "m": "不可避免的" },
+    { "pos": "adj.", "w": "void", "p": "/vɔɪd/", "m": "空的；无效的（词根本义）" },
+    { "pos": "v.", "w": "evade", "p": "/ɪˈveɪd/", "m": "逃避（躲责任、躲税）" },
+    { "pos": "v.", "w": "dodge", "p": "/dɒdʒ/", "m": "闪身躲开"
+    }
+  ],
+  "scene": {
+    "main": "客厅地板上散着几块彩色积木和一辆小玩具车，男孩低着头看手里的手机，脚已经迈出去了；他的支撑腿微微偏了一下，脚尖从积木边上绕过去，另一只脚还没有落——眼睛没离开屏幕，脚却知道该往哪儿走",
+    "sub": "esvuidier＝腾空：把身前那块地让出来",
+    "template": "avoid",
+    "labels": ["眼睛没抬，脚知道该往哪走"]
+  },
+  "collocations": [
+    { "pattern": "avoid doing sth", "meaning": "避免做某事（接动名词）" },
+    { "pattern": "avoid mistakes", "meaning": "避免错误" },
+    { "pattern": "avoid the traffic", "meaning": "避开交通高峰" },
+    { "pattern": "avoid eye contact", "meaning": "避开目光接触" },
+    { "pattern": "to avoid confusion", "meaning": "为避免混淆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Try to {{w}} making the same mistake twice.",
+      "cn": "尽量避免同一个错误犯两次。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We left early to {{w}} the rush hour.",
+      "cn": "我们早点走以避开高峰时段。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s talking about his family.",
+      "cn": "他回避谈论自己的家庭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "To {{w}} confusion, please write clearly.",
+      "cn": "为避免混淆，请写清楚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "avoid 后接 doing",
+      "text": "avoid 后面只能接名词或动名词，不接 to do。这是四级高频错点。",
+      "wrong": "He avoided to answer.",
+      "right": "He avoided answering."
+    },
+    {
+      "tip": "avoid 与 prevent",
+      "text": "avoid 是「自己躲开」，主语是被保护的那一方；prevent 是「拦住它，不让它发生」，常带宾语 + from doing。",
+      "wrong": "The rain avoided us from going out.",
+      "right": "The rain prevented us from going out. / We avoided going out."
+    },
+    {
+      "tip": "avoid 与 escape",
+      "text": "avoid 是主动绕开（还没碰上）；escape 是从已经缠住的东西里脱身（已经碰上）。",
+      "wrong": "He avoided from the burning house.",
+      "right": "He escaped from the burning house. / He avoided the crowded street."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["avoid", "主动绕开（未碰上）", "avoid the traffic"],
+      ["prevent", "拦住、不让发生", "prevent an accident"],
+      ["escape", "从里面脱身（已碰上）", "escape the fire"],
+      ["evade", "逃避（责任、税）", "evade taxes"],
+      ["dodge", "闪身躲（动作快）", "dodge the ball"],
+      ["ignore", "不理（看见了当没看见）", "ignore the warning"]
+    ],
+    "chant": "主动绕开 avoid，拦住不让 prevent，脱身 escape，逃避责任 evade，闪身躲 dodge，看见当没看见 ignore。"
+  },
+  "fills": [
+    { "sentence": "He ___ed answering the question.", "answer": "avoid", "hint": "接动名词" },
+    { "sentence": "We set off early to ___ the traffic.", "answer": "avoid", "hint": "避开高峰" },
+    { "sentence": "Careful driving can ___ accidents.", "answer": "prevent", "hint": "辨析：拦住不让发生" },
+    { "sentence": "They ___ed from the burning building.", "answer": "escape", "hint": "辨析：脱身用 escape" },
+    { "sentence": "The boxer ___ed the punch easily.", "answer": "dodge", "hint": "辨析：闪身躲用 dodge" }
+  ],
+  "review": [
+    "复述低头看手机、脚尖绕开积木的那个男孩",
+    "记住 esvuidier＝腾空，avoid 是先把那块地让出来",
+    "分清 avoid（绕开）与 prevent（拦住）",
+    "记牢 avoid 后面只能接 doing"
+  ],
+  "writeSample": "Coloured blocks and a small toy car are scattered across the living-room floor, and a boy walks along looking down at the phone in his hand; his standing leg shifts slightly and his toe swings around the edge of a block while the other foot has not yet landed."
+}

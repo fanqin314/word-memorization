@@ -1,0 +1,118 @@
+{
+  "word": "theory",
+  "ipaUK": "ˈθɪəri",
+  "ipaUS": "ˈθiːəri",
+  "pos": "n.",
+  "gloss": "理论、学说（成体系的一套解释） | 推测（未证实的想法） | in theory＝理论上",
+  "skin": {
+    "name": "先看，再讲出道理",
+    "hero": "dark",
+    "font": "serif",
+    "motif": "stars",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F1E4", "paper2": "#E3D9C4",
+      "accent": "#4A5D7A", "accentSoft": "#D8DEE9",
+      "c2": "#B98F4A", "c2Soft": "#EFE3CB",
+      "c3": "#7B8A93", "c3Soft": "#E2E7EA",
+      "ink": "#1B1E24", "deep": "#1B2130"
+    }
+  },
+  "root": {
+    "stem": "希腊 theorein（凝神观看）→ theoros＝去观礼的人 → 看出来的道理",
+    "origin": "theorein 不是随便看一眼，而是「凝神盯着看」——像观礼者站在场边，一场仪式从头看到尾。theoros 就是「去看的人」，希腊各城邦派去德尔斐看神谕、去看奥林匹亚赛会的人，都叫 theoros。这批人看回来要讲：看见了什么、为什么这样。于是「看」长成了「讲出所以然」，theory 就是那套讲法。它和 theatre（剧场，同源的「看的地方」）是一对亲兄弟——都是「看」。所以理论的本义从来不是「空想」，而是「看够了之后说出的那一套」。",
+    "sense": "凝神观看 → 看完讲出所以然（学说）→ 成体系的一套解释（理论）→ 还没验的推测 → theoretical＝理论上的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "theoretical", "p": "/ˌθɪəˈretɪkl/", "m": "理论上的；假设的" },
+    { "pos": "adv.", "w": "theoretically", "p": "/ˌθɪəˈretɪkli/", "m": "理论上" },
+    { "pos": "n.", "w": "theorem", "p": "/ˈθɪərəm/", "m": "定理（看出来的那条）" },
+    { "pos": "n.", "w": "theatre", "p": "/ˈθɪətə(r)/", "m": "剧场（看的地方，同源）" },
+    { "pos": "n.", "w": "theorist", "p": "/ˈθɪərɪst/", "m": "理论家" },
+    { "pos": "v.", "w": "theorize", "p": "/ˈθɪəraɪz/", "m": "作理论推测"
+    }
+  ],
+  "scene": {
+    "main": "深夜的书房里，一盏台灯照着一只架起来的望远镜，旁边摊着一本翻开的笔记和几支削过的铅笔；女孩一只手扶着目镜，另一只手在纸上记下两个数字，窗外是一整片星；她先看了很久，才开始写",
+    "sub": "theorein＝凝神观看：看够了，才说得出道理",
+    "template": "theory",
+    "labels": ["先看很久，才开始写"]
+  },
+  "collocations": [
+    { "pattern": "in theory", "meaning": "理论上（实际未必）" },
+    { "pattern": "theory of evolution", "meaning": "进化论" },
+    { "pattern": "put forward a theory", "meaning": "提出一种理论" },
+    { "pattern": "in theory but not in practice", "meaning": "理论上可行、实际不行" },
+    { "pattern": "a theory about", "meaning": "关于……的推测"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}}, the plan should work perfectly.",
+      "cn": "理论上，这个计划应该完全行得通。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put forward a new {{w}} about the stars.",
+      "cn": "他提出了一个关于星辰的新理论。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It sounds fine in {{w}}, but reality is different.",
+      "cn": "这在理论上听起来不错，但现实不一样。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists are still testing the {{w}}.",
+      "cn": "科学家们仍在检验这个理论。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in theory 与 in the theory",
+      "text": "固定短语是 in theory（不加冠词），意思是「理论上」。说「在这个理论里」才用 in this theory。",
+      "wrong": "In the theory, it works.",
+      "right": "In theory, it works."
+    },
+    {
+      "tip": "theory 不等于「想法」",
+      "text": "theory 是有体系的一套解释，不是随口一个想法。随口一个猜测用 idea 或 guess。",
+      "wrong": "I have a theory that I'm hungry.",
+      "right": "I have an idea: let's eat."
+    },
+    {
+      "tip": "复数 theories",
+      "text": "theory 复数是 theories（y 变 ies），不是 theorys。",
+      "wrong": "many theorys",
+      "right": "many theories"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["theory", "理论（成体系的解释）", "the theory of evolution"],
+      ["hypothesis", "假设（待验证的一条）", "test the hypothesis"],
+      ["idea", "想法（随口一个）", "a good idea"],
+      ["principle", "原理、原则", "the principle of gravity"],
+      ["law", "定律（已被反复验证）", "the law of gravity"],
+      ["practice", "实践（对着理论那一头）", "in practice"]
+    ],
+    "chant": "成体系的理论 theory，待验的一条 hypothesis，随口一个想法 idea，原理原则 principle，反复验过的定律 law，对着干的那头 practice。"
+  },
+  "fills": [
+    { "sentence": "In ___, everyone should pay the same.", "answer": "theory", "hint": "in theory 理论上" },
+    { "sentence": "Darwin's ___ changed biology for ever.", "answer": "theory", "hint": "学说" },
+    { "sentence": "They tested the ___ with a simple experiment.", "answer": "hypothesis", "hint": "辨析：待验证的假设" },
+    { "sentence": "Gravity follows a well-known ___.", "answer": "law", "hint": "辨析：已被反复验证的定律" },
+    { "sentence": "In ___ the plan failed completely.", "answer": "practice", "hint": "辨析：in practice 实际上"
+    }
+  ],
+  "review": [
+    "复述深夜书房里那台望远镜与摊开的笔记",
+    "记住 theorein＝凝神观看，理论是「看够了才说」",
+    "分清 theory / hypothesis / law",
+    "记牢 in theory 不加冠词"
+  ],
+  "writeSample": "Late at night in a study a desk lamp lights a telescope set up beside an open notebook and a few sharpened pencils; a girl holds one hand on the eyepiece and writes two figures on the page with the other, while a whole field of stars fills the window."
+}

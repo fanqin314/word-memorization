@@ -1,0 +1,115 @@
+{
+  "word": "compare",
+  "ipaUK": "kəmˈpeə",
+  "ipaUS": "kəmˈper",
+  "pos": "v.",
+  "gloss": "比较、对比（放在一起看差别） | 把……比作（compare to）",
+  "skin": {
+    "name": "两个包，拎起来看",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F9F2E4", "paper2": "#E5D7BA",
+      "accent": "#3F6467", "accentSoft": "#D8E5E4",
+      "c2": "#A8663A", "c2Soft": "#F2DDCA",
+      "c3": "#8A8440", "c3Soft": "#EDE9CE",
+      "ink": "#1F2018", "deep": "#232A22"
+    }
+  },
+  "root": {
+    "stem": "拉丁 com-（一起）+ par（相等）→ comparare＝把两个摆到一起看",
+    "origin": "par 是拉丁语的「相等」——pair（一对）、peer（同辈）、parity（对等）都从这儿来。前面加 com-（一起），comparare 就是「把两样东西并排放着，看它们是不是一样」。所以比较从来不是「看一个」，而是「先摆两个」：摆不平，才看得出高下。英语里 compare with 是并排看差别，compare to 是「说它像另一个」（把 A 比作 B），两条路都从「并排」出发，只是一个求异、一个求同。",
+    "sense": "并排摆好 → 看是否相等 → 比出差别（compare with）→ 说它像（compare to）→ comparison＝比较"
+  },
+  "family": [
+    { "pos": "n.", "w": "comparison", "p": "/kəmˈpærɪsn/", "m": "比较；比喻" },
+    { "pos": "adj.", "w": "comparable", "p": "/ˈkɒmpərəbl/", "m": "可比的、相当的" },
+    { "pos": "adj.", "w": "comparative", "p": "/kəmˈpærətɪv/", "m": "比较的；（语法）比较级" },
+    { "pos": "n.", "w": "peer", "p": "/pɪə(r)/", "m": "同辈、同龄人（par 线）" },
+    { "pos": "n.", "w": "pair", "p": "/peə(r)/", "m": "一对（两相等）" },
+    { "pos": "n.", "w": "parity", "p": "/ˈpærəti/", "m": "平等、对等" }
+  ],
+  "scene": {
+    "main": "房间里，女子把两个背包一左一右挂在两只手上，同时提起来掂了掂：左边那个深绿、肩带厚，右边那个浅褐、口袋多；她侧过脸，目光在两者之间来回挪了两次，眉头一点点拧起来——不比不知道，一比就难选",
+    "sub": "com-（一起）+ par（相等）：先摆两个，才看得出",
+    "template": "compare",
+    "labels": ["先摆两个，才看得出"]
+  },
+  "collocations": [
+    { "pattern": "compare A with B", "meaning": "把 A 与 B 作比较" },
+    { "pattern": "compare A to B", "meaning": "把 A 比作 B" },
+    { "pattern": "compared with", "meaning": "与……相比" },
+    { "pattern": "be compared to", "meaning": "被比作" },
+    { "pattern": "compare notes", "meaning": "交换意见" }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}d with last year, prices have risen by ten percent.",
+      "cn": "与去年相比，物价上涨了百分之十。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is unfair to {{w}} these two writers.",
+      "cn": "把这两位作家放在一起比较并不公平。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Life in the countryside is often {{w}}d to a slow river.",
+      "cn": "乡村生活常被比作一条缓慢的河。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let's {{w}} the prices before we decide.",
+      "cn": "我们先比比价格再决定。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "with 比差别，to 比相似",
+      "text": "compare with 是「并排看不同」，compare to 是「说它像另一个」。现代英语里 with 也能用于比喻，但考试按传统区分最稳。",
+      "wrong": "He compared her voice with a bell.（想表达「像铃铛」时）",
+      "right": "He compared her voice to a bell."
+    },
+    {
+      "tip": "compared with 是分词短语",
+      "text": "句首作状语时用 Compared with/to，不能再加 being，也不用 Comparing（那会变成「正在比较的人」）。",
+      "wrong": "Comparing with last year, sales are up.",
+      "right": "Compared with last year, sales are up."
+    },
+    {
+      "tip": "compare 后面不加 that 从句",
+      "text": "compare 是及物动词，接宾语，不能直接跟 that 从句说「比较出……」。要用 comparison，或写 comparing A with B, we find that…",
+      "wrong": "Compare that he is taller.",
+      "right": "Comparing the two, we find that he is taller."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["compare", "比较（并排看）", "compare A with B"],
+      ["contrast", "对比（突出差异）", "contrast A with B"],
+      ["differ", "不同（不及物）", "A differs from B"],
+      ["distinguish", "区分（分清两者）", "distinguish right from wrong"],
+      ["match", "相配、匹敌", "match the curtains"],
+      ["measure", "量（拿尺子比）", "measure the length"]
+    ],
+    "chant": "并排比较 compare，突出差异 contrast，本身不同 differ，分清两者 distinguish，配得上一对 match，量一量尺寸 measure。"
+  },
+  "fills": [
+    { "sentence": "___d with last year, sales have doubled.", "answer": "compare", "hint": "Compared with 与……相比" },
+    { "sentence": "Don't ___ your child to others.", "answer": "compare", "hint": "compare to 把……比作" },
+    { "sentence": "We ___ the two plans carefully.", "answer": "compared", "hint": "动词过去式：比较" },
+    { "sentence": "The two designs ___ greatly from each other.", "answer": "differ", "hint": "辨析：differ from 不同" },
+    { "sentence": "It is hard to ___ him from his brother.", "answer": "distinguish", "hint": "辨析：区分用 distinguish" }
+  ],
+  "review": [
+    "复述两只手各拎一个包、来回看的女子",
+    "记住 com-（一起）+ par（相等），比较是先摆两个",
+    "分清 compare with（异）与 compare to（同）",
+    "记牢句首用 Compared with"
+  ],
+  "writeSample": "In a room a woman holds a backpack on each hand at the same time and lifts them to weigh one against the other: the left one is dark green with thick straps, the right one light brown with more pockets; she turns her face and shifts her eyes twice between them, her brow slowly drawing tight."
+}

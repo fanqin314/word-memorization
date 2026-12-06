@@ -1,0 +1,116 @@
+{
+  "word": "claim",
+  "ipaUK": "kleɪm",
+  "ipaUS": "kleɪm",
+  "pos": "v. / n.",
+  "gloss": "声称、断言（还没证实的说法） | 索取、认领（应得的东西） | 主张、权利要求",
+  "skin": {
+    "name": "手一摊，话就出来了",
+    "hero": "paper",
+    "font": "condensed",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#F9F2E3", "paper2": "#E6D8BB",
+      "accent": "#A25B39", "accentSoft": "#F2DBC9",
+      "c2": "#3F6470", "c2Soft": "#D8E4E7",
+      "c3": "#8A8140", "c3Soft": "#EDE8CD",
+      "ink": "#221B14", "deep": "#2C2117"
+    }
+  },
+  "root": {
+    "stem": "拉丁 clamare（喊叫）→ clamor＝嚷出来 → claim 是「喊出来的一句话」",
+    "origin": "clamare 是「大声喊」，由它生出一整串：exclaim（喊出来）、proclaim（当众宣告）、acclaim（欢呼着称赞）、clamor（喧嚷）。claim 是同一个词根走了一条更安静的路——从「喊出来」变成「说出口的那一句」，尤其是「还没被证实的那一句」。这也正是它今天的要害：claim 说的是「他这么说」，不是「事实如此」。所以法庭上叫 claim（主张）、保险里叫 claim（索赔）、新闻里叫 claim（声称），三处都在做同一件事：先把话摆出来，等别人去验。",
+    "sense": "喊出来 → 说出口的主张（未经证实）→ 提出要求（索取、认领）→ 那一项权利（a claim）"
+  },
+  "family": [
+    { "pos": "v.", "w": "exclaim", "p": "/ɪkˈskleɪm/", "m": "惊叫、呼喊" },
+    { "pos": "v.", "w": "proclaim", "p": "/prəˈkleɪm/", "m": "宣告、声明" },
+    { "pos": "v.", "w": "acclaim", "p": "/əˈkleɪm/", "m": "称赞、欢呼" },
+    { "pos": "n.", "w": "clamor", "p": "/ˈklæmə(r)/", "m": "喧嚷、强烈要求" },
+    { "pos": "n.", "w": "claimant", "p": "/ˈkleɪmənt/", "m": "索赔人、申请人" },
+    { "pos": "v.", "w": "reclaim", "p": "/rɪˈkleɪm/", "m": "取回；开垦（把地要回来）" }
+  ],
+  "scene": {
+    "main": "湖边浅滩前，一个男孩张开双臂、手指朝着水面那边摊开，下巴抬着，正在说一件很肯定的事；旁边女孩坐在石头上，一手撑着膝，脸偏过来看着他，没有点头；再远处是水和对岸的坡——话已经说出口了，可还没被验过",
+    "sub": "clamare＝喊：先喊出来，等别人去验",
+    "template": "claim",
+    "labels": ["话说出口了，还没验过"]
+  },
+  "collocations": [
+    { "pattern": "claim that", "meaning": "声称……（接从句）" },
+    { "pattern": "claim responsibility for", "meaning": "声称对……负责" },
+    { "pattern": "make a claim", "meaning": "提出主张、索赔" },
+    { "pattern": "claim sth back", "meaning": "要回某物" },
+    { "pattern": "a claim for damages", "meaning": "损害赔偿请求"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s that he saw the whole thing.",
+      "cn": "他声称自己看见了全过程。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You can {{w}} the money back if the goods are faulty.",
+      "cn": "如果商品有缺陷，你可以把钱要回来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The company {{w}}s to use only natural materials.",
+      "cn": "该公司声称只使用天然材料。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "No one has {{w}}ed responsibility for the attack.",
+      "cn": "没有人声称对这起袭击负责。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "claim 不等于「事实」",
+      "text": "claim 是「有人说」，真假未定。转述时要保留这层距离，别把 claim 直接写成 fact。写作文时用 claim 表示「某方说法」，比 say 更客观。",
+      "wrong": "He claimed the truth and everyone believed it.",
+      "right": "He claimed to know the truth, but nobody was sure."
+    },
+    {
+      "tip": "claim to do / claim that",
+      "text": "两种结构都行：claim to have done（声称做过），或 claim that + 从句。不用 claim doing。",
+      "wrong": "He claims knowing the answer.",
+      "right": "He claims to know the answer. / He claims that he knows the answer."
+    },
+    {
+      "tip": "claim 与 clam",
+      "text": "claim 是「声称」，clam 是蛤蜊。拼写只差一个 i，考试别写反。",
+      "wrong": "He clam ed the prize.",
+      "right": "He claimed the prize."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["claim", "声称（未证实）；索取", "claim that…"],
+      ["state", "陈述（较中性）", "state the facts"],
+      ["declare", "宣布（正式、公开）", "declare war"],
+      ["assert", "断言（语气强）", "assert his innocence"],
+      ["demand", "要求（强硬）", "demand an answer"],
+      ["apply for", "申请（走程序）", "apply for a visa"]
+    ],
+    "chant": "未证实地说 claim，中性陈述 state，公开宣布 declare，强硬断言 assert，强硬要求 demand，走程序申请 apply for。"
+  },
+  "fills": [
+    { "sentence": "She ___s that the letter never arrived.", "answer": "claim", "hint": "声称（接从句）" },
+    { "sentence": "You may ___ the cost of the repair.", "answer": "claim", "hint": "索取、要回" },
+    { "sentence": "He ___ed to have finished the work.", "answer": "claim", "hint": "claim to have done" },
+    { "sentence": "The government ___d a state of emergency.", "answer": "declare", "hint": "辨析：正式宣布用 declare" },
+    { "sentence": "She ___ed for a place at the college.", "answer": "apply", "hint": "辨析：申请用 apply for" }
+  ],
+  "review": [
+    "复述湖边张手说话、旁边女孩没点头的那一幕",
+    "记住 clamare＝喊，claim 是「喊出来的一句话」",
+    "记住 claim 天生带「未证实」的距离",
+    "记牢 claim to do / claim that 两种结构"
+  ],
+  "writeSample": "At the shallow edge of a lake a boy throws both arms open with his fingers spread toward the water and his chin lifted, saying something very certain; beside him a girl sits on a stone with one hand braced on her knee, her face turned toward him without nodding, and the far shore lies beyond."
+}

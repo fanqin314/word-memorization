@@ -1,0 +1,116 @@
+{
+  "word": "democratic",
+  "ipaUK": "ˌdeməˈkrætɪk",
+  "ipaUS": "ˌdeməˈkrætɪk",
+  "pos": "adj.",
+  "gloss": "民主的、民主制的 | 有民主作风的（平等商量）",
+  "skin": {
+    "name": "手心里那张纸一样重",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F8F3E7", "paper2": "#E1D9C2",
+      "accent": "#3C5F73", "accentSoft": "#D7E3E9",
+      "c2": "#A5713D", "c2Soft": "#EFE0CA",
+      "c3": "#7B8449", "c3Soft": "#E5E9D3",
+      "ink": "#1C2126", "deep": "#222C33"
+    }
+  },
+  "root": {
+    "stem": "希腊 demos（人民）+ kratos（权力、强力）→ demokratia＝人民掌权",
+    "origin": "demos 是「一方水土上的人」——不是全体人类，而是「我们这批人」；kratos 是「压得住的力量」，不是抽象的权，而是能按下去的那种力。两个字合起来，雅典人说的 demokratia 就是「权力握在这批人手里」。这个词当年是带贬义的：柏拉图那批人觉得让普通人做主是件危险的事。同一条 demos 线上还有 demography（人口统计，demos + 写），epidemic（在人群之上蔓延）。所以 democratic 的重点不在「投票」，而在「权力在谁手上」。",
+    "sense": "人民 + 强力 → 权力在民（民主制）→ 按这个制度办的（民主的）→ 做事讲平等商量（有民主作风）"
+  },
+  "family": [
+    { "pos": "n.", "w": "democracy", "p": "/dɪˈmɒkrəsi/", "m": "民主、民主国家" },
+    { "pos": "n.", "w": "democrat", "p": "/ˈdeməkræt/", "m": "民主主义者；（美）民主党人" },
+    { "pos": "n.", "w": "demography", "p": "/dɪˈmɒɡrəfi/", "m": "人口统计学（demos + 写）" },
+    { "pos": "adj.", "w": "epidemic", "p": "/ˌepɪˈdemɪk/", "m": "流行病（在人群中蔓延）" },
+    { "pos": "n.", "w": "autocracy", "p": "/ɔːˈtɒkrəsi/", "m": "专制（一人掌权，反义）" },
+    { "pos": "n.", "w": "bureaucracy", "p": "/bjʊəˈrɒkrəsi/", "m": "官僚体制（办公桌掌权）" }
+  ],
+  "scene": {
+    "main": "社区活动室里，几张桌子拼在一起，一位工作人员坐在桌后，把一张对折的纸递到前面那个人手里；队伍松松地排着，有老人、有推婴儿车的年轻母亲，每个人接过纸时都低头看一眼；桌角立着一只封了口的箱子——这一列人，每人手里的分量都一样",
+    "sub": "demos（人民）+ kratos（权）：权力在人手里",
+    "template": "democratic",
+    "labels": ["每人手里分量一样"]
+  },
+  "collocations": [
+    { "pattern": "a democratic society", "meaning": "民主社会" },
+    { "pattern": "a democratic election", "meaning": "民主选举" },
+    { "pattern": "democratic rights", "meaning": "民主权利" },
+    { "pattern": "in a democratic way", "meaning": "以民主的方式" },
+    { "pattern": "democratic values", "meaning": "民主价值观"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The country held its first {{w}} election in 1994.",
+      "cn": "该国于一九九四年举行了第一次民主选举。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Decisions should be made in a {{w}} way.",
+      "cn": "决定应当以民主的方式做出。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Free speech is a basic {{w}} right.",
+      "cn": "言论自由是一项基本的民主权利。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The club is run on {{w}} lines.",
+      "cn": "这个俱乐部按民主的方式运作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "democratic 与 democrat",
+      "text": "democratic 是形容词，democrat 是人。别说 He is a democratic。",
+      "wrong": "He is a democratic.",
+      "right": "He is a democrat. / He has democratic views."
+    },
+    {
+      "tip": "「民主的」不指「民主国家的」",
+      "text": "a democratic country 是「实行民主制度的国家」，不是「属于民主阵营的国家」。写作文时别用它代替「自由国家」。",
+      "wrong": "The democratic world agreed at once.",
+      "right": "Democratic countries agreed at once."
+    },
+    {
+      "tip": "democracy 不可数/可数",
+      "text": "指制度时不可数（the idea of democracy），指一个国家时可数（a young democracy）。",
+      "wrong": "China is a democracy country.",
+      "right": "It is a young democracy. / They value democracy."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["democratic", "民主的（权力在民）", "a democratic election"],
+      ["democracy", "民主（制度）", "the spread of democracy"],
+      ["republic", "共和国（有选举元首）", "the Roman Republic"],
+      ["liberal", "自由主义的（重个人权利）", "liberal views"],
+      ["equal", "平等的（地位、分量一样）", "equal pay"],
+      ["fair", "公平的（不偏不倚）", "a fair decision"]
+    ],
+    "chant": "制度民主 democracy，形容词 democratic，共和国 republic，重个人权利 liberal，地位一样 equal，不偏不倚 fair。"
+  },
+  "fills": [
+    { "sentence": "They held a free and ___ election.", "answer": "democratic", "hint": "民主的（形容词）" },
+    { "sentence": "The school is run on ___ lines.", "answer": "democratic", "hint": "按民主方式" },
+    { "sentence": "He is a lifelong ___ of the party.", "answer": "democrat", "hint": "辨析：人是 democrat" },
+    { "sentence": "The town values ___ and open debate.", "answer": "democracy", "hint": "辨析：制度用 democracy" },
+    { "sentence": "Everyone gets ___ pay for the same job.", "answer": "equal", "hint": "辨析：分量一样用 equal" }
+  ],
+  "review": [
+    "复述活动室里每人都低头看手里那张纸的一列人",
+    "记住 demos（人民）+ kratos（权），重点是「权在谁手」",
+    "分清 democratic（形容词）与 democrat（人）",
+    "记牢 in a democratic way"
+  ],
+  "writeSample": "In a community room several tables are pushed together, and a staff member behind them hands a folded paper to the person at the front; the queue is loose, with an elderly man and a young mother pushing a pram, and each one glances down at the paper as they take it, while a sealed box stands at the corner of the table."
+}

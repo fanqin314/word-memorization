@@ -1,0 +1,117 @@
+{
+  "word": "shake",
+  "ipaUK": "ʃeɪk",
+  "ipaUS": "ʃeɪk",
+  "pos": "v. / n.",
+  "gloss": "摇、摇动（来回摆） | 发抖（抖动） | 动摇、使震动 | 握手（shake hands）",
+  "skin": {
+    "name": "摇到它匀为止",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "wave",
+    "align": "center",
+    "wordSize": 108,
+    "palette": {
+      "paper": "#FAF3E4", "paper2": "#E8DBBC",
+      "accent": "#A65E35", "accentSoft": "#F2DCC9",
+      "c2": "#3F686C", "c2Soft": "#D8E5E5",
+      "c3": "#8B8140", "c3Soft": "#EDE8CC",
+      "ink": "#221B13", "deep": "#2C2116"
+    }
+  },
+  "root": {
+    "stem": "古英语 sceacan（来回摆动）→ 一个很老的日耳曼词",
+    "origin": "sceacan 说的是一种动作：东西在原地一来一回地摆，绑不紧就晃。它的同族词在德语、荷兰语里都还在，意思也是「摇」。这个词几乎是随口就能用的动作词，所以它长出很多支：物体摇（shake the bottle）、人抖（shake with cold）、地动（the earth shook）、把事情搅动（shake up the system）、以及双手上下互握的那个动作（shake hands）。这几支都保留着「一来一回」的形——连握手都是上下两下。",
+    "sense": "来回摆动 → 摇匀、摇掉 → 人发抖（抖动）→ 动摇、震动 → 上下两下的握手"
+  },
+  "family": [
+    { "pos": "adj.", "w": "shaky", "p": "/ˈʃeɪki/", "m": "摇晃的；不牢靠的" },
+    { "pos": "n.", "w": "shaker", "p": "/ˈʃeɪkə(r)/", "m": "摇酒器、调味瓶" },
+    { "pos": "n.", "w": "shake-up", "p": "/ˈʃeɪk ʌp/", "m": "大改组、大调整" },
+    { "pos": "v.", "w": "shiver", "p": "/ˈʃɪvə(r)/", "m": "（冷或怕得）发抖" },
+    { "pos": "v.", "w": "tremble", "p": "/ˈtrembl/", "m": "（微微）颤抖" },
+    { "pos": "v.", "w": "quake", "p": "/kweɪk/", "m": "震动（地震那个 quake）"
+    }
+  ],
+  "scene": {
+    "main": "厨房台边，女子一手握住一只玻璃瓶的盖子、一手托着瓶底，正上下抖了几下：瓶里那层油和醋本来分着两层，一摇就浑成一体，还有些挂在瓶壁上往下淌；她手腕上的动作又快又短，眼睛盯着瓶里看有没有摇匀",
+    "sub": "sceacan＝来回摆：摇到它匀为止",
+    "template": "shake",
+    "labels": ["摇到它匀为止"]
+  },
+  "collocations": [
+    { "pattern": "shake hands", "meaning": "握手" },
+    { "pattern": "shake one's head", "meaning": "摇头" },
+    { "pattern": "shake with cold", "meaning": "冷得发抖" },
+    { "pattern": "shake off", "meaning": "抖掉；摆脱" },
+    { "pattern": "shake up", "meaning": "大幅改组"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}} hands before the meeting began.",
+      "cn": "会议开始前他们握了手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} her head and said nothing.",
+      "cn": "她摇了摇头，什么也没说。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The whole building {{w}} when the truck passed.",
+      "cn": "卡车经过时整栋楼都在震。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He could not {{w}} off the feeling of failure.",
+      "cn": "他摆脱不掉那种失败的感觉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shake hands 不加冠词",
+      "text": "「握手」是 shake hands（hands 用复数，不加 the 或 his）。要说「和某人握手」用 shake hands with sb。",
+      "wrong": "They shook the hands.",
+      "right": "They shook hands. / He shook hands with her."
+    },
+    {
+      "tip": "过去式 shook，过去分词 shaken",
+      "text": "shake - shook - shaken，不规则变化。别写成 shaked。",
+      "wrong": "He shaked the bottle.",
+      "right": "He shook the bottle."
+    },
+    {
+      "tip": "shake 与 shiver",
+      "text": "shake 是「摇」这个动作本身，也可指大幅度发抖；shiver 专指冷或怕引起的细抖；tremble 是轻微的颤（声音、手）。",
+      "wrong": "She was shaking in the cold wind.（可，但更常说 shivering）",
+      "right": "She was shivering in the cold wind."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["shake", "摇（来回摆）；抖", "shake the bottle"],
+      ["shiver", "（冷、怕得）发抖", "shiver with cold"],
+      ["tremble", "轻颤（声音、手）", "her voice trembled"],
+      ["quake", "剧烈震动（地震）", "the ground quaked"],
+      ["vibrate", "振动（高频）", "the phone vibrated"],
+      ["swing", "摆动（大幅、有轴）", "swing the bat"]
+    ],
+    "chant": "摇一摇 shake，冷得发抖 shiver，轻轻打颤 tremble，剧烈震动 quake，高频振动 vibrate，大幅摆动 swing。"
+  },
+  "fills": [
+    { "sentence": "They ___ hands at the door.", "answer": "shook", "hint": "握手（过去式）" },
+    { "sentence": "___ the bottle before you open it.", "answer": "Shake", "hint": "摇匀（祈使句）" },
+    { "sentence": "He was ___ing with cold.", "answer": "shiver", "hint": "辨析：冷得发抖用 shiver" },
+    { "sentence": "Her hands ___ as she signed.", "answer": "trembled", "hint": "辨析：轻轻打颤" },
+    { "sentence": "The ground ___ for several seconds.", "answer": "quaked", "hint": "辨析：剧烈震动" }
+  ],
+  "review": [
+    "复述厨房台边上下抖瓶、看油醋浑成一体的一幕",
+    "记住 sceacan＝来回摆，连握手都是上下两下",
+    "记住 shake - shook - shaken",
+    "分清 shake / shiver / tremble / quake"
+  ],
+  "writeSample": "At a kitchen counter a woman grips the cap of a glass bottle with one hand and supports its base with the other, shaking it up and down a few times: the oil and vinegar inside were two layers and are now blended into one, some of it still running down the inner wall, her wrist moving quick and short as she watches whether it has mixed."
+}

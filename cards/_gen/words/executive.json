@@ -1,0 +1,116 @@
+{
+  "word": "executive",
+  "ipaUK": "ɪɡˈzekjətɪv",
+  "ipaUS": "ɪɡˈzekjətɪv",
+  "pos": "n. / adj.",
+  "gloss": "主管、高管（做决定的那一层人） | 行政的、执行的 | 高档的（executive class）",
+  "skin": {
+    "name": "跟着走完一整套",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F7F2E7", "paper2": "#DFD7C1",
+      "accent": "#3A5264", "accentSoft": "#D5E0E6",
+      "c2": "#9D6C3A", "c2Soft": "#EFDFC9",
+      "c3": "#77824A", "c3Soft": "#E5E9D2",
+      "ink": "#1B2025", "deep": "#212A31"
+    }
+  },
+  "root": {
+    "stem": "拉丁 ex-（出）+ sequi（跟随）→ exsequi＝一路跟到底、办到底",
+    "origin": "sequi 是「跟着」，一长串词都从这儿来：sequence（接下去的次序）、consequence（跟着来的后果）、pursue（跟在后面追）、prosecute（跟到底起诉）。前面加 ex-（出去、到底），exsequi 就是「把一件事一路跟到办完」。做这件事的人就是 executive——不是出主意的人，是把主意落到地上、跟到收尾的人。所以 executive 与 legislative（立法）、judicial（司法）三分之中，它专管「执行」；公司里也只有这一层人有权把决定真正推行出去。",
+    "sense": "跟到底、办到底 → 执行（动词 execute）→ 掌执行权的那一层（高管、行政）→ 行政的（形容词）"
+  },
+  "family": [
+    { "pos": "v.", "w": "execute", "p": "/ˈeksɪkjuːt/", "m": "执行；处决" },
+    { "pos": "n.", "w": "execution", "p": "/ˌeksɪˈkjuːʃn/", "m": "执行；处决" },
+    { "pos": "n.", "w": "sequence", "p": "/ˈsiːkwəns/", "m": "顺序（跟着接下去）" },
+    { "pos": "n.", "w": "consequence", "p": "/ˈkɒnsɪkwəns/", "m": "后果（跟着来的）" },
+    { "pos": "v.", "w": "pursue", "p": "/pəˈsjuː/", "m": "追求、追赶" },
+    { "pos": "v.", "w": "prosecute", "p": "/ˈprɒsɪkjuːt/", "m": "起诉（一路跟到底）" }
+  ],
+  "scene": {
+    "main": "长条会议桌两侧坐着五六个人，文件摊开、笔搁在纸边；尽头墙上挂着一块亮着的屏幕，一条折线一路爬上去，旁边标着几个数字；靠窗那一位侧过身来，一手在桌面上点了两下，其他人抬头看屏幕——说的不是想法，是把这事怎么落地",
+    "sub": "ex-（到底）+ sequi（跟随）：把决定跟到办完",
+    "template": "executive",
+    "labels": ["说的不是想法，是怎么落地"]
+  },
+  "collocations": [
+    { "pattern": "chief executive officer", "meaning": "首席执行官（CEO）" },
+    { "pattern": "senior executive", "meaning": "高层管理者" },
+    { "pattern": "executive board", "meaning": "执行董事会" },
+    { "pattern": "executive power", "meaning": "行政权" },
+    { "pattern": "executive summary", "meaning": "执行摘要（报告开头那份）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was promoted to a senior {{w}} last year.",
+      "cn": "她去年被提升为高层管理者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} board will meet on Monday.",
+      "cn": "执行董事会将在周一开会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please read the {{w}} summary first.",
+      "cn": "请先读一下执行摘要。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plan was never fully {{w}}d.",
+      "cn": "这个计划从未被彻底执行。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "executive 是人，不是「执行」",
+      "text": "作名词时 executive 指「高管」，动词「执行」是 execute。别说 He will executive the plan。",
+      "wrong": "They will executive the plan.",
+      "right": "They will execute the plan. / He is a senior executive."
+    },
+    {
+      "tip": "execute 还有「处决」义",
+      "text": "execute a plan 是执行计划，execute a prisoner 是处决犯人。看宾语判断，别混。",
+      "wrong": "They executed the plan.（若想说处决，错）",
+      "right": "They executed the prisoner. / They executed the plan."
+    },
+    {
+      "tip": "executive 与 execution",
+      "text": "executive 是「人／行政的」，execution 是「执行这件事」。a good executive，a smooth execution。",
+      "wrong": "The executive of the plan took months.",
+      "right": "The execution of the plan took months."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["executive", "高管；行政的", "a senior executive"],
+      ["manager", "经理（管日常运营）", "a store manager"],
+      ["legislative", "立法的（定规矩）", "legislative power"],
+      ["judicial", "司法的（判对错）", "judicial review"],
+      ["execute", "执行（动词）", "execute a plan"],
+      ["administration", "行政机构；管理", "the administration"]
+    ],
+    "chant": "执行那一层 executive，日常管理 manager，定规矩 legislative，判对错 judicial，动手办事 execute，行政机构 administration。"
+  },
+  "fills": [
+    { "sentence": "She is now a senior ___ in the bank.", "answer": "executive", "hint": "高管" },
+    { "sentence": "The ___ summary is on page one.", "answer": "executive", "hint": "执行摘要" },
+    { "sentence": "They failed to ___ the plan.", "answer": "execute", "hint": "辨析：动词执行" },
+    { "sentence": "The court has ___ power in such cases.", "answer": "judicial", "hint": "辨析：司法权" },
+    { "sentence": "He runs the shop as its ___.", "answer": "manager", "hint": "辨析：日常管理是经理" }
+  ],
+  "review": [
+    "复述长桌两侧摊着文件、尽头屏幕折线爬升的会议",
+    "记住 ex-（到底）+ sequi（跟随）＝跟到办完",
+    "分清 executive（人／行政）与 execute（执行）",
+    "记牢 executive summary 与 CEO 全称"
+  ],
+  "writeSample": "Five or six people sit along both sides of a long conference table with papers spread open and pens laid at the edges; a lit screen hangs on the far wall with a line climbing across it and several figures marked beside it, and the person by the window turns to tap the table twice as the others look up."
+}

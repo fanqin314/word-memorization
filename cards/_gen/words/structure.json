@@ -1,0 +1,117 @@
+{
+  "word": "structure",
+  "ipaUK": "ˈstrʌktʃə",
+  "ipaUS": "ˈstrʌktʃər",
+  "pos": "n. / v.",
+  "gloss": "结构（各部件怎么搭起来） | 建筑物、构造物 | 体系、组织 | 动词：构建、组织",
+  "skin": {
+    "name": "一根一根搭起来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "blueprint",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F3E8", "paper2": "#DFDAC4",
+      "accent": "#3D5B65", "accentSoft": "#D6E1E5",
+      "c2": "#A2723D", "c2Soft": "#EFE0CA",
+      "c3": "#77834C", "c3Soft": "#E4E9D3",
+      "ink": "#1C2022", "deep": "#222B2F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 struere（堆叠、搭起来）→ structura＝搭成的那个样子",
+    "origin": "struere 是「一层层垒上去」——石块一块压一块，直到站成一座东西。由它生出的词全在说「怎么搭」：construct（一起搭起来＝建造）、instruct（把知识搭进别人脑子里＝教）、destroy（de- 拆开，把搭好的拆掉）、obstruct（在前面垒一道挡住）、instrument（里面搭好的那套器具）。所以 structure 的重点不在「东西」，而在「搭法」——同一堆砖，换一种搭法就是另一个结构。这也是它能用来指文章结构、社会结构、数据结构的原因：凡是「由若干部分按某种关系搭起来」的，都是 structure。",
+    "sense": "一层层垒 → 搭成的样子（结构）→ 搭成的那座（建筑物）→ 一群人搭成的体系（组织）→ 动词：按某种方式搭"
+  },
+  "family": [
+    { "pos": "v.", "w": "construct", "p": "/kənˈstrʌkt/", "m": "建造、构建" },
+    { "pos": "n.", "w": "construction", "p": "/kənˈstrʌkʃn/", "m": "建造；建筑物" },
+    { "pos": "v.", "w": "instruct", "p": "/ɪnˈstrʌkt/", "m": "指导、教导（搭进脑子里）" },
+    { "pos": "v.", "w": "destroy", "p": "/dɪˈstrɔɪ/", "m": "破坏（把搭好的拆掉）" },
+    { "pos": "v.", "w": "obstruct", "p": "/əbˈstrʌkt/", "m": "阻挡（垒一道挡住）" },
+    { "pos": "adj.", "w": "structural", "p": "/ˈstrʌktʃərəl/", "m": "结构上的"
+    }
+  ],
+  "scene": {
+    "main": "书桌前摊着一座用细木条搭起来的桥模型：两条主梁平行、斜撑一根根交叉，桥面一片片铺在上面；她一只手扶着一根还没固定的横梁，另一只手捏着胶水瓶，眼睛从侧面平着看过去，看的是那几根梁有没有对齐——形是靠搭法撑出来的",
+    "sub": "struere＝一层层垒：同一堆料，换搭法就是另一个东西",
+    "template": "structure",
+    "labels": ["形是靠搭法撑出来的"]
+  },
+  "collocations": [
+    { "pattern": "social structure", "meaning": "社会结构" },
+    { "pattern": "the structure of a sentence", "meaning": "句子结构" },
+    { "pattern": "a wooden structure", "meaning": "木结构建筑" },
+    { "pattern": "organizational structure", "meaning": "组织结构" },
+    { "pattern": "structural damage", "meaning": "结构性损坏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the essay is clear and simple.",
+      "cn": "这篇文章的结构清晰简单。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old bridge is a fine wooden {{w}}.",
+      "cn": "这座旧桥是很好的木结构建筑。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The storm caused serious {{w}}al damage.",
+      "cn": "风暴造成了严重的结构性损坏。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Family {{w}} has changed a lot in fifty years.",
+      "cn": "五十年来家庭结构变化很大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "structure 与 construction",
+      "text": "structure 是「搭成的那个东西／那种搭法」（结果和形），construction 是「搭的这个过程」（动工、施工）。under construction 是「在建」。",
+      "wrong": "The road is under structure.",
+      "right": "The road is under construction. / the structure of the road"
+    },
+    {
+      "tip": "「句子结构」用 of",
+      "text": "the structure of a sentence，不用 the sentence structure of（口语可，但正式写作用 of）。",
+      "wrong": "the structure of sentence",
+      "right": "the structure of the sentence"
+    },
+    {
+      "tip": "structure 可数不可数",
+      "text": "指具体一座建筑、一套体系时可数（a wooden structure）；指抽象的「结构性」时不可数（the structure of society 常作单数）。",
+      "wrong": "The society has many structures of its own.（语义空泛）",
+      "right": "Society has a complex structure."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["structure", "结构（怎么搭）", "the structure of the essay"],
+      ["construction", "建造（过程）", "under construction"],
+      ["building", "建筑物（那栋楼）", "a tall building"],
+      ["frame", "框架（骨架）", "the frame of a bike"],
+      ["system", "系统（一套运作）", "the transport system"],
+      ["formation", "形成、构成", "the formation of rocks"]
+    ],
+    "chant": "怎么搭 structure，施工过程 construction，那栋楼 building，骨架 frame，一套运作 system，形成 formation。"
+  },
+  "fills": [
+    { "sentence": "The ___ of the report is easy to follow.", "answer": "structure", "hint": "结构" },
+    { "sentence": "The bridge is a steel ___.", "answer": "structure", "hint": "建筑物、构造物" },
+    { "sentence": "The new school is still under ___.", "answer": "construction", "hint": "辨析：在建用 construction" },
+    { "sentence": "The bike ___ is made of steel.", "answer": "frame", "hint": "辨析：骨架用 frame" },
+    { "sentence": "The city has a good bus ___.", "answer": "system", "hint": "辨析：系统用 system" }
+  ],
+  "review": [
+    "复述书桌上那座用细木条搭的桥模型",
+    "记住 struere＝一层层垒，重点是「搭法」不是「东西」",
+    "分清 structure（结构）与 construction（施工）",
+    "记牢 under construction"
+  ],
+  "writeSample": "On a desk lies a bridge model built from thin wooden strips: two main beams run parallel, diagonal braces cross between them, and the deck is laid piece by piece on top; she steadies one unfixed crossbeam with a hand while holding a glue bottle in the other, looking along the side to see whether the beams line up."
+}

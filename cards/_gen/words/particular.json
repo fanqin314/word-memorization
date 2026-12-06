@@ -1,0 +1,117 @@
+{
+  "word": "particular",
+  "ipaUK": "pəˈtɪkjələ",
+  "ipaUS": "pərˈtɪkjələr",
+  "pos": "adj. / n.",
+  "gloss": "特定的、某一个（不是随便一个） | 特别的、格外的 | 讲究的、挑剔的 | in particular＝尤其",
+  "skin": {
+    "name": "眼里只看那一只",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F9F3E5", "paper2": "#E6DABE",
+      "accent": "#A2614A", "accentSoft": "#F1DBD3",
+      "c2": "#3E6668", "c2Soft": "#D8E5E5",
+      "c3": "#89803C", "c3Soft": "#EDE8CC",
+      "ink": "#211B17", "deep": "#2B201C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 particula（一小块）← pars（部分）→ 指到那一小块上",
+    "origin": "pars 是「部分」，指一件事里的一份。加上指小后缀 -cula，particula 就是「小小的一份」——不是整体，而是从里面切出的那一小片。由它生出的词一串：part（部分）、particle（微粒）、partial（部分的、偏心的）、participate（分到一份，也就是参与）、partner（各占一份的人）。所以 particular 的本义是「那小小的一份」，引申成「把手指点在这一份上」——不是随便哪个，而是这一个。它作「挑剔」用时也是同一层意思：只认那一份，别的不要。",
+    "sense": "一小块 → 指到那一块上（特定的）→ 只认这一块（挑剔的）→ 格外的那一份（特别的）→ in particular＝尤其"
+  },
+  "family": [
+    { "pos": "n.", "w": "part", "p": "/pɑːt/", "m": "部分；角色" },
+    { "pos": "n.", "w": "particle", "p": "/ˈpɑːtɪkl/", "m": "微粒、粒子" },
+    { "pos": "adj.", "w": "partial", "p": "/ˈpɑːʃl/", "m": "部分的；偏袒的" },
+    { "pos": "v.", "w": "participate", "p": "/pɑːˈtɪsɪpeɪt/", "m": "参与（分到一份）" },
+    { "pos": "n.", "w": "partner", "p": "/ˈpɑːtnə(r)/", "m": "合伙人、伙伴" },
+    { "pos": "adv.", "w": "particularly", "p": "/pəˈtɪkjələli/", "m": "特别地、尤其"
+    }
+  ],
+  "scene": {
+    "main": "陶器店的货架前一排茶壶摆着，颜色、大小都不一样；女子站在架子前，已经伸手把其中一只端了起来，托在掌心转了个方向看壶嘴和把手；其他的壶她一眼没看——这一排里，她只认这一只",
+    "sub": "particula＝一小块：手指点在那一块上",
+    "template": "particular",
+    "labels": ["这一排里，她只认这一只"]
+  },
+  "collocations": [
+    { "pattern": "in particular", "meaning": "尤其、特别是" },
+    { "pattern": "a particular case", "meaning": "某个具体案例" },
+    { "pattern": "be particular about", "meaning": "对……讲究、挑剔" },
+    { "pattern": "at this particular moment", "meaning": "就在这个时候" },
+    { "pattern": "nothing in particular", "meaning": "没什么特别的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Is there any {{w}} book you want to borrow?",
+      "cn": "你有哪一本具体想借的书吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Young people, in {{w}}, spend more on travel.",
+      "cn": "尤其是年轻人，在旅行上花得更多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is very {{w}} about her food.",
+      "cn": "她对吃的很讲究。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Why did you choose this {{w}} design?",
+      "cn": "你为什么选这个特定的设计？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in particular 与 particularly",
+      "text": "in particular 是介词短语，放在名词后或句尾表「尤其」；particularly 是副词，修饰形容词或动词。位置和用法不同。",
+      "wrong": "He is in particular good at maths.",
+      "right": "He is particularly good at maths. / Maths, in particular, is his strength."
+    },
+    {
+      "tip": "be particular about 是「讲究」",
+      "text": "这个搭配里 particular 带挑剔义，about 后面接讲究的方面。不说 be particular on。",
+      "wrong": "He is particular on his clothes.",
+      "right": "He is particular about his clothes."
+    },
+    {
+      "tip": "particular 与 special",
+      "text": "particular 强调「这一个、不是别的」；special 强调「与众不同、格外好」。说「某个具体原因」用 particular reason。",
+      "wrong": "for a special reason（想说「某个原因」时）",
+      "right": "for a particular reason"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["particular", "特定的（这一个）", "this particular case"],
+      ["special", "特别的（不一样、格外）", "a special day"],
+      ["specific", "具体的（说得清）", "specific details"],
+      ["certain", "某个（不确定是哪个）", "a certain person"],
+      ["general", "一般的（对面那一头）", "the general rule"],
+      ["especially", "尤其（副词）", "especially in winter"]
+    ],
+    "chant": "特定的 particular，格外的 special，说得清的 specific，不确定的 certain，一般的 general，尤其 especially。"
+  },
+  "fills": [
+    { "sentence": "Is there a ___ reason for your choice?", "answer": "particular", "hint": "某个具体的" },
+    { "sentence": "Tourists, in ___, come for the lake.", "answer": "particular", "hint": "in particular 尤其" },
+    { "sentence": "He is very ___ about his coffee.", "answer": "particular", "hint": "be particular about" },
+    { "sentence": "Please give me ___ details of the plan.", "answer": "specific", "hint": "辨析：说得清的具体细节" },
+    { "sentence": "It was a ___ day for the family.", "answer": "special", "hint": "辨析：特别的一天" }
+  ],
+  "review": [
+    "复述货架前只端起一只壶细看的那一幕",
+    "记住 particula＝一小块，particular 是「就这一块」",
+    "分清 in particular（短语）与 particularly（副词）",
+    "记牢 be particular about＝讲究、挑剔"
+  ],
+  "writeSample": "Rows of teapots stand on the shelves of a pottery shop in different colours and sizes; a woman has already lifted one of them and holds it in her palm, turning it to look at the spout and the handle, and she does not glance at any of the others."
+}

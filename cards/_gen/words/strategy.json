@@ -1,0 +1,116 @@
+{
+  "word": "strategy",
+  "ipaUK": "ˈstrætədʒi",
+  "ipaUS": "ˈstrætədʒi",
+  "pos": "n.",
+  "gloss": "策略、战略（为达成大目标做的整体安排） | 策划、谋略",
+  "skin": {
+    "name": "下一步该往哪儿落子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E4", "paper2": "#E3D6B9",
+      "accent": "#3E5F62", "accentSoft": "#D7E4E3",
+      "c2": "#A4693C", "c2Soft": "#F0DDC9",
+      "c3": "#8A7C3C", "c3Soft": "#EDE7CB",
+      "ink": "#1F1E18", "deep": "#222A24"
+    }
+  },
+  "root": {
+    "stem": "希腊 stratos（军队）+ agein（率领）→ strategos＝带兵的人 → 带兵的本事",
+    "origin": "agein 是希腊语的「引领、驱赶」——把一群人或牲口往前带。stratos 是「铺开的军队」，两个字一合，strategos 就是「带兵的人」，也就是将军。这个词落到英语里，指的先是「将军这门手艺」，然后才抽象成「做大事之前的整体安排」。所以 strategy 和 tactic（战术）不是一回事：tactic 是这一仗怎么打，strategy 是整场战争往哪儿打。它的近亲 stratagem 是「计谋」，还留着那股沙盘上的味道。",
+    "sense": "带兵 → 将军的本事 → 整盘怎么走（战略）→ 具体的做法（策略）→ strategic＝战略上的"
+  },
+  "family": [
+    { "pos": "adj.", "w": "strategic", "p": "/strəˈtiːdʒɪk/", "m": "战略上的、关键的" },
+    { "pos": "n.", "w": "strategist", "p": "/ˈstrætədʒɪst/", "m": "战略家" },
+    { "pos": "n.", "w": "stratagem", "p": "/ˈstrætədʒəm/", "m": "计谋、花招" },
+    { "pos": "n.", "w": "tactic", "p": "/ˈtæktɪk/", "m": "战术（这一仗怎么打）" },
+    { "pos": "n.", "w": "campaign", "p": "/kæmˈpeɪn/", "m": "（一系列）活动、战役" },
+    { "pos": "n.", "w": "maneuver", "p": "/məˈnuːvə(r)/", "m": "策略性动作、机动" }
+  ],
+  "scene": {
+    "main": "海边的矮桌前，男人一手托着下巴，另一手悬在棋盘上方还没落下；棋盘上黑白两色已经挤成几团，他眼睛没有盯着正被吃的那颗，而是看向边角上还没动过的一片；远处海面平平的，太阳低低地挂着——他想的是十步之后",
+    "sub": "stratos（军队）+ agein（率领）：带兵的整盘",
+    "template": "strategy",
+    "labels": ["他想的是十步之后"]
+  },
+  "collocations": [
+    { "pattern": "a strategy for", "meaning": "针对……的策略" },
+    { "pattern": "develop a strategy", "meaning": "制定策略" },
+    { "pattern": "marketing strategy", "meaning": "营销策略" },
+    { "pattern": "long-term strategy", "meaning": "长期战略" },
+    { "pattern": "change strategy", "meaning": "改变策略"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need a clear {{w}} for dealing with waste.",
+      "cn": "我们需要一套处理垃圾的明确策略。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company changed its {{w}} after the losses.",
+      "cn": "亏损之后公司改变了战略。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Their marketing {{w}} worked better than expected.",
+      "cn": "他们的营销策略比预期更奏效。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Patience is part of any good {{w}}.",
+      "cn": "耐心是任何好策略的一部分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "strategy 与 tactic",
+      "text": "strategy 是整盘怎么赢（长期、方向性），tactic 是这一局怎么打（短期、具体手段）。别把「发传单」叫 strategy。",
+      "wrong": "Handing out flyers was their main strategy.",
+      "right": "Handing out flyers was one of their tactics."
+    },
+    {
+      "tip": "「针对……的策略」用 for",
+      "text": "a strategy for doing sth / for sth，不用 a strategy of doing（虽偶见，但考试按 for 给分）。",
+      "wrong": "a strategy of reducing costs",
+      "right": "a strategy for reducing costs"
+    },
+    {
+      "tip": "拼写别丢 r",
+      "text": "常见错拼 stategy / startegy。正确 strategy：stra-te-gy。",
+      "wrong": "a stategy for growth",
+      "right": "a strategy for growth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["strategy", "战略（整盘往哪儿打）", "a long-term strategy"],
+      ["tactic", "战术（这一仗怎么打）", "delaying tactics"],
+      ["plan", "计划（步骤安排）", "a study plan"],
+      ["policy", "政策（定下来的规矩）", "company policy"],
+      ["approach", "方法、路子", "a new approach"],
+      ["scheme", "方案（有时带贬义）", "a get-rich scheme"]
+    ],
+    "chant": "整盘战略 strategy，这一仗 tactic，步骤安排 plan，定下的规矩 policy，路子 approach，一套方案 scheme。"
+  },
+  "fills": [
+    { "sentence": "They worked out a new ___ for growth.", "answer": "strategy", "hint": "策略（a strategy for）" },
+    { "sentence": "Changing ___ was their only choice.", "answer": "strategy", "hint": "战略" },
+    { "sentence": "Delaying the vote was a clever ___.", "answer": "tactic", "hint": "辨析：具体手段用 tactic" },
+    { "sentence": "The school has a strict ___ on phones.", "answer": "policy", "hint": "辨析：规定用 policy" },
+    { "sentence": "We need a different ___ to this problem.", "answer": "approach", "hint": "辨析：方法路子用 approach" }
+  ],
+  "review": [
+    "复述海边矮桌前托着下巴、看向空角的那个男人",
+    "记住 stratos（军队）+ agein（率领）＝带兵的整盘",
+    "分清 strategy（整盘）与 tactic（一仗）",
+    "记牢 a strategy for doing 与拼写"
+  ],
+  "writeSample": "At a low table by the sea a man rests his chin on one hand while the other hovers over the board without landing; the black and white pieces have already crowded into several clumps, but his eyes are on an untouched corner rather than the piece being taken, and the sea beyond lies flat under a low sun."
+}

@@ -1,0 +1,117 @@
+{
+  "word": "remove",
+  "ipaUK": "rɪˈmuːv",
+  "ipaUS": "rɪˈmuːv",
+  "pos": "v.",
+  "gloss": "移开、拿走（从原处挪走） | 去掉、清除（污渍、障碍） | 撤职、免职",
+  "skin": {
+    "name": "架子空出一格",
+    "hero": "paper",
+    "font": "rounded",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F9F3E6", "paper2": "#E5D9BF",
+      "accent": "#4B6A5A", "accentSoft": "#DCE7DF",
+      "c2": "#A4703C", "c2Soft": "#EFDFCA",
+      "c3": "#40626F", "c3Soft": "#D8E3E8",
+      "ink": "#1F231D", "deep": "#222C26"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（离、回）+ movere（移动）→ removare＝挪开",
+    "origin": "movere 是「动」的总开关：move（动）、motion（运动）、mobile（可动的）、remote（挪远了的）、emotion（心里被挪动了）、promote（往前挪）。前面加 re-（离开原位），removere 就是「把它从原来那个位置上挪走」。这个词的重点全在「原位」：拿走一个杯子，重点不是杯子去了哪儿，而是架子上那个位置空了。所以 remove 既能说「挪走东西」，也能说「把人从职位上挪走」（撤职）——同一个动作。",
+    "sense": "挪动 + 离开 → 从原处拿走 → 去掉（污渍、障碍）→ 从职位上挪走（撤职）→ removal＝移除"
+  },
+  "family": [
+    { "pos": "v.", "w": "move", "p": "/muːv/", "m": "移动；搬家" },
+    { "pos": "n.", "w": "removal", "p": "/rɪˈmuːvl/", "m": "移除、搬迁" },
+    { "pos": "adj.", "w": "remote", "p": "/rɪˈməʊt/", "m": "遥远的（挪远了的）" },
+    { "pos": "v.", "w": "promote", "p": "/prəˈməʊt/", "m": "促进；晋升（往前挪）" },
+    { "pos": "n.", "w": "emotion", "p": "/ɪˈməʊʃn/", "m": "情绪（心里被挪动）" },
+    { "pos": "adj.", "w": "movable", "p": "/ˈmuːvəbl/", "m": "可移动的"
+    }
+  ],
+  "scene": {
+    "main": "木架前，女子踮着脚伸手，从中间那一格里把一只方盒抽出来，盒子已经离了架面，架上留下一个空位和一圈浅浅的灰印；她另一只手扶着架子稳住身子，脚下还挪开了一只小凳——东西挪走了，位置就露出来了",
+    "sub": "re-（离开）+ movere（移动）：把原位空出来",
+    "template": "remove",
+    "labels": ["东西挪走，位置就露出"]
+  },
+  "collocations": [
+    { "pattern": "remove sth from", "meaning": "从……取出、去掉" },
+    { "pattern": "remove the stain", "meaning": "去除污渍" },
+    { "pattern": "remove obstacles", "meaning": "排除障碍" },
+    { "pattern": "be removed from office", "meaning": "被免职" },
+    { "pattern": "remove your shoes", "meaning": "脱鞋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} your shoes before entering.",
+      "cn": "进门前请脱鞋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The stain can be {{w}}d with cold water.",
+      "cn": "这个污渍用冷水就能洗掉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The government promised to {{w}} the barriers to trade.",
+      "cn": "政府承诺消除贸易壁垒。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}}d from office after the scandal.",
+      "cn": "丑闻之后他被免职了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「从……移走」用 from",
+      "text": "remove sth from sth 是固定搭配。别用 remove sth off sth（口语可，书面别扭）。",
+      "wrong": "He removed the book off the shelf.",
+      "right": "He removed the book from the shelf."
+    },
+    {
+      "tip": "remove 与 move",
+      "text": "move 只说「动」，不一定离开原位；remove 强调「从原处清走」。把椅子挪近一点是 move，把椅子搬走是 remove。",
+      "wrong": "Please move the chair out of the room.",
+      "right": "Please remove the chair from the room."
+    },
+    {
+      "tip": "「脱衣服」不用 remove clothes",
+      "text": "remove 可接 shoes、hat、coat，但日常「脱衣服」说 take off。remove 偏正式、偏医疗。",
+      "wrong": "He removed his shirt casually.",
+      "right": "He took off his shirt. / The nurse removed the bandage."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["remove", "从原处清走", "remove the lid"],
+      ["move", "挪动（不一定离开）", "move the table"],
+      ["delete", "删掉（文字、文件）", "delete the file"],
+      ["eliminate", "消除（彻底去掉）", "eliminate waste"],
+      ["take away", "拿走（口语）", "take away the plates"],
+      ["clear", "清理干净", "clear the table"]
+    ],
+    "chant": "清走 remove，挪动 move，删掉 delete，彻底消除 eliminate，口语拿走 take away，清理干净 clear。"
+  },
+  "fills": [
+    { "sentence": "Please ___ your hat indoors.", "answer": "remove", "hint": "摘下（较正式）" },
+    { "sentence": "The mark was ___d with soap.", "answer": "remove", "hint": "去掉（过去分词）" },
+    { "sentence": "They ___d the old bridge last year.", "answer": "remove", "hint": "拆掉、清走" },
+    { "sentence": "He ___ the box to the corner.", "answer": "moved", "hint": "辨析：挪动位置用 move" },
+    { "sentence": "Please ___ the file after use.", "answer": "delete", "hint": "辨析：删除文件用 delete" }
+  ],
+  "review": [
+    "复述踮脚从架上抽走方盒、留下空位的那一幕",
+    "记住 re-（离开）+ movere（移动），重点是原位空了",
+    "分清 remove（清走）与 move（挪动）",
+    "记牢 remove sth from sth"
+  ],
+  "writeSample": "In front of a wooden shelf a woman stands on tiptoe and pulls a square box out of a middle cubby; the box has left the shelf and a bare space with a faint ring of dust remains, while her other hand steadies herself on the frame and a small stool has been pushed aside underfoot."
+}

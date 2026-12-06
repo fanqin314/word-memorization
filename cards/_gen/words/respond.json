@@ -1,0 +1,117 @@
+{
+  "word": "respond",
+  "ipaUK": "rɪˈspɒnd",
+  "ipaUS": "rɪˈspɑːnd",
+  "pos": "v.",
+  "gloss": "回答、回应（对一句话、一件事） | 作出反应（对刺激、治疗）",
+  "skin": {
+    "name": "话抛过去，话又回来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "lines",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F9F2E5", "paper2": "#E5D8BC",
+      "accent": "#A0553C", "accentSoft": "#F1DACF",
+      "c2": "#3D646B", "c2Soft": "#D7E4E4",
+      "c3": "#8A7D3C", "c3Soft": "#EDE7CC",
+      "ink": "#211A15", "deep": "#2B1F19"
+    }
+  },
+  "root": {
+    "stem": "拉丁 re-（回）+ spondere（郑重许诺）→ respondere＝回一句承诺",
+    "origin": "spondere 是「郑重地许诺」——不是随口答应，而是把话押上去。古罗马订婚，男方 spondere 一句，女方家回一句，这一来一回就叫 sponsalia，那两个人后来叫 spouse（配偶）。把话押上去的人叫 sponsor（担保人）。前面加 re-（回），respondere 就是「回一句押得住的话」。所以 respond 从一开始就带着「双向」：一定有话抛过来，才有话回过去。responsibility 是「回了话就得担住」，response 是「回过来的那一句」。",
+    "sense": "郑重许诺 → 回一句许诺 → 回答、回应 → 对刺激作出反应 → response＝回应 → responsible＝担得住的"
+  },
+  "family": [
+    { "pos": "n.", "w": "response", "p": "/rɪˈspɒns/", "m": "回答；反应" },
+    { "pos": "adj.", "w": "responsible", "p": "/rɪˈspɒnsəbl/", "m": "负责的（回了话就担住）" },
+    { "pos": "n.", "w": "responsibility", "p": "/rɪˌspɒnsəˈbɪləti/", "m": "责任" },
+    { "pos": "n.", "w": "sponsor", "p": "/ˈspɒnsə(r)/", "m": "赞助人、担保人（押话的人）" },
+    { "pos": "n.", "w": "spouse", "p": "/spaʊs/", "m": "配偶（互许的人）" },
+    { "pos": "n.", "w": "respondent", "p": "/rɪˈspɒndənt/", "m": "回答者；（法律）被告"
+    }
+  ],
+  "scene": {
+    "main": "餐厅靠窗的一桌，服务员侧身站在桌边，一手托着盘底、一手把碟子轻轻放下，身子微微前倾说了句什么；坐着的女客抬起头，下巴离开手里的菜单，眼睛看着他的脸，嘴唇刚动——一句话抛过去，一句话回过来",
+    "sub": "re-（回）+ spondere（许诺）：话要有人回",
+    "template": "respond",
+    "labels": ["话抛过去，话又回来"]
+  },
+  "collocations": [
+    { "pattern": "respond to", "meaning": "对……作出回应" },
+    { "pattern": "respond quickly", "meaning": "迅速反应" },
+    { "pattern": "in response to", "meaning": "作为对……的回应" },
+    { "pattern": "respond well to treatment", "meaning": "对治疗反应良好" },
+    { "pattern": "fail to respond", "meaning": "没有回应"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government {{w}}ed to the report within a week.",
+      "cn": "政府在两周内对这份报告作出了回应。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She didn't {{w}} to my email at all.",
+      "cn": "她根本没回我的邮件。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}} to rising costs, the firm cut staff.",
+      "cn": "作为对成本上升的回应，公司裁减了员工。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most patients {{w}} well to the new drug.",
+      "cn": "多数病人对这种新药反应良好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "respond to 别丢 to",
+      "text": "「对某事作出回应」必须用 respond to sth。respond 单独用时通常只说「回答」这个动作本身。",
+      "wrong": "He responded my question.",
+      "right": "He responded to my question."
+    },
+    {
+      "tip": "respond 与 answer",
+      "text": "answer 最泛（回答问题、接电话、开门）；respond 更正式，偏「作出反应」，常用于书面、官方、生理反应。",
+      "wrong": "The patient answered well to the drug.",
+      "right": "The patient responded well to the drug."
+    },
+    {
+      "tip": "response 与 respond 的词性",
+      "text": "respond 是动词，response 是名词。别说 make a respond。",
+      "wrong": "He made no respond.",
+      "right": "He made no response. / He did not respond."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["respond", "回应（较正式、双向）", "respond to a letter"],
+      ["answer", "回答（最泛）", "answer the phone"],
+      ["reply", "回复（一对一）", "reply to an email"],
+      ["react", "反应（本能的、情绪上的）", "react to the news"],
+      ["react to", "对……起反应", "react badly to it"],
+      ["feedback", "反馈（名词）", "give feedback"]
+    ],
+    "chant": "正式回应 respond，最泛回答 answer，一对一回复 reply，本能反应 react，名词反馈 feedback。"
+  },
+  "fills": [
+    { "sentence": "Please ___ to this email before Friday.", "answer": "respond", "hint": "respond to 回应" },
+    { "sentence": "He ___ed to the question at once.", "answer": "respond", "hint": "动词过去式" },
+    { "sentence": "In ___ to your letter, I write to explain.", "answer": "response", "hint": "in response to 作为回应" },
+    { "sentence": "She ___ to the bad news with silence.", "answer": "reacted", "hint": "辨析：情绪反应用 react" },
+    { "sentence": "He never ___ my calls.", "answer": "answered", "hint": "辨析：接电话用 answer" }
+  ],
+  "review": [
+    "复述服务员放下碟子、女客抬头接话的那一桌",
+    "记住 re-（回）+ spondere（许诺），话要有人回",
+    "分清 respond（正式）与 answer（最泛）",
+    "记牢 in response to 与 respond to"
+  ],
+  "writeSample": "At a table by the window a waiter stands sideways, one hand under the plate and the other setting the dish down gently, leaning forward slightly as he says something; the seated woman lifts her head from the menu and looks at his face, her lips just parting."
+}

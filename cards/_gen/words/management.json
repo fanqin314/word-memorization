@@ -1,0 +1,117 @@
+{
+  "word": "management",
+  "ipaUK": "ˈmænɪdʒmənt",
+  "ipaUS": "ˈmænɪdʒmənt",
+  "pos": "n.",
+  "gloss": "管理、经营（把人财物安排好） | 管理层（做决定的那批人）",
+  "skin": {
+    "name": "手一挥，货就动起来",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F7F2E6", "paper2": "#DED7C0",
+      "accent": "#3C5A64", "accentSoft": "#D5E1E5",
+      "c2": "#A0713C", "c2Soft": "#EFE0C9",
+      "c3": "#75834B", "c3Soft": "#E4E9D2",
+      "ink": "#1C2123", "deep": "#212C30"
+    }
+  },
+  "root": {
+    "stem": "意大利 maneggiare（用手驾驭马）← 拉丁 manus（手）",
+    "origin": "manus 是拉丁语的「手」，由它生出的 manual（手工的）、manuscript（手稿）、manipulate（用手摆弄）全在说「用手」。maneggiare 是意大利人训练战马的说法——手上有缰绳、身下有活物，你得同时握住方向和力道，这就是最早的「管理」。所以 management 的底色不是「发号施令」，而是「手上有一群活的东西要一起走」：马会乱、人会懒、货会错位，管理者做的是让它们朝一个方向动。",
+    "sense": "用手驾驭 → 掌控一群活的东西（管理）→ 把事安排着走 → 做这件事的那批人（管理层）"
+  },
+  "family": [
+    { "pos": "v.", "w": "manage", "p": "/ˈmænɪdʒ/", "m": "管理；设法做到" },
+    { "pos": "n.", "w": "manager", "p": "/ˈmænɪdʒə(r)/", "m": "经理" },
+    { "pos": "adj.", "w": "managerial", "p": "/ˌmænəˈdʒɪəriəl/", "m": "管理的、经理的" },
+    { "pos": "adj.", "w": "manual", "p": "/ˈmænjuəl/", "m": "手工的；手册" },
+    { "pos": "n.", "w": "manuscript", "p": "/ˈmænjuskrɪpt/", "m": "手稿" },
+    { "pos": "v.", "w": "manipulate", "p": "/məˈnɪpjuleɪt/", "m": "操控（用手摆弄）"
+    }
+  ],
+  "scene": {
+    "main": "仓库里堆到半人高的纸箱排成几列，过道中间站着一个人，抬起一只手臂往左边一指；两个工人立刻弯腰搬起箱子转向那头，第三个人推着车跟上；货架上的标签一排排对齐，留出的通道刚好一辆车宽——有人把手一挥，这堆东西就都动起来了",
+    "sub": "manus（手）：一群活的东西，要一起走",
+    "template": "management",
+    "labels": ["手一挥，一堆东西动起来"]
+  },
+  "collocations": [
+    { "pattern": "time management", "meaning": "时间管理" },
+    { "pattern": "senior management", "meaning": "高层管理层" },
+    { "pattern": "management skills", "meaning": "管理能力" },
+    { "pattern": "under new management", "meaning": "在新管理层之下（换了东家）" },
+    { "pattern": "waste management", "meaning": "废物处理"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}} is the key to a small business.",
+      "cn": "良好的管理是小企业的关键。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel is now under new {{w}}.",
+      "cn": "这家酒店现已换了管理方。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She teaches a course on time {{w}}.",
+      "cn": "她教一门时间管理的课。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Senior {{w}} agreed to the plan at once.",
+      "cn": "高层管理立刻同意了这个计划。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "management 指人时可单可复",
+      "text": "作「管理层」时英式常配复数动词（The management are…），美式配单数（The management is…）。作文里用单数最稳。",
+      "wrong": "The management have changed its mind.（混用）",
+      "right": "The management has changed its mind."
+    },
+    {
+      "tip": "manage to do 是「设法做成」",
+      "text": "manage 不只「管理」，manage to do sth＝设法做成（往往有难度）。别把 manage 一律当「管理」。",
+      "wrong": "He managed the door open.",
+      "right": "He managed to open the door."
+    },
+    {
+      "tip": "management 不可数",
+      "text": "指「管理这件事」时不可数，不说 a management；要数「一种管理方式」才用 a style of management。",
+      "wrong": "They need a better management.",
+      "right": "They need better management."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["management", "管理；管理层", "time management"],
+      ["administration", "行政管理（偏事务）", "school administration"],
+      ["control", "控制（抓在手里）", "quality control"],
+      ["leadership", "领导（带方向）", "strong leadership"],
+      ["supervision", "监督（看着别出错）", "under supervision"],
+      ["operation", "运营（机器、业务的运转）", "daily operations"]
+    ],
+    "chant": "管理 management，行政事务 administration，抓控制 control，带方向 leadership，盯着 supervision，日常运转 operation。"
+  },
+  "fills": [
+    { "sentence": "Good ___ saves both time and money.", "answer": "management", "hint": "管理（不可数）" },
+    { "sentence": "The firm is under new ___ now.", "answer": "management", "hint": "under new management" },
+    { "sentence": "She ___ed to finish the report on time.", "answer": "manage", "hint": "辨析：manage to do 设法做成" },
+    { "sentence": "Strong ___ turned the team around.", "answer": "leadership", "hint": "辨析：领导力用 leadership" },
+    { "sentence": "The children worked under close ___.", "answer": "supervision", "hint": "辨析：监督用 supervision" }
+  ],
+  "review": [
+    "复述仓库里抬手一指、工人立刻转向的画面",
+    "记住 manus＝手，管理是「用手驾驭一群活物」",
+    "分清 management（管理）与 manage to do（设法做成）",
+    "记牢 under new management"
+  ],
+  "writeSample": "In a warehouse cartons stacked half a person high are lined up in rows, and a figure stands in the aisle with one arm raised pointing to the left; two workers bend at once to lift boxes and turn that way while a third pushes a trolley after them, the shelf labels aligned and the passage left just wide enough for one cart."
+}

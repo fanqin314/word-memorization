@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>compare · 比较、对比（放在一起看差别） | 把……比作（compare to）</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   compare —— 由 _gen/build.js 生成（theme: skin:两个包，拎起来看）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：两个包，拎起来看 —— hero:paper / font:serif / motif:lines */
+:root{
+  --paper:#F9F2E4;
+  --paper-2:#E5D7BA;
+  --cb-accent:#3F6467;
+  --cb-accent-soft:#D8E5E4;
+  --cb-2:#A8663A;
+  --cb-2-soft:#F2DDCA;
+  --cb-3:#8A8440;
+  --cb-3-soft:#EDE9CE;
+  --ink:#1F2018;
+  --deep:#232A22;
+  --cb-deep:#232A22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:96px;
+  --word-size-sm:46px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(63,100,103,0.07) 0 1px,transparent 1px 22px),#F9F2E4;
+  --hero-ink:#1F2018;
+  --hero-word:#1F2018;
+  --word-shadow:#3F6467;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#3F6467;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F2018;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kcomSlide .8s cubic-bezier(.2,.9,.3,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:var(--hero-word);}
+.word-anim .l2{animation-delay:0.10s;color:var(--cb-accent);}
+.word-anim .l3{animation-delay:0.16s;color:var(--hero-word);}
+.word-anim .l4{animation-delay:0.22s;color:var(--cb-2);}
+.word-anim .l5{animation-delay:0.28s;color:var(--hero-word);}
+.word-anim .l6{animation-delay:0.34s;color:var(--cb-accent);}
+.word-anim .l7{animation-delay:0.40s;color:var(--hero-word);}
+.word-anim .l8{animation-delay:0.46s;color:var(--cb-2);}
+.word-anim .l9{animation-delay:0.52s;color:var(--hero-word);}
+.word-anim .l10{animation-delay:0.58s;color:var(--cb-accent);}
+.word-anim .l11{animation-delay:0.64s;color:var(--hero-word);}
+.word-anim .l12{animation-delay:0.70s;color:var(--cb-2);}
+.word-anim .l13{animation-delay:0.76s;color:var(--hero-word);}
+.word-anim .l14{animation-delay:0.82s;color:var(--cb-accent);}
+@keyframes kcomSlide{0%{opacity:0;transform:translateX(-20px);}100%{opacity:1;transform:translateX(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="compare">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--frame" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line dim" d="M0 12H900"/>
+        <path class="kit-line dim" d="M0 192H900"/>
+        <g class="kit-line">
+          <path d="M30 12v18"/><path d="M870 12v18"/><path d="M30 192v-18"/><path d="M870 192v-18"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="compare"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">m</span><span class="letter l4">p</span><span class="letter l5">a</span><span class="letter l6">r</span><span class="letter l7">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /kəmˈpeə/ &nbsp;·&nbsp; 美 /kəmˈper/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">compare &nbsp; 比较、对比（放在一起看差别） | 把……比作（compare to）</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">拉丁 com-（一起）+ par（相等）→ comparare＝把两个摆到一起看</span>（par 是拉丁语的「相等」——pair（一对）、peer（同辈）、parity（对等）都从这儿来。前面加 com-（一起），comparare 就是「把两样东西并排放着，看它们是不是一样」。所以比较从来不是「看一个」，而是「先摆两个」：摆不平，才看得出高下。英语里 compare with 是并排看差别，compare to 是「说它像另一个」（把 A 比作 B），两条路都从「并排」出发，只是一个求异、一个求同。）&nbsp;→&nbsp; "并排摆好 → 看是否相等 → 比出差别（compare with）→ 说它像（compare to）→ comparison＝比较" → <b>比较、对比（放在一起看差别） | 把……比作（compare to）</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">n.</div><div class="w">comparison</div><div class="p">/kəmˈpærɪsn/</div><div class="m">比较；比喻</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">comparable</div><div class="p">/ˈkɒmpərəbl/</div><div class="m">可比的、相当的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">comparative</div><div class="p">/kəmˈpærətɪv/</div><div class="m">比较的；（语法）比较级</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">peer</div><div class="p">/pɪə(r)/</div><div class="m">同辈、同龄人（par 线）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">pair</div><div class="p">/peə(r)/</div><div class="m">一对（两相等）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">parity</div><div class="p">/ˈpærəti/</div><div class="m">平等、对等</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">compare</span> = 房间里，女子把两个背包一左一右挂在两只手上，同时提起来掂了掂：左边那个深绿、肩带厚，右边那个浅褐、口袋多；她侧过脸，目光在两者之间来回挪了两次，眉头一点点拧起来——不比不知道，一比就难选。</p>
+          <p class="ic-sub">com-（一起）+ par（相等）：先摆两个，才看得出</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/compare.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">compare A with B</div><div class="meaning">把 A 与 B 作比较</div></div>
+        <div class="collo"><div class="pattern">compare A to B</div><div class="meaning">把 A 比作 B</div></div>
+        <div class="collo"><div class="pattern">compared with</div><div class="meaning">与……相比</div></div>
+        <div class="collo"><div class="pattern">be compared to</div><div class="meaning">被比作</div></div>
+        <div class="collo"><div class="pattern">compare notes</div><div class="meaning">交换意见</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en"><em class="hl">compare</em>d with last year, prices have risen by ten percent.</p>
+          <p class="cn">与去年相比，物价上涨了百分之十。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">It is unfair to <em class="hl">compare</em> these two writers.</p>
+          <p class="cn">把这两位作家放在一起比较并不公平。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Life in the countryside is often <em class="hl">compare</em>d to a slow river.</p>
+          <p class="cn">乡村生活常被比作一条缓慢的河。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Let's <em class="hl">compare</em> the prices before we decide.</p>
+          <p class="cn">我们先比比价格再决定。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">with 比差别，to 比相似</span>
+          compare with 是「并排看不同」，compare to 是「说它像另一个」。现代英语里 with 也能用于比喻，但考试按传统区分最稳。<br>
+          <span class="wrong">He compared her voice with a bell.（想表达「像铃铛」时）</span> → <span class="right">He compared her voice to a bell.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">compared with 是分词短语</span>
+          句首作状语时用 Compared with/to，不能再加 being，也不用 Comparing（那会变成「正在比较的人」）。<br>
+          <span class="wrong">Comparing with last year, sales are up.</span> → <span class="right">Compared with last year, sales are up.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">compare 后面不加 that 从句</span>
+          compare 是及物动词，接宾语，不能直接跟 that 从句说「比较出……」。要用 comparison，或写 comparing A with B, we find that…<br>
+          <span class="wrong">Compare that he is taller.</span> → <span class="right">Comparing the two, we find that he is taller.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>compare</td><td>比较（并排看）</td><td class="chant">compare A with B</td></tr>
+          <tr><td>contrast</td><td>对比（突出差异）</td><td class="chant">contrast A with B</td></tr>
+          <tr><td>differ</td><td>不同（不及物）</td><td class="chant">A differs from B</td></tr>
+          <tr><td>distinguish</td><td>区分（分清两者）</td><td class="chant">distinguish right from wrong</td></tr>
+          <tr><td>match</td><td>相配、匹敌</td><td class="chant">match the curtains</td></tr>
+          <tr><td>measure</td><td>量（拿尺子比）</td><td class="chant">measure the length</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：并排比较 compare，突出差异 contrast，本身不同 differ，分清两者 distinguish，配得上一对 match，量一量尺寸 measure。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence"><span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ompare</span>d with last year, sales have doubled.</p>
+          <p class="fill-hint">提示：<b>Compared with 与……相比</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Don't <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ompare</span> your child to others.</p>
+          <p class="fill-hint">提示：<b>compare to 把……比作</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">We <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ompared</span> the two plans carefully.</p>
+          <p class="fill-hint">提示：<b>动词过去式：比较</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The two designs <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">iffer</span> greatly from each other.</p>
+          <p class="fill-hint">提示：<b>辨析：differ from 不同</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">It is hard to <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">istinguish</span> him from his brother.</p>
+          <p class="fill-hint">提示：<b>辨析：区分用 distinguish</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>compare</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="In a room a woman holds a backpack on each hand at the same time and lifts them to weigh one against the other: the left one is dark green with thick straps, the right one light brown with more pockets; she turns her face and shifts her eyes twice between them, her brow slowly drawing tight."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述两只手各拎一个包、来回看的女子</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记住 com-（一起）+ par（相等），比较是先摆两个</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>分清 compare with（异）与 compare to（同）</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>记牢句首用 Compared with</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+{
+  "word": "various",
+  "ipaUK": "ˈveəriəs",
+  "ipaUS": "ˈveriəs",
+  "pos": "adj.",
+  "gloss": "各种各样的、不同的（好几个种类） | 多方面的",
+  "skin": {
+    "name": "一个摊一个样",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#FAF4E7", "paper2": "#E7DBC0",
+      "accent": "#A45E32", "accentSoft": "#F2DCC9",
+      "c2": "#3F6570", "c2Soft": "#D8E4E7",
+      "c3": "#8A8438", "c3Soft": "#EDE9CC",
+      "ink": "#221C14", "deep": "#2C2216"
+    }
+  },
+  "root": {
+    "stem": "拉丁 varius（斑驳的、杂色的）→ variare（变）→ various＝各式各样",
+    "origin": "varius 在拉丁语里形容的是「一块地这儿的颜色和那儿不一样」——斑斑驳驳、说不齐。由它生出的 variare 是「变化」，various 落到英语里指「好几个不一样的」。注意这个词的重点不在「多」，而在「不一样」：一百个一模一样的杯子不是 various，三个形状各异的杯子才是。同一条线上：vary（变）、variety（多样、品种）、variable（可变的、变量）、invariable（不变的）——全在说「变不变、齐不齐」。",
+    "sense": "斑驳不齐 → 变 → 好几个不一样的（各种各样的）→ variety＝多样 → variable＝可变的"
+  },
+  "family": [
+    { "pos": "v.", "w": "vary", "p": "/ˈveəri/", "m": "变化、不同" },
+    { "pos": "n.", "w": "variety", "p": "/vəˈraɪəti/", "m": "多样性；品种" },
+    { "pos": "n.", "w": "variation", "p": "/ˌveəriˈeɪʃn/", "m": "变化、差异" },
+    { "pos": "adj.", "w": "variable", "p": "/ˈveəriəbl/", "m": "可变的；变量" },
+    { "pos": "adj.", "w": "invariable", "p": "/ɪnˈveəriəbl/", "m": "不变的" },
+    { "pos": "adj.", "w": "variegated", "p": "/ˈveəriɡeɪtɪd/", "m": "斑驳的、杂色的（本义）" }
+  ],
+  "scene": {
+    "main": "集市一条街上摊位挨着摊位：左边挂着几张彩色地毯，中间一车橙子和柠檬堆得冒尖，右边摊上摆着一排陶罐和铜壶，再往后是布料和编织筐；走道上人来回穿行，眼睛不知该往哪边放——没有两个摊是同一个样",
+    "sub": "varius＝斑驳不齐：不是「多」，是「不一样」",
+    "template": "various",
+    "labels": ["没有两个摊是一个样"]
+  },
+  "collocations": [
+    { "pattern": "various kinds of", "meaning": "各种各样的（后接复数）" },
+    { "pattern": "for various reasons", "meaning": "由于种种原因" },
+    { "pattern": "at various times", "meaning": "在不同时候" },
+    { "pattern": "in various ways", "meaning": "以多种方式" },
+    { "pattern": "various aspects of", "meaning": "……的各个方面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "People leave home for {{w}} reasons.",
+      "cn": "人们离家外出的原因多种多样。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop sells {{w}} kinds of tea.",
+      "cn": "这家店卖各种茶叶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We met at {{w}} times during the year.",
+      "cn": "这一年里我们在不同时候见过面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The report covers {{w}} aspects of the problem.",
+      "cn": "这份报告涉及该问题的多个方面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "various 后面接复数",
+      "text": "various 修饰可数名词时用复数：various kinds、various reasons。不能说 various kind。",
+      "wrong": "various kind of book",
+      "right": "various kinds of books"
+    },
+    {
+      "tip": "various 与 variety",
+      "text": "various 是形容词（各种各样的），variety 是名词（多样性、品种）。a variety of＝各种各样的，也能当形容词用。",
+      "wrong": "There are various of books.",
+      "right": "There are various books. / There is a variety of books."
+    },
+    {
+      "tip": "various 不用于「同一个东西的多个」",
+      "text": "various 强调「不一样」。说「我读了同一本书三次」不能用 various times，那是 three times。",
+      "wrong": "I read it at various times.（想说读了三次同一本）",
+      "right": "I read it three times."
+    }
+  ],
+  "compare": {
+    "rows": [
+      ["various", "各种各样的（不一样）", "various reasons"],
+      ["different", "不同的（两两有别）", "different answers"],
+      ["several", "几个（数量）", "several days"],
+      ["diverse", "多样的（差异更大、更正式）", "a diverse culture"],
+      ["a variety of", "各种各样的（名词短语）", "a variety of fruits"],
+      ["multiple", "多个的（数量）", "multiple choice"]
+    ],
+    "chant": "不一样 various，两两有别 different，数几个 several，差异大 diverse，名词短语 a variety of，数量多个 multiple。"
+  },
+  "fills": [
+    { "sentence": "They left for ___ reasons.", "answer": "various", "hint": "种种原因" },
+    { "sentence": "The stall sells ___ kinds of bread.", "answer": "various", "hint": "各种（后接复数）" },
+    { "sentence": "We discussed it in ___ ways.", "answer": "various", "hint": "以多种方式" },
+    { "sentence": "The city has a ___ population.", "answer": "diverse", "hint": "辨析：差异大用 diverse" },
+    { "sentence": "She stayed there for ___ days.", "answer": "several", "hint": "辨析：数量几个" }
+  ],
+  "review": [
+    "复述一条街上地毯、水果、陶罐、布料挨着排开的画面",
+    "记住 varius＝斑驳不齐，重点是「不一样」不是「多」",
+    "分清 various（形容词）与 variety（名词）",
+    "记牢 various 后接复数名词"
+  ],
+  "writeSample": "Along one street of the market the stalls stand shoulder to shoulder: coloured rugs hang on the left, a cart of oranges and lemons is heaped high in the middle, rows of clay jars and copper pots fill the right, and cloth and woven baskets continue behind, while people thread along the aisle."
+}
