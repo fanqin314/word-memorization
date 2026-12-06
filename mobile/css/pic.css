@@ -1,10 +1,16 @@
 /* ==========================================================================
-   pic.css —— 图片模式（一词三题：看句选图 / 看词选图 / 英文选意）
-   只在切到图片模式时由 app.js 注入，不进首屏
+   pic.css —— 题目模式（看图选词 / 看词选图 / 混合练习）
+   只在切到题目模式时由 app.js 注入，不进首屏
    ========================================================================== */
+/* 题目模式复用卡片页外壳，只把牌堆换成题目区 */
+.pic-mode .deck-mask,
+.pic-mode .stack,
+.pic-mode .mini-card{display:none;}
+.pic-host{position:relative;flex:1;min-height:0;overflow:auto;}
+
 .pic-wrap{
   display:flex;flex-direction:column;gap:12px;
-  padding:14px 16px 28px;
+  padding:14px 16px 24px;
   min-height:100%;
 }
 .pic-head{
@@ -16,8 +22,7 @@
   background:var(--ac);color:#fff;font-weight:700;letter-spacing:.02em;
 }
 .pic-head .pic-step{flex:1;}
-.pic-head .pic-pos b,.pic-head .pic-pos i{font-style:normal;}
-.pic-head .pic-pos i{opacity:.45;padding:0 1px;}
+.pic-head .pic-pos i{font-style:normal;opacity:.45;padding:0 1px;}
 
 .pic-prog{height:6px;border-radius:var(--r-pill);background:var(--rule);overflow:hidden;}
 .pic-prog i{display:block;height:100%;background:var(--ac);transition:width .32s var(--ease);}
@@ -44,13 +49,20 @@
   margin-left:auto;border:1px solid var(--rule);
 }
 
+/* 看图选词：一张大图压在上面 */
+.pic-figure{
+  border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;
+  background:#fff;aspect-ratio:16/10;
+}
+.pic-figure img{display:block;width:100%;height:100%;object-fit:cover;}
+
 .pic-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
 .pic-opt{
   position:relative;padding:0;overflow:hidden;
   aspect-ratio:1/1;
   border:2px solid var(--rule);border-radius:var(--r-md);
   background:var(--card);cursor:pointer;
-  transition:transform .16s var(--ease),border-color .16s var(--ease);
+  transition:transform .16s var(--ease),border-color .16s var(--ease),background .16s var(--ease);
 }
 .pic-opt:active{transform:scale(.985);}
 .pic-opt img{display:block;width:100%;height:100%;object-fit:cover;}
@@ -65,43 +77,7 @@
 .pic-opt.ok::after{content:'✓';background:var(--moss);}
 .pic-opt.bad::after{content:'✕';background:var(--clay);}
 
-.pic-opts.text{grid-template-columns:1fr;gap:8px;}
-.pic-opt.text{
-  aspect-ratio:auto;min-height:56px;
-  display:flex;align-items:center;justify-content:center;
-  padding:12px 14px;text-align:center;
-  font-family:var(--sans);font-size:.95rem;line-height:1.45;color:var(--ink);
-}
-
-.pic-result{
-  display:flex;flex-direction:column;align-items:center;gap:8px;
-  padding:28px 18px;margin-top:6px;
-  background:var(--card);border:1px solid var(--rule);border-radius:var(--r-lg);
-  font-family:var(--sans);text-align:center;
-}
-.pic-result .r-kicker{font-size:.78rem;color:var(--ink-faint);}
-.pic-result .r-word{font-family:var(--display);font-size:1.9rem;letter-spacing:-.02em;}
-.pic-result .r-gloss{font-size:.9rem;color:var(--ink-mute);}
-.pic-result .r-score{margin-top:6px;font-size:.9rem;color:var(--ink-mute);}
-.pic-result .r-score b{font-size:1.2rem;color:var(--ac);}
-
-.pic-foot{display:flex;gap:10px;margin-top:auto;padding-top:6px;}
-.pic-btn{
-  flex:1;padding:13px 16px;
-  border:0;border-radius:var(--r-pill);
-  background:var(--ac);color:#fff;
-  font-family:var(--sans);font-size:.96rem;font-weight:700;
-  cursor:pointer;
-}
-.pic-btn.ghost{background:var(--ink);}
-.pic-btn:active{transform:scale(.99);}
-
-/* ---- 看图选词：大图 + 单词选项 ---- */
-.pic-figure{
-  border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;
-  background:#fff;aspect-ratio:16/10;
-}
-.pic-figure img{display:block;width:100%;height:100%;object-fit:cover;}
+/* 单词选项：文字按钮 */
 .pic-opt.word{
   aspect-ratio:auto;min-height:66px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
@@ -112,11 +88,38 @@
 .pic-opt.word.ok{border-color:var(--moss);background:rgba(90,130,90,.06);}
 .pic-opt.word.bad{border-color:var(--clay);background:rgba(180,90,70,.06);}
 
-/* ---- 反馈条 ---- */
-.pic-tip{
-  flex:1;display:flex;align-items:center;
-  font-family:var(--sans);font-size:.85rem;line-height:1.4;
+/* 释义选项：整行文字 */
+.pic-opts.text{grid-template-columns:1fr;gap:8px;}
+.pic-opt.text{
+  aspect-ratio:auto;min-height:56px;
+  display:flex;align-items:center;justify-content:center;
+  padding:12px 14px;text-align:center;
+  font-family:var(--sans);font-size:.95rem;line-height:1.45;color:var(--ink);
 }
-.pic-tip.ok{color:var(--moss);}
-.pic-tip.bad{color:var(--clay);}
-.pic-foot .pic-btn{flex:0 0 auto;padding:13px 22px;}
+
+/* 连错三次弹出的单词卡 */
+.pic-sheet{
+  position:fixed;inset:0;z-index:120;
+  display:flex;align-items:center;justify-content:center;
+  padding:18px;font-family:var(--sans);
+}
+.pic-sheet .ps-mask{position:absolute;inset:0;background:rgba(20,24,28,.55);}
+.ps-panel{
+  position:relative;width:min(340px,84vw);max-height:84vh;overflow:auto;
+  display:flex;flex-direction:column;gap:8px;
+  padding:14px;border-radius:var(--r-lg);
+  background:var(--card);box-shadow:0 20px 60px rgba(0,0,0,.35);
+  animation:psIn .22s var(--ease);
+}
+.ps-figure{border-radius:var(--r-md);overflow:hidden;aspect-ratio:16/10;background:#fff;}
+.ps-figure img{display:block;width:100%;height:100%;object-fit:cover;}
+.ps-word{display:flex;align-items:baseline;gap:8px;}
+.ps-word b{font-family:var(--display);font-size:1.6rem;letter-spacing:-.02em;}
+.ps-word .ipa{font-family:var(--mono);font-size:.8rem;color:var(--ink-faint);}
+.ps-gloss{margin:0;font-size:.95rem;color:var(--ink);}
+.ps-scene{margin:0;font-size:.85rem;line-height:1.6;color:var(--ink-mute);}
+.ps-close{
+  margin-top:6px;padding:12px;border:0;border-radius:var(--r-pill);
+  background:var(--ac);color:#fff;font-weight:700;font-size:.92rem;
+}
+@keyframes psIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}

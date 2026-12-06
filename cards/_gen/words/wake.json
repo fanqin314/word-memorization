@@ -1,0 +1,206 @@
+{
+  "word": "wake",
+  "ipaUK": "weɪk",
+  "ipaUS": "weɪk",
+  "pos": "v.",
+  "gloss": "醒来 · 叫醒",
+  "skin": {
+    "name": "睁眼那一刻",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "beam",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F2E6",
+      "paper2": "#E6DAC4",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1E1A17",
+      "deep": "#26201B"
+    }
+  },
+  "root": {
+    "stem": "wacan（醒）",
+    "origin": "古英语 wacan＝醒来、警醒",
+    "sense": "从睡里回到清醒"
+  },
+  "scene": {
+    "main": "床上一个人刚睁开眼半坐起来，被子堆在腰间；窗外阳光直照进来，床头小桌上放着水杯和书，地板上有一道长长的光带",
+    "sub": "从睡里回来，就是 wake",
+    "template": "wake",
+    "labels": [
+      "睁开眼"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "awake",
+      "p": "/əˈweɪk/",
+      "m": "醒来；唤醒"
+    },
+    {
+      "pos": "adj.",
+      "w": "asleep",
+      "p": "/əˈsliːp/",
+      "m": "睡着的"
+    },
+    {
+      "pos": "v.",
+      "w": "waken",
+      "p": "/ˈweɪkən/",
+      "m": "醒来；弄醒"
+    },
+    {
+      "pos": "n.",
+      "w": "wake",
+      "p": "/weɪk/",
+      "m": "守灵；尾流"
+    },
+    {
+      "pos": "adj.",
+      "w": "awake",
+      "p": "/əˈweɪk/",
+      "m": "醒着的"
+    },
+    {
+      "pos": "v.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wake up",
+      "meaning": "醒来"
+    },
+    {
+      "pattern": "wake up early",
+      "meaning": "起得早"
+    },
+    {
+      "pattern": "wake sb up",
+      "meaning": "叫醒某人"
+    },
+    {
+      "pattern": "wake from sleep",
+      "meaning": "从睡梦中醒来"
+    },
+    {
+      "pattern": "keep awake",
+      "meaning": "保持清醒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I wake up at six every morning.",
+      "cn": "我每天早上六点醒来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please wake me up before seven.",
+      "cn": "请在七点前叫醒我。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She woke from a deep sleep.",
+      "cn": "她从熟睡中醒来。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "The noise kept him awake all night.",
+      "cn": "噪音让他整夜没睡着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wake up 与 wake",
+      "text": "wake up 更常用，指醒来；wake 单用偏书面。",
+      "wrong": "I wake early every day（口语不自然）",
+      "right": "I wake up early every day"
+    },
+    {
+      "tip": "叫醒某人 wake sb up",
+      "text": "宾语放 wake 和 up 中间；代词必须放中间。",
+      "wrong": "wake up him",
+      "right": "wake him up"
+    },
+    {
+      "tip": "awake 是形容词",
+      "text": "awake 多作表语\"醒着的\"，wake 是动词。",
+      "wrong": "I am wake now.",
+      "right": "I am awake now."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wake",
+        "醒来（动词）",
+        "wake up"
+      ],
+      [
+        "awake",
+        "醒着的（形容词）",
+        "stay awake"
+      ],
+      [
+        "asleep",
+        "睡着的",
+        "fall asleep"
+      ],
+      [
+        "sleep",
+        "睡觉（动词）",
+        "sleep well"
+      ],
+      [
+        "waken",
+        "弄醒（较正式）",
+        "waken the baby"
+      ]
+    ],
+    "chant": "醒来动词 wake，醒着 awake，睡着 asleep，睡觉 sleep，正式叫醒 waken。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ up at six every day.",
+      "answer": "wake",
+      "hint": "醒来"
+    },
+    {
+      "sentence": "Please ___ me up tomorrow.",
+      "answer": "wake",
+      "hint": "叫醒我"
+    },
+    {
+      "sentence": "The baby is still ___.",
+      "answer": "asleep",
+      "hint": "辨析：睡着的"
+    },
+    {
+      "sentence": "I could not stay ___ in class.",
+      "answer": "awake",
+      "hint": "辨析：醒着的"
+    },
+    {
+      "sentence": "He ___ well last night.",
+      "answer": "slept",
+      "hint": "辨析：睡觉"
+    }
+  ],
+  "review": [
+    "复述半坐起睁眼、阳光照进、地上一道光带的画面",
+    "记住 wacan＝醒，wake 是从睡里回来",
+    "分清 wake / awake / asleep",
+    "记牢 wake him up 宾语放中间"
+  ],
+  "writeSample": "In bed a person has just opened their eyes and half sat up, the blanket pooled at the waist; sunlight streams through the window, a cup and a book rest on the bedside table, and a long band of light lies across the floor."
+}

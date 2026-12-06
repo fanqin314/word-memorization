@@ -1,0 +1,206 @@
+{
+  "word": "remember",
+  "ipaUK": "rɪˈmembə(r)",
+  "ipaUS": "rɪˈmembər",
+  "pos": "v.",
+  "gloss": "记得 · 想起 · 记着做",
+  "skin": {
+    "name": "回头看",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 74,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E5D9C3",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1F1B18",
+      "deep": "#27211C"
+    }
+  },
+  "root": {
+    "stem": "re- + member",
+    "origin": "re-＝再，member＝记在心里，合起来是把事再放回心里",
+    "sense": "回头把那件事想起来"
+  },
+  "scene": {
+    "main": "窗边一位男士 坐着翻一本旧相册，手指按在其中一页上；阳台外是海和远山，旁边桌上放着杯子，他抬眼看向窗外像是在回想",
+    "sub": "回头去想，就是 remember",
+    "template": "remember",
+    "labels": [
+      "想起来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "memorize",
+      "p": "/ˈmeməraɪz/",
+      "m": "背诵；记住"
+    },
+    {
+      "pos": "n.",
+      "w": "memory",
+      "p": "/ˈmeməri/",
+      "m": "记忆"
+    },
+    {
+      "pos": "n.",
+      "w": "memorial",
+      "p": "/məˈmɔːriəl/",
+      "m": "纪念碑"
+    },
+    {
+      "pos": "v.",
+      "w": "remind",
+      "p": "/rɪˈmaɪnd/",
+      "m": "提醒"
+    },
+    {
+      "pos": "v.",
+      "w": "forget",
+      "p": "/fəˈɡet/",
+      "m": "忘记"
+    },
+    {
+      "pos": "n.",
+      "w": "remembrance",
+      "p": "/rɪˈmembrəns/",
+      "m": "回忆；纪念"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "remember to do",
+      "meaning": "记得去做（未做）"
+    },
+    {
+      "pattern": "remember doing",
+      "meaning": "记得做过（已做）"
+    },
+    {
+      "pattern": "remember me to",
+      "meaning": "代我向……问好"
+    },
+    {
+      "pattern": "as far as I remember",
+      "meaning": "就我记得的"
+    },
+    {
+      "pattern": "remember by heart",
+      "meaning": "背下来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Remember to lock the door.",
+      "cn": "记得锁门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I remember meeting him once.",
+      "cn": "我记得见过他一次。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "As far as I remember, it happened in June.",
+      "cn": "就我所记得的，那事发生在六月。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "Please remember me to your mother.",
+      "cn": "请代我向你母亲问好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "remember to do 与 doing",
+      "text": "to do 是\"记得去做\"（还没做），doing 是\"记得做过\"（已做）。",
+      "wrong": "I remember to lock the door yesterday.",
+      "right": "I remember locking the door yesterday."
+    },
+    {
+      "tip": "remember 与 remind",
+      "text": "remember 自己记得，remind 是别人提醒。",
+      "wrong": "Please remember me of the meeting.",
+      "right": "Please remind me of the meeting."
+    },
+    {
+      "tip": "记在心里用 remember",
+      "text": "背单词 memorize 更强调刻意记忆。",
+      "wrong": "I memorized to close the window.",
+      "right": "I remembered to close the window."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "remember",
+        "记得（自动想起）",
+        "remember doing"
+      ],
+      [
+        "memorize",
+        "背诵（刻意记）",
+        "memorize a poem"
+      ],
+      [
+        "remind",
+        "提醒（别人）",
+        "remind me of it"
+      ],
+      [
+        "memory",
+        "记忆（名词）",
+        "a good memory"
+      ],
+      [
+        "forget",
+        "忘记",
+        "forget to do"
+      ]
+    ],
+    "chant": "自己想起 remember，刻意背 memorize，提醒别人 remind，记忆名词 memory，反过来 forget。"
+  },
+  "fills": [
+    {
+      "sentence": "___ to call me when you arrive.",
+      "answer": "Remember",
+      "hint": "记得去做"
+    },
+    {
+      "sentence": "I ___ meeting her before.",
+      "answer": "remember",
+      "hint": "记得做过"
+    },
+    {
+      "sentence": "Please ___ me of the time.",
+      "answer": "remind",
+      "hint": "辨析：提醒"
+    },
+    {
+      "sentence": "He has a good ___.",
+      "answer": "memory",
+      "hint": "辨析：记忆力"
+    },
+    {
+      "sentence": "Don't ___ your homework.",
+      "answer": "forget",
+      "hint": "辨析：忘记"
+    }
+  ],
+  "review": [
+    "复述翻旧相册、手指按页、抬眼看海的画面",
+    "记住 re-＝再、member＝心里，再放回心里",
+    "分清 remember to do / doing",
+    "记牢 remember 与 remind 的区别"
+  ],
+  "writeSample": "By a window a man turns the pages of an old photo album, one finger pressed on a page; beyond the balcony lie the sea and distant hills, a cup rests on the side table, and he looks up as if recalling something."
+}

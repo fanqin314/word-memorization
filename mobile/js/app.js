@@ -67,11 +67,26 @@ function ensurePic(){
 function renderDeckByMode(){
   if(deckMode === 'card'){ renderDeckShell(); return; }
   ensurePic().then(ok => {
-    if(ok){ setPicMode(deckMode); renderPic(); return; }
-    deckMode = 'card';
-    try{ localStorage.setItem(MODE_KEY, 'card'); }catch(e){}
+    if(!ok){
+      deckMode = 'card';
+      try{ localStorage.setItem(MODE_KEY, 'card'); }catch(e){}
+      renderDeckShell();
+      toast('题目模式没加载下来，已切回卡片');
+      return;
+    }
+    setPicMode(deckMode);
+    /* 仍用卡片页的外壳，顶栏的牌组、撤回、遮答案、音效都保留 */
     renderDeckShell();
-    toast('题目模式没加载下来，已切回卡片');
+    const wrap = document.querySelector('#view-deck .deck-wrap');
+    if(wrap) wrap.classList.add('pic-mode');
+    const stage = document.getElementById('deckStage');
+    if(stage && !document.getElementById('picHost')){
+      const host = document.createElement('div');
+      host.id = 'picHost';
+      host.className = 'pic-host';
+      stage.appendChild(host);
+    }
+    renderPic();
   });
 }
 /* ---- 长按弹出半圆扇形菜单：滑到哪一项就高亮哪一项，松手生效 ---- */

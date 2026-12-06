@@ -1,0 +1,206 @@
+{
+  "word": "born",
+  "ipaUK": "bɔːn",
+  "ipaUS": "bɔːrn",
+  "pos": "adj./v.",
+  "gloss": "出生的 · 生来就是",
+  "skin": {
+    "name": "刚出生那一下",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "beran（生育）",
+    "origin": "古英语 beran＝生、承载，borne/born 是其过去分词",
+    "sense": "被生下来那一刻"
+  },
+  "scene": {
+    "main": "床上一个人抱着刚包好的婴儿，被子拉到胸口；窗外阳光照进来，墙上挂着小画，床头柜上放着一盏灯",
+    "sub": "被生下来，就是 born",
+    "template": "born",
+    "labels": [
+      "生下来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "birth",
+      "p": "/bɜːθ/",
+      "m": "出生"
+    },
+    {
+      "pos": "n.",
+      "w": "birthday",
+      "p": "/ˈbɜːθdeɪ/",
+      "m": "生日"
+    },
+    {
+      "pos": "v.",
+      "w": "bear",
+      "p": "/beə(r)/",
+      "m": "生（孩子）；承受"
+    },
+    {
+      "pos": "adj.",
+      "w": "born",
+      "p": "/bɔːn/",
+      "m": "天生的"
+    },
+    {
+      "pos": "n.",
+      "w": "newborn",
+      "p": "/ˈnjuːbɔːn/",
+      "m": "新生儿"
+    },
+    {
+      "pos": "n.",
+      "w": "origin",
+      "p": "/ˈɒrɪdʒɪn/",
+      "m": "出身；起源"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be born in",
+      "meaning": "出生于（某地/某时）"
+    },
+    {
+      "pattern": "be born on",
+      "meaning": "出生于（某日）"
+    },
+    {
+      "pattern": "born in 2005",
+      "meaning": "2005年出生"
+    },
+    {
+      "pattern": "born and raised",
+      "meaning": "出生长大"
+    },
+    {
+      "pattern": "a born leader",
+      "meaning": "天生的领导者"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I was born in a small town.",
+      "cn": "我出生在一个小镇。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was born on May 5th.",
+      "cn": "她出生于五月五日。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is a born singer.",
+      "cn": "他是个天生的歌手。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "They were born and raised in Beijing.",
+      "cn": "他们在北京出生长大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be born in + 年/地，on + 日",
+      "text": "大时间地点用 in，具体某日用 on。",
+      "wrong": "born on 2005",
+      "right": "born in 2005"
+    },
+    {
+      "tip": "born 与 borne",
+      "text": "被动\"被生\"用 born；主动\"生育\"的完成态多用 borne。",
+      "wrong": "She has born three children.",
+      "right": "She has borne three children."
+    },
+    {
+      "tip": "born 常作定语",
+      "text": "a born teacher 指\"天生的老师\"。",
+      "wrong": "a teacher born（语序错）",
+      "right": "a born teacher"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "born",
+        "出生的（被动）",
+        "be born in 2005"
+      ],
+      [
+        "birth",
+        "出生（名词）",
+        "date of birth"
+      ],
+      [
+        "bear",
+        "生；承受（动词）",
+        "bear a child"
+      ],
+      [
+        "newborn",
+        "新生儿",
+        "a newborn baby"
+      ],
+      [
+        "origin",
+        "出身；起源",
+        "of humble origin"
+      ]
+    ],
+    "chant": "被生用 born，出生名词 birth，生孩子动词 bear，刚生下 newborn，来历 origin。"
+  },
+  "fills": [
+    {
+      "sentence": "I was ___ in 2005.",
+      "answer": "born",
+      "hint": "出生"
+    },
+    {
+      "sentence": "Her date of ___ is June 3rd.",
+      "answer": "birth",
+      "hint": "辨析：名词出生"
+    },
+    {
+      "sentence": "She has ___ two children.",
+      "answer": "borne",
+      "hint": "辨析：主动生育完成态"
+    },
+    {
+      "sentence": "He is a ___ leader.",
+      "answer": "born",
+      "hint": "天生的"
+    },
+    {
+      "sentence": "The baby is a ___.",
+      "answer": "newborn",
+      "hint": "辨析：新生儿"
+    }
+  ],
+  "review": [
+    "复述床上抱婴儿、阳光进窗、床头灯的画面",
+    "记住 beran＝生，born 是被生下来",
+    "分清 born / birth / bear",
+    "记牢 be born in 年、on 日"
+  ],
+  "writeSample": "On the bed a person cradles a freshly wrapped baby, the blanket pulled to the chest; sunlight comes through the window, a small picture hangs on the wall and a lamp sits on the bedside table."
+}

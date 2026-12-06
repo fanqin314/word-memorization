@@ -1,0 +1,206 @@
+{
+  "word": "paint",
+  "ipaUK": "peɪnt",
+  "ipaUS": "peɪnt",
+  "pos": "v./n.",
+  "gloss": "涂 · 画 · 颜料",
+  "skin": {
+    "name": "刷子和颜料",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E4D8C0",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1E1A17",
+      "deep": "#26211C"
+    }
+  },
+  "root": {
+    "stem": "pingere（涂画）",
+    "origin": "拉丁 pingere＝涂、画，pictus 是其过去分词",
+    "sense": "拿刷子把颜色抹上去"
+  },
+  "scene": {
+    "main": "窗边一张矮凳上放着蓝色圆凳面，旁边地上摆着滚筒刷、刷子和打开的颜料罐；有人正弯腰用刷子往木面上涂色，地面散着几道新涂的痕迹",
+    "sub": "把颜色抹上去，就是 paint",
+    "template": "paint",
+    "labels": [
+      "抹上去"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "绘画；画作"
+    },
+    {
+      "pos": "n.",
+      "w": "painter",
+      "p": "/ˈpeɪntə(r)/",
+      "m": "画家；油漆工"
+    },
+    {
+      "pos": "n.",
+      "w": "picture",
+      "p": "/ˈpɪktʃə(r)/",
+      "m": "图画"
+    },
+    {
+      "pos": "adj.",
+      "w": "picturesque",
+      "p": "/ˌpɪktʃəˈresk/",
+      "m": "如画的"
+    },
+    {
+      "pos": "n.",
+      "w": "pigment",
+      "p": "/ˈpɪɡmənt/",
+      "m": "颜料"
+    },
+    {
+      "pos": "n.",
+      "w": "portrait",
+      "p": "/ˈpɔːtreɪt/",
+      "m": "肖像"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "paint a picture",
+      "meaning": "画一幅画"
+    },
+    {
+      "pattern": "paint the wall",
+      "meaning": "刷墙"
+    },
+    {
+      "pattern": "oil paint",
+      "meaning": "油画颜料"
+    },
+    {
+      "pattern": "paint in red",
+      "meaning": "涂成红色"
+    },
+    {
+      "pattern": "wet paint",
+      "meaning": "油漆未干"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She likes to paint pictures in her free time.",
+      "cn": "她空闲时喜欢画画。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They painted the wall blue.",
+      "cn": "他们把墙刷成蓝色。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The children are painting a big picture together.",
+      "cn": "孩子们正在一起画一幅大画。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "Be careful, the paint is still wet.",
+      "cn": "小心，油漆还没干。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "paint 与 draw",
+      "text": "paint 用颜料涂画，draw 用笔线条画。",
+      "wrong": "draw the wall blue",
+      "right": "paint the wall blue"
+    },
+    {
+      "tip": "涂成某色用颜色形容词",
+      "text": "paint sth + 颜色，不是 paint sth with 颜色。",
+      "wrong": "paint the door with red",
+      "right": "paint the door red"
+    },
+    {
+      "tip": "painting 是画作",
+      "text": "a painting 指一幅画，不是\"涂\"的动作。",
+      "wrong": "I bought a paint of flowers.",
+      "right": "I bought a painting of flowers."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "paint",
+        "涂；颜料",
+        "oil paint"
+      ],
+      [
+        "draw",
+        "画（线条）",
+        "draw a line"
+      ],
+      [
+        "painting",
+        "画作",
+        "a fine painting"
+      ],
+      [
+        "picture",
+        "图画（总称）",
+        "a picture book"
+      ],
+      [
+        "pigment",
+        "颜料（成分）",
+        "natural pigment"
+      ]
+    ],
+    "chant": "用色涂 paint，用笔勾 draw，成品 painting，统称 picture，原料 pigment。"
+  },
+  "fills": [
+    {
+      "sentence": "Let's ___ the wall white.",
+      "answer": "paint",
+      "hint": "刷（墙）"
+    },
+    {
+      "sentence": "She can ___ a horse with a pencil.",
+      "answer": "draw",
+      "hint": "辨析：线条画"
+    },
+    {
+      "sentence": "This ___ of flowers is beautiful.",
+      "answer": "painting",
+      "hint": "辨析：画作"
+    },
+    {
+      "sentence": "The artist mixed the ___.",
+      "answer": "paint",
+      "hint": "颜料"
+    },
+    {
+      "sentence": "This is a ___ book for children.",
+      "answer": "picture",
+      "hint": "辨析：图画总称"
+    }
+  ],
+  "review": [
+    "复述弯腰涂木面、滚筒刷和颜料罐散落的画面",
+    "记住 pingere＝涂画，paint 是把颜色抹上去",
+    "分清 paint / draw / painting",
+    "记牢 paint the wall blue 不加 with"
+  ],
+  "writeSample": "By the window a blue round stool stands on a low bench; a roller brush, a flat brush and an open paint can lie on the floor, where a person bends to color a wooden surface and fresh strokes scatter nearby."
+}

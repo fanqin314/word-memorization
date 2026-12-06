@@ -1,0 +1,206 @@
+{
+  "word": "juice",
+  "ipaUK": "dʒuːs",
+  "ipaUS": "dʒuːs",
+  "pos": "n.",
+  "gloss": "果汁 · 汁液",
+  "skin": {
+    "name": "挤出来的那杯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F8F1E3",
+      "paper2": "#E6D8BE",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "jus（汁）",
+    "origin": "拉丁 jus＝汤汁、汁液",
+    "sense": "水果里挤出来的那口"
+  },
+  "scene": {
+    "main": "两只手把半个橙子挤在玻璃杯上方，橙色汁水正落进杯里；旁边摆着几个完整橙子和切开的半个，背景是大片绿叶和阳光",
+    "sub": "挤出来的那口，就是 juice",
+    "template": "juice",
+    "labels": [
+      "挤出来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "orange",
+      "p": "/ˈɒrɪndʒ/",
+      "m": "橙子"
+    },
+    {
+      "pos": "n.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "饮料"
+    },
+    {
+      "pos": "n.",
+      "w": "soda",
+      "p": "/ˈsəʊdə/",
+      "m": "汽水"
+    },
+    {
+      "pos": "n.",
+      "w": "milkshake",
+      "p": "/ˈmɪlkʃeɪk/",
+      "m": "奶昔"
+    },
+    {
+      "pos": "v.",
+      "w": "squeeze",
+      "p": "/skwiːz/",
+      "m": "挤（汁）"
+    },
+    {
+      "pos": "n.",
+      "w": "lemonade",
+      "p": "/ˌleməˈneɪd/",
+      "m": "柠檬水"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "orange juice",
+      "meaning": "橙汁"
+    },
+    {
+      "pattern": "a glass of juice",
+      "meaning": "一杯果汁"
+    },
+    {
+      "pattern": "fresh juice",
+      "meaning": "鲜榨果汁"
+    },
+    {
+      "pattern": "fruit juice",
+      "meaning": "果汁"
+    },
+    {
+      "pattern": "squeeze the juice",
+      "meaning": "榨汁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I'd like a glass of orange juice.",
+      "cn": "我想要一杯橙汁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She squeezed the juice from two oranges.",
+      "cn": "她榨了两个橙子的汁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Fruit juice is a healthy drink.",
+      "cn": "果汁是一种健康饮品。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "Would you like some fresh juice?",
+      "cn": "要不要来点鲜榨果汁？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "juice 不可数",
+      "text": "juice 是物质名词，量化用 a glass of / some。",
+      "wrong": "two juices（指两杯要说 two glasses of juice）",
+      "right": "two glasses of juice"
+    },
+    {
+      "tip": "果汁与饮料",
+      "text": "juice 专指果汁/汁液，drink 泛指饮料。",
+      "wrong": "I bought a juice of orange（不自然）",
+      "right": "I bought some orange juice"
+    },
+    {
+      "tip": "榨汁用 squeeze",
+      "text": "squeeze the juice from/of 表示从……榨汁。",
+      "wrong": "press the juice of an orange",
+      "right": "squeeze the juice from an orange"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "juice",
+        "果汁（汁液）",
+        "orange juice"
+      ],
+      [
+        "drink",
+        "饮料（总称）",
+        "a cold drink"
+      ],
+      [
+        "soda",
+        "汽水",
+        "a can of soda"
+      ],
+      [
+        "lemonade",
+        "柠檬水",
+        "a glass of lemonade"
+      ],
+      [
+        "squeeze",
+        "挤（动词）",
+        "squeeze a lemon"
+      ]
+    ],
+    "chant": "水果出汁 juice，饮料统称 drink，带气 soda，柠檬水 lemonade，动作 squeeze。"
+  },
+  "fills": [
+    {
+      "sentence": "I'd like a glass of orange ___.",
+      "answer": "juice",
+      "hint": "橙汁"
+    },
+    {
+      "sentence": "Please ___ the lemon for me.",
+      "answer": "squeeze",
+      "hint": "辨析：挤"
+    },
+    {
+      "sentence": "Cola is a kind of ___.",
+      "answer": "soda",
+      "hint": "辨析：汽水"
+    },
+    {
+      "sentence": "She ordered a glass of ___.",
+      "answer": "lemonade",
+      "hint": "辨析：柠檬水"
+    },
+    {
+      "sentence": "Would you like a cold ___?",
+      "answer": "drink",
+      "hint": "辨析：饮料总称"
+    }
+  ],
+  "review": [
+    "复述两手挤橙子、汁水落杯、绿叶阳光的画面",
+    "记住 jus＝汁，juice 是挤出来的那口",
+    "分清 juice / drink / soda",
+    "记牢 a glass of juice 不可数"
+  ],
+  "writeSample": "Two hands press half an orange above a glass and the orange juice falls into it; several whole oranges and a cut half sit nearby against a backdrop of broad green leaves and sunlight."
+}

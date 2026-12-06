@@ -1,0 +1,206 @@
+{
+  "word": "minute",
+  "ipaUK": "ˈmɪnɪt",
+  "ipaUS": "ˈmɪnɪt",
+  "pos": "n.",
+  "gloss": "分钟 · 片刻",
+  "skin": {
+    "name": "看一眼表",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F6F0E4",
+      "paper2": "#E3D7C0",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211B"
+    }
+  },
+  "root": {
+    "stem": "min（小）",
+    "origin": "拉丁 minutus＝切小的，minute 原指很小的一段时间",
+    "sense": "切成小小一段的时间"
+  },
+  "scene": {
+    "main": "桌边一位女士 低头看着手腕上的表，另一只手端着杯子；桌上摆着摊开的本子和笔，墙上的钟和她的表指向同一时刻，窗外光线偏暖",
+    "sub": "切小的一段时间，就是 minute",
+    "template": "minute",
+    "labels": [
+      "一小段"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "minute",
+      "p": "/ˈmɪnɪt/",
+      "m": "分钟"
+    },
+    {
+      "pos": "adj.",
+      "w": "tiny",
+      "p": "/ˈtaɪni/",
+      "m": "极小的"
+    },
+    {
+      "pos": "v.",
+      "w": "minimize",
+      "p": "/ˈmɪnɪmaɪz/",
+      "m": "使最小化"
+    },
+    {
+      "pos": "n.",
+      "w": "second",
+      "p": "/ˈsekənd/",
+      "m": "秒"
+    },
+    {
+      "pos": "n.",
+      "w": "hour",
+      "p": "/ˈaʊə(r)/",
+      "m": "小时"
+    },
+    {
+      "pos": "n.",
+      "w": "moment",
+      "p": "/ˈməʊmənt/",
+      "m": "片刻"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a minute ago",
+      "meaning": "一分钟前"
+    },
+    {
+      "pattern": "wait a minute",
+      "meaning": "等一下"
+    },
+    {
+      "pattern": "in a minute",
+      "meaning": "马上"
+    },
+    {
+      "pattern": "for a minute",
+      "meaning": "一会儿"
+    },
+    {
+      "pattern": "five minutes' walk",
+      "meaning": "五分钟路程"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wait a minute, I'm coming.",
+      "cn": "等一下，我马上来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The train leaves in five minutes.",
+      "cn": "火车五分钟后开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It only takes a minute to send the email.",
+      "cn": "发这封邮件只要一分钟。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "It's a five minutes' walk to the park.",
+      "cn": "到公园要走五分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "minute 音变",
+      "text": "名词\"分钟\"读 /ˈmɪnɪt/；形容词\"极细微的\"读 /maɪˈnjuːt/。",
+      "wrong": "把 minute（分钟）读成 /maɪˈnjuːt/",
+      "right": "/ˈmɪnɪt/"
+    },
+    {
+      "tip": "in a minute 表马上",
+      "text": "不是\"一分钟内\"，而是\"马上\"。",
+      "wrong": "理解成 within one minute",
+      "right": "in a minute＝soon"
+    },
+    {
+      "tip": " минут 复数加 s",
+      "text": "five minutes，所有格是 five minutes' walk。",
+      "wrong": "five minute walk",
+      "right": "five minutes' walk"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "minute",
+        "分钟",
+        "wait a minute"
+      ],
+      [
+        "second",
+        "秒",
+        "in a second"
+      ],
+      [
+        "hour",
+        "小时",
+        "an hour later"
+      ],
+      [
+        "moment",
+        "片刻",
+        "at the moment"
+      ],
+      [
+        "tiny",
+        "极小的（形）",
+        "a tiny thing"
+      ]
+    ],
+    "chant": "分钟 minute，秒 second，小时 hour，片刻 moment，极小 tiny 别混掉。"
+  },
+  "fills": [
+    {
+      "sentence": "Please wait a ___.",
+      "answer": "minute",
+      "hint": "等一下"
+    },
+    {
+      "sentence": "The bus comes in ten ___.",
+      "answer": "minutes",
+      "hint": "十分钟后"
+    },
+    {
+      "sentence": "It's a five ___ walk.",
+      "answer": "minutes'",
+      "hint": "五分钟路程"
+    },
+    {
+      "sentence": "I'll be back in a ___.",
+      "answer": "moment",
+      "hint": "辨析：片刻"
+    },
+    {
+      "sentence": "There are sixty seconds in a ___.",
+      "answer": "minute",
+      "hint": "一分钟"
+    }
+  ],
+  "review": [
+    "复述低头看表、桌上本子笔、墙上钟的画面",
+    "记住 minutus＝切小，minute 是切小的时间",
+    "分清 minute / second / moment",
+    "记牢 in a minute＝马上"
+  ],
+  "writeSample": "At a table a woman checks her wristwatch while holding a cup; an open notebook and a pen lie before her, and the clock on the wall shows the same time as her watch in warm afternoon light."
+}

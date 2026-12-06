@@ -1,0 +1,206 @@
+{
+  "word": "library",
+  "ipaUK": "ˈlaɪbrəri",
+  "ipaUS": "ˈlaɪbreri",
+  "pos": "n.",
+  "gloss": "图书馆 · 藏书 · 资料库",
+  "skin": {
+    "name": "一整排书架",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "liber（书）",
+    "origin": "liber＝书，library 原指放书的地方",
+    "sense": "一屋子书，随你取"
+  },
+  "scene": {
+    "main": "一排高书架从地面顶到天花板，中间留着窄过道；有人站在梯凳上从上层取书，另一个人抱着一摞书往长桌走，桌上已经摊开几本",
+    "sub": "书都归到这儿，谁来都能拿",
+    "template": "library",
+    "labels": [
+      "随你取"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "librarian",
+      "p": "/laɪˈbreəriən/",
+      "m": "图书管理员"
+    },
+    {
+      "pos": "n.",
+      "w": "bookstore",
+      "p": "/ˈbʊkstɔː(r)/",
+      "m": "书店（卖书）"
+    },
+    {
+      "pos": "n.",
+      "w": "archive",
+      "p": "/ˈɑːkaɪv/",
+      "m": "档案库"
+    },
+    {
+      "pos": "n.",
+      "w": "museum",
+      "p": "/mjuˈziːəm/",
+      "m": "博物馆"
+    },
+    {
+      "pos": "adj.",
+      "w": "literary",
+      "p": "/ˈlɪtərəri/",
+      "m": "文学的"
+    },
+    {
+      "pos": "n.",
+      "w": "literature",
+      "p": "/ˈlɪtrətʃə(r)/",
+      "m": "文学"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "public library",
+      "meaning": "公共图书馆"
+    },
+    {
+      "pattern": "library card",
+      "meaning": "借书证"
+    },
+    {
+      "pattern": "in the library",
+      "meaning": "在图书馆"
+    },
+    {
+      "pattern": "borrow a book from the library",
+      "meaning": "从图书馆借书"
+    },
+    {
+      "pattern": "reference library",
+      "meaning": "参考书阅览室"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I borrowed three books from the {{w}} yesterday.",
+      "cn": "我昨天从图书馆借了三本书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} closes at nine on weekdays.",
+      "cn": "图书馆平日九点关门。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a quiet {{w}} near our campus.",
+      "cn": "我们校园附近有一座安静的图书馆。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "You must return the books to the {{w}} on time.",
+      "cn": "你必须按时把书还给图书馆。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "借书用 borrow from",
+      "text": "borrow 是\"借进来\"，搭配 from；lend 是\"借出去\"，搭配 to。",
+      "wrong": "lend a book from the library",
+      "right": "borrow a book from the library"
+    },
+    {
+      "tip": "library 不等于 bookstore",
+      "text": "library 借书，bookstore 买书。",
+      "wrong": "buy a book in the library",
+      "right": "buy a book in the bookstore"
+    },
+    {
+      "tip": "in the library 不加冠词异义",
+      "text": "泛指\"在图书馆里\"用 in the library。",
+      "wrong": "in library",
+      "right": "in the library"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "library",
+        "图书馆（借书）",
+        "in the library"
+      ],
+      [
+        "bookstore",
+        "书店（买书）",
+        "a nearby bookstore"
+      ],
+      [
+        "archive",
+        "档案库",
+        "a national archive"
+      ],
+      [
+        "museum",
+        "博物馆",
+        "visit a museum"
+      ],
+      [
+        "study",
+        "书房（家里）",
+        "his private study"
+      ]
+    ],
+    "chant": "借书 library，买书 bookstore，存档案 archive，看展 museum，家里书房 study。"
+  },
+  "fills": [
+    {
+      "sentence": "I often study in the school ___.",
+      "answer": "library",
+      "hint": "图书馆"
+    },
+    {
+      "sentence": "She got a ___ card to borrow books.",
+      "answer": "library",
+      "hint": "借书证"
+    },
+    {
+      "sentence": "You can buy that novel in a ___.",
+      "answer": "bookstore",
+      "hint": "辨析：买书的地方"
+    },
+    {
+      "sentence": "The old letters are kept in the ___.",
+      "answer": "archive",
+      "hint": "辨析：档案库"
+    },
+    {
+      "sentence": "We saw the painting in a ___.",
+      "answer": "museum",
+      "hint": "辨析：博物馆"
+    }
+  ],
+  "review": [
+    "复述梯凳上取书、抱书走向长桌的画面",
+    "记住 liber＝书，library 是放书的地方",
+    "分清 library / bookstore / archive",
+    "记牢 borrow a book from the library"
+  ],
+  "writeSample": "Bookshelves rise from floor to ceiling with a narrow aisle between them; one person reaches for a volume from the upper shelf on a step stool while another carries a stack toward a long table where several books already lie open."
+}

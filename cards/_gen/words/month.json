@@ -1,0 +1,206 @@
+{
+  "word": "month",
+  "ipaUK": "mʌnθ",
+  "ipaUS": "mʌnθ",
+  "pos": "n.",
+  "gloss": "月份 · 一个月",
+  "skin": {
+    "name": "一页日历",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F0E3",
+      "paper2": "#E2D6BE",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#201B17",
+      "deep": "#27211C"
+    }
+  },
+  "root": {
+    "stem": "mon（月）",
+    "origin": "古英语 mona＝月亮，month 原按月亮圆缺算",
+    "sense": "月亮圆一趟，算一个月"
+  },
+  "scene": {
+    "main": "一位女士 蹲在大盆栽间给植物换土，手套上沾着泥；旁边矮桌上摆着几只小花盆和洒水壶，背景是玻璃窗和暖色墙面",
+    "sub": "月亮圆一趟，就是一个 month",
+    "template": "month",
+    "labels": [
+      "按月算"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "moon",
+      "p": "/muːn/",
+      "m": "月亮"
+    },
+    {
+      "pos": "adj.",
+      "w": "monthly",
+      "p": "/ˈmʌnθli/",
+      "m": "每月的"
+    },
+    {
+      "pos": "n.",
+      "w": "calendar",
+      "p": "/ˈkælɪndə(r)/",
+      "m": "日历"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "星期"
+    },
+    {
+      "pos": "n.",
+      "w": "year",
+      "p": "/jɪə(r)/",
+      "m": "年"
+    },
+    {
+      "pos": "n.",
+      "w": "season",
+      "p": "/ˈsiːzn/",
+      "m": "季节"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "last month",
+      "meaning": "上个月"
+    },
+    {
+      "pattern": "next month",
+      "meaning": "下个月"
+    },
+    {
+      "pattern": "a month ago",
+      "meaning": "一个月前"
+    },
+    {
+      "pattern": "once a month",
+      "meaning": "每月一次"
+    },
+    {
+      "pattern": "the whole month",
+      "meaning": "整月"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The trip will take place next {{w}}.",
+      "cn": "旅行将在下个月进行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It rained almost every day last {{w}}.",
+      "cn": "上个月几乎天天下雨。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I visit my grandparents once a {{w}}.",
+      "cn": "我每月去看一次祖父母。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "She finished the work in a {{w}}.",
+      "cn": "她用一个月完成了这项工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "月份前用 in",
+      "text": "泛指某个月用 in，具体某日用 on。",
+      "wrong": "on January",
+      "right": "in January"
+    },
+    {
+      "tip": "last/next 前不加介词",
+      "text": "last month、next month 前面不加 in/at。",
+      "wrong": "in last month",
+      "right": "last month"
+    },
+    {
+      "tip": "month 与 moon",
+      "text": "month 是月份，moon 是月亮；词源相关但词义不同。",
+      "wrong": "a full month（指满月时应用 moon）",
+      "right": "a full moon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "month",
+        "月份",
+        "next month"
+      ],
+      [
+        "moon",
+        "月亮",
+        "a full moon"
+      ],
+      [
+        "week",
+        "星期",
+        "this week"
+      ],
+      [
+        "year",
+        "年",
+        "last year"
+      ],
+      [
+        "season",
+        "季节",
+        "the rainy season"
+      ]
+    ],
+    "chant": "月是 month，月亮 moon，周 week，年 year，季节 season 轮着来。"
+  },
+  "fills": [
+    {
+      "sentence": "I will move to Beijing next ___.",
+      "answer": "month",
+      "hint": "下个月"
+    },
+    {
+      "sentence": "We saw a full ___ last night.",
+      "answer": "moon",
+      "hint": "辨析：月亮"
+    },
+    {
+      "sentence": "He goes to the gym once a ___.",
+      "answer": "month",
+      "hint": "每月一次"
+    },
+    {
+      "sentence": "The school term starts in ___.",
+      "answer": "September",
+      "hint": "辨析：具体月份"
+    },
+    {
+      "sentence": "Spring is my favorite ___.",
+      "answer": "season",
+      "hint": "辨析：季节"
+    }
+  ],
+  "review": [
+    "复述蹲在盆栽间换土、旁边小花盆和洒水壶的画面",
+    "记住 mona＝月亮，month 按月亮圆缺算",
+    "分清 month / moon / week",
+    "记牢 in January、last month 不加介词"
+  ],
+  "writeSample": "A woman crouches among large potted plants, repotting one with soil on her gloves; a low table nearby holds small flowerpots and a watering can, with glass windows and warm walls behind."
+}

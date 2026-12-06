@@ -1,0 +1,206 @@
+{
+  "word": "strong",
+  "ipaUK": "strɒŋ",
+  "ipaUS": "strɔːŋ",
+  "pos": "adj.",
+  "gloss": "强壮的 · 牢固的 · 强烈的",
+  "skin": {
+    "name": "用力拉的那股劲",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "strang（强）",
+    "origin": "古英语 strang＝有力、结实",
+    "sense": "扛得住、拉不断的那种劲"
+  },
+  "scene": {
+    "main": "两个人合力拉一根长绳，身体都向后倾，脚蹬住地面；旁边一条长凳稳稳立着，猫从凳下钻过，墙上的挂画被震得歪了一点",
+    "sub": "拉不断，才叫 strong",
+    "template": "strong",
+    "labels": [
+      "拉不断"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "strength",
+      "p": "/streŋθ/",
+      "m": "力量；优点"
+    },
+    {
+      "pos": "v.",
+      "w": "strengthen",
+      "p": "/ˈstreŋθən/",
+      "m": "加强"
+    },
+    {
+      "pos": "adj.",
+      "w": "strongly",
+      "p": "/ˈstrɒŋli/",
+      "m": "强烈地（副词）"
+    },
+    {
+      "pos": "adj.",
+      "w": "sturdy",
+      "p": "/ˈstɜːdi/",
+      "m": "结实的"
+    },
+    {
+      "pos": "adj.",
+      "w": "powerful",
+      "p": "/ˈpaʊəfl/",
+      "m": "强有力的"
+    },
+    {
+      "pos": "adj.",
+      "w": "robust",
+      "p": "/rəʊˈbʌst/",
+      "m": "强健的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "strong enough",
+      "meaning": "足够强壮"
+    },
+    {
+      "pattern": "a strong argument",
+      "meaning": "有力的论点"
+    },
+    {
+      "pattern": "strong tea",
+      "meaning": "浓茶"
+    },
+    {
+      "pattern": "strong points",
+      "meaning": "优点"
+    },
+    {
+      "pattern": "be strong in",
+      "meaning": "擅长"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is strong enough to lift the box.",
+      "cn": "他强壮得能搬起这个箱子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a strong argument for change.",
+      "cn": "这是支持改变的有力论据。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like your tea strong or weak?",
+      "cn": "你的茶要浓一点还是淡一点？"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "Reading is one of her strong points.",
+      "cn": "阅读是她的优点之一。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "strong 修饰论点、茶、风",
+      "text": "不只是身体强壮，论点有力、茶浓、风大都用 strong。",
+      "wrong": "a powerful tea（茶浓用 strong）",
+      "right": "a strong tea"
+    },
+    {
+      "tip": "strength 是名词",
+      "text": "strong 是形容词，strength 才是名词。",
+      "wrong": "He has strong.",
+      "right": "He has strength."
+    },
+    {
+      "tip": "strong 与 powerful",
+      "text": "strong 偏自身结实，powerful 偏影响力大。",
+      "wrong": "a strong country（强调影响力用 powerful）",
+      "right": "a powerful country"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "strong",
+        "强壮的；牢固的",
+        "a strong rope"
+      ],
+      [
+        "sturdy",
+        "结实的（物）",
+        "a sturdy table"
+      ],
+      [
+        "powerful",
+        "强有力的（影响力）",
+        "a powerful speech"
+      ],
+      [
+        "robust",
+        "强健的",
+        "a robust health"
+      ],
+      [
+        "firm",
+        "坚定的；稳固的",
+        "a firm decision"
+      ]
+    ],
+    "chant": "自身结实 strong，物件牢靠 sturdy，影响大 powerful，身体好 robust，立场定 firm。"
+  },
+  "fills": [
+    {
+      "sentence": "The rope is ___ enough to hold him.",
+      "answer": "strong",
+      "hint": "牢固的"
+    },
+    {
+      "sentence": "He has great ___ and can lift heavy things.",
+      "answer": "strength",
+      "hint": "辨析：名词力量"
+    },
+    {
+      "sentence": "She made a ___ speech that moved everyone.",
+      "answer": "powerful",
+      "hint": "辨析：影响力大"
+    },
+    {
+      "sentence": "This table is ___ and does not shake.",
+      "answer": "sturdy",
+      "hint": "辨析：物件结实"
+    },
+    {
+      "sentence": "I prefer my coffee ___.",
+      "answer": "strong",
+      "hint": "浓的"
+    }
+  ],
+  "review": [
+    "复述两人后倾拉绳、长凳稳立、画框歪掉画面",
+    "记住 strang＝强，strong 是扛得住",
+    "分清 strong / sturdy / powerful",
+    "记牢 strong 可修饰论点和茶"
+  ],
+  "writeSample": "Two people lean back and pull a long rope, feet braced against the ground; a bench stands firm nearby while a cat slips underneath, and a framed picture on the wall tilts slightly from the strain."
+}

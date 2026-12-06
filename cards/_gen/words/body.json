@@ -1,0 +1,206 @@
+{
+  "word": "body",
+  "ipaUK": "ˈbɒdi",
+  "ipaUS": "ˈbɑːdi",
+  "pos": "n.",
+  "gloss": "身体 · 躯体 · 主体",
+  "skin": {
+    "name": "身体的弧线",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F7F1E6",
+      "paper2": "#E5D9C4",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1D1A18",
+      "deep": "#241F1C"
+    }
+  },
+  "root": {
+    "stem": "bod（躯干）",
+    "origin": "古英语 bodig＝躯干、人身",
+    "sense": "整个人，从脖子到脚"
+  },
+  "scene": {
+    "main": "一个人影在大叶片植物前做一个大幅度的跳跃动作，一条腿伸直、一条腿收起，手臂张开；身后墙上挂着圆形挂盘，地上是木地板",
+    "sub": "四肢一收一展，就是 body",
+    "template": "body",
+    "labels": [
+      "整个人"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "physical",
+      "p": "/ˈfɪzɪkl/",
+      "m": "身体的；物理的"
+    },
+    {
+      "pos": "n.",
+      "w": "figure",
+      "p": "/ˈfɪɡə(r)/",
+      "m": "身材；人影"
+    },
+    {
+      "pos": "n.",
+      "w": "frame",
+      "p": "/freɪm/",
+      "m": "骨架；体格"
+    },
+    {
+      "pos": "n.",
+      "w": "corpse",
+      "p": "/kɔːps/",
+      "m": "尸体"
+    },
+    {
+      "pos": "n.",
+      "w": "torso",
+      "p": "/ˈtɔːsəʊ/",
+      "m": "躯干"
+    },
+    {
+      "pos": "adj.",
+      "w": "bodily",
+      "p": "/ˈbɒdili/",
+      "m": "身体上的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "body language",
+      "meaning": "肢体语言"
+    },
+    {
+      "pattern": "body temperature",
+      "meaning": "体温"
+    },
+    {
+      "pattern": "the human body",
+      "meaning": "人体"
+    },
+    {
+      "pattern": "body weight",
+      "meaning": "体重"
+    },
+    {
+      "pattern": "keep your body fit",
+      "meaning": "保持身体健康"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Exercise is good for both body and mind.",
+      "cn": "运动对身心都有好处。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His body temperature is a little high.",
+      "cn": "他的体温有点高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should pay attention to our body language.",
+      "cn": "我们应注意肢体语言。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "She keeps her body fit by running.",
+      "cn": "她靠跑步保持身体健康。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "body 与 health",
+      "text": "body 是身体本身，health 是健康状况。",
+      "wrong": "My body is poor recently.",
+      "right": "My health is poor recently."
+    },
+    {
+      "tip": "body 也可指主体",
+      "text": "the body of a text 指正文主体。",
+      "wrong": "the body of the letter（错在理解成信封）",
+      "right": "the body of the letter（信的正文）"
+    },
+    {
+      "tip": "身体部位别用 body",
+      "text": "具体部位用 head/arm/leg，不用 body。",
+      "wrong": "I hurt my body arm.",
+      "right": "I hurt my arm."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "body",
+        "身体（整体）",
+        "the human body"
+      ],
+      [
+        "health",
+        "健康（状态）",
+        "good health"
+      ],
+      [
+        "figure",
+        "身材；人影",
+        "a slim figure"
+      ],
+      [
+        "frame",
+        "体格；骨架",
+        "a large frame"
+      ],
+      [
+        "torso",
+        "躯干（不含头四肢）",
+        "the bare torso"
+      ]
+    ],
+    "chant": "整个身体 body，状态好坏 health，身材轮廓 figure，骨架体格 frame，去掉头脚 torso。"
+  },
+  "fills": [
+    {
+      "sentence": "Exercise is good for your ___ and mind.",
+      "answer": "body",
+      "hint": "身体"
+    },
+    {
+      "sentence": "Reading body ___ can tell us a lot.",
+      "answer": "language",
+      "hint": "肢体语言"
+    },
+    {
+      "sentence": "You should take care of your ___.",
+      "answer": "health",
+      "hint": "辨析：健康状态"
+    },
+    {
+      "sentence": "She has a slim ___.",
+      "answer": "figure",
+      "hint": "辨析：身材"
+    },
+    {
+      "sentence": "The ___ of the email was short.",
+      "answer": "body",
+      "hint": "辨析：正文主体"
+    }
+  ],
+  "review": [
+    "复述大叶植物前人影跳跃、手臂张开的画面",
+    "记住 bodig＝躯干，body 是整个人",
+    "分清 body / health / figure",
+    "记牢 body language 和 body temperature"
+  ],
+  "writeSample": "In front of broad leaves a human figure makes a wide leap, one leg stretched and the other tucked, arms opened out; a round wall plate hangs behind and the floor is bare wood."
+}

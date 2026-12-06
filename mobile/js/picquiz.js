@@ -6,12 +6,12 @@ const PIC_OPTS = 4;       /* 每题四个选项：1 正确 + 3 干扰 */
 const PIC_MIX = 3;        /* 混合练习一个词三道题 */
 
 let picMode = 'word';     /* word 看图选词 · img 看词选图 · mix 混合 */
-let picCache = null;      /* 可出题的词（有插画），按当前队列顺序 */
 let picIdx = 0;
 let picStep = 0;          /* 仅混合模式：0 看图选词 · 1 看词选图 · 2 英文选意 */
 let picAnswered = false;
 let picCur = null;        /* 当前屏幕上这道题（选项顺序已定，判题必须复用它） */
 let picTimer = null;      /* 答对后自动进下一题的定时器 */
+let picWrong = 0;         /* 这道题连错几次，连错三次摊开单词卡 */
 
 const PIC_STEP_LABEL = ['看图选词', '看词选图', '英文选意'];
 
@@ -22,15 +22,13 @@ function picPhotoWords(){
   if(typeof ART_IMG === 'undefined') return [];
   return WORDS.filter(w => ART_IMG.has(w.word));
 }
-/* 队列里有插画的词按队列顺序排；队列为空就退回全部有图的词 */
+/* 队列里有插画的词按队列顺序排；每次现算，换牌组后能立刻跟上 */
 function picQueue(){
-  if(picCache) return picCache;
   const byWord = new Map(picPhotoWords().map(w => [w.word, w]));
   const order = (typeof queue !== 'undefined' && queue.length) ? queue : WORDS;
   const out = [];
   order.forEach(w => { const hit = byWord.get(w.word); if(hit) out.push(hit); });
-  picCache = out.length ? out : picPhotoWords();
-  return picCache;
+  return out.length ? out : picPhotoWords();
 }
 function picIpa(w){
   const raw = String(w.ipa || (w.q && w.q.ipa) || '');
@@ -128,12 +126,15 @@ function picHeadHtml(list){
     '<div class="pic-prog"><i style="width:' + Math.round(done * 100) + '%"></i></div>';
 }
 
+function picHost(){
+  return document.getElementById('picHost') || document.getElementById('view-deck');
+}
 function renderPic(){
-  const view = document.getElementById('view-deck');
-  if(!view) return;
+  const host = picHost();
+  if(!host) return;
   const list = picQueue();
   if(!list.length){
-    view.innerHTML = '<div class="pic-wrap"><p class="pic-q">还没有可用的插画词，先切回卡片模式刷几张。</p></div>';
+    host.innerHTML = '<div class="pic-wrap"><p class="pic-q">还没有可用的插画词，先切回卡片模式刷几张。</p></div>';
     return;
   }
   picIdx = Math.min(picIdx, list.length - 1);
@@ -141,12 +142,11 @@ function renderPic(){
   const opts = q.opts.map((o, i) =>
     '<button class="pic-opt ' + q.kind + '" type="button" data-pic-opt="' + i + '">' + o.html + '</button>'
   ).join('');
-  view.innerHTML = '<div class="pic-wrap">' +
+  host.innerHTML = '<div class="pic-wrap">' +
       picHeadHtml(list) +
       '<p class="pic-kicker">' + q.head + '</p>' +
       q.body +
       '<div class="pic-opts ' + q.kind + '">' + opts + '</div>' +
-      '<div class="pic-foot" id="picFoot"></div>' +
     '</div>';
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
@@ -167,35 +167,66 @@ function picChoose(i){
     else if(k === i) el.classList.add('bad');
     el.disabled = true;
   });
-  if(pick.correct) sfxPlay('rate2');
-  else sfxPlay('rate0');
-  const foot = document.getElementById('picFoot');
-  if(!foot) return;
+  const token = q;
+  clearTimeout(picTimer);
   if(pick.correct){
-    /* 答对不用按钮：给一眼绿标的时间，自动进下一题 */
-    foot.innerHTML = '<span class="pic-tip ok">答对了</span>';
-    const token = q;
-    clearTimeout(picTimer);
+    picWrong = 0;
+    sfxPlay('rate2');
     picTimer = setTimeout(() => {
       if(picCur === token && picAnswered) picAdvance();
-    }, 640);
+    }, 620);
     return;
   }
-  const lastStep = picMode === 'mix' && picStep === PIC_MIX - 1;
-  foot.innerHTML =
-    '<span class="pic-tip bad">正确答案：' + esc(q.w.word) + ' ' + esc(picGloss(q.w)) + '</span>' +
-    '<button class="pic-btn" id="picNext" type="button">' + (lastStep ? '下一个词' : '下一个') + '</button>';
+  sfxPlay('rate0');
+  picWrong++;
+  /* 答错不给提示、不给按钮：同一题重来；连错三次才把单词卡摊开 */
+  picTimer = setTimeout(() => {
+    if(picCur !== token || !picAnswered) return;
+    if(picWrong >= 3) picShowCard(q.w);
+    else { picAnswered = false; renderPic(); }
+  }, 720);
 }
 
 function picAdvance(){
   if(!picAnswered) return;
   clearTimeout(picTimer);
   picAnswered = false;
+  picWrong = 0;
   if(picMode === 'mix' && picStep < PIC_MIX - 1){ picStep++; }
   else {
     picStep = 0;
     picIdx = (picIdx + 1) % picQueue().length;
   }
+  renderPic();
+}
+
+/* 连错三次：把这张卡的图、词、音标、场景和释义摊开看一眼 */
+function picShowCard(w){
+  picCloseCard();
+  const sheet = document.createElement('div');
+  sheet.className = 'pic-sheet';
+  sheet.id = 'picSheet';
+  sheet.innerHTML =
+    '<div class="ps-mask" data-ps-close></div>' +
+    '<div class="ps-panel" role="dialog" aria-label="' + esc(w.word) + ' 单词卡">' +
+      '<div class="ps-figure"><img src="img/atlas/' + w.word + '.webp" alt="" decoding="async"></div>' +
+      '<div class="ps-word"><b>' + esc(w.word) + '</b><span class="ipa">/' + esc(picIpa(w)) + '/</span></div>' +
+      '<p class="ps-gloss">' + esc(w.gloss) + '</p>' +
+      (w.scene ? '<p class="ps-scene">' + esc(String(w.scene).replace(/^[^=]*=\s*/, '')) + '</p>' : '') +
+      '<button class="ps-close" id="picSheetClose" type="button">看完了，重做这道题</button>' +
+    '</div>';
+  document.body.appendChild(sheet);
+  sfxPlay('panelOpen');
+}
+function picCloseCard(){
+  const sheet = document.getElementById('picSheet');
+  if(sheet) sheet.remove();
+}
+/* 关掉单词卡后回到同一道题，直到答对为止 */
+function picRetrySame(){
+  picCloseCard();
+  picWrong = 0;
+  picAnswered = false;
   renderPic();
 }
 
@@ -207,18 +238,19 @@ document.addEventListener('click', (e) => {
     picChoose(parseInt(opt.dataset.picOpt, 10));
     return;
   }
-  if(e.target.closest('#picNext')){
+  if(e.target.closest('#picSheetClose') || e.target.closest('.ps-mask')){
     e.preventDefault();
-    picAdvance();
+    picRetrySame();
   }
 });
 
 /* 切模式 / 换牌组 / 重开一轮时重置进度 */
 function picReset(){
   clearTimeout(picTimer);
-  picCache = null;
+  picCloseCard();
   picIdx = 0;
   picStep = 0;
+  picWrong = 0;
   picAnswered = false;
   picCur = null;
 }

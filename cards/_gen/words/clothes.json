@@ -1,0 +1,206 @@
+{
+  "word": "clothes",
+  "ipaUK": "kləʊðz",
+  "ipaUS": "kloʊðz",
+  "pos": "n.",
+  "gloss": "衣服 · 衣物",
+  "skin": {
+    "name": "挂着的衣服",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E3",
+      "paper2": "#E6D8C0",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1A1C",
+      "deep": "#24201D"
+    }
+  },
+  "root": {
+    "stem": "cloth + -es",
+    "origin": "cloth＝布，加了 -es 变成一件件 cloth 做成的东西",
+    "sense": "身上穿的那些布"
+  },
+  "scene": {
+    "main": "一间屋子里立着挂衣架和衣柜，蓝色上衣、条纹衫、红外套一件件挂着；地上摆着鞋，一只猫蜷在旁边，墙上的画框和衣服挨着",
+    "sub": "穿在身上的，都叫 clothes",
+    "template": "clothes",
+    "labels": [
+      "身上穿的"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cloth",
+      "p": "/klɒθ/",
+      "m": "布（料）"
+    },
+    {
+      "pos": "n.",
+      "w": "clothing",
+      "p": "/ˈkləʊðɪŋ/",
+      "m": "服装（总称，较正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "连衣裙"
+    },
+    {
+      "pos": "n.",
+      "w": "outfit",
+      "p": "/ˈaʊtfɪt/",
+      "m": "一套穿搭"
+    },
+    {
+      "pos": "n.",
+      "w": "fashion",
+      "p": "/ˈfæʃn/",
+      "m": "时尚"
+    },
+    {
+      "pos": "n.",
+      "w": "wardrobe",
+      "p": "/ˈwɔːdrəʊb/",
+      "m": "衣柜；全部衣服"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of clothing",
+      "meaning": "一件衣服"
+    },
+    {
+      "pattern": "clothes shop",
+      "meaning": "服装店"
+    },
+    {
+      "pattern": "wash the clothes",
+      "meaning": "洗衣服"
+    },
+    {
+      "pattern": "put on your clothes",
+      "meaning": "穿上衣服"
+    },
+    {
+      "pattern": "take off your clothes",
+      "meaning": "脱下衣服"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "These {{w}} are too small for me.",
+      "cn": "这些衣服我穿太小了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought some new {{w}} for the trip.",
+      "cn": "她为旅行买了些新衣服。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "People wear different {{w}} in different seasons.",
+      "cn": "人们在不同季节穿不同的衣服。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "Take off your wet {{w}} first.",
+      "cn": "先把湿衣服脱下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clothes 恒为复数",
+      "text": "clothes 没有单数形式，动词用复数 are/these，不能说 a clothes。",
+      "wrong": "a clothes",
+      "right": "a piece of clothing / a suit"
+    },
+    {
+      "tip": "clothes 与 clothing",
+      "text": "clothing 是正式总称，不可数；日常用 clothes。",
+      "wrong": "many clothings",
+      "right": "many clothes"
+    },
+    {
+      "tip": "cloth 是布不是衣服",
+      "text": "cloth 指布料，不能指身上穿的成品。",
+      "wrong": "I bought a new cloth yesterday.",
+      "right": "I bought a new piece of clothing yesterday."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clothes",
+        "衣服（日常复数）",
+        "these clothes"
+      ],
+      [
+        "clothing",
+        "服装（正式总称）",
+        "a clothing store"
+      ],
+      [
+        "cloth",
+        "布（材料）",
+        "a piece of cloth"
+      ],
+      [
+        "dress",
+        "连衣裙",
+        "a summer dress"
+      ],
+      [
+        "outfit",
+        "一套穿搭",
+        "a nice outfit"
+      ]
+    ],
+    "chant": "日常穿 clothes，正式说 clothing，做衣要 cloth，一条裙 dress，整套叫 outfit。"
+  },
+  "fills": [
+    {
+      "sentence": "These ___ are wet after the rain.",
+      "answer": "clothes",
+      "hint": "衣服（复数）"
+    },
+    {
+      "sentence": "I need a piece of ___ to make a bag.",
+      "answer": "cloth",
+      "hint": "辨析：布料"
+    },
+    {
+      "sentence": "The store sells women's ___.",
+      "answer": "clothing",
+      "hint": "辨析：正式总称"
+    },
+    {
+      "sentence": "She wore a red ___ to the party.",
+      "answer": "dress",
+      "hint": "辨析：连衣裙"
+    },
+    {
+      "sentence": "He put on a smart ___ for the interview.",
+      "answer": "outfit",
+      "hint": "辨析：一套穿搭"
+    }
+  ],
+  "review": [
+    "复述衣架上挂着各色衣服、猫蜷在地上的画面",
+    "记住 cloth＝布，clothes 是布做的东西",
+    "分清 clothes / clothing / cloth",
+    "记牢 clothes 恒用复数"
+  ],
+  "writeSample": "Coat racks and a wardrobe stand in a room where a blue shirt, a striped top and a red coat hang in a row; shoes sit on the floor beside a curled cat, and framed pictures share the wall with the hanging clothes."
+}
