@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-06 18:01:21",
+    "generated":  "2026-12-06 18:02:57",
     "words":  [
                   {
                       "word":  "abandon",
@@ -3869,8 +3869,8 @@ window.WORDS_DATA = {
                       "roots":  [
                                     "other"
                                 ],
-                      "morph":  "de- + grad（gradus＝步子，一步＝一级台阶） → \"一步一格（度数）→ 爬到第几级（程度）→ 爬到顶（学位）\" → 程度、等级 | 度数（温度、角度） | 学位",
-                      "scene":  "degree = 礼堂台上铺着深色地毯，穿袍的院长把一卷证书递给面前的年轻人；两人都一身黑袍、肩后垂着流苏，隔着一步远握手——台阶走到最后一格了。",
+                      "morph":  "de- + grad（gradus＝步子） → \"一步就是一级台阶，一格一格往上数\" → 程度、等级 | 度数（温度、角度） | 学位",
+                      "scene":  "degree = 礼堂台上铺着深色地毯，穿袍的院长把一卷证书递给面前的年轻人；两人都一身黑袍、肩后垂着流苏，隔着一步远握手。",
                       "q":  [
                                 {
                                     "q":  "To some \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, money is not the answer.",

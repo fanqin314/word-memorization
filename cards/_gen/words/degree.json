@@ -12,38 +12,90 @@
     "align": "center",
     "wordSize": 100,
     "palette": {
-      "paper": "#F9F3E4", "paper2": "#E5D9BE",
-      "accent": "#7A5C7E", "accentSoft": "#EADFEC",
-      "c2": "#9A7238", "c2Soft": "#F0E2CB",
-      "c3": "#436B62", "c3Soft": "#DAE7E1",
-      "ink": "#221D18", "deep": "#2A2320"
+      "paper": "#F9F3E4",
+      "paper2": "#E5D9BE",
+      "accent": "#7A5C7E",
+      "accentSoft": "#EADFEC",
+      "c2": "#9A7238",
+      "c2Soft": "#F0E2CB",
+      "c3": "#436B62",
+      "c3Soft": "#DAE7E1",
+      "ink": "#221D18",
+      "deep": "#2A2320"
     }
   },
   "root": {
     "stem": "de- + grad",
-    "origin": "gradus＝步子，一步＝一级台阶",
-    "sense": "一步一格（度数）→ 爬到第几级（程度）→ 爬到顶（学位）"
+    "origin": "gradus＝步子",
+    "sense": "一步就是一级台阶，一格一格往上数"
   },
   "family": [
-    { "pos": "n.", "w": "grade", "p": "/ɡreɪd/", "m": "等级；年级；（美）分数" },
-    { "pos": "v.", "w": "graduate", "p": "/ˈɡrædʒueɪt/", "m": "毕业" },
-    { "pos": "adj.", "w": "gradual", "p": "/ˈɡrædʒuəl/", "m": "逐渐的（一級一級来）" },
-    { "pos": "adv.", "w": "gradually", "p": "/ˈɡrædʒuəli/", "m": "逐渐地" },
-    { "pos": "n.", "w": "upgrade", "p": "/ˈʌpɡreɪd/", "m": "升级（往上跨一级）" },
-    { "pos": "v.", "w": "degrade", "p": "/dɪˈɡreɪd/", "m": "降级；使退化" }
+    {
+      "pos": "n.",
+      "w": "grade",
+      "p": "/ɡreɪd/",
+      "m": "等级；年级；（美）分数"
+    },
+    {
+      "pos": "v.",
+      "w": "graduate",
+      "p": "/ˈɡrædʒueɪt/",
+      "m": "毕业"
+    },
+    {
+      "pos": "adj.",
+      "w": "gradual",
+      "p": "/ˈɡrædʒuəl/",
+      "m": "逐渐的（一級一級来）"
+    },
+    {
+      "pos": "adv.",
+      "w": "gradually",
+      "p": "/ˈɡrædʒuəli/",
+      "m": "逐渐地"
+    },
+    {
+      "pos": "n.",
+      "w": "upgrade",
+      "p": "/ˈʌpɡreɪd/",
+      "m": "升级（往上跨一级）"
+    },
+    {
+      "pos": "v.",
+      "w": "degrade",
+      "p": "/dɪˈɡreɪd/",
+      "m": "降级；使退化"
+    }
   ],
   "scene": {
-    "main": "礼堂台上铺着深色地毯，穿袍的院长把一卷证书递给面前的年轻人；两人都一身黑袍、肩后垂着流苏，隔着一步远握手——台阶走到最后一格了",
-    "sub": "黑袍、卷起的证书：最后一级踩上去了",
+    "main": "礼堂台上铺着深色地毯，穿袍的院长把一卷证书递给面前的年轻人；两人都一身黑袍、肩后垂着流苏，隔着一步远握手",
+    "sub": "握完这一下，台阶就到顶了",
     "template": "degree",
-    "labels": ["爬到顶那一级"]
+    "labels": [
+      "爬到顶那一级"
+    ]
   },
   "collocations": [
-    { "pattern": "to some degree", "meaning": "在某种程度上" },
-    { "pattern": "a degree in law", "meaning": "法学学位" },
-    { "pattern": "bachelor's degree", "meaning": "学士学位" },
-    { "pattern": "high degree of", "meaning": "高度的……" },
-    { "pattern": "degrees Celsius", "meaning": "摄氏度" }
+    {
+      "pattern": "to some degree",
+      "meaning": "在某种程度上"
+    },
+    {
+      "pattern": "a degree in law",
+      "meaning": "法学学位"
+    },
+    {
+      "pattern": "bachelor's degree",
+      "meaning": "学士学位"
+    },
+    {
+      "pattern": "high degree of",
+      "meaning": "高度的……"
+    },
+    {
+      "pattern": "degrees Celsius",
+      "meaning": "摄氏度"
+    }
   ],
   "examples": [
     {
@@ -89,21 +141,65 @@
   ],
   "compare": {
     "rows": [
-      ["degree", "程度；度数；学位", "to some degree"],
-      ["grade", "等级；年级；（美）成绩", "grade three"],
-      ["level", "水平、层级", "a high level of skill"],
-      ["extent", "程度、范围（多大）", "to what extent"],
-      ["diploma", "毕业文凭（非学位）", "a high school diploma"],
-      ["certificate", "证书（培训结业）", "a birth certificate"]
+      [
+        "degree",
+        "程度；度数；学位",
+        "to some degree"
+      ],
+      [
+        "grade",
+        "等级；年级；（美）成绩",
+        "grade three"
+      ],
+      [
+        "level",
+        "水平、层级",
+        "a high level of skill"
+      ],
+      [
+        "extent",
+        "程度、范围（多大）",
+        "to what extent"
+      ],
+      [
+        "diploma",
+        "毕业文凭（非学位）",
+        "a high school diploma"
+      ],
+      [
+        "certificate",
+        "证书（培训结业）",
+        "a birth certificate"
+      ]
     ],
     "chant": "程度度数学位 degree，等级年级 grade，水平层级 level，多大幅度 extent，文凭 diploma，证书 certificate。"
   },
   "fills": [
-    { "sentence": "To some ___, money is not the answer.", "answer": "degree", "hint": "to some degree 在某种程度上" },
-    { "sentence": "He has a ___ in computer science.", "answer": "degree", "hint": "学位（a degree in）" },
-    { "sentence": "Water boils at 100 ___s Celsius.", "answer": "degree", "hint": "度数（复数）" },
-    { "sentence": "The skill ___ of the team is very high.", "answer": "level", "hint": "辨析：水平用 level" },
-    { "sentence": "To what ___ do you agree with him?", "answer": "extent", "hint": "辨析：多大程度用 extent" }
+    {
+      "sentence": "To some ___, money is not the answer.",
+      "answer": "degree",
+      "hint": "to some degree 在某种程度上"
+    },
+    {
+      "sentence": "He has a ___ in computer science.",
+      "answer": "degree",
+      "hint": "学位（a degree in）"
+    },
+    {
+      "sentence": "Water boils at 100 ___s Celsius.",
+      "answer": "degree",
+      "hint": "度数（复数）"
+    },
+    {
+      "sentence": "The skill ___ of the team is very high.",
+      "answer": "level",
+      "hint": "辨析：水平用 level"
+    },
+    {
+      "sentence": "To what ___ do you agree with him?",
+      "answer": "extent",
+      "hint": "辨析：多大程度用 extent"
+    }
   ],
   "review": [
     "复述礼堂台上递过证书、两人握手的那一幕",
