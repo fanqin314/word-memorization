@@ -1,0 +1,207 @@
+{
+  "word": "music",
+  "ipaUK": "ˈmjuːzɪk",
+  "ipaUS": "ˈmjuːzɪk",
+  "pos": "n.",
+  "gloss": "音乐 · 乐曲",
+  "skin": {
+    "name": "户外拉小提琴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "music（音乐）",
+    "origin": "希腊语 mousikē，来自缪斯女神",
+    "sense": "缪斯赐下的技艺"
+  },
+  "scene": {
+    "main": "户外聚会上一个人站着拉小提琴，旁边坐着的人在听、在聊，太阳挂在树梢",
+    "sub": "有人拉琴，有人听着",
+    "template": "music",
+    "labels": [
+      "violin",
+      "sunset"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuːˈzɪʃn/",
+      "m": "音乐家"
+    },
+    {
+      "pos": "adj.",
+      "w": "musical",
+      "p": "/ˈmjuːzɪkl/",
+      "m": "音乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "museum",
+      "p": "/mjuˈziːəm/",
+      "m": "博物馆"
+    },
+    {
+      "pos": "n.",
+      "w": "amuse",
+      "p": "/əˈmjuːz/",
+      "m": "逗乐"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "listen to music",
+      "meaning": "听音乐"
+    },
+    {
+      "pattern": "pop music",
+      "meaning": "流行音乐"
+    },
+    {
+      "pattern": "music lover",
+      "meaning": "音乐爱好者"
+    },
+    {
+      "pattern": "play music",
+      "meaning": "演奏音乐"
+    },
+    {
+      "pattern": "a piece of music",
+      "meaning": "一首曲子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She loves listening to {{w}}.",
+      "cn": "她喜欢听音乐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He can play three pieces of {{w}}.",
+      "cn": "他会演奏三种乐器。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was too loud.",
+      "cn": "音乐太响了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They danced to the {{w}}.",
+      "cn": "他们随着音乐跳舞。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "music 不可数",
+      "text": "\"听音乐\"是 listen to music，不加 a；\"一首曲子\"用 a piece of music。",
+      "wrong": "listen to a music",
+      "right": "listen to music"
+    },
+    {
+      "tip": "musician 才是人",
+      "text": "musician 是音乐家，music 是音乐本身。",
+      "wrong": "He is a music.",
+      "right": "He is a musician."
+    },
+    {
+      "tip": "museum 同源不同义",
+      "text": "museum 与 music 都来自缪斯，但意思是博物馆。",
+      "wrong": "go to the music 看展",
+      "right": "go to the museum"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "music",
+        "音乐（总称）",
+        "listen to music"
+      ],
+      [
+        "song",
+        "歌曲（有词）",
+        "sing a song"
+      ],
+      [
+        "melody",
+        "旋律",
+        "a beautiful melody"
+      ],
+      [
+        "concert",
+        "音乐会",
+        "go to a concert"
+      ],
+      [
+        "sound",
+        "声音（泛指）",
+        "a strange sound"
+      ]
+    ],
+    "chant": "音乐 music，歌曲 song，旋律 melody，音乐会 concert，声音 sound。"
+  },
+  "fills": [
+    {
+      "sentence": "She played some ___ on the violin.",
+      "answer": "music",
+      "hint": "音乐"
+    },
+    {
+      "sentence": "He wants to be a ___.",
+      "answer": "musician",
+      "hint": "音乐家"
+    },
+    {
+      "sentence": "Let's listen to a piece of ___.",
+      "answer": "music",
+      "hint": "音乐"
+    },
+    {
+      "sentence": "That ___ has a catchy melody.",
+      "answer": "song",
+      "hint": "歌曲"
+    },
+    {
+      "sentence": "The ___ was crowded last night.",
+      "answer": "concert",
+      "hint": "音乐会"
+    }
+  ],
+  "review": [
+    "复述户外拉小提琴的画面",
+    "记缪斯赐下技艺的本义",
+    "分清 music / song / melody",
+    "记住 music 不可数"
+  ],
+  "writeSample": "At an outdoor gathering a man stands playing the violin while others sit and listen, the sun low in the trees behind them."
+}

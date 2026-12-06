@@ -1,0 +1,207 @@
+{
+  "word": "smell",
+  "ipaUK": "smel",
+  "ipaUS": "smel",
+  "pos": "v./n.",
+  "gloss": "闻 · 气味",
+  "skin": {
+    "name": "凑近闻面包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "smell（闻）",
+    "origin": "古英语 smyllan 指\"嗅\"",
+    "sense": "鼻子接收气味"
+  },
+  "scene": {
+    "main": "一位女士把脸凑近刚烤好的面包，闭着眼深吸一口气，面包还在锅里冒着热气",
+    "sub": "鼻子凑过去闻那股香",
+    "template": "smell",
+    "labels": [
+      "bread",
+      "steam"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "smell",
+      "p": "/smel/",
+      "m": "闻"
+    },
+    {
+      "pos": "n.",
+      "w": "smell",
+      "p": "/smel/",
+      "m": "气味"
+    },
+    {
+      "pos": "adj.",
+      "w": "smelly",
+      "p": "/ˈsmeli/",
+      "m": "有臭味的"
+    },
+    {
+      "pos": "n.",
+      "w": "odour",
+      "p": "/ˈəʊdə(r)/",
+      "m": "气味"
+    },
+    {
+      "pos": "v.",
+      "w": "sniff",
+      "p": "/snɪf/",
+      "m": "嗅"
+    },
+    {
+      "pos": "n.",
+      "w": "aroma",
+      "p": "/əˈrəʊmə/",
+      "m": "香气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "smell good",
+      "meaning": "闻起来香"
+    },
+    {
+      "pattern": "smell bad",
+      "meaning": "闻起来臭"
+    },
+    {
+      "pattern": "smell of smoke",
+      "meaning": "有烟味"
+    },
+    {
+      "pattern": "have a smell",
+      "meaning": "闻一闻"
+    },
+    {
+      "pattern": "sense of smell",
+      "meaning": "嗅觉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bread {{w}}s wonderful.",
+      "cn": "这面包闻起来很香。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Can you {{w}} the smoke?",
+      "cn": "你闻到烟味了吗？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Something {{w}}s burnt.",
+      "cn": "有东西闻起来糊了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Dogs have a great sense of {{w}}.",
+      "cn": "狗的嗅觉很灵敏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "smell 作系动词后接形容词",
+      "text": "\"闻起来香\"是 smell good，不是 smell well。",
+      "wrong": "The cake smells well.",
+      "right": "The cake smells good."
+    },
+    {
+      "tip": "smell 与 smell of",
+      "text": "smell 是\"闻到\"，smell of 是\"有…的气味\"。",
+      "wrong": "It smells of onions. 对",
+      "right": "It smells onions. 错"
+    },
+    {
+      "tip": "smelly 是臭的",
+      "text": "smelly 专指难闻，香味不用 smelly。",
+      "wrong": "The flowers are smelly 想说香",
+      "right": "The flowers smell sweet."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "smell",
+        "闻／气味（中性）",
+        "smell good"
+      ],
+      [
+        "odour",
+        "气味（较正式）",
+        "a strange odour"
+      ],
+      [
+        "aroma",
+        "香气（好闻）",
+        "the aroma of coffee"
+      ],
+      [
+        "sniff",
+        "嗅（动作）",
+        "sniff the air"
+      ],
+      [
+        "stink",
+        "发臭（难闻）",
+        "It stinks."
+      ]
+    ],
+    "chant": "闻用 smell，气味 odour，香气 aroma，嗅 sniff，发臭 stink。"
+  },
+  "fills": [
+    {
+      "sentence": "The soup ___s delicious.",
+      "answer": "smell",
+      "hint": "闻起来"
+    },
+    {
+      "sentence": "Dogs have a great sense of ___.",
+      "answer": "smell",
+      "hint": "嗅觉"
+    },
+    {
+      "sentence": "The room ___s of smoke.",
+      "answer": "smell",
+      "hint": "有…味"
+    },
+    {
+      "sentence": "Fresh coffee has a wonderful ___.",
+      "answer": "aroma",
+      "hint": "香气"
+    },
+    {
+      "sentence": "That trash is ___.",
+      "answer": "smelly",
+      "hint": "臭的"
+    }
+  ],
+  "review": [
+    "复述女士闭眼闻刚烤面包的画面",
+    "记鼻子接收气味的本义",
+    "分清 smell / aroma / odour",
+    "记住 smell 后接形容词"
+  ],
+  "writeSample": "A woman leans toward a freshly baked loaf, eyes closed as she breathes in its warm aroma, steam rising from the pan."
+}

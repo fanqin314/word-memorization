@@ -1,0 +1,207 @@
+{
+  "word": "village",
+  "ipaUK": "ˈvɪlɪdʒ",
+  "ipaUS": "ˈvɪlɪdʒ",
+  "pos": "n.",
+  "gloss": "村庄 · 村镇",
+  "skin": {
+    "name": "湖边村庄",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "vill（庄园）+ -age（名词）",
+    "origin": "拉丁语 villa 乡间别墅",
+    "sense": "一片小房子聚成村"
+  },
+  "scene": {
+    "main": "远处湖边挨着一片村庄，红顶白墙的房子和树挤在一起，水面上飘着小船",
+    "sub": "湖边那一小片屋子",
+    "template": "village",
+    "labels": [
+      "lake",
+      "houses"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "village",
+      "p": "/ˈvɪlɪdʒ/",
+      "m": "村庄"
+    },
+    {
+      "pos": "n.",
+      "w": "villager",
+      "p": "/ˈvɪlɪdʒə(r)/",
+      "m": "村民"
+    },
+    {
+      "pos": "n.",
+      "w": "villa",
+      "p": "/ˈvɪlə/",
+      "m": "别墅"
+    },
+    {
+      "pos": "adj.",
+      "w": "rural",
+      "p": "/ˈrʊərəl/",
+      "m": "乡村的"
+    },
+    {
+      "pos": "n.",
+      "w": "countryside",
+      "p": "/ˈkʌntrisaɪd/",
+      "m": "乡村"
+    },
+    {
+      "pos": "n.",
+      "w": "town",
+      "p": "/taʊn/",
+      "m": "城镇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a small village",
+      "meaning": "小村庄"
+    },
+    {
+      "pattern": "in the village",
+      "meaning": "在村里"
+    },
+    {
+      "pattern": "village life",
+      "meaning": "乡村生活"
+    },
+    {
+      "pattern": "a fishing village",
+      "meaning": "渔村"
+    },
+    {
+      "pattern": "the whole village",
+      "meaning": "全村人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in a {{w}} by the lake.",
+      "cn": "他们住在湖边村庄。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} has only fifty people.",
+      "cn": "这个村子只有五十人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We visited a fishing {{w}}.",
+      "cn": "我们参观了一个渔村。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Life in the {{w}} is quiet.",
+      "cn": "村里生活很安静。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "village 比 town 小",
+      "text": "村 village 小于镇 town 小于城市 city，别混用。",
+      "wrong": "a village of 一 million 人",
+      "right": "a city of one million"
+    },
+    {
+      "tip": "villager 才是村民",
+      "text": "villager 指人，village 指地方。",
+      "wrong": "The village are friendly.",
+      "right": "The villagers are friendly."
+    },
+    {
+      "tip": "villa 是别墅",
+      "text": "villa 是单独一栋别墅，village 是一片村子。",
+      "wrong": "live in a village 一栋房",
+      "right": "live in a villa"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "village",
+        "村庄（小）",
+        "a small village"
+      ],
+      [
+        "town",
+        "城镇（中）",
+        "a busy town"
+      ],
+      [
+        "city",
+        "城市（大）",
+        "a big city"
+      ],
+      [
+        "countryside",
+        "乡村（泛指）",
+        "in the countryside"
+      ],
+      [
+        "villa",
+        "别墅（一栋）",
+        "a summer villa"
+      ]
+    ],
+    "chant": "小村 village，城镇 town，大城市 city，乡野 countryside，别墅 villa。"
+  },
+  "fills": [
+    {
+      "sentence": "They live in a quiet ___ by the sea.",
+      "answer": "village",
+      "hint": "村庄"
+    },
+    {
+      "sentence": "The whole ___ came to the festival.",
+      "answer": "village",
+      "hint": "全村"
+    },
+    {
+      "sentence": "She grew up in the ___.",
+      "answer": "countryside",
+      "hint": "乡村"
+    },
+    {
+      "sentence": "We stayed in a white ___.",
+      "answer": "villa",
+      "hint": "别墅"
+    },
+    {
+      "sentence": "He is a well-known ___.",
+      "answer": "villager",
+      "hint": "村民"
+    }
+  ],
+  "review": [
+    "复述湖边红顶白墙村庄的画面",
+    "记 villa 庄园到 village 村的引申",
+    "分清 village / town / city",
+    "记住 villager 指村民"
+  ],
+  "writeSample": "A cluster of red-roofed houses sits beside a calm lake, with small boats drifting on the water in front of the village."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "news",
+  "ipaUK": "njuːz",
+  "ipaUS": "nuːz",
+  "pos": "n.",
+  "gloss": "新闻 · 消息",
+  "skin": {
+    "name": "桥边举相机拍照",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "new（新）+ -s",
+    "origin": "new 的复数，指\"新消息\"",
+    "sense": "刚传来的新事儿"
+  },
+  "scene": {
+    "main": "河上的拱桥边，一位女士举着相机对着远处拍照，桥上挂着彩旗，水里有倒影",
+    "sub": "举相机在捕捉刚发生的事",
+    "template": "news",
+    "labels": [
+      "camera",
+      "bridge"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "news",
+      "p": "/njuːz/",
+      "m": "新闻"
+    },
+    {
+      "pos": "adj.",
+      "w": "new",
+      "p": "/njuː/",
+      "m": "新的"
+    },
+    {
+      "pos": "v.",
+      "w": "renew",
+      "p": "/rɪˈnjuː/",
+      "m": "更新"
+    },
+    {
+      "pos": "n.",
+      "w": "newspaper",
+      "p": "/ˈnjuːzpeɪpə(r)/",
+      "m": "报纸"
+    },
+    {
+      "pos": "n.",
+      "w": "newsletter",
+      "p": "/ˈnjuːzletə(r)/",
+      "m": "简报"
+    },
+    {
+      "pos": "adj.",
+      "w": "newsworthy",
+      "p": "/ˈnjuːzwɜːði/",
+      "m": "有新闻价值的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "good news",
+      "meaning": "好消息"
+    },
+    {
+      "pattern": "breaking news",
+      "meaning": "突发新闻"
+    },
+    {
+      "pattern": "the news",
+      "meaning": "新闻节目"
+    },
+    {
+      "pattern": "news report",
+      "meaning": "新闻报道"
+    },
+    {
+      "pattern": "Bad news travels fast.",
+      "meaning": "坏事传千里。"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have some good {{w}} for you.",
+      "cn": "我有好消息告诉你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was on TV last night.",
+      "cn": "这新闻昨晚上了电视。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "No {{w}} is good {{w}}.",
+      "cn": "没消息就是好消息。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works in {{w}} reporting.",
+      "cn": "她做新闻报道。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "news 形复义单",
+      "text": "news 以 -s 结尾但是不可数、当单数用：The news is good.",
+      "wrong": "The news are good.",
+      "right": "The news is good."
+    },
+    {
+      "tip": "一条消息用 a piece of",
+      "text": "\"一条新闻\"是 a piece of news。",
+      "wrong": "a news",
+      "right": "a piece of news"
+    },
+    {
+      "tip": "news 不是 new 的复数",
+      "text": "news 虽来自 new，但已是独立名词。",
+      "wrong": "two news 两条消息",
+      "right": "two pieces of news"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "news",
+        "新闻（消息）",
+        "good news"
+      ],
+      [
+        "newspaper",
+        "报纸（实物）",
+        "read the newspaper"
+      ],
+      [
+        "message",
+        "口信／留言",
+        "leave a message"
+      ],
+      [
+        "information",
+        "信息（泛指）",
+        "some information"
+      ],
+      [
+        "report",
+        "报道（一份）",
+        "a news report"
+      ]
+    ],
+    "chant": "新闻 news，报纸 newspaper，留言 message，信息 information，报道 report。"
+  },
+  "fills": [
+    {
+      "sentence": "I have a piece of good ___ for you.",
+      "answer": "news",
+      "hint": "消息"
+    },
+    {
+      "sentence": "The ___ is spreading fast.",
+      "answer": "news",
+      "hint": "新闻"
+    },
+    {
+      "sentence": "He reads the ___ every morning.",
+      "answer": "newspaper",
+      "hint": "报纸"
+    },
+    {
+      "sentence": "Can I leave a ___?",
+      "answer": "message",
+      "hint": "留言"
+    },
+    {
+      "sentence": "That is useful ___.",
+      "answer": "information",
+      "hint": "信息"
+    }
+  ],
+  "review": [
+    "复述女士桥边举相机拍照的画面",
+    "记 new 的复数＝新消息",
+    "分清 news / newspaper / message",
+    "记住 news 当单数用"
+  ],
+  "writeSample": "Beside an arched bridge over a river, a woman raises her camera to photograph the scene, bunting strung above the water."
+}

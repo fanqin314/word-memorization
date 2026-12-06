@@ -1,0 +1,207 @@
+{
+  "word": "fridge",
+  "ipaUK": "frɪdʒ",
+  "ipaUS": "frɪdʒ",
+  "pos": "n.",
+  "gloss": "冰箱（refrigerator 的简称）",
+  "skin": {
+    "name": "打开的冰箱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "fridge（冰箱）",
+    "origin": "refrigerator 的缩略，re- 回＋friger 冷",
+    "sense": "把食物放回冷处"
+  },
+  "scene": {
+    "main": "厨房里冰箱门敞开着，冷藏室一格格摆着瓶罐、蔬菜和剩菜，灯亮着",
+    "sub": "打开就看见一格格冷气",
+    "template": "fridge",
+    "labels": [
+      "shelf",
+      "bottle"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fridge",
+      "p": "/frɪdʒ/",
+      "m": "冰箱"
+    },
+    {
+      "pos": "n.",
+      "w": "refrigerator",
+      "p": "/rɪˈfrɪdʒəreɪtə(r)/",
+      "m": "冰箱"
+    },
+    {
+      "pos": "v.",
+      "w": "refrigerate",
+      "p": "/rɪˈfrɪdʒəreɪt/",
+      "m": "冷藏"
+    },
+    {
+      "pos": "n.",
+      "w": "refrigeration",
+      "p": "/rɪˌfrɪdʒəˈreɪʃn/",
+      "m": "冷藏"
+    },
+    {
+      "pos": "adj.",
+      "w": "frigid",
+      "p": "/ˈfrɪdʒɪd/",
+      "m": "寒冷的"
+    },
+    {
+      "pos": "n.",
+      "w": "frigidity",
+      "p": "/frɪˈdʒɪdəti/",
+      "m": "寒冷"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the fridge",
+      "meaning": "在冰箱里"
+    },
+    {
+      "pattern": "put it in the fridge",
+      "meaning": "把它放进冰箱"
+    },
+    {
+      "pattern": "fridge door",
+      "meaning": "冰箱门"
+    },
+    {
+      "pattern": "a full fridge",
+      "meaning": "塞满的冰箱"
+    },
+    {
+      "pattern": "fridge magnet",
+      "meaning": "冰箱贴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Keep the milk in the {{w}}.",
+      "cn": "把牛奶放冰箱里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is nothing in the {{w}}.",
+      "cn": "冰箱里什么都没有。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She opened the {{w}} and took out a bottle.",
+      "cn": "她打开冰箱拿出一瓶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The leftovers need to go in the {{w}}.",
+      "cn": "剩菜得放进冰箱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fridge = refrigerator",
+      "text": "fridge 是 refrigerator 的口语缩略，两者同义。",
+      "wrong": "refridgerator 拼写错",
+      "right": "refrigerator 拼写对"
+    },
+    {
+      "tip": "fridge 是可数名词",
+      "text": "一台冰箱 a fridge，别漏冠词。",
+      "wrong": "buy fridge",
+      "right": "buy a fridge"
+    },
+    {
+      "tip": "冷藏不是冷冻",
+      "text": "fridge 是冷藏室，freezer 才是冷冻室。",
+      "wrong": "put ice cream in the fridge 长期冻",
+      "right": "put it in the freezer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fridge",
+        "冰箱（口语）",
+        "in the fridge"
+      ],
+      [
+        "refrigerator",
+        "冰箱（正式）",
+        "a new refrigerator"
+      ],
+      [
+        "freezer",
+        "冷冻室",
+        "in the freezer"
+      ],
+      [
+        "oven",
+        "烤箱",
+        "in the oven"
+      ],
+      [
+        "microwave",
+        "微波炉",
+        "in the microwave"
+      ]
+    ],
+    "chant": "冰箱 fridge，正式 refrigerator，冷冻室 freezer，烤箱 oven，微波炉 microwave。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the eggs in the ___.",
+      "answer": "fridge",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "The ___ is humming quietly.",
+      "answer": "fridge",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "Ice cream belongs in the ___.",
+      "answer": "freezer",
+      "hint": "冷冻室"
+    },
+    {
+      "sentence": "She took the milk out of the ___.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "Heat it in the ___.",
+      "answer": "microwave",
+      "hint": "微波炉"
+    }
+  ],
+  "review": [
+    "复述敞开的冰箱一格格摆满的画面",
+    "记 re- 回＋friger 冷的本义",
+    "分清 fridge / freezer / oven",
+    "记住 fridge 是可数名词"
+  ],
+  "writeSample": "The fridge door stands open in the kitchen, its lit shelves lined with bottles, vegetables and leftovers."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "telephone",
+  "ipaUK": "ˈtelɪfəʊn",
+  "ipaUS": "ˈtelɪfoʊn",
+  "pos": "n./v.",
+  "gloss": "电话 · 打电话",
+  "skin": {
+    "name": "桌边打电话",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "tele（远）+ phone（声音）",
+    "origin": "希腊语 tēle 远＋phōnē 声音",
+    "sense": "远处的声音传过来"
+  },
+  "scene": {
+    "main": "一位女士坐在桌边，手里握着老式有线电话的听筒在说话，桌上还摊着杯子",
+    "sub": "隔着线，把声音送到远处",
+    "template": "telephone",
+    "labels": [
+      "desk",
+      "receiver"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "telephone",
+      "p": "/ˈtelɪfəʊn/",
+      "m": "电话"
+    },
+    {
+      "pos": "n.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "电话（简称）"
+    },
+    {
+      "pos": "n.",
+      "w": "telephone",
+      "p": "/ˈtelɪfəʊn/",
+      "m": "电话"
+    },
+    {
+      "pos": "n.",
+      "w": "telegram",
+      "p": "/ˈtelɪgræm/",
+      "m": "电报"
+    },
+    {
+      "pos": "n.",
+      "w": "telescope",
+      "p": "/ˈtelɪskəʊp/",
+      "m": "望远镜"
+    },
+    {
+      "pos": "n.",
+      "w": "television",
+      "p": "/ˈtelɪvɪʒn/",
+      "m": "电视"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "telephone number",
+      "meaning": "电话号码"
+    },
+    {
+      "pattern": "answer the telephone",
+      "meaning": "接电话"
+    },
+    {
+      "pattern": "by telephone",
+      "meaning": "通过电话"
+    },
+    {
+      "pattern": "telephone book",
+      "meaning": "电话簿"
+    },
+    {
+      "pattern": "on the telephone",
+      "meaning": "在打电话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} rang twice.",
+      "cn": "电话响了两声。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please answer the {{w}}.",
+      "cn": "请接电话。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We talked by {{w}}.",
+      "cn": "我们通过电话交谈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her mother every Sunday.",
+      "cn": "她每周日给妈妈打电话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tele- 表\"远\"",
+      "text": "telephone 电话、telescope 望远镜、television 电视，tele- 都是\"远\"。",
+      "wrong": "telephone 是近处说的",
+      "right": "tele 表远"
+    },
+    {
+      "tip": "phone 是简称",
+      "text": "phone 是 telephone 的口语简称，日常更常用。",
+      "wrong": "give me your telephone number 太正式",
+      "right": "give me your number"
+    },
+    {
+      "tip": "打电话的搭配",
+      "text": "\"给某人打电话\"是 telephone sb. 或 call sb.，\"接电话\"是 answer the phone。",
+      "wrong": "reply the phone",
+      "right": "answer the phone"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "telephone",
+        "电话（正式）",
+        "answer the telephone"
+      ],
+      [
+        "phone",
+        "电话（口语）",
+        "on the phone"
+      ],
+      [
+        "call",
+        "打电话（动词）",
+        "call me"
+      ],
+      [
+        "ring",
+        "响铃／打电话",
+        "ring sb. up"
+      ],
+      [
+        "mobile",
+        "手机",
+        "a mobile phone"
+      ]
+    ],
+    "chant": "电话 telephone，口语 phone，打电话 call，响铃 ring，手机 mobile。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is ringing.",
+      "answer": "telephone",
+      "hint": "电话"
+    },
+    {
+      "sentence": "Can I use your ___?",
+      "answer": "phone",
+      "hint": "电话"
+    },
+    {
+      "sentence": "I'll ___ you tomorrow.",
+      "answer": "call",
+      "hint": "打电话"
+    },
+    {
+      "sentence": "Please ___ the door. 不，是接电话",
+      "answer": "answer",
+      "hint": "接"
+    },
+    {
+      "sentence": "She talked on the ___ for an hour.",
+      "answer": "phone",
+      "hint": "电话"
+    }
+  ],
+  "review": [
+    "复述女士桌边打电话的画面",
+    "记 tele 远＋phone 声的本义",
+    "分清 telephone / phone / call",
+    "记住 answer the phone"
+  ],
+  "writeSample": "A woman sits at a desk holding the receiver of an old corded telephone, a cup beside her as she speaks."
+}

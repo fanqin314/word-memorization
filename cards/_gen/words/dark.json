@@ -1,0 +1,207 @@
+{
+  "word": "dark",
+  "ipaUK": "dɑːk",
+  "ipaUS": "dɑːrk",
+  "pos": "adj./n.",
+  "gloss": "黑暗的 · 暗处",
+  "skin": {
+    "name": "门口暗处的人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "dark（暗）",
+    "origin": "古英语 deorc 指\"无光\"",
+    "sense": "光没照到的地方"
+  },
+  "scene": {
+    "main": "一个人站在敞开的门口，屋里光线暗，只有门口透进一点光，人影被切成半明半暗",
+    "sub": "光进不来的那半边",
+    "template": "dark",
+    "labels": [
+      "doorway",
+      "shadow"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "dark",
+      "p": "/dɑːk/",
+      "m": "黑暗的"
+    },
+    {
+      "pos": "n.",
+      "w": "darkness",
+      "p": "/ˈdɑːknəs/",
+      "m": "黑暗"
+    },
+    {
+      "pos": "v.",
+      "w": "darken",
+      "p": "/ˈdɑːkən/",
+      "m": "变暗"
+    },
+    {
+      "pos": "adj.",
+      "w": "darkish",
+      "p": "/ˈdɑːkɪʃ/",
+      "m": "微暗的"
+    },
+    {
+      "pos": "n.",
+      "w": "darkroom",
+      "p": "/ˈdɑːkruːm/",
+      "m": "暗房"
+    },
+    {
+      "pos": "adj.",
+      "w": "dark-haired",
+      "p": "/dɑːk heəd/",
+      "m": "黑发的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "it is dark",
+      "meaning": "天黑了"
+    },
+    {
+      "pattern": "in the dark",
+      "meaning": "在黑暗中"
+    },
+    {
+      "pattern": "dark blue",
+      "meaning": "深蓝色"
+    },
+    {
+      "pattern": "a dark room",
+      "meaning": "暗房间"
+    },
+    {
+      "pattern": "get dark",
+      "meaning": "变黑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It gets {{w}} early in winter.",
+      "cn": "冬天黑得早。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room was quite {{w}}.",
+      "cn": "房间很暗。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Don't be afraid of the {{w}}.",
+      "cn": "别怕黑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was wearing a {{w}} coat.",
+      "cn": "她穿着深色外套。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dark 也指颜色深",
+      "text": "dark blue 是深蓝，不是\"黑暗的蓝\"。",
+      "wrong": "a dark 指黑夜",
+      "right": "the dark 指黑暗"
+    },
+    {
+      "tip": "in the dark 有引申义",
+      "text": "in the dark 除了\"在暗处\"，还表示\"不知情\"。",
+      "wrong": "keep sb. in dark",
+      "right": "keep sb. in the dark"
+    },
+    {
+      "tip": "darkness 是名词",
+      "text": "dark 是形容词，darkness 才是名词。",
+      "wrong": "the dark of the room 泛指",
+      "right": "the darkness"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dark",
+        "暗的",
+        "a dark room"
+      ],
+      [
+        "dim",
+        "昏暗的（微光）",
+        "dim light"
+      ],
+      [
+        "black",
+        "黑的（颜色）",
+        "a black cat"
+      ],
+      [
+        "shadow",
+        "影子",
+        "in the shadow"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ]
+    ],
+    "chant": "暗用 dark，微暗 dim，黑是 black，影子 shadow，夜晚 night。"
+  },
+  "fills": [
+    {
+      "sentence": "It was getting ___ so we went home.",
+      "answer": "dark",
+      "hint": "黑"
+    },
+    {
+      "sentence": "The child is afraid of the ___.",
+      "answer": "dark",
+      "hint": "黑暗"
+    },
+    {
+      "sentence": "She wore a ___ green dress.",
+      "answer": "dark",
+      "hint": "深的"
+    },
+    {
+      "sentence": "We were kept in the ___ about the plan.",
+      "answer": "dark",
+      "hint": "不知情"
+    },
+    {
+      "sentence": "The ___ fell quickly.",
+      "answer": "darkness",
+      "hint": "黑暗"
+    }
+  ],
+  "review": [
+    "复述人站门口半明半暗的画面",
+    "记 dark 无光的本义",
+    "分清 dark / dim / black",
+    "记住 in the dark 也指不知情"
+  ],
+  "writeSample": "A figure stands in an open doorway, the room behind him in shadow, a thin strip of light cutting across his face."
+}

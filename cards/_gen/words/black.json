@@ -1,0 +1,207 @@
+{
+  "word": "black",
+  "ipaUK": "blæk",
+  "ipaUS": "blæk",
+  "pos": "adj./n.",
+  "gloss": "黑色的 · 黑",
+  "skin": {
+    "name": "白长椅上的黑伞",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "black（黑）",
+    "origin": "古英语 blæc 指\"黑\"",
+    "sense": "一点光也没有的颜色"
+  },
+  "scene": {
+    "main": "一张白色长椅上斜靠着一把收起来的黑伞，伞尖点在地面，白与黑对比鲜明，周围很安静",
+    "sub": "白椅子上那道黑色",
+    "template": "black",
+    "labels": [
+      "bench",
+      "umbrella"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "black",
+      "p": "/blæk/",
+      "m": "黑色的"
+    },
+    {
+      "pos": "n.",
+      "w": "blackness",
+      "p": "/ˈblæknəs/",
+      "m": "黑"
+    },
+    {
+      "pos": "v.",
+      "w": "blacken",
+      "p": "/ˈblækən/",
+      "m": "变黑"
+    },
+    {
+      "pos": "n.",
+      "w": "blackboard",
+      "p": "/ˈblækbɔːd/",
+      "m": "黑板"
+    },
+    {
+      "pos": "n.",
+      "w": "blackbird",
+      "p": "/ˈblækbɜːd/",
+      "m": "乌鸫"
+    },
+    {
+      "pos": "n.",
+      "w": "blackout",
+      "p": "/ˈblækaʊt/",
+      "m": "停电"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "black and white",
+      "meaning": "黑白"
+    },
+    {
+      "pattern": "in black",
+      "meaning": "穿黑衣服"
+    },
+    {
+      "pattern": "black coffee",
+      "meaning": "黑咖啡"
+    },
+    {
+      "pattern": "black board",
+      "meaning": "黑板"
+    },
+    {
+      "pattern": "black hole",
+      "meaning": "黑洞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a {{w}} dress.",
+      "cn": "她穿了一条黑裙子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room was {{w}} as night.",
+      "cn": "房间黑得像夜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I take my coffee {{w}}.",
+      "cn": "我喝黑咖啡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} umbrella stood by the bench.",
+      "cn": "一把黑伞靠在长椅旁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "black 是颜色，dark 是暗",
+      "text": "black 指颜色黑，dark 指光线暗。",
+      "wrong": "The room is black 想说暗",
+      "right": "The room is dark"
+    },
+    {
+      "tip": "black 也可指情绪低",
+      "text": "in a black mood 指心情差，不是颜色。",
+      "wrong": "feel black 指肤色",
+      "right": "feel low"
+    },
+    {
+      "tip": "blackboard 现在常写 whiteboard",
+      "text": "传统黑板是 blackboard，现代白板是 whiteboard。",
+      "wrong": "write on blackboard 泛指",
+      "right": "write on the blackboard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "black",
+        "黑（颜色）",
+        "a black cat"
+      ],
+      [
+        "dark",
+        "暗（光线）",
+        "a dark room"
+      ],
+      [
+        "white",
+        "白",
+        "a white shirt"
+      ],
+      [
+        "grey",
+        "灰",
+        "grey hair"
+      ],
+      [
+        "blue",
+        "蓝",
+        "a blue sky"
+      ]
+    ],
+    "chant": "黑 black，暗 dark，白 white，灰 grey，蓝 blue。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a ___ dress.",
+      "answer": "black",
+      "hint": "黑色的"
+    },
+    {
+      "sentence": "The room was ___.",
+      "answer": "dark",
+      "hint": "暗的"
+    },
+    {
+      "sentence": "A ___ umbrella lay on the bench.",
+      "answer": "black",
+      "hint": "黑色的"
+    },
+    {
+      "sentence": "Snow is ___.",
+      "answer": "white",
+      "hint": "白的"
+    },
+    {
+      "sentence": "The sky turned ___ before rain.",
+      "answer": "grey",
+      "hint": "灰的"
+    }
+  ],
+  "review": [
+    "复述白长椅上黑伞的画面",
+    "记无光的颜色本义",
+    "分清 black / dark / grey",
+    "记住 black coffee 是不加奶"
+  ],
+  "writeSample": "A closed black umbrella leans against a white wooden bench, its tip touching the ground, the pale seat making the dark shape stand out."
+}

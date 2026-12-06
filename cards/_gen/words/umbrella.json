@@ -1,0 +1,207 @@
+{
+  "word": "umbrella",
+  "ipaUK": "ʌmˈbrelə",
+  "ipaUS": "ʌmˈbrelə",
+  "pos": "n.",
+  "gloss": "雨伞 · 伞",
+  "skin": {
+    "name": "雨中共撑一把伞",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "umbr（阴影）+ -ella（小）",
+    "origin": "拉丁语 umbra 阴影＋ella 小",
+    "sense": "小小一片遮阴的东西"
+  },
+  "scene": {
+    "main": "雨中的街边，两个人紧挨着撑一把橙红色雨伞，地上有水坑和倒影，雨丝斜着落下",
+    "sub": "共躲在一小片阴影下",
+    "template": "umbrella",
+    "labels": [
+      "rain",
+      "puddle"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "umbrella",
+      "p": "/ʌmˈbrelə/",
+      "m": "雨伞"
+    },
+    {
+      "pos": "n.",
+      "w": "umbra",
+      "p": "/ˈʌmbrə/",
+      "m": "本影"
+    },
+    {
+      "pos": "adj.",
+      "w": "umbrageous",
+      "p": "/ʌmˈbreɪdʒəs/",
+      "m": "成荫的"
+    },
+    {
+      "pos": "n.",
+      "w": "parasol",
+      "p": "/ˈpærəsɒl/",
+      "m": "阳伞"
+    },
+    {
+      "pos": "adj.",
+      "w": "shady",
+      "p": "/ˈʃeɪdi/",
+      "m": "阴凉的"
+    },
+    {
+      "pos": "n.",
+      "w": "shadow",
+      "p": "/ˈʃædəʊ/",
+      "m": "影子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open an umbrella",
+      "meaning": "撑开伞"
+    },
+    {
+      "pattern": "under an umbrella",
+      "meaning": "在伞下"
+    },
+    {
+      "pattern": "a folding umbrella",
+      "meaning": "折叠伞"
+    },
+    {
+      "pattern": "umbrella stand",
+      "meaning": "伞架"
+    },
+    {
+      "pattern": "take an umbrella",
+      "meaning": "带把伞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Take an {{w}} — it might rain.",
+      "cn": "带把伞，可能下雨。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They shared one {{w}} in the rain.",
+      "cn": "雨里他们共撑一把伞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} blew inside out.",
+      "cn": "她的伞被吹翻了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is an {{w}} by the door.",
+      "cn": "门边有一把伞。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "umbrella 遮雨也遮太阳",
+      "text": "umbrella 日常指雨伞，遮太阳的常叫 parasol。",
+      "wrong": "use umbrella for sun 很自然",
+      "right": "parasol 更准确"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一把伞 an umbrella，注意 an 不是 a。",
+      "wrong": "a umbrella",
+      "right": "an umbrella"
+    },
+    {
+      "tip": "umbra 是影子",
+      "text": "umbrella 来自 umbra 阴影，别拼成 umbrella 的 umbrela。",
+      "wrong": "umbrela 拼写错",
+      "right": "umbrella"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "umbrella",
+        "雨伞",
+        "open an umbrella"
+      ],
+      [
+        "parasol",
+        "阳伞",
+        "a beach parasol"
+      ],
+      [
+        "raincoat",
+        "雨衣",
+        "wear a raincoat"
+      ],
+      [
+        "shadow",
+        "影子",
+        "in the shadow"
+      ],
+      [
+        "shade",
+        "阴凉处",
+        "in the shade"
+      ]
+    ],
+    "chant": "雨伞 umbrella，阳伞 parasol，雨衣 raincoat，影子 shadow，阴凉 shade。"
+  },
+  "fills": [
+    {
+      "sentence": "It's raining — take an ___.",
+      "answer": "umbrella",
+      "hint": "雨伞"
+    },
+    {
+      "sentence": "They stood under one ___ together.",
+      "answer": "umbrella",
+      "hint": "伞"
+    },
+    {
+      "sentence": "A ___ keeps the sun off.",
+      "answer": "parasol",
+      "hint": "阳伞"
+    },
+    {
+      "sentence": "She put on her ___ and boots.",
+      "answer": "raincoat",
+      "hint": "雨衣"
+    },
+    {
+      "sentence": "The ___ is strong today.",
+      "answer": "sun",
+      "hint": "太阳"
+    }
+  ],
+  "review": [
+    "复述雨中两人共撑橙红伞的画面",
+    "记 umbra 阴影＋ella 小的本义",
+    "分清 umbrella / parasol / raincoat",
+    "记住 an umbrella"
+  ],
+  "writeSample": "Two people huddle under a single orange umbrella on a rainy street, puddles reflecting the light around them."
+}

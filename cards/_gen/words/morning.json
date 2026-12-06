@@ -1,0 +1,207 @@
+{
+  "word": "morning",
+  "ipaUK": "ˈmɔːnɪŋ",
+  "ipaUS": "ˈmɔːrnɪŋ",
+  "pos": "n.",
+  "gloss": "早晨 · 上午",
+  "skin": {
+    "name": "窗边吃早餐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "morn（早）+ -ing",
+    "origin": "古英语 morgen 指\"清晨\"",
+    "sense": "太阳刚升起的那段时间"
+  },
+  "scene": {
+    "main": "一个女孩坐在窗边的小桌前吃早餐，桌上有杯子和盘子，窗外阳光明亮，屋里安静",
+    "sub": "太阳刚升起的头几个钟头",
+    "template": "morning",
+    "labels": [
+      "window",
+      "breakfast"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "早晨"
+    },
+    {
+      "pos": "n.",
+      "w": "morn",
+      "p": "/mɔːn/",
+      "m": "清晨（诗）"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "adj.",
+      "w": "morning-time",
+      "p": "/ˈmɔːnɪŋ taɪm/",
+      "m": "早晨的"
+    },
+    {
+      "pos": "n.",
+      "w": "noon",
+      "p": "/nuːn/",
+      "m": "中午"
+    },
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "傍晚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "good morning",
+      "meaning": "早上好"
+    },
+    {
+      "pattern": "in the morning",
+      "meaning": "在早上"
+    },
+    {
+      "pattern": "every morning",
+      "meaning": "每天早上"
+    },
+    {
+      "pattern": "morning coffee",
+      "meaning": "早咖啡"
+    },
+    {
+      "pattern": "early morning",
+      "meaning": "清晨"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She reads the news every {{w}}.",
+      "cn": "她每天早上看新闻。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}}, everyone!",
+      "cn": "大家早上好！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I jog in the {{w}}.",
+      "cn": "我早上慢跑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} sun feels warm.",
+      "cn": "早晨的阳光很暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the morning 用介词 in",
+      "text": "\"在早上\"是 in the morning。",
+      "wrong": "on the morning 泛指",
+      "right": "in the morning"
+    },
+    {
+      "tip": "具体某天早上用 on",
+      "text": "on the morning of May 1st 才用 on。",
+      "wrong": "in the morning of May 1st",
+      "right": "on the morning of May 1st"
+    },
+    {
+      "tip": "morning 是可数名词",
+      "text": "一个早晨 a morning。",
+      "wrong": "a morning 泛指",
+      "right": "in the morning"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "morning",
+        "早晨",
+        "in the morning"
+      ],
+      [
+        "noon",
+        "中午",
+        "at noon"
+      ],
+      [
+        "afternoon",
+        "下午",
+        "in the afternoon"
+      ],
+      [
+        "evening",
+        "傍晚",
+        "in the evening"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ]
+    ],
+    "chant": "早晨 morning，中午 noon，下午 afternoon，傍晚 evening，夜晚 night。"
+  },
+  "fills": [
+    {
+      "sentence": "Good ___, teacher!",
+      "answer": "morning",
+      "hint": "早上好"
+    },
+    {
+      "sentence": "I drink coffee in the ___.",
+      "answer": "morning",
+      "hint": "早上"
+    },
+    {
+      "sentence": "We met on the ___ of June 1st.",
+      "answer": "morning",
+      "hint": "早晨"
+    },
+    {
+      "sentence": "The ___ sun is gentle.",
+      "answer": "morning",
+      "hint": "早晨的"
+    },
+    {
+      "sentence": "She jogs every ___.",
+      "answer": "morning",
+      "hint": "早上"
+    }
+  ],
+  "review": [
+    "复述女孩窗边吃早餐的画面",
+    "记太阳初升时段的本义",
+    "分清 morning / noon / evening",
+    "记住 in the morning"
+  ],
+  "writeSample": "A girl sits at a small table by the window eating breakfast, a cup and plate before her, bright morning light filling the room."
+}

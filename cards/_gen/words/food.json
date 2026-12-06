@@ -1,0 +1,207 @@
+{
+  "word": "food",
+  "ipaUK": "fuːd",
+  "ipaUS": "fuːd",
+  "pos": "n.",
+  "gloss": "食物 · 食品",
+  "skin": {
+    "name": "围桌一起吃饭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "food（食物）",
+    "origin": "古英语 fōda 指\"养料\"",
+    "sense": "养活人的东西"
+  },
+  "scene": {
+    "main": "一张长桌围了一圈人，桌上摆满盘盘碟碟，有人传递食物，有人举杯，热闹得很",
+    "sub": "摆满一桌、大家分着吃",
+    "template": "food",
+    "labels": [
+      "table",
+      "dishes"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "food",
+      "p": "/fuːd/",
+      "m": "食物"
+    },
+    {
+      "pos": "n.",
+      "w": "foodstuff",
+      "p": "/ˈfuːdstʌf/",
+      "m": "食品原料"
+    },
+    {
+      "pos": "adj.",
+      "w": "foodie",
+      "p": "/ˈfuːdi/",
+      "m": "吃货的"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "seafood",
+      "p": "/ˈsiːfuːd/",
+      "m": "海鲜"
+    },
+    {
+      "pos": "n.",
+      "w": "food chain",
+      "p": "/fuːd tʃeɪn/",
+      "m": "食物链"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fast food",
+      "meaning": "快餐"
+    },
+    {
+      "pattern": "healthy food",
+      "meaning": "健康食品"
+    },
+    {
+      "pattern": "food and drink",
+      "meaning": "饮食"
+    },
+    {
+      "pattern": "order food",
+      "meaning": "点餐"
+    },
+    {
+      "pattern": "food shortage",
+      "meaning": "食物短缺"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need more {{w}} for the party.",
+      "cn": "我们需要更多食物办派对。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Italian {{w}} is very popular.",
+      "cn": "意大利菜很受欢迎。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They shared their {{w}} with the guests.",
+      "cn": "他们和客人分享了食物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Too much junk {{w}} is bad for you.",
+      "cn": "吃太多垃圾食品对身体不好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "food 泛指不可数",
+      "text": "泛指\"食物\"不可数，说\"一种食物\"才用 foods。",
+      "wrong": "We need more foods.",
+      "right": "We need more food."
+    },
+    {
+      "tip": "food 也可数表种类",
+      "text": "强调\"各类食品\"时 foods 可数，如 frozen foods。",
+      "wrong": "many kind of food",
+      "right": "many kinds of food"
+    },
+    {
+      "tip": "meal 是顿饭",
+      "text": "food 是食物本身，meal 是一顿饭。",
+      "wrong": "have a food",
+      "right": "have a meal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "food",
+        "食物（总称）",
+        "buy food"
+      ],
+      [
+        "meal",
+        "一顿饭",
+        "have a meal"
+      ],
+      [
+        "dish",
+        "一道菜",
+        "a delicious dish"
+      ],
+      [
+        "diet",
+        "日常饮食",
+        "a balanced diet"
+      ],
+      [
+        "nutrition",
+        "营养",
+        "good nutrition"
+      ]
+    ],
+    "chant": "食物 food，一顿饭 meal，一道菜 dish，日常饮食 diet，营养 nutrition。"
+  },
+  "fills": [
+    {
+      "sentence": "There isn't much ___ left in the fridge.",
+      "answer": "food",
+      "hint": "食物"
+    },
+    {
+      "sentence": "Let's have a ___ together.",
+      "answer": "meal",
+      "hint": "一顿饭"
+    },
+    {
+      "sentence": "Sea___ is fresh here.",
+      "answer": "food",
+      "hint": "海鲜"
+    },
+    {
+      "sentence": "A balanced ___ keeps you healthy.",
+      "answer": "diet",
+      "hint": "饮食"
+    },
+    {
+      "sentence": "This ___ tastes spicy.",
+      "answer": "dish",
+      "hint": "一道菜"
+    }
+  ],
+  "review": [
+    "复述长桌围坐分享食物的画面",
+    "记 food 养料本义",
+    "分清 food / meal / dish",
+    "记住 food 泛指不可数"
+  ],
+  "writeSample": "A group of people gathers around a long table covered with dishes, passing plates to one another and raising glasses."
+}

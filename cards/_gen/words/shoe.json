@@ -1,0 +1,207 @@
+{
+  "word": "shoe",
+  "ipaUK": "ʃuː",
+  "ipaUS": "ʃuː",
+  "pos": "n.",
+  "gloss": "鞋",
+  "skin": {
+    "name": "长椅上穿鞋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "shoe（鞋）",
+    "origin": "古英语 scōh 指\"脚上的覆盖物\"",
+    "sense": "套在脚上走路的东西"
+  },
+  "scene": {
+    "main": "一位女士坐在长椅边上，弯腰把脚伸进一只鞋里，另一只鞋放在脚边的地上，远处是湖景",
+    "sub": "坐在椅子上把脚套进鞋",
+    "template": "shoe",
+    "labels": [
+      "bench",
+      "lake"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shoe",
+      "p": "/ʃuː/",
+      "m": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "shoelace",
+      "p": "/ˈʃuːleɪs/",
+      "m": "鞋带"
+    },
+    {
+      "pos": "n.",
+      "w": "shoemaker",
+      "p": "/ˈʃuːmeɪkə(r)/",
+      "m": "鞋匠"
+    },
+    {
+      "pos": "n.",
+      "w": "shoehorn",
+      "p": "/ˈʃuːhɔːn/",
+      "m": "鞋拔"
+    },
+    {
+      "pos": "n.",
+      "w": "sneaker",
+      "p": "/ˈsniːkə(r)/",
+      "m": "运动鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "靴子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of shoes",
+      "meaning": "一双鞋"
+    },
+    {
+      "pattern": "put on shoes",
+      "meaning": "穿鞋"
+    },
+    {
+      "pattern": "take off your shoes",
+      "meaning": "脱鞋"
+    },
+    {
+      "pattern": "shoe shop",
+      "meaning": "鞋店"
+    },
+    {
+      "pattern": "new shoes",
+      "meaning": "新鞋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is putting on her {{w}}.",
+      "cn": "她在穿鞋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I bought a new pair of {{w}}.",
+      "cn": "我买了一双新鞋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take off your {{w}} before entering.",
+      "cn": "进屋前脱鞋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} are too tight.",
+      "cn": "我的鞋太紧了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shoe 常用复数",
+      "text": "\"一双鞋\"是 a pair of shoes。",
+      "wrong": "a shoes",
+      "right": "a pair of shoes"
+    },
+    {
+      "tip": "shoe 作定语用单数",
+      "text": "shoe shop、shoe lace 里用单数 shoe。",
+      "wrong": "shoes shop",
+      "right": "shoe shop"
+    },
+    {
+      "tip": "put on 表动作",
+      "text": "put on shoes 是\"穿上\"的动作，wear shoes 是\"穿着\"的状态。",
+      "wrong": "He is wearing on shoes.",
+      "right": "He is putting on his shoes."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shoe",
+        "鞋（总称）",
+        "a pair of shoes"
+      ],
+      [
+        "boot",
+        "靴子",
+        "a pair of boots"
+      ],
+      [
+        "sneaker",
+        "运动鞋",
+        "white sneakers"
+      ],
+      [
+        "sock",
+        "袜子",
+        "a pair of socks"
+      ],
+      [
+        "shoelace",
+        "鞋带",
+        "tie the shoelace"
+      ]
+    ],
+    "chant": "鞋用 shoe，靴子 boot，运动鞋 sneaker，袜子 sock，鞋带 shoelace。"
+  },
+  "fills": [
+    {
+      "sentence": "I bought a new pair of ___.",
+      "answer": "shoes",
+      "hint": "鞋"
+    },
+    {
+      "sentence": "She ___ on her shoes and left.",
+      "answer": "put",
+      "hint": "穿"
+    },
+    {
+      "sentence": "My ___ are too tight.",
+      "answer": "shoes",
+      "hint": "鞋"
+    },
+    {
+      "sentence": "Tie your ___.",
+      "answer": "shoelaces",
+      "hint": "鞋带"
+    },
+    {
+      "sentence": "Take off your ___ at the door.",
+      "answer": "shoes",
+      "hint": "鞋"
+    }
+  ],
+  "review": [
+    "复述女士长椅上穿鞋的画面",
+    "记脚上覆盖物的本义",
+    "分清 shoe / boot / sneaker",
+    "记住 a pair of shoes"
+  ],
+  "writeSample": "A woman sits on a bench, sliding her foot into a shoe, the other one resting on the ground beside her with a lake beyond."
+}

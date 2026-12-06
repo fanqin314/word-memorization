@@ -1,0 +1,207 @@
+{
+  "word": "potato",
+  "ipaUK": "pəˈteɪtəʊ",
+  "ipaUS": "pəˈteɪtoʊ",
+  "pos": "n.",
+  "gloss": "土豆 · 马铃薯",
+  "skin": {
+    "name": "土里的一堆土豆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "potato（土豆）",
+    "origin": "西班牙语 patata，来自泰诺语",
+    "sense": "从土里挖出来的块茎"
+  },
+  "scene": {
+    "main": "泥土里摊着一堆刚挖出来的土豆，表皮凹凸不平，还沾着土，旁边有绿叶",
+    "sub": "从土里翻出来的块茎",
+    "template": "potato",
+    "labels": [
+      "soil",
+      "sprout"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "potato",
+      "p": "/pəˈteɪtəʊ/",
+      "m": "土豆"
+    },
+    {
+      "pos": "n.",
+      "w": "tomato",
+      "p": "/təˈmɑːtəʊ/",
+      "m": "番茄"
+    },
+    {
+      "pos": "n.",
+      "w": "potato chip",
+      "p": "/pəˈteɪtəʊ tʃɪp/",
+      "m": "薯片"
+    },
+    {
+      "pos": "n.",
+      "w": "mash",
+      "p": "/mæʃ/",
+      "m": "土豆泥"
+    },
+    {
+      "pos": "n.",
+      "w": "sweet potato",
+      "p": "/swiːt pəˈteɪtəʊ/",
+      "m": "红薯"
+    },
+    {
+      "pos": "n.",
+      "w": "spud",
+      "p": "/spʌd/",
+      "m": "土豆（口语）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "mashed potatoes",
+      "meaning": "土豆泥"
+    },
+    {
+      "pattern": "a baked potato",
+      "meaning": "烤土豆"
+    },
+    {
+      "pattern": "potato chips",
+      "meaning": "薯片"
+    },
+    {
+      "pattern": "grow potatoes",
+      "meaning": "种土豆"
+    },
+    {
+      "pattern": "a sweet potato",
+      "meaning": "一个红薯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I would like a baked {{w}}.",
+      "cn": "我想要一个烤土豆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They grow {{w}}es on the farm.",
+      "cn": "他们在农场种土豆。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} chips are crunchy.",
+      "cn": "薯片很脆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Mash the {{w}}es with some butter.",
+      "cn": "把土豆加黄油捣成泥。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "potato 复数是 potatoes",
+      "text": "potato 有生命常说，复数加 -es：two potatoes。",
+      "wrong": "two potatos",
+      "right": "two potatoes"
+    },
+    {
+      "tip": "tomato 也一样",
+      "text": "tomato 复数 tomatoes，都来自西班牙语。",
+      "wrong": "three tomato",
+      "right": "three tomatoes"
+    },
+    {
+      "tip": "potato 不是红薯",
+      "text": "potato 是土豆，sweet potato 才是红薯。",
+      "wrong": "sweet potato 就是 potato",
+      "right": "sweet potato 是红薯"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "potato",
+        "土豆",
+        "a baked potato"
+      ],
+      [
+        "tomato",
+        "番茄",
+        "a red tomato"
+      ],
+      [
+        "sweet potato",
+        "红薯",
+        "a sweet potato"
+      ],
+      [
+        "onion",
+        "洋葱",
+        "an onion"
+      ],
+      [
+        "carrot",
+        "胡萝卜",
+        "a carrot"
+      ]
+    ],
+    "chant": "土豆 potato，番茄 tomato，红薯 sweet potato，洋葱 onion，胡萝卜 carrot。"
+  },
+  "fills": [
+    {
+      "sentence": "She peeled a ___ for dinner.",
+      "answer": "potato",
+      "hint": "土豆"
+    },
+    {
+      "sentence": "We grew ___ in the garden.",
+      "answer": "potatoes",
+      "hint": "土豆"
+    },
+    {
+      "sentence": "A ___ is red and round.",
+      "answer": "tomato",
+      "hint": "番茄"
+    },
+    {
+      "sentence": "___ chips are my favorite snack.",
+      "answer": "Potato",
+      "hint": "薯片"
+    },
+    {
+      "sentence": "Mash the ___ with milk.",
+      "answer": "potatoes",
+      "hint": "土豆"
+    }
+  ],
+  "review": [
+    "复述土里一堆带泥土豆的画面",
+    "记从土里挖出块茎的本义",
+    "分清 potato / tomato / sweet potato",
+    "记住复数 potatoes"
+  ],
+  "writeSample": "A heap of freshly dug potatoes lies on the dark soil, their rough skins still covered with earth, green sprouts nearby."
+}

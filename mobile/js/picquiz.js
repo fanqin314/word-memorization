@@ -116,11 +116,14 @@ function picModeLabel(){
 }
 function picHeadHtml(list){
   const total = list.length;
-  const step = picMode === 'mix' ? PIC_STEP_LABEL[picStep] + ' · ' + (picStep + 1) + '/' + PIC_MIX : picModeLabel();
+  /* 单题模式的模式名已经在左边标签里，再写一遍就重复了；只有混合模式需要走题序 */
+  const step = picMode === 'mix'
+    ? '<span class="pic-step">' + PIC_STEP_LABEL[picStep] + ' · ' + (picStep + 1) + '/' + PIC_MIX + '</span>'
+    : '<span class="pic-step"></span>';
   const done = picMode === 'mix' ? (picIdx + (picStep + 1) / PIC_MIX) / total : (picIdx + 1) / total;
   return '<div class="pic-head">' +
       '<span class="pm-tag">' + picModeLabel() + '</span>' +
-      '<span class="pic-step">' + step + '</span>' +
+      step +
       '<span class="pic-pos">' + (picIdx + 1) + '<i>/</i>' + total + '</span>' +
     '</div>' +
     '<div class="pic-prog"><i style="width:' + Math.round(done * 100) + '%"></i></div>';

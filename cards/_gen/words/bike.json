@@ -1,0 +1,207 @@
+{
+  "word": "bike",
+  "ipaUK": "baɪk",
+  "ipaUS": "baɪk",
+  "pos": "n.",
+  "gloss": "自行车（bicycle 的简称）",
+  "skin": {
+    "name": "骑车穿过公园",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "bike（自行车）",
+    "origin": "bicycle 的口语缩略，bi- 二＋cycle 轮",
+    "sense": "两个轮子的车"
+  },
+  "scene": {
+    "main": "一位女士骑着自行车穿过公园小路，车前的篮子里放着东西，路边是树和水，天空晴朗",
+    "sub": "两个轮子蹬着往前走",
+    "template": "bike",
+    "labels": [
+      "basket",
+      "park"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bike",
+      "p": "/baɪk/",
+      "m": "自行车"
+    },
+    {
+      "pos": "n.",
+      "w": "bicycle",
+      "p": "/ˈbaɪsɪkl/",
+      "m": "自行车"
+    },
+    {
+      "pos": "n.",
+      "w": "biker",
+      "p": "/ˈbaɪkə(r)/",
+      "m": "骑车人"
+    },
+    {
+      "pos": "n.",
+      "w": "motorcycle",
+      "p": "/ˈməʊtəsaɪkl/",
+      "m": "摩托车"
+    },
+    {
+      "pos": "n.",
+      "w": "bicycle lane",
+      "p": "/ˈbaɪsɪkl leɪn/",
+      "m": "自行车道"
+    },
+    {
+      "pos": "v.",
+      "w": "bike",
+      "p": "/baɪk/",
+      "m": "骑车"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ride a bike",
+      "meaning": "骑自行车"
+    },
+    {
+      "pattern": "by bike",
+      "meaning": "骑车"
+    },
+    {
+      "pattern": "a bike ride",
+      "meaning": "骑车兜风"
+    },
+    {
+      "pattern": "bike lane",
+      "meaning": "自行车道"
+    },
+    {
+      "pattern": "get on your bike",
+      "meaning": "上车出发"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She rides her {{w}} to work.",
+      "cn": "她骑车上班。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went to the park by {{w}}.",
+      "cn": "我们骑车去公园。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} has a front basket.",
+      "cn": "我的车前面有篮子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He got a new {{w}} for his birthday.",
+      "cn": "他生日得到一辆新自行车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bike 是 bicycle 简称",
+      "text": "bike 和 bicycle 同义，bike 更口语。",
+      "wrong": "bicycle 是正式说法",
+      "right": "by bicycle 正式"
+    },
+    {
+      "tip": "乘骑车用 by bike",
+      "text": "by bike 中间不加冠词，\"骑车去\"是 go by bike。",
+      "wrong": "by a bike",
+      "right": "by bike"
+    },
+    {
+      "tip": "ride 是动词",
+      "text": "\"骑车\"是 ride a bike，bike 本身也可作动词。",
+      "wrong": "make a bike",
+      "right": "ride a bike"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bike",
+        "自行车（口语）",
+        "ride a bike"
+      ],
+      [
+        "bicycle",
+        "自行车（正式）",
+        "by bicycle"
+      ],
+      [
+        "motorcycle",
+        "摩托车",
+        "a motorcycle"
+      ],
+      [
+        "car",
+        "汽车",
+        "drive a car"
+      ],
+      [
+        "bus",
+        "公交车",
+        "take a bus"
+      ]
+    ],
+    "chant": "自行车 bike，正式 bicycle，摩托 motorcycle，汽车 car，公交 bus。"
+  },
+  "fills": [
+    {
+      "sentence": "She goes to school by ___.",
+      "answer": "bike",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "I ride my ___ in the park.",
+      "answer": "bicycle",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "There is a basket on my ___.",
+      "answer": "bike",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "He is a keen ___.",
+      "answer": "biker",
+      "hint": "骑车人"
+    },
+    {
+      "sentence": "We took a ___ ride.",
+      "answer": "bike",
+      "hint": "骑车兜风"
+    }
+  ],
+  "review": [
+    "复述骑车穿过公园的画面",
+    "记两轮车的本义",
+    "分清 bike / bicycle / motorcycle",
+    "记住 by bike 不加冠词"
+  ],
+  "writeSample": "A woman pedals a bicycle along a park path, a basket on the front, trees and water lining the way under a clear sky."
+}

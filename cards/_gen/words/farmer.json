@@ -1,0 +1,207 @@
+{
+  "word": "farmer",
+  "ipaUK": "ˈfɑːmə(r)",
+  "ipaUS": "ˈfɑːrmər",
+  "pos": "n.",
+  "gloss": "农民 · 农场主",
+  "skin": {
+    "name": "农场里喂鸡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "farm（农场）+ -er（人）",
+    "origin": "farm 来自拉丁 farma 田地",
+    "sense": "种地的人"
+  },
+  "scene": {
+    "main": "农场的空地上一位戴草帽的人弯腰撒食，一群鸡围拢过来啄食，红顶小屋和栅栏在旁边",
+    "sub": "在田地里干活的人",
+    "template": "farmer",
+    "labels": [
+      "chickens",
+      "barn"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "farmer",
+      "p": "/ˈfɑːmə(r)/",
+      "m": "农民"
+    },
+    {
+      "pos": "n.",
+      "w": "farm",
+      "p": "/fɑːm/",
+      "m": "农场"
+    },
+    {
+      "pos": "v.",
+      "w": "farm",
+      "p": "/fɑːm/",
+      "m": "耕种"
+    },
+    {
+      "pos": "n.",
+      "w": "farming",
+      "p": "/ˈfɑːmɪŋ/",
+      "m": "农业"
+    },
+    {
+      "pos": "n.",
+      "w": "farmhouse",
+      "p": "/ˈfɑːmhaʊs/",
+      "m": "农舍"
+    },
+    {
+      "pos": "n.",
+      "w": "farmyard",
+      "p": "/ˈfɑːmjɑːd/",
+      "m": "农家院子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a farmer",
+      "meaning": "一位农民"
+    },
+    {
+      "pattern": "farm work",
+      "meaning": "农活"
+    },
+    {
+      "pattern": "a dairy farmer",
+      "meaning": "奶农"
+    },
+    {
+      "pattern": "farmer's market",
+      "meaning": "农贸市场"
+    },
+    {
+      "pattern": "young farmer",
+      "meaning": "年轻农民"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is feeding the chickens.",
+      "cn": "农民正在喂鸡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My uncle is a {{w}} in the countryside.",
+      "cn": "我叔叔是乡下的农民。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We visited a {{w}} last weekend.",
+      "cn": "我们上周末拜访了一位农民。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Farming is hard work for a {{w}}.",
+      "cn": "种地对农民来说是辛苦活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "farmer 是种地的人",
+      "text": "farmer 是农民，farm 是农场本身。",
+      "wrong": "He works on a farmer.",
+      "right": "He works on a farm."
+    },
+    {
+      "tip": "farm 也可作动词",
+      "text": "farm 作动词指\"耕种、务农\"。",
+      "wrong": "He farms the land 对",
+      "right": "He farmer the land 错"
+    },
+    {
+      "tip": "farmer 不分性别",
+      "text": "男女农民都可叫 farmer，不必 farmeress。",
+      "wrong": "woman farmer",
+      "right": "woman farmer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "farmer",
+        "农民",
+        "a busy farmer"
+      ],
+      [
+        "farm",
+        "农场",
+        "on the farm"
+      ],
+      [
+        "worker",
+        "工人",
+        "a factory worker"
+      ],
+      [
+        "gardener",
+        "园丁",
+        "a garden gardener"
+      ],
+      [
+        "rural",
+        "乡村的",
+        "rural life"
+      ]
+    ],
+    "chant": "农民 farmer，农场 farm，工人 worker，园丁 gardener，乡村的 rural。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ grows wheat.",
+      "answer": "farmer",
+      "hint": "农民"
+    },
+    {
+      "sentence": "They live on a ___.",
+      "answer": "farm",
+      "hint": "农场"
+    },
+    {
+      "sentence": "He has ___ the land for years.",
+      "answer": "farmed",
+      "hint": "耕种"
+    },
+    {
+      "sentence": "She is a dairy ___.",
+      "answer": "farmer",
+      "hint": "奶农"
+    },
+    {
+      "sentence": "We bought apples at the ___ market.",
+      "answer": "farmers'",
+      "hint": "农贸市场"
+    }
+  ],
+  "review": [
+    "复述戴草帽的人在农场喂鸡的画面",
+    "记种地之人的本义",
+    "分清 farmer / farm / worker",
+    "记住 farm 可作动词"
+  ],
+  "writeSample": "On a farm a figure in a straw hat bends to scatter feed, a flock of chickens gathering close, a red-roofed barn behind."
+}

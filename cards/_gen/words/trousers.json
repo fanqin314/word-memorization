@@ -1,0 +1,207 @@
+{
+  "word": "trousers",
+  "ipaUK": "ˈtraʊzəz",
+  "ipaUS": "ˈtraʊzərz",
+  "pos": "n.",
+  "gloss": "裤子（复数名词）",
+  "skin": {
+    "name": "镜前试长裤",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "trousers（裤子）",
+    "origin": "原指\"穿到腿上的东西\"",
+    "sense": "两条腿各套一管"
+  },
+  "scene": {
+    "main": "一位女士站在穿衣镜前，手扶着裤腰比划，镜子里映出她穿着合身长裤的样子",
+    "sub": "两条裤管穿在腿上",
+    "template": "trousers",
+    "labels": [
+      "mirror",
+      "waist"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "trousers",
+      "p": "/ˈtraʊzəz/",
+      "m": "裤子"
+    },
+    {
+      "pos": "n.",
+      "w": "pants",
+      "p": "/pænts/",
+      "m": "裤子（美式）"
+    },
+    {
+      "pos": "n.",
+      "w": "shorts",
+      "p": "/ʃɔːts/",
+      "m": "短裤"
+    },
+    {
+      "pos": "n.",
+      "w": "jeans",
+      "p": "/dʒiːnz/",
+      "m": "牛仔裤"
+    },
+    {
+      "pos": "n.",
+      "w": "trouser suit",
+      "p": "/ˈtraʊzə suːt/",
+      "m": "裤装"
+    },
+    {
+      "pos": "n.",
+      "w": "sweatpants",
+      "p": "/ˈswetpænts/",
+      "m": "运动裤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of trousers",
+      "meaning": "一条裤子"
+    },
+    {
+      "pattern": "wear trousers",
+      "meaning": "穿裤子"
+    },
+    {
+      "pattern": "long trousers",
+      "meaning": "长裤"
+    },
+    {
+      "pattern": "trouser pocket",
+      "meaning": "裤兜"
+    },
+    {
+      "pattern": "try on trousers",
+      "meaning": "试穿裤子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a new pair of {{w}}.",
+      "cn": "她买了一条新裤子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These {{w}} are too long.",
+      "cn": "这条裤子太长了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is wearing black {{w}}.",
+      "cn": "他穿着黑裤子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} fit perfectly.",
+      "cn": "裤子很合身。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "trousers 常用复数",
+      "text": "\"一条裤子\"是 a pair of trousers，动词用复数 are。",
+      "wrong": "a trousers",
+      "right": "a pair of trousers"
+    },
+    {
+      "tip": "trouser 作定语用单数",
+      "text": "trouser pocket、trouser suit 里 trouser 不用复数。",
+      "wrong": "trousers pocket",
+      "right": "trouser pocket"
+    },
+    {
+      "tip": "pants 是美式",
+      "text": "英式常用 trousers，美式常用 pants，都指裤子。",
+      "wrong": "英式常说 pants",
+      "right": "英式常说 trousers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "trousers",
+        "裤子（英式）",
+        "a pair of trousers"
+      ],
+      [
+        "pants",
+        "裤子（美式）",
+        "a pair of pants"
+      ],
+      [
+        "shorts",
+        "短裤",
+        "a pair of shorts"
+      ],
+      [
+        "jeans",
+        "牛仔裤",
+        "blue jeans"
+      ],
+      [
+        "skirt",
+        "裙子",
+        "a long skirt"
+      ]
+    ],
+    "chant": "长裤 trousers，美式 pants，短裤 shorts，牛仔裤 jeans，裙子 skirt。"
+  },
+  "fills": [
+    {
+      "sentence": "I need a new pair of ___.",
+      "answer": "trousers",
+      "hint": "裤子"
+    },
+    {
+      "sentence": "These ___ are too tight.",
+      "answer": "trousers",
+      "hint": "裤子"
+    },
+    {
+      "sentence": "He put his keys in his ___ pocket.",
+      "answer": "trouser",
+      "hint": "裤兜"
+    },
+    {
+      "sentence": "She tried on a pair of ___.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    },
+    {
+      "sentence": "In summer he wears ___.",
+      "answer": "shorts",
+      "hint": "短裤"
+    }
+  ],
+  "review": [
+    "复述镜前试长裤的画面",
+    "记两条裤管套腿的本义",
+    "分清 trousers / pants / shorts",
+    "记住 a pair of trousers"
+  ],
+  "writeSample": "A woman stands before a full-length mirror, adjusting the waistband of a new pair of trousers as her reflection shows the fit."
+}

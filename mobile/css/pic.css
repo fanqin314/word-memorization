@@ -5,8 +5,9 @@
 /* 题目模式复用卡片页外壳，只把牌堆换成题目区 */
 .pic-mode .stack,
 .pic-mode .mini-card{display:none;}
-/* 牌堆的位置计数在题目模式下不会更新，留着会和题目计数打架 */
-.pic-mode .deck-pos{display:none;}
+/* 牌堆的位置计数在题目模式下不会更新，留着会和题目计数打架；
+   用 visibility 保留占位，否则网格塌成两列，工具组的底槽会被拉成一整条 */
+.pic-mode .deck-pos{visibility:hidden;}
 .pic-host{position:relative;flex:1;min-height:0;overflow:auto;}
 
 .pic-wrap{
@@ -50,10 +51,10 @@
   margin-left:auto;border:1px solid var(--rule);
 }
 
-/* 看图选词：一张大图压在上面 */
+/* 看图选词：一张大图压在上面，按视口高度收一点，四个选项要一屏看得全 */
 .pic-figure{
   border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;
-  background:#fff;aspect-ratio:16/10;
+  background:#fff;aspect-ratio:16/10;max-height:42vh;
 }
 .pic-figure img{display:block;width:100%;height:100%;object-fit:cover;}
 

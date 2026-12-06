@@ -1,0 +1,207 @@
+{
+  "word": "outside",
+  "ipaUK": "ˌaʊtˈsaɪd",
+  "ipaUS": "ˌaʊtˈsaɪd",
+  "pos": "prep./adv./n.",
+  "gloss": "在外面 · 外部的",
+  "skin": {
+    "name": "背对窗看向院子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "out（出）+ side（边）",
+    "origin": "out 外＋side 边",
+    "sense": "在边界之外"
+  },
+  "scene": {
+    "main": "屋里一个人背对着镜头坐在窗边，望向窗外的院子，院里有桌椅和植物，光从外面照进来",
+    "sub": "围墙那一边的世界",
+    "template": "outside",
+    "labels": [
+      "window",
+      "yard"
+    ]
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "outside",
+      "p": "/ˌaʊtˈsaɪd/",
+      "m": "在…外面"
+    },
+    {
+      "pos": "prep.",
+      "w": "inside",
+      "p": "/ˌɪnˈsaɪd/",
+      "m": "在…里面"
+    },
+    {
+      "pos": "n.",
+      "w": "outside",
+      "p": "/ˌaʊtˈsaɪd/",
+      "m": "外部"
+    },
+    {
+      "pos": "adj.",
+      "w": "outer",
+      "p": "/ˈaʊtə(r)/",
+      "m": "外面的"
+    },
+    {
+      "pos": "v.",
+      "w": "outfit",
+      "p": "/ˈaʊtfɪt/",
+      "m": "装备"
+    },
+    {
+      "pos": "n.",
+      "w": "outdoors",
+      "p": "/ˌaʊtˈdɔːz/",
+      "m": "户外"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go outside",
+      "meaning": "出去"
+    },
+    {
+      "pattern": "outside the house",
+      "meaning": "在房子外面"
+    },
+    {
+      "pattern": "wait outside",
+      "meaning": "在外面等"
+    },
+    {
+      "pattern": "the outside world",
+      "meaning": "外部世界"
+    },
+    {
+      "pattern": "outside in the yard",
+      "meaning": "在院子里"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children are playing {{w}}.",
+      "cn": "孩子们在外面玩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He waited {{w}} the door.",
+      "cn": "他在门外等。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is cold {{w}}.",
+      "cn": "外面很冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She looked at the yard from {{w}}.",
+      "cn": "她从外面看院子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "outside 作介词后直接接名词",
+      "text": "outside the door 中间不加 of。",
+      "wrong": "outside of the door 冗余",
+      "right": "outside the door"
+    },
+    {
+      "tip": "outside 作副词不加介词",
+      "text": "go outside 不是 go to outside。",
+      "wrong": "go to outside",
+      "right": "go outside"
+    },
+    {
+      "tip": "outside 与 outdoors",
+      "text": "outside 泛指外面，outdoors 强调户外。",
+      "wrong": "play in outside",
+      "right": "play outdoors"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "outside",
+        "在外面",
+        "go outside"
+      ],
+      [
+        "inside",
+        "在里面",
+        "go inside"
+      ],
+      [
+        "outdoors",
+        "户外",
+        "in the outdoors"
+      ],
+      [
+        "inner",
+        "内部的",
+        "inner part"
+      ],
+      [
+        "outer",
+        "外部的",
+        "outer wall"
+      ]
+    ],
+    "chant": "外面 outside，里面 inside，户外 outdoors，内部 inner，外部 outer。"
+  },
+  "fills": [
+    {
+      "sentence": "Let's go ___ and play.",
+      "answer": "outside",
+      "hint": "外面"
+    },
+    {
+      "sentence": "He waited ___ the door.",
+      "answer": "outside",
+      "hint": "在…外"
+    },
+    {
+      "sentence": "It is warm ___.",
+      "answer": "outside",
+      "hint": "外面"
+    },
+    {
+      "sentence": "She loves the ___.",
+      "answer": "outdoors",
+      "hint": "户外"
+    },
+    {
+      "sentence": "The ___ wall is white.",
+      "answer": "outer",
+      "hint": "外部的"
+    }
+  ],
+  "review": [
+    "复述人背对窗看向院子的画面",
+    "记边界之外的本义",
+    "分清 outside / inside / outdoors",
+    "记住 go outside 不加 to"
+  ],
+  "writeSample": "A figure sits indoors with his back to the camera, looking out through a window at a quiet yard with tables and plants, light coming in."
+}

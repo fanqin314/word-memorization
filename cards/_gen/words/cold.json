@@ -1,0 +1,207 @@
+{
+  "word": "cold",
+  "ipaUK": "kəʊld",
+  "ipaUS": "koʊld",
+  "pos": "adj./n.",
+  "gloss": "冷的 · 感冒",
+  "skin": {
+    "name": "雪地里抱紧双臂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "cold（冷）",
+    "origin": "古英语 ceald 指\"寒冷\"",
+    "sense": "温度低下来的感觉"
+  },
+  "scene": {
+    "main": "雪地里一位女士穿着厚外套，双手抱在胸前缩着肩膀，呼出的气在冷空气中变成白雾",
+    "sub": "冷得缩成一团",
+    "template": "cold",
+    "labels": [
+      "snow",
+      "scarf"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "冷的"
+    },
+    {
+      "pos": "n.",
+      "w": "coldness",
+      "p": "/ˈkəʊldnəs/",
+      "m": "寒冷"
+    },
+    {
+      "pos": "v.",
+      "w": "cool",
+      "p": "/kuːl/",
+      "m": "变凉"
+    },
+    {
+      "pos": "adj.",
+      "w": "chilly",
+      "p": "/ˈtʃɪli/",
+      "m": "微冷的"
+    },
+    {
+      "pos": "n.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "感冒"
+    },
+    {
+      "pos": "adj.",
+      "w": "cold-hearted",
+      "p": "/kəʊld ˈhɑːtɪd/",
+      "m": "冷酷的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a cold day",
+      "meaning": "寒冷的一天"
+    },
+    {
+      "pattern": "catch a cold",
+      "meaning": "感冒"
+    },
+    {
+      "pattern": "have a cold",
+      "meaning": "患感冒"
+    },
+    {
+      "pattern": "cold water",
+      "meaning": "冷水"
+    },
+    {
+      "pattern": "feel cold",
+      "meaning": "觉得冷"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is very {{w}} outside.",
+      "cn": "外面很冷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I caught a {{w}} last week.",
+      "cn": "我上周感冒了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wash your hands with {{w}} water.",
+      "cn": "用冷水洗手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her hands were {{w}} from the snow.",
+      "cn": "她的手被雪冻冷了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cold 是冷，cool 是凉",
+      "text": "cold 冷的程度比 cool 强。",
+      "wrong": "It is cool today 想说很冷",
+      "right": "It is cold today"
+    },
+    {
+      "tip": "感冒用 a cold",
+      "text": "\"感冒\"是可数名词 catch a cold。",
+      "wrong": "catch cold 不加 a",
+      "right": "catch a cold"
+    },
+    {
+      "tip": "温度用 low 不用 cold",
+      "text": "说温度低用 low temperature，不用 cold temperature。",
+      "wrong": "cold temperature",
+      "right": "low temperature"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cold",
+        "冷的（低温）",
+        "a cold day"
+      ],
+      [
+        "cool",
+        "凉的（舒适）",
+        "a cool breeze"
+      ],
+      [
+        "chilly",
+        "微冷的",
+        "a chilly morning"
+      ],
+      [
+        "freezing",
+        "极冷的",
+        "freezing cold"
+      ],
+      [
+        "hot",
+        "热的",
+        "a hot day"
+      ]
+    ],
+    "chant": "冷用 cold，凉快 cool，微冷 chilly，冻僵 freezing，热 hot。"
+  },
+  "fills": [
+    {
+      "sentence": "It is so ___ today!",
+      "answer": "cold",
+      "hint": "冷"
+    },
+    {
+      "sentence": "I ___ a cold last week.",
+      "answer": "caught",
+      "hint": "感冒"
+    },
+    {
+      "sentence": "A ___ breeze blew.",
+      "answer": "cool",
+      "hint": "凉"
+    },
+    {
+      "sentence": "The water was ___.",
+      "answer": "cold",
+      "hint": "冷的"
+    },
+    {
+      "sentence": "It was ___ cold outside.",
+      "answer": "freezing",
+      "hint": "极冷"
+    }
+  ],
+  "review": [
+    "复述雪地里女士抱臂缩肩的画面",
+    "记温度低的本义",
+    "分清 cold / cool / chilly",
+    "记住 catch a cold"
+  ],
+  "writeSample": "In a snowy landscape a woman wraps her coat tight, arms crossed and shoulders raised, her breath a cloud of white mist."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "coffee",
+  "ipaUK": "ˈkɒfi",
+  "ipaUS": "ˈkɔːfi",
+  "pos": "n.",
+  "gloss": "咖啡",
+  "skin": {
+    "name": "手边一杯热咖啡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "coffee（咖啡）",
+    "origin": "阿拉伯语 qahwa，经土耳其语传入",
+    "sense": "烘豆冲出的提神饮料"
+  },
+  "scene": {
+    "main": "桌上摆着一杯冒着热气的咖啡，一只手扶在杯旁，旁边散着几颗咖啡豆，阳光斜照",
+    "sub": "一杯冒热气的深色饮料",
+    "template": "coffee",
+    "labels": [
+      "cup",
+      "beans"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "coffee",
+      "p": "/ˈkɒfi/",
+      "m": "咖啡"
+    },
+    {
+      "pos": "n.",
+      "w": "cafe",
+      "p": "/ˈkæfeɪ/",
+      "m": "咖啡馆"
+    },
+    {
+      "pos": "n.",
+      "w": "caffeine",
+      "p": "/ˈkæfiːn/",
+      "m": "咖啡因"
+    },
+    {
+      "pos": "n.",
+      "w": "coffeepot",
+      "p": "/ˈkɒfipɒt/",
+      "m": "咖啡壶"
+    },
+    {
+      "pos": "n.",
+      "w": "coffeehouse",
+      "p": "/ˈkɒfihaʊs/",
+      "m": "咖啡屋"
+    },
+    {
+      "pos": "n.",
+      "w": "espresso",
+      "p": "/eˈspresəʊ/",
+      "m": "浓缩咖啡"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a cup of coffee",
+      "meaning": "一杯咖啡"
+    },
+    {
+      "pattern": "black coffee",
+      "meaning": "黑咖啡"
+    },
+    {
+      "pattern": "coffee beans",
+      "meaning": "咖啡豆"
+    },
+    {
+      "pattern": "drink coffee",
+      "meaning": "喝咖啡"
+    },
+    {
+      "pattern": "coffee break",
+      "meaning": "喝咖啡休息时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I need a cup of {{w}}.",
+      "cn": "我需要一杯咖啡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He drinks {{w}} every morning.",
+      "cn": "他每天早上喝咖啡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}}?",
+      "cn": "你想来点咖啡吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} smells fresh.",
+      "cn": "咖啡闻起来很新鲜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "coffee 不可数",
+      "text": "\"一杯咖啡\"是 a cup of coffee。",
+      "wrong": "a coffee 想说一杯",
+      "right": "a cup of coffee"
+    },
+    {
+      "tip": "coffee 也可指一杯",
+      "text": "口语里 a coffee 就是\"一杯咖啡\"，但正式用 a cup of coffee。",
+      "wrong": "two coffees 口语点头",
+      "right": "two cups of coffee 正式"
+    },
+    {
+      "tip": "cafe 是咖啡馆",
+      "text": "cafe 指喝咖啡的地方，coffee 是饮料。",
+      "wrong": "go to coffee 喝咖啡",
+      "right": "go to a cafe"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "coffee",
+        "咖啡（饮料）",
+        "a cup of coffee"
+      ],
+      [
+        "cafe",
+        "咖啡馆",
+        "a small cafe"
+      ],
+      [
+        "tea",
+        "茶",
+        "a cup of tea"
+      ],
+      [
+        "cocoa",
+        "可可",
+        "hot cocoa"
+      ],
+      [
+        "juice",
+        "果汁",
+        "orange juice"
+      ]
+    ],
+    "chant": "咖啡 coffee，咖啡馆 cafe，茶 tea，可可 cocoa，果汁 juice。"
+  },
+  "fills": [
+    {
+      "sentence": "I drink a cup of ___ every morning.",
+      "answer": "coffee",
+      "hint": "咖啡"
+    },
+    {
+      "sentence": "Let's meet at a ___.",
+      "answer": "cafe",
+      "hint": "咖啡馆"
+    },
+    {
+      "sentence": "The ___ smells wonderful.",
+      "answer": "coffee",
+      "hint": "咖啡"
+    },
+    {
+      "sentence": "She prefers tea to ___.",
+      "answer": "coffee",
+      "hint": "咖啡"
+    },
+    {
+      "sentence": "There are ___ beans on the table.",
+      "answer": "coffee",
+      "hint": "咖啡豆"
+    }
+  ],
+  "review": [
+    "复述桌边热咖啡冒热气的画面",
+    "记烘豆冲饮的本义",
+    "分清 coffee / cafe / tea",
+    "记住 a cup of coffee"
+  ],
+  "writeSample": "On a table a steaming cup of coffee sits beside a resting hand, scattered beans nearby and sunlight falling across the surface."
+}

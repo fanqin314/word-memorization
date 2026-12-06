@@ -1,0 +1,207 @@
+{
+  "word": "sweet",
+  "ipaUK": "swiːt",
+  "ipaUS": "swiːt",
+  "pos": "adj./n.",
+  "gloss": "甜的 · 糖果",
+  "skin": {
+    "name": "女孩开心吃草莓",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "sweet（甜的）",
+    "origin": "古英语 swēte 指\"甜的、令人愉快的\"",
+    "sense": "糖一样让人愉快"
+  },
+  "scene": {
+    "main": "一个小女孩坐在桌前，吃得满脸开心，面前摆着红艳艳的草莓和一盘水果，阳光洒进来",
+    "sub": "甜得让人眯起眼",
+    "template": "sweet",
+    "labels": [
+      "strawberry",
+      "table"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    },
+    {
+      "pos": "n.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "糖果"
+    },
+    {
+      "pos": "n.",
+      "w": "sweetness",
+      "p": "/ˈswiːtnəs/",
+      "m": "甜"
+    },
+    {
+      "pos": "n.",
+      "w": "sweetheart",
+      "p": "/ˈswiːthɑːt/",
+      "m": "甜心"
+    },
+    {
+      "pos": "v.",
+      "w": "sweeten",
+      "p": "/ˈswiːtn/",
+      "m": "变甜"
+    },
+    {
+      "pos": "n.",
+      "w": "sweet potato",
+      "p": "/swiːt pəˈteɪtəʊ/",
+      "m": "红薯"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sweet dreams",
+      "meaning": "好梦"
+    },
+    {
+      "pattern": "sweet music",
+      "meaning": "甜美的音乐"
+    },
+    {
+      "pattern": "have a sweet tooth",
+      "meaning": "爱吃甜食"
+    },
+    {
+      "pattern": "sweet smell",
+      "meaning": "香味"
+    },
+    {
+      "pattern": "sweet smile",
+      "meaning": "甜甜的笑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The strawberries taste {{w}}.",
+      "cn": "草莓很甜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has a {{w}} smile.",
+      "cn": "她有甜甜的笑容。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like a {{w}}?",
+      "cn": "你想来块糖吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sweet {{w}} are good for sleep.",
+      "cn": "甜甜的梦有利睡眠。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sweet 既是形容词也是名词",
+      "text": "sweet 作名词是\"糖果\"，英式常用 sweets。",
+      "wrong": "a sweet 指甜的",
+      "right": "a sweet 指糖果"
+    },
+    {
+      "tip": "sweetly 是副词",
+      "text": "\"甜甜地笑\"是 smile sweetly。",
+      "wrong": "smile sweet",
+      "right": "smile sweetly"
+    },
+    {
+      "tip": "sweet tooth 是爱吃甜",
+      "text": "have a sweet tooth 指爱吃甜食，不是牙齿甜。",
+      "wrong": "have a sweet tooth 牙甜",
+      "right": "have a sweet tooth 爱吃甜"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sweet",
+        "甜的",
+        "a sweet taste"
+      ],
+      [
+        "sour",
+        "酸的",
+        "sour milk"
+      ],
+      [
+        "bitter",
+        "苦的",
+        "bitter coffee"
+      ],
+      [
+        "salty",
+        "咸的",
+        "salty soup"
+      ],
+      [
+        "spicy",
+        "辣的",
+        "spicy food"
+      ]
+    ],
+    "chant": "甜 sweet，酸 sour，苦 bitter，咸 salty，辣 spicy。"
+  },
+  "fills": [
+    {
+      "sentence": "The cake is very ___.",
+      "answer": "sweet",
+      "hint": "甜的"
+    },
+    {
+      "sentence": "She has a ___ tooth.",
+      "answer": "sweet",
+      "hint": "爱吃甜食"
+    },
+    {
+      "sentence": "Children like ___.",
+      "answer": "sweets",
+      "hint": "糖果"
+    },
+    {
+      "sentence": "The milk went ___.",
+      "answer": "sour",
+      "hint": "酸的"
+    },
+    {
+      "sentence": "He smiled ___.",
+      "answer": "sweetly",
+      "hint": "甜甜地"
+    }
+  ],
+  "review": [
+    "复述女孩开心吃草莓的画面",
+    "记糖一样愉快的本义",
+    "分清 sweet / sour / bitter",
+    "记住 sweet tooth 是爱吃甜"
+  ],
+  "writeSample": "A little girl sits at a table eating strawberries with obvious delight, ripe red fruit in front of her and sunlight on the scene."
+}

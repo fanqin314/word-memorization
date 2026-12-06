@@ -1,0 +1,207 @@
+{
+  "word": "coat",
+  "ipaUK": "kəʊt",
+  "ipaUS": "koʊt",
+  "pos": "n.",
+  "gloss": "外套 · 大衣 · 涂上",
+  "skin": {
+    "name": "门口穿大衣的人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "coat（外衣）",
+    "origin": "古法语 cote 指外层罩衣",
+    "sense": "裹在外面的那层"
+  },
+  "scene": {
+    "main": "门口站着一位男士，身上披着棕橙色长外套，手搭在门把上，像是刚要出门",
+    "sub": "裹在最外面的那件",
+    "template": "coat",
+    "labels": [
+      "door",
+      "coat"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "外套"
+    },
+    {
+      "pos": "n.",
+      "w": "overcoat",
+      "p": "/ˈəʊvəkəʊt/",
+      "m": "长大衣"
+    },
+    {
+      "pos": "n.",
+      "w": "raincoat",
+      "p": "/ˈreɪnkəʊt/",
+      "m": "雨衣"
+    },
+    {
+      "pos": "v.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "覆盖"
+    },
+    {
+      "pos": "n.",
+      "w": "coating",
+      "p": "/ˈkəʊtɪŋ/",
+      "m": "涂层"
+    },
+    {
+      "pos": "adj.",
+      "w": " coated",
+      "p": "/ˈkəʊtɪd/",
+      "m": "涂过漆的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a warm coat",
+      "meaning": "一件暖和的外套"
+    },
+    {
+      "pattern": "put on your coat",
+      "meaning": "穿上外套"
+    },
+    {
+      "pattern": "a coat of paint",
+      "meaning": "一层油漆"
+    },
+    {
+      "pattern": "coat the cake with cream",
+      "meaning": "给蛋糕抹上奶油"
+    },
+    {
+      "pattern": "a fur coat",
+      "meaning": "一件皮草大衣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put on his {{w}} and went out into the snow.",
+      "cn": "他穿上外套走进雪里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The table was {{w}}ed with dust.",
+      "cn": "桌上落了一层灰。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She bought a new winter {{w}}.",
+      "cn": "她买了一件新冬衣。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A thin {{w}} of ice covered the lake.",
+      "cn": "湖面结了一层薄冰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "coat 也可作动词",
+      "text": "coat 作动词是\"覆盖、涂\"，coat the wall with paint＝给墙刷漆。",
+      "wrong": "He coated the bread butter.",
+      "right": "He coated the bread with butter."
+    },
+    {
+      "tip": "外套可数",
+      "text": "一件件外套可数，说\"一件外套\"用 a coat。",
+      "wrong": "wear coat to work",
+      "right": "wear a coat to work"
+    },
+    {
+      "tip": "coat of 表一层",
+      "text": "a coat of paint 是\"一层漆\"，不是\"一件外套的漆\"。",
+      "wrong": "a coat paint",
+      "right": "a coat of paint"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "coat",
+        "外套，外衣",
+        "put on a coat"
+      ],
+      [
+        "jacket",
+        "短夹克",
+        "a denim jacket"
+      ],
+      [
+        "sweater",
+        "毛衣",
+        "a wool sweater"
+      ],
+      [
+        "clothes",
+        "衣服总称",
+        "buy clothes"
+      ],
+      [
+        "dress",
+        "连衣裙",
+        "a summer dress"
+      ]
+    ],
+    "chant": "外套 coat，夹克 jacket，毛衣 sweater，衣服总称 clothes，连衣裙 dress。"
+  },
+  "fills": [
+    {
+      "sentence": "It is cold — ___ your coat on.",
+      "answer": "put",
+      "hint": "穿上"
+    },
+    {
+      "sentence": "The desk was ___ed with a thin layer of dust.",
+      "answer": "coat",
+      "hint": "覆盖"
+    },
+    {
+      "sentence": "She wore a long ___ to the party.",
+      "answer": "coat",
+      "hint": "大衣"
+    },
+    {
+      "sentence": "A ___ of varnish made the wood shine.",
+      "answer": "coat",
+      "hint": "一层"
+    },
+    {
+      "sentence": "___ keep you dry in the rain.",
+      "answer": "Raincoats",
+      "hint": "雨衣"
+    }
+  ],
+  "review": [
+    "复述门口男士穿大衣要出门的画面",
+    "记 coat 外层罩衣的本义",
+    "分清 coat / jacket / sweater",
+    "记住 put on your coat"
+  ],
+  "writeSample": "A man in a long brown coat stands by the open door, his hand on the handle, ready to step outside into the cool morning."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "fast",
+  "ipaUK": "fɑːst",
+  "ipaUS": "fæst",
+  "pos": "adj./adv.",
+  "gloss": "快的 · 紧紧地",
+  "skin": {
+    "name": "骑车飞驰",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "fast（快的）",
+    "origin": "古英语 fæst 原指\"牢固的\"",
+    "sense": "钉得牢→跑得稳又快"
+  },
+  "scene": {
+    "main": "一个人骑着自行车从路上冲过去，围巾被风拉得笔直，后面的行人被甩在身后",
+    "sub": "快得拉成一条线",
+    "template": "fast",
+    "labels": [
+      "bike",
+      "scarf"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "fast",
+      "p": "/fɑːst/",
+      "m": "快的"
+    },
+    {
+      "pos": "adv.",
+      "w": "fast",
+      "p": "/fɑːst/",
+      "m": "快地"
+    },
+    {
+      "pos": "v.",
+      "w": "fasten",
+      "p": "/ˈfɑːsn/",
+      "m": "系紧"
+    },
+    {
+      "pos": "adj.",
+      "w": "fastest",
+      "p": "/ˈfɑːstɪst/",
+      "m": "最快的"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "adj.",
+      "w": "steadfast",
+      "p": "/ˈstedfɑːst/",
+      "m": "坚定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "run fast",
+      "meaning": "跑得快"
+    },
+    {
+      "pattern": "a fast car",
+      "meaning": "一辆快车"
+    },
+    {
+      "pattern": "fast food",
+      "meaning": "快餐"
+    },
+    {
+      "pattern": "hold fast",
+      "meaning": "握紧"
+    },
+    {
+      "pattern": "as fast as possible",
+      "meaning": "尽快"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He rides his bike very {{w}}.",
+      "cn": "他骑车很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The train is {{w}}er than the bus.",
+      "cn": "火车比公交快。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}}en your seat belt.",
+      "cn": "请系好安全带。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She finished the race the {{w}}est.",
+      "cn": "她跑得最快。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fast 形容/副词同形",
+      "text": "fast 既是形容词也是副词，不加 -ly。\"跑得快\"是 run fast，不是 run fastly。",
+      "wrong": "He runs fastly.",
+      "right": "He runs fast."
+    },
+    {
+      "tip": "fasten 才是动词",
+      "text": "\"系紧\"用 fasten，fast 本身不作动词。",
+      "wrong": "Fast your belt.",
+      "right": "Fasten your belt."
+    },
+    {
+      "tip": "breakfast 里的 fast",
+      "text": "breakfast＝break＋fast，指\"打破（一夜的）禁食\"。",
+      "wrong": "break fast 连读成 breakfast 是偶然。"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fast",
+        "快（强调速度）",
+        "run fast"
+      ],
+      [
+        "quick",
+        "快（强调时间短）",
+        "a quick answer"
+      ],
+      [
+        "rapid",
+        "迅速（正式）",
+        "rapid growth"
+      ],
+      [
+        "speedy",
+        "快速的",
+        "a speedy recovery"
+      ],
+      [
+        "soon",
+        "不久（副词）",
+        "see you soon"
+      ]
+    ],
+    "chant": "速度快用 fast，反应快用 quick，增长快 rapid，恢复快 speedy，不久见 soon。"
+  },
+  "fills": [
+    {
+      "sentence": "The cheetah runs very ___.",
+      "answer": "fast",
+      "hint": "快"
+    },
+    {
+      "sentence": "Please ___en the door.",
+      "answer": "fast",
+      "hint": "系紧"
+    },
+    {
+      "sentence": "We had ___ for breakfast.",
+      "answer": "fast",
+      "hint": "禁食"
+    },
+    {
+      "sentence": "This is the ___est train in the country.",
+      "answer": "fast",
+      "hint": "最快"
+    },
+    {
+      "sentence": "She answered ___ than anyone else.",
+      "answer": "faster",
+      "hint": "更快"
+    }
+  ],
+  "review": [
+    "复述骑车飞驰围巾拉直的画面",
+    "记 fast 从\"牢固\"到\"快\"的引申",
+    "分清 fast / quick / rapid",
+    "记住 run fast 不加 -ly"
+  ],
+  "writeSample": "A cyclist speeds down the path, his scarf stretched straight behind him, while a pedestrian watches from the side."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "fly",
+  "ipaUK": "flaɪ",
+  "ipaUS": "flaɪ",
+  "pos": "v./n.",
+  "gloss": "飞 · 苍蝇",
+  "skin": {
+    "name": "花丛上空飞鸟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "fly（飞）",
+    "origin": "古英语 flēogan 指\"飞行\"",
+    "sense": "翅膀带着身体腾空"
+  },
+  "scene": {
+    "main": "蓝天下一只白黑相间的鸟张开翅膀，从开满花的小山坡上空掠过，云在远处",
+    "sub": "翅膀一展就离地",
+    "template": "fly",
+    "labels": [
+      "bird",
+      "sky"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "飞"
+    },
+    {
+      "pos": "n.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "苍蝇"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "飞行"
+    },
+    {
+      "pos": "n.",
+      "w": "airplane",
+      "p": "/ˈeəpleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "butterfly",
+      "p": "/ˈbʌtəflaɪ/",
+      "m": "蝴蝶"
+    },
+    {
+      "pos": "n.",
+      "w": "flyover",
+      "p": "/ˈflaɪəʊvə(r)/",
+      "m": "天桥"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fly a kite",
+      "meaning": "放风筝"
+    },
+    {
+      "pattern": "fly to Beijing",
+      "meaning": "飞往北京"
+    },
+    {
+      "pattern": "on the fly",
+      "meaning": "在飞行中"
+    },
+    {
+      "pattern": "fly high",
+      "meaning": "飞得高"
+    },
+    {
+      "pattern": "a fly in the soup",
+      "meaning": "汤里的苍蝇"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Birds {{w}} over the hills.",
+      "cn": "鸟儿飞过山丘。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We will {{w}} to Shanghai tomorrow.",
+      "cn": "我们明天飞往上海。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} in the room.",
+      "cn": "房间里有只苍蝇。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He likes to {{w}} a kite in spring.",
+      "cn": "他喜欢春天放风筝。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fly 复数是 flies",
+      "text": "名词\"苍蝇\"复数是 flies；动词\"飞\"三单也 fl ies。",
+      "wrong": "flys 拼写错",
+      "right": "flies"
+    },
+    {
+      "tip": "fly 既是动词也是名词",
+      "text": "fly 作动词是\"飞\"，作名词是\"苍蝇\"。",
+      "wrong": "a fly 指飞行",
+      "right": "a fly 指苍蝇"
+    },
+    {
+      "tip": "flight 是名词",
+      "text": "\"飞行、航班\"是 flight，fly 是动词。",
+      "wrong": "take a fly",
+      "right": "take a flight"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fly",
+        "飞／苍蝇",
+        "fly a kite"
+      ],
+      [
+        "flight",
+        "飞行／航班",
+        "a flight to Paris"
+      ],
+      [
+        "airplane",
+        "飞机",
+        "by airplane"
+      ],
+      [
+        "soar",
+        "翱翔",
+        "soar high"
+      ],
+      [
+        "float",
+        "漂浮",
+        "float on water"
+      ]
+    ],
+    "chant": "飞用 fly，飞行 flight，飞机 airplane，翱翔 soar，漂浮 float。"
+  },
+  "fills": [
+    {
+      "sentence": "Birds ___ in the sky.",
+      "answer": "fly",
+      "hint": "飞"
+    },
+    {
+      "sentence": "We took a ___ to Beijing.",
+      "answer": "flight",
+      "hint": "航班"
+    },
+    {
+      "sentence": "There are ___ in the kitchen.",
+      "answer": "flies",
+      "hint": "苍蝇"
+    },
+    {
+      "sentence": "He can ___ a plane.",
+      "answer": "fly",
+      "hint": "驾驶飞机"
+    },
+    {
+      "sentence": "A butterfly is a kind of ___.",
+      "answer": "insect",
+      "hint": "昆虫"
+    }
+  ],
+  "review": [
+    "复述鸟从花坡上空飞过的画面",
+    "记翅膀腾空的本义",
+    "分清 fly / flight / airplane",
+    "记住复数 flies"
+  ],
+  "writeSample": "A black-and-white bird spreads its wings above a hillside dotted with flowers, blue sky and distant clouds behind it."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "friendly",
+  "ipaUK": "ˈfrendli",
+  "ipaUS": "ˈfrendli",
+  "pos": "adj.",
+  "gloss": "友好的 · 亲切的",
+  "skin": {
+    "name": "笑着递东西",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "friend（朋友）+ -ly",
+    "origin": "friend 朋友＋ly 形容词后缀",
+    "sense": "像朋友那样待人"
+  },
+  "scene": {
+    "main": "屋里一位女士笑着把一盘食物递给另一位女士，两人眼神相对，气氛亲切",
+    "sub": "像朋友一样递过来",
+    "template": "friendly",
+    "labels": [
+      "plate",
+      "smile"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "friend",
+      "p": "/frend/",
+      "m": "朋友"
+    },
+    {
+      "pos": "adj.",
+      "w": "friendly",
+      "p": "/ˈfrendli/",
+      "m": "友好的"
+    },
+    {
+      "pos": "n.",
+      "w": "friendship",
+      "p": "/ˈfrendʃɪp/",
+      "m": "友谊"
+    },
+    {
+      "pos": "adj.",
+      "w": "unfriendly",
+      "p": "/ʌnˈfrendli/",
+      "m": "不友好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "friendless",
+      "p": "/ˈfrendləs/",
+      "m": "没有朋友的"
+    },
+    {
+      "pos": "v.",
+      "w": "befriend",
+      "p": "/bɪˈfrend/",
+      "m": "友好对待"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be friendly to",
+      "meaning": "对…友好"
+    },
+    {
+      "pattern": "a friendly smile",
+      "meaning": "友好的微笑"
+    },
+    {
+      "pattern": "friendly advice",
+      "meaning": "善意的建议"
+    },
+    {
+      "pattern": "get friendly with",
+      "meaning": "与…亲近"
+    },
+    {
+      "pattern": "a friendly match",
+      "meaning": "友谊赛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is very {{w}} to everyone.",
+      "cn": "她对每个人都很友好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The staff gave us a {{w}} welcome.",
+      "cn": "工作人员热情欢迎我们。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is always {{w}} and helpful.",
+      "cn": "他总是友善又乐于助人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They played a {{w}} match.",
+      "cn": "他们打了一场友谊赛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "friendly 是形容词不是副词",
+      "text": "friendly 以 -ly 结尾却是形容词，别当副词用。",
+      "wrong": "He spoke friendly.",
+      "right": "He spoke in a friendly way."
+    },
+    {
+      "tip": "be friendly to 才是\"对…友好\"",
+      "text": "\"对某人友好\"是 be friendly to sb.。",
+      "wrong": "be friendly with sb. 只表亲近",
+      "right": "be friendly to sb."
+    },
+    {
+      "tip": "friend 是名词",
+      "text": "friend 指朋友，friendly 指友好的。",
+      "wrong": "He is my friendly.",
+      "right": "He is my friend."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "friendly",
+        "友好的",
+        "a friendly smile"
+      ],
+      [
+        "kind",
+        "善良的（心地好）",
+        "a kind person"
+      ],
+      [
+        "nice",
+        "好的（泛泛）",
+        "nice to me"
+      ],
+      [
+        "polite",
+        "礼貌的",
+        "be polite"
+      ],
+      [
+        "affectionate",
+        "深情的",
+        "an affectionate hug"
+      ]
+    ],
+    "chant": "友好 friendly，善良 kind，好 nice，礼貌 polite，深情 affectionate。"
+  },
+  "fills": [
+    {
+      "sentence": "She gave me a ___ smile.",
+      "answer": "friendly",
+      "hint": "友好的"
+    },
+    {
+      "sentence": "He is always ___ to animals.",
+      "answer": "kind",
+      "hint": "善良的"
+    },
+    {
+      "sentence": "Please be ___ to your sister.",
+      "answer": "nice",
+      "hint": "好的"
+    },
+    {
+      "sentence": "It is ___ to say thank you.",
+      "answer": "polite",
+      "hint": "礼貌的"
+    },
+    {
+      "sentence": "They are close ___.",
+      "answer": "friends",
+      "hint": "朋友"
+    }
+  ],
+  "review": [
+    "复述两人笑着递盘子的画面",
+    "记 friend＋ly 像朋友的本义",
+    "分清 friendly / kind / polite",
+    "记住 friendly 是形容词"
+  ],
+  "writeSample": "Inside a bright room, one woman hands a plate of food to another with a warm smile, both leaning toward each other."
+}
