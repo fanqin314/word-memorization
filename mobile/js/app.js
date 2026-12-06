@@ -91,7 +91,8 @@ function openModeSheet(){
   const g = fanGeo();
   const keys = Object.keys(MODES);
   const n = keys.length;
-  const A0 = 135, A1 = 45;            /* 90° 圆弧：正上方为中轴，左右各 45° */
+  /* 刷词按钮在底栏最左，圆弧向上偏右展开：竖直 → 水平，共 85° */
+  const A0 = 85, A1 = 0;
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';
   modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
@@ -106,18 +107,29 @@ function openModeSheet(){
   const angles = keys.map((_, i) => A0 + (A1 - A0) * (i / (n - 1)));
   const maxH = Math.max(...items.map(el => el.offsetHeight), 36);
   const maxW = Math.max(...items.map(el => el.offsetWidth), 80);
-  const halfStep = Math.abs((A0 - A1) / (n - 1)) * Math.PI / 360;  /* 相邻夹角的一半 */
-  /* 相邻气泡的竖直落差 = R·(sinθ₁ - sinθ₂)，要大于气泡高度才不会叠在一起 */
-  const sinGap = Math.abs(Math.sin(angles[0] * Math.PI / 180) - Math.sin(angles[1] * Math.PI / 180)) || 0.259;
-  let R = Math.max(150, (maxH + 12) / sinGap);
-  /* 最外侧气泡别顶出屏幕 */
-  const roomX = Math.min(g.cx, window.innerWidth - g.cx) - maxW / 2 - 12;
-  R = Math.min(R, Math.max(roomX / Math.cos(Math.PI / 4), 120));
+  /* 相邻两个气泡要么横向错开一个身位、要么纵向错开一个身高，否则会叠在一起。
+     按这个条件反推半径，宽高都用实测值，改字号也不会重叠。 */
+  const rad = deg => deg * Math.PI / 180;
+  let R = 150;
+  for(let i = 0; i < n - 1; i++){
+    const a1 = rad(angles[i]), a2 = rad(angles[i + 1]);
+    const ddx = Math.abs(Math.cos(a2) - Math.cos(a1)) || 0.001;
+    const ddy = Math.abs(Math.sin(a1) - Math.sin(a2)) || 0.001;
+    R = Math.max(R, Math.min((maxW + 10) / ddx, (maxH + 10) / ddy));
+  }
+  /* 别顶出屏幕：右侧留 52px、上方留 44px（半径不够时按屏幕收，宁可紧一点也不出界） */
+  R = Math.min(
+    R,
+    Math.max(120, window.innerWidth - 52 - g.cx),
+    Math.max(120, g.cy - 44)
+  );
 
   items.forEach((el, i) => {
-    const a = angles[i] * Math.PI / 180;
-    el.style.left = Math.round(g.cx + Math.cos(a) * R) + 'px';
-    el.style.top = Math.round(g.cy - Math.sin(a) * R) + 'px';
+    const a = rad(angles[i]);
+    const x = Math.min(window.innerWidth - 50, Math.max(50, g.cx + Math.cos(a) * R));
+    const y = Math.min(g.cy - 24, Math.max(40, g.cy - Math.sin(a) * R));
+    el.style.left = Math.round(x) + 'px';
+    el.style.top = Math.round(y) + 'px';
     el.style.visibility = '';
   });
 
@@ -837,4 +849,3 @@ refreshHeader();
 const idleWarm = () => { ensureTabCss('stat'); ensureQuizJs(); };
 if('requestIdleCallback' in window) requestIdleCallback(idleWarm, {timeout: 2500});
 else setTimeout(idleWarm, 900);
-                                                                                                                     
