@@ -103,8 +103,9 @@ body::after{
   text-wrap:pretty;
   overflow-wrap:normal;word-break:normal;
 }
-.root-line .stem,.root-line .affix{text-wrap:nowrap;}
-.root-line b{text-wrap:nowrap;}
+/* 长 stem（如「拉丁 lex / legis（法）→ legalis＝…」）不许 overflow 出框：
+   胶囊内部允许折行，宽度贴住容器 */
+.root-line .stem,.root-line .affix{max-width:100%;white-space:normal;overflow-wrap:break-word;box-sizing:border-box;}
 /* 长词源段落：从虚线框里挪出来，变成左对齐的小字正文 */
 .root-note{
   margin:-8px 0 20px;
