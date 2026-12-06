@@ -1,0 +1,204 @@
+{
+  "word": "city",
+  "ipaUK": "ˈsɪti",
+  "ipaUS": "ˈsɪti",
+  "pos": "n.",
+  "gloss": "城市",
+  "skin": {
+    "name": "河边的城市天际线",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 civitas（公民、城邦）",
+    "origin": "civ 公民：公民聚居的地方",
+    "sense": "人聚起来住的大地方"
+  },
+  "scene": {
+    "main": "一条河穿过城市，两岸高楼林立，河上有桥，岸边有绿树和步道，天色明亮，一派都市景象",
+    "sub": "人聚起来住的大地方",
+    "template": "city",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "city",
+      "p": "/ˈsɪti/",
+      "m": "城市"
+    },
+    {
+      "pos": "n.",
+      "w": "citizen",
+      "p": "/ˈsɪtɪzn/",
+      "m": "公民"
+    },
+    {
+      "pos": "n.",
+      "w": "civilisation",
+      "p": "/ˌsɪvəlaɪˈzeɪʃn/",
+      "m": "文明"
+    },
+    {
+      "pos": "adj.",
+      "w": "civil",
+      "p": "/ˈsɪvl/",
+      "m": "公民的、文明的"
+    },
+    {
+      "pos": "n.",
+      "w": "town",
+      "p": "/taʊn/",
+      "m": "城镇"
+    },
+    {
+      "pos": "n.",
+      "w": "capital",
+      "p": "/ˈkæpɪtl/",
+      "m": "首都"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "city centre",
+      "meaning": "市中心"
+    },
+    {
+      "pattern": "big city",
+      "meaning": "大城市"
+    },
+    {
+      "pattern": "city life",
+      "meaning": "城市生活"
+    },
+    {
+      "pattern": "capital city",
+      "meaning": "首都"
+    },
+    {
+      "pattern": "city hall",
+      "meaning": "市政厅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She lives in a big {{w}}.",
+      "cn": "她住在大城市。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is growing fast.",
+      "cn": "这座城市发展很快。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} are you from?",
+      "cn": "你来自哪个城市？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a citizen of the city.",
+      "cn": "他是这座城市的公民。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "city 与 town",
+      "text": "city 城市大，town 城镇小。",
+      "wrong": "a small city（镇）",
+      "right": "a small town"
+    },
+    {
+      "tip": "去城市 go to the city",
+      "text": "泛指具体城市加 the。",
+      "wrong": "go to city",
+      "right": "go to the city"
+    },
+    {
+      "tip": "城市生活 city life",
+      "text": "city life 不加冠词。",
+      "wrong": "the city life（泛指）",
+      "right": "city life"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "city",
+        "城市（大）",
+        "a big city"
+      ],
+      [
+        "town",
+        "城镇（小）",
+        "a small town"
+      ],
+      [
+        "village",
+        "村庄",
+        "a quiet village"
+      ],
+      [
+        "citizen",
+        "公民",
+        "a city citizen"
+      ],
+      [
+        "capital",
+        "首都",
+        "the capital city"
+      ]
+    ],
+    "chant": "城市 city，城镇 town，村庄 village，公民 citizen，首都 capital。"
+  },
+  "fills": [
+    {
+      "sentence": "She lives in a big ___.",
+      "answer": "city",
+      "hint": "城市"
+    },
+    {
+      "sentence": "Which ___ are you from?",
+      "answer": "city",
+      "hint": "城市"
+    },
+    {
+      "sentence": "It is a small ___.",
+      "answer": "town",
+      "hint": "城镇"
+    },
+    {
+      "sentence": "He is a ___ of the city.",
+      "answer": "citizen",
+      "hint": "公民"
+    },
+    {
+      "sentence": "Beijing is the ___ of China.",
+      "answer": "capital",
+      "hint": "首都"
+    }
+  ],
+  "review": [
+    "复述河边城市天际线的画面",
+    "记 civ 公民＝聚居之地",
+    "city 与 town 大小区别",
+    "go to the city 加 the"
+  ],
+  "writeSample": "A river runs through a city of tall buildings on both banks, a bridge spanning it and tree-lined paths along the shore under a bright sky."
+}

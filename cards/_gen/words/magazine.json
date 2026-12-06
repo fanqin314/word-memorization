@@ -1,0 +1,204 @@
+{
+  "word": "magazine",
+  "ipaUK": "ˌmæɡəˈziːn",
+  "ipaUS": "ˈmæɡəziːn",
+  "pos": "n.",
+  "gloss": "杂志 · 期刊",
+  "skin": {
+    "name": "沙发上翻杂志",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "阿拉伯语 makhzan（仓库）→ 收集文章的册子",
+    "origin": "原指「仓库」：各类文章收在一起",
+    "sense": "收集文章的一本册子"
+  },
+  "scene": {
+    "main": "窗边的扶手椅上，女士靠坐着低头翻一本杂志，旁边小桌上放着杯子，屋里安静，阳光照进来",
+    "sub": "收集文章的一本册子",
+    "template": "magazine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "magazine",
+      "p": "/ˌmæɡəˈziːn/",
+      "m": "杂志"
+    },
+    {
+      "pos": "n.",
+      "w": "newspaper",
+      "p": "/ˈnjuːzpeɪpə(r)/",
+      "m": "报纸"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "文章"
+    },
+    {
+      "pos": "n.",
+      "w": "issue",
+      "p": "/ˈɪʃuː/",
+      "m": "一期"
+    },
+    {
+      "pos": "n.",
+      "w": "journal",
+      "p": "/ˈdʒɜːnl/",
+      "m": "期刊"
+    },
+    {
+      "pos": "n.",
+      "w": "cover",
+      "p": "/ˈkʌvə(r)/",
+      "m": "封面"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "read a magazine",
+      "meaning": "读杂志"
+    },
+    {
+      "pattern": "a monthly magazine",
+      "meaning": "月刊"
+    },
+    {
+      "pattern": "magazine cover",
+      "meaning": "杂志封面"
+    },
+    {
+      "pattern": "fashion magazine",
+      "meaning": "时尚杂志"
+    },
+    {
+      "pattern": "the latest issue",
+      "meaning": "最新一期"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is reading a {{w}}.",
+      "cn": "她在读一本杂志。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I bought a new {{w}}.",
+      "cn": "我买了本新杂志。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you like this {{w}}?",
+      "cn": "你喜欢这本杂志吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The article is in the latest issue.",
+      "cn": "文章在最新一期里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "magazine 与 newspaper",
+      "text": "杂志 magazine，报纸 newspaper。",
+      "wrong": "a magazine（指报纸）",
+      "right": "a newspaper"
+    },
+    {
+      "tip": "翻看杂志 read",
+      "text": "read a magazine。",
+      "wrong": "see a magazine",
+      "right": "read a magazine"
+    },
+    {
+      "tip": "一期是 issue",
+      "text": "the latest issue 最新一期。",
+      "wrong": "the latest magazine issue（可）",
+      "right": "the latest issue"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "magazine",
+        "杂志",
+        "read a magazine"
+      ],
+      [
+        "newspaper",
+        "报纸",
+        "read the newspaper"
+      ],
+      [
+        "journal",
+        "期刊（学术）",
+        "a science journal"
+      ],
+      [
+        "article",
+        "文章",
+        "a magazine article"
+      ],
+      [
+        "issue",
+        "一期",
+        "the June issue"
+      ]
+    ],
+    "chant": "杂志 magazine，报纸 newspaper，期刊 journal，文章 article，一期 issue。"
+  },
+  "fills": [
+    {
+      "sentence": "She is reading a ___.",
+      "answer": "magazine",
+      "hint": "杂志"
+    },
+    {
+      "sentence": "I bought a new ___.",
+      "answer": "magazine",
+      "hint": "杂志"
+    },
+    {
+      "sentence": "Do you like this ___?",
+      "answer": "magazine",
+      "hint": "杂志"
+    },
+    {
+      "sentence": "The article is in the latest ___.",
+      "answer": "issue",
+      "hint": "一期"
+    },
+    {
+      "sentence": "He writes for a science ___.",
+      "answer": "journal",
+      "hint": "期刊"
+    }
+  ],
+  "review": [
+    "复述女士翻杂志的画面",
+    "记 makhzan 仓库＝文章收一起",
+    "magazine 与 newspaper 区别",
+    "一期 the latest issue"
+  ],
+  "writeSample": "In an armchair by the window a woman leans back reading a magazine, a cup on the small table beside her, the room quiet and sunlight coming in."
+}

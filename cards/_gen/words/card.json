@@ -1,0 +1,204 @@
+{
+  "word": "card",
+  "ipaUK": "kɑːd",
+  "ipaUS": "kɑːrd",
+  "pos": "n.",
+  "gloss": "卡片 · 纸牌 · 明信片",
+  "skin": {
+    "name": "从篮子里挑一张",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 carta（纸）",
+    "origin": "carta 纸：一小张硬纸",
+    "sense": "一小张硬纸片"
+  },
+  "scene": {
+    "main": "女士站在桌边，手伸进装满东西的篮子挑捡，旁边摊着几张硬纸片，桌上还有算盘样的物件",
+    "sub": "一小张硬纸片",
+    "template": "card",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "card",
+      "p": "/kɑːd/",
+      "m": "卡片"
+    },
+    {
+      "pos": "n.",
+      "w": "postcard",
+      "p": "/ˈpəʊstkɑːd/",
+      "m": "明信片"
+    },
+    {
+      "pos": "n.",
+      "w": "cardboard",
+      "p": "/ˈkɑːdbɔːd/",
+      "m": "纸板"
+    },
+    {
+      "pos": "n.",
+      "w": "ID card",
+      "p": "/ˌaɪ ˈdiː kɑːd/",
+      "m": "身份证"
+    },
+    {
+      "pos": "n.",
+      "w": "greeting card",
+      "p": "/ˈɡriːtɪŋ kɑːd/",
+      "m": "贺卡"
+    },
+    {
+      "pos": "n.",
+      "w": "playing card",
+      "p": "/ˈpleɪɪŋ kɑːd/",
+      "m": "扑克牌"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a greeting card",
+      "meaning": "贺卡"
+    },
+    {
+      "pattern": "post card",
+      "meaning": "明信片"
+    },
+    {
+      "pattern": "play cards",
+      "meaning": "打牌"
+    },
+    {
+      "pattern": "card number",
+      "meaning": "卡号"
+    },
+    {
+      "pattern": "greeting card shop",
+      "meaning": "贺卡店"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She picked a {{w}} from the basket.",
+      "cn": "她从篮子里挑了张卡片。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I sent him a birthday {{w}}.",
+      "cn": "我给他寄了张生日贺卡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have an ID {{w}}?",
+      "cn": "你有身份证吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They played cards all evening.",
+      "cn": "他们打了一晚上牌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "card 泛指各种卡",
+      "text": "身份证 ID card，明信片 postcard，贺卡 greeting card。",
+      "wrong": "a post card（也可）",
+      "right": "a postcard"
+    },
+    {
+      "tip": "打牌用 play cards",
+      "text": "play cards 不加 a。",
+      "wrong": "play a cards",
+      "right": "play cards"
+    },
+    {
+      "tip": "卡片是可数的",
+      "text": "a card / two cards。",
+      "wrong": "a card（两张）",
+      "right": "two cards"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "card",
+        "卡片",
+        "a birthday card"
+      ],
+      [
+        "postcard",
+        "明信片",
+        "send a postcard"
+      ],
+      [
+        "paper",
+        "纸（不可数）",
+        "a piece of paper"
+      ],
+      [
+        "cardboard",
+        "纸板",
+        "a cardboard box"
+      ],
+      [
+        "letter",
+        "信",
+        "write a letter"
+      ]
+    ],
+    "chant": "卡片 card，明信片 postcard，纸板 cardboard，信 letter，纸 paper。"
+  },
+  "fills": [
+    {
+      "sentence": "She picked a ___ from the basket.",
+      "answer": "card",
+      "hint": "卡片"
+    },
+    {
+      "sentence": "I sent him a birthday ___.",
+      "answer": "card",
+      "hint": "贺卡"
+    },
+    {
+      "sentence": "Do you have an ID ___?",
+      "answer": "card",
+      "hint": "身份证"
+    },
+    {
+      "sentence": "They played ___ all evening.",
+      "answer": "cards",
+      "hint": "打牌"
+    },
+    {
+      "sentence": "I wrote a ___.",
+      "answer": "letter",
+      "hint": "信"
+    }
+  ],
+  "review": [
+    "复述女士从篮子挑卡片的画面",
+    "记 carta 纸＝小硬纸片",
+    "card 泛指各种卡",
+    "play cards 打牌"
+  ],
+  "writeSample": "A woman at a table reaches into a basket full of things, several stiff cards spread out nearby and an abacus-like object on the table."
+}

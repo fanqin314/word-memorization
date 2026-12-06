@@ -1,0 +1,204 @@
+{
+  "word": "football",
+  "ipaUK": "ˈfʊtbɔːl",
+  "ipaUS": "ˈfʊtbɔːl",
+  "pos": "n.",
+  "gloss": "足球 · 橄榄球",
+  "skin": {
+    "name": "草地上踢球",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "foot（脚）+ ball（球）",
+    "origin": "foot 脚＋ball 球：用脚踢的球",
+    "sense": "用脚踢的那个球"
+  },
+  "scene": {
+    "main": "草地上，一个人抬脚把球往前踢，球飞在半空，远处是山和树，阳光明亮，动作充满动感",
+    "sub": "用脚踢的那个球",
+    "template": "football",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "soccer",
+      "p": "/ˈsɒkə(r)/",
+      "m": "足球（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "basketball",
+      "p": "/ˈbɑːskɪtbɔːl/",
+      "m": "篮球"
+    },
+    {
+      "pos": "n.",
+      "w": "volleyball",
+      "p": "/ˈvɒlibɔːl/",
+      "m": "排球"
+    },
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "球门、进球"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə(r)/",
+      "m": "球员"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play football",
+      "meaning": "踢足球"
+    },
+    {
+      "pattern": "a football match",
+      "meaning": "足球比赛"
+    },
+    {
+      "pattern": "football field",
+      "meaning": "足球场"
+    },
+    {
+      "pattern": "football player",
+      "meaning": "足球运动员"
+    },
+    {
+      "pattern": "score a goal",
+      "meaning": "进球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They play {{w}} after school.",
+      "cn": "他们放学后踢足球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} match was exciting.",
+      "cn": "足球赛很精彩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you like {{w}}?",
+      "cn": "你喜欢足球吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He scored a goal.",
+      "cn": "他进了一球。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "football 英美不同",
+      "text": "英式 football  soccer，美式 football 橄榄球。",
+      "wrong": "（提示）",
+      "right": "football / soccer"
+    },
+    {
+      "tip": "踢球用 play",
+      "text": "play football，球类前不加 the。",
+      "wrong": "play the football",
+      "right": "play football"
+    },
+    {
+      "tip": "球门是 goal",
+      "text": "进球 score a goal。",
+      "wrong": "（提示）",
+      "right": "score a goal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "football",
+        "足球（英）",
+        "play football"
+      ],
+      [
+        "soccer",
+        "足球（美）",
+        "play soccer"
+      ],
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "goal",
+        "球门、进球",
+        "score a goal"
+      ],
+      [
+        "player",
+        "球员",
+        "a good player"
+      ]
+    ],
+    "chant": "足球 football（英）soccer（美），篮球 basketball，排球 volleyball，进球 goal。"
+  },
+  "fills": [
+    {
+      "sentence": "They play ___ after school.",
+      "answer": "football",
+      "hint": "踢足球"
+    },
+    {
+      "sentence": "The ___ match was exciting.",
+      "answer": "football",
+      "hint": "足球"
+    },
+    {
+      "sentence": "Do you like ___?",
+      "answer": "football",
+      "hint": "足球"
+    },
+    {
+      "sentence": "He scored a ___.",
+      "answer": "goal",
+      "hint": "进球"
+    },
+    {
+      "sentence": "Americans say ___ for soccer ball game.",
+      "answer": "football",
+      "hint": "橄榄球"
+    }
+  ],
+  "review": [
+    "复述草地踢球的画面",
+    "记 foot 脚＋ball 球",
+    "英 football 美 soccer",
+    "play football 不加 the"
+  ],
+  "writeSample": "On a grass field a person kicks a ball forward, the ball flying through the air, mountains and trees far off and bright sunlight on the scene."
+}

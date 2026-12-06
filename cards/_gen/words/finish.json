@@ -1,0 +1,204 @@
+{
+  "word": "finish",
+  "ipaUK": "ˈfɪnɪʃ",
+  "ipaUS": "ˈfɪnɪʃ",
+  "pos": "v.",
+  "gloss": "完成 · 结束",
+  "skin": {
+    "name": "在画布上作画",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 finire（了结）← finis（界限）",
+    "origin": "fin 界限：做到头",
+    "sense": "做到尽头"
+  },
+  "scene": {
+    "main": "画架前，孩子手拿画笔在画布上涂画，画布上已经是一幅有山有树的画，旁边摆着颜料，像快完成了",
+    "sub": "做到尽头",
+    "template": "finish",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "finish",
+      "p": "/ˈfɪnɪʃ/",
+      "m": "完成"
+    },
+    {
+      "pos": "n.",
+      "w": "finish",
+      "p": "/ˈfɪnɪʃ/",
+      "m": "结尾、 finishes"
+    },
+    {
+      "pos": "n.",
+      "w": "end",
+      "p": "/end/",
+      "m": "结束"
+    },
+    {
+      "pos": "adj.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "最终的"
+    },
+    {
+      "pos": "v.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完成"
+    },
+    {
+      "pos": "adv.",
+      "w": "finally",
+      "p": "/ˈfaɪnəli/",
+      "m": "终于"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "finish doing",
+      "meaning": "做完"
+    },
+    {
+      "pattern": "finish up",
+      "meaning": "完成、收尾"
+    },
+    {
+      "pattern": "finish line",
+      "meaning": "终点线"
+    },
+    {
+      "pattern": "finish with",
+      "meaning": "以……结束"
+    },
+    {
+      "pattern": "finish school",
+      "meaning": "毕业"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her picture.",
+      "cn": "她画完了她的画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}}ed reading the book.",
+      "cn": "我读完了这本书。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Have you {{w}}ed yet?",
+      "cn": "你做完了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He crossed the finish line first.",
+      "cn": "他第一个冲过终点线。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "finish 后接 doing",
+      "text": "finish doing sth，不接 to do。",
+      "wrong": "finish to read",
+      "right": "finish reading"
+    },
+    {
+      "tip": "finish 与 end",
+      "text": "finish 及物「做完」，end 可不及物「结束」。",
+      "wrong": "finish（会议结束）",
+      "right": "The meeting ended."
+    },
+    {
+      "tip": "完成是 complete",
+      "text": "complete 更正式。",
+      "wrong": "（提示）",
+      "right": "finish / complete"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "finish",
+        "完成（做完）",
+        "finish doing"
+      ],
+      [
+        "end",
+        "结束",
+        "the end of"
+      ],
+      [
+        "complete",
+        "完成（正式）",
+        "complete a task"
+      ],
+      [
+        "final",
+        "最终的",
+        "the final answer"
+      ],
+      [
+        "finally",
+        "终于",
+        "finally finished"
+      ]
+    ],
+    "chant": "完成 finish（接 doing），结束 end，完成 complete，最终 final，终于 finally。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed her picture.",
+      "answer": "finished",
+      "hint": "完成"
+    },
+    {
+      "sentence": "I ___ed reading the book.",
+      "answer": "finished",
+      "hint": "读完"
+    },
+    {
+      "sentence": "Have you ___ed yet?",
+      "answer": "finished",
+      "hint": "做完"
+    },
+    {
+      "sentence": "He crossed the ___ line first.",
+      "answer": "finish",
+      "hint": "终点线"
+    },
+    {
+      "sentence": "___, we arrived.",
+      "answer": "Finally",
+      "hint": "终于"
+    }
+  ],
+  "review": [
+    "复述孩子在画布作画的画面",
+    "记 fin 界限＝做到头",
+    "finish doing 不接 to do",
+    "finish line 终点线"
+  ],
+  "writeSample": "Before an easel a child holds a brush to a canvas already showing hills and trees, paints beside her, as if the picture is nearly done."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "afraid",
+  "ipaUK": "əˈfreɪd",
+  "ipaUS": "əˈfreɪd",
+  "pos": "adj.",
+  "gloss": "害怕的 · 担心的",
+  "skin": {
+    "name": "小孩藏在椅子后",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古法语 afraeir（惊吓）",
+    "origin": "afraid 被吓到：心里发慌",
+    "sense": "心里发慌的状态"
+  },
+  "scene": {
+    "main": "室内，一个小孩躲在扶手椅后面，只露出半个身子，一只手扒着椅子扶手上沿，像是被什么吓到藏起来",
+    "sub": "心里发慌藏起来",
+    "template": "afraid",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "afraid",
+      "p": "/əˈfreɪd/",
+      "m": "害怕的"
+    },
+    {
+      "pos": "n.",
+      "w": "fear",
+      "p": "/fɪə(r)/",
+      "m": "恐惧"
+    },
+    {
+      "pos": "v.",
+      "w": "frighten",
+      "p": "/ˈfraɪtn/",
+      "m": "吓唬"
+    },
+    {
+      "pos": "adj.",
+      "w": "scared",
+      "p": "/skerd/",
+      "m": "受惊的"
+    },
+    {
+      "pos": "adj.",
+      "w": "terrible",
+      "p": "/ˈterəbl/",
+      "m": "可怕的"
+    },
+    {
+      "pos": "v.",
+      "w": "scare",
+      "p": "/skeə(r)/",
+      "m": "使害怕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be afraid of",
+      "meaning": "害怕……"
+    },
+    {
+      "pattern": "afraid to do",
+      "meaning": "不敢做"
+    },
+    {
+      "pattern": "I’m afraid",
+      "meaning": "恐怕（委婉）"
+    },
+    {
+      "pattern": "be afraid for",
+      "meaning": "为……担心"
+    },
+    {
+      "pattern": "not afraid at all",
+      "meaning": "一点也不怕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child is {{w}} of the dark.",
+      "cn": "孩子怕黑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is {{w}} to speak up.",
+      "cn": "她不敢大声说。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I’m {{w}} I can’t come.",
+      "cn": "恐怕我来不了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Don’t be afraid.",
+      "cn": "别怕。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be afraid of 后接名词",
+      "text": "害怕某物用 of；害怕做某事用 to do。",
+      "wrong": "afraid of do it",
+      "right": "afraid to do it"
+    },
+    {
+      "tip": "I’m afraid 是委婉语",
+      "text": "I’m afraid (that)... 表「恐怕」，不是「我怕」。",
+      "wrong": "I am afraid I must go.",
+      "right": "I’m afraid I must go.（委婉）"
+    },
+    {
+      "tip": "afraid 不作定语",
+      "text": "afraid 只作表语，不说 an afraid child。",
+      "wrong": "an afraid child",
+      "right": "a frightened child"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "afraid",
+        "害怕的（表语）",
+        "be afraid of"
+      ],
+      [
+        "scared",
+        "受惊的",
+        "feel scared"
+      ],
+      [
+        "fear",
+        "恐惧（名词）",
+        "a fear of heights"
+      ],
+      [
+        "frighten",
+        "吓唬（动词）",
+        "frighten a child"
+      ],
+      [
+        "terrible",
+        "可怕的",
+        "a terrible storm"
+      ]
+    ],
+    "chant": "害怕 afraid（表语），受惊 scared，恐惧 fear，吓唬 frighten，可怕 terrible。"
+  },
+  "fills": [
+    {
+      "sentence": "The child is ___ of the dark.",
+      "answer": "afraid",
+      "hint": "害怕"
+    },
+    {
+      "sentence": "She is ___ to speak up.",
+      "answer": "afraid",
+      "hint": "不敢"
+    },
+    {
+      "sentence": "I’m ___ I can’t come.",
+      "answer": "afraid",
+      "hint": "恐怕"
+    },
+    {
+      "sentence": "Don’t be ___.",
+      "answer": "afraid",
+      "hint": "怕"
+    },
+    {
+      "sentence": "That was a ___ storm.",
+      "answer": "terrible",
+      "hint": "可怕的"
+    }
+  ],
+  "review": [
+    "复述小孩藏椅子后的画面",
+    "记 afraeir 惊吓＝心里发慌",
+    "be afraid of / to do",
+    "我恐怕 I’m afraid"
+  ],
+  "writeSample": "Indoors a child hides behind an armchair, only half of the body showing, one hand gripping the top of the chair arm as if frightened and hiding."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "hospital",
+  "ipaUK": "ˈhɒspɪtl",
+  "ipaUS": "ˈhɑːspɪtl",
+  "pos": "n.",
+  "gloss": "医院",
+  "skin": {
+    "name": "病房里医生查房",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 hospitale（客房）← hospes（客人）",
+    "origin": "hospes 客人：安置病人的地方",
+    "sense": "收治病人的地方"
+  },
+  "scene": {
+    "main": "病房里，病人躺在带轮子的病床上，两位穿白大褂的医生站在床边查看，床旁有输液架和柜子",
+    "sub": "收治病人的地方",
+    "template": "hospital",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hospital",
+      "p": "/ˈhɒspɪtl/",
+      "m": "医院"
+    },
+    {
+      "pos": "n.",
+      "w": "clinic",
+      "p": "/ˈklɪnɪk/",
+      "m": "诊所"
+    },
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə(r)/",
+      "m": "医生"
+    },
+    {
+      "pos": "n.",
+      "w": "nurse",
+      "p": "/nɜːs/",
+      "m": "护士"
+    },
+    {
+      "pos": "adj.",
+      "w": "hospitable",
+      "p": "/hɒˈspɪtəbl/",
+      "m": "好客的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to hospital",
+      "meaning": "去医院（英）"
+    },
+    {
+      "pattern": "in hospital",
+      "meaning": "住院（英）"
+    },
+    {
+      "pattern": "hospital bed",
+      "meaning": "病床"
+    },
+    {
+      "pattern": "mental hospital",
+      "meaning": "精神病院"
+    },
+    {
+      "pattern": "hospital staff",
+      "meaning": "医院员工"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was taken to {{w}}.",
+      "cn": "他被送去医院。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She works at a {{w}}.",
+      "cn": "她在医院工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} is nearest?",
+      "cn": "哪家医院最近？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stayed in hospital for a week.",
+      "cn": "他住了一周院。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式住院 in hospital",
+      "text": "英式住院不加 the：in hospital；美式 in the hospital。",
+      "wrong": "in the hospital（英式住院）",
+      "right": "in hospital"
+    },
+    {
+      "tip": "生病去医院 go to hospital",
+      "text": "英式 go to hospital 不加 the（表看病）。",
+      "wrong": "go to the hospital（英式看病）",
+      "right": "go to hospital"
+    },
+    {
+      "tip": "医院与诊所",
+      "text": "hospital 大医院，clinic 小诊所。",
+      "wrong": "a small hospital（诊所）",
+      "right": "a small clinic"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hospital",
+        "医院",
+        "in hospital"
+      ],
+      [
+        "clinic",
+        "诊所",
+        "a small clinic"
+      ],
+      [
+        "patient",
+        "病人",
+        "a sick patient"
+      ],
+      [
+        "doctor",
+        "医生",
+        "see a doctor"
+      ],
+      [
+        "nurse",
+        "护士",
+        "a hospital nurse"
+      ]
+    ],
+    "chant": "医院 hospital，诊所 clinic，病人 patient，医生 doctor，护士 nurse。"
+  },
+  "fills": [
+    {
+      "sentence": "He was taken to ___.",
+      "answer": "hospital",
+      "hint": "医院"
+    },
+    {
+      "sentence": "She works at a ___.",
+      "answer": "hospital",
+      "hint": "医院"
+    },
+    {
+      "sentence": "He stayed in ___ for a week.",
+      "answer": "hospital",
+      "hint": "住院"
+    },
+    {
+      "sentence": "It is a small ___.",
+      "answer": "clinic",
+      "hint": "诊所"
+    },
+    {
+      "sentence": "The ___ checks the patient.",
+      "answer": "doctor",
+      "hint": "医生"
+    }
+  ],
+  "review": [
+    "复述病房医生查房的画面",
+    "记 hospes 客人＝安置病人的地方",
+    "英式 in hospital 不加 the",
+    "hospital 与 clinic 区别"
+  ],
+  "writeSample": "In a ward a patient lies in a wheeled hospital bed while two doctors in white coats stand beside it examining, an IV stand and a cabinet nearby."
+}

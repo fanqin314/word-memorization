@@ -1,0 +1,204 @@
+{
+  "word": "life",
+  "ipaUK": "laɪf",
+  "ipaUS": "laɪf",
+  "pos": "n.",
+  "gloss": "生活 · 生命",
+  "skin": {
+    "name": "一家人围坐吃饭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古英语 līf（生命）",
+    "origin": "līf 生命：活着这件事",
+    "sense": "活着过的日子"
+  },
+  "scene": {
+    "main": "餐厅里，一家人围坐在圆桌边吃饭，桌上有食物，旁边有只狗趴在地上，窗外阳光进来，气氛温暖",
+    "sub": "活着过的日子",
+    "template": "life",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "life",
+      "p": "/laɪf/",
+      "m": "生活、生命"
+    },
+    {
+      "pos": "n.",
+      "w": "lives",
+      "p": "/laɪvz/",
+      "m": "生命（复数）"
+    },
+    {
+      "pos": "adj.",
+      "w": "living",
+      "p": "/ˈlɪvɪŋ/",
+      "m": "活着的"
+    },
+    {
+      "pos": "v.",
+      "w": "live",
+      "p": "/lɪv/",
+      "m": "生活、居住"
+    },
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    },
+    {
+      "pos": "n.",
+      "w": "lifestyle",
+      "p": "/ˈlaɪfstaɪl/",
+      "m": "生活方式"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "daily life",
+      "meaning": "日常生活"
+    },
+    {
+      "pattern": "life story",
+      "meaning": "人生故事"
+    },
+    {
+      "pattern": "make a living",
+      "meaning": "谋生"
+    },
+    {
+      "pattern": "for life",
+      "meaning": "终生"
+    },
+    {
+      "pattern": "quality of life",
+      "meaning": "生活质量"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Family is important in {{w}}.",
+      "cn": "家人在生活中很重要。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He lives a busy {{w}}.",
+      "cn": "他过着忙碌的生活。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How is your {{w}} going?",
+      "cn": "你过得怎么样？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She makes a living as a teacher.",
+      "cn": "她靠当老师谋生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "life 复数 lives",
+      "text": "life → lives，f 变 ves。",
+      "wrong": "lifes",
+      "right": "lives"
+    },
+    {
+      "tip": "生活不可数生命可数",
+      "text": "生活泛指不可数；一条命可数。",
+      "wrong": "many life（生命）",
+      "right": "many lives"
+    },
+    {
+      "tip": "live 与 life",
+      "text": "live 动词/形容词，life 名词。",
+      "wrong": "a live（名词生活）",
+      "right": "a life"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "life",
+        "生活、生命",
+        "daily life"
+      ],
+      [
+        "live",
+        "生活（动词）",
+        "live in Beijing"
+      ],
+      [
+        "alive",
+        "活着的",
+        "stay alive"
+      ],
+      [
+        "lifestyle",
+        "生活方式",
+        "a healthy lifestyle"
+      ],
+      [
+        "world",
+        "世界",
+        "around the world"
+      ]
+    ],
+    "chant": "生活生命 life，活着 live，活着的 alive，生活方式 lifestyle，世界 world。"
+  },
+  "fills": [
+    {
+      "sentence": "Family is important in ___.",
+      "answer": "life",
+      "hint": "生活"
+    },
+    {
+      "sentence": "He lives a busy ___.",
+      "answer": "life",
+      "hint": "生活"
+    },
+    {
+      "sentence": "Many ___ were lost.",
+      "answer": "lives",
+      "hint": "生命（复数）"
+    },
+    {
+      "sentence": "She makes a ___ as a teacher.",
+      "answer": "living",
+      "hint": "谋生"
+    },
+    {
+      "sentence": "The injured are still ___.",
+      "answer": "alive",
+      "hint": "活着的"
+    }
+  ],
+  "review": [
+    "复述一家人围坐吃饭的画面",
+    "记 līf＝活着这件事",
+    "life 复数 lives",
+    "make a living 谋生"
+  ],
+  "writeSample": "In a dining room a family sits around a round table eating, food on the table and a dog lying on the floor, sunlight coming in through the window and a warm mood."
+}

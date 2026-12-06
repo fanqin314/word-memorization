@@ -1,0 +1,204 @@
+{
+  "word": "centre",
+  "ipaUK": "ˈsentə(r)",
+  "ipaUS": "ˈsentər",
+  "pos": "n.",
+  "gloss": "中心 · 中央",
+  "skin": {
+    "name": "圆桌正中的花",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 centrum（中心）",
+    "origin": "cent 点：正中间的那一点",
+    "sense": "正中间的那一处"
+  },
+  "scene": {
+    "main": "俯视一张圆桌，桌子正中摆着插花的花瓶，周围是一圈椅子，桌面是暖木色，花在最中间",
+    "sub": "正中间的那一处",
+    "template": "centre",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "centre",
+      "p": "/ˈsentə(r)/",
+      "m": "中心"
+    },
+    {
+      "pos": "adj.",
+      "w": "central",
+      "p": "/ˈsentrəl/",
+      "m": "中央的"
+    },
+    {
+      "pos": "n.",
+      "w": "middle",
+      "p": "/ˈmɪdl/",
+      "m": "中间"
+    },
+    {
+      "pos": "n.",
+      "w": "center",
+      "p": "/ˈsentə(r)/",
+      "m": "中心（美）"
+    },
+    {
+      "pos": "v.",
+      "w": "concentrate",
+      "p": "/ˈkɒnsntreɪt/",
+      "m": "集中"
+    },
+    {
+      "pos": "n.",
+      "w": "century",
+      "p": "/ˈsentʃəri/",
+      "m": "世纪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the centre of",
+      "meaning": "在……中心"
+    },
+    {
+      "pattern": "city centre",
+      "meaning": "市中心"
+    },
+    {
+      "pattern": "shopping centre",
+      "meaning": "购物中心"
+    },
+    {
+      "pattern": "centre stage",
+      "meaning": "舞台中央"
+    },
+    {
+      "pattern": "sports centre",
+      "meaning": "体育中心"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The flowers are in the {{w}} of the table.",
+      "cn": "花在桌子中央。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We met in the city {{w}}.",
+      "cn": "我们在市中心见面。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there a shopping {{w}} nearby?",
+      "cn": "附近有购物中心吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The speaker stood centre stage.",
+      "cn": "演讲者站在舞台中央。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "centre 英 center 美",
+      "text": "两种拼写都对，centre 英式。",
+      "wrong": "（提示）",
+      "right": "centre / center"
+    },
+    {
+      "tip": "中心用 the centre of",
+      "text": "in the centre of 在……中心。",
+      "wrong": "in centre of the table",
+      "right": "in the centre of the table"
+    },
+    {
+      "tip": "central 是形容词",
+      "text": "中央的用 central。",
+      "wrong": "a centre part（少用）",
+      "right": "a central part"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "centre",
+        "中心（英）",
+        "in the centre"
+      ],
+      [
+        "center",
+        "中心（美）",
+        "in the center"
+      ],
+      [
+        "middle",
+        "中间",
+        "in the middle"
+      ],
+      [
+        "central",
+        "中央的",
+        "a central park"
+      ],
+      [
+        "concentrate",
+        "集中",
+        "concentrate on"
+      ]
+    ],
+    "chant": "中心 centre（英）center（美），中间 middle，中央的 central，集中 concentrate。"
+  },
+  "fills": [
+    {
+      "sentence": "The flowers are in the ___ of the table.",
+      "answer": "centre",
+      "hint": "中心"
+    },
+    {
+      "sentence": "We met in the city ___.",
+      "answer": "centre",
+      "hint": "市中心"
+    },
+    {
+      "sentence": "Is there a shopping ___ nearby?",
+      "answer": "centre",
+      "hint": "购物中心"
+    },
+    {
+      "sentence": "It is a ___ part of the city.",
+      "answer": "central",
+      "hint": "中央的"
+    },
+    {
+      "sentence": "You must ___ on your work.",
+      "answer": "concentrate",
+      "hint": "集中"
+    }
+  ],
+  "review": [
+    "复述圆桌正中插花的画面",
+    "记 cent 点＝正中间",
+    "in the centre of",
+    "centre 英 center 美"
+  ],
+  "writeSample": "Looking down at a round table, a vase of flowers sits in the very centre, chairs ringing it and the wooden surface warm in colour."
+}

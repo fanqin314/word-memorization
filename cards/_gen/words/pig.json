@@ -1,0 +1,204 @@
+{
+  "word": "pig",
+  "ipaUK": "pɪɡ",
+  "ipaUS": "pɪɡ",
+  "pos": "n.",
+  "gloss": "猪",
+  "skin": {
+    "name": "泥里的粉红猪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "中古英语 pigge（小猪）",
+    "origin": "pig 猪：圈里养的牲畜",
+    "sense": "圈里养的那只牲畜"
+  },
+  "scene": {
+    "main": "猪圈里，一只粉红色的胖猪站在泥水中，身上沾着泥，耳朵竖着，鼻子拱向前，围栏是木头的",
+    "sub": "圈里养的那只牲畜",
+    "template": "pig",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pig",
+      "p": "/pɪɡ/",
+      "m": "猪"
+    },
+    {
+      "pos": "n.",
+      "w": "hog",
+      "p": "/hɒɡ/",
+      "m": "肥猪"
+    },
+    {
+      "pos": "n.",
+      "w": "sow",
+      "p": "/saʊ/",
+      "m": "母猪"
+    },
+    {
+      "pos": "n.",
+      "w": "piglet",
+      "p": "/ˈpɪɡlət/",
+      "m": "小猪"
+    },
+    {
+      "pos": "n.",
+      "w": "pork",
+      "p": "/pɔːk/",
+      "m": "猪肉"
+    },
+    {
+      "pos": "n.",
+      "w": "boar",
+      "p": "/bɔː(r)/",
+      "m": "公野猪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pig farm",
+      "meaning": "养猪场"
+    },
+    {
+      "pattern": "pork meat",
+      "meaning": "猪肉"
+    },
+    {
+      "pattern": "pig sty",
+      "meaning": "猪圈"
+    },
+    {
+      "pattern": "guinea pig",
+      "meaning": "豚鼠"
+    },
+    {
+      "pattern": "when pigs fly",
+      "meaning": "不可能的事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A fat {{w}} stood in the mud.",
+      "cn": "一只肥猪站在泥里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They raise {{w}}s on the farm.",
+      "cn": "他们在农场养猪。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I don’t eat {{w}}.",
+      "cn": "我不吃猪肉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The piglet followed its mother.",
+      "cn": "小猪跟着妈妈。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "猪是 pig 猪肉是 pork",
+      "text": "活的猪 pig，吃的肉 pork。",
+      "wrong": "eat pig（指肉）",
+      "right": "eat pork"
+    },
+    {
+      "tip": "小猪是 piglet",
+      "text": "piglet 小猪，sow 母猪。",
+      "wrong": "a baby pig（可说 piglet）",
+      "right": "a piglet"
+    },
+    {
+      "tip": "豚鼠是 guinea pig",
+      "text": "guinea pig 不是猪，是豚鼠。",
+      "wrong": "（提示）",
+      "right": "guinea pig"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pig",
+        "猪",
+        "a fat pig"
+      ],
+      [
+        "hog",
+        "肥猪",
+        "a big hog"
+      ],
+      [
+        "piglet",
+        "小猪",
+        "a tiny piglet"
+      ],
+      [
+        "pork",
+        "猪肉",
+        "eat pork"
+      ],
+      [
+        "sow",
+        "母猪",
+        "a mother sow"
+      ]
+    ],
+    "chant": "猪 pig，肥猪 hog，小猪 piglet，猪肉 pork，母猪 sow。"
+  },
+  "fills": [
+    {
+      "sentence": "A fat ___ stood in the mud.",
+      "answer": "pig",
+      "hint": "猪"
+    },
+    {
+      "sentence": "They raise ___s on the farm.",
+      "answer": "pigs",
+      "hint": "猪"
+    },
+    {
+      "sentence": "I don’t eat ___.",
+      "answer": "pork",
+      "hint": "猪肉"
+    },
+    {
+      "sentence": "The ___ followed its mother.",
+      "answer": "piglet",
+      "hint": "小猪"
+    },
+    {
+      "sentence": "A ___ is not a real pig.",
+      "answer": "guinea pig",
+      "hint": "豚鼠"
+    }
+  ],
+  "review": [
+    "复述泥里的粉红猪画面",
+    "记 pig 猪＝圈里牲畜",
+    "猪 pig 肉 pork",
+    "小猪 piglet 母猪 sow"
+  ],
+  "writeSample": "In a pen a fat pink pig stands in muddy water, mud on its body, ears up and snout forward, with wooden fences around."
+}

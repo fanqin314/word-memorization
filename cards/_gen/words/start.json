@@ -1,0 +1,204 @@
+{
+  "word": "start",
+  "ipaUK": "stɑːt",
+  "ipaUS": "stɑːrt",
+  "pos": "v.",
+  "gloss": "开始 · 出发 · 启动",
+  "skin": {
+    "name": "动笔在纸上画",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 steort（尾、开端）",
+    "origin": "steort 开端：从一头起",
+    "sense": "从第一下开始"
+  },
+  "scene": {
+    "main": "桌前，孩子握着笔在纸上画画，纸上已经落下几笔，旁边摆着颜料和盘子，像是刚动笔",
+    "sub": "从第一下开始",
+    "template": "start",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "start",
+      "p": "/stɑːt/",
+      "m": "开始"
+    },
+    {
+      "pos": "n.",
+      "w": "start",
+      "p": "/stɑːt/",
+      "m": "开端"
+    },
+    {
+      "pos": "v.",
+      "w": "begin",
+      "p": "/bɪˈɡɪn/",
+      "m": "开始"
+    },
+    {
+      "pos": "n.",
+      "w": "beginning",
+      "p": "/bɪˈɡɪnɪŋ/",
+      "m": "开头"
+    },
+    {
+      "pos": "v.",
+      "w": "depart",
+      "p": "/dɪˈpɑːt/",
+      "m": "出发"
+    },
+    {
+      "pos": "n.",
+      "w": "startup",
+      "p": "/ˈstɑːtʌp/",
+      "m": "创业公司"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "start doing",
+      "meaning": "开始做"
+    },
+    {
+      "pattern": "start to do",
+      "meaning": "开始做"
+    },
+    {
+      "pattern": "start with",
+      "meaning": "从……开始"
+    },
+    {
+      "pattern": "start off",
+      "meaning": "出发、开始"
+    },
+    {
+      "pattern": "start a business",
+      "meaning": "创业"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed drawing at six.",
+      "cn": "她六岁开始画画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let’s {{w}} with a simple plan.",
+      "cn": "我们从一个简单的计划开始。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "When does the film {{w}}?",
+      "cn": "电影几点开始？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He started a small business.",
+      "cn": "他开了家小公司。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "start doing / to do",
+      "text": "两者常可换，doing 偏习惯，to do 偏某次。",
+      "wrong": "start do it",
+      "right": "start doing it"
+    },
+    {
+      "tip": "start 与 begin",
+      "text": "基本同义，begin 更正式。",
+      "wrong": "（提示）",
+      "right": "start / begin"
+    },
+    {
+      "tip": "开端名词是 start",
+      "text": "the start of the film 电影开头。",
+      "wrong": "（提示）",
+      "right": "at the start"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "start",
+        "开始",
+        "start doing"
+      ],
+      [
+        "begin",
+        "开始（正式）",
+        "begin to do"
+      ],
+      [
+        "beginning",
+        "开头（名词）",
+        "at the beginning"
+      ],
+      [
+        "depart",
+        "出发",
+        "depart from"
+      ],
+      [
+        "startup",
+        "创业公司",
+        "a tech startup"
+      ]
+    ],
+    "chant": "开始 start，begin，开头 beginning，出发 depart，创业公司 startup。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed drawing at six.",
+      "answer": "started",
+      "hint": "开始"
+    },
+    {
+      "sentence": "Let’s ___ with a simple plan.",
+      "answer": "start",
+      "hint": "开始"
+    },
+    {
+      "sentence": "When does the film ___?",
+      "answer": "start",
+      "hint": "开始"
+    },
+    {
+      "sentence": "He ___ed a small business.",
+      "answer": "started",
+      "hint": "创业"
+    },
+    {
+      "sentence": "At the ___ of the film, it rained.",
+      "answer": "start",
+      "hint": "开头"
+    }
+  ],
+  "review": [
+    "复述孩子动笔画画的画面",
+    "记 steort 开端＝从一头起",
+    "start doing / to do",
+    "start 与 begin 同义"
+  ],
+  "writeSample": "At a table a child holds a pen to paper with a few strokes already down, paints and a plate beside her, as if she has just begun drawing."
+}
