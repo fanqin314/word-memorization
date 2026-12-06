@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-06 18:48:08",
+    "generated":  "2026-12-06 18:48:22",
     "words":  [
                   {
                       "word":  "abandon",
@@ -89,7 +89,7 @@ window.WORDS_DATA = {
                       "roots":  [
                                     "other"
                                 ],
-                      "morph":  "ab-（离开）+ solvere（解开）→ absolutus（absolutus＝解开了，不受任何限制） → \"一点余地都不留\" → 绝对地",
+                      "morph":  "ab-（离开）+ solve（解开）（absolutus＝解开了，不受任何限制） → \"一点余地都不留\" → 绝对地",
                       "scene":  "absolutely = 汤淡了，她没尝第二口，直接加一勺盐，端上桌后没人再动过盐罐；不是差不多，是刚好压在那一口上。",
                       "q":  [
                                 {
