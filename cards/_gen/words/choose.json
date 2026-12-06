@@ -179,7 +179,7 @@
       "hint": "选择(过去式)"
     },
     {
-      "sentence": "There are many choices in the shop.",
+      "sentence": "There are many ___s in the shop.",
       "answer": "choice",
       "hint": "选择(名词)"
     },

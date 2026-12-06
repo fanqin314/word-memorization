@@ -184,7 +184,7 @@
       "hint": "穿"
     },
     {
-      "sentence": "The shoes are worn out.",
+      "sentence": "The shoes are ___ out.",
       "answer": "worn",
       "hint": "磨损"
     },

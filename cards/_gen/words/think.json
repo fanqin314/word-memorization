@@ -174,8 +174,8 @@
       "hint": "认为"
     },
     {
-      "sentence": "Think twice before you answer.",
-      "answer": "twice",
+      "sentence": "___ twice before you answer.",
+      "answer": "Think",
       "hint": "三思"
     },
     {
