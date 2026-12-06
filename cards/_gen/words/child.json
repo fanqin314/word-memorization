@@ -1,0 +1,206 @@
+{
+  "word": "child",
+  "ipaUK": "tʃaɪld",
+  "ipaUS": "tʃaɪld",
+  "pos": "n.",
+  "gloss": "孩子 · 儿童",
+  "skin": {
+    "name": "蹲着的身影",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F7F1E4",
+      "paper2": "#E5D8C0",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1E1A17",
+      "deep": "#27211C"
+    }
+  },
+  "root": {
+    "stem": "cild（孩子）",
+    "origin": "古英语 cild＝胎儿、小孩，日耳曼语固有词",
+    "sense": "还没长大的那个人"
+  },
+  "scene": {
+    "main": "一位女士和两个孩子坐在屋外的台阶上，孩子一个坐着、一个蹲着，面前摊着书和玩具；阳光落在台阶上，旁边摆着几盆绿植",
+    "sub": "还没长大，就是 child",
+    "template": "child",
+    "labels": [
+      "在长大"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "children",
+      "p": "/ˈtʃɪldrən/",
+      "m": "孩子们（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "小孩（口语）"
+    },
+    {
+      "pos": "n.",
+      "w": "teenager",
+      "p": "/ˈtiːneɪdʒə(r)/",
+      "m": "青少年"
+    },
+    {
+      "pos": "n.",
+      "w": "baby",
+      "p": "/ˈbeɪbi/",
+      "m": "婴儿"
+    },
+    {
+      "pos": "n.",
+      "w": "childhood",
+      "p": "/ˈtʃaɪldhʊd/",
+      "m": "童年"
+    },
+    {
+      "pos": "adj.",
+      "w": "childish",
+      "p": "/ˈtʃaɪldɪʃ/",
+      "m": "幼稚的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a child",
+      "meaning": "一个孩子"
+    },
+    {
+      "pattern": "child care",
+      "meaning": "儿童照护"
+    },
+    {
+      "pattern": "only child",
+      "meaning": "独生子女"
+    },
+    {
+      "pattern": "from childhood",
+      "meaning": "从童年起"
+    },
+    {
+      "pattern": "child psychology",
+      "meaning": "儿童心理学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is playing with a toy.",
+      "cn": "那个孩子正在玩玩具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Each {{w}} needs attention.",
+      "cn": "每个孩子都需要关注。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has been a teacher since {{w}}hood.",
+      "cn": "她从小就相当老师。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "He is an only {{w}}.",
+      "cn": "他是独生子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 children",
+      "text": "child 的复数是不规则 children，不是 childs。",
+      "wrong": "childs",
+      "right": "children"
+    },
+    {
+      "tip": "child 与 kid",
+      "text": "kid 是口语，child 中性正式。",
+      "wrong": "（正式写作）many kids",
+      "right": "many children"
+    },
+    {
+      "tip": "childish 与 childlike",
+      "text": "childish 偏贬义\"幼稚\"，childlike 偏褒义\"天真\"。",
+      "wrong": "a childish innocence（褒义用 childlike）",
+      "right": "a childlike innocence"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "child",
+        "孩子（中性）",
+        "a child"
+      ],
+      [
+        "kid",
+        "小孩（口语）",
+        "a little kid"
+      ],
+      [
+        "baby",
+        "婴儿",
+        "a newborn baby"
+      ],
+      [
+        "teenager",
+        "青少年",
+        "a teenage boy"
+      ],
+      [
+        "childhood",
+        "童年",
+        "in my childhood"
+      ]
+    ],
+    "chant": "中性叫 child，口语叫 kid，婴儿 baby，青少年 teenager，那段日子 childhood。"
+  },
+  "fills": [
+    {
+      "sentence": "Every ___ needs love.",
+      "answer": "child",
+      "hint": "孩子"
+    },
+    {
+      "sentence": "There are three ___ in the room.",
+      "answer": "children",
+      "hint": "复数"
+    },
+    {
+      "sentence": "She was a happy ___.",
+      "answer": "kid",
+      "hint": "辨析：口语小孩"
+    },
+    {
+      "sentence": "He remembers his ___ fondly.",
+      "answer": "childhood",
+      "hint": "辨析：童年"
+    },
+    {
+      "sentence": "That was a ___ mistake.",
+      "answer": "childish",
+      "hint": "辨析：幼稚的"
+    }
+  ],
+  "review": [
+    "复述台阶上女士和两个孩子、书和玩具、绿植的画面",
+    "记住 cild＝孩子，日耳曼语固有词",
+    "分清 child / kid / baby",
+    "记牢复数 children 及 childish 贬义"
+  ],
+  "writeSample": "A woman sits on outdoor steps with two children, one seated and one crouching, with an open book and toys in front of them; sunlight falls on the steps and a few potted plants stand nearby."
+}

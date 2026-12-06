@@ -1,0 +1,206 @@
+{
+  "word": "hat",
+  "ipaUK": "hæt",
+  "ipaUS": "hæt",
+  "pos": "n.",
+  "gloss": "帽子",
+  "skin": {
+    "name": "帽檐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "haett（帽子）",
+    "origin": "古英语 hætt＝帽子，原指覆盖头部的东西",
+    "sense": "戴在头上的那个"
+  },
+  "scene": {
+    "main": "田埂上一位女士戴着一顶宽檐帽，正弯腰照看地里的作物；阳光很足，远处是山坡和树林，她另一只手扶着草帽的帽檐",
+    "sub": "戴在头上，就是 hat",
+    "template": "hat",
+    "labels": [
+      "戴上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cap",
+      "p": "/kæp/",
+      "m": "鸭舌帽"
+    },
+    {
+      "pos": "n.",
+      "w": "helmet",
+      "p": "/ˈhelmɪt/",
+      "m": "头盔"
+    },
+    {
+      "pos": "n.",
+      "w": "hood",
+      "p": "/hʊd/",
+      "m": "兜帽"
+    },
+    {
+      "pos": "n.",
+      "w": "hatter",
+      "p": "/ˈhætə(r)/",
+      "m": "制帽匠"
+    },
+    {
+      "pos": "n.",
+      "w": "sunhat",
+      "p": "/ˈsʌnhæt/",
+      "m": "遮阳帽"
+    },
+    {
+      "pos": "n.",
+      "w": "headwear",
+      "p": "/ˈhedweə(r)/",
+      "m": "头饰（总称）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear a hat",
+      "meaning": "戴帽子"
+    },
+    {
+      "pattern": "take off your hat",
+      "meaning": "摘帽子"
+    },
+    {
+      "pattern": "a wide-brimmed hat",
+      "meaning": "宽檐帽"
+    },
+    {
+      "pattern": "hat rack",
+      "meaning": "帽架"
+    },
+    {
+      "pattern": "pull your hat down",
+      "meaning": "把帽子拉低"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She wears a wide hat in the field.",
+      "cn": "她在地里戴一顶宽檐帽。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Take off your {{w}} when you enter.",
+      "cn": "进去时请摘帽。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} can protect you from the sun.",
+      "cn": "帽子可以遮阳。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "He pulled his {{w}} down over his eyes.",
+      "cn": "他把帽子拉低遮住眼睛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "穿戴用 wear",
+      "text": "wear a hat 表状态；put on 表动作。",
+      "wrong": "put on a hat all day",
+      "right": "wear a hat all day"
+    },
+    {
+      "tip": "hat 与 cap",
+      "text": "hat 有檐环绕，cap 是鸭舌帽。",
+      "wrong": "a baseball hat（一般说 baseball cap）",
+      "right": "a baseball cap"
+    },
+    {
+      "tip": "摘帽 take off",
+      "text": "take off your hat，代词放中间 take it off。",
+      "wrong": "take off it",
+      "right": "take it off"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hat",
+        "帽子（有檐）",
+        "wear a hat"
+      ],
+      [
+        "cap",
+        "鸭舌帽",
+        "a baseball cap"
+      ],
+      [
+        "helmet",
+        "头盔（保护）",
+        "a safety helmet"
+      ],
+      [
+        "hood",
+        "兜帽（连衣）",
+        "a jacket hood"
+      ],
+      [
+        "headwear",
+        "头饰（总称）",
+        "winter headwear"
+      ]
+    ],
+    "chant": "宽檐叫 hat，鸭舌 cap，保护 helmet，连衣 hood，统称 headwear。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ a big hat in the sun.",
+      "answer": "wears",
+      "hint": "戴着"
+    },
+    {
+      "sentence": "Please take your ___ off inside.",
+      "answer": "hat",
+      "hint": "帽子"
+    },
+    {
+      "sentence": "He put on a baseball ___.",
+      "answer": "cap",
+      "hint": "辨析：鸭舌帽"
+    },
+    {
+      "sentence": "Workers must wear a ___.",
+      "answer": "helmet",
+      "hint": "辨析：头盔"
+    },
+    {
+      "sentence": "Take ___ off, please.",
+      "answer": "it",
+      "hint": "代词放中间"
+    }
+  ],
+  "review": [
+    "复述田埂上戴宽檐帽弯腰照看作物、手扶帽檐的画面",
+    "记住 hætt＝覆盖头部的东西",
+    "分清 hat / cap / helmet",
+    "记牢 wear 表状态、take it off 代词位置"
+  ],
+  "writeSample": "On a field path a woman wearing a wide-brimmed hat bends over her crops in strong sunlight; distant hills and trees stretch behind, and one hand steadies the brim of her hat."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "lunch",
+  "ipaUK": "lʌntʃ",
+  "ipaUS": "lʌntʃ",
+  "pos": "n.",
+  "gloss": "午餐",
+  "skin": {
+    "name": "中午那顿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F8F1E3",
+      "paper2": "#E6D8BF",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1E1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "lunch（午餐）",
+    "origin": "古英语中\"一小块食物\"，后来固定指中午这一顿",
+    "sense": "中午坐下来吃那一顿"
+  },
+  "scene": {
+    "main": "露天小桌旁两个人面对面坐着吃饭，桌上摆着盘子、酒杯和面包；阳光透过树叶洒下来，旁边还有一张空桌和几把椅子",
+    "sub": "中午那一顿，就是 lunch",
+    "template": "lunch",
+    "labels": [
+      "吃一顿"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə(r)/",
+      "m": "晚餐；正餐"
+    },
+    {
+      "pos": "n.",
+      "w": "snack",
+      "p": "/snæk/",
+      "m": "零食；小吃"
+    },
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "n.",
+      "w": "cafeteria",
+      "p": "/ˌkæfəˈtɪəriə/",
+      "m": "食堂"
+    },
+    {
+      "pos": "n.",
+      "w": "brunch",
+      "p": "/brʌntʃ/",
+      "m": "早午餐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have lunch",
+      "meaning": "吃午饭"
+    },
+    {
+      "pattern": "at lunch",
+      "meaning": "午饭时"
+    },
+    {
+      "pattern": "lunch break",
+      "meaning": "午休"
+    },
+    {
+      "pattern": "go out for lunch",
+      "meaning": "出去吃午饭"
+    },
+    {
+      "pattern": "a light lunch",
+      "meaning": "一顿简餐"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let's have {{w}} at twelve.",
+      "cn": "我们十二点吃午饭吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She met her friend at {{w}}.",
+      "cn": "她午饭时见了朋友。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} break lasts one hour.",
+      "cn": "午休有一小时。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "We went out for {{w}} yesterday.",
+      "cn": "我们昨天出去吃了午饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一日三餐前不加冠词",
+      "text": "have breakfast/lunch/dinner，不加 a。",
+      "wrong": "have a lunch（一般不说，除非强调\"一顿午餐\"）",
+      "right": "have lunch"
+    },
+    {
+      "tip": "at lunch 表时间",
+      "text": "at lunch＝在午饭时；at lunchtime 同义。",
+      "wrong": "in lunch",
+      "right": "at lunch"
+    },
+    {
+      "tip": "lunch 与 dinner",
+      "text": "lunch 是中午，dinner 是晚上或正餐。",
+      "wrong": "dinner at noon（一般用 lunch）",
+      "right": "lunch at noon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lunch",
+        "午餐",
+        "have lunch"
+      ],
+      [
+        "breakfast",
+        "早餐",
+        "at breakfast"
+      ],
+      [
+        "dinner",
+        "晚餐；正餐",
+        "have dinner"
+      ],
+      [
+        "snack",
+        "零食",
+        "a quick snack"
+      ],
+      [
+        "brunch",
+        "早午餐",
+        "Sunday brunch"
+      ]
+    ],
+    "chant": "早上 breakfast，中午 lunch，晚上 dinner，零嘴 snack，晚起的 brunch。"
+  },
+  "fills": [
+    {
+      "sentence": "We usually have ___ at noon.",
+      "answer": "lunch",
+      "hint": "午餐"
+    },
+    {
+      "sentence": "I had a quick ___ before work.",
+      "answer": "breakfast",
+      "hint": "辨析：早餐"
+    },
+    {
+      "sentence": "The family had a big ___ on Sunday.",
+      "answer": "dinner",
+      "hint": "辨析：正餐"
+    },
+    {
+      "sentence": "She ate a ___ between meals.",
+      "answer": "snack",
+      "hint": "辨析：零食"
+    },
+    {
+      "sentence": "They met for ___ at ten on Sunday.",
+      "answer": "brunch",
+      "hint": "辨析：早午餐"
+    }
+  ],
+  "review": [
+    "复述露天小桌两人吃饭、阳光穿叶的画面",
+    "记住 lunch 从中午那一小块食物固定下来",
+    "分清三餐和 snack",
+    "记牢 have lunch 不加冠词"
+  ],
+  "writeSample": "At a small outdoor table two people sit facing each other over plates, wine glasses and bread; sunlight filters through leaves, and an empty table with a few chairs stands nearby."
+}

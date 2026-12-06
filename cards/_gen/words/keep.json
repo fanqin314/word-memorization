@@ -1,0 +1,206 @@
+{
+  "word": "keep",
+  "ipaUK": "kiːp",
+  "ipaUS": "kiːp",
+  "pos": "v.",
+  "gloss": "保持 · 保存 · 养育",
+  "skin": {
+    "name": "一直留着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F0E3",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1F1A18",
+      "deep": "#27211C"
+    }
+  },
+  "root": {
+    "stem": "kepjan（抓住）",
+    "origin": "古英语 kepjan＝抓住、看守，kept 是其过去式",
+    "sense": "抓住不放，让它一直在"
+  },
+  "scene": {
+    "main": "桌上摊着一本相册和几封信，一位男士 把照片一张张夹回本子里；旁边的架子上摆着旧物件，窗外的光照在桌面上",
+    "sub": "抓住不放，就是 keep",
+    "template": "keep",
+    "labels": [
+      "留着"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "kept",
+      "p": "/kept/",
+      "m": "keep 的过去式"
+    },
+    {
+      "pos": "v.",
+      "w": "hold",
+      "p": "/həʊld/",
+      "m": "握住；举行"
+    },
+    {
+      "pos": "v.",
+      "w": "preserve",
+      "p": "/prɪˈzɜːv/",
+      "m": "保存；保护"
+    },
+    {
+      "pos": "v.",
+      "w": "retain",
+      "p": "/rɪˈteɪn/",
+      "m": "保留"
+    },
+    {
+      "pos": "n.",
+      "w": "keeper",
+      "p": "/ˈkiːpə(r)/",
+      "m": "保管人"
+    },
+    {
+      "pos": "n.",
+      "w": "keepsake",
+      "p": "/ˈkiːpseɪk/",
+      "m": "纪念品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep doing",
+      "meaning": "一直做"
+    },
+    {
+      "pattern": "keep + adj.",
+      "meaning": "保持某种状态"
+    },
+    {
+      "pattern": "keep a secret",
+      "meaning": "保守秘密"
+    },
+    {
+      "pattern": "keep in touch",
+      "meaning": "保持联系"
+    },
+    {
+      "pattern": "keep on",
+      "meaning": "继续"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please keep the door open.",
+      "cn": "请让门开着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She keeps a diary every day.",
+      "cn": "她每天记日记。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should keep in touch after graduation.",
+      "cn": "毕业后我们应该保持联系。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "He kept waiting for an hour.",
+      "cn": "他一直等了一小时。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "keep doing 表持续",
+      "text": "keep doing＝一直做；keep to do 不存在。",
+      "wrong": "keep to wait",
+      "right": "keep waiting"
+    },
+    {
+      "tip": "keep + 形容词",
+      "text": "keep the door open 中 open 是宾补，不用 opened。",
+      "wrong": "keep the door opened",
+      "right": "keep the door open"
+    },
+    {
+      "tip": "过去式是 kept",
+      "text": "不规则变化 keep-kept-kept。",
+      "wrong": "keeped",
+      "right": "kept"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "keep",
+        "保持；保存",
+        "keep a secret"
+      ],
+      [
+        "hold",
+        "握住；举行",
+        "hold a meeting"
+      ],
+      [
+        "preserve",
+        "保存（保护）",
+        "preserve food"
+      ],
+      [
+        "retain",
+        "保留（正式）",
+        "retain control"
+      ],
+      [
+        "keepsake",
+        "纪念品",
+        "a small keepsake"
+      ]
+    ],
+    "chant": "保持用 keep，握住 hold，保护性保存 preserve，正式保留 retain，留作纪念 keepsake。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ quiet in the library.",
+      "answer": "keep",
+      "hint": "保持"
+    },
+    {
+      "sentence": "She ___ a diary every day.",
+      "answer": "keeps",
+      "hint": "一直做"
+    },
+    {
+      "sentence": "Can you ___ a secret?",
+      "answer": "keep",
+      "hint": "保守"
+    },
+    {
+      "sentence": "We should ___ in touch.",
+      "answer": "keep",
+      "hint": "保持联系"
+    },
+    {
+      "sentence": "He ___ waiting for an hour.",
+      "answer": "kept",
+      "hint": "过去式"
+    }
+  ],
+  "review": [
+    "复述把照片夹回相册、旧物件摆架上的画面",
+    "记住 kepjan＝抓住，keep 是抓住不放",
+    "分清 keep / hold / preserve",
+    "记牢 keep doing 和 keep + adj."
+  ],
+  "writeSample": "On a table an open photo album and several letters lie spread out, and a man slips photographs back into the pages; old objects sit on a shelf nearby and daylight falls across the tabletop."
+}

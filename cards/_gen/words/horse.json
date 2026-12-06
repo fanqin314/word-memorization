@@ -1,0 +1,206 @@
+{
+  "word": "horse",
+  "ipaUK": "hɔːs",
+  "ipaUS": "hɔːrs",
+  "pos": "n.",
+  "gloss": "马",
+  "skin": {
+    "name": "鬃毛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F6F0E2",
+      "paper2": "#E2D5BC",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#201A16",
+      "deep": "#281F19"
+    }
+  },
+  "root": {
+    "stem": "hors（马）",
+    "origin": "古英语 hors＝马，日耳曼语里自古就有这个词",
+    "sense": "四蹄一站，鬃毛一扬"
+  },
+  "scene": {
+    "main": "一匹棕马站在草坡上，鬃毛被风掀起；一个人牵着缰绳站在马头旁，远处是树林和蓝天空，草地上散着几朵小白花",
+    "sub": "四蹄一站，就是 horse",
+    "template": "horse",
+    "labels": [
+      "站着"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pony",
+      "p": "/ˈpəʊni/",
+      "m": "小马"
+    },
+    {
+      "pos": "n.",
+      "w": "rider",
+      "p": "/ˈraɪdə(r)/",
+      "m": "骑手"
+    },
+    {
+      "pos": "v.",
+      "w": "ride",
+      "p": "/raɪd/",
+      "m": "骑"
+    },
+    {
+      "pos": "n.",
+      "w": "stable",
+      "p": "/ˈsteɪbl/",
+      "m": "马厩"
+    },
+    {
+      "pos": "n.",
+      "w": "saddle",
+      "p": "/ˈsædl/",
+      "m": "马鞍"
+    },
+    {
+      "pos": "n.",
+      "w": "donkey",
+      "p": "/ˈdɒŋki/",
+      "m": "驴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ride a horse",
+      "meaning": "骑马"
+    },
+    {
+      "pattern": "a brown horse",
+      "meaning": "一匹棕马"
+    },
+    {
+      "pattern": "horse racing",
+      "meaning": "赛马"
+    },
+    {
+      "pattern": "on horseback",
+      "meaning": "骑在马上"
+    },
+    {
+      "pattern": "hold the reins",
+      "meaning": "握着缰绳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you ride a {{w}}?",
+      "cn": "你会骑马吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A brown {{w}} stood on the hill.",
+      "cn": "一匹棕马站在山坡上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went on horseback through the fields.",
+      "cn": "我们骑马穿过田野。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "He held the reins of the {{w}}.",
+      "cn": "他握着马的缰绳。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "骑马用 ride",
+      "text": "ride a horse，不说 drive a horse。",
+      "wrong": "drive a horse",
+      "right": "ride a horse"
+    },
+    {
+      "tip": "骑在马上 on horseback",
+      "text": "on horseback 是固定说法，中间不加冠词。",
+      "wrong": "on a horseback",
+      "right": "on horseback"
+    },
+    {
+      "tip": "horse 与 pony",
+      "text": "pony 专指体型小的马。",
+      "wrong": "a baby horse（小种马叫 pony）",
+      "right": "a pony"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "horse",
+        "马",
+        "ride a horse"
+      ],
+      [
+        "pony",
+        "小马",
+        "a little pony"
+      ],
+      [
+        "donkey",
+        "驴",
+        "a stubborn donkey"
+      ],
+      [
+        "rider",
+        "骑手",
+        "a skilled rider"
+      ],
+      [
+        "stable",
+        "马厩",
+        "in the stable"
+      ]
+    ],
+    "chant": "大马 horse，小马 pony，倔驴 donkey，骑马人 rider，住处 stable。"
+  },
+  "fills": [
+    {
+      "sentence": "She can ___ a horse very well.",
+      "answer": "ride",
+      "hint": "骑"
+    },
+    {
+      "sentence": "The child sat on a small ___.",
+      "answer": "pony",
+      "hint": "辨析：小马"
+    },
+    {
+      "sentence": "We travelled ___.",
+      "answer": "on horseback",
+      "hint": "骑在马上"
+    },
+    {
+      "sentence": "The ___ carried a heavy load.",
+      "answer": "donkey",
+      "hint": "辨析：驴"
+    },
+    {
+      "sentence": "The ___ was cleaned every morning.",
+      "answer": "stable",
+      "hint": "辨析：马厩"
+    }
+  ],
+  "review": [
+    "复述棕马站草坡、鬃毛被风掀、人牵缰绳的画面",
+    "记住 hors＝马，古老到没有词根可拆",
+    "分清 horse / pony / donkey",
+    "记牢 ride a horse、on horseback"
+  ],
+  "writeSample": "A brown horse stands on a grassy slope, its mane lifted by the wind; a person holds the reins beside its head, woods and blue sky stretch behind, and small white flowers scatter through the grass."
+}

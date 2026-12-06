@@ -1,0 +1,206 @@
+{
+  "word": "town",
+  "ipaUK": "taʊn",
+  "ipaUS": "taʊn",
+  "pos": "n.",
+  "gloss": "城镇 · 镇子",
+  "skin": {
+    "name": "一整片屋顶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F6F0E2",
+      "paper2": "#E1D5BB",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "tun（围起来的地方）",
+    "origin": "古英语 tun＝围栏、农庄，后来指聚居的镇子",
+    "sense": "围起来住的一群房子"
+  },
+  "scene": {
+    "main": "依山傍水的一片小城，房屋密密地排开，屋顶颜色深浅不一；中间一条河穿过，岸边有树，远处山上有一排风力发电机",
+    "sub": "房子围成一片，就是 town",
+    "template": "town",
+    "labels": [
+      "住一片"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "city",
+      "p": "/ˈsɪti/",
+      "m": "城市"
+    },
+    {
+      "pos": "n.",
+      "w": "village",
+      "p": "/ˈvɪlɪdʒ/",
+      "m": "村庄"
+    },
+    {
+      "pos": "n.",
+      "w": "suburb",
+      "p": "/ˈsʌbɜːb/",
+      "m": "郊区"
+    },
+    {
+      "pos": "n.",
+      "w": "countryside",
+      "p": "/ˈkʌntrisaɪd/",
+      "m": "乡村"
+    },
+    {
+      "pos": "n.",
+      "w": "downtown",
+      "p": "/ˈdaʊntaʊn/",
+      "m": "市中心"
+    },
+    {
+      "pos": "n.",
+      "w": "citizen",
+      "p": "/ˈsɪtɪzn/",
+      "m": "市民"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a small town",
+      "meaning": "小镇"
+    },
+    {
+      "pattern": "town hall",
+      "meaning": "市政厅"
+    },
+    {
+      "pattern": "go to town",
+      "meaning": "进城"
+    },
+    {
+      "pattern": "in town",
+      "meaning": "在城里"
+    },
+    {
+      "pattern": "the whole town",
+      "meaning": "全镇的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I grew up in a small {{w}}.",
+      "cn": "我在一个小镇长大。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lies beside a river.",
+      "cn": "这个镇在河边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The whole {{w}} came to the festival.",
+      "cn": "全镇的人都来参加节日。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "The new town hall is on Main Street.",
+      "cn": "新市政厅在主街上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "town 与 city",
+      "text": "town 小而 city 大，但界限模糊，没有绝对标准。",
+      "wrong": "a big town（很大的一般叫 city）",
+      "right": "a large city"
+    },
+    {
+      "tip": "go to town 不加冠词",
+      "text": "表示\"进城\"用 go to town，不加 the。",
+      "wrong": "go to the town（泛指进城时）",
+      "right": "go to town"
+    },
+    {
+      "tip": "in town 表在某城",
+      "text": "in town 指在这个城镇里。",
+      "wrong": "at town",
+      "right": "in town"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "town",
+        "城镇（中小）",
+        "a small town"
+      ],
+      [
+        "city",
+        "城市（大）",
+        "a big city"
+      ],
+      [
+        "village",
+        "村庄",
+        "a quiet village"
+      ],
+      [
+        "suburb",
+        "郊区",
+        "in the suburbs"
+      ],
+      [
+        "countryside",
+        "乡村",
+        "in the countryside"
+      ]
+    ],
+    "chant": "小镇 town，大城市 city，村子 village，郊区 suburb，乡下 countryside。"
+  },
+  "fills": [
+    {
+      "sentence": "She lives in a small ___.",
+      "answer": "town",
+      "hint": "小镇"
+    },
+    {
+      "sentence": "There are tall buildings in the ___.",
+      "answer": "city",
+      "hint": "辨析：大城市"
+    },
+    {
+      "sentence": "He grew up in a mountain ___.",
+      "answer": "village",
+      "hint": "辨析：村庄"
+    },
+    {
+      "sentence": "They moved to the ___.",
+      "answer": "suburbs",
+      "hint": "辨析：郊区"
+    },
+    {
+      "sentence": "The ___ is quiet and green.",
+      "answer": "countryside",
+      "hint": "辨析：乡村"
+    }
+  ],
+  "review": [
+    "复述依山傍水、屋顶密排、河穿城而过的画面",
+    "记住 tun＝围起来的地方，town 是聚居地",
+    "分清 town / city / village",
+    "记牢 go to town、in town 不加冠词"
+  ],
+  "writeSample": "A small city of tightly packed houses with varied roof colors sits between hills and water; a river runs through the middle with trees along its banks, and a line of wind turbines stands on the far ridge."
+}

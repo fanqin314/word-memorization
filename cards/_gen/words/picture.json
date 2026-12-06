@@ -1,0 +1,206 @@
+{
+  "word": "picture",
+  "ipaUK": "ˈpɪktʃə(r)",
+  "ipaUS": "ˈpɪktʃər",
+  "pos": "n.",
+  "gloss": "图画 · 照片 · 电影（英）",
+  "skin": {
+    "name": "框起来的那幅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "frame",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E5D8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1E1A17",
+      "deep": "#26201C"
+    }
+  },
+  "root": {
+    "stem": "pict（画）",
+    "origin": "拉丁 pingere＝画，pictus 是过去分词，picture 由它来",
+    "sense": "画出来、框起来的那幅"
+  },
+  "scene": {
+    "main": "一位女士站在画架前，正往画布上画窗外的风景；画架旁的小桌上摆着颜料罐和笔，墙上还挂着几幅已经完成的画",
+    "sub": "画出来那一幅，就是 picture",
+    "template": "picture",
+    "labels": [
+      "画出来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "绘画作品"
+    },
+    {
+      "pos": "n.",
+      "w": "photo",
+      "p": "/ˈfəʊtəʊ/",
+      "m": "照片"
+    },
+    {
+      "pos": "n.",
+      "w": "image",
+      "p": "/ˈɪmɪdʒ/",
+      "m": "图像"
+    },
+    {
+      "pos": "n.",
+      "w": "drawing",
+      "p": "/ˈdrɔːɪŋ/",
+      "m": "素描"
+    },
+    {
+      "pos": "adj.",
+      "w": "picturesque",
+      "p": "/ˌpɪktʃəˈresk/",
+      "m": "如画的"
+    },
+    {
+      "pos": "v.",
+      "w": "depict",
+      "p": "/dɪˈpɪkt/",
+      "m": "描绘"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a picture",
+      "meaning": "拍张照片"
+    },
+    {
+      "pattern": "get the picture",
+      "meaning": "明白了"
+    },
+    {
+      "pattern": "a picture of",
+      "meaning": "一张……的照片/画"
+    },
+    {
+      "pattern": "the big picture",
+      "meaning": "全局"
+    },
+    {
+      "pattern": "picture book",
+      "meaning": "图画书"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you take a {{w}} of us?",
+      "cn": "你能帮我们拍张照吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a {{w}} of a river on the wall.",
+      "cn": "墙上有一幅河的画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Look at the big {{w}}, not just the details.",
+      "cn": "要看全局，而不只是细节。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "I want a {{w}} of the whole family.",
+      "cn": "我想要一张全家福。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拍照 take a picture",
+      "text": "take a picture/photo，不用 make。",
+      "wrong": "make a picture of us",
+      "right": "take a picture of us"
+    },
+    {
+      "tip": " picture 可指电影（英式）",
+      "text": "英式英语 the pictures 指电影院；美式用 movies。",
+      "wrong": "（美式）go to the pictures",
+      "right": "go to the movies"
+    },
+    {
+      "tip": "get the picture 是习语",
+      "text": "意为\"明白了\"，不是拿到画。",
+      "wrong": "字面理解成得到一幅画",
+      "right": "I get the picture＝我明白了"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "picture",
+        "图画；照片（总称）",
+        "take a picture"
+      ],
+      [
+        "painting",
+        "油画；绘画作品",
+        "an oil painting"
+      ],
+      [
+        "photo",
+        "照片",
+        "a family photo"
+      ],
+      [
+        "drawing",
+        "素描；线条画",
+        "a pencil drawing"
+      ],
+      [
+        "image",
+        "图像（较正式）",
+        "a clear image"
+      ]
+    ],
+    "chant": "统称 picture，上色 painting，相机出 photo，铅笔 drawing，技术说 image。"
+  },
+  "fills": [
+    {
+      "sentence": "Let me take a ___ of you.",
+      "answer": "picture",
+      "hint": "拍照"
+    },
+    {
+      "sentence": "She is good at drawing a ___.",
+      "answer": "picture",
+      "hint": "画画"
+    },
+    {
+      "sentence": "This oil ___ is very valuable.",
+      "answer": "painting",
+      "hint": "辨析：油画"
+    },
+    {
+      "sentence": "I keep a family ___ on my desk.",
+      "answer": "photo",
+      "hint": "辨析：照片"
+    },
+    {
+      "sentence": "The artist made a pencil ___.",
+      "answer": "drawing",
+      "hint": "辨析：素描"
+    }
+  ],
+  "review": [
+    "复述女士在画架前画窗外风景、颜料罐和挂画的画面",
+    "记住 pict＝画，picture 是画出来的那幅",
+    "分清 picture / painting / photo",
+    "记牢 take a picture、get the picture"
+  ],
+  "writeSample": "A woman stands at an easel painting the view outside a window; a small table beside her holds paint jars and brushes, and several finished pictures already hang on the wall."
+}

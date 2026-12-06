@@ -1,0 +1,206 @@
+{
+  "word": "worker",
+  "ipaUK": "ˈwɜːkə(r)",
+  "ipaUS": "ˈwɜːrkər",
+  "pos": "n.",
+  "gloss": "工人 · 工作者",
+  "skin": {
+    "name": "低头干活",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD4BB",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1A17",
+      "deep": "#27201B"
+    }
+  },
+  "root": {
+    "stem": "work + -er",
+    "origin": "work＝干活，-er＝做这件事的人",
+    "sense": "干这份活的那个人"
+  },
+  "scene": {
+    "main": "窗边一位戴眼镜的女士坐在桌前低头写东西，桌上堆着文件、笔筒和杯子；窗外是厂房和蓝天，身后墙上有挂钟",
+    "sub": "干这份活的人，就是 worker",
+    "template": "worker",
+    "labels": [
+      "在干"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "work",
+      "p": "/wɜːk/",
+      "m": "工作"
+    },
+    {
+      "pos": "n.",
+      "w": "job",
+      "p": "/dʒɒb/",
+      "m": "一份工作"
+    },
+    {
+      "pos": "n.",
+      "w": "employer",
+      "p": "/ɪmˈplɔɪə(r)/",
+      "m": "雇主"
+    },
+    {
+      "pos": "n.",
+      "w": "employee",
+      "p": "/ɪmˈplɔɪiː/",
+      "m": "雇员"
+    },
+    {
+      "pos": "n.",
+      "w": "staff",
+      "p": "/stɑːf/",
+      "m": "全体员工"
+    },
+    {
+      "pos": "v.",
+      "w": "labour",
+      "p": "/ˈleɪbə(r)/",
+      "m": "劳动"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a hard worker",
+      "meaning": "勤奋的人"
+    },
+    {
+      "pattern": "factory worker",
+      "meaning": "工厂工人"
+    },
+    {
+      "pattern": "social worker",
+      "meaning": "社会工作者"
+    },
+    {
+      "pattern": "worker rights",
+      "meaning": "工人权益"
+    },
+    {
+      "pattern": "office worker",
+      "meaning": "上班族"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is a hard {{w}}.",
+      "cn": "他是个勤奋的工作者。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory {{w}}s went on strike.",
+      "cn": "工厂工人罢工了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} deserves respect.",
+      "cn": "每个劳动者都值得尊重。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "She works as a social {{w}}.",
+      "cn": "她是一名社会工作者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "worker 与 work",
+      "text": "worker 是人，work 是工作或作品。",
+      "wrong": "He is a work.",
+      "right": "He is a worker."
+    },
+    {
+      "tip": "employee 与 employer",
+      "text": "employee 是雇员，employer 是雇主，别弄反。",
+      "wrong": "The employee hired ten people.",
+      "right": "The employer hired ten people."
+    },
+    {
+      "tip": "staff 集体名词",
+      "text": "staff 指全体员工，谓语常用复数。",
+      "wrong": "The staff is very friendly（英式也可，但复数更常见）",
+      "right": "The staff are very friendly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "worker",
+        "工作者（人）",
+        "a hard worker"
+      ],
+      [
+        "work",
+        "工作；作品",
+        "a lot of work"
+      ],
+      [
+        "job",
+        "一份工作",
+        "a good job"
+      ],
+      [
+        "employee",
+        "雇员",
+        "a new employee"
+      ],
+      [
+        "employer",
+        "雇主",
+        "a strict employer"
+      ]
+    ],
+    "chant": "做事的人 worker，事情本身 work，一份岗位 job，被雇 employee，雇人 employer。"
+  },
+  "fills": [
+    {
+      "sentence": "He is a hard ___.",
+      "answer": "worker",
+      "hint": "勤奋的人"
+    },
+    {
+      "sentence": "I have a lot of ___ to do.",
+      "answer": "work",
+      "hint": "工作（不可数）"
+    },
+    {
+      "sentence": "She got a new ___ last month.",
+      "answer": "job",
+      "hint": "辨析：一份工作"
+    },
+    {
+      "sentence": "The company hired five new ___.",
+      "answer": "employees",
+      "hint": "辨析：雇员"
+    },
+    {
+      "sentence": "The ___ offered a high salary.",
+      "answer": "employer",
+      "hint": "辨析：雇主"
+    }
+  ],
+  "review": [
+    "复述戴眼镜女士窗边写文件、窗外厂房挂钟的画面",
+    "记住 work＋-er＝干这件事的人",
+    "分清 worker / work / job",
+    "记牢 employee 与 employer 方向别反"
+  ],
+  "writeSample": "By a window a woman in glasses sits at a desk writing, with documents, a pen holder and a cup around her; a factory and blue sky show outside, and a wall clock hangs behind her."
+}

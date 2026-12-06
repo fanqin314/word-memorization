@@ -1,0 +1,206 @@
+{
+  "word": "elephant",
+  "ipaUK": "ˈelɪfənt",
+  "ipaUS": "ˈelɪfənt",
+  "pos": "n.",
+  "gloss": "大象",
+  "skin": {
+    "name": "大耳朵",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 70,
+    "palette": {
+      "paper": "#F6F0E3",
+      "paper2": "#E1D5BD",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1D1A17",
+      "deep": "#25201C"
+    }
+  },
+  "root": {
+    "stem": "ele + phant",
+    "origin": "希腊 elephas＝象牙、大象，phant 与\"显现\"同源",
+    "sense": "大耳朵一扇，身子像座山"
+  },
+  "scene": {
+    "main": "几头大象站在水边，最大的那头伸长鼻子吸水，小象跟在旁边；背景是稀树草原和暖黄的夕阳，水面映出它们的影子",
+    "sub": "鼻子一伸，就是 elephant",
+    "template": "elephant",
+    "labels": [
+      "很大"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tusk",
+      "p": "/tʌsk/",
+      "m": "象牙"
+    },
+    {
+      "pos": "n.",
+      "w": "trunk",
+      "p": "/trʌŋk/",
+      "m": "象鼻"
+    },
+    {
+      "pos": "n.",
+      "w": "hippo",
+      "p": "/ˈhɪpəʊ/",
+      "m": "河马"
+    },
+    {
+      "pos": "n.",
+      "w": "whale",
+      "p": "/weɪl/",
+      "m": "鲸"
+    },
+    {
+      "pos": "adj.",
+      "w": "huge",
+      "p": "/hjuːdʒ/",
+      "m": "巨大的"
+    },
+    {
+      "pos": "n.",
+      "w": "mammal",
+      "p": "/ˈmæml/",
+      "m": "哺乳动物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an elephant",
+      "meaning": "一头大象"
+    },
+    {
+      "pattern": "elephant trunk",
+      "meaning": "象鼻"
+    },
+    {
+      "pattern": "a herd of elephants",
+      "meaning": "一群大象"
+    },
+    {
+      "pattern": "white elephant",
+      "meaning": "昂贵而无用的东西"
+    },
+    {
+      "pattern": "remember like an elephant",
+      "meaning": "记性极好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is the largest land animal.",
+      "cn": "大象是最大的陆地动物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A herd of {{w}}s crossed the plain.",
+      "cn": "一群大象穿过了平原。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} used its trunk to drink water.",
+      "cn": "大象用鼻子喝水。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "That old machine is a white {{w}}.",
+      "cn": "那台旧机器是个昂贵又没用的东西。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "量词用 an",
+      "text": "elephant 以元音开头，用 an elephant。",
+      "wrong": "a elephant",
+      "right": "an elephant"
+    },
+    {
+      "tip": "复数直接加 s",
+      "text": "elephants，不加 es。",
+      "wrong": "elephant es",
+      "right": "elephants"
+    },
+    {
+      "tip": "white elephant 是习语",
+      "text": "指\"华而不实、维护昂贵的东西\"，不是白象。",
+      "wrong": "理解为白色的象",
+      "right": "a costly but useless thing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "elephant",
+        "大象",
+        "an elephant"
+      ],
+      [
+        "hippo",
+        "河马",
+        "a river hippo"
+      ],
+      [
+        "whale",
+        "鲸（水里）",
+        "a blue whale"
+      ],
+      [
+        "tusk",
+        "象牙",
+        "a pair of tusks"
+      ],
+      [
+        "trunk",
+        "象鼻；树干",
+        "an elephant trunk"
+      ]
+    ],
+    "chant": "陆地大象 elephant，河里河马 hippo，海里鲸 whale，两根牙 tusk，长鼻子 trunk。"
+  },
+  "fills": [
+    {
+      "sentence": "___ elephant stood by the water.",
+      "answer": "An",
+      "hint": "元音前用 an"
+    },
+    {
+      "sentence": "The ___ used its trunk to drink.",
+      "answer": "elephant",
+      "hint": "大象"
+    },
+    {
+      "sentence": "A herd of ___ crossed the plain.",
+      "answer": "elephants",
+      "hint": "复数"
+    },
+    {
+      "sentence": "The big animal has long ___.",
+      "answer": "tusks",
+      "hint": "辨析：象牙"
+    },
+    {
+      "sentence": "That gift was a white ___.",
+      "answer": "elephant",
+      "hint": "习语：无用之物"
+    }
+  ],
+  "review": [
+    "复述水边几头大象、大象伸鼻吸水、小象跟随的画面",
+    "记住 elephas＝大象，phant 与显现同源",
+    "分清 elephant / hippo / whale",
+    "记牢 an elephant 和 white elephant 习语"
+  ],
+  "writeSample": "Several elephants stand at the water edge, the largest stretching its trunk to draw water while a calf stays close; a savanna and warm sunset fill the background, and their shapes reflect in the water."
+}

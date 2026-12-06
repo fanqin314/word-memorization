@@ -1,0 +1,206 @@
+{
+  "word": "river",
+  "ipaUK": "ˈrɪvə(r)",
+  "ipaUS": "ˈrɪvər",
+  "pos": "n.",
+  "gloss": "河 · 河流",
+  "skin": {
+    "name": "水面那一道",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "ripa（河岸）",
+    "origin": "拉丁 ripa＝河岸，river 原指两岸之间的水",
+    "sense": "两岸之间那道流动的水"
+  },
+  "scene": {
+    "main": "一条河从近处弯向远处，水面浮着几只鸭子；两岸是茂密的绿草和树，远处有小山和蓝天，水边的石头露出一截",
+    "sub": "两岸之间，就是 river",
+    "template": "river",
+    "labels": [
+      "在流"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bank",
+      "p": "/bæŋk/",
+      "m": "河岸"
+    },
+    {
+      "pos": "n.",
+      "w": "stream",
+      "p": "/striːm/",
+      "m": "小溪"
+    },
+    {
+      "pos": "n.",
+      "w": "lake",
+      "p": "/leɪk/",
+      "m": "湖"
+    },
+    {
+      "pos": "n.",
+      "w": "sea",
+      "p": "/siː/",
+      "m": "海"
+    },
+    {
+      "pos": "n.",
+      "w": "canal",
+      "p": "/kəˈnæl/",
+      "m": "运河"
+    },
+    {
+      "pos": "n.",
+      "w": "waterfall",
+      "p": "/ˈwɔːtəfɔːl/",
+      "m": "瀑布"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wide river",
+      "meaning": "一条宽阔的河"
+    },
+    {
+      "pattern": "cross the river",
+      "meaning": "过河"
+    },
+    {
+      "pattern": "along the river",
+      "meaning": "沿河"
+    },
+    {
+      "pattern": "river bank",
+      "meaning": "河岸"
+    },
+    {
+      "pattern": "by the river",
+      "meaning": "在河边"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We walked along the {{w}} for an hour.",
+      "cn": "我们沿着河走了一小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is deepest near the bridge.",
+      "cn": "这条河在桥附近最深。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A small village lies by the {{w}}.",
+      "cn": "河边有个小村庄。"
+    },
+    {
+      "src": "四级 · 翻译练习",
+      "en": "They crossed the {{w}} by boat.",
+      "cn": "他们乘船过了河。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过河用 cross",
+      "text": "cross the river 是\"过河\"，across 是介词。",
+      "wrong": "cross across the river",
+      "right": "cross the river"
+    },
+    {
+      "tip": "在河边用 by/along",
+      "text": "静态在河边用 by the river，沿着走用 along。",
+      "wrong": "on the river bank（站在岸上用 on 也可，指在水面用 in）",
+      "right": "by the river"
+    },
+    {
+      "tip": "river 与 bank",
+      "text": "river 是水，bank 是两岸的地。",
+      "wrong": "sit on the river",
+      "right": "sit by the river"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "river",
+        "河（流动）",
+        "along the river"
+      ],
+      [
+        "stream",
+        "小溪",
+        "a mountain stream"
+      ],
+      [
+        "lake",
+        "湖（静水）",
+        "on the lake"
+      ],
+      [
+        "sea",
+        "海",
+        "by the sea"
+      ],
+      [
+        "canal",
+        "运河（人工）",
+        "the Grand Canal"
+      ]
+    ],
+    "chant": "河水会流 river，小溪细细 stream，湖水不动 lake，大海无边 sea，人工挖的 canal。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a picnic by the ___.",
+      "answer": "river",
+      "hint": "河边"
+    },
+    {
+      "sentence": "A small ___ runs through the village.",
+      "answer": "stream",
+      "hint": "辨析：小溪"
+    },
+    {
+      "sentence": "They went boating on the ___.",
+      "answer": "lake",
+      "hint": "辨析：湖"
+    },
+    {
+      "sentence": "The ___ is salty.",
+      "answer": "sea",
+      "hint": "辨析：海"
+    },
+    {
+      "sentence": "Goods move along the ___.",
+      "answer": "canal",
+      "hint": "辨析：运河"
+    }
+  ],
+  "review": [
+    "复述河水转弯、鸭子浮水、两岸绿草的画面",
+    "记住 ripa＝岸，river 是两岸之间的水",
+    "分清 river / stream / lake",
+    "记牢 along the river、by the river"
+  ],
+  "writeSample": "A river bends from the near bank into the distance with a few ducks floating on it; thick grass and trees line both sides, low hills and blue sky sit beyond, and stones jut out of the water."
+}
