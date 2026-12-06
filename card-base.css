@@ -100,7 +100,11 @@ body::after{
   border:3px dashed var(--ink);
   border-radius:var(--radius-md);
   text-align:center;
+  text-wrap:pretty;
+  overflow-wrap:normal;word-break:normal;
 }
+.root-line .stem,.root-line .affix{text-wrap:nowrap;}
+.root-line b{text-wrap:nowrap;}
 .root-line .affix{
   background:var(--cb-deep, var(--ink));color:var(--paper);
   padding:3px 12px;border-radius:999px;font-weight:800;
