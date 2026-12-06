@@ -1,0 +1,204 @@
+{
+  "word": "leg",
+  "ipaUK": "leɡ",
+  "ipaUS": "leɡ",
+  "pos": "n.",
+  "gloss": "腿",
+  "skin": {
+    "name": "坐着抱膝休息",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古诺尔斯语 leggr（腿）",
+    "origin": "legg 腿：支撑身体走路的那截",
+    "sense": "用来走路的那一截"
+  },
+  "scene": {
+    "main": "湖边的石头上，女士坐着抱膝而坐，一条腿屈起，脚踩在石头上，背后是湖水和树林，像走累了在歇",
+    "sub": "用来走路的那一截",
+    "template": "leg",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "leg",
+      "p": "/leɡ/",
+      "m": "腿"
+    },
+    {
+      "pos": "n.",
+      "w": "foot",
+      "p": "/fʊt/",
+      "m": "脚"
+    },
+    {
+      "pos": "n.",
+      "w": "arm",
+      "p": "/ɑːm/",
+      "m": "手臂"
+    },
+    {
+      "pos": "n.",
+      "w": "knee",
+      "p": "/niː/",
+      "m": "膝盖"
+    },
+    {
+      "pos": "n.",
+      "w": "thigh",
+      "p": "/θaɪ/",
+      "m": "大腿"
+    },
+    {
+      "pos": "v.",
+      "w": "walk",
+      "p": "/wɔːk/",
+      "m": "走路"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a sore leg",
+      "meaning": "腿酸"
+    },
+    {
+      "pattern": "leg muscles",
+      "meaning": "腿部肌肉"
+    },
+    {
+      "pattern": "on one’s legs",
+      "meaning": "站着"
+    },
+    {
+      "pattern": "leg room",
+      "meaning": "腿部空间"
+    },
+    {
+      "pattern": "break a leg",
+      "meaning": "祝你好运（演出）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sat with her {{w}}s bent.",
+      "cn": "她屈着腿坐着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My {{w}}s are tired.",
+      "cn": "我的腿累了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He hurt his {{w}}.",
+      "cn": "他伤了腿。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We walked for miles.",
+      "cn": "我们走了好几英里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一条腿 a leg",
+      "text": "leg 可数：a leg / two legs。",
+      "wrong": "a leg（两条）",
+      "right": "two legs"
+    },
+    {
+      "tip": "腿疼用 have a sore leg",
+      "text": "have a sore leg 腿酸。",
+      "wrong": "have sore leg",
+      "right": "have a sore leg"
+    },
+    {
+      "tip": "腿部用 leg 脚用 foot",
+      "text": "leg 腿，foot 脚。",
+      "wrong": "a foot（指腿）",
+      "right": "a leg"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "leg",
+        "腿",
+        "a sore leg"
+      ],
+      [
+        "foot",
+        "脚",
+        "a big foot"
+      ],
+      [
+        "arm",
+        "手臂",
+        "a strong arm"
+      ],
+      [
+        "knee",
+        "膝盖",
+        "bend the knee"
+      ],
+      [
+        "walk",
+        "走路（动词）",
+        "walk to school"
+      ]
+    ],
+    "chant": "腿 leg，脚 foot，手臂 arm，膝盖 knee，走路 walk。"
+  },
+  "fills": [
+    {
+      "sentence": "She sat with her ___s bent.",
+      "answer": "legs",
+      "hint": "腿"
+    },
+    {
+      "sentence": "My ___s are tired.",
+      "answer": "legs",
+      "hint": "腿"
+    },
+    {
+      "sentence": "He hurt his ___.",
+      "answer": "leg",
+      "hint": "腿"
+    },
+    {
+      "sentence": "Bend your ___.",
+      "answer": "knee",
+      "hint": "膝盖"
+    },
+    {
+      "sentence": "Let’s ___ to school.",
+      "answer": "walk",
+      "hint": "走路"
+    }
+  ],
+  "review": [
+    "复述抱膝坐在石头上的画面",
+    "记 leggr＝走路那截",
+    "leg 可数 a leg",
+    "leg 与 foot 区别"
+  ],
+  "writeSample": "On a rock by a lake a woman sits hugging her knees, one leg bent with her foot on the stone, lake water and trees behind her, resting after a walk."
+}

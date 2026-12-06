@@ -1,0 +1,204 @@
+{
+  "word": "leave",
+  "ipaUK": "liːv",
+  "ipaUS": "liːv",
+  "pos": "v.",
+  "gloss": "离开 · 留下 · 休假",
+  "skin": {
+    "name": "拎箱走出门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古英语 lāfan（剩下）",
+    "origin": "laf 剩下：人走了东西留下",
+    "sense": "人走开、东西留下"
+  },
+  "scene": {
+    "main": "房子前的路上，男士拎着行李箱背对镜头往前走，房子和树在身后，像是动身离开",
+    "sub": "人走开的那一下",
+    "template": "leave",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "leave",
+      "p": "/liːv/",
+      "m": "离开"
+    },
+    {
+      "pos": "n.",
+      "w": "leave",
+      "p": "/liːv/",
+      "m": "休假"
+    },
+    {
+      "pos": "v.",
+      "w": "depart",
+      "p": "/dɪˈpɑːt/",
+      "m": "出发"
+    },
+    {
+      "pos": "v.",
+      "w": "remain",
+      "p": "/rɪˈmeɪn/",
+      "m": "留下"
+    },
+    {
+      "pos": "n.",
+      "w": "departure",
+      "p": "/dɪˈpɑːtʃə(r)/",
+      "m": "出发"
+    },
+    {
+      "pos": "v.",
+      "w": "quit",
+      "p": "/kwɪt/",
+      "m": "辞职、放弃"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "leave for",
+      "meaning": "动身去"
+    },
+    {
+      "pattern": "leave home",
+      "meaning": "离家"
+    },
+    {
+      "pattern": "leave out",
+      "meaning": "遗漏"
+    },
+    {
+      "pattern": "on leave",
+      "meaning": "休假中"
+    },
+    {
+      "pattern": "leave a message",
+      "meaning": "留言"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He will {{w}} tomorrow morning.",
+      "cn": "他明天早上离开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She left her keys at home.",
+      "cn": "她把钥匙落在家里了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "When do we {{w}}?",
+      "cn": "我们什么时候走？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is on leave this week.",
+      "cn": "他这周休假。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "leave for 表目的地",
+      "text": "leave for Beijing 动身去北京；leave Beijing 离开北京。",
+      "wrong": "leave to Beijing",
+      "right": "leave for Beijing"
+    },
+    {
+      "tip": "left 是过去式",
+      "text": "leave-left-left。",
+      "wrong": "leaved",
+      "right": "left"
+    },
+    {
+      "tip": "落下东西用 leave",
+      "text": "leave sth somewhere 把东西落在某地。",
+      "wrong": "forget my keys at home",
+      "right": "left my keys at home"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "leave",
+        "离开、留下",
+        "leave for"
+      ],
+      [
+        "depart",
+        "出发（正式）",
+        "depart from"
+      ],
+      [
+        "remain",
+        "留下（动词）",
+        "remain at home"
+      ],
+      [
+        "quit",
+        "辞职、放弃",
+        "quit a job"
+      ],
+      [
+        "leave",
+        "休假（名词）",
+        "on leave"
+      ]
+    ],
+    "chant": "离开 leave，出发 depart，留下 remain，辞职 quit，休假 leave。"
+  },
+  "fills": [
+    {
+      "sentence": "He will ___ tomorrow morning.",
+      "answer": "leave",
+      "hint": "离开"
+    },
+    {
+      "sentence": "She ___ her keys at home.",
+      "answer": "left",
+      "hint": "落下"
+    },
+    {
+      "sentence": "When do we ___?",
+      "answer": "leave",
+      "hint": "动身"
+    },
+    {
+      "sentence": "He is on ___ this week.",
+      "answer": "leave",
+      "hint": "休假"
+    },
+    {
+      "sentence": "The train ___ed at six.",
+      "answer": "departed",
+      "hint": "出发"
+    }
+  ],
+  "review": [
+    "复述拎箱出门的画面",
+    "记 laf 剩下＝人走东西留",
+    "leave for 目的地",
+    "落下东西用 left"
+  ],
+  "writeSample": "On a road before a house a man walks away with a suitcase in hand, the house and trees behind him, as if setting off."
+}

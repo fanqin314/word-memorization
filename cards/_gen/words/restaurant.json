@@ -1,0 +1,204 @@
+{
+  "word": "restaurant",
+  "ipaUK": "ˈrestərɒnt",
+  "ipaUS": "ˈrestərɑːnt",
+  "pos": "n.",
+  "gloss": "餐厅 · 饭馆",
+  "skin": {
+    "name": "餐桌边用餐",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "法语 restaurant（恢复体力的地方）",
+    "origin": "rest 恢复：让人吃饭补回体力",
+    "sense": "吃饭补回体力的地方"
+  },
+  "scene": {
+    "main": "餐厅里，几位客人围坐在铺着桌布的餐桌旁吃饭，有人端起杯子，桌上摆着食物和酒杯，氛围热闹",
+    "sub": "吃饭补回体力的地方",
+    "template": "restaurant",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "restaurant",
+      "p": "/ˈrestərɒnt/",
+      "m": "餐厅"
+    },
+    {
+      "pos": "n.",
+      "w": "café",
+      "p": "/ˈkæfeɪ/",
+      "m": "咖啡馆"
+    },
+    {
+      "pos": "n.",
+      "w": "menu",
+      "p": "/ˈmenjuː/",
+      "m": "菜单"
+    },
+    {
+      "pos": "n.",
+      "w": "waiter",
+      "p": "/ˈweɪtə(r)/",
+      "m": "服务员"
+    },
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə(r)/",
+      "m": "晚餐"
+    },
+    {
+      "pos": "v.",
+      "w": "dine",
+      "p": "/daɪn/",
+      "m": "用餐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to a restaurant",
+      "meaning": "去餐厅"
+    },
+    {
+      "pattern": "a good restaurant",
+      "meaning": "好餐厅"
+    },
+    {
+      "pattern": "restaurant menu",
+      "meaning": "餐厅菜单"
+    },
+    {
+      "pattern": "book a table",
+      "meaning": "订位"
+    },
+    {
+      "pattern": "at the restaurant",
+      "meaning": "在餐厅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We ate at a small {{w}}.",
+      "cn": "我们在一家小餐厅吃饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} is very popular.",
+      "cn": "这家餐厅很受欢迎。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you recommend a {{w}}?",
+      "cn": "能推荐一家餐厅吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They booked a table for two.",
+      "cn": "他们订了两人的位子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "在餐厅 at a restaurant",
+      "text": "at a restaurant。",
+      "wrong": "in restaurant",
+      "right": "at a restaurant"
+    },
+    {
+      "tip": "餐厅与咖啡馆",
+      "text": "restaurant 正餐，café 咖啡简餐。",
+      "wrong": "（提示）",
+      "right": "restaurant / café"
+    },
+    {
+      "tip": "服务员 waiter 女 waitress",
+      "text": "waiter 男服务员，waitress 女服务员。",
+      "wrong": "（提示）",
+      "right": "waiter / waitress"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "restaurant",
+        "餐厅",
+        "at a restaurant"
+      ],
+      [
+        "café",
+        "咖啡馆",
+        "a small café"
+      ],
+      [
+        "menu",
+        "菜单",
+        "read the menu"
+      ],
+      [
+        "waiter",
+        "服务员",
+        "call the waiter"
+      ],
+      [
+        "dinner",
+        "晚餐",
+        "have dinner"
+      ]
+    ],
+    "chant": "餐厅 restaurant，咖啡馆 café，菜单 menu，服务员 waiter，晚餐 dinner。"
+  },
+  "fills": [
+    {
+      "sentence": "We ate at a small ___.",
+      "answer": "restaurant",
+      "hint": "餐厅"
+    },
+    {
+      "sentence": "This ___ is very popular.",
+      "answer": "restaurant",
+      "hint": "餐厅"
+    },
+    {
+      "sentence": "Can I see the ___?",
+      "answer": "menu",
+      "hint": "菜单"
+    },
+    {
+      "sentence": "They booked a ___ for two.",
+      "answer": "table",
+      "hint": "位子"
+    },
+    {
+      "sentence": "Let’s have ___.",
+      "answer": "dinner",
+      "hint": "晚餐"
+    }
+  ],
+  "review": [
+    "复述餐桌边用餐的画面",
+    "记 rest 恢复＝补回体力",
+    "at a restaurant",
+    "restaurant 与 café 区别"
+  ],
+  "writeSample": "In a restaurant several guests sit around a table covered with a cloth, eating with food and glasses set out and someone lifting a glass, the mood lively."
+}

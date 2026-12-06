@@ -1,0 +1,204 @@
+{
+  "word": "window",
+  "ipaUK": "ˈwɪndəʊ",
+  "ipaUS": "ˈwɪndoʊ",
+  "pos": "n.",
+  "gloss": "窗户",
+  "skin": {
+    "name": "窗帘旁望出去",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古诺尔斯语 vindauga（风眼）",
+    "origin": "wind 风＋eye 眼：透风看光的口",
+    "sense": "墙上透风看光的口"
+  },
+  "scene": {
+    "main": "室内，女士站在落地窗边拉开窗帘，一只手扶着窗框往外看，窗外是山和蓝天，阳光从窗子照进来",
+    "sub": "墙上透风看光的口",
+    "template": "window",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "window",
+      "p": "/ˈwɪndəʊ/",
+      "m": "窗户"
+    },
+    {
+      "pos": "n.",
+      "w": "wind",
+      "p": "/wɪnd/",
+      "m": "风"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː(r)/",
+      "m": "门"
+    },
+    {
+      "pos": "n.",
+      "w": "window sill",
+      "p": "/ˈwɪndəʊ sɪl/",
+      "m": "窗台"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃"
+    },
+    {
+      "pos": "n.",
+      "w": "curtain",
+      "p": "/ˈkɜːtn/",
+      "m": "窗帘"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open the window",
+      "meaning": "开窗"
+    },
+    {
+      "pattern": "close the window",
+      "meaning": "关窗"
+    },
+    {
+      "pattern": "by the window",
+      "meaning": "在窗边"
+    },
+    {
+      "pattern": "window seat",
+      "meaning": "靠窗座位"
+    },
+    {
+      "pattern": "look out of the window",
+      "meaning": "看向窗外"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She stood by the {{w}}.",
+      "cn": "她站在窗边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please open the {{w}}.",
+      "cn": "请开窗。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I have a {{w}} seat?",
+      "cn": "能给我靠窗的位子吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He looked out of the window.",
+      "cn": "他看向窗外。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "窗边 by the window",
+      "text": "by the window 或 near the window。",
+      "wrong": "by window",
+      "right": "by the window"
+    },
+    {
+      "tip": "看向窗外 look out of",
+      "text": "look out of the window。",
+      "wrong": "look out the window（美也可）",
+      "right": "look out of the window"
+    },
+    {
+      "tip": "窗户的复数 windows",
+      "text": "window → windows。",
+      "wrong": "（提示）",
+      "right": "windows"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "window",
+        "窗户",
+        "by the window"
+      ],
+      [
+        "door",
+        "门",
+        "open the door"
+      ],
+      [
+        "glass",
+        "玻璃",
+        "a glass window"
+      ],
+      [
+        "curtain",
+        "窗帘",
+        "draw the curtains"
+      ],
+      [
+        "sill",
+        "窗台",
+        "on the window sill"
+      ]
+    ],
+    "chant": "窗户 window，门 door，玻璃 glass，窗帘 curtain，窗台 sill。"
+  },
+  "fills": [
+    {
+      "sentence": "She stood by the ___.",
+      "answer": "window",
+      "hint": "窗边"
+    },
+    {
+      "sentence": "Please open the ___.",
+      "answer": "window",
+      "hint": "窗户"
+    },
+    {
+      "sentence": "Can I have a ___ seat?",
+      "answer": "window",
+      "hint": "靠窗"
+    },
+    {
+      "sentence": "He looked out of the ___.",
+      "answer": "window",
+      "hint": "窗外"
+    },
+    {
+      "sentence": "The wind blew in through the ___.",
+      "answer": "window",
+      "hint": "窗户"
+    }
+  ],
+  "review": [
+    "复述窗帘旁望出去的画面",
+    "记 wind 风＋eye 眼＝透风口",
+    "by the window",
+    "look out of the window"
+  ],
+  "writeSample": "Indoors a woman stands at a full-length window drawing back the curtain, one hand on the frame as she looks out, mountains and blue sky beyond and sunlight streaming in."
+}

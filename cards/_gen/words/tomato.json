@@ -1,0 +1,204 @@
+{
+  "word": "tomato",
+  "ipaUK": "təˈmɑːtəʊ",
+  "ipaUS": "təˈmeɪtoʊ",
+  "pos": "n.",
+  "gloss": "西红柿 · 番茄",
+  "skin": {
+    "name": "砧板上的红番茄",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "纳瓦特尔语 tomatl 经西班牙语传入",
+    "origin": "tomatl 番茄：一种红红的果实",
+    "sense": "红红圆圆的那种果实"
+  },
+  "scene": {
+    "main": "木砧板上放着几个红番茄，其中一个切开露出红色果肉和籽，旁边有绿叶，颜色鲜亮",
+    "sub": "红红圆圆的那种果实",
+    "template": "tomato",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tomato",
+      "p": "/təˈmɑːtəʊ/",
+      "m": "番茄"
+    },
+    {
+      "pos": "n.",
+      "w": "potato",
+      "p": "/pəˈteɪtəʊ/",
+      "m": "土豆"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "salad",
+      "p": "/ˈsæləd/",
+      "m": "沙拉"
+    },
+    {
+      "pos": "n.",
+      "w": "ketchup",
+      "p": "/ˈketʃəp/",
+      "m": "番茄酱"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tomato salad",
+      "meaning": "番茄沙拉"
+    },
+    {
+      "pattern": "tomato juice",
+      "meaning": "番茄汁"
+    },
+    {
+      "pattern": "cherry tomato",
+      "meaning": "小番茄"
+    },
+    {
+      "pattern": "green tomato",
+      "meaning": "青番茄"
+    },
+    {
+      "pattern": "tomato sauce",
+      "meaning": "番茄酱汁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She cut a {{w}} on the board.",
+      "cn": "她在砧板上切番茄。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I like {{w}}es in salad.",
+      "cn": "我喜欢沙拉里的番茄。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much are the {{w}}es?",
+      "cn": "番茄多少钱？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He grows tomatoes in the garden.",
+      "cn": "他在花园种番茄。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tomato 复数 es",
+      "text": "tomato → tomatoes。",
+      "wrong": "tomatos",
+      "right": "tomatoes"
+    },
+    {
+      "tip": "番茄与土豆",
+      "text": "tomato 番茄，potato 土豆。",
+      "wrong": "a potato（指番茄）",
+      "right": "a tomato"
+    },
+    {
+      "tip": "番茄酱 ketchup",
+      "text": "tomato sauce 番茄酱汁，ketchup 番茄酱。",
+      "wrong": "（提示）",
+      "right": "ketchup"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tomato",
+        "番茄",
+        "a red tomato"
+      ],
+      [
+        "potato",
+        "土豆",
+        "a big potato"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "fresh vegetables"
+      ],
+      [
+        "salad",
+        "沙拉",
+        "a green salad"
+      ],
+      [
+        "ketchup",
+        "番茄酱",
+        "a bottle of ketchup"
+      ]
+    ],
+    "chant": "番茄 tomato，土豆 potato，蔬菜 vegetable，沙拉 salad，番茄酱 ketchup。"
+  },
+  "fills": [
+    {
+      "sentence": "She cut a ___ on the board.",
+      "answer": "tomato",
+      "hint": "番茄"
+    },
+    {
+      "sentence": "I like ___es in salad.",
+      "answer": "tomatoes",
+      "hint": "番茄"
+    },
+    {
+      "sentence": "He grows ___ in the garden.",
+      "answer": "tomatoes",
+      "hint": "番茄"
+    },
+    {
+      "sentence": "A ___ is not a tomato.",
+      "answer": "potato",
+      "hint": "土豆"
+    },
+    {
+      "sentence": "Put some ___ in the burger.",
+      "answer": "ketchup",
+      "hint": "番茄酱"
+    }
+  ],
+  "review": [
+    "复述砧板切番茄的画面",
+    "记 tomatl＝红圆果实",
+    "tomato 复数 tomatoes",
+    "tomato 与 potato 别混"
+  ],
+  "writeSample": "On a wooden board several red tomatoes sit, one cut open showing red flesh and seeds, green leaves beside them and bright colours throughout."
+}

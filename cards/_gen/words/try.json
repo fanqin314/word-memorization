@@ -1,0 +1,204 @@
+{
+  "word": "try",
+  "ipaUK": "traɪ",
+  "ipaUS": "traɪ",
+  "pos": "v.",
+  "gloss": "尝试 · 努力 · 试",
+  "skin": {
+    "name": "跳起来投篮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 terra（土地）→ 试一试",
+    "origin": "try 试：伸手去够、去够那一下",
+    "sense": "伸手去做那一下"
+  },
+  "scene": {
+    "main": "户外篮球场上，一个人跳起来把球投向篮筐，另一个人在旁边看着，背景是树和山，动作很有劲",
+    "sub": "伸手去做那一下",
+    "template": "try",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "try",
+      "p": "/traɪ/",
+      "m": "尝试"
+    },
+    {
+      "pos": "n.",
+      "w": "try",
+      "p": "/traɪ/",
+      "m": "尝试"
+    },
+    {
+      "pos": "n.",
+      "w": "trial",
+      "p": "/ˈtraɪəl/",
+      "m": "试验、审判"
+    },
+    {
+      "pos": "v.",
+      "w": "attempt",
+      "p": "/əˈtempt/",
+      "m": "尝试"
+    },
+    {
+      "pos": "n.",
+      "w": "effort",
+      "p": "/ˈefət/",
+      "m": "努力"
+    },
+    {
+      "pos": "adj.",
+      "w": "tried",
+      "p": "/traɪd/",
+      "m": "试过的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "try to do",
+      "meaning": "努力做"
+    },
+    {
+      "pattern": "try doing",
+      "meaning": "试着做"
+    },
+    {
+      "pattern": "try on",
+      "meaning": "试穿"
+    },
+    {
+      "pattern": "try one’s best",
+      "meaning": "尽力"
+    },
+    {
+      "pattern": "have a try",
+      "meaning": "试一试"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed to jump higher.",
+      "cn": "他努力跳得更高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Why not {{w}} again?",
+      "cn": "为什么不再试一次？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I {{w}} it on?",
+      "cn": "我能试穿吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She tried her best.",
+      "cn": "她尽了全力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "try to do 与 try doing",
+      "text": "try to do 努力做；try doing 试着做（看看效果）。",
+      "wrong": "try to call（试着打打看）",
+      "right": "try calling"
+    },
+    {
+      "tip": "try on 试穿",
+      "text": "try on a coat 试穿外套。",
+      "wrong": "try a coat on（对）",
+      "right": "try on a coat"
+    },
+    {
+      "tip": "第三人称 tries",
+      "text": "try → tries → tried → trying。",
+      "wrong": "trys",
+      "right": "tries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "try",
+        "尝试",
+        "try to do"
+      ],
+      [
+        "attempt",
+        "尝试（正式）",
+        "attempt to do"
+      ],
+      [
+        "effort",
+        "努力（名词）",
+        "make an effort"
+      ],
+      [
+        "trial",
+        "试验",
+        "a new trial"
+      ],
+      [
+        "manage",
+        "设法做到",
+        "manage to do"
+      ]
+    ],
+    "chant": "尝试 try，正式 attempt，努力 effort，试验 trial，设法 manage。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed to jump higher.",
+      "answer": "tried",
+      "hint": "努力"
+    },
+    {
+      "sentence": "Why not ___ again?",
+      "answer": "try",
+      "hint": "试"
+    },
+    {
+      "sentence": "Can I ___ it on?",
+      "answer": "try",
+      "hint": "试穿"
+    },
+    {
+      "sentence": "She ___ed her best.",
+      "answer": "tried",
+      "hint": "尽力"
+    },
+    {
+      "sentence": "He ___ed calling her.",
+      "answer": "tried",
+      "hint": "试着打打看"
+    }
+  ],
+  "review": [
+    "复述跳起投篮的画面",
+    "记 try 伸手去够那一下",
+    "try to do / try doing",
+    "try on 试穿"
+  ],
+  "writeSample": "On an outdoor basketball court a person leaps to throw the ball toward the hoop while another watches, trees and hills behind and the motion full of energy."
+}

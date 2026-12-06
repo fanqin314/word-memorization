@@ -1,0 +1,204 @@
+{
+  "word": "ride",
+  "ipaUK": "raɪd",
+  "ipaUS": "raɪd",
+  "pos": "v.",
+  "gloss": "骑 · 乘 ·  ride",
+  "skin": {
+    "name": "湖边骑自行车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 rīdan（骑）",
+    "origin": "rid 骑：坐在上面被带着走",
+    "sense": "坐上去被带着走"
+  },
+  "scene": {
+    "main": "湖边的小路上，一个人骑着自行车往前，路旁是树和草地，远处是山和水，天气晴朗",
+    "sub": "坐上去被带着走",
+    "template": "ride",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "ride",
+      "p": "/raɪd/",
+      "m": "骑、乘"
+    },
+    {
+      "pos": "n.",
+      "w": "ride",
+      "p": "/raɪd/",
+      "m": "骑行"
+    },
+    {
+      "pos": "n.",
+      "w": "rider",
+      "p": "/ˈraɪdə(r)/",
+      "m": "骑手"
+    },
+    {
+      "pos": "n.",
+      "w": "bicycle",
+      "p": "/ˈbaɪsɪkl/",
+      "m": "自行车"
+    },
+    {
+      "pos": "v.",
+      "w": "drive",
+      "p": "/draɪv/",
+      "m": "开车"
+    },
+    {
+      "pos": "n.",
+      "w": "horse",
+      "p": "/hɔːs/",
+      "m": "马"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ride a bike",
+      "meaning": "骑自行车"
+    },
+    {
+      "pattern": "ride a horse",
+      "meaning": "骑马"
+    },
+    {
+      "pattern": "go for a ride",
+      "meaning": "去兜一圈"
+    },
+    {
+      "pattern": "ride in a car",
+      "meaning": "坐车"
+    },
+    {
+      "pattern": "ride on",
+      "meaning": "骑在……上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She can {{w}} a bike.",
+      "cn": "她会骑自行车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went for a {{w}} by the lake.",
+      "cn": "我们沿湖骑了一圈。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} a horse?",
+      "cn": "你会骑马吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He rides to work every day.",
+      "cn": "他每天骑车上班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ride 过去式 rode",
+      "text": "ride-rode-ridden。",
+      "wrong": "rided",
+      "right": "rode"
+    },
+    {
+      "tip": "骑车 ride a bike",
+      "text": "ride a bike / by bike。",
+      "wrong": "by a bike",
+      "right": "by bike"
+    },
+    {
+      "tip": "骑与开",
+      "text": "ride 骑（马、自行车、摩托），drive 开（汽车）。",
+      "wrong": "drive a bike",
+      "right": "ride a bike"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ride",
+        "骑",
+        "ride a bike"
+      ],
+      [
+        "drive",
+        "开（车）",
+        "drive a car"
+      ],
+      [
+        "rider",
+        "骑手",
+        "a skilled rider"
+      ],
+      [
+        "bicycle",
+        "自行车",
+        "a new bicycle"
+      ],
+      [
+        "horse",
+        "马",
+        "ride a horse"
+      ]
+    ],
+    "chant": "骑 ride（车马），开车 drive，骑手 rider，自行车 bicycle，马 horse。"
+  },
+  "fills": [
+    {
+      "sentence": "She can ___ a bike.",
+      "answer": "ride",
+      "hint": "骑车"
+    },
+    {
+      "sentence": "We went for a ___ by the lake.",
+      "answer": "ride",
+      "hint": "骑行"
+    },
+    {
+      "sentence": "Can you ___ a horse?",
+      "answer": "ride",
+      "hint": "骑马"
+    },
+    {
+      "sentence": "He ___ to work every day.",
+      "answer": "rides",
+      "hint": "骑车"
+    },
+    {
+      "sentence": "I learned to ___ a car.",
+      "answer": "drive",
+      "hint": "开车"
+    }
+  ],
+  "review": [
+    "复述湖边骑自行车的画面",
+    "记 rīdan 骑＝坐上被带走",
+    "ride-rode-ridden",
+    "ride 与 drive 区别"
+  ],
+  "writeSample": "On a path by a lake a person rides a bicycle forward, trees and grass along the road and mountains and water in the distance under a clear sky."
+}
