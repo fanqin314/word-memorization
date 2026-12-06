@@ -57,8 +57,10 @@ let picPromise = null;
 function ensurePic(){
   if(typeof renderPic === 'function') return Promise.resolve(true);
   if(!picPromise){
-    picPromise = loadStyle('css/pic.css')
-      .then(() => loadScript('js/picquiz.js'))
+    /* 带时间戳取：WebView 对 js/css 的缓存很久，改完不生效会让人以为是代码没改 */
+    const v = '?t=' + Date.now();
+    picPromise = loadStyle('css/pic.css' + v)
+      .then(() => loadScript('js/picquiz.js' + v))
       .then(ok => { if(!ok) picPromise = null; return ok; });
   }
   return picPromise;
