@@ -1,0 +1,204 @@
+{
+  "word": "plane",
+  "ipaUK": "pleɪn",
+  "ipaUS": "pleɪn",
+  "pos": "n.",
+  "gloss": "飞机 · 平面",
+  "skin": {
+    "name": "起飞的客机",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 planum（平面）",
+    "origin": "plane 平面：机翼像平的板",
+    "sense": "带平翼在天上飞的机器"
+  },
+  "scene": {
+    "main": "机场跑道上，一架客机正沿着跑道滑行准备起飞，机身是浅色，尾翼有颜色，背景是山和天空",
+    "sub": "带平翼在天上飞的机器",
+    "template": "plane",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "plane",
+      "p": "/pleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "aeroplane",
+      "p": "/ˈeərəpleɪn/",
+      "m": "飞机（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "adj.",
+      "w": "plain",
+      "p": "/pleɪn/",
+      "m": "平的、朴素的"
+    },
+    {
+      "pos": "n.",
+      "w": "platform",
+      "p": "/ˈplætfɔːm/",
+      "m": "平台"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by plane",
+      "meaning": "坐飞机"
+    },
+    {
+      "pattern": "take a plane",
+      "meaning": "乘飞机"
+    },
+    {
+      "pattern": "plane ticket",
+      "meaning": "机票"
+    },
+    {
+      "pattern": "on the plane",
+      "meaning": "在飞机上"
+    },
+    {
+      "pattern": "plane trip",
+      "meaning": "乘机旅行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We flew there by {{w}}.",
+      "cn": "我们坐飞机去那儿。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is taking off.",
+      "cn": "飞机正在起飞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is Gate 5 for the {{w}}?",
+      "cn": "飞机的5号登机口在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I slept on the plane.",
+      "cn": "我在飞机上睡着了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "plane 与 plain",
+      "text": "plane 飞机，plain plain 朴素的，同音别混。",
+      "wrong": "a plain（飞机）",
+      "right": "a plane"
+    },
+    {
+      "tip": "坐飞机 by plane",
+      "text": "by plane 不加冠词。",
+      "wrong": "by a plane",
+      "right": "by plane"
+    },
+    {
+      "tip": "起飞 take off",
+      "text": "飞机起飞 take off。",
+      "wrong": "The plane took on.",
+      "right": "The plane took off."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "plane",
+        "飞机",
+        "by plane"
+      ],
+      [
+        "plain",
+        "平原、朴素的",
+        "a plain dress"
+      ],
+      [
+        "airport",
+        "机场",
+        "at the airport"
+      ],
+      [
+        "flight",
+        "航班",
+        "a night flight"
+      ],
+      [
+        "jet",
+        "喷气式飞机",
+        "a private jet"
+      ]
+    ],
+    "chant": "飞机 plane，朴素 plain，机场 airport，航班 flight，喷气机 jet。"
+  },
+  "fills": [
+    {
+      "sentence": "We flew there by ___.",
+      "answer": "plane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ is taking off.",
+      "answer": "plane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "I slept on the ___.",
+      "answer": "plane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "She wore a ___ dress.",
+      "answer": "plain",
+      "hint": "朴素的"
+    },
+    {
+      "sentence": "The ___ was delayed.",
+      "answer": "flight",
+      "hint": "航班"
+    }
+  ],
+  "review": [
+    "复述客机沿跑道滑行的画面",
+    "记 plan 平面＝平翼机器",
+    "plane 与 plain 同音别混",
+    "起飞 take off"
+  ],
+  "writeSample": "On an airport runway a passenger plane taxis along preparing for takeoff, its light body and coloured tail against mountains and sky."
+}

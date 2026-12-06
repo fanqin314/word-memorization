@@ -1,0 +1,204 @@
+{
+  "word": "thirsty",
+  "ipaUK": "ˈθɜːsti",
+  "ipaUS": "ˈθɜːrsti",
+  "pos": "adj.",
+  "gloss": "渴的 · 口渴",
+  "skin": {
+    "name": "山间递水喝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 þurst（渴）+ -y",
+    "origin": "thirst 渴：嘴里发干想喝水",
+    "sense": "嘴里发干想喝水的状态"
+  },
+  "scene": {
+    "main": "山路上，一位女士背着包蹲下递水给同伴，同伴伸手接，背景是山和蓝天，像是走了很久路",
+    "sub": "嘴里发干想喝水的状态",
+    "template": "thirsty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "thirsty",
+      "p": "/ˈθɜːsti/",
+      "m": "渴的"
+    },
+    {
+      "pos": "n.",
+      "w": "thirst",
+      "p": "/θɜːst/",
+      "m": "口渴"
+    },
+    {
+      "pos": "n.",
+      "w": "water",
+      "p": "/ˈwɔːtə(r)/",
+      "m": "水"
+    },
+    {
+      "pos": "v.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "喝"
+    },
+    {
+      "pos": "adj.",
+      "w": "hungry",
+      "p": "/ˈhʌŋɡri/",
+      "m": "饿的"
+    },
+    {
+      "pos": "v.",
+      "w": "quench",
+      "p": "/kwentʃ/",
+      "m": "解（渴）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel thirsty",
+      "meaning": "感到渴"
+    },
+    {
+      "pattern": "get thirsty",
+      "meaning": "变渴"
+    },
+    {
+      "pattern": "thirsty for",
+      "meaning": "渴望"
+    },
+    {
+      "pattern": "quench one’s thirst",
+      "meaning": "解渴"
+    },
+    {
+      "pattern": "a thirsty person",
+      "meaning": "口渴的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} after the walk.",
+      "cn": "走路后我渴了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Give me water, I’m {{w}}.",
+      "cn": "给我水，我渴了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}}?",
+      "cn": "你渴吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was thirsty for knowledge.",
+      "cn": "他渴求知识。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "渴用 thirsty 饿用 hungry",
+      "text": "thirsty 渴，hungry 饿。",
+      "wrong": "I am hungry（指渴）",
+      "right": "I am thirsty"
+    },
+    {
+      "tip": "thirst 名词 thirsty 形容词",
+      "text": "口渴的感觉 thirst，渴的 thirsty。",
+      "wrong": "feel thirst（感）",
+      "right": "feel thirsty"
+    },
+    {
+      "tip": "thirsty for 表渴望",
+      "text": "thirsty for knowledge 渴求知识。",
+      "wrong": "（提示）",
+      "right": "thirsty for"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thirsty",
+        "渴的",
+        "feel thirsty"
+      ],
+      [
+        "thirst",
+        "口渴（名词）",
+        "quench thirst"
+      ],
+      [
+        "hungry",
+        "饿的",
+        "feel hungry"
+      ],
+      [
+        "water",
+        "水",
+        "a glass of water"
+      ],
+      [
+        "drink",
+        "喝（动词）",
+        "drink water"
+      ]
+    ],
+    "chant": "渴的 thirsty，口渴 thirst，饿的 hungry，水 water，喝 drink。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ after the walk.",
+      "answer": "thirsty",
+      "hint": "渴的"
+    },
+    {
+      "sentence": "Are you ___?",
+      "answer": "thirsty",
+      "hint": "渴"
+    },
+    {
+      "sentence": "Give me water, I’m ___.",
+      "answer": "thirsty",
+      "hint": "渴"
+    },
+    {
+      "sentence": "He was ___ for knowledge.",
+      "answer": "thirsty",
+      "hint": "渴望"
+    },
+    {
+      "sentence": "I am ___, I want food.",
+      "answer": "hungry",
+      "hint": "饿的"
+    }
+  ],
+  "review": [
+    "复述山间递水喝的画面",
+    "记 thirst 渴＝嘴里发干",
+    "thirsty 渴 hungry 饿",
+    "thirsty for 渴望"
+  ],
+  "writeSample": "On a mountain path a woman with a backpack crouches to hand water to her companion, who reaches to take it, hills and blue sky behind."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "station",
+  "ipaUK": "ˈsteɪʃn",
+  "ipaUS": "ˈsteɪʃn",
+  "pos": "n.",
+  "gloss": "车站 · 站",
+  "skin": {
+    "name": "站台边等人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 stare（站）→ statio 站立处",
+    "origin": "stat 站：列车停的地方",
+    "sense": "车停下来上下客的地方"
+  },
+  "scene": {
+    "main": "火车站台，一列火车停在轨道边，一位戴帽子的男士拖着行李箱站在站台上，站台有顶棚和柱子",
+    "sub": "车停下来上下客的地方",
+    "template": "station",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "车站"
+    },
+    {
+      "pos": "n.",
+      "w": "bus stop",
+      "p": "/ˈbʌs stɒp/",
+      "m": "公交站"
+    },
+    {
+      "pos": "v.",
+      "w": "stand",
+      "p": "/stænd/",
+      "m": "站"
+    },
+    {
+      "pos": "n.",
+      "w": "status",
+      "p": "/ˈsteɪtəs/",
+      "m": "状态"
+    },
+    {
+      "pos": "n.",
+      "w": "police station",
+      "p": "/pəˈliːs steɪʃn/",
+      "m": "警察局"
+    },
+    {
+      "pos": "n.",
+      "w": "stationery",
+      "p": "/ˈsteɪʃənri/",
+      "m": "文具"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "train station",
+      "meaning": "火车站"
+    },
+    {
+      "pattern": "bus station",
+      "meaning": "汽车站"
+    },
+    {
+      "pattern": "station platform",
+      "meaning": "站台"
+    },
+    {
+      "pattern": "at the station",
+      "meaning": "在车站"
+    },
+    {
+      "pattern": "police station",
+      "meaning": "警察局"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited at the {{w}}.",
+      "cn": "我们在车站等。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The train arrived at the {{w}}.",
+      "cn": "火车到站了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do we go to?",
+      "cn": "我们去哪个站？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The station was crowded.",
+      "cn": "车站很拥挤。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "station 与 bus stop",
+      "text": "大站 station，小站牌 stop。",
+      "wrong": "bus station（小站牌）",
+      "right": "bus stop"
+    },
+    {
+      "tip": "在车站 at the station",
+      "text": "at the station。",
+      "wrong": "in the station（候车厅内可）",
+      "right": "at the station"
+    },
+    {
+      "tip": "stationery 是文具",
+      "text": "stationery 文具，stationary 静止的，别混。",
+      "wrong": "stationary（文具）",
+      "right": "stationery"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "station",
+        "车站（大）",
+        "train station"
+      ],
+      [
+        "bus stop",
+        "公交站（小）",
+        "at the bus stop"
+      ],
+      [
+        "stand",
+        "站（动词）",
+        "stand up"
+      ],
+      [
+        "status",
+        "状态",
+        "social status"
+      ],
+      [
+        "stationery",
+        "文具",
+        "a stationery shop"
+      ]
+    ],
+    "chant": "车站 station，公交站 bus stop，站 stand，状态 status，文具 stationery。"
+  },
+  "fills": [
+    {
+      "sentence": "We waited at the ___.",
+      "answer": "station",
+      "hint": "车站"
+    },
+    {
+      "sentence": "The train arrived at the ___.",
+      "answer": "station",
+      "hint": "车站"
+    },
+    {
+      "sentence": "It is just a bus ___.",
+      "answer": "stop",
+      "hint": "公交站"
+    },
+    {
+      "sentence": "Please ___ up.",
+      "answer": "stand",
+      "hint": "站"
+    },
+    {
+      "sentence": "I bought some ___.",
+      "answer": "stationery",
+      "hint": "文具"
+    }
+  ],
+  "review": [
+    "复述站台拖箱的画面的",
+    "记 stat 站＝车停的地方",
+    "station 大 stop 小",
+    "stationery 与 stationary 别混"
+  ],
+  "writeSample": "On a train platform a train stands by the tracks, a hatted man with a suitcase waits on the platform, with a roof and pillars overhead."
+}

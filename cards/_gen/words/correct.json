@@ -1,0 +1,204 @@
+{
+  "word": "correct",
+  "ipaUK": "kəˈrekt",
+  "ipaUS": "kəˈrekt",
+  "pos": "adj.",
+  "gloss": "正确的 · 改正",
+  "skin": {
+    "name": "俯身看图指点",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 corrigere（改正）← cor（心）",
+    "origin": "cor 心＋rig 直：把弯的扳直",
+    "sense": "把错的地方扳对"
+  },
+  "scene": {
+    "main": "桌边，女士俯身指着摊开的画册对孩子说话，画册上是风景图，孩子抬头听着，像在指出哪里画对了",
+    "sub": "把错的地方扳对",
+    "template": "correct",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "correct",
+      "p": "/kəˈrekt/",
+      "m": "正确的"
+    },
+    {
+      "pos": "v.",
+      "w": "correct",
+      "p": "/kəˈrekt/",
+      "m": "改正"
+    },
+    {
+      "pos": "n.",
+      "w": "correction",
+      "p": "/kəˈrekʃn/",
+      "m": "改正"
+    },
+    {
+      "pos": "adv.",
+      "w": "correctly",
+      "p": "/kəˈrektli/",
+      "m": "正确地"
+    },
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "对的"
+    },
+    {
+      "pos": "adj.",
+      "w": "accurate",
+      "p": "/ˈækjərət/",
+      "m": "准确的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the correct answer",
+      "meaning": "正确答案"
+    },
+    {
+      "pattern": "correct mistakes",
+      "meaning": "改错"
+    },
+    {
+      "pattern": "correctly spelled",
+      "meaning": "拼写正确"
+    },
+    {
+      "pattern": "politically correct",
+      "meaning": "政治正确"
+    },
+    {
+      "pattern": "correct information",
+      "meaning": "正确信息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Is this the {{w}} answer?",
+      "cn": "这是正确答案吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} my mistakes.",
+      "cn": "请改正我的错误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is not quite {{w}}.",
+      "cn": "那不太对。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Write it correctly.",
+      "cn": "把它写对。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "correct 与 right",
+      "text": "correct 较正式，right 口语常用。",
+      "wrong": "（提示）",
+      "right": "correct / right"
+    },
+    {
+      "tip": "改正用 correct",
+      "text": "correct a mistake 改错。",
+      "wrong": "correct a mistake（对）",
+      "right": "correct a mistake"
+    },
+    {
+      "tip": "正确地用 correctly",
+      "text": "correctly 副词，correct 形容词。",
+      "wrong": "Write it correct.",
+      "right": "Write it correctly."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "correct",
+        "正确的（正式）",
+        "the correct answer"
+      ],
+      [
+        "right",
+        "对的（口语）",
+        "the right answer"
+      ],
+      [
+        "accurate",
+        "准确的",
+        "accurate data"
+      ],
+      [
+        "wrong",
+        "错误的",
+        "a wrong answer"
+      ],
+      [
+        "correction",
+        "改正（名词）",
+        "make a correction"
+      ]
+    ],
+    "chant": "正确 correct，对的 right，准确 accurate，错误 wrong，改正 correction。"
+  },
+  "fills": [
+    {
+      "sentence": "Is this the ___ answer?",
+      "answer": "correct",
+      "hint": "正确的"
+    },
+    {
+      "sentence": "Please ___ my mistakes.",
+      "answer": "correct",
+      "hint": "改正"
+    },
+    {
+      "sentence": "Write it ___.",
+      "answer": "correctly",
+      "hint": "正确地"
+    },
+    {
+      "sentence": "That is a ___ answer.",
+      "answer": "wrong",
+      "hint": "错误的"
+    },
+    {
+      "sentence": "He made a ___.",
+      "answer": "correction",
+      "hint": "改正"
+    }
+  ],
+  "review": [
+    "复述俯身指着画册的画面",
+    "记 cor 心＋rig 直＝扳对",
+    "correct 与 right 语体区别",
+    "correctly 副词"
+  ],
+  "writeSample": "At a table a woman leans over an open picture book of landscapes, pointing and speaking to a child who looks up, as if showing what is right."
+}

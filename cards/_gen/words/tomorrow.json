@@ -1,0 +1,204 @@
+{
+  "word": "tomorrow",
+  "ipaUK": "təˈmɒrəʊ",
+  "ipaUS": "təˈmɑːroʊ",
+  "pos": "adv.",
+  "gloss": "明天 · 未来",
+  "skin": {
+    "name": "窗边望向远处",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 tō morgenne（在早晨）",
+    "origin": "to morn：朝着下一个早晨",
+    "sense": "还没到的那一天"
+  },
+  "scene": {
+    "main": "夜晚的窗边，一个人抱着膝盖坐在行李箱上，望着窗外的日落和远山，像在想着即将到来的一天",
+    "sub": "还没到的那一天",
+    "template": "tomorrow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "tomorrow",
+      "p": "/təˈmɒrəʊ/",
+      "m": "明天"
+    },
+    {
+      "pos": "adv.",
+      "w": "today",
+      "p": "/təˈdeɪ/",
+      "m": "今天"
+    },
+    {
+      "pos": "adv.",
+      "w": "yesterday",
+      "p": "/ˈjestədeɪ/",
+      "m": "昨天"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "早晨"
+    },
+    {
+      "pos": "n.",
+      "w": "future",
+      "p": "/ˈfjuːtʃə(r)/",
+      "m": "未来"
+    },
+    {
+      "pos": "adv.",
+      "w": "tonight",
+      "p": "/təˈnaɪt/",
+      "m": "今晚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tomorrow morning",
+      "meaning": "明天早上"
+    },
+    {
+      "pattern": "the day after tomorrow",
+      "meaning": "后天"
+    },
+    {
+      "pattern": "tomorrow afternoon",
+      "meaning": "明天下午"
+    },
+    {
+      "pattern": "see you tomorrow",
+      "meaning": "明天见"
+    },
+    {
+      "pattern": "by tomorrow",
+      "meaning": "到明天为止"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will leave {{w}}.",
+      "cn": "我明天走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "See you {{w}}!",
+      "cn": "明天见！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What will you do {{w}}?",
+      "cn": "你明天做什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The day after tomorrow is Friday.",
+      "cn": "后天是周五。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tomorrow 不加介词",
+      "text": "tomorrow 本身是副词，不加 on/at。",
+      "wrong": "on tomorrow",
+      "right": "tomorrow"
+    },
+    {
+      "tip": "后天固定说法",
+      "text": "the day after tomorrow。",
+      "wrong": "after tomorrow",
+      "right": "the day after tomorrow"
+    },
+    {
+      "tip": "tomorrow 可作名词",
+      "text": "tomorrow 作名词：tomorrow is Monday。",
+      "wrong": "（提示）",
+      "right": "tomorrow"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tomorrow",
+        "明天",
+        "see you tomorrow"
+      ],
+      [
+        "today",
+        "今天",
+        "today"
+      ],
+      [
+        "yesterday",
+        "昨天",
+        "yesterday"
+      ],
+      [
+        "tonight",
+        "今晚",
+        "tonight"
+      ],
+      [
+        "future",
+        "未来",
+        "in the future"
+      ]
+    ],
+    "chant": "明天 tomorrow，今天 today，昨天 yesterday，今晚 tonight，未来 future。"
+  },
+  "fills": [
+    {
+      "sentence": "I will leave ___.",
+      "answer": "tomorrow",
+      "hint": "明天"
+    },
+    {
+      "sentence": "___!",
+      "answer": "See you tomorrow",
+      "hint": "明天见"
+    },
+    {
+      "sentence": "What will you do ___?",
+      "answer": "tomorrow",
+      "hint": "明天"
+    },
+    {
+      "sentence": "The day after ___ is Friday.",
+      "answer": "tomorrow",
+      "hint": "后天"
+    },
+    {
+      "sentence": "I plan to study abroad in the ___.",
+      "answer": "future",
+      "hint": "未来"
+    }
+  ],
+  "review": [
+    "复述窗边望着远处的画面",
+    "记 to morn＝朝下一个早晨",
+    "tomorrow 不加介词",
+    "后天 the day after tomorrow"
+  ],
+  "writeSample": "At a window at dusk someone sits hugging their knees on a suitcase, gazing at the sunset and distant hills, as if thinking of the day to come."
+}

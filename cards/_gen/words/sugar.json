@@ -1,0 +1,204 @@
+{
+  "word": "sugar",
+  "ipaUK": "ˈʃʊɡə(r)",
+  "ipaUS": "ˈʃʊɡər",
+  "pos": "n.",
+  "gloss": "糖",
+  "skin": {
+    "name": "杯里的糖和勺子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "梵语 śarkarā 经波斯语、阿拉伯语传入",
+    "origin": "sugar 糖：甜味的东西",
+    "sense": "尝起来甜的那粒"
+  },
+  "scene": {
+    "main": "桌上一只带花纹的茶杯，杯里冒着热气，旁边的小碟上放着方糖，一把小勺搭在碟边",
+    "sub": "尝起来甜的那粒",
+    "template": "sugar",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sugar",
+      "p": "/ˈʃʊɡə(r)/",
+      "m": "糖"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    },
+    {
+      "pos": "n.",
+      "w": "candy",
+      "p": "/ˈkændi/",
+      "m": "糖果"
+    },
+    {
+      "pos": "n.",
+      "w": "honey",
+      "p": "/ˈhʌni/",
+      "m": "蜂蜜"
+    },
+    {
+      "pos": "adj.",
+      "w": "sugary",
+      "p": "/ˈʃʊɡəri/",
+      "m": "含糖的"
+    },
+    {
+      "pos": "n.",
+      "w": "sugar cane",
+      "p": "/ˈʃʊɡə keɪn/",
+      "m": "甘蔗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a spoon of sugar",
+      "meaning": "一勺糖"
+    },
+    {
+      "pattern": "sugar in tea",
+      "meaning": "茶里的糖"
+    },
+    {
+      "pattern": "brown sugar",
+      "meaning": "红糖"
+    },
+    {
+      "pattern": "sugar free",
+      "meaning": "无糖"
+    },
+    {
+      "pattern": "add sugar",
+      "meaning": "加糖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put two spoons of {{w}} in her tea.",
+      "cn": "她在茶里放了两勺糖。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Too much {{w}} is bad for you.",
+      "cn": "糖太多对身体不好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much {{w}} do you want?",
+      "cn": "你要多少糖？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cake is very sweet.",
+      "cn": "蛋糕很甜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "糖不可数",
+      "text": "a spoon of sugar 一勺糖，不加 a sugar。",
+      "wrong": "a sugar（一勺）",
+      "right": "a spoon of sugar"
+    },
+    {
+      "tip": "sugar 与 candy",
+      "text": "sugar 糖（调味），candy 糖果。",
+      "wrong": "eat sugar（糖果）",
+      "right": "eat candy"
+    },
+    {
+      "tip": "甜的形容词 sweet",
+      "text": "sweet 甜的，sugary 含糖的。",
+      "wrong": "a sugary taste（甜）",
+      "right": "a sweet taste"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sugar",
+        "糖",
+        "a spoon of sugar"
+      ],
+      [
+        "sweet",
+        "甜的",
+        "a sweet taste"
+      ],
+      [
+        "candy",
+        "糖果",
+        "a piece of candy"
+      ],
+      [
+        "honey",
+        "蜂蜜",
+        "a jar of honey"
+      ],
+      [
+        "salt",
+        "盐",
+        "a pinch of salt"
+      ]
+    ],
+    "chant": "糖 sugar，甜的 sweet，糖果 candy，蜂蜜 honey，盐 salt。"
+  },
+  "fills": [
+    {
+      "sentence": "She put two spoons of ___ in her tea.",
+      "answer": "sugar",
+      "hint": "糖"
+    },
+    {
+      "sentence": "Too much ___ is bad for you.",
+      "answer": "sugar",
+      "hint": "糖"
+    },
+    {
+      "sentence": "The cake is very ___.",
+      "answer": "sweet",
+      "hint": "甜的"
+    },
+    {
+      "sentence": "I bought a piece of ___.",
+      "answer": "candy",
+      "hint": "糖果"
+    },
+    {
+      "sentence": "Add a pinch of ___.",
+      "answer": "salt",
+      "hint": "盐"
+    }
+  ],
+  "review": [
+    "复述茶杯方糖的画面的",
+    "记 śarkarā＝甜的那粒",
+    "糖不可数 a spoon of sugar",
+    "sugar 与 candy 区别"
+  ],
+  "writeSample": "On a table sits a patterned teacup with steam rising, a few sugar cubes on a small saucer and a little spoon resting at its edge."
+}

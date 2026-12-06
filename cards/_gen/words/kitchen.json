@@ -1,0 +1,204 @@
+{
+  "word": "kitchen",
+  "ipaUK": "ˈkɪtʃɪn",
+  "ipaUS": "ˈkɪtʃɪn",
+  "pos": "n.",
+  "gloss": "厨房",
+  "skin": {
+    "name": "灶台前忙碌",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 coquina（厨房）← coquere（烹饪）",
+    "origin": "coqu 煮：做饭的地方",
+    "sense": "做饭的那间屋子"
+  },
+  "scene": {
+    "main": "厨房里，女士站在灶台前忙着做饭，台面上摆着蔬菜和锅，窗户外透进光，墙面贴着砖",
+    "sub": "做饭的那间屋子",
+    "template": "kitchen",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "kitchen",
+      "p": "/ˈkɪtʃɪn/",
+      "m": "厨房"
+    },
+    {
+      "pos": "v.",
+      "w": "cook",
+      "p": "/kʊk/",
+      "m": "做饭"
+    },
+    {
+      "pos": "n.",
+      "w": "chef",
+      "p": "/ʃef/",
+      "m": "厨师"
+    },
+    {
+      "pos": "n.",
+      "w": "oven",
+      "p": "/ˈʌvn/",
+      "m": "烤箱"
+    },
+    {
+      "pos": "n.",
+      "w": "fridge",
+      "p": "/frɪdʒ/",
+      "m": "冰箱"
+    },
+    {
+      "pos": "n.",
+      "w": "recipe",
+      "p": "/ˈresəpi/",
+      "m": "食谱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the kitchen",
+      "meaning": "在厨房"
+    },
+    {
+      "pattern": "kitchen table",
+      "meaning": "厨房餐桌"
+    },
+    {
+      "pattern": "kitchen sink",
+      "meaning": "厨房水槽"
+    },
+    {
+      "pattern": "cook in the kitchen",
+      "meaning": "在厨房做饭"
+    },
+    {
+      "pattern": "kitchenware",
+      "meaning": "厨房用具"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is cooking in the {{w}}.",
+      "cn": "她在厨房做饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is small but clean.",
+      "cn": "厨房小但干净。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is in the {{w}}.",
+      "cn": "他在厨房。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had breakfast at the kitchen table.",
+      "cn": "我们在厨房餐桌吃了早饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "在厨房 in the kitchen",
+      "text": "in the kitchen。",
+      "wrong": "in kitchen",
+      "right": "in the kitchen"
+    },
+    {
+      "tip": "厨师 cook 与 chef",
+      "text": "cook 普通厨师，chef 大厨。",
+      "wrong": "（提示）",
+      "right": "cook / chef"
+    },
+    {
+      "tip": "做饭 cook 与 make",
+      "text": "cook a meal，make dinner 均可。",
+      "wrong": "cook dinner（对）",
+      "right": "cook dinner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kitchen",
+        "厨房",
+        "in the kitchen"
+      ],
+      [
+        "cook",
+        "做饭（动词）",
+        "cook a meal"
+      ],
+      [
+        "chef",
+        "大厨",
+        "a famous chef"
+      ],
+      [
+        "oven",
+        "烤箱",
+        "bake in the oven"
+      ],
+      [
+        "fridge",
+        "冰箱",
+        "in the fridge"
+      ]
+    ],
+    "chant": "厨房 kitchen，做饭 cook，大厨 chef，烤箱 oven，冰箱 fridge。"
+  },
+  "fills": [
+    {
+      "sentence": "She is cooking in the ___.",
+      "answer": "kitchen",
+      "hint": "厨房"
+    },
+    {
+      "sentence": "The ___ is small but clean.",
+      "answer": "kitchen",
+      "hint": "厨房"
+    },
+    {
+      "sentence": "He is in the ___.",
+      "answer": "kitchen",
+      "hint": "厨房"
+    },
+    {
+      "sentence": "Bake it in the ___.",
+      "answer": "oven",
+      "hint": "烤箱"
+    },
+    {
+      "sentence": "Milk is in the ___.",
+      "answer": "fridge",
+      "hint": "冰箱"
+    }
+  ],
+  "review": [
+    "复述灶台前忙碌的画面",
+    "记 coqu 煮＝做饭的屋子",
+    "in the kitchen 加 the",
+    "cook 与 chef 区别"
+  ],
+  "writeSample": "In a kitchen a woman works at the stove preparing a meal, vegetables and pots on the counter, light coming through the window and tiled walls."
+}

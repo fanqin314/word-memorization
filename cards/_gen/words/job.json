@@ -1,0 +1,204 @@
+{
+  "word": "job",
+  "ipaUK": "dʒɒb",
+  "ipaUS": "dʒɑːb",
+  "pos": "n.",
+  "gloss": "工作 · 职位",
+  "skin": {
+    "name": "柜台前办事情",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "原指「一块工作」",
+    "origin": "job 一块活：一份要干的事",
+    "sense": "一份要干的活"
+  },
+  "scene": {
+    "main": "柜台前，女士站在这一侧，工作人员在电脑前接待她，旁边货架摆着商品，像是来办手续或应聘",
+    "sub": "一份要干的活",
+    "template": "job",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "job",
+      "p": "/dʒɒb/",
+      "m": "工作"
+    },
+    {
+      "pos": "n.",
+      "w": "work",
+      "p": "/wɜːk/",
+      "m": "工作（不可数/泛指）"
+    },
+    {
+      "pos": "n.",
+      "w": "career",
+      "p": "/kəˈrɪə(r)/",
+      "m": "职业"
+    },
+    {
+      "pos": "n.",
+      "w": "position",
+      "p": "/pəˈzɪʃn/",
+      "m": "职位"
+    },
+    {
+      "pos": "v.",
+      "w": "employ",
+      "p": "/ɪmˈplɔɪ/",
+      "m": "雇佣"
+    },
+    {
+      "pos": "n.",
+      "w": "employer",
+      "p": "/ɪmˈplɔɪə(r)/",
+      "m": "雇主"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a good job",
+      "meaning": "一份好工作"
+    },
+    {
+      "pattern": "look for a job",
+      "meaning": "找工作"
+    },
+    {
+      "pattern": "job interview",
+      "meaning": "工作面试"
+    },
+    {
+      "pattern": "part-time job",
+      "meaning": "兼职"
+    },
+    {
+      "pattern": "job application",
+      "meaning": "求职申请"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is looking for a {{w}}.",
+      "cn": "她在找工作。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He got a new {{w}}.",
+      "cn": "他找到了新工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How is your {{w}} going?",
+      "cn": "你工作怎么样？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a part-time job.",
+      "cn": "这是份兼职。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "job 可数 work 不可数",
+      "text": "一份工作 a job；泛指工作 work。",
+      "wrong": "a work（一份工作）",
+      "right": "a job"
+    },
+    {
+      "tip": "找工作 look for a job",
+      "text": "look for a job。",
+      "wrong": "search a job",
+      "right": "look for a job"
+    },
+    {
+      "tip": "工作时 at work",
+      "text": "在工作 at work。",
+      "wrong": "in work（上班）",
+      "right": "at work"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "job",
+        "工作（可数）",
+        "a good job"
+      ],
+      [
+        "work",
+        "工作（不可数）",
+        "a lot of work"
+      ],
+      [
+        "career",
+        "职业（长期）",
+        "a successful career"
+      ],
+      [
+        "position",
+        "职位",
+        "a senior position"
+      ],
+      [
+        "task",
+        "任务",
+        "a difficult task"
+      ]
+    ],
+    "chant": "工作 job（一份），work（泛指），职业 career，职位 position，任务 task。"
+  },
+  "fills": [
+    {
+      "sentence": "She is looking for a ___.",
+      "answer": "job",
+      "hint": "工作"
+    },
+    {
+      "sentence": "He got a new ___.",
+      "answer": "job",
+      "hint": "工作"
+    },
+    {
+      "sentence": "I have a lot of ___ to do.",
+      "answer": "work",
+      "hint": "工作"
+    },
+    {
+      "sentence": "He has a successful ___.",
+      "answer": "career",
+      "hint": "职业"
+    },
+    {
+      "sentence": "It is a part-time ___.",
+      "answer": "job",
+      "hint": "兼职"
+    }
+  ],
+  "review": [
+    "复述柜台前办事的画面",
+    "记 job 一块活＝一份工作",
+    "job 可数 work 不可数",
+    "look for a job"
+  ],
+  "writeSample": "At a counter a woman stands on one side while a clerk at a computer attends to her, shelves of goods beside them, as if handling a task or an application."
+}

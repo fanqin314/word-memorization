@@ -1,0 +1,204 @@
+{
+  "word": "husband",
+  "ipaUK": "ˈhʌzbənd",
+  "ipaUS": "ˈhʌzbənd",
+  "pos": "n.",
+  "gloss": "丈夫",
+  "skin": {
+    "name": "花拱下的一对",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 hūs（家）+ bōnda（户主）",
+    "origin": "hus 家＋band 绑：绑进这个家的人",
+    "sense": "婚后在家的那一方"
+  },
+  "scene": {
+    "main": "花拱下，穿西装的男士和新娘相拥，花拱由绿植和粉白花编成，阳光洒下来，气氛温馨",
+    "sub": "花拱下成家的那一方",
+    "template": "husband",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "husband",
+      "p": "/ˈhʌzbənd/",
+      "m": "丈夫"
+    },
+    {
+      "pos": "n.",
+      "w": "wife",
+      "p": "/waɪf/",
+      "m": "妻子"
+    },
+    {
+      "pos": "n.",
+      "w": "spouse",
+      "p": "/spaʊs/",
+      "m": "配偶"
+    },
+    {
+      "pos": "n.",
+      "w": "marriage",
+      "p": "/ˈmærɪdʒ/",
+      "m": "婚姻"
+    },
+    {
+      "pos": "v.",
+      "w": "marry",
+      "p": "/ˈmæri/",
+      "m": "结婚"
+    },
+    {
+      "pos": "n.",
+      "w": "bride",
+      "p": "/braɪd/",
+      "m": "新娘"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my husband",
+      "meaning": "我丈夫"
+    },
+    {
+      "pattern": "future husband",
+      "meaning": "未来的丈夫"
+    },
+    {
+      "pattern": "husband and wife",
+      "meaning": "夫妻"
+    },
+    {
+      "pattern": "ex-husband",
+      "meaning": "前夫"
+    },
+    {
+      "pattern": "a good husband",
+      "meaning": "好丈夫"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} is a doctor.",
+      "cn": "她丈夫是医生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} and wife work together.",
+      "cn": "夫妻一起工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this your {{w}}?",
+      "cn": "这是你丈夫吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They got married last year.",
+      "cn": "他们去年结婚了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "丈夫是 husband",
+      "text": "husband 丈夫，wife 妻子。",
+      "wrong": "a wife（指丈夫）",
+      "right": "a husband"
+    },
+    {
+      "tip": "spouse 通指配偶",
+      "text": "spouse 不分男女。",
+      "wrong": "（提示）",
+      "right": "spouse"
+    },
+    {
+      "tip": "结婚 marry",
+      "text": "marry sb 娶/嫁某人。",
+      "wrong": "marry with sb",
+      "right": "marry sb"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "husband",
+        "丈夫",
+        "my husband"
+      ],
+      [
+        "wife",
+        "妻子",
+        "my wife"
+      ],
+      [
+        "spouse",
+        "配偶",
+        "my spouse"
+      ],
+      [
+        "marriage",
+        "婚姻",
+        "a happy marriage"
+      ],
+      [
+        "bride",
+        "新娘",
+        "the bride"
+      ]
+    ],
+    "chant": "丈夫 husband，妻子 wife，配偶 spouse，婚姻 marriage，新娘 bride。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ is a doctor.",
+      "answer": "husband",
+      "hint": "丈夫"
+    },
+    {
+      "sentence": "Is this your ___?",
+      "answer": "husband",
+      "hint": "丈夫"
+    },
+    {
+      "sentence": "My ___ is a teacher.",
+      "answer": "wife",
+      "hint": "妻子"
+    },
+    {
+      "sentence": "They got ___ last year.",
+      "answer": "married",
+      "hint": "结婚"
+    },
+    {
+      "sentence": "The ___ wore a white dress.",
+      "answer": "bride",
+      "hint": "新娘"
+    }
+  ],
+  "review": [
+    "复述花拱下相拥的画面",
+    "记 hus 家＋band 绑＝成家那方",
+    "husband 与 wife 区别",
+    "marry sb 不加 with"
+  ],
+  "writeSample": "Under an arch of greenery and pink-white flowers a man in a suit holds his bride close, sunlight falling on them and the mood warm."
+}

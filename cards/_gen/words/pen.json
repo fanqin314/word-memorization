@@ -1,0 +1,204 @@
+{
+  "word": "pen",
+  "ipaUK": "pen",
+  "ipaUS": "pen",
+  "pos": "n.",
+  "gloss": "钢笔 · 笔",
+  "skin": {
+    "name": "桌上画植物拓印",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "拉丁 penna（羽毛）",
+    "origin": "penna 羽毛：早期用羽毛蘸墨写字",
+    "sense": "用来写字的那支"
+  },
+  "scene": {
+    "main": "桌面上，一只手拿着笔在一张纸上画植物拓印，纸上有蓝色花叶图案，旁边摆着颜料碟和杯子",
+    "sub": "用来写字的那支",
+    "template": "pen",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pen",
+      "p": "/pen/",
+      "m": "钢笔"
+    },
+    {
+      "pos": "n.",
+      "w": "pencil",
+      "p": "/ˈpensl/",
+      "m": "铅笔"
+    },
+    {
+      "pos": "n.",
+      "w": "ballpoint",
+      "p": "/ˈbɔːlpɔɪnt/",
+      "m": "圆珠笔"
+    },
+    {
+      "pos": "n.",
+      "w": "ink",
+      "p": "/ɪŋk/",
+      "m": "墨水"
+    },
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    },
+    {
+      "pos": "n.",
+      "w": "notebook",
+      "p": "/ˈnəʊtbʊk/",
+      "m": "笔记本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "write with a pen",
+      "meaning": "用钢笔写"
+    },
+    {
+      "pattern": "pen friend",
+      "meaning": "笔友"
+    },
+    {
+      "pattern": "ballpoint pen",
+      "meaning": "圆珠笔"
+    },
+    {
+      "pattern": "pen name",
+      "meaning": "笔名"
+    },
+    {
+      "pattern": "put pen to paper",
+      "meaning": "动笔"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She drew a flower with a {{w}}.",
+      "cn": "她用笔画了朵花。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I write with a {{w}}.",
+      "cn": "我用钢笔写字。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I borrow your {{w}}?",
+      "cn": "能借你的笔吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a pen friend abroad.",
+      "cn": "他有个国外的笔友。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pen 与 pencil",
+      "text": "pen 钢笔（墨水），pencil 铅笔。",
+      "wrong": "a pencil（钢笔）",
+      "right": "a pen"
+    },
+    {
+      "tip": "用笔写 with a pen",
+      "text": "write with a pen，with 表工具。",
+      "wrong": "write in a pen",
+      "right": "write with a pen"
+    },
+    {
+      "tip": "笔友 pen friend",
+      "text": "pen friend 或 pen pal。",
+      "wrong": "（提示）",
+      "right": "pen friend / pen pal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pen",
+        "钢笔",
+        "write with a pen"
+      ],
+      [
+        "pencil",
+        "铅笔",
+        "a sharp pencil"
+      ],
+      [
+        "ink",
+        "墨水",
+        "blue ink"
+      ],
+      [
+        "ballpoint",
+        "圆珠笔",
+        "a ballpoint pen"
+      ],
+      [
+        "notebook",
+        "笔记本",
+        "a new notebook"
+      ]
+    ],
+    "chant": "钢笔 pen，铅笔 pencil，墨水 ink，圆珠笔 ballpoint，笔记本 notebook。"
+  },
+  "fills": [
+    {
+      "sentence": "She drew a flower with a ___.",
+      "answer": "pen",
+      "hint": "笔"
+    },
+    {
+      "sentence": "I write with a ___.",
+      "answer": "pen",
+      "hint": "钢笔"
+    },
+    {
+      "sentence": "Can I borrow your ___?",
+      "answer": "pen",
+      "hint": "笔"
+    },
+    {
+      "sentence": "He writes with a ___.",
+      "answer": "pencil",
+      "hint": "铅笔"
+    },
+    {
+      "sentence": "The ink is blue ___.",
+      "answer": "ink",
+      "hint": "墨水"
+    }
+  ],
+  "review": [
+    "复述桌上画植物拓印的画面",
+    "记 penna 羽毛＝写字那支",
+    "pen 与 pencil 区别",
+    "write with a pen"
+  ],
+  "writeSample": "On a tabletop a hand holds a pen drawing a botanical print on paper, a blue flower and leaves on the sheet, with a paint dish and a cup nearby."
+}

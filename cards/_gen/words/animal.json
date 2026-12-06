@@ -1,0 +1,204 @@
+{
+  "word": "animal",
+  "ipaUK": "ˈænɪml",
+  "ipaUS": "ˈænɪml",
+  "pos": "n.",
+  "gloss": "动物",
+  "skin": {
+    "name": "草地上吃草的羊和兔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 anima（生命、气息）",
+    "origin": "anim 生命：有气息会动的东西",
+    "sense": "有生命会动的生物"
+  },
+  "scene": {
+    "main": "开阔的草地上，一只白绵羊低头吃草，旁边一只棕兔子竖着耳朵，远处是山和蓝天，阳光明亮",
+    "sub": "有生命会动的生物",
+    "template": "animal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "animal",
+      "p": "/ˈænɪml/",
+      "m": "动物"
+    },
+    {
+      "pos": "adj.",
+      "w": "animal",
+      "p": "/ˈænɪml/",
+      "m": "动物的"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    },
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    },
+    {
+      "pos": "n.",
+      "w": "wildlife",
+      "p": "/ˈwaɪldlaɪf/",
+      "m": "野生动物"
+    },
+    {
+      "pos": "v.",
+      "w": "animate",
+      "p": "/ˈænɪmeɪt/",
+      "m": "使有生气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wild animal",
+      "meaning": "野生动物"
+    },
+    {
+      "pattern": "animal rights",
+      "meaning": "动物权利"
+    },
+    {
+      "pattern": "farm animal",
+      "meaning": "家畜"
+    },
+    {
+      "pattern": "animal kingdom",
+      "meaning": "动物王国"
+    },
+    {
+      "pattern": "pet animal",
+      "meaning": "宠物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A sheep is a farm {{w}}.",
+      "cn": "羊是家畜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I love {{w}}s.",
+      "cn": "我喜欢动物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do you like best?",
+      "cn": "你最喜欢哪种动物？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Wild animals live in the forest.",
+      "cn": "野生动物住在森林里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "animal 泛指动物",
+      "text": "animal 可数，an animal / animals。",
+      "wrong": "a animal",
+      "right": "an animal"
+    },
+    {
+      "tip": "动物与植物",
+      "text": "animal 动物，plant 植物。",
+      "wrong": "a animal（指植物）",
+      "right": "a plant"
+    },
+    {
+      "tip": "anim 词根",
+      "text": "animal / animate / alive 同源表生命。",
+      "wrong": "（提示）",
+      "right": "animal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "animal",
+        "动物",
+        "a wild animal"
+      ],
+      [
+        "plant",
+        "植物",
+        "a green plant"
+      ],
+      [
+        "wildlife",
+        "野生动物",
+        "protect wildlife"
+      ],
+      [
+        "human",
+        "人类",
+        "human beings"
+      ],
+      [
+        "insect",
+        "昆虫",
+        "a small insect"
+      ]
+    ],
+    "chant": "动物 animal，植物 plant，野生动物 wildlife，人类 human，昆虫 insect。"
+  },
+  "fills": [
+    {
+      "sentence": "A sheep is a farm ___.",
+      "answer": "animal",
+      "hint": "动物"
+    },
+    {
+      "sentence": "I love ___.",
+      "answer": "animals",
+      "hint": "动物"
+    },
+    {
+      "sentence": "It is ___ animal.",
+      "answer": "an",
+      "hint": "一只动物"
+    },
+    {
+      "sentence": "Which ___ do you like best?",
+      "answer": "animal",
+      "hint": "动物"
+    },
+    {
+      "sentence": "We must protect ___.",
+      "answer": "wildlife",
+      "hint": "野生动物"
+    }
+  ],
+  "review": [
+    "复述羊和兔吃草的画面",
+    "记 anim 生命＝会动的生物",
+    "a animal 要改 an animal",
+    "animal 与 plant 区别"
+  ],
+  "writeSample": "On open grassland a white sheep grazes with a brown rabbit beside it, ears up, mountains and a bright blue sky in the distance."
+}

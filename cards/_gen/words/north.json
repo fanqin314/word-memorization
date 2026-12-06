@@ -1,0 +1,204 @@
+{
+  "word": "north",
+  "ipaUK": "nɔːθ",
+  "ipaUS": "nɔːrθ",
+  "pos": "n.",
+  "gloss": "北 · 北方",
+  "skin": {
+    "name": "地球仪上的北",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 norð（北）",
+    "origin": "norð 北：太阳较少照到的一方",
+    "sense": "地图上朝上的那一方"
+  },
+  "scene": {
+    "main": "桌上立着一个地球仪，蓝色的大海和陆地清楚可见，地球仪被灯光照亮，能看见上面的方向",
+    "sub": "地图上朝上的那一方",
+    "template": "north",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北方"
+    },
+    {
+      "pos": "adj.",
+      "w": "northern",
+      "p": "/ˈnɔːðən/",
+      "m": "北方的"
+    },
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南方"
+    },
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东方"
+    },
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西方"
+    },
+    {
+      "pos": "n.",
+      "w": "north pole",
+      "p": "/ˌnɔːθ ˈpəʊl/",
+      "m": "北极"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the north",
+      "meaning": "在北方"
+    },
+    {
+      "pattern": "to the north of",
+      "meaning": "在……以北"
+    },
+    {
+      "pattern": "north wind",
+      "meaning": "北风"
+    },
+    {
+      "pattern": "the North Pole",
+      "meaning": "北极"
+    },
+    {
+      "pattern": "north and south",
+      "meaning": "南北"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is cold in the {{w}}.",
+      "cn": "北方很冷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The city lies to the {{w}} of the river.",
+      "cn": "城市在河的北边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which way is {{w}}?",
+      "cn": "哪边是北？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They travelled to the North Pole.",
+      "cn": "他们去了北极。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "方位前加 the",
+      "text": "in the north。",
+      "wrong": "in north",
+      "right": "in the north"
+    },
+    {
+      "tip": "northern 是形容词",
+      "text": "北方的 northern。",
+      "wrong": "north part（少用）",
+      "right": "northern part"
+    },
+    {
+      "tip": "北极 the North Pole",
+      "text": "专有名词加 the 且大写。",
+      "wrong": "north pole（泛指少）",
+      "right": "the North Pole"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "north",
+        "北方",
+        "in the north"
+      ],
+      [
+        "northern",
+        "北方的",
+        "northern city"
+      ],
+      [
+        "south",
+        "南方",
+        "in the south"
+      ],
+      [
+        "east",
+        "东方",
+        "in the east"
+      ],
+      [
+        "west",
+        "西方",
+        "in the west"
+      ]
+    ],
+    "chant": "北 north，南 south，东 east，西 west，北方的 northern。"
+  },
+  "fills": [
+    {
+      "sentence": "It is cold in the ___.",
+      "answer": "north",
+      "hint": "北方"
+    },
+    {
+      "sentence": "Which way is ___?",
+      "answer": "north",
+      "hint": "北"
+    },
+    {
+      "sentence": "The city lies to the ___ of the river.",
+      "answer": "north",
+      "hint": "以北"
+    },
+    {
+      "sentence": "It is a ___ city.",
+      "answer": "northern",
+      "hint": "北方的"
+    },
+    {
+      "sentence": "They went to the ___ Pole.",
+      "answer": "North",
+      "hint": "北极"
+    }
+  ],
+  "review": [
+    "复述地球仪的画面",
+    "记 norð＝朝上那方",
+    "in the north 加 the",
+    "northern 形容词"
+  ],
+  "writeSample": "On a table stands a globe showing blue oceans and land masses, lit by a lamp, with the directions clearly visible on it."
+}

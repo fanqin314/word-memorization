@@ -1,0 +1,204 @@
+{
+  "word": "supermarket",
+  "ipaUK": "ˈsuːpəmɑːkɪt",
+  "ipaUS": "ˈsuːpərmɑːrkɪt",
+  "pos": "n.",
+  "gloss": "超市",
+  "skin": {
+    "name": "推推车选购",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "super（超级）+ market（市场）",
+    "origin": "super 超＋market 市场：大的自选市场",
+    "sense": "大而能自己挑的市场"
+  },
+  "scene": {
+    "main": "超市货架间，一位女士推着购物车挑选商品，货架上摆满商品，另一位顾客在拿东西，灯光明亮",
+    "sub": "大而能自己挑的市场",
+    "template": "supermarket",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "supermarket",
+      "p": "/ˈsuːpəmɑːkɪt/",
+      "m": "超市"
+    },
+    {
+      "pos": "n.",
+      "w": "market",
+      "p": "/ˈmɑːkɪt/",
+      "m": "市场"
+    },
+    {
+      "pos": "n.",
+      "w": "store",
+      "p": "/stɔː(r)/",
+      "m": "商店"
+    },
+    {
+      "pos": "n.",
+      "w": "trolley",
+      "p": "/ˈtrɒli/",
+      "m": "购物车"
+    },
+    {
+      "pos": "n.",
+      "w": "aisle",
+      "p": "/aɪl/",
+      "m": "货架通道"
+    },
+    {
+      "pos": "n.",
+      "w": "checkout",
+      "p": "/ˈtʃekaʊt/",
+      "m": "收银台"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the supermarket",
+      "meaning": "去超市"
+    },
+    {
+      "pattern": "supermarket shelf",
+      "meaning": "超市货架"
+    },
+    {
+      "pattern": "shopping trolley",
+      "meaning": "购物车"
+    },
+    {
+      "pattern": "at the checkout",
+      "meaning": "在收银台"
+    },
+    {
+      "pattern": "supermarket chain",
+      "meaning": "连锁超市"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She pushed a trolley in the {{w}}.",
+      "cn": "她在超市推购物车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I buy food at the {{w}}.",
+      "cn": "我在超市买食物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is the milk in the {{w}}?",
+      "cn": "超市里牛奶在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The supermarket is open late.",
+      "cn": "超市开到很晚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "超市是 supermarket",
+      "text": "super market 分写少见，通常合写。",
+      "wrong": "super market（少用）",
+      "right": "supermarket"
+    },
+    {
+      "tip": "去超市 go to the supermarket",
+      "text": "加 the。",
+      "wrong": "go to supermarket",
+      "right": "go to the supermarket"
+    },
+    {
+      "tip": "购物车 trolley 英 cart 美",
+      "text": "英式 trolley，美式 cart。",
+      "wrong": "（提示）",
+      "right": "trolley / cart"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "supermarket",
+        "超市",
+        "go to the supermarket"
+      ],
+      [
+        "market",
+        "市场",
+        "a farmers market"
+      ],
+      [
+        "store",
+        "商店",
+        "a small store"
+      ],
+      [
+        "trolley",
+        "购物车（英）",
+        "push a trolley"
+      ],
+      [
+        "checkout",
+        "收银台",
+        "at the checkout"
+      ]
+    ],
+    "chant": "超市 supermarket，市场 market，商店 store，购物车 trolley，收银台 checkout。"
+  },
+  "fills": [
+    {
+      "sentence": "She pushed a trolley in the ___.",
+      "answer": "supermarket",
+      "hint": "超市"
+    },
+    {
+      "sentence": "I buy food at the ___.",
+      "answer": "supermarket",
+      "hint": "超市"
+    },
+    {
+      "sentence": "Where is the milk in the ___?",
+      "answer": "supermarket",
+      "hint": "超市"
+    },
+    {
+      "sentence": "He paid at the ___.",
+      "answer": "checkout",
+      "hint": "收银台"
+    },
+    {
+      "sentence": "They sell fruit at the ___.",
+      "answer": "market",
+      "hint": "市场"
+    }
+  ],
+  "review": [
+    "复述超市推车选购的画面",
+    "记 super 超＋market 市场",
+    "go to the supermarket",
+    "trolley 英 cart 美"
+  ],
+  "writeSample": "Between supermarket shelves a woman pushes a shopping trolley picking goods, another shopper reaching for an item, the shelves stocked and the lights bright."
+}
