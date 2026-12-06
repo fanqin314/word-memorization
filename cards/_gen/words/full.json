@@ -1,0 +1,207 @@
+{
+  "word": "full",
+  "ipaUK": "fʊl",
+  "ipaUS": "fʊl",
+  "pos": "adj.",
+  "gloss": "满的 · 充分的",
+  "skin": {
+    "name": "装满苹果的篮子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "full（满）",
+    "origin": "古英语 full 指\"装满的\"",
+    "sense": "容器里没有空位"
+  },
+  "scene": {
+    "main": "一只编织篮里堆满了红彤彤的苹果，苹果高出篮沿，地上还滚着一个，篮子看着沉甸甸",
+    "sub": "装到不能再装",
+    "template": "full",
+    "labels": [
+      "basket",
+      "apples"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "full",
+      "p": "/fʊl/",
+      "m": "满的"
+    },
+    {
+      "pos": "n.",
+      "w": "fullness",
+      "p": "/ˈfʊlnəs/",
+      "m": "满"
+    },
+    {
+      "pos": "v.",
+      "w": "fill",
+      "p": "/fɪl/",
+      "m": "装满"
+    },
+    {
+      "pos": "adv.",
+      "w": "fully",
+      "p": "/ˈfʊli/",
+      "m": "充分地"
+    },
+    {
+      "pos": "n.",
+      "w": "plateful",
+      "p": "/ˈpleɪtfʊl/",
+      "m": "一盘的量"
+    },
+    {
+      "pos": "adj.",
+      "w": "annual",
+      "p": "/ˈænjuəl/",
+      "m": "每年的（形近）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be full of",
+      "meaning": "充满"
+    },
+    {
+      "pattern": "a full basket",
+      "meaning": "满篮子"
+    },
+    {
+      "pattern": "full time",
+      "meaning": "全职"
+    },
+    {
+      "pattern": "at full speed",
+      "meaning": "全速"
+    },
+    {
+      "pattern": "a full moon",
+      "meaning": "满月"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The basket is {{w}} of apples.",
+      "cn": "篮子里装满了苹果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am {{w}} after the meal.",
+      "cn": "饭后我很饱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The room was {{w}} of people.",
+      "cn": "房间里挤满了人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spoke with {{w}} confidence.",
+      "cn": "他说话充满自信。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be full of 是固定搭配",
+      "text": "be full of＝装满，不能说 full with。",
+      "wrong": "full with apples",
+      "right": "full of apples"
+    },
+    {
+      "tip": "吃饱也用 full",
+      "text": "I am full 指吃饱了。",
+      "wrong": "I am full 指篮子满",
+      "right": "I am full 指我饱了"
+    },
+    {
+      "tip": "full 与 fill",
+      "text": "full 是形容词，fill 是动词。",
+      "wrong": "fill of water",
+      "right": "full of water"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "full",
+        "满的",
+        "a full basket"
+      ],
+      [
+        "empty",
+        "空的",
+        "an empty box"
+      ],
+      [
+        "filled",
+        "被装满的",
+        "a filled glass"
+      ],
+      [
+        "packed",
+        "塞满的",
+        "a packed room"
+      ],
+      [
+        "stuffed",
+        "塞饱的",
+        "a stuffed turkey"
+      ]
+    ],
+    "chant": "满 full，空 empty，装满的 filled，塞满 packed，塞饱 stuffed。"
+  },
+  "fills": [
+    {
+      "sentence": "The basket is ___ of apples.",
+      "answer": "full",
+      "hint": "满的"
+    },
+    {
+      "sentence": "I am ___, thank you.",
+      "answer": "full",
+      "hint": "饱的"
+    },
+    {
+      "sentence": "Please ___ the glass with water.",
+      "answer": "fill",
+      "hint": "装满"
+    },
+    {
+      "sentence": "The room was ___ of people.",
+      "answer": "full",
+      "hint": "充满"
+    },
+    {
+      "sentence": "He answered ___ confidently.",
+      "answer": "fully",
+      "hint": "充分地"
+    }
+  ],
+  "review": [
+    "复述篮子装满红苹果的画面",
+    "记没有空位的本义",
+    "分清 full / empty / fill",
+    "记住 be full of"
+  ],
+  "writeSample": "A woven basket is heaped with red apples, piled above the rim, one more fruit rolling on the ground beside it."
+}

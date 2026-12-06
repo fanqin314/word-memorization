@@ -1,0 +1,207 @@
+{
+  "word": "enjoy",
+  "ipaUK": "ɪnˈdʒɔɪ",
+  "ipaUS": "ɪnˈdʒɔɪ",
+  "pos": "v.",
+  "gloss": "享受 · 喜爱",
+  "skin": {
+    "name": "躺吊床看湖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "en-（使）+ joy（快乐）",
+    "origin": "en 使＋joy 喜悦",
+    "sense": "让自己处在快乐中"
+  },
+  "scene": {
+    "main": "一个人躺在两棵树之间的吊床上，双脚翘起，望着远处的湖和山，旁边有绿植，十分惬意",
+    "sub": "让自己好好快乐一下",
+    "template": "enjoy",
+    "labels": [
+      "hammock",
+      "lake"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "enjoy",
+      "p": "/ɪnˈdʒɔɪ/",
+      "m": "享受"
+    },
+    {
+      "pos": "n.",
+      "w": "joy",
+      "p": "/dʒɔɪ/",
+      "m": "快乐"
+    },
+    {
+      "pos": "adj.",
+      "w": "enjoyable",
+      "p": "/ɪnˈdʒɔɪəbl/",
+      "m": "令人愉快的"
+    },
+    {
+      "pos": "n.",
+      "w": "enjoyment",
+      "p": "/ɪnˈdʒɔɪmənt/",
+      "m": "享受"
+    },
+    {
+      "pos": "v.",
+      "w": "rejoice",
+      "p": "/rɪˈdʒɔɪs/",
+      "m": "欢喜"
+    },
+    {
+      "pos": "adj.",
+      "w": "joyful",
+      "p": "/ˈdʒɔɪfl/",
+      "m": "快乐的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enjoy oneself",
+      "meaning": "玩得开心"
+    },
+    {
+      "pattern": "enjoy doing",
+      "meaning": "喜欢做"
+    },
+    {
+      "pattern": "enjoy the view",
+      "meaning": "欣赏风景"
+    },
+    {
+      "pattern": "enjoy life",
+      "meaning": "享受生活"
+    },
+    {
+      "pattern": "Enjoy your meal",
+      "meaning": "用餐愉快"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They are {{w}}ing the sunshine.",
+      "cn": "他们在享受阳光。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} reading in my free time.",
+      "cn": "我喜欢空闲时读书。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} your meal!",
+      "cn": "用餐愉快！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}ed ourselves at the beach.",
+      "cn": "我们在海滩玩得很开心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "enjoy 后接动名词",
+      "text": "enjoy doing，不接 to do。",
+      "wrong": "enjoy to read",
+      "right": "enjoy reading"
+    },
+    {
+      "tip": "enjoy oneself 是玩得开心",
+      "text": "enjoy oneself＝have a good time。",
+      "wrong": "enjoy myself 表享受我自己",
+      "right": "enjoy myself 表玩得开心"
+    },
+    {
+      "tip": "enjoy 一般不接 that 从句",
+      "text": "enjoy 后接名词或动名词。",
+      "wrong": "enjoy that you are here",
+      "right": "enjoy being here"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enjoy",
+        "享受（动词）",
+        "enjoy the view"
+      ],
+      [
+        "like",
+        "喜欢",
+        "like reading"
+      ],
+      [
+        "love",
+        "爱",
+        "love music"
+      ],
+      [
+        "appreciate",
+        "欣赏",
+        "appreciate art"
+      ],
+      [
+        "delight",
+        "使高兴",
+        "delight in"
+      ]
+    ],
+    "chant": "享受 enjoy，喜欢 like，爱 love，欣赏 appreciate，使高兴 delight。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ reading in my free time.",
+      "answer": "enjoy",
+      "hint": "喜欢"
+    },
+    {
+      "sentence": "They are ___ing the sunshine.",
+      "answer": "enjoying",
+      "hint": "享受"
+    },
+    {
+      "sentence": "___ your meal!",
+      "answer": "Enjoy",
+      "hint": "享受"
+    },
+    {
+      "sentence": "We ___ed ourselves at the beach.",
+      "answer": "enjoyed",
+      "hint": "玩得"
+    },
+    {
+      "sentence": "She is a ___ful child.",
+      "answer": "joy",
+      "hint": "快乐的"
+    }
+  ],
+  "review": [
+    "复述躺吊床看湖的惬意画面",
+    "记使快乐的本义",
+    "分清 enjoy / like / appreciate",
+    "记住 enjoy doing"
+  ],
+  "writeSample": "A person lies in a hammock strung between two trees, feet raised, looking out over a lake and hills with plants nearby."
+}

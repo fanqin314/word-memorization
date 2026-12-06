@@ -1,0 +1,207 @@
+{
+  "word": "married",
+  "ipaUK": "ˈmærid",
+  "ipaUS": "ˈmærid",
+  "pos": "adj.",
+  "gloss": "已婚的",
+  "skin": {
+    "name": "沙发上相拥的一对",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "marry（结婚）+ -ed",
+    "origin": "已经结了婚的状态",
+    "sense": "两人正式成为夫妻"
+  },
+  "scene": {
+    "main": "客厅沙发上一对夫妻相拥而坐，一人拿着相框看，旁边有靠垫和小桌，气氛温馨",
+    "sub": "已经结为夫妻、坐在一起",
+    "template": "married",
+    "labels": [
+      "sofa",
+      "photo"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "marry",
+      "p": "/ˈmæri/",
+      "m": "结婚"
+    },
+    {
+      "pos": "adj.",
+      "w": "married",
+      "p": "/ˈmærid/",
+      "m": "已婚的"
+    },
+    {
+      "pos": "n.",
+      "w": "marriage",
+      "p": "/ˈmærɪdʒ/",
+      "m": "婚姻"
+    },
+    {
+      "pos": "v.",
+      "w": "remarry",
+      "p": "/ˌriːˈmæri/",
+      "m": "再婚"
+    },
+    {
+      "pos": "adj.",
+      "w": "unmarried",
+      "p": "/ʌnˈmærid/",
+      "m": "未婚的"
+    },
+    {
+      "pos": "n.",
+      "w": "wedding",
+      "p": "/ˈwedɪŋ/",
+      "m": "婚礼"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be married to",
+      "meaning": "与…结婚"
+    },
+    {
+      "pattern": "get married",
+      "meaning": "结婚"
+    },
+    {
+      "pattern": "married couple",
+      "meaning": "已婚夫妇"
+    },
+    {
+      "pattern": "married life",
+      "meaning": "婚后生活"
+    },
+    {
+      "pattern": "newly married",
+      "meaning": "新婚的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They are {{w}} for ten years.",
+      "cn": "他们结婚十年了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is {{w}} to a doctor.",
+      "cn": "她嫁给了一位医生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "When did you get {{w}}?",
+      "cn": "你什么时候结婚的？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} couple is happy.",
+      "cn": "这对夫妇很幸福。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be married to 与 marry",
+      "text": "marry sb. 是动词，be married to sb. 是状态。",
+      "wrong": "She is married with a doctor.",
+      "right": "She is married to a doctor."
+    },
+    {
+      "tip": "marry 不接 with",
+      "text": "\"与某人结婚\"是 marry sb.，不是 marry with sb.。",
+      "wrong": "marry with him",
+      "right": "marry him"
+    },
+    {
+      "tip": "get married 是动作",
+      "text": "get married 表结婚的动作，be married 表状态。",
+      "wrong": "get married for ten years",
+      "right": "be married for ten years"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "married",
+        "已婚的（状态）",
+        "be married"
+      ],
+      [
+        "single",
+        "单身的",
+        "stay single"
+      ],
+      [
+        "divorced",
+        "离婚的",
+        "be divorced"
+      ],
+      [
+        "engaged",
+        "订婚的",
+        "get engaged"
+      ],
+      [
+        "wedding",
+        "婚礼",
+        "a wedding"
+      ]
+    ],
+    "chant": "已婚 married，单身 single，离婚 divorced，订婚 engaged，婚礼 wedding。"
+  },
+  "fills": [
+    {
+      "sentence": "They got ___ last year.",
+      "answer": "married",
+      "hint": "结婚"
+    },
+    {
+      "sentence": "She is ___ to a teacher.",
+      "answer": "married",
+      "hint": "已婚"
+    },
+    {
+      "sentence": "Their ___ is happy.",
+      "answer": "marriage",
+      "hint": "婚姻"
+    },
+    {
+      "sentence": "He is still ___.",
+      "answer": "single",
+      "hint": "单身"
+    },
+    {
+      "sentence": "We went to the ___.",
+      "answer": "wedding",
+      "hint": "婚礼"
+    }
+  ],
+  "review": [
+    "复述沙发上相拥夫妻的画面",
+    "记已结婚状态的本义",
+    "分清 married / single / divorced",
+    "记住 be married to"
+  ],
+  "writeSample": "On a living-room sofa a married couple sits close together, one holding a framed photo, cushions and a small table nearby."
+}

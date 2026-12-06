@@ -1,0 +1,207 @@
+{
+  "word": "take",
+  "ipaUK": "teɪk",
+  "ipaUS": "teɪk",
+  "pos": "v.",
+  "gloss": "拿 · 带走 · 花费",
+  "skin": {
+    "name": "拎包出门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "take（拿）",
+    "origin": "古英语 tacan 指\"拿取\"",
+    "sense": "用手拿着离开原处"
+  },
+  "scene": {
+    "main": "门口一位女士一手拎着包一手提着瓶子，正抬脚跨出门槛，门半开着，外面阳光明亮",
+    "sub": "拿着东西离开这里",
+    "template": "take",
+    "labels": [
+      "door",
+      "bag"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "take",
+      "p": "/teɪk/",
+      "m": "拿"
+    },
+    {
+      "pos": "n.",
+      "w": "taker",
+      "p": "/ˈteɪkə(r)/",
+      "m": "接受者"
+    },
+    {
+      "pos": "v.",
+      "w": "retake",
+      "p": "/ˌriːˈteɪk/",
+      "m": "重拿"
+    },
+    {
+      "pos": "n.",
+      "w": "takeaway",
+      "p": "/ˈteɪkəweɪ/",
+      "m": "外卖"
+    },
+    {
+      "pos": "v.",
+      "w": "undertake",
+      "p": "/ˌʌndəˈteɪk/",
+      "m": "承担"
+    },
+    {
+      "pos": "n.",
+      "w": "mistake",
+      "p": "/mɪˈsteɪk/",
+      "m": "错误"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a bus",
+      "meaning": "坐公交"
+    },
+    {
+      "pattern": "take a photo",
+      "meaning": "拍照"
+    },
+    {
+      "pattern": "take your time",
+      "meaning": "慢慢来"
+    },
+    {
+      "pattern": "take off",
+      "meaning": "起飞／脱下"
+    },
+    {
+      "pattern": "take care",
+      "meaning": "保重"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She will {{w}} her bag with her.",
+      "cn": "她会带上包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It {{w}}s two hours to get there.",
+      "cn": "到那儿要花两小时。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} care of yourself.",
+      "cn": "照顾好自己。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s the bus to work.",
+      "cn": "他坐公交上班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take 表花费时间",
+      "text": "It takes + 时间 + to do。",
+      "wrong": "It takes me two hours to do",
+      "right": "It takes two hours"
+    },
+    {
+      "tip": "take 过去式 took",
+      "text": "take-took-taken。",
+      "wrong": "taked 拼写错",
+      "right": "took"
+    },
+    {
+      "tip": "take off 多义",
+      "text": "take off 既指起飞也指脱衣服。",
+      "wrong": "take off a plane 起飞",
+      "right": "The plane takes off"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "take",
+        "拿走／花费",
+        "take a bus"
+      ],
+      [
+        "bring",
+        "带来",
+        "bring a book"
+      ],
+      [
+        "carry",
+        "搬运",
+        "carry a bag"
+      ],
+      [
+        "get",
+        "得到",
+        "get a gift"
+      ],
+      [
+        "spend",
+        "花费（时间钱）",
+        "spend two hours"
+      ]
+    ],
+    "chant": "带走 take，带来 bring，搬运 carry，得到 get，花费 spend。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s her bag with her.",
+      "answer": "takes",
+      "hint": "拿"
+    },
+    {
+      "sentence": "It ___s two hours.",
+      "answer": "takes",
+      "hint": "花费"
+    },
+    {
+      "sentence": "___ care of yourself.",
+      "answer": "Take",
+      "hint": "保重"
+    },
+    {
+      "sentence": "He ___ the bus to work.",
+      "answer": "takes",
+      "hint": "坐"
+    },
+    {
+      "sentence": "Please ___ a photo.",
+      "answer": "take",
+      "hint": "拍"
+    }
+  ],
+  "review": [
+    "复述女士拎包跨出门槛的画面",
+    "记拿取离开的本义",
+    "分清 take / bring / carry",
+    "记住 It takes + 时间"
+  ],
+  "writeSample": "A woman steps through a half-open doorway, a bag in one hand and a bottle in the other, bright sunlight outside."
+}

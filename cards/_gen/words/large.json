@@ -1,0 +1,207 @@
+{
+  "word": "large",
+  "ipaUK": "lɑːdʒ",
+  "ipaUS": "lɑːrdʒ",
+  "pos": "adj.",
+  "gloss": "大的 · 大量的",
+  "skin": {
+    "name": "草地上两只大狗",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "large（大）",
+    "origin": "拉丁语 largus 指\"宽大、慷慨\"",
+    "sense": "占地多、体积大"
+  },
+  "scene": {
+    "main": "草地上两只体型很大的狗在低头嗅地，一只棕白相间一只深色，阳光洒在开阔的草坪上",
+    "sub": "个头很大的两只狗",
+    "template": "large",
+    "labels": [
+      "dogs",
+      "grass"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "large",
+      "p": "/lɑːdʒ/",
+      "m": "大的"
+    },
+    {
+      "pos": "adv.",
+      "w": "largely",
+      "p": "/ˈlɑːdʒli/",
+      "m": "主要地"
+    },
+    {
+      "pos": "n.",
+      "w": "size",
+      "p": "/saɪz/",
+      "m": "尺寸"
+    },
+    {
+      "pos": "v.",
+      "w": "enlarge",
+      "p": "/ɪnˈlɑːdʒ/",
+      "m": "放大"
+    },
+    {
+      "pos": "n.",
+      "w": "large-scale",
+      "p": "大规模",
+      "m": "大规模"
+    },
+    {
+      "pos": "adj.",
+      "w": "big",
+      "p": "/bɪɡ/",
+      "m": "大的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a large dog",
+      "meaning": "大狗"
+    },
+    {
+      "pattern": "a large number of",
+      "meaning": "大量的"
+    },
+    {
+      "pattern": "large size",
+      "meaning": "大号"
+    },
+    {
+      "pattern": "on a large scale",
+      "meaning": "大规模地"
+    },
+    {
+      "pattern": "at large",
+      "meaning": "总体上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They have a {{w}} dog.",
+      "cn": "他们有一只大狗。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} number of students came.",
+      "cn": "大量学生来了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I want a {{w}} size, please.",
+      "cn": "我要大号的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The problem is {{w}} and complex.",
+      "cn": "这个问题大而复杂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "large 比 big 正式",
+      "text": "large 较正式，big 口语。",
+      "wrong": "a large 口语常用",
+      "right": "a big 口语常用"
+    },
+    {
+      "tip": "a large number of 后接复数",
+      "text": "a large number of students，谓语用复数。",
+      "wrong": "A large number of students is here.",
+      "right": "are here"
+    },
+    {
+      "tip": "at large 是固定短语",
+      "text": "at large 表\"总体上、逍遥在外\"。",
+      "wrong": "at large 表大号",
+      "right": "表总体上"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "large",
+        "大的（正式）",
+        "a large room"
+      ],
+      [
+        "big",
+        "大的（口语）",
+        "a big house"
+      ],
+      [
+        "huge",
+        "巨大的",
+        "a huge building"
+      ],
+      [
+        "small",
+        "小的",
+        "a small dog"
+      ],
+      [
+        "enormous",
+        "庞大的",
+        "an enormous whale"
+      ]
+    ],
+    "chant": "大 large，口语 big，巨大 huge，小 small，庞大 enormous。"
+  },
+  "fills": [
+    {
+      "sentence": "They have a ___ dog.",
+      "answer": "large",
+      "hint": "大的"
+    },
+    {
+      "sentence": "A ___ number of people came.",
+      "answer": "large",
+      "hint": "大量的"
+    },
+    {
+      "sentence": "This shirt is too small — I need a ___ one.",
+      "answer": "large",
+      "hint": "大的"
+    },
+    {
+      "sentence": "The city is ___ and busy.",
+      "answer": "big",
+      "hint": "大的"
+    },
+    {
+      "sentence": "The whale is ___.",
+      "answer": "enormous",
+      "hint": "庞大的"
+    }
+  ],
+  "review": [
+    "复述草地上两只大狗的画面",
+    "记宽大本义",
+    "分清 large / big / huge",
+    "记住 a large number of"
+  ],
+  "writeSample": "Two large dogs lower their heads to sniff the open grass, one brown and white and the other dark, sunlight across the lawn."
+}

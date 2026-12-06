@@ -1,0 +1,206 @@
+{
+  "word": "notebook",
+  "ipaUK": "ˈnəʊtbʊk",
+  "ipaUS": "ˈnoʊtbʊk",
+  "pos": "n.",
+  "gloss": "笔记本",
+  "skin": {
+    "name": "桌上摊开的笔记本",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "note（笔记）+ book（本子）",
+    "origin": "用来记 note 的 book",
+    "sense": "专门记东西的本子"
+  },
+  "scene": {
+    "main": "木桌上摊开一本空白螺旋笔记本，旁边放着笔、眼镜和一个小盆栽，阳光照在纸页上",
+    "sub": "专门用来记事的空白本子",
+    "template": "notebook",
+    "labels": [
+      "spiral",
+      "desk"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "notebook",
+      "p": "/ˈnəʊtbʊk/",
+      "m": "笔记本"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "笔记"
+    },
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "n.",
+      "w": "notepad",
+      "p": "/ˈnəʊtpæd/",
+      "m": "便签本"
+    },
+    {
+      "pos": "n.",
+      "w": "textbook",
+      "p": "/ˈtekstbʊk/",
+      "m": "课本"
+    },
+    {
+      "pos": "n.",
+      "w": "notebook computer",
+      "p": "笔记本电脑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a notebook",
+      "meaning": "一本笔记本"
+    },
+    {
+      "pattern": "write in a notebook",
+      "meaning": "写在笔记本上"
+    },
+    {
+      "pattern": "a spiral notebook",
+      "meaning": "螺旋笔记本"
+    },
+    {
+      "pattern": "notebook paper",
+      "meaning": "笔记本纸"
+    },
+    {
+      "pattern": "take notes",
+      "meaning": "记笔记"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote the address in her {{w}}.",
+      "cn": "她把地址写在笔记本上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I keep a {{w}} for new words.",
+      "cn": "我用笔记本记生词。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please bring your {{w}}.",
+      "cn": "请带上你的笔记本。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is on the desk.",
+      "cn": "笔记本在桌上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "notebook 是笔记本，不是电脑",
+      "text": "notebook 多指纸质本子，电脑是 laptop。",
+      "wrong": "buy a notebook 电脑",
+      "right": "buy a laptop"
+    },
+    {
+      "tip": "write in 不是 write on",
+      "text": "\"写在笔记本里\"是 write in a notebook。",
+      "wrong": "write on a notebook 泛指",
+      "right": "write in a notebook"
+    },
+    {
+      "tip": "notebook 可数",
+      "text": "一本笔记本 a notebook。",
+      "wrong": "buy notebook",
+      "right": "buy a notebook"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "notebook",
+        "笔记本（记事）",
+        "write in a notebook"
+      ],
+      [
+        "laptop",
+        "笔记本电脑",
+        "a laptop"
+      ],
+      [
+        "textbook",
+        "课本",
+        "a textbook"
+      ],
+      [
+        "notepad",
+        "便签本",
+        "a notepad"
+      ],
+      [
+        " diary",
+        "日记本",
+        "a diary"
+      ]
+    ],
+    "chant": "记事本 notebook，笔记本电脑 laptop，课本 textbook，便签 notepad，日记 diary。"
+  },
+  "fills": [
+    {
+      "sentence": "Write the new words in your ___.",
+      "answer": "notebook",
+      "hint": "笔记本"
+    },
+    {
+      "sentence": "She uses a ___ for her class notes.",
+      "answer": "notebook",
+      "hint": "笔记本"
+    },
+    {
+      "sentence": "He works on his ___.",
+      "answer": "laptop",
+      "hint": "笔记本电脑"
+    },
+    {
+      "sentence": "Please take ___ during the lecture.",
+      "answer": "notes",
+      "hint": "笔记"
+    },
+    {
+      "sentence": "The ___ is open on the desk.",
+      "answer": "notebook",
+      "hint": "笔记本"
+    }
+  ],
+  "review": [
+    "复述桌上摊开螺旋笔记本的画面",
+    "记记事的本书本义",
+    "分清 notebook / laptop / textbook",
+    "记住 write in a notebook"
+  ],
+  "writeSample": "On a wooden desk an empty spiral notebook lies open, a pen, glasses and a small plant beside it, sunlight on the page."
+}

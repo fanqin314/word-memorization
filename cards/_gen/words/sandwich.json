@@ -1,0 +1,207 @@
+{
+  "word": "sandwich",
+  "ipaUK": "ˈsænwɪdʒ",
+  "ipaUS": "ˈsænwɪtʃ",
+  "pos": "n.",
+  "gloss": "三明治",
+  "skin": {
+    "name": "盘中三明治",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "sandwich（三明治）",
+    "origin": "来自英国 Sandwich 伯爵，他为了方便打牌夹肉吃",
+    "sense": "两片面包夹馅的食物"
+  },
+  "scene": {
+    "main": "盘子里放着一个切开的三明治，能看出里面的生菜、番茄和肉片，旁边有薯条，桌上干净明亮",
+    "sub": "两片面包夹着馅",
+    "template": "sandwich",
+    "labels": [
+      "bread",
+      "filling"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sandwich",
+      "p": "/ˈsænwɪdʒ/",
+      "m": "三明治"
+    },
+    {
+      "pos": "n.",
+      "w": "sandwiches",
+      "p": "/ˈsænwɪdʒɪz/",
+      "m": "三明治（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "bread",
+      "p": "/bred/",
+      "m": "面包"
+    },
+    {
+      "pos": "n.",
+      "w": "filling",
+      "p": "/ˈfɪlɪŋ/",
+      "m": "馅料"
+    },
+    {
+      "pos": "n.",
+      "w": "burger",
+      "p": "/ˈbɜːɡə(r)/",
+      "m": "汉堡"
+    },
+    {
+      "pos": "n.",
+      "w": "snack",
+      "p": "/snæk/",
+      "m": "小吃"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a sandwich",
+      "meaning": "一个三明治"
+    },
+    {
+      "pattern": "make a sandwich",
+      "meaning": "做三明治"
+    },
+    {
+      "pattern": "a ham sandwich",
+      "meaning": "火腿三明治"
+    },
+    {
+      "pattern": "sandwich board",
+      "meaning": "夹心广告牌"
+    },
+    {
+      "pattern": "cut a sandwich in half",
+      "meaning": "把三明治切半"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I made a {{w}} for lunch.",
+      "cn": "我做了个三明治当午餐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She likes {{w}}es with cheese.",
+      "cn": "她喜欢奶酪三明治。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I have a {{w}}?",
+      "cn": "能给我一个三明治吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} in half.",
+      "cn": "他把三明治切成两半。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sandwich 复数是 sandwiches",
+      "text": "加 es：sandwiches。",
+      "wrong": "sandwichs 拼写错",
+      "right": "sandwiches"
+    },
+    {
+      "tip": "一个三明治 a sandwich",
+      "text": "a sandwich，注意发音开头是辅音。",
+      "wrong": "an sandwich",
+      "right": "a sandwich"
+    },
+    {
+      "tip": "sandwich 是夹馅面包",
+      "text": "不是所有夹心都叫 sandwich。",
+      "wrong": "a burger 也是 sandwich",
+      "right": "三明治是冷夹面包"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sandwich",
+        "三明治（冷夹）",
+        "a ham sandwich"
+      ],
+      [
+        "burger",
+        "汉堡（热肉饼）",
+        "a beef burger"
+      ],
+      [
+        "toast",
+        "吐司",
+        "a slice of toast"
+      ],
+      [
+        "bread",
+        "面包（原料）",
+        "a loaf of bread"
+      ],
+      [
+        "snack",
+        "小吃",
+        "a light snack"
+      ]
+    ],
+    "chant": "三明治 sandwich，汉堡 burger，吐司 toast，面包 bread，小吃 snack。"
+  },
+  "fills": [
+    {
+      "sentence": "I made a ___ for lunch.",
+      "answer": "sandwich",
+      "hint": "三明治"
+    },
+    {
+      "sentence": "She likes ___es with cheese.",
+      "answer": "sandwiches",
+      "hint": "三明治"
+    },
+    {
+      "sentence": "He cut the ___ in half.",
+      "answer": "sandwich",
+      "hint": "三明治"
+    },
+    {
+      "sentence": "A ___ is made with two slices of bread.",
+      "answer": "sandwich",
+      "hint": "三明治"
+    },
+    {
+      "sentence": "I had a ___ of toast.",
+      "answer": "slice",
+      "hint": "片"
+    }
+  ],
+  "review": [
+    "复述盘中切开三明治的画面",
+    "记伯爵夹肉本义",
+    "分清 sandwich / burger / toast",
+    "记住复数 sandwiches"
+  ],
+  "writeSample": "On a plate sits a sandwich cut in half, lettuce, tomato and meat visible inside, fries beside it on a clean bright table."
+}

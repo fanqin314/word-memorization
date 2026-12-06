@@ -1,0 +1,207 @@
+{
+  "word": "play",
+  "ipaUK": "pleɪ",
+  "ipaUS": "pleɪ",
+  "pos": "v./n.",
+  "gloss": "玩 · 播放 · 戏剧",
+  "skin": {
+    "name": "孩子一起搭积木",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "play（玩）",
+    "origin": "古英语 plegan 指\"游戏、活动\"",
+    "sense": "自由自在地做游戏"
+  },
+  "scene": {
+    "main": "地毯上几个孩子围坐在一起玩积木，有人递方块有人搭高，旁边散着玩具，屋里暖洋洋",
+    "sub": "凑在一起玩得开心",
+    "template": "play",
+    "labels": [
+      "blocks",
+      "children"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "玩"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə(r)/",
+      "m": "玩家"
+    },
+    {
+      "pos": "n.",
+      "w": "playground",
+      "p": "/ˈpleɪɡraʊnd/",
+      "m": "操场"
+    },
+    {
+      "pos": "n.",
+      "w": "playing",
+      "p": "/ˈpleɪɪŋ/",
+      "m": "玩耍"
+    },
+    {
+      "pos": "n.",
+      "w": "replay",
+      "p": "/ˈriːpleɪ/",
+      "m": "重播"
+    },
+    {
+      "pos": "adj.",
+      "w": "playful",
+      "p": "/ˈpleɪfl/",
+      "m": "爱玩的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play with toys",
+      "meaning": "玩玩具"
+    },
+    {
+      "pattern": "play football",
+      "meaning": "踢足球"
+    },
+    {
+      "pattern": "play the piano",
+      "meaning": "弹钢琴"
+    },
+    {
+      "pattern": "play a game",
+      "meaning": "玩游戏"
+    },
+    {
+      "pattern": "at play",
+      "meaning": "在玩耍"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children like to {{w}} with blocks.",
+      "cn": "孩子们喜欢玩积木。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} basketball after school.",
+      "cn": "他们放学后打篮球。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} the music?",
+      "cn": "你能播放音乐吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We saw a {{w}} at the theater.",
+      "cn": "我们在剧院看了出戏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "球类前不加 the，乐器前加 the",
+      "text": "play basketball 不加 the，play the piano 要加 the。",
+      "wrong": "play the basketball",
+      "right": "play basketball"
+    },
+    {
+      "tip": "play with 是玩弄",
+      "text": "play with toys 是玩玩具，play toys 不对。",
+      "wrong": "play toys",
+      "right": "play with toys"
+    },
+    {
+      "tip": "play 作名词是戏剧",
+      "text": "a play 指一出戏。",
+      "wrong": "see a play 看戏",
+      "right": "see a play"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "play",
+        "玩／戏剧",
+        "play with toys"
+      ],
+      [
+        "game",
+        "游戏（有规则）",
+        "a board game"
+      ],
+      [
+        "sport",
+        "运动",
+        "do sport"
+      ],
+      [
+        "toy",
+        "玩具",
+        "a toy"
+      ],
+      [
+        "performance",
+        "演出",
+        "a performance"
+      ]
+    ],
+    "chant": "玩用 play，游戏 game，运动 sport，玩具 toy，演出 performance。"
+  },
+  "fills": [
+    {
+      "sentence": "Kids ___ with blocks on the floor.",
+      "answer": "play",
+      "hint": "玩"
+    },
+    {
+      "sentence": "He ___s the guitar well.",
+      "answer": "plays",
+      "hint": "弹"
+    },
+    {
+      "sentence": "Let's ___ a game together.",
+      "answer": "play",
+      "hint": "玩"
+    },
+    {
+      "sentence": "We watched a ___ in the theater.",
+      "answer": "play",
+      "hint": "戏剧"
+    },
+    {
+      "sentence": "She is on the school ___ground.",
+      "answer": "play",
+      "hint": "操场"
+    }
+  ],
+  "review": [
+    "复述孩子围坐搭积木的画面",
+    "记自由游戏的本义",
+    "分清球类与乐器前的冠词",
+    "记住 play with toys"
+  ],
+  "writeSample": "Several children sit together on a rug building with blocks, passing pieces to one another, toys scattered around them."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "number",
+  "ipaUK": "ˈnʌmbə(r)",
+  "ipaUS": "ˈnʌmbər",
+  "pos": "n.",
+  "gloss": "数字 · 号码",
+  "skin": {
+    "name": "女孩数苹果",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "number（数字）",
+    "origin": "拉丁语 numerus 指\"数\"",
+    "sense": "用来说多少的符号"
+  },
+  "scene": {
+    "main": "一个小女孩面前摆着四个红苹果，她伸出一只手在数，表情认真，像在练数数",
+    "sub": "一个个数清有多少",
+    "template": "number",
+    "labels": [
+      "apples",
+      "count"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "number",
+      "p": "/ˈnʌmbə(r)/",
+      "m": "数字"
+    },
+    {
+      "pos": "adj.",
+      "w": "numerous",
+      "p": "/ˈnjuːmərəs/",
+      "m": "许多的"
+    },
+    {
+      "pos": "v.",
+      "w": "count",
+      "p": "/kaʊnt/",
+      "m": "数"
+    },
+    {
+      "pos": "n.",
+      "w": "numeral",
+      "p": "/ˈnjuːmərəl/",
+      "m": "数码"
+    },
+    {
+      "pos": "adj.",
+      "w": "numbered",
+      "p": "/ˈnʌmbəd/",
+      "m": "编号的"
+    },
+    {
+      "pos": "n.",
+      "w": "telephone number",
+      "p": "电话号码"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a phone number",
+      "meaning": "电话号码"
+    },
+    {
+      "pattern": "a large number of",
+      "meaning": "大量的"
+    },
+    {
+      "pattern": "number one",
+      "meaning": "第一"
+    },
+    {
+      "pattern": "in number",
+      "meaning": "在数量上"
+    },
+    {
+      "pattern": "lucky number",
+      "meaning": "幸运数字"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is counting the {{w}}.",
+      "cn": "她在数苹果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What is your phone {{w}}?",
+      "cn": "你的电话号码是多少？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take {{w}} three, please.",
+      "cn": "请拿三号。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of students came.",
+      "cn": "许多学生来了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a number of 后接复数",
+      "text": "a number of students 谓语用复数。",
+      "wrong": "A number of students is here.",
+      "right": "are here"
+    },
+    {
+      "tip": "the number of 谓语用单数",
+      "text": "the number of students is growing。",
+      "wrong": "The number of students are growing.",
+      "right": "is growing"
+    },
+    {
+      "tip": "number 缩写 No.",
+      "text": "No. 3 读作 number three。",
+      "wrong": "Number 3 写作 No.3",
+      "right": "No. 3"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "number",
+        "数字／号码",
+        "a phone number"
+      ],
+      [
+        "amount",
+        "数量（不可数）",
+        "a large amount of water"
+      ],
+      [
+        "quantity",
+        "数量（正式）",
+        "a small quantity of"
+      ],
+      [
+        "figure",
+        "数字（书写）",
+        "a figure of 8"
+      ],
+      [
+        "digit",
+        "数位",
+        "a three-digit number"
+      ]
+    ],
+    "chant": "数字 number，不可数量 amount，正式数量 quantity，图形数字 figure，数位 digit。"
+  },
+  "fills": [
+    {
+      "sentence": "What is your phone ___?",
+      "answer": "number",
+      "hint": "号码"
+    },
+    {
+      "sentence": "She is counting the ___.",
+      "answer": "apples",
+      "hint": "苹果"
+    },
+    {
+      "sentence": "A ___ of students came.",
+      "answer": "number",
+      "hint": "许多"
+    },
+    {
+      "sentence": "The ___ of students is growing.",
+      "answer": "number",
+      "hint": "数量"
+    },
+    {
+      "sentence": "Write the ___ on the form.",
+      "answer": "figure",
+      "hint": "数字"
+    }
+  ],
+  "review": [
+    "复述女孩数苹果的画面",
+    "记用来数多少的符号本义",
+    "分清 number / amount / quantity",
+    "记住 a number of 接复数"
+  ],
+  "writeSample": "A little girl sits in front of four red apples, holding up a hand to count them, a serious look of concentration on her face."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "hobby",
+  "ipaUK": "ˈhɒbi",
+  "ipaUS": "ˈhɑːbi",
+  "pos": "n.",
+  "gloss": "爱好",
+  "skin": {
+    "name": "桌边做模型",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "hobby（爱好）",
+    "origin": "原指\"小马\"，后指业余消遣",
+    "sense": "像骑小马一样放松的消遣"
+  },
+  "scene": {
+    "main": "桌边一个人低头专心做模型，桌上摊着零件、胶水和图纸，窗台上放着相框，是个人的小乐趣",
+    "sub": "工作之外专心做的事",
+    "template": "hobby",
+    "labels": [
+      "model",
+      "table"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hobby",
+      "p": "/ˈhɒbi/",
+      "m": "爱好"
+    },
+    {
+      "pos": "n.",
+      "w": "hobbies",
+      "p": "/ˈhɒbiz/",
+      "m": "爱好（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "interest",
+      "p": "/ˈɪntrəst/",
+      "m": "兴趣"
+    },
+    {
+      "pos": "n.",
+      "w": "pastime",
+      "p": "/ˈpɑːstaɪm/",
+      "m": "消遣"
+    },
+    {
+      "pos": "n.",
+      "w": "leisure",
+      "p": "/ˈleʒə(r)/",
+      "m": "闲暇"
+    },
+    {
+      "pos": "adj.",
+      "w": "hobbyist",
+      "p": "业余爱好者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a hobby",
+      "meaning": "一个爱好"
+    },
+    {
+      "pattern": "my favorite hobby",
+      "meaning": "我最爱的爱好"
+    },
+    {
+      "pattern": "have a hobby",
+      "meaning": "有爱好"
+    },
+    {
+      "pattern": "hobby horse",
+      "meaning": "木马"
+    },
+    {
+      "pattern": "turn a hobby into a job",
+      "meaning": "把爱好变成工作"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Reading is my favorite {{w}}.",
+      "cn": "阅读是我最喜欢的爱好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He has many {{w}}, like model-making.",
+      "cn": "他有很多爱好，比如做模型。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is your {{w}}?",
+      "cn": "你有什么爱好？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} is collecting stamps.",
+      "cn": "她的爱好是集邮。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hobby 复数是 hobbies",
+      "text": "hobby 变 y 为 i 加 es：hobbies。",
+      "wrong": "hobbys 拼写错",
+      "right": "hobbies"
+    },
+    {
+      "tip": "hobby 与 interest",
+      "text": "hobby 是具体做的消遣，interest 是兴趣。",
+      "wrong": "My interest is stamp collecting 也可",
+      "right": "My hobby is stamp collecting"
+    },
+    {
+      "tip": "have a hobby 可数",
+      "text": "一个爱好 a hobby。",
+      "wrong": "have hobby",
+      "right": "have a hobby"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hobby",
+        "爱好（动手）",
+        "a hobby"
+      ],
+      [
+        "interest",
+        "兴趣",
+        "an interest in art"
+      ],
+      [
+        "pastime",
+        "消遣",
+        "a popular pastime"
+      ],
+      [
+        "leisure",
+        "闲暇",
+        "leisure time"
+      ],
+      [
+        "craft",
+        "手艺",
+        "a craft"
+      ]
+    ],
+    "chant": "爱好 hobby，兴趣 interest，消遣 pastime，闲暇 leisure，手艺 craft。"
+  },
+  "fills": [
+    {
+      "sentence": "My favorite ___ is reading.",
+      "answer": "hobby",
+      "hint": "爱好"
+    },
+    {
+      "sentence": "He has many ___.",
+      "answer": "hobbies",
+      "hint": "爱好"
+    },
+    {
+      "sentence": "What is your ___?",
+      "answer": "hobby",
+      "hint": "爱好"
+    },
+    {
+      "sentence": "She has an ___ in music.",
+      "answer": "interest",
+      "hint": "兴趣"
+    },
+    {
+      "sentence": "Model-making is a fun ___.",
+      "answer": "pastime",
+      "hint": "消遣"
+    }
+  ],
+  "review": [
+    "复述桌边专心做模型的画面",
+    "记业余消遣的本义",
+    "分清 hobby / interest / pastime",
+    "记住复数 hobbies"
+  ],
+  "writeSample": "At a desk a person bends over a model under construction, parts, glue and a plan spread out, a small frame on the windowsill."
+}

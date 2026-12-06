@@ -1,0 +1,206 @@
+{
+  "word": "stand",
+  "ipaUK": "stænd",
+  "ipaUS": "stænd",
+  "pos": "v./n.",
+  "gloss": "站立 · 站牌",
+  "skin": {
+    "name": "公交车上让座",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "stand（站）",
+    "origin": "古英语 standan 指\"站立\"",
+    "sense": "双脚着地立着不动"
+  },
+  "scene": {
+    "main": "公交车上一位男士抓着吊环站在座位旁，一位女士坐着抱着包，窗外是城市街景，他像是把座位让了出来",
+    "sub": "站着把位子让给别人",
+    "template": "stand",
+    "labels": [
+      "bus",
+      "seat"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "stand",
+      "p": "/stænd/",
+      "m": "站"
+    },
+    {
+      "pos": "n.",
+      "w": "stand",
+      "p": "/stænd/",
+      "m": "摊位／站牌"
+    },
+    {
+      "pos": "v.",
+      "w": "understand",
+      "p": "/ˌʌndəˈstænd/",
+      "m": "理解"
+    },
+    {
+      "pos": "n.",
+      "w": "standard",
+      "p": "/ˈstændəd/",
+      "m": "标准"
+    },
+    {
+      "pos": "v.",
+      "w": "withstand",
+      "p": "/wɪðˈstænd/",
+      "m": "抵挡"
+    },
+    {
+      "pos": "n.",
+      "w": "grandstand",
+      "p": "看台"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "stand up",
+      "meaning": "站起来"
+    },
+    {
+      "pattern": "stand by",
+      "meaning": "支持、待命"
+    },
+    {
+      "pattern": "bus stand",
+      "meaning": "公交站"
+    },
+    {
+      "pattern": "stand in line",
+      "meaning": "排队"
+    },
+    {
+      "pattern": "can't stand",
+      "meaning": "受不了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} up when you answer.",
+      "cn": "回答时请站起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s on the bus every day.",
+      "cn": "他每天在公交上站着。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I can't {{w}} the noise.",
+      "cn": "我受不了这噪音。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a fruit {{w}} nearby.",
+      "cn": "附近有个水果摊。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stand 过去式 stood",
+      "text": "stand-stood-stood。",
+      "wrong": "standed 拼写错",
+      "right": "stood"
+    },
+    {
+      "tip": "stand 也指\"忍受\"",
+      "text": "can't stand＝受不了。",
+      "wrong": "can't stand 指站不住",
+      "right": "can't stand 指受不了"
+    },
+    {
+      "tip": "stand up 是站起来",
+      "text": "stand up 表动作，stand 表状态。",
+      "wrong": "stand up for 表站起",
+      "right": "stand up for 表支持"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stand",
+        "站／忍受",
+        "stand up"
+      ],
+      [
+        "sit",
+        "坐",
+        "sit down"
+      ],
+      [
+        "station",
+        "车站",
+        "a train station"
+      ],
+      [
+        "stall",
+        "摊位",
+        "a market stall"
+      ],
+      [
+        "bear",
+        "忍受",
+        "bear the pain"
+      ]
+    ],
+    "chant": "站 stand，坐 sit，车站 station，摊位 stall，忍受 bear。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ up.",
+      "answer": "stand",
+      "hint": "站"
+    },
+    {
+      "sentence": "He ___ on the bus.",
+      "answer": "stands",
+      "hint": "站"
+    },
+    {
+      "sentence": "I can't ___ the cold.",
+      "answer": "stand",
+      "hint": "忍受"
+    },
+    {
+      "sentence": "There is a fruit ___ nearby.",
+      "answer": "stand",
+      "hint": "摊位"
+    },
+    {
+      "sentence": "The train is at the ___.",
+      "answer": "station",
+      "hint": "车站"
+    }
+  ],
+  "review": [
+    "复述公交上男士站着的画面",
+    "记双脚着地立着的本义",
+    "分清 stand / sit / station",
+    "记住 can't stand 表受不了"
+  ],
+  "writeSample": "On a bus a man grips an overhead strap standing beside a seat, a seated woman holding her bag, city streets visible outside."
+}

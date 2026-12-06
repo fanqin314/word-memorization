@@ -1,0 +1,207 @@
+{
+  "word": "pool",
+  "ipaUK": "puːl",
+  "ipaUS": "puːl",
+  "pos": "n.",
+  "gloss": "水池 · 泳池",
+  "skin": {
+    "name": "阳光下的泳池",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pool（池）",
+    "origin": "古英语 pōl 指\"小水塘\"",
+    "sense": "一小片积水的地方"
+  },
+  "scene": {
+    "main": "阳光下室外泳池碧蓝，水面上有人游泳有人打水，池边有躺椅和遮阳伞，树影落在水面",
+    "sub": "一小片可以游泳的水",
+    "template": "pool",
+    "labels": [
+      "swimming",
+      "umbrella"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pool",
+      "p": "/puːl/",
+      "m": "泳池"
+    },
+    {
+      "pos": "n.",
+      "w": "swimming pool",
+      "p": "/ˈswɪmɪŋ puːl/",
+      "m": "游泳池"
+    },
+    {
+      "pos": "n.",
+      "w": "poolside",
+      "p": "/ˈpuːlsaɪd/",
+      "m": "池边"
+    },
+    {
+      "pos": "n.",
+      "w": "puddle",
+      "p": "/ˈpʌdl/",
+      "m": "水坑"
+    },
+    {
+      "pos": "v.",
+      "w": "pool",
+      "p": "/puːl/",
+      "m": "汇集"
+    },
+    {
+      "pos": "n.",
+      "w": "car pool",
+      "p": "/kɑː puːl/",
+      "m": "拼车"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "swimming pool",
+      "meaning": "游泳池"
+    },
+    {
+      "pattern": "by the pool",
+      "meaning": "在池边"
+    },
+    {
+      "pattern": "go to the pool",
+      "meaning": "去泳池"
+    },
+    {
+      "pattern": "pool party",
+      "meaning": "泳池派对"
+    },
+    {
+      "pattern": "clean the pool",
+      "meaning": "清理泳池"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children are swimming in the {{w}}.",
+      "cn": "孩子们在泳池游泳。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} in our garden.",
+      "cn": "我们花园里有个池子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Meet me by the {{w}}.",
+      "cn": "在池边见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}ed our money together.",
+      "cn": "我们把钱凑到一起。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pool 是小池，pond 是池塘",
+      "text": "pool 多指人工泳池，pond 是自然小池塘。",
+      "wrong": "swim in a pond 想说泳池",
+      "right": "swim in a pool"
+    },
+    {
+      "tip": "pool 也可作动词",
+      "text": "pool money 指凑钱、汇集。",
+      "wrong": "make a pool of money",
+      "right": "pool money"
+    },
+    {
+      "tip": "在池边用 by",
+      "text": "by the pool 在池边。",
+      "wrong": "on the pool 在池边",
+      "right": "by the pool"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pool",
+        "泳池（人工）",
+        "swimming pool"
+      ],
+      [
+        "pond",
+        "池塘（自然）",
+        "a small pond"
+      ],
+      [
+        "lake",
+        "湖（大）",
+        "a big lake"
+      ],
+      [
+        "river",
+        "河",
+        "a long river"
+      ],
+      [
+        "sea",
+        "海",
+        "the sea"
+      ]
+    ],
+    "chant": "泳池 pool，池塘 pond，湖 lake，河 river，海 sea。"
+  },
+  "fills": [
+    {
+      "sentence": "The kids swim in the ___.",
+      "answer": "pool",
+      "hint": "泳池"
+    },
+    {
+      "sentence": "There is a fish in the ___.",
+      "answer": "pond",
+      "hint": "池塘"
+    },
+    {
+      "sentence": "We met by the ___.",
+      "answer": "pool",
+      "hint": "池边"
+    },
+    {
+      "sentence": "They ___ed their money.",
+      "answer": "pooled",
+      "hint": "汇集"
+    },
+    {
+      "sentence": "The ___ is very big.",
+      "answer": "lake",
+      "hint": "湖"
+    }
+  ],
+  "review": [
+    "复述阳光下碧蓝泳池的画面",
+    "记小水塘本义",
+    "分清 pool / pond / lake",
+    "记住 by the pool"
+  ],
+  "writeSample": "A bright outdoor pool stretches under the sun, swimmers in the blue water, loungers and parasols along the edge with tree shadows."
+}

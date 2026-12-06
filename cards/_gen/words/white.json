@@ -1,0 +1,206 @@
+{
+  "word": "white",
+  "ipaUK": "waɪt",
+  "ipaUS": "waɪt",
+  "pos": "adj./n.",
+  "gloss": "白色的 · 白",
+  "skin": {
+    "name": "衣柜里的白衬衫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "white（白）",
+    "origin": "古英语 hwīt 指\"明亮、白\"",
+    "sense": "像雪一样没有杂色"
+  },
+  "scene": {
+    "main": "衣柜前挂着一排衣服，最显眼的是一件白衬衫和一件深色上衣，地上有一顶草帽，木地板擦得发亮",
+    "sub": "一排衣服里最干净的那件白",
+    "template": "white",
+    "labels": [
+      "shirt",
+      "wardrobe"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "white",
+      "p": "/waɪt/",
+      "m": "白色的"
+    },
+    {
+      "pos": "n.",
+      "w": "whiteness",
+      "p": "/ˈwaɪtnəs/",
+      "m": "白"
+    },
+    {
+      "pos": "v.",
+      "w": "whiten",
+      "p": "/ˈwaɪtn/",
+      "m": "变白"
+    },
+    {
+      "pos": "n.",
+      "w": "whiteboard",
+      "p": "/ˈwaɪtbɔːd/",
+      "m": "白板"
+    },
+    {
+      "pos": "adj.",
+      "w": "snow-white",
+      "p": "/snəʊ waɪt/",
+      "m": "雪白的"
+    },
+    {
+      "pos": "n.",
+      "w": "white lie",
+      "p": "善意的谎言"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a white shirt",
+      "meaning": "白衬衫"
+    },
+    {
+      "pattern": "snow white",
+      "meaning": "雪白"
+    },
+    {
+      "pattern": "black and white",
+      "meaning": "黑白"
+    },
+    {
+      "pattern": "white paper",
+      "meaning": "白纸"
+    },
+    {
+      "pattern": "white coffee",
+      "meaning": "加奶咖啡"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore a {{w}} shirt.",
+      "cn": "他穿白衬衫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The wall is painted {{w}}.",
+      "cn": "墙刷成白色。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take a {{w}} piece of paper.",
+      "cn": "拿张白纸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her hair turned {{w}} with age.",
+      "cn": "她的头发随年龄变白。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "white lie 是善意谎言",
+      "text": "a white lie 指为不伤人而说的小谎。",
+      "wrong": "tell a white lie 说谎骗人",
+      "right": "tell a white lie 说善意谎言"
+    },
+    {
+      "tip": "white coffee 是加奶咖啡",
+      "text": "white coffee 指加奶的咖啡，black coffee 是不加奶。",
+      "wrong": "black coffee 加奶",
+      "right": "white coffee 加奶"
+    },
+    {
+      "tip": "in white 是穿白衣",
+      "text": "in white 指穿白色衣服。",
+      "wrong": "dress white",
+      "right": "dress in white"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "white",
+        "白",
+        "a white shirt"
+      ],
+      [
+        "black",
+        "黑",
+        "a black coat"
+      ],
+      [
+        "grey",
+        "灰",
+        "grey hair"
+      ],
+      [
+        "pale",
+        "苍白的",
+        "a pale face"
+      ],
+      [
+        "snowy",
+        "雪白的",
+        "snowy white"
+      ]
+    ],
+    "chant": "白 white，黑 black，灰 grey，苍白 pale，雪白 snow-white。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a ___ dress.",
+      "answer": "white",
+      "hint": "白色的"
+    },
+    {
+      "sentence": "Write it on ___ paper.",
+      "answer": "white",
+      "hint": "白的"
+    },
+    {
+      "sentence": "He told a ___ lie.",
+      "answer": "white",
+      "hint": "善意的"
+    },
+    {
+      "sentence": "I take my coffee ___.",
+      "answer": "white",
+      "hint": "加奶的"
+    },
+    {
+      "sentence": "The room was painted ___.",
+      "answer": "white",
+      "hint": "白色"
+    }
+  ],
+  "review": [
+    "复述衣柜前白衬衫的画面",
+    "记明亮无杂色的本义",
+    "分清 white / pale / grey",
+    "记住 white lie"
+  ],
+  "writeSample": "In front of a wardrobe hangs a row of clothes, a white shirt standing out beside a dark one, a straw hat on the floor."
+}

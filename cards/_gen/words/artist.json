@@ -1,0 +1,207 @@
+{
+  "word": "artist",
+  "ipaUK": "ˈɑːtɪst",
+  "ipaUS": "ˈɑːrtɪst",
+  "pos": "n.",
+  "gloss": "艺术家 · 画家",
+  "skin": {
+    "name": "海边写生",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "art（艺术）+ -ist（人）",
+    "origin": "做艺术的人",
+    "sense": "用技艺创作的人"
+  },
+  "scene": {
+    "main": "海边的画架前一位戴草帽的女士正对着港口和帆船写生，画架上有画布，旁边站着看的人",
+    "sub": "把眼前风景画下来的人",
+    "template": "artist",
+    "labels": [
+      "easel",
+      "harbor"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "artist",
+      "p": "/ˈɑːtɪst/",
+      "m": "艺术家"
+    },
+    {
+      "pos": "n.",
+      "w": "art",
+      "p": "/ɑːt/",
+      "m": "艺术"
+    },
+    {
+      "pos": "adj.",
+      "w": "artistic",
+      "p": "/ɑːˈtɪstɪk/",
+      "m": "艺术的"
+    },
+    {
+      "pos": "n.",
+      "w": "painter",
+      "p": "/ˈpeɪntə(r)/",
+      "m": "画家"
+    },
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuːˈzɪʃn/",
+      "m": "音乐家"
+    },
+    {
+      "pos": "n.",
+      "w": "artwork",
+      "p": "/ˈɑːtwɜːk/",
+      "m": "艺术品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a famous artist",
+      "meaning": "著名艺术家"
+    },
+    {
+      "pattern": "an artist",
+      "meaning": "一位艺术家"
+    },
+    {
+      "pattern": "artist at work",
+      "meaning": "创作中的艺术家"
+    },
+    {
+      "pattern": "modern artist",
+      "meaning": "现代艺术家"
+    },
+    {
+      "pattern": "aspiring artist",
+      "meaning": "有抱负的艺术家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a well-known {{w}}.",
+      "cn": "她是位知名艺术家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is painting by the sea.",
+      "cn": "艺术家在海边作画。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He wants to be an {{w}}.",
+      "cn": "他想成为艺术家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} showed us his work.",
+      "cn": "艺术家给我们看了他的作品。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "artist 前用 an",
+      "text": "an artist，不用 a artist。",
+      "wrong": "a artist",
+      "right": "an artist"
+    },
+    {
+      "tip": "artist 与 painter",
+      "text": "artist 泛指艺术家，painter 特指画家。",
+      "wrong": "a painter 音乐家",
+      "right": "a musician"
+    },
+    {
+      "tip": "artist 可数",
+      "text": "一位艺术家 an artist。",
+      "wrong": "many artist",
+      "right": "many artists"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "artist",
+        "艺术家（泛指）",
+        "a famous artist"
+      ],
+      [
+        "painter",
+        "画家",
+        "a painter"
+      ],
+      [
+        "musician",
+        "音乐家",
+        "a musician"
+      ],
+      [
+        "writer",
+        "作家",
+        "a writer"
+      ],
+      [
+        "designer",
+        "设计师",
+        "a designer"
+      ]
+    ],
+    "chant": "艺术家 artist，画家 painter，音乐家 musician，作家 writer，设计师 designer。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a well-known ___.",
+      "answer": "artist",
+      "hint": "艺术家"
+    },
+    {
+      "sentence": "The ___ is painting by the sea.",
+      "answer": "artist",
+      "hint": "艺术家"
+    },
+    {
+      "sentence": "He wants to be an ___.",
+      "answer": "artist",
+      "hint": "艺术家"
+    },
+    {
+      "sentence": "Van Gogh was a famous ___.",
+      "answer": "painter",
+      "hint": "画家"
+    },
+    {
+      "sentence": "She writes novels — she is a ___.",
+      "answer": "writer",
+      "hint": "作家"
+    }
+  ],
+  "review": [
+    "复述海边对港口写生的画面",
+    "记做艺术之人的本义",
+    "分清 artist / painter / musician",
+    "记住 an artist"
+  ],
+  "writeSample": "By the sea a woman in a straw hat paints at an easel, a harbor with sailboats before her, a onlooker standing nearby."
+}
