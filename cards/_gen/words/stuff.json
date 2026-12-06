@@ -1,0 +1,211 @@
+{
+  "word": "stuff",
+  "ipaUK": "stʌf",
+  "ipaUS": "stʌf",
+  "pos": "n./v.",
+  "gloss": "东西 · 材料 · 塞满",
+  "skin": {
+    "name": "车库角落那一堆",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F2E6",
+      "paper2": "#E5D9C2",
+      "accent": "#8A7448",
+      "accentSoft": "#EDE6D3",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#201B13",
+      "deep": "#2A2318"
+    }
+  },
+  "root": {
+    "stem": "古法语 estoffe（材料、填塞物）",
+    "origin": "estoffe＝往里头塞的东西",
+    "sense": "说不出名字，反正都堆在这儿"
+  },
+  "scene": {
+    "main": "车库角落堆着压扁的纸箱、半卷麻绳、一桶剩三分之一的漆；谁经过都只说「那些东西」，可哪一样都能翻出来用上",
+    "sub": "叫不出名字的，才叫东西",
+    "template": "stuff",
+    "labels": [
+      "都在这儿"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "stuff",
+      "p": "/stʌf/",
+      "m": "塞满、填装"
+    },
+    {
+      "pos": "adj.",
+      "w": "stuffed",
+      "p": "/stʌft/",
+      "m": "塞满的；填馅的"
+    },
+    {
+      "pos": "n.",
+      "w": "stuffing",
+      "p": "/ˈstʌfɪŋ/",
+      "m": "填料、馅"
+    },
+    {
+      "pos": "n.",
+      "w": "overstuff",
+      "p": "/ˌəʊvəˈstʌf/",
+      "m": "塞得过满"
+    },
+    {
+      "pos": "n.",
+      "w": "thing",
+      "p": "/θɪŋ/",
+      "m": "东西（更常用、更正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "material",
+      "p": "/məˈtɪəriəl/",
+      "m": "材料（做东西用的）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "all that stuff",
+      "meaning": "那些东西、那类玩意儿"
+    },
+    {
+      "pattern": "stuff a bag",
+      "meaning": "把包塞满"
+    },
+    {
+      "pattern": "good stuff",
+      "meaning": "好东西（口语）"
+    },
+    {
+      "pattern": "know one's stuff",
+      "meaning": "懂行、有真本事"
+    },
+    {
+      "pattern": "stuff oneself",
+      "meaning": "吃撑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put your {{w}} in the locker before you swim.",
+      "cn": "游泳前把东西放进储物柜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the papers into his bag.",
+      "cn": "他把文件塞进包里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Don't buy useless {{w}} you will never use.",
+      "cn": "别买那些你永远用不上的没用的东西。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She really knows her {{w}} when it comes to engines.",
+      "cn": "说到发动机，她真是懂行。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stuff 不可数",
+      "text": "stuff 是不可数名词，没有 stuffs；要数就用 things / items。",
+      "wrong": "I bought three stuffs.",
+      "right": "I bought three things."
+    },
+    {
+      "tip": "stuff 偏口语",
+      "text": "书面、正式场合用 things / material / items，stuff 出现在对话、听力里更多。",
+      "wrong": "The laboratory purchased various stuffs for research.",
+      "right": "The laboratory purchased various materials for research."
+    },
+    {
+      "tip": "stuff 作动词要接 into",
+      "text": "「把……塞进」是 stuff sth into sth，或 be stuffed with。",
+      "wrong": "He stuffed the clothes in the box.",
+      "right": "He stuffed the clothes into the box."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stuff",
+        "东西（口语、不可数）",
+        "all that stuff"
+      ],
+      [
+        "thing",
+        "东西（通用、可数）",
+        "a strange thing"
+      ],
+      [
+        "material",
+        "材料（制作原料）",
+        "building materials"
+      ],
+      [
+        "item",
+        "一件物品（清单上的）",
+        "five items"
+      ],
+      [
+        "belongings",
+        "随身物品",
+        "personal belongings"
+      ],
+      [
+        "junk",
+        "废品、破烂",
+        "junk in the garage"
+      ]
+    ],
+    "chant": "口语东西 stuff，通用物件 thing，制作材料 material，清单一项 item，随身物品 belongings，破烂 junk。"
+  },
+  "fills": [
+    {
+      "sentence": "Put your ___ in the locker, please.",
+      "answer": "stuff",
+      "hint": "口语：东西"
+    },
+    {
+      "sentence": "He ___ed the clothes into the suitcase.",
+      "answer": "stuff",
+      "hint": "动词：塞进"
+    },
+    {
+      "sentence": "We need building ___ for the new house.",
+      "answer": "materials",
+      "hint": "辨析：建筑材料"
+    },
+    {
+      "sentence": "There are ten ___ on the shopping list.",
+      "answer": "items",
+      "hint": "辨析：清单上的物品"
+    },
+    {
+      "sentence": "Clear the ___ out of the garage.",
+      "answer": "junk",
+      "hint": "辨析：破烂"
+    }
+  ],
+  "review": [
+    "复述车库角落那堆纸箱、麻绳、半桶漆的画面",
+    "记住 estoffe＝往里头塞的东西",
+    "知道 stuff 不可数、偏口语",
+    "记牢 stuff sth into sth"
+  ],
+  "writeSample": "In the corner of the garage lie flattened cartons, half a roll of hemp rope and a tin of paint with a third left in it; everyone passing calls it \"that stuff\", yet any piece of it can still be put to use."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "marriage",
+  "ipaUK": "ˈmærɪdʒ",
+  "ipaUS": "ˈmærɪdʒ",
+  "pos": "n.",
+  "gloss": "婚姻 · 结婚 · 结合",
+  "skin": {
+    "name": "红绳系住两个名字",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F8F1E8",
+      "paper2": "#E4D4C2",
+      "accent": "#7A3346",
+      "accentSoft": "#EDDAE0",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#45625E",
+      "c3Soft": "#DAE5E1",
+      "ink": "#1F1719",
+      "deep": "#281B1F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 maritus（丈夫）→ maritare",
+    "origin": "maritus＝成了家的男人",
+    "sense": "两个名字，系到一根绳上"
+  },
+  "scene": {
+    "main": "两家的族谱摊在同一张桌上，长辈用红绳把两个名字系在一处，绳头压进册页里；底下两行小字是见证人的名字——从此查谱，一个人总能翻到另一个人",
+    "sub": "系上了，就不再是两本谱",
+    "template": "marriage",
+    "labels": [
+      "系在一处"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "marry",
+      "p": "/ˈmæri/",
+      "m": "结婚、嫁娶"
+    },
+    {
+      "pos": "adj.",
+      "w": "married",
+      "p": "/ˈmærid/",
+      "m": "已婚的"
+    },
+    {
+      "pos": "n.",
+      "w": "remarriage",
+      "p": "/ˌriːˈmærɪdʒ/",
+      "m": "再婚"
+    },
+    {
+      "pos": "n.",
+      "w": "spouse",
+      "p": "/spaʊs/",
+      "m": "配偶"
+    },
+    {
+      "pos": "n.",
+      "w": "wedding",
+      "p": "/ˈwedɪŋ/",
+      "m": "婚礼"
+    },
+    {
+      "pos": "n.",
+      "w": "divorce",
+      "p": "/dɪˈvɔːs/",
+      "m": "离婚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "marriage certificate",
+      "meaning": "结婚证"
+    },
+    {
+      "pattern": "a happy marriage",
+      "meaning": "幸福的婚姻"
+    },
+    {
+      "pattern": "by marriage",
+      "meaning": "因婚姻关系（成为亲属）"
+    },
+    {
+      "pattern": "marriage of A and B",
+      "meaning": "A 与 B 的结合"
+    },
+    {
+      "pattern": "arranged marriage",
+      "meaning": "包办婚姻"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their {{w}} has lasted forty years.",
+      "cn": "他们的婚姻持续了四十年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} is built on trust.",
+      "cn": "好的婚姻建立在信任之上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They applied for a {{w}} certificate yesterday.",
+      "cn": "他们昨天申请了结婚证。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is her cousin by {{w}}.",
+      "cn": "按婚姻关系算，他是她的表亲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "marry 不加 with",
+      "text": "「和某人结婚」是 marry sb 或 get married to sb，不用 marry with。",
+      "wrong": "She married with a doctor.",
+      "right": "She married a doctor."
+    },
+    {
+      "tip": "married to，不是 married with",
+      "text": "表示状态用 be married to sb。",
+      "wrong": "He is married with her.",
+      "right": "He is married to her."
+    },
+    {
+      "tip": "marriage 可数",
+      "text": "具体一段婚姻可数：a happy marriage / two marriages；抽象概念不可数。",
+      "wrong": "They have a happy marriage life.（更常说 married life）",
+      "right": "They have a happy marriage. / their married life"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "marriage",
+        "婚姻（状态、制度）",
+        "a happy marriage"
+      ],
+      [
+        "wedding",
+        "婚礼（那一天）",
+        "attend a wedding"
+      ],
+      [
+        "engagement",
+        "订婚",
+        "break off an engagement"
+      ],
+      [
+        "divorce",
+        "离婚",
+        "file for divorce"
+      ],
+      [
+        "couple",
+        "一对夫妻/情侣",
+        "a young couple"
+      ],
+      [
+        "spouse",
+        "配偶（正式、法律）",
+        "the spouse of the employee"
+      ]
+    ],
+    "chant": "婚姻状态 marriage，婚礼那天 wedding，订婚礼 engagement，离了 divorce，一对 couple，法律配偶 spouse。"
+  },
+  "fills": [
+    {
+      "sentence": "They celebrated forty years of ___.",
+      "answer": "marriage",
+      "hint": "婚姻"
+    },
+    {
+      "sentence": "She ___ a doctor last spring.",
+      "answer": "married",
+      "hint": "动词：marry sb"
+    },
+    {
+      "sentence": "More than 200 guests came to the ___.",
+      "answer": "wedding",
+      "hint": "辨析：婚礼"
+    },
+    {
+      "sentence": "They are getting a ___ next month.",
+      "answer": "divorce",
+      "hint": "辨析：离婚"
+    },
+    {
+      "sentence": "Please fill in your ___'s name.",
+      "answer": "spouse",
+      "hint": "辨析：配偶"
+    }
+  ],
+  "review": [
+    "复述族谱上红绳系两个名字的画面",
+    "记住 maritus＝成了家的男人",
+    "分清 marriage / wedding / spouse",
+    "记牢 marry sb、be married to"
+  ],
+  "writeSample": "Two family registers lie open on one table, an elder ties the two names together with red thread and tucks the ends into the pages; below run the witnesses' names — from now on, look up one and you always reach the other."
+}

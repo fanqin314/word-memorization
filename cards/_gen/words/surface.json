@@ -1,0 +1,211 @@
+{
+  "word": "surface",
+  "ipaUK": "ˈsɜːfɪs",
+  "ipaUS": "ˈsɜːrfɪs",
+  "pos": "n./v.",
+  "gloss": "表面 · 水面 · 浮现",
+  "skin": {
+    "name": "只看得见上面那层冰",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F3F5F2",
+      "paper2": "#D9DEDA",
+      "accent": "#3E6478",
+      "accentSoft": "#D9E3E9",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#4E6A5E",
+      "c3Soft": "#DEE7E1",
+      "ink": "#191F22",
+      "deep": "#1F282E"
+    }
+  },
+  "root": {
+    "stem": "sur-（在上）+ face（面）",
+    "origin": "surface＝浮在上面的那一层",
+    "sense": "看得见的只有这一层"
+  },
+  "scene": {
+    "main": "湖面结了薄冰，一块石头扔上去砸出白痕，裂纹往四下散开；冰底下鱼还在慢慢游，尾巴扫过暗处——眼睛只能停在上面这层",
+    "sub": "看得见的是这一层，看不见的在下面",
+    "template": "surface",
+    "labels": [
+      "上面这一层"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "superficial",
+      "p": "/ˌsuːpəˈfɪʃl/",
+      "m": "表面的、肤浅的"
+    },
+    {
+      "pos": "adv.",
+      "w": "superficially",
+      "p": "/ˌsuːpəˈfɪʃəli/",
+      "m": "表面上地"
+    },
+    {
+      "pos": "n.",
+      "w": "face",
+      "p": "/feɪs/",
+      "m": "脸、表面"
+    },
+    {
+      "pos": "v.",
+      "w": "surface",
+      "p": "/ˈsɜːfɪs/",
+      "m": "浮现、露出水面"
+    },
+    {
+      "pos": "n.",
+      "w": "surf",
+      "p": "/sɜːf/",
+      "m": "浪（同源：水面上的）"
+    },
+    {
+      "pos": "prep.",
+      "w": "sur-",
+      "p": "/sɜː/",
+      "m": "（前缀）在上、超过"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the surface",
+      "meaning": "表面上（实际未必如此）"
+    },
+    {
+      "pattern": "surface area",
+      "meaning": "表面积"
+    },
+    {
+      "pattern": "come to the surface",
+      "meaning": "浮出水面、显露"
+    },
+    {
+      "pattern": "the surface of the earth",
+      "meaning": "地球表面"
+    },
+    {
+      "pattern": "below the surface",
+      "meaning": "在表面之下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "On the {{w}}, the plan looks perfect.",
+      "cn": "表面上看，这个计划很完美。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sun heats the {{w}} of the earth.",
+      "cn": "太阳加热地球表面。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The submarine rose to the {{w}}.",
+      "cn": "潜艇浮出水面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Old problems have come to the {{w}} again.",
+      "cn": "老问题又浮出水面了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on the surface 是「表面上」",
+      "text": "表示「看起来如此」时用 on the surface，往往暗示事实不是这样。",
+      "wrong": "In the surface, he is calm.",
+      "right": "On the surface, he is calm."
+    },
+    {
+      "tip": "surface 作动词是「浮现」",
+      "text": "The truth finally surfaced. 不是「把真相放到表面」，而是它自己冒出来。",
+      "wrong": "He surfaced the truth.",
+      "right": "The truth surfaced."
+    },
+    {
+      "tip": "superficial 是形容词",
+      "text": "「肤浅的、表面的」用 superficial：a superficial knowledge。",
+      "wrong": "a surface knowledge",
+      "right": "a superficial knowledge"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "surface",
+        "表面、水面",
+        "on the surface"
+      ],
+      [
+        "face",
+        "脸；正面",
+        "the face of the building"
+      ],
+      [
+        "top",
+        "顶部",
+        "on top of the hill"
+      ],
+      [
+        "exterior",
+        "外部、外表面",
+        "the exterior of the house"
+      ],
+      [
+        "superficial",
+        "表面的、肤浅的（形）",
+        "a superficial view"
+      ],
+      [
+        "appearance",
+        "外观、外表",
+        "judge by appearance"
+      ]
+    ],
+    "chant": "一层表面 surface，人的脸面 face，最上顶部 top，房子外部 exterior，肤浅 superficial，外观 appearance。"
+  },
+  "fills": [
+    {
+      "sentence": "___ the surface, nothing seems wrong.",
+      "answer": "On",
+      "hint": "on the surface"
+    },
+    {
+      "sentence": "A fish jumped to the ___ of the pond.",
+      "answer": "surface",
+      "hint": "水面"
+    },
+    {
+      "sentence": "His knowledge of history is rather ___.",
+      "answer": "superficial",
+      "hint": "辨析：肤浅的"
+    },
+    {
+      "sentence": "Do not judge a person by his ___.",
+      "answer": "appearance",
+      "hint": "辨析：外表"
+    },
+    {
+      "sentence": "The book is on ___ of the shelf.",
+      "answer": "top",
+      "hint": "辨析：顶部"
+    }
+  ],
+  "review": [
+    "复述薄冰上砸出白痕、冰下鱼在游的画面",
+    "记住 sur-（在上）+ face（面）",
+    "分清 surface / superficial / appearance",
+    "记牢 on the surface、come to the surface"
+  ],
+  "writeSample": "Thin ice has formed on the lake; a stone thrown onto it leaves a white scar and cracks spread outward, while beneath the fish still swim slowly, tails brushing the dark — the eye can only rest on this upper layer."
+}

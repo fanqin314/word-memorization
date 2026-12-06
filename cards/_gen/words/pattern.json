@@ -1,0 +1,211 @@
+{
+  "word": "pattern",
+  "ipaUK": "ˈpætn",
+  "ipaUS": "ˈpætərn",
+  "pos": "n./v.",
+  "gloss": "模式 · 图案 · 规律",
+  "skin": {
+    "name": "一摆一摆，摆出规律",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F3EA",
+      "paper2": "#DEDBCC",
+      "accent": "#4B5E6B",
+      "accentSoft": "#DDE2E8",
+      "c2": "#A8834A",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6E4A5A",
+      "c3Soft": "#EADDE3",
+      "ink": "#1A1E22",
+      "deep": "#212730"
+    }
+  },
+  "root": {
+    "stem": "拉丁 patronus（保护人、样板）",
+    "origin": "patronus＝照着做的那个样子",
+    "sense": "一遍遍照着来，就成了规律"
+  },
+  "scene": {
+    "main": "五颗铜球挂在同一个架上，最左边那颗被推起、放手，一下一下摆过去，到最右边又弹回来；幅度一点没减，节奏一点没乱——二十秒里，同一件事重复了六遍",
+    "sub": "重复到你能预判，就叫规律",
+    "template": "pattern",
+    "labels": [
+      "一遍遍重复"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pattern",
+      "p": "/ˈpætn/",
+      "m": "模式、图案"
+    },
+    {
+      "pos": "adj.",
+      "w": "patterned",
+      "p": "/ˈpætnd/",
+      "m": "有图案的"
+    },
+    {
+      "pos": "n.",
+      "w": "patron",
+      "p": "/ˈpeɪtrən/",
+      "m": "赞助人、老主顾（同根）"
+    },
+    {
+      "pos": "adj.",
+      "w": "patronizing",
+      "p": "/ˈpætrənaɪzɪŋ/",
+      "m": "居高临下的"
+    },
+    {
+      "pos": "n.",
+      "w": "model",
+      "p": "/ˈmɒdl/",
+      "m": "模型、样板"
+    },
+    {
+      "pos": "n.",
+      "w": "regularity",
+      "p": "/ˌreɡjuˈlærəti/",
+      "m": "规律性"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pattern of",
+      "meaning": "……的模式"
+    },
+    {
+      "pattern": "behaviour pattern",
+      "meaning": "行为模式"
+    },
+    {
+      "pattern": "weather pattern",
+      "meaning": "天气规律"
+    },
+    {
+      "pattern": "follow a pattern",
+      "meaning": "按某种模式"
+    },
+    {
+      "pattern": "pattern of trade",
+      "meaning": "贸易格局"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists found a clear {{w}} in the data.",
+      "cn": "科学家在数据中发现了清晰的规律。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His sleeping {{w}} changed after the exam.",
+      "cn": "考试后他的睡眠规律变了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cloth has a flower {{w}}.",
+      "cn": "这块布上有花纹图案。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The same {{w}} appears again and again.",
+      "cn": "同一种模式反复出现。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pattern 是「反复出现的形」",
+      "text": "既指视觉花纹，也指行为/数据的规律；说「一次」不用 pattern。",
+      "wrong": "He made a pattern of mistake yesterday.",
+      "right": "He keeps repeating the same pattern of mistakes."
+    },
+    {
+      "tip": "别和 model 混",
+      "text": "pattern 是「照着重复的样子」，model 是「模型、模范」。",
+      "wrong": "This is a pattern of the new car.",
+      "right": "This is a model of the new car."
+    },
+    {
+      "tip": "发音别丢 t",
+      "text": "pattern 读 /ˈpætn/，中间那个 t 很轻但要有，别读成 /ˈpæən/。",
+      "wrong": "/ˈpæərn/",
+      "right": "/ˈpætərn/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pattern",
+        "模式、图案（重复的形）",
+        "a pattern of behaviour"
+      ],
+      [
+        "model",
+        "模型、模范",
+        "a role model"
+      ],
+      [
+        "design",
+        "设计（有意的安排）",
+        "a floral design"
+      ],
+      [
+        "trend",
+        "趋势（往一个方向走）",
+        "a rising trend"
+      ],
+      [
+        "regularity",
+        "规律性",
+        "with regularity"
+      ],
+      [
+        "habit",
+        "习惯（个人行为）",
+        "a bad habit"
+      ]
+    ],
+    "chant": "重复的形 pattern，模型模范 model，有意设计 design，走向趋势 trend，规律性 regularity，个人习惯 habit。"
+  },
+  "fills": [
+    {
+      "sentence": "Researchers found a clear ___ in the sales data.",
+      "answer": "pattern",
+      "hint": "数据规律"
+    },
+    {
+      "sentence": "The wallpaper has a small flower ___.",
+      "answer": "pattern",
+      "hint": "花纹图案"
+    },
+    {
+      "sentence": "There is a rising ___ in online shopping.",
+      "answer": "trend",
+      "hint": "辨析：趋势"
+    },
+    {
+      "sentence": "She is a role ___ for young girls.",
+      "answer": "model",
+      "hint": "辨析：模范"
+    },
+    {
+      "sentence": "Reading before bed is a good ___.",
+      "answer": "habit",
+      "hint": "辨析：习惯"
+    }
+  ],
+  "review": [
+    "复述五颗铜球一摆一摆重复的画面",
+    "记住 patronus＝照着做的那个样子",
+    "分清 pattern / model / trend / habit",
+    "记牢 a pattern of behaviour"
+  ],
+  "writeSample": "Five brass balls hang from one frame; the leftmost is lifted and released, swings across, and bounces back from the far end — the arc undiminished, the rhythm unbroken: in twenty seconds the same thing happens six times."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "instead",
+  "ipaUK": "ɪnˈsted",
+  "ipaUS": "ɪnˈsted",
+  "pos": "adv.",
+  "gloss": "代替 · 反而 · 却",
+  "skin": {
+    "name": "原来那杯的位置，换了这一杯",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 94,
+    "palette": {
+      "paper": "#F6F3EA",
+      "paper2": "#DFDBCB",
+      "accent": "#45536B",
+      "accentSoft": "#DDE1E9",
+      "c2": "#A8823F",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6E62",
+      "c3Soft": "#DCE7E2",
+      "ink": "#1B1E26",
+      "deep": "#222732"
+    }
+  },
+  "root": {
+    "stem": "in + stead（位置、地方）",
+    "origin": "stead＝位置，in stead＝站在那个位置上",
+    "sense": "原来那个位置，换成这一个"
+  },
+  "scene": {
+    "main": "早餐桌上牛奶盒是空的，有人把一杯豆浆推过去，杯底正好压住原来那圈奶渍；谁也没提牛奶——那个位置，现在站着别人",
+    "sub": "位置只有一个，站上去的人换了",
+    "template": "instead",
+    "labels": [
+      "占住那个位置"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stead",
+      "p": "/sted/",
+      "m": "（古）位置、地方"
+    },
+    {
+      "pos": "adv.",
+      "w": "instead of",
+      "p": "/ɪnˈsted əv/",
+      "m": "（短语）代替、而不是"
+    },
+    {
+      "pos": "adj.",
+      "w": "steadfast",
+      "p": "/ˈstedfɑːst/",
+      "m": "坚定的（站得稳）"
+    },
+    {
+      "pos": "adv.",
+      "w": "steadily",
+      "p": "/ˈstedəli/",
+      "m": "稳定地"
+    },
+    {
+      "pos": "n.",
+      "w": "steady",
+      "p": "/ˈstedi/",
+      "m": "稳定的、稳住的"
+    },
+    {
+      "pos": "n.",
+      "w": "homestead",
+      "p": "/ˈhəʊmsted/",
+      "m": "家园、农庄"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "instead of",
+      "meaning": "代替、而不是（后接名词/动名词）"
+    },
+    {
+      "pattern": "instead of doing",
+      "meaning": "而不是做……"
+    },
+    {
+      "pattern": "do sth instead",
+      "meaning": "改做某事"
+    },
+    {
+      "pattern": "take the bus instead",
+      "meaning": "改坐公交"
+    },
+    {
+      "pattern": "rather than",
+      "meaning": "（近义）而不是"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should walk {{w}} of driving for short trips.",
+      "cn": "短途出行我们应该走路而不是开车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He didn't answer; he smiled {{w}}.",
+      "cn": "他没回答，反而笑了笑。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is no coffee, so I will have tea {{w}}.",
+      "cn": "没有咖啡了，那我改喝茶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} of complaining, she started to fix it.",
+      "cn": "她没有抱怨，而是动手修理。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "instead 是副词，instead of 是介词",
+      "text": "instead 单独用，放句末或句首；后面要接名词/动名词时用 instead of。",
+      "wrong": "I stayed home instead go out.",
+      "right": "I stayed home instead of going out."
+    },
+    {
+      "tip": "instead 不修饰名词",
+      "text": "instead 不能直接放在名词前，那是 instead of 的活。",
+      "wrong": "I bought instead book.",
+      "right": "I bought a book instead. / I bought a book instead of a magazine."
+    },
+    {
+      "tip": "instead of 后接动名词",
+      "text": "动词要用 -ing 形式：instead of going，不是 instead of go。",
+      "wrong": "instead of go",
+      "right": "instead of going"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "instead",
+        "（副词）而是、改而",
+        "I stayed instead."
+      ],
+      [
+        "instead of",
+        "（介词）代替、而不是",
+        "instead of coffee"
+      ],
+      [
+        "rather than",
+        "而不是（对比选择）",
+        "rather than stay"
+      ],
+      [
+        "in place of",
+        "代替（较正式）",
+        "in place of the old one"
+      ],
+      [
+        "replace",
+        "（动词）替换",
+        "replace A with B"
+      ],
+      [
+        "substitute",
+        "（动/名）替代",
+        "substitute for sugar"
+      ]
+    ],
+    "chant": "改而 instead，而不是 instead of，对比选择 rather than，正式代替 in place of，动词替换 replace，替代品 substitute。"
+  },
+  "fills": [
+    {
+      "sentence": "There was no milk, so I drank water ___.",
+      "answer": "instead",
+      "hint": "副词：改而"
+    },
+    {
+      "sentence": "He played football ___ of studying.",
+      "answer": "instead",
+      "hint": "instead of + 动名词"
+    },
+    {
+      "sentence": "She chose tea ___ than coffee.",
+      "answer": "rather",
+      "hint": "辨析：rather than"
+    },
+    {
+      "sentence": "We ___ the old windows with new ones.",
+      "answer": "replace",
+      "hint": "辨析：动词替换"
+    },
+    {
+      "sentence": "You can use honey as a ___ for sugar.",
+      "answer": "substitute",
+      "hint": "辨析：替代品"
+    }
+  ],
+  "review": [
+    "复述豆浆那杯压住奶渍的画面",
+    "记住 stead＝位置，instead 就是「站在那个位置上」",
+    "分清 instead / instead of / rather than",
+    "记牢 instead of 后接动名词"
+  ],
+  "writeSample": "At the breakfast table the milk carton is empty, so someone pushes a glass of soy milk across until its base covers the old ring left by the milk; nobody mentions the milk — that spot now holds something else."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "detail",
+  "ipaUK": "ˈdiːteɪl",
+  "ipaUS": "ˈdiːteɪl",
+  "pos": "n./v.",
+  "gloss": "细节 · 详情 · 详细说明",
+  "skin": {
+    "name": "一枚螺丝撑住整块表",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F5F4EC",
+      "paper2": "#DDDCD1",
+      "accent": "#4E5C66",
+      "accentSoft": "#DFE2E6",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#6E4A5A",
+      "c3Soft": "#EADDE3",
+      "ink": "#1B1E21",
+      "deep": "#22272C"
+    }
+  },
+  "root": {
+    "stem": "法语 détailler ← tailler（切）",
+    "origin": "détailler＝切成一小块一小块",
+    "sense": "整件事拆到最小那一片"
+  },
+  "scene": {
+    "main": "修表匠把机芯拆开，齿轮一枚枚摆进小格盘，镊子夹起最后一颗螺丝放进第六格；整块表能不能走，就压在这颗螺丝上",
+    "sub": "拆到最小那一片，才看得见成败",
+    "template": "detail",
+    "labels": [
+      "最小那一片"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "detailed",
+      "p": "/ˈdiːteɪld/",
+      "m": "详细的"
+    },
+    {
+      "pos": "n.",
+      "w": "tailor",
+      "p": "/ˈteɪlə(r)/",
+      "m": "裁缝（同根 tailler 切）"
+    },
+    {
+      "pos": "n.",
+      "w": "retail",
+      "p": "/ˈriːteɪl/",
+      "m": "零售（再切一次卖）"
+    },
+    {
+      "pos": "v.",
+      "w": "entail",
+      "p": "/ɪnˈteɪl/",
+      "m": "需要、牵涉"
+    },
+    {
+      "pos": "n.",
+      "w": "particular",
+      "p": "/pəˈtɪkjələ(r)/",
+      "m": "细节、项目（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "element",
+      "p": "/ˈelɪmənt/",
+      "m": "要素、成分"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in detail",
+      "meaning": "详细地"
+    },
+    {
+      "pattern": "go into detail",
+      "meaning": "详谈、细说"
+    },
+    {
+      "pattern": "attention to detail",
+      "meaning": "注重细节"
+    },
+    {
+      "pattern": "detail by detail",
+      "meaning": "一点一点地"
+    },
+    {
+      "pattern": "every detail",
+      "meaning": "每个细节"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please explain the plan in {{w}}.",
+      "cn": "请详细说明这个计划。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She described the accident in great {{w}}.",
+      "cn": "她非常详细地描述了那场事故。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I won't go into {{w}} now.",
+      "cn": "我现在不细说了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} of the design was checked twice.",
+      "cn": "设计的每个细节都检查了两遍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in detail 不加 s",
+      "text": "「详细地」是 in detail，不是 in details。",
+      "wrong": "Please tell me in details.",
+      "right": "Please tell me in detail."
+    },
+    {
+      "tip": "detail 可数可数看语境",
+      "text": "具体一项项细节可数（the details of the plan），抽象地谈「细节」不可数（attention to detail）。",
+      "wrong": "He has great attention to details.",
+      "right": "He has great attention to detail."
+    },
+    {
+      "tip": "detailed 是形容词",
+      "text": "「详细的报告」是 a detailed report，不是 a detail report。",
+      "wrong": "a detail report",
+      "right": "a detailed report"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "detail",
+        "细节（一小片）",
+        "in detail"
+      ],
+      [
+        "particular",
+        "细节、项目（较正式）",
+        "in every particular"
+      ],
+      [
+        "element",
+        "要素、成分",
+        "a key element"
+      ],
+      [
+        "factor",
+        "因素（影响结果）",
+        "a key factor"
+      ],
+      [
+        "feature",
+        "特点、特征",
+        "a special feature"
+      ],
+      [
+        "specifics",
+        "具体细节（复数）",
+        "discuss the specifics"
+      ]
+    ],
+    "chant": "一小片 detail，正式细节 particular，构成要素 element，影响因素 factor，特点 feature，具体事项 specifics。"
+  },
+  "fills": [
+    {
+      "sentence": "Describe the room in ___, please.",
+      "answer": "detail",
+      "hint": "in detail 详细地"
+    },
+    {
+      "sentence": "She gave a ___ account of the trip.",
+      "answer": "detailed",
+      "hint": "形容词：详细的"
+    },
+    {
+      "sentence": "Price is a key ___ in our decision.",
+      "answer": "factor",
+      "hint": "辨析：因素"
+    },
+    {
+      "sentence": "The phone has a useful new ___.",
+      "answer": "feature",
+      "hint": "辨析：功能特点"
+    },
+    {
+      "sentence": "Let's discuss the ___ later.",
+      "answer": "specifics",
+      "hint": "辨析：具体细节"
+    }
+  ],
+  "review": [
+    "复述修表匠拆机芯、镊子夹螺丝的画面",
+    "记住 tailler＝切，detail 就是切成一小块",
+    "分清 detail / factor / feature",
+    "记牢 in detail 不加 s"
+  ],
+  "writeSample": "A watchmaker opens the movement and lays the gears one by one into a small tray, tweezers lifting the last screw into the sixth compartment; whether the whole watch runs rests on that single screw."
+}

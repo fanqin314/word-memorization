@@ -1,0 +1,211 @@
+{
+  "word": "method",
+  "ipaUK": "ˈmeθəd",
+  "ipaUS": "ˈmeθəd",
+  "pos": "n.",
+  "gloss": "方法 · 办法 · 条理",
+  "skin": {
+    "name": "顺着签子栽秧",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F2E7",
+      "paper2": "#E0D9C6",
+      "accent": "#3F5F4E",
+      "accentSoft": "#DCE6DF",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#4E5A78",
+      "c3Soft": "#DEE2EA",
+      "ink": "#1A211C",
+      "deep": "#222A23"
+    }
+  },
+  "root": {
+    "stem": "希腊 meta-（沿着）+ hodos（路）",
+    "origin": "hodos＝路，meta-hodos＝顺着这条路走",
+    "sense": "不是瞎干，有路数"
+  },
+  "scene": {
+    "main": "老农天没亮先在田里插一排竹签，间距一样宽；天亮后全村顺着签子栽秧，一行不歪——不是随便插，是照着路走",
+    "sub": "照着路走，比使蛮力快",
+    "template": "method",
+    "labels": [
+      "照着路走"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "methodical",
+      "p": "/məˈθɒdɪkl/",
+      "m": "有条理的"
+    },
+    {
+      "pos": "adv.",
+      "w": "methodically",
+      "p": "/məˈθɒdɪkli/",
+      "m": "有条不紊地"
+    },
+    {
+      "pos": "n.",
+      "w": "methodology",
+      "p": "/ˌmeθəˈdɒlədʒi/",
+      "m": "方法论"
+    },
+    {
+      "pos": "n.",
+      "w": "period",
+      "p": "/ˈpɪəriəd/",
+      "m": "时期（peri 环绕 + hodos 路）"
+    },
+    {
+      "pos": "n.",
+      "w": "episode",
+      "p": "/ˈepɪsəʊd/",
+      "m": "一集、一段（eis 进入 + hodos 路）"
+    },
+    {
+      "pos": "n.",
+      "w": "way",
+      "p": "/weɪ/",
+      "m": "方式（更口语）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a method of",
+      "meaning": "……的方法"
+    },
+    {
+      "pattern": "teaching method",
+      "meaning": "教学方法"
+    },
+    {
+      "pattern": "scientific method",
+      "meaning": "科学方法"
+    },
+    {
+      "pattern": "try a new method",
+      "meaning": "试一种新办法"
+    },
+    {
+      "pattern": "by this method",
+      "meaning": "用这种方法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need a better {{w}} of learning words.",
+      "cn": "我们需要更好的背单词方法。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} has been used for centuries.",
+      "cn": "这种方法已经用了几个世纪。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What {{w}} do you use to relax?",
+      "cn": "你用什么方法放松？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The results depend on the {{w}} you choose.",
+      "cn": "结果取决于你选的方法。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a method of doing",
+      "text": "「做某事的方法」用 a method of doing sth 或 a method for doing sth。",
+      "wrong": "a method to solve it（较少见）",
+      "right": "a method of solving it"
+    },
+    {
+      "tip": "method 与 way 的差别",
+      "text": "method 偏系统、有步骤；way 更随口。写作里说「科学方法」用 method。",
+      "wrong": "the scientific way（也可，但专有说法是 scientific method）",
+      "right": "the scientific method"
+    },
+    {
+      "tip": "别写成 methode",
+      "text": "英语拼写是 method，不是法语式 methode。",
+      "wrong": "methode",
+      "right": "method"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "method",
+        "方法（有步骤、系统）",
+        "a method of teaching"
+      ],
+      [
+        "way",
+        "方式（最通用）",
+        "a better way"
+      ],
+      [
+        "approach",
+        "思路、路径（看问题的角度）",
+        "a new approach to"
+      ],
+      [
+        "means",
+        "手段（工具、途径）",
+        "a means of transport"
+      ],
+      [
+        "technique",
+        "技巧（具体操作手法）",
+        "a painting technique"
+      ],
+      [
+        "strategy",
+        "策略（整体打法）",
+        "a marketing strategy"
+      ]
+    ],
+    "chant": "系统方法 method，通用方式 way，看问题 approach，工具手段 means，操作技巧 technique，整体策略 strategy。"
+  },
+  "fills": [
+    {
+      "sentence": "This ___ of teaching works well with kids.",
+      "answer": "method",
+      "hint": "a method of doing"
+    },
+    {
+      "sentence": "There must be a better ___ to do it.",
+      "answer": "way",
+      "hint": "辨析：方式"
+    },
+    {
+      "sentence": "We need a new ___ to this problem.",
+      "answer": "approach",
+      "hint": "辨析：思路"
+    },
+    {
+      "sentence": "The bicycle is a cheap means of ___.",
+      "answer": "transport",
+      "hint": "辨析：交通手段"
+    },
+    {
+      "sentence": "She learned a new painting ___.",
+      "answer": "technique",
+      "hint": "辨析：技巧"
+    }
+  ],
+  "review": [
+    "复述天亮前插竹签、全村顺着栽秧的画面",
+    "记住 hodos＝路，method 就是顺着这条路走",
+    "分清 method / way / approach / means",
+    "记牢 a method of doing"
+  ],
+  "writeSample": "Before dawn an old farmer sets a row of bamboo pegs across the field at even spacing; when the light comes the whole village plants along those pegs, not one row crooked — no random work, a path being followed."
+}

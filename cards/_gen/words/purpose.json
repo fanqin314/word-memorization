@@ -1,0 +1,217 @@
+{
+  "word": "purpose",
+  "ipaUK": "ˈpɜːpəs",
+  "ipaUS": "ˈpɜːrpəs",
+  "pos": "n.",
+  "gloss": "目的 · 意图 · 用途",
+  "skin": {
+    "name": "所有力气都朝那一点",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rays",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F1E6",
+      "paper2": "#E5D5C0",
+      "accent": "#6E3B52",
+      "accentSoft": "#EBDCE2",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#45625E",
+      "c3Soft": "#DAE5E1",
+      "ink": "#1F181C",
+      "deep": "#281C22"
+    }
+  },
+  "root": {
+    "stem": "pur-（向前）+ pos（放）",
+    "origin": "proponere＝把东西放到前面",
+    "sense": "眼前立着一点，全都朝它去"
+  },
+  "scene": {
+    "main": "靶场尽头立着一块靶，红心用朱砂描过两遍；射手的箭头始终对着那点，旁边地上堆着射偏的箭——偏多少次都不算，眼睛只认那一处",
+    "sub": "前面立着那一点，手才知道往哪去",
+    "template": "purpose",
+    "labels": [
+      "只认那一处"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "purposeful",
+      "p": "/ˈpɜːpəsfl/",
+      "m": "有目的的、果断的"
+    },
+    {
+      "pos": "adv.",
+      "w": "purposely",
+      "p": "/ˈpɜːpəsli/",
+      "m": "故意地"
+    },
+    {
+      "pos": "adv.",
+      "w": "purposely",
+      "p": "/ˈpɜːpəsli/",
+      "m": "特意地"
+    },
+    {
+      "pos": "adv.",
+      "w": "on purpose",
+      "p": "/ɒn ˈpɜːpəs/",
+      "m": "（短语）故意"
+    },
+    {
+      "pos": "v.",
+      "w": "propose",
+      "p": "/prəˈpəʊz/",
+      "m": "提议、求婚（放到前面）"
+    },
+    {
+      "pos": "v.",
+      "w": "purpose",
+      "p": "/ˈpɜːpəs/",
+      "m": "（罕）打算"
+    },
+    {
+      "pos": "n.",
+      "w": "aim",
+      "p": "/eɪm/",
+      "m": "目标、瞄准"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on purpose",
+      "meaning": "故意地"
+    },
+    {
+      "pattern": "for the purpose of",
+      "meaning": "为了……的目的"
+    },
+    {
+      "pattern": "serve a purpose",
+      "meaning": "有用、起作用"
+    },
+    {
+      "pattern": "main purpose",
+      "meaning": "主要目的"
+    },
+    {
+      "pattern": "with the purpose of",
+      "meaning": "以……为目的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The main {{w}} of this letter is to say thank you.",
+      "cn": "这封信的主要目的是道谢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He broke the window on {{w}}.",
+      "cn": "他故意打碎了窗户。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} of your visit?",
+      "cn": "你此行的目的是什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The building now serves a different {{w}}.",
+      "cn": "这栋楼现在有别的用途。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on purpose 是故意",
+      "text": "on purpose（故意）与 by accident（意外）相对；别写成 in purpose。",
+      "wrong": "He did it in purpose.",
+      "right": "He did it on purpose."
+    },
+    {
+      "tip": "for the purpose of doing",
+      "text": "后面接动名词：for the purpose of improving，不是 to improve（虽也可但搭配固定）。",
+      "wrong": "for the purpose to improve",
+      "right": "for the purpose of improving"
+    },
+    {
+      "tip": "purpose 与 propose 同根不同义",
+      "text": "propose 是「提议、求婚」，purpose 是「目的」，别混。",
+      "wrong": "He purposed to her.",
+      "right": "He proposed to her."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "purpose",
+        "目的（做事的用意）",
+        "on purpose"
+      ],
+      [
+        "aim",
+        "目标（要打中的那一点）",
+        "the aim of the study"
+      ],
+      [
+        "goal",
+        "目标（要达成的事）",
+        "achieve a goal"
+      ],
+      [
+        "intention",
+        "意图（心里打算）",
+        "have no intention of"
+      ],
+      [
+        "target",
+        "指标、靶子",
+        "hit the target"
+      ],
+      [
+        "function",
+        "功能、用途",
+        "the function of the heart"
+      ]
+    ],
+    "chant": "用意目的 purpose，瞄准目标 aim，要达成 goal，心里意图 intention，靶子指标 target，功能用途 function。"
+  },
+  "fills": [
+    {
+      "sentence": "She left early on ___.",
+      "answer": "purpose",
+      "hint": "on purpose 故意"
+    },
+    {
+      "sentence": "The ___ of the meeting is to plan next year.",
+      "answer": "purpose",
+      "hint": "目的"
+    },
+    {
+      "sentence": "Our ___ is to double sales in two years.",
+      "answer": "goal",
+      "hint": "辨析：目标"
+    },
+    {
+      "sentence": "He had no ___ of changing his mind.",
+      "answer": "intention",
+      "hint": "辨析：意图"
+    },
+    {
+      "sentence": "The heart's main ___ is to pump blood.",
+      "answer": "function",
+      "hint": "辨析：功能"
+    }
+  ],
+  "review": [
+    "复述靶心描朱砂、地上堆着偏箭的画面",
+    "记住 pos＝放，purpose 就是放一点在眼前",
+    "分清 purpose / aim / goal / intention",
+    "记牢 on purpose、for the purpose of"
+  ],
+  "writeSample": "At the far end of the range stands a target, its red centre traced twice with vermilion; the archer's arrow points at that spot always, and beside him on the ground lie the arrows that missed — misses do not count, the eye knows only that one place."
+}
