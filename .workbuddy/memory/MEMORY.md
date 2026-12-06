@@ -6,6 +6,8 @@
 - 两件套：`cards/_gen/words/<w>.json`（数据）+ `cards/_gen/heroes/<w>.js`（眉头，用 `hero-kit`）→ `node cards/_gen/build.js <w...> --force`。有 `mobile/img/atlas/<w>.webp` 就自动走插画，`scenes/<w>.js` 变死代码，不必写。
 - JSON 契约（强校验）：family 6~8、collocations 5、examples 4、pitfalls 3、compare.rows 5~6、fills 5、review 4。
 - 例句占位符**只有 `{{w}}`**；变形自己写后缀（y 结尾动词用 must/will/can + 原形）。写完必跑 `grep -rho '{{[a-z]*}}' cards/_gen/words/*.json | sort | uniq -c`。
+- **fills 的 5 句每条必须含 `___`**，漏一处 `build.js` 会报「填空题缺少 ___ 占位」并**中断整个 build**（后续词全部不生成）。批量写完先跑一遍检查脚本。
+- `writeSample` 必须 >20 字符，短句最容易翻车（'What is your {{w}}?' 只有 18）。句首大写的词（Let/Ask/Think）要把 `{{w}}` 挪进句中，否则没有占位符。
 - 文案必须**先看图再写**：词光图是通用场景插画，不针对词义生成，先写文案再套图必错位。
 
 ## 文案分工与版面（2026-12-06 用户要求）
@@ -28,8 +30,13 @@
 - 释义胶囊压住 hero 的 y111~161 / x225~675，道具放两侧或 y>165。
 
 ## 选词与取图
-- 取图顺序：Word Atlas（`raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/img/<w>.webp`，CC BY 4.0）→ 其它 CC0/CC BY → AI 生成 → 手绘。
-- 索引 7298 词 ≠ 有图数，实测仅约 83% 真有图（判定要发 HEAD）。网络整体挂时用离线法：`mobile/img/atlas/*.webp` 与 `cards/*/*.html` 求差集。
+- **选词必须对齐 `cards/_gen/data/cet4.txt`（四级大纲 4524 词）+ atlas 的 `cefr` 字段分层**，按 A1→A2→B1→B2 推进。**不要按 atlas 词库字母序挑**——前 9 轮那么做导致完成度倒金字塔（A1 61%/A2 10%/B1 14%/B2 8%）。
+  - atlas 每条 `words[i] = [word_lower, word, zh, ipa, cefr(0~5), topic(索引), media]`；CEFR 映射 `['A1','A2','B1','B2','C1','C2']`，topic 查 `idx['topics']`。
+  - 剔除：纯虚词/代词/数词（about/and/by/eighteen/first…）、专有名词（国名/语言/月份/星期）、助动词变体。
+- 取图顺序：Word Atlas（`api.github.com/repos/designfuchen/word-atlas/contents/public/atlas/img/<w>.webp` 取 base64 `content`，最稳；raw/jsdelivr 常 502）→ 其它 CC0/CC BY → AI 生成 → 手绘。
+- **批量下载 >50 张必须带 token**（`Authorization: Bearer <PAT>`，PAT 从 `git credential fill` 取），否则中途 GitHub API 403 限流。403 时退避 2/5/8 秒重试。
+- 下载脚本路径一律写绝对路径（`D:/apt/英语单词/...`），否则从 `.tmp` 运行时图会落到 `.tmp/mobile/img/atlas`。
+- 索引 7298 词 ≠ 有图数，实测约 83% 真有图。网络挂时用离线差集：`mobile/img/atlas/*.webp` 与 `cards/_gen/words/*.json`。
 - 只做四级考纲词；非四级旧卡（手绘 SVG 那批）不管。
 
 ## 移动端性能
