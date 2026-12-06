@@ -7,7 +7,7 @@
   "skin": {
     "name": "大耳朵",
     "hero": "paper",
-    "font": "serif",
+    "font": "sans",
     "motif": "hills",
     "align": "center",
     "wordSize": 62,

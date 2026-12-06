@@ -7,7 +7,7 @@
   "skin": {
     "name": "回头看",
     "hero": "paper",
-    "font": "serif",
+    "font": "sans",
     "motif": "waves",
     "align": "center",
     "wordSize": 74,
