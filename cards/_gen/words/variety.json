@@ -1,0 +1,211 @@
+{
+  "word": "variety",
+  "ipaUK": "vəˈraɪəti",
+  "ipaUS": "vəˈraɪəti",
+  "pos": "n.",
+  "gloss": "多样 · 种类 · 品种",
+  "skin": {
+    "name": "摆在一起，才看出多",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F3E6",
+      "paper2": "#E5DAC2",
+      "accent": "#7A5A3E",
+      "accentSoft": "#EDE4D4",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#8A4A3A",
+      "c3Soft": "#EDDCD6",
+      "ink": "#201A14",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "varius（杂色的）→ varietas",
+    "origin": "varius＝花花的、各样都有",
+    "sense": "摊开来，没有两样是一样的"
+  },
+  "scene": {
+    "main": "水果摊上从橘子到瓜，颜色深浅排了七八种，价签一块块插在中间；挨着摆，才看出这一摊到底有多少样",
+    "sub": "摆在一起，多才显出来",
+    "template": "variety",
+    "labels": [
+      "没有两样一样"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "various",
+      "p": "/ˈveəriəs/",
+      "m": "各种各样的"
+    },
+    {
+      "pos": "v.",
+      "w": "vary",
+      "p": "/ˈveəri/",
+      "m": "变化、不同"
+    },
+    {
+      "pos": "adj.",
+      "w": "variable",
+      "p": "/ˈveəriəbl/",
+      "m": "可变的；变量"
+    },
+    {
+      "pos": "n.",
+      "w": "variation",
+      "p": "/ˌveəriˈeɪʃn/",
+      "m": "变化、变体"
+    },
+    {
+      "pos": "adj.",
+      "w": "varied",
+      "p": "/ˈveərid/",
+      "m": "多样的、有变化的"
+    },
+    {
+      "pos": "n.",
+      "w": "diversity",
+      "p": "/daɪˈvɜːsəti/",
+      "m": "多样性"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a variety of",
+      "meaning": "各种各样的"
+    },
+    {
+      "pattern": "for a variety of reasons",
+      "meaning": "由于种种原因"
+    },
+    {
+      "pattern": "a wide variety of",
+      "meaning": "种类繁多的"
+    },
+    {
+      "pattern": "variety show",
+      "meaning": "综艺节目"
+    },
+    {
+      "pattern": "add variety to",
+      "meaning": "给……增加变化"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop sells a {{w}} of fresh fruit.",
+      "cn": "这家店卖各种新鲜水果。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "People left for a {{w}} of reasons.",
+      "cn": "人们离开的原因各不相同。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The city offers a wide {{w}} of food.",
+      "cn": "这座城市的食物种类很多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need more {{w}} in our daily diet.",
+      "cn": "我们的日常饮食需要更多变化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a variety of + 复数",
+      "text": "a variety of 后接可数名词复数，谓语可用复数。",
+      "wrong": "a variety of fruit（水果作不可数时可，但一般说 fruits）",
+      "right": "a variety of fruits"
+    },
+    {
+      "tip": "variety 与 various",
+      "text": "variety 是名词，various 是形容词：various reasons / a variety of reasons。",
+      "wrong": "for variety reasons",
+      "right": "for various reasons"
+    },
+    {
+      "tip": "the variety of 与 a variety of",
+      "text": "a variety of = 各种各样的；the variety of = ……的多样性（单一整体）。",
+      "wrong": "The variety of books are on sale.（想说各种书）",
+      "right": "A variety of books are on sale. / The variety of books here is amazing."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "variety",
+        "多样、种类（名词）",
+        "a variety of"
+      ],
+      [
+        "various",
+        "各种各样的（形容词）",
+        "various reasons"
+      ],
+      [
+        "diversity",
+        "多样性（差异大）",
+        "cultural diversity"
+      ],
+      [
+        "range",
+        "范围、一系列",
+        "a wide range of"
+      ],
+      [
+        "kind",
+        "种类（口语）",
+        "this kind of"
+      ],
+      [
+        "type",
+        "类型",
+        "blood type"
+      ]
+    ],
+    "chant": "多样 variety，形形色色 various，差异 diversity，范围 range，种类 kind，类型 type。"
+  },
+  "fills": [
+    {
+      "sentence": "The market sells a ___ of vegetables.",
+      "answer": "variety",
+      "hint": "a variety of"
+    },
+    {
+      "sentence": "They left for ___ reasons.",
+      "answer": "various",
+      "hint": "辨析：形容词"
+    },
+    {
+      "sentence": "The city is known for its cultural ___.",
+      "answer": "diversity",
+      "hint": "辨析：多样性"
+    },
+    {
+      "sentence": "The shop offers a wide ___ of services.",
+      "answer": "range",
+      "hint": "辨析：一系列"
+    },
+    {
+      "sentence": "What ___ of music do you like?",
+      "answer": "kind",
+      "hint": "辨析：口语种类"
+    }
+  ],
+  "review": [
+    "复述水果摊七八种颜色排开的画面",
+    "记住 varius＝杂色的、各样都有",
+    "分清 variety / various / diversity",
+    "记牢 a variety of + 复数"
+  ],
+  "writeSample": "At the fruit stall everything from oranges to melons is set out in seven or eight shades, price cards poked in between; only side by side does it show how many kinds this one stall holds."
+}

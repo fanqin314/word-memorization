@@ -1,0 +1,211 @@
+{
+  "word": "generally",
+  "ipaUK": "ˈdʒenərəli",
+  "ipaUS": "ˈdʒenərəli",
+  "pos": "adv.",
+  "gloss": "一般地 · 通常 · 大体上",
+  "skin": {
+    "name": "大体上都这样",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 80,
+    "palette": {
+      "paper": "#F6F4EB",
+      "paper2": "#DDDBCC",
+      "accent": "#4A5E6B",
+      "accentSoft": "#DAE2E8",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6B6A3E",
+      "c3Soft": "#E7E7D4",
+      "ink": "#1A1E21",
+      "deep": "#21272E"
+    }
+  },
+  "root": {
+    "stem": "genus（种类）+ -al + -ly",
+    "origin": "generalis＝就整个类来说",
+    "sense": "不挑个案，说的是大多数"
+  },
+  "scene": {
+    "main": "他每天这个点提着公文包出门，走过同一段碎石路，进同一扇玻璃门；车停在棚里盖着布，一般不常开——大体上都这样",
+    "sub": "说的是大多数，不保证每个",
+    "template": "generally",
+    "labels": [
+      "大体上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "general",
+      "p": "/ˈdʒenrəl/",
+      "m": "一般的；总的"
+    },
+    {
+      "pos": "n.",
+      "w": "general",
+      "p": "/ˈdʒenrəl/",
+      "m": "将军"
+    },
+    {
+      "pos": "v.",
+      "w": "generalize",
+      "p": "/ˈdʒenrəlaɪz/",
+      "m": "概括、泛化"
+    },
+    {
+      "pos": "n.",
+      "w": "generality",
+      "p": "/ˌdʒenəˈræləti/",
+      "m": "普遍性"
+    },
+    {
+      "pos": "adv.",
+      "w": "usually",
+      "p": "/ˈjuːʒuəli/",
+      "m": "通常（近义）"
+    },
+    {
+      "pos": "adv.",
+      "w": "mostly",
+      "p": "/ˈməʊstli/",
+      "m": "大多（近义）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "generally speaking",
+      "meaning": "一般来说"
+    },
+    {
+      "pattern": "generally accepted",
+      "meaning": "普遍接受的"
+    },
+    {
+      "pattern": "generally known",
+      "meaning": "众所周知"
+    },
+    {
+      "pattern": "generally believed that",
+      "meaning": "人们普遍认为"
+    },
+    {
+      "pattern": "more generally",
+      "meaning": "更广泛地说"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} speaking, the plan is workable.",
+      "cn": "总的来说，这个方案可行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is {{w}} agreed that exercise helps.",
+      "cn": "人们普遍认为运动有益。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shops here {{w}} open at nine.",
+      "cn": "这里的店一般九点开门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His view is {{w}} accepted by students.",
+      "cn": "他的观点被学生普遍接受。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "generally speaking 是固定说法",
+      "text": "「一般来说」是 generally speaking，不加 the。",
+      "wrong": "in generally speaking",
+      "right": "generally speaking"
+    },
+    {
+      "tip": "generally 不修饰比较级",
+      "text": "「好得多」用 much better，不用 generally better（除非确实「总体更好」）。",
+      "wrong": "It is generally cheaper than that one.（可，指总体更便宜）",
+      "right": "It is generally cheaper."
+    },
+    {
+      "tip": "generally 与 usually",
+      "text": "generally 偏「总体而言」，usually 偏「习惯上通常」。",
+      "wrong": "He generally goes to bed at ten every day.（可，但更常说 usually）",
+      "right": "He usually goes to bed at ten."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "generally",
+        "一般地、总体而言",
+        "generally speaking"
+      ],
+      [
+        "usually",
+        "通常（习惯上）",
+        "usually gets up at six"
+      ],
+      [
+        "mostly",
+        "大多（数量上）",
+        "mostly students"
+      ],
+      [
+        "commonly",
+        "普遍地（常见）",
+        "commonly used"
+      ],
+      [
+        "normally",
+        "正常情况下",
+        "normally open"
+      ],
+      [
+        "widely",
+        "广泛地",
+        "widely known"
+      ]
+    ],
+    "chant": "总体 generally，习惯 usually，数量 mostly，常见 commonly，正常 normally，广泛 widely。"
+  },
+  "fills": [
+    {
+      "sentence": "___, the weather here is mild.",
+      "answer": "Generally",
+      "hint": "generally speaking"
+    },
+    {
+      "sentence": "It is ___ believed that he will win.",
+      "answer": "generally",
+      "hint": "普遍认为"
+    },
+    {
+      "sentence": "She ___ arrives at eight.",
+      "answer": "usually",
+      "hint": "辨析：习惯上"
+    },
+    {
+      "sentence": "The audience were ___ young people.",
+      "answer": "mostly",
+      "hint": "辨析：大多"
+    },
+    {
+      "sentence": "This tool is ___ used in schools.",
+      "answer": "commonly",
+      "hint": "辨析：普遍使用"
+    }
+  ],
+  "review": [
+    "复述每天同一时间走过碎石路、进同一扇门的画面",
+    "记住 generalis＝就整个类来说",
+    "分清 generally / usually / mostly",
+    "记牢 generally speaking"
+  ],
+  "writeSample": "At this hour each day he leaves with his briefcase, walks the same gravel path and enters the same glass door; the car sits under a cover in its bay, not often driven — that is how it generally goes."
+}

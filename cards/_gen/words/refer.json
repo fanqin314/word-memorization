@@ -1,0 +1,211 @@
+{
+  "word": "refer",
+  "ipaUK": "rɪˈfɜː(r)",
+  "ipaUS": "rɪˈfɜːr",
+  "pos": "v.",
+  "gloss": "提到 · 指向 · 参考",
+  "skin": {
+    "name": "手一指，话就落到那儿",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F3EA",
+      "paper2": "#E1DCCB",
+      "accent": "#4A5E78",
+      "accentSoft": "#DDE2E9",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1A1E24",
+      "deep": "#212730"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ fer（带）→ referre",
+    "origin": "referre＝把话带回去、带到某处",
+    "sense": "话不落在自己身上，落到那儿"
+  },
+  "scene": {
+    "main": "他抬手指向窗外站着的那个人，屋里几个人的目光一起顺过去；话还没说完，指到哪儿，话就落在哪儿",
+    "sub": "手一指，话就有了着落",
+    "template": "refer",
+    "labels": [
+      "指到哪儿"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "reference",
+      "p": "/ˈrefrəns/",
+      "m": "参考、提及"
+    },
+    {
+      "pos": "n.",
+      "w": "referee",
+      "p": "/ˌrefəˈriː/",
+      "m": "裁判；推荐人"
+    },
+    {
+      "pos": "n.",
+      "w": "referendum",
+      "p": "/ˌrefəˈrendəm/",
+      "m": "公投"
+    },
+    {
+      "pos": "v.",
+      "w": "transfer",
+      "p": "/trænsˈfɜː(r)/",
+      "m": "转移（带到别处）"
+    },
+    {
+      "pos": "v.",
+      "w": "confer",
+      "p": "/kənˈfɜː(r)/",
+      "m": "商议（带到一起）"
+    },
+    {
+      "pos": "v.",
+      "w": "infer",
+      "p": "/ɪnˈfɜː(r)/",
+      "m": "推断（往里面带）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "refer to",
+      "meaning": "提到；指的是；参考"
+    },
+    {
+      "pattern": "refer to as",
+      "meaning": "把……称作"
+    },
+    {
+      "pattern": "refer sb to",
+      "meaning": "让某人去找（求助）"
+    },
+    {
+      "pattern": "reference book",
+      "meaning": "参考书"
+    },
+    {
+      "pattern": "with reference to",
+      "meaning": "关于"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The word “it” {{w}}s to the plan above.",
+      "cn": "“it”这个词指的就是上面那个计划。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He often {{w}}s to his childhood in the book.",
+      "cn": "他在书里常提到自己的童年。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} to page 20 for details.",
+      "cn": "详情请看第 20 页。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This kind of plant is {{w}}red to as a weed.",
+      "cn": "这种植物被称作杂草。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "refer to 是固定搭配",
+      "text": "「提到、指的是」必须带 to，不能单独用 refer。",
+      "wrong": "He referred the problem.",
+      "right": "He referred to the problem."
+    },
+    {
+      "tip": "refer to as 是「称作」",
+      "text": "把某物称作……用 refer to sth as。",
+      "wrong": "It is referred as a weed.",
+      "right": "It is referred to as a weed."
+    },
+    {
+      "tip": "refer sb to 是「让某人去找」",
+      "text": "医生「转诊」、前台「让你去找某人」都用 refer sb to。",
+      "wrong": "The doctor referred me the specialist.",
+      "right": "The doctor referred me to a specialist."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "refer",
+        "提到、指向（动词）",
+        "refer to"
+      ],
+      [
+        "mention",
+        "提一句（不展开）",
+        "mention the name"
+      ],
+      [
+        "point",
+        "指向（用手）",
+        "point at the map"
+      ],
+      [
+        "consult",
+        "查阅、咨询",
+        "consult a dictionary"
+      ],
+      [
+        "indicate",
+        "表明、指示",
+        "indicate the way"
+      ],
+      [
+        "cite",
+        "引用（正式）",
+        "cite an example"
+      ]
+    ],
+    "chant": "提到指向 refer，提一句 mention，手指 point，查阅 consult，表明 indicate，引用 cite。"
+  },
+  "fills": [
+    {
+      "sentence": "The term ___s to a kind of tree.",
+      "answer": "refer",
+      "hint": "refer to 指的是"
+    },
+    {
+      "sentence": "He never ___red to the accident again.",
+      "answer": "refer",
+      "hint": "提到"
+    },
+    {
+      "sentence": "She ___ed the name once and moved on.",
+      "answer": "mention",
+      "hint": "辨析：提一句"
+    },
+    {
+      "sentence": "___ a dictionary when in doubt.",
+      "answer": "Consult",
+      "hint": "辨析：查阅"
+    },
+    {
+      "sentence": "The sign ___s the way to the station.",
+      "answer": "indicate",
+      "hint": "辨析：指示"
+    }
+  ],
+  "review": [
+    "复述抬手指向窗外、目光顺过去的画面",
+    "记住 fer＝带，refer 是把话带到某处",
+    "分清 refer to / refer to as / refer sb to",
+    "记牢 refer 必须带 to"
+  ],
+  "writeSample": "He lifts a hand toward the person standing outside the window and several pairs of eyes in the room follow it; the sentence is not finished, and wherever the finger points, that is where the words land."
+}

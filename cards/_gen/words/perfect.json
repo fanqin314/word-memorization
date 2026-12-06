@@ -1,0 +1,211 @@
+{
+  "word": "perfect",
+  "ipaUK": "ˈpɜːfɪkt",
+  "ipaUS": "ˈpɜːrfɪkt",
+  "pos": "adj./v.",
+  "gloss": "完美的 · 精确的 · 使完善",
+  "skin": {
+    "name": "挑不出毛病",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F2E8",
+      "paper2": "#E4D7C4",
+      "accent": "#8A5A48",
+      "accentSoft": "#EDE0DA",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#281F1B"
+    }
+  },
+  "root": {
+    "stem": "per-（彻底）+ fac（做）→ perfectus",
+    "origin": "perficere＝从头到尾都做完了",
+    "sense": "做到最后一步，挑不出缝"
+  },
+  "scene": {
+    "main": "蛋糕表层抹得没有一处起伏，樱桃一颗颗按等距摆好，最后一道边收得严丝合缝；她退开半步看了看，没再动刀",
+    "sub": "找不出该改的地方",
+    "template": "perfect",
+    "labels": [
+      "没再动刀"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "perfection",
+      "p": "/pəˈfekʃn/",
+      "m": "完美"
+    },
+    {
+      "pos": "adv.",
+      "w": "perfectly",
+      "p": "/ˈpɜːfɪktli/",
+      "m": "完美地；完全地"
+    },
+    {
+      "pos": "v.",
+      "w": "perfect",
+      "p": "/pəˈfekt/",
+      "m": "使完善"
+    },
+    {
+      "pos": "adj.",
+      "w": "imperfect",
+      "p": "/ɪmˈpɜːfɪkt/",
+      "m": "不完美的"
+    },
+    {
+      "pos": "v.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完成（同义「做完」）"
+    },
+    {
+      "pos": "adj.",
+      "w": "flawless",
+      "p": "/ˈflɔːləs/",
+      "m": "无瑕的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "perfect for",
+      "meaning": "非常适合"
+    },
+    {
+      "pattern": "in perfect condition",
+      "meaning": "完好无损"
+    },
+    {
+      "pattern": "perfect timing",
+      "meaning": "时机刚好"
+    },
+    {
+      "pattern": "practice makes perfect",
+      "meaning": "熟能生巧"
+    },
+    {
+      "pattern": "the perfect chance",
+      "meaning": "绝佳机会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Practice makes {{w}}.",
+      "cn": "熟能生巧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The weather was {{w}} for a picnic.",
+      "cn": "天气非常适合野餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The old bike is still in {{w}} condition.",
+      "cn": "旧自行车还完好无损。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Nobody is {{w}}; everyone makes mistakes.",
+      "cn": "没有人是完美的，人人都会犯错。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "perfect 没有比较级",
+      "text": "perfect 本身表示「到顶了」，一般不说 more perfect / most perfect。",
+      "wrong": "This is more perfect than that.",
+      "right": "This is perfect."
+    },
+    {
+      "tip": "重音随词性变",
+      "text": "形容词重音在前 /ˈpɜːfɪkt/，动词「使完善」重音在后 /pəˈfekt/。",
+      "wrong": "动词读 ˈpɜːfekt",
+      "right": "动词 pəˈfect"
+    },
+    {
+      "tip": "perfect for 表示适合",
+      "text": "「适合做某事」用 perfect for + 名词/动名词。",
+      "wrong": "It is perfect to a picnic.",
+      "right": "It is perfect for a picnic."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "perfect",
+        "完美的（挑不出）",
+        "in perfect condition"
+      ],
+      [
+        "flawless",
+        "无瑕的（表面）",
+        "flawless skin"
+      ],
+      [
+        "ideal",
+        "理想的（合适）",
+        "the ideal place"
+      ],
+      [
+        "complete",
+        "完整的",
+        "a complete set"
+      ],
+      [
+        "excellent",
+        "出色的（很优秀）",
+        "excellent work"
+      ],
+      [
+        "accurate",
+        "准确的",
+        "an accurate answer"
+      ]
+    ],
+    "chant": "完美 perfect，无瑕 flawless，理想 ideal，完整 complete，出色 excellent，准确 accurate。"
+  },
+  "fills": [
+    {
+      "sentence": "Practice makes ___.",
+      "answer": "perfect",
+      "hint": "熟能生巧"
+    },
+    {
+      "sentence": "The beach is ___ for swimming.",
+      "answer": "perfect",
+      "hint": "perfect for"
+    },
+    {
+      "sentence": "The painting is in ___ condition.",
+      "answer": "perfect",
+      "hint": "完好无损"
+    },
+    {
+      "sentence": "This is the ___ place for a shop.",
+      "answer": "ideal",
+      "hint": "辨析：理想位置"
+    },
+    {
+      "sentence": "She gave a ___ performance.",
+      "answer": "flawless",
+      "hint": "辨析：无瑕"
+    }
+  ],
+  "review": [
+    "复述抹蛋糕、摆樱桃、退开半步的画面",
+    "记住 perficere＝从头到尾做完",
+    "分清 perfect / ideal / flawless",
+    "记牢 perfect 一般没有比较级"
+  ],
+  "writeSample": "The cake's surface is smoothed with not one rise anywhere, the cherries set at even intervals, and the last border closed without a gap; she steps back half a pace to look and sets the knife down."
+}

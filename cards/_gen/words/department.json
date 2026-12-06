@@ -1,0 +1,211 @@
+{
+  "word": "department",
+  "ipaUK": "dɪˈpɑːtmənt",
+  "ipaUS": "dɪˈpɑːrtmənt",
+  "pos": "n.",
+  "gloss": "部门 · 系 · 局",
+  "skin": {
+    "name": "一整块切成几份，各管一摊",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F6F4EC",
+      "paper2": "#DDDBD0",
+      "accent": "#42606B",
+      "accentSoft": "#DAE3E7",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6B5A7A",
+      "c3Soft": "#E6E0EA",
+      "ink": "#1A1E20",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "de-（分开）+ part（部分）→ departement",
+    "origin": "partir＝分开，分出来的那一块",
+    "sense": "一整块划开，各管一摊"
+  },
+  "scene": {
+    "main": "大办公室里一格一格坐着不同组的人，中间用矮柜和绿植隔开；同一栋楼、同一层，抬头能看见，各管的事却互不相干",
+    "sub": "一块划成几份，各管一段",
+    "template": "department",
+    "labels": [
+      "各管一摊"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "depart",
+      "p": "/dɪˈpɑːt/",
+      "m": "离开、出发"
+    },
+    {
+      "pos": "n.",
+      "w": "departure",
+      "p": "/dɪˈpɑːtʃə(r)/",
+      "m": "离开、出发"
+    },
+    {
+      "pos": "n.",
+      "w": "part",
+      "p": "/pɑːt/",
+      "m": "部分"
+    },
+    {
+      "pos": "n.",
+      "w": "partition",
+      "p": "/pɑːˈtɪʃn/",
+      "m": "隔断、分割"
+    },
+    {
+      "pos": "n.",
+      "w": "division",
+      "p": "/dɪˈvɪʒn/",
+      "m": "分部、划分"
+    },
+    {
+      "pos": "n.",
+      "w": "section",
+      "p": "/ˈsekʃn/",
+      "m": "科室、部分"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "department store",
+      "meaning": "百货商店"
+    },
+    {
+      "pattern": "the English department",
+      "meaning": "英语系"
+    },
+    {
+      "pattern": "sales department",
+      "meaning": "销售部"
+    },
+    {
+      "pattern": "head of department",
+      "meaning": "部门主管"
+    },
+    {
+      "pattern": "police department",
+      "meaning": "警察局"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works in the sales {{w}}.",
+      "cn": "她在销售部工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The English {{w}} is on the third floor.",
+      "cn": "英语系在三楼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Each {{w}} has its own budget.",
+      "cn": "每个部门都有自己的预算。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They bought the sofa at a {{w}} store.",
+      "cn": "他们在百货商店买的沙发。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "department store 是百货商店",
+      "text": "不是「部门商店」。",
+      "wrong": "I bought it in a department（想说百货店）",
+      "right": "I bought it in a department store."
+    },
+    {
+      "tip": "大学的「系」用 department",
+      "text": "英语系是 the English Department，学院是 college/school。",
+      "wrong": "the English college（若指系）",
+      "right": "the English Department"
+    },
+    {
+      "tip": "department 与 section",
+      "text": "department 是有独立职能的部门，section 是同一部门里的小组。",
+      "wrong": "the sales section（可用，但「销售部」常说 department）",
+      "right": "the sales department / the sports section"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "department",
+        "部门、系（有职能）",
+        "sales department"
+      ],
+      [
+        "section",
+        "组、栏（划分的一小块）",
+        "the sports section"
+      ],
+      [
+        "division",
+        "分部（大公司）",
+        "the Asian division"
+      ],
+      [
+        "branch",
+        "分支机构、分店",
+        "a bank branch"
+      ],
+      [
+        "office",
+        "办公室、办事处",
+        "a post office"
+      ],
+      [
+        "bureau",
+        "局、处（政府）",
+        "the weather bureau"
+      ]
+    ],
+    "chant": "职能部门 department，小组栏目 section，公司分部 division，分支门店 branch，办公处 office，政府局 bureau。"
+  },
+  "fills": [
+    {
+      "sentence": "He works in the sales ___.",
+      "answer": "department",
+      "hint": "销售部"
+    },
+    {
+      "sentence": "The English ___ is on the third floor.",
+      "answer": "department",
+      "hint": "系"
+    },
+    {
+      "sentence": "She bought it at a ___ store.",
+      "answer": "department",
+      "hint": "百货商店"
+    },
+    {
+      "sentence": "The company opened a new ___ in Chengdu.",
+      "answer": "branch",
+      "hint": "辨析：分支"
+    },
+    {
+      "sentence": "He works for the weather ___.",
+      "answer": "bureau",
+      "hint": "辨析：政府局"
+    }
+  ],
+  "review": [
+    "复述大办公室一格一格分开的画面",
+    "记住 partir＝分开，department 是分出来的那块",
+    "分清 department / section / division",
+    "记牢 department store 是百货商店"
+  ],
+  "writeSample": "In the big office different groups sit in separate squares divided by low cabinets and plants; same building, same floor, heads visible to one another, yet what each handles never overlaps."
+}

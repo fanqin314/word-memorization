@@ -1,0 +1,211 @@
+{
+  "word": "powerful",
+  "ipaUK": "ˈpaʊəfl",
+  "ipaUS": "ˈpaʊərfl",
+  "pos": "adj.",
+  "gloss": "强大的 · 有力的 · 有权势的",
+  "skin": {
+    "name": "挡不住的那股劲",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F6F4EE",
+      "paper2": "#DCD9CE",
+      "accent": "#5A4A6E",
+      "accentSoft": "#E2DDEA",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A5E",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1B1922",
+      "deep": "#241F2C"
+    }
+  },
+  "root": {
+    "stem": "power（力量）+ -ful",
+    "origin": "power 来自 posse＝能够，-ful＝装满",
+    "sense": "装满了劲，挡不住"
+  },
+  "scene": {
+    "main": "风从院子那头压过来，椅子翻倒、落叶打着旋，晾衣绳上的布整条被抽直、绷成一面旗；不是吹，是推",
+    "sub": "推着你走，才叫有力",
+    "template": "powerful",
+    "labels": [
+      "绷成一面旗"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "power",
+      "p": "/ˈpaʊə(r)/",
+      "m": "力量；权力"
+    },
+    {
+      "pos": "adv.",
+      "w": "powerfully",
+      "p": "/ˈpaʊəfəli/",
+      "m": "有力地"
+    },
+    {
+      "pos": "adj.",
+      "w": "powerless",
+      "p": "/ˈpaʊələs/",
+      "m": "无力的"
+    },
+    {
+      "pos": "adj.",
+      "w": "mighty",
+      "p": "/ˈmaɪti/",
+      "m": "强大的（文学）"
+    },
+    {
+      "pos": "adj.",
+      "w": "strong",
+      "p": "/strɒŋ/",
+      "m": "强壮的（身体）"
+    },
+    {
+      "pos": "n.",
+      "w": "strength",
+      "p": "/streŋθ/",
+      "m": "力量、强度"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a powerful tool",
+      "meaning": "有力的工具"
+    },
+    {
+      "pattern": "powerful country",
+      "meaning": "强国"
+    },
+    {
+      "pattern": "powerful engine",
+      "meaning": "强劲的发动机"
+    },
+    {
+      "pattern": "powerful speech",
+      "meaning": "有力的演讲"
+    },
+    {
+      "pattern": "the powerful",
+      "meaning": "有权势的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} tool for learning languages.",
+      "cn": "这是学语言的有力工具。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The internet is a {{w}} force in modern life.",
+      "cn": "互联网是现代生活中的强大力量。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car has a {{w}} engine.",
+      "cn": "这车发动机很带劲。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His speech was short but {{w}}.",
+      "cn": "他的演讲简短却有力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "powerful 与 strong",
+      "text": "powerful 偏「有威力、有影响力」（机器、国家、讲话）；strong 偏「身体、材料结实」。",
+      "wrong": "a powerful man（也可，但「壮」常说 strong man）",
+      "right": "a strong man / a powerful speech"
+    },
+    {
+      "tip": "powerful 不修饰人「力气大」",
+      "text": "说某人「力气大」用 strong，不用 powerful。",
+      "wrong": "He is very powerful.",
+      "right": "He is very strong."
+    },
+    {
+      "tip": "副词 powerfully",
+      "text": "「有力地」用 powerfully。",
+      "wrong": "He spoke powerful.",
+      "right": "He spoke powerfully."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "powerful",
+        "有威力的、有影响的",
+        "a powerful engine"
+      ],
+      [
+        "strong",
+        "强壮的、结实的",
+        "a strong man"
+      ],
+      [
+        "mighty",
+        "强大的（文学、夸张）",
+        "a mighty river"
+      ],
+      [
+        "influential",
+        "有影响力的",
+        "an influential figure"
+      ],
+      [
+        "forceful",
+        "强有力的（态度、语气）",
+        "a forceful argument"
+      ],
+      [
+        "energetic",
+        "精力充沛的",
+        "an energetic teacher"
+      ]
+    ],
+    "chant": "有威力 powerful，身板壮 strong，文学强大 mighty，有影响 influential，语气 forceful，精力旺 energetic。"
+  },
+  "fills": [
+    {
+      "sentence": "This is a ___ engine for a small car.",
+      "answer": "powerful",
+      "hint": "强劲的发动机"
+    },
+    {
+      "sentence": "He is tall and very ___.",
+      "answer": "strong",
+      "hint": "辨析：强壮"
+    },
+    {
+      "sentence": "She is an ___ writer in this field.",
+      "answer": "influential",
+      "hint": "辨析：有影响力"
+    },
+    {
+      "sentence": "He made a ___ argument in court.",
+      "answer": "forceful",
+      "hint": "辨析：语气有力"
+    },
+    {
+      "sentence": "The river runs ___ through the valley.",
+      "answer": "mighty",
+      "hint": "辨析：文学化强大"
+    }
+  ],
+  "review": [
+    "复述狂风把晾衣绳上的布绷成旗的画面",
+    "记住 power 来自 posse＝能够",
+    "分清 powerful / strong / mighty",
+    "记牢 powerfully 是副词"
+  ],
+  "writeSample": "The wind comes down from the far end of the yard, chairs tip over, dry leaves spin, and the cloth on the line is pulled straight and tight as a flag; not blowing so much as pushing."
+}

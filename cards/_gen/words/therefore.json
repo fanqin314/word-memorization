@@ -1,0 +1,211 @@
+{
+  "word": "therefore",
+  "ipaUK": "ˈðeəfɔː(r)",
+  "ipaUS": "ˈðerfɔːr",
+  "pos": "adv.",
+  "gloss": "因此 · 所以 · 因而",
+  "skin": {
+    "name": "前头一落，后头跟着来",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F5F3EA",
+      "paper2": "#DCDACB",
+      "accent": "#3E5A6E",
+      "accentSoft": "#DAE1E7",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#1A1E22",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "there（那）+ fore（在前）→ therefore",
+    "origin": "there + fore＝为了前头那一件",
+    "sense": "前头一落，后头没得选"
+  },
+  "scene": {
+    "main": "雨砸下来，船停了航，一家人拎着箱子从码头折回来，只能住进旁边那家旅店；前面那件事一落，后面就只剩这一条路",
+    "sub": "前一发生，后一跟着来",
+    "template": "therefore",
+    "labels": [
+      "只剩这一条"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "fore",
+      "p": "/fɔː(r)/",
+      "m": "（古）在前"
+    },
+    {
+      "pos": "adv.",
+      "w": "before",
+      "p": "/bɪˈfɔː(r)/",
+      "m": "在……之前"
+    },
+    {
+      "pos": "adv.",
+      "w": "hence",
+      "p": "/hens/",
+      "m": "因此（正式）"
+    },
+    {
+      "pos": "adv.",
+      "w": "thus",
+      "p": "/ðʌs/",
+      "m": "因此；这样"
+    },
+    {
+      "pos": "adv.",
+      "w": "consequently",
+      "p": "/ˈkɒnsɪkwəntli/",
+      "m": "结果、因此"
+    },
+    {
+      "pos": "conj.",
+      "w": "so",
+      "p": "/səʊ/",
+      "m": "所以（口语）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "and therefore",
+      "meaning": "因此（连接用）"
+    },
+    {
+      "pattern": "therefore, we must",
+      "meaning": "因此我们必须"
+    },
+    {
+      "pattern": "it is therefore clear",
+      "meaning": "因此很清楚"
+    },
+    {
+      "pattern": "therefore not",
+      "meaning": "因此不……"
+    },
+    {
+      "pattern": "and are therefore",
+      "meaning": "因而（从句尾）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The road was closed; {{w}}, we took another route.",
+      "cn": "路封了，因此我们走了另一条。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was ill and {{w}} absent from school.",
+      "cn": "他病了，因此没上学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The data are clear; {{w}}, the plan works.",
+      "cn": "数据很清楚，因此这个方案可行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The flight was cancelled; {{w}} we stayed one more night.",
+      "cn": "航班取消，我们因此多住了一晚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "therefore 不是连词",
+      "text": "therefore 是副词，不能像 because 那样直接连两个句子，要么用分号，要么加 and。",
+      "wrong": "It rained, therefore we stayed home.（标点不严谨）",
+      "right": "It rained; therefore, we stayed home."
+    },
+    {
+      "tip": "位置灵活",
+      "text": "可放句首（后加逗号）、句中（两边逗号）：We therefore decided...",
+      "wrong": "We decided therefore to go.",
+      "right": "We therefore decided to go."
+    },
+    {
+      "tip": "别和 then 混",
+      "text": "therefore 表因果，then 表时间先后。",
+      "wrong": "First we ate, therefore we left.（想表时间）",
+      "right": "First we ate, then we left."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "therefore",
+        "因此（因果，正式）",
+        "and therefore"
+      ],
+      [
+        "so",
+        "所以（口语）",
+        "so we left"
+      ],
+      [
+        "thus",
+        "因此；这样（正式）",
+        "thus the result"
+      ],
+      [
+        "hence",
+        "因此（更正式，常接名词）",
+        "hence the delay"
+      ],
+      [
+        "consequently",
+        "结果（强调后果）",
+        "consequently, prices rose"
+      ],
+      [
+        "then",
+        "然后（时间顺序）",
+        "then we left"
+      ]
+    ],
+    "chant": "因此 therefore，口语所以 so，正式 thus，更正式 hence，结果 consequently，然后 then。"
+  },
+  "fills": [
+    {
+      "sentence": "He was late; ___, he missed the train.",
+      "answer": "therefore",
+      "hint": "因此"
+    },
+    {
+      "sentence": "It was raining, ___ we stayed inside.",
+      "answer": "so",
+      "hint": "辨析：口语所以"
+    },
+    {
+      "sentence": "The machine broke; ___ the delay.",
+      "answer": "hence",
+      "hint": "辨析：hence + 名词"
+    },
+    {
+      "sentence": "Prices fell and ___ sales rose.",
+      "answer": "consequently",
+      "hint": "辨析：结果"
+    },
+    {
+      "sentence": "We ate first; ___ we went out.",
+      "answer": "then",
+      "hint": "辨析：时间先后"
+    }
+  ],
+  "review": [
+    "复述雨里折回码头住店的画面",
+    "记住 there + fore＝为了前头那一件",
+    "分清 therefore / so / hence",
+    "记牢 therefore 是副词，不是连词"
+  ],
+  "writeSample": "Rain comes down hard and the boat stops sailing, so the family pulls their cases back from the pier and takes a room at the inn beside it; once the first thing fell, only this one road was left."
+}

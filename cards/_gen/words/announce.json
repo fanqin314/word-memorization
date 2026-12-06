@@ -1,0 +1,211 @@
+{
+  "word": "announce",
+  "ipaUK": "əˈnaʊns",
+  "ipaUS": "əˈnaʊns",
+  "pos": "v.",
+  "gloss": "宣布 · 通告 · 播报",
+  "skin": {
+    "name": "一句话，让所有人都听见",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F7F2E6",
+      "paper2": "#E3D7C1",
+      "accent": "#7A3A34",
+      "accentSoft": "#EDDAD6",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#201816",
+      "deep": "#2A1E1A"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ nuntius（信使）→ announce",
+    "origin": "nuntius＝传话的人，向他报信",
+    "sense": "一个人开口，一屋子都知道"
+  },
+  "scene": {
+    "main": "教室前面，一个人站在讲台边开口，下面几十颗脑袋一起抬起来；话还没说完，整个屋子已经全知道了",
+    "sub": "一句话，让所有人同时听见",
+    "template": "announce",
+    "labels": [
+      "一起抬头"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "announcement",
+      "p": "/əˈnaʊnsmənt/",
+      "m": "公告、通知"
+    },
+    {
+      "pos": "n.",
+      "w": "announcer",
+      "p": "/əˈnaʊnsə(r)/",
+      "m": "播音员、报幕员"
+    },
+    {
+      "pos": "adj.",
+      "w": "announced",
+      "p": "/əˈnaʊnst/",
+      "m": "已宣布的"
+    },
+    {
+      "pos": "v.",
+      "w": "pronounce",
+      "p": "/prəˈnaʊns/",
+      "m": "发音；宣判（往前报出）"
+    },
+    {
+      "pos": "v.",
+      "w": "denounce",
+      "p": "/dɪˈnaʊns/",
+      "m": "谴责（向下报）"
+    },
+    {
+      "pos": "v.",
+      "w": "declare",
+      "p": "/dɪˈkleə(r)/",
+      "m": "宣布（正式、郑重）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "announce that",
+      "meaning": "宣布……"
+    },
+    {
+      "pattern": "announce a plan",
+      "meaning": "公布计划"
+    },
+    {
+      "pattern": "publicly announce",
+      "meaning": "公开宣布"
+    },
+    {
+      "pattern": "announce the results",
+      "meaning": "公布结果"
+    },
+    {
+      "pattern": "announce to",
+      "meaning": "向……宣布"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school {{w}}d the results this morning.",
+      "cn": "学校今早公布了成绩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}}d that the match would be put off.",
+      "cn": "他们宣布比赛将推迟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The captain {{w}}d the flight was boarding.",
+      "cn": "机长广播说开始登机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The winner will be {{w}}d at noon.",
+      "cn": "获胜者将于中午公布。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "announce 不接双宾语",
+      "text": "「向大家宣布」是 announce sth to sb，不是 announce sb sth。",
+      "wrong": "He announced us the news.",
+      "right": "He announced the news to us."
+    },
+    {
+      "tip": "announce 与 declare",
+      "text": "announce 偏「通报消息」，declare 偏「郑重宣告（战争、结果、立场）」。",
+      "wrong": "They announced war.（不地道）",
+      "right": "They declared war."
+    },
+    {
+      "tip": "announcement 是名词",
+      "text": "「一则公告」是 an announcement，不用 announce 当名词。",
+      "wrong": "He made an announce.",
+      "right": "He made an announcement."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "announce",
+        "宣布（消息）",
+        "announce the results"
+      ],
+      [
+        "declare",
+        "宣告（郑重、正式）",
+        "declare war"
+      ],
+      [
+        "state",
+        "陈述（明确说出）",
+        "state the facts"
+      ],
+      [
+        "reveal",
+        "揭示（原本保密）",
+        "reveal the secret"
+      ],
+      [
+        "broadcast",
+        "播送（电台电视）",
+        "broadcast the match"
+      ],
+      [
+        "publish",
+        "出版、公布（文字）",
+        "publish a report"
+      ]
+    ],
+    "chant": "通报消息 announce，郑重宣告 declare，明确陈述 state，揭开真相 reveal，播送 broadcast，出版公布 publish。"
+  },
+  "fills": [
+    {
+      "sentence": "The company ___d a new product yesterday.",
+      "answer": "announce",
+      "hint": "宣布新品"
+    },
+    {
+      "sentence": "They ___d the winners at noon.",
+      "answer": "announce",
+      "hint": "公布结果"
+    },
+    {
+      "sentence": "The two countries ___d war in 1939.",
+      "answer": "declare",
+      "hint": "辨析：宣战"
+    },
+    {
+      "sentence": "He ___d that he had never seen it.",
+      "answer": "state",
+      "hint": "辨析：陈述"
+    },
+    {
+      "sentence": "The report will be ___ed next week.",
+      "answer": "publish",
+      "hint": "辨析：发布报告"
+    }
+  ],
+  "review": [
+    "复述教室里所有人一起抬头的画面",
+    "记住 nuntius＝传话的人",
+    "分清 announce / declare / state",
+    "记牢 announce sth to sb"
+  ],
+  "writeSample": "At the front of the classroom one person speaks from beside the podium and dozens of heads lift together; before the sentence is finished, the whole room already knows."
+}

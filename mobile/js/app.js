@@ -108,6 +108,7 @@ function openModeSheet(){
       '" style="left:' + x + 'px;top:' + y + 'px">' + MODES[key].label + '</button>';
   }).join('');
   document.body.appendChild(modeFan);
+  document.body.classList.add('mode-fan-open');
   modeHot = -1;
   window.addEventListener('pointermove', fanMove, { passive: true });
   window.addEventListener('pointerup', fanUp);
@@ -145,6 +146,7 @@ function closeModeSheet(silent){
   window.removeEventListener('pointerup', fanUp);
   window.removeEventListener('pointercancel', fanUp);
   if(modeFan){ modeFan.remove(); modeFan = null; }
+  document.body.classList.remove('mode-fan-open');
   modeHot = -1;
   if(!silent) sfxPlay('panelClose');
 }

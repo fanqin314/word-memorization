@@ -1,0 +1,211 @@
+{
+  "word": "conduct",
+  "ipaUK": "kənˈdʌkt",
+  "ipaUS": "kənˈdʌkt",
+  "pos": "v./n.",
+  "gloss": "进行 · 实施 · 行为",
+  "skin": {
+    "name": "带着流程走完",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F5F5EE",
+      "paper2": "#DBDCD1",
+      "accent": "#3E5E6B",
+      "accentSoft": "#D9E2E7",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6B5A7A",
+      "c3Soft": "#E6E0EA",
+      "ink": "#1A1E20",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ duc（引）→ conductus",
+    "origin": "conducere＝一路引着走",
+    "sense": "领着从头走到尾"
+  },
+  "scene": {
+    "main": "实验室里两人分头做：一个盯着显微镜读数据，一个在记录本上一行行写；一套流程从取样到读数走完，中间没跳步",
+    "sub": "带着流程走完，才叫进行",
+    "template": "conduct",
+    "labels": [
+      "一步没跳"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "conductor",
+      "p": "/kənˈdʌktə(r)/",
+      "m": "指挥；导体；售票员"
+    },
+    {
+      "pos": "n.",
+      "w": "conduction",
+      "p": "/kənˈdʌkʃn/",
+      "m": "传导"
+    },
+    {
+      "pos": "v.",
+      "w": "introduce",
+      "p": "/ˌɪntrəˈdjuːs/",
+      "m": "引进（往里引）"
+    },
+    {
+      "pos": "v.",
+      "w": "produce",
+      "p": "/prəˈdjuːs/",
+      "m": "生产（往前引）"
+    },
+    {
+      "pos": "v.",
+      "w": "reduce",
+      "p": "/rɪˈdjuːs/",
+      "m": "减少（往回引）"
+    },
+    {
+      "pos": "n.",
+      "w": "behavior",
+      "p": "/bɪˈheɪvjə(r)/",
+      "m": "行为（近义）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "conduct a survey",
+      "meaning": "进行调查"
+    },
+    {
+      "pattern": "conduct an experiment",
+      "meaning": "做实验"
+    },
+    {
+      "pattern": "conduct research",
+      "meaning": "进行研究"
+    },
+    {
+      "pattern": "conduct electricity",
+      "meaning": "导电"
+    },
+    {
+      "pattern": "good conduct",
+      "meaning": "良好品行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed a survey among 500 students.",
+      "cn": "他们在 500 名学生中做了调查。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The team will {{w}} research next year.",
+      "cn": "团队明年将开展研究。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Copper {{w}}s electricity well.",
+      "cn": "铜导电性好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} in class was excellent.",
+      "cn": "他在课堂上的表现很好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "重音随词性变",
+      "text": "动词读 /kənˈdʌkt/（重音在后），名词「行为」读 /ˈkɒndʌkt/（重音在前）。",
+      "wrong": "名词读 kənˈdʌkt",
+      "right": "名词 ˈkɒndʌkt"
+    },
+    {
+      "tip": "conduct 是及物动词",
+      "text": "conduct a survey / an experiment 直接跟宾语，不加 on。",
+      "wrong": "conduct on a survey",
+      "right": "conduct a survey"
+    },
+    {
+      "tip": "conduct 与 behavior",
+      "text": "conduct 作名词偏「品行（道德评价）」，behavior 是「行为方式」。",
+      "wrong": "The children's conducts were good.（一般用单数）",
+      "right": "The children's conduct was good."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "conduct",
+        "进行、实施；行为",
+        "conduct a survey"
+      ],
+      [
+        "perform",
+        "执行（任务、表演）",
+        "perform a task"
+      ],
+      [
+        "carry out",
+        "执行（口语、具体）",
+        "carry out a plan"
+      ],
+      [
+        "behavior",
+        "行为（方式）",
+        "good behaviour"
+      ],
+      [
+        "manage",
+        "管理",
+        "manage a team"
+      ],
+      [
+        "operate",
+        "操作；运转",
+        "operate a machine"
+      ]
+    ],
+    "chant": "实施进行 conduct，执行 perform，具体执行 carry out，行为 behavior，管理 manage，操作 operate。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ed a survey last month.",
+      "answer": "conduct",
+      "hint": "进行调查"
+    },
+    {
+      "sentence": "The students ___ed an experiment in class.",
+      "answer": "conduct",
+      "hint": "做实验"
+    },
+    {
+      "sentence": "The plan was ___ed out step by step.",
+      "answer": "carry",
+      "hint": "辨析：carry out"
+    },
+    {
+      "sentence": "Her ___ at school was excellent.",
+      "answer": "behaviour",
+      "hint": "辨析：行为"
+    },
+    {
+      "sentence": "He ___s three machines at once.",
+      "answer": "operate",
+      "hint": "辨析：操作"
+    }
+  ],
+  "review": [
+    "复述实验室里两人分头做、流程走完的画面",
+    "记住 conducere＝一路引着走",
+    "分清 conduct / perform / carry out",
+    "记牢动词与名词的重音差别"
+  ],
+  "writeSample": "In the lab the two work in parallel: one watches the microscope and reads off numbers, the other writes line after line in the notebook; the procedure runs from sampling to reading with no step skipped."
+}

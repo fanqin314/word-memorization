@@ -1,0 +1,211 @@
+{
+  "word": "possibility",
+  "ipaUK": "ˌpɒsəˈbɪləti",
+  "ipaUS": "ˌpɑːsəˈbɪləti",
+  "pos": "n.",
+  "gloss": "可能性 · possible 的名词 · 前景",
+  "skin": {
+    "name": "落不落到这儿，说不准",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 70,
+    "palette": {
+      "paper": "#F5F6F2",
+      "paper2": "#DADFD7",
+      "accent": "#45606E",
+      "accentSoft": "#D9E2E7",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#191E21",
+      "deep": "#1F262C"
+    }
+  },
+  "root": {
+    "stem": "posse（能够）+ -ibility",
+    "origin": "posse＝能，possibilitas＝能成的那个数",
+    "sense": "还没成，但成得了"
+  },
+  "scene": {
+    "main": "云压得很低，雨帘挂在山那边，打伞的人还站在路口没动；雨会不会落到这儿，谁也说不准，可她已经在包里摸出了伞",
+    "sub": "还没发生，可是有可能",
+    "template": "possibility",
+    "labels": [
+      "先摸出了伞"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "possible",
+      "p": "/ˈpɒsəbl/",
+      "m": "可能的"
+    },
+    {
+      "pos": "adv.",
+      "w": "possibly",
+      "p": "/ˈpɒsəbli/",
+      "m": "可能地"
+    },
+    {
+      "pos": "n.",
+      "w": "impossibility",
+      "p": "/ɪmˌpɒsəˈbɪləti/",
+      "m": "不可能"
+    },
+    {
+      "pos": "adj.",
+      "w": "potential",
+      "p": "/pəˈtenʃl/",
+      "m": "潜在的；潜力"
+    },
+    {
+      "pos": "adj.",
+      "w": "probable",
+      "p": "/ˈprɒbəbl/",
+      "m": "很可能的"
+    },
+    {
+      "pos": "n.",
+      "w": "probability",
+      "p": "/ˌprɒbəˈbɪləti/",
+      "m": "概率"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the possibility of",
+      "meaning": "……的可能性"
+    },
+    {
+      "pattern": "there is a possibility that",
+      "meaning": "有可能……"
+    },
+    {
+      "pattern": "rule out the possibility",
+      "meaning": "排除……的可能"
+    },
+    {
+      "pattern": "a real possibility",
+      "meaning": "真实存在的可能"
+    },
+    {
+      "pattern": "consider the possibility",
+      "meaning": "考虑这种可能"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} that prices will fall.",
+      "cn": "价格有可能下跌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We cannot rule out the {{w}} of rain.",
+      "cn": "我们不能排除下雨的可能。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there any {{w}} of a later train?",
+      "cn": "还有晚一点的车吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of finding a job here is low.",
+      "cn": "在这儿找到工作的可能性不大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "possibility of doing",
+      "text": "「做某事的可能性」用 the possibility of + 动名词。",
+      "wrong": "the possibility to win",
+      "right": "the possibility of winning"
+    },
+    {
+      "tip": "possibility 与 probability",
+      "text": "possibility 只是「有可能」，probability 是「概率多大」。",
+      "wrong": "There is a high possibility of rain.（可，但更常说 probability/chance）",
+      "right": "There is a strong possibility of rain. / a high probability of rain"
+    },
+    {
+      "tip": "possible 是形容词",
+      "text": "「可能」修饰名词用 possible：a possible reason。",
+      "wrong": "a possibility reason",
+      "right": "a possible reason"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "possibility",
+        "可能性（有可能）",
+        "the possibility of"
+      ],
+      [
+        "probability",
+        "概率（多大）",
+        "a high probability"
+      ],
+      [
+        "chance",
+        "机会；可能性（口语）",
+        "a good chance"
+      ],
+      [
+        "potential",
+        "潜力（未发展的）",
+        "great potential"
+      ],
+      [
+        "option",
+        "选项",
+        "no other option"
+      ],
+      [
+        "opportunity",
+        "机会（可抓住的）",
+        "a golden opportunity"
+      ]
+    ],
+    "chant": "可能 possibility，概率 probability，口语机会 chance，潜在潜力 potential，选项 option，可抓机会 opportunity。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ that it will snow tonight.",
+      "answer": "possibility",
+      "hint": "a possibility that"
+    },
+    {
+      "sentence": "We cannot rule out the ___ of failure.",
+      "answer": "possibility",
+      "hint": "排除可能"
+    },
+    {
+      "sentence": "There is a high ___ of rain tomorrow.",
+      "answer": "probability",
+      "hint": "辨析：概率大"
+    },
+    {
+      "sentence": "She has great ___ as a singer.",
+      "answer": "potential",
+      "hint": "辨析：潜力"
+    },
+    {
+      "sentence": "This job is a good ___ for you.",
+      "answer": "opportunity",
+      "hint": "辨析：机会"
+    }
+  ],
+  "review": [
+    "复述云压低、她先摸出伞的画面",
+    "记住 posse＝能够，possibility 是能成的那个数",
+    "分清 possibility / probability / opportunity",
+    "记牢 the possibility of doing"
+  ],
+  "writeSample": "Clouds hang low and the curtain of rain stands over the far hills while the person with the umbrella still waits at the crossing without moving; whether it will reach here nobody can say, but she has already felt for the umbrella in her bag."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "battle",
+  "ipaUK": "ˈbætl",
+  "ipaUS": "ˈbætl",
+  "pos": "n./v.",
+  "gloss": "战斗 · 较量 · 斗争",
+  "skin": {
+    "name": "两边摆开，才算开打",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F7F1E4",
+      "paper2": "#E3D6BE",
+      "accent": "#6B5A3A",
+      "accentSoft": "#EAE3D2",
+      "c2": "#8A4A3A",
+      "c2Soft": "#EDDCD6",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#1F1A12",
+      "deep": "#282018"
+    }
+  },
+  "root": {
+    "stem": "拉丁 battuere（打）→ battualia",
+    "origin": "battuere＝反复打，打成一场",
+    "sense": "摆开两边，一次一次往上撞"
+  },
+  "scene": {
+    "main": "旷野上两支队列面对面站定，长矛斜指，中间插着旗；还没冲，鼓点先密起来，脚底下的土被跺得发松",
+    "sub": "摆开的两边，才叫一场",
+    "template": "battle",
+    "labels": [
+      "还没冲"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "battalion",
+      "p": "/bəˈtæliən/",
+      "m": "营（军队编制）"
+    },
+    {
+      "pos": "v.",
+      "w": "batter",
+      "p": "/ˈbætə(r)/",
+      "m": "连续猛击（同根）"
+    },
+    {
+      "pos": "v.",
+      "w": "batter",
+      "p": "/ˈbætə(r)/",
+      "m": "猛打"
+    },
+    {
+      "pos": "n.",
+      "w": "combat",
+      "p": "/ˈkɒmbæt/",
+      "m": "战斗（正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "war",
+      "p": "/wɔː(r)/",
+      "m": "战争（整体）"
+    },
+    {
+      "pos": "n.",
+      "w": "struggle",
+      "p": "/ˈstrʌɡl/",
+      "m": "挣扎、斗争"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fight a battle",
+      "meaning": "打一场仗"
+    },
+    {
+      "pattern": "battle against",
+      "meaning": "与……斗争"
+    },
+    {
+      "pattern": "a losing battle",
+      "meaning": "徒劳的挣扎"
+    },
+    {
+      "pattern": "battle for",
+      "meaning": "为……而战"
+    },
+    {
+      "pattern": "the battle of",
+      "meaning": "……战役"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lasted three days and nights.",
+      "cn": "这场战斗持续了三天三夜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They are fighting a {{w}} against pollution.",
+      "cn": "他们正在与污染作斗争。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He lost a {{w}} with his weight.",
+      "cn": "他减肥屡战屡败。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was the most famous {{w}} of the war.",
+      "cn": "这是那场战争中最著名的战役。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "battle 与 war",
+      "text": "battle 是一场具体战役，war 是整场战争。第二次世界大战是 war，中途岛是 battle。",
+      "wrong": "the Second World Battle",
+      "right": "the Second World War / the Battle of Midway"
+    },
+    {
+      "tip": "battle against / for",
+      "text": "与某物作斗争用 battle against；为某目标奋斗用 battle for。",
+      "wrong": "battle pollution（可，但更常说 battle against pollution）",
+      "right": "battle against pollution / battle for freedom"
+    },
+    {
+      "tip": "a losing battle 是固定说法",
+      "text": "「徒劳的挣扎」，不能改成 lose battle。",
+      "wrong": "It is a lost battle.",
+      "right": "It is a losing battle."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "battle",
+        "战役（一场）",
+        "the Battle of Midway"
+      ],
+      [
+        "war",
+        "战争（整体）",
+        "the Second World War"
+      ],
+      [
+        "fight",
+        "打斗、斗争（可大可小）",
+        "a street fight"
+      ],
+      [
+        "combat",
+        "战斗（正式、军事）",
+        "in combat"
+      ],
+      [
+        "struggle",
+        "挣扎、艰苦奋斗",
+        "a struggle for power"
+      ],
+      [
+        "campaign",
+        "战役（一段作战、宣传）",
+        "a marketing campaign"
+      ]
+    ],
+    "chant": "一场战役 battle，整体战争 war，大小打斗 fight，军事正式 combat，艰苦挣扎 struggle，行动 campaign。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ of Waterloo changed Europe.",
+      "answer": "battle",
+      "hint": "一场战役"
+    },
+    {
+      "sentence": "The country was at ___ for six years.",
+      "answer": "war",
+      "hint": "辨析：战争"
+    },
+    {
+      "sentence": "They fought a long ___ against poverty.",
+      "answer": "battle",
+      "hint": "battle against"
+    },
+    {
+      "sentence": "He was wounded in ___.",
+      "answer": "combat",
+      "hint": "辨析：战斗中"
+    },
+    {
+      "sentence": "The election ___ lasted two months.",
+      "answer": "campaign",
+      "hint": "辨析：竞选活动"
+    }
+  ],
+  "review": [
+    "复述旷野上两支队列对站、鼓点变密的画面",
+    "记住 battuere＝反复打",
+    "分清 battle / war / combat",
+    "记牢 battle against / for"
+  ],
+  "writeSample": "On the open plain two ranks stand facing each other, spears angled, a banner planted between them; no charge has begun, but the drums quicken and the earth beneath their feet is stamped loose."
+}

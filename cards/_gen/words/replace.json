@@ -1,0 +1,211 @@
+{
+  "word": "replace",
+  "ipaUK": "rɪˈpleɪs",
+  "ipaUS": "rɪˈpleɪs",
+  "pos": "v.",
+  "gloss": "替换 · 取代 · 放回",
+  "skin": {
+    "name": "原位换人，旧的搬走",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "frame",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F7F3E7",
+      "paper2": "#E2D9C3",
+      "accent": "#5A5448",
+      "accentSoft": "#E4E1D8",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1B1915",
+      "deep": "#24221C"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ place（位置）",
+    "origin": "replace＝放回原处，占住那个位子",
+    "sense": "同一个位置，搬走一个、放下一个"
+  },
+  "scene": {
+    "main": "餐桌旁，她把那把歪腿的旧椅子拖出去，新的推回原来的位置，四条腿一起落稳；桌面没动，墙上那道影子换了个形状",
+    "sub": "位子只有一个，坐的换了",
+    "template": "replace",
+    "labels": [
+      "原位换人"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "replacement",
+      "p": "/rɪˈpleɪsmənt/",
+      "m": "替换、替代品"
+    },
+    {
+      "pos": "v.",
+      "w": "displace",
+      "p": "/dɪsˈpleɪs/",
+      "m": "使位移、取代"
+    },
+    {
+      "pos": "n.",
+      "w": "place",
+      "p": "/pleɪs/",
+      "m": "地方、位置"
+    },
+    {
+      "pos": "v.",
+      "w": "substitute",
+      "p": "/ˈsʌbstɪtjuːt/",
+      "m": "替代（substitute A for B）"
+    },
+    {
+      "pos": "n.",
+      "w": "substitute",
+      "p": "/ˈsʌbstɪtjuːt/",
+      "m": "替代品"
+    },
+    {
+      "pos": "v.",
+      "w": "swap",
+      "p": "/swɒp/",
+      "m": "交换（口语）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "replace A with B",
+      "meaning": "用 B 替换 A"
+    },
+    {
+      "pattern": "replace sb as",
+      "meaning": "取代某人担任"
+    },
+    {
+      "pattern": "be replaced by",
+      "meaning": "被……取代"
+    },
+    {
+      "pattern": "replace the battery",
+      "meaning": "更换电池"
+    },
+    {
+      "pattern": "a replacement for",
+      "meaning": "……的替代品"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} coal with clean energy.",
+      "cn": "我们应用清洁能源代替煤。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old bridge was {{w}}d by a new one.",
+      "cn": "老桥被新桥取代了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need to {{w}} the battery in my phone.",
+      "cn": "我得换手机电池。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "No one can {{w}} her as team leader.",
+      "cn": "没有人能取代她当队长。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "replace A with B（B 换掉 A）",
+      "text": "注意方向：replace A with B = 用 B 替换 A，A 是被换掉的。",
+      "wrong": "We replaced wood with the plastic box.（想表达「用木头换塑料」反了）",
+      "right": "We replaced the plastic box with wood."
+    },
+    {
+      "tip": "be replaced by 用 by",
+      "text": "被动里「被……取代」用 by。",
+      "wrong": "It was replaced with a new model.（也可以，但「被取代」常用 by）",
+      "right": "It was replaced by a new model."
+    },
+    {
+      "tip": "substitute 方向也相反",
+      "text": "substitute A for B = 用 A 代替 B，与 replace 正好相反用法。",
+      "wrong": "substitute B with A",
+      "right": "substitute A for B"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "replace",
+        "用……替换（A with B）",
+        "replace A with B"
+      ],
+      [
+        "substitute",
+        "替代（A for B）",
+        "substitute A for B"
+      ],
+      [
+        "displace",
+        "挤掉、使离开原位",
+        "displace the workers"
+      ],
+      [
+        "change",
+        "更换（笼统）",
+        "change the tyre"
+      ],
+      [
+        "swap",
+        "对换（口语）",
+        "swap seats"
+      ],
+      [
+        "renew",
+        "更新（证件、合同）",
+        "renew a passport"
+      ]
+    ],
+    "chant": "替换 replace，替代 substitute，挤走 displace，更换 change，对换 swap，续期 renew。"
+  },
+  "fills": [
+    {
+      "sentence": "We should ___ coal with clean energy.",
+      "answer": "replace",
+      "hint": "replace A with B"
+    },
+    {
+      "sentence": "The old machine was ___d by a new one.",
+      "answer": "replace",
+      "hint": "被……取代"
+    },
+    {
+      "sentence": "You can ___ honey for sugar in this recipe.",
+      "answer": "substitute",
+      "hint": "辨析：substitute A for B"
+    },
+    {
+      "sentence": "I need to ___ the tyres before winter.",
+      "answer": "change",
+      "hint": "辨析：更换"
+    },
+    {
+      "sentence": "My passport needs ___ing this year.",
+      "answer": "renew",
+      "hint": "辨析：续期"
+    }
+  ],
+  "review": [
+    "复述拖走旧椅、推回新椅的画面",
+    "记住 replace 就是「占住那个位子」",
+    "分清 replace A with B / substitute A for B",
+    "记牢 be replaced by"
+  ],
+  "writeSample": "At the table she drags the old chair with the crooked leg out and pushes the new one back into its place, all four legs settling at once; the tabletop has not moved, but the shadow on the wall has changed shape."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "argument",
+  "ipaUK": "ˈɑːɡjumənt",
+  "ipaUS": "ˈɑːrɡjumənt",
+  "pos": "n.",
+  "gloss": "争论 · 论点 · 理由",
+  "skin": {
+    "name": "话顶到一块，就成了争",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E8",
+      "paper2": "#E4D7C3",
+      "accent": "#7A3A34",
+      "accentSoft": "#EDDAD6",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#201816",
+      "deep": "#2A1E1A"
+    }
+  },
+  "root": {
+    "stem": "arguere（说清楚、争辩）→ argumentum",
+    "origin": "arguere＝把话摊开来说个明白",
+    "sense": "话说清了，也可能顶起来"
+  },
+  "scene": {
+    "main": "三个人站在屋里，一个指着另一个，第三个夹在中间摆手；话越说越快，手势越抬越高，谁也没往后退半步",
+    "sub": "话顶到一块，就成了争",
+    "template": "argument",
+    "labels": [
+      "话顶起来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "argue",
+      "p": "/ˈɑːɡjuː/",
+      "m": "争论；主张"
+    },
+    {
+      "pos": "adj.",
+      "w": "arguable",
+      "p": "/ˈɑːɡjuəbl/",
+      "m": "可争辩的"
+    },
+    {
+      "pos": "adv.",
+      "w": "arguably",
+      "p": "/ˈɑːɡjuəbli/",
+      "m": "可以说、大概"
+    },
+    {
+      "pos": "adj.",
+      "w": "argumentative",
+      "p": "/ˌɑːɡjuˈmentətɪv/",
+      "m": "好争辩的"
+    },
+    {
+      "pos": "n.",
+      "w": "dispute",
+      "p": "/dɪˈspjuːt/",
+      "m": "争端（较正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "reason",
+      "p": "/ˈriːzn/",
+      "m": "理由"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have an argument with",
+      "meaning": "与……争吵"
+    },
+    {
+      "pattern": "a strong argument",
+      "meaning": "有力的论点"
+    },
+    {
+      "pattern": "argument for",
+      "meaning": "支持……的理由"
+    },
+    {
+      "pattern": "argument against",
+      "meaning": "反对……的理由"
+    },
+    {
+      "pattern": "settle an argument",
+      "meaning": "解决争执"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a strong {{w}} for stricter laws.",
+      "cn": "有充分理由支持更严格的法律。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They had an {{w}} about money last night.",
+      "cn": "他们昨晚为钱吵了一架。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His main {{w}} is easy to follow.",
+      "cn": "他的主要论点很好懂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two sides settled the {{w}} quietly.",
+      "cn": "双方私下解决了争执。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "argument with / about",
+      "text": "「与某人争吵」用 have an argument with sb about sth。",
+      "wrong": "an argument to him",
+      "right": "an argument with him about money"
+    },
+    {
+      "tip": "argument ≠ 论点一律",
+      "text": "argument 既指「争吵」也指「论点、理由」，阅读里要看语境。",
+      "wrong": "His argument was loud and angry.（若指论点是错的）",
+      "right": "His argument is that prices will fall."
+    },
+    {
+      "tip": "argue 不加 about 也可",
+      "text": "argue that + 从句 = 主张；argue with sb = 与某人争。",
+      "wrong": "He argued me that it was wrong.",
+      "right": "He argued that it was wrong."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "argument",
+        "争论；论点",
+        "a strong argument"
+      ],
+      [
+        "quarrel",
+        "吵架（情绪）",
+        "a family quarrel"
+      ],
+      [
+        "debate",
+        "辩论（有规则）",
+        "a public debate"
+      ],
+      [
+        "dispute",
+        "争端（正式、持续）",
+        "a labour dispute"
+      ],
+      [
+        "reason",
+        "理由（解释）",
+        "the reason for it"
+      ],
+      [
+        "evidence",
+        "证据（支持论点）",
+        "strong evidence"
+      ]
+    ],
+    "chant": "论点争论 argument，吵架 quarrel，正式辩论 debate，持续争端 dispute，理由 reason，证据 evidence。"
+  },
+  "fills": [
+    {
+      "sentence": "They had an ___ about the bill.",
+      "answer": "argument",
+      "hint": "have an argument about"
+    },
+    {
+      "sentence": "He gave a strong ___ for the plan.",
+      "answer": "argument",
+      "hint": "支持……的理由"
+    },
+    {
+      "sentence": "The two families had a loud ___.",
+      "answer": "quarrel",
+      "hint": "辨析：吵架"
+    },
+    {
+      "sentence": "The ___ between the two firms lasted months.",
+      "answer": "dispute",
+      "hint": "辨析：争端"
+    },
+    {
+      "sentence": "There is no ___ to worry.",
+      "answer": "reason",
+      "hint": "辨析：理由"
+    }
+  ],
+  "review": [
+    "复述三个人在屋里争论、手势抬高的画面",
+    "记住 arguere＝把话摊开说清楚",
+    "分清 argument / quarrel / dispute",
+    "记牢 have an argument with sb about sth"
+  ],
+  "writeSample": "Three people stand in the room, one pointing at another while the third stands between them waving a hand; the words come faster, the gestures rise higher, and nobody steps back half a pace."
+}
