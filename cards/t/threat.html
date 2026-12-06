@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>threat · 威胁 · 危险 · 恐吓</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   threat —— 由 _gen/build.js 生成（theme: skin:还没塌，已经压过来）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：还没塌，已经压过来 —— hero:paper / font:sans / motif:waves */
+:root{
+  --paper:#F5F6F3;
+  --paper-2:#DBDFD8;
+  --cb-accent:#35566B;
+  --cb-accent-soft:#D8E1E7;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#7A4A3A;
+  --cb-3-soft:#ECDDD7;
+  --ink:#191E22;
+  --deep:#1F262C;
+  --cb-deep:#1F262C;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:96px;
+  --word-size-sm:46px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(53,86,107,0.05) 0 2px,transparent 2px 12px),#F5F6F3;
+  --hero-ink:#191E22;
+  --hero-word:#191E22;
+  --word-shadow:#35566B;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#35566B;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#191E22;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cpath d='M0 20q30-15 60 0t60 0' fill='none' stroke='%2335566B' stroke-opacity='0.16' stroke-width='2'/%3E%3C/svg%3E");background-size:120px 40px;animation:skDriftX 32s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kthrFade .9s ease-out forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#35566B;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#7A4A3A;}
+.word-anim .l4{animation-delay:0.25s;color:#35566B;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#7A4A3A;}
+.word-anim .l7{animation-delay:0.46s;color:#35566B;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#7A4A3A;}
+.word-anim .l10{animation-delay:0.67s;color:#35566B;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#7A4A3A;}
+.word-anim .l13{animation-delay:0.88s;color:#35566B;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kthrFade{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="threat">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--ripple" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line">
+          <path d="M0 172q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 182q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 192q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="threat"><span class="letter l1">t</span><span class="letter l2">h</span><span class="letter l3">r</span><span class="letter l4">e</span><span class="letter l5">a</span><span class="letter l6">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /θret/ &nbsp;·&nbsp; 美 /θret/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">threat &nbsp; 威胁 · 危险 · 恐吓</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem stem-long">古英语 þrēat（人群压过来、胁迫）</span>（þrēat＝一群人挤到你面前）&nbsp;→&nbsp; "还没动手，人已经压过来了" → <b>威胁</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">v.</div><div class="w">threaten</div><div class="p">/ˈθretn/</div><div class="m">威胁、危及</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">threatening</div><div class="p">/ˈθretnɪŋ/</div><div class="m">威胁的；乌云压顶的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">threatened</div><div class="p">/ˈθretnd/</div><div class="m">受到威胁的（濒危的）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">danger</div><div class="p">/ˈdeɪndʒə(r)/</div><div class="m">危险（近义）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">menace</div><div class="p">/ˈmenəs/</div><div class="m">威胁（较正式）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">risk</div><div class="p">/rɪsk/</div><div class="m">风险</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">threat</span> = 浪一天天啃着崖脚，岸边小屋的墙基离边缘只剩两步；屋主照常住着，可谁都知道，下一场大潮就要往里挪。</p>
+          <p class="ic-sub">还没发生，已经压到眼前</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/threat.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">a threat to</div><div class="meaning">对……的威胁</div></div>
+        <div class="collo"><div class="pattern">pose a threat</div><div class="meaning">构成威胁</div></div>
+        <div class="collo"><div class="pattern">security threat</div><div class="meaning">安全威胁</div></div>
+        <div class="collo"><div class="pattern">under threat</div><div class="meaning">受到威胁</div></div>
+        <div class="collo"><div class="pattern">empty threat</div><div class="meaning">虚张声势的威胁</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Pollution is a serious <em class="hl">threat</em> to wildlife.</p>
+          <p class="cn">污染对野生动物是严重威胁。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Climate change poses a <em class="hl">threat</em> to food supply.</p>
+          <p class="cn">气候变化对粮食供应构成威胁。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The old bridge is under <em class="hl">threat</em> from floods.</p>
+          <p class="cn">老桥受到洪水的威胁。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">He ignored their <em class="hl">threat</em>s and went on.</p>
+          <p class="cn">他无视他们的威胁，继续下去。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">a threat to，不是 of</span>
+          「对……的威胁」用 a threat to + 对象。<br>
+          <span class="wrong">a threat of the forest</span> → <span class="right">a threat to the forest</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">threat 是名词，threaten 是动词</span>
+          「威胁某人」用 threaten sb，不用 threat 当动词。<br>
+          <span class="wrong">He threat me.</span> → <span class="right">He threatened me.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">pose a threat 是固定搭配</span>
+          「构成威胁」用 pose a threat，不用 make a threat（意思变成「发出威胁」）。<br>
+          <span class="wrong">It makes a threat to us.</span> → <span class="right">It poses a threat to us.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>threat</td><td>威胁（名词）</td><td class="chant">a threat to</td></tr>
+          <tr><td>threaten</td><td>威胁（动词）</td><td class="chant">threaten to leave</td></tr>
+          <tr><td>danger</td><td>危险（可能受伤）</td><td class="chant">in danger</td></tr>
+          <tr><td>risk</td><td>风险（可能损失）</td><td class="chant">at risk</td></tr>
+          <tr><td>menace</td><td>威胁（正式、强烈）</td><td class="chant">a public menace</td></tr>
+          <tr><td>warning</td><td>警告（提示）</td><td class="chant">a storm warning</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：威胁 threat，动词 threaten，危险 danger，风险 risk，强烈 menace，警告 warning。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Air pollution is a <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">hreat</span> to our health.</p>
+          <p class="fill-hint">提示：<b>a threat to</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The rising sea <span class="first-letter">t</span><span class="blank" onclick="this.classList.toggle('revealed')">hreaten</span>s the village.</p>
+          <p class="fill-hint">提示：<b>动词：威胁</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The patient is still in <span class="first-letter">d</span><span class="blank" onclick="this.classList.toggle('revealed')">anger</span>.</p>
+          <p class="fill-hint">提示：<b>辨析：危险</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Smokers are at greater <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">isk</span> of heart disease.</p>
+          <p class="fill-hint">提示：<b>辨析：风险</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">A storm <span class="first-letter">w</span><span class="blank" onclick="this.classList.toggle('revealed')">arning</span> was issued last night.</p>
+          <p class="fill-hint">提示：<b>辨析：警告</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>threat</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Waves gnaw at the foot of the cliff day after day until the cottage wall stands only two paces from the edge; the owner still lives there, but everyone knows the next big tide will move it inward."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述浪啃崖脚、屋基只剩两步的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记住 þrēat＝一群人压到你面前</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>分清 threat / danger / risk</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>记牢 a threat to、pose a threat</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

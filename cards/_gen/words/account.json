@@ -1,0 +1,211 @@
+{
+  "word": "account",
+  "ipaUK": "əˈkaʊnt",
+  "ipaUS": "əˈkaʊnt",
+  "pos": "n./v.",
+  "gloss": "账户 · 账目 · 解释",
+  "skin": {
+    "name": "一笔笔算给你听",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F4EC",
+      "paper2": "#DDDCD0",
+      "accent": "#3A5568",
+      "accentSoft": "#DAE2E8",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A5E",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1A1E21",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "ac-（向）+ count（计算）→ account",
+    "origin": "computare＝算，算给人听",
+    "sense": "每一笔进出都摊在纸上"
+  },
+  "scene": {
+    "main": "柜台前，男人把存折推过去，女柜员低头核对，笔停在最后一行；这十几年里进出的每一笔，都在这一页上排着队",
+    "sub": "一笔笔算清楚，才叫账",
+    "template": "account",
+    "labels": [
+      "停在最后一行"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "accountant",
+      "p": "/əˈkaʊntənt/",
+      "m": "会计"
+    },
+    {
+      "pos": "n.",
+      "w": "accounting",
+      "p": "/əˈkaʊntɪŋ/",
+      "m": "会计（工作）"
+    },
+    {
+      "pos": "adj.",
+      "w": "accountable",
+      "p": "/əˈkaʊntəbl/",
+      "m": "负有责任的、可问责的"
+    },
+    {
+      "pos": "n.",
+      "w": "count",
+      "p": "/kaʊnt/",
+      "m": "数、计算（同根）"
+    },
+    {
+      "pos": "n.",
+      "w": "discount",
+      "p": "/ˈdɪskaʊnt/",
+      "m": "折扣（扣掉一部分）"
+    },
+    {
+      "pos": "n.",
+      "w": "counter",
+      "p": "/ˈkaʊntə(r)/",
+      "m": "柜台；计数器"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bank account",
+      "meaning": "银行账户"
+    },
+    {
+      "pattern": "on account of",
+      "meaning": "因为、由于"
+    },
+    {
+      "pattern": "take into account",
+      "meaning": "把……考虑进去"
+    },
+    {
+      "pattern": "account for",
+      "meaning": "解释；占（比例）"
+    },
+    {
+      "pattern": "by all accounts",
+      "meaning": "据大家说"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must take cost into {{w}}.",
+      "cn": "我们必须把成本考虑进去。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Oil {{w}}s for half of the country's exports.",
+      "cn": "石油占该国出口的一半。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I opened a bank {{w}} this morning.",
+      "cn": "我今早开了个银行账户。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The flight was delayed on {{w}} of the storm.",
+      "cn": "因暴风雨航班延误了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "account for 两个意思",
+      "text": "① 解释（How do you account for this?）② 占比例（Women account for 40%）。",
+      "wrong": "Women account for to explain 40%.",
+      "right": "Women account for 40% of the staff."
+    },
+    {
+      "tip": "take into account 不加 s",
+      "text": "固定说法是 take sth into account，不是 into accounts。",
+      "wrong": "Take it into accounts.",
+      "right": "Take it into account."
+    },
+    {
+      "tip": "on account of 是「因为」",
+      "text": "不是「关于账户」。相当于 because of。",
+      "wrong": "He left on account of his account.",
+      "right": "He left on account of his illness."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "account",
+        "账户；账目；解释",
+        "bank account"
+      ],
+      [
+        "bill",
+        "账单（该付的钱）",
+        "pay the bill"
+      ],
+      [
+        "budget",
+        "预算",
+        "a tight budget"
+      ],
+      [
+        "statement",
+        "对账单；陈述",
+        "a bank statement"
+      ],
+      [
+        "explanation",
+        "解释（说明原因）",
+        "a clear explanation"
+      ],
+      [
+        "report",
+        "报告",
+        "a yearly report"
+      ]
+    ],
+    "chant": "账户账目 account，应付账单 bill，事先预算 budget，对账单 statement，解释原因 explanation，书面报告 report。"
+  },
+  "fills": [
+    {
+      "sentence": "He opened a bank ___ at sixteen.",
+      "answer": "account",
+      "hint": "银行账户"
+    },
+    {
+      "sentence": "Women ___ for half of the workforce.",
+      "answer": "account",
+      "hint": "account for 占比例"
+    },
+    {
+      "sentence": "Take the weather into ___.",
+      "answer": "account",
+      "hint": "take into account"
+    },
+    {
+      "sentence": "She asked the waiter for the ___.",
+      "answer": "bill",
+      "hint": "辨析：账单"
+    },
+    {
+      "sentence": "We must keep within the ___.",
+      "answer": "budget",
+      "hint": "辨析：预算"
+    }
+  ],
+  "review": [
+    "复述柜台前核对存折、笔停最后一行的画面",
+    "记住 count＝算，account 是算给人听",
+    "分清 account for 的两个意思",
+    "记牢 take into account"
+  ],
+  "writeSample": "At the counter the man pushes his passbook across and the clerk bends to check it, pen pausing on the last line; every sum that came in and went out over these years is queued up on this one page."
+}

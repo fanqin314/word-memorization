@@ -1,0 +1,211 @@
+{
+  "word": "shot",
+  "ipaUK": "ʃɒt",
+  "ipaUS": "ʃɑːt",
+  "pos": "n.",
+  "gloss": "射击 · 射门 · 一击",
+  "skin": {
+    "name": "射出去那一下",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F2E6",
+      "paper2": "#E4D8C0",
+      "accent": "#A85434",
+      "accentSoft": "#EFDCD3",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#201814",
+      "deep": "#2A1E18"
+    }
+  },
+  "root": {
+    "stem": "古英语 sceotan（射出、投）→ shot",
+    "origin": "sceotan＝把东西甩出去",
+    "sense": "脚一抬，球就不归你了"
+  },
+  "scene": {
+    "main": "球门前，球员起脚，球刚离地，守门员整个人已经扑向一侧；这一下从头到尾不到半秒，练了十年",
+    "sub": "射出去那一下，只有半秒",
+    "template": "shot",
+    "labels": [
+      "半秒"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "shoot",
+      "p": "/ʃuːt/",
+      "m": "射击、投篮、拍摄"
+    },
+    {
+      "pos": "n.",
+      "w": "shooter",
+      "p": "/ˈʃuːtə(r)/",
+      "m": "射手；射击者"
+    },
+    {
+      "pos": "n.",
+      "w": "shooting",
+      "p": "/ˈʃuːtɪŋ/",
+      "m": "射击；拍摄"
+    },
+    {
+      "pos": "n.",
+      "w": "gunshot",
+      "p": "/ˈɡʌnʃɒt/",
+      "m": "枪声、枪击"
+    },
+    {
+      "pos": "n.",
+      "w": "snapshot",
+      "p": "/ˈsnæpʃɒt/",
+      "m": "快照"
+    },
+    {
+      "pos": "n.",
+      "w": "screenshot",
+      "p": "/ˈskriːnʃɒt/",
+      "m": "截屏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a shot",
+      "meaning": "射门；拍一张；试一试"
+    },
+    {
+      "pattern": "a shot at",
+      "meaning": "……的机会（试一试）"
+    },
+    {
+      "pattern": "long shot",
+      "meaning": "希望渺茫的尝试"
+    },
+    {
+      "pattern": "flu shot",
+      "meaning": "流感疫苗针"
+    },
+    {
+      "pattern": "give it a shot",
+      "meaning": "试一试"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His last {{w}} hit the crossbar.",
+      "cn": "他最后一脚射门打中横梁。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor gave him a {{w}} for flu.",
+      "cn": "医生给他打了一针流感疫苗。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Why not give it a {{w}}?",
+      "cn": "为什么不试一试？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a long {{w}}, but we can try.",
+      "cn": "希望渺茫，但可以试试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shot 是 shoot 的过去式/名词",
+      "text": "shoot 的过去式和过去分词都是 shot，名词也是 shot；不要写成 shooted。",
+      "wrong": "He shooted the ball.",
+      "right": "He shot the ball."
+    },
+    {
+      "tip": "give it a shot 是「试试」",
+      "text": "口语里 a shot 常指「一次机会」，不是「一枪」。",
+      "wrong": "Give it a shot means fire once.",
+      "right": "Give it a shot = try it."
+    },
+    {
+      "tip": "take a shot 有多种意思",
+      "text": "可以射门、拍照，也可以「尝试」；看语境。",
+      "wrong": "He took a shot of the goal.（也可，指拍照）",
+      "right": "He took a shot at the goal. / He took a shot of the goal."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shot",
+        "一击、射门、一针",
+        "take a shot"
+      ],
+      [
+        "shoot",
+        "（动词）射击、拍摄",
+        "shoot the ball"
+      ],
+      [
+        "kick",
+        "踢（动作）",
+        "kick the ball"
+      ],
+      [
+        "strike",
+        "打击（用力打）",
+        "strike the drum"
+      ],
+      [
+        "throw",
+        "投掷",
+        "throw a stone"
+      ],
+      [
+        "attempt",
+        "尝试（正式）",
+        "an attempt to"
+      ]
+    ],
+    "chant": "一击一针 shot，射击拍摄 shoot，用脚踢 kick，用力打 strike，投出去 throw，尝试 attempt。"
+  },
+  "fills": [
+    {
+      "sentence": "His final ___ went just over the bar.",
+      "answer": "shot",
+      "hint": "射门"
+    },
+    {
+      "sentence": "The nurse gave the child a ___ .",
+      "answer": "shot",
+      "hint": "打针"
+    },
+    {
+      "sentence": "Why not give it a ___?",
+      "answer": "shot",
+      "hint": "试一试"
+    },
+    {
+      "sentence": "He ___ the ball into the net.",
+      "answer": "shot",
+      "hint": "shoot 的过去式"
+    },
+    {
+      "sentence": "It was a ___ attempt, but it worked.",
+      "answer": "long",
+      "hint": "long shot 渺茫的尝试"
+    }
+  ],
+  "review": [
+    "复述球门前起脚、守门员扑出的画面",
+    "记住 sceotan＝把东西甩出去",
+    "分清 shot / shoot / strike",
+    "记牢 give it a shot"
+  ],
+  "writeSample": "In front of the goal the player swings his foot and the ball has only just left the ground when the keeper throws himself to one side; the whole thing lasts less than half a second and was practised for ten years."
+}

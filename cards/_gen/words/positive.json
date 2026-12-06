@@ -1,0 +1,211 @@
+{
+  "word": "positive",
+  "ipaUK": "ˈpɒzətɪv",
+  "ipaUS": "ˈpɑːzətɪv",
+  "pos": "adj./n.",
+  "gloss": "积极的 · 肯定的 · 正的",
+  "skin": {
+    "name": "只管往里添",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 80,
+    "palette": {
+      "paper": "#F6F5E8",
+      "paper2": "#DEDCC4",
+      "accent": "#6B7A3E",
+      "accentSoft": "#E3E7D2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4A6A78",
+      "c3Soft": "#DAE4E9",
+      "ink": "#1A1E14",
+      "deep": "#222718"
+    }
+  },
+  "root": {
+    "stem": "ponere（放）→ positivus",
+    "origin": "positivus＝被放定下来、算数的",
+    "sense": "放定了，就算加分的那边"
+  },
+  "scene": {
+    "main": "她蹲在花园里，拔掉一棵杂草就顺手补上一株新苗，脸上没停过笑；土不算好，她只想着还能往里添什么",
+    "sub": "只想还能加什么，不数少了什么",
+    "template": "positive",
+    "labels": [
+      "往里添"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "positively",
+      "p": "/ˈpɒzətɪvli/",
+      "m": "肯定地；确实"
+    },
+    {
+      "pos": "n.",
+      "w": "position",
+      "p": "/pəˈzɪʃn/",
+      "m": "位置（同根「放」）"
+    },
+    {
+      "pos": "v.",
+      "w": "pose",
+      "p": "/pəʊz/",
+      "m": "摆放；摆姿势"
+    },
+    {
+      "pos": "n.",
+      "w": "deposit",
+      "p": "/dɪˈpɒzɪt/",
+      "m": "存款；押金（放下）"
+    },
+    {
+      "pos": "adj.",
+      "w": "negative",
+      "p": "/ˈneɡətɪv/",
+      "m": "消极的、否定的（反义）"
+    },
+    {
+      "pos": "n.",
+      "w": "positive",
+      "p": "/ˈpɒzətɪv/",
+      "m": "（摄影）正片；正面"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "positive attitude",
+      "meaning": "积极的态度"
+    },
+    {
+      "pattern": "positive effect",
+      "meaning": "正面影响"
+    },
+    {
+      "pattern": "be positive about",
+      "meaning": "对……乐观"
+    },
+    {
+      "pattern": "positive result",
+      "meaning": "阳性结果；正面结果"
+    },
+    {
+      "pattern": "on the positive side",
+      "meaning": "往好处说"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} attitude helps you through hard times.",
+      "cn": "积极的态度能帮你度过难关。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new rule had a {{w}} effect on sales.",
+      "cn": "新规定对销售有正面影响。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}} about the plan?",
+      "cn": "你对这个计划乐观吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His test result was {{w}}, so he needs treatment.",
+      "cn": "他的检测结果是阳性，需要治疗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词用 about",
+      "text": "「对……乐观」是 be positive about，不用 to。",
+      "wrong": "She is positive to the future.",
+      "right": "She is positive about the future."
+    },
+    {
+      "tip": "positive 也指「阳性」",
+      "text": "医学化验的「阳性」就是 positive，未必是好事。阅读理解要看语境。",
+      "wrong": "The test was positive, so he is fine.（阳性不等于健康）",
+      "right": "The test was positive, so more tests are needed."
+    },
+    {
+      "tip": "positive 与 sure 不同",
+      "text": "be positive that = 十分确定（不是「积极」）。",
+      "wrong": "I am positive about that he is right.",
+      "right": "I am positive that he is right."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "positive",
+        "积极的；肯定的；正的",
+        "a positive attitude"
+      ],
+      [
+        "negative",
+        "消极的；否定的；负的",
+        "a negative effect"
+      ],
+      [
+        "optimistic",
+        "乐观的（对未来）",
+        "optimistic about the future"
+      ],
+      [
+        "active",
+        "积极的、活跃的（行动上）",
+        "an active member"
+      ],
+      [
+        "certain",
+        "确定的",
+        "certain about it"
+      ],
+      [
+        "favorable",
+        "有利的",
+        "favorable conditions"
+      ]
+    ],
+    "chant": "积极肯定 positive，消极否定 negative，乐观 optimistic，行动积极 active，十分确定 certain，条件有利 favorable。"
+  },
+  "fills": [
+    {
+      "sentence": "Try to keep a ___ attitude toward failure.",
+      "answer": "positive",
+      "hint": "积极的态度"
+    },
+    {
+      "sentence": "She is ___ about her chances.",
+      "answer": "positive",
+      "hint": "be positive about"
+    },
+    {
+      "sentence": "The medicine had a ___ effect.",
+      "answer": "negative",
+      "hint": "辨析：负面的"
+    },
+    {
+      "sentence": "He is ___ about winning next year.",
+      "answer": "optimistic",
+      "hint": "辨析：乐观"
+    },
+    {
+      "sentence": "She is an ___ member of the club.",
+      "answer": "active",
+      "hint": "辨析：活跃的"
+    }
+  ],
+  "review": [
+    "复述拔草补苗、脸上带笑的画面",
+    "记住 ponere＝放，positive 是被放定算数的",
+    "分清 positive / optimistic / active",
+    "知道 positive 还能指「阳性」"
+  ],
+  "writeSample": "She squats in the garden and for every weed she pulls she slips a new seedling in its place, her face never losing its smile; the soil is not good, but all she thinks about is what can still be added."
+}

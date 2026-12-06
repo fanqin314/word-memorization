@@ -1,0 +1,211 @@
+{
+  "word": "civil",
+  "ipaUK": "ˈsɪvl",
+  "ipaUS": "ˈsɪvl",
+  "pos": "adj.",
+  "gloss": "公民的 · 民用的 · 有礼貌的",
+  "skin": {
+    "name": "这条航线拉的是普通人",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F5F5EE",
+      "paper2": "#DCDCD1",
+      "accent": "#3E5A78",
+      "accentSoft": "#DAE1E9",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1A1E24",
+      "deep": "#212731"
+    }
+  },
+  "root": {
+    "stem": "拉丁 civis（公民）→ civilis",
+    "origin": "civis＝城里的一分子",
+    "sense": "给城里人用的那一路"
+  },
+  "scene": {
+    "main": "机场廊桥前，乘客拖着箱子排队登机，地勤在门口一个个验票；跑道那头停着另一架飞机，涂装不一样——这一条航线拉的是普通人",
+    "sub": "给普通人用的，才叫民用",
+    "template": "civil",
+    "labels": [
+      "给普通人"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "civilian",
+      "p": "/səˈvɪliən/",
+      "m": "平民（非军人）"
+    },
+    {
+      "pos": "n.",
+      "w": "civilization",
+      "p": "/ˌsɪvəlaɪˈzeɪʃn/",
+      "m": "文明"
+    },
+    {
+      "pos": "v.",
+      "w": "civilize",
+      "p": "/ˈsɪvəlaɪz/",
+      "m": "使文明"
+    },
+    {
+      "pos": "n.",
+      "w": "citizen",
+      "p": "/ˈsɪtɪzn/",
+      "m": "公民（同根 civis）"
+    },
+    {
+      "pos": "n.",
+      "w": "city",
+      "p": "/ˈsɪti/",
+      "m": "城市（同根）"
+    },
+    {
+      "pos": "n.",
+      "w": "civility",
+      "p": "/səˈvɪləti/",
+      "m": "礼貌、客气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "civil war",
+      "meaning": "内战"
+    },
+    {
+      "pattern": "civil rights",
+      "meaning": "公民权利"
+    },
+    {
+      "pattern": "civil servant",
+      "meaning": "公务员"
+    },
+    {
+      "pattern": "civil aviation",
+      "meaning": "民用航空"
+    },
+    {
+      "pattern": "civil case",
+      "meaning": "民事案件"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The country suffered a long {{w}} war.",
+      "cn": "这个国家经历了漫长的内战。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} rights are protected by law.",
+      "cn": "公民权利受法律保护。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He works as a {{w}} servant in the city.",
+      "cn": "他在市里做公务员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two sides were polite but not {{w}} to each other.",
+      "cn": "双方客气但并不礼貌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "civil 不等于 polite 的同义词",
+      "text": "civil 作「有礼貌的」偏「不失礼、过得去」，不带热情；polite 更中性常用。",
+      "wrong": "He gave me a civil welcome.（略生硬）",
+      "right": "He gave me a polite welcome."
+    },
+    {
+      "tip": "civil law 是民法",
+      "text": "civil law = 民法（与刑法 criminal law 相对），不是「民事法律」的字面直译。",
+      "wrong": "civil law means polite law",
+      "right": "civil law vs criminal law"
+    },
+    {
+      "tip": "civilian 是名词",
+      "text": "「平民」用 civilian，civil 是形容词。",
+      "wrong": "Many civils were hurt.",
+      "right": "Many civilians were hurt."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "civil",
+        "公民的；民用的；有礼的",
+        "civil aviation"
+      ],
+      [
+        "civilian",
+        "平民（名词）",
+        "civilian casualties"
+      ],
+      [
+        "public",
+        "公共的",
+        "public transport"
+      ],
+      [
+        "military",
+        "军事的",
+        "military base"
+      ],
+      [
+        "polite",
+        "有礼貌的（更常用）",
+        "a polite reply"
+      ],
+      [
+        "civic",
+        "城市的、公民的（市政）",
+        "civic duties"
+      ]
+    ],
+    "chant": "民用公民 civil，平民 civilian，公共 public，军事 military，礼貌 polite，市政 civic。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ war lasted eight years.",
+      "answer": "civil",
+      "hint": "内战"
+    },
+    {
+      "sentence": "___ aviation grew fast after the war.",
+      "answer": "Civil",
+      "hint": "民航"
+    },
+    {
+      "sentence": "Many ___s were moved to safe areas.",
+      "answer": "civilian",
+      "hint": "辨析：平民"
+    },
+    {
+      "sentence": "He is a ___ servant in the tax office.",
+      "answer": "civil",
+      "hint": "公务员"
+    },
+    {
+      "sentence": "She gave a ___ reply and left.",
+      "answer": "polite",
+      "hint": "辨析：礼貌的"
+    }
+  ],
+  "review": [
+    "复述机场廊桥前排队登机的画面",
+    "记住 civis＝城里的一分子，civil 是公民的",
+    "分清 civil / civilian / civic",
+    "记牢 civil war、civil aviation"
+  ],
+  "writeSample": "At the airport jet bridge passengers queue with their cases while a ground agent checks tickets at the gate; at the far end of the runway stands another aircraft in different colours — this route carries ordinary people."
+}

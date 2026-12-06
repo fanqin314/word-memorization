@@ -1,0 +1,211 @@
+{
+  "word": "debate",
+  "ipaUK": "dɪˈbeɪt",
+  "ipaUS": "dɪˈbeɪt",
+  "pos": "n./v.",
+  "gloss": "辩论 · 争论 · 讨论",
+  "skin": {
+    "name": "话打过来，打回去",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F7F1E7",
+      "paper2": "#E4D7C3",
+      "accent": "#7A3A34",
+      "accentSoft": "#EDDAD6",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#201816",
+      "deep": "#2A1E1A"
+    }
+  },
+  "root": {
+    "stem": "de-（向下）+ bat（打）→ debattre",
+    "origin": "battere＝打，debatere＝打下对方的话",
+    "sense": "话一来一回，谁也不让"
+  },
+  "scene": {
+    "main": "客厅里几个人围坐，一个人正说着，另一个已经抬起手要接；话还没落地就被接住，又原样打回去——谁也没让半分",
+    "sub": "话打过来打回去，才叫辩",
+    "template": "debate",
+    "labels": [
+      "话不落地"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "debater",
+      "p": "/dɪˈbeɪtə(r)/",
+      "m": "辩论者"
+    },
+    {
+      "pos": "adj.",
+      "w": "debatable",
+      "p": "/dɪˈbeɪtəbl/",
+      "m": "有争议的"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战斗（同根「打」）"
+    },
+    {
+      "pos": "v.",
+      "w": "batter",
+      "p": "/ˈbætə(r)/",
+      "m": "连续猛击"
+    },
+    {
+      "pos": "n.",
+      "w": "argument",
+      "p": "/ˈɑːɡjumənt/",
+      "m": "争论；论点"
+    },
+    {
+      "pos": "n.",
+      "w": "discussion",
+      "p": "/dɪˈskʌʃn/",
+      "m": "讨论（较平和）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a heated debate",
+      "meaning": "激烈的辩论"
+    },
+    {
+      "pattern": "debate on",
+      "meaning": "关于……的辩论"
+    },
+    {
+      "pattern": "public debate",
+      "meaning": "公开辩论"
+    },
+    {
+      "pattern": "under debate",
+      "meaning": "在讨论中"
+    },
+    {
+      "pattern": "open a debate",
+      "meaning": "开始辩论"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There was a heated {{w}} on the new law.",
+      "cn": "关于新法律有过激烈辩论。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The question is still under {{w}}.",
+      "cn": "这个问题仍在讨论中。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}}d for two hours without a result.",
+      "cn": "他们辩论了两小时也没有结果。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two sides will {{w}} the plan tomorrow.",
+      "cn": "双方明天将辩论这个方案。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "debate on / about",
+      "text": "「就某议题辩论」用 debate on/about sth，不直接跟双宾语。",
+      "wrong": "They debated the new law to us.",
+      "right": "They debated the new law. / debated on the new law"
+    },
+    {
+      "tip": "debate 比 discussion 更对立",
+      "text": "debate 有正反两方，discussion 只是交换看法。",
+      "wrong": "We had a friendly debate about the menu.（用 discussion 更合适）",
+      "right": "We had a friendly discussion about the menu."
+    },
+    {
+      "tip": "debatable 是「有争议的」",
+      "text": "不是「可以辩论的」。",
+      "wrong": "This point is easy to debate.",
+      "right": "Whether it helps is debatable."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "debate",
+        "辩论（有正反方）",
+        "a heated debate"
+      ],
+      [
+        "discussion",
+        "讨论（交换意见）",
+        "a group discussion"
+      ],
+      [
+        "argument",
+        "争论；论点",
+        "a strong argument"
+      ],
+      [
+        "quarrel",
+        "吵架（情绪化）",
+        "a family quarrel"
+      ],
+      [
+        "negotiation",
+        "谈判（求达成协议）",
+        "peace negotiations"
+      ],
+      [
+        "dispute",
+        "争端（常指法律、劳资）",
+        "a labour dispute"
+      ]
+    ],
+    "chant": "正反辩论 debate，交换看法 discussion，论点争论 argument，吵架 quarrel，谈判 negotiation，争端 dispute。"
+  },
+  "fills": [
+    {
+      "sentence": "The new policy caused a heated ___.",
+      "answer": "debate",
+      "hint": "激烈辩论"
+    },
+    {
+      "sentence": "They ___d the issue for hours.",
+      "answer": "debate",
+      "hint": "动词：辩论"
+    },
+    {
+      "sentence": "We had a useful ___ about the plan.",
+      "answer": "discussion",
+      "hint": "辨析：讨论"
+    },
+    {
+      "sentence": "They had a loud ___ in the kitchen.",
+      "answer": "quarrel",
+      "hint": "辨析：吵架"
+    },
+    {
+      "sentence": "The ___ between the union and the company lasted weeks.",
+      "answer": "dispute",
+      "hint": "辨析：争端"
+    }
+  ],
+  "review": [
+    "复述围坐辩论、话不落地的画面",
+    "记住 battere＝打，debate 是打下对方的话",
+    "分清 debate / discussion / argument",
+    "记牢 under debate"
+  ],
+  "writeSample": "Several people sit around the living room, one still speaking while another already lifts a hand to take it up; before the sentence lands it is caught and thrown back the same way — neither side yields half an inch."
+}

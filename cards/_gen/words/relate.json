@@ -1,0 +1,217 @@
+{
+  "word": "relate",
+  "ipaUK": "rɪˈleɪt",
+  "ipaUS": "rɪˈleɪt",
+  "pos": "v.",
+  "gloss": "有关联 · 讲述 · 理解",
+  "skin": {
+    "name": "挂到一起，关系才出来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F7F3EA",
+      "paper2": "#E1DCCB",
+      "accent": "#5A4478",
+      "accentSoft": "#E4DEEC",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1D1A24",
+      "deep": "#26202E"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ lat（带）→ relatus",
+    "origin": "referre＝带回来，把两件事拉到一处",
+    "sense": "单看各不相干，摆一起才成话"
+  },
+  "scene": {
+    "main": "她把六幅画按一条线挂上墙：先是港口起雾，然后是船、是街、是人；单看各不相干，挂在一起才成一段话",
+    "sub": "拉到一处，关系才显出来",
+    "template": "relate",
+    "labels": [
+      "按一条线挂"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "relation",
+      "p": "/rɪˈleɪʃn/",
+      "m": "关系、亲属"
+    },
+    {
+      "pos": "n.",
+      "w": "relationship",
+      "p": "/rɪˈleɪʃnʃɪp/",
+      "m": "关系（人际）"
+    },
+    {
+      "pos": "adj.",
+      "w": "related",
+      "p": "/rɪˈleɪtɪd/",
+      "m": "相关的；有亲属关系的"
+    },
+    {
+      "pos": "adj.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "相对的；亲戚"
+    },
+    {
+      "pos": "n.",
+      "w": "relativity",
+      "p": "/ˌreləˈtɪvəti/",
+      "m": "相对性"
+    },
+    {
+      "pos": "v.",
+      "w": "translate",
+      "p": "/trænsˈleɪt/",
+      "m": "翻译（带过去）"
+    },
+    {
+      "pos": "v.",
+      "w": "refer",
+      "p": "/rɪˈfɜː(r)/",
+      "m": "提及、指向"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "relate to",
+      "meaning": "与……有关；能理解"
+    },
+    {
+      "pattern": "be related to",
+      "meaning": "与……相关"
+    },
+    {
+      "pattern": "relate a story",
+      "meaning": "讲述一个故事"
+    },
+    {
+      "pattern": "relate well to",
+      "meaning": "与……相处融洽"
+    },
+    {
+      "pattern": "relating to",
+      "meaning": "关于……的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These two problems are closely {{w}}d.",
+      "cn": "这两个问题密切相关。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many students cannot {{w}} to this novel.",
+      "cn": "很多学生读不懂（无法共鸣）这本小说。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d the story of his trip.",
+      "cn": "他讲述了旅行的经过。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The report {{w}}s only to the last year.",
+      "cn": "这份报告只涉及去年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "relate to 与 be related to",
+      "text": "relate to = 与……有关/能共鸣；be related to = 与……有（亲属、因果）关系。",
+      "wrong": "I can be related to his feeling.",
+      "right": "I can relate to his feeling."
+    },
+    {
+      "tip": "别漏 to",
+      "text": "动词 relate 表「关联」时要带 to。",
+      "wrong": "This relates the price.",
+      "right": "This relates to the price."
+    },
+    {
+      "tip": "related 是形容词",
+      "text": "修饰名词用 related：related problems，不是 relate problems。",
+      "wrong": "relate problems",
+      "right": "related problems"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "relate",
+        "关联；讲述（动词）",
+        "relate to"
+      ],
+      [
+        "connect",
+        "连接（物理、逻辑）",
+        "connect A to B"
+      ],
+      [
+        "associate",
+        "把……联想到一起",
+        "associate with"
+      ],
+      [
+        "link",
+        "联系、连接",
+        "link the two events"
+      ],
+      [
+        "refer",
+        "提及、指向",
+        "refer to"
+      ],
+      [
+        "compare",
+        "比较",
+        "compare A with B"
+      ]
+    ],
+    "chant": "关联 relate，物理连接 connect，联想 associate，联系 link，提及 refer，比较 compare。"
+  },
+  "fills": [
+    {
+      "sentence": "Heart disease is closely ___d to diet.",
+      "answer": "relate",
+      "hint": "be related to"
+    },
+    {
+      "sentence": "I can ___ to how she feels.",
+      "answer": "relate",
+      "hint": "relate to 能理解"
+    },
+    {
+      "sentence": "The two cities are ___ed by a new road.",
+      "answer": "connect",
+      "hint": "辨析：连接"
+    },
+    {
+      "sentence": "People often ___ red with danger.",
+      "answer": "associate",
+      "hint": "辨析：联想"
+    },
+    {
+      "sentence": "He never ___s to his childhood.",
+      "answer": "refer",
+      "hint": "辨析：提及"
+    }
+  ],
+  "review": [
+    "复述六幅画按线挂上墙的画面",
+    "记住 lat＝带，relate 是把两件事拉到一处",
+    "分清 relate to / be related to",
+    "记牢 related 是形容词"
+  ],
+  "writeSample": "She hangs six pictures along a single line on the wall: first the harbour in fog, then the boat, then the street, then the people; each alone means nothing, hung together they become a paragraph."
+}

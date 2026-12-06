@@ -1,0 +1,211 @@
+{
+  "word": "audience",
+  "ipaUK": "ˈɔːdiəns",
+  "ipaUS": "ˈɔːdiəns",
+  "pos": "n.",
+  "gloss": "观众 · 听众 · 读者",
+  "skin": {
+    "name": "台上的人靠台下撑着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F1E8",
+      "paper2": "#E4D4C2",
+      "accent": "#7A3346",
+      "accentSoft": "#EDDAE0",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#1F1719",
+      "deep": "#281B1F"
+    }
+  },
+  "root": {
+    "stem": "拉丁 audire（听）→ audientia",
+    "origin": "audire＝听，audientia＝听的人",
+    "sense": "台上亮着，全靠台下坐着"
+  },
+  "scene": {
+    "main": "舞台灯亮着，演员在台上摆好姿势，台下黑压压坐满了人，前排几个往前探着身子；灯一暗，眼睛全聚到同一处",
+    "sub": "台上的人，是靠台下的人撑着的",
+    "template": "audience",
+    "labels": [
+      "都朝台上看"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "audio",
+      "p": "/ˈɔːdiəʊ/",
+      "m": "音频的（同根「听」）"
+    },
+    {
+      "pos": "adj.",
+      "w": "audible",
+      "p": "/ˈɔːdəbl/",
+      "m": "听得见的"
+    },
+    {
+      "pos": "n.",
+      "w": "audition",
+      "p": "/ɔːˈdɪʃn/",
+      "m": "试镜、试音"
+    },
+    {
+      "pos": "adj.",
+      "w": "auditory",
+      "p": "/ˈɔːdətri/",
+      "m": "听觉的"
+    },
+    {
+      "pos": "n.",
+      "w": "spectator",
+      "p": "/spekˈteɪtə(r)/",
+      "m": "观众（看比赛）"
+    },
+    {
+      "pos": "n.",
+      "w": "viewer",
+      "p": "/ˈvjuːə(r)/",
+      "m": "观众（看电视）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "target audience",
+      "meaning": "目标受众"
+    },
+    {
+      "pattern": "a large audience",
+      "meaning": "大量观众"
+    },
+    {
+      "pattern": "audience of",
+      "meaning": "……的观众"
+    },
+    {
+      "pattern": "speak to an audience",
+      "meaning": "对听众讲话"
+    },
+    {
+      "pattern": "in front of an audience",
+      "meaning": "当着观众的面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The show attracted a huge {{w}} last night.",
+      "cn": "昨晚的演出吸引了大批观众。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The book is written for a young {{w}}.",
+      "cn": "这本书是为年轻读者写的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He was nervous in front of the {{w}}.",
+      "cn": "他在观众面前很紧张。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} clapped for five minutes.",
+      "cn": "观众鼓掌了五分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "audience 是集合名词",
+      "text": "整体看用单数，强调成员时可用复数：The audience was/were excited. 但不说 an audience of one person 之外很少加 s。",
+      "wrong": "The audiences were large.（一般不说）",
+      "right": "The audience was large."
+    },
+    {
+      "tip": "看电视用 viewer",
+      "text": "戏院、演讲用 audience；电视用 viewer；比赛用 spectator。",
+      "wrong": "Millions of audiences watched on TV.",
+      "right": "Millions of viewers watched on TV."
+    },
+    {
+      "tip": "audience 也指读者",
+      "text": "书的「读者群」也是 audience：a book for a young audience。",
+      "wrong": "readers of young age",
+      "right": "a young audience"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "audience",
+        "观众、听众（看演出、听讲）",
+        "a large audience"
+      ],
+      [
+        "viewer",
+        "观众（看电视）",
+        "TV viewers"
+      ],
+      [
+        "spectator",
+        "观众（看比赛）",
+        "football spectators"
+      ],
+      [
+        "listener",
+        "听众（听广播）",
+        "radio listeners"
+      ],
+      [
+        "reader",
+        "读者",
+        "readers of the paper"
+      ],
+      [
+        "public",
+        "公众（所有人）",
+        "the general public"
+      ]
+    ],
+    "chant": "看戏听讲 audience，电视观众 viewer，比赛观众 spectator，广播听众 listener，读书的人 reader，大众 public。"
+  },
+  "fills": [
+    {
+      "sentence": "The concert drew a large ___.",
+      "answer": "audience",
+      "hint": "观众"
+    },
+    {
+      "sentence": "Millions of ___s watched the final on TV.",
+      "answer": "viewer",
+      "hint": "辨析：电视观众"
+    },
+    {
+      "sentence": "The ___s cheered when the goal was scored.",
+      "answer": "spectator",
+      "hint": "辨析：比赛观众"
+    },
+    {
+      "sentence": "The programme has many loyal ___s.",
+      "answer": "listener",
+      "hint": "辨析：广播听众"
+    },
+    {
+      "sentence": "The library is open to the general ___.",
+      "answer": "public",
+      "hint": "辨析：公众"
+    }
+  ],
+  "review": [
+    "复述舞台亮灯、台下黑压压坐满的画面",
+    "记住 audire＝听，audience 是听的人",
+    "分清 audience / viewer / spectator",
+    "记牢 target audience"
+  ],
+  "writeSample": "The stage lights are up and the performers hold their pose while the seats below fill dark with people, the front rows leaning forward; when the lights dim every eye gathers on the same spot."
+}

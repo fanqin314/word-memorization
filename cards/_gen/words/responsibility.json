@@ -1,0 +1,211 @@
+{
+  "word": "responsibility",
+  "ipaUK": "rɪˌspɒnsəˈbɪləti",
+  "ipaUS": "rɪˌspɑːnsəˈbɪləti",
+  "pos": "n.",
+  "gloss": "责任 · 职责 · 负担",
+  "skin": {
+    "name": "碗是他自己端过去的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 64,
+    "palette": {
+      "paper": "#F8F2E6",
+      "paper2": "#E5D8C2",
+      "accent": "#8A6A4A",
+      "accentSoft": "#EDE3D6",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A5A",
+      "c3Soft": "#EADDE2",
+      "ink": "#201A15",
+      "deep": "#2A211B"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ spond（许诺）+ -ibility",
+    "origin": "respondere＝回话、给出答复",
+    "sense": "答应过的事，回头得接住"
+  },
+  "scene": {
+    "main": "孩子把狗粮倒进碗里，狗已经蹲在旁边等着，尾巴扫着地板；碗是他自己端过去的，洒出来的那几粒也得他扫",
+    "sub": "分到你手上的事，答应过就接住",
+    "template": "responsibility",
+    "labels": [
+      "自己端过去"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "responsible",
+      "p": "/rɪˈspɒnsəbl/",
+      "m": "负责的；造成……的"
+    },
+    {
+      "pos": "adv.",
+      "w": "responsibly",
+      "p": "/rɪˈspɒnsəbli/",
+      "m": "负责地"
+    },
+    {
+      "pos": "v.",
+      "w": "respond",
+      "p": "/rɪˈspɒnd/",
+      "m": "回应（同根 spond 许诺）"
+    },
+    {
+      "pos": "n.",
+      "w": "response",
+      "p": "/rɪˈspɒns/",
+      "m": "回应、反应"
+    },
+    {
+      "pos": "adj.",
+      "w": "responsive",
+      "p": "/rɪˈspɒnsɪv/",
+      "m": "反应快的"
+    },
+    {
+      "pos": "n.",
+      "w": "sponsor",
+      "p": "/ˈspɒnsə(r)/",
+      "m": "赞助者（许诺出钱的人）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take responsibility for",
+      "meaning": "对……负责"
+    },
+    {
+      "pattern": "a sense of responsibility",
+      "meaning": "责任感"
+    },
+    {
+      "pattern": "share responsibility",
+      "meaning": "分担责任"
+    },
+    {
+      "pattern": "responsibility to do",
+      "meaning": "有责任做……"
+    },
+    {
+      "pattern": "shift the responsibility",
+      "meaning": "推卸责任"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone should take {{w}} for the environment.",
+      "cn": "每个人都应对环境负责。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Parents have a {{w}} to educate their children.",
+      "cn": "父母有教育子女的责任。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is {{w}} for this project?",
+      "cn": "这个项目谁负责？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He accepted full {{w}} for the mistake.",
+      "cn": "他承担了这个错误的全部责任。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "responsible for 表示负责/造成",
+      "text": "be responsible for sth = 对……负责，也可指「是……的原因」。",
+      "wrong": "He is responsible to the damage.",
+      "right": "He is responsible for the damage."
+    },
+    {
+      "tip": "responsible to sb 是「对某人汇报」",
+      "text": "be responsible to sb 指「向某人负责（上级）」，与 for 不同。",
+      "wrong": "You are responsible for the manager.",
+      "right": "You are responsible to the manager for the budget."
+    },
+    {
+      "tip": "responsibility 可数可数",
+      "text": "具体职责可数（duties and responsibilities），抽象责任感不可数。",
+      "wrong": "He has many responsibility.",
+      "right": "He has many responsibilities."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "responsibility",
+        "责任（要担的事）",
+        "take responsibility for"
+      ],
+      [
+        "duty",
+        "职责（岗位上该做）",
+        "on duty"
+      ],
+      [
+        "obligation",
+        "义务（法律、道德）",
+        "a legal obligation"
+      ],
+      [
+        "task",
+        "任务（具体一件）",
+        "finish the task"
+      ],
+      [
+        "accountability",
+        "问责（要被追究）",
+        "public accountability"
+      ],
+      [
+        "burden",
+        "负担（压在身上）",
+        "a heavy burden"
+      ]
+    ],
+    "chant": "要担的责任 responsibility，岗位职责 duty，法律义务 obligation，具体任务 task，问责 accountability，身上负担 burden。"
+  },
+  "fills": [
+    {
+      "sentence": "She took full ___ for the accident.",
+      "answer": "responsibility",
+      "hint": "take responsibility for"
+    },
+    {
+      "sentence": "Parents have a ___ to guide children.",
+      "answer": "responsibility",
+      "hint": "have a responsibility to do"
+    },
+    {
+      "sentence": "The guard is on ___ tonight.",
+      "answer": "duty",
+      "hint": "辨析：值班"
+    },
+    {
+      "sentence": "We have a legal ___ to report it.",
+      "answer": "obligation",
+      "hint": "辨析：法律义务"
+    },
+    {
+      "sentence": "The debt became a heavy ___.",
+      "answer": "burden",
+      "hint": "辨析：负担"
+    }
+  ],
+  "review": [
+    "复述孩子端狗粮、洒了也得自己扫的画面",
+    "记住 respondere＝回话，责任就是回头接住",
+    "分清 responsible for / to",
+    "记牢 take responsibility for"
+  ],
+  "writeSample": "The boy pours dog food into the bowl while the dog crouches beside him waiting, tail sweeping the floor; he carried the bowl over himself, so the few kibbles spilled are his to sweep too."
+}

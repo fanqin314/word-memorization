@@ -1,0 +1,211 @@
+{
+  "word": "threat",
+  "ipaUK": "θret",
+  "ipaUS": "θret",
+  "pos": "n.",
+  "gloss": "威胁 · 危险 · 恐吓",
+  "skin": {
+    "name": "还没塌，已经压过来",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F5F6F3",
+      "paper2": "#DBDFD8",
+      "accent": "#35566B",
+      "accentSoft": "#D8E1E7",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#191E22",
+      "deep": "#1F262C"
+    }
+  },
+  "root": {
+    "stem": "古英语 þrēat（人群压过来、胁迫）",
+    "origin": "þrēat＝一群人挤到你面前",
+    "sense": "还没动手，人已经压过来了"
+  },
+  "scene": {
+    "main": "浪一天天啃着崖脚，岸边小屋的墙基离边缘只剩两步；屋主照常住着，可谁都知道，下一场大潮就要往里挪",
+    "sub": "还没发生，已经压到眼前",
+    "template": "threat",
+    "labels": [
+      "只剩两步"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "threaten",
+      "p": "/ˈθretn/",
+      "m": "威胁、危及"
+    },
+    {
+      "pos": "adj.",
+      "w": "threatening",
+      "p": "/ˈθretnɪŋ/",
+      "m": "威胁的；乌云压顶的"
+    },
+    {
+      "pos": "adj.",
+      "w": "threatened",
+      "p": "/ˈθretnd/",
+      "m": "受到威胁的（濒危的）"
+    },
+    {
+      "pos": "n.",
+      "w": "danger",
+      "p": "/ˈdeɪndʒə(r)/",
+      "m": "危险（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "menace",
+      "p": "/ˈmenəs/",
+      "m": "威胁（较正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "risk",
+      "p": "/rɪsk/",
+      "m": "风险"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a threat to",
+      "meaning": "对……的威胁"
+    },
+    {
+      "pattern": "pose a threat",
+      "meaning": "构成威胁"
+    },
+    {
+      "pattern": "security threat",
+      "meaning": "安全威胁"
+    },
+    {
+      "pattern": "under threat",
+      "meaning": "受到威胁"
+    },
+    {
+      "pattern": "empty threat",
+      "meaning": "虚张声势的威胁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Pollution is a serious {{w}} to wildlife.",
+      "cn": "污染对野生动物是严重威胁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Climate change poses a {{w}} to food supply.",
+      "cn": "气候变化对粮食供应构成威胁。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The old bridge is under {{w}} from floods.",
+      "cn": "老桥受到洪水的威胁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ignored their {{w}}s and went on.",
+      "cn": "他无视他们的威胁，继续下去。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a threat to，不是 of",
+      "text": "「对……的威胁」用 a threat to + 对象。",
+      "wrong": "a threat of the forest",
+      "right": "a threat to the forest"
+    },
+    {
+      "tip": "threat 是名词，threaten 是动词",
+      "text": "「威胁某人」用 threaten sb，不用 threat 当动词。",
+      "wrong": "He threat me.",
+      "right": "He threatened me."
+    },
+    {
+      "tip": "pose a threat 是固定搭配",
+      "text": "「构成威胁」用 pose a threat，不用 make a threat（意思变成「发出威胁」）。",
+      "wrong": "It makes a threat to us.",
+      "right": "It poses a threat to us."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "threat",
+        "威胁（名词）",
+        "a threat to"
+      ],
+      [
+        "threaten",
+        "威胁（动词）",
+        "threaten to leave"
+      ],
+      [
+        "danger",
+        "危险（可能受伤）",
+        "in danger"
+      ],
+      [
+        "risk",
+        "风险（可能损失）",
+        "at risk"
+      ],
+      [
+        "menace",
+        "威胁（正式、强烈）",
+        "a public menace"
+      ],
+      [
+        "warning",
+        "警告（提示）",
+        "a storm warning"
+      ]
+    ],
+    "chant": "威胁 threat，动词 threaten，危险 danger，风险 risk，强烈 menace，警告 warning。"
+  },
+  "fills": [
+    {
+      "sentence": "Air pollution is a ___ to our health.",
+      "answer": "threat",
+      "hint": "a threat to"
+    },
+    {
+      "sentence": "The rising sea ___s the village.",
+      "answer": "threaten",
+      "hint": "动词：威胁"
+    },
+    {
+      "sentence": "The patient is still in ___.",
+      "answer": "danger",
+      "hint": "辨析：危险"
+    },
+    {
+      "sentence": "Smokers are at greater ___ of heart disease.",
+      "answer": "risk",
+      "hint": "辨析：风险"
+    },
+    {
+      "sentence": "A storm ___ was issued last night.",
+      "answer": "warning",
+      "hint": "辨析：警告"
+    }
+  ],
+  "review": [
+    "复述浪啃崖脚、屋基只剩两步的画面",
+    "记住 þrēat＝一群人压到你面前",
+    "分清 threat / danger / risk",
+    "记牢 a threat to、pose a threat"
+  ],
+  "writeSample": "Waves gnaw at the foot of the cliff day after day until the cottage wall stands only two paces from the edge; the owner still lives there, but everyone knows the next big tide will move it inward."
+}

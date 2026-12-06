@@ -123,3 +123,5 @@
 .fan-item.hot{background:var(--ac);border-color:var(--ac);color:#fff;opacity:1;transform:translate(-50%,-50%) scale(1.09);}
 @keyframes msFade{from{opacity:0}to{opacity:1}}
 @keyframes fanIn{from{opacity:0;transform:translate(-50%,-50%) scale(.7)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+/* 长按刷词时不让页面跟着滚动，否则手势会被浏览器截走 */
+.tab[data-tab="deck"]{touch-action:none;}

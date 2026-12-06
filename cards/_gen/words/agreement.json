@@ -1,0 +1,217 @@
+{
+  "word": "agreement",
+  "ipaUK": "əˈɡriːmənt",
+  "ipaUS": "əˈɡriːmənt",
+  "pos": "n.",
+  "gloss": "协议 · 一致 · 同意",
+  "skin": {
+    "name": "握过这一下，就算数",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 80,
+    "palette": {
+      "paper": "#F7F4E9",
+      "paper2": "#DFDCC7",
+      "accent": "#6B6E3E",
+      "accentSoft": "#E6E6D4",
+      "c2": "#8A4A3A",
+      "c2Soft": "#EDDCD6",
+      "c3": "#4A6A78",
+      "c3Soft": "#DAE4E9",
+      "ink": "#1B1E14",
+      "deep": "#232818"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ gratus（合意）→ agreement",
+    "origin": "gratus＝让人满意，两边的意对上",
+    "sense": "两个人点头，落到一张纸上"
+  },
+  "scene": {
+    "main": "篱笆边，两个人各拿一把农具，隔着一道矮墙伸手握了握；地界还在，话已经说定，谁也不再往前挪半步",
+    "sub": "握过这一下，就算数了",
+    "template": "agreement",
+    "labels": [
+      "说定了"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "agree",
+      "p": "/əˈɡriː/",
+      "m": "同意"
+    },
+    {
+      "pos": "adj.",
+      "w": "agreeable",
+      "p": "/əˈɡriːəbl/",
+      "m": "令人愉快的；同意的"
+    },
+    {
+      "pos": "adv.",
+      "w": "agreeably",
+      "p": "/əˈɡriːəbli/",
+      "m": "愉快地"
+    },
+    {
+      "pos": "v.",
+      "w": "disagree",
+      "p": "/ˌdɪsəˈɡriː/",
+      "m": "不同意"
+    },
+    {
+      "pos": "n.",
+      "w": "disagreement",
+      "p": "/ˌdɪsəˈɡriːmənt/",
+      "m": "分歧"
+    },
+    {
+      "pos": "n.",
+      "w": "grace",
+      "p": "/ɡreɪs/",
+      "m": "优雅（同根 gratus）"
+    },
+    {
+      "pos": "adj.",
+      "w": "grateful",
+      "p": "/ˈɡreɪtfl/",
+      "m": "感激的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reach an agreement",
+      "meaning": "达成协议"
+    },
+    {
+      "pattern": "in agreement with",
+      "meaning": "与……一致"
+    },
+    {
+      "pattern": "sign an agreement",
+      "meaning": "签署协议"
+    },
+    {
+      "pattern": "agreement on",
+      "meaning": "关于……的一致"
+    },
+    {
+      "pattern": "by agreement",
+      "meaning": "经双方同意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two sides reached an {{w}} at last.",
+      "cn": "双方最终达成了协议。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His action is in {{w}} with his words.",
+      "cn": "他的行动与言语一致。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They signed the {{w}} this morning.",
+      "cn": "他们今早签了协议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is little {{w}} on this question.",
+      "cn": "在这个问题上几乎没有共识。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "agree 是动词，agreement 是名词",
+      "text": "「同意某人」是 agree with sb；名词是 reach an agreement。",
+      "wrong": "We made an agree.",
+      "right": "We reached an agreement."
+    },
+    {
+      "tip": "agree with / to / on 有别",
+      "text": "agree with sb（同意某人）、agree to a plan（同意计划）、agree on a price（就价格达成一致）。",
+      "wrong": "We agreed with the price.",
+      "right": "We agreed on the price."
+    },
+    {
+      "tip": "in agreement with 是「一致」",
+      "text": "不是「同意某人」，而是「与……相符」。",
+      "wrong": "I am in agreement with you to go.",
+      "right": "My view is in agreement with yours."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "agreement",
+        "协议；一致",
+        "reach an agreement"
+      ],
+      [
+        "contract",
+        "合同（法律文件）",
+        "sign a contract"
+      ],
+      [
+        "deal",
+        "交易、deal（口语）",
+        "make a deal"
+      ],
+      [
+        "consent",
+        "同意（许可）",
+        "with her consent"
+      ],
+      [
+        "treaty",
+        "条约（国家间）",
+        "a peace treaty"
+      ],
+      [
+        "arrangement",
+        "安排、约定",
+        "make arrangements"
+      ]
+    ],
+    "chant": "一致协议 agreement，法律合同 contract，口语交易 deal，许可同意 consent，国家条约 treaty，事先安排 arrangement。"
+  },
+  "fills": [
+    {
+      "sentence": "The two sides reached an ___ last night.",
+      "answer": "agreement",
+      "hint": "达成协议"
+    },
+    {
+      "sentence": "They ___ on the price after two hours.",
+      "answer": "agreed",
+      "hint": "agree on"
+    },
+    {
+      "sentence": "Both parties signed the ___ yesterday.",
+      "answer": "contract",
+      "hint": "辨析：合同"
+    },
+    {
+      "sentence": "He sold the car with his wife's ___.",
+      "answer": "consent",
+      "hint": "辨析：同意、许可"
+    },
+    {
+      "sentence": "The two countries signed a peace ___.",
+      "answer": "treaty",
+      "hint": "辨析：条约"
+    }
+  ],
+  "review": [
+    "复述篱笆边隔墙握手、不再挪步的画面",
+    "记住 gratus＝合意的，两边意对上才成协议",
+    "分清 agree with / to / on",
+    "记牢 reach an agreement"
+  ],
+  "writeSample": "At the fence two people each holding a farm tool reach across the low wall and shake hands; the boundary still stands, but the words have been settled and neither steps forward half a pace more."
+}

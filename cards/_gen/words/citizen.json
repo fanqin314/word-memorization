@@ -1,0 +1,211 @@
+{
+  "word": "citizen",
+  "ipaUK": "ˈsɪtɪzn",
+  "ipaUS": "ˈsɪtɪzn",
+  "pos": "n.",
+  "gloss": "公民 · 市民 · 居民",
+  "skin": {
+    "name": "名字进了册子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F2E8",
+      "paper2": "#E3D7C3",
+      "accent": "#3A5578",
+      "accentSoft": "#D9E0E9",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#8A4A3A",
+      "c3Soft": "#EDDCD6",
+      "ink": "#1A1E25",
+      "deep": "#212733"
+    }
+  },
+  "root": {
+    "stem": "拉丁 civis（城里人）→ civitas",
+    "origin": "civis＝住在城里、算这儿的人",
+    "sense": "册子上有名字，才算是这儿的人"
+  },
+  "scene": {
+    "main": "政府大厅里，一家人被引到国旗前，官员伸手与他们握了握，旁边有人把表格翻到最后一页；从这天起，他们算这里的人",
+    "sub": "名字进了册子，就是公民",
+    "template": "citizen",
+    "labels": [
+      "名字进册"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "citizenship",
+      "p": "/ˈsɪtɪzənʃɪp/",
+      "m": "公民身份、国籍"
+    },
+    {
+      "pos": "n.",
+      "w": "city",
+      "p": "/ˈsɪti/",
+      "m": "城市（同根）"
+    },
+    {
+      "pos": "adj.",
+      "w": "civil",
+      "p": "/ˈsɪvl/",
+      "m": "公民的；民用的"
+    },
+    {
+      "pos": "n.",
+      "w": "civilian",
+      "p": "/səˈvɪliən/",
+      "m": "平民"
+    },
+    {
+      "pos": "n.",
+      "w": "civilization",
+      "p": "/ˌsɪvəlaɪˈzeɪʃn/",
+      "m": "文明"
+    },
+    {
+      "pos": "n.",
+      "w": "resident",
+      "p": "/ˈrezɪdənt/",
+      "m": "居民（住在那里）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "senior citizen",
+      "meaning": "老年人"
+    },
+    {
+      "pattern": "citizen of",
+      "meaning": "……的公民"
+    },
+    {
+      "pattern": "law-abiding citizen",
+      "meaning": "守法公民"
+    },
+    {
+      "pattern": "global citizen",
+      "meaning": "世界公民"
+    },
+    {
+      "pattern": "apply for citizenship",
+      "meaning": "申请国籍"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} has the right to a fair trial.",
+      "cn": "每个公民都有受公正审判的权利。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "As a {{w}}, we should follow the law.",
+      "cn": "作为公民，我们应当守法。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He became a {{w}} of Canada in 2010.",
+      "cn": "他 2010 年成为加拿大公民。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bus is free for senior {{w}}s.",
+      "cn": "公交车对老年人免费。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "citizen of 表示国籍",
+      "text": "「某国公民」是 a citizen of + 国家。",
+      "wrong": "a citizen in China（可指居民）",
+      "right": "a citizen of China"
+    },
+    {
+      "tip": "citizen 与 resident",
+      "text": "citizen 有国籍、有政治权利；resident 只是住在当地。",
+      "wrong": "Foreign workers are citizens here.",
+      "right": "Foreign workers are residents here."
+    },
+    {
+      "tip": "senior citizen 是老人",
+      "text": "固定说法，不是「高级公民」。",
+      "wrong": "a senior citizen means a high-rank person",
+      "right": "a senior citizen = an elderly person"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "citizen",
+        "公民（有国籍、权利）",
+        "a citizen of China"
+      ],
+      [
+        "resident",
+        "居民（居住地）",
+        "local residents"
+      ],
+      [
+        "national",
+        "国民（法律意义）",
+        "a foreign national"
+      ],
+      [
+        "local",
+        "本地人（口语）",
+        "the locals"
+      ],
+      [
+        "civilian",
+        "平民（非军人）",
+        "civilian life"
+      ],
+      [
+        "subject",
+        "（君主制下）臣民",
+        "a British subject"
+      ]
+    ],
+    "chant": "公民 citizen，居民 resident，国民 national，本地人 local，平民 civilian，臣民 subject。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a ___ of Australia.",
+      "answer": "citizen",
+      "hint": "a citizen of"
+    },
+    {
+      "sentence": "He applied for ___ last year.",
+      "answer": "citizenship",
+      "hint": "公民身份"
+    },
+    {
+      "sentence": "The ___s of the street complained about noise.",
+      "answer": "resident",
+      "hint": "辨析：居民"
+    },
+    {
+      "sentence": "The bus is free for senior ___s.",
+      "answer": "citizen",
+      "hint": "老年人"
+    },
+    {
+      "sentence": "Many ___s were hurt in the bombing.",
+      "answer": "civilian",
+      "hint": "辨析：平民"
+    }
+  ],
+  "review": [
+    "复述大厅里引到国旗前握手的画面",
+    "记住 civis＝城里人，citizen 是算这儿的人",
+    "分清 citizen / resident / civilian",
+    "记牢 senior citizen"
+  ],
+  "writeSample": "In the hall a family is led to the flag and an official reaches out to shake their hands while someone at the side turns the form to its last page; from this day on they count as people of here."
+}

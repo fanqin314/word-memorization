@@ -95,13 +95,14 @@ function openModeSheet(){
   const g = fanGeo();
   const keys = Object.keys(MODES);
   const R = fanRadius();
-  const A0 = 172, A1 = 8;                 /* 左 → 右，沿上半圆铺开，避免占屏幕中央 */
+  const A0 = 164, A1 = 16;                /* 左 → 右，沿上半圆铺开，避免占屏幕中央 */
   modeAngles = keys.map((_, i) => A0 + (A1 - A0) * (i / (keys.length - 1)));
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';
   modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
     const a = modeAngles[i] * Math.PI / 180;
-    const x = Math.round(g.cx + Math.cos(a) * R);
+    /* 窄屏上两端的气泡会顶到屏幕边，按 46px 余量夹一下 */
+    const x = Math.round(Math.min(window.innerWidth - 46, Math.max(46, g.cx + Math.cos(a) * R)));
     const y = Math.round(g.cy - Math.sin(a) * R);
     return '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
       '" style="left:' + x + 'px;top:' + y + 'px">' + MODES[key].label + '</button>';
@@ -121,23 +122,17 @@ function fanHot(i){
 }
 function fanMove(e){
   if(!modeFan) return;
-  const g = fanGeo();
-  const R = fanRadius();
-  const dx = e.clientX - g.cx;
-  const dy = g.cy - e.clientY;
-  const dist = Math.hypot(dx, dy);
-  let hot = -1;
+  /* 按气泡的实际位置判高亮：窄屏上 x 会被夹紧，只靠角度会错位 */
+  let best = -1, bestD = 56;
+  modeFan.querySelectorAll('.fan-item').forEach((el, i) => {
+    const r = el.getBoundingClientRect();
+    const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
+    if(d < bestD){ bestD = d; best = i; }
+  });
   /* 手指还压在按钮附近时不算选中，避免长按一松手就误切 */
-  if(dist >= R * 0.5){
-    let ang = Math.atan2(dy, dx) * 180 / Math.PI;
-    if(ang < 0) ang = 0;
-    let bestD = 26;
-    modeAngles.forEach((a, i) => {
-      const d = Math.abs(a - ang);
-      if(d < bestD){ bestD = d; hot = i; }
-    });
-  }
-  fanHot(hot);
+  const g = fanGeo();
+  if(Math.hypot(e.clientX - g.cx, e.clientY - g.cy) < fanRadius() * 0.45) best = -1;
+  fanHot(best);
 }
 function fanUp(){
   const keys = Object.keys(MODES);

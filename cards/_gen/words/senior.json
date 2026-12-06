@@ -1,0 +1,211 @@
+{
+  "word": "senior",
+  "ipaUK": "ˈsiːniə(r)",
+  "ipaUS": "ˈsiːniər",
+  "pos": "adj./n.",
+  "gloss": "年长的 · 资深的 · 上级",
+  "skin": {
+    "name": "说得最少的，往往最资深",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F4ED",
+      "paper2": "#DEDCD2",
+      "accent": "#5A5A62",
+      "accentSoft": "#E2E1E4",
+      "c2": "#A8894A",
+      "c2Soft": "#F0E5CC",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#1B1B1E",
+      "deep": "#242429"
+    }
+  },
+  "root": {
+    "stem": "拉丁 senex（老）→ senior（更老的）",
+    "origin": "senior 是 senex 的比较级：更老的那个",
+    "sense": "比出来的一个「更」字"
+  },
+  "scene": {
+    "main": "会议室里，年长的那位俯身看桌上的模型，几个年轻人围在旁边讲，他只偶尔抬手指一下；话说得最少，可每次指的地方都对",
+    "sub": "年岁和资历，都藏在那个「更」里",
+    "template": "senior",
+    "labels": [
+      "只抬手指一下"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "senate",
+      "p": "/ˈsenət/",
+      "m": "参议院（元老们）"
+    },
+    {
+      "pos": "n.",
+      "w": "senator",
+      "p": "/ˈsenətə(r)/",
+      "m": "参议员"
+    },
+    {
+      "pos": "adj.",
+      "w": "senile",
+      "p": "/ˈsiːnaɪl/",
+      "m": "衰老的"
+    },
+    {
+      "pos": "adj.",
+      "w": "seniority",
+      "p": "/ˌsiːniˈɒrəti/",
+      "m": "资历"
+    },
+    {
+      "pos": "adj.",
+      "w": "junior",
+      "p": "/ˈdʒuːniə(r)/",
+      "m": "较年轻的、下级的（反义）"
+    },
+    {
+      "pos": "adj.",
+      "w": "elder",
+      "p": "/ˈeldə(r)/",
+      "m": "年长的（家人之间）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "senior citizen",
+      "meaning": "老年人"
+    },
+    {
+      "pattern": "senior manager",
+      "meaning": "高级经理"
+    },
+    {
+      "pattern": "senior high school",
+      "meaning": "高中"
+    },
+    {
+      "pattern": "senior to",
+      "meaning": "比……年长/资深"
+    },
+    {
+      "pattern": "senior year",
+      "meaning": "（美）毕业班那年"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a {{w}} engineer in the company.",
+      "cn": "他是公司的资深工程师。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} citizens can travel by bus for free.",
+      "cn": "老年人乘公交免费。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is two years {{w}} to me.",
+      "cn": "她比我大两岁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} staff will train the new ones.",
+      "cn": "资深员工会培训新人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "senior to，不用 than",
+      "text": "比……年长/资深用 be senior to，因为 senior 本身是比较级（来自 senex 的比较级）。",
+      "wrong": "He is senior than me.",
+      "right": "He is senior to me."
+    },
+    {
+      "tip": "senior 放名词前",
+      "text": "senior manager / senior high school，都放前面。",
+      "wrong": "a manager senior",
+      "right": "a senior manager"
+    },
+    {
+      "tip": "「高中生」不是 senior student",
+      "text": "美式 senior 指毕业班（高三/大四），senior high school 才是高中。",
+      "wrong": "He is a senior student in high school.（可，指高三）",
+      "right": "He is in senior high school."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "senior",
+        "年长的；资深的",
+        "senior to me"
+      ],
+      [
+        "junior",
+        "较年轻的；下级的",
+        "junior staff"
+      ],
+      [
+        "elder",
+        "年长的（家人）",
+        "my elder brother"
+      ],
+      [
+        "older",
+        "年纪更大的（通用）",
+        "two years older"
+      ],
+      [
+        "superior",
+        "上级的；更好的",
+        "a superior officer"
+      ],
+      [
+        "veteran",
+        "老手、老兵",
+        "a veteran teacher"
+      ]
+    ],
+    "chant": "资深 senior，下级 junior，家里 elder，年纪 older，上级 superior，老手 veteran。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a ___ manager in the bank.",
+      "answer": "senior",
+      "hint": "高级经理"
+    },
+    {
+      "sentence": "He is three years ___ to me.",
+      "answer": "senior",
+      "hint": "senior to"
+    },
+    {
+      "sentence": "The ___ staff helped the newcomers.",
+      "answer": "senior",
+      "hint": "资深员工"
+    },
+    {
+      "sentence": "My ___ brother lives in Chengdu.",
+      "answer": "elder",
+      "hint": "辨析：哥哥"
+    },
+    {
+      "sentence": "He reports to a ___ officer.",
+      "answer": "superior",
+      "hint": "辨析：上级"
+    }
+  ],
+  "review": [
+    "复述会议室里只抬手指一下的画面",
+    "记住 senex＝老，senior 是「更老的那个」",
+    "分清 senior / elder / superior",
+    "记牢 senior to，不用 than"
+  ],
+  "writeSample": "In the meeting room the older man leans over the model on the table while several young people talk around him and he only lifts a finger now and then; he says the least, yet every place he points to is right."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "vote",
+  "ipaUK": "vəʊt",
+  "ipaUS": "voʊt",
+  "pos": "n./v.",
+  "gloss": "投票 · 选票 · 表决",
+  "skin": {
+    "name": "一张纸，算一票",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F7F2E7",
+      "paper2": "#E4D9C3",
+      "accent": "#7A5A3A",
+      "accentSoft": "#EDE2D3",
+      "c2": "#8A4A3A",
+      "c2Soft": "#EDDCD6",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#1F1A14",
+      "deep": "#292118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 votum（许愿、誓言）→ votare",
+    "origin": "votum＝对神许下的话，后来成了票",
+    "sense": "一张纸，替你说一句话"
+  },
+  "scene": {
+    "main": "门口排着一队人，一个接一个走到木箱前，把折好的纸塞进窄窄的投口；箱子上着锁，投进去就再也拿不出来",
+    "sub": "一张纸，就算一票",
+    "template": "vote",
+    "labels": [
+      "投进去就锁住"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "voter",
+      "p": "/ˈvəʊtə(r)/",
+      "m": "选民、投票人"
+    },
+    {
+      "pos": "n.",
+      "w": "voting",
+      "p": "/ˈvəʊtɪŋ/",
+      "m": "投票（活动）"
+    },
+    {
+      "pos": "n.",
+      "w": "devote",
+      "p": "/dɪˈvəʊt/",
+      "m": "奉献（许下心愿）"
+    },
+    {
+      "pos": "adj.",
+      "w": "devoted",
+      "p": "/dɪˈvəʊtɪd/",
+      "m": "忠诚的、挚爱的"
+    },
+    {
+      "pos": "n.",
+      "w": "vow",
+      "p": "/vaʊ/",
+      "m": "誓言（同根）"
+    },
+    {
+      "pos": "n.",
+      "w": "ballot",
+      "p": "/ˈbælət/",
+      "m": "选票；无记名投票"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "vote for",
+      "meaning": "投票支持"
+    },
+    {
+      "pattern": "vote against",
+      "meaning": "投票反对"
+    },
+    {
+      "pattern": "cast a vote",
+      "meaning": "投一票"
+    },
+    {
+      "pattern": "the right to vote",
+      "meaning": "投票权"
+    },
+    {
+      "pattern": "put to the vote",
+      "meaning": "付诸表决"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most people {{w}}d for the new plan.",
+      "cn": "大多数人投票支持新方案。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone over 18 has the right to {{w}}.",
+      "cn": "18 岁以上的人都有投票权。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They will {{w}} on the issue tomorrow.",
+      "cn": "他们明天就这个问题投票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The motion was put to the {{w}} and lost.",
+      "cn": "动议付诸表决但未通过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "vote for / against",
+      "text": "赞成用 vote for，反对用 vote against。",
+      "wrong": "I voted to him.",
+      "right": "I voted for him."
+    },
+    {
+      "tip": "vote on 是「就某事表决」",
+      "text": "vote on an issue = 就某个议题投票决定。",
+      "wrong": "They voted the issue.",
+      "right": "They voted on the issue."
+    },
+    {
+      "tip": "vote 可数",
+      "text": "「一票」是 a vote；「票数」是 votes。",
+      "wrong": "He got most vote.",
+      "right": "He got the most votes."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "vote",
+        "投票；选票",
+        "vote for"
+      ],
+      [
+        "ballot",
+        "无记名选票",
+        "a secret ballot"
+      ],
+      [
+        "elect",
+        "选举（选出人）",
+        "elect a mayor"
+      ],
+      [
+        "choose",
+        "选择（一般）",
+        "choose a colour"
+      ],
+      [
+        "poll",
+        "民意调查；投票站",
+        "opinion polls"
+      ],
+      [
+        "decide",
+        "决定",
+        "decide on a date"
+      ]
+    ],
+    "chant": "投票选票 vote，无记名 ballot，选出人 elect，一般选择 choose，民意调查 poll，作出决定 decide。"
+  },
+  "fills": [
+    {
+      "sentence": "Most members ___d for the proposal.",
+      "answer": "vote",
+      "hint": "vote for"
+    },
+    {
+      "sentence": "They will ___ on the budget tomorrow.",
+      "answer": "vote",
+      "hint": "vote on"
+    },
+    {
+      "sentence": "The city will ___ a new mayor in May.",
+      "answer": "elect",
+      "hint": "辨析：选举"
+    },
+    {
+      "sentence": "The results of the ___ surprised everyone.",
+      "answer": "poll",
+      "hint": "辨析：民意调查"
+    },
+    {
+      "sentence": "The union held a secret ___.",
+      "answer": "ballot",
+      "hint": "辨析：无记名投票"
+    }
+  ],
+  "review": [
+    "复述排队把折纸塞进投口的画面",
+    "记住 votum＝许下的话，后来成了票",
+    "分清 vote for / against / on",
+    "记牢 cast a vote"
+  ],
+  "writeSample": "A queue forms at the door and one by one people step to the wooden box and push a folded paper through the narrow slot; the box is locked, and once in, nothing comes back out."
+}
