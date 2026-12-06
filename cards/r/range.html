@@ -9,7 +9,7 @@
 
 <style>
 /* ==========================================================================
-   range —— 由 _gen/build.js 生成（theme: skin:枪口从近靶移到远靶）
+   range —— 由 _gen/build.js 生成（theme: skin:从最左挑到最右）
    改动请改 JSON / 主题，不要手改本文件。
    ========================================================================== */
 /* ==========================================================================
@@ -171,7 +171,7 @@
   .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
 
-/* 皮肤：枪口从近靶移到远靶 —— hero:paper / font:sans / motif:vlines */
+/* 皮肤：从最左挑到最右 —— hero:paper / font:sans / motif:vlines */
 :root{
   --paper:#F4F4EC;
   --paper-2:#DCDCD0;
@@ -291,8 +291,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;bac
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">range</span> = 射击场靶位一排立着，标着 50、100、200 米；射手把瞄准镜从近靶慢慢移到远靶，指头停在最远那个上——能打到的这一段，才算他的范围。</p>
-          <p class="ic-sub">排开的两头之间，就是范围</p>
+          <p class="ic-main"><span class="hl">range</span> = 水果摊上西瓜从大到小码成三排，摊主拍拍这个、听听那个，从最左边一路挑到最右边；能挑的这一整排，才算他的范围。</p>
+          <p class="ic-sub">从这头挑到那头，都在范围里</p>
         </div>
         <div class="ic-photo">
       <img src="../../mobile/img/atlas/range.webp" alt="" loading="lazy" decoding="async">

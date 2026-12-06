@@ -9,7 +9,7 @@
 
 <style>
 /* ==========================================================================
-   impact —— 由 _gen/build.js 生成（theme: skin:撞进去的那一下）
+   impact —— 由 _gen/build.js 生成（theme: skin:一脚不显，几百脚成坑）
    改动请改 JSON / 主题，不要手改本文件。
    ========================================================================== */
 /* ==========================================================================
@@ -171,7 +171,7 @@
   .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
 
-/* 皮肤：撞进去的那一下 —— hero:paper / font:serif / motif:rays */
+/* 皮肤：一脚不显，几百脚成坑 —— hero:paper / font:serif / motif:contour */
 :root{
   --paper:#F8F0E8;
   --paper-2:#E3D2BE;
@@ -201,6 +201,7 @@
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
 .word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='none' stroke='%238C4A34' stroke-opacity='0.13' stroke-width='1.4'%3E%3Cellipse cx='110' cy='110' rx='34' ry='26'/%3E%3Cellipse cx='110' cy='110' rx='62' ry='48' transform='rotate(12 110 110)'/%3E%3Cellipse cx='110' cy='110' rx='92' ry='72' transform='rotate(-8 110 110)'/%3E%3C/g%3E%3C/svg%3E");background-size:220px 220px;}
 @keyframes skDrift{to{background-position:64px 64px;}}
 @keyframes skDriftX{to{background-position:56px 0;}}
 
@@ -286,8 +287,8 @@
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">impact</span> = 陨石坑边缘一圈碎石向外翻卷，坑底裂纹一直爬到远处那块裂开的石板；坑已经凉了，可裂纹还在往外走。</p>
-          <p class="ic-sub">撞的那一下过去了，扩散还没停</p>
+          <p class="ic-main"><span class="hl">impact</span> = 操场边那架旧滑梯，底座的水泥被几十双脚踩出一道浅坑，坑越踩越深，草都长不进去——单看一脚下没什么，几百下就改了地形。</p>
+          <p class="ic-sub">撞一下不显，撞够次数就成形</p>
         </div>
         <div class="ic-photo">
       <img src="../../mobile/img/atlas/impact.webp" alt="" loading="lazy" decoding="async">

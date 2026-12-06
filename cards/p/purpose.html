@@ -9,7 +9,7 @@
 
 <style>
 /* ==========================================================================
-   purpose —— 由 _gen/build.js 生成（theme: skin:所有力气都朝那一点）
+   purpose —— 由 _gen/build.js 生成（theme: skin:浇到根上）
    改动请改 JSON / 主题，不要手改本文件。
    ========================================================================== */
 /* ==========================================================================
@@ -171,7 +171,7 @@
   .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
 
-/* 皮肤：所有力气都朝那一点 —— hero:paper / font:serif / motif:rays */
+/* 皮肤：浇到根上 —— hero:paper / font:serif / motif:vlines */
 :root{
   --paper:#F8F1E6;
   --paper-2:#E5D5C0;
@@ -201,6 +201,7 @@
 .section-title,.image-card .ic-label{font-family:var(--font-display);}
 .image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
 .word-anim{font-weight:900;letter-spacing:0;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:repeating-linear-gradient(90deg,transparent 0 54px,rgba(110,59,82,0.1) 54px 56px);animation:skDriftX 28s linear infinite;}
 @keyframes skDrift{to{background-position:64px 64px;}}
 @keyframes skDriftX{to{background-position:56px 0;}}
 
@@ -287,8 +288,8 @@
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">purpose</span> = 靶场尽头立着一块靶，红心用朱砂描过两遍；射手的箭头始终对着那点，旁边地上堆着射偏的箭——偏多少次都不算，眼睛只认那一处。</p>
-          <p class="ic-sub">前面立着那一点，手才知道往哪去</p>
+          <p class="ic-main"><span class="hl">purpose</span> = 她提着水壶沿着菜畦一路浇，每一棵都浇到根上，多出来的那点浇进旁边的空地；不是随手洒，是照着要长起来的东西去。</p>
+          <p class="ic-sub">水往哪儿倒，是有讲究的</p>
         </div>
         <div class="ic-photo">
       <img src="../../mobile/img/atlas/purpose.webp" alt="" loading="lazy" decoding="async">

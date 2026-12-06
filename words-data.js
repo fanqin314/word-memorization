@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-06 18:31:36",
+    "generated":  "2026-12-06 18:34:47",
     "words":  [
                   {
                       "word":  "abandon",
@@ -636,7 +636,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 adolescere（生长）→ adultus（adultus＝已经长成了的） → \"长到头，不再往上蹿\" → 成年人",
-                      "scene":  "adult = 门框边一排铅笔刻痕，标着年份和身高；最新那道比去年高出两指，旁边贴的证件照已经换成短发——同一个门框，量了二十年。",
+                      "scene":  "adult = 泳池浅水区，一个女人牵着孩子往前走，水到孩子胸口，只到她的腰；孩子仰头说话，她弯下腰去听——两个人差了整整一个头。",
                       "q":  [
                                 {
                                     "q":  "The film is only for \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
@@ -753,7 +753,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "ad-（向）+ fac（做）（facere＝做，afficere＝对着你做点什么） → \"动了你一下，你就不一样了\" → 影响",
-                      "scene":  "affect = 一滴墨落进清水，先是一根细丝往下沉，然后整杯水慢慢变灰；墨早就沉到底了，可它做过的事还在扩散。",
+                      "scene":  "affect = 桌上一沓纸被风扇吹得边角翻起，最上面那张一路滑到桌沿停住；扇叶离纸还有半米远，纸已经全动了。",
                       "q":  [
                                 {
                                     "q":  "Noise can seriously \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your hearing.",
@@ -2153,7 +2153,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "古法语 barre（横杆、栅栏）（barre＝一根横着的杆子） → \"一根杆，隔出里外两边\" → 酒吧",
-                      "scene":  "bar = 酒馆柜台前端一根黄铜横木，脚踩上去正合适；里头的人擦杯子，外头的人靠着它说话，谁也没跨过去——一根杆，把两个世界分开。",
+                      "scene":  "bar = 酒馆柜台，女人坐在高脚凳上，杯子放在台面上，酒保在里头擦杯子；台面这条线，把里头和外头隔成两边。",
                       "q":  [
                                 {
                                     "q":  "They had a drink at a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e near the hotel.",
@@ -2426,7 +2426,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 candidatus ← candidus（白）（candidus＝雪白，candidatus＝穿白袍的人） → \"把袍子洗白，站到人前\" → 候选人",
-                      "scene":  "candidate = 古罗马广场的石阶上，一个穿白袍的男人站直身子，抬手向人群示意；袍子洗得发白，找不到一点污渍——他要做的就这一件事：让所有人看见他干净。",
+                      "scene":  "candidate = 长桌这头坐着面试官，对面的三把椅子只坐了一个人，桌上摊着他的材料，中间那页被折了角；他们要看的，就是这个人值不值得留。",
                       "q":  [
                                 {
                                     "q":  "He is a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the post of manager.",
@@ -3167,7 +3167,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "con-（一起）+ fer（带）+ -ence（ferre＝带，conferre＝带到一处） → \"人带来话，话摆到一张桌上\" → 会议",
-                      "scene":  "conference = 长桌两头坐满人，桌上摊开同一份图纸，有人把笔推到对面，对面的人在图上打了个勾——所有意见先被带到这张桌面上，才有下文。",
+                      "scene":  "conference = 会议室投影亮着，一桌人围着长桌，有人站起来指着屏幕上的曲线，另外几个往前探身；话先摆到同一块屏幕上，才谈得下去。",
                       "q":  [
                                 {
                                     "q":  "She attended an international \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on climate.",
@@ -4299,7 +4299,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "法语 détailler ← tailler（切）（détailler＝切成一小块一小块） → \"整件事拆到最小那一片\" → 细节",
-                      "scene":  "detail = 修表匠把机芯拆开，齿轮一枚枚摆进小格盘，镊子夹起最后一颗螺丝放进第六格；整块表能不能走，就压在这颗螺丝上。",
+                      "scene":  "detail = 她把那枚小东西放到放大镜下，一圈一圈转着看，镊子停在最细的一道接缝上；整件东西的成败，就在这一道缝。",
                       "q":  [
                                 {
                                     "q":  "Describe the room in \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please.",
@@ -6629,7 +6629,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 in-（向内）+ pangere（钉、撞）（impactus＝撞进去的那一下） → \"撞完还留着的那股劲\" → 冲击",
-                      "scene":  "impact = 陨石坑边缘一圈碎石向外翻卷，坑底裂纹一直爬到远处那块裂开的石板；坑已经凉了，可裂纹还在往外走。",
+                      "scene":  "impact = 操场边那架旧滑梯，底座的水泥被几十双脚踩出一道浅坑，坑越踩越深，草都长不进去——单看一脚下没什么，几百下就改了地形。",
                       "q":  [
                                 {
                                     "q":  "The storm had a serious \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on the harvest.",
@@ -6863,7 +6863,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "in + stead（位置、地方）（stead＝位置，in stead＝站在那个位置上） → \"原来那个位置，换成这一个\" → 代替",
-                      "scene":  "instead = 早餐桌上牛奶盒是空的，有人把一杯豆浆推过去，杯底正好压住原来那圈奶渍；谁也没提牛奶——那个位置，现在站着别人。",
+                      "scene":  "instead = 餐桌上她本来要切蛋糕，刀都举起来了，转头看见果盘，把刀放下换了勺子；还是那个位置，站的东西换了。",
                       "q":  [
                                 {
                                     "q":  "There was no milk, so I drank water \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -6902,7 +6902,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "in-（在上）+ stitu（立）+ -tion（statuere＝立起来，立住不动） → \"立在那儿，一代代不倒\" → 机构",
-                      "scene":  "institution = 老图书馆正门四根石柱，柱础上刻着建馆年份；一百年过去，柱子被摸得发亮，借书要登记这条规矩也还在——立住的东西，比人活得久。",
+                      "scene":  "institution = 学校大门每天七点半开，铁门锈了又刷漆，门柱上的校名换过三块牌子；一百年过去，几点开门这条没变。",
                       "q":  [
                                 {
                                     "q":  "A bank is a financial \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -7565,7 +7565,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 maritus（丈夫）→ maritare（maritus＝成了家的男人） → \"两个名字，系到一根绳上\" → 婚姻",
-                      "scene":  "marriage = 两家的族谱摊在同一张桌上，长辈用红绳把两个名字系在一处，绳头压进册页里；底下两行小字是见证人的名字——从此查谱，一个人总能翻到另一个人。",
+                      "scene":  "marriage = 海边婚礼，新郎把戒指套到新娘手上，两边亲友站成一排看着；两个原本不相干的家，从这一下起连上了。",
                       "q":  [
                                 {
                                     "q":  "They celebrated forty years of \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -7760,7 +7760,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "希腊 meta-（沿着）+ hodos（路）（hodos＝路，meta-hodos＝顺着这条路走） → \"不是瞎干，有路数\" → 方法",
-                      "scene":  "method = 老农天没亮先在田里插一排竹签，间距一样宽；天亮后全村顺着签子栽秧，一行不歪——不是随便插，是照着路走。",
+                      "scene":  "method = 她把蛋壳在碗沿上一磕，两半分开，蛋清蛋黄落进不同的碗；面粉过筛、拌匀、静置，一步都不跳——不是随便和，是有次序。",
                       "q":  [
                                 {
                                     "q":  "This \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of teaching works well with kids.",
@@ -8579,7 +8579,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "希腊 politeia ← polis（城邦）（polis＝城邦，politeia＝城邦怎么管） → \"一城人怎么过日子，写在纸上\" → 政策",
-                      "scene":  "policy = 市政厅墙上钉着一张分区图，规划员用红铅笔在旧码头那块画了个圈，旁边批注三行小字；窗外起重机正按这张图吊装第一批钢梁。",
+                      "scene":  "policy = 中午的食堂，两个窗口前排着长队，阿姨一勺一勺分到每个盘子里，队伍拐了弯也没人插队；谁先谁后、一人多少，早有人定好了。",
                       "q":  [
                                 {
                                     "q":  "The government carried out a new \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to help farmers.",
@@ -9086,7 +9086,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pro-（向前）+ duct（引）+ -ion（ducere＝引，producere＝一路引出来） → \"把料一路引到出口\" → 生产",
-                      "scene":  "production = 车间里钢带一条条从轧机出来，红色计数器跳着数，叉车把成卷的钢带运到月台，月台上堆得比人还高——前面投进去的料，从这里成批出来。",
+                      "scene":  "production = 车间里自行车一辆接一辆挂在传送钩上往前走，每个工位拧上不同的零件：先装轮组，再上车把，最后挂上车灯——走到尽头就是一辆能骑的车。",
                       "q":  [
                                 {
                                     "q":  "The new TV model goes into \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e next month.",
@@ -9242,7 +9242,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 proprius（自己的）+ -ty（proprietas＝属于我的那份） → \"写着我的名字，别人动不得\" → 财产",
-                      "scene":  "property = 桌上摊开一张地契，红笔圈出的那块地四角插着界桩，桩上刷了白漆；邻居站在界线外张望，脚没有越过去——界线之内，说了算的是这张纸。",
+                      "scene":  "property = 衣帽间的柜子一格一格拉开又推回，她最后在其中一格贴上标签、写上名字；贴了的那几格，别人不动。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eP\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e prices rose 8% last year.",
@@ -9359,7 +9359,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pur-（向前）+ pos（放）（proponere＝把东西放到前面） → \"眼前立着一点，全都朝它去\" → 目的",
-                      "scene":  "purpose = 靶场尽头立着一块靶，红心用朱砂描过两遍；射手的箭头始终对着那点，旁边地上堆着射偏的箭——偏多少次都不算，眼睛只认那一处。",
+                      "scene":  "purpose = 她提着水壶沿着菜畦一路浇，每一棵都浇到根上，多出来的那点浇进旁边的空地；不是随手洒，是照着要长起来的东西去。",
                       "q":  [
                                 {
                                     "q":  "She left early on \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -9515,7 +9515,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "古法语 rang（一排列）（rang＝排成一行，一列一列站开） → \"从这一头排到那一头\" → 范围",
-                      "scene":  "range = 射击场靶位一排立着，标着 50、100、200 米；射手把瞄准镜从近靶慢慢移到远靶，指头停在最远那个上——能打到的这一段，才算他的范围。",
+                      "scene":  "range = 水果摊上西瓜从大到小码成三排，摊主拍拍这个、听听那个，从最左边一路挑到最右边；能挑的这一整排，才算他的范围。",
                       "q":  [
                                 {
                                     "q":  "The store offers a wide \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of services.",
@@ -10685,7 +10685,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "古英语 sculdor（肩）（sculdor＝扛东西时顶住的那块） → \"全身最吃劲的一处\" → 肩膀",
-                      "scene":  "shoulder = 码头上一个人把麻袋往上颠了颠，肩胛骨顶住袋底，另一只手扶着袋口；走两步换个肩，袋子没落地——重量从没消失，只是换个地方压。",
+                      "scene":  "shoulder = 父亲把孩子扛在肩上，孩子抓着他的头发，他一只手托住孩子的腿；走了一路，肩上那块地方被压出一道红印。",
                       "q":  [
                                 {
                                     "q":  "He carried the bag on his \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -11187,7 +11187,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "species（种类）+ fic（做）（specificus＝归到某一种上的） → \"不是说一类，是指这一个\" → 具体的",
-                      "scene":  "specific = 药房一整面抽屉，每格贴着标签；药师扫一眼处方，抽出第三排第七格，别的碰都不碰——满墙的药，他只认这一格。",
+                      "scene":  "specific = 碗柜一格一格摆着盘子碗碟，她扫了一眼，伸手只取第三层左边那只青边的，别的碰都不碰。",
                       "q":  [
                                 {
                                     "q":  "Please give a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e example of the problem.",
@@ -11538,7 +11538,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "古法语 estoffe（材料、填塞物）（estoffe＝往里头塞的东西） → \"说不出名字，反正都堆在这儿\" → 东西",
-                      "scene":  "stuff = 车库角落堆着压扁的纸箱、半卷麻绳、一桶剩三分之一的漆；谁经过都只说「那些东西」，可哪一样都能翻出来用上。",
+                      "scene":  "stuff = 海边的小屋里堆着渔网、旧桶、几只陶罐，猫从箱子上跳下来；她说不出每样叫什么名字，可要什么都能翻出来。",
                       "q":  [
                                 {
                                     "q":  "Put your \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the locker, please.",
@@ -11577,7 +11577,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 stilus（尖笔）（stilus＝写字的铁尖笔） → \"笔尖怎么走，字就是什么样\" → 风格",
-                      "scene":  "style = 抄写员桌上摆着三种笔尖：宽的、中号、最细那支；同一段话他写了一行粗、一行细，末尾勾了个花体——同一件事，三种写法。",
+                      "scene":  "style = 同一个花瓶她插了三回：第一回挤得满满当当，第二回只留三枝斜出去，第三回换了个矮瓶——花是同一把，摆法一换，屋子就变样。",
                       "q":  [
                                 {
                                     "q":  "The house was built in the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of a castle.",
@@ -11616,7 +11616,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 subire（从下面上来）→ sudden（sud-（下面）+ ire（走）＝悄悄摸上来） → \"没打招呼，一下就到你眼前\" → 突然",
-                      "scene":  "suddenly = 会议室里所有人正低头翻文件，顶灯「啪」地灭了一瞬，桌上那杯水同时晃出一圈涟漪；没有人抬头的这半秒里，什么都变了。",
+                      "scene":  "suddenly = 夜里厨房，油在锅里热到冒烟，她把菜倒下去，「轰」一下腾起一团火，人也往后一退；前一秒锅里还安静着。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e realized that he was late.",
@@ -11733,7 +11733,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "sur-（在上）+ face（面）（surface＝浮在上面的那一层） → \"看得见的只有这一层\" → 表面",
-                      "scene":  "surface = 湖面结了薄冰，一块石头扔上去砸出白痕，裂纹往四下散开；冰底下鱼还在慢慢游，尾巴扫过暗处——眼睛只能停在上面这层。",
+                      "scene":  "surface = 一只手平放在木桌上，桌面被擦得发亮，窗光斜过来照出木纹；桌子底下的抽屉、桌腿怎么接的，一点看不见。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eO\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the surface, nothing seems wrong.",
@@ -12045,7 +12045,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "through（穿过）+ out（全、到处）（þurh ūt＝从这头穿到那头） → \"一路走过去，一处没落下\" → 遍及",
-                      "scene":  "throughout = 长走廊从这头排到那头，一共十二盏灯；管理员拎着钥匙一路走过去，一盏一盏按亮，走到尽头回头一看，整条廊子都亮着。",
+                      "scene":  "throughout = 房子像被剖开，每个房间都亮着灯：楼上书房、楼下厨房、走廊尽头；从阁楼到地下室，没有一间是暗的。",
                       "q":  [
                                 {
                                     "q":  "The festival is celebrated \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the country.",
