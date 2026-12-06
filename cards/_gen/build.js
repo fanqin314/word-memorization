@@ -115,6 +115,11 @@ function render(data) {
       console.warn(`  ! ${w} root.${k} 长 ${v.length} 字（建议 ≤${LIM[k]}），虚线框会被撑开`);
     }
   }
+  /* 词源长短两套显示：短的留在虚线框括号里（contra＝相反，dict＝说），
+     长的挪到框下面当一段小字——两百字的拉丁语故事塞进虚线框会挤成六行，
+     读的人只会一眼跳过。这不改内容，只改它在版面上的位置。 */
+  const rootInline = root.origin.length <= LIM.origin;
+  const rootNote = rootInline ? '' : `        <p class="root-note">${esc(root.origin)}</p>\n`;
   const family = arr(data, 'family', 6, 8);
   const collos = arr(data, 'collocations', 5, 5);
   const examples = arr(data, 'examples', 4, 4);
@@ -231,9 +236,9 @@ ${hero ? '    ' + hero.html + '\n' : ''}    <div class="hero-inner">
       <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">${esc(root.stem)}</span>（${esc(root.origin)}）&nbsp;→&nbsp; "${esc(root.sense)}" → <b>${esc(gloss.split(' · ')[0])}</b>
+          <span class="stem">${esc(root.stem)}</span>${rootInline ? '（' + esc(root.origin) + '）' : ''}&nbsp;→&nbsp; "${esc(root.sense)}" → <b>${esc(gloss.split(' · ')[0])}</b>
         </div>
-        <div class="fam-grid">
+${rootNote}        <div class="fam-grid">
 ${famCards}
         </div>
       </div>

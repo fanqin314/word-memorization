@@ -25,8 +25,8 @@
     }
   },
   "root": {
-    "stem": "de- + grad",
-    "origin": "gradus=步",
+    "stem": "古法语 degré ← 拉丁 gradus（步、级、台阶）",
+    "origin": "gradus 是拉丁语的「步子」——一步一步走出来的那种「步」，也是台阶的一级、官阶的一级。古法语把它收成 degré，英语照抄。所以 degree 从头到尾只有一个意思：台阶。温度计上的一格是台阶（30 degrees），角度上的一格是台阶，学问一级一级爬到最后那一级，就是 degree（学位）；而「程度」不过是问「爬到第几级了」。graduate（毕业）、grade（年级、等级）、gradual（逐渐）全是这同一道台阶。",
     "sense": "一格一级往上爬"
   },
   "family": [

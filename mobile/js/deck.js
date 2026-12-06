@@ -574,7 +574,9 @@ function cardHtml(w, plain){
             '<div class="art-frame rv4"><div class="di-art" data-art="' + w.word + '">' + art + '</div>' +
               '<span class="art-tag">' + (imgArt ? (ART_AI.has(w.word) ? '插画 · AI 生成' : '插画 · 词光 CC BY') : (w.scene ? '意象' : '词卡')) + (rep ? ' · 打卡 ' + rep + '/4' : '') + '</span></div>' +
             '<p class="scene rv5">' + (w.scene || '') + '</p>' +
-            '<p class="morph rv5b"><b>词根</b>' + (w.morph || '') + '</p>' +
+            /* 词根整行不上正面：那段词源动辄两三百字，放在固定高度的刷词卡里
+               只会把插画挤掉、把字压成一片。完整构词在背面「构词」块，
+               更完整的在词卡详情页。 */
           '</div>' +
           '<div class="actions rv6">' +
             '<button class="rate r0" type="button" data-rate="0">不认识</button>' +

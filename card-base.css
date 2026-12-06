@@ -105,6 +105,17 @@ body::after{
 }
 .root-line .stem,.root-line .affix{text-wrap:nowrap;}
 .root-line b{text-wrap:nowrap;}
+/* 长词源段落：从虚线框里挪出来，变成左对齐的小字正文 */
+.root-note{
+  margin:-8px 0 20px;
+  padding:14px 16px;
+  background:color-mix(in srgb, var(--cb-accent-soft, #F3DFD0) 45%, #FFFCF5);
+  border:2px dashed color-mix(in srgb, var(--ink) 18%, transparent);
+  border-radius:12px;
+  font-size:15px;line-height:1.9;
+  color:color-mix(in srgb, var(--ink) 68%, transparent);
+  text-align:left;
+}
 .root-line .affix{
   background:var(--cb-deep, var(--ink));color:var(--paper);
   padding:3px 12px;border-radius:999px;font-weight:800;
