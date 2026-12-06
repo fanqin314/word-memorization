@@ -1,0 +1,211 @@
+{
+  "word": "credit",
+  "ipaUK": "ˈkredɪt",
+  "ipaUS": "ˈkredɪt",
+  "pos": "n./v.",
+  "gloss": "信用 · 赊账 · 学分",
+  "skin": {
+    "name": "钱还没到，账先记上",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F7F3E8",
+      "paper2": "#E2D9C4",
+      "accent": "#8A5E3A",
+      "accentSoft": "#EDE2D4",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#201A14",
+      "deep": "#2A2119"
+    }
+  },
+  "root": {
+    "stem": "拉丁 credere（相信）→ creditum",
+    "origin": "credere＝信，creditum＝被信的那一笔",
+    "sense": "先给你，是因为信你"
+  },
+  "scene": {
+    "main": "他把卡在读卡器上一贴，屏幕跳出数字，店主点点头让他先把东西拿走；钱还没到账，那笔账已经记在本子上",
+    "sub": "先给货，是先信你",
+    "template": "credit",
+    "labels": [
+      "账先记上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "credible",
+      "p": "/ˈkredəbl/",
+      "m": "可信的"
+    },
+    {
+      "pos": "n.",
+      "w": "credibility",
+      "p": "/ˌkredəˈbɪləti/",
+      "m": "可信度"
+    },
+    {
+      "pos": "n.",
+      "w": "creditor",
+      "p": "/ˈkredɪtə(r)/",
+      "m": "债权人"
+    },
+    {
+      "pos": "n.",
+      "w": "creed",
+      "p": "/kriːd/",
+      "m": "信条（同根「信」）"
+    },
+    {
+      "pos": "adj.",
+      "w": "credulous",
+      "p": "/ˈkredjələs/",
+      "m": "轻信的"
+    },
+    {
+      "pos": "n.",
+      "w": "incredible",
+      "p": "/ɪnˈkredəbl/",
+      "m": "难以置信的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "credit card",
+      "meaning": "信用卡"
+    },
+    {
+      "pattern": "on credit",
+      "meaning": "赊账"
+    },
+    {
+      "pattern": "give credit to",
+      "meaning": "归功于、认可"
+    },
+    {
+      "pattern": "credit for",
+      "meaning": "因……而受赞扬"
+    },
+    {
+      "pattern": "academic credit",
+      "meaning": "学分"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought the fridge on {{w}} and paid monthly.",
+      "cn": "他赊账买了冰箱，按月还款。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I pay by {{w}} card?",
+      "cn": "我可以用信用卡付吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She deserves {{w}} for finishing the work alone.",
+      "cn": "她独自完成工作，值得肯定。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This course is worth three {{w}}s.",
+      "cn": "这门课值三个学分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on credit 是赊账",
+      "text": "「赊账购买」是 buy sth on credit，不是 with credit。",
+      "wrong": "He bought it with credit.",
+      "right": "He bought it on credit."
+    },
+    {
+      "tip": "credit for 与 credit to",
+      "text": "「因某事受赞扬」用 credit for；「归功于」用 give credit to。",
+      "wrong": "Give credit for him.",
+      "right": "Give credit to him. / He got credit for the idea."
+    },
+    {
+      "tip": "credit 还指「学分」",
+      "text": "美式大学课程学分就是 credits，阅读里常见。",
+      "wrong": "This class gives three points.（不地道）",
+      "right": "This class gives three credits."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "credit",
+        "信用；赊账；学分",
+        "buy on credit"
+      ],
+      [
+        "loan",
+        "贷款（要还的钱）",
+        "a bank loan"
+      ],
+      [
+        "debt",
+        "债务",
+        "in debt"
+      ],
+      [
+        "deposit",
+        "押金；存款",
+        "pay a deposit"
+      ],
+      [
+        "trust",
+        "信任（心理）",
+        "build trust"
+      ],
+      [
+        "score",
+        "分数、成绩",
+        "a high score"
+      ]
+    ],
+    "chant": "信用赊账 credit，贷款 loan，债务 debt，押金 deposit，信任 trust，分数 score。"
+  },
+  "fills": [
+    {
+      "sentence": "They bought the sofa on ___.",
+      "answer": "credit",
+      "hint": "on credit"
+    },
+    {
+      "sentence": "He paid with a ___ card.",
+      "answer": "credit",
+      "hint": "信用卡"
+    },
+    {
+      "sentence": "She got ___ for the whole idea.",
+      "answer": "credit",
+      "hint": "归功/受赞扬"
+    },
+    {
+      "sentence": "He took out a bank ___ to buy a flat.",
+      "answer": "loan",
+      "hint": "辨析：贷款"
+    },
+    {
+      "sentence": "The family is deep in ___.",
+      "answer": "debt",
+      "hint": "辨析：债务"
+    }
+  ],
+  "review": [
+    "复述贴卡、店主点头先给货的画面",
+    "记住 credere＝相信，credit 是被信的那一笔",
+    "分清 credit / loan / debt",
+    "记牢 on credit"
+  ],
+  "writeSample": "He taps his card on the reader and the screen shows a number; the shopkeeper nods and lets him take the goods first — the money has not arrived, but the sum is already written in the book."
+}

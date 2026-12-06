@@ -1,0 +1,211 @@
+{
+  "word": "freedom",
+  "ipaUK": "ˈfriːdəm",
+  "ipaUS": "ˈfriːdəm",
+  "pos": "n.",
+  "gloss": "自由 · 自主 · 免除",
+  "skin": {
+    "name": "门一直开着，它没再回来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F4E7",
+      "paper2": "#E3DCC4",
+      "accent": "#4C6A7A",
+      "accentSoft": "#DBE4E9",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#6B7A3E",
+      "c3Soft": "#E5E8D6",
+      "ink": "#1A1F22",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "free（自由的）+ -dom（状态）",
+    "origin": "free 本是「不归人管」，加 -dom 成了这种状态",
+    "sense": "笼门开了，走不走由它"
+  },
+  "scene": {
+    "main": "笼门敞着，鸟已经飞到窗外的空中，翅膀张得很开；笼子还挂在原处，门一直没关，它也没再回来",
+    "sub": "门开着，就是可以走",
+    "template": "freedom",
+    "labels": [
+      "门没再关"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "free",
+      "p": "/friː/",
+      "m": "自由的、免费的"
+    },
+    {
+      "pos": "adv.",
+      "w": "freely",
+      "p": "/ˈfriːli/",
+      "m": "自由地"
+    },
+    {
+      "pos": "n.",
+      "w": "free",
+      "p": "/friː/",
+      "m": "（动词）释放"
+    },
+    {
+      "pos": "n.",
+      "w": "kingdom",
+      "p": "/ˈkɪŋdəm/",
+      "m": "王国（-dom 同后缀）"
+    },
+    {
+      "pos": "n.",
+      "w": "wisdom",
+      "p": "/ˈwɪzdəm/",
+      "m": "智慧"
+    },
+    {
+      "pos": "n.",
+      "w": "liberty",
+      "p": "/ˈlɪbəti/",
+      "m": "自由（正式、政治）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "freedom of speech",
+      "meaning": "言论自由"
+    },
+    {
+      "pattern": "freedom from",
+      "meaning": "免于……（不受其害）"
+    },
+    {
+      "pattern": "give sb freedom",
+      "meaning": "给某人自由"
+    },
+    {
+      "pattern": "academic freedom",
+      "meaning": "学术自由"
+    },
+    {
+      "pattern": "freedom to do",
+      "meaning": "做……的自由"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} of speech is protected by law.",
+      "cn": "言论自由受法律保护。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children need more {{w}} to explore.",
+      "cn": "孩子需要更多探索的自由。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They fought for {{w}} for many years.",
+      "cn": "他们为自由奋斗了很多年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} from fear is a basic right.",
+      "cn": "免于恐惧是一项基本权利。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "freedom from 是「免于」",
+      "text": "freedom from fear / hunger = 免于恐惧、饥饿；freedom of 才是「……的自由」。",
+      "wrong": "freedom of hunger",
+      "right": "freedom from hunger"
+    },
+    {
+      "tip": "freedom 不可数居多",
+      "text": "抽象的自由不可数；具体的「几种自由」才用复数 freedoms。",
+      "wrong": "We need many freedom.",
+      "right": "We need more freedom."
+    },
+    {
+      "tip": "free 与 freely",
+      "text": "free 是形容词，freely 是副词：「自由地说话」是 speak freely。",
+      "wrong": "You may speak free.",
+      "right": "You may speak freely."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "freedom",
+        "自由（状态）",
+        "freedom of speech"
+      ],
+      [
+        "liberty",
+        "自由（政治、法律）",
+        "civil liberty"
+      ],
+      [
+        "independence",
+        "独立（不依附）",
+        "declare independence"
+      ],
+      [
+        "right",
+        "权利",
+        "the right to vote"
+      ],
+      [
+        "release",
+        "释放（动作）",
+        "release the prisoner"
+      ],
+      [
+        "space",
+        "（私人）空间",
+        "need some space"
+      ]
+    ],
+    "chant": "自由状态 freedom，政治自由 liberty，国家独立 independence，权利 right，释放 release，私人空间 space。"
+  },
+  "fills": [
+    {
+      "sentence": "Everyone has ___ of speech.",
+      "answer": "freedom",
+      "hint": "言论自由"
+    },
+    {
+      "sentence": "They asked for ___ from fear.",
+      "answer": "freedom",
+      "hint": "freedom from 免于"
+    },
+    {
+      "sentence": "The country declared its ___ in 1947.",
+      "answer": "independence",
+      "hint": "辨析：独立"
+    },
+    {
+      "sentence": "You have the ___ to say no.",
+      "answer": "right",
+      "hint": "辨析：权利"
+    },
+    {
+      "sentence": "The birds were ___ed at dawn.",
+      "answer": "release",
+      "hint": "辨析：释放（动词）"
+    }
+  ],
+  "review": [
+    "复述笼门敞着、鸟飞走的画面",
+    "记住 free + -dom 是一种状态",
+    "分清 freedom of / freedom from",
+    "记牢 speak freely"
+  ],
+  "writeSample": "The cage door stands open and the bird has already flown out into the air beyond the window, wings spread wide; the cage still hangs where it was, the door never closed, and it has not come back."
+}

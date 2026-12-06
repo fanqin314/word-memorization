@@ -1,0 +1,211 @@
+{
+  "word": "suffer",
+  "ipaUK": "ˈsʌfə(r)",
+  "ipaUS": "ˈsʌfər",
+  "pos": "v.",
+  "gloss": "遭受 · 受苦 · 变差",
+  "skin": {
+    "name": "饭凉在那儿，她没看",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F1E7",
+      "paper2": "#E5D6C3",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EDDCD4",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#1F1916",
+      "deep": "#281E1A"
+    }
+  },
+  "root": {
+    "stem": "sub-（在下）+ fer（承受）→ sufferre",
+    "origin": "sufferre＝在下面把重量扛着",
+    "sense": "压在底下，一声不出地挨着"
+  },
+  "scene": {
+    "main": "沙发上，她低着头用手捂住脸，桌上那碗饭一口没动，筷子还架在碗沿上；窗外阳光正好，她一眼都没看",
+    "sub": "疼的时候，饭就这么凉着",
+    "template": "suffer",
+    "labels": [
+      "扛着"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "suffering",
+      "p": "/ˈsʌfərɪŋ/",
+      "m": "痛苦、苦难"
+    },
+    {
+      "pos": "n.",
+      "w": "sufferer",
+      "p": "/ˈsʌfərə(r)/",
+      "m": "受苦的人、患者"
+    },
+    {
+      "pos": "adj.",
+      "w": "insufferable",
+      "p": "/ɪnˈsʌfərəbl/",
+      "m": "难以忍受的"
+    },
+    {
+      "pos": "v.",
+      "w": "bear",
+      "p": "/beə(r)/",
+      "m": "承受（近义）"
+    },
+    {
+      "pos": "v.",
+      "w": "endure",
+      "p": "/ɪnˈdjʊə(r)/",
+      "m": "忍耐（长期）"
+    },
+    {
+      "pos": "n.",
+      "w": "pain",
+      "p": "/peɪn/",
+      "m": "疼痛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "suffer from",
+      "meaning": "患……病；受……之苦"
+    },
+    {
+      "pattern": "suffer a loss",
+      "meaning": "遭受损失"
+    },
+    {
+      "pattern": "suffer damage",
+      "meaning": "受到损害"
+    },
+    {
+      "pattern": "suffer in silence",
+      "meaning": "默默忍受"
+    },
+    {
+      "pattern": "suffer the consequences",
+      "meaning": "承担后果"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many old people {{w}} from back pain.",
+      "cn": "很多老人受背痛之苦。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company {{w}}ed a heavy loss last year.",
+      "cn": "公司去年遭受重创。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The crops {{w}}ed from the long drought.",
+      "cn": "庄稼因长期干旱受损。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed in silence for years.",
+      "cn": "她默默忍受了很多年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "suffer from 后接病名",
+      "text": "「患某病」是 suffer from + 疾病，不是 suffer + 病名。",
+      "wrong": "He suffers headache.",
+      "right": "He suffers from headaches."
+    },
+    {
+      "tip": "suffer 可及物",
+      "text": "「遭受损失、打击」直接跟宾语：suffer a loss / a defeat，不加 from。",
+      "wrong": "suffer from a loss",
+      "right": "suffer a loss"
+    },
+    {
+      "tip": "别用被动",
+      "text": "suffer 一般不用被动语态。",
+      "wrong": "He was suffered from cancer.",
+      "right": "He suffered from cancer."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "suffer",
+        "遭受、受苦（可及物）",
+        "suffer from"
+      ],
+      [
+        "endure",
+        "长期忍耐（含坚持）",
+        "endure the pain"
+      ],
+      [
+        "bear",
+        "承受（重量、后果）",
+        "bear the cost"
+      ],
+      [
+        "tolerate",
+        "容忍（不反抗）",
+        "tolerate noise"
+      ],
+      [
+        "hurt",
+        "疼、使受伤",
+        "my leg hurts"
+      ],
+      [
+        "damage",
+        "损害（物）",
+        "damage the crops"
+      ]
+    ],
+    "chant": "受苦 suffer，长期忍 endure，扛住 bear，容忍 tolerate，疼痛 hurt，损坏 damage。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___s from serious headaches.",
+      "answer": "suffer",
+      "hint": "suffer from"
+    },
+    {
+      "sentence": "The factory ___ed a big loss last year.",
+      "answer": "suffer",
+      "hint": "遭受损失"
+    },
+    {
+      "sentence": "She ___ed the cold without complaint.",
+      "answer": "endure",
+      "hint": "辨析：长期忍耐"
+    },
+    {
+      "sentence": "I cannot ___ that noise any longer.",
+      "answer": "tolerate",
+      "hint": "辨析：容忍"
+    },
+    {
+      "sentence": "The storm ___d the roof badly.",
+      "answer": "damage",
+      "hint": "辨析：损坏"
+    }
+  ],
+  "review": [
+    "复述沙发上捂脸、饭一口没动的画面",
+    "记住 sub + fer＝在下面扛着",
+    "分清 suffer from 与 suffer a loss",
+    "记牢 suffer 一般不用被动"
+  ],
+  "writeSample": "On the sofa she sits with her head down and a hand over her face, the bowl of rice on the table untouched and the chopsticks still resting across its rim; the sun outside is perfect and she does not look at it once."
+}

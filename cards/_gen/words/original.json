@@ -1,0 +1,211 @@
+{
+  "word": "original",
+  "ipaUK": "əˈrɪdʒənl",
+  "ipaUS": "əˈrɪdʒənl",
+  "pos": "adj./n.",
+  "gloss": "最初的 · 原创的 · 原件",
+  "skin": {
+    "name": "这条线是她自己定的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F7F2E6",
+      "paper2": "#E3D7C2",
+      "accent": "#8A5A38",
+      "accentSoft": "#EEE0D2",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#201A13",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "origo（起源）→ originalis",
+    "origin": "origo＝源头，第一根线从哪儿起",
+    "sense": "后面都照着它改"
+  },
+  "scene": {
+    "main": "她把旧地板一块块起出来，照着原来的纹路重新铺回去，新板子混在里面几乎看不出；这条线最早是她自己定的",
+    "sub": "后面所有版本，都从这一版改",
+    "template": "original",
+    "labels": [
+      "最早那条线"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "origin",
+      "p": "/ˈɒrɪdʒɪn/",
+      "m": "起源"
+    },
+    {
+      "pos": "v.",
+      "w": "originate",
+      "p": "/əˈrɪdʒɪneɪt/",
+      "m": "起源、发源"
+    },
+    {
+      "pos": "adv.",
+      "w": "originally",
+      "p": "/əˈrɪdʒənəli/",
+      "m": "最初、原来"
+    },
+    {
+      "pos": "n.",
+      "w": "originality",
+      "p": "/əˌrɪdʒəˈnæləti/",
+      "m": "独创性"
+    },
+    {
+      "pos": "adj.",
+      "w": "aboriginal",
+      "p": "/ˌæbəˈrɪdʒənl/",
+      "m": "土著的（最初就在的）"
+    },
+    {
+      "pos": "n.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "副本（与原件相对）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "original plan",
+      "meaning": "原计划"
+    },
+    {
+      "pattern": "the original of",
+      "meaning": "……的原件"
+    },
+    {
+      "pattern": "original idea",
+      "meaning": "原创的想法"
+    },
+    {
+      "pattern": "in the original",
+      "meaning": "用原文（未翻译）"
+    },
+    {
+      "pattern": "original version",
+      "meaning": "原版"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} plan was much simpler.",
+      "cn": "最初的计划简单得多。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has an {{w}} way of teaching.",
+      "cn": "她有一套独特的教学方式。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please bring the {{w}} of your passport.",
+      "cn": "请带上护照原件。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The film is based on an {{w}} story.",
+      "cn": "电影改编自一个原创故事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "original 与 initial 不同",
+      "text": "original 是「最初的、原本的」，initial 是「开始的（阶段）」。",
+      "wrong": "the initial plan was better（可以，但「原计划」常说 original）",
+      "right": "the original plan was better"
+    },
+    {
+      "tip": "original 作名词指原件",
+      "text": "the original = 原件，不是「原稿的人」。",
+      "wrong": "Please send the original person.",
+      "right": "Please send the original document."
+    },
+    {
+      "tip": "originality 是名词",
+      "text": "「独创性」用 originality，形容词 original。",
+      "wrong": "He has much original.",
+      "right": "He has much originality."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "original",
+        "最初的；原创的；原件",
+        "the original plan"
+      ],
+      [
+        "initial",
+        "开始的（阶段）",
+        "initial stage"
+      ],
+      [
+        "primitive",
+        "原始的（早期、简陋）",
+        "primitive tools"
+      ],
+      [
+        "creative",
+        "有创造力的",
+        "a creative mind"
+      ],
+      [
+        "copy",
+        "副本",
+        "a copy of the letter"
+      ],
+      [
+        "authentic",
+        "真正的、正宗的",
+        "authentic food"
+      ]
+    ],
+    "chant": "最初原创 original，开始阶段 initial，原始简陋 primitive，有创造力 creative，副本 copy，正宗 authentic。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ plan was changed twice.",
+      "answer": "original",
+      "hint": "原计划"
+    },
+    {
+      "sentence": "Please show the ___ of the contract.",
+      "answer": "original",
+      "hint": "原件"
+    },
+    {
+      "sentence": "The ___ stage lasted three months.",
+      "answer": "initial",
+      "hint": "辨析：开始阶段"
+    },
+    {
+      "sentence": "She has great ___ in her design.",
+      "answer": "originality",
+      "hint": "独创性"
+    },
+    {
+      "sentence": "This is a ___ of the painting.",
+      "answer": "copy",
+      "hint": "辨析：副本"
+    }
+  ],
+  "review": [
+    "复述起旧地板、按原纹路铺回的画面",
+    "记住 origo＝源头，第一根线从哪儿起",
+    "分清 original / initial / primitive",
+    "记牢 the original 指原件"
+  ],
+  "writeSample": "She lifts the old floorboards one by one and lays them back along their original grain, new boards mixed in so neatly they hardly show; that line was first set by her own hand."
+}

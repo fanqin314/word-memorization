@@ -1,0 +1,211 @@
+{
+  "word": "option",
+  "ipaUK": "ˈɒpʃn",
+  "ipaUS": "ˈɑːpʃn",
+  "pos": "n.",
+  "gloss": "选择 · 选项 · 选修课",
+  "skin": {
+    "name": "两条道，只能走一条",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F6F4E9",
+      "paper2": "#DCDBC6",
+      "accent": "#4A6B52",
+      "accentSoft": "#DCE6DF",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#1A201B",
+      "deep": "#222A22"
+    }
+  },
+  "root": {
+    "stem": "拉丁 optare（选择、希望）→ optio",
+    "origin": "optare＝在两样里挑一样",
+    "sense": "摆在面前的几条，挑一条"
+  },
+  "scene": {
+    "main": "山路上岔出两条道，路牌一个指左、一个指右；他站在路口没动，两边的树都往里合，走哪条都能到，可只能走一条",
+    "sub": "能挑的那几条，都摆在这儿",
+    "template": "option",
+    "labels": [
+      "挑一条"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "optional",
+      "p": "/ˈɒpʃənl/",
+      "m": "可选的、非必修的"
+    },
+    {
+      "pos": "adv.",
+      "w": "optionally",
+      "p": "/ˈɒpʃənəli/",
+      "m": "可选择地"
+    },
+    {
+      "pos": "v.",
+      "w": "opt",
+      "p": "/ɒpt/",
+      "m": "选择（opt for）"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "alternative",
+      "p": "/ɔːlˈtɜːnətɪv/",
+      "m": "替代方案"
+    },
+    {
+      "pos": "n.",
+      "w": "preference",
+      "p": "/ˈprefrəns/",
+      "m": "偏好"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have no option but to",
+      "meaning": "别无选择只能……"
+    },
+    {
+      "pattern": "an option of",
+      "meaning": "……的选择"
+    },
+    {
+      "pattern": "keep your options open",
+      "meaning": "先不把选择定死"
+    },
+    {
+      "pattern": "optional course",
+      "meaning": "选修课"
+    },
+    {
+      "pattern": "a wide range of options",
+      "meaning": "多种选择"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "We have no {{w}} but to wait.",
+      "cn": "我们别无选择，只能等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Online study is a good {{w}} for workers.",
+      "cn": "在线学习对上班族是个好选择。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is the course {{w}}al or required?",
+      "cn": "这门课是选修还是必修？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Customers now have more {{w}}s than before.",
+      "cn": "顾客现在的选择比以前多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "have no option but to do",
+      "text": "「别无选择只能」用 have no option but to + 动词原形。",
+      "wrong": "We have no option but wait.",
+      "right": "We have no option but to wait."
+    },
+    {
+      "tip": "opt for 是动词搭配",
+      "text": "动词 opt 要接 for：opt for the cheaper one。",
+      "wrong": "He opted the second plan.",
+      "right": "He opted for the second plan."
+    },
+    {
+      "tip": "option 与 choice",
+      "text": "option 偏「摆在面前的选项」，choice 偏「选择这件事」。",
+      "wrong": "Make an option.（不地道）",
+      "right": "Make a choice. / Choose an option."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "option",
+        "选项（摆出来的几条）",
+        "have no option"
+      ],
+      [
+        "choice",
+        "选择（行为、权利）",
+        "make a choice"
+      ],
+      [
+        "alternative",
+        "替代方案",
+        "an alternative to"
+      ],
+      [
+        "possibility",
+        "可能性",
+        "a real possibility"
+      ],
+      [
+        "opportunity",
+        "机会",
+        "a good opportunity"
+      ],
+      [
+        "preference",
+        "偏好",
+        "personal preference"
+      ]
+    ],
+    "chant": "摆在面前 option，作出选择 choice，替代方案 alternative，可能 possibility，机会 opportunity，偏好 preference。"
+  },
+  "fills": [
+    {
+      "sentence": "We have no ___ but to accept.",
+      "answer": "option",
+      "hint": "have no option but to"
+    },
+    {
+      "sentence": "The course is ___al, not required.",
+      "answer": "option",
+      "hint": "选修的"
+    },
+    {
+      "sentence": "He ___ed for the cheaper plan.",
+      "answer": "opt",
+      "hint": "动词：opt for"
+    },
+    {
+      "sentence": "They found an ___ to the old method.",
+      "answer": "alternative",
+      "hint": "辨析：替代方案"
+    },
+    {
+      "sentence": "This job is a good ___ for young people.",
+      "answer": "opportunity",
+      "hint": "辨析：机会"
+    }
+  ],
+  "review": [
+    "复述路口两个路牌、只能走一条的画面",
+    "记住 optare＝在两样里挑一样",
+    "分清 option / choice / alternative",
+    "记牢 have no option but to"
+  ],
+  "writeSample": "The mountain path splits in two and the signs point one left and one right; he stands at the fork without moving, the trees closing in on both sides — either way arrives, but only one can be taken."
+}

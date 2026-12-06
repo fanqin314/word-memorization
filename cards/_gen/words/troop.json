@@ -1,0 +1,211 @@
+{
+  "word": "troop",
+  "ipaUK": "truːp",
+  "ipaUS": "truːp",
+  "pos": "n./v.",
+  "gloss": "部队 · 一群 · 成群而行",
+  "skin": {
+    "name": "一群人成建制地来",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F4EC",
+      "paper2": "#DCDBD0",
+      "accent": "#4E5A48",
+      "accentSoft": "#DFE3DA",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#3E5A78",
+      "c3Soft": "#DAE1E9",
+      "ink": "#191E19",
+      "deep": "#212721"
+    }
+  },
+  "root": {
+    "stem": "古法语 troupe（一群人）",
+    "origin": "troupe＝聚成一伙的人",
+    "sense": "一个人不算，成群才算"
+  },
+  "scene": {
+    "main": "洪水漫进小镇，几条小船在街道上划，穿制服的人把箱子递到二楼窗口，孩子站在没膝的水里等；不是一个两个，是一队接一队",
+    "sub": "成一个单位来的，才叫部队",
+    "template": "troop",
+    "labels": [
+      "一队接一队"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "troops",
+      "p": "/truːps/",
+      "m": "（复数）部队、军队"
+    },
+    {
+      "pos": "n.",
+      "w": "troupe",
+      "p": "/truːp/",
+      "m": "（演员）剧团"
+    },
+    {
+      "pos": "v.",
+      "w": "troop",
+      "p": "/truːp/",
+      "m": "成群结队地走"
+    },
+    {
+      "pos": "n.",
+      "w": "army",
+      "p": "/ˈɑːmi/",
+      "m": "军队（整体）"
+    },
+    {
+      "pos": "n.",
+      "w": "squad",
+      "p": "/skwɒd/",
+      "m": "小队"
+    },
+    {
+      "pos": "n.",
+      "w": "unit",
+      "p": "/ˈjuːnɪt/",
+      "m": "单位、部队编制"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "send troops",
+      "meaning": "派兵"
+    },
+    {
+      "pattern": "withdraw troops",
+      "meaning": "撤军"
+    },
+    {
+      "pattern": "troops of",
+      "meaning": "一群群……"
+    },
+    {
+      "pattern": "foreign troops",
+      "meaning": "外国军队"
+    },
+    {
+      "pattern": "ground troops",
+      "meaning": "地面部队"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government sent {{w}}s to the flooded area.",
+      "cn": "政府派部队前往洪区。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}s were withdrawn last month.",
+      "cn": "部队上个月撤离了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}}s helped clear the roads after the storm.",
+      "cn": "部队在暴风雨后帮助清理道路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s of children ran into the playground.",
+      "cn": "一群群孩子跑进操场。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "troop 与 troops",
+      "text": "指「部队」时通常用复数 troops；单数 troop 是「一群（人、动物）」或「一队」。",
+      "wrong": "The troop arrived at dawn.（可，指一队）",
+      "right": "The troops arrived at dawn."
+    },
+    {
+      "tip": "troop 与 troupe 不同",
+      "text": "troop 是军队、一群；troupe 是剧团、歌舞团。",
+      "wrong": "a dancing troop",
+      "right": "a dancing troupe"
+    },
+    {
+      "tip": "「派兵」用 send troops",
+      "text": "不说 send armies（那是整支军队）。",
+      "wrong": "They sent armies to the border.",
+      "right": "They sent troops to the border."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "troop",
+        "部队（复数 troops）；一群",
+        "send troops"
+      ],
+      [
+        "army",
+        "军队（整体、陆军）",
+        "join the army"
+      ],
+      [
+        "troupe",
+        "剧团、演出团",
+        "a dance troupe"
+      ],
+      [
+        "crowd",
+        "人群",
+        "a large crowd"
+      ],
+      [
+        "squad",
+        "小队（警察、运动）",
+        "a police squad"
+      ],
+      [
+        "force",
+        "武力；部队（the forces）",
+        "the armed forces"
+      ]
+    ],
+    "chant": "部队 troop，整支 army，剧团 troupe，人群 crowd，小队 squad，武装力量 force。"
+  },
+  "fills": [
+    {
+      "sentence": "The UN sent ___s to keep the peace.",
+      "answer": "troops",
+      "hint": "部队（复数）"
+    },
+    {
+      "sentence": "A dance ___ visited our school.",
+      "answer": "troupe",
+      "hint": "辨析：剧团"
+    },
+    {
+      "sentence": "He joined the ___ at eighteen.",
+      "answer": "army",
+      "hint": "辨析：军队"
+    },
+    {
+      "sentence": "A ___ of tourists waited at the gate.",
+      "answer": "crowd",
+      "hint": "辨析：人群"
+    },
+    {
+      "sentence": "Armed ___es were called in.",
+      "answer": "force",
+      "hint": "辨析：武装力量"
+    }
+  ],
+  "review": [
+    "复述洪水中小船递箱子、孩子站在水里的画面",
+    "记住 troupe＝聚成一伙的人",
+    "分清 troop / troupe / army",
+    "记牢「部队」用复数 troops"
+  ],
+  "writeSample": "Flood water fills the town and several boats move along the streets, uniformed people handing boxes up to second-floor windows while a child stands waiting in water to the knee; not one or two, but one squad after another."
+}

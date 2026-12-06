@@ -1,0 +1,211 @@
+{
+  "word": "version",
+  "ipaUK": "ˈvɜːʃn",
+  "ipaUS": "ˈvɜːrʒn",
+  "pos": "n.",
+  "gloss": "版本 · 说法 · 改编本",
+  "skin": {
+    "name": "改一处，就多一版",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "vertere（转）→ versio（转成的那一版）",
+    "origin": "versio＝把话转一个说法",
+    "sense": "同一个东西，换个样子给你"
+  },
+  "scene": {
+    "main": "同一个厨房，她端出两把茶壶：一把红釉、一把黄釉，壶身都不高，壶嘴都朝一个方向；样式只改了一处，就成了另一版",
+    "sub": "换一处，就多一版",
+    "template": "version",
+    "labels": [
+      "只改一处"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "versus",
+      "p": "/ˈvɜːsəs/",
+      "m": "（介词）对抗、相比"
+    },
+    {
+      "pos": "v.",
+      "w": "convert",
+      "p": "/kənˈvɜːt/",
+      "m": "转换、改变（同根 vers 转）"
+    },
+    {
+      "pos": "v.",
+      "w": "reverse",
+      "p": "/rɪˈvɜːs/",
+      "m": "颠倒、倒退"
+    },
+    {
+      "pos": "adj.",
+      "w": "diverse",
+      "p": "/daɪˈvɜːs/",
+      "m": "多样的"
+    },
+    {
+      "pos": "n.",
+      "w": "revision",
+      "p": "/rɪˈvɪʒn/",
+      "m": "修订（再看一遍）"
+    },
+    {
+      "pos": "n.",
+      "w": "edition",
+      "p": "/ɪˈdɪʃn/",
+      "m": "版本（出版）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the latest version",
+      "meaning": "最新版本"
+    },
+    {
+      "pattern": "a version of",
+      "meaning": "……的一个版本"
+    },
+    {
+      "pattern": "original version",
+      "meaning": "原版"
+    },
+    {
+      "pattern": "film version",
+      "meaning": "电影版"
+    },
+    {
+      "pattern": "upgrade to a new version",
+      "meaning": "升级到新版本"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is the latest {{w}} of the software.",
+      "cn": "这是这个软件的最新版本。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The film {{w}} is quite different from the book.",
+      "cn": "电影版和原著差别很大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do you have at home?",
+      "cn": "你家是哪一版？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Each side told a different {{w}} of the story.",
+      "cn": "双方各讲了一个不同的说法。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "version of 表示「……的版本」",
+      "text": "用 a version of + 事物，不用 for。",
+      "wrong": "a version for the book",
+      "right": "a version of the book"
+    },
+    {
+      "tip": "version 与 edition",
+      "text": "version 偏「改动后的样子」，edition 偏「出版批次」。软件用 version，书用 edition。",
+      "wrong": "the first version of the book（也可以，但出版批次是 edition）",
+      "right": "the first edition of the book"
+    },
+    {
+      "tip": "version 也可指「说法」",
+      "text": "不同人对同一件事的「说法」也是 version。",
+      "wrong": "his story version",
+      "right": "his version of the story"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "version",
+        "版本（改动、说法）",
+        "the latest version"
+      ],
+      [
+        "edition",
+        "版次（出版批次）",
+        "a new edition"
+      ],
+      [
+        "copy",
+        "一本、一份",
+        "two copies"
+      ],
+      [
+        "model",
+        "型号（产品）",
+        "the 2024 model"
+      ],
+      [
+        "release",
+        "发行版",
+        "a new release"
+      ],
+      [
+        "translation",
+        "译本",
+        "an English translation"
+      ]
+    ],
+    "chant": "改动版本 version，出版版次 edition，一本一份 copy，产品型号 model，发行版 release，译本 translation。"
+  },
+  "fills": [
+    {
+      "sentence": "This is the newest ___ of the app.",
+      "answer": "version",
+      "hint": "最新版本"
+    },
+    {
+      "sentence": "The film ___ is better than the book.",
+      "answer": "version",
+      "hint": "电影版"
+    },
+    {
+      "sentence": "The first ___ sold out in a week.",
+      "answer": "edition",
+      "hint": "辨析：版次"
+    },
+    {
+      "sentence": "I need two ___s of the form.",
+      "answer": "copy",
+      "hint": "辨析：一份"
+    },
+    {
+      "sentence": "They sell the latest ___ of that phone.",
+      "answer": "model",
+      "hint": "辨析：型号"
+    }
+  ],
+  "review": [
+    "复述厨房里两把茶壶只差一处釉色的画面",
+    "记住 vertere＝转，version 是转出来的那一版",
+    "分清 version / edition / copy",
+    "记牢 a version of"
+  ],
+  "writeSample": "In the same kitchen she brings out two teapots, one glazed red and one yellow, both low-bodied with spouts turned the same way; only a single detail changed, and that makes it another version."
+}

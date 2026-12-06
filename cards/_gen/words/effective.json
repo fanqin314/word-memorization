@@ -1,0 +1,211 @@
+{
+  "word": "effective",
+  "ipaUK": "ɪˈfektɪv",
+  "ipaUS": "ɪˈfektɪv",
+  "pos": "adj.",
+  "gloss": "有效的 · 生效的 · 实际的",
+  "skin": {
+    "name": "一条线，两边分明",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 84,
+    "palette": {
+      "paper": "#F7F4E9",
+      "paper2": "#DFDCC7",
+      "accent": "#4A6B4E",
+      "accentSoft": "#DCE6DC",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#8A4A3A",
+      "c3Soft": "#EDDCD6",
+      "ink": "#1A201B",
+      "deep": "#222A22"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ fac（做）→ effectivus",
+    "origin": "efficere＝做出来、做成",
+    "sense": "刷到哪儿，哪儿就变"
+  },
+  "scene": {
+    "main": "她沿墙一路刷过去，刷过的这半截盖住了底下的旧痕，颜色鲜得发亮；没刷的那半截还灰着，一条线分得清清楚楚",
+    "sub": "管不管用，看那条线",
+    "template": "effective",
+    "labels": [
+      "一条线分清"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "effect",
+      "p": "/ɪˈfekt/",
+      "m": "效果"
+    },
+    {
+      "pos": "adv.",
+      "w": "effectively",
+      "p": "/ɪˈfektɪvli/",
+      "m": "有效地；实际上"
+    },
+    {
+      "pos": "n.",
+      "w": "effectiveness",
+      "p": "/ɪˈfektɪvnəs/",
+      "m": "有效性"
+    },
+    {
+      "pos": "adj.",
+      "w": "efficient",
+      "p": "/ɪˈfɪʃnt/",
+      "m": "高效的（省力）"
+    },
+    {
+      "pos": "v.",
+      "w": "affect",
+      "p": "/əˈfekt/",
+      "m": "影响（动词）"
+    },
+    {
+      "pos": "adj.",
+      "w": "ineffective",
+      "p": "/ˌɪnɪˈfektɪv/",
+      "m": "无效的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "effective way",
+      "meaning": "有效的方法"
+    },
+    {
+      "pattern": "take effect",
+      "meaning": "生效"
+    },
+    {
+      "pattern": "be effective against",
+      "meaning": "对……有效"
+    },
+    {
+      "pattern": "effective from",
+      "meaning": "自……起生效"
+    },
+    {
+      "pattern": "cost-effective",
+      "meaning": "划算的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is an {{w}} way to save water.",
+      "cn": "这是省水的有效办法。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new law will be {{w}} from May.",
+      "cn": "新法律自五月起生效。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The medicine is {{w}} against flu.",
+      "cn": "这药对流感有效。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their teaching methods proved {{w}}.",
+      "cn": "他们的教学方法被证明有效。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "effective 与 efficient",
+      "text": "effective = 管用（能达成目的），efficient = 省时省力（效率高）。",
+      "wrong": "This is an effective machine.（想说省力）",
+      "right": "This is an efficient machine."
+    },
+    {
+      "tip": "「生效」用 take effect",
+      "text": "法律「生效」是 take effect 或 come into effect，不用 be effective 之外的说法。",
+      "wrong": "The law will effect next month.",
+      "right": "The law will take effect next month."
+    },
+    {
+      "tip": "effective 不等于 affect",
+      "text": "affect 是动词「影响」，effective 是形容词「有效的」，别混。",
+      "wrong": "It effects the result.（想表达有效）",
+      "right": "It is effective. / It affects the result."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "effective",
+        "有效的、管用",
+        "an effective way"
+      ],
+      [
+        "efficient",
+        "高效的（省力）",
+        "an efficient system"
+      ],
+      [
+        "effect",
+        "效果（名词）",
+        "have an effect"
+      ],
+      [
+        "valid",
+        "有效的（合法、成立）",
+        "a valid ticket"
+      ],
+      [
+        "practical",
+        "实际的、可行的",
+        "a practical plan"
+      ],
+      [
+        "powerful",
+        "强有力的",
+        "a powerful tool"
+      ]
+    ],
+    "chant": "管用 effective，省力 efficient，效果 effect，合法有效 valid，切实可行 practical，强有力 powerful。"
+  },
+  "fills": [
+    {
+      "sentence": "Walking is an ___ way to lose weight.",
+      "answer": "effective",
+      "hint": "有效的方法"
+    },
+    {
+      "sentence": "The rule will be ___ from June.",
+      "answer": "effective",
+      "hint": "自……起生效"
+    },
+    {
+      "sentence": "The new machine is far more ___.",
+      "answer": "efficient",
+      "hint": "辨析：省力高效"
+    },
+    {
+      "sentence": "Your ticket is ___ for one month.",
+      "answer": "valid",
+      "hint": "辨析：有效、成立"
+    },
+    {
+      "sentence": "It is a ___ plan we can afford.",
+      "answer": "practical",
+      "hint": "辨析：可行"
+    }
+  ],
+  "review": [
+    "复述刷墙刷出分界线的那一幕",
+    "记住 efficere＝做出来、做成",
+    "分清 effective / efficient / valid",
+    "记牢 take effect 是「生效」"
+  ],
+  "writeSample": "She paints along the wall, and the stretch she has covered hides the old marks beneath, the colour bright and fresh; the stretch she has not reached is still grey, and one line divides them clearly."
+}

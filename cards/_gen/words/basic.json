@@ -1,0 +1,211 @@
+{
+  "word": "basic",
+  "ipaUK": "ˈbeɪsɪk",
+  "ipaUS": "ˈbeɪsɪk",
+  "pos": "adj./n.",
+  "gloss": "基本的 · 基础的 · 初步的",
+  "skin": {
+    "name": "少了这三样就做不成",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F2E6",
+      "paper2": "#E4D8C1",
+      "accent": "#A8793C",
+      "accentSoft": "#F0E5CE",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#1F1A12",
+      "deep": "#292117"
+    }
+  },
+  "root": {
+    "stem": "希腊 basis（底座、基座）",
+    "origin": "basis＝柱子底下那一块石头",
+    "sense": "底下那块要是没了，上面全塌"
+  },
+  "scene": {
+    "main": "案板上只摆着三样：一把刀、一块板、一撮盐；母亲切，孩子扶着，其余的调料都在柜子里没动",
+    "sub": "底下这三样，缺一样就做不成",
+    "template": "basic",
+    "labels": [
+      "三样就够"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "basis",
+      "p": "/ˈbeɪsɪs/",
+      "m": "基础、依据"
+    },
+    {
+      "pos": "n.",
+      "w": "base",
+      "p": "/beɪs/",
+      "m": "底部、基地"
+    },
+    {
+      "pos": "adv.",
+      "w": "basically",
+      "p": "/ˈbeɪsɪkli/",
+      "m": "基本上、大体上"
+    },
+    {
+      "pos": "n.",
+      "w": "basics",
+      "p": "/ˈbeɪsɪks/",
+      "m": "基本知识"
+    },
+    {
+      "pos": "adj.",
+      "w": "fundamental",
+      "p": "/ˌfʌndəˈmentl/",
+      "m": "根本的（更正式）"
+    },
+    {
+      "pos": "adj.",
+      "w": "essential",
+      "p": "/ɪˈsenʃl/",
+      "m": "必需的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "basic skills",
+      "meaning": "基本技能"
+    },
+    {
+      "pattern": "basic needs",
+      "meaning": "基本需求"
+    },
+    {
+      "pattern": "basic pay",
+      "meaning": "基本工资"
+    },
+    {
+      "pattern": "the basics of",
+      "meaning": "……的基础知识"
+    },
+    {
+      "pattern": "basic training",
+      "meaning": "基础训练"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone should learn {{w}} first aid.",
+      "cn": "人人都该学基本急救。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Water and food are {{w}} needs.",
+      "cn": "水和食物是基本需求。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The course teaches the {{w}}s of cooking.",
+      "cn": "这门课教烹饪基础。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has only a {{w}} knowledge of English.",
+      "cn": "他的英语只是基础水平。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "basic 不是「基础的」万能词",
+      "text": "说「根本的、本质的」更常用 fundamental；basic 偏「入门、起码」。",
+      "wrong": "the basic reason（可，但「根本原因」常说 fundamental）",
+      "right": "the fundamental reason"
+    },
+    {
+      "tip": "basics 用复数",
+      "text": "「基础知识」是 the basics，常用复数。",
+      "wrong": "Learn the basic of cooking.",
+      "right": "Learn the basics of cooking."
+    },
+    {
+      "tip": "basically 是副词",
+      "text": "「基本上」用 basically，不用 basic。",
+      "wrong": "It is basic correct.",
+      "right": "It is basically correct."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "basic",
+        "基本的（起码的）",
+        "basic skills"
+      ],
+      [
+        "fundamental",
+        "根本的（本质）",
+        "a fundamental change"
+      ],
+      [
+        "essential",
+        "必不可少的",
+        "essential for life"
+      ],
+      [
+        "elementary",
+        "初级的（入门）",
+        "elementary school"
+      ],
+      [
+        "primary",
+        "首要的；初级的",
+        "primary concern"
+      ],
+      [
+        "simple",
+        "简单的",
+        "a simple rule"
+      ]
+    ],
+    "chant": "起码 basic，根本 fundamental，必需 essential，入门 elementary，首要 primary，简单 simple。"
+  },
+  "fills": [
+    {
+      "sentence": "Clean water is a ___ need.",
+      "answer": "basic",
+      "hint": "基本需求"
+    },
+    {
+      "sentence": "He learned the ___s of swimming.",
+      "answer": "basics",
+      "hint": "基础知识（复数）"
+    },
+    {
+      "sentence": "Trust is ___ to any friendship.",
+      "answer": "fundamental",
+      "hint": "辨析：根本的"
+    },
+    {
+      "sentence": "Sleep is ___ for good health.",
+      "answer": "essential",
+      "hint": "辨析：必不可少"
+    },
+    {
+      "sentence": "She teaches at an ___ school.",
+      "answer": "elementary",
+      "hint": "辨析：小学"
+    }
+  ],
+  "review": [
+    "复述案板上只有三样的画面",
+    "记住 basis＝柱子底下那块石头",
+    "分清 basic / fundamental / essential",
+    "记牢 the basics 用复数"
+  ],
+  "writeSample": "Only three things lie on the board: a knife, a cutting block and a pinch of salt; the mother slices while the child steadies it, and every other seasoning stays untouched in the cupboard."
+}

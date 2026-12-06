@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>income · 收入 · 进项 · 所得</title>
+
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   income —— 由 _gen/build.js 生成（theme: skin:这一屋子绿，就是进项）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
+}
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.word-anim{
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
+}
+.word-anim .letter{
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
+}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
+}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
+}
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
+}
+
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：这一屋子绿，就是进项 —— hero:paper / font:sans / motif:dots */
+:root{
+  --paper:#F6F5E9;
+  --paper-2:#DBDCC4;
+  --cb-accent:#4E6B4E;
+  --cb-accent-soft:#DDE6DB;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#7A4A5A;
+  --cb-3-soft:#EADDE2;
+  --ink:#1A201A;
+  --deep:#222A22;
+  --cb-deep:#222A22;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:96px;
+  --word-size-sm:46px;
+  --hero-bg:radial-gradient(circle,rgba(78,107,78,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F5E9;
+  --hero-ink:#1A201A;
+  --hero-word:#1A201A;
+  --word-shadow:#4E6B4E;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#4E6B4E;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1A201A;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle,rgba(26,32,26,0.13) 1.1px,transparent 1.6px);background-size:22px 22px;animation:skDrift 42s linear infinite;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kincFade .9s ease-out forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#4E6B4E;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#7A4A5A;}
+.word-anim .l4{animation-delay:0.25s;color:#4E6B4E;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#7A4A5A;}
+.word-anim .l7{animation-delay:0.46s;color:#4E6B4E;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#7A4A5A;}
+.word-anim .l10{animation-delay:0.67s;color:#4E6B4E;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#7A4A5A;}
+.word-anim .l13{animation-delay:0.88s;color:#4E6B4E;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kincFade{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
+</style>
+</head>
+
+<body data-word="income">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<article class="page">
+
+  <section class="hero">
+    <div class="hero-art hero-art--hills" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft mid" d="M0 170q70-54 150-32t124 32z"/>
+        <path class="kit-soft" d="M0 170q92-32 178-16t112 16z"/>
+        <path class="kit-soft mid" d="M900 170q-70-54-150-32t-124 32z"/>
+        <path class="kit-soft" d="M900 170q-92-32-178-16t-112 16z"/>
+        <path class="kit-line" d="M0 170H900"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="income"><span class="letter l1">i</span><span class="letter l2">n</span><span class="letter l3">c</span><span class="letter l4">o</span><span class="letter l5">m</span><span class="letter l6">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
+      </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈɪnkʌm/ &nbsp;·&nbsp; 美 /ˈɪnkʌm/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">income &nbsp; 收入 · 进项 · 所得</div>
+    </div>
+  </section>
+
+  <div class="body-wrap">
+
+    <!-- 1 词根 · 词族 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
+      <div class="root-family">
+        <div class="root-line">
+          <span class="stem">in（进）+ come（来）</span>（income＝进来的那一份）&nbsp;→&nbsp; "进来的叫收入，出去的叫支出" → <b>收入</b>
+        </div>
+        <div class="fam-grid">
+          <div class="fam-card"><div class="pos">n.</div><div class="w">outcome</div><div class="p">/ˈaʊtkʌm/</div><div class="m">结果（出来的）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">outgoings</div><div class="p">/ˈaʊtɡəʊɪŋz/</div><div class="m">支出</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">earnings</div><div class="p">/ˈɜːnɪŋz/</div><div class="m">收入、工资（近义）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">salary</div><div class="p">/ˈsæləri/</div><div class="m">薪水（固定月薪）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">wage</div><div class="p">/weɪdʒ/</div><div class="m">工资（按小时、周）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">revenue</div><div class="p">/ˈrevənjuː/</div><div class="m">（企业、政府）收入</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 意象卡 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
+      <div class="image-card">
+        <div class="ic-text">
+          <div class="ic-label">核心画面</div>
+          <p class="ic-main"><span class="hl">income</span> = 花房里她给盆栽换土，手上全是泥，架子上摆着待卖的苗，门口挂着写好的价牌；这一屋子的绿，撑着她一整年的开销。</p>
+          <p class="ic-sub">进来那一份，才叫收入</p>
+        </div>
+        <div class="ic-photo">
+      <img src="../../mobile/img/atlas/income.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 核心搭配 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
+      <div class="collocations">
+        <div class="collo"><div class="pattern">income tax</div><div class="meaning">所得税</div></div>
+        <div class="collo"><div class="pattern">low-income families</div><div class="meaning">低收入家庭</div></div>
+        <div class="collo"><div class="pattern">source of income</div><div class="meaning">收入来源</div></div>
+        <div class="collo"><div class="pattern">monthly income</div><div class="meaning">月收入</div></div>
+        <div class="collo"><div class="pattern">live within one's income</div><div class="meaning">量入为出</div></div>
+      </div>
+    </section>
+
+    <!-- 4 真题例句 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
+      <div class="real-exs">
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Her monthly <em class="hl">income</em> is about 6,000 yuan.</p>
+          <p class="cn">她月收入约六千元。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Low-<em class="hl">income</em> families need more help.</p>
+          <p class="cn">低收入家庭需要更多帮助。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Farming is their only source of <em class="hl">income</em>.</p>
+          <p class="cn">种地是他们唯一的收入来源。</p>
+        </div>
+        <div class="real-ex">
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en"><em class="hl">income</em> tax was cut by two percent.</p>
+          <p class="cn">所得税下调了两个百分点。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 易错提醒 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
+      <div class="pitfall">
+        <div class="pitfall-item">
+          <span class="tip">income 不可数</span>
+          income 一般不可数，说「一份收入」用 a source of income。<br>
+          <span class="wrong">He has three incomes.</span> → <span class="right">He has three sources of income.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">income 与 salary 不同</span>
+          income 是全部进项（工资、租金、投资），salary 只是固定月薪。<br>
+          <span class="wrong">His income is paid on the 5th.（更常说 salary）</span> → <span class="right">His salary is paid on the 5th.</span>
+        </div>
+        <div class="pitfall-item">
+          <span class="tip">live within one's income</span>
+          「量入为出」是固定说法，不是 within income。<br>
+          <span class="wrong">They live in their income.</span> → <span class="right">They live within their income.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 易混辨析 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
+      <table class="compare-table">
+        <tbody>
+          <tr class="highlight"><td>income</td><td>收入（总进项）</td><td class="chant">a source of income</td></tr>
+          <tr><td>salary</td><td>月薪（固定）</td><td class="chant">a monthly salary</td></tr>
+          <tr><td>wage</td><td>工资（按小时/周）</td><td class="chant">daily wages</td></tr>
+          <tr><td>revenue</td><td>（企业）营业收入</td><td class="chant">annual revenue</td></tr>
+          <tr><td>earnings</td><td>挣到的钱</td><td class="chant">average earnings</td></tr>
+          <tr><td>profit</td><td>利润（减去成本）</td><td class="chant">make a profit</td></tr>
+        </tbody>
+      </table>
+      <p class="review-tip">口诀：总进项 income，固定月薪 salary，按小时 wage，企业收入 revenue，挣到的 earnings，利润 profit。</p>
+    </section>
+
+    <!-- 7 首字母填空 -->
+    <section class="section self-test">
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
+      <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
+      <div class="fill-list">
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">Rent is her only source of <span class="first-letter">i</span><span class="blank" onclick="this.classList.toggle('revealed')">ncome</span>.</p>
+          <p class="fill-hint">提示：<b>收入来源</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence"><span class="first-letter">I</span><span class="blank" onclick="this.classList.toggle('revealed')">ncome</span> tax was raised last year.</p>
+          <p class="fill-hint">提示：<b>所得税</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">He earns a monthly <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">alary</span> of 8,000 yuan.</p>
+          <p class="fill-hint">提示：<b>辨析：月薪</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">The company's <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">evenue</span> grew by 12%.</p>
+          <p class="fill-hint">提示：<b>辨析：营业收入</b></p>
+        </div>
+        <div class="fill-item reveal-left">
+          <p class="fill-sentence">They made a small <span class="first-letter">p</span><span class="blank" onclick="this.classList.toggle('revealed')">rofit</span> after costs.</p>
+          <p class="fill-hint">提示：<b>辨析：利润</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 造句练习 -->
+    <section class="section reveal-scale">
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
+      <div class="write-practice">
+        <p class="wp-hint">用 <b>income</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="In the greenhouse she repots seedlings with soil all over her hands, trays of plants waiting on the shelves and price cards hung at the door; this roomful of green carries her whole year of expenses."></textarea>
+        <div class="wp-actions">
+          <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
+          <button class="wp-btn ghost" id="clearBtn">清空</button>
+          <span class="wp-saved" id="savedMsg">✓ 已保存</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 复习打卡 -->
+    <section class="section reveal">
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
+      <div class="review-grid" id="reviewGrid">
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述花房换土、架子摆苗的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记住 income＝进来的那一份</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>分清 income / salary / revenue / profit</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>记牢 a source of income</div></div>
+      </div>
+      <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
+    </section>
+
+  </div>
+
+</article>
+
+<script src="../../card-base.js"></script>
+
+</body>
+</html>

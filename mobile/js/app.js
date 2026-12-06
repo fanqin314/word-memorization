@@ -95,7 +95,7 @@ function openModeSheet(){
   const g = fanGeo();
   const keys = Object.keys(MODES);
   const R = fanRadius();
-  const A0 = 164, A1 = 16;                /* 左 → 右，沿上半圆铺开，避免占屏幕中央 */
+  const A0 = 135, A1 = 45;                /* 90° 扇形：以正上方为中轴左右各 45° */
   modeAngles = keys.map((_, i) => A0 + (A1 - A0) * (i / (keys.length - 1)));
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';

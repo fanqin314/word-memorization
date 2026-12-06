@@ -1,0 +1,211 @@
+{
+  "word": "attitude",
+  "ipaUK": "ˈætɪtjuːd",
+  "ipaUS": "ˈætɪtuːd",
+  "pos": "n.",
+  "gloss": "态度 · 看法 · 姿态",
+  "skin": {
+    "name": "还没动手，姿势已经说明",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F3E8",
+      "paper2": "#E1D9C5",
+      "accent": "#6B6E3E",
+      "accentSoft": "#E6E6D3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1B1E16",
+      "deep": "#232818"
+    }
+  },
+  "root": {
+    "stem": "aptus（合适的）→ aptitudo（姿态）",
+    "origin": "aptitudo＝身子摆成的那个样子",
+    "sense": "还没开口，姿势先表了态"
+  },
+  "scene": {
+    "main": "同一块地里，一个人蹲着拔草，一个人拄着锄头看天；地在中间，两个人的姿势差得老远，谁也没说一句话",
+    "sub": "还没动手，姿势已经说明",
+    "template": "attitude",
+    "labels": [
+      "姿势先表态"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "attitudinal",
+      "p": "/ˌætɪˈtjuːdɪnl/",
+      "m": "态度上的"
+    },
+    {
+      "pos": "adj.",
+      "w": "apt",
+      "p": "/æpt/",
+      "m": "恰当的、易于……的（同根）"
+    },
+    {
+      "pos": "n.",
+      "w": "aptitude",
+      "p": "/ˈæptɪtjuːd/",
+      "m": "天资、才能"
+    },
+    {
+      "pos": "v.",
+      "w": "adapt",
+      "p": "/əˈdæpt/",
+      "m": "适应（使合适）"
+    },
+    {
+      "pos": "n.",
+      "w": "posture",
+      "p": "/ˈpɒstʃə(r)/",
+      "m": "姿势（身体）"
+    },
+    {
+      "pos": "n.",
+      "w": "outlook",
+      "p": "/ˈaʊtlʊk/",
+      "m": "观念、看法"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "attitude towards",
+      "meaning": "对……的态度"
+    },
+    {
+      "pattern": "a positive attitude",
+      "meaning": "积极的态度"
+    },
+    {
+      "pattern": "change one's attitude",
+      "meaning": "改变态度"
+    },
+    {
+      "pattern": "attitude problem",
+      "meaning": "态度问题"
+    },
+    {
+      "pattern": "with attitude",
+      "meaning": "带着某种态度"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} towards work has changed.",
+      "cn": "他对工作的态度变了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} is half the success.",
+      "cn": "好态度是成功的一半。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I don't like her {{w}} to customers.",
+      "cn": "我不喜欢她对顾客的态度。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The team showed a fighting {{w}}.",
+      "cn": "这支队伍表现出拼搏的姿态。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "attitude to / towards",
+      "text": "「对……的态度」用 attitude to 或 towards，不用 for。",
+      "wrong": "his attitude for study",
+      "right": "his attitude to study"
+    },
+    {
+      "tip": "attitude 可数",
+      "text": "「一种态度」是 an attitude，多种态度用 attitudes。",
+      "wrong": "He has good attitude.",
+      "right": "He has a good attitude."
+    },
+    {
+      "tip": "别和 altitude 混",
+      "text": "altitude 是「海拔、高度」，attitude 是「态度」。",
+      "wrong": "The plane flew at a high attitude.",
+      "right": "The plane flew at a high altitude."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "attitude",
+        "态度（看法、姿态）",
+        "attitude towards"
+      ],
+      [
+        "altitude",
+        "海拔、高度",
+        "high altitude"
+      ],
+      [
+        "posture",
+        "身体姿势",
+        "a sitting posture"
+      ],
+      [
+        "outlook",
+        "观念、前景",
+        "a positive outlook"
+      ],
+      [
+        "view",
+        "观点",
+        "in my view"
+      ],
+      [
+        "manner",
+        "举止、方式",
+        "a polite manner"
+      ]
+    ],
+    "chant": "态度 attitude，海拔 altitude，身体姿势 posture，观念 outlook，观点 view，举止 manner。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ towards the plan is negative.",
+      "answer": "attitude",
+      "hint": "attitude towards"
+    },
+    {
+      "sentence": "He has a very positive ___.",
+      "answer": "attitude",
+      "hint": "积极的态度"
+    },
+    {
+      "sentence": "The village lies at an ___ of 2,000 metres.",
+      "answer": "altitude",
+      "hint": "辨析：海拔"
+    },
+    {
+      "sentence": "Sit with a straight ___.",
+      "answer": "posture",
+      "hint": "辨析：姿势"
+    },
+    {
+      "sentence": "He spoke in a gentle ___.",
+      "answer": "manner",
+      "hint": "辨析：举止"
+    }
+  ],
+  "review": [
+    "复述两人在同一块地里姿势迥异的画面",
+    "记住 aptitudo＝身子摆成的样子",
+    "分清 attitude / altitude / posture",
+    "记牢 attitude towards"
+  ],
+  "writeSample": "In the same field one person squats pulling weeds while another leans on a hoe looking at the sky; the field lies between them and their postures could hardly differ more, yet neither has said a word."
+}

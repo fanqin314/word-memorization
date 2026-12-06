@@ -1,0 +1,211 @@
+{
+  "word": "income",
+  "ipaUK": "ˈɪnkʌm",
+  "ipaUS": "ˈɪnkʌm",
+  "pos": "n.",
+  "gloss": "收入 · 进项 · 所得",
+  "skin": {
+    "name": "这一屋子绿，就是进项",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F6F5E9",
+      "paper2": "#DBDCC4",
+      "accent": "#4E6B4E",
+      "accentSoft": "#DDE6DB",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A5A",
+      "c3Soft": "#EADDE2",
+      "ink": "#1A201A",
+      "deep": "#222A22"
+    }
+  },
+  "root": {
+    "stem": "in（进）+ come（来）",
+    "origin": "income＝进来的那一份",
+    "sense": "进来的叫收入，出去的叫支出"
+  },
+  "scene": {
+    "main": "花房里她给盆栽换土，手上全是泥，架子上摆着待卖的苗，门口挂着写好的价牌；这一屋子的绿，撑着她一整年的开销",
+    "sub": "进来那一份，才叫收入",
+    "template": "income",
+    "labels": [
+      "一盆一盆地卖"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "outcome",
+      "p": "/ˈaʊtkʌm/",
+      "m": "结果（出来的）"
+    },
+    {
+      "pos": "n.",
+      "w": "outgoings",
+      "p": "/ˈaʊtɡəʊɪŋz/",
+      "m": "支出"
+    },
+    {
+      "pos": "n.",
+      "w": "earnings",
+      "p": "/ˈɜːnɪŋz/",
+      "m": "收入、工资（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "salary",
+      "p": "/ˈsæləri/",
+      "m": "薪水（固定月薪）"
+    },
+    {
+      "pos": "n.",
+      "w": "wage",
+      "p": "/weɪdʒ/",
+      "m": "工资（按小时、周）"
+    },
+    {
+      "pos": "n.",
+      "w": "revenue",
+      "p": "/ˈrevənjuː/",
+      "m": "（企业、政府）收入"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "income tax",
+      "meaning": "所得税"
+    },
+    {
+      "pattern": "low-income families",
+      "meaning": "低收入家庭"
+    },
+    {
+      "pattern": "source of income",
+      "meaning": "收入来源"
+    },
+    {
+      "pattern": "monthly income",
+      "meaning": "月收入"
+    },
+    {
+      "pattern": "live within one's income",
+      "meaning": "量入为出"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her monthly {{w}} is about 6,000 yuan.",
+      "cn": "她月收入约六千元。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Low-{{w}} families need more help.",
+      "cn": "低收入家庭需要更多帮助。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Farming is their only source of {{w}}.",
+      "cn": "种地是他们唯一的收入来源。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} tax was cut by two percent.",
+      "cn": "所得税下调了两个百分点。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "income 不可数",
+      "text": "income 一般不可数，说「一份收入」用 a source of income。",
+      "wrong": "He has three incomes.",
+      "right": "He has three sources of income."
+    },
+    {
+      "tip": "income 与 salary 不同",
+      "text": "income 是全部进项（工资、租金、投资），salary 只是固定月薪。",
+      "wrong": "His income is paid on the 5th.（更常说 salary）",
+      "right": "His salary is paid on the 5th."
+    },
+    {
+      "tip": "live within one's income",
+      "text": "「量入为出」是固定说法，不是 within income。",
+      "wrong": "They live in their income.",
+      "right": "They live within their income."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "income",
+        "收入（总进项）",
+        "a source of income"
+      ],
+      [
+        "salary",
+        "月薪（固定）",
+        "a monthly salary"
+      ],
+      [
+        "wage",
+        "工资（按小时/周）",
+        "daily wages"
+      ],
+      [
+        "revenue",
+        "（企业）营业收入",
+        "annual revenue"
+      ],
+      [
+        "earnings",
+        "挣到的钱",
+        "average earnings"
+      ],
+      [
+        "profit",
+        "利润（减去成本）",
+        "make a profit"
+      ]
+    ],
+    "chant": "总进项 income，固定月薪 salary，按小时 wage，企业收入 revenue，挣到的 earnings，利润 profit。"
+  },
+  "fills": [
+    {
+      "sentence": "Rent is her only source of ___.",
+      "answer": "income",
+      "hint": "收入来源"
+    },
+    {
+      "sentence": "___ tax was raised last year.",
+      "answer": "Income",
+      "hint": "所得税"
+    },
+    {
+      "sentence": "He earns a monthly ___ of 8,000 yuan.",
+      "answer": "salary",
+      "hint": "辨析：月薪"
+    },
+    {
+      "sentence": "The company's ___ grew by 12%.",
+      "answer": "revenue",
+      "hint": "辨析：营业收入"
+    },
+    {
+      "sentence": "They made a small ___ after costs.",
+      "answer": "profit",
+      "hint": "辨析：利润"
+    }
+  ],
+  "review": [
+    "复述花房换土、架子摆苗的画面",
+    "记住 income＝进来的那一份",
+    "分清 income / salary / revenue / profit",
+    "记牢 a source of income"
+  ],
+  "writeSample": "In the greenhouse she repots seedlings with soil all over her hands, trays of plants waiting on the shelves and price cards hung at the door; this roomful of green carries her whole year of expenses."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "access",
+  "ipaUK": "ˈækses",
+  "ipaUS": "ˈækses",
+  "pos": "n./v.",
+  "gloss": "通道 · 使用权 · 访问",
+  "skin": {
+    "name": "这条道专门留给过不去的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F3EA",
+      "paper2": "#DEDBCB",
+      "accent": "#3E5A6E",
+      "accentSoft": "#DAE2E8",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A5E",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1A1E22",
+      "deep": "#212830"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ cess（走）→ accessus",
+    "origin": "cedere＝走，accedere＝走到跟前",
+    "sense": "走得到门口，才用得上"
+  },
+  "scene": {
+    "main": "图书馆门口的坡道缓缓抬起来，有人推着轮椅顺着往上走，玻璃门自动滑开；旁边那几级台阶，这条道专门绕开它",
+    "sub": "进得去，才谈得上用",
+    "template": "access",
+    "labels": [
+      "绕开台阶"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "accessible",
+      "p": "/əkˈsesəbl/",
+      "m": "可进入的；易理解的"
+    },
+    {
+      "pos": "n.",
+      "w": "accessibility",
+      "p": "/əkˌsesəˈbɪləti/",
+      "m": "可达性、无障碍"
+    },
+    {
+      "pos": "n.",
+      "w": "accession",
+      "p": "/əkˈseʃn/",
+      "m": "就职；加入"
+    },
+    {
+      "pos": "v.",
+      "w": "concede",
+      "p": "/kənˈsiːd/",
+      "m": "让步（一起走开）"
+    },
+    {
+      "pos": "v.",
+      "w": "proceed",
+      "p": "/prəˈsiːd/",
+      "m": "继续进行（往前走）"
+    },
+    {
+      "pos": "n.",
+      "w": "process",
+      "p": "/ˈprəʊses/",
+      "m": "过程（往前走的）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "access to",
+      "meaning": "进入……的通道；使用……的权利"
+    },
+    {
+      "pattern": "gain access to",
+      "meaning": "获得……的使用权"
+    },
+    {
+      "pattern": "have access to",
+      "meaning": "能接触到、能用上"
+    },
+    {
+      "pattern": "easy access",
+      "meaning": "交通方便、易到达"
+    },
+    {
+      "pattern": "internet access",
+      "meaning": "上网"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every child should have {{w}} to good schools.",
+      "cn": "每个孩子都应有上好学校的机会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The building has wheelchair {{w}} at the side.",
+      "cn": "这栋楼侧面有无障碍通道。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Students can get {{w}} to the lab after six.",
+      "cn": "学生六点后可以进实验室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Poor families lack {{w}} to clean water.",
+      "cn": "贫困家庭用不上干净的水。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "access to，不用 of",
+      "text": "「对……的使用权」是 access to + 名词，不用 access of。",
+      "wrong": "access of the library",
+      "right": "access to the library"
+    },
+    {
+      "tip": "access 是名词，不是动词「进入」",
+      "text": "access 作动词是「访问（数据、系统）」，人「进入」一般不用它。",
+      "wrong": "I accessed the room.（生硬）",
+      "right": "I entered the room. / I got access to the room."
+    },
+    {
+      "tip": "accessible 是形容词",
+      "text": "「易到达、易懂」用 accessible：accessible to everyone。",
+      "wrong": "The site is access for all.",
+      "right": "The site is accessible to all."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "access",
+        "通道；使用权",
+        "access to the net"
+      ],
+      [
+        "entrance",
+        "入口（物理的门）",
+        "the main entrance"
+      ],
+      [
+        "approach",
+        "接近；方法",
+        "a new approach"
+      ],
+      [
+        "entry",
+        "进入；条目",
+        "no entry"
+      ],
+      [
+        "permission",
+        "许可",
+        "ask for permission"
+      ],
+      [
+        "reach",
+        "到达（范围）",
+        "within reach"
+      ]
+    ],
+    "chant": "使用权 access，物理入口 entrance，接近 approach，进入 entry，许可 permission，够得着 reach。"
+  },
+  "fills": [
+    {
+      "sentence": "Students have free ___ to the library.",
+      "answer": "access",
+      "hint": "access to"
+    },
+    {
+      "sentence": "The hotel is not ___ to wheelchairs.",
+      "answer": "accessible",
+      "hint": "形容词：可进入的"
+    },
+    {
+      "sentence": "Please use the side ___ after nine.",
+      "answer": "entrance",
+      "hint": "辨析：入口"
+    },
+    {
+      "sentence": "No ___ without a ticket.",
+      "answer": "entry",
+      "hint": "辨析：进入"
+    },
+    {
+      "sentence": "Keep it within ___ of children.",
+      "answer": "reach",
+      "hint": "辨析：够得着"
+    }
+  ],
+  "review": [
+    "复述坡道绕开台阶、轮椅顺利进门的画面",
+    "记住 cedere＝走，access 是走到跟前",
+    "分清 access / entrance / entry",
+    "记牢 access to"
+  ],
+  "writeSample": "The ramp at the library entrance rises gently and someone pushes a wheelchair up along it while the glass doors slide open; beside it stand the few steps, and this path was laid to go around them."
+}

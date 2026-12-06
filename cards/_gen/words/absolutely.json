@@ -1,0 +1,211 @@
+{
+  "word": "absolutely",
+  "ipaUK": "ˈæbsəluːtli",
+  "ipaUS": "ˈæbsəluːtli",
+  "pos": "adv.",
+  "gloss": "绝对地 · 完全地 · 当然",
+  "skin": {
+    "name": "不是差不多，是刚好",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 66,
+    "palette": {
+      "paper": "#F7F4EA",
+      "paper2": "#DFDCC9",
+      "accent": "#8A4A3A",
+      "accentSoft": "#EDDCD6",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#281F1A"
+    }
+  },
+  "root": {
+    "stem": "ab-（离开）+ solvere（解开）→ absolutus",
+    "origin": "absolutus＝解开了，不受任何限制",
+    "sense": "一点余地都不留"
+  },
+  "scene": {
+    "main": "汤淡了，她没尝第二口，直接加一勺盐，端上桌后没人再动过盐罐；不是差不多，是刚好压在那一口上",
+    "sub": "一点余地都没留",
+    "template": "absolutely",
+    "labels": [
+      "刚好那一口"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "absolute",
+      "p": "/ˈæbsəluːt/",
+      "m": "绝对的"
+    },
+    {
+      "pos": "n.",
+      "w": "absolution",
+      "p": "/ˌæbsəˈluːʃn/",
+      "m": "赦免"
+    },
+    {
+      "pos": "v.",
+      "w": "absolve",
+      "p": "/əbˈzɒlv/",
+      "m": "免除（责任）"
+    },
+    {
+      "pos": "v.",
+      "w": "solve",
+      "p": "/sɒlv/",
+      "m": "解决（同根「解开」）"
+    },
+    {
+      "pos": "adv.",
+      "w": "completely",
+      "p": "/kəmˈpliːtli/",
+      "m": "完全地（近义）"
+    },
+    {
+      "pos": "adv.",
+      "w": "definitely",
+      "p": "/ˈdefɪnətli/",
+      "m": "肯定地（近义）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "absolutely right",
+      "meaning": "完全正确"
+    },
+    {
+      "pattern": "absolutely necessary",
+      "meaning": "绝对必要"
+    },
+    {
+      "pattern": "absolutely not",
+      "meaning": "绝对不行"
+    },
+    {
+      "pattern": "absolutely nothing",
+      "meaning": "什么都没有"
+    },
+    {
+      "pattern": "absolutely sure",
+      "meaning": "十分确定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "You are {{w}} right about that.",
+      "cn": "那件事你完全正确。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is {{w}} necessary to check the data.",
+      "cn": "核对数据是绝对必要的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "“Can I come?” “{{w}}!”",
+      "cn": "「我能来吗？」「当然！」"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is {{w}} nothing left in the box.",
+      "cn": "盒子里什么都没有剩下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "absolutely 不修饰比较级",
+      "text": "「好得多」用 much better，不说 absolutely better。",
+      "wrong": "It is absolutely better.",
+      "right": "It is much better."
+    },
+    {
+      "tip": "口语里表示「当然」",
+      "text": "回答问题时 absolutely = 当然、完全同意。",
+      "wrong": "“Do you agree?” “Absolutely not.”（若同意）",
+      "right": "“Do you agree?” “Absolutely!”"
+    },
+    {
+      "tip": "absolute 是形容词",
+      "text": "修饰名词用 absolute：absolute power，不是 absolutely power。",
+      "wrong": "absolutely power",
+      "right": "absolute power"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "absolutely",
+        "绝对地、完全地",
+        "absolutely right"
+      ],
+      [
+        "completely",
+        "完全地（程度）",
+        "completely different"
+      ],
+      [
+        "definitely",
+        "肯定地（态度）",
+        "definitely true"
+      ],
+      [
+        "totally",
+        "彻底地（口语）",
+        "totally wrong"
+      ],
+      [
+        "exactly",
+        "恰好、精确地",
+        "exactly the same"
+      ],
+      [
+        "extremely",
+        "极其（程度强）",
+        "extremely hot"
+      ]
+    ],
+    "chant": "绝对 absolutely，完全 completely，肯定 definitely，彻底 totally，恰好 exactly，极其 extremely。"
+  },
+  "fills": [
+    {
+      "sentence": "You are ___ right.",
+      "answer": "absolutely",
+      "hint": "完全正确"
+    },
+    {
+      "sentence": "It is ___ necessary to book ahead.",
+      "answer": "absolutely",
+      "hint": "绝对必要"
+    },
+    {
+      "sentence": "The two plans are ___ different.",
+      "answer": "completely",
+      "hint": "辨析：完全不同"
+    },
+    {
+      "sentence": "He will ___ come tomorrow.",
+      "answer": "definitely",
+      "hint": "辨析：肯定"
+    },
+    {
+      "sentence": "The copies are ___ the same.",
+      "answer": "exactly",
+      "hint": "辨析：完全一样"
+    }
+  ],
+  "review": [
+    "复述加一勺盐、再没人动盐罐的画面",
+    "记住 absolutus＝解开了、不受限",
+    "分清 absolutely / completely / definitely",
+    "记牢 absolute 是形容词"
+  ],
+  "writeSample": "The soup is flat, so she does not taste it twice — she adds one spoon of salt, and once it reaches the table nobody touches the salt cellar again; not about right, but exactly on that one mouthful."
+}
