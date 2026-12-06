@@ -134,3 +134,4 @@
 }
 @keyframes msFade{from{opacity:0}to{opacity:1}}
 @keyframes msUp{from{transform:translateY(24px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.ms-item.on{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset;}

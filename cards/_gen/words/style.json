@@ -1,0 +1,211 @@
+{
+  "word": "style",
+  "ipaUK": "staɪl",
+  "ipaUS": "staɪl",
+  "pos": "n./v.",
+  "gloss": "风格 · 样式 · 款式",
+  "skin": {
+    "name": "同一段话，三种写法",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F7F1E8",
+      "paper2": "#E3D6C4",
+      "accent": "#5A4460",
+      "accentSoft": "#E7DEE9",
+      "c2": "#B79A55",
+      "c2Soft": "#F0E6CB",
+      "c3": "#45685F",
+      "c3Soft": "#DBE6E2",
+      "ink": "#1E1A22",
+      "deep": "#272030"
+    }
+  },
+  "root": {
+    "stem": "拉丁 stilus（尖笔）",
+    "origin": "stilus＝写字的铁尖笔",
+    "sense": "笔尖怎么走，字就是什么样"
+  },
+  "scene": {
+    "main": "抄写员桌上摆着三种笔尖：宽的、中号、最细那支；同一段话他写了一行粗、一行细，末尾勾了个花体——同一件事，三种写法",
+    "sub": "笔尖换了，人还是那个人",
+    "template": "style",
+    "labels": [
+      "笔尖怎么走"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "stylish",
+      "p": "/ˈstaɪlɪʃ/",
+      "m": "时髦的、有格调的"
+    },
+    {
+      "pos": "adj.",
+      "w": "stylistic",
+      "p": "/staɪˈlɪstɪk/",
+      "m": "文体上的"
+    },
+    {
+      "pos": "n.",
+      "w": "stylist",
+      "p": "/ˈstaɪlɪst/",
+      "m": "造型师、文体家"
+    },
+    {
+      "pos": "v.",
+      "w": "stylize",
+      "p": "/ˈstaɪlaɪz/",
+      "m": "使风格化"
+    },
+    {
+      "pos": "n.",
+      "w": "lifestyle",
+      "p": "/ˈlaɪfstaɪl/",
+      "m": "生活方式"
+    },
+    {
+      "pos": "n.",
+      "w": "hairstyle",
+      "p": "/ˈheəstaɪl/",
+      "m": "发型"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the style of",
+      "meaning": "以……的风格"
+    },
+    {
+      "pattern": "writing style",
+      "meaning": "写作风格"
+    },
+    {
+      "pattern": "out of style",
+      "meaning": "过时的"
+    },
+    {
+      "pattern": "style of life",
+      "meaning": "生活方式"
+    },
+    {
+      "pattern": "casual style",
+      "meaning": "休闲款式/随意的风格"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The building was designed in the {{w}} of the 1920s.",
+      "cn": "这座建筑是按 1920 年代的风格设计的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone has his own learning {{w}}.",
+      "cn": "每个人都有自己的学习方式。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Long skirts are back in {{w}} this year.",
+      "cn": "长裙今年又流行了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} of writing is simple and clear.",
+      "cn": "她的写作风格简洁明了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the style of 用 of",
+      "text": "「以……的风格」是 in the style of，不是 in the style like。",
+      "wrong": "a painting in the style like Picasso",
+      "right": "a painting in the style of Picasso"
+    },
+    {
+      "tip": "in style / out of style",
+      "text": "in style = 流行，out of style = 过时；说「时髦」也可用 stylish。",
+      "wrong": "That song is out style now.",
+      "right": "That song is out of style now."
+    },
+    {
+      "tip": "style 可数",
+      "text": "具体某一种风格可数：different styles of music；泛指「格调」时才不可数。",
+      "wrong": "I like many style of music.",
+      "right": "I like many styles of music."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "style",
+        "风格、款式（怎么呈现）",
+        "in the style of"
+      ],
+      [
+        "fashion",
+        "时尚（一时的流行）",
+        "in fashion"
+      ],
+      [
+        "manner",
+        "方式、举止（怎么做）",
+        "in a polite manner"
+      ],
+      [
+        "pattern",
+        "模式、花样（重复的形）",
+        "a pattern of behaviour"
+      ],
+      [
+        "model",
+        "型号、模范",
+        "the latest model"
+      ],
+      [
+        "design",
+        "设计（结构与外形）",
+        "a new design"
+      ]
+    ],
+    "chant": "呈现风格 style，一时流行 fashion，举止方式 manner，重复花样 pattern，型号模范 model，结构外形 design。"
+  },
+  "fills": [
+    {
+      "sentence": "The house was built in the ___ of a castle.",
+      "answer": "style",
+      "hint": "in the style of"
+    },
+    {
+      "sentence": "Short hair is back in ___ this spring.",
+      "answer": "style",
+      "hint": "流行"
+    },
+    {
+      "sentence": "She spoke in a very polite ___.",
+      "answer": "manner",
+      "hint": "辨析：举止方式"
+    },
+    {
+      "sentence": "This ___ of cloth is very popular.",
+      "answer": "pattern",
+      "hint": "辨析：花样"
+    },
+    {
+      "sentence": "They sell the latest ___ of phones.",
+      "answer": "model",
+      "hint": "辨析：型号"
+    }
+  ],
+  "review": [
+    "复述三种笔尖写同一段话的画面",
+    "记住 stilus＝尖笔，style 就是笔尖怎么走",
+    "分清 style / fashion / manner / pattern",
+    "记牢 in the style of、out of style"
+  ],
+  "writeSample": "On a copyist's desk lie three nibs — broad, medium and the finest of all; the same passage he writes once thick and once thin, finishing with a flourish — one thing, three ways of setting it down."
+}

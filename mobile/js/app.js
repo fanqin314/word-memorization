@@ -37,11 +37,21 @@ function openQuizLazy(){
 }
 
 /* ============================================================
-   刷词两种模式：卡片 / 图片。长按底部「刷词」按钮切换，选择存本地
+   刷词模式：卡片 / 看图选词 / 看词选图 / 混合练习。
+   长按底部「刷词」按钮切换，选择存本地
    ============================================================ */
 const MODE_KEY = 'wc_mode_v1';
+const MODES = {
+  card: { label: '卡片模式', desc: '图文卡片，一屏一词，可翻面看构词、例句与拼写' },
+  word: { label: '看图选词', desc: '先看插画，从四个单词里选出它' },
+  img:  { label: '看词选图', desc: '先给单词，从四张插画里选出对应的一张' },
+  mix:  { label: '混合练习', desc: '一词三题：看图选词 · 看词选图 · 英文选意' }
+};
 let deckMode = (() => {
-  try{ return localStorage.getItem(MODE_KEY) === 'pic' ? 'pic' : 'card'; }catch(e){ return 'card'; }
+  try{
+    const v = localStorage.getItem(MODE_KEY);
+    return MODES[v] ? v : 'card';
+  }catch(e){ return 'card'; }
 })();
 let picPromise = null;
 function ensurePic(){
@@ -53,15 +63,15 @@ function ensurePic(){
   }
   return picPromise;
 }
-/* 按当前模式渲染刷词页：卡片走 deck.js，图片走 picquiz.js */
+/* 按当前模式渲染刷词页：卡片走 deck.js，其余走 picquiz.js */
 function renderDeckByMode(){
-  if(deckMode !== 'pic'){ renderDeckShell(); return; }
+  if(deckMode === 'card'){ renderDeckShell(); return; }
   ensurePic().then(ok => {
-    if(ok){ renderPic(); return; }
+    if(ok){ setPicMode(deckMode); renderPic(); return; }
     deckMode = 'card';
     try{ localStorage.setItem(MODE_KEY, 'card'); }catch(e){}
     renderDeckShell();
-    toast('图片模式没加载下来，已切回卡片');
+    toast('题目模式没加载下来，已切回卡片');
   });
 }
 let modeSheet = null;
@@ -73,8 +83,11 @@ function openModeSheet(){
       '<div class="ms-mask" data-ms-close></div>' +
       '<div class="ms-panel" role="dialog" aria-label="选择刷词模式">' +
         '<div class="ms-title">选择刷词模式</div>' +
-        '<button class="ms-item" type="button" data-mode="card"><b>卡片模式</b><span>图文卡片，一屏一词，可翻面看构词、例句与拼写</span></button>' +
-        '<button class="ms-item" type="button" data-mode="pic"><b>图片模式</b><span>一词三题：看句选图 · 看词选图 · 英文选意</span></button>' +
+        Object.keys(MODES).map(key =>
+          '<button class="ms-item' + (key === deckMode ? ' on' : '') + '" type="button" data-mode="' + key + '">' +
+            '<b>' + MODES[key].label + '</b><span>' + MODES[key].desc + '</span>' +
+          '</button>'
+        ).join('') +
         '<button class="ms-cancel" type="button" data-ms-close>取消</button>' +
       '</div>';
     document.body.appendChild(modeSheet);
@@ -95,13 +108,17 @@ function closeModeSheet(){
   sfxPlay('panelClose');
 }
 function setDeckMode(mode){
-  const next = mode === 'pic' ? 'pic' : 'card';
+  const next = MODES[mode] ? mode : 'card';
   if(next === deckMode){ renderDeckByMode(); return; }
   deckMode = next;
   try{ localStorage.setItem(MODE_KEY, next); }catch(e){}
-  if(typeof picReset === 'function') picReset();
+  if(modeSheet){
+    modeSheet.querySelectorAll('[data-mode]').forEach(b => {
+      b.classList.toggle('on', b.dataset.mode === next);
+    });
+  }
   renderDeckByMode();
-  toast(next === 'pic' ? '图片模式：一词三题' : '卡片模式');
+  toast(MODES[next].label);
 }
 
 function switchTab(name){

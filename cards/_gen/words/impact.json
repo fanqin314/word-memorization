@@ -1,0 +1,211 @@
+{
+  "word": "impact",
+  "ipaUK": "ˈɪmpækt",
+  "ipaUS": "ˈɪmpækt",
+  "pos": "n./v.",
+  "gloss": "冲击 · 影响 · 撞击",
+  "skin": {
+    "name": "撞进去的那一下",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rays",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F8F0E8",
+      "paper2": "#E3D2BE",
+      "accent": "#8C4A34",
+      "accentSoft": "#EEDDD4",
+      "c2": "#A8823F",
+      "c2Soft": "#F0E4CC",
+      "c3": "#4A5D6B",
+      "c3Soft": "#DBE2E7",
+      "ink": "#221A16",
+      "deep": "#2B211C"
+    }
+  },
+  "root": {
+    "stem": "拉丁 in-（向内）+ pangere（钉、撞）",
+    "origin": "impactus＝撞进去的那一下",
+    "sense": "撞完还留着的那股劲"
+  },
+  "scene": {
+    "main": "陨石坑边缘一圈碎石向外翻卷，坑底裂纹一直爬到远处那块裂开的石板；坑已经凉了，可裂纹还在往外走",
+    "sub": "撞的那一下过去了，扩散还没停",
+    "template": "impact",
+    "labels": [
+      "撞进去"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "impinge",
+      "p": "/ɪmˈpɪndʒ/",
+      "m": "撞击；侵犯（同根 pangere）"
+    },
+    {
+      "pos": "adj.",
+      "w": "impacted",
+      "p": "/ɪmˈpæktɪd/",
+      "m": "受影响的；阻生的（牙）"
+    },
+    {
+      "pos": "adj.",
+      "w": "impactive",
+      "p": "/ɪmˈpæktɪv/",
+      "m": "有冲击力的"
+    },
+    {
+      "pos": "n.",
+      "w": "impulse",
+      "p": "/ˈɪmpʌls/",
+      "m": "冲动；脉冲（pel 推，同一族「推撞」）"
+    },
+    {
+      "pos": "adj.",
+      "w": "impulsive",
+      "p": "/ɪmˈpʌlsɪv/",
+      "m": "冲动的"
+    },
+    {
+      "pos": "v.",
+      "w": "compact",
+      "p": "/kəmˈpækt/",
+      "m": "压紧（com- 一起 + pact 压）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have an impact on",
+      "meaning": "对……有影响"
+    },
+    {
+      "pattern": "environmental impact",
+      "meaning": "环境影响"
+    },
+    {
+      "pattern": "impact on society",
+      "meaning": "对社会的影响"
+    },
+    {
+      "pattern": "make an impact",
+      "meaning": "产生影响、留下印记"
+    },
+    {
+      "pattern": "on impact",
+      "meaning": "一撞上的瞬间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The new rule has a great {{w}} on students' daily life.",
+      "cn": "新规定对学生的日常生活有很大影响。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists are studying the {{w}} of climate change on crops.",
+      "cn": "科学家正在研究气候变化对农作物的影响。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car broke down on {{w}}.",
+      "cn": "车一撞上就坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her speech made a deep {{w}} on the audience.",
+      "cn": "她的演讲给听众留下了深刻印象。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词用 on",
+      "text": "「对……的影响」是 have an impact on，不用 to 或 for。",
+      "wrong": "It has a big impact to us.",
+      "right": "It has a big impact on us."
+    },
+    {
+      "tip": "重音随词性变",
+      "text": "名词读 /ˈɪmpækt/（重音在前），动词读 /ɪmˈpækt/（重音在后）。四级听力按这个区分名词动词。",
+      "wrong": "名词读成 im-PACT",
+      "right": "名词 IM-pact，动词 im-PACT"
+    },
+    {
+      "tip": "别和 affect 混用",
+      "text": "impact 可数（an impact / impacts），affect 是动词（affect sb）。要动词时更常用 affect。",
+      "wrong": "It impacts to the price (更常说 affects)",
+      "right": "It affects the price. / It has an impact on the price."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "impact",
+        "冲击；影响（可数名词）",
+        "have an impact on"
+      ],
+      [
+        "affect",
+        "影响（动词）",
+        "affect the result"
+      ],
+      [
+        "effect",
+        "效果、结果（名词）",
+        "have an effect on"
+      ],
+      [
+        "influence",
+        "潜移默化的影响",
+        "a good influence on"
+      ],
+      [
+        "collision",
+        "碰撞（车、物体相撞）",
+        "a collision at the corner"
+      ],
+      [
+        "shock",
+        "震动、震惊",
+        "in shock"
+      ]
+    ],
+    "chant": "一下冲撞 impact，动词影响 affect，结果效果 effect，潜移默化 influence，物体相撞 collision，心里一震 shock。"
+  },
+  "fills": [
+    {
+      "sentence": "The storm had a serious ___ on the harvest.",
+      "answer": "impact",
+      "hint": "have an impact on"
+    },
+    {
+      "sentence": "Lack of sleep can ___ your memory.",
+      "answer": "affect",
+      "hint": "辨析：动词用 affect"
+    },
+    {
+      "sentence": "The medicine had no ___ at all.",
+      "answer": "effect",
+      "hint": "辨析：效果用 effect"
+    },
+    {
+      "sentence": "His teacher had a great ___ on him.",
+      "answer": "influence",
+      "hint": "辨析：潜移默化的影响"
+    },
+    {
+      "sentence": "The two trucks were damaged in the ___.",
+      "answer": "collision",
+      "hint": "辨析：相撞"
+    }
+  ],
+  "review": [
+    "复述陨石坑裂纹往外爬的那一幕",
+    "记住 pangere＝钉、撞，impact 就是撞进去",
+    "分清 impact / affect / effect / influence",
+    "记牢 have an impact on"
+  ],
+  "writeSample": "Broken stones curl outward from the rim of a crater, and cracks run from its floor all the way to a split slab far off; the rock has long gone cold, yet the cracks keep travelling."
+}

@@ -1,0 +1,217 @@
+{
+  "word": "affect",
+  "ipaUK": "əˈfekt",
+  "ipaUS": "əˈfekt",
+  "pos": "v.",
+  "gloss": "影响 · 感染 · 假装",
+  "skin": {
+    "name": "一滴墨，整杯都变",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F5F2E9",
+      "paper2": "#DED9C8",
+      "accent": "#3E6B58",
+      "accentSoft": "#DAE6DF",
+      "c2": "#C08448",
+      "c2Soft": "#F0E1D0",
+      "c3": "#4E5D74",
+      "c3Soft": "#DDE0E8",
+      "ink": "#1B201C",
+      "deep": "#222824"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ fac（做）",
+    "origin": "facere＝做，afficere＝对着你做点什么",
+    "sense": "动了你一下，你就不一样了"
+  },
+  "scene": {
+    "main": "一滴墨落进清水，先是一根细丝往下沉，然后整杯水慢慢变灰；墨早就沉到底了，可它做过的事还在扩散",
+    "sub": "碰你一下，你就不是原来那杯水了",
+    "template": "affect",
+    "labels": [
+      "还在扩散"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "effect",
+      "p": "/ɪˈfekt/",
+      "m": "效果、影响（名词）"
+    },
+    {
+      "pos": "adj.",
+      "w": "effective",
+      "p": "/ɪˈfektɪv/",
+      "m": "有效的"
+    },
+    {
+      "pos": "n.",
+      "w": "affection",
+      "p": "/əˈfekʃn/",
+      "m": "喜爱、感情"
+    },
+    {
+      "pos": "adj.",
+      "w": "affected",
+      "p": "/əˈfektɪd/",
+      "m": "受影响的；做作的"
+    },
+    {
+      "pos": "adj.",
+      "w": "affective",
+      "p": "/əˈfektɪv/",
+      "m": "情感的"
+    },
+    {
+      "pos": "v.",
+      "w": "infect",
+      "p": "/ɪnˈfekt/",
+      "m": "感染（往里做一下）"
+    },
+    {
+      "pos": "n.",
+      "w": "affection",
+      "p": "/əˈfekʃn/",
+      "m": "爱意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "affect the result",
+      "meaning": "影响结果"
+    },
+    {
+      "pattern": "be affected by",
+      "meaning": "受……影响"
+    },
+    {
+      "pattern": "seriously affect",
+      "meaning": "严重影响"
+    },
+    {
+      "pattern": "affect health",
+      "meaning": "影响健康"
+    },
+    {
+      "pattern": "directly affect",
+      "meaning": "直接影响"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Climate change will {{w}} everyone on this planet.",
+      "cn": "气候变化将影响这个星球上的每个人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children were badly {{w}}ed by the noise.",
+      "cn": "孩子们深受噪音影响。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Does the medicine {{w}} your sleep?",
+      "cn": "这药影响你睡眠吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Rising prices {{w}} the poorest families most.",
+      "cn": "物价上涨对最贫困家庭影响最大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "affect 是动词，effect 是名词",
+      "text": "这是四级最容易错的一对：affect = 影响（动词），effect = 效果（名词）。",
+      "wrong": "Smoking has a bad affect on health.",
+      "right": "Smoking has a bad effect on health."
+    },
+    {
+      "tip": "不用被动太多",
+      "text": "affect 可以用被动 be affected by，但主语通常是「人/物」而不是「结果」。",
+      "wrong": "The effect was affected by the rain.（想表达「结果受雨影响」）",
+      "right": "The result was affected by the rain."
+    },
+    {
+      "tip": "affect 还有「假装」义",
+      "text": "affect + 名词表示「装作有某种样子」：affect indifference（装不在乎）。这个义项四级阅读偶尔出现。",
+      "wrong": "He affected to be ill.（更常说 pretended）",
+      "right": "He affected indifference."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "affect",
+        "影响（动词）",
+        "affect the price"
+      ],
+      [
+        "effect",
+        "效果、影响（名词）",
+        "have an effect on"
+      ],
+      [
+        "influence",
+        "影响（多指潜移默化，可名可动）",
+        "a strong influence"
+      ],
+      [
+        "impact",
+        "冲击、影响（可数名词）",
+        "have an impact on"
+      ],
+      [
+        "infect",
+        "感染（病菌、情绪）",
+        "infect the wound"
+      ],
+      [
+        "impress",
+        "给人留下印象",
+        "impress the judge"
+      ]
+    ],
+    "chant": "动词影响 affect，名词效果 effect，潜移默化 influence，一撞冲击 impact，病菌感染 infect，留下印象 impress。"
+  },
+  "fills": [
+    {
+      "sentence": "Noise can seriously ___ your hearing.",
+      "answer": "affect",
+      "hint": "动词：影响"
+    },
+    {
+      "sentence": "The medicine had no ___ on him.",
+      "answer": "effect",
+      "hint": "名词：效果"
+    },
+    {
+      "sentence": "Her teacher had a deep ___ on her life.",
+      "answer": "influence",
+      "hint": "辨析：潜移默化"
+    },
+    {
+      "sentence": "The bad news ___ed the whole team.",
+      "answer": "affect",
+      "hint": "受影响的动词"
+    },
+    {
+      "sentence": "The wound became ___ed.",
+      "answer": "infect",
+      "hint": "辨析：感染（注意变形）"
+    }
+  ],
+  "review": [
+    "复述墨滴进清水、整杯变灰的画面",
+    "记住 facere＝做，affect 就是对…做点什么",
+    "分清 affect（动）/ effect（名）这一对",
+    "记牢 be affected by"
+  ],
+  "writeSample": "A drop of ink falls into clear water, first a thin thread sinking down, then the whole glass slowly turning grey; the ink settled long ago, yet what it did keeps spreading."
+}

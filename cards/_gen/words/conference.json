@@ -1,0 +1,217 @@
+{
+  "word": "conference",
+  "ipaUK": "ˈkɒnfərəns",
+  "ipaUS": "ˈkɑːnfərəns",
+  "pos": "n.",
+  "gloss": "会议 · 研讨会 · 讨论会",
+  "skin": {
+    "name": "把所有意见带到一张桌上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D8C1",
+      "accent": "#6B3F3A",
+      "accentSoft": "#EDDFDB",
+      "c2": "#7E7C4A",
+      "c2Soft": "#E9E6D2",
+      "c3": "#4A6076",
+      "c3Soft": "#DDE3EA",
+      "ink": "#1F1917",
+      "deep": "#282019"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ fer（带）+ -ence",
+    "origin": "ferre＝带，conferre＝带到一处",
+    "sense": "人带来话，话摆到一张桌上"
+  },
+  "scene": {
+    "main": "长桌两头坐满人，桌上摊开同一份图纸，有人把笔推到对面，对面的人在图上打了个勾——所有意见先被带到这张桌面上，才有下文",
+    "sub": "带到一起，才叫开会",
+    "template": "conference",
+    "labels": [
+      "摆到一张桌上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "confer",
+      "p": "/kənˈfɜː(r)/",
+      "m": "商议；授予"
+    },
+    {
+      "pos": "n.",
+      "w": "transfer",
+      "p": "/trænsˈfɜː(r)/",
+      "m": "转移、换乘（带着过去）"
+    },
+    {
+      "pos": "v.",
+      "w": "refer",
+      "p": "/rɪˈfɜː(r)/",
+      "m": "提到、查阅（带回去）"
+    },
+    {
+      "pos": "v.",
+      "w": "offer",
+      "p": "/ˈɒfə(r)/",
+      "m": "提供（带到面前）"
+    },
+    {
+      "pos": "v.",
+      "w": "differ",
+      "p": "/ˈdɪfə(r)/",
+      "m": "不同（分开带）"
+    },
+    {
+      "pos": "n.",
+      "w": "difference",
+      "p": "/ˈdɪfrəns/",
+      "m": "差别"
+    },
+    {
+      "pos": "n.",
+      "w": "interference",
+      "p": "/ˌɪntəˈfɪərəns/",
+      "m": "干涉、干扰"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "press conference",
+      "meaning": "新闻发布会"
+    },
+    {
+      "pattern": "attend a conference",
+      "meaning": "出席会议"
+    },
+    {
+      "pattern": "hold a conference",
+      "meaning": "举行会议"
+    },
+    {
+      "pattern": "conference room",
+      "meaning": "会议室"
+    },
+    {
+      "pattern": "video conference",
+      "meaning": "视频会议"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will be held in the main hall tomorrow.",
+      "cn": "会议将于明天在大礼堂举行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "More than 500 scientists attended the {{w}}.",
+      "cn": "500 多名科学家出席了这次会议。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A video {{w}} saves both time and money.",
+      "cn": "视频会议既省时间又省钱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The manager is in a {{w}} right now.",
+      "cn": "经理正在开会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "开会用 attend / hold",
+      "text": "「参加会议」是 attend a conference，「举行会议」是 hold a conference；不说 join a conference（那是加入语音会议）。",
+      "wrong": "I joined a conference yesterday.",
+      "right": "I attended a conference yesterday."
+    },
+    {
+      "tip": "conference 是正式会议",
+      "text": "conference 指有议程的正式会议、研讨会；几个人临时碰头说 meeting。",
+      "wrong": "We had a quick conference in the hallway.（随意碰头）",
+      "right": "We had a quick meeting in the hallway."
+    },
+    {
+      "tip": "press conference 是发布会",
+      "text": "记者会叫 press conference，不叫 news meeting。",
+      "wrong": "news meeting",
+      "right": "press conference"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "conference",
+        "正式会议、研讨会",
+        "attend a conference"
+      ],
+      [
+        "meeting",
+        "一般会议、碰头",
+        "a quick meeting"
+      ],
+      [
+        "convention",
+        "大型年会、代表大会",
+        "the party convention"
+      ],
+      [
+        "seminar",
+        "研讨会（小、专题）",
+        "a research seminar"
+      ],
+      [
+        "symposium",
+        "学术讨论会",
+        "a symposium on AI"
+      ],
+      [
+        "congress",
+        "代表大会、国会",
+        "the National People's Congress"
+      ]
+    ],
+    "chant": "正式会议 conference，随便碰头 meeting，大型年会 convention，专题研讨 seminar，学术座谈 symposium，代表大会 congress。"
+  },
+  "fills": [
+    {
+      "sentence": "She attended an international ___ on climate.",
+      "answer": "conference",
+      "hint": "出席会议"
+    },
+    {
+      "sentence": "The company held a press ___ this morning.",
+      "answer": "conference",
+      "hint": "新闻发布会"
+    },
+    {
+      "sentence": "We had a short ___ after lunch.",
+      "answer": "meeting",
+      "hint": "辨析：一般碰头"
+    },
+    {
+      "sentence": "He gave a talk at a research ___.",
+      "answer": "seminar",
+      "hint": "辨析：专题研讨"
+    },
+    {
+      "sentence": "The ___ meets twice a year.",
+      "answer": "convention",
+      "hint": "辨析：年会"
+    }
+  ],
+  "review": [
+    "复述长桌两头、图纸被推到对面打勾的画面",
+    "记住 ferre＝带，conference 就是把话带到一起",
+    "分清 conference / meeting / convention / seminar",
+    "记牢 attend a conference、press conference"
+  ],
+  "writeSample": "People fill both ends of a long table with the same drawing spread out between them; one pushes a pen across, and the person opposite ticks the drawing — every opinion has to be carried onto this table before anything follows."
+}

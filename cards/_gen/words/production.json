@@ -1,0 +1,217 @@
+{
+  "word": "production",
+  "ipaUK": "prəˈdʌkʃn",
+  "ipaUS": "prəˈdʌkʃn",
+  "pos": "n.",
+  "gloss": "生产 · 产量 · 制作",
+  "skin": {
+    "name": "料一路引到出口",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 82,
+    "palette": {
+      "paper": "#F3F2EC",
+      "paper2": "#DCDAD0",
+      "accent": "#38556B",
+      "accentSoft": "#DCE3EA",
+      "c2": "#B08A4A",
+      "c2Soft": "#EFE3C9",
+      "c3": "#7A6A5E",
+      "c3Soft": "#E7DFD8",
+      "ink": "#1A1F25",
+      "deep": "#20262F"
+    }
+  },
+  "root": {
+    "stem": "pro-（向前）+ duct（引）+ -ion",
+    "origin": "ducere＝引，producere＝一路引出来",
+    "sense": "把料一路引到出口"
+  },
+  "scene": {
+    "main": "车间里钢带一条条从轧机出来，红色计数器跳着数，叉车把成卷的钢带运到月台，月台上堆得比人还高——前面投进去的料，从这里成批出来",
+    "sub": "引到出口的那一截，就叫生产",
+    "template": "production",
+    "labels": [
+      "成批出来"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "produce",
+      "p": "/prəˈdjuːs/",
+      "m": "生产；拿出"
+    },
+    {
+      "pos": "n.",
+      "w": "product",
+      "p": "/ˈprɒdʌkt/",
+      "m": "产品"
+    },
+    {
+      "pos": "adj.",
+      "w": "productive",
+      "p": "/prəˈdʌktɪv/",
+      "m": "多产的、高效的"
+    },
+    {
+      "pos": "n.",
+      "w": "productivity",
+      "p": "/ˌprɒdʌkˈtɪvəti/",
+      "m": "生产率"
+    },
+    {
+      "pos": "v.",
+      "w": "introduce",
+      "p": "/ˌɪntrəˈdjuːs/",
+      "m": "引进（往里带）"
+    },
+    {
+      "pos": "v.",
+      "w": "reduce",
+      "p": "/rɪˈdjuːs/",
+      "m": "减少（往回引）"
+    },
+    {
+      "pos": "v.",
+      "w": "conduct",
+      "p": "/kənˈdʌkt/",
+      "m": "引导、实施（一起引）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "mass production",
+      "meaning": "批量生产"
+    },
+    {
+      "pattern": "production line",
+      "meaning": "生产线"
+    },
+    {
+      "pattern": "production cost",
+      "meaning": "生产成本"
+    },
+    {
+      "pattern": "go into production",
+      "meaning": "投入生产"
+    },
+    {
+      "pattern": "increase production",
+      "meaning": "提高产量"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory increased {{w}} by 20% last year.",
+      "cn": "这家工厂去年产量提高了 20%。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Mass {{w}} makes goods cheaper for ordinary people.",
+      "cn": "批量生产让商品对普通人更便宜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The new model will go into {{w}} in May.",
+      "cn": "新车型将于五月投产。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Steel {{w}} fell sharply during the crisis.",
+      "cn": "危机期间钢产量大幅下降。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "production 不可数居多",
+      "text": "指「生产这件事、总产量」时不可数：increase production。指「一部作品、一次制作」时可数：a new production of the play。",
+      "wrong": "The productions of steel rose.",
+      "right": "Steel production rose."
+    },
+    {
+      "tip": "别和 product 混",
+      "text": "production 是过程与总产量，product 是具体一件产品。",
+      "wrong": "This production is very popular in shops.",
+      "right": "This product is very popular in shops."
+    },
+    {
+      "tip": "重音在前",
+      "text": "produce 动词重音在后 /prəˈdjuːs/，名词 product 重音在前 /ˈprɒdʌkt/；production 重音在 dʌk。",
+      "wrong": "PRO-duction 读成前重",
+      "right": "pro-DUC-tion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "production",
+        "生产（过程、总产量）",
+        "mass production"
+      ],
+      [
+        "product",
+        "产品（具体一件）",
+        "a new product"
+      ],
+      [
+        "produce",
+        "（动词）生产；农产品",
+        "fresh produce"
+      ],
+      [
+        "output",
+        "产出量（机器、工厂）",
+        "daily output"
+      ],
+      [
+        "manufacture",
+        "制造（工业加工）",
+        "car manufacture"
+      ],
+      [
+        "yield",
+        "产量、收益（农业、投资）",
+        "a high yield"
+      ]
+    ],
+    "chant": "生产过程 production，具体产品 product，新鲜农产品 produce，机器产出 output，工业制造 manufacture，地里产量 yield。"
+  },
+  "fills": [
+    {
+      "sentence": "The new TV model goes into ___ next month.",
+      "answer": "production",
+      "hint": "投入生产"
+    },
+    {
+      "sentence": "This ___ sells well in Europe.",
+      "answer": "product",
+      "hint": "辨析：产品"
+    },
+    {
+      "sentence": "The factory's daily ___ is 500 units.",
+      "answer": "output",
+      "hint": "辨析：产出量"
+    },
+    {
+      "sentence": "Farmers here sell fresh ___ at the market.",
+      "answer": "produce",
+      "hint": "辨析：农产品"
+    },
+    {
+      "sentence": "The rice ___ was higher than expected.",
+      "answer": "yield",
+      "hint": "辨析：产量"
+    }
+  ],
+  "review": [
+    "复述钢带从轧机出来、月台堆高的画面",
+    "记住 ducere＝引，production 就是一路引到出口",
+    "分清 production / product / output / yield",
+    "记牢 go into production 投产"
+  ],
+  "writeSample": "In the workshop steel strips come one after another out of the rolling mill, a red counter ticking upward, and forklifts carry the coils to a platform piled higher than a person — what was fed in at the front comes out in batches here."
+}

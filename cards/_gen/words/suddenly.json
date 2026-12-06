@@ -1,0 +1,211 @@
+{
+  "word": "suddenly",
+  "ipaUK": "ˈsʌdənli",
+  "ipaUS": "ˈsʌdənli",
+  "pos": "adv.",
+  "gloss": "突然 · 忽然 · 猛地",
+  "skin": {
+    "name": "灯灭的那半秒",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 86,
+    "palette": {
+      "paper": "#F6F1E6",
+      "paper2": "#DED6C4",
+      "accent": "#5B4A7A",
+      "accentSoft": "#E3DEEB",
+      "c2": "#C9A24A",
+      "c2Soft": "#F1E6CB",
+      "c3": "#4C6B63",
+      "c3Soft": "#DAE6E1",
+      "ink": "#1F1B24",
+      "deep": "#262030"
+    }
+  },
+  "root": {
+    "stem": "拉丁 subire（从下面上来）→ sudden",
+    "origin": "sud-（下面）+ ire（走）＝悄悄摸上来",
+    "sense": "没打招呼，一下就到你眼前"
+  },
+  "scene": {
+    "main": "会议室里所有人正低头翻文件，顶灯「啪」地灭了一瞬，桌上那杯水同时晃出一圈涟漪；没有人抬头的这半秒里，什么都变了",
+    "sub": "前面全是平铺直叙，只有这一下是断的",
+    "template": "suddenly",
+    "labels": [
+      "啪的一下"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sudden",
+      "p": "/ˈsʌdn/",
+      "m": "突然的"
+    },
+    {
+      "pos": "n.",
+      "w": "suddenness",
+      "p": "/ˈsʌdənnəs/",
+      "m": "突然、仓促"
+    },
+    {
+      "pos": "adj.",
+      "w": "all of a sudden",
+      "p": "/ɔːl əv ə ˈsʌdn/",
+      "m": "（短语）突然间"
+    },
+    {
+      "pos": "adv.",
+      "w": "abruptly",
+      "p": "/əˈbrʌptli/",
+      "m": "突然地（多指说话、中断）"
+    },
+    {
+      "pos": "adv.",
+      "w": "instantly",
+      "p": "/ˈɪnstəntli/",
+      "m": "立刻、瞬间"
+    },
+    {
+      "pos": "adv.",
+      "w": "unexpectedly",
+      "p": "/ˌʌnɪkˈspektɪdli/",
+      "m": "出乎意料地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "all of a sudden",
+      "meaning": "突然间（口语常用）"
+    },
+    {
+      "pattern": "suddenly realize",
+      "meaning": "忽然意识到"
+    },
+    {
+      "pattern": "suddenly stop",
+      "meaning": "突然停下"
+    },
+    {
+      "pattern": "die suddenly",
+      "meaning": "猝然离世"
+    },
+    {
+      "pattern": "suddenly appear",
+      "meaning": "突然出现"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The lights {{w}} went out during the meeting.",
+      "cn": "会议中灯突然灭了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All of a {{w}}, the rain stopped and the sun came out.",
+      "cn": "突然间雨停了，太阳出来了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}} realized that he had taken the wrong bus.",
+      "cn": "他忽然意识到自己上错了公交车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car {{w}} turned left without any signal.",
+      "cn": "那辆车没打转向灯就猛地左转。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "all of a sudden 别加 ly",
+      "text": "固定短语是 all of a sudden（突然），不是 all of a suddenly。",
+      "wrong": "All of a suddenly, it rained.",
+      "right": "All of a sudden, it rained."
+    },
+    {
+      "tip": "位置灵活但有讲究",
+      "text": "suddenly 一般放动词前或句首：He suddenly stopped. / Suddenly he stopped.；不放动词和宾语之间。",
+      "wrong": "He stopped suddenly the car.",
+      "right": "He suddenly stopped the car."
+    },
+    {
+      "tip": "sudden 是形容词",
+      "text": "修饰名词用 sudden（a sudden noise），修饰动词才用 suddenly。",
+      "wrong": "There was a suddenly noise.",
+      "right": "There was a sudden noise."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "suddenly",
+        "突然（一下子，无预兆）",
+        "suddenly stop"
+      ],
+      [
+        "abruptly",
+        "突然且生硬（多指言语、态度）",
+        "end abruptly"
+      ],
+      [
+        "instantly",
+        "立刻（强调毫无间隔）",
+        "die instantly"
+      ],
+      [
+        "gradually",
+        "逐渐地（一点点来）",
+        "gradually improve"
+      ],
+      [
+        "at once",
+        "马上（命令语气）",
+        "come at once"
+      ],
+      [
+        "unexpectedly",
+        "出乎意料地",
+        "arrive unexpectedly"
+      ]
+    ],
+    "chant": "没预兆 sudden，生硬 abrupt，零间隔 instant，一点点 gradual，马上 at once，没想到 unexpected。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ realized that he was late.",
+      "answer": "suddenly",
+      "hint": "突然（副词）"
+    },
+    {
+      "sentence": "All of a ___, the sky turned dark.",
+      "answer": "sudden",
+      "hint": "固定短语 all of a sudden"
+    },
+    {
+      "sentence": "The temperature is ___ rising.",
+      "answer": "gradually",
+      "hint": "辨析：逐渐地"
+    },
+    {
+      "sentence": "She left the room ___, without a word.",
+      "answer": "abruptly",
+      "hint": "辨析：生硬地"
+    },
+    {
+      "sentence": "The pain stopped ___.",
+      "answer": "instantly",
+      "hint": "辨析：立刻"
+    }
+  ],
+  "review": [
+    "复述会议室灯灭、水杯晃出涟漪的那半秒",
+    "记住 ire＝走，suddenly 就是「从下面悄悄走上来」",
+    "分清 suddenly / abruptly / gradually",
+    "记牢 all of a sudden 不加 ly"
+  ],
+  "writeSample": "Everyone in the meeting room is bent over their papers when the ceiling light snaps off for a moment and the glass of water on the table sends out a ring of ripples; in that half second, before anyone looks up, everything has changed."
+}

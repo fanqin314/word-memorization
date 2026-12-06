@@ -1,0 +1,211 @@
+{
+  "word": "policy",
+  "ipaUK": "ˈpɒləsi",
+  "ipaUS": "ˈpɑːləsi",
+  "pos": "n.",
+  "gloss": "政策 · 方针 · 保单",
+  "skin": {
+    "name": "城邦怎么管，画在图上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E1",
+      "paper2": "#E4D9C0",
+      "accent": "#4A5A78",
+      "accentSoft": "#DDE0E9",
+      "c2": "#A8814B",
+      "c2Soft": "#EFE3CB",
+      "c3": "#4C6B6A",
+      "c3Soft": "#DBE6E4",
+      "ink": "#1E2229",
+      "deep": "#262C36"
+    }
+  },
+  "root": {
+    "stem": "希腊 politeia ← polis（城邦）",
+    "origin": "polis＝城邦，politeia＝城邦怎么管",
+    "sense": "一城人怎么过日子，写在纸上"
+  },
+  "scene": {
+    "main": "市政厅墙上钉着一张分区图，规划员用红铅笔在旧码头那块画了个圈，旁边批注三行小字；窗外起重机正按这张图吊装第一批钢梁",
+    "sub": "画圈的那支笔，决定后面所有人怎么走",
+    "template": "policy",
+    "labels": [
+      "画在图上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "police",
+      "p": "/pəˈliːs/",
+      "m": "警察（管城邦的人）"
+    },
+    {
+      "pos": "n.",
+      "w": "politics",
+      "p": "/ˈpɒlətɪks/",
+      "m": "政治"
+    },
+    {
+      "pos": "adj.",
+      "w": "political",
+      "p": "/pəˈlɪtɪkl/",
+      "m": "政治的"
+    },
+    {
+      "pos": "n.",
+      "w": "politician",
+      "p": "/ˌpɒləˈtɪʃn/",
+      "m": "政治家"
+    },
+    {
+      "pos": "adj.",
+      "w": "metropolitan",
+      "p": "/ˌmetrəˈpɒlɪtən/",
+      "m": "大都市的（metro 母城 + polis 城邦）"
+    },
+    {
+      "pos": "n.",
+      "w": "policymaker",
+      "p": "/ˈpɒləsimeɪkə(r)/",
+      "m": "决策者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "foreign policy",
+      "meaning": "外交政策"
+    },
+    {
+      "pattern": "policy maker",
+      "meaning": "决策者"
+    },
+    {
+      "pattern": "insurance policy",
+      "meaning": "保险单"
+    },
+    {
+      "pattern": "carry out a policy",
+      "meaning": "执行一项政策"
+    },
+    {
+      "pattern": "public policy",
+      "meaning": "公共政策"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new {{w}} will take effect next January.",
+      "cn": "新政策将于明年一月生效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The government should make a {{w}} to protect the environment.",
+      "cn": "政府应制定政策保护环境。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have an insurance {{w}} for your car?",
+      "cn": "你的车有保险单吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} has brought great changes to the village.",
+      "cn": "这项政策给村子带来了很大变化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "policy 是可数名词",
+      "text": "具体的一项项政策可数：a new policy / policies；只在泛指「政策这一领域」时才不可数。",
+      "wrong": "The government made many new policy.",
+      "right": "The government made many new policies."
+    },
+    {
+      "tip": "insurance policy 是保单",
+      "text": "policy 除了政策，还专指保险单——这是四级阅读里常考的另一义，别只记「政策」。",
+      "wrong": "我买了一份保险政策。",
+      "right": "I bought an insurance policy."
+    },
+    {
+      "tip": "别和 politics 混",
+      "text": "policy 是「一条条具体的规定」，politics 是「政治这门活动」。说「搞政治」用 politics，说「出台政策」用 policy。",
+      "wrong": "He is interested in policy (想做政治).",
+      "right": "He is interested in politics."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "policy",
+        "政策、方针；保单",
+        "foreign policy"
+      ],
+      [
+        "politics",
+        "政治（活动、学问）",
+        "go into politics"
+      ],
+      [
+        "principle",
+        "原则（做人做事的准绳）",
+        "in principle"
+      ],
+      [
+        "strategy",
+        "战略、策略（怎么打赢）",
+        "a marketing strategy"
+      ],
+      [
+        "rule",
+        "规则、规定（具体条款）",
+        "the rules of the game"
+      ],
+      [
+        "plan",
+        "计划（要做的事）",
+        "a five-year plan"
+      ]
+    ],
+    "chant": "一条条规定 policy，政治活动 politics，准绳 principle，怎么打赢 strategy，具体条款 rule，要做的事 plan。"
+  },
+  "fills": [
+    {
+      "sentence": "The government carried out a new ___ to help farmers.",
+      "answer": "policy",
+      "hint": "政策（可数）"
+    },
+    {
+      "sentence": "He bought an insurance ___ for his new car.",
+      "answer": "policy",
+      "hint": "保单"
+    },
+    {
+      "sentence": "She is studying ___ at university.",
+      "answer": "politics",
+      "hint": "辨析：政治这门学问"
+    },
+    {
+      "sentence": "In ___, I agree, but the details need work.",
+      "answer": "principle",
+      "hint": "辨析：原则上"
+    },
+    {
+      "sentence": "Their marketing ___ helped them enter Asia.",
+      "answer": "strategy",
+      "hint": "辨析：策略"
+    }
+  ],
+  "review": [
+    "复述规划员在分区图上画圈的那一幕",
+    "记住 polis＝城邦，policy 就是「城邦怎么管」",
+    "分清 policy / politics / principle / strategy",
+    "记牢 insurance policy 是保单，不是政策"
+  ],
+  "writeSample": "On the town hall wall a zoning map is pinned up; a planner circles the old dock in red pencil and writes three lines beside it, while outside a crane lifts the first steel beams exactly as the map says."
+}
