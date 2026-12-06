@@ -91,19 +91,36 @@ function openModeSheet(){
   const g = fanGeo();
   const keys = Object.keys(MODES);
   const n = keys.length;
-  const gap = 54;            /* 相邻气泡的纵向间距，保证互不重叠 */
-  const spread = 22;         /* 左右各偏一点，排成扇形而不是笔直一列 */
+  const A0 = 135, A1 = 45;            /* 90° 圆弧：正上方为中轴，左右各 45° */
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';
   modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
-    const t = i - (n - 1) / 2;                 /* -1.5 ~ 1.5 */
-    const x = Math.round(Math.min(window.innerWidth - 52, Math.max(52, g.cx + t * spread)));
-    const y = Math.round(g.cy - gap - (n - 1 - i) * gap);
+    /* 先放在原点量尺寸，再按圆弧半径摆位，避免窄屏气泡互相压住 */
     return '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
-      '" style="left:' + x + 'px;top:' + y + 'px">' + MODES[key].label + '</button>';
+      '" style="left:0;top:0;visibility:hidden">' + MODES[key].label + '</button>';
   }).join('');
   document.body.appendChild(modeFan);
   document.body.classList.add('mode-fan-open');
+
+  const items = [...modeFan.querySelectorAll('.fan-item')];
+  const angles = keys.map((_, i) => A0 + (A1 - A0) * (i / (n - 1)));
+  const maxH = Math.max(...items.map(el => el.offsetHeight), 36);
+  const maxW = Math.max(...items.map(el => el.offsetWidth), 80);
+  const halfStep = Math.abs((A0 - A1) / (n - 1)) * Math.PI / 360;  /* 相邻夹角的一半 */
+  /* 相邻气泡的竖直落差 = R·(sinθ₁ - sinθ₂)，要大于气泡高度才不会叠在一起 */
+  const sinGap = Math.abs(Math.sin(angles[0] * Math.PI / 180) - Math.sin(angles[1] * Math.PI / 180)) || 0.259;
+  let R = Math.max(150, (maxH + 12) / sinGap);
+  /* 最外侧气泡别顶出屏幕 */
+  const roomX = Math.min(g.cx, window.innerWidth - g.cx) - maxW / 2 - 12;
+  R = Math.min(R, Math.max(roomX / Math.cos(Math.PI / 4), 120));
+
+  items.forEach((el, i) => {
+    const a = angles[i] * Math.PI / 180;
+    el.style.left = Math.round(g.cx + Math.cos(a) * R) + 'px';
+    el.style.top = Math.round(g.cy - Math.sin(a) * R) + 'px';
+    el.style.visibility = '';
+  });
+
   modeHot = -1;
   window.addEventListener('pointermove', fanMove, { passive: true });
   window.addEventListener('pointerup', fanUp);
@@ -820,3 +837,4 @@ refreshHeader();
 const idleWarm = () => { ensureTabCss('stat'); ensureQuizJs(); };
 if('requestIdleCallback' in window) requestIdleCallback(idleWarm, {timeout: 2500});
 else setTimeout(idleWarm, 900);
+                                                                                                                     
