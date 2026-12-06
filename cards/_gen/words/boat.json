@@ -1,0 +1,204 @@
+{
+  "word": "boat",
+  "ipaUK": "bəʊt",
+  "ipaUS": "boʊt",
+  "pos": "n.",
+  "gloss": "船 · 小船",
+  "skin": {
+    "name": "海上漂着的小船",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 bāt（船）",
+    "origin": "bāt 船：水面上漂的交通工具",
+    "sense": "水面上漂的那个"
+  },
+  "scene": {
+    "main": "海面上，一艘小船漂在蓝绿色的水里，船身随浪轻晃，远处有岛和天空，水面上有细碎的光",
+    "sub": "水面上漂的那个",
+    "template": "boat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "boat",
+      "p": "/bəʊt/",
+      "m": "小船"
+    },
+    {
+      "pos": "n.",
+      "w": "ship",
+      "p": "/ʃɪp/",
+      "m": "大船"
+    },
+    {
+      "pos": "n.",
+      "w": "ferry",
+      "p": "/ˈferi/",
+      "m": "渡轮"
+    },
+    {
+      "pos": "n.",
+      "w": "sail",
+      "p": "/seɪl/",
+      "m": "帆"
+    },
+    {
+      "pos": "v.",
+      "w": "row",
+      "p": "/rəʊ/",
+      "m": "划船"
+    },
+    {
+      "pos": "n.",
+      "w": "harbour",
+      "p": "/ˈhɑːbə(r)/",
+      "m": "港口"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by boat",
+      "meaning": "坐船"
+    },
+    {
+      "pattern": "take a boat",
+      "meaning": "乘船"
+    },
+    {
+      "pattern": "a fishing boat",
+      "meaning": "渔船"
+    },
+    {
+      "pattern": "boat trip",
+      "meaning": "乘船游览"
+    },
+    {
+      "pattern": "get into a boat",
+      "meaning": "上小船"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We crossed the river by {{w}}.",
+      "cn": "我们坐船过河。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A small {{w}} floated on the sea.",
+      "cn": "一只小船漂在海上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there a {{w}} to the island?",
+      "cn": "有去岛上的船吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They went on a boat trip.",
+      "cn": "他们乘船游览。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "boat 与 ship",
+      "text": "小船 boat，大船 ship。",
+      "wrong": "a big boat（远洋）",
+      "right": "a big ship"
+    },
+    {
+      "tip": "坐船用 by boat",
+      "text": "by boat 不加冠词。",
+      "wrong": "by a boat",
+      "right": "by boat"
+    },
+    {
+      "tip": "上船 get into/on",
+      "text": "小船 get into，大船 get on。",
+      "wrong": "get on a small boat",
+      "right": "get into a small boat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "boat",
+        "小船",
+        "by boat"
+      ],
+      [
+        "ship",
+        "大船",
+        "a large ship"
+      ],
+      [
+        "ferry",
+        "渡轮",
+        "take a ferry"
+      ],
+      [
+        "sail",
+        "帆、航行",
+        "a white sail"
+      ],
+      [
+        "harbour",
+        "港口",
+        "in the harbour"
+      ]
+    ],
+    "chant": "小船 boat，大船 ship，渡轮 ferry，帆 sail，港口 harbour。"
+  },
+  "fills": [
+    {
+      "sentence": "We crossed the river by ___.",
+      "answer": "boat",
+      "hint": "坐船"
+    },
+    {
+      "sentence": "A small ___ floated on the sea.",
+      "answer": "boat",
+      "hint": "小船"
+    },
+    {
+      "sentence": "They took a ___ to the island.",
+      "answer": "ferry",
+      "hint": "渡轮"
+    },
+    {
+      "sentence": "The white ___ caught the wind.",
+      "answer": "sail",
+      "hint": "帆"
+    },
+    {
+      "sentence": "The ship is in the ___.",
+      "answer": "harbour",
+      "hint": "港口"
+    }
+  ],
+  "review": [
+    "复述海面小船漂浮的画面",
+    "记 bāt＝水面漂的交通工具",
+    "boat 小 ship 大",
+    "坐船 by boat"
+  ],
+  "writeSample": "On the sea a small boat floats on blue-green water, rocking gently with the waves, an island and sky far off and fine light glinting on the surface."
+}

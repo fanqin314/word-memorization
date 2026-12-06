@@ -1,0 +1,204 @@
+{
+  "word": "door",
+  "ipaUK": "dɔː(r)",
+  "ipaUS": "dɔːr",
+  "pos": "n.",
+  "gloss": "门",
+  "skin": {
+    "name": "站在半开的门前",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 duru（门）",
+    "origin": "duru 门：进出房间的那扇板",
+    "sense": "进出用的那扇板"
+  },
+  "scene": {
+    "main": "室内，男士站在半开的门前，一只手搭在门上，门缝里透进亮光，屋里光线柔和",
+    "sub": "进出用的那扇板",
+    "template": "door",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː(r)/",
+      "m": "门"
+    },
+    {
+      "pos": "n.",
+      "w": "doorway",
+      "p": "/ˈdɔːweɪ/",
+      "m": "门口"
+    },
+    {
+      "pos": "n.",
+      "w": "doorknob",
+      "p": "/ˈdɔːnɒb/",
+      "m": "门把手"
+    },
+    {
+      "pos": "n.",
+      "w": "gate",
+      "p": "/ɡeɪt/",
+      "m": "大门"
+    },
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "n.",
+      "w": "threshold",
+      "p": "/ˈθreʃhəʊld/",
+      "m": "门槛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open the door",
+      "meaning": "开门"
+    },
+    {
+      "pattern": "close the door",
+      "meaning": "关门"
+    },
+    {
+      "pattern": "answer the door",
+      "meaning": "应门"
+    },
+    {
+      "pattern": "next door",
+      "meaning": "隔壁"
+    },
+    {
+      "pattern": "door to door",
+      "meaning": "挨家挨户"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stood by the {{w}}.",
+      "cn": "他站在门边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please close the {{w}}.",
+      "cn": "请关门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is at the {{w}}?",
+      "cn": "谁在门口？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She lives next door.",
+      "cn": "她住在隔壁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "开门 open the door",
+      "text": "open 后加 the 表具体的门。",
+      "wrong": "open door（泛指）",
+      "right": "open the door"
+    },
+    {
+      "tip": "应门用 answer the door",
+      "text": "有人敲门去开，用 answer the door。",
+      "wrong": "answer the door（接电话）",
+      "right": "answer the phone"
+    },
+    {
+      "tip": "门与大门",
+      "text": "室内门 door，院门 gate。",
+      "wrong": "garden door",
+      "right": "garden gate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "door",
+        "门（室内）",
+        "open the door"
+      ],
+      [
+        "gate",
+        "大门（院）",
+        "a garden gate"
+      ],
+      [
+        "entrance",
+        "入口",
+        "the main entrance"
+      ],
+      [
+        "doorway",
+        "门口",
+        "in the doorway"
+      ],
+      [
+        "threshold",
+        "门槛",
+        "step over the threshold"
+      ]
+    ],
+    "chant": "门 door，院门 gate，入口 entrance，门口 doorway，门槛 threshold。"
+  },
+  "fills": [
+    {
+      "sentence": "He stood by the ___.",
+      "answer": "door",
+      "hint": "门"
+    },
+    {
+      "sentence": "Please close the ___.",
+      "answer": "door",
+      "hint": "门"
+    },
+    {
+      "sentence": "Who is at the ___?",
+      "answer": "door",
+      "hint": "门口"
+    },
+    {
+      "sentence": "She lives next ___.",
+      "answer": "door",
+      "hint": "隔壁"
+    },
+    {
+      "sentence": "The child ran through the ___.",
+      "answer": "doorway",
+      "hint": "门口"
+    }
+  ],
+  "review": [
+    "复述男士站在半开门窗前的画面",
+    "记 duru＝进出那扇板",
+    "应门 answer the door",
+    "door 与 gate 区别"
+  ],
+  "writeSample": "Indoors a man stands at a half-open door with a hand resting on it, bright light coming through the gap and soft light in the room."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "watch",
+  "ipaUK": "wɒtʃ",
+  "ipaUS": "wɑːtʃ",
+  "pos": "v.",
+  "gloss": "看 · 观看 · 手表",
+  "skin": {
+    "name": "举着相机观望",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 wæccan（守夜）",
+    "origin": "wac 守：睁着眼盯着看",
+    "sense": "睁着眼盯住"
+  },
+  "scene": {
+    "main": "窗边，女士举着相机对着窗外看，一只眼贴着取景框，另一只手扶着镜头，桌上摆着食物，窗外是山",
+    "sub": "睁着眼盯住",
+    "template": "watch",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "watch",
+      "p": "/wɒtʃ/",
+      "m": "看、观看"
+    },
+    {
+      "pos": "n.",
+      "w": "watch",
+      "p": "/wɒtʃ/",
+      "m": "手表"
+    },
+    {
+      "pos": "v.",
+      "w": "look",
+      "p": "/lʊk/",
+      "m": "看"
+    },
+    {
+      "pos": "v.",
+      "w": "see",
+      "p": "/siː/",
+      "m": "看见"
+    },
+    {
+      "pos": "n.",
+      "w": "guard",
+      "p": "/ɡɑːd/",
+      "m": "守卫"
+    },
+    {
+      "pos": "adj.",
+      "w": "watchful",
+      "p": "/ˈwɒtʃfl/",
+      "m": "警惕的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "watch TV",
+      "meaning": "看电视"
+    },
+    {
+      "pattern": "watch out",
+      "meaning": "小心"
+    },
+    {
+      "pattern": "watch a movie",
+      "meaning": "看电影"
+    },
+    {
+      "pattern": "watch over",
+      "meaning": "照看"
+    },
+    {
+      "pattern": "watch closely",
+      "meaning": "仔细看"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed the sun rise.",
+      "cn": "他们看日出。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I like to {{w}} movies.",
+      "cn": "我喜欢看电影。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} out! There’s a car.",
+      "cn": "小心！有车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is five minutes fast.",
+      "cn": "我的表快五分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "watch 与 look at",
+      "text": "watch 看动的东西，look at 看静的东西。",
+      "wrong": "watch a picture（看画）",
+      "right": "look at a picture"
+    },
+    {
+      "tip": "watch 也是手表",
+      "text": "a watch 一块手表。",
+      "wrong": "a watch（看电视）",
+      "right": "watch TV"
+    },
+    {
+      "tip": "watch out 是小心",
+      "text": "watch out＝注意危险。",
+      "wrong": "watch out the car",
+      "right": "watch out for the car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "watch",
+        "观看（动的）",
+        "watch TV"
+      ],
+      [
+        "look",
+        "看（动作）",
+        "look at me"
+      ],
+      [
+        "see",
+        "看见（结果）",
+        "see a bird"
+      ],
+      [
+        "watch",
+        "手表",
+        "a new watch"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice a change"
+      ]
+    ],
+    "chant": "观看 watch，看 look，看见 see，手表 watch，注意 notice。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ed the sun rise.",
+      "answer": "watched",
+      "hint": "观看"
+    },
+    {
+      "sentence": "I like to ___ movies.",
+      "answer": "watch",
+      "hint": "看"
+    },
+    {
+      "sentence": "___ out! There’s a car.",
+      "answer": "Watch",
+      "hint": "小心"
+    },
+    {
+      "sentence": "My ___ is five minutes fast.",
+      "answer": "watch",
+      "hint": "手表"
+    },
+    {
+      "sentence": "___ at me.",
+      "answer": "Look",
+      "hint": "看"
+    }
+  ],
+  "review": [
+    "复述女士举相机观望的画面",
+    "记 wac 守＝睁眼盯住",
+    "watch 看动的 look at 看静的",
+    "watch 也指手表"
+  ],
+  "writeSample": "By a window a woman holds a camera up to her eye, peering through the viewfinder with one hand steadying the lens, food on the table and hills outside."
+}

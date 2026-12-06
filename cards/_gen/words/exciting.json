@@ -1,0 +1,204 @@
+{
+  "word": "exciting",
+  "ipaUK": "ɪkˈsaɪtɪŋ",
+  "ipaUS": "ɪkˈsaɪtɪŋ",
+  "pos": "adj.",
+  "gloss": "令人兴奋的 · 刺激的",
+  "skin": {
+    "name": "旅途中的兴致",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "ex（出）+ cite（唤起）+ -ing",
+    "origin": "cite 唤起：把情绪唤出来的",
+    "sense": "让人心里热起来的"
+  },
+  "scene": {
+    "main": "户外，几个人在空地上活动，有人举着东西挥舞，气氛热闹，背景是开阔的田野和蓝天",
+    "sub": "让人心里热起来的",
+    "template": "exciting",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "exciting",
+      "p": "/ɪkˈsaɪtɪŋ/",
+      "m": "令人兴奋的"
+    },
+    {
+      "pos": "adj.",
+      "w": "excited",
+      "p": "/ɪkˈsaɪtɪd/",
+      "m": "感到兴奋的"
+    },
+    {
+      "pos": "v.",
+      "w": "excite",
+      "p": "/ɪkˈsaɪt/",
+      "m": "使兴奋"
+    },
+    {
+      "pos": "n.",
+      "w": "excitement",
+      "p": "/ɪkˈsaɪtmənt/",
+      "m": "兴奋"
+    },
+    {
+      "pos": "adj.",
+      "w": "thrilling",
+      "p": "/ˈθrɪlɪŋ/",
+      "m": "刺激的"
+    },
+    {
+      "pos": "adj.",
+      "w": "boring",
+      "p": "/ˈbɔːrɪŋ/",
+      "m": "无聊的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an exciting trip",
+      "meaning": "刺激的旅行"
+    },
+    {
+      "pattern": "exciting news",
+      "meaning": "令人兴奋的消息"
+    },
+    {
+      "pattern": "feel excited",
+      "meaning": "感到兴奋"
+    },
+    {
+      "pattern": "exciting moment",
+      "meaning": "激动时刻"
+    },
+    {
+      "pattern": "get excited about",
+      "meaning": "对……兴奋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was an {{w}} trip.",
+      "cn": "那是次刺激的旅行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The news is really {{w}}.",
+      "cn": "这消息真让人兴奋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I’m so {{w}}d!",
+      "cn": "我太兴奋了！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had an exciting time.",
+      "cn": "我们玩得很尽兴。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "exciting 与 excited",
+      "text": "exciting 令人兴奋（物），excited 感到兴奋（人）。",
+      "wrong": "I am exciting.",
+      "right": "I am excited."
+    },
+    {
+      "tip": "-ing 修饰物 -ed 修饰人",
+      "text": "同类：boring/bored, interesting/interested。",
+      "wrong": "a bored movie",
+      "right": "a boring movie"
+    },
+    {
+      "tip": "excite 是动词",
+      "text": "excite sb 使某人兴奋。",
+      "wrong": "excite（形容词）",
+      "right": "exciting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exciting",
+        "令人兴奋的",
+        "an exciting trip"
+      ],
+      [
+        "excited",
+        "感到兴奋的",
+        "feel excited"
+      ],
+      [
+        "thrilling",
+        "刺激的",
+        "a thrilling ride"
+      ],
+      [
+        "boring",
+        "无聊的",
+        "a boring film"
+      ],
+      [
+        "excitement",
+        "兴奋（名词）",
+        "with excitement"
+      ]
+    ],
+    "chant": "令人兴奋 exciting，感到兴奋 excited，刺激 thrilling，无聊 boring，兴奋 excitement。"
+  },
+  "fills": [
+    {
+      "sentence": "It was an ___ trip.",
+      "answer": "exciting",
+      "hint": "令人兴奋的"
+    },
+    {
+      "sentence": "I’m so ___!",
+      "answer": "excited",
+      "hint": "感到兴奋的"
+    },
+    {
+      "sentence": "The news is really ___.",
+      "answer": "exciting",
+      "hint": "令人兴奋的"
+    },
+    {
+      "sentence": "He told us the news with ___.",
+      "answer": "excitement",
+      "hint": "兴奋"
+    },
+    {
+      "sentence": "The film was so ___.",
+      "answer": "boring",
+      "hint": "无聊的"
+    }
+  ],
+  "review": [
+    "复述户外热闹活动的画面",
+    "记 ex 出＋cite 唤起",
+    "exciting 物 excited 人",
+    "记住 an exciting trip"
+  ],
+  "writeSample": "Outdoors a group of people are active in an open space, one waving something high, the atmosphere lively against wide fields and a blue sky."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "rest",
+  "ipaUK": "rest",
+  "ipaUS": "rest",
+  "pos": "v.",
+  "gloss": "休息 · 剩余 · 依靠",
+  "skin": {
+    "name": "树荫下躺着歇着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 ræst（休息）",
+    "origin": "ræst 休息：停下来歇一会儿",
+    "sense": "停下来缓一缓"
+  },
+  "scene": {
+    "main": "湖边的草坡上，一个人躺在树荫下，头枕着手臂，闭着眼，旁边是小路和远处的山，阳光透过树叶洒下来",
+    "sub": "停下来缓一缓",
+    "template": "rest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "rest",
+      "p": "/rest/",
+      "m": "休息"
+    },
+    {
+      "pos": "n.",
+      "w": "rest",
+      "p": "/rest/",
+      "m": "休息、剩余"
+    },
+    {
+      "pos": "adj.",
+      "w": "restless",
+      "p": "/ˈrestləs/",
+      "m": "不安的"
+    },
+    {
+      "pos": "n.",
+      "w": "restaurant",
+      "p": "/ˈrestərɒnt/",
+      "m": "餐厅"
+    },
+    {
+      "pos": "v.",
+      "w": "relax",
+      "p": "/rɪˈlæks/",
+      "m": "放松"
+    },
+    {
+      "pos": "n.",
+      "w": "break",
+      "p": "/breɪk/",
+      "m": "间歇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a rest",
+      "meaning": "休息一下"
+    },
+    {
+      "pattern": "take a rest",
+      "meaning": "休息"
+    },
+    {
+      "pattern": "rest on",
+      "meaning": "依靠在"
+    },
+    {
+      "pattern": "the rest of",
+      "meaning": "其余的"
+    },
+    {
+      "pattern": "rest in peace",
+      "meaning": "安息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lay down to {{w}}.",
+      "cn": "他躺下休息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Take a {{w}} if you are tired.",
+      "cn": "累了就休息一下。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let’s {{w}} for a while.",
+      "cn": "我们歇会儿吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The rest of the day was free.",
+      "cn": "那天剩下的时间是空闲的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rest 作「剩余」加 the",
+      "text": "the rest of＝其余的。",
+      "wrong": "rest of the day",
+      "right": "the rest of the day"
+    },
+    {
+      "tip": "休息一用 have a rest",
+      "text": "have/take a rest。",
+      "wrong": "have rest（少用）",
+      "right": "have a rest"
+    },
+    {
+      "tip": "rest on 表依靠",
+      "text": "The ladder rests on the wall. 梯子靠在墙上。",
+      "wrong": "rest at the wall",
+      "right": "rest on the wall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rest",
+        "休息、剩余",
+        "have a rest"
+      ],
+      [
+        "relax",
+        "放松",
+        "relax at home"
+      ],
+      [
+        "break",
+        "间歇",
+        "a short break"
+      ],
+      [
+        "sleep",
+        "睡觉",
+        "go to sleep"
+      ],
+      [
+        "the rest",
+        "其余",
+        "the rest of them"
+      ]
+    ],
+    "chant": "休息 rest，放松 relax，间歇 break，睡觉 sleep，其余 the rest。"
+  },
+  "fills": [
+    {
+      "sentence": "He lay down to ___.",
+      "answer": "rest",
+      "hint": "休息"
+    },
+    {
+      "sentence": "Take a ___ if you are tired.",
+      "answer": "rest",
+      "hint": "休息"
+    },
+    {
+      "sentence": "The ___ of the day was free.",
+      "answer": "rest",
+      "hint": "剩余"
+    },
+    {
+      "sentence": "Let’s ___ for a while.",
+      "answer": "rest",
+      "hint": "歇会儿"
+    },
+    {
+      "sentence": "I need to ___.",
+      "answer": "relax",
+      "hint": "放松"
+    }
+  ],
+  "review": [
+    "复述树荫下躺着歇着的画面",
+    "记 ræst＝停下来缓一缓",
+    "the rest of 其余的",
+    "rest 与 relax 区别"
+  ],
+  "writeSample": "On a grassy slope by a lake a person lies in the shade of a tree, head resting on an arm and eyes closed, a path and distant hills beyond and sunlight filtering through leaves."
+}

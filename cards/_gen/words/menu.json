@@ -1,0 +1,204 @@
+{
+  "word": "menu",
+  "ipaUK": "ˈmenjuː",
+  "ipaUS": "ˈmenjuː",
+  "pos": "n.",
+  "gloss": "菜单",
+  "skin": {
+    "name": "餐桌边看菜单点餐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 minus（小）→ 小册子",
+    "origin": "menu 原指「小册子」：列着菜的小本",
+    "sense": "列着菜让你点的那张纸"
+  },
+  "scene": {
+    "main": "餐厅里，服务员拿着菜单站在桌边，桌旁坐着几位客人，桌上摆着餐具和水杯，大家正在看菜单",
+    "sub": "列着菜让你点的那张纸",
+    "template": "menu",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "menu",
+      "p": "/ˈmenjuː/",
+      "m": "菜单"
+    },
+    {
+      "pos": "n.",
+      "w": "dish",
+      "p": "/dɪʃ/",
+      "m": "一道菜"
+    },
+    {
+      "pos": "n.",
+      "w": "restaurant",
+      "p": "/ˈrestərɒnt/",
+      "m": "餐厅"
+    },
+    {
+      "pos": "n.",
+      "w": "order",
+      "p": "/ˈɔːdə(r)/",
+      "m": "点单、订单"
+    },
+    {
+      "pos": "n.",
+      "w": "recipe",
+      "p": "/ˈresəpi/",
+      "m": "食谱"
+    },
+    {
+      "pos": "n.",
+      "w": "bill",
+      "p": "/bɪl/",
+      "m": "账单"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "look at the menu",
+      "meaning": "看菜单"
+    },
+    {
+      "pattern": "order from the menu",
+      "meaning": "照菜单点"
+    },
+    {
+      "pattern": "on the menu",
+      "meaning": "在菜单上"
+    },
+    {
+      "pattern": "a lunch menu",
+      "meaning": "午餐菜单"
+    },
+    {
+      "pattern": "ask for the menu",
+      "meaning": "要菜单"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can I see the {{w}}, please?",
+      "cn": "能给我看看菜单吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The fish is on the {{w}}.",
+      "cn": "菜单上有鱼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What’s on the {{w}}?",
+      "cn": "菜单上有什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We ordered from the menu.",
+      "cn": "我们照菜单点了菜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "菜单是 menu 不是 list",
+      "text": "餐厅点菜用 menu。",
+      "wrong": "a list（点菜）",
+      "right": "a menu"
+    },
+    {
+      "tip": "点菜用 order",
+      "text": "order a dish 点一道菜。",
+      "wrong": "ask a dish",
+      "right": "order a dish"
+    },
+    {
+      "tip": "账单是 bill",
+      "text": "吃完结账要 the bill。",
+      "wrong": "check the menu（结账）",
+      "right": "ask for the bill"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "menu",
+        "菜单",
+        "look at the menu"
+      ],
+      [
+        "dish",
+        "一道菜",
+        "a tasty dish"
+      ],
+      [
+        "order",
+        "点单、订单",
+        "place an order"
+      ],
+      [
+        "recipe",
+        "食谱",
+        "a family recipe"
+      ],
+      [
+        "bill",
+        "账单",
+        "pay the bill"
+      ]
+    ],
+    "chant": "菜单 menu，一道菜 dish，点单 order，食谱 recipe，账单 bill。"
+  },
+  "fills": [
+    {
+      "sentence": "Can I see the ___, please?",
+      "answer": "menu",
+      "hint": "菜单"
+    },
+    {
+      "sentence": "The fish is on the ___.",
+      "answer": "menu",
+      "hint": "菜单"
+    },
+    {
+      "sentence": "We ___ed two dishes.",
+      "answer": "ordered",
+      "hint": "点菜"
+    },
+    {
+      "sentence": "This is my mother’s ___.",
+      "answer": "recipe",
+      "hint": "食谱"
+    },
+    {
+      "sentence": "Could we have the ___, please?",
+      "answer": "bill",
+      "hint": "账单"
+    }
+  ],
+  "review": [
+    "复述服务员拿菜单的画面",
+    "记 menu 小册子＝列菜那张纸",
+    "点菜用 order",
+    "账单是 bill"
+  ],
+  "writeSample": "In a restaurant a waiter stands by the table holding a menu, several guests seated around with cutlery and glasses, everyone looking at the menu."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "line",
+  "ipaUK": "laɪn",
+  "ipaUS": "laɪn",
+  "pos": "n.",
+  "gloss": "线 · 队伍 · 台词",
+  "skin": {
+    "name": "伸手画出一条线",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 linea（麻线）",
+    "origin": "linea 麻线：拉出来的一条直的",
+    "sense": "拉出来的那一条"
+  },
+  "scene": {
+    "main": "特写，一只手握着笔在纸上划出一条长长的直线，纸面干净，线从一端拉到另一端",
+    "sub": "拉出来的那一条",
+    "template": "line",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "line",
+      "p": "/laɪn/",
+      "m": "线、队伍"
+    },
+    {
+      "pos": "adj.",
+      "w": "linear",
+      "p": "/ˈlɪniə(r)/",
+      "m": "线的、直线的"
+    },
+    {
+      "pos": "n.",
+      "w": "outline",
+      "p": "/ˈaʊtlaɪn/",
+      "m": "轮廓"
+    },
+    {
+      "pos": "v.",
+      "w": "line",
+      "p": "/laɪn/",
+      "m": "排成行"
+    },
+    {
+      "pos": "n.",
+      "w": "linen",
+      "p": "/ˈlɪnɪn/",
+      "m": "亚麻布"
+    },
+    {
+      "pos": "n.",
+      "w": "underline",
+      "p": "/ˌʌndəˈlaɪn/",
+      "m": "下划线"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "draw a line",
+      "meaning": "画线"
+    },
+    {
+      "pattern": "stand in line",
+      "meaning": "排队"
+    },
+    {
+      "pattern": "a line of",
+      "meaning": "一排……"
+    },
+    {
+      "pattern": "phone line",
+      "meaning": "电话线"
+    },
+    {
+      "pattern": "bottom line",
+      "meaning": "底线、要点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Draw a {{w}} across the page.",
+      "cn": "在纸上画一条线。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We stood in {{w}} for tickets.",
+      "cn": "我们排队买票。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is busy.",
+      "cn": "电话占线。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Learn your lines for the play.",
+      "cn": "背好台词的台词。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "排队英美不同",
+      "text": "美式 stand in line，英式 stand in a queue。",
+      "wrong": "stand in a queue（美）",
+      "right": "stand in line"
+    },
+    {
+      "tip": "画线用 draw a line",
+      "text": "draw 画线，write 写字。",
+      "wrong": "write a line（画线）",
+      "right": "draw a line"
+    },
+    {
+      "tip": "line 多义",
+      "text": "线、队伍、台词、电话线，看语境。",
+      "wrong": "（提示）",
+      "right": "phone line"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "line",
+        "线、队伍",
+        "in line"
+      ],
+      [
+        "queue",
+        "队伍（英）",
+        "in a queue"
+      ],
+      [
+        "row",
+        "一排（横向）",
+        "a row of seats"
+      ],
+      [
+        "outline",
+        "轮廓",
+        "a rough outline"
+      ],
+      [
+        "underline",
+        "下划线",
+        "underlined words"
+      ]
+    ],
+    "chant": "线 line，队伍 queue，一排 row，轮廓 outline，下划线 underline。"
+  },
+  "fills": [
+    {
+      "sentence": "Draw a ___ across the page.",
+      "answer": "line",
+      "hint": "线"
+    },
+    {
+      "sentence": "We stood in ___ for tickets.",
+      "answer": "line",
+      "hint": "排队"
+    },
+    {
+      "sentence": "The phone ___ is busy.",
+      "answer": "line",
+      "hint": "线路"
+    },
+    {
+      "sentence": "There is a ___ of trees.",
+      "answer": "row",
+      "hint": "一排"
+    },
+    {
+      "sentence": "Please ___ the key words.",
+      "answer": "underline",
+      "hint": "划线"
+    }
+  ],
+  "review": [
+    "复述手画直线的画面",
+    "记 linea 麻线＝拉出一条",
+    "line 多义看语境",
+    "排队 in line / in a queue"
+  ],
+  "writeSample": "In a close-up a hand draws a long straight line across a clean sheet of paper, the line running from one end to the other."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "room",
+  "ipaUK": "ruːm",
+  "ipaUS": "ruːm",
+  "pos": "n.",
+  "gloss": "房间 · 空间",
+  "skin": {
+    "name": "阳光照进的卧室",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 rūm（空间）",
+    "origin": "rūm 空间：留出的一块地方",
+    "sense": "隔开的一块空间"
+  },
+  "scene": {
+    "main": "一间卧室，床铺整齐，阳光从窗户斜照进来落在地板和床上，墙上有画，屋里有绿植，安静整洁",
+    "sub": "隔开的一块空间",
+    "template": "room",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "room",
+      "p": "/ruːm/",
+      "m": "房间、空间"
+    },
+    {
+      "pos": "n.",
+      "w": "bedroom",
+      "p": "/ˈbedruːm/",
+      "m": "卧室"
+    },
+    {
+      "pos": "n.",
+      "w": "classroom",
+      "p": "/ˈklɑːsruːm/",
+      "m": "教室"
+    },
+    {
+      "pos": "n.",
+      "w": "bathroom",
+      "p": "/ˈbɑːθruːm/",
+      "m": "浴室"
+    },
+    {
+      "pos": "n.",
+      "w": "space",
+      "p": "/speɪs/",
+      "m": "空间"
+    },
+    {
+      "pos": "adj.",
+      "w": "spacious",
+      "p": "/ˈspeɪʃəs/",
+      "m": "宽敞的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bedroom",
+      "meaning": "卧室"
+    },
+    {
+      "pattern": "room number",
+      "meaning": "房间号"
+    },
+    {
+      "pattern": "make room for",
+      "meaning": "给……腾地方"
+    },
+    {
+      "pattern": "living room",
+      "meaning": "客厅"
+    },
+    {
+      "pattern": "a room with a view",
+      "meaning": "有景观的房间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is bright and clean.",
+      "cn": "房间明亮干净。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I need my own {{w}}.",
+      "cn": "我需要自己的房间。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do you live in?",
+      "cn": "你住哪个房间？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you make room for me?",
+      "cn": "能给我腾个地方吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "room 作空间不可数",
+      "text": "表「空间」不可数；表「房间」可数。",
+      "wrong": "make a room（腾地方）",
+      "right": "make room"
+    },
+    {
+      "tip": "房间号用 Room",
+      "text": "Room 301，房间号大写 R 无 the。",
+      "wrong": "the Room 301",
+      "right": "Room 301"
+    },
+    {
+      "tip": "卧室是 bedroom",
+      "text": "睡觉的房间 bedroom。",
+      "wrong": "sleep room",
+      "right": "bedroom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "room",
+        "房间、空间",
+        "make room"
+      ],
+      [
+        "space",
+        "空间",
+        "a lot of space"
+      ],
+      [
+        "bedroom",
+        "卧室",
+        "a small bedroom"
+      ],
+      [
+        "living room",
+        "客厅",
+        "a large living room"
+      ],
+      [
+        "house",
+        "房子",
+        "a big house"
+      ]
+    ],
+    "chant": "房间 room，空间 space，卧室 bedroom，客厅 living room，房子 house。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is bright and clean.",
+      "answer": "room",
+      "hint": "房间"
+    },
+    {
+      "sentence": "I need my own ___.",
+      "answer": "room",
+      "hint": "房间"
+    },
+    {
+      "sentence": "Can you make ___ for me?",
+      "answer": "room",
+      "hint": "空间"
+    },
+    {
+      "sentence": "I sleep in the ___.",
+      "answer": "bedroom",
+      "hint": "卧室"
+    },
+    {
+      "sentence": "We watch TV in the ___.",
+      "answer": "living room",
+      "hint": "客厅"
+    }
+  ],
+  "review": [
+    "复述阳光照进卧室的画面",
+    "记 rūm＝隔开的一块空间",
+    "room 作空间不可数",
+    "Room 301 不加 the"
+  ],
+  "writeSample": "A bedroom with a neatly made bed, sunlight slanting in through the window onto the floor and bed, a picture on the wall and plants inside, quiet and tidy."
+}

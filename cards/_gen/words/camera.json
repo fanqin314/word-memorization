@@ -1,0 +1,204 @@
+{
+  "word": "camera",
+  "ipaUK": "ˈkæmərə",
+  "ipaUS": "ˈkæmərə",
+  "pos": "n.",
+  "gloss": "相机 · 摄像机",
+  "skin": {
+    "name": "举相机对着窗外",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 camera（房间）→ 暗箱",
+    "origin": "camera 房间：早期暗箱成像，后来指相机",
+    "sense": "把画面框进去的机器"
+  },
+  "scene": {
+    "main": "窗边，女士背对镜头举起相机对着窗外拍，桌上摆着食物，窗外是山景和阳光",
+    "sub": "把画面框进去的机器",
+    "template": "camera",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "相机"
+    },
+    {
+      "pos": "n.",
+      "w": "photograph",
+      "p": "/ˈfəʊtəɡrɑːf/",
+      "m": "照片"
+    },
+    {
+      "pos": "v.",
+      "w": "photograph",
+      "p": "/ˈfəʊtəɡrɑːf/",
+      "m": "拍照"
+    },
+    {
+      "pos": "n.",
+      "w": "photographer",
+      "p": "/fəˈtɒɡrəfə(r)/",
+      "m": "摄影师"
+    },
+    {
+      "pos": "n.",
+      "w": "lens",
+      "p": "/lenz/",
+      "m": "镜头"
+    },
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "胶卷"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a photo with a camera",
+      "meaning": "用相机拍照"
+    },
+    {
+      "pattern": "digital camera",
+      "meaning": "数码相机"
+    },
+    {
+      "pattern": "camera lens",
+      "meaning": "相机镜头"
+    },
+    {
+      "pattern": "point the camera at",
+      "meaning": "把相机对准"
+    },
+    {
+      "pattern": "camera angle",
+      "meaning": "拍摄角度"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She pointed the {{w}} out of the window.",
+      "cn": "她把相机对准窗外。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He bought a new {{w}}.",
+      "cn": "他买了台新相机。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I use your {{w}}?",
+      "cn": "我能用下你的相机吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The photographer changed the lens.",
+      "cn": "摄影师换了镜头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拍照搭配 take a photo",
+      "text": "拍照说 take a photo/picture，不说 make。",
+      "wrong": "make a photo",
+      "right": "take a photo"
+    },
+    {
+      "tip": "camera 与 photograph",
+      "text": "camera 是相机，photograph 是照片。",
+      "wrong": "a camera（指照片）",
+      "right": "a photograph"
+    },
+    {
+      "tip": "camera 重音在首",
+      "text": "camera 读 /ˈkæmərə/，重音第一音节。",
+      "wrong": "caMERa",
+      "right": "CAMera"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "camera",
+        "相机",
+        "a digital camera"
+      ],
+      [
+        "photograph",
+        "照片",
+        "take a photograph"
+      ],
+      [
+        "photographer",
+        "摄影师",
+        "a keen photographer"
+      ],
+      [
+        "lens",
+        "镜头",
+        "a wide lens"
+      ],
+      [
+        "phone",
+        "手机",
+        "a smart phone"
+      ]
+    ],
+    "chant": "相机 camera，照片 photograph，摄影师 photographer，镜头 lens，手机 phone。"
+  },
+  "fills": [
+    {
+      "sentence": "She pointed the ___ out of the window.",
+      "answer": "camera",
+      "hint": "相机"
+    },
+    {
+      "sentence": "He bought a new ___.",
+      "answer": "camera",
+      "hint": "相机"
+    },
+    {
+      "sentence": "Let me take a ___.",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "The photographer changed the ___.",
+      "answer": "lens",
+      "hint": "镜头"
+    },
+    {
+      "sentence": "Can I use your ___?",
+      "answer": "camera",
+      "hint": "相机"
+    }
+  ],
+  "review": [
+    "复述女士举相机对窗外的画面",
+    "记 camera 暗箱＝框画面的机器",
+    "拍照 take a photo",
+    "camera 与 photograph 别混"
+  ],
+  "writeSample": "By a window a woman raises a camera toward the outdoors with her back to us, food laid out on the table and mountains and sunlight beyond the glass."
+}

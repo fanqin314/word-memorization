@@ -1,0 +1,204 @@
+{
+  "word": "newspaper",
+  "ipaUK": "ˈnjuːzpeɪpə(r)",
+  "ipaUS": "ˈnuːzpeɪpər",
+  "pos": "n.",
+  "gloss": "报纸",
+  "skin": {
+    "name": "手里摊开一张报纸",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "news（新闻）+ paper（纸）",
+    "origin": "news 新消息＋paper 纸：印新闻的纸",
+    "sense": "印着新闻的那张纸"
+  },
+  "scene": {
+    "main": "桌边，有人手里摊开一张报纸在看，纸上密密排版着文字和图片，旁边有杯子，屋里安静",
+    "sub": "印着新闻的那张纸",
+    "template": "newspaper",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "newspaper",
+      "p": "/ˈnjuːzpeɪpə(r)/",
+      "m": "报纸"
+    },
+    {
+      "pos": "n.",
+      "w": "news",
+      "p": "/njuːz/",
+      "m": "新闻"
+    },
+    {
+      "pos": "n.",
+      "w": "magazine",
+      "p": "/ˌmæɡəˈziːn/",
+      "m": "杂志"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "文章"
+    },
+    {
+      "pos": "n.",
+      "w": "headline",
+      "p": "/ˈhedlaɪn/",
+      "m": "标题"
+    },
+    {
+      "pos": "n.",
+      "w": "press",
+      "p": "/pres/",
+      "m": "新闻界"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "read the newspaper",
+      "meaning": "看报纸"
+    },
+    {
+      "pattern": "a newspaper article",
+      "meaning": "报纸文章"
+    },
+    {
+      "pattern": "newspaper headline",
+      "meaning": "报纸标题"
+    },
+    {
+      "pattern": "in the newspaper",
+      "meaning": "在报纸上"
+    },
+    {
+      "pattern": "daily newspaper",
+      "meaning": "日报"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He reads the {{w}} every morning.",
+      "cn": "他每天早上看报。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The story is in the {{w}}.",
+      "cn": "这故事在报纸上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Buy me a {{w}}, please.",
+      "cn": "请给我买份报纸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The headline caught my eye.",
+      "cn": "标题吸引了我的目光。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "报纸可数",
+      "text": "一份 a newspaper，多看 newspapers。",
+      "wrong": "a news（指一份报纸）",
+      "right": "a newspaper"
+    },
+    {
+      "tip": "news 不可数",
+      "text": "新闻 news 不可数：a piece of news。",
+      "wrong": "a news",
+      "right": "a piece of news"
+    },
+    {
+      "tip": "看报 read",
+      "text": "read the newspaper，不用 see。",
+      "wrong": "see the newspaper",
+      "right": "read the newspaper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "newspaper",
+        "报纸",
+        "read the newspaper"
+      ],
+      [
+        "news",
+        "新闻（不可数）",
+        "a piece of news"
+      ],
+      [
+        "magazine",
+        "杂志",
+        "a monthly magazine"
+      ],
+      [
+        "article",
+        "文章",
+        "a long article"
+      ],
+      [
+        "headline",
+        "标题",
+        "a big headline"
+      ]
+    ],
+    "chant": "报纸 newspaper，新闻 news，杂志 magazine，文章 article，标题 headline。"
+  },
+  "fills": [
+    {
+      "sentence": "He reads the ___ every morning.",
+      "answer": "newspaper",
+      "hint": "报纸"
+    },
+    {
+      "sentence": "The story is in the ___.",
+      "answer": "newspaper",
+      "hint": "报纸"
+    },
+    {
+      "sentence": "I heard a piece of ___.",
+      "answer": "news",
+      "hint": "新闻"
+    },
+    {
+      "sentence": "She bought a ___.",
+      "answer": "magazine",
+      "hint": "杂志"
+    },
+    {
+      "sentence": "Buy me a ___, please.",
+      "answer": "newspaper",
+      "hint": "报纸"
+    }
+  ],
+  "review": [
+    "复述手里摊开报纸的画面",
+    "记 news 新消息＋paper 纸",
+    "一份 a newspaper，news 不可数",
+    "看报 read the newspaper"
+  ],
+  "writeSample": "At a table someone holds a newspaper open, its dense columns of text and pictures visible, a cup nearby and the room quiet."
+}

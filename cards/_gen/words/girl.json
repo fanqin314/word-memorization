@@ -1,0 +1,204 @@
+{
+  "word": "girl",
+  "ipaUK": "ɡɜːl",
+  "ipaUS": "ɡɜːrl",
+  "pos": "n.",
+  "gloss": "女孩 · 姑娘",
+  "skin": {
+    "name": "地毯上和猫一起",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "中古英语 girle（年轻人）",
+    "origin": "girl 女孩：年轻的女性",
+    "sense": "年纪小的女性"
+  },
+  "scene": {
+    "main": "地毯上，女孩趴着伸手去够旁边的小猫，猫蹲在一边看着她，屋里光线柔和，窗边有绿植",
+    "sub": "年纪小的那个女性",
+    "template": "girl",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "girl",
+      "p": "/ɡɜːl/",
+      "m": "女孩"
+    },
+    {
+      "pos": "n.",
+      "w": "boy",
+      "p": "/bɔɪ/",
+      "m": "男孩"
+    },
+    {
+      "pos": "n.",
+      "w": "woman",
+      "p": "/ˈwʊmən/",
+      "m": "女人"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "adj.",
+      "w": "girlish",
+      "p": "/ˈɡɜːlɪʃ/",
+      "m": "女孩气的"
+    },
+    {
+      "pos": "n.",
+      "w": "schoolgirl",
+      "p": "/ˈskuːlɡɜːl/",
+      "m": "女学生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a little girl",
+      "meaning": "小女孩"
+    },
+    {
+      "pattern": "girl friend",
+      "meaning": "女朋友"
+    },
+    {
+      "pattern": "school girl",
+      "meaning": "女学生"
+    },
+    {
+      "pattern": "the girl next door",
+      "meaning": "邻家女孩"
+    },
+    {
+      "pattern": "girl power",
+      "meaning": "女孩力量"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is playing with a cat.",
+      "cn": "女孩在和猫玩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was a shy {{w}}.",
+      "cn": "她曾是个害羞的女孩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That {{w}} is my sister.",
+      "cn": "那个女孩是我姐姐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A group of girls walked by.",
+      "cn": "一群女孩走过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "girl 与 woman",
+      "text": "girl 女孩，woman 成年女人。",
+      "wrong": "a girl（指成年女性）",
+      "right": "a woman"
+    },
+    {
+      "tip": "girlfriend 拼写",
+      "text": "女朋友常写成一个词 girlfriend。",
+      "wrong": "girl friend（也可，两点）",
+      "right": "girlfriend"
+    },
+    {
+      "tip": "复数 girls",
+      "text": "girl → girls。",
+      "wrong": "girls（正确）",
+      "right": "girls"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "girl",
+        "女孩",
+        "a little girl"
+      ],
+      [
+        "boy",
+        "男孩",
+        "a young boy"
+      ],
+      [
+        "woman",
+        "女人",
+        "a young woman"
+      ],
+      [
+        "child",
+        "孩子（统称）",
+        "a happy child"
+      ],
+      [
+        "lady",
+        "女士（礼貌）",
+        "a young lady"
+      ]
+    ],
+    "chant": "女孩 girl，男孩 boy，女人 woman，孩子 child，女士 lady。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is playing with a cat.",
+      "answer": "girl",
+      "hint": "女孩"
+    },
+    {
+      "sentence": "That ___ is my sister.",
+      "answer": "girl",
+      "hint": "女孩"
+    },
+    {
+      "sentence": "That ___ is a boy.",
+      "answer": "boy",
+      "hint": "男孩"
+    },
+    {
+      "sentence": "She is a young ___.",
+      "answer": "woman",
+      "hint": "女人"
+    },
+    {
+      "sentence": "A group of ___ walked by.",
+      "answer": "girls",
+      "hint": "女孩们"
+    }
+  ],
+  "review": [
+    "复述女孩趴着够猫的画面",
+    "记 girle＝年轻人",
+    "girl 与 woman 的年龄区别",
+    "girlfriend 常写一词"
+  ],
+  "writeSample": "On a rug a girl lies on her stomach reaching toward a small cat sitting nearby, the room softly lit and green plants by the window."
+}

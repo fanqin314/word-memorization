@@ -1,0 +1,204 @@
+{
+  "word": "smile",
+  "ipaUK": "smaɪl",
+  "ipaUS": "smaɪl",
+  "pos": "v.",
+  "gloss": "微笑 · 笑容",
+  "skin": {
+    "name": "两人相视而笑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "中古英语 smilen（微笑）",
+    "origin": "smile 微笑：嘴角轻轻往上",
+    "sense": "嘴角轻轻扬起"
+  },
+  "scene": {
+    "main": "室内，一位白发戴眼镜的老人和身旁的人靠得很近，两人都笑着，眼神柔和，旁边有绿植和相框",
+    "sub": "嘴角轻轻扬起",
+    "template": "smile",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "smile",
+      "p": "/smaɪl/",
+      "m": "微笑"
+    },
+    {
+      "pos": "n.",
+      "w": "smile",
+      "p": "/smaɪl/",
+      "m": "笑容"
+    },
+    {
+      "pos": "v.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "大笑"
+    },
+    {
+      "pos": "n.",
+      "w": "grin",
+      "p": "/ɡrɪn/",
+      "m": "咧嘴笑"
+    },
+    {
+      "pos": "v.",
+      "w": "frown",
+      "p": "/fraʊn/",
+      "m": "皱眉"
+    },
+    {
+      "pos": "adj.",
+      "w": "smiling",
+      "p": "/ˈsmaɪlɪŋ/",
+      "m": "微笑的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "smile at",
+      "meaning": "对……微笑"
+    },
+    {
+      "pattern": "a big smile",
+      "meaning": "大大的笑容"
+    },
+    {
+      "pattern": "wear a smile",
+      "meaning": "面带微笑"
+    },
+    {
+      "pattern": "smile broadly",
+      "meaning": "咧嘴笑"
+    },
+    {
+      "pattern": "force a smile",
+      "meaning": "勉强微笑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She gave a warm {{w}}.",
+      "cn": "她给了个温暖的微笑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}d at the child.",
+      "cn": "他对孩子微笑。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Keep {{w}}ing!",
+      "cn": "保持微笑！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A smile can change your day.",
+      "cn": "一个微笑能改变你的一天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "对某人微笑用 at",
+      "text": "smile at sb，不用 to。",
+      "wrong": "smile to me",
+      "right": "smile at me"
+    },
+    {
+      "tip": "smile 与 laugh",
+      "text": "smile 微笑，laugh 出声大笑。",
+      "wrong": "laugh（轻声笑）",
+      "right": "smile"
+    },
+    {
+      "tip": "smile 可作名词",
+      "text": "a smile 一个笑容。",
+      "wrong": "give a smile（对）",
+      "right": "give a smile"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "smile",
+        "微笑",
+        "smile at"
+      ],
+      [
+        "laugh",
+        "大笑",
+        "laugh out loud"
+      ],
+      [
+        "grin",
+        "咧嘴笑",
+        "a wide grin"
+      ],
+      [
+        "frown",
+        "皱眉",
+        "frown at"
+      ],
+      [
+        "chuckle",
+        "轻笑",
+        "chuckle to oneself"
+      ]
+    ],
+    "chant": "微笑 smile，大笑 laugh，咧嘴 grin，皱眉 frown，轻笑 chuckle。"
+  },
+  "fills": [
+    {
+      "sentence": "She gave a warm ___.",
+      "answer": "smile",
+      "hint": "微笑"
+    },
+    {
+      "sentence": "He ___ed at the child.",
+      "answer": "smiled",
+      "hint": "微笑"
+    },
+    {
+      "sentence": "Don’t ___ at me angrily.",
+      "answer": "frown",
+      "hint": "皱眉"
+    },
+    {
+      "sentence": "They ___ed out loud.",
+      "answer": "laughed",
+      "hint": "大笑"
+    },
+    {
+      "sentence": "Keep ___ing!",
+      "answer": "smiling",
+      "hint": "微笑"
+    }
+  ],
+  "review": [
+    "复述两人相视而笑的画面",
+    "记 smile＝嘴角轻轻扬",
+    "smile at 不用 to",
+    "smile 与 laugh 区别"
+  ],
+  "writeSample": "Indoors an elderly man with glasses and the person beside him lean close, both smiling with gentle eyes, green plants and a framed picture nearby."
+}

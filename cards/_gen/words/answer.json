@@ -1,0 +1,204 @@
+{
+  "word": "answer",
+  "ipaUK": "ˈɑːnsə(r)",
+  "ipaUS": "ˈænsər",
+  "pos": "n.",
+  "gloss": "答案 · 回答",
+  "skin": {
+    "name": "大人俯身回答孩子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 andswaru（回答）",
+    "origin": "and 回＋swaru 说：回过去说的话",
+    "sense": "对问题回的那句话"
+  },
+  "scene": {
+    "main": "桌边，穿黄上衣的女士俯身对着坐着的孩子说话，桌上有一幅画，像是孩子在问、大人在回答",
+    "sub": "对问题回的那句话",
+    "template": "answer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "answer",
+      "p": "/ˈɑːnsə(r)/",
+      "m": "答案、回答"
+    },
+    {
+      "pos": "v.",
+      "w": "answer",
+      "p": "/ˈɑːnsə(r)/",
+      "m": "回答"
+    },
+    {
+      "pos": "n.",
+      "w": "reply",
+      "p": "/rɪˈplaɪ/",
+      "m": "回复"
+    },
+    {
+      "pos": "v.",
+      "w": "respond",
+      "p": "/rɪˈspɒnd/",
+      "m": "回应"
+    },
+    {
+      "pos": "n.",
+      "w": "question",
+      "p": "/ˈkwestʃən/",
+      "m": "问题"
+    },
+    {
+      "pos": "v.",
+      "w": "solve",
+      "p": "/sɒlv/",
+      "m": "解决"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the answer to",
+      "meaning": "……的答案"
+    },
+    {
+      "pattern": "answer a question",
+      "meaning": "回答问题"
+    },
+    {
+      "pattern": "answer the phone",
+      "meaning": "接电话"
+    },
+    {
+      "pattern": "in answer to",
+      "meaning": "为回答"
+    },
+    {
+      "pattern": "a correct answer",
+      "meaning": "正确答案"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do you know the {{w}}?",
+      "cn": "你知道答案吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} my question.",
+      "cn": "请回答我的问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I don’t know the {{w}}.",
+      "cn": "我不知道答案。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She answered the phone.",
+      "cn": "她接了电话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "答案用 the answer to",
+      "text": "……的答案用 to，不用 of。",
+      "wrong": "the answer of the question",
+      "right": "the answer to the question"
+    },
+    {
+      "tip": "answer 后不加 to",
+      "text": "answer 是及物动词，直接接宾语。",
+      "wrong": "answer to my question",
+      "right": "answer my question"
+    },
+    {
+      "tip": "接电话用 answer",
+      "text": "answer the phone 接电话。",
+      "wrong": "pick the phone",
+      "right": "answer the phone"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "answer",
+        "答案、回答",
+        "the answer to"
+      ],
+      [
+        "reply",
+        "回复",
+        "a quick reply"
+      ],
+      [
+        "response",
+        "反应、回应",
+        "a prompt response"
+      ],
+      [
+        "question",
+        "问题",
+        "ask a question"
+      ],
+      [
+        "solve",
+        "解决（动词）",
+        "solve a problem"
+      ]
+    ],
+    "chant": "答案 answer，回复 reply，回应 response，问题 question，解决 solve。"
+  },
+  "fills": [
+    {
+      "sentence": "Do you know the ___?",
+      "answer": "answer",
+      "hint": "答案"
+    },
+    {
+      "sentence": "Please ___ my question.",
+      "answer": "answer",
+      "hint": "回答"
+    },
+    {
+      "sentence": "The ___ to the question is B.",
+      "answer": "answer",
+      "hint": "答案"
+    },
+    {
+      "sentence": "She ___ed the phone.",
+      "answer": "answered",
+      "hint": "接电话"
+    },
+    {
+      "sentence": "He gave a quick ___.",
+      "answer": "reply",
+      "hint": "回复"
+    }
+  ],
+  "review": [
+    "复述大人俯身回答孩子的画面",
+    "记 and 回＋swaru 说＝回话",
+    "the answer to 不用 of",
+    "answer 及物不加 to"
+  ],
+  "writeSample": "At a table a woman in a yellow top leans down to speak to a seated child, a picture on the table, as if the child has asked and she is answering."
+}
