@@ -20,9 +20,9 @@
     }
   },
   "root": {
-    "stem": "古法语 degré ← 拉丁 gradus（步、级、台阶）",
-    "origin": "gradus 是拉丁语的「步子」——一步一步走出来的那种「步」，也是台阶的一级、官阶的一级。古法语把它收成 degré，英语照抄。所以 degree 从头到尾只有一个意思：台阶。温度计上的一格是台阶（30 degrees），角度上的一格是台阶，学问一级一级爬到最后那一级，就是 degree（学位）；而「程度」不过是问「爬到第几级了」。graduate（毕业）、grade（年级、等级）、gradual（逐渐）全是这同一道台阶。",
-    "sense": "步子、台阶 → 一格一格（度数）→ 爬到哪一级（程度）→ 爬到顶那一级（学位）"
+    "stem": "古法语 degré ← 拉丁 gradus（步子）",
+    "origin": "gradus＝脚下的步子，一步就是一级台阶",
+    "sense": "一步一格（度数）→ 爬到第几级（程度）→ 爬到顶（学位）"
   },
   "family": [
     { "pos": "n.", "w": "grade", "p": "/ɡreɪd/", "m": "等级；年级；（美）分数" },
@@ -33,8 +33,8 @@
     { "pos": "v.", "w": "degrade", "p": "/dɪˈɡreɪd/", "m": "降级；使退化" }
   ],
   "scene": {
-    "main": "礼堂台上铺着深色地毯，一位穿学位袍的院长把卷起的证书递过去，接过它的年轻人同样一身黑袍、肩后垂着流苏；两人隔着一步远握手，台下第一排坐着一排同样装束的人——这条台阶，今天走到顶了",
-    "sub": "gradus＝步：一級一級爬，爬到顶就是学位",
+    "main": "礼堂台上铺着深色地毯，穿袍的院长把一卷证书递给面前的年轻人；两人都一身黑袍、肩后垂着流苏，隔着一步远握手——台阶走到最后一格了",
+    "sub": "黑袍、卷起的证书：最后一级踩上去了",
     "template": "degree",
     "labels": ["爬到顶那一级"]
   },
@@ -111,5 +111,5 @@
     "分清 degree / grade / level / extent",
     "记牢 to some degree 与 a degree in"
   ],
-  "writeSample": "On a stage covered with dark carpet a dean in academic dress hands over a rolled certificate to a young man in the same black gown with tassels hanging behind his shoulder; they shake hands across a step's distance, and a row of people dressed the same way sits in the front seats below."
+  "writeSample": "On a carpeted stage a dean in academic dress hands a rolled certificate to the young man facing him; both wear black gowns with tassels behind the shoulder, shaking hands one step apart, as the last step of the staircase is taken."
 }
