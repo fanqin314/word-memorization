@@ -103,6 +103,18 @@ function render(data) {
   const pos = must(data, 'pos');
   const root = must(data, 'root');
   const scene = must(data, 'scene');
+  /* root-line 是虚线框里的一整行提示，三段各司其职，别互相复述：
+       stem  = 裸词根拆解（contra + dict），最长一行胶囊
+       origin= 词根本义一句话（contra＝相反，dict＝说）
+       sense = 画面/引申一句（说相反的话），不要罗列词典义项——那是 gloss 的活
+     三样都写长就会把虚线框撑成 6 行以上，手机上像一坨。 */
+  const LIM = { stem: 30, origin: 40, sense: 30 };
+  for (const k of ['stem', 'origin', 'sense']) {
+    const v = root[k];
+    if (typeof v === 'string' && v.length > LIM[k]) {
+      console.warn(`  ! ${w} root.${k} 长 ${v.length} 字（建议 ≤${LIM[k]}），虚线框会被撑开`);
+    }
+  }
   const family = arr(data, 'family', 6, 8);
   const collos = arr(data, 'collocations', 5, 5);
   const examples = arr(data, 'examples', 4, 4);
