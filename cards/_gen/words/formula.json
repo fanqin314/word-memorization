@@ -1,0 +1,204 @@
+{
+  "word": "formula",
+  "ipaUK": "ˈfɔːmjələ",
+  "ipaUS": "ˈfɔːmjələ",
+  "pos": "n.",
+  "gloss": "公式 · 配方",
+  "skin": {
+    "name": "演算公式",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "form（形状）+ ula（小）",
+    "origin": "小小的固定形式",
+    "sense": "画面里人在纸上演算数学公式"
+  },
+  "scene": {
+    "main": "一人坐在桌前专注地在纸上写下一格格数学公式进行演算",
+    "sub": "小小的固定形式",
+    "template": "formula",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "formula",
+      "p": "/ˈfɔːmjələ/",
+      "m": "公式"
+    },
+    {
+      "pos": "v.",
+      "w": "formulate",
+      "p": "/ˈfɔːmjuleɪt/",
+      "m": "制定"
+    },
+    {
+      "pos": "n.",
+      "w": "format",
+      "p": "/ˈfɔːmæt/",
+      "m": "格式"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形式"
+    },
+    {
+      "pos": "adj.",
+      "w": "formal",
+      "p": "/ˈfɔːml/",
+      "m": "正式的"
+    },
+    {
+      "pos": "n.",
+      "w": "formulaic",
+      "p": "/ˌfɔːmjuˈleɪɪk/",
+      "m": "程式化的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "mathematical formula",
+      "meaning": "数学公式"
+    },
+    {
+      "pattern": "a formula for",
+      "meaning": "…的配方"
+    },
+    {
+      "pattern": "secret formula",
+      "meaning": "秘方"
+    },
+    {
+      "pattern": "chemical formula",
+      "meaning": "化学式"
+    },
+    {
+      "pattern": "apply a formula",
+      "meaning": "套用公式"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Use this {{w}} to solve the equation.",
+      "cn": "用这个公式解方程。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is no {{w}} for success.",
+      "cn": "成功没有固定公式。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was written on the board.",
+      "cn": "公式写在黑板上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He discovered a new {{w}}.",
+      "cn": "他发现了一个新公式。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 formulas 或 formulae",
+      "text": "公式复数两种写法。",
+      "wrong": "formulas",
+      "right": "formulae / formulas"
+    },
+    {
+      "tip": "后接 for 表\"…的公式\"",
+      "text": "…的配方用 a formula for。",
+      "wrong": "a formula of success",
+      "right": "a formula for success"
+    },
+    {
+      "tip": "区分 formula / format",
+      "text": "formula 公式；format 格式。",
+      "wrong": "a math format",
+      "right": "a math formula"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "formula",
+        "公式",
+        "math formula"
+      ],
+      [
+        "equation",
+        "方程",
+        "solve an equation"
+      ],
+      [
+        "recipe",
+        "食谱",
+        "a recipe for"
+      ],
+      [
+        "method",
+        "方法",
+        "a method for"
+      ],
+      [
+        "rule",
+        "规则",
+        "a rule for"
+      ]
+    ],
+    "chant": "公式 formula，方程 equation，食谱 recipe，方法 method，规则 rule。"
+  },
+  "fills": [
+    {
+      "sentence": "Use this ___ to solve the equation.",
+      "answer": "formula",
+      "hint": "公式"
+    },
+    {
+      "sentence": "There is no ___ for success.",
+      "answer": "formula",
+      "hint": "公式"
+    },
+    {
+      "sentence": "The ___ was written on the board.",
+      "answer": "formula",
+      "hint": "公式"
+    },
+    {
+      "sentence": "He discovered a new ___.",
+      "answer": "formula",
+      "hint": "公式"
+    },
+    {
+      "sentence": "What is the secret ___?",
+      "answer": "formula",
+      "hint": "配方"
+    }
+  ],
+  "review": [
+    "复述纸上演算公式的画面",
+    "记 form 形状 + ula 小",
+    "a formula for",
+    "复数 formulae"
+  ],
+  "writeSample": "Use this {{w}} to solve the equation."
+}

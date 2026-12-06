@@ -1,0 +1,204 @@
+{
+  "word": "airplane",
+  "ipaUK": "ˈeəpleɪn",
+  "ipaUS": "ˈerpleɪn",
+  "pos": "n.",
+  "gloss": "飞机",
+  "skin": {
+    "name": "飞机起飞",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "air（空中）+ plane（平面）",
+    "origin": "空中飞的机器",
+    "sense": "画面里一架客机正在起飞"
+  },
+  "scene": {
+    "main": "一架白色客机在跑道上仰头起飞，机翼掠过晴空，准备升入蓝天",
+    "sub": "空中飞的机器",
+    "template": "airplane",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "airplane",
+      "p": "/ˈeəpleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "plane",
+      "p": "/pleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "n.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "飞行员"
+    },
+    {
+      "pos": "n.",
+      "w": "airline",
+      "p": "/ˈeəlaɪn/",
+      "m": "航空公司"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by airplane",
+      "meaning": "乘飞机"
+    },
+    {
+      "pattern": "take an airplane",
+      "meaning": "坐飞机"
+    },
+    {
+      "pattern": "airplane ticket",
+      "meaning": "飞机票"
+    },
+    {
+      "pattern": "airplane mode",
+      "meaning": "飞行模式"
+    },
+    {
+      "pattern": "an airplane",
+      "meaning": "一架飞机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We traveled to Beijing by {{w}}.",
+      "cn": "我们坐飞机去北京。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} took off on time.",
+      "cn": "飞机准时起飞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is landing.",
+      "cn": "飞机正在降落。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is afraid of {{w}}s.",
+      "cn": "他害怕飞机。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "一架飞机 an airplane。",
+      "wrong": "a airplane",
+      "right": "an airplane"
+    },
+    {
+      "tip": "英式 plane，美式 airplane",
+      "text": "airplane 是美式。",
+      "wrong": "aeroplane(英式)",
+      "right": "airplane(美式)"
+    },
+    {
+      "tip": "by airplane 不加冠词",
+      "text": "乘飞机 by airplane。",
+      "wrong": "by an airplane",
+      "right": "by airplane"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "airplane",
+        "飞机",
+        "by airplane"
+      ],
+      [
+        "plane",
+        "飞机",
+        "by plane"
+      ],
+      [
+        "airport",
+        "机场",
+        "at the airport"
+      ],
+      [
+        "flight",
+        "航班",
+        "a flight"
+      ],
+      [
+        "helicopter",
+        "直升机",
+        "a helicopter"
+      ]
+    ],
+    "chant": "飞机 airplane，飞机 plane，机场 airport，航班 flight，直升机 helicopter。"
+  },
+  "fills": [
+    {
+      "sentence": "We traveled to Beijing by ___.",
+      "answer": "airplane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ took off on time.",
+      "answer": "airplane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ is landing.",
+      "answer": "airplane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "He is afraid of ___.",
+      "answer": "airplanes",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "It is an ___.",
+      "answer": "airplane",
+      "hint": "飞机"
+    }
+  ],
+  "review": [
+    "复述客机起飞的画面",
+    "记 air 空中 + plane",
+    "an airplane",
+    "by airplane 不加冠词"
+  ],
+  "writeSample": "We traveled to Beijing by {{w}}."
+}

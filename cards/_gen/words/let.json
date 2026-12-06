@@ -1,0 +1,204 @@
+{
+  "word": "let",
+  "ipaUK": "let",
+  "ipaUS": "let",
+  "pos": "v.",
+  "gloss": "让 · 允许 · 使",
+  "skin": {
+    "name": "开门放行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "let（让）",
+    "origin": "允许",
+    "sense": "画面里女士打开门让孩子出去"
+  },
+  "scene": {
+    "main": "一位女士打开门，让孩子从门里走出去，表示允许和放行",
+    "sub": "允许",
+    "template": "let",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "let",
+      "p": "/let/",
+      "m": "让"
+    },
+    {
+      "pos": "v.",
+      "w": "allow",
+      "p": "/əˈlaʊ/",
+      "m": "允许"
+    },
+    {
+      "pos": "v.",
+      "w": "permit",
+      "p": "/pəˈmɪt/",
+      "m": "准许"
+    },
+    {
+      "pos": "n.",
+      "w": "let",
+      "p": "/let/",
+      "m": "出租"
+    },
+    {
+      "pos": "v.",
+      "w": "lets",
+      "p": "/lets/",
+      "m": "让(三单)"
+    },
+    {
+      "pos": "v.",
+      "w": "letting",
+      "p": "/ˈletɪŋ/",
+      "m": "让(分词)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "let sb do",
+      "meaning": "让某人做"
+    },
+    {
+      "pattern": "let go",
+      "meaning": "放手"
+    },
+    {
+      "pattern": "let in",
+      "meaning": "让…进来"
+    },
+    {
+      "pattern": "let out",
+      "meaning": "放出"
+    },
+    {
+      "pattern": "let off",
+      "meaning": "放过"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} me help you with that?",
+      "cn": "能让我帮你做那件事吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My parents {{w}} me choose.",
+      "cn": "我父母让我自己选。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} him in.",
+      "cn": "请让他进来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} the dog out.",
+      "cn": "他把狗放出去了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "let 后接动词原形",
+      "text": "让某人做用 let sb do。",
+      "wrong": "let him to go",
+      "right": "let him go"
+    },
+    {
+      "tip": "三态同形 let",
+      "text": "let 三态同形。",
+      "wrong": "letted",
+      "right": "let"
+    },
+    {
+      "tip": "现在分词双写 t",
+      "text": "letting。",
+      "wrong": "leting",
+      "right": "letting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "let",
+        "让",
+        "let sb do"
+      ],
+      [
+        "allow",
+        "允许",
+        "allow sb to do"
+      ],
+      [
+        "permit",
+        "准许",
+        "permit sb to do"
+      ],
+      [
+        "enable",
+        "使能够",
+        "enable sb to do"
+      ],
+      [
+        "have",
+        "使",
+        "have sb do"
+      ]
+    ],
+    "chant": "让 let，允许 allow，准许 permit，使能够 enable，使 have。"
+  },
+  "fills": [
+    {
+      "sentence": "___ me help you with that.",
+      "answer": "Let",
+      "hint": "让"
+    },
+    {
+      "sentence": "My parents ___ me choose.",
+      "answer": "let",
+      "hint": "让"
+    },
+    {
+      "sentence": "Please ___ him in.",
+      "answer": "let",
+      "hint": "让"
+    },
+    {
+      "sentence": "He ___ the dog out.",
+      "answer": "let",
+      "hint": "放出"
+    },
+    {
+      "sentence": "It is ___ting go of fear.",
+      "answer": "letting",
+      "hint": "放开"
+    }
+  ],
+  "review": [
+    "复述女士开门让孩子出去的画面",
+    "let sb do 接原形",
+    "三态同形",
+    "区分 let / allow"
+  ],
+  "writeSample": "Let me help you with that."
+}

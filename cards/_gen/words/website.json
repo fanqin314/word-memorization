@@ -1,0 +1,204 @@
+{
+  "word": "website",
+  "ipaUK": "ˈwebsaɪt",
+  "ipaUS": "ˈwebsaɪt",
+  "pos": "n.",
+  "gloss": "网站",
+  "skin": {
+    "name": "浏览网站",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "web（网）+ site（地点）",
+    "origin": "网上的地点",
+    "sense": "画面里人在电脑上浏览网页"
+  },
+  "scene": {
+    "main": "一人坐在电脑前看着浏览器里的图片网页，用鼠标浏览网站内容",
+    "sub": "网上的地点",
+    "template": "website",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "website",
+      "p": "/ˈwebsaɪt/",
+      "m": "网站"
+    },
+    {
+      "pos": "n.",
+      "w": "web",
+      "p": "/web/",
+      "m": "网"
+    },
+    {
+      "pos": "n.",
+      "w": "site",
+      "p": "/saɪt/",
+      "m": "地点"
+    },
+    {
+      "pos": "n.",
+      "w": "internet",
+      "p": "/ˈɪntənet/",
+      "m": "互联网"
+    },
+    {
+      "pos": "n.",
+      "w": "page",
+      "p": "/peɪdʒ/",
+      "m": "网页"
+    },
+    {
+      "pos": "n.",
+      "w": "blog",
+      "p": "/blɒɡ/",
+      "m": "博客"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a website",
+      "meaning": "一个网站"
+    },
+    {
+      "pattern": "visit a website",
+      "meaning": "访问网站"
+    },
+    {
+      "pattern": "official website",
+      "meaning": "官方网站"
+    },
+    {
+      "pattern": "website address",
+      "meaning": "网址"
+    },
+    {
+      "pattern": "design a website",
+      "meaning": "设计网站"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I found the information on a {{w}}.",
+      "cn": "我在一个网站上找到了信息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is easy to use.",
+      "cn": "这个网站很好用。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Visit our {{w}} for details.",
+      "cn": "访问我们的网站了解详情。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She designed a {{w}}.",
+      "cn": "她设计了一个网站。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 website",
+      "text": "web + site 合成。",
+      "wrong": "web site",
+      "right": "website"
+    },
+    {
+      "tip": "访问网站用 visit",
+      "text": "访问网站 visit a website。",
+      "wrong": "go to a website",
+      "right": "visit a website"
+    },
+    {
+      "tip": "on the website 用 on",
+      "text": "在网站上用 on。",
+      "wrong": "in the website",
+      "right": "on the website"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "website",
+        "网站",
+        "visit a website"
+      ],
+      [
+        "webpage",
+        "网页",
+        "a webpage"
+      ],
+      [
+        "site",
+        "站点",
+        "a site"
+      ],
+      [
+        "blog",
+        "博客",
+        "a blog"
+      ],
+      [
+        "internet",
+        "互联网",
+        "on the internet"
+      ]
+    ],
+    "chant": "网站 website，网页 webpage，站点 site，博客 blog，互联网 internet。"
+  },
+  "fills": [
+    {
+      "sentence": "I found the information on a ___.",
+      "answer": "website",
+      "hint": "网站"
+    },
+    {
+      "sentence": "The ___ is easy to use.",
+      "answer": "website",
+      "hint": "网站"
+    },
+    {
+      "sentence": "Visit our ___ for details.",
+      "answer": "website",
+      "hint": "网站"
+    },
+    {
+      "sentence": "She designed a ___.",
+      "answer": "website",
+      "hint": "网站"
+    },
+    {
+      "sentence": "It is on the ___.",
+      "answer": "website",
+      "hint": "网站"
+    }
+  ],
+  "review": [
+    "复述电脑前浏览网页的画面",
+    "记 web 网 + site 地点",
+    "visit a website",
+    "on the website"
+  ],
+  "writeSample": "I found the information on a {{w}}."
+}

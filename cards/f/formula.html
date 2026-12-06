@@ -3,450 +3,233 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>formula · 公式 · 配方 · 方案</title>
+<title>formula · 公式 · 配方</title>
 
 <link rel="stylesheet" href="../../card-base.css">
 
 <style>
 /* ==========================================================================
-   formula 专属样式：黑板粉笔版
-   深墨绿黑板 + 粉笔黄/薄荷绿/珊瑚粉；正文回到草稿纸质感。
+   formula —— 由 _gen/build.js 生成（theme: skin:演算公式）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
    ========================================================================== */
 
-:root{
-  --paper:#F4EEE0;
-  --paper-2:#E6DCC6;
-  --board:#243329;          /* 黑板绿 */
-  --chalk:#F2EFE2;          /* 粉笔白 */
-  --chalk-dim:#C4D2C7;
-  --cb-accent:#D9B45A;      /* 粉笔黄：公式、强调 */
-  --cb-accent-soft:#F0E6C9;
-  --cb-2:#7FA893;           /* 粉笔薄荷 */
-  --cb-2-soft:#DDE8E1;
-  --cb-3:#CE8A78;           /* 粉笔珊瑚：批注 */
-  --cb-3-soft:#F2DFD9;
-  --ink:#20241F;
-  --deep:#2B3A30;
-  --cb-deep:#2B3A30;
-
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:22px;
-  --radius-md:16px;
-}
-
-/* 纸面细点：和 comply 的网格、formulate 的横线都不一样 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:radial-gradient(rgba(32,36,31,.055) 1px,transparent 1.2px);
-  background-size:6px 6px;
-}
-
-/* ---------- hero：一块黑板 ---------- */
 .hero{
-  position:relative;
-  padding:72px 40px 52px;
-  text-align:center;
-  color:var(--chalk);
-  border-bottom:10px solid #6B4A33;   /* 黑板底槽的木条 */
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 18% 10%, rgba(255,255,255,.07), transparent 55%),
-    radial-gradient(ellipse at 84% 82%, rgba(255,255,255,.05), transparent 60%),
-    linear-gradient(168deg,#2C3E33 0%,#223128 55%,#1B2620 100%);
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-/* 粉笔灰 */
-.hero::before{
-  content:"";
-  position:absolute;inset:0;
-  background-image:radial-gradient(rgba(242,239,226,.09) 1.5px,transparent 1.7px);
-  background-size:26px 22px;
-  opacity:.75;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* 右下角擦不干净的公式残影 */
-.hero::after{
-  content:"F = ma";
-  position:absolute;right:-1%;bottom:-16%;
-  font-family:Georgia,serif;font-style:italic;
-  font-size:20vw;letter-spacing:.03em;
-  color:rgba(242,239,226,.055);
-  pointer-events:none;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.hero-inner{position:relative;z-index:2;max-width:900px;margin:0 auto;}
-
-.hero-kicker{
-  font-family:Consolas,monospace;
-  font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;
-  color:var(--cb-accent);
-  opacity:0;animation:fadeIn .7s ease-out .1s forwards;
-}
-
 .word-anim{
-  display:inline-block;margin-top:14px;padding-bottom:8px;
-  border-bottom:5px dashed rgba(242,239,226,.38);
-  font-family:Georgia,"Songti SC","Noto Serif SC",serif;
-  font-size:118px;font-weight:700;line-height:1;letter-spacing:-.02em;
-  color:var(--chalk);
-  text-shadow:0 0 2px rgba(242,239,226,.55),0 0 26px rgba(242,239,226,.16);
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  transform:translateY(10px) rotate(-2deg);
-  filter:blur(7px);
-  animation:chalkIn .8s ease-out forwards;
-  transition:transform .25s ease,color .25s ease;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-.word-anim .l1{animation-delay:.10s;}
-.word-anim .l2{animation-delay:.18s;}
-.word-anim .l3{animation-delay:.26s;}
-.word-anim .l4{animation-delay:.34s;}
-.word-anim .l5{animation-delay:.44s;color:var(--cb-2);}
-.word-anim .l6{animation-delay:.54s;color:var(--cb-accent);}
-.word-anim .l7{animation-delay:.64s;color:var(--cb-accent);}
-@keyframes chalkIn{to{opacity:1;transform:none;filter:blur(0);}}
-.word-anim .letter:hover{transform:translateY(-6px);color:var(--cb-accent);}
-
-.word-cn{
-  margin-top:16px;
-  font-size:13px;font-weight:700;letter-spacing:.32em;
-  color:var(--chalk-dim);
-  opacity:0;animation:fadeIn .8s ease-out .9s forwards;
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-
-.hero-foot{
-  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
-  gap:10px 14px;
-  margin-top:26px;padding-top:18px;
-  border-top:1px dashed rgba(242,239,226,.24);
-  opacity:0;animation:fadeIn .8s ease-out 1.05s forwards;
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
 }
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
 
-.speak-btn{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:44px;height:44px;flex:none;
-  background:var(--cb-accent);border:2px solid var(--ink);
-  border-radius:50%;cursor:pointer;font-size:18px;
-  box-shadow:0 0 0 3px rgba(242,239,226,.18);
-  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:0 0 0 4px rgba(242,239,226,.28);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.13) rotate(-6deg);}}
-
 .ipa-anim{
-  font-family:Consolas,monospace;
-  font-size:12.5px;font-weight:700;letter-spacing:.03em;
-  color:var(--chalk);
-  padding:5px 10px;
-  border:1px dashed rgba(242,239,226,.5);
-  cursor:pointer;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
 }
 .pos-anim{
-  display:inline-block;
-  padding:3px 10px;
-  font-family:Consolas,monospace;
-  font-size:12px;font-weight:900;letter-spacing:.1em;
-  color:var(--ink);background:var(--cb-accent);
-  transform:rotate(-2deg);
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
 }
 .spell-hint{
-  display:inline-block;
-  padding-left:10px;
-  border-left:3px solid var(--cb-3);
-  font-family:Consolas,monospace;
-  font-size:11px;letter-spacing:.1em;
-  color:rgba(242,239,226,.74);
-  text-align:left;
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
-@keyframes fadeIn{to{opacity:1;}}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
 
-/* ---------- 区块标题：黑板小牌子 + 粉笔编号 ---------- */
-.section .section-title{
-  background:var(--board)!important;
-  color:var(--chalk)!important;
-  border-radius:6px!important;
-  box-shadow:4px 4px 0 rgba(32,36,31,.28)!important;
-  transform:rotate(-.5deg)!important;
-  padding:7px 18px 7px 10px!important;
-  font-size:19px!important;
-}
-.section .section-title .num{
-  background:var(--cb-accent)!important;
-  color:var(--ink)!important;
-  width:26px!important;height:26px!important;
-  font-family:Consolas,monospace;
-  font-size:12.5px!important;
-  transform:rotate(-3deg);
-}
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
 
-/* ---------- 词根区 ---------- */
-.root-line{background:var(--cb-accent-soft)!important;border-radius:4px!important;}
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
 
-/* ---------- 意象卡：打孔草稿纸 ---------- */
-.image-card{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) 330px!important;
-  gap:26px!important;
-  align-items:center!important;
-  padding:26px 24px 26px 36px!important;
-  background:#FBF7EA!important;
-  color:var(--ink)!important;
-  border:3px solid var(--ink)!important;
-  border-radius:3px!important;
-  box-shadow:var(--shadow-hard);
-  transform:none!important;
-  overflow:hidden;
-}
-/* 左侧页边红线 + 打孔 */
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
 .image-card::before{
-  content:"";
-  position:absolute;left:15px;top:0;bottom:0;width:2px;
-  background:rgba(206,138,120,.75);
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";
-  position:absolute;left:3px;top:18px;bottom:18px;width:9px;
-  background-image:radial-gradient(circle,#D8CCB2 3.6px,transparent 4.1px);
-  background-size:9px 46px;
-  background-repeat:repeat-y;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-text{position:relative;z-index:1;}
-.ic-label{
-  display:inline-block;
-  font-family:Consolas,monospace;
-  font-size:10px;font-weight:900;letter-spacing:.24em;text-transform:uppercase;
-  color:var(--ink);
-  background:var(--cb-accent);
-  padding:3px 9px;
-  margin-bottom:12px;
-}
-.ic-main{font-size:19px;line-height:1.75;margin:0;}
-.ic-main .hl{
-  background:linear-gradient(180deg,transparent 58%,rgba(217,180,90,.62) 58%)!important;
-  color:var(--ink)!important;
-  padding:0!important;
-  font-weight:900;
-}
-.ic-sub{margin-top:10px;font-size:13.5px;line-height:1.9;color:rgba(32,36,31,.72);}
-.ic-svg{
-  width:100%!important;height:auto!important;
-  background:none!important;
-  padding:0;margin:0;
-}
-.ic-svg svg{display:block;width:100%;height:auto!important;max-width:330px;margin:0 auto;}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 公式拼装动画 */
-.fq-box{fill:none;stroke:var(--ink);stroke-width:3;}
-.fq-lab{
-  font-family:Consolas,monospace;font-size:25px;font-weight:700;fill:var(--ink);
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-.fq-ing{
-  transform-box:fill-box;transform-origin:center;
-  animation:fqStamp .9s cubic-bezier(.2,.9,.2,1) both;
-}
-.fq-i2{animation-delay:.45s;}
-.fq-i3{animation-delay:.9s;}
-@keyframes fqStamp{
-  from{opacity:0;transform:scale(.8);}
-  to{opacity:1;transform:scale(1);}
-}
-.fq-plus{
-  font-family:Georgia,serif;font-size:30px;
-  fill:var(--cb-3);
-  animation:fqIn .8s ease-out 1.35s both;
-}
-@keyframes fqIn{from{opacity:0;}to{opacity:1;}}
-.fq-arrow{
-  fill:none;stroke:var(--cb-3);stroke-width:2.4;
-  stroke-dasharray:7 8;stroke-linecap:round;
-  animation:fqFlow 1.1s linear infinite;
-}
-@keyframes fqFlow{to{stroke-dashoffset:-30;}}
-.fq-outbox{
-  fill:rgba(217,180,90,.2);
-  stroke:var(--ink);stroke-width:3.4;
-  animation:fqGlow 5s ease-in-out infinite;
-}
-@keyframes fqGlow{
-  0%,40%{fill:rgba(217,180,90,.05);}
-  60%,92%{fill:rgba(217,180,90,.26);}
-  100%{fill:rgba(217,180,90,.05);}
-}
-.fq-outlab{
-  font-family:Georgia,serif;font-size:30px;font-weight:700;
-  fill:var(--ink);font-style:italic;
-}
-.fq-note{
-  font-family:Consolas,monospace;
-  font-size:10px;letter-spacing:.16em;
-  fill:rgba(32,36,31,.55);
-}
-.fq-dust{
-  fill:var(--cb-accent);
-  transform-box:fill-box;transform-origin:center;
-  animation:fqDust 5s ease-out infinite;
-}
-.fq-dust.d2{animation-delay:.22s;}
-.fq-dust.d3{animation-delay:.44s;}
-@keyframes fqDust{
-  0%,52%{opacity:0;transform:translateY(0) scale(.4);}
-  60%{opacity:1;transform:translateY(-7px) scale(1);}
-  84%,100%{opacity:0;transform:translateY(-16px) scale(.5);}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-/* ---------- 核心搭配：粉笔编号 + 记号笔划重点 ---------- */
-.collocations{
-  counter-reset:collo;
-  display:flex!important;
-  flex-direction:column;
-  gap:0!important;
-  border-top:2px dashed rgba(32,36,31,.45);
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-.collo{
-  counter-increment:collo;
-  display:grid!important;
-  grid-template-columns:40px 1fr;
-  gap:2px 14px;
-  padding:15px 2px!important;
-  background:transparent!important;
-  border:0!important;
-  border-bottom:2px dashed rgba(32,36,31,.22)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  overflow:visible!important;
-}
-.collo::before{
-  content:counter(collo);
-  position:static!important;
-  left:auto!important;top:auto!important;bottom:auto!important;
-  width:26px!important;height:26px!important;
-  display:grid;place-content:center;
-  border-radius:50%;
-  background:var(--cb-accent)!important;
-  color:var(--ink)!important;
-  font-family:Consolas,monospace;
-  font-size:12px;font-weight:900;line-height:1;
-  grid-column:1;grid-row:1 / span 2;
-  align-self:start;
-}
-.collo .pattern{
-  grid-column:2;grid-row:1;
-  font-family:Consolas,monospace;
-  font-size:16.5px;font-weight:800;letter-spacing:.01em;
-  color:var(--ink)!important;
-  background-color:transparent!important;
-  background-image:linear-gradient(180deg,transparent 62%,rgba(217,180,90,.5) 62%)!important;
-  padding:0 2px!important;
-  margin:0!important;
-  border-radius:0!important;
-  white-space:normal!important;
-  justify-self:start;
-}
-.collo .meaning{
-  grid-column:2;grid-row:2;
-  margin-top:3px;
-  font-size:13px;color:rgba(32,36,31,.66);
-}
-
-/* ---------- 真题例句：批注式引用 ---------- */
-.real-exs{gap:0!important;}
-.real-ex{
-  background:transparent!important;
-  border:0!important;
-  border-left:5px solid var(--cb-3)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  padding:4px 0 16px 18px!important;
-}
-.real-ex + .real-ex{
-  border-top:2px dashed rgba(32,36,31,.18)!important;
-  padding-top:18px!important;
-}
-.real-ex .src{
-  font-family:Consolas,monospace;
-  font-size:10.5px;font-weight:700;letter-spacing:.12em;
-  color:var(--cb-3);
-  margin-bottom:6px;
-}
-.real-ex .en{
-  font-family:Georgia,"Songti SC",serif;
-  font-size:17px;line-height:1.8;
-}
-.real-ex .en .hl{
-  font-style:normal;
-  background:linear-gradient(180deg,transparent 60%,rgba(217,180,90,.55) 60%);
-  color:var(--ink);
-  font-weight:900;
-}
-.real-ex .cn{font-size:13.5px;color:rgba(32,36,31,.64);margin-top:4px;}
-
-/* ---------- 易错提醒 ---------- */
-.pitfall{
-  background:var(--cb-3-soft)!important;
-  border-radius:4px!important;
-  transform:none!important;
-}
-.pitfall::before{background-image:radial-gradient(circle,var(--cb-3) 3px,transparent 3.5px)!important;}
-.pitfall-item{
-  background:#FBF7EA!important;
-  border-left-color:var(--cb-3)!important;
-  border-radius:0 6px 6px 0!important;
-}
-.pitfall-item .tip{background:var(--cb-3)!important;border-radius:3px!important;}
-.pitfall-item .right{background:var(--cb-accent-soft)!important;border-radius:3px!important;}
-
-/* ---------- 辨析表 ---------- */
-.compare-table .highlight td{background:var(--cb-2-soft)!important;}
-.compare-table .highlight td:first-child{
-  background:var(--cb-accent)!important;
-  color:var(--ink)!important;
-}
-.compare-table .highlight td:first-child::after{content:"★";color:var(--ink)!important;}
-
-/* ---------- 首字母填空：草稿便签 ---------- */
-.self-test .hint{background:var(--cb-accent-soft)!important;border-radius:4px!important;}
-.fill-item{
-  background:#FBF7EA!important;
-  border-radius:4px!important;
-  box-shadow:3px 3px 0 rgba(32,36,31,.72)!important;
-}
-.fill-item:nth-child(even){transform:rotate(.25deg);}
-
-/* ---------- 造句区 ---------- */
-.write-practice{
-  background:var(--cb-2-soft)!important;
-  border-radius:4px!important;
-  transform:none!important;
-}
-.write-practice textarea{background:#FBF7EA!important;border-radius:6px!important;}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
 
 @media (max-width:640px){
-  .hero{padding:44px 18px 36px;}
-  .word-anim{font-size:50px;padding-bottom:6px;border-bottom-width:4px;}
-  .hero::after{font-size:34vw;}
-  .hero-foot{gap:8px 10px;margin-top:20px;padding-top:14px;}
-  .ipa-anim{font-size:11px;}
-  .section .section-title{font-size:16px!important;}
-  .image-card{
-    grid-template-columns:1fr!important;
-    gap:18px!important;
-    padding:20px 16px 22px 30px!important;
-  }
-  .ic-main{font-size:16px;}
-  .ic-sub{font-size:13px;}
-  .collo .pattern{font-size:15px;}
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){
-  .hero{padding:92px 64px 62px;}
-  .word-anim{font-size:138px;}
+
+/* 皮肤：演算公式 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:88px;
+  --word-size-sm:42px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kforPop .78s cubic-bezier(.34,1.5,.46,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#A8793C;}
+.word-anim .l2{animation-delay:0.11s;color:#7A4A5A;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#A8793C;}
+.word-anim .l5{animation-delay:0.32s;color:#7A4A5A;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#A8793C;}
+.word-anim .l8{animation-delay:0.53s;color:#7A4A5A;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#A8793C;}
+.word-anim .l11{animation-delay:0.74s;color:#7A4A5A;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#A8793C;}
+.word-anim .l14{animation-delay:0.95s;color:#7A4A5A;}
+@keyframes kforPop{0%{opacity:0;transform:scale(.62);}60%{opacity:1;transform:scale(1.09);}100%{opacity:1;transform:scale(1);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
 
@@ -457,18 +240,23 @@ body::before{
 <article class="page">
 
   <section class="hero">
+    <div class="hero-art hero-art--arch" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M118 200V92q0-48 48-48h568q48 0 48 48v108"/>
+        <path class="kit-line dim" d="M138 200V96q0-30 30-30h564q30 0 30 30v104"/>
+        <g class="kit-line"><path d="M118 200h24"/><path d="M758 200h24"/></g>
+      </svg>
+    </div>
     <div class="hero-inner">
-      <div class="hero-kicker">NO.06 &nbsp;/&nbsp; NOUN &nbsp;/&nbsp; FORMULA</div>
-      <div class="word-anim" aria-label="formula">
-        <span class="letter l1">f</span><span class="letter l2">o</span><span class="letter l3">r</span><span class="letter l4">m</span><span class="letter l5">u</span><span class="letter l6">l</span><span class="letter l7">a</span>
-      </div>
-      <div class="word-cn">公式 · 配方 · 方案</div>
-      <div class="hero-foot">
+      <div class="word-row">
+        <span class="word-anim" aria-label="formula"><span class="letter l1">f</span><span class="letter l2">o</span><span class="letter l3">r</span><span class="letter l4">m</span><span class="letter l5">u</span><span class="letter l6">l</span><span class="letter l7">a</span></span>
         <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
-        <span class="ipa-anim" id="ipaBtn">英 /ˈfɔːmjələ/ &nbsp;·&nbsp; 美 /ˈfɔːrmjələ/</span>
-        <span class="pos-anim">n.</span>
-        <span class="spell-hint">form + -ula &nbsp; 公式 · 配方 · 方案</span>
       </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈfɔːmjələ/ &nbsp;·&nbsp; 美 /ˈfɔːmjələ/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">formula &nbsp; 公式 · 配方</div>
     </div>
   </section>
 
@@ -479,17 +267,15 @@ body::before{
       <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">form</span>（拉丁语 forma，形状）&nbsp;→&nbsp; "被定死的小形状" → <b>公式 · 配方 · 方案</b>
+          <span class="stem">form（形状）+ ula（小）</span>（小小的固定形式）&nbsp;→&nbsp; "画面里人在纸上演算数学公式" → <b>公式</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">n. / v.</div><div class="w">form</div><div class="p">/fɔːm/</div><div class="m">形式；表格；形成</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">formal</div><div class="p">/ˈfɔːml/</div><div class="m">正式的；正规的</div></div>
-          <div class="fam-card"><div class="pos">n. / v.</div><div class="w">format</div><div class="p">/ˈfɔːmæt/</div><div class="m">格式；版式；格式化</div></div>
-          <div class="fam-card"><div class="pos">n.</div><div class="w">formation</div><div class="p">/fɔːˈmeɪʃn/</div><div class="m">形成；构成；编队</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">formulate</div><div class="p">/ˈfɔːmjuleɪt/</div><div class="m">制定；构想；阐述</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">formulaic</div><div class="p">/ˌfɔːmjuˈleɪɪk/</div><div class="m">公式化的；程式化的</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">inform</div><div class="p">/ɪnˈfɔːm/</div><div class="m">通知；告知；影响</div></div>
-          <div class="fam-card"><div class="pos">v. / n.</div><div class="w">reform</div><div class="p">/rɪˈfɔːm/</div><div class="m">改革；改造；革新</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">formula</div><div class="p">/ˈfɔːmjələ/</div><div class="m">公式</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">formulate</div><div class="p">/ˈfɔːmjuleɪt/</div><div class="m">制定</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">format</div><div class="p">/ˈfɔːmæt/</div><div class="m">格式</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">form</div><div class="p">/fɔːm/</div><div class="m">形式</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">formal</div><div class="p">/ˈfɔːml/</div><div class="m">正式的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">formulaic</div><div class="p">/ˌfɔːmjuˈleɪɪk/</div><div class="m">程式化的</div></div>
         </div>
       </div>
     </section>
@@ -500,12 +286,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">formula</span> = 她把方块按行摆好，用尺子比齐，一行几块、摆几行，算式就出来了。</p>
-          <p class="ic-sub">form（形式）+ -ula（小）→ 一个固定的小格式：公式、配方、方案。</p>
+          <p class="ic-main"><span class="hl">formula</span> = 一人坐在桌前专注地在纸上写下一格格数学公式进行演算。</p>
+          <p class="ic-sub">小小的固定形式</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/formula.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/formula.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
@@ -514,12 +300,11 @@ body::before{
     <section class="section reveal">
       <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">formula for success</div><div class="meaning">成功之道；成功的公式</div></div>
-        <div class="collo"><div class="pattern">chemical formula</div><div class="meaning">化学式</div></div>
         <div class="collo"><div class="pattern">mathematical formula</div><div class="meaning">数学公式</div></div>
-        <div class="collo"><div class="pattern">a formula for …</div><div class="meaning">……的公式 / 办法（后接名词或动名词）</div></div>
-        <div class="collo"><div class="pattern">formula milk</div><div class="meaning">配方奶粉</div></div>
-        <div class="collo"><div class="pattern">secret formula</div><div class="meaning">秘方（如可口可乐的配方）</div></div>
+        <div class="collo"><div class="pattern">a formula for</div><div class="meaning">…的配方</div></div>
+        <div class="collo"><div class="pattern">secret formula</div><div class="meaning">秘方</div></div>
+        <div class="collo"><div class="pattern">chemical formula</div><div class="meaning">化学式</div></div>
+        <div class="collo"><div class="pattern">apply a formula</div><div class="meaning">套用公式</div></div>
       </div>
     </section>
 
@@ -528,24 +313,24 @@ body::before{
       <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2021 考研英语 · 阅读改编</div>
-          <p class="en">There is no simple <em class="hl">formula</em> for success in language learning.</p>
-          <p class="cn">语言学习没有一条简单的成功公式。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Use this <em class="hl">formula</em> to solve the equation.</p>
+          <p class="cn">用这个公式解方程。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2019 六级 · 翻译改编</div>
-          <p class="en">The chemical <em class="hl">formula</em> for water is H₂O.</p>
-          <p class="cn">水的化学式是 H₂O。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">There is no <em class="hl">formula</em> for success.</p>
+          <p class="cn">成功没有固定公式。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 专四 · 完形改编</div>
-          <p class="en">Infant <em class="hl">formula</em> is designed to be as close to breast milk as possible.</p>
-          <p class="cn">婴儿配方奶粉被设计得尽可能接近母乳。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The <em class="hl">formula</em> was written on the board.</p>
+          <p class="cn">公式写在黑板上。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2018 考研英语 · 写作改编</div>
-          <p class="en">Relying on a rigid <em class="hl">formula</em> can stifle original thinking.</p>
-          <p class="cn">依赖死板的套路会扼杀原创思维。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">He discovered a new <em class="hl">formula</em>.</p>
+          <p class="cn">他发现了一个新公式。</p>
         </div>
       </div>
     </section>
@@ -555,19 +340,19 @@ body::before{
       <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">复数</span>
-          formula 有两个复数：formulas（通用）/ formulae（学术）。没有 formulaes 这种拼法。<br>
-          <span class="wrong">formulaes</span> → <span class="right">formulas / formulae</span>
+          <span class="tip">复数是 formulas 或 formulae</span>
+          公式复数两种写法。<br>
+          <span class="wrong">formulas</span> → <span class="right">formulae / formulas</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">介词</span>
-          表"方法 / 秘诀"用 formula for；表"某物的构成式"用 the formula of。<br>
-          <span class="wrong">the formula of success</span> → <span class="right">the formula for success</span>
+          <span class="tip">后接 for 表"…的公式"</span>
+          …的配方用 a formula for。<br>
+          <span class="wrong">a formula of success</span> → <span class="right">a formula for success</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">词性</span>
-          形容词"公式化的"是 formulaic，不是 formula 直接加 -ic 之外的拼法。<br>
-          <span class="wrong">a formula answer</span> → <span class="right">a formulaic answer</span>
+          <span class="tip">区分 formula / format</span>
+          formula 公式；format 格式。<br>
+          <span class="wrong">a math format</span> → <span class="right">a math formula</span>
         </div>
       </div>
     </section>
@@ -577,16 +362,14 @@ body::before{
       <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>formula</td><td>固定的式子或配方，照做就能复现结果</td><td class="chant">一套就能反复用</td>
-          </tr>
-          <tr><td>form</td><td>形式、表格，只讲外形长什么样</td><td class="chant">form 只是壳</td></tr>
-          <tr><td>format</td><td>版式、格式，讲内容怎么排布</td><td class="chant">format 管排版</td></tr>
-          <tr><td>formulation</td><td>制定、表述的行为，或表述出来的结果</td><td class="chant">formulation 是动作</td></tr>
-          <tr><td>recipe</td><td>食谱，也可指诀窍，偏生活化、口语化</td><td class="chant">recipe 进厨房</td></tr>
-          <tr><td>equation</td><td>方程式，等号两边必须相等</td><td class="chant">equation 必带等号</td></tr>
+          <tr class="highlight"><td>formula</td><td>公式</td><td class="chant">math formula</td></tr>
+          <tr><td>equation</td><td>方程</td><td class="chant">solve an equation</td></tr>
+          <tr><td>recipe</td><td>食谱</td><td class="chant">a recipe for</td></tr>
+          <tr><td>method</td><td>方法</td><td class="chant">a method for</td></tr>
+          <tr><td>rule</td><td>规则</td><td class="chant">a rule for</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：公式 formula，方程 equation，食谱 recipe，方法 method，规则 rule。</p>
     </section>
 
     <!-- 7 首字母填空 -->
@@ -595,24 +378,24 @@ body::before{
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The chemical <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> for water is H₂O.</p>
-          <p class="fill-hint">提示：<b>chemical formula</b>，化学式。</p>
+          <p class="fill-sentence">Use this <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> to solve the equation.</p>
+          <p class="fill-hint">提示：<b>公式</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">There is no magic <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> for learning a language.</p>
-          <p class="fill-hint">提示：<b>a formula for…</b>，……的公式 / 方法。</p>
+          <p class="fill-sentence">There is no <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> for success.</p>
+          <p class="fill-hint">提示：<b>公式</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The company guards its secret <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> closely.</p>
-          <p class="fill-hint">提示：<b>secret formula</b>，秘方。</p>
+          <p class="fill-sentence">The <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> was written on the board.</p>
+          <p class="fill-hint">提示：<b>公式</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Many babies are fed on <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span> milk when breast milk is not enough.</p>
-          <p class="fill-hint">提示：<b>formula milk</b>，配方奶粉。</p>
+          <p class="fill-sentence">He discovered a new <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span>.</p>
+          <p class="fill-hint">提示：<b>公式</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The essay feels <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormulaic</span> and lacks any fresh idea.</p>
-          <p class="fill-hint">提示：⚠️ 陷阱：这里要形容词 <b>formulaic</b>（公式化的），不是 formula。</p>
+          <p class="fill-sentence">What is the secret <span class="first-letter">f</span><span class="blank" onclick="this.classList.toggle('revealed')">ormula</span>?</p>
+          <p class="fill-hint">提示：<b>配方</b></p>
         </div>
       </div>
     </section>
@@ -622,7 +405,7 @@ body::before{
       <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
         <p class="wp-hint">用 <b>formula</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
-        <textarea id="mySentence" placeholder="The formula for a good summary is simple: one main idea, two details, and no new words."></textarea>
+        <textarea id="mySentence" placeholder="Use this {{w}} to solve the equation."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -635,10 +418,10 @@ body::before{
     <section class="section reveal">
       <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>背 6 个搭配</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>默写 5 道填空</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>用它造 3 句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复盘易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述纸上演算公式的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 form 形状 + ula 小</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>a formula for</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复数 formulae</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

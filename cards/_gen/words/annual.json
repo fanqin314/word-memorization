@@ -1,0 +1,204 @@
+{
+  "word": "annual",
+  "ipaUK": "ˈænjuəl",
+  "ipaUS": "ˈænjuəl",
+  "pos": "adj.",
+  "gloss": "每年的 · 年度的",
+  "skin": {
+    "name": "四季轮回",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ann（年）+ al（形容词后缀）",
+    "origin": "一年的",
+    "sense": "画面里大树经历一年四季的循环"
+  },
+  "scene": {
+    "main": "一棵大树被四季环绕，春花夏果秋叶冬雪形成完整的一年循环",
+    "sub": "一年的",
+    "template": "annual",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "annual",
+      "p": "/ˈænjuəl/",
+      "m": "每年的"
+    },
+    {
+      "pos": "adv.",
+      "w": "annually",
+      "p": "/ˈænjuəli/",
+      "m": "每年地"
+    },
+    {
+      "pos": "n.",
+      "w": "anniversary",
+      "p": "/ˌænɪˈvɜːsəri/",
+      "m": "周年纪念"
+    },
+    {
+      "pos": "n.",
+      "w": "year",
+      "p": "/jɪə/",
+      "m": "年"
+    },
+    {
+      "pos": "adj.",
+      "w": "yearly",
+      "p": "/ˈjɪəli/",
+      "m": "每年的"
+    },
+    {
+      "pos": "n.",
+      "w": "annuals",
+      "p": "/ˈænjuəlz/",
+      "m": "年鉴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "annual meeting",
+      "meaning": "年度会议"
+    },
+    {
+      "pattern": "annual report",
+      "meaning": "年度报告"
+    },
+    {
+      "pattern": "annual income",
+      "meaning": "年收入"
+    },
+    {
+      "pattern": "annual leave",
+      "meaning": "年假"
+    },
+    {
+      "pattern": "annual fee",
+      "meaning": "年费"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company publishes an {{w}} report every spring.",
+      "cn": "公司每年春天发布年度报告。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our {{w}} meeting is in June.",
+      "cn": "我们的年度会议在六月。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} fee is due now.",
+      "cn": "年费现在该交了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Annual rainfall has increased.",
+      "cn": "年降水量增加了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "annual 本身含\"每\"",
+      "text": "已经表示每年，不用 every annual。",
+      "wrong": "every annual report",
+      "right": "an annual report"
+    },
+    {
+      "tip": "annual 与 yearly 近义",
+      "text": "yearly 可作形容词或副词。",
+      "wrong": "annually meeting",
+      "right": "annual meeting"
+    },
+    {
+      "tip": "副词是 annually",
+      "text": "修饰动词用 annually。",
+      "wrong": "The report comes annual.",
+      "right": "The report comes annually."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "annual",
+        "每年的",
+        "an annual report"
+      ],
+      [
+        "yearly",
+        "每年的",
+        "a yearly visit"
+      ],
+      [
+        "anniversary",
+        "周年纪念",
+        "a tenth anniversary"
+      ],
+      [
+        "monthly",
+        "每月的",
+        "a monthly magazine"
+      ],
+      [
+        "weekly",
+        "每周的",
+        "a weekly paper"
+      ]
+    ],
+    "chant": "每年 annual，逐年 yearly，周年 anniversary，每月 monthly，每周 weekly。"
+  },
+  "fills": [
+    {
+      "sentence": "The company publishes an ___ report every spring.",
+      "answer": "annual",
+      "hint": "每年的"
+    },
+    {
+      "sentence": "Our ___ meeting is in June.",
+      "answer": "annual",
+      "hint": "年度的"
+    },
+    {
+      "sentence": "The ___ fee is due now.",
+      "answer": "annual",
+      "hint": "年度的"
+    },
+    {
+      "sentence": "___ rainfall has increased.",
+      "answer": "Annual",
+      "hint": "每年的"
+    },
+    {
+      "sentence": "It is an ___ event.",
+      "answer": "annual",
+      "hint": "年度的"
+    }
+  ],
+  "review": [
+    "复述大树四季轮回的画面",
+    "记 ann 年 + al",
+    "annual 已含\"每\"",
+    "副词是 annually"
+  ],
+  "writeSample": "The company publishes an {{w}} report every spring."
+}

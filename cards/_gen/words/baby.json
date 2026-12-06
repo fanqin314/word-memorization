@@ -1,0 +1,204 @@
+{
+  "word": "baby",
+  "ipaUK": "ˈbeɪbi",
+  "ipaUS": "ˈbeɪbi",
+  "pos": "n.",
+  "gloss": "婴儿 · 幼崽",
+  "skin": {
+    "name": "怀抱婴儿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "baby（婴儿）",
+    "origin": "还不会说话的小孩",
+    "sense": "画面里女士抱着婴儿"
+  },
+  "scene": {
+    "main": "一位女士坐在椅子上把婴儿抱在怀里，低头温柔地端详孩子",
+    "sub": "还不会说话的小孩",
+    "template": "baby",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "baby",
+      "p": "/ˈbeɪbi/",
+      "m": "婴儿"
+    },
+    {
+      "pos": "n.",
+      "w": "infant",
+      "p": "/ˈɪnfənt/",
+      "m": "婴儿"
+    },
+    {
+      "pos": "n.",
+      "w": "toddler",
+      "p": "/ˈtɒdlə/",
+      "m": "学步儿童"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "n.",
+      "w": "newborn",
+      "p": "/ˈnjuːbɔːn/",
+      "m": "新生儿"
+    },
+    {
+      "pos": "n.",
+      "w": "cry",
+      "p": "/kraɪ/",
+      "m": "哭"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a baby",
+      "meaning": "一个婴儿"
+    },
+    {
+      "pattern": "baby boy",
+      "meaning": "男婴"
+    },
+    {
+      "pattern": "baby girl",
+      "meaning": "女婴"
+    },
+    {
+      "pattern": "have a baby",
+      "meaning": "生孩子"
+    },
+    {
+      "pattern": "baby food",
+      "meaning": "婴儿食品"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is sleeping.",
+      "cn": "婴儿在睡觉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She held the {{w}} in her arms.",
+      "cn": "她把婴儿抱在怀里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} started to cry.",
+      "cn": "婴儿哭了起来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They have a new {{w}}.",
+      "cn": "他们有了个新生儿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 babies",
+      "text": "y 结尾变 ies。",
+      "wrong": "babys",
+      "right": "babies"
+    },
+    {
+      "tip": "baby 也可指幼崽",
+      "text": "动物幼崽也用 baby。",
+      "wrong": "a baby cat",
+      "right": "a kitten / a baby cat"
+    },
+    {
+      "tip": "babyish 是形容词",
+      "text": "孩子气的 babyish。",
+      "wrong": "a baby behavior",
+      "right": "babyish behavior"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "baby",
+        "婴儿",
+        "a baby"
+      ],
+      [
+        "infant",
+        "婴儿",
+        "an infant"
+      ],
+      [
+        "toddler",
+        "学步儿童",
+        "a toddler"
+      ],
+      [
+        "child",
+        "孩子",
+        "a child"
+      ],
+      [
+        "newborn",
+        "新生儿",
+        "a newborn"
+      ]
+    ],
+    "chant": "婴儿 baby，婴儿 infant，学步儿童 toddler，孩子 child，新生儿 newborn。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is sleeping.",
+      "answer": "baby",
+      "hint": "婴儿"
+    },
+    {
+      "sentence": "She held the ___ in her arms.",
+      "answer": "baby",
+      "hint": "婴儿"
+    },
+    {
+      "sentence": "The ___ started to cry.",
+      "answer": "baby",
+      "hint": "婴儿"
+    },
+    {
+      "sentence": "They have a new ___.",
+      "answer": "baby",
+      "hint": "婴儿"
+    },
+    {
+      "sentence": "There are two ___.",
+      "answer": "babies",
+      "hint": "婴儿"
+    }
+  ],
+  "review": [
+    "复述女士怀抱婴儿的画面",
+    "复数 babies",
+    "可指幼崽",
+    "babyish 孩子气"
+  ],
+  "writeSample": "The {{w}} is sleeping."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "ongoing",
+  "ipaUK": "ˈɒnɡəʊɪŋ",
+  "ipaUS": "ˈɑːnɡoʊɪŋ",
+  "pos": "adj.",
+  "gloss": "正在进行的 · 持续的",
+  "skin": {
+    "name": "正在进行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "on（进行中）+ going（走）",
+    "origin": "还在进行",
+    "sense": "画面里工地上房屋正在建造中"
+  },
+  "scene": {
+    "main": "建筑工地上房屋才搭起框架，工人还在施工，工程正在进行中",
+    "sub": "还在进行",
+    "template": "ongoing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ongoing",
+      "p": "/ˈɒnɡəʊɪŋ/",
+      "m": "进行中的"
+    },
+    {
+      "pos": "v.",
+      "w": "go on",
+      "p": "/ɡɒn ɒn/",
+      "m": "继续"
+    },
+    {
+      "pos": "adj.",
+      "w": "continuing",
+      "p": "/kənˈtɪnjuːɪŋ/",
+      "m": "持续的"
+    },
+    {
+      "pos": "adj.",
+      "w": "current",
+      "p": "/ˈkʌrənt/",
+      "m": "当前的"
+    },
+    {
+      "pos": "v.",
+      "w": "proceed",
+      "p": "/prəˈsiːd/",
+      "m": "进行"
+    },
+    {
+      "pos": "adj.",
+      "w": "in Progress",
+      "p": "/ɪn ˈprəʊɡres/",
+      "m": "进行中的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ongoing work",
+      "meaning": "正在进行的工作"
+    },
+    {
+      "pattern": "ongoing process",
+      "meaning": "持续过程"
+    },
+    {
+      "pattern": "ongoing research",
+      "meaning": "持续研究"
+    },
+    {
+      "pattern": "ongoing support",
+      "meaning": "持续支持"
+    },
+    {
+      "pattern": "ongoing issue",
+      "meaning": "持续的问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} project will take years.",
+      "cn": "这个进行中的项目要花几年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We provide {{w}} support.",
+      "cn": "我们提供持续的支持。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Research is {{w}}.",
+      "cn": "研究正在进行中。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is an {{w}} problem.",
+      "cn": "这是个持续存在的问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ongoing 是形容词",
+      "text": "进行中的用 ongoing。",
+      "wrong": "an on going project",
+      "right": "an ongoing project"
+    },
+    {
+      "tip": "已含\"正在\"",
+      "text": "不用 very ongoing 强调进行。",
+      "wrong": "very ongoing",
+      "right": "continuous ongoing"
+    },
+    {
+      "tip": "作定语",
+      "text": "ongoing 多修饰名词。",
+      "wrong": "The project is ongoing(表语也可)",
+      "right": "an ongoing project"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ongoing",
+        "进行中的",
+        "ongoing work"
+      ],
+      [
+        "continuing",
+        "持续的",
+        "continuing effort"
+      ],
+      [
+        "current",
+        "当前的",
+        "current situation"
+      ],
+      [
+        "active",
+        "活跃的",
+        "active project"
+      ],
+      [
+        "in progress",
+        "进行中",
+        "in progress"
+      ]
+    ],
+    "chant": "进行中 ongoing，持续 continuing，当前 current，活跃 active，进行中 in progress。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ project will take years.",
+      "answer": "ongoing",
+      "hint": "进行中的"
+    },
+    {
+      "sentence": "We provide ___ support.",
+      "answer": "ongoing",
+      "hint": "持续的"
+    },
+    {
+      "sentence": "Research is ___.",
+      "answer": "ongoing",
+      "hint": "进行中"
+    },
+    {
+      "sentence": "This is an ___ problem.",
+      "answer": "ongoing",
+      "hint": "持续的"
+    },
+    {
+      "sentence": "It is an ___ process.",
+      "answer": "ongoing",
+      "hint": "持续的"
+    }
+  ],
+  "review": [
+    "复述工地在建房屋的画面",
+    "记 on + going",
+    "ongoing 是形容词",
+    "区分 ongoing / continuing"
+  ],
+  "writeSample": "The {{w}} project will take years."
+}

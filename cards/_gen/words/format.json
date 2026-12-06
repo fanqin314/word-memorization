@@ -1,0 +1,204 @@
+{
+  "word": "format",
+  "ipaUK": "ˈfɔːmæt",
+  "ipaUS": "ˈfɔːmæt",
+  "pos": "n. · v.",
+  "gloss": "格式 · 排版",
+  "skin": {
+    "name": "排版定形",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "form（形状）+ at（使）",
+    "origin": "定出形状",
+    "sense": "画面里人在电脑上排版照片墙"
+  },
+  "scene": {
+    "main": "一人坐在电脑前把照片排成规整的网格版面，正在调整页面的格式",
+    "sub": "定出形状",
+    "template": "format",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "format",
+      "p": "/ˈfɔːmæt/",
+      "m": "格式"
+    },
+    {
+      "pos": "v.",
+      "w": "format",
+      "p": "/ˈfɔːmæt/",
+      "m": "格式化"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形式"
+    },
+    {
+      "pos": "v.",
+      "w": "inform",
+      "p": "/ɪnˈfɔːm/",
+      "m": "通知"
+    },
+    {
+      "pos": "n.",
+      "w": "formation",
+      "p": "/fɔːˈmeɪʃn/",
+      "m": "形成"
+    },
+    {
+      "pos": "adj.",
+      "w": "formal",
+      "p": "/ˈfɔːml/",
+      "m": "正式的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "file format",
+      "meaning": "文件格式"
+    },
+    {
+      "pattern": "in a format",
+      "meaning": "以某种格式"
+    },
+    {
+      "pattern": "format a disk",
+      "meaning": "格式化磁盘"
+    },
+    {
+      "pattern": "large format",
+      "meaning": "大幅面"
+    },
+    {
+      "pattern": "standard format",
+      "meaning": "标准格式"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please save the file in PDF {{w}}.",
+      "cn": "请把文件存成PDF格式。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the report is clear.",
+      "cn": "这份报告的格式很清晰。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need to {{w}} the memory card.",
+      "cn": "我需要格式化这张存储卡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is hard to read.",
+      "cn": "这种排版很难读。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "作动词双写 t",
+      "text": "格式化 formatted。",
+      "wrong": "formated",
+      "right": "formatted"
+    },
+    {
+      "tip": "格式用 in 表\"以…格式\"",
+      "text": "以某种格式用 in a format。",
+      "wrong": "with PDF format",
+      "right": "in PDF format"
+    },
+    {
+      "tip": "区分 format / form",
+      "text": "format 是具体版式，form 泛指形式。",
+      "wrong": "a form of file",
+      "right": "a file format"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "format",
+        "格式",
+        "file format"
+      ],
+      [
+        "form",
+        "形式",
+        "a form of"
+      ],
+      [
+        "style",
+        "风格",
+        "in style"
+      ],
+      [
+        "layout",
+        "版面",
+        "page layout"
+      ],
+      [
+        "shape",
+        "形状",
+        "in shape"
+      ]
+    ],
+    "chant": "格式 format，形式 form，风格 style，版面 layout，形状 shape。"
+  },
+  "fills": [
+    {
+      "sentence": "Please save the file in PDF ___.",
+      "answer": "format",
+      "hint": "格式"
+    },
+    {
+      "sentence": "The ___ of the report is clear.",
+      "answer": "format",
+      "hint": "格式"
+    },
+    {
+      "sentence": "I need to ___ the memory card.",
+      "answer": "format",
+      "hint": "格式化"
+    },
+    {
+      "sentence": "This ___ is hard to read.",
+      "answer": "format",
+      "hint": "排版"
+    },
+    {
+      "sentence": "The file was ___ted.",
+      "answer": "formatted",
+      "hint": "格式化了"
+    }
+  ],
+  "review": [
+    "复述电脑前排版照片墙的画面",
+    "记 form 形状 + at",
+    "作动词双写 t",
+    "区分 format / form"
+  ],
+  "writeSample": "Please save the file in PDF {{w}}."
+}

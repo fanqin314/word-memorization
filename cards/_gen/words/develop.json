@@ -1,0 +1,204 @@
+{
+  "word": "develop",
+  "ipaUK": "dɪˈveləp",
+  "ipaUS": "dɪˈveləp",
+  "pos": "v.",
+  "gloss": "发展 · 培养 · 成长",
+  "skin": {
+    "name": "展开成长",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "de-（展开）+ velop（包裹）",
+    "origin": "把包裹展开",
+    "sense": "画面里男人扶着车教孩子骑车"
+  },
+  "scene": {
+    "main": "一名男子扶着自行车后座教小男孩骑车，孩子在练习中逐渐掌握平衡，能力得到发展",
+    "sub": "把包裹展开",
+    "template": "develop",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "develop",
+      "p": "/dɪˈveləp/",
+      "m": "发展"
+    },
+    {
+      "pos": "n.",
+      "w": "development",
+      "p": "/dɪˈveləpmənt/",
+      "m": "发展"
+    },
+    {
+      "pos": "adj.",
+      "w": "developed",
+      "p": "/dɪˈveləpt/",
+      "m": "发达的"
+    },
+    {
+      "pos": "adj.",
+      "w": "developing",
+      "p": "/dɪˈveləpɪŋ/",
+      "m": "发展中的"
+    },
+    {
+      "pos": "n.",
+      "w": "developer",
+      "p": "/dɪˈveləpə/",
+      "m": "开发者"
+    },
+    {
+      "pos": "v.",
+      "w": "envelope",
+      "p": "/ˈenvələp/",
+      "m": "包围"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "develop into",
+      "meaning": "发展成"
+    },
+    {
+      "pattern": "develop a skill",
+      "meaning": "培养技能"
+    },
+    {
+      "pattern": "develop a habit",
+      "meaning": "养成习惯"
+    },
+    {
+      "pattern": "develop rapidly",
+      "meaning": "快速发展"
+    },
+    {
+      "pattern": "develop a plan",
+      "meaning": "制定计划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children {{w}} quickly at this age.",
+      "cn": "这个年龄的孩子成长很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} good study habits.",
+      "cn": "我们应培养好的学习习惯。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The town {{w}}d into a city.",
+      "cn": "小镇发展成了城市。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company {{w}}d new software.",
+      "cn": "公司开发了新软件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 development",
+      "text": "发展用 development。",
+      "wrong": "a rapid develop",
+      "right": "rapid development"
+    },
+    {
+      "tip": "developed / developing",
+      "text": "发达 developed；发展中 developing。",
+      "wrong": "a develop country",
+      "right": "a developing country"
+    },
+    {
+      "tip": "develop 可作及物/不及物",
+      "text": "发展技能及物；成长不及物。",
+      "wrong": "He developed in skill.",
+      "right": "He developed a skill."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "develop",
+        "发展",
+        "develop a skill"
+      ],
+      [
+        "grow",
+        "成长",
+        "grow up"
+      ],
+      [
+        "improve",
+        "改善",
+        "improve a lot"
+      ],
+      [
+        "expand",
+        "扩张",
+        "expand business"
+      ],
+      [
+        "advance",
+        "进步",
+        "advance in"
+      ]
+    ],
+    "chant": "发展 develop，成长 grow，改善 improve，扩张 expand，进步 advance。"
+  },
+  "fills": [
+    {
+      "sentence": "Children ___ quickly at this age.",
+      "answer": "develop",
+      "hint": "成长"
+    },
+    {
+      "sentence": "We should ___ good study habits.",
+      "answer": "develop",
+      "hint": "培养"
+    },
+    {
+      "sentence": "The town ___d into a city.",
+      "answer": "developed",
+      "hint": "发展"
+    },
+    {
+      "sentence": "The company ___d new software.",
+      "answer": "developed",
+      "hint": "开发"
+    },
+    {
+      "sentence": "It is a ___ country.",
+      "answer": "developing",
+      "hint": "发展中的"
+    }
+  ],
+  "review": [
+    "复述教孩子骑车的画面",
+    "记 de 展开 + velop 包裹",
+    "名词 development",
+    "developed vs developing"
+  ],
+  "writeSample": "Children {{w}} quickly at this age."
+}

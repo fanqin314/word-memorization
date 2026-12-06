@@ -1,0 +1,204 @@
+{
+  "word": "dangerous",
+  "ipaUK": "ˈdeɪndʒərəs",
+  "ipaUS": "ˈdeɪndʒərəs",
+  "pos": "adj.",
+  "gloss": "危险的",
+  "skin": {
+    "name": "危险窄桥",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "danger（危险）+ ous（形容词）",
+    "origin": "充满危险的",
+    "sense": "画面里山间摇晃的窄桥"
+  },
+  "scene": {
+    "main": "两山之间架着一座简陋的吊桥，桥下是深谷激流，桥面看起来摇摇欲坠",
+    "sub": "充满危险的",
+    "template": "dangerous",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "dangerous",
+      "p": "/ˈdeɪndʒərəs/",
+      "m": "危险的"
+    },
+    {
+      "pos": "n.",
+      "w": "danger",
+      "p": "/ˈdeɪndʒə/",
+      "m": "危险"
+    },
+    {
+      "pos": "adv.",
+      "w": "dangerously",
+      "p": "/ˈdeɪndʒərəsli/",
+      "m": "危险地"
+    },
+    {
+      "pos": "v.",
+      "w": "endanger",
+      "p": "/ɪnˈdeɪndʒə/",
+      "m": "使危险"
+    },
+    {
+      "pos": "adj.",
+      "w": "safe",
+      "p": "/seɪf/",
+      "m": "安全的"
+    },
+    {
+      "pos": "n.",
+      "w": "risk",
+      "p": "/rɪsk/",
+      "m": "风险"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a dangerous place",
+      "meaning": "危险的地方"
+    },
+    {
+      "pattern": "dangerous driving",
+      "meaning": "危险驾驶"
+    },
+    {
+      "pattern": "be dangerous to",
+      "meaning": "对…危险"
+    },
+    {
+      "pattern": "potentially dangerous",
+      "meaning": "潜在危险"
+    },
+    {
+      "pattern": "dangerous goods",
+      "meaning": "危险品"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This bridge looks {{w}}.",
+      "cn": "这座桥看起来很危险。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Smoking is {{w}} to health.",
+      "cn": "吸烟对健康有害。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The road is {{w}} after rain.",
+      "cn": "雨后这条路很危险。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He drove {{w}}.",
+      "cn": "他开得很危险。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 danger",
+      "text": "危险用 danger。",
+      "wrong": "in dangerous",
+      "right": "in danger"
+    },
+    {
+      "tip": "形容词 dangerous",
+      "text": "危险的用 dangerous。",
+      "wrong": "a danger road",
+      "right": "a dangerous road"
+    },
+    {
+      "tip": "be dangerous to 对…危险",
+      "text": "对谁危险用 to。",
+      "wrong": "dangerous for health",
+      "right": "dangerous to health"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dangerous",
+        "危险的",
+        "a dangerous place"
+      ],
+      [
+        "safe",
+        "安全的",
+        "a safe place"
+      ],
+      [
+        "risky",
+        "有风险的",
+        "a risky move"
+      ],
+      [
+        "hazardous",
+        "有害的",
+        "hazardous waste"
+      ],
+      [
+        "harmful",
+        "有害的",
+        "harmful to"
+      ]
+    ],
+    "chant": "危险 dangerous，安全 safe，有风险 risky，有害 hazardous，伤害 harmful。"
+  },
+  "fills": [
+    {
+      "sentence": "This bridge looks ___.",
+      "answer": "dangerous",
+      "hint": "危险的"
+    },
+    {
+      "sentence": "Smoking is ___ to health.",
+      "answer": "dangerous",
+      "hint": "有害的"
+    },
+    {
+      "sentence": "The road is ___ after rain.",
+      "answer": "dangerous",
+      "hint": "危险的"
+    },
+    {
+      "sentence": "He drove ___.",
+      "answer": "dangerously",
+      "hint": "危险地"
+    },
+    {
+      "sentence": "He is in ___.",
+      "answer": "danger",
+      "hint": "危险"
+    }
+  ],
+  "review": [
+    "复述山间摇晃窄桥的画面",
+    "记 danger 危险 + ous",
+    "in danger 处于危险",
+    "be dangerous to"
+  ],
+  "writeSample": "This bridge looks {{w}}."
+}

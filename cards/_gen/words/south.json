@@ -1,0 +1,204 @@
+{
+  "word": "south",
+  "ipaUK": "saʊθ",
+  "ipaUS": "saʊθ",
+  "pos": "n. · adj. · adv.",
+  "gloss": "南 · 南方",
+  "skin": {
+    "name": "南半球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "south（南）",
+    "origin": "地球仪上的南方",
+    "sense": "画面里地球仪上的南半球"
+  },
+  "scene": {
+    "main": "一个地球仪上用高亮标出南半球区域，澳洲和南极洲清晰可见",
+    "sub": "地球仪上的南方",
+    "template": "south",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南方"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北方"
+    },
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东方"
+    },
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西方"
+    },
+    {
+      "pos": "adj.",
+      "w": "southern",
+      "p": "/ˈsʌðən/",
+      "m": "南方的"
+    },
+    {
+      "pos": "n.",
+      "w": "southeast",
+      "p": "/ˌsaʊθˈiːst/",
+      "m": "东南"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the south",
+      "meaning": "在南方"
+    },
+    {
+      "pattern": "go south",
+      "meaning": "往南走"
+    },
+    {
+      "pattern": "south pole",
+      "meaning": "南极"
+    },
+    {
+      "pattern": "south wind",
+      "meaning": "南风"
+    },
+    {
+      "pattern": "the global south",
+      "meaning": "全球南方"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in the {{w}} of China.",
+      "cn": "他们住在中国的南方。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The bird flew {{w}}.",
+      "cn": "鸟往南飞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is warm in the {{w}}.",
+      "cn": "南方很暖和。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} pole is cold.",
+      "cn": "南极很冷。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the south 在南方",
+      "text": "南方用 in the south。",
+      "wrong": "in south",
+      "right": "in the south"
+    },
+    {
+      "tip": "southern 是形容词",
+      "text": "南方的 southern。",
+      "wrong": "a south part(南方)",
+      "right": "a southern part"
+    },
+    {
+      "tip": "go south 不加 the",
+      "text": "往南走 go south。",
+      "wrong": "go to south",
+      "right": "go south"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "south",
+        "南方",
+        "in the south"
+      ],
+      [
+        "north",
+        "北方",
+        "in the north"
+      ],
+      [
+        "east",
+        "东方",
+        "in the east"
+      ],
+      [
+        "west",
+        "西方",
+        "in the west"
+      ],
+      [
+        "southern",
+        "南方的",
+        "southern part"
+      ]
+    ],
+    "chant": "南 south，北 north，东 east，西 west，南方的 southern。"
+  },
+  "fills": [
+    {
+      "sentence": "They live in the ___ of China.",
+      "answer": "south",
+      "hint": "南方"
+    },
+    {
+      "sentence": "The bird flew ___.",
+      "answer": "south",
+      "hint": "往南"
+    },
+    {
+      "sentence": "It is warm in the ___.",
+      "answer": "south",
+      "hint": "南方"
+    },
+    {
+      "sentence": "The ___ pole is cold.",
+      "answer": "south",
+      "hint": "南"
+    },
+    {
+      "sentence": "It is a ___ city.",
+      "answer": "southern",
+      "hint": "南方的"
+    }
+  ],
+  "review": [
+    "复述地球仪南半球的画面",
+    "in the south",
+    "southern 形容词",
+    "go south 不加 the"
+  ],
+  "writeSample": "They live in the {{w}} of China."
+}

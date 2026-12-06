@@ -1,0 +1,204 @@
+{
+  "word": "uniform",
+  "ipaUK": "ˈjuːnɪfɔːm",
+  "ipaUS": "ˈjuːnɪfɔːrm",
+  "pos": "n. · adj.",
+  "gloss": "制服 · 统一的",
+  "skin": {
+    "name": "统一制服",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "uni（单一）+ form（形状）",
+    "origin": "统一的形状",
+    "sense": "画面里穿制服提公文包的人"
+  },
+  "scene": {
+    "main": "一位穿着深色制服、手提公文包的人站在门口，衣着规范统一",
+    "sub": "统一的形状",
+    "template": "uniform",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "uniform",
+      "p": "/ˈjuːnɪfɔːm/",
+      "m": "制服"
+    },
+    {
+      "pos": "adj.",
+      "w": "uniform",
+      "p": "/ˈjuːnɪfɔːm/",
+      "m": "统一的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unique",
+      "p": "/juˈniːk/",
+      "m": "独特的"
+    },
+    {
+      "pos": "n.",
+      "w": "union",
+      "p": "/ˈjuːniən/",
+      "m": "工会"
+    },
+    {
+      "pos": "v.",
+      "w": "unify",
+      "p": "/ˈjuːnɪfaɪ/",
+      "m": "统一"
+    },
+    {
+      "pos": "adj.",
+      "w": "universal",
+      "p": "/ˌjuːnɪˈvɜːsl/",
+      "m": "普遍的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "school uniform",
+      "meaning": "校服"
+    },
+    {
+      "pattern": "in uniform",
+      "meaning": "穿着制服"
+    },
+    {
+      "pattern": "wear a uniform",
+      "meaning": "穿制服"
+    },
+    {
+      "pattern": "uniform policy",
+      "meaning": "统一政策"
+    },
+    {
+      "pattern": "military uniform",
+      "meaning": "军装"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Students must wear a {{w}}.",
+      "cn": "学生必须穿校服。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The staff are in {{w}}.",
+      "cn": "员工穿着制服。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He changed into his {{w}}.",
+      "cn": "他换上了制服。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The rules are {{w}} across schools.",
+      "cn": "各校的规定是统一的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 a uniform",
+      "text": "uniform 以 /juː/ 开头用 a。",
+      "wrong": "an uniform",
+      "right": "a uniform"
+    },
+    {
+      "tip": "in uniform 不加冠词",
+      "text": "穿着制服用 in uniform。",
+      "wrong": "in a uniform(穿着)",
+      "right": "in uniform"
+    },
+    {
+      "tip": "uni 表\"一\"",
+      "text": "uni- 指单一。",
+      "wrong": "unique(独特)都含 uni",
+      "right": "uniform 统一的"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "uniform",
+        "制服",
+        "in uniform"
+      ],
+      [
+        "costume",
+        "戏服",
+        "a costume"
+      ],
+      [
+        "suit",
+        "西装",
+        "a suit"
+      ],
+      [
+        "clothes",
+        "衣服",
+        "clothes"
+      ],
+      [
+        "outfit",
+        "套装",
+        "an outfit"
+      ]
+    ],
+    "chant": "制服 uniform，戏服 costume，西装 suit，衣服 clothes，套装 outfit。"
+  },
+  "fills": [
+    {
+      "sentence": "Students must wear a ___.",
+      "answer": "uniform",
+      "hint": "制服"
+    },
+    {
+      "sentence": "The staff are in ___.",
+      "answer": "uniform",
+      "hint": "制服"
+    },
+    {
+      "sentence": "He changed into his ___.",
+      "answer": "uniform",
+      "hint": "制服"
+    },
+    {
+      "sentence": "The rules are ___.",
+      "answer": "uniform",
+      "hint": "统一的"
+    },
+    {
+      "sentence": "It is a school ___.",
+      "answer": "uniform",
+      "hint": "校服"
+    }
+  ],
+  "review": [
+    "复述穿制服提包的人的画面",
+    "记 uni 单一 + form 形状",
+    "a uniform / in uniform",
+    "uni 表一"
+  ],
+  "writeSample": "Students must wear a {{w}}."
+}

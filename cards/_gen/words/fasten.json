@@ -1,0 +1,204 @@
+{
+  "word": "fasten",
+  "ipaUK": "ˈfɑːsn",
+  "ipaUS": "ˈfæsn",
+  "pos": "v.",
+  "gloss": "扣紧 · 系牢 · 固定",
+  "skin": {
+    "name": "系牢",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fast（牢固）+ en（使）",
+    "origin": "使牢固",
+    "sense": "画面里双手系紧腰带的特写"
+  },
+  "scene": {
+    "main": "一双手正在把腰带扣紧，把衣服牢牢固定在身上",
+    "sub": "使牢固",
+    "template": "fasten",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fasten",
+      "p": "/ˈfɑːsn/",
+      "m": "系牢"
+    },
+    {
+      "pos": "adj.",
+      "w": "fast",
+      "p": "/fɑːst/",
+      "m": "牢固的"
+    },
+    {
+      "pos": "adv.",
+      "w": "fast",
+      "p": "/fɑːst/",
+      "m": "快速地"
+    },
+    {
+      "pos": "n.",
+      "w": "fastener",
+      "p": "/ˈfɑːsnə/",
+      "m": "扣件"
+    },
+    {
+      "pos": "v.",
+      "w": "unfasten",
+      "p": "/ʌnˈfɑːsn/",
+      "m": "解开"
+    },
+    {
+      "pos": "adj.",
+      "w": "steadfast",
+      "p": "/ˈstedfɑːst/",
+      "m": "坚定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fasten a seat belt",
+      "meaning": "系安全带"
+    },
+    {
+      "pattern": "fasten the door",
+      "meaning": "栓门"
+    },
+    {
+      "pattern": "fasten on/onto",
+      "meaning": "系在…上"
+    },
+    {
+      "pattern": "fasten together",
+      "meaning": "扣在一起"
+    },
+    {
+      "pattern": "fasten firmly",
+      "meaning": "系紧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} your seat belt before takeoff.",
+      "cn": "起飞前请系好安全带。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed the buttons on her coat.",
+      "cn": "她扣好外套的纽扣。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed the rope to the post.",
+      "cn": "他把绳子系在柱子上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The door was {{w}}ed shut.",
+      "cn": "门被拴紧了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fasten 是动词",
+      "text": "使牢固用 fasten。",
+      "wrong": "fast the belt(系)",
+      "right": "fasten the belt"
+    },
+    {
+      "tip": "fast 也可作副词\"快\"",
+      "text": "fast 快的；fasten 系牢。",
+      "wrong": "fasten the car quickly",
+      "right": "drive fast"
+    },
+    {
+      "tip": "unfasten 是解开",
+      "text": "解开用 unfasten。",
+      "wrong": "unfast the belt",
+      "right": "unfasten the belt"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fasten",
+        "系牢",
+        "fasten a belt"
+      ],
+      [
+        "tie",
+        "系",
+        "tie a knot"
+      ],
+      [
+        "button",
+        "扣纽扣",
+        "button a coat"
+      ],
+      [
+        "buckle",
+        "扣带扣",
+        "buckle a belt"
+      ],
+      [
+        "secure",
+        "固定",
+        "secure a rope"
+      ]
+    ],
+    "chant": "系牢 fasten，系 tie，扣纽扣 button，扣带 buckle，固定 secure。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ your seat belt before takeoff.",
+      "answer": "fasten",
+      "hint": "系好"
+    },
+    {
+      "sentence": "She ___ed the buttons on her coat.",
+      "answer": "fastened",
+      "hint": "扣好"
+    },
+    {
+      "sentence": "He ___ed the rope to the post.",
+      "answer": "fastened",
+      "hint": "系在"
+    },
+    {
+      "sentence": "The door was ___ed shut.",
+      "answer": "fastened",
+      "hint": "拴紧"
+    },
+    {
+      "sentence": "Please ___ the bag.",
+      "answer": "fasten",
+      "hint": "扣紧"
+    }
+  ],
+  "review": [
+    "复述双手系腰带的画面",
+    "记 fast 牢固 + en 使",
+    "fasten 是动词",
+    "unfasten 是解开"
+  ],
+  "writeSample": "Please {{w}} your seat belt before takeoff."
+}

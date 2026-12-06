@@ -1,0 +1,204 @@
+{
+  "word": "bedroom",
+  "ipaUK": "ˈbedruːm",
+  "ipaUS": "ˈbedruːm",
+  "pos": "n.",
+  "gloss": "卧室 · 寝室",
+  "skin": {
+    "name": "卧室",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bed（床）+ room（房间）",
+    "origin": "放床的房间",
+    "sense": "画面里一间整洁的卧室"
+  },
+  "scene": {
+    "main": "一间整洁的卧室，床铺整理得服帖，旁边有床头柜和绿植，窗户透进光",
+    "sub": "放床的房间",
+    "template": "bedroom",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bedroom",
+      "p": "/ˈbedruːm/",
+      "m": "卧室"
+    },
+    {
+      "pos": "n.",
+      "w": "bed",
+      "p": "/bed/",
+      "m": "床"
+    },
+    {
+      "pos": "n.",
+      "w": "room",
+      "p": "/ruːm/",
+      "m": "房间"
+    },
+    {
+      "pos": "n.",
+      "w": "bathroom",
+      "p": "/ˈbɑːθruːm/",
+      "m": "浴室"
+    },
+    {
+      "pos": "n.",
+      "w": "living room",
+      "p": "/ˈlɪvɪŋ ruːm/",
+      "m": "客厅"
+    },
+    {
+      "pos": "n.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bedroom door",
+      "meaning": "卧室门"
+    },
+    {
+      "pattern": "in the bedroom",
+      "meaning": "在卧室"
+    },
+    {
+      "pattern": "guest bedroom",
+      "meaning": "客房"
+    },
+    {
+      "pattern": "bedroom furniture",
+      "meaning": "卧室家具"
+    },
+    {
+      "pattern": "master bedroom",
+      "meaning": "主卧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She went to her {{w}} to sleep.",
+      "cn": "她回卧室睡觉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was clean and tidy.",
+      "cn": "卧室干净整洁。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is upstairs.",
+      "cn": "卧室在楼上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He decorated his {{w}}.",
+      "cn": "他装饰了自己的卧室。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 bedroom",
+      "text": "床 + 房间合成 bedroom。",
+      "wrong": "bed room",
+      "right": "bedroom"
+    },
+    {
+      "tip": "在卧室用 in the bedroom",
+      "text": "用 in the。",
+      "wrong": "in bedroom",
+      "right": "in the bedroom"
+    },
+    {
+      "tip": "区分 bedroom / bathroom",
+      "text": "卧室睡觉；浴室洗澡。",
+      "wrong": "wash in bedroom",
+      "right": "wash in bathroom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bedroom",
+        "卧室",
+        "in the bedroom"
+      ],
+      [
+        "bathroom",
+        "浴室",
+        "in the bathroom"
+      ],
+      [
+        "living room",
+        "客厅",
+        "in the living room"
+      ],
+      [
+        "kitchen",
+        "厨房",
+        "in the kitchen"
+      ],
+      [
+        "study",
+        "书房",
+        "in the study"
+      ]
+    ],
+    "chant": "卧室 bedroom，浴室 bathroom，客厅 living room，厨房 kitchen，书房 study。"
+  },
+  "fills": [
+    {
+      "sentence": "She went to her ___ to sleep.",
+      "answer": "bedroom",
+      "hint": "卧室"
+    },
+    {
+      "sentence": "The ___ was clean and tidy.",
+      "answer": "bedroom",
+      "hint": "卧室"
+    },
+    {
+      "sentence": "The ___ is upstairs.",
+      "answer": "bedroom",
+      "hint": "卧室"
+    },
+    {
+      "sentence": "He decorated his ___.",
+      "answer": "bedroom",
+      "hint": "卧室"
+    },
+    {
+      "sentence": "Wash in the ___.",
+      "answer": "bathroom",
+      "hint": "浴室"
+    }
+  ],
+  "review": [
+    "复述整洁卧室的画面",
+    "记 bed 床 + room 房间",
+    "in the bedroom",
+    "区分 bedroom / bathroom"
+  ],
+  "writeSample": "She went to her {{w}} to sleep."
+}

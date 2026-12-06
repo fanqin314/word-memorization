@@ -1,0 +1,204 @@
+{
+  "word": "pizza",
+  "ipaUK": "ˈpiːtsə",
+  "ipaUS": "ˈpiːtsə",
+  "pos": "n.",
+  "gloss": "比萨饼 · 披萨",
+  "skin": {
+    "name": "拉丝披萨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pizza（比萨）",
+    "origin": "薄饼上加配料",
+    "sense": "画面里一张拉出长丝的披萨"
+  },
+  "scene": {
+    "main": "一张刚出炉的披萨被提起一块，融化的芝士拉出长长的丝，配料丰富",
+    "sub": "薄饼上加配料",
+    "template": "pizza",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pizza",
+      "p": "/ˈpiːtsə/",
+      "m": "披萨"
+    },
+    {
+      "pos": "n.",
+      "w": "cheese",
+      "p": "/tʃiːz/",
+      "m": "奶酪"
+    },
+    {
+      "pos": "n.",
+      "w": "tomato",
+      "p": "/təˈmɑːtəʊ/",
+      "m": "番茄"
+    },
+    {
+      "pos": "n.",
+      "w": "crust",
+      "p": "/krʌst/",
+      "m": "饼皮"
+    },
+    {
+      "pos": "n.",
+      "w": "topping",
+      "p": "/ˈtɒpɪŋ/",
+      "m": "配料"
+    },
+    {
+      "pos": "n.",
+      "w": "bread",
+      "p": "/bred/",
+      "m": "面包"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pizza",
+      "meaning": "一张披萨"
+    },
+    {
+      "pattern": "order a pizza",
+      "meaning": "点披萨"
+    },
+    {
+      "pattern": "pizza crust",
+      "meaning": "披萨饼皮"
+    },
+    {
+      "pattern": "deliver a pizza",
+      "meaning": "送披萨"
+    },
+    {
+      "pattern": "pizza topping",
+      "meaning": "披萨配料"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We ordered a {{w}} for dinner.",
+      "cn": "我们晚餐点了披萨。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was hot and cheesy.",
+      "cn": "披萨又热芝士又多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I would like a {{w}}.",
+      "cn": "我想要一张披萨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ate two slices of {{w}}.",
+      "cn": "他吃了两块披萨。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "外来词 pizza",
+      "text": "意式词 pizza。",
+      "wrong": "pizza(拼)",
+      "right": "pizza"
+    },
+    {
+      "tip": "一块用 a slice of",
+      "text": "一块披萨 a slice of pizza。",
+      "wrong": "a piece pizza",
+      "right": "a slice of pizza"
+    },
+    {
+      "tip": "可数不可数都行",
+      "text": "整张可数，泛指不可数。",
+      "wrong": "many pizza",
+      "right": "many pizzas"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pizza",
+        "披萨",
+        "a pizza"
+      ],
+      [
+        "bread",
+        "面包",
+        "a loaf of bread"
+      ],
+      [
+        "cake",
+        "蛋糕",
+        "a cake"
+      ],
+      [
+        "sandwich",
+        "三明治",
+        "a sandwich"
+      ],
+      [
+        "pasta",
+        "意面",
+        "a plate of pasta"
+      ]
+    ],
+    "chant": "披萨 pizza，面包 bread，蛋糕 cake，三明治 sandwich，意面 pasta。"
+  },
+  "fills": [
+    {
+      "sentence": "We ordered a ___ for dinner.",
+      "answer": "pizza",
+      "hint": "披萨"
+    },
+    {
+      "sentence": "The ___ was hot and cheesy.",
+      "answer": "pizza",
+      "hint": "披萨"
+    },
+    {
+      "sentence": "I would like a ___.",
+      "answer": "pizza",
+      "hint": "披萨"
+    },
+    {
+      "sentence": "He ate two slices of ___.",
+      "answer": "pizza",
+      "hint": "披萨"
+    },
+    {
+      "sentence": "It is a slice of ___.",
+      "answer": "pizza",
+      "hint": "披萨"
+    }
+  ],
+  "review": [
+    "复述拉丝披萨的画面",
+    "pizza 外来词",
+    "a slice of pizza",
+    "可数不可数"
+  ],
+  "writeSample": "We ordered a {{w}} for dinner."
+}

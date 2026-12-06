@@ -1,0 +1,204 @@
+{
+  "word": "cease",
+  "ipaUK": "siːs",
+  "ipaUS": "siːs",
+  "pos": "v.",
+  "gloss": "停止 · 终止",
+  "skin": {
+    "name": "停工休息",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ceas（停止）+ e",
+    "origin": "止住",
+    "sense": "画面里工人停下工作坐在长椅上休息"
+  },
+  "scene": {
+    "main": "两名工人放下工具坐在长椅上休息，工作暂时停下",
+    "sub": "止住",
+    "template": "cease",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cease",
+      "p": "/siːs/",
+      "m": "停止"
+    },
+    {
+      "pos": "n.",
+      "w": "ceasefire",
+      "p": "/ˈsiːsfaɪə/",
+      "m": "停火"
+    },
+    {
+      "pos": "adj.",
+      "w": "ceaseless",
+      "p": "/ˈsiːsləs/",
+      "m": "不停的"
+    },
+    {
+      "pos": "adv.",
+      "w": "ceaselessly",
+      "p": "/ˈsiːsləsli/",
+      "m": "不停地"
+    },
+    {
+      "pos": "n.",
+      "w": "cessation",
+      "p": "/seˈseɪʃn/",
+      "m": "停止"
+    },
+    {
+      "pos": "v.",
+      "w": "ceased",
+      "p": "/siːst/",
+      "m": "停止(过去式)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cease to do",
+      "meaning": "停止做"
+    },
+    {
+      "pattern": "cease doing",
+      "meaning": "停止做"
+    },
+    {
+      "pattern": "cease fire",
+      "meaning": "停火"
+    },
+    {
+      "pattern": "cease trading",
+      "meaning": "停止交易"
+    },
+    {
+      "pattern": "cease to exist",
+      "meaning": "不复存在"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory will {{w}} production next month.",
+      "cn": "工厂下月将停止生产。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The rain did not {{w}} all day.",
+      "cn": "雨一整天都没停。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The two sides agreed to {{w}} fire.",
+      "cn": "双方同意停火。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The noise ceased suddenly.",
+      "cn": "噪音突然停了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cease to do 与 cease doing",
+      "text": "两者都表停止做。",
+      "wrong": "cease to doing",
+      "right": "cease to do"
+    },
+    {
+      "tip": "正式用语",
+      "text": "cease 比 stop 正式。",
+      "wrong": "cease to casual chat",
+      "right": "stop casual chat"
+    },
+    {
+      "tip": "名词是 cessation",
+      "text": "停止状态用 cessation。",
+      "wrong": "a cease of work",
+      "right": "a cessation of work"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cease",
+        "停止",
+        "cease to do"
+      ],
+      [
+        "stop",
+        "停止",
+        "stop doing"
+      ],
+      [
+        "end",
+        "结束",
+        "end a meeting"
+      ],
+      [
+        "pause",
+        "暂停",
+        "pause for a break"
+      ],
+      [
+        "halt",
+        "中止",
+        "halt production"
+      ]
+    ],
+    "chant": "停止 cease，停下 stop，结束 end，暂停 pause，中止 halt。"
+  },
+  "fills": [
+    {
+      "sentence": "The factory will ___ production next month.",
+      "answer": "cease",
+      "hint": "停止"
+    },
+    {
+      "sentence": "The rain did not ___ all day.",
+      "answer": "cease",
+      "hint": "停止"
+    },
+    {
+      "sentence": "The two sides agreed to ___ fire.",
+      "answer": "cease",
+      "hint": "停火"
+    },
+    {
+      "sentence": "The noise ___d suddenly.",
+      "answer": "ceased",
+      "hint": "停止了"
+    },
+    {
+      "sentence": "The machine has ___.",
+      "answer": "ceased",
+      "hint": "停了"
+    }
+  ],
+  "review": [
+    "复述工人停工坐长椅的画面",
+    "记 ceas 停止",
+    "cease to do / doing",
+    "cease 比 stop 正式"
+  ],
+  "writeSample": "The factory will {{w}} production next month."
+}

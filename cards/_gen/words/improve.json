@@ -1,0 +1,204 @@
+{
+  "word": "improve",
+  "ipaUK": "ɪmˈpruːv",
+  "ipaUS": "ɪmˈpruːv",
+  "pos": "v.",
+  "gloss": "改善 · 提高 · 变好",
+  "skin": {
+    "name": "变得更好",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "im-（向内）+ prove（进步）",
+    "origin": "变得更好",
+    "sense": "画面里女士在搅拌碗里的食物"
+  },
+  "scene": {
+    "main": "一位女士在碗里搅拌食材，通过不断调整让食物的味道变得更好",
+    "sub": "变得更好",
+    "template": "improve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "improve",
+      "p": "/ɪmˈpruːv/",
+      "m": "改善"
+    },
+    {
+      "pos": "n.",
+      "w": "improvement",
+      "p": "/ɪmˈpruːvmənt/",
+      "m": "改善"
+    },
+    {
+      "pos": "adj.",
+      "w": "improved",
+      "p": "/ɪmˈpruːvd/",
+      "m": "改良的"
+    },
+    {
+      "pos": "v.",
+      "w": "approve",
+      "p": "/əˈpruːv/",
+      "m": "批准"
+    },
+    {
+      "pos": "v.",
+      "w": "prove",
+      "p": "/pruːv/",
+      "m": "证明"
+    },
+    {
+      "pos": "adj.",
+      "w": "proven",
+      "p": "/ˈpruːvn/",
+      "m": "被证明的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "improve a lot",
+      "meaning": " improvement很大"
+    },
+    {
+      "pattern": "improve efficiency",
+      "meaning": "提高效率"
+    },
+    {
+      "pattern": "improve one's English",
+      "meaning": "提高英语"
+    },
+    {
+      "pattern": "improve on",
+      "meaning": "改进"
+    },
+    {
+      "pattern": "greatly improve",
+      "meaning": "大大改善"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Reading can {{w}} your English.",
+      "cn": "阅读能提高你的英语。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We want to {{w}} the quality of life.",
+      "cn": "我们想改善生活质量。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The weather will {{w}} tomorrow.",
+      "cn": "天气明天会变好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His health has {{w}}d.",
+      "cn": "他的健康好转了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 improvement",
+      "text": "改善用 improvement。",
+      "wrong": "a rapid improve",
+      "right": "rapid improvement"
+    },
+    {
+      "tip": "improve on 表\"改进\"",
+      "text": "在原有基础上改进用 improve on。",
+      "wrong": "improve on the plan(改进)",
+      "right": "improve the plan"
+    },
+    {
+      "tip": "prove 里有 prove",
+      "text": "improve 含 prove 但在\"变好\"。",
+      "wrong": "im-prove(拆)",
+      "right": "improve"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "improve",
+        "改善",
+        "improve a lot"
+      ],
+      [
+        "enhance",
+        "提升",
+        "enhance quality"
+      ],
+      [
+        "better",
+        "改善",
+        "better one's life"
+      ],
+      [
+        "increase",
+        "增加",
+        "increase output"
+      ],
+      [
+        "advance",
+        "进步",
+        "advance in"
+      ]
+    ],
+    "chant": "改善 improve，提升 enhance，变好 better，增加 increase，进步 advance。"
+  },
+  "fills": [
+    {
+      "sentence": "Reading can ___ your English.",
+      "answer": "improve",
+      "hint": "提高"
+    },
+    {
+      "sentence": "We want to ___ the quality of life.",
+      "answer": "improve",
+      "hint": "改善"
+    },
+    {
+      "sentence": "The weather will ___ tomorrow.",
+      "answer": "improve",
+      "hint": "变好"
+    },
+    {
+      "sentence": "His health has ___d.",
+      "answer": "improved",
+      "hint": "好转"
+    },
+    {
+      "sentence": "There is a clear ___.",
+      "answer": "improvement",
+      "hint": "改善"
+    }
+  ],
+  "review": [
+    "复述搅拌食材让味道变好的画面",
+    "记 im 向内 + prove 进步",
+    "名词 improvement",
+    "improve on 改进"
+  ],
+  "writeSample": "Reading can {{w}} your English."
+}

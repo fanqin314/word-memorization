@@ -1,0 +1,204 @@
+{
+  "word": "bathroom",
+  "ipaUK": "ˈbɑːθruːm",
+  "ipaUS": "ˈbæθruːm",
+  "pos": "n.",
+  "gloss": "浴室 · 卫生间",
+  "skin": {
+    "name": "浴室",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bath（洗澡）+ room（房间）",
+    "origin": "洗澡的房间",
+    "sense": "画面里整洁的浴室"
+  },
+  "scene": {
+    "main": "一间整洁的浴室，白色浴缸、瓷砖地面和洗手台一应俱全，干净明亮",
+    "sub": "洗澡的房间",
+    "template": "bathroom",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bathroom",
+      "p": "/ˈbɑːθruːm/",
+      "m": "浴室"
+    },
+    {
+      "pos": "n.",
+      "w": "bath",
+      "p": "/bɑːθ/",
+      "m": "洗澡"
+    },
+    {
+      "pos": "n.",
+      "w": "room",
+      "p": "/ruːm/",
+      "m": "房间"
+    },
+    {
+      "pos": "n.",
+      "w": "bedroom",
+      "p": "/ˈbedruːm/",
+      "m": "卧室"
+    },
+    {
+      "pos": "n.",
+      "w": "toilet",
+      "p": "/ˈtɔɪlət/",
+      "m": "厕所"
+    },
+    {
+      "pos": "n.",
+      "w": "shower",
+      "p": "/ˈʃaʊə/",
+      "m": "淋浴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the bathroom",
+      "meaning": "去洗手间"
+    },
+    {
+      "pattern": "bathroom mirror",
+      "meaning": "浴室镜子"
+    },
+    {
+      "pattern": "bathroom towel",
+      "meaning": "浴室毛巾"
+    },
+    {
+      "pattern": "in the bathroom",
+      "meaning": "在浴室"
+    },
+    {
+      "pattern": "bathroom sink",
+      "meaning": "浴室水池"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is upstairs.",
+      "cn": "浴室在楼上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was in the {{w}}.",
+      "cn": "她在浴室里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is the {{w}}?",
+      "cn": "洗手间在哪里？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cleaned the {{w}}.",
+      "cn": "他打扫了浴室。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 bathroom",
+      "text": "bath + room。",
+      "wrong": "bath room",
+      "right": "bathroom"
+    },
+    {
+      "tip": "在浴室用 in the",
+      "text": "在浴室 in the bathroom。",
+      "wrong": "in bathroom",
+      "right": "in the bathroom"
+    },
+    {
+      "tip": "英美差别",
+      "text": "美式常用 bathroom 指厕所。",
+      "wrong": "restroom(美式)",
+      "right": "bathroom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bathroom",
+        "浴室",
+        "in the bathroom"
+      ],
+      [
+        "bedroom",
+        "卧室",
+        "in the bedroom"
+      ],
+      [
+        "toilet",
+        "厕所",
+        "the toilet"
+      ],
+      [
+        "shower",
+        "淋浴",
+        "take a shower"
+      ],
+      [
+        "kitchen",
+        "厨房",
+        "in the kitchen"
+      ]
+    ],
+    "chant": "浴室 bathroom，卧室 bedroom，厕所 toilet，淋浴 shower，厨房 kitchen。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is upstairs.",
+      "answer": "bathroom",
+      "hint": "浴室"
+    },
+    {
+      "sentence": "She was in the ___.",
+      "answer": "bathroom",
+      "hint": "浴室"
+    },
+    {
+      "sentence": "Where is the ___?",
+      "answer": "bathroom",
+      "hint": "洗手间"
+    },
+    {
+      "sentence": "He cleaned the ___.",
+      "answer": "bathroom",
+      "hint": "浴室"
+    },
+    {
+      "sentence": "Wash in the ___.",
+      "answer": "bathroom",
+      "hint": "浴室"
+    }
+  ],
+  "review": [
+    "复述整洁浴室的画面",
+    "记 bath 洗澡 + room",
+    "in the bathroom",
+    "英美用词差别"
+  ],
+  "writeSample": "The {{w}} is upstairs."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "capable",
+  "ipaUK": "ˈkeɪpəbl",
+  "ipaUS": "ˈkeɪpəbl",
+  "pos": "adj.",
+  "gloss": "有能力的 · 能…的",
+  "skin": {
+    "name": "能力所及",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cap（抓）+ able（能够）",
+    "origin": "抓得住的",
+    "sense": "画面里两人合力修好自行车"
+  },
+  "scene": {
+    "main": "男士俯身修理自行车，女士在旁递上工具，两人配合把车修好，展现出解决问题的能力",
+    "sub": "抓得住的",
+    "template": "capable",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "capable",
+      "p": "/ˈkeɪpəbl/",
+      "m": "有能力的"
+    },
+    {
+      "pos": "n.",
+      "w": "capacity",
+      "p": "/kəˈpæsəti/",
+      "m": "容量"
+    },
+    {
+      "pos": "n.",
+      "w": "capability",
+      "p": "/ˌkeɪpəˈbɪləti/",
+      "m": "能力"
+    },
+    {
+      "pos": "adj.",
+      "w": "incapable",
+      "p": "/ɪnˈkeɪpəbl/",
+      "m": "无能力的"
+    },
+    {
+      "pos": "v.",
+      "w": "capture",
+      "p": "/ˈkæptʃə/",
+      "m": "捕获"
+    },
+    {
+      "pos": "n.",
+      "w": "cap",
+      "p": "/kæp/",
+      "m": "帽子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be capable of",
+      "meaning": "能够"
+    },
+    {
+      "pattern": "a capable manager",
+      "meaning": "有能力的经理"
+    },
+    {
+      "pattern": "capable hands",
+      "meaning": "能干的手"
+    },
+    {
+      "pattern": "capable of doing",
+      "meaning": "能够做"
+    },
+    {
+      "pattern": "highly capable",
+      "meaning": "非常能干"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} of solving difficult problems.",
+      "cn": "她有能力解决难题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is a very {{w}} engineer.",
+      "cn": "他是个很能干的工程师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The team is {{w}} of winning.",
+      "cn": "这个队有能力赢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We are {{w}} of great things.",
+      "cn": "我们能成就大事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be capable of 后接动名词",
+      "text": "能够做某事用 capable of doing。",
+      "wrong": "capable to do",
+      "right": "capable of doing"
+    },
+    {
+      "tip": "capable 作表语或定语",
+      "text": "能干的人 a capable person。",
+      "wrong": "a person capable",
+      "right": "a capable person"
+    },
+    {
+      "tip": "incapable 是反义",
+      "text": "无能力用 incapable。",
+      "wrong": "un-capable",
+      "right": "incapable"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "capable",
+        "有能力的",
+        "be capable of"
+      ],
+      [
+        "able",
+        "能够的",
+        "be able to"
+      ],
+      [
+        "competent",
+        "胜任的",
+        "a competent worker"
+      ],
+      [
+        "skillful",
+        "熟练的",
+        "a skillful driver"
+      ],
+      [
+        "qualified",
+        "合格的",
+        "a qualified teacher"
+      ]
+    ],
+    "chant": "有能力 capable，能够 able，胜任 competent，熟练 skillful，合格 qualified。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ of solving difficult problems.",
+      "answer": "capable",
+      "hint": "有能力的"
+    },
+    {
+      "sentence": "He is a very ___ engineer.",
+      "answer": "capable",
+      "hint": "能干的"
+    },
+    {
+      "sentence": "The team is ___ of winning.",
+      "answer": "capable",
+      "hint": "能够"
+    },
+    {
+      "sentence": "We are ___ of great things.",
+      "answer": "capable",
+      "hint": "能够"
+    },
+    {
+      "sentence": "Are you ___ of doing it alone?",
+      "answer": "capable",
+      "hint": "能够"
+    }
+  ],
+  "review": [
+    "复述两人合力修车的画面",
+    "记 cap 抓 + able 能够",
+    "capable of 后接动名词",
+    "区分 capable / able"
+  ],
+  "writeSample": "She is {{w}} of solving difficult problems."
+}

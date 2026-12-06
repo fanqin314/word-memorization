@@ -3,688 +3,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>convince · 使确信 · 说服 · 使信服</title>
+<title>convince · 使确信 · 说服</title>
 
 <link rel="stylesheet" href="../../card-base.css">
 
 <style>
 /* ==========================================================================
-   convince 专属样式：深夜电波版
-   午夜蓝 + 电青 + 柠檬黄；扫描线、频率刻度、声波推倒问号。
+   convince —— 由 _gen/build.js 生成（theme: skin:彻底说服）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
    ========================================================================== */
 
-:root{
-  --paper:#F2F1EC;
-  --paper-2:#E4E6E2;
-  --cb-accent:#37A3B8;       /* 电青 */
-  --cb-accent-soft:#D9E9EC;
-  --cb-2:#E0B93F;            /* 柠檬黄 */
-  --cb-2-soft:#F6ECC9;
-  --cb-3:#6C7F8C;
-  --cb-3-soft:#E3E8EA;
-  --ink:#141C24;
-  --deep:#101A24;
-  --cb-deep:#101A24;
-
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:20px;
-  --radius-md:14px;
-}
-
-/* ---------- 全页：极淡扫描线 + 右下角光晕 ---------- */
-body{
-  background:#0B1116;
-}
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    radial-gradient(circle at 88% 92%, rgba(55,163,184,.18) 0, rgba(55,163,184,.06) 24%, transparent 52%),
-    repeating-linear-gradient(0deg,
-      rgba(242,241,236,.035) 0 1px,
-      transparent 1px 6px);
-}
-.page{
-  background-color:var(--paper);
-  background-image:
-    radial-gradient(circle at 88% 96%, rgba(55,163,184,.1), transparent 46%),
-    repeating-linear-gradient(0deg,
-      rgba(20,28,36,.026) 0 1px,
-      transparent 1px 5px);
-  box-shadow:
-    0 0 0 2px #0A1015,
-    10px 10px 0 rgba(55,163,184,.55),
-    -3px 3px 0 rgba(224,185,63,.55),
-    0 30px 80px rgba(0,0,0,.7);
-}
-
-/* ---------- hero：午夜蓝电台 ---------- */
 .hero{
-  position:relative;
-  padding:74px 46px 52px;
-  color:#F2F1EC;
-  border-bottom:1px solid rgba(242,241,236,.16);
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 82% 8%, rgba(55,163,184,.16), transparent 55%),
-    linear-gradient(178deg,#101A24 0%,#0E1720 62%,#0B1319 100%);
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero::before{
-  content:"";
-  position:absolute;inset:0;
-  pointer-events:none;
-  background-image:repeating-linear-gradient(0deg,
-    rgba(55,163,184,.09) 0 1px,
-    transparent 1px 4px);
-  opacity:.55;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-.hero::after{
-  content:"ON AIR";
-  position:absolute;right:-26px;bottom:-24px;
-  font-family:"Arial Black",Impact,Helvetica,Arial,sans-serif;
-  font-weight:900;font-size:158px;line-height:.8;
-  letter-spacing:-.045em;
-  color:rgba(55,163,184,.07);
-  white-space:nowrap;
-  pointer-events:none;
-  z-index:0;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.hero-inner{position:relative;z-index:2;max-width:900px;margin:0 auto;text-align:left;}
-
-.hero-kicker{
-  font-family:Consolas,"Courier New",monospace;
-  font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;
-  color:#54C0D2;
-  opacity:0;animation:cvFadeIn .7s ease-out .1s forwards;
-}
-.word-line{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-top:10px;}
 .word-anim{
   display:inline-block;
-  font-family:"Arial Black","Helvetica Neue",Helvetica,Arial,sans-serif;
-  font-size:112px;font-weight:900;line-height:1;letter-spacing:-.035em;
-  color:#F2F1EC;
-  filter:drop-shadow(0 0 18px rgba(55,163,184,.3));
-  text-shadow:0 0 26px rgba(55,163,184,.28);
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:cvTune .92s cubic-bezier(.2,.9,.25,1) forwards;
-  transition:transform .25s ease,color .25s ease;
-  will-change:transform;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-.word-anim .l1{animation-delay:.10s;}
-.word-anim .l2{animation-delay:.17s;}
-.word-anim .l3{animation-delay:.24s;}
-.word-anim .l4{animation-delay:.31s;}
-.word-anim .l5{animation-delay:.38s;}
-.word-anim .l6{animation-delay:.45s;}
-.word-anim .l7{animation-delay:.52s;}
-.word-anim .l8{animation-delay:.59s;}
-@keyframes cvTune{
-  0%{opacity:0;transform:translateX(96px) skewX(-16deg);filter:blur(7px);}
-  44%{opacity:1;transform:translateX(-6px) skewX(5deg);filter:blur(0);}
-  56%{transform:translateX(4px) skewX(-3deg);}
-  68%{transform:translateX(-2px) skewX(2deg);}
-  80%{transform:translateX(1px) skewX(-1deg);}
-  100%{opacity:1;transform:translateX(0) skewX(0);filter:blur(0);}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--cb-2);
-  transform:translateY(-6px);
-  text-shadow:0 0 18px rgba(224,185,63,.45);
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
 }
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
 
-.speak-btn{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:44px;height:44px;flex:none;margin:0 0 12px 0;
-  background:var(--cb-2);border:2px solid #0B1116;border-radius:50%;
-  cursor:pointer;font-size:17px;
-  box-shadow:0 0 0 4px rgba(55,163,184,.18);
-  transition:transform .25s cubic-bezier(.34,1.56,.64,1);
-}
-.speak-btn:hover{transform:translateY(-2px) rotate(8deg);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-
-.hero-foot{
-  display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;
-  margin-top:24px;padding-top:18px;
-  border-top:1px dashed rgba(242,241,236,.22);
-  opacity:0;animation:cvFadeIn .8s ease-out 1.05s forwards;
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
 .ipa-anim{
-  display:inline-block;
-  margin:0;
-  font-family:Consolas,"Courier New",monospace;
-  font-size:12.5px;font-weight:700;letter-spacing:.04em;
-  color:#BFE3EA;
-  background:rgba(55,163,184,.1);
-  border:1px solid rgba(55,163,184,.55);
-  border-radius:2px;
-  padding:4px 10px;
-  cursor:pointer;
-  transform:none;
-  box-shadow:none;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
 }
 .pos-anim{
-  display:inline-block;
-  margin:0;
-  font-family:Consolas,"Courier New",monospace;
-  font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--ink);background:var(--cb-2);
-  border:0;border-radius:2px;
-  padding:4px 10px;
-  transform:rotate(-1.5deg);
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
 }
 .spell-hint{
-  display:inline-block;
-  margin:0;
-  font-family:Consolas,"Courier New",monospace;
-  font-size:12px;letter-spacing:.06em;text-transform:none!important;
-  color:rgba(242,241,236,.78);
-  background:none;border:0;border-left:2px solid var(--cb-2);
-  border-radius:0;box-shadow:none;
-  padding:3px 0 3px 11px;
-  transform:none;
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
-@keyframes cvFadeIn{to{opacity:1;}}
+.speak-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
+}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
 
-/* ---------- 区块标题：等宽字 + 柠檬黄下划线 + 两位编号 ---------- */
-.section-title{
-  display:flex!important;align-items:center;gap:10px;
-  width:100%!important;
-  padding:0 0 9px!important;
-  margin:0 0 22px!important;
-  background:none!important;
-  border:0!important;
-  border-bottom:2px solid var(--cb-2)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  font-family:Consolas,"Courier New",monospace!important;
-  font-size:15px!important;font-weight:700!important;
-  letter-spacing:.2em;
-  color:var(--ink);
-}
-.section-title::after{
-  content:"";flex:1;height:1px;margin-left:4px;
-  background:repeating-linear-gradient(90deg,
-    rgba(20,28,36,.22) 0 2px, transparent 2px 6px);
-}
-.section-title .num{
-  display:inline-block!important;
-  width:auto!important;height:auto!important;flex:none;
-  padding:0!important;
-  background:none!important;color:var(--cb-accent)!important;
-  border-radius:0!important;
-  font-family:Consolas,"Courier New",monospace!important;
-  font-size:11px!important;font-weight:700!important;letter-spacing:.1em;
-}
-.section:nth-of-type(even) .section-title,
-.section:nth-of-type(3n) .section-title{
-  background:none!important;transform:none!important;
-}
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
 
-/* ---------- 1 词根 · 词族 ---------- */
-.root-family{
-  background:#FBFAF6;
-  border:1px solid rgba(20,28,36,.16);
-  border-radius:8px;
-  box-shadow:none;
-  padding:24px 22px;
-}
-.root-line{
-  background:var(--cb-accent-soft);
-  border:0;border-left:3px solid var(--cb-accent);
-  border-radius:0;
-  text-align:left;
-  font-size:16px;line-height:2;
-  padding:14px 18px;
-  margin-bottom:20px;
-}
-.root-line .stem{
-  background:var(--cb-accent);color:#08141A;
-  border:0;border-radius:2px;transform:none;
-  font-family:Consolas,"Courier New",monospace;
-  padding:2px 8px;margin:0 2px;
-}
-.root-line .affix{
-  background:var(--cb-2);color:var(--ink);
-  border:0;border-radius:2px;transform:none;
-  font-family:Consolas,"Courier New",monospace;
-  padding:2px 8px;margin:0 2px;
-}
-.fam-grid{gap:9px;}
-.fam-card{
-  background:#fff;
-  border:1px solid rgba(20,28,36,.18);
-  border-radius:3px;
-  box-shadow:none;
-  padding:10px 12px;
-}
-.fam-card:hover{transform:translateY(-2px);border-color:var(--cb-accent);}
-.fam-card .pos{
-  background:var(--ink);color:#F2F1EC;
-  border-radius:2px;
-  font-family:Consolas,"Courier New",monospace;
-  letter-spacing:.06em;
-  font-size:9.5px;
-}
-.fam-card .w{
-  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
-  font-weight:800;font-size:15px;color:var(--ink);
-}
-.fam-card .w .hl{color:var(--cb-accent);}
-.fam-card .p{
-  font-family:Consolas,"Courier New",monospace;
-  color:#6C7F8C;font-size:10.5px;
-}
-.fam-card .m{font-size:12px;color:#4B5860;}
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
 
-/* ---------- 2 意象卡：深蓝声波 ---------- */
-.image-card{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) 300px!important;
-  gap:24px!important;
-  align-items:center!important;
-  background:linear-gradient(160deg,#101A24 0%,#0E1720 70%,#0B1319 100%)!important;
-  color:#E9EFF0!important;
-  border:1px solid rgba(55,163,184,.42)!important;
-  border-radius:12px!important;
-  box-shadow:0 12px 32px rgba(11,17,22,.35)!important;
-  padding:28px 28px!important;
-  transform:none!important;
-  overflow:visible!important;
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
-.image-card .ic-label{
-  background:var(--cb-2)!important;color:var(--ink)!important;
-  border:0!important;border-radius:2px!important;
-  font-family:Consolas,"Courier New",monospace!important;
-  font-size:10px!important;font-weight:700!important;letter-spacing:.22em;
-  padding:3px 9px!important;margin-bottom:14px!important;
-  transform:none!important;
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-.image-card .ic-main{
-  color:#F2F1EC;
-  font-size:20px;line-height:1.75;
-  margin:0 0 12px;
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-.image-card .ic-main .hl{
-  background:none!important;color:var(--cb-2)!important;
-  padding:0!important;border-radius:0!important;
-  border-bottom:2px solid var(--cb-2);
-}
-.image-card .ic-sub{
-  color:rgba(242,241,236,.72)!important;
-  font-size:13.5px;line-height:1.9;margin:0;
-}
-.image-card .ic-sub b{color:#BFE3EA;font-weight:700;}
-.image-card .ic-svg{
-  width:100%!important;height:auto!important;
-  max-width:320px!important;margin:0 auto!important;
-}
-.image-card .ic-svg svg{
-  display:block;width:100%!important;height:auto!important;
-  max-width:320px;overflow:visible;
-}
-.cv-head{
-  fill:#16242F;stroke:#37A3B8;stroke-width:2.2;
-  stroke-linejoin:round;
-}
-.cv-eye{fill:#E0B93F;}
-.cv-wave{
-  fill:none;stroke:#37A3B8;stroke-width:2.4;stroke-linecap:round;
-  transform-box:view-box;transform-origin:176px 160px;
-  animation:cvEmit 3.4s ease-out infinite;
-}
-.cv-w2{animation-delay:.45s;}
-.cv-w3{animation-delay:.9s;}
-@keyframes cvEmit{
-  0%{opacity:0;transform:scale(.88);}
-  18%{opacity:.95;}
-  60%{opacity:.5;}
-  100%{opacity:0;transform:scale(1.12);}
-}
-.cv-qbox{
-  opacity:0;
-  transform-box:view-box;transform-origin:256px 128px;
-  animation:cvSlip 3.4s cubic-bezier(.3,1.2,.5,1) .8s forwards;
-}
-@keyframes cvSlip{
-  0%{opacity:0;transform:translate(28px,-8px) rotate(-7deg);}
-  16%{opacity:1;transform:translate(0,0) rotate(-2deg);}
-  28%{transform:rotate(6deg);}
-  38%{transform:rotate(-3deg);}
-  50%{transform:rotate(3deg);}
-  66%{transform:rotate(15deg) translate(3px,4px);}
-  100%{opacity:1;transform:rotate(23deg) translate(7px,10px);}
-}
-.cv-qrect{fill:#0B1319;stroke:#E0B93F;stroke-width:2.4;}
-.cv-crack{fill:none;stroke:#E0B93F;stroke-width:1.5;stroke-linecap:round;}
-.cv-qmark{
-  font-family:"Arial Black",Arial,sans-serif;
-  font-size:30px;fill:#F2F1EC;
-}
-.cv-base{stroke:rgba(55,163,184,.3);stroke-width:1;stroke-dasharray:2 7;}
-.cv-cap{
-  font-family:Consolas,"Courier New",monospace;
-  font-size:7.5px;letter-spacing:.2em;fill:rgba(84,192,210,.7);
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-/* ---------- 3 核心搭配：电台频率刻度 ---------- */
-.collocations{
-  counter-reset:cvfm;
-  display:block!important;
-  border-top:1px solid rgba(20,28,36,.2);
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-.collo{
-  counter-increment:cvfm;
-  display:grid!important;
-  grid-template-columns:56px minmax(0,1fr) auto;
-  align-items:baseline;
-  gap:14px;
-  background:none!important;
-  border:0!important;
-  border-bottom:1px solid rgba(20,28,36,.16)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  padding:15px 4px!important;
-  overflow:visible!important;
-  transform:none!important;
-  transition:background .25s;
-}
-.collo::before{
-  content:"FM " counter(cvfm,decimal-leading-zero);
-  position:static!important;
-  left:auto!important;top:auto!important;bottom:auto!important;
-  width:auto!important;height:auto!important;
-  background:none!important;
-  display:block;
-  color:var(--cb-accent);
-  font-family:Consolas,"Courier New",monospace;
-  font-size:10.5px;font-weight:700;letter-spacing:.08em;
-}
-.collo .pattern{
-  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
-  font-weight:800;font-size:15px;line-height:1.5;
-  color:var(--ink);
-  background:none!important;
-  white-space:normal!important;
-  padding:0!important;margin:0!important;
-  border-radius:0!important;
-  flex-shrink:1!important;
-}
-.collo .meaning{
-  font-size:12.5px;line-height:1.6;
-  color:#5F6B74;
-  text-align:right;
-  white-space:nowrap;
-}
-.collo:hover{
-  background:rgba(224,185,63,.12)!important;
-  transform:none!important;
-  box-shadow:none!important;
-}
-.collo:hover::before{width:auto!important;}
-.collo:last-child{border-bottom:2px solid var(--ink)!important;}
-
-/* ---------- 4 真题例句 ---------- */
-.real-exs{gap:14px;}
-.real-ex{
-  background:#FBFAF6!important;
-  border:1px solid rgba(20,28,36,.16)!important;
-  border-left:4px solid var(--cb-accent)!important;
-  border-radius:0 10px 10px 0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  padding:18px 22px!important;
-}
-.real-ex:nth-child(even){transform:none!important;}
-.real-ex:hover{transform:none!important;box-shadow:0 8px 20px rgba(20,28,36,.08)!important;}
-.real-ex::before{display:none!important;}
-.real-ex .src{
-  background:var(--ink)!important;
-  color:#F2F1EC!important;
-  border:0!important;border-radius:2px!important;
-  font-family:Consolas,"Courier New",monospace!important;
-  font-size:9.5px!important;font-weight:700!important;letter-spacing:.16em;
-  padding:3px 9px!important;
-  margin-bottom:10px!important;
-}
-.real-ex .en{
-  font-family:Georgia,"Songti SC",serif;
-  font-size:16px;line-height:1.8;
-  margin:0 0 9px;
-}
-.real-ex .en .hl{
-  background:linear-gradient(180deg,transparent 62%,rgba(224,185,63,.55) 62%)!important;
-  color:var(--ink)!important;
-  padding:0 2px!important;border-radius:0!important;
-  font-weight:900;font-style:normal;
-}
-.real-ex .cn{
-  color:#5F6B74;
-  border-left:2px solid var(--cb-2);
-  padding-left:12px;
-  font-size:13px;
-}
-
-/* ---------- 5 易错提醒 ---------- */
-.pitfall{
-  background:#FBFAF6!important;
-  border:1px solid rgba(20,28,36,.16)!important;
-  border-radius:6px!important;
-  box-shadow:6px 6px 0 rgba(55,163,184,.14)!important;
-  padding:26px 28px!important;
-  transform:none!important;
-}
-.pitfall::before{
-  height:5px!important;
-  background-size:auto!important;
-  border-bottom:0!important;
-  background-image:repeating-linear-gradient(90deg,
-    var(--cb-2) 0 16px, transparent 16px 30px)!important;
-  opacity:.9;
-}
-.pitfall-item{
-  background:#fff!important;
-  border-left:4px solid var(--cb-2)!important;
-  border-radius:0 4px 4px 0!important;
-  font-size:14.5px;line-height:1.85;
-  padding:13px 16px;
-}
-.pitfall-item:hover{transform:translateX(5px);}
-.pitfall-item .tip{
-  background:var(--cb-2)!important;
-  color:var(--ink)!important;
-  border:0!important;border-radius:2px!important;
-  font-family:Consolas,"Courier New",monospace;
-  font-size:10.5px!important;font-weight:700;
-  letter-spacing:.06em;
-  padding:2px 8px!important;
-}
-.pitfall-item .wrong{color:#B6452F;}
-.pitfall-item .right{
-  background:var(--cb-accent-soft)!important;
-  color:var(--ink);
-}
-
-/* ---------- 6 易混辨析 ---------- */
-.compare-table{border-spacing:0 7px;font-size:14.5px;}
-.compare-table tbody tr{filter:none!important;}
-.compare-table tbody tr:hover{filter:none!important;transform:none!important;}
-.compare-table td{
-  background:#FBFAF6;
-  border-top:1px solid rgba(20,28,36,.2);
-  border-bottom:1px solid rgba(20,28,36,.2);
-  padding:13px 16px;
-}
-.compare-table td:first-child{
-  background:#EDF0EF;
-  border-left:1px solid rgba(20,28,36,.2);
-  border-radius:4px 0 0 4px!important;
-  font-family:Consolas,"Courier New",monospace;
-  font-size:15px;
-  width:132px;
-}
-.compare-table td:last-child{
-  border-right:1px solid rgba(20,28,36,.2);
-  border-radius:0 4px 4px 0!important;
-}
-.compare-table .chant{
-  font-size:12.5px;
-  color:#3E7E8C;
-  font-style:normal;
-  font-weight:700;
-}
-.compare-table tr.highlight td{background:var(--cb-2-soft)!important;}
-.compare-table tr.highlight td:first-child{
-  background:var(--cb-2)!important;
-  color:var(--ink)!important;
-}
-.compare-table tr.highlight td:first-child::after{content:"★";color:var(--ink)!important;}
-
-/* ---------- 7 首字母填空 ---------- */
-.self-test .hint{
-  background:#EDF0EF!important;
-  border:1px dashed rgba(20,28,36,.35)!important;
-  border-radius:4px!important;
-  font-size:13.5px;
-}
-.fill-item{
-  background:#FBFAF6!important;
-  border:1px solid rgba(20,28,36,.16)!important;
-  border-left:3px solid var(--cb-accent)!important;
-  border-radius:0 6px 6px 0!important;
-  box-shadow:none!important;
-  padding:16px 20px!important;
-}
-.fill-item:hover{transform:none!important;box-shadow:0 6px 16px rgba(20,28,36,.07)!important;}
-.fill-sentence{font-size:16px;line-height:1.95;}
-.first-letter{
-  color:var(--cb-accent);
-  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
-  font-weight:900;
-}
-.blank{
-  border-bottom-color:var(--cb-accent);
-  font-family:Consolas,"Courier New",monospace;
-  font-size:15px;
-}
-.blank:hover{background:var(--cb-2-soft);border-color:var(--cb-2);}
-.blank.revealed{
-  color:var(--ink);
-  background:var(--cb-2-soft);
-  border-color:var(--cb-2);
-  border-radius:3px 3px 0 0;
-}
-.fill-hint{font-size:12.5px;opacity:.8;}
-.fill-hint b{color:#3E7E8C;}
-
-/* ---------- 8 造句练习 ---------- */
-.write-practice{
-  background:#EDF0EF!important;
-  border:1px solid rgba(20,28,36,.18)!important;
-  border-radius:6px!important;
-  box-shadow:6px 6px 0 rgba(224,185,63,.28)!important;
-  transform:none!important;
-}
-.write-practice .wp-hint{font-size:13.5px;}
-.write-practice textarea{
-  background:#FBFAF6;
-  border:1px solid rgba(20,28,36,.25);
-  border-radius:4px;
-  box-shadow:inset 0 1px 3px rgba(20,28,36,.06);
-}
-.write-practice textarea:focus{
-  box-shadow:0 0 0 3px rgba(55,163,184,.35);
-}
-.wp-btn{
-  background:var(--ink);color:#F2F1EC;
-  border:0;border-radius:3px;
-  box-shadow:none;
-  font-family:Consolas,"Courier New",monospace;
-  letter-spacing:.06em;
-}
-.wp-btn:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--cb-2);}
-.wp-btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(20,28,36,.35);}
-.wp-saved{color:var(--cb-accent);font-family:Consolas,monospace;}
-
-/* ---------- 9 复习打卡 ---------- */
-.review-day{
-  background:#FBFAF6!important;
-  border:1px solid rgba(20,28,36,.18)!important;
-  border-radius:4px!important;
-  box-shadow:none!important;
-  padding:18px 8px 16px;
-}
-.review-day:hover{
-  transform:translateY(-3px)!important;
-  box-shadow:0 6px 0 rgba(55,163,184,.25)!important;
-}
-.review-day.done{
-  background:var(--cb-2)!important;
-  border-color:var(--ink)!important;
-}
-.review-day.done::after{color:var(--cb-accent)!important;}
-.review-day .day{
-  font-family:Consolas,"Courier New",monospace;
-  font-size:26px;
-}
-.review-day .task{font-size:11.5px;}
-.review-tip{font-size:12px;}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
 
 @media (max-width:640px){
-  .hero{padding:44px 18px 34px;}
-  .word-anim{font-size:52px;letter-spacing:-.03em;}
-  .hero::after{font-size:66px;right:-10px;bottom:-6px;}
-  .word-line{gap:8px;}
-  .speak-btn{width:34px;height:34px;font-size:14px;margin-bottom:8px;}
-  .pos-anim,.ipa-anim{font-size:11px;}
-  .spell-hint{font-size:11px;letter-spacing:.02em;}
-  .section-title{font-size:13px!important;letter-spacing:.14em;}
-  .image-card{
-    grid-template-columns:minmax(0,1fr)!important;
-    padding:20px 16px!important;
-    gap:16px!important;
-  }
-  .image-card .ic-main{font-size:17px!important;}
-  .image-card .ic-sub{font-size:12.5px!important;}
-  .image-card .ic-svg{
-    width:100%!important;max-width:100%!important;
-    height:auto!important;aspect-ratio:auto!important;
-  }
-  .image-card .ic-svg svg{
-    width:100%!important;height:auto!important;
-    max-width:300px!important;overflow:visible!important;
-  }
-  .collo{
-    grid-template-columns:38px minmax(0,1fr)!important;
-    gap:4px 10px!important;
-    padding:12px 2px!important;
-  }
-  .collo::before{font-size:9.5px;}
-  .collo .pattern{font-size:14px!important;padding:0!important;}
-  .collo .meaning{
-    grid-column:2;
-    text-align:left!important;
-    white-space:normal!important;
-    font-size:12px!important;
-  }
-  .compare-table td{font-size:12.5px!important;}
-  .compare-table td:first-child{width:auto!important;font-size:13px!important;}
-  .compare-table .chant{font-size:11.5px!important;}
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){
-  .hero{padding:92px 66px 64px;}
-  .word-anim{font-size:136px;}
-  .hero::after{font-size:196px;}
-  .image-card{grid-template-columns:1.2fr 320px!important;padding:36px 34px!important;}
+
+/* 皮肤：彻底说服 —— hero:paper / font:sans / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:76px;
+  --word-size-sm:36px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kconTilt .88s cubic-bezier(.24,1.3,.4,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#A8793C;}
+.word-anim .l2{animation-delay:0.11s;color:#7A4A5A;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#A8793C;}
+.word-anim .l5{animation-delay:0.32s;color:#7A4A5A;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#A8793C;}
+.word-anim .l8{animation-delay:0.53s;color:#7A4A5A;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#A8793C;}
+.word-anim .l11{animation-delay:0.74s;color:#7A4A5A;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#A8793C;}
+.word-anim .l14{animation-delay:0.95s;color:#7A4A5A;}
+@keyframes kconTilt{0%{opacity:0;transform:translateY(-12px) rotate(-7deg);}100%{opacity:1;transform:translateY(0) rotate(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
 
@@ -695,19 +239,23 @@ body::before{
 <article class="page">
 
   <section class="hero">
+    <div class="hero-art hero-art--beam" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft" d="M0 0h156L62 122H0z"/>
+        <path class="kit-soft" d="M900 0H744L838 122h62z"/>
+        <path class="kit-line dim" d="M156 0L62 122M744 0L838 122"/>
+      </svg>
+    </div>
     <div class="hero-inner">
-      <div class="hero-kicker">FM 88.7 &nbsp;/&nbsp; NIGHT WAVE &nbsp;/&nbsp; NO.03</div>
-      <div class="word-line">
-        <div class="word-anim" aria-label="convince">
-          <span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">v</span><span class="letter l5">i</span><span class="letter l6">n</span><span class="letter l7">c</span><span class="letter l8">e</span>
-        </div>
+      <div class="word-row">
+        <span class="word-anim" aria-label="convince"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">v</span><span class="letter l5">i</span><span class="letter l6">n</span><span class="letter l7">c</span><span class="letter l8">e</span></span>
         <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="hero-foot">
-        <span class="ipa-anim" id="ipaBtn">英 /kənˈvɪns/ &nbsp;·&nbsp; 美 /kənˈvɪns/</span>
-        <span class="pos-anim">v.</span>
-        <span class="spell-hint">convince &nbsp; 使确信 · 说服 · 使信服</span>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /kənˈvɪns/ &nbsp;·&nbsp; 美 /kənˈvɪns/</div>
+        <div class="pos-anim">v.</div>
       </div>
+      <div class="spell-hint">convince &nbsp; 使确信 · 说服</div>
     </div>
   </section>
 
@@ -715,152 +263,148 @@ body::before{
 
     <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title"><span class="num">01</span><span>词根 · 词族</span></h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">con-</span>（完全）+ <span class="affix">vinc</span>（征服、战胜）&nbsp;→&nbsp; 彻底征服对方的想法 → <b>使确信 · 说服</b>
+          <span class="stem stem-long">con-（完全）+ vince（征服）</span>（彻底说服）&nbsp;→&nbsp; "画面里男人展示成果让女士信服" → <b>使确信</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">convincing</div><div class="p">/kənˈvɪnsɪŋ/</div><div class="m">有说服力的</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">convinced</div><div class="p">/kənˈvɪnst/</div><div class="m">确信的；被说服的</div></div>
-          <div class="fam-card"><div class="pos">adv.</div><div class="w">convincingly</div><div class="p">/kənˈvɪnsɪŋli/</div><div class="m">令人信服地</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">unconvincing</div><div class="p">/ˌʌnkənˈvɪnsɪŋ/</div><div class="m">缺乏说服力的</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">unconvinced</div><div class="p">/ˌʌnkənˈvɪnst/</div><div class="m">未被说服的</div></div>
-          <div class="fam-card"><div class="pos">n.</div><div class="w">conviction</div><div class="p">/kənˈvɪkʃn/</div><div class="m">坚信；定罪</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">convince</div><div class="p">/kənˈvɪns/</div><div class="m">说服</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">convinced</div><div class="p">/kənˈvɪnst/</div><div class="m">确信的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">convincing</div><div class="p">/kənˈvɪnsɪŋ/</div><div class="m">令人信服的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">conviction</div><div class="p">/kənˈvɪkʃn/</div><div class="m">信念</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">invince</div><div class="p">/ɪnˈvɪns/</div><div class="m">征服</div></div>
           <div class="fam-card"><div class="pos">adj.</div><div class="w">invincible</div><div class="p">/ɪnˈvɪnsəbl/</div><div class="m">不可战胜的</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">vincible</div><div class="p">/ˈvɪnsəbl/</div><div class="m">可战胜的</div></div>
         </div>
       </div>
     </section>
 
     <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title"><span class="num">02</span><span>意象卡 · 一句话记住</span></h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">convince</span> = 园丁把整团根举到人眼前，抖掉泥土给她看，她看完点了点头——这下信了。</p>
-          <p class="ic-sub">con-（完全）+ vince（征服、证明）→ 把对方说服到完全相信：使信服、说服。</p>
+          <p class="ic-main"><span class="hl">convince</span> = 一名男子向女士展示手中的成果，女士认真倾听，逐渐被说服。</p>
+          <p class="ic-sub">彻底征服疑虑</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/convince.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/convince.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
     <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title"><span class="num">03</span><span>核心搭配 · 语块记忆</span></h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">convince sb of sth</div><div class="meaning">使某人相信某事</div></div>
-        <div class="collo"><div class="pattern">convince sb to do sth</div><div class="meaning">说服某人做某事</div></div>
-        <div class="collo"><div class="pattern">convince yourself</div><div class="meaning">说服自己；让自己相信</div></div>
-        <div class="collo"><div class="pattern">be convinced that…</div><div class="meaning">确信……</div></div>
-        <div class="collo"><div class="pattern">a convincing argument</div><div class="meaning">有说服力的论据</div></div>
-        <div class="collo"><div class="pattern">utterly convinced</div><div class="meaning">完全确信的</div></div>
+        <div class="collo"><div class="pattern">convince sb of</div><div class="meaning">使某人相信</div></div>
+        <div class="collo"><div class="pattern">convince sb to do</div><div class="meaning">说服某人做</div></div>
+        <div class="collo"><div class="pattern">be convinced that</div><div class="meaning">确信</div></div>
+        <div class="collo"><div class="pattern">a convincing argument</div><div class="meaning">有说服力的论点</div></div>
+        <div class="collo"><div class="pattern">convince oneself</div><div class="meaning">使自己在确信</div></div>
       </div>
     </section>
 
     <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title"><span class="num">04</span><span>真题例句 · 语境记忆</span></h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2022 四级阅读</div>
-          <p class="en">It is hard to <em class="hl">convince</em> people that a habit they trust is actually hurting them.</p>
-          <p class="cn">很难让人相信，一个他们信赖的习惯其实正在伤害他们。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">I tried to <em class="hl">convince</em> him of the truth.</p>
+          <p class="cn">我试图使他相信真相。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级阅读</div>
-          <p class="en">After reading the report, she was <em class="hl">convinced</em> that the plan would work.</p>
-          <p class="cn">读完报告后，她确信这个方案会奏效。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Her explanation was <em class="hl">convince</em>ing.</p>
+          <p class="cn">她的解释令人信服。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 考研英语 · 阅读</div>
-          <p class="en">A <em class="hl">convincing</em> argument rests on evidence, not on a louder voice.</p>
-          <p class="cn">有说服力的论证靠证据，而不是靠更大的嗓门。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">He <em class="hl">convince</em>d me to buy the car.</p>
+          <p class="cn">他说服我买了那辆车。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2019 四级翻译</div>
-          <p class="en">He spoke so <em class="hl">convincingly</em> that even his critics changed their minds.</p>
-          <p class="cn">他说得如此令人信服，连批评他的人都改变了看法。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">I am <em class="hl">convince</em>d that it works.</p>
+          <p class="cn">我确信它有效。</p>
         </div>
       </div>
     </section>
 
     <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title"><span class="num">05</span><span>易错提醒 · 先防错</span></h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">搭配</span>
-          convince 后面不能接 to believe，别说“说服某人相信”就用 believe。<br>
-          <span class="wrong">convince him to believe the story</span> → <span class="right">convince him of the story / convince him that it is true</span>
+          <span class="tip">convince sb of sth</span>
+          使某人相信某事。<br>
+          <span class="wrong">convince sb sth</span> → <span class="right">convince sb of sth</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">词性</span>
-          convincing 修饰事物，convinced 修饰人：论据令人信服，人感到确信。<br>
-          <span class="wrong">I am convincing that he is right.</span> → <span class="right">I am convinced that he is right.</span>
+          <span class="tip">convince sb to do</span>
+          说服某人做。<br>
+          <span class="wrong">convince sb doing</span> → <span class="right">convince sb to do</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          两个 c 中间夹一个 o，结尾是 -ce，不是 -se。<br>
-          <span class="wrong">convice / convinse</span> → <span class="right">convince</span>
+          <span class="tip">形容词区分</span>
+          convinced 人确信；convincing 事令人信服。<br>
+          <span class="wrong">a convinced speech</span> → <span class="right">a convincing speech</span>
         </div>
       </div>
     </section>
 
     <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title"><span class="num">06</span><span>易混辨析 · 一句话区分</span></h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>convince</td><td>用证据或情感让人彻底信服</td><td class="chant">彻底打赢想法</td>
-          </tr>
-          <tr><td>persuade</td><td>侧重劝服对方去做，动作导向</td><td class="chant">persuade 劝人做</td></tr>
-          <tr><td>advise</td><td>只给建议，不保证对方接受</td><td class="chant">advise 只是建议</td></tr>
-          <tr><td>urge</td><td>强烈催促，语气最急</td><td class="chant">urge 催着做</td></tr>
-          <tr><td>assure</td><td>让人放心，消除担忧</td><td class="chant">assure 让人安心</td></tr>
+          <tr class="highlight"><td>convince</td><td>说服</td><td class="chant">convince sb of</td></tr>
+          <tr><td>persuade</td><td>劝说</td><td class="chant">persuade sb to do</td></tr>
+          <tr><td>assure</td><td>使确信</td><td class="chant">assure sb that</td></tr>
+          <tr><td>prove</td><td>证明</td><td class="chant">prove that</td></tr>
+          <tr><td>believe</td><td>相信</td><td class="chant">believe in</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：说服 convince，劝说 persuade，使确信 assure，证明 prove，相信 believe。</p>
     </section>
 
     <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title"><span class="num">07</span><span>首字母填空 · 提取练习</span></h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">It took the lawyer two hours to <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvince</span> the jury of his innocence.</p>
-          <p class="fill-hint">提示：<b>convince sb of sth</b>，使某人相信某事。</p>
+          <p class="fill-sentence">I tried to <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvince</span> him of the truth.</p>
+          <p class="fill-hint">提示：<b>说服</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">I am <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvinced</span> that hard work will finally pay off.</p>
-          <p class="fill-hint">提示：<b>be convinced that…</b>，人作主语用 -ed 形式。</p>
+          <p class="fill-sentence">Her explanation was <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvincing</span>.</p>
+          <p class="fill-hint">提示：<b>令人信服的</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">She made a <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvincing</span> argument for changing the plan.</p>
-          <p class="fill-hint">提示：<b>a convincing argument</b>，论据本身“令人信服”。</p>
+          <p class="fill-sentence">He <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvinced</span>d me to buy the car.</p>
+          <p class="fill-hint">提示：<b>说服</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">He spoke so <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvincingly</span> that everyone in the room agreed.</p>
-          <p class="fill-hint">提示：修饰动词 spoke，用副词 <b>convincingly</b>。</p>
+          <p class="fill-sentence">I am <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvinced</span>d that it works.</p>
+          <p class="fill-hint">提示：<b>确信的</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Her voice carried real <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onviction</span>, and no one doubted her.</p>
-          <p class="fill-hint">提示：名词形式 <b>conviction</b>，坚信；定罪。</p>
+          <p class="fill-sentence">We need a <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">onvincing</span> argument.</p>
+          <p class="fill-hint">提示：<b>有说服力的</b></p>
         </div>
       </div>
     </section>
 
     <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title"><span class="num">08</span><span>造句练习 · 产出</span></h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
         <p class="wp-hint">用 <b>convince</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
-        <textarea id="mySentence" placeholder="The data convinced me that an hour of review beats three hours of cramming."></textarea>
+        <textarea id="mySentence" placeholder="I tried to {{w}} him of the truth."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -871,12 +415,12 @@ body::before{
 
     <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title"><span class="num">09</span><span>复习打卡 · 点击标记</span></h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>听两遍 + 记住画面</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>默写 6 个搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>用它造 3 句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复盘 -ing / -ed</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述男人展示成果说服女士的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 con 完全 + vince 征服</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>convince sb of / to do</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>convinced vs convincing</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

@@ -1,0 +1,204 @@
+{
+  "word": "jeans",
+  "ipaUK": "dʒiːnz",
+  "ipaUS": "dʒiːnz",
+  "pos": "n.",
+  "gloss": "牛仔裤",
+  "skin": {
+    "name": "牛仔裤",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "jean（斜纹布）+ s",
+    "origin": "斜纹布做的裤子",
+    "sense": "画面里一条蓝色牛仔裤挂在椅子上"
+  },
+  "scene": {
+    "main": "一条蓝色牛仔裤搭在木椅子上，水洗的纹路清晰可见",
+    "sub": "斜纹布做的裤子",
+    "template": "jeans",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "jeans",
+      "p": "/dʒiːnz/",
+      "m": "牛仔裤"
+    },
+    {
+      "pos": "n.",
+      "w": "trousers",
+      "p": "/ˈtraʊzəz/",
+      "m": "裤子"
+    },
+    {
+      "pos": "n.",
+      "w": "pants",
+      "p": "/pænts/",
+      "m": "裤子"
+    },
+    {
+      "pos": "n.",
+      "w": "denim",
+      "p": "/ˈdenɪm/",
+      "m": "斜纹布"
+    },
+    {
+      "pos": "n.",
+      "w": "cotton",
+      "p": "/ˈkɒtn/",
+      "m": "棉"
+    },
+    {
+      "pos": "n.",
+      "w": "shorts",
+      "p": "/ʃɔːts/",
+      "m": "短裤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of jeans",
+      "meaning": "一条牛仔裤"
+    },
+    {
+      "pattern": "blue jeans",
+      "meaning": "蓝色牛仔裤"
+    },
+    {
+      "pattern": "jeans pocket",
+      "meaning": "牛仔裤口袋"
+    },
+    {
+      "pattern": "wear jeans",
+      "meaning": "穿牛仔裤"
+    },
+    {
+      "pattern": "tight jeans",
+      "meaning": "紧身牛仔裤"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore blue {{w}} to school.",
+      "cn": "他穿蓝色牛仔裤上学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These {{w}} fit well.",
+      "cn": "这条牛仔裤很合身。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I bought a pair of {{w}}.",
+      "cn": "我买了一条牛仔裤。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She likes wearing {{w}}.",
+      "cn": "她喜欢穿牛仔裤。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "常用复数 jeans",
+      "text": "一条用 a pair of jeans。",
+      "wrong": "a jeans",
+      "right": "a pair of jeans"
+    },
+    {
+      "tip": "作主语用复数动词",
+      "text": "jeans 作主语用复数。",
+      "wrong": "My jeans is new.",
+      "right": "My jeans are new."
+    },
+    {
+      "tip": "区分 jeans / pants",
+      "text": "jeans 是牛仔布裤，pants 泛指裤子。",
+      "wrong": "denim pants(也行)",
+      "right": "jeans"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "jeans",
+        "牛仔裤",
+        "a pair of jeans"
+      ],
+      [
+        "trousers",
+        "裤子",
+        "a pair of trousers"
+      ],
+      [
+        "pants",
+        "裤子",
+        "a pair of pants"
+      ],
+      [
+        "shorts",
+        "短裤",
+        "a pair of shorts"
+      ],
+      [
+        "denim",
+        "斜纹布",
+        "denim jacket"
+      ]
+    ],
+    "chant": "牛仔裤 jeans，裤子 trousers，裤子 pants，短裤 shorts，斜纹布 denim。"
+  },
+  "fills": [
+    {
+      "sentence": "He wore blue ___ to school.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    },
+    {
+      "sentence": "These ___ fit well.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    },
+    {
+      "sentence": "I bought a pair of ___.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    },
+    {
+      "sentence": "She likes wearing ___.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    },
+    {
+      "sentence": "My ___ are new.",
+      "answer": "jeans",
+      "hint": "牛仔裤"
+    }
+  ],
+  "review": [
+    "复述椅子上挂牛仔裤的画面",
+    "jeans 常用复数",
+    "a pair of jeans",
+    "动词用复数"
+  ],
+  "writeSample": "He wore blue {{w}} to school."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "controversy",
+  "ipaUK": "ˈkɒntrəvɜːsi",
+  "ipaUS": "ˈkɑːntrəvɜːrsəri",
+  "pos": "n.",
+  "gloss": "公开争议 · 争论",
+  "skin": {
+    "name": "争论不休",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "contro（相反）+ vers（转）+ y",
+    "origin": "转向相反的争论",
+    "sense": "画面里两人隔着桌子激烈争论"
+  },
+  "scene": {
+    "main": "两人隔着桌子激烈争论，一人手势激烈，另一人辩护，中间有人试图调停",
+    "sub": "转向相反的争论",
+    "template": "controversy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "controversy",
+      "p": "/ˈkɒntrəvɜːsi/",
+      "m": "争议"
+    },
+    {
+      "pos": "adj.",
+      "w": "controversial",
+      "p": "/ˌkɒntrəˈvɜːʃl/",
+      "m": "有争议的"
+    },
+    {
+      "pos": "adv.",
+      "w": "controversially",
+      "p": "/ˌkɒntrəˈvɜːʃəli/",
+      "m": "有争议地"
+    },
+    {
+      "pos": "v.",
+      "w": "controvert",
+      "p": "/ˈkɒntrəvɜːt/",
+      "m": "辩论"
+    },
+    {
+      "pos": "n.",
+      "w": "conversation",
+      "p": "/ˌkɒnvəˈseɪʃn/",
+      "m": "对话"
+    },
+    {
+      "pos": "n.",
+      "w": "debate",
+      "p": "/dɪˈbeɪt/",
+      "m": "辩论"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a heated controversy",
+      "meaning": "激烈争论"
+    },
+    {
+      "pattern": "cause controversy",
+      "meaning": "引起争议"
+    },
+    {
+      "pattern": "political controversy",
+      "meaning": "政治争议"
+    },
+    {
+      "pattern": "be surrounded by controversy",
+      "meaning": "备受争议"
+    },
+    {
+      "pattern": "resolve a controversy",
+      "meaning": "解决争议"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The decision caused a lot of {{w}}.",
+      "cn": "这个决定引起了很大争议。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a highly {{w}}ial issue.",
+      "cn": "这是个极具争议的问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The book was {{w}}ial.",
+      "cn": "这本书曾引发争议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lasted for weeks.",
+      "cn": "争论持续了数周。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写注意 controversy",
+      "text": "controversy 结尾 -sy。",
+      "wrong": "controversy(拼错)",
+      "right": "controversy"
+    },
+    {
+      "tip": "形容词是 controversial",
+      "text": "有争议的用 controversial。",
+      "wrong": "a controversy issue",
+      "right": "a controversial issue"
+    },
+    {
+      "tip": "可数不可数都行",
+      "text": "一场争论用 a controversy。",
+      "wrong": "a hot controversy",
+      "right": "a heated controversy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "controversy",
+        "争议",
+        "a heated controversy"
+      ],
+      [
+        "debate",
+        "辩论",
+        "a lively debate"
+      ],
+      [
+        "argument",
+        "争论",
+        "have an argument"
+      ],
+      [
+        "dispute",
+        "争端",
+        "a bitter dispute"
+      ],
+      [
+        "discussion",
+        "讨论",
+        "a group discussion"
+      ]
+    ],
+    "chant": "争议 controversy，辩论 debate，争吵 argument，争端 dispute，讨论 discussion。"
+  },
+  "fills": [
+    {
+      "sentence": "The decision caused a lot of ___.",
+      "answer": "controversy",
+      "hint": "争议"
+    },
+    {
+      "sentence": "This is a highly ___ial issue.",
+      "answer": "controversial",
+      "hint": "有争议的"
+    },
+    {
+      "sentence": "The book was ___.",
+      "answer": "controversial",
+      "hint": "有争议的"
+    },
+    {
+      "sentence": "The ___ lasted for weeks.",
+      "answer": "controversy",
+      "hint": "争论"
+    },
+    {
+      "sentence": "It caused a heated ___.",
+      "answer": "controversy",
+      "hint": "争论"
+    }
+  ],
+  "review": [
+    "复述两人激烈争论的画面",
+    "记 contro 相反 + vers 转",
+    "形容词是 controversial",
+    "区分 controversy / debate"
+  ],
+  "writeSample": "The decision caused a lot of {{w}}."
+}

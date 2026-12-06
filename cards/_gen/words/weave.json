@@ -1,0 +1,204 @@
+{
+  "word": "weave",
+  "ipaUK": "wiːv",
+  "ipaUS": "wiːv",
+  "pos": "v.",
+  "gloss": "编织 · 纺 · 编造",
+  "skin": {
+    "name": "编织篮子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "weave（编织）",
+    "origin": "把线交叉编起来",
+    "sense": "画面里女士坐在河边编织篮子"
+  },
+  "scene": {
+    "main": "一位女士坐在河边低头用藤条交叉编织一只篮子，手指上下翻飞",
+    "sub": "把线交叉编起来",
+    "template": "weave",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "weave",
+      "p": "/wiːv/",
+      "m": "编织"
+    },
+    {
+      "pos": "n.",
+      "w": "weaver",
+      "p": "/ˈwiːvə/",
+      "m": "织工"
+    },
+    {
+      "pos": "n.",
+      "w": "weaving",
+      "p": "/ˈwiːvɪŋ/",
+      "m": "编织"
+    },
+    {
+      "pos": "v.",
+      "w": "wove",
+      "p": "/wəʊv/",
+      "m": "编织(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "web",
+      "p": "/web/",
+      "m": "网"
+    },
+    {
+      "pos": "n.",
+      "w": "fabric",
+      "p": "/ˈfæbrɪk/",
+      "m": "织物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "weave a basket",
+      "meaning": "编篮子"
+    },
+    {
+      "pattern": "weave cloth",
+      "meaning": "织布"
+    },
+    {
+      "pattern": "weave a story",
+      "meaning": "编故事"
+    },
+    {
+      "pattern": "weave through",
+      "meaning": "穿梭"
+    },
+    {
+      "pattern": "weave together",
+      "meaning": "编织在一起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She can {{w}} a basket.",
+      "cn": "她会编篮子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The cloth was {{w}}n by hand.",
+      "cn": "这块布是手工织的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}} a story about his trip.",
+      "cn": "他编了个关于旅行的故事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A bird {{w}}s through the trees.",
+      "cn": "一只鸟在树间穿梭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 wove",
+      "text": "不规则动词 wove。",
+      "wrong": "weaved(故事可)",
+      "right": "wove"
+    },
+    {
+      "tip": "过去分词 woven",
+      "text": "完成时用 woven。",
+      "wrong": "has woved",
+      "right": "has woven"
+    },
+    {
+      "tip": "weave a story 编故事",
+      "text": "虚构故事用 weave a story。",
+      "wrong": "write a story(编)",
+      "right": "weave a story"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weave",
+        "编织",
+        "weave cloth"
+      ],
+      [
+        "knit",
+        "针织",
+        "knit a sweater"
+      ],
+      [
+        "spin",
+        "纺纱",
+        "spin wool"
+      ],
+      [
+        "braid",
+        "编辫",
+        "braid hair"
+      ],
+      [
+        "fabricate",
+        "捏造",
+        "fabricate a story"
+      ]
+    ],
+    "chant": "编织 weave，针织 knit，纺纱 spin，编辫 braid，捏造 fabricate。"
+  },
+  "fills": [
+    {
+      "sentence": "She can ___ a basket.",
+      "answer": "weave",
+      "hint": "编织"
+    },
+    {
+      "sentence": "The cloth was ___n by hand.",
+      "answer": "woven",
+      "hint": "织"
+    },
+    {
+      "sentence": "He ___ a story about his trip.",
+      "answer": "wove",
+      "hint": "编造"
+    },
+    {
+      "sentence": "A bird ___s through the trees.",
+      "answer": "weaves",
+      "hint": "穿梭"
+    },
+    {
+      "sentence": "She is a skilled ___.",
+      "answer": "weaver",
+      "hint": "织工"
+    }
+  ],
+  "review": [
+    "复述女士河边编篮子的画面",
+    "记 weave 编织",
+    "不规则 wove/woven",
+    "weave a story 编故事"
+  ],
+  "writeSample": "She can {{w}} a basket."
+}

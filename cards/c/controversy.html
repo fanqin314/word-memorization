@@ -3,620 +3,410 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>controversy · 争议</title>
-<link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 对撞色板 —— controversy = 争议 / 争论 / 论战 */
-  --paper:#F5EFE2;
-  --paper-2:#EBE0CB;
-  --ink:#1A1626;
-  --clash-red:#E63946;
-  --clash-red-soft:#FBDDE0;
-  --clash-blue:#3A7BD5;
-  --clash-blue-soft:#DAE7F7;
-  --spark:#FFB627;
-  --spark-soft:#FFF1CC;
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<title>controversy · 公开争议 · 争论</title>
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--clash-red);
-  --cb-accent-soft:var(--clash-red-soft);
-  --cb-2:var(--clash-blue);
-  --cb-2-soft:var(--clash-blue-soft);
-  --cb-3:var(--spark);
-  --cb-3-soft:var(--spark-soft);
-}
-html,body{margin:0;padding:0;}
-/* 全页：从中劈开的闪电纹理 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    linear-gradient(120deg,
-      rgba(230,57,70,.06) 0%,
-      transparent 48%,
-      transparent 52%,
-      rgba(58,123,213,.06) 100%),
-    repeating-linear-gradient(-30deg,
-      transparent 0 60px,
-      rgba(255,182,39,.05) 60px 62px,
-      transparent 62px 120px);
-  animation:crackShift 20s ease-in-out infinite alternate;
-}
-@keyframes crackShift{
-  0%{ opacity:.7; }
-  100%{ opacity:1; }
-}
-/* 漂浮的对撞碎片 */
-.page-shards{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-.shard{
-  position:absolute;
-  opacity:0;
-  animation:shardDrift linear infinite;
-}
-/* 红方碎片（三角） */
-.shard.red-tri{
-  width:0;height:0;
-  border-left:12px solid transparent;
-  border-right:12px solid transparent;
-  border-bottom:20px solid var(--clash-red);
-  filter:drop-shadow(2px 2px 0 var(--ink));
-}
-/* 蓝方碎片（三角，翻转） */
-.shard.blue-tri{
-  width:0;height:0;
-  border-left:12px solid transparent;
-  border-right:12px solid transparent;
-  border-top:20px solid var(--clash-blue);
-  filter:drop-shadow(2px 2px 0 var(--ink));
-}
-/* 火花星星 */
-.shard.spark{
-  width:20px;height:20px;
-  color:var(--spark);
-  font-size:20px;
-  line-height:20px;
-  text-align:center;
-  -webkit-text-stroke:1.2px var(--ink);
-}
-.shard.spark::before{
-  content:"✦";
-}
-.shard.f1{ left:6%; bottom:-40px; animation-duration:26s; }
-.shard.f2{ left:22%; bottom:-55px; animation-duration:34s; animation-delay:4s; }
-.shard.f3{ left:78%; bottom:-45px; animation-duration:30s; animation-delay:2s; }
-.shard.f4{ left:90%; bottom:-30px; animation-duration:32s; animation-delay:8s; }
-.shard.f5{ left:52%; bottom:-70px; animation-duration:26s; animation-delay:6s; }
-.shard.f6{ left:38%; bottom:-50px; animation-duration:36s; animation-delay:12s; }
-.shard.f7{ left:64%; bottom:-60px; animation-duration:24s; animation-delay:10s; }
-@keyframes shardDrift{
-  0%{ transform:translateY(0) rotate(0); opacity:0; }
-  10%{ opacity:.75; }
-  50%{ transform:translateY(-50vh) rotate(360deg) translateX(30px); }
-  90%{ opacity:.35; }
-  100%{ transform:translateY(-118vh) rotate(720deg) translateX(0); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
+<link rel="stylesheet" href="../../card-base.css">
+
+<style>
+/* ==========================================================================
+   controversy —— 由 _gen/build.js 生成（theme: skin:争论不休）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
+
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    linear-gradient(90deg,
-      #FCE7E9 0%,
-      #FBF6EA 48%,
-      #FBF6EA 52%,
-      #DEEAF8 100%);
-  overflow:hidden;
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--clash-red) 0 22px,
-    transparent 22px 24px,
-    var(--spark) 24px 46px,
-    transparent 46px 48px,
-    var(--clash-blue) 48px 70px,
-    transparent 70px 72px,
-    var(--spark) 72px 94px,
-    transparent 94px 96px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 对撞闪电 */
-.hero-clash{
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-  overflow:hidden;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.clash-svg{width:100%;height:100%;}
-.clash-arrow{
-  fill:none;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-  stroke-dasharray:600;
-  stroke-dashoffset:600;
-  animation:clashDraw 3s ease-out forwards;
-}
-.clash-arrow.ca1{ stroke:var(--clash-red); stroke-width:3; animation-delay:.2s; opacity:.55; }
-.clash-arrow.ca2{ stroke:var(--clash-blue); stroke-width:3; animation-delay:.5s; opacity:.55; }
-.clash-arrow.ca3{ stroke:var(--spark); stroke-width:2; animation-delay:.9s; opacity:.7; }
-@keyframes clashDraw{ to{ stroke-dashoffset:0; } }
-/* 中央爆点 */
-.hero-burst{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:260px;height:260px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.35;
-}
-.hero-burst svg{ width:100%; height:100%; }
-.burst-ray{
-  transform-origin:130px 130px;
-  animation:rayPulse 1.6s ease-in-out infinite;
-}
-.burst-ray.br2{ animation-delay:.2s; }
-.burst-ray.br3{ animation-delay:.4s; }
-.burst-ray.br4{ animation-delay:.6s; }
-@keyframes rayPulse{
-  0%,100%{ opacity:.5; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.15); }
-}
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:74px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.03em;
-  filter:drop-shadow(5px 5px 0 var(--clash-red));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterClash 1.1s cubic-bezier(.34,1.56,.64,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .3s cubic-bezier(.2,.7,.3,1), color .3s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 单数位从左侧红方来，双数位从右侧蓝方来 */
-.word-anim .l1{ animation-delay:.15s; color:var(--clash-red); --dx:-80px; }
-.word-anim .l2{ animation-delay:.24s; color:var(--clash-blue); --dx:80px; }
-.word-anim .l3{ animation-delay:.33s; color:var(--clash-red); --dx:-80px; }
-.word-anim .l4{ animation-delay:.42s; color:var(--clash-blue); --dx:80px; }
-.word-anim .l5{ animation-delay:.51s; color:var(--clash-red); --dx:-80px; }
-.word-anim .l6{ animation-delay:.60s; color:var(--clash-blue); --dx:80px; }
-.word-anim .l7{ animation-delay:.69s; color:var(--clash-red); --dx:-80px; }
-.word-anim .l8{ animation-delay:.78s; color:var(--clash-blue); --dx:80px; }
-.word-anim .l9{ animation-delay:.87s; color:var(--clash-red); --dx:-80px; }
-.word-anim .l10{ animation-delay:.96s; color:var(--clash-blue); --dx:80px; }
-.word-anim .l11{ animation-delay:1.05s; color:var(--clash-red); --dx:-80px; }
-@keyframes letterClash{
-  0%{
-    opacity:0;
-    transform:translateX(var(--dx)) scale(.4) rotate(-25deg);
-    filter:blur(10px);
-  }
-  55%{
-    opacity:1;
-    filter:blur(0);
-    transform:translateX(calc(var(--dx) * -.08)) scale(1.2) rotate(8deg);
-  }
-  100%{
-    opacity:1;
-    transform:translateX(0) scale(1) rotate(0);
-    color:var(--ink);
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--spark);
-  transform:translateY(-8px) scale(1.15);
-  filter:drop-shadow(0 0 12px var(--spark));
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--spark);border:3px solid var(--ink);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--clash-red);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.15s forwards;
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(8deg);box-shadow:6px 6px 0 var(--clash-red);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--clash-red);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:var(--spark);border:2.5px solid var(--ink);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--clash-red);
-  opacity:0;animation:fadeUp .8s ease-out 1.2s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-}
-.ipa-anim:hover{background:var(--clash-red);color:var(--paper);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--paper);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--ink);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.4s forwards;
-  transform:rotate(1.2deg);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--ink);background:var(--clash-blue-soft);
-  border:2.5px solid var(--ink);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--clash-blue);
-  opacity:0;animation:fadeUp .8s ease-out 1.65s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--ink);
-  color:var(--paper);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 340px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(255,182,39,.20) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 5s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== controversy SVG 动画 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 红方拳头向左冲 */
-.cv-fist-red{
-  animation:fistPushRed 4s cubic-bezier(.65,0,.35,1) infinite;
-  transform-origin:70px 130px;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-@keyframes fistPushRed{
-  0%, 20%{ transform:translateX(0); }
-  45%, 65%{ transform:translateX(70px); }
-  90%, 100%{ transform:translateX(0); }
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
-/* 蓝方拳头向右冲 */
-.cv-fist-blue{
-  animation:fistPushBlue 4s cubic-bezier(.65,0,.35,1) infinite;
-  transform-origin:270px 130px;
-}
-@keyframes fistPushBlue{
-  0%, 20%{ transform:translateX(0); }
-  45%, 65%{ transform:translateX(-70px); }
-  90%, 100%{ transform:translateX(0); }
-}
-/* 中心爆炸光点 */
-.cv-burst{
-  animation:cvBurstPulse 4s ease-in-out infinite;
-  transform-origin:170px 130px;
-}
-@keyframes cvBurstPulse{
-  0%, 30%{ opacity:0; transform:scale(.2); }
-  50%, 70%{ opacity:1; transform:scale(1.3); }
-  90%, 100%{ opacity:0; transform:scale(.2); }
-}
-/* 爆炸光环 */
-.cv-shockwave{
-  animation:cvShockwave 4s ease-out infinite;
-  transform-origin:170px 130px;
-}
-@keyframes cvShockwave{
-  0%, 40%{ opacity:0; transform:scale(.3); }
-  55%{ opacity:.9; transform:scale(1); }
-  85%, 100%{ opacity:0; transform:scale(2); }
-}
-/* 火花飞散 */
-.cv-spark{
-  animation:cvSparkFly 4s ease-out infinite;
-  transform-origin:170px 130px;
-}
-.cv-spark.sp2{ animation-delay:.15s; }
-.cv-spark.sp3{ animation-delay:.3s; }
-.cv-spark.sp4{ animation-delay:.45s; }
-.cv-spark.sp5{ animation-delay:.6s; }
-.cv-spark.sp6{ animation-delay:.75s; }
-.cv-spark.sp7{ animation-delay:.9s; }
-@keyframes cvSparkFly{
-  0%, 35%{ opacity:0; transform:translate(0,0) scale(.3); }
-  50%{ opacity:1; transform:scale(1); }
-  80%, 100%{ opacity:0; transform:translate(var(--sx,40px), var(--sy,-40px)) scale(.5); }
-}
-/* 两侧标签闪烁 */
-.cv-label{
-  animation:cvLabelPulse 4s ease-in-out infinite;
-}
-@keyframes cvLabelPulse{
-  0%,100%{ opacity:.85; }
-  50%{ opacity:1; }
-}
-/* ========== 结束 controversy SVG 动画 ========== */
 
-.collocations{display:flex;flex-direction:column;gap:14px;}
-.compare-table tr.highlight{background:var(--spark-soft);}
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:32px;}
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:104px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:124px;}
+
+/* 皮肤：争论不休 —— hero:paper / font:sans / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:68px;
+  --word-size-sm:33px;
+  --hero-bg:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-@media print{body::before,body::after{display:none;}
-.hero-clash,.hero-burst,.page-shards,.progress-bar{display:none;}
-}
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kconDrop .94s cubic-bezier(.36,1.4,.5,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#7A4A5A;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#7A4A5A;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#7A4A5A;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#7A4A5A;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#7A4A5A;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kconDrop{0%{opacity:0;transform:translateY(-22px) scale(.9);}52%{opacity:1;transform:translateY(4px) scaleX(1.08) scaleY(.9);}78%{transform:translateY(-2px) scale(1);}100%{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="controversy">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-shards" aria-hidden="true">
-    <div class="shard red-tri f1"></div>
-    <div class="shard blue-tri f2"></div>
-    <div class="shard spark f3"></div>
-    <div class="shard red-tri f4"></div>
-    <div class="shard blue-tri f5"></div>
-    <div class="shard spark f6"></div>
-    <div class="shard red-tri f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-
-    <div class="hero-clash" aria-hidden="true">
-      <svg class="clash-svg" viewBox="0 0 860 320" preserveAspectRatio="none">
-        <!-- 红方进攻弧 -->
-        <path class="clash-arrow ca1" d="M -20 80 Q 250 100 430 160" />
-        <path class="clash-arrow ca1" d="M -20 240 Q 250 220 430 160" />
-        <!-- 蓝方进攻弧 -->
-        <path class="clash-arrow ca2" d="M 880 80 Q 610 100 430 160" />
-        <path class="clash-arrow ca2" d="M 880 240 Q 610 220 430 160" />
-        <!-- 中央火花 -->
-        <path class="clash-arrow ca3" d="M 430 60 L 430 260" />
-        <path class="clash-arrow ca3" d="M 380 160 L 480 160" />
+    <div class="hero-art hero-art--hills" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft mid" d="M0 170q70-54 150-32t124 32z"/>
+        <path class="kit-soft" d="M0 170q92-32 178-16t112 16z"/>
+        <path class="kit-soft mid" d="M900 170q-70-54-150-32t-124 32z"/>
+        <path class="kit-soft" d="M900 170q-92-32-178-16t-112 16z"/>
+        <path class="kit-line" d="M0 170H900"/>
       </svg>
     </div>
-
-    <div class="hero-burst" aria-hidden="true">
-      <svg viewBox="0 0 260 260">
-        <g>
-          <line class="burst-ray br1" x1="130" y1="60" x2="130" y2="30" stroke="var(--spark)" stroke-width="4" stroke-linecap="round"/>
-          <line class="burst-ray br2" x1="200" y1="130" x2="230" y2="130" stroke="var(--spark)" stroke-width="4" stroke-linecap="round"/>
-          <line class="burst-ray br3" x1="130" y1="200" x2="130" y2="230" stroke="var(--spark)" stroke-width="4" stroke-linecap="round"/>
-          <line class="burst-ray br4" x1="60" y1="130" x2="30" y2="130" stroke="var(--spark)" stroke-width="4" stroke-linecap="round"/>
-          <line class="burst-ray br1" x1="185" y1="75" x2="210" y2="50" stroke="var(--spark)" stroke-width="3" stroke-linecap="round"/>
-          <line class="burst-ray br2" x1="185" y1="185" x2="210" y2="210" stroke="var(--spark)" stroke-width="3" stroke-linecap="round"/>
-          <line class="burst-ray br3" x1="75" y1="185" x2="50" y2="210" stroke="var(--spark)" stroke-width="3" stroke-linecap="round"/>
-          <line class="burst-ray br4" x1="75" y1="75" x2="50" y2="50" stroke="var(--spark)" stroke-width="3" stroke-linecap="round"/>
-        </g>
-      </svg>
-    </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="controversy">
-          <span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">t</span><span class="letter l5">r</span><span class="letter l6">o</span><span class="letter l7">v</span><span class="letter l8">e</span><span class="letter l9">r</span><span class="letter l10">s</span><span class="letter l11">y</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 controversy">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="controversy"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">t</span><span class="letter l5">r</span><span class="letter l6">o</span><span class="letter l7">v</span><span class="letter l8">e</span><span class="letter l9">r</span><span class="letter l10">s</span><span class="letter l11">y</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /ˈkɒntrəvɜːsi/ &nbsp;·&nbsp; 美 /ˈkɑːntrəvɜːrsi/</div>
-      <div class="pos-anim">n.</div>
-      <div class="spell-hint">con · tro · ver · sy &nbsp; 争议 · 争论 · 论战</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈkɒntrəvɜːsi/ &nbsp;·&nbsp; 美 /ˈkɑːntrəvɜːrsəri/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">controversy &nbsp; 公开争议 · 争论</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词根 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="affix">contro-</span>（相反，对抗）
-          + <span class="stem">vers</span>（转）
-          + <span class="affix">-y</span>（名词后缀）
-          &nbsp;→&nbsp; "转向相反方向" → <b>争议 · 争论 · 论战</b>
+          <span class="stem stem-long">contro（相反）+ vers（转）+ y</span>（转向相反的争论）&nbsp;→&nbsp; "画面里两人隔着桌子激烈争论" → <b>公开争议</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">形容词</div><div class="w"><span class="hl">controversial</span></div><div class="p">/ˌkɒntrəˈvɜːʃl/</div><div class="m">有争议的，引发争论的</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">controversially</div><div class="p">/ˌkɒntrəˈvɜːʃəli/</div><div class="m">有争议地</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">contradict</div><div class="p">/ˌkɒntrəˈdɪkt/</div><div class="m">反驳，与……矛盾</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">contradictory</div><div class="p">/ˌkɒntrəˈdɪktəri/</div><div class="m">相互矛盾的</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">contrary</div><div class="p">/ˈkɒntrəri/</div><div class="m">相反的，对立的</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">contrast</div><div class="p">/ˈkɒntrɑːst/</div><div class="m">对比，差异</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">controversy</div><div class="p">/ˈkɒntrəvɜːsi/</div><div class="m">争议</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">controversial</div><div class="p">/ˌkɒntrəˈvɜːʃl/</div><div class="m">有争议的</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">controversially</div><div class="p">/ˌkɒntrəˈvɜːʃəli/</div><div class="m">有争议地</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">controvert</div><div class="p">/ˈkɒntrəvɜːt/</div><div class="m">辩论</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">conversation</div><div class="p">/ˌkɒnvəˈseɪʃn/</div><div class="m">对话</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">debate</div><div class="p">/dɪˈbeɪt/</div><div class="m">辩论</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">controversy</span> = 桌上摆着一座建筑模型，有人张手赞成，有人抬手反对，吵成一片。</p>
-          <p class="ic-sub">contro-（相反）+ vers（转）→ 两种说法反着打转、争不出结果：争论、争议。</p>
+          <p class="ic-main"><span class="hl">controversy</span> = 两人隔着桌子激烈争论，一人手势激烈，另一人辩护，中间有人试图调停。</p>
+          <p class="ic-sub">转向相反的争论</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/controversy.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/controversy.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">cause / spark controversy</div><div class="meaning"><b>引起</b>争议（行为/政策）</div></div>
-        <div class="collo"><div class="pattern">controversy over / about</div><div class="meaning">关于……的<b>争议</b></div></div>
-        <div class="collo"><div class="pattern">controversy surrounding</div><div class="meaning"><b>围绕</b>……的争议</div></div>
-        <div class="collo"><div class="pattern">be embroiled in controversy</div><div class="meaning"><b>卷入</b>争议（正式）</div></div>
-        <div class="collo"><div class="pattern">amid / despite controversy</div><div class="meaning">在争议<b>之中</b> / <b>尽管有</b>争议</div></div>
+        <div class="collo"><div class="pattern">a heated controversy</div><div class="meaning">激烈争论</div></div>
+        <div class="collo"><div class="pattern">cause controversy</div><div class="meaning">引起争议</div></div>
+        <div class="collo"><div class="pattern">political controversy</div><div class="meaning">政治争议</div></div>
+        <div class="collo"><div class="pattern">be surrounded by controversy</div><div class="meaning">备受争议</div></div>
+        <div class="collo"><div class="pattern">resolve a controversy</div><div class="meaning">解决争议</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 听力</div>
-          <p class="en">The decision to close the library sparked a great <em class="hl">controversy</em> among local residents.</p>
-          <p class="cn">关闭图书馆的决定在当地居民中引发了巨大争议。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The decision caused a lot of <em class="hl">controversy</em>.</p>
+          <p class="cn">这个决定引起了很大争议。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 阅读</div>
-          <p class="en">The <em class="hl">controversy surrounding</em> the new immigration policy has lasted for months.</p>
-          <p class="cn">围绕新移民政策的争议已经持续数月。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">This is a highly <em class="hl">controversy</em>ial issue.</p>
+          <p class="cn">这是个极具争议的问题。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 阅读</div>
-          <p class="en">There is still <em class="hl">controversy over</em> whether genetically modified food is safe.</p>
-          <p class="cn">关于转基因食品是否安全，仍存在争议。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The book was <em class="hl">controversy</em>ial.</p>
+          <p class="cn">这本书曾引发争议。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en">The scientist's theory caused <em class="hl">controversy</em> in the academic community.</p>
-          <p class="cn">这位科学家的理论在学术界引起了争议。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The <em class="hl">controversy</em> lasted for weeks.</p>
+          <p class="cn">争论持续了数周。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          注意 <b>controversy</b>：c-o-n-t-r-o-v-e-r-s-y<br>
-          <span class="wrong">contraversy / controversey</span> → <span class="right">controversy</span>
+          <span class="tip">拼写注意 controversy</span>
+          controversy 结尾 -sy。<br>
+          <span class="wrong">controversy(拼错)</span> → <span class="right">controversy</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">搭配</span>
-          "关于……的争议" 用 <b>controversy over / about</b>，不用 of<br>
-          <span class="wrong">controversy of the law</span> → <span class="right">controversy over the law</span>
+          <span class="tip">形容词是 controversial</span>
+          有争议的用 controversial。<br>
+          <span class="wrong">a controversy issue</span> → <span class="right">a controversial issue</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">重音</span>
-          英式重音在<b>第二音节</b>（con-TRO-ver-sy）；美式重音在<b>首音节</b>（CON-tro-ver-sy）
+          <span class="tip">可数不可数都行</span>
+          一场争论用 a controversy。<br>
+          <span class="wrong">a hot controversy</span> → <span class="right">a heated controversy</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight"><td>controversy</td><td>争议（公众长期激烈讨论）</td><td class="chant">公众激辩 controversy</td></tr>
-          <tr><td>dispute</td><td>争端（具体纠纷/法律）</td><td class="chant">具体纠纷是 dispute</td></tr>
-          <tr><td>debate</td><td>辩论（有组织的正反方）</td><td class="chant">正式辩论是 debate</td></tr>
-          <tr><td>argument</td><td>争吵/论点（个人/理由）</td><td class="chant">个人争吵 argument</td></tr>
-          <tr><td>quarrel</td><td>吵架（言语冲突）</td><td class="chant">嘴仗吵架是 quarrel</td></tr>
-          <tr><td>strife</td><td>冲突（敌对，正式）</td><td class="chant">敌对冲突用 strife</td></tr>
+          <tr class="highlight"><td>controversy</td><td>争议</td><td class="chant">a heated controversy</td></tr>
+          <tr><td>debate</td><td>辩论</td><td class="chant">a lively debate</td></tr>
+          <tr><td>argument</td><td>争论</td><td class="chant">have an argument</td></tr>
+          <tr><td>dispute</td><td>争端</td><td class="chant">a bitter dispute</td></tr>
+          <tr><td>discussion</td><td>讨论</td><td class="chant">a group discussion</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：争议 controversy，辩论 debate，争吵 argument，争端 dispute，讨论 discussion。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The new policy sparked a huge <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span> among citizens.</p>
-          <p class="fill-hint">提示：<b>spark a controversy</b>，引起争议</p>
+          <p class="fill-sentence">The decision caused a lot of <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span>.</p>
+          <p class="fill-hint">提示：<b>争议</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">There is ongoing <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span> over the use of AI in classrooms.</p>
-          <p class="fill-hint">提示：<b>controversy over</b>，关于……的争议</p>
+          <p class="fill-sentence">This is a highly <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversial</span>ial issue.</p>
+          <p class="fill-hint">提示：<b>有争议的</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span> surrounding the election lasted for weeks.</p>
-          <p class="fill-hint">提示：<b>controversy surrounding</b>，围绕……的争议</p>
+          <p class="fill-sentence">The book was <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversial</span>.</p>
+          <p class="fill-hint">提示：<b>有争议的</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The theory remains highly <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversial</span> among scientists.</p>
-          <p class="fill-hint">⚠️ 陷阱：这里要形容词 <b>controversial</b>（有争议的）</p>
+          <p class="fill-sentence">The <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span> lasted for weeks.</p>
+          <p class="fill-hint">提示：<b>争论</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The company was <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">mbroiled</span> in a bitter controversy.</p>
-          <p class="fill-hint">提示：<b>be embroiled in controversy</b>，卷入争议</p>
+          <p class="fill-sentence">It caused a heated <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontroversy</span>.</p>
+          <p class="fill-hint">提示：<b>争论</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>controversy</b> 造一句自己的句子。刻意用上今天学的一个搭配（cause controversy / controversy over / embroiled in controversy）。</p>
-        <textarea id="mySentence" placeholder="例：The new environmental policy caused a major controversy among local businesses."></textarea>
+        <p class="wp-hint">用 <b>controversy</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The decision caused a lot of {{w}}."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -625,16 +415,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述两人激烈争论的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 contro 相反 + vers 转</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>形容词是 controversial</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>区分 controversy / debate</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

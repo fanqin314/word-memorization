@@ -1,0 +1,204 @@
+{
+  "word": "machine",
+  "ipaUK": "məˈʃiːn",
+  "ipaUS": "məˈʃiːn",
+  "pos": "n.",
+  "gloss": "机器 · 机械装置",
+  "skin": {
+    "name": "大型机器",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mach（机械）+ ine（名词）",
+    "origin": "机械装置",
+    "sense": "画面里工厂里的大型机器"
+  },
+  "scene": {
+    "main": "工厂车间里立着一台大型金属机器，工人站在旁边操作，机器轰鸣运转",
+    "sub": "机械装置",
+    "template": "machine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "machinery",
+      "p": "/məˈʃiːnəri/",
+      "m": "机械"
+    },
+    {
+      "pos": "n.",
+      "w": "mechanic",
+      "p": "/mɪˈkænɪk/",
+      "m": "机械师"
+    },
+    {
+      "pos": "adj.",
+      "w": "mechanical",
+      "p": "/mɪˈkænɪkl/",
+      "m": "机械的"
+    },
+    {
+      "pos": "n.",
+      "w": "engine",
+      "p": "/ˈendʒɪn/",
+      "m": "发动机"
+    },
+    {
+      "pos": "n.",
+      "w": "tool",
+      "p": "/tuːl/",
+      "m": "工具"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a machine",
+      "meaning": "一台机器"
+    },
+    {
+      "pattern": "washing machine",
+      "meaning": "洗衣机"
+    },
+    {
+      "pattern": "machine operator",
+      "meaning": "机器操作员"
+    },
+    {
+      "pattern": "vending machine",
+      "meaning": "自动售货机"
+    },
+    {
+      "pattern": "run a machine",
+      "meaning": "开机器"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} makes bread.",
+      "cn": "这台机器做面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is out of order.",
+      "cn": "这台机器坏了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He works on a {{w}}.",
+      "cn": "他操作一台机器。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A new {{w}} was installed.",
+      "cn": "安装了一台新机器。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数名词",
+      "text": "一台机器 a machine。",
+      "wrong": "a machinery(泛指)",
+      "right": "a machine"
+    },
+    {
+      "tip": "machinery 不可数",
+      "text": "机械总称 machinery。",
+      "wrong": "many machineries",
+      "right": "much machinery"
+    },
+    {
+      "tip": "mechanic 是机械师",
+      "text": "修机器的人 mechanic。",
+      "wrong": "a machine man",
+      "right": "a mechanic"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "machine",
+        "机器",
+        "a machine"
+      ],
+      [
+        "machinery",
+        "机械",
+        "heavy machinery"
+      ],
+      [
+        "engine",
+        "发动机",
+        "an engine"
+      ],
+      [
+        "tool",
+        "工具",
+        "a tool"
+      ],
+      [
+        "device",
+        "装置",
+        "a device"
+      ]
+    ],
+    "chant": "机器 machine，机械 machinery，发动机 engine，工具 tool，装置 device。"
+  },
+  "fills": [
+    {
+      "sentence": "This ___ makes bread.",
+      "answer": "machine",
+      "hint": "机器"
+    },
+    {
+      "sentence": "The ___ is out of order.",
+      "answer": "machine",
+      "hint": "机器"
+    },
+    {
+      "sentence": "He works on a ___.",
+      "answer": "machine",
+      "hint": "机器"
+    },
+    {
+      "sentence": "A new ___ was installed.",
+      "answer": "machine",
+      "hint": "机器"
+    },
+    {
+      "sentence": "It is heavy ___.",
+      "answer": "machinery",
+      "hint": "机械"
+    }
+  ],
+  "review": [
+    "复述工厂大型机器的画面",
+    "machine 可数",
+    "machinery 不可数",
+    "mechanic 机械师"
+  ],
+  "writeSample": "This {{w}} makes bread."
+}

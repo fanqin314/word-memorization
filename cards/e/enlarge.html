@@ -3,769 +3,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>enlarge · 扩大</title>
+<title>enlarge · 扩大 · 放大</title>
+
 <link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 取景框色板 —— enlarge = 扩大 / 放大 / 扩充 */
-  --paper:#F3EFE6;
-  --paper-2:#E2DCC8;
-  --ink:#0A1428;
-  --deep:#141E3A;
-  --deep-soft:#D8DFF0;
-  --sky:#5BA8E8;
-  --sky-soft:#D8EAF9;
-  --coral:#FF6B5A;
-  --coral-soft:#FFE0DB;
-  --violet:#8B5CF6;
-  --violet-soft:#E8DEFE;
-  --cream:#FFF5E6;
-  --lime:#B6E84D;
-  --lime-soft:#EAF9C8;
 
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<style>
+/* ==========================================================================
+   enlarge —— 由 _gen/build.js 生成（theme: skin:放大来看）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--sky);
-  --cb-accent-soft:var(--sky-soft);
-  --cb-2:var(--coral);
-  --cb-2-soft:var(--coral-soft);
-  --cb-3:var(--violet);
-  --cb-3-soft:var(--violet-soft);
-  --cb-deep:var(--deep);
-}
-html,body{margin:0;padding:0;}
-/* 全页：方形取景网格 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    linear-gradient(90deg, rgba(91,168,232,.04) 1px, transparent 1px),
-    linear-gradient(0deg, rgba(91,168,232,.04) 1px, transparent 1px);
-  background-size: 80px 80px;
-  animation:gridExpand 20s linear infinite;
-}
-@keyframes gridExpand{
-  to{ background-position:80px 80px; }
-}
-/* 漂浮的取景框碎片 / 箭头 */
-.page-floats{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-/* 小方框 */
-.fl.frame{
-  width:16px;height:16px;
-  border:2px solid var(--sky);
-  background:transparent;
-}
-.fl.frame.coral{ border-color:var(--coral); }
-.fl.frame.violet{ border-color:var(--violet); }
-/* 向外箭头 */
-.fl.arrow{
-  width:0;height:0;
-  border-left:6px solid transparent;
-  border-right:6px solid transparent;
-  border-bottom:10px solid var(--sky);
-  filter:drop-shadow(1.5px 1.5px 0 var(--ink));
-}
-.fl.arrow.coral{ border-bottom-color:var(--coral); }
-.fl.arrow.violet{ border-bottom-color:var(--violet); }
-/* 星点 */
-.fl.star{
-  width:14px;height:14px;
-  color:var(--cream);
-  font-size:14px;
-  line-height:14px;
-  text-align:center;
-  text-shadow:0 0 6px var(--sky);
-}
-.fl.star::before{ content:"✦"; }
-.fl.f1{ left:6%; bottom:-40px; animation-duration:24s; }
-.fl.f2{ left:22%; bottom:-55px; animation-duration:30s; animation-delay:3s; }
-.fl.f3{ left:78%; bottom:-45px; animation-duration:26s; animation-delay:1.5s; }
-.fl.f4{ left:90%; bottom:-30px; animation-duration:28s; animation-delay:6s; }
-.fl.f5{ left:52%; bottom:-70px; animation-duration:22s; animation-delay:4.5s; }
-.fl.f6{ left:38%; bottom:-50px; animation-duration:32s; animation-delay:9s; }
-.fl.f7{ left:64%; bottom:-60px; animation-duration:20s; animation-delay:7.5s; }
-@keyframes flDrift{
-  0%{ transform:translateY(0) rotate(0) scale(.6); opacity:0; }
-  10%{ opacity:.85; }
-  50%{ transform:translateY(-50vh) rotate(45deg) scale(1); }
-  90%{ opacity:.35; }
-  100%{ transform:translateY(-118vh) rotate(90deg) scale(1.2); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    radial-gradient(ellipse at 50% 45%, #26345A 0%, #141E3A 45%, #060B18 100%);
-  overflow:hidden;
-  color:var(--cream);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--sky) 0 22px,
-    transparent 22px 24px,
-    var(--coral) 24px 46px,
-    transparent 46px 48px,
-    var(--violet) 48px 70px,
-    transparent 70px 72px,
-    var(--lime) 72px 94px,
-    transparent 94px 96px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 方形波纹（像取景框一圈圈向外扩大） */
-.hero-frames{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:640px;height:640px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.7;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.hero-frames svg{ width:100%; height:100%; }
-.expand-frame{
-  fill:none;
-  stroke-width:2;
-  stroke-dasharray:8 12;
-  transform-origin:320px 320px;
-  animation:frameExpand 8s ease-out infinite;
-}
-.expand-frame.f1{ stroke:var(--sky); animation-delay:0s; }
-.expand-frame.f2{ stroke:var(--coral); animation-delay:2s; }
-.expand-frame.f3{ stroke:var(--violet); animation-delay:4s; }
-.expand-frame.f4{ stroke:var(--lime); animation-delay:6s; }
-@keyframes frameExpand{
-  0%{ opacity:0; transform:scale(.3) rotate(0deg); }
-  20%{ opacity:.9; }
-  80%{ opacity:.5; }
-  100%{ opacity:0; transform:scale(1.3) rotate(90deg); }
-}
-/* HERO 四角取景角标（固定，暗示"正在取景"） */
-.hero-corners{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:420px;height:420px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.5;
-}
-.hero-corners svg{ width:100%; height:100%; }
-.corner-mark{
-  fill:none;
-  stroke:var(--cream);
-  stroke-width:3;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-  animation:cornerPulse 4s ease-in-out infinite;
-}
-.corner-mark.c2{ animation-delay:.5s; }
-.corner-mark.c3{ animation-delay:1s; }
-.corner-mark.c4{ animation-delay:1.5s; }
-@keyframes cornerPulse{
-  0%,100%{ opacity:.4; }
-  50%{ opacity:1; }
-}
-/* HERO 向外的四个箭头（从中心向外推） */
-.hero-push{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:360px;height:360px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.6;
-}
-.hero-push svg{ width:100%; height:100%; }
-.push-arrow{
-  fill:var(--cream);
-  stroke:var(--ink);
-  stroke-width:1.5;
-  transform-origin:180px 180px;
-  animation:pushOut 4s cubic-bezier(.4,1.4,.6,1) infinite;
-}
-.push-arrow.up{ animation-delay:0s; }
-.push-arrow.right{ animation-delay:.15s; }
-.push-arrow.down{ animation-delay:.3s; }
-.push-arrow.left{ animation-delay:.45s; }
-@keyframes pushOut{
-  0%, 30%{ opacity:0; transform:scale(.6); }
-  50%{ opacity:1; transform:scale(1.2); }
-  80%, 100%{ opacity:0; transform:scale(1.4); }
-}
-/* HERO 侧边相机取景框 */
-.hero-viewfinder{
-  position:absolute;
-  right:24px;
-  top:50%;
-  transform:translateY(-50%) rotate(-6deg);
-  width:130px;
-  height:130px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.32;
-  animation:vfFloat 7s ease-in-out infinite;
-}
-.hero-viewfinder svg{ width:100%; height:100%; }
-@keyframes vfFloat{
-  0%,100%{ transform:translateY(-50%) rotate(-6deg); }
-  50%{ transform:translateY(calc(-50% - 10px)) rotate(-2deg); }
-}
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:104px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.02em;
-  color:var(--cream);
-  filter:drop-shadow(5px 5px 0 var(--sky)) drop-shadow(-3px 3px 0 var(--violet));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterZoomOut 1.2s cubic-bezier(.4,1.4,.6,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .25s cubic-bezier(.2,.7,.3,1), color .25s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 每个字母从"极小的一点"逐渐放大显现 */
-.word-anim .l1{ animation-delay:.10s; color:var(--sky); }
-.word-anim .l2{ animation-delay:.22s; color:var(--cream); }
-.word-anim .l3{ animation-delay:.34s; color:var(--coral); }
-.word-anim .l4{ animation-delay:.46s; color:var(--cream); }
-.word-anim .l5{ animation-delay:.58s; color:var(--violet); }
-.word-anim .l6{ animation-delay:.70s; color:var(--cream); }
-.word-anim .l7{ animation-delay:.82s; color:var(--sky); }
-@keyframes letterZoomOut{
-  0%{
-    opacity:0;
-    transform:scale(.05);
-    filter:blur(12px);
-  }
-  45%{
-    opacity:1;
-    filter:blur(0);
-    transform:scale(1.35);
-  }
-  70%{
-    transform:scale(.94);
-  }
-  100%{
-    opacity:1;
-    transform:scale(1);
-    color:var(--cream);
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--coral);
-  transform:translateY(-6px) scale(1.15);
-  filter:drop-shadow(0 0 18px var(--coral));
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--lime);border:3px solid var(--ink);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--sky);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.05s forwards;
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(12deg);box-shadow:6px 6px 0 var(--sky);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sky);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:var(--lime);border:2.5px solid var(--ink);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--sky);
-  opacity:0;animation:fadeUp .8s ease-out 1.1s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-  font-weight:700;
-}
-.ipa-anim:hover{background:var(--coral);color:var(--cream);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--cream);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--coral);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.25s forwards;
-  transform:rotate(1.2deg);
-  border:2px solid var(--ink);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--cream);background:rgba(10,20,40,.85);
-  border:2.5px solid var(--cream);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--violet);
-  opacity:0;animation:fadeUp .8s ease-out 1.45s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--deep);
-  color:var(--cream);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 380px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(91,168,232,.16) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 6s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== enlarge SVG 动画 —— 取景框向外撑开 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 目标大框（虚线，固定） */
-.en-target{
-  fill:none;
-  stroke:var(--cream);
-  stroke-width:2;
-  stroke-dasharray:6 8;
-  opacity:.4;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-/* 内部实框（从小到大撑开） */
-.en-frame{
-  fill:none;
-  stroke:var(--sky);
-  stroke-width:3;
-  transform-origin:190px 150px;
-  animation:frameGrow 5s cubic-bezier(.4,1.4,.6,1) infinite;
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
-@keyframes frameGrow{
-  0%, 10%{
-    transform:scale(.3);
-    stroke-width:5;
-    stroke:var(--sky);
-  }
-  30%, 70%{
-    transform:scale(1);
-    stroke-width:3;
-    stroke:var(--coral);
-  }
-  90%, 100%{
-    transform:scale(.3);
-    stroke-width:5;
-    stroke:var(--sky);
-  }
-}
-/* 四个角标（跟着框一起移动） */
-.en-corner{
-  fill:none;
-  stroke:var(--cream);
-  stroke-width:3;
-  stroke-linecap:round;
-  transform-origin:190px 150px;
-  animation:cornerGrow 5s cubic-bezier(.4,1.4,.6,1) infinite;
-}
-@keyframes cornerGrow{
-  0%, 10%{ transform:scale(.3); opacity:1; }
-  30%, 70%{ transform:scale(1); opacity:1; }
-  90%, 100%{ transform:scale(.3); opacity:1; }
-}
-/* 框内的花（随框变大而变清晰） */
-.en-flower{
-  transform-origin:190px 150px;
-  animation:flowerBloom 5s ease-in-out infinite;
-}
-@keyframes flowerBloom{
-  0%, 10%{ transform:scale(.4); opacity:.2; }
-  30%, 70%{ transform:scale(1); opacity:1; }
-  90%, 100%{ transform:scale(.4); opacity:.2; }
-}
-/* 四个向外推的箭头 */
-.en-push{
-  fill:var(--lime);
-  stroke:var(--ink);
-  stroke-width:1.5;
-  transform-origin:190px 150px;
-  animation:pushOut2 5s cubic-bezier(.4,1.4,.6,1) infinite;
-}
-.en-push.p2{ animation-delay:.1s; }
-.en-push.p3{ animation-delay:.2s; }
-.en-push.p4{ animation-delay:.3s; }
-@keyframes pushOut2{
-  0%, 20%{ opacity:0; transform:scale(.6); }
-  40%{ opacity:1; transform:scale(1.1); }
-  70%{ opacity:.9; transform:scale(1.15); }
-  90%, 100%{ opacity:0; transform:scale(1.3); }
-}
-/* 圈外刻度标尺（表示"放大"） */
-.en-ruler{
-  animation:rulerMove 5s ease-in-out infinite;
-}
-@keyframes rulerMove{
-  0%, 10%{ opacity:.3; }
-  30%, 70%{ opacity:1; }
-  90%, 100%{ opacity:.3; }
-}
-/* 顶部百分比数字（从 100% → 200% → 400%） */
-.en-percent{
-  animation:percentCount 5s ease-in-out infinite;
-}
-@keyframes percentCount{
-  0%, 10%{ opacity:0; transform:translateY(6px); }
-  30%, 70%{ opacity:1; transform:translateY(0); }
-  90%, 100%{ opacity:0; transform:translateY(-6px); }
-}
-/* 底部 ENLARGED 文字 */
-.en-text{
-  animation:textFade 5s ease-in-out infinite;
-}
-@keyframes textFade{
-  0%, 40%{ opacity:0; }
-  60%, 85%{ opacity:1; }
-  100%{ opacity:0; }
-}
-/* 微小粒子从中心向外散开 */
-.en-spark{
-  animation:sparkShoot 3s ease-out infinite;
-  transform-origin:190px 150px;
-}
-.en-spark.s2{ animation-delay:.5s; }
-.en-spark.s3{ animation-delay:1s; }
-.en-spark.s4{ animation-delay:1.5s; }
-.en-spark.s5{ animation-delay:2s; }
-.en-spark.s6{ animation-delay:2.5s; }
-@keyframes sparkShoot{
-  0%, 30%{ opacity:0; transform:scale(0); }
-  50%{ opacity:1; transform:scale(1); }
-  90%, 100%{ opacity:0; transform:scale(1.3) translate(var(--sx), var(--sy)); }
-}
-/* ========== 结束 enlarge SVG 动画 ========== */
 
-.collocations{display:flex;flex-direction:column;gap:14px;}
-/* 辨析表 drop-shadow */
-.compare-table{
-  width:100%;border-collapse:separate;border-spacing:0 10px;
-  font-size:15px;line-height:1.7;
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:54px;}
-.hero-frames{ width:380px; height:380px; }
-.hero-corners{ width:280px; height:280px; }
-.hero-push{ width:240px; height:240px; }
-.hero-viewfinder{ display:none; }
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:144px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
+
+/* 皮肤：放大来看 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:88px;
+  --word-size-sm:42px;
+  --hero-bg:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:168px;}
-}
-@media print{body::before,body::after{display:none;}
-.hero-frames,.hero-corners,.hero-push,.hero-viewfinder,.page-floats,.progress-bar{display:none;}
-}
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kenlType .42s steps(2,end) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#A8793C;}
+.word-anim .l2{animation-delay:0.11s;color:#7A4A5A;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#A8793C;}
+.word-anim .l5{animation-delay:0.32s;color:#7A4A5A;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#A8793C;}
+.word-anim .l8{animation-delay:0.53s;color:#7A4A5A;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#A8793C;}
+.word-anim .l11{animation-delay:0.74s;color:#7A4A5A;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#A8793C;}
+.word-anim .l14{animation-delay:0.95s;color:#7A4A5A;}
+@keyframes kenlType{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="enlarge">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-floats" aria-hidden="true">
-    <div class="fl frame f1"></div>
-    <div class="fl arrow coral f2"></div>
-    <div class="fl star f3"></div>
-    <div class="fl frame violet f4"></div>
-    <div class="fl arrow f5"></div>
-    <div class="fl frame coral f6"></div>
-    <div class="fl star f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-
-    <!-- 方形波纹：一圈圈向外扩大 -->
-    <div class="hero-frames" aria-hidden="true">
-      <svg viewBox="0 0 640 640">
-        <rect class="expand-frame f1" x="180" y="180" width="280" height="280" rx="6"/>
-        <rect class="expand-frame f2" x="180" y="180" width="280" height="280" rx="6"/>
-        <rect class="expand-frame f3" x="180" y="180" width="280" height="280" rx="6"/>
-        <rect class="expand-frame f4" x="180" y="180" width="280" height="280" rx="6"/>
+    <div class="hero-art hero-art--beam" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft" d="M0 0h156L62 122H0z"/>
+        <path class="kit-soft" d="M900 0H744L838 122h62z"/>
+        <path class="kit-line dim" d="M156 0L62 122M744 0L838 122"/>
       </svg>
     </div>
-
-    <!-- 四角取景角标 -->
-    <div class="hero-corners" aria-hidden="true">
-      <svg viewBox="0 0 420 420">
-        <path class="corner-mark c1" d="M 40 90 L 40 40 L 90 40"/>
-        <path class="corner-mark c2" d="M 380 90 L 380 40 L 330 40"/>
-        <path class="corner-mark c3" d="M 40 330 L 40 380 L 90 380"/>
-        <path class="corner-mark c4" d="M 380 330 L 380 380 L 330 380"/>
-      </svg>
-    </div>
-
-    <!-- 向外的四个箭头 -->
-    <div class="hero-push" aria-hidden="true">
-      <svg viewBox="0 0 360 360">
-        <!-- 上 -->
-        <polygon class="push-arrow up" points="180,20 200,50 190,50 190,90 170,90 170,50 160,50"/>
-        <!-- 右 -->
-        <polygon class="push-arrow right" points="340,180 310,200 310,190 270,190 270,170 310,170 310,160"/>
-        <!-- 下 -->
-        <polygon class="push-arrow down" points="180,340 160,310 170,310 170,270 190,270 190,310 200,310"/>
-        <!-- 左 -->
-        <polygon class="push-arrow left" points="20,180 50,160 50,170 90,170 90,190 50,190 50,200"/>
-      </svg>
-    </div>
-
-    <!-- 侧边相机取景框 -->
-    <div class="hero-viewfinder" aria-hidden="true">
-      <svg viewBox="0 0 130 130">
-        <rect x="20" y="20" width="90" height="90" rx="6" fill="none" stroke="var(--cream)" stroke-width="2" opacity=".6"/>
-        <circle cx="65" cy="65" r="20" fill="none" stroke="var(--cream)" stroke-width="2"/>
-        <circle cx="65" cy="65" r="10" fill="var(--sky)" opacity=".7"/>
-        <rect x="55" y="10" width="20" height="10" rx="2" fill="var(--cream)" opacity=".5"/>
-      </svg>
-    </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="enlarge">
-          <span class="letter l1">e</span><span class="letter l2">n</span><span class="letter l3">l</span><span class="letter l4">a</span><span class="letter l5">r</span><span class="letter l6">g</span><span class="letter l7">e</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 enlarge">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="enlarge"><span class="letter l1">e</span><span class="letter l2">n</span><span class="letter l3">l</span><span class="letter l4">a</span><span class="letter l5">r</span><span class="letter l6">g</span><span class="letter l7">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /ɪnˈlɑːdʒ/ &nbsp;·&nbsp; 美 /ɪnˈlɑːrdʒ/</div>
-      <div class="pos-anim">v.</div>
-      <div class="spell-hint">en · large &nbsp; 扩大 · 放大 · 扩充</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ɪnˈlɑːdʒ/ &nbsp;·&nbsp; 美 /ɪnˈlɑːrdʒ/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">enlarge &nbsp; 扩大 · 放大</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词源 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="affix">en-</span>（使）+ <span class="stem">large</span>（大的）
-          &nbsp;→&nbsp; "使……变大" → <b>扩大 · 放大 · 扩充</b>
+          <span class="stem">en-（使）+ large（大）</span>（使变大）&nbsp;→&nbsp; "画面里女士拿放大镜看照片" → <b>扩大</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">形容词</div><div class="w"><span class="hl">large</span></div><div class="p">/lɑːdʒ/</div><div class="m">大的，巨大的</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">enlargement</div><div class="p">/ɪnˈlɑːdʒmənt/</div><div class="m">扩大，放大（照片放大）</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">enlarged</div><div class="p">/ɪnˈlɑːdʒd/</div><div class="m">放大的，扩大的</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">enlarge on</div><div class="p">—</div><div class="m">详述，进一步说明</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">expand</div><div class="p">/ɪkˈspænd/</div><div class="m">扩张（近义，强调体积膨胀）</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">magnify</div><div class="p">/ˈmæɡnɪfaɪ/</div><div class="m">放大（近义，强调视觉效果）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">enlarge</div><div class="p">/ɪnˈlɑːdʒ/</div><div class="m">放大</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">enlargement</div><div class="p">/ɪnˈlɑːdʒmənt/</div><div class="m">放大</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">large</div><div class="p">/lɑːdʒ/</div><div class="m">大的</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">largely</div><div class="p">/ˈlɑːdʒli/</div><div class="m">主要地</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">expand</div><div class="p">/ɪkˈspænd/</div><div class="m">扩张</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">magnify</div><div class="p">/ˈmæɡnɪfaɪ/</div><div class="m">放大</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">enlarge</span> = 她把一张小照片举到大画布旁边比对，同一只狗，尺寸放大了好几倍。</p>
-          <p class="ic-sub">en-（使）+ large（大）→ 使变大：放大、扩大。</p>
+          <p class="ic-main"><span class="hl">enlarge</span> = 一位女士拿着放大镜凑近看一张照片，把细小的部分放大观察。</p>
+          <p class="ic-sub">使变大</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/enlarge.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/enlarge.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">enlarge a photo / image</div><div class="meaning"><b>放大</b>照片/图片</div></div>
-        <div class="collo"><div class="pattern">enlarge one's vocabulary</div><div class="meaning"><b>扩充</b>词汇量</div></div>
-        <div class="collo"><div class="pattern">enlarge a house / room</div><div class="meaning"><b>扩建</b>房子/房间</div></div>
-        <div class="collo"><div class="pattern">enlarge on / upon</div><div class="meaning"><b>详述</b>，进一步说明（观点）</div></div>
-        <div class="collo"><div class="pattern">an enlargement of</div><div class="meaning">……的<b>放大版</b>（名词，照片）</div></div>
+        <div class="collo"><div class="pattern">enlarge a photo</div><div class="meaning">放大照片</div></div>
+        <div class="collo"><div class="pattern">enlarge on</div><div class="meaning">详述</div></div>
+        <div class="collo"><div class="pattern">enlarge the area</div><div class="meaning">扩大面积</div></div>
+        <div class="collo"><div class="pattern">enlarge a hole</div><div class="meaning">扩大洞</div></div>
+        <div class="collo"><div class="pattern">greatly enlarged</div><div class="meaning">大大扩展</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 阅读</div>
-          <p class="en">The museum decided to <em class="hl">enlarge</em> its exhibition hall to display more artifacts.</p>
-          <p class="cn">博物馆决定扩建展厅以展出更多文物。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Can you <em class="hl">enlarge</em> this photo for me?</p>
+          <p class="cn">你能帮我放大这张照片吗？</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 写作</div>
-          <p class="en">Reading widely is the best way to <em class="hl">enlarge</em> your vocabulary.</p>
-          <p class="cn">广泛阅读是扩大词汇量的最佳方式。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">The company plans to <em class="hl">enlarge</em> its business.</p>
+          <p class="cn">公司计划扩大业务。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 阅读</div>
-          <p class="en">The image can be <em class="hl">enlarged</em> by clicking on the zoom button.</p>
-          <p class="cn">点击放大按钮即可放大图片。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">We need to <em class="hl">enlarge</em> the room.</p>
+          <p class="cn">我们需要扩大房间。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en">The professor asked the student to <em class="hl">enlarge on</em> her point in the next class.</p>
-          <p class="cn">教授要求这位学生下次课上详细阐述她的观点。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">He <em class="hl">enlarge</em>d on his idea.</p>
+          <p class="cn">他详述了自己的想法。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">辨析</span>
-          <b>enlarge</b>（物理尺寸变大）vs <b>enhance</b>（价值/效果提升）vs <b>expand</b>（体积膨胀）<br>
-          <span class="wrong">enlarge the quality</span> → <span class="right">enhance the quality</span><br>
-          <span class="right">enlarge the photo</span>（物理放大）
+          <span class="tip">enlarge 是动词</span>
+          放大照片用 enlarge a photo。<br>
+          <span class="wrong">make a enlarge</span> → <span class="right">enlarge</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">搭配</span>
-          <b>enlarge on / upon</b> 是固定搭配，表"详述"，不是"扩大"<br>
-          <span class="wrong">enlarge the point</span> → <span class="right">enlarge on the point</span>（详述观点）
+          <span class="tip">enlarge on 表详述</span>
+          详述用 enlarge on。<br>
+          <span class="wrong">enlarge about it</span> → <span class="right">enlarge on it</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          <b>enlarge</b> e-n-l-a-r-g-e（不是 <b>enlardge</b>）<br>
-          名词 <b>enlargement</b> 注意 -ment 结尾
+          <span class="tip">名词是 enlargement</span>
+          放大用 enlargement。<br>
+          <span class="wrong">an enlarge of photo</span> → <span class="right">photo enlargement</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>enlarge</td>
-            <td>扩大尺寸（照片/房间/词汇）</td>
-            <td class="chant">变大尺寸用 enlarge</td>
-          </tr>
-          <tr>
-            <td>expand</td>
-            <td>扩张（体积膨胀，气体/公司）</td>
-            <td class="chant">膨胀扩张 expand</td>
-          </tr>
-          <tr>
-            <td>extend</td>
-            <td>延伸（长度/时间）</td>
-            <td class="chant">拉长延伸 extend</td>
-          </tr>
-          <tr>
-            <td>magnify</td>
-            <td>放大（视觉效果/镜片）</td>
-            <td class="chant">视觉放大 magnify</td>
-          </tr>
-          <tr>
-            <td>increase</td>
-            <td>增加（数量）</td>
-            <td class="chant">数量变多 increase</td>
-          </tr>
-          <tr>
-            <td>enhance</td>
-            <td>提升（价值/质量）</td>
-            <td class="chant">提升品质 enhance</td>
-          </tr>
+          <tr class="highlight"><td>enlarge</td><td>放大</td><td class="chant">enlarge a photo</td></tr>
+          <tr><td>expand</td><td>扩张</td><td class="chant">expand business</td></tr>
+          <tr><td>magnify</td><td>放大</td><td class="chant">magnify with a lens</td></tr>
+          <tr><td>extend</td><td>延伸</td><td class="chant">extend a deadline</td></tr>
+          <tr><td>widen</td><td>加宽</td><td class="chant">widen a road</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：放大 enlarge，扩张 expand，放大 magnify，延伸 extend，加宽 widen。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">You can <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> the photo by clicking the zoom button.</p>
-          <p class="fill-hint">提示：<b>enlarge the photo</b>，放大照片</p>
+          <p class="fill-sentence">Can you <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> this photo for me?</p>
+          <p class="fill-hint">提示：<b>放大</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The family plans to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> their kitchen this summer.</p>
-          <p class="fill-hint">提示：<b>enlarge the kitchen</b>，扩建厨房</p>
+          <p class="fill-sentence">The company plans to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> its business.</p>
+          <p class="fill-hint">提示：<b>扩大</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">She hopes to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> her vocabulary through reading.</p>
-          <p class="fill-hint">提示：<b>enlarge vocabulary</b>，扩大词汇量</p>
+          <p class="fill-sentence">We need to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> the room.</p>
+          <p class="fill-hint">提示：<b>扩大</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Could you <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarge</span> on your last point?</p>
-          <p class="fill-hint">⚠️ 陷阱：这里要 <b>enlarge on</b>（详述），不是单纯 enlarge</p>
+          <p class="fill-sentence">He <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlarged</span>d on his idea.</p>
+          <p class="fill-hint">提示：<b>详述</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The photo on the wall is an <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlargement</span> of a family picture.</p>
-          <p class="fill-hint">⚠️ 陷阱：这里要名词 <b>enlargement</b>（放大版照片）</p>
+          <p class="fill-sentence">This is a photo <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nlargement</span>.</p>
+          <p class="fill-hint">提示：<b>放大</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>enlarge</b> 造一句自己的句子。刻意用上今天学的一个搭配（enlarge a photo / enlarge vocabulary / enlarge on）。</p>
-        <textarea id="mySentence" placeholder="例：I enlarged the old family photo and hung it in the living room."></textarea>
+        <p class="wp-hint">用 <b>enlarge</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Can you {{w}} this photo for me?"></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -774,16 +414,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述用放大镜看照片的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 en 使 + large 大</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>enlarge on 详述</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>名词 enlargement</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

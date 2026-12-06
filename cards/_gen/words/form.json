@@ -1,0 +1,204 @@
+{
+  "word": "form",
+  "ipaUK": "fɔːm",
+  "ipaUS": "fɔːrm",
+  "pos": "n. · v.",
+  "gloss": "形式 · 形成 · 形状",
+  "skin": {
+    "name": "形成形状",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "form（形状）",
+    "origin": "形成形状",
+    "sense": "画面里男人在湖边比手势排成队列"
+  },
+  "scene": {
+    "main": "一名男子站在湖泊山色前抬手比划，把散开的元素组织成一个清晰的形状",
+    "sub": "形成形状",
+    "template": "form",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形式"
+    },
+    {
+      "pos": "v.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形成"
+    },
+    {
+      "pos": "n.",
+      "w": "formation",
+      "p": "/fɔːˈmeɪʃn/",
+      "m": "形成"
+    },
+    {
+      "pos": "v.",
+      "w": "reform",
+      "p": "/rɪˈfɔːm/",
+      "m": "改革"
+    },
+    {
+      "pos": "v.",
+      "w": "conform",
+      "p": "/kənˈfɔːm/",
+      "m": "遵守"
+    },
+    {
+      "pos": "n.",
+      "w": "formula",
+      "p": "/ˈfɔːmjələ/",
+      "m": "公式"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the form of",
+      "meaning": "以…形式"
+    },
+    {
+      "pattern": "take form",
+      "meaning": "成形"
+    },
+    {
+      "pattern": "a form of",
+      "meaning": "一种…形式"
+    },
+    {
+      "pattern": "fill in a form",
+      "meaning": "填表"
+    },
+    {
+      "pattern": "form a group",
+      "meaning": "组成小组"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Water can take the {{w}} of ice.",
+      "cn": "水可以呈现冰的形式。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} a study group.",
+      "cn": "我们应该组成一个学习小组。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please fill in this {{w}}.",
+      "cn": "请填写这张表。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A plan began to {{w}}.",
+      "cn": "一个计划开始成形。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "form 可作名词和动词",
+      "text": "形式名词；形成动词。",
+      "wrong": "a form of art",
+      "right": "a form of art"
+    },
+    {
+      "tip": "fill in the form 用 the",
+      "text": "填表用 fill in the form。",
+      "wrong": "fill in a form",
+      "right": "fill in the form"
+    },
+    {
+      "tip": "formation 是名词",
+      "text": "形成用 formation。",
+      "wrong": "the form of a team",
+      "right": "the formation of a team"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "form",
+        "形式",
+        "a form of"
+      ],
+      [
+        "shape",
+        "形状",
+        "in shape"
+      ],
+      [
+        "format",
+        "格式",
+        "file format"
+      ],
+      [
+        "structure",
+        "结构",
+        "the structure of"
+      ],
+      [
+        "type",
+        "类型",
+        "a type of"
+      ]
+    ],
+    "chant": "形式 form，形状 shape，格式 format，结构 structure，类型 type。"
+  },
+  "fills": [
+    {
+      "sentence": "Water can take the ___ of ice.",
+      "answer": "form",
+      "hint": "形式"
+    },
+    {
+      "sentence": "We should ___ a study group.",
+      "answer": "form",
+      "hint": "组成"
+    },
+    {
+      "sentence": "Please fill in this ___.",
+      "answer": "form",
+      "hint": "表格"
+    },
+    {
+      "sentence": "A plan began to ___.",
+      "answer": "form",
+      "hint": "成形"
+    },
+    {
+      "sentence": "It is a new ___ of art.",
+      "answer": "form",
+      "hint": "形式"
+    }
+  ],
+  "review": [
+    "复述湖边用手比划成形的画面",
+    "form 名动同形",
+    "fill in the form",
+    "区分 form / shape"
+  ],
+  "writeSample": "Water can take the {{w}} of ice."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "contrary",
+  "ipaUK": "ˈkɒntrəri",
+  "ipaUS": "ˈkɑːntreri",
+  "pos": "adj. · n.",
+  "gloss": "相反的 · 相反",
+  "skin": {
+    "name": "背道而驰",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "contra（相反）+ ry",
+    "origin": "相反的",
+    "sense": "画面里两人背对背朝相反方向走"
+  },
+  "scene": {
+    "main": "两个人背对背站着，各朝相反方向抬手走开，立场完全相反",
+    "sub": "相反的",
+    "template": "contrary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "contrary",
+      "p": "/ˈkɒntrəri/",
+      "m": "相反的"
+    },
+    {
+      "pos": "n.",
+      "w": "contrary",
+      "p": "/ˈkɒntrəri/",
+      "m": "相反"
+    },
+    {
+      "pos": "v.",
+      "w": "contradict",
+      "p": "/ˌkɒntrəˈdɪkt/",
+      "m": "反驳"
+    },
+    {
+      "pos": "n.",
+      "w": "contrast",
+      "p": "/ˈkɒntrɑːst/",
+      "m": "对比"
+    },
+    {
+      "pos": "prep.",
+      "w": "against",
+      "p": "/əˈɡenst/",
+      "m": "反对"
+    },
+    {
+      "pos": "adj.",
+      "w": "opposite",
+      "p": "/ˈɒpəzɪt/",
+      "m": "对面的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "contrary to",
+      "meaning": "与…相反"
+    },
+    {
+      "pattern": "on the contrary",
+      "meaning": "相反"
+    },
+    {
+      "pattern": "to the contrary",
+      "meaning": "相反的"
+    },
+    {
+      "pattern": "contrary opinion",
+      "meaning": "相反意见"
+    },
+    {
+      "pattern": "quite the contrary",
+      "meaning": "恰恰相反"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} to popular belief, the test is easy.",
+      "cn": "与普遍看法相反，这测试很容易。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I do not disagree; on the {{w}}, I agree.",
+      "cn": "我并不反对；相反，我赞成。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The results were {{w}} to our expectations.",
+      "cn": "结果与我们的预期相反。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He holds a {{w}} view.",
+      "cn": "他持有相反的观点。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "contrary to 是固定搭配",
+      "text": "与…相反用 contrary to。",
+      "wrong": "opposite to belief",
+      "right": "contrary to belief"
+    },
+    {
+      "tip": "on the contrary 表\"相反\"",
+      "text": "用于反驳前句。",
+      "wrong": "by the contrary",
+      "right": "on the contrary"
+    },
+    {
+      "tip": "contrary 也可作名词",
+      "text": "the contrary 表相反。",
+      "wrong": "a contrary of it",
+      "right": "the contrary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "contrary",
+        "相反的",
+        "contrary to"
+      ],
+      [
+        "opposite",
+        "对面的",
+        "the opposite of"
+      ],
+      [
+        "contradictory",
+        "矛盾的",
+        "contradictory statements"
+      ],
+      [
+        "reverse",
+        "相反的",
+        "the reverse"
+      ],
+      [
+        "against",
+        "反对",
+        "against the plan"
+      ]
+    ],
+    "chant": "相反 contrary，对面 opposite，矛盾 contradictory，倒退 reverse，反对 against。"
+  },
+  "fills": [
+    {
+      "sentence": "___ to popular belief, the test is easy.",
+      "answer": "Contrary",
+      "hint": "相反的"
+    },
+    {
+      "sentence": "I do not disagree; on the ___, I agree.",
+      "answer": "contrary",
+      "hint": "相反"
+    },
+    {
+      "sentence": "The results were ___ to our expectations.",
+      "answer": "contrary",
+      "hint": "相反的"
+    },
+    {
+      "sentence": "He holds a ___ view.",
+      "answer": "contrary",
+      "hint": "相反的"
+    },
+    {
+      "sentence": "Is that true? On the ___!",
+      "answer": "contrary",
+      "hint": "相反"
+    }
+  ],
+  "review": [
+    "复述两人背道而驰的画面",
+    "记 contra 相反",
+    "contrary to / on the contrary",
+    "区分 contrary / opposite"
+  ],
+  "writeSample": "{{w}} to popular belief, the test is easy."
+}

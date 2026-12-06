@@ -1,0 +1,204 @@
+{
+  "word": "ready",
+  "ipaUK": "ˈredi",
+  "ipaUS": "ˈredi",
+  "pos": "adj.",
+  "gloss": "准备好的 · 可用的",
+  "skin": {
+    "name": "整装待发",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "read（准备）+ y（形容词）",
+    "origin": "准备好的",
+    "sense": "画面里女士在门口整理好准备出门"
+  },
+  "scene": {
+    "main": "一位女士提着包站在门口，衣着整齐，已经准备好出门",
+    "sub": "准备好的",
+    "template": "ready",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ready",
+      "p": "/ˈredi/",
+      "m": "准备好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "readily",
+      "p": "/ˈredɪli/",
+      "m": "乐意地"
+    },
+    {
+      "pos": "n.",
+      "w": "readiness",
+      "p": "/ˈredɪnəs/",
+      "m": "准备就绪"
+    },
+    {
+      "pos": "v.",
+      "w": "prepare",
+      "p": "/prɪˈpeə/",
+      "m": "准备"
+    },
+    {
+      "pos": "adj.",
+      "w": "prepared",
+      "p": "/prɪˈpeəd/",
+      "m": "有准备的"
+    },
+    {
+      "pos": "v.",
+      "w": "read",
+      "p": "/riːd/",
+      "m": "读"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be ready for",
+      "meaning": "为…做好准备"
+    },
+    {
+      "pattern": "get ready",
+      "meaning": "准备好"
+    },
+    {
+      "pattern": "ready to go",
+      "meaning": "准备出发"
+    },
+    {
+      "pattern": "make ready",
+      "meaning": "准备好"
+    },
+    {
+      "pattern": "soon ready",
+      "meaning": "很快就好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Are you {{w}} for the test?",
+      "cn": "你准备好考试了吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am {{w}} to go.",
+      "cn": "我准备好出发了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Dinner is {{w}}.",
+      "cn": "晚饭准备好了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everything is {{w}}.",
+      "cn": "一切就绪。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be ready for 后接名词",
+      "text": "为考试准备好 ready for the test。",
+      "wrong": "ready for do",
+      "right": "ready to do"
+    },
+    {
+      "tip": "ready to do 接原形",
+      "text": "准备做 ready to do。",
+      "wrong": "ready to doing",
+      "right": "ready to do"
+    },
+    {
+      "tip": "readily 是副词",
+      "text": "乐意地 readily。",
+      "wrong": "a readily answer",
+      "right": "a ready answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ready",
+        "准备好的",
+        "be ready for"
+      ],
+      [
+        "prepared",
+        "有准备的",
+        "be prepared"
+      ],
+      [
+        "set",
+        "就绪的",
+        "all set"
+      ],
+      [
+        "willing",
+        "乐意的",
+        "be willing to"
+      ],
+      [
+        "available",
+        "可用的",
+        "be available"
+      ]
+    ],
+    "chant": "准备好 ready，有准备 prepared，就绪 set，乐意 willing，可用 available。"
+  },
+  "fills": [
+    {
+      "sentence": "Are you ___ for the test?",
+      "answer": "ready",
+      "hint": "准备好的"
+    },
+    {
+      "sentence": "I am ___ to go.",
+      "answer": "ready",
+      "hint": "准备"
+    },
+    {
+      "sentence": "Dinner is ___.",
+      "answer": "ready",
+      "hint": "准备好的"
+    },
+    {
+      "sentence": "Everything is ___.",
+      "answer": "ready",
+      "hint": "就绪"
+    },
+    {
+      "sentence": "He answered ___.",
+      "answer": "readily",
+      "hint": "乐意地"
+    }
+  ],
+  "review": [
+    "复述女士门口整装待发的画面",
+    "be ready for / to do",
+    "readily 副词",
+    "区分 ready / prepared"
+  ],
+  "writeSample": "Are you {{w}} for the test."
+}

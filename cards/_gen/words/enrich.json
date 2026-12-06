@@ -1,0 +1,204 @@
+{
+  "word": "enrich",
+  "ipaUK": "ɪnˈrɪtʃ",
+  "ipaUS": "ɪnˈrɪtʃ",
+  "pos": "v.",
+  "gloss": "丰富 · 充实 · 使富裕",
+  "skin": {
+    "name": "增添丰富",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "en-（使）+ rich（富）",
+    "origin": "使丰富",
+    "sense": "画面里女士往碗里加食材"
+  },
+  "scene": {
+    "main": "一位女士往装食物的碗里加入更多食材，让菜肴更丰富营养",
+    "sub": "使丰富",
+    "template": "enrich",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "enrich",
+      "p": "/ɪnˈrɪtʃ/",
+      "m": "丰富"
+    },
+    {
+      "pos": "n.",
+      "w": "enrichment",
+      "p": "/ɪnˈrɪtʃmənt/",
+      "m": "充实"
+    },
+    {
+      "pos": "adj.",
+      "w": "rich",
+      "p": "/rɪtʃ/",
+      "m": "丰富的"
+    },
+    {
+      "pos": "adv.",
+      "w": "richly",
+      "p": "/ˈrɪtʃli/",
+      "m": "丰富地"
+    },
+    {
+      "pos": "v.",
+      "w": "enlarge",
+      "p": "/ɪnˈlɑːdʒ/",
+      "m": "扩大"
+    },
+    {
+      "pos": "adj.",
+      "w": "wealthy",
+      "p": "/ˈwelθi/",
+      "m": "富裕的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enrich the diet",
+      "meaning": "丰富饮食"
+    },
+    {
+      "pattern": "enrich one's life",
+      "meaning": "充实生活"
+    },
+    {
+      "pattern": "enrich the soil",
+      "meaning": "肥沃土壤"
+    },
+    {
+      "pattern": "richly enriched",
+      "meaning": "大大丰富"
+    },
+    {
+      "pattern": "enrich with",
+      "meaning": "用…充实"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Milk is {{w}}ed with vitamin D.",
+      "cn": "牛奶添加了维生素D。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Travel can {{w}} your life.",
+      "cn": "旅行能充实你的人生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Compost {{w}}es the soil.",
+      "cn": "堆肥使土壤肥沃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Books {{w}} the mind.",
+      "cn": "书籍充实头脑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "enrich 后直接接名词",
+      "text": "丰富某物直接 enrich sth。",
+      "wrong": "enrich to the life",
+      "right": "enrich your life"
+    },
+    {
+      "tip": "be enriched with",
+      "text": "富含…用 be enriched with。",
+      "wrong": "enriched of vitamin",
+      "right": "enriched with vitamin"
+    },
+    {
+      "tip": "名词是 enrichment",
+      "text": "充实用 enrichment。",
+      "wrong": "an enrich of life",
+      "right": "life enrichment"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enrich",
+        "丰富",
+        "enrich the diet"
+      ],
+      [
+        "improve",
+        "改善",
+        "improve quality"
+      ],
+      [
+        "add",
+        "增加",
+        "add to"
+      ],
+      [
+        "abound",
+        "充满",
+        "abound in"
+      ],
+      [
+        "fertilize",
+        "施肥",
+        "fertilize soil"
+      ]
+    ],
+    "chant": "丰富 enrich，改善 improve，增加 add，充满 abound，施肥 fertilize。"
+  },
+  "fills": [
+    {
+      "sentence": "Milk is ___ed with vitamin D.",
+      "answer": "enriched",
+      "hint": "添加"
+    },
+    {
+      "sentence": "Travel can ___ your life.",
+      "answer": "enrich",
+      "hint": "充实"
+    },
+    {
+      "sentence": "Compost ___es the soil.",
+      "answer": "enriches",
+      "hint": "使肥沃"
+    },
+    {
+      "sentence": "Books ___ the mind.",
+      "answer": "enrich",
+      "hint": "充实"
+    },
+    {
+      "sentence": "It is a rich ___ experience.",
+      "answer": "enriching",
+      "hint": "充实的"
+    }
+  ],
+  "review": [
+    "复述往碗里加食材的画面",
+    "记 en 使 + rich 富",
+    "be enriched with",
+    "名词 enrichment"
+  ],
+  "writeSample": "Milk is {{w}}ed with vitamin D."
+}

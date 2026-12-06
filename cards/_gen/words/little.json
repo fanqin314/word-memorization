@@ -1,0 +1,204 @@
+{
+  "word": "little",
+  "ipaUK": "ˈlɪtl",
+  "ipaUS": "ˈlɪtl",
+  "pos": "adj.",
+  "gloss": "小的 · 年幼的 · 一点",
+  "skin": {
+    "name": "掌中小猫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "little（小）",
+    "origin": "小小的",
+    "sense": "画面里手掌心里躺着一只小猫"
+  },
+  "scene": {
+    "main": "一只摊开的手掌心里蜷着一只出生不久的小猫，显得格外小巧可爱",
+    "sub": "小小的",
+    "template": "little",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "little",
+      "p": "/ˈlɪtl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "small",
+      "p": "/smɔːl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tiny",
+      "p": "/ˈtaɪni/",
+      "m": "极小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "big",
+      "p": "/bɪɡ/",
+      "m": "大的"
+    },
+    {
+      "pos": "n.",
+      "w": "little one",
+      "p": "/ˈlɪtl wʌn/",
+      "m": "小家伙"
+    },
+    {
+      "pos": "adv.",
+      "w": "little",
+      "p": "/ˈlɪtl/",
+      "m": "少量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a little",
+      "meaning": "一点儿"
+    },
+    {
+      "pattern": "little by little",
+      "meaning": "渐渐地"
+    },
+    {
+      "pattern": "little girl",
+      "meaning": "小女孩"
+    },
+    {
+      "pattern": "little by little",
+      "meaning": "一点点"
+    },
+    {
+      "pattern": "the little one",
+      "meaning": "小的那个"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held a {{w}} kitten in her hand.",
+      "cn": "她手里托着一只小猫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} milk left.",
+      "cn": "还剩一点牛奶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} boy is my brother.",
+      "cn": "那个小男孩是我弟弟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} by little, it grew.",
+      "cn": "它一点点长大了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a little 表肯定\"一点\"",
+      "text": "还有一点用 a little。",
+      "wrong": "little(否定) / a little(肯定)",
+      "right": "a little"
+    },
+    {
+      "tip": "little 修饰不可数",
+      "text": "一点水 a little water。",
+      "wrong": "a little apples",
+      "right": "a few apples"
+    },
+    {
+      "tip": "小 vs 一点",
+      "text": "little 小的；a little 一点。",
+      "wrong": "a little kitten(小)",
+      "right": "a little kitten"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "little",
+        "小的",
+        "a little kitten"
+      ],
+      [
+        "small",
+        "小的",
+        "a small box"
+      ],
+      [
+        "tiny",
+        "极小的",
+        "a tiny ant"
+      ],
+      [
+        "few",
+        "少数的",
+        "a few books"
+      ],
+      [
+        "bit",
+        "一点",
+        "a bit of"
+      ]
+    ],
+    "chant": "小 little，小 small，极小 tiny，少数 few，一点 bit。"
+  },
+  "fills": [
+    {
+      "sentence": "She held a ___ kitten in her hand.",
+      "answer": "little",
+      "hint": "小的"
+    },
+    {
+      "sentence": "There is a ___ milk left.",
+      "answer": "little",
+      "hint": "一点"
+    },
+    {
+      "sentence": "The ___ boy is my brother.",
+      "answer": "little",
+      "hint": "小的"
+    },
+    {
+      "sentence": "___ by little, it grew.",
+      "answer": "Little",
+      "hint": "一点"
+    },
+    {
+      "sentence": "It is a ___ ant.",
+      "answer": "tiny",
+      "hint": "极小的"
+    }
+  ],
+  "review": [
+    "复述掌心里小猫的画面",
+    "little 小 / a little 一点",
+    "little 修饰不可数",
+    "little by little"
+  ],
+  "writeSample": "She held a {{w}} kitten in her hand."
+}

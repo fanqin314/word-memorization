@@ -1,0 +1,204 @@
+{
+  "word": "diverse",
+  "ipaUK": "daɪˈvɜːs",
+  "ipaUS": "daɪˈvɜːrs",
+  "pos": "adj.",
+  "gloss": "多种多样的 · 不同的",
+  "skin": {
+    "name": "各不相同",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "di-（分开）+ vers（转）+ e",
+    "origin": "转向各方各不相同",
+    "sense": "画面里各种鸟聚集在水边"
+  },
+  "scene": {
+    "main": "水边和树上停着多种不同的鸟，颜色形态各异，一派生物多样性景象",
+    "sub": "转向各方各不相同",
+    "template": "diverse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "diverse",
+      "p": "/daɪˈvɜːs/",
+      "m": "多样的"
+    },
+    {
+      "pos": "n.",
+      "w": "diversity",
+      "p": "/daɪˈvɜːsəti/",
+      "m": "多样性"
+    },
+    {
+      "pos": "adv.",
+      "w": "diversely",
+      "p": "/daɪˈvɜːsli/",
+      "m": "多样地"
+    },
+    {
+      "pos": "v.",
+      "w": "divert",
+      "p": "/daɪˈvɜːt/",
+      "m": "转移"
+    },
+    {
+      "pos": "adj.",
+      "w": "inverse",
+      "p": "/ɪnˈvɜːs/",
+      "m": "相反的"
+    },
+    {
+      "pos": "v.",
+      "w": "reverse",
+      "p": "/rɪˈvɜːs/",
+      "m": "逆转"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a diverse group",
+      "meaning": "多元的群体"
+    },
+    {
+      "pattern": "diverse cultures",
+      "meaning": "多元文化"
+    },
+    {
+      "pattern": "diverse opinions",
+      "meaning": "不同意见"
+    },
+    {
+      "pattern": "highly diverse",
+      "meaning": "高度多样"
+    },
+    {
+      "pattern": "biologically diverse",
+      "meaning": "生物多样性"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city has a {{w}} population.",
+      "cn": "这座城市人口多元。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students come from {{w}} backgrounds.",
+      "cn": "学生来自不同背景。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The region is biologically {{w}}.",
+      "cn": "这个地区生物多样性丰富。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We value {{w}} ideas.",
+      "cn": "我们重视多元想法。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 diversity",
+      "text": "多样性用 diversity。",
+      "wrong": "a diverse of cultures",
+      "right": "cultural diversity"
+    },
+    {
+      "tip": "diverse 修饰复数名词",
+      "text": "多样的 cultures。",
+      "wrong": "a diverse culture(一个)",
+      "right": "diverse cultures"
+    },
+    {
+      "tip": "与 different 区别",
+      "text": "diverse 强调多样丰富。",
+      "wrong": "many diverse(重复)",
+      "right": "very diverse"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "diverse",
+        "多样的",
+        "a diverse group"
+      ],
+      [
+        "various",
+        "各种各样的",
+        "various reasons"
+      ],
+      [
+        "different",
+        "不同的",
+        "different people"
+      ],
+      [
+        "varied",
+        "多变的",
+        "a varied diet"
+      ],
+      [
+        "multiple",
+        "多个的",
+        "multiple choices"
+      ]
+    ],
+    "chant": "多样 diverse，各种 various，不同 different，多变 varied，多重 multiple。"
+  },
+  "fills": [
+    {
+      "sentence": "The city has a ___ population.",
+      "answer": "diverse",
+      "hint": "多元的"
+    },
+    {
+      "sentence": "Students come from ___ backgrounds.",
+      "answer": "diverse",
+      "hint": "不同的"
+    },
+    {
+      "sentence": "The region is biologically ___.",
+      "answer": "diverse",
+      "hint": "多样的"
+    },
+    {
+      "sentence": "We value ___ ideas.",
+      "answer": "diverse",
+      "hint": "多元的"
+    },
+    {
+      "sentence": "Cultural ___ is important.",
+      "answer": "diversity",
+      "hint": "多样性"
+    }
+  ],
+  "review": [
+    "复述水边各种鸟的画面",
+    "记 di 分开 + vers 转",
+    "名词 diversity",
+    "区分 diverse / various"
+  ],
+  "writeSample": "The city has a {{w}} population."
+}

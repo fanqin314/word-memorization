@@ -1,0 +1,204 @@
+{
+  "word": "bread",
+  "ipaUK": "bred",
+  "ipaUS": "bred",
+  "pos": "n.",
+  "gloss": "面包",
+  "skin": {
+    "name": "切片面包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bread（面包）",
+    "origin": "烤熟的面食",
+    "sense": "画面里切好的面包片"
+  },
+  "scene": {
+    "main": "木砧板上放着一条烤好的面包，几片已被切下，表皮金黄",
+    "sub": "烤熟的面食",
+    "template": "bread",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bread",
+      "p": "/bred/",
+      "m": "面包"
+    },
+    {
+      "pos": "n.",
+      "w": "loaf",
+      "p": "/ləʊf/",
+      "m": "一条面包"
+    },
+    {
+      "pos": "n.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "薄片"
+    },
+    {
+      "pos": "n.",
+      "w": "flour",
+      "p": "/ˈflaʊə/",
+      "m": "面粉"
+    },
+    {
+      "pos": "n.",
+      "w": "butter",
+      "p": "/ˈbʌtə/",
+      "m": "黄油"
+    },
+    {
+      "pos": "n.",
+      "w": "toast",
+      "p": "/təʊst/",
+      "m": "吐司"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of bread",
+      "meaning": "一片面包"
+    },
+    {
+      "pattern": "a loaf of bread",
+      "meaning": "一条面包"
+    },
+    {
+      "pattern": "bread and butter",
+      "meaning": "黄油面包"
+    },
+    {
+      "pattern": "fresh bread",
+      "meaning": "新鲜面包"
+    },
+    {
+      "pattern": "slice of bread",
+      "meaning": "面包片"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I ate a slice of {{w}}.",
+      "cn": "我吃了一片面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We bought a loaf of {{w}}.",
+      "cn": "我们买了一条面包。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Bread and butter, please.",
+      "cn": "请给我黄油面包。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is fresh.",
+      "cn": "面包很新鲜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "面包不可数。",
+      "wrong": "a bread(一片)",
+      "right": "a piece of bread"
+    },
+    {
+      "tip": "一条用 loaf",
+      "text": "一条面包 a loaf of bread。",
+      "wrong": "a bread(一条)",
+      "right": "a loaf of bread"
+    },
+    {
+      "tip": "bread 与 toast",
+      "text": "toast 是烤过的面包片。",
+      "wrong": "toast(未烤)",
+      "right": "bread"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bread",
+        "面包",
+        "a piece of bread"
+      ],
+      [
+        "toast",
+        "吐司",
+        "a slice of toast"
+      ],
+      [
+        "cake",
+        "蛋糕",
+        "a cake"
+      ],
+      [
+        "biscuit",
+        "饼干",
+        "a biscuit"
+      ],
+      [
+        "roll",
+        "小面包",
+        "a roll"
+      ]
+    ],
+    "chant": "面包 bread，吐司 toast，蛋糕 cake，饼干 biscuit，小面包 roll。"
+  },
+  "fills": [
+    {
+      "sentence": "I ate a slice of ___.",
+      "answer": "bread",
+      "hint": "面包"
+    },
+    {
+      "sentence": "We bought a loaf of ___.",
+      "answer": "bread",
+      "hint": "面包"
+    },
+    {
+      "sentence": "The ___ is fresh.",
+      "answer": "bread",
+      "hint": "面包"
+    },
+    {
+      "sentence": "It is a piece of ___.",
+      "answer": "bread",
+      "hint": "面包"
+    },
+    {
+      "sentence": "I like ___ and butter.",
+      "answer": "bread",
+      "hint": "面包"
+    }
+  ],
+  "review": [
+    "复述切好面包的画面",
+    "bread 不可数",
+    "a loaf of bread",
+    "a piece of bread"
+  ],
+  "writeSample": "I ate a slice of {{w}}."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "dinner",
+  "ipaUK": "ˈdɪnə",
+  "ipaUS": "ˈdɪnər",
+  "pos": "n.",
+  "gloss": "正餐 · 晚餐",
+  "skin": {
+    "name": "围桌晚餐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "din（正餐）+ ner",
+    "origin": "一天的主餐",
+    "sense": "画面里一家人围桌吃晚餐"
+  },
+  "scene": {
+    "main": "一家人在温暖的灯光下围坐在餐桌旁共享晚餐，桌上摆满菜肴",
+    "sub": "一天的主餐",
+    "template": "dinner",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə/",
+      "m": "晚餐"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "lunch",
+      "p": "/lʌntʃ/",
+      "m": "午餐"
+    },
+    {
+      "pos": "n.",
+      "w": "supper",
+      "p": "/ˈsʌpə/",
+      "m": "晚饭"
+    },
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "v.",
+      "w": "dine",
+      "p": "/daɪn/",
+      "m": "用餐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have dinner",
+      "meaning": "吃晚饭"
+    },
+    {
+      "pattern": "dinner time",
+      "meaning": "晚饭时间"
+    },
+    {
+      "pattern": "a dinner party",
+      "meaning": "晚宴"
+    },
+    {
+      "pattern": " dinner table",
+      "meaning": "餐桌"
+    },
+    {
+      "pattern": "cook dinner",
+      "meaning": "做晚饭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had {{w}} at seven.",
+      "cn": "我们七点吃的晚饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She cooked a big {{w}}.",
+      "cn": "她做了一顿丰盛的晚餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is {{w}} ready?",
+      "cn": "晚饭好了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They invited us to {{w}}.",
+      "cn": "他们邀请我们吃晚饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "餐名前不加冠词",
+      "text": "吃晚饭 have dinner。",
+      "wrong": "have a dinner(泛指)",
+      "right": "have dinner"
+    },
+    {
+      "tip": "有修饰语可加 a",
+      "text": "一顿丰盛的晚餐 a big dinner。",
+      "wrong": "a big dinner(对)",
+      "right": "a big dinner"
+    },
+    {
+      "tip": "dinner / supper 略别",
+      "text": "dinner 正餐；supper 晚间简餐。",
+      "wrong": "supper(正式)",
+      "right": "dinner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dinner",
+        "晚餐",
+        "have dinner"
+      ],
+      [
+        "breakfast",
+        "早餐",
+        "have breakfast"
+      ],
+      [
+        "lunch",
+        "午餐",
+        "have lunch"
+      ],
+      [
+        "supper",
+        "晚饭",
+        "have supper"
+      ],
+      [
+        "meal",
+        "一餐",
+        "a meal"
+      ]
+    ],
+    "chant": "晚餐 dinner，早餐 breakfast，午餐 lunch，晚饭 supper，一餐 meal。"
+  },
+  "fills": [
+    {
+      "sentence": "We had ___ at seven.",
+      "answer": "dinner",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "She cooked a big ___.",
+      "answer": "dinner",
+      "hint": "晚餐"
+    },
+    {
+      "sentence": "Is ___ ready?",
+      "answer": "dinner",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "They invited us to ___.",
+      "answer": "dinner",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "It is a big ___.",
+      "answer": "dinner",
+      "hint": "晚餐"
+    }
+  ],
+  "review": [
+    "复述一家围桌吃晚餐的画面",
+    "餐名前不加冠词",
+    "有修饰语加 a",
+    "dinner vs supper"
+  ],
+  "writeSample": "We had {{w}} at seven."
+}

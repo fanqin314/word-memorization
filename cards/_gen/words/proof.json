@@ -1,0 +1,204 @@
+{
+  "word": "proof",
+  "ipaUK": "pruːf",
+  "ipaUS": "pruːf",
+  "pos": "n.",
+  "gloss": "证明 · 证据",
+  "skin": {
+    "name": "爪印为证",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "proof（证明）",
+    "origin": "确凿的证据",
+    "sense": "画面里女士指着地上的爪印"
+  },
+  "scene": {
+    "main": "一位女士蹲下指着地上的一排动物爪印，用它们作为的确发生过的证据",
+    "sub": "确凿的证据",
+    "template": "proof",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "proof",
+      "p": "/pruːf/",
+      "m": "证据"
+    },
+    {
+      "pos": "v.",
+      "w": "prove",
+      "p": "/pruːv/",
+      "m": "证明"
+    },
+    {
+      "pos": "adj.",
+      "w": "proven",
+      "p": "/ˈpruːvn/",
+      "m": "被证明的"
+    },
+    {
+      "pos": "n.",
+      "w": "evidence",
+      "p": "/ˈevɪdəns/",
+      "m": "证据"
+    },
+    {
+      "pos": "adj.",
+      "w": "proofread",
+      "p": "/ˈpruːfriːd/",
+      "m": "校对"
+    },
+    {
+      "pos": "n.",
+      "w": "fireproof",
+      "p": "/ˈfaɪəpruːf/",
+      "m": "防火"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "proof of",
+      "meaning": "…的证明"
+    },
+    {
+      "pattern": "the proof is",
+      "meaning": "证据是"
+    },
+    {
+      "pattern": "solid proof",
+      "meaning": "确凿证据"
+    },
+    {
+      "pattern": "proof of identity",
+      "meaning": "身份证明"
+    },
+    {
+      "pattern": "provide proof",
+      "meaning": "提供证据"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need {{w}} of his age.",
+      "cn": "我们需要他年龄的证明。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is no {{w}} for that claim.",
+      "cn": "那个说法没有证据。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Show me your {{w}} of identity.",
+      "cn": "请出示你的身份证明。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The footprints were {{w}} he came.",
+      "cn": "脚印是他来过的证据。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "proof 是名词",
+      "text": "证据用 proof。",
+      "wrong": "a proof of identity",
+      "right": "proof of identity"
+    },
+    {
+      "tip": "动词是 prove",
+      "text": "证明用 prove。",
+      "wrong": "proof that he came",
+      "right": "prove that he came"
+    },
+    {
+      "tip": "不可数居多",
+      "text": "证据一般不可数。",
+      "wrong": "proofs of evidence",
+      "right": "proof of evidence"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "proof",
+        "证据",
+        "proof of"
+      ],
+      [
+        "evidence",
+        "证据",
+        "strong evidence"
+      ],
+      [
+        "witness",
+        "证人",
+        "a witness"
+      ],
+      [
+        "demonstration",
+        "演示",
+        "a demonstration"
+      ],
+      [
+        "clue",
+        "线索",
+        "a clue to"
+      ]
+    ],
+    "chant": "证据 proof，证据 evidence，证人 witness，演示 demonstration，线索 clue。"
+  },
+  "fills": [
+    {
+      "sentence": "We need ___ of his age.",
+      "answer": "proof",
+      "hint": "证明"
+    },
+    {
+      "sentence": "There is no ___ for that claim.",
+      "answer": "proof",
+      "hint": "证据"
+    },
+    {
+      "sentence": "Show me your ___ of identity.",
+      "answer": "proof",
+      "hint": "证明"
+    },
+    {
+      "sentence": "The footprints were ___ he came.",
+      "answer": "proof",
+      "hint": "证据"
+    },
+    {
+      "sentence": "I can ___ it.",
+      "answer": "prove",
+      "hint": "证明"
+    }
+  ],
+  "review": [
+    "复述女士指地上爪印的画面",
+    "proof 名词",
+    "动词是 prove",
+    "proof of 后接名词"
+  ],
+  "writeSample": "We need {{w}} of his age."
+}

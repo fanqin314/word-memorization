@@ -1,0 +1,204 @@
+{
+  "word": "eye",
+  "ipaUK": "aɪ",
+  "ipaUS": "aɪ",
+  "pos": "n.",
+  "gloss": "眼睛",
+  "skin": {
+    "name": "明亮眼睛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "eye（眼睛）",
+    "origin": "看东西的器官",
+    "sense": "画面里女孩的眼睛特写"
+  },
+  "scene": {
+    "main": "一位女孩的眼睛特写，眼神明亮，周围环绕着蝴蝶和花朵",
+    "sub": "看东西的器官",
+    "template": "eye",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "eye",
+      "p": "/aɪ/",
+      "m": "眼睛"
+    },
+    {
+      "pos": "n.",
+      "w": "eyesight",
+      "p": "/ˈaɪsaɪt/",
+      "m": "视力"
+    },
+    {
+      "pos": "n.",
+      "w": "eyebrow",
+      "p": "/ˈaɪbraʊ/",
+      "m": "眉毛"
+    },
+    {
+      "pos": "n.",
+      "w": "ear",
+      "p": "/ɪə/",
+      "m": "耳朵"
+    },
+    {
+      "pos": "n.",
+      "w": "sight",
+      "p": "/saɪt/",
+      "m": "视力"
+    },
+    {
+      "pos": "v.",
+      "w": "see",
+      "p": "/siː/",
+      "m": "看见"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an eye",
+      "meaning": "一只眼睛"
+    },
+    {
+      "pattern": "keep an eye on",
+      "meaning": "留意"
+    },
+    {
+      "pattern": "eye contact",
+      "meaning": "眼神交流"
+    },
+    {
+      "pattern": "in one's eyes",
+      "meaning": "在某人眼里"
+    },
+    {
+      "pattern": "catch one's eye",
+      "meaning": "引人注目"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has beautiful {{w}}s.",
+      "cn": "她有美丽的眼睛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Keep an {{w}} on the baby.",
+      "cn": "留意一下婴儿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Close your {{w}}s.",
+      "cn": "闭上眼睛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made {{w}} contact with me.",
+      "cn": "他与我眼神交流。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 eyes",
+      "text": "直接加 s。",
+      "wrong": "eyes(对)",
+      "right": "eyes"
+    },
+    {
+      "tip": "元音开头用 an eye",
+      "text": "一只眼睛 an eye。",
+      "wrong": "a eye",
+      "right": "an eye"
+    },
+    {
+      "tip": "eye / I 同音",
+      "text": "眼睛 eye；我 I。",
+      "wrong": "eye(我)",
+      "right": "I"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "eye",
+        "眼睛",
+        "an eye"
+      ],
+      [
+        "ear",
+        "耳朵",
+        "an ear"
+      ],
+      [
+        "nose",
+        "鼻子",
+        "a nose"
+      ],
+      [
+        "mouth",
+        "嘴",
+        "a mouth"
+      ],
+      [
+        "sight",
+        "视力",
+        "good sight"
+      ]
+    ],
+    "chant": "眼睛 eye，耳朵 ear，鼻子 nose，嘴 mouth，视力 sight。"
+  },
+  "fills": [
+    {
+      "sentence": "She has beautiful ___.",
+      "answer": "eyes",
+      "hint": "眼睛"
+    },
+    {
+      "sentence": "Keep an ___ on the baby.",
+      "answer": "eye",
+      "hint": "留意"
+    },
+    {
+      "sentence": "Close your ___.",
+      "answer": "eyes",
+      "hint": "眼睛"
+    },
+    {
+      "sentence": "He made ___ contact with me.",
+      "answer": "eye",
+      "hint": "眼神"
+    },
+    {
+      "sentence": "It is ___(字母)",
+      "answer": "I",
+      "hint": "我"
+    }
+  ],
+  "review": [
+    "复述女孩眼睛特写的画面",
+    "an eye",
+    "keep an eye on",
+    "eye / I 同音"
+  ],
+  "writeSample": "She has beautiful {{w}}s."
+}

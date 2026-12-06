@@ -1,0 +1,204 @@
+{
+  "word": "convert",
+  "ipaUK": "kənˈvɜːt",
+  "ipaUS": "kənˈvɜːrt",
+  "pos": "v.",
+  "gloss": "转变 · 改造 · 转换",
+  "skin": {
+    "name": "改造空间",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "con-（完全）+ vert（转）",
+    "origin": "彻底转变",
+    "sense": "画面里男人把沙发搬进小屋改造空间"
+  },
+  "scene": {
+    "main": "一名男子把沙发搬进一间小屋中，动手把空间改成可用的房间",
+    "sub": "彻底转变",
+    "template": "convert",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "convert",
+      "p": "/kənˈvɜːt/",
+      "m": "改造"
+    },
+    {
+      "pos": "n.",
+      "w": "conversion",
+      "p": "/kənˈvɜːʃn/",
+      "m": "转换"
+    },
+    {
+      "pos": "adj.",
+      "w": "convertible",
+      "p": "/kənˈvɜːtəbl/",
+      "m": "可转换的"
+    },
+    {
+      "pos": "v.",
+      "w": "divert",
+      "p": "/daɪˈvɜːt/",
+      "m": "转移"
+    },
+    {
+      "pos": "v.",
+      "w": "invert",
+      "p": "/ɪnˈvɜːt/",
+      "m": "倒置"
+    },
+    {
+      "pos": "n.",
+      "w": "vertex",
+      "p": "/ˈvɜːteks/",
+      "m": "顶点"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "convert into",
+      "meaning": "转换成"
+    },
+    {
+      "pattern": "convert to",
+      "meaning": "转变为"
+    },
+    {
+      "pattern": "convert a room",
+      "meaning": "改造房间"
+    },
+    {
+      "pattern": "convert currency",
+      "meaning": "兑换货币"
+    },
+    {
+      "pattern": "convert energy",
+      "meaning": "转换能量"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We can {{w}} the attic into a study.",
+      "cn": "我们可以把阁楼改成书房。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Heat can be {{w}}d into energy.",
+      "cn": "热可以转化为能量。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} this sum to dollars.",
+      "cn": "请把这笔钱换成美元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many people {{w}}d to the new system.",
+      "cn": "许多人转而采用新系统。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "convert into 表\"变成\"",
+      "text": "把A改成B用 convert A into B。",
+      "wrong": "convert A to B(改造)",
+      "right": "convert A into B"
+    },
+    {
+      "tip": "convert to 表\"改信/改用\"",
+      "text": "转用某系统用 convert to。",
+      "wrong": "convert into a new system",
+      "right": "convert to a new system"
+    },
+    {
+      "tip": "名词是 conversion",
+      "text": "转换用 conversion。",
+      "wrong": "a convert of energy",
+      "right": "energy conversion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "convert",
+        "转换",
+        "convert into"
+      ],
+      [
+        "transform",
+        "转变",
+        "transform into"
+      ],
+      [
+        "change",
+        "改变",
+        "change into"
+      ],
+      [
+        "turn",
+        "变成",
+        "turn into"
+      ],
+      [
+        "adapt",
+        "改造",
+        "adapt for"
+      ]
+    ],
+    "chant": "转换 convert，转变 transform，改变 change，变成 turn，改造 adapt。"
+  },
+  "fills": [
+    {
+      "sentence": "We can ___ the attic into a study.",
+      "answer": "convert",
+      "hint": "改造"
+    },
+    {
+      "sentence": "Heat can be ___d into energy.",
+      "answer": "converted",
+      "hint": "转化"
+    },
+    {
+      "sentence": "Please ___ this sum to dollars.",
+      "answer": "convert",
+      "hint": "兑换"
+    },
+    {
+      "sentence": "Many people ___d to the new system.",
+      "answer": "converted",
+      "hint": "改用"
+    },
+    {
+      "sentence": "The ___ of heat is useful.",
+      "answer": "conversion",
+      "hint": "转换"
+    }
+  ],
+  "review": [
+    "复述搬沙发改造房间的画面",
+    "记 con 完全 + vert 转",
+    "convert into / to 区别",
+    "名词是 conversion"
+  ],
+  "writeSample": "We can {{w}} the attic into a study."
+}

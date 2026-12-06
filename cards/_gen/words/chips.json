@@ -1,0 +1,204 @@
+{
+  "word": "chips",
+  "ipaUK": "tʃɪps",
+  "ipaUS": "tʃɪps",
+  "pos": "n.",
+  "gloss": "炸薯条 · 薯片",
+  "skin": {
+    "name": "炸薯条",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "chip（碎片）+ s",
+    "origin": "切薄炸脆的片",
+    "sense": "画面里一盘金黄的炸薯条"
+  },
+  "scene": {
+    "main": "一盘金黄酥脆的炸薯条盛在白盘里，旁边配着调料，令人垂涎",
+    "sub": "切薄炸脆的片",
+    "template": "chips",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chips",
+      "p": "/tʃɪps/",
+      "m": "薯条"
+    },
+    {
+      "pos": "n.",
+      "w": "chip",
+      "p": "/tʃɪp/",
+      "m": "薯片"
+    },
+    {
+      "pos": "n.",
+      "w": "potato",
+      "p": "/pəˈteɪtəʊ/",
+      "m": "土豆"
+    },
+    {
+      "pos": "n.",
+      "w": "fries",
+      "p": "/fraɪz/",
+      "m": "薯条(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "crisp",
+      "p": "/krɪsp/",
+      "m": "薯片(英)"
+    },
+    {
+      "pos": "v.",
+      "w": "chip",
+      "p": "/tʃɪp/",
+      "m": "削"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bag of chips",
+      "meaning": "一袋薯片"
+    },
+    {
+      "pattern": "fish and chips",
+      "meaning": "炸鱼薯条"
+    },
+    {
+      "pattern": "potato chips",
+      "meaning": "薯片"
+    },
+    {
+      "pattern": "french fries",
+      "meaning": "薯条"
+    },
+    {
+      "pattern": "chip off",
+      "meaning": "削掉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ordered fish and {{w}}.",
+      "cn": "他点了炸鱼薯条。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She ate a bag of {{w}}.",
+      "cn": "她吃了一袋薯片。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} are salty.",
+      "cn": "薯条很咸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children like {{w}}.",
+      "cn": "孩子们喜欢薯条。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式美式有别",
+      "text": "英 chips=薯条，美 chips=薯片。",
+      "wrong": "french chips",
+      "right": "french fries"
+    },
+    {
+      "tip": "常用复数",
+      "text": "薯条薯片常用 chips。",
+      "wrong": "a chips",
+      "right": "a chip / some chips"
+    },
+    {
+      "tip": "fish and chips 固定",
+      "text": "炸鱼薯条固定搭配。",
+      "wrong": "fish and chip",
+      "right": "fish and chips"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chips",
+        "薯条/片",
+        "fish and chips"
+      ],
+      [
+        "fries",
+        "薯条",
+        "french fries"
+      ],
+      [
+        "crisps",
+        "薯片",
+        "a bag of crisps"
+      ],
+      [
+        "potato",
+        "土豆",
+        "a potato"
+      ],
+      [
+        "snack",
+        "零食",
+        "a snack"
+      ]
+    ],
+    "chant": "薯条 chips，薯条 fries，薯片 crisps，土豆 potato，零食 snack。"
+  },
+  "fills": [
+    {
+      "sentence": "He ordered fish and ___.",
+      "answer": "chips",
+      "hint": "薯条"
+    },
+    {
+      "sentence": "She ate a bag of ___.",
+      "answer": "chips",
+      "hint": "薯片"
+    },
+    {
+      "sentence": "The ___ are salty.",
+      "answer": "chips",
+      "hint": "薯条"
+    },
+    {
+      "sentence": "Children like ___.",
+      "answer": "chips",
+      "hint": "薯条"
+    },
+    {
+      "sentence": "It is a healthy ___.",
+      "answer": "snack",
+      "hint": "零食"
+    }
+  ],
+  "review": [
+    "复述一盘金黄薯条的画面",
+    "英式美式差别",
+    "常用复数",
+    "fish and chips"
+  ],
+  "writeSample": "He ordered fish and {{w}}."
+}

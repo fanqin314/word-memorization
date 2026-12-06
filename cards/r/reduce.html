@@ -3,321 +3,233 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>reduce · 减少 · 降低 · 归纳</title>
+<title>reduce · 减少 · 降低 · 缩小</title>
 
 <link rel="stylesheet" href="../../card-base.css">
 
 <style>
 /* ==========================================================================
-   reduce 专属样式：下降曲线版
-   砖红 + 炭黑；斜纹警示带、柱状下降图。
+   reduce —— 由 _gen/build.js 生成（theme: skin:减少份量）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
    ========================================================================== */
 
-:root{
-  --paper:#F5EDE8;
-  --paper-2:#EADCD4;
-  --cb-accent:#B5533C;
-  --cb-accent-soft:#F0DDD6;
-  --cb-2:#2E3A3F;
-  --cb-2-soft:#DDE3E4;
-  --cb-3:#C99A5B;
-  --cb-3-soft:#F1E4CC;
-  --ink:#262423;
-  --deep:#3A2B26;
-  --cb-deep:#3A2B26;
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:14px;
-  --radius-md:8px;
-}
-
-body::before{
-  content:"";
-  position:fixed;inset:0;pointer-events:none;z-index:0;
-  background-image:repeating-linear-gradient(90deg,
-    transparent 0 63px, rgba(181,83,60,.06) 63px 64px);
-}
-
-/* ---------- hero：炭黑 + 斜纹警示带 ---------- */
 .hero{
-  position:relative;
-  padding:72px 44px 56px;
-  color:#F6F1EC;
-  border-bottom:5px solid var(--ink);
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 20% 0%, rgba(181,83,60,.22), transparent 55%),
-    linear-gradient(160deg,#31383C 0%,#272D31 60%,#1E2326 100%);
+  position:relative;overflow:hidden;
+  border-bottom:3px solid var(--ink);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-/* 右侧斜纹警示带 */
-.hero::after{
-  content:"";
-  position:absolute;right:-40px;top:-60px;bottom:-60px;width:200px;
-  background:repeating-linear-gradient(135deg,
-    rgba(181,83,60,.9) 0 13px,
-    rgba(181,83,60,.45) 13px 26px);
-  transform:rotate(9deg);
-  opacity:.55;
-  pointer-events:none;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* 大大的下箭头 */
-.hero::before{
-  content:"↓";
-  position:absolute;right:12%;bottom:-24%;
-  font-family:Georgia,serif;
-  font-size:34vw;line-height:1;
-  color:rgba(246,241,236,.06);
-  pointer-events:none;
-}
-.hero-inner{position:relative;z-index:2;max-width:900px;margin:0 auto;}
-
-.hero-kicker{
-  font-family:Consolas,monospace;
-  font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;
-  color:var(--cb-3);
-  opacity:0;animation:fadeIn .7s ease-out .1s forwards;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
 .word-anim{
-  display:inline-block;margin-top:14px;padding-bottom:6px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:116px;font-weight:900;font-style:italic;
-  line-height:1;letter-spacing:-.035em;
-  color:#F6F1EC;
-  text-shadow:0 14px 40px rgba(0,0,0,.35);
-  border-bottom:5px solid var(--cb-accent);
+  display:inline-block;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  transform:translateY(-30px) rotate(-6deg);
-  animation:dropIn .6s cubic-bezier(.3,1.1,.5,1) forwards;
-  transition:transform .22s ease,color .22s ease;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-.word-anim .l1{animation-delay:.10s;}
-.word-anim .l2{animation-delay:.18s;}
-.word-anim .l3{animation-delay:.26s;color:#E08A72;}
-.word-anim .l4{animation-delay:.34s;}
-.word-anim .l5{animation-delay:.42s;color:#E08A72;}
-.word-anim .l6{animation-delay:.50s;}
-@keyframes dropIn{from{opacity:0;transform:translateY(-30px) rotate(-6deg);}to{opacity:1;transform:none;}}
-.word-anim .letter:hover{transform:translateY(4px);color:#F0A88F;}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
+}
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
 
-.word-cn{
-  margin-top:16px;
-  font-size:13px;font-weight:700;letter-spacing:.3em;
-  color:#C9B9B2;
-  opacity:0;animation:fadeIn .8s ease-out .9s forwards;
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.hero-foot{
-  display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;
-  margin-top:24px;padding-top:16px;
-  border-top:1px dashed rgba(246,241,236,.24);
-  opacity:0;animation:fadeIn .8s ease-out 1.05s forwards;
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:42px;height:42px;flex:none;
-  background:var(--cb-accent);border:2px solid var(--ink);border-radius:50%;
-  cursor:pointer;font-size:17px;
-  transition:transform .2s ease;
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
 }
-.speak-btn:hover{transform:translateY(-2px) scale(1.06);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.1);}}
-.ipa-anim{
-  font-family:Consolas,monospace;
-  font-size:12.5px;font-weight:700;
-  padding:5px 10px;
-  border:1px solid rgba(246,241,236,.4);
-  cursor:pointer;
-}
-.pos-anim{
-  display:inline-block;padding:3px 10px;
-  font-family:Consolas,monospace;
-  font-size:12px;font-weight:900;
-  color:var(--ink);background:var(--cb-3);
-  transform:skewX(-8deg);
-}
-.spell-hint{
-  display:inline-block;padding-left:10px;
-  border-left:3px solid var(--cb-accent);
-  font-family:Consolas,monospace;
-  font-size:11px;letter-spacing:.08em;
-  color:rgba(246,241,236,.76);
-}
-@keyframes fadeIn{to{opacity:1;}}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
 
-/* ---------- 区块标题：砖红方块编号 + 粗底线 ---------- */
-.section-title{
-  display:flex!important;align-items:center;gap:12px;
-  background:transparent!important;
-  border-radius:0!important;box-shadow:none!important;transform:none!important;
-  padding:0 0 8px!important;
-  border-bottom:3px solid var(--ink)!important;
-  font-size:20px!important;
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
-.section-title .num{
-  display:inline-grid!important;place-content:center;
-  width:28px!important;height:28px!important;
-  background:var(--cb-accent)!important;color:#fff!important;
-  border-radius:2px!important;
-  font-family:Consolas,monospace;
-  font-size:13px!important;
-  transform:rotate(-4deg);
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+}
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
+
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-/* ---------- 词根 ---------- */
-.root-line{background:var(--cb-accent-soft)!important;border-left:6px solid var(--cb-accent)!important;border-radius:2px!important;}
-
-/* ---------- 意象卡：报表 ---------- */
-.image-card{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) 320px!important;
-  gap:26px!important;align-items:center!important;
-  padding:26px 28px!important;
-  background:#FCF7F2!important;
-  background-image:repeating-linear-gradient(0deg,
-    transparent 0 27px, rgba(46,58,63,.09) 27px 28px)!important;
-  border:2px solid var(--ink)!important;
-  border-radius:4px!important;
-  box-shadow:8px 8px 0 var(--cb-accent-soft)!important;
-  transform:none!important;
-  color:var(--ink)!important;
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-.ic-label{
-  display:inline-block;margin-bottom:12px;
-  font-family:Consolas,monospace;
-  font-size:10px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;
-  background:var(--cb-accent);color:#fff;
-  padding:4px 9px;
-}
-.ic-main{font-size:18.5px;line-height:1.8;margin:0;}
-.ic-main .hl{
-  color:var(--cb-accent)!important;font-weight:900;
-  border-bottom:3px solid var(--cb-3);
-}
-.ic-sub{margin-top:10px;font-size:13.5px;line-height:1.9;color:rgba(38,36,35,.7);}
-.ic-svg{width:100%!important;height:auto!important;background:none!important;}
-.ic-svg svg{display:block;width:100%;height:auto!important;max-width:320px;margin:0 auto;}
-
-.rd-bar{fill:var(--cb-2);animation:rdRise 1.1s cubic-bezier(.2,.9,.3,1) both;}
-.rd-bar.hot{fill:var(--cb-accent);}
-.rd-b2{animation-delay:.10s;}
-.rd-b3{animation-delay:.20s;}
-.rd-b4{animation-delay:.30s;}
-.rd-b5{animation-delay:.40s;}
-@keyframes rdRise{from{transform:translateY(26px);opacity:0;}to{transform:none;opacity:1;}}
-.rd-grid{stroke:rgba(38,36,35,.16);stroke-width:1.4;stroke-dasharray:4 5;}
-.rd-trend{
-  fill:none;stroke:var(--cb-accent);stroke-width:3.4;stroke-linecap:round;
-  stroke-dasharray:420;stroke-dashoffset:420;
-  animation:rdDraw 1.6s ease-out .4s forwards;
-}
-@keyframes rdDraw{to{stroke-dashoffset:0;}}
-.rd-tag{fill:#FCF7F2;stroke:var(--cb-accent);stroke-width:2.4;}
-.rd-tagtxt{font-family:Consolas,monospace;font-size:17px;font-weight:900;fill:var(--cb-accent);}
-.rd-note{font-family:Consolas,monospace;font-size:9.5px;letter-spacing:.14em;fill:rgba(38,36,35,.55);}
-
-/* ---------- 核心搭配：指标行 ---------- */
-.collocations{
-  display:flex!important;flex-direction:column;gap:0!important;
-  border-top:3px solid var(--ink);
-}
-.collo{
-  counter-increment:none;
-  display:grid!important;
-  grid-template-columns:1fr auto;
-  align-items:baseline;
-  gap:2px 16px;
-  padding:13px 2px!important;
-  background:transparent!important;
-  border:0!important;
-  border-bottom:1px solid rgba(38,36,35,.22)!important;
-  border-radius:0!important;
-  box-shadow:none!important;transform:none!important;
-  overflow:visible!important;
-}
-.collo::before{
-  content:none!important;display:none!important;
-}
-.collo .pattern{
-  grid-column:1;grid-row:1;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:17px;font-weight:900;font-style:italic;
-  color:var(--ink)!important;
-  background:none!important;
-  padding:0!important;margin:0!important;border-radius:0!important;
-  white-space:normal!important;
-}
-.collo .pattern::before{
-  content:"↓";
-  display:inline-block;
-  margin-right:9px;
-  color:var(--cb-accent);
-  font-style:normal;
-  font-size:15px;
-}
-.collo .meaning{
-  grid-column:2;grid-row:1;
-  font-size:12.5px;color:rgba(38,36,35,.62);
-  text-align:right;
-}
-
-/* ---------- 例句 ---------- */
-.real-ex{
-  background:#FCF7F2!important;
-  border:0!important;
-  border-left:6px solid var(--cb-accent)!important;
-  border-radius:0!important;
-  box-shadow:none!important;transform:none!important;
-  padding:4px 0 16px 18px!important;
-}
-.real-ex + .real-ex{border-top:1px dashed rgba(38,36,35,.25)!important;padding-top:16px!important;}
-.real-ex .src{font-family:Consolas,monospace;font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--cb-accent);}
-.real-ex .en{font-family:Georgia,"Songti SC",serif;font-size:17px;line-height:1.8;}
-.real-ex .en .hl{
-  font-style:normal;font-weight:900;color:var(--cb-accent);
-  background:linear-gradient(180deg,transparent 62%,rgba(201,154,91,.4) 62%);
-}
-
-/* ---------- 易错 ---------- */
-.pitfall{background:var(--cb-3-soft)!important;border-radius:4px!important;transform:none!important;}
-.pitfall::before{background-image:none!important;}
-.pitfall-item{background:#FCF7F2!important;border-left-color:var(--cb-accent)!important;border-radius:0!important;}
-.pitfall-item .tip{background:var(--cb-accent)!important;border-radius:2px!important;}
-.pitfall-item .right{background:var(--cb-2-soft)!important;}
-
-/* ---------- 辨析 ---------- */
-.compare-table .highlight td{background:var(--cb-accent-soft)!important;}
-.compare-table .highlight td:first-child{background:var(--cb-accent)!important;color:#fff!important;}
-.compare-table .highlight td:first-child::after{content:"★";color:#fff!important;}
-
-/* ---------- 填空 ---------- */
-.self-test .hint{background:var(--cb-accent-soft)!important;border-radius:3px!important;}
-.fill-item{background:#FCF7F2!important;border-radius:3px!important;box-shadow:3px 3px 0 rgba(38,36,35,.7)!important;}
-
-/* ---------- 造句 / 打卡 ---------- */
-.write-practice{background:var(--cb-2-soft)!important;border-radius:4px!important;transform:none!important;}
-.write-practice textarea{background:#FCF7F2!important;border-radius:3px!important;}
-.review-day{border-radius:4px!important;}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
 
 @media (max-width:640px){
-  .hero{padding:44px 18px 36px;}
-  .word-anim{font-size:50px;}
-  .hero::after{width:110px;right:-50px;}
-  .section-title{font-size:16px!important;}
-  .image-card{grid-template-columns:1fr!important;padding:20px 16px!important;gap:18px!important;}
-  .ic-main{font-size:16px;}
-  .collo .pattern{font-size:15.5px;}
-  .collo{grid-template-columns:1fr;gap:0;}
-  .collo .meaning{grid-column:1;grid-row:2;text-align:left;margin-top:3px;}
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){
-  .hero{padding:90px 64px 66px;}
-  .word-anim{font-size:136px;}
+
+/* 皮肤：减少份量 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:88px;
+  --word-size-sm:42px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kredType .42s steps(2,end) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#7A4A5A;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#7A4A5A;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#7A4A5A;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#7A4A5A;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#7A4A5A;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kredType{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
 
@@ -328,165 +240,172 @@ body::before{
 <article class="page">
 
   <section class="hero">
+    <div class="hero-art hero-art--beam" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-soft" d="M0 0h156L62 122H0z"/>
+        <path class="kit-soft" d="M900 0H744L838 122h62z"/>
+        <path class="kit-line dim" d="M156 0L62 122M744 0L838 122"/>
+      </svg>
+    </div>
     <div class="hero-inner">
-      <div class="hero-kicker">TREND SHEET &nbsp;/&nbsp; NO.09 &nbsp;/&nbsp; VERB</div>
-      <div class="word-anim" aria-label="reduce">
-        <span class="letter l1">r</span><span class="letter l2">e</span><span class="letter l3">d</span><span class="letter l4">u</span><span class="letter l5">c</span><span class="letter l6">e</span>
-      </div>
-      <div class="word-cn">减少 · 降低 · 归纳</div>
-      <div class="hero-foot">
+      <div class="word-row">
+        <span class="word-anim" aria-label="reduce"><span class="letter l1">r</span><span class="letter l2">e</span><span class="letter l3">d</span><span class="letter l4">u</span><span class="letter l5">c</span><span class="letter l6">e</span></span>
         <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
-        <span class="ipa-anim" id="ipaBtn">英 /rɪˈdjuːs/ &nbsp;·&nbsp; 美 /rɪˈduːs/</span>
-        <span class="pos-anim">v.</span>
-        <span class="spell-hint">re-（回）+ duc（引导） &nbsp; 减少 · 降低 · 归纳</span>
       </div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /rɪˈdjuːs/ &nbsp;·&nbsp; 美 /rɪˈduːs/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">reduce &nbsp; 减少 · 降低 · 缩小</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
       <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">re-</span>（往回）+ <span class="stem">duc</span>（引导）&nbsp;→&nbsp; "往回带" → <b>减少 · 降低 · 归纳</b>
+          <span class="stem">re-（回）+ duce（引导）</span>（往回引导减少）&nbsp;→&nbsp; "画面里女士把食物分成小份" → <b>减少</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">n.</div><div class="w">reduction</div><div class="p">/rɪˈdʌkʃn/</div><div class="m">减少；削减；降价</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">deduce</div><div class="p">/dɪˈdjuːs/</div><div class="m">推断；演绎</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">induce</div><div class="p">/ɪnˈdjuːs/</div><div class="m">引起；诱导；劝说</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">produce</div><div class="p">/prəˈdjuːs/</div><div class="m">生产；产生</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">introduce</div><div class="p">/ˌɪntrəˈdjuːs/</div><div class="m">介绍；引入</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">conduct</div><div class="p">/kənˈdʌkt/</div><div class="m">实施；指挥；传导</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">educate</div><div class="p">/ˈedʒukeɪt/</div><div class="m">教育；培养</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">reduced</div><div class="p">/rɪˈdjuːst/</div><div class="m">减少的；打折的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">reduce</div><div class="p">/rɪˈdjuːs/</div><div class="m">减少</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">reduction</div><div class="p">/rɪˈdʌkʃn/</div><div class="m">减少</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">reduced</div><div class="p">/rɪˈdjuːst/</div><div class="m">减少的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">produce</div><div class="p">/prəˈdjuːs/</div><div class="m">生产</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">introduce</div><div class="p">/ˌɪntrəˈdjuːs/</div><div class="m">介绍</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">deduce</div><div class="p">/dɪˈdjuːs/</div><div class="m">推断</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
       <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">reduce</span> = 她给第二只盘子少盛了一勺，饭量就这么一点点减下来。</p>
-          <p class="ic-sub">re-（向后）+ duc（引）→ 往回引、往下拉：减少、降低。</p>
+          <p class="ic-main"><span class="hl">reduce</span> = 一位女士把一大盘食物分装成几个小盘，让每份份量减少。</p>
+          <p class="ic-sub">往回引导减少</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/reduce.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/reduce.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
       <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">reduce costs</div><div class="meaning">削减成本</div></div>
-        <div class="collo"><div class="pattern">reduce the risk of</div><div class="meaning">降低……的风险</div></div>
-        <div class="collo"><div class="pattern">reduce by 20%</div><div class="meaning">降低了 20%</div></div>
-        <div class="collo"><div class="pattern">reduce to</div><div class="meaning">降到（to 表结果）；也可指"归纳为 / 沦为"</div></div>
+        <div class="collo"><div class="pattern">reduce to</div><div class="meaning">减少到</div></div>
+        <div class="collo"><div class="pattern">reduce by</div><div class="meaning">减少了</div></div>
+        <div class="collo"><div class="pattern">reduce costs</div><div class="meaning">降低成本</div></div>
         <div class="collo"><div class="pattern">reduce waste</div><div class="meaning">减少浪费</div></div>
-        <div class="collo"><div class="pattern">be reduced to tears</div><div class="meaning">被逼得流泪（固定表达）</div></div>
+        <div class="collo"><div class="pattern">reduce speed</div><div class="meaning">减速</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
       <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2021 考研英语 · 阅读改编</div>
-          <p class="en">Companies are under pressure to <em class="hl">reduce</em> costs without cutting jobs.</p>
-          <p class="cn">公司面临在不裁员的前提下削减成本的压力。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">We should <em class="hl">reduce</em> waste.</p>
+          <p class="cn">我们应该减少浪费。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 六级 · 翻译改编</div>
-          <p class="en">Regular exercise can <em class="hl">reduce</em> the risk of heart disease.</p>
-          <p class="cn">规律运动能降低患心脏病的风险。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">The price was <em class="hl">reduce</em>d by 20%.</p>
+          <p class="cn">价格降低了20%。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2019 四级 · 阅读改编</div>
-          <p class="en">Prices have been <em class="hl">reduced</em> by 20 percent since last year.</p>
-          <p class="cn">自去年以来价格已下降 20%。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Please <em class="hl">reduce</em> your speed.</p>
+          <p class="cn">请减速。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2018 专四 · 写作改编</div>
-          <p class="en">The whole argument can be <em class="hl">reduced</em> to one simple question.</p>
-          <p class="cn">整个论证可以归纳成一个简单的问题。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">He <em class="hl">reduce</em>d the number to five.</p>
+          <p class="cn">他把数量减少到五。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
       <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">by / to</span>
-          reduce by 是"下降了"，reduce to 是"降到"。数字题最常在这里扣分。<br>
-          <span class="wrong">reduced to 20%</span>（想表达下降 20%）→ <span class="right">reduced by 20%</span>
+          <span class="tip">reduce to 减少到；by 减少了</span>
+          减少到五用 reduce to five。<br>
+          <span class="wrong">reduce by five(到五)</span> → <span class="right">reduce to five</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">及物</span>
-          reduce 是及物动词，不能说 "prices reduce"。<br>
-          <span class="wrong">Prices reduced last year.</span> → <span class="right">Prices were reduced last year.</span>
+          <span class="tip">名词是 reduction</span>
+          减少用 reduction。<br>
+          <span class="wrong">a price reduce</span> → <span class="right">a price reduction</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          名词 reduction 是 -duction，不是 -duction 前的 c 写成 t。<br>
-          <span class="wrong">reductation</span> → <span class="right">reduction</span>
+          <span class="tip">reduce 后接名词</span>
+          减少某物直接 reduce sth。<br>
+          <span class="wrong">reduce to waste</span> → <span class="right">reduce waste</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
       <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>reduce</td><td>人为把数量或程度往下降，及物</td><td class="chant">reduce 靠人降</td>
-          </tr>
-          <tr><td>decrease</td><td>数量自然或人为变小，可不及物</td><td class="chant">decrease 变少</td></tr>
-          <tr><td>decline</td><td>下滑、衰退，常指趋势或拒绝</td><td class="chant">decline 一路走低</td></tr>
-          <tr><td>lower</td><td>把位置或水平放低</td><td class="chant">lower 往下放</td></tr>
-          <tr><td>cut</td><td>砍掉一块，口语化的削减</td><td class="chant">cut 一刀切</td>
-          </tr>
-          <tr><td>reduction</td><td>reduce 的名词：减少、折扣</td><td class="chant">名词 -tion</td></tr>
+          <tr class="highlight"><td>reduce</td><td>减少</td><td class="chant">reduce costs</td></tr>
+          <tr><td>decrease</td><td>减少</td><td class="chant">decrease in number</td></tr>
+          <tr><td>lower</td><td>降低</td><td class="chant">lower the price</td></tr>
+          <tr><td>cut</td><td>削减</td><td class="chant">cut costs</td></tr>
+          <tr><td>diminish</td><td>减小</td><td class="chant">diminish gradually</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：减少 reduce，递减 decrease，降低 lower，削减 cut，减小 diminish。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
       <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The company plans to <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educe</span> costs by ten percent.</p>
-          <p class="fill-hint">提示：<b>reduce costs</b>，削减成本。</p>
+          <p class="fill-sentence">We should <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educe</span> waste.</p>
+          <p class="fill-hint">提示：<b>减少</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Exercise can <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educe</span> the risk of heart disease.</p>
-          <p class="fill-hint">提示：<b>reduce the risk of</b>，降低……的风险。</p>
+          <p class="fill-sentence">The price was <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educed</span>d by 20%.</p>
+          <p class="fill-hint">提示：<b>降低</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The new policy led to a sharp <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">eduction</span> in waste.</p>
-          <p class="fill-hint">提示：名词 <b>reduction</b>，减少。</p>
+          <p class="fill-sentence">Please <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educe</span> your speed.</p>
+          <p class="fill-hint">提示：<b>降低</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Prices were <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educed</span> by 20 percent last year.</p>
-          <p class="fill-hint">提示：过去分词 <b>reduced</b>；reduce by，下降了。</p>
+          <p class="fill-sentence">He <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educed</span>d the number to five.</p>
+          <p class="fill-hint">提示：<b>减少到</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The problem can be <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">educed</span> to a single question.</p>
-          <p class="fill-hint">提示：<b>reduce to</b>，归纳为。</p>
+          <p class="fill-sentence">It is a price <span class="first-letter">r</span><span class="blank" onclick="this.classList.toggle('revealed')">eduction</span>.</p>
+          <p class="fill-hint">提示：<b>降低</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
       <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
         <p class="wp-hint">用 <b>reduce</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
-        <textarea id="mySentence" placeholder="Turning off the lights can reduce your electricity bill by a third."></textarea>
+        <textarea id="mySentence" placeholder="We should {{w}} waste."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -495,13 +414,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
       <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>背 6 个搭配</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>默写 5 道填空</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>用它造 3 句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复盘易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述女士分小份食物的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 re 回 + duce 引导</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>to 是结果 by 是幅度</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>名词 reduction</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

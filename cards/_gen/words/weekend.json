@@ -1,0 +1,204 @@
+{
+  "word": "weekend",
+  "ipaUK": "ˌwiːkˈend",
+  "ipaUS": "ˈwiːkend",
+  "pos": "n.",
+  "gloss": "周末",
+  "skin": {
+    "name": "周末野餐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "week（周）+ end（末）",
+    "origin": "一周的末尾",
+    "sense": "画面里一家人在公园野餐"
+  },
+  "scene": {
+    "main": "一家人在公园草地上铺开野餐垫，孩子奔跑玩耍，享受周末时光",
+    "sub": "一周的末尾",
+    "template": "weekend",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "weekend",
+      "p": "/ˌwiːkˈend/",
+      "m": "周末"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "周"
+    },
+    {
+      "pos": "n.",
+      "w": "end",
+      "p": "/end/",
+      "m": "末尾"
+    },
+    {
+      "pos": "n.",
+      "w": "weekday",
+      "p": "/ˈwiːkdeɪ/",
+      "m": "工作日"
+    },
+    {
+      "pos": "n.",
+      "w": "holiday",
+      "p": "/ˈhɒlədeɪ/",
+      "m": "假期"
+    },
+    {
+      "pos": "n.",
+      "w": "Saturday",
+      "p": "/ˈsætədeɪ/",
+      "m": "星期六"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the weekend",
+      "meaning": "在周末"
+    },
+    {
+      "pattern": "have a good weekend",
+      "meaning": "周末愉快"
+    },
+    {
+      "pattern": "weekend trip",
+      "meaning": "周末旅行"
+    },
+    {
+      "pattern": "last weekend",
+      "meaning": "上周末"
+    },
+    {
+      "pattern": "weekend plan",
+      "meaning": "周末计划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a picnic last {{w}}.",
+      "cn": "我们上周末野餐了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I relax on the {{w}}.",
+      "cn": "我周末放松。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you work on the {{w}}?",
+      "cn": "你周末工作吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was sunny.",
+      "cn": "周末天气晴朗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 weekend",
+      "text": "week + end。",
+      "wrong": "week end",
+      "right": "weekend"
+    },
+    {
+      "tip": "on the weekend 用 on",
+      "text": "在周末 on the weekend。",
+      "wrong": "in the weekend",
+      "right": "on the weekend"
+    },
+    {
+      "tip": "weekday 是工作日",
+      "text": "工作日 weekday。",
+      "wrong": "weekday(周末)",
+      "right": "weekend"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weekend",
+        "周末",
+        "on the weekend"
+      ],
+      [
+        "weekday",
+        "工作日",
+        "on weekdays"
+      ],
+      [
+        "holiday",
+        "假期",
+        "on holiday"
+      ],
+      [
+        "vacation",
+        "假期",
+        "on vacation"
+      ],
+      [
+        "leisure",
+        "闲暇",
+        "leisure time"
+      ]
+    ],
+    "chant": "周末 weekend，工作日 weekday，假期 holiday，休假 vacation，闲暇 leisure。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a picnic last ___.",
+      "answer": "weekend",
+      "hint": "周末"
+    },
+    {
+      "sentence": "I relax on the ___.",
+      "answer": "weekend",
+      "hint": "周末"
+    },
+    {
+      "sentence": "Do you work on the ___?",
+      "answer": "weekend",
+      "hint": "周末"
+    },
+    {
+      "sentence": "The ___ was sunny.",
+      "answer": "weekend",
+      "hint": "周末"
+    },
+    {
+      "sentence": "I work on ___.",
+      "answer": "weekdays",
+      "hint": "工作日"
+    }
+  ],
+  "review": [
+    "复述公园野餐的周末画面",
+    "记 week 周 + end 末",
+    "on the weekend",
+    "weekday 工作日"
+  ],
+  "writeSample": "We had a picnic last {{w}}."
+}

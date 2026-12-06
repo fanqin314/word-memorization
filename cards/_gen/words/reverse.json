@@ -1,0 +1,204 @@
+{
+  "word": "reverse",
+  "ipaUK": "rɪˈvɜːs",
+  "ipaUS": "rɪˈvɜːrs",
+  "pos": "v. · n. · adj.",
+  "gloss": "逆转 · 倒车 · 相反的",
+  "skin": {
+    "name": "倒车返回",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ vers（转）",
+    "origin": "往回转",
+    "sense": "画面里一辆老爷车正在倒车"
+  },
+  "scene": {
+    "main": "一辆蓝色老爷车在路边向后倒车，车轮转向与前进相反的方向",
+    "sub": "往回转",
+    "template": "reverse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "reverse",
+      "p": "/rɪˈvɜːs/",
+      "m": "倒车"
+    },
+    {
+      "pos": "n.",
+      "w": "reverse",
+      "p": "/rɪˈvɜːs/",
+      "m": "倒挡"
+    },
+    {
+      "pos": "adj.",
+      "w": "reverse",
+      "p": "/rɪˈvɜːs/",
+      "m": "相反的"
+    },
+    {
+      "pos": "v.",
+      "w": "convert",
+      "p": "/kənˈvɜːt/",
+      "m": "转换"
+    },
+    {
+      "pos": "v.",
+      "w": "divert",
+      "p": "/daɪˈvɜːt/",
+      "m": "转移"
+    },
+    {
+      "pos": "n.",
+      "w": "versus",
+      "p": "/ˈvɜːsəs/",
+      "m": "对抗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reverse a car",
+      "meaning": "倒车"
+    },
+    {
+      "pattern": "reverse direction",
+      "meaning": "反向"
+    },
+    {
+      "pattern": "reverse a decision",
+      "meaning": "撤销决定"
+    },
+    {
+      "pattern": "in reverse",
+      "meaning": "倒着"
+    },
+    {
+      "pattern": "reverse gear",
+      "meaning": "倒挡"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d the car into the driveway.",
+      "cn": "他把车倒进车道。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The court {{w}}d the decision.",
+      "cn": "法院撤销了判决。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the car in {{w}}.",
+      "cn": "把车挂倒挡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The process works in {{w}}.",
+      "cn": "这个过程是反着来的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reverse 名动形同形",
+      "text": "倒车动词；倒挡名词。",
+      "wrong": "revers the car",
+      "right": "reverse the car"
+    },
+    {
+      "tip": "in reverse 倒着",
+      "text": "倒着用 in reverse。",
+      "wrong": "by reverse",
+      "right": "in reverse"
+    },
+    {
+      "tip": "区分 reverse / contrary",
+      "text": "reverse 反向动作；contrary 相反观点。",
+      "wrong": "contrary the car",
+      "right": "reverse the car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reverse",
+        "倒车",
+        "reverse a car"
+      ],
+      [
+        "back",
+        "倒退",
+        "back up"
+      ],
+      [
+        "return",
+        "返回",
+        "return home"
+      ],
+      [
+        "opposite",
+        "相反的",
+        "the opposite"
+      ],
+      [
+        "undo",
+        "撤销",
+        "undo a change"
+      ]
+    ],
+    "chant": "倒车 reverse，倒退 back，返回 return，相反 opposite，撤销 undo。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___d the car into the driveway.",
+      "answer": "reversed",
+      "hint": "倒车"
+    },
+    {
+      "sentence": "The court ___d the decision.",
+      "answer": "reversed",
+      "hint": "撤销"
+    },
+    {
+      "sentence": "Put the car in ___.",
+      "answer": "reverse",
+      "hint": "倒挡"
+    },
+    {
+      "sentence": "The process works in ___.",
+      "answer": "reverse",
+      "hint": "反向"
+    },
+    {
+      "sentence": "Drive in ___.",
+      "answer": "reverse",
+      "hint": "倒着"
+    }
+  ],
+  "review": [
+    "复述老爷车倒车的画面",
+    "记 re 回 + vers 转",
+    "三词性同形",
+    "in reverse 倒着"
+  ],
+  "writeSample": "He {{w}}d the car into the driveway."
+}

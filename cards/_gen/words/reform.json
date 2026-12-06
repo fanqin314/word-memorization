@@ -1,0 +1,204 @@
+{
+  "word": "reform",
+  "ipaUK": "rɪˈfɔːm",
+  "ipaUS": "rɪˈfɔːrm",
+  "pos": "v. · n.",
+  "gloss": "改革 · 改进",
+  "skin": {
+    "name": "重新塑形",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "re-（再）+ form（形状）",
+    "origin": "重新塑形",
+    "sense": "画面里一群人一起动手改善环境"
+  },
+  "scene": {
+    "main": "一群人聚在一起齐心协力翻整土地、改善环境，把旧的状况重新塑形",
+    "sub": "重新塑形",
+    "template": "reform",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "reform",
+      "p": "/rɪˈfɔːm/",
+      "m": "改革"
+    },
+    {
+      "pos": "n.",
+      "w": "reform",
+      "p": "/rɪˈfɔːm/",
+      "m": "改革"
+    },
+    {
+      "pos": "n.",
+      "w": "reformation",
+      "p": "/ˌrefəˈmeɪʃn/",
+      "m": "改革"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形式"
+    },
+    {
+      "pos": "v.",
+      "w": "conform",
+      "p": "/kənˈfɔːm/",
+      "m": "遵守"
+    },
+    {
+      "pos": "n.",
+      "w": "transform",
+      "p": "/trænsˈfɔːm/",
+      "m": "转变"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reform the system",
+      "meaning": "改革体制"
+    },
+    {
+      "pattern": "political reform",
+      "meaning": "政治改革"
+    },
+    {
+      "pattern": "reform a law",
+      "meaning": "修改法律"
+    },
+    {
+      "pattern": "education reform",
+      "meaning": "教育改革"
+    },
+    {
+      "pattern": "reform oneself",
+      "meaning": "自我改造"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government plans to {{w}} the law.",
+      "cn": "政府计划改革这部法律。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Education {{w}} is needed.",
+      "cn": "教育改革势在必行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He promised {{w}}.",
+      "cn": "他承诺改革。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The system needs {{w}}.",
+      "cn": "这个体制需要改革。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reform 名动同形",
+      "text": "改革名词动词同形。",
+      "wrong": "a reform(名词)",
+      "right": "a reform"
+    },
+    {
+      "tip": "reformation 是另词",
+      "text": "泛指改革用 reform。",
+      "wrong": "a reformation of law",
+      "right": "law reform"
+    },
+    {
+      "tip": "区分 reform / transform",
+      "text": "reform 改良制度；transform 彻底转变。",
+      "wrong": "transform the law(改良)",
+      "right": "reform the law"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reform",
+        "改革",
+        "reform the system"
+      ],
+      [
+        "change",
+        "改变",
+        "change a rule"
+      ],
+      [
+        "improve",
+        "改进",
+        "improve a lot"
+      ],
+      [
+        "transform",
+        "转变",
+        "transform completely"
+      ],
+      [
+        "modernize",
+        "现代化",
+        "modernize industry"
+      ]
+    ],
+    "chant": "改革 reform，改变 change，改进 improve，转变 transform，现代化 modernize。"
+  },
+  "fills": [
+    {
+      "sentence": "The government plans to ___ the law.",
+      "answer": "reform",
+      "hint": "改革"
+    },
+    {
+      "sentence": "Education ___ is needed.",
+      "answer": "reform",
+      "hint": "改革"
+    },
+    {
+      "sentence": "He promised ___.",
+      "answer": "reform",
+      "hint": "改革"
+    },
+    {
+      "sentence": "The system needs ___.",
+      "answer": "reform",
+      "hint": "改革"
+    },
+    {
+      "sentence": "It needs a complete ___.",
+      "answer": "reform",
+      "hint": "改革"
+    }
+  ],
+  "review": [
+    "复述众人翻整土地改善环境的画面",
+    "记 re 再 + form 形状",
+    "reform 名动同形",
+    "区分 reform / transform"
+  ],
+  "writeSample": "The government plans to {{w}} the law."
+}

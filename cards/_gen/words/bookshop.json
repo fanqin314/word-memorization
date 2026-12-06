@@ -1,0 +1,204 @@
+{
+  "word": "bookshop",
+  "ipaUK": "ˈbʊkʃɒp",
+  "ipaUS": "ˈbʊkʃɑːp",
+  "pos": "n.",
+  "gloss": "书店",
+  "skin": {
+    "name": "书店购书",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "book（书）+ shop（店）",
+    "origin": "卖书的店",
+    "sense": "画面里书店里有人买书"
+  },
+  "scene": {
+    "main": "一间暖色调的书店里，顾客在书架前挑书，柜台后的店员正为客人包书",
+    "sub": "卖书的店",
+    "template": "bookshop",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bookshop",
+      "p": "/ˈbʊkʃɒp/",
+      "m": "书店"
+    },
+    {
+      "pos": "n.",
+      "w": "bookstore",
+      "p": "/ˈbʊkstɔː/",
+      "m": "书店(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "n.",
+      "w": "library",
+      "p": "/ˈlaɪbrəri/",
+      "m": "图书馆"
+    },
+    {
+      "pos": "n.",
+      "w": "bookcase",
+      "p": "/ˈbʊkkeɪs/",
+      "m": "书架"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bookshop",
+      "meaning": "一家书店"
+    },
+    {
+      "pattern": "go to the bookshop",
+      "meaning": "去书店"
+    },
+    {
+      "pattern": "bookshop owner",
+      "meaning": "书店老板"
+    },
+    {
+      "pattern": "bookshop shelf",
+      "meaning": "书架"
+    },
+    {
+      "pattern": "local bookshop",
+      "meaning": "本地书店"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I bought this book at a {{w}}.",
+      "cn": "我在一家书店买了这本书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} has many titles.",
+      "cn": "这家书店有很多书。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} closes at six.",
+      "cn": "书店六点关门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He works in a {{w}}.",
+      "cn": "他在书店工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 bookshop 美式 bookstore",
+      "text": "两种都对。",
+      "wrong": "bookshop(美)",
+      "right": "bookstore"
+    },
+    {
+      "tip": "合成词 bookshop",
+      "text": "book + shop。",
+      "wrong": "book shop",
+      "right": "bookshop"
+    },
+    {
+      "tip": "书店与图书馆不同",
+      "text": "买书去 bookshop。",
+      "wrong": "borrow in bookshop",
+      "right": "borrow in library"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bookshop",
+        "书店",
+        "a bookshop"
+      ],
+      [
+        "bookstore",
+        "书店",
+        "a bookstore"
+      ],
+      [
+        "library",
+        "图书馆",
+        "a library"
+      ],
+      [
+        "shop",
+        "商店",
+        "a shop"
+      ],
+      [
+        "market",
+        "市场",
+        "a market"
+      ]
+    ],
+    "chant": "书店 bookshop，书店 bookstore，图书馆 library，商店 shop，市场 market。"
+  },
+  "fills": [
+    {
+      "sentence": "I bought this book at a ___.",
+      "answer": "bookshop",
+      "hint": "书店"
+    },
+    {
+      "sentence": "The ___ has many titles.",
+      "answer": "bookshop",
+      "hint": "书店"
+    },
+    {
+      "sentence": "The ___ closes at six.",
+      "answer": "bookshop",
+      "hint": "书店"
+    },
+    {
+      "sentence": "He works in a ___.",
+      "answer": "bookshop",
+      "hint": "书店"
+    },
+    {
+      "sentence": "Borrow it from the ___.",
+      "answer": "library",
+      "hint": "图书馆"
+    }
+  ],
+  "review": [
+    "复述书店购书的画面",
+    "记 book 书 + shop 店",
+    "英美用词差别",
+    "书店与图书馆"
+  ],
+  "writeSample": "I bought this book at a {{w}}."
+}

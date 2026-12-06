@@ -1,0 +1,204 @@
+{
+  "word": "satellite",
+  "ipaUK": "ˈsætəlaɪt",
+  "ipaUS": "ˈsætəlaɪt",
+  "pos": "n.",
+  "gloss": "人造卫星 · 卫星",
+  "skin": {
+    "name": "绕地卫星",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sat（坐）+ ellite（跟随者）",
+    "origin": "跟着转的伴随者",
+    "sense": "画面里一颗卫星绕着地球运行"
+  },
+  "scene": {
+    "main": "一颗太阳能板展开的人造卫星在蓝色地球上空轨道中运行",
+    "sub": "跟着转的伴随者",
+    "template": "satellite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "satellite",
+      "p": "/ˈsætəlaɪt/",
+      "m": "卫星"
+    },
+    {
+      "pos": "n.",
+      "w": "astronaut",
+      "p": "/ˈæstrənɔːt/",
+      "m": "宇航员"
+    },
+    {
+      "pos": "n.",
+      "w": "orbit",
+      "p": "/ˈɔːbɪt/",
+      "m": "轨道"
+    },
+    {
+      "pos": "n.",
+      "w": "spaceship",
+      "p": "/ˈspeɪsʃɪp/",
+      "m": "飞船"
+    },
+    {
+      "pos": "n.",
+      "w": "rocket",
+      "p": "/ˈrɒkɪt/",
+      "m": "火箭"
+    },
+    {
+      "pos": "n.",
+      "w": "planet",
+      "p": "/ˈplænɪt/",
+      "m": "行星"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "artificial satellite",
+      "meaning": "人造卫星"
+    },
+    {
+      "pattern": "satellite dish",
+      "meaning": "卫星天线"
+    },
+    {
+      "pattern": "satellite TV",
+      "meaning": "卫星电视"
+    },
+    {
+      "pattern": "launch a satellite",
+      "meaning": "发射卫星"
+    },
+    {
+      "pattern": "satellite image",
+      "meaning": "卫星图像"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} orbits the Earth.",
+      "cn": "卫星绕地球运行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We watched the {{w}} launch.",
+      "cn": "我们观看了卫星发射。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The signal comes from a {{w}}.",
+      "cn": "信号来自一颗卫星。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The country launched a {{w}}.",
+      "cn": "这个国家发射了一颗卫星。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 a satellite",
+      "text": "satellite 以辅音开头用 a。",
+      "wrong": "an satellite",
+      "right": "a satellite"
+    },
+    {
+      "tip": "人造卫星 artificial satellite",
+      "text": "强调人造时用 artificial satellite。",
+      "wrong": "man-made satellite",
+      "right": "artificial satellite"
+    },
+    {
+      "tip": "区分 satellite / planet",
+      "text": "卫星绕行星转。",
+      "wrong": "Earth is a satellite.",
+      "right": "The moon is a satellite."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "satellite",
+        "卫星",
+        "a satellite"
+      ],
+      [
+        "planet",
+        "行星",
+        "a planet"
+      ],
+      [
+        "star",
+        "恒星",
+        "a star"
+      ],
+      [
+        "rocket",
+        "火箭",
+        "a rocket"
+      ],
+      [
+        "spaceship",
+        "飞船",
+        "a spaceship"
+      ]
+    ],
+    "chant": "卫星 satellite，行星 planet，恒星 star，火箭 rocket，飞船 spaceship。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ orbits the Earth.",
+      "answer": "satellite",
+      "hint": "卫星"
+    },
+    {
+      "sentence": "We watched the ___ launch.",
+      "answer": "satellite",
+      "hint": "卫星"
+    },
+    {
+      "sentence": "The signal comes from a ___.",
+      "answer": "satellite",
+      "hint": "卫星"
+    },
+    {
+      "sentence": "The country launched a ___.",
+      "answer": "satellite",
+      "hint": "卫星"
+    },
+    {
+      "sentence": "It is an artificial ___.",
+      "answer": "satellite",
+      "hint": "卫星"
+    }
+  ],
+  "review": [
+    "复述卫星绕地球运行的画面",
+    "记 sat 坐 + ellite 伴随",
+    "a satellite",
+    "区分 satellite / planet"
+  ],
+  "writeSample": "The {{w}} orbits the Earth."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "contribute",
+  "ipaUK": "kənˈtrɪbjuːt",
+  "ipaUS": "kənˈtrɪbjuːt",
+  "pos": "v.",
+  "gloss": "贡献 · 捐助 · 促成",
+  "skin": {
+    "name": "共同奉献",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "con-（共同）+ tribute（给予）",
+    "origin": "一起给出",
+    "sense": "画面里众人各带食物摆上长桌"
+  },
+  "scene": {
+    "main": "一群人围着长桌，各自带来食物摆到桌上共同分享，每人出一份力",
+    "sub": "一起给出",
+    "template": "contribute",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "contribute",
+      "p": "/kənˈtrɪbjuːt/",
+      "m": "贡献"
+    },
+    {
+      "pos": "n.",
+      "w": "contribution",
+      "p": "/ˌkɒntrɪˈbjuːʃn/",
+      "m": "贡献"
+    },
+    {
+      "pos": "n.",
+      "w": "contributor",
+      "p": "/kənˈtrɪbjuːtə/",
+      "m": "贡献者"
+    },
+    {
+      "pos": "v.",
+      "w": "tribute",
+      "p": "/ˈtrɪbjuːt/",
+      "m": "致敬"
+    },
+    {
+      "pos": "n.",
+      "w": "attribute",
+      "p": "/ˈætrɪbjuːt/",
+      "m": "属性"
+    },
+    {
+      "pos": "v.",
+      "w": "distribute",
+      "p": "/dɪˈstrɪbjuːt/",
+      "m": "分发"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "contribute to",
+      "meaning": "有助于"
+    },
+    {
+      "pattern": "contribute money",
+      "meaning": "捐钱"
+    },
+    {
+      "pattern": "contribute ideas",
+      "meaning": "贡献想法"
+    },
+    {
+      "pattern": "make a contribution",
+      "meaning": "做贡献"
+    },
+    {
+      "pattern": "contribute greatly",
+      "meaning": "贡献很大"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone should {{w}} to the project.",
+      "cn": "每个人都应为项目做贡献。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Hard work {{w}}s to success.",
+      "cn": "努力促成成功。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d $50 to the fund.",
+      "cn": "她向基金捐了50美元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Diet {{w}}s to good health.",
+      "cn": "饮食有助于健康。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "contribute to 后接名词/动名词",
+      "text": "有助于某事用 contribute to。",
+      "wrong": "contribute to improve",
+      "right": "contribute to improving"
+    },
+    {
+      "tip": "名词是 contribution",
+      "text": "贡献用 contribution。",
+      "wrong": "make a contribute",
+      "right": "make a contribution"
+    },
+    {
+      "tip": "主语是物时表\"促成\"",
+      "text": "A contributes to B。",
+      "wrong": "Hard work contributes success.",
+      "right": "Hard work contributes to success."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "contribute",
+        "贡献",
+        "contribute to"
+      ],
+      [
+        "donate",
+        "捐赠",
+        "donate money"
+      ],
+      [
+        "provide",
+        "提供",
+        "provide help"
+      ],
+      [
+        "supply",
+        "供应",
+        "supply goods"
+      ],
+      [
+        "offer",
+        "提供",
+        "offer help"
+      ]
+    ],
+    "chant": "贡献 contribute，捐赠 donate，提供 provide，供应 supply，给予 offer。"
+  },
+  "fills": [
+    {
+      "sentence": "Everyone should ___ to the project.",
+      "answer": "contribute",
+      "hint": "贡献"
+    },
+    {
+      "sentence": "Hard work ___s to success.",
+      "answer": "contributes",
+      "hint": "促成"
+    },
+    {
+      "sentence": "She ___d $50 to the fund.",
+      "answer": "contributed",
+      "hint": "捐了"
+    },
+    {
+      "sentence": "Diet ___s to good health.",
+      "answer": "contributes",
+      "hint": "有助于"
+    },
+    {
+      "sentence": "We all made a ___.",
+      "answer": "contribution",
+      "hint": "贡献"
+    }
+  ],
+  "review": [
+    "复述众人各带食物上桌的画面",
+    "记 con 共同 + tribute 给予",
+    "contribute to 后接名词/动名词",
+    "名词是 contribution"
+  ],
+  "writeSample": "Everyone should {{w}} to the project."
+}

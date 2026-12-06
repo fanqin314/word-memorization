@@ -1,0 +1,204 @@
+{
+  "word": "bring",
+  "ipaUK": "brɪŋ",
+  "ipaUS": "brɪŋ",
+  "pos": "v.",
+  "gloss": "带来 · 拿来",
+  "skin": {
+    "name": "送花上门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bring（带来）",
+    "origin": "拿到说话人这里",
+    "sense": "画面里男士给门口女士送花"
+  },
+  "scene": {
+    "main": "一位男士站在门口把一束花递给开门的女士，把东西带到对方跟前",
+    "sub": "拿到说话人这里",
+    "template": "bring",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "bring",
+      "p": "/brɪŋ/",
+      "m": "带来"
+    },
+    {
+      "pos": "v.",
+      "w": "brought",
+      "p": "/brɔːt/",
+      "m": "带来(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "take",
+      "p": "/teɪk/",
+      "m": "带走"
+    },
+    {
+      "pos": "v.",
+      "w": "carry",
+      "p": "/ˈkæri/",
+      "m": "搬运"
+    },
+    {
+      "pos": "v.",
+      "w": "fetch",
+      "p": "/fetʃ/",
+      "m": "去拿来"
+    },
+    {
+      "pos": "n.",
+      "w": "gift",
+      "p": "/ɡɪft/",
+      "m": "礼物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bring to",
+      "meaning": "带到"
+    },
+    {
+      "pattern": "bring back",
+      "meaning": "带回"
+    },
+    {
+      "pattern": "bring up",
+      "meaning": "抚养"
+    },
+    {
+      "pattern": "bring a gift",
+      "meaning": "带礼物"
+    },
+    {
+      "pattern": "bring along",
+      "meaning": "带来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} a gift to the party.",
+      "cn": "他带了礼物去聚会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} your book.",
+      "cn": "请把你的书带来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}t flowers.",
+      "cn": "她带了花来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Don't forget to {{w}} it.",
+      "cn": "别忘了带来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 brought 不规则",
+      "text": "bring-brought-brought。",
+      "wrong": "bringed",
+      "right": "brought"
+    },
+    {
+      "tip": "bring 带来 take 带走",
+      "text": "带来 bring；带走 take。",
+      "wrong": "take it here",
+      "right": "bring it here"
+    },
+    {
+      "tip": "bring up 抚养",
+      "text": "抚养大 bring up。",
+      "wrong": "bring a child up",
+      "right": "bring up a child"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bring",
+        "带来",
+        "bring here"
+      ],
+      [
+        "take",
+        "带走",
+        "take there"
+      ],
+      [
+        "carry",
+        "搬运",
+        "carry a box"
+      ],
+      [
+        "fetch",
+        "去拿来",
+        "fetch water"
+      ],
+      [
+        "deliver",
+        "递送",
+        "deliver a parcel"
+      ]
+    ],
+    "chant": "带来 bring，带走 take，搬运 carry，去拿来 fetch，递送 deliver。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ a gift to the party.",
+      "answer": "brought",
+      "hint": "带来"
+    },
+    {
+      "sentence": "Please ___ your book.",
+      "answer": "bring",
+      "hint": "带来"
+    },
+    {
+      "sentence": "She ___t flowers.",
+      "answer": "brought",
+      "hint": "带来"
+    },
+    {
+      "sentence": "Don't forget to ___ it.",
+      "answer": "bring",
+      "hint": "带来"
+    },
+    {
+      "sentence": "They ___ up two kids.",
+      "answer": "brought",
+      "hint": "抚养"
+    }
+  ],
+  "review": [
+    "复述男士送花上门的画面",
+    "不规则 brought",
+    "bring vs take",
+    "bring up 抚养"
+  ],
+  "writeSample": "He {{w}} a gift to the party."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "message",
+  "ipaUK": "ˈmesɪdʒ",
+  "ipaUS": "ˈmesɪdʒ",
+  "pos": "n.",
+  "gloss": "消息 · 口信",
+  "skin": {
+    "name": "传递信息",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mess（送）+ age（名词）",
+    "origin": "传递的信息",
+    "sense": "画面里女士衣服上印着字"
+  },
+  "scene": {
+    "main": "一位女士端着马克杯，T恤上印着醒目的文字，像在传递一条信息",
+    "sub": "传递的信息",
+    "template": "message",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "message",
+      "p": "/ˈmesɪdʒ/",
+      "m": "消息"
+    },
+    {
+      "pos": "v.",
+      "w": "send",
+      "p": "/send/",
+      "m": "发送"
+    },
+    {
+      "pos": "n.",
+      "w": "text",
+      "p": "/tekst/",
+      "m": "短信"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "便条"
+    },
+    {
+      "pos": "n.",
+      "w": "messenger",
+      "p": "/ˈmesɪndʒə/",
+      "m": "信使"
+    },
+    {
+      "pos": "v.",
+      "w": "communicate",
+      "p": "/kəˈmjuːnɪkeɪt/",
+      "m": "沟通"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "send a message",
+      "meaning": "发消息"
+    },
+    {
+      "pattern": "leave a message",
+      "meaning": "留言"
+    },
+    {
+      "pattern": "get a message",
+      "meaning": "收到消息"
+    },
+    {
+      "pattern": "a text message",
+      "meaning": "短信"
+    },
+    {
+      "pattern": "message board",
+      "meaning": "留言板"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I got a {{w}} from my boss.",
+      "cn": "我收到了老板的消息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please leave a {{w}}.",
+      "cn": "请留言。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I take a {{w}}?",
+      "cn": "我可以带个口信吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sent a text {{w}}.",
+      "cn": "他发了条短信。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数名词",
+      "text": "一条消息 a message。",
+      "wrong": "a message(对)",
+      "right": "a message"
+    },
+    {
+      "tip": "leave a message 留言",
+      "text": "留口信 leave a message。",
+      "wrong": "leave message",
+      "right": "leave a message"
+    },
+    {
+      "tip": "message 与 information",
+      "text": "message 一条条信息；information 不可数。",
+      "wrong": "an information",
+      "right": "a piece of information"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "message",
+        "消息",
+        "send a message"
+      ],
+      [
+        "note",
+        "便条",
+        "leave a note"
+      ],
+      [
+        "text",
+        "短信",
+        "a text message"
+      ],
+      [
+        "news",
+        "新闻",
+        "some news"
+      ],
+      [
+        "information",
+        "信息",
+        "some information"
+      ]
+    ],
+    "chant": "消息 message，便条 note，短信 text，新闻 news，信息 information。"
+  },
+  "fills": [
+    {
+      "sentence": "I got a ___ from my boss.",
+      "answer": "message",
+      "hint": "消息"
+    },
+    {
+      "sentence": "Please leave a ___.",
+      "answer": "message",
+      "hint": "留言"
+    },
+    {
+      "sentence": "Can I take a ___?",
+      "answer": "message",
+      "hint": "口信"
+    },
+    {
+      "sentence": "He sent a text ___.",
+      "answer": "message",
+      "hint": "短信"
+    },
+    {
+      "sentence": "It is a new ___.",
+      "answer": "message",
+      "hint": "消息"
+    }
+  ],
+  "review": [
+    "复述女士衣服印字的画面",
+    "message 可数",
+    "leave a message",
+    "message vs information"
+  ],
+  "writeSample": "I got a {{w}} from my boss."
+}

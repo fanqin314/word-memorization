@@ -1,0 +1,204 @@
+{
+  "word": "maintain",
+  "ipaUK": "meɪnˈteɪn",
+  "ipaUS": "meɪnˈteɪn",
+  "pos": "v.",
+  "gloss": "维持 · 保养 · 坚持认为",
+  "skin": {
+    "name": "维持花园",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "main（手）+ tain（拿住）",
+    "origin": "用手拿住保持",
+    "sense": "画面里女士给花园浇水维护"
+  },
+  "scene": {
+    "main": "一位女士提着水壶给花园浇水，精心照料让花草保持良好状态",
+    "sub": "用手拿住保持",
+    "template": "maintain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "maintain",
+      "p": "/meɪnˈteɪn/",
+      "m": "维持"
+    },
+    {
+      "pos": "n.",
+      "w": "maintenance",
+      "p": "/ˈmeɪntənəns/",
+      "m": "维护"
+    },
+    {
+      "pos": "v.",
+      "w": "obtain",
+      "p": "/əbˈteɪn/",
+      "m": "获得"
+    },
+    {
+      "pos": "v.",
+      "w": "contain",
+      "p": "/kənˈteɪn/",
+      "m": "包含"
+    },
+    {
+      "pos": "v.",
+      "w": "retain",
+      "p": "/rɪˈteɪn/",
+      "m": "保留"
+    },
+    {
+      "pos": "v.",
+      "w": "sustain",
+      "p": "/səˈsteɪn/",
+      "m": "支撑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "maintain balance",
+      "meaning": "保持平衡"
+    },
+    {
+      "pattern": "maintain a garden",
+      "meaning": "打理花园"
+    },
+    {
+      "pattern": "maintain order",
+      "meaning": "维持秩序"
+    },
+    {
+      "pattern": "maintain that",
+      "meaning": "坚持认为"
+    },
+    {
+      "pattern": "maintain contact",
+      "meaning": "保持联系"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must {{w}} a balance.",
+      "cn": "我们必须保持平衡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s his car carefully.",
+      "cn": "他精心保养他的车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s that she is right.",
+      "cn": "她坚持认为自己是对的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed close contact.",
+      "cn": "他们保持了密切联系。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "maintain 后接名词",
+      "text": "维持某物直接 maintain sth。",
+      "wrong": "maintain to the order",
+      "right": "maintain order"
+    },
+    {
+      "tip": "maintain that 坚持认为",
+      "text": "后接从句用 maintain that。",
+      "wrong": "maintain of that",
+      "right": "maintain that"
+    },
+    {
+      "tip": "名词是 maintenance",
+      "text": "维护用 maintenance。",
+      "wrong": "a maintain fee",
+      "right": "a maintenance fee"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "maintain",
+        "维持",
+        "maintain balance"
+      ],
+      [
+        "keep",
+        "保持",
+        "keep clean"
+      ],
+      [
+        "preserve",
+        "保护",
+        "preserve tradition"
+      ],
+      [
+        "sustain",
+        "支撑",
+        "sustain life"
+      ],
+      [
+        "repair",
+        "修理",
+        "repair a car"
+      ]
+    ],
+    "chant": "维持 maintain，保持 keep，保护 preserve，支撑 sustain，修理 repair。"
+  },
+  "fills": [
+    {
+      "sentence": "We must ___ a balance.",
+      "answer": "maintain",
+      "hint": "保持"
+    },
+    {
+      "sentence": "He ___s his car carefully.",
+      "answer": "maintains",
+      "hint": "保养"
+    },
+    {
+      "sentence": "She ___s that she is right.",
+      "answer": "maintains",
+      "hint": "坚持认为"
+    },
+    {
+      "sentence": "They ___ed close contact.",
+      "answer": "maintained",
+      "hint": "保持"
+    },
+    {
+      "sentence": "Car ___ is important.",
+      "answer": "maintenance",
+      "hint": "保养"
+    }
+  ],
+  "review": [
+    "复述女士浇花维护花园的画面",
+    "记 main 手 + tain 拿住",
+    "maintain that",
+    "名词 maintenance"
+  ],
+  "writeSample": "We must {{w}} a balance."
+}

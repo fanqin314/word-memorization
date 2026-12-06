@@ -1,0 +1,204 @@
+{
+  "word": "guitar",
+  "ipaUK": "ɡɪˈtɑː",
+  "ipaUS": "ɡɪˈtɑːr",
+  "pos": "n.",
+  "gloss": "吉他",
+  "skin": {
+    "name": "弹吉他",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "guitar（吉他）",
+    "origin": "抱在怀里的弦乐器",
+    "sense": "画面里男士抱着吉他弹奏"
+  },
+  "scene": {
+    "main": "一位男士坐在凳子上把吉他抱在怀里，手指按弦弹奏，神情投入",
+    "sub": "抱在怀里的弦乐器",
+    "template": "guitar",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "guitar",
+      "p": "/ɡɪˈtɑː/",
+      "m": "吉他"
+    },
+    {
+      "pos": "n.",
+      "w": "guitarist",
+      "p": "/ɡɪˈtɑːrɪst/",
+      "m": "吉他手"
+    },
+    {
+      "pos": "n.",
+      "w": "violin",
+      "p": "/ˌvaɪəˈlɪn/",
+      "m": "小提琴"
+    },
+    {
+      "pos": "n.",
+      "w": "piano",
+      "p": "/piˈænəʊ/",
+      "m": "钢琴"
+    },
+    {
+      "pos": "n.",
+      "w": "string",
+      "p": "/strɪŋ/",
+      "m": "弦"
+    },
+    {
+      "pos": "v.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "弹奏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play the guitar",
+      "meaning": "弹吉他"
+    },
+    {
+      "pattern": "an acoustic guitar",
+      "meaning": "原声吉他"
+    },
+    {
+      "pattern": "guitar string",
+      "meaning": "吉他弦"
+    },
+    {
+      "pattern": "electric guitar",
+      "meaning": "电吉他"
+    },
+    {
+      "pattern": "guitar lesson",
+      "meaning": "吉他课"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He can play the {{w}}.",
+      "cn": "他会弹吉他。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought a new {{w}}.",
+      "cn": "她买了把新吉他。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} sounds beautiful.",
+      "cn": "这吉他声音很美。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He practiced the {{w}} daily.",
+      "cn": "他每天练吉他。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "乐器前加 the",
+      "text": "弹吉他用 play the guitar。",
+      "wrong": "play guitar(正式)",
+      "right": "play the guitar"
+    },
+    {
+      "tip": "元音结尾用 a guitar",
+      "text": "a guitar 辅音开头。",
+      "wrong": "an guitar",
+      "right": "a guitar"
+    },
+    {
+      "tip": "guitarist 是吉他手",
+      "text": "弹吉他的人 guitarist。",
+      "wrong": "a guitar player",
+      "right": "a guitarist"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "guitar",
+        "吉他",
+        "play the guitar"
+      ],
+      [
+        "violin",
+        "小提琴",
+        "play the violin"
+      ],
+      [
+        "piano",
+        "钢琴",
+        "play the piano"
+      ],
+      [
+        "drum",
+        "鼓",
+        "play the drums"
+      ],
+      [
+        "flute",
+        "长笛",
+        "play the flute"
+      ]
+    ],
+    "chant": "吉他 guitar，小提琴 violin，钢琴 piano，鼓 drum，长笛 flute。"
+  },
+  "fills": [
+    {
+      "sentence": "He can play the ___.",
+      "answer": "guitar",
+      "hint": "吉他"
+    },
+    {
+      "sentence": "She bought a new ___.",
+      "answer": "guitar",
+      "hint": "吉他"
+    },
+    {
+      "sentence": "The ___ sounds beautiful.",
+      "answer": "guitar",
+      "hint": "吉他"
+    },
+    {
+      "sentence": "He practiced the ___ daily.",
+      "answer": "guitar",
+      "hint": "吉他"
+    },
+    {
+      "sentence": "He is a famous ___.",
+      "answer": "guitarist",
+      "hint": "吉他手"
+    }
+  ],
+  "review": [
+    "复述男士弹吉他的画面",
+    "记 guitar 吉他",
+    "play the guitar",
+    "guitarist 吉他手"
+  ],
+  "writeSample": "He can play the {{w}}."
+}

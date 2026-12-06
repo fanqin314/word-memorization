@@ -1,0 +1,204 @@
+{
+  "word": "loose",
+  "ipaUK": "luːs",
+  "ipaUS": "luːs",
+  "pos": "adj.",
+  "gloss": "松动的 · 未固定的",
+  "skin": {
+    "name": "松开把手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "loose（松）",
+    "origin": "不紧的",
+    "sense": "画面里手正拉开抽屉把手"
+  },
+  "scene": {
+    "main": "一只手正拉动抽屉的把手，抽屉被松开可以拉开",
+    "sub": "不紧的",
+    "template": "loose",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "loose",
+      "p": "/luːs/",
+      "m": "松的"
+    },
+    {
+      "pos": "v.",
+      "w": "loosen",
+      "p": "/ˈluːsn/",
+      "m": "放松"
+    },
+    {
+      "pos": "n.",
+      "w": "looseness",
+      "p": "/ˈluːsnəs/",
+      "m": "松动"
+    },
+    {
+      "pos": "adj.",
+      "w": "tight",
+      "p": "/taɪt/",
+      "m": "紧的"
+    },
+    {
+      "pos": "v.",
+      "w": "lose",
+      "p": "/luːz/",
+      "m": "丢失"
+    },
+    {
+      "pos": "n.",
+      "w": "loss",
+      "p": "/lɒs/",
+      "m": "损失"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "come loose",
+      "meaning": "松脱"
+    },
+    {
+      "pattern": "loose clothing",
+      "meaning": "宽松的衣服"
+    },
+    {
+      "pattern": "loose soil",
+      "meaning": "松土"
+    },
+    {
+      "pattern": "a loose end",
+      "meaning": "未了的事"
+    },
+    {
+      "pattern": "hold loose",
+      "meaning": "握得松"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The screw has worked {{w}}.",
+      "cn": "螺丝松了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wore a {{w}} sweater.",
+      "cn": "她穿着一件宽松的毛衣。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "One tooth is {{w}}.",
+      "cn": "有一颗牙松动了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The knot came {{w}}.",
+      "cn": "绳结松开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "loose 是形容词",
+      "text": "松的用 loose。",
+      "wrong": "a loose screw(松)",
+      "right": "a loose screw"
+    },
+    {
+      "tip": "动词是 loosen",
+      "text": "放松用 loosen。",
+      "wrong": "loose the knot(放松)",
+      "right": "loosen the knot"
+    },
+    {
+      "tip": "区分 loose / lose",
+      "text": "loose 松的；lose 丢失。",
+      "wrong": "loose my keys",
+      "right": "lose my keys"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "loose",
+        "松的",
+        "come loose"
+      ],
+      [
+        "tight",
+        "紧的",
+        "hold tight"
+      ],
+      [
+        "slack",
+        "松弛的",
+        "slack rope"
+      ],
+      [
+        "free",
+        "自由的",
+        "set free"
+      ],
+      [
+        "unfastened",
+        "解开",
+        "unfastened belt"
+      ]
+    ],
+    "chant": "松的 loose，紧的 tight，松弛 slack，自由 free，解开 unfastened。"
+  },
+  "fills": [
+    {
+      "sentence": "The screw has worked ___.",
+      "answer": "loose",
+      "hint": "松了"
+    },
+    {
+      "sentence": "She wore a ___ sweater.",
+      "answer": "loose",
+      "hint": "宽松的"
+    },
+    {
+      "sentence": "One tooth is ___.",
+      "answer": "loose",
+      "hint": "松动的"
+    },
+    {
+      "sentence": "The knot came ___.",
+      "answer": "loose",
+      "hint": "松开"
+    },
+    {
+      "sentence": "Please ___ the rope.",
+      "answer": "loosen",
+      "hint": "放松"
+    }
+  ],
+  "review": [
+    "复述手拉抽屉把手的画面",
+    "loose 形容词",
+    "动词是 loosen",
+    "区分 loose / lose"
+  ],
+  "writeSample": "The screw has worked {{w}}."
+}

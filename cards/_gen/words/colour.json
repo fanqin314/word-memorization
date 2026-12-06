@@ -1,0 +1,204 @@
+{
+  "word": "colour",
+  "ipaUK": "ˈkʌlə",
+  "ipaUS": "ˈkʌlər",
+  "pos": "n. · v.",
+  "gloss": "颜色 · 着色",
+  "skin": {
+    "name": "给画上色",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "colour（颜色）",
+    "origin": "物体呈现的色彩",
+    "sense": "画面里女士在给画上色"
+  },
+  "scene": {
+    "main": "一位女士坐在桌前拿起彩色笔给画好的图案上色，画面渐渐变得缤纷",
+    "sub": "物体呈现的色彩",
+    "template": "colour",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "colour",
+      "p": "/ˈkʌlə/",
+      "m": "颜色"
+    },
+    {
+      "pos": "v.",
+      "w": "colour",
+      "p": "/ˈkʌlə/",
+      "m": "着色"
+    },
+    {
+      "pos": "adj.",
+      "w": "colourful",
+      "p": "/ˈkʌləfl/",
+      "m": "多彩的"
+    },
+    {
+      "pos": "adj.",
+      "w": "colourless",
+      "p": "/ˈkʌlələs/",
+      "m": "无色的"
+    },
+    {
+      "pos": "n.",
+      "w": "color",
+      "p": "/ˈkʌlə/",
+      "m": "颜色(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "paint",
+      "p": "/peɪnt/",
+      "m": "颜料"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "what colour",
+      "meaning": "什么颜色"
+    },
+    {
+      "pattern": "bright colour",
+      "meaning": "鲜艳颜色"
+    },
+    {
+      "pattern": "colour in",
+      "meaning": "涂色"
+    },
+    {
+      "pattern": "colour scheme",
+      "meaning": "配色"
+    },
+    {
+      "pattern": "change colour",
+      "meaning": "变色"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What {{w}} is your car?",
+      "cn": "你的车是什么颜色？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed the picture.",
+      "cn": "她给画上了色。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I like bright {{w}}s.",
+      "cn": "我喜欢鲜艳的颜色。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The leaves change {{w}}.",
+      "cn": "叶子变色。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 colour 美式 color",
+      "text": "两种都对。",
+      "wrong": "colour(英)",
+      "right": "color(美)"
+    },
+    {
+      "tip": "colour 名动同形",
+      "text": "颜色名词；着色动词。",
+      "wrong": "colour in the picture",
+      "right": "colour the picture"
+    },
+    {
+      "tip": "colourful 是形容词",
+      "text": "多彩的 colourful。",
+      "wrong": "a colour picture(多彩)",
+      "right": "a colourful picture"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "colour",
+        "颜色",
+        "what colour"
+      ],
+      [
+        "paint",
+        "颜料",
+        "some paint"
+      ],
+      [
+        "shade",
+        "色调",
+        "a shade of blue"
+      ],
+      [
+        "tone",
+        "色调",
+        "warm tones"
+      ],
+      [
+        "colourful",
+        "多彩的",
+        "a colourful picture"
+      ]
+    ],
+    "chant": "颜色 colour，颜料 paint，色调 shade，色调 tone，多彩 colourful。"
+  },
+  "fills": [
+    {
+      "sentence": "What ___ is your car?",
+      "answer": "colour",
+      "hint": "颜色"
+    },
+    {
+      "sentence": "She ___ed the picture.",
+      "answer": "coloured",
+      "hint": "着色"
+    },
+    {
+      "sentence": "I like bright ___.",
+      "answer": "colours",
+      "hint": "颜色"
+    },
+    {
+      "sentence": "The leaves change ___.",
+      "answer": "colour",
+      "hint": "颜色"
+    },
+    {
+      "sentence": "It is a ___ picture.",
+      "answer": "colourful",
+      "hint": "多彩的"
+    }
+  ],
+  "review": [
+    "复述女士给画上色的画面",
+    "英 colour 美 color",
+    "colour 名动同形",
+    "colourful 多彩"
+  ],
+  "writeSample": "What {{w}} is your car?"
+}

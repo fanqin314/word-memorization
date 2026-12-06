@@ -67,7 +67,11 @@ function ensurePic(){
 }
 /* 按当前模式渲染刷词页：卡片走 deck.js，其余走 picquiz.js */
 function renderDeckByMode(){
-  if(deckMode === 'card'){ renderDeckShell(); return; }
+  const mainEl = document.querySelector('.main');
+  if(deckMode === 'card'){
+    if(mainEl) mainEl.classList.remove('pic-lock');
+    renderDeckShell(); return;
+  }
   ensurePic().then(ok => {
     if(!ok){
       deckMode = 'card';
@@ -97,6 +101,7 @@ function renderDeckByMode(){
       stage.appendChild(host);
     }
     renderPic();
+    if(mainEl){ mainEl.classList.add('pic-lock'); mainEl.scrollTop = 0; }
   });
 }
 /* ---- 长按弹出半圆扇形菜单：滑到哪一项就高亮哪一项，松手生效 ---- */
@@ -236,6 +241,8 @@ function switchTab(name){
   if(main){
     main.scrollTop = 0;
     main.classList.toggle('lib-on', name === 'lib');
+    /* 题目页是一屏排好的，禁止主容器滚动：点选项时浏览器把按钮滚进视野会让整页跳一下 */
+    main.classList.toggle('pic-lock', name === 'deck' && deckMode !== 'card');
   }
   syncKeyboardBar();
 }

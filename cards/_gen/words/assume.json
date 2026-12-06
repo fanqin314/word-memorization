@@ -1,0 +1,204 @@
+{
+  "word": "assume",
+  "ipaUK": "əˈsjuːm",
+  "ipaUS": "əˈsuːm",
+  "pos": "v.",
+  "gloss": "假定 · 认为 · 承担",
+  "skin": {
+    "name": "窗边猜想",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "as-（向）+ sume（拿）",
+    "origin": "先拿过来当真",
+    "sense": "画面里女士站在窗边凭空猜想"
+  },
+  "scene": {
+    "main": "一位女士站在窗帘边望着窗外若有所思，在没有证据的情况下先猜想",
+    "sub": "先拿过来当真",
+    "template": "assume",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "assume",
+      "p": "/əˈsjuːm/",
+      "m": "假定"
+    },
+    {
+      "pos": "n.",
+      "w": "assumption",
+      "p": "/əˈsʌmpʃn/",
+      "m": "假设"
+    },
+    {
+      "pos": "conj.",
+      "w": "assuming",
+      "p": "/əˈsjuːmɪŋ/",
+      "m": "假设"
+    },
+    {
+      "pos": "v.",
+      "w": "presume",
+      "p": "/prɪˈzjuːm/",
+      "m": "推测"
+    },
+    {
+      "pos": "v.",
+      "w": "resume",
+      "p": "/rɪˈzjuːm/",
+      "m": "恢复"
+    },
+    {
+      "pos": "n.",
+      "w": "presumption",
+      "p": "/prɪˈzʌmpʃn/",
+      "m": "推定"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "assume that",
+      "meaning": "假设…"
+    },
+    {
+      "pattern": "assume responsibility",
+      "meaning": "承担责任"
+    },
+    {
+      "pattern": "assume office",
+      "meaning": "就职"
+    },
+    {
+      "pattern": "assume control",
+      "meaning": "接管"
+    },
+    {
+      "pattern": "assume a role",
+      "meaning": "扮演角色"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} that everyone agrees with you.",
+      "cn": "不要假定每个人都同意你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We can {{w}} the answer is correct.",
+      "cn": "我们可以假定答案是正确的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He will {{w}} his new duties next week.",
+      "cn": "他下周将承担新职责。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} proved to be wrong.",
+      "cn": "这个假设被证明是错的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "assume 后接 that 从句",
+      "text": "假设…用 assume that。",
+      "wrong": "assume of that",
+      "right": "assume that"
+    },
+    {
+      "tip": "名词是 assumption",
+      "text": "假设书用 assumption。",
+      "wrong": "an assume",
+      "right": "an assumption"
+    },
+    {
+      "tip": "assuming 可作连词",
+      "text": "假设用 assuming that。",
+      "wrong": "assuming of rain",
+      "right": "assuming it rains"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "assume",
+        "假定",
+        "assume that"
+      ],
+      [
+        "suppose",
+        "猜想",
+        "suppose that"
+      ],
+      [
+        "presume",
+        "推定",
+        "presume that"
+      ],
+      [
+        "believe",
+        "相信",
+        "believe in"
+      ],
+      [
+        "guess",
+        "猜测",
+        "take a guess"
+      ]
+    ],
+    "chant": "假定 assume，猜想 suppose，推定 presume，相信 believe，猜测 guess。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ that everyone agrees with you.",
+      "answer": "assume",
+      "hint": "假定"
+    },
+    {
+      "sentence": "We can ___ the answer is correct.",
+      "answer": "assume",
+      "hint": "假定"
+    },
+    {
+      "sentence": "He will ___ his new duties next week.",
+      "answer": "assume",
+      "hint": "承担"
+    },
+    {
+      "sentence": "The ___ proved to be wrong.",
+      "answer": "assumption",
+      "hint": "假设"
+    },
+    {
+      "sentence": "___ that it rains, what then?",
+      "answer": "Assuming",
+      "hint": "假设"
+    }
+  ],
+  "review": [
+    "复述窗边凭空猜想的画面",
+    "记 as 向 + sume 拿",
+    "assume that 接从句",
+    "名词是 assumption"
+  ],
+  "writeSample": "Do not {{w}} that everyone agrees with you."
+}

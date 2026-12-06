@@ -1,0 +1,204 @@
+{
+  "word": "tall",
+  "ipaUK": "tɔːl",
+  "ipaUS": "tɔːl",
+  "pos": "adj.",
+  "gloss": "高的 · 高大的",
+  "skin": {
+    "name": "高个子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tall（高）",
+    "origin": "高的",
+    "sense": "画面里高个子女士站着，旁边小孩坐着"
+  },
+  "scene": {
+    "main": "一位身材高挑的女士站着，身旁坐着的小孩只到她腰间，对比出她的height",
+    "sub": "高的",
+    "template": "tall",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "tall",
+      "p": "/tɔːl/",
+      "m": "高的"
+    },
+    {
+      "pos": "n.",
+      "w": "height",
+      "p": "/haɪt/",
+      "m": "高度"
+    },
+    {
+      "pos": "adj.",
+      "w": "short",
+      "p": "/ʃɔːt/",
+      "m": "矮的"
+    },
+    {
+      "pos": "adv.",
+      "w": "tallly",
+      "p": "/ˈtɔːli/",
+      "m": "高高地"
+    },
+    {
+      "pos": "n.",
+      "w": "tallness",
+      "p": "/ˈtɔːlnəs/",
+      "m": "高度"
+    },
+    {
+      "pos": "adj.",
+      "w": "high",
+      "p": "/haɪ/",
+      "m": "高的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tall person",
+      "meaning": "高个子"
+    },
+    {
+      "pattern": "tall building",
+      "meaning": "高楼"
+    },
+    {
+      "pattern": "tall grass",
+      "meaning": "高草"
+    },
+    {
+      "pattern": "stand tall",
+      "meaning": "站得笔直"
+    },
+    {
+      "pattern": "tall order",
+      "meaning": "苛刻要求"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is very {{w}} for her age.",
+      "cn": "就年龄而言她个子很高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} tree in the yard.",
+      "cn": "院子里有一棵高树。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How {{w}} are you?",
+      "cn": "你有多高？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is six feet {{w}}.",
+      "cn": "他六英尺高。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tall 形容人或物高度",
+      "text": "人高用 tall。",
+      "wrong": "a high boy",
+      "right": "a tall boy"
+    },
+    {
+      "tip": "high 形容物或程度",
+      "text": "高楼可 tall/high。",
+      "wrong": "a tall mountain(也行)",
+      "right": "a high mountain"
+    },
+    {
+      "tip": "height 是名词",
+      "text": "高度用 height。",
+      "wrong": "a tall of two meters",
+      "right": "a height of two meters"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tall",
+        "高的",
+        "a tall person"
+      ],
+      [
+        "high",
+        "高的",
+        "a high wall"
+      ],
+      [
+        "short",
+        "矮的",
+        "a short boy"
+      ],
+      [
+        "huge",
+        "巨大的",
+        "a huge building"
+      ],
+      [
+        "giant",
+        "巨大的",
+        "a giant tree"
+      ]
+    ],
+    "chant": "高 tall，高 high，矮 short，巨大 huge，巨大 giant。"
+  },
+  "fills": [
+    {
+      "sentence": "She is very ___ for her age.",
+      "answer": "tall",
+      "hint": "高的"
+    },
+    {
+      "sentence": "There is a ___ tree in the yard.",
+      "answer": "tall",
+      "hint": "高的"
+    },
+    {
+      "sentence": "How ___ are you?",
+      "answer": "tall",
+      "hint": "高"
+    },
+    {
+      "sentence": "He is six feet ___.",
+      "answer": "tall",
+      "hint": "高"
+    },
+    {
+      "sentence": "What is your ___?",
+      "answer": "height",
+      "hint": "身高"
+    }
+  ],
+  "review": [
+    "复述高个女士与小孩对比的画面",
+    "记 tall 高的",
+    "tall vs high",
+    "名词 height"
+  ],
+  "writeSample": "She is very {{w}} for her age."
+}

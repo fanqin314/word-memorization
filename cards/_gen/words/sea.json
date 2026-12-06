@@ -1,0 +1,204 @@
+{
+  "word": "sea",
+  "ipaUK": "siː",
+  "ipaUS": "siː",
+  "pos": "n.",
+  "gloss": "海 · 海洋",
+  "skin": {
+    "name": "海边浪花",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sea（海）",
+    "origin": "大片咸水",
+    "sense": "画面里阳光下的海滩与海浪"
+  },
+  "scene": {
+    "main": "一片金黄沙滩连着蓝色大海，海浪轻轻拍打岸边，天空晴朗",
+    "sub": "大片咸水",
+    "template": "sea",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sea",
+      "p": "/siː/",
+      "m": "海"
+    },
+    {
+      "pos": "n.",
+      "w": "ocean",
+      "p": "/ˈəʊʃn/",
+      "m": "海洋"
+    },
+    {
+      "pos": "n.",
+      "w": "seaside",
+      "p": "/ˈsiːsaɪd/",
+      "m": "海边"
+    },
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "海滩"
+    },
+    {
+      "pos": "n.",
+      "w": "wave",
+      "p": "/weɪv/",
+      "m": "海浪"
+    },
+    {
+      "pos": "n.",
+      "w": "seafood",
+      "p": "/ˈsiːfuːd/",
+      "m": "海鲜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by the sea",
+      "meaning": "在海边"
+    },
+    {
+      "pattern": "go to the sea",
+      "meaning": "去海边"
+    },
+    {
+      "pattern": "sea level",
+      "meaning": "海平面"
+    },
+    {
+      "pattern": "sea food",
+      "meaning": "海鲜"
+    },
+    {
+      "pattern": "the open sea",
+      "meaning": "公海"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We spent the day by the {{w}}.",
+      "cn": "我们在海边度过了一天。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was calm.",
+      "cn": "海面很平静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They sailed across the {{w}}.",
+      "cn": "他们横渡大海。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I love the smell of the {{w}}.",
+      "cn": "我喜欢大海的味道。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sea / see 同音",
+      "text": "海 sea；看见 see。",
+      "wrong": "see the sea(海)",
+      "right": "sea"
+    },
+    {
+      "tip": "by the sea 在海边",
+      "text": "在海边 by the sea。",
+      "wrong": "by sea(乘船)",
+      "right": "by the sea"
+    },
+    {
+      "tip": "sea / ocean 区别",
+      "text": "sea 近岸；ocean 大洋。",
+      "wrong": "the sea(五大洋)",
+      "right": "the ocean"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sea",
+        "海",
+        "by the sea"
+      ],
+      [
+        "ocean",
+        "海洋",
+        "the Pacific Ocean"
+      ],
+      [
+        "beach",
+        "海滩",
+        "on the beach"
+      ],
+      [
+        "coast",
+        "海岸",
+        "on the coast"
+      ],
+      [
+        "seaside",
+        "海边",
+        "at the seaside"
+      ]
+    ],
+    "chant": "海 sea，海洋 ocean，海滩 beach，海岸 coast，海边 seaside。"
+  },
+  "fills": [
+    {
+      "sentence": "We spent the day by the ___.",
+      "answer": "sea",
+      "hint": "海"
+    },
+    {
+      "sentence": "The ___ was calm.",
+      "answer": "sea",
+      "hint": "海"
+    },
+    {
+      "sentence": "They sailed across the ___.",
+      "answer": "sea",
+      "hint": "海"
+    },
+    {
+      "sentence": "I love the smell of the ___.",
+      "answer": "sea",
+      "hint": "海"
+    },
+    {
+      "sentence": "It is a ___ beach.",
+      "answer": "sandy",
+      "hint": "沙的"
+    }
+  ],
+  "review": [
+    "复述海滩海浪的画面",
+    "sea / see 同音",
+    "by the sea",
+    "sea vs ocean"
+  ],
+  "writeSample": "We spent the day by the {{w}}."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "approach",
+  "ipaUK": "əˈprəʊtʃ",
+  "ipaUS": "əˈproʊtʃ",
+  "pos": "n. · v.",
+  "gloss": "方法 · 靠近",
+  "skin": {
+    "name": "靠近方法",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ap-（向）+ proach（靠近）",
+    "origin": "向…靠近",
+    "sense": "画面里男孩专注靠近难题一步一步解决"
+  },
+  "scene": {
+    "main": "男孩坐在桌前专心搭建和演算，母亲在一旁静静看着，他用一步步靠近的办法解决问题",
+    "sub": "向…靠近",
+    "template": "approach",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "approach",
+      "p": "/əˈprəʊtʃ/",
+      "m": "方法"
+    },
+    {
+      "pos": "v.",
+      "w": "approach",
+      "p": "/əˈprəʊtʃ/",
+      "m": "靠近"
+    },
+    {
+      "pos": "n.",
+      "w": "approaches",
+      "p": "/əˈprəʊtʃɪz/",
+      "m": "方法(复)"
+    },
+    {
+      "pos": "v.",
+      "w": "approached",
+      "p": "/əˈprəʊtʃt/",
+      "m": "接近(过去式)"
+    },
+    {
+      "pos": "adj.",
+      "w": "approachable",
+      "p": "/əˈprəʊtʃəbl/",
+      "m": "易接近的"
+    },
+    {
+      "pos": "n.",
+      "w": "reproach",
+      "p": "/rɪˈprəʊtʃ/",
+      "m": "责备"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a new approach",
+      "meaning": "一种新方法"
+    },
+    {
+      "pattern": "approach to",
+      "meaning": "…的方法"
+    },
+    {
+      "pattern": "the approach of",
+      "meaning": "…的临近"
+    },
+    {
+      "pattern": "approach a problem",
+      "meaning": "处理问题"
+    },
+    {
+      "pattern": "practical approach",
+      "meaning": "实用方法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need a new {{w}} to this problem.",
+      "cn": "我们需要解决这个问题的新方法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A practical {{w}} works best here.",
+      "cn": "这里实用方法最有效。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train is {{w}}ing the station.",
+      "cn": "火车正接近车站。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Winter is fast approaching.",
+      "cn": "冬天快到了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "approach to 用 to",
+      "text": "…的方法是 approach to。",
+      "wrong": "approach of solving",
+      "right": "approach to solving"
+    },
+    {
+      "tip": "作动词是及物的",
+      "text": "靠近某物不加 to。",
+      "wrong": "approach to the door",
+      "right": "approach the door"
+    },
+    {
+      "tip": "approachable 是形容词",
+      "text": "易亲近的用 approachable。",
+      "wrong": "an approach boss",
+      "right": "an approachable boss"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "approach",
+        "方法",
+        "a new approach"
+      ],
+      [
+        "method",
+        "方法",
+        "a scientific method"
+      ],
+      [
+        "way",
+        "方式",
+        "a good way"
+      ],
+      [
+        "means",
+        "手段",
+        "by means of"
+      ],
+      [
+        "access",
+        "通道",
+        "gain access to"
+      ]
+    ],
+    "chant": "方法 approach，办法 method，方式 way，手段 means，通道 access。"
+  },
+  "fills": [
+    {
+      "sentence": "We need a new ___ to this problem.",
+      "answer": "approach",
+      "hint": "方法"
+    },
+    {
+      "sentence": "A practical ___ works best here.",
+      "answer": "approach",
+      "hint": "方法"
+    },
+    {
+      "sentence": "The train is ___ing the station.",
+      "answer": "approaching",
+      "hint": "接近"
+    },
+    {
+      "sentence": "Winter is fast ___.",
+      "answer": "approaching",
+      "hint": "临近"
+    },
+    {
+      "sentence": "This is a good ___ to teaching.",
+      "answer": "approach",
+      "hint": "方法"
+    }
+  ],
+  "review": [
+    "复述男孩一步步靠近难题的画面",
+    "记 ap 向 + proach 靠近",
+    "approach to 用 to",
+    "分清 approach / method"
+  ],
+  "writeSample": "We need a new {{w}} to this problem."
+}

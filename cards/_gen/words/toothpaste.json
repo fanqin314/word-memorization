@@ -1,0 +1,204 @@
+{
+  "word": "toothpaste",
+  "ipaUK": "ˈtuːθpeɪst",
+  "ipaUS": "ˈtuːθpeɪst",
+  "pos": "n.",
+  "gloss": "牙膏",
+  "skin": {
+    "name": "挤牙膏",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tooth（牙）+ paste（膏）",
+    "origin": "刷牙用的膏",
+    "sense": "画面里正把牙膏挤到牙刷上"
+  },
+  "scene": {
+    "main": "一支牙刷斜放在白色水槽上方，有人正把牙膏从管里挤到刷毛上",
+    "sub": "刷牙用的膏",
+    "template": "toothpaste",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toothpaste",
+      "p": "/ˈtuːθpeɪst/",
+      "m": "牙膏"
+    },
+    {
+      "pos": "n.",
+      "w": "tooth",
+      "p": "/tuːθ/",
+      "m": "牙齿"
+    },
+    {
+      "pos": "n.",
+      "w": "paste",
+      "p": "/peɪst/",
+      "m": "膏"
+    },
+    {
+      "pos": "n.",
+      "w": "toothbrush",
+      "p": "/ˈtuːθbrʌʃ/",
+      "m": "牙刷"
+    },
+    {
+      "pos": "n.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷子"
+    },
+    {
+      "pos": "n.",
+      "w": "mouthwash",
+      "p": "/ˈmaʊθwɒʃ/",
+      "m": "漱口水"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tube of toothpaste",
+      "meaning": "一管牙膏"
+    },
+    {
+      "pattern": "squeeze toothpaste",
+      "meaning": "挤牙膏"
+    },
+    {
+      "pattern": "mint toothpaste",
+      "meaning": "薄荷牙膏"
+    },
+    {
+      "pattern": "toothpaste tube",
+      "meaning": "牙膏管"
+    },
+    {
+      "pattern": "brush teeth",
+      "meaning": "刷牙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I need to buy some {{w}}.",
+      "cn": "我需要买些牙膏。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She squeezed {{w}} on the brush.",
+      "cn": "她把牙膏挤到牙刷上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Pass me the {{w}}.",
+      "cn": "把牙膏递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} tastes minty.",
+      "cn": "这牙膏有薄荷味。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "牙膏不可数。",
+      "wrong": "a toothpaste(一管)",
+      "right": "a tube of toothpaste"
+    },
+    {
+      "tip": "合成词 toothpaste",
+      "text": "tooth + paste 合成。",
+      "wrong": "tooth paste",
+      "right": "toothpaste"
+    },
+    {
+      "tip": "刷牙用 brush teeth",
+      "text": "刷牙 brush teeth。",
+      "wrong": "brush toothpaste",
+      "right": "brush teeth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toothpaste",
+        "牙膏",
+        "a tube of toothpaste"
+      ],
+      [
+        "toothbrush",
+        "牙刷",
+        "a toothbrush"
+      ],
+      [
+        "soap",
+        "肥皂",
+        "a bar of soap"
+      ],
+      [
+        "shampoo",
+        "洗发水",
+        "some shampoo"
+      ],
+      [
+        "mouthwash",
+        "漱口水",
+        "some mouthwash"
+      ]
+    ],
+    "chant": "牙膏 toothpaste，牙刷 toothbrush，肥皂 soap，洗发水 shampoo，漱口水 mouthwash。"
+  },
+  "fills": [
+    {
+      "sentence": "I need to buy some ___.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    },
+    {
+      "sentence": "She squeezed ___ on the brush.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    },
+    {
+      "sentence": "Pass me the ___.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    },
+    {
+      "sentence": "This ___ tastes minty.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    },
+    {
+      "sentence": "I bought a tube of ___.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    }
+  ],
+  "review": [
+    "复述挤牙膏到牙刷的画面",
+    "记 tooth 牙 + paste 膏",
+    "不可数名词",
+    "a tube of toothpaste"
+  ],
+  "writeSample": "I need to buy some {{w}}."
+}

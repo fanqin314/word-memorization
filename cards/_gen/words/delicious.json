@@ -1,0 +1,204 @@
+{
+  "word": "delicious",
+  "ipaUK": "dɪˈlɪʃəs",
+  "ipaUS": "dɪˈlɪʃəs",
+  "pos": "adj.",
+  "gloss": "美味的 · 可口的",
+  "skin": {
+    "name": "美味无比",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "de-（加强）+ lic（诱惑）+ ous",
+    "origin": "诱惑人的美味",
+    "sense": "画面里女士尝食物露出满足表情"
+  },
+  "scene": {
+    "main": "一位女士尝了一口面前的食物，闭眼露出满足的笑容，汤碗热气腾腾",
+    "sub": "诱惑人的美味",
+    "template": "delicious",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "delicious",
+      "p": "/dɪˈlɪʃəs/",
+      "m": "美味的"
+    },
+    {
+      "pos": "adv.",
+      "w": "deliciously",
+      "p": "/dɪˈlɪʃəsli/",
+      "m": "美味地"
+    },
+    {
+      "pos": "n.",
+      "w": "deliciousness",
+      "p": "/dɪˈlɪʃəsnəs/",
+      "m": "美味"
+    },
+    {
+      "pos": "adj.",
+      "w": "tasty",
+      "p": "/ˈteɪsti/",
+      "m": "好吃的"
+    },
+    {
+      "pos": "adj.",
+      "w": "delightful",
+      "p": "/dɪˈlaɪtfl/",
+      "m": "愉快的"
+    },
+    {
+      "pos": "n.",
+      "w": "taste",
+      "p": "/teɪst/",
+      "m": "味道"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a delicious meal",
+      "meaning": "美味的一餐"
+    },
+    {
+      "pattern": "delicious food",
+      "meaning": "美味的食物"
+    },
+    {
+      "pattern": "taste delicious",
+      "meaning": "尝起来美味"
+    },
+    {
+      "pattern": "absolutely delicious",
+      "meaning": " absolutely美味"
+    },
+    {
+      "pattern": "delicious cake",
+      "meaning": "美味蛋糕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This cake is {{w}}.",
+      "cn": "这蛋糕很好吃。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had a {{w}} dinner.",
+      "cn": "我们吃了顿美味的晚餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The soup tastes {{w}}.",
+      "cn": "这汤很美味。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everything was {{w}}.",
+      "cn": "一切都很好吃。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "delicious 修饰物",
+      "text": "食物美味 delicious。",
+      "wrong": "I am delicious(我好吃)",
+      "right": "The food is delicious"
+    },
+    {
+      "tip": "taste 后接形容词",
+      "text": "尝起来美味 taste delicious。",
+      "wrong": "taste deliciously",
+      "right": "taste delicious"
+    },
+    {
+      "tip": "比较级 more delicious",
+      "text": "多音节用 more。",
+      "wrong": "deliciouser",
+      "right": "more delicious"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "delicious",
+        "美味的",
+        "taste delicious"
+      ],
+      [
+        "tasty",
+        "好吃的",
+        "a tasty snack"
+      ],
+      [
+        "flavorful",
+        "有味道的",
+        "flavorful sauce"
+      ],
+      [
+        "sweet",
+        "甜的",
+        "a sweet cake"
+      ],
+      [
+        "yummy",
+        "好吃的",
+        "yummy food"
+      ]
+    ],
+    "chant": "美味 delicious，好吃 tasty，有味道 flavorful，甜 sweet，好吃 yummy。"
+  },
+  "fills": [
+    {
+      "sentence": "This cake is ___.",
+      "answer": "delicious",
+      "hint": "美味的"
+    },
+    {
+      "sentence": "We had a ___ dinner.",
+      "answer": "delicious",
+      "hint": "美味的"
+    },
+    {
+      "sentence": "The soup tastes ___.",
+      "answer": "delicious",
+      "hint": "美味"
+    },
+    {
+      "sentence": "Everything was ___.",
+      "answer": "delicious",
+      "hint": "好吃"
+    },
+    {
+      "sentence": "This is ___ than that.",
+      "answer": "more delicious",
+      "hint": "更美味的"
+    }
+  ],
+  "review": [
+    "复述女士尝食物满足的画面",
+    "delicious 修饰物",
+    "taste + 形容词",
+    "比较级 more delicious"
+  ],
+  "writeSample": "This homemade cake tastes really {{w}}."
+}

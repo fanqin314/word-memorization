@@ -1,0 +1,204 @@
+{
+  "word": "world",
+  "ipaUK": "wɜːld",
+  "ipaUS": "wɜːrld",
+  "pos": "n.",
+  "gloss": "世界 · 地球",
+  "skin": {
+    "name": "蓝色地球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "world（世界）",
+    "origin": "转动的天地",
+    "sense": "画面里蓝色地球的全貌"
+  },
+  "scene": {
+    "main": "一颗蓝色地球悬浮在黑色星空中，能看清大陆海洋和白色云层",
+    "sub": "转动的天地",
+    "template": "world",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "world",
+      "p": "/wɜːld/",
+      "m": "世界"
+    },
+    {
+      "pos": "n.",
+      "w": "earth",
+      "p": "/ɜːθ/",
+      "m": "地球"
+    },
+    {
+      "pos": "adj.",
+      "w": "worldwide",
+      "p": "/ˈwɜːldwaɪd/",
+      "m": "全世界的"
+    },
+    {
+      "pos": "n.",
+      "w": "globe",
+      "p": "/ɡləʊb/",
+      "m": "地球仪"
+    },
+    {
+      "pos": "n.",
+      "w": "universe",
+      "p": "/ˈjuːnɪvɜːs/",
+      "m": "宇宙"
+    },
+    {
+      "pos": "n.",
+      "w": "planet",
+      "p": "/ˈplænɪt/",
+      "m": "行星"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "around the world",
+      "meaning": "世界各地"
+    },
+    {
+      "pattern": "all over the world",
+      "meaning": "全世界"
+    },
+    {
+      "pattern": "world war",
+      "meaning": "世界大战"
+    },
+    {
+      "pattern": "world record",
+      "meaning": "世界纪录"
+    },
+    {
+      "pattern": "the whole world",
+      "meaning": "全世界"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He traveled around the {{w}}.",
+      "cn": "他环游了世界。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a {{w}} record.",
+      "cn": "这是一项世界纪录。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "People all over the {{w}} watch it.",
+      "cn": "全世界的人都看它。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is changing.",
+      "cn": "世界在变化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "world 前常加 the",
+      "text": "全世界 the world。",
+      "wrong": "in world",
+      "right": "in the world"
+    },
+    {
+      "tip": "worldwide 是形容词副词",
+      "text": "全世界的 worldwide。",
+      "wrong": "a world wide web",
+      "right": "the World Wide Web"
+    },
+    {
+      "tip": "earth / world 区别",
+      "text": "earth 地球星球；world 人间世界。",
+      "wrong": "on world",
+      "right": "on earth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "world",
+        "世界",
+        "around the world"
+      ],
+      [
+        "earth",
+        "地球",
+        "on earth"
+      ],
+      [
+        "globe",
+        "地球仪",
+        "a globe"
+      ],
+      [
+        "universe",
+        "宇宙",
+        "the universe"
+      ],
+      [
+        "planet",
+        "行星",
+        "a planet"
+      ]
+    ],
+    "chant": "世界 world，地球 earth，地球仪 globe，宇宙 universe，行星 planet。"
+  },
+  "fills": [
+    {
+      "sentence": "He traveled around the ___.",
+      "answer": "world",
+      "hint": "世界"
+    },
+    {
+      "sentence": "This is a ___ record.",
+      "answer": "world",
+      "hint": "世界"
+    },
+    {
+      "sentence": "People all over the ___ watch it.",
+      "answer": "world",
+      "hint": "世界"
+    },
+    {
+      "sentence": "The ___ is changing.",
+      "answer": "world",
+      "hint": "世界"
+    },
+    {
+      "sentence": "It is a ___ problem.",
+      "answer": "worldwide",
+      "hint": "全世界的"
+    }
+  ],
+  "review": [
+    "复述蓝色地球的画面",
+    "around the world",
+    "worldwide",
+    "earth vs world"
+  ],
+  "writeSample": "He traveled around the {{w}}."
+}

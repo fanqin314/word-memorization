@@ -1,0 +1,204 @@
+{
+  "word": "pasta",
+  "ipaUK": "ˈpæstə",
+  "ipaUS": "ˈpæstə",
+  "pos": "n.",
+  "gloss": "意大利面食",
+  "skin": {
+    "name": "一碗意面",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pasta（面团）",
+    "origin": "意大利面食",
+    "sense": "画面里一碗拌好的意大利面"
+  },
+  "scene": {
+    "main": "一只条纹碗里盛着拌好酱汁的意大利面，叉子插在面中，旁边放着调料",
+    "sub": "意大利面食",
+    "template": "pasta",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pasta",
+      "p": "/ˈpæstə/",
+      "m": "意面"
+    },
+    {
+      "pos": "n.",
+      "w": "noodle",
+      "p": "/ˈnuːdl/",
+      "m": "面条"
+    },
+    {
+      "pos": "n.",
+      "w": "spaghetti",
+      "p": "/spəˈɡeti/",
+      "m": "意大利细面"
+    },
+    {
+      "pos": "n.",
+      "w": "sauce",
+      "p": "/sɔːs/",
+      "m": "酱汁"
+    },
+    {
+      "pos": "n.",
+      "w": "flour",
+      "p": "/ˈflaʊə/",
+      "m": "面粉"
+    },
+    {
+      "pos": "n.",
+      "w": "dough",
+      "p": "/dəʊ/",
+      "m": "面团"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a plate of pasta",
+      "meaning": "一盘意面"
+    },
+    {
+      "pattern": "cook pasta",
+      "meaning": "煮意面"
+    },
+    {
+      "pattern": "pasta sauce",
+      "meaning": "意面酱"
+    },
+    {
+      "pattern": "eat pasta",
+      "meaning": "吃意面"
+    },
+    {
+      "pattern": "fresh pasta",
+      "meaning": "新鲜意面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had {{w}} for dinner.",
+      "cn": "我们晚餐吃了意面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was delicious.",
+      "cn": "意面很好吃。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I ordered a plate of {{w}}.",
+      "cn": "我点了一盘意面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She cooks {{w}} well.",
+      "cn": "她意面做得好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "意面不可数。",
+      "wrong": "a pasta(一盘)",
+      "right": "a plate of pasta"
+    },
+    {
+      "tip": "外来词 pasta",
+      "text": "意式词 pasta。",
+      "wrong": "pastas(复数少用)",
+      "right": "pasta"
+    },
+    {
+      "tip": "区分 pasta / noodle",
+      "text": "pasta 意式；noodle 泛指面条。",
+      "wrong": "a bowl of noodle",
+      "right": "a bowl of noodles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pasta",
+        "意面",
+        "a plate of pasta"
+      ],
+      [
+        "noodle",
+        "面条",
+        "noodles"
+      ],
+      [
+        "spaghetti",
+        "意大利细面",
+        "spaghetti"
+      ],
+      [
+        "rice",
+        "米饭",
+        "a bowl of rice"
+      ],
+      [
+        "bread",
+        "面包",
+        "some bread"
+      ]
+    ],
+    "chant": "意面 pasta，面条 noodle，细面 spaghetti，米饭 rice，面包 bread。"
+  },
+  "fills": [
+    {
+      "sentence": "We had ___ for dinner.",
+      "answer": "pasta",
+      "hint": "意面"
+    },
+    {
+      "sentence": "The ___ was delicious.",
+      "answer": "pasta",
+      "hint": "意面"
+    },
+    {
+      "sentence": "I ordered a plate of ___.",
+      "answer": "pasta",
+      "hint": "意面"
+    },
+    {
+      "sentence": "She cooks ___ well.",
+      "answer": "pasta",
+      "hint": "意面"
+    },
+    {
+      "sentence": "It is a bowl of ___.",
+      "answer": "noodles",
+      "hint": "面条"
+    }
+  ],
+  "review": [
+    "复述一碗意大利面的画面",
+    "pasta 不可数",
+    "外来词",
+    "a plate of pasta"
+  ],
+  "writeSample": "We had {{w}} for dinner."
+}

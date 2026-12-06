@@ -1,0 +1,204 @@
+{
+  "word": "conform",
+  "ipaUK": "kənˈfɔːm",
+  "ipaUS": "kənˈfɔːrm",
+  "pos": "v.",
+  "gloss": "遵守 · 符合 · 顺从",
+  "skin": {
+    "name": "统一形状",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "con-（共同）+ form（形状）",
+    "origin": "做成同样的形状",
+    "sense": "画面里一排人戴着统一的帽子排队"
+  },
+  "scene": {
+    "main": "一排人戴着同样的安全帽整齐排队，大家按统一要求行动",
+    "sub": "做成同样的形状",
+    "template": "conform",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "conform",
+      "p": "/kənˈfɔːm/",
+      "m": "遵守"
+    },
+    {
+      "pos": "n.",
+      "w": "conformity",
+      "p": "/kənˈfɔːməti/",
+      "m": "遵从"
+    },
+    {
+      "pos": "n.",
+      "w": "conformist",
+      "p": "/kənˈfɔːmɪst/",
+      "m": "从众者"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形状"
+    },
+    {
+      "pos": "v.",
+      "w": "reform",
+      "p": "/rɪˈfɔːm/",
+      "m": "改革"
+    },
+    {
+      "pos": "v.",
+      "w": "inform",
+      "p": "/ɪnˈfɔːm/",
+      "m": "通知"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "conform to",
+      "meaning": "遵守"
+    },
+    {
+      "pattern": "conform with",
+      "meaning": "符合"
+    },
+    {
+      "pattern": "conform to rules",
+      "meaning": "遵守规则"
+    },
+    {
+      "pattern": "conform to standards",
+      "meaning": "符合标准"
+    },
+    {
+      "pattern": "social conformity",
+      "meaning": "社会从众"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All students must {{w}} to the rules.",
+      "cn": "所有学生都必须遵守规则。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The product does not {{w}} to safety standards.",
+      "cn": "该产品不符合安全标准。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Try to {{w}} with the local customs.",
+      "cn": "尽量遵守当地习俗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He refused to {{w}}.",
+      "cn": "他拒绝顺从。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "conform to 用 to",
+      "text": "遵守某规定用 conform to。",
+      "wrong": "conform with the rules",
+      "right": "conform to the rules"
+    },
+    {
+      "tip": "conform with 表\"与…一致\"",
+      "text": "符合某物用 conform with。",
+      "wrong": "conform to the model",
+      "right": "conform with the model"
+    },
+    {
+      "tip": "名词是 conformity",
+      "text": "从众用 conformity。",
+      "wrong": "a conform of rules",
+      "right": "conformity to rules"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "conform",
+        "遵守",
+        "conform to rules"
+      ],
+      [
+        "obey",
+        "服从",
+        "obey orders"
+      ],
+      [
+        "comply",
+        "遵从",
+        "comply with"
+      ],
+      [
+        "follow",
+        "遵循",
+        "follow instructions"
+      ],
+      [
+        "adapt",
+        "适应",
+        "adapt to"
+      ]
+    ],
+    "chant": "遵守 conform，服从 obey，遵从 comply，遵循 follow，适应 adapt。"
+  },
+  "fills": [
+    {
+      "sentence": "All students must ___ to the rules.",
+      "answer": "conform",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "The product does not ___ to safety standards.",
+      "answer": "conform",
+      "hint": "符合"
+    },
+    {
+      "sentence": "Try to ___ with the local customs.",
+      "answer": "conform",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "He refused to ___.",
+      "answer": "conform",
+      "hint": "顺从"
+    },
+    {
+      "sentence": "We need to ___ to the new policy.",
+      "answer": "conform",
+      "hint": "遵守"
+    }
+  ],
+  "review": [
+    "复述一排人戴统一帽子的画面",
+    "记 con 共同 + form 形状",
+    "conform to 用 to",
+    "区分 conform / comply"
+  ],
+  "writeSample": "All students must {{w}} to the rules."
+}

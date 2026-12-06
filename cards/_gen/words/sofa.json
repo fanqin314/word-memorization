@@ -1,0 +1,204 @@
+{
+  "word": "sofa",
+  "ipaUK": "ˈsəʊfə",
+  "ipaUS": "ˈsoʊfə",
+  "pos": "n.",
+  "gloss": "沙发 · 长沙发",
+  "skin": {
+    "name": "沙发小憩",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sofa（沙发）",
+    "origin": "长软座椅",
+    "sense": "画面里女人在沙发上休息"
+  },
+  "scene": {
+    "main": "一位女士舒适地窝在客厅的布艺沙发里，旁边桌上放着杯子，正在小憩",
+    "sub": "长软座椅",
+    "template": "sofa",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sofa",
+      "p": "/ˈsəʊfə/",
+      "m": "沙发"
+    },
+    {
+      "pos": "n.",
+      "w": "couch",
+      "p": "/kaʊtʃ/",
+      "m": "沙发"
+    },
+    {
+      "pos": "n.",
+      "w": "armchair",
+      "p": "/ˈɑːmtʃeə/",
+      "m": "扶手椅"
+    },
+    {
+      "pos": "n.",
+      "w": "chair",
+      "p": "/tʃeə/",
+      "m": "椅子"
+    },
+    {
+      "pos": "n.",
+      "w": "cushion",
+      "p": "/ˈkʊʃn/",
+      "m": "靠垫"
+    },
+    {
+      "pos": "n.",
+      "w": "living room",
+      "p": "/ˈlɪvɪŋ ruːm/",
+      "m": "客厅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the sofa",
+      "meaning": "在沙发上"
+    },
+    {
+      "pattern": "sit on the sofa",
+      "meaning": "坐在沙发上"
+    },
+    {
+      "pattern": "sofa bed",
+      "meaning": "沙发床"
+    },
+    {
+      "pattern": "a comfortable sofa",
+      "meaning": "舒适的沙发"
+    },
+    {
+      "pattern": "sofa cushion",
+      "meaning": "沙发靠垫"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was reading on the {{w}}.",
+      "cn": "她在沙发上看书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We bought a new {{w}}.",
+      "cn": "我们买了个新沙发。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He fell asleep on the {{w}}.",
+      "cn": "他在沙发上睡着了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is very soft.",
+      "cn": "这沙发很软。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sofa / couch 同义",
+      "text": "沙发 sofa 或 couch。",
+      "wrong": "a couch(对)",
+      "right": "a sofa"
+    },
+    {
+      "tip": "在沙发上用 on",
+      "text": "坐在沙发上 on the sofa。",
+      "wrong": "in the sofa",
+      "right": "on the sofa"
+    },
+    {
+      "tip": "元音前用 a",
+      "text": "a sofa 辅音开头。",
+      "wrong": "an sofa",
+      "right": "a sofa"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sofa",
+        "沙发",
+        "on the sofa"
+      ],
+      [
+        "couch",
+        "沙发",
+        "on the couch"
+      ],
+      [
+        "armchair",
+        "扶手椅",
+        "an armchair"
+      ],
+      [
+        "chair",
+        "椅子",
+        "a chair"
+      ],
+      [
+        "bench",
+        "长凳",
+        "a bench"
+      ]
+    ],
+    "chant": "沙发 sofa，沙发 couch，扶手椅 armchair，椅子 chair，长凳 bench。"
+  },
+  "fills": [
+    {
+      "sentence": "She was reading on the ___.",
+      "answer": "sofa",
+      "hint": "沙发"
+    },
+    {
+      "sentence": "We bought a new ___.",
+      "answer": "sofa",
+      "hint": "沙发"
+    },
+    {
+      "sentence": "He fell asleep on the ___.",
+      "answer": "sofa",
+      "hint": "沙发"
+    },
+    {
+      "sentence": "The ___ is very soft.",
+      "answer": "sofa",
+      "hint": "沙发"
+    },
+    {
+      "sentence": "Sit on the ___.",
+      "answer": "couch",
+      "hint": "沙发"
+    }
+  ],
+  "review": [
+    "复述女士沙发小憩的画面",
+    "sofa / couch 同义",
+    "on the sofa",
+    "a sofa"
+  ],
+  "writeSample": "She was reading on the {{w}}."
+}

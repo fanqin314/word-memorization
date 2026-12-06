@@ -1,0 +1,204 @@
+{
+  "word": "red",
+  "ipaUK": "red",
+  "ipaUS": "red",
+  "pos": "adj. · n.",
+  "gloss": "红色的 · 红色",
+  "skin": {
+    "name": "红气球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "red（红色）",
+    "origin": "像血一样的颜色",
+    "sense": "画面里女孩手拿红气球"
+  },
+  "scene": {
+    "main": "一个小女孩站在户外手里牵着一只鲜红的气球，红气球在蓝天下格外醒目",
+    "sub": "像血一样的颜色",
+    "template": "red",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "red",
+      "p": "/red/",
+      "m": "红色的"
+    },
+    {
+      "pos": "n.",
+      "w": "red",
+      "p": "/red/",
+      "m": "红色"
+    },
+    {
+      "pos": "n.",
+      "w": "redness",
+      "p": "/ˈrednəs/",
+      "m": "红"
+    },
+    {
+      "pos": "adj.",
+      "w": "reddish",
+      "p": "/ˈredɪʃ/",
+      "m": "微红的"
+    },
+    {
+      "pos": "adj.",
+      "w": "blue",
+      "p": "/bluː/",
+      "m": "蓝色的"
+    },
+    {
+      "pos": "n.",
+      "w": "color",
+      "p": "/ˈkʌlə/",
+      "m": "颜色"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bright red",
+      "meaning": "鲜红"
+    },
+    {
+      "pattern": "red flag",
+      "meaning": "红旗"
+    },
+    {
+      "pattern": "red light",
+      "meaning": "红灯"
+    },
+    {
+      "pattern": "turn red",
+      "meaning": "变红"
+    },
+    {
+      "pattern": "red carpet",
+      "meaning": "红毯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held a {{w}} balloon.",
+      "cn": "她拿着一个红气球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The leaves turned {{w}}.",
+      "cn": "叶子变红了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Stop at the {{w}} light.",
+      "cn": "红灯时停下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a {{w}} car.",
+      "cn": "他有一辆红车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级双写 d",
+      "text": "redder。",
+      "wrong": "redder(对)",
+      "right": "redder"
+    },
+    {
+      "tip": "red 名形同形",
+      "text": "红色名词；红的颜色形容词。",
+      "wrong": "in red(穿红)",
+      "right": "in red"
+    },
+    {
+      "tip": "a red balloon",
+      "text": "红气球 a red balloon。",
+      "wrong": "a reds balloon",
+      "right": "a red balloon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "red",
+        "红色",
+        "bright red"
+      ],
+      [
+        "blue",
+        "蓝色",
+        "deep blue"
+      ],
+      [
+        "green",
+        "绿色",
+        "light green"
+      ],
+      [
+        "yellow",
+        "黄色",
+        "bright yellow"
+      ],
+      [
+        "color",
+        "颜色",
+        "what color"
+      ]
+    ],
+    "chant": "红 red，蓝 blue，绿 green，黄 yellow，颜色 color。"
+  },
+  "fills": [
+    {
+      "sentence": "She held a ___ balloon.",
+      "answer": "red",
+      "hint": "红色的"
+    },
+    {
+      "sentence": "The leaves turned ___.",
+      "answer": "red",
+      "hint": "红"
+    },
+    {
+      "sentence": "Stop at the ___ light.",
+      "answer": "red",
+      "hint": "红"
+    },
+    {
+      "sentence": "He has a ___ car.",
+      "answer": "red",
+      "hint": "红色的"
+    },
+    {
+      "sentence": "This is ___ than that.",
+      "answer": "redder",
+      "hint": "更红的"
+    }
+  ],
+  "review": [
+    "复述女孩拿红气球的画面",
+    "red 名形同形",
+    "比较级 redder",
+    "bright red"
+  ],
+  "writeSample": "She held a {{w}} balloon."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "reduce",
+  "ipaUK": "rɪˈdjuːs",
+  "ipaUS": "rɪˈduːs",
+  "pos": "v.",
+  "gloss": "减少 · 降低 · 缩小",
+  "skin": {
+    "name": "减少份量",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "re-（回）+ duce（引导）",
+    "origin": "往回引导减少",
+    "sense": "画面里女士把食物分成小份"
+  },
+  "scene": {
+    "main": "一位女士把一大盘食物分装成几个小盘，让每份份量减少",
+    "sub": "往回引导减少",
+    "template": "reduce",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "reduce",
+      "p": "/rɪˈdjuːs/",
+      "m": "减少"
+    },
+    {
+      "pos": "n.",
+      "w": "reduction",
+      "p": "/rɪˈdʌkʃn/",
+      "m": "减少"
+    },
+    {
+      "pos": "adj.",
+      "w": "reduced",
+      "p": "/rɪˈdjuːst/",
+      "m": "减少的"
+    },
+    {
+      "pos": "v.",
+      "w": "produce",
+      "p": "/prəˈdjuːs/",
+      "m": "生产"
+    },
+    {
+      "pos": "v.",
+      "w": "introduce",
+      "p": "/ˌɪntrəˈdjuːs/",
+      "m": "介绍"
+    },
+    {
+      "pos": "v.",
+      "w": "deduce",
+      "p": "/dɪˈdjuːs/",
+      "m": "推断"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reduce to",
+      "meaning": "减少到"
+    },
+    {
+      "pattern": "reduce by",
+      "meaning": "减少了"
+    },
+    {
+      "pattern": "reduce costs",
+      "meaning": "降低成本"
+    },
+    {
+      "pattern": "reduce waste",
+      "meaning": "减少浪费"
+    },
+    {
+      "pattern": "reduce speed",
+      "meaning": "减速"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We should {{w}} waste.",
+      "cn": "我们应该减少浪费。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The price was {{w}}d by 20%.",
+      "cn": "价格降低了20%。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} your speed.",
+      "cn": "请减速。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d the number to five.",
+      "cn": "他把数量减少到五。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reduce to 减少到；by 减少了",
+      "text": "减少到五用 reduce to five。",
+      "wrong": "reduce by five(到五)",
+      "right": "reduce to five"
+    },
+    {
+      "tip": "名词是 reduction",
+      "text": "减少用 reduction。",
+      "wrong": "a price reduce",
+      "right": "a price reduction"
+    },
+    {
+      "tip": "reduce 后接名词",
+      "text": "减少某物直接 reduce sth。",
+      "wrong": "reduce to waste",
+      "right": "reduce waste"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reduce",
+        "减少",
+        "reduce costs"
+      ],
+      [
+        "decrease",
+        "减少",
+        "decrease in number"
+      ],
+      [
+        "lower",
+        "降低",
+        "lower the price"
+      ],
+      [
+        "cut",
+        "削减",
+        "cut costs"
+      ],
+      [
+        "diminish",
+        "减小",
+        "diminish gradually"
+      ]
+    ],
+    "chant": "减少 reduce，递减 decrease，降低 lower，削减 cut，减小 diminish。"
+  },
+  "fills": [
+    {
+      "sentence": "We should ___ waste.",
+      "answer": "reduce",
+      "hint": "减少"
+    },
+    {
+      "sentence": "The price was ___d by 20%.",
+      "answer": "reduced",
+      "hint": "降低"
+    },
+    {
+      "sentence": "Please ___ your speed.",
+      "answer": "reduce",
+      "hint": "降低"
+    },
+    {
+      "sentence": "He ___d the number to five.",
+      "answer": "reduced",
+      "hint": "减少到"
+    },
+    {
+      "sentence": "It is a price ___.",
+      "answer": "reduction",
+      "hint": "降低"
+    }
+  ],
+  "review": [
+    "复述女士分小份食物的画面",
+    "记 re 回 + duce 引导",
+    "to 是结果 by 是幅度",
+    "名词 reduction"
+  ],
+  "writeSample": "We should {{w}} waste."
+}

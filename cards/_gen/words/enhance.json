@@ -1,0 +1,204 @@
+{
+  "word": "enhance",
+  "ipaUK": "ɪnˈhɑːns",
+  "ipaUS": "ɪnˈhæns",
+  "pos": "v.",
+  "gloss": "提升 · 增强 · 改善",
+  "skin": {
+    "name": "提升品质",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "en-（使）+ hance（高）",
+    "origin": "使更高更好",
+    "sense": "画面里女士给食物摆盘加料"
+  },
+  "scene": {
+    "main": "一位女士正在给盘中的食物加调料、精心摆盘，让味道和卖相更好",
+    "sub": "使更高更好",
+    "template": "enhance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "enhance",
+      "p": "/ɪnˈhɑːns/",
+      "m": "提升"
+    },
+    {
+      "pos": "n.",
+      "w": "enhancement",
+      "p": "/ɪnˈhɑːnsmənt/",
+      "m": "增强"
+    },
+    {
+      "pos": "adj.",
+      "w": "enhanced",
+      "p": "/ɪnˈhɑːnst/",
+      "m": "增强的"
+    },
+    {
+      "pos": "n.",
+      "w": "chance",
+      "p": "/tʃɑːns/",
+      "m": "机会"
+    },
+    {
+      "pos": "v.",
+      "w": "advance",
+      "p": "/ədˈvɑːns/",
+      "m": "前进"
+    },
+    {
+      "pos": "n.",
+      "w": "height",
+      "p": "/haɪt/",
+      "m": "高度"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enhance quality",
+      "meaning": "提升质量"
+    },
+    {
+      "pattern": "enhance the flavor",
+      "meaning": "提升风味"
+    },
+    {
+      "pattern": "enhance efficiency",
+      "meaning": "提高效率"
+    },
+    {
+      "pattern": "enhance one's reputation",
+      "meaning": "提升声誉"
+    },
+    {
+      "pattern": "greatly enhance",
+      "meaning": "大大增强"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Spices can {{w}} the flavor of food.",
+      "cn": "香料能提升食物的风味。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading {{w}}s your vocabulary.",
+      "cn": "阅读能增强你的词汇量。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The new system {{w}}d efficiency.",
+      "cn": "新系统提高了效率。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Lighting can {{w}} the mood.",
+      "cn": "灯光能改善氛围。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "enhance 后直接接名词",
+      "text": "提升某物直接 enhance sth。",
+      "wrong": "enhance to the flavor",
+      "right": "enhance the flavor"
+    },
+    {
+      "tip": "名词是 enhancement",
+      "text": "增强用 enhancement。",
+      "wrong": "an enhance of quality",
+      "right": "quality enhancement"
+    },
+    {
+      "tip": "不以人作宾语",
+      "text": "enhance 提升事物不提升人本身。",
+      "wrong": "enhance him",
+      "right": "enhance his skills"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enhance",
+        "提升",
+        "enhance quality"
+      ],
+      [
+        "improve",
+        "改善",
+        "improve a lot"
+      ],
+      [
+        "boost",
+        "促进",
+        "boost morale"
+      ],
+      [
+        "strengthen",
+        "加强",
+        "strengthen ties"
+      ],
+      [
+        "raise",
+        "提高",
+        "raise standards"
+      ]
+    ],
+    "chant": "提升 enhance，改善 improve，促进 boost，加强 strengthen，提高 raise。"
+  },
+  "fills": [
+    {
+      "sentence": "Spices can ___ the flavor of food.",
+      "answer": "enhance",
+      "hint": "提升"
+    },
+    {
+      "sentence": "Reading ___s your vocabulary.",
+      "answer": "enhances",
+      "hint": "增强"
+    },
+    {
+      "sentence": "The new system ___d efficiency.",
+      "answer": "enhanced",
+      "hint": "提高"
+    },
+    {
+      "sentence": "Lighting can ___ the mood.",
+      "answer": "enhance",
+      "hint": "改善"
+    },
+    {
+      "sentence": "It is a great ___.",
+      "answer": "enhancement",
+      "hint": "提升"
+    }
+  ],
+  "review": [
+    "复述给食物摆盘加料的画面",
+    "记 en 使 + hance 高",
+    "enhance 直接接名词",
+    "名词 enhancement"
+  ],
+  "writeSample": "Spices can {{w}} the flavor of food."
+}

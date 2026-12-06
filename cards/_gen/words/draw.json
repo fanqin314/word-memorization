@@ -1,0 +1,204 @@
+{
+  "word": "draw",
+  "ipaUK": "drɔː",
+  "ipaUS": "drɔː",
+  "pos": "v.",
+  "gloss": "画 · 绘制 · 拉",
+  "skin": {
+    "name": "提笔画画",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "draw（画）",
+    "origin": "拉出线条",
+    "sense": "画面里女孩在纸上画画"
+  },
+  "scene": {
+    "main": "一位女孩坐在桌前低头专注地在纸上画画，手握画笔正在勾勒线条",
+    "sub": "拉出线条",
+    "template": "draw",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "draw",
+      "p": "/drɔː/",
+      "m": "画"
+    },
+    {
+      "pos": "n.",
+      "w": "drawing",
+      "p": "/ˈdrɔːɪŋ/",
+      "m": "图画"
+    },
+    {
+      "pos": "n.",
+      "w": "drawer",
+      "p": "/ˈdrɔːə/",
+      "m": "抽屉"
+    },
+    {
+      "pos": "v.",
+      "w": "drew",
+      "p": "/druː/",
+      "m": "画(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "picture",
+      "p": "/ˈpɪktʃə/",
+      "m": "图画"
+    },
+    {
+      "pos": "v.",
+      "w": "paint",
+      "p": "/peɪnt/",
+      "m": "涂画"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "draw a picture",
+      "meaning": "画画"
+    },
+    {
+      "pattern": "draw a line",
+      "meaning": "画线"
+    },
+    {
+      "pattern": "draw up",
+      "meaning": "起草"
+    },
+    {
+      "pattern": "draw near",
+      "meaning": "接近"
+    },
+    {
+      "pattern": "draw attention",
+      "meaning": "吸引注意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She can {{w}} very well.",
+      "cn": "她画画很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}} a map for me.",
+      "cn": "他给我画了张地图。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} a circle.",
+      "cn": "请画一个圆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} a picture of a cat.",
+      "cn": "她画了一只猫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 drew 不规则",
+      "text": "draw-drew-drawn。",
+      "wrong": "drawed",
+      "right": "drew"
+    },
+    {
+      "tip": "drawer 是抽屉",
+      "text": "画画的人也可用 drawer。",
+      "wrong": "a draw(抽屉)",
+      "right": "a drawer"
+    },
+    {
+      "tip": "drawing 是图画",
+      "text": "画好的图 drawing。",
+      "wrong": "a draw of a cat",
+      "right": "a drawing of a cat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "draw",
+        "画",
+        "draw a picture"
+      ],
+      [
+        "paint",
+        "涂画",
+        "paint a wall"
+      ],
+      [
+        "sketch",
+        "速写",
+        "sketch a scene"
+      ],
+      [
+        "write",
+        "写",
+        "write a letter"
+      ],
+      [
+        "design",
+        "设计",
+        "design a plan"
+      ]
+    ],
+    "chant": "画 draw，涂 paint，速写 sketch，写 write，设计 design。"
+  },
+  "fills": [
+    {
+      "sentence": "She can ___ very well.",
+      "answer": "draw",
+      "hint": "画画"
+    },
+    {
+      "sentence": "He ___ a map for me.",
+      "answer": "drew",
+      "hint": "画"
+    },
+    {
+      "sentence": "Please ___ a circle.",
+      "answer": "draw",
+      "hint": "画"
+    },
+    {
+      "sentence": "She ___ a picture of a cat.",
+      "answer": "drew",
+      "hint": "画"
+    },
+    {
+      "sentence": "It is a beautiful ___.",
+      "answer": "drawing",
+      "hint": "图画"
+    }
+  ],
+  "review": [
+    "复述女孩提笔画画的画面",
+    "不规则 drew/drawn",
+    "drawer 抽屉",
+    "drawing 图画"
+  ],
+  "writeSample": "She can {{w}} very well."
+}

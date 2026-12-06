@@ -1,0 +1,204 @@
+{
+  "word": "children",
+  "ipaUK": "ˈtʃɪldrən",
+  "ipaUS": "ˈtʃɪldrən",
+  "pos": "n.",
+  "gloss": "孩子们 · 儿童",
+  "skin": {
+    "name": "沙滩孩童",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "child（孩子）+ ren（复数后缀）",
+    "origin": "孩子们的复数",
+    "sense": "画面里一群孩子在沙滩上玩沙"
+  },
+  "scene": {
+    "main": "一群孩子在阳光下的沙滩上挖沙堆城堡，玩得不亦乐乎",
+    "sub": "孩子们的复数",
+    "template": "children",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "children",
+      "p": "/ˈtʃɪldrən/",
+      "m": "孩子们"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "adj.",
+      "w": "childish",
+      "p": "/ˈtʃaɪldɪʃ/",
+      "m": "幼稚的"
+    },
+    {
+      "pos": "adj.",
+      "w": "childlike",
+      "p": "/ˈtʃaɪldlaɪk/",
+      "m": "天真的"
+    },
+    {
+      "pos": "n.",
+      "w": "childhood",
+      "p": "/ˈtʃaɪldhʊd/",
+      "m": "童年"
+    },
+    {
+      "pos": "n.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "小孩"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "children's day",
+      "meaning": "儿童节"
+    },
+    {
+      "pattern": "young children",
+      "meaning": "幼儿"
+    },
+    {
+      "pattern": "children's book",
+      "meaning": "儿童读物"
+    },
+    {
+      "pattern": "the children",
+      "meaning": "孩子们"
+    },
+    {
+      "pattern": "children's play",
+      "meaning": "儿童剧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} are playing on the beach.",
+      "cn": "孩子们在沙滩上玩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should protect {{w}}.",
+      "cn": "我们应该保护儿童。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} look happy.",
+      "cn": "孩子们看起来很开心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This book is for {{w}}.",
+      "cn": "这本书是给孩子们看的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "child 的复数是 children",
+      "text": "不规则复数。",
+      "wrong": "childs",
+      "right": "children"
+    },
+    {
+      "tip": "作主语用复数动词",
+      "text": "孩子们 are。",
+      "wrong": "The children is",
+      "right": "The children are"
+    },
+    {
+      "tip": "所有格 children's",
+      "text": "孩子们的是 children's。",
+      "wrong": "childrens'",
+      "right": "children's"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "children",
+        "孩子们",
+        "the children"
+      ],
+      [
+        "child",
+        "孩子",
+        "a child"
+      ],
+      [
+        "kid",
+        "小孩",
+        "the kids"
+      ],
+      [
+        "teenager",
+        "青少年",
+        "a teenager"
+      ],
+      [
+        "baby",
+        "婴儿",
+        "a baby"
+      ]
+    ],
+    "chant": "孩子们 children，孩子 child，小孩 kid，青少年 teenager，婴儿 baby。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ are playing on the beach.",
+      "answer": "children",
+      "hint": "孩子们"
+    },
+    {
+      "sentence": "We should protect ___.",
+      "answer": "children",
+      "hint": "儿童"
+    },
+    {
+      "sentence": "The ___ look happy.",
+      "answer": "children",
+      "hint": "孩子们"
+    },
+    {
+      "sentence": "This book is for ___.",
+      "answer": "children",
+      "hint": "孩子们"
+    },
+    {
+      "sentence": "It is ___ day.",
+      "answer": "Children's",
+      "hint": "儿童的"
+    }
+  ],
+  "review": [
+    "复述沙滩上玩沙的孩子们",
+    "child 复数 children",
+    "复数动词 are",
+    "所有格 children's"
+  ],
+  "writeSample": "The {{w}} are playing on the beach."
+}

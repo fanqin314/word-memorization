@@ -1,0 +1,204 @@
+{
+  "word": "use",
+  "ipaUK": "juːz",
+  "ipaUS": "juːz",
+  "pos": "v. · n.",
+  "gloss": "使用 · 运用",
+  "skin": {
+    "name": "动手使用",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "use（使用）",
+    "origin": "拿来用",
+    "sense": "画面里女士用胶带封礼物盒"
+  },
+  "scene": {
+    "main": "一位女士坐在桌前手持胶带，正在把一个礼物盒封好，动手使用工具",
+    "sub": "拿来用",
+    "template": "use",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "use",
+      "p": "/juːz/",
+      "m": "使用"
+    },
+    {
+      "pos": "n.",
+      "w": "use",
+      "p": "/juːs/",
+      "m": "用途"
+    },
+    {
+      "pos": "adj.",
+      "w": "useful",
+      "p": "/ˈjuːsfl/",
+      "m": "有用的"
+    },
+    {
+      "pos": "adj.",
+      "w": "used",
+      "p": "/juːzd/",
+      "m": "用过的"
+    },
+    {
+      "pos": "n.",
+      "w": "user",
+      "p": "/ˈjuːzə/",
+      "m": "用户"
+    },
+    {
+      "pos": "v.",
+      "w": "reuse",
+      "p": "/riːˈjuːz/",
+      "m": "重复使用"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "use up",
+      "meaning": "用完"
+    },
+    {
+      "pattern": "make use of",
+      "meaning": "利用"
+    },
+    {
+      "pattern": "be used to",
+      "meaning": "习惯于"
+    },
+    {
+      "pattern": "use a tool",
+      "meaning": "使用工具"
+    },
+    {
+      "pattern": "in use",
+      "meaning": "在使用中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can I {{w}} your pen?",
+      "cn": "我能用下你的笔吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} less plastic.",
+      "cn": "我们应少用塑料。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The machine is in {{w}}.",
+      "cn": "机器正在使用中。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d a hammer.",
+      "cn": "他用了把锤子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "use 名动发音不同",
+      "text": "动词 use /juːz/，名词 /juːs/。",
+      "wrong": "use(名读z)",
+      "right": "use"
+    },
+    {
+      "tip": "used to 表过去常常",
+      "text": "过去常常 used to do。",
+      "wrong": "use to do",
+      "right": "used to do"
+    },
+    {
+      "tip": "be used to 后接名词/动名词",
+      "text": "习惯于用 be used to。",
+      "wrong": "be used to do(习惯)",
+      "right": "be used to doing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "use",
+        "使用",
+        "use a tool"
+      ],
+      [
+        "employ",
+        "采用",
+        "employ a method"
+      ],
+      [
+        "apply",
+        "应用",
+        "apply a rule"
+      ],
+      [
+        "utilize",
+        "利用",
+        "utilize resources"
+      ],
+      [
+        "make use of",
+        "利用",
+        "make use of"
+      ]
+    ],
+    "chant": "使用 use，采用 employ，应用 apply，利用 utilize，利用 make use of。"
+  },
+  "fills": [
+    {
+      "sentence": "Can I ___ your pen?",
+      "answer": "use",
+      "hint": "使用"
+    },
+    {
+      "sentence": "We should ___ less plastic.",
+      "answer": "use",
+      "hint": "使用"
+    },
+    {
+      "sentence": "The machine is in ___.",
+      "answer": "use",
+      "hint": "使用中"
+    },
+    {
+      "sentence": "He ___d a hammer.",
+      "answer": "used",
+      "hint": "使用"
+    },
+    {
+      "sentence": "It is a ___ tool.",
+      "answer": "useful",
+      "hint": "有用的"
+    }
+  ],
+  "review": [
+    "复述女士用胶带封礼物的画面",
+    "动名发音不同",
+    "used to / be used to",
+    "区分 use / utilize"
+  ],
+  "writeSample": "Can I {{w}} your pen?"
+}

@@ -3,774 +3,415 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>enhance · 增强</title>
+<title>enhance · 提升 · 增强 · 改善</title>
+
 <link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 镀金色板 —— enhance = 提高 / 增强 / 提升价值 */
-  --paper:#F5F2EA;
-  --paper-2:#E6E0D0;
-  --ink:#0E0A1A;
-  --deep:#1A0F2E;        /* 深空紫 */
-  --deep-soft:#DDD5EE;
-  --gold:#E8B84B;        /* 香槟金 */
-  --gold-soft:#FCEFC8;
-  --rose:#D94F70;        /* 玫瑰红 */
-  --rose-soft:#F5D7DF;
-  --teal:#3DB5A0;        /* 青绿 */
-  --teal-soft:#D5F0EB;
-  --silver:#B5B0BE;      /* 素银（原始状态）*/
-  --silver-soft:#E8E5EC;
 
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<style>
+/* ==========================================================================
+   enhance —— 由 _gen/build.js 生成（theme: skin:提升品质）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--gold);
-  --cb-accent-soft:var(--gold-soft);
-  --cb-2:var(--rose);
-  --cb-2-soft:var(--rose-soft);
-  --cb-3:var(--teal);
-  --cb-3-soft:var(--teal-soft);
-  --cb-deep:var(--deep);
-}
-html,body{margin:0;padding:0;}
-/* 全页：从中心向外扩散的光晕环 */
-body::before{
-  content:"";
-  position:fixed;
-  top:50%;left:50%;
-  width:160vmax;height:160vmax;
-  transform:translate(-50%,-50%);
-  pointer-events:none;z-index:0;
-  background-image:
-    radial-gradient(circle, transparent 8%, rgba(232,184,75,.05) 8.3%, transparent 8.6%),
-    radial-gradient(circle, transparent 16%, rgba(217,79,112,.04) 16.3%, transparent 16.6%),
-    radial-gradient(circle, transparent 24%, rgba(61,181,160,.04) 24.3%, transparent 24.6%),
-    radial-gradient(circle, transparent 32%, rgba(232,184,75,.035) 32.3%, transparent 32.6%),
-    radial-gradient(circle, transparent 40%, rgba(217,79,112,.03) 40.3%, transparent 40.6%);
-  animation:auraBreath 10s ease-in-out infinite;
-}
-@keyframes auraBreath{
-  0%,100%{ transform:translate(-50%,-50%) scale(1); opacity:.85; }
-  50%{ transform:translate(-50%,-50%) scale(1.08); opacity:1; }
-}
-/* 漂浮的光点 / 宝石碎片 */
-.page-floats{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-/* 光点 */
-.fl.spark{
-  width:10px;height:10px;
-  border-radius:50%;
-  box-shadow:0 0 10px currentColor;
-}
-.fl.spark.gold{ background:var(--gold); color:var(--gold); }
-.fl.spark.rose{ background:var(--rose); color:var(--rose); }
-.fl.spark.teal{ background:var(--teal); color:var(--teal); }
-/* 小宝石 */
-.fl.gem{
-  width:14px;height:14px;
-  background:var(--gold);
-  border:1.5px solid var(--ink);
-  transform:rotate(45deg);
-  border-radius:2px;
-}
-/* 星芒 */
-.fl.star{
-  width:16px;height:16px;
-  color:var(--gold);
-  font-size:16px;
-  line-height:16px;
-  text-align:center;
-  text-shadow:0 0 8px var(--gold);
-}
-.fl.star::before{ content:"✦"; }
-.fl.f1{ left:6%; bottom:-40px; animation-duration:24s; }
-.fl.f2{ left:22%; bottom:-55px; animation-duration:30s; animation-delay:3s; }
-.fl.f3{ left:78%; bottom:-45px; animation-duration:26s; animation-delay:1.5s; }
-.fl.f4{ left:90%; bottom:-30px; animation-duration:28s; animation-delay:6s; }
-.fl.f5{ left:52%; bottom:-70px; animation-duration:22s; animation-delay:4.5s; }
-.fl.f6{ left:38%; bottom:-50px; animation-duration:32s; animation-delay:9s; }
-.fl.f7{ left:64%; bottom:-60px; animation-duration:20s; animation-delay:7.5s; }
-@keyframes flDrift{
-  0%{ transform:translateY(0) rotate(0); opacity:0; }
-  10%{ opacity:.85; }
-  50%{ transform:translateY(-50vh) rotate(180deg); }
-  90%{ opacity:.35; }
-  100%{ transform:translateY(-118vh) rotate(360deg); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    radial-gradient(ellipse at 50% 40%, #2E1F4A 0%, #1A0F2E 45%, #0A0618 100%);
-  overflow:hidden;
-  color:var(--paper);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--gold) 0 22px,
-    transparent 22px 24px,
-    var(--rose) 24px 46px,
-    transparent 46px 48px,
-    var(--teal) 48px 70px,
-    transparent 70px 72px,
-    var(--deep-soft) 72px 94px,
-    transparent 94px 96px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 大光晕环（向外扩散脉动） */
-.hero-aura{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:700px;height:700px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.6;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.hero-aura svg{width:100%;height:100%;}
-.aura-ring{
-  fill:none;
-  stroke-width:2;
-  transform-origin:center;
-  animation:auraExpand 6s ease-out infinite;
-}
-.aura-ring.r1{ stroke:var(--gold); animation-delay:0s; }
-.aura-ring.r2{ stroke:var(--rose); animation-delay:1.5s; }
-.aura-ring.r3{ stroke:var(--teal); animation-delay:3s; }
-.aura-ring.r4{ stroke:var(--gold); animation-delay:4.5s; }
-@keyframes auraExpand{
-  0%{ opacity:0; transform:scale(.3); }
-  20%{ opacity:.9; }
-  100%{ opacity:0; transform:scale(1.4); }
-}
-/* HERO 中央宝石光晕 */
-.hero-gem-glow{
-  position:absolute;
-  top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  width:320px;height:320px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.5;
-}
-.hero-gem-glow svg{width:100%;height:100%;}
-.gem-pulse{
-  animation:gemPulse 4s ease-in-out infinite;
-  transform-origin:center;
-}
-@keyframes gemPulse{
-  0%,100%{ opacity:.6; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.12); }
-}
-/* HERO 侧边闪光星群 */
-.hero-sparkles{
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-}
-.h-sparkle{
-  position:absolute;
-  color:var(--gold);
-  font-size:16px;
-  text-shadow:0 0 8px var(--gold);
-  animation:sparkTwinkle 3s ease-in-out infinite;
-}
-.h-sparkle.s1{ top:20%; left:15%; animation-delay:0s; }
-.h-sparkle.s2{ top:35%; right:12%; animation-delay:.7s; color:var(--rose); text-shadow:0 0 8px var(--rose); }
-.h-sparkle.s3{ bottom:30%; left:8%; animation-delay:1.4s; color:var(--teal); text-shadow:0 0 8px var(--teal); }
-.h-sparkle.s4{ top:15%; right:25%; animation-delay:2.1s; }
-.h-sparkle.s5{ bottom:15%; right:18%; animation-delay:1s; color:var(--rose); text-shadow:0 0 8px var(--rose); }
-@keyframes sparkTwinkle{
-  0%,100%{ opacity:0; transform:scale(0) rotate(0); }
-  50%{ opacity:1; transform:scale(1.2) rotate(180deg); }
-}
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:110px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.02em;
-  color:var(--paper);
-  filter:drop-shadow(5px 5px 0 var(--gold)) drop-shadow(-3px 3px 0 var(--rose));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterGild 1.3s cubic-bezier(.4,1.4,.6,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .25s cubic-bezier(.2,.7,.3,1), color .25s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 每个字母像被"镀上金边"一样浮现 */
-.word-anim .l1{ animation-delay:.10s; color:var(--gold); }
-.word-anim .l2{ animation-delay:.22s; color:var(--paper); }
-.word-anim .l3{ animation-delay:.34s; color:var(--rose); }
-.word-anim .l4{ animation-delay:.46s; color:var(--paper); }
-.word-anim .l5{ animation-delay:.58s; color:var(--teal); }
-.word-anim .l6{ animation-delay:.70s; color:var(--paper); }
-.word-anim .l7{ animation-delay:.82s; color:var(--gold); }
-@keyframes letterGild{
-  0%{
-    opacity:0;
-    transform:scale(.3);
-    filter:blur(10px);
-    text-shadow:
-      0 0 0 var(--gold),
-      0 0 0 var(--gold),
-      0 0 0 var(--gold);
-  }
-  40%{
-    opacity:.6;
-    transform:scale(1.25);
-    filter:blur(4px);
-    text-shadow:
-      0 0 20px var(--gold),
-      0 0 40px var(--gold),
-      0 0 60px var(--rose);
-  }
-  70%{
-    opacity:1;
-    filter:blur(0);
-    transform:scale(1.08);
-    text-shadow:
-      0 0 10px var(--gold),
-      0 0 20px var(--gold),
-      0 0 30px var(--rose);
-  }
-  100%{
-    opacity:1;
-    transform:scale(1);
-    color:var(--paper);
-    text-shadow:
-      0 0 4px rgba(232,184,75,.5),
-      0 0 8px rgba(232,184,75,.3),
-      0 0 0 transparent;
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-/* 镀金完成后持续微光呼吸 */
-.word-anim .l1,
-.word-anim .l3,
-.word-anim .l5,
-.word-anim .l7{
-  animation:letterGild 1.3s cubic-bezier(.4,1.4,.6,1) forwards,
-             goldBreath 3s ease-in-out 1.3s infinite;
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
 }
-@keyframes goldBreath{
-  0%,100%{ text-shadow:0 0 4px rgba(232,184,75,.4); }
-  50%{ text-shadow:0 0 12px rgba(232,184,75,.9), 0 0 24px rgba(217,79,112,.4); }
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.word-anim .letter:hover{
-  color:var(--gold);
-  transform:translateY(-6px) scale(1.15);
-  filter:drop-shadow(0 0 20px var(--gold));
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--gold);border:3px solid var(--paper);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--rose);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.05s forwards;
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(12deg);box-shadow:6px 6px 0 var(--rose);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--rose);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:var(--gold);border:2.5px solid var(--paper);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--rose);
-  opacity:0;animation:fadeUp .8s ease-out 1.1s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-  font-weight:700;
-}
-.ipa-anim:hover{background:var(--rose);color:var(--paper);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--paper);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--rose);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.25s forwards;
-  transform:rotate(1.2deg);
-  border:2px solid var(--ink);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--paper);background:rgba(26,15,46,.85);
-  border:2.5px solid var(--paper);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--teal);
-  opacity:0;animation:fadeUp .8s ease-out 1.45s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--deep);
-  color:var(--paper);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 380px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(232,184,75,.15) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 6s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== enhance SVG 动画 —— 朴素宝石镀金/光晕逐层扩散 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 宝石核心（从素银变金） */
-.enh-gem{
-  transform-origin:190px 150px;
-  animation:gemGild 6s ease-in-out infinite;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-@keyframes gemGild{
-  0%, 15%{ fill:var(--silver); stroke:var(--ink); transform:scale(1) rotate(0); }
-  30%{ fill:var(--silver); transform:scale(1.05) rotate(3deg); }
-  50%{ fill:var(--gold); transform:scale(1.08) rotate(0); }
-  70%{ fill:var(--gold); transform:scale(1.05) rotate(-3deg); }
-  85%, 100%{ fill:var(--silver); transform:scale(1) rotate(0); }
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
-/* 宝石内部的高光碎片 */
-.enh-facet{
-  animation:facetShine 6s ease-in-out infinite;
-}
-.enh-facet.f2{ animation-delay:.3s; }
-.enh-facet.f3{ animation-delay:.6s; }
-@keyframes facetShine{
-  0%, 20%{ opacity:0; }
-  50%{ opacity:.9; }
-  80%, 100%{ opacity:0; }
-}
-/* 第一层光晕（金色，贴近宝石） */
-.enh-aura-1{
-  fill:none;
-  stroke:var(--gold);
-  stroke-width:3;
-  transform-origin:190px 150px;
-  animation:aura1 6s ease-out infinite;
-}
-@keyframes aura1{
-  0%, 10%{ opacity:0; transform:scale(.5); stroke-width:4; }
-  30%{ opacity:1; stroke-width:3; }
-  70%{ opacity:.7; transform:scale(1.15); }
-  100%{ opacity:0; transform:scale(1.3); stroke-width:1; }
-}
-/* 第二层光晕（玫瑰红） */
-.enh-aura-2{
-  fill:none;
-  stroke:var(--rose);
-  stroke-width:2.5;
-  transform-origin:190px 150px;
-  animation:aura2 6s ease-out infinite;
-  animation-delay:.8s;
-}
-@keyframes aura2{
-  0%, 10%{ opacity:0; transform:scale(.4); }
-  30%{ opacity:.9; }
-  80%, 100%{ opacity:0; transform:scale(1.4); }
-}
-/* 第三层光晕（青绿） */
-.enh-aura-3{
-  fill:none;
-  stroke:var(--teal);
-  stroke-width:2;
-  transform-origin:190px 150px;
-  animation:aura3 6s ease-out infinite;
-  animation-delay:1.6s;
-}
-@keyframes aura3{
-  0%, 10%{ opacity:0; transform:scale(.3); }
-  30%{ opacity:.85; }
-  85%, 100%{ opacity:0; transform:scale(1.5); }
-}
-/* 外圈宝石镶座（金环，逐渐变亮） */
-.enh-setting{
-  fill:none;
-  stroke:var(--gold);
-  stroke-width:2;
-  stroke-dasharray:4 6;
-  transform-origin:190px 150px;
-  animation:settingGlow 6s ease-in-out infinite;
-}
-@keyframes settingGlow{
-  0%, 20%{ opacity:.25; stroke-dashoffset:0; }
-  50%{ opacity:1; stroke-dashoffset:-40; stroke-width:3; }
-  80%, 100%{ opacity:.25; stroke-dashoffset:0; }
-}
-/* 顶部闪耀星（宝石闪光） */
-.enh-spark{
-  animation:gemSpark 2s ease-in-out infinite;
-  transform-origin:center;
-}
-.enh-spark.s2{ animation-delay:.5s; }
-.enh-spark.s3{ animation-delay:1s; }
-.enh-spark.s4{ animation-delay:1.5s; }
-@keyframes gemSpark{
-  0%,100%{ opacity:0; transform:scale(0) rotate(0); }
-  50%{ opacity:1; transform:scale(1.2) rotate(180deg); }
-}
-/* 光晕中心核心（提升为光点） */
-.enh-core-glow{
-  animation:coreGlow 6s ease-in-out infinite;
-  transform-origin:190px 150px;
-}
-@keyframes coreGlow{
-  0%, 20%{ opacity:0; transform:scale(0); }
-  40%{ opacity:.9; transform:scale(1); }
-  70%{ opacity:1; transform:scale(1.3); }
-  100%{ opacity:0; transform:scale(0); }
-}
-/* 底部价值上升箭头（三根，指示提升） */
-.enh-arrow{
-  fill:none;
-  stroke:var(--gold);
-  stroke-width:2.5;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-  opacity:0;
-  animation:arrowRise 6s ease-out infinite;
-}
-.enh-arrow.a1{ animation-delay:.3s; }
-.enh-arrow.a2{ animation-delay:.6s; }
-.enh-arrow.a3{ animation-delay:.9s; }
-@keyframes arrowRise{
-  0%, 30%{ opacity:0; transform:translateY(10px); }
-  50%{ opacity:.9; transform:translateY(0); }
-  75%{ opacity:.6; transform:translateY(-8px); }
-  100%{ opacity:0; transform:translateY(-16px); }
-}
-/* 顶部标签"ELEVATED"渐现 */
-.enh-label{
-  animation:labelFade 6s ease-in-out infinite;
-}
-@keyframes labelFade{
-  0%, 40%{ opacity:0; }
-  60%, 80%{ opacity:1; }
-  100%{ opacity:0; }
-}
-/* ========== 结束 enhance SVG 动画 ========== */
 
-.collocations{display:flex;flex-direction:column;gap:14px;}
-/* 辨析表 drop-shadow */
-.compare-table{
-  width:100%;border-collapse:separate;border-spacing:0 10px;
-  font-size:15px;line-height:1.7;
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:58px;}
-.hero-aura{ width:400px; height:400px; }
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:148px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
+
+/* 皮肤：提升品质 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:88px;
+  --word-size-sm:42px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:176px;}
-}
-@media print{body::before,body::after{display:none;}
-.hero-aura,.hero-gem-glow,.hero-sparkles,.page-floats,.progress-bar{display:none;}
-}
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kenhTilt .88s cubic-bezier(.24,1.3,.4,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#7A4A5A;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#7A4A5A;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#7A4A5A;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#7A4A5A;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#7A4A5A;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kenhTilt{0%{opacity:0;transform:translateY(-12px) rotate(-7deg);}100%{opacity:1;transform:translateY(0) rotate(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="enhance">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-floats" aria-hidden="true">
-    <div class="fl spark gold f1"></div>
-    <div class="fl gem f2"></div>
-    <div class="fl spark rose f3"></div>
-    <div class="fl star f4"></div>
-    <div class="fl spark teal f5"></div>
-    <div class="fl gem f6"></div>
-    <div class="fl star f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-
-    <div class="hero-aura" aria-hidden="true">
-      <svg viewBox="0 0 700 700">
-        <circle class="aura-ring r1" cx="350" cy="350" r="180"/>
-        <circle class="aura-ring r2" cx="350" cy="350" r="220"/>
-        <circle class="aura-ring r3" cx="350" cy="350" r="260"/>
-        <circle class="aura-ring r4" cx="350" cy="350" r="300"/>
+    <div class="hero-art hero-art--horizon" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M0 170H900"/>
+        <path class="kit-line dim" d="M0 187H900"/>
+        <path class="kit-soft mid" d="M0 170q46-30 104-18t86 18z"/>
+        <path class="kit-soft" d="M0 170q96-22 180-10t120 10z"/>
+        <path class="kit-soft mid" d="M900 170q-46-30-104-18t-86 18z"/>
+        <path class="kit-soft" d="M900 170q-96-22-180-10t-120 10z"/>
+        <g class="kit-line dim">
+          <path d="M58 170v-26"/><path d="M82 170v-16"/><path d="M842 170v-28"/><path d="M866 170v-17"/>
+        </g>
       </svg>
     </div>
-
-    <div class="hero-gem-glow" aria-hidden="true">
-      <svg viewBox="0 0 320 320">
-        <defs>
-          <radialGradient id="gemGlowGrad" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#FFD880" stop-opacity=".9"/>
-            <stop offset="50%" stop-color="#E8B84B" stop-opacity=".4"/>
-            <stop offset="100%" stop-color="#E8B84B" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle class="gem-pulse" cx="160" cy="160" r="150" fill="url(#gemGlowGrad)"/>
-        <!-- 中心小宝石轮廓 -->
-        <polygon points="160,110 200,150 160,190 120,150" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
-        <line x1="160" y1="110" x2="160" y2="190" stroke="var(--gold)" stroke-width="1.5" opacity=".7"/>
-        <line x1="120" y1="150" x2="200" y2="150" stroke="var(--gold)" stroke-width="1.5" opacity=".7"/>
-      </svg>
-    </div>
-
-    <div class="hero-sparkles" aria-hidden="true">
-      <span class="h-sparkle s1">✦</span>
-      <span class="h-sparkle s2">✦</span>
-      <span class="h-sparkle s3">✦</span>
-      <span class="h-sparkle s4">✦</span>
-      <span class="h-sparkle s5">✦</span>
-    </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="enhance">
-          <span class="letter l1">e</span><span class="letter l2">n</span><span class="letter l3">h</span><span class="letter l4">a</span><span class="letter l5">n</span><span class="letter l6">c</span><span class="letter l7">e</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 enhance">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="enhance"><span class="letter l1">e</span><span class="letter l2">n</span><span class="letter l3">h</span><span class="letter l4">a</span><span class="letter l5">n</span><span class="letter l6">c</span><span class="letter l7">e</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /ɪnˈhɑːns/ &nbsp;·&nbsp; 美 /ɪnˈhæns/</div>
-      <div class="pos-anim">v.</div>
-      <div class="spell-hint">en · hance &nbsp; 提高 · 增强 · 提升价值</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ɪnˈhɑːns/ &nbsp;·&nbsp; 美 /ɪnˈhæns/</div>
+        <div class="pos-anim">v.</div>
+      </div>
+      <div class="spell-hint">enhance &nbsp; 提升 · 增强 · 改善</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词源 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="affix">en-</span>（使）
-          + <span class="stem">hance</span>（= high，高）
-          &nbsp;→&nbsp; "使……更高" → <b>提高 · 增强 · 提升价值</b>
+          <span class="stem">en-（使）+ hance（高）</span>（使更高更好）&nbsp;→&nbsp; "画面里女士给食物摆盘加料" → <b>提升</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">名词</div><div class="w"><span class="hl">enhancement</span></div><div class="p">/ɪnˈhɑːnsmənt/</div><div class="m">增强，提高</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">enhanced</div><div class="p">/ɪnˈhɑːnst/</div><div class="m">增强了的，提高的</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">heighten</div><div class="p">/ˈhaɪtn/</div><div class="m">加高，增强（同源）</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">high</div><div class="p">/haɪ/</div><div class="m">高的（同根）</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">improve</div><div class="p">/ɪmˈpruːv/</div><div class="m">改善（近义）</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">boost</div><div class="p">/buːst/</div><div class="m">促进，提升（近义）</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">enhance</div><div class="p">/ɪnˈhɑːns/</div><div class="m">提升</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">enhancement</div><div class="p">/ɪnˈhɑːnsmənt/</div><div class="m">增强</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">enhanced</div><div class="p">/ɪnˈhɑːnst/</div><div class="m">增强的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">chance</div><div class="p">/tʃɑːns/</div><div class="m">机会</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">advance</div><div class="p">/ədˈvɑːns/</div><div class="m">前进</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">height</div><div class="p">/haɪt/</div><div class="m">高度</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">enhance</span> = 他在汤上挤了几滴柠檬汁，热气里味道一下子亮了，对面的人笑起来。</p>
-          <p class="ic-sub">en-（使）+ hance（高）→ 让它再高一层：提高、增强。</p>
+          <p class="ic-main"><span class="hl">enhance</span> = 一位女士正在给盘中的食物加调料、精心摆盘，让味道和卖相更好。</p>
+          <p class="ic-sub">使更高更好</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/enhance.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/enhance.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">enhance the value</div><div class="meaning"><b>提升</b>价值</div></div>
-        <div class="collo"><div class="pattern">enhance the effect</div><div class="meaning"><b>增强</b>效果</div></div>
-        <div class="collo"><div class="pattern">enhance one's ability</div><div class="meaning"><b>提高</b>某人的能力</div></div>
-        <div class="collo"><div class="pattern">enhance the image</div><div class="meaning"><b>提升</b>形象</div></div>
-        <div class="collo"><div class="pattern">enhance efficiency</div><div class="meaning"><b>提高</b>效率</div></div>
+        <div class="collo"><div class="pattern">enhance quality</div><div class="meaning">提升质量</div></div>
+        <div class="collo"><div class="pattern">enhance the flavor</div><div class="meaning">提升风味</div></div>
+        <div class="collo"><div class="pattern">enhance efficiency</div><div class="meaning">提高效率</div></div>
+        <div class="collo"><div class="pattern">enhance one's reputation</div><div class="meaning">提升声誉</div></div>
+        <div class="collo"><div class="pattern">greatly enhance</div><div class="meaning">大大增强</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 听力</div>
-          <p class="en">The new technology can greatly <em class="hl">enhance</em> the efficiency of data processing.</p>
-          <p class="cn">这项新技术能大幅提高数据处理的效率。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Spices can <em class="hl">enhance</em> the flavor of food.</p>
+          <p class="cn">香料能提升食物的风味。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 阅读</div>
-          <p class="en">Regular exercise can <em class="hl">enhance</em> both mental and physical health.</p>
-          <p class="cn">定期锻炼能增强身心健康。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">Reading <em class="hl">enhance</em>s your vocabulary.</p>
+          <p class="cn">阅读能增强你的词汇量。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 阅读</div>
-          <p class="en">The restaurant's beautiful setting <em class="hl">enhances</em> the dining experience.</p>
-          <p class="cn">餐厅优美的环境提升了用餐体验。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The new system <em class="hl">enhance</em>d efficiency.</p>
+          <p class="cn">新系统提高了效率。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en">Learning a second language can <em class="hl">enhance</em> career opportunities.</p>
-          <p class="cn">学习第二语言可以提升职业机会。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">Lighting can <em class="hl">enhance</em> the mood.</p>
+          <p class="cn">灯光能改善氛围。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">辨析</span>
-          <b>enhance</b>（提升价值/效果）vs <b>improve</b>（改善，从不好到好）<br>
-          <span class="wrong">enhance a bad service</span> → <span class="right">improve a bad service</span><br>
-          <span class="right">enhance a good product</span>（让好的产品更好）
+          <span class="tip">enhance 后直接接名词</span>
+          提升某物直接 enhance sth。<br>
+          <span class="wrong">enhance to the flavor</span> → <span class="right">enhance the flavor</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">词性</span>
-          <b>enhance</b>（动词）vs <b>enhancement</b>（名词）<br>
-          <span class="wrong">get an enhance</span> → <span class="right">get an enhancement</span>
+          <span class="tip">名词是 enhancement</span>
+          增强用 enhancement。<br>
+          <span class="wrong">an enhance of quality</span> → <span class="right">quality enhancement</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          <b>enhance</b> e-n-h-a-n-c-e（注意是 -hance，不是 -hence）<br>
-          <span class="wrong">enhence</span> → <span class="right">enhance</span>
+          <span class="tip">不以人作宾语</span>
+          enhance 提升事物不提升人本身。<br>
+          <span class="wrong">enhance him</span> → <span class="right">enhance his skills</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>enhance</td>
-            <td>提升价值/效果（锦上添花）</td>
-            <td class="chant">让好的更好用 enhance</td>
-          </tr>
-          <tr>
-            <td>improve</td>
-            <td>改善（从不好到好）</td>
-            <td class="chant">从差变好用 improve</td>
-          </tr>
-          <tr>
-            <td>boost</td>
-            <td>促进，提高（口语，强调数量）</td>
-            <td class="chant">拉动上涨 boost</td>
-          </tr>
-          <tr>
-            <td>promote</td>
-            <td>促进，晋升（推动）</td>
-            <td class="chant">推动进步用 promote</td>
-          </tr>
-          <tr>
-            <td>increase</td>
-            <td>增加（数量变多）</td>
-            <td class="chant">数量变多是 increase</td>
-          </tr>
-          <tr>
-            <td>strengthen</td>
-            <td>加强（变得更牢固）</td>
-            <td class="chant">变得更坚固 strengthen</td>
-          </tr>
+          <tr class="highlight"><td>enhance</td><td>提升</td><td class="chant">enhance quality</td></tr>
+          <tr><td>improve</td><td>改善</td><td class="chant">improve a lot</td></tr>
+          <tr><td>boost</td><td>促进</td><td class="chant">boost morale</td></tr>
+          <tr><td>strengthen</td><td>加强</td><td class="chant">strengthen ties</td></tr>
+          <tr><td>raise</td><td>提高</td><td class="chant">raise standards</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：提升 enhance，改善 improve，促进 boost，加强 strengthen，提高 raise。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Good lighting can greatly <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> the beauty of a room.</p>
-          <p class="fill-hint">提示：<b>enhance + the beauty</b>，提升美感</p>
+          <p class="fill-sentence">Spices can <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> the flavor of food.</p>
+          <p class="fill-hint">提示：<b>提升</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The company uses AI to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> customer experience.</p>
-          <p class="fill-hint">提示：<b>enhance experience</b>，提升体验</p>
+          <p class="fill-sentence">Reading <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhances</span>s your vocabulary.</p>
+          <p class="fill-hint">提示：<b>增强</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Adding fresh herbs can <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> the flavor of the dish.</p>
-          <p class="fill-hint">提示：<b>enhance + the flavor</b>，提升风味</p>
+          <p class="fill-sentence">The new system <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhanced</span>d efficiency.</p>
+          <p class="fill-hint">提示：<b>提高</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The new design is a clear <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhancement</span> to the old model.</p>
-          <p class="fill-hint">⚠️ 陷阱：这里要名词 <b>enhancement</b>（提升/改进）</p>
+          <p class="fill-sentence">Lighting can <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> the mood.</p>
+          <p class="fill-hint">提示：<b>改善</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Training programs help <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhance</span> employees' skills.</p>
-          <p class="fill-hint">提示：<b>enhance skills</b>，提升技能</p>
+          <p class="fill-sentence">It is a great <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">nhancement</span>.</p>
+          <p class="fill-hint">提示：<b>提升</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>enhance</b> 造一句自己的句子。刻意用上今天学的一个搭配（enhance the value / enhance the effect / enhance skills）。</p>
-        <textarea id="mySentence" placeholder="例：Adding a few colorful pillows can greatly enhance the coziness of the living room."></textarea>
+        <p class="wp-hint">用 <b>enhance</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="Spices can {{w}} the flavor of food."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -779,16 +420,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述给食物摆盘加料的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 en 使 + hance 高</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>enhance 直接接名词</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>名词 enhancement</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

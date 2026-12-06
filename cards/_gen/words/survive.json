@@ -1,0 +1,204 @@
+{
+  "word": "survive",
+  "ipaUK": "səˈvaɪv",
+  "ipaUS": "sərˈvaɪv",
+  "pos": "v.",
+  "gloss": "幸存 · 存活 · 比…活得久",
+  "skin": {
+    "name": "劫后存活",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sur-（超过）+ vive（活）",
+    "origin": "活得比…久",
+    "sense": "画面里风暴后倒下的树旁仍有小鸟存活"
+  },
+  "scene": {
+    "main": "一场风暴过后树木倒伏一片狼藉，枝头仍有小鸟停驻存活下来",
+    "sub": "活得比…久",
+    "template": "survive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "survive",
+      "p": "/səˈvaɪv/",
+      "m": "幸存"
+    },
+    {
+      "pos": "n.",
+      "w": "survival",
+      "p": "/səˈvaɪvl/",
+      "m": "生存"
+    },
+    {
+      "pos": "n.",
+      "w": "survivor",
+      "p": "/səˈvaɪvə/",
+      "m": "幸存者"
+    },
+    {
+      "pos": "v.",
+      "w": "revive",
+      "p": "/rɪˈvaɪv/",
+      "m": "复活"
+    },
+    {
+      "pos": "adj.",
+      "w": "vivid",
+      "p": "/ˈvɪvɪd/",
+      "m": "生动的"
+    },
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "survive the crash",
+      "meaning": "在车祸中幸存"
+    },
+    {
+      "pattern": "survive on",
+      "meaning": "靠…生存"
+    },
+    {
+      "pattern": "survive as",
+      "meaning": "作为…存活"
+    },
+    {
+      "pattern": "barely survive",
+      "meaning": "勉强存活"
+    },
+    {
+      "pattern": "survive longer",
+      "meaning": "活得更久"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Few plants {{w}} the drought.",
+      "cn": "很少植物能在干旱中存活。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}d the accident.",
+      "cn": "她在事故中幸存。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}}d on bread and water.",
+      "cn": "他们靠面包和水生存。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d his wife by ten years.",
+      "cn": "他比妻子多活了十年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "survive 是及物动词",
+      "text": "幸存于某事直接 survive sth。",
+      "wrong": "survive from the crash",
+      "right": "survive the crash"
+    },
+    {
+      "tip": "不用被动",
+      "text": "survive 不用被动。",
+      "wrong": "was survived by the crash",
+      "right": "survived the crash"
+    },
+    {
+      "tip": "名词是 survival",
+      "text": "生存用 survival。",
+      "wrong": "a survive skill",
+      "right": "a survival skill"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "survive",
+        "幸存",
+        "survive the crash"
+      ],
+      [
+        "live",
+        "活着",
+        "live a long life"
+      ],
+      [
+        "exist",
+        "存在",
+        "exist on"
+      ],
+      [
+        "last",
+        "持续",
+        "last long"
+      ],
+      [
+        "outlive",
+        "活得久",
+        "outlive sb"
+      ]
+    ],
+    "chant": "幸存 survive，活着 live，存在 exist，持续 last，活得久 outlive。"
+  },
+  "fills": [
+    {
+      "sentence": "Few plants ___ the drought.",
+      "answer": "survive",
+      "hint": "存活"
+    },
+    {
+      "sentence": "She ___d the accident.",
+      "answer": "survived",
+      "hint": "幸存"
+    },
+    {
+      "sentence": "They ___d on bread and water.",
+      "answer": "survived",
+      "hint": "生存"
+    },
+    {
+      "sentence": "He ___d his wife by ten years.",
+      "answer": "outlived",
+      "hint": "活得久"
+    },
+    {
+      "sentence": "It is a ___ skill.",
+      "answer": "survival",
+      "hint": "生存的"
+    }
+  ],
+  "review": [
+    "复述风暴后小鸟存活的画面",
+    "记 sur 超过 + vive 活",
+    "survive 及物",
+    "名词 survival"
+  ],
+  "writeSample": "Few plants {{w}} the drought."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "tight",
+  "ipaUK": "taɪt",
+  "ipaUS": "taɪt",
+  "pos": "adj. · adv.",
+  "gloss": "紧的 · 紧身的",
+  "skin": {
+    "name": "系得很紧",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tight（紧）",
+    "origin": "拉紧的",
+    "sense": "画面里男人把领带系得紧紧的"
+  },
+  "scene": {
+    "main": "一位男士站在镜前把领带系得紧而整齐，衣服贴身不合身",
+    "sub": "拉紧的",
+    "template": "tight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "tight",
+      "p": "/taɪt/",
+      "m": "紧的"
+    },
+    {
+      "pos": "adv.",
+      "w": "tightly",
+      "p": "/ˈtaɪtli/",
+      "m": "紧紧地"
+    },
+    {
+      "pos": "n.",
+      "w": "tightness",
+      "p": "/ˈtaɪtnəs/",
+      "m": "紧度"
+    },
+    {
+      "pos": "v.",
+      "w": "tighten",
+      "p": "/ˈtaɪtn/",
+      "m": "收紧"
+    },
+    {
+      "pos": "adj.",
+      "w": "loose",
+      "p": "/luːs/",
+      "m": "松的"
+    },
+    {
+      "pos": "adj.",
+      "w": "close",
+      "p": "/kləʊs/",
+      "m": "近的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tight fit",
+      "meaning": "很贴身"
+    },
+    {
+      "pattern": "tight clothes",
+      "meaning": "紧身衣"
+    },
+    {
+      "pattern": "hold tight",
+      "meaning": "抓紧"
+    },
+    {
+      "pattern": "tight schedule",
+      "meaning": "紧凑日程"
+    },
+    {
+      "pattern": "tight budget",
+      "meaning": "紧张预算"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These shoes are too {{w}}.",
+      "cn": "这双鞋太紧了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Hold {{w}} to the rope.",
+      "cn": "抓紧绳子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We have a {{w}} schedule.",
+      "cn": "我们日程很紧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The knot was pulled {{w}}.",
+      "cn": "绳结被拉紧了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tight 可作形容词副词",
+      "text": "紧的用 tight。",
+      "wrong": "tightly clothes",
+      "right": "tight clothes"
+    },
+    {
+      "tip": "动词是 tighten",
+      "text": "收紧用 tighten。",
+      "wrong": "tight the rope(收紧)",
+      "right": "tighten the rope"
+    },
+    {
+      "tip": "比较级 tighter",
+      "text": "紧的比较级 tighter。",
+      "wrong": "tighter(对)",
+      "right": "tighter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tight",
+        "紧的",
+        "hold tight"
+      ],
+      [
+        "loose",
+        "松的",
+        "come loose"
+      ],
+      [
+        "close",
+        "近的",
+        "close to"
+      ],
+      [
+        "firm",
+        "牢固的",
+        "firm grip"
+      ],
+      [
+        "snug",
+        "贴身的",
+        "snug fit"
+      ]
+    ],
+    "chant": "紧的 tight，松的 loose，近的 close，牢固 firm，贴身 snug。"
+  },
+  "fills": [
+    {
+      "sentence": "These shoes are too ___.",
+      "answer": "tight",
+      "hint": "紧的"
+    },
+    {
+      "sentence": "Hold ___ to the rope.",
+      "answer": "tight",
+      "hint": "紧紧"
+    },
+    {
+      "sentence": "We have a ___ schedule.",
+      "answer": "tight",
+      "hint": "紧张的"
+    },
+    {
+      "sentence": "The knot was pulled ___.",
+      "answer": "tight",
+      "hint": "紧"
+    },
+    {
+      "sentence": "Please ___ the rope.",
+      "answer": "tighten",
+      "hint": "收紧"
+    }
+  ],
+  "review": [
+    "复述男士系紧领带的画面",
+    "tight 形副同形",
+    "动词 tighten",
+    "区分 tight / loose"
+  ],
+  "writeSample": "These shoes are too {{w}}."
+}

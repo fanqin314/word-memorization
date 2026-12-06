@@ -1,0 +1,204 @@
+{
+  "word": "grandparent",
+  "ipaUK": "ˈɡrænpeərənt",
+  "ipaUS": "ˈɡrænperənt",
+  "pos": "n.",
+  "gloss": "祖父母 · 外祖父母",
+  "skin": {
+    "name": "祖孙同读",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "grand（上一代）+ parent（父母）",
+    "origin": "父母的父母",
+    "sense": "画面里老人和女孩一起看书"
+  },
+  "scene": {
+    "main": "一位白发老人和一个小女孩并肩坐着共同翻看一本书，祖孙相处温馨",
+    "sub": "父母的父母",
+    "template": "grandparent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grandparent",
+      "p": "/ˈɡrænpeərənt/",
+      "m": "祖父母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə/",
+      "m": "祖父"
+    },
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "父母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandchild",
+      "p": "/ˈɡræntʃaɪld/",
+      "m": "孙辈"
+    },
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家庭"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my grandparents",
+      "meaning": "我的祖父母"
+    },
+    {
+      "pattern": "grandparents' day",
+      "meaning": "祖父母节"
+    },
+    {
+      "pattern": "visit grandparents",
+      "meaning": "看望祖父母"
+    },
+    {
+      "pattern": "great-grandparent",
+      "meaning": "曾祖父母"
+    },
+    {
+      "pattern": "paternal grandparent",
+      "meaning": "父系祖父母"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}}s live in another city.",
+      "cn": "我的祖父母住在另一个城市。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I love my {{w}}s very much.",
+      "cn": "我非常爱我的祖父母。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We visited our {{w}}s.",
+      "cn": "我们看望了祖父母。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She resembles her {{w}}.",
+      "cn": "她长得像她的祖辈。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "泛指祖辈",
+      "text": "grandparent 泛指祖父母之一。",
+      "wrong": "grandparents(复数)",
+      "right": "grandparents"
+    },
+    {
+      "tip": "grand + parent",
+      "text": "上一代父母。",
+      "wrong": "grandfather(男)",
+      "right": "grandparent(泛指)"
+    },
+    {
+      "tip": "孙辈是 grandchild",
+      "text": "孙辈 grandchild。",
+      "wrong": "grandparent(孙辈)",
+      "right": "grandchild"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grandparent",
+        "祖父母",
+        "my grandparents"
+      ],
+      [
+        "parent",
+        "父母",
+        "my parents"
+      ],
+      [
+        "grandchild",
+        "孙辈",
+        "my grandchild"
+      ],
+      [
+        "ancestor",
+        "祖先",
+        "an ancestor"
+      ],
+      [
+        "relative",
+        "亲戚",
+        "a relative"
+      ]
+    ],
+    "chant": "祖父母 grandparent，父母 parent，孙辈 grandchild，祖先 ancestor，亲戚 relative。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___s live in another city.",
+      "answer": "grandparents",
+      "hint": "祖父母"
+    },
+    {
+      "sentence": "I love my ___s very much.",
+      "answer": "grandparents",
+      "hint": "祖父母"
+    },
+    {
+      "sentence": "We visited our ___.",
+      "answer": "grandparents",
+      "hint": "祖父母"
+    },
+    {
+      "sentence": "She resembles her ___.",
+      "answer": "grandparent",
+      "hint": "祖辈"
+    },
+    {
+      "sentence": "He is my ___.",
+      "answer": "grandfather",
+      "hint": "祖父"
+    }
+  ],
+  "review": [
+    "复述祖孙共读的画面",
+    "记 grand 上一代 + parent",
+    "泛指祖辈",
+    "孙辈 grandchild"
+  ],
+  "writeSample": "My {{w}}s live in another city."
+}

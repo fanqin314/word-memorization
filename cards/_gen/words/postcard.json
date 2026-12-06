@@ -1,0 +1,204 @@
+{
+  "word": "postcard",
+  "ipaUK": "ˈpəʊstkɑːd",
+  "ipaUS": "ˈpoʊstkɑːrd",
+  "pos": "n.",
+  "gloss": "明信片",
+  "skin": {
+    "name": "寄明信片",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "post（邮寄）+ card（卡片）",
+    "origin": "邮寄的卡片",
+    "sense": "画面里女士把明信片投进红色邮筒"
+  },
+  "scene": {
+    "main": "一位戴草帽的女士把一张明信片投进路边的红色邮筒，准备寄给远方的人",
+    "sub": "邮寄的卡片",
+    "template": "postcard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "postcard",
+      "p": "/ˈpəʊstkɑːd/",
+      "m": "明信片"
+    },
+    {
+      "pos": "n.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮政"
+    },
+    {
+      "pos": "n.",
+      "w": "card",
+      "p": "/kɑːd/",
+      "m": "卡片"
+    },
+    {
+      "pos": "v.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮寄"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "信"
+    },
+    {
+      "pos": "n.",
+      "w": "stamp",
+      "p": "/stæmp/",
+      "m": "邮票"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "send a postcard",
+      "meaning": "寄明信片"
+    },
+    {
+      "pattern": "a postcard from",
+      "meaning": "来自…的明信片"
+    },
+    {
+      "pattern": "postcard size",
+      "meaning": "明信片尺寸"
+    },
+    {
+      "pattern": "write a postcard",
+      "meaning": "写明信片"
+    },
+    {
+      "pattern": "postcard collection",
+      "meaning": "明信片收藏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sent me a {{w}} from Rome.",
+      "cn": "她从罗马给我寄了张明信片。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I wrote a {{w}} to my friend.",
+      "cn": "我给朋友写了张明信片。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} has a stamp.",
+      "cn": "明信片上有邮票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He collects {{w}}s.",
+      "cn": "他收藏明信片。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 postcard",
+      "text": "post + card 合成。",
+      "wrong": "post card",
+      "right": "postcard"
+    },
+    {
+      "tip": "复数是 postcards",
+      "text": "直接加 s。",
+      "wrong": "postcardes",
+      "right": "postcards"
+    },
+    {
+      "tip": "send 后接 to",
+      "text": "寄给某人用 send sth to sb。",
+      "wrong": "send me a postcard to her",
+      "right": "send her a postcard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "postcard",
+        "明信片",
+        "send a postcard"
+      ],
+      [
+        "letter",
+        "信",
+        "write a letter"
+      ],
+      [
+        "card",
+        "卡片",
+        "a greeting card"
+      ],
+      [
+        "email",
+        "邮件",
+        "send an email"
+      ],
+      [
+        "stamp",
+        "邮票",
+        "buy a stamp"
+      ]
+    ],
+    "chant": "明信片 postcard，信 letter，卡片 card，邮件 email，邮票 stamp。"
+  },
+  "fills": [
+    {
+      "sentence": "She sent me a ___ from Rome.",
+      "answer": "postcard",
+      "hint": "明信片"
+    },
+    {
+      "sentence": "I wrote a ___ to my friend.",
+      "answer": "postcard",
+      "hint": "明信片"
+    },
+    {
+      "sentence": "The ___ has a stamp.",
+      "answer": "postcard",
+      "hint": "明信片"
+    },
+    {
+      "sentence": "He collects ___.",
+      "answer": "postcards",
+      "hint": "明信片"
+    },
+    {
+      "sentence": "It is a greeting ___.",
+      "answer": "card",
+      "hint": "卡片"
+    }
+  ],
+  "review": [
+    "复述女士投明信片进邮筒的画面",
+    "记 post 邮寄 + card 卡片",
+    "复数 postcards",
+    "send sth to sb"
+  ],
+  "writeSample": "She sent me a {{w}} from Rome."
+}

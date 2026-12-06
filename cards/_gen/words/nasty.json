@@ -1,0 +1,204 @@
+{
+  "word": "nasty",
+  "ipaUK": "ˈnɑːsti",
+  "ipaUS": "ˈnæsti",
+  "pos": "adj.",
+  "gloss": "令人不快的 · 难闻的",
+  "skin": {
+    "name": "难闻恶心",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "nasty（脏/恶劣）",
+    "origin": "让人不快",
+    "sense": "画面里女人捂着鼻子躲开难闻气味"
+  },
+  "scene": {
+    "main": "一位女士捂着鼻子皱眉后退，躲开旁边传来的难闻气味",
+    "sub": "让人不快",
+    "template": "nasty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "nasty",
+      "p": "/ˈnɑːsti/",
+      "m": "难闻的"
+    },
+    {
+      "pos": "adv.",
+      "w": "nastily",
+      "p": "/ˈnɑːstɪli/",
+      "m": "令人不快地"
+    },
+    {
+      "pos": "n.",
+      "w": "nastiness",
+      "p": "/ˈnɑːstinəs/",
+      "m": "令人不快"
+    },
+    {
+      "pos": "adj.",
+      "w": "dirty",
+      "p": "/ˈdɜːti/",
+      "m": "脏的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unpleasant",
+      "p": "/ʌnˈpleznt/",
+      "m": "不愉快的"
+    },
+    {
+      "pos": "adj.",
+      "w": "mean",
+      "p": "/miːn/",
+      "m": "刻薄的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a nasty smell",
+      "meaning": "难闻的气味"
+    },
+    {
+      "pattern": "nasty weather",
+      "meaning": "恶劣天气"
+    },
+    {
+      "pattern": "a nasty remark",
+      "meaning": "刻薄的话"
+    },
+    {
+      "pattern": "nasty habit",
+      "meaning": "坏习惯"
+    },
+    {
+      "pattern": "turn nasty",
+      "meaning": "变恶劣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a {{w}} smell in the room.",
+      "cn": "房间里有股难闻的气味。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The weather turned {{w}}.",
+      "cn": "天气变恶劣了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He made a {{w}} remark.",
+      "cn": "他说了句刻薄的话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was a {{w}} experience.",
+      "cn": "那是段不愉快的经历。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nasty 语气强",
+      "text": "比 bad 语气强。",
+      "wrong": "very nasty smell",
+      "right": "a nasty smell"
+    },
+    {
+      "tip": "比较级 nastier",
+      "text": "y 结尾变 ier。",
+      "wrong": "nastyer",
+      "right": "nastier"
+    },
+    {
+      "tip": "可指人或物",
+      "text": "可指气味或人刻薄。",
+      "wrong": "a nasty to him",
+      "right": "nasty to him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nasty",
+        "难闻的",
+        "a nasty smell"
+      ],
+      [
+        "unpleasant",
+        "不愉快的",
+        "unpleasant experience"
+      ],
+      [
+        "dirty",
+        "脏的",
+        "dirty room"
+      ],
+      [
+        "mean",
+        "刻薄的",
+        "mean remark"
+      ],
+      [
+        "awful",
+        "糟糕的",
+        "awful weather"
+      ]
+    ],
+    "chant": "难闻 nasty，不快 unpleasant，脏 dirty，刻薄 mean，糟糕 awful。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ smell in the room.",
+      "answer": "nasty",
+      "hint": "难闻的"
+    },
+    {
+      "sentence": "The weather turned ___.",
+      "answer": "nasty",
+      "hint": "恶劣"
+    },
+    {
+      "sentence": "He made a ___ remark.",
+      "answer": "nasty",
+      "hint": "刻薄的"
+    },
+    {
+      "sentence": "It was a ___ experience.",
+      "answer": "nasty",
+      "hint": "不愉快的"
+    },
+    {
+      "sentence": "This is ___ than that.",
+      "answer": "nastier",
+      "hint": "更糟的"
+    }
+  ],
+  "review": [
+    "复述女人捂鼻躲气味的画面",
+    "nasty 语气强",
+    "比较级 nastier",
+    "可指气味或人"
+  ],
+  "writeSample": "There is a {{w}} smell in the room."
+}

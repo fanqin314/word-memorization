@@ -1,0 +1,204 @@
+{
+  "word": "dance",
+  "ipaUK": "dɑːns",
+  "ipaUS": "dæns",
+  "pos": "v. · n.",
+  "gloss": "跳舞 · 舞蹈",
+  "skin": {
+    "name": "随乐起舞",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "dance（跳舞）",
+    "origin": "随节奏动身体",
+    "sense": "画面里人们随着音乐跳舞"
+  },
+  "scene": {
+    "main": "几个人在户外随着音乐起舞，一人抬手旋转，旁人拍手伴奏，气氛欢快",
+    "sub": "随节奏动身体",
+    "template": "dance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "dance",
+      "p": "/dɑːns/",
+      "m": "跳舞"
+    },
+    {
+      "pos": "n.",
+      "w": "dance",
+      "p": "/dɑːns/",
+      "m": "舞蹈"
+    },
+    {
+      "pos": "n.",
+      "w": "dancer",
+      "p": "/ˈdɑːnsə/",
+      "m": "舞者"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "v.",
+      "w": "sing",
+      "p": "/sɪŋ/",
+      "m": "唱歌"
+    },
+    {
+      "pos": "n.",
+      "w": "party",
+      "p": "/ˈpɑːti/",
+      "m": "聚会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dance with",
+      "meaning": "与…跳舞"
+    },
+    {
+      "pattern": "dance to music",
+      "meaning": "随音乐跳舞"
+    },
+    {
+      "pattern": "a dance party",
+      "meaning": "舞会"
+    },
+    {
+      "pattern": "dance class",
+      "meaning": "舞蹈课"
+    },
+    {
+      "pattern": "dance around",
+      "meaning": "围着跳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d at the party.",
+      "cn": "他们在聚会上跳舞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She loves to {{w}}.",
+      "cn": "她喜欢跳舞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like to {{w}}?",
+      "cn": "你想跳舞吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a great {{w}}r.",
+      "cn": "他是个很棒的舞者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dance 名动同形",
+      "text": "跳舞动词；舞蹈名词。",
+      "wrong": "a dance(动词)",
+      "right": "a dance"
+    },
+    {
+      "tip": "dancer 是舞者",
+      "text": "跳舞的人 dancer。",
+      "wrong": "a dance person",
+      "right": "a dancer"
+    },
+    {
+      "tip": "dance to 后接音乐",
+      "text": "随音乐跳 dance to。",
+      "wrong": "dance with music",
+      "right": "dance to music"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dance",
+        "跳舞",
+        "dance to music"
+      ],
+      [
+        "sing",
+        "唱歌",
+        "sing a song"
+      ],
+      [
+        "jump",
+        "跳跃",
+        "jump up"
+      ],
+      [
+        "move",
+        "移动",
+        "move around"
+      ],
+      [
+        "skate",
+        "滑冰",
+        "go skating"
+      ]
+    ],
+    "chant": "跳舞 dance，唱歌 sing，跳跃 jump，移动 move，滑冰 skate。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___d at the party.",
+      "answer": "danced",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "She loves to ___.",
+      "answer": "dance",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "Would you like to ___?",
+      "answer": "dance",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "He is a great ___.",
+      "answer": "dancer",
+      "hint": "舞者"
+    },
+    {
+      "sentence": "They ___ to music.",
+      "answer": "dance",
+      "hint": "跳舞"
+    }
+  ],
+  "review": [
+    "复述人们随乐起舞的画面",
+    "dance 名动同形",
+    "dance to music",
+    "dancer 舞者"
+  ],
+  "writeSample": "They {{w}}d at the party."
+}

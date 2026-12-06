@@ -1,0 +1,204 @@
+{
+  "word": "fill",
+  "ipaUK": "fɪl",
+  "ipaUS": "fɪl",
+  "pos": "v.",
+  "gloss": "装满 · 充满",
+  "skin": {
+    "name": "倒水装满",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fill（装满）",
+    "origin": "使充满",
+    "sense": "画面里女士往杯中倒水装满"
+  },
+  "scene": {
+    "main": "一位女士手持水壶往玻璃杯中倒水，直到杯子快要装满",
+    "sub": "使充满",
+    "template": "fill",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fill",
+      "p": "/fɪl/",
+      "m": "装满"
+    },
+    {
+      "pos": "n.",
+      "w": "filler",
+      "p": "/ˈfɪlə/",
+      "m": "填充物"
+    },
+    {
+      "pos": "adj.",
+      "w": "full",
+      "p": "/fʊl/",
+      "m": "满的"
+    },
+    {
+      "pos": "n.",
+      "w": "filling",
+      "p": "/ˈfɪlɪŋ/",
+      "m": "馅料"
+    },
+    {
+      "pos": "v.",
+      "w": "fulfil",
+      "p": "/fʊlˈfɪl/",
+      "m": "实现"
+    },
+    {
+      "pos": "adj.",
+      "w": "filled",
+      "p": "/fɪld/",
+      "m": "装满的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fill with",
+      "meaning": "用…装满"
+    },
+    {
+      "pattern": "fill in",
+      "meaning": "填写"
+    },
+    {
+      "pattern": "fill up",
+      "meaning": "装满"
+    },
+    {
+      "pattern": "fill a glass",
+      "meaning": "倒满一杯"
+    },
+    {
+      "pattern": "be filled with",
+      "meaning": "充满"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the glass with water.",
+      "cn": "请把杯子装满水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed the form.",
+      "cn": "她填写了表格。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The room was {{w}}ed with people.",
+      "cn": "房间里挤满了人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the tank.",
+      "cn": "他把油箱加满了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fill with 用…装满",
+      "text": "装满水 fill with water。",
+      "wrong": "fill of water",
+      "right": "fill with water"
+    },
+    {
+      "tip": "fill in 填写",
+      "text": "填表 fill in the form。",
+      "wrong": "fill the form",
+      "right": "fill in the form"
+    },
+    {
+      "tip": "be filled with 充满",
+      "text": "充满 fill with。",
+      "wrong": "is fill with",
+      "right": "is filled with"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fill",
+        "装满",
+        "fill with"
+      ],
+      [
+        "full",
+        "满的",
+        "be full"
+      ],
+      [
+        "stuff",
+        "塞满",
+        "stuff with"
+      ],
+      [
+        "stuffing",
+        "填充物",
+        "some stuffing"
+      ],
+      [
+        "pour",
+        "倒",
+        "pour water"
+      ]
+    ],
+    "chant": "装满 fill，满的 full，塞满 stuff，填充 stuffing，倒 pour。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the glass with water.",
+      "answer": "fill",
+      "hint": "装满"
+    },
+    {
+      "sentence": "She ___ed the form.",
+      "answer": "filled",
+      "hint": "填写"
+    },
+    {
+      "sentence": "The room was ___ed with people.",
+      "answer": "filled",
+      "hint": "充满"
+    },
+    {
+      "sentence": "He ___ed the tank.",
+      "answer": "filled",
+      "hint": "加满"
+    },
+    {
+      "sentence": "The glass is ___.",
+      "answer": "full",
+      "hint": "满的"
+    }
+  ],
+  "review": [
+    "复述女士倒水装满杯子的画面",
+    "fill with / fill in",
+    "be filled with",
+    "full 是形容词"
+  ],
+  "writeSample": "Please {{w}} the glass with water."
+}

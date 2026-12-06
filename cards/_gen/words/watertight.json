@@ -1,0 +1,204 @@
+{
+  "word": "watertight",
+  "ipaUK": "ˈwɔːtətaɪt",
+  "ipaUS": "ˈwɔːtərtaɪt",
+  "pos": "adj.",
+  "gloss": "不漏水的 · 防水密封的",
+  "skin": {
+    "name": "滴水不漏",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "water（水）+ tight（紧）",
+    "origin": "水也漏不进去",
+    "sense": "画面里洗衣机泡在湖水中滴水不漏"
+  },
+  "scene": {
+    "main": "一台洗衣机立在湖水中央，机身被水包围却完全不进水，密封性极好",
+    "sub": "水也漏不进去",
+    "template": "watertight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "watertight",
+      "p": "/ˈwɔːtətaɪt/",
+      "m": "防水的"
+    },
+    {
+      "pos": "adj.",
+      "w": "waterproof",
+      "p": "/ˈwɔːtəpruːf/",
+      "m": "防水的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tight",
+      "p": "/taɪt/",
+      "m": "紧的"
+    },
+    {
+      "pos": "n.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "水"
+    },
+    {
+      "pos": "adj.",
+      "w": "airtight",
+      "p": "/ˈeətaɪt/",
+      "m": "密封的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sealed",
+      "p": "/siːld/",
+      "m": "密封的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a watertight seal",
+      "meaning": "防水密封"
+    },
+    {
+      "pattern": "watertight boots",
+      "meaning": "防水靴"
+    },
+    {
+      "pattern": "watertight case",
+      "meaning": "防水箱"
+    },
+    {
+      "pattern": "watertight argument",
+      "meaning": "严密论证"
+    },
+    {
+      "pattern": "keep it watertight",
+      "meaning": "保持密封"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The watch is {{w}}.",
+      "cn": "这块表是防水的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need a {{w}} container.",
+      "cn": "我们需要一个防水容器。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The boat has a {{w}} bottom.",
+      "cn": "这船底不漏水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His argument was {{w}}.",
+      "cn": "他的论证滴水不漏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "watertight 指不漏水",
+      "text": "防雨用 waterproof。",
+      "wrong": "watertight coat(防雨)",
+      "right": "waterproof coat"
+    },
+    {
+      "tip": "也可比喻严密",
+      "text": "严密论证 watertight argument。",
+      "wrong": "a tight argument",
+      "right": "a watertight argument"
+    },
+    {
+      "tip": "复合形容词",
+      "text": "water + tight 合成。",
+      "wrong": "water tight boot",
+      "right": "watertight boot"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "watertight",
+        "不漏水",
+        "watertight seal"
+      ],
+      [
+        "waterproof",
+        "防水",
+        "waterproof jacket"
+      ],
+      [
+        "airtight",
+        "密封",
+        "airtight container"
+      ],
+      [
+        "sealed",
+        "密封的",
+        "sealed box"
+      ],
+      [
+        "leakproof",
+        "防漏",
+        "leakproof bag"
+      ]
+    ],
+    "chant": "不漏水 watertight，防水 waterproof，密封 airtight，密封 sealed，防漏 leakproof。"
+  },
+  "fills": [
+    {
+      "sentence": "The watch is ___.",
+      "answer": "watertight",
+      "hint": "防水的"
+    },
+    {
+      "sentence": "We need a ___ container.",
+      "answer": "watertight",
+      "hint": "防水的"
+    },
+    {
+      "sentence": "The boat has a ___ bottom.",
+      "answer": "watertight",
+      "hint": "不漏水的"
+    },
+    {
+      "sentence": "His argument was ___.",
+      "answer": "watertight",
+      "hint": "严密的"
+    },
+    {
+      "sentence": "It is a ___ case.",
+      "answer": "watertight",
+      "hint": "防水的"
+    }
+  ],
+  "review": [
+    "复述洗衣机泡在水中的画面",
+    "记 water 水 + tight 紧",
+    "防水与严密两义",
+    "区分 watertight / waterproof"
+  ],
+  "writeSample": "This diving watch is completely {{w}}."
+}

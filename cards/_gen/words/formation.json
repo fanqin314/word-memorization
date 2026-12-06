@@ -1,0 +1,204 @@
+{
+  "word": "formation",
+  "ipaUK": "fɔːˈmeɪʃn",
+  "ipaUS": "fɔːrˈmeɪʃn",
+  "pos": "n.",
+  "gloss": "形成 · 组建 · 队形",
+  "skin": {
+    "name": "结晶成形",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "form（形状）+ ation（名词后缀）",
+    "origin": "形成的过程",
+    "sense": "画面里蓝色冰晶正在凝结成形"
+  },
+  "scene": {
+    "main": "一朵蓝色的冰晶在枝头凝结生长，从无到有形成清晰的晶体结构",
+    "sub": "形成的过程",
+    "template": "formation",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "formation",
+      "p": "/fɔːˈmeɪʃn/",
+      "m": "形成"
+    },
+    {
+      "pos": "v.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形成"
+    },
+    {
+      "pos": "n.",
+      "w": "format",
+      "p": "/ˈfɔːmæt/",
+      "m": "格式"
+    },
+    {
+      "pos": "v.",
+      "w": "reform",
+      "p": "/rɪˈfɔːm/",
+      "m": "改革"
+    },
+    {
+      "pos": "v.",
+      "w": "conform",
+      "p": "/kənˈfɔːm/",
+      "m": "遵守"
+    },
+    {
+      "pos": "n.",
+      "w": "transform",
+      "p": "/trænsˈfɔːm/",
+      "m": "转变"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the formation of",
+      "meaning": "…的形成"
+    },
+    {
+      "pattern": "in formation",
+      "meaning": "成队形"
+    },
+    {
+      "pattern": "rock formation",
+      "meaning": "岩层"
+    },
+    {
+      "pattern": "cloud formation",
+      "meaning": "云的形成"
+    },
+    {
+      "pattern": "formation flying",
+      "meaning": "编队飞行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of ice takes time.",
+      "cn": "冰的形成需要时间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This theory has a long {{w}}.",
+      "cn": "这个理论有很长的形成过程。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The planes flew in {{w}}.",
+      "cn": "飞机编队飞行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We studied rock {{w}}s.",
+      "cn": "我们研究了岩层结构。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 formation",
+      "text": "形成过程用 formation。",
+      "wrong": "the form of ice(形成)",
+      "right": "the formation of ice"
+    },
+    {
+      "tip": "in formation 表队形",
+      "text": "编队用 in formation。",
+      "wrong": "in a formation",
+      "right": "in formation"
+    },
+    {
+      "tip": "区分 formation / information",
+      "text": "formation 形成；information 信息。",
+      "wrong": "informations",
+      "right": "information"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "formation",
+        "形成",
+        "the formation of"
+      ],
+      [
+        "development",
+        "发展",
+        "the development of"
+      ],
+      [
+        "growth",
+        "成长",
+        "the growth of"
+      ],
+      [
+        "structure",
+        "结构",
+        "the structure of"
+      ],
+      [
+        "pattern",
+        "模式",
+        "a pattern of"
+      ]
+    ],
+    "chant": "形成 formation，发展 development，成长 growth，结构 structure，模式 pattern。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ of ice takes time.",
+      "answer": "formation",
+      "hint": "形成"
+    },
+    {
+      "sentence": "This theory has a long ___.",
+      "answer": "formation",
+      "hint": "形成过程"
+    },
+    {
+      "sentence": "The planes flew in ___.",
+      "answer": "formation",
+      "hint": "队形"
+    },
+    {
+      "sentence": "We studied rock ___.",
+      "answer": "formations",
+      "hint": "岩层"
+    },
+    {
+      "sentence": "It is a cloud ___.",
+      "answer": "formation",
+      "hint": "形成"
+    }
+  ],
+  "review": [
+    "复述蓝色冰晶凝结的画面",
+    "记 form 形状 + ation 名词",
+    "in formation 队形",
+    "区分 formation / information"
+  ],
+  "writeSample": "The {{w}} of ice takes time."
+}

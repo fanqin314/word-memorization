@@ -1,0 +1,204 @@
+{
+  "word": "knife",
+  "ipaUK": "naɪf",
+  "ipaUS": "naɪf",
+  "pos": "n.",
+  "gloss": "刀 · 餐刀",
+  "skin": {
+    "name": "切面包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "knife（刀）",
+    "origin": "切东西的工具",
+    "sense": "画面里桌上切开的面包和刀"
+  },
+  "scene": {
+    "main": "木砧板上放着切好的面包片，一把刀放在旁边，刀刃闪着光",
+    "sub": "切东西的工具",
+    "template": "knife",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "knife",
+      "p": "/naɪf/",
+      "m": "刀"
+    },
+    {
+      "pos": "n.",
+      "w": "knives",
+      "p": "/naɪvz/",
+      "m": "刀(复)"
+    },
+    {
+      "pos": "n.",
+      "w": "blade",
+      "p": "/bleɪd/",
+      "m": "刀刃"
+    },
+    {
+      "pos": "n.",
+      "w": "fork",
+      "p": "/fɔːk/",
+      "m": "叉子"
+    },
+    {
+      "pos": "n.",
+      "w": "spoon",
+      "p": "/spuːn/",
+      "m": "勺子"
+    },
+    {
+      "pos": "v.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a knife",
+      "meaning": "一把刀"
+    },
+    {
+      "pattern": "a knife and fork",
+      "meaning": "刀叉"
+    },
+    {
+      "pattern": "kitchen knife",
+      "meaning": "菜刀"
+    },
+    {
+      "pattern": "sharp knife",
+      "meaning": "锋利的刀"
+    },
+    {
+      "pattern": "knife blade",
+      "meaning": "刀刃"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the bread with a {{w}}.",
+      "cn": "他用刀切面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is very sharp.",
+      "cn": "这把刀很锋利。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please pass me the {{w}}.",
+      "cn": "请把刀递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She set the table with {{w}}s and forks.",
+      "cn": "她在桌上摆好刀叉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 knives",
+      "text": "f 结尾变 ves。",
+      "wrong": "knifes",
+      "right": "knives"
+    },
+    {
+      "tip": "k 不发音",
+      "text": "knife 的 k 不发音。",
+      "wrong": "k-nife读k",
+      "right": "读 /naɪf/"
+    },
+    {
+      "tip": "a knife 一把刀",
+      "text": "一把刀 a knife。",
+      "wrong": "an knife",
+      "right": "a knife"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "knife",
+        "刀",
+        "a knife"
+      ],
+      [
+        "blade",
+        "刀刃",
+        "a blade"
+      ],
+      [
+        "fork",
+        "叉子",
+        "a fork"
+      ],
+      [
+        "spoon",
+        "勺子",
+        "a spoon"
+      ],
+      [
+        "scissors",
+        "剪刀",
+        "a pair of scissors"
+      ]
+    ],
+    "chant": "刀 knife，刀刃 blade，叉子 fork，勺子 spoon，剪刀 scissors。"
+  },
+  "fills": [
+    {
+      "sentence": "He cut the bread with a ___.",
+      "answer": "knife",
+      "hint": "刀"
+    },
+    {
+      "sentence": "The ___ is very sharp.",
+      "answer": "knife",
+      "hint": "刀"
+    },
+    {
+      "sentence": "Please pass me the ___.",
+      "answer": "knife",
+      "hint": "刀"
+    },
+    {
+      "sentence": "She set the table with ___s and forks.",
+      "answer": "knives",
+      "hint": "刀"
+    },
+    {
+      "sentence": "It is a sharp ___.",
+      "answer": "knife",
+      "hint": "刀"
+    }
+  ],
+  "review": [
+    "复述砧板切面包的画面",
+    "复数 knives",
+    "k 不发音",
+    "a knife"
+  ],
+  "writeSample": "He cut the bread with a {{w}}."
+}

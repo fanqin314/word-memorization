@@ -1,0 +1,204 @@
+{
+  "word": "aunt",
+  "ipaUK": "ɑːnt",
+  "ipaUS": "ænt",
+  "pos": "n.",
+  "gloss": "姑妈 · 姨妈 · 婶伯母",
+  "skin": {
+    "name": "姑姨相伴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "aunt（姑姨）",
+    "origin": "父母的姐妹",
+    "sense": "画面里女士和女孩在户外亲密相处"
+  },
+  "scene": {
+    "main": "一位女士和一个小女孩坐在户外草地旁愉快地聊天相处，像姑姨带着侄女",
+    "sub": "父母的姐妹",
+    "template": "aunt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "aunt",
+      "p": "/ɑːnt/",
+      "m": "姑姨"
+    },
+    {
+      "pos": "n.",
+      "w": "uncle",
+      "p": "/ˈʌŋkl/",
+      "m": "叔叔"
+    },
+    {
+      "pos": "n.",
+      "w": "niece",
+      "p": "/niːs/",
+      "m": "侄女"
+    },
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子"
+    },
+    {
+      "pos": "n.",
+      "w": "mother",
+      "p": "/ˈmʌðə/",
+      "m": "母亲"
+    },
+    {
+      "pos": "n.",
+      "w": "cousin",
+      "p": "/ˈkʌzn/",
+      "m": "表亲"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my aunt",
+      "meaning": "我的姑姨"
+    },
+    {
+      "pattern": "auntie",
+      "meaning": "阿姨"
+    },
+    {
+      "pattern": "aunt and uncle",
+      "meaning": "姑姑和叔叔"
+    },
+    {
+      "pattern": "visit my aunt",
+      "meaning": "看望姑姨"
+    },
+    {
+      "pattern": "great-aunt",
+      "meaning": "姑婆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} lives in the countryside.",
+      "cn": "我姑妈住在乡下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I visited my {{w}} last weekend.",
+      "cn": "我上周末去看望了姨妈。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} is a teacher.",
+      "cn": "她姑姑是老师。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} Mary makes great cookies.",
+      "cn": "玛丽阿姨做的饼干很棒。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "泛指各类长辈女性",
+      "text": "姑姨婶伯母都可用 aunt。",
+      "wrong": "aunt(父母姐妹)",
+      "right": "aunt"
+    },
+    {
+      "tip": "元音前用 an（英式）",
+      "text": "英式 an aunt。",
+      "wrong": "a aunt(英式)",
+      "right": "an aunt"
+    },
+    {
+      "tip": "niece/nephew 是晚辈",
+      "text": "侄女 niece。",
+      "wrong": "aunt(侄女)",
+      "right": "niece"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "aunt",
+        "姑姨",
+        "my aunt"
+      ],
+      [
+        "uncle",
+        "叔叔",
+        "my uncle"
+      ],
+      [
+        "niece",
+        "侄女",
+        "my niece"
+      ],
+      [
+        "nephew",
+        "侄子",
+        "my nephew"
+      ],
+      [
+        "cousin",
+        "表亲",
+        "my cousin"
+      ]
+    ],
+    "chant": "姑姨 aunt，叔叔 uncle，侄女 niece，侄子 nephew，表亲 cousin。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ lives in the countryside.",
+      "answer": "aunt",
+      "hint": "姑妈"
+    },
+    {
+      "sentence": "I visited my ___ last weekend.",
+      "answer": "aunt",
+      "hint": "姨妈"
+    },
+    {
+      "sentence": "Her ___ is a teacher.",
+      "answer": "aunt",
+      "hint": "姑姑"
+    },
+    {
+      "sentence": "___ Mary makes great cookies.",
+      "answer": "Aunt",
+      "hint": "阿姨"
+    },
+    {
+      "sentence": "Her daughter is my ___.",
+      "answer": "cousin",
+      "hint": "表亲"
+    }
+  ],
+  "review": [
+    "复述女士与女孩户外相处的画面",
+    "aunt 泛指长辈女性",
+    "an aunt(英式)",
+    "区分 aunt / niece"
+  ],
+  "writeSample": "My {{w}} lives in the countryside."
+}

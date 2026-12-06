@@ -1,0 +1,204 @@
+{
+  "word": "advance",
+  "ipaUK": "ədˈvɑːns",
+  "ipaUS": "ədˈvæns",
+  "pos": "v. · n.",
+  "gloss": "前进 · 进步 · 推进",
+  "skin": {
+    "name": "向前推进",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ad-（向前）+ vance（走）",
+    "origin": "向前走一步",
+    "sense": "画面里打电话推进事情的人正在往前走"
+  },
+  "scene": {
+    "main": "一位女士笑着打电话谈事情，身旁男士朝她竖起大拇指，事情正往前推进",
+    "sub": "向前走一步",
+    "template": "advance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "advance",
+      "p": "/ədˈvɑːns/",
+      "m": "前进"
+    },
+    {
+      "pos": "n.",
+      "w": "advance",
+      "p": "/ədˈvɑːns/",
+      "m": "进步"
+    },
+    {
+      "pos": "n.",
+      "w": "advancement",
+      "p": "/ədˈvɑːnsmənt/",
+      "m": "进展"
+    },
+    {
+      "pos": "adj.",
+      "w": "advanced",
+      "p": "/ədˈvɑːnst/",
+      "m": "先进的"
+    },
+    {
+      "pos": "v.",
+      "w": "advances",
+      "p": "/ədˈvɑːnsɪz/",
+      "m": "推进(三单)"
+    },
+    {
+      "pos": "n.",
+      "w": "advantage",
+      "p": "/ədˈvɑːntɪdʒ/",
+      "m": "优势"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in advance",
+      "meaning": "提前"
+    },
+    {
+      "pattern": "advance in",
+      "meaning": "在…方面进步"
+    },
+    {
+      "pattern": "advance payment",
+      "meaning": "预付款"
+    },
+    {
+      "pattern": "great advance",
+      "meaning": "巨大进步"
+    },
+    {
+      "pattern": "advance on",
+      "meaning": "向…推进"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Science has made great {{w}} in recent years.",
+      "cn": "近年来科学取得了巨大进步。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Book your ticket in {{w}} to get a discount.",
+      "cn": "提前订票可以打折。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The army began to {{w}} at dawn.",
+      "cn": "军队在黎明时开始前进。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d quickly through the ranks.",
+      "cn": "她很快晋升了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in advance 是固定搭配",
+      "text": "提前用 in advance。",
+      "wrong": "ahead advance",
+      "right": "in advance"
+    },
+    {
+      "tip": "也可作名词",
+      "text": "作名词指进步或预付款。",
+      "wrong": "make an advance to",
+      "right": "make advances in"
+    },
+    {
+      "tip": "advanced 是形容词",
+      "text": "先进的用 advanced。",
+      "wrong": "an advance level",
+      "right": "an advanced level"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "advance",
+        "进步",
+        "make advances"
+      ],
+      [
+        "progress",
+        "进展",
+        "make progress"
+      ],
+      [
+        "promotion",
+        "晋升",
+        "get a promotion"
+      ],
+      [
+        "improvement",
+        "改善",
+        "an improvement"
+      ],
+      [
+        "advantage",
+        "优势",
+        "have an advantage"
+      ]
+    ],
+    "chant": "进步 advance，进展 progress，晋升 promotion，改善 improvement，优势 advantage。"
+  },
+  "fills": [
+    {
+      "sentence": "Book your ticket in ___ to get a discount.",
+      "answer": "advance",
+      "hint": "提前"
+    },
+    {
+      "sentence": "Science has made great ___ in recent years.",
+      "answer": "advance",
+      "hint": "进步"
+    },
+    {
+      "sentence": "The army began to ___ at dawn.",
+      "answer": "advance",
+      "hint": "前进"
+    },
+    {
+      "sentence": "She ___d quickly through the ranks.",
+      "answer": "advanced",
+      "hint": "晋升(过去式)"
+    },
+    {
+      "sentence": "We need an ___ payment.",
+      "answer": "advance",
+      "hint": "预先的"
+    }
+  ],
+  "review": [
+    "复述打电话推进事情的画面",
+    "记 ad- 向前 + vance 走",
+    "分清 advance / progress / advantage",
+    "记住 in advance"
+  ],
+  "writeSample": "Book your ticket in {{w}} to get a discount."
+}

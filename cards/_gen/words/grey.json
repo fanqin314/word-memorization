@@ -1,0 +1,204 @@
+{
+  "word": "grey",
+  "ipaUK": "ɡreɪ",
+  "ipaUS": "ɡreɪ",
+  "pos": "adj. · n.",
+  "gloss": "灰色的 · 灰色",
+  "skin": {
+    "name": "灰色沙发",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "grey（灰色）",
+    "origin": "黑白之间的颜色",
+    "sense": "画面里窗边的灰色沙发"
+  },
+  "scene": {
+    "main": "窗边放着一张灰色的布艺沙发，色调柔和中性，与浅色墙面相配",
+    "sub": "黑白之间的颜色",
+    "template": "grey",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "grey",
+      "p": "/ɡreɪ/",
+      "m": "灰色的"
+    },
+    {
+      "pos": "n.",
+      "w": "grey",
+      "p": "/ɡreɪ/",
+      "m": "灰色"
+    },
+    {
+      "pos": "adj.",
+      "w": "gray",
+      "p": "/ɡreɪ/",
+      "m": "灰色的(美)"
+    },
+    {
+      "pos": "adj.",
+      "w": "silver",
+      "p": "/ˈsɪlvə/",
+      "m": "银色的"
+    },
+    {
+      "pos": "adj.",
+      "w": "black",
+      "p": "/blæk/",
+      "m": "黑色的"
+    },
+    {
+      "pos": "adj.",
+      "w": "white",
+      "p": "/waɪt/",
+      "m": "白色的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "grey hair",
+      "meaning": "白发"
+    },
+    {
+      "pattern": "grey sky",
+      "meaning": "灰蒙蒙的天空"
+    },
+    {
+      "pattern": "turn grey",
+      "meaning": "变灰"
+    },
+    {
+      "pattern": "grey area",
+      "meaning": "灰色地带"
+    },
+    {
+      "pattern": "light grey",
+      "meaning": "浅灰"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has {{w}} hair.",
+      "cn": "他有灰白的头发。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sky turned {{w}}.",
+      "cn": "天变灰了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She wore a {{w}} coat.",
+      "cn": "她穿了件灰色外套。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} area.",
+      "cn": "这是个灰色地带。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 grey 美式 gray",
+      "text": "两种拼写都对。",
+      "wrong": "grey(英)",
+      "right": "gray(美)"
+    },
+    {
+      "tip": "grey 名形同形",
+      "text": "灰色名词；灰的形容词。",
+      "wrong": "in grey(穿灰)",
+      "right": "in grey"
+    },
+    {
+      "tip": "grey hair 指白发",
+      "text": "灰白头发 grey hair。",
+      "wrong": "white hair(全白)",
+      "right": "grey hair"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grey",
+        "灰色",
+        "grey hair"
+      ],
+      [
+        "gray",
+        "灰色(美)",
+        "gray sky"
+      ],
+      [
+        "silver",
+        "银色",
+        "silver hair"
+      ],
+      [
+        "black",
+        "黑色",
+        "black hair"
+      ],
+      [
+        "white",
+        "白色",
+        "white hair"
+      ]
+    ],
+    "chant": "灰 grey，灰 gray(美)，银 silver，黑 black，白 white。"
+  },
+  "fills": [
+    {
+      "sentence": "He has ___ hair.",
+      "answer": "grey",
+      "hint": "灰白的"
+    },
+    {
+      "sentence": "The sky turned ___.",
+      "answer": "grey",
+      "hint": "灰"
+    },
+    {
+      "sentence": "She wore a ___ coat.",
+      "answer": "grey",
+      "hint": "灰色的"
+    },
+    {
+      "sentence": "It is a ___ area.",
+      "answer": "grey",
+      "hint": "灰色的"
+    },
+    {
+      "sentence": "It is ___(美拼写)",
+      "answer": "gray",
+      "hint": "灰"
+    }
+  ],
+  "review": [
+    "复述窗边灰色沙发的画面",
+    "英 grey 美 gray",
+    "grey 名形同形",
+    "grey hair 白发"
+  ],
+  "writeSample": "My grandfather has {{w}} hair."
+}

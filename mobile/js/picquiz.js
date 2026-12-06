@@ -121,7 +121,6 @@ function picHeadHtml(list){
     : '';
   const done = picMode === 'mix' ? (picIdx + (picStep + 1) / PIC_MIX) / total : (picIdx + 1) / total;
   return '<div class="pic-meta-row">' +
-      '<span class="pm-tag">' + picModeLabel() + '</span>' +
       step +
       '<span class="pic-pos">' + (picIdx + 1) + '<i>/</i>' + total + '</span>' +
     '</div>' +
@@ -144,6 +143,12 @@ function picExample(w){
   }
   return String(w.scene || '').replace(/^[^=]*=\s*/, '').trim();
 }
+/* 主容器被浏览器滚动（点按钮时自动滚进视野）会让整页跳一下，统一拉回顶部 */
+function picPinTop(){
+  const m = document.querySelector('.main');
+  if(m && m.scrollTop) m.scrollTop = 0;
+}
+
 /* 错一次给例句，错两次再加意象描述；看词选图/英文选意不给提示 */
 function picPaintHints(){
   const box = document.getElementById('picHints');
@@ -178,12 +183,16 @@ function renderPic(){
   picIdx = Math.min(picIdx, list.length - 1);
   const q = picCur = picQuestion();
   const opts = q.opts.map((o, i) =>
-    '<button class="pic-opt ' + q.kind + '" type="button" data-pic-opt="' + i + '">' + o.html + '</button>'
+    '<button class="pic-opt ' + q.kind + '" type="button" data-pic-opt="' + i + '">' +
+      '<span class="opt-mark" aria-hidden="true">' + 'ABCD'.charAt(i) + '</span>' + o.html +
+    '</button>'
   ).join('');
   host.innerHTML = '<div class="pic-wrap">' +
-      q.body +
+      '<div class="pic-stage">' +
+        q.body +
+        '<div class="pic-hints" id="picHints"></div>' +
+      '</div>' +
       '<div class="pic-opts ' + q.kind + '">' + opts + '</div>' +
-      '<div class="pic-hints" id="picHints"></div>' +
     '</div>';
   picPaintHead(list);
   const main = document.querySelector('.main');
@@ -198,6 +207,9 @@ function picChoose(i){
   const pick = q.opts[i];
   if(!pick) return;
   picAnswered = true;
+  picPinTop();
+  requestAnimationFrame(picPinTop);
+  setTimeout(picPinTop, 80);
   const el = document.querySelector('[data-pic-opt="' + i + '"]');
   document.querySelectorAll('[data-pic-opt]').forEach(b => { b.disabled = true; });
   clearTimeout(picTimer);
@@ -276,6 +288,10 @@ function picRetrySame(){
 }
 
 /* 只在图片模式的选项上响应，卡片模式没有这些元素 */
+/* 点选项时别让浏览器把按钮滚进视野：会让整页跟着跳一下 */
+document.addEventListener('pointerdown', (e) => {
+  if(e.target.closest('[data-pic-opt]')) e.preventDefault();
+}, {passive:false});
 document.addEventListener('click', (e) => {
   const opt = e.target.closest('[data-pic-opt]');
   if(opt){

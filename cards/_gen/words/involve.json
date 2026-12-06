@@ -1,0 +1,204 @@
+{
+  "word": "involve",
+  "ipaUK": "ɪnˈvɒlv",
+  "ipaUS": "ɪnˈvɑːlv",
+  "pos": "v.",
+  "gloss": "涉及 · 包含 · 使参与",
+  "skin": {
+    "name": "卷入其中",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "in-（进入）+ volve（卷）",
+    "origin": "卷入其中",
+    "sense": "画面里女士专心搅拌一大盆面糊"
+  },
+  "scene": {
+    "main": "一位女士俯身专心搅拌盆里的面糊，双手和注意力都完全投入其中",
+    "sub": "卷入其中",
+    "template": "involve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "involve",
+      "p": "/ɪnˈvɒlv/",
+      "m": "涉及"
+    },
+    {
+      "pos": "n.",
+      "w": "involvement",
+      "p": "/ɪnˈvɒlvmənt/",
+      "m": "参与"
+    },
+    {
+      "pos": "adj.",
+      "w": "involved",
+      "p": "/ɪnˈvɒlvd/",
+      "m": "卷入的"
+    },
+    {
+      "pos": "v.",
+      "w": "evolve",
+      "p": "/ɪˈvɒlv/",
+      "m": "进化"
+    },
+    {
+      "pos": "v.",
+      "w": "revolve",
+      "p": "/rɪˈvɒlv/",
+      "m": "旋转"
+    },
+    {
+      "pos": "v.",
+      "w": "solve",
+      "p": "/sɒlv/",
+      "m": "解决"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "involve doing",
+      "meaning": "涉及做"
+    },
+    {
+      "pattern": "be involved in",
+      "meaning": "参与"
+    },
+    {
+      "pattern": "involve sb in",
+      "meaning": "使某人参与"
+    },
+    {
+      "pattern": "deeply involved",
+      "meaning": "深度参与"
+    },
+    {
+      "pattern": "involve risks",
+      "meaning": "涉及风险"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The job {{w}}s traveling a lot.",
+      "cn": "这份工作涉及经常出差。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is {{w}}d in the project.",
+      "cn": "她参与了这个项目。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The plan {{w}}s some risks.",
+      "cn": "这个计划有些风险。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}d the whole team.",
+      "cn": "我们让全队都参与了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "involve 后接动名词",
+      "text": "涉及做某事用 involve doing。",
+      "wrong": "involve to do",
+      "right": "involve doing"
+    },
+    {
+      "tip": "be involved in 参与",
+      "text": "参与某事用 be involved in。",
+      "wrong": "involved in doing",
+      "right": "involved in sth"
+    },
+    {
+      "tip": "involved 作形容词",
+      "text": "投入的用 involved。",
+      "wrong": "an involve parent",
+      "right": "an involved parent"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "involve",
+        "涉及",
+        "involve doing"
+      ],
+      [
+        "include",
+        "包括",
+        "include sth"
+      ],
+      [
+        "contain",
+        "包含",
+        "contain sth"
+      ],
+      [
+        "participate",
+        "参与",
+        "participate in"
+      ],
+      [
+        "engage",
+        "参与",
+        "engage in"
+      ]
+    ],
+    "chant": "涉及 involve，包括 include，包含 contain，参与 participate，从事 engage。"
+  },
+  "fills": [
+    {
+      "sentence": "The job ___s traveling a lot.",
+      "answer": "involves",
+      "hint": "涉及"
+    },
+    {
+      "sentence": "She is ___d in the project.",
+      "answer": "involved",
+      "hint": "参与"
+    },
+    {
+      "sentence": "The plan ___s some risks.",
+      "answer": "involves",
+      "hint": "涉及"
+    },
+    {
+      "sentence": "We ___d the whole team.",
+      "answer": "involved",
+      "hint": "使参与"
+    },
+    {
+      "sentence": "His ___ in the club is deep.",
+      "answer": "involvement",
+      "hint": "参与"
+    }
+  ],
+  "review": [
+    "复述女士专心搅拌面糊的画面",
+    "记 in 进入 + volve 卷",
+    "involve doing",
+    "be involved in"
+  ],
+  "writeSample": "The job {{w}}s traveling a lot."
+}

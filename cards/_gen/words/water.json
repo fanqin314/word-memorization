@@ -1,0 +1,204 @@
+{
+  "word": "water",
+  "ipaUK": "ˈwɔːtə",
+  "ipaUS": "ˈwɔːtər",
+  "pos": "n. · v.",
+  "gloss": "水 · 浇水",
+  "skin": {
+    "name": "捧杯喝水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "water（水）",
+    "origin": "透明液体",
+    "sense": "画面里女孩捧着一杯水喝"
+  },
+  "scene": {
+    "main": "一位女孩双手捧着玻璃杯正在喝水，杯中的水清澈透明",
+    "sub": "透明液体",
+    "template": "water",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "水"
+    },
+    {
+      "pos": "v.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "浇水"
+    },
+    {
+      "pos": "adj.",
+      "w": "watery",
+      "p": "/ˈwɔːtəri/",
+      "m": "水多的"
+    },
+    {
+      "pos": "n.",
+      "w": "waterfall",
+      "p": "/ˈwɔːtəfɔːl/",
+      "m": "瀑布"
+    },
+    {
+      "pos": "n.",
+      "w": "watermelon",
+      "p": "/ˈwɔːtəmelən/",
+      "m": "西瓜"
+    },
+    {
+      "pos": "n.",
+      "w": "liquid",
+      "p": "/ˈlɪkwɪd/",
+      "m": "液体"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a glass of water",
+      "meaning": "一杯水"
+    },
+    {
+      "pattern": "drink water",
+      "meaning": "喝水"
+    },
+    {
+      "pattern": "water the plants",
+      "meaning": "给植物浇水"
+    },
+    {
+      "pattern": "mineral water",
+      "meaning": "矿泉水"
+    },
+    {
+      "pattern": "water pollution",
+      "meaning": "水污染"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please give me a glass of {{w}}.",
+      "cn": "请给我一杯水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should save {{w}}.",
+      "cn": "我们应该节约用水。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s the flowers every day.",
+      "cn": "他每天给花浇水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is cold.",
+      "cn": "水很凉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "水不可数。",
+      "wrong": "many waters",
+      "right": "much water"
+    },
+    {
+      "tip": "作动词是浇水",
+      "text": "浇水 water the plants。",
+      "wrong": "water to the plants",
+      "right": "water the plants"
+    },
+    {
+      "tip": "watermelon 是西瓜",
+      "text": "西瓜是 watermelon。",
+      "wrong": "water melon",
+      "right": "watermelon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "water",
+        "水",
+        "a glass of water"
+      ],
+      [
+        "juice",
+        "果汁",
+        "a glass of juice"
+      ],
+      [
+        "milk",
+        "牛奶",
+        "a glass of milk"
+      ],
+      [
+        "tea",
+        "茶",
+        "a cup of tea"
+      ],
+      [
+        "liquid",
+        "液体",
+        "a liquid"
+      ]
+    ],
+    "chant": "水 water，果汁 juice，牛奶 milk，茶 tea，液体 liquid。"
+  },
+  "fills": [
+    {
+      "sentence": "Please give me a glass of ___.",
+      "answer": "water",
+      "hint": "水"
+    },
+    {
+      "sentence": "We should save ___.",
+      "answer": "water",
+      "hint": "水"
+    },
+    {
+      "sentence": "He ___s the flowers every day.",
+      "answer": "waters",
+      "hint": "浇水"
+    },
+    {
+      "sentence": "The ___ is cold.",
+      "answer": "water",
+      "hint": "水"
+    },
+    {
+      "sentence": "It is a ___melon.",
+      "answer": "water",
+      "hint": "西瓜(合成)"
+    }
+  ],
+  "review": [
+    "复述女孩捧杯喝水的画面",
+    "water 名动同形",
+    "不可数名词",
+    "a glass of water"
+  ],
+  "writeSample": "Please give me a glass of {{w}}."
+}

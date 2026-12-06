@@ -1,0 +1,204 @@
+{
+  "word": "boring",
+  "ipaUK": "ˈbɔːrɪŋ",
+  "ipaUS": "ˈbɔːrɪŋ",
+  "pos": "adj.",
+  "gloss": "无聊的 · 乏味的",
+  "skin": {
+    "name": "无聊打哈欠",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bor（钻孔）+ ing",
+    "origin": "钻得人发闷",
+    "sense": "画面里女士无聊地打哈欠"
+  },
+  "scene": {
+    "main": "一位女士坐在桌前对着一堆东西无聊地张大嘴打哈欠，神情困倦",
+    "sub": "钻得人发闷",
+    "template": "boring",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "boring",
+      "p": "/ˈbɔːrɪŋ/",
+      "m": "无聊的"
+    },
+    {
+      "pos": "v.",
+      "w": "bore",
+      "p": "/bɔː/",
+      "m": "使厌烦"
+    },
+    {
+      "pos": "adj.",
+      "w": "bored",
+      "p": "/bɔːd/",
+      "m": "感到无聊的"
+    },
+    {
+      "pos": "n.",
+      "w": "boredom",
+      "p": "/ˈbɔːdəm/",
+      "m": "无聊"
+    },
+    {
+      "pos": "adj.",
+      "w": "interesting",
+      "p": "/ˈɪntrəstɪŋ/",
+      "m": "有趣的"
+    },
+    {
+      "pos": "v.",
+      "w": "tire",
+      "p": "/ˈtaɪə/",
+      "m": "使疲倦"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a boring movie",
+      "meaning": "无聊的电影"
+    },
+    {
+      "pattern": "boring class",
+      "meaning": "无聊的课"
+    },
+    {
+      "pattern": "get bored",
+      "meaning": "感到无聊"
+    },
+    {
+      "pattern": " terribly boring",
+      "meaning": "极其无聊"
+    },
+    {
+      "pattern": "boring task",
+      "meaning": "乏味的任务"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The movie was really {{w}}.",
+      "cn": "这电影真无聊。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This class is {{w}}.",
+      "cn": "这节课很无聊。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I am {{w}}d with the game.",
+      "cn": "我对这游戏感到无聊。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He told a {{w}} story.",
+      "cn": "他讲了个乏味的故事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "boring 修饰物；bored 修饰人",
+      "text": "电影无聊 boring。",
+      "wrong": "a bored movie",
+      "right": "a boring movie"
+    },
+    {
+      "tip": "bore 是动词",
+      "text": "使厌烦用 bore。",
+      "wrong": "a bore class",
+      "right": "a boring class"
+    },
+    {
+      "tip": "boredom 是名词",
+      "text": "无聊感用 boredom。",
+      "wrong": "a bored(名词)",
+      "right": "boredom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "boring",
+        "无聊的",
+        "a boring movie"
+      ],
+      [
+        "bored",
+        "感到无聊",
+        "feel bored"
+      ],
+      [
+        "dull",
+        "沉闷的",
+        "a dull talk"
+      ],
+      [
+        "interesting",
+        "有趣的",
+        "an interesting book"
+      ],
+      [
+        "tedious",
+        "冗长乏味的",
+        "a tedious task"
+      ]
+    ],
+    "chant": "无聊 boring，感到无聊 bored，沉闷 dull，有趣 interesting，冗长 tedious。"
+  },
+  "fills": [
+    {
+      "sentence": "The movie was really ___.",
+      "answer": "boring",
+      "hint": "无聊的"
+    },
+    {
+      "sentence": "This class is ___.",
+      "answer": "boring",
+      "hint": "无聊的"
+    },
+    {
+      "sentence": "I am ___ with the game.",
+      "answer": "bored",
+      "hint": "感到无聊"
+    },
+    {
+      "sentence": "He told a ___ story.",
+      "answer": "boring",
+      "hint": "乏味的"
+    },
+    {
+      "sentence": "He felt ___.",
+      "answer": "bored",
+      "hint": "无聊的"
+    }
+  ],
+  "review": [
+    "复述女士打哈欠的画面",
+    "boring 物 / bored 人",
+    "bore 动词",
+    "名词 boredom"
+  ],
+  "writeSample": "The movie was really {{w}}."
+}

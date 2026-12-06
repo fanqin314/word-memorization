@@ -1,0 +1,204 @@
+{
+  "word": "learn",
+  "ipaUK": "lɜːn",
+  "ipaUS": "lɜːrn",
+  "pos": "v.",
+  "gloss": "学习 · 学会 · 得知",
+  "skin": {
+    "name": "学游泳",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "learn（学习）",
+    "origin": "获得知识技能",
+    "sense": "画面里大人教小孩游泳"
+  },
+  "scene": {
+    "main": "一位大人在泳池里托着小孩教他游泳，孩子正在学习划水和换气",
+    "sub": "获得知识技能",
+    "template": "learn",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "learn",
+      "p": "/lɜːn/",
+      "m": "学习"
+    },
+    {
+      "pos": "n.",
+      "w": "learning",
+      "p": "/ˈlɜːnɪŋ/",
+      "m": "学习"
+    },
+    {
+      "pos": "n.",
+      "w": "learner",
+      "p": "/ˈlɜːnə/",
+      "m": "学习者"
+    },
+    {
+      "pos": "v.",
+      "w": "learned",
+      "p": "/lɜːnd/",
+      "m": "学会(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "teach",
+      "p": "/tiːtʃ/",
+      "m": "教"
+    },
+    {
+      "pos": "n.",
+      "w": "knowledge",
+      "p": "/ˈnɒlɪdʒ/",
+      "m": "知识"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "learn from",
+      "meaning": "向…学习"
+    },
+    {
+      "pattern": "learn to do",
+      "meaning": "学会做"
+    },
+    {
+      "pattern": "learn English",
+      "meaning": "学英语"
+    },
+    {
+      "pattern": "learn by heart",
+      "meaning": "记住"
+    },
+    {
+      "pattern": "learn about",
+      "meaning": "了解"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I want to {{w}} to swim.",
+      "cn": "我想学游泳。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} a lot from books.",
+      "cn": "我们从书中学到很多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s English online.",
+      "cn": "她在网上学英语。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}t the truth.",
+      "cn": "他得知了真相。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "learn to do 学会做",
+      "text": "学游泳 learn to swim。",
+      "wrong": "learn swim",
+      "right": "learn to swim"
+    },
+    {
+      "tip": "过去式 learned / learnt",
+      "text": "两种都对。",
+      "wrong": "learned(对)",
+      "right": "learnt / learned"
+    },
+    {
+      "tip": "learner 是学习者",
+      "text": "学习的人 learner。",
+      "wrong": "a learn person",
+      "right": "a learner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "learn",
+        "学习",
+        "learn to do"
+      ],
+      [
+        "study",
+        "学习",
+        "study English"
+      ],
+      [
+        "teach",
+        "教",
+        "teach sb"
+      ],
+      [
+        "know",
+        "知道",
+        "know the fact"
+      ],
+      [
+        "practice",
+        "练习",
+        "practice doing"
+      ]
+    ],
+    "chant": "学习 learn，学习 study，教 teach，知道 know，练习 practice。"
+  },
+  "fills": [
+    {
+      "sentence": "I want to ___ to swim.",
+      "answer": "learn",
+      "hint": "学习"
+    },
+    {
+      "sentence": "We ___ a lot from books.",
+      "answer": "learn",
+      "hint": "学到"
+    },
+    {
+      "sentence": "She ___s English online.",
+      "answer": "learns",
+      "hint": "学习"
+    },
+    {
+      "sentence": "He ___t the truth.",
+      "answer": "learnt",
+      "hint": "得知"
+    },
+    {
+      "sentence": "He is a fast ___.",
+      "answer": "learner",
+      "hint": "学习者"
+    }
+  ],
+  "review": [
+    "复述大人教小孩游泳的画面",
+    "learn to do",
+    "过去式 learnt",
+    "learn vs study"
+  ],
+  "writeSample": "I want to {{w}} to swim."
+}

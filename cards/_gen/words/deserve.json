@@ -1,0 +1,204 @@
+{
+  "word": "deserve",
+  "ipaUK": "dɪˈzɜːv",
+  "ipaUS": "dɪˈzɜːrv",
+  "pos": "v.",
+  "gloss": "应得 · 值得",
+  "skin": {
+    "name": "理应获得",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "de-（加强）+ serve（服务）",
+    "origin": "值得被好好对待",
+    "sense": "画面里园丁们获赠花环被犒劳"
+  },
+  "scene": {
+    "main": "辛勤劳作的园丁们收到鲜花和花环作为奖赏，他们理应得到这份犒劳",
+    "sub": "值得被好好对待",
+    "template": "deserve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "deserve",
+      "p": "/dɪˈzɜːv/",
+      "m": "应得"
+    },
+    {
+      "pos": "adj.",
+      "w": "deserving",
+      "p": "/dɪˈzɜːvɪŋ/",
+      "m": "值得的"
+    },
+    {
+      "pos": "n.",
+      "w": "desert",
+      "p": "/dɪˈzɜːt/",
+      "m": "功过"
+    },
+    {
+      "pos": "v.",
+      "w": "serve",
+      "p": "/sɜːv/",
+      "m": "服务"
+    },
+    {
+      "pos": "n.",
+      "w": "service",
+      "p": "/ˈsɜːvɪs/",
+      "m": "服务"
+    },
+    {
+      "pos": "adj.",
+      "w": "deserved",
+      "p": "/dɪˈzɜːvd/",
+      "m": "应得的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "deserve to do",
+      "meaning": "值得做"
+    },
+    {
+      "pattern": "deserve better",
+      "meaning": "值得更好"
+    },
+    {
+      "pattern": "deserve credit",
+      "meaning": "应得荣誉"
+    },
+    {
+      "pattern": "richly deserve",
+      "meaning": "完全应得"
+    },
+    {
+      "pattern": "deserve a break",
+      "meaning": "该休息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You {{w}} a reward for your hard work.",
+      "cn": "你的努力值得一份奖励。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s to win the prize.",
+      "cn": "他理应获奖。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This case {{w}}s attention.",
+      "cn": "这个案子值得关注。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The team {{w}}d the victory.",
+      "cn": "这个队应得胜利。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "deserve 后接名词或 to do",
+      "text": "值得做某事用 deserve to do。",
+      "wrong": "deserve doing",
+      "right": "deserve to do"
+    },
+    {
+      "tip": "deserving 是形容词",
+      "text": "值得的用 deserving。",
+      "wrong": "a deserve cause",
+      "right": "a deserving cause"
+    },
+    {
+      "tip": "不用于进行时",
+      "text": "deserve 一般不用进行时。",
+      "wrong": "is deserving it",
+      "right": "deserves it"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "deserve",
+        "应得",
+        "deserve to do"
+      ],
+      [
+        "merit",
+        "值得",
+        "merit attention"
+      ],
+      [
+        "earn",
+        "挣得",
+        "earn money"
+      ],
+      [
+        "worthy",
+        "值得的",
+        "be worthy of"
+      ],
+      [
+        "qualify",
+        "合格",
+        "qualify for"
+      ]
+    ],
+    "chant": "应得 deserve，值得 merit，挣得 earn，配得上 worthy，合格 qualify。"
+  },
+  "fills": [
+    {
+      "sentence": "You ___ a reward for your hard work.",
+      "answer": "deserve",
+      "hint": "应得"
+    },
+    {
+      "sentence": "He ___s to win the prize.",
+      "answer": "deserves",
+      "hint": "理应"
+    },
+    {
+      "sentence": "This case ___s attention.",
+      "answer": "deserves",
+      "hint": "值得"
+    },
+    {
+      "sentence": "The team ___d the victory.",
+      "answer": "deserved",
+      "hint": "应得"
+    },
+    {
+      "sentence": "It is a ___ cause.",
+      "answer": "deserving",
+      "hint": "值得的"
+    }
+  ],
+  "review": [
+    "复述园丁获花环的犒劳画面",
+    "记 de 加强 + serve 服务",
+    "deserve to do",
+    "不用于进行时"
+  ],
+  "writeSample": "You {{w}} a reward for your hard work."
+}

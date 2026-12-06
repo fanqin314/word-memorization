@@ -1,0 +1,204 @@
+{
+  "word": "tea",
+  "ipaUK": "tiː",
+  "ipaUS": "tiː",
+  "pos": "n.",
+  "gloss": "茶 · 茶水",
+  "skin": {
+    "name": "倒茶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tea（茶）",
+    "origin": "泡开的茶叶水",
+    "sense": "画面里正往茶杯中倒茶"
+  },
+  "scene": {
+    "main": "一只手把茶壶里的茶水倒入白色茶杯，茶香袅袅，旁边放着茶叶罐",
+    "sub": "泡开的茶叶水",
+    "template": "tea",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tea",
+      "p": "/tiː/",
+      "m": "茶"
+    },
+    {
+      "pos": "n.",
+      "w": "teapot",
+      "p": "/ˈtiːpɒt/",
+      "m": "茶壶"
+    },
+    {
+      "pos": "n.",
+      "w": "teacup",
+      "p": "/ˈtiːkʌp/",
+      "m": "茶杯"
+    },
+    {
+      "pos": "n.",
+      "w": "coffee",
+      "p": "/ˈkɒfi/",
+      "m": "咖啡"
+    },
+    {
+      "pos": "n.",
+      "w": "tea bag",
+      "p": "/ˈtiː bæɡ/",
+      "m": "茶包"
+    },
+    {
+      "pos": "n.",
+      "w": "tea leaves",
+      "p": "/ˈtiː liːvz/",
+      "m": "茶叶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a cup of tea",
+      "meaning": "一杯茶"
+    },
+    {
+      "pattern": "drink tea",
+      "meaning": "喝茶"
+    },
+    {
+      "pattern": "tea time",
+      "meaning": "茶点时间"
+    },
+    {
+      "pattern": "green tea",
+      "meaning": "绿茶"
+    },
+    {
+      "pattern": "tea break",
+      "meaning": "茶歇"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Would you like a cup of {{w}}?",
+      "cn": "你想喝杯茶吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I drink {{w}} every morning.",
+      "cn": "我每天早上喝茶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is hot.",
+      "cn": "茶很烫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He poured the {{w}}.",
+      "cn": "他倒了茶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "茶不可数。",
+      "wrong": "a tea(一杯)",
+      "right": "a cup of tea"
+    },
+    {
+      "tip": "tea / tee 同音",
+      "text": "茶 tea；字母 T tee。",
+      "wrong": "drink tee",
+      "right": "drink tea"
+    },
+    {
+      "tip": "green tea 绿茶",
+      "text": "不加 sugar 的茶。",
+      "wrong": "green tea(对)",
+      "right": "green tea"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tea",
+        "茶",
+        "a cup of tea"
+      ],
+      [
+        "coffee",
+        "咖啡",
+        "a cup of coffee"
+      ],
+      [
+        "juice",
+        "果汁",
+        "a glass of juice"
+      ],
+      [
+        "water",
+        "水",
+        "a glass of water"
+      ],
+      [
+        "milk",
+        "牛奶",
+        "a glass of milk"
+      ]
+    ],
+    "chant": "茶 tea，咖啡 coffee，果汁 juice，水 water，牛奶 milk。"
+  },
+  "fills": [
+    {
+      "sentence": "Would you like a cup of ___.",
+      "answer": "tea",
+      "hint": "茶"
+    },
+    {
+      "sentence": "I drink ___ every morning.",
+      "answer": "tea",
+      "hint": "茶"
+    },
+    {
+      "sentence": "The ___ is hot.",
+      "answer": "tea",
+      "hint": "茶"
+    },
+    {
+      "sentence": "He poured the ___.",
+      "answer": "tea",
+      "hint": "茶"
+    },
+    {
+      "sentence": "It is a cup of ___.",
+      "answer": "coffee",
+      "hint": "咖啡"
+    }
+  ],
+  "review": [
+    "复述往茶杯倒茶的画面",
+    "tea 不可数",
+    "a cup of tea",
+    "tea / tee 同音"
+  ],
+  "writeSample": "Would you like a cup of {{w}}."
+}

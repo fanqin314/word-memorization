@@ -1,0 +1,204 @@
+{
+  "word": "drink",
+  "ipaUK": "drɪŋk",
+  "ipaUS": "drɪŋk",
+  "pos": "v. · n.",
+  "gloss": "喝 · 饮料",
+  "skin": {
+    "name": "喝水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "drink（喝）",
+    "origin": "把液体喝下去",
+    "sense": "画面里女士在吧台喝水"
+  },
+  "scene": {
+    "main": "一位女士站在吧台边端起杯子喝水，旁边放着水瓶和杯子",
+    "sub": "把液体喝下去",
+    "template": "drink",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "喝"
+    },
+    {
+      "pos": "n.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "饮料"
+    },
+    {
+      "pos": "v.",
+      "w": "drank",
+      "p": "/dræŋk/",
+      "m": "喝(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "drinking",
+      "p": "/ˈdrɪŋkɪŋ/",
+      "m": "喝"
+    },
+    {
+      "pos": "v.",
+      "w": "eat",
+      "p": "/iːt/",
+      "m": "吃"
+    },
+    {
+      "pos": "n.",
+      "w": "beverage",
+      "p": "/ˈbevərɪdʒ/",
+      "m": "饮料"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "drink water",
+      "meaning": "喝水"
+    },
+    {
+      "pattern": "a soft drink",
+      "meaning": "软饮料"
+    },
+    {
+      "pattern": "drink up",
+      "meaning": "喝光"
+    },
+    {
+      "pattern": "have a drink",
+      "meaning": "喝一杯"
+    },
+    {
+      "pattern": "drink to",
+      "meaning": "为…干杯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} more water.",
+      "cn": "请多喝水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He had a soft {{w}}.",
+      "cn": "他喝了杯软饮料。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like a {{w}}?",
+      "cn": "你想喝点什么吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}k a cup of tea.",
+      "cn": "她喝了杯茶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 drank 过去分词 drunk",
+      "text": "不规则变化。",
+      "wrong": "drinked",
+      "right": "drank/drunk"
+    },
+    {
+      "tip": "喝汤用 eat 或 drink",
+      "text": "喝汤 drink soup。",
+      "wrong": "eat soup(也行)",
+      "right": "drink soup"
+    },
+    {
+      "tip": "drink 名动同形",
+      "text": "喝动词；饮料名词。",
+      "wrong": "a drink(动词)",
+      "right": "a drink"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "drink",
+        "喝",
+        "drink water"
+      ],
+      [
+        "eat",
+        "吃",
+        "eat food"
+      ],
+      [
+        "sip",
+        "小口喝",
+        "sip tea"
+      ],
+      [
+        "beverage",
+        "饮料",
+        "a beverage"
+      ],
+      [
+        "swallow",
+        "吞咽",
+        "swallow water"
+      ]
+    ],
+    "chant": "喝 drink，吃 eat，小口喝 sip，饮料 beverage，吞咽 swallow。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ more water.",
+      "answer": "drink",
+      "hint": "喝"
+    },
+    {
+      "sentence": "He had a soft ___.",
+      "answer": "drink",
+      "hint": "饮料"
+    },
+    {
+      "sentence": "Would you like a ___?",
+      "answer": "drink",
+      "hint": "喝的"
+    },
+    {
+      "sentence": "She ___k a cup of tea.",
+      "answer": "drank",
+      "hint": "喝了"
+    },
+    {
+      "sentence": "He has ___k too much.",
+      "answer": "drunk",
+      "hint": "喝了"
+    }
+  ],
+  "review": [
+    "复述女士吧台喝水的画面",
+    "不规则 drank/drunk",
+    "drink 名动同形",
+    "drink vs eat"
+  ],
+  "writeSample": "Please {{w}} more water."
+}

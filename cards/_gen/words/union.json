@@ -1,0 +1,204 @@
+{
+  "word": "union",
+  "ipaUK": "ˈjuːniən",
+  "ipaUS": "ˈjuːniən",
+  "pos": "n.",
+  "gloss": "工会 · 联合 · 结合",
+  "skin": {
+    "name": "团结一体",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "uni（一）+ on（连接）",
+    "origin": "连成一体",
+    "sense": "画面里工人们围桌开会"
+  },
+  "scene": {
+    "main": "一群工人围在会议桌旁共同商议，大家联合起来形成一个整体",
+    "sub": "连成一体",
+    "template": "union",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "union",
+      "p": "/ˈjuːniən/",
+      "m": "工会"
+    },
+    {
+      "pos": "v.",
+      "w": "unite",
+      "p": "/juˈnaɪt/",
+      "m": "联合"
+    },
+    {
+      "pos": "adj.",
+      "w": "united",
+      "p": "/juˈnaɪtɪd/",
+      "m": "联合的"
+    },
+    {
+      "pos": "n.",
+      "w": "unity",
+      "p": "/ˈjuːnəti/",
+      "m": "团结"
+    },
+    {
+      "pos": "n.",
+      "w": "uniform",
+      "p": "/ˈjuːnɪfɔːm/",
+      "m": "制服"
+    },
+    {
+      "pos": "n.",
+      "w": "reunion",
+      "p": "/riːˈjuːniən/",
+      "m": "重聚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "trade union",
+      "meaning": "工会"
+    },
+    {
+      "pattern": "form a union",
+      "meaning": "成立工会"
+    },
+    {
+      "pattern": "union member",
+      "meaning": "工会成员"
+    },
+    {
+      "pattern": "in union",
+      "meaning": "联合"
+    },
+    {
+      "pattern": "labor union",
+      "meaning": "劳工工会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a member of the {{w}}.",
+      "cn": "他是工会成员。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} called a strike.",
+      "cn": "工会号召罢工。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They formed a {{w}}.",
+      "cn": "他们成立了一个工会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In {{w}} there is strength.",
+      "cn": "团结就是力量。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "union 是名词",
+      "text": "工会用 union。",
+      "wrong": "a unite member",
+      "right": "a union member"
+    },
+    {
+      "tip": "动词是 unite",
+      "text": "联合用 unite。",
+      "wrong": "union together",
+      "right": "unite together"
+    },
+    {
+      "tip": "区分 union / unity",
+      "text": "union 组织；unity 抽象团结。",
+      "wrong": "trade unity(工会)",
+      "right": "trade union"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "union",
+        "工会",
+        "trade union"
+      ],
+      [
+        "unity",
+        "团结",
+        "national unity"
+      ],
+      [
+        "league",
+        "联盟",
+        "a league"
+      ],
+      [
+        "association",
+        "协会",
+        "an association"
+      ],
+      [
+        "alliance",
+        "同盟",
+        "an alliance"
+      ]
+    ],
+    "chant": "工会 union，团结 unity，联盟 league，协会 association，同盟 alliance。"
+  },
+  "fills": [
+    {
+      "sentence": "He is a member of the ___.",
+      "answer": "union",
+      "hint": "工会"
+    },
+    {
+      "sentence": "The ___ called a strike.",
+      "answer": "union",
+      "hint": "工会"
+    },
+    {
+      "sentence": "They formed a ___.",
+      "answer": "union",
+      "hint": "工会"
+    },
+    {
+      "sentence": "In ___ there is strength.",
+      "answer": "union",
+      "hint": "团结"
+    },
+    {
+      "sentence": "They need to ___.",
+      "answer": "unite",
+      "hint": "联合"
+    }
+  ],
+  "review": [
+    "复述工人围桌开会的画面",
+    "记 uni 一 + on 连接",
+    "动词 unite",
+    "区分 union / unity"
+  ],
+  "writeSample": "He is a member of the {{w}}."
+}

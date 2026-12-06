@@ -1,0 +1,204 @@
+{
+  "word": "afternoon",
+  "ipaUK": "ˌɑːftəˈnuːn",
+  "ipaUS": "ˌæftərˈnuːn",
+  "pos": "n.",
+  "gloss": "下午",
+  "skin": {
+    "name": "午后时光",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "after（在…后）+ noon（中午）",
+    "origin": "中午之后",
+    "sense": "画面里午后户外咖啡座人们闲坐"
+  },
+  "scene": {
+    "main": "午后的户外咖啡座，阳光柔和，人们坐在桌旁闲聊享受悠闲时光",
+    "sub": "中午之后",
+    "template": "afternoon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "afternoon",
+      "p": "/ˌɑːftəˈnuːn/",
+      "m": "下午"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "上午"
+    },
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "傍晚"
+    },
+    {
+      "pos": "n.",
+      "w": "noon",
+      "p": "/nuːn/",
+      "m": "中午"
+    },
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "adj.",
+      "w": "afternoon tea",
+      "p": "/ˌɑːftəˈnuːn tiː/",
+      "m": "下午茶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "good afternoon",
+      "meaning": "下午好"
+    },
+    {
+      "pattern": "in the afternoon",
+      "meaning": "在下午"
+    },
+    {
+      "pattern": "afternoon tea",
+      "meaning": "下午茶"
+    },
+    {
+      "pattern": "this afternoon",
+      "meaning": "今天下午"
+    },
+    {
+      "pattern": "afternoon sun",
+      "meaning": "午后阳光"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We met in the {{w}}.",
+      "cn": "我们下午见的面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}}!",
+      "cn": "下午好！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} sun was warm.",
+      "cn": "午后的阳光很暖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She slept all {{w}}.",
+      "cn": "她睡了一下午。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "合成词 afternoon",
+      "text": "after + noon。",
+      "wrong": "after noon(分开)",
+      "right": "afternoon"
+    },
+    {
+      "tip": "in the afternoon 用 in",
+      "text": "下午用 in the afternoon。",
+      "wrong": "on the afternoon",
+      "right": "in the afternoon"
+    },
+    {
+      "tip": "具体某日下午用 on",
+      "text": "在某日下午 on the afternoon of。",
+      "wrong": "in the afternoon of May 1",
+      "right": "on the afternoon of May 1"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "afternoon",
+        "下午",
+        "in the afternoon"
+      ],
+      [
+        "morning",
+        "上午",
+        "in the morning"
+      ],
+      [
+        "evening",
+        "傍晚",
+        "in the evening"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ],
+      [
+        "noon",
+        "中午",
+        "at noon"
+      ]
+    ],
+    "chant": "下午 afternoon，上午 morning，傍晚 evening，夜晚 night，中午 noon。"
+  },
+  "fills": [
+    {
+      "sentence": "We met in the ___.",
+      "answer": "afternoon",
+      "hint": "下午"
+    },
+    {
+      "sentence": "Good ___!",
+      "answer": "afternoon",
+      "hint": "下午好"
+    },
+    {
+      "sentence": "The ___ sun was warm.",
+      "answer": "afternoon",
+      "hint": "午后的"
+    },
+    {
+      "sentence": "She slept all ___.",
+      "answer": "afternoon",
+      "hint": "下午"
+    },
+    {
+      "sentence": "It is a ___ tea.",
+      "answer": "afternoon",
+      "hint": "下午的"
+    }
+  ],
+  "review": [
+    "复述午后咖啡座的画面",
+    "记 after 后 + noon 午",
+    "in the afternoon",
+    "具体某日下午用 on"
+  ],
+  "writeSample": "We met in the {{w}} yesterday."
+}

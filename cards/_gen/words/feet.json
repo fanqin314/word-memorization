@@ -1,0 +1,204 @@
+{
+  "word": "feet",
+  "ipaUK": "fiːt",
+  "ipaUS": "fiːt",
+  "pos": "n.",
+  "gloss": "脚（foot 的复数）",
+  "skin": {
+    "name": "海边赤脚",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "foot（脚）+ s（复数）",
+    "origin": "双脚",
+    "sense": "画面里女人坐在海边石头上"
+  },
+  "scene": {
+    "main": "一位女士坐在海边的礁石上，赤着双脚垂在身前，背景是海浪",
+    "sub": "双脚",
+    "template": "feet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "feet",
+      "p": "/fiːt/",
+      "m": "脚(复)"
+    },
+    {
+      "pos": "n.",
+      "w": "foot",
+      "p": "/fʊt/",
+      "m": "脚"
+    },
+    {
+      "pos": "n.",
+      "w": "leg",
+      "p": "/leɡ/",
+      "m": "腿"
+    },
+    {
+      "pos": "n.",
+      "w": "toe",
+      "p": "/təʊ/",
+      "m": "脚趾"
+    },
+    {
+      "pos": "n.",
+      "w": "shoe",
+      "p": "/ʃuː/",
+      "m": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "sock",
+      "p": "/sɒk/",
+      "m": "袜子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on foot",
+      "meaning": "步行"
+    },
+    {
+      "pattern": "bare feet",
+      "meaning": "赤脚"
+    },
+    {
+      "pattern": "feet cold",
+      "meaning": "脚冷"
+    },
+    {
+      "pattern": "at someone's feet",
+      "meaning": "在某人脚边"
+    },
+    {
+      "pattern": "get back on one's feet",
+      "meaning": "重新站起来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} were cold after the swim.",
+      "cn": "游泳后她的脚很冷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went there on {{w}}.",
+      "cn": "我们步行去那里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wash your {{w}} before bed.",
+      "cn": "睡前洗脚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The dog lay at his {{w}}.",
+      "cn": "狗躺在他的脚边。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "foot 复数是 feet",
+      "text": "不规则复数。",
+      "wrong": "foots",
+      "right": "feet"
+    },
+    {
+      "tip": "on foot 步行",
+      "text": "步行用 on foot。",
+      "wrong": "on feet",
+      "right": "on foot"
+    },
+    {
+      "tip": "作主语用复数动词",
+      "text": "双脚 are。",
+      "wrong": "My feet is cold.",
+      "right": "My feet are cold."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "feet",
+        "脚(复)",
+        "bare feet"
+      ],
+      [
+        "foot",
+        "脚",
+        "on foot"
+      ],
+      [
+        "leg",
+        "腿",
+        "a leg"
+      ],
+      [
+        "toe",
+        "脚趾",
+        "a toe"
+      ],
+      [
+        "shoe",
+        "鞋",
+        "a shoe"
+      ]
+    ],
+    "chant": "脚 feet，脚 foot，腿 leg，脚趾 toe，鞋 shoe。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ were cold after the swim.",
+      "answer": "feet",
+      "hint": "脚"
+    },
+    {
+      "sentence": "We went there on ___.",
+      "answer": "foot",
+      "hint": "步行"
+    },
+    {
+      "sentence": "Wash your ___ before bed.",
+      "answer": "feet",
+      "hint": "脚"
+    },
+    {
+      "sentence": "The dog lay at his ___.",
+      "answer": "feet",
+      "hint": "脚边"
+    },
+    {
+      "sentence": "My ___ are cold.",
+      "answer": "feet",
+      "hint": "脚"
+    }
+  ],
+  "review": [
+    "复述海边石头上女人赤脚的画面",
+    "foot 复数 feet",
+    "on foot 步行",
+    "复数动词 are"
+  ],
+  "writeSample": "Her {{w}} were cold after the swim."
+}

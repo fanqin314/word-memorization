@@ -1,0 +1,204 @@
+{
+  "word": "kind",
+  "ipaUK": "kaɪnd",
+  "ipaUS": "kaɪnd",
+  "pos": "adj. · n.",
+  "gloss": "善良的 · 种类",
+  "skin": {
+    "name": "伸手相助",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "kind（种类/善良）",
+    "origin": "心地好",
+    "sense": "画面里男人俯身扶起摔倒的小孩"
+  },
+  "scene": {
+    "main": "一位男士俯身扶起跌倒的小孩，另一人在旁协助，动作温柔体贴",
+    "sub": "心地好",
+    "template": "kind",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "kind",
+      "p": "/kaɪnd/",
+      "m": "善良的"
+    },
+    {
+      "pos": "n.",
+      "w": "kindness",
+      "p": "/ˈkaɪndnəs/",
+      "m": "善良"
+    },
+    {
+      "pos": "adv.",
+      "w": "kindly",
+      "p": "/ˈkaɪndli/",
+      "m": "亲切地"
+    },
+    {
+      "pos": "n.",
+      "w": "kind",
+      "p": "/kaɪnd/",
+      "m": "种类"
+    },
+    {
+      "pos": "adj.",
+      "w": "unkind",
+      "p": "/ʌnˈkaɪnd/",
+      "m": "不友善的"
+    },
+    {
+      "pos": "n.",
+      "w": "mankind",
+      "p": "/mænˈkaɪnd/",
+      "m": "人类"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be kind to",
+      "meaning": "对…友善"
+    },
+    {
+      "pattern": "kind of",
+      "meaning": "有点儿"
+    },
+    {
+      "pattern": "a kind of",
+      "meaning": "一种"
+    },
+    {
+      "pattern": "kind-hearted",
+      "meaning": "好心的"
+    },
+    {
+      "pattern": "show kindness",
+      "meaning": "表现善意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please be {{w}} to animals.",
+      "cn": "请善待动物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is a very {{w}} person.",
+      "cn": "她是个很善良的人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That was {{w}} of you.",
+      "cn": "你真善良。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a new {{w}} of problem.",
+      "cn": "这是一种新问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be kind to 对…友善",
+      "text": "对某人好用 be kind to。",
+      "wrong": "kind with people",
+      "right": "kind to people"
+    },
+    {
+      "tip": "kind of 表\"有点\"",
+      "text": "有点儿用 kind of。",
+      "wrong": "kind of tired",
+      "right": "kind of tired"
+    },
+    {
+      "tip": "形容词与名词同形",
+      "text": "kind 善良的；kind 种类。",
+      "wrong": "a kind person(种类)",
+      "right": "a kind person(善良)"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kind",
+        "善良的",
+        "be kind to"
+      ],
+      [
+        "nice",
+        "友好的",
+        "be nice to"
+      ],
+      [
+        "friendly",
+        "友善的",
+        "be friendly"
+      ],
+      [
+        "generous",
+        "慷慨的",
+        "be generous"
+      ],
+      [
+        "gentle",
+        "温柔的",
+        "be gentle"
+      ]
+    ],
+    "chant": "善良 kind，友好 nice，友善 friendly，慷慨 generous，温柔 gentle。"
+  },
+  "fills": [
+    {
+      "sentence": "Please be ___ to animals.",
+      "answer": "kind",
+      "hint": "友善"
+    },
+    {
+      "sentence": "She is a very ___ person.",
+      "answer": "kind",
+      "hint": "善良的"
+    },
+    {
+      "sentence": "That was ___ of you.",
+      "answer": "kind",
+      "hint": "善良"
+    },
+    {
+      "sentence": "It is a new ___ of problem.",
+      "answer": "kind",
+      "hint": "种类"
+    },
+    {
+      "sentence": "He showed great ___.",
+      "answer": "kindness",
+      "hint": "善意"
+    }
+  ],
+  "review": [
+    "复述男人扶起小孩的画面",
+    "kind 善意/种类同形",
+    "be kind to",
+    "kind of 有点儿"
+  ],
+  "writeSample": "Please be {{w}} to animals."
+}

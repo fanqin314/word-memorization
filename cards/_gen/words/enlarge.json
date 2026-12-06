@@ -1,0 +1,204 @@
+{
+  "word": "enlarge",
+  "ipaUK": "ɪnˈlɑːdʒ",
+  "ipaUS": "ɪnˈlɑːrdʒ",
+  "pos": "v.",
+  "gloss": "扩大 · 放大",
+  "skin": {
+    "name": "放大来看",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "en-（使）+ large（大）",
+    "origin": "使变大",
+    "sense": "画面里女士拿放大镜看照片"
+  },
+  "scene": {
+    "main": "一位女士拿着放大镜凑近看一张照片，把细小的部分放大观察",
+    "sub": "使变大",
+    "template": "enlarge",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "enlarge",
+      "p": "/ɪnˈlɑːdʒ/",
+      "m": "放大"
+    },
+    {
+      "pos": "n.",
+      "w": "enlargement",
+      "p": "/ɪnˈlɑːdʒmənt/",
+      "m": "放大"
+    },
+    {
+      "pos": "adj.",
+      "w": "large",
+      "p": "/lɑːdʒ/",
+      "m": "大的"
+    },
+    {
+      "pos": "adv.",
+      "w": "largely",
+      "p": "/ˈlɑːdʒli/",
+      "m": "主要地"
+    },
+    {
+      "pos": "v.",
+      "w": "expand",
+      "p": "/ɪkˈspænd/",
+      "m": "扩张"
+    },
+    {
+      "pos": "v.",
+      "w": "magnify",
+      "p": "/ˈmæɡnɪfaɪ/",
+      "m": "放大"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enlarge a photo",
+      "meaning": "放大照片"
+    },
+    {
+      "pattern": "enlarge on",
+      "meaning": "详述"
+    },
+    {
+      "pattern": "enlarge the area",
+      "meaning": "扩大面积"
+    },
+    {
+      "pattern": "enlarge a hole",
+      "meaning": "扩大洞"
+    },
+    {
+      "pattern": "greatly enlarged",
+      "meaning": "大大扩展"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} this photo for me?",
+      "cn": "你能帮我放大这张照片吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The company plans to {{w}} its business.",
+      "cn": "公司计划扩大业务。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We need to {{w}} the room.",
+      "cn": "我们需要扩大房间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d on his idea.",
+      "cn": "他详述了自己的想法。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "enlarge 是动词",
+      "text": "放大照片用 enlarge a photo。",
+      "wrong": "make a enlarge",
+      "right": "enlarge"
+    },
+    {
+      "tip": "enlarge on 表详述",
+      "text": "详述用 enlarge on。",
+      "wrong": "enlarge about it",
+      "right": "enlarge on it"
+    },
+    {
+      "tip": "名词是 enlargement",
+      "text": "放大用 enlargement。",
+      "wrong": "an enlarge of photo",
+      "right": "photo enlargement"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enlarge",
+        "放大",
+        "enlarge a photo"
+      ],
+      [
+        "expand",
+        "扩张",
+        "expand business"
+      ],
+      [
+        "magnify",
+        "放大",
+        "magnify with a lens"
+      ],
+      [
+        "extend",
+        "延伸",
+        "extend a deadline"
+      ],
+      [
+        "widen",
+        "加宽",
+        "widen a road"
+      ]
+    ],
+    "chant": "放大 enlarge，扩张 expand，放大 magnify，延伸 extend，加宽 widen。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ this photo for me?",
+      "answer": "enlarge",
+      "hint": "放大"
+    },
+    {
+      "sentence": "The company plans to ___ its business.",
+      "answer": "enlarge",
+      "hint": "扩大"
+    },
+    {
+      "sentence": "We need to ___ the room.",
+      "answer": "enlarge",
+      "hint": "扩大"
+    },
+    {
+      "sentence": "He ___d on his idea.",
+      "answer": "enlarged",
+      "hint": "详述"
+    },
+    {
+      "sentence": "This is a photo ___.",
+      "answer": "enlargement",
+      "hint": "放大"
+    }
+  ],
+  "review": [
+    "复述用放大镜看照片的画面",
+    "记 en 使 + large 大",
+    "enlarge on 详述",
+    "名词 enlargement"
+  ],
+  "writeSample": "Can you {{w}} this photo for me?"
+}

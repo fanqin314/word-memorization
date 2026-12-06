@@ -1,0 +1,204 @@
+{
+  "word": "establish",
+  "ipaUK": "ɪˈstæblɪʃ",
+  "ipaUS": "ɪˈstæblɪʃ",
+  "pos": "v.",
+  "gloss": "建立 · 创立 · 确立",
+  "skin": {
+    "name": "稳固建立",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "e-（出）+ stabl（稳固）+ ish",
+    "origin": "使稳固建立",
+    "sense": "画面里一家人走进新开的公司门店"
+  },
+  "scene": {
+    "main": "一家人推开新店的玻璃门走进刚开业的店铺，一个新的事业就此稳固建立",
+    "sub": "使稳固建立",
+    "template": "establish",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "establish",
+      "p": "/ɪˈstæblɪʃ/",
+      "m": "建立"
+    },
+    {
+      "pos": "n.",
+      "w": "establishment",
+      "p": "/ɪˈstæblɪʃmənt/",
+      "m": "机构"
+    },
+    {
+      "pos": "adj.",
+      "w": "established",
+      "p": "/ɪˈstæblɪʃt/",
+      "m": "已确立的"
+    },
+    {
+      "pos": "adj.",
+      "w": "stable",
+      "p": "/ˈsteɪbl/",
+      "m": "稳定的"
+    },
+    {
+      "pos": "v.",
+      "w": "stabilize",
+      "p": "/ˈsteɪbəlaɪz/",
+      "m": "稳定"
+    },
+    {
+      "pos": "n.",
+      "w": "stability",
+      "p": "/stəˈbɪləti/",
+      "m": "稳定性"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "establish a company",
+      "meaning": "创办公司"
+    },
+    {
+      "pattern": "establish a rule",
+      "meaning": "确立规则"
+    },
+    {
+      "pattern": "establish relations",
+      "meaning": "建立关系"
+    },
+    {
+      "pattern": "well established",
+      "meaning": "根基稳固"
+    },
+    {
+      "pattern": "establish a fact",
+      "meaning": "确定事实"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company was {{w}}ed in 1990.",
+      "cn": "这家公司成立于1990年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need to {{w}} clear rules.",
+      "cn": "我们需要确立明确的规则。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}}ed a new branch.",
+      "cn": "他们建立了新分部。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The fact was {{w}}ed.",
+      "cn": "事实得到确认。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "establish 是及物动词",
+      "text": "建立公司直接 establish a company。",
+      "wrong": "establishment a company",
+      "right": "establish a company"
+    },
+    {
+      "tip": "名词是 establishment",
+      "text": "机构用 establishment。",
+      "wrong": "an establish",
+      "right": "an establishment"
+    },
+    {
+      "tip": "established 作形容词",
+      "text": "老牌的用 well established。",
+      "wrong": "a well establish firm",
+      "right": "a well established firm"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "establish",
+        "建立",
+        "establish a company"
+      ],
+      [
+        "found",
+        "创立",
+        "found a school"
+      ],
+      [
+        "set up",
+        "设立",
+        "set up a business"
+      ],
+      [
+        "build",
+        "建造",
+        "build a house"
+      ],
+      [
+        "create",
+        "创造",
+        "create jobs"
+      ]
+    ],
+    "chant": "建立 establish，创立 found，设立 set up，建造 build，创造 create。"
+  },
+  "fills": [
+    {
+      "sentence": "The company was ___ed in 1990.",
+      "answer": "established",
+      "hint": "成立"
+    },
+    {
+      "sentence": "We need to ___ clear rules.",
+      "answer": "establish",
+      "hint": "确立"
+    },
+    {
+      "sentence": "They ___ed a new branch.",
+      "answer": "established",
+      "hint": "建立"
+    },
+    {
+      "sentence": "The fact was ___ed.",
+      "answer": "established",
+      "hint": "确认"
+    },
+    {
+      "sentence": "It is a well ___ed firm.",
+      "answer": "established",
+      "hint": "老牌的"
+    }
+  ],
+  "review": [
+    "复述一家人推开新店门的画面",
+    "记 e 出 + stabl 稳固",
+    "名词 establishment",
+    "区分 establish / found"
+  ],
+  "writeSample": "The company was {{w}}ed in 1990."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "cut",
+  "ipaUK": "kʌt",
+  "ipaUS": "kʌt",
+  "pos": "v. · n.",
+  "gloss": "切 · 剪 · 割",
+  "skin": {
+    "name": "刀切",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cut（切）",
+    "origin": "用刀分开",
+    "sense": "画面里手在砧板上切番茄"
+  },
+  "scene": {
+    "main": "一只手握刀在砧板上把一个红色番茄切成片，案板旁已切好几片",
+    "sub": "用刀分开",
+    "template": "cut",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切"
+    },
+    {
+      "pos": "n.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切口"
+    },
+    {
+      "pos": "n.",
+      "w": "cutter",
+      "p": "/ˈkʌtə/",
+      "m": "切割器"
+    },
+    {
+      "pos": "v.",
+      "w": "cutting",
+      "p": "/ˈkʌtɪŋ/",
+      "m": "切(现在分词)"
+    },
+    {
+      "pos": "adj.",
+      "w": "short",
+      "p": "/ʃɔːt/",
+      "m": "短的"
+    },
+    {
+      "pos": "n.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "薄片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cut into",
+      "meaning": "切成"
+    },
+    {
+      "pattern": "cut down",
+      "meaning": "砍倒"
+    },
+    {
+      "pattern": "cut off",
+      "meaning": "切断"
+    },
+    {
+      "pattern": "cut out",
+      "meaning": "剪下"
+    },
+    {
+      "pattern": "cut a slice",
+      "meaning": "切一片"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the tomatoes into slices.",
+      "cn": "请把番茄切成片。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}} the paper with scissors.",
+      "cn": "她用剪刀剪纸。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He got a {{w}} on his finger.",
+      "cn": "他手指上划了个口子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The price was {{w}} in half.",
+      "cn": "价格减半了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式仍是 cut",
+      "text": "cut 三态同形。",
+      "wrong": "cutted",
+      "right": "cut"
+    },
+    {
+      "tip": "双写规则",
+      "text": "现在分词要双写 t：cutting。",
+      "wrong": "cuting",
+      "right": "cutting"
+    },
+    {
+      "tip": "cut down 是砍倒/减少",
+      "text": "砍树用 cut down。",
+      "wrong": "cut off the tree",
+      "right": "cut down the tree"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cut",
+        "切",
+        "cut into"
+      ],
+      [
+        "slice",
+        "切片",
+        "slice the bread"
+      ],
+      [
+        "chop",
+        "剁碎",
+        "chop vegetables"
+      ],
+      [
+        "trim",
+        "修剪",
+        "trim the hedge"
+      ],
+      [
+        "slash",
+        "猛砍",
+        "slash with a knife"
+      ]
+    ],
+    "chant": "切 cut，切片 slice，剁碎 chop，修剪 trim，猛砍 slash。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the tomatoes into slices.",
+      "answer": "cut",
+      "hint": "切"
+    },
+    {
+      "sentence": "She ___ the paper with scissors.",
+      "answer": "cut",
+      "hint": "剪"
+    },
+    {
+      "sentence": "He got a ___ on his finger.",
+      "answer": "cut",
+      "hint": "口子"
+    },
+    {
+      "sentence": "The price was ___ in half.",
+      "answer": "cut",
+      "hint": "削减"
+    },
+    {
+      "sentence": "He is ___ting the bread.",
+      "answer": "cut",
+      "hint": "切"
+    }
+  ],
+  "review": [
+    "复述砧板上切番茄的画面",
+    "cut 三态同形",
+    "现在分词 cutting",
+    "区分 cut / slice / chop"
+  ],
+  "writeSample": "Please {{w}} the tomatoes into slices."
+}

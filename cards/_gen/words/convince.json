@@ -1,0 +1,204 @@
+{
+  "word": "convince",
+  "ipaUK": "kənˈvɪns",
+  "ipaUS": "kənˈvɪns",
+  "pos": "v.",
+  "gloss": "使确信 · 说服",
+  "skin": {
+    "name": "彻底说服",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "con-（完全）+ vince（征服）",
+    "origin": "彻底说服",
+    "sense": "画面里男人展示成果让女士信服"
+  },
+  "scene": {
+    "main": "一名男子向女士展示手中的成果，女士认真倾听，逐渐被说服",
+    "sub": "彻底征服疑虑",
+    "template": "convince",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "convince",
+      "p": "/kənˈvɪns/",
+      "m": "说服"
+    },
+    {
+      "pos": "adj.",
+      "w": "convinced",
+      "p": "/kənˈvɪnst/",
+      "m": "确信的"
+    },
+    {
+      "pos": "adj.",
+      "w": "convincing",
+      "p": "/kənˈvɪnsɪŋ/",
+      "m": "令人信服的"
+    },
+    {
+      "pos": "n.",
+      "w": "conviction",
+      "p": "/kənˈvɪkʃn/",
+      "m": "信念"
+    },
+    {
+      "pos": "v.",
+      "w": "invince",
+      "p": "/ɪnˈvɪns/",
+      "m": "征服"
+    },
+    {
+      "pos": "adj.",
+      "w": "invincible",
+      "p": "/ɪnˈvɪnsəbl/",
+      "m": "不可战胜的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "convince sb of",
+      "meaning": "使某人相信"
+    },
+    {
+      "pattern": "convince sb to do",
+      "meaning": "说服某人做"
+    },
+    {
+      "pattern": "be convinced that",
+      "meaning": "确信"
+    },
+    {
+      "pattern": "a convincing argument",
+      "meaning": "有说服力的论点"
+    },
+    {
+      "pattern": "convince oneself",
+      "meaning": "使自己在确信"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I tried to {{w}} him of the truth.",
+      "cn": "我试图使他相信真相。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her explanation was {{w}}ing.",
+      "cn": "她的解释令人信服。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d me to buy the car.",
+      "cn": "他说服我买了那辆车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}}d that it works.",
+      "cn": "我确信它有效。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "convince sb of sth",
+      "text": "使某人相信某事。",
+      "wrong": "convince sb sth",
+      "right": "convince sb of sth"
+    },
+    {
+      "tip": "convince sb to do",
+      "text": "说服某人做。",
+      "wrong": "convince sb doing",
+      "right": "convince sb to do"
+    },
+    {
+      "tip": "形容词区分",
+      "text": "convinced 人确信；convincing 事令人信服。",
+      "wrong": "a convinced speech",
+      "right": "a convincing speech"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "convince",
+        "说服",
+        "convince sb of"
+      ],
+      [
+        "persuade",
+        "劝说",
+        "persuade sb to do"
+      ],
+      [
+        "assure",
+        "使确信",
+        "assure sb that"
+      ],
+      [
+        "prove",
+        "证明",
+        "prove that"
+      ],
+      [
+        "believe",
+        "相信",
+        "believe in"
+      ]
+    ],
+    "chant": "说服 convince，劝说 persuade，使确信 assure，证明 prove，相信 believe。"
+  },
+  "fills": [
+    {
+      "sentence": "I tried to ___ him of the truth.",
+      "answer": "convince",
+      "hint": "说服"
+    },
+    {
+      "sentence": "Her explanation was ___.",
+      "answer": "convincing",
+      "hint": "令人信服的"
+    },
+    {
+      "sentence": "He ___d me to buy the car.",
+      "answer": "convinced",
+      "hint": "说服"
+    },
+    {
+      "sentence": "I am ___d that it works.",
+      "answer": "convinced",
+      "hint": "确信的"
+    },
+    {
+      "sentence": "We need a ___ argument.",
+      "answer": "convincing",
+      "hint": "有说服力的"
+    }
+  ],
+  "review": [
+    "复述男人展示成果说服女士的画面",
+    "记 con 完全 + vince 征服",
+    "convince sb of / to do",
+    "convinced vs convincing"
+  ],
+  "writeSample": "I tried to {{w}} him of the truth."
+}

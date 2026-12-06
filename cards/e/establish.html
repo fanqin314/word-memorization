@@ -3,684 +3,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>establish · 建立 · 确立 · 证实</title>
+<title>establish · 建立 · 创立 · 确立</title>
 
 <link rel="stylesheet" href="../../card-base.css">
 
 <style>
 /* ==========================================================================
-   establish 专属样式：红章公文版
-   米黄公文纸 + 正红公章 + 墨黑衬线；浅色卡。
+   establish —— 由 _gen/build.js 生成（theme: skin:稳固建立）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
    ========================================================================== */
 
-:root{
-  --paper:#F3ECDC;
-  --paper-2:#E8DFC9;
-  --red:#A8322A;
-  --red-2:#C0453B;
-  --red-soft:#F1DFD8;
-  --cream:#FFFDF7;
-  --cb-accent:#A8322A;
-  --cb-accent-soft:#EFE2D0;
-  --cb-2:#5C6B5E;
-  --cb-2-soft:#E3E7DF;
-  --cb-3:#8A7558;
-  --cb-3-soft:#EAE2D2;
-  --ink:#211E1A;
-  --deep:#211E1A;
-  --cb-deep:#211E1A;
-  --shadow-hard:6px 6px 0 rgba(168,50,42,.16);
-  --shadow-hard-sm:4px 4px 0 rgba(33,30,26,.16);
-  --radius-lg:6px;
-  --radius-md:4px;
-}
-
-body{
-  background:#241F1B;
-  padding:44px 16px 90px;
-}
-
-/* 极淡纸纤维纹理 */
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background-image:
-    radial-gradient(circle at 20% 30%, rgba(239,231,212,.08) 0 1px, transparent 1.6px),
-    radial-gradient(circle at 70% 60%, rgba(239,231,212,.06) 0 1px, transparent 1.6px),
-    repeating-linear-gradient(90deg, rgba(239,231,212,.03) 0 1px, transparent 1px 5px);
-  background-size:37px 37px, 53px 53px, auto;
-}
-
-.page{
-  background-color:var(--paper);
-  background-image:
-    radial-gradient(circle at 12% 22%, rgba(138,117,88,.05) 0 1px, transparent 1.4px),
-    radial-gradient(circle at 68% 74%, rgba(138,117,88,.04) 0 1px, transparent 1.4px);
-  background-size:29px 31px, 43px 47px;
-  box-shadow:
-    0 0 0 3px var(--ink),
-    12px 12px 0 var(--red),
-    -4px 4px 0 var(--cb-2),
-    0 20px 60px rgba(0,0,0,.8);
-}
-
-/* 页边红色装订线 */
-.page::before{
-  content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;z-index:4;
-  background:repeating-linear-gradient(180deg,
-    rgba(168,50,42,.55) 0 11px,
-    transparent 11px 22px);
-  pointer-events:none;
-}
-.page::after{
-  content:"";position:absolute;left:9px;top:26px;width:12px;height:12px;z-index:4;
-  border-radius:50%;border:1.5px solid rgba(168,50,42,.5);
-  background:rgba(255,253,247,.7);
-  pointer-events:none;
-}
-
-/* ---------- hero：米黄公文纸 ---------- */
 .hero{
-  position:relative;
-  padding:58px 48px 50px 64px;
-  background:
-    linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,0) 46%),
-    #EFE7D4;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  overflow:hidden;
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero::before{
-  content:"";position:absolute;left:0;top:0;bottom:0;width:10px;
-  background:var(--red);
-  z-index:1;
-}
-.hero::after{
-  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
-  background-image:
-    repeating-linear-gradient(0deg, rgba(138,117,88,.055) 0 1px, transparent 1px 9px),
-    radial-gradient(circle at 30% 40%, rgba(138,117,88,.05) 0 1px, transparent 1.4px);
-  background-size:auto, 41px 43px;
-  opacity:.7;
-}
-.hero-grid{
+.hero-inner{
   position:relative;z-index:2;
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 196px;
-  align-items:center;
-  gap:18px;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-.hero-main{min-width:0;}
-
-.hero-kicker{
-  display:inline-block;
-  padding-bottom:6px;
-  border-bottom:1.5px solid rgba(168,50,42,.5);
-  font-family:"Courier New",Consolas,monospace;
-  font-size:10.5px;font-weight:700;letter-spacing:.3em;
-  text-transform:uppercase;
-  color:var(--red);
-  opacity:0;animation:fadeUp .7s ease-out .05s forwards;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-
 .word-anim{
   display:inline-block;
-  margin-top:14px;
-  padding-bottom:5px;
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(46px,9vw,94px);
-  font-weight:700;
-  line-height:1.08;
-  letter-spacing:.015em;
-  color:var(--ink)!important;
-  filter:none!important;
-  border-bottom:3px solid rgba(168,50,42,.32);
-  max-width:100%;
-  overflow-wrap:anywhere;
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
-  display:inline-block;
-  color:var(--ink)!important;
-  opacity:0;
-  transform:scale(1.6);
-  animation:esStamp .38s cubic-bezier(.2,.85,.3,1.05) forwards;
-  transition:transform .25s ease,color .25s ease;
+  display:inline-block;opacity:0;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-.word-anim .l1{animation-delay:.10s;}
-.word-anim .l2{animation-delay:.18s;}
-.word-anim .l3{animation-delay:.26s;}
-.word-anim .l4{animation-delay:.34s;}
-.word-anim .l5{animation-delay:.42s;}
-.word-anim .l6{animation-delay:.50s;}
-.word-anim .l7{animation-delay:.58s;}
-.word-anim .l8{animation-delay:.66s;}
-.word-anim .l9{animation-delay:.74s;}
-.word-anim .letter:hover{transform:translateY(-4px) scale(1.05);color:var(--red)!important;}
-@keyframes esStamp{
-  0%{opacity:0;transform:scale(1.6);}
-  58%{opacity:1;transform:scale(.94);}
-  82%{transform:scale(1.015);}
-  100%{opacity:1;transform:scale(1);}
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
 
-.hero-foot{
-  display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;
-  margin-top:24px;
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:42px;height:42px;flex:none;
-  cursor:pointer;
-  background:var(--red);
-  border:2px solid var(--ink);
-  border-radius:2px;
-  color:#FFF6E8;
-  font-size:17px;
-  box-shadow:3px 3px 0 var(--ink);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
+  transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
 }
-.speak-btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.12) rotate(-5deg);}}
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
 
-.ipa-anim{
-  font-family:"Courier New",Consolas,monospace;
-  font-size:12.5px;font-weight:700;letter-spacing:.04em;
-  background:transparent!important;
-  border:1.5px solid rgba(33,30,26,.45)!important;
-  border-radius:2px!important;
-  box-shadow:none!important;
-  padding:5px 11px!important;
-  color:var(--ink);
-  opacity:0;animation:fadeUp .7s ease-out .85s forwards;
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
-
-.pos-anim{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:0!important;
-  border-radius:2px!important;
-  font-family:"Courier New",Consolas,monospace;
-  letter-spacing:.12em!important;
-  padding:4px 12px!important;
-  opacity:0;animation:fadeUp .7s ease-out 1s forwards;
+.image-card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-.spell-hint{
-  background:transparent!important;
-  border:0!important;
-  border-left:3px solid var(--red)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  padding:2px 0 2px 10px!important;
-  font-family:Georgia,serif!important;
-  font-size:12px!important;
-  letter-spacing:.05em!important;
-  text-transform:none!important;
-  color:var(--ink)!important;
-  opacity:0;animation:fadeUp .7s ease-out 1.15s forwards;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
+}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-/* 右侧巨大红章 */
-.seal-wrap{
-  position:relative;z-index:2;
-  width:100%;max-width:196px;
-  justify-self:end;
-  opacity:0;
-  animation:esSealDrop .5s cubic-bezier(.2,.8,.3,1) 1.2s forwards;
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-.es-seal{display:block;width:100%;height:auto;transform:rotate(-7deg);}
-.es-seal-ringline{fill:none;stroke:var(--red);}
-.es-seal-text{
-  font-family:Georgia,serif;
-  font-size:12px;font-weight:700;letter-spacing:2.4px;
-  fill:var(--red);
-}
-.es-seal-star{fill:var(--red);}
-@keyframes fadeUp{
-  0%{opacity:0;transform:translateY(8px);}
-  100%{opacity:1;transform:translateY(0);}
-}
-@keyframes esSealDrop{
-  0%{opacity:0;transform:scale(2.2);}
-  70%{opacity:1;transform:scale(.94);}
-  100%{opacity:1;transform:scale(1);}
-}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
 
-/* ---------- 区块标题：公文条款 ---------- */
-.section{margin:0 0 54px;}
-.body-wrap .section .section-title{
-  display:flex!important;
-  align-items:center;
-  gap:12px;
-  width:100%;
-  margin:0 0 20px!important;
-  padding:0 0 9px!important;
-  background:none!important;
-  background-color:transparent!important;
-  border:0!important;
-  border-bottom:1.5px solid var(--ink)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  font-family:Georgia,"Songti SC",serif!important;
-  font-size:clamp(17px,2.4vw,21px)!important;
-  font-weight:700!important;
-  letter-spacing:.02em;
-  color:var(--ink)!important;
-}
-.section-title .num{
-  display:inline-grid!important;
-  place-content:center;
-  width:26px!important;height:26px!important;
-  flex:none;
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:0!important;
-  border-radius:2px!important;
-  font-family:Georgia,serif!important;
-  font-size:13px!important;
-  transform:rotate(-3deg);
-}
-.section-title span:last-child{line-height:1.35;}
-
-/* ---------- 1 词根 · 词族 ---------- */
-.root-family{
-  background:var(--cream)!important;
-  border:2px solid var(--ink)!important;
-  border-radius:4px!important;
-  box-shadow:6px 6px 0 rgba(168,50,42,.14)!important;
-  padding:24px 22px!important;
-}
-.root-line{
-  background:#FBF4E4!important;
-  border:1.5px dashed rgba(168,50,42,.62)!important;
-  border-radius:3px!important;
-  font-size:16px;
-  line-height:2.1;
-}
-.root-line .stem{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:0!important;
-  border-radius:2px!important;
-  transform:none!important;
-  padding:2px 9px!important;
-}
-.root-line b{color:var(--red);}
-.fam-card{
-  background:var(--cream)!important;
-  border:1.5px solid var(--ink)!important;
-  border-top:3px solid var(--red)!important;
-  border-radius:3px!important;
-  box-shadow:3px 3px 0 rgba(33,30,26,.14)!important;
-}
-.fam-card .pos{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border-radius:2px!important;
-  letter-spacing:.1em;
-}
-.fam-card .w{
-  font-family:Georgia,serif!important;
-  color:var(--ink)!important;
-  letter-spacing:.01em;
-}
-.fam-card .p{color:#8A7B68!important;}
-
-/* ---------- 2 意象卡：立柱 + 横梁 + 压章 ---------- */
-.image-card{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) 300px!important;
-  gap:26px!important;
-  align-items:center!important;
-  padding:28px 28px!important;
-  background:var(--cream)!important;
-  color:var(--ink)!important;
-  border:2px solid var(--ink)!important;
-  border-radius:4px!important;
-  box-shadow:7px 7px 0 rgba(168,50,42,.15)!important;
-  transform:none!important;
-}
-.image-card .ic-label{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:0!important;
-  border-radius:2px!important;
-  transform:none!important;
-  font-family:"Courier New",Consolas,monospace;
-  letter-spacing:.18em;
-  padding:3px 10px!important;
-}
-.image-card .ic-main{
-  font-family:Georgia,"Songti SC",serif;
-  font-size:20px;
-  line-height:1.72;
-  color:var(--ink);
-}
-.image-card .ic-main .hl{
-  background:none!important;
-  color:var(--red)!important;
-  border-bottom:3px solid rgba(168,50,42,.45);
-  border-radius:0!important;
-  padding:0 2px!important;
-}
-.image-card .ic-sub{color:#5C564B!important;opacity:1!important;}
-.image-card .ic-sub b{color:var(--red-2);}
-.image-card .ic-svg{
-  width:100%!important;
-  height:auto!important;
-}
-.image-card .ic-svg svg{
-  display:block;
-  width:100%;
-  height:auto!important;
-  max-width:320px;
-  margin:0 auto;
-  overflow:visible;
-}
-.es-floor{fill:#D8CBB0;stroke:var(--ink);stroke-width:2;}
-.es-pillar{
-  fill:#E7DCC3;stroke:var(--ink);stroke-width:2;
-  transform-box:fill-box;
-  transform-origin:50% 100%;
-  transform:scaleY(0);
-  animation:esRise 2.5s cubic-bezier(.2,.8,.3,1) forwards;
-}
-.es-p1{animation-delay:.10s;}
-.es-p2{animation-delay:.34s;}
-.es-p3{animation-delay:.58s;}
-@keyframes esRise{
-  0%{transform:scaleY(0);opacity:.2;}
-  8%{opacity:1;}
-  22%,100%{transform:scaleY(1);opacity:1;}
-}
-.es-beam{
-  fill:#D9C9A8;stroke:var(--ink);stroke-width:2;
-  transform-box:fill-box;
-  transform-origin:50% 50%;
-  opacity:0;
-  animation:esBeamDrop 2.5s ease-out forwards;
-}
-@keyframes esBeamDrop{
-  0%,48%{opacity:0;transform:translateY(-46px);}
-  60%{opacity:1;transform:translateY(0);}
-  68%{transform:translateY(-3px);}
-  74%,100%{transform:translateY(0);opacity:1;}
-}
-.es-seal-img{
-  transform-box:fill-box;
-  transform-origin:50% 50%;
-  opacity:0;
-  animation:esSealPress 2.5s cubic-bezier(.2,.8,.3,1) forwards;
-}
-@keyframes esSealPress{
-  0%,74%{opacity:0;transform:scale(1.7) rotate(-9deg);}
-  85%{opacity:1;transform:scale(.95) rotate(-1deg);}
-  92%,100%{opacity:1;transform:scale(1) rotate(0);}
-}
-
-/* ---------- 3 核心搭配：公文条款表 ---------- */
-.collocations{
-  display:block!important;
-  background:var(--cream);
-  border:2px solid var(--ink);
-  border-radius:4px;
-  box-shadow:5px 5px 0 rgba(33,30,26,.12);
-  overflow:hidden;
-  counter-reset:clause;
-}
-.collo{
-  counter-increment:clause;
-  display:grid!important;
-  grid-template-columns:94px minmax(0,1fr)!important;
-  grid-template-rows:auto auto;
-  column-gap:14px;
-  row-gap:2px;
-  align-items:start;
-  margin:0!important;
-  padding:13px 18px!important;
-  background:transparent!important;
-  border:0!important;
-  border-bottom:1px solid rgba(33,30,26,.18)!important;
-  border-radius:0!important;
-  box-shadow:none!important;
-  transform:none!important;
-  overflow:visible!important;
-}
-.collo:last-child{border-bottom:0!important;}
-.collo:hover{transform:none!important;box-shadow:none!important;background:rgba(168,50,42,.045)!important;}
-.collo::before{
-  content:"第 " counter(clause) " 条";
-  position:static!important;
-  left:auto!important;
-  top:auto!important;
-  bottom:auto!important;
-  width:auto!important;
-  height:auto!important;
-  background:none!important;
-  grid-column:1;
-  grid-row:1 / span 2;
-  align-self:center;
-  padding-right:12px;
-  border-right:1px solid rgba(33,30,26,.22);
-  color:var(--red);
-  font-family:"Courier New",Consolas,monospace;
-  font-size:11.5px;
-  font-weight:700;
-  letter-spacing:.04em;
-  white-space:nowrap;
-}
-.collo .pattern{
-  grid-column:2;
-  margin:0!important;
-  padding:0!important;
-  background:none!important;
-  border-radius:0!important;
-  color:var(--ink)!important;
-  font-family:Georgia,serif!important;
-  font-size:15.5px!important;
-  font-weight:700!important;
-  letter-spacing:.01em;
-  white-space:normal!important;
-  line-height:1.55;
-}
-.collo .meaning{
-  grid-column:2;
-  font-size:13.5px!important;
-  color:#6B6257;
-  line-height:1.6;
-}
-
-/* ---------- 4 真题例句 ---------- */
-.real-ex{
-  background:var(--cream)!important;
-  border:1.5px solid var(--ink)!important;
-  border-left:5px solid var(--red)!important;
-  border-radius:2px!important;
-  box-shadow:4px 4px 0 rgba(33,30,26,.12)!important;
-  transform:none!important;
-}
-.real-ex:nth-child(even){transform:none!important;}
-.real-ex:hover{transform:translate(-2px,-2px)!important;box-shadow:6px 6px 0 rgba(168,50,42,.2)!important;}
-.real-ex::before{display:none!important;}
-.real-ex .src{
-  background:none!important;
-  border:0!important;
-  padding:0 0 4px!important;
-  color:var(--red)!important;
-  font-family:Georgia,serif!important;
-  font-size:11px!important;
-  font-weight:700;
-  letter-spacing:.16em!important;
-  border-bottom:1px dotted rgba(168,50,42,.4);
-}
-.real-ex .en{font-family:Georgia,serif!important;font-size:16px!important;}
-.real-ex .en .hl{
-  background:rgba(168,50,42,.13)!important;
-  color:var(--red)!important;
-  border-radius:0!important;
-  padding:0 3px!important;
-}
-.real-ex .cn{
-  border-left:2px solid rgba(168,50,42,.4)!important;
-  color:#6B6257!important;
-}
-
-/* ---------- 5 易错提醒 ---------- */
-.pitfall{
-  background:#F6EBD8!important;
-  border:2px solid var(--ink)!important;
-  border-radius:3px!important;
-  box-shadow:6px 6px 0 rgba(168,50,42,.14)!important;
-  transform:none!important;
-}
-.pitfall::before{
-  height:7px!important;
-  background-image:repeating-linear-gradient(90deg,var(--red) 0 18px,transparent 18px 30px)!important;
-  background-size:auto!important;
-  border-bottom:0!important;
-}
-.pitfall-item{
-  background:var(--cream)!important;
-  border-left:5px solid var(--red)!important;
-  border-radius:0!important;
-}
-.pitfall-item .tip{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:0!important;
-  border-radius:2px!important;
-}
-.pitfall-item .right{
-  background:#EFE2D0!important;
-  color:var(--ink)!important;
-  border-radius:2px!important;
-}
-.pitfall-item .wrong{color:var(--red-2)!important;}
-
-/* ---------- 6 易混辨析 ---------- */
-.compare-table tbody tr{filter:drop-shadow(3px 3px 0 rgba(33,30,26,.14))!important;}
-.compare-table td{
-  background:var(--cream)!important;
-  border-color:var(--ink)!important;
-  border-width:1.5px!important;
-}
-.compare-table td:first-child{
-  background:#F0E3CE!important;
-  border-radius:0!important;
-  font-family:Georgia,serif!important;
-  color:var(--ink)!important;
-}
-.compare-table td:last-child{border-radius:0!important;}
-.compare-table .chant{color:var(--red)!important;}
-.compare-table tr.highlight td{background:var(--red-soft)!important;}
-.compare-table tr.highlight td:first-child{background:var(--red)!important;color:#FFF6E8!important;}
-.compare-table tr.highlight td:first-child::after{color:#FFF6E8!important;}
-
-/* ---------- 7 首字母填空 ---------- */
-.self-test .hint{
-  background:#F6EBD8!important;
-  border:1.5px dashed var(--red)!important;
-  border-radius:3px!important;
-}
-.fill-item{
-  background:var(--cream)!important;
-  border:1.5px solid var(--ink)!important;
-  border-top:3px solid var(--red)!important;
-  border-radius:3px!important;
-  box-shadow:3px 3px 0 rgba(33,30,26,.12)!important;
-}
-.first-letter{color:var(--red)!important;font-family:Georgia,serif!important;}
-.blank.revealed{
-  background:rgba(168,50,42,.12)!important;
-  border-color:var(--red)!important;
-  color:var(--ink)!important;
-}
-.fill-hint b{color:var(--red)!important;}
-
-/* ---------- 8 造句练习 ---------- */
-.write-practice{
-  background:#F6EBD8!important;
-  border:2px solid var(--ink)!important;
-  border-radius:3px!important;
-  box-shadow:6px 6px 0 rgba(168,50,42,.14)!important;
-  transform:none!important;
-}
-.write-practice textarea{
-  background-color:var(--cream)!important;
-  border:1.5px solid var(--ink)!important;
-  border-radius:2px!important;
-  background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(168,50,42,.13) 31px 32px);
-}
-.wp-btn{
-  background:var(--red)!important;
-  color:#FFF6E8!important;
-  border:2px solid var(--ink)!important;
-  border-radius:2px!important;
-  box-shadow:3px 3px 0 var(--ink)!important;
-  letter-spacing:.06em;
-}
-.wp-btn.ghost{background:transparent!important;color:var(--ink)!important;}
-.wp-btn:hover{box-shadow:5px 5px 0 var(--ink)!important;}
-.wp-saved{color:var(--red)!important;}
-
-/* ---------- 9 复习打卡 ---------- */
-.review-day{
-  border:2px solid var(--ink)!important;
-  border-radius:3px!important;
-  background:var(--cream)!important;
-  box-shadow:4px 4px 0 rgba(168,50,42,.16)!important;
-}
-.review-day .day{
-  font-family:Georgia,serif!important;
-  color:var(--red)!important;
-  letter-spacing:.02em;
-}
-.review-day .task{color:#5C564B!important;opacity:1!important;}
-.review-day.done{background:var(--red)!important;}
-.review-day.done .day,.review-day.done .task{color:#FFF6E8!important;}
-.review-day.done::after{color:#FFF6E8!important;text-shadow:none!important;}
-
-/* ---------- 响应式 ---------- */
 @media (max-width:640px){
-  .hero{padding:38px 18px 34px 28px;}
-  .hero-grid{grid-template-columns:minmax(0,1fr);gap:10px;}
-  .word-anim{font-size:54px;}
-  .seal-wrap{justify-self:center;width:132px;max-width:132px;margin-top:6px;}
-  .es-seal{transform:rotate(-5deg);}
-  .body-wrap{padding:34px 18px 0!important;}
-  .collocations{border-radius:3px;}
-  .collo{
-    grid-template-columns:minmax(0,1fr)!important;
-    padding:12px 14px!important;
-    row-gap:4px;
-  }
-  .collo::before{
-    grid-column:1!important;
-    grid-row:auto!important;
-    align-self:start;
-    padding:0 0 3px;
-    border-right:0;
-    border-bottom:1px dotted rgba(168,50,42,.35);
-    width:100%!important;
-  }
-  .collo .pattern,.collo .meaning{grid-column:1;}
-  .image-card{
-    grid-template-columns:minmax(0,1fr)!important;
-    padding:20px 16px!important;
-    gap:16px!important;
-  }
-  .image-card .ic-main{font-size:17px!important;}
-  .section-title .num{width:24px!important;height:24px!important;font-size:12px!important;}
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){
-  .hero{padding:76px 64px 66px 84px;}
-  .hero-grid{grid-template-columns:minmax(0,1fr) 232px;gap:30px;}
-  .seal-wrap{max-width:232px;}
-  .word-anim{font-size:118px;}
-  .section-title .num{width:30px!important;height:30px!important;font-size:15px!important;}
+
+/* 皮肤：稳固建立 —— hero:paper / font:sans / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:76px;
+  --word-size-sm:36px;
+  --hero-bg:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kestPop .78s cubic-bezier(.34,1.5,.46,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#7A4A5A;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#7A4A5A;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#7A4A5A;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#7A4A5A;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#7A4A5A;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kestPop{0%{opacity:0;transform:scale(.62);}60%{opacity:1;transform:scale(1.09);}100%{opacity:1;transform:scale(1);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
 
@@ -691,32 +239,25 @@ body::before{
 <article class="page">
 
   <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-main">
-        <div class="hero-kicker">FORM EST-1998 &nbsp;/&nbsp; VERB &nbsp;/&nbsp; FILE</div>
-        <div class="word-anim" aria-label="establish">
-          <span class="letter l1">e</span><span class="letter l2">s</span><span class="letter l3">t</span><span class="letter l4">a</span><span class="letter l5">b</span><span class="letter l6">l</span><span class="letter l7">i</span><span class="letter l8">s</span><span class="letter l9">h</span>
-        </div>
-        <div class="hero-foot">
-          <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
-          <span class="ipa-anim" id="ipaBtn">英 /ɪˈstæblɪʃ/ &nbsp;·&nbsp; 美 /ɪˈstæblɪʃ/</span>
-          <span class="pos-anim">v.</span>
-          <span class="spell-hint">establish &nbsp; 建立 · 确立 · 证实</span>
-        </div>
+    <div class="hero-art hero-art--ripple" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line">
+          <path d="M0 172q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 182q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 192q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="word-row">
+        <span class="word-anim" aria-label="establish"><span class="letter l1">e</span><span class="letter l2">s</span><span class="letter l3">t</span><span class="letter l4">a</span><span class="letter l5">b</span><span class="letter l6">l</span><span class="letter l7">i</span><span class="letter l8">s</span><span class="letter l9">h</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="seal-wrap" aria-hidden="true">
-        <svg class="es-seal" viewBox="0 0 200 200" role="img" aria-label="EST. 1998 红色公章">
-          <defs>
-            <path id="esSealArc" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/>
-          </defs>
-          <circle class="es-seal-ringline" cx="100" cy="100" r="95" stroke-width="5"/>
-          <circle class="es-seal-ringline" cx="100" cy="100" r="79" stroke-width="2"/>
-          <text class="es-seal-text">
-            <textPath href="#esSealArc" startOffset="0">EST. 1998 · EST. 1998 · EST. 1998 · EST. 1998 ·</textPath>
-          </text>
-          <polygon class="es-seal-star" points="100,64 108.8,87.9 134.2,88.9 114.3,104.6 121.2,129.1 100,115 78.8,129.1 85.7,104.6 65.8,88.9 91.2,87.9"/>
-        </svg>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ɪˈstæblɪʃ/ &nbsp;·&nbsp; 美 /ɪˈstæblɪʃ/</div>
+        <div class="pos-anim">v.</div>
       </div>
+      <div class="spell-hint">establish &nbsp; 建立 · 创立 · 确立</div>
     </div>
   </section>
 
@@ -727,17 +268,15 @@ body::before{
       <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">e-</span>（出）+ <span class="stem">stabl</span>（站立、稳固，同 stand / stable）&nbsp;→&nbsp; "让它稳稳站住" → <b>建立 · 确立 · 证实</b>
+          <span class="stem stem-long">e-（出）+ stabl（稳固）+ ish</span>（使稳固建立）&nbsp;→&nbsp; "画面里一家人走进新开的公司门店" → <b>建立</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">n.</div><div class="w">establishment</div><div class="p">/ɪˈstæblɪʃmənt/</div><div class="m">建立；机构</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">established</div><div class="p">/ɪˈstæblɪʃt/</div><div class="m">既定的；知名的</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">reestablish</div><div class="p">/ˌriːɪˈstæblɪʃ/</div><div class="m">重建；恢复</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">stable</div><div class="p">/ˈsteɪbl/</div><div class="m">稳定的；牢固的</div></div>
-          <div class="fam-card"><div class="pos">n.</div><div class="w">stability</div><div class="p">/stəˈbɪləti/</div><div class="m">稳定；稳定性</div></div>
-          <div class="fam-card"><div class="pos">v.</div><div class="w">stabilize</div><div class="p">/ˈsteɪbəlaɪz/</div><div class="m">使稳定</div></div>
-          <div class="fam-card"><div class="pos">adj.</div><div class="w">unstable</div><div class="p">/ʌnˈsteɪbl/</div><div class="m">不稳定的</div></div>
-          <div class="fam-card"><div class="pos">n.</div><div class="w">instability</div><div class="p">/ˌɪnstəˈbɪləti/</div><div class="m">不稳定；动荡</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">establish</div><div class="p">/ɪˈstæblɪʃ/</div><div class="m">建立</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">establishment</div><div class="p">/ɪˈstæblɪʃmənt/</div><div class="m">机构</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">established</div><div class="p">/ɪˈstæblɪʃt/</div><div class="m">已确立的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">stable</div><div class="p">/ˈsteɪbl/</div><div class="m">稳定的</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">stabilize</div><div class="p">/ˈsteɪbəlaɪz/</div><div class="m">稳定</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">stability</div><div class="p">/stəˈbɪləti/</div><div class="m">稳定性</div></div>
         </div>
       </div>
     </section>
@@ -748,12 +287,12 @@ body::before{
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">establish</span> = 两扇橙门一起推开，人们陆续走进这间刚建好的社区空间。</p>
-          <p class="ic-sub">e-（出）+ stabl（站立）+ -ish → 让某样东西稳稳站住：建立、创办、确立。</p>
+          <p class="ic-main"><span class="hl">establish</span> = 一家人推开新店的玻璃门走进刚开业的店铺，一个新的事业就此稳固建立。</p>
+          <p class="ic-sub">使稳固建立</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/establish.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/establish.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
@@ -762,12 +301,11 @@ body::before{
     <section class="section reveal">
       <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">establish a company</div><div class="meaning">建立一家公司</div></div>
-        <div class="collo"><div class="pattern">establish a relationship</div><div class="meaning">建立（人际 / 合作关系）</div></div>
-        <div class="collo"><div class="pattern">establish the fact that…</div><div class="meaning">证实……这一事实</div></div>
-        <div class="collo"><div class="pattern">establish oneself as</div><div class="meaning">使自己确立为（某种身份）</div></div>
-        <div class="collo"><div class="pattern">establish a system</div><div class="meaning">建立一套制度 / 体系</div></div>
-        <div class="collo"><div class="pattern">be well established</div><div class="meaning">根基稳固；广受认可</div></div>
+        <div class="collo"><div class="pattern">establish a company</div><div class="meaning">创办公司</div></div>
+        <div class="collo"><div class="pattern">establish a rule</div><div class="meaning">确立规则</div></div>
+        <div class="collo"><div class="pattern">establish relations</div><div class="meaning">建立关系</div></div>
+        <div class="collo"><div class="pattern">well established</div><div class="meaning">根基稳固</div></div>
+        <div class="collo"><div class="pattern">establish a fact</div><div class="meaning">确定事实</div></div>
       </div>
     </section>
 
@@ -776,24 +314,24 @@ body::before{
       <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2022 四级写作</div>
-          <p class="en">The new company hopes to <em class="hl">establish</em> a good relationship with local suppliers.</p>
-          <p class="cn">这家新公司希望与本地供应商建立良好关系。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The company was <em class="hl">establish</em>ed in 1990.</p>
+          <p class="cn">这家公司成立于1990年。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级阅读</div>
-          <p class="en">Researchers have <em class="hl">established</em> the fact that sleep loss weakens memory.</p>
-          <p class="cn">研究者已经证实，睡眠不足会削弱记忆。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">We need to <em class="hl">establish</em> clear rules.</p>
+          <p class="cn">我们需要确立明确的规则。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 考研英语 · 翻译</div>
-          <p class="en">She soon <em class="hl">established</em> herself as one of the best teachers in the school.</p>
-          <p class="cn">她很快确立了自己在全校最优秀教师之列的地位。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">They <em class="hl">establish</em>ed a new branch.</p>
+          <p class="cn">他们建立了新分部。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2019 四级选词填空</div>
-          <p class="en">A sound system was <em class="hl">established</em> to protect the ancient town.</p>
-          <p class="cn">一套健全的制度被建立起来，以保护这座古镇。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The fact was <em class="hl">establish</em>ed.</p>
+          <p class="cn">事实得到确认。</p>
         </div>
       </div>
     </section>
@@ -803,19 +341,19 @@ body::before{
       <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">选词</span>
-          establish 强调"使之稳固地存在"，宾语多是制度、关系、事实；found 强调出资创办机构，build 强调一点点建造。<br>
-          <span class="wrong">establish a university（指出资建校）</span> → <span class="right">found a university</span>
+          <span class="tip">establish 是及物动词</span>
+          建立公司直接 establish a company。<br>
+          <span class="wrong">establishment a company</span> → <span class="right">establish a company</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">词性</span>
-          established 作形容词是"既定的、公认的"，不是只当过过去式。<br>
-          <span class="wrong">the establish rules</span> → <span class="right">the established rules</span>
+          <span class="tip">名词是 establishment</span>
+          机构用 establishment。<br>
+          <span class="wrong">an establish</span> → <span class="right">an establishment</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          中间是 stabl，不是 stabel；-ish 结尾别丢 i。<br>
-          <span class="wrong">estabelish</span> → <span class="right">establish</span>
+          <span class="tip">established 作形容词</span>
+          老牌的用 well established。<br>
+          <span class="wrong">a well establish firm</span> → <span class="right">a well established firm</span>
         </div>
       </div>
     </section>
@@ -825,16 +363,14 @@ body::before{
       <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>establish</td><td>使稳固地存在；建立制度、关系、声誉</td><td class="chant">立得住，才算 establish</td>
-          </tr>
-          <tr><td>found</td><td>出资创办机构（学校、公司、国家）</td><td class="chant">found 出钱办</td></tr>
-          <tr><td>build</td><td>一块块建造实体，或慢慢建立关系</td><td class="chant">build 慢慢垒</td></tr>
-          <tr><td>set up</td><td>口语化的"搭建、开办"，规模偏小</td><td class="chant">set up 先支起来</td></tr>
-          <tr><td>create</td><td>从无到有地创造</td><td class="chant">create 凭空造</td></tr>
-          <tr><td>erect</td><td>竖立建筑物、雕像，偏实体</td><td class="chant">erect 竖起来</td></tr>
+          <tr class="highlight"><td>establish</td><td>建立</td><td class="chant">establish a company</td></tr>
+          <tr><td>found</td><td>创立</td><td class="chant">found a school</td></tr>
+          <tr><td>set up</td><td>设立</td><td class="chant">set up a business</td></tr>
+          <tr><td>build</td><td>建造</td><td class="chant">build a house</td></tr>
+          <tr><td>create</td><td>创造</td><td class="chant">create jobs</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：建立 establish，创立 found，设立 set up，建造 build，创造 create。</p>
     </section>
 
     <!-- 7 首字母填空 -->
@@ -843,24 +379,24 @@ body::before{
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The firm plans to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablish</span> a branch in Shanghai.</p>
-          <p class="fill-hint">提示：<b>establish a company</b>，建立分公司。</p>
+          <p class="fill-sentence">The company was <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablished</span>ed in 1990.</p>
+          <p class="fill-hint">提示：<b>成立</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The rules were <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablished</span> after a long discussion.</p>
-          <p class="fill-hint">提示：过去分词 <b>established</b>，被确立。</p>
+          <p class="fill-sentence">We need to <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablish</span> clear rules.</p>
+          <p class="fill-hint">提示：<b>确立</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablishment</span> of the new lab took two years.</p>
-          <p class="fill-hint">提示：名词形式 <b>establishment</b>，建立。</p>
+          <p class="fill-sentence">They <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablished</span>ed a new branch.</p>
+          <p class="fill-hint">提示：<b>建立</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">They are <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablishing</span> closer ties with Europe.</p>
-          <p class="fill-hint">提示：现在分词 <b>establishing</b>；establish ties，建立联系。</p>
+          <p class="fill-sentence">The fact was <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablished</span>ed.</p>
+          <p class="fill-hint">提示：<b>确认</b></p>
         </div>
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Every term she <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablishes</span> a new study plan.</p>
-          <p class="fill-hint">提示：第三人称单数 <b>establishes</b>，注意 -es。</p>
+          <p class="fill-sentence">It is a well <span class="first-letter">e</span><span class="blank" onclick="this.classList.toggle('revealed')">stablished</span>ed firm.</p>
+          <p class="fill-hint">提示：<b>老牌的</b></p>
         </div>
       </div>
     </section>
@@ -870,7 +406,7 @@ body::before{
       <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
         <p class="wp-hint">用 <b>establish</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
-        <textarea id="mySentence" placeholder="The school has established a system to help new students adapt quickly."></textarea>
+        <textarea id="mySentence" placeholder="The company was {{w}}ed in 1990."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -883,10 +419,10 @@ body::before{
     <section class="section reveal">
       <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>背 6 条搭配</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>默写 5 道填空</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>用它造 3 句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>复盘易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述一家人推开新店门的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 e 出 + stabl 稳固</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>名词 establishment</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>区分 establish / found</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

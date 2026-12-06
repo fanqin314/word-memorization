@@ -1,0 +1,204 @@
+{
+  "word": "walking",
+  "ipaUK": "ˈwɔːkɪŋ",
+  "ipaUS": "ˈwɔːkɪŋ",
+  "pos": "n. · v.",
+  "gloss": "步行 · 散步",
+  "skin": {
+    "name": "河畔散步",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "walk（走）+ ing（进行）",
+    "origin": "正在走",
+    "sense": "画面里两人在河边散步"
+  },
+  "scene": {
+    "main": "一对男女沿着河岸并肩步行，远处是山丘和村庄，步伐悠闲",
+    "sub": "正在走",
+    "template": "walking",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "walk",
+      "p": "/wɔːk/",
+      "m": "走"
+    },
+    {
+      "pos": "n.",
+      "w": "walking",
+      "p": "/ˈwɔːkɪŋ/",
+      "m": "散步"
+    },
+    {
+      "pos": "n.",
+      "w": "walk",
+      "p": "/wɔːk/",
+      "m": "步行"
+    },
+    {
+      "pos": "v.",
+      "w": "stroll",
+      "p": "/strəʊl/",
+      "m": "漫步"
+    },
+    {
+      "pos": "v.",
+      "w": "hike",
+      "p": "/haɪk/",
+      "m": "徒步"
+    },
+    {
+      "pos": "n.",
+      "w": "step",
+      "p": "/step/",
+      "m": "脚步"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go walking",
+      "meaning": "去散步"
+    },
+    {
+      "pattern": "walking stick",
+      "meaning": "拐杖"
+    },
+    {
+      "pattern": "walking shoes",
+      "meaning": "步行鞋"
+    },
+    {
+      "pattern": "a walking tour",
+      "meaning": "徒步旅行"
+    },
+    {
+      "pattern": "brisk walking",
+      "meaning": "快走"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} is good exercise.",
+      "cn": "散步是很好的锻炼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went {{w}} by the river.",
+      "cn": "我们沿河散步。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is {{w}} the dog.",
+      "cn": "他正在遛狗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She enjoys {{w}} in the park.",
+      "cn": "她喜欢在公园散步。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "walking 可作名词",
+      "text": "散步用 walking。",
+      "wrong": "a walk(名词)",
+      "right": "walking"
+    },
+    {
+      "tip": "go walking 去散步",
+      "text": "去散步 go walking。",
+      "wrong": "go to walking",
+      "right": "go walking"
+    },
+    {
+      "tip": "walk 作动词",
+      "text": "步行去 walk to。",
+      "wrong": "walking to school(进行)",
+      "right": "is walking to school"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "walking",
+        "散步",
+        "go walking"
+      ],
+      [
+        "walk",
+        "步行",
+        "take a walk"
+      ],
+      [
+        "strolling",
+        "漫步",
+        "go strolling"
+      ],
+      [
+        "hiking",
+        "徒步",
+        "go hiking"
+      ],
+      [
+        "running",
+        "跑步",
+        "go running"
+      ]
+    ],
+    "chant": "散步 walking，步行 walk，漫步 strolling，徒步 hiking，跑步 running。"
+  },
+  "fills": [
+    {
+      "sentence": "___ is good exercise.",
+      "answer": "Walking",
+      "hint": "散步"
+    },
+    {
+      "sentence": "We went ___ by the river.",
+      "answer": "walking",
+      "hint": "散步"
+    },
+    {
+      "sentence": "He is ___ the dog.",
+      "answer": "walking",
+      "hint": "遛"
+    },
+    {
+      "sentence": "She enjoys ___ in the park.",
+      "answer": "walking",
+      "hint": "散步"
+    },
+    {
+      "sentence": "Take a ___.",
+      "answer": "walk",
+      "hint": "步行"
+    }
+  ],
+  "review": [
+    "复述河畔散步的画面",
+    "walking 可作名词",
+    "go walking",
+    "区分 walking / walk"
+  ],
+  "writeSample": "{{w}} is good exercise."
+}
