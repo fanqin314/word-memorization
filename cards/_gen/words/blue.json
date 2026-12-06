@@ -1,0 +1,207 @@
+{
+  "word": "blue",
+  "ipaUK": "bluː",
+  "ipaUS": "bluː",
+  "pos": "adj./n.",
+  "gloss": "蓝色的 · 蓝色",
+  "skin": {
+    "name": "蓝伞与雨靴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "blue（蓝色）",
+    "origin": "古英语 blēo 指\"蓝\"",
+    "sense": "天空和深海的颜色"
+  },
+  "scene": {
+    "main": "一把撑开的蓝色雨伞和一双蓝色雨靴并排摆着，伞尖朝下，靴子放在伞旁边，背景干净",
+    "sub": "一片清爽的蓝",
+    "template": "blue",
+    "labels": [
+      "umbrella",
+      "boots"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "blue",
+      "p": "/bluː/",
+      "m": "蓝色的"
+    },
+    {
+      "pos": "n.",
+      "w": "blue",
+      "p": "/bluː/",
+      "m": "蓝色"
+    },
+    {
+      "pos": "adj.",
+      "w": "bluish",
+      "p": "/ˈbluːɪʃ/",
+      "m": "微蓝的"
+    },
+    {
+      "pos": "n.",
+      "w": "blueberry",
+      "p": "/ˈbluːbəri/",
+      "m": "蓝莓"
+    },
+    {
+      "pos": "n.",
+      "w": "blueprint",
+      "p": "/ˈbluːprɪnt/",
+      "m": "蓝图"
+    },
+    {
+      "pos": "adj.",
+      "w": "sky-blue",
+      "p": "/skaɪ bluː/",
+      "m": "天蓝的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dark blue",
+      "meaning": "深蓝"
+    },
+    {
+      "pattern": "sky blue",
+      "meaning": "天蓝"
+    },
+    {
+      "pattern": "blue sky",
+      "meaning": "蓝天"
+    },
+    {
+      "pattern": "feel blue",
+      "meaning": "感到忧郁"
+    },
+    {
+      "pattern": "a blue moon",
+      "meaning": "千载难逢"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a {{w}} umbrella.",
+      "cn": "她有一把蓝伞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sky is clear and {{w}}.",
+      "cn": "天空晴朗湛蓝。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He wore a {{w}} shirt.",
+      "cn": "他穿蓝衬衫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am feeling a little {{w}} today.",
+      "cn": "我今天有点忧郁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "blue 可表情绪低落",
+      "text": "feel blue 指心情不好，不是\"感觉蓝\"。",
+      "wrong": "feel blue 指颜色感觉",
+      "right": "feel blue 指忧郁"
+    },
+    {
+      "tip": "a blue moon 是罕见",
+      "text": "once in a blue moon 指很少发生。",
+      "wrong": "once in a blue moon 每月一次",
+      "right": "once in a blue moon 很少"
+    },
+    {
+      "tip": "蓝色深浅",
+      "text": "深蓝 dark blue，浅蓝 light blue。",
+      "wrong": "deep blue 表达",
+      "right": "dark blue"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "blue",
+        "蓝色",
+        "a blue sky"
+      ],
+      [
+        "green",
+        "绿色",
+        "green grass"
+      ],
+      [
+        "grey",
+        "灰色",
+        "grey clouds"
+      ],
+      [
+        "cyan",
+        "青色",
+        "cyan light"
+      ],
+      [
+        "navy",
+        "藏青",
+        "a navy suit"
+      ]
+    ],
+    "chant": "蓝 blue，绿 green，灰 grey，青 cyan，藏青 navy。"
+  },
+  "fills": [
+    {
+      "sentence": "The sky is ___ today.",
+      "answer": "blue",
+      "hint": "蓝色"
+    },
+    {
+      "sentence": "She carried a ___ umbrella.",
+      "answer": "blue",
+      "hint": "蓝色的"
+    },
+    {
+      "sentence": "I feel a little ___.",
+      "answer": "blue",
+      "hint": "忧郁"
+    },
+    {
+      "sentence": "Dark ___ suits you.",
+      "answer": "blue",
+      "hint": "蓝色"
+    },
+    {
+      "sentence": "Green is to grass as ___ is to sky.",
+      "answer": "blue",
+      "hint": "蓝色"
+    }
+  ],
+  "review": [
+    "复述蓝伞与蓝雨靴的画面",
+    "记天空海色本义",
+    "分清 blue / green / grey",
+    "记住 feel blue 表忧郁"
+  ],
+  "writeSample": "An open blue umbrella and a pair of blue rubber boots sit side by side, their matching color standing out against a plain background."
+}

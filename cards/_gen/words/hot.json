@@ -1,0 +1,207 @@
+{
+  "word": "hot",
+  "ipaUK": "hɒt",
+  "ipaUS": "hɑːt",
+  "pos": "adj.",
+  "gloss": "热的 · 辣的",
+  "skin": {
+    "name": "桌边喝热汤",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "hot（热）",
+    "origin": "古英语 hāt 指\"高温\"",
+    "sense": "温度高的感觉"
+  },
+  "scene": {
+    "main": "桌前一位女士低头吹着碗里的热汤，碗里冒着白气，旁边放着勺子，阳光从窗边照进来",
+    "sub": "烫得要吹一吹",
+    "template": "hot",
+    "labels": [
+      "soup",
+      "steam"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "hot",
+      "p": "/hɒt/",
+      "m": "热的"
+    },
+    {
+      "pos": "n.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "热"
+    },
+    {
+      "pos": "v.",
+      "w": "hot",
+      "p": "/hɒt/",
+      "m": "加热"
+    },
+    {
+      "pos": "adj.",
+      "w": "hotter",
+      "p": "/ˈhɒtə(r)/",
+      "m": "更热的"
+    },
+    {
+      "pos": "adj.",
+      "w": "hottest",
+      "p": "/ˈhɒtɪst/",
+      "m": "最热的"
+    },
+    {
+      "pos": "adj.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "温暖的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hot water",
+      "meaning": "热水"
+    },
+    {
+      "pattern": "hot soup",
+      "meaning": "热汤"
+    },
+    {
+      "pattern": "hot weather",
+      "meaning": "炎热天气"
+    },
+    {
+      "pattern": "hot and spicy",
+      "meaning": "又热又辣"
+    },
+    {
+      "pattern": "in the hot sun",
+      "meaning": "在烈日下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The soup is too {{w}}.",
+      "cn": "汤太烫了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is {{w}} today.",
+      "cn": "今天很热。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Drink some {{w}} water.",
+      "cn": "喝点热水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Summer days are {{w}}.",
+      "cn": "夏天很热。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hot 比较级要双写 t",
+      "text": "hot → hotter → hottest。",
+      "wrong": "hoter 拼写错",
+      "right": "hotter"
+    },
+    {
+      "tip": "hot 也可指辣",
+      "text": "这道菜很辣 This dish is hot，不是温度高。",
+      "wrong": "The dish is hot 想说辣",
+      "right": "This dish is spicy"
+    },
+    {
+      "tip": "温度高用 high",
+      "text": "说气温高用 high temperature。",
+      "wrong": "hot temperature",
+      "right": "high temperature"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hot",
+        "热的",
+        "hot water"
+      ],
+      [
+        "warm",
+        "温的",
+        "warm milk"
+      ],
+      [
+        "cool",
+        "凉的",
+        "cool water"
+      ],
+      [
+        "cold",
+        "冷的",
+        "cold beer"
+      ],
+      [
+        "boiling",
+        "滚烫的",
+        "boiling water"
+      ]
+    ],
+    "chant": "热 hot，温 warm，凉 cool，冷 cold，滚烫 boiling。"
+  },
+  "fills": [
+    {
+      "sentence": "The soup is very ___.",
+      "answer": "hot",
+      "hint": "烫"
+    },
+    {
+      "sentence": "It is ___ in summer.",
+      "answer": "hot",
+      "hint": "热"
+    },
+    {
+      "sentence": "Drink some ___ water.",
+      "answer": "warm",
+      "hint": "温的"
+    },
+    {
+      "sentence": "Today is ___ than yesterday.",
+      "answer": "hotter",
+      "hint": "更热"
+    },
+    {
+      "sentence": "The water is ___.",
+      "answer": "boiling",
+      "hint": "滚烫"
+    }
+  ],
+  "review": [
+    "复述女士吹热汤的画面",
+    "记高温本义",
+    "分清 hot / warm / boiling",
+    "记住 hotter 双写 t"
+  ],
+  "writeSample": "At a table a woman leans over a bowl of hot soup, blowing on the steam rising from it, a spoon beside the bowl."
+}

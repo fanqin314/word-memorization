@@ -1,0 +1,207 @@
+{
+  "word": "beach",
+  "ipaUK": "biːtʃ",
+  "ipaUS": "biːtʃ",
+  "pos": "n.",
+  "gloss": "海滩 · 沙滩",
+  "skin": {
+    "name": "沙滩上堆沙堡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "beach（海滩）",
+    "origin": "古英语 bēce 指海岸边的沙地",
+    "sense": "水边那片平缓的沙"
+  },
+  "scene": {
+    "main": "阳光下的海滩上，一个戴宽檐帽的小孩蹲着堆沙堡，旁边有铲子和小桶，海浪轻轻拍岸",
+    "sub": "水边可以堆沙的那片地",
+    "template": "beach",
+    "labels": [
+      "sandcastle",
+      "sea"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "海滩"
+    },
+    {
+      "pos": "n.",
+      "w": "seaside",
+      "p": "/ˈsiːsaɪd/",
+      "m": "海边"
+    },
+    {
+      "pos": "n.",
+      "w": "shore",
+      "p": "/ʃɔː(r)/",
+      "m": "岸"
+    },
+    {
+      "pos": "n.",
+      "w": "sand",
+      "p": "/sænd/",
+      "m": "沙"
+    },
+    {
+      "pos": "n.",
+      "w": "coast",
+      "p": "/kəʊst/",
+      "m": "海岸"
+    },
+    {
+      "pos": "n.",
+      "w": "beachball",
+      "p": "/ˈbiːtʃbɔːl/",
+      "m": "沙滩球"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the beach",
+      "meaning": "在海滩上"
+    },
+    {
+      "pattern": "go to the beach",
+      "meaning": "去海滩"
+    },
+    {
+      "pattern": "a sandy beach",
+      "meaning": "沙滩"
+    },
+    {
+      "pattern": "beach volleyball",
+      "meaning": "沙滩排球"
+    },
+    {
+      "pattern": "beach towel",
+      "meaning": "沙滩巾"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The kids are playing on the {{w}}.",
+      "cn": "孩子们在沙滩上玩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We spent the day at the {{w}}.",
+      "cn": "我们在海滩过了一天。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is crowded today.",
+      "cn": "今天海滩人很多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She built a sandcastle on the {{w}}.",
+      "cn": "她在沙滩上堆了沙堡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beach 是沙地，shore 泛指岸",
+      "text": "beach 指可以躺卧玩沙的缓坡，shore 泛指水陆交界。",
+      "wrong": "sit on the shore 想说沙滩",
+      "right": "sit on the beach"
+    },
+    {
+      "tip": "在沙滩用 on",
+      "text": "\"在沙滩上\"是 on the beach。",
+      "wrong": "in the beach",
+      "right": "on the beach"
+    },
+    {
+      "tip": "beach 可数",
+      "text": "一片海滩 a beach。",
+      "wrong": "go to beach",
+      "right": "go to the beach"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beach",
+        "沙滩（玩沙）",
+        "on the beach"
+      ],
+      [
+        "shore",
+        "岸（泛指）",
+        "on the shore"
+      ],
+      [
+        "coast",
+        "海岸（线）",
+        "along the coast"
+      ],
+      [
+        "seaside",
+        "海边（度假）",
+        "at the seaside"
+      ],
+      [
+        "sand",
+        "沙子",
+        "a grain of sand"
+      ]
+    ],
+    "chant": "沙滩 beach，岸 shore，海岸 coast，海边 seaside，沙 sand。"
+  },
+  "fills": [
+    {
+      "sentence": "The children play on the ___.",
+      "answer": "beach",
+      "hint": "沙滩"
+    },
+    {
+      "sentence": "We walked along the ___.",
+      "answer": "shore",
+      "hint": "岸"
+    },
+    {
+      "sentence": "She built a sandcastle on the ___.",
+      "answer": "beach",
+      "hint": "沙滩"
+    },
+    {
+      "sentence": "The ___ is rocky here.",
+      "answer": "coast",
+      "hint": "海岸"
+    },
+    {
+      "sentence": "We went to the ___ for the day.",
+      "answer": "seaside",
+      "hint": "海边"
+    }
+  ],
+  "review": [
+    "复述小孩堆沙堡的沙滩画面",
+    "记水边缓坡沙地本义",
+    "分清 beach / shore / coast",
+    "记住 on the beach"
+  ],
+  "writeSample": "On a sunlit beach a child in a wide hat crouches building a sandcastle, a bucket and spade nearby as waves lap the shore."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "desk",
+  "ipaUK": "desk",
+  "ipaUS": "desk",
+  "pos": "n.",
+  "gloss": "书桌 · 办公桌",
+  "skin": {
+    "name": "女士桌前写字",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "desk（书桌）",
+    "origin": "拉丁语 discus 盘状物，后指写字台",
+    "sense": "一块平板供人写字"
+  },
+  "scene": {
+    "main": "窗边一张木书桌，一位女士坐着低头写字，桌上摆着书本和笔，另一间屋里有人在用电脑",
+    "sub": "供人伏案写字的那张桌子",
+    "template": "desk",
+    "labels": [
+      "window",
+      "writing"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "desk",
+      "p": "/desk/",
+      "m": "书桌"
+    },
+    {
+      "pos": "n.",
+      "w": "desktop",
+      "p": "/ˈdesktop/",
+      "m": "桌面"
+    },
+    {
+      "pos": "n.",
+      "w": "desk lamp",
+      "p": "/desk læmp/",
+      "m": "台灯"
+    },
+    {
+      "pos": "n.",
+      "w": "bureau",
+      "p": "/ˈbjʊərəʊ/",
+      "m": "写字台"
+    },
+    {
+      "pos": "n.",
+      "w": "table",
+      "p": "/ˈteɪbl/",
+      "m": "桌子"
+    },
+    {
+      "pos": "n.",
+      "w": "workdesk",
+      "p": "/ˈwɜːkdesk/",
+      "m": "工作台"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the desk",
+      "meaning": "在书桌前"
+    },
+    {
+      "pattern": "on the desk",
+      "meaning": "在桌上"
+    },
+    {
+      "pattern": "desk job",
+      "meaning": "办公室工作"
+    },
+    {
+      "pattern": "sit at a desk",
+      "meaning": "坐在桌前"
+    },
+    {
+      "pattern": "desk drawer",
+      "meaning": "桌抽屉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is studying at her {{w}}.",
+      "cn": "她在书桌前学习。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a lamp on the {{w}}.",
+      "cn": "桌上有一盏灯。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He left his keys on the {{w}}.",
+      "cn": "他把钥匙落在桌上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is by the window.",
+      "cn": "书桌在窗边。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "desk 有抽屉，table 没有",
+      "text": "desk 是带抽屉的写字桌，table 是普通桌子。",
+      "wrong": "a desk 吃饭",
+      "right": "a table 吃饭"
+    },
+    {
+      "tip": "在桌前用 at",
+      "text": "\"在书桌前\"是 at the desk。",
+      "wrong": "on the desk 指在桌面上",
+      "right": "at the desk 指在桌前"
+    },
+    {
+      "tip": "desk 可数",
+      "text": "一张桌子 a desk。",
+      "wrong": "buy desk",
+      "right": "buy a desk"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "desk",
+        "书桌（写字）",
+        "at the desk"
+      ],
+      [
+        "table",
+        "桌子（泛指）",
+        "a round table"
+      ],
+      [
+        "counter",
+        "柜台",
+        "at the counter"
+      ],
+      [
+        "bench",
+        "长凳",
+        "on the bench"
+      ],
+      [
+        "shelf",
+        "架子",
+        "on the shelf"
+      ]
+    ],
+    "chant": "书桌 desk，桌子 table，柜台 counter，长凳 bench，架子 shelf。"
+  },
+  "fills": [
+    {
+      "sentence": "She studies at her ___.",
+      "answer": "desk",
+      "hint": "书桌"
+    },
+    {
+      "sentence": "The lamp is on the ___.",
+      "answer": "desk",
+      "hint": "桌子"
+    },
+    {
+      "sentence": "We eat at the ___.",
+      "answer": "table",
+      "hint": "桌子"
+    },
+    {
+      "sentence": "He sat at the ___.",
+      "answer": "desk",
+      "hint": "书桌"
+    },
+    {
+      "sentence": "Put it in the ___ drawer.",
+      "answer": "desk",
+      "hint": "桌子的"
+    }
+  ],
+  "review": [
+    "复述女士桌前写字的画面",
+    "记平板写字台本义",
+    "分清 desk / table / counter",
+    "记住 at the desk"
+  ],
+  "writeSample": "A woman sits at a wooden desk by a window, writing with a pen, books laid out before her in a quiet room."
+}

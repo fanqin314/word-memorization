@@ -1,0 +1,207 @@
+{
+  "word": "museum",
+  "ipaUK": "mjuˈziːəm",
+  "ipaUS": "mjuˈziːəm",
+  "pos": "n.",
+  "gloss": "博物馆",
+  "skin": {
+    "name": "大厅里的恐龙骨架",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "museum（博物馆）",
+    "origin": "希腊语Mouseion 缪斯神殿",
+    "sense": "存放珍品供人观看的殿堂"
+  },
+  "scene": {
+    "main": "博物馆大厅里立着一具巨大的恐龙骨架， 参观者在下面仰头观看，拱形走廊和展柜在两侧",
+    "sub": "存放珍宝让人参观的大厅",
+    "template": "museum",
+    "labels": [
+      "dinosaur",
+      "hall"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "museum",
+      "p": "/mjuˈziːəm/",
+      "m": "博物馆"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "n.",
+      "w": "mural",
+      "p": "/ˈmjʊərəl/",
+      "m": "壁画"
+    },
+    {
+      "pos": "n.",
+      "w": "curator",
+      "p": "/kjʊˈreɪtə(r)/",
+      "m": "馆长"
+    },
+    {
+      "pos": "n.",
+      "w": "exhibit",
+      "p": "/ɪɡˈzɪbɪt/",
+      "m": "展品"
+    },
+    {
+      "pos": "n.",
+      "w": "gallery",
+      "p": "/ˈɡæləri/",
+      "m": "画廊"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a museum",
+      "meaning": "一座博物馆"
+    },
+    {
+      "pattern": "visit a museum",
+      "meaning": "参观博物馆"
+    },
+    {
+      "pattern": "museum guide",
+      "meaning": "博物馆导览"
+    },
+    {
+      "pattern": "art museum",
+      "meaning": "艺术博物馆"
+    },
+    {
+      "pattern": "museum shop",
+      "meaning": "博物馆商店"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We visited a {{w}} yesterday.",
+      "cn": "我们昨天参观了博物馆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a dinosaur in the {{w}}.",
+      "cn": "博物馆里有具恐龙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} closes at five.",
+      "cn": "博物馆五点关门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has many old things.",
+      "cn": "博物馆有很多古老物件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "museum 和 music 同源",
+      "text": "都来自缪斯，但 museum 是博物馆。",
+      "wrong": "go to music 看展",
+      "right": "go to the museum"
+    },
+    {
+      "tip": "参观博物馆用 visit",
+      "text": "visit a museum 或 go to the museum。",
+      "wrong": "go to museum 泛指",
+      "right": "go to the museum"
+    },
+    {
+      "tip": "museum 可数",
+      "text": "一座博物馆 a museum。",
+      "wrong": "a museum 泛指",
+      "right": "a museum"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "museum",
+        "博物馆（综合）",
+        "visit a museum"
+      ],
+      [
+        "gallery",
+        "画廊（艺术）",
+        "an art gallery"
+      ],
+      [
+        "exhibition",
+        "展览（活动）",
+        "an exhibition"
+      ],
+      [
+        "library",
+        "图书馆",
+        "a public library"
+      ],
+      [
+        "theater",
+        "剧院",
+        "go to the theater"
+      ]
+    ],
+    "chant": "博物馆 museum，画廊 gallery，展览 exhibition，图书馆 library，剧院 theater。"
+  },
+  "fills": [
+    {
+      "sentence": "We visited a ___ yesterday.",
+      "answer": "museum",
+      "hint": "博物馆"
+    },
+    {
+      "sentence": "The ___ has a dinosaur.",
+      "answer": "museum",
+      "hint": "博物馆"
+    },
+    {
+      "sentence": "There is an art ___.",
+      "answer": "gallery",
+      "hint": "画廊"
+    },
+    {
+      "sentence": "The ___ closes at 5 p.m.",
+      "answer": "museum",
+      "hint": "博物馆"
+    },
+    {
+      "sentence": "She works as a ___.",
+      "answer": "curator",
+      "hint": "馆长"
+    }
+  ],
+  "review": [
+    "复述博物馆大厅恐龙骨架的画面",
+    "记缪斯殿堂本义",
+    "分清 museum / gallery / exhibition",
+    "记住 visit a museum"
+  ],
+  "writeSample": "Inside a museum hall a huge dinosaur skeleton stands, visitors looking up at it, arched corridors and display cases on either side."
+}

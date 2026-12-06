@@ -1,0 +1,207 @@
+{
+  "word": "mother",
+  "ipaUK": "ˈmʌðə(r)",
+  "ipaUS": "ˈmʌðər",
+  "pos": "n.",
+  "gloss": "母亲",
+  "skin": {
+    "name": "护着骑车的孩子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "mother（母亲）",
+    "origin": "古英语 mōdor 指\"母亲\"",
+    "sense": "生养并照料孩子的人"
+  },
+  "scene": {
+    "main": "湖边的路上一位女士弯着腰，扶着正在学骑车的小孩，孩子骑在车上，她在旁边护着，阳光温暖",
+    "sub": "在旁边护着孩子的人",
+    "template": "mother",
+    "labels": [
+      "child",
+      "bicycle"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mother",
+      "p": "/ˈmʌðə(r)/",
+      "m": "母亲"
+    },
+    {
+      "pos": "n.",
+      "w": "motherland",
+      "p": "/ˈmʌðəlænd/",
+      "m": "祖国"
+    },
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə(r)/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "stepmother",
+      "p": "/ˈstepmʌðə(r)/",
+      "m": "继母"
+    },
+    {
+      "pos": "n.",
+      "w": "motherhood",
+      "p": "/ˈmʌðəhʊd/",
+      "m": "母性"
+    },
+    {
+      "pos": "v.",
+      "w": "mother",
+      "p": "/ˈmʌðə(r)/",
+      "m": "照料"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my mother",
+      "meaning": "我的母亲"
+    },
+    {
+      "pattern": "mother and child",
+      "meaning": "母子"
+    },
+    {
+      "pattern": "a working mother",
+      "meaning": "职业母亲"
+    },
+    {
+      "pattern": "Mother's Day",
+      "meaning": "母亲节"
+    },
+    {
+      "pattern": "mother tongue",
+      "meaning": "母语"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is a nurse.",
+      "cn": "我妈妈是护士。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She became a {{w}} last year.",
+      "cn": "她去年当了妈妈。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Happy {{w}} Day!",
+      "cn": "母亲节快乐！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Chinese is my {{w}} tongue.",
+      "cn": "汉语是我的母语。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mother 可指动词\"照料\"",
+      "text": "mother sb. 指像母亲般照顾。",
+      "wrong": "mothering 表照顾",
+      "right": "mother the child"
+    },
+    {
+      "tip": "mother tongue 是母语",
+      "text": "mother tongue 指出生学的语言。",
+      "wrong": "mother language 也行但 tongue 更常用",
+      "right": "mother tongue"
+    },
+    {
+      "tip": "my mother 不加 a",
+      "text": "已有 my 时不加冠词。",
+      "wrong": "a my mother",
+      "right": "my mother"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mother",
+        "母亲",
+        "my mother"
+      ],
+      [
+        "father",
+        "父亲",
+        "my father"
+      ],
+      [
+        "parent",
+        "父或母",
+        "my parents"
+      ],
+      [
+        "grandmother",
+        "祖母",
+        "my grandmother"
+      ],
+      [
+        "motherland",
+        "祖国",
+        "our motherland"
+      ]
+    ],
+    "chant": "母亲 mother，父亲 father，家长 parent，祖母 grandmother，祖国 motherland。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ cooks well.",
+      "answer": "mother",
+      "hint": "母亲"
+    },
+    {
+      "sentence": "Happy ___ Day!",
+      "answer": "Mother's",
+      "hint": "母亲的"
+    },
+    {
+      "sentence": "Chinese is my ___ tongue.",
+      "answer": "mother",
+      "hint": "母"
+    },
+    {
+      "sentence": "She ___s her students like her own kids.",
+      "answer": "mothers",
+      "hint": "照料"
+    },
+    {
+      "sentence": "He lives with his ___.",
+      "answer": "parents",
+      "hint": "父母"
+    }
+  ],
+  "review": [
+    "复述护着孩子学骑车的画面",
+    "记生养照料之人的本义",
+    "分清 mother / parent / grandmother",
+    "记住 mother tongue"
+  ],
+  "writeSample": "On a lakeside path a woman bends to support a child learning to ride a bicycle, the child pedaling ahead as she steadies him."
+}

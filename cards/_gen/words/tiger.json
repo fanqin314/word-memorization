@@ -1,0 +1,207 @@
+{
+  "word": "tiger",
+  "ipaUK": "ˈtaɪɡə(r)",
+  "ipaUS": "ˈtaɪɡər",
+  "pos": "n.",
+  "gloss": "老虎",
+  "skin": {
+    "name": "溪边老虎",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "tiger（老虎）",
+    "origin": "希腊语 tigris，原指\" tiger 兽\"",
+    "sense": "身上带条纹的大猫"
+  },
+  "scene": {
+    "main": "一头橙黑条纹的老虎低着头走到溪水边，前爪踩进水里喝水，周围是茂密的草丛和远山",
+    "sub": "溪边低头喝水的条纹大猫",
+    "template": "tiger",
+    "labels": [
+      "stripes",
+      "stream"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tiger",
+      "p": "/ˈtaɪɡə(r)/",
+      "m": "老虎"
+    },
+    {
+      "pos": "n.",
+      "w": "tigress",
+      "p": "/ˈtaɪɡres/",
+      "m": "母老虎"
+    },
+    {
+      "pos": "n.",
+      "w": "cub",
+      "p": "/kʌb/",
+      "m": "幼兽"
+    },
+    {
+      "pos": "n.",
+      "w": "lion",
+      "p": "/ˈlaɪən/",
+      "m": "狮子"
+    },
+    {
+      "pos": "n.",
+      "w": "leopard",
+      "p": "/ˈlepəd/",
+      "m": "豹"
+    },
+    {
+      "pos": "adj.",
+      "w": "tigerish",
+      "p": "/ˈtaɪɡərɪʃ/",
+      "m": "虎一般的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tiger",
+      "meaning": "一只老虎"
+    },
+    {
+      "pattern": "paper tiger",
+      "meaning": "纸老虎"
+    },
+    {
+      "pattern": "tiger cub",
+      "meaning": "虎崽"
+    },
+    {
+      "pattern": "a fierce tiger",
+      "meaning": "凶猛的老虎"
+    },
+    {
+      "pattern": "tiger stripes",
+      "meaning": "虎纹"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} is drinking at the stream.",
+      "cn": "一只老虎在溪边喝水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} has orange and black stripes.",
+      "cn": "老虎有橙黑条纹。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We saw a {{w}} in the zoo.",
+      "cn": "我们在动物园看到老虎。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} cub is small.",
+      "cn": "虎崽很小。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "母虎是 tigress",
+      "text": "老虎通称 tiger，母虎专称 tigress。",
+      "wrong": "a tiger 母虎",
+      "right": "a tigress"
+    },
+    {
+      "tip": "老虎可数",
+      "text": "一只老虎 a tiger。",
+      "wrong": "a tiger 泛指",
+      "right": "a tiger"
+    },
+    {
+      "tip": "paper tiger 是纸老虎",
+      "text": "paper tiger 指看起来凶其实弱。",
+      "wrong": "纸老虎 paper tiger 对",
+      "right": "不能写成 paper lion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tiger",
+        "老虎（条纹）",
+        "a tiger"
+      ],
+      [
+        "lion",
+        "狮子（鬃毛）",
+        "a lion"
+      ],
+      [
+        "leopard",
+        "豹（斑点）",
+        "a leopard"
+      ],
+      [
+        "cat",
+        "猫（家养）",
+        "a cat"
+      ],
+      [
+        "cub",
+        "幼兽",
+        "a tiger cub"
+      ]
+    ],
+    "chant": "老虎 tiger，狮子 lion，豹 leopard，猫 cat，幼兽 cub。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ has black stripes.",
+      "answer": "tiger",
+      "hint": "老虎"
+    },
+    {
+      "sentence": "The ___ is drinking water.",
+      "answer": "tiger",
+      "hint": "老虎"
+    },
+    {
+      "sentence": "A female ___ is called a tigress.",
+      "answer": "tiger",
+      "hint": "老虎"
+    },
+    {
+      "sentence": "We saw a ___ in the zoo.",
+      "answer": "tiger",
+      "hint": "老虎"
+    },
+    {
+      "sentence": "The ___ cub is playing.",
+      "answer": "tiger",
+      "hint": "虎崽"
+    }
+  ],
+  "review": [
+    "复述溪边低头喝水的老虎画面",
+    "记带条纹大猫的本义",
+    "分清 tiger / lion / leopard",
+    "记住 tiger 可数"
+  ],
+  "writeSample": "An orange tiger with dark stripes lowers its head to drink at a forest stream, its front paws in the water, hills beyond."
+}

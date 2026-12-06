@@ -1,0 +1,205 @@
+{
+  "word": "christmas",
+  "ipaUK": "ˈkrɪsməs",
+  "ipaUS": "ˈkrɪsməs",
+  "pos": "n.",
+  "gloss": "圣诞节",
+  "skin": {
+    "name": "圣诞树旁拆礼物",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "Christ（基督）+ mas（弥撒）",
+    "origin": "庆祝基督降生的弥撒日",
+    "sense": "一年一度家人团聚的节日"
+  },
+  "scene": {
+    "main": "屋里一棵挂满彩灯和星星的圣诞树，两个人坐在树下拆礼物，地下堆着包装盒，窗上有雪花装饰",
+    "sub": "树下的礼物和团聚的人",
+    "template": "christmas",
+    "labels": [
+      "tree",
+      "presents"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "Christmas",
+      "p": "/ˈkrɪsməs/",
+      "m": "圣诞节"
+    },
+    {
+      "pos": "n.",
+      "w": "Christmas Eve",
+      "p": "/ˈkrɪsməs iːv/",
+      "m": "平安夜"
+    },
+    {
+      "pos": "n.\",\"Christ\",\"/kraɪst/",
+      "w": "基督"
+    },
+    {
+      "pos": "n.",
+      "w": "holiday",
+      "p": "/ˈhɒlədeɪ/",
+      "m": "假日"
+    },
+    {
+      "pos": "n.",
+      "w": "festival",
+      "p": "/ˈfestɪvl/",
+      "m": "节日"
+    },
+    {
+      "pos": "n.",
+      "w": "santa",
+      "p": "/ˈsæntə/",
+      "m": "圣诞老人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "Merry Christmas",
+      "meaning": "圣诞快乐"
+    },
+    {
+      "pattern": "on Christmas Day",
+      "meaning": "在圣诞节"
+    },
+    {
+      "pattern": "Christmas tree",
+      "meaning": "圣诞树"
+    },
+    {
+      "pattern": "Christmas present",
+      "meaning": "圣诞礼物"
+    },
+    {
+      "pattern": "Christmas Eve",
+      "meaning": "平安夜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We celebrate {{w}} with family.",
+      "cn": "我们和家人一起过圣诞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Merry {{w}}!",
+      "cn": "圣诞快乐！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} tree is decorated.",
+      "cn": "圣诞树装饰好了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They exchange {{w}} presents.",
+      "cn": "他们交换圣诞礼物。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "Christmas 前一般不加 the",
+      "text": "\"在圣诞节\"是 at Christmas 或 on Christmas Day。",
+      "wrong": "on the Christmas",
+      "right": "at Christmas"
+    },
+    {
+      "tip": "Christ 与 Christmas",
+      "text": "Christ 是基督，Christmas 是圣诞节。",
+      "wrong": "Christ is a holiday",
+      "right": "Christmas is a holiday"
+    },
+    {
+      "tip": "首字母大写",
+      "text": "Christmas 是节日名，首字母大写。",
+      "wrong": "christmas tree",
+      "right": "Christmas tree"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "Christmas",
+        "圣诞节（宗教）",
+        "Merry Christmas"
+      ],
+      [
+        "holiday",
+        "假日（泛指）",
+        "a public holiday"
+      ],
+      [
+        "festival",
+        "节日（庆典）",
+        "a music festival"
+      ],
+      [
+        "Easter",
+        "复活节",
+        "at Easter"
+      ],
+      [
+        "New Year",
+        "新年",
+        "Happy New Year"
+      ]
+    ],
+    "chant": "圣诞 Christmas，假日 holiday，节庆 festival，复活节 Easter，新年 New Year。"
+  },
+  "fills": [
+    {
+      "sentence": "Merry ___, everyone!",
+      "answer": "Christmas",
+      "hint": "圣诞"
+    },
+    {
+      "sentence": "The ___ tree has lights.",
+      "answer": "Christmas",
+      "hint": "圣诞"
+    },
+    {
+      "sentence": "We have dinner on ___ Eve.",
+      "answer": "Christmas",
+      "hint": "平安夜"
+    },
+    {
+      "sentence": "They exchanged ___ presents.",
+      "answer": "Christmas",
+      "hint": "圣诞"
+    },
+    {
+      "sentence": "Spring ___ is coming.",
+      "answer": "Festival",
+      "hint": "节日"
+    }
+  ],
+  "review": [
+    "复述圣诞树旁拆礼物的画面",
+    "记基督弥撒日本义",
+    "分清 Christmas / holiday / festival",
+    "记住 Merry Christmas"
+  ],
+  "writeSample": "A decorated Christmas tree stands in a warm room while two people sit beneath it opening presents, boxes scattered around."
+}

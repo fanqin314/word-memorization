@@ -1,0 +1,207 @@
+{
+  "word": "lose",
+  "ipaUK": "luːz",
+  "ipaUS": "luːz",
+  "pos": "v.",
+  "gloss": "失去 · 迷失",
+  "skin": {
+    "name": "岸边独自站立",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "lose（失去）",
+    "origin": "古英语 losian 指\"丢失、灭亡\"",
+    "sense": "手里原本有的东西没了"
+  },
+  "scene": {
+    "main": "湖边的步道上一个人独自站着，低头望着水面，长椅空在旁边，他像是把什么弄丢了",
+    "sub": "站在岸边若有所失",
+    "template": "lose",
+    "labels": [
+      "lake",
+      "bench"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "lose",
+      "p": "/luːz/",
+      "m": "失去"
+    },
+    {
+      "pos": "n.",
+      "w": "loss",
+      "p": "/lɒs/",
+      "m": "损失"
+    },
+    {
+      "pos": "adj.",
+      "w": "lost",
+      "p": "/lɒst/",
+      "m": "迷失的"
+    },
+    {
+      "pos": "n.",
+      "w": "loser",
+      "p": "/ˈluːzə(r)/",
+      "m": "失败者"
+    },
+    {
+      "pos": "v.",
+      "w": "loosen",
+      "p": "/ˈluːsn/",
+      "m": "放松"
+    },
+    {
+      "pos": "n.",
+      "w": "losing",
+      "p": "/ˈluːzɪŋ/",
+      "m": "失败"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lose a game",
+      "meaning": "输掉比赛"
+    },
+    {
+      "pattern": "lose weight",
+      "meaning": "减肥"
+    },
+    {
+      "pattern": "lose one's way",
+      "meaning": "迷路"
+    },
+    {
+      "pattern": "lose hope",
+      "meaning": "失去希望"
+    },
+    {
+      "pattern": "lose touch",
+      "meaning": "失去联系"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Don't {{w}} your keys.",
+      "cn": "别把钥匙丢了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our team {{w}} the game.",
+      "cn": "我们队输了比赛。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I don't want to {{w}} you.",
+      "cn": "我不想失去你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} their way in the forest.",
+      "cn": "他们在森林里迷路了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lose 过去式是 lost",
+      "text": "lose-lost-lost，别写 losed。",
+      "wrong": "losed 拼写错",
+      "right": "lost"
+    },
+    {
+      "tip": "loss 是名词",
+      "text": "lose 是动词，loss 是名词\"损失\"。",
+      "wrong": "a lose of 表损失",
+      "right": "a loss of"
+    },
+    {
+      "tip": "lose 与 loose",
+      "text": "lose 是失去，loose 是松的。",
+      "wrong": "loose weight 减肥",
+      "right": "lose weight"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lose",
+        "失去（动词）",
+        "lose a game"
+      ],
+      [
+        "loss",
+        "损失（名词）",
+        "a big loss"
+      ],
+      [
+        "lost",
+        "迷失的（形容词）",
+        "get lost"
+      ],
+      [
+        "miss",
+        "错过／想念",
+        "miss the bus"
+      ],
+      [
+        "fail",
+        "失败",
+        "fail the exam"
+      ]
+    ],
+    "chant": "失去 lose，损失 loss，迷路的 lost，错过 miss，失败 fail。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ my keys.",
+      "answer": "lost",
+      "hint": "丢失"
+    },
+    {
+      "sentence": "The team ___ the match.",
+      "answer": "lost",
+      "hint": "输掉"
+    },
+    {
+      "sentence": "He wants to ___ weight.",
+      "answer": "lose",
+      "hint": "减"
+    },
+    {
+      "sentence": "They are ___ in the forest.",
+      "answer": "lost",
+      "hint": "迷路"
+    },
+    {
+      "sentence": "The company had a big ___.",
+      "answer": "loss",
+      "hint": "损失"
+    }
+  ],
+  "review": [
+    "复述岸边独自站立若有所失的画面",
+    "记手里东西没了的本义",
+    "分清 lose / loss / lost",
+    "记住 lose-lost-lost"
+  ],
+  "writeSample": "On a lakeside path a lone figure stands looking down at the water, an empty bench beside him, as if something were lost."
+}

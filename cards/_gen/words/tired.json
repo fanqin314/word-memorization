@@ -1,0 +1,207 @@
+{
+  "word": "tired",
+  "ipaUK": "ˈtaɪəd",
+  "ipaUS": "ˈtaɪərd",
+  "pos": "adj.",
+  "gloss": "疲倦的",
+  "skin": {
+    "name": "沙发上与猫打盹",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "tire（疲劳）+ -ed",
+    "origin": "tire 源自\"拉扯\"，被耗尽力气",
+    "sense": "力气用完了的状态"
+  },
+  "scene": {
+    "main": "客厅沙发上一个人歪着靠着，闭着眼打盹，脚边的猫和狗也趴着休息，阳光照进屋子",
+    "sub": "力气耗尽、歪在沙发上",
+    "template": "tired",
+    "labels": [
+      "sofa",
+      "pets"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "tired",
+      "p": "/ˈtaɪəd/",
+      "m": "疲倦的"
+    },
+    {
+      "pos": "v.",
+      "w": "tire",
+      "p": "/ˈtaɪə(r)/",
+      "m": "使疲劳"
+    },
+    {
+      "pos": "adj.",
+      "w": "tiring",
+      "p": "/ˈtaɪərɪŋ/",
+      "m": "累人的"
+    },
+    {
+      "pos": "n.",
+      "w": "tiredness",
+      "p": "/ˈtaɪədnəs/",
+      "m": "疲劳"
+    },
+    {
+      "pos": "adj.",
+      "w": "tireless",
+      "p": "/ˈtaɪətls/",
+      "m": "不知疲倦的"
+    },
+    {
+      "pos": "n.",
+      "w": "retire",
+      "p": "/rɪˈtaɪə(r)/",
+      "m": "退休"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be tired of",
+      "meaning": "对…厌烦"
+    },
+    {
+      "pattern": "feel tired",
+      "meaning": "感到累"
+    },
+    {
+      "pattern": "tired out",
+      "meaning": "累坏了"
+    },
+    {
+      "pattern": "get tired",
+      "meaning": "变累"
+    },
+    {
+      "pattern": "a tired smile",
+      "meaning": "疲惫的笑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} after the long walk.",
+      "cn": "走了长路后我很累。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was {{w}} of waiting.",
+      "cn": "她等烦了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You look {{w}}.",
+      "cn": "你看起来很累。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The trip was {{w}}.",
+      "cn": "这趟旅行很累人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tired 与 tiring",
+      "text": "tired 指人感到累，tiring 指事情累人。",
+      "wrong": "The trip was tired.",
+      "right": "The trip was tiring."
+    },
+    {
+      "tip": "be tired of 是厌烦",
+      "text": "be tired of sth.＝对某事厌烦。",
+      "wrong": "I am tired from your excuse.",
+      "right": "I am tired of your excuse."
+    },
+    {
+      "tip": "tired 是形容词",
+      "text": "tire 是动词，tired 是形容词。",
+      "wrong": "I tire today 想说累",
+      "right": "I am tired today"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tired",
+        "累的（人）",
+        "I am tired"
+      ],
+      [
+        "tiring",
+        "累人的（事）",
+        "a tiring job"
+      ],
+      [
+        "sleepy",
+        "困的",
+        "feel sleepy"
+      ],
+      [
+        "exhausted",
+        "精疲力尽的",
+        "completely exhausted"
+      ],
+      [
+        "weary",
+        "疲惫的（正式）",
+        "a weary traveler"
+      ]
+    ],
+    "chant": "人累 tired，事累 tiring，困 sleepy，精疲力尽 exhausted，疲惫 weary。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ after work.",
+      "answer": "tired",
+      "hint": "累的"
+    },
+    {
+      "sentence": "The job is ___.",
+      "answer": "tiring",
+      "hint": "累人的"
+    },
+    {
+      "sentence": "She was ___ of the noise.",
+      "answer": "tired",
+      "hint": "厌烦"
+    },
+    {
+      "sentence": "He looks ___.",
+      "answer": "sleepy",
+      "hint": "困的"
+    },
+    {
+      "sentence": "They were ___ after the long trip.",
+      "answer": "exhausted",
+      "hint": "精疲力尽"
+    }
+  ],
+  "review": [
+    "复述沙发上与宠物打盹的画面",
+    "记力气耗尽的本义",
+    "分清 tired / tiring / sleepy",
+    "记住 be tired of"
+  ],
+  "writeSample": "On a living-room sofa a person dozes propped up, eyes closed, a cat and dog resting at their feet as sunlight fills the room."
+}

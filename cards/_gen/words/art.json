@@ -1,0 +1,207 @@
+{
+  "word": "art",
+  "ipaUK": "ɑːt",
+  "ipaUS": "ɑːrt",
+  "pos": "n.",
+  "gloss": "艺术 · 美术",
+  "skin": {
+    "name": "画室里画画",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "art（艺术）",
+    "origin": "拉丁语 ars 指\"技艺、技巧\"",
+    "sense": "需要技巧的创作"
+  },
+  "scene": {
+    "main": "画室里一位女士站在画架前作画，画架上是一幅风景画，旁边摆着颜料和花瓶，窗外阳光进来",
+    "sub": "用手艺把美画出来",
+    "template": "art",
+    "labels": [
+      "easel",
+      "painting"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "art",
+      "p": "/ɑːt/",
+      "m": "艺术"
+    },
+    {
+      "pos": "n.",
+      "w": "artist",
+      "p": "/ˈɑːtɪst/",
+      "m": "艺术家"
+    },
+    {
+      "pos": "adj.",
+      "w": "artistic",
+      "p": "/ɑːˈtɪstɪk/",
+      "m": "艺术的"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "文章"
+    },
+    {
+      "pos": "n.",
+      "w": "artifact",
+      "p": "/ˈɑːtɪfækt/",
+      "m": "手工艺品"
+    },
+    {
+      "pos": "adj.",
+      "w": "artificial",
+      "p": "/ˌɑːtɪˈfɪʃl/",
+      "m": "人造的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "art class",
+      "meaning": "美术课"
+    },
+    {
+      "pattern": "work of art",
+      "meaning": "艺术品"
+    },
+    {
+      "pattern": "art gallery",
+      "meaning": "画廊"
+    },
+    {
+      "pattern": "art history",
+      "meaning": "艺术史"
+    },
+    {
+      "pattern": "modern art",
+      "meaning": "现代艺术"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She studies {{w}} at school.",
+      "cn": "她在学校学美术。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The painting is a work of {{w}}.",
+      "cn": "这幅画是件艺术品。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We visited an {{w}} gallery.",
+      "cn": "我们参观了画廊。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a love of {{w}}.",
+      "cn": "他热爱艺术。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "art 泛指艺术不可数",
+      "text": "\"艺术\"泛指不可数，一门艺术才用 an art。",
+      "wrong": "an art 泛指艺术",
+      "right": "art"
+    },
+    {
+      "tip": "artist 是艺术家",
+      "text": "art 是艺术，artist 是做艺术的人。",
+      "wrong": "She is an art.",
+      "right": "She is an artist."
+    },
+    {
+      "tip": "artificial 是人造的",
+      "text": "art 加 -ificial 变\"人造的\"。",
+      "wrong": "artificial flower 真花",
+      "right": "artificial flower 假花"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "art",
+        "艺术（创作）",
+        "study art"
+      ],
+      [
+        "artist",
+        "艺术家",
+        "a famous artist"
+      ],
+      [
+        "article",
+        "文章",
+        "an article"
+      ],
+      [
+        "craft",
+        "手艺",
+        "a craft"
+      ],
+      [
+        "painting",
+        "绘画作品",
+        "a painting"
+      ]
+    ],
+    "chant": "艺术 art，艺术家 artist，文章 article，手艺 craft，画作 painting。"
+  },
+  "fills": [
+    {
+      "sentence": "She is studying ___ at university.",
+      "answer": "art",
+      "hint": "艺术"
+    },
+    {
+      "sentence": "He is a famous ___.",
+      "answer": "artist",
+      "hint": "艺术家"
+    },
+    {
+      "sentence": "This is a work of ___.",
+      "answer": "art",
+      "hint": "艺术"
+    },
+    {
+      "sentence": "These are plastic, not real — they are ___.",
+      "answer": "artificial",
+      "hint": "人造的"
+    },
+    {
+      "sentence": "We went to an ___ gallery.",
+      "answer": "art",
+      "hint": "艺术的"
+    }
+  ],
+  "review": [
+    "复述画室里女士在画架前作画的画面",
+    "记技艺创作的本义",
+    "分清 art / artist / article",
+    "记住 art 泛指不可数"
+  ],
+  "writeSample": "In a sunlit studio a woman works at an easel on a landscape painting, pigments and a vase of flowers arranged beside her."
+}

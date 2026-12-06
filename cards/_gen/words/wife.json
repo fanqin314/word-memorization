@@ -1,0 +1,207 @@
+{
+  "word": "wife",
+  "ipaUK": "waɪf",
+  "ipaUS": "waɪf",
+  "pos": "n.",
+  "gloss": "妻子",
+  "skin": {
+    "name": "户外相拥的一对",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wife（妻子）",
+    "origin": "古英语 wīf 指\"女人、妻子\"",
+    "sense": "结婚后的女方"
+  },
+  "scene": {
+    "main": "户外花园里一对男女面对面相拥，女士穿着浅色裙子，男士穿深色西装，背景是花架和蓝天",
+    "sub": "并肩生活的那一半",
+    "template": "wife",
+    "labels": [
+      "couple",
+      "garden"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wife",
+      "p": "/waɪf/",
+      "m": "妻子"
+    },
+    {
+      "pos": "n.",
+      "w": "husband",
+      "p": "/ˈhʌzbənd/",
+      "m": "丈夫"
+    },
+    {
+      "pos": "n.",
+      "w": "wives",
+      "p": "/waɪvz/",
+      "m": "妻子们（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "spouse",
+      "p": "/spaʊs/",
+      "m": "配偶"
+    },
+    {
+      "pos": "n.",
+      "w": "marriage",
+      "p": "/ˈmærɪdʒ/",
+      "m": "婚姻"
+    },
+    {
+      "pos": "v.",
+      "w": "marry",
+      "p": "/ˈmæri/",
+      "m": "结婚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my wife",
+      "meaning": "我的妻子"
+    },
+    {
+      "pattern": "wife and husband",
+      "meaning": "夫妻"
+    },
+    {
+      "pattern": "a good wife",
+      "meaning": "好妻子"
+    },
+    {
+      "pattern": "executive wife",
+      "meaning": "职业女性妻子（旧）"
+    },
+    {
+      "pattern": "future wife",
+      "meaning": "未来的妻子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is a teacher.",
+      "cn": "我妻子是老师。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He and his {{w}} run a shop.",
+      "cn": "他和妻子经营一家店。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His {{w}} is waiting outside.",
+      "cn": "他妻子在外面等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They became husband and {{w}}.",
+      "cn": "他们成了夫妻。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wife 复数是 wives",
+      "text": "wife 变复数把 f 改 v 加 es：wives。",
+      "wrong": "wifes 拼写错",
+      "right": "wives"
+    },
+    {
+      "tip": "wife 特指女方",
+      "text": "wife 是妻子，husband 是丈夫，spouse 不分性别。",
+      "wrong": "a wife 指丈夫",
+      "right": "a husband"
+    },
+    {
+      "tip": "my wife 不加 a",
+      "text": "已有物主代词 my 时不加冠词。",
+      "wrong": "a my wife",
+      "right": "my wife"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wife",
+        "妻子",
+        "my wife"
+      ],
+      [
+        "husband",
+        "丈夫",
+        "her husband"
+      ],
+      [
+        "spouse",
+        "配偶（不分性别）",
+        "my spouse"
+      ],
+      [
+        "partner",
+        "伴侣",
+        "a partner"
+      ],
+      [
+        "marriage",
+        "婚姻",
+        "a happy marriage"
+      ]
+    ],
+    "chant": "妻子 wife，丈夫 husband，配偶 spouse，伴侣 partner，婚姻 marriage。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is a doctor.",
+      "answer": "wife",
+      "hint": "妻子"
+    },
+    {
+      "sentence": "His ___ is called Mary.",
+      "answer": "wife",
+      "hint": "妻子"
+    },
+    {
+      "sentence": "They are husband and ___.",
+      "answer": "wife",
+      "hint": "妻子"
+    },
+    {
+      "sentence": "Their ___ are here.",
+      "answer": "wives",
+      "hint": "妻子们"
+    },
+    {
+      "sentence": "She is my business ___.",
+      "answer": "partner",
+      "hint": "伙伴"
+    }
+  ],
+  "review": [
+    "复述花园里相拥的一对的画面",
+    "记住 wives 复数变化",
+    "分清 wife / husband / spouse",
+    "记住 my wife 不加 a"
+  ],
+  "writeSample": "In a garden a couple faces each other in an embrace, the woman in a light dress and the man in a dark suit, flowers behind them."
+}

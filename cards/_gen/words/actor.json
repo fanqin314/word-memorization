@@ -1,0 +1,207 @@
+{
+  "word": "actor",
+  "ipaUK": "ˈæktə(r)",
+  "ipaUS": "ˈæktər",
+  "pos": "n.",
+  "gloss": "演员",
+  "skin": {
+    "name": "舞台上表演",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "act（表演）+ -or（人）",
+    "origin": "做戏给人看的人",
+    "sense": "在台上扮演角色的人"
+  },
+  "scene": {
+    "main": "舞台上一位穿着红色戏服的人张开双臂表演，背景是布景和聚光灯，姿态夸张投入",
+    "sub": "在台上演给别人看的人",
+    "template": "actor",
+    "labels": [
+      "stage",
+      "costume"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə(r)/",
+      "m": "演员"
+    },
+    {
+      "pos": "n.",
+      "w": "actress",
+      "p": "/ˈæktrəs/",
+      "m": "女演员"
+    },
+    {
+      "pos": "v.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "表演"
+    },
+    {
+      "pos": "n.",
+      "w": "acting",
+      "p": "/ˈæktɪŋ/",
+      "m": "演技"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "adj.",
+      "w": "active",
+      "p": "/ˈæktɪv/",
+      "m": "活跃的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a film actor",
+      "meaning": "电影演员"
+    },
+    {
+      "pattern": "a good actor",
+      "meaning": "好演员"
+    },
+    {
+      "pattern": "actor and actress",
+      "meaning": "男女演员"
+    },
+    {
+      "pattern": "lead actor",
+      "meaning": "主演"
+    },
+    {
+      "pattern": "stage actor",
+      "meaning": "舞台演员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a famous {{w}}.",
+      "cn": "他是著名演员。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} played the role well.",
+      "cn": "演员把这个角色演好了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She wants to be an {{w}}.",
+      "cn": "她想当演员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All the {{w}} took a bow.",
+      "cn": "所有演员都鞠躬谢幕。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "男演员 actor，女演员 actress",
+      "text": "actor 现也可通指，但传统女演员用 actress。",
+      "wrong": "a actress 冠词错",
+      "right": "an actress"
+    },
+    {
+      "tip": "actor 来自 act",
+      "text": "act 是表演，actor 是表演的人。",
+      "wrong": "He acts a role 对",
+      "right": "He actor a role 错"
+    },
+    {
+      "tip": "actor 可数",
+      "text": "一位演员 an actor。",
+      "wrong": "a actor",
+      "right": "an actor"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "actor",
+        "演员（男／通称）",
+        "a film actor"
+      ],
+      [
+        "actress",
+        "女演员",
+        "a famous actress"
+      ],
+      [
+        "player",
+        "运动员／演员",
+        "a player"
+      ],
+      [
+        "director",
+        "导演",
+        "a director"
+      ],
+      [
+        "singer",
+        "歌手",
+        "a singer"
+      ]
+    ],
+    "chant": "演员 actor，女演员 actress，导演 director，歌手 singer，运动员 player。"
+  },
+  "fills": [
+    {
+      "sentence": "He is a famous ___.",
+      "answer": "actor",
+      "hint": "演员"
+    },
+    {
+      "sentence": "She is a talented ___.",
+      "answer": "actress",
+      "hint": "女演员"
+    },
+    {
+      "sentence": "The ___ on stage is excellent.",
+      "answer": "actor",
+      "hint": "演员"
+    },
+    {
+      "sentence": "He wants to ___ in a film.",
+      "answer": "act",
+      "hint": "表演"
+    },
+    {
+      "sentence": "The ___ directed the movie.",
+      "answer": "director",
+      "hint": "导演"
+    }
+  ],
+  "review": [
+    "复述舞台红衣人张开双臂表演的画面",
+    "记做戏之人的本义",
+    "分清 actor / actress / director",
+    "记住 an actor"
+  ],
+  "writeSample": "On a stage a performer in a red costume spreads his arms in an expressive pose, stage sets and lights behind him."
+}

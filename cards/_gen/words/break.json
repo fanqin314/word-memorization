@@ -1,0 +1,207 @@
+{
+  "word": "break",
+  "ipaUK": "breɪk",
+  "ipaUS": "breɪk",
+  "pos": "v./n.",
+  "gloss": "打破 · 休息",
+  "skin": {
+    "name": "地上打碎的盘子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "break（打破）",
+    "origin": "古英语 brecan 指\"破碎\"",
+    "sense": "完整的东西裂成几块"
+  },
+  "scene": {
+    "main": "地上的一只手正伸向摔碎的盘子，碎片散落一地，能看到裂纹和碎片边缘，像刚发生不久",
+    "sub": "完整的东西碎成几片",
+    "template": "break",
+    "labels": [
+      "plate",
+      "pieces"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "break",
+      "p": "/breɪk/",
+      "m": "打破"
+    },
+    {
+      "pos": "n.",
+      "w": "break",
+      "p": "/breɪk/",
+      "m": "休息"
+    },
+    {
+      "pos": "adj.",
+      "w": "broken",
+      "p": "/ˈbrəʊkən/",
+      "m": "破的"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "breakdown",
+      "p": "/ˈbreɪkdaʊn/",
+      "m": "崩溃"
+    },
+    {
+      "pos": "v.",
+      "w": "breakthrough",
+      "p": "/ˈbreɪkθruː/",
+      "m": "突破"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "break a window",
+      "meaning": "打破窗户"
+    },
+    {
+      "pattern": "take a break",
+      "meaning": "休息一下"
+    },
+    {
+      "pattern": "break the law",
+      "meaning": "违法"
+    },
+    {
+      "pattern": "break down",
+      "meaning": "出故障"
+    },
+    {
+      "pattern": "break a record",
+      "meaning": "破纪录"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Be careful not to {{w}} the plate.",
+      "cn": "小心别把盘子摔了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let's take a {{w}}.",
+      "cn": "我们休息一下吧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The glass was {{w}}en.",
+      "cn": "玻璃杯碎了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He hopes to {{w}} the record.",
+      "cn": "他希望打破纪录。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "break 过去式 broke",
+      "text": "break-broke-broken，别写 breaked。",
+      "wrong": "breaked 拼写错",
+      "right": "broke"
+    },
+    {
+      "tip": "break 既是打破也是休息",
+      "text": "break the glass 是打碎，take a break 是休息。",
+      "wrong": "take a break 指打断",
+      "right": "take a break 指休息"
+    },
+    {
+      "tip": "breakfast 是早餐",
+      "text": "break＋fast 打破一夜禁食＝早餐。",
+      "wrong": "have a break 吃早餐",
+      "right": "have breakfast"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "break",
+        "打破／休息",
+        "take a break"
+      ],
+      [
+        "broken",
+        "破了的（形容词）",
+        "a broken cup"
+      ],
+      [
+        "crack",
+        "裂开（未碎）",
+        "a cracked wall"
+      ],
+      [
+        "smash",
+        "砸碎（猛烈）",
+        "smash a glass"
+      ],
+      [
+        "rest",
+        "休息（名词）",
+        "have a rest"
+      ]
+    ],
+    "chant": "打破 break，破了的 broken，裂开 crack，砸碎 smash，休息 rest。"
+  },
+  "fills": [
+    {
+      "sentence": "Don't ___ the glass.",
+      "answer": "break",
+      "hint": "打破"
+    },
+    {
+      "sentence": "The cup is ___.",
+      "answer": "broken",
+      "hint": "破的"
+    },
+    {
+      "sentence": "Let's have a ___.",
+      "answer": "break",
+      "hint": "休息"
+    },
+    {
+      "sentence": "He ___ the record last year.",
+      "answer": "broke",
+      "hint": "打破"
+    },
+    {
+      "sentence": "The car ___ down on the way.",
+      "answer": "broke",
+      "hint": "出故障"
+    }
+  ],
+  "review": [
+    "复述地上打碎盘子的画面",
+    "记完整变碎块本义",
+    "分清 break / broken / crack",
+    "记住 break-broke-broken"
+  ],
+  "writeSample": "A hand reaches toward a shattered plate on the floor, fragments scattered around as if the break had just happened."
+}

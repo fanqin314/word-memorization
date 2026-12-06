@@ -1,0 +1,207 @@
+{
+  "word": "egg",
+  "ipaUK": "eɡ",
+  "ipaUS": "eɡ",
+  "pos": "n.",
+  "gloss": "蛋 · 鸡蛋",
+  "skin": {
+    "name": "巢里孵蛋的母鸡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "egg（蛋）",
+    "origin": "古英语 æg 指\"蛋\"",
+    "sense": "从壳里孵出小生命的圆物"
+  },
+  "scene": {
+    "main": "草窝里一只红棕色的母鸡卧在几枚浅色鸡蛋上孵蛋，阳光照在窝边，旁边还有一枚蛋",
+    "sub": "卧在蛋上孵小生命",
+    "template": "egg",
+    "labels": [
+      "hen",
+      "nest"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "egg",
+      "p": "/eɡ/",
+      "m": "蛋"
+    },
+    {
+      "pos": "n.",
+      "w": "eggshell",
+      "p": "/ˈeɡʃel/",
+      "m": "蛋壳"
+    },
+    {
+      "pos": "n.",
+      "w": "egg yolk",
+      "p": "/eɡ jəʊk/",
+      "m": "蛋黄"
+    },
+    {
+      "pos": "n.",
+      "w": "egg white",
+      "p": "/eɡ waɪt/",
+      "m": "蛋白"
+    },
+    {
+      "pos": "n.",
+      "w": "omelette",
+      "p": "/ˈɒmlət/",
+      "m": "煎蛋卷"
+    },
+    {
+      "pos": "n.",
+      "w": "nest",
+      "p": "/nest/",
+      "m": "巢"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a boiled egg",
+      "meaning": "煮鸡蛋"
+    },
+    {
+      "pattern": "fried egg",
+      "meaning": "煎蛋"
+    },
+    {
+      "pattern": "egg shell",
+      "meaning": "蛋壳"
+    },
+    {
+      "pattern": "lay eggs",
+      "meaning": "下蛋"
+    },
+    {
+      "pattern": "egg yolk",
+      "meaning": "蛋黄"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hen is sitting on her {{w}}s.",
+      "cn": "母鸡卧在蛋上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I had a boiled {{w}} for breakfast.",
+      "cn": "我早餐吃了个煮蛋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How many {{w}}s are there?",
+      "cn": "有几个蛋？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Birds build nests to lay {{w}}.",
+      "cn": "鸟筑巢下蛋。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "egg 是可数名词",
+      "text": "一个蛋 an egg，注意 an。",
+      "wrong": "a egg",
+      "right": "an egg"
+    },
+    {
+      "tip": "lay 与 lie",
+      "text": "\"下蛋\"是 lay eggs，lay 的过去式 laid。",
+      "wrong": "The hen lied an egg.",
+      "right": "The hen laid an egg."
+    },
+    {
+      "tip": "egg 泛指鸡蛋也可数",
+      "text": "泛指鸡蛋时 eggs 可数。",
+      "wrong": "I like egg 表习惯",
+      "right": "I like eggs"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "egg",
+        "蛋",
+        "an egg"
+      ],
+      [
+        "nest",
+        "巢",
+        "a bird's nest"
+      ],
+      [
+        "hen",
+        "母鸡",
+        "a hen"
+      ],
+      [
+        "yolk",
+        "蛋黄",
+        "the egg yolk"
+      ],
+      [
+        "shell",
+        "壳",
+        "an eggshell"
+      ]
+    ],
+    "chant": "蛋 egg，巢 nest，母鸡 hen，蛋黄 yolk，壳 shell。"
+  },
+  "fills": [
+    {
+      "sentence": "I ate an ___ for breakfast.",
+      "answer": "egg",
+      "hint": "蛋"
+    },
+    {
+      "sentence": "The hen ___ an egg.",
+      "answer": "laid",
+      "hint": "下蛋"
+    },
+    {
+      "sentence": "Birds build a ___.",
+      "answer": "nest",
+      "hint": "巢"
+    },
+    {
+      "sentence": "The ___ is yellow.",
+      "answer": "yolk",
+      "hint": "蛋黄"
+    },
+    {
+      "sentence": "Be careful with the ___.",
+      "answer": "eggshell",
+      "hint": "蛋壳"
+    }
+  ],
+  "review": [
+    "复述母鸡卧在蛋上孵蛋的画面",
+    "记孵出小生命的本义",
+    "分清 egg / nest / hen",
+    "记住 an egg"
+  ],
+  "writeSample": "In a straw nest a reddish hen sits on several pale eggs, warming them in the sun, one more egg resting nearby."
+}

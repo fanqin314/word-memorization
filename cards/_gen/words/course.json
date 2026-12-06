@@ -1,0 +1,207 @@
+{
+  "word": "course",
+  "ipaUK": "kɔːs",
+  "ipaUS": "kɔːrs",
+  "pos": "n.",
+  "gloss": "课程 · 一道菜",
+  "skin": {
+    "name": "教室里上课",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "course（课程）",
+    "origin": "拉丁语 cursus 指\"跑、进程\"",
+    "sense": "要跑完的一段学习进程"
+  },
+  "scene": {
+    "main": "教室里一位老师站在学生中间讲课，学生围坐成圈举手发言，窗外阳光照进来",
+    "sub": "按进程一步步学",
+    "template": "course",
+    "labels": [
+      "teacher",
+      "students"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "course",
+      "p": "/kɔːs/",
+      "m": "课程"
+    },
+    {
+      "pos": "n.",
+      "w": "curriculum",
+      "p": "/kəˈrɪkjələm/",
+      "m": "课程表"
+    },
+    {
+      "pos": "n.",
+      "w": "coursework",
+      "p": "/ˈkɔːswɜːk/",
+      "m": "课程作业"
+    },
+    {
+      "pos": "n.",
+      "w": "class",
+      "p": "/klɑːs/",
+      "m": "班级"
+    },
+    {
+      "pos": "n.",
+      "w": "lesson",
+      "p": "/ˈlesn/",
+      "m": "一节课"
+    },
+    {
+      "pos": "v.",
+      "w": "pursue",
+      "p": "/pəˈsjuː/",
+      "m": "追求"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a course",
+      "meaning": "修一门课"
+    },
+    {
+      "pattern": "of course",
+      "meaning": "当然"
+    },
+    {
+      "pattern": "a course in English",
+      "meaning": "英语课"
+    },
+    {
+      "pattern": "main course",
+      "meaning": "主菜"
+    },
+    {
+      "pattern": "course book",
+      "meaning": "教材"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am taking an English {{w}}.",
+      "cn": "我在上一门英语课。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Of {{w}} I will help you.",
+      "cn": "当然我会帮你。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts next week.",
+      "cn": "课下周开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The main {{w}} was fish.",
+      "cn": "主菜是鱼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "course 既指课也指菜",
+      "text": "a course 可指课程，也可指一道菜，main course 是主菜。",
+      "wrong": "main course 主课程",
+      "right": "main course 主菜"
+    },
+    {
+      "tip": "of course 是固定短语",
+      "text": "of course 表\"当然\"，中间不加 a。",
+      "wrong": "of a course",
+      "right": "of course"
+    },
+    {
+      "tip": "修课用 take",
+      "text": "\"修一门课\"是 take a course。",
+      "wrong": "do a course 不自然",
+      "right": "take a course"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "course",
+        "课程（系统）",
+        "take a course"
+      ],
+      [
+        "class",
+        "班级／一节课",
+        "in class"
+      ],
+      [
+        "lesson",
+        "一节课（内容）",
+        "a piano lesson"
+      ],
+      [
+        "subject",
+        "学科",
+        "my favorite subject"
+      ],
+      [
+        "curriculum",
+        "全部课程",
+        "the school curriculum"
+      ]
+    ],
+    "chant": "课程 course，班级 class，一课 lesson，学科 subject，总课程 curriculum。"
+  },
+  "fills": [
+    {
+      "sentence": "I want to take a ___ in French.",
+      "answer": "course",
+      "hint": "课程"
+    },
+    {
+      "sentence": "Of ___ you can come.",
+      "answer": "course",
+      "hint": "当然"
+    },
+    {
+      "sentence": "The main ___ is chicken.",
+      "answer": "course",
+      "hint": "一道菜"
+    },
+    {
+      "sentence": "The ___ begins in September.",
+      "answer": "course",
+      "hint": "课程"
+    },
+    {
+      "sentence": "We have a math ___.",
+      "answer": "lesson",
+      "hint": "一节课"
+    }
+  ],
+  "review": [
+    "复述老师讲课学生围坐的画面",
+    "记要跑完的进程本义",
+    "分清 course / class / lesson",
+    "记住 take a course"
+  ],
+  "writeSample": "In a sunlit classroom a teacher stands among students seated in a circle, several raising their hands as the lesson unfolds."
+}

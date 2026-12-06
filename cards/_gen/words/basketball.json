@@ -1,0 +1,207 @@
+{
+  "word": "basketball",
+  "ipaUK": "ˈbɑːskɪtbɔːl",
+  "ipaUS": "ˈbæskɪtbɔːl",
+  "pos": "n.",
+  "gloss": "篮球",
+  "skin": {
+    "name": "投篮瞬间",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "basket（篮子）+ ball（球）",
+    "origin": "把球投进高处的篮筐",
+    "sense": "往篮子里投的球"
+  },
+  "scene": {
+    "main": "球场上一个人跳起来把球举过头顶投向篮筐，另一个人张开手想拦，地面画着白色场线",
+    "sub": "把球送进高高的篮筐",
+    "template": "basketball",
+    "labels": [
+      "hoop",
+      "court"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "basketball",
+      "p": "/ˈbɑːskɪtbɔːl/",
+      "m": "篮球"
+    },
+    {
+      "pos": "n.",
+      "w": "basket",
+      "p": "/ˈbɑːskɪt/",
+      "m": "篮子"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "volleyball",
+      "p": "/ˈvɒlibɔːl/",
+      "m": "排球"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə(r)/",
+      "m": "运动员"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play basketball",
+      "meaning": "打篮球"
+    },
+    {
+      "pattern": "a basketball game",
+      "meaning": "篮球赛"
+    },
+    {
+      "pattern": "basketball court",
+      "meaning": "篮球场"
+    },
+    {
+      "pattern": "shoot a basket",
+      "meaning": "投篮"
+    },
+    {
+      "pattern": "basketball team",
+      "meaning": "篮球队"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He plays {{w}} after school.",
+      "cn": "他放学后打篮球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} match was exciting.",
+      "cn": "篮球赛很精彩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is on the {{w}} team.",
+      "cn": "她在篮球队。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They met on the {{w}} court.",
+      "cn": "他们在篮球场见面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "球类运动前不加冠词",
+      "text": "play basketball 中间不加 the。",
+      "wrong": "play the basketball",
+      "right": "play basketball"
+    },
+    {
+      "tip": "basketball 也可指球本身",
+      "text": "作\"球\"时可数 a basketball，作\"运动\"时不可数。",
+      "wrong": "play a basketball 表运动",
+      "right": "play basketball"
+    },
+    {
+      "tip": "basket 是篮子",
+      "text": "basketball 里的 basket 指篮筐，不是装东西的篮。",
+      "wrong": "throw into a basket 投篮",
+      "right": "shoot a basket"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "football",
+        "足球",
+        "play football"
+      ],
+      [
+        "volleyball",
+        "排球",
+        "play volleyball"
+      ],
+      [
+        "baseball",
+        "棒球",
+        "play baseball"
+      ],
+      [
+        "ball",
+        "球（总称）",
+        "a ball"
+      ]
+    ],
+    "chant": "篮球 basketball，足球 football，排球 volleyball，棒球 baseball，球 ball。"
+  },
+  "fills": [
+    {
+      "sentence": "They play ___ after class.",
+      "answer": "basketball",
+      "hint": "篮球"
+    },
+    {
+      "sentence": "The ___ court is outside.",
+      "answer": "basketball",
+      "hint": "篮球场"
+    },
+    {
+      "sentence": "He bought a new ___.",
+      "answer": "basketball",
+      "hint": "篮球"
+    },
+    {
+      "sentence": "She shoots a ___ well.",
+      "answer": "basket",
+      "hint": "投篮"
+    },
+    {
+      "sentence": "We watched a ___ game.",
+      "answer": "basketball",
+      "hint": "篮球赛"
+    }
+  ],
+  "review": [
+    "复述跳起投篮的画面",
+    "记篮子＋球的本义",
+    "分清球类名词前不加冠词",
+    "记住 play basketball"
+  ],
+  "writeSample": "On an outdoor court a player leaps with the ball raised toward the hoop, another reaching up to block the shot."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "sweater",
+  "ipaUK": "ˈswetə(r)",
+  "ipaUS": "ˈswetər",
+  "pos": "n.",
+  "gloss": "毛衣",
+  "skin": {
+    "name": "窗边穿毛衣",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sweat（汗）+ -er",
+    "origin": "sweat 出汗＋er 表物",
+    "sense": "穿着让人出汗的暖衣"
+  },
+  "scene": {
+    "main": "窗边一位女士双臂交叉抱在胸前，身上穿着绿色针织毛衣，窗外是冬天的树，玻璃上有雾气",
+    "sub": "针织的暖和上衣",
+    "template": "sweater",
+    "labels": [
+      "knit",
+      "winter"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sweater",
+      "p": "/ˈswetə(r)/",
+      "m": "毛衣"
+    },
+    {
+      "pos": "n.",
+      "w": "sweat",
+      "p": "/swet/",
+      "m": "汗"
+    },
+    {
+      "pos": "v.",
+      "w": "sweat",
+      "p": "/swet/",
+      "m": "出汗"
+    },
+    {
+      "pos": "n.",
+      "w": "jumper",
+      "p": "/ˈdʒʌmpə(r)/",
+      "m": "毛衣（英式）"
+    },
+    {
+      "pos": "n.",
+      "w": "cardigan",
+      "p": "/ˈkɑːdɪɡən/",
+      "m": "开衫"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweaty",
+      "p": "/ˈsweti/",
+      "m": "出汗的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wool sweater",
+      "meaning": "羊毛衫"
+    },
+    {
+      "pattern": "wear a sweater",
+      "meaning": "穿毛衣"
+    },
+    {
+      "pattern": "a sweater and jeans",
+      "meaning": "毛衣牛仔裤"
+    },
+    {
+      "pattern": "knit a sweater",
+      "meaning": "织毛衣"
+    },
+    {
+      "pattern": "a warm sweater",
+      "meaning": "暖和的毛衣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a green {{w}}.",
+      "cn": "她穿着绿毛衣。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I knitted a {{w}} for my brother.",
+      "cn": "我给弟弟织了件毛衣。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put on a {{w}}, it is cold.",
+      "cn": "穿上毛衣，天冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is made of wool.",
+      "cn": "这件毛衣是羊毛的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sweater 英式常叫 jumper",
+      "text": "英式 jumper 就是毛衣，美式 sweater 通用。",
+      "wrong": "英式常说 sweater",
+      "right": "英式常说 jumper"
+    },
+    {
+      "tip": "sweat 是汗",
+      "text": "sweater 名字里有 sweat，但指毛衣。",
+      "wrong": "wear sweat 衣",
+      "right": "wear a sweater"
+    },
+    {
+      "tip": "a sweater 可数",
+      "text": "一件毛衣 a sweater。",
+      "wrong": "wear sweater",
+      "right": "wear a sweater"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sweater",
+        "毛衣（美式）",
+        "a wool sweater"
+      ],
+      [
+        "jumper",
+        "毛衣（英式）",
+        "a jumper"
+      ],
+      [
+        "cardigan",
+        "开衫",
+        "a cardigan"
+      ],
+      [
+        "coat",
+        "外套",
+        "a winter coat"
+      ],
+      [
+        "shirt",
+        "衬衫",
+        "a cotton shirt"
+      ]
+    ],
+    "chant": "毛衣 sweater，英式 jumper，开衫 cardigan，外套 coat，衬衫 shirt。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a green ___.",
+      "answer": "sweater",
+      "hint": "毛衣"
+    },
+    {
+      "sentence": "It is cold — put on a ___.",
+      "answer": "sweater",
+      "hint": "毛衣"
+    },
+    {
+      "sentence": "He knitted a ___.",
+      "answer": "jumper",
+      "hint": "毛衣"
+    },
+    {
+      "sentence": "This ___ is made of wool.",
+      "answer": "sweater",
+      "hint": "毛衣"
+    },
+    {
+      "sentence": "After running he was ___.",
+      "answer": "sweaty",
+      "hint": "出汗的"
+    }
+  ],
+  "review": [
+    "复述女士窗边穿绿毛衣的画面",
+    "记让人出汗的暖衣本义",
+    "分清 sweater / jumper / cardigan",
+    "记住 a sweater"
+  ],
+  "writeSample": "By a window a woman in a green knitted sweater holds her arms crossed, winter trees outside and a faint mist on the glass."
+}

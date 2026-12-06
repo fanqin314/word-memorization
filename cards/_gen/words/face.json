@@ -1,0 +1,207 @@
+{
+  "word": "face",
+  "ipaUK": "feɪs",
+  "ipaUS": "feɪs",
+  "pos": "n./v.",
+  "gloss": "脸 · 面对",
+  "skin": {
+    "name": "镜中看脸",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "face（脸）",
+    "origin": "拉丁语 facies 指\"外貌、脸\"",
+    "sense": "朝外给人看的那一面"
+  },
+  "scene": {
+    "main": "镜前一位女士双手轻轻托着脸，仔细端详镜子里的自己，桌上摆着小瓶子和首饰",
+    "sub": "照着镜子看自己的脸",
+    "template": "face",
+    "labels": [
+      "mirror",
+      "portrait"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "face",
+      "p": "/feɪs/",
+      "m": "脸"
+    },
+    {
+      "pos": "v.",
+      "w": "face",
+      "p": "/feɪs/",
+      "m": "面对"
+    },
+    {
+      "pos": "adj.",
+      "w": "facial",
+      "p": "/ˈfeɪʃl/",
+      "m": "面部的"
+    },
+    {
+      "pos": "n.",
+      "w": "surface",
+      "p": "/ˈsɜːfɪs/",
+      "m": "表面"
+    },
+    {
+      "pos": "v.",
+      "w": "replace",
+      "p": "/rɪˈpleɪs/",
+      "m": "取代"
+    },
+    {
+      "pos": "n.",
+      "w": "facade",
+      "p": "/fəˈsɑːd/",
+      "m": "正面"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "face to face",
+      "meaning": "面对面"
+    },
+    {
+      "pattern": "make a face",
+      "meaning": "做鬼脸"
+    },
+    {
+      "pattern": "in the face of",
+      "meaning": "面对"
+    },
+    {
+      "pattern": "face the truth",
+      "meaning": "面对现实"
+    },
+    {
+      "pattern": "a smile on her face",
+      "meaning": "脸上的笑容"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She looked at her {{w}} in the mirror.",
+      "cn": "她照镜子看自己的脸。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} the problem.",
+      "cn": "我们必须面对问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He made a funny {{w}}.",
+      "cn": "他做了个鬼脸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There was a smile on her {{w}}.",
+      "cn": "她脸上带着笑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "face 作动词是\"面对\"",
+      "text": "face the problem＝面对问题，不是\"给问题做脸\"。",
+      "wrong": "face to the problem",
+      "right": "face the problem"
+    },
+    {
+      "tip": "in the face of 是固定短语",
+      "text": "in the face of danger＝面对危险。",
+      "wrong": "in face of danger",
+      "right": "in the face of danger"
+    },
+    {
+      "tip": " facial 是形容词",
+      "text": "facial 指面部的，face 是名词。",
+      "wrong": "a facial expression",
+      "right": "a facial expression"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "face",
+        "脸／面对",
+        "face the truth"
+      ],
+      [
+        "look",
+        "看（动作）",
+        "look at me"
+      ],
+      [
+        "appearance",
+        "外貌",
+        "a neat appearance"
+      ],
+      [
+        "surface",
+        "表面",
+        "the surface of water"
+      ],
+      [
+        "mask",
+        "面具",
+        "wear a mask"
+      ]
+    ],
+    "chant": "脸用 face，看 look，外貌 appearance，表面 surface，面具 mask。"
+  },
+  "fills": [
+    {
+      "sentence": "She washed her ___ and went out.",
+      "answer": "face",
+      "hint": "脸"
+    },
+    {
+      "sentence": "We must ___ the truth.",
+      "answer": "face",
+      "hint": "面对"
+    },
+    {
+      "sentence": "He made a funny ___.",
+      "answer": "face",
+      "hint": "鬼脸"
+    },
+    {
+      "sentence": "There was a smile on her ___.",
+      "answer": "face",
+      "hint": "脸"
+    },
+    {
+      "sentence": "This is only the ___ of the building.",
+      "answer": "facade",
+      "hint": "正面"
+    }
+  ],
+  "review": [
+    "复述女士镜前端详脸的画面",
+    "记朝外那一面的本义",
+    "分清 face / look / appearance",
+    "记住 face 作动词"
+  ],
+  "writeSample": "Before a mirror a woman gently holds her face, studying her reflection, small bottles and jewelry arranged on the table."
+}

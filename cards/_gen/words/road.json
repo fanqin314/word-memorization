@@ -1,0 +1,207 @@
+{
+  "word": "road",
+  "ipaUK": "rəʊd",
+  "ipaUS": "roʊd",
+  "pos": "n.",
+  "gloss": "道路 · 公路",
+  "skin": {
+    "name": "湖边公路",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "road（路）",
+    "origin": "古英语 rād 指\"骑行、路程\"",
+    "sense": "供人车通行的一条带"
+  },
+  "scene": {
+    "main": "一条柏油公路沿着湖岸蜿蜒，路边有树和护栏，远处山峦起伏，一辆车正沿着路开过去",
+    "sub": "让人车通行的一条带",
+    "template": "road",
+    "labels": [
+      "lake",
+      "car"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "road",
+      "p": "/rəʊd/",
+      "m": "公路"
+    },
+    {
+      "pos": "n.",
+      "w": "street",
+      "p": "/striːt/",
+      "m": "街道"
+    },
+    {
+      "pos": "n.",
+      "w": "highway",
+      "p": "/ˈhaɪweɪ/",
+      "m": "高速公路"
+    },
+    {
+      "pos": "n.",
+      "w": "roadside",
+      "p": "/ˈrəʊdsaɪd/",
+      "m": "路边"
+    },
+    {
+      "pos": "n.",
+      "w": "crossroad",
+      "p": "/ˈkrɒsrəʊd/",
+      "m": "十字路口"
+    },
+    {
+      "pos": "n.",
+      "w": "route",
+      "p": "/ruːt/",
+      "m": "路线"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the road",
+      "meaning": "在路上"
+    },
+    {
+      "pattern": "road sign",
+      "meaning": "路标"
+    },
+    {
+      "pattern": "main road",
+      "meaning": "主干道"
+    },
+    {
+      "pattern": "cross the road",
+      "meaning": "过马路"
+    },
+    {
+      "pattern": "road trip",
+      "meaning": "公路旅行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} runs along the lake.",
+      "cn": "公路沿着湖边延伸。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had a long {{w}} trip.",
+      "cn": "我们进行了一次长途公路旅行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Be careful when crossing the {{w}}.",
+      "cn": "过马路要小心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a car on the {{w}}.",
+      "cn": "路上有辆车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "road 是路，street 是街",
+      "text": "road 连接城镇，street 是城镇里有建筑的街。",
+      "wrong": "live on a road 城里的街",
+      "right": "live on a street"
+    },
+    {
+      "tip": "在路上用 on",
+      "text": "\"在路上\"是 on the road。",
+      "wrong": "in the road 表挡路",
+      "right": "on the road"
+    },
+    {
+      "tip": "main road 是主干道",
+      "text": "main road 指主要道路，不是\"主要的路\"字面意思。",
+      "wrong": "main street 主街",
+      "right": "main road 主干道"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "road",
+        "公路（城外）",
+        "on the road"
+      ],
+      [
+        "street",
+        "街道（城内）",
+        "on the street"
+      ],
+      [
+        "highway",
+        "高速公路",
+        "drive on the highway"
+      ],
+      [
+        "path",
+        "小路",
+        "a narrow path"
+      ],
+      [
+        "route",
+        "路线",
+        "the shortest route"
+      ]
+    ],
+    "chant": "公路 road，街道 street，高速 highway，小路 path，路线 route。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is closed for repairs.",
+      "answer": "road",
+      "hint": "公路"
+    },
+    {
+      "sentence": "We drove along the country ___.",
+      "answer": "road",
+      "hint": "路"
+    },
+    {
+      "sentence": "He lives on a busy ___.",
+      "answer": "street",
+      "hint": "街道"
+    },
+    {
+      "sentence": "Cross the ___ carefully.",
+      "answer": "road",
+      "hint": "马路"
+    },
+    {
+      "sentence": "This is the shortest ___.",
+      "answer": "route",
+      "hint": "路线"
+    }
+  ],
+  "review": [
+    "复述湖边蜿蜒公路的画面",
+    "记骑行路程本义",
+    "分清 road / street / highway",
+    "记住 on the road"
+  ],
+  "writeSample": "A paved road curves along a lakeshore, trees and a railing at its edge, distant hills rising as a car drives past."
+}

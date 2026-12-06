@@ -1,0 +1,207 @@
+{
+  "word": "teacher",
+  "ipaUK": "ˈtiːtʃə(r)",
+  "ipaUS": "ˈtiːtʃər",
+  "pos": "n.",
+  "gloss": "老师",
+  "skin": {
+    "name": "树荫下带孩子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "teach（教）+ -er（人）",
+    "origin": "teach 教＋er 表人",
+    "sense": "教人知识的人"
+  },
+  "scene": {
+    "main": "户外树荫下一位女士带着一群孩子，她举着一片叶子讲解，孩子们坐在草地上抬头听，阳光透过树叶",
+    "sub": "教孩子们认东西的人",
+    "template": "teacher",
+    "labels": [
+      "children",
+      "leaf"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə(r)/",
+      "m": "老师"
+    },
+    {
+      "pos": "v.",
+      "w": "teach",
+      "p": "/tiːtʃ/",
+      "m": "教"
+    },
+    {
+      "pos": "n.",
+      "w": "teaching",
+      "p": "/ˈtiːtʃɪŋ/",
+      "m": "教学"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "n.",
+      "w": "professor",
+      "p": "/prəˈfesə(r)/",
+      "m": "教授"
+    },
+    {
+      "pos": "n.",
+      "w": "coach",
+      "p": "/kəʊtʃ/",
+      "m": "教练"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a teacher",
+      "meaning": "一位老师"
+    },
+    {
+      "pattern": "my English teacher",
+      "meaning": "我的英语老师"
+    },
+    {
+      "pattern": "teacher and student",
+      "meaning": "师生"
+    },
+    {
+      "pattern": "head teacher",
+      "meaning": "班主任"
+    },
+    {
+      "pattern": "teaching method",
+      "meaning": "教学法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} is very kind.",
+      "cn": "我们的老师很和蔼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wants to be a {{w}}.",
+      "cn": "她想当老师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is explaining the lesson.",
+      "cn": "老师正在讲解课文。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He teaches English at a school.",
+      "cn": "他在学校教英语。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "teacher 是名词，teach 是动词",
+      "text": "teacher 指人，teach 指教的动作。",
+      "wrong": "He teacher English.",
+      "right": "He teaches English."
+    },
+    {
+      "tip": "teacher 可数",
+      "text": "一位老师 a teacher。",
+      "wrong": "my teacher 不加 a",
+      "right": "my teacher"
+    },
+    {
+      "tip": "教某人某物 teach sb. sth.",
+      "text": "teach 可接双宾语。",
+      "wrong": "teach English to me",
+      "right": "teach me English"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "teacher",
+        "老师（通称）",
+        "a teacher"
+      ],
+      [
+        "professor",
+        "教授（大学）",
+        "a professor"
+      ],
+      [
+        "coach",
+        "教练",
+        "a coach"
+      ],
+      [
+        "tutor",
+        "导师／家教",
+        "a tutor"
+      ],
+      [
+        "instructor",
+        "指导员",
+        "an instructor"
+      ]
+    ],
+    "chant": "老师 teacher，教授 professor，教练 coach，家教 tutor，指导员 instructor。"
+  },
+  "fills": [
+    {
+      "sentence": "My English ___ is kind.",
+      "answer": "teacher",
+      "hint": "老师"
+    },
+    {
+      "sentence": "She ___s math at a school.",
+      "answer": "teach",
+      "hint": "教"
+    },
+    {
+      "sentence": "He wants to be a ___.",
+      "answer": "teacher",
+      "hint": "老师"
+    },
+    {
+      "sentence": "Our ___ explains clearly.",
+      "answer": "teacher",
+      "hint": "老师"
+    },
+    {
+      "sentence": "The ___ trained the team.",
+      "answer": "coach",
+      "hint": "教练"
+    }
+  ],
+  "review": [
+    "复述树荫下老师带孩子认叶子的画面",
+    "记教人之人的本义",
+    "分清 teacher / professor / coach",
+    "记住 teach sb. sth."
+  ],
+  "writeSample": "Under the shade of a tree a woman holds up a leaf to explain it, a group of children seated on the grass looking up to listen."
+}

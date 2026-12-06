@@ -1,0 +1,207 @@
+{
+  "word": "shop",
+  "ipaUK": "ʃɒp",
+  "ipaUS": "ʃɑːp",
+  "pos": "n./v.",
+  "gloss": "商店 · 购物",
+  "skin": {
+    "name": "柜台后整理商品",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "shop（商店）",
+    "origin": "古英语 shoppa 指\"售卖的小屋\"",
+    "sense": "摆货卖东西的小屋"
+  },
+  "scene": {
+    "main": "一家小店里一位女士站在柜台后整理商品，货架上摆满瓶瓶罐罐和面包，门口挂着灯，氛围温馨",
+    "sub": "摆货卖东西的小屋",
+    "template": "shop",
+    "labels": [
+      "counter",
+      "shelves"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "v.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "购物"
+    },
+    {
+      "pos": "n.",
+      "w": "shopping",
+      "p": "/ˈʃɒpɪŋ/",
+      "m": "购物"
+    },
+    {
+      "pos": "n.",
+      "w": "shopkeeper",
+      "p": "/ˈʃɒpkiːpə(r)/",
+      "m": "店主"
+    },
+    {
+      "pos": "n.",
+      "w": "workshop",
+      "p": "/ˈwɜːkʃɒp/",
+      "m": "车间"
+    },
+    {
+      "pos": "n.",
+      "w": "shopping mall",
+      "p": "/ˈʃɒpɪŋ mɔːl/",
+      "m": "购物中心"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go shopping",
+      "meaning": "去购物"
+    },
+    {
+      "pattern": "a shop assistant",
+      "meaning": "店员"
+    },
+    {
+      "pattern": "shop around",
+      "meaning": "货比三家"
+    },
+    {
+      "pattern": "corner shop",
+      "meaning": "街角小店"
+    },
+    {
+      "pattern": "shop window",
+      "meaning": "橱窗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I bought it at the {{w}}.",
+      "cn": "我在店里买的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went {{w}}ing yesterday.",
+      "cn": "我们昨天去购物了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} opens at nine.",
+      "cn": "商店九点开门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works in a small {{w}}.",
+      "cn": "她在一家小店工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shop 是英式，store 是美式",
+      "text": "英式常说 shop，美式常说 store。",
+      "wrong": "go to store 英式习惯",
+      "right": "go to the shop"
+    },
+    {
+      "tip": "go shopping 双 g",
+      "text": "shop 变现在分词双写 p 加 ing：shopping。",
+      "wrong": "shoping 拼写错",
+      "right": "shopping"
+    },
+    {
+      "tip": "shop 作动词是购物",
+      "text": "shop for sth.＝买某物。",
+      "wrong": "shop a new dress",
+      "right": "shop for a new dress"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shop",
+        "商店（英式）",
+        "go to the shop"
+      ],
+      [
+        "store",
+        "商店（美式）",
+        "a department store"
+      ],
+      [
+        "market",
+        "市场",
+        "at the market"
+      ],
+      [
+        "supermarket",
+        "超市",
+        "in the supermarket"
+      ],
+      [
+        "mall",
+        "购物中心",
+        "at the mall"
+      ]
+    ],
+    "chant": "商店 shop，美式 store，市场 market，超市 supermarket，商场 mall。"
+  },
+  "fills": [
+    {
+      "sentence": "I bought this at the ___.",
+      "answer": "shop",
+      "hint": "商店"
+    },
+    {
+      "sentence": "We went ___ing on Sunday.",
+      "answer": "shopping",
+      "hint": "购物"
+    },
+    {
+      "sentence": "She is a ___.",
+      "answer": "shopkeeper",
+      "hint": "店主"
+    },
+    {
+      "sentence": "This is a department ___.",
+      "answer": "store",
+      "hint": "商店"
+    },
+    {
+      "sentence": "The ___ opens at 9.",
+      "answer": "shop",
+      "hint": "商店"
+    }
+  ],
+  "review": [
+    "复述柜台后整理商品的画面",
+    "记卖货小屋本义",
+    "分清 shop / store / market",
+    "记住 go shopping"
+  ],
+  "writeSample": "Behind the counter of a small shop a woman tidies goods, shelves lined with bottles and bread, a warm lamp hanging by the entrance."
+}

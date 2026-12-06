@@ -1,0 +1,207 @@
+{
+  "word": "taxi",
+  "ipaUK": "ˈtæksi",
+  "ipaUS": "ˈtæksi",
+  "pos": "n.",
+  "gloss": "出租车",
+  "skin": {
+    "name": "路边招手打车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "taxi（出租车）",
+    "origin": "来自 taximeter 计价器，tax 税＋meter 计",
+    "sense": "按里程计费的车"
+  },
+  "scene": {
+    "main": "街边一位穿西装的人站在打开的车门旁招手，旁边停着一辆深色轿车，背景有树和建筑",
+    "sub": "按里程计费、招手就停的车",
+    "template": "taxi",
+    "labels": [
+      "cab",
+      "door"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "taxi",
+      "p": "/ˈtæksi/",
+      "m": "出租车"
+    },
+    {
+      "pos": "n.",
+      "w": "cab",
+      "p": "/kæb/",
+      "m": "出租车（美式）"
+    },
+    {
+      "pos": "n.",
+      "w": "taxidriver",
+      "p": "/ˈtæksidraɪvə/",
+      "m": "出租车司机"
+    },
+    {
+      "pos": "n.",
+      "w": "taxi rank",
+      "p": "/ˈtæksi ræŋk/",
+      "m": "出租车站"
+    },
+    {
+      "pos": "n.",
+      "w": "meter",
+      "p": "/ˈmiːtə(r)/",
+      "m": "计价器"
+    },
+    {
+      "pos": "n.",
+      "w": "fare",
+      "p": "/feə(r)/",
+      "m": "车费"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a taxi",
+      "meaning": "打车"
+    },
+    {
+      "pattern": "by taxi",
+      "meaning": "坐出租车"
+    },
+    {
+      "pattern": "taxi driver",
+      "meaning": "出租车司机"
+    },
+    {
+      "pattern": "get in a taxi",
+      "meaning": "上出租车"
+    },
+    {
+      "pattern": "hail a taxi",
+      "meaning": "招手叫车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We took a {{w}} to the station.",
+      "cn": "我们打车去车站。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let's go there by {{w}}.",
+      "cn": "我们打车去那儿吧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} driver is waiting.",
+      "cn": "出租车司机在等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He hailed a {{w}} in the rain.",
+      "cn": "他在雨中招手叫了辆车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take a taxi 不加 the",
+      "text": "\"打车\"是 take a taxi。",
+      "wrong": "take the taxi 泛指",
+      "right": "take a taxi"
+    },
+    {
+      "tip": "by taxi 不加冠词",
+      "text": "by taxi 中间不加 a。",
+      "wrong": "by a taxi",
+      "right": "by taxi"
+    },
+    {
+      "tip": "taxi 与 cab",
+      "text": "taxi 通用，cab 更美式。",
+      "wrong": "英式常说 cab",
+      "right": "英式常说 taxi"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "taxi",
+        "出租车（通用）",
+        "take a taxi"
+      ],
+      [
+        "cab",
+        "出租车（美式）",
+        "hail a cab"
+      ],
+      [
+        "bus",
+        "公交车",
+        "take a bus"
+      ],
+      [
+        "subway",
+        "地铁",
+        "by subway"
+      ],
+      [
+        "car",
+        "汽车（私家）",
+        "drive a car"
+      ]
+    ],
+    "chant": "出租 taxi，美式 cab，公交 bus，地铁 subway，私家车 car。"
+  },
+  "fills": [
+    {
+      "sentence": "We took a ___ to the airport.",
+      "answer": "taxi",
+      "hint": "出租车"
+    },
+    {
+      "sentence": "Let's go by ___.",
+      "answer": "taxi",
+      "hint": "出租车"
+    },
+    {
+      "sentence": "The ___ driver knows the city.",
+      "answer": "taxi",
+      "hint": "出租车"
+    },
+    {
+      "sentence": "He waved for a ___.",
+      "answer": "cab",
+      "hint": "出租车"
+    },
+    {
+      "sentence": "The ___ was expensive.",
+      "answer": "fare",
+      "hint": "车费"
+    }
+  ],
+  "review": [
+    "复述路边招手打车的画面",
+    "记计价器收费本义",
+    "分清 taxi / cab / bus",
+    "记住 by taxi 不加冠词"
+  ],
+  "writeSample": "On a street corner a man in a suit stands beside an open car door, waving for a taxi as a dark sedan pulls up."
+}
