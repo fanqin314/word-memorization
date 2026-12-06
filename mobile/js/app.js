@@ -74,49 +74,90 @@ function renderDeckByMode(){
     toast('题目模式没加载下来，已切回卡片');
   });
 }
-let modeSheet = null;
+/* ---- 长按弹出半圆扇形菜单：滑到哪一项就高亮哪一项，松手生效 ---- */
+let modeFan = null;
+let modeAngles = [];
+let modeHot = -1;
+
+function fanGeo(){
+  const btn = document.querySelector('.tab[data-tab="deck"]');
+  const r = btn ? btn.getBoundingClientRect() : null;
+  return {
+    cx: r ? r.left + r.width / 2 : window.innerWidth / 2,
+    cy: r ? r.top + r.height / 2 : window.innerHeight - 40
+  };
+}
+function fanRadius(){
+  return Math.max(104, Math.min(146, Math.round(window.innerWidth * 0.33)));
+}
 function openModeSheet(){
-  if(!modeSheet){
-    modeSheet = document.createElement('div');
-    modeSheet.className = 'mode-sheet';
-    modeSheet.innerHTML =
-      '<div class="ms-mask" data-ms-close></div>' +
-      '<div class="ms-panel" role="dialog" aria-label="选择刷词模式">' +
-        '<div class="ms-title">选择刷词模式</div>' +
-        Object.keys(MODES).map(key =>
-          '<button class="ms-item' + (key === deckMode ? ' on' : '') + '" type="button" data-mode="' + key + '">' +
-            '<b>' + MODES[key].label + '</b><span>' + MODES[key].desc + '</span>' +
-          '</button>'
-        ).join('') +
-        '<button class="ms-cancel" type="button" data-ms-close>取消</button>' +
-      '</div>';
-    document.body.appendChild(modeSheet);
-    modeSheet.addEventListener('click', (e) => {
-      if(e.target.closest('[data-ms-close]')){ closeModeSheet(); return; }
-      const it = e.target.closest('[data-mode]');
-      if(!it) return;
-      closeModeSheet();
-      setDeckMode(it.dataset.mode);
-    });
-  }
-  modeSheet.classList.add('open');
+  closeModeSheet(true);
+  const g = fanGeo();
+  const keys = Object.keys(MODES);
+  const R = fanRadius();
+  const A0 = 172, A1 = 8;                 /* 左 → 右，沿上半圆铺开，避免占屏幕中央 */
+  modeAngles = keys.map((_, i) => A0 + (A1 - A0) * (i / (keys.length - 1)));
+  modeFan = document.createElement('div');
+  modeFan.className = 'mode-fan';
+  modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
+    const a = modeAngles[i] * Math.PI / 180;
+    const x = Math.round(g.cx + Math.cos(a) * R);
+    const y = Math.round(g.cy - Math.sin(a) * R);
+    return '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
+      '" style="left:' + x + 'px;top:' + y + 'px">' + MODES[key].label + '</button>';
+  }).join('');
+  document.body.appendChild(modeFan);
+  modeHot = -1;
+  window.addEventListener('pointermove', fanMove, { passive: true });
+  window.addEventListener('pointerup', fanUp);
+  window.addEventListener('pointercancel', fanUp);
   sfxPlay('panelOpen');
 }
-function closeModeSheet(){
-  if(!modeSheet) return;
-  modeSheet.classList.remove('open');
-  sfxPlay('panelClose');
+function fanHot(i){
+  if(i === modeHot || !modeFan) return;
+  modeHot = i;
+  modeFan.querySelectorAll('.fan-item').forEach((el, k) => el.classList.toggle('hot', k === i));
+  if(i >= 0) sfxPlay('tap');
+}
+function fanMove(e){
+  if(!modeFan) return;
+  const g = fanGeo();
+  const R = fanRadius();
+  const dx = e.clientX - g.cx;
+  const dy = g.cy - e.clientY;
+  const dist = Math.hypot(dx, dy);
+  let hot = -1;
+  /* 手指还压在按钮附近时不算选中，避免长按一松手就误切 */
+  if(dist >= R * 0.5){
+    let ang = Math.atan2(dy, dx) * 180 / Math.PI;
+    if(ang < 0) ang = 0;
+    let bestD = 26;
+    modeAngles.forEach((a, i) => {
+      const d = Math.abs(a - ang);
+      if(d < bestD){ bestD = d; hot = i; }
+    });
+  }
+  fanHot(hot);
+}
+function fanUp(){
+  const keys = Object.keys(MODES);
+  const pick = modeHot;
+  closeModeSheet(true);
+  if(pick >= 0) setDeckMode(keys[pick]);
+}
+function closeModeSheet(silent){
+  window.removeEventListener('pointermove', fanMove);
+  window.removeEventListener('pointerup', fanUp);
+  window.removeEventListener('pointercancel', fanUp);
+  if(modeFan){ modeFan.remove(); modeFan = null; }
+  modeHot = -1;
+  if(!silent) sfxPlay('panelClose');
 }
 function setDeckMode(mode){
   const next = MODES[mode] ? mode : 'card';
   if(next === deckMode){ renderDeckByMode(); return; }
   deckMode = next;
   try{ localStorage.setItem(MODE_KEY, next); }catch(e){}
-  if(modeSheet){
-    modeSheet.querySelectorAll('[data-mode]').forEach(b => {
-      b.classList.toggle('on', b.dataset.mode === next);
-    });
-  }
   renderDeckByMode();
   toast(MODES[next].label);
 }

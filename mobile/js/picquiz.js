@@ -11,6 +11,7 @@ let picIdx = 0;
 let picStep = 0;          /* 仅混合模式：0 看图选词 · 1 看词选图 · 2 英文选意 */
 let picAnswered = false;
 let picCur = null;        /* 当前屏幕上这道题（选项顺序已定，判题必须复用它） */
+let picTimer = null;      /* 答对后自动进下一题的定时器 */
 
 const PIC_STEP_LABEL = ['看图选词', '看词选图', '英文选意'];
 
@@ -170,16 +171,25 @@ function picChoose(i){
   else sfxPlay('rate0');
   const foot = document.getElementById('picFoot');
   if(!foot) return;
+  if(pick.correct){
+    /* 答对不用按钮：给一眼绿标的时间，自动进下一题 */
+    foot.innerHTML = '<span class="pic-tip ok">答对了</span>';
+    const token = q;
+    clearTimeout(picTimer);
+    picTimer = setTimeout(() => {
+      if(picCur === token && picAnswered) picAdvance();
+    }, 640);
+    return;
+  }
   const lastStep = picMode === 'mix' && picStep === PIC_MIX - 1;
   foot.innerHTML =
-    (pick.correct
-      ? '<span class="pic-tip ok">答对了</span>'
-      : '<span class="pic-tip bad">正确答案：' + esc(q.w.word) + ' ' + esc(picGloss(q.w)) + '</span>') +
+    '<span class="pic-tip bad">正确答案：' + esc(q.w.word) + ' ' + esc(picGloss(q.w)) + '</span>' +
     '<button class="pic-btn" id="picNext" type="button">' + (lastStep ? '下一个词' : '下一个') + '</button>';
 }
 
 function picAdvance(){
   if(!picAnswered) return;
+  clearTimeout(picTimer);
   picAnswered = false;
   if(picMode === 'mix' && picStep < PIC_MIX - 1){ picStep++; }
   else {
@@ -205,6 +215,7 @@ document.addEventListener('click', (e) => {
 
 /* 切模式 / 换牌组 / 重开一轮时重置进度 */
 function picReset(){
+  clearTimeout(picTimer);
   picCache = null;
   picIdx = 0;
   picStep = 0;

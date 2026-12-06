@@ -1,0 +1,211 @@
+{
+  "word": "agent",
+  "ipaUK": "ˈeɪdʒənt",
+  "ipaUS": "ˈeɪdʒənt",
+  "pos": "n.",
+  "gloss": "代理人 · 经纪人 · 动因",
+  "skin": {
+    "name": "她先一步站到门口",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F3EA",
+      "paper2": "#DEDBCB",
+      "accent": "#3F5875",
+      "accentSoft": "#DBE1E9",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6E62",
+      "c3Soft": "#DCE7E2",
+      "ink": "#1A1E25",
+      "deep": "#212832"
+    }
+  },
+  "root": {
+    "stem": "拉丁 agere（做、推动）→ agent-",
+    "origin": "agens＝正在做事的那个人",
+    "sense": "事不是他定的，是他去办的"
+  },
+  "scene": {
+    "main": "门口台阶上，穿西装的女人侧身让男人先走，一手拿着文件夹，另一只手已经指向门内；钥匙还没掏出来，她先一步站到了门口",
+    "sub": "替别人办事、替别人开口的人",
+    "template": "agent",
+    "labels": [
+      "先一步"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "agency",
+      "p": "/ˈeɪdʒənsi/",
+      "m": "代理机构；能动性"
+    },
+    {
+      "pos": "adj.",
+      "w": "agential",
+      "p": "/eɪˈdʒenʃl/",
+      "m": "施动的"
+    },
+    {
+      "pos": "n.",
+      "w": "agenda",
+      "p": "/əˈdʒendə/",
+      "m": "议程（要做的事）"
+    },
+    {
+      "pos": "adj.",
+      "w": "agile",
+      "p": "/ˈædʒaɪl/",
+      "m": "敏捷的（同根「动」）"
+    },
+    {
+      "pos": "n.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "行动（同族）"
+    },
+    {
+      "pos": "n.",
+      "w": "reagent",
+      "p": "/riˈeɪdʒənt/",
+      "m": "试剂（使其反应的）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "travel agent",
+      "meaning": "旅行社代理"
+    },
+    {
+      "pattern": "real estate agent",
+      "meaning": "房产中介"
+    },
+    {
+      "pattern": "secret agent",
+      "meaning": "特工"
+    },
+    {
+      "pattern": "acting agent",
+      "meaning": "临时代理"
+    },
+    {
+      "pattern": "agent for",
+      "meaning": "……的代理人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works as a travel {{w}} in Shanghai.",
+      "cn": "她在上海做旅行社代理。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our {{w}} will meet you at the airport.",
+      "cn": "我们的代理人会在机场接你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "An {{w}} acts for the company in talks.",
+      "cn": "代理人在谈判中代表公司。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} showed them three flats.",
+      "cn": "中介带他们看了三套房子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "agent for 表示代理",
+      "text": "「某公司的代理」是 an agent for + 公司，不是 agent of。",
+      "wrong": "an agent of the company",
+      "right": "an agent for the company"
+    },
+    {
+      "tip": "agent 不一定是人",
+      "text": "化学里 agent 是「剂」：cleaning agent 清洁剂、chemical agent 化学剂。不只指人。",
+      "wrong": "Wash it with a cleaning person.（想说不清洁剂）",
+      "right": "Wash it with a cleaning agent."
+    },
+    {
+      "tip": "agency 才是机构",
+      "text": "agent 是人，agency 是机构：travel agent（代理人）/ travel agency（旅行社）。",
+      "wrong": "I booked it at a travel agent.（也可，但机构是 agency）",
+      "right": "I booked it at a travel agency."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "agent",
+        "代理人（替人办事的人）",
+        "a travel agent"
+      ],
+      [
+        "agency",
+        "代理机构",
+        "a travel agency"
+      ],
+      [
+        "broker",
+        "经纪人（撮合交易）",
+        "an insurance broker"
+      ],
+      [
+        "dealer",
+        "经销商",
+        "a car dealer"
+      ],
+      [
+        "representative",
+        "代表（正式）",
+        "a sales representative"
+      ],
+      [
+        "spy",
+        "间谍",
+        "a foreign spy"
+      ]
+    ],
+    "chant": "办事的人 agent，机构 agency，撮合 broker，经销 dealer，代表 representative，间谍 spy。"
+  },
+  "fills": [
+    {
+      "sentence": "The travel ___ booked our tickets.",
+      "answer": "agent",
+      "hint": "代理人"
+    },
+    {
+      "sentence": "She works for a real estate ___.",
+      "answer": "agency",
+      "hint": "辨析：机构"
+    },
+    {
+      "sentence": "Add a cleaning ___ to the water.",
+      "answer": "agent",
+      "hint": "清洁剂"
+    },
+    {
+      "sentence": "The ___ arranged the deal between them.",
+      "answer": "broker",
+      "hint": "辨析：经纪人"
+    },
+    {
+      "sentence": "He is our sales ___ in Asia.",
+      "answer": "representative",
+      "hint": "辨析：销售代表"
+    }
+  ],
+  "review": [
+    "复述门口台阶上她先一步指向门内的画面",
+    "记住 agere＝做，agent 就是正在办事的人",
+    "分清 agent / agency",
+    "知道 agent 还能指「剂」"
+  ],
+  "writeSample": "On the doorstep a woman in a suit steps aside to let the man go first, a folder in one hand and the other already pointing indoors; the key is not out yet, but she has reached the door ahead of him."
+}

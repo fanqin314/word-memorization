@@ -1,0 +1,217 @@
+{
+  "word": "tend",
+  "ipaUK": "tend",
+  "ipaUS": "tend",
+  "pos": "v.",
+  "gloss": "倾向于 · 照料 · 往往会",
+  "skin": {
+    "name": "累了，人就往后倒",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F2E7",
+      "paper2": "#E4D8C4",
+      "accent": "#7A6A5A",
+      "accentSoft": "#E8E2D8",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1B16",
+      "deep": "#282219"
+    }
+  },
+  "root": {
+    "stem": "拉丁 tendere（拉紧、伸向）",
+    "origin": "tendere＝身子朝那边伸过去",
+    "sense": "不用想，身子先朝那边倒"
+  },
+  "scene": {
+    "main": "饭后他往椅背上一仰，脖子松开，电话还贴在耳边没放下；骨头累了，人自己就往后倒",
+    "sub": "身子往哪边倒，是藏不住的",
+    "template": "tend",
+    "labels": [
+      "自己往后倒"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tendency",
+      "p": "/ˈtendənsi/",
+      "m": "倾向、趋势"
+    },
+    {
+      "pos": "adj.",
+      "w": "tendentious",
+      "p": "/tenˈdenʃəs/",
+      "m": "有倾向性的"
+    },
+    {
+      "pos": "v.",
+      "w": "attend",
+      "p": "/əˈtend/",
+      "m": "出席；照料（伸向那边）"
+    },
+    {
+      "pos": "v.",
+      "w": "extend",
+      "p": "/ɪkˈstend/",
+      "m": "延伸、扩展"
+    },
+    {
+      "pos": "v.",
+      "w": "intend",
+      "p": "/ɪnˈtend/",
+      "m": "打算（心思伸过去）"
+    },
+    {
+      "pos": "n.",
+      "w": "tender",
+      "p": "/ˈtendə(r)/",
+      "m": "温柔的；照料者"
+    },
+    {
+      "pos": "n.",
+      "w": "tension",
+      "p": "/ˈtenʃn/",
+      "m": "紧张（拉紧的状态）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tend to do",
+      "meaning": "往往做……"
+    },
+    {
+      "pattern": "tend towards",
+      "meaning": "倾向于……"
+    },
+    {
+      "pattern": "tend the garden",
+      "meaning": "打理花园"
+    },
+    {
+      "pattern": "tend the sick",
+      "meaning": "照料病人"
+    },
+    {
+      "pattern": "tend bar",
+      "meaning": "在吧台招呼客人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "People {{w}} to eat more in winter.",
+      "cn": "人们冬天往往吃得更多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Prices {{w}} to rise before the holiday.",
+      "cn": "节前物价往往会上涨。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s the garden every morning.",
+      "cn": "她每天早上打理花园。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s to forget names.",
+      "cn": "他常常记不住名字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tend to do 后面接原形",
+      "text": "tend to + 动词原形，不是 to doing。",
+      "wrong": "People tend to eating late.",
+      "right": "People tend to eat late."
+    },
+    {
+      "tip": "tend 也能「照料」",
+      "text": "tend a garden / tend the sick = 打理、照料。阅读里见到别只理解成「倾向」。",
+      "wrong": "He tends his mother.（可，但更常说 takes care of）",
+      "right": "He tends the garden every day."
+    },
+    {
+      "tip": "tendency 是名词",
+      "text": "「有……的倾向」用 have a tendency to do，不用 tend 当名词。",
+      "wrong": "There is a tend to rise.",
+      "right": "There is a tendency to rise."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tend",
+        "往往、倾向于（动词）",
+        "tend to do"
+      ],
+      [
+        "tendency",
+        "倾向、趋势（名词）",
+        "a tendency to"
+      ],
+      [
+        "incline",
+        "倾向于（较正式）",
+        "be inclined to"
+      ],
+      [
+        "look after",
+        "照料（口语）",
+        "look after the kids"
+      ],
+      [
+        "attend",
+        "出席；照料",
+        "attend a meeting"
+      ],
+      [
+        "lean",
+        "身体倾斜",
+        "lean against the wall"
+      ]
+    ],
+    "chant": "往往 tend，趋势 tendency，正式倾向 incline，口语照料 look after，出席 attend，身体倾斜 lean。"
+  },
+  "fills": [
+    {
+      "sentence": "People ___ to sleep less in summer.",
+      "answer": "tend",
+      "hint": "tend to do"
+    },
+    {
+      "sentence": "She has a ___ to talk too fast.",
+      "answer": "tendency",
+      "hint": "have a tendency to"
+    },
+    {
+      "sentence": "He ___s the roses every evening.",
+      "answer": "tend",
+      "hint": "照料花园"
+    },
+    {
+      "sentence": "I am ___ed to agree with you.",
+      "answer": "incline",
+      "hint": "辨析：倾向于（正式）"
+    },
+    {
+      "sentence": "Will you ___ the meeting tomorrow?",
+      "answer": "attend",
+      "hint": "辨析：出席"
+    }
+  ],
+  "review": [
+    "复述饭后仰靠椅背、电话还贴耳边的画面",
+    "记住 tendere＝身子朝那边伸",
+    "分清 tend / tendency / incline",
+    "记牢 tend to + 动词原形"
+  ],
+  "writeSample": "After the meal he leans back into the chair, neck loose, phone still at his ear; when the bones are tired the body tips backwards on its own."
+}

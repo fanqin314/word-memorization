@@ -1,0 +1,211 @@
+{
+  "word": "partner",
+  "ipaUK": "ˈpɑːtnə(r)",
+  "ipaUS": "ˈpɑːrtnər",
+  "pos": "n./v.",
+  "gloss": "伙伴 · 合伙人 · 搭档",
+  "skin": {
+    "name": "一个人退，另一个补上",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 92,
+    "palette": {
+      "paper": "#F6F4EC",
+      "paper2": "#DCDBD0",
+      "accent": "#3E6B6B",
+      "accentSoft": "#DAE6E6",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#191F1F",
+      "deep": "#1F2828"
+    }
+  },
+  "root": {
+    "stem": "古法语 parçonier ← part（一份）",
+    "origin": "part＝一份，partner＝分到同一份的人",
+    "sense": "同一份里，一人一半"
+  },
+  "scene": {
+    "main": "双打场上，两人并排站定，球拍都朝同一侧斜着；一个往后退半步，另一个自然补到网前，中间那道缝始终没露出来",
+    "sub": "分到同一份里的人，走位不用喊",
+    "template": "partner",
+    "labels": [
+      "补上那道缝"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "partnership",
+      "p": "/ˈpɑːtnəʃɪp/",
+      "m": "合伙关系"
+    },
+    {
+      "pos": "n.",
+      "w": "part",
+      "p": "/pɑːt/",
+      "m": "部分、一份"
+    },
+    {
+      "pos": "v.",
+      "w": "partake",
+      "p": "/pɑːˈteɪk/",
+      "m": "参与、共享"
+    },
+    {
+      "pos": "n.",
+      "w": "partial",
+      "p": "/ˈpɑːʃl/",
+      "m": "部分的；偏袒的"
+    },
+    {
+      "pos": "n.",
+      "w": "ally",
+      "p": "/ˈælaɪ/",
+      "m": "盟友（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "mate",
+      "p": "/meɪt/",
+      "m": "同伴（口语）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "business partner",
+      "meaning": "生意伙伴"
+    },
+    {
+      "pattern": "dance partner",
+      "meaning": "舞伴"
+    },
+    {
+      "pattern": "partner with",
+      "meaning": "与……合作"
+    },
+    {
+      "pattern": "trading partner",
+      "meaning": "贸易伙伴"
+    },
+    {
+      "pattern": "life partner",
+      "meaning": "人生伴侣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She became my business {{w}} ten years ago.",
+      "cn": "她十年前成了我的生意伙伴。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is your dance {{w}} tonight?",
+      "cn": "今晚你的舞伴是谁？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The two schools {{w}} with each other in research.",
+      "cn": "两所学校在研究上互相合作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "China is a major trading {{w}} of Brazil.",
+      "cn": "中国是巴西的主要贸易伙伴。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "partner with 表示合作",
+      "text": "动词 partner 要接 with：partner with a company。",
+      "wrong": "They partnered a local firm.",
+      "right": "They partnered with a local firm."
+    },
+    {
+      "tip": "partner 与 couple",
+      "text": "partner 强调「共事、搭档」，couple 强调「一对（情侣、夫妻）」。",
+      "wrong": "They are a dance couple.（可，但常说的搭档是 partner）",
+      "right": "They are dance partners."
+    },
+    {
+      "tip": "partnership 不可数居多",
+      "text": "「合作关系」抽象时不可数：work in partnership with。",
+      "wrong": "They formed many partnerships.（可以，指多个合伙）",
+      "right": "They work in partnership with us."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "partner",
+        "搭档、合伙人",
+        "a business partner"
+      ],
+      [
+        "companion",
+        "同伴、陪伴者",
+        "a travel companion"
+      ],
+      [
+        "colleague",
+        "同事",
+        "a former colleague"
+      ],
+      [
+        "ally",
+        "盟友（国家、阵营）",
+        "a close ally"
+      ],
+      [
+        "mate",
+        "同伴（口语、船员）",
+        "my old mate"
+      ],
+      [
+        "associate",
+        "合作者（工作关系）",
+        "a business associate"
+      ]
+    ],
+    "chant": "搭档合伙人 partner，陪伴同伴 companion，同事 colleague，盟友 ally，口语哥们 mate，合作者 associate。"
+  },
+  "fills": [
+    {
+      "sentence": "He is my business ___ in the restaurant.",
+      "answer": "partner",
+      "hint": "生意伙伴"
+    },
+    {
+      "sentence": "The firm ___ed with a local bank.",
+      "answer": "partner",
+      "hint": "动词：partner with"
+    },
+    {
+      "sentence": "She met an old ___ from work yesterday.",
+      "answer": "colleague",
+      "hint": "辨析：同事"
+    },
+    {
+      "sentence": "We travelled with a friendly ___.",
+      "answer": "companion",
+      "hint": "辨析：旅伴"
+    },
+    {
+      "sentence": "The two countries are close ___.",
+      "answer": "allies",
+      "hint": "辨析：盟友"
+    }
+  ],
+  "review": [
+    "复述双打中一退一补、缝不露的画面",
+    "记住 part＝一份，partner 是分到同一份的人",
+    "分清 partner / colleague / companion",
+    "记牢 partner with"
+  ],
+  "writeSample": "On the doubles court the two stand side by side, rackets angled the same way; one steps back half a pace and the other slides up to the net, and the gap between them never opens."
+}

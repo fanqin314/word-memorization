@@ -1,0 +1,211 @@
+{
+  "word": "reality",
+  "ipaUK": "riˈæləti",
+  "ipaUS": "riˈæləti",
+  "pos": "n.",
+  "gloss": "现实 · 真实 · 实际情况",
+  "skin": {
+    "name": "想的那一个，和脚下的这一个",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 90,
+    "palette": {
+      "paper": "#F6F4E9",
+      "paper2": "#DEDCC8",
+      "accent": "#4A6B4E",
+      "accentSoft": "#DCE6DC",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#5A5478",
+      "c3Soft": "#E2DFEA",
+      "ink": "#1A211B",
+      "deep": "#222A23"
+    }
+  },
+  "root": {
+    "stem": "res（东西、事实）→ realis（真的）",
+    "origin": "res＝摆在眼前的那个东西",
+    "sense": "眼睛一睁，就得认的那个"
+  },
+  "scene": {
+    "main": "她蹲在菜畦边，眼前浮着一个开满花的园子，藤架齐整、花团压枝；脚下只有刚翻的土和几根瘦苗——想的和脚下的，隔着一段",
+    "sub": "眼前浮着的是想的，脚下这个是现实",
+    "template": "reality",
+    "labels": [
+      "脚下这个"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "real",
+      "p": "/rɪəl/",
+      "m": "真的、真实的"
+    },
+    {
+      "pos": "adv.",
+      "w": "really",
+      "p": "/ˈriːəli/",
+      "m": "真正地；确实"
+    },
+    {
+      "pos": "v.",
+      "w": "realize",
+      "p": "/ˈriːəlaɪz/",
+      "m": "意识到；实现"
+    },
+    {
+      "pos": "n.",
+      "w": "realization",
+      "p": "/ˌriːəlaɪˈzeɪʃn/",
+      "m": "认识；实现"
+    },
+    {
+      "pos": "adj.",
+      "w": "realistic",
+      "p": "/ˌriːəˈlɪstɪk/",
+      "m": "现实的、实际的"
+    },
+    {
+      "pos": "n.",
+      "w": "realism",
+      "p": "/ˈriːəlɪzəm/",
+      "m": "现实主义"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in reality",
+      "meaning": "实际上"
+    },
+    {
+      "pattern": "face reality",
+      "meaning": "面对现实"
+    },
+    {
+      "pattern": "become a reality",
+      "meaning": "成为现实"
+    },
+    {
+      "pattern": "the reality of",
+      "meaning": "……的现实"
+    },
+    {
+      "pattern": "virtual reality",
+      "meaning": "虚拟现实"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}}, few students read the whole book.",
+      "cn": "实际上，很少有学生读完整本书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He had to face the {{w}} of losing his job.",
+      "cn": "他不得不面对失业的现实。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her dream finally became a {{w}}.",
+      "cn": "她的梦想终于成了现实。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plan looks good, but {{w}} is harder.",
+      "cn": "计划看着不错，但现实更难。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in reality 不加 the",
+      "text": "「实际上」是 in reality，不说 in the reality。",
+      "wrong": "In the reality, it is cheap.",
+      "right": "In reality, it is cheap."
+    },
+    {
+      "tip": "reality 多不可数",
+      "text": "抽象「现实」不可数；具体「一个个现实」较少用复数。",
+      "wrong": "We must accept the realities of life.（可以，但常说不加 s）",
+      "right": "We must accept the reality of life."
+    },
+    {
+      "tip": "real 与 true 不同",
+      "text": "real 是「真实存在的」，true 是「符合事实的」。",
+      "wrong": "a true gold ring（想说真金的）",
+      "right": "a real gold ring"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reality",
+        "现实（实际存在的情况）",
+        "in reality"
+      ],
+      [
+        "truth",
+        "真相（符合事实）",
+        "tell the truth"
+      ],
+      [
+        "fact",
+        "事实（可核实）",
+        "in fact"
+      ],
+      [
+        "actuality",
+        "实际情况（正式）",
+        "in actuality"
+      ],
+      [
+        "dream",
+        "梦想（未必实现）",
+        "a dream come true"
+      ],
+      [
+        "fantasy",
+        "幻想（不真实）",
+        "live in a fantasy"
+      ]
+    ],
+    "chant": "现实 reality，真相 truth，事实 fact，实际情况 actuality，梦想 dream，幻想 fantasy。"
+  },
+  "fills": [
+    {
+      "sentence": "In ___, the trip took three days.",
+      "answer": "reality",
+      "hint": "in reality 实际上"
+    },
+    {
+      "sentence": "He must face the ___ of failure.",
+      "answer": "reality",
+      "hint": "面对现实"
+    },
+    {
+      "sentence": "Tell me the ___, please.",
+      "answer": "truth",
+      "hint": "辨析：真相"
+    },
+    {
+      "sentence": "In ___, nobody objected.",
+      "answer": "fact",
+      "hint": "辨析：in fact"
+    },
+    {
+      "sentence": "Her dream became a ___ at last.",
+      "answer": "reality",
+      "hint": "成为现实"
+    }
+  ],
+  "review": [
+    "复述菜畦前浮着花圃、脚下只有瘦苗的画面",
+    "记住 res＝摆在眼前的东西，reality 是得认的那个",
+    "分清 reality / truth / fact",
+    "记牢 in reality 不加 the"
+  ],
+  "writeSample": "She squats by the vegetable bed while a garden full of flowers floats before her eyes, trellises neat and branches heavy; under her feet there is only freshly turned soil and a few thin seedlings — what is imagined and what is underfoot stand a distance apart."
+}

@@ -1,0 +1,211 @@
+{
+  "word": "owner",
+  "ipaUK": "ˈəʊnə(r)",
+  "ipaUS": "ˈoʊnər",
+  "pos": "n.",
+  "gloss": "所有者 · 主人 · 老板",
+  "skin": {
+    "name": "每一炉都记在她账上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 96,
+    "palette": {
+      "paper": "#F8F1E5",
+      "paper2": "#E5D6C1",
+      "accent": "#8A5A38",
+      "accentSoft": "#EEDFD2",
+      "c2": "#4E6A5E",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A5A",
+      "c3Soft": "#EADDE2",
+      "ink": "#201A14",
+      "deep": "#2A2119"
+    }
+  },
+  "root": {
+    "stem": "own（自己的）+ -er ← 古英语 āgan",
+    "origin": "āgan＝握在手里，归我",
+    "sense": "名字写在门牌上的那个"
+  },
+  "scene": {
+    "main": "面包店刚开门，女店主在柜台后摆盘，围裙上沾着面粉，门外的狗先探进头来；烤糊一炉也是她的，卖光一炉也是她的",
+    "sub": "盈亏都落在一个人身上，才叫老板",
+    "template": "owner",
+    "labels": [
+      "记在她账上"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "own",
+      "p": "/əʊn/",
+      "m": "拥有"
+    },
+    {
+      "pos": "n.",
+      "w": "ownership",
+      "p": "/ˈəʊnəʃɪp/",
+      "m": "所有权"
+    },
+    {
+      "pos": "adj.",
+      "w": "owned",
+      "p": "/əʊnd/",
+      "m": "拥有的（state-owned 国有的）"
+    },
+    {
+      "pos": "n.",
+      "w": "landowner",
+      "p": "/ˈlændəʊnə(r)/",
+      "m": "地主"
+    },
+    {
+      "pos": "n.",
+      "w": "homeowner",
+      "p": "/ˈhəʊməʊnə(r)/",
+      "m": "房主"
+    },
+    {
+      "pos": "n.",
+      "w": "possessor",
+      "p": "/pəˈzesə(r)/",
+      "m": "持有者（近义）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the owner of",
+      "meaning": "……的所有者"
+    },
+    {
+      "pattern": "shop owner",
+      "meaning": "店主"
+    },
+    {
+      "pattern": "car owner",
+      "meaning": "车主"
+    },
+    {
+      "pattern": "home owner",
+      "meaning": "房主"
+    },
+    {
+      "pattern": "owner-occupied",
+      "meaning": "（房子）自住的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the shop lives upstairs.",
+      "cn": "店主住在楼上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please contact the car {{w}} directly.",
+      "cn": "请直接联系车主。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every dog needs a responsible {{w}}.",
+      "cn": "每只狗都需要负责任的主人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} decided to close the factory.",
+      "cn": "业主决定关闭工厂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "the owner of，不是 owner for",
+      "text": "「……的主人」用 the owner of + 物，不用 for。",
+      "wrong": "the owner for the shop",
+      "right": "the owner of the shop"
+    },
+    {
+      "tip": "owner 与 possessor",
+      "text": "owner 强调法律上的所有（房主、车主），possessor 强调手里拿着。日常用 owner。",
+      "wrong": "the possessor of the house（法律语境下少见）",
+      "right": "the owner of the house"
+    },
+    {
+      "tip": "own 是动词/形容词",
+      "text": "own 作动词「拥有」，作形容词「自己的」：my own room。owner 是名词。",
+      "wrong": "He owners two shops.",
+      "right": "He owns two shops."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "owner",
+        "所有者（法律上归谁）",
+        "the car owner"
+      ],
+      [
+        "boss",
+        "老板（管你的人）",
+        "my boss"
+      ],
+      [
+        "landlord",
+        "房东（出租房屋的人）",
+        "pay the landlord"
+      ],
+      [
+        "master",
+        "主人（对仆人、宠物）",
+        "the dog's master"
+      ],
+      [
+        "shareholder",
+        "股东",
+        "a major shareholder"
+      ],
+      [
+        "keeper",
+        "饲养人、看守人",
+        "the zoo keeper"
+      ]
+    ],
+    "chant": "所有 owner，管你的 boss，收租 landlord，宠物主人 master，持股 shareholder，看管 keeper。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ of the restaurant greeted us.",
+      "answer": "owner",
+      "hint": "店主"
+    },
+    {
+      "sentence": "He ___s three shops in the city.",
+      "answer": "own",
+      "hint": "动词：拥有"
+    },
+    {
+      "sentence": "We pay the ___ on the first of each month.",
+      "answer": "landlord",
+      "hint": "辨析：房东"
+    },
+    {
+      "sentence": "She is a major ___ of the company.",
+      "answer": "shareholder",
+      "hint": "辨析：股东"
+    },
+    {
+      "sentence": "The dog ran back to its ___.",
+      "answer": "master",
+      "hint": "辨析：主人"
+    }
+  ],
+  "review": [
+    "复述面包店开门、围裙沾面粉的画面",
+    "记住 āgan＝握在手里，owner 就是归我的那个人",
+    "分清 owner / landlord / master",
+    "记牢 the owner of"
+  ],
+  "writeSample": "The bakery has just opened; the woman who runs it sets out the trays behind the counter with flour on her apron, and the dog outside pokes its head in first — a burnt batch is hers and a sold-out batch is hers too."
+}

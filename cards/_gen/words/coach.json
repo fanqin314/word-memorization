@@ -1,0 +1,211 @@
+{
+  "word": "coach",
+  "ipaUK": "kəʊtʃ",
+  "ipaUS": "koʊtʃ",
+  "pos": "n./v.",
+  "gloss": "教练 · 长途汽车 · 指导",
+  "skin": {
+    "name": "站在身后摆正角度",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F4E9",
+      "paper2": "#DCDBC6",
+      "accent": "#3F6B52",
+      "accentSoft": "#DBE6DE",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#1A201A",
+      "deep": "#212922"
+    }
+  },
+  "root": {
+    "stem": "匈牙利 Kocs（造马车的地方）",
+    "origin": "Kocs 出好马车，kocsi＝那种车",
+    "sense": "车把人送到地方，人把人带到水平"
+  },
+  "scene": {
+    "main": "网球场上，成年男人站在女孩身后，一只手扶着她的肘，把球拍的角度掰正；球还没发出去，姿势先得对",
+    "sub": "站在你身后那个，才叫教练",
+    "template": "coach",
+    "labels": [
+      "先把姿势掰正"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "coaching",
+      "p": "/ˈkəʊtʃɪŋ/",
+      "m": "训练、辅导"
+    },
+    {
+      "pos": "n.",
+      "w": "coachman",
+      "p": "/ˈkəʊtʃmən/",
+      "m": "马车夫（本义）"
+    },
+    {
+      "pos": "n.",
+      "w": "trainer",
+      "p": "/ˈtreɪnə(r)/",
+      "m": "训练员（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "instructor",
+      "p": "/ɪnˈstrʌktə(r)/",
+      "m": "指导者、教员"
+    },
+    {
+      "pos": "n.",
+      "w": "mentor",
+      "p": "/ˈmentɔː(r)/",
+      "m": "导师（长期带人）"
+    },
+    {
+      "pos": "n.",
+      "w": "tutor",
+      "p": "/ˈtjuːtə(r)/",
+      "m": "家庭教师"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "football coach",
+      "meaning": "足球教练"
+    },
+    {
+      "pattern": "head coach",
+      "meaning": "主教练"
+    },
+    {
+      "pattern": "coach station",
+      "meaning": "长途汽车站"
+    },
+    {
+      "pattern": "coach sb in",
+      "meaning": "在某方面辅导某人"
+    },
+    {
+      "pattern": "by coach",
+      "meaning": "乘长途车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} asked the team to run one more lap.",
+      "cn": "教练让队伍再跑一圈。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We went there by {{w}} last summer.",
+      "cn": "去年夏天我们坐长途车去的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} sees what a player cannot see.",
+      "cn": "好教练能看见球员看不见的东西。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}es the school team on weekends.",
+      "cn": "她周末指导校队。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "coach 不是「客车」的唯一说法",
+      "text": "coach 在英式指长途客车，美式多说 bus；美式的 coach 更多指火车车厢。",
+      "wrong": "I took a coach from New York.（美式较少这样说）",
+      "right": "I took a bus from New York."
+    },
+    {
+      "tip": "coach 作动词不接 for",
+      "text": "「辅导某人某方面」用 coach sb in sth，不用 for。",
+      "wrong": "He coaches her for singing.",
+      "right": "He coaches her in singing."
+    },
+    {
+      "tip": "coach 与 trainer 的区别",
+      "text": "coach 偏「带队、教打法」，trainer 偏「训练体能、技术动作」。",
+      "wrong": "the fitness coach（可，但健身房常说 personal trainer）",
+      "right": "a personal trainer at the gym"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "coach",
+        "教练（带队、指导）",
+        "a football coach"
+      ],
+      [
+        "trainer",
+        "训练师（体能、技能）",
+        "a personal trainer"
+      ],
+      [
+        "instructor",
+        "教员（教操作）",
+        "a driving instructor"
+      ],
+      [
+        "mentor",
+        "导师（长期人生指导）",
+        "a mentor at work"
+      ],
+      [
+        "teacher",
+        "老师（学校授课）",
+        "a math teacher"
+      ],
+      [
+        "captain",
+        "队长（场上带队）",
+        "the team captain"
+      ]
+    ],
+    "chant": "带队教练 coach，体能教练 trainer，操作教员 instructor，人生导师 mentor，授课老师 teacher，场上队长 captain。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ told us to practise serves.",
+      "answer": "coach",
+      "hint": "教练"
+    },
+    {
+      "sentence": "We travelled to the coast by ___.",
+      "answer": "coach",
+      "hint": "长途汽车"
+    },
+    {
+      "sentence": "She hired a personal ___ at the gym.",
+      "answer": "trainer",
+      "hint": "辨析：体能训练师"
+    },
+    {
+      "sentence": "My driving ___ is very patient.",
+      "answer": "instructor",
+      "hint": "辨析：驾驶教员"
+    },
+    {
+      "sentence": "He became her ___ in the first year of work.",
+      "answer": "mentor",
+      "hint": "辨析：职场导师"
+    }
+  ],
+  "review": [
+    "复述网球场上扶肘掰正角度的画面",
+    "记住 Kocs＝造好马车的地方",
+    "分清 coach / trainer / instructor / mentor",
+    "记牢 coach sb in sth"
+  ],
+  "writeSample": "On the tennis court a grown man stands behind the girl, one hand on her elbow, turning the angle of her racket straight; the ball has not been served yet — the stance has to be right first."
+}

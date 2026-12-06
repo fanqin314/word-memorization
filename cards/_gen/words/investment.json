@@ -1,0 +1,211 @@
+{
+  "word": "investment",
+  "ipaUK": "ɪnˈvestmənt",
+  "ipaUS": "ɪnˈvestmənt",
+  "pos": "n.",
+  "gloss": "投资 · 投入 · （时间精力的）付出",
+  "skin": {
+    "name": "先垫进去，才可能有回头钱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F1E4",
+      "paper2": "#E4D6BE",
+      "accent": "#9A7238",
+      "accentSoft": "#EFE3CD",
+      "c2": "#4C6A72",
+      "c2Soft": "#DAE4E8",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#201A12",
+      "deep": "#292117"
+    }
+  },
+  "root": {
+    "stem": "in-（进）+ vest（衣服）→ investire",
+    "origin": "investire＝给穿上，把钱穿到生意上",
+    "sense": "钱先垫进去，回头才见"
+  },
+  "scene": {
+    "main": "面包房里，店主把刚出炉的一盘递给顾客，另一头的人正搬进新的面粉袋和烤盘；头一年只出不进，账上一直是红的",
+    "sub": "先垫进去，才可能有回头钱",
+    "template": "investment",
+    "labels": [
+      "先垫进去"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "invest",
+      "p": "/ɪnˈvest/",
+      "m": "投资；投入"
+    },
+    {
+      "pos": "n.",
+      "w": "investor",
+      "p": "/ɪnˈvestə(r)/",
+      "m": "投资者"
+    },
+    {
+      "pos": "n.",
+      "w": "vest",
+      "p": "/vest/",
+      "m": "背心（同根「衣」）"
+    },
+    {
+      "pos": "n.",
+      "w": "vested",
+      "p": "/ˈvestɪd/",
+      "m": "既得的（vested interest 既得利益）"
+    },
+    {
+      "pos": "n.",
+      "w": "divest",
+      "p": "/daɪˈvest/",
+      "m": "撤资、剥离"
+    },
+    {
+      "pos": "n.",
+      "w": "return",
+      "p": "/rɪˈtɜːn/",
+      "m": "回报（投资所得）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "foreign investment",
+      "meaning": "外资"
+    },
+    {
+      "pattern": "make an investment",
+      "meaning": "进行投资"
+    },
+    {
+      "pattern": "return on investment",
+      "meaning": "投资回报"
+    },
+    {
+      "pattern": "investment in",
+      "meaning": "对……的投入"
+    },
+    {
+      "pattern": "a good investment",
+      "meaning": "划算的投资"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Foreign {{w}} rose sharply last year.",
+      "cn": "去年外资大幅增长。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Education is the best {{w}} a country can make.",
+      "cn": "教育是一个国家能做的最好投资。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} did not bring any return.",
+      "cn": "这笔投资没有带来回报。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They made a huge {{w}} in new machines.",
+      "cn": "他们在新机器上投入巨大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "investment in，不是 on",
+      "text": "「在……上的投资」用 investment in + 领域，不用 on。",
+      "wrong": "investment on education",
+      "right": "investment in education"
+    },
+    {
+      "tip": "invest 要带 in",
+      "text": "动词 invest 后接 in：invest in stocks。",
+      "wrong": "He invested the factory.",
+      "right": "He invested in the factory."
+    },
+    {
+      "tip": "investment 可数",
+      "text": "一笔笔投资可数：a good investment / several investments。",
+      "wrong": "He made many investment.",
+      "right": "He made many investments."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "investment",
+        "投资（可数）",
+        "a good investment"
+      ],
+      [
+        "investor",
+        "投资者（人）",
+        "a foreign investor"
+      ],
+      [
+        "fund",
+        "基金、资金",
+        "a mutual fund"
+      ],
+      [
+        "capital",
+        "资本（本钱）",
+        "raise capital"
+      ],
+      [
+        "expense",
+        "开支（花掉的钱）",
+        "travel expenses"
+      ],
+      [
+        "return",
+        "回报、收益",
+        "a high return"
+      ]
+    ],
+    "chant": "投资 investment，投资人 investor，基金 fund，本钱 capital，开支 expense，回报 return。"
+  },
+  "fills": [
+    {
+      "sentence": "They made a large ___ in new equipment.",
+      "answer": "investment",
+      "hint": "investment in"
+    },
+    {
+      "sentence": "He ___ed all his savings in the shop.",
+      "answer": "invest",
+      "hint": "动词：invest in"
+    },
+    {
+      "sentence": "Foreign ___ brought new jobs here.",
+      "answer": "investment",
+      "hint": "外资"
+    },
+    {
+      "sentence": "The company needs more ___ to expand.",
+      "answer": "capital",
+      "hint": "辨析：资本"
+    },
+    {
+      "sentence": "The ___ on the fund was 8% last year.",
+      "answer": "return",
+      "hint": "辨析：回报"
+    }
+  ],
+  "review": [
+    "复述面包房搬进面粉袋、账上见红的画面",
+    "记住 vest＝衣服，investment 是把钱穿到生意上",
+    "分清 investment / capital / return",
+    "记牢 investment in"
+  ],
+  "writeSample": "In the bakery the owner passes a fresh tray to a customer while someone at the back hauls in sacks of flour and new tins; the first year only goes out and nothing comes back, and the books stay red."
+}

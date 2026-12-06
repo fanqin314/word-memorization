@@ -1,0 +1,211 @@
+{
+  "word": "item",
+  "ipaUK": "ˈaɪtəm",
+  "ipaUS": "ˈaɪtəm",
+  "pos": "n.",
+  "gloss": "项目 · 一件物品 · 一条",
+  "skin": {
+    "name": "摊开才数得清",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F3EC",
+      "paper2": "#DEDACE",
+      "accent": "#6E6A5E",
+      "accentSoft": "#E4E2DB",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1B1A17",
+      "deep": "#242320"
+    }
+  },
+  "root": {
+    "stem": "拉丁 item（同样地、又一项）",
+    "origin": "item＝接下去的那一项",
+    "sense": "一件一件，摊开来数"
+  },
+  "scene": {
+    "main": "她把藤篮里的东西一件件拿出来摆开：布料、绳结、几片小陶；摊在桌上，才能一样一样数清楚",
+    "sub": "摊开来，才数得清有几件",
+    "template": "item",
+    "labels": [
+      "一件一件"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "itemize",
+      "p": "/ˈaɪtəmaɪz/",
+      "m": "逐项列出"
+    },
+    {
+      "pos": "adj.",
+      "w": "itemized",
+      "p": "/ˈaɪtəmaɪzd/",
+      "m": "分项的（账单）"
+    },
+    {
+      "pos": "n.",
+      "w": "itemization",
+      "p": "/ˌaɪtəmaɪˈzeɪʃn/",
+      "m": "逐项列明"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "物品；文章（近义）"
+    },
+    {
+      "pos": "n.",
+      "w": "thing",
+      "p": "/θɪŋ/",
+      "m": "东西（最通用）"
+    },
+    {
+      "pos": "n.",
+      "w": "entry",
+      "p": "/ˈentri/",
+      "m": "条目、登记项"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "item by item",
+      "meaning": "一项一项地"
+    },
+    {
+      "pattern": "an item of",
+      "meaning": "一件……"
+    },
+    {
+      "pattern": "news item",
+      "meaning": "一条新闻"
+    },
+    {
+      "pattern": "item on the list",
+      "meaning": "清单上的一项"
+    },
+    {
+      "pattern": "luxury items",
+      "meaning": "奢侈品"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Check every {{w}} on the list before you pay.",
+      "cn": "付款前核对清单上的每一项。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There are ten {{w}}s in the box.",
+      "cn": "盒子里有十件物品。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The price of each {{w}} is shown below.",
+      "cn": "每件物品的价格列在下方。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They discussed the problem {{w}} by {{w}}.",
+      "cn": "他们逐项讨论了这个问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "「一件」用 an item of",
+      "text": "an item of clothing / news / furniture，不用 a item。",
+      "wrong": "a item of news",
+      "right": "an item of news"
+    },
+    {
+      "tip": "item 不一定是个东西",
+      "text": "议程、清单上的一条也叫 item：the first item on the agenda。",
+      "wrong": "We talked about three things on the agenda.（可以，但正式说法是 items）",
+      "right": "We discussed the first item on the agenda."
+    },
+    {
+      "tip": "item 与 thing 语域不同",
+      "text": "item 偏正式、清单式；日常口语说 thing。",
+      "wrong": "Pass me that item.（口语怪）",
+      "right": "Pass me that thing."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "item",
+        "一项、一件（清单式）",
+        "check each item"
+      ],
+      [
+        "thing",
+        "东西（最口语）",
+        "a strange thing"
+      ],
+      [
+        "object",
+        "物件、物体",
+        "a sharp object"
+      ],
+      [
+        "article",
+        "物品；文章",
+        "an article of clothing"
+      ],
+      [
+        "entry",
+        "条目（记录里的一行）",
+        "a dictionary entry"
+      ],
+      [
+        "point",
+        "（讨论的）一点",
+        "the first point"
+      ]
+    ],
+    "chant": "清单一项 item，口语东西 thing，物件 object，物品文章 article，记录条目 entry，议论一点 point。"
+  },
+  "fills": [
+    {
+      "sentence": "Please check every ___ on the list.",
+      "answer": "item",
+      "hint": "清单一项"
+    },
+    {
+      "sentence": "She bought three ___s of clothing.",
+      "answer": "item",
+      "hint": "an item of"
+    },
+    {
+      "sentence": "That was the first ___ on the agenda.",
+      "answer": "item",
+      "hint": "议程一项"
+    },
+    {
+      "sentence": "He wrote a short news ___ about it.",
+      "answer": "item",
+      "hint": "一条新闻"
+    },
+    {
+      "sentence": "The bill is ___, so you can check it.",
+      "answer": "itemized",
+      "hint": "分项的账单"
+    }
+  ],
+  "review": [
+    "复述藤篮里东西一件件摆开的画面",
+    "记住 item＝接下去的那一项",
+    "分清 item / thing / article",
+    "记牢 an item of clothing"
+  ],
+  "writeSample": "She takes the things out of the woven basket one by one and lays them out: cloth, knotted string, a few shards of pottery; only spread on the table can they be counted one by one."
+}

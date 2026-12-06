@@ -1,0 +1,211 @@
+{
+  "word": "commercial",
+  "ipaUK": "kəˈmɜːʃl",
+  "ipaUS": "kəˈmɜːrʃl",
+  "pos": "adj./n.",
+  "gloss": "商业的 · 商务的 · 广告",
+  "skin": {
+    "name": "一进门先问价",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 78,
+    "palette": {
+      "paper": "#F8F2E4",
+      "paper2": "#E5D8BE",
+      "accent": "#A8793C",
+      "accentSoft": "#F0E5CE",
+      "c2": "#4C6A72",
+      "c2Soft": "#DAE4E8",
+      "c3": "#7A4A3A",
+      "c3Soft": "#ECDDD7",
+      "ink": "#1F1A12",
+      "deep": "#292116"
+    }
+  },
+  "root": {
+    "stem": "com-（一起）+ merc（交易）→ commercium",
+    "origin": "merx＝货，commercium＝一起做买卖",
+    "sense": "一切都为了卖出去"
+  },
+  "scene": {
+    "main": "杂货店门口挂着三块招牌，货架从地板一直顶到天花板，每一格都贴着价签；进来的人先看价，再看货",
+    "sub": "一进门先问价，就是商业",
+    "template": "commercial",
+    "labels": [
+      "每格都有价"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "commerce",
+      "p": "/ˈkɒmɜːs/",
+      "m": "商业、贸易"
+    },
+    {
+      "pos": "n.",
+      "w": "merchant",
+      "p": "/ˈmɜːtʃənt/",
+      "m": "商人"
+    },
+    {
+      "pos": "n.",
+      "w": "market",
+      "p": "/ˈmɑːkɪt/",
+      "m": "市场（同族）"
+    },
+    {
+      "pos": "v.",
+      "w": "merchandise",
+      "p": "/ˈmɜːtʃəndaɪs/",
+      "m": "商品；推销"
+    },
+    {
+      "pos": "adj.",
+      "w": "mercantile",
+      "p": "/ˈmɜːkəntaɪl/",
+      "m": "贸易的"
+    },
+    {
+      "pos": "n.",
+      "w": "commercial",
+      "p": "/kəˈmɜːʃl/",
+      "m": "（电视）广告"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "commercial centre",
+      "meaning": "商业中心"
+    },
+    {
+      "pattern": "commercial value",
+      "meaning": "商业价值"
+    },
+    {
+      "pattern": "TV commercial",
+      "meaning": "电视广告"
+    },
+    {
+      "pattern": "commercial bank",
+      "meaning": "商业银行"
+    },
+    {
+      "pattern": "commercial break",
+      "meaning": "广告时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This street is the {{w}} centre of the city.",
+      "cn": "这条街是城市的商业中心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The film was interrupted by a TV {{w}}.",
+      "cn": "电影被电视广告打断了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The plan is not {{w}}ly successful yet.",
+      "cn": "这个方案在商业上还不算成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They made a {{w}} of the old factory site.",
+      "cn": "他们把旧厂址改造成了商业项目。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "commercial 可作名词",
+      "text": "口语里 a commercial 就是「一条广告」，可数。",
+      "wrong": "I saw three commercial yesterday.",
+      "right": "I saw three commercials yesterday."
+    },
+    {
+      "tip": "commercial 与 commerce",
+      "text": "commerce 是名词「商业」，commercial 是形容词「商业的」。",
+      "wrong": "He studies commercial at college.",
+      "right": "He studies commerce at college."
+    },
+    {
+      "tip": "副词形式",
+      "text": "「商业上」用 commercially，不是 commercial 直接用。",
+      "wrong": "It is commercial successful.",
+      "right": "It is commercially successful."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "commercial",
+        "商业的；广告",
+        "a TV commercial"
+      ],
+      [
+        "commerce",
+        "商业（名词）",
+        "the world of commerce"
+      ],
+      [
+        "business",
+        "生意、事务",
+        "do business with"
+      ],
+      [
+        "trade",
+        "贸易",
+        "foreign trade"
+      ],
+      [
+        "industrial",
+        "工业的",
+        "industrial area"
+      ],
+      [
+        "economic",
+        "经济的",
+        "economic growth"
+      ]
+    ],
+    "chant": "商业的 commercial，商业 commerce，生意 business，贸易 trade，工业 industrial，经济 economic。"
+  },
+  "fills": [
+    {
+      "sentence": "This is the ___ heart of the city.",
+      "answer": "commercial",
+      "hint": "商业中心"
+    },
+    {
+      "sentence": "The show was cut by a TV ___.",
+      "answer": "commercial",
+      "hint": "电视广告"
+    },
+    {
+      "sentence": "He works in the world of ___.",
+      "answer": "commerce",
+      "hint": "辨析：商业（名词）"
+    },
+    {
+      "sentence": "The two countries signed a ___ agreement.",
+      "answer": "trade",
+      "hint": "辨析：贸易协定"
+    },
+    {
+      "sentence": "The area is mostly ___.",
+      "answer": "industrial",
+      "hint": "辨析：工业的"
+    }
+  ],
+  "review": [
+    "复述杂货店满墙价签的画面",
+    "记住 merx＝货，commercial 就是一起做买卖的",
+    "分清 commercial / commerce / business",
+    "知道 a commercial 是「一条广告」"
+  ],
+  "writeSample": "Three signs hang over the grocery door, shelves rise from floor to ceiling and every compartment carries a price tag; whoever walks in looks at the price first and the goods second."
+}

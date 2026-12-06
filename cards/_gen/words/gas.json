@@ -1,0 +1,211 @@
+{
+  "word": "gas",
+  "ipaUK": "ɡæs",
+  "ipaUS": "ɡæs",
+  "pos": "n./v.",
+  "gloss": "气体 · 汽油 · 煤气",
+  "skin": {
+    "name": "气球鼓着，里面看不见",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 104,
+    "palette": {
+      "paper": "#F4F6F2",
+      "paper2": "#DAE0D8",
+      "accent": "#4C7A96",
+      "accentSoft": "#DAE5EC",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6E62",
+      "c3Soft": "#DCE7E2",
+      "ink": "#191F22",
+      "deep": "#1F282E"
+    }
+  },
+  "root": {
+    "stem": "希腊 khaos（混沌）→ gas",
+    "origin": "gas 是十七世纪造的词，借 khaos 的名",
+    "sense": "看不见，却撑满了地方"
+  },
+  "scene": {
+    "main": "海边，孩子举着一只气球，线在手里松松绕了两圈；气球鼓得圆圆满满，里面什么都没有，可它把整只气球撑了起来",
+    "sub": "看不见、摸不着，却占着地方",
+    "template": "gas",
+    "labels": [
+      "撑起来的却是它"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "gaseous",
+      "p": "/ˈɡæsiəs/",
+      "m": "气态的"
+    },
+    {
+      "pos": "adj.",
+      "w": "gasoline",
+      "p": "/ˈɡæsəliːn/",
+      "m": "（美）汽油"
+    },
+    {
+      "pos": "n.",
+      "w": "gasoline",
+      "p": "/ˈɡæsəliːn/",
+      "m": "汽油"
+    },
+    {
+      "pos": "n.",
+      "w": "gasworks",
+      "p": "/ˈɡæswɜːks/",
+      "m": "煤气厂"
+    },
+    {
+      "pos": "adj.",
+      "w": "gassy",
+      "p": "/ˈɡæsi/",
+      "m": "充满气体的"
+    },
+    {
+      "pos": "n.",
+      "w": "petrol",
+      "p": "/ˈpetrəl/",
+      "m": "（英）汽油"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "natural gas",
+      "meaning": "天然气"
+    },
+    {
+      "pattern": "gas station",
+      "meaning": "加油站（美）"
+    },
+    {
+      "pattern": "greenhouse gas",
+      "meaning": "温室气体"
+    },
+    {
+      "pattern": "gas stove",
+      "meaning": "煤气灶"
+    },
+    {
+      "pattern": "run out of gas",
+      "meaning": "没油了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car ran out of {{w}} on the highway.",
+      "cn": "车在高速上没油了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn off the {{w}} before you leave.",
+      "cn": "走之前把煤气关掉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Burning {{w}} releases greenhouse gases.",
+      "cn": "燃烧天然气会释放温室气体。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Water turns into {{w}} at 100 degrees.",
+      "cn": "水在 100 度变成气体。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "gas 通常不可数",
+      "text": "作「气体、煤气、汽油」不可数；说「一种气体」才用 a gas。",
+      "wrong": "We need two gases of fuel.（想说两桶油）",
+      "right": "We need two tanks of gas."
+    },
+    {
+      "tip": "美英用词不同",
+      "text": "美式 gas = 汽油，英式说 petrol；gas 在英式里更多指「煤气」。",
+      "wrong": "Fill it with gas（英式加油站说 petrol）",
+      "right": "美：gas / 英：petrol"
+    },
+    {
+      "tip": "gas 作动词是「用毒气」",
+      "text": "gas 作动词指「用毒气伤害」或在美式口语里「加油」。别随意用。",
+      "wrong": "I gassed my car yesterday.（不地道）",
+      "right": "I filled up the car yesterday."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gas",
+        "气体；煤气；汽油（美）",
+        "natural gas"
+      ],
+      [
+        "petrol",
+        "汽油（英）",
+        "a petrol station"
+      ],
+      [
+        "fuel",
+        "燃料（总称）",
+        "diesel fuel"
+      ],
+      [
+        "steam",
+        "水蒸气",
+        "a cloud of steam"
+      ],
+      [
+        "air",
+        "空气",
+        "fresh air"
+      ],
+      [
+        "smoke",
+        "烟",
+        "thick smoke"
+      ]
+    ],
+    "chant": "气体煤气 gas，英式汽油 petrol，燃料总称 fuel，蒸汽 steam，空气 air，烟 smoke。"
+  },
+  "fills": [
+    {
+      "sentence": "Natural ___ is used for cooking here.",
+      "answer": "gas",
+      "hint": "天然气"
+    },
+    {
+      "sentence": "The car ran out of ___ near the tunnel.",
+      "answer": "gas",
+      "hint": "汽油（美）"
+    },
+    {
+      "sentence": "In Britain people fill up with ___.",
+      "answer": "petrol",
+      "hint": "辨析：英式汽油"
+    },
+    {
+      "sentence": "Water turns to ___ when boiled.",
+      "answer": "steam",
+      "hint": "辨析：蒸汽"
+    },
+    {
+      "sentence": "Open the window and let in some fresh ___.",
+      "answer": "air",
+      "hint": "辨析：空气"
+    }
+  ],
+  "review": [
+    "复述海边孩子举气球、气球被撑圆的画面",
+    "记住 gas 是十七世纪借 khaos 造的词",
+    "分清 gas / petrol / steam",
+    "记牢 gas 不可数"
+  ],
+  "writeSample": "By the sea a child holds up a balloon, the string looped loosely around one hand; the balloon swells round and full and there is nothing inside it, yet that nothing holds the whole thing up."
+}

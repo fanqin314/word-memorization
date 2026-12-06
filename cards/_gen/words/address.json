@@ -1,0 +1,212 @@
+{
+  "word": "address",
+  "ipaUK": "əˈdres",
+  "ipaUS": "əˈdres",
+  "pos": "n./v.",
+  "gloss": "地址 · 演说 · 处理",
+  "skin": {
+    "name": "一串字，落到一扇门",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F2E8",
+      "paper2": "#E4D8C6",
+      "accent": "#8A4A3A",
+      "accentSoft": "#EDDCD6",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#4A5A78",
+      "c3Soft": "#DDE1E9",
+      "ink": "#1F1815",
+      "deep": "#281D19"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ dresser（使直、指引）",
+    "origin": "directus＝直的，adresser＝把方向指过去",
+    "sense": "一串字，指到那扇门"
+  },
+  "scene": {
+    "main": "男人站在门口，手里捏着一张纸条核对门牌号，女人开门接话；纸条上那串字，最后落在这一扇门上",
+    "sub": "写着写着，就剩一扇门",
+    "template": "address",
+    "labels": [
+      "指到这扇门"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "addressee",
+      "p": "/ˌædreˈsiː/",
+      "m": "收件人"
+    },
+    {
+      "pos": "n.",
+      "w": "address book",
+      "p": "/əˈdres bʊk/",
+      "m": "通讯录"
+    },
+    {
+      "pos": "v.",
+      "w": "direct",
+      "p": "/dəˈrekt/",
+      "m": "指引（同根）"
+    },
+    {
+      "pos": "n.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "（同根「整理、使正」）衣服"
+    },
+    {
+      "pos": "n.",
+      "w": "mailing address",
+      "p": "/ˈmeɪlɪŋ əˈdres/",
+      "m": "邮寄地址"
+    },
+    {
+      "pos": "v.",
+      "w": "redirect",
+      "p": "/ˌriːdəˈrekt/",
+      "m": "改道、转发"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "email address",
+      "meaning": "电子邮箱地址"
+    },
+    {
+      "pattern": "home address",
+      "meaning": "家庭住址"
+    },
+    {
+      "pattern": "address a meeting",
+      "meaning": "在会上讲话"
+    },
+    {
+      "pattern": "address a problem",
+      "meaning": "处理问题"
+    },
+    {
+      "pattern": "change of address",
+      "meaning": "地址变更"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please write your home {{w}} here.",
+      "answer": "address",
+      "cn": "请把家庭住址写在这里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The president {{w}}ed the nation last night.",
+      "cn": "总统昨晚向全国发表讲话。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} this problem at once.",
+      "cn": "我们必须马上处理这个问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is your email {{w}}?",
+      "cn": "你的邮箱地址是什么？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "address 还能当动词",
+      "text": "address a problem = 处理问题；address a meeting = 在会上讲话。阅读里出现别只当成「地址」。",
+      "wrong": "We should address to the problem.",
+      "right": "We should address the problem."
+    },
+    {
+      "tip": "重音名词动词不同",
+      "text": "英音名词 /əˈdres/，美音常读 /ˈædres/；动词一律重音在后 /əˈdres/。",
+      "wrong": "动词读 ˈædres",
+      "right": "动词 əˈdress"
+    },
+    {
+      "tip": "「住在……」不用 address",
+      "text": "address 是地址本身，不是「住」。",
+      "wrong": "I address in Beijing.",
+      "right": "I live in Beijing. / My address is in Beijing."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "address",
+        "地址；讲话；处理",
+        "address a problem"
+      ],
+      [
+        "location",
+        "位置（地点）",
+        "a good location"
+      ],
+      [
+        "place",
+        "地方",
+        "a quiet place"
+      ],
+      [
+        "speech",
+        "演说（正式）",
+        "give a speech"
+      ],
+      [
+        "handle",
+        "处理（口语）",
+        "handle the case"
+      ],
+      [
+        "solve",
+        "解决（问题）",
+        "solve the problem"
+      ]
+    ],
+    "chant": "地址讲话处理 address，位置 location，地方 place，正式演说 speech，口语处理 handle，解决 solve。"
+  },
+  "fills": [
+    {
+      "sentence": "Write your home ___ on the form.",
+      "answer": "address",
+      "hint": "住址"
+    },
+    {
+      "sentence": "The mayor ___ed the crowd at noon.",
+      "answer": "address",
+      "hint": "动词：讲话"
+    },
+    {
+      "sentence": "We must ___ the safety problem now.",
+      "answer": "address",
+      "hint": "动词：处理"
+    },
+    {
+      "sentence": "The shop is in a good ___.",
+      "answer": "location",
+      "hint": "辨析：位置"
+    },
+    {
+      "sentence": "She will ___ the problem herself.",
+      "answer": "handle",
+      "hint": "辨析：口语处理"
+    }
+  ],
+  "review": [
+    "复述门口核对门牌号的画面",
+    "记住 adresser＝把方向指过去",
+    "分清 address 的「地址 / 讲话 / 处理」三义",
+    "记牢 address a problem 不加 to"
+  ],
+  "writeSample": "At the door a man holds a slip of paper and checks the house number, while a woman opens up and answers; the string of characters on that slip ends at this one door."
+}

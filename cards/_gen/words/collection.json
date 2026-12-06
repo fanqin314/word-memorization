@@ -1,0 +1,217 @@
+{
+  "word": "collection",
+  "ipaUK": "kəˈlekʃn",
+  "ipaUS": "kəˈlekʃn",
+  "pos": "n.",
+  "gloss": "收藏 · 收集 · 一批",
+  "skin": {
+    "name": "一件件收拢，才成一套",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 78,
+    "palette": {
+      "paper": "#F8F2E6",
+      "paper2": "#E5D8C2",
+      "accent": "#8A5E4A",
+      "accentSoft": "#EDDFD8",
+      "c2": "#4C6A72",
+      "c2Soft": "#DAE4E8",
+      "c3": "#7A6A3E",
+      "c3Soft": "#EAE6D2",
+      "ink": "#201A15",
+      "deep": "#2A221A"
+    }
+  },
+  "root": {
+    "stem": "col-（一起）+ lect（挑选）+ -ion",
+    "origin": "colligere＝把散的收到一处",
+    "sense": "散的收拢，才成套"
+  },
+  "scene": {
+    "main": "柜子前面，她一只只把碗碟摆回原位，猫蹲在脚边仰头看；从各地带回来的东西，如今按大小排成一排",
+    "sub": "一件件收拢来，才成一套",
+    "template": "collection",
+    "labels": [
+      "排成一排"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "collect",
+      "p": "/kəˈlekt/",
+      "m": "收集、采集"
+    },
+    {
+      "pos": "n.",
+      "w": "collector",
+      "p": "/kəˈlektə(r)/",
+      "m": "收藏者；收税人"
+    },
+    {
+      "pos": "adj.",
+      "w": "collective",
+      "p": "/kəˈlektɪv/",
+      "m": "集体的"
+    },
+    {
+      "pos": "n.",
+      "w": "collective",
+      "p": "/kəˈlektɪv/",
+      "m": "集体"
+    },
+    {
+      "pos": "n.",
+      "w": "collectible",
+      "p": "/kəˈlektəbl/",
+      "m": "收藏品"
+    },
+    {
+      "pos": "v.",
+      "w": "select",
+      "p": "/sɪˈlekt/",
+      "m": "挑选（同根 lect 选）"
+    },
+    {
+      "pos": "n.",
+      "w": "election",
+      "p": "/ɪˈlekʃn/",
+      "m": "选举（选出来）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a collection of",
+      "meaning": "一批、一套……"
+    },
+    {
+      "pattern": "art collection",
+      "meaning": "艺术收藏"
+    },
+    {
+      "pattern": "stamp collection",
+      "meaning": "邮票收藏"
+    },
+    {
+      "pattern": "collection box",
+      "meaning": "募捐箱"
+    },
+    {
+      "pattern": "data collection",
+      "meaning": "数据收集"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a large {{w}} of old maps.",
+      "cn": "他收藏了大量旧地图。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of data took three months.",
+      "cn": "数据收集花了三个月。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The museum opened a new {{w}} last week.",
+      "cn": "博物馆上周开放了新藏品。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of letters was found in the attic.",
+      "cn": "阁楼里发现了一批信件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a collection of 接复数",
+      "text": "a collection of + 复数名词，谓语用单数（整体）。",
+      "wrong": "A collection of stamp was sold.",
+      "right": "A collection of stamps was sold."
+    },
+    {
+      "tip": "collect 与 gather 不同",
+      "text": "collect 偏系统地收（收藏、采集），gather 偏把人或物聚到一处。",
+      "wrong": "He gathered stamps as a hobby.（也可，但收藏常说 collects）",
+      "right": "He collects stamps."
+    },
+    {
+      "tip": "collection 与 collective",
+      "text": "collection 是「收集、藏品」，collective 是「集体的」。",
+      "wrong": "This is a collection decision.",
+      "right": "This is a collective decision."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "collection",
+        "收藏、收集（结果）",
+        "a stamp collection"
+      ],
+      [
+        "collector",
+        "收藏者",
+        "a art collector"
+      ],
+      [
+        "selection",
+        "挑选、精选",
+        "a selection of wines"
+      ],
+      [
+        "gathering",
+        "聚会；聚集",
+        "a family gathering"
+      ],
+      [
+        "set",
+        "一套（配套）",
+        "a set of tools"
+      ],
+      [
+        "series",
+        "一系列（有次序）",
+        "a series of books"
+      ]
+    ],
+    "chant": "收藏 collection，收藏者 collector，精选 selection，聚会 gathering，配套一套 set，一连串 series。"
+  },
+  "fills": [
+    {
+      "sentence": "He has a fine ___ of old coins.",
+      "answer": "collection",
+      "hint": "a collection of"
+    },
+    {
+      "sentence": "She ___s stamps from many countries.",
+      "answer": "collect",
+      "hint": "动词：收集"
+    },
+    {
+      "sentence": "The shop offers a ___ of local wines.",
+      "answer": "selection",
+      "hint": "辨析：精选"
+    },
+    {
+      "sentence": "We bought a ___ of tools.",
+      "answer": "set",
+      "hint": "辨析：一套"
+    },
+    {
+      "sentence": "A ___ of talks will be held this term.",
+      "answer": "series",
+      "hint": "辨析：一系列"
+    }
+  ],
+  "review": [
+    "复述柜前把碗碟排成一排的画面",
+    "记住 lect＝挑选，collection 是收到一处",
+    "分清 collection / selection / set",
+    "记牢 a collection of + 复数"
+  ],
+  "writeSample": "In front of the cabinet she sets each bowl and plate back in its place while the cat crouches at her feet looking up; things carried home from many places now stand in a row by size."
+}
