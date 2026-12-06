@@ -1,0 +1,204 @@
+{
+  "word": "book",
+  "ipaUK": "bʊk",
+  "ipaUS": "bʊk",
+  "pos": "n. · v.",
+  "gloss": "书 · 预订",
+  "skin": {
+    "name": "书",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "boc（山毛榉木，古英语）",
+    "origin": "刻在山毛榉板上的一叠字",
+    "sense": "画面里窝在沙发上翻的那本"
+  },
+  "scene": {
+    "main": "男孩窝在橙红色单人沙发里捧着一本书，脚边趴着一只猫，旁边台灯亮着，身后是书架和绿植",
+    "sub": "古代刻字用的木板",
+    "template": "book",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "n.",
+      "w": "books",
+      "p": "/bʊks/",
+      "m": "书(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "bookshelf",
+      "p": "/ˈbʊkʃelf/",
+      "m": "书架"
+    },
+    {
+      "pos": "n.",
+      "w": "bookstore",
+      "p": "/ˈbʊkstɔː/",
+      "m": "书店"
+    },
+    {
+      "pos": "v.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "预订"
+    },
+    {
+      "pos": "n.",
+      "w": "booklet",
+      "p": "/ˈbʊklət/",
+      "m": "小册子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "read a book",
+      "meaning": "读书"
+    },
+    {
+      "pattern": "a book on history",
+      "meaning": "一本历史书"
+    },
+    {
+      "pattern": "book a ticket",
+      "meaning": "订票"
+    },
+    {
+      "pattern": "by the book",
+      "meaning": "照章办事"
+    },
+    {
+      "pattern": "a book of poems",
+      "meaning": "一本诗集"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is reading a {{w}} about birds.",
+      "cn": "他在读一本关于鸟的书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I want to {{w}} two tickets for tonight.",
+      "cn": "我想订两张今晚的票。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} is really interesting.",
+      "cn": "这本书真有意思。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put the {{w}} back on the shelf.",
+      "cn": "她把书放回书架。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "book 也作动词",
+      "text": "作动词指预订。",
+      "wrong": "book a ticket 正确",
+      "right": "book a room"
+    },
+    {
+      "tip": "读书用 read",
+      "text": "读书是 read a book。",
+      "wrong": "see a book",
+      "right": "read a book"
+    },
+    {
+      "tip": "复数是 books",
+      "text": "复数加 s。",
+      "wrong": "two book",
+      "right": "two books"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "book",
+        "书",
+        "read a book"
+      ],
+      [
+        "novel",
+        "小说",
+        "a long novel"
+      ],
+      [
+        "magazine",
+        "杂志",
+        "a monthly magazine"
+      ],
+      [
+        "notebook",
+        "笔记本",
+        "a small notebook"
+      ],
+      [
+        "booklet",
+        "小册子",
+        "a free booklet"
+      ]
+    ],
+    "chant": "书 book，小说 novel，杂志 magazine，笔记本 notebook。"
+  },
+  "fills": [
+    {
+      "sentence": "He is reading a ___ about birds.",
+      "answer": "book",
+      "hint": "书"
+    },
+    {
+      "sentence": "I want to ___ two tickets for tonight.",
+      "answer": "book",
+      "hint": "订"
+    },
+    {
+      "sentence": "This ___ is really interesting.",
+      "answer": "book",
+      "hint": "书"
+    },
+    {
+      "sentence": "She put the ___ back on the shelf.",
+      "answer": "book",
+      "hint": "书"
+    },
+    {
+      "sentence": "He works in a ___store.",
+      "answer": "book",
+      "hint": "书"
+    }
+  ],
+  "review": [
+    "复述窝沙发读书的画面",
+    "记古英语 boc 山毛榉",
+    "book 也作动词预订",
+    "读书 read a book"
+  ],
+  "writeSample": "He is reading a {{w}} about birds."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "vegetable",
+  "ipaUK": "ˈvedʒtəbl",
+  "ipaUS": "ˈvedʒtəbl",
+  "pos": "n.",
+  "gloss": "蔬菜",
+  "skin": {
+    "name": "蔬菜",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "veget-（生长有力）+ -able",
+    "origin": "能长得旺盛的作物",
+    "sense": "画面里水槽边那一篮青菜"
+  },
+  "scene": {
+    "main": "女人站在厨房水槽前清洗蔬菜，篮子里装着胡萝卜和青菜，台面上还摆着更多菜叶",
+    "sub": "园里能长得旺盛的作物",
+    "template": "vegetable",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetables",
+      "p": "/ˈvedʒtəblz/",
+      "m": "蔬菜(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "vegetarian",
+      "p": "/ˌvedʒəˈteəriən/",
+      "m": "素食的"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetarian",
+      "p": "/ˌvedʒəˈteəriən/",
+      "m": "素食者"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "crop",
+      "p": "/krɒp/",
+      "m": "作物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fresh vegetables",
+      "meaning": "新鲜蔬菜"
+    },
+    {
+      "pattern": "grow vegetables",
+      "meaning": "种菜"
+    },
+    {
+      "pattern": "green vegetables",
+      "meaning": "绿叶蔬菜"
+    },
+    {
+      "pattern": "a vegetable garden",
+      "meaning": "菜园"
+    },
+    {
+      "pattern": "vegetable soup",
+      "meaning": "蔬菜汤"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children should eat more {{w}}s.",
+      "cn": "孩子应该多吃蔬菜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We grow {{w}}s in our garden.",
+      "cn": "我们在园子里种菜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}} soup?",
+      "cn": "你要来点蔬菜汤吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}}s are fresh from the farm.",
+      "cn": "这些蔬菜是从农场新鲜运来的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "常用复数",
+      "text": "蔬菜通常用复数 vegetables。",
+      "wrong": "eat much vegetable",
+      "right": "eat many vegetables"
+    },
+    {
+      "tip": "vegetable 可数",
+      "text": "一种蔬菜 a vegetable。",
+      "wrong": "some vegetable of the garden",
+      "right": "a vegetable"
+    },
+    {
+      "tip": "vegetarian 是素食者",
+      "text": "素食者是 vegetarian。",
+      "wrong": "a vegetable people",
+      "right": "a vegetarian"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "vegetable",
+        "蔬菜",
+        "fresh vegetables"
+      ],
+      [
+        "fruit",
+        "水果",
+        "fresh fruit"
+      ],
+      [
+        "crop",
+        "作物",
+        "a field crop"
+      ],
+      [
+        "green",
+        "青菜",
+        "green vegetables"
+      ],
+      [
+        "garden",
+        "菜园",
+        "a vegetable garden"
+      ]
+    ],
+    "chant": "蔬菜 vegetable，水果 fruit，作物 crop，菜园 garden。"
+  },
+  "fills": [
+    {
+      "sentence": "Children should eat more ___s.",
+      "answer": "vegetable",
+      "hint": "蔬菜"
+    },
+    {
+      "sentence": "We grow ___s in our garden.",
+      "answer": "vegetable",
+      "hint": "蔬菜"
+    },
+    {
+      "sentence": "Would you like some ___ soup?",
+      "answer": "vegetable",
+      "hint": "蔬菜"
+    },
+    {
+      "sentence": "These ___s are fresh from the farm.",
+      "answer": "vegetable",
+      "hint": "蔬菜"
+    },
+    {
+      "sentence": "He is a ___rian.",
+      "answer": "vegeta",
+      "hint": "素食者"
+    }
+  ],
+  "review": [
+    "复述水槽边洗菜的画面",
+    "记 veget- 生长有力 + -able",
+    "常用复数",
+    "素食者 vegetarian"
+  ],
+  "writeSample": "Children should eat more {{w}}s."
+}

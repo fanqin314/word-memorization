@@ -1,0 +1,204 @@
+{
+  "word": "write",
+  "ipaUK": "raɪt",
+  "ipaUS": "raɪt",
+  "pos": "v.",
+  "gloss": "写 · 书写",
+  "skin": {
+    "name": "写",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "writan（刻划，古英语）",
+    "origin": "用笔在纸上刻下痕迹",
+    "sense": "画面里伏桌写字的那个女孩"
+  },
+  "scene": {
+    "main": "女孩趴在书桌上，铅笔在纸上落下字迹，桌上摆着一盆植物，暖光的台灯在旁边",
+    "sub": "用笔在纸上留下痕迹",
+    "template": "write",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    },
+    {
+      "pos": "v.",
+      "w": "wrote",
+      "p": "/rəʊt/",
+      "m": "写(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "written",
+      "p": "/ˈrɪtn/",
+      "m": "写(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "writer",
+      "p": "/ˈraɪtə/",
+      "m": "作家"
+    },
+    {
+      "pos": "n.",
+      "w": "writing",
+      "p": "/ˈraɪtɪŋ/",
+      "m": "写作"
+    },
+    {
+      "pos": "n.",
+      "w": "typewriter",
+      "p": "/ˈtaɪpraɪtə/",
+      "m": "打字机"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "write down",
+      "meaning": "写下"
+    },
+    {
+      "pattern": "write to sb",
+      "meaning": "给某人写信"
+    },
+    {
+      "pattern": "write a letter",
+      "meaning": "写信"
+    },
+    {
+      "pattern": "write about",
+      "meaning": "写关于"
+    },
+    {
+      "pattern": "in writing",
+      "meaning": "以书面形式"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} your name here.",
+      "cn": "请在这里写下你的名字。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} to my parents every month.",
+      "cn": "我每月给父母写信。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s for a local newspaper.",
+      "cn": "他为当地一家报纸撰稿。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} down everything the teacher said.",
+      "cn": "她把老师说的都记了下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 wrote",
+      "text": "write 的过去式是 wrote。",
+      "wrong": "writed",
+      "right": "wrote"
+    },
+    {
+      "tip": "write to sb 加 to",
+      "text": "给某人写信用 write to sb。",
+      "wrong": "write him",
+      "right": "write to him"
+    },
+    {
+      "tip": "writer vs author",
+      "text": "writer 泛指写作者，author 指作者。",
+      "wrong": "the write of the book",
+      "right": "the author of the book"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "write",
+        "写",
+        "write a letter"
+      ],
+      [
+        "draw",
+        "画",
+        "draw a cat"
+      ],
+      [
+        "type",
+        "打字",
+        "type a report"
+      ],
+      [
+        "record",
+        "记录",
+        "record the meeting"
+      ],
+      [
+        "note",
+        "记下",
+        "note it down"
+      ]
+    ],
+    "chant": "写 write，画 draw，打字 type，记录 record。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ your name here.",
+      "answer": "write",
+      "hint": "写下"
+    },
+    {
+      "sentence": "I ___ to my parents every month.",
+      "answer": "write",
+      "hint": "写信"
+    },
+    {
+      "sentence": "He ___s for a local newspaper.",
+      "answer": "write",
+      "hint": "撰稿"
+    },
+    {
+      "sentence": "She ___ down everything the teacher said.",
+      "answer": "wrote",
+      "hint": "记下"
+    },
+    {
+      "sentence": "He is a famous ___r.",
+      "answer": "write",
+      "hint": "作家"
+    }
+  ],
+  "review": [
+    "复述伏桌写字的画面",
+    "记古英语 writan 刻划",
+    "过去式 wrote",
+    "write to sb"
+  ],
+  "writeSample": "Please {{w}} your name here."
+}

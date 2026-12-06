@@ -1,0 +1,204 @@
+{
+  "word": "parent",
+  "ipaUK": "ˈpeərənt",
+  "ipaUS": "ˈperənt",
+  "pos": "n.",
+  "gloss": "父母 · 家长",
+  "skin": {
+    "name": "父/母",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "par-（生育）+ -ent",
+    "origin": "生养孩子的那个人",
+    "sense": "画面里蹲下给孩子穿衣的母亲"
+  },
+  "scene": {
+    "main": "母亲蹲下身子，替门口的小男孩穿上黄色外套，孩子背着书包，屋里透出暖光",
+    "sub": "生养孩子的那个人",
+    "template": "parent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "父母"
+    },
+    {
+      "pos": "n.",
+      "w": "parents",
+      "p": "/ˈpeərənts/",
+      "m": "父母(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "parenthood",
+      "p": "/ˈpeərənthʊd/",
+      "m": "为人父母"
+    },
+    {
+      "pos": "adj.",
+      "w": "parental",
+      "p": "/pəˈrentl/",
+      "m": "父母的"
+    },
+    {
+      "pos": "n.",
+      "w": "father",
+      "p": "/ˈfɑːðə/",
+      "m": "父亲"
+    },
+    {
+      "pos": "n.",
+      "w": "mother",
+      "p": "/ˈmʌðə/",
+      "m": "母亲"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my parents",
+      "meaning": "我父母"
+    },
+    {
+      "pattern": "a single parent",
+      "meaning": "单亲家长"
+    },
+    {
+      "pattern": "parent-teacher meeting",
+      "meaning": "家长会"
+    },
+    {
+      "pattern": "parental leave",
+      "meaning": "育儿假"
+    },
+    {
+      "pattern": "as a parent",
+      "meaning": "作为家长"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}}s both work in a school.",
+      "cn": "我父母都在学校工作。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s should spend more time with children.",
+      "cn": "家长应当多陪伴孩子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The school will hold a {{w}} meeting on Friday.",
+      "cn": "学校周五开家长会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} wants the best for the child.",
+      "cn": "每位家长都想给孩子最好的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "通常用复数",
+      "text": "指父母双亲用 parents。",
+      "wrong": "my parent is both teachers",
+      "right": "my parents are both teachers"
+    },
+    {
+      "tip": "parent 指父或母之一",
+      "text": "单数指其中一位。",
+      "wrong": "a parent of two children 可",
+      "right": "a single parent"
+    },
+    {
+      "tip": "parental 是形容词",
+      "text": "父母的是 parental。",
+      "wrong": "parent love",
+      "right": "parental love"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "parent",
+        "父母",
+        "my parents"
+      ],
+      [
+        "father",
+        "父亲",
+        "my father"
+      ],
+      [
+        "mother",
+        "母亲",
+        "my mother"
+      ],
+      [
+        "guardian",
+        "监护人",
+        "a legal guardian"
+      ],
+      [
+        "adult",
+        "成年人",
+        "a responsible adult"
+      ]
+    ],
+    "chant": "父母 parent，父亲 father，母亲 mother，监护人 guardian。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___s both work in a school.",
+      "answer": "parent",
+      "hint": "父母"
+    },
+    {
+      "sentence": "___s should spend more time with children.",
+      "answer": "Parent",
+      "hint": "家长"
+    },
+    {
+      "sentence": "The school will hold a ___ meeting on Friday.",
+      "answer": "parent",
+      "hint": "家长"
+    },
+    {
+      "sentence": "Every ___ wants the best for the child.",
+      "answer": "parent",
+      "hint": "家长"
+    },
+    {
+      "sentence": "She enjoys ___al leave.",
+      "answer": "parent",
+      "hint": "育儿"
+    }
+  ],
+  "review": [
+    "复述母亲蹲下给孩子穿衣的画面",
+    "记 par- 生育 + -ent",
+    "常用复数 parents",
+    "形容词 parental"
+  ],
+  "writeSample": "My {{w}}s both work in a school."
+}

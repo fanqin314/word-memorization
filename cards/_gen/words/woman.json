@@ -1,0 +1,204 @@
+{
+  "word": "woman",
+  "ipaUK": "ˈwʊmən",
+  "ipaUS": "ˈwʊmən",
+  "pos": "n.",
+  "gloss": "女人 · 妇女",
+  "skin": {
+    "name": "女人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "wifmann（妻子+人，古英语）",
+    "origin": "成年的女性",
+    "sense": "画面里花园中提壶浇水的那位"
+  },
+  "scene": {
+    "main": "女人戴着宽檐草帽，提着一只洒水壶在花园里浇花，花丛后是城市的屋顶和蓝天",
+    "sub": "成年的女性",
+    "template": "woman",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "woman",
+      "p": "/ˈwʊmən/",
+      "m": "女人"
+    },
+    {
+      "pos": "n.",
+      "w": "women",
+      "p": "/ˈwɪmɪn/",
+      "m": "女人(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "man",
+      "p": "/mæn/",
+      "m": "男人"
+    },
+    {
+      "pos": "adj.",
+      "w": "womanly",
+      "p": "/ˈwʊmənli/",
+      "m": "有女性气质的"
+    },
+    {
+      "pos": "n.",
+      "w": "girl",
+      "p": "/ɡɜːl/",
+      "m": "女孩"
+    },
+    {
+      "pos": "n.",
+      "w": "lady",
+      "p": "/ˈleɪdi/",
+      "m": "女士"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a young woman",
+      "meaning": "年轻女子"
+    },
+    {
+      "pattern": "women and children",
+      "meaning": "妇女儿童"
+    },
+    {
+      "pattern": "a woman doctor",
+      "meaning": "女医生"
+    },
+    {
+      "pattern": "the woman in red",
+      "meaning": "穿红衣的女人"
+    },
+    {
+      "pattern": "business woman",
+      "meaning": "女商人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} in the garden is my aunt.",
+      "cn": "花园里那个女人是我姑姑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is a strong and kind {{w}}.",
+      "cn": "她是个坚强善良的女人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} asked me for directions.",
+      "cn": "一位女士向我问路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}} were talking by the gate.",
+      "cn": "两个女人在门口说话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 women",
+      "text": "woman 复数是 women，读音也变。",
+      "wrong": "womans",
+      "right": "women"
+    },
+    {
+      "tip": "作定语用 woman",
+      "text": "女医生是 a woman doctor。",
+      "wrong": "a women doctor",
+      "right": "a woman doctor"
+    },
+    {
+      "tip": "woman 与 lady",
+      "text": "lady 更客气，woman 中性。",
+      "wrong": "an old woman 中性",
+      "right": "an elderly lady 客气"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "woman",
+        "女人",
+        "a young woman"
+      ],
+      [
+        "women",
+        "女人(复数)",
+        "two women"
+      ],
+      [
+        "girl",
+        "女孩",
+        "a little girl"
+      ],
+      [
+        "lady",
+        "女士",
+        "an elderly lady"
+      ],
+      [
+        "man",
+        "男人",
+        "a tall man"
+      ]
+    ],
+    "chant": "女人 woman，复数 women，女孩 girl，男士 man。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ in the garden is my aunt.",
+      "answer": "woman",
+      "hint": "女人"
+    },
+    {
+      "sentence": "She is a strong and kind ___.",
+      "answer": "woman",
+      "hint": "女人"
+    },
+    {
+      "sentence": "A ___ asked me for directions.",
+      "answer": "woman",
+      "hint": "女士"
+    },
+    {
+      "sentence": "Two ___ were talking by the gate.",
+      "answer": "women",
+      "hint": "女人"
+    },
+    {
+      "sentence": "He is a tall ___ with grey hair.",
+      "answer": "man",
+      "hint": "男人"
+    }
+  ],
+  "review": [
+    "复述花园浇花的画面",
+    "记古英语 wifmann",
+    "复数 women 不规则",
+    "女医生 a woman doctor"
+  ],
+  "writeSample": "The {{w}} in the garden is my aunt."
+}

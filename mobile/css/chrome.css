@@ -109,18 +109,32 @@
    手指移到哪一项就高亮哪一项，松开即选中（手机单手操作）
    ============================================================ */
 .mode-fan{position:fixed;inset:0;z-index:200;}
-.mode-fan .fan-mask{position:absolute;inset:0;background:rgba(20,24,28,.22);animation:msFade .16s ease;}
+.mode-fan .fan-mask{position:absolute;inset:0;background:rgba(20,24,28,.18);animation:msFade .16s ease;}
+/* 圆点：只放一枚符号，直径 46px，靠弧长均分摆开，比原来的文字胶囊小一大截 */
 .fan-item{
   position:absolute;transform:translate(-50%,-50%);
-  padding:9px 14px;border:1px solid var(--rule);border-radius:var(--r-pill);
+  width:46px;height:46px;padding:0;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--rule);border-radius:50%;
   background:var(--card);color:var(--ink);
-  font-family:var(--sans);font-size:.82rem;font-weight:600;white-space:nowrap;
-  box-shadow:0 6px 18px rgba(0,0,0,.16);
+  box-shadow:0 8px 18px -11px rgba(24,28,33,.6);
   transition:transform .13s var(--ease),background .13s var(--ease),color .13s var(--ease),border-color .13s var(--ease);
   animation:fanIn .18s var(--ease) backwards;
 }
-.fan-item.cur{opacity:.72;border-style:dashed;}
-.fan-item.hot{background:var(--ac);border-color:var(--ac);color:#fff;opacity:1;transform:translate(-50%,-50%) scale(1.09);}
+.fan-item svg{width:20px;height:20px;}
+/* 当前模式：虚线圆 + 雾青色，不用文字也能认出来 */
+.fan-item.cur{color:var(--ac);border-color:var(--ac);border-style:dashed;}
+.fan-item.hot{background:var(--ink);border-color:var(--ink);color:#fff;transform:translate(-50%,-50%) scale(1.12);}
+/* 手指压住哪个圆点，它的名字才浮出来 */
+.fan-tip{
+  position:absolute;transform:translate(-50%,-100%);
+  padding:4px 10px;border-radius:var(--r-pill);
+  background:var(--ink);color:#fff;
+  font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.02em;white-space:nowrap;
+  box-shadow:0 6px 14px -8px rgba(24,28,33,.8);
+  opacity:0;pointer-events:none;transition:opacity .12s var(--ease);
+}
+.fan-tip.on{opacity:1;}
 @keyframes msFade{from{opacity:0}to{opacity:1}}
 @keyframes fanIn{from{opacity:0;transform:translate(-50%,-50%) scale(.7)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 /* 长按刷词时不让页面跟着滚动，否则手势会被浏览器截走 */

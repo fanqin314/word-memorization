@@ -1,0 +1,204 @@
+{
+  "word": "possible",
+  "ipaUK": "ˈpɒsəbl",
+  "ipaUS": "ˈpɑːsəbl",
+  "pos": "adj.",
+  "gloss": "可能的 · 可实现的",
+  "skin": {
+    "name": "可能的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "poss-（能够）+ -ible（可…的）",
+    "origin": "有能力做得成的",
+    "sense": "画面里踩着凳子去够高处的书"
+  },
+  "scene": {
+    "main": "男孩踩在小木凳上，伸长手臂去够书柜最上层的一本书，绿植在旁边伸着叶子",
+    "sub": "有力量做到的事",
+    "template": "possible",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "possible",
+      "p": "/ˈpɒsəbl/",
+      "m": "可能的"
+    },
+    {
+      "pos": "adv.",
+      "w": "possibly",
+      "p": "/ˈpɒsəbli/",
+      "m": "可能地"
+    },
+    {
+      "pos": "n.",
+      "w": "possibility",
+      "p": "/ˌpɒsəˈbɪləti/",
+      "m": "可能性"
+    },
+    {
+      "pos": "adj.",
+      "w": "impossible",
+      "p": "/ɪmˈpɒsəbl/",
+      "m": "不可能的"
+    },
+    {
+      "pos": "adj.",
+      "w": "probable",
+      "p": "/ˈprɒbəbl/",
+      "m": "很可能的"
+    },
+    {
+      "pos": "v.",
+      "w": "enable",
+      "p": "/ɪˈneɪbl/",
+      "m": "使可能"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "as soon as possible",
+      "meaning": "尽快"
+    },
+    {
+      "pattern": "if possible",
+      "meaning": "如果可能"
+    },
+    {
+      "pattern": "make it possible",
+      "meaning": "使之成为可能"
+    },
+    {
+      "pattern": "possible to do",
+      "meaning": "有可能做"
+    },
+    {
+      "pattern": "every possible way",
+      "meaning": "一切可能的办法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is {{w}} to finish the work today.",
+      "cn": "今天完成这项工作是可能的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please reply as soon as {{w}}.",
+      "cn": "请尽快回复。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is it {{w}} to change the date?",
+      "cn": "改日期有可能吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "New tools make it {{w}} to save time.",
+      "cn": "新工具让节省时间成为可能。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "possible 不修饰人",
+      "text": "人做主语时用 It is possible for sb。",
+      "wrong": "He is possible to come",
+      "right": "It is possible for him to come"
+    },
+    {
+      "tip": "possible 与 probable",
+      "text": "possible 只是有可能，probable 可能性大。",
+      "wrong": "It is possible that 表示不确定",
+      "right": "It is probable that"
+    },
+    {
+      "tip": "as soon as possible",
+      "text": "尽快是 as soon as possible，不省略。",
+      "wrong": "as soon as possibly",
+      "right": "as soon as possible"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "possible",
+        "可能的",
+        "if possible"
+      ],
+      [
+        "probable",
+        "很可能的",
+        "a probable result"
+      ],
+      [
+        "likely",
+        "有可能的",
+        "be likely to"
+      ],
+      [
+        "impossible",
+        "不可能的",
+        "an impossible task"
+      ],
+      [
+        "potential",
+        "潜在的",
+        "potential risk"
+      ]
+    ],
+    "chant": "可能 possible，很可能 probable，有可能 likely，不可能 impossible。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ to finish the work today.",
+      "answer": "possible",
+      "hint": "可能的"
+    },
+    {
+      "sentence": "Please reply as soon as ___.",
+      "answer": "possible",
+      "hint": "尽快"
+    },
+    {
+      "sentence": "Is it ___ to change the date?",
+      "answer": "possible",
+      "hint": "可能"
+    },
+    {
+      "sentence": "New tools make it ___ to save time.",
+      "answer": "possible",
+      "hint": "可能"
+    },
+    {
+      "sentence": "We should try every ___ way.",
+      "answer": "possible",
+      "hint": "可能的"
+    }
+  ],
+  "review": [
+    "复述踩凳取书的画面",
+    "记 poss- 能够 + -ible",
+    "It is possible for sb to do",
+    "尽快 as soon as possible"
+  ],
+  "writeSample": "It is {{w}} to finish the work today."
+}

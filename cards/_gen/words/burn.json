@@ -1,0 +1,204 @@
+{
+  "word": "burn",
+  "ipaUK": "bɜːn",
+  "ipaUS": "bɜːrn",
+  "pos": "v. · n.",
+  "gloss": "燃烧 · 烧毁",
+  "skin": {
+    "name": "燃烧",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "brinnan（燃烧，古英语）",
+    "origin": "被火一点点吃掉",
+    "sense": "画面里壁炉中腾起的那团火"
+  },
+  "scene": {
+    "main": "石砌壁炉里几根木柴正旺旺地烧着，橙红的火舌往上卷，旁边堆着备用的柴",
+    "sub": "被火一点点吃掉",
+    "template": "burn",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "burn",
+      "p": "/bɜːn/",
+      "m": "燃烧"
+    },
+    {
+      "pos": "v.",
+      "w": "burnt",
+      "p": "/bɜːnt/",
+      "m": "烧(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "burn",
+      "p": "/bɜːn/",
+      "m": "烧伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "burning",
+      "p": "/ˈbɜːnɪŋ/",
+      "m": "燃烧的"
+    },
+    {
+      "pos": "n.",
+      "w": "ash",
+      "p": "/æʃ/",
+      "m": "灰"
+    },
+    {
+      "pos": "n.",
+      "w": "flame",
+      "p": "/fleɪm/",
+      "m": "火焰"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "burn down",
+      "meaning": "烧毁"
+    },
+    {
+      "pattern": "burn out",
+      "meaning": "烧坏"
+    },
+    {
+      "pattern": "burn calories",
+      "meaning": "消耗热量"
+    },
+    {
+      "pattern": "burn one's fingers",
+      "meaning": "吃苦头"
+    },
+    {
+      "pattern": "slow burn",
+      "meaning": "逐渐发怒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The fire was {{w}}ing brightly.",
+      "cn": "火正烧得旺。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} your hand on the stove.",
+      "cn": "小心别把手烫在炉子上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The house {{w}}nt down last night.",
+      "cn": "那房子昨晚烧毁了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Running {{w}}s a lot of calories.",
+      "cn": "跑步消耗很多热量。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 burnt 或 burned",
+      "text": "两种形式都对。",
+      "wrong": "burned 美式常用",
+      "right": "burnt"
+    },
+    {
+      "tip": "burn down 是烧毁",
+      "text": "烧毁建筑用 burn down。",
+      "wrong": "burn up the house",
+      "right": "burn down the house"
+    },
+    {
+      "tip": "burn 可指烫伤",
+      "text": "烫到也 use burn。",
+      "wrong": "I burned my hand 正确",
+      "right": "I burnt my hand"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "burn",
+        "燃烧",
+        "burn the wood"
+      ],
+      [
+        "flame",
+        "火焰",
+        "a bright flame"
+      ],
+      [
+        "fire",
+        "火",
+        "make a fire"
+      ],
+      [
+        "ash",
+        "灰",
+        "a pile of ash"
+      ],
+      [
+        "melt",
+        "融化",
+        "melt the ice"
+      ]
+    ],
+    "chant": "燃烧 burn，火焰 flame，火 fire，融化 melt。"
+  },
+  "fills": [
+    {
+      "sentence": "The fire was ___ing brightly.",
+      "answer": "burn",
+      "hint": "燃烧"
+    },
+    {
+      "sentence": "Do not ___ your hand on the stove.",
+      "answer": "burn",
+      "hint": "烫"
+    },
+    {
+      "sentence": "The house ___nt down last night.",
+      "answer": "burn",
+      "hint": "烧毁"
+    },
+    {
+      "sentence": "Running ___s a lot of calories.",
+      "answer": "burn",
+      "hint": "消耗"
+    },
+    {
+      "sentence": "The fire left only ___es.",
+      "answer": "ash",
+      "hint": "灰"
+    }
+  ],
+  "review": [
+    "复述壁炉柴火的画面",
+    "记古英语 brinnan",
+    "过去式 burnt/burned",
+    "burn down 烧毁"
+  ],
+  "writeSample": "The fire was {{w}}ing brightly."
+}

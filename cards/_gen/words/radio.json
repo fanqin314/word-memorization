@@ -1,0 +1,204 @@
+{
+  "word": "radio",
+  "ipaUK": "ˈreɪdiəʊ",
+  "ipaUS": "ˈreɪdioʊ",
+  "pos": "n.",
+  "gloss": "收音机 · 广播",
+  "skin": {
+    "name": "收音机",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "radi-（光线）+ -o",
+    "origin": "靠电波射出去的声音",
+    "sense": "画面里厨房台面上的那台老收音机"
+  },
+  "scene": {
+    "main": "厨房台面上摆着一台老式收音机，女人一边倒水一边听着，旁边有碗碟和绿植",
+    "sub": "以电波传出的声音",
+    "template": "radio",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "radio",
+      "p": "/ˈreɪdiəʊ/",
+      "m": "收音机"
+    },
+    {
+      "pos": "n.",
+      "w": "radios",
+      "p": "/ˈreɪdiəʊz/",
+      "m": "收音机(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "radioactive",
+      "p": "/ˌreɪdiəʊˈæktɪv/",
+      "m": "放射性的"
+    },
+    {
+      "pos": "n.",
+      "w": "broadcast",
+      "p": "/ˈbrɔːdkɑːst/",
+      "m": "广播"
+    },
+    {
+      "pos": "n.",
+      "w": "wireless",
+      "p": "/ˈwaɪələs/",
+      "m": "无线电"
+    },
+    {
+      "pos": "n.",
+      "w": "radiology",
+      "p": "/ˌreɪdiˈɒlədʒi/",
+      "m": "放射学"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the radio",
+      "meaning": "在收音机里"
+    },
+    {
+      "pattern": "turn on the radio",
+      "meaning": "打开收音机"
+    },
+    {
+      "pattern": "radio station",
+      "meaning": "广播电台"
+    },
+    {
+      "pattern": "radio program",
+      "meaning": "广播节目"
+    },
+    {
+      "pattern": "listen to the radio",
+      "meaning": "听广播"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I listen to the {{w}} while cooking.",
+      "cn": "我做饭时听收音机。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The news was broadcast on the {{w}}.",
+      "cn": "这条新闻在广播里播出了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please turn down the {{w}} a little.",
+      "cn": "请把收音机声音关小一点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She turned on the {{w}} at seven.",
+      "cn": "她七点打开了收音机。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "在广播里用 on",
+      "text": "在收音机上听到用 on the radio。",
+      "wrong": "in the radio",
+      "right": "on the radio"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "radio 复数是 radios。",
+      "wrong": "two radioes",
+      "right": "two radios"
+    },
+    {
+      "tip": "listen 后加 to",
+      "text": "听广播是 listen to the radio。",
+      "wrong": "listen the radio",
+      "right": "listen to the radio"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "radio",
+        "收音机",
+        "turn on the radio"
+      ],
+      [
+        "TV",
+        "电视",
+        "watch TV"
+      ],
+      [
+        "broadcast",
+        "广播",
+        "a live broadcast"
+      ],
+      [
+        "speaker",
+        "音箱",
+        "a bluetooth speaker"
+      ],
+      [
+        "media",
+        "媒体",
+        "the mass media"
+      ]
+    ],
+    "chant": "收音机 radio，电视 TV，广播 broadcast，媒体 media。"
+  },
+  "fills": [
+    {
+      "sentence": "I listen to the ___ while cooking.",
+      "answer": "radio",
+      "hint": "收音机"
+    },
+    {
+      "sentence": "The news was broadcast on the ___.",
+      "answer": "radio",
+      "hint": "广播"
+    },
+    {
+      "sentence": "Please turn down the ___ a little.",
+      "answer": "radio",
+      "hint": "收音机"
+    },
+    {
+      "sentence": "She turned on the ___ at seven.",
+      "answer": "radio",
+      "hint": "收音机"
+    },
+    {
+      "sentence": "This is my favourite ___ station.",
+      "answer": "radio",
+      "hint": "广播"
+    }
+  ],
+  "review": [
+    "复述厨房台面老收音机的画面",
+    "记 radi- 光 + -o",
+    "在广播里 on the radio",
+    "listen to the radio"
+  ],
+  "writeSample": "I listen to the {{w}} while cooking."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "need",
+  "ipaUK": "niːd",
+  "ipaUS": "niːd",
+  "pos": "v. · n.",
+  "gloss": "需要 · 需求",
+  "skin": {
+    "name": "需要",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "neod（必需，古英语）",
+    "origin": "缺了就不行的那件事",
+    "sense": "画面里岩石上伸出的那只手"
+  },
+  "scene": {
+    "main": "山岩间一名登山者站在高处，向下伸出手，另一人正抓住他的手往上攀，脚下是深谷",
+    "sub": "缺了就不行的东西",
+    "template": "need",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "need",
+      "p": "/niːd/",
+      "m": "需要"
+    },
+    {
+      "pos": "n.",
+      "w": "need",
+      "p": "/niːd/",
+      "m": "需要"
+    },
+    {
+      "pos": "adj.",
+      "w": "needy",
+      "p": "/ˈniːdi/",
+      "m": "贫困的"
+    },
+    {
+      "pos": "adv.",
+      "w": "needlessly",
+      "p": "/ˈniːdləsli/",
+      "m": "不必要地"
+    },
+    {
+      "pos": "n.",
+      "w": "necessity",
+      "p": "/nəˈsesəti/",
+      "m": "必需品"
+    },
+    {
+      "pos": "v.",
+      "w": "require",
+      "p": "/rɪˈkwaɪə/",
+      "m": "要求"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "need to do",
+      "meaning": "需要做"
+    },
+    {
+      "pattern": "in need",
+      "meaning": "处于困境"
+    },
+    {
+      "pattern": "need for",
+      "meaning": "对…的需要"
+    },
+    {
+      "pattern": "if need be",
+      "meaning": "如有需要"
+    },
+    {
+      "pattern": "meet the need",
+      "meaning": "满足需求"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} more time to finish it.",
+      "cn": "我们需要更多时间完成它。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You {{w}} not worry about it.",
+      "cn": "你不必为此担心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} a hand with this box.",
+      "cn": "这个箱子我需要人帮忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The family is in great {{w}}.",
+      "cn": "这家人处境非常困难。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "need to do 有 to",
+      "text": "需要做某事用 need to do。",
+      "wrong": "need do it",
+      "right": "need to do it"
+    },
+    {
+      "tip": "need not 后不加 to",
+      "text": "不必做是 need not do。",
+      "wrong": "need not to go",
+      "right": "need not go"
+    },
+    {
+      "tip": "need 作名词可数",
+      "text": "a need 一种需要。",
+      "wrong": "much need of money",
+      "right": "a great need for money"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "need",
+        "需要",
+        "need help"
+      ],
+      [
+        "require",
+        "要求",
+        "require a form"
+      ],
+      [
+        "want",
+        "想要",
+        "want a drink"
+      ],
+      [
+        "demand",
+        "需求",
+        "in great demand"
+      ],
+      [
+        "necessity",
+        "必需品",
+        "a daily necessity"
+      ]
+    ],
+    "chant": "需要 need，要求 require，想要 want，需求 demand。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ more time to finish it.",
+      "answer": "need",
+      "hint": "需要"
+    },
+    {
+      "sentence": "You ___ not worry about it.",
+      "answer": "need",
+      "hint": "需要"
+    },
+    {
+      "sentence": "I ___ a hand with this box.",
+      "answer": "need",
+      "hint": "需要"
+    },
+    {
+      "sentence": "The family is in great ___.",
+      "answer": "need",
+      "hint": "困境"
+    },
+    {
+      "sentence": "We must meet the ___ of our customers.",
+      "answer": "needs",
+      "hint": "需求"
+    }
+  ],
+  "review": [
+    "复述岩壁上伸手的画面",
+    "记古英语 neod",
+    "need to do 有 to",
+    "need not 后不加 to"
+  ],
+  "writeSample": "We {{w}} more time to finish it."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "carrot",
+  "ipaUK": "ˈkærət",
+  "ipaUS": "ˈkærət",
+  "pos": "n.",
+  "gloss": "胡萝卜",
+  "skin": {
+    "name": "胡萝卜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "car-（头）+ -rot",
+    "origin": "长着尖头的地下根",
+    "sense": "画面里刚从土里拔出的那根"
+  },
+  "scene": {
+    "main": "一双手从松软的土里拔出一根带绿叶的橙色胡萝卜，菜园里还长着成片绿叶，阳光正好",
+    "sub": "地里长出的橙色尖根",
+    "template": "carrot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "carrot",
+      "p": "/ˈkærət/",
+      "m": "胡萝卜"
+    },
+    {
+      "pos": "n.",
+      "w": "carrots",
+      "p": "/ˈkærəts/",
+      "m": "胡萝卜(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "root",
+      "p": "/ruːt/",
+      "m": "根"
+    },
+    {
+      "pos": "adj.",
+      "w": "carrot",
+      "p": "/ˈkærət/",
+      "m": "胡萝卜色的"
+    },
+    {
+      "pos": "n.",
+      "w": "radish",
+      "p": "/ˈrædɪʃ/",
+      "m": "萝卜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "carrot and stick",
+      "meaning": "胡萝卜加大棒"
+    },
+    {
+      "pattern": "a bunch of carrots",
+      "meaning": "一把胡萝卜"
+    },
+    {
+      "pattern": "carrot juice",
+      "meaning": "胡萝卜汁"
+    },
+    {
+      "pattern": "grated carrot",
+      "meaning": "胡萝卜丝"
+    },
+    {
+      "pattern": "carrot cake",
+      "meaning": "胡萝卜蛋糕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Rabbits love {{w}}s very much.",
+      "cn": "兔子非常爱吃胡萝卜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She cut the {{w}} into small pieces.",
+      "cn": "她把胡萝卜切成小块。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We need two {{w}}s for the soup.",
+      "cn": "这汤需要两根胡萝卜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He pulled a {{w}} out of the soil.",
+      "cn": "他从土里拔出一根胡萝卜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 carrots",
+      "text": "复数直接加 s。",
+      "wrong": "two carrot",
+      "right": "two carrots"
+    },
+    {
+      "tip": "可数名词",
+      "text": "胡萝卜可数，用 a carrot。",
+      "wrong": "some carrot of the garden",
+      "right": "a carrot"
+    },
+    {
+      "tip": "carrot 是橙色的",
+      "text": "指颜色时可作定语。",
+      "wrong": "a carrot colored shirt",
+      "right": "a carrot-coloured shirt"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "carrot",
+        "胡萝卜",
+        "a fresh carrot"
+      ],
+      [
+        "radish",
+        "萝卜",
+        "a white radish"
+      ],
+      [
+        "potato",
+        "土豆",
+        "a big potato"
+      ],
+      [
+        "tomato",
+        "番茄",
+        "a red tomato"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "fresh vegetables"
+      ]
+    ],
+    "chant": "胡萝卜 carrot，萝卜 radish，土豆 potato，番茄 tomato。"
+  },
+  "fills": [
+    {
+      "sentence": "Rabbits love ___s very much.",
+      "answer": "carrot",
+      "hint": "胡萝卜"
+    },
+    {
+      "sentence": "She cut the ___ into small pieces.",
+      "answer": "carrot",
+      "hint": "胡萝卜"
+    },
+    {
+      "sentence": "We need two ___s for the soup.",
+      "answer": "carrot",
+      "hint": "胡萝卜"
+    },
+    {
+      "sentence": "He pulled a ___ out of the soil.",
+      "answer": "carrot",
+      "hint": "胡萝卜"
+    },
+    {
+      "sentence": "We made a ___ cake for her.",
+      "answer": "carrot",
+      "hint": "胡萝卜"
+    }
+  ],
+  "review": [
+    "复述从土里拔胡萝卜的画面",
+    "记 car- 头 + -rot",
+    "可数 复数加 s",
+    "carrot and stick 软硬兼施"
+  ],
+  "writeSample": "Rabbits love {{w}}s very much."
+}

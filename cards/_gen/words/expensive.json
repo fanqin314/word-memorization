@@ -1,0 +1,204 @@
+{
+  "word": "expensive",
+  "ipaUK": "ɪkˈspensɪv",
+  "ipaUS": "ɪkˈspensɪv",
+  "pos": "adj.",
+  "gloss": "昂贵的",
+  "skin": {
+    "name": "昂贵的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ pens（称量）+ -ive",
+    "origin": "价钱贵得要往外掏很多",
+    "sense": "画面里珠宝店橱窗外的那个身影"
+  },
+  "scene": {
+    "main": "女人站在珠宝店橱窗前，隔着一层反光的玻璃看那串项链，玻璃上倒映着街景",
+    "sub": "要往外掏出很多钱",
+    "template": "expensive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "expensive",
+      "p": "/ɪkˈspensɪv/",
+      "m": "昂贵的"
+    },
+    {
+      "pos": "n.",
+      "w": "expense",
+      "p": "/ɪkˈspens/",
+      "m": "费用"
+    },
+    {
+      "pos": "adv.",
+      "w": "expensively",
+      "p": "/ɪkˈspensɪvli/",
+      "m": "昂贵地"
+    },
+    {
+      "pos": "adj.",
+      "w": "cheap",
+      "p": "/tʃiːp/",
+      "m": "便宜的"
+    },
+    {
+      "pos": "n.",
+      "w": "cost",
+      "p": "/kɒst/",
+      "m": "花费"
+    },
+    {
+      "pos": "adj.",
+      "w": "costly",
+      "p": "/ˈkɒstli/",
+      "m": "代价高的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an expensive car",
+      "meaning": "一辆昂贵的车"
+    },
+    {
+      "pattern": "too expensive",
+      "meaning": "太贵"
+    },
+    {
+      "pattern": "expensive to buy",
+      "meaning": "买起来贵"
+    },
+    {
+      "pattern": "the expense of",
+      "meaning": "…的费用"
+    },
+    {
+      "pattern": "at great expense",
+      "meaning": "花大代价"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This watch is too {{w}} for me.",
+      "cn": "这块表对我来说太贵了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Living in the city is {{w}}.",
+      "cn": "在城市生活花费很高。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The hotel was nice but {{w}}.",
+      "cn": "酒店不错但很贵。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She looked at the {{w}} necklace.",
+      "cn": "她看着那串昂贵的项链。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "expensive 修饰物",
+      "text": "东西贵用 expensive，人不能 expensive。",
+      "wrong": "I am expensive",
+      "right": "It is expensive for me"
+    },
+    {
+      "tip": "价格高用 high price",
+      "text": "price 与 expensive 不搭配。",
+      "wrong": "an expensive price",
+      "right": "a high price"
+    },
+    {
+      "tip": "比较级 more",
+      "text": "多音节用 more expensive。",
+      "wrong": "expensiver",
+      "right": "more expensive"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "expensive",
+        "昂贵的",
+        "an expensive watch"
+      ],
+      [
+        "cheap",
+        "便宜的",
+        "a cheap ticket"
+      ],
+      [
+        "costly",
+        "代价高的",
+        "a costly mistake"
+      ],
+      [
+        "valuable",
+        "有价值的",
+        "a valuable ring"
+      ],
+      [
+        "pricey",
+        "价钱高的",
+        "a pricey restaurant"
+      ]
+    ],
+    "chant": "昂贵 expensive，便宜 cheap，有价值 valuable，代价高 costly。"
+  },
+  "fills": [
+    {
+      "sentence": "This watch is too ___ for me.",
+      "answer": "expensive",
+      "hint": "贵"
+    },
+    {
+      "sentence": "Living in the city is ___.",
+      "answer": "expensive",
+      "hint": "花费高"
+    },
+    {
+      "sentence": "The hotel was nice but ___.",
+      "answer": "expensive",
+      "hint": "贵"
+    },
+    {
+      "sentence": "She looked at the ___ necklace.",
+      "answer": "expensive",
+      "hint": "昂贵"
+    },
+    {
+      "sentence": "The ring is ___er than that one.",
+      "answer": "expensive",
+      "hint": "昂贵"
+    }
+  ],
+  "review": [
+    "复述看橱窗项链的画面",
+    "记 ex- 出 + pens 称量",
+    "expensive 只修饰物",
+    "价格高用 high price"
+  ],
+  "writeSample": "This watch is too {{w}} for me."
+}

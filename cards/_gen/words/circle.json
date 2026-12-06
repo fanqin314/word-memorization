@@ -1,0 +1,204 @@
+{
+  "word": "circle",
+  "ipaUK": "ˈsɜːkl",
+  "ipaUS": "ˈsɜːrkl",
+  "pos": "n. · v.",
+  "gloss": "圆 · 圈出",
+  "skin": {
+    "name": "圆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "circ-（圈）+ -le",
+    "origin": "绕一圈画出的线",
+    "sense": "画面里圆规在纸上转出的那道弧"
+  },
+  "scene": {
+    "main": "男孩坐在桌前，一手扶着圆规，一手转动，纸上正现出一个圆，桌边摆着书本和文具",
+    "sub": "绕一圈画出的线",
+    "template": "circle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "圆"
+    },
+    {
+      "pos": "v.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "环绕"
+    },
+    {
+      "pos": "n.",
+      "w": "circles",
+      "p": "/ˈsɜːklz/",
+      "m": "圆(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "circular",
+      "p": "/ˈsɜːkjələ/",
+      "m": "圆形的"
+    },
+    {
+      "pos": "n.",
+      "w": "circus",
+      "p": "/ˈsɜːkəs/",
+      "m": "马戏团"
+    },
+    {
+      "pos": "n.",
+      "w": "round",
+      "p": "/raʊnd/",
+      "m": "圆形"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "draw a circle",
+      "meaning": "画一个圆"
+    },
+    {
+      "pattern": "in a circle",
+      "meaning": "围成一圈"
+    },
+    {
+      "pattern": "a circle of friends",
+      "meaning": "朋友圈子"
+    },
+    {
+      "pattern": "the Arctic Circle",
+      "meaning": "北极圈"
+    },
+    {
+      "pattern": "come full circle",
+      "meaning": "回到原处"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please draw a {{w}} on the paper.",
+      "cn": "请在纸上画一个圆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They sat in a {{w}} around the fire.",
+      "cn": "他们围着火坐成一圈。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children stood in a {{w}}.",
+      "cn": "孩子们站成一个圈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is well known in art {{w}}s.",
+      "cn": "他在艺术圈里很有名。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "circle 可数",
+      "text": "一个圆是 a circle。",
+      "wrong": "a piece of circle",
+      "right": "a circle"
+    },
+    {
+      "tip": "in a circle 有冠词",
+      "text": "围成一圈用 in a circle。",
+      "wrong": "in circle",
+      "right": "in a circle"
+    },
+    {
+      "tip": "circular 是形容词",
+      "text": "圆形的是 circular。",
+      "wrong": "a circle table",
+      "right": "a circular table"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "circle",
+        "圆",
+        "draw a circle"
+      ],
+      [
+        "square",
+        "正方形",
+        "a small square"
+      ],
+      [
+        "triangle",
+        "三角形",
+        "a red triangle"
+      ],
+      [
+        "oval",
+        "椭圆",
+        "an oval face"
+      ],
+      [
+        "ring",
+        "环",
+        "a gold ring"
+      ]
+    ],
+    "chant": "圆 circle，方 square，三角 triangle，椭圆 oval。"
+  },
+  "fills": [
+    {
+      "sentence": "Please draw a ___ on the paper.",
+      "answer": "circle",
+      "hint": "圆"
+    },
+    {
+      "sentence": "They sat in a ___ around the fire.",
+      "answer": "circle",
+      "hint": "圈"
+    },
+    {
+      "sentence": "The children stood in a ___.",
+      "answer": "circle",
+      "hint": "圈"
+    },
+    {
+      "sentence": "He is well known in art ___s.",
+      "answer": "circle",
+      "hint": "圈子"
+    },
+    {
+      "sentence": "The table is ___lar.",
+      "answer": "circu",
+      "hint": "圆形"
+    }
+  ],
+  "review": [
+    "复述圆规画圆的画面",
+    "记 circ- 圈 + -le",
+    "in a circle 围成圈",
+    "形容词 circular"
+  ],
+  "writeSample": "Please draw a {{w}} on the paper."
+}

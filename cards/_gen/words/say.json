@@ -1,0 +1,204 @@
+{
+  "word": "say",
+  "ipaUK": "seɪ",
+  "ipaUS": "seɪ",
+  "pos": "v.",
+  "gloss": "说 · 讲",
+  "skin": {
+    "name": "说",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "secgan（说，古英语）",
+    "origin": "把心里的意思用嘴讲出来",
+    "sense": "画面里坡上并肩说话的两个人"
+  },
+  "scene": {
+    "main": "一对男女并肩坐在山坡的石墙上说话，男人穿蓝衣，女人穿红裙，面前是开阔的湖",
+    "sub": "用嘴把意思讲出来",
+    "template": "say",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "say",
+      "p": "/seɪ/",
+      "m": "说"
+    },
+    {
+      "pos": "v.",
+      "w": "said",
+      "p": "/sed/",
+      "m": "说(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "saying",
+      "p": "/ˈseɪɪŋ/",
+      "m": "谚语"
+    },
+    {
+      "pos": "n.",
+      "w": "speech",
+      "p": "/spiːtʃ/",
+      "m": "讲话"
+    },
+    {
+      "pos": "v.",
+      "w": "tell",
+      "p": "/tel/",
+      "m": "告诉"
+    },
+    {
+      "pos": "v.",
+      "w": "speak",
+      "p": "/spiːk/",
+      "m": "说话"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "say hello to",
+      "meaning": "向…问好"
+    },
+    {
+      "pattern": "say sorry",
+      "meaning": "道歉"
+    },
+    {
+      "pattern": "that is to say",
+      "meaning": "也就是说"
+    },
+    {
+      "pattern": "say yes",
+      "meaning": "同意"
+    },
+    {
+      "pattern": "as I said",
+      "meaning": "正如我所说"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What did he {{w}} to you?",
+      "cn": "他跟你说什么了？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s that she will come tomorrow.",
+      "cn": "她说她明天会来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Say hello to your parents for me.",
+      "cn": "代我向你父母问好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d nothing and walked away.",
+      "cn": "他什么也没说就走开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "say 后接内容",
+      "text": "say 强调说的内容，tell 强调告诉某人。",
+      "wrong": "say me the truth",
+      "right": "tell me the truth"
+    },
+    {
+      "tip": "say to sb",
+      "text": "对某人说用 say to sb。",
+      "wrong": "say me",
+      "right": "say to me"
+    },
+    {
+      "tip": "过去式 said",
+      "text": "say 的过去式是 said。",
+      "wrong": "sayed",
+      "right": "said"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "say",
+        "说",
+        "say hello"
+      ],
+      [
+        "tell",
+        "告诉",
+        "tell a story"
+      ],
+      [
+        "speak",
+        "说话",
+        "speak English"
+      ],
+      [
+        "talk",
+        "交谈",
+        "talk with him"
+      ],
+      [
+        "chat",
+        "闲聊",
+        "chat online"
+      ]
+    ],
+    "chant": "说 say，告诉 tell，说话 speak，交谈 talk。"
+  },
+  "fills": [
+    {
+      "sentence": "What did he ___ to you?",
+      "answer": "say",
+      "hint": "说"
+    },
+    {
+      "sentence": "She ___s that she will come tomorrow.",
+      "answer": "say",
+      "hint": "说"
+    },
+    {
+      "sentence": "___ hello to your parents for me.",
+      "answer": "Say",
+      "hint": "问好"
+    },
+    {
+      "sentence": "He ___d nothing and walked away.",
+      "answer": "say",
+      "hint": "说"
+    },
+    {
+      "sentence": "That is to ___, he failed.",
+      "answer": "say",
+      "hint": "也就是说"
+    }
+  ],
+  "review": [
+    "复述坡上并肩说话的画面",
+    "记古英语 secgan",
+    "say to sb 对某人说",
+    "过去式 said"
+  ],
+  "writeSample": "What did he {{w}} to you?"
+}

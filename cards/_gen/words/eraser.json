@@ -1,0 +1,204 @@
+{
+  "word": "eraser",
+  "ipaUK": "ɪˈreɪzə",
+  "ipaUS": "ɪˈreɪsər",
+  "pos": "n.",
+  "gloss": "橡皮擦",
+  "skin": {
+    "name": "橡皮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "e-（出）+ ras（刮）+ -er",
+    "origin": "把字刮掉的那块东西",
+    "sense": "画面里擦掉那只鸟的手"
+  },
+  "scene": {
+    "main": "一只手捏着一块橡皮，正在纸上擦去铅笔画的鸟，纸面留下淡淡的痕，桌边散着几片叶子",
+    "sub": "把字迹刮掉的工具",
+    "template": "eraser",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "eraser",
+      "p": "/ɪˈreɪzə/",
+      "m": "橡皮"
+    },
+    {
+      "pos": "v.",
+      "w": "erase",
+      "p": "/ɪˈreɪz/",
+      "m": "擦掉"
+    },
+    {
+      "pos": "n.",
+      "w": "rubber",
+      "p": "/ˈrʌbə/",
+      "m": "橡皮(英)"
+    },
+    {
+      "pos": "adj.",
+      "w": "erasable",
+      "p": "/ɪˈreɪzəbl/",
+      "m": "可擦的"
+    },
+    {
+      "pos": "n.",
+      "w": "pencil",
+      "p": "/ˈpensl/",
+      "m": "铅笔"
+    },
+    {
+      "pos": "n.",
+      "w": "marker",
+      "p": "/ˈmɑːkə/",
+      "m": "马克笔"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pencil eraser",
+      "meaning": "铅笔橡皮"
+    },
+    {
+      "pattern": "rub out with an eraser",
+      "meaning": "用橡皮擦掉"
+    },
+    {
+      "pattern": "a white eraser",
+      "meaning": "一块白橡皮"
+    },
+    {
+      "pattern": "an eraser end",
+      "meaning": "橡皮头"
+    },
+    {
+      "pattern": "board eraser",
+      "meaning": "黑板擦"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "May I borrow your {{w}}?",
+      "cn": "我能借一下你的橡皮吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}d the wrong answer carefully.",
+      "cn": "他小心地擦掉了错误的答案。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I lost my {{w}} again.",
+      "cn": "我又把橡皮弄丢了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She used an {{w}} to clean the line.",
+      "cn": "她用橡皮把那条线擦干净了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式用 rubber",
+      "text": "英国人把橡皮叫 rubber。",
+      "wrong": "a rubber eraser 重复",
+      "right": "a rubber"
+    },
+    {
+      "tip": "元音前用 an",
+      "text": "eraser 以元音开头，用 an。",
+      "wrong": "a eraser",
+      "right": "an eraser"
+    },
+    {
+      "tip": "erase 是动词",
+      "text": "擦掉是 erase。",
+      "wrong": "eraser the word",
+      "right": "erase the word"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "eraser",
+        "橡皮",
+        "a soft eraser"
+      ],
+      [
+        "rubber",
+        "橡皮(英)",
+        "a rubber in the case"
+      ],
+      [
+        "pencil",
+        "铅笔",
+        "a sharp pencil"
+      ],
+      [
+        "marker",
+        "马克笔",
+        "a red marker"
+      ],
+      [
+        "chalk",
+        "粉笔",
+        "a piece of chalk"
+      ]
+    ],
+    "chant": "橡皮 eraser，铅笔 pencil，马克笔 marker，粉笔 chalk。"
+  },
+  "fills": [
+    {
+      "sentence": "May I borrow your ___?",
+      "answer": "eraser",
+      "hint": "橡皮"
+    },
+    {
+      "sentence": "He ___d the wrong answer carefully.",
+      "answer": "erase",
+      "hint": "擦掉"
+    },
+    {
+      "sentence": "I lost my ___ again.",
+      "answer": "eraser",
+      "hint": "橡皮"
+    },
+    {
+      "sentence": "She used an ___ to clean the line.",
+      "answer": "eraser",
+      "hint": "橡皮"
+    },
+    {
+      "sentence": "This pen is ___able.",
+      "answer": "eras",
+      "hint": "可擦"
+    }
+  ],
+  "review": [
+    "复述擦掉铅笔画的手",
+    "记 e- 出 + ras 刮",
+    "元音前用 an eraser",
+    "英式说 rubber"
+  ],
+  "writeSample": "May I borrow your {{w}}?"
+}

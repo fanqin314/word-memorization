@@ -37,13 +37,14 @@ function openQuizLazy(){
 }
 
 /* ============================================================
-   刷词模式：卡片 / 看图选词 / 看词选图 / 混合练习。
+   刷词模式：卡片 / 看图选词 / 看图选中文 / 看词选图 / 混合练习。
    长按底部「刷词」按钮切换，选择存本地
    ============================================================ */
 const MODE_KEY = 'wc_mode_v1';
 const MODES = {
   card: { label: '卡片模式', desc: '图文卡片，一屏一词，可翻面看构词、例句与拼写' },
   word: { label: '看图选词', desc: '先看插画，从四个单词里选出它' },
+  zh:   { label: '看图选中文', desc: '先看插画，从四个中文释义里选出它' },
   img:  { label: '看词选图', desc: '先给单词，从四张插画里选出对应的一张' },
   mix:  { label: '混合练习', desc: '一词三题：看图选词 · 看词选图 · 英文选意' }
 };
@@ -116,6 +117,15 @@ function fanGeo(){
     cy: r ? r.top + r.height / 2 : window.innerHeight - 40
   };
 }
+/* 五个模式的小图标：圆点里只放一枚符号，名字等手指压上去再浮出来 */
+const MODE_ICONS = {
+  card: '<rect x="4" y="4" width="16" height="16" rx="3.4"/><path d="M4 15.5l4.6-3.6 3.4 2.6 3-2.4L20 15.5"/>',
+  word: '<text x="12" y="16.8" text-anchor="middle" font-size="13.5" font-weight="700" font-family="var(--mono)" fill="currentColor" stroke="none">A</text>',
+  zh:   '<text x="12" y="16.4" text-anchor="middle" font-size="12.5" font-weight="700" font-family="var(--sans)" fill="currentColor" stroke="none">文</text>',
+  img:  '<rect x="3.6" y="5" width="16.8" height="14" rx="3"/><circle cx="8.6" cy="9.6" r="1.5"/><path d="M4.4 16.4l4.4-3.4 3.2 2.4 3-2.3 4.6 3.3"/>',
+  mix:  '<path d="M3.4 7.6h4.2l3.2 4.4 3.2 4.4h4"/><path d="M16.6 4.6 20 6.9l-3.4 2.3"/><path d="M3.4 16.4h4.2l2.4-3.3"/>'
+};
+
 function openModeSheet(){
   closeModeSheet(true);
   const g = fanGeo();
@@ -125,39 +135,38 @@ function openModeSheet(){
   const A0 = 85, A1 = 0;
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';
-  modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
-    /* 先放在原点量尺寸，再按圆弧半径摆位，避免窄屏气泡互相压住 */
-    return '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
-      '" style="left:0;top:0;visibility:hidden">' + MODES[key].label + '</button>';
-  }).join('');
+  modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) =>
+    '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
+      '" aria-label="' + MODES[key].label + '" style="left:0;top:0;visibility:hidden">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        MODE_ICONS[key] + '</svg>' +
+    '</button>'
+  ).join('') + '<div class="fan-tip" id="fanTip" aria-hidden="true"></div>';
   document.body.appendChild(modeFan);
   document.body.classList.add('mode-fan-open');
 
   const items = [...modeFan.querySelectorAll('.fan-item')];
   const angles = keys.map((_, i) => A0 + (A1 - A0) * (i / (n - 1)));
-  const maxH = Math.max(...items.map(el => el.offsetHeight), 36);
-  const maxW = Math.max(...items.map(el => el.offsetWidth), 80);
-  /* 相邻两个气泡要么横向错开一个身位、要么纵向错开一个身高，否则会叠在一起。
-     按这个条件反推半径，宽高都用实测值，改字号也不会重叠。 */
+  const maxW = Math.max(...items.map(el => el.offsetWidth), 40);
+  /* 圆点均分同一段角度：相邻两点的弦长 = 2R·sin(半个角步)，
+     按「直径 + 12px 间距」反推半径，比按矩形包围盒算小一大截 */
   const rad = deg => deg * Math.PI / 180;
-  let R = 150;
-  for(let i = 0; i < n - 1; i++){
-    const a1 = rad(angles[i]), a2 = rad(angles[i + 1]);
-    const ddx = Math.abs(Math.cos(a2) - Math.cos(a1)) || 0.001;
-    const ddy = Math.abs(Math.sin(a1) - Math.sin(a2)) || 0.001;
-    R = Math.max(R, Math.min((maxW + 10) / ddx, (maxH + 10) / ddy));
-  }
-  /* 别顶出屏幕：右侧留 52px、上方留 44px（半径不够时按屏幕收，宁可紧一点也不出界） */
+  const step = n > 1 ? Math.abs(angles[1] - angles[0]) : 90;
+  let R = Math.max(124, (maxW + 12) / (2 * Math.sin(rad(step) / 2)));
+  /* 别顶出屏幕：右侧留 52px、上方留 44px */
   R = Math.min(
     R,
     Math.max(120, window.innerWidth - 52 - g.cx),
     Math.max(120, g.cy - 44)
   );
+  /* 圆弧中心抬到底栏上方：最后一个点贴近水平时也不会压到 tab 栏，
+     否则底边夹紧会把点推到同一条线上、挤成一团 */
+  const oy = g.cy - 26;
 
   items.forEach((el, i) => {
     const a = rad(angles[i]);
     const x = Math.min(window.innerWidth - 50, Math.max(50, g.cx + Math.cos(a) * R));
-    const y = Math.min(g.cy - 24, Math.max(40, g.cy - Math.sin(a) * R));
+    const y = Math.min(oy, Math.max(40, oy - Math.sin(a) * R));
     el.style.left = Math.round(x) + 'px';
     el.style.top = Math.round(y) + 'px';
     el.style.visibility = '';
@@ -169,16 +178,30 @@ function openModeSheet(){
   window.addEventListener('pointercancel', fanUp);
   sfxPlay('panelOpen');
 }
+/* 手指压到哪个圆点，就在它上方浮出这个模式的名称 */
 function fanHot(i){
   if(i === modeHot || !modeFan) return;
   modeHot = i;
-  modeFan.querySelectorAll('.fan-item').forEach((el, k) => el.classList.toggle('hot', k === i));
+  const items = modeFan.querySelectorAll('.fan-item');
+  items.forEach((el, k) => el.classList.toggle('hot', k === i));
+  const tip = document.getElementById('fanTip');
+  if(tip){
+    if(i >= 0){
+      const r = items[i].getBoundingClientRect();
+      tip.textContent = MODES[items[i].dataset.mode].label;
+      tip.style.left = Math.min(window.innerWidth - 30, Math.max(30, r.left + r.width / 2)) + 'px';
+      tip.style.top = (r.top - 9) + 'px';
+      tip.classList.add('on');
+    } else {
+      tip.classList.remove('on');
+    }
+  }
   if(i >= 0) sfxPlay('tap');
 }
 function fanMove(e){
   if(!modeFan) return;
   /* 按气泡的实际位置判高亮：窄屏上 x 会被夹紧，只靠角度会错位 */
-  let best = -1, bestD = 56;
+  let best = -1, bestD = 40;
   modeFan.querySelectorAll('.fan-item').forEach((el, i) => {
     const r = el.getBoundingClientRect();
     const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));

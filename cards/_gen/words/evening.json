@@ -1,0 +1,204 @@
+{
+  "word": "evening",
+  "ipaUK": "ˈiːvnɪŋ",
+  "ipaUS": "ˈiːvnɪŋ",
+  "pos": "n.",
+  "gloss": "傍晚 · 晚上",
+  "skin": {
+    "name": "傍晚",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "even（傍晚）+ -ing",
+    "origin": "日落之后那段时光",
+    "sense": "画面里一家人围着餐桌吃晚饭"
+  },
+  "scene": {
+    "main": "一家人围坐在长餐桌旁吃晚饭，暖黄的吊灯亮着，窗外天色已经暗下来，桌上有面包和酒",
+    "sub": "日落之后的那段时光",
+    "template": "evening",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "傍晚"
+    },
+    {
+      "pos": "n.",
+      "w": "evenings",
+      "p": "/ˈiːvnɪŋz/",
+      "m": "傍晚(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "早晨"
+    },
+    {
+      "pos": "n.",
+      "w": "afternoon",
+      "p": "/ˌɑːftəˈnuːn/",
+      "m": "下午"
+    },
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "adv.",
+      "w": "evenings",
+      "p": "/ˈiːvnɪŋz/",
+      "m": "每晚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the evening",
+      "meaning": "在晚上"
+    },
+    {
+      "pattern": "this evening",
+      "meaning": "今晚"
+    },
+    {
+      "pattern": "evening meal",
+      "meaning": "晚餐"
+    },
+    {
+      "pattern": "good evening",
+      "meaning": "晚上好"
+    },
+    {
+      "pattern": "on Sunday evening",
+      "meaning": "周日晚上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We usually take a walk in the {{w}}.",
+      "cn": "我们通常傍晚散步。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I will call you this {{w}}.",
+      "cn": "我今晚给你打电话。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Good {{w}}, everyone.",
+      "cn": "大家晚上好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was cool and quiet.",
+      "cn": "那个傍晚凉爽而安静。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the evening",
+      "text": "泛指傍晚用 in the evening。",
+      "wrong": "at the evening",
+      "right": "in the evening"
+    },
+    {
+      "tip": "具体某天用 on",
+      "text": "周日晚用 on Sunday evening。",
+      "wrong": "in Sunday evening",
+      "right": "on Sunday evening"
+    },
+    {
+      "tip": "evening 与 night",
+      "text": "evening 指傍晚到睡前，night 指深夜。",
+      "wrong": "at 2 in the evening",
+      "right": "at 2 at night"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "evening",
+        "傍晚",
+        "in the evening"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ],
+      [
+        "morning",
+        "早晨",
+        "in the morning"
+      ],
+      [
+        "afternoon",
+        "下午",
+        "in the afternoon"
+      ],
+      [
+        "dusk",
+        "黄昏",
+        "at dusk"
+      ]
+    ],
+    "chant": "早晨 morning，下午 afternoon，傍晚 evening，夜晚 night。"
+  },
+  "fills": [
+    {
+      "sentence": "We usually take a walk in the ___.",
+      "answer": "evening",
+      "hint": "傍晚"
+    },
+    {
+      "sentence": "I will call you this ___.",
+      "answer": "evening",
+      "hint": "今晚"
+    },
+    {
+      "sentence": "Good ___, everyone.",
+      "answer": "evening",
+      "hint": "晚上好"
+    },
+    {
+      "sentence": "The ___ was cool and quiet.",
+      "answer": "evening",
+      "hint": "傍晚"
+    },
+    {
+      "sentence": "We met on Sunday ___.",
+      "answer": "evening",
+      "hint": "晚上"
+    }
+  ],
+  "review": [
+    "复述一家人吃晚饭的画面",
+    "even 傍晚 + -ing",
+    "in the evening",
+    "具体某天用 on"
+  ],
+  "writeSample": "We usually take a walk in the {{w}}."
+}

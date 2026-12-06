@@ -97,6 +97,15 @@ function picQuestion(){
       kind: 'word'
     };
   }
+  if(type === 'zh'){
+    return {
+      w, type,
+      head: '看这张图，选出它的中文释义',
+      body: picFigure(w),
+      opts: picTextOptions(w),
+      kind: 'text'
+    };
+  }
   if(type === 'img'){
     return {
       w, type,
@@ -116,7 +125,10 @@ function picQuestion(){
 }
 
 function picModeLabel(){
-  return picMode === 'mix' ? '混合练习' : (picMode === 'img' ? '看词选图' : '看图选词');
+  if(picMode === 'mix') return '混合练习';
+  if(picMode === 'img') return '看词选图';
+  if(picMode === 'zh') return '看图选中文';
+  return '看图选词';
 }
 function picHeadHtml(list){
   const total = list.length;
@@ -209,6 +221,13 @@ function renderPic(){
       '<div class="pic-opts ' + q.kind + '">' + opts + '</div>' +
     '</div>';
   picPaintHead(list);
+  /* 入场动画只在这块新题上跑一次，跑完就摘类：
+     否则切回来时 .view 的显隐会把动画重放一遍，看着像卡顿的缩放 */
+  const wrap = host.firstElementChild;
+  if(wrap){
+    wrap.classList.add('pic-enter');
+    wrap.addEventListener('animationend', () => wrap.classList.remove('pic-enter'), {once:true});
+  }
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
   picFitHints();
@@ -351,7 +370,7 @@ function picReset(){
   picCur = null;
 }
 function setPicMode(mode){
-  const next = (mode === 'img' || mode === 'mix') ? mode : 'word';
+  const next = (mode === 'img' || mode === 'mix' || mode === 'zh') ? mode : 'word';
   /* 同一个模式再进来一次只是重绘，不该把进度清零 */
   if(next === picMode) return;
   picMode = next;

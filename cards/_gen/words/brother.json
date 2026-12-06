@@ -1,0 +1,204 @@
+{
+  "word": "brother",
+  "ipaUK": "ˈbrʌðə",
+  "ipaUS": "ˈbrʌðər",
+  "pos": "n.",
+  "gloss": "兄 · 弟",
+  "skin": {
+    "name": "兄弟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "broth-（兄弟）+ -er",
+    "origin": "同一个娘胎出来的男性",
+    "sense": "画面里草地上一同野餐的那个男人"
+  },
+  "scene": {
+    "main": "一家四口坐在草地上野餐，父亲和小男孩在看书，母亲和女儿坐在旁边，铺着格纹布",
+    "sub": "同一父母所生的男性",
+    "template": "brother",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "brother",
+      "p": "/ˈbrʌðə/",
+      "m": "兄弟"
+    },
+    {
+      "pos": "n.",
+      "w": "brothers",
+      "p": "/ˈbrʌðəz/",
+      "m": "兄弟(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "sister",
+      "p": "/ˈsɪstə/",
+      "m": "姐妹"
+    },
+    {
+      "pos": "n.",
+      "w": "brotherhood",
+      "p": "/ˈbrʌðəhʊd/",
+      "m": "兄弟情谊"
+    },
+    {
+      "pos": "adj.",
+      "w": "brotherly",
+      "p": "/ˈbrʌðəli/",
+      "m": "兄弟般的"
+    },
+    {
+      "pos": "n.",
+      "w": "brother-in-law",
+      "p": "/ˈbrʌðər ɪn lɔː/",
+      "m": "姐夫"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my elder brother",
+      "meaning": "我哥哥"
+    },
+    {
+      "pattern": "my younger brother",
+      "meaning": "我弟弟"
+    },
+    {
+      "pattern": "twin brothers",
+      "meaning": "双胞胎兄弟"
+    },
+    {
+      "pattern": "brothers and sisters",
+      "meaning": "兄弟姐妹"
+    },
+    {
+      "pattern": "a brother of mine",
+      "meaning": "我的一个兄弟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is two years older than me.",
+      "cn": "我哥哥比我大两岁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have one {{w}} and one sister.",
+      "cn": "我有一个兄弟和一个姐妹。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} works in a hospital.",
+      "cn": "她哥哥在医院工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two {{w}} look very much alike.",
+      "cn": "这两兄弟长得很像。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不分兄与弟",
+      "text": "brother 不分长幼，需加 elder 或 younger。",
+      "wrong": "my big brother 口语可，书面宜用 elder",
+      "right": "my elder brother"
+    },
+    {
+      "tip": "复数是 brothers",
+      "text": "复数是 brothers。",
+      "wrong": "two brother",
+      "right": "two brothers"
+    },
+    {
+      "tip": "sister 对应",
+      "text": "姐妹用 sister。",
+      "wrong": "my female brother",
+      "right": "my sister"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "brother",
+        "兄弟",
+        "my elder brother"
+      ],
+      [
+        "sister",
+        "姐妹",
+        "my sister"
+      ],
+      [
+        "cousin",
+        "表亲",
+        "my cousin"
+      ],
+      [
+        "uncle",
+        "叔伯",
+        "my uncle"
+      ],
+      [
+        "nephew",
+        "侄子",
+        "my nephew"
+      ]
+    ],
+    "chant": "兄弟 brother，姐妹 sister，表亲 cousin，叔伯 uncle。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is two years older than me.",
+      "answer": "brother",
+      "hint": "兄弟"
+    },
+    {
+      "sentence": "I have one ___ and one sister.",
+      "answer": "brother",
+      "hint": "兄弟"
+    },
+    {
+      "sentence": "Her ___ works in a hospital.",
+      "answer": "brother",
+      "hint": "兄弟"
+    },
+    {
+      "sentence": "The two ___s look very much alike.",
+      "answer": "brother",
+      "hint": "兄弟"
+    },
+    {
+      "sentence": "This is my ___ly advice.",
+      "answer": "brother",
+      "hint": "兄弟般"
+    }
+  ],
+  "review": [
+    "复述草地野餐的画面",
+    "记 broth- 兄弟 + -er",
+    "加 elder/younger 分长幼",
+    "复数是 brothers"
+  ],
+  "writeSample": "My {{w}} is two years older than me."
+}

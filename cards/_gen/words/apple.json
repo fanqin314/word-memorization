@@ -1,0 +1,204 @@
+{
+  "word": "apple",
+  "ipaUK": "ˈæpl",
+  "ipaUS": "ˈæpl",
+  "pos": "n.",
+  "gloss": "苹果",
+  "skin": {
+    "name": "苹果",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "appel（苹果，古英语）",
+    "origin": "树上结出的圆形果实",
+    "sense": "画面里砧板上切开的那颗红苹果"
+  },
+  "scene": {
+    "main": "木砧板上摆着一整个红苹果和半个切开的苹果，旁边一把小刀，垫着蓝白格布",
+    "sub": "树上结的圆形果实",
+    "template": "apple",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "apple",
+      "p": "/ˈæpl/",
+      "m": "苹果"
+    },
+    {
+      "pos": "n.",
+      "w": "apples",
+      "p": "/ˈæplz/",
+      "m": "苹果(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "apple tree",
+      "p": "/ˈæpl triː/",
+      "m": "苹果树"
+    },
+    {
+      "pos": "n.",
+      "w": "pineapple",
+      "p": "/ˈpaɪnæpl/",
+      "m": "菠萝"
+    },
+    {
+      "pos": "n.",
+      "w": "apple pie",
+      "p": "/ˈæpl paɪ/",
+      "m": "苹果派"
+    },
+    {
+      "pos": "n.",
+      "w": "orchard",
+      "p": "/ˈɔːtʃəd/",
+      "m": "果园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an apple tree",
+      "meaning": "一棵苹果树"
+    },
+    {
+      "pattern": "apple juice",
+      "meaning": "苹果汁"
+    },
+    {
+      "pattern": "apple pie",
+      "meaning": "苹果派"
+    },
+    {
+      "pattern": "a slice of apple",
+      "meaning": "一片苹果"
+    },
+    {
+      "pattern": "the apple of one's eye",
+      "meaning": "掌上明珠"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She cut the {{w}} into four pieces.",
+      "cn": "她把苹果切成了四块。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "An {{w}} a day keeps the doctor away.",
+      "cn": "一天一苹果，医生远离我。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I would like some {{w}} juice.",
+      "cn": "我想要些苹果汁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s on that tree are still green.",
+      "cn": "那棵树上的苹果还是青的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "apple 以元音开头，冠词用 an。",
+      "wrong": "a apple",
+      "right": "an apple"
+    },
+    {
+      "tip": "apple 是水果不是树",
+      "text": "苹果树是 apple tree。",
+      "wrong": "plant an apple",
+      "right": "plant an apple tree"
+    },
+    {
+      "tip": "pie 不可数",
+      "text": "苹果派论块，用 a piece of。",
+      "wrong": "two apple pies of cake",
+      "right": "two pieces of apple pie"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "apple",
+        "苹果",
+        "a red apple"
+      ],
+      [
+        "pear",
+        "梨",
+        "a sweet pear"
+      ],
+      [
+        "peach",
+        "桃",
+        "a soft peach"
+      ],
+      [
+        "orange",
+        "橙",
+        "a big orange"
+      ],
+      [
+        "pineapple",
+        "菠萝",
+        "a ripe pineapple"
+      ]
+    ],
+    "chant": "苹果 apple，梨 pear，桃 peach，橙 orange。"
+  },
+  "fills": [
+    {
+      "sentence": "She cut the ___ into four pieces.",
+      "answer": "apple",
+      "hint": "苹果"
+    },
+    {
+      "sentence": "An ___ a day keeps the doctor away.",
+      "answer": "apple",
+      "hint": "苹果"
+    },
+    {
+      "sentence": "I would like some ___ juice.",
+      "answer": "apple",
+      "hint": "苹果"
+    },
+    {
+      "sentence": "The ___s on that tree are still green.",
+      "answer": "apple",
+      "hint": "苹果"
+    },
+    {
+      "sentence": "We planted an ___ tree last spring.",
+      "answer": "apple",
+      "hint": "苹果树"
+    }
+  ],
+  "review": [
+    "复述砧板上切开苹果的画面",
+    "记古英语 appel",
+    "元音前用 an apple",
+    "苹果树是 apple tree"
+  ],
+  "writeSample": "She cut the {{w}} into four pieces."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "video",
+  "ipaUK": "ˈvɪdiəʊ",
+  "ipaUS": "ˈvɪdioʊ",
+  "pos": "n.",
+  "gloss": "视频 · 录像",
+  "skin": {
+    "name": "视频",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "vid（看）+ -eo",
+    "origin": "能看见活动画面的那段记录",
+    "sense": "画面里平板上正放着的那段"
+  },
+  "scene": {
+    "main": "男孩躺在床上，双手举着平板看视频，屏幕的光映在脸上，一只狗趴在旁边也盯着屏幕",
+    "sub": "能看见活动画面的记录",
+    "template": "video",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "video",
+      "p": "/ˈvɪdiəʊ/",
+      "m": "视频"
+    },
+    {
+      "pos": "n.",
+      "w": "videos",
+      "p": "/ˈvɪdiəʊz/",
+      "m": "视频(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "影片"
+    },
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "摄像机"
+    },
+    {
+      "pos": "n.",
+      "w": "recording",
+      "p": "/rɪˈkɔːdɪŋ/",
+      "m": "录音录像"
+    },
+    {
+      "pos": "n.",
+      "w": "clip",
+      "p": "/klɪp/",
+      "m": "片段"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "watch a video",
+      "meaning": "看视频"
+    },
+    {
+      "pattern": "a video game",
+      "meaning": "电子游戏"
+    },
+    {
+      "pattern": "video call",
+      "meaning": "视频通话"
+    },
+    {
+      "pattern": "make a video",
+      "meaning": "拍视频"
+    },
+    {
+      "pattern": "a short video",
+      "meaning": "短视频"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He watched a {{w}} about space.",
+      "cn": "他看了一段关于太空的视频。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had a {{w}} call last night.",
+      "cn": "我们昨晚视频通话了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} has been watched a million times.",
+      "cn": "这个视频已被观看一百万次。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a short {{w}} of the trip.",
+      "cn": "她为这次旅行拍了一段短视频。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 videos",
+      "text": "复数加 s。",
+      "wrong": "videoes",
+      "right": "videos"
+    },
+    {
+      "tip": "看视频用 watch",
+      "text": "看视频是 watch a video。",
+      "wrong": "see a video",
+      "right": "watch a video"
+    },
+    {
+      "tip": "video 可作定语",
+      "text": "视频通话是 video call。",
+      "wrong": "a call of video",
+      "right": "a video call"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "video",
+        "视频",
+        "watch a video"
+      ],
+      [
+        "film",
+        "影片",
+        "a new film"
+      ],
+      [
+        "clip",
+        "片段",
+        "a short clip"
+      ],
+      [
+        "recording",
+        "录音录像",
+        "a recording of it"
+      ],
+      [
+        "movie",
+        "电影",
+        "a funny movie"
+      ]
+    ],
+    "chant": "视频 video，影片 film，片段 clip，电影 movie。"
+  },
+  "fills": [
+    {
+      "sentence": "He watched a ___ about space.",
+      "answer": "video",
+      "hint": "视频"
+    },
+    {
+      "sentence": "We had a ___ call last night.",
+      "answer": "video",
+      "hint": "视频"
+    },
+    {
+      "sentence": "The ___ has been watched a million times.",
+      "answer": "video",
+      "hint": "视频"
+    },
+    {
+      "sentence": "She made a short ___ of the trip.",
+      "answer": "video",
+      "hint": "短视频"
+    },
+    {
+      "sentence": "He plays ___ games after school.",
+      "answer": "video",
+      "hint": "电子"
+    }
+  ],
+  "review": [
+    "复述躺床上看平板的画面",
+    "记 vid 看 + -eo",
+    "看视频 watch a video",
+    "复数 videos"
+  ],
+  "writeSample": "He watched a {{w}} about space."
+}

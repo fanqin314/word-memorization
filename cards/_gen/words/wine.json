@@ -1,0 +1,204 @@
+{
+  "word": "wine",
+  "ipaUK": "waɪn",
+  "ipaUS": "waɪn",
+  "pos": "n.",
+  "gloss": "葡萄酒",
+  "skin": {
+    "name": "葡萄酒",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "vinum（葡萄汁，拉丁语）",
+    "origin": "葡萄酿成的那种酒",
+    "sense": "画面里露台上斟好的那一杯"
+  },
+  "scene": {
+    "main": "户外露台的桌上摆着一瓶红酒、一只斟了半杯的高脚杯，旁边搁着一串紫葡萄",
+    "sub": "葡萄发酵酿成的酒",
+    "template": "wine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wine",
+      "p": "/waɪn/",
+      "m": "葡萄酒"
+    },
+    {
+      "pos": "n.",
+      "w": "wines",
+      "p": "/waɪnz/",
+      "m": "葡萄酒(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "vine",
+      "p": "/vaɪn/",
+      "m": "葡萄藤"
+    },
+    {
+      "pos": "n.",
+      "w": "vineyard",
+      "p": "/ˈvɪnjəd/",
+      "m": "葡萄园"
+    },
+    {
+      "pos": "n.",
+      "w": "grape",
+      "p": "/ɡreɪp/",
+      "m": "葡萄"
+    },
+    {
+      "pos": "n.",
+      "w": "liquor",
+      "p": "/ˈlɪkə/",
+      "m": "烈酒"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a glass of wine",
+      "meaning": "一杯葡萄酒"
+    },
+    {
+      "pattern": "red wine",
+      "meaning": "红葡萄酒"
+    },
+    {
+      "pattern": "white wine",
+      "meaning": "白葡萄酒"
+    },
+    {
+      "pattern": "wine glass",
+      "meaning": "高脚杯"
+    },
+    {
+      "pattern": "wine and dine",
+      "meaning": "设宴款待"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They drank red {{w}} with dinner.",
+      "cn": "他们晚餐时喝红葡萄酒。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This region is famous for its {{w}}.",
+      "cn": "这个地区以葡萄酒闻名。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like a glass of {{w}}?",
+      "cn": "你想来一杯葡萄酒吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is made from fresh grapes.",
+      "cn": "这酒是用新鲜葡萄酿的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wine 通常不可数",
+      "text": "酒液不可数，用 a glass of。",
+      "wrong": "a wine",
+      "right": "a glass of wine"
+    },
+    {
+      "tip": "种类可数",
+      "text": "酒的种类可数。",
+      "wrong": "two wines 指两款酒",
+      "right": "good wines"
+    },
+    {
+      "tip": "vine 是藤",
+      "text": "葡萄藤是 vine。",
+      "wrong": "a wine of grapes",
+      "right": "a vine of grapes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wine",
+        "葡萄酒",
+        "red wine"
+      ],
+      [
+        "grape",
+        "葡萄",
+        "a bunch of grapes"
+      ],
+      [
+        "beer",
+        "啤酒",
+        "a cold beer"
+      ],
+      [
+        "liquor",
+        "烈酒",
+        "strong liquor"
+      ],
+      [
+        "juice",
+        "果汁",
+        "orange juice"
+      ]
+    ],
+    "chant": "葡萄酒 wine，葡萄 grape，啤酒 beer，烈酒 liquor。"
+  },
+  "fills": [
+    {
+      "sentence": "They drank red ___ with dinner.",
+      "answer": "wine",
+      "hint": "葡萄酒"
+    },
+    {
+      "sentence": "This region is famous for its ___.",
+      "answer": "wine",
+      "hint": "葡萄酒"
+    },
+    {
+      "sentence": "Would you like a glass of ___?",
+      "answer": "wine",
+      "hint": "酒"
+    },
+    {
+      "sentence": "The ___ is made from fresh grapes.",
+      "answer": "wine",
+      "hint": "酒"
+    },
+    {
+      "sentence": "He bought a new ___ glass.",
+      "answer": "wine",
+      "hint": "酒杯"
+    }
+  ],
+  "review": [
+    "复述露台酒杯的画面",
+    "记拉丁语 vinum",
+    "wine 通常不可数",
+    " vineyards 葡萄园"
+  ],
+  "writeSample": "They drank red {{w}} with dinner."
+}

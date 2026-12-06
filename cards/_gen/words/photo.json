@@ -1,0 +1,204 @@
+{
+  "word": "photo",
+  "ipaUK": "ˈfəʊtəʊ",
+  "ipaUS": "ˈfoʊtoʊ",
+  "pos": "n.",
+  "gloss": "照片",
+  "skin": {
+    "name": "照片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "phos（光）+ graph（画）",
+    "origin": "用光画下来的一幅",
+    "sense": "画面里捏在手里的那张旧照片"
+  },
+  "scene": {
+    "main": "女人坐在桌旁，手里捏着一张照片仔细看，桌边一只藤篮里探出一只狗的头",
+    "sub": "用光画下来的一幅",
+    "template": "photo",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "photo",
+      "p": "/ˈfəʊtəʊ/",
+      "m": "照片"
+    },
+    {
+      "pos": "n.",
+      "w": "photos",
+      "p": "/ˈfəʊtəʊz/",
+      "m": "照片(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "photograph",
+      "p": "/ˈfəʊtəɡrɑːf/",
+      "m": "照片"
+    },
+    {
+      "pos": "n.",
+      "w": "photographer",
+      "p": "/fəˈtɒɡrəfə/",
+      "m": "摄影师"
+    },
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "相机"
+    },
+    {
+      "pos": "n.",
+      "w": "album",
+      "p": "/ˈælbəm/",
+      "m": "相册"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a photo",
+      "meaning": "拍照"
+    },
+    {
+      "pattern": "a photo of",
+      "meaning": "…的照片"
+    },
+    {
+      "pattern": "photo album",
+      "meaning": "相册"
+    },
+    {
+      "pattern": "in the photo",
+      "meaning": "在照片里"
+    },
+    {
+      "pattern": "a family photo",
+      "meaning": "全家福"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took a {{w}} of the lake.",
+      "cn": "他拍了一张湖的照片。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please send me the {{w}}s you took.",
+      "cn": "请把你拍的照片发给我。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is the girl in this {{w}}?",
+      "cn": "这张照片里的女孩是谁？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She keeps old {{w}}s in a box.",
+      "cn": "她把旧照片收在盒子里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拍照用 take",
+      "text": "拍照是 take a photo。",
+      "wrong": "make a photo",
+      "right": "take a photo"
+    },
+    {
+      "tip": "复数是 photos",
+      "text": "复数加 s。",
+      "wrong": "photoes",
+      "right": "photos"
+    },
+    {
+      "tip": "in the photo",
+      "text": "在照片里用 in。",
+      "wrong": "on the photo",
+      "right": "in the photo"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "photo",
+        "照片",
+        "take a photo"
+      ],
+      [
+        "picture",
+        "图片",
+        "draw a picture"
+      ],
+      [
+        "painting",
+        "画作",
+        "an oil painting"
+      ],
+      [
+        "album",
+        "相册",
+        "a photo album"
+      ],
+      [
+        "camera",
+        "相机",
+        "a digital camera"
+      ]
+    ],
+    "chant": "照片 photo，图片 picture，画作 painting，相册 album。"
+  },
+  "fills": [
+    {
+      "sentence": "He took a ___ of the lake.",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "Please send me the ___s you took.",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "Who is the girl in this ___?",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "She keeps old ___s in a box.",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "He filled a whole ___ album.",
+      "answer": "photo",
+      "hint": "相册"
+    }
+  ],
+  "review": [
+    "复述手拿旧照片的画面",
+    "记 phos 光 + graph 画",
+    "拍照 take a photo",
+    "复数 photos"
+  ],
+  "writeSample": "He took a {{w}} of the lake."
+}

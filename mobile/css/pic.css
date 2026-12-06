@@ -32,22 +32,28 @@
   flex:1;display:flex;flex-direction:column;gap:14px;
   padding:12px 16px 12px;
   height:100%;min-height:0;   /* 高度锁死：提示再多也只在中间区域里长，不把选项顶下去 */
-  animation:picIn .3s cubic-bezier(.22,.7,.3,1) both;
+}
+/* 入场只挂在新题上（.pic-enter 由 renderPic 加、动画结束就摘掉）：
+   tab 切换时 .view 会 display:none → block，常驻动画会被重新触发，
+   出现「每次回到刷词都缩放一下」的假动效 */
+.pic-wrap.pic-enter{
+  animation:picIn .26s cubic-bezier(.22,.7,.3,1) both;
+  will-change:opacity,transform;
 }
 @keyframes picIn{
-  from{opacity:0;transform:translateY(9px) scale(.994)}
+  from{opacity:0;transform:translateY(8px)}
   to{opacity:1;transform:none}
 }
 /* 答对换题：旧题先轻轻淡出，再交给下一题淡入 */
 .pic-wrap.pic-leave{
-  animation:picOut .17s cubic-bezier(.4,0,1,1) both;
+  animation:picOut .16s cubic-bezier(.4,0,1,1) both;
   pointer-events:none;
 }
 @keyframes picOut{
-  to{opacity:0;transform:translateY(-12px) scale(.996)}
+  to{opacity:0;transform:translateY(-10px)}
 }
 @media (prefers-reduced-motion:reduce){
-  .pic-wrap,.pic-wrap.pic-leave{animation:none;}
+  .pic-wrap.pic-enter,.pic-wrap.pic-leave{animation:none;}
 }
 /* 图上沿固定：批注出现只是往图下面长，不会把图推来推去 */
 .pic-stage{

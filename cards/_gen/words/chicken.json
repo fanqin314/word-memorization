@@ -1,0 +1,204 @@
+{
+  "word": "chicken",
+  "ipaUK": "ˈtʃɪkɪn",
+  "ipaUS": "ˈtʃɪkɪn",
+  "pos": "n.",
+  "gloss": "鸡 · 鸡肉",
+  "skin": {
+    "name": "鸡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "chick（小鸡）+ -en（名词后缀）",
+    "origin": "一只还没长大的小鸡",
+    "sense": "画面里院中走着的棕红母鸡"
+  },
+  "scene": {
+    "main": "农家小院里一只棕红色母鸡低头走在草地上，背后是木制鸡舍和远处的湖水",
+    "sub": "一只小鸡长大后的模样",
+    "template": "chicken",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chicken",
+      "p": "/ˈtʃɪkɪn/",
+      "m": "鸡"
+    },
+    {
+      "pos": "n.",
+      "w": "chick",
+      "p": "/tʃɪk/",
+      "m": "小鸡"
+    },
+    {
+      "pos": "n.",
+      "w": "hen",
+      "p": "/hen/",
+      "m": "母鸡"
+    },
+    {
+      "pos": "n.",
+      "w": "cock",
+      "p": "/kɒk/",
+      "m": "公鸡"
+    },
+    {
+      "pos": "n.",
+      "w": "chicks",
+      "p": "/tʃɪks/",
+      "m": "小鸡(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "chickenpox",
+      "p": "/ˈtʃɪkɪnpɒks/",
+      "m": "水痘"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fried chicken",
+      "meaning": "炸鸡"
+    },
+    {
+      "pattern": "chicken soup",
+      "meaning": "鸡汤"
+    },
+    {
+      "pattern": "a chicken farm",
+      "meaning": "养鸡场"
+    },
+    {
+      "pattern": "roast chicken",
+      "meaning": "烤鸡"
+    },
+    {
+      "pattern": "chicken wings",
+      "meaning": "鸡翅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She keeps ten {{w}}s in the yard.",
+      "cn": "她在院子里养了十只鸡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My mother made {{w}} soup for dinner.",
+      "cn": "我妈妈做了鸡汤当晚餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I would like some fried {{w}}, please.",
+      "cn": "请给我来点炸鸡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was walking on the grass.",
+      "cn": "那只鸡正在草地上走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "鸡肉不可数",
+      "text": "指鸡肉时不加 s。",
+      "wrong": "two chickens of meat",
+      "right": "some chicken"
+    },
+    {
+      "tip": "活鸡可数",
+      "text": "一群活鸡用 chickens。",
+      "wrong": "much chicken in the yard",
+      "right": "many chickens in the yard"
+    },
+    {
+      "tip": "chick 是小鸡",
+      "text": "chick 专指小鸡，不指成年鸡。",
+      "wrong": "a chick of two years",
+      "right": "a hen of two years"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chicken",
+        "鸡",
+        "keep chickens"
+      ],
+      [
+        "hen",
+        "母鸡",
+        "a laying hen"
+      ],
+      [
+        "cock",
+        "公鸡",
+        "a loud cock"
+      ],
+      [
+        "chick",
+        "小鸡",
+        "a little chick"
+      ],
+      [
+        "bird",
+        "鸟",
+        "a wild bird"
+      ]
+    ],
+    "chant": "鸡 chicken，母鸡 hen，公鸡 cock，小鸡 chick。"
+  },
+  "fills": [
+    {
+      "sentence": "She keeps ten ___s in the yard.",
+      "answer": "chicken",
+      "hint": "鸡"
+    },
+    {
+      "sentence": "My mother made ___ soup for dinner.",
+      "answer": "chicken",
+      "hint": "鸡肉"
+    },
+    {
+      "sentence": "I would like some fried ___, please.",
+      "answer": "chicken",
+      "hint": "炸鸡"
+    },
+    {
+      "sentence": "The ___ was walking on the grass.",
+      "answer": "chicken",
+      "hint": "鸡"
+    },
+    {
+      "sentence": "We had roast ___ last night.",
+      "answer": "chicken",
+      "hint": "烤鸡"
+    }
+  ],
+  "review": [
+    "复述院中棕红母鸡的画面",
+    "chick 小鸡 + -en",
+    "活鸡可数 鸡肉不可数",
+    "区分 chicken / hen / cock"
+  ],
+  "writeSample": "She keeps ten {{w}}s in the yard."
+}

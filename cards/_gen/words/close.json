@@ -1,0 +1,204 @@
+{
+  "word": "close",
+  "ipaUK": "kləʊz",
+  "ipaUS": "kloʊz",
+  "pos": "v. · adj.",
+  "gloss": "关闭 · 接近的",
+  "skin": {
+    "name": "关上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "clos-（关闭）+ -e",
+    "origin": "把敞开的东西合上",
+    "sense": "画面里伸手把窗户合上的动作"
+  },
+  "scene": {
+    "main": "女人站在蓝框窗前，伸手把半开的窗扇合上，室内绿植和窗外的树影一起静静收拢",
+    "sub": "把敞开的合起来",
+    "template": "close",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "close",
+      "p": "/kləʊz/",
+      "m": "关上"
+    },
+    {
+      "pos": "adj.",
+      "w": "close",
+      "p": "/kləʊs/",
+      "m": "近的"
+    },
+    {
+      "pos": "adv.",
+      "w": "closely",
+      "p": "/ˈkləʊsli/",
+      "m": "紧密地"
+    },
+    {
+      "pos": "n.",
+      "w": "closure",
+      "p": "/ˈkləʊʒə/",
+      "m": "关闭"
+    },
+    {
+      "pos": "adj.",
+      "w": "closed",
+      "p": "/kləʊzd/",
+      "m": "关着的"
+    },
+    {
+      "pos": "n.",
+      "w": "closet",
+      "p": "/ˈklɒzɪt/",
+      "m": "壁橱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "close the door",
+      "meaning": "关门"
+    },
+    {
+      "pattern": "close to",
+      "meaning": "靠近"
+    },
+    {
+      "pattern": "close down",
+      "meaning": "停业"
+    },
+    {
+      "pattern": "a close friend",
+      "meaning": "密友"
+    },
+    {
+      "pattern": "close the window",
+      "meaning": "关窗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the window before you leave.",
+      "cn": "离开前请把窗户关上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our school is {{w}} to the park.",
+      "cn": "我们学校靠近公园。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shop will {{w}} at nine.",
+      "cn": "商店九点关门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} friend of mine.",
+      "cn": "她是我的密友。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "动词形容词读音不同",
+      "text": "动词读 /kləʊz/，形容词读 /kləʊs/。",
+      "wrong": "a close (z) friend",
+      "right": "a close (s) friend"
+    },
+    {
+      "tip": "close to 后接名词",
+      "text": "靠近某地用 close to。",
+      "wrong": "close with the park",
+      "right": "close to the park"
+    },
+    {
+      "tip": "closed 是状态",
+      "text": "门关着是 is closed。",
+      "wrong": "the door is close",
+      "right": "the door is closed"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "close",
+        "关上",
+        "close the door"
+      ],
+      [
+        "shut",
+        "关闭",
+        "shut the window"
+      ],
+      [
+        "near",
+        "靠近",
+        "near the school"
+      ],
+      [
+        "open",
+        "打开",
+        "open the box"
+      ],
+      [
+        "lock",
+        "锁上",
+        "lock the door"
+      ]
+    ],
+    "chant": "关上 close，关闭 shut，靠近 near，打开 open。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the window before you leave.",
+      "answer": "close",
+      "hint": "关上"
+    },
+    {
+      "sentence": "Our school is ___ to the park.",
+      "answer": "close",
+      "hint": "靠近"
+    },
+    {
+      "sentence": "The shop will ___ at nine.",
+      "answer": "close",
+      "hint": "关门"
+    },
+    {
+      "sentence": "She is a ___ friend of mine.",
+      "answer": "close",
+      "hint": "亲密"
+    },
+    {
+      "sentence": "The door is ___d now.",
+      "answer": "close",
+      "hint": "关着"
+    }
+  ],
+  "review": [
+    "复述伸手关窗的画面",
+    "记 clos- 关闭",
+    "动词 /z/ 形容词 /s/",
+    "close to 靠近"
+  ],
+  "writeSample": "Please {{w}} the window before you leave."
+}

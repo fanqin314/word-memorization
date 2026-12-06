@@ -1,0 +1,204 @@
+{
+  "word": "warm",
+  "ipaUK": "wɔːm",
+  "ipaUS": "wɔːrm",
+  "pos": "adj. · v.",
+  "gloss": "温暖的 · 热情的",
+  "skin": {
+    "name": "温暖的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "war-（热，古英语 wearm）",
+    "origin": "不烫但有热度的",
+    "sense": "画面里壁炉旁窝着看书的那份暖"
+  },
+  "scene": {
+    "main": "女人蜷在沙发上看书，壁炉里柴火正旺，一只猫睡在脚边，窗外飘着雪",
+    "sub": "不烫却让人舒服的热",
+    "template": "warm",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "温暖的"
+    },
+    {
+      "pos": "n.",
+      "w": "warmth",
+      "p": "/wɔːmθ/",
+      "m": "温暖"
+    },
+    {
+      "pos": "adv.",
+      "w": "warmly",
+      "p": "/ˈwɔːmli/",
+      "m": "热情地"
+    },
+    {
+      "pos": "v.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "使变暖"
+    },
+    {
+      "pos": "adj.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "寒冷的"
+    },
+    {
+      "pos": "adj.",
+      "w": "warmish",
+      "p": "/ˈwɔːmɪʃ/",
+      "m": "微温的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "warm weather",
+      "meaning": "暖和的天气"
+    },
+    {
+      "pattern": "a warm welcome",
+      "meaning": "热烈欢迎"
+    },
+    {
+      "pattern": "keep warm",
+      "meaning": "保暖"
+    },
+    {
+      "pattern": "warm up",
+      "meaning": "热身"
+    },
+    {
+      "pattern": "warm water",
+      "meaning": "温水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The room was {{w}} and bright.",
+      "cn": "房间温暖而明亮。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They gave us a {{w}} welcome.",
+      "cn": "他们热情地欢迎了我们。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} up the soup a little.",
+      "cn": "请把汤热一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Put on a coat to keep {{w}}.",
+      "cn": "穿上外套保暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "warm 是形容词也是动词",
+      "text": "warm up 指热身或加热。",
+      "wrong": "warm the body up 也可",
+      "right": "warm up before running"
+    },
+    {
+      "tip": "warmth 是名词",
+      "text": "温暖的名词是 warmth。",
+      "wrong": "the warm of the fire",
+      "right": "the warmth of the fire"
+    },
+    {
+      "tip": "warm 不等于 hot",
+      "text": "warm 舒适，hot 烫。",
+      "wrong": "the soup is warm hot",
+      "right": "the soup is hot"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "warm",
+        "温暖的",
+        "warm weather"
+      ],
+      [
+        "hot",
+        "热的",
+        "hot water"
+      ],
+      [
+        "cool",
+        "凉爽的",
+        "a cool breeze"
+      ],
+      [
+        "cold",
+        "寒冷的",
+        "cold night"
+      ],
+      [
+        "mild",
+        "温和的",
+        "a mild winter"
+      ]
+    ],
+    "chant": "温暖 warm，热 hot，凉爽 cool，寒冷 cold。"
+  },
+  "fills": [
+    {
+      "sentence": "The room was ___ and bright.",
+      "answer": "warm",
+      "hint": "温暖"
+    },
+    {
+      "sentence": "They gave us a ___ welcome.",
+      "answer": "warm",
+      "hint": "热烈"
+    },
+    {
+      "sentence": "Please ___ up the soup a little.",
+      "answer": "warm",
+      "hint": "加热"
+    },
+    {
+      "sentence": "Put on a coat to keep ___.",
+      "answer": "warm",
+      "hint": "保暖"
+    },
+    {
+      "sentence": "The fire gave out a pleasant ___th.",
+      "answer": "warm",
+      "hint": "温暖"
+    }
+  ],
+  "review": [
+    "复述壁炉旁看书的画面",
+    "记古英语 wearm 热",
+    "warm 形动同形",
+    "warmth 是名词"
+  ],
+  "writeSample": "The room was {{w}} and bright."
+}

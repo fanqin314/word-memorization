@@ -1,0 +1,204 @@
+{
+  "word": "club",
+  "ipaUK": "klʌb",
+  "ipaUS": "klʌb",
+  "pos": "n.",
+  "gloss": "俱乐部 · 社团",
+  "skin": {
+    "name": "俱乐部",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "club（一团，古诺斯语）",
+    "origin": "聚成一团的一群人",
+    "sense": "画面里围着棋盘的这间屋子"
+  },
+  "scene": {
+    "main": "咖啡馆里一群人围坐，其中两人正对着棋盘下棋，旁边的人在聊天喝着什么，暖光吊灯在上方",
+    "sub": "聚成一团的一群人",
+    "template": "club",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "club",
+      "p": "/klʌb/",
+      "m": "俱乐部"
+    },
+    {
+      "pos": "n.",
+      "w": "clubs",
+      "p": "/klʌbz/",
+      "m": "俱乐部(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "clubhouse",
+      "p": "/ˈklʌbhaʊs/",
+      "m": "俱乐部会所"
+    },
+    {
+      "pos": "n.",
+      "w": "society",
+      "p": "/səˈsaɪəti/",
+      "m": "社团"
+    },
+    {
+      "pos": "n.",
+      "w": "union",
+      "p": "/ˈjuːniən/",
+      "m": "联合会"
+    },
+    {
+      "pos": "n.",
+      "w": "member",
+      "p": "/ˈmembə/",
+      "m": "成员"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "join a club",
+      "meaning": "加入社团"
+    },
+    {
+      "pattern": "a sports club",
+      "meaning": "体育俱乐部"
+    },
+    {
+      "pattern": "club member",
+      "meaning": "俱乐部成员"
+    },
+    {
+      "pattern": "a book club",
+      "meaning": "读书会"
+    },
+    {
+      "pattern": "night club",
+      "meaning": "夜总会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She joined the English {{w}} last term.",
+      "cn": "她上学期加入了英语社。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our {{w}} meets every Friday.",
+      "cn": "我们社团每周五活动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is a member of the chess {{w}}.",
+      "cn": "他是棋社成员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has more than fifty members.",
+      "cn": "这个俱乐部有五十多名成员。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "join a club 不加 the",
+      "text": "加入社团用 join a club。",
+      "wrong": "join the a club",
+      "right": "join a club"
+    },
+    {
+      "tip": "club 是人组成的",
+      "text": "成员是 member，不是 club。",
+      "wrong": "he is a club",
+      "right": "he is a club member"
+    },
+    {
+      "tip": "社团可说 society",
+      "text": "学会、社团也可用 society。",
+      "wrong": "a learned club",
+      "right": "a learned society"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "club",
+        "俱乐部",
+        "a sports club"
+      ],
+      [
+        "society",
+        "社团",
+        "a literary society"
+      ],
+      [
+        "union",
+        "联合会",
+        "a student union"
+      ],
+      [
+        "association",
+        "协会",
+        "a trade association"
+      ],
+      [
+        "group",
+        "小组",
+        "a study group"
+      ]
+    ],
+    "chant": "俱乐部 club，社团 society，联合会 union，协会 association。"
+  },
+  "fills": [
+    {
+      "sentence": "She joined the English ___ last term.",
+      "answer": "club",
+      "hint": "社团"
+    },
+    {
+      "sentence": "Our ___ meets every Friday.",
+      "answer": "club",
+      "hint": "社团"
+    },
+    {
+      "sentence": "He is a member of the chess ___.",
+      "answer": "club",
+      "hint": "俱乐部"
+    },
+    {
+      "sentence": "The ___ has more than fifty members.",
+      "answer": "club",
+      "hint": "俱乐部"
+    },
+    {
+      "sentence": "He is a ___ member of our team.",
+      "answer": "club",
+      "hint": "俱乐部"
+    }
+  ],
+  "review": [
+    "复述围坐下棋的画面",
+    "记古诺斯语 club 一团",
+    "join a club",
+    "成员是 member"
+  ],
+  "writeSample": "She joined the English {{w}} last term."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "busy",
+  "ipaUK": "ˈbɪzi",
+  "ipaUS": "ˈbɪzi",
+  "pos": "adj.",
+  "gloss": "忙碌的 · 热闹的",
+  "skin": {
+    "name": "忙碌的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "bisig（忙碌，古英语）",
+    "origin": "手上事一件接一件",
+    "sense": "画面里厨房里一手端锅的那位"
+  },
+  "scene": {
+    "main": "女人在厨房里一手端着锅，一手还在搅台面上的菜，一只猫绕在脚边，台面摆满食材",
+    "sub": "手头的活一件接一件",
+    "template": "busy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "busy",
+      "p": "/ˈbɪzi/",
+      "m": "忙碌的"
+    },
+    {
+      "pos": "adv.",
+      "w": "busily",
+      "p": "/ˈbɪzɪli/",
+      "m": "忙碌地"
+    },
+    {
+      "pos": "n.",
+      "w": "business",
+      "p": "/ˈbɪznəs/",
+      "m": "生意"
+    },
+    {
+      "pos": "adj.",
+      "w": "busier",
+      "p": "/ˈbɪziə/",
+      "m": "更忙的"
+    },
+    {
+      "pos": "n.",
+      "w": "busybody",
+      "p": "/ˈbɪzibɒdi/",
+      "m": "爱管闲事的人"
+    },
+    {
+      "pos": "adj.",
+      "w": "free",
+      "p": "/friː/",
+      "m": "有空的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be busy with",
+      "meaning": "忙于"
+    },
+    {
+      "pattern": "be busy doing",
+      "meaning": "忙着做"
+    },
+    {
+      "pattern": "a busy street",
+      "meaning": "繁华的街道"
+    },
+    {
+      "pattern": "business hours",
+      "meaning": "营业时间"
+    },
+    {
+      "pattern": "busy season",
+      "meaning": "旺季"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} with her homework.",
+      "cn": "她正忙着做作业。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am {{w}} preparing for the exam.",
+      "cn": "我正忙着准备考试。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Sorry, I am {{w}} right now.",
+      "cn": "抱歉，我现在很忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} street at night.",
+      "cn": "这是一条夜里很热闹的街。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be busy doing",
+      "text": "忙着做某事用 doing。",
+      "wrong": "be busy to cook",
+      "right": "be busy cooking"
+    },
+    {
+      "tip": "be busy with",
+      "text": "忙于某事用 with + 名词。",
+      "wrong": "be busy for homework",
+      "right": "be busy with homework"
+    },
+    {
+      "tip": "business 是名词",
+      "text": "生意是 business。",
+      "wrong": "do busy",
+      "right": "do business"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "busy",
+        "忙碌的",
+        "a busy day"
+      ],
+      [
+        "free",
+        "有空的",
+        "Are you free"
+      ],
+      [
+        "occupied",
+        "被占用的",
+        "the line is occupied"
+      ],
+      [
+        "bustling",
+        "熙攘的",
+        "a bustling market"
+      ],
+      [
+        "idle",
+        "闲散的",
+        "an idle afternoon"
+      ]
+    ],
+    "chant": "忙碌 busy，有空的 free，熙攘 bustling，闲散 idle。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ with her homework.",
+      "answer": "busy",
+      "hint": "忙于"
+    },
+    {
+      "sentence": "I am ___ preparing for the exam.",
+      "answer": "busy",
+      "hint": "忙着"
+    },
+    {
+      "sentence": "Sorry, I am ___ right now.",
+      "answer": "busy",
+      "hint": "忙"
+    },
+    {
+      "sentence": "This is a ___ street at night.",
+      "answer": "busy",
+      "hint": "热闹"
+    },
+    {
+      "sentence": "He works ___ly in the kitchen.",
+      "answer": "busy",
+      "hint": "忙碌"
+    }
+  ],
+  "review": [
+    "复述厨房一手端锅的画面",
+    "记古英语 bisig",
+    "be busy doing",
+    "be busy with"
+  ],
+  "writeSample": "She is {{w}} with her homework."
+}

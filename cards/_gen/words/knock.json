@@ -1,0 +1,204 @@
+{
+  "word": "knock",
+  "ipaUK": "nɒk",
+  "ipaUS": "nɑːk",
+  "pos": "v. · n.",
+  "gloss": "敲 · 撞击",
+  "skin": {
+    "name": "敲",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "cnocian（敲，古英语拟声）",
+    "origin": "指节落在门板上的声",
+    "sense": "画面里抬手落在门上的那个动作"
+  },
+  "scene": {
+    "main": "女人站在一扇木门前抬起手准备敲门，门边摆着盆栽，室内透出暖光",
+    "sub": "指节落在门板上的声音",
+    "template": "knock",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "knock",
+      "p": "/nɒk/",
+      "m": "敲"
+    },
+    {
+      "pos": "n.",
+      "w": "knock",
+      "p": "/nɒk/",
+      "m": "敲击声"
+    },
+    {
+      "pos": "n.",
+      "w": "knocker",
+      "p": "/ˈnɒkə/",
+      "m": "门环"
+    },
+    {
+      "pos": "v.",
+      "w": "tap",
+      "p": "/tæp/",
+      "m": "轻敲"
+    },
+    {
+      "pos": "n.",
+      "w": "beat",
+      "p": "/biːt/",
+      "m": "敲打"
+    },
+    {
+      "pos": "n.",
+      "w": "knockout",
+      "p": "/ˈnɒkaʊt/",
+      "m": "击倒"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "knock at the door",
+      "meaning": "敲门"
+    },
+    {
+      "pattern": "knock down",
+      "meaning": "撞倒"
+    },
+    {
+      "pattern": "knock over",
+      "meaning": "碰倒"
+    },
+    {
+      "pattern": "knock on",
+      "meaning": "敲在"
+    },
+    {
+      "pattern": "a knock at the door",
+      "meaning": "一阵敲门声"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Someone is {{w}}ing at the door.",
+      "cn": "有人在敲门。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} before you come in.",
+      "cn": "进来前请先敲门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed the cup off the table.",
+      "cn": "他把杯子从桌上碰掉了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I heard a {{w}} at the window.",
+      "cn": "我听到窗上有敲击声。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "knock at 加 at",
+      "text": "敲门用 knock at the door。",
+      "wrong": "knock the door",
+      "right": "knock at the door"
+    },
+    {
+      "tip": "k 不发音",
+      "text": "knock 的 k 不发音。",
+      "wrong": "ka-nock",
+      "right": "nok"
+    },
+    {
+      "tip": "过去式 knocked",
+      "text": "过去式加 ed。",
+      "wrong": "knockd",
+      "right": "knocked"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "knock",
+        "敲",
+        "knock at the door"
+      ],
+      [
+        "tap",
+        "轻敲",
+        "tap the window"
+      ],
+      [
+        "hit",
+        "打",
+        "hit the ball"
+      ],
+      [
+        "beat",
+        "敲打",
+        "beat the drum"
+      ],
+      [
+        "bang",
+        "猛击",
+        "bang the door"
+      ]
+    ],
+    "chant": "敲 knock，轻敲 tap，打 hit，猛击 bang。"
+  },
+  "fills": [
+    {
+      "sentence": "Someone is ___ing at the door.",
+      "answer": "knock",
+      "hint": "敲"
+    },
+    {
+      "sentence": "Please ___ before you come in.",
+      "answer": "knock",
+      "hint": "敲"
+    },
+    {
+      "sentence": "He ___ed the cup off the table.",
+      "answer": "knock",
+      "hint": "碰掉"
+    },
+    {
+      "sentence": "I heard a ___ at the window.",
+      "answer": "knock",
+      "hint": "敲击声"
+    },
+    {
+      "sentence": "He ___ed the ball over the wall.",
+      "answer": "hit",
+      "hint": "打"
+    }
+  ],
+  "review": [
+    "复述抬手指节敲门",
+    "记古英语拟声词",
+    "knock at the door",
+    "k 不发音"
+  ],
+  "writeSample": "Someone is {{w}}ing at the door."
+}

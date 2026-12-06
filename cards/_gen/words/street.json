@@ -1,0 +1,204 @@
+{
+  "word": "street",
+  "ipaUK": "striːt",
+  "ipaUS": "striːt",
+  "pos": "n.",
+  "gloss": "街道",
+  "skin": {
+    "name": "街道",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "strata（铺开的，拉丁语）",
+    "origin": "铺上石头的路面",
+    "sense": "画面里行人店铺林立的这条街"
+  },
+  "scene": {
+    "main": "白天的街道上有人推着婴儿车走过，两旁的店铺开着门，行道树投下影子，远处有行人",
+    "sub": "铺了石的路面",
+    "template": "street",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "street",
+      "p": "/striːt/",
+      "m": "街道"
+    },
+    {
+      "pos": "n.",
+      "w": "streets",
+      "p": "/striːts/",
+      "m": "街道(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "road",
+      "p": "/rəʊd/",
+      "m": "马路"
+    },
+    {
+      "pos": "n.",
+      "w": "avenue",
+      "p": "/ˈævənjuː/",
+      "m": "大街"
+    },
+    {
+      "pos": "n.",
+      "w": "streetlight",
+      "p": "/ˈstriːtlaɪt/",
+      "m": "路灯"
+    },
+    {
+      "pos": "n.",
+      "w": "sidewalk",
+      "p": "/ˈsaɪdwɔːk/",
+      "m": "人行道"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the street",
+      "meaning": "在街上"
+    },
+    {
+      "pattern": "cross the street",
+      "meaning": "过街"
+    },
+    {
+      "pattern": "a busy street",
+      "meaning": "繁华的街道"
+    },
+    {
+      "pattern": "street corner",
+      "meaning": "街角"
+    },
+    {
+      "pattern": "main street",
+      "meaning": "主街"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live on a quiet {{w}}.",
+      "cn": "他们住在一條安静的街上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Look both ways before crossing the {{w}}.",
+      "cn": "过街前要看两边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shop is at the end of this {{w}}.",
+      "cn": "那家店在这条街的尽头。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s were full of people.",
+      "cn": "街上挤满了人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "在街上用 on",
+      "text": "英国用法在街上用 on the street。",
+      "wrong": "in the street 指街中央",
+      "right": "on the street"
+    },
+    {
+      "tip": "street 与 road",
+      "text": "street 指有房屋的街道，road 指道路。",
+      "wrong": "a country street",
+      "right": "a country road"
+    },
+    {
+      "tip": "cross 后用 the",
+      "text": "过街是 cross the street。",
+      "wrong": "cross street",
+      "right": "cross the street"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "street",
+        "街道",
+        "a narrow street"
+      ],
+      [
+        "road",
+        "马路",
+        "a busy road"
+      ],
+      [
+        "avenue",
+        "大街",
+        "a wide avenue"
+      ],
+      [
+        "path",
+        "小径",
+        "a garden path"
+      ],
+      [
+        "highway",
+        "公路",
+        "the highway"
+      ]
+    ],
+    "chant": "街道 street，马路 road，大街 avenue，公路 highway。"
+  },
+  "fills": [
+    {
+      "sentence": "They live on a quiet ___.",
+      "answer": "street",
+      "hint": "街道"
+    },
+    {
+      "sentence": "Look both ways before crossing the ___.",
+      "answer": "street",
+      "hint": "街道"
+    },
+    {
+      "sentence": "The shop is at the end of this ___.",
+      "answer": "street",
+      "hint": "街道"
+    },
+    {
+      "sentence": "The ___s were full of people.",
+      "answer": "street",
+      "hint": "街道"
+    },
+    {
+      "sentence": "We met at the ___ corner.",
+      "answer": "street",
+      "hint": "街角"
+    }
+  ],
+  "review": [
+    "复述推婴儿车上街的画面",
+    "记 strata 铺开的路",
+    "在街上 on the street",
+    "区分 street / road"
+  ],
+  "writeSample": "They live on a quiet {{w}}."
+}

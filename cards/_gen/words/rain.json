@@ -1,0 +1,204 @@
+{
+  "word": "rain",
+  "ipaUK": "reɪn",
+  "ipaUS": "reɪn",
+  "pos": "n. · v.",
+  "gloss": "雨 · 下雨",
+  "skin": {
+    "name": "雨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "regn（雨，古英语）",
+    "origin": "云里落下来的水",
+    "sense": "画面里踩过积水的那把橙红伞"
+  },
+  "scene": {
+    "main": "雨中小女孩撑着一把橙红色的伞走过积水的路，水面映出她的影子，向日葵在旁滴着水",
+    "sub": "云里落下来的水",
+    "template": "rain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rain",
+      "p": "/reɪn/",
+      "m": "雨"
+    },
+    {
+      "pos": "v.",
+      "w": "rain",
+      "p": "/reɪn/",
+      "m": "下雨"
+    },
+    {
+      "pos": "adj.",
+      "w": "rainy",
+      "p": "/ˈreɪni/",
+      "m": "下雨的"
+    },
+    {
+      "pos": "n.",
+      "w": "rainbow",
+      "p": "/ˈreɪnbəʊ/",
+      "m": "彩虹"
+    },
+    {
+      "pos": "n.",
+      "w": "raincoat",
+      "p": "/ˈreɪnkəʊt/",
+      "m": "雨衣"
+    },
+    {
+      "pos": "n.",
+      "w": "umbrella",
+      "p": "/ʌmˈbrelə/",
+      "m": "雨伞"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "heavy rain",
+      "meaning": "大雨"
+    },
+    {
+      "pattern": "in the rain",
+      "meaning": "在雨中"
+    },
+    {
+      "pattern": "a rainy day",
+      "meaning": "雨天"
+    },
+    {
+      "pattern": "rain cats and dogs",
+      "meaning": "下倾盆大雨"
+    },
+    {
+      "pattern": "the rainy season",
+      "meaning": "雨季"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It began to {{w}} in the afternoon.",
+      "cn": "下午开始下雨了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We stayed at home on that {{w}}y day.",
+      "cn": "那个雨天我们待在家里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take an umbrella, it is going to {{w}}.",
+      "cn": "带把伞，要下雨了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} stopped before noon.",
+      "cn": "雨在中午前停了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rain 不可数",
+      "text": "雨不可数，不加 a。",
+      "wrong": "a heavy rain 可指一场",
+      "right": "heavy rain"
+    },
+    {
+      "tip": "rain 与 rainy",
+      "text": "下雨的是 rainy day。",
+      "wrong": "a rain day",
+      "right": "a rainy day"
+    },
+    {
+      "tip": "rain 与 reign",
+      "text": "rain 雨，reign 统治。",
+      "wrong": "the king rain",
+      "right": "the king reign"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rain",
+        "雨",
+        "heavy rain"
+      ],
+      [
+        "snow",
+        "雪",
+        "heavy snow"
+      ],
+      [
+        "storm",
+        "暴风雨",
+        "a big storm"
+      ],
+      [
+        "shower",
+        "阵雨",
+        "a light shower"
+      ],
+      [
+        "drizzle",
+        "细雨",
+        "a fine drizzle"
+      ]
+    ],
+    "chant": "雨 rain，雪 snow，暴风雨 storm，阵雨 shower。"
+  },
+  "fills": [
+    {
+      "sentence": "It began to ___ in the afternoon.",
+      "answer": "rain",
+      "hint": "下雨"
+    },
+    {
+      "sentence": "We stayed at home on that ___y day.",
+      "answer": "rain",
+      "hint": "雨天"
+    },
+    {
+      "sentence": "Take an umbrella, it is going to ___.",
+      "answer": "rain",
+      "hint": "下雨"
+    },
+    {
+      "sentence": "The ___ stopped before noon.",
+      "answer": "rain",
+      "hint": "雨"
+    },
+    {
+      "sentence": "She put on her ___coat.",
+      "answer": "rain",
+      "hint": "雨"
+    }
+  ],
+  "review": [
+    "复述撑伞走过积水的画面",
+    "记古英语 regn",
+    "rain 不可数",
+    "rainy day 雨天"
+  ],
+  "writeSample": "It began to {{w}} in the afternoon."
+}

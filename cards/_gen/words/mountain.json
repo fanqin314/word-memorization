@@ -1,0 +1,204 @@
+{
+  "word": "mountain",
+  "ipaUK": "ˈmaʊntɪn",
+  "ipaUS": "ˈmaʊntn",
+  "pos": "n.",
+  "gloss": "山 · 高山",
+  "skin": {
+    "name": "山",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "mount（山）+ -ain",
+    "origin": "隆起成尖的高地",
+    "sense": "画面里那座覆雪的尖峰"
+  },
+  "scene": {
+    "main": "一座覆着积雪的高峰立在蓝天白云之下，山脚延伸出成片松林",
+    "sub": "隆起于地面的大块高地",
+    "template": "mountain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mountain",
+      "p": "/ˈmaʊntɪn/",
+      "m": "山"
+    },
+    {
+      "pos": "n.",
+      "w": "mountains",
+      "p": "/ˈmaʊntɪnz/",
+      "m": "山脉"
+    },
+    {
+      "pos": "n.",
+      "w": "hill",
+      "p": "/hɪl/",
+      "m": "小山"
+    },
+    {
+      "pos": "n.",
+      "w": "mount",
+      "p": "/maʊnt/",
+      "m": "登上"
+    },
+    {
+      "pos": "n.",
+      "w": "mountainous",
+      "p": "/ˈmaʊntɪnəs/",
+      "m": "多山的"
+    },
+    {
+      "pos": "n.",
+      "w": "peak",
+      "p": "/piːk/",
+      "m": "峰顶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "climb a mountain",
+      "meaning": "爬山"
+    },
+    {
+      "pattern": "mountain range",
+      "meaning": "山脉"
+    },
+    {
+      "pattern": "at the foot of the mountain",
+      "meaning": "在山脚"
+    },
+    {
+      "pattern": "mountain road",
+      "meaning": "山路"
+    },
+    {
+      "pattern": "a mountain of work",
+      "meaning": "一大堆工作"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They climbed the {{w}} in one day.",
+      "cn": "他们一天就爬上了那座山。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The village lies at the foot of the {{w}}.",
+      "cn": "村子坐落在山脚下。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is covered with snow all year.",
+      "cn": "那座山终年积雪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We drove along a winding {{w}} road.",
+      "cn": "我们沿着蜿蜒的山路开车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "爬山用 climb",
+      "text": "爬山是 climb a mountain。",
+      "wrong": "go up a mountain on foot 也可，但常用 climb",
+      "right": "climb a mountain"
+    },
+    {
+      "tip": "mountain 与 hill",
+      "text": "hill 是小山，mountain 是高山。",
+      "wrong": "a small mountain in the park",
+      "right": "a small hill"
+    },
+    {
+      "tip": "复数是 mountains",
+      "text": "复数加 s。",
+      "wrong": "two mountain",
+      "right": "two mountains"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mountain",
+        "山",
+        "a high mountain"
+      ],
+      [
+        "hill",
+        "小山",
+        "a green hill"
+      ],
+      [
+        "peak",
+        "峰",
+        "the mountain peak"
+      ],
+      [
+        "slope",
+        "山坡",
+        "a steep slope"
+      ],
+      [
+        "valley",
+        "山谷",
+        "a deep valley"
+      ]
+    ],
+    "chant": "山 mountain，小山 hill，峰顶 peak，山谷 valley。"
+  },
+  "fills": [
+    {
+      "sentence": "They climbed the ___ in one day.",
+      "answer": "mountain",
+      "hint": "山"
+    },
+    {
+      "sentence": "The village lies at the foot of the ___.",
+      "answer": "mountain",
+      "hint": "山"
+    },
+    {
+      "sentence": "The ___ is covered with snow all year.",
+      "answer": "mountain",
+      "hint": "山"
+    },
+    {
+      "sentence": "We drove along a winding ___ road.",
+      "answer": "mountain",
+      "hint": "山路"
+    },
+    {
+      "sentence": "I have a ___ of homework tonight.",
+      "answer": "mountain",
+      "hint": "大量"
+    }
+  ],
+  "review": [
+    "复述雪峰与松林的画面",
+    "记 mount 山 + -ain",
+    "爬山 climb a mountain",
+    "mountain 大 hill 小"
+  ],
+  "writeSample": "They climbed the {{w}} in one day."
+}

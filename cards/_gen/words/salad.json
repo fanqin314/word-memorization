@@ -1,0 +1,204 @@
+{
+  "word": "salad",
+  "ipaUK": "ˈsæləd",
+  "ipaUS": "ˈsæləd",
+  "pos": "n.",
+  "gloss": "沙拉 · 凉拌菜",
+  "skin": {
+    "name": "沙拉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sal（盐）+ -ad",
+    "origin": "用盐拌过的一盘生菜",
+    "sense": "画面里那只盛满蔬菜的大碗"
+  },
+  "scene": {
+    "main": "一只透明大碗里堆满生菜叶、番茄块和黄瓜片，木勺斜插在中间，白桌面被绿意照亮",
+    "sub": "用盐拌过的生菜",
+    "template": "salad",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "salad",
+      "p": "/ˈsæləd/",
+      "m": "沙拉"
+    },
+    {
+      "pos": "n.",
+      "w": "salads",
+      "p": "/ˈsælədz/",
+      "m": "沙拉(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "salt",
+      "p": "/sɔːlt/",
+      "m": "盐"
+    },
+    {
+      "pos": "n.",
+      "w": "lettuce",
+      "p": "/ˈletɪs/",
+      "m": "生菜"
+    },
+    {
+      "pos": "n.",
+      "w": "dressing",
+      "p": "/ˈdresɪŋ/",
+      "m": "沙拉酱"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bowl of salad",
+      "meaning": "一碗沙拉"
+    },
+    {
+      "pattern": "fruit salad",
+      "meaning": "水果沙拉"
+    },
+    {
+      "pattern": "salad dressing",
+      "meaning": "沙拉酱"
+    },
+    {
+      "pattern": "green salad",
+      "meaning": "蔬菜沙拉"
+    },
+    {
+      "pattern": "make a salad",
+      "meaning": "做沙拉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a fresh {{w}} for lunch.",
+      "cn": "她午饭做了一份新鲜沙拉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I would like a green {{w}}, please.",
+      "cn": "请给我一份蔬菜沙拉。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} needs a little salt.",
+      "cn": "沙拉需要加点盐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He eats a {{w}} every day to keep fit.",
+      "cn": "他每天吃一份沙拉保持健康。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "salad 可数",
+      "text": "一份沙拉 a salad。",
+      "wrong": "some salad of the bowl",
+      "right": "a salad"
+    },
+    {
+      "tip": "沙拉酱用 dressing",
+      "text": "沙拉酱是 dressing。",
+      "wrong": "salad sauce",
+      "right": "salad dressing"
+    },
+    {
+      "tip": "salad 来自 salt",
+      "text": "词源是 salt 盐。",
+      "wrong": "a sweet salad 指口味",
+      "right": "a salty salad"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "salad",
+        "沙拉",
+        "a green salad"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "fresh vegetables"
+      ],
+      [
+        "lettuce",
+        "生菜",
+        "crisp lettuce"
+      ],
+      [
+        "soup",
+        "汤",
+        "hot soup"
+      ],
+      [
+        "dish",
+        "一道菜",
+        "a cold dish"
+      ]
+    ],
+    "chant": "沙拉 salad，蔬菜 vegetable，生菜 lettuce，汤 soup。"
+  },
+  "fills": [
+    {
+      "sentence": "She made a fresh ___ for lunch.",
+      "answer": "salad",
+      "hint": "沙拉"
+    },
+    {
+      "sentence": "I would like a green ___, please.",
+      "answer": "salad",
+      "hint": "沙拉"
+    },
+    {
+      "sentence": "The ___ needs a little salt.",
+      "answer": "salad",
+      "hint": "沙拉"
+    },
+    {
+      "sentence": "He eats a ___ every day to keep fit.",
+      "answer": "salad",
+      "hint": "沙拉"
+    },
+    {
+      "sentence": "We need some ___ dressing.",
+      "answer": "salad",
+      "hint": "沙拉"
+    }
+  ],
+  "review": [
+    "复述大碗蔬菜沙拉的画面",
+    "记 sal 盐 + -ad",
+    "salad 可数",
+    "沙拉酱 dressing"
+  ],
+  "writeSample": "She made a fresh {{w}} for lunch."
+}

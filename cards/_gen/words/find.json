@@ -1,0 +1,204 @@
+{
+  "word": "find",
+  "ipaUK": "faɪnd",
+  "ipaUS": "faɪnd",
+  "pos": "v.",
+  "gloss": "找到 · 发现",
+  "skin": {
+    "name": "找到",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "findan（找到，古英语）",
+    "origin": "搜寻之后碰上",
+    "sense": "画面里趴在地上往沙发下看的孩子"
+  },
+  "scene": {
+    "main": "男孩趴在客厅地毯上，探头往沙发底下看，一只猫正缩在阴影里，和他对上眼",
+    "sub": "找过之后碰上",
+    "template": "find",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "find",
+      "p": "/faɪnd/",
+      "m": "找到"
+    },
+    {
+      "pos": "v.",
+      "w": "found",
+      "p": "/faʊnd/",
+      "m": "找到(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "finding",
+      "p": "/ˈfaɪndɪŋ/",
+      "m": "发现"
+    },
+    {
+      "pos": "n.",
+      "w": "finder",
+      "p": "/ˈfaɪndə/",
+      "m": "发现者"
+    },
+    {
+      "pos": "v.",
+      "w": "search",
+      "p": "/sɜːtʃ/",
+      "m": "搜索"
+    },
+    {
+      "pos": "n.",
+      "w": "discovery",
+      "p": "/dɪˈskʌvəri/",
+      "m": "发现"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "find out",
+      "meaning": "查明"
+    },
+    {
+      "pattern": "find it hard to",
+      "meaning": "觉得难以"
+    },
+    {
+      "pattern": "find a way",
+      "meaning": "想办法"
+    },
+    {
+      "pattern": "find time",
+      "meaning": "抽时间"
+    },
+    {
+      "pattern": "find fault with",
+      "meaning": "挑毛病"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I cannot {{w}} my keys anywhere.",
+      "cn": "我到处都找不到钥匙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} out the truth.",
+      "cn": "我们必须查明真相。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Did you {{w}} the cat under the sofa?",
+      "cn": "你找到沙发下的猫了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many students {{w}} it hard to wake up early.",
+      "cn": "很多学生觉得早起很难。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 found",
+      "text": "find 的过去式是 found。",
+      "wrong": "finded",
+      "right": "found"
+    },
+    {
+      "tip": "find out 是查明",
+      "text": "查明真相用 find out。",
+      "wrong": "find the truth out 也可",
+      "right": "find out the truth"
+    },
+    {
+      "tip": "find 不接 to be 省略",
+      "text": "find it + 形容词 + to do。",
+      "wrong": "find hard to sleep",
+      "right": "find it hard to sleep"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "find",
+        "找到",
+        "find the key"
+      ],
+      [
+        "look for",
+        "寻找",
+        "look for the key"
+      ],
+      [
+        "discover",
+        "发现",
+        "discover a new star"
+      ],
+      [
+        "search",
+        "搜索",
+        "search the room"
+      ],
+      [
+        "locate",
+        "定位",
+        "locate the site"
+      ]
+    ],
+    "chant": "找到 find，寻找 look for，发现 discover，搜索 search。"
+  },
+  "fills": [
+    {
+      "sentence": "I cannot ___ my keys anywhere.",
+      "answer": "find",
+      "hint": "找到"
+    },
+    {
+      "sentence": "We must ___ out the truth.",
+      "answer": "find",
+      "hint": "查明"
+    },
+    {
+      "sentence": "Did you ___ the cat under the sofa?",
+      "answer": "find",
+      "hint": "找到"
+    },
+    {
+      "sentence": "Many students ___ it hard to wake up early.",
+      "answer": "find",
+      "hint": "觉得"
+    },
+    {
+      "sentence": "She ___ed a coin on the road.",
+      "answer": "find",
+      "hint": "捡到"
+    }
+  ],
+  "review": [
+    "复述趴地往沙发下看的画面",
+    "记古英语 findan",
+    "过去式 found",
+    "find out 查明"
+  ],
+  "writeSample": "I cannot {{w}} my keys anywhere."
+}

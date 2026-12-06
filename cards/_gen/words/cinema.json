@@ -1,0 +1,204 @@
+{
+  "word": "cinema",
+  "ipaUK": "ˈsɪnəmə",
+  "ipaUS": "ˈsɪnəmə",
+  "pos": "n.",
+  "gloss": "电影院 · 电影",
+  "skin": {
+    "name": "电影院",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "kine（运动）+ -ma",
+    "origin": "让画面动起来的地方",
+    "sense": "画面里那片亮着的银幕"
+  },
+  "scene": {
+    "main": "影院里观众坐在成排的红椅上，前方大银幕正放着湖与山的风景，屏幕的光映在人脸上",
+    "sub": "让画面动起来的地方",
+    "template": "cinema",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cinema",
+      "p": "/ˈsɪnəmə/",
+      "m": "电影院"
+    },
+    {
+      "pos": "n.",
+      "w": "cinemas",
+      "p": "/ˈsɪnəməz/",
+      "m": "电影院(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "movie",
+      "p": "/ˈmuːvi/",
+      "m": "电影"
+    },
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "影片"
+    },
+    {
+      "pos": "n.",
+      "w": "theater",
+      "p": "/ˈθɪətə/",
+      "m": "剧院"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "银幕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the cinema",
+      "meaning": "去看电影"
+    },
+    {
+      "pattern": "at the cinema",
+      "meaning": "在电影院"
+    },
+    {
+      "pattern": "a cinema ticket",
+      "meaning": "电影票"
+    },
+    {
+      "pattern": "the local cinema",
+      "meaning": "当地影院"
+    },
+    {
+      "pattern": "cinema hall",
+      "meaning": "放映厅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went to the {{w}} last night.",
+      "cn": "昨晚我们去看了电影。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There are three {{w}}s in this town.",
+      "cn": "这个镇上有三家影院。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is next to the bank.",
+      "cn": "电影院在银行旁边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They met at the {{w}} entrance.",
+      "cn": "他们在影院入口见面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to the cinema 有冠词",
+      "text": "去看电影用 the cinema。",
+      "wrong": "go to cinema",
+      "right": "go to the cinema"
+    },
+    {
+      "tip": "美式用 movie theater",
+      "text": "美国多说 movie theater。",
+      "wrong": "go to cinema 美式少用",
+      "right": "go to the movies"
+    },
+    {
+      "tip": "cinema 指场所",
+      "text": "影片本身是 film 或 movie。",
+      "wrong": "watch a cinema",
+      "right": "watch a film"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cinema",
+        "电影院",
+        "go to the cinema"
+      ],
+      [
+        "movie",
+        "电影",
+        "watch a movie"
+      ],
+      [
+        "film",
+        "影片",
+        "a new film"
+      ],
+      [
+        "theater",
+        "剧院",
+        "a grand theater"
+      ],
+      [
+        "screen",
+        "银幕",
+        "a big screen"
+      ]
+    ],
+    "chant": "电影院 cinema，电影 movie，影片 film，剧院 theater。"
+  },
+  "fills": [
+    {
+      "sentence": "We went to the ___ last night.",
+      "answer": "cinema",
+      "hint": "电影院"
+    },
+    {
+      "sentence": "There are three ___s in this town.",
+      "answer": "cinema",
+      "hint": "影院"
+    },
+    {
+      "sentence": "The ___ is next to the bank.",
+      "answer": "cinema",
+      "hint": "电影院"
+    },
+    {
+      "sentence": "They met at the ___ entrance.",
+      "answer": "cinema",
+      "hint": "影院"
+    },
+    {
+      "sentence": "Let us go to the ___.",
+      "answer": "cinema",
+      "hint": "电影院"
+    }
+  ],
+  "review": [
+    "复述影院银幕的画面",
+    "记 kine 运动 + -ma",
+    "go to the cinema 有冠词",
+    "美式 movie theater"
+  ],
+  "writeSample": "We went to the {{w}} last night."
+}

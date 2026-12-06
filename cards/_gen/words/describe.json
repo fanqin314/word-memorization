@@ -1,0 +1,204 @@
+{
+  "word": "describe",
+  "ipaUK": "dɪˈskraɪb",
+  "ipaUS": "dɪˈskraɪb",
+  "pos": "v.",
+  "gloss": "描述 · 形容",
+  "skin": {
+    "name": "描述",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "de-（向下）+ scrib（写）",
+    "origin": "一笔一笔写下来",
+    "sense": "画面里在柜台前比划着说的孩子"
+  },
+  "scene": {
+    "main": "小男孩站在柜台前，双手比划着向穿西装的男人讲述，墙上挂着一只蓝色书包",
+    "sub": "把看到的一笔笔写下来",
+    "template": "describe",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "describe",
+      "p": "/dɪˈskraɪb/",
+      "m": "描述"
+    },
+    {
+      "pos": "n.",
+      "w": "description",
+      "p": "/dɪˈskrɪpʃn/",
+      "m": "描述"
+    },
+    {
+      "pos": "adj.",
+      "w": "descriptive",
+      "p": "/dɪˈskrɪptɪv/",
+      "m": "描述性的"
+    },
+    {
+      "pos": "v.",
+      "w": "described",
+      "p": "/dɪˈskraɪbd/",
+      "m": "描述(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "prescribe",
+      "p": "/prɪˈskraɪb/",
+      "m": "开处方"
+    },
+    {
+      "pos": "n.",
+      "w": "script",
+      "p": "/skrɪpt/",
+      "m": "脚本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "describe as",
+      "meaning": "把…描述为"
+    },
+    {
+      "pattern": "describe in detail",
+      "meaning": "详细描述"
+    },
+    {
+      "pattern": "describe to sb",
+      "meaning": "向某人描述"
+    },
+    {
+      "pattern": "a brief description",
+      "meaning": "简要描述"
+    },
+    {
+      "pattern": "beyond description",
+      "meaning": "难以形容"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} the man you saw?",
+      "cn": "你能描述一下你看到的那个人吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} your hometown in English.",
+      "cn": "请用英语描述你的家乡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d the trip as wonderful.",
+      "cn": "他把这次旅行描述得很精彩。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The beauty there is beyond {{w}}ption.",
+      "cn": "那里的美难以形容。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 description",
+      "text": "名词形式是 description。",
+      "wrong": "a good describe",
+      "right": "a good description"
+    },
+    {
+      "tip": "describe 后不加 about",
+      "text": "描述某物直接跟宾语。",
+      "wrong": "describe about the city",
+      "right": "describe the city"
+    },
+    {
+      "tip": "describe as 表身份",
+      "text": "把…说成…用 describe as。",
+      "wrong": "describe like a hero",
+      "right": "describe him as a hero"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "describe",
+        "描述",
+        "describe the scene"
+      ],
+      [
+        "explain",
+        "解释",
+        "explain the rule"
+      ],
+      [
+        "express",
+        "表达",
+        "express feelings"
+      ],
+      [
+        "state",
+        "陈述",
+        "state the facts"
+      ],
+      [
+        "tell",
+        "告诉",
+        "tell a story"
+      ]
+    ],
+    "chant": "描述 describe，解释 explain，表达 express，陈述 state。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ the man you saw?",
+      "answer": "describe",
+      "hint": "描述"
+    },
+    {
+      "sentence": "Please ___ your hometown in English.",
+      "answer": "describe",
+      "hint": "描述"
+    },
+    {
+      "sentence": "He ___d the trip as wonderful.",
+      "answer": "describe",
+      "hint": "描述"
+    },
+    {
+      "sentence": "The beauty there is beyond ___ption.",
+      "answer": "describe",
+      "hint": "形容"
+    },
+    {
+      "sentence": "Give me a brief ___ption of it.",
+      "answer": "describe",
+      "hint": "描述"
+    }
+  ],
+  "review": [
+    "复述柜台前比划讲述的画面",
+    "记 de- 向下 + scrib 写",
+    "名词 description",
+    "describe 后不加 about"
+  ],
+  "writeSample": "Can you {{w}} the man you saw?"
+}

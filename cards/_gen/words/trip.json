@@ -1,0 +1,204 @@
+{
+  "word": "trip",
+  "ipaUK": "trɪp",
+  "ipaUS": "trɪp",
+  "pos": "n. · v.",
+  "gloss": "旅行 · 绊倒",
+  "skin": {
+    "name": "旅行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "trippen（轻快走，中古英语）",
+    "origin": "出门走一趟再回来",
+    "sense": "画面里海边搭起的那顶伞"
+  },
+  "scene": {
+    "main": "一家人在海边度周末，孩子在水边跑，远处遮阳伞下有大人歇着，行李箱搁在沙滩边",
+    "sub": "出门走一趟再回来",
+    "template": "trip",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "旅行"
+    },
+    {
+      "pos": "n.",
+      "w": "trips",
+      "p": "/trɪps/",
+      "m": "旅行(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "journey",
+      "p": "/ˈdʒɜːni/",
+      "m": "旅程"
+    },
+    {
+      "pos": "n.",
+      "w": "tour",
+      "p": "/tʊə/",
+      "m": "游览"
+    },
+    {
+      "pos": "v.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "绊倒"
+    },
+    {
+      "pos": "n.",
+      "w": "travel",
+      "p": "/ˈtrævl/",
+      "m": "旅行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a business trip",
+      "meaning": "出差"
+    },
+    {
+      "pattern": "go on a trip",
+      "meaning": "去旅行"
+    },
+    {
+      "pattern": "a day trip",
+      "meaning": "一日游"
+    },
+    {
+      "pattern": "trip over",
+      "meaning": "被…绊倒"
+    },
+    {
+      "pattern": "a school trip",
+      "meaning": "学校郊游"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We took a {{w}} to the seaside.",
+      "cn": "我们去海边旅行了一趟。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is on a business {{w}} this week.",
+      "cn": "他这周出差。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How was your {{w}}?",
+      "cn": "你的旅行怎么样？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ped over a stone and fell.",
+      "cn": "她被一块石头绊倒摔了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "trip 是可数名词",
+      "text": "一趟旅行是 a trip。",
+      "wrong": "a travel to the sea",
+      "right": "a trip to the sea"
+    },
+    {
+      "tip": "trip over 是绊倒",
+      "text": "被绊倒用 trip over。",
+      "wrong": "trip on a stone 也可",
+      "right": "trip over a stone"
+    },
+    {
+      "tip": "trip 与 journey",
+      "text": "trip 强调往返，journey 强调路程。",
+      "wrong": "a long trip of three days",
+      "right": "a three-day journey"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "trip",
+        "旅行",
+        "a day trip"
+      ],
+      [
+        "journey",
+        "旅程",
+        "a long journey"
+      ],
+      [
+        "tour",
+        "游览",
+        "a city tour"
+      ],
+      [
+        "travel",
+        "旅行(泛指)",
+        "travel abroad"
+      ],
+      [
+        "voyage",
+        "航行",
+        "a sea voyage"
+      ]
+    ],
+    "chant": "旅行 trip，旅程 journey，游览 tour，泛指 travel。"
+  },
+  "fills": [
+    {
+      "sentence": "We took a ___ to the seaside.",
+      "answer": "trip",
+      "hint": "旅行"
+    },
+    {
+      "sentence": "He is on a business ___ this week.",
+      "answer": "trip",
+      "hint": "出差"
+    },
+    {
+      "sentence": "How was your ___?",
+      "answer": "trip",
+      "hint": "旅行"
+    },
+    {
+      "sentence": "She ___ped over a stone and fell.",
+      "answer": "trip",
+      "hint": "绊倒"
+    },
+    {
+      "sentence": "We went on a school ___ last week.",
+      "answer": "trip",
+      "hint": "郊游"
+    }
+  ],
+  "review": [
+    "复述海边度假的画面",
+    "记中古英语 trippen",
+    "一趟旅行 a trip",
+    "trip over 绊倒"
+  ],
+  "writeSample": "We took a {{w}} to the seaside."
+}

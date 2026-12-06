@@ -1,0 +1,204 @@
+{
+  "word": "match",
+  "ipaUK": "mætʃ",
+  "ipaUS": "mætʃ",
+  "pos": "n. · v.",
+  "gloss": "比赛 · 匹配",
+  "skin": {
+    "name": "比赛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "macca（配对，古英语）",
+    "origin": "两方摆开来比一场",
+    "sense": "画面里绿色场地上挥拍的那一对"
+  },
+  "scene": {
+    "main": "绿茵网球场上，一男一女各持球拍对打，球正悬在半空，蓝天和远树围住场地",
+    "sub": "两方摆开来比一场",
+    "template": "match",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "比赛"
+    },
+    {
+      "pos": "v.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "匹配"
+    },
+    {
+      "pos": "n.",
+      "w": "matches",
+      "p": "/ˈmætʃɪz/",
+      "m": "比赛(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "选手"
+    },
+    {
+      "pos": "n.",
+      "w": "contest",
+      "p": "/ˈkɒntest/",
+      "m": "竞赛"
+    },
+    {
+      "pos": "n.",
+      "w": "tournament",
+      "p": "/ˈtʊənəmənt/",
+      "m": "锦标赛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a football match",
+      "meaning": "一场足球赛"
+    },
+    {
+      "pattern": "match point",
+      "meaning": "赛点"
+    },
+    {
+      "pattern": "win a match",
+      "meaning": "赢比赛"
+    },
+    {
+      "pattern": "match with",
+      "meaning": "与…相配"
+    },
+    {
+      "pattern": "no match for",
+      "meaning": "不是…的对手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We watched a tennis {{w}} yesterday.",
+      "cn": "我们昨天看了一场网球赛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His shoes {{w}} his shirt well.",
+      "cn": "他的鞋和衬衫很搭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts at three.",
+      "cn": "比赛三点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They are no {{w}} for the home team.",
+      "cn": "他们不是主队的对手。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 matches",
+      "text": "复数加 es。",
+      "wrong": "matchs",
+      "right": "matches"
+    },
+    {
+      "tip": "比赛与球赛",
+      "text": "game 也可指比赛，match 更英式。",
+      "wrong": "a tennis game 美式常用",
+      "right": "a tennis match"
+    },
+    {
+      "tip": "match 也指相配",
+      "text": "作动词指搭配。",
+      "wrong": "match with the shoes 可",
+      "right": "match the shoes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "match",
+        "比赛",
+        "a tennis match"
+      ],
+      [
+        "game",
+        "比赛",
+        "a football game"
+      ],
+      [
+        "contest",
+        "竞赛",
+        "a singing contest"
+      ],
+      [
+        "tournament",
+        "锦标赛",
+        "a chess tournament"
+      ],
+      [
+        "race",
+        "赛跑",
+        "a running race"
+      ]
+    ],
+    "chant": "比赛 match，比赛 game，竞赛 contest，锦标赛 tournament。"
+  },
+  "fills": [
+    {
+      "sentence": "We watched a tennis ___ yesterday.",
+      "answer": "match",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "His shoes ___ his shirt well.",
+      "answer": "match",
+      "hint": "搭配"
+    },
+    {
+      "sentence": "The ___ starts at three.",
+      "answer": "match",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "They are no ___ for the home team.",
+      "answer": "match",
+      "hint": "对手"
+    },
+    {
+      "sentence": "He won the ___ in straight sets.",
+      "answer": "match",
+      "hint": "比赛"
+    }
+  ],
+  "review": [
+    "复述网球场对打的画面",
+    "记古英语 macca 配对",
+    "复数 matches",
+    "no match for 不是对手"
+  ],
+  "writeSample": "We watched a tennis {{w}} yesterday."
+}

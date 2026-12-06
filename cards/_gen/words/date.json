@@ -1,0 +1,204 @@
+{
+  "word": "date",
+  "ipaUK": "deɪt",
+  "ipaUS": "deɪt",
+  "pos": "n. · v.",
+  "gloss": "日期 · 约会",
+  "skin": {
+    "name": "日期",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "data（给出，拉丁语）",
+    "origin": "信上写明的那一天",
+    "sense": "画面里草地上碰杯的两个人"
+  },
+  "scene": {
+    "main": "一对男女坐在草地野餐布上碰杯，湖面和远山在身后铺开，女人穿黄色上衣",
+    "sub": "信上写明的那一天",
+    "template": "date",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "date",
+      "p": "/deɪt/",
+      "m": "日期"
+    },
+    {
+      "pos": "v.",
+      "w": "date",
+      "p": "/deɪt/",
+      "m": "约会"
+    },
+    {
+      "pos": "adj.",
+      "w": "dated",
+      "p": "/ˈdeɪtɪd/",
+      "m": "过时的"
+    },
+    {
+      "pos": "n.",
+      "w": "deadline",
+      "p": "/ˈdedlaɪn/",
+      "m": "截止日期"
+    },
+    {
+      "pos": "n.",
+      "w": "calendar",
+      "p": "/ˈkælɪndə/",
+      "m": "日历"
+    },
+    {
+      "pos": "adj.",
+      "w": "up-to-date",
+      "p": "/ˌʌp tə ˈdeɪt/",
+      "m": "最新的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "date of birth",
+      "meaning": "出生日期"
+    },
+    {
+      "pattern": "out of date",
+      "meaning": "过时的"
+    },
+    {
+      "pattern": "up to date",
+      "meaning": "最新的"
+    },
+    {
+      "pattern": "go on a date",
+      "meaning": "去约会"
+    },
+    {
+      "pattern": "set a date",
+      "meaning": "定日期"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What is the {{w}} today?",
+      "cn": "今天是几号？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please write down the {{w}} of the meeting.",
+      "cn": "请写下会议日期。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The information is out of {{w}}.",
+      "cn": "这信息过时了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They went on a {{w}} last Friday.",
+      "cn": "上周五他们去约会了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "date 与 day",
+      "text": "date 指具体年月日，day 指星期几。",
+      "wrong": "What day is the date",
+      "right": "What is the date"
+    },
+    {
+      "tip": "out of date 过时",
+      "text": "过时是 out of date。",
+      "wrong": "out of the date",
+      "right": "out of date"
+    },
+    {
+      "tip": "date 也作动词",
+      "text": "作动词指约会或注明日期。",
+      "wrong": "date with her 少用",
+      "right": "date her"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "date",
+        "日期",
+        "the date of birth"
+      ],
+      [
+        "day",
+        "一天",
+        "a sunny day"
+      ],
+      [
+        "deadline",
+        "截止日",
+        "meet the deadline"
+      ],
+      [
+        "appointment",
+        "预约",
+        "make an appointment"
+      ],
+      [
+        "calendar",
+        "日历",
+        "a wall calendar"
+      ]
+    ],
+    "chant": "日期 date，一天 day，截止日 deadline，预约 appointment。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ today?",
+      "answer": "date",
+      "hint": "日期"
+    },
+    {
+      "sentence": "Please write down the ___ of the meeting.",
+      "answer": "date",
+      "hint": "日期"
+    },
+    {
+      "sentence": "The information is out of ___.",
+      "answer": "date",
+      "hint": "过时"
+    },
+    {
+      "sentence": "They went on a ___ last Friday.",
+      "answer": "date",
+      "hint": "约会"
+    },
+    {
+      "sentence": "We must set a ___ for the trip.",
+      "answer": "date",
+      "hint": "日期"
+    }
+  ],
+  "review": [
+    "复述草地碰杯的画面",
+    "记拉丁语 data 给出",
+    "date 与 day 不同",
+    "out of date 过时"
+  ],
+  "writeSample": "What is the {{w}} today?"
+}

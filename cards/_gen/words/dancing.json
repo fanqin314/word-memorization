@@ -1,0 +1,204 @@
+{
+  "word": "dancing",
+  "ipaUK": "ˈdɑːnsɪŋ",
+  "ipaUS": "ˈdænsɪŋ",
+  "pos": "n. · v.",
+  "gloss": "跳舞 · 舞蹈",
+  "skin": {
+    "name": "跳舞",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "danc-（舞）+ -ing",
+    "origin": "跟着节拍摆动的身体",
+    "sense": "画面里红裙扬起的那支舞"
+  },
+  "scene": {
+    "main": "一对男女在暖光房间里跳着舞，女人的红裙随转身扬起，男人穿着绿衣扶着她的手",
+    "sub": "和着节拍摆动身体的举动",
+    "template": "dancing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dancing",
+      "p": "/ˈdɑːnsɪŋ/",
+      "m": "跳舞"
+    },
+    {
+      "pos": "v.",
+      "w": "dance",
+      "p": "/dɑːns/",
+      "m": "跳舞"
+    },
+    {
+      "pos": "n.",
+      "w": "dance",
+      "p": "/dɑːns/",
+      "m": "舞蹈"
+    },
+    {
+      "pos": "n.",
+      "w": "dancer",
+      "p": "/ˈdɑːnsə/",
+      "m": "舞者"
+    },
+    {
+      "pos": "n.",
+      "w": "ballet",
+      "p": "/ˈbæleɪ/",
+      "m": "芭蕾"
+    },
+    {
+      "pos": "n.",
+      "w": "ballroom",
+      "p": "/ˈbɔːlruːm/",
+      "m": "舞厅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go dancing",
+      "meaning": "去跳舞"
+    },
+    {
+      "pattern": "dancing shoes",
+      "meaning": "舞鞋"
+    },
+    {
+      "pattern": "a dancing class",
+      "meaning": "舞蹈课"
+    },
+    {
+      "pattern": "folk dancing",
+      "meaning": "民间舞"
+    },
+    {
+      "pattern": "dance to the music",
+      "meaning": "随音乐起舞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She loves {{w}} very much.",
+      "cn": "她非常喜欢跳舞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They went {{w}} last Saturday night.",
+      "cn": "上周六晚上他们去跳舞了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is a good {{w}} partner.",
+      "cn": "他是个很好的舞伴。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} went on until midnight.",
+      "cn": "舞会一直持续到午夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dancing 是动名词",
+      "text": "go dancing 后接动名词。",
+      "wrong": "go to dance 也可",
+      "right": "go dancing"
+    },
+    {
+      "tip": "dance 可作名词",
+      "text": "一场舞会是 a dance。",
+      "wrong": "a dancing party 不如 a dance",
+      "right": "a dance"
+    },
+    {
+      "tip": "dancer 是人",
+      "text": "dancer 指舞者。",
+      "wrong": "a good dancing 指人",
+      "right": "a good dancer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dancing",
+        "跳舞",
+        "go dancing"
+      ],
+      [
+        "dance",
+        "舞蹈",
+        "a folk dance"
+      ],
+      [
+        "dancer",
+        "舞者",
+        "a ballet dancer"
+      ],
+      [
+        "ballet",
+        "芭蕾",
+        "learn ballet"
+      ],
+      [
+        "singing",
+        "唱歌",
+        "go singing"
+      ]
+    ],
+    "chant": "跳舞 dancing，舞蹈 dance，舞者 dancer，芭蕾 ballet。"
+  },
+  "fills": [
+    {
+      "sentence": "She loves ___ very much.",
+      "answer": "dancing",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "They went ___ last Saturday night.",
+      "answer": "dancing",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "He is a good ___ partner.",
+      "answer": "dancing",
+      "hint": "跳舞"
+    },
+    {
+      "sentence": "The ___ went on until midnight.",
+      "answer": "dancing",
+      "hint": "舞会"
+    },
+    {
+      "sentence": "She is a fine ___r.",
+      "answer": "dance",
+      "hint": "舞者"
+    }
+  ],
+  "review": [
+    "复述红裙扬起的舞步",
+    "记 danc- + -ing",
+    "go dancing",
+    "dancer 指人"
+  ],
+  "writeSample": "She loves {{w}} very much."
+}

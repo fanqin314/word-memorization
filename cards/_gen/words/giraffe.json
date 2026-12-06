@@ -1,0 +1,204 @@
+{
+  "word": "giraffe",
+  "ipaUK": "dʒəˈrɑːf",
+  "ipaUS": "dʒəˈræf",
+  "pos": "n.",
+  "gloss": "长颈鹿",
+  "skin": {
+    "name": "长颈鹿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "zarafa（长颈兽，阿拉伯语）",
+    "origin": "脖子长得离谱的那种兽",
+    "sense": "画面里草原上那一根长脖子"
+  },
+  "scene": {
+    "main": "一只长颈鹿站在金绿色草原上，长长的脖子伸向树冠，远处有灌木和几头小兽",
+    "sub": "脖子长得离谱的兽",
+    "template": "giraffe",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "giraffe",
+      "p": "/dʒəˈrɑːf/",
+      "m": "长颈鹿"
+    },
+    {
+      "pos": "n.",
+      "w": "giraffes",
+      "p": "/dʒəˈrɑːfs/",
+      "m": "长颈鹿(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "neck",
+      "p": "/nek/",
+      "m": "脖子"
+    },
+    {
+      "pos": "n.",
+      "w": "zebra",
+      "p": "/ˈzebrə/",
+      "m": "斑马"
+    },
+    {
+      "pos": "n.",
+      "w": "elephant",
+      "p": "/ˈelɪfənt/",
+      "m": "大象"
+    },
+    {
+      "pos": "adj.",
+      "w": "tall",
+      "p": "/tɔːl/",
+      "m": "高的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tall giraffe",
+      "meaning": "一只高大的长颈鹿"
+    },
+    {
+      "pattern": "a herd of giraffes",
+      "meaning": "一群长颈鹿"
+    },
+    {
+      "pattern": "giraffe neck",
+      "meaning": "长颈鹿的脖子"
+    },
+    {
+      "pattern": "see a giraffe",
+      "meaning": "看长颈鹿"
+    },
+    {
+      "pattern": "giraffe pattern",
+      "meaning": "长颈鹿花纹"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has a very long neck.",
+      "cn": "长颈鹿有很长的脖子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We saw a {{w}} at the zoo.",
+      "cn": "我们在动物园看到一只长颈鹿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}s eat leaves from tall trees.",
+      "cn": "长颈鹿吃高树上的叶子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}s stood on the grassland.",
+      "cn": "两只长颈鹿站在草原上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 giraffes",
+      "text": "复数加 s。",
+      "wrong": "giraves",
+      "right": "giraffes"
+    },
+    {
+      "tip": "拼写两个 f",
+      "text": "giraffe 有两个 f。",
+      "wrong": "girafe",
+      "right": "giraffe"
+    },
+    {
+      "tip": "长颈鹿吃叶",
+      "text": "习性是从高处取食。",
+      "wrong": "giraffes eat meat",
+      "right": "giraffes eat leaves"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "giraffe",
+        "长颈鹿",
+        "a tall giraffe"
+      ],
+      [
+        "zebra",
+        "斑马",
+        "a striped zebra"
+      ],
+      [
+        "elephant",
+        "大象",
+        "a big elephant"
+      ],
+      [
+        "lion",
+        "狮子",
+        "a male lion"
+      ],
+      [
+        "camel",
+        "骆驼",
+        "a desert camel"
+      ]
+    ],
+    "chant": "长颈鹿 giraffe，斑马 zebra，大象 elephant，骆驼 camel。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ has a very long neck.",
+      "answer": "giraffe",
+      "hint": "长颈鹿"
+    },
+    {
+      "sentence": "We saw a ___ at the zoo.",
+      "answer": "giraffe",
+      "hint": "长颈鹿"
+    },
+    {
+      "sentence": "___s eat leaves from tall trees.",
+      "answer": "Giraffe",
+      "hint": "长颈鹿"
+    },
+    {
+      "sentence": "Two ___s stood on the grassland.",
+      "answer": "giraffe",
+      "hint": "长颈鹿"
+    },
+    {
+      "sentence": "This bag has a ___ pattern.",
+      "answer": "giraffe",
+      "hint": "长颈鹿"
+    }
+  ],
+  "review": [
+    "复述草原上长脖子兽的画面",
+    "记阿拉伯语 zarafa",
+    "拼写两个 f",
+    "复数是 giraffes"
+  ],
+  "writeSample": "The {{w}} has a very long neck."
+}

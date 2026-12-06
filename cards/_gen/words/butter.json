@@ -1,0 +1,204 @@
+{
+  "word": "butter",
+  "ipaUK": "ˈbʌtə",
+  "ipaUS": "ˈbʌtər",
+  "pos": "n.",
+  "gloss": "黄油",
+  "skin": {
+    "name": "黄油",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "boutyron（牛 + 奶酪，希腊语）",
+    "origin": "从牛奶里搅出的黄色脂块",
+    "sense": "画面里抹在面包上的那层"
+  },
+  "scene": {
+    "main": "一块方正的黄油盛在盘子里，旁边一片烤面包上已抹开一层金黄的黄油，垫着蓝白格布",
+    "sub": "从牛奶中提炼出的黄色脂块",
+    "template": "butter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "butter",
+      "p": "/ˈbʌtə/",
+      "m": "黄油"
+    },
+    {
+      "pos": "n.",
+      "w": "butterfly",
+      "p": "/ˈbʌtəflaɪ/",
+      "m": "蝴蝶"
+    },
+    {
+      "pos": "adj.",
+      "w": "buttery",
+      "p": "/ˈbʌtəri/",
+      "m": "黄油般的"
+    },
+    {
+      "pos": "n.",
+      "w": "cheese",
+      "p": "/tʃiːz/",
+      "m": "奶酪"
+    },
+    {
+      "pos": "n.",
+      "w": "cream",
+      "p": "/kriːm/",
+      "m": "奶油"
+    },
+    {
+      "pos": "v.",
+      "w": "spread",
+      "p": "/spred/",
+      "m": "涂抹"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bread and butter",
+      "meaning": "面包黄油；生计"
+    },
+    {
+      "pattern": "melted butter",
+      "meaning": "融化的黄油"
+    },
+    {
+      "pattern": "a piece of butter",
+      "meaning": "一块黄油"
+    },
+    {
+      "pattern": "peanut butter",
+      "meaning": "花生酱"
+    },
+    {
+      "pattern": "butter up",
+      "meaning": "讨好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spread {{w}} on his bread.",
+      "cn": "他在面包上抹了黄油。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Melt some {{w}} in the pan first.",
+      "cn": "先往锅里化些黄油。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}} on it?",
+      "cn": "上面要加点黄油吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Teaching is her bread and {{w}}.",
+      "cn": "教书是她的生计。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "butter 不可数",
+      "text": "黄油不可数，用 a piece of。",
+      "wrong": "a butter",
+      "right": "a piece of butter"
+    },
+    {
+      "tip": "butterfly 是蝴蝶",
+      "text": "蝴蝶是 butterfly，一个词。",
+      "wrong": "butter fly",
+      "right": "butterfly"
+    },
+    {
+      "tip": "作动词是涂黄油",
+      "text": "butter the bread 指抹黄油。",
+      "wrong": "put butter the bread",
+      "right": "butter the bread"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "butter",
+        "黄油",
+        "melted butter"
+      ],
+      [
+        "cheese",
+        "奶酪",
+        "a slice of cheese"
+      ],
+      [
+        "cream",
+        "奶油",
+        "whipped cream"
+      ],
+      [
+        "jam",
+        "果酱",
+        "strawberry jam"
+      ],
+      [
+        "oil",
+        "油",
+        "olive oil"
+      ]
+    ],
+    "chant": "黄油 butter，奶酪 cheese，奶油 cream，果酱 jam。"
+  },
+  "fills": [
+    {
+      "sentence": "He spread ___ on his bread.",
+      "answer": "butter",
+      "hint": "黄油"
+    },
+    {
+      "sentence": "Melt some ___ in the pan first.",
+      "answer": "butter",
+      "hint": "黄油"
+    },
+    {
+      "sentence": "Would you like some ___ on it?",
+      "answer": "butter",
+      "hint": "黄油"
+    },
+    {
+      "sentence": "Teaching is her bread and ___.",
+      "answer": "butter",
+      "hint": "生计"
+    },
+    {
+      "sentence": "A ___fly landed on the flower.",
+      "answer": "butter",
+      "hint": "蝴蝶"
+    }
+  ],
+  "review": [
+    "复述面包抹黄油的画面",
+    "记希腊语牛+奶酪",
+    "butter 不可数",
+    "bread and butter 生计"
+  ],
+  "writeSample": "He spread {{w}} on his bread."
+}

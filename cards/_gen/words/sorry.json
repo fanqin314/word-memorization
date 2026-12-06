@@ -1,0 +1,204 @@
+{
+  "word": "sorry",
+  "ipaUK": "ˈsɒri",
+  "ipaUS": "ˈsɑːri",
+  "pos": "adj.",
+  "gloss": "抱歉的 · 遗憾的",
+  "skin": {
+    "name": "抱歉的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "sar（悲伤，古英语）",
+    "origin": "心里为做过的事难过",
+    "sense": "画面里桌前低头道歉的那个孩子"
+  },
+  "scene": {
+    "main": "两个孩子坐在木桌旁，女孩垂着头，手指绞在一起，向对面的男孩道歉，桌上一盆绿植",
+    "sub": "心里为某件事难过",
+    "template": "sorry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sorry",
+      "p": "/ˈsɒri/",
+      "m": "抱歉的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sorrow",
+      "p": "/ˈsɒrəʊ/",
+      "m": "悲伤的"
+    },
+    {
+      "pos": "n.",
+      "w": "sorrow",
+      "p": "/ˈsɒrəʊ/",
+      "m": "悲伤"
+    },
+    {
+      "pos": "v.",
+      "w": "apologize",
+      "p": "/əˈpɒlədʒaɪz/",
+      "m": "道歉"
+    },
+    {
+      "pos": "n.",
+      "w": "apology",
+      "p": "/əˈpɒlədʒi/",
+      "m": "歉意"
+    },
+    {
+      "pos": "adj.",
+      "w": "regretful",
+      "p": "/rɪˈɡretfl/",
+      "m": "遗憾的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be sorry for",
+      "meaning": "为…抱歉"
+    },
+    {
+      "pattern": "say sorry to",
+      "meaning": "向…道歉"
+    },
+    {
+      "pattern": "I am sorry to hear that",
+      "meaning": "听到这我很难过"
+    },
+    {
+      "pattern": "feel sorry",
+      "meaning": "感到抱歉"
+    },
+    {
+      "pattern": "sorry for oneself",
+      "meaning": "自怜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} for being late again.",
+      "cn": "我很抱歉又迟到了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She said {{w}} to her teacher.",
+      "cn": "她向老师道了歉。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I am {{w}} to hear that.",
+      "cn": "听到这事我很难过。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He felt {{w}} for what he had done.",
+      "cn": "他为自己做的事感到抱歉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sorry 是形容词",
+      "text": "道歉动作是 say sorry 或 apologize。",
+      "wrong": "I sorry you",
+      "right": "I am sorry"
+    },
+    {
+      "tip": "sorry for 与 sorry to",
+      "text": "for 接事，to 接人或接动词。",
+      "wrong": "sorry of being late",
+      "right": "sorry for being late"
+    },
+    {
+      "tip": "apologize 后不接 for 人",
+      "text": "apologize to sb for sth。",
+      "wrong": "apologize her",
+      "right": "apologize to her"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sorry",
+        "抱歉的",
+        "feel sorry"
+      ],
+      [
+        "apology",
+        "歉意",
+        "a sincere apology"
+      ],
+      [
+        "regret",
+        "遗憾",
+        "deep regret"
+      ],
+      [
+        "pardon",
+        "原谅",
+        "beg your pardon"
+      ],
+      [
+        "excuse",
+        "借口",
+        "make an excuse"
+      ]
+    ],
+    "chant": "抱歉 sorry，歉意 apology，遗憾 regret，原谅 pardon。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ for being late again.",
+      "answer": "sorry",
+      "hint": "抱歉"
+    },
+    {
+      "sentence": "She said ___ to her teacher.",
+      "answer": "sorry",
+      "hint": "道歉"
+    },
+    {
+      "sentence": "I am ___ to hear that.",
+      "answer": "sorry",
+      "hint": "难过"
+    },
+    {
+      "sentence": "He felt ___ for what he had done.",
+      "answer": "sorry",
+      "hint": "抱歉"
+    },
+    {
+      "sentence": "He made a sincere ___logy.",
+      "answer": "apo",
+      "hint": "歉意"
+    }
+  ],
+  "review": [
+    "复述桌前低头道歉的画面",
+    "记古英语 sar 悲伤",
+    "I am sorry for doing",
+    "say sorry to sb"
+  ],
+  "writeSample": "I am {{w}} for being late again."
+}

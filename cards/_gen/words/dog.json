@@ -1,0 +1,204 @@
+{
+  "word": "dog",
+  "ipaUK": "dɒɡ",
+  "ipaUS": "dɔːɡ",
+  "pos": "n.",
+  "gloss": "狗",
+  "skin": {
+    "name": "狗",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "docga（一种猎犬，古英语）",
+    "origin": "跟着人走的那种家畜",
+    "sense": "画面里草地上被牵着的那只"
+  },
+  "scene": {
+    "main": "女孩牵着一条棕白相间的狗走在草地上，狗绳松松地垂着，远处是湖水和绿树",
+    "sub": "跟人一起生活的犬科动物",
+    "template": "dog",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dog",
+      "p": "/dɒɡ/",
+      "m": "狗"
+    },
+    {
+      "pos": "n.",
+      "w": "dogs",
+      "p": "/dɒɡz/",
+      "m": "狗(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "puppy",
+      "p": "/ˈpʌpi/",
+      "m": "小狗"
+    },
+    {
+      "pos": "n.",
+      "w": "doghouse",
+      "p": "/ˈdɒɡhaʊs/",
+      "m": "狗屋"
+    },
+    {
+      "pos": "n.",
+      "w": "hound",
+      "p": "/haʊnd/",
+      "m": "猎犬"
+    },
+    {
+      "pos": "adj.",
+      "w": "doggy",
+      "p": "/ˈdɒɡi/",
+      "m": "狗的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "walk the dog",
+      "meaning": "遛狗"
+    },
+    {
+      "pattern": "a guide dog",
+      "meaning": "导盲犬"
+    },
+    {
+      "pattern": "a stray dog",
+      "meaning": "流浪狗"
+    },
+    {
+      "pattern": "dog food",
+      "meaning": "狗粮"
+    },
+    {
+      "pattern": "work like a dog",
+      "meaning": "拼命干活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} is very friendly.",
+      "cn": "他的狗很友善。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I walk the {{w}} every evening.",
+      "cn": "我每天傍晚遛狗。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} barked at the stranger.",
+      "cn": "狗对着陌生人叫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A guide {{w}} helps blind people.",
+      "cn": "导盲犬帮助盲人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 dogs",
+      "text": "复数直接加 s。",
+      "wrong": "two dog",
+      "right": "two dogs"
+    },
+    {
+      "tip": "puppy 是小狗",
+      "text": "小狗是 puppy。",
+      "wrong": "a little dog of two months",
+      "right": "a puppy"
+    },
+    {
+      "tip": "a dog 不等于 the dog",
+      "text": "泛指用 a dog。",
+      "wrong": "dog is man friend",
+      "right": "a dog is man best friend"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dog",
+        "狗",
+        "walk the dog"
+      ],
+      [
+        "puppy",
+        "小狗",
+        "a cute puppy"
+      ],
+      [
+        "cat",
+        "猫",
+        "a black cat"
+      ],
+      [
+        "hound",
+        "猎犬",
+        "a hunting hound"
+      ],
+      [
+        "wolf",
+        "狼",
+        "a grey wolf"
+      ]
+    ],
+    "chant": "狗 dog，小狗 puppy，猫 cat，猎犬 hound。"
+  },
+  "fills": [
+    {
+      "sentence": "His ___ is very friendly.",
+      "answer": "dog",
+      "hint": "狗"
+    },
+    {
+      "sentence": "I walk the ___ every evening.",
+      "answer": "dog",
+      "hint": "遛狗"
+    },
+    {
+      "sentence": "The ___ barked at the stranger.",
+      "answer": "dog",
+      "hint": "狗"
+    },
+    {
+      "sentence": "A guide ___ helps blind people.",
+      "answer": "dog",
+      "hint": "导盲犬"
+    },
+    {
+      "sentence": "She has a cute ___py.",
+      "answer": "pup",
+      "hint": "小狗"
+    }
+  ],
+  "review": [
+    "复述草地牵狗的画面",
+    "记古英语 docga",
+    "复数 dogs",
+    "标题 a dog 不带冠词不成立"
+  ],
+  "writeSample": "His {{w}} is very friendly."
+}

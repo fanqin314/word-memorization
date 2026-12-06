@@ -1,0 +1,204 @@
+{
+  "word": "police",
+  "ipaUK": "pəˈliːs",
+  "ipaUS": "pəˈliːs",
+  "pos": "n.",
+  "gloss": "警察 · 警方",
+  "skin": {
+    "name": "警察",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "polis（城邦，希腊语）",
+    "origin": "管城邦秩序的人",
+    "sense": "画面里街头蹲下问话的那位"
+  },
+  "scene": {
+    "main": "城市街头一名警察蹲在坐地的女子身边问话，身后的黄色警用摩托停在路边",
+    "sub": "维护城邦秩序的人",
+    "template": "police",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "police",
+      "p": "/pəˈliːs/",
+      "m": "警察"
+    },
+    {
+      "pos": "n.",
+      "w": "policeman",
+      "p": "/pəˈliːsmən/",
+      "m": "男警察"
+    },
+    {
+      "pos": "n.",
+      "w": "policewoman",
+      "p": "/pəˈliːswʊmən/",
+      "m": "女警察"
+    },
+    {
+      "pos": "n.",
+      "w": "officer",
+      "p": "/ˈɒfɪsə/",
+      "m": "警官"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "警局"
+    },
+    {
+      "pos": "n.",
+      "w": "patrol",
+      "p": "/pəˈtrəʊl/",
+      "m": "巡逻"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the police",
+      "meaning": "警方"
+    },
+    {
+      "pattern": "police station",
+      "meaning": "警察局"
+    },
+    {
+      "pattern": "call the police",
+      "meaning": "报警"
+    },
+    {
+      "pattern": "police officer",
+      "meaning": "警官"
+    },
+    {
+      "pattern": "in police custody",
+      "meaning": "被警方拘留"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} arrived within five minutes.",
+      "cn": "警察五分钟内赶到了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You should call the {{w}} at once.",
+      "cn": "你应该立刻报警。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} officer helped the old man.",
+      "cn": "一位警官帮助了那位老人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} are looking into the case.",
+      "cn": "警方正在调查此案。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "police 是集合名词",
+      "text": "作主语谓语常用复数。",
+      "wrong": "The police is coming",
+      "right": "The police are coming"
+    },
+    {
+      "tip": "一个警察用 officer",
+      "text": "单个警察是 a police officer。",
+      "wrong": "a police",
+      "right": "a police officer"
+    },
+    {
+      "tip": "the police 有冠词",
+      "text": "泛指警方用 the police。",
+      "wrong": "police came",
+      "right": "the police came"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "police",
+        "警察",
+        "call the police"
+      ],
+      [
+        "officer",
+        "警官",
+        "a police officer"
+      ],
+      [
+        "policeman",
+        "男警察",
+        "a young policeman"
+      ],
+      [
+        "guard",
+        "警卫",
+        "a security guard"
+      ],
+      [
+        "detective",
+        "侦探",
+        "a private detective"
+      ]
+    ],
+    "chant": "警察 police，警官 officer，警卫 guard，侦探 detective。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ arrived within five minutes.",
+      "answer": "police",
+      "hint": "警察"
+    },
+    {
+      "sentence": "You should call the ___ at once.",
+      "answer": "police",
+      "hint": "警察"
+    },
+    {
+      "sentence": "A ___ officer helped the old man.",
+      "answer": "police",
+      "hint": "警官"
+    },
+    {
+      "sentence": "The ___ are looking into the case.",
+      "answer": "police",
+      "hint": "警方"
+    },
+    {
+      "sentence": "There is a ___ station nearby.",
+      "answer": "police",
+      "hint": "警察"
+    }
+  ],
+  "review": [
+    "复述街头问话的画面",
+    "记希腊语 polis 城邦",
+    "police 谓语用复数",
+    "单个警察 police officer"
+  ],
+  "writeSample": "The {{w}} arrived within five minutes."
+}

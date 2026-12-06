@@ -1,0 +1,204 @@
+{
+  "word": "wait",
+  "ipaUK": "weɪt",
+  "ipaUS": "weɪt",
+  "pos": "v. · n.",
+  "gloss": "等待",
+  "skin": {
+    "name": "等",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "waht-（看守，古日耳曼语）",
+    "origin": "守在原处不动",
+    "sense": "画面里长椅上那个等车的人"
+  },
+  "scene": {
+    "main": "女人坐在公交站的长椅上，膝上放着包，目光投向公路尽头，蓝天和远山在背后",
+    "sub": "守在原处等一件事发生",
+    "template": "wait",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "wait",
+      "p": "/weɪt/",
+      "m": "等"
+    },
+    {
+      "pos": "n.",
+      "w": "wait",
+      "p": "/weɪt/",
+      "m": "等待"
+    },
+    {
+      "pos": "n.",
+      "w": "waiter",
+      "p": "/ˈweɪtə/",
+      "m": "服务员"
+    },
+    {
+      "pos": "n.",
+      "w": "waitress",
+      "p": "/ˈweɪtrəs/",
+      "m": "女服务员"
+    },
+    {
+      "pos": "n.",
+      "w": "waiting",
+      "p": "/ˈweɪtɪŋ/",
+      "m": "等候"
+    },
+    {
+      "pos": "adj.",
+      "w": "await",
+      "p": "/əˈweɪt/",
+      "m": "等候"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wait for",
+      "meaning": "等待"
+    },
+    {
+      "pattern": "wait to do",
+      "meaning": "等着做"
+    },
+    {
+      "pattern": "can not wait to",
+      "meaning": "迫不及待"
+    },
+    {
+      "pattern": "wait a moment",
+      "meaning": "等一会儿"
+    },
+    {
+      "pattern": "wait in line",
+      "meaning": "排队等候"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will {{w}} for you at the gate.",
+      "cn": "我在门口等你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had to {{w}} an hour for the bus.",
+      "cn": "我们等公交等了一小时。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} a moment.",
+      "cn": "请稍等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She could not {{w}} to open the box.",
+      "cn": "她迫不及待想打开盒子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wait for 要加 for",
+      "text": "等某人用 wait for sb。",
+      "wrong": "wait you",
+      "right": "wait for you"
+    },
+    {
+      "tip": "wait to do 不加 for",
+      "text": "等着做某事用 wait to do。",
+      "wrong": "wait for to go",
+      "right": "wait to go"
+    },
+    {
+      "tip": "await 是及物动词",
+      "text": "await 后直接跟宾语。",
+      "wrong": "await for the result",
+      "right": "await the result"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wait",
+        "等",
+        "wait for the bus"
+      ],
+      [
+        "expect",
+        "预期",
+        "expect a letter"
+      ],
+      [
+        "await",
+        "等候",
+        "await the result"
+      ],
+      [
+        "stay",
+        "停留",
+        "stay here"
+      ],
+      [
+        "delay",
+        "延迟",
+        "delay the flight"
+      ]
+    ],
+    "chant": "等 wait，等候 await，预期 expect，停留 stay。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ for you at the gate.",
+      "answer": "wait",
+      "hint": "等"
+    },
+    {
+      "sentence": "We had to ___ an hour for the bus.",
+      "answer": "wait",
+      "hint": "等"
+    },
+    {
+      "sentence": "Please ___ a moment.",
+      "answer": "wait",
+      "hint": "稍等"
+    },
+    {
+      "sentence": "She could not ___ to open the box.",
+      "answer": "wait",
+      "hint": "迫不及待"
+    },
+    {
+      "sentence": "They ___ed in line for tickets.",
+      "answer": "wait",
+      "hint": "排队等"
+    }
+  ],
+  "review": [
+    "复述长椅等车的画面",
+    "记古日耳曼语看守",
+    "wait for 加 for",
+    "wait to do 不加 for"
+  ],
+  "writeSample": "I will {{w}} for you at the gate."
+}

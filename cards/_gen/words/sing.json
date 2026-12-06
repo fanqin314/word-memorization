@@ -1,0 +1,204 @@
+{
+  "word": "sing",
+  "ipaUK": "sɪŋ",
+  "ipaUS": "sɪŋ",
+  "pos": "v.",
+  "gloss": "唱歌 · 鸣叫",
+  "skin": {
+    "name": "唱歌",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "singan（唱，古英语）",
+    "origin": "用嗓子把调子拖出来",
+    "sense": "画面里钢琴旁张嘴的那个女孩"
+  },
+  "scene": {
+    "main": "女孩站在钢琴旁张着嘴唱，男孩坐在琴前弹着，暖黄的灯光罩住整间屋子",
+    "sub": "用嗓子把调子拖出来",
+    "template": "sing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "sing",
+      "p": "/sɪŋ/",
+      "m": "唱歌"
+    },
+    {
+      "pos": "v.",
+      "w": "sang",
+      "p": "/sæŋ/",
+      "m": "唱(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "sung",
+      "p": "/sʌŋ/",
+      "m": "唱(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "singer",
+      "p": "/ˈsɪŋə/",
+      "m": "歌手"
+    },
+    {
+      "pos": "n.",
+      "w": "song",
+      "p": "/sɒŋ/",
+      "m": "歌曲"
+    },
+    {
+      "pos": "n.",
+      "w": "singing",
+      "p": "/ˈsɪŋɪŋ/",
+      "m": "歌唱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sing a song",
+      "meaning": "唱一首歌"
+    },
+    {
+      "pattern": "sing along",
+      "meaning": "跟着唱"
+    },
+    {
+      "pattern": "sing in a choir",
+      "meaning": "在合唱团唱"
+    },
+    {
+      "pattern": "sing out loud",
+      "meaning": "大声唱"
+    },
+    {
+      "pattern": "sing the praises of",
+      "meaning": "称赞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s very beautifully.",
+      "cn": "她唱得很美。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} together at the party.",
+      "cn": "我们在聚会上一起唱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} us a song?",
+      "cn": "你能给我们唱首歌吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s in the school choir.",
+      "cn": "他在校合唱团唱歌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 sang",
+      "text": "sing 的过去式是 sang。",
+      "wrong": "singed",
+      "right": "sang"
+    },
+    {
+      "tip": "singer 中间不双写",
+      "text": "歌手是 singer。",
+      "wrong": "singger",
+      "right": "singer"
+    },
+    {
+      "tip": "song 是名词",
+      "text": "歌曲是 song。",
+      "wrong": "a sing",
+      "right": "a song"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sing",
+        "唱歌",
+        "sing a song"
+      ],
+      [
+        "song",
+        "歌曲",
+        "a folk song"
+      ],
+      [
+        "singer",
+        "歌手",
+        "a famous singer"
+      ],
+      [
+        "hum",
+        "哼",
+        "hum a tune"
+      ],
+      [
+        "whistle",
+        "吹口哨",
+        "whistle a tune"
+      ]
+    ],
+    "chant": "唱歌 sing，歌曲 song，歌手 singer，哼 hum。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s very beautifully.",
+      "answer": "sing",
+      "hint": "唱"
+    },
+    {
+      "sentence": "We ___ together at the party.",
+      "answer": "sang",
+      "hint": "唱"
+    },
+    {
+      "sentence": "Can you ___ us a song?",
+      "answer": "sing",
+      "hint": "唱"
+    },
+    {
+      "sentence": "He ___s in the school choir.",
+      "answer": "sing",
+      "hint": "唱"
+    },
+    {
+      "sentence": "She is a famous ___er.",
+      "answer": "sing",
+      "hint": "歌手"
+    }
+  ],
+  "review": [
+    "复述钢琴旁唱歌的画面",
+    "记古英语 singan",
+    "过去式 sang",
+    "歌手 singer"
+  ],
+  "writeSample": "She {{w}}s very beautifully."
+}

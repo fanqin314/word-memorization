@@ -1,0 +1,204 @@
+{
+  "word": "light",
+  "ipaUK": "laɪt",
+  "ipaUS": "laɪt",
+  "pos": "n. · adj.",
+  "gloss": "光 · 轻的",
+  "skin": {
+    "name": "光",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "leu-（光，古印欧词根）",
+    "origin": "让东西能被看见的那种东西",
+    "sense": "画面里从窗口斜进来的那束"
+  },
+  "scene": {
+    "main": "午后的阳光斜斜穿过卧室窗口，落在铺开的床上，窗边一把椅子被照得发亮",
+    "sub": "让万物显形的明亮",
+    "template": "light",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "光"
+    },
+    {
+      "pos": "adj.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "轻的"
+    },
+    {
+      "pos": "v.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "点燃"
+    },
+    {
+      "pos": "n.",
+      "w": "lighting",
+      "p": "/ˈlaɪtɪŋ/",
+      "m": "照明"
+    },
+    {
+      "pos": "adj.",
+      "w": "lighten",
+      "p": "/ˈlaɪtn/",
+      "m": "使变亮"
+    },
+    {
+      "pos": "n.",
+      "w": "daylight",
+      "p": "/ˈdeɪlaɪt/",
+      "m": "日光"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "turn on the light",
+      "meaning": "开灯"
+    },
+    {
+      "pattern": "in the light of",
+      "meaning": "鉴于"
+    },
+    {
+      "pattern": "light blue",
+      "meaning": "浅蓝"
+    },
+    {
+      "pattern": "come to light",
+      "meaning": "被发现"
+    },
+    {
+      "pattern": "traffic light",
+      "meaning": "红绿灯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please turn on the {{w}}.",
+      "cn": "请把灯打开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room is full of morning {{w}}.",
+      "cn": "房间里满是晨光。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bag is very {{w}} to carry.",
+      "cn": "这包提着很轻。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In the {{w}} of these facts, we changed the plan.",
+      "cn": "鉴于这些事实，我们改了计划。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "light 有两个意思",
+      "text": "光与轻是两个不同词义。",
+      "wrong": "the light bag of sunlight",
+      "right": "the light of the sun"
+    },
+    {
+      "tip": "不可数指光",
+      "text": "光作不可数，灯可数。",
+      "wrong": "a sunlight",
+      "right": "sunlight"
+    },
+    {
+      "tip": "light 作动词点燃",
+      "text": "点灯是 light a lamp。",
+      "wrong": "open the lamp",
+      "right": "light the lamp"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "light",
+        "光",
+        "bright light"
+      ],
+      [
+        "lamp",
+        "灯",
+        "turn on the lamp"
+      ],
+      [
+        "sunlight",
+        "阳光",
+        "warm sunlight"
+      ],
+      [
+        "heavy",
+        "重的",
+        "a heavy box"
+      ],
+      [
+        "dark",
+        "黑暗的",
+        "a dark room"
+      ]
+    ],
+    "chant": "光 light，灯 lamp，阳光 sunlight，重的 heavy。"
+  },
+  "fills": [
+    {
+      "sentence": "Please turn on the ___.",
+      "answer": "light",
+      "hint": "灯"
+    },
+    {
+      "sentence": "The room is full of morning ___.",
+      "answer": "light",
+      "hint": "光"
+    },
+    {
+      "sentence": "The bag is very ___ to carry.",
+      "answer": "light",
+      "hint": "轻"
+    },
+    {
+      "sentence": "In the ___ of these facts, we changed the plan.",
+      "answer": "light",
+      "hint": "鉴于"
+    },
+    {
+      "sentence": "He ___ed a candle in the dark.",
+      "answer": "light",
+      "hint": "点燃"
+    }
+  ],
+  "review": [
+    "复述阳光穿窗照床的画面",
+    "记 leu- 光词根",
+    "光不可数 灯可数",
+    "light 也指轻的"
+  ],
+  "writeSample": "Please turn on the {{w}}."
+}

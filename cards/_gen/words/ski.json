@@ -1,0 +1,204 @@
+{
+  "word": "ski",
+  "ipaUK": "skiː",
+  "ipaUS": "skiː",
+  "pos": "v. · n.",
+  "gloss": "滑雪 · 滑雪板",
+  "skin": {
+    "name": "滑雪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "skith（滑雪板，古诺斯语）",
+    "origin": "踩着长板在雪上滑",
+    "sense": "画面里雪坡上冲下来的那个人"
+  },
+  "scene": {
+    "main": "一个穿橙红色外套的滑雪者正从雪坡上冲下来，身后扬起雪粉，远处是雪峰和成排松林",
+    "sub": "踩着长板在雪上滑行",
+    "template": "ski",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "ski",
+      "p": "/skiː/",
+      "m": "滑雪"
+    },
+    {
+      "pos": "n.",
+      "w": "ski",
+      "p": "/skiː/",
+      "m": "滑雪板"
+    },
+    {
+      "pos": "n.",
+      "w": "skier",
+      "p": "/ˈskiːə/",
+      "m": "滑雪者"
+    },
+    {
+      "pos": "n.",
+      "w": "skiing",
+      "p": "/ˈskiːɪŋ/",
+      "m": "滑雪运动"
+    },
+    {
+      "pos": "n.",
+      "w": "slope",
+      "p": "/sləʊp/",
+      "m": "雪坡"
+    },
+    {
+      "pos": "n.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "雪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go skiing",
+      "meaning": "去滑雪"
+    },
+    {
+      "pattern": "a ski resort",
+      "meaning": "滑雪场"
+    },
+    {
+      "pattern": "ski boots",
+      "meaning": "滑雪靴"
+    },
+    {
+      "pattern": "ski lift",
+      "meaning": "缆车"
+    },
+    {
+      "pattern": "a pair of skis",
+      "meaning": "一副滑雪板"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} in the mountains every winter.",
+      "cn": "他们每年冬天都在山里滑雪。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I want to learn how to {{w}}.",
+      "cn": "我想学滑雪。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} resort opens in December.",
+      "cn": "滑雪场十二月开放。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a new pair of {{w}}s.",
+      "cn": "她买了一副新滑雪板。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ski 的复数是 skis",
+      "text": "滑雪板复数是 skis。",
+      "wrong": "two ski",
+      "right": "two skis"
+    },
+    {
+      "tip": "skier 双写 e 不双写",
+      "text": "滑雪者是 skier。",
+      "wrong": "skiier",
+      "right": "skier"
+    },
+    {
+      "tip": "go skiing 用动名词",
+      "text": "去滑雪是 go skiing。",
+      "wrong": "go to ski",
+      "right": "go skiing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ski",
+        "滑雪",
+        "go skiing"
+      ],
+      [
+        "skate",
+        "滑冰",
+        "go skating"
+      ],
+      [
+        "slide",
+        "滑",
+        "slide down"
+      ],
+      [
+        "surf",
+        "冲浪",
+        "go surfing"
+      ],
+      [
+        "snowboard",
+        "单板滑雪",
+        "go snowboarding"
+      ]
+    ],
+    "chant": "滑雪 ski，滑冰 skate，冲浪 surf，单板 snowboard。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ in the mountains every winter.",
+      "answer": "ski",
+      "hint": "滑雪"
+    },
+    {
+      "sentence": "I want to learn how to ___.",
+      "answer": "ski",
+      "hint": "滑雪"
+    },
+    {
+      "sentence": "The ___ resort opens in December.",
+      "answer": "ski",
+      "hint": "滑雪"
+    },
+    {
+      "sentence": "She bought a new pair of ___s.",
+      "answer": "ski",
+      "hint": "滑雪板"
+    },
+    {
+      "sentence": "He is a very good ___er.",
+      "answer": "ski",
+      "hint": "滑雪"
+    }
+  ],
+  "review": [
+    "复述雪坡冲下的滑雪者",
+    "记古诺斯语 skith 滑雪板",
+    "复数 skis",
+    "go skiing 去滑雪"
+  ],
+  "writeSample": "They {{w}} in the mountains every winter."
+}

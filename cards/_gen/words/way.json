@@ -1,0 +1,204 @@
+{
+  "word": "way",
+  "ipaUK": "weɪ",
+  "ipaUS": "weɪ",
+  "pos": "n.",
+  "gloss": "方法 · 路",
+  "skin": {
+    "name": "方法",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "weg（道路，古英语）",
+    "origin": "从这头通到那头的那条",
+    "sense": "画面里桌边低头的那对母子"
+  },
+  "scene": {
+    "main": "母亲坐在桌前俯身指导男孩，男孩握着笔在书上写，桌上摊开几本书，蓝衣的母亲神情专注",
+    "sub": "通向目标的那条路",
+    "template": "way",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "way",
+      "p": "/weɪ/",
+      "m": "方法"
+    },
+    {
+      "pos": "n.",
+      "w": "ways",
+      "p": "/weɪz/",
+      "m": "方法(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "pathway",
+      "p": "/ˈpɑːθweɪ/",
+      "m": "路径"
+    },
+    {
+      "pos": "n.",
+      "w": "highway",
+      "p": "/ˈhaɪweɪ/",
+      "m": "公路"
+    },
+    {
+      "pos": "adv.",
+      "w": "always",
+      "p": "/ˈɔːlweɪz/",
+      "m": "总是"
+    },
+    {
+      "pos": "n.",
+      "w": "route",
+      "p": "/ruːt/",
+      "m": "路线"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in this way",
+      "meaning": "用这种方法"
+    },
+    {
+      "pattern": "on the way",
+      "meaning": "在途中"
+    },
+    {
+      "pattern": "by the way",
+      "meaning": "顺便说"
+    },
+    {
+      "pattern": "in a way",
+      "meaning": "在某种意义上"
+    },
+    {
+      "pattern": "the way to",
+      "meaning": "去…的路"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is the best {{w}} to learn English.",
+      "cn": "这是学英语最好的方法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "On the {{w}} home, I met an old friend.",
+      "cn": "回家路上我遇到一位老朋友。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you show me the {{w}} to the station?",
+      "cn": "你能指给我去车站的路吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "By the {{w}}, how old are you?",
+      "cn": "顺便问一下，你多大了？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on the way 与 in the way",
+      "text": "on the way 在途中，in the way 挡路。",
+      "wrong": "in the way home",
+      "right": "on the way home"
+    },
+    {
+      "tip": "way 后接 to",
+      "text": "去某地的路用 the way to。",
+      "wrong": "the way the station",
+      "right": "the way to the station"
+    },
+    {
+      "tip": "in this way 无冠词",
+      "text": "用这种方法用 in this way。",
+      "wrong": "in the this way",
+      "right": "in this way"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "way",
+        "方法",
+        "in this way"
+      ],
+      [
+        "method",
+        "方法",
+        "a teaching method"
+      ],
+      [
+        "road",
+        "道路",
+        "a country road"
+      ],
+      [
+        "route",
+        "路线",
+        "the shortest route"
+      ],
+      [
+        "means",
+        "手段",
+        "a means of transport"
+      ]
+    ],
+    "chant": "方法 way，方法 method，路线 route，手段 means。"
+  },
+  "fills": [
+    {
+      "sentence": "This is the best ___ to learn English.",
+      "answer": "way",
+      "hint": "方法"
+    },
+    {
+      "sentence": "On the ___ home, I met an old friend.",
+      "answer": "way",
+      "hint": "途中"
+    },
+    {
+      "sentence": "Could you show me the ___ to the station?",
+      "answer": "way",
+      "hint": "路"
+    },
+    {
+      "sentence": "By the ___, how old are you?",
+      "answer": "way",
+      "hint": "顺便"
+    },
+    {
+      "sentence": "That chair is in the ___.",
+      "answer": "way",
+      "hint": "挡路"
+    }
+  ],
+  "review": [
+    "复述桌边辅导功课的画面",
+    "记古英语 weg 道路",
+    "on the way 在途中",
+    "in this way 用这种方法"
+  ],
+  "writeSample": "This is the best {{w}} to learn English."
+}

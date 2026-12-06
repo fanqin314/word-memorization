@@ -1,0 +1,204 @@
+{
+  "word": "home",
+  "ipaUK": "həʊm",
+  "ipaUS": "hoʊm",
+  "pos": "n. · adv.",
+  "gloss": "家 · 回家",
+  "skin": {
+    "name": "家",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "heim（住处，古日耳曼语）",
+    "origin": "人回来就安心的地方",
+    "sense": "画面里门口那个张开的拥抱"
+  },
+  "scene": {
+    "main": "门口一个女人张开双臂迎向刚进门的男人，两个孩子扑上去抱住他，脚边放着行李",
+    "sub": "人回去就安心的地方",
+    "template": "home",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "home",
+      "p": "/həʊm/",
+      "m": "家"
+    },
+    {
+      "pos": "n.",
+      "w": "homes",
+      "p": "/həʊmz/",
+      "m": "家(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "homeless",
+      "p": "/ˈhəʊmləs/",
+      "m": "无家可归的"
+    },
+    {
+      "pos": "n.",
+      "w": "hometown",
+      "p": "/ˈhəʊmtaʊn/",
+      "m": "家乡"
+    },
+    {
+      "pos": "n.",
+      "w": "homework",
+      "p": "/ˈhəʊmwɜːk/",
+      "m": "作业"
+    },
+    {
+      "pos": "adv.",
+      "w": "home",
+      "p": "/həʊm/",
+      "m": "回家"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at home",
+      "meaning": "在家"
+    },
+    {
+      "pattern": "go home",
+      "meaning": "回家"
+    },
+    {
+      "pattern": "feel at home",
+      "meaning": "感到自在"
+    },
+    {
+      "pattern": "home town",
+      "meaning": "家乡"
+    },
+    {
+      "pattern": "make yourself at home",
+      "meaning": "别拘束"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He came {{w}} late last night.",
+      "cn": "他昨晚很晚才回家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She feels at {{w}} in this city.",
+      "cn": "她在这座城市感到自在。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is anyone at {{w}}?",
+      "cn": "有人在家吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}}town is a small village.",
+      "cn": "我的家乡是个小村庄。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go home 不加 to",
+      "text": "回家是 go home。",
+      "wrong": "go to home",
+      "right": "go home"
+    },
+    {
+      "tip": "at home 有冠词不成立",
+      "text": "在家是 at home。",
+      "wrong": "in home",
+      "right": "at home"
+    },
+    {
+      "tip": "home 可作副词",
+      "text": "作副词时不加介词。",
+      "wrong": "arrive to home",
+      "right": "arrive home"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "home",
+        "家",
+        "go home"
+      ],
+      [
+        "house",
+        "房子",
+        "a big house"
+      ],
+      [
+        "family",
+        "家庭",
+        "a happy family"
+      ],
+      [
+        "hometown",
+        "家乡",
+        "my hometown"
+      ],
+      [
+        "flat",
+        "公寓",
+        "a small flat"
+      ]
+    ],
+    "chant": "家 home，房子 house，家庭 family，家乡 hometown。"
+  },
+  "fills": [
+    {
+      "sentence": "He came ___ late last night.",
+      "answer": "home",
+      "hint": "回家"
+    },
+    {
+      "sentence": "She feels at ___ in this city.",
+      "answer": "home",
+      "hint": "自在"
+    },
+    {
+      "sentence": "Is anyone at ___?",
+      "answer": "home",
+      "hint": "在家"
+    },
+    {
+      "sentence": "My ___town is a small village.",
+      "answer": "home",
+      "hint": "家乡"
+    },
+    {
+      "sentence": "They have a beautiful ___ by the lake.",
+      "answer": "house",
+      "hint": "房子"
+    }
+  ],
+  "review": [
+    "复述门口拥抱的画面",
+    "记古日耳曼语 heim",
+    "go home 不加 to",
+    "at home 在家"
+  ],
+  "writeSample": "He came {{w}} late last night."
+}

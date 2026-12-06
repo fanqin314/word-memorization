@@ -1,0 +1,204 @@
+{
+  "word": "walk",
+  "ipaUK": "wɔːk",
+  "ipaUS": "wɔːk",
+  "pos": "v. · n.",
+  "gloss": "走 · 步行",
+  "skin": {
+    "name": "走",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "wealcan（滚动，古英语）",
+    "origin": "双脚一步步往前挪",
+    "sense": "画面里湖边并肩走着的两个人"
+  },
+  "scene": {
+    "main": "一对男女沿着湖边小路并肩散步，男人穿黄裤，女人穿白裙，湖面反着天光",
+    "sub": "两脚交替往前移动",
+    "template": "walk",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "walk",
+      "p": "/wɔːk/",
+      "m": "走"
+    },
+    {
+      "pos": "n.",
+      "w": "walk",
+      "p": "/wɔːk/",
+      "m": "散步"
+    },
+    {
+      "pos": "n.",
+      "w": "walker",
+      "p": "/ˈwɔːkə/",
+      "m": "行人"
+    },
+    {
+      "pos": "n.",
+      "w": "walking",
+      "p": "/ˈwɔːkɪŋ/",
+      "m": "步行"
+    },
+    {
+      "pos": "n.",
+      "w": "sidewalk",
+      "p": "/ˈsaɪdwɔːk/",
+      "m": "人行道"
+    },
+    {
+      "pos": "v.",
+      "w": "run",
+      "p": "/rʌn/",
+      "m": "跑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a walk",
+      "meaning": "散步"
+    },
+    {
+      "pattern": "walk to school",
+      "meaning": "走路上学"
+    },
+    {
+      "pattern": "walk the dog",
+      "meaning": "遛狗"
+    },
+    {
+      "pattern": "walk by",
+      "meaning": "走过"
+    },
+    {
+      "pattern": "a ten-minute walk",
+      "meaning": "十分钟路程"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} to school every day.",
+      "cn": "我们每天走路上学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us take a {{w}} after dinner.",
+      "cn": "晚饭后我们去散散步吧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is only a ten-minute {{w}}.",
+      "cn": "只有十分钟的路程。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s the dog in the park.",
+      "cn": "他在公园遛狗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take a walk 有冠词",
+      "text": "散步是 take a walk。",
+      "wrong": "take walk",
+      "right": "take a walk"
+    },
+    {
+      "tip": "walk to 后接地点",
+      "text": "走某地去用 walk to。",
+      "wrong": "walk school",
+      "right": "walk to school"
+    },
+    {
+      "tip": "walk 与 go on foot",
+      "text": "步行也可说 go on foot。",
+      "wrong": "go by foot",
+      "right": "go on foot"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "walk",
+        "走",
+        "walk home"
+      ],
+      [
+        "run",
+        "跑",
+        "run fast"
+      ],
+      [
+        "march",
+        "行进",
+        "march forward"
+      ],
+      [
+        "hike",
+        "徒步",
+        "hike the mountain"
+      ],
+      [
+        "wander",
+        "漫步",
+        "wander around"
+      ]
+    ],
+    "chant": "走 walk，跑 run，行进 march，徒步 hike。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ to school every day.",
+      "answer": "walk",
+      "hint": "走"
+    },
+    {
+      "sentence": "Let us take a ___ after dinner.",
+      "answer": "walk",
+      "hint": "散步"
+    },
+    {
+      "sentence": "It is only a ten-minute ___.",
+      "answer": "walk",
+      "hint": "路程"
+    },
+    {
+      "sentence": "He ___s the dog in the park.",
+      "answer": "walk",
+      "hint": "遛"
+    },
+    {
+      "sentence": "She ___ed past without a word.",
+      "answer": "walk",
+      "hint": "走过"
+    }
+  ],
+  "review": [
+    "复述湖边并肩散步的画面",
+    "记古英语 wealcan 滚动",
+    "take a walk 散步",
+    "walk to school"
+  ],
+  "writeSample": "We {{w}} to school every day."
+}

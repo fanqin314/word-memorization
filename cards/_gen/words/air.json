@@ -1,0 +1,204 @@
+{
+  "word": "air",
+  "ipaUK": "eə",
+  "ipaUS": "er",
+  "pos": "n.",
+  "gloss": "空气 · 空中",
+  "skin": {
+    "name": "空气",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "aer（气，希腊语）",
+    "origin": "看不见却无处不在的气",
+    "sense": "画面里风把窗边窗帘吹起"
+  },
+  "scene": {
+    "main": "女人站在大窗前，风把白窗帘吹得鼓起，她的头发也被吹起，窗外是青山和湖",
+    "sub": "弥漫四周看不见的气",
+    "template": "air",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "air",
+      "p": "/eə/",
+      "m": "空气"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "airplane",
+      "p": "/ˈeəpleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "adj.",
+      "w": "airy",
+      "p": "/ˈeəri/",
+      "m": "通风的"
+    },
+    {
+      "pos": "n.",
+      "w": "airline",
+      "p": "/ˈeəlaɪn/",
+      "m": "航空公司"
+    },
+    {
+      "pos": "v.",
+      "w": "air",
+      "p": "/eə/",
+      "m": "晾晒；播出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fresh air",
+      "meaning": "新鲜空气"
+    },
+    {
+      "pattern": "by air",
+      "meaning": "乘飞机"
+    },
+    {
+      "pattern": "in the air",
+      "meaning": "在空中"
+    },
+    {
+      "pattern": "air pollution",
+      "meaning": "空气污染"
+    },
+    {
+      "pattern": "open the window for air",
+      "meaning": "开窗透气"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Let us go out and breathe some fresh {{w}}.",
+      "cn": "我们出去呼吸点新鲜空气吧。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We travelled to Beijing by {{w}}.",
+      "cn": "我们乘飞机去了北京。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} in this room is very dry.",
+      "cn": "这房间里的空气很干燥。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} pollution is a serious problem.",
+      "cn": "空气污染是个严重问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "air 不可数",
+      "text": "空气不可数，不加 s。",
+      "wrong": "the airs here",
+      "right": "the air here"
+    },
+    {
+      "tip": "by air 不加冠词",
+      "text": "乘飞机是 by air。",
+      "wrong": "by the air",
+      "right": "by air"
+    },
+    {
+      "tip": "作动词是播出",
+      "text": "air 作动词指晾晒或播出。",
+      "wrong": "air the program on TV 也对，但此处指播出",
+      "right": "the show will air tonight"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "air",
+        "空气",
+        "fresh air"
+      ],
+      [
+        "wind",
+        "风",
+        "a cold wind"
+      ],
+      [
+        "breath",
+        "气息",
+        "take a deep breath"
+      ],
+      [
+        "atmosphere",
+        "大气",
+        "the earth atmosphere"
+      ],
+      [
+        "oxygen",
+        "氧气",
+        "pure oxygen"
+      ]
+    ],
+    "chant": "空气 air，风 wind，大气 atmosphere，氧气 oxygen。"
+  },
+  "fills": [
+    {
+      "sentence": "Let us go out and breathe some fresh ___.",
+      "answer": "air",
+      "hint": "空气"
+    },
+    {
+      "sentence": "We travelled to Beijing by ___.",
+      "answer": "air",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ in this room is very dry.",
+      "answer": "air",
+      "hint": "空气"
+    },
+    {
+      "sentence": "___ pollution is a serious problem.",
+      "answer": "Air",
+      "hint": "空气"
+    },
+    {
+      "sentence": "The show will ___ tonight.",
+      "answer": "air",
+      "hint": "播出"
+    }
+  ],
+  "review": [
+    "复述风吹窗帘的画面",
+    "记希腊语 aer 气",
+    "air 不可数",
+    "乘飞机 by air"
+  ],
+  "writeSample": "Let us go out and breathe some fresh {{w}}."
+}

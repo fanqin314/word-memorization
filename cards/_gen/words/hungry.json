@@ -1,0 +1,204 @@
+{
+  "word": "hungry",
+  "ipaUK": "ˈhʌŋɡri",
+  "ipaUS": "ˈhʌŋɡri",
+  "pos": "adj.",
+  "gloss": "饥饿的 · 渴望的",
+  "skin": {
+    "name": "饥饿的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "hungor（饥饿，古英语）",
+    "origin": "肚子里空得发响",
+    "sense": "画面里盯着那碗食物的孩子"
+  },
+  "scene": {
+    "main": "男孩坐在桌前，两手握着餐具，眼睛盯着面前一大碗食物，暖灯从上方罩下来",
+    "sub": "胃里空得发响",
+    "template": "hungry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "hungry",
+      "p": "/ˈhʌŋɡri/",
+      "m": "饥饿的"
+    },
+    {
+      "pos": "n.",
+      "w": "hunger",
+      "p": "/ˈhʌŋɡə/",
+      "m": "饥饿"
+    },
+    {
+      "pos": "adv.",
+      "w": "hungrily",
+      "p": "/ˈhʌŋɡrəli/",
+      "m": "饥饿地"
+    },
+    {
+      "pos": "adj.",
+      "w": "starving",
+      "p": "/ˈstɑːvɪŋ/",
+      "m": "饿极的"
+    },
+    {
+      "pos": "adj.",
+      "w": "full",
+      "p": "/fʊl/",
+      "m": "吃饱的"
+    },
+    {
+      "pos": "n.",
+      "w": "appetite",
+      "p": "/ˈæpɪtaɪt/",
+      "m": "食欲"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be hungry for",
+      "meaning": "渴望"
+    },
+    {
+      "pattern": "go hungry",
+      "meaning": "挨饿"
+    },
+    {
+      "pattern": "feel hungry",
+      "meaning": "感到饿"
+    },
+    {
+      "pattern": "hungry for success",
+      "meaning": "渴望成功"
+    },
+    {
+      "pattern": "a hungry look",
+      "meaning": "饥渴的眼神"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children were {{w}} after school.",
+      "cn": "孩子们放学后饿了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am so {{w}} that I could eat a horse.",
+      "cn": "我饿得能吃下一匹马。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}}? Dinner is ready.",
+      "cn": "你饿了吗？晚饭好了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}} for knowledge.",
+      "cn": "他渴求知识。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hungry 是形容词",
+      "text": "名词是 hunger。",
+      "wrong": "I have hungry",
+      "right": "I am hungry"
+    },
+    {
+      "tip": "hungry for 表渴望",
+      "text": "渴望某物用 hungry for。",
+      "wrong": "hungry of success",
+      "right": "hungry for success"
+    },
+    {
+      "tip": "比较级 hungrier",
+      "text": "比较级 hungrier。",
+      "wrong": "more hungry 也可",
+      "right": "hungrier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hungry",
+        "饥饿的",
+        "I am hungry"
+      ],
+      [
+        "hunger",
+        "饥饿",
+        "suffer from hunger"
+      ],
+      [
+        "starving",
+        "饿极了",
+        "I am starving"
+      ],
+      [
+        "thirsty",
+        "口渴的",
+        "I am thirsty"
+      ],
+      [
+        "full",
+        "吃饱的",
+        "I am full"
+      ]
+    ],
+    "chant": "饿 hungry，渴 thirsty，饱 full，饿极 starving。"
+  },
+  "fills": [
+    {
+      "sentence": "The children were ___ after school.",
+      "answer": "hungry",
+      "hint": "饿"
+    },
+    {
+      "sentence": "I am so ___ that I could eat a horse.",
+      "answer": "hungry",
+      "hint": "饿"
+    },
+    {
+      "sentence": "Are you ___? Dinner is ready.",
+      "answer": "hungry",
+      "hint": "饿"
+    },
+    {
+      "sentence": "He is ___ for knowledge.",
+      "answer": "hungry",
+      "hint": "渴求"
+    },
+    {
+      "sentence": "She ate ___ly from the bowl.",
+      "answer": "hungry",
+      "hint": "饥饿"
+    }
+  ],
+  "review": [
+    "复述盯着一碗食物的画面",
+    "记古英语 hungor",
+    "形容词 hungry 名词 hunger",
+    "hungry for 渴望"
+  ],
+  "writeSample": "The children were {{w}} after school."
+}

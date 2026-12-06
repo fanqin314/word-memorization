@@ -1,0 +1,204 @@
+{
+  "word": "arm",
+  "ipaUK": "ɑːm",
+  "ipaUS": "ɑːrm",
+  "pos": "n.",
+  "gloss": "手臂 · 武装",
+  "skin": {
+    "name": "手臂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "arm（臂，古英语 earm）",
+    "origin": "从肩膀伸出的那一段",
+    "sense": "画面里踮脚伸出去够苹果的那只"
+  },
+  "scene": {
+    "main": "女孩踮着脚，把手臂高高伸向头顶的树枝，指尖刚碰到一颗红苹果，身后是湖和山",
+    "sub": "从肩膀延伸出去的那一段",
+    "template": "arm",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "arm",
+      "p": "/ɑːm/",
+      "m": "手臂"
+    },
+    {
+      "pos": "n.",
+      "w": "arms",
+      "p": "/ɑːmz/",
+      "m": "手臂；武器"
+    },
+    {
+      "pos": "n.",
+      "w": "army",
+      "p": "/ˈɑːmi/",
+      "m": "军队"
+    },
+    {
+      "pos": "n.",
+      "w": "armchair",
+      "p": "/ˈɑːmtʃeə/",
+      "m": "扶手椅"
+    },
+    {
+      "pos": "adj.",
+      "w": "armed",
+      "p": "/ɑːmd/",
+      "m": "武装的"
+    },
+    {
+      "pos": "n.",
+      "w": "armpit",
+      "p": "/ˈɑːmpɪt/",
+      "m": "腋窝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "arm in arm",
+      "meaning": "臂挽臂"
+    },
+    {
+      "pattern": "under one's arm",
+      "meaning": "夹在腋下"
+    },
+    {
+      "pattern": "welcome with open arms",
+      "meaning": "热情欢迎"
+    },
+    {
+      "pattern": "take up arms",
+      "meaning": "拿起武器"
+    },
+    {
+      "pattern": "arm strength",
+      "meaning": "臂力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She raised her {{w}} to pick the apple.",
+      "cn": "她抬起手臂去摘苹果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He carried the books under his {{w}}.",
+      "cn": "他把书夹在腋下。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} hurts after the game.",
+      "cn": "比赛后我手臂疼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked {{w}} in {{w}} along the lake.",
+      "cn": "他们臂挽臂沿湖散步。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "arms 也指武器",
+      "text": "复数 arms 可指武器。",
+      "wrong": "take up arm",
+      "right": "take up arms"
+    },
+    {
+      "tip": "arm 可数",
+      "text": "手臂可数，两条手臂用 arms。",
+      "wrong": "two arm",
+      "right": "two arms"
+    },
+    {
+      "tip": "arm 与 hand",
+      "text": "arm 是手臂，hand 是手。",
+      "wrong": "shake his arm",
+      "right": "shake his hand"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "arm",
+        "手臂",
+        "raise your arm"
+      ],
+      [
+        "hand",
+        "手",
+        "wash your hands"
+      ],
+      [
+        "shoulder",
+        "肩膀",
+        "a sore shoulder"
+      ],
+      [
+        "elbow",
+        "肘",
+        "bend your elbow"
+      ],
+      [
+        "finger",
+        "手指",
+        "a long finger"
+      ]
+    ],
+    "chant": "手臂 arm，手 hand，肩膀 shoulder，肘 elbow。"
+  },
+  "fills": [
+    {
+      "sentence": "She raised her ___ to pick the apple.",
+      "answer": "arm",
+      "hint": "手臂"
+    },
+    {
+      "sentence": "He carried the books under his ___.",
+      "answer": "arm",
+      "hint": "腋下"
+    },
+    {
+      "sentence": "My ___ hurts after the game.",
+      "answer": "arm",
+      "hint": "手臂"
+    },
+    {
+      "sentence": "They walked ___ in ___ along the lake.",
+      "answer": "arm",
+      "hint": "臂挽臂"
+    },
+    {
+      "sentence": "He sat in an ___chair reading.",
+      "answer": "arm",
+      "hint": "扶手"
+    }
+  ],
+  "review": [
+    "复述踮脚摘苹果的画面",
+    "记古英语 earm",
+    "复数 arms 也指武器",
+    "arm 与 hand 不同"
+  ],
+  "writeSample": "She raised her {{w}} to pick the apple."
+}

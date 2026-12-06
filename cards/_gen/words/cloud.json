@@ -1,0 +1,204 @@
+{
+  "word": "cloud",
+  "ipaUK": "klaʊd",
+  "ipaUS": "klaʊd",
+  "pos": "n.",
+  "gloss": "云 · 云状物",
+  "skin": {
+    "name": "云",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "clud（堆，古英语）",
+    "origin": "水汽堆成的一团",
+    "sense": "画面里草地上那朵大白团"
+  },
+  "scene": {
+    "main": "蓝天上一大朵蓬松的白云停在半空，下方是绿色草原、一片湖水和远处的山",
+    "sub": "水汽堆成的一团",
+    "template": "cloud",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cloud",
+      "p": "/klaʊd/",
+      "m": "云"
+    },
+    {
+      "pos": "n.",
+      "w": "clouds",
+      "p": "/klaʊdz/",
+      "m": "云(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "cloudy",
+      "p": "/ˈklaʊdi/",
+      "m": "多云的"
+    },
+    {
+      "pos": "adj.",
+      "w": "cloudless",
+      "p": "/ˈklaʊdləs/",
+      "m": "无云的"
+    },
+    {
+      "pos": "n.",
+      "w": "cloudburst",
+      "p": "/ˈklaʊdbɜːst/",
+      "m": "暴雨"
+    },
+    {
+      "pos": "n.",
+      "w": "sky",
+      "p": "/skaɪ/",
+      "m": "天空"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a white cloud",
+      "meaning": "一朵白云"
+    },
+    {
+      "pattern": "cloud computing",
+      "meaning": "云计算"
+    },
+    {
+      "pattern": "under a cloud",
+      "meaning": "受怀疑"
+    },
+    {
+      "pattern": "dark clouds",
+      "meaning": "乌云"
+    },
+    {
+      "pattern": "every cloud has a silver lining",
+      "meaning": "否极泰来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A big white {{w}} floated in the sky.",
+      "cn": "一大朵白云飘在天空。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sky is full of dark {{w}}s.",
+      "cn": "天空布满乌云。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}}y but warm today.",
+      "cn": "今天多云但暖和。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun went behind a {{w}}.",
+      "cn": "太阳躲到云后面去了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 clouds",
+      "text": "复数加 s。",
+      "wrong": "two cloud",
+      "right": "two clouds"
+    },
+    {
+      "tip": "cloudy 是形容词",
+      "text": "多云的是 cloudy。",
+      "wrong": "a cloud day",
+      "right": "a cloudy day"
+    },
+    {
+      "tip": "cloud 可数",
+      "text": "一朵云 a cloud。",
+      "wrong": "much cloud 指云量",
+      "right": "a cloud"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cloud",
+        "云",
+        "a white cloud"
+      ],
+      [
+        "fog",
+        "雾",
+        "thick fog"
+      ],
+      [
+        "mist",
+        "薄雾",
+        "morning mist"
+      ],
+      [
+        "sky",
+        "天空",
+        "a clear sky"
+      ],
+      [
+        "storm",
+        "暴风雨",
+        "a heavy storm"
+      ]
+    ],
+    "chant": "云 cloud，雾 fog，薄雾 mist，天空 sky。"
+  },
+  "fills": [
+    {
+      "sentence": "A big white ___ floated in the sky.",
+      "answer": "cloud",
+      "hint": "云"
+    },
+    {
+      "sentence": "The sky is full of dark ___s.",
+      "answer": "cloud",
+      "hint": "云"
+    },
+    {
+      "sentence": "It is ___y but warm today.",
+      "answer": "cloud",
+      "hint": "多云"
+    },
+    {
+      "sentence": "The sun went behind a ___.",
+      "answer": "cloud",
+      "hint": "云"
+    },
+    {
+      "sentence": "The sky is ___less today.",
+      "answer": "cloud",
+      "hint": "无云"
+    }
+  ],
+  "review": [
+    "复述草湖上空那朵白云",
+    "记古英语 clud 堆",
+    "cloudy 多云的",
+    "一朵云 a cloud"
+  ],
+  "writeSample": "A big white {{w}} floated in the sky."
+}

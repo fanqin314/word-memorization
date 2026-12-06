@@ -1,0 +1,204 @@
+{
+  "word": "pencil",
+  "ipaUK": "ˈpensl",
+  "ipaUS": "ˈpensl",
+  "pos": "n.",
+  "gloss": "铅笔",
+  "skin": {
+    "name": "铅笔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "penc-（小尾巴）+ -il",
+    "origin": "像小尾巴一样的细毛笔",
+    "sense": "画面里手握铅笔在画白猫"
+  },
+  "scene": {
+    "main": "一只手捏着铅笔在纸上勾画，纸上已经画出一只坐着的白猫，旁边散着几截彩色铅笔",
+    "sub": "一小撮毛做成的细笔",
+    "template": "pencil",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pencil",
+      "p": "/ˈpensl/",
+      "m": "铅笔"
+    },
+    {
+      "pos": "n.",
+      "w": "pencils",
+      "p": "/ˈpenslz/",
+      "m": "铅笔(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "pencil case",
+      "p": "/ˈpensl keɪs/",
+      "m": "铅笔盒"
+    },
+    {
+      "pos": "n.",
+      "w": "pen",
+      "p": "/pen/",
+      "m": "钢笔"
+    },
+    {
+      "pos": "n.",
+      "w": "eraser",
+      "p": "/ɪˈreɪzə/",
+      "m": "橡皮"
+    },
+    {
+      "pos": "n.",
+      "w": "crayon",
+      "p": "/ˈkreɪən/",
+      "m": "蜡笔"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pencil case",
+      "meaning": "铅笔盒"
+    },
+    {
+      "pattern": "sharpen a pencil",
+      "meaning": "削铅笔"
+    },
+    {
+      "pattern": "in pencil",
+      "meaning": "用铅笔"
+    },
+    {
+      "pattern": "a pencil drawing",
+      "meaning": "铅笔画"
+    },
+    {
+      "pattern": "coloured pencils",
+      "meaning": "彩色铅笔"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please write your name in {{w}}.",
+      "cn": "请用铅笔写下你的名字。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I keep three {{w}}s in my case.",
+      "cn": "我笔盒里放了三支铅笔。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "May I borrow your {{w}}, please?",
+      "cn": "可以借你的铅笔用一下吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He drew a white cat with a {{w}}.",
+      "cn": "他用铅笔画了一只白猫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in pencil 不加冠词",
+      "text": "用铅笔写是 in pencil。",
+      "wrong": "in a pencil",
+      "right": "in pencil"
+    },
+    {
+      "tip": "削铅笔用 sharpen",
+      "text": "削铅笔是 sharpen a pencil。",
+      "wrong": "cut the pencil",
+      "right": "sharpen the pencil"
+    },
+    {
+      "tip": "pencil 用铅芯不用铅",
+      "text": "铅笔不含铅，只是叫铅笔。",
+      "wrong": "the pencil is made of lead metal",
+      "right": "the pencil has a graphite core"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pencil",
+        "铅笔",
+        "a sharp pencil"
+      ],
+      [
+        "pen",
+        "钢笔",
+        "a blue pen"
+      ],
+      [
+        "crayon",
+        "蜡笔",
+        "a box of crayons"
+      ],
+      [
+        "brush",
+        "画笔",
+        "a paint brush"
+      ],
+      [
+        "eraser",
+        "橡皮",
+        "a soft eraser"
+      ]
+    ],
+    "chant": "铅笔 pencil，钢笔 pen，蜡笔 crayon，橡皮 eraser。"
+  },
+  "fills": [
+    {
+      "sentence": "Please write your name in ___.",
+      "answer": "pencil",
+      "hint": "铅笔"
+    },
+    {
+      "sentence": "I keep three ___s in my case.",
+      "answer": "pencil",
+      "hint": "铅笔"
+    },
+    {
+      "sentence": "May I borrow your ___, please?",
+      "answer": "pencil",
+      "hint": "铅笔"
+    },
+    {
+      "sentence": "He drew a white cat with a ___.",
+      "answer": "pencil",
+      "hint": "铅笔"
+    },
+    {
+      "sentence": "Do you have a ___ case?",
+      "answer": "pencil",
+      "hint": "铅笔盒"
+    }
+  ],
+  "review": [
+    "复述握铅笔画猫的画面",
+    "记 penc- 小尾巴 + -il",
+    "用铅笔 in pencil",
+    "削铅笔 sharpen a pencil"
+  ],
+  "writeSample": "Please write your name in {{w}}."
+}

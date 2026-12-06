@@ -1,0 +1,204 @@
+{
+  "word": "exercise",
+  "ipaUK": "ˈeksəsaɪz",
+  "ipaUS": "ˈeksərsaɪz",
+  "pos": "n. · v.",
+  "gloss": "锻炼 · 练习",
+  "skin": {
+    "name": "锻炼",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ arc（驱动）+ -ise",
+    "origin": "把力气使出去",
+    "sense": "画面里公园中伸展身体的那群人"
+  },
+  "scene": {
+    "main": "公园草地上几个人一起做着伸展动作，有人在旁边跑动，蓝天和成排的树在背后",
+    "sub": "把力气使出去",
+    "template": "exercise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "exercise",
+      "p": "/ˈeksəsaɪz/",
+      "m": "锻炼"
+    },
+    {
+      "pos": "v.",
+      "w": "exercise",
+      "p": "/ˈeksəsaɪz/",
+      "m": "锻炼"
+    },
+    {
+      "pos": "n.",
+      "w": "exercises",
+      "p": "/ˈeksəsaɪzɪz/",
+      "m": "练习(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "gym",
+      "p": "/dʒɪm/",
+      "m": "健身房"
+    },
+    {
+      "pos": "n.",
+      "w": "training",
+      "p": "/ˈtreɪnɪŋ/",
+      "m": "训练"
+    },
+    {
+      "pos": "n.",
+      "w": "workout",
+      "p": "/ˈwɜːkaʊt/",
+      "m": "锻炼课程"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take exercise",
+      "meaning": "做运动"
+    },
+    {
+      "pattern": "do exercise",
+      "meaning": "做练习"
+    },
+    {
+      "pattern": "physical exercise",
+      "meaning": "体育锻炼"
+    },
+    {
+      "pattern": "exercise book",
+      "meaning": "练习本"
+    },
+    {
+      "pattern": "regular exercise",
+      "meaning": "规律锻炼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He does {{w}} every morning.",
+      "cn": "他每天早上锻炼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Regular {{w}} keeps you healthy.",
+      "cn": "规律锻炼让你健康。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please finish the {{w}}s on page ten.",
+      "cn": "请完成第十页的练习。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Walking is good {{w}} for old people.",
+      "cn": "散步对老人是很好的锻炼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "do exercise 与 take exercise",
+      "text": "做练习用 do，做运动两者皆可。",
+      "wrong": "make exercise",
+      "right": "do exercise"
+    },
+    {
+      "tip": "exercise 作运动不可数",
+      "text": "泛指锻炼不可数。",
+      "wrong": "many exercises of running",
+      "right": "plenty of exercise"
+    },
+    {
+      "tip": "exercise book 是练习本",
+      "text": "练习本是 exercise book。",
+      "wrong": "an exercising book",
+      "right": "an exercise book"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exercise",
+        "锻炼",
+        "regular exercise"
+      ],
+      [
+        "training",
+        "训练",
+        "hard training"
+      ],
+      [
+        "workout",
+        "一次锻炼",
+        "a daily workout"
+      ],
+      [
+        "practice",
+        "练习",
+        "daily practice"
+      ],
+      [
+        "sport",
+        "运动项目",
+        "play a sport"
+      ]
+    ],
+    "chant": "锻炼 exercise，训练 training，练习 practice，运动 sport。"
+  },
+  "fills": [
+    {
+      "sentence": "He does ___ every morning.",
+      "answer": "exercise",
+      "hint": "锻炼"
+    },
+    {
+      "sentence": "Regular ___ keeps you healthy.",
+      "answer": "exercise",
+      "hint": "锻炼"
+    },
+    {
+      "sentence": "Please finish the ___s on page ten.",
+      "answer": "exercise",
+      "hint": "练习"
+    },
+    {
+      "sentence": "Walking is good ___ for old people.",
+      "answer": "exercise",
+      "hint": "锻炼"
+    },
+    {
+      "sentence": "Open your ___ book to page ten.",
+      "answer": "exercise",
+      "hint": "练习"
+    }
+  ],
+  "review": [
+    "复述公园伸展身体的画面",
+    "记 ex- 出 + arc 驱动",
+    "do exercise 做练习",
+    "exercise 作锻炼不可数"
+  ],
+  "writeSample": "He does {{w}} every morning."
+}

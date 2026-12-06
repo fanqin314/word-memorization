@@ -1,0 +1,204 @@
+{
+  "word": "sell",
+  "ipaUK": "sel",
+  "ipaUS": "sel",
+  "pos": "v.",
+  "gloss": "卖 · 出售",
+  "skin": {
+    "name": "卖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "sellan（交付，古英语）",
+    "origin": "把东西交出去换回钱",
+    "sense": "画面里集市摊前递出面包的手"
+  },
+  "scene": {
+    "main": "集市摊位上，女摊贩把一袋面包递给顾客，摊上堆着刚出炉的面包，遮阳棚下满是阳光",
+    "sub": "把东西交出去换钱",
+    "template": "sell",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "sell",
+      "p": "/sel/",
+      "m": "卖"
+    },
+    {
+      "pos": "v.",
+      "w": "sold",
+      "p": "/səʊld/",
+      "m": "卖(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "seller",
+      "p": "/ˈselə/",
+      "m": "卖家"
+    },
+    {
+      "pos": "n.",
+      "w": "sale",
+      "p": "/seɪl/",
+      "m": "销售"
+    },
+    {
+      "pos": "n.",
+      "w": "salesman",
+      "p": "/ˈseɪlzmən/",
+      "m": "销售员"
+    },
+    {
+      "pos": "v.",
+      "w": "buy",
+      "p": "/baɪ/",
+      "m": "买"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sell out",
+      "meaning": "售罄"
+    },
+    {
+      "pattern": "sell well",
+      "meaning": "畅销"
+    },
+    {
+      "pattern": "for sale",
+      "meaning": "待售"
+    },
+    {
+      "pattern": "on sale",
+      "meaning": "打折出售"
+    },
+    {
+      "pattern": "sell at a low price",
+      "meaning": "低价出售"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} fresh bread every morning.",
+      "cn": "他们每天早上卖新鲜面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop {{w}}s books and pens.",
+      "cn": "这家店卖书和笔。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The tickets were {{w}}ld out in an hour.",
+      "cn": "票一小时内就卖光了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This house is for {{w}}.",
+      "cn": "这栋房子待售。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 sold",
+      "text": "sell 的过去式是 sold。",
+      "wrong": "selled",
+      "right": "sold"
+    },
+    {
+      "tip": "sell 与 sale",
+      "text": "动词 sell，名词 sale。",
+      "wrong": "a sell of the house",
+      "right": "the sale of the house"
+    },
+    {
+      "tip": "sell out 是售罄",
+      "text": "售罄用 sell out。",
+      "wrong": "sell off all 语境不同",
+      "right": "sold out"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sell",
+        "卖",
+        "sell bread"
+      ],
+      [
+        "buy",
+        "买",
+        "buy a book"
+      ],
+      [
+        "sale",
+        "销售",
+        "on sale"
+      ],
+      [
+        "trade",
+        "交易",
+        "trade goods"
+      ],
+      [
+        "offer",
+        "提供出售",
+        "offer for sale"
+      ]
+    ],
+    "chant": "卖 sell，买 buy，销售 sale，交易 trade。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ fresh bread every morning.",
+      "answer": "sell",
+      "hint": "卖"
+    },
+    {
+      "sentence": "The shop ___s books and pens.",
+      "answer": "sell",
+      "hint": "卖"
+    },
+    {
+      "sentence": "The tickets were ___ld out in an hour.",
+      "answer": "sell",
+      "hint": "卖光"
+    },
+    {
+      "sentence": "This house is for ___.",
+      "answer": "sale",
+      "hint": "待售"
+    },
+    {
+      "sentence": "He works as a ___sman.",
+      "answer": "sale",
+      "hint": "销售"
+    }
+  ],
+  "review": [
+    "复述集市递面包的画面",
+    "记古英语 sellan 交付",
+    "过去式 sold",
+    "for sale 待售"
+  ],
+  "writeSample": "They {{w}} fresh bread every morning."
+}

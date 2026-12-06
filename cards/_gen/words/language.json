@@ -1,0 +1,204 @@
+{
+  "word": "language",
+  "ipaUK": "ˈlæŋɡwɪdʒ",
+  "ipaUS": "ˈlæŋɡwɪdʒ",
+  "pos": "n.",
+  "gloss": "语言",
+  "skin": {
+    "name": "语言",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "lingu-（舌头）+ -age",
+    "origin": "用舌头发出的一套声音",
+    "sense": "画面里隔着桌子交谈的两个人"
+  },
+  "scene": {
+    "main": "一男一女坐在木桌两侧交谈，桌上摆着水果，两人手势和表情都很投入，暖色墙壁",
+    "sub": "用舌头说出的一套约定声音",
+    "template": "language",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "language",
+      "p": "/ˈlæŋɡwɪdʒ/",
+      "m": "语言"
+    },
+    {
+      "pos": "n.",
+      "w": "languages",
+      "p": "/ˈlæŋɡwɪdʒɪz/",
+      "m": "语言(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "linguistic",
+      "p": "/lɪŋˈɡwɪstɪk/",
+      "m": "语言学的"
+    },
+    {
+      "pos": "n.",
+      "w": "linguist",
+      "p": "/ˈlɪŋɡwɪst/",
+      "m": "语言学家"
+    },
+    {
+      "pos": "n.",
+      "w": "dialect",
+      "p": "/ˈdaɪəlekt/",
+      "m": "方言"
+    },
+    {
+      "pos": "n.",
+      "w": "tongue",
+      "p": "/tʌŋ/",
+      "m": "母语；舌头"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "foreign language",
+      "meaning": "外语"
+    },
+    {
+      "pattern": "body language",
+      "meaning": "肢体语言"
+    },
+    {
+      "pattern": "mother tongue",
+      "meaning": "母语"
+    },
+    {
+      "pattern": "in simple language",
+      "meaning": "用简单的语言"
+    },
+    {
+      "pattern": "language skills",
+      "meaning": "语言能力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "English is a world {{w}}.",
+      "cn": "英语是一门世界性语言。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Learning a foreign {{w}} takes time.",
+      "cn": "学一门外语需要时间。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His body {{w}} told me he was nervous.",
+      "cn": "他的肢体语言告诉我他很紧张。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She speaks three {{w}}s fluently.",
+      "cn": "她能流利地说三种语言。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "语言可数",
+      "text": "具体语言可数，用 a language。",
+      "wrong": "much languages",
+      "right": "many languages"
+    },
+    {
+      "tip": "母语用 tongue",
+      "text": "母语是 mother tongue。",
+      "wrong": "mother language 少用",
+      "right": "mother tongue"
+    },
+    {
+      "tip": "language 不可数指整体",
+      "text": "作为整体概念不可数。",
+      "wrong": "a good language skill",
+      "right": "good language skills"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "language",
+        "语言",
+        "a foreign language"
+      ],
+      [
+        "tongue",
+        "母语",
+        "mother tongue"
+      ],
+      [
+        "dialect",
+        "方言",
+        "a local dialect"
+      ],
+      [
+        "speech",
+        "言语",
+        "free speech"
+      ],
+      [
+        "word",
+        "词",
+        "a new word"
+      ]
+    ],
+    "chant": "语言 language，母语 tongue，方言 dialect，言语 speech。"
+  },
+  "fills": [
+    {
+      "sentence": "English is a world ___.",
+      "answer": "language",
+      "hint": "语言"
+    },
+    {
+      "sentence": "Learning a foreign ___ takes time.",
+      "answer": "language",
+      "hint": "语言"
+    },
+    {
+      "sentence": "His body ___ told me he was nervous.",
+      "answer": "language",
+      "hint": "肢体语言"
+    },
+    {
+      "sentence": "She speaks three ___s fluently.",
+      "answer": "language",
+      "hint": "语言"
+    },
+    {
+      "sentence": "We need good ___ skills.",
+      "answer": "language",
+      "hint": "语言"
+    }
+  ],
+  "review": [
+    "复述隔桌交谈的画面",
+    "记 lingu- 舌头 + -age",
+    "语言可数",
+    "母语 mother tongue"
+  ],
+  "writeSample": "English is a world {{w}}."
+}

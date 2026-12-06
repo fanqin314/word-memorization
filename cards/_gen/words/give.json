@@ -1,0 +1,204 @@
+{
+  "word": "give",
+  "ipaUK": "ɡɪv",
+  "ipaUS": "ɡɪv",
+  "pos": "v.",
+  "gloss": "给 · 赠送",
+  "skin": {
+    "name": "给",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "gefan（给，古英语）",
+    "origin": "把东西交到别人手上",
+    "sense": "画面里孩子递过去的那个动作"
+  },
+  "scene": {
+    "main": "小女孩站在椅子旁，把手里捧着的东西递给坐着的白发老奶奶，屋里有暖光",
+    "sub": "把东西交到别人手上",
+    "template": "give",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "give",
+      "p": "/ɡɪv/",
+      "m": "给"
+    },
+    {
+      "pos": "v.",
+      "w": "gave",
+      "p": "/ɡeɪv/",
+      "m": "给(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "given",
+      "p": "/ˈɡɪvn/",
+      "m": "给(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "gift",
+      "p": "/ɡɪft/",
+      "m": "礼物"
+    },
+    {
+      "pos": "n.",
+      "w": "giving",
+      "p": "/ˈɡɪvɪŋ/",
+      "m": "给予"
+    },
+    {
+      "pos": "v.",
+      "w": "take",
+      "p": "/teɪk/",
+      "m": "拿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "give sb sth",
+      "meaning": "给某人某物"
+    },
+    {
+      "pattern": "give up",
+      "meaning": "放弃"
+    },
+    {
+      "pattern": "give in",
+      "meaning": "让步"
+    },
+    {
+      "pattern": "give away",
+      "meaning": "赠送"
+    },
+    {
+      "pattern": "give a hand",
+      "meaning": "帮个忙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} me a book for my birthday.",
+      "cn": "她生日送了我一本书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} up so easily.",
+      "cn": "不要这么轻易放弃。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} me a hand?",
+      "cn": "你能帮我一下吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} away all his old clothes.",
+      "cn": "他把旧衣服都送人了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "give sb sth 双宾",
+      "text": "给某人某物用双宾结构。",
+      "wrong": "give to me a book",
+      "right": "give me a book"
+    },
+    {
+      "tip": "过去式 gave",
+      "text": "过去式是 gave。",
+      "wrong": "gived",
+      "right": "gave"
+    },
+    {
+      "tip": "give up 是放弃",
+      "text": "放弃用 give up。",
+      "wrong": "give up it",
+      "right": "give it up"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "give",
+        "给",
+        "give me a book"
+      ],
+      [
+        "take",
+        "拿",
+        "take the book"
+      ],
+      [
+        "send",
+        "寄送",
+        "send a letter"
+      ],
+      [
+        "offer",
+        "提供",
+        "offer help"
+      ],
+      [
+        "donate",
+        "捐赠",
+        "donate money"
+      ]
+    ],
+    "chant": "给 give，拿 take，提供 offer，捐赠 donate。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ me a book for my birthday.",
+      "answer": "gave",
+      "hint": "给"
+    },
+    {
+      "sentence": "Do not ___ up so easily.",
+      "answer": "give",
+      "hint": "放弃"
+    },
+    {
+      "sentence": "Can you ___ me a hand?",
+      "answer": "give",
+      "hint": "帮"
+    },
+    {
+      "sentence": "He ___ away all his old clothes.",
+      "answer": "gave",
+      "hint": "送"
+    },
+    {
+      "sentence": "Thank you for your ___ gift.",
+      "answer": "give",
+      "hint": "赠"
+    }
+  ],
+  "review": [
+    "复述孩子递东西给奶奶的画面",
+    "记古英语 gefan",
+    "give sb sth 双宾",
+    "过去式 gave"
+  ],
+  "writeSample": "She {{w}} me a book for my birthday."
+}

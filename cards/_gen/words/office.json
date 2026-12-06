@@ -1,0 +1,204 @@
+{
+  "word": "office",
+  "ipaUK": "ˈɒfɪs",
+  "ipaUS": "ˈɔːfɪs",
+  "pos": "n.",
+  "gloss": "办公室 · 职务",
+  "skin": {
+    "name": "办公室",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "of-（做）+ fic（做）+ -e",
+    "origin": "办事的地方",
+    "sense": "画面里一排电脑前的那间屋子"
+  },
+  "scene": {
+    "main": "开放式办公室里几个人各自坐在电脑前工作，绿植分布在工位之间，落地窗透进白光",
+    "sub": "办事的那间屋子",
+    "template": "office",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "office",
+      "p": "/ˈɒfɪs/",
+      "m": "办公室"
+    },
+    {
+      "pos": "n.",
+      "w": "officer",
+      "p": "/ˈɒfɪsə/",
+      "m": "官员"
+    },
+    {
+      "pos": "adj.",
+      "w": "official",
+      "p": "/əˈfɪʃl/",
+      "m": "官方的"
+    },
+    {
+      "pos": "n.",
+      "w": "official",
+      "p": "/əˈfɪʃl/",
+      "m": "官员"
+    },
+    {
+      "pos": "n.",
+      "w": "offices",
+      "p": "/ˈɒfɪsɪz/",
+      "m": "办公室(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "bureau",
+      "p": "/ˈbjʊərəʊ/",
+      "m": "办事处"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the office",
+      "meaning": "在办公室"
+    },
+    {
+      "pattern": "office hours",
+      "meaning": "办公时间"
+    },
+    {
+      "pattern": "post office",
+      "meaning": "邮局"
+    },
+    {
+      "pattern": "head office",
+      "meaning": "总部"
+    },
+    {
+      "pattern": "take office",
+      "meaning": "就职"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works in a small {{w}}.",
+      "cn": "她在一间小办公室工作。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please come to my {{w}} at ten.",
+      "cn": "请十点来我办公室。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is on the third floor.",
+      "cn": "办公室在三楼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took {{w}} last month.",
+      "cn": "他上个月就职。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the office 有冠词",
+      "text": "在办公室用 in the office。",
+      "wrong": "at office",
+      "right": "in the office"
+    },
+    {
+      "tip": "officer 是人",
+      "text": "officer 指官员或警官。",
+      "wrong": "an office of police",
+      "right": "a police officer"
+    },
+    {
+      "tip": "official 是形容词",
+      "text": "官方的用 official。",
+      "wrong": "an office answer",
+      "right": "an official answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "office",
+        "办公室",
+        "in the office"
+      ],
+      [
+        "officer",
+        "官员",
+        "a police officer"
+      ],
+      [
+        "official",
+        "官方的",
+        "an official visit"
+      ],
+      [
+        "bureau",
+        "办事处",
+        "a travel bureau"
+      ],
+      [
+        "workplace",
+        "工作场所",
+        "a safe workplace"
+      ]
+    ],
+    "chant": "办公室 office，官员 officer，官方的 official，办事处 bureau。"
+  },
+  "fills": [
+    {
+      "sentence": "She works in a small ___.",
+      "answer": "office",
+      "hint": "办公室"
+    },
+    {
+      "sentence": "Please come to my ___ at ten.",
+      "answer": "office",
+      "hint": "办公室"
+    },
+    {
+      "sentence": "The ___ is on the third floor.",
+      "answer": "office",
+      "hint": "办公室"
+    },
+    {
+      "sentence": "He took ___ last month.",
+      "answer": "office",
+      "hint": "就职"
+    },
+    {
+      "sentence": "The ___ial answer came yesterday.",
+      "answer": "off",
+      "hint": "官方"
+    }
+  ],
+  "review": [
+    "复述开放式办公室的画面",
+    "记 of- + fic 做",
+    "in the office",
+    "officer 指人"
+  ],
+  "writeSample": "She works in a small {{w}}."
+}

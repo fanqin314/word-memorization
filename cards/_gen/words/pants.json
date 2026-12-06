@@ -1,0 +1,204 @@
+{
+  "word": "pants",
+  "ipaUK": "pænts",
+  "ipaUS": "pænts",
+  "pos": "n.",
+  "gloss": "裤子 · 长裤",
+  "skin": {
+    "name": "长裤",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "Pantalone（威尼斯剧中的老翁）",
+    "origin": "那种盖住双腿的衣物",
+    "sense": "画面里挂在墙上的那条长裤"
+  },
+  "scene": {
+    "main": "一条深蓝色的长裤挂在高处的墙钩上，裤脚笔直垂着，地板上摆着一双鞋，旁边有盆栽",
+    "sub": "盖住双腿的衣物",
+    "template": "pants",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pants",
+      "p": "/pænts/",
+      "m": "长裤"
+    },
+    {
+      "pos": "n.",
+      "w": "trousers",
+      "p": "/ˈtraʊzəz/",
+      "m": "裤子(英式)"
+    },
+    {
+      "pos": "n.",
+      "w": "jeans",
+      "p": "/dʒiːnz/",
+      "m": "牛仔裤"
+    },
+    {
+      "pos": "n.",
+      "w": "shorts",
+      "p": "/ʃɔːts/",
+      "m": "短裤"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一条(量词)"
+    },
+    {
+      "pos": "n.",
+      "w": "skirt",
+      "p": "/skɜːt/",
+      "m": "裙子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of pants",
+      "meaning": "一条裤子"
+    },
+    {
+      "pattern": "short pants",
+      "meaning": "短裤"
+    },
+    {
+      "pattern": "put on pants",
+      "meaning": "穿上裤子"
+    },
+    {
+      "pattern": "pants pocket",
+      "meaning": "裤兜"
+    },
+    {
+      "pattern": "wear pants",
+      "meaning": "穿裤子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a new pair of {{w}}.",
+      "cn": "他买了一条新裤子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These {{w}} are too long for me.",
+      "cn": "这条裤子对我来说太长了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Your {{w}} are on the chair.",
+      "cn": "你的裤子在椅子上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put her keys in her {{w}} pocket.",
+      "cn": "她把钥匙放进裤兜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pants 是复数",
+      "text": "裤子成对，谓语用 are。",
+      "wrong": "The pants is new",
+      "right": "The pants are new"
+    },
+    {
+      "tip": "量词用 a pair of",
+      "text": "一条裤子是 a pair of pants。",
+      "wrong": "a pants",
+      "right": "a pair of pants"
+    },
+    {
+      "tip": "英式用 trousers",
+      "text": "英国多说 trousers。",
+      "wrong": "trousers 美式指长裤",
+      "right": "pants"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pants",
+        "长裤",
+        "a pair of pants"
+      ],
+      [
+        "trousers",
+        "裤子(英)",
+        "a pair of trousers"
+      ],
+      [
+        "jeans",
+        "牛仔裤",
+        "blue jeans"
+      ],
+      [
+        "shorts",
+        "短裤",
+        "a pair of shorts"
+      ],
+      [
+        "skirt",
+        "裙子",
+        "a long skirt"
+      ]
+    ],
+    "chant": "长裤 pants，裤子 trousers，牛仔裤 jeans，短裤 shorts。"
+  },
+  "fills": [
+    {
+      "sentence": "He bought a new pair of ___.",
+      "answer": "pants",
+      "hint": "裤子"
+    },
+    {
+      "sentence": "These ___ are too long for me.",
+      "answer": "pants",
+      "hint": "裤子"
+    },
+    {
+      "sentence": "Your ___ are on the chair.",
+      "answer": "pants",
+      "hint": "裤子"
+    },
+    {
+      "sentence": "She put her keys in her ___ pocket.",
+      "answer": "pants",
+      "hint": "裤兜"
+    },
+    {
+      "sentence": "He wears blue ___s every day.",
+      "answer": "jean",
+      "hint": "牛仔裤"
+    }
+  ],
+  "review": [
+    "复述挂墙上长裤的画面",
+    "记来自 Pantalone",
+    "pants 是复数",
+    "a pair of pants"
+  ],
+  "writeSample": "He bought a new pair of {{w}}."
+}

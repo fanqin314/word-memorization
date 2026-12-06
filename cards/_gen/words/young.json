@@ -1,0 +1,204 @@
+{
+  "word": "young",
+  "ipaUK": "jʌŋ",
+  "ipaUS": "jʌŋ",
+  "pos": "adj.",
+  "gloss": "年轻的 · 幼小的",
+  "skin": {
+    "name": "年轻的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "jung（年轻，古日耳曼语）",
+    "origin": "年纪还小的",
+    "sense": "画面里蜷在床上蹭着大猫的那只小猫"
+  },
+  "scene": {
+    "main": "一只橘色虎斑猫蜷在蓝白格纹被上睡着，旁边一只小猫把脑袋蹭向它的脸颊",
+    "sub": "年纪还小",
+    "template": "young",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "young",
+      "p": "/jʌŋ/",
+      "m": "年轻的"
+    },
+    {
+      "pos": "n.",
+      "w": "youth",
+      "p": "/juːθ/",
+      "m": "青春"
+    },
+    {
+      "pos": "adj.",
+      "w": "younger",
+      "p": "/ˈjʌŋɡə/",
+      "m": "更年轻的"
+    },
+    {
+      "pos": "adj.",
+      "w": "youthful",
+      "p": "/ˈjuːθfl/",
+      "m": "有青春气息的"
+    },
+    {
+      "pos": "n.",
+      "w": "youngster",
+      "p": "/ˈjʌŋstə/",
+      "m": "年轻人"
+    },
+    {
+      "pos": "adj.",
+      "w": "old",
+      "p": "/əʊld/",
+      "m": "年老的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "young people",
+      "meaning": "年轻人"
+    },
+    {
+      "pattern": "the young",
+      "meaning": "年轻人(全体)"
+    },
+    {
+      "pattern": "young at heart",
+      "meaning": "心态年轻"
+    },
+    {
+      "pattern": "a young tree",
+      "meaning": "小树"
+    },
+    {
+      "pattern": "young children",
+      "meaning": "幼童"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is too {{w}} to go alone.",
+      "cn": "她太小了，不能独自去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} people love this kind of music.",
+      "cn": "年轻人喜欢这类音乐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is three years {{w}}er than me.",
+      "cn": "他比我小三岁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cat played with her {{w}}.",
+      "cn": "那只猫和她的幼崽一起玩。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级 younger",
+      "text": "比较级是 younger。",
+      "wrong": "more young",
+      "right": "younger"
+    },
+    {
+      "tip": "the young 指群体",
+      "text": "the young 指年轻人全体。",
+      "wrong": "the youngs",
+      "right": "the young"
+    },
+    {
+      "tip": "young 与 youthful",
+      "text": "young 指年龄，youthful 指显年轻。",
+      "wrong": "a young face 指年纪小",
+      "right": "a youthful face"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "young",
+        "年轻的",
+        "a young man"
+      ],
+      [
+        "old",
+        "年老的",
+        "an old tree"
+      ],
+      [
+        "youth",
+        "青春",
+        "in his youth"
+      ],
+      [
+        "youngster",
+        "年轻人",
+        "a lively youngster"
+      ],
+      [
+        "junior",
+        "年少的",
+        "a junior clerk"
+      ]
+    ],
+    "chant": "年轻 young，年老 old，青春 youth，年少 junior。"
+  },
+  "fills": [
+    {
+      "sentence": "She is too ___ to go alone.",
+      "answer": "young",
+      "hint": "年轻"
+    },
+    {
+      "sentence": "___ people love this kind of music.",
+      "answer": "Young",
+      "hint": "年轻"
+    },
+    {
+      "sentence": "He is three years ___er than me.",
+      "answer": "young",
+      "hint": "年轻"
+    },
+    {
+      "sentence": "The cat played with her ___.",
+      "answer": "young",
+      "hint": "幼崽"
+    },
+    {
+      "sentence": "He looks ___ful for his age.",
+      "answer": "youth",
+      "hint": "有青春气息"
+    }
+  ],
+  "review": [
+    "复述小猫蹭大猫的画面",
+    "记古日耳曼语 jung",
+    "比较级 younger",
+    "the young 指群体"
+  ],
+  "writeSample": "She is too {{w}} to go alone."
+}

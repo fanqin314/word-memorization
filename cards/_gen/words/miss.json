@@ -1,0 +1,204 @@
+{
+  "word": "miss",
+  "ipaUK": "mɪs",
+  "ipaUS": "mɪs",
+  "pos": "v. · n.",
+  "gloss": "错过 · 想念",
+  "skin": {
+    "name": "错过",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "missan（错过，古英语）",
+    "origin": "本该碰上却没碰上",
+    "sense": "画面里追着公交跑的那个人"
+  },
+  "scene": {
+    "main": "男人在街边拎着包快步追向刚启动的公交车，车轮扬起影子，路面被阳光照白",
+    "sub": "本该碰上却没碰上",
+    "template": "miss",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "miss",
+      "p": "/mɪs/",
+      "m": "错过"
+    },
+    {
+      "pos": "v.",
+      "w": "miss",
+      "p": "/mɪs/",
+      "m": "想念"
+    },
+    {
+      "pos": "adj.",
+      "w": "missing",
+      "p": "/ˈmɪsɪŋ/",
+      "m": "缺失的"
+    },
+    {
+      "pos": "n.",
+      "w": "loss",
+      "p": "/lɒs/",
+      "m": "损失"
+    },
+    {
+      "pos": "adj.",
+      "w": "missed",
+      "p": "/mɪst/",
+      "m": "错过的"
+    },
+    {
+      "pos": "v.",
+      "w": "catch",
+      "p": "/kætʃ/",
+      "m": "赶上"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "miss the bus",
+      "meaning": "错过公交"
+    },
+    {
+      "pattern": "miss a chance",
+      "meaning": "错过机会"
+    },
+    {
+      "pattern": "miss out on",
+      "meaning": "错过"
+    },
+    {
+      "pattern": "miss sb very much",
+      "meaning": "很想某人"
+    },
+    {
+      "pattern": "miss the point",
+      "meaning": "没抓住要点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ran but still {{w}}ed the train.",
+      "cn": "他跑过去还是错过了火车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} my family very much.",
+      "cn": "我非常想念家人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Hurry up, or we will {{w}} the bus.",
+      "cn": "快点，不然我们要错过公交了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} this chance to learn.",
+      "cn": "别错过这个学习的机会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "miss 有两个意思",
+      "text": "错过与想念是同一词。",
+      "wrong": "I miss to see you",
+      "right": "I miss seeing you"
+    },
+    {
+      "tip": "miss doing",
+      "text": "错过做某事用动名词。",
+      "wrong": "miss to catch",
+      "right": "miss catching"
+    },
+    {
+      "tip": "missing 是形容词",
+      "text": "丢失的是 missing。",
+      "wrong": "a miss child",
+      "right": "a missing child"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "miss",
+        "错过",
+        "miss the bus"
+      ],
+      [
+        "lose",
+        "丢失",
+        "lose the key"
+      ],
+      [
+        "catch",
+        "赶上",
+        "catch the bus"
+      ],
+      [
+        "long for",
+        "渴望",
+        "long for home"
+      ],
+      [
+        "absence",
+        "缺席",
+        "in his absence"
+      ]
+    ],
+    "chant": "错过 miss，丢失 lose，赶上 catch，渴望 long for。"
+  },
+  "fills": [
+    {
+      "sentence": "He ran but still ___ed the train.",
+      "answer": "miss",
+      "hint": "错过"
+    },
+    {
+      "sentence": "I ___ my family very much.",
+      "answer": "miss",
+      "hint": "想念"
+    },
+    {
+      "sentence": "Hurry up, or we will ___ the bus.",
+      "answer": "miss",
+      "hint": "错过"
+    },
+    {
+      "sentence": "Do not ___ this chance to learn.",
+      "answer": "miss",
+      "hint": "错过"
+    },
+    {
+      "sentence": "The police are looking for a ___ing child.",
+      "answer": "miss",
+      "hint": "失踪"
+    }
+  ],
+  "review": [
+    "复述追公交的画面",
+    "记古英语 missan",
+    "错过与想念同一词",
+    "miss doing 用动名词"
+  ],
+  "writeSample": "He ran but still {{w}}ed the train."
+}

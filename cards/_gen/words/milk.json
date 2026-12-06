@@ -1,0 +1,204 @@
+{
+  "word": "milk",
+  "ipaUK": "mɪlk",
+  "ipaUS": "mɪlk",
+  "pos": "n. · v.",
+  "gloss": "牛奶 · 挤奶",
+  "skin": {
+    "name": "牛奶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "melg-（挤奶，古印欧词根）",
+    "origin": "从母牛身上挤出的白色汁液",
+    "sense": "画面里男孩把奶倒进麦片碗"
+  },
+  "scene": {
+    "main": "男孩坐在窗边桌前，把瓶子里的牛奶倒进装着麦片的碗里，阳光落在桌面上",
+    "sub": "从母畜身上挤出的汁液",
+    "template": "milk",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "milk",
+      "p": "/mɪlk/",
+      "m": "牛奶"
+    },
+    {
+      "pos": "v.",
+      "w": "milk",
+      "p": "/mɪlk/",
+      "m": "挤奶"
+    },
+    {
+      "pos": "n.",
+      "w": "milky",
+      "p": "/ˈmɪlki/",
+      "m": "乳白的"
+    },
+    {
+      "pos": "n.",
+      "w": "milking",
+      "p": "/ˈmɪlkɪŋ/",
+      "m": "挤奶"
+    },
+    {
+      "pos": "n.",
+      "w": "dairy",
+      "p": "/ˈdeəri/",
+      "m": "乳品"
+    },
+    {
+      "pos": "n.",
+      "w": "milkman",
+      "p": "/ˈmɪlkmən/",
+      "m": "送奶工"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a glass of milk",
+      "meaning": "一杯牛奶"
+    },
+    {
+      "pattern": "milk powder",
+      "meaning": "奶粉"
+    },
+    {
+      "pattern": "fresh milk",
+      "meaning": "鲜奶"
+    },
+    {
+      "pattern": "milk tea",
+      "meaning": "奶茶"
+    },
+    {
+      "pattern": "drink milk",
+      "meaning": "喝牛奶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He drinks a glass of {{w}} every morning.",
+      "cn": "他每天早上喝一杯牛奶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please buy some {{w}} on your way home.",
+      "cn": "回家路上请买些牛奶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like {{w}} or juice?",
+      "cn": "你想要牛奶还是果汁？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The farmer {{w}}s the cows at five.",
+      "cn": "农夫五点给奶牛挤奶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "牛奶不可数",
+      "text": "液体不加 a，用 a glass of。",
+      "wrong": "a milk",
+      "right": "a glass of milk"
+    },
+    {
+      "tip": "动词是挤奶",
+      "text": "milk 作动词指挤奶。",
+      "wrong": "milk the bottle",
+      "right": "milk the cow"
+    },
+    {
+      "tip": "dairy 是乳品",
+      "text": "乳制品总称用 dairy。",
+      "wrong": "milk products shop",
+      "right": "dairy products"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "milk",
+        "牛奶",
+        "a glass of milk"
+      ],
+      [
+        "dairy",
+        "乳品",
+        "dairy products"
+      ],
+      [
+        "cream",
+        "奶油",
+        "fresh cream"
+      ],
+      [
+        "butter",
+        "黄油",
+        "a piece of butter"
+      ],
+      [
+        "cheese",
+        "奶酪",
+        "a slice of cheese"
+      ]
+    ],
+    "chant": "牛奶 milk，乳品 dairy，奶油 cream，黄油 butter。"
+  },
+  "fills": [
+    {
+      "sentence": "He drinks a glass of ___ every morning.",
+      "answer": "milk",
+      "hint": "牛奶"
+    },
+    {
+      "sentence": "Please buy some ___ on your way home.",
+      "answer": "milk",
+      "hint": "牛奶"
+    },
+    {
+      "sentence": "Would you like ___ or juice?",
+      "answer": "milk",
+      "hint": "牛奶"
+    },
+    {
+      "sentence": "The farmer ___s the cows at five.",
+      "answer": "milk",
+      "hint": "挤奶"
+    },
+    {
+      "sentence": "I put ___ in my coffee.",
+      "answer": "milk",
+      "hint": "牛奶"
+    }
+  ],
+  "review": [
+    "复述男孩倒牛奶的画面",
+    "记 melg- 挤奶词根",
+    "牛奶不可数 用 a glass of",
+    "milk 作动词是挤奶"
+  ],
+  "writeSample": "He drinks a glass of {{w}} every morning."
+}

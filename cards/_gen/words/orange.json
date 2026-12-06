@@ -1,0 +1,204 @@
+{
+  "word": "orange",
+  "ipaUK": "ˈɒrɪndʒ",
+  "ipaUS": "ˈɔːrɪndʒ",
+  "pos": "n. · adj.",
+  "gloss": "橙子 · 橙色的",
+  "skin": {
+    "name": "橙子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "narang（橙，梵语）",
+    "origin": "树上结的橙色果",
+    "sense": "画面里正在被剥开的那一颗"
+  },
+  "scene": {
+    "main": "女孩坐在桌前，手指正把一颗橙子的皮剥开，桌上一篮橙子，橙色的果汁流到碟子里",
+    "sub": "树上结的橙色果实",
+    "template": "orange",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "orange",
+      "p": "/ˈɒrɪndʒ/",
+      "m": "橙子"
+    },
+    {
+      "pos": "n.",
+      "w": "oranges",
+      "p": "/ˈɒrɪndʒɪz/",
+      "m": "橙子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "juice",
+      "p": "/dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "adj.",
+      "w": "orange",
+      "p": "/ˈɒrɪndʒ/",
+      "m": "橙色的"
+    },
+    {
+      "pos": "n.",
+      "w": "lemon",
+      "p": "/ˈlemən/",
+      "m": "柠檬"
+    },
+    {
+      "pos": "n.",
+      "w": "tangerine",
+      "p": "/ˌtændʒəˈriːn/",
+      "m": "橘子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "orange juice",
+      "meaning": "橙汁"
+    },
+    {
+      "pattern": "a slice of orange",
+      "meaning": "一片橙子"
+    },
+    {
+      "pattern": "peel an orange",
+      "meaning": "剥橙子"
+    },
+    {
+      "pattern": "orange peel",
+      "meaning": "橙皮"
+    },
+    {
+      "pattern": "a glass of orange juice",
+      "meaning": "一杯橙汁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She peeled an {{w}} for her son.",
+      "cn": "她给儿子剥了一个橙子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I drink {{w}} juice every morning.",
+      "cn": "我每天早上喝橙汁。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like an {{w}} or an apple?",
+      "cn": "你要橙子还是苹果？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s on the table are very sweet.",
+      "cn": "桌上的橙子很甜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "orange 以元音开头，用 an。",
+      "wrong": "a orange",
+      "right": "an orange"
+    },
+    {
+      "tip": "橙汁不可数",
+      "text": "果汁不可数，用 a glass of。",
+      "wrong": "an orange juice",
+      "right": "a glass of orange juice"
+    },
+    {
+      "tip": "orange 也指颜色",
+      "text": "指颜色时是形容词。",
+      "wrong": "an orange colour fruit",
+      "right": "an orange fruit"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "orange",
+        "橙子",
+        "an orange"
+      ],
+      [
+        "lemon",
+        "柠檬",
+        "a sour lemon"
+      ],
+      [
+        "tangerine",
+        "橘子",
+        "a sweet tangerine"
+      ],
+      [
+        "grapefruit",
+        "柚子",
+        "a pink grapefruit"
+      ],
+      [
+        "juice",
+        "果汁",
+        "orange juice"
+      ]
+    ],
+    "chant": "橙子 orange，柠檬 lemon，橘子 tangerine，果汁 juice。"
+  },
+  "fills": [
+    {
+      "sentence": "She peeled an ___ for her son.",
+      "answer": "orange",
+      "hint": "橙子"
+    },
+    {
+      "sentence": "I drink ___ juice every morning.",
+      "answer": "orange",
+      "hint": "橙汁"
+    },
+    {
+      "sentence": "Would you like an ___ or an apple?",
+      "answer": "orange",
+      "hint": "橙子"
+    },
+    {
+      "sentence": "The ___s on the table are very sweet.",
+      "answer": "orange",
+      "hint": "橙子"
+    },
+    {
+      "sentence": "He gave me a slice of ___.",
+      "answer": "orange",
+      "hint": "橙子"
+    }
+  ],
+  "review": [
+    "复述剥橙子的画面",
+    "记梵语 narang",
+    "元音前用 an orange",
+    "橙汁不可数"
+  ],
+  "writeSample": "She peeled an {{w}} for her son."
+}

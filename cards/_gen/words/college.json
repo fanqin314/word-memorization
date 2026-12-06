@@ -1,0 +1,204 @@
+{
+  "word": "college",
+  "ipaUK": "ˈkɒlɪdʒ",
+  "ipaUS": "ˈkɑːlɪdʒ",
+  "pos": "n.",
+  "gloss": "学院 · 大学",
+  "skin": {
+    "name": "学院",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "col-（共同）+ leg（选派）+ -e",
+    "origin": "被共同选在一起求学的一群人",
+    "sense": "画面里台阶上那群读书的学生"
+  },
+  "scene": {
+    "main": "砖砌的教学楼前，一群学生坐在台阶和长椅上读书交谈，绿树和阳光填满背景",
+    "sub": "同被选来一起求学的人",
+    "template": "college",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "college",
+      "p": "/ˈkɒlɪdʒ/",
+      "m": "学院"
+    },
+    {
+      "pos": "n.",
+      "w": "colleges",
+      "p": "/ˈkɒlɪdʒz/",
+      "m": "学院(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "university",
+      "p": "/ˌjuːnɪˈvɜːsəti/",
+      "m": "大学"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "adj.",
+      "w": "collegiate",
+      "p": "/kəˈliːdʒiət/",
+      "m": "大学的"
+    },
+    {
+      "pos": "n.",
+      "w": "campus",
+      "p": "/ˈkæmpəs/",
+      "m": "校园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to college",
+      "meaning": "上大学"
+    },
+    {
+      "pattern": "college student",
+      "meaning": "大学生"
+    },
+    {
+      "pattern": "at college",
+      "meaning": "在大学读书"
+    },
+    {
+      "pattern": "a college degree",
+      "meaning": "大学学位"
+    },
+    {
+      "pattern": "college entrance exam",
+      "meaning": "高考"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} student now.",
+      "cn": "她现在是个大学生了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He went to {{w}} at eighteen.",
+      "cn": "他十八岁上了大学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They met at {{w}} in 2019.",
+      "cn": "他们2019年在大学相识。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} has a large library.",
+      "cn": "我们学院有一个很大的图书馆。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to college 无冠词",
+      "text": "上大学是 go to college。",
+      "wrong": "go to the college",
+      "right": "go to college"
+    },
+    {
+      "tip": "college 与 university",
+      "text": "college 多为学院，university 为综合大学。",
+      "wrong": "a college with many faculties",
+      "right": "a university"
+    },
+    {
+      "tip": "at college 指在读",
+      "text": "在读大学是 at college。",
+      "wrong": "in college 美式也用",
+      "right": "at college"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "college",
+        "学院",
+        "go to college"
+      ],
+      [
+        "university",
+        "大学",
+        "a famous university"
+      ],
+      [
+        "campus",
+        "校园",
+        "on campus"
+      ],
+      [
+        "school",
+        "学校",
+        "a high school"
+      ],
+      [
+        "academy",
+        "专科院校",
+        "a military academy"
+      ]
+    ],
+    "chant": "学院 college，大学 university，校园 campus，学校 school。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a ___ student now.",
+      "answer": "college",
+      "hint": "大学"
+    },
+    {
+      "sentence": "He went to ___ at eighteen.",
+      "answer": "college",
+      "hint": "大学"
+    },
+    {
+      "sentence": "They met at ___ in 2019.",
+      "answer": "college",
+      "hint": "大学"
+    },
+    {
+      "sentence": "Our ___ has a large library.",
+      "answer": "college",
+      "hint": "学院"
+    },
+    {
+      "sentence": "He is on ___ at the moment.",
+      "answer": "college",
+      "hint": "在读"
+    }
+  ],
+  "review": [
+    "复述台阶上读书学生的画面",
+    "记 col- 共同 + leg 选派",
+    "go to college 无冠词",
+    "区分 college / university"
+  ],
+  "writeSample": "She is a {{w}} student now."
+}

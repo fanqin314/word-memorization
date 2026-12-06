@@ -1,0 +1,204 @@
+{
+  "word": "invite",
+  "ipaUK": "ɪnˈvaɪt",
+  "ipaUS": "ɪnˈvaɪt",
+  "pos": "v.",
+  "gloss": "邀请 · 招致",
+  "skin": {
+    "name": "邀请",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "in-（向内）+ vit（来）",
+    "origin": "请人到自己这边来",
+    "sense": "画面里门口迎客的那个动作"
+  },
+  "scene": {
+    "main": "一男一女站在敞开的门口，屋里的女主人抬手招呼他们进来，餐桌上已摆好餐具",
+    "sub": "请人到这边来",
+    "template": "invite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "invite",
+      "p": "/ɪnˈvaɪt/",
+      "m": "邀请"
+    },
+    {
+      "pos": "n.",
+      "w": "invitation",
+      "p": "/ˌɪnvɪˈteɪʃn/",
+      "m": "邀请函"
+    },
+    {
+      "pos": "v.",
+      "w": "invited",
+      "p": "/ɪnˈvaɪtɪd/",
+      "m": "邀请(过去式)"
+    },
+    {
+      "pos": "adj.",
+      "w": "inviting",
+      "p": "/ɪnˈvaɪtɪŋ/",
+      "m": "诱人的"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "n.",
+      "w": "host",
+      "p": "/həʊst/",
+      "m": "主人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "invite sb to",
+      "meaning": "邀请某人去"
+    },
+    {
+      "pattern": "invite sb to do",
+      "meaning": "邀请某人做"
+    },
+    {
+      "pattern": "accept an invitation",
+      "meaning": "接受邀请"
+    },
+    {
+      "pattern": "turn down an invitation",
+      "meaning": "拒绝邀请"
+    },
+    {
+      "pattern": "a wedding invitation",
+      "meaning": "婚礼请柬"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d us to their wedding.",
+      "cn": "他们邀请我们参加婚礼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I would like to {{w}} you to dinner.",
+      "cn": "我想请你吃晚饭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thank you for your {{w}}ation.",
+      "cn": "谢谢你的邀请。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d me to stay for the night.",
+      "cn": "她邀请我留下来过夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "invite sb to do",
+      "text": "邀请某人做某事用 to do。",
+      "wrong": "invite him go",
+      "right": "invite him to go"
+    },
+    {
+      "tip": "名词是 invitation",
+      "text": "名词形式是 invitation。",
+      "wrong": "a nice invite 少用",
+      "right": "a nice invitation"
+    },
+    {
+      "tip": "invite 不接 for 人",
+      "text": "邀请某人到某地用 invite to。",
+      "wrong": "invite for the party",
+      "right": "invite to the party"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "invite",
+        "邀请",
+        "invite a friend"
+      ],
+      [
+        "invitation",
+        "邀请函",
+        "send an invitation"
+      ],
+      [
+        "welcome",
+        "欢迎",
+        "welcome the guest"
+      ],
+      [
+        "ask",
+        "请",
+        "ask him in"
+      ],
+      [
+        "host",
+        "主办",
+        "host a party"
+      ]
+    ],
+    "chant": "邀请 invite，邀请函 invitation，欢迎 welcome，主办 host。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___d us to their wedding.",
+      "answer": "invite",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "I would like to ___ you to dinner.",
+      "answer": "invite",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "Thank you for your ___ation.",
+      "answer": "invite",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "She ___d me to stay for the night.",
+      "answer": "invite",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "It was an ___ing offer.",
+      "answer": "invite",
+      "hint": "诱人"
+    }
+  ],
+  "review": [
+    "复述门口迎客的画面",
+    "记 in- 向内 + vit 来",
+    "invite sb to do",
+    "名词 invitation"
+  ],
+  "writeSample": "They {{w}}d us to their wedding."
+}

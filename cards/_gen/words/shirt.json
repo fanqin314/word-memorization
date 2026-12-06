@@ -1,0 +1,204 @@
+{
+  "word": "shirt",
+  "ipaUK": "ʃɜːt",
+  "ipaUS": "ʃɜːrt",
+  "pos": "n.",
+  "gloss": "衬衫",
+  "skin": {
+    "name": "衬衫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "skyrta（短衣，古诺斯语）",
+    "origin": "罩在上身的那件",
+    "sense": "画面里正被穿上的那件浅蓝"
+  },
+  "scene": {
+    "main": "男人站在敞开的衣柜前，正把一件浅蓝色衬衫往身上穿，手指扣着领口，室内光线安静",
+    "sub": "罩在上身的那件短衣",
+    "template": "shirt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shirt",
+      "p": "/ʃɜːt/",
+      "m": "衬衫"
+    },
+    {
+      "pos": "n.",
+      "w": "shirts",
+      "p": "/ʃɜːts/",
+      "m": "衬衫(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "T-shirt",
+      "p": "/ˈtiː ʃɜːt/",
+      "m": "T恤"
+    },
+    {
+      "pos": "n.",
+      "w": "skirt",
+      "p": "/skɜːt/",
+      "m": "裙子"
+    },
+    {
+      "pos": "n.",
+      "w": "collar",
+      "p": "/ˈkɒlə/",
+      "m": "衣领"
+    },
+    {
+      "pos": "n.",
+      "w": "sleeve",
+      "p": "/sliːv/",
+      "m": "袖子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a white shirt",
+      "meaning": "白衬衫"
+    },
+    {
+      "pattern": "put on a shirt",
+      "meaning": "穿上衬衫"
+    },
+    {
+      "pattern": "shirt pocket",
+      "meaning": "衬衫口袋"
+    },
+    {
+      "pattern": "a dress shirt",
+      "meaning": "礼服衬衫"
+    },
+    {
+      "pattern": "rolled-up sleeves",
+      "meaning": "卷起的袖子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore a white {{w}} to the meeting.",
+      "cn": "他穿了件白衬衫去开会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} is too small for me.",
+      "cn": "这件衬衫对我来说太小了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Your {{w}} needs ironing.",
+      "cn": "你的衬衫需要熨一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought two {{w}}s for her father.",
+      "cn": "她给父亲买了两件衬衫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shirt 与 skirt",
+      "text": "shirt 衬衫，skirt 裙子。",
+      "wrong": "a blue skirt 指裙子",
+      "right": "a blue shirt"
+    },
+    {
+      "tip": "T-shirt 带连字符",
+      "text": "T恤写作 T-shirt。",
+      "wrong": "T shirt 也可",
+      "right": "T-shirt"
+    },
+    {
+      "tip": "复数是 shirts",
+      "text": "复数加 s。",
+      "wrong": "two shirt",
+      "right": "two shirts"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shirt",
+        "衬衫",
+        "a white shirt"
+      ],
+      [
+        "T-shirt",
+        "T恤",
+        "a cotton T-shirt"
+      ],
+      [
+        "skirt",
+        "裙子",
+        "a long skirt"
+      ],
+      [
+        "coat",
+        "外套",
+        "a warm coat"
+      ],
+      [
+        "sweater",
+        "毛衣",
+        "a wool sweater"
+      ]
+    ],
+    "chant": "衬衫 shirt，T恤 T-shirt，裙子 skirt，外套 coat。"
+  },
+  "fills": [
+    {
+      "sentence": "He wore a white ___ to the meeting.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    },
+    {
+      "sentence": "This ___ is too small for me.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    },
+    {
+      "sentence": "Your ___ needs ironing.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    },
+    {
+      "sentence": "She bought two ___s for her father.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    },
+    {
+      "sentence": "He rolled up his ___ sleeves.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    }
+  ],
+  "review": [
+    "复述衣柜前穿衬衫的画面",
+    "记古诺斯语 skyrta",
+    "shirt 与 skirt 不同",
+    "T恤 T-shirt"
+  ],
+  "writeSample": "He wore a white {{w}} to the meeting."
+}

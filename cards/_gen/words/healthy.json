@@ -1,0 +1,204 @@
+{
+  "word": "healthy",
+  "ipaUK": "ˈhelθi",
+  "ipaUS": "ˈhelθi",
+  "pos": "adj.",
+  "gloss": "健康的 · 有益健康的",
+  "skin": {
+    "name": "健康的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "heal（痊愈）+ -th + -y",
+    "origin": "身体完好没有病的",
+    "sense": "画面里沿湖跑步的那个身影"
+  },
+  "scene": {
+    "main": "女人沿湖边小路跑步，扎着马尾，蓝色上衣，两旁是绿树和远山，阳光铺在水面",
+    "sub": "身体完好没有不适",
+    "template": "healthy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "healthy",
+      "p": "/ˈhelθi/",
+      "m": "健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "health",
+      "p": "/helθ/",
+      "m": "健康"
+    },
+    {
+      "pos": "adv.",
+      "w": "healthily",
+      "p": "/ˈhelθɪli/",
+      "m": "健康地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unhealthy",
+      "p": "/ʌnˈhelθi/",
+      "m": "不健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "healthcare",
+      "p": "/ˈhelθkeə/",
+      "m": "医疗保健"
+    },
+    {
+      "pos": "adj.",
+      "w": "fit",
+      "p": "/fɪt/",
+      "m": "体格好的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a healthy diet",
+      "meaning": "健康饮食"
+    },
+    {
+      "pattern": "keep healthy",
+      "meaning": "保持健康"
+    },
+    {
+      "pattern": "healthy lifestyle",
+      "meaning": "健康的生活方式"
+    },
+    {
+      "pattern": "healthy food",
+      "meaning": "健康食品"
+    },
+    {
+      "pattern": "in good health",
+      "meaning": "身体好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Running every day keeps him {{w}}.",
+      "cn": "每天跑步让他保持健康。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should eat more {{w}} food.",
+      "cn": "我们应当多吃健康食品。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} lifestyle is worth learning.",
+      "cn": "她健康的生活方式值得学习。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children look strong and {{w}}.",
+      "cn": "孩子们看起来强壮健康。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "healthy 修饰人或食物",
+      "text": "人健康、食物有益健康都用 healthy。",
+      "wrong": "a health body",
+      "right": "a healthy body"
+    },
+    {
+      "tip": "health 是名词",
+      "text": "名词形式是 health。",
+      "wrong": "in good healthy",
+      "right": "in good health"
+    },
+    {
+      "tip": "healthy 与 fit",
+      "text": "fit 强调体格好，healthy 强调无病。",
+      "wrong": "a fit diet",
+      "right": "a healthy diet"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "healthy",
+        "健康的",
+        "a healthy body"
+      ],
+      [
+        "health",
+        "健康",
+        "in good health"
+      ],
+      [
+        "fit",
+        "体格好的",
+        "keep fit"
+      ],
+      [
+        "strong",
+        "强壮的",
+        "a strong man"
+      ],
+      [
+        "sick",
+        "生病的",
+        "a sick child"
+      ]
+    ],
+    "chant": "健康 health，健康的 healthy，体格好 fit，强壮的 strong。"
+  },
+  "fills": [
+    {
+      "sentence": "Running every day keeps him ___.",
+      "answer": "healthy",
+      "hint": "健康"
+    },
+    {
+      "sentence": "We should eat more ___ food.",
+      "answer": "healthy",
+      "hint": "健康"
+    },
+    {
+      "sentence": "Her ___ lifestyle is worth learning.",
+      "answer": "healthy",
+      "hint": "健康"
+    },
+    {
+      "sentence": "The children look strong and ___.",
+      "answer": "healthy",
+      "hint": "健康"
+    },
+    {
+      "sentence": "Smoking is ___ for you.",
+      "answer": "unhealthy",
+      "hint": "不健康"
+    }
+  ],
+  "review": [
+    "复述沿湖跑步的画面",
+    "记 heal 痊愈 + -th + -y",
+    "名词是 health",
+    "healthy 也修饰食物"
+  ],
+  "writeSample": "Running every day keeps him {{w}}."
+}

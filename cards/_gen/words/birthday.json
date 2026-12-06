@@ -1,0 +1,204 @@
+{
+  "word": "birthday",
+  "ipaUK": "ˈbɜːθdeɪ",
+  "ipaUS": "ˈbɜːrθdeɪ",
+  "pos": "n.",
+  "gloss": "生日",
+  "skin": {
+    "name": "生日",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "birth（出生）+ day（日子）",
+    "origin": "人来到世上的那一天",
+    "sense": "画面里插着蜡烛的那只蛋糕"
+  },
+  "scene": {
+    "main": "一家人围在桌前，蛋糕上插着点燃的蜡烛，老人和孩子一起低头许愿，暖灯照着餐桌",
+    "sub": "出生那天每年重复的日子",
+    "template": "birthday",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "birthday",
+      "p": "/ˈbɜːθdeɪ/",
+      "m": "生日"
+    },
+    {
+      "pos": "n.",
+      "w": "birthdays",
+      "p": "/ˈbɜːθdeɪz/",
+      "m": "生日(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "birth",
+      "p": "/bɜːθ/",
+      "m": "出生"
+    },
+    {
+      "pos": "n.",
+      "w": "birthplace",
+      "p": "/ˈbɜːθpleɪs/",
+      "m": "出生地"
+    },
+    {
+      "pos": "n.",
+      "w": "cake",
+      "p": "/keɪk/",
+      "m": "蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "anniversary",
+      "p": "/ˌænɪˈvɜːsəri/",
+      "m": "周年纪念"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "happy birthday",
+      "meaning": "生日快乐"
+    },
+    {
+      "pattern": "a birthday party",
+      "meaning": "生日聚会"
+    },
+    {
+      "pattern": "a birthday cake",
+      "meaning": "生日蛋糕"
+    },
+    {
+      "pattern": "on my birthday",
+      "meaning": "在我生日那天"
+    },
+    {
+      "pattern": "birthday present",
+      "meaning": "生日礼物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Happy {{w}} to you!",
+      "cn": "祝你生日快乐！"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We held a {{w}} party for her.",
+      "cn": "我们为她办了一个生日聚会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is on the tenth of May.",
+      "cn": "我的生日是五月十日。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He got a new bike on his {{w}}.",
+      "cn": "他生日那天得到一辆新自行车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "某天用 on",
+      "text": "生日当天用 on my birthday。",
+      "wrong": "in my birthday",
+      "right": "on my birthday"
+    },
+    {
+      "tip": "happy birthday 无冠词",
+      "text": "祝词不加 a。",
+      "wrong": "a happy birthday to you",
+      "right": "happy birthday to you"
+    },
+    {
+      "tip": "birthday 是一个词",
+      "text": "写作一个词，不分开。",
+      "wrong": "birth day",
+      "right": "birthday"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "birthday",
+        "生日",
+        "a birthday cake"
+      ],
+      [
+        "birth",
+        "出生",
+        "date of birth"
+      ],
+      [
+        "anniversary",
+        "周年",
+        "a wedding anniversary"
+      ],
+      [
+        "party",
+        "聚会",
+        "a birthday party"
+      ],
+      [
+        "present",
+        "礼物",
+        "a birthday present"
+      ]
+    ],
+    "chant": "生日 birthday，出生 birth，周年 anniversary，礼物 present。"
+  },
+  "fills": [
+    {
+      "sentence": "Happy ___ to you!",
+      "answer": "birthday",
+      "hint": "生日"
+    },
+    {
+      "sentence": "We held a ___ party for her.",
+      "answer": "birthday",
+      "hint": "生日"
+    },
+    {
+      "sentence": "My ___ is on the tenth of May.",
+      "answer": "birthday",
+      "hint": "生日"
+    },
+    {
+      "sentence": "He got a new bike on his ___.",
+      "answer": "birthday",
+      "hint": "生日"
+    },
+    {
+      "sentence": "This is a ___ present for you.",
+      "answer": "birthday",
+      "hint": "生日"
+    }
+  ],
+  "review": [
+    "复述吹蜡烛许愿的画面",
+    "birth 出生 + day 日子",
+    "某天用 on",
+    "happy birthday 不加冠词"
+  ],
+  "writeSample": "Happy {{w}} to you, my dear friend!"
+}

@@ -1,0 +1,204 @@
+{
+  "word": "excited",
+  "ipaUK": "ɪkˈsaɪtɪd",
+  "ipaUS": "ɪkˈsaɪtɪd",
+  "pos": "adj.",
+  "gloss": "兴奋的 · 激动的",
+  "skin": {
+    "name": "兴奋的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ cit（唤起）+ -ed",
+    "origin": "心里的情绪被唤出来",
+    "sense": "画面里冲向帐篷的那个孩子"
+  },
+  "scene": {
+    "main": "湖边营地，孩子张开双臂向汽车后备箱跑过去，父母在旁笑着，背后是山林和静谧的湖",
+    "sub": "心里的情绪被唤起来",
+    "template": "excited",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "excited",
+      "p": "/ɪkˈsaɪtɪd/",
+      "m": "兴奋的"
+    },
+    {
+      "pos": "v.",
+      "w": "excite",
+      "p": "/ɪkˈsaɪt/",
+      "m": "使兴奋"
+    },
+    {
+      "pos": "n.",
+      "w": "excitement",
+      "p": "/ɪkˈsaɪtmənt/",
+      "m": "兴奋"
+    },
+    {
+      "pos": "adj.",
+      "w": "exciting",
+      "p": "/ɪkˈsaɪtɪŋ/",
+      "m": "令人兴奋的"
+    },
+    {
+      "pos": "adv.",
+      "w": "excitedly",
+      "p": "/ɪkˈsaɪtɪdli/",
+      "m": "兴奋地"
+    },
+    {
+      "pos": "adj.",
+      "w": "calm",
+      "p": "/kɑːm/",
+      "m": "平静的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be excited about",
+      "meaning": "对…感到兴奋"
+    },
+    {
+      "pattern": "be excited to do",
+      "meaning": "兴奋地去做"
+    },
+    {
+      "pattern": "an exciting game",
+      "meaning": "一场激动人心的比赛"
+    },
+    {
+      "pattern": "in excitement",
+      "meaning": "兴奋地"
+    },
+    {
+      "pattern": "too excited to sleep",
+      "meaning": "兴奋得睡不着"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children were {{w}} about the trip.",
+      "cn": "孩子们对这次旅行很兴奋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am {{w}} to see you again.",
+      "cn": "再见到你我很激动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The match was really {{w}}ing.",
+      "cn": "那场比赛真让人激动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She jumped up in {{w}}ment.",
+      "cn": "她兴奋地跳了起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "excited 修饰人",
+      "text": "人兴奋用 excited，事令人兴奋用 exciting。",
+      "wrong": "The film was excited",
+      "right": "The film was exciting"
+    },
+    {
+      "tip": "be excited about",
+      "text": "对某事兴奋用 about。",
+      "wrong": "excited for the trip 可口语",
+      "right": "excited about the trip"
+    },
+    {
+      "tip": "excitement 是名词",
+      "text": "兴奋的名词是 excitement。",
+      "wrong": "full of excited",
+      "right": "full of excitement"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "excited",
+        "兴奋的",
+        "I am excited"
+      ],
+      [
+        "exciting",
+        "令人兴奋的",
+        "an exciting film"
+      ],
+      [
+        "nervous",
+        "紧张的",
+        "feel nervous"
+      ],
+      [
+        "thrilled",
+        "非常激动的",
+        "thrilled to hear"
+      ],
+      [
+        "calm",
+        "平静的",
+        "stay calm"
+      ]
+    ],
+    "chant": "兴奋 excited，令人兴奋 exciting，紧张 nervous，平静 calm。"
+  },
+  "fills": [
+    {
+      "sentence": "The children were ___ about the trip.",
+      "answer": "excited",
+      "hint": "兴奋"
+    },
+    {
+      "sentence": "I am ___ to see you again.",
+      "answer": "excited",
+      "hint": "激动"
+    },
+    {
+      "sentence": "The match was really ___ing.",
+      "answer": "excit",
+      "hint": "激动"
+    },
+    {
+      "sentence": "She jumped up in ___ment.",
+      "answer": "excite",
+      "hint": "兴奋"
+    },
+    {
+      "sentence": "He spoke ___ly about the plan.",
+      "answer": "excited",
+      "hint": "兴奋"
+    }
+  ],
+  "review": [
+    "复述冲向帐篷的画面",
+    "记 ex- 出 + cit 唤起",
+    "人 excited 事 exciting",
+    "名词 excitement"
+  ],
+  "writeSample": "The children were {{w}} about the trip."
+}

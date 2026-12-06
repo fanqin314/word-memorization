@@ -1,0 +1,204 @@
+{
+  "word": "cheap",
+  "ipaUK": "tʃiːp",
+  "ipaUS": "tʃiːp",
+  "pos": "adj.",
+  "gloss": "便宜的 · 廉价的",
+  "skin": {
+    "name": "便宜的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "ceap（便宜，古英语）",
+    "origin": "花不了几个钱",
+    "sense": "画面里集市摊上那堆水果"
+  },
+  "scene": {
+    "main": "集市水果摊前，女摊贩正把一筐橙红的水果摆上来，顾客低头挑着，阳光透过棚布",
+    "sub": "花不了几个钱",
+    "template": "cheap",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "cheap",
+      "p": "/tʃiːp/",
+      "m": "便宜的"
+    },
+    {
+      "pos": "adv.",
+      "w": "cheaply",
+      "p": "/ˈtʃiːpli/",
+      "m": "便宜地"
+    },
+    {
+      "pos": "adj.",
+      "w": "cheaper",
+      "p": "/ˈtʃiːpə/",
+      "m": "更便宜的"
+    },
+    {
+      "pos": "adj.",
+      "w": "expensive",
+      "p": "/ɪkˈspensɪv/",
+      "m": "昂贵的"
+    },
+    {
+      "pos": "n.",
+      "w": "bargain",
+      "p": "/ˈbɑːɡən/",
+      "m": "便宜货"
+    },
+    {
+      "pos": "adj.",
+      "w": "low-cost",
+      "p": "/ˌləʊ ˈkɒst/",
+      "m": "低成本的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cheap tickets",
+      "meaning": "便宜票"
+    },
+    {
+      "pattern": "dirt cheap",
+      "meaning": "非常便宜"
+    },
+    {
+      "pattern": "cheap and cheerful",
+      "meaning": "便宜又实用"
+    },
+    {
+      "pattern": "a cheap price",
+      "meaning": "低价"
+    },
+    {
+      "pattern": "cheap labour",
+      "meaning": "廉价劳动力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These apples are very {{w}} today.",
+      "cn": "今天这些苹果很便宜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We found a {{w}} hotel near the station.",
+      "cn": "我们在车站附近找到一家便宜的旅馆。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How can it be so {{w}}?",
+      "cn": "怎么会这么便宜？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Travelling by bus is {{w}}er than by train.",
+      "cn": "坐公交比坐火车便宜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cheap 修饰物",
+      "text": "东西便宜用 cheap，价格低用 low。",
+      "wrong": "The price is cheap",
+      "right": "The price is low"
+    },
+    {
+      "tip": "cheap 有贬义",
+      "text": "cheap 形容人时可指小气。",
+      "wrong": "a cheap person 指小气",
+      "right": "a thrifty person"
+    },
+    {
+      "tip": "比较级 cheaper",
+      "text": "比较级 cheaper。",
+      "wrong": "more cheap",
+      "right": "cheaper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cheap",
+        "便宜的",
+        "a cheap ticket"
+      ],
+      [
+        "expensive",
+        "昂贵的",
+        "an expensive car"
+      ],
+      [
+        "low",
+        "低的",
+        "a low price"
+      ],
+      [
+        "bargain",
+        "便宜货",
+        "a real bargain"
+      ],
+      [
+        "economical",
+        "节省的",
+        "an economical car"
+      ]
+    ],
+    "chant": "便宜 cheap，昂贵 expensive，低价 low，划算 bargain。"
+  },
+  "fills": [
+    {
+      "sentence": "These apples are very ___ today.",
+      "answer": "cheap",
+      "hint": "便宜"
+    },
+    {
+      "sentence": "We found a ___ hotel near the station.",
+      "answer": "cheap",
+      "hint": "便宜"
+    },
+    {
+      "sentence": "How can it be so ___?",
+      "answer": "cheap",
+      "hint": "便宜"
+    },
+    {
+      "sentence": "Travelling by bus is ___er than by train.",
+      "answer": "cheap",
+      "hint": "便宜"
+    },
+    {
+      "sentence": "It was dirt ___.",
+      "answer": "cheap",
+      "hint": "便宜"
+    }
+  ],
+  "review": [
+    "复述集市水果摊的画面",
+    "记古英语 ceap",
+    "价格低用 low price",
+    "比较级 cheaper"
+  ],
+  "writeSample": "These apples are very {{w}} today."
+}

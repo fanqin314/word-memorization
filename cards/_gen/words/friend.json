@@ -1,0 +1,204 @@
+{
+  "word": "friend",
+  "ipaUK": "frend",
+  "ipaUS": "frend",
+  "pos": "n.",
+  "gloss": "朋友",
+  "skin": {
+    "name": "朋友",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "freond（爱人者，古英语 freo 爱 + -nd）",
+    "origin": "彼此相爱相待的人",
+    "sense": "画面里长椅上并肩的两个女孩"
+  },
+  "scene": {
+    "main": "两个女孩并排坐在公园长椅上说话，一个穿黄裙一个穿红裙，背后是垂柳和绿地",
+    "sub": "彼此相待亲近的人",
+    "template": "friend",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "friend",
+      "p": "/frend/",
+      "m": "朋友"
+    },
+    {
+      "pos": "n.",
+      "w": "friends",
+      "p": "/frendz/",
+      "m": "朋友(复数)"
+    },
+    {
+      "pos": "adj.",
+      "w": "friendly",
+      "p": "/ˈfrendli/",
+      "m": "友好的"
+    },
+    {
+      "pos": "n.",
+      "w": "friendship",
+      "p": "/ˈfrendʃɪp/",
+      "m": "友谊"
+    },
+    {
+      "pos": "adj.",
+      "w": "friendless",
+      "p": "/ˈfrendləs/",
+      "m": "无友的"
+    },
+    {
+      "pos": "n.",
+      "w": "boyfriend",
+      "p": "/ˈbɔɪfrend/",
+      "m": "男友"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a close friend",
+      "meaning": "密友"
+    },
+    {
+      "pattern": "make friends with",
+      "meaning": "与…交朋友"
+    },
+    {
+      "pattern": "a friend of mine",
+      "meaning": "我的一个朋友"
+    },
+    {
+      "pattern": "best friend",
+      "meaning": "最好的朋友"
+    },
+    {
+      "pattern": "friends and family",
+      "meaning": "亲朋好友"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is my best {{w}}.",
+      "cn": "她是我最好的朋友。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I made {{w}}s with my new classmates.",
+      "cn": "我和新同学交上了朋友。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is a {{w}} of my father.",
+      "cn": "他是我父亲的一个朋友。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their {{w}}ship lasted forty years.",
+      "cn": "他们的友谊持续了四十年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "make friends 用复数",
+      "text": "交朋友是 make friends。",
+      "wrong": "make friend",
+      "right": "make friends"
+    },
+    {
+      "tip": "a friend of mine",
+      "text": "双重所有格用 mine。",
+      "wrong": "a friend of me",
+      "right": "a friend of mine"
+    },
+    {
+      "tip": "friendly 是形容词",
+      "text": "友好的是 friendly。",
+      "wrong": "a friend smile",
+      "right": "a friendly smile"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "friend",
+        "朋友",
+        "a close friend"
+      ],
+      [
+        "friendship",
+        "友谊",
+        "a long friendship"
+      ],
+      [
+        "companion",
+        "同伴",
+        "a travel companion"
+      ],
+      [
+        "classmate",
+        "同学",
+        "my classmate"
+      ],
+      [
+        "partner",
+        "伙伴",
+        "a business partner"
+      ]
+    ],
+    "chant": "朋友 friend，友谊 friendship，同伴 companion，伙伴 partner。"
+  },
+  "fills": [
+    {
+      "sentence": "She is my best ___.",
+      "answer": "friend",
+      "hint": "朋友"
+    },
+    {
+      "sentence": "I made ___s with my new classmates.",
+      "answer": "friend",
+      "hint": "朋友"
+    },
+    {
+      "sentence": "He is a ___ of my father.",
+      "answer": "friend",
+      "hint": "朋友"
+    },
+    {
+      "sentence": "Their ___ship lasted forty years.",
+      "answer": "friend",
+      "hint": "友谊"
+    },
+    {
+      "sentence": "She gave me a ___ly smile.",
+      "answer": "friend",
+      "hint": "友好"
+    }
+  ],
+  "review": [
+    "复述长椅并肩而坐的画面",
+    "记 freo 爱 + -nd",
+    "make friends 用复数",
+    "a friend of mine"
+  ],
+  "writeSample": "She is my best {{w}}."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "run",
+  "ipaUK": "rʌn",
+  "ipaUS": "rʌn",
+  "pos": "v. · n.",
+  "gloss": "跑 · 经营",
+  "skin": {
+    "name": "跑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "rinnan（流动，古英语）",
+    "origin": "比走更快的移动",
+    "sense": "画面里沿湖跑过来的那道身影"
+  },
+  "scene": {
+    "main": "女人穿着运动装沿湖边小路跑过来，马尾在身后摆，远处是蓝绿的山和水",
+    "sub": "快过走路的移动",
+    "template": "run",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "run",
+      "p": "/rʌn/",
+      "m": "跑"
+    },
+    {
+      "pos": "v.",
+      "w": "ran",
+      "p": "/ræn/",
+      "m": "跑(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "runner",
+      "p": "/ˈrʌnə/",
+      "m": "跑步者"
+    },
+    {
+      "pos": "n.",
+      "w": "running",
+      "p": "/ˈrʌnɪŋ/",
+      "m": "跑步"
+    },
+    {
+      "pos": "n.",
+      "w": "runway",
+      "p": "/ˈrʌnweɪ/",
+      "m": "跑道"
+    },
+    {
+      "pos": "v.",
+      "w": "jog",
+      "p": "/dʒɒɡ/",
+      "m": "慢跑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "run out of",
+      "meaning": "用完"
+    },
+    {
+      "pattern": "run away",
+      "meaning": "跑开"
+    },
+    {
+      "pattern": "run a company",
+      "meaning": "经营公司"
+    },
+    {
+      "pattern": "run into",
+      "meaning": "偶然遇到"
+    },
+    {
+      "pattern": "in the long run",
+      "meaning": "从长远看"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s five kilometres every morning.",
+      "cn": "他每天早上跑五公里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We have {{w}} out of paper.",
+      "cn": "我们的纸用完了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}} into an old friend yesterday.",
+      "cn": "她昨天偶然遇到一位老朋友。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In the long {{w}}, honesty pays.",
+      "cn": "从长远看，诚实是有回报的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 ran",
+      "text": "run 的过去式是 ran。",
+      "wrong": "runned",
+      "right": "ran"
+    },
+    {
+      "tip": "run out of 是用完",
+      "text": "用完了某物用 run out of。",
+      "wrong": "run out the paper",
+      "right": "run out of paper"
+    },
+    {
+      "tip": "run 也可指经营",
+      "text": "经营公司是 run a company。",
+      "wrong": "run a company 正确",
+      "right": "manage a company 也可"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "run",
+        "跑",
+        "run fast"
+      ],
+      [
+        "jog",
+        "慢跑",
+        "jog in the park"
+      ],
+      [
+        "race",
+        "赛跑",
+        "race to the door"
+      ],
+      [
+        "rush",
+        "冲",
+        "rush out"
+      ],
+      [
+        "operate",
+        "运营",
+        "operate a shop"
+      ]
+    ],
+    "chant": "跑 run，慢跑 jog，赛跑 race，经营 operate。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___s five kilometres every morning.",
+      "answer": "run",
+      "hint": "跑"
+    },
+    {
+      "sentence": "We have ___ out of paper.",
+      "answer": "run",
+      "hint": "用完"
+    },
+    {
+      "sentence": "She ___ into an old friend yesterday.",
+      "answer": "ran",
+      "hint": "偶然遇到"
+    },
+    {
+      "sentence": "In the long ___, honesty pays.",
+      "answer": "run",
+      "hint": "长远"
+    },
+    {
+      "sentence": "He is a fast ___.",
+      "answer": "runner",
+      "hint": "跑步者"
+    }
+  ],
+  "review": [
+    "复述沿湖跑步的画面",
+    "记古英语 rinnan 流动",
+    "过去式 ran",
+    "run out of 用完"
+  ],
+  "writeSample": "He {{w}}s five kilometres every morning."
+}

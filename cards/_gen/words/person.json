@@ -1,0 +1,204 @@
+{
+  "word": "person",
+  "ipaUK": "ˈpɜːsn",
+  "ipaUS": "ˈpɜːrsn",
+  "pos": "n.",
+  "gloss": "人 · 个人",
+  "skin": {
+    "name": "人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "persona（面具，拉丁语）",
+    "origin": "演员戴上面具扮成的角色",
+    "sense": "画面里雨幕中等车的那个身影"
+  },
+  "scene": {
+    "main": "雨天里一个人撑黑伞独自站在公交站牌旁，湿地面上映着街灯，远处是灰蓝的海",
+    "sub": "戴上面具扮演的那个角色",
+    "template": "person",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "person",
+      "p": "/ˈpɜːsn/",
+      "m": "人"
+    },
+    {
+      "pos": "adj.",
+      "w": "personal",
+      "p": "/ˈpɜːsənl/",
+      "m": "个人的"
+    },
+    {
+      "pos": "n.",
+      "w": "personality",
+      "p": "/ˌpɜːsəˈnæləti/",
+      "m": "个性"
+    },
+    {
+      "pos": "adv.",
+      "w": "personally",
+      "p": "/ˈpɜːsənəli/",
+      "m": "就个人而言"
+    },
+    {
+      "pos": "n.",
+      "w": "people",
+      "p": "/ˈpiːpl/",
+      "m": "人们"
+    },
+    {
+      "pos": "n.",
+      "w": "persons",
+      "p": "/ˈpɜːsnz/",
+      "m": "人(法律用语)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a young person",
+      "meaning": "年轻人"
+    },
+    {
+      "pattern": "in person",
+      "meaning": "亲自"
+    },
+    {
+      "pattern": "personal information",
+      "meaning": "个人信息"
+    },
+    {
+      "pattern": "the right person",
+      "meaning": "合适的人"
+    },
+    {
+      "pattern": "per person",
+      "meaning": "每人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a kind {{w}}.",
+      "cn": "她是个善良的人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You should come in {{w}}.",
+      "cn": "你应该亲自来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ticket is fifty yuan per {{w}}.",
+      "cn": "票价每人五十元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is the right {{w}} for the job.",
+      "cn": "他是这份工作的合适人选。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数常用 people",
+      "text": "泛指多数人用 people。",
+      "wrong": "many persons",
+      "right": "many people"
+    },
+    {
+      "tip": "in person 是亲自",
+      "text": "in person 指本人到场。",
+      "wrong": "by person",
+      "right": "in person"
+    },
+    {
+      "tip": "personal 是形容词",
+      "text": "个人的用 personal。",
+      "wrong": "a person information",
+      "right": "personal information"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "person",
+        "人",
+        "a kind person"
+      ],
+      [
+        "people",
+        "人们",
+        "many people"
+      ],
+      [
+        "human",
+        "人类",
+        "a human being"
+      ],
+      [
+        "individual",
+        "个体",
+        "each individual"
+      ],
+      [
+        "figure",
+        "人物",
+        "a public figure"
+      ]
+    ],
+    "chant": "人 person，人们 people，人类 human，个体 individual。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a kind ___.",
+      "answer": "person",
+      "hint": "人"
+    },
+    {
+      "sentence": "You should come in ___.",
+      "answer": "person",
+      "hint": "亲自"
+    },
+    {
+      "sentence": "The ticket is fifty yuan per ___.",
+      "answer": "person",
+      "hint": "人"
+    },
+    {
+      "sentence": "He is the right ___ for the job.",
+      "answer": "person",
+      "hint": "人"
+    },
+    {
+      "sentence": "This is my ___al opinion.",
+      "answer": "person",
+      "hint": "个人"
+    }
+  ],
+  "review": [
+    "复述雨中撑伞等人的画面",
+    "记 persona 面具→角色",
+    "复数用 people",
+    "in person 亲自"
+  ],
+  "writeSample": "She is a very kind {{w}} to work with."
+}

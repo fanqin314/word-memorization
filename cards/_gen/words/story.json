@@ -1,0 +1,204 @@
+{
+  "word": "story",
+  "ipaUK": "ˈstɔːri",
+  "ipaUS": "ˈstɔːri",
+  "pos": "n.",
+  "gloss": "故事 · 报道",
+  "skin": {
+    "name": "故事",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "stor-（知晓）+ -y",
+    "origin": "让人知晓的一段叙述",
+    "sense": "画面里奶奶给两个孩子讲绘本"
+  },
+  "scene": {
+    "main": "老奶奶坐在木椅上翻开绘本，两个孩子靠在她膝前听得入神，旁边一条小狗趴着",
+    "sub": "口耳相传的一段叙述",
+    "template": "story",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "story",
+      "p": "/ˈstɔːri/",
+      "m": "故事"
+    },
+    {
+      "pos": "n.",
+      "w": "stories",
+      "p": "/ˈstɔːriz/",
+      "m": "故事(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "storyteller",
+      "p": "/ˈstɔːritelə/",
+      "m": "讲故事的人"
+    },
+    {
+      "pos": "n.",
+      "w": "history",
+      "p": "/ˈhɪstri/",
+      "m": "历史"
+    },
+    {
+      "pos": "adj.",
+      "w": "historic",
+      "p": "/hɪˈstɒrɪk/",
+      "m": "历史上著名的"
+    },
+    {
+      "pos": "n.",
+      "w": "narrative",
+      "p": "/ˈnærətɪv/",
+      "m": "叙述"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tell a story",
+      "meaning": "讲故事"
+    },
+    {
+      "pattern": "a short story",
+      "meaning": "短篇小说"
+    },
+    {
+      "pattern": "a true story",
+      "meaning": "真实故事"
+    },
+    {
+      "pattern": "the story of",
+      "meaning": "…的故事"
+    },
+    {
+      "pattern": "read a story",
+      "meaning": "读故事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Grandma told us a {{w}} before bed.",
+      "cn": "奶奶睡前给我们讲了个故事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a true {{w}} about my father.",
+      "cn": "这是我父亲的真实故事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The film tells the {{w}} of a young doctor.",
+      "cn": "这部电影讲了一位年轻医生的故事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She reads a {{w}} to her son every night.",
+      "cn": "她每晚给儿子读故事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "讲故事用 tell",
+      "text": "讲故事是 tell a story，不用 say。",
+      "wrong": "say a story",
+      "right": "tell a story"
+    },
+    {
+      "tip": "复数变 y 为 ies",
+      "text": "story 复数是 stories。",
+      "wrong": "two storys",
+      "right": "two stories"
+    },
+    {
+      "tip": "history 是历史",
+      "text": "history 指历史，不指虚构故事。",
+      "wrong": "a history about a princess",
+      "right": "a story about a princess"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "story",
+        "故事",
+        "tell a story"
+      ],
+      [
+        "tale",
+        "传说",
+        "a fairy tale"
+      ],
+      [
+        "novel",
+        "小说",
+        "a long novel"
+      ],
+      [
+        "history",
+        "历史",
+        "the history of"
+      ],
+      [
+        "report",
+        "报道",
+        "a news report"
+      ]
+    ],
+    "chant": "故事 story，传说 tale，小说 novel，历史 history。"
+  },
+  "fills": [
+    {
+      "sentence": "Grandma told us a ___ before bed.",
+      "answer": "story",
+      "hint": "故事"
+    },
+    {
+      "sentence": "This is a true ___ about my father.",
+      "answer": "story",
+      "hint": "故事"
+    },
+    {
+      "sentence": "The film tells the ___ of a young doctor.",
+      "answer": "story",
+      "hint": "故事"
+    },
+    {
+      "sentence": "She reads a ___ to her son every night.",
+      "answer": "story",
+      "hint": "故事"
+    },
+    {
+      "sentence": "He is a good ___teller.",
+      "answer": "story",
+      "hint": "讲故事"
+    }
+  ],
+  "review": [
+    "复述奶奶讲绘本的画面",
+    "记 stor- 知晓 + -y",
+    "讲故事用 tell a story",
+    "复数 stories"
+  ],
+  "writeSample": "Grandma told us a {{w}} before bed."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "grandfather",
+  "ipaUK": "ˈɡrænfɑːðə",
+  "ipaUS": "ˈɡrænfɑːðər",
+  "pos": "n.",
+  "gloss": "祖父 · 外祖父",
+  "skin": {
+    "name": "祖父",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "grand（长一辈）+ father（父亲）",
+    "origin": "父亲之上的那位长辈",
+    "sense": "画面里菜园中弯腰种菜的老人"
+  },
+  "scene": {
+    "main": "白发老人蹲在菜园里，和身边的小女孩一起把幼苗按进土里，暖阳照着整片园子",
+    "sub": "父亲之上的那一辈男性",
+    "template": "grandfather",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə/",
+      "m": "祖父"
+    },
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandson",
+      "p": "/ˈɡrænsʌn/",
+      "m": "孙子"
+    },
+    {
+      "pos": "n.",
+      "w": "granddaughter",
+      "p": "/ˈɡrændɔːtə/",
+      "m": "孙女"
+    },
+    {
+      "pos": "n.",
+      "w": "grandparent",
+      "p": "/ˈɡrænpeərənt/",
+      "m": "祖父母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandpa",
+      "p": "/ˈɡrænpɑː/",
+      "m": "爷爷(口语)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my grandfather",
+      "meaning": "我祖父"
+    },
+    {
+      "pattern": "grandfather clock",
+      "meaning": "落地大座钟"
+    },
+    {
+      "pattern": "great-grandfather",
+      "meaning": "曾祖父"
+    },
+    {
+      "pattern": "on my grandfather side",
+      "meaning": "母系一方"
+    },
+    {
+      "pattern": "grandfather and grandson",
+      "meaning": "祖孙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} taught me how to plant.",
+      "cn": "我祖父教我种菜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We visit my {{w}} every summer.",
+      "cn": "我们每年夏天去看望祖父。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} is over eighty.",
+      "cn": "她祖父八十多了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} and his grandson worked together.",
+      "cn": "祖父和孙子一起干活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一个词不分开",
+      "text": "写作一个词 grandfather。",
+      "wrong": "grand father",
+      "right": "grandfather"
+    },
+    {
+      "tip": "grand 表隔一辈",
+      "text": "祖辈都加 grand。",
+      "wrong": "old father 指祖父",
+      "right": "grandfather"
+    },
+    {
+      "tip": "great 再加一辈",
+      "text": "曾祖父加 great。",
+      "wrong": "grand grandfather",
+      "right": "great-grandfather"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grandfather",
+        "祖父",
+        "my grandfather"
+      ],
+      [
+        "grandmother",
+        "祖母",
+        "my grandmother"
+      ],
+      [
+        "grandparent",
+        "祖父母",
+        "my grandparents"
+      ],
+      [
+        "father",
+        "父亲",
+        "my father"
+      ],
+      [
+        "ancestor",
+        "祖先",
+        "a distant ancestor"
+      ]
+    ],
+    "chant": "祖父 grandfather，祖母 grandmother，祖父母 grandparent，祖先 ancestor。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ taught me how to plant.",
+      "answer": "grandfather",
+      "hint": "祖父"
+    },
+    {
+      "sentence": "We visit my ___ every summer.",
+      "answer": "grandfather",
+      "hint": "祖父"
+    },
+    {
+      "sentence": "Her ___ is over eighty.",
+      "answer": "grandfather",
+      "hint": "祖父"
+    },
+    {
+      "sentence": "The ___ and his grandson worked together.",
+      "answer": "grandfather",
+      "hint": "祖父"
+    },
+    {
+      "sentence": "My ___mother lives with us.",
+      "answer": "grand",
+      "hint": "祖母"
+    }
+  ],
+  "review": [
+    "复述菜园里种菜的画面",
+    "grand 长一辈 + father",
+    "祖父一个词",
+    "曾祖父 great-grandfather"
+  ],
+  "writeSample": "My {{w}} taught me how to plant."
+}

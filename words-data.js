@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-06 22:03:37",
+    "generated":  "2026-12-06 22:38:27",
     "words":  [
                   {
                       "word":  "abandon",
@@ -1368,6 +1368,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "air",
+                      "gloss":  "空气 · 空中",
+                      "ipa":  "/eə/",
+                      "pos":  "n.",
+                      "file":  "cards/a/air.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "aer（气，希腊语）（看不见却无处不在的气） → \"画面里风把窗边窗帘吹起\" → 空气",
+                      "scene":  "air = 女人站在大窗前，风把白窗帘吹得鼓起，她的头发也被吹起，窗外是青山和湖。",
+                      "q":  [
+                                {
+                                    "q":  "Let us go out and breathe some fresh \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ir",
+                                    "h":  "空气"
+                                },
+                                {
+                                    "q":  "We travelled to Beijing by \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ir",
+                                    "h":  "飞机"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in this room is very dry.",
+                                    "a":  "ir",
+                                    "h":  "空气"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eA\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e pollution is a serious problem.",
+                                    "a":  "ir",
+                                    "h":  "空气"
+                                },
+                                {
+                                    "q":  "The show will \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e tonight.",
+                                    "a":  "ir",
+                                    "h":  "播出"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "airplane",
                       "gloss":  "飞机",
                       "ipa":  "/ˈeəpleɪn/",
@@ -1993,6 +2032,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "apple",
+                      "gloss":  "苹果",
+                      "ipa":  "/ˈæpl/",
+                      "pos":  "n.",
+                      "file":  "cards/a/apple.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "appel（苹果，古英语）（树上结出的圆形果实） → \"画面里砧板上切开的那颗红苹果\" → 苹果",
+                      "scene":  "apple = 木砧板上摆着一整个红苹果和半个切开的苹果，旁边一把小刀，垫着蓝白格布。",
+                      "q":  [
+                                {
+                                    "q":  "She cut the \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e into four pieces.",
+                                    "a":  "pple",
+                                    "h":  "苹果"
+                                },
+                                {
+                                    "q":  "An \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a day keeps the doctor away.",
+                                    "a":  "pple",
+                                    "h":  "苹果"
+                                },
+                                {
+                                    "q":  "I would like some \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e juice.",
+                                    "a":  "pple",
+                                    "h":  "苹果"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es on that tree are still green.",
+                                    "a":  "pple",
+                                    "h":  "苹果"
+                                },
+                                {
+                                    "q":  "We planted an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e tree last spring.",
+                                    "a":  "pple",
+                                    "h":  "苹果树"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "apply",
                       "gloss":  "申请 · 应用 · 涂抹",
                       "ipa":  "/əˈplaɪ/",
@@ -2262,6 +2340,40 @@ window.WORDS_DATA = {
                                     "q":  "There is no \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to worry.",
                                     "a":  "eason",
                                     "h":  "辨析：理由"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "arm",
+                      "gloss":  "手臂 · 武装",
+                      "ipa":  "/ɑːm/",
+                      "pos":  "n.",
+                      "file":  "cards/a/arm.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "arm（臂，古英语 earm）（从肩膀伸出的那一段） → \"画面里踮脚伸出去够苹果的那只\" → 手臂",
+                      "scene":  "arm = 女孩踮着脚，把手臂高高伸向头顶的树枝，指尖刚碰到一颗红苹果，身后是湖和山。",
+                      "q":  [
+                                {
+                                    "q":  "She raised her \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to pick the apple.",
+                                    "a":  "rm",
+                                    "h":  "手臂"
+                                },
+                                {
+                                    "q":  "He carried the books under his \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "rm",
+                                    "h":  "腋下"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e hurts after the game.",
+                                    "a":  "rm",
+                                    "h":  "手臂"
+                                },
+                                {
+                                    "q":  "He sat in an \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003echair reading.",
+                                    "a":  "rm",
+                                    "h":  "扶手"
                                 }
                             ]
                   },
@@ -3709,6 +3821,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "bed",
+                      "gloss":  "床 · 河床",
+                      "ipa":  "/bed/",
+                      "pos":  "n.",
+                      "file":  "cards/b/bed.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "bedd（睡卧之处，古英语）（躺下去就睡的那一片） → \"画面里蜷在绿被上睡着的那只猫\" → 床",
+                      "scene":  "bed = 一只橘色虎斑猫蜷在铺着绿色被子的床上睡着，阳光从旁边洒进来，枕头被压出凹陷。",
+                      "q":  [
+                                {
+                                    "q":  "She went to \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at ten.",
+                                    "a":  "ed",
+                                    "h":  "床"
+                                },
+                                {
+                                    "q":  "The cat is sleeping on my \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ed",
+                                    "h":  "床"
+                                },
+                                {
+                                    "q":  "Please make your \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before breakfast.",
+                                    "a":  "ed",
+                                    "h":  "床"
+                                },
+                                {
+                                    "q":  "He stayed in \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e all morning.",
+                                    "a":  "ed",
+                                    "h":  "床"
+                                },
+                                {
+                                    "q":  "This is my \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eroom.",
+                                    "a":  "ed",
+                                    "h":  "卧"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "bedroom",
                       "gloss":  "卧室 · 寝室",
                       "ipa":  "/ˈbedruːm/",
@@ -3982,6 +4133,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "birthday",
+                      "gloss":  "生日",
+                      "ipa":  "/ˈbɜːθdeɪ/",
+                      "pos":  "n.",
+                      "file":  "cards/b/birthday.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "birth（出生）+ day（日子）（人来到世上的那一天） → \"画面里插着蜡烛的那只蛋糕\" → 生日",
+                      "scene":  "birthday = 一家人围在桌前，蛋糕上插着点燃的蜡烛，老人和孩子一起低头许愿，暖灯照着餐桌。",
+                      "q":  [
+                                {
+                                    "q":  "Happy \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to you!",
+                                    "a":  "irthday",
+                                    "h":  "生日"
+                                },
+                                {
+                                    "q":  "We held a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e party for her.",
+                                    "a":  "irthday",
+                                    "h":  "生日"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is on the tenth of May.",
+                                    "a":  "irthday",
+                                    "h":  "生日"
+                                },
+                                {
+                                    "q":  "He got a new bike on his \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "irthday",
+                                    "h":  "生日"
+                                },
+                                {
+                                    "q":  "This is a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e present for you.",
+                                    "a":  "irthday",
+                                    "h":  "生日"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "black",
                       "gloss":  "黑色的 · 黑",
                       "ipa":  "/blæk/",
@@ -4216,6 +4406,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "book",
+                      "gloss":  "书 · 预订",
+                      "ipa":  "/bʊk/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/b/book.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "boc（山毛榉木，古英语）（刻在山毛榉板上的一叠字） → \"画面里窝在沙发上翻的那本\" → 书",
+                      "scene":  "book = 男孩窝在橙红色单人沙发里捧着一本书，脚边趴着一只猫，旁边台灯亮着，身后是书架和绿植。",
+                      "q":  [
+                                {
+                                    "q":  "He is reading a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about birds.",
+                                    "a":  "ook",
+                                    "h":  "书"
+                                },
+                                {
+                                    "q":  "I want to \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e two tickets for tonight.",
+                                    "a":  "ook",
+                                    "h":  "订"
+                                },
+                                {
+                                    "q":  "This \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is really interesting.",
+                                    "a":  "ook",
+                                    "h":  "书"
+                                },
+                                {
+                                    "q":  "She put the \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e back on the shelf.",
+                                    "a":  "ook",
+                                    "h":  "书"
+                                },
+                                {
+                                    "q":  "He works in a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003estore.",
+                                    "a":  "ook",
+                                    "h":  "书"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "bookshop",
                       "gloss":  "书店",
                       "ipa":  "/ˈbʊkʃɒp/",
@@ -4251,6 +4480,45 @@ window.WORDS_DATA = {
                                     "q":  "Borrow it from the \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ibrary",
                                     "h":  "图书馆"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "bookstore",
+                      "gloss":  "书店",
+                      "ipa":  "/ˈbʊkstɔː/",
+                      "pos":  "n.",
+                      "file":  "cards/b/bookstore.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "book（书）+ store（店铺）（堆满书的那间铺子） → \"画面里书架间挑书的那个人\" → 书店",
+                      "scene":  "bookstore = 书店里一排排书架堆到天花板，一位顾客捧着书在过道里挑，另一位在柜台前结账，暖光下绿植点缀。",
+                      "q":  [
+                                {
+                                    "q":  "I bought this book at a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ookstore",
+                                    "h":  "书店"
+                                },
+                                {
+                                    "q":  "There is a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e near our school.",
+                                    "a":  "ookstore",
+                                    "h":  "书店"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e closes at nine.",
+                                    "a":  "ookstore",
+                                    "h":  "书店"
+                                },
+                                {
+                                    "q":  "She spent the afternoon in the \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ookstore",
+                                    "h":  "书店"
+                                },
+                                {
+                                    "q":  "He owns a second-hand \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ookstore",
+                                    "h":  "书店"
                                 }
                             ]
                   },
@@ -4528,6 +4796,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "brother",
+                      "gloss":  "兄 · 弟",
+                      "ipa":  "/ˈbrʌðə/",
+                      "pos":  "n.",
+                      "file":  "cards/b/brother.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "broth-（兄弟）+ -er（同一个娘胎出来的男性） → \"画面里草地上一同野餐的那个男人\" → 兄",
+                      "scene":  "brother = 一家四口坐在草地上野餐，父亲和小男孩在看书，母亲和女儿坐在旁边，铺着格纹布。",
+                      "q":  [
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is two years older than me.",
+                                    "a":  "rother",
+                                    "h":  "兄弟"
+                                },
+                                {
+                                    "q":  "I have one \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and one sister.",
+                                    "a":  "rother",
+                                    "h":  "兄弟"
+                                },
+                                {
+                                    "q":  "Her \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e works in a hospital.",
+                                    "a":  "rother",
+                                    "h":  "兄弟"
+                                },
+                                {
+                                    "q":  "The two \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es look very much alike.",
+                                    "a":  "rother",
+                                    "h":  "兄弟"
+                                },
+                                {
+                                    "q":  "This is my \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely advice.",
+                                    "a":  "rother",
+                                    "h":  "兄弟般"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "brown",
                       "gloss":  "棕色的",
                       "ipa":  "/braʊn/",
@@ -4684,6 +4991,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "burn",
+                      "gloss":  "燃烧 · 烧毁",
+                      "ipa":  "/bɜːn/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/b/burn.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "brinnan（燃烧，古英语）（被火一点点吃掉） → \"画面里壁炉中腾起的那团火\" → 燃烧",
+                      "scene":  "burn = 石砌壁炉里几根木柴正旺旺地烧着，橙红的火舌往上卷，旁边堆着备用的柴。",
+                      "q":  [
+                                {
+                                    "q":  "The fire was \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing brightly.",
+                                    "a":  "urn",
+                                    "h":  "燃烧"
+                                },
+                                {
+                                    "q":  "Do not \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your hand on the stove.",
+                                    "a":  "urn",
+                                    "h":  "烫"
+                                },
+                                {
+                                    "q":  "The house \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ent down last night.",
+                                    "a":  "urn",
+                                    "h":  "烧毁"
+                                },
+                                {
+                                    "q":  "Running \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es a lot of calories.",
+                                    "a":  "urn",
+                                    "h":  "消耗"
+                                },
+                                {
+                                    "q":  "The fire left only \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ees.",
+                                    "a":  "sh",
+                                    "h":  "灰"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "bus",
                       "gloss":  "公共汽车 · 巴士",
                       "ipa":  "/bʌs/",
@@ -4758,6 +5104,84 @@ window.WORDS_DATA = {
                                     "q":  "He runs a small \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ompany",
                                     "h":  "公司"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "busy",
+                      "gloss":  "忙碌的 · 热闹的",
+                      "ipa":  "/ˈbɪzi/",
+                      "pos":  "adj.",
+                      "file":  "cards/b/busy.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "bisig（忙碌，古英语）（手上事一件接一件） → \"画面里厨房里一手端锅的那位\" → 忙碌的",
+                      "scene":  "busy = 女人在厨房里一手端着锅，一手还在搅台面上的菜，一只猫绕在脚边，台面摆满食材。",
+                      "q":  [
+                                {
+                                    "q":  "She is \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with her homework.",
+                                    "a":  "usy",
+                                    "h":  "忙于"
+                                },
+                                {
+                                    "q":  "I am \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e preparing for the exam.",
+                                    "a":  "usy",
+                                    "h":  "忙着"
+                                },
+                                {
+                                    "q":  "Sorry, I am \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e right now.",
+                                    "a":  "usy",
+                                    "h":  "忙"
+                                },
+                                {
+                                    "q":  "This is a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e street at night.",
+                                    "a":  "usy",
+                                    "h":  "热闹"
+                                },
+                                {
+                                    "q":  "He works \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely in the kitchen.",
+                                    "a":  "usy",
+                                    "h":  "忙碌"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "butter",
+                      "gloss":  "黄油",
+                      "ipa":  "/ˈbʌtə/",
+                      "pos":  "n.",
+                      "file":  "cards/b/butter.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "boutyron（牛 + 奶酪，希腊语）（从牛奶里搅出的黄色脂块） → \"画面里抹在面包上的那层\" → 黄油",
+                      "scene":  "butter = 一块方正的黄油盛在盘子里，旁边一片烤面包上已抹开一层金黄的黄油，垫着蓝白格布。",
+                      "q":  [
+                                {
+                                    "q":  "He spread \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on his bread.",
+                                    "a":  "utter",
+                                    "h":  "黄油"
+                                },
+                                {
+                                    "q":  "Melt some \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the pan first.",
+                                    "a":  "utter",
+                                    "h":  "黄油"
+                                },
+                                {
+                                    "q":  "Would you like some \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on it?",
+                                    "a":  "utter",
+                                    "h":  "黄油"
+                                },
+                                {
+                                    "q":  "Teaching is her bread and \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "utter",
+                                    "h":  "生计"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003efly landed on the flower.",
+                                    "a":  "utter",
+                                    "h":  "蝴蝶"
                                 }
                             ]
                   },
@@ -5191,6 +5615,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "carrot",
+                      "gloss":  "胡萝卜",
+                      "ipa":  "/ˈkærət/",
+                      "pos":  "n.",
+                      "file":  "cards/c/carrot.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "car-（头）+ -rot（长着尖头的地下根） → \"画面里刚从土里拔出的那根\" → 胡萝卜",
+                      "scene":  "carrot = 一双手从松软的土里拔出一根带绿叶的橙色胡萝卜，菜园里还长着成片绿叶，阳光正好。",
+                      "q":  [
+                                {
+                                    "q":  "Rabbits love \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es very much.",
+                                    "a":  "arrot",
+                                    "h":  "胡萝卜"
+                                },
+                                {
+                                    "q":  "She cut the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e into small pieces.",
+                                    "a":  "arrot",
+                                    "h":  "胡萝卜"
+                                },
+                                {
+                                    "q":  "We need two \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es for the soup.",
+                                    "a":  "arrot",
+                                    "h":  "胡萝卜"
+                                },
+                                {
+                                    "q":  "He pulled a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e out of the soil.",
+                                    "a":  "arrot",
+                                    "h":  "胡萝卜"
+                                },
+                                {
+                                    "q":  "We made a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e cake for her.",
+                                    "a":  "arrot",
+                                    "h":  "胡萝卜"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "case",
                       "gloss":  "情况 · 案例 | 病例 | 案件 | 箱子",
                       "ipa":  "/keɪs/",
@@ -5620,6 +6083,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "cheap",
+                      "gloss":  "便宜的 · 廉价的",
+                      "ipa":  "/tʃiːp/",
+                      "pos":  "adj.",
+                      "file":  "cards/c/cheap.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ceap（便宜，古英语）（花不了几个钱） → \"画面里集市摊上那堆水果\" → 便宜的",
+                      "scene":  "cheap = 集市水果摊前，女摊贩正把一筐橙红的水果摆上来，顾客低头挑着，阳光透过棚布。",
+                      "q":  [
+                                {
+                                    "q":  "These apples are very \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e today.",
+                                    "a":  "heap",
+                                    "h":  "便宜"
+                                },
+                                {
+                                    "q":  "We found a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e hotel near the station.",
+                                    "a":  "heap",
+                                    "h":  "便宜"
+                                },
+                                {
+                                    "q":  "How can it be so \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "heap",
+                                    "h":  "便宜"
+                                },
+                                {
+                                    "q":  "Travelling by bus is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer than by train.",
+                                    "a":  "heap",
+                                    "h":  "便宜"
+                                },
+                                {
+                                    "q":  "It was dirt \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "heap",
+                                    "h":  "便宜"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "cheese",
                       "gloss":  "奶酪",
                       "ipa":  "/tʃiːz/",
@@ -5655,6 +6157,45 @@ window.WORDS_DATA = {
                                     "q":  "Spread \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on the toast.",
                                     "a":  "utter",
                                     "h":  "黄油"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "chicken",
+                      "gloss":  "鸡 · 鸡肉",
+                      "ipa":  "/ˈtʃɪkɪn/",
+                      "pos":  "n.",
+                      "file":  "cards/c/chicken.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "chick（小鸡）+ -en（名词后缀）（一只还没长大的小鸡） → \"画面里院中走着的棕红母鸡\" → 鸡",
+                      "scene":  "chicken = 农家小院里一只棕红色母鸡低头走在草地上，背后是木制鸡舍和远处的湖水。",
+                      "q":  [
+                                {
+                                    "q":  "She keeps ten \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in the yard.",
+                                    "a":  "hicken",
+                                    "h":  "鸡"
+                                },
+                                {
+                                    "q":  "My mother made \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e soup for dinner.",
+                                    "a":  "hicken",
+                                    "h":  "鸡肉"
+                                },
+                                {
+                                    "q":  "I would like some fried \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please.",
+                                    "a":  "hicken",
+                                    "h":  "炸鸡"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was walking on the grass.",
+                                    "a":  "hicken",
+                                    "h":  "鸡"
+                                },
+                                {
+                                    "q":  "We had roast \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last night.",
+                                    "a":  "hicken",
+                                    "h":  "烤鸡"
                                 }
                             ]
                   },
@@ -5889,6 +6430,84 @@ window.WORDS_DATA = {
                                     "q":  "Spring \u003cspan class=\"first-letter\"\u003eF\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is coming.",
                                     "a":  "estival",
                                     "h":  "节日"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "cinema",
+                      "gloss":  "电影院 · 电影",
+                      "ipa":  "/ˈsɪnəmə/",
+                      "pos":  "n.",
+                      "file":  "cards/c/cinema.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "kine（运动）+ -ma（让画面动起来的地方） → \"画面里那片亮着的银幕\" → 电影院",
+                      "scene":  "cinema = 影院里观众坐在成排的红椅上，前方大银幕正放着湖与山的风景，屏幕的光映在人脸上。",
+                      "q":  [
+                                {
+                                    "q":  "We went to the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last night.",
+                                    "a":  "inema",
+                                    "h":  "电影院"
+                                },
+                                {
+                                    "q":  "There are three \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in this town.",
+                                    "a":  "inema",
+                                    "h":  "影院"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is next to the bank.",
+                                    "a":  "inema",
+                                    "h":  "电影院"
+                                },
+                                {
+                                    "q":  "They met at the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e entrance.",
+                                    "a":  "inema",
+                                    "h":  "影院"
+                                },
+                                {
+                                    "q":  "Let us go to the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "inema",
+                                    "h":  "电影院"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "circle",
+                      "gloss":  "圆 · 圈出",
+                      "ipa":  "/ˈsɜːkl/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/c/circle.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "circ-（圈）+ -le（绕一圈画出的线） → \"画面里圆规在纸上转出的那道弧\" → 圆",
+                      "scene":  "circle = 男孩坐在桌前，一手扶着圆规，一手转动，纸上正现出一个圆，桌边摆着书本和文具。",
+                      "q":  [
+                                {
+                                    "q":  "Please draw a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on the paper.",
+                                    "a":  "ircle",
+                                    "h":  "圆"
+                                },
+                                {
+                                    "q":  "They sat in a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e around the fire.",
+                                    "a":  "ircle",
+                                    "h":  "圈"
+                                },
+                                {
+                                    "q":  "The children stood in a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ircle",
+                                    "h":  "圈"
+                                },
+                                {
+                                    "q":  "He is well known in art \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "ircle",
+                                    "h":  "圈子"
+                                },
+                                {
+                                    "q":  "The table is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003elar.",
+                                    "a":  "ircu",
+                                    "h":  "圆形"
                                 }
                             ]
                   },
@@ -6205,6 +6824,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "close",
+                      "gloss":  "关闭 · 接近的",
+                      "ipa":  "/kləʊz/",
+                      "pos":  "v. · adj.",
+                      "file":  "cards/c/close.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "clos-（关闭）+ -e（把敞开的东西合上） → \"画面里伸手把窗户合上的动作\" → 关闭",
+                      "scene":  "close = 女人站在蓝框窗前，伸手把半开的窗扇合上，室内绿植和窗外的树影一起静静收拢。",
+                      "q":  [
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the window before you leave.",
+                                    "a":  "lose",
+                                    "h":  "关上"
+                                },
+                                {
+                                    "q":  "Our school is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the park.",
+                                    "a":  "lose",
+                                    "h":  "靠近"
+                                },
+                                {
+                                    "q":  "The shop will \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at nine.",
+                                    "a":  "lose",
+                                    "h":  "关门"
+                                },
+                                {
+                                    "q":  "She is a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e friend of mine.",
+                                    "a":  "lose",
+                                    "h":  "亲密"
+                                },
+                                {
+                                    "q":  "The door is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed now.",
+                                    "a":  "lose",
+                                    "h":  "关着"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "clothes",
                       "gloss":  "衣服 · 衣物",
                       "ipa":  "/kləʊðz/",
@@ -6244,6 +6902,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "cloud",
+                      "gloss":  "云 · 云状物",
+                      "ipa":  "/klaʊd/",
+                      "pos":  "n.",
+                      "file":  "cards/c/cloud.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "clud（堆，古英语）（水汽堆成的一团） → \"画面里草地上那朵大白团\" → 云",
+                      "scene":  "cloud = 蓝天上一大朵蓬松的白云停在半空，下方是绿色草原、一片湖水和远处的山。",
+                      "q":  [
+                                {
+                                    "q":  "A big white \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e floated in the sky.",
+                                    "a":  "loud",
+                                    "h":  "云"
+                                },
+                                {
+                                    "q":  "The sky is full of dark \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "loud",
+                                    "h":  "云"
+                                },
+                                {
+                                    "q":  "It is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ey but warm today.",
+                                    "a":  "loud",
+                                    "h":  "多云"
+                                },
+                                {
+                                    "q":  "The sun went behind a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "loud",
+                                    "h":  "云"
+                                },
+                                {
+                                    "q":  "The sky is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eless today.",
+                                    "a":  "loud",
+                                    "h":  "无云"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "cloudy",
                       "gloss":  "多云的",
                       "ipa":  "/ˈklaʊdi/",
@@ -6279,6 +6976,45 @@ window.WORDS_DATA = {
                                     "q":  "The sky is \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and blue.",
                                     "a":  "lear",
                                     "h":  "晴朗的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "club",
+                      "gloss":  "俱乐部 · 社团",
+                      "ipa":  "/klʌb/",
+                      "pos":  "n.",
+                      "file":  "cards/c/club.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "club（一团，古诺斯语）（聚成一团的一群人） → \"画面里围着棋盘的这间屋子\" → 俱乐部",
+                      "scene":  "club = 咖啡馆里一群人围坐，其中两人正对着棋盘下棋，旁边的人在聊天喝着什么，暖光吊灯在上方。",
+                      "q":  [
+                                {
+                                    "q":  "She joined the English \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last term.",
+                                    "a":  "lub",
+                                    "h":  "社团"
+                                },
+                                {
+                                    "q":  "Our \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e meets every Friday.",
+                                    "a":  "lub",
+                                    "h":  "社团"
+                                },
+                                {
+                                    "q":  "He is a member of the chess \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "lub",
+                                    "h":  "俱乐部"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has more than fifty members.",
+                                    "a":  "lub",
+                                    "h":  "俱乐部"
+                                },
+                                {
+                                    "q":  "He is a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e member of our team.",
+                                    "a":  "lub",
+                                    "h":  "俱乐部"
                                 }
                             ]
                   },
@@ -6513,6 +7249,45 @@ window.WORDS_DATA = {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of talks will be held this term.",
                                     "a":  "eries",
                                     "h":  "辨析：一系列"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "college",
+                      "gloss":  "学院 · 大学",
+                      "ipa":  "/ˈkɒlɪdʒ/",
+                      "pos":  "n.",
+                      "file":  "cards/c/college.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "col-（共同）+ leg（选派）+ -e（被共同选在一起求学的一群人） → \"画面里台阶上那群读书的学生\" → 学院",
+                      "scene":  "college = 砖砌的教学楼前，一群学生坐在台阶和长椅上读书交谈，绿树和阳光填满背景。",
+                      "q":  [
+                                {
+                                    "q":  "She is a \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e student now.",
+                                    "a":  "ollege",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "He went to \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at eighteen.",
+                                    "a":  "ollege",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "They met at \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in 2019.",
+                                    "a":  "ollege",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "Our \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has a large library.",
+                                    "a":  "ollege",
+                                    "h":  "学院"
+                                },
+                                {
+                                    "q":  "He is on \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the moment.",
+                                    "a":  "ollege",
+                                    "h":  "在读"
                                 }
                             ]
                   },
@@ -7610,6 +8385,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "cook",
+                      "gloss":  "烹调 · 厨师",
+                      "ipa":  "/kʊk/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/c/cook.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "coc（厨师，拉丁语 coquus）（把生的弄成能吃的） → \"画面里灶台前搅锅的那位\" → 烹调",
+                      "scene":  "cook = 女人站在灶台前，一手扶着锅柄，一手用木勺搅动锅里的炖菜，旁边摆着切好的蔬菜。",
+                      "q":  [
+                                {
+                                    "q":  "My mother \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es dinner every evening.",
+                                    "a":  "ook",
+                                    "h":  "做"
+                                },
+                                {
+                                    "q":  "He is a very good \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ook",
+                                    "h":  "厨师"
+                                },
+                                {
+                                    "q":  "Who is going to \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e tonight?",
+                                    "a":  "ook",
+                                    "h":  "做饭"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed us a wonderful meal.",
+                                    "a":  "ook",
+                                    "h":  "做"
+                                },
+                                {
+                                    "q":  "Please pass the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ebook.",
+                                    "a":  "ook",
+                                    "h":  "食谱"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "correct",
                       "gloss":  "正确的 · 改正",
                       "ipa":  "/kəˈrekt/",
@@ -8195,6 +9009,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "dancing",
+                      "gloss":  "跳舞 · 舞蹈",
+                      "ipa":  "/ˈdɑːnsɪŋ/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/d/dancing.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "danc-（舞）+ -ing（跟着节拍摆动的身体） → \"画面里红裙扬起的那支舞\" → 跳舞",
+                      "scene":  "dancing = 一对男女在暖光房间里跳着舞，女人的红裙随转身扬起，男人穿着绿衣扶着她的手。",
+                      "q":  [
+                                {
+                                    "q":  "She loves \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e very much.",
+                                    "a":  "ancing",
+                                    "h":  "跳舞"
+                                },
+                                {
+                                    "q":  "They went \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last Saturday night.",
+                                    "a":  "ancing",
+                                    "h":  "跳舞"
+                                },
+                                {
+                                    "q":  "He is a good \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e partner.",
+                                    "a":  "ancing",
+                                    "h":  "跳舞"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e went on until midnight.",
+                                    "a":  "ancing",
+                                    "h":  "舞会"
+                                },
+                                {
+                                    "q":  "She is a fine \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003er.",
+                                    "a":  "ance",
+                                    "h":  "舞者"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "dangerous",
                       "gloss":  "危险的",
                       "ipa":  "/ˈdeɪndʒərəs/",
@@ -8308,6 +9161,45 @@ window.WORDS_DATA = {
                                     "q":  "She gave me a useful piece of \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "nformation",
                                     "h":  "名词：信息（辨析）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "date",
+                      "gloss":  "日期 · 约会",
+                      "ipa":  "/deɪt/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/d/date.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "data（给出，拉丁语）（信上写明的那一天） → \"画面里草地上碰杯的两个人\" → 日期",
+                      "scene":  "date = 一对男女坐在草地野餐布上碰杯，湖面和远山在身后铺开，女人穿黄色上衣。",
+                      "q":  [
+                                {
+                                    "q":  "What is the \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e today?",
+                                    "a":  "ate",
+                                    "h":  "日期"
+                                },
+                                {
+                                    "q":  "Please write down the \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the meeting.",
+                                    "a":  "ate",
+                                    "h":  "日期"
+                                },
+                                {
+                                    "q":  "The information is out of \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ate",
+                                    "h":  "过时"
+                                },
+                                {
+                                    "q":  "They went on a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last Friday.",
+                                    "a":  "ate",
+                                    "h":  "约会"
+                                },
+                                {
+                                    "q":  "We must set a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the trip.",
+                                    "a":  "ate",
+                                    "h":  "日期"
                                 }
                             ]
                   },
@@ -8663,6 +9555,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "describe",
+                      "gloss":  "描述 · 形容",
+                      "ipa":  "/dɪˈskraɪb/",
+                      "pos":  "v.",
+                      "file":  "cards/d/describe.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "de-（向下）+ scrib（写）（一笔一笔写下来） → \"画面里在柜台前比划着说的孩子\" → 描述",
+                      "scene":  "describe = 小男孩站在柜台前，双手比划着向穿西装的男人讲述，墙上挂着一只蓝色书包。",
+                      "q":  [
+                                {
+                                    "q":  "Can you \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the man you saw?",
+                                    "a":  "escribe",
+                                    "h":  "描述"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your hometown in English.",
+                                    "a":  "escribe",
+                                    "h":  "描述"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed the trip as wonderful.",
+                                    "a":  "escribe",
+                                    "h":  "描述"
+                                },
+                                {
+                                    "q":  "The beauty there is beyond \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eption.",
+                                    "a":  "escribe",
+                                    "h":  "形容"
+                                },
+                                {
+                                    "q":  "Give me a brief \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eption of it.",
+                                    "a":  "escribe",
+                                    "h":  "描述"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "deserve",
                       "gloss":  "应得 · 值得",
                       "ipa":  "/dɪˈzɜːv/",
@@ -8975,6 +9906,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "dictionary",
+                      "gloss":  "词典 · 字典",
+                      "ipa":  "/ˈdɪkʃənri/",
+                      "pos":  "n.",
+                      "file":  "cards/d/dictionary.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "dict-（说）+ -ion + -ary（把词的说法收在一起的东西） → \"画面里摊开在膝上的那本厚书\" → 词典",
+                      "scene":  "dictionary = 女孩坐在草地上，膝上摊开一本厚厚的大书，手指顺着书页往下找词，暖阳照在纸面上。",
+                      "q":  [
+                                {
+                                    "q":  "Look up the word in your \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ictionary",
+                                    "h":  "词典"
+                                },
+                                {
+                                    "q":  "This \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has over fifty thousand words.",
+                                    "a":  "ictionary",
+                                    "h":  "词典"
+                                },
+                                {
+                                    "q":  "May I use your \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a moment?",
+                                    "a":  "ictionary",
+                                    "h":  "词典"
+                                },
+                                {
+                                    "q":  "She always keeps a \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on her desk.",
+                                    "a":  "ictionary",
+                                    "h":  "词典"
+                                },
+                                {
+                                    "q":  "I checked the \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e entry for this word.",
+                                    "a":  "ictionary",
+                                    "h":  "词典"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "die",
                       "gloss":  "死 · 枯萎",
                       "ipa":  "/daɪ/",
@@ -9049,6 +10019,45 @@ window.WORDS_DATA = {
                                     "q":  "There is a big \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e between them.",
                                     "a":  "ifference",
                                     "h":  "差异"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "difficult",
+                      "gloss":  "困难的 · 难对付的",
+                      "ipa":  "/ˈdɪfɪkəlt/",
+                      "pos":  "adj.",
+                      "file":  "cards/d/difficult.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "dif-（不）+ fic（做）+ -ult（不容易做得成） → \"画面里女人提箱吃力地上楼梯\" → 困难的",
+                      "scene":  "difficult = 女人提着沉重的大行李箱，一步一步吃力地爬上高高的石阶，蓝天就在头顶。",
+                      "q":  [
+                                {
+                                    "q":  "This question is too \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for me.",
+                                    "a":  "ifficult",
+                                    "h":  "困难的"
+                                },
+                                {
+                                    "q":  "Many students find it \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to focus.",
+                                    "a":  "ifficult",
+                                    "h":  "困难"
+                                },
+                                {
+                                    "q":  "He had \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ey in finding the address.",
+                                    "a":  "ifficult",
+                                    "h":  "困难"
+                                },
+                                {
+                                    "q":  "The climb was \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e but we made it.",
+                                    "a":  "ifficult",
+                                    "h":  "困难的"
+                                },
+                                {
+                                    "q":  "It is \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for a child to lift it.",
+                                    "a":  "ifficult",
+                                    "h":  "困难的"
                                 }
                             ]
                   },
@@ -9326,6 +10335,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "dog",
+                      "gloss":  "狗",
+                      "ipa":  "/dɒɡ/",
+                      "pos":  "n.",
+                      "file":  "cards/d/dog.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "docga（一种猎犬，古英语）（跟着人走的那种家畜） → \"画面里草地上被牵着的那只\" → 狗",
+                      "scene":  "dog = 女孩牵着一条棕白相间的狗走在草地上，狗绳松松地垂着，远处是湖水和绿树。",
+                      "q":  [
+                                {
+                                    "q":  "His \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is very friendly.",
+                                    "a":  "og",
+                                    "h":  "狗"
+                                },
+                                {
+                                    "q":  "I walk the \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every evening.",
+                                    "a":  "og",
+                                    "h":  "遛狗"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e barked at the stranger.",
+                                    "a":  "og",
+                                    "h":  "狗"
+                                },
+                                {
+                                    "q":  "A guide \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e helps blind people.",
+                                    "a":  "og",
+                                    "h":  "导盲犬"
+                                },
+                                {
+                                    "q":  "She has a cute \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003epy.",
+                                    "a":  "up",
+                                    "h":  "小狗"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "dollar",
                       "gloss":  "美元",
                       "ipa":  "/ˈdɒlə(r)/",
@@ -9599,6 +10647,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "ear",
+                      "gloss":  "耳朵 · 听力",
+                      "ipa":  "/ɪə/",
+                      "pos":  "n.",
+                      "file":  "cards/e/ear.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "eare（耳朵，古英语）（头颅两侧听声音的器官） → \"画面里停在耳边的那只蓝鸟\" → 耳朵",
+                      "scene":  "ear = 小女孩侧坐在湖边的石头上，一只蓝色小鸟停在身旁的枝头，几乎贴着她的耳朵在鸣叫。",
+                      "q":  [
+                                {
+                                    "q":  "She whispered in my \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ar",
+                                    "h":  "耳朵"
+                                },
+                                {
+                                    "q":  "He has a good \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for music.",
+                                    "a":  "ar",
+                                    "h":  "听力"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es are ringing.",
+                                    "a":  "ar",
+                                    "h":  "耳朵"
+                                },
+                                {
+                                    "q":  "The bird sang close to her \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ar",
+                                    "h":  "耳朵"
+                                },
+                                {
+                                    "q":  "She wore a silver \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ar",
+                                    "h":  "耳朵"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "east",
                       "gloss":  "东 · 东方",
                       "ipa":  "/iːst/",
@@ -9634,6 +10721,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e part is richer.",
                                     "a":  "astern",
                                     "h":  "东方的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "eat",
+                      "gloss":  "吃 · 用餐",
+                      "ipa":  "/iːt/",
+                      "pos":  "v.",
+                      "file":  "cards/e/eat.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "et-（吃，古英语 etan）（把食物送进嘴里咽下） → \"画面里女孩一勺一勺吃着饭\" → 吃",
+                      "scene":  "eat = 小女孩坐在桌前，一手拿勺子把碗里的食物送进嘴里，桌上放着面包和水果，背后是书架。",
+                      "q":  [
+                                {
+                                    "q":  "We usually \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at seven.",
+                                    "a":  "at",
+                                    "h":  "吃"
+                                },
+                                {
+                                    "q":  "Children should \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e more vegetables.",
+                                    "a":  "at",
+                                    "h":  "吃"
+                                },
+                                {
+                                    "q":  "Do you want something to \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "at",
+                                    "h":  "吃"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es out twice a week.",
+                                    "a":  "at",
+                                    "h":  "在外吃"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up all the rice.",
+                                    "a":  "at",
+                                    "h":  "吃光"
                                 }
                             ]
                   },
@@ -10379,6 +11505,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "eraser",
+                      "gloss":  "橡皮擦",
+                      "ipa":  "/ɪˈreɪzə/",
+                      "pos":  "n.",
+                      "file":  "cards/e/eraser.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "e-（出）+ ras（刮）+ -er（把字刮掉的那块东西） → \"画面里擦掉那只鸟的手\" → 橡皮擦",
+                      "scene":  "eraser = 一只手捏着一块橡皮，正在纸上擦去铅笔画的鸟，纸面留下淡淡的痕，桌边散着几片叶子。",
+                      "q":  [
+                                {
+                                    "q":  "May I borrow your \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "raser",
+                                    "h":  "橡皮"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed the wrong answer carefully.",
+                                    "a":  "rase",
+                                    "h":  "擦掉"
+                                },
+                                {
+                                    "q":  "I lost my \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e again.",
+                                    "a":  "raser",
+                                    "h":  "橡皮"
+                                },
+                                {
+                                    "q":  "She used an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to clean the line.",
+                                    "a":  "raser",
+                                    "h":  "橡皮"
+                                },
+                                {
+                                    "q":  "This pen is \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eable.",
+                                    "a":  "ras",
+                                    "h":  "可擦"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "establish",
                       "gloss":  "建立 · 创立 · 确立",
                       "ipa":  "/ɪˈstæblɪʃ/",
@@ -10453,6 +11618,45 @@ window.WORDS_DATA = {
                                     "q":  "Researchers are \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the effects of the new drug.",
                                     "a":  "valuating",
                                     "h":  "are + -ing"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "evening",
+                      "gloss":  "傍晚 · 晚上",
+                      "ipa":  "/ˈiːvnɪŋ/",
+                      "pos":  "n.",
+                      "file":  "cards/e/evening.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "even（傍晚）+ -ing（日落之后那段时光） → \"画面里一家人围着餐桌吃晚饭\" → 傍晚",
+                      "scene":  "evening = 一家人围坐在长餐桌旁吃晚饭，暖黄的吊灯亮着，窗外天色已经暗下来，桌上有面包和酒。",
+                      "q":  [
+                                {
+                                    "q":  "We usually take a walk in the \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "vening",
+                                    "h":  "傍晚"
+                                },
+                                {
+                                    "q":  "I will call you this \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "vening",
+                                    "h":  "今晚"
+                                },
+                                {
+                                    "q":  "Good \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, everyone.",
+                                    "a":  "vening",
+                                    "h":  "晚上好"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was cool and quiet.",
+                                    "a":  "vening",
+                                    "h":  "傍晚"
+                                },
+                                {
+                                    "q":  "We met on Sunday \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "vening",
+                                    "h":  "晚上"
                                 }
                             ]
                   },
@@ -10613,6 +11817,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "excited",
+                      "gloss":  "兴奋的 · 激动的",
+                      "ipa":  "/ɪkˈsaɪtɪd/",
+                      "pos":  "adj.",
+                      "file":  "cards/e/excited.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ex-（出）+ cit（唤起）+ -ed（心里的情绪被唤出来） → \"画面里冲向帐篷的那个孩子\" → 兴奋的",
+                      "scene":  "excited = 湖边营地，孩子张开双臂向汽车后备箱跑过去，父母在旁笑着，背后是山林和静谧的湖。",
+                      "q":  [
+                                {
+                                    "q":  "The children were \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about the trip.",
+                                    "a":  "xcited",
+                                    "h":  "兴奋"
+                                },
+                                {
+                                    "q":  "I am \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to see you again.",
+                                    "a":  "xcited",
+                                    "h":  "激动"
+                                },
+                                {
+                                    "q":  "The match was really \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing.",
+                                    "a":  "xcit",
+                                    "h":  "激动"
+                                },
+                                {
+                                    "q":  "She jumped up in \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ement.",
+                                    "a":  "xcite",
+                                    "h":  "兴奋"
+                                },
+                                {
+                                    "q":  "He spoke \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely about the plan.",
+                                    "a":  "xcited",
+                                    "h":  "兴奋"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "exciting",
                       "gloss":  "令人兴奋的 · 刺激的",
                       "ipa":  "/ɪkˈsaɪtɪŋ/",
@@ -10691,6 +11934,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "exercise",
+                      "gloss":  "锻炼 · 练习",
+                      "ipa":  "/ˈeksəsaɪz/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/e/exercise.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ex-（出）+ arc（驱动）+ -ise（把力气使出去） → \"画面里公园中伸展身体的那群人\" → 锻炼",
+                      "scene":  "exercise = 公园草地上几个人一起做着伸展动作，有人在旁边跑动，蓝天和成排的树在背后。",
+                      "q":  [
+                                {
+                                    "q":  "He does \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every morning.",
+                                    "a":  "xercise",
+                                    "h":  "锻炼"
+                                },
+                                {
+                                    "q":  "Regular \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e keeps you healthy.",
+                                    "a":  "xercise",
+                                    "h":  "锻炼"
+                                },
+                                {
+                                    "q":  "Please finish the \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es on page ten.",
+                                    "a":  "xercise",
+                                    "h":  "练习"
+                                },
+                                {
+                                    "q":  "Walking is good \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for old people.",
+                                    "a":  "xercise",
+                                    "h":  "锻炼"
+                                },
+                                {
+                                    "q":  "Open your \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e book to page ten.",
+                                    "a":  "xercise",
+                                    "h":  "练习"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "expand",
                       "gloss":  "扩大 · 扩张 · 展开",
                       "ipa":  "/ɪkˈspænd/",
@@ -10726,6 +12008,45 @@ window.WORDS_DATA = {
                                     "q":  "They are \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e their research into new areas.",
                                     "a":  "xpanding",
                                     "h":  "are + -ing"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "expensive",
+                      "gloss":  "昂贵的",
+                      "ipa":  "/ɪkˈspensɪv/",
+                      "pos":  "adj.",
+                      "file":  "cards/e/expensive.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "ex-（出）+ pens（称量）+ -ive（价钱贵得要往外掏很多） → \"画面里珠宝店橱窗外的那个身影\" → 昂贵的",
+                      "scene":  "expensive = 女人站在珠宝店橱窗前，隔着一层反光的玻璃看那串项链，玻璃上倒映着街景。",
+                      "q":  [
+                                {
+                                    "q":  "This watch is too \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for me.",
+                                    "a":  "xpensive",
+                                    "h":  "贵"
+                                },
+                                {
+                                    "q":  "Living in the city is \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "xpensive",
+                                    "h":  "花费高"
+                                },
+                                {
+                                    "q":  "The hotel was nice but \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "xpensive",
+                                    "h":  "贵"
+                                },
+                                {
+                                    "q":  "She looked at the \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e necklace.",
+                                    "a":  "xpensive",
+                                    "h":  "昂贵"
+                                },
+                                {
+                                    "q":  "The ring is \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer than that one.",
+                                    "a":  "xpensive",
+                                    "h":  "昂贵"
                                 }
                             ]
                   },
@@ -10994,6 +12315,45 @@ window.WORDS_DATA = {
                                     "q":  "Greed brought about his \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ownfall",
                                     "h":  "名词：垮台"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "famous",
+                      "gloss":  "著名的 · 出名的",
+                      "ipa":  "/ˈfeɪməs/",
+                      "pos":  "adj.",
+                      "file":  "cards/f/famous.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "fam-（名声）+ -ous（名声传得很远的） → \"画面里闪光灯下的那个身影\" → 著名的",
+                      "scene":  "famous = 剧场门前铺着红毯，一个穿黑裙的女人在相机闪光中站定，周围挤满举着相机的人。",
+                      "q":  [
+                                {
+                                    "q":  "This city is \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for its old bridges.",
+                                    "a":  "amous",
+                                    "h":  "闻名"
+                                },
+                                {
+                                    "q":  "He became \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at a young age.",
+                                    "a":  "amous",
+                                    "h":  "出名"
+                                },
+                                {
+                                    "q":  "She is a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e singer in our country.",
+                                    "a":  "amous",
+                                    "h":  "著名"
+                                },
+                                {
+                                    "q":  "The town is \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e as a holiday resort.",
+                                    "a":  "amous",
+                                    "h":  "闻名"
+                                },
+                                {
+                                    "q":  "It is a world-\u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e brand.",
+                                    "a":  "amous",
+                                    "h":  "闻名"
                                 }
                             ]
                   },
@@ -11388,6 +12748,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "find",
+                      "gloss":  "找到 · 发现",
+                      "ipa":  "/faɪnd/",
+                      "pos":  "v.",
+                      "file":  "cards/f/find.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "findan（找到，古英语）（搜寻之后碰上） → \"画面里趴在地上往沙发下看的孩子\" → 找到",
+                      "scene":  "find = 男孩趴在客厅地毯上，探头往沙发底下看，一只猫正缩在阴影里，和他对上眼。",
+                      "q":  [
+                                {
+                                    "q":  "I cannot \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e my keys anywhere.",
+                                    "a":  "ind",
+                                    "h":  "找到"
+                                },
+                                {
+                                    "q":  "We must \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e out the truth.",
+                                    "a":  "ind",
+                                    "h":  "查明"
+                                },
+                                {
+                                    "q":  "Did you \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the cat under the sofa?",
+                                    "a":  "ind",
+                                    "h":  "找到"
+                                },
+                                {
+                                    "q":  "Many students \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e it hard to wake up early.",
+                                    "a":  "ind",
+                                    "h":  "觉得"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed a coin on the road.",
+                                    "a":  "ind",
+                                    "h":  "捡到"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "finish",
                       "gloss":  "完成 · 结束",
                       "ipa":  "/ˈfɪnɪʃ/",
@@ -11696,6 +13095,45 @@ window.WORDS_DATA = {
                                     "q":  "A butterfly is a kind of \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "nsect",
                                     "h":  "昆虫"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "follow",
+                      "gloss":  "跟随 · 遵循",
+                      "ipa":  "/ˈfɒləʊ/",
+                      "pos":  "v.",
+                      "file":  "cards/f/follow.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "folg-（跟随，古英语）（踩在别人后面走） → \"画面里跟在小路前头那人后面的背包客\" → 跟随",
+                      "scene":  "follow = 山间小路上一个背包客牵着狗往前走，前面还有另一个人的背影，溪流在石间穿过。",
+                      "q":  [
+                                {
+                                    "q":  "The dog \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed me all the way home.",
+                                    "a":  "ollow",
+                                    "h":  "跟随"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the safety rules.",
+                                    "a":  "ollow",
+                                    "h":  "遵守"
+                                },
+                                {
+                                    "q":  "Just \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me, I know the way.",
+                                    "a":  "ollow",
+                                    "h":  "跟着"
+                                },
+                                {
+                                    "q":  "The results are as \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "ollow",
+                                    "h":  "如下"
+                                },
+                                {
+                                    "q":  "He is a faithful \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer of the team.",
+                                    "a":  "ollow",
+                                    "h":  "追随者"
                                 }
                             ]
                   },
@@ -12285,6 +13723,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "friend",
+                      "gloss":  "朋友",
+                      "ipa":  "/frend/",
+                      "pos":  "n.",
+                      "file":  "cards/f/friend.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "freond（爱人者，古英语 freo 爱 + -nd）（彼此相爱相待的人） → \"画面里长椅上并肩的两个女孩\" → 朋友",
+                      "scene":  "friend = 两个女孩并排坐在公园长椅上说话，一个穿黄裙一个穿红裙，背后是垂柳和绿地。",
+                      "q":  [
+                                {
+                                    "q":  "She is my best \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "riend",
+                                    "h":  "朋友"
+                                },
+                                {
+                                    "q":  "I made \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es with my new classmates.",
+                                    "a":  "riend",
+                                    "h":  "朋友"
+                                },
+                                {
+                                    "q":  "He is a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of my father.",
+                                    "a":  "riend",
+                                    "h":  "朋友"
+                                },
+                                {
+                                    "q":  "Their \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eship lasted forty years.",
+                                    "a":  "riend",
+                                    "h":  "友谊"
+                                },
+                                {
+                                    "q":  "She gave me a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely smile.",
+                                    "a":  "riend",
+                                    "h":  "友好"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "friendly",
                       "gloss":  "友好的 · 亲切的",
                       "ipa":  "/ˈfrendli/",
@@ -12359,6 +13836,45 @@ window.WORDS_DATA = {
                                     "q":  "Finish your work \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e dinner.",
                                     "a":  "efore",
                                     "h":  "在……之前"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "fruit",
+                      "gloss":  "水果 · 成果",
+                      "ipa":  "/fruːt/",
+                      "pos":  "n.",
+                      "file":  "cards/f/fruit.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "fructus（果实，拉丁语）（植物结出的那部分） → \"画面里那篮刚洗好的各色果子\" → 水果",
+                      "scene":  "fruit = 女孩坐在桌前，手伸进一只大篮子里摆弄水果，篮里堆着葡萄、橙子和苹果，垫着蓝白格布。",
+                      "q":  [
+                                {
+                                    "q":  "Eating \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every day is good for you.",
+                                    "a":  "ruit",
+                                    "h":  "水果"
+                                },
+                                {
+                                    "q":  "She bought some \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the market.",
+                                    "a":  "ruit",
+                                    "h":  "水果"
+                                },
+                                {
+                                    "q":  "What kind of \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e do you like?",
+                                    "a":  "ruit",
+                                    "h":  "水果"
+                                },
+                                {
+                                    "q":  "Their hard work finally bore \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ruit",
+                                    "h":  "成果"
+                                },
+                                {
+                                    "q":  "He drank a glass of \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e juice.",
+                                    "a":  "ruit",
+                                    "h":  "果汁"
                                 }
                             ]
                   },
@@ -12476,6 +13992,45 @@ window.WORDS_DATA = {
                                     "q":  "This is \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e than that.",
                                     "a":  "unnier",
                                     "h":  "更滑稽"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "future",
+                      "gloss":  "未来 · 将来的",
+                      "ipa":  "/ˈfjuːtʃə/",
+                      "pos":  "n. · adj.",
+                      "file":  "cards/f/future.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "fut-（将要成为）+ -ure（还没到来但正在长成的那段） → \"画面里蹲在田里种下的小树苗\" → 未来",
+                      "scene":  "future = 一个人蹲在田野里，把一棵小树苗放进挖好的土坑，远处已有一棵长成的大树在阳光下。",
+                      "q":  [
+                                {
+                                    "q":  "Nobody knows what will happen in the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "uture",
+                                    "h":  "未来"
+                                },
+                                {
+                                    "q":  "We should plan for the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "uture",
+                                    "h":  "将来"
+                                },
+                                {
+                                    "q":  "She has a bright \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ahead.",
+                                    "a":  "uture",
+                                    "h":  "前途"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eF\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e generations will remember him.",
+                                    "a":  "uture",
+                                    "h":  "后代"
+                                },
+                                {
+                                    "q":  "These are my \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e plans.",
+                                    "a":  "uture",
+                                    "h":  "未来"
                                 }
                             ]
                   },
@@ -12675,6 +14230,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "giraffe",
+                      "gloss":  "长颈鹿",
+                      "ipa":  "/dʒəˈrɑːf/",
+                      "pos":  "n.",
+                      "file":  "cards/g/giraffe.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "zarafa（长颈兽，阿拉伯语）（脖子长得离谱的那种兽） → \"画面里草原上那一根长脖子\" → 长颈鹿",
+                      "scene":  "giraffe = 一只长颈鹿站在金绿色草原上，长长的脖子伸向树冠，远处有灌木和几头小兽。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has a very long neck.",
+                                    "a":  "iraffe",
+                                    "h":  "长颈鹿"
+                                },
+                                {
+                                    "q":  "We saw a \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the zoo.",
+                                    "a":  "iraffe",
+                                    "h":  "长颈鹿"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eG\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es eat leaves from tall trees.",
+                                    "a":  "iraffe",
+                                    "h":  "长颈鹿"
+                                },
+                                {
+                                    "q":  "Two \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es stood on the grassland.",
+                                    "a":  "iraffe",
+                                    "h":  "长颈鹿"
+                                },
+                                {
+                                    "q":  "This bag has a \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e pattern.",
+                                    "a":  "iraffe",
+                                    "h":  "长颈鹿"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "girl",
                       "gloss":  "女孩 · 姑娘",
                       "ipa":  "/ɡɜːl/",
@@ -12710,6 +14304,45 @@ window.WORDS_DATA = {
                                     "q":  "A group of \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e walked by.",
                                     "a":  "irls",
                                     "h":  "女孩们"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "give",
+                      "gloss":  "给 · 赠送",
+                      "ipa":  "/ɡɪv/",
+                      "pos":  "v.",
+                      "file":  "cards/g/give.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "gefan（给，古英语）（把东西交到别人手上） → \"画面里孩子递过去的那个动作\" → 给",
+                      "scene":  "give = 小女孩站在椅子旁，把手里捧着的东西递给坐着的白发老奶奶，屋里有暖光。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me a book for my birthday.",
+                                    "a":  "ave",
+                                    "h":  "给"
+                                },
+                                {
+                                    "q":  "Do not \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up so easily.",
+                                    "a":  "ive",
+                                    "h":  "放弃"
+                                },
+                                {
+                                    "q":  "Can you \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me a hand?",
+                                    "a":  "ive",
+                                    "h":  "帮"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e away all his old clothes.",
+                                    "a":  "ave",
+                                    "h":  "送"
+                                },
+                                {
+                                    "q":  "Thank you for your \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e gift.",
+                                    "a":  "ive",
+                                    "h":  "赠"
                                 }
                             ]
                   },
@@ -12866,6 +14499,84 @@ window.WORDS_DATA = {
                                     "q":  "Check your \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "pelling",
                                     "h":  "拼写"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "grandfather",
+                      "gloss":  "祖父 · 外祖父",
+                      "ipa":  "/ˈɡrænfɑːðə/",
+                      "pos":  "n.",
+                      "file":  "cards/g/grandfather.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "grand（长一辈）+ father（父亲）（父亲之上的那位长辈） → \"画面里菜园中弯腰种菜的老人\" → 祖父",
+                      "scene":  "grandfather = 白发老人蹲在菜园里，和身边的小女孩一起把幼苗按进土里，暖阳照着整片园子。",
+                      "q":  [
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e taught me how to plant.",
+                                    "a":  "randfather",
+                                    "h":  "祖父"
+                                },
+                                {
+                                    "q":  "We visit my \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every summer.",
+                                    "a":  "randfather",
+                                    "h":  "祖父"
+                                },
+                                {
+                                    "q":  "Her \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is over eighty.",
+                                    "a":  "randfather",
+                                    "h":  "祖父"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and his grandson worked together.",
+                                    "a":  "randfather",
+                                    "h":  "祖父"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003emother lives with us.",
+                                    "a":  "rand",
+                                    "h":  "祖母"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "grandmother",
+                      "gloss":  "祖母 · 外祖母",
+                      "ipa":  "/ˈɡrænmʌðə/",
+                      "pos":  "n.",
+                      "file":  "cards/g/grandmother.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "grand（长一辈）+ mother（母亲）（母亲之上的那位长辈） → \"画面里怀中抱着孩子的那位老人\" → 祖母",
+                      "scene":  "grandmother = 白椅子上坐着一位白发老奶奶，怀里搂着一个小婴儿，旁边一位年轻女子俯身照看。",
+                      "q":  [
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e tells me stories every night.",
+                                    "a":  "randmother",
+                                    "h":  "祖母"
+                                },
+                                {
+                                    "q":  "We spent the holiday with my \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "randmother",
+                                    "h":  "祖母"
+                                },
+                                {
+                                    "q":  "Her \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e lives in the countryside.",
+                                    "a":  "randmother",
+                                    "h":  "祖母"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e held the baby gently.",
+                                    "a":  "randmother",
+                                    "h":  "祖母"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003efather is a farmer.",
+                                    "a":  "rand",
+                                    "h":  "祖父"
                                 }
                             ]
                   },
@@ -13494,6 +15205,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "healthy",
+                      "gloss":  "健康的 · 有益健康的",
+                      "ipa":  "/ˈhelθi/",
+                      "pos":  "adj.",
+                      "file":  "cards/h/healthy.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "heal（痊愈）+ -th + -y（身体完好没有病的） → \"画面里沿湖跑步的那个身影\" → 健康的",
+                      "scene":  "healthy = 女人沿湖边小路跑步，扎着马尾，蓝色上衣，两旁是绿树和远山，阳光铺在水面。",
+                      "q":  [
+                                {
+                                    "q":  "Running every day keeps him \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ealthy",
+                                    "h":  "健康"
+                                },
+                                {
+                                    "q":  "We should eat more \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e food.",
+                                    "a":  "ealthy",
+                                    "h":  "健康"
+                                },
+                                {
+                                    "q":  "Her \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e lifestyle is worth learning.",
+                                    "a":  "ealthy",
+                                    "h":  "健康"
+                                },
+                                {
+                                    "q":  "The children look strong and \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ealthy",
+                                    "h":  "健康"
+                                },
+                                {
+                                    "q":  "Smoking is \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for you.",
+                                    "a":  "nhealthy",
+                                    "h":  "不健康"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "heaven",
                       "gloss":  "天堂 · 天空",
                       "ipa":  "/ˈhevn/",
@@ -13685,6 +15435,45 @@ window.WORDS_DATA = {
                                     "q":  "Americans say “on \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e”.",
                                     "a":  "acation",
                                     "h":  "假期（美）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "home",
+                      "gloss":  "家 · 回家",
+                      "ipa":  "/həʊm/",
+                      "pos":  "n. · adv.",
+                      "file":  "cards/h/home.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "heim（住处，古日耳曼语）（人回来就安心的地方） → \"画面里门口那个张开的拥抱\" → 家",
+                      "scene":  "home = 门口一个女人张开双臂迎向刚进门的男人，两个孩子扑上去抱住他，脚边放着行李。",
+                      "q":  [
+                                {
+                                    "q":  "He came \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e late last night.",
+                                    "a":  "ome",
+                                    "h":  "回家"
+                                },
+                                {
+                                    "q":  "She feels at \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in this city.",
+                                    "a":  "ome",
+                                    "h":  "自在"
+                                },
+                                {
+                                    "q":  "Is anyone at \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "ome",
+                                    "h":  "在家"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003etown is a small village.",
+                                    "a":  "ome",
+                                    "h":  "家乡"
+                                },
+                                {
+                                    "q":  "They have a beautiful \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by the lake.",
+                                    "a":  "ouse",
+                                    "h":  "房子"
                                 }
                             ]
                   },
@@ -13923,6 +15712,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "hungry",
+                      "gloss":  "饥饿的 · 渴望的",
+                      "ipa":  "/ˈhʌŋɡri/",
+                      "pos":  "adj.",
+                      "file":  "cards/h/hungry.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "hungor（饥饿，古英语）（肚子里空得发响） → \"画面里盯着那碗食物的孩子\" → 饥饿的",
+                      "scene":  "hungry = 男孩坐在桌前，两手握着餐具，眼睛盯着面前一大碗食物，暖灯从上方罩下来。",
+                      "q":  [
+                                {
+                                    "q":  "The children were \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after school.",
+                                    "a":  "ungry",
+                                    "h":  "饿"
+                                },
+                                {
+                                    "q":  "I am so \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that I could eat a horse.",
+                                    "a":  "ungry",
+                                    "h":  "饿"
+                                },
+                                {
+                                    "q":  "Are you \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e? Dinner is ready.",
+                                    "a":  "ungry",
+                                    "h":  "饿"
+                                },
+                                {
+                                    "q":  "He is \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for knowledge.",
+                                    "a":  "ungry",
+                                    "h":  "渴求"
+                                },
+                                {
+                                    "q":  "She ate \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ely from the bowl.",
+                                    "a":  "ungry",
+                                    "h":  "饥饿"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "husband",
                       "gloss":  "丈夫",
                       "ipa":  "/ˈhʌzbənd/",
@@ -13958,6 +15786,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e wore a white dress.",
                                     "a":  "ride",
                                     "h":  "新娘"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "ice",
+                      "gloss":  "冰",
+                      "ipa":  "/aɪs/",
+                      "pos":  "n.",
+                      "file":  "cards/i/ice.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "is-（冰，古英语）（水冻成的硬块） → \"画面里杯中碰响的那几块冰\" → 冰",
+                      "scene":  "ice = 一只玻璃杯里装着几块晶莹的冰块，杯壁凝着水珠，整幅画面浸在清冷的蓝色里。",
+                      "q":  [
+                                {
+                                    "q":  "He put some \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in his drink.",
+                                    "a":  "ce",
+                                    "h":  "冰"
+                                },
+                                {
+                                    "q":  "The lake is covered with \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in winter.",
+                                    "a":  "ce",
+                                    "h":  "冰"
+                                },
+                                {
+                                    "q":  "Would you like \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in your water?",
+                                    "a":  "ce",
+                                    "h":  "冰"
+                                },
+                                {
+                                    "q":  "Her hands were as cold as \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ce",
+                                    "h":  "冰"
+                                },
+                                {
+                                    "q":  "The road was \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ey this morning.",
+                                    "a":  "ce",
+                                    "h":  "冰"
                                 }
                             ]
                   },
@@ -14625,6 +16492,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "invite",
+                      "gloss":  "邀请 · 招致",
+                      "ipa":  "/ɪnˈvaɪt/",
+                      "pos":  "v.",
+                      "file":  "cards/i/invite.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "in-（向内）+ vit（来）（请人到自己这边来） → \"画面里门口迎客的那个动作\" → 邀请",
+                      "scene":  "invite = 一男一女站在敞开的门口，屋里的女主人抬手招呼他们进来，餐桌上已摆好餐具。",
+                      "q":  [
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed us to their wedding.",
+                                    "a":  "nvite",
+                                    "h":  "邀请"
+                                },
+                                {
+                                    "q":  "I would like to \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you to dinner.",
+                                    "a":  "nvite",
+                                    "h":  "邀请"
+                                },
+                                {
+                                    "q":  "Thank you for your \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eation.",
+                                    "a":  "nvite",
+                                    "h":  "邀请"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed me to stay for the night.",
+                                    "a":  "nvite",
+                                    "h":  "邀请"
+                                },
+                                {
+                                    "q":  "It was an \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing offer.",
+                                    "a":  "nvite",
+                                    "h":  "诱人"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "involve",
                       "gloss":  "涉及 · 包含 · 使参与",
                       "ipa":  "/ɪnˈvɒlv/",
@@ -15171,6 +17077,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "knock",
+                      "gloss":  "敲 · 撞击",
+                      "ipa":  "/nɒk/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/k/knock.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "cnocian（敲，古英语拟声）（指节落在门板上的声） → \"画面里抬手落在门上的那个动作\" → 敲",
+                      "scene":  "knock = 女人站在一扇木门前抬起手准备敲门，门边摆着盆栽，室内透出暖光。",
+                      "q":  [
+                                {
+                                    "q":  "Someone is \u003cspan class=\"first-letter\"\u003ek\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing at the door.",
+                                    "a":  "nock",
+                                    "h":  "敲"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ek\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before you come in.",
+                                    "a":  "nock",
+                                    "h":  "敲"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ek\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the cup off the table.",
+                                    "a":  "nock",
+                                    "h":  "碰掉"
+                                },
+                                {
+                                    "q":  "I heard a \u003cspan class=\"first-letter\"\u003ek\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the window.",
+                                    "a":  "nock",
+                                    "h":  "敲击声"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the ball over the wall.",
+                                    "a":  "it",
+                                    "h":  "打"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "lady",
                       "gloss":  "女士",
                       "ipa":  "/ˈleɪdi/",
@@ -15210,6 +17155,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "language",
+                      "gloss":  "语言",
+                      "ipa":  "/ˈlæŋɡwɪdʒ/",
+                      "pos":  "n.",
+                      "file":  "cards/l/language.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "lingu-（舌头）+ -age（用舌头发出的一套声音） → \"画面里隔着桌子交谈的两个人\" → 语言",
+                      "scene":  "language = 一男一女坐在木桌两侧交谈，桌上摆着水果，两人手势和表情都很投入，暖色墙壁。",
+                      "q":  [
+                                {
+                                    "q":  "English is a world \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "anguage",
+                                    "h":  "语言"
+                                },
+                                {
+                                    "q":  "Learning a foreign \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e takes time.",
+                                    "a":  "anguage",
+                                    "h":  "语言"
+                                },
+                                {
+                                    "q":  "His body \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e told me he was nervous.",
+                                    "a":  "anguage",
+                                    "h":  "肢体语言"
+                                },
+                                {
+                                    "q":  "She speaks three \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es fluently.",
+                                    "a":  "anguage",
+                                    "h":  "语言"
+                                },
+                                {
+                                    "q":  "We need good \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e skills.",
+                                    "a":  "anguage",
+                                    "h":  "语言"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "large",
                       "gloss":  "大的 · 大量的",
                       "ipa":  "/lɑːdʒ/",
@@ -15245,6 +17229,45 @@ window.WORDS_DATA = {
                                     "q":  "The whale is \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "normous",
                                     "h":  "庞大的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "laugh",
+                      "gloss":  "笑 · 大笑",
+                      "ipa":  "/lɑːf/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/l/laugh.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "hlæhhan（笑，古英语拟声）（喉咙里滚出的一串声音） → \"画面里饭桌上笑作一团的人\" → 笑",
+                      "scene":  "laugh = 四个人围坐在餐桌旁，其中一人正仰头大笑，其他人也跟着笑起来，暖黄吊灯悬在上方。",
+                      "q":  [
+                                {
+                                    "q":  "We all \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed at his funny story.",
+                                    "a":  "augh",
+                                    "h":  "笑"
+                                },
+                                {
+                                    "q":  "Do not \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at others mistakes.",
+                                    "a":  "augh",
+                                    "h":  "嘲笑"
+                                },
+                                {
+                                    "q":  "The whole class burst into \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eter.",
+                                    "a":  "augh",
+                                    "h":  "笑声"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed and said nothing.",
+                                    "a":  "augh",
+                                    "h":  "笑"
+                                },
+                                {
+                                    "q":  "He told a \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eable joke.",
+                                    "a":  "augh",
+                                    "h":  "可笑"
                                 }
                             ]
                   },
@@ -15639,6 +17662,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "light",
+                      "gloss":  "光 · 轻的",
+                      "ipa":  "/laɪt/",
+                      "pos":  "n. · adj.",
+                      "file":  "cards/l/light.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "leu-（光，古印欧词根）（让东西能被看见的那种东西） → \"画面里从窗口斜进来的那束\" → 光",
+                      "scene":  "light = 午后的阳光斜斜穿过卧室窗口，落在铺开的床上，窗边一把椅子被照得发亮。",
+                      "q":  [
+                                {
+                                    "q":  "Please turn on the \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ight",
+                                    "h":  "灯"
+                                },
+                                {
+                                    "q":  "The room is full of morning \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ight",
+                                    "h":  "光"
+                                },
+                                {
+                                    "q":  "The bag is very \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to carry.",
+                                    "a":  "ight",
+                                    "h":  "轻"
+                                },
+                                {
+                                    "q":  "In the \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of these facts, we changed the plan.",
+                                    "a":  "ight",
+                                    "h":  "鉴于"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed a candle in the dark.",
+                                    "a":  "ight",
+                                    "h":  "点燃"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "line",
                       "gloss":  "线 · 队伍 · 台词",
                       "ipa":  "/laɪn/",
@@ -15674,6 +17736,45 @@ window.WORDS_DATA = {
                                     "q":  "Please \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the key words.",
                                     "a":  "nderline",
                                     "h":  "划线"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "lion",
+                      "gloss":  "狮子",
+                      "ipa":  "/ˈlaɪən/",
+                      "pos":  "n.",
+                      "file":  "cards/l/lion.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "leo（狮子，拉丁语）（草原上鬃毛蓬起的大猫） → \"画面里金色草原上趴着的那一对\" → 狮子",
+                      "scene":  "lion = 一头鬃毛浓密的雄狮和一头母狮并排趴在金色草原上，远处是低矮的灌木和落日光。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is the king of animals.",
+                                    "a":  "ion",
+                                    "h":  "狮子"
+                                },
+                                {
+                                    "q":  "We saw two \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es at the zoo.",
+                                    "a":  "ion",
+                                    "h":  "狮子"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eess protects her cubs.",
+                                    "a":  "ion",
+                                    "h":  "母狮"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was resting under the tree.",
+                                    "a":  "ion",
+                                    "h":  "狮子"
+                                },
+                                {
+                                    "q":  "He took the \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e share of the money.",
+                                    "a":  "ion",
+                                    "h":  "最大"
                                 }
                             ]
                   },
@@ -15830,6 +17931,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e here gave us a warm welcome.",
                                     "a":  "ocals",
                                     "h":  "名词复数：当地人"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "look",
+                      "gloss":  "看 · 样子",
+                      "ipa":  "/lʊk/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/l/look.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "locian（看，古英语）（把目光投过去） → \"画面里趴在窗台往外望的小女孩\" → 看",
+                      "scene":  "look = 小女孩趴在窗台上，双手撑着下巴往外望，窗外有绿树和一只飞过的鸟，她穿着蓝裙。",
+                      "q":  [
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at the blackboard.",
+                                    "a":  "ook",
+                                    "h":  "看"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es after her little brother.",
+                                    "a":  "ook",
+                                    "h":  "照顾"
+                                },
+                                {
+                                    "q":  "It \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es like rain today.",
+                                    "a":  "ook",
+                                    "h":  "看起来"
+                                },
+                                {
+                                    "q":  "I \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e forward to seeing you again.",
+                                    "a":  "ook",
+                                    "h":  "期待"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003el\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed for his keys everywhere.",
+                                    "a":  "ook",
+                                    "h":  "寻找"
                                 }
                             ]
                   },
@@ -16575,6 +18715,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "match",
+                      "gloss":  "比赛 · 匹配",
+                      "ipa":  "/mætʃ/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/m/match.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "macca（配对，古英语）（两方摆开来比一场） → \"画面里绿色场地上挥拍的那一对\" → 比赛",
+                      "scene":  "match = 绿茵网球场上，一男一女各持球拍对打，球正悬在半空，蓝天和远树围住场地。",
+                      "q":  [
+                                {
+                                    "q":  "We watched a tennis \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e yesterday.",
+                                    "a":  "atch",
+                                    "h":  "比赛"
+                                },
+                                {
+                                    "q":  "His shoes \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e his shirt well.",
+                                    "a":  "atch",
+                                    "h":  "搭配"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e starts at three.",
+                                    "a":  "atch",
+                                    "h":  "比赛"
+                                },
+                                {
+                                    "q":  "They are no \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the home team.",
+                                    "a":  "atch",
+                                    "h":  "对手"
+                                },
+                                {
+                                    "q":  "He won the \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in straight sets.",
+                                    "a":  "atch",
+                                    "h":  "比赛"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "material",
                       "gloss":  "材料 · 原料 | 资料 | adj. 物质的",
                       "ipa":  "/məˈtɪəriəl/",
@@ -17121,6 +19300,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "milk",
+                      "gloss":  "牛奶 · 挤奶",
+                      "ipa":  "/mɪlk/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/m/milk.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "melg-（挤奶，古印欧词根）（从母牛身上挤出的白色汁液） → \"画面里男孩把奶倒进麦片碗\" → 牛奶",
+                      "scene":  "milk = 男孩坐在窗边桌前，把瓶子里的牛奶倒进装着麦片的碗里，阳光落在桌面上。",
+                      "q":  [
+                                {
+                                    "q":  "He drinks a glass of \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every morning.",
+                                    "a":  "ilk",
+                                    "h":  "牛奶"
+                                },
+                                {
+                                    "q":  "Please buy some \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on your way home.",
+                                    "a":  "ilk",
+                                    "h":  "牛奶"
+                                },
+                                {
+                                    "q":  "Would you like \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e or juice?",
+                                    "a":  "ilk",
+                                    "h":  "牛奶"
+                                },
+                                {
+                                    "q":  "The farmer \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es the cows at five.",
+                                    "a":  "ilk",
+                                    "h":  "挤奶"
+                                },
+                                {
+                                    "q":  "I put \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in my coffee.",
+                                    "a":  "ilk",
+                                    "h":  "牛奶"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "minute",
                       "gloss":  "分钟 · 片刻",
                       "ipa":  "/ˈmɪnɪt/",
@@ -17156,6 +19374,45 @@ window.WORDS_DATA = {
                                     "q":  "There are sixty seconds in a \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "inute",
                                     "h":  "一分钟"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "miss",
+                      "gloss":  "错过 · 想念",
+                      "ipa":  "/mɪs/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/m/miss.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "missan（错过，古英语）（本该碰上却没碰上） → \"画面里追着公交跑的那个人\" → 错过",
+                      "scene":  "miss = 男人在街边拎着包快步追向刚启动的公交车，车轮扬起影子，路面被阳光照白。",
+                      "q":  [
+                                {
+                                    "q":  "He ran but still \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the train.",
+                                    "a":  "iss",
+                                    "h":  "错过"
+                                },
+                                {
+                                    "q":  "I \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e my family very much.",
+                                    "a":  "iss",
+                                    "h":  "想念"
+                                },
+                                {
+                                    "q":  "Hurry up, or we will \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the bus.",
+                                    "a":  "iss",
+                                    "h":  "错过"
+                                },
+                                {
+                                    "q":  "Do not \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e this chance to learn.",
+                                    "a":  "iss",
+                                    "h":  "错过"
+                                },
+                                {
+                                    "q":  "The police are looking for a \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing child.",
+                                    "a":  "iss",
+                                    "h":  "失踪"
                                 }
                             ]
                   },
@@ -17351,6 +19608,45 @@ window.WORDS_DATA = {
                                     "q":  "He lives with his \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "arents",
                                     "h":  "父母"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "mountain",
+                      "gloss":  "山 · 高山",
+                      "ipa":  "/ˈmaʊntɪn/",
+                      "pos":  "n.",
+                      "file":  "cards/m/mountain.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "mount（山）+ -ain（隆起成尖的高地） → \"画面里那座覆雪的尖峰\" → 山",
+                      "scene":  "mountain = 一座覆着积雪的高峰立在蓝天白云之下，山脚延伸出成片松林。",
+                      "q":  [
+                                {
+                                    "q":  "They climbed the \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in one day.",
+                                    "a":  "ountain",
+                                    "h":  "山"
+                                },
+                                {
+                                    "q":  "The village lies at the foot of the \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ountain",
+                                    "h":  "山"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is covered with snow all year.",
+                                    "a":  "ountain",
+                                    "h":  "山"
+                                },
+                                {
+                                    "q":  "We drove along a winding \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e road.",
+                                    "a":  "ountain",
+                                    "h":  "山路"
+                                },
+                                {
+                                    "q":  "I have a \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of homework tonight.",
+                                    "a":  "ountain",
+                                    "h":  "大量"
                                 }
                             ]
                   },
@@ -17624,6 +19920,45 @@ window.WORDS_DATA = {
                                     "q":  "This is \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e than that.",
                                     "a":  "astier",
                                     "h":  "更糟的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "need",
+                      "gloss":  "需要 · 需求",
+                      "ipa":  "/niːd/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/n/need.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "neod（必需，古英语）（缺了就不行的那件事） → \"画面里岩石上伸出的那只手\" → 需要",
+                      "scene":  "need = 山岩间一名登山者站在高处，向下伸出手，另一人正抓住他的手往上攀，脚下是深谷。",
+                      "q":  [
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e more time to finish it.",
+                                    "a":  "eed",
+                                    "h":  "需要"
+                                },
+                                {
+                                    "q":  "You \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e not worry about it.",
+                                    "a":  "eed",
+                                    "h":  "需要"
+                                },
+                                {
+                                    "q":  "I \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a hand with this box.",
+                                    "a":  "eed",
+                                    "h":  "需要"
+                                },
+                                {
+                                    "q":  "The family is in great \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "eed",
+                                    "h":  "困境"
+                                },
+                                {
+                                    "q":  "We must meet the \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of our customers.",
+                                    "a":  "eeds",
+                                    "h":  "需求"
                                 }
                             ]
                   },
@@ -18096,6 +20431,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "office",
+                      "gloss":  "办公室 · 职务",
+                      "ipa":  "/ˈɒfɪs/",
+                      "pos":  "n.",
+                      "file":  "cards/o/office.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "of-（做）+ fic（做）+ -e（办事的地方） → \"画面里一排电脑前的那间屋子\" → 办公室",
+                      "scene":  "office = 开放式办公室里几个人各自坐在电脑前工作，绿植分布在工位之间，落地窗透进白光。",
+                      "q":  [
+                                {
+                                    "q":  "She works in a small \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ffice",
+                                    "h":  "办公室"
+                                },
+                                {
+                                    "q":  "Please come to my \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at ten.",
+                                    "a":  "ffice",
+                                    "h":  "办公室"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is on the third floor.",
+                                    "a":  "ffice",
+                                    "h":  "办公室"
+                                },
+                                {
+                                    "q":  "He took \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last month.",
+                                    "a":  "ffice",
+                                    "h":  "就职"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eial answer came yesterday.",
+                                    "a":  "ff",
+                                    "h":  "官方"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "officer",
                       "gloss":  "官员 | 军官 · 警官 | 高级职员",
                       "ipa":  "/ˈɒfɪsə/",
@@ -18365,6 +20739,45 @@ window.WORDS_DATA = {
                                     "q":  "This job is a good \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for young people.",
                                     "a":  "pportunity",
                                     "h":  "辨析：机会"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "orange",
+                      "gloss":  "橙子 · 橙色的",
+                      "ipa":  "/ˈɒrɪndʒ/",
+                      "pos":  "n. · adj.",
+                      "file":  "cards/o/orange.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "narang（橙，梵语）（树上结的橙色果） → \"画面里正在被剥开的那一颗\" → 橙子",
+                      "scene":  "orange = 女孩坐在桌前，手指正把一颗橙子的皮剥开，桌上一篮橙子，橙色的果汁流到碟子里。",
+                      "q":  [
+                                {
+                                    "q":  "She peeled an \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for her son.",
+                                    "a":  "range",
+                                    "h":  "橙子"
+                                },
+                                {
+                                    "q":  "I drink \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e juice every morning.",
+                                    "a":  "range",
+                                    "h":  "橙汁"
+                                },
+                                {
+                                    "q":  "Would you like an \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e or an apple?",
+                                    "a":  "range",
+                                    "h":  "橙子"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es on the table are very sweet.",
+                                    "a":  "range",
+                                    "h":  "橙子"
+                                },
+                                {
+                                    "q":  "He gave me a slice of \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "range",
+                                    "h":  "橙子"
                                 }
                             ]
                   },
@@ -18642,6 +21055,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "pants",
+                      "gloss":  "裤子 · 长裤",
+                      "ipa":  "/pænts/",
+                      "pos":  "n.",
+                      "file":  "cards/p/pants.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "Pantalone（威尼斯剧中的老翁）（那种盖住双腿的衣物） → \"画面里挂在墙上的那条长裤\" → 裤子",
+                      "scene":  "pants = 一条深蓝色的长裤挂在高处的墙钩上，裤脚笔直垂着，地板上摆着一双鞋，旁边有盆栽。",
+                      "q":  [
+                                {
+                                    "q":  "He bought a new pair of \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ants",
+                                    "h":  "裤子"
+                                },
+                                {
+                                    "q":  "These \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e are too long for me.",
+                                    "a":  "ants",
+                                    "h":  "裤子"
+                                },
+                                {
+                                    "q":  "Your \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e are on the chair.",
+                                    "a":  "ants",
+                                    "h":  "裤子"
+                                },
+                                {
+                                    "q":  "She put her keys in her \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e pocket.",
+                                    "a":  "ants",
+                                    "h":  "裤兜"
+                                },
+                                {
+                                    "q":  "He wears blue \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es every day.",
+                                    "a":  "ean",
+                                    "h":  "牛仔裤"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "paper",
                       "gloss":  "纸 · 论文",
                       "ipa":  "/ˈpeɪpə/",
@@ -18677,6 +21129,45 @@ window.WORDS_DATA = {
                                     "q":  "She reads a \u003cspan class=\"first-letter\"\u003en\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ewspaper",
                                     "h":  "报纸"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "parent",
+                      "gloss":  "父母 · 家长",
+                      "ipa":  "/ˈpeərənt/",
+                      "pos":  "n.",
+                      "file":  "cards/p/parent.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "par-（生育）+ -ent（生养孩子的那个人） → \"画面里蹲下给孩子穿衣的母亲\" → 父母",
+                      "scene":  "parent = 母亲蹲下身子，替门口的小男孩穿上黄色外套，孩子背着书包，屋里透出暖光。",
+                      "q":  [
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es both work in a school.",
+                                    "a":  "arent",
+                                    "h":  "父母"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eP\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es should spend more time with children.",
+                                    "a":  "arent",
+                                    "h":  "家长"
+                                },
+                                {
+                                    "q":  "The school will hold a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e meeting on Friday.",
+                                    "a":  "arent",
+                                    "h":  "家长"
+                                },
+                                {
+                                    "q":  "Every \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e wants the best for the child.",
+                                    "a":  "arent",
+                                    "h":  "家长"
+                                },
+                                {
+                                    "q":  "She enjoys \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eal leave.",
+                                    "a":  "arent",
+                                    "h":  "育儿"
                                 }
                             ]
                   },
@@ -18915,6 +21406,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "pencil",
+                      "gloss":  "铅笔",
+                      "ipa":  "/ˈpensl/",
+                      "pos":  "n.",
+                      "file":  "cards/p/pencil.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "penc-（小尾巴）+ -il（像小尾巴一样的细毛笔） → \"画面里手握铅笔在画白猫\" → 铅笔",
+                      "scene":  "pencil = 一只手捏着铅笔在纸上勾画，纸上已经画出一只坐着的白猫，旁边散着几截彩色铅笔。",
+                      "q":  [
+                                {
+                                    "q":  "Please write your name in \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "encil",
+                                    "h":  "铅笔"
+                                },
+                                {
+                                    "q":  "I keep three \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in my case.",
+                                    "a":  "encil",
+                                    "h":  "铅笔"
+                                },
+                                {
+                                    "q":  "May I borrow your \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please?",
+                                    "a":  "encil",
+                                    "h":  "铅笔"
+                                },
+                                {
+                                    "q":  "He drew a white cat with a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "encil",
+                                    "h":  "铅笔"
+                                },
+                                {
+                                    "q":  "Do you have a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e case?",
+                                    "a":  "encil",
+                                    "h":  "铅笔盒"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "perfect",
                       "gloss":  "完美的 · 精确的 · 使完善",
                       "ipa":  "/ˈpɜːfɪkt/",
@@ -19071,6 +21601,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "person",
+                      "gloss":  "人 · 个人",
+                      "ipa":  "/ˈpɜːsn/",
+                      "pos":  "n.",
+                      "file":  "cards/p/person.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "persona（面具，拉丁语）（演员戴上面具扮成的角色） → \"画面里雨幕中等车的那个身影\" → 人",
+                      "scene":  "person = 雨天里一个人撑黑伞独自站在公交站牌旁，湿地面上映着街灯，远处是灰蓝的海。",
+                      "q":  [
+                                {
+                                    "q":  "She is a kind \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "erson",
+                                    "h":  "人"
+                                },
+                                {
+                                    "q":  "You should come in \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "erson",
+                                    "h":  "亲自"
+                                },
+                                {
+                                    "q":  "The ticket is fifty yuan per \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "erson",
+                                    "h":  "人"
+                                },
+                                {
+                                    "q":  "He is the right \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for the job.",
+                                    "a":  "erson",
+                                    "h":  "人"
+                                },
+                                {
+                                    "q":  "This is my \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eal opinion.",
+                                    "a":  "erson",
+                                    "h":  "个人"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "pet",
                       "gloss":  "宠物 · 宠儿",
                       "ipa":  "/pet/",
@@ -19106,6 +21675,84 @@ window.WORDS_DATA = {
                                     "q":  "The bird is quite \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ame",
                                     "h":  "驯服的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "phone",
+                      "gloss":  "电话 · 打电话",
+                      "ipa":  "/fəʊn/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/p/phone.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "phon（声音，希腊语）（传声音的那台机器） → \"画面里贴在耳边的那只手机\" → 电话",
+                      "scene":  "phone = 女人在厨房里一手叉腰，一手把手机贴在耳边说话，台面上摆着碗碟和水果。",
+                      "q":  [
+                                {
+                                    "q":  "She is talking on the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "hone",
+                                    "h":  "电话"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me when you arrive.",
+                                    "a":  "hone",
+                                    "h":  "打电话"
+                                },
+                                {
+                                    "q":  "Can I have your \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e number?",
+                                    "a":  "hone",
+                                    "h":  "电话"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed the hospital at once.",
+                                    "a":  "hone",
+                                    "h":  "打电话"
+                                },
+                                {
+                                    "q":  "I missed your \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e call.",
+                                    "a":  "hone",
+                                    "h":  "电话"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "photo",
+                      "gloss":  "照片",
+                      "ipa":  "/ˈfəʊtəʊ/",
+                      "pos":  "n.",
+                      "file":  "cards/p/photo.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "phos（光）+ graph（画）（用光画下来的一幅） → \"画面里捏在手里的那张旧照片\" → 照片",
+                      "scene":  "photo = 女人坐在桌旁，手里捏着一张照片仔细看，桌边一只藤篮里探出一只狗的头。",
+                      "q":  [
+                                {
+                                    "q":  "He took a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the lake.",
+                                    "a":  "hoto",
+                                    "h":  "照片"
+                                },
+                                {
+                                    "q":  "Please send me the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es you took.",
+                                    "a":  "hoto",
+                                    "h":  "照片"
+                                },
+                                {
+                                    "q":  "Who is the girl in this \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "hoto",
+                                    "h":  "照片"
+                                },
+                                {
+                                    "q":  "She keeps old \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in a box.",
+                                    "a":  "hoto",
+                                    "h":  "照片"
+                                },
+                                {
+                                    "q":  "He filled a whole \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e album.",
+                                    "a":  "hoto",
+                                    "h":  "相册"
                                 }
                             ]
                   },
@@ -19539,6 +22186,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "police",
+                      "gloss":  "警察 · 警方",
+                      "ipa":  "/pəˈliːs/",
+                      "pos":  "n.",
+                      "file":  "cards/p/police.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "polis（城邦，希腊语）（管城邦秩序的人） → \"画面里街头蹲下问话的那位\" → 警察",
+                      "scene":  "police = 城市街头一名警察蹲在坐地的女子身边问话，身后的黄色警用摩托停在路边。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e arrived within five minutes.",
+                                    "a":  "olice",
+                                    "h":  "警察"
+                                },
+                                {
+                                    "q":  "You should call the \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at once.",
+                                    "a":  "olice",
+                                    "h":  "警察"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e officer helped the old man.",
+                                    "a":  "olice",
+                                    "h":  "警官"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e are looking into the case.",
+                                    "a":  "olice",
+                                    "h":  "警方"
+                                },
+                                {
+                                    "q":  "There is a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e station nearby.",
+                                    "a":  "olice",
+                                    "h":  "警察"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "policeman",
                       "gloss":  "警察",
                       "ipa":  "/pəˈliːsmən/",
@@ -19847,6 +22533,45 @@ window.WORDS_DATA = {
                                     "q":  "This job is a good \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for you.",
                                     "a":  "pportunity",
                                     "h":  "辨析：机会"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "possible",
+                      "gloss":  "可能的 · 可实现的",
+                      "ipa":  "/ˈpɒsəbl/",
+                      "pos":  "adj.",
+                      "file":  "cards/p/possible.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "poss-（能够）+ -ible（可…的）（有能力做得成的） → \"画面里踩着凳子去够高处的书\" → 可能的",
+                      "scene":  "possible = 男孩踩在小木凳上，伸长手臂去够书柜最上层的一本书，绿植在旁边伸着叶子。",
+                      "q":  [
+                                {
+                                    "q":  "It is \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to finish the work today.",
+                                    "a":  "ossible",
+                                    "h":  "可能的"
+                                },
+                                {
+                                    "q":  "Please reply as soon as \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ossible",
+                                    "h":  "尽快"
+                                },
+                                {
+                                    "q":  "Is it \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to change the date?",
+                                    "a":  "ossible",
+                                    "h":  "可能"
+                                },
+                                {
+                                    "q":  "New tools make it \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to save time.",
+                                    "a":  "ossible",
+                                    "h":  "可能"
+                                },
+                                {
+                                    "q":  "We should try every \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e way.",
+                                    "a":  "ossible",
+                                    "h":  "可能的"
                                 }
                             ]
                   },
@@ -20978,6 +23703,84 @@ window.WORDS_DATA = {
                                     "q":  "It is a wild \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "are",
                                     "h":  "野兔"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "radio",
+                      "gloss":  "收音机 · 广播",
+                      "ipa":  "/ˈreɪdiəʊ/",
+                      "pos":  "n.",
+                      "file":  "cards/r/radio.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "radi-（光线）+ -o（靠电波射出去的声音） → \"画面里厨房台面上的那台老收音机\" → 收音机",
+                      "scene":  "radio = 厨房台面上摆着一台老式收音机，女人一边倒水一边听着，旁边有碗碟和绿植。",
+                      "q":  [
+                                {
+                                    "q":  "I listen to the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e while cooking.",
+                                    "a":  "adio",
+                                    "h":  "收音机"
+                                },
+                                {
+                                    "q":  "The news was broadcast on the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "adio",
+                                    "h":  "广播"
+                                },
+                                {
+                                    "q":  "Please turn down the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a little.",
+                                    "a":  "adio",
+                                    "h":  "收音机"
+                                },
+                                {
+                                    "q":  "She turned on the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at seven.",
+                                    "a":  "adio",
+                                    "h":  "收音机"
+                                },
+                                {
+                                    "q":  "This is my favourite \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e station.",
+                                    "a":  "adio",
+                                    "h":  "广播"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "rain",
+                      "gloss":  "雨 · 下雨",
+                      "ipa":  "/reɪn/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/r/rain.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "regn（雨，古英语）（云里落下来的水） → \"画面里踩过积水的那把橙红伞\" → 雨",
+                      "scene":  "rain = 雨中小女孩撑着一把橙红色的伞走过积水的路，水面映出她的影子，向日葵在旁滴着水。",
+                      "q":  [
+                                {
+                                    "q":  "It began to \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the afternoon.",
+                                    "a":  "ain",
+                                    "h":  "下雨"
+                                },
+                                {
+                                    "q":  "We stayed at home on that \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ey day.",
+                                    "a":  "ain",
+                                    "h":  "雨天"
+                                },
+                                {
+                                    "q":  "Take an umbrella, it is going to \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ain",
+                                    "h":  "下雨"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e stopped before noon.",
+                                    "a":  "ain",
+                                    "h":  "雨"
+                                },
+                                {
+                                    "q":  "She put on her \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ecoat.",
+                                    "a":  "ain",
+                                    "h":  "雨"
                                 }
                             ]
                   },
@@ -22620,6 +25423,84 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "run",
+                      "gloss":  "跑 · 经营",
+                      "ipa":  "/rʌn/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/r/run.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "rinnan（流动，古英语）（比走更快的移动） → \"画面里沿湖跑过来的那道身影\" → 跑",
+                      "scene":  "run = 女人穿着运动装沿湖边小路跑过来，马尾在身后摆，远处是蓝绿的山和水。",
+                      "q":  [
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es five kilometres every morning.",
+                                    "a":  "un",
+                                    "h":  "跑"
+                                },
+                                {
+                                    "q":  "We have \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e out of paper.",
+                                    "a":  "un",
+                                    "h":  "用完"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e into an old friend yesterday.",
+                                    "a":  "an",
+                                    "h":  "偶然遇到"
+                                },
+                                {
+                                    "q":  "In the long \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, honesty pays.",
+                                    "a":  "un",
+                                    "h":  "长远"
+                                },
+                                {
+                                    "q":  "He is a fast \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "unner",
+                                    "h":  "跑步者"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "salad",
+                      "gloss":  "沙拉 · 凉拌菜",
+                      "ipa":  "/ˈsæləd/",
+                      "pos":  "n.",
+                      "file":  "cards/s/salad.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "sal（盐）+ -ad（用盐拌过的一盘生菜） → \"画面里那只盛满蔬菜的大碗\" → 沙拉",
+                      "scene":  "salad = 一只透明大碗里堆满生菜叶、番茄块和黄瓜片，木勺斜插在中间，白桌面被绿意照亮。",
+                      "q":  [
+                                {
+                                    "q":  "She made a fresh \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for lunch.",
+                                    "a":  "alad",
+                                    "h":  "沙拉"
+                                },
+                                {
+                                    "q":  "I would like a green \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please.",
+                                    "a":  "alad",
+                                    "h":  "沙拉"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e needs a little salt.",
+                                    "a":  "alad",
+                                    "h":  "沙拉"
+                                },
+                                {
+                                    "q":  "He eats a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every day to keep fit.",
+                                    "a":  "alad",
+                                    "h":  "沙拉"
+                                },
+                                {
+                                    "q":  "We need some \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e dressing.",
+                                    "a":  "alad",
+                                    "h":  "沙拉"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "salt",
                       "gloss":  "盐",
                       "ipa":  "/sɔːlt/",
@@ -22733,6 +25614,45 @@ window.WORDS_DATA = {
                                     "q":  "It is an artificial \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "atellite",
                                     "h":  "卫星"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "say",
+                      "gloss":  "说 · 讲",
+                      "ipa":  "/seɪ/",
+                      "pos":  "v.",
+                      "file":  "cards/s/say.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "secgan（说，古英语）（把心里的意思用嘴讲出来） → \"画面里坡上并肩说话的两个人\" → 说",
+                      "scene":  "say = 一对男女并肩坐在山坡的石墙上说话，男人穿蓝衣，女人穿红裙，面前是开阔的湖。",
+                      "q":  [
+                                {
+                                    "q":  "What did he \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to you?",
+                                    "a":  "ay",
+                                    "h":  "说"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es that she will come tomorrow.",
+                                    "a":  "ay",
+                                    "h":  "说"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eS\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e hello to your parents for me.",
+                                    "a":  "ay",
+                                    "h":  "问好"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed nothing and walked away.",
+                                    "a":  "ay",
+                                    "h":  "说"
+                                },
+                                {
+                                    "q":  "That is to \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, he failed.",
+                                    "a":  "ay",
+                                    "h":  "也就是说"
                                 }
                             ]
                   },
@@ -23010,6 +25930,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "sell",
+                      "gloss":  "卖 · 出售",
+                      "ipa":  "/sel/",
+                      "pos":  "v.",
+                      "file":  "cards/s/sell.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "sellan（交付，古英语）（把东西交出去换回钱） → \"画面里集市摊前递出面包的手\" → 卖",
+                      "scene":  "sell = 集市摊位上，女摊贩把一袋面包递给顾客，摊上堆着刚出炉的面包，遮阳棚下满是阳光。",
+                      "q":  [
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e fresh bread every morning.",
+                                    "a":  "ell",
+                                    "h":  "卖"
+                                },
+                                {
+                                    "q":  "The shop \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es books and pens.",
+                                    "a":  "ell",
+                                    "h":  "卖"
+                                },
+                                {
+                                    "q":  "The tickets were \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eld out in an hour.",
+                                    "a":  "ell",
+                                    "h":  "卖光"
+                                },
+                                {
+                                    "q":  "This house is for \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ale",
+                                    "h":  "待售"
+                                },
+                                {
+                                    "q":  "He works as a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003esman.",
+                                    "a":  "ale",
+                                    "h":  "销售"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "send",
                       "gloss":  "送 · 寄 · 发送",
                       "ipa":  "/send/",
@@ -23279,6 +26238,45 @@ window.WORDS_DATA = {
                                     "q":  "This \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is soft.",
                                     "a":  "ool",
                                     "h":  "羊毛"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "shirt",
+                      "gloss":  "衬衫",
+                      "ipa":  "/ʃɜːt/",
+                      "pos":  "n.",
+                      "file":  "cards/s/shirt.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "skyrta（短衣，古诺斯语）（罩在上身的那件） → \"画面里正被穿上的那件浅蓝\" → 衬衫",
+                      "scene":  "shirt = 男人站在敞开的衣柜前，正把一件浅蓝色衬衫往身上穿，手指扣着领口，室内光线安静。",
+                      "q":  [
+                                {
+                                    "q":  "He wore a white \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the meeting.",
+                                    "a":  "hirt",
+                                    "h":  "衬衫"
+                                },
+                                {
+                                    "q":  "This \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is too small for me.",
+                                    "a":  "hirt",
+                                    "h":  "衬衫"
+                                },
+                                {
+                                    "q":  "Your \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e needs ironing.",
+                                    "a":  "hirt",
+                                    "h":  "衬衫"
+                                },
+                                {
+                                    "q":  "She bought two \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es for her father.",
+                                    "a":  "hirt",
+                                    "h":  "衬衫"
+                                },
+                                {
+                                    "q":  "He rolled up his \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e sleeves.",
+                                    "a":  "hirt",
+                                    "h":  "衬衫"
                                 }
                             ]
                   },
@@ -23668,6 +26666,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "sing",
+                      "gloss":  "唱歌 · 鸣叫",
+                      "ipa":  "/sɪŋ/",
+                      "pos":  "v.",
+                      "file":  "cards/s/sing.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "singan（唱，古英语）（用嗓子把调子拖出来） → \"画面里钢琴旁张嘴的那个女孩\" → 唱歌",
+                      "scene":  "sing = 女孩站在钢琴旁张着嘴唱，男孩坐在琴前弹着，暖黄的灯光罩住整间屋子。",
+                      "q":  [
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es very beautifully.",
+                                    "a":  "ing",
+                                    "h":  "唱"
+                                },
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e together at the party.",
+                                    "a":  "ang",
+                                    "h":  "唱"
+                                },
+                                {
+                                    "q":  "Can you \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e us a song?",
+                                    "a":  "ing",
+                                    "h":  "唱"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in the school choir.",
+                                    "a":  "ing",
+                                    "h":  "唱"
+                                },
+                                {
+                                    "q":  "She is a famous \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer.",
+                                    "a":  "ing",
+                                    "h":  "歌手"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "singer",
                       "gloss":  "歌手",
                       "ipa":  "/ˈsɪŋə(r)/",
@@ -23820,6 +26857,45 @@ window.WORDS_DATA = {
                                     "q":  "The old \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the battle is now a park.",
                                     "a":  "ite",
                                     "h":  "名词：地点（同源）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "ski",
+                      "gloss":  "滑雪 · 滑雪板",
+                      "ipa":  "/skiː/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/s/ski.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "skith（滑雪板，古诺斯语）（踩着长板在雪上滑） → \"画面里雪坡上冲下来的那个人\" → 滑雪",
+                      "scene":  "ski = 一个穿橙红色外套的滑雪者正从雪坡上冲下来，身后扬起雪粉，远处是雪峰和成排松林。",
+                      "q":  [
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the mountains every winter.",
+                                    "a":  "ki",
+                                    "h":  "滑雪"
+                                },
+                                {
+                                    "q":  "I want to learn how to \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ki",
+                                    "h":  "滑雪"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e resort opens in December.",
+                                    "a":  "ki",
+                                    "h":  "滑雪"
+                                },
+                                {
+                                    "q":  "She bought a new pair of \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "ki",
+                                    "h":  "滑雪板"
+                                },
+                                {
+                                    "q":  "He is a very good \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer.",
+                                    "a":  "ki",
+                                    "h":  "滑雪"
                                 }
                             ]
                   },
@@ -24210,6 +27286,84 @@ window.WORDS_DATA = {
                                     "q":  "Sit on the \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ouch",
                                     "h":  "沙发"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "son",
+                      "gloss":  "儿子",
+                      "ipa":  "/sʌn/",
+                      "pos":  "n.",
+                      "file":  "cards/s/son.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "sunu（儿子，古英语）（家里那一辈的男孩） → \"画面里湖边走着的那一家三口\" → 儿子",
+                      "scene":  "son = 一家三口沿着湖边小路走，孩子在中间牵着父母的手，母亲穿红裙，远处是山和水。",
+                      "q":  [
+                                {
+                                    "q":  "Their \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is at primary school.",
+                                    "a":  "on",
+                                    "h":  "儿子"
+                                },
+                                {
+                                    "q":  "He walked by the lake with his \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "on",
+                                    "h":  "儿子"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e wants to be a doctor.",
+                                    "a":  "on",
+                                    "h":  "儿子"
+                                },
+                                {
+                                    "q":  "The old man has two \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "on",
+                                    "h":  "儿子"
+                                },
+                                {
+                                    "q":  "My \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eter is a nurse.",
+                                    "a":  "augh",
+                                    "h":  "女儿"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "sorry",
+                      "gloss":  "抱歉的 · 遗憾的",
+                      "ipa":  "/ˈsɒri/",
+                      "pos":  "adj.",
+                      "file":  "cards/s/sorry.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "sar（悲伤，古英语）（心里为做过的事难过） → \"画面里桌前低头道歉的那个孩子\" → 抱歉的",
+                      "scene":  "sorry = 两个孩子坐在木桌旁，女孩垂着头，手指绞在一起，向对面的男孩道歉，桌上一盆绿植。",
+                      "q":  [
+                                {
+                                    "q":  "I am \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for being late again.",
+                                    "a":  "orry",
+                                    "h":  "抱歉"
+                                },
+                                {
+                                    "q":  "She said \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to her teacher.",
+                                    "a":  "orry",
+                                    "h":  "道歉"
+                                },
+                                {
+                                    "q":  "I am \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to hear that.",
+                                    "a":  "orry",
+                                    "h":  "难过"
+                                },
+                                {
+                                    "q":  "He felt \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for what he had done.",
+                                    "a":  "orry",
+                                    "h":  "抱歉"
+                                },
+                                {
+                                    "q":  "He made a sincere \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003elogy.",
+                                    "a":  "po",
+                                    "h":  "歉意"
                                 }
                             ]
                   },
@@ -25033,6 +28187,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "story",
+                      "gloss":  "故事 · 报道",
+                      "ipa":  "/ˈstɔːri/",
+                      "pos":  "n.",
+                      "file":  "cards/s/story.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "stor-（知晓）+ -y（让人知晓的一段叙述） → \"画面里奶奶给两个孩子讲绘本\" → 故事",
+                      "scene":  "story = 老奶奶坐在木椅上翻开绘本，两个孩子靠在她膝前听得入神，旁边一条小狗趴着。",
+                      "q":  [
+                                {
+                                    "q":  "Grandma told us a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before bed.",
+                                    "a":  "tory",
+                                    "h":  "故事"
+                                },
+                                {
+                                    "q":  "This is a true \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about my father.",
+                                    "a":  "tory",
+                                    "h":  "故事"
+                                },
+                                {
+                                    "q":  "The film tells the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of a young doctor.",
+                                    "a":  "tory",
+                                    "h":  "故事"
+                                },
+                                {
+                                    "q":  "She reads a \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to her son every night.",
+                                    "a":  "tory",
+                                    "h":  "故事"
+                                },
+                                {
+                                    "q":  "He is a good \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eteller.",
+                                    "a":  "tory",
+                                    "h":  "讲故事"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "strategy",
                       "gloss":  "策略、战略（为达成大目标做的整体安排） | 策划、谋略",
                       "ipa":  "/ˈstrætədʒi/",
@@ -25107,6 +28300,45 @@ window.WORDS_DATA = {
                                     "q":  "He eats a \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "lueberry",
                                     "h":  "蓝莓"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "street",
+                      "gloss":  "街道",
+                      "ipa":  "/striːt/",
+                      "pos":  "n.",
+                      "file":  "cards/s/street.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "strata（铺开的，拉丁语）（铺上石头的路面） → \"画面里行人店铺林立的这条街\" → 街道",
+                      "scene":  "street = 白天的街道上有人推着婴儿车走过，两旁的店铺开着门，行道树投下影子，远处有行人。",
+                      "q":  [
+                                {
+                                    "q":  "They live on a quiet \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "treet",
+                                    "h":  "街道"
+                                },
+                                {
+                                    "q":  "Look both ways before crossing the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "treet",
+                                    "h":  "街道"
+                                },
+                                {
+                                    "q":  "The shop is at the end of this \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "treet",
+                                    "h":  "街道"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es were full of people.",
+                                    "a":  "treet",
+                                    "h":  "街道"
+                                },
+                                {
+                                    "q":  "We met at the \u003cspan class=\"first-letter\"\u003es\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e corner.",
+                                    "a":  "treet",
+                                    "h":  "街角"
                                 }
                             ]
                   },
@@ -26047,6 +29279,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "talk",
+                      "gloss":  "谈话 · 聊天",
+                      "ipa":  "/tɔːk/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/t/talk.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "talu（讲述，古英语）（坐下来把话讲开） → \"画面里隔着白栅栏交谈的两个人\" → 谈话",
+                      "scene":  "talk = 一男一女隔着白色木栅栏的花园说话，女人穿绿白裙，脚下有只猫走过。",
+                      "q":  [
+                                {
+                                    "q":  "I need to \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to you about something.",
+                                    "a":  "alk",
+                                    "h":  "谈"
+                                },
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed about the plan for hours.",
+                                    "a":  "alk",
+                                    "h":  "讨论"
+                                },
+                                {
+                                    "q":  "He gave a \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on climate change.",
+                                    "a":  "alk",
+                                    "h":  "报告"
+                                },
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed with the neighbours over the fence.",
+                                    "a":  "alk",
+                                    "h":  "聊天"
+                                },
+                                {
+                                    "q":  "She is a very \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eative girl.",
+                                    "a":  "alk",
+                                    "h":  "健谈"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "tall",
                       "gloss":  "高的 · 高大的",
                       "ipa":  "/tɔːl/",
@@ -26277,6 +29548,45 @@ window.WORDS_DATA = {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e trained the team.",
                                     "a":  "oach",
                                     "h":  "教练"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "team",
+                      "gloss":  "队 · 团队",
+                      "ipa":  "/tiːm/",
+                      "pos":  "n.",
+                      "file":  "cards/t/team.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "team（一队拉车的牲口，古英语）（同拉一辆车的一群） → \"画面里三个球员搭肩围成一圈\" → 队",
+                      "scene":  "team = 体育馆里三个穿蓝色球衣的篮球运动员弯身搭肩围成一圈，头顶灯光照着他们。",
+                      "q":  [
+                                {
+                                    "q":  "Our \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e won the match yesterday.",
+                                    "a":  "eam",
+                                    "h":  "队"
+                                },
+                                {
+                                    "q":  "Good \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ework is the key to success.",
+                                    "a":  "eam",
+                                    "h":  "协作"
+                                },
+                                {
+                                    "q":  "He is the best player on the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "eam",
+                                    "h":  "队"
+                                },
+                                {
+                                    "q":  "The two schools \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed up for the project.",
+                                    "a":  "eam",
+                                    "h":  "合作"
+                                },
+                                {
+                                    "q":  "She is my \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003emate.",
+                                    "a":  "eam",
+                                    "h":  "队友"
                                 }
                             ]
                   },
@@ -26905,6 +30215,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "toilet",
+                      "gloss":  "马桶 · 卫生间",
+                      "ipa":  "/ˈtɔɪlət/",
+                      "pos":  "n.",
+                      "file":  "cards/t/toilet.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "toile（布）+ -et（小）（一小块布，后指梳洗之处） → \"画面里那间铺着绿瓷砖的屋子\" → 马桶",
+                      "scene":  "toilet = 卫生间里一只白色的马桶立在绿瓷砖墙前，旁边摆着盆栽和卷纸，光线干净。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is at the end of the hall.",
+                                    "a":  "oilet",
+                                    "h":  "卫生间"
+                                },
+                                {
+                                    "q":  "We need more \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e paper in here.",
+                                    "a":  "oilet",
+                                    "h":  "卫生纸"
+                                },
+                                {
+                                    "q":  "Excuse me, where is the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "oilet",
+                                    "h":  "卫生间"
+                                },
+                                {
+                                    "q":  "Please flush the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after use.",
+                                    "a":  "oilet",
+                                    "h":  "马桶"
+                                },
+                                {
+                                    "q":  "There is a public \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e nearby.",
+                                    "a":  "oilet",
+                                    "h":  "厕所"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "tomato",
                       "gloss":  "西红柿 · 番茄",
                       "ipa":  "/təˈmɑːtəʊ/",
@@ -27217,6 +30566,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "travel",
+                      "gloss":  "旅行 · 行进",
+                      "ipa":  "/ˈtrævl/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/t/travel.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "travail（劳苦，古法语）（带着行李走远路） → \"画面里站台上提箱等车的那位\" → 旅行",
+                      "scene":  "travel = 女人提着黄色行李箱站在火车站台上，一列蓝白火车停在一旁，背后是连绵的山。",
+                      "q":  [
+                                {
+                                    "q":  "They love to \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e around the world.",
+                                    "a":  "ravel",
+                                    "h":  "旅行"
+                                },
+                                {
+                                    "q":  "I \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to school by bus every day.",
+                                    "a":  "ravel",
+                                    "h":  "去"
+                                },
+                                {
+                                    "q":  "How long did you \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "ravel",
+                                    "h":  "旅行"
+                                },
+                                {
+                                    "q":  "Light \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es faster than sound.",
+                                    "a":  "ravel",
+                                    "h":  "传播"
+                                },
+                                {
+                                    "q":  "She works in a \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e agency.",
+                                    "a":  "ravel",
+                                    "h":  "旅行社"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "treatment",
                       "gloss":  "治疗 · 疗法 | 对待、待遇 | 处理（废水、材料）",
                       "ipa":  "/ˈtriːtmənt/",
@@ -27291,6 +30679,45 @@ window.WORDS_DATA = {
                                     "q":  "There are many \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the park.",
                                     "a":  "rees",
                                     "h":  "树"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "trip",
+                      "gloss":  "旅行 · 绊倒",
+                      "ipa":  "/trɪp/",
+                      "pos":  "n. · v.",
+                      "file":  "cards/t/trip.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "trippen（轻快走，中古英语）（出门走一趟再回来） → \"画面里海边搭起的那顶伞\" → 旅行",
+                      "scene":  "trip = 一家人在海边度周末，孩子在水边跑，远处遮阳伞下有大人歇着，行李箱搁在沙滩边。",
+                      "q":  [
+                                {
+                                    "q":  "We took a \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the seaside.",
+                                    "a":  "rip",
+                                    "h":  "旅行"
+                                },
+                                {
+                                    "q":  "He is on a business \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e this week.",
+                                    "a":  "rip",
+                                    "h":  "出差"
+                                },
+                                {
+                                    "q":  "How was your \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "rip",
+                                    "h":  "旅行"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eped over a stone and fell.",
+                                    "a":  "rip",
+                                    "h":  "绊倒"
+                                },
+                                {
+                                    "q":  "We went on a school \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last week.",
+                                    "a":  "rip",
+                                    "h":  "郊游"
                                 }
                             ]
                   },
@@ -27802,6 +31229,46 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "university",
+                      "gloss":  "大学",
+                      "ipa":  "/ˌjuːnɪˈvɜːsəti/",
+                      "pos":  "n.",
+                      "file":  "cards/u/university.html",
+                      "roots":  [
+                                    "vers",
+                                    "un"
+                                ],
+                      "morph":  "uni-（一）+ vers（转）+ -ity（把学问转成一体的地方） → \"画面里走过拱门的那群学生\" → 大学",
+                      "scene":  "university = 一群学生背着书包走在砖石教学楼的拱门下，阳光斜照在台阶上，两旁的树影铺开。",
+                      "q":  [
+                                {
+                                    "q":  "She studies at a famous \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "niversity",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "He entered \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at eighteen.",
+                                    "a":  "niversity",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "Which \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e did you go to?",
+                                    "a":  "niversity",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has a large library.",
+                                    "a":  "niversity",
+                                    "h":  "大学"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e degree takes four years.",
+                                    "a":  "niversity",
+                                    "h":  "大学"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "upstairs",
                       "gloss":  "在楼上 · 往楼上",
                       "ipa":  "/ˌʌpˈsteəz/",
@@ -27997,6 +31464,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "vegetable",
+                      "gloss":  "蔬菜",
+                      "ipa":  "/ˈvedʒtəbl/",
+                      "pos":  "n.",
+                      "file":  "cards/v/vegetable.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "veget-（生长有力）+ -able（能长得旺盛的作物） → \"画面里水槽边那一篮青菜\" → 蔬菜",
+                      "scene":  "vegetable = 女人站在厨房水槽前清洗蔬菜，篮子里装着胡萝卜和青菜，台面上还摆着更多菜叶。",
+                      "q":  [
+                                {
+                                    "q":  "Children should eat more \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
+                                    "a":  "egetable",
+                                    "h":  "蔬菜"
+                                },
+                                {
+                                    "q":  "We grow \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es in our garden.",
+                                    "a":  "egetable",
+                                    "h":  "蔬菜"
+                                },
+                                {
+                                    "q":  "Would you like some \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e soup?",
+                                    "a":  "egetable",
+                                    "h":  "蔬菜"
+                                },
+                                {
+                                    "q":  "These \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es are fresh from the farm.",
+                                    "a":  "egetable",
+                                    "h":  "蔬菜"
+                                },
+                                {
+                                    "q":  "He is a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003erian.",
+                                    "a":  "egeta",
+                                    "h":  "素食者"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "versatile",
                       "gloss":  "多才多艺的 · 多用途的 · 适应性强的",
                       "ipa":  "/ˈvɜːsətaɪl/",
@@ -28071,6 +31577,45 @@ window.WORDS_DATA = {
                                     "q":  "They sell the latest \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of that phone.",
                                     "a":  "odel",
                                     "h":  "辨析：型号"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "video",
+                      "gloss":  "视频 · 录像",
+                      "ipa":  "/ˈvɪdiəʊ/",
+                      "pos":  "n.",
+                      "file":  "cards/v/video.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "vid（看）+ -eo（能看见活动画面的那段记录） → \"画面里平板上正放着的那段\" → 视频",
+                      "scene":  "video = 男孩躺在床上，双手举着平板看视频，屏幕的光映在脸上，一只狗趴在旁边也盯着屏幕。",
+                      "q":  [
+                                {
+                                    "q":  "He watched a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about space.",
+                                    "a":  "ideo",
+                                    "h":  "视频"
+                                },
+                                {
+                                    "q":  "We had a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e call last night.",
+                                    "a":  "ideo",
+                                    "h":  "视频"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has been watched a million times.",
+                                    "a":  "ideo",
+                                    "h":  "视频"
+                                },
+                                {
+                                    "q":  "She made a short \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the trip.",
+                                    "a":  "ideo",
+                                    "h":  "短视频"
+                                },
+                                {
+                                    "q":  "He plays \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e games after school.",
+                                    "a":  "ideo",
+                                    "h":  "电子"
                                 }
                             ]
                   },
@@ -28231,6 +31776,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "wait",
+                      "gloss":  "等待",
+                      "ipa":  "/weɪt/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/w/wait.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "waht-（看守，古日耳曼语）（守在原处不动） → \"画面里长椅上那个等车的人\" → 等待",
+                      "scene":  "wait = 女人坐在公交站的长椅上，膝上放着包，目光投向公路尽头，蓝天和远山在背后。",
+                      "q":  [
+                                {
+                                    "q":  "I will \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for you at the gate.",
+                                    "a":  "ait",
+                                    "h":  "等"
+                                },
+                                {
+                                    "q":  "We had to \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e an hour for the bus.",
+                                    "a":  "ait",
+                                    "h":  "等"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e a moment.",
+                                    "a":  "ait",
+                                    "h":  "稍等"
+                                },
+                                {
+                                    "q":  "She could not \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to open the box.",
+                                    "a":  "ait",
+                                    "h":  "迫不及待"
+                                },
+                                {
+                                    "q":  "They \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed in line for tickets.",
+                                    "a":  "ait",
+                                    "h":  "排队等"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "waiter",
                       "gloss":  "服务员 · 侍者",
                       "ipa":  "/ˈweɪtə/",
@@ -28348,6 +31932,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "walk",
+                      "gloss":  "走 · 步行",
+                      "ipa":  "/wɔːk/",
+                      "pos":  "v. · n.",
+                      "file":  "cards/w/walk.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "wealcan（滚动，古英语）（双脚一步步往前挪） → \"画面里湖边并肩走着的两个人\" → 走",
+                      "scene":  "walk = 一对男女沿着湖边小路并肩散步，男人穿黄裤，女人穿白裙，湖面反着天光。",
+                      "q":  [
+                                {
+                                    "q":  "We \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to school every day.",
+                                    "a":  "alk",
+                                    "h":  "走"
+                                },
+                                {
+                                    "q":  "Let us take a \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after dinner.",
+                                    "a":  "alk",
+                                    "h":  "散步"
+                                },
+                                {
+                                    "q":  "It is only a ten-minute \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "alk",
+                                    "h":  "路程"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es the dog in the park.",
+                                    "a":  "alk",
+                                    "h":  "遛"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed past without a word.",
+                                    "a":  "alk",
+                                    "h":  "走过"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "walking",
                       "gloss":  "步行 · 散步",
                       "ipa":  "/ˈwɔːkɪŋ/",
@@ -28422,6 +32045,45 @@ window.WORDS_DATA = {
                                     "q":  "Cost was the biggest \u003cspan class=\"first-letter\"\u003eb\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to change.",
                                     "a":  "arrier",
                                     "h":  "名词：屏障（近义替换）"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "warm",
+                      "gloss":  "温暖的 · 热情的",
+                      "ipa":  "/wɔːm/",
+                      "pos":  "adj. · v.",
+                      "file":  "cards/w/warm.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "war-（热，古英语 wearm）（不烫但有热度的） → \"画面里壁炉旁窝着看书的那份暖\" → 温暖的",
+                      "scene":  "warm = 女人蜷在沙发上看书，壁炉里柴火正旺，一只猫睡在脚边，窗外飘着雪。",
+                      "q":  [
+                                {
+                                    "q":  "The room was \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and bright.",
+                                    "a":  "arm",
+                                    "h":  "温暖"
+                                },
+                                {
+                                    "q":  "They gave us a \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e welcome.",
+                                    "a":  "arm",
+                                    "h":  "热烈"
+                                },
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up the soup a little.",
+                                    "a":  "arm",
+                                    "h":  "加热"
+                                },
+                                {
+                                    "q":  "Put on a coat to keep \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "arm",
+                                    "h":  "保暖"
+                                },
+                                {
+                                    "q":  "The fire gave out a pleasant \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eth.",
+                                    "a":  "arm",
+                                    "h":  "温暖"
                                 }
                             ]
                   },
@@ -28582,6 +32244,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "way",
+                      "gloss":  "方法 · 路",
+                      "ipa":  "/weɪ/",
+                      "pos":  "n.",
+                      "file":  "cards/w/way.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "weg（道路，古英语）（从这头通到那头的那条） → \"画面里桌边低头的那对母子\" → 方法",
+                      "scene":  "way = 母亲坐在桌前俯身指导男孩，男孩握着笔在书上写，桌上摊开几本书，蓝衣的母亲神情专注。",
+                      "q":  [
+                                {
+                                    "q":  "This is the best \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to learn English.",
+                                    "a":  "ay",
+                                    "h":  "方法"
+                                },
+                                {
+                                    "q":  "On the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e home, I met an old friend.",
+                                    "a":  "ay",
+                                    "h":  "途中"
+                                },
+                                {
+                                    "q":  "Could you show me the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the station?",
+                                    "a":  "ay",
+                                    "h":  "路"
+                                },
+                                {
+                                    "q":  "By the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, how old are you?",
+                                    "a":  "ay",
+                                    "h":  "顺便"
+                                },
+                                {
+                                    "q":  "That chair is in the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ay",
+                                    "h":  "挡路"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "weapon",
                       "gloss":  "武器、兵器 | （比喻）手段、工具（用来对付某事的东西）",
                       "ipa":  "/ˈwepən/",
@@ -28617,6 +32318,45 @@ window.WORDS_DATA = {
                                     "q":  "A hammer is a simple \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
                                     "a":  "ool",
                                     "h":  "辨析：干活工具用 tool"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "weather",
+                      "gloss":  "天气",
+                      "ipa":  "/ˈweðə/",
+                      "pos":  "n.",
+                      "file":  "cards/w/weather.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "weder（天气，古英语）（天上刮风下雨的那一套） → \"画面里被风吹翻的那把伞\" → 天气",
+                      "scene":  "weather = 风雨里一个女人撑着被吹翻的伞在树下走，橙红色的伞面向上翻起，树叶被风卷着飞。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is fine today.",
+                                    "a":  "eather",
+                                    "h":  "天气"
+                                },
+                                {
+                                    "q":  "What is the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e like in your city?",
+                                    "a":  "eather",
+                                    "h":  "天气"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e will be rainy tomorrow.",
+                                    "a":  "eather",
+                                    "h":  "天气"
+                                },
+                                {
+                                    "q":  "Bad \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e delayed our flight.",
+                                    "a":  "eather",
+                                    "h":  "天气"
+                                },
+                                {
+                                    "q":  "We watched the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e forecast.",
+                                    "a":  "eather",
+                                    "h":  "天气"
                                 }
                             ]
                   },
@@ -28894,6 +32634,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "wine",
+                      "gloss":  "葡萄酒",
+                      "ipa":  "/waɪn/",
+                      "pos":  "n.",
+                      "file":  "cards/w/wine.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "vinum（葡萄汁，拉丁语）（葡萄酿成的那种酒） → \"画面里露台上斟好的那一杯\" → 葡萄酒",
+                      "scene":  "wine = 户外露台的桌上摆着一瓶红酒、一只斟了半杯的高脚杯，旁边搁着一串紫葡萄。",
+                      "q":  [
+                                {
+                                    "q":  "They drank red \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with dinner.",
+                                    "a":  "ine",
+                                    "h":  "葡萄酒"
+                                },
+                                {
+                                    "q":  "This region is famous for its \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "ine",
+                                    "h":  "葡萄酒"
+                                },
+                                {
+                                    "q":  "Would you like a glass of \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e?",
+                                    "a":  "ine",
+                                    "h":  "酒"
+                                },
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is made from fresh grapes.",
+                                    "a":  "ine",
+                                    "h":  "酒"
+                                },
+                                {
+                                    "q":  "He bought a new \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e glass.",
+                                    "a":  "ine",
+                                    "h":  "酒杯"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "winter",
                       "gloss":  "冬天 · 冬季",
                       "ipa":  "/ˈwɪntə(r)/",
@@ -28968,6 +32747,45 @@ window.WORDS_DATA = {
                                     "q":  "Keep your voice \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e limits in the library.",
                                     "a":  "ithin",
                                     "h":  "在限度内"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "woman",
+                      "gloss":  "女人 · 妇女",
+                      "ipa":  "/ˈwʊmən/",
+                      "pos":  "n.",
+                      "file":  "cards/w/woman.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "wifmann（妻子+人，古英语）（成年的女性） → \"画面里花园中提壶浇水的那位\" → 女人",
+                      "scene":  "woman = 女人戴着宽檐草帽，提着一只洒水壶在花园里浇花，花丛后是城市的屋顶和蓝天。",
+                      "q":  [
+                                {
+                                    "q":  "The \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the garden is my aunt.",
+                                    "a":  "oman",
+                                    "h":  "女人"
+                                },
+                                {
+                                    "q":  "She is a strong and kind \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "oman",
+                                    "h":  "女人"
+                                },
+                                {
+                                    "q":  "A \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e asked me for directions.",
+                                    "a":  "oman",
+                                    "h":  "女士"
+                                },
+                                {
+                                    "q":  "Two \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e were talking by the gate.",
+                                    "a":  "omen",
+                                    "h":  "女人"
+                                },
+                                {
+                                    "q":  "He is a tall \u003cspan class=\"first-letter\"\u003em\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e with grey hair.",
+                                    "a":  "an",
+                                    "h":  "男人"
                                 }
                             ]
                   },
@@ -29124,6 +32942,45 @@ window.WORDS_DATA = {
                                     "q":  "It is a \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e problem.",
                                     "a":  "orldwide",
                                     "h":  "全世界的"
+                                }
+                            ]
+                  },
+                  {
+                      "word":  "write",
+                      "gloss":  "写 · 书写",
+                      "ipa":  "/raɪt/",
+                      "pos":  "v.",
+                      "file":  "cards/w/write.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "writan（刻划，古英语）（用笔在纸上刻下痕迹） → \"画面里伏桌写字的那个女孩\" → 写",
+                      "scene":  "write = 女孩趴在书桌上，铅笔在纸上落下字迹，桌上摆着一盆植物，暖光的台灯在旁边。",
+                      "q":  [
+                                {
+                                    "q":  "Please \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e your name here.",
+                                    "a":  "rite",
+                                    "h":  "写下"
+                                },
+                                {
+                                    "q":  "I \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to my parents every month.",
+                                    "a":  "rite",
+                                    "h":  "写信"
+                                },
+                                {
+                                    "q":  "He \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es for a local newspaper.",
+                                    "a":  "rite",
+                                    "h":  "撰稿"
+                                },
+                                {
+                                    "q":  "She \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e down everything the teacher said.",
+                                    "a":  "rote",
+                                    "h":  "记下"
+                                },
+                                {
+                                    "q":  "He is a famous \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003er.",
+                                    "a":  "rite",
+                                    "h":  "作家"
                                 }
                             ]
                   },
@@ -29362,6 +33219,45 @@ window.WORDS_DATA = {
                             ]
                   },
                   {
+                      "word":  "young",
+                      "gloss":  "年轻的 · 幼小的",
+                      "ipa":  "/jʌŋ/",
+                      "pos":  "adj.",
+                      "file":  "cards/y/young.html",
+                      "roots":  [
+                                    "other"
+                                ],
+                      "morph":  "jung（年轻，古日耳曼语）（年纪还小的） → \"画面里蜷在床上蹭着大猫的那只小猫\" → 年轻的",
+                      "scene":  "young = 一只橘色虎斑猫蜷在蓝白格纹被上睡着，旁边一只小猫把脑袋蹭向它的脸颊。",
+                      "q":  [
+                                {
+                                    "q":  "She is too \u003cspan class=\"first-letter\"\u003ey\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to go alone.",
+                                    "a":  "oung",
+                                    "h":  "年轻"
+                                },
+                                {
+                                    "q":  "\u003cspan class=\"first-letter\"\u003eY\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e people love this kind of music.",
+                                    "a":  "oung",
+                                    "h":  "年轻"
+                                },
+                                {
+                                    "q":  "He is three years \u003cspan class=\"first-letter\"\u003ey\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eer than me.",
+                                    "a":  "oung",
+                                    "h":  "年轻"
+                                },
+                                {
+                                    "q":  "The cat played with her \u003cspan class=\"first-letter\"\u003ey\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
+                                    "a":  "oung",
+                                    "h":  "幼崽"
+                                },
+                                {
+                                    "q":  "He looks \u003cspan class=\"first-letter\"\u003ey\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eful for his age.",
+                                    "a":  "outh",
+                                    "h":  "有青春气息"
+                                }
+                            ]
+                  },
+                  {
                       "word":  "zeal",
                       "gloss":  "热情 · 热忱 · 狂热",
                       "ipa":  "/ziːl/",
@@ -29463,6 +33359,7 @@ window.WORDS_DATA = {
                 "aggressive":  ".card.m1[data-word=\"aggressive\"]{--mst-ink:#221F1C;--mst-accent:#A6503A;--mst-paper:#F6F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(166,80,58,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F6F2E6 0 62%,rgba(166,80,58,0.2) 62% 100%));}",
                 "agreement":  ".card.m1[data-word=\"agreement\"]{--mst-ink:#1B1E14;--mst-accent:#6B6E3E;--mst-paper:#F7F4E9;--mst-hero:repeating-linear-gradient(0deg,rgba(107,110,62,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(107,110,62,0.05) 0 1px,transparent 1px 26px),#F7F4E9);}",
                 "ahead":  ".card.m1[data-word=\"ahead\"]{--mst-ink:#0F1A2A;--mst-accent:#FF8C42;--mst-paper:#F5EFE4;--mst-hero:#F5EFE4;--mst-band:repeating-linear-gradient(90deg, #FF8C42 0 22px, transparent 22px 24px, #FFC93C 24px 46px, transparent 46px 48px, #4FC3E8 48px 70px, transparent 70px 72px, #8B5CF6 72px 94px, transparent 94px 96px);}",
+                "air":  ".card.m1[data-word=\"air\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),#F5F1E5);}",
                 "airplane":  ".card.m1[data-word=\"airplane\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "airport":  ".card.m1[data-word=\"airport\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "alter":  ".card.m1[data-word=\"alter\"]{--mst-ink:#221F25;--mst-accent:#6B5B8A;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(0deg,rgba(107,91,138,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(107,91,138,0.05) 0 1px,transparent 1px 26px),#F7F2E6);}",
@@ -29479,6 +33376,7 @@ window.WORDS_DATA = {
                 "anticipate":  ".card.m1[data-word=\"anticipate\"]{--mst-ink:#2A251C;--mst-accent:#9A7530;--mst-paper:#F4F0E7;--mst-hero:repeating-linear-gradient(180deg,rgba(154,117,48,0.07) 0 1px,transparent 1px 22px),#F4F0E7);}",
                 "apparent":  ".card.m1[data-word=\"apparent\"]{--mst-ink:#221E1B;--mst-accent:#A5643C;--mst-paper:#F7F2E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(165,100,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(165,100,60,0.06) 0%,transparent 72%),#F7F2E5);}",
                 "appear":  ".card.m1[data-word=\"appear\"]{--mst-ink:#1C1D15;--mst-accent:#6E7A42;--mst-paper:#F7F3E8;--mst-hero:repeating-linear-gradient(45deg,rgba(110,122,66,0.05) 0 2px,transparent 2px 12px),#F7F3E8);}",
+                "apple":  ".card.m1[data-word=\"apple\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "apply":  ".card.m1[data-word=\"apply\"]{--mst-ink:#1A2026;--mst-accent:#35566B;--mst-paper:#F4F2EB;--mst-hero:radial-gradient(circle,rgba(53,86,107,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F2EB 0 62%,rgba(53,86,107,0.2) 62% 100%));}",
                 "appoint":  ".card.m1[data-word=\"appoint\"]{--mst-ink:#1B2028;--mst-accent:#2F4A6B;--mst-paper:#F4F1EA;--mst-hero:repeating-linear-gradient(45deg,rgba(47,74,107,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F4F1EA 0 62%,rgba(47,74,107,0.2) 62% 100%));}",
                 "appreciate":  ".card.m1[data-word=\"appreciate\"]{--mst-ink:#1E2320;--mst-accent:#4F6E5A;--mst-paper:#F6F3E4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(79,110,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(79,110,90,0.06) 0%,transparent 72%),#F6F3E4);}",
@@ -29486,6 +33384,7 @@ window.WORDS_DATA = {
                 "approve":  ".card.m1[data-word=\"approve\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "argue":  ".card.m1[data-word=\"argue\"]{--mst-ink:#1A1614;--mst-accent:#A83E4A;--mst-paper:#F6F1E8;--mst-hero:repeating-linear-gradient(180deg,rgba(168,62,74,0.07) 0 1px,transparent 1px 22px),#F6F1E8);}",
                 "argument":  ".card.m1[data-word=\"argument\"]{--mst-ink:#201816;--mst-accent:#7A3A34;--mst-paper:#F8F2E8;--mst-hero:repeating-linear-gradient(180deg,rgba(122,58,52,0.07) 0 1px,transparent 1px 22px),#F8F2E8);}",
+                "arm":  ".card.m1[data-word=\"arm\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "arrange":  ".card.m1[data-word=\"arrange\"]{--mst-ink:#221C15;--mst-accent:#8A6A45;--mst-paper:#F7F3EA;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,69,0.05) 0 1px,transparent 1px 26px),#F7F3EA);}",
                 "arrive":  ".card.m1[data-word=\"arrive\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "art":  ".card.m1[data-word=\"art\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
@@ -29523,6 +33422,7 @@ window.WORDS_DATA = {
                 "beach":  ".card.m1[data-word=\"beach\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "beautiful":  ".card.m1[data-word=\"beautiful\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "become":  ".card.m1[data-word=\"become\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "bed":  ".card.m1[data-word=\"bed\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "bedroom":  ".card.m1[data-word=\"bedroom\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "beginning":  ".card.m1[data-word=\"beginning\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),#F5F1E5);}",
                 "behavior":  ".card.m1[data-word=\"behavior\"]{--mst-ink:#1F2328;--mst-accent:#3B5A78;--mst-paper:#FAF4E6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(59,90,120,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(59,90,120,0.06) 0%,transparent 72%),#FAF4E6);}",
@@ -29530,13 +33430,16 @@ window.WORDS_DATA = {
                 "beyond":  ".card.m1[data-word=\"beyond\"]{--mst-ink:#1D2226;--mst-accent:#3F6A82;--mst-paper:#F6F3E4;--mst-hero:repeating-linear-gradient(0deg,rgba(63,106,130,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,106,130,0.05) 0 1px,transparent 1px 26px),#F6F3E4);}",
                 "bicycle":  ".card.m1[data-word=\"bicycle\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "bike":  ".card.m1[data-word=\"bike\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
+                "birthday":  ".card.m1[data-word=\"birthday\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "black":  ".card.m1[data-word=\"black\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "blackboard":  ".card.m1[data-word=\"blackboard\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "blood":  ".card.m1[data-word=\"blood\"]{--mst-ink:#241E1A;--mst-accent:#8E3B33;--mst-paper:#FAF5E9;--mst-hero:repeating-linear-gradient(45deg,rgba(142,59,51,0.05) 0 2px,transparent 2px 12px),#FAF5E9);}",
                 "blue":  ".card.m1[data-word=\"blue\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "boat":  ".card.m1[data-word=\"boat\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "body":  ".card.m1[data-word=\"body\"]{--mst-ink:#1D1A18;--mst-accent:#7A4A3A;--mst-paper:#F7F1E6;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E6);}",
+                "book":  ".card.m1[data-word=\"book\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "bookshop":  ".card.m1[data-word=\"bookshop\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
+                "bookstore":  ".card.m1[data-word=\"bookstore\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "boring":  ".card.m1[data-word=\"boring\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "born":  ".card.m1[data-word=\"born\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
                 "bottle":  ".card.m1[data-word=\"bottle\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -29544,12 +33447,16 @@ window.WORDS_DATA = {
                 "break":  ".card.m1[data-word=\"break\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "breakfast":  ".card.m1[data-word=\"breakfast\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "bring":  ".card.m1[data-word=\"bring\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "brother":  ".card.m1[data-word=\"brother\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "brown":  ".card.m1[data-word=\"brown\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "buckle":  ".card.m1[data-word=\"buckle\"]{--mst-ink:#0E0A08;--mst-accent:#1A120E;--mst-paper:#F2EDE3;--mst-hero:#F2EDE3;--mst-band:repeating-linear-gradient(90deg, #8B5A2B 0 22px, transparent 22px 24px, #D4A62A 24px 46px, transparent 46px 48px, #A8442A 48px 70px, transparent 70px 72px, #8A9199 72px 94px, transparent 94px 96px);}",
                 "build":  ".card.m1[data-word=\"build\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "building":  ".card.m1[data-word=\"building\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "burn":  ".card.m1[data-word=\"burn\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "bus":  ".card.m1[data-word=\"bus\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "business":  ".card.m1[data-word=\"business\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
+                "busy":  ".card.m1[data-word=\"busy\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F7F0E2);}",
+                "butter":  ".card.m1[data-word=\"butter\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "buy":  ".card.m1[data-word=\"buy\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "cafe":  ".card.m1[data-word=\"cafe\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "cake":  ".card.m1[data-word=\"cake\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
@@ -29561,6 +33468,7 @@ window.WORDS_DATA = {
                 "car":  ".card.m1[data-word=\"car\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "card":  ".card.m1[data-word=\"card\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "career":  ".card.m1[data-word=\"career\"]{--mst-ink:#191A17;--mst-accent:#33463A;--mst-paper:#F5EFE1;--mst-hero:#F5EFE1;}",
+                "carrot":  ".card.m1[data-word=\"carrot\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "case":  ".card.m1[data-word=\"case\"]{--mst-ink:#22261F;--mst-accent:#4C6B4A;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(76,107,74,0.07) 0 1px,transparent 1px 22px),#F7F2E6);}",
                 "cat":  ".card.m1[data-word=\"cat\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "catch":  ".card.m1[data-word=\"catch\"]{--mst-ink:#1A1B17;--mst-accent:#B0623C;--mst-paper:#FBF5E9;--mst-hero:radial-gradient(circle,rgba(176,98,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5E9);}",
@@ -29572,13 +33480,17 @@ window.WORDS_DATA = {
                 "change":  ".card.m1[data-word=\"change\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "character":  ".card.m1[data-word=\"character\"]{--mst-ink:#221C15;--mst-accent:#A8562F;--mst-paper:#FBF5E8;--mst-hero:radial-gradient(circle,rgba(168,86,47,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#FBF5E8);}",
                 "charge":  ".card.m1[data-word=\"charge\"]{--mst-ink:#211B14;--mst-accent:#A55F34;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(45deg,rgba(165,95,52,0.05) 0 2px,transparent 2px 12px),#F8F3E6);}",
+                "cheap":  ".card.m1[data-word=\"cheap\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
                 "cheese":  ".card.m1[data-word=\"cheese\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "chicken":  ".card.m1[data-word=\"chicken\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "child":  ".card.m1[data-word=\"child\"]{--mst-ink:#1E1A17;--mst-accent:#A8793C;--mst-paper:#F7F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E4);}",
                 "children":  ".card.m1[data-word=\"children\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "chips":  ".card.m1[data-word=\"chips\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "chocolate":  ".card.m1[data-word=\"chocolate\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "choice":  ".card.m1[data-word=\"choice\"]{--mst-ink:#1C1915;--mst-accent:#9C6B3E;--mst-paper:#FBF4E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(156,107,62,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(156,107,62,0.06) 0%,transparent 72%),#FBF4E6);}",
                 "christmas":  ".card.m1[data-word=\"christmas\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "cinema":  ".card.m1[data-word=\"cinema\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
+                "circle":  ".card.m1[data-word=\"circle\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "citizen":  ".card.m1[data-word=\"citizen\"]{--mst-ink:#1A1E25;--mst-accent:#3A5578;--mst-paper:#F7F2E8;--mst-hero:repeating-linear-gradient(180deg,rgba(58,85,120,0.07) 0 1px,transparent 1px 22px),#F7F2E8);}",
                 "city":  ".card.m1[data-word=\"city\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),#F5F1E5);}",
                 "civil":  ".card.m1[data-word=\"civil\"]{--mst-ink:#1A1E24;--mst-accent:#3E5A78;--mst-paper:#F5F5EE;--mst-hero:radial-gradient(circle,rgba(62,90,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F5EE);}",
@@ -29587,14 +33499,18 @@ window.WORDS_DATA = {
                 "classroom":  ".card.m1[data-word=\"classroom\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "clean":  ".card.m1[data-word=\"clean\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "clock":  ".card.m1[data-word=\"clock\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "close":  ".card.m1[data-word=\"close\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F7F0E2);}",
                 "clothes":  ".card.m1[data-word=\"clothes\"]{--mst-ink:#1F1A1C;--mst-accent:#4E6A62;--mst-paper:#F7F0E3;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F7F0E3);}",
+                "cloud":  ".card.m1[data-word=\"cloud\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "cloudy":  ".card.m1[data-word=\"cloudy\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "club":  ".card.m1[data-word=\"club\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "coach":  ".card.m1[data-word=\"coach\"]{--mst-ink:#1A201A;--mst-accent:#3F6B52;--mst-paper:#F5F4E9;--mst-hero:radial-gradient(circle,rgba(63,107,82,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F4E9);}",
                 "coat":  ".card.m1[data-word=\"coat\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "coffee":  ".card.m1[data-word=\"coffee\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "cola":  ".card.m1[data-word=\"cola\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "cold":  ".card.m1[data-word=\"cold\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
                 "collection":  ".card.m1[data-word=\"collection\"]{--mst-ink:#201A15;--mst-accent:#8A5E4A;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(138,94,74,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
+                "college":  ".card.m1[data-word=\"college\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "colour":  ".card.m1[data-word=\"colour\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "commercial":  ".card.m1[data-word=\"commercial\"]{--mst-ink:#1F1A12;--mst-accent:#A8793C;--mst-paper:#F8F2E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F8F2E4);}",
                 "community":  ".card.m1[data-word=\"community\"]{--mst-ink:#1D1E16;--mst-accent:#5C7A3F;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(92,122,63,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(92,122,63,0.06) 0%,transparent 72%),#F7F3E8);}",
@@ -29623,6 +33539,7 @@ window.WORDS_DATA = {
                 "conversation":  ".card.m1[data-word=\"conversation\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "convert":  ".card.m1[data-word=\"convert\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "convince":  ".card.m1[data-word=\"convince\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "cook":  ".card.m1[data-word=\"cook\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "correct":  ".card.m1[data-word=\"correct\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
                 "correlate":  ".card.m1[data-word=\"correlate\"]{--mst-ink:#14191C;--mst-accent:#2A8FB0;--mst-paper:#F0F2EF;--mst-hero:#F0F2EF;}",
                 "country":  ".card.m1[data-word=\"country\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
@@ -29638,9 +33555,11 @@ window.WORDS_DATA = {
                 "current":  ".card.m1[data-word=\"current\"]{--mst-ink:#23261F;--mst-accent:#5B6A46;--mst-paper:#F9F4E8;--mst-hero:radial-gradient(circle,rgba(91,106,70,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F4E8);}",
                 "cut":  ".card.m1[data-word=\"cut\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "dance":  ".card.m1[data-word=\"dance\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
+                "dancing":  ".card.m1[data-word=\"dancing\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "dangerous":  ".card.m1[data-word=\"dangerous\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "dark":  ".card.m1[data-word=\"dark\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "data":  ".card.m1[data-word=\"data\"]{--mst-ink:#20262A;--mst-accent:#4A6478;--mst-paper:#F8F4E8;--mst-hero:radial-gradient(circle,rgba(74,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F4E8);}",
+                "date":  ".card.m1[data-word=\"date\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "daughter":  ".card.m1[data-word=\"daughter\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "debate":  ".card.m1[data-word=\"debate\"]{--mst-ink:#201816;--mst-accent:#7A3A34;--mst-paper:#F7F1E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,58,52,0.05) 0 2px,transparent 2px 12px),#F7F1E7);}",
                 "decade":  ".card.m1[data-word=\"decade\"]{--mst-ink:#1F241B;--mst-accent:#4E6644;--mst-paper:#F7F1E0;--mst-hero:repeating-linear-gradient(45deg,rgba(78,102,68,0.05) 0 2px,transparent 2px 12px),#F7F1E0);}",
@@ -29650,6 +33569,7 @@ window.WORDS_DATA = {
                 "democratic":  ".card.m1[data-word=\"democratic\"]{--mst-ink:#1C2126;--mst-accent:#3C5F73;--mst-paper:#F8F3E7;--mst-hero:repeating-linear-gradient(45deg,rgba(60,95,115,0.05) 0 2px,transparent 2px 12px),#F8F3E7);}",
                 "department":  ".card.m1[data-word=\"department\"]{--mst-ink:#1A1E20;--mst-accent:#42606B;--mst-paper:#F6F4EC;--mst-hero:repeating-linear-gradient(0deg,rgba(66,96,107,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(66,96,107,0.05) 0 1px,transparent 1px 26px),#F6F4EC);}",
                 "derive":  ".card.m1[data-word=\"derive\"]{--mst-ink:#17201F;--mst-accent:#3F6E68;--mst-paper:#F0F2F1;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(63,110,104,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,110,104,0.06) 0%,transparent 72%),#F0F2F1);}",
+                "describe":  ".card.m1[data-word=\"describe\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "deserve":  ".card.m1[data-word=\"deserve\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "design":  ".card.m1[data-word=\"design\"]{--mst-ink:#211B1A;--mst-accent:#A45A62;--mst-paper:#FAF4E6;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(164,90,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(164,90,98,0.06) 0%,transparent 72%),#FAF4E6);}",
                 "desk":  ".card.m1[data-word=\"desk\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
@@ -29658,8 +33578,10 @@ window.WORDS_DATA = {
                 "determine":  ".card.m1[data-word=\"determine\"]{--mst-ink:#1D2327;--mst-accent:#3F6B80;--mst-paper:#F6F3E6;--mst-hero:repeating-linear-gradient(45deg,rgba(63,107,128,0.05) 0 2px,transparent 2px 12px),#F6F3E6);}",
                 "develop":  ".card.m1[data-word=\"develop\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "development":  ".card.m1[data-word=\"development\"]{--mst-ink:#23281D;--mst-accent:#4F6B45;--mst-paper:#F6F1E2;--mst-hero:repeating-linear-gradient(0deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(79,107,69,0.05) 0 1px,transparent 1px 26px),#F6F1E2);}",
+                "dictionary":  ".card.m1[data-word=\"dictionary\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F7F0E2);}",
                 "die":  ".card.m1[data-word=\"die\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "different":  ".card.m1[data-word=\"different\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "difficult":  ".card.m1[data-word=\"difficult\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F7F0E2);}",
                 "dilemma":  ".card.m1[data-word=\"dilemma\"]{--mst-ink:#25201A;--mst-accent:#A2642E;--mst-paper:#F5F0E6;--mst-hero:repeating-linear-gradient(45deg,rgba(162,100,46,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F5F0E6 0 62%,rgba(162,100,46,0.2) 62% 100%));}",
                 "dinner":  ".card.m1[data-word=\"dinner\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "dirty":  ".card.m1[data-word=\"dirty\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
@@ -29667,6 +33589,7 @@ window.WORDS_DATA = {
                 "distribute":  ".card.m1[data-word=\"distribute\"]{--mst-ink:#221C14;--mst-accent:#8A6A3C;--mst-paper:#F3F0EA;--mst-hero:radial-gradient(circle,rgba(138,106,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F0EA);}",
                 "diverse":  ".card.m1[data-word=\"diverse\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "doctor":  ".card.m1[data-word=\"doctor\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
+                "dog":  ".card.m1[data-word=\"dog\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
                 "dollar":  ".card.m1[data-word=\"dollar\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "door":  ".card.m1[data-word=\"door\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
                 "draw":  ".card.m1[data-word=\"draw\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -29674,7 +33597,9 @@ window.WORDS_DATA = {
                 "drink":  ".card.m1[data-word=\"drink\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "drive":  ".card.m1[data-word=\"drive\"]{--mst-ink:#1B1813;--mst-accent:#9E4A38;--mst-paper:#F5F1E7;--mst-hero:repeating-linear-gradient(45deg,rgba(158,74,56,0.05) 0 2px,transparent 2px 12px),#F5F1E7);}",
                 "drug":  ".card.m1[data-word=\"drug\"]{--mst-ink:#1A1C18;--mst-accent:#3F6B62;--mst-paper:#F6F3E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(63,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(63,107,98,0.06) 0%,transparent 72%),#F6F3E8);}",
+                "ear":  ".card.m1[data-word=\"ear\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "east":  ".card.m1[data-word=\"east\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "eat":  ".card.m1[data-word=\"eat\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "economic":  ".card.m1[data-word=\"economic\"]{--mst-ink:#1A1C1B;--mst-accent:#4F6B6E;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(79,107,110,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
                 "economy":  ".card.m1[data-word=\"economy\"]{--mst-ink:#1C1915;--mst-accent:#A85A2C;--mst-paper:#FAF2E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,90,44,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,90,44,0.05) 0 1px,transparent 1px 26px),#FAF2E2);}",
                 "effect":  ".card.m1[data-word=\"effect\"]{--mst-ink:#1A1C1E;--mst-accent:#3F5E78;--mst-paper:#F6F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,94,120,0.05) 0 1px,transparent 1px 26px),#F6F2E7);}",
@@ -29694,15 +33619,20 @@ window.WORDS_DATA = {
                 "enlarge":  ".card.m1[data-word=\"enlarge\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "enrich":  ".card.m1[data-word=\"enrich\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "ephemeral":  ".card.m1[data-word=\"ephemeral\"]{--mst-ink:#1C2420;--mst-accent:#7FA99B;--mst-paper:#F5F7F6;--mst-hero:repeating-linear-gradient(0deg,rgba(127,169,155,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(127,169,155,0.05) 0 1px,transparent 1px 26px),#F5F7F6);}",
+                "eraser":  ".card.m1[data-word=\"eraser\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "establish":  ".card.m1[data-word=\"establish\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "evaluate":  ".card.m1[data-word=\"evaluate\"]{--mst-ink:#12181A;--mst-accent:#3DBE7E;--mst-paper:#EFF2F0;--mst-hero:#EFF2F0;}",
+                "evening":  ".card.m1[data-word=\"evening\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "eventually":  ".card.m1[data-word=\"eventually\"]{--mst-ink:#1D1A1C;--mst-accent:#6B5578;--mst-paper:#F4F1E7;--mst-hero:#F4F1E7;}",
                 "evidence":  ".card.m1[data-word=\"evidence\"]{--mst-ink:#191714;--mst-accent:#6B4A3A;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(45deg,rgba(107,74,58,0.05) 0 2px,transparent 2px 12px),#F8F2E5);}",
                 "evolve":  ".card.m1[data-word=\"evolve\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "exam":  ".card.m1[data-word=\"exam\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
+                "excited":  ".card.m1[data-word=\"excited\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
                 "exciting":  ".card.m1[data-word=\"exciting\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "executive":  ".card.m1[data-word=\"executive\"]{--mst-ink:#1B2025;--mst-accent:#3A5264;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(58,82,100,0.07) 0 1px,transparent 1px 22px),#F7F2E7);}",
+                "exercise":  ".card.m1[data-word=\"exercise\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "expand":  ".card.m1[data-word=\"expand\"]{--mst-ink:#161B1E;--mst-accent:#2A7FA6;--mst-paper:#F2F4F2;--mst-hero:radial-gradient(circle,rgba(42,127,166,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F2F4F2);}",
+                "expensive":  ".card.m1[data-word=\"expensive\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "expose":  ".card.m1[data-word=\"expose\"]{--mst-ink:#1C1418;--mst-accent:#A8325A;--mst-paper:#F5F0EA;--mst-hero:#F5F0EA;}",
                 "eye":  ".card.m1[data-word=\"eye\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "face":  ".card.m1[data-word=\"face\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
@@ -29710,6 +33640,7 @@ window.WORDS_DATA = {
                 "fact":  ".card.m1[data-word=\"fact\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "factor":  ".card.m1[data-word=\"factor\"]{--mst-ink:#1F2429;--mst-accent:#3D5E72;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(61,94,114,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(61,94,114,0.06) 0%,transparent 72%),#F9F3E6);}",
                 "fall":  ".card.m1[data-word=\"fall\"]{--mst-ink:#1D1912;--mst-accent:#A8493A;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(circle,rgba(168,73,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E6);}",
+                "famous":  ".card.m1[data-word=\"famous\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "farm":  ".card.m1[data-word=\"farm\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "farmer":  ".card.m1[data-word=\"farmer\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "fast":  ".card.m1[data-word=\"fast\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
@@ -29720,6 +33651,7 @@ window.WORDS_DATA = {
                 "fill":  ".card.m1[data-word=\"fill\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "finally":  ".card.m1[data-word=\"finally\"]{--mst-ink:#F2EEE4;--mst-accent:#D9A05B;--mst-paper:#1D2226;--mst-hero:#1D2226;}",
                 "financial":  ".card.m1[data-word=\"financial\"]{--mst-ink:#1F2318;--mst-accent:#4A6A3C;--mst-paper:#F9F3E4;--mst-hero:repeating-linear-gradient(180deg,rgba(74,106,60,0.07) 0 1px,transparent 1px 22px),#F9F3E4);}",
+                "find":  ".card.m1[data-word=\"find\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "finish":  ".card.m1[data-word=\"finish\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "fire":  ".card.m1[data-word=\"fire\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "firm":  ".card.m1[data-word=\"firm\"]{--mst-ink:#211C15;--mst-accent:#7C5A34;--mst-paper:#F9F3E4;--mst-hero:radial-gradient(circle,rgba(124,90,52,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E4);}",
@@ -29728,6 +33660,7 @@ window.WORDS_DATA = {
                 "floor":  ".card.m1[data-word=\"floor\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "flower":  ".card.m1[data-word=\"flower\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "fly":  ".card.m1[data-word=\"fly\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
+                "follow":  ".card.m1[data-word=\"follow\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
                 "food":  ".card.m1[data-word=\"food\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "foot":  ".card.m1[data-word=\"foot\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "football":  ".card.m1[data-word=\"football\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
@@ -29743,21 +33676,28 @@ window.WORDS_DATA = {
                 "freedom":  ".card.m1[data-word=\"freedom\"]{--mst-ink:#1A1F22;--mst-accent:#4C6A7A;--mst-paper:#F8F4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(76,106,122,0.07) 0 1px,transparent 1px 22px),#F8F4E7);}",
                 "frequent":  ".card.m1[data-word=\"frequent\"]{--mst-ink:#1C1A15;--mst-accent:#96544E;--mst-paper:#F6F3E9;--mst-hero:repeating-linear-gradient(180deg,rgba(150,84,78,0.07) 0 1px,transparent 1px 22px),#F6F3E9);}",
                 "fridge":  ".card.m1[data-word=\"fridge\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
+                "friend":  ".card.m1[data-word=\"friend\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "friendly":  ".card.m1[data-word=\"friendly\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "front":  ".card.m1[data-word=\"front\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
+                "fruit":  ".card.m1[data-word=\"fruit\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "full":  ".card.m1[data-word=\"full\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "fund":  ".card.m1[data-word=\"fund\"]{--mst-ink:#211E19;--mst-accent:#8C6239;--mst-paper:#F7F3E3;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(140,98,57,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(140,98,57,0.06) 0%,transparent 72%),#F7F3E3);}",
                 "funny":  ".card.m1[data-word=\"funny\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "future":  ".card.m1[data-word=\"future\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "garden":  ".card.m1[data-word=\"garden\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "gas":  ".card.m1[data-word=\"gas\"]{--mst-ink:#191F22;--mst-accent:#4C7A96;--mst-paper:#F4F6F2;--mst-hero:radial-gradient(circle,rgba(76,122,150,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F4F6F2);}",
                 "generally":  ".card.m1[data-word=\"generally\"]{--mst-ink:#1A1E21;--mst-accent:#4A5E6B;--mst-paper:#F6F4EB;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(74,94,107,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(74,94,107,0.06) 0%,transparent 72%),#F6F4EB);}",
                 "generate":  ".card.m1[data-word=\"generate\"]{--mst-ink:#241E15;--mst-accent:#B06A30;--mst-paper:#FAF3E1;--mst-hero:repeating-linear-gradient(180deg,rgba(176,106,48,0.07) 0 1px,transparent 1px 22px),#FAF3E1);}",
                 "get":  ".card.m1[data-word=\"get\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "giraffe":  ".card.m1[data-word=\"giraffe\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "girl":  ".card.m1[data-word=\"girl\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
+                "give":  ".card.m1[data-word=\"give\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F7F0E2);}",
                 "glass":  ".card.m1[data-word=\"glass\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "glasses":  ".card.m1[data-word=\"glasses\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "glimpse":  ".card.m1[data-word=\"glimpse\"]{--mst-ink:#22201B;--mst-accent:#3F6B5C;--mst-paper:#F2F0E9;--mst-hero:repeating-linear-gradient(0deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(63,107,92,0.05) 0 1px,transparent 1px 26px),#F2F0E9);}",
                 "grammar":  ".card.m1[data-word=\"grammar\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
+                "grandfather":  ".card.m1[data-word=\"grandfather\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
+                "grandmother":  ".card.m1[data-word=\"grandmother\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F7F0E2);}",
                 "grandparent":  ".card.m1[data-word=\"grandparent\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "grass":  ".card.m1[data-word=\"grass\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "gray":  ".card.m1[data-word=\"gray\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -29774,18 +33714,22 @@ window.WORDS_DATA = {
                 "happen":  ".card.m1[data-word=\"happen\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "hat":  ".card.m1[data-word=\"hat\"]{--mst-ink:#1F1A16;--mst-accent:#A8793C;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F0E2);}",
                 "head":  ".card.m1[data-word=\"head\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
+                "healthy":  ".card.m1[data-word=\"healthy\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "heaven":  ".card.m1[data-word=\"heaven\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "hill":  ".card.m1[data-word=\"hill\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "history":  ".card.m1[data-word=\"history\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
                 "hobby":  ".card.m1[data-word=\"hobby\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "holiday":  ".card.m1[data-word=\"holiday\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
+                "home":  ".card.m1[data-word=\"home\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "horse":  ".card.m1[data-word=\"horse\"]{--mst-ink:#201A16;--mst-accent:#A8793C;--mst-paper:#F6F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F0E2);}",
                 "hospital":  ".card.m1[data-word=\"hospital\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "hot":  ".card.m1[data-word=\"hot\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "hotel":  ".card.m1[data-word=\"hotel\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "hour":  ".card.m1[data-word=\"hour\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "house":  ".card.m1[data-word=\"house\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
+                "hungry":  ".card.m1[data-word=\"hungry\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "husband":  ".card.m1[data-word=\"husband\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
+                "ice":  ".card.m1[data-word=\"ice\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "idea":  ".card.m1[data-word=\"idea\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "identify":  ".card.m1[data-word=\"identify\"]{--mst-ink:#1A1D18;--mst-accent:#4A6B4E;--mst-paper:#F5F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(74,107,78,0.07) 0 1px,transparent 1px 22px),#F5F2E7);}",
                 "illustrate":  ".card.m1[data-word=\"illustrate\"]{--mst-ink:#26221A;--mst-accent:#B0821F;--mst-paper:#F5F1E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(176,130,31,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(176,130,31,0.06) 0%,transparent 72%),#F5F1E4);}",
@@ -29803,6 +33747,7 @@ window.WORDS_DATA = {
                 "internet":  ".card.m1[data-word=\"internet\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "interview":  ".card.m1[data-word=\"interview\"]{--mst-ink:#1C2023;--mst-accent:#3A5C6B;--mst-paper:#F8F3E8;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(58,92,107,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(58,92,107,0.06) 0%,transparent 72%),#F8F3E8);}",
                 "investment":  ".card.m1[data-word=\"investment\"]{--mst-ink:#201A12;--mst-accent:#9A7238;--mst-paper:#F8F1E4;--mst-hero:radial-gradient(circle,rgba(154,114,56,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F1E4);}",
+                "invite":  ".card.m1[data-word=\"invite\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "involve":  ".card.m1[data-word=\"involve\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "issue":  ".card.m1[data-word=\"issue\"]{--mst-ink:#1A1D18;--mst-accent:#4F6B4A;--mst-paper:#F6F3EA;--mst-hero:repeating-linear-gradient(45deg,rgba(79,107,74,0.05) 0 2px,transparent 2px 12px),#F6F3EA);}",
                 "item":  ".card.m1[data-word=\"item\"]{--mst-ink:#1B1A17;--mst-accent:#6E6A5E;--mst-paper:#F6F3EC;--mst-hero:repeating-linear-gradient(0deg,rgba(110,106,94,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(110,106,94,0.05) 0 1px,transparent 1px 26px),#F6F3EC);}",
@@ -29817,8 +33762,11 @@ window.WORDS_DATA = {
                 "kinetic":  ".card.m1[data-word=\"kinetic\"]{--mst-ink:#10171A;--mst-accent:#F2C230;--mst-paper:#EDF1F2;--mst-hero:#EDF1F2;}",
                 "kitchen":  ".card.m1[data-word=\"kitchen\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "knife":  ".card.m1[data-word=\"knife\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "knock":  ".card.m1[data-word=\"knock\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F7F0E2);}",
                 "lady":  ".card.m1[data-word=\"lady\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "language":  ".card.m1[data-word=\"language\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "large":  ".card.m1[data-word=\"large\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
+                "laugh":  ".card.m1[data-word=\"laugh\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
                 "lawyer":  ".card.m1[data-word=\"lawyer\"]{--mst-ink:#201916;--mst-accent:#6E3A34;--mst-paper:#F7F1E4;--mst-hero:radial-gradient(circle,rgba(110,58,52,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E4);}",
                 "learn":  ".card.m1[data-word=\"learn\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "leave":  ".card.m1[data-word=\"leave\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
@@ -29829,11 +33777,14 @@ window.WORDS_DATA = {
                 "level":  ".card.m1[data-word=\"level\"]{--mst-ink:#1A1D1E;--mst-accent:#42607A;--mst-paper:#F4F2EA;--mst-hero:repeating-linear-gradient(0deg,rgba(66,96,122,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(66,96,122,0.05) 0 1px,transparent 1px 26px),#F4F2EA);}",
                 "library":  ".card.m1[data-word=\"library\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
                 "life":  ".card.m1[data-word=\"life\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
+                "light":  ".card.m1[data-word=\"light\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "line":  ".card.m1[data-word=\"line\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
+                "lion":  ".card.m1[data-word=\"lion\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "list":  ".card.m1[data-word=\"list\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "listen":  ".card.m1[data-word=\"listen\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "little":  ".card.m1[data-word=\"little\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "local":  ".card.m1[data-word=\"local\"]{--mst-ink:#1A1B17;--mst-accent:#3F5738;--mst-paper:#FBF5EA;--mst-hero:repeating-linear-gradient(45deg,rgba(63,87,56,0.05) 0 2px,transparent 2px 12px),#FBF5EA);}",
+                "look":  ".card.m1[data-word=\"look\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "loose":  ".card.m1[data-word=\"loose\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "lose":  ".card.m1[data-word=\"lose\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "loss":  ".card.m1[data-word=\"loss\"]{--mst-ink:#231A14;--mst-accent:#8C4C34;--mst-paper:#F8F1E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(140,76,52,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(140,76,52,0.06) 0%,transparent 72%),#F8F1E6);}",
@@ -29853,6 +33804,7 @@ window.WORDS_DATA = {
                 "market":  ".card.m1[data-word=\"market\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "marriage":  ".card.m1[data-word=\"marriage\"]{--mst-ink:#1F1719;--mst-accent:#7A3346;--mst-paper:#F8F1E8;--mst-hero:repeating-linear-gradient(0deg,rgba(122,51,70,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,51,70,0.05) 0 1px,transparent 1px 26px),#F8F1E8);}",
                 "married":  ".card.m1[data-word=\"married\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
+                "match":  ".card.m1[data-word=\"match\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "material":  ".card.m1[data-word=\"material\"]{--mst-ink:#1A1A18;--mst-accent:#3E6470;--mst-paper:#F8F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(62,100,112,0.05) 0 2px,transparent 2px 12px),#F8F1E4);}",
                 "meal":  ".card.m1[data-word=\"meal\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "mean":  ".card.m1[data-word=\"mean\"]{--mst-ink:#1C1A17;--mst-accent:#B0512F;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(180deg,rgba(176,81,47,0.07) 0 1px,transparent 1px 22px),#FAF4E8);}",
@@ -29867,12 +33819,15 @@ window.WORDS_DATA = {
                 "meticulous":  ".card.m1[data-word=\"meticulous\"]{--mst-ink:#161A1C;--mst-accent:#2F4F6F;--mst-paper:#F3F1E9;--mst-hero:repeating-linear-gradient(45deg,rgba(47,79,111,0.05) 0 2px,transparent 2px 12px),#F3F1E9);}",
                 "middle":  ".card.m1[data-word=\"middle\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "military":  ".card.m1[data-word=\"military\"]{--mst-ink:#1A1C17;--mst-accent:#5C6B3C;--mst-paper:#F5F2E7;--mst-hero:#F5F2E7;}",
+                "milk":  ".card.m1[data-word=\"milk\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "minute":  ".card.m1[data-word=\"minute\"]{--mst-ink:#1F1B18;--mst-accent:#4E6A62;--mst-paper:#F6F0E4;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F6F0E4);}",
+                "miss":  ".card.m1[data-word=\"miss\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F7F0E2);}",
                 "mistake":  ".card.m1[data-word=\"mistake\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "mitigate":  ".card.m1[data-word=\"mitigate\"]{--mst-ink:#221C17;--mst-accent:#B5714F;--mst-paper:#F5F0E9;--mst-hero:repeating-linear-gradient(180deg,rgba(181,113,79,0.07) 0 1px,transparent 1px 22px),#F5F0E9);}",
                 "month":  ".card.m1[data-word=\"month\"]{--mst-ink:#201B17;--mst-accent:#4E6A62;--mst-paper:#F6F0E3;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F0E3);}",
                 "morning":  ".card.m1[data-word=\"morning\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "mother":  ".card.m1[data-word=\"mother\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
+                "mountain":  ".card.m1[data-word=\"mountain\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "mouse":  ".card.m1[data-word=\"mouse\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "mouth":  ".card.m1[data-word=\"mouth\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "move":  ".card.m1[data-word=\"move\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
@@ -29880,6 +33835,7 @@ window.WORDS_DATA = {
                 "museum":  ".card.m1[data-word=\"museum\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "music":  ".card.m1[data-word=\"music\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "nasty":  ".card.m1[data-word=\"nasty\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "need":  ".card.m1[data-word=\"need\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "negotiate":  ".card.m1[data-word=\"negotiate\"]{--mst-ink:#241F1B;--mst-accent:#9A5B3C;--mst-paper:#F4EFE8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,60,0.05) 0 2px,transparent 2px 12px),#F4EFE8);}",
                 "news":  ".card.m1[data-word=\"news\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "newspaper":  ".card.m1[data-word=\"newspaper\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
@@ -29892,6 +33848,7 @@ window.WORDS_DATA = {
                 "observe":  ".card.m1[data-word=\"observe\"]{--mst-ink:#1E2429;--mst-accent:#4A6B82;--mst-paper:#F3F4F0;--mst-hero:radial-gradient(circle,rgba(74,107,130,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F3F4F0 0 62%,rgba(74,107,130,0.2) 62% 100%));}",
                 "occur":  ".card.m1[data-word=\"occur\"]{--mst-ink:#1D2026;--mst-accent:#5E6E86;--mst-paper:#F5F1E6;--mst-hero:#F5F1E6;}",
                 "offer":  ".card.m1[data-word=\"offer\"]{--mst-ink:#1B1A17;--mst-accent:#3F6478;--mst-paper:#F9F3E6;--mst-hero:radial-gradient(circle,rgba(63,100,120,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E6);}",
+                "office":  ".card.m1[data-word=\"office\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F1E5);}",
                 "officer":  ".card.m1[data-word=\"officer\"]{--mst-ink:#191A18;--mst-accent:#3A4753;--mst-paper:#F4EEE1;--mst-hero:#F4EEE1;}",
                 "official":  ".card.m1[data-word=\"official\"]{--mst-ink:#191B1C;--mst-accent:#3C566F;--mst-paper:#F8F2E6;--mst-hero:repeating-linear-gradient(180deg,rgba(60,86,111,0.07) 0 1px,transparent 1px 22px),#F8F2E6);}",
                 "ongoing":  ".card.m1[data-word=\"ongoing\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -29899,6 +33856,7 @@ window.WORDS_DATA = {
                 "operation":  ".card.m1[data-word=\"operation\"]{--mst-ink:#1B2224;--mst-accent:#2F5D6B;--mst-paper:#F7F4EA;--mst-hero:repeating-linear-gradient(0deg,rgba(47,93,107,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(47,93,107,0.05) 0 1px,transparent 1px 26px),#F7F4EA);}",
                 "opportunity":  ".card.m1[data-word=\"opportunity\"]{--mst-ink:#1F2624;--mst-accent:#3E6B62;--mst-paper:#F7F0DF;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(62,107,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(62,107,98,0.06) 0%,transparent 72%),#F7F0DF);}",
                 "option":  ".card.m1[data-word=\"option\"]{--mst-ink:#1A201B;--mst-accent:#4A6B52;--mst-paper:#F6F4E9;--mst-hero:radial-gradient(circle,rgba(74,107,82,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F4E9);}",
+                "orange":  ".card.m1[data-word=\"orange\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "organization":  ".card.m1[data-word=\"organization\"]{--mst-ink:#1B1A16;--mst-accent:#5F7248;--mst-paper:#F8F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(95,114,72,0.05) 0 1px,transparent 1px 26px),#F8F2E5);}",
                 "original":  ".card.m1[data-word=\"original\"]{--mst-ink:#201A13;--mst-accent:#8A5A38;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(45deg,rgba(138,90,56,0.05) 0 2px,transparent 2px 12px),#F7F2E6);}",
                 "outside":  ".card.m1[data-word=\"outside\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
@@ -29906,18 +33864,24 @@ window.WORDS_DATA = {
                 "paint":  ".card.m1[data-word=\"paint\"]{--mst-ink:#1E1A17;--mst-accent:#7A4A3A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F0E2);}",
                 "painting":  ".card.m1[data-word=\"painting\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "pair":  ".card.m1[data-word=\"pair\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
+                "pants":  ".card.m1[data-word=\"pants\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F0E2);}",
                 "paper":  ".card.m1[data-word=\"paper\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "parent":  ".card.m1[data-word=\"parent\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F0E2);}",
                 "particular":  ".card.m1[data-word=\"particular\"]{--mst-ink:#211B17;--mst-accent:#A2614A;--mst-paper:#F9F3E5;--mst-hero:radial-gradient(circle,rgba(162,97,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F9F3E5);}",
                 "partner":  ".card.m1[data-word=\"partner\"]{--mst-ink:#191F1F;--mst-accent:#3E6B6B;--mst-paper:#F6F4EC;--mst-hero:repeating-linear-gradient(0deg,rgba(62,107,107,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(62,107,107,0.05) 0 1px,transparent 1px 26px),#F6F4EC);}",
                 "party":  ".card.m1[data-word=\"party\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "pasta":  ".card.m1[data-word=\"pasta\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "pattern":  ".card.m1[data-word=\"pattern\"]{--mst-ink:#1A1E22;--mst-accent:#4B5E6B;--mst-paper:#F5F3EA;--mst-hero:repeating-linear-gradient(45deg,rgba(75,94,107,0.05) 0 2px,transparent 2px 12px),#F5F3EA);}",
                 "pen":  ".card.m1[data-word=\"pen\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
+                "pencil":  ".card.m1[data-word=\"pencil\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "perfect":  ".card.m1[data-word=\"perfect\"]{--mst-ink:#1F1A16;--mst-accent:#8A5A48;--mst-paper:#F8F2E8;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,72,0.07) 0 1px,transparent 1px 22px),#F8F2E8);}",
                 "perform":  ".card.m1[data-word=\"perform\"]{--mst-ink:#1A1D24;--mst-accent:#4E5E7E;--mst-paper:#F7F1E4;--mst-hero:#F7F1E4;}",
                 "period":  ".card.m1[data-word=\"period\"]{--mst-ink:#1B1916;--mst-accent:#8C6A3C;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(140,106,60,0.05) 0 2px,transparent 2px 12px),#FAF4E8);}",
                 "persist":  ".card.m1[data-word=\"persist\"]{--mst-ink:#1C211A;--mst-accent:#6B8A4A;--mst-paper:#F3F1E6;--mst-hero:radial-gradient(circle,rgba(107,138,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F3F1E6);}",
+                "person":  ".card.m1[data-word=\"person\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
                 "pet":  ".card.m1[data-word=\"pet\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
+                "phone":  ".card.m1[data-word=\"phone\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
+                "photo":  ".card.m1[data-word=\"photo\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "photograph":  ".card.m1[data-word=\"photograph\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "piano":  ".card.m1[data-word=\"piano\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "picnic":  ".card.m1[data-word=\"picnic\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -29929,6 +33893,7 @@ window.WORDS_DATA = {
                 "plate":  ".card.m1[data-word=\"plate\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "play":  ".card.m1[data-word=\"play\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "player":  ".card.m1[data-word=\"player\"]{--mst-ink:#181B18;--mst-accent:#2F6B4F;--mst-paper:#F3EEE2;--mst-hero:repeating-linear-gradient(45deg,rgba(47,107,79,0.05) 0 2px,transparent 2px 12px),linear-gradient(104deg,#F3EEE2 0 62%,rgba(47,107,79,0.2) 62% 100%));}",
+                "police":  ".card.m1[data-word=\"police\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F7F0E2);}",
                 "policeman":  ".card.m1[data-word=\"policeman\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "policy":  ".card.m1[data-word=\"policy\"]{--mst-ink:#1E2229;--mst-accent:#4A5A78;--mst-paper:#F7F1E1;--mst-hero:repeating-linear-gradient(0deg,rgba(74,90,120,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(74,90,120,0.05) 0 1px,transparent 1px 26px),#F7F1E1);}",
                 "political":  ".card.m1[data-word=\"political\"]{--mst-ink:#191B20;--mst-accent:#3E4E6B;--mst-paper:#F4F2EC;--mst-hero:repeating-linear-gradient(180deg,rgba(62,78,107,0.07) 0 1px,transparent 1px 22px),#F4F2EC);}",
@@ -29937,6 +33902,7 @@ window.WORDS_DATA = {
                 "position":  ".card.m1[data-word=\"position\"]{--mst-ink:#24241F;--mst-accent:#5B6E8C;--mst-paper:#FAF5E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(91,110,140,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(91,110,140,0.06) 0%,transparent 72%),#FAF5E9);}",
                 "positive":  ".card.m1[data-word=\"positive\"]{--mst-ink:#1A1E14;--mst-accent:#6B7A3E;--mst-paper:#F6F5E8;--mst-hero:repeating-linear-gradient(180deg,rgba(107,122,62,0.07) 0 1px,transparent 1px 22px),#F6F5E8);}",
                 "possibility":  ".card.m1[data-word=\"possibility\"]{--mst-ink:#191E21;--mst-accent:#45606E;--mst-paper:#F5F6F2;--mst-hero:repeating-linear-gradient(180deg,rgba(69,96,110,0.07) 0 1px,transparent 1px 22px),#F5F6F2);}",
+                "possible":  ".card.m1[data-word=\"possible\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "postcard":  ".card.m1[data-word=\"postcard\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "postpone":  ".card.m1[data-word=\"postpone\"]{--mst-ink:#232729;--mst-accent:#4C6E86;--mst-paper:#F1F2F0;--mst-hero:repeating-linear-gradient(180deg,rgba(76,110,134,0.07) 0 1px,transparent 1px 22px),#F1F2F0);}",
                 "potato":  ".card.m1[data-word=\"potato\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
@@ -29966,6 +33932,8 @@ window.WORDS_DATA = {
                 "quiet":  ".card.m1[data-word=\"quiet\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "quota":  ".card.m1[data-word=\"quota\"]{--mst-ink:#1E1B19;--mst-accent:#A33B32;--mst-paper:#F1EEE9;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(163,59,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(163,59,50,0.06) 0%,transparent 72%),#F1EEE9);}",
                 "rabbit":  ".card.m1[data-word=\"rabbit\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
+                "radio":  ".card.m1[data-word=\"radio\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
+                "rain":  ".card.m1[data-word=\"rain\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "rainy":  ".card.m1[data-word=\"rainy\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "range":  ".card.m1[data-word=\"range\"]{--mst-ink:#1B1F24;--mst-accent:#46586B;--mst-paper:#F4F4EC;--mst-hero:radial-gradient(circle,rgba(70,88,107,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F4F4EC);}",
                 "rate":  ".card.m1[data-word=\"rate\"]{--mst-ink:#1F2624;--mst-accent:#3F6270;--mst-paper:#F7F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(63,98,112,0.05) 0 2px,transparent 2px 12px),#F7F1E4);}",
@@ -30008,9 +33976,12 @@ window.WORDS_DATA = {
                 "role":  ".card.m1[data-word=\"role\"]{--mst-ink:#23201B;--mst-accent:#8E4A32;--mst-paper:#F8F3E6;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(142,74,50,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(142,74,50,0.06) 0%,transparent 72%),linear-gradient(104deg,#F8F3E6 0 62%,rgba(142,74,50,0.2) 62% 100%));}",
                 "room":  ".card.m1[data-word=\"room\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "ruler":  ".card.m1[data-word=\"ruler\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,58,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,58,0.06) 0%,transparent 72%),#F6F1E4);}",
+                "run":  ".card.m1[data-word=\"run\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F7F0E2);}",
+                "salad":  ".card.m1[data-word=\"salad\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "salt":  ".card.m1[data-word=\"salt\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "sandwich":  ".card.m1[data-word=\"sandwich\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "satellite":  ".card.m1[data-word=\"satellite\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "say":  ".card.m1[data-word=\"say\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "scene":  ".card.m1[data-word=\"scene\"]{--mst-ink:#1A1C1B;--mst-accent:#3E6470;--mst-paper:#F6F1E3;--mst-hero:repeating-linear-gradient(0deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(62,100,112,0.05) 0 1px,transparent 1px 26px),#F6F1E3);}",
                 "school":  ".card.m1[data-word=\"school\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "sea":  ".card.m1[data-word=\"sea\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
@@ -30018,6 +33989,7 @@ window.WORDS_DATA = {
                 "security":  ".card.m1[data-word=\"security\"]{--mst-ink:#1A1B1A;--mst-accent:#465F6E;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(circle,rgba(70,95,110,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F3E8);}",
                 "see":  ".card.m1[data-word=\"see\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "seek":  ".card.m1[data-word=\"seek\"]{--mst-ink:#1F2426;--mst-accent:#3F5568;--mst-paper:#F6F0E2;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(63,85,104,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(63,85,104,0.06) 0%,transparent 72%),#F6F0E2);}",
+                "sell":  ".card.m1[data-word=\"sell\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "send":  ".card.m1[data-word=\"send\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F7F1E5);}",
                 "senior":  ".card.m1[data-word=\"senior\"]{--mst-ink:#1B1B1E;--mst-accent:#5A5A62;--mst-paper:#F6F4ED;--mst-hero:repeating-linear-gradient(0deg,rgba(90,90,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(90,90,98,0.05) 0 1px,transparent 1px 26px),#F6F4ED);}",
                 "sense":  ".card.m1[data-word=\"sense\"]{--mst-ink:#1E1912;--mst-accent:#B2653A;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(178,101,58,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
@@ -30025,6 +33997,7 @@ window.WORDS_DATA = {
                 "service":  ".card.m1[data-word=\"service\"]{--mst-ink:#1C1913;--mst-accent:#9B7A3F;--mst-paper:#F6F1E6;--mst-hero:#F6F1E6;}",
                 "shake":  ".card.m1[data-word=\"shake\"]{--mst-ink:#221B13;--mst-accent:#A65E35;--mst-paper:#FAF3E4;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(166,94,53,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(166,94,53,0.06) 0%,transparent 72%),#FAF3E4);}",
                 "sheep":  ".card.m1[data-word=\"sheep\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
+                "shirt":  ".card.m1[data-word=\"shirt\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "shoe":  ".card.m1[data-word=\"shoe\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "shop":  ".card.m1[data-word=\"shop\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "shot":  ".card.m1[data-word=\"shot\"]{--mst-ink:#201814;--mst-accent:#A85434;--mst-paper:#F7F2E6;--mst-hero:repeating-linear-gradient(0deg,rgba(168,84,52,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,84,52,0.05) 0 1px,transparent 1px 26px),#F7F2E6);}",
@@ -30035,10 +34008,12 @@ window.WORDS_DATA = {
                 "similar":  ".card.m1[data-word=\"similar\"]{--mst-ink:#1D1915;--mst-accent:#A8702E;--mst-paper:#FAF2E4;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(168,112,46,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(168,112,46,0.06) 0%,transparent 72%),#FAF2E4);}",
                 "simple":  ".card.m1[data-word=\"simple\"]{--mst-ink:#211E19;--mst-accent:#7B6A46;--mst-paper:#F8F3E4;--mst-hero:radial-gradient(circle,rgba(123,106,70,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E4);}",
                 "simply":  ".card.m1[data-word=\"simply\"]{--mst-ink:#211E1A;--mst-accent:#A8734A;--mst-paper:#F8F3E5;--mst-hero:radial-gradient(circle,rgba(168,115,74,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F3E5);}",
+                "sing":  ".card.m1[data-word=\"sing\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "singer":  ".card.m1[data-word=\"singer\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F5F0E2);}",
                 "sister":  ".card.m1[data-word=\"sister\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(168,121,60,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "site":  ".card.m1[data-word=\"site\"]{--mst-ink:#1B1916;--mst-accent:#8A5A32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(138,90,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",
                 "situation":  ".card.m1[data-word=\"situation\"]{--mst-ink:#F2EFE5;--mst-accent:#C89A62;--mst-paper:#1E2326;--mst-hero:#1E2326;}",
+                "ski":  ".card.m1[data-word=\"ski\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "skill":  ".card.m1[data-word=\"skill\"]{--mst-ink:#231A12;--mst-accent:#A2582F;--mst-paper:#FAF3E3;--mst-hero:repeating-linear-gradient(45deg,rgba(162,88,47,0.05) 0 2px,transparent 2px 12px),#FAF3E3);}",
                 "skirt":  ".card.m1[data-word=\"skirt\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F7F0E2);}",
                 "sky":  ".card.m1[data-word=\"sky\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
@@ -30049,6 +34024,8 @@ window.WORDS_DATA = {
                 "social":  ".card.m1[data-word=\"social\"]{--mst-ink:#1B1913;--mst-accent:#7C5A9E;--mst-paper:#F5F2E8;--mst-hero:#F5F2E8;}",
                 "sock":  ".card.m1[data-word=\"sock\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "sofa":  ".card.m1[data-word=\"sofa\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
+                "son":  ".card.m1[data-word=\"son\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
+                "sorry":  ".card.m1[data-word=\"sorry\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F0E2);}",
                 "sort":  ".card.m1[data-word=\"sort\"]{--mst-ink:#221B14;--mst-accent:#B05B33;--mst-paper:#FAF4E6;--mst-hero:repeating-linear-gradient(0deg,rgba(176,91,51,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(176,91,51,0.05) 0 1px,transparent 1px 26px),#FAF4E6);}",
                 "sound":  ".card.m1[data-word=\"sound\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "soup":  ".card.m1[data-word=\"soup\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
@@ -30070,8 +34047,10 @@ window.WORDS_DATA = {
                 "stay":  ".card.m1[data-word=\"stay\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
                 "stock":  ".card.m1[data-word=\"stock\"]{--mst-ink:#1E2420;--mst-accent:#3F5D52;--mst-paper:#F8F2E3;--mst-hero:repeating-linear-gradient(45deg,rgba(63,93,82,0.05) 0 2px,transparent 2px 12px),#F8F2E3);}",
                 "stop":  ".card.m1[data-word=\"stop\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
+                "story":  ".card.m1[data-word=\"story\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}",
                 "strategy":  ".card.m1[data-word=\"strategy\"]{--mst-ink:#1F1E18;--mst-accent:#3E5F62;--mst-paper:#F8F2E4;--mst-hero:repeating-linear-gradient(180deg,rgba(62,95,98,0.07) 0 1px,transparent 1px 22px),#F8F2E4);}",
                 "strawberry":  ".card.m1[data-word=\"strawberry\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
+                "street":  ".card.m1[data-word=\"street\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
                 "strong":  ".card.m1[data-word=\"strong\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "structure":  ".card.m1[data-word=\"structure\"]{--mst-ink:#1C2022;--mst-accent:#3D5B65;--mst-paper:#F7F3E8;--mst-hero:radial-gradient(circle,rgba(61,91,101,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F7F3E8);}",
                 "student":  ".card.m1[data-word=\"student\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
@@ -30096,12 +34075,14 @@ window.WORDS_DATA = {
                 "swim":  ".card.m1[data-word=\"swim\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "system":  ".card.m1[data-word=\"system\"]{--mst-ink:#1C1A16;--mst-accent:#A0522D;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(160,82,45,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
                 "take":  ".card.m1[data-word=\"take\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
+                "talk":  ".card.m1[data-word=\"talk\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(78,106,98,0.05) 0 2px,transparent 2px 12px),#F5F1E5);}",
                 "tall":  ".card.m1[data-word=\"tall\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "tax":  ".card.m1[data-word=\"tax\"]{--mst-ink:#1B1815;--mst-accent:#9A5B33;--mst-paper:#FBF4E8;--mst-hero:repeating-linear-gradient(45deg,rgba(154,91,51,0.05) 0 2px,transparent 2px 12px),#FBF4E8);}",
                 "taxi":  ".card.m1[data-word=\"taxi\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "tea":  ".card.m1[data-word=\"tea\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "teach":  ".card.m1[data-word=\"teach\"]{--mst-ink:#1A1B18;--mst-accent:#4A6E58;--mst-paper:#FAF4E8;--mst-hero:repeating-linear-gradient(180deg,rgba(74,110,88,0.07) 0 1px,transparent 1px 22px),#FAF4E8);}",
                 "teacher":  ".card.m1[data-word=\"teacher\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
+                "team":  ".card.m1[data-word=\"team\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(45deg,rgba(168,121,60,0.05) 0 2px,transparent 2px 12px),#F7F1E5);}",
                 "telephone":  ".card.m1[data-word=\"telephone\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F7F0E2);}",
                 "television":  ".card.m1[data-word=\"television\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "tell":  ".card.m1[data-word=\"tell\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
@@ -30118,6 +34099,7 @@ window.WORDS_DATA = {
                 "tight":  ".card.m1[data-word=\"tight\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "time":  ".card.m1[data-word=\"time\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "tired":  ".card.m1[data-word=\"tired\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
+                "toilet":  ".card.m1[data-word=\"toilet\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "tomato":  ".card.m1[data-word=\"tomato\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "tomorrow":  ".card.m1[data-word=\"tomorrow\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "tooth":  ".card.m1[data-word=\"tooth\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
@@ -30126,8 +34108,10 @@ window.WORDS_DATA = {
                 "town":  ".card.m1[data-word=\"town\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A3A;--mst-paper:#F6F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F0E2);}",
                 "train":  ".card.m1[data-word=\"train\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "transfer":  ".card.m1[data-word=\"transfer\"]{--mst-ink:#1A1E20;--mst-accent:#C8763E;--mst-paper:#F2F1EC;--mst-hero:repeating-linear-gradient(180deg,rgba(200,118,62,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F2F1EC 0 62%,rgba(200,118,62,0.2) 62% 100%));}",
+                "travel":  ".card.m1[data-word=\"travel\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "treatment":  ".card.m1[data-word=\"treatment\"]{--mst-ink:#1C2224;--mst-accent:#3E6E7E;--mst-paper:#F6F4EA;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(62,110,126,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(62,110,126,0.06) 0%,transparent 72%),#F6F4EA);}",
                 "tree":  ".card.m1[data-word=\"tree\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
+                "trip":  ".card.m1[data-word=\"trip\"]{--mst-ink:#1F1A16;--mst-accent:#7A4A5A;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F7F0E2);}",
                 "troop":  ".card.m1[data-word=\"troop\"]{--mst-ink:#191E19;--mst-accent:#4E5A48;--mst-paper:#F5F4EC;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(78,90,72,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(78,90,72,0.06) 0%,transparent 72%),#F5F4EC);}",
                 "trousers":  ".card.m1[data-word=\"trousers\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "true":  ".card.m1[data-word=\"true\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
@@ -30141,27 +34125,35 @@ window.WORDS_DATA = {
                 "unify":  ".card.m1[data-word=\"unify\"]{--mst-ink:#1C1F1B;--mst-accent:#A8792C;--mst-paper:#F4F1E7;--mst-hero:radial-gradient(circle,rgba(168,121,44,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F4F1E7 0 62%,rgba(168,121,44,0.2) 62% 100%));}",
                 "union":  ".card.m1[data-word=\"union\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "unite":  ".card.m1[data-word=\"unite\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "university":  ".card.m1[data-word=\"university\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(78,106,98,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(78,106,98,0.06) 0%,transparent 72%),#F5F1E5);}",
                 "upstairs":  ".card.m1[data-word=\"upstairs\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,58,0.05) 0 2px,transparent 2px 12px),#F6F1E4);}",
                 "use":  ".card.m1[data-word=\"use\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "value":  ".card.m1[data-word=\"value\"]{--mst-ink:#1B1916;--mst-accent:#8A6A2F;--mst-paper:#F9F2E5;--mst-hero:repeating-linear-gradient(0deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(138,106,47,0.05) 0 1px,transparent 1px 26px),#F9F2E5);}",
                 "variety":  ".card.m1[data-word=\"variety\"]{--mst-ink:#201A14;--mst-accent:#7A5A3E;--mst-paper:#F8F3E6;--mst-hero:repeating-linear-gradient(180deg,rgba(122,90,62,0.07) 0 1px,transparent 1px 22px),#F8F3E6);}",
                 "various":  ".card.m1[data-word=\"various\"]{--mst-ink:#221C14;--mst-accent:#A45E32;--mst-paper:#FAF4E7;--mst-hero:repeating-linear-gradient(180deg,rgba(164,94,50,0.07) 0 1px,transparent 1px 22px),#FAF4E7);}",
+                "vegetable":  ".card.m1[data-word=\"vegetable\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "versatile":  ".card.m1[data-word=\"versatile\"]{--mst-ink:#1C1F1C;--mst-accent:#C0392B;--mst-paper:#F5F2EA;--mst-hero:repeating-linear-gradient(180deg,rgba(192,57,43,0.07) 0 1px,transparent 1px 22px),#F5F2EA);}",
                 "version":  ".card.m1[data-word=\"version\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
+                "video":  ".card.m1[data-word=\"video\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:radial-gradient(circle,rgba(122,74,58,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E4);}",
                 "view":  ".card.m1[data-word=\"view\"]{--mst-ink:#1A1B18;--mst-accent:#4A6E5A;--mst-paper:#FAF5EA;--mst-hero:repeating-linear-gradient(45deg,rgba(74,110,90,0.05) 0 2px,transparent 2px 12px),#FAF5EA);}",
                 "village":  ".card.m1[data-word=\"village\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "visit":  ".card.m1[data-word=\"visit\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "vote":  ".card.m1[data-word=\"vote\"]{--mst-ink:#1F1A14;--mst-accent:#7A5A3A;--mst-paper:#F7F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,90,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,90,58,0.05) 0 1px,transparent 1px 26px),#F7F2E7);}",
+                "wait":  ".card.m1[data-word=\"wait\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "waiter":  ".card.m1[data-word=\"waiter\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "waitress":  ".card.m1[data-word=\"waitress\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "wake":  ".card.m1[data-word=\"wake\"]{--mst-ink:#1E1A17;--mst-accent:#A8793C;--mst-paper:#F8F2E6;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F8F2E6);}",
+                "walk":  ".card.m1[data-word=\"walk\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(0deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),#F5F1E5);}",
                 "walking":  ".card.m1[data-word=\"walking\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 100%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 100%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "wall":  ".card.m1[data-word=\"wall\"]{--mst-ink:#1C1915;--mst-accent:#A85436;--mst-paper:#F7F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,84,54,0.07) 0 1px,transparent 1px 22px),linear-gradient(104deg,#F7F0E2 0 62%,rgba(168,84,54,0.2) 62% 100%));}",
+                "warm":  ".card.m1[data-word=\"warm\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(168,121,60,0.06) 0%,transparent 72%),#F5F0E2);}",
                 "wash":  ".card.m1[data-word=\"wash\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "watch":  ".card.m1[data-word=\"watch\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "water":  ".card.m1[data-word=\"water\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "watertight":  ".card.m1[data-word=\"watertight\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
+                "way":  ".card.m1[data-word=\"way\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "weapon":  ".card.m1[data-word=\"weapon\"]{--mst-ink:#1C1816;--mst-accent:#5A5348;--mst-paper:#F6F1E5;--mst-hero:radial-gradient(circle,rgba(90,83,72,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F6F1E5);}",
+                "weather":  ".card.m1[data-word=\"weather\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F7F1E5);}",
                 "weave":  ".card.m1[data-word=\"weave\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7);}",
                 "website":  ".card.m1[data-word=\"website\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "weekend":  ".card.m1[data-word=\"weekend\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
@@ -30169,18 +34161,22 @@ window.WORDS_DATA = {
                 "wide":  ".card.m1[data-word=\"wide\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "wife":  ".card.m1[data-word=\"wife\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "window":  ".card.m1[data-word=\"window\"]{--mst-ink:#1F1B18;--mst-accent:#A8793C;--mst-paper:#F7F1E5;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(168,121,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(168,121,60,0.06) 0%,transparent 72%),#F7F1E5);}",
+                "wine":  ".card.m1[data-word=\"wine\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:radial-gradient(circle,rgba(168,121,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F0E2);}",
                 "winter":  ".card.m1[data-word=\"winter\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:radial-gradient(circle,rgba(78,106,98,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F5F1E5);}",
                 "within":  ".card.m1[data-word=\"within\"]{--mst-ink:#1C1A14;--mst-accent:#A2543C;--mst-paper:#F6F3E9;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(162,84,60,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(162,84,60,0.06) 0%,transparent 72%),#F6F3E9);}",
+                "woman":  ".card.m1[data-word=\"woman\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(0deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,58,0.05) 0 1px,transparent 1px 26px),#F6F1E4);}",
                 "wonderful":  ".card.m1[data-word=\"wonderful\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "word":  ".card.m1[data-word=\"word\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(58% 76% at 100% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7);}",
                 "worker":  ".card.m1[data-word=\"worker\"]{--mst-ink:#1F1A17;--mst-accent:#4E6A62;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(0deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(78,106,98,0.05) 0 1px,transparent 1px 26px),#F5F0E2);}",
                 "world":  ".card.m1[data-word=\"world\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
+                "write":  ".card.m1[data-word=\"write\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:radial-gradient(circle,rgba(122,74,90,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#F8F2E7);}",
                 "writer":  ".card.m1[data-word=\"writer\"]{--mst-ink:#221A14;--mst-accent:#A65A38;--mst-paper:#F9F3E5;--mst-hero:radial-gradient(58% 76% at 100% 100%,rgba(166,90,56,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 100% 100%,rgba(166,90,56,0.06) 0%,transparent 72%),#F9F3E5);}",
                 "writing":  ".card.m1[data-word=\"writing\"]{--mst-ink:#231D19;--mst-accent:#A8793C;--mst-paper:#F5F0E2;--mst-hero:repeating-linear-gradient(180deg,rgba(168,121,60,0.07) 0 1px,transparent 1px 22px),#F5F0E2);}",
                 "xenophobia":  ".card.m1[data-word=\"xenophobia\"]{--mst-ink:#1B1920;--mst-accent:#6C5B7B;--mst-paper:#EEEBEF;--mst-hero:radial-gradient(circle,rgba(108,91,123,0.06) 1px,transparent 1.4px) 0 0/11px 11px,#EEEBEF);}",
                 "yellow":  ".card.m1[data-word=\"yellow\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(45deg,rgba(122,74,90,0.05) 0 2px,transparent 2px 12px),#F8F2E7);}",
                 "yesterday":  ".card.m1[data-word=\"yesterday\"]{--mst-ink:#1F1A1C;--mst-accent:#7A4A5A;--mst-paper:#F8F2E7;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,90,0.07) 0 1px,transparent 1px 22px),#F8F2E7);}",
                 "yield":  ".card.m1[data-word=\"yield\"]{--mst-ink:#221A12;--mst-accent:#B98A3C;--mst-paper:#F6EFE0;--mst-hero:radial-gradient(circle,rgba(185,138,60,0.06) 1px,transparent 1.4px) 0 0/11px 11px,linear-gradient(104deg,#F6EFE0 0 62%,rgba(185,138,60,0.2) 62% 100%));}",
+                "young":  ".card.m1[data-word=\"young\"]{--mst-ink:#1C1A17;--mst-accent:#4E6A62;--mst-paper:#F5F1E5;--mst-hero:repeating-linear-gradient(180deg,rgba(78,106,98,0.07) 0 1px,transparent 1px 22px),#F5F1E5);}",
                 "zeal":  ".card.m1[data-word=\"zeal\"]{--mst-ink:#201311;--mst-accent:#D6402B;--mst-paper:#F8EFE7;--mst-hero:#F8EFE7;}"
             }
 };

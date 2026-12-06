@@ -1,0 +1,204 @@
+{
+  "word": "toilet",
+  "ipaUK": "ˈtɔɪlət",
+  "ipaUS": "ˈtɔɪlət",
+  "pos": "n.",
+  "gloss": "马桶 · 卫生间",
+  "skin": {
+    "name": "卫生间",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "toile（布）+ -et（小）",
+    "origin": "一小块布，后指梳洗之处",
+    "sense": "画面里那间铺着绿瓷砖的屋子"
+  },
+  "scene": {
+    "main": "卫生间里一只白色的马桶立在绿瓷砖墙前，旁边摆着盆栽和卷纸，光线干净",
+    "sub": "梳洗更衣的那间小屋",
+    "template": "toilet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toilet",
+      "p": "/ˈtɔɪlət/",
+      "m": "卫生间"
+    },
+    {
+      "pos": "n.",
+      "w": "toilets",
+      "p": "/ˈtɔɪləts/",
+      "m": "卫生间(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "bathroom",
+      "p": "/ˈbɑːθruːm/",
+      "m": "浴室"
+    },
+    {
+      "pos": "n.",
+      "w": "washroom",
+      "p": "/ˈwɒʃruːm/",
+      "m": "洗手间"
+    },
+    {
+      "pos": "n.",
+      "w": "restroom",
+      "p": "/ˈrestruːm/",
+      "m": "洗手间(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "soap",
+      "p": "/səʊp/",
+      "m": "肥皂"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the toilet",
+      "meaning": "上厕所"
+    },
+    {
+      "pattern": "public toilet",
+      "meaning": "公共厕所"
+    },
+    {
+      "pattern": "toilet paper",
+      "meaning": "卫生纸"
+    },
+    {
+      "pattern": "flush the toilet",
+      "meaning": "冲马桶"
+    },
+    {
+      "pattern": "in the toilet",
+      "meaning": "在卫生间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is at the end of the hall.",
+      "cn": "卫生间在走廊尽头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need more {{w}} paper in here.",
+      "cn": "这里需要更多卫生纸。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Excuse me, where is the {{w}}?",
+      "cn": "请问卫生间在哪里？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please flush the {{w}} after use.",
+      "cn": "用后请冲马桶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to the toilet 有冠词",
+      "text": "上厕所是 go to the toilet。",
+      "wrong": "go to toilet",
+      "right": "go to the toilet"
+    },
+    {
+      "tip": "美式用 restroom",
+      "text": "美国常用 restroom 或 bathroom。",
+      "wrong": "where is toilet",
+      "right": "where is the restroom"
+    },
+    {
+      "tip": "toilet paper 不可数",
+      "text": "卫生纸不可数。",
+      "wrong": "a toilet paper",
+      "right": "some toilet paper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toilet",
+        "卫生间",
+        "go to the toilet"
+      ],
+      [
+        "bathroom",
+        "浴室",
+        "in the bathroom"
+      ],
+      [
+        "restroom",
+        "洗手间",
+        "the public restroom"
+      ],
+      [
+        "washroom",
+        "洗手间",
+        "a clean washroom"
+      ],
+      [
+        "sink",
+        "水槽",
+        "wash at the sink"
+      ]
+    ],
+    "chant": "卫生间 toilet，浴室 bathroom，洗手间 restroom，水槽 sink。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is at the end of the hall.",
+      "answer": "toilet",
+      "hint": "卫生间"
+    },
+    {
+      "sentence": "We need more ___ paper in here.",
+      "answer": "toilet",
+      "hint": "卫生纸"
+    },
+    {
+      "sentence": "Excuse me, where is the ___?",
+      "answer": "toilet",
+      "hint": "卫生间"
+    },
+    {
+      "sentence": "Please flush the ___ after use.",
+      "answer": "toilet",
+      "hint": "马桶"
+    },
+    {
+      "sentence": "There is a public ___ nearby.",
+      "answer": "toilet",
+      "hint": "厕所"
+    }
+  ],
+  "review": [
+    "复述绿瓷砖卫生间的画面",
+    "记 toile 布 + -et 小",
+    "go to the toilet",
+    "toilet paper 不可数"
+  ],
+  "writeSample": "The {{w}} is at the end of the hall."
+}

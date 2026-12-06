@@ -1,0 +1,204 @@
+{
+  "word": "fruit",
+  "ipaUK": "fruːt",
+  "ipaUS": "fruːt",
+  "pos": "n.",
+  "gloss": "水果 · 成果",
+  "skin": {
+    "name": "水果",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fructus（果实，拉丁语）",
+    "origin": "植物结出的那部分",
+    "sense": "画面里那篮刚洗好的各色果子"
+  },
+  "scene": {
+    "main": "女孩坐在桌前，手伸进一只大篮子里摆弄水果，篮里堆着葡萄、橙子和苹果，垫着蓝白格布",
+    "sub": "植物结出的那部分",
+    "template": "fruit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "fruits",
+      "p": "/fruːts/",
+      "m": "水果(种类)"
+    },
+    {
+      "pos": "adj.",
+      "w": "fruitful",
+      "p": "/ˈfruːtfl/",
+      "m": "有成果的"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit juice",
+      "p": "/fruːt dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "harvest",
+      "p": "/ˈhɑːvɪst/",
+      "m": "收获"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fresh fruit",
+      "meaning": "新鲜水果"
+    },
+    {
+      "pattern": "a piece of fruit",
+      "meaning": "一个水果"
+    },
+    {
+      "pattern": "fruit juice",
+      "meaning": "果汁"
+    },
+    {
+      "pattern": "bear fruit",
+      "meaning": "结出成果"
+    },
+    {
+      "pattern": "tropical fruit",
+      "meaning": "热带水果"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Eating {{w}} every day is good for you.",
+      "cn": "每天吃水果对你有好处。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought some {{w}} at the market.",
+      "cn": "她在市场买了些水果。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What kind of {{w}} do you like?",
+      "cn": "你喜欢哪种水果？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their hard work finally bore {{w}}.",
+      "cn": "他们的努力终于有了成果。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "泛指水果不可数",
+      "text": "泛指时 fruit 不可数。",
+      "wrong": "many fruits 指多种",
+      "right": "much fruit"
+    },
+    {
+      "tip": "种类可数",
+      "text": "不同种类用 fruits。",
+      "wrong": "two fruit of apple",
+      "right": "two fruits"
+    },
+    {
+      "tip": "a piece of fruit",
+      "text": "一个水果用 a piece of fruit。",
+      "wrong": "a fruit",
+      "right": "a piece of fruit"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fruit",
+        "水果",
+        "fresh fruit"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "green vegetables"
+      ],
+      [
+        "berry",
+        "浆果",
+        "a red berry"
+      ],
+      [
+        "harvest",
+        "收获",
+        "a good harvest"
+      ],
+      [
+        "juice",
+        "果汁",
+        "apple juice"
+      ]
+    ],
+    "chant": "水果 fruit，蔬菜 vegetable，浆果 berry，收获 harvest。"
+  },
+  "fills": [
+    {
+      "sentence": "Eating ___ every day is good for you.",
+      "answer": "fruit",
+      "hint": "水果"
+    },
+    {
+      "sentence": "She bought some ___ at the market.",
+      "answer": "fruit",
+      "hint": "水果"
+    },
+    {
+      "sentence": "What kind of ___ do you like?",
+      "answer": "fruit",
+      "hint": "水果"
+    },
+    {
+      "sentence": "Their hard work finally bore ___.",
+      "answer": "fruit",
+      "hint": "成果"
+    },
+    {
+      "sentence": "He drank a glass of ___ juice.",
+      "answer": "fruit",
+      "hint": "果汁"
+    }
+  ],
+  "review": [
+    "复述摆弄一篮水果的画面",
+    "记拉丁语 fructus",
+    "泛指不可数 种类可数",
+    "bear fruit 结成果"
+  ],
+  "writeSample": "Eating {{w}} every day is good for you."
+}

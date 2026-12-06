@@ -1,0 +1,204 @@
+{
+  "word": "grandmother",
+  "ipaUK": "ˈɡrænmʌðə",
+  "ipaUS": "ˈɡrænmʌðər",
+  "pos": "n.",
+  "gloss": "祖母 · 外祖母",
+  "skin": {
+    "name": "祖母",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "grand（长一辈）+ mother（母亲）",
+    "origin": "母亲之上的那位长辈",
+    "sense": "画面里怀中抱着孩子的那位老人"
+  },
+  "scene": {
+    "main": "白椅子上坐着一位白发老奶奶，怀里搂着一个小婴儿，旁边一位年轻女子俯身照看",
+    "sub": "母亲之上的那一辈女性",
+    "template": "grandmother",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə/",
+      "m": "祖父"
+    },
+    {
+      "pos": "n.",
+      "w": "granddaughter",
+      "p": "/ˈɡrændɔːtə/",
+      "m": "孙女"
+    },
+    {
+      "pos": "n.",
+      "w": "grandparent",
+      "p": "/ˈɡrænpeərənt/",
+      "m": "祖父母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandma",
+      "p": "/ˈɡrænmɑː/",
+      "m": "奶奶(口语)"
+    },
+    {
+      "pos": "n.",
+      "w": "granny",
+      "p": "/ˈɡræni/",
+      "m": "奶奶(昵称)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my grandmother",
+      "meaning": "我祖母"
+    },
+    {
+      "pattern": "great-grandmother",
+      "meaning": "曾祖母"
+    },
+    {
+      "pattern": "grandmother tongue",
+      "meaning": "祖传语言"
+    },
+    {
+      "pattern": "on my grandmother side",
+      "meaning": "外祖母一方"
+    },
+    {
+      "pattern": "grandmother and granddaughter",
+      "meaning": "祖孙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} tells me stories every night.",
+      "cn": "我祖母每晚给我讲故事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We spent the holiday with my {{w}}.",
+      "cn": "我们和祖母一起过了假期。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} lives in the countryside.",
+      "cn": "她祖母住在乡下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} held the baby gently.",
+      "cn": "祖母轻轻地抱着婴儿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一个词不分开",
+      "text": "写作一个词 grandmother。",
+      "wrong": "grand mother",
+      "right": "grandmother"
+    },
+    {
+      "tip": "grand 表隔一辈",
+      "text": "祖辈加 grand。",
+      "wrong": "old mother 指祖母",
+      "right": "grandmother"
+    },
+    {
+      "tip": "great 加一辈",
+      "text": "曾祖母加 great。",
+      "wrong": "grand grandmother",
+      "right": "great-grandmother"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grandmother",
+        "祖母",
+        "my grandmother"
+      ],
+      [
+        "grandfather",
+        "祖父",
+        "my grandfather"
+      ],
+      [
+        "grandparent",
+        "祖父母",
+        "my grandparents"
+      ],
+      [
+        "mother",
+        "母亲",
+        "my mother"
+      ],
+      [
+        "aunt",
+        "姑姨",
+        "my aunt"
+      ]
+    ],
+    "chant": "祖母 grandmother，祖父 grandfather，祖父母 grandparent，曾祖母 great-grandmother。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ tells me stories every night.",
+      "answer": "grandmother",
+      "hint": "祖母"
+    },
+    {
+      "sentence": "We spent the holiday with my ___.",
+      "answer": "grandmother",
+      "hint": "祖母"
+    },
+    {
+      "sentence": "Her ___ lives in the countryside.",
+      "answer": "grandmother",
+      "hint": "祖母"
+    },
+    {
+      "sentence": "The ___ held the baby gently.",
+      "answer": "grandmother",
+      "hint": "祖母"
+    },
+    {
+      "sentence": "My ___father is a farmer.",
+      "answer": "grand",
+      "hint": "祖父"
+    }
+  ],
+  "review": [
+    "复述老奶奶抱婴儿的画面",
+    "grand 长一辈 + mother",
+    "一个词不分开",
+    "曾祖母 great-grandmother"
+  ],
+  "writeSample": "My {{w}} tells me stories every night."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "travel",
+  "ipaUK": "ˈtrævl",
+  "ipaUS": "ˈtrævl",
+  "pos": "v. · n.",
+  "gloss": "旅行 · 行进",
+  "skin": {
+    "name": "旅行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "travail（劳苦，古法语）",
+    "origin": "带着行李走远路",
+    "sense": "画面里站台上提箱等车的那位"
+  },
+  "scene": {
+    "main": "女人提着黄色行李箱站在火车站台上，一列蓝白火车停在一旁，背后是连绵的山",
+    "sub": "带着辛苦走远路",
+    "template": "travel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "travel",
+      "p": "/ˈtrævl/",
+      "m": "旅行"
+    },
+    {
+      "pos": "n.",
+      "w": "travel",
+      "p": "/ˈtrævl/",
+      "m": "旅行"
+    },
+    {
+      "pos": "n.",
+      "w": "traveller",
+      "p": "/ˈtrævələ/",
+      "m": "旅客"
+    },
+    {
+      "pos": "n.",
+      "w": "travels",
+      "p": "/ˈtrævlz/",
+      "m": "旅行(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "journey",
+      "p": "/ˈdʒɜːni/",
+      "m": "旅程"
+    },
+    {
+      "pos": "n.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "出行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "travel abroad",
+      "meaning": "出国旅行"
+    },
+    {
+      "pattern": "travel by train",
+      "meaning": "乘火车旅行"
+    },
+    {
+      "pattern": "travel agency",
+      "meaning": "旅行社"
+    },
+    {
+      "pattern": "business travel",
+      "meaning": "商务出行"
+    },
+    {
+      "pattern": "travel light",
+      "meaning": "轻装出行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They love to {{w}} around the world.",
+      "cn": "他们喜欢环游世界。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} to school by bus every day.",
+      "cn": "我每天坐公交去上学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How long did you {{w}}?",
+      "cn": "你旅行了多久？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Light {{w}}s faster than sound.",
+      "cn": "光比声音传播得快。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "travel 不可数",
+      "text": "泛指旅行不可数。",
+      "wrong": "a travel",
+      "right": "a trip"
+    },
+    {
+      "tip": "traveller 双写 l",
+      "text": "旅行者是 traveller 或 traveler。",
+      "wrong": "traveler 美式正确",
+      "right": "traveller"
+    },
+    {
+      "tip": "travel 也表传播",
+      "text": "光、声传播也用 travel。",
+      "wrong": "sound moves 也可",
+      "right": "sound travels"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "travel",
+        "旅行",
+        "travel abroad"
+      ],
+      [
+        "trip",
+        "出行",
+        "a short trip"
+      ],
+      [
+        "journey",
+        "旅程",
+        "a long journey"
+      ],
+      [
+        "tour",
+        "游览",
+        "a city tour"
+      ],
+      [
+        "voyage",
+        "航行",
+        "a sea voyage"
+      ]
+    ],
+    "chant": "旅行 travel，出行 trip，旅程 journey，游览 tour。"
+  },
+  "fills": [
+    {
+      "sentence": "They love to ___ around the world.",
+      "answer": "travel",
+      "hint": "旅行"
+    },
+    {
+      "sentence": "I ___ to school by bus every day.",
+      "answer": "travel",
+      "hint": "去"
+    },
+    {
+      "sentence": "How long did you ___?",
+      "answer": "travel",
+      "hint": "旅行"
+    },
+    {
+      "sentence": "Light ___s faster than sound.",
+      "answer": "travel",
+      "hint": "传播"
+    },
+    {
+      "sentence": "She works in a ___ agency.",
+      "answer": "travel",
+      "hint": "旅行社"
+    }
+  ],
+  "review": [
+    "复述站台提箱等车的画面",
+    "记古法语 travail 劳苦",
+    "travel 不可数",
+    "旅行者 traveller"
+  ],
+  "writeSample": "They love to {{w}} around the world."
+}

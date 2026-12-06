@@ -1,0 +1,204 @@
+{
+  "word": "difficult",
+  "ipaUK": "ˈdɪfɪkəlt",
+  "ipaUS": "ˈdɪfɪkəlt",
+  "pos": "adj.",
+  "gloss": "困难的 · 难对付的",
+  "skin": {
+    "name": "困难的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "dif-（不）+ fic（做）+ -ult",
+    "origin": "不容易做得成",
+    "sense": "画面里女人提箱吃力地上楼梯"
+  },
+  "scene": {
+    "main": "女人提着沉重的大行李箱，一步一步吃力地爬上高高的石阶，蓝天就在头顶",
+    "sub": "不容易做得成的事",
+    "template": "difficult",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "difficult",
+      "p": "/ˈdɪfɪkəlt/",
+      "m": "困难的"
+    },
+    {
+      "pos": "n.",
+      "w": "difficulty",
+      "p": "/ˈdɪfɪkəlti/",
+      "m": "困难"
+    },
+    {
+      "pos": "adv.",
+      "w": "difficultly",
+      "p": "/ˈdɪfɪkəltli/",
+      "m": "困难地"
+    },
+    {
+      "pos": "adj.",
+      "w": "easy",
+      "p": "/ˈiːzi/",
+      "m": "容易的"
+    },
+    {
+      "pos": "n.",
+      "w": "difficulties",
+      "p": "/ˈdɪfɪkəltiz/",
+      "m": "种种困难"
+    },
+    {
+      "pos": "adj.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "难的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a difficult question",
+      "meaning": "难题"
+    },
+    {
+      "pattern": "find it difficult to",
+      "meaning": "觉得难以…"
+    },
+    {
+      "pattern": "in difficulty",
+      "meaning": "处于困境"
+    },
+    {
+      "pattern": "difficult for sb",
+      "meaning": "对某人来说很难"
+    },
+    {
+      "pattern": "have difficulty in",
+      "meaning": "做…有困难"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This question is too {{w}} for me.",
+      "cn": "这个问题对我来说太难了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many students find it {{w}} to focus.",
+      "cn": "很多学生觉得难以集中注意力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He had {{w}} in finding the address.",
+      "cn": "他找那个地址遇到了困难。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The climb was {{w}} but we made it.",
+      "cn": "这次攀登很难，但我们成功了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "difficulty 是名词",
+      "text": "名词形式是 difficulty，不是 difficultness。",
+      "wrong": "meet difficultness",
+      "right": "meet difficulty"
+    },
+    {
+      "tip": "have difficulty in doing",
+      "text": "后接动名词。",
+      "wrong": "have difficulty to read",
+      "right": "have difficulty in reading"
+    },
+    {
+      "tip": "difficult 修饰事",
+      "text": "人感到难用 find it difficult。",
+      "wrong": "I am difficult",
+      "right": "I find it difficult"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "difficult",
+        "困难的",
+        "a difficult task"
+      ],
+      [
+        "hard",
+        "艰难的",
+        "a hard job"
+      ],
+      [
+        "tough",
+        "棘手的",
+        "a tough choice"
+      ],
+      [
+        "tricky",
+        "微妙的",
+        "a tricky question"
+      ],
+      [
+        "easy",
+        "容易的",
+        "an easy test"
+      ]
+    ],
+    "chant": "困难 difficult，艰难 hard，棘手 tough，容易 easy。"
+  },
+  "fills": [
+    {
+      "sentence": "This question is too ___ for me.",
+      "answer": "difficult",
+      "hint": "困难的"
+    },
+    {
+      "sentence": "Many students find it ___ to focus.",
+      "answer": "difficult",
+      "hint": "困难"
+    },
+    {
+      "sentence": "He had ___y in finding the address.",
+      "answer": "difficult",
+      "hint": "困难"
+    },
+    {
+      "sentence": "The climb was ___ but we made it.",
+      "answer": "difficult",
+      "hint": "困难的"
+    },
+    {
+      "sentence": "It is ___ for a child to lift it.",
+      "answer": "difficult",
+      "hint": "困难的"
+    }
+  ],
+  "review": [
+    "复述提箱上台阶的画面",
+    "记 dif- 不 + fic 做",
+    "名词 difficulty",
+    "have difficulty in doing"
+  ],
+  "writeSample": "This question is too {{w}} for me."
+}

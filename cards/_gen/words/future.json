@@ -1,0 +1,204 @@
+{
+  "word": "future",
+  "ipaUK": "ˈfjuːtʃə",
+  "ipaUS": "ˈfjuːtʃər",
+  "pos": "n. · adj.",
+  "gloss": "未来 · 将来的",
+  "skin": {
+    "name": "未来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "fut-（将要成为）+ -ure",
+    "origin": "还没到来但正在长成的那段",
+    "sense": "画面里蹲在田里种下的小树苗"
+  },
+  "scene": {
+    "main": "一个人蹲在田野里，把一棵小树苗放进挖好的土坑，远处已有一棵长成的大树在阳光下",
+    "sub": "尚未到来却已在生长的时间",
+    "template": "future",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "future",
+      "p": "/ˈfjuːtʃə/",
+      "m": "未来"
+    },
+    {
+      "pos": "adj.",
+      "w": "future",
+      "p": "/ˈfjuːtʃə/",
+      "m": "将来的"
+    },
+    {
+      "pos": "n.",
+      "w": "futures",
+      "p": "/ˈfjuːtʃəz/",
+      "m": "期货"
+    },
+    {
+      "pos": "n.",
+      "w": "past",
+      "p": "/pɑːst/",
+      "m": "过去"
+    },
+    {
+      "pos": "n.",
+      "w": "present",
+      "p": "/ˈpreznt/",
+      "m": "现在"
+    },
+    {
+      "pos": "adv.",
+      "w": "henceforth",
+      "p": "/ˌhensˈfɔːθ/",
+      "m": "从今以后"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the future",
+      "meaning": "将来"
+    },
+    {
+      "pattern": "future plans",
+      "meaning": "未来计划"
+    },
+    {
+      "pattern": "a bright future",
+      "meaning": "光明的前景"
+    },
+    {
+      "pattern": "for the future",
+      "meaning": "为了将来"
+    },
+    {
+      "pattern": "future generations",
+      "meaning": "后代"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Nobody knows what will happen in the {{w}}.",
+      "cn": "没人知道将来会发生什么。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should plan for the {{w}}.",
+      "cn": "我们应当为将来做打算。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a bright {{w}} ahead.",
+      "cn": "她前途光明。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} generations will remember him.",
+      "cn": "后代人会记住他。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the future 有冠词",
+      "text": "将来是 in the future。",
+      "wrong": "in future 英式指从今以后",
+      "right": "in the future"
+    },
+    {
+      "tip": "future 可作形容词",
+      "text": "将来的计划是 future plans。",
+      "wrong": "plans of future",
+      "right": "future plans"
+    },
+    {
+      "tip": "不用 will 重复",
+      "text": "in the future 本身已表将来。",
+      "wrong": "in the future I will would go",
+      "right": "in the future I will go"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "future",
+        "未来",
+        "in the future"
+      ],
+      [
+        "past",
+        "过去",
+        "in the past"
+      ],
+      [
+        "present",
+        "现在",
+        "at present"
+      ],
+      [
+        "tomorrow",
+        "明天",
+        "tomorrow morning"
+      ],
+      [
+        "destiny",
+        "命运",
+        "a shared destiny"
+      ]
+    ],
+    "chant": "过去 past，现在 present，未来 future，明天 tomorrow。"
+  },
+  "fills": [
+    {
+      "sentence": "Nobody knows what will happen in the ___.",
+      "answer": "future",
+      "hint": "未来"
+    },
+    {
+      "sentence": "We should plan for the ___.",
+      "answer": "future",
+      "hint": "将来"
+    },
+    {
+      "sentence": "She has a bright ___ ahead.",
+      "answer": "future",
+      "hint": "前途"
+    },
+    {
+      "sentence": "___ generations will remember him.",
+      "answer": "Future",
+      "hint": "后代"
+    },
+    {
+      "sentence": "These are my ___ plans.",
+      "answer": "future",
+      "hint": "未来"
+    }
+  ],
+  "review": [
+    "复述种下小树苗的画面",
+    "记 fut- 将要成为 + -ure",
+    "in the future 有冠词",
+    "future 也可作形容词"
+  ],
+  "writeSample": "Nobody knows what will happen in the {{w}}."
+}

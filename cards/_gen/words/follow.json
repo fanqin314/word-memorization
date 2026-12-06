@@ -1,0 +1,204 @@
+{
+  "word": "follow",
+  "ipaUK": "ˈfɒləʊ",
+  "ipaUS": "ˈfɑːloʊ",
+  "pos": "v.",
+  "gloss": "跟随 · 遵循",
+  "skin": {
+    "name": "跟随",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "folg-（跟随，古英语）",
+    "origin": "踩在别人后面走",
+    "sense": "画面里跟在小路前头那人后面的背包客"
+  },
+  "scene": {
+    "main": "山间小路上一个背包客牵着狗往前走，前面还有另一个人的背影，溪流在石间穿过",
+    "sub": "踩在别人后面走",
+    "template": "follow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "follow",
+      "p": "/ˈfɒləʊ/",
+      "m": "跟随"
+    },
+    {
+      "pos": "n.",
+      "w": "follower",
+      "p": "/ˈfɒləʊə/",
+      "m": "追随者"
+    },
+    {
+      "pos": "adj.",
+      "w": "following",
+      "p": "/ˈfɒləʊɪŋ/",
+      "m": "接下来的"
+    },
+    {
+      "pos": "v.",
+      "w": "followed",
+      "p": "/ˈfɒləʊd/",
+      "m": "跟随(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "lead",
+      "p": "/liːd/",
+      "m": "带领"
+    },
+    {
+      "pos": "n.",
+      "w": "pursuit",
+      "p": "/pəˈsjuːt/",
+      "m": "追赶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "follow sb",
+      "meaning": "跟着某人"
+    },
+    {
+      "pattern": "follow the rules",
+      "meaning": "遵守规则"
+    },
+    {
+      "pattern": "as follows",
+      "meaning": "如下"
+    },
+    {
+      "pattern": "follow up",
+      "meaning": "跟进"
+    },
+    {
+      "pattern": "follow the path",
+      "meaning": "沿着小路走"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The dog {{w}}ed me all the way home.",
+      "cn": "那只狗一路跟着我回家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} the safety rules.",
+      "cn": "请遵守安全规定。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Just {{w}} me, I know the way.",
+      "cn": "跟着我走，我认得路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The results are as {{w}}s.",
+      "cn": "结果如下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "follow 后不加 after",
+      "text": "跟随某人直接跟宾语。",
+      "wrong": "follow after him",
+      "right": "follow him"
+    },
+    {
+      "tip": "follow 也指遵守",
+      "text": "遵守规则用 follow。",
+      "wrong": "obey 也可",
+      "right": "follow the rules"
+    },
+    {
+      "tip": "as follows 固定",
+      "text": "如下是 as follows。",
+      "wrong": "as follow",
+      "right": "as follows"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "follow",
+        "跟随",
+        "follow me"
+      ],
+      [
+        "lead",
+        "带领",
+        "lead the way"
+      ],
+      [
+        "chase",
+        "追赶",
+        "chase the dog"
+      ],
+      [
+        "obey",
+        "服从",
+        "obey orders"
+      ],
+      [
+        "pursue",
+        "追求",
+        "pursue a goal"
+      ]
+    ],
+    "chant": "跟随 follow，带领 lead，追赶 chase，追求 pursue。"
+  },
+  "fills": [
+    {
+      "sentence": "The dog ___ed me all the way home.",
+      "answer": "follow",
+      "hint": "跟随"
+    },
+    {
+      "sentence": "Please ___ the safety rules.",
+      "answer": "follow",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "Just ___ me, I know the way.",
+      "answer": "follow",
+      "hint": "跟着"
+    },
+    {
+      "sentence": "The results are as ___s.",
+      "answer": "follow",
+      "hint": "如下"
+    },
+    {
+      "sentence": "He is a faithful ___er of the team.",
+      "answer": "follow",
+      "hint": "追随者"
+    }
+  ],
+  "review": [
+    "复述山间牵狗行走的画面",
+    "记古英语 folg-",
+    "follow 后不加 after",
+    "as follows 如下"
+  ],
+  "writeSample": "The dog {{w}}ed me all the way home."
+}

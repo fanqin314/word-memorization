@@ -1,0 +1,204 @@
+{
+  "word": "laugh",
+  "ipaUK": "lɑːf",
+  "ipaUS": "læf",
+  "pos": "v. · n.",
+  "gloss": "笑 · 大笑",
+  "skin": {
+    "name": "笑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "hlæhhan（笑，古英语拟声）",
+    "origin": "喉咙里滚出的一串声音",
+    "sense": "画面里饭桌上笑作一团的人"
+  },
+  "scene": {
+    "main": "四个人围坐在餐桌旁，其中一人正仰头大笑，其他人也跟着笑起来，暖黄吊灯悬在上方",
+    "sub": "喉咙里滚出的欢快声音",
+    "template": "laugh",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "笑"
+    },
+    {
+      "pos": "n.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "笑声"
+    },
+    {
+      "pos": "n.",
+      "w": "laughter",
+      "p": "/ˈlɑːftə/",
+      "m": "笑声"
+    },
+    {
+      "pos": "adj.",
+      "w": "laughing",
+      "p": "/ˈlɑːfɪŋ/",
+      "m": "笑着的"
+    },
+    {
+      "pos": "adv.",
+      "w": "laughingly",
+      "p": "/ˈlɑːfɪŋli/",
+      "m": "笑着说"
+    },
+    {
+      "pos": "n.",
+      "w": "laughable",
+      "p": "/ˈlɑːfəbl/",
+      "m": "可笑的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "laugh at",
+      "meaning": "嘲笑"
+    },
+    {
+      "pattern": "laugh out loud",
+      "meaning": "大声笑出来"
+    },
+    {
+      "pattern": "burst into laughter",
+      "meaning": "突然大笑"
+    },
+    {
+      "pattern": "a good laugh",
+      "meaning": "一场开心的笑"
+    },
+    {
+      "pattern": "laugh off",
+      "meaning": "一笑置之"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We all {{w}}ed at his funny story.",
+      "cn": "我们都为他有趣的故事笑了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} at others mistakes.",
+      "cn": "不要嘲笑别人的错误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The whole class burst into {{w}}ter.",
+      "cn": "全班突然大笑起来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed and said nothing.",
+      "cn": "她笑了笑，什么也没说。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "laugh at 是嘲笑",
+      "text": "at 后接被嘲笑的对象。",
+      "wrong": "laugh to him",
+      "right": "laugh at him"
+    },
+    {
+      "tip": "名词 laughter 不可数",
+      "text": "笑声不可数。",
+      "wrong": "a loud laughter",
+      "right": "loud laughter"
+    },
+    {
+      "tip": "laugh 与 smile",
+      "text": "laugh 出声，smile 只微笑。",
+      "wrong": "smile out loud",
+      "right": "laugh out loud"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "laugh",
+        "笑出声",
+        "laugh at a joke"
+      ],
+      [
+        "smile",
+        "微笑",
+        "a warm smile"
+      ],
+      [
+        "giggle",
+        "咯咯笑",
+        "giggle at it"
+      ],
+      [
+        "joke",
+        "玩笑",
+        "tell a joke"
+      ],
+      [
+        "laughter",
+        "笑声",
+        "burst into laughter"
+      ]
+    ],
+    "chant": "笑出声 laugh，微笑 smile，咯咯笑 giggle，玩笑 joke。"
+  },
+  "fills": [
+    {
+      "sentence": "We all ___ed at his funny story.",
+      "answer": "laugh",
+      "hint": "笑"
+    },
+    {
+      "sentence": "Do not ___ at others mistakes.",
+      "answer": "laugh",
+      "hint": "嘲笑"
+    },
+    {
+      "sentence": "The whole class burst into ___ter.",
+      "answer": "laugh",
+      "hint": "笑声"
+    },
+    {
+      "sentence": "She ___ed and said nothing.",
+      "answer": "laugh",
+      "hint": "笑"
+    },
+    {
+      "sentence": "He told a ___able joke.",
+      "answer": "laugh",
+      "hint": "可笑"
+    }
+  ],
+  "review": [
+    "复述餐桌大笑的画面",
+    "记古英语拟声词",
+    "laugh at 是嘲笑",
+    "名词 laughter 不可数"
+  ],
+  "writeSample": "We all {{w}}ed at his funny story."
+}

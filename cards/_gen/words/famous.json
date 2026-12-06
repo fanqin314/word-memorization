@@ -1,0 +1,204 @@
+{
+  "word": "famous",
+  "ipaUK": "ˈfeɪməs",
+  "ipaUS": "ˈfeɪməs",
+  "pos": "adj.",
+  "gloss": "著名的 · 出名的",
+  "skin": {
+    "name": "著名的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "fam-（名声）+ -ous",
+    "origin": "名声传得很远的",
+    "sense": "画面里闪光灯下的那个身影"
+  },
+  "scene": {
+    "main": "剧场门前铺着红毯，一个穿黑裙的女人在相机闪光中站定，周围挤满举着相机的人",
+    "sub": "名声传遍四方",
+    "template": "famous",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "famous",
+      "p": "/ˈfeɪməs/",
+      "m": "著名的"
+    },
+    {
+      "pos": "n.",
+      "w": "fame",
+      "p": "/feɪm/",
+      "m": "名声"
+    },
+    {
+      "pos": "adv.",
+      "w": "famously",
+      "p": "/ˈfeɪməsli/",
+      "m": "著名地"
+    },
+    {
+      "pos": "adj.",
+      "w": "well-known",
+      "p": "/ˌwel ˈnəʊn/",
+      "m": "有名的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unknown",
+      "p": "/ˌʌnˈnəʊn/",
+      "m": "无名的"
+    },
+    {
+      "pos": "n.",
+      "w": "celebrity",
+      "p": "/səˈlebrəti/",
+      "m": "名人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be famous for",
+      "meaning": "因…而闻名"
+    },
+    {
+      "pattern": "be famous as",
+      "meaning": "作为…而闻名"
+    },
+    {
+      "pattern": "a famous writer",
+      "meaning": "著名作家"
+    },
+    {
+      "pattern": "world-famous",
+      "meaning": "世界闻名"
+    },
+    {
+      "pattern": "famous all over the world",
+      "meaning": "举世闻名"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This city is {{w}} for its old bridges.",
+      "cn": "这座城市以古桥闻名。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He became {{w}} at a young age.",
+      "cn": "他年纪轻轻就出名了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is a {{w}} singer in our country.",
+      "cn": "她是我们国家的著名歌手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The town is {{w}} as a holiday resort.",
+      "cn": "这个镇作为度假胜地而闻名。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "famous for 与 famous as",
+      "text": "for 接原因，as 接身份。",
+      "wrong": "famous as its bridges",
+      "right": "famous for its bridges"
+    },
+    {
+      "tip": "famous 修饰人",
+      "text": "人出名用 famous，不用 fame。",
+      "wrong": "He is fame",
+      "right": "He is famous"
+    },
+    {
+      "tip": "比较级用 more",
+      "text": "famous 是多音节词。",
+      "wrong": "famouser",
+      "right": "more famous"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "famous",
+        "著名的",
+        "a famous writer"
+      ],
+      [
+        "well-known",
+        "有名的",
+        "a well-known place"
+      ],
+      [
+        "popular",
+        "受欢迎的",
+        "a popular song"
+      ],
+      [
+        "celebrated",
+        "享有盛名的",
+        "a celebrated artist"
+      ],
+      [
+        "unknown",
+        "无名的",
+        "an unknown actor"
+      ]
+    ],
+    "chant": "著名 famous，有名 well-known，受欢迎 popular，无名 unknown。"
+  },
+  "fills": [
+    {
+      "sentence": "This city is ___ for its old bridges.",
+      "answer": "famous",
+      "hint": "闻名"
+    },
+    {
+      "sentence": "He became ___ at a young age.",
+      "answer": "famous",
+      "hint": "出名"
+    },
+    {
+      "sentence": "She is a ___ singer in our country.",
+      "answer": "famous",
+      "hint": "著名"
+    },
+    {
+      "sentence": "The town is ___ as a holiday resort.",
+      "answer": "famous",
+      "hint": "闻名"
+    },
+    {
+      "sentence": "It is a world-___ brand.",
+      "answer": "famous",
+      "hint": "闻名"
+    }
+  ],
+  "review": [
+    "复述红毯闪光灯的画面",
+    "记 fam- 名声 + -ous",
+    "famous for 因…闻名",
+    "比较级 more famous"
+  ],
+  "writeSample": "This city is {{w}} for its old bridges."
+}

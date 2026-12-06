@@ -1,0 +1,204 @@
+{
+  "word": "phone",
+  "ipaUK": "fəʊn",
+  "ipaUS": "foʊn",
+  "pos": "n. · v.",
+  "gloss": "电话 · 打电话",
+  "skin": {
+    "name": "电话",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "phon（声音，希腊语）",
+    "origin": "传声音的那台机器",
+    "sense": "画面里贴在耳边的那只手机"
+  },
+  "scene": {
+    "main": "女人在厨房里一手叉腰，一手把手机贴在耳边说话，台面上摆着碗碟和水果",
+    "sub": "传声音的机器",
+    "template": "phone",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "电话"
+    },
+    {
+      "pos": "v.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "打电话"
+    },
+    {
+      "pos": "n.",
+      "w": "telephone",
+      "p": "/ˈtelɪfəʊn/",
+      "m": "电话"
+    },
+    {
+      "pos": "n.",
+      "w": "mobile phone",
+      "p": "/ˈməʊbaɪl fəʊn/",
+      "m": "手机"
+    },
+    {
+      "pos": "n.",
+      "w": "phone call",
+      "p": "/fəʊn kɔːl/",
+      "m": "一通电话"
+    },
+    {
+      "pos": "n.",
+      "w": "headphone",
+      "p": "/ˈhedfəʊn/",
+      "m": "耳机"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the phone",
+      "meaning": "在打电话"
+    },
+    {
+      "pattern": "phone number",
+      "meaning": "电话号码"
+    },
+    {
+      "pattern": "make a phone call",
+      "meaning": "打个电话"
+    },
+    {
+      "pattern": "answer the phone",
+      "meaning": "接电话"
+    },
+    {
+      "pattern": "phone sb up",
+      "meaning": "给某人打电话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is talking on the {{w}}.",
+      "cn": "她正在打电话。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} me when you arrive.",
+      "cn": "到了给我打电话。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I have your {{w}} number?",
+      "cn": "能给我你的电话号码吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d the hospital at once.",
+      "cn": "他立刻给医院打了电话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on the phone 有冠词",
+      "text": "在打电话用 on the phone。",
+      "wrong": "in the phone",
+      "right": "on the phone"
+    },
+    {
+      "tip": "phone sb 双宾",
+      "text": "给某人打电话是 phone sb。",
+      "wrong": "phone to him",
+      "right": "phone him"
+    },
+    {
+      "tip": "phone 与 telephone",
+      "text": "telephone 更正式。",
+      "wrong": "a phone box 英式",
+      "right": "a telephone box"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "phone",
+        "电话",
+        "on the phone"
+      ],
+      [
+        "telephone",
+        "电话(正式)",
+        "a telephone call"
+      ],
+      [
+        "mobile",
+        "手机",
+        "a mobile phone"
+      ],
+      [
+        "call",
+        "通话",
+        "make a call"
+      ],
+      [
+        "ring",
+        "铃响",
+        "the phone is ringing"
+      ]
+    ],
+    "chant": "电话 phone，手机 mobile，通话 call，铃响 ring。"
+  },
+  "fills": [
+    {
+      "sentence": "She is talking on the ___.",
+      "answer": "phone",
+      "hint": "电话"
+    },
+    {
+      "sentence": "Please ___ me when you arrive.",
+      "answer": "phone",
+      "hint": "打电话"
+    },
+    {
+      "sentence": "Can I have your ___ number?",
+      "answer": "phone",
+      "hint": "电话"
+    },
+    {
+      "sentence": "He ___d the hospital at once.",
+      "answer": "phone",
+      "hint": "打电话"
+    },
+    {
+      "sentence": "I missed your ___ call.",
+      "answer": "phone",
+      "hint": "电话"
+    }
+  ],
+  "review": [
+    "复述厨房打电话的画面",
+    "记希腊语 phon 声音",
+    "on the phone",
+    "phone sb 不加 to"
+  ],
+  "writeSample": "She is talking on the {{w}}."
+}

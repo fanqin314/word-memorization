@@ -1,0 +1,204 @@
+{
+  "word": "ice",
+  "ipaUK": "aɪs",
+  "ipaUS": "aɪs",
+  "pos": "n.",
+  "gloss": "冰",
+  "skin": {
+    "name": "冰",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "is-（冰，古英语）",
+    "origin": "水冻成的硬块",
+    "sense": "画面里杯中碰响的那几块冰"
+  },
+  "scene": {
+    "main": "一只玻璃杯里装着几块晶莹的冰块，杯壁凝着水珠，整幅画面浸在清冷的蓝色里",
+    "sub": "水冻结成的硬块",
+    "template": "ice",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ice",
+      "p": "/aɪs/",
+      "m": "冰"
+    },
+    {
+      "pos": "adj.",
+      "w": "icy",
+      "p": "/ˈaɪsi/",
+      "m": "冰冷的"
+    },
+    {
+      "pos": "v.",
+      "w": "freeze",
+      "p": "/friːz/",
+      "m": "结冰"
+    },
+    {
+      "pos": "n.",
+      "w": "iceberg",
+      "p": "/ˈaɪsbɜːɡ/",
+      "m": "冰山"
+    },
+    {
+      "pos": "n.",
+      "w": "ice cream",
+      "p": "/ˌaɪs ˈkriːm/",
+      "m": "冰淇淋"
+    },
+    {
+      "pos": "n.",
+      "w": "icicle",
+      "p": "/ˈaɪsɪkl/",
+      "m": "冰柱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ice cream",
+      "meaning": "冰淇淋"
+    },
+    {
+      "pattern": "a piece of ice",
+      "meaning": "一块冰"
+    },
+    {
+      "pattern": "ice water",
+      "meaning": "冰水"
+    },
+    {
+      "pattern": "break the ice",
+      "meaning": "打破僵局"
+    },
+    {
+      "pattern": "on thin ice",
+      "meaning": "如履薄冰"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put some {{w}} in his drink.",
+      "cn": "他往饮料里放了些冰。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The lake is covered with {{w}} in winter.",
+      "cn": "冬天湖面结满了冰。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like {{w}} in your water?",
+      "cn": "你的水里要加冰吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her hands were as cold as {{w}}.",
+      "cn": "她的手冷得像冰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ice 不可数",
+      "text": "冰不可数，用 a piece of。",
+      "wrong": "an ice",
+      "right": "a piece of ice"
+    },
+    {
+      "tip": "icy 是形容词",
+      "text": "冰冷的是 icy。",
+      "wrong": "an ice road",
+      "right": "an icy road"
+    },
+    {
+      "tip": "ice cream 两词",
+      "text": "冰淇淋写作两个词。",
+      "wrong": "icecream",
+      "right": "ice cream"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ice",
+        "冰",
+        "a piece of ice"
+      ],
+      [
+        "snow",
+        "雪",
+        "heavy snow"
+      ],
+      [
+        "frost",
+        "霜",
+        "morning frost"
+      ],
+      [
+        "freeze",
+        "结冰",
+        "freeze at zero"
+      ],
+      [
+        "steam",
+        "蒸汽",
+        "hot steam"
+      ]
+    ],
+    "chant": "冰 ice，雪 snow，霜 frost，蒸汽 steam。"
+  },
+  "fills": [
+    {
+      "sentence": "He put some ___ in his drink.",
+      "answer": "ice",
+      "hint": "冰"
+    },
+    {
+      "sentence": "The lake is covered with ___ in winter.",
+      "answer": "ice",
+      "hint": "冰"
+    },
+    {
+      "sentence": "Would you like ___ in your water?",
+      "answer": "ice",
+      "hint": "冰"
+    },
+    {
+      "sentence": "Her hands were as cold as ___.",
+      "answer": "ice",
+      "hint": "冰"
+    },
+    {
+      "sentence": "The road was ___y this morning.",
+      "answer": "ice",
+      "hint": "冰"
+    }
+  ],
+  "review": [
+    "复述杯中冰块的画面",
+    "记古英语 is 冰",
+    "ice 不可数 用 a piece of",
+    "形容词是 icy"
+  ],
+  "writeSample": "He put some {{w}} in his drink."
+}

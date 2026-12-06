@@ -1,0 +1,204 @@
+{
+  "word": "weather",
+  "ipaUK": "ˈweðə",
+  "ipaUS": "ˈweðər",
+  "pos": "n.",
+  "gloss": "天气",
+  "skin": {
+    "name": "天气",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "weder（天气，古英语）",
+    "origin": "天上刮风下雨的那一套",
+    "sense": "画面里被风吹翻的那把伞"
+  },
+  "scene": {
+    "main": "风雨里一个女人撑着被吹翻的伞在树下走，橙红色的伞面向上翻起，树叶被风卷着飞",
+    "sub": "天上那刮风下雨的一套",
+    "template": "weather",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "weather",
+      "p": "/ˈweðə/",
+      "m": "天气"
+    },
+    {
+      "pos": "n.",
+      "w": "climate",
+      "p": "/ˈklaɪmət/",
+      "m": "气候"
+    },
+    {
+      "pos": "adj.",
+      "w": "sunny",
+      "p": "/ˈsʌni/",
+      "m": "晴朗的"
+    },
+    {
+      "pos": "adj.",
+      "w": "rainy",
+      "p": "/ˈreɪni/",
+      "m": "下雨的"
+    },
+    {
+      "pos": "adj.",
+      "w": "windy",
+      "p": "/ˈwɪndi/",
+      "m": "刮风的"
+    },
+    {
+      "pos": "adj.",
+      "w": "cloudy",
+      "p": "/ˈklaʊdi/",
+      "m": "多云的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "weather forecast",
+      "meaning": "天气预报"
+    },
+    {
+      "pattern": "bad weather",
+      "meaning": "坏天气"
+    },
+    {
+      "pattern": "weather report",
+      "meaning": "天气报告"
+    },
+    {
+      "pattern": "fine weather",
+      "meaning": "好天气"
+    },
+    {
+      "pattern": "under the weather",
+      "meaning": "身体不适"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is fine today.",
+      "cn": "今天天气很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What is the {{w}} like in your city?",
+      "cn": "你所在城市的天气怎么样？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will be rainy tomorrow.",
+      "cn": "明天天气有雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bad {{w}} delayed our flight.",
+      "cn": "坏天气延误了我们的航班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "weather 不可数",
+      "text": "天气不可数，不加 a。",
+      "wrong": "a fine weather",
+      "right": "fine weather"
+    },
+    {
+      "tip": "weather 与 whether",
+      "text": "weather 天气，whether 是否。",
+      "wrong": "I wonder the weather he comes",
+      "right": "I wonder whether he comes"
+    },
+    {
+      "tip": "weather 与 climate",
+      "text": "weather 短期，climate 长期。",
+      "wrong": "the weather of the region 指长期",
+      "right": "the climate of the region"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weather",
+        "天气",
+        "fine weather"
+      ],
+      [
+        "climate",
+        "气候",
+        "a mild climate"
+      ],
+      [
+        "forecast",
+        "预报",
+        "the weather forecast"
+      ],
+      [
+        "temperature",
+        "温度",
+        "a high temperature"
+      ],
+      [
+        "storm",
+        "暴风雨",
+        "a heavy storm"
+      ]
+    ],
+    "chant": "天气 weather，气候 climate，预报 forecast，暴风雨 storm。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is fine today.",
+      "answer": "weather",
+      "hint": "天气"
+    },
+    {
+      "sentence": "What is the ___ like in your city?",
+      "answer": "weather",
+      "hint": "天气"
+    },
+    {
+      "sentence": "The ___ will be rainy tomorrow.",
+      "answer": "weather",
+      "hint": "天气"
+    },
+    {
+      "sentence": "Bad ___ delayed our flight.",
+      "answer": "weather",
+      "hint": "天气"
+    },
+    {
+      "sentence": "We watched the ___ forecast.",
+      "answer": "weather",
+      "hint": "天气"
+    }
+  ],
+  "review": [
+    "复述风把伞吹翻的画面",
+    "记古英语 weder",
+    "weather 不可数",
+    "weather 与 whether 不同"
+  ],
+  "writeSample": "The {{w}} is fine today."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "dictionary",
+  "ipaUK": "ˈdɪkʃənri",
+  "ipaUS": "ˈdɪkʃəneri",
+  "pos": "n.",
+  "gloss": "词典 · 字典",
+  "skin": {
+    "name": "词典",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "dict-（说）+ -ion + -ary",
+    "origin": "把词的说法收在一起的东西",
+    "sense": "画面里摊开在膝上的那本厚书"
+  },
+  "scene": {
+    "main": "女孩坐在草地上，膝上摊开一本厚厚的大书，手指顺着书页往下找词，暖阳照在纸面上",
+    "sub": "把词的说法收在一起的书",
+    "template": "dictionary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dictionary",
+      "p": "/ˈdɪkʃənri/",
+      "m": "词典"
+    },
+    {
+      "pos": "n.",
+      "w": "dictionaries",
+      "p": "/ˈdɪkʃənriz/",
+      "m": "词典(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "词"
+    },
+    {
+      "pos": "n.",
+      "w": "entry",
+      "p": "/ˈentri/",
+      "m": "词条"
+    },
+    {
+      "pos": "n.",
+      "w": "definition",
+      "p": "/ˌdefɪˈnɪʃn/",
+      "m": "释义"
+    },
+    {
+      "pos": "n.",
+      "w": "vocabulary",
+      "p": "/vəˈkæbjələri/",
+      "m": "词汇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "look up in a dictionary",
+      "meaning": "在词典里查"
+    },
+    {
+      "pattern": "an English dictionary",
+      "meaning": "英语词典"
+    },
+    {
+      "pattern": "an online dictionary",
+      "meaning": "在线词典"
+    },
+    {
+      "pattern": "a dictionary entry",
+      "meaning": "词典词条"
+    },
+    {
+      "pattern": "consult a dictionary",
+      "meaning": "查词典"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Look up the word in your {{w}}.",
+      "cn": "在你的词典里查这个词。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} has over fifty thousand words.",
+      "cn": "这部词典有五万多词。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "May I use your {{w}} for a moment?",
+      "cn": "我能借用一下你的词典吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She always keeps a {{w}} on her desk.",
+      "cn": "她桌上总放着一本词典。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "查词典用 look up",
+      "text": "查词是 look up a word in a dictionary。",
+      "wrong": "look a word on the dictionary",
+      "right": "look up a word in the dictionary"
+    },
+    {
+      "tip": "复数是 dictionaries",
+      "text": "复数变 y 为 ies。",
+      "wrong": "dictionarys",
+      "right": "dictionaries"
+    },
+    {
+      "tip": "dictionary 是书",
+      "text": "解释词义的是 dictionary，词汇量是 vocabulary。",
+      "wrong": "my dictionary is small 指词汇量",
+      "right": "my vocabulary is small"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dictionary",
+        "词典",
+        "an English dictionary"
+      ],
+      [
+        "vocabulary",
+        "词汇",
+        "a large vocabulary"
+      ],
+      [
+        "encyclopedia",
+        "百科全书",
+        "a children encyclopedia"
+      ],
+      [
+        "glossary",
+        "词汇表",
+        "a glossary of terms"
+      ],
+      [
+        "thesaurus",
+        "同义词词典",
+        "use a thesaurus"
+      ]
+    ],
+    "chant": "词典 dictionary，词汇 vocabulary，词条 entry，释义 definition。"
+  },
+  "fills": [
+    {
+      "sentence": "Look up the word in your ___.",
+      "answer": "dictionary",
+      "hint": "词典"
+    },
+    {
+      "sentence": "This ___ has over fifty thousand words.",
+      "answer": "dictionary",
+      "hint": "词典"
+    },
+    {
+      "sentence": "May I use your ___ for a moment?",
+      "answer": "dictionary",
+      "hint": "词典"
+    },
+    {
+      "sentence": "She always keeps a ___ on her desk.",
+      "answer": "dictionary",
+      "hint": "词典"
+    },
+    {
+      "sentence": "I checked the ___ entry for this word.",
+      "answer": "dictionary",
+      "hint": "词典"
+    }
+  ],
+  "review": [
+    "复述草地摊开厚书的画面",
+    "记 dict- 说 + -ary",
+    "查词典 look up",
+    "复数 dictionaries"
+  ],
+  "writeSample": "Look up the word in your {{w}}."
+}

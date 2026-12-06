@@ -1,0 +1,204 @@
+{
+  "word": "son",
+  "ipaUK": "sʌn",
+  "ipaUS": "sʌn",
+  "pos": "n.",
+  "gloss": "儿子",
+  "skin": {
+    "name": "儿子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sunu（儿子，古英语）",
+    "origin": "家里那一辈的男孩",
+    "sense": "画面里湖边走着的那一家三口"
+  },
+  "scene": {
+    "main": "一家三口沿着湖边小路走，孩子在中间牵着父母的手，母亲穿红裙，远处是山和水",
+    "sub": "自己所生的男孩",
+    "template": "son",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    },
+    {
+      "pos": "n.",
+      "w": "sons",
+      "p": "/sʌnz/",
+      "m": "儿子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "daughter",
+      "p": "/ˈdɔːtə/",
+      "m": "女儿"
+    },
+    {
+      "pos": "n.",
+      "w": "grandson",
+      "p": "/ˈɡrænsʌn/",
+      "m": "孙子"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "n.",
+      "w": "father",
+      "p": "/ˈfɑːðə/",
+      "m": "父亲"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my son",
+      "meaning": "我儿子"
+    },
+    {
+      "pattern": "the only son",
+      "meaning": "独子"
+    },
+    {
+      "pattern": "son-in-law",
+      "meaning": "女婿"
+    },
+    {
+      "pattern": "eldest son",
+      "meaning": "长子"
+    },
+    {
+      "pattern": "like father like son",
+      "meaning": "有其父必有其子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their {{w}} is at primary school.",
+      "cn": "他们的儿子在上小学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He walked by the lake with his {{w}}.",
+      "cn": "他和儿子沿着湖边散步。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} wants to be a doctor.",
+      "cn": "我儿子想当医生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old man has two {{w}}s.",
+      "cn": "老人有两个儿子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "son 与 sun 同音",
+      "text": "son 儿子，sun 太阳。",
+      "wrong": "the son is bright",
+      "right": "the sun is bright"
+    },
+    {
+      "tip": "复数是 sons",
+      "text": "复数加 s。",
+      "wrong": "two son",
+      "right": "two sons"
+    },
+    {
+      "tip": "daughter 是女儿",
+      "text": "女儿是 daughter。",
+      "wrong": "my girl son",
+      "right": "my daughter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "son",
+        "儿子",
+        "my son"
+      ],
+      [
+        "daughter",
+        "女儿",
+        "my daughter"
+      ],
+      [
+        "child",
+        "孩子",
+        "an only child"
+      ],
+      [
+        "grandson",
+        "孙子",
+        "my grandson"
+      ],
+      [
+        "nephew",
+        "侄子",
+        "my nephew"
+      ]
+    ],
+    "chant": "儿子 son，女儿 daughter，孩子 child，孙子 grandson。"
+  },
+  "fills": [
+    {
+      "sentence": "Their ___ is at primary school.",
+      "answer": "son",
+      "hint": "儿子"
+    },
+    {
+      "sentence": "He walked by the lake with his ___.",
+      "answer": "son",
+      "hint": "儿子"
+    },
+    {
+      "sentence": "My ___ wants to be a doctor.",
+      "answer": "son",
+      "hint": "儿子"
+    },
+    {
+      "sentence": "The old man has two ___s.",
+      "answer": "son",
+      "hint": "儿子"
+    },
+    {
+      "sentence": "My ___ter is a nurse.",
+      "answer": "daugh",
+      "hint": "女儿"
+    }
+  ],
+  "review": [
+    "复述湖边一家三口的画面",
+    "记古英语 sunu",
+    "与 sun 同音",
+    "儿子 son 女儿 daughter"
+  ],
+  "writeSample": "Their {{w}} is at primary school."
+}

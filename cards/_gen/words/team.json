@@ -1,0 +1,204 @@
+{
+  "word": "team",
+  "ipaUK": "tiːm",
+  "ipaUS": "tiːm",
+  "pos": "n.",
+  "gloss": "队 · 团队",
+  "skin": {
+    "name": "队",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "team（一队拉车的牲口，古英语）",
+    "origin": "同拉一辆车的一群",
+    "sense": "画面里三个球员搭肩围成一圈"
+  },
+  "scene": {
+    "main": "体育馆里三个穿蓝色球衣的篮球运动员弯身搭肩围成一圈，头顶灯光照着他们",
+    "sub": "同拉一辆车的一群牲口",
+    "template": "team",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队"
+    },
+    {
+      "pos": "n.",
+      "w": "teams",
+      "p": "/tiːmz/",
+      "m": "队(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "teammate",
+      "p": "/ˈtiːmmeɪt/",
+      "m": "队友"
+    },
+    {
+      "pos": "n.",
+      "w": "teamwork",
+      "p": "/ˈtiːmwɜːk/",
+      "m": "协作"
+    },
+    {
+      "pos": "adj.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "团队的"
+    },
+    {
+      "pos": "n.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "小组"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a football team",
+      "meaning": "足球队"
+    },
+    {
+      "pattern": "team spirit",
+      "meaning": "团队精神"
+    },
+    {
+      "pattern": "team up with",
+      "meaning": "与…合作"
+    },
+    {
+      "pattern": "a team of",
+      "meaning": "一组…"
+    },
+    {
+      "pattern": "on the team",
+      "meaning": "在队里"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} won the match yesterday.",
+      "cn": "我们队昨天赢了比赛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}}work is the key to success.",
+      "cn": "良好的协作是成功的关键。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is the best player on the {{w}}.",
+      "cn": "他是队里最好的球员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two schools {{w}}ed up for the project.",
+      "cn": "两所学校合作开展这个项目。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "team 作主语看整体",
+      "text": "team 作整体时谓语用单数。",
+      "wrong": "The team are winning all the time 作整体",
+      "right": "The team is winning"
+    },
+    {
+      "tip": "member 用 on",
+      "text": "是队里一员用 on the team。",
+      "wrong": "in the team",
+      "right": "on the team"
+    },
+    {
+      "tip": "teamwork 不可数",
+      "text": "协作不可数。",
+      "wrong": "a good teamwork",
+      "right": "good teamwork"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "team",
+        "队",
+        "a strong team"
+      ],
+      [
+        "group",
+        "小组",
+        "a study group"
+      ],
+      [
+        "club",
+        "俱乐部",
+        "a sports club"
+      ],
+      [
+        "squad",
+        "小队",
+        "the whole squad"
+      ],
+      [
+        "crew",
+        "全体船员",
+        "the ship crew"
+      ]
+    ],
+    "chant": "队 team，小组 group，俱乐部 club，小队 squad。"
+  },
+  "fills": [
+    {
+      "sentence": "Our ___ won the match yesterday.",
+      "answer": "team",
+      "hint": "队"
+    },
+    {
+      "sentence": "Good ___work is the key to success.",
+      "answer": "team",
+      "hint": "协作"
+    },
+    {
+      "sentence": "He is the best player on the ___.",
+      "answer": "team",
+      "hint": "队"
+    },
+    {
+      "sentence": "The two schools ___ed up for the project.",
+      "answer": "team",
+      "hint": "合作"
+    },
+    {
+      "sentence": "She is my ___mate.",
+      "answer": "team",
+      "hint": "队友"
+    }
+  ],
+  "review": [
+    "复述三人搭肩围圈的画面",
+    "记古英语 team 一队牲口",
+    "on the team",
+    "teamwork 不可数"
+  ],
+  "writeSample": "Our {{w}} won the match yesterday."
+}

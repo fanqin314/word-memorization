@@ -1,0 +1,204 @@
+{
+  "word": "lion",
+  "ipaUK": "ˈlaɪən",
+  "ipaUS": "ˈlaɪən",
+  "pos": "n.",
+  "gloss": "狮子",
+  "skin": {
+    "name": "狮子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "leo（狮子，拉丁语）",
+    "origin": "草原上鬃毛蓬起的大猫",
+    "sense": "画面里金色草原上趴着的那一对"
+  },
+  "scene": {
+    "main": "一头鬃毛浓密的雄狮和一头母狮并排趴在金色草原上，远处是低矮的灌木和落日光",
+    "sub": "鬃毛蓬起的大型猫科动物",
+    "template": "lion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lion",
+      "p": "/ˈlaɪən/",
+      "m": "狮子"
+    },
+    {
+      "pos": "n.",
+      "w": "lions",
+      "p": "/ˈlaɪənz/",
+      "m": "狮子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "lioness",
+      "p": "/ˈlaɪənes/",
+      "m": "母狮"
+    },
+    {
+      "pos": "n.",
+      "w": "cub",
+      "p": "/kʌb/",
+      "m": "幼兽"
+    },
+    {
+      "pos": "adj.",
+      "w": "leonine",
+      "p": "/ˈliːənaɪn/",
+      "m": "狮子般的"
+    },
+    {
+      "pos": "n.",
+      "w": "tiger",
+      "p": "/ˈtaɪɡə/",
+      "m": "老虎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a lion cub",
+      "meaning": "幼狮"
+    },
+    {
+      "pattern": "the lion share",
+      "meaning": "最大的一份"
+    },
+    {
+      "pattern": "lion heart",
+      "meaning": "勇猛的心"
+    },
+    {
+      "pattern": "a pride of lions",
+      "meaning": "一群狮子"
+    },
+    {
+      "pattern": "as brave as a lion",
+      "meaning": "勇猛如狮"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is the king of animals.",
+      "cn": "狮子是百兽之王。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We saw two {{w}}s at the zoo.",
+      "cn": "我们在动物园看到两头狮子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}}ess protects her cubs.",
+      "cn": "母狮保护她的幼崽。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} was resting under the tree.",
+      "cn": "一头狮子在树下休息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "母狮是 lioness",
+      "text": "母狮用 lioness。",
+      "wrong": "a female lion 也可",
+      "right": "a lioness"
+    },
+    {
+      "tip": "复数是 lions",
+      "text": "复数加 s。",
+      "wrong": "two lion",
+      "right": "two lions"
+    },
+    {
+      "tip": "lion 的习语",
+      "text": "the lion share 指最大份额。",
+      "wrong": "the lion part",
+      "right": "the lion share"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lion",
+        "狮子",
+        "a male lion"
+      ],
+      [
+        "tiger",
+        "老虎",
+        "a striped tiger"
+      ],
+      [
+        "leopard",
+        "豹",
+        "a spotted leopard"
+      ],
+      [
+        "lioness",
+        "母狮",
+        "a proud lioness"
+      ],
+      [
+        "cub",
+        "幼兽",
+        "a lion cub"
+      ]
+    ],
+    "chant": "狮子 lion，老虎 tiger，豹 leopard，母狮 lioness。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is the king of animals.",
+      "answer": "lion",
+      "hint": "狮子"
+    },
+    {
+      "sentence": "We saw two ___s at the zoo.",
+      "answer": "lion",
+      "hint": "狮子"
+    },
+    {
+      "sentence": "The ___ess protects her cubs.",
+      "answer": "lion",
+      "hint": "母狮"
+    },
+    {
+      "sentence": "A ___ was resting under the tree.",
+      "answer": "lion",
+      "hint": "狮子"
+    },
+    {
+      "sentence": "He took the ___ share of the money.",
+      "answer": "lion",
+      "hint": "最大"
+    }
+  ],
+  "review": [
+    "复述草原上两头狮子",
+    "记拉丁语 leo",
+    "母狮 lioness",
+    "习语 the lion share"
+  ],
+  "writeSample": "The {{w}} is the king of animals."
+}

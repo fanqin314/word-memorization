@@ -1,0 +1,204 @@
+{
+  "word": "cook",
+  "ipaUK": "kʊk",
+  "ipaUS": "kʊk",
+  "pos": "v. · n.",
+  "gloss": "烹调 · 厨师",
+  "skin": {
+    "name": "烹饪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "coc（厨师，拉丁语 coquus）",
+    "origin": "把生的弄成能吃的",
+    "sense": "画面里灶台前搅锅的那位"
+  },
+  "scene": {
+    "main": "女人站在灶台前，一手扶着锅柄，一手用木勺搅动锅里的炖菜，旁边摆着切好的蔬菜",
+    "sub": "把生的变成能吃的",
+    "template": "cook",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cook",
+      "p": "/kʊk/",
+      "m": "烹调"
+    },
+    {
+      "pos": "n.",
+      "w": "cook",
+      "p": "/kʊk/",
+      "m": "厨师"
+    },
+    {
+      "pos": "n.",
+      "w": "cooker",
+      "p": "/ˈkʊkə/",
+      "m": "炉灶"
+    },
+    {
+      "pos": "n.",
+      "w": "cooking",
+      "p": "/ˈkʊkɪŋ/",
+      "m": "烹饪"
+    },
+    {
+      "pos": "n.",
+      "w": "cookbook",
+      "p": "/ˈkʊkbʊk/",
+      "m": "食谱"
+    },
+    {
+      "pos": "n.",
+      "w": "chef",
+      "p": "/ʃef/",
+      "m": "主厨"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cook dinner",
+      "meaning": "做晚饭"
+    },
+    {
+      "pattern": "cook for sb",
+      "meaning": "为某人做饭"
+    },
+    {
+      "pattern": "cook up",
+      "meaning": "编造"
+    },
+    {
+      "pattern": "a good cook",
+      "meaning": "好厨师"
+    },
+    {
+      "pattern": "cooking oil",
+      "meaning": "食用油"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My mother {{w}}s dinner every evening.",
+      "cn": "我妈妈每天傍晚做晚饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is a very good {{w}}.",
+      "cn": "他是个很棒的厨师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is going to {{w}} tonight?",
+      "cn": "今晚谁做饭？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed us a wonderful meal.",
+      "cn": "她给我们做了一顿美味。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cook 与 cooker",
+      "text": "做饭的人是 cook，炉子是 cooker。",
+      "wrong": "a good cooker 指人",
+      "right": "a good cook"
+    },
+    {
+      "tip": "过去式 cooked",
+      "text": "过去式加 ed。",
+      "wrong": "cookd",
+      "right": "cooked"
+    },
+    {
+      "tip": "cook 后可接双宾",
+      "text": "给某人做饭是 cook sb sth。",
+      "wrong": "cook to me",
+      "right": "cook me dinner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cook",
+        "烹调",
+        "cook dinner"
+      ],
+      [
+        "chef",
+        "主厨",
+        "a hotel chef"
+      ],
+      [
+        "bake",
+        "烘烤",
+        "bake bread"
+      ],
+      [
+        "boil",
+        "煮",
+        "boil water"
+      ],
+      [
+        "fry",
+        "煎",
+        "fry an egg"
+      ]
+    ],
+    "chant": "烹饪 cook，主厨 chef，烘烤 bake，煎 fry。"
+  },
+  "fills": [
+    {
+      "sentence": "My mother ___s dinner every evening.",
+      "answer": "cook",
+      "hint": "做"
+    },
+    {
+      "sentence": "He is a very good ___.",
+      "answer": "cook",
+      "hint": "厨师"
+    },
+    {
+      "sentence": "Who is going to ___ tonight?",
+      "answer": "cook",
+      "hint": "做饭"
+    },
+    {
+      "sentence": "She ___ed us a wonderful meal.",
+      "answer": "cook",
+      "hint": "做"
+    },
+    {
+      "sentence": "Please pass the ___book.",
+      "answer": "cook",
+      "hint": "食谱"
+    }
+  ],
+  "review": [
+    "复述灶台前搅锅的画面",
+    "记拉丁语 coquus",
+    "cook 人 cooker 炉子",
+    "cook sb sth 给某人做"
+  ],
+  "writeSample": "My mother {{w}}s dinner every evening."
+}
