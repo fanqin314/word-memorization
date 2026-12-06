@@ -1,0 +1,204 @@
+{
+  "word": "holiday",
+  "ipaUK": "ˈhɒlədeɪ",
+  "ipaUS": "ˈhɑːlədeɪ",
+  "pos": "n.",
+  "gloss": "假日 · 假期 · 节日",
+  "skin": {
+    "name": "海滩上的遮阳伞",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 halig dæg（神圣的日子）",
+    "origin": "holy 神圣＋day 日子：原本指节日",
+    "sense": "不上班不上学的日子"
+  },
+  "scene": {
+    "main": "海边沙滩，两把条纹遮阳伞撑开，两个人躺在伞下的躺椅上，不远处的孩子在浅水里玩，海面亮闪闪",
+    "sub": "不用上班的那几天",
+    "template": "holiday",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "holiday",
+      "p": "/ˈhɒlədeɪ/",
+      "m": "假期"
+    },
+    {
+      "pos": "n.",
+      "w": "vacation",
+      "p": "/vəˈkeɪʃn/",
+      "m": "假期（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "festival",
+      "p": "/ˈfestɪvl/",
+      "m": "节日"
+    },
+    {
+      "pos": "adj.",
+      "w": "holy",
+      "p": "/ˈhəʊli/",
+      "m": "神圣的"
+    },
+    {
+      "pos": "n.",
+      "w": "day",
+      "p": "/deɪ/",
+      "m": "日子"
+    },
+    {
+      "pos": "n.",
+      "w": "break",
+      "p": "/breɪk/",
+      "m": "休假"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go on holiday",
+      "meaning": "去度假"
+    },
+    {
+      "pattern": "summer holiday",
+      "meaning": "暑假"
+    },
+    {
+      "pattern": "public holiday",
+      "meaning": "公共假日"
+    },
+    {
+      "pattern": "holiday trip",
+      "meaning": "假期旅行"
+    },
+    {
+      "pattern": "Happy holidays!",
+      "meaning": "节日快乐！"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went to the beach for our {{w}}.",
+      "cn": "我们假期去了海边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The summer {{w}} is coming.",
+      "cn": "暑假快到了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where are you going for your {{w}}?",
+      "cn": "你假期去哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Monday is a public holiday.",
+      "cn": "周一是公共假日。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式美式不同",
+      "text": "英式常说 holiday，美式常说 vacation。",
+      "wrong": "on vacation（英式少见）",
+      "right": "on holiday"
+    },
+    {
+      "tip": "去度假用 go on",
+      "text": "go on holiday，中间不加 a。",
+      "wrong": "go on a holiday",
+      "right": "go on holiday"
+    },
+    {
+      "tip": "复数 holidays 表「放假期间」",
+      "text": "the school holidays 指学校放假那段。",
+      "wrong": "（提示）",
+      "right": "the summer holidays"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "holiday",
+        "假日（英）",
+        "go on holiday"
+      ],
+      [
+        "vacation",
+        "假期（美）",
+        "go on vacation"
+      ],
+      [
+        "festival",
+        "节日（庆典）",
+        "a music festival"
+      ],
+      [
+        "break",
+        "休假（工间）",
+        "a coffee break"
+      ],
+      [
+        "trip",
+        "旅行",
+        "a weekend trip"
+      ]
+    ],
+    "chant": "假日 holiday（英），假期 vacation（美），节日 festival，休息 break，旅行 trip。"
+  },
+  "fills": [
+    {
+      "sentence": "We went to the beach for our ___.",
+      "answer": "holiday",
+      "hint": "假期"
+    },
+    {
+      "sentence": "The summer ___ is coming.",
+      "answer": "holiday",
+      "hint": "暑假"
+    },
+    {
+      "sentence": "Where are you going for your ___?",
+      "answer": "holiday",
+      "hint": "假期"
+    },
+    {
+      "sentence": "Monday is a public ___.",
+      "answer": "holiday",
+      "hint": "公共假日"
+    },
+    {
+      "sentence": "Americans say “on ___”.",
+      "answer": "vacation",
+      "hint": "假期（美）"
+    }
+  ],
+  "review": [
+    "复述海滩遮阳伞躺椅的画面",
+    "记 holy day 神圣的日子＝节日",
+    "英 holiday 美 vacation",
+    "记住 go on holiday"
+  ],
+  "writeSample": "On a sunny beach two striped umbrellas stand open, two people recline in chairs beneath them, and a child plays in the shallow water while the sea glitters."
+}

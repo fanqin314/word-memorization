@@ -1,0 +1,204 @@
+{
+  "word": "night",
+  "ipaUK": "naɪt",
+  "ipaUS": "naɪt",
+  "pos": "n.",
+  "gloss": "夜晚 · 夜里",
+  "skin": {
+    "name": "湖边两人看月亮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "古英语 niht（夜）",
+    "origin": "niht 夜：天黑下来的那段时间",
+    "sense": "天黑之后"
+  },
+  "scene": {
+    "main": "夜色下，湖边摆着两把椅子，两个人并肩坐着看天上弯月和星星，远处山影沉沉，水面映着一点微光",
+    "sub": "天黑下来的那段时间",
+    "template": "night",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "adj.",
+      "w": "nightly",
+      "p": "/ˈnaɪtli/",
+      "m": "每晚的"
+    },
+    {
+      "pos": "n.",
+      "w": "midnight",
+      "p": "/ˈmɪdnaɪt/",
+      "m": "午夜"
+    },
+    {
+      "pos": "n.",
+      "w": "nightmare",
+      "p": "/ˈnaɪtmeə(r)/",
+      "m": "噩梦"
+    },
+    {
+      "pos": "n.",
+      "w": "tonight",
+      "p": "/təˈnaɪt/",
+      "m": "今晚"
+    },
+    {
+      "pos": "adj.",
+      "w": "nocturnal",
+      "p": "/nɒkˈtɜːnl/",
+      "m": "夜行的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at night",
+      "meaning": "在夜里"
+    },
+    {
+      "pattern": "good night",
+      "meaning": "晚安"
+    },
+    {
+      "pattern": "night sky",
+      "meaning": "夜空"
+    },
+    {
+      "pattern": "all night",
+      "meaning": "整夜"
+    },
+    {
+      "pattern": "night shift",
+      "meaning": "夜班"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sat by the lake at {{w}}.",
+      "cn": "他们夜里坐在湖边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} sky was full of stars.",
+      "cn": "夜空满是星星。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Good {{w}}! See you tomorrow.",
+      "cn": "晚安！明天见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He works the night shift.",
+      "cn": "他上夜班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at night 与 in the night",
+      "text": "一般「在夜里」用 at night。",
+      "wrong": "in night",
+      "right": "at night"
+    },
+    {
+      "tip": "tonight 不加介词",
+      "text": "tonight 本身是副词，不加 at。",
+      "wrong": "at tonight",
+      "right": "tonight"
+    },
+    {
+      "tip": "good night 是告别",
+      "text": "good night 晚上分别时说；good evening 是见面时。",
+      "wrong": "Good evening（睡前告别）",
+      "right": "Good night"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ],
+      [
+        "evening",
+        "傍晚",
+        "in the evening"
+      ],
+      [
+        "midnight",
+        "午夜",
+        "at midnight"
+      ],
+      [
+        "tonight",
+        "今晚",
+        "tonight"
+      ],
+      [
+        "dark",
+        "黑暗（形容词）",
+        "It is dark"
+      ]
+    ],
+    "chant": "夜晚 night，傍晚 evening，午夜 midnight，今晚 tonight，黑 dark。"
+  },
+  "fills": [
+    {
+      "sentence": "They sat by the lake at ___.",
+      "answer": "night",
+      "hint": "夜里"
+    },
+    {
+      "sentence": "The ___ sky was full of stars.",
+      "answer": "night",
+      "hint": "夜空"
+    },
+    {
+      "sentence": "___! See you tomorrow.",
+      "answer": "Good night",
+      "hint": "晚安"
+    },
+    {
+      "sentence": "He works the ___ shift.",
+      "answer": "night",
+      "hint": "夜班"
+    },
+    {
+      "sentence": "We met in the ___.",
+      "answer": "evening",
+      "hint": "傍晚"
+    }
+  ],
+  "review": [
+    "复述湖边两人看月亮的画面",
+    "记 niht＝天黑那段时间",
+    "at night 不加 in",
+    "分清 good night / good evening"
+  ],
+  "writeSample": "Under the night sky two people sit side by side in chairs by a lake, watching a crescent moon and stars, dark hills behind and a glimmer on the water."
+}

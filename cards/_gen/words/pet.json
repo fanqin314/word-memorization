@@ -1,0 +1,204 @@
+{
+  "word": "pet",
+  "ipaUK": "pet",
+  "ipaUS": "pet",
+  "pos": "n.",
+  "gloss": "宠物 · 宠儿",
+  "skin": {
+    "name": "沙发上抱着的小家伙",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "dots",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "原指「受宠的小动物」",
+    "origin": "pet 宠：被宠着养的小东西",
+    "sense": "抱在怀里疼的小家伙"
+  },
+  "scene": {
+    "main": "客厅沙发上，女士穿着橘色上衣，怀里搂着一只小东西，低头看着它，沙发靠垫是绿蓝拼色，旁边有落地灯",
+    "sub": "抱在怀里疼的小家伙",
+    "template": "pet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pet",
+      "p": "/pet/",
+      "m": "宠物"
+    },
+    {
+      "pos": "n.",
+      "w": "puppy",
+      "p": "/ˈpʌpi/",
+      "m": "小狗"
+    },
+    {
+      "pos": "n.",
+      "w": "kitten",
+      "p": "/ˈkɪtn/",
+      "m": "小猫"
+    },
+    {
+      "pos": "v.",
+      "w": "pet",
+      "p": "/pet/",
+      "m": "抚摸"
+    },
+    {
+      "pos": "n.",
+      "w": "owner",
+      "p": "/ˈəʊnə(r)/",
+      "m": "主人"
+    },
+    {
+      "pos": "adj.",
+      "w": "tame",
+      "p": "/teɪm/",
+      "m": "驯服的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep a pet",
+      "meaning": "养宠物"
+    },
+    {
+      "pattern": "pet shop",
+      "meaning": "宠物店"
+    },
+    {
+      "pattern": "a pet dog",
+      "meaning": "宠物狗"
+    },
+    {
+      "pattern": "pet owner",
+      "meaning": "宠物主人"
+    },
+    {
+      "pattern": "pet care",
+      "meaning": "宠物护理"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She keeps a {{w}} at home.",
+      "cn": "她在家养了只宠物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My {{w}} is a little cat.",
+      "cn": "我的宠物是小猫。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have a {{w}}?",
+      "cn": "你养宠物吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He petted the dog gently.",
+      "cn": "他轻轻抚摸那条狗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pet 可作动词",
+      "text": "pet 作动词是「抚摸」，过去式 petted。",
+      "wrong": "pat the dog（用 pet 更贴）",
+      "right": "pet the dog"
+    },
+    {
+      "tip": "keep 表「养」",
+      "text": "养宠物用 keep a pet 或 have a pet。",
+      "wrong": "raise a pet（少用）",
+      "right": "keep a pet"
+    },
+    {
+      "tip": "宠物主人是 owner",
+      "text": "pet owner，不说 pet’s man。",
+      "wrong": "pet father",
+      "right": "pet owner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pet",
+        "宠物",
+        "keep a pet"
+      ],
+      [
+        "puppy",
+        "小狗",
+        "a cute puppy"
+      ],
+      [
+        "kitten",
+        "小猫",
+        "a tiny kitten"
+      ],
+      [
+        "owner",
+        "主人",
+        "a pet owner"
+      ],
+      [
+        "tame",
+        "驯服的",
+        "a tame bird"
+      ]
+    ],
+    "chant": "宠物 pet，小狗 puppy，小猫 kitten，主人 owner，驯服 tame。"
+  },
+  "fills": [
+    {
+      "sentence": "She keeps a ___ at home.",
+      "answer": "pet",
+      "hint": "宠物"
+    },
+    {
+      "sentence": "My ___ is a little cat.",
+      "answer": "pet",
+      "hint": "宠物"
+    },
+    {
+      "sentence": "He ___ted the dog gently.",
+      "answer": "petted",
+      "hint": "抚摸"
+    },
+    {
+      "sentence": "Do you have a ___?",
+      "answer": "pet",
+      "hint": "宠物"
+    },
+    {
+      "sentence": "The bird is quite ___.",
+      "answer": "tame",
+      "hint": "驯服的"
+    }
+  ],
+  "review": [
+    "复述女士沙发上抱小家伙的画面",
+    "记 pet＝被宠着的小东西",
+    "pet 可作动词＝抚摸",
+    "记住 keep a pet"
+  ],
+  "writeSample": "On the living-room sofa a woman in an orange top cradles a small creature against her, looking down at it, green and blue cushions and a floor lamp nearby."
+}

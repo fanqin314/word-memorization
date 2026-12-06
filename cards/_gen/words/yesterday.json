@@ -1,0 +1,204 @@
+{
+  "word": "yesterday",
+  "ipaUK": "ˈjestədeɪ",
+  "ipaUS": "ˈjestərdeɪ",
+  "pos": "adv.",
+  "gloss": "昨天 · 往日",
+  "skin": {
+    "name": "回忆泡泡里那天的日落",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "ripple",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 geostran dæg（昨天的日子）",
+    "origin": "giestron 昨天＋dæg 日子：过去的那一天",
+    "sense": "已经过去的那一天"
+  },
+  "scene": {
+    "main": "女士坐在窗边沙发上，望着窗外出神，头顶浮着一个圆圆的回忆泡泡，里面是她前几天坐在海边看日落的样子",
+    "sub": "已经过去的那一天",
+    "template": "yesterday",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "yesterday",
+      "p": "/ˈjestədeɪ/",
+      "m": "昨天"
+    },
+    {
+      "pos": "n.",
+      "w": "yesterday",
+      "p": "/ˈjestədeɪ/",
+      "m": "往日"
+    },
+    {
+      "pos": "adv.",
+      "w": "today",
+      "p": "/təˈdeɪ/",
+      "m": "今天"
+    },
+    {
+      "pos": "adv.",
+      "w": "tomorrow",
+      "p": "/təˈmɒrəʊ/",
+      "m": "明天"
+    },
+    {
+      "pos": "adj.",
+      "w": "former",
+      "p": "/ˈfɔːmə(r)/",
+      "m": "从前的"
+    },
+    {
+      "pos": "adv.",
+      "w": "ago",
+      "p": "/əˈɡəʊ/",
+      "m": "以前"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "yesterday morning",
+      "meaning": "昨天早上"
+    },
+    {
+      "pattern": "the day before yesterday",
+      "meaning": "前天"
+    },
+    {
+      "pattern": "yesterday afternoon",
+      "meaning": "昨天下午"
+    },
+    {
+      "pattern": "only yesterday",
+      "meaning": "就在昨天"
+    },
+    {
+      "pattern": "since yesterday",
+      "meaning": "从昨天起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I saw her {{w}}.",
+      "cn": "我昨天见到她了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} was a busy day.",
+      "cn": "昨天是忙碌的一天。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where were you {{w}}?",
+      "cn": "你昨天在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The letter arrived the day before yesterday.",
+      "cn": "信是前天到的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "yesterday 作副词不加介词",
+      "text": "yesterday 本身含时间，不加 on/at。",
+      "wrong": "on yesterday",
+      "right": "yesterday"
+    },
+    {
+      "tip": "作名词可加冠词",
+      "text": "yesterday 作名词时可以说 a yesterday。",
+      "wrong": "a yesterday（作副词）",
+      "right": "yesterday"
+    },
+    {
+      "tip": "前天是 the day before yesterday",
+      "text": "固定说法，别直译 the day before。",
+      "wrong": "the day before",
+      "right": "the day before yesterday"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "yesterday",
+        "昨天",
+        "yesterday morning"
+      ],
+      [
+        "today",
+        "今天",
+        "today"
+      ],
+      [
+        "tomorrow",
+        "明天",
+        "tomorrow"
+      ],
+      [
+        "ago",
+        "以前（时间段前）",
+        "two days ago"
+      ],
+      [
+        "former",
+        "从前的（形容词）",
+        "a former student"
+      ]
+    ],
+    "chant": "昨天 yesterday，今天 today，明天 tomorrow，以前 ago，从前的 former。"
+  },
+  "fills": [
+    {
+      "sentence": "I saw her ___.",
+      "answer": "yesterday",
+      "hint": "昨天"
+    },
+    {
+      "sentence": "___ was a busy day.",
+      "answer": "yesterday",
+      "hint": "昨天（名词）"
+    },
+    {
+      "sentence": "The letter arrived the day before ___.",
+      "answer": "yesterday",
+      "hint": "前天"
+    },
+    {
+      "sentence": "He left two days ___.",
+      "answer": "ago",
+      "hint": "两天前"
+    },
+    {
+      "sentence": "She is a ___ student.",
+      "answer": "former",
+      "hint": "从前的"
+    }
+  ],
+  "review": [
+    "复述女士头顶回忆泡泡的画面",
+    "记 geostran dæg＝过去那天",
+    "yesterday 作副词不加介词",
+    "记住 the day before yesterday"
+  ],
+  "writeSample": "A woman sits on a sofa by the window, gazing out, and above her floats a round memory bubble showing her watching the sunset at the sea days earlier."
+}

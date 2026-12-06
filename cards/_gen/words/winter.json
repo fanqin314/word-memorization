@@ -1,0 +1,204 @@
+{
+  "word": "winter",
+  "ipaUK": "ˈwɪntə(r)",
+  "ipaUS": "ˈwɪntər",
+  "pos": "n.",
+  "gloss": "冬天 · 冬季",
+  "skin": {
+    "name": "雪地里堆雪人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 winter（冬）",
+    "origin": "winter 冬：一年里最冷的那季",
+    "sense": "天冷下雪的那季"
+  },
+  "scene": {
+    "main": "雪后的空地，两个孩子在堆雪人，雪人圆圆的身子已经成形，戴着帽子，旁边一个小一点的雪球像是在做另一个，四周是光秃秃的树和覆雪的小屋",
+    "sub": "一年里最冷的那季",
+    "template": "winter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "winter",
+      "p": "/ˈwɪntə(r)/",
+      "m": "冬天"
+    },
+    {
+      "pos": "adj.",
+      "w": "wintry",
+      "p": "/ˈwɪntri/",
+      "m": "冬天的、寒冷"
+    },
+    {
+      "pos": "n.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "雪"
+    },
+    {
+      "pos": "n.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "春天"
+    },
+    {
+      "pos": "n.",
+      "w": "summer",
+      "p": "/ˈsʌmə(r)/",
+      "m": "夏天"
+    },
+    {
+      "pos": "n.",
+      "w": "autumn",
+      "p": "/ˈɔːtəm/",
+      "m": "秋天"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in winter",
+      "meaning": "在冬天"
+    },
+    {
+      "pattern": "winter holiday",
+      "meaning": "寒假"
+    },
+    {
+      "pattern": "winter sports",
+      "meaning": "冬季运动"
+    },
+    {
+      "pattern": "cold winter",
+      "meaning": "寒冬"
+    },
+    {
+      "pattern": "winter coat",
+      "meaning": "冬装外套"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It snows a lot in {{w}}.",
+      "cn": "冬天常下雪。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is my favourite season.",
+      "cn": "冬天是我最喜欢的季节。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Bundle up, it is {{w}}.",
+      "cn": "穿暖点，冬天了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children built a snowman.",
+      "cn": "孩子们堆了个雪人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in winter 不加冠词",
+      "text": "泛指季节用 in winter；特指那年才用 in the winter。",
+      "wrong": "in the winter（泛指）",
+      "right": "in winter"
+    },
+    {
+      "tip": "四季顺序",
+      "text": "spring / summer / autumn / winter。",
+      "wrong": "（提示）",
+      "right": "winter 是第四季"
+    },
+    {
+      "tip": "美式秋天是 fall",
+      "text": "autumn 英式，fall 美式。",
+      "wrong": "（提示）",
+      "right": "autumn / fall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "winter",
+        "冬天",
+        "in winter"
+      ],
+      [
+        "spring",
+        "春天",
+        "in spring"
+      ],
+      [
+        "summer",
+        "夏天",
+        "in summer"
+      ],
+      [
+        "autumn",
+        "秋天（英）",
+        "in autumn"
+      ],
+      [
+        "snow",
+        "雪",
+        "heavy snow"
+      ]
+    ],
+    "chant": "冬 winter，春 spring，夏 summer，秋 autumn（美 fall），雪 snow。"
+  },
+  "fills": [
+    {
+      "sentence": "It snows a lot in ___.",
+      "answer": "winter",
+      "hint": "冬天"
+    },
+    {
+      "sentence": "___ is my favourite season.",
+      "answer": "winter",
+      "hint": "冬天"
+    },
+    {
+      "sentence": "The children built a ___.",
+      "answer": "snowman",
+      "hint": "雪人"
+    },
+    {
+      "sentence": "Flowers bloom in ___.",
+      "answer": "spring",
+      "hint": "春天"
+    },
+    {
+      "sentence": "Americans say “___” for autumn.",
+      "answer": "fall",
+      "hint": "秋天（美）"
+    }
+  ],
+  "review": [
+    "复述雪地堆雪人的画面",
+    "记 winter＝最冷的那季",
+    "in winter 泛指不加冠词",
+    "记住四季顺序"
+  ],
+  "writeSample": "In a snow-covered clearing two children build a snowman, its round body already shaped and a hat on top, a smaller snowball nearby, bare trees and snowy roofs around."
+}

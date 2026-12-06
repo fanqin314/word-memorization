@@ -1,0 +1,204 @@
+{
+  "word": "fire",
+  "ipaUK": "ˈfaɪə(r)",
+  "ipaUS": "ˈfaɪər",
+  "pos": "n.",
+  "gloss": "火 · 篝火 · 火灾",
+  "skin": {
+    "name": "夜里围坐的篝火",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古英语 fyr（火）",
+    "origin": "fyr 火：烧起来发光发热的东西",
+    "sense": "烧起来的那一团"
+  },
+  "scene": {
+    "main": "夜里的空地，一堆篝火烧得正旺，火苗往上蹿，几个人围着火坐下，火光把他们的脸和旁边的桌子照暖",
+    "sub": "烧起来的那一团",
+    "template": "fire",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fire",
+      "p": "/ˈfaɪə(r)/",
+      "m": "火"
+    },
+    {
+      "pos": "v.",
+      "w": "fire",
+      "p": "/ˈfaɪə(r)/",
+      "m": "开火、解雇"
+    },
+    {
+      "pos": "n.",
+      "w": "fireplace",
+      "p": "/ˈfaɪəpleɪs/",
+      "m": "壁炉"
+    },
+    {
+      "pos": "n.",
+      "w": "fireman",
+      "p": "/ˈfaɪəmən/",
+      "m": "消防员"
+    },
+    {
+      "pos": "adj.",
+      "w": "fiery",
+      "p": "/ˈfaɪəri/",
+      "m": "火热的"
+    },
+    {
+      "pos": "n.",
+      "w": "bonfire",
+      "p": "/ˈbɒnfaɪə/",
+      "m": "篝火"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a fire",
+      "meaning": "生火"
+    },
+    {
+      "pattern": "set fire to",
+      "meaning": "放火烧"
+    },
+    {
+      "pattern": "fire station",
+      "meaning": "消防站"
+    },
+    {
+      "pattern": "catch fire",
+      "meaning": "着火"
+    },
+    {
+      "pattern": "fire alarm",
+      "meaning": "火警"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sat around the {{w}}.",
+      "cn": "他们围坐在篝火旁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The house caught {{w}}.",
+      "cn": "房子着火了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Call the fire brigade!",
+      "cn": "叫消防队！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made a fire to keep warm.",
+      "cn": "他生火取暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "着火用 catch fire",
+      "text": "catch fire 不加冠词；set fire to 才加。",
+      "wrong": "catch a fire",
+      "right": "catch fire"
+    },
+    {
+      "tip": "fire 作动词",
+      "text": "fire 可表「开枪/解雇」。",
+      "wrong": "fire at the target",
+      "right": "fire at the target（开枪）"
+    },
+    {
+      "tip": "fireman 复数",
+      "text": "fireman → firemen。",
+      "wrong": "firemans",
+      "right": "firemen"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fire",
+        "火",
+        "make a fire"
+      ],
+      [
+        "flame",
+        "火焰",
+        "a bright flame"
+      ],
+      [
+        "smoke",
+        "烟",
+        "thick smoke"
+      ],
+      [
+        "bonfire",
+        "篝火",
+        "a big bonfire"
+      ],
+      [
+        "heat",
+        "热",
+        "the heat of the sun"
+      ]
+    ],
+    "chant": "火 fire，火焰 flame，烟 smoke，篝火 bonfire，热 heat。"
+  },
+  "fills": [
+    {
+      "sentence": "They sat around the ___.",
+      "answer": "fire",
+      "hint": "篝火"
+    },
+    {
+      "sentence": "The house caught ___.",
+      "answer": "fire",
+      "hint": "着火"
+    },
+    {
+      "sentence": "He made a ___ to keep warm.",
+      "answer": "fire",
+      "hint": "生火"
+    },
+    {
+      "sentence": "A bright ___ rose up.",
+      "answer": "flame",
+      "hint": "火焰"
+    },
+    {
+      "sentence": "Thick ___ filled the room.",
+      "answer": "smoke",
+      "hint": "烟"
+    }
+  ],
+  "review": [
+    "复述夜里围坐篝火的画面",
+    "记 fyr＝烧起来的一团",
+    "catch fire 不加冠词",
+    "fire 可作动词开枪/解雇"
+  ],
+  "writeSample": "In a clearing at night a bonfire burns brightly, flames leaping upward, several people seated around it and the firelight warming their faces and a nearby table."
+}

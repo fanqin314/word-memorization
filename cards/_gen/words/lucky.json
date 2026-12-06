@@ -1,0 +1,204 @@
+{
+  "word": "lucky",
+  "ipaUK": "ˈlʌki",
+  "ipaUS": "ˈlʌki",
+  "pos": "adj.",
+  "gloss": "幸运的 · 运气好的",
+  "skin": {
+    "name": "正好赶上那辆车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 hluk（运气）← lot（抽签）",
+    "origin": "lot 抽签：抽到好签就是走运",
+    "sense": "抽到了好签"
+  },
+  "scene": {
+    "main": "车站边，女士朝一辆刚停下的车快步走去，脸上带着笑，一只手扬起来，像是正好赶上了这班车",
+    "sub": "正好赶上，运气不错",
+    "template": "lucky",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "lucky",
+      "p": "/ˈlʌki/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    },
+    {
+      "pos": "adv.",
+      "w": "luckily",
+      "p": "/ˈlʌkɪli/",
+      "m": "幸运地"
+    },
+    {
+      "pos": "n.",
+      "w": "lottery",
+      "p": "/ˈlɒtəri/",
+      "m": "彩票"
+    },
+    {
+      "pos": "adj.",
+      "w": "fortunate",
+      "p": "/ˈfɔːtʃənət/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "n.",
+      "w": "chance",
+      "p": "/tʃɑːns/",
+      "m": "机会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be lucky",
+      "meaning": "幸运"
+    },
+    {
+      "pattern": "lucky day",
+      "meaning": "幸运日"
+    },
+    {
+      "pattern": "good luck",
+      "meaning": "祝好运"
+    },
+    {
+      "pattern": "lucky enough",
+      "meaning": "足够幸运"
+    },
+    {
+      "pattern": "feel lucky",
+      "meaning": "觉得走运"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You are {{w}} to catch the bus.",
+      "cn": "你真幸运赶上了公交。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was a {{w}} day for us.",
+      "cn": "对我们那是幸运的一天。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Good {{w}} with your exam!",
+      "cn": "祝你考试好运！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Luckily, the rain stopped.",
+      "cn": "幸运的是雨停了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lucky 形容词 luck 名词",
+      "text": "be lucky 用形容词；good luck 用名词。",
+      "wrong": "good lucky",
+      "right": "good luck"
+    },
+    {
+      "tip": "祝福语用 luck",
+      "text": "Good luck! 不用 How lucky。",
+      "wrong": "How lucky for you!（少用）",
+      "right": "Good luck!"
+    },
+    {
+      "tip": "luckily 放句首",
+      "text": "Luckily, ... ＝幸运的是。",
+      "wrong": "Lucky, the rain stopped.",
+      "right": "Luckily, the rain stopped."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lucky",
+        "幸运的",
+        "be lucky"
+      ],
+      [
+        "luck",
+        "运气（名词）",
+        "good luck"
+      ],
+      [
+        "fortunate",
+        "幸运的（正式）",
+        "a fortunate man"
+      ],
+      [
+        "chance",
+        "机会",
+        "a good chance"
+      ],
+      [
+        "lottery",
+        "彩票",
+        "win the lottery"
+      ]
+    ],
+    "chant": "幸运的 lucky，运气 luck，幸运地 luckily，机会 chance，彩票 lottery。"
+  },
+  "fills": [
+    {
+      "sentence": "You are ___ to catch the bus.",
+      "answer": "lucky",
+      "hint": "幸运的"
+    },
+    {
+      "sentence": "___ with your exam!",
+      "answer": "Good luck",
+      "hint": "祝好运"
+    },
+    {
+      "sentence": "___, the rain stopped.",
+      "answer": "Luckily",
+      "hint": "幸运地"
+    },
+    {
+      "sentence": "It was a ___ day for us.",
+      "answer": "lucky",
+      "hint": "幸运的"
+    },
+    {
+      "sentence": "He won the ___.",
+      "answer": "lottery",
+      "hint": "彩票"
+    }
+  ],
+  "review": [
+    "复述女士赶上车的画面",
+    "记 lot 抽签＝抽到好签",
+    "lucky 形容词 luck 名词",
+    "记住 Good luck!"
+  ],
+  "writeSample": "At the stop a woman walks briskly toward a vehicle that has just drawn up, smiling with one hand raised, as if she has caught it just in time."
+}

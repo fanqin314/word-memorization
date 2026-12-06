@@ -1,0 +1,204 @@
+{
+  "word": "front",
+  "ipaUK": "frʌnt",
+  "ipaUS": "frʌnt",
+  "pos": "n.",
+  "gloss": "前面 · 前部",
+  "skin": {
+    "name": "巴士正面朝前",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 frons（前额）",
+    "origin": "frons 前额：身体朝前的那一面",
+    "sense": "朝前的一面"
+  },
+  "scene": {
+    "main": "一辆复古巴士正对着镜头停在山景前，车头两盏圆灯和挡风玻璃正对着人，车身的正面完整露出来",
+    "sub": "朝前的那一面",
+    "template": "front",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "front",
+      "p": "/frʌnt/",
+      "m": "前面"
+    },
+    {
+      "pos": "adj.",
+      "w": "front",
+      "p": "/frʌnt/",
+      "m": "前面的"
+    },
+    {
+      "pos": "n.",
+      "w": "forehead",
+      "p": "/ˈfɔːhed/",
+      "m": "前额"
+    },
+    {
+      "pos": "n.",
+      "w": "frontier",
+      "p": "/ˈfrʌntɪə(r)/",
+      "m": "前沿、边境"
+    },
+    {
+      "pos": "v.",
+      "w": "confront",
+      "p": "/kənˈfrʌnt/",
+      "m": "面对"
+    },
+    {
+      "pos": "adj.",
+      "w": "foremost",
+      "p": "/ˈfɔːməʊst/",
+      "m": "最重要的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in front of",
+      "meaning": "在……前面"
+    },
+    {
+      "pattern": "front door",
+      "meaning": "前门"
+    },
+    {
+      "pattern": "front row",
+      "meaning": "前排"
+    },
+    {
+      "pattern": "front desk",
+      "meaning": "前台"
+    },
+    {
+      "pattern": "front page",
+      "meaning": "头版"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bus {{w}} faced us.",
+      "cn": "巴士正面朝着我们。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She sat in the {{w}} row.",
+      "cn": "她坐在前排。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wait in {{w}} of the door.",
+      "cn": "在门前等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The story made the front page.",
+      "cn": "这故事上了头版。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in front of 与 before",
+      "text": "具体位置「在……前面」用 in front of。",
+      "wrong": "before the car（表时间）",
+      "right": "in front of the car"
+    },
+    {
+      "tip": "front 无比较级",
+      "text": "front 本身表方位，不说 more front。",
+      "wrong": "more front row",
+      "right": "front row"
+    },
+    {
+      "tip": "in the front of 区别",
+      "text": "in front of＝在外部前面；in the front of＝在内部前部。",
+      "wrong": "in the front of the house（站在屋外前）",
+      "right": "in front of the house"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "front",
+        "前面",
+        "in front of"
+      ],
+      [
+        "back",
+        "后面",
+        "at the back"
+      ],
+      [
+        "before",
+        "在……前（时间/顺序）",
+        "before dinner"
+      ],
+      [
+        "ahead",
+        "在前方（副词）",
+        "go ahead"
+      ],
+      [
+        "face",
+        "面、脸",
+        "the face of the clock"
+      ]
+    ],
+    "chant": "前面 front，后面 back，之前 before，前方 ahead，脸面 face。"
+  },
+  "fills": [
+    {
+      "sentence": "Wait in ___ of the door.",
+      "answer": "front",
+      "hint": "在……前面"
+    },
+    {
+      "sentence": "She sat in the ___ row.",
+      "answer": "front",
+      "hint": "前排"
+    },
+    {
+      "sentence": "The story made the ___ page.",
+      "answer": "front",
+      "hint": "头版"
+    },
+    {
+      "sentence": "He stood at the ___ of the room.",
+      "answer": "back",
+      "hint": "后面"
+    },
+    {
+      "sentence": "Finish your work ___ dinner.",
+      "answer": "before",
+      "hint": "在……之前"
+    }
+  ],
+  "review": [
+    "复述巴士车头正对镜头的画面",
+    "记 frons 前额＝朝前一面",
+    "in front of 表具体位置",
+    "分清 in front of / in the front of"
+  ],
+  "writeSample": "A vintage bus faces the camera on a road with mountains behind, its two round headlights and windshield showing the front clearly."
+}

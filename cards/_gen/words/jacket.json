@@ -1,0 +1,204 @@
+{
+  "word": "jacket",
+  "ipaUK": "ˈdʒækɪt",
+  "ipaUS": "ˈdʒækɪt",
+  "pos": "n.",
+  "gloss": "夹克 · 外套",
+  "skin": {
+    "name": "窗边整理橘色夹克",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古法语 jaquet（短上衣）",
+    "origin": "jaquet 短外衣：套在外面那件短的",
+    "sense": "穿在最外面的短上衣"
+  },
+  "scene": {
+    "main": "室内窗边，女士穿着橘色夹克，一只手拉了拉衣襟，像是刚穿上在整理，窗外是山和树，屋里光线柔和",
+    "sub": "套在外面的短上衣",
+    "template": "jacket",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "jacket",
+      "p": "/ˈdʒækɪt/",
+      "m": "夹克"
+    },
+    {
+      "pos": "n.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "大衣"
+    },
+    {
+      "pos": "n.",
+      "w": "shirt",
+      "p": "/ʃɜːt/",
+      "m": "衬衫"
+    },
+    {
+      "pos": "n.",
+      "w": "sweater",
+      "p": "/ˈswetə(r)/",
+      "m": "毛衣"
+    },
+    {
+      "pos": "n.",
+      "w": "hoodie",
+      "p": "/ˈhʊdi/",
+      "m": "连帽衫"
+    },
+    {
+      "pos": "n.",
+      "w": "blazer",
+      "p": "/ˈbleɪzə(r)/",
+      "m": "西装外套"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear a jacket",
+      "meaning": "穿夹克"
+    },
+    {
+      "pattern": "a leather jacket",
+      "meaning": "皮夹克"
+    },
+    {
+      "pattern": "take off your jacket",
+      "meaning": "脱外套"
+    },
+    {
+      "pattern": "jacket pocket",
+      "meaning": "夹克口袋"
+    },
+    {
+      "pattern": "zip up the jacket",
+      "meaning": "拉上夹克拉链"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put on an orange {{w}}.",
+      "cn": "她穿上橘色夹克。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His leather {{w}} looks cool.",
+      "cn": "他的皮夹克很酷。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take off your {{w}} indoors.",
+      "cn": "进屋把外套脱了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He zipped up his jacket.",
+      "cn": "他拉上了夹克拉链。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "jacket 与 coat",
+      "text": "jacket 短外套，coat 长大衣。",
+      "wrong": "a long jacket（到膝）",
+      "right": "a long coat"
+    },
+    {
+      "tip": "穿脱搭配",
+      "text": "穿 put on，脱 take off。",
+      "wrong": "take on your jacket",
+      "right": "take off your jacket"
+    },
+    {
+      "tip": "拉链是 zip",
+      "text": "zip up the jacket，纽扣才 button。",
+      "wrong": "button the zip",
+      "right": "zip up the jacket"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "jacket",
+        "短夹克",
+        "a leather jacket"
+      ],
+      [
+        "coat",
+        "长大衣",
+        "a winter coat"
+      ],
+      [
+        "sweater",
+        "毛衣",
+        "a wool sweater"
+      ],
+      [
+        "shirt",
+        "衬衫",
+        "a silk shirt"
+      ],
+      [
+        "hoodie",
+        "连帽衫",
+        "a cotton hoodie"
+      ]
+    ],
+    "chant": "短夹克 jacket，长大衣 coat，毛衣 sweater，衬衫 shirt，连帽 hoodie。"
+  },
+  "fills": [
+    {
+      "sentence": "She put on an orange ___.",
+      "answer": "jacket",
+      "hint": "夹克"
+    },
+    {
+      "sentence": "His leather ___ looks cool.",
+      "answer": "jacket",
+      "hint": "皮夹克"
+    },
+    {
+      "sentence": "Take off your ___ indoors.",
+      "answer": "jacket",
+      "hint": "外套"
+    },
+    {
+      "sentence": "He zipped up his ___.",
+      "answer": "jacket",
+      "hint": "夹克"
+    },
+    {
+      "sentence": "Put on a warm ___, it is winter.",
+      "answer": "coat",
+      "hint": "大衣"
+    }
+  ],
+  "review": [
+    "复述窗边整理橘色夹克的画面",
+    "记 jaquet＝外面那件短衣",
+    "分清 jacket / coat",
+    "记住 put on / take off"
+  ],
+  "writeSample": "By an indoor window a woman in an orange jacket tugs at the front of it, as if just having put it on, mountains and trees outside and soft light within."
+}

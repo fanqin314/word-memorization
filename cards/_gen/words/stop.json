@@ -1,0 +1,204 @@
+{
+  "word": "stop",
+  "ipaUK": "stɒp",
+  "ipaUS": "stɑːp",
+  "pos": "v.",
+  "gloss": "停止 · 停下 · 车站",
+  "skin": {
+    "name": "骑车停在林间小路",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 stupere（呆住）",
+    "origin": "stupere 愣住：一下停在那儿",
+    "sense": "行进到一半顿住"
+  },
+  "scene": {
+    "main": "林间小路上，女士推着自行车站住，一只脚撑着地，好像刚骑到这儿停下来看风景，路边是树和草地",
+    "sub": "骑到一半停住",
+    "template": "stop",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "stop",
+      "p": "/stɒp/",
+      "m": "停止"
+    },
+    {
+      "pos": "n.",
+      "w": "stop",
+      "p": "/stɒp/",
+      "m": "车站、停下"
+    },
+    {
+      "pos": "n.",
+      "w": "stoplight",
+      "p": "/ˈstɒplaɪt/",
+      "m": "红绿灯"
+    },
+    {
+      "pos": "v.",
+      "w": "interrupt",
+      "p": "/ˌɪntəˈrʌpt/",
+      "m": "打断"
+    },
+    {
+      "pos": "adj.",
+      "w": "still",
+      "p": "/stɪl/",
+      "m": "静止的"
+    },
+    {
+      "pos": "n.",
+      "w": "pause",
+      "p": "/pɔːz/",
+      "m": "暂停"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "stop doing",
+      "meaning": "停止做某事"
+    },
+    {
+      "pattern": "stop to do",
+      "meaning": "停下来去做"
+    },
+    {
+      "pattern": "bus stop",
+      "meaning": "公交车站"
+    },
+    {
+      "pattern": "stop at",
+      "meaning": "停在"
+    },
+    {
+      "pattern": "come to a stop",
+      "meaning": "停下来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ped her bike by the trees.",
+      "cn": "她把自行车停在树边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} talking.",
+      "cn": "请别说话了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is the bus {{w}}?",
+      "cn": "公交车站在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stopped to have a rest.",
+      "cn": "他停下来休息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stop doing 与 stop to do",
+      "text": "stop doing＝停下正在做的；stop to do＝停下去做另一件。",
+      "wrong": "stop to talk（停下正在说的话）",
+      "right": "stop talking"
+    },
+    {
+      "tip": "双写 p",
+      "text": "stop → stopped → stopping，双写 p。",
+      "wrong": "stoped",
+      "right": "stopped"
+    },
+    {
+      "tip": "stop 也是车站",
+      "text": "bus stop 公交站。",
+      "wrong": "bus station（大站）",
+      "right": "bus stop"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stop",
+        "停止、车站",
+        "bus stop"
+      ],
+      [
+        "pause",
+        "暂停（短暂）",
+        "a short pause"
+      ],
+      [
+        "end",
+        "结束（终点）",
+        "the end of the road"
+      ],
+      [
+        "interrupt",
+        "打断（别人）",
+        "interrupt a speech"
+      ],
+      [
+        "station",
+        "车站（大）",
+        "a train station"
+      ]
+    ],
+    "chant": "停止 stop，暂停 pause，结束 end，打断 interrupt，大站 station。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ talking.",
+      "answer": "stop",
+      "hint": "停止说话"
+    },
+    {
+      "sentence": "He ___ed to have a rest.",
+      "answer": "stopped",
+      "hint": "停下来去做"
+    },
+    {
+      "sentence": "Where is the bus ___?",
+      "answer": "stop",
+      "hint": "车站"
+    },
+    {
+      "sentence": "The car came to a ___.",
+      "answer": "stop",
+      "hint": "停下"
+    },
+    {
+      "sentence": "Don’t ___ the speaker.",
+      "answer": "interrupt",
+      "hint": "打断"
+    }
+  ],
+  "review": [
+    "复述骑车停在林间小路的画面",
+    "记 stupere 愣住＝停在那儿",
+    "分清 stop doing / stop to do",
+    "记住双写 stopped"
+  ],
+  "writeSample": "On a wooded path a woman has stopped with her bicycle, one foot on the ground, as if pausing to take in the trees and grass around her."
+}

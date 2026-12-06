@@ -1,0 +1,204 @@
+{
+  "word": "sister",
+  "ipaUK": "ˈsɪstə(r)",
+  "ipaUS": "ˈsɪstər",
+  "pos": "n.",
+  "gloss": "姐妹 · 姐姐 · 妹妹",
+  "skin": {
+    "name": "沙发上的一家人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 sweostor（姐妹）",
+    "origin": "sweostor 姐妹：同父母的女孩",
+    "sense": "同一家的女孩"
+  },
+  "scene": {
+    "main": "客厅沙发上，父母坐着，两个孩子依偎在中间，小的那个被大人搂着，大家挨得很近，桌上有台灯",
+    "sub": "同一家的女孩们",
+    "template": "sister",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sister",
+      "p": "/ˈsɪstə(r)/",
+      "m": "姐妹"
+    },
+    {
+      "pos": "n.",
+      "w": "brother",
+      "p": "/ˈbrʌðə(r)/",
+      "m": "兄弟"
+    },
+    {
+      "pos": "n.",
+      "w": "sibling",
+      "p": "/ˈsɪblɪŋ/",
+      "m": "兄弟姐妹"
+    },
+    {
+      "pos": "n.",
+      "w": "mother",
+      "p": "/ˈmʌðə(r)/",
+      "m": "母亲"
+    },
+    {
+      "pos": "n.",
+      "w": "father",
+      "p": "/ˈfæðə(r)/",
+      "m": "父亲"
+    },
+    {
+      "pos": "adj.",
+      "w": "sisterly",
+      "p": "/ˈsɪstəli/",
+      "m": "姐妹般的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "big sister",
+      "meaning": "姐姐"
+    },
+    {
+      "pattern": "little sister",
+      "meaning": "妹妹"
+    },
+    {
+      "pattern": "sister city",
+      "meaning": "友好城市"
+    },
+    {
+      "pattern": "sister ship",
+      "meaning": "姊妹船"
+    },
+    {
+      "pattern": "my sister’s",
+      "meaning": "我姐姐家的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is two years older than me.",
+      "cn": "我姐姐比我大两岁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is like a {{w}} to me.",
+      "cn": "她对我来说像姐姐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have a {{w}}?",
+      "cn": "你有姐妹吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two cities are sister cities.",
+      "cn": "这两座城市是友好城市。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "姐姐妹妹都叫 sister",
+      "text": "姐姐 elder/big sister，妹妹 younger/little sister。",
+      "wrong": "old sister",
+      "right": "elder sister"
+    },
+    {
+      "tip": "sister 可泛指女性同胞",
+      "text": "sister city 友好城市，sister ship 姊妹船。",
+      "wrong": "（提示引申义）",
+      "right": "sister city"
+    },
+    {
+      "tip": "兄弟是 brother",
+      "text": "别把 brother 写成 sister。",
+      "wrong": "my sister（指哥哥）",
+      "right": "my brother"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sister",
+        "姐妹",
+        "big sister"
+      ],
+      [
+        "brother",
+        "兄弟",
+        "little brother"
+      ],
+      [
+        "sibling",
+        "兄弟姐妹（统称）",
+        "one sibling"
+      ],
+      [
+        "mother",
+        "母亲",
+        "my mother"
+      ],
+      [
+        "cousin",
+        "堂/表亲",
+        "my cousin"
+      ]
+    ],
+    "chant": "姐妹 sister，兄弟 brother，统称 sibling，母亲 mother，表亲 cousin。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is two years older than me.",
+      "answer": "sister",
+      "hint": "姐姐"
+    },
+    {
+      "sentence": "Do you have a ___?",
+      "answer": "sister",
+      "hint": "姐妹"
+    },
+    {
+      "sentence": "She is like a ___ to me.",
+      "answer": "sister",
+      "hint": "姐姐般"
+    },
+    {
+      "sentence": "My ___ is a doctor.",
+      "answer": "brother",
+      "hint": "兄弟"
+    },
+    {
+      "sentence": "I have one ___.",
+      "answer": "sibling",
+      "hint": "兄弟姐妹"
+    }
+  ],
+  "review": [
+    "复述沙发上一家人的画面",
+    "记 sweostor＝同家的女孩",
+    "姐姐 elder sister 妹妹 little sister",
+    "记住 sister city 友好城市"
+  ],
+  "writeSample": "On a living-room sofa a father and mother sit with two children nestled between them, the younger one held close, everyone near together and a lamp on the table."
+}

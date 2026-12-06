@@ -1,0 +1,204 @@
+{
+  "word": "head",
+  "ipaUK": "hed",
+  "ipaUS": "hed",
+  "pos": "n.",
+  "gloss": "头 · 头部 · 首领",
+  "skin": {
+    "name": "双手捂着毛线帽",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 heafod（头）",
+    "origin": "heafod 头：身体最上面那截",
+    "sense": "身体顶上那一块"
+  },
+  "scene": {
+    "main": "小孩戴着橘红色毛线帽，两只手一左一右按在帽子两边，帽顶的绒球翘着，背景是蓝天和松树",
+    "sub": "身体最上面那一块",
+    "template": "head",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "headache",
+      "p": "/ˈhedeɪk/",
+      "m": "头痛"
+    },
+    {
+      "pos": "n.",
+      "w": "headline",
+      "p": "/ˈhedlaɪn/",
+      "m": "标题"
+    },
+    {
+      "pos": "v.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "朝……前进"
+    },
+    {
+      "pos": "n.",
+      "w": "headmaster",
+      "p": "/ˌhedˈmɑːstə(r)/",
+      "m": "校长"
+    },
+    {
+      "pos": "adj.",
+      "w": "headstrong",
+      "p": "/ˈhedstrɒŋ/",
+      "m": "倔强的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "headache",
+      "meaning": "头痛"
+    },
+    {
+      "pattern": "shake one’s head",
+      "meaning": "摇头"
+    },
+    {
+      "pattern": "nod one’s head",
+      "meaning": "点头"
+    },
+    {
+      "pattern": "head of",
+      "meaning": "……的负责人"
+    },
+    {
+      "pattern": "use your head",
+      "meaning": "动动脑子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child put a hat on his {{w}}.",
+      "cn": "小孩把帽子戴在头上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has a {{w}}ache today.",
+      "cn": "她今天头痛。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Use your {{w}} and think.",
+      "cn": "动动脑子想想。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is the head of the department.",
+      "cn": "他是系主任。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "head 作动词",
+      "text": "head for 表「朝……去」，不是「用头」。",
+      "wrong": "head the station",
+      "right": "head for the station"
+    },
+    {
+      "tip": "头痛的说法",
+      "text": "have a headache，headache 前加 a。",
+      "wrong": "have headache",
+      "right": "have a headache"
+    },
+    {
+      "tip": "头部动作 shake/nod",
+      "text": "摇头 shake，点头 nod。",
+      "wrong": "shake one’s head（点头）",
+      "right": "nod one’s head"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "head",
+        "头、首领",
+        "head of the team"
+      ],
+      [
+        "brain",
+        "大脑、脑子",
+        "use your brain"
+      ],
+      [
+        "skull",
+        "头骨",
+        "a broken skull"
+      ],
+      [
+        "face",
+        "脸",
+        "wash your face"
+      ],
+      [
+        "topic",
+        "话题（标题义）",
+        "the topic of the article"
+      ]
+    ],
+    "chant": "头是 head，脑子 brain，头骨 skull，脸 face，话题 topic。"
+  },
+  "fills": [
+    {
+      "sentence": "The child put a hat on his ___.",
+      "answer": "head",
+      "hint": "头"
+    },
+    {
+      "sentence": "She has a ___ache today.",
+      "answer": "head",
+      "hint": "头痛"
+    },
+    {
+      "sentence": "Use your ___ and think.",
+      "answer": "head",
+      "hint": "动脑子"
+    },
+    {
+      "sentence": "He is the ___ of the department.",
+      "answer": "head",
+      "hint": "负责人"
+    },
+    {
+      "sentence": "We are ___ing for the station.",
+      "answer": "heading",
+      "hint": "朝……去"
+    }
+  ],
+  "review": [
+    "复述小孩双手捂毛线帽的画面",
+    "记 heafod＝身体最上面",
+    "head 可作动词 head for",
+    "记住 have a headache"
+  ],
+  "writeSample": "A child in an orange knitted hat presses both hands against its sides, the pompom on top bobbing, blue sky and pines behind."
+}
