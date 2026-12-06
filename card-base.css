@@ -106,6 +106,13 @@ body::after{
 /* 长 stem（如「拉丁 lex / legis（法）→ legalis＝…」）不许 overflow 出框：
    胶囊内部允许折行，宽度贴住容器 */
 .root-line .stem,.root-line .affix{max-width:100%;white-space:normal;overflow-wrap:break-word;box-sizing:border-box;}
+/* 一整句词源链不套胶囊：独占一行、普通字重，免得折成三行的深色砖头压在框顶 */
+.root-line .stem.stem-long{
+  display:block;margin:0 0 4px;padding:0;border:0;background:none;
+  transform:none;border-radius:0;
+  font-weight:700;font-size:15.5px;line-height:1.75;
+  color:color-mix(in srgb, var(--cb-accent, #C97B4A) 78%, var(--ink));
+}
 /* 长词源段落：从虚线框里挪出来，变成左对齐的小字正文 */
 .root-note{
   margin:-8px 0 20px;

@@ -120,6 +120,10 @@ function render(data) {
      读的人只会一眼跳过。这不改内容，只改它在版面上的位置。 */
   const rootInline = root.origin.length <= LIM.origin;
   const rootNote = rootInline ? '' : `        <p class="root-note">${esc(root.origin)}</p>\n`;
+  /* 胶囊只适合「contra + dict」这种两个词素的拆解。写成一整句词源链的
+     （「古法语 parfournir（彻底做到头）← par-（彻底）+ fournir（提供、完成）」），
+     套上胶囊会折成三行、变成一块深色砖头压在框顶。长的一律退回普通字，独占一行。 */
+  const stemLong = root.stem.length > 18;
   const family = arr(data, 'family', 6, 8);
   const collos = arr(data, 'collocations', 5, 5);
   const examples = arr(data, 'examples', 4, 4);
@@ -236,7 +240,7 @@ ${hero ? '    ' + hero.html + '\n' : ''}    <div class="hero-inner">
       <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="stem">${esc(root.stem)}</span>${rootInline ? '（' + esc(root.origin) + '）' : ''}&nbsp;→&nbsp; "${esc(root.sense)}" → <b>${esc(gloss.split(' · ')[0])}</b>
+          <span class="stem${stemLong ? ' stem-long' : ''}">${esc(root.stem)}</span>${rootInline ? '（' + esc(root.origin) + '）' : ''}&nbsp;→&nbsp; "${esc(root.sense)}" → <b>${esc(gloss.split(' · ')[0])}</b>
         </div>
 ${rootNote}        <div class="fam-grid">
 ${famCards}
