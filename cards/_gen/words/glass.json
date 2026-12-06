@@ -1,0 +1,204 @@
+{
+  "word": "glass",
+  "ipaUK": "ɡlɑːs",
+  "ipaUS": "ɡlæs",
+  "pos": "n.",
+  "gloss": "玻璃 · 玻璃杯",
+  "skin": {
+    "name": "举起杯子对着光",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 glæs（玻璃）",
+    "origin": "glæs 亮而透：能看穿的东西",
+    "sense": "透亮的杯子"
+  },
+  "scene": {
+    "main": "户外阳光下，男人举起一只透明玻璃杯对着光看，杯里像盛了一点水，背景是蓝天、树和草地",
+    "sub": "透亮的杯子",
+    "template": "glass",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃、玻璃杯"
+    },
+    {
+      "pos": "n.",
+      "w": "glasses",
+      "p": "/ˈɡlɑːsɪz/",
+      "m": "眼镜"
+    },
+    {
+      "pos": "adj.",
+      "w": "glassy",
+      "p": "/ˈɡlɑːsi/",
+      "m": "像玻璃的"
+    },
+    {
+      "pos": "v.",
+      "w": "glaze",
+      "p": "/ɡleɪz/",
+      "m": "上釉"
+    },
+    {
+      "pos": "n.",
+      "w": "window",
+      "p": "/ˈwɪndəʊ/",
+      "m": "窗户"
+    },
+    {
+      "pos": "n.",
+      "w": "mirror",
+      "p": "/ˈmɪrə(r)/",
+      "m": "镜子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a glass of water",
+      "meaning": "一杯水"
+    },
+    {
+      "pattern": "drink a glass of",
+      "meaning": "喝一杯"
+    },
+    {
+      "pattern": "wear glasses",
+      "meaning": "戴眼镜"
+    },
+    {
+      "pattern": "glass bottle",
+      "meaning": "玻璃瓶"
+    },
+    {
+      "pattern": "broken glass",
+      "meaning": "碎玻璃"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He raised a {{w}} of water to the light.",
+      "cn": "他举起一杯水对着光。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She drinks a {{w}} of milk each morning.",
+      "cn": "她每天早上喝一杯牛奶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I have a {{w}} of juice?",
+      "cn": "能给我一杯果汁吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put on his {{w}}es and read.",
+      "cn": "他戴上眼镜看书。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "glass 与 glasses",
+      "text": "一杯是 a glass；眼镜是 glasses（复数）。",
+      "wrong": "a glass（指眼镜）",
+      "right": "glasses"
+    },
+    {
+      "tip": "不可数与可数",
+      "text": "玻璃材质不可数；玻璃杯可数。",
+      "wrong": "two glass of water",
+      "right": "two glasses of water"
+    },
+    {
+      "tip": "英音美音元音不同",
+      "text": "英 /ɡlɑːs/，美 /ɡlæs/，都对。",
+      "wrong": "（无错，提示读音差异）",
+      "right": "英 glass /ɡlɑːs/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "glass",
+        "玻璃杯（一杯）",
+        "a glass of water"
+      ],
+      [
+        "glasses",
+        "眼镜",
+        "wear glasses"
+      ],
+      [
+        "cup",
+        "杯子（有把）",
+        "a cup of tea"
+      ],
+      [
+        "mug",
+        "马克杯",
+        "a coffee mug"
+      ],
+      [
+        "bottle",
+        "瓶子",
+        "a glass bottle"
+      ]
+    ],
+    "chant": "玻璃杯 glass，眼镜 glasses，茶杯 cup，马克杯 mug，瓶子 bottle。"
+  },
+  "fills": [
+    {
+      "sentence": "He raised a ___ of water.",
+      "answer": "glass",
+      "hint": "一杯水"
+    },
+    {
+      "sentence": "She wears ___ for reading.",
+      "answer": "glasses",
+      "hint": "眼镜"
+    },
+    {
+      "sentence": "I want a ___ of tea.",
+      "answer": "cup",
+      "hint": "一杯茶"
+    },
+    {
+      "sentence": "He drank from a coffee ___.",
+      "answer": "mug",
+      "hint": "马克杯"
+    },
+    {
+      "sentence": "The milk is in a ___.",
+      "answer": "bottle",
+      "hint": "瓶子"
+    }
+  ],
+  "review": [
+    "复述举杯对光看的画面",
+    "记 glæs 透亮＝玻璃杯",
+    "分清 glass / glasses / cup",
+    "记住 a glass of water"
+  ],
+  "writeSample": "Outdoors in bright sunlight a man holds up a clear glass to the light, a little water in it, blue sky, trees and grass behind."
+}

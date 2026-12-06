@@ -1,0 +1,204 @@
+{
+  "word": "letter",
+  "ipaUK": "ˈletə(r)",
+  "ipaUS": "ˈletər",
+  "pos": "n.",
+  "gloss": "信 · 字母",
+  "skin": {
+    "name": "窗边读一封信",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "拉丁 littera（字母）",
+    "origin": "littera 字母：写成一行行的字",
+    "sense": "写下来的字、寄出去的信"
+  },
+  "scene": {
+    "main": "窗边的桌前坐着女士，手里捏着一张纸在读，桌上摆着笔和杯子，阳光从窗户斜进来，墙上挂着画",
+    "sub": "写下来的那张纸",
+    "template": "letter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə(r)/",
+      "m": "信、字母"
+    },
+    {
+      "pos": "n.",
+      "w": "literature",
+      "p": "/ˈlɪtrətʃə(r)/",
+      "m": "文学"
+    },
+    {
+      "pos": "adj.",
+      "w": "literal",
+      "p": "/ˈlɪtərəl/",
+      "m": "字面的"
+    },
+    {
+      "pos": "n.",
+      "w": "literacy",
+      "p": "/ˈlɪtərəsi/",
+      "m": "读写能力"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "便条"
+    },
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "write a letter",
+      "meaning": "写信"
+    },
+    {
+      "pattern": "a letter to",
+      "meaning": "写给……的信"
+    },
+    {
+      "pattern": "mail a letter",
+      "meaning": "寄信"
+    },
+    {
+      "pattern": "open a letter",
+      "meaning": "拆信"
+    },
+    {
+      "pattern": "capital letter",
+      "meaning": "大写字母"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is reading a {{w}} from her friend.",
+      "cn": "她在读朋友的一封信。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I wrote a {{w}} to my teacher.",
+      "cn": "我给老师写了封信。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Did you get my {{w}}?",
+      "cn": "你收到我的信了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The word has five {{w}}s.",
+      "cn": "这个词有五个字母。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "letter 两义",
+      "text": "既可「信件」也可「字母」，看语境。",
+      "wrong": "a letter of alphabet（重复）",
+      "right": "a letter"
+    },
+    {
+      "tip": "write a letter to",
+      "text": "写给谁用 to；收到谁用 from。",
+      "wrong": "a letter for my friend",
+      "right": "a letter to my friend"
+    },
+    {
+      "tip": "字母大写",
+      "text": "capital letter 大写，small letter 小写。",
+      "wrong": "big letter",
+      "right": "capital letter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "letter",
+        "信、字母",
+        "write a letter"
+      ],
+      [
+        "note",
+        "便条（短）",
+        "a short note"
+      ],
+      [
+        "mail",
+        "邮件、邮政",
+        "send mail"
+      ],
+      [
+        "message",
+        "消息",
+        "leave a message"
+      ],
+      [
+        "email",
+        "电子邮件",
+        "send an email"
+      ]
+    ],
+    "chant": "信件字母 letter，便条 note，邮政 mail，消息 message，电邮 email。"
+  },
+  "fills": [
+    {
+      "sentence": "She is reading a ___ from her friend.",
+      "answer": "letter",
+      "hint": "一封信"
+    },
+    {
+      "sentence": "I wrote a ___ to my teacher.",
+      "answer": "letter",
+      "hint": "写信"
+    },
+    {
+      "sentence": "The word has five ___.",
+      "answer": "letters",
+      "hint": "字母"
+    },
+    {
+      "sentence": "He left a short ___.",
+      "answer": "note",
+      "hint": "便条"
+    },
+    {
+      "sentence": "Please send me an ___.",
+      "answer": "email",
+      "hint": "电子邮件"
+    }
+  ],
+  "review": [
+    "复述窗边读信的画面",
+    "记 littera 字母＝写下来的字",
+    "letter 兼有信和字母两义",
+    "记住 a letter to / from"
+  ],
+  "writeSample": "A woman sits at a table by the window, holding a sheet of paper and reading it, a pen and a cup on the table, sunlight slanting in and a picture on the wall."
+}

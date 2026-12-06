@@ -1,0 +1,204 @@
+{
+  "word": "pretty",
+  "ipaUK": "ˈprɪti",
+  "ipaUS": "ˈprɪti",
+  "pos": "adj.",
+  "gloss": "漂亮的 · 相当",
+  "skin": {
+    "name": "湖边小屋真好看",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 prættig（灵巧的）",
+    "origin": "prættig 灵巧、精致：看着舒服",
+    "sense": "好看得让人停下"
+  },
+  "scene": {
+    "main": "湖边一栋小木屋，屋前屋后开满各色花草，远处山叠着山，水面把树影映下来，颜色一层层很柔和",
+    "sub": "看着真好看",
+    "template": "pretty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "pretty",
+      "p": "/ˈprɪti/",
+      "m": "漂亮的"
+    },
+    {
+      "pos": "adv.",
+      "w": "prettily",
+      "p": "/ˈprɪtɪli/",
+      "m": "漂亮地"
+    },
+    {
+      "pos": "n.",
+      "w": "prettiness",
+      "p": "/ˈprɪtinəs/",
+      "m": "漂亮"
+    },
+    {
+      "pos": "adj.",
+      "w": "prettier",
+      "p": "/ˈprɪtiə(r)/",
+      "m": "更漂亮的"
+    },
+    {
+      "pos": "adj.",
+      "w": "lovely",
+      "p": "/ˈlʌvli/",
+      "m": "可爱的"
+    },
+    {
+      "pos": "adj.",
+      "w": "cute",
+      "p": "/kjuːt/",
+      "m": "萌的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pretty girl",
+      "meaning": "漂亮的女孩"
+    },
+    {
+      "pattern": "pretty good",
+      "meaning": "相当好"
+    },
+    {
+      "pattern": "pretty soon",
+      "meaning": "很快"
+    },
+    {
+      "pattern": "pretty well",
+      "meaning": "相当好地"
+    },
+    {
+      "pattern": "a pretty picture",
+      "meaning": "一幅漂亮的画"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What a {{w}} little house!",
+      "cn": "多漂亮的小屋啊！"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The view from here is {{w}} good.",
+      "cn": "这儿的景色相当好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She looks very {{w}} today.",
+      "cn": "她今天看着很漂亮。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We will be there pretty soon.",
+      "cn": "我们很快就到。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pretty 可作副词",
+      "text": "pretty 除「漂亮」，还可当「相当」用，修饰形容词。",
+      "wrong": "pretty beautiful girl（重复）",
+      "right": "a pretty girl / pretty good"
+    },
+    {
+      "tip": "pretty 与 beautiful",
+      "text": "pretty 偏小巧可爱，beautiful 偏正式的美。",
+      "wrong": "a pretty woman（略轻）",
+      "right": "a beautiful woman"
+    },
+    {
+      "tip": "比较级去 y 加 ier",
+      "text": "pretty → prettier → prettiest。",
+      "wrong": "prettier 拼写正确",
+      "right": "prettier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pretty",
+        "漂亮（小巧可爱）",
+        "a pretty face"
+      ],
+      [
+        "beautiful",
+        "美丽（正式）",
+        "a beautiful city"
+      ],
+      [
+        "lovely",
+        "可爱（讨喜）",
+        "a lovely day"
+      ],
+      [
+        "cute",
+        "萌（小物件）",
+        "a cute baby"
+      ],
+      [
+        "handsome",
+        "帅（男性）",
+        "a handsome man"
+      ]
+    ],
+    "chant": "小巧漂亮 pretty，正式美 beautiful，讨喜 lovely，萌 cute，帅气 handsome。"
+  },
+  "fills": [
+    {
+      "sentence": "What a ___ little house!",
+      "answer": "pretty",
+      "hint": "漂亮的"
+    },
+    {
+      "sentence": "The view is ___ good.",
+      "answer": "pretty",
+      "hint": "相当"
+    },
+    {
+      "sentence": "She is a ___ woman.",
+      "answer": "beautiful",
+      "hint": "美丽的"
+    },
+    {
+      "sentence": "What a ___ baby!",
+      "answer": "cute",
+      "hint": "萌的"
+    },
+    {
+      "sentence": "He is a ___ man.",
+      "answer": "handsome",
+      "hint": "帅的"
+    }
+  ],
+  "review": [
+    "复述湖边花草小屋的画面",
+    "记 prættig 灵巧精致＝好看",
+    "分清 pretty / beautiful / cute",
+    "记住 pretty 作副词＝相当"
+  ],
+  "writeSample": "A small wooden house sits by the lake, flowers crowding around it, mountains rising in layers behind, and soft tree shadows reflected on the water."
+}

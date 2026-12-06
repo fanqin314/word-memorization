@@ -1,0 +1,204 @@
+{
+  "word": "nose",
+  "ipaUK": "nəʊz",
+  "ipaUS": "noʊz",
+  "pos": "n.",
+  "gloss": "鼻子 · 嗅觉",
+  "skin": {
+    "name": "闭眼闻一闻",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 nosu（鼻）",
+    "origin": "nosu 鼻子：脸上闻气味的部位",
+    "sense": "用来闻的那一个"
+  },
+  "scene": {
+    "main": "窗边，女士微微仰头闭着眼，手里举着一小枝东西凑近脸前，像在闻它的味道，窗外是树和阳光",
+    "sub": "凑近去闻",
+    "template": "nose",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "nose",
+      "p": "/nəʊz/",
+      "m": "鼻子"
+    },
+    {
+      "pos": "adj.",
+      "w": "nosy",
+      "p": "/ˈnəʊzi/",
+      "m": "爱打听的"
+    },
+    {
+      "pos": "n.",
+      "w": "nosebleed",
+      "p": "/ˈnəʊzbliːd/",
+      "m": "流鼻血"
+    },
+    {
+      "pos": "v.",
+      "w": "sniff",
+      "p": "/snɪf/",
+      "m": "嗅、吸鼻子"
+    },
+    {
+      "pos": "n.",
+      "w": "smell",
+      "p": "/smel/",
+      "m": "气味、嗅觉"
+    },
+    {
+      "pos": "n.",
+      "w": "scent",
+      "p": "/sent/",
+      "m": "香味"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "blow one’s nose",
+      "meaning": "擤鼻子"
+    },
+    {
+      "pattern": "a runny nose",
+      "meaning": "流鼻涕"
+    },
+    {
+      "pattern": "under your nose",
+      "meaning": "就在眼皮底下"
+    },
+    {
+      "pattern": "nose to nose",
+      "meaning": "面对面"
+    },
+    {
+      "pattern": "hold your nose",
+      "meaning": "捏住鼻子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a good {{w}} for smoke.",
+      "cn": "她鼻子很灵，能闻到烟味。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He wiped his {{w}} with a tissue.",
+      "cn": "他用纸巾擦了擦鼻子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is blocked.",
+      "cn": "我鼻子堵了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The answer was right under his nose.",
+      "cn": "答案就在他眼皮底下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "鼻子闻用 smell",
+      "text": "鼻子「闻到」用 smell，不说 nose something。",
+      "wrong": "I nosed a smell.",
+      "right": "I smelled something."
+    },
+    {
+      "tip": "nose 不作动词",
+      "text": "nose 一般只作名词（少作动词「嗅出」）。",
+      "wrong": "She nosed the flower.",
+      "right": "She smelled the flower."
+    },
+    {
+      "tip": "nosy 是爱管闲事",
+      "text": "nosy 指人爱打听，不是「大鼻子」。",
+      "wrong": "a nosy man（指鼻子大）",
+      "right": "a nosy man（爱打听）"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nose",
+        "鼻子",
+        "blow your nose"
+      ],
+      [
+        "smell",
+        "气味、闻",
+        "smell a flower"
+      ],
+      [
+        "scent",
+        "香味",
+        "a sweet scent"
+      ],
+      [
+        "sniff",
+        "嗅、吸鼻子",
+        "sniff the air"
+      ],
+      [
+        "face",
+        "脸",
+        "wash your face"
+      ]
+    ],
+    "chant": "鼻子 nose，闻 smell，香味 scent，嗅 sniff，脸 face。"
+  },
+  "fills": [
+    {
+      "sentence": "He wiped his ___ with a tissue.",
+      "answer": "nose",
+      "hint": "鼻子"
+    },
+    {
+      "sentence": "I ___ed something burning.",
+      "answer": "smelled",
+      "hint": "闻到"
+    },
+    {
+      "sentence": "My ___ is blocked.",
+      "answer": "nose",
+      "hint": "鼻子"
+    },
+    {
+      "sentence": "She ___ed the air.",
+      "answer": "sniffed",
+      "hint": "嗅"
+    },
+    {
+      "sentence": "The answer was right under his ___.",
+      "answer": "nose",
+      "hint": "眼皮底下"
+    }
+  ],
+  "review": [
+    "复述闭眼凑近闻的画面",
+    "记 nosu＝脸上闻气味的部位",
+    "鼻子「闻」用 smell",
+    "记住 under your nose"
+  ],
+  "writeSample": "By the window a woman tilts her head back with closed eyes, holding a small sprig close to her face as if to smell it, trees and sunlight outside."
+}

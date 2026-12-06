@@ -1,0 +1,204 @@
+{
+  "word": "upstairs",
+  "ipaUK": "ˌʌpˈsteəz",
+  "ipaUS": "ˌʌpˈsterz",
+  "pos": "adv.",
+  "gloss": "在楼上 · 往楼上",
+  "skin": {
+    "name": "抬头看楼梯上",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "up（向上）+ stairs（楼梯）",
+    "origin": "up 向上＋stairs 台阶：往台阶上面",
+    "sense": "楼梯的上方"
+  },
+  "scene": {
+    "main": "一段带扶手的楼梯从下往上延伸，楼上门口有个人影，楼下的人正抬头往上看，楼梯被暖光照亮",
+    "sub": "往楼梯上面看",
+    "template": "upstairs",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "upstairs",
+      "p": "/ˌʌpˈsteəz/",
+      "m": "在楼上"
+    },
+    {
+      "pos": "n.",
+      "w": "stair",
+      "p": "/steə(r)/",
+      "m": "台阶"
+    },
+    {
+      "pos": "n.",
+      "w": "staircase",
+      "p": "/ˈsteəkeɪs/",
+      "m": "楼梯"
+    },
+    {
+      "pos": "adv.",
+      "w": "downstairs",
+      "p": "/ˌdaʊnˈsteəz/",
+      "m": "在楼下"
+    },
+    {
+      "pos": "n.",
+      "w": "step",
+      "p": "/step/",
+      "m": "一步"
+    },
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː(r)/",
+      "m": "楼层"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go upstairs",
+      "meaning": "上楼"
+    },
+    {
+      "pattern": "walk upstairs",
+      "meaning": "走上楼"
+    },
+    {
+      "pattern": "upstairs room",
+      "meaning": "楼上的房间"
+    },
+    {
+      "pattern": "the upstairs neighbour",
+      "meaning": "楼上的邻居"
+    },
+    {
+      "pattern": "run upstairs",
+      "meaning": "跑上楼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She went {{w}} to bed.",
+      "cn": "她上楼睡觉去了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The bedrooms are {{w}}.",
+      "cn": "卧室在楼上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is anyone {{w}}?",
+      "cn": "楼上有人吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ran upstairs two steps at a time.",
+      "cn": "他一次跨两级台阶跑上楼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "upstairs 本身含方向",
+      "text": "go upstairs 不再加 to；upstairs 已含「往/在」。",
+      "wrong": "go to upstairs",
+      "right": "go upstairs"
+    },
+    {
+      "tip": "upstairs 作形容词",
+      "text": "可放名词前：the upstairs room。",
+      "wrong": "the room upstairs（也可，含义略不同）",
+      "right": "the upstairs room"
+    },
+    {
+      "tip": "反义是 downstairs",
+      "text": "上楼 upstairs，下楼 downstairs。",
+      "wrong": "upstair（少一个 s）",
+      "right": "upstairs"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "upstairs",
+        "在/往楼上",
+        "go upstairs"
+      ],
+      [
+        "downstairs",
+        "在/往楼下",
+        "go downstairs"
+      ],
+      [
+        "stair",
+        "台阶（一级）",
+        "a flight of stairs"
+      ],
+      [
+        "staircase",
+        "楼梯（整体）",
+        "a spiral staircase"
+      ],
+      [
+        "floor",
+        "楼层",
+        "the second floor"
+      ]
+    ],
+    "chant": "楼上 upstairs，楼下 downstairs，台阶 stair，楼梯 staircase，楼层 floor。"
+  },
+  "fills": [
+    {
+      "sentence": "She went ___ to bed.",
+      "answer": "upstairs",
+      "hint": "上楼"
+    },
+    {
+      "sentence": "The bedrooms are ___.",
+      "answer": "upstairs",
+      "hint": "在楼上"
+    },
+    {
+      "sentence": "He ran ___ two steps at a time.",
+      "answer": "upstairs",
+      "hint": "往楼上"
+    },
+    {
+      "sentence": "Is anyone ___?",
+      "answer": "downstairs",
+      "hint": "在楼下"
+    },
+    {
+      "sentence": "He climbed the ___.",
+      "answer": "staircase",
+      "hint": "楼梯"
+    }
+  ],
+  "review": [
+    "复述抬头看楼梯上人影的画面",
+    "记 up 向上＋stairs 台阶",
+    "go upstairs 不加 to",
+    "记住反义 downstairs"
+  ],
+  "writeSample": "A staircase with a handrail rises from below, a figure visible at the doorway above, and someone down below is looking up as warm light fills the stairs."
+}

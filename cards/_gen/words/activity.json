@@ -1,0 +1,204 @@
+{
+  "word": "activity",
+  "ipaUK": "ˈæktɪvəti",
+  "ipaUS": "ækˈtɪvəti",
+  "pos": "n.",
+  "gloss": "活动 · 行动 · 活跃",
+  "skin": {
+    "name": "围桌一起做，就是活动",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "act（做）+ -ivity（名词后缀）",
+    "origin": "act 做＋ivity 表性质：做出来的事",
+    "sense": "动起来、有事在做"
+  },
+  "scene": {
+    "main": "长桌边围了一圈人，有人低头摆弄手里的东西，桌上摊着纸和花盆，谁都没闲着",
+    "sub": "一起动手的那件事",
+    "template": "activity",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "做、行动"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "adj.",
+      "w": "active",
+      "p": "/ˈæktɪv/",
+      "m": "活跃的"
+    },
+    {
+      "pos": "v.",
+      "w": "activate",
+      "p": "/ˈæktɪveɪt/",
+      "m": "激活"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə(r)/",
+      "m": "演员"
+    },
+    {
+      "pos": "v.",
+      "w": "react",
+      "p": "/riˈækt/",
+      "m": "反应"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "outdoor activities",
+      "meaning": "户外活动"
+    },
+    {
+      "pattern": "classroom activity",
+      "meaning": "课堂活动"
+    },
+    {
+      "pattern": "take part in an activity",
+      "meaning": "参加活动"
+    },
+    {
+      "pattern": "physical activity",
+      "meaning": "体育活动"
+    },
+    {
+      "pattern": "daily activities",
+      "meaning": "日常活动"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school offers many after-class {{w}}ies.",
+      "cn": "学校提供很多课外活动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Group {{w}} help students learn from each other.",
+      "cn": "小组活动帮学生互相学习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What {{w}} do you do after work?",
+      "cn": "你下班后做什么活动？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Regular physical {{w}} is good for health.",
+      "cn": "规律的体育活动有益健康。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "activity 是可数名词",
+      "text": "一件件活动可数，泛指时用复数 activities。",
+      "wrong": "do many activity",
+      "right": "do many activities"
+    },
+    {
+      "tip": "act 与 activity",
+      "text": "act 偏「一次行动」，activity 偏「一类活动」。",
+      "wrong": "a classroom act",
+      "right": "a classroom activity"
+    },
+    {
+      "tip": "activity 不等于 action",
+      "text": "action 强调「行动这件事」，activity 强调「搞什么活动」。",
+      "wrong": "take action in class",
+      "right": "take part in an activity"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "activity",
+        "活动（具体做的事）",
+        "an outdoor activity"
+      ],
+      [
+        "action",
+        "行动（做了什么）",
+        "take action"
+      ],
+      [
+        "act",
+        "一次举动",
+        "an act of kindness"
+      ],
+      [
+        "event",
+        "事件（较大）",
+        "a big event"
+      ],
+      [
+        "exercise",
+        "锻炼",
+        "do exercise"
+      ]
+    ],
+    "chant": "做的活动 activity，行动 action，一次举动 act，大事件 event，锻炼身体 exercise。"
+  },
+  "fills": [
+    {
+      "sentence": "We did many group ___ in class.",
+      "answer": "activities",
+      "hint": "集体活动"
+    },
+    {
+      "sentence": "He took ___ to stop the fire.",
+      "answer": "action",
+      "hint": "采取行动"
+    },
+    {
+      "sentence": "It was an ___ of kindness.",
+      "answer": "act",
+      "hint": "一次善举"
+    },
+    {
+      "sentence": "The sports meet is a big ___.",
+      "answer": "event",
+      "hint": "大事件"
+    },
+    {
+      "sentence": "You should do more ___.",
+      "answer": "exercise",
+      "hint": "锻炼"
+    }
+  ],
+  "review": [
+    "复述长桌边一圈人动手做事的画面",
+    "记 act 做＋ivity＝做出来的事",
+    "分清 activity / action / act",
+    "记住 outdoor activities"
+  ],
+  "writeSample": "Around the long table a group of people are busy with their hands, paper and flower pots spread out before them, and no one is sitting idle."
+}

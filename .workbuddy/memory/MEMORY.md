@@ -22,6 +22,7 @@
 - `split` 皮肤 hero.js css 第一行写 `.hero::before{display:none!important}`（是 `.hero` 不是 `.hero-<word>`）。
 - 镜像（`mirror`）只在 hero-kit 里固定 false；手绘卡按词义判断：可成对/重复出现的物件才镜像，有方向性/唯一主体的必须单幅。
 - 长词 ≥10 字母：配色别超 3 色、`wordSize` 68~76。
+- **≥8 字母的词不要配 `font:'serif'`**：elephant 的 `ele` 衬线咬成一团，降字号无效，改 `sans` 才清楚。`frame` art 只画两道细线、几乎隐形；`vlines` 是 motif 不是 art 构型，写进 hero.js 会静默不画。
 - 所有动画带 `prefers-reduced-motion` 降级；生长/脉冲类最低态 ≥.7 存在感。
 - `skins.js` 的 motif 只有 `blueprint/confetti/contour/dots/grid/hazard/ripple/rules/stripe/vlines/waves/none`，写 `rays` 会静默失效。
 - 释义胶囊压住 hero 的 y111~161 / x225~675，道具放两侧或 y>165。

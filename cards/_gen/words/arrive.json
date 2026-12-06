@@ -1,0 +1,204 @@
+{
+  "word": "arrive",
+  "ipaUK": "əˈraɪv",
+  "ipaUS": "əˈraɪv",
+  "pos": "v.",
+  "gloss": "到达 · 抵达",
+  "skin": {
+    "name": "终于到了",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古法语 ariver ← 拉丁 ad ripam（靠岸）",
+    "origin": "ad 向＋ripa 岸：船靠岸",
+    "sense": "走到目的地"
+  },
+  "scene": {
+    "main": "站台边，两个人拖着行李到了：一个背着大背包，一个拽着行李箱，其中一人抬手朝前示意，像在说「到了」",
+    "sub": "人到了地方",
+    "template": "arrive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "arrival",
+      "p": "/əˈraɪvl/",
+      "m": "到达"
+    },
+    {
+      "pos": "v.",
+      "w": "arrive",
+      "p": "/əˈraɪv/",
+      "m": "到达"
+    },
+    {
+      "pos": "v.",
+      "w": "reach",
+      "p": "/riːtʃ/",
+      "m": "抵达"
+    },
+    {
+      "pos": "n.",
+      "w": "destination",
+      "p": "/ˌdestɪˈneɪʃn/",
+      "m": "目的地"
+    },
+    {
+      "pos": "v.",
+      "w": "land",
+      "p": "/lænd/",
+      "m": "着陆"
+    },
+    {
+      "pos": "v.",
+      "w": "get",
+      "p": "/ɡet/",
+      "m": "到达（get to）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "arrive at",
+      "meaning": "到达（小地点）"
+    },
+    {
+      "pattern": "arrive in",
+      "meaning": "到达（大地点）"
+    },
+    {
+      "pattern": "arrive home",
+      "meaning": "到家"
+    },
+    {
+      "pattern": "arrive on time",
+      "meaning": "准时到"
+    },
+    {
+      "pattern": "arrive by train",
+      "meaning": "坐火车到"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}d at the station at noon.",
+      "cn": "我们中午到了车站。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They will {{w}} in Beijing tomorrow.",
+      "cn": "他们明天到北京。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What time does the train {{w}}?",
+      "cn": "火车几点到？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She arrived home late last night.",
+      "cn": "她昨晚很晚到家。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at 与 in 看地点大小",
+      "text": "小地点 at，大地点 in；城市国家用 in。",
+      "wrong": "arrive in the station",
+      "right": "arrive at the station"
+    },
+    {
+      "tip": "arrive home 不加 to",
+      "text": "home 作副词，直接 arrive home。",
+      "wrong": "arrive at home",
+      "right": "arrive home"
+    },
+    {
+      "tip": "arrive 是不及物",
+      "text": "后面不能直接跟宾语，要加介词。",
+      "wrong": "arrive the city",
+      "right": "arrive in the city"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "arrive",
+        "到达（不及物）",
+        "arrive at the station"
+      ],
+      [
+        "reach",
+        "抵达（及物）",
+        "reach the station"
+      ],
+      [
+        "get to",
+        "到达（口语）",
+        "get to the station"
+      ],
+      [
+        "land",
+        "着陆",
+        "the plane landed"
+      ],
+      [
+        "reach out",
+        "伸出手",
+        "reach out for help"
+      ]
+    ],
+    "chant": "到达 arrive（加介词），直接到 reach，口语 get to，飞机着陆 land。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ed at the station at noon.",
+      "answer": "arrived",
+      "hint": "到达"
+    },
+    {
+      "sentence": "They will ___ in Beijing tomorrow.",
+      "answer": "arrive",
+      "hint": "到达"
+    },
+    {
+      "sentence": "He ___ed the city before dark.",
+      "answer": "reached",
+      "hint": "抵达（及物）"
+    },
+    {
+      "sentence": "She ___ home late.",
+      "answer": "arrived",
+      "hint": "到家"
+    },
+    {
+      "sentence": "The plane ___ed safely.",
+      "answer": "landed",
+      "hint": "着陆"
+    }
+  ],
+  "review": [
+    "复述站台两人拖箱到达的画面",
+    "记 ad ripam 靠岸＝到达",
+    "分清 arrive at / arrive in / reach",
+    "记住 arrive home 不加 to"
+  ],
+  "writeSample": "On the platform two travelers have just arrived, one with a big backpack and one pulling a suitcase, and one raises a hand to point ahead."
+}

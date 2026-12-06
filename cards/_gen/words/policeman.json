@@ -1,0 +1,204 @@
+{
+  "word": "policeman",
+  "ipaUK": "pəˈliːsmən",
+  "ipaUS": "pəˈliːsmən",
+  "pos": "n.",
+  "gloss": "警察",
+  "skin": {
+    "name": "路口伸手指挥",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "police（治安）+ man（人）",
+    "origin": "police 治安＋man 人：干治安这行的人",
+    "sense": "维持秩序的人"
+  },
+  "scene": {
+    "main": "路口，穿深蓝制服的交警站得笔直，一只手向前伸直示意车辆停下，身后停着一辆车，旁边有个小孩在看",
+    "sub": "站在那儿指挥的人",
+    "template": "policeman",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "police",
+      "p": "/pəˈliːs/",
+      "m": "警方"
+    },
+    {
+      "pos": "n.",
+      "w": "policeman",
+      "p": "/pəˈliːsmən/",
+      "m": "男警察"
+    },
+    {
+      "pos": "n.",
+      "w": "policewoman",
+      "p": "/pəˈliːswʊmən/",
+      "m": "女警察"
+    },
+    {
+      "pos": "n.",
+      "w": "policy",
+      "p": "/ˈpɒləsi/",
+      "m": "政策"
+    },
+    {
+      "pos": "v.",
+      "w": "patrol",
+      "p": "/pəˈtrəʊl/",
+      "m": "巡逻"
+    },
+    {
+      "pos": "n.",
+      "w": "officer",
+      "p": "/ˈɒfɪsə(r)/",
+      "m": "警官"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a traffic policeman",
+      "meaning": "交警"
+    },
+    {
+      "pattern": "police station",
+      "meaning": "警察局"
+    },
+    {
+      "pattern": "call the police",
+      "meaning": "报警"
+    },
+    {
+      "pattern": "police officer",
+      "meaning": "警官"
+    },
+    {
+      "pattern": "police car",
+      "meaning": "警车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} directed the traffic.",
+      "cn": "一名警察在指挥交通。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} stopped the car.",
+      "cn": "警察拦下了车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Call the police at once!",
+      "cn": "马上报警！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The officer patrols the street at night.",
+      "cn": "警官夜里在街上巡逻。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数把 man 变 men",
+      "text": "policeman → policemen，不是 policemans。",
+      "wrong": "policemans",
+      "right": "policemen"
+    },
+    {
+      "tip": "police 集合名词",
+      "text": "police 作整体，谓语用复数；a policeman 才单数。",
+      "wrong": "The police is coming.",
+      "right": "The police are coming."
+    },
+    {
+      "tip": "policeman 男女",
+      "text": "男 policeman，女 policewoman，统称 police officer。",
+      "wrong": "a policewoman（指男）",
+      "right": "a policeman"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "policeman",
+        "男警察",
+        "a traffic policeman"
+      ],
+      [
+        "policewoman",
+        "女警察",
+        "a policewoman"
+      ],
+      [
+        "police",
+        "警方（集合）",
+        "The police are here"
+      ],
+      [
+        "officer",
+        "警官（正式）",
+        "a police officer"
+      ],
+      [
+        "guard",
+        "守卫",
+        "a security guard"
+      ]
+    ],
+    "chant": "男警 policeman，女警 policewoman，警方 police，警官 officer，守卫 guard。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ directed the traffic.",
+      "answer": "policeman",
+      "hint": "男警察"
+    },
+    {
+      "sentence": "A ___ stopped the car.",
+      "answer": "policewoman",
+      "hint": "女警察"
+    },
+    {
+      "sentence": "The ___ are coming.",
+      "answer": "police",
+      "hint": "警方"
+    },
+    {
+      "sentence": "Call the ___.",
+      "answer": "police",
+      "hint": "报警"
+    },
+    {
+      "sentence": "He is a police ___.",
+      "answer": "officer",
+      "hint": "警官"
+    }
+  ],
+  "review": [
+    "复述路口交警伸手的画面",
+    "记 police 治安＋man 人",
+    "policeman 复数是 policemen",
+    "记住 police 谓语用复数"
+  ],
+  "writeSample": "At the crossing a traffic policeman in a dark blue uniform stands straight, one arm extended to stop a car, a child watching nearby."
+}

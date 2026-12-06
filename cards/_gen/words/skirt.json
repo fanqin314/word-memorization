@@ -1,0 +1,204 @@
+{
+  "word": "skirt",
+  "ipaUK": "skɜːt",
+  "ipaUS": "skɜːrt",
+  "pos": "n.",
+  "gloss": "裙子 · 下摆",
+  "skin": {
+    "name": "裙摆转起来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "古法语 esquerre（斜布）← sker（切）",
+    "origin": "原指裁成斜片围在腰下的布",
+    "sense": "围在腰下的一大片布"
+  },
+  "scene": {
+    "main": "户外空地上，女士穿一条蓝色长裙，裙摆被动作带得向一侧扬起来，上身是白上衣，脚踩深色鞋",
+    "sub": "围在腰下的那片布转起来",
+    "template": "skirt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "skirt",
+      "p": "/skɜːt/",
+      "m": "裙子"
+    },
+    {
+      "pos": "n.",
+      "w": "shirt",
+      "p": "/ʃɜːt/",
+      "m": "衬衫"
+    },
+    {
+      "pos": "n.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "连衣裙"
+    },
+    {
+      "pos": "n.",
+      "w": "trousers",
+      "p": "/ˈtraʊzəz/",
+      "m": "裤子"
+    },
+    {
+      "pos": "n.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "外套"
+    },
+    {
+      "pos": "v.",
+      "w": "skirt",
+      "p": "/skɜːt/",
+      "m": "绕过、避开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a long skirt",
+      "meaning": "长裙"
+    },
+    {
+      "pattern": "wear a skirt",
+      "meaning": "穿裙子"
+    },
+    {
+      "pattern": "a pleated skirt",
+      "meaning": "百褶裙"
+    },
+    {
+      "pattern": "skirt around",
+      "meaning": "绕过"
+    },
+    {
+      "pattern": "skirt the issue",
+      "meaning": "回避问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a blue {{w}} to the party.",
+      "cn": "她穿了条蓝裙子去聚会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The wind lifted her {{w}}.",
+      "cn": "风把她的裙子吹起来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much is this {{w}}?",
+      "cn": "这条裙子多少钱？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car skirted around the lake.",
+      "cn": "车绕着湖开过去。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "skirt 是半身裙",
+      "text": "半身穿的叫 skirt，连体的叫 dress。",
+      "wrong": "a skirt one-piece",
+      "right": "a dress"
+    },
+    {
+      "tip": "skirt 也可作动词",
+      "text": "作动词意为「绕开、回避」。",
+      "wrong": "skirt the problem（作名词）",
+      "right": "skirt the issue"
+    },
+    {
+      "tip": "skirt 与 shirt",
+      "text": "skirt 裙子，shirt 衬衫，别混。",
+      "wrong": "wear a shirt（指下身）",
+      "right": "wear a skirt"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "skirt",
+        "半身裙",
+        "a long skirt"
+      ],
+      [
+        "dress",
+        "连衣裙",
+        "a summer dress"
+      ],
+      [
+        "shirt",
+        "衬衫",
+        "a cotton shirt"
+      ],
+      [
+        "trousers",
+        "裤子",
+        "a pair of trousers"
+      ],
+      [
+        "coat",
+        "外套",
+        "a warm coat"
+      ]
+    ],
+    "chant": "半身裙 skirt，连衣裙 dress，衬衫 shirt，裤子 trousers，外套 coat。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a blue ___ to the party.",
+      "answer": "skirt",
+      "hint": "半身裙"
+    },
+    {
+      "sentence": "He bought a white ___.",
+      "answer": "shirt",
+      "hint": "衬衫"
+    },
+    {
+      "sentence": "It is a one-piece ___.",
+      "answer": "dress",
+      "hint": "连衣裙"
+    },
+    {
+      "sentence": "The car ___ed around the lake.",
+      "answer": "skirted",
+      "hint": "绕过"
+    },
+    {
+      "sentence": "Put on a warm ___, it is cold.",
+      "answer": "coat",
+      "hint": "外套"
+    }
+  ],
+  "review": [
+    "复述蓝裙摆被带起来的画面",
+    "记 esquerre 斜布＝围腰下的布",
+    "分清 skirt / dress / shirt",
+    "记住 skirt 可作动词"
+  ],
+  "writeSample": "In an open outdoor space a woman wears a long blue skirt, the hem swinging to one side, a white top above and dark shoes below."
+}

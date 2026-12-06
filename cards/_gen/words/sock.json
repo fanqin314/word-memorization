@@ -1,0 +1,203 @@
+{
+  "word": "sock",
+  "ipaUK": "sɒk",
+  "ipaUS": "sɑːk",
+  "pos": "n.",
+  "gloss": "短袜",
+  "skin": {
+    "name": "坐着穿条纹袜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "stripe",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 soccus（软底鞋）",
+    "origin": "soccus 软鞋：套在脚上的软东西",
+    "sense": "套到脚上的那一截"
+  },
+  "scene": {
+    "main": "床上坐着个小男孩，低头把一条蓝白条纹的袜子往脚上套，旁边还摆着另一只，床单是暖色的",
+    "sub": "往脚上套的那一截",
+    "template": "sock",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sock",
+      "p": "/sɒk/",
+      "m": "短袜"
+    },
+    {
+      "pos": "n.",
+      "w": "stocking",
+      "p": "/ˈstɒkɪŋ/",
+      "m": "长筒袜"
+    },
+    {
+      "pos": "n. shoe",
+      "w": "/ʃuː/",
+      "p": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "靴子"
+    },
+    {
+      "pos": "n.",
+      "w": "slipper",
+      "p": "/ˈslɪpə(r)/",
+      "m": "拖鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "sandal",
+      "p": "/ˈsændl/",
+      "m": "凉鞋"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of socks",
+      "meaning": "一双袜子"
+    },
+    {
+      "pattern": "wear socks",
+      "meaning": "穿袜子"
+    },
+    {
+      "pattern": "wool socks",
+      "meaning": "羊毛袜"
+    },
+    {
+      "pattern": "sock drawer",
+      "meaning": "放袜子的抽屉"
+    },
+    {
+      "pattern": "striped socks",
+      "meaning": "条纹袜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boy put on a {{w}}.",
+      "cn": "男孩穿上一只袜子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I bought two pairs of {{w}}s.",
+      "cn": "我买了两双袜子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is my other {{w}}?",
+      "cn": "我另一只袜子在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took off his shoes and {{w}}s.",
+      "cn": "他脱了鞋和袜子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "袜子按双算",
+      "text": "两只一双用 a pair of socks；一只用 a sock。",
+      "wrong": "a socks（一只）",
+      "right": "a pair of socks"
+    },
+    {
+      "tip": "sock 与 stocking",
+      "text": "sock 短袜，stocking 长筒袜。",
+      "wrong": "a long sock（到膝盖）",
+      "right": "a stocking"
+    },
+    {
+      "tip": "other 指另一只",
+      "text": "两只里剩下那只说 the other sock。",
+      "wrong": "another sock（两只中）",
+      "right": "the other sock"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sock",
+        "短袜",
+        "a pair of socks"
+      ],
+      [
+        "stocking",
+        "长筒袜",
+        "a silk stocking"
+      ],
+      [
+        "shoe",
+        "鞋",
+        "a pair of shoes"
+      ],
+      [
+        "slipper",
+        "拖鞋",
+        "wear slippers"
+      ],
+      [
+        "boot",
+        "靴子",
+        "a pair of boots"
+      ]
+    ],
+    "chant": "短袜 sock，长筒 stocking，鞋 shoe，拖鞋 slipper，靴子 boot。"
+  },
+  "fills": [
+    {
+      "sentence": "The boy put on a ___.",
+      "answer": "sock",
+      "hint": "短袜"
+    },
+    {
+      "sentence": "I bought two pairs of ___.",
+      "answer": "socks",
+      "hint": "袜子"
+    },
+    {
+      "sentence": "Where is my other ___?",
+      "answer": "sock",
+      "hint": "另一只袜子"
+    },
+    {
+      "sentence": "She wore a silk ___.",
+      "answer": "stocking",
+      "hint": "长筒袜"
+    },
+    {
+      "sentence": "He took off his ___.",
+      "answer": "shoes",
+      "hint": "鞋"
+    }
+  ],
+  "review": [
+    "复述男孩在床上穿条纹袜的画面",
+    "记 soccus 软鞋＝套脚的那一截",
+    "袜子按双 a pair of socks",
+    "分清 sock / stocking"
+  ],
+  "writeSample": "A little boy sits on the bed, pulling a blue-and-white striped sock onto his foot, the other sock lying beside him on the warm sheet."
+}

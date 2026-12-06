@@ -1,0 +1,204 @@
+{
+  "word": "hotel",
+  "ipaUK": "həʊˈtel",
+  "ipaUS": "hoʊˈtel",
+  "pos": "n.",
+  "gloss": "酒店 · 旅馆",
+  "skin": {
+    "name": "拖着箱子办入住",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古法语 hostel ← 拉丁 hospital（客房）",
+    "origin": "hostel 旅舍：供客人住的地方",
+    "sense": "出门在外落脚的屋子"
+  },
+  "scene": {
+    "main": "大堂柜台前，男人拖着行李箱站在这一侧，柜台后的女人抬头招呼，背景是暖色的墙和几盆绿植",
+    "sub": "先在这儿住下",
+    "template": "hotel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hostel",
+      "p": "/ˈhɒstl/",
+      "m": "旅舍"
+    },
+    {
+      "pos": "n.",
+      "w": "host",
+      "p": "/həʊst/",
+      "m": "主人、东道主"
+    },
+    {
+      "pos": "n.",
+      "w": "hospitality",
+      "p": "/ˌhɒspɪˈtæləti/",
+      "m": "好客"
+    },
+    {
+      "pos": "n.",
+      "w": "inn",
+      "p": "/ɪn/",
+      "m": "小旅馆"
+    },
+    {
+      "pos": "n.",
+      "w": "lodge",
+      "p": "/lɒdʒ/",
+      "m": "山间小屋"
+    },
+    {
+      "pos": "n.",
+      "w": "motel",
+      "p": "/məʊˈtel/",
+      "m": "汽车旅馆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hotel room",
+      "meaning": "酒店房间"
+    },
+    {
+      "pattern": "book a hotel",
+      "meaning": "订酒店"
+    },
+    {
+      "pattern": "check in at a hotel",
+      "meaning": "办理入住"
+    },
+    {
+      "pattern": "five-star hotel",
+      "meaning": "五星级酒店"
+    },
+    {
+      "pattern": "hotel lobby",
+      "meaning": "酒店大堂"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We booked a {{w}} near the station.",
+      "cn": "我们订了车站附近的一家酒店。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} room was clean and quiet.",
+      "cn": "酒店房间干净又安静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is the nearest {{w}}?",
+      "cn": "最近的酒店在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They checked in at the {{w}} at midnight.",
+      "cn": "他们午夜在酒店办了入住。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hotel 重音在后",
+      "text": "hotel 读 /həʊˈtel/，重音在 tel。",
+      "wrong": "HO-tel",
+      "right": "ho-TEL"
+    },
+    {
+      "tip": "住酒店用 stay at",
+      "text": "stay at a hotel，不用 sleep a hotel。",
+      "wrong": "sleep a hotel",
+      "right": "stay at a hotel"
+    },
+    {
+      "tip": "住店是 check in",
+      "text": "办理入住 check in，退房 check out。",
+      "wrong": "check out a hotel（住进去）",
+      "right": "check in at a hotel"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hotel",
+        "酒店（较正式）",
+        "book a hotel"
+      ],
+      [
+        "hostel",
+        "旅舍（便宜多人间）",
+        "a youth hostel"
+      ],
+      [
+        "inn",
+        "小旅馆",
+        "a country inn"
+      ],
+      [
+        "motel",
+        "汽车旅馆",
+        "a roadside motel"
+      ],
+      [
+        "lodge",
+        "山间小屋",
+        "a ski lodge"
+      ]
+    ],
+    "chant": "酒店 hotel，旅舍 hostel，小旅馆 inn，汽车旅馆 motel，山屋 lodge。"
+  },
+  "fills": [
+    {
+      "sentence": "We booked a ___ near the station.",
+      "answer": "hotel",
+      "hint": "酒店"
+    },
+    {
+      "sentence": "Students often stay at a youth ___.",
+      "answer": "hostel",
+      "hint": "青年旅舍"
+    },
+    {
+      "sentence": "They stopped at a country ___ for the night.",
+      "answer": "inn",
+      "hint": "小旅馆"
+    },
+    {
+      "sentence": "We___in at midnight.",
+      "answer": "checked",
+      "hint": "办理入住"
+    },
+    {
+      "sentence": "The ___ lobby was bright.",
+      "answer": "hotel",
+      "hint": "酒店大堂"
+    }
+  ],
+  "review": [
+    "复述前台拖箱办入住的画面",
+    "记 hostel 旅舍＝客人住的地方",
+    "分清 hotel / hostel / inn / motel",
+    "记住 check in / check out"
+  ],
+  "writeSample": "At the reception desk a man with a suitcase is checking in, the clerk behind the counter looks up to greet him, and warm walls and green plants fill the lobby."
+}

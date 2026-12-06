@@ -1,0 +1,204 @@
+{
+  "word": "writing",
+  "ipaUK": "ˈraɪtɪŋ",
+  "ipaUS": "ˈraɪtɪŋ",
+  "pos": "n.",
+  "gloss": "写作 · 书写",
+  "skin": {
+    "name": "台灯下伏案写字",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "write（写）+ -ing（名词后缀）",
+    "origin": "write 写＋ing 表这件事：写的行为",
+    "sense": "伏案写出来的那些字"
+  },
+  "scene": {
+    "main": "书桌前，女士低着头用笔在纸上写，一只手扶着纸，桌上开着台灯，旁边有杯子和几张写好的纸",
+    "sub": "低头在写",
+    "template": "writing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    },
+    {
+      "pos": "n.",
+      "w": "writer",
+      "p": "/ˈraɪtə(r)/",
+      "m": "作家"
+    },
+    {
+      "pos": "adj.",
+      "w": "written",
+      "p": "/ˈrɪtn/",
+      "m": "书面的"
+    },
+    {
+      "pos": "n.",
+      "w": "handwriting",
+      "p": "/ˈhændraɪtɪŋ/",
+      "m": "书法、笔迹"
+    },
+    {
+      "pos": "v.",
+      "w": "rewrite",
+      "p": "/ˌriːˈraɪt/",
+      "m": "重写"
+    },
+    {
+      "pos": "n.",
+      "w": "draft",
+      "p": "/drɑːft/",
+      "m": "草稿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "writing skills",
+      "meaning": "写作技巧"
+    },
+    {
+      "pattern": "creative writing",
+      "meaning": "创意写作"
+    },
+    {
+      "pattern": "writing desk",
+      "meaning": "书桌"
+    },
+    {
+      "pattern": "in writing",
+      "meaning": "以书面形式"
+    },
+    {
+      "pattern": "writing paper",
+      "meaning": "稿纸"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} is clear and neat.",
+      "cn": "她的字写得清楚工整。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I practise {{w}} every evening.",
+      "cn": "我每晚练写作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please put it in {{w}}.",
+      "cn": "请书面写下来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He makes a living by {{w}}.",
+      "cn": "他靠写作谋生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "writing 不可数",
+      "text": "泛指写作不可数；一篇作品才用 a writing。",
+      "wrong": "a writing（泛指写作）",
+      "right": "writing"
+    },
+    {
+      "tip": "write 过去式 wrote",
+      "text": "write-wrote-written，别写 writed。",
+      "wrong": "writed",
+      "right": "wrote"
+    },
+    {
+      "tip": "书面用 in writing",
+      "text": "in writing 表「以书面形式」。",
+      "wrong": "with writing",
+      "right": "in writing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "writing",
+        "写作、书写",
+        "practise writing"
+      ],
+      [
+        "write",
+        "写（动词）",
+        "write a letter"
+      ],
+      [
+        "writer",
+        "作家",
+        "a famous writer"
+      ],
+      [
+        "draft",
+        "草稿",
+        "a rough draft"
+      ],
+      [
+        "handwriting",
+        "笔迹",
+        "neat handwriting"
+      ]
+    ],
+    "chant": "写作 writing，写 write，作家 writer，草稿 draft，笔迹 handwriting。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ is clear and neat.",
+      "answer": "writing",
+      "hint": "书写"
+    },
+    {
+      "sentence": "I practise ___ every evening.",
+      "answer": "writing",
+      "hint": "写作"
+    },
+    {
+      "sentence": "He ___ a letter yesterday.",
+      "answer": "wrote",
+      "hint": "写（过去式）"
+    },
+    {
+      "sentence": "She is a famous ___.",
+      "answer": "writer",
+      "hint": "作家"
+    },
+    {
+      "sentence": "Please put it in ___.",
+      "answer": "writing",
+      "hint": "书面形式"
+    }
+  ],
+  "review": [
+    "复述台灯下伏案写字的画面",
+    "记 write＋ing＝写这件事",
+    "writing 泛指不可数",
+    "记住 write-wrote-written"
+  ],
+  "writeSample": "At a desk a woman bends over her paper, pen in hand, a lamp lit beside her and a cup and several written sheets nearby."
+}
