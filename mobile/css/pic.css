@@ -3,9 +3,10 @@
    只在切到题目模式时由 app.js 注入，不进首屏
    ========================================================================== */
 /* 题目模式复用卡片页外壳，只把牌堆换成题目区 */
-.pic-mode .deck-mask,
 .pic-mode .stack,
 .pic-mode .mini-card{display:none;}
+/* 牌堆的位置计数在题目模式下不会更新，留着会和题目计数打架 */
+.pic-mode .deck-pos{display:none;}
 .pic-host{position:relative;flex:1;min-height:0;overflow:auto;}
 
 .pic-wrap{
@@ -36,12 +37,12 @@
   font-family:var(--sans);font-size:1rem;line-height:1.72;color:var(--ink);
 }
 .pic-word{
-  display:flex;align-items:baseline;gap:10px;
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;
   padding:6px 2px 10px;
 }
 .pic-word .word{
-  font-family:var(--display);font-size:2rem;line-height:1.1;
-  letter-spacing:-.02em;color:var(--ink);
+  font-family:var(--display);font-size:clamp(1.5rem,7.4vw,2rem);line-height:1.1;
+  letter-spacing:-.02em;color:var(--ink);overflow-wrap:anywhere;
 }
 .pic-word .ipa{font-family:var(--mono);font-size:.85rem;color:var(--ink-faint);}
 .pic-word .thumb{

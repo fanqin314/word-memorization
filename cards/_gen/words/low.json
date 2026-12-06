@@ -1,0 +1,204 @@
+{
+  "word": "low",
+  "ipaUK": "ləʊ",
+  "ipaUS": "loʊ",
+  "pos": "adj.",
+  "gloss": "低的 · 矮的",
+  "skin": {
+    "name": "够书架下层的书",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古诺尔斯语 lāgr（低）",
+    "origin": "lag 低：位置不高的",
+    "sense": "离地面近的状态"
+  },
+  "scene": {
+    "main": "书房里，孩子蹲在地上伸手够书架最下层的书，上层书架够不着，旁边有椅子和绿植",
+    "sub": "离地面近的状态",
+    "template": "low",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "low",
+      "p": "/ləʊ/",
+      "m": "低的"
+    },
+    {
+      "pos": "adj.",
+      "w": "high",
+      "p": "/haɪ/",
+      "m": "高的"
+    },
+    {
+      "pos": "adj.",
+      "w": "short",
+      "p": "/ʃɔːt/",
+      "m": "矮的"
+    },
+    {
+      "pos": "v.",
+      "w": "lower",
+      "p": "/ˈləʊə(r)/",
+      "m": "降低"
+    },
+    {
+      "pos": "adv.",
+      "w": "lowly",
+      "p": "/ˈləʊli/",
+      "m": "谦卑地"
+    },
+    {
+      "pos": "n.",
+      "w": "lowland",
+      "p": "/ˈləʊlənd/",
+      "m": "低地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a low price",
+      "meaning": "低价"
+    },
+    {
+      "pattern": "low price",
+      "meaning": "低价格"
+    },
+    {
+      "pattern": "speak in a low voice",
+      "meaning": "低声说"
+    },
+    {
+      "pattern": "a low wall",
+      "meaning": "矮墙"
+    },
+    {
+      "pattern": "at low cost",
+      "meaning": "低成本"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The book is on the {{w}} shelf.",
+      "cn": "书在下层书架上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The price is quite {{w}}.",
+      "cn": "价格相当低。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Speak in a {{w}} voice.",
+      "cn": "小声点说。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun is low in the sky.",
+      "cn": "太阳低垂在天边。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "low 与 short",
+      "text": "low 指位置低，short 指高度矮/长度短。",
+      "wrong": "a short price（低）",
+      "right": "a low price"
+    },
+    {
+      "tip": "价格低用 low",
+      "text": "价格 low/high，不用 cheap/expensive 修饰 price。",
+      "wrong": "The price is cheap.",
+      "right": "The price is low."
+    },
+    {
+      "tip": "副词 low 与 lowly",
+      "text": "low 可作副词「低地」，lowly 多指谦卑。",
+      "wrong": "（提示）",
+      "right": "low"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "low",
+        "低的",
+        "a low shelf"
+      ],
+      [
+        "high",
+        "高的",
+        "a high wall"
+      ],
+      [
+        "short",
+        "矮的、短的",
+        "a short boy"
+      ],
+      [
+        "lower",
+        "降低（动词）",
+        "lower the price"
+      ],
+      [
+        "cheap",
+        "便宜的",
+        "a cheap book"
+      ]
+    ],
+    "chant": "低的 low，高的 high，矮的 short，降低 lower，便宜 cheap。"
+  },
+  "fills": [
+    {
+      "sentence": "The book is on the ___ shelf.",
+      "answer": "low",
+      "hint": "低的"
+    },
+    {
+      "sentence": "The price is quite ___.",
+      "answer": "low",
+      "hint": "低"
+    },
+    {
+      "sentence": "Speak in a ___ voice.",
+      "answer": "low",
+      "hint": "低声"
+    },
+    {
+      "sentence": "Please ___ the price.",
+      "answer": "lower",
+      "hint": "降低"
+    },
+    {
+      "sentence": "This book is ___.",
+      "answer": "cheap",
+      "hint": "便宜的"
+    }
+  ],
+  "review": [
+    "复述够书架下层书的画面",
+    "记 lag 低＝离地近",
+    "low 与 short 区别",
+    "价格低用 low"
+  ],
+  "writeSample": "In a study a child crouches on the floor reaching for a book on the lowest shelf, the upper shelves out of reach, a chair and green plants nearby."
+}

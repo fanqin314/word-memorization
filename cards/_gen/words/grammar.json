@@ -1,0 +1,204 @@
+{
+  "word": "grammar",
+  "ipaUK": "ˈɡræmə(r)",
+  "ipaUS": "ˈɡræmər",
+  "pos": "n.",
+  "gloss": "语法",
+  "skin": {
+    "name": "孩子摆字母块",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "希腊语 grammar（文字之学）",
+    "origin": "gramma 字母：研究字词怎么排",
+    "sense": "把字词排对的规矩"
+  },
+  "scene": {
+    "main": "桌边，孩子用手摆弄一排彩色字母块，桌上摆着拼好的词和图形，大人坐在旁边看着，像在学字词",
+    "sub": "把字词排对的规矩",
+    "template": "grammar",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grammar",
+      "p": "/ˈɡræmə(r)/",
+      "m": "语法"
+    },
+    {
+      "pos": "adj.",
+      "w": "grammatical",
+      "p": "/ɡrəˈmætɪkl/",
+      "m": "语法的"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə(r)/",
+      "m": "字母"
+    },
+    {
+      "pos": "n.",
+      "w": "sentence",
+      "p": "/ˈsentəns/",
+      "m": "句子"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "词"
+    },
+    {
+      "pos": "n.",
+      "w": "vocabulary",
+      "p": "/vəˈkæbjələri/",
+      "m": "词汇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "grammar rules",
+      "meaning": "语法规则"
+    },
+    {
+      "pattern": "English grammar",
+      "meaning": "英语语法"
+    },
+    {
+      "pattern": "grammar mistake",
+      "meaning": "语法错误"
+    },
+    {
+      "pattern": "learn grammar",
+      "meaning": "学语法"
+    },
+    {
+      "pattern": "grammar book",
+      "meaning": "语法书"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is learning English {{w}}.",
+      "cn": "她在学英语语法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This sentence has a {{w}} mistake.",
+      "cn": "这句有语法错误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is that good {{w}}?",
+      "cn": "那合乎语法吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a good grasp of grammar.",
+      "cn": "他语法掌握得很好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "语法不可数",
+      "text": "grammar 泛指不可数。",
+      "wrong": "a grammar（泛指）",
+      "right": "grammar"
+    },
+    {
+      "tip": "语法书是 a grammar book",
+      "text": "a grammar 也能指一本语法书。",
+      "wrong": "（提示）",
+      "right": "a grammar book"
+    },
+    {
+      "tip": "grammar 与 vocabulary",
+      "text": "grammar 语法，vocabulary 词汇。",
+      "wrong": "（提示）",
+      "right": "grammar / vocabulary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grammar",
+        "语法",
+        "English grammar"
+      ],
+      [
+        "vocabulary",
+        "词汇",
+        "a large vocabulary"
+      ],
+      [
+        "sentence",
+        "句子",
+        "a long sentence"
+      ],
+      [
+        "word",
+        "词",
+        "a new word"
+      ],
+      [
+        "spelling",
+        "拼写",
+        "correct spelling"
+      ]
+    ],
+    "chant": "语法 grammar，词汇 vocabulary，句子 sentence，词 word，拼写 spelling。"
+  },
+  "fills": [
+    {
+      "sentence": "She is learning English ___.",
+      "answer": "grammar",
+      "hint": "语法"
+    },
+    {
+      "sentence": "This sentence has a ___ mistake.",
+      "answer": "grammar",
+      "hint": "语法"
+    },
+    {
+      "sentence": "He has a large ___.",
+      "answer": "vocabulary",
+      "hint": "词汇量"
+    },
+    {
+      "sentence": "Write a ___.",
+      "answer": "sentence",
+      "hint": "句子"
+    },
+    {
+      "sentence": "Check your ___.",
+      "answer": "spelling",
+      "hint": "拼写"
+    }
+  ],
+  "review": [
+    "复述孩子摆字母块的画面",
+    "记 gramma 字母＝排字规则",
+    "grammar 泛指不可数",
+    "grammar 与 vocabulary 区别"
+  ],
+  "writeSample": "At a table a child arranges colourful letter blocks, with formed words and shapes on the table and an adult sitting nearby watching, as if learning how words go together."
+}

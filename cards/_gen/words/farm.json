@@ -1,0 +1,204 @@
+{
+  "word": "farm",
+  "ipaUK": "fɑːm",
+  "ipaUS": "fɑːrm",
+  "pos": "n.",
+  "gloss": "农场",
+  "skin": {
+    "name": "农场里挤奶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 firma（固定的、租地）",
+    "origin": "farm 租种的地：耕种养殖的地方",
+    "sense": "种地养畜的那片地"
+  },
+  "scene": {
+    "main": "农场里，戴帽子的农人提着桶站在奶牛旁挤奶，背景是红顶谷仓、栅栏和绿草地，阳光充足",
+    "sub": "种地养畜的那片地",
+    "template": "farm",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "farm",
+      "p": "/fɑːm/",
+      "m": "农场"
+    },
+    {
+      "pos": "n.",
+      "w": "farmer",
+      "p": "/ˈfɑːmə(r)/",
+      "m": "农民"
+    },
+    {
+      "pos": "v.",
+      "w": "farm",
+      "p": "/fɑːm/",
+      "m": "耕种"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "田地"
+    },
+    {
+      "pos": "n.",
+      "w": "barn",
+      "p": "/bɑːn/",
+      "m": "谷仓"
+    },
+    {
+      "pos": "adj.",
+      "w": "rural",
+      "p": "/ˈrʊərəl/",
+      "m": "农村的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the farm",
+      "meaning": "在农场"
+    },
+    {
+      "pattern": "farm house",
+      "meaning": "农舍"
+    },
+    {
+      "pattern": "farm animal",
+      "meaning": "家畜"
+    },
+    {
+      "pattern": "a dairy farm",
+      "meaning": "奶牛场"
+    },
+    {
+      "pattern": "farm work",
+      "meaning": "农活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live on a {{w}}.",
+      "cn": "他们住在农场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My uncle has a {{w}}.",
+      "cn": "我叔叔有个农场。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How many animals are on the {{w}}?",
+      "cn": "农场里有多少动物？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He farms the land.",
+      "cn": "他种这片地。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "在农场 on the farm",
+      "text": "on the farm。",
+      "wrong": "in the farm（少用）",
+      "right": "on the farm"
+    },
+    {
+      "tip": "农民是 farmer",
+      "text": "farm 农场，farmer 农民。",
+      "wrong": "a farm（指人）",
+      "right": "a farmer"
+    },
+    {
+      "tip": "农场与田地",
+      "text": "farm 农场整体，field 一块田。",
+      "wrong": "（提示）",
+      "right": "farm / field"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "farm",
+        "农场",
+        "on the farm"
+      ],
+      [
+        "farmer",
+        "农民",
+        "a hard-working farmer"
+      ],
+      [
+        "field",
+        "田地",
+        "a green field"
+      ],
+      [
+        "barn",
+        "谷仓",
+        "a red barn"
+      ],
+      [
+        "village",
+        "村庄",
+        "a small village"
+      ]
+    ],
+    "chant": "农场 farm，农民 farmer，田地 field，谷仓 barn，村庄 village。"
+  },
+  "fills": [
+    {
+      "sentence": "They live on a ___.",
+      "answer": "farm",
+      "hint": "农场"
+    },
+    {
+      "sentence": "My uncle has a ___.",
+      "answer": "farm",
+      "hint": "农场"
+    },
+    {
+      "sentence": "How many animals are on the ___?",
+      "answer": "farm",
+      "hint": "农场"
+    },
+    {
+      "sentence": "He is a ___.",
+      "answer": "farmer",
+      "hint": "农民"
+    },
+    {
+      "sentence": "There is a red ___.",
+      "answer": "barn",
+      "hint": "谷仓"
+    }
+  ],
+  "review": [
+    "复述农场挤奶的画面",
+    "记 firma 租种的地",
+    "on the farm",
+    "farm 与 field 区别"
+  ],
+  "writeSample": "On a farm a hatted farmer stands by a dairy cow with a bucket, milking, a red barn, fence and green grass behind under bright sun."
+}

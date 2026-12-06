@@ -1,0 +1,204 @@
+{
+  "word": "painting",
+  "ipaUK": "ˈpeɪntɪŋ",
+  "ipaUS": "ˈpeɪntɪŋ",
+  "pos": "n.",
+  "gloss": "画 · 绘画 · 油画",
+  "skin": {
+    "name": "墙上的风景画",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "paint（涂画）+ -ing",
+    "origin": "paint 涂色＋ing 表成果：画出来的那幅",
+    "sense": "涂色画出来的那幅"
+  },
+  "scene": {
+    "main": "客厅墙上挂着一幅风景画，画里是湖、山和小屋，画框是深色，下方是沙发和台灯，屋里安静",
+    "sub": "涂色画出来的那幅",
+    "template": "painting",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "画、绘画"
+    },
+    {
+      "pos": "v.",
+      "w": "paint",
+      "p": "/peɪnt/",
+      "m": "涂画"
+    },
+    {
+      "pos": "n.",
+      "w": "painter",
+      "p": "/ˈpeɪntə(r)/",
+      "m": "画家"
+    },
+    {
+      "pos": "n.",
+      "w": "picture",
+      "p": "/ˈpɪktʃə(r)/",
+      "m": "图画"
+    },
+    {
+      "pos": "n.",
+      "w": "drawing",
+      "p": "/ˈdrɔːɪŋ/",
+      "m": "素描"
+    },
+    {
+      "pos": "n.",
+      "w": "gallery",
+      "p": "/ˈɡæləri/",
+      "m": "画廊"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "oil painting",
+      "meaning": "油画"
+    },
+    {
+      "pattern": "a wall painting",
+      "meaning": "墙上挂画"
+    },
+    {
+      "pattern": "painting class",
+      "meaning": "绘画课"
+    },
+    {
+      "pattern": "do a painting",
+      "meaning": "画画"
+    },
+    {
+      "pattern": "a famous painting",
+      "meaning": "名画"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a {{w}} on the wall.",
+      "cn": "墙上有一幅画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is learning {{w}}.",
+      "cn": "她在学画画。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who painted this {{w}}?",
+      "cn": "这幅画谁画的？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The gallery has many paintings.",
+      "cn": "画廊有很多画。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "painting 与 paint",
+      "text": "painting 是画（成品/艺术），paint 是颜料/涂画。",
+      "wrong": "a paint（一幅画）",
+      "right": "a painting"
+    },
+    {
+      "tip": "painting 与 drawing",
+      "text": "painting 上色画，drawing 线条素描。",
+      "wrong": "a drawing（油画）",
+      "right": "a painting"
+    },
+    {
+      "tip": "画家是 painter",
+      "text": "paint 涂画，painter 画家。",
+      "wrong": "（提示）",
+      "right": "painter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "painting",
+        "绘画、画作",
+        "an oil painting"
+      ],
+      [
+        "paint",
+        "颜料、涂画",
+        "a tin of paint"
+      ],
+      [
+        "drawing",
+        "素描",
+        "a pencil drawing"
+      ],
+      [
+        "picture",
+        "图画（统称）",
+        "a nice picture"
+      ],
+      [
+        "gallery",
+        "画廊",
+        "an art gallery"
+      ]
+    ],
+    "chant": "绘画 painting，颜料 paint，素描 drawing，图画 picture，画廊 gallery。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ on the wall.",
+      "answer": "painting",
+      "hint": "画"
+    },
+    {
+      "sentence": "She is learning ___.",
+      "answer": "painting",
+      "hint": "绘画"
+    },
+    {
+      "sentence": "Who painted this ___?",
+      "answer": "painting",
+      "hint": "画"
+    },
+    {
+      "sentence": "He drew a pencil ___.",
+      "answer": "drawing",
+      "hint": "素描"
+    },
+    {
+      "sentence": "She is a famous ___.",
+      "answer": "painter",
+      "hint": "画家"
+    }
+  ],
+  "review": [
+    "复述墙上风景画的画面",
+    "记 paint＋ing＝涂出来的画",
+    "painting 与 paint 区别",
+    "painting 与 drawing 区别"
+  ],
+  "writeSample": "On a living-room wall hangs a landscape painting of a lake, hills and a small house in a dark frame, with a sofa and a lamp below and the room quiet."
+}

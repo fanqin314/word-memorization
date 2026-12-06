@@ -1,0 +1,204 @@
+{
+  "word": "floor",
+  "ipaUK": "flɔː(r)",
+  "ipaUS": "flɔːr",
+  "pos": "n.",
+  "gloss": "地板 · 楼层",
+  "skin": {
+    "name": "孩子在地板上玩积木",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古英语 flōr（地板）",
+    "origin": "flor 地板：屋子里踩着的平面",
+    "sense": "脚下踩的那层平面"
+  },
+  "scene": {
+    "main": "客厅地板上，孩子坐在彩色积木堆里搭房子，旁边有小沙发和书架，地板擦得亮，阳光照进来",
+    "sub": "脚下踩的那层平面",
+    "template": "floor",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː(r)/",
+      "m": "地板、楼层"
+    },
+    {
+      "pos": "n.",
+      "w": "ground",
+      "p": "/ɡraʊnd/",
+      "m": "地面"
+    },
+    {
+      "pos": "n.",
+      "w": "storey",
+      "p": "/ˈstɔːri/",
+      "m": "楼层（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "story",
+      "p": "/ˈstɔːri/",
+      "m": "楼层（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "carpet",
+      "p": "/ˈkɑːpɪt/",
+      "m": "地毯"
+    },
+    {
+      "pos": "n.",
+      "w": "ceiling",
+      "p": "/ˈsiːlɪŋ/",
+      "m": "天花板"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the floor",
+      "meaning": "在地板上"
+    },
+    {
+      "pattern": "the first floor",
+      "meaning": "一楼"
+    },
+    {
+      "pattern": "floor tile",
+      "meaning": "地砖"
+    },
+    {
+      "pattern": "sweep the floor",
+      "meaning": "扫地"
+    },
+    {
+      "pattern": "ground floor",
+      "meaning": "底层（英）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child is playing on the {{w}}.",
+      "cn": "孩子在地板上玩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They live on the third {{w}}.",
+      "cn": "他们住在三楼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please sweep the {{w}}.",
+      "cn": "请扫地。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The floor is clean.",
+      "cn": "地板很干净。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "楼层英美不同",
+      "text": "英式一楼 ground floor，美式 first floor。",
+      "wrong": "（提示）",
+      "right": "ground / first floor"
+    },
+    {
+      "tip": "在地板上 on the floor",
+      "text": "on the floor。",
+      "wrong": "in the floor",
+      "right": "on the floor"
+    },
+    {
+      "tip": "地板与楼层同词",
+      "text": "floor 既地板又楼层，看语境。",
+      "wrong": "（提示）",
+      "right": "the third floor"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "floor",
+        "地板、楼层",
+        "on the floor"
+      ],
+      [
+        "ground",
+        "地面",
+        "on the ground"
+      ],
+      [
+        "ceiling",
+        "天花板",
+        "the ceiling light"
+      ],
+      [
+        "carpet",
+        "地毯",
+        "a soft carpet"
+      ],
+      [
+        "storey",
+        "楼层（英）",
+        "a two-storey house"
+      ]
+    ],
+    "chant": "地板楼层 floor，地面 ground，天花板 ceiling，地毯 carpet，楼层 storey。"
+  },
+  "fills": [
+    {
+      "sentence": "The child is playing on the ___.",
+      "answer": "floor",
+      "hint": "地板"
+    },
+    {
+      "sentence": "They live on the third ___.",
+      "answer": "floor",
+      "hint": "楼层"
+    },
+    {
+      "sentence": "Please sweep the ___.",
+      "answer": "floor",
+      "hint": "地板"
+    },
+    {
+      "sentence": "The room is on the ground ___.",
+      "answer": "floor",
+      "hint": "底层"
+    },
+    {
+      "sentence": "I like the soft ___.",
+      "answer": "carpet",
+      "hint": "地毯"
+    }
+  ],
+  "review": [
+    "复述孩子玩积木的画面",
+    "记 flor＝脚下踩的平面",
+    "on the floor",
+    "一楼英美说法不同"
+  ],
+  "writeSample": "On a living-room floor a child sits among colourful blocks building a house, a small sofa and a bookshelf nearby, the floor polished and sunlight coming in."
+}

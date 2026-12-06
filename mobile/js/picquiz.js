@@ -255,6 +255,9 @@ function picReset(){
   picCur = null;
 }
 function setPicMode(mode){
-  picMode = (mode === 'img' || mode === 'mix') ? mode : 'word';
+  const next = (mode === 'img' || mode === 'mix') ? mode : 'word';
+  /* 同一个模式再进来一次只是重绘，不该把进度清零 */
+  if(next === picMode) return;
+  picMode = next;
   picReset();
 }

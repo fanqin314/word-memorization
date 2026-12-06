@@ -1187,7 +1187,7 @@ function pickDeck(key){
     pos = 0;
     undoSnap = null;
     savePos();
-    renderDeckShell();
+    redrawDeck();
     return;
   }
   if(key === 'review'){ startReviewToday(); return; }
@@ -1208,6 +1208,15 @@ function pickDeck(key){
   }
 }
 
+/* 换牌组 / 换队列后重绘刷词区：题目模式下要画回题目，不能把牌堆露出来 */
+function redrawDeck(){
+  if(typeof deckMode !== 'undefined' && deckMode !== 'card' && typeof renderDeckByMode === 'function'){
+    if(typeof picReset === 'function') picReset();
+    renderDeckByMode();
+  } else {
+    renderDeckShell();
+  }
+}
 /* 刷这一组：临时替换刷词队列，不写全局进度存档。
    放在 deck.js 而不是 lib.js：lib.js 是进词库页才懒加载的，
    在刷词页点牌架的「掌握度」「首字母」时它可能还没下载到，
@@ -1222,7 +1231,7 @@ function queueWords(label, list){
   undoSnap = null;
   /* hardCloseLib 在 lib.js 里，没加载过就跳过（此时词库页也没开过，没有要收的东西） */
   if(typeof hardCloseLib === 'function') hardCloseLib();
-  renderDeckShell();
+  redrawDeck();
   switchTab('deck');
   toast('已切到 ' + label + ' · ' + queue.length + ' 个词');
 }
@@ -1255,7 +1264,7 @@ function startReviewToday(){
   pos = 0;
   undoSnap = null;
   savePos();
-  renderDeckShell();
+  redrawDeck();
   toast('复习今天刷过的 ' + queue.length + ' 个词');
 }
 
@@ -1278,7 +1287,7 @@ function exitDeckScope(){
   }
   deckBackup = null;
   deckScoped = false;
-  renderDeckShell();
+  redrawDeck();
   toast('已回到 ' + (deckScopeLabel || '全部单词'));
 }
 
@@ -1287,6 +1296,6 @@ function replayDeckScope(){
   if(!deckScoped || animating) return;
   pos = 0;
   undoSnap = null;
-  renderDeckShell();
+  redrawDeck();
   toast('再刷一遍 ' + deckScopeLabel);
 }

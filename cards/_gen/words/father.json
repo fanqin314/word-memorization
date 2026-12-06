@@ -1,0 +1,204 @@
+{
+  "word": "father",
+  "ipaUK": "ˈfɑːðə(r)",
+  "ipaUS": "ˈfɑːðər",
+  "pos": "n.",
+  "gloss": "父亲",
+  "skin": {
+    "name": "蹲下扶着孩子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 fæder（父亲）",
+    "origin": "fæder 父亲：家里繁衍抚养的那位",
+    "sense": "家里抚养孩子的那位"
+  },
+  "scene": {
+    "main": "户外小路上，父亲单膝蹲下，扶着骑小自行车孩子的肩膀，孩子戴着头盔，背景是树和阳光",
+    "sub": "扶着孩子的那位",
+    "template": "father",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "father",
+      "p": "/ˈfɑːðə(r)/",
+      "m": "父亲"
+    },
+    {
+      "pos": "n.",
+      "w": "mother",
+      "p": "/ˈmʌðə(r)/",
+      "m": "母亲"
+    },
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "父或母"
+    },
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    },
+    {
+      "pos": "n.",
+      "w": "daughter",
+      "p": "/ˈdɔːtə(r)/",
+      "m": "女儿"
+    },
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə(r)/",
+      "m": "祖父"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my father",
+      "meaning": "我父亲"
+    },
+    {
+      "pattern": "father and son",
+      "meaning": "父子"
+    },
+    {
+      "pattern": "step father",
+      "meaning": "继父"
+    },
+    {
+      "pattern": "father figure",
+      "meaning": "父亲般的人"
+    },
+    {
+      "pattern": "like father, like son",
+      "meaning": "有其父必有其子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} taught me to ride a bike.",
+      "cn": "我父亲教我骑自行车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} is a worker.",
+      "cn": "他父亲是工人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this your {{w}}?",
+      "cn": "这是你父亲吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He became a father last year.",
+      "cn": "他去年当了父亲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "父亲 father 母亲 mother",
+      "text": "father 父亲，mother 母亲。",
+      "wrong": "a mother（指父亲）",
+      "right": "a father"
+    },
+    {
+      "tip": "父母双亲 parent",
+      "text": "parent 指父或母，parents 双亲。",
+      "wrong": "my parent（指双亲）",
+      "right": "my parents"
+    },
+    {
+      "tip": " grandfather 祖父",
+      "text": "grandfather 祖父/外祖父。",
+      "wrong": "（提示）",
+      "right": "grandfather"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "father",
+        "父亲",
+        "my father"
+      ],
+      [
+        "mother",
+        "母亲",
+        "my mother"
+      ],
+      [
+        "parent",
+        "父/母",
+        "a single parent"
+      ],
+      [
+        "son",
+        "儿子",
+        "my son"
+      ],
+      [
+        "daughter",
+        "女儿",
+        "my daughter"
+      ]
+    ],
+    "chant": "父亲 father，母亲 mother，父或母 parent，儿子 son，女儿 daughter。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ taught me to ride a bike.",
+      "answer": "father",
+      "hint": "父亲"
+    },
+    {
+      "sentence": "His ___ is a worker.",
+      "answer": "father",
+      "hint": "父亲"
+    },
+    {
+      "sentence": "Is this your ___?",
+      "answer": "father",
+      "hint": "父亲"
+    },
+    {
+      "sentence": "My ___ are at home.",
+      "answer": "parents",
+      "hint": "双亲"
+    },
+    {
+      "sentence": "She is my ___.",
+      "answer": "mother",
+      "hint": "母亲"
+    }
+  ],
+  "review": [
+    "复述父亲蹲下扶孩子的画面",
+    "记 fæder＝抚养的那位",
+    "father 与 mother 区别",
+    "parent 父或母 parents 双亲"
+  ],
+  "writeSample": "On a wooded path a father kneels to steady his child on a small bicycle, the child wearing a helmet, trees and sunlight behind them."
+}

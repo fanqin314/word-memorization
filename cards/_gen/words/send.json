@@ -1,0 +1,204 @@
+{
+  "word": "send",
+  "ipaUK": "send",
+  "ipaUS": "send",
+  "pos": "v.",
+  "gloss": "送 · 寄 · 发送",
+  "skin": {
+    "name": "柜台前寄东西",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 sendan（送）",
+    "origin": "send 送：让东西到别人那儿去",
+    "sense": "让东西去到对方那儿"
+  },
+  "scene": {
+    "main": "商店柜台前，女士把装着物品的袋子递给工作人员，工作人员在柜台后接着，像是寄出或交付",
+    "sub": "让东西去到对方那儿",
+    "template": "send",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "send",
+      "p": "/send/",
+      "m": "送、寄"
+    },
+    {
+      "pos": "n.",
+      "w": "sender",
+      "p": "/ˈsendə(r)/",
+      "m": "寄件人"
+    },
+    {
+      "pos": "v.",
+      "w": "mail",
+      "p": "/meɪl/",
+      "m": "邮寄"
+    },
+    {
+      "pos": "v.",
+      "w": "deliver",
+      "p": "/dɪˈlɪvə(r)/",
+      "m": "递送"
+    },
+    {
+      "pos": "n.",
+      "w": "delivery",
+      "p": "/dɪˈlɪvəri/",
+      "m": "投递"
+    },
+    {
+      "pos": "v.",
+      "w": "ship",
+      "p": "/ʃɪp/",
+      "m": "运送"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "send a letter",
+      "meaning": "寄信"
+    },
+    {
+      "pattern": "send an email",
+      "meaning": "发邮件"
+    },
+    {
+      "pattern": "send for",
+      "meaning": "派人去请"
+    },
+    {
+      "pattern": "send off",
+      "meaning": "寄出"
+    },
+    {
+      "pattern": "send a gift",
+      "meaning": "送礼物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will {{w}} you a letter.",
+      "cn": "我会给你寄封信。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s emails every day.",
+      "cn": "她每天发邮件。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} it to me?",
+      "cn": "能发给我吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sent for a doctor.",
+      "cn": "他派人去请医生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "send 过去式 sent",
+      "text": "send-sent-sent。",
+      "wrong": "sended",
+      "right": "sent"
+    },
+    {
+      "tip": "寄给某人 send sb sth",
+      "text": "send sb sth 或 send sth to sb。",
+      "wrong": "send to him a letter",
+      "right": "send him a letter"
+    },
+    {
+      "tip": "send for 是派人去请",
+      "text": "send for a doctor 请医生来。",
+      "wrong": "send a doctor（派人去）",
+      "right": "send for a doctor"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "send",
+        "送、寄",
+        "send a letter"
+      ],
+      [
+        "mail",
+        "邮寄",
+        "mail a package"
+      ],
+      [
+        "deliver",
+        "递送",
+        "deliver a parcel"
+      ],
+      [
+        "ship",
+        "运送",
+        "ship goods"
+      ],
+      [
+        "sender",
+        "寄件人",
+        "the sender’s address"
+      ]
+    ],
+    "chant": "送寄 send，邮寄 mail，递送 deliver，运送 ship，寄件人 sender。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ you a letter.",
+      "answer": "send",
+      "hint": "寄"
+    },
+    {
+      "sentence": "She ___s emails every day.",
+      "answer": "sends",
+      "hint": "发"
+    },
+    {
+      "sentence": "He ___ for a doctor.",
+      "answer": "sent",
+      "hint": "派人去请"
+    },
+    {
+      "sentence": "I ___ the letter yesterday.",
+      "answer": "sent",
+      "hint": "寄出"
+    },
+    {
+      "sentence": "The ___ is on the parcel.",
+      "answer": "sender",
+      "hint": "寄件人"
+    }
+  ],
+  "review": [
+    "复述柜台前寄东西的画面",
+    "记 send 让东西到对方那",
+    "send-sent-sent",
+    "send for 派人去请"
+  ],
+  "writeSample": "At a shop counter a woman hands a bag of goods to the clerk behind it, who takes it, as if posting or handing over a parcel."
+}

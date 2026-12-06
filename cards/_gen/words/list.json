@@ -1,0 +1,204 @@
+{
+  "word": "list",
+  "ipaUK": "lɪst",
+  "ipaUS": "lɪst",
+  "pos": "n.",
+  "gloss": "清单 · 列表",
+  "skin": {
+    "name": "超市购物清单",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 līste（带、条）",
+    "origin": "list 条：一条条记下来的东西",
+    "sense": "一条条记下来的那些"
+  },
+  "scene": {
+    "main": "超市里，女士拎着购物篮站在货架前，篮里装着商品，另一人拿着纸条在核对，像照着清单买东西",
+    "sub": "一条条记下来的那些",
+    "template": "list",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "list",
+      "p": "/lɪst/",
+      "m": "清单"
+    },
+    {
+      "pos": "v.",
+      "w": "list",
+      "p": "/lɪst/",
+      "m": "列出"
+    },
+    {
+      "pos": "n.",
+      "w": "shopping list",
+      "p": "/ˈʃɒpɪŋ lɪst/",
+      "m": "购物清单"
+    },
+    {
+      "pos": "n.",
+      "w": "table",
+      "p": "/ˈteɪbl/",
+      "m": "表格"
+    },
+    {
+      "pos": "n.",
+      "w": "catalog",
+      "p": "/ˈkætəlɒɡ/",
+      "m": "目录"
+    },
+    {
+      "pos": "n.",
+      "w": "menu",
+      "p": "/ˈmenjuː/",
+      "m": "菜单"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a shopping list",
+      "meaning": "购物清单"
+    },
+    {
+      "pattern": "make a list",
+      "meaning": "列清单"
+    },
+    {
+      "pattern": "on the list",
+      "meaning": "在清单上"
+    },
+    {
+      "pattern": "a list of",
+      "meaning": "一列……"
+    },
+    {
+      "pattern": "check the list",
+      "meaning": "核对清单"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote a {{w}} of things to buy.",
+      "cn": "她写了购物清单。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Put it on the {{w}}.",
+      "cn": "把它列进清单。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Did you bring the {{w}}?",
+      "cn": "你带清单了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Let me check the list.",
+      "cn": "让我核对清单。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "清单 a list",
+      "text": "a list 一张清单。",
+      "wrong": "a list（多张）",
+      "right": "lists"
+    },
+    {
+      "tip": "……的清单 a list of",
+      "text": "a list of things 物品清单。",
+      "wrong": "a list to things",
+      "right": "a list of things"
+    },
+    {
+      "tip": "列清单 make a list",
+      "text": "make a list。",
+      "wrong": "do a list（少用）",
+      "right": "make a list"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "list",
+        "清单",
+        "make a list"
+      ],
+      [
+        "table",
+        "表格",
+        "a data table"
+      ],
+      [
+        "catalog",
+        "目录",
+        "a product catalog"
+      ],
+      [
+        "menu",
+        "菜单",
+        "read the menu"
+      ],
+      [
+        "note",
+        "便条",
+        "a short note"
+      ]
+    ],
+    "chant": "清单 list，表格 table，目录 catalog，菜单 menu，便条 note。"
+  },
+  "fills": [
+    {
+      "sentence": "She wrote a ___ of things to buy.",
+      "answer": "list",
+      "hint": "清单"
+    },
+    {
+      "sentence": "Put it on the ___.",
+      "answer": "list",
+      "hint": "清单"
+    },
+    {
+      "sentence": "Did you bring the ___?",
+      "answer": "list",
+      "hint": "清单"
+    },
+    {
+      "sentence": "Let me check the ___.",
+      "answer": "list",
+      "hint": "清单"
+    },
+    {
+      "sentence": "Here is the ___, what do you want?",
+      "answer": "menu",
+      "hint": "菜单"
+    }
+  ],
+  "review": [
+    "复述超市购物清单的画面",
+    "记 list 条＝一条条记下",
+    "a list of",
+    "make a list"
+  ],
+  "writeSample": "In a supermarket a woman with a shopping basket stands before a shelf while another person checks a slip of paper, as if buying from a list."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "beginning",
+  "ipaUK": "bɪˈɡɪnɪŋ",
+  "ipaUS": "bɪˈɡɪnɪŋ",
+  "pos": "n.",
+  "gloss": "开始 · 开头",
+  "skin": {
+    "name": "跑道上起跑",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "begin（开始）+ -ning",
+    "origin": "begin 开始：起头那一下",
+    "sense": "起头的那一刻"
+  },
+  "scene": {
+    "main": "跑道上，几位运动员弯着腰在起跑线后准备，双手撑地，发令前一刻，背景是看台和蓝天",
+    "sub": "起头的那一刻",
+    "template": "beginning",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beginning",
+      "p": "/bɪˈɡɪnɪŋ/",
+      "m": "开头"
+    },
+    {
+      "pos": "v.",
+      "w": "begin",
+      "p": "/bɪˈɡɪn/",
+      "m": "开始"
+    },
+    {
+      "pos": "n.",
+      "w": "start",
+      "p": "/stɑːt/",
+      "m": "开端"
+    },
+    {
+      "pos": "n.",
+      "w": "origin",
+      "p": "/ˈɒrɪdʒɪn/",
+      "m": "起源"
+    },
+    {
+      "pos": "v.",
+      "w": "commence",
+      "p": "/kəˈmens/",
+      "m": "开始（正式）"
+    },
+    {
+      "pos": "adv.",
+      "w": "initially",
+      "p": "/ɪˈnɪʃəli/",
+      "m": "最初"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the beginning",
+      "meaning": "一开始"
+    },
+    {
+      "pattern": "in the beginning",
+      "meaning": "起初"
+    },
+    {
+      "pattern": "the beginning of",
+      "meaning": "……的开始"
+    },
+    {
+      "pattern": "from the beginning",
+      "meaning": "从头"
+    },
+    {
+      "pattern": "a good beginning",
+      "meaning": "好的开始"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is the {{w}} of the story.",
+      "cn": "这是故事的开头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "At the {{w}}, it was hard.",
+      "cn": "一开始很难。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Read from the {{w}}.",
+      "cn": "从开头读。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A good beginning is half the work.",
+      "cn": "好的开始是成功的一半。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at the beginning 与 in the beginning",
+      "text": "at the beginning of 在……开头；in the beginning 起初。",
+      "wrong": "at the beginning（无 of 也行）",
+      "right": "in the beginning"
+    },
+    {
+      "tip": "begin 双写 n",
+      "text": "begin → beginning → begun。",
+      "wrong": "begining",
+      "right": "beginning"
+    },
+    {
+      "tip": "开头名词 beginning",
+      "text": "the beginning of the film。",
+      "wrong": "（提示）",
+      "right": "at the beginning"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beginning",
+        "开头",
+        "at the beginning"
+      ],
+      [
+        "start",
+        "开端",
+        "the start of"
+      ],
+      [
+        "origin",
+        "起源",
+        "the origin of"
+      ],
+      [
+        "end",
+        "结尾",
+        "the end of"
+      ],
+      [
+        "initial",
+        "最初的",
+        "the initial stage"
+      ]
+    ],
+    "chant": "开头 beginning，开端 start，起源 origin，结尾 end，最初 initial。"
+  },
+  "fills": [
+    {
+      "sentence": "This is the ___ of the story.",
+      "answer": "beginning",
+      "hint": "开头"
+    },
+    {
+      "sentence": "At the ___, it was hard.",
+      "answer": "beginning",
+      "hint": "一开始"
+    },
+    {
+      "sentence": "Read from the ___.",
+      "answer": "beginning",
+      "hint": "开头"
+    },
+    {
+      "sentence": "We ___ed the race.",
+      "answer": "began",
+      "hint": "开始"
+    },
+    {
+      "sentence": "The ___ of the river is in the mountains.",
+      "answer": "origin",
+      "hint": "起源"
+    }
+  ],
+  "review": [
+    "复述跑道起跑的画面",
+    "记 begin＋ning＝起头那刻",
+    "beginning 双写 n",
+    "at/in the beginning 区别"
+  ],
+  "writeSample": "On a running track several athletes crouch at the starting line, hands on the ground, poised before the gun, with stands and blue sky behind."
+}

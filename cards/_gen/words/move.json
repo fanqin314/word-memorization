@@ -1,0 +1,204 @@
+{
+  "word": "move",
+  "ipaUK": "muːv",
+  "ipaUS": "muːv",
+  "pos": "v.",
+  "gloss": "移动 · 搬家 · 感动",
+  "skin": {
+    "name": "搬动家具",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "拉丁 movere（移动）",
+    "origin": "mov 动：让位置发生变化",
+    "sense": "让东西动起来"
+  },
+  "scene": {
+    "main": "室内，女士正伸手搬动一把椅子，椅子被挪开一点，地板上留下原来的位置，旁边有画和绿植",
+    "sub": "让东西动起来",
+    "template": "move",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "move",
+      "p": "/muːv/",
+      "m": "移动"
+    },
+    {
+      "pos": "n.",
+      "w": "movement",
+      "p": "/ˈmuːvmənt/",
+      "m": "运动"
+    },
+    {
+      "pos": "n.",
+      "w": "movie",
+      "p": "/ˈmuːvi/",
+      "m": "电影"
+    },
+    {
+      "pos": "adj.",
+      "w": "moving",
+      "p": "/ˈmuːvɪŋ/",
+      "m": "动人的"
+    },
+    {
+      "pos": "n.",
+      "w": "removal",
+      "p": "/rɪˈmuːvl/",
+      "m": "移除"
+    },
+    {
+      "pos": "v.",
+      "w": "remove",
+      "p": "/rɪˈmuːv/",
+      "m": "移走"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "move house",
+      "meaning": "搬家"
+    },
+    {
+      "pattern": "move to",
+      "meaning": "搬到"
+    },
+    {
+      "pattern": "move on",
+      "meaning": "继续前进"
+    },
+    {
+      "pattern": "move forward",
+      "meaning": "向前移动"
+    },
+    {
+      "pattern": "be moved by",
+      "meaning": "被……感动"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d the chair.",
+      "cn": "她挪了挪椅子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}}d to a new city.",
+      "cn": "我们搬到了新城市。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} a little.",
+      "cn": "请动一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The story moved me.",
+      "cn": "故事感动了我。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "move 多义",
+      "text": "移动、搬家、感动，看语境。",
+      "wrong": "（提示）",
+      "right": "move house"
+    },
+    {
+      "tip": "搬家 move house",
+      "text": "英式 move house，美式 move。",
+      "wrong": "move to house（搬家）",
+      "right": "move house"
+    },
+    {
+      "tip": "感动的 moving",
+      "text": "moving 令人感动，moved 被感动。",
+      "wrong": "I am moving（感动）",
+      "right": "I am moved"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "move",
+        "移动、搬家",
+        "move to"
+      ],
+      [
+        "movement",
+        "运动",
+        "a body movement"
+      ],
+      [
+        "remove",
+        "移走",
+        "remove the hat"
+      ],
+      [
+        "movie",
+        "电影",
+        "watch a movie"
+      ],
+      [
+        "moving",
+        "动人的",
+        "a moving story"
+      ]
+    ],
+    "chant": "移动 move，运动 movement，移走 remove，电影 movie，动人的 moving。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the chair.",
+      "answer": "moved",
+      "hint": "移动"
+    },
+    {
+      "sentence": "We ___ed to a new city.",
+      "answer": "moved",
+      "hint": "搬家"
+    },
+    {
+      "sentence": "Please ___ a little.",
+      "answer": "move",
+      "hint": "动一下"
+    },
+    {
+      "sentence": "The story ___ed me.",
+      "answer": "moved",
+      "hint": "感动"
+    },
+    {
+      "sentence": "It is a ___ story.",
+      "answer": "moving",
+      "hint": "动人的"
+    }
+  ],
+  "review": [
+    "复述搬动椅子的画面",
+    "记 mov 动＝让位置变",
+    "move 多义看语境",
+    "moving 与 moved 区别"
+  ],
+  "writeSample": "Indoors a woman reaches to move a chair, which is shifted slightly from its place, leaving the old spot on the floor, a picture and a plant nearby."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "dirty",
+  "ipaUK": "ˈdɜːti",
+  "ipaUS": "ˈdɜːrti",
+  "pos": "adj.",
+  "gloss": "脏的 · 弄脏",
+  "skin": {
+    "name": "地上散落的脏东西",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "古英语 dyrfig（弄脏）",
+    "origin": "dirt 污物：沾上脏东西的",
+    "sense": "沾了污物的状态"
+  },
+  "scene": {
+    "main": "室内地板上散落着深色的碎屑和污迹，看上去刚弄脏了一片，墙面是暖色，光线明亮，对比明显",
+    "sub": "沾了污物的状态",
+    "template": "dirty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "dirty",
+      "p": "/ˈdɜːti/",
+      "m": "脏的"
+    },
+    {
+      "pos": "n.",
+      "w": "dirt",
+      "p": "/dɜːt/",
+      "m": "污垢"
+    },
+    {
+      "pos": "adj.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "干净的"
+    },
+    {
+      "pos": "v.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "打扫"
+    },
+    {
+      "pos": "adj.",
+      "w": "messy",
+      "p": "/ˈmesi/",
+      "m": "凌乱的"
+    },
+    {
+      "pos": "v.",
+      "w": "stain",
+      "p": "/steɪn/",
+      "m": "弄污"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dirty clothes",
+      "meaning": "脏衣服"
+    },
+    {
+      "pattern": "get dirty",
+      "meaning": "弄脏"
+    },
+    {
+      "pattern": "dirty water",
+      "meaning": "脏水"
+    },
+    {
+      "pattern": "a dirty room",
+      "meaning": "脏房间"
+    },
+    {
+      "pattern": "dirty hands",
+      "meaning": "脏手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Your hands are {{w}}.",
+      "cn": "你的手脏了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The floor is very {{w}}.",
+      "cn": "地板很脏。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wash your {{w}} hands.",
+      "cn": "洗洗你的脏手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He got dirty playing outside.",
+      "cn": "他在外面玩弄脏了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dirty 形容词 dirt 名词",
+      "text": "脏的 dirty，污垢 dirt。",
+      "wrong": "full of dirty",
+      "right": "full of dirt"
+    },
+    {
+      "tip": "脏的反义干净",
+      "text": "dirty 反义 clean。",
+      "wrong": "not dirty＝clean",
+      "right": "clean"
+    },
+    {
+      "tip": "比较级变 y 为 i",
+      "text": "dirty → dirtier → dirtiest。",
+      "wrong": "dirtyer",
+      "right": "dirtier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dirty",
+        "脏的",
+        "dirty hands"
+      ],
+      [
+        "dirt",
+        "污垢",
+        "a bit of dirt"
+      ],
+      [
+        "clean",
+        "干净的",
+        "a clean room"
+      ],
+      [
+        "messy",
+        "凌乱的",
+        "a messy desk"
+      ],
+      [
+        "stain",
+        "污渍",
+        "a coffee stain"
+      ]
+    ],
+    "chant": "脏的 dirty，污垢 dirt，干净 clean，凌乱 messy，污渍 stain。"
+  },
+  "fills": [
+    {
+      "sentence": "Your hands are ___.",
+      "answer": "dirty",
+      "hint": "脏的"
+    },
+    {
+      "sentence": "The floor is very ___.",
+      "answer": "dirty",
+      "hint": "脏的"
+    },
+    {
+      "sentence": "Wash your ___ hands.",
+      "answer": "dirty",
+      "hint": "脏手"
+    },
+    {
+      "sentence": "There is a bit of ___.",
+      "answer": "dirt",
+      "hint": "污垢"
+    },
+    {
+      "sentence": "This room is ___.",
+      "answer": "clean",
+      "hint": "干净的"
+    }
+  ],
+  "review": [
+    "复述地板散落污迹的画面",
+    "记 dirt 污物＝沾脏了",
+    "dirty 形容词 dirt 名词",
+    "比较级 dirtier"
+  ],
+  "writeSample": "On an indoor floor dark crumbs and stains are scattered, as if something has just been spilt, warm walls and bright light making the contrast clear."
+}

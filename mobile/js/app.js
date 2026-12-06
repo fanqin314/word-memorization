@@ -422,7 +422,7 @@ document.getElementById('view-deck').addEventListener('click', (e) => {
     return;
   }
   const restart = e.target.closest('[data-restart]');
-  if(restart){ e.preventDefault(); deckScoped = false; deckBackup = null; deckScopeLabel = ''; queue = buildQueue(true); pos = 0; savePos(); undoSnap = null; renderDeckShell(); return; }
+  if(restart){ e.preventDefault(); deckScoped = false; deckBackup = null; deckScopeLabel = ''; queue = buildQueue(true); pos = 0; savePos(); undoSnap = null; (typeof redrawDeck === 'function' ? redrawDeck : renderDeckShell)(); return; }
   const sp = e.target.closest('[data-speak]');
   if(sp){
     e.preventDefault(); e.stopPropagation();

@@ -1,0 +1,204 @@
+{
+  "word": "meet",
+  "ipaUK": "miːt",
+  "ipaUS": "miːt",
+  "pos": "v.",
+  "gloss": "遇见 · 见面 · 满足",
+  "skin": {
+    "name": "门口握手相见",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 mētan（遇见）",
+    "origin": "met 遇见：两个人碰到一起",
+    "sense": "两个人碰到一起"
+  },
+  "scene": {
+    "main": "室内门口，两个人在玻璃门前伸手相握，一个从外面进来，一个在门内迎着，光线从门外照进来",
+    "sub": "两个人碰到一起",
+    "template": "meet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "meet",
+      "p": "/miːt/",
+      "m": "遇见"
+    },
+    {
+      "pos": "n.",
+      "w": "meeting",
+      "p": "/ˈmiːtɪŋ/",
+      "m": "会议、见面"
+    },
+    {
+      "pos": "v.",
+      "w": "greet",
+      "p": "/ɡriːt/",
+      "m": "问候"
+    },
+    {
+      "pos": "n.",
+      "w": "appointment",
+      "p": "/əˈpɔɪntmənt/",
+      "m": "约会"
+    },
+    {
+      "pos": "v.",
+      "w": "satisfy",
+      "p": "/ˈsætɪsfaɪ/",
+      "m": "满足"
+    },
+    {
+      "pos": "n.",
+      "w": "encounter",
+      "p": "/ɪnˈkaʊntə(r)/",
+      "m": "遭遇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "meet sb",
+      "meaning": "见某人"
+    },
+    {
+      "pattern": "nice to meet you",
+      "meaning": "很高兴认识你"
+    },
+    {
+      "pattern": "meet at",
+      "meaning": "在……见面"
+    },
+    {
+      "pattern": "meet with",
+      "meaning": "与……会面"
+    },
+    {
+      "pattern": "meet the need",
+      "meaning": "满足需要"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Nice to {{w}} you.",
+      "cn": "很高兴认识你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We will {{w}} at the station.",
+      "cn": "我们在车站见。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where shall we {{w}}?",
+      "cn": "我们在哪儿见面？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plan meets our needs.",
+      "cn": "这计划满足我们的需要。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "meet 过去式 met",
+      "text": "meet-met-met。",
+      "wrong": "meeted",
+      "right": "met"
+    },
+    {
+      "tip": "见面 meet 及物",
+      "text": "meet sb 直接接人，不加 with（见面义）。",
+      "wrong": "meet with him（见面）",
+      "right": "meet him"
+    },
+    {
+      "tip": "认识某人用 meet",
+      "text": "Nice to meet you 初次见面。",
+      "wrong": "Nice to know you（初见）",
+      "right": "Nice to meet you"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "meet",
+        "遇见、见面",
+        "meet sb"
+      ],
+      [
+        "greet",
+        "问候",
+        "greet a guest"
+      ],
+      [
+        "meeting",
+        "会议、见面",
+        "a business meeting"
+      ],
+      [
+        "appointment",
+        "预约",
+        "make an appointment"
+      ],
+      [
+        "satisfy",
+        "满足",
+        "satisfy the need"
+      ]
+    ],
+    "chant": "见面 meet，问候 greet，会议 meeting，预约 appointment，满足 satisfy。"
+  },
+  "fills": [
+    {
+      "sentence": "Nice to ___ you.",
+      "answer": "meet",
+      "hint": "认识"
+    },
+    {
+      "sentence": "We will ___ at the station.",
+      "answer": "meet",
+      "hint": "见面"
+    },
+    {
+      "sentence": "Where shall we ___?",
+      "answer": "meet",
+      "hint": "见面"
+    },
+    {
+      "sentence": "We ___ yesterday.",
+      "answer": "met",
+      "hint": "遇见（过去式）"
+    },
+    {
+      "sentence": "We had a short ___.",
+      "answer": "meeting",
+      "hint": "会议"
+    }
+  ],
+  "review": [
+    "复述门口握手相见的画面",
+    "记 met＝两人碰到一起",
+    "meet-met-met",
+    "Nice to meet you"
+  ],
+  "writeSample": "At an indoor glass door two people reach to shake hands, one coming in and the other greeting from inside, light streaming through the door."
+}

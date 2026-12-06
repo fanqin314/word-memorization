@@ -1,0 +1,204 @@
+{
+  "word": "map",
+  "ipaUK": "mæp",
+  "ipaUS": "mæp",
+  "pos": "n.",
+  "gloss": "地图",
+  "skin": {
+    "name": "山间看地图",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 mappa（布、地图）",
+    "origin": "mappa 布：画着路线的那块",
+    "sense": "画着路线和图例的纸"
+  },
+  "scene": {
+    "main": "山间路边，两个背着背包的人停下来，一个摊开地图指着上面看，另一个凑过来，背景是雪山和树林",
+    "sub": "画着路线和图例的纸",
+    "template": "map",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "map",
+      "p": "/mæp/",
+      "m": "地图"
+    },
+    {
+      "pos": "n.",
+      "w": "atlas",
+      "p": "/ˈætləs/",
+      "m": "地图集"
+    },
+    {
+      "pos": "n.",
+      "w": "route",
+      "p": "/ruːt/",
+      "m": "路线"
+    },
+    {
+      "pos": "n.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "向导、指南"
+    },
+    {
+      "pos": "v.",
+      "w": "map",
+      "p": "/mæp/",
+      "m": "绘制地图"
+    },
+    {
+      "pos": "n.",
+      "w": "compass",
+      "p": "/ˈkʌmpəs/",
+      "m": "指南针"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a map of",
+      "meaning": "……的地图"
+    },
+    {
+      "pattern": "read a map",
+      "meaning": "看地图"
+    },
+    {
+      "pattern": "on the map",
+      "meaning": "在地图上"
+    },
+    {
+      "pattern": "a road map",
+      "meaning": "公路地图"
+    },
+    {
+      "pattern": "map out",
+      "meaning": "规划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They looked at the {{w}}.",
+      "cn": "他们看地图。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Here is a {{w}} of the city.",
+      "cn": "这是城市地图。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have a {{w}}?",
+      "cn": "你有地图吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We mapped out our route.",
+      "cn": "我们规划了路线。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "地图 a map",
+      "text": "a map 一张地图。",
+      "wrong": "a map（多张）",
+      "right": "maps"
+    },
+    {
+      "tip": "……的地图 a map of",
+      "text": "a map of China 中国地图。",
+      "wrong": "a map to China",
+      "right": "a map of China"
+    },
+    {
+      "tip": "在地图上 on the map",
+      "text": "on the map。",
+      "wrong": "in the map",
+      "right": "on the map"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "map",
+        "地图",
+        "read a map"
+      ],
+      [
+        "atlas",
+        "地图集",
+        "a world atlas"
+      ],
+      [
+        "route",
+        "路线",
+        "a long route"
+      ],
+      [
+        "guide",
+        "向导、指南",
+        "a tour guide"
+      ],
+      [
+        "compass",
+        "指南针",
+        "a small compass"
+      ]
+    ],
+    "chant": "地图 map，地图集 atlas，路线 route，向导 guide，指南针 compass。"
+  },
+  "fills": [
+    {
+      "sentence": "They looked at the ___.",
+      "answer": "map",
+      "hint": "地图"
+    },
+    {
+      "sentence": "Here is a ___ of the city.",
+      "answer": "map",
+      "hint": "地图"
+    },
+    {
+      "sentence": "Do you have a ___?",
+      "answer": "map",
+      "hint": "地图"
+    },
+    {
+      "sentence": "We need a tour ___.",
+      "answer": "guide",
+      "hint": "向导"
+    },
+    {
+      "sentence": "The island is ___ the map.",
+      "answer": "on",
+      "hint": "在地图上"
+    }
+  ],
+  "review": [
+    "复述山间看地图的画面",
+    "记 mappa 布＝画路线的纸",
+    "a map of",
+    "on the map"
+  ],
+  "writeSample": "On a mountain path two hikers stop, one spreading a map and pointing at it while the other leans in, snow peaks and woods behind them."
+}

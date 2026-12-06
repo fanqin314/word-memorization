@@ -1,0 +1,204 @@
+{
+  "word": "stay",
+  "ipaUK": "steɪ",
+  "ipaUS": "steɪ",
+  "pos": "v.",
+  "gloss": "停留 · 待着 · 保持",
+  "skin": {
+    "name": "窗边坐着歇着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "拉丁 stare（站）← sta 站立",
+    "origin": "sta 站：停在某处不动",
+    "sense": "待在某处不动"
+  },
+  "scene": {
+    "main": "窗边的沙发上，女士坐着望向窗外，手边有杯子和灯，外面是湖光山色，屋里安静，像是打算待一会儿",
+    "sub": "待在某处不动",
+    "template": "stay",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "stay",
+      "p": "/steɪ/",
+      "m": "停留"
+    },
+    {
+      "pos": "n.",
+      "w": "stay",
+      "p": "/steɪ/",
+      "m": "逗留"
+    },
+    {
+      "pos": "v.",
+      "w": "remain",
+      "p": "/rɪˈmeɪn/",
+      "m": "保持、留下"
+    },
+    {
+      "pos": "v.",
+      "w": "stop",
+      "p": "/stɒp/",
+      "m": "停下"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "车站"
+    },
+    {
+      "pos": "adj.",
+      "w": "stable",
+      "p": "/ˈsteɪbl/",
+      "m": "稳定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "stay at",
+      "meaning": "待在"
+    },
+    {
+      "pattern": "stay up",
+      "meaning": "熬夜"
+    },
+    {
+      "pattern": "stay with",
+      "meaning": "和……待在一起"
+    },
+    {
+      "pattern": "stay calm",
+      "meaning": "保持冷静"
+    },
+    {
+      "pattern": "a short stay",
+      "meaning": "短暂停留"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She will {{w}} at home.",
+      "cn": "她会待在家里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} calm.",
+      "cn": "请保持冷静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How long will you {{w}}?",
+      "cn": "你要待多久？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a short stay in Paris.",
+      "cn": "我们在巴黎短暂停留。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stay up 是熬夜",
+      "text": "stay up 熬夜不睡。",
+      "wrong": "stay late up",
+      "right": "stay up"
+    },
+    {
+      "tip": "stay at 接地点",
+      "text": "stay at home / stay in Beijing。",
+      "wrong": "stay home（美也可）",
+      "right": "stay at home"
+    },
+    {
+      "tip": "stay 系动词后接形容词",
+      "text": "stay calm 保持冷静，接形容词。",
+      "wrong": "stay calmly",
+      "right": "stay calm"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stay",
+        "停留、保持",
+        "stay at home"
+      ],
+      [
+        "remain",
+        "保持、留下",
+        "remain silent"
+      ],
+      [
+        "leave",
+        "离开",
+        "leave home"
+      ],
+      [
+        "stop",
+        "停下",
+        "stop here"
+      ],
+      [
+        "stable",
+        "稳定的",
+        "a stable job"
+      ]
+    ],
+    "chant": "停留 stay，保持 remain，离开 leave，停下 stop，稳定 stable。"
+  },
+  "fills": [
+    {
+      "sentence": "She will ___ at home.",
+      "answer": "stay",
+      "hint": "待在"
+    },
+    {
+      "sentence": "Please ___ calm.",
+      "answer": "stay",
+      "hint": "保持"
+    },
+    {
+      "sentence": "How long will you ___?",
+      "answer": "stay",
+      "hint": "停留"
+    },
+    {
+      "sentence": "Don’t ___ up too late.",
+      "answer": "stay",
+      "hint": "熬夜"
+    },
+    {
+      "sentence": "The weather will ___ fine.",
+      "answer": "remain",
+      "hint": "保持"
+    }
+  ],
+  "review": [
+    "复述窗边坐着歇着的画面",
+    "记 sta 站＝停在某处",
+    "stay up 熬夜",
+    "stay calm 接形容词"
+  ],
+  "writeSample": "On a sofa by a window a woman sits looking out, a cup and a lamp at hand, lake and hills beyond and the room quiet, as if settling in for a while."
+}

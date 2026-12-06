@@ -1,0 +1,204 @@
+{
+  "word": "foot",
+  "ipaUK": "fʊt",
+  "ipaUS": "fʊt",
+  "pos": "n.",
+  "gloss": "脚 · 足",
+  "skin": {
+    "name": "沙滩上的脚印",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 fōt（脚）",
+    "origin": "fot 脚：身体最下面走路的那截",
+    "sense": "踩在地上的那截"
+  },
+  "scene": {
+    "main": "沙滩上，一只光脚踩在湿沙上，脚趾清晰，旁边留着一串脚印伸向远处，海水就在近旁",
+    "sub": "踩在地上的那截",
+    "template": "foot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "foot",
+      "p": "/fʊt/",
+      "m": "脚"
+    },
+    {
+      "pos": "n.",
+      "w": "feet",
+      "p": "/fiːt/",
+      "m": "脚（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "leg",
+      "p": "/leɡ/",
+      "m": "腿"
+    },
+    {
+      "pos": "n.",
+      "w": "shoe",
+      "p": "/ʃuː/",
+      "m": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "footprint",
+      "p": "/ˈfʊtprɪnt/",
+      "m": "脚印"
+    },
+    {
+      "pos": "n.",
+      "w": "soccer",
+      "p": "/ˈsɒkə(r)/",
+      "m": "足球（美）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on foot",
+      "meaning": "步行"
+    },
+    {
+      "pattern": "a sore foot",
+      "meaning": "脚疼"
+    },
+    {
+      "pattern": "foot print",
+      "meaning": "脚印"
+    },
+    {
+      "pattern": "at the foot of",
+      "meaning": "在……脚下"
+    },
+    {
+      "pattern": "put one’s foot in",
+      "meaning": "把脚放进"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He left {{w}}prints in the sand.",
+      "cn": "他在沙上留下脚印。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went there on {{w}}.",
+      "cn": "我们步行去那儿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} hurts.",
+      "cn": "我脚疼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sat at the foot of the hill.",
+      "cn": "他们坐在山脚下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 foot → feet",
+      "text": "foot 复数 feet，不是 foots。",
+      "wrong": "foots",
+      "right": "feet"
+    },
+    {
+      "tip": "步行 on foot",
+      "text": "on foot 不加冠词，by foot 少见。",
+      "wrong": "by foot（少用）",
+      "right": "on foot"
+    },
+    {
+      "tip": "脚 foot 腿 leg",
+      "text": "foot 脚，leg 腿。",
+      "wrong": "a leg（指脚）",
+      "right": "a foot"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "foot",
+        "脚",
+        "on foot"
+      ],
+      [
+        "feet",
+        "脚（复数）",
+        "two feet"
+      ],
+      [
+        "leg",
+        "腿",
+        "a long leg"
+      ],
+      [
+        "shoe",
+        "鞋",
+        "a pair of shoes"
+      ],
+      [
+        "footprint",
+        "脚印",
+        "a footprint in snow"
+      ]
+    ],
+    "chant": "脚 foot，复数 feet，腿 leg，鞋 shoe，脚印 footprint。"
+  },
+  "fills": [
+    {
+      "sentence": "He left ___prints in the sand.",
+      "answer": "foot",
+      "hint": "脚印"
+    },
+    {
+      "sentence": "We went there on ___.",
+      "answer": "foot",
+      "hint": "步行"
+    },
+    {
+      "sentence": "My ___ hurts.",
+      "answer": "foot",
+      "hint": "脚"
+    },
+    {
+      "sentence": "They sat at the ___ of the hill.",
+      "answer": "foot",
+      "hint": "山脚"
+    },
+    {
+      "sentence": "I have two ___.",
+      "answer": "feet",
+      "hint": "脚（复数）"
+    }
+  ],
+  "review": [
+    "复述沙滩脚印的画面",
+    "记 fōt＝踩地的那截",
+    "foot 复数 feet",
+    "步行 on foot"
+  ],
+  "writeSample": "On a sandy beach a bare foot presses into wet sand, toes clearly visible, a trail of footprints leading away with the sea nearby."
+}
