@@ -76,7 +76,6 @@ function renderDeckByMode(){
 }
 /* ---- 长按弹出半圆扇形菜单：滑到哪一项就高亮哪一项，松手生效 ---- */
 let modeFan = null;
-let modeAngles = [];
 let modeHot = -1;
 
 function fanGeo(){
@@ -87,23 +86,19 @@ function fanGeo(){
     cy: r ? r.top + r.height / 2 : window.innerHeight - 40
   };
 }
-function fanRadius(){
-  return Math.max(104, Math.min(146, Math.round(window.innerWidth * 0.33)));
-}
 function openModeSheet(){
   closeModeSheet(true);
   const g = fanGeo();
   const keys = Object.keys(MODES);
-  const R = fanRadius();
-  const A0 = 135, A1 = 45;                /* 90° 扇形：以正上方为中轴左右各 45° */
-  modeAngles = keys.map((_, i) => A0 + (A1 - A0) * (i / (keys.length - 1)));
+  const n = keys.length;
+  const gap = 54;            /* 相邻气泡的纵向间距，保证互不重叠 */
+  const spread = 22;         /* 左右各偏一点，排成扇形而不是笔直一列 */
   modeFan = document.createElement('div');
   modeFan.className = 'mode-fan';
   modeFan.innerHTML = '<div class="fan-mask"></div>' + keys.map((key, i) => {
-    const a = modeAngles[i] * Math.PI / 180;
-    /* 窄屏上两端的气泡会顶到屏幕边，按 46px 余量夹一下 */
-    const x = Math.round(Math.min(window.innerWidth - 46, Math.max(46, g.cx + Math.cos(a) * R)));
-    const y = Math.round(g.cy - Math.sin(a) * R);
+    const t = i - (n - 1) / 2;                 /* -1.5 ~ 1.5 */
+    const x = Math.round(Math.min(window.innerWidth - 52, Math.max(52, g.cx + t * spread)));
+    const y = Math.round(g.cy - gap - (n - 1 - i) * gap);
     return '<button class="fan-item' + (key === deckMode ? ' cur' : '') + '" type="button" data-mode="' + key +
       '" style="left:' + x + 'px;top:' + y + 'px">' + MODES[key].label + '</button>';
   }).join('');
@@ -132,7 +127,7 @@ function fanMove(e){
   });
   /* 手指还压在按钮附近时不算选中，避免长按一松手就误切 */
   const g = fanGeo();
-  if(Math.hypot(e.clientX - g.cx, e.clientY - g.cy) < fanRadius() * 0.45) best = -1;
+  if(Math.hypot(e.clientX - g.cx, e.clientY - g.cy) < 34) best = -1;
   fanHot(best);
 }
 function fanUp(){

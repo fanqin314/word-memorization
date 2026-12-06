@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-06 18:50:11",
+    "generated":  "2026-12-06 18:52:17",
     "words":  [
                   {
                       "word":  "abandon",
@@ -90,7 +90,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "ab-（离开）+ solve（解开）（absolutus＝解开了，不受任何限制） → \"一点余地都不留\" → 绝对地",
-                      "scene":  "absolutely = 汤淡了，她没尝第二口，直接加一勺盐，端上桌后没人再动过盐罐；不是差不多，是刚好压在那一口上。",
+                      "scene":  "absolutely = 调料罐在墙上一排摆开，她尝了一口，抬手就往里添，一勺下去正好落在那个分寸上；不是差不多，是刚刚好。",
                       "q":  [
                                 {
                                     "q":  "You are \u003cspan class=\"first-letter\"\u003ea\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e right.",
@@ -4572,7 +4572,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 credere（相信）→ creditum（credere＝信，creditum＝被信的那一笔） → \"先给你，是因为信你\" → 信用",
-                      "scene":  "credit = 他把卡在读卡器上一贴，屏幕跳出数字，店主点点头让他先把东西拿走；钱还没到账，那笔账已经记在本子上。",
+                      "scene":  "credit = 他推门进了店，东西先拿走，墙上那张横线单子替他记着；钱还没到账，账先挂上去。",
                       "q":  [
                                 {
                                     "q":  "They bought the sofa on \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -5625,7 +5625,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "ex-（出）+ fac（做）→ effectivus（efficere＝做出来、做成） → \"刷到哪儿，哪儿就变\" → 有效的",
-                      "scene":  "effective = 她沿墙一路刷过去，刷过的这半截盖住了底下的旧痕，颜色鲜得发亮；没刷的那半截还灰着，一条线分得清清楚楚。",
+                      "scene":  "effective = 她沿墙一路刷过去，刷过的这半截盖住了底下的旧痕，颜色鲜得发亮；窗子那边还没轮到，一条线分得清清楚楚。",
                       "q":  [
                                 {
                                     "q":  "Walking is an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e way to lose weight.",
@@ -7682,7 +7682,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "in（进）+ come（来）（income＝进来的那一份） → \"进来的叫收入，出去的叫支出\" → 收入",
-                      "scene":  "income = 花房里她给盆栽换土，手上全是泥，架子上摆着待卖的苗，门口挂着写好的价牌；这一屋子的绿，撑着她一整年的开销。",
+                      "scene":  "income = 花房里他给盆栽换土，手上全是泥，台面上摆着刚装好的一排苗；这一屋子的绿，撑着他一整年的开销。",
                       "q":  [
                                 {
                                     "q":  "Rent is her only source of \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -9398,7 +9398,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "拉丁 optare（选择、希望）→ optio（optare＝在两样里挑一样） → \"摆在面前的几条，挑一条\" → 选择",
-                      "scene":  "option = 山路上岔出两条道，路牌一个指左、一个指右；他站在路口没动，两边的树都往里合，走哪条都能到，可只能走一条。",
+                      "scene":  "option = 林子里的小路在脚下分出岔口，一条往湖边走、一条绕进山里；他停在路口没动，两边的树往里合，走哪条都能到，可只能走一条。",
                       "q":  [
                                 {
                                     "q":  "We have no \u003cspan class=\"first-letter\"\u003eo\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e but to accept.",
@@ -10139,7 +10139,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "power（力量）+ -ful（power 来自 posse＝能够，-ful＝装满） → \"装满了劲，挡不住\" → 强大的",
-                      "scene":  "powerful = 风从院子那头压过来，椅子翻倒、落叶打着旋，晾衣绳上的布整条被抽直、绷成一面旗；不是吹，是推。",
+                      "scene":  "powerful = 风从田野那头压过来，整棵树的枝子被压得朝一边倒，落叶横扫着往远处跑；不是吹，是推。",
                       "q":  [
                                 {
                                     "q":  "This is a \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e engine for a small car.",
@@ -11192,7 +11192,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "re-（回）+ fer（带）→ referre（referre＝把话带回去、带到某处） → \"话不落在自己身上，落到那儿\" → 提到",
-                      "scene":  "refer = 他抬手指向窗外站着的那个人，屋里几个人的目光一起顺过去；话还没说完，指到哪儿，话就落在哪儿。",
+                      "scene":  "refer = 他抬手朝路那头一指，她的目光跟着顺过去；话还没说完，指到哪儿，话就落在哪儿。",
                       "q":  [
                                 {
                                     "q":  "The term \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es to a kind of tree.",
@@ -11465,7 +11465,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "re-（回）+ place（位置）（replace＝放回原处，占住那个位子） → \"同一个位置，搬走一个、放下一个\" → 替换",
-                      "scene":  "replace = 餐桌旁，她把那把歪腿的旧椅子拖出去，新的推回原来的位置，四条腿一起落稳；桌面没动，墙上那道影子换了个形状。",
+                      "scene":  "replace = 餐桌旁，她把那把歪腿的旧椅子拖走，原来的位子空了出来，墙上那道影子跟着变细；桌面没动，坐的换了。",
                       "q":  [
                                 {
                                     "q":  "We should \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e coal with clean energy.",
@@ -14380,7 +14380,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "varius（杂色的）→ varietas（varius＝花花的、各样都有） → \"摊开来，没有两样是一样的\" → 多样",
-                      "scene":  "variety = 水果摊上从橘子到瓜，颜色深浅排了七八种，价签一块块插在中间；挨着摆，才看出这一摊到底有多少样。",
+                      "scene":  "variety = 水果摊上一筐筐挨着摆，从橘子到瓜，颜色深浅排了七八种；挨着摆，才看出这一摊到底有多少样。",
                       "q":  [
                                 {
                                     "q":  "The market sells a \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of vegetables.",
