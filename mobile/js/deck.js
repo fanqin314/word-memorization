@@ -12,10 +12,19 @@ function shuffle(arr){
 }
 function buildQueue(onlyFresh){
   const rated = ratedToday();
-  const all = WORDS.slice().sort((a, b) =>
-    rec(a.word).dueAt - rec(b.word).dueAt ||      /* 到期早的先刷 */
-    masteryOf(a.word) - masteryOf(b.word) ||       /* 同一到期日按掌握度 */
-    a.word.localeCompare(b.word));                 /* 并列时稳定可复现 */
+  let all;
+  if(PLAN.order === 'alpha'){
+    /* 字母顺序：从 A 到 Z 一路刷完 */
+    all = WORDS.slice().sort((a, b) => a.word.localeCompare(b.word));
+  } else if(PLAN.order === 'random'){
+    /* 随机顺序：每次开新队列都重新洗一遍 */
+    all = shuffle(WORDS.slice());
+  } else {
+    all = WORDS.slice().sort((a, b) =>
+      rec(a.word).dueAt - rec(b.word).dueAt ||      /* 到期早的先刷 */
+      masteryOf(a.word) - masteryOf(b.word) ||       /* 同一到期日按掌握度 */
+      a.word.localeCompare(b.word));                 /* 并列时稳定可复现 */
+  }
   /* 今天已评分的词排到队尾：不删掉（允许重刷），但不占队首 */
   const fresh = all.filter(w => !rated.has(w.word));
   const done = all.filter(w => rated.has(w.word));

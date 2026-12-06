@@ -235,7 +235,23 @@ const MB_KEY = 'wc_mobile_v1';
 const QUIZ_KEY = 'wc_quiz_v1';
 const MST_KEY = 'vocab_mst_v1';
 const REVIEW_DAYS = ['d1','d3','d7','d15'];
-const GOAL = 10;
+
+/* 背诵计划：刷词顺序 + 每天词数，数据页可调，存在本机 */
+const PLAN_KEY = 'wc_plan_v1';
+const PLAN_MIN = 1;
+const PLAN_MAX = 50;
+const PLAN_SEC_PER_WORD = 8;   /* 每个词大约 8 秒：看卡 + 回想 + 评分 */
+const ORDER_LABEL = {smart:'智能', alpha:'字母', random:'随机'};
+const PLAN = (function(){
+  const raw = loadJSON(PLAN_KEY, null) || {};
+  const n = parseInt(raw.goal, 10);
+  return {
+    goal: n >= PLAN_MIN && n <= PLAN_MAX ? n : 10,
+    order: ORDER_LABEL[raw.order] ? raw.order : 'smart'
+  };
+})();
+function savePlan(){ persist(PLAN_KEY, PLAN); }
+let GOAL = PLAN.goal;
 
 const ROOT_META = {
   vers:  {label:'vers · vert', color:'var(--indigo)'},
