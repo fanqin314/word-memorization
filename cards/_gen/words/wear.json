@@ -1,0 +1,204 @@
+{
+  "word": "wear",
+  "ipaUK": "weə",
+  "ipaUS": "wer",
+  "pos": "v.",
+  "gloss": "穿 · 戴 · 磨损",
+  "skin": {
+    "name": "穿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wear（古英语 werian 穿着）",
+    "origin": "身上一直套着那一层",
+    "sense": "画面里黄雨衣站在门口"
+  },
+  "scene": {
+    "main": "小女孩裹着一件黄色雨衣站在门口，袖口和雨帽都拉得严实",
+    "sub": "身上一直套着那一层",
+    "template": "wear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "wear",
+      "p": "/weə/",
+      "m": "穿"
+    },
+    {
+      "pos": "v.",
+      "w": "wore",
+      "p": "/wɔː/",
+      "m": "穿(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "worn",
+      "p": "/wɔːn/",
+      "m": "穿(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "clothes",
+      "p": "/kləʊðz/",
+      "m": "衣服"
+    },
+    {
+      "pos": "v.",
+      "w": "put on",
+      "p": "/pʊt ɒn/",
+      "m": "穿上"
+    },
+    {
+      "pos": "v.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "穿衣"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear a coat",
+      "meaning": "穿外套"
+    },
+    {
+      "pattern": "wear glasses",
+      "meaning": "戴眼镜"
+    },
+    {
+      "pattern": "wear out",
+      "meaning": "磨损"
+    },
+    {
+      "pattern": "wear a smile",
+      "meaning": "挂着笑"
+    },
+    {
+      "pattern": "wear thin",
+      "meaning": "渐渐耗尽"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s a yellow raincoat.",
+      "cn": "她穿着黄雨衣。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s glasses when reading.",
+      "cn": "他看书时戴眼镜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} this coat every winter.",
+      "cn": "我每个冬天都穿这件外套。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shoes are worn out.",
+      "cn": "这鞋已经磨坏了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wear 是状态 put on 是动作",
+      "text": "穿着 vs 穿上。",
+      "wrong": "put on a coat all day",
+      "right": "wear a coat all day"
+    },
+    {
+      "tip": "过去式是 wore",
+      "text": "不是 weared。",
+      "wrong": "weared",
+      "right": "wore"
+    },
+    {
+      "tip": "戴眼镜用 wear",
+      "text": "不用 dress。",
+      "wrong": "dress glasses",
+      "right": "wear glasses"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wear",
+        "穿着",
+        "wear a coat"
+      ],
+      [
+        "put on",
+        "穿上",
+        "put on shoes"
+      ],
+      [
+        "dress",
+        "穿衣",
+        "dress the baby"
+      ],
+      [
+        "carry",
+        "佩戴",
+        "carry a badge"
+      ],
+      [
+        "show",
+        "露出",
+        "show a smile"
+      ]
+    ],
+    "chant": "穿着 wear，穿上 put on，穿衣 dress，露出 show。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s a yellow raincoat.",
+      "answer": "wear",
+      "hint": "穿(三单)"
+    },
+    {
+      "sentence": "He ___s glasses when reading.",
+      "answer": "wear",
+      "hint": "戴(三单)"
+    },
+    {
+      "sentence": "I ___ this coat every winter.",
+      "answer": "wear",
+      "hint": "穿"
+    },
+    {
+      "sentence": "The shoes are worn out.",
+      "answer": "worn",
+      "hint": "磨损"
+    },
+    {
+      "sentence": "She ___ a red dress yesterday.",
+      "answer": "wore",
+      "hint": "穿(过去式)"
+    }
+  ],
+  "review": [
+    "复述黄雨衣站门口的画面",
+    "记 werian 穿着",
+    "过去式 wore 分词 worn",
+    "wear 状态 put on 动作"
+  ],
+  "writeSample": "She {{w}}s a yellow raincoat."
+}

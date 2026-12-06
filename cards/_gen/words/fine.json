@@ -1,0 +1,204 @@
+{
+  "word": "fine",
+  "ipaUK": "faɪn",
+  "ipaUS": "faɪn",
+  "pos": "adj.",
+  "gloss": "好的 · 健康的 · 细的",
+  "skin": {
+    "name": "好的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fine（拉丁 finis 终点）",
+    "origin": "做到头了，也就是完好",
+    "sense": "画面里医生点头说没事"
+  },
+  "scene": {
+    "main": "诊室里医生坐在凳上，拿着病历和病人说话，病人神情放松",
+    "sub": "做到头了就是完好",
+    "template": "fine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "fine",
+      "p": "/faɪn/",
+      "m": "好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "finely",
+      "p": "/ˈfaɪnli/",
+      "m": "精细地"
+    },
+    {
+      "pos": "n.",
+      "w": "fine",
+      "p": "/faɪn/",
+      "m": "罚款"
+    },
+    {
+      "pos": "adj.",
+      "w": "well",
+      "p": "/wel/",
+      "m": "健康的"
+    },
+    {
+      "pos": "adj.",
+      "w": "okay",
+      "p": "/ˌəʊˈkeɪ/",
+      "m": "没问题的"
+    },
+    {
+      "pos": "adj.",
+      "w": "delicate",
+      "p": "/ˈdelɪkət/",
+      "m": "精细的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel fine",
+      "meaning": "感觉很好"
+    },
+    {
+      "pattern": "fine weather",
+      "meaning": "好天气"
+    },
+    {
+      "pattern": "a fine day",
+      "meaning": "晴天"
+    },
+    {
+      "pattern": "fine detail",
+      "meaning": "细节"
+    },
+    {
+      "pattern": "pay a fine",
+      "meaning": "交罚款"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I feel {{w}} after a good sleep.",
+      "cn": "睡好一觉后我感觉不错。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was a {{w}} day for a walk.",
+      "cn": "那是个适合散步的好天气。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everything is {{w}} with the plan.",
+      "cn": "计划一切顺利。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He paid a {{w}} for parking there.",
+      "cn": "他因在那儿停车交了罚款。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fine 也可作名词\"罚款\"",
+      "text": "要靠上下文。",
+      "wrong": "pay a good",
+      "right": "pay a fine"
+    },
+    {
+      "tip": "fine 表\"细\"",
+      "text": "细线用 fine，不是 thin。",
+      "wrong": "a thin line of thread",
+      "right": "a fine thread"
+    },
+    {
+      "tip": "feel fine 不用 good? 都可",
+      "text": "fine 更偏\"没事\"。",
+      "wrong": "I feel finely",
+      "right": "I feel fine"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fine",
+        "好的",
+        "feel fine"
+      ],
+      [
+        "good",
+        "好的",
+        "a good book"
+      ],
+      [
+        "well",
+        "健康的",
+        "get well soon"
+      ],
+      [
+        "nice",
+        "好的",
+        "a nice day"
+      ],
+      [
+        "delicate",
+        "精细的",
+        "delicate work"
+      ]
+    ],
+    "chant": "好的 fine，好 good，健康 well，好 nice，精细 delicate。"
+  },
+  "fills": [
+    {
+      "sentence": "I feel ___ after a good sleep.",
+      "answer": "fine",
+      "hint": "不错"
+    },
+    {
+      "sentence": "It was a ___ day for a walk.",
+      "answer": "fine",
+      "hint": "好"
+    },
+    {
+      "sentence": "Everything is ___ with the plan.",
+      "answer": "fine",
+      "hint": "顺利"
+    },
+    {
+      "sentence": "He paid a ___ for parking there.",
+      "answer": "fine",
+      "hint": "罚款"
+    },
+    {
+      "sentence": "The weather is ___ today.",
+      "answer": "fine",
+      "hint": "晴朗"
+    }
+  ],
+  "review": [
+    "复述诊室看诊的画面",
+    "记 finis 终点",
+    "fine 也指罚款",
+    "fine 表细"
+  ],
+  "writeSample": "I feel {{w}} after a good sleep."
+}

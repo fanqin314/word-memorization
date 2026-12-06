@@ -1,0 +1,204 @@
+{
+  "word": "think",
+  "ipaUK": "θɪŋk",
+  "ipaUS": "θɪŋk",
+  "pos": "v.",
+  "gloss": "认为 · 思考",
+  "skin": {
+    "name": "想",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "think（古英语 thencan 想）",
+    "origin": "脑子里把这事翻来覆去",
+    "sense": "画面里托腮，头顶亮起一个泡"
+  },
+  "scene": {
+    "main": "女人坐在桌边单手托腮，眼睛望着上方，头顶浮起一个亮起的灯泡",
+    "sub": "在脑子里翻来覆去",
+    "template": "think",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "think",
+      "p": "/θɪŋk/",
+      "m": "想"
+    },
+    {
+      "pos": "v.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想法"
+    },
+    {
+      "pos": "n.",
+      "w": "thinker",
+      "p": "/ˈθɪŋkə/",
+      "m": "思想家"
+    },
+    {
+      "pos": "v.",
+      "w": "consider",
+      "p": "/kənˈsɪdə/",
+      "m": "考虑"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "think about",
+      "meaning": "考虑"
+    },
+    {
+      "pattern": "think of",
+      "meaning": "想到"
+    },
+    {
+      "pattern": "think over",
+      "meaning": "仔细考虑"
+    },
+    {
+      "pattern": "I think so",
+      "meaning": "我想是的"
+    },
+    {
+      "pattern": "think twice",
+      "meaning": "三思"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} this plan will work.",
+      "cn": "我认为这个计划会可行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Think twice before you answer.",
+      "cn": "回答前三思。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What do you {{w}} of the film?",
+      "cn": "你觉得这部电影怎么样？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} about it all night.",
+      "cn": "她整夜都在想这件事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 thought",
+      "text": "不是 thinked。",
+      "wrong": "thinked",
+      "right": "thought"
+    },
+    {
+      "tip": "think of 与 think about",
+      "text": "of 侧重想到，about 侧重细想。",
+      "wrong": "think of it carefully",
+      "right": "think about it carefully"
+    },
+    {
+      "tip": "I think so 不加 that",
+      "text": "固定说法。",
+      "wrong": "I think that so",
+      "right": "I think so"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "think",
+        "认为",
+        "I think so"
+      ],
+      [
+        "consider",
+        "考虑",
+        "consider the plan"
+      ],
+      [
+        "believe",
+        "相信",
+        "believe him"
+      ],
+      [
+        "suppose",
+        "设想",
+        "suppose it rains"
+      ],
+      [
+        "wonder",
+        "想知道",
+        "wonder why"
+      ]
+    ],
+    "chant": "想 think，考虑 consider，相信 believe，设想 suppose。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ this plan will work.",
+      "answer": "think",
+      "hint": "认为"
+    },
+    {
+      "sentence": "Think twice before you answer.",
+      "answer": "twice",
+      "hint": "三思"
+    },
+    {
+      "sentence": "What do you ___ of the film?",
+      "answer": "think",
+      "hint": "觉得"
+    },
+    {
+      "sentence": "She ___ about it all night.",
+      "answer": "thought",
+      "hint": "想(过去式)"
+    },
+    {
+      "sentence": "I ___ so, but I am not sure.",
+      "answer": "think",
+      "hint": "认为"
+    }
+  ],
+  "review": [
+    "复述托腮头顶灯泡的画面",
+    "记 thencan 想",
+    "过去式 thought",
+    "think of 与 about 有别"
+  ],
+  "writeSample": "I {{w}} this plan will work."
+}

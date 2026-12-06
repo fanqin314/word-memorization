@@ -1,0 +1,204 @@
+{
+  "word": "personal",
+  "ipaUK": "ˈpɜːsənl",
+  "ipaUS": "ˈpɜːrsənl",
+  "pos": "adj.",
+  "gloss": "个人的 · 私人的",
+  "skin": {
+    "name": "个人的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "person（个人）+ -al（…的）",
+    "origin": "只属于这一个人的",
+    "sense": "画面里袋子里全是自己的东西"
+  },
+  "scene": {
+    "main": "女人抱着一个装满东西的购物袋站在户外，袋里露出眼镜和自己的笔记本",
+    "sub": "只属于这一个人",
+    "template": "personal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "personal",
+      "p": "/ˈpɜːsənl/",
+      "m": "个人的"
+    },
+    {
+      "pos": "n.",
+      "w": "person",
+      "p": "/ˈpɜːsn/",
+      "m": "个人"
+    },
+    {
+      "pos": "adv.",
+      "w": "personally",
+      "p": "/ˈpɜːsənəli/",
+      "m": "亲自"
+    },
+    {
+      "pos": "n.",
+      "w": "personality",
+      "p": "/ˌpɜːsəˈnæləti/",
+      "m": "性格"
+    },
+    {
+      "pos": "adj.",
+      "w": "private",
+      "p": "/ˈpraɪvət/",
+      "m": "私人的"
+    },
+    {
+      "pos": "adj.",
+      "w": "individual",
+      "p": "/ˌɪndɪˈvɪdʒuəl/",
+      "m": "个别的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "personal information",
+      "meaning": "个人信息"
+    },
+    {
+      "pattern": "personal opinion",
+      "meaning": "个人意见"
+    },
+    {
+      "pattern": "personal life",
+      "meaning": "私生活"
+    },
+    {
+      "pattern": "in person",
+      "meaning": "亲自"
+    },
+    {
+      "pattern": "personal computer",
+      "meaning": "个人电脑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is my {{w}} opinion.",
+      "cn": "这是我个人意见。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not share {{w}} information online.",
+      "cn": "不要在网上分享个人信息。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He came in {{w}} to say sorry.",
+      "cn": "他亲自来道歉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Reading is a {{w}} habit.",
+      "cn": "阅读是一种个人习惯。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in person 是\"亲自\"",
+      "text": "不是 in personal。",
+      "wrong": "come in personal",
+      "right": "come in person"
+    },
+    {
+      "tip": "personal 是形容词",
+      "text": "副词用 personally。",
+      "wrong": "He said personal.",
+      "right": "He said personally."
+    },
+    {
+      "tip": "personal 与 private 不同",
+      "text": "private 更强调隐私。",
+      "wrong": "a personal secret 也通",
+      "right": "a private secret 更常见"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "personal",
+        "个人的",
+        "personal view"
+      ],
+      [
+        "private",
+        "私人的",
+        "private life"
+      ],
+      [
+        "individual",
+        "个别的",
+        "individual needs"
+      ],
+      [
+        "own",
+        "自己的",
+        "my own room"
+      ],
+      [
+        "personally",
+        "亲自",
+        "speak personally"
+      ]
+    ],
+    "chant": "个人的 personal，私人的 private，个别的 individual，自己的 own。"
+  },
+  "fills": [
+    {
+      "sentence": "This is my ___ opinion.",
+      "answer": "personal",
+      "hint": "个人"
+    },
+    {
+      "sentence": "Do not share ___ information online.",
+      "answer": "personal",
+      "hint": "个人"
+    },
+    {
+      "sentence": "He came in ___ to say sorry.",
+      "answer": "person",
+      "hint": "亲自"
+    },
+    {
+      "sentence": "Reading is a ___ habit.",
+      "answer": "personal",
+      "hint": "个人"
+    },
+    {
+      "sentence": "She wrote a ___ letter to him.",
+      "answer": "personal",
+      "hint": "私人"
+    }
+  ],
+  "review": [
+    "复述抱着自己东西的画面",
+    "记 person + -al",
+    "in person 是亲自",
+    "personal 是形容词"
+  ],
+  "writeSample": "This is my {{w}} opinion."
+}

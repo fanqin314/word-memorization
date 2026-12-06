@@ -1,0 +1,204 @@
+{
+  "word": "thing",
+  "ipaUK": "θɪŋ",
+  "ipaUS": "θɪŋ",
+  "pos": "n.",
+  "gloss": "东西 · 事情",
+  "skin": {
+    "name": "东西",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "thing（古诺斯 thing 集会/事）",
+    "origin": "一件被指到的东西",
+    "sense": "画面里端着锅铲和一口锅"
+  },
+  "scene": {
+    "main": "厨房里女人一手端着一口锅，一手拿着锅铲，转过身来",
+    "sub": "一件被指到的东西",
+    "template": "thing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "thing",
+      "p": "/θɪŋ/",
+      "m": "东西"
+    },
+    {
+      "pos": "n.",
+      "w": "things",
+      "p": "/θɪŋz/",
+      "m": "东西(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "object",
+      "p": "/ˈɒbdʒɪkt/",
+      "m": "物体"
+    },
+    {
+      "pos": "n.",
+      "w": "item",
+      "p": "/ˈaɪtəm/",
+      "m": "物品"
+    },
+    {
+      "pos": "n.",
+      "w": "matter",
+      "p": "/ˈmætə/",
+      "m": "事情"
+    },
+    {
+      "pos": "n.",
+      "w": "stuff",
+      "p": "/stʌf/",
+      "m": "东西(口语)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a thing or two",
+      "meaning": "一些门道"
+    },
+    {
+      "pattern": "the thing is",
+      "meaning": "问题是"
+    },
+    {
+      "pattern": "for one thing",
+      "meaning": "一方面"
+    },
+    {
+      "pattern": "the right thing",
+      "meaning": "正确的事"
+    },
+    {
+      "pattern": "all things considered",
+      "meaning": "全面考虑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What is that {{w}} in your hand?",
+      "cn": "你手里那个东西是什么？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The first {{w}} to do is to plan.",
+      "cn": "要做的第一件事是做计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You have to see the {{w}} yourself.",
+      "cn": "你得亲自看看那东西。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is, we have no time.",
+      "cn": "问题是，我们没时间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "thing 泛指，object 更书面",
+      "text": "日常用 thing。",
+      "wrong": "an object in the kitchen 可",
+      "right": "a thing in the kitchen"
+    },
+    {
+      "tip": "things 常用复数",
+      "text": "泛指物品用复数。",
+      "wrong": "I have many thing",
+      "right": "I have many things"
+    },
+    {
+      "tip": "the thing is 是口语衔接",
+      "text": "不是\"这个东西是\"。",
+      "wrong": "The thing is a pen.",
+      "right": "The thing is, we are late."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thing",
+        "东西",
+        "that thing"
+      ],
+      [
+        "object",
+        "物体",
+        "a strange object"
+      ],
+      [
+        "item",
+        "物品",
+        "a list of items"
+      ],
+      [
+        "matter",
+        "事情",
+        "a serious matter"
+      ],
+      [
+        "stuff",
+        "东西",
+        "all my stuff"
+      ]
+    ],
+    "chant": "东西 thing，物体 object，物品 item，事情 matter。"
+  },
+  "fills": [
+    {
+      "sentence": "What is that ___ in your hand?",
+      "answer": "thing",
+      "hint": "东西"
+    },
+    {
+      "sentence": "The first ___ to do is to plan.",
+      "answer": "thing",
+      "hint": "事"
+    },
+    {
+      "sentence": "You have to see the ___ yourself.",
+      "answer": "thing",
+      "hint": "东西"
+    },
+    {
+      "sentence": "The ___ is, we have no time.",
+      "answer": "thing",
+      "hint": "问题"
+    },
+    {
+      "sentence": "He knows a ___ or two about cars.",
+      "answer": "thing",
+      "hint": "门道"
+    }
+  ],
+  "review": [
+    "复述端锅转身的画面",
+    "记古诺斯 thing",
+    "things 常用复数",
+    "the thing is 是口语衔接"
+  ],
+  "writeSample": "What is that {{w}} in your hand?"
+}

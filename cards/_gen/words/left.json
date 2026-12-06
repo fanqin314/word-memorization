@@ -1,0 +1,204 @@
+{
+  "word": "left",
+  "ipaUK": "left",
+  "ipaUS": "left",
+  "pos": "adj.",
+  "gloss": "左边的 · 剩下的",
+  "skin": {
+    "name": "左边的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "left（古英语 lyft 弱）",
+    "origin": "往弱的那一侧拐",
+    "sense": "画面里在路口往左边走"
+  },
+  "scene": {
+    "main": "女人背着包走到海边岔路口，脚步转向左手边那条沿海小路",
+    "sub": "往那一侧拐",
+    "template": "left",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "left",
+      "p": "/left/",
+      "m": "左边的"
+    },
+    {
+      "pos": "n.",
+      "w": "left",
+      "p": "/left/",
+      "m": "左边"
+    },
+    {
+      "pos": "adv.",
+      "w": "left",
+      "p": "/left/",
+      "m": "向左"
+    },
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "右边的"
+    },
+    {
+      "pos": "v.",
+      "w": "leave",
+      "p": "/liːv/",
+      "m": "离开"
+    },
+    {
+      "pos": "adj.",
+      "w": "remaining",
+      "p": "/rɪˈmeɪnɪŋ/",
+      "m": "剩余的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the left",
+      "meaning": "在左边"
+    },
+    {
+      "pattern": "turn left",
+      "meaning": "左转"
+    },
+    {
+      "pattern": "left hand",
+      "meaning": "左手"
+    },
+    {
+      "pattern": "left over",
+      "meaning": "剩下"
+    },
+    {
+      "pattern": "be left",
+      "meaning": "被留下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Turn {{w}} at the second corner.",
+      "cn": "在第二个路口左转。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The bank is on your {{w}}.",
+      "cn": "银行在你左边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is no food {{w}}.",
+      "cn": "没有剩下食物了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He writes with his {{w}} hand.",
+      "cn": "他用左手写字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "left 也是 leave 的过去式",
+      "text": "\"离开\"的过去式同形。",
+      "wrong": "He leaved early.",
+      "right": "He left early."
+    },
+    {
+      "tip": "on the left 用 on",
+      "text": "不用 in。",
+      "wrong": "in the left",
+      "right": "on the left"
+    },
+    {
+      "tip": "turn left 不加 to",
+      "text": "直接接方向。",
+      "wrong": "turn to left",
+      "right": "turn left"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "left",
+        "左边",
+        "turn left"
+      ],
+      [
+        "right",
+        "右边",
+        "turn right"
+      ],
+      [
+        "remaining",
+        "剩余的",
+        "the remaining time"
+      ],
+      [
+        "west",
+        "西方",
+        "to the west"
+      ],
+      [
+        "aside",
+        "在一旁",
+        "step aside"
+      ]
+    ],
+    "chant": "左 left，右 right，剩余 remaining，西 west。"
+  },
+  "fills": [
+    {
+      "sentence": "Turn ___ at the second corner.",
+      "answer": "left",
+      "hint": "左"
+    },
+    {
+      "sentence": "The bank is on your ___.",
+      "answer": "left",
+      "hint": "左边"
+    },
+    {
+      "sentence": "There is no food ___.",
+      "answer": "left",
+      "hint": "剩下"
+    },
+    {
+      "sentence": "He writes with his ___ hand.",
+      "answer": "left",
+      "hint": "左"
+    },
+    {
+      "sentence": "We have ten minutes ___.",
+      "answer": "left",
+      "hint": "剩余"
+    }
+  ],
+  "review": [
+    "复述海边岔路左转的画面",
+    "记 lyft 弱",
+    "on the left 用 on",
+    "left 也是 leave 过去式"
+  ],
+  "writeSample": "Turn {{w}} at the second corner."
+}

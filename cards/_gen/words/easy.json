@@ -1,0 +1,204 @@
+{
+  "word": "easy",
+  "ipaUK": "ˈiːzi",
+  "ipaUS": "ˈiːzi",
+  "pos": "adj.",
+  "gloss": "容易的 · 轻松的",
+  "skin": {
+    "name": "容易的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ease（轻松）+ -y",
+    "origin": "不用费什么劲",
+    "sense": "画面里孩子摊手就拼完了"
+  },
+  "scene": {
+    "main": "小孩靠着软垫坐在地上，面前一大张拼图已经铺好，他松松地摊着手",
+    "sub": "不用费什么劲",
+    "template": "easy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "easy",
+      "p": "/ˈiːzi/",
+      "m": "容易的"
+    },
+    {
+      "pos": "adv.",
+      "w": "easily",
+      "p": "/ˈiːzəli/",
+      "m": "容易地"
+    },
+    {
+      "pos": "n.",
+      "w": "ease",
+      "p": "/iːz/",
+      "m": "轻松"
+    },
+    {
+      "pos": "adj.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "难的"
+    },
+    {
+      "pos": "adj.",
+      "w": "simple",
+      "p": "/ˈsɪmpl/",
+      "m": "简单的"
+    },
+    {
+      "pos": "n.",
+      "w": "difficulty",
+      "p": "/ˈdɪfɪkəlti/",
+      "m": "困难"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "easy to do",
+      "meaning": "容易做"
+    },
+    {
+      "pattern": "take it easy",
+      "meaning": "别紧张"
+    },
+    {
+      "pattern": "easy way",
+      "meaning": "简便方法"
+    },
+    {
+      "pattern": "not easy",
+      "meaning": "不容易"
+    },
+    {
+      "pattern": "easier said than done",
+      "meaning": "说来容易"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This question is {{w}} to answer.",
+      "cn": "这个问题容易回答。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Take it {{w}} and rest a while.",
+      "cn": "放轻松，休息一会儿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The test was easier than I thought.",
+      "cn": "考试比我想的容易。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He passed the exam {{w}}ily.",
+      "cn": "他轻松通过了考试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "easy 不修饰人",
+      "text": "人轻松用 relaxed。",
+      "wrong": "He is easy.",
+      "right": "He is relaxed."
+    },
+    {
+      "tip": "easily 是副词",
+      "text": "修饰动词加 -ily。",
+      "wrong": "He passed easy.",
+      "right": "He passed easily."
+    },
+    {
+      "tip": "比较级 easier",
+      "text": "去 y 加 ier。",
+      "wrong": "easyer",
+      "right": "easier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "easy",
+        "容易的",
+        "an easy test"
+      ],
+      [
+        "simple",
+        "简单的",
+        "a simple rule"
+      ],
+      [
+        "hard",
+        "难的",
+        "a hard task"
+      ],
+      [
+        "difficult",
+        "困难的",
+        "a difficult choice"
+      ],
+      [
+        "effortless",
+        "毫不费力的",
+        "an effortless move"
+      ]
+    ],
+    "chant": "容易 easy，简单 simple，难 hard，困难 difficult。"
+  },
+  "fills": [
+    {
+      "sentence": "This question is ___ to answer.",
+      "answer": "easy",
+      "hint": "容易"
+    },
+    {
+      "sentence": "Take it ___ and rest a while.",
+      "answer": "easy",
+      "hint": "放松"
+    },
+    {
+      "sentence": "The test was ___ier than I thought.",
+      "answer": "easy",
+      "hint": "容易"
+    },
+    {
+      "sentence": "He passed the exam ___ily.",
+      "answer": "easy",
+      "hint": "轻松地"
+    },
+    {
+      "sentence": "It is not ___ to learn a language.",
+      "answer": "easy",
+      "hint": "容易"
+    }
+  ],
+  "review": [
+    "复述孩子摊手看拼图的画面",
+    "记 ease 轻松 + -y",
+    "副词 easily",
+    "easy 不修饰人"
+  ],
+  "writeSample": "This question is {{w}} to answer."
+}

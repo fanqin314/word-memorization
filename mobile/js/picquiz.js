@@ -226,11 +226,28 @@ function renderPic(){
   const wrap = host.firstElementChild;
   if(wrap){
     wrap.classList.add('pic-enter');
-    wrap.addEventListener('animationend', () => wrap.classList.remove('pic-enter'), {once:true});
+    const off = () => wrap.classList.remove('pic-enter');
+    wrap.addEventListener('animationend', off, {once:true});
+    /* 动画被 display 切换打断时不会有 animationend，类要自己摘掉 */
+    wrap.addEventListener('animationcancel', off, {once:true});
   }
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
   picFitHints();
+  picWarm();
+}
+
+/* 预取下一题的插画并解码：换题时这张图直接从缓存进合成器，不会一边解码一边掉帧 */
+const picWarmed = new Set();
+function picWarm(){
+  const list = picQueue();
+  if(!list.length) return;
+  const next = list[(picIdx + 1) % list.length];
+  if(!next || picWarmed.has(next.word)) return;
+  picWarmed.add(next.word);
+  const im = new Image();
+  im.src = 'img/atlas/' + next.word + '.webp';
+  if(im.decode) im.decode().catch(() => {});
 }
 
 /* 屏幕矮的时候（小屏、分屏、横屏）把提示区按真实剩余空间收一点，

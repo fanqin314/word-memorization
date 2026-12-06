@@ -1,0 +1,204 @@
+{
+  "word": "test",
+  "ipaUK": "test",
+  "ipaUS": "test",
+  "pos": "n.",
+  "gloss": "测验 · 测试 · 检验",
+  "skin": {
+    "name": "测验",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "test（拉丁 testum 陶罐）",
+    "origin": "拿小罐试成色",
+    "sense": "画面里学生在桌上一张张答卷"
+  },
+  "scene": {
+    "main": "教室里学生各占一桌低头做题，老师背手在过道监考",
+    "sub": "拿小罐试成色",
+    "template": "test",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "test",
+      "p": "/test/",
+      "m": "测验"
+    },
+    {
+      "pos": "v.",
+      "w": "test",
+      "p": "/test/",
+      "m": "测试"
+    },
+    {
+      "pos": "n.",
+      "w": "exam",
+      "p": "/ɪɡˈzæm/",
+      "m": "考试"
+    },
+    {
+      "pos": "n.",
+      "w": "quiz",
+      "p": "/kwɪz/",
+      "m": "小测"
+    },
+    {
+      "pos": "n.",
+      "w": "result",
+      "p": "/rɪˈzʌlt/",
+      "m": "成绩"
+    },
+    {
+      "pos": "v.",
+      "w": "check",
+      "p": "/tʃek/",
+      "m": "检查"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a test",
+      "meaning": "参加测验"
+    },
+    {
+      "pattern": "pass a test",
+      "meaning": "通过测验"
+    },
+    {
+      "pattern": "fail a test",
+      "meaning": "测验不及格"
+    },
+    {
+      "pattern": "test result",
+      "meaning": "成绩"
+    },
+    {
+      "pattern": "blood test",
+      "meaning": "验血"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We have a {{w}} on Friday.",
+      "cn": "我们周五有测验。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She passed the {{w}} easily.",
+      "cn": "她轻松通过了测验。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He failed the driving {{w}} twice.",
+      "cn": "他驾照考试挂了两次。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor did a blood {{w}}.",
+      "cn": "医生做了验血。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take a test 不是 do",
+      "text": "参加考试用 take。",
+      "wrong": "do a test",
+      "right": "take a test"
+    },
+    {
+      "tip": "test 作动词是\"测试\"",
+      "text": "不是\"考试\"。",
+      "wrong": "I will test the exam",
+      "right": "I will take the exam"
+    },
+    {
+      "tip": "exam 更正式",
+      "text": "大考用 exam。",
+      "wrong": "final test 也对",
+      "right": "final exam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "test",
+        "测验",
+        "take a test"
+      ],
+      [
+        "exam",
+        "考试",
+        "pass the exam"
+      ],
+      [
+        "quiz",
+        "小测",
+        "a short quiz"
+      ],
+      [
+        "experiment",
+        "实验",
+        "do an experiment"
+      ],
+      [
+        "check",
+        "检查",
+        "check the answer"
+      ]
+    ],
+    "chant": "测验 test，考试 exam，小测 quiz，实验 experiment。"
+  },
+  "fills": [
+    {
+      "sentence": "We have a ___ on Friday.",
+      "answer": "test",
+      "hint": "测验"
+    },
+    {
+      "sentence": "She passed the ___ easily.",
+      "answer": "test",
+      "hint": "测验"
+    },
+    {
+      "sentence": "He failed the driving ___ twice.",
+      "answer": "test",
+      "hint": "考试"
+    },
+    {
+      "sentence": "The doctor did a blood ___.",
+      "answer": "test",
+      "hint": "检验"
+    },
+    {
+      "sentence": "This is only a short ___.",
+      "answer": "test",
+      "hint": "小测"
+    }
+  ],
+  "review": [
+    "复述教室答卷监考的画面",
+    "记 testum 陶罐",
+    "参加考试用 take",
+    "exam 更正式"
+  ],
+  "writeSample": "We have a {{w}} on Friday."
+}

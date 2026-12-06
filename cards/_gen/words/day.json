@@ -1,0 +1,204 @@
+{
+  "word": "day",
+  "ipaUK": "deɪ",
+  "ipaUS": "deɪ",
+  "pos": "n.",
+  "gloss": "一天 · 白天",
+  "skin": {
+    "name": "一天",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "day（古英语 dæg 日）",
+    "origin": "太阳从升到落的一整段",
+    "sense": "画面里圆圈里装着落日"
+  },
+  "scene": {
+    "main": "圆形画面里，落日沉在山谷尽头，天边铺着橙红的光",
+    "sub": "太阳走完的一整段",
+    "template": "day",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "day",
+      "p": "/deɪ/",
+      "m": "一天"
+    },
+    {
+      "pos": "adj.",
+      "w": "daily",
+      "p": "/ˈdeɪli/",
+      "m": "每日的"
+    },
+    {
+      "pos": "n.",
+      "w": "days",
+      "p": "/deɪz/",
+      "m": "日子"
+    },
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "周"
+    },
+    {
+      "pos": "adv.",
+      "w": "today",
+      "p": "/təˈdeɪ/",
+      "m": "今天"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "every day",
+      "meaning": "每天"
+    },
+    {
+      "pattern": "one day",
+      "meaning": "有一天"
+    },
+    {
+      "pattern": "all day",
+      "meaning": "一整天"
+    },
+    {
+      "pattern": "day by day",
+      "meaning": "一天天"
+    },
+    {
+      "pattern": "the other day",
+      "meaning": "前几天"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I read for an hour every {{w}}.",
+      "cn": "我每天读一小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "One {{w}}, she will visit us.",
+      "cn": "有一天她会来看我们。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We walked all {{w}} in the hills.",
+      "cn": "我们在山里走了一整天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} passed quickly.",
+      "cn": "一天很快过去了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "every day 两词",
+      "text": "天天要分开写；everyday 是形容词。",
+      "wrong": "everyday I read",
+      "right": "every day I read"
+    },
+    {
+      "tip": "a day 与 per day",
+      "text": "一天一次用 a day。",
+      "wrong": "in one day per",
+      "right": "once a day"
+    },
+    {
+      "tip": "daily 是形容词",
+      "text": "修饰名词用 daily。",
+      "wrong": "day news",
+      "right": "daily news"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "day",
+        "一天",
+        "every day"
+      ],
+      [
+        "daily",
+        "每日的",
+        "daily news"
+      ],
+      [
+        "date",
+        "日期",
+        "what date"
+      ],
+      [
+        "week",
+        "周",
+        "this week"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ]
+    ],
+    "chant": "一天 day，每日 daily，日期 date，周 week，夜 night。"
+  },
+  "fills": [
+    {
+      "sentence": "I read for an hour every ___.",
+      "answer": "day",
+      "hint": "每天"
+    },
+    {
+      "sentence": "One ___, she will visit us.",
+      "answer": "day",
+      "hint": "有一天"
+    },
+    {
+      "sentence": "We walked all ___ in the hills.",
+      "answer": "day",
+      "hint": "一整天"
+    },
+    {
+      "sentence": "The ___ passed quickly.",
+      "answer": "day",
+      "hint": "一天"
+    },
+    {
+      "sentence": "It rained for three ___s.",
+      "answer": "day",
+      "hint": "天"
+    }
+  ],
+  "review": [
+    "复述圆圈落日的画面",
+    "记 dæg 日",
+    "every day 分开写",
+    "区分 day / daily"
+  ],
+  "writeSample": "I read for an hour every {{w}}."
+}

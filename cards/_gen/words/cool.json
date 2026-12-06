@@ -1,0 +1,204 @@
+{
+  "word": "cool",
+  "ipaUK": "kuːl",
+  "ipaUS": "kuːl",
+  "pos": "adj.",
+  "gloss": "凉爽的 · 酷的",
+  "skin": {
+    "name": "凉爽的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cool（古英语 col 凉）",
+    "origin": "把热气抽走剩下清爽",
+    "sense": "画面里披着毛衣坐窗边"
+  },
+  "scene": {
+    "main": "女人坐在窗边的高背椅上，肩上披着米色毛衣，窗外是蓝海",
+    "sub": "把热气抽走后的清爽",
+    "template": "cool",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "cool",
+      "p": "/kuːl/",
+      "m": "凉爽的"
+    },
+    {
+      "pos": "adj.",
+      "w": "cooler",
+      "p": "/ˈkuːlə/",
+      "m": "更凉的"
+    },
+    {
+      "pos": "v.",
+      "w": "cool",
+      "p": "/kuːl/",
+      "m": "冷却"
+    },
+    {
+      "pos": "adj.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "冷的"
+    },
+    {
+      "pos": "adj.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "暖的"
+    },
+    {
+      "pos": "n.",
+      "w": "coolness",
+      "p": "/ˈkuːlnəs/",
+      "m": "凉爽"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep cool",
+      "meaning": "保持凉爽"
+    },
+    {
+      "pattern": "cool down",
+      "meaning": "降温"
+    },
+    {
+      "pattern": "a cool breeze",
+      "meaning": "凉风"
+    },
+    {
+      "pattern": "cool weather",
+      "meaning": "凉爽天气"
+    },
+    {
+      "pattern": "look cool",
+      "meaning": "看起来很酷"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The evening air is {{w}} and fresh.",
+      "cn": "傍晚的空气凉爽清新。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let the soup {{w}} before you drink it.",
+      "cn": "让汤凉一凉再喝。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is a {{w}} bike you have.",
+      "cn": "你那辆自行车真酷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The room stayed {{w}} all summer.",
+      "cn": "这房间整个夏天都很凉爽。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cool 是凉不是冷",
+      "text": "cold 才是冷。",
+      "wrong": "It is cool in winter.",
+      "right": "It is cold in winter."
+    },
+    {
+      "tip": "cool down 是降温",
+      "text": "不是\"冷静下来\"的字面。",
+      "wrong": "cool off down",
+      "right": "cool down"
+    },
+    {
+      "tip": "cool 也可作动词",
+      "text": "冷却用 cool。",
+      "wrong": "make it cool down cold",
+      "right": "cool it down"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cool",
+        "凉爽的",
+        "a cool breeze"
+      ],
+      [
+        "cold",
+        "冷的",
+        "cold water"
+      ],
+      [
+        "chilly",
+        "微寒的",
+        "a chilly morning"
+      ],
+      [
+        "warm",
+        "暖的",
+        "warm tea"
+      ],
+      [
+        "hot",
+        "热的",
+        "hot soup"
+      ]
+    ],
+    "chant": "凉 cool，冷 cold，微寒 chilly，暖 warm，热 hot。"
+  },
+  "fills": [
+    {
+      "sentence": "The evening air is ___ and fresh.",
+      "answer": "cool",
+      "hint": "凉爽"
+    },
+    {
+      "sentence": "Let the soup ___ before you drink it.",
+      "answer": "cool",
+      "hint": "凉"
+    },
+    {
+      "sentence": "That is a ___ bike you have.",
+      "answer": "cool",
+      "hint": "酷"
+    },
+    {
+      "sentence": "The room stayed ___ all summer.",
+      "answer": "cool",
+      "hint": "凉爽"
+    },
+    {
+      "sentence": "It is ___ under the tree.",
+      "answer": "cool",
+      "hint": "凉爽"
+    }
+  ],
+  "review": [
+    "复述窗边披毛衣的画面",
+    "记 col 凉",
+    "cool 是凉不是冷",
+    "cool down 降温"
+  ],
+  "writeSample": "The evening air is {{w}} and fresh."
+}

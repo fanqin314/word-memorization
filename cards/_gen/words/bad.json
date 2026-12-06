@@ -1,0 +1,204 @@
+{
+  "word": "bad",
+  "ipaUK": "bæd",
+  "ipaUS": "bæd",
+  "pos": "adj.",
+  "gloss": "坏的 · 差的",
+  "skin": {
+    "name": "坏的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bad（古英语 bæddel 劣）",
+    "origin": "东西变了味、坏了",
+    "sense": "画面里凑近锅一闻就皱眉"
+  },
+  "scene": {
+    "main": "厨房里女人俯身凑近锅口闻了闻，立刻皱起眉把脸偏开",
+    "sub": "变了味、不中用了",
+    "template": "bad",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "bad",
+      "p": "/bæd/",
+      "m": "坏的"
+    },
+    {
+      "pos": "adv.",
+      "w": "badly",
+      "p": "/ˈbædli/",
+      "m": "糟糕地"
+    },
+    {
+      "pos": "adj.",
+      "w": "worse",
+      "p": "/wɜːs/",
+      "m": "更坏"
+    },
+    {
+      "pos": "adj.",
+      "w": "worst",
+      "p": "/wɜːst/",
+      "m": "最坏"
+    },
+    {
+      "pos": "adj.",
+      "w": "poor",
+      "p": "/pɔː/",
+      "m": "差的"
+    },
+    {
+      "pos": "n.",
+      "w": "trouble",
+      "p": "/ˈtrʌbl/",
+      "m": "麻烦"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bad news",
+      "meaning": "坏消息"
+    },
+    {
+      "pattern": "a bad habit",
+      "meaning": "坏习惯"
+    },
+    {
+      "pattern": "bad for health",
+      "meaning": "有害健康"
+    },
+    {
+      "pattern": "feel bad",
+      "meaning": "难受"
+    },
+    {
+      "pattern": "go bad",
+      "meaning": "变坏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The milk has gone {{w}}.",
+      "cn": "牛奶已经变坏了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Smoking is {{w}} for your health.",
+      "cn": "吸烟有害健康。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I feel {{w}} about the mistake.",
+      "cn": "我为这个错误感到难受。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} habit to stay up late.",
+      "cn": "熬夜是个坏习惯。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级是 worse",
+      "text": "不是 badder。",
+      "wrong": "badder",
+      "right": "worse"
+    },
+    {
+      "tip": "最高级是 worst",
+      "text": "不是 baddest。",
+      "wrong": "baddest",
+      "right": "worst"
+    },
+    {
+      "tip": "badly 是副词",
+      "text": "修饰动词用 badly。",
+      "wrong": "He sings bad.",
+      "right": "He sings badly."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bad",
+        "坏的",
+        "bad news"
+      ],
+      [
+        "worse",
+        "更坏",
+        "even worse"
+      ],
+      [
+        "worst",
+        "最坏",
+        "the worst day"
+      ],
+      [
+        "poor",
+        "差的",
+        "poor quality"
+      ],
+      [
+        "awful",
+        "糟透的",
+        "an awful smell"
+      ]
+    ],
+    "chant": "坏 bad，更坏 worse，最坏 worst，差 poor，糟 awful。"
+  },
+  "fills": [
+    {
+      "sentence": "The milk has gone ___.",
+      "answer": "bad",
+      "hint": "变坏"
+    },
+    {
+      "sentence": "Smoking is ___ for your health.",
+      "answer": "bad",
+      "hint": "有害"
+    },
+    {
+      "sentence": "I feel ___ about the mistake.",
+      "answer": "bad",
+      "hint": "难受"
+    },
+    {
+      "sentence": "It is a ___ habit to stay up late.",
+      "answer": "bad",
+      "hint": "坏"
+    },
+    {
+      "sentence": "The weather turned ___ in the afternoon.",
+      "answer": "bad",
+      "hint": "变坏"
+    }
+  ],
+  "review": [
+    "复述凑近锅闻了皱眉的画面",
+    "记 bæddel 劣",
+    "比较级 worse 最高级 worst",
+    "区分 bad / badly"
+  ],
+  "writeSample": "The milk has gone {{w}}."
+}

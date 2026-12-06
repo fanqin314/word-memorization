@@ -1,0 +1,204 @@
+{
+  "word": "year",
+  "ipaUK": "jɪə",
+  "ipaUS": "jɪr",
+  "pos": "n.",
+  "gloss": "年 · 年份",
+  "skin": {
+    "name": "年",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "year（古英语 gear 年）",
+    "origin": "一圈四季走完",
+    "sense": "画面里一棵树走过春夏秋冬"
+  },
+  "scene": {
+    "main": "圆形画面里同一棵树走过四种样子：发芽、浓绿、落叶、覆雪",
+    "sub": "一圈四季走完",
+    "template": "year",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "year",
+      "p": "/jɪə/",
+      "m": "年"
+    },
+    {
+      "pos": "adj.",
+      "w": "yearly",
+      "p": "/ˈjɪəli/",
+      "m": "每年的"
+    },
+    {
+      "pos": "adj.",
+      "w": "annual",
+      "p": "/ˈænjuəl/",
+      "m": "年度的"
+    },
+    {
+      "pos": "n.",
+      "w": "month",
+      "p": "/mʌnθ/",
+      "m": "月"
+    },
+    {
+      "pos": "n.",
+      "w": "season",
+      "p": "/ˈsiːzn/",
+      "m": "季节"
+    },
+    {
+      "pos": "n.",
+      "w": "age",
+      "p": "/eɪdʒ/",
+      "m": "年龄"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "last year",
+      "meaning": "去年"
+    },
+    {
+      "pattern": "this year",
+      "meaning": "今年"
+    },
+    {
+      "pattern": "next year",
+      "meaning": "明年"
+    },
+    {
+      "pattern": "all year round",
+      "meaning": "一年到头"
+    },
+    {
+      "pattern": "year after year",
+      "meaning": "年复一年"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We moved here two {{w}}s ago.",
+      "cn": "我们两年前搬到这里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She studies hard all {{w}} round.",
+      "cn": "她一年到头都在努力学习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The tree changes through the {{w}}.",
+      "cn": "这棵树一年中不断变化。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is twenty {{w}}s old.",
+      "cn": "他二十岁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "years old 表年龄",
+      "text": "数字在前。",
+      "wrong": "old twenty years",
+      "right": "twenty years old"
+    },
+    {
+      "tip": "last year 不加 the",
+      "text": "时间短语不加冠词。",
+      "wrong": "the last year I went",
+      "right": "last year I went"
+    },
+    {
+      "tip": "yearly 是形容词",
+      "text": "每年的用 yearly 或 annual。",
+      "wrong": "a year meeting",
+      "right": "an annual meeting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "year",
+        "年",
+        "this year"
+      ],
+      [
+        "yearly",
+        "每年的",
+        "a yearly plan"
+      ],
+      [
+        "annual",
+        "年度的",
+        "an annual report"
+      ],
+      [
+        "month",
+        "月",
+        "next month"
+      ],
+      [
+        "season",
+        "季节",
+        "four seasons"
+      ]
+    ],
+    "chant": "年 year，每年 yearly，年度 annual，月 month。"
+  },
+  "fills": [
+    {
+      "sentence": "We moved here two ___s ago.",
+      "answer": "year",
+      "hint": "年"
+    },
+    {
+      "sentence": "She studies hard all ___ round.",
+      "answer": "year",
+      "hint": "年"
+    },
+    {
+      "sentence": "The tree changes through the ___.",
+      "answer": "year",
+      "hint": "年"
+    },
+    {
+      "sentence": "He is twenty ___s old.",
+      "answer": "year",
+      "hint": "岁"
+    },
+    {
+      "sentence": "It has rained a lot this ___.",
+      "answer": "year",
+      "hint": "年"
+    }
+  ],
+  "review": [
+    "复述一树四季的画面",
+    "记 gear 年",
+    "years old 表年龄",
+    "last year 不加 the"
+  ],
+  "writeSample": "We moved here two {{w}}s ago."
+}

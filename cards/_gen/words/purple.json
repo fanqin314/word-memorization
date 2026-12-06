@@ -1,0 +1,204 @@
+{
+  "word": "purple",
+  "ipaUK": "ˈpɜːpl",
+  "ipaUS": "ˈpɜːrpl",
+  "pos": "adj.",
+  "gloss": "紫色的 · 紫",
+  "skin": {
+    "name": "紫色的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "purpure（拉丁\"紫红\"）",
+    "origin": "红到发暗沉下来",
+    "sense": "画面里一条紫毯搭在椅背上"
+  },
+  "scene": {
+    "main": "一条深紫毯子搭在木椅背上，旁边白瓷瓶里插着紫色的花",
+    "sub": "红到发暗沉下来",
+    "template": "purple",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "purple",
+      "p": "/ˈpɜːpl/",
+      "m": "紫色的"
+    },
+    {
+      "pos": "n.",
+      "w": "purple",
+      "p": "/ˈpɜːpl/",
+      "m": "紫色"
+    },
+    {
+      "pos": "adj.",
+      "w": "violet",
+      "p": "/ˈvaɪələt/",
+      "m": "紫罗兰色"
+    },
+    {
+      "pos": "adj.",
+      "w": "pink",
+      "p": "/pɪŋk/",
+      "m": "粉红"
+    },
+    {
+      "pos": "adj.",
+      "w": "blue",
+      "p": "/bluː/",
+      "m": "蓝色"
+    },
+    {
+      "pos": "n.",
+      "w": "colour",
+      "p": "/ˈkʌlə/",
+      "m": "颜色"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "deep purple",
+      "meaning": "深紫"
+    },
+    {
+      "pattern": "purple flower",
+      "meaning": "紫花"
+    },
+    {
+      "pattern": "purple rain",
+      "meaning": "紫雨"
+    },
+    {
+      "pattern": "a purple sky",
+      "meaning": "紫色天空"
+    },
+    {
+      "pattern": "turn purple",
+      "meaning": "变成紫色"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She likes {{w}} and blue.",
+      "cn": "她喜欢紫色和蓝色。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} flowers smell sweet.",
+      "cn": "紫色的花很香。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The sky looked {{w}} at dusk.",
+      "cn": "黄昏时天空发紫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore a {{w}} sweater in winter.",
+      "cn": "冬天他穿了件紫毛衣。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "purple 与 violet 有别",
+      "text": "violet 偏紫罗兰色。",
+      "wrong": "a violet purple",
+      "right": "violet"
+    },
+    {
+      "tip": "purple 也可指\"辞藻华丽\"",
+      "text": "比喻用法。",
+      "wrong": "purple writing style",
+      "right": "purple prose"
+    },
+    {
+      "tip": "拼写有 r 和 p",
+      "text": "pur-ple。",
+      "wrong": "pruple",
+      "right": "purple"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "purple",
+        "紫",
+        "a purple flower"
+      ],
+      [
+        "violet",
+        "紫罗兰",
+        "violet light"
+      ],
+      [
+        "lilac",
+        "淡紫",
+        "a lilac dress"
+      ],
+      [
+        "magenta",
+        "洋红",
+        "magenta ink"
+      ],
+      [
+        "pink",
+        "粉",
+        "pink ribbon"
+      ]
+    ],
+    "chant": "紫 purple，紫罗兰 violet，淡紫 lilac，洋红 magenta。"
+  },
+  "fills": [
+    {
+      "sentence": "She likes ___ and blue.",
+      "answer": "purple",
+      "hint": "紫色"
+    },
+    {
+      "sentence": "The ___ flowers smell sweet.",
+      "answer": "purple",
+      "hint": "紫色"
+    },
+    {
+      "sentence": "The sky looked ___ at dusk.",
+      "answer": "purple",
+      "hint": "紫"
+    },
+    {
+      "sentence": "He wore a ___ sweater in winter.",
+      "answer": "purple",
+      "hint": "紫"
+    },
+    {
+      "sentence": "The ribbon is deep ___.",
+      "answer": "purple",
+      "hint": "紫色"
+    }
+  ],
+  "review": [
+    "复述紫毯搭椅背的画面",
+    "记 purpure 紫红",
+    "与 violet 有别",
+    "拼写 pur-ple"
+  ],
+  "writeSample": "She likes {{w}} and blue."
+}

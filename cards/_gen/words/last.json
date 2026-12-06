@@ -1,0 +1,204 @@
+{
+  "word": "last",
+  "ipaUK": "lɑːst",
+  "ipaUS": "læst",
+  "pos": "adj.",
+  "gloss": "最后的 · 上一个 · 持续",
+  "skin": {
+    "name": "最后的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "last（古英语 latost 最迟）",
+    "origin": "排在最后剩下的那个",
+    "sense": "画面里货架上只剩一个"
+  },
+  "scene": {
+    "main": "超市货架前女人伸手取出最边上那最后一个面包，其他位置都空了",
+    "sub": "最后剩下的那个",
+    "template": "last",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "last",
+      "p": "/lɑːst/",
+      "m": "最后的"
+    },
+    {
+      "pos": "adv.",
+      "w": "last",
+      "p": "/lɑːst/",
+      "m": "最后"
+    },
+    {
+      "pos": "v.",
+      "w": "last",
+      "p": "/lɑːst/",
+      "m": "持续"
+    },
+    {
+      "pos": "adj.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "最终的"
+    },
+    {
+      "pos": "adj.",
+      "w": "first",
+      "p": "/fɜːst/",
+      "m": "第一个"
+    },
+    {
+      "pos": "adv.",
+      "w": "lastly",
+      "p": "/ˈlɑːstli/",
+      "m": "最后"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at last",
+      "meaning": "终于"
+    },
+    {
+      "pattern": "last week",
+      "meaning": "上周"
+    },
+    {
+      "pattern": "last for",
+      "meaning": "持续"
+    },
+    {
+      "pattern": "the last one",
+      "meaning": "最后一个"
+    },
+    {
+      "pattern": "last but not least",
+      "meaning": "最后但同样重要"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is the {{w}} piece of bread.",
+      "cn": "这是最后一块面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I saw her {{w}} week.",
+      "cn": "我上周见过她。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The meeting {{w}}ed two hours.",
+      "cn": "会议持续了两个小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "At {{w}} the rain stopped.",
+      "cn": "雨终于停了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "last 作动词表\"持续\"",
+      "text": "不是\"最后\"。",
+      "wrong": "The film last two hours",
+      "right": "The film lasts two hours."
+    },
+    {
+      "tip": "last week 不加 the",
+      "text": "时间短语不加冠词。",
+      "wrong": "the last week I went",
+      "right": "last week I went"
+    },
+    {
+      "tip": "last 与 latest 不同",
+      "text": "latest 是最新。",
+      "wrong": "the last news",
+      "right": "the latest news"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "last",
+        "最后的",
+        "the last one"
+      ],
+      [
+        "final",
+        "最终的",
+        "the final result"
+      ],
+      [
+        "latest",
+        "最新的",
+        "the latest news"
+      ],
+      [
+        "recent",
+        "最近的",
+        "recent years"
+      ],
+      [
+        "last",
+        "持续",
+        "last two hours"
+      ]
+    ],
+    "chant": "最后 last，最终 final，最新 latest，最近 recent。"
+  },
+  "fills": [
+    {
+      "sentence": "This is the ___ piece of bread.",
+      "answer": "last",
+      "hint": "最后"
+    },
+    {
+      "sentence": "I saw her ___ week.",
+      "answer": "last",
+      "hint": "上"
+    },
+    {
+      "sentence": "The meeting ___ed two hours.",
+      "answer": "last",
+      "hint": "持续(过去式)"
+    },
+    {
+      "sentence": "At ___ the rain stopped.",
+      "answer": "last",
+      "hint": "终于"
+    },
+    {
+      "sentence": "She was the ___ to leave.",
+      "answer": "last",
+      "hint": "最后"
+    }
+  ],
+  "review": [
+    "复述拿最后一个面包的画面",
+    "记 latost 最迟",
+    "last 可作动词\"持续\"",
+    "last week 不加 the"
+  ],
+  "writeSample": "This is the {{w}} piece of bread."
+}

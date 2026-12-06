@@ -1,0 +1,204 @@
+{
+  "word": "live",
+  "ipaUK": "lɪv",
+  "ipaUS": "lɪv",
+  "pos": "v.",
+  "gloss": "居住 · 生活",
+  "skin": {
+    "name": "居住",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "live（古英语 libban 活）",
+    "origin": "还在喘气、还在过日子",
+    "sense": "画面里一家人各自窝在起居室"
+  },
+  "scene": {
+    "main": "起居室里有人瘫在沙发上看书，孩子趴在地毯上玩，狗绕在旁边",
+    "sub": "还在过日子",
+    "template": "live",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "live",
+      "p": "/lɪv/",
+      "m": "居住"
+    },
+    {
+      "pos": "adj.",
+      "w": "live",
+      "p": "/laɪv/",
+      "m": "现场的"
+    },
+    {
+      "pos": "n.",
+      "w": "life",
+      "p": "/laɪf/",
+      "m": "生活"
+    },
+    {
+      "pos": "n.",
+      "w": "living",
+      "p": "/ˈlɪvɪŋ/",
+      "m": "生计"
+    },
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    },
+    {
+      "pos": "n.",
+      "w": "liver",
+      "p": "/ˈlɪvə/",
+      "m": "居住者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "live in",
+      "meaning": "住在"
+    },
+    {
+      "pattern": "live with",
+      "meaning": "与…同住"
+    },
+    {
+      "pattern": "live on",
+      "meaning": "靠…生活"
+    },
+    {
+      "pattern": "live a happy life",
+      "meaning": "过幸福生活"
+    },
+    {
+      "pattern": "live broadcast",
+      "meaning": "现场直播"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} in a small flat.",
+      "cn": "他们住在一套小公寓里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s on a small salary.",
+      "cn": "她靠微薄薪水生活。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The match is {{w}} on TV tonight.",
+      "cn": "比赛今晚电视直播。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} a quiet life here.",
+      "cn": "我们在这里过着安静的生活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "live 与 alive 不同",
+      "text": "alive 多作表语\"活着的\"。",
+      "wrong": "He is live.",
+      "right": "He is alive."
+    },
+    {
+      "tip": "live 形容词读 /laɪv/",
+      "text": "现场的要变音。",
+      "wrong": "a /lɪv/ concert",
+      "right": "a /laɪv/ concert"
+    },
+    {
+      "tip": "住某地用 live in",
+      "text": "城市前用 in。",
+      "wrong": "live at Beijing",
+      "right": "live in Beijing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "live",
+        "居住",
+        "live in a city"
+      ],
+      [
+        "stay",
+        "暂住",
+        "stay for a week"
+      ],
+      [
+        "reside",
+        "居住",
+        "reside abroad"
+      ],
+      [
+        "exist",
+        "存在",
+        "exist in nature"
+      ],
+      [
+        "survive",
+        "存活",
+        "survive the winter"
+      ]
+    ],
+    "chant": "居住 live，暂住 stay，居住 reside，存活 survive。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ in a small flat.",
+      "answer": "live",
+      "hint": "住"
+    },
+    {
+      "sentence": "She ___s on a small salary.",
+      "answer": "live",
+      "hint": "生活"
+    },
+    {
+      "sentence": "The match is ___ on TV tonight.",
+      "answer": "live",
+      "hint": "现场"
+    },
+    {
+      "sentence": "We ___ a quiet life here.",
+      "answer": "live",
+      "hint": "过"
+    },
+    {
+      "sentence": "He ___s near the park.",
+      "answer": "live",
+      "hint": "住"
+    }
+  ],
+  "review": [
+    "复述起居室各忙各的画面",
+    "记 libban 活",
+    "现场直播读 /laɪv/",
+    "live in 接城市"
+  ],
+  "writeSample": "They {{w}} in a small flat."
+}

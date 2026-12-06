@@ -1,0 +1,204 @@
+{
+  "word": "choose",
+  "ipaUK": "tʃuːz",
+  "ipaUS": "tʃuːz",
+  "pos": "v.",
+  "gloss": "选择 · 挑选",
+  "skin": {
+    "name": "选择",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "choose（古英语 ceosan 选）",
+    "origin": "在一堆里挑出想要的",
+    "sense": "画面里手指悬在水果上方"
+  },
+  "scene": {
+    "main": "水果摊前女人弯腰，指尖在几筐水果上方来回移动，最后落定",
+    "sub": "在一堆里挑一个",
+    "template": "choose",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "choose",
+      "p": "/tʃuːz/",
+      "m": "选择"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择"
+    },
+    {
+      "pos": "v.",
+      "w": "chose",
+      "p": "/tʃəʊz/",
+      "m": "选择(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "chosen",
+      "p": "/ˈtʃəʊzn/",
+      "m": "选择(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "selection",
+      "p": "/sɪˈlekʃn/",
+      "m": "挑选"
+    },
+    {
+      "pos": "adj.",
+      "w": "selective",
+      "p": "/sɪˈlektɪv/",
+      "m": "有选择的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "choose between",
+      "meaning": "在…之间选"
+    },
+    {
+      "pattern": "choose to do",
+      "meaning": "决定做"
+    },
+    {
+      "pattern": "make a choice",
+      "meaning": "做选择"
+    },
+    {
+      "pattern": "first choice",
+      "meaning": "首选"
+    },
+    {
+      "pattern": "no choice",
+      "meaning": "别无选择"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You can {{w}} any fruit you like.",
+      "cn": "你可以挑任何喜欢的水果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}} to study at night.",
+      "cn": "她选择在晚上学习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There are many choices in the shop.",
+      "cn": "店里有很多选择。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} the red one at last.",
+      "cn": "他最后选了红色的那个。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 chose",
+      "text": "不是 choosed。",
+      "wrong": "choosed",
+      "right": "chose"
+    },
+    {
+      "tip": "名词是 choice",
+      "text": "选择名词用 choice。",
+      "wrong": "make a choose",
+      "right": "make a choice"
+    },
+    {
+      "tip": "choose 不与 from 连用",
+      "text": "直接接宾语。",
+      "wrong": "choose from two apples",
+      "right": "choose one of two apples"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "choose",
+        "选择",
+        "choose a fruit"
+      ],
+      [
+        "select",
+        "挑选",
+        "select the best"
+      ],
+      [
+        "pick",
+        "挑选",
+        "pick a colour"
+      ],
+      [
+        "decide",
+        "决定",
+        "decide to go"
+      ],
+      [
+        "prefer",
+        "更喜欢",
+        "prefer tea"
+      ]
+    ],
+    "chant": "选择 choose，挑选 select，挑出 pick，决定 decide，偏爱 prefer。"
+  },
+  "fills": [
+    {
+      "sentence": "You can ___ any fruit you like.",
+      "answer": "choose",
+      "hint": "挑"
+    },
+    {
+      "sentence": "She ___ to study at night.",
+      "answer": "chose",
+      "hint": "选择(过去式)"
+    },
+    {
+      "sentence": "There are many choices in the shop.",
+      "answer": "choice",
+      "hint": "选择(名词)"
+    },
+    {
+      "sentence": "He ___ the red one at last.",
+      "answer": "chose",
+      "hint": "选择(过去式)"
+    },
+    {
+      "sentence": "It is hard to ___ between them.",
+      "answer": "choose",
+      "hint": "选择"
+    }
+  ],
+  "review": [
+    "复述水果摊前挑选的画面",
+    "记 ceosan 选",
+    "过去式 chose 名词 choice",
+    "区分 choose / select"
+  ],
+  "writeSample": "You can {{w}} any fruit you like."
+}

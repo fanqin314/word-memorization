@@ -1,0 +1,204 @@
+{
+  "word": "hear",
+  "ipaUK": "hɪə",
+  "ipaUS": "hɪr",
+  "pos": "v.",
+  "gloss": "听见 · 听说",
+  "skin": {
+    "name": "听见",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hear（古英语 heran 听）",
+    "origin": "声音钻进耳朵",
+    "sense": "画面里侧过头去听窗外"
+  },
+  "scene": {
+    "main": "女人坐在床边，头微微偏向窗户，窗外一只鸟正落在枝上叫",
+    "sub": "声音钻进耳朵",
+    "template": "hear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hear",
+      "p": "/hɪə/",
+      "m": "听见"
+    },
+    {
+      "pos": "v.",
+      "w": "heard",
+      "p": "/hɜːd/",
+      "m": "听见(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "hearing",
+      "p": "/ˈhɪərɪŋ/",
+      "m": "听力"
+    },
+    {
+      "pos": "v.",
+      "w": "listen",
+      "p": "/ˈlɪsn/",
+      "m": "听"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    },
+    {
+      "pos": "n.",
+      "w": "ear",
+      "p": "/ɪə/",
+      "m": "耳朵"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hear from sb",
+      "meaning": "收到某人消息"
+    },
+    {
+      "pattern": "hear about",
+      "meaning": "听说"
+    },
+    {
+      "pattern": "hear of",
+      "meaning": "听说过"
+    },
+    {
+      "pattern": "hear clearly",
+      "meaning": "听得清"
+    },
+    {
+      "pattern": "hard of hearing",
+      "meaning": "听力不好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I can {{w}} a bird singing outside.",
+      "cn": "我能听见外面有鸟在叫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I hope to {{w}} from you soon.",
+      "cn": "希望早日收到你的消息。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Did you {{w}} about the accident?",
+      "cn": "你听说那起事故了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d footsteps behind her.",
+      "cn": "她听见身后有脚步声。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hear 是听见 listen 是去听",
+      "text": "listen 后要加 to。",
+      "wrong": "listen music",
+      "right": "listen to music"
+    },
+    {
+      "tip": "过去式是 heard",
+      "text": "不是 heared。",
+      "wrong": "heared",
+      "right": "heard"
+    },
+    {
+      "tip": "hear from 是收到消息",
+      "text": "不是\"从…听见\"。",
+      "wrong": "hear from the radio",
+      "right": "hear it on the radio"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hear",
+        "听见",
+        "hear a sound"
+      ],
+      [
+        "listen",
+        "听",
+        "listen to music"
+      ],
+      [
+        "sound",
+        "听起来",
+        "sound nice"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice a noise"
+      ],
+      [
+        "catch",
+        "听清",
+        "catch the words"
+      ]
+    ],
+    "chant": "听见 hear，去听 listen，听起来 sound，注意到 notice。"
+  },
+  "fills": [
+    {
+      "sentence": "I can ___ a bird singing outside.",
+      "answer": "hear",
+      "hint": "听见"
+    },
+    {
+      "sentence": "I hope to ___ from you soon.",
+      "answer": "hear",
+      "hint": "收到消息"
+    },
+    {
+      "sentence": "Did you ___ about the accident?",
+      "answer": "hear",
+      "hint": "听说"
+    },
+    {
+      "sentence": "She ___d footsteps behind her.",
+      "answer": "hear",
+      "hint": "听见(过去式)"
+    },
+    {
+      "sentence": "Speak up, I cannot ___ you.",
+      "answer": "hear",
+      "hint": "听见"
+    }
+  ],
+  "review": [
+    "复述侧头听鸟叫的画面",
+    "记 heran 听",
+    "过去式 heard",
+    "hear 与 listen to 不同"
+  ],
+  "writeSample": "I can {{w}} a bird singing outside."
+}

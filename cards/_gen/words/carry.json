@@ -1,0 +1,204 @@
+{
+  "word": "carry",
+  "ipaUK": "ˈkæri",
+  "ipaUS": "ˈkæri",
+  "pos": "v.",
+  "gloss": "搬运 · 携带",
+  "skin": {
+    "name": "搬运",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "car（车）+ -ry（运）",
+    "origin": "用车把东西挪过去",
+    "sense": "画面里提着一袋菜上台阶"
+  },
+  "scene": {
+    "main": "女人一手提着装满蔬菜的布袋，沿着石阶往上走",
+    "sub": "把东西挪过去",
+    "template": "carry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "carry",
+      "p": "/ˈkæri/",
+      "m": "搬运"
+    },
+    {
+      "pos": "n.",
+      "w": "carrier",
+      "p": "/ˈkæriə/",
+      "m": "搬运工"
+    },
+    {
+      "pos": "v.",
+      "w": "carried",
+      "p": "/ˈkærid/",
+      "m": "搬运(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "bring",
+      "p": "/brɪŋ/",
+      "m": "带来"
+    },
+    {
+      "pos": "v.",
+      "w": "take",
+      "p": "/teɪk/",
+      "m": "拿走"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "袋子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "carry on",
+      "meaning": "继续"
+    },
+    {
+      "pattern": "carry out",
+      "meaning": "执行"
+    },
+    {
+      "pattern": "carry a bag",
+      "meaning": "提包"
+    },
+    {
+      "pattern": "carry away",
+      "meaning": "带走"
+    },
+    {
+      "pattern": "carry weight",
+      "meaning": "有分量"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ies a heavy bag to work.",
+      "cn": "她提着沉重的包去上班。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us {{w}} on with the plan.",
+      "cn": "让我们继续这个计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The students {{w}}ied the boxes upstairs.",
+      "cn": "学生们把箱子搬上楼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} out an experiment.",
+      "cn": "他们做了一个实验。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "去 y 加 ied",
+      "text": "carry → carried。",
+      "wrong": "carryed",
+      "right": "carried"
+    },
+    {
+      "tip": "carry out 是执行",
+      "text": "不是\"搬出去\"。",
+      "wrong": "carry the plan out of the door",
+      "right": "carry out the plan"
+    },
+    {
+      "tip": "bring 是带来",
+      "text": "carry 只强调负重。",
+      "wrong": "carry it here",
+      "right": "bring it here"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "carry",
+        "搬运",
+        "carry a bag"
+      ],
+      [
+        "bring",
+        "带来",
+        "bring a gift"
+      ],
+      [
+        "take",
+        "拿走",
+        "take it away"
+      ],
+      [
+        "hold",
+        "握住",
+        "hold the rope"
+      ],
+      [
+        "lift",
+        "抬起",
+        "lift the box"
+      ]
+    ],
+    "chant": "搬运 carry，带来 bring，拿走 take，握住 hold，抬起 lift。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ies a heavy bag to work.",
+      "answer": "carry",
+      "hint": "提"
+    },
+    {
+      "sentence": "Let us ___ on with the plan.",
+      "answer": "carry",
+      "hint": "继续"
+    },
+    {
+      "sentence": "The students ___ied the boxes upstairs.",
+      "answer": "carry",
+      "hint": "搬(过去式)"
+    },
+    {
+      "sentence": "They ___ out an experiment.",
+      "answer": "carry",
+      "hint": "执行"
+    },
+    {
+      "sentence": "He ___ied the child on his back.",
+      "answer": "carry",
+      "hint": "背(过去式)"
+    }
+  ],
+  "review": [
+    "复述提菜上台阶的画面",
+    "记 car 车 + -ry 运",
+    "carry out 是执行",
+    "去 y 变 ied"
+  ],
+  "writeSample": "She {{w}}ies a heavy bag to work."
+}

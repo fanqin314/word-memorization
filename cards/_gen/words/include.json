@@ -1,0 +1,204 @@
+{
+  "word": "include",
+  "ipaUK": "ɪnˈkluːd",
+  "ipaUS": "ɪnˈkluːd",
+  "pos": "v.",
+  "gloss": "包括 · 包含",
+  "skin": {
+    "name": "包括",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "in-（在内）+ clud（关）+ -e",
+    "origin": "把东西关进同一个范围里",
+    "sense": "画面里篮子装了满满一篮"
+  },
+  "scene": {
+    "main": "草地上铺着的野餐篮开着盖，里面装着毯子、水果、面包等一大堆东西",
+    "sub": "把东西关进同一个范围",
+    "template": "include",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "include",
+      "p": "/ɪnˈkluːd/",
+      "m": "包括"
+    },
+    {
+      "pos": "prep.",
+      "w": "including",
+      "p": "/ɪnˈkluːdɪŋ/",
+      "m": "包括"
+    },
+    {
+      "pos": "adj.",
+      "w": "inclusive",
+      "p": "/ɪnˈkluːsɪv/",
+      "m": "包含的"
+    },
+    {
+      "pos": "n.",
+      "w": "inclusion",
+      "p": "/ɪnˈkluːʒn/",
+      "m": "包含"
+    },
+    {
+      "pos": "v.",
+      "w": "exclude",
+      "p": "/ɪkˈskluːd/",
+      "m": "排除"
+    },
+    {
+      "pos": "v.",
+      "w": "contain",
+      "p": "/kənˈteɪn/",
+      "m": "容纳"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "include sb in",
+      "meaning": "把某人纳入"
+    },
+    {
+      "pattern": "including tax",
+      "meaning": "含税"
+    },
+    {
+      "pattern": "not included",
+      "meaning": "不包含"
+    },
+    {
+      "pattern": "include details",
+      "meaning": "包含细节"
+    },
+    {
+      "pattern": "all included",
+      "meaning": "全都包含"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The price {{w}}s breakfast.",
+      "cn": "价格包含早餐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Ten students, {{w}}ing two girls, joined.",
+      "cn": "十名学生参加，包括两名女生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The basket {{w}}s bread and fruit.",
+      "cn": "篮子里有面包和水果。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} your phone number here.",
+      "cn": "请在此填写电话号码。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "include 不用进行时",
+      "text": "状态动词一般不用 -ing 主动形式。",
+      "wrong": "The list is including ten names",
+      "right": "The list includes ten names"
+    },
+    {
+      "tip": "including 是介词",
+      "text": "后面直接接名词。",
+      "wrong": "including of two girls",
+      "right": "including two girls"
+    },
+    {
+      "tip": "include 与 contain 有别",
+      "text": "contain 侧重容纳，include 侧重列举。",
+      "wrong": "The box includes water",
+      "right": "The box contains water"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "include",
+        "包括",
+        "include tax"
+      ],
+      [
+        "contain",
+        "容纳",
+        "contain sugar"
+      ],
+      [
+        "involve",
+        "涉及",
+        "involve risk"
+      ],
+      [
+        "cover",
+        "涵盖",
+        "cover the cost"
+      ],
+      [
+        "exclude",
+        "排除",
+        "exclude him"
+      ]
+    ],
+    "chant": "包括 include，容纳 contain，涉及 involve，排除 exclude。"
+  },
+  "fills": [
+    {
+      "sentence": "The price ___s breakfast.",
+      "answer": "include",
+      "hint": "包含"
+    },
+    {
+      "sentence": "Ten students, ___ing two girls, joined.",
+      "answer": "include",
+      "hint": "包括"
+    },
+    {
+      "sentence": "The basket ___s bread and fruit.",
+      "answer": "include",
+      "hint": "包含"
+    },
+    {
+      "sentence": "Please ___ your phone number here.",
+      "answer": "include",
+      "hint": "填写"
+    },
+    {
+      "sentence": "The fee ___s all materials.",
+      "answer": "include",
+      "hint": "包含"
+    }
+  ],
+  "review": [
+    "复述野餐篮装满的画面",
+    "记 in- 内 + clud 关",
+    "including 是介词",
+    "区分 include / contain"
+  ],
+  "writeSample": "The price {{w}}s breakfast."
+}

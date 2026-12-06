@@ -1,0 +1,204 @@
+{
+  "word": "single",
+  "ipaUK": "ˈsɪŋɡl",
+  "ipaUS": "ˈsɪŋɡl",
+  "pos": "adj.",
+  "gloss": "单个的 · 单身的",
+  "skin": {
+    "name": "单个的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "single（拉丁 singulus 单个）",
+    "origin": "只有一份，不成对",
+    "sense": "画面里一桌只摆一把椅子"
+  },
+  "scene": {
+    "main": "一张圆木桌摆在房间里，桌上点着一支蜡烛，却只放了一把椅子",
+    "sub": "只有一份",
+    "template": "single",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "single",
+      "p": "/ˈsɪŋɡl/",
+      "m": "单个的"
+    },
+    {
+      "pos": "n.",
+      "w": "single",
+      "p": "/ˈsɪŋɡl/",
+      "m": "单曲"
+    },
+    {
+      "pos": "adj.",
+      "w": "double",
+      "p": "/ˈdʌbl/",
+      "m": "双的"
+    },
+    {
+      "pos": "adj.",
+      "w": "only",
+      "p": "/ˈəʊnli/",
+      "m": "唯一的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sole",
+      "p": "/səʊl/",
+      "m": "唯一的"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一对"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "single room",
+      "meaning": "单人间"
+    },
+    {
+      "pattern": "single parent",
+      "meaning": "单亲家长"
+    },
+    {
+      "pattern": "not a single",
+      "meaning": "一个也没有"
+    },
+    {
+      "pattern": "single out",
+      "meaning": "挑出"
+    },
+    {
+      "pattern": "every single day",
+      "meaning": "每一天"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lives in a {{w}} room.",
+      "cn": "他住单人间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Not a {{w}} word was said.",
+      "cn": "一句话也没说。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is still {{w}} at forty.",
+      "cn": "她四十岁仍单身。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He comes here every {{w}} day.",
+      "cn": "他每一天都来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "single 是\"单个\"不是\"简单\"",
+      "text": "简单用 simple。",
+      "wrong": "a single rule",
+      "right": "a simple rule"
+    },
+    {
+      "tip": "not a single 强化否定",
+      "text": "后接单数名词。",
+      "wrong": "not a single words",
+      "right": "not a single word"
+    },
+    {
+      "tip": "single out 是\"挑出\"",
+      "text": "不是\"单个出来\"。",
+      "wrong": "single out him for praise",
+      "right": "single him out for praise"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "single",
+        "单个的",
+        "a single room"
+      ],
+      [
+        "double",
+        "双的",
+        "a double bed"
+      ],
+      [
+        "sole",
+        "唯一的",
+        "the sole reason"
+      ],
+      [
+        "only",
+        "只有",
+        "the only one"
+      ],
+      [
+        "alone",
+        "独自",
+        "live alone"
+      ]
+    ],
+    "chant": "单个 single，双的 double，唯一 sole，独自 alone。"
+  },
+  "fills": [
+    {
+      "sentence": "He lives in a ___ room.",
+      "answer": "single",
+      "hint": "单"
+    },
+    {
+      "sentence": "Not a ___ word was said.",
+      "answer": "single",
+      "hint": "一个"
+    },
+    {
+      "sentence": "She is still ___ at forty.",
+      "answer": "single",
+      "hint": "单身"
+    },
+    {
+      "sentence": "He comes here every ___ day.",
+      "answer": "single",
+      "hint": "每一"
+    },
+    {
+      "sentence": "There is a ___ bed in the room.",
+      "answer": "single",
+      "hint": "单人"
+    }
+  ],
+  "review": [
+    "复述一桌一把椅子的画面",
+    "记 singulus 单个",
+    "single 与 simple 不同",
+    "not a single 强化否定"
+  ],
+  "writeSample": "He lives in a {{w}} room."
+}

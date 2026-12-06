@@ -1,0 +1,204 @@
+{
+  "word": "real",
+  "ipaUK": "rɪəl",
+  "ipaUS": "ˈriːəl",
+  "pos": "adj.",
+  "gloss": "真实的 · 真正的",
+  "skin": {
+    "name": "真实的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "real（拉丁 res 事物）",
+    "origin": "真有其物，不是想出来的",
+    "sense": "画面里草上真有一只兔子在跑"
+  },
+  "scene": {
+    "main": "小女孩蹲在草地上伸手，一只真的兔子正从她面前跑过去",
+    "sub": "真有其物",
+    "template": "real",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "real",
+      "p": "/rɪəl/",
+      "m": "真实的"
+    },
+    {
+      "pos": "adv.",
+      "w": "really",
+      "p": "/ˈrɪəli/",
+      "m": "真正地"
+    },
+    {
+      "pos": "n.",
+      "w": "reality",
+      "p": "/riˈæləti/",
+      "m": "现实"
+    },
+    {
+      "pos": "v.",
+      "w": "realize",
+      "p": "/ˈriːəlaɪz/",
+      "m": "意识到"
+    },
+    {
+      "pos": "adj.",
+      "w": "unreal",
+      "p": "/ˌʌnˈrɪəl/",
+      "m": "不真实的"
+    },
+    {
+      "pos": "adj.",
+      "w": "true",
+      "p": "/truː/",
+      "m": "真的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "real life",
+      "meaning": "现实生活"
+    },
+    {
+      "pattern": "the real reason",
+      "meaning": "真正原因"
+    },
+    {
+      "pattern": "real estate",
+      "meaning": "房地产"
+    },
+    {
+      "pattern": "for real",
+      "meaning": "真的"
+    },
+    {
+      "pattern": "real world",
+      "meaning": "现实世界"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} story from my town.",
+      "cn": "这是我镇上的一个真实故事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}} life, things are harder.",
+      "cn": "在现实生活中事情更难。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is that rabbit {{w}} or a toy?",
+      "cn": "那只兔子是真的还是玩具？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He finally {{w}}ized his mistake.",
+      "cn": "他终于意识到自己的错误。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "real 是真实，true 是正确",
+      "text": "事实真用 true。",
+      "wrong": "a true story 也对",
+      "right": "true 强调正确"
+    },
+    {
+      "tip": "really 是副词",
+      "text": "修饰形容词用 really。",
+      "wrong": "It is real cold.",
+      "right": "It is really cold."
+    },
+    {
+      "tip": "realize 是意识到",
+      "text": "不是\"实现\"，实现用 achieve。",
+      "wrong": "realize a dream 也可",
+      "right": "achieve a goal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "real",
+        "真实的",
+        "real life"
+      ],
+      [
+        "true",
+        "正确的",
+        "a true story"
+      ],
+      [
+        "actual",
+        "实际的",
+        "the actual cost"
+      ],
+      [
+        "genuine",
+        "真正的",
+        "genuine leather"
+      ],
+      [
+        "false",
+        "假的",
+        "a false name"
+      ]
+    ],
+    "chant": "真实 real，正确 true，实际 actual，真正 genuine。"
+  },
+  "fills": [
+    {
+      "sentence": "This is a ___ story from my town.",
+      "answer": "real",
+      "hint": "真实"
+    },
+    {
+      "sentence": "In ___ life, things are harder.",
+      "answer": "real",
+      "hint": "现实"
+    },
+    {
+      "sentence": "Is that rabbit ___ or a toy?",
+      "answer": "real",
+      "hint": "真"
+    },
+    {
+      "sentence": "He finally ___ized his mistake.",
+      "answer": "real",
+      "hint": "意识(过去式)"
+    },
+    {
+      "sentence": "That is the ___ reason he left.",
+      "answer": "real",
+      "hint": "真正"
+    }
+  ],
+  "review": [
+    "复述草地追兔的画面",
+    "记 res 事物",
+    "real 与 true 不同",
+    "really 是副词"
+  ],
+  "writeSample": "This is a {{w}} story from my town."
+}

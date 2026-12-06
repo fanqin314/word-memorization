@@ -1,0 +1,204 @@
+{
+  "word": "long",
+  "ipaUK": "lɒŋ",
+  "ipaUS": "lɔːŋ",
+  "pos": "adj.",
+  "gloss": "长的 · 长久的",
+  "skin": {
+    "name": "长的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "long（古英语 lang 长）",
+    "origin": "从一头拉到另一头",
+    "sense": "画面里挂起一整幅长帘"
+  },
+  "scene": {
+    "main": "女人站在窗边，踮脚把一整幅很长的布帘往上挂，布垂到地上",
+    "sub": "从一头拉到另一头",
+    "template": "long",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "long",
+      "p": "/lɒŋ/",
+      "m": "长的"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "adv.",
+      "w": "long",
+      "p": "/lɒŋ/",
+      "m": "长久地"
+    },
+    {
+      "pos": "adj.",
+      "w": "short",
+      "p": "/ʃɔːt/",
+      "m": "短的"
+    },
+    {
+      "pos": "adj.",
+      "w": "lengthy",
+      "p": "/ˈleŋθi/",
+      "m": "冗长的"
+    },
+    {
+      "pos": "v.",
+      "w": "last",
+      "p": "/lɑːst/",
+      "m": "持续"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a long time",
+      "meaning": "很长时间"
+    },
+    {
+      "pattern": "long ago",
+      "meaning": "很久以前"
+    },
+    {
+      "pattern": "as long as",
+      "meaning": "只要"
+    },
+    {
+      "pattern": "in the long run",
+      "meaning": "从长远看"
+    },
+    {
+      "pattern": "long for",
+      "meaning": "渴望"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} way to the station.",
+      "cn": "去车站路很远。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She waited a {{w}} time for the bus.",
+      "cn": "她等公交等了很久。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "As {{w}} as you try, it is fine.",
+      "cn": "只要你努力就好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed for a quiet holiday.",
+      "cn": "他渴望一个安静的假期。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 length",
+      "text": "长度用 length。",
+      "wrong": "the long of the room",
+      "right": "the length of the room"
+    },
+    {
+      "tip": "long 表\"渴望\"要用 for",
+      "text": "long for 不加 to。",
+      "wrong": "long a rest",
+      "right": "long for a rest"
+    },
+    {
+      "tip": "比较级是 longer",
+      "text": "不是 longger。",
+      "wrong": "longger",
+      "right": "longer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "long",
+        "长的",
+        "a long road"
+      ],
+      [
+        "length",
+        "长度",
+        "two metres in length"
+      ],
+      [
+        "lengthy",
+        "冗长的",
+        "a lengthy report"
+      ],
+      [
+        "short",
+        "短的",
+        "a short break"
+      ],
+      [
+        "tall",
+        "高个的",
+        "a tall tree"
+      ]
+    ],
+    "chant": "长 long，长度 length，冗长 lengthy，短 short。"
+  },
+  "fills": [
+    {
+      "sentence": "It is a ___ way to the station.",
+      "answer": "long",
+      "hint": "远"
+    },
+    {
+      "sentence": "She waited a ___ time for the bus.",
+      "answer": "long",
+      "hint": "长"
+    },
+    {
+      "sentence": "As ___ as you try, it is fine.",
+      "answer": "long",
+      "hint": "只要"
+    },
+    {
+      "sentence": "He ___ed for a quiet holiday.",
+      "answer": "long",
+      "hint": "渴望(过去式)"
+    },
+    {
+      "sentence": "The ___est river in China is the Yangtze.",
+      "answer": "long",
+      "hint": "最长的"
+    }
+  ],
+  "review": [
+    "复述挂长帘的画面",
+    "记 lang 长",
+    "名词是 length",
+    "long for 渴望"
+  ],
+  "writeSample": "It is a {{w}} way to the station."
+}

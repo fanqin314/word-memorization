@@ -1,0 +1,204 @@
+{
+  "word": "speak",
+  "ipaUK": "spiːk",
+  "ipaUS": "spiːk",
+  "pos": "v.",
+  "gloss": "说话 · 讲（语言）",
+  "skin": {
+    "name": "说话",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "speak（古英语 specan 说）",
+    "origin": "把心里的意思发成声音",
+    "sense": "画面里两人隔桌对谈"
+  },
+  "scene": {
+    "main": "两个女人隔着一张小桌面对面坐着，一边喝东西一边交谈",
+    "sub": "发成声音",
+    "template": "speak",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "speak",
+      "p": "/spiːk/",
+      "m": "说话"
+    },
+    {
+      "pos": "v.",
+      "w": "spoke",
+      "p": "/spəʊk/",
+      "m": "说话(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "spoken",
+      "p": "/ˈspəʊkən/",
+      "m": "说话(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "speaker",
+      "p": "/ˈspiːkə/",
+      "m": "说话人"
+    },
+    {
+      "pos": "n.",
+      "w": "speech",
+      "p": "/spiːtʃ/",
+      "m": "演讲"
+    },
+    {
+      "pos": "v.",
+      "w": "talk",
+      "p": "/tɔːk/",
+      "m": "交谈"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "speak English",
+      "meaning": "说英语"
+    },
+    {
+      "pattern": "speak to sb",
+      "meaning": "对某人说"
+    },
+    {
+      "pattern": "speak up",
+      "meaning": "大声说"
+    },
+    {
+      "pattern": "speak of",
+      "meaning": "谈到"
+    },
+    {
+      "pattern": "so to speak",
+      "meaning": "可以说"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She can {{w}} three languages.",
+      "cn": "她会说三种语言。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "May I {{w}} to the manager?",
+      "cn": "我可以和经理谈谈吗？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} a little louder.",
+      "cn": "请说大声一点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} of his hometown with love.",
+      "cn": "他满怀深情地谈起故乡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "speak 后接语言",
+      "text": "说某种语言直接接。",
+      "wrong": "speak in English 也可",
+      "right": "speak English"
+    },
+    {
+      "tip": "speak to 与 speak with",
+      "text": "英式多用 to。",
+      "wrong": "speak at him",
+      "right": "speak to him"
+    },
+    {
+      "tip": "过去式是 spoke",
+      "text": "不是 speaked。",
+      "wrong": "speaked",
+      "right": "spoke"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "speak",
+        "说话",
+        "speak English"
+      ],
+      [
+        "talk",
+        "交谈",
+        "talk with him"
+      ],
+      [
+        "say",
+        "说（内容）",
+        "say a word"
+      ],
+      [
+        "tell",
+        "告诉",
+        "tell me"
+      ],
+      [
+        "chat",
+        "闲聊",
+        "chat online"
+      ]
+    ],
+    "chant": "说话 speak，交谈 talk，说 say，告诉 tell。"
+  },
+  "fills": [
+    {
+      "sentence": "She can ___ three languages.",
+      "answer": "speak",
+      "hint": "说"
+    },
+    {
+      "sentence": "May I ___ to the manager?",
+      "answer": "speak",
+      "hint": "谈"
+    },
+    {
+      "sentence": "Please ___ a little louder.",
+      "answer": "speak",
+      "hint": "说"
+    },
+    {
+      "sentence": "He ___ of his hometown with love.",
+      "answer": "spoke",
+      "hint": "谈起(过去式)"
+    },
+    {
+      "sentence": "They ___ for an hour.",
+      "answer": "spoke",
+      "hint": "交谈(过去式)"
+    }
+  ],
+  "review": [
+    "复述隔桌交谈的画面",
+    "记 specan 说",
+    "过去式 spoke 分词 spoken",
+    "speak 后可直接接语言"
+  ],
+  "writeSample": "She can {{w}} three languages."
+}

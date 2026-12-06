@@ -1,0 +1,204 @@
+{
+  "word": "plan",
+  "ipaUK": "plæn",
+  "ipaUS": "plæn",
+  "pos": "n.",
+  "gloss": "计划 · 方案 · 打算",
+  "skin": {
+    "name": "计划",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "plan（法语 plan 平面图）",
+    "origin": "先在纸上画出路线",
+    "sense": "画面里摊开地图蹲着研究"
+  },
+  "scene": {
+    "main": "山间小路上两个人蹲下来，把一张地图摊在膝头仔细研究路线",
+    "sub": "先在纸上画路线",
+    "template": "plan",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "plan",
+      "p": "/plæn/",
+      "m": "计划"
+    },
+    {
+      "pos": "v.",
+      "w": "plan",
+      "p": "/plæn/",
+      "m": "计划"
+    },
+    {
+      "pos": "v.",
+      "w": "planned",
+      "p": "/plænd/",
+      "m": "计划(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "schedule",
+      "p": "/ˈʃedjuːl/",
+      "m": "日程"
+    },
+    {
+      "pos": "n.",
+      "w": "design",
+      "p": "/dɪˈzaɪn/",
+      "m": "设计"
+    },
+    {
+      "pos": "n.",
+      "w": "strategy",
+      "p": "/ˈstrætədʒi/",
+      "m": "策略"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a plan",
+      "meaning": "做计划"
+    },
+    {
+      "pattern": "plan to do",
+      "meaning": "计划做"
+    },
+    {
+      "pattern": "plan for",
+      "meaning": "为…做打算"
+    },
+    {
+      "pattern": "go to plan",
+      "meaning": "按计划进行"
+    },
+    {
+      "pattern": "a five-year plan",
+      "meaning": "五年规划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} to leave early tomorrow.",
+      "cn": "我们计划明天早走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They made a {{w}} for the trip.",
+      "cn": "他们为旅行做了计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everything went to {{w}}.",
+      "cn": "一切按计划进行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was changed at the last minute.",
+      "cn": "计划在最后一刻改了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "plan to do 接不定式",
+      "text": "不接动名词。",
+      "wrong": "plan going",
+      "right": "plan to go"
+    },
+    {
+      "tip": "现在分词双 n",
+      "text": "planning 有两个 n。",
+      "wrong": "planing",
+      "right": "planning"
+    },
+    {
+      "tip": "plan on 是美式口语",
+      "text": "plan to 更书面。",
+      "wrong": "plan on to go",
+      "right": "plan to go"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "plan",
+        "计划",
+        "make a plan"
+      ],
+      [
+        "design",
+        "设计",
+        "a new design"
+      ],
+      [
+        "schedule",
+        "日程",
+        "a busy schedule"
+      ],
+      [
+        "project",
+        "项目",
+        "a new project"
+      ],
+      [
+        "strategy",
+        "策略",
+        "a business strategy"
+      ]
+    ],
+    "chant": "计划 plan，设计 design，日程 schedule，项目 project，策略 strategy。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ to leave early tomorrow.",
+      "answer": "plan",
+      "hint": "计划"
+    },
+    {
+      "sentence": "They made a ___ for the trip.",
+      "answer": "plan",
+      "hint": "计划"
+    },
+    {
+      "sentence": "Everything went to ___.",
+      "answer": "plan",
+      "hint": "计划"
+    },
+    {
+      "sentence": "The ___ was changed at the last minute.",
+      "answer": "plan",
+      "hint": "计划"
+    },
+    {
+      "sentence": "She ___s to study abroad.",
+      "answer": "plan",
+      "hint": "打算(三单)"
+    }
+  ],
+  "review": [
+    "复述蹲着看地图的画面",
+    "记 plan 平面图",
+    "plan to do 接不定式",
+    "planning 双 n"
+  ],
+  "writeSample": "We {{w}} to leave early tomorrow."
+}

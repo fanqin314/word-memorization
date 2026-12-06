@@ -1,0 +1,204 @@
+{
+  "word": "maths",
+  "ipaUK": "mæθs",
+  "ipaUS": "mæθs",
+  "pos": "n.",
+  "gloss": "数学 · 数学课",
+  "skin": {
+    "name": "数学",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "math（学）+ -s",
+    "origin": "要算要推的那门功课",
+    "sense": "画面里草稿纸上摆着几何块"
+  },
+  "scene": {
+    "main": "小男孩趴在桌上算题，纸上画着方格，桌上散着积木和铅笔",
+    "sub": "要算要推的那门",
+    "template": "maths",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "maths",
+      "p": "/mæθs/",
+      "m": "数学"
+    },
+    {
+      "pos": "n.",
+      "w": "mathematics",
+      "p": "/ˌmæθəˈmætɪks/",
+      "m": "数学"
+    },
+    {
+      "pos": "adj.",
+      "w": "mathematical",
+      "p": "/ˌmæθəˈmætɪkl/",
+      "m": "数学的"
+    },
+    {
+      "pos": "n.",
+      "w": "math",
+      "p": "/mæθ/",
+      "m": "数学(美式)"
+    },
+    {
+      "pos": "n.",
+      "w": "problem",
+      "p": "/ˈprɒbləm/",
+      "m": "题目"
+    },
+    {
+      "pos": "n.",
+      "w": "formula",
+      "p": "/ˈfɔːmjələ/",
+      "m": "公式"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "maths problem",
+      "meaning": "数学题"
+    },
+    {
+      "pattern": "maths teacher",
+      "meaning": "数学老师"
+    },
+    {
+      "pattern": "do maths",
+      "meaning": "做数学"
+    },
+    {
+      "pattern": "a maths test",
+      "meaning": "数学测验"
+    },
+    {
+      "pattern": "pure maths",
+      "meaning": "纯数学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is good at {{w}}.",
+      "cn": "他数学很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have a {{w}} test tomorrow.",
+      "cn": "我明天有数学测验。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} problem is too hard.",
+      "cn": "这道数学题太难了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} is her favourite subject.",
+      "cn": "数学是她最喜欢的科目。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 maths 美式 math",
+      "text": "都对。",
+      "wrong": "maths class in US",
+      "right": "math class in US"
+    },
+    {
+      "tip": "maths 作单数",
+      "text": "动词用单数。",
+      "wrong": "Maths are easy.",
+      "right": "Maths is easy."
+    },
+    {
+      "tip": "mathematics 是完整形式",
+      "text": "两者同义。",
+      "wrong": "mathematic",
+      "right": "mathematics"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "maths",
+        "数学",
+        "a maths test"
+      ],
+      [
+        "mathematics",
+        "数学",
+        "applied mathematics"
+      ],
+      [
+        "arithmetic",
+        "算术",
+        "simple arithmetic"
+      ],
+      [
+        "algebra",
+        "代数",
+        "linear algebra"
+      ],
+      [
+        "geometry",
+        "几何",
+        "plane geometry"
+      ]
+    ],
+    "chant": "数学 maths，算术 arithmetic，代数 algebra，几何 geometry。"
+  },
+  "fills": [
+    {
+      "sentence": "He is good at ___.",
+      "answer": "maths",
+      "hint": "数学"
+    },
+    {
+      "sentence": "I have a ___ test tomorrow.",
+      "answer": "maths",
+      "hint": "数学"
+    },
+    {
+      "sentence": "This ___ problem is too hard.",
+      "answer": "maths",
+      "hint": "数学"
+    },
+    {
+      "sentence": "___ is her favourite subject.",
+      "answer": "Maths",
+      "hint": "数学"
+    },
+    {
+      "sentence": "She teaches ___ at school.",
+      "answer": "maths",
+      "hint": "数学"
+    }
+  ],
+  "review": [
+    "复述桌上算题的画面",
+    "记 math + -s",
+    "英式 maths 美式 math",
+    "作单数用"
+  ],
+  "writeSample": "He is very good at {{w}} and science."
+}

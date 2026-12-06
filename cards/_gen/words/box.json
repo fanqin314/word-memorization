@@ -1,0 +1,204 @@
+{
+  "word": "box",
+  "ipaUK": "bɒks",
+  "ipaUS": "bɑːks",
+  "pos": "n.",
+  "gloss": "盒子 · 箱子",
+  "skin": {
+    "name": "盒子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "box（拉丁 buxis 黄杨木盒）",
+    "origin": "木头做成能盖上的方容器",
+    "sense": "画面里纸箱口敞着塞满杂物"
+  },
+  "scene": {
+    "main": "一只打开的纸箱放在草地上，里面塞满书、瓶子和杂物",
+    "sub": "能盖上的方容器",
+    "template": "box",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "box",
+      "p": "/bɒks/",
+      "m": "盒子"
+    },
+    {
+      "pos": "n.",
+      "w": "boxes",
+      "p": "/ˈbɒksɪz/",
+      "m": "盒子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "case",
+      "p": "/keɪs/",
+      "m": "箱子"
+    },
+    {
+      "pos": "n.",
+      "w": "container",
+      "p": "/kənˈteɪnə/",
+      "m": "容器"
+    },
+    {
+      "pos": "n.",
+      "w": "carton",
+      "p": "/ˈkɑːtn/",
+      "m": "纸盒"
+    },
+    {
+      "pos": "v.",
+      "w": "pack",
+      "p": "/pæk/",
+      "m": "打包"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a box of",
+      "meaning": "一盒"
+    },
+    {
+      "pattern": "box office",
+      "meaning": "售票处"
+    },
+    {
+      "pattern": "cardboard box",
+      "meaning": "纸箱"
+    },
+    {
+      "pattern": "pack a box",
+      "meaning": "装箱"
+    },
+    {
+      "pattern": "think outside the box",
+      "meaning": "跳出框架思考"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She opened the {{w}} and found a gift.",
+      "cn": "她打开盒子发现一份礼物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Put the books in a {{w}}.",
+      "cn": "把书放进箱子里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} of apples costs ten yuan.",
+      "cn": "一箱苹果十块钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was too heavy to carry.",
+      "cn": "这箱子太重搬不动。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 boxes",
+      "text": "加 es。",
+      "wrong": "boxs",
+      "right": "boxes"
+    },
+    {
+      "tip": "a box of 后接复数名词",
+      "text": "一般接可数名词复数。",
+      "wrong": "a box of apple",
+      "right": "a box of apples"
+    },
+    {
+      "tip": "box office 是售票处",
+      "text": "不是\"盒子办公室\"。",
+      "wrong": "the box room",
+      "right": "the box office"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "box",
+        "盒子",
+        "a cardboard box"
+      ],
+      [
+        "case",
+        "箱子",
+        "a pencil case"
+      ],
+      [
+        "carton",
+        "纸盒",
+        "a milk carton"
+      ],
+      [
+        "container",
+        "容器",
+        "a water container"
+      ],
+      [
+        "bag",
+        "袋子",
+        "a paper bag"
+      ]
+    ],
+    "chant": "盒子 box，箱子 case，纸盒 carton，容器 container。"
+  },
+  "fills": [
+    {
+      "sentence": "She opened the ___ and found a gift.",
+      "answer": "box",
+      "hint": "盒子"
+    },
+    {
+      "sentence": "Put the books in a ___.",
+      "answer": "box",
+      "hint": "箱子"
+    },
+    {
+      "sentence": "A ___ of apples costs ten yuan.",
+      "answer": "box",
+      "hint": "一箱"
+    },
+    {
+      "sentence": "The ___ was too heavy to carry.",
+      "answer": "box",
+      "hint": "箱子"
+    },
+    {
+      "sentence": "He keeps old letters in a ___.",
+      "answer": "box",
+      "hint": "盒子"
+    }
+  ],
+  "review": [
+    "复述纸箱塞满杂物的画面",
+    "记 buxis 黄杨木盒",
+    "复数是 boxes",
+    "a box of 接复数"
+  ],
+  "writeSample": "She opened the {{w}} and found a gift."
+}

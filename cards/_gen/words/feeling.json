@@ -1,0 +1,204 @@
+{
+  "word": "feeling",
+  "ipaUK": "ˈfiːlɪŋ",
+  "ipaUS": "ˈfiːlɪŋ",
+  "pos": "n.",
+  "gloss": "感觉 · 情绪",
+  "skin": {
+    "name": "感觉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "feel（感觉）+ -ing（名词）",
+    "origin": "身上泛起的那一层状态",
+    "sense": "画面里闭眼靠着椅背"
+  },
+  "scene": {
+    "main": "女人仰靠在高背椅上闭着眼，双肩松下来，脚边放着旅行包",
+    "sub": "身上泛起的那一层",
+    "template": "feeling",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "feeling",
+      "p": "/ˈfiːlɪŋ/",
+      "m": "感觉"
+    },
+    {
+      "pos": "v.",
+      "w": "feel",
+      "p": "/fiːl/",
+      "m": "感觉"
+    },
+    {
+      "pos": "n.",
+      "w": "emotion",
+      "p": "/ɪˈməʊʃn/",
+      "m": "情绪"
+    },
+    {
+      "pos": "n.",
+      "w": "mood",
+      "p": "/muːd/",
+      "m": "心情"
+    },
+    {
+      "pos": "adj.",
+      "w": "emotional",
+      "p": "/ɪˈməʊʃənl/",
+      "m": "情绪的"
+    },
+    {
+      "pos": "n.",
+      "w": "sense",
+      "p": "/sens/",
+      "m": "感觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a feeling of",
+      "meaning": "一种…的感觉"
+    },
+    {
+      "pattern": "hurt one feelings",
+      "meaning": "伤感情"
+    },
+    {
+      "pattern": "mixed feelings",
+      "meaning": "复杂的感受"
+    },
+    {
+      "pattern": "good feeling",
+      "meaning": "好心情"
+    },
+    {
+      "pattern": "no feeling",
+      "meaning": "没有知觉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I had a strange {{w}} about it.",
+      "cn": "我对此有种奇怪的感觉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She hid her {{w}}s behind a smile.",
+      "cn": "她把感情藏在微笑后面。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He hurt my {{w}}s yesterday.",
+      "cn": "他昨天伤了我的心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of joy filled the room.",
+      "cn": "一种喜悦充满房间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "feeling 可数",
+      "text": "具体感受用 a feeling。",
+      "wrong": "much feeling of joy",
+      "right": "a feeling of joy"
+    },
+    {
+      "tip": "feelings 复数指感情",
+      "text": "伤人感情用 feelings。",
+      "wrong": "hurt her feeling",
+      "right": "hurt her feelings"
+    },
+    {
+      "tip": "别与 fell 混",
+      "text": "fell 是 fall 的过去式。",
+      "wrong": "I have a fell",
+      "right": "I have a feeling"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "feeling",
+        "感觉",
+        "a feeling of joy"
+      ],
+      [
+        "emotion",
+        "情绪",
+        "strong emotion"
+      ],
+      [
+        "mood",
+        "心情",
+        "in a bad mood"
+      ],
+      [
+        "sense",
+        "感觉",
+        "a sense of duty"
+      ],
+      [
+        "attitude",
+        "态度",
+        "a positive attitude"
+      ]
+    ],
+    "chant": "感觉 feeling，情绪 emotion，心情 mood，态度 attitude。"
+  },
+  "fills": [
+    {
+      "sentence": "I had a strange ___ about it.",
+      "answer": "feeling",
+      "hint": "感觉"
+    },
+    {
+      "sentence": "She hid her ___s behind a smile.",
+      "answer": "feeling",
+      "hint": "感情"
+    },
+    {
+      "sentence": "He hurt my ___s yesterday.",
+      "answer": "feeling",
+      "hint": "感情"
+    },
+    {
+      "sentence": "A ___ of joy filled the room.",
+      "answer": "feeling",
+      "hint": "感觉"
+    },
+    {
+      "sentence": "I have a good ___ about today.",
+      "answer": "feeling",
+      "hint": "预感"
+    }
+  ],
+  "review": [
+    "复述闭眼靠椅背的画面",
+    "记 feel + -ing 名词",
+    "具体感受可数",
+    "复数指感情"
+  ],
+  "writeSample": "I had a strange {{w}} about it."
+}

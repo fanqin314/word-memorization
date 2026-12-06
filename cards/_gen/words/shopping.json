@@ -1,0 +1,204 @@
+{
+  "word": "shopping",
+  "ipaUK": "ˈʃɒpɪŋ",
+  "ipaUS": "ˈʃɑːpɪŋ",
+  "pos": "n.",
+  "gloss": "购物 · 买东西",
+  "skin": {
+    "name": "购物",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "shop（店铺）+ -ing",
+    "origin": "挨着店一家家看过去",
+    "sense": "画面里推着车在货架间走"
+  },
+  "scene": {
+    "main": "女人推着购物车在超市的果蔬货架间走，车里已经堆了几样菜",
+    "sub": "挨着店看过去",
+    "template": "shopping",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shopping",
+      "p": "/ˈʃɒpɪŋ/",
+      "m": "购物"
+    },
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "v.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "购物"
+    },
+    {
+      "pos": "n.",
+      "w": "buyer",
+      "p": "/ˈbaɪə/",
+      "m": "买家"
+    },
+    {
+      "pos": "n.",
+      "w": "mall",
+      "p": "/mɔːl/",
+      "m": "商场"
+    },
+    {
+      "pos": "n.",
+      "w": "basket",
+      "p": "/ˈbɑːskɪt/",
+      "m": "购物篮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go shopping",
+      "meaning": "去购物"
+    },
+    {
+      "pattern": "shopping list",
+      "meaning": "购物清单"
+    },
+    {
+      "pattern": "shopping centre",
+      "meaning": "购物中心"
+    },
+    {
+      "pattern": "window shopping",
+      "meaning": "逛街看橱窗"
+    },
+    {
+      "pattern": "do the shopping",
+      "meaning": "采购"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We go {{w}} every Saturday.",
+      "cn": "我们每周六去购物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She forgot her {{w}} list at home.",
+      "cn": "她把购物清单忘在家里了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} centre is very crowded.",
+      "cn": "购物中心很挤。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have to do the {{w}} today.",
+      "cn": "我今天得去采购。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go shopping 不加 to",
+      "text": "直接接 -ing。",
+      "wrong": "go to shopping",
+      "right": "go shopping"
+    },
+    {
+      "tip": "shopping 不可数",
+      "text": "不说 a shopping。",
+      "wrong": "a shopping",
+      "right": "some shopping"
+    },
+    {
+      "tip": "shop 双 p 加 ing",
+      "text": "shopping 有两个 p。",
+      "wrong": "shoping",
+      "right": "shopping"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shopping",
+        "购物",
+        "go shopping"
+      ],
+      [
+        "shop",
+        "商店",
+        "a small shop"
+      ],
+      [
+        "store",
+        "商店",
+        "a big store"
+      ],
+      [
+        "mall",
+        "商场",
+        "a shopping mall"
+      ],
+      [
+        "market",
+        "市场",
+        "a food market"
+      ]
+    ],
+    "chant": "购物 shopping，商店 shop，商店 store，商场 mall，市场 market。"
+  },
+  "fills": [
+    {
+      "sentence": "We go ___ every Saturday.",
+      "answer": "shopping",
+      "hint": "购物"
+    },
+    {
+      "sentence": "She forgot her ___ list at home.",
+      "answer": "shopping",
+      "hint": "购物"
+    },
+    {
+      "sentence": "The ___ centre is very crowded.",
+      "answer": "shopping",
+      "hint": "购物"
+    },
+    {
+      "sentence": "I have to do the ___ today.",
+      "answer": "shopping",
+      "hint": "采购"
+    },
+    {
+      "sentence": "He did some ___ online.",
+      "answer": "shopping",
+      "hint": "购物"
+    }
+  ],
+  "review": [
+    "复述推车在货架间的画面",
+    "记 shop + -ing",
+    "go shopping 不加 to",
+    "shop 双 p"
+  ],
+  "writeSample": "We go {{w}} every Saturday."
+}

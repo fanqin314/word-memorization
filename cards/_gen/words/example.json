@@ -1,0 +1,204 @@
+{
+  "word": "example",
+  "ipaUK": "ɪɡˈzɑːmpl",
+  "ipaUS": "ɪɡˈzæmpl",
+  "pos": "n.",
+  "gloss": "例子 · 榜样",
+  "skin": {
+    "name": "例子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ ampl（取）+ -le",
+    "origin": "从一堆里拿出一个当样本",
+    "sense": "画面里端出一盘果子当样品"
+  },
+  "scene": {
+    "main": "妈妈端着一盘水果走到桌边，孩子们围上来看这些样子",
+    "sub": "从一堆里拿出一个",
+    "template": "example",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "example",
+      "p": "/ɪɡˈzɑːmpl/",
+      "m": "例子"
+    },
+    {
+      "pos": "n.",
+      "w": "sample",
+      "p": "/ˈsɑːmpl/",
+      "m": "样本"
+    },
+    {
+      "pos": "n.",
+      "w": "instance",
+      "p": "/ˈɪnstəns/",
+      "m": "实例"
+    },
+    {
+      "pos": "n.",
+      "w": "model",
+      "p": "/ˈmɒdl/",
+      "m": "模范"
+    },
+    {
+      "pos": "v.",
+      "w": "illustrate",
+      "p": "/ˈɪləstreɪt/",
+      "m": "举例说明"
+    },
+    {
+      "pos": "n.",
+      "w": "case",
+      "p": "/keɪs/",
+      "m": "案例"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "for example",
+      "meaning": "例如"
+    },
+    {
+      "pattern": "give an example",
+      "meaning": "举个例子"
+    },
+    {
+      "pattern": "set an example",
+      "meaning": "树立榜样"
+    },
+    {
+      "pattern": "a good example",
+      "meaning": "好例子"
+    },
+    {
+      "pattern": "such as",
+      "meaning": "比如"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Give me an {{w}} of this word.",
+      "cn": "给我这个单词的一个例子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "For {{w}}, reading helps writing.",
+      "cn": "例如，阅读有助写作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He set a good {{w}} for us.",
+      "cn": "他为我们树立了好榜样。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a clear {{w}} of teamwork.",
+      "cn": "这是团队合作的明显例子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "for example 用逗号隔开",
+      "text": "不是 for an example。",
+      "wrong": "for an example,",
+      "right": "for example,"
+    },
+    {
+      "tip": "set an example 是树榜样",
+      "text": "不是\"设例子\"。",
+      "wrong": "make an example for us",
+      "right": "set an example for us"
+    },
+    {
+      "tip": "example 拼写有 a",
+      "text": "不是 exmaple。",
+      "wrong": "exmaple",
+      "right": "example"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "example",
+        "例子",
+        "for example"
+      ],
+      [
+        "sample",
+        "样本",
+        "a blood sample"
+      ],
+      [
+        "instance",
+        "实例",
+        "for instance"
+      ],
+      [
+        "model",
+        "模范",
+        "a role model"
+      ],
+      [
+        "case",
+        "案例",
+        "in this case"
+      ]
+    ],
+    "chant": "例子 example，样本 sample，实例 instance，模范 model，案例 case。"
+  },
+  "fills": [
+    {
+      "sentence": "Give me an ___ of this word.",
+      "answer": "example",
+      "hint": "例子"
+    },
+    {
+      "sentence": "For ___, reading helps writing.",
+      "answer": "example",
+      "hint": "例如"
+    },
+    {
+      "sentence": "He set a good ___ for us.",
+      "answer": "example",
+      "hint": "榜样"
+    },
+    {
+      "sentence": "This is a clear ___ of teamwork.",
+      "answer": "example",
+      "hint": "例子"
+    },
+    {
+      "sentence": "Can you think of another ___?",
+      "answer": "example",
+      "hint": "例子"
+    }
+  ],
+  "review": [
+    "复述端出果盘的画面",
+    "记 ex- 出 + ampl 取",
+    "for example 加逗号",
+    "set an example 树榜样"
+  ],
+  "writeSample": "Give me an {{w}} of this word."
+}

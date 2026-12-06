@@ -1,0 +1,204 @@
+{
+  "word": "pay",
+  "ipaUK": "peɪ",
+  "ipaUS": "peɪ",
+  "pos": "v.",
+  "gloss": "支付 · 付出代价",
+  "skin": {
+    "name": "支付",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pay（拉丁 pacare 使平静）",
+    "origin": "拿出钱让对方安心",
+    "sense": "画面里把钞票递过柜台"
+  },
+  "scene": {
+    "main": "面包店柜台前女人把钞票递给店员，店员正在找零",
+    "sub": "拿钱让对方安心",
+    "template": "pay",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "支付"
+    },
+    {
+      "pos": "n.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "薪水"
+    },
+    {
+      "pos": "n.",
+      "w": "payment",
+      "p": "/ˈpeɪmənt/",
+      "m": "付款"
+    },
+    {
+      "pos": "v.",
+      "w": "paid",
+      "p": "/peɪd/",
+      "m": "支付(过去式)"
+    },
+    {
+      "pos": "adj.",
+      "w": "payable",
+      "p": "/ˈpeɪəbl/",
+      "m": "应付的"
+    },
+    {
+      "pos": "n.",
+      "w": "salary",
+      "p": "/ˈsæləri/",
+      "m": "工资"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pay for",
+      "meaning": "为…付钱"
+    },
+    {
+      "pattern": "pay attention",
+      "meaning": "注意"
+    },
+    {
+      "pattern": "pay back",
+      "meaning": "偿还"
+    },
+    {
+      "pattern": "pay off",
+      "meaning": "还清"
+    },
+    {
+      "pattern": "pay a visit",
+      "meaning": "拜访"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} for the bread by card.",
+      "cn": "我用卡付面包钱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} attention to the rules.",
+      "cn": "请注意规则。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s the rent on the first day.",
+      "cn": "他在一号交房租。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d back the money last week.",
+      "cn": "她上周把钱还了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pay for 才接\"为物付钱\"",
+      "text": "pay sb 是\"付给某人\"。",
+      "wrong": "pay the bread",
+      "right": "pay for the bread"
+    },
+    {
+      "tip": "过去式是 paid",
+      "text": "不是 payed。",
+      "wrong": "payed",
+      "right": "paid"
+    },
+    {
+      "tip": "pay attention to 别漏 to",
+      "text": "固定搭配。",
+      "wrong": "pay attention the rules",
+      "right": "pay attention to the rules"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pay",
+        "支付",
+        "pay for it"
+      ],
+      [
+        "cost",
+        "花费",
+        "it costs ten"
+      ],
+      [
+        "spend",
+        "花费",
+        "spend money"
+      ],
+      [
+        "charge",
+        "收费",
+        "charge a fee"
+      ],
+      [
+        "afford",
+        "负担得起",
+        "afford a car"
+      ]
+    ],
+    "chant": "支付 pay，花费 cost，花钱 spend，收费 charge。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ for the bread by card.",
+      "answer": "pay",
+      "hint": "支付"
+    },
+    {
+      "sentence": "Please ___ attention to the rules.",
+      "answer": "pay",
+      "hint": "注意"
+    },
+    {
+      "sentence": "He ___s the rent on the first day.",
+      "answer": "pay",
+      "hint": "交(三单)"
+    },
+    {
+      "sentence": "She ___d back the money last week.",
+      "answer": "pay",
+      "hint": "还(过去式)"
+    },
+    {
+      "sentence": "Who will ___ for the tickets?",
+      "answer": "pay",
+      "hint": "付钱"
+    }
+  ],
+  "review": [
+    "复述柜台递钞票的画面",
+    "记 pacare 使平静",
+    "pay for 为物付钱",
+    "过去式 paid"
+  ],
+  "writeSample": "I {{w}} for the bread by card."
+}

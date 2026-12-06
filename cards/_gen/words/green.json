@@ -1,0 +1,204 @@
+{
+  "word": "green",
+  "ipaUK": "ɡriːn",
+  "ipaUS": "ɡriːn",
+  "pos": "adj.",
+  "gloss": "绿色的 · 环保的",
+  "skin": {
+    "name": "绿色的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "green（古英语 grene 绿）",
+    "origin": "草木刚长出来的那层色",
+    "sense": "画面里一件绿毛衣站在园中"
+  },
+  "scene": {
+    "main": "穿绿毛衣的男孩站在花园小径上，身后全是新长的叶子和灌木",
+    "sub": "草木刚长出来的色",
+    "template": "green",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "green",
+      "p": "/ɡriːn/",
+      "m": "绿色的"
+    },
+    {
+      "pos": "n.",
+      "w": "green",
+      "p": "/ɡriːn/",
+      "m": "绿色"
+    },
+    {
+      "pos": "n.",
+      "w": "greenery",
+      "p": "/ˈɡriːnəri/",
+      "m": "绿植"
+    },
+    {
+      "pos": "adj.",
+      "w": "greenish",
+      "p": "/ˈɡriːnɪʃ/",
+      "m": "微绿的"
+    },
+    {
+      "pos": "adj.",
+      "w": "blue",
+      "p": "/bluː/",
+      "m": "蓝色的"
+    },
+    {
+      "pos": "adj.",
+      "w": "yellow",
+      "p": "/ˈjeləʊ/",
+      "m": "黄色的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "green tea",
+      "meaning": "绿茶"
+    },
+    {
+      "pattern": "green light",
+      "meaning": "绿灯"
+    },
+    {
+      "pattern": "green space",
+      "meaning": "绿地"
+    },
+    {
+      "pattern": "go green",
+      "meaning": "走环保路线"
+    },
+    {
+      "pattern": "green with envy",
+      "meaning": "十分嫉妒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hills turn {{w}} in spring.",
+      "cn": "春天山变绿了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He wore a {{w}} sweater today.",
+      "cn": "他今天穿了件绿毛衣。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We got the {{w}} light to start.",
+      "cn": "我们拿到绿灯可以开始了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city needs more {{w}} space.",
+      "cn": "这座城市需要更多绿地。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "green 也指\"生手\"",
+      "text": "a green hand 是新手。",
+      "wrong": "a green tree hand",
+      "right": "a green hand"
+    },
+    {
+      "tip": "go green 是环保",
+      "text": "不是\"变绿\"。",
+      "wrong": "turn green to save energy",
+      "right": "go green to save energy"
+    },
+    {
+      "tip": "green light 可比喻放行",
+      "text": "给许可也说 green light。",
+      "wrong": "blue light for approval",
+      "right": "green light for approval"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "green",
+        "绿色",
+        "green tea"
+      ],
+      [
+        "blue",
+        "蓝色",
+        "blue sky"
+      ],
+      [
+        "yellow",
+        "黄色",
+        "yellow leaf"
+      ],
+      [
+        "fresh",
+        "新鲜的",
+        "fresh air"
+      ],
+      [
+        "eco-friendly",
+        "环保的",
+        "eco-friendly car"
+      ]
+    ],
+    "chant": "绿 green，蓝 blue，黄 yellow，环保 eco-friendly。"
+  },
+  "fills": [
+    {
+      "sentence": "The hills turn ___ in spring.",
+      "answer": "green",
+      "hint": "绿"
+    },
+    {
+      "sentence": "He wore a ___ sweater today.",
+      "answer": "green",
+      "hint": "绿"
+    },
+    {
+      "sentence": "We got the ___ light to start.",
+      "answer": "green",
+      "hint": "绿"
+    },
+    {
+      "sentence": "The city needs more ___ space.",
+      "answer": "green",
+      "hint": "绿"
+    },
+    {
+      "sentence": "She is ___ with envy.",
+      "answer": "green",
+      "hint": "嫉妒"
+    }
+  ],
+  "review": [
+    "复述绿毛衣在花园的画面",
+    "记 grene 绿",
+    "green hand 是生手",
+    "go green 是环保"
+  ],
+  "writeSample": "The hills turn {{w}} in spring."
+}

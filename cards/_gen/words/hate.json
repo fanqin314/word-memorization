@@ -1,0 +1,204 @@
+{
+  "word": "hate",
+  "ipaUK": "heɪt",
+  "ipaUS": "heɪt",
+  "pos": "v.",
+  "gloss": "憎恨 · 讨厌",
+  "skin": {
+    "name": "憎恨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hate（古英语 hatian 憎）",
+    "origin": "看见就想推开",
+    "sense": "画面里嫌恶地甩手把鱼扔开"
+  },
+  "scene": {
+    "main": "男人皱着眉、脸都扭了，一手把一条鱼甩到一边去",
+    "sub": "看见就想推开",
+    "template": "hate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hate",
+      "p": "/heɪt/",
+      "m": "憎恨"
+    },
+    {
+      "pos": "n.",
+      "w": "hatred",
+      "p": "/ˈheɪtrɪd/",
+      "m": "仇恨"
+    },
+    {
+      "pos": "adj.",
+      "w": "hateful",
+      "p": "/ˈheɪtfl/",
+      "m": "可恨的"
+    },
+    {
+      "pos": "v.",
+      "w": "hated",
+      "p": "/ˈheɪtɪd/",
+      "m": "憎恨(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "love",
+      "p": "/lʌv/",
+      "m": "爱"
+    },
+    {
+      "pos": "v.",
+      "w": "dislike",
+      "p": "/dɪsˈlaɪk/",
+      "m": "不喜欢"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hate doing",
+      "meaning": "讨厌做"
+    },
+    {
+      "pattern": "hate to do",
+      "meaning": "不愿做"
+    },
+    {
+      "pattern": "hate sb",
+      "meaning": "恨某人"
+    },
+    {
+      "pattern": "I hate it when",
+      "meaning": "我讨厌…时"
+    },
+    {
+      "pattern": "deep hatred",
+      "meaning": "深仇"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} waiting in long lines.",
+      "cn": "我讨厌排长队。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s getting up early.",
+      "cn": "他讨厌早起。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d the smell of fish.",
+      "cn": "她讨厌鱼腥味。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} each other for years.",
+      "cn": "他们互相憎恨多年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hate doing 表习惯",
+      "text": "hate to do 表当下不愿。",
+      "wrong": "I hate to waiting",
+      "right": "I hate waiting"
+    },
+    {
+      "tip": "名词是 hatred",
+      "text": "仇恨用 hatred。",
+      "wrong": "his hate for me",
+      "right": "his hatred of me"
+    },
+    {
+      "tip": "hate 比分 dislike 更重",
+      "text": "轻度不喜欢用 dislike。",
+      "wrong": "I dislike it very much hate",
+      "right": "I hate it"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hate",
+        "憎恨",
+        "hate doing"
+      ],
+      [
+        "dislike",
+        "不喜欢",
+        "dislike fish"
+      ],
+      [
+        "detest",
+        "厌恶",
+        "detest lies"
+      ],
+      [
+        "love",
+        "爱",
+        "love music"
+      ],
+      [
+        "fear",
+        "害怕",
+        "fear the dark"
+      ]
+    ],
+    "chant": "恨 hate，不喜欢 dislike，厌恶 detest，爱 love，怕 fear。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ waiting in long lines.",
+      "answer": "hate",
+      "hint": "讨厌"
+    },
+    {
+      "sentence": "He ___s getting up early.",
+      "answer": "hate",
+      "hint": "讨厌(三单)"
+    },
+    {
+      "sentence": "She ___d the smell of fish.",
+      "answer": "hate",
+      "hint": "讨厌(过去式)"
+    },
+    {
+      "sentence": "They ___ each other for years.",
+      "answer": "hated",
+      "hint": "憎恨(过去式)"
+    },
+    {
+      "sentence": "I ___ to trouble you.",
+      "answer": "hate",
+      "hint": "不愿"
+    }
+  ],
+  "review": [
+    "复述甩手把鱼扔开的画面",
+    "记 hatian 憎",
+    "hate doing 表习惯",
+    "名词是 hatred"
+  ],
+  "writeSample": "I {{w}} waiting in long lines."
+}

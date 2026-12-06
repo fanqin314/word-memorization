@@ -1,0 +1,204 @@
+{
+  "word": "driver",
+  "ipaUK": "ˈdraɪvə",
+  "ipaUS": "ˈdraɪvər",
+  "pos": "n.",
+  "gloss": "司机 · 驾驶员",
+  "skin": {
+    "name": "司机",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "drive（驾驶）+ -er（人）",
+    "origin": "握着方向盘把车带着走",
+    "sense": "画面里双手扶在方向盘上"
+  },
+  "scene": {
+    "main": "女司机坐在驾驶位上，双手扶着方向盘，眼睛盯着前方路况",
+    "sub": "握方向盘的人",
+    "template": "driver",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    },
+    {
+      "pos": "v.",
+      "w": "drive",
+      "p": "/draɪv/",
+      "m": "驾驶"
+    },
+    {
+      "pos": "n.",
+      "w": "driving",
+      "p": "/ˈdraɪvɪŋ/",
+      "m": "驾驶"
+    },
+    {
+      "pos": "n.",
+      "w": "passenger",
+      "p": "/ˈpæsɪndʒə/",
+      "m": "乘客"
+    },
+    {
+      "pos": "n.",
+      "w": "taxi",
+      "p": "/ˈtæksi/",
+      "m": "出租车"
+    },
+    {
+      "pos": "n.",
+      "w": "licence",
+      "p": "/ˈlaɪsns/",
+      "m": "驾照"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bus driver",
+      "meaning": "公交司机"
+    },
+    {
+      "pattern": "taxi driver",
+      "meaning": "出租车司机"
+    },
+    {
+      "pattern": "safe driver",
+      "meaning": "安全的司机"
+    },
+    {
+      "pattern": "driver licence",
+      "meaning": "驾照"
+    },
+    {
+      "pattern": "drunk driver",
+      "meaning": "醉驾者"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} stopped at the red light.",
+      "cn": "司机在红灯前停下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} keeps his eyes on the road.",
+      "cn": "好司机眼睛不离路面。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The taxi {{w}} was very friendly.",
+      "cn": "出租车司机很友好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bus {{w}}s work long hours.",
+      "cn": "公交司机工作时间很长。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "drive 去 e 加 er",
+      "text": "driver 不是 driveer。",
+      "wrong": "driveer",
+      "right": "driver"
+    },
+    {
+      "tip": "驾照是 licence",
+      "text": "英式拼 licence 美式 license。",
+      "wrong": "driver book",
+      "right": "driving licence"
+    },
+    {
+      "tip": "别把 driver 当动词",
+      "text": "动词是 drive。",
+      "wrong": "He drivers the car",
+      "right": "He drives the car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "driver",
+        "司机",
+        "a bus driver"
+      ],
+      [
+        "drive",
+        "驾驶",
+        "drive a car"
+      ],
+      [
+        "pilot",
+        "飞行员",
+        "an airline pilot"
+      ],
+      [
+        "rider",
+        "骑手",
+        "a bike rider"
+      ],
+      [
+        "passenger",
+        "乘客",
+        "a tired passenger"
+      ]
+    ],
+    "chant": "司机 driver，驾驶 drive，飞行员 pilot，骑手 rider，乘客 passenger。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ stopped at the red light.",
+      "answer": "driver",
+      "hint": "司机"
+    },
+    {
+      "sentence": "A good ___ keeps his eyes on the road.",
+      "answer": "driver",
+      "hint": "司机"
+    },
+    {
+      "sentence": "The taxi ___ was very friendly.",
+      "answer": "driver",
+      "hint": "司机"
+    },
+    {
+      "sentence": "Bus ___s work long hours.",
+      "answer": "driver",
+      "hint": "司机"
+    },
+    {
+      "sentence": "He got his driving ___ last month.",
+      "answer": "licence",
+      "hint": "驾照"
+    }
+  ],
+  "review": [
+    "复述握方向盘开车的画面",
+    "记 drive + -er 人",
+    "驾照是 driving licence",
+    "区分 driver / drive"
+  ],
+  "writeSample": "The {{w}} stopped at the red light."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "special",
+  "ipaUK": "ˈspeʃl",
+  "ipaUS": "ˈspeʃl",
+  "pos": "adj.",
+  "gloss": "特别的 · 专门的",
+  "skin": {
+    "name": "特别的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "speci（种类）+ -al",
+    "origin": "属于单独这一类",
+    "sense": "画面里孩子扒开一只宝箱"
+  },
+  "scene": {
+    "main": "孩子蹲在房间地毯上，打开一只装满彩色小物件的宝箱，猫在旁边探头",
+    "sub": "单独这一类",
+    "template": "special",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "special",
+      "p": "/ˈspeʃl/",
+      "m": "特别的"
+    },
+    {
+      "pos": "adv.",
+      "w": "specially",
+      "p": "/ˈspeʃəli/",
+      "m": "专门地"
+    },
+    {
+      "pos": "n.",
+      "w": "specialist",
+      "p": "/ˈspeʃəlɪst/",
+      "m": "专家"
+    },
+    {
+      "pos": "n.",
+      "w": "species",
+      "p": "/ˈspiːʃiːz/",
+      "m": "物种"
+    },
+    {
+      "pos": "adj.",
+      "w": "ordinary",
+      "p": "/ˈɔːdnri/",
+      "m": "普通的"
+    },
+    {
+      "pos": "adj.",
+      "w": "particular",
+      "p": "/pəˈtɪkjələ/",
+      "m": "特定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a special day",
+      "meaning": "特别的一天"
+    },
+    {
+      "pattern": "special offer",
+      "meaning": "特价"
+    },
+    {
+      "pattern": "nothing special",
+      "meaning": "没什么特别"
+    },
+    {
+      "pattern": "special needs",
+      "meaning": "特殊需求"
+    },
+    {
+      "pattern": "special attention",
+      "meaning": "特别注意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Today is a {{w}} day for her.",
+      "cn": "今天对她是个特别的日子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This box holds {{w}} gifts.",
+      "cn": "这只箱子装着特别的礼物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there anything {{w}} tonight?",
+      "cn": "今晚有什么特别的吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These children need {{w}} care.",
+      "cn": "这些孩子需要特别的照顾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "special 是形容词",
+      "text": "副词用 specially。",
+      "wrong": "He came special.",
+      "right": "He came specially."
+    },
+    {
+      "tip": "especial 几乎不用",
+      "text": "用 special 即可。",
+      "wrong": "an especial day",
+      "right": "a special day"
+    },
+    {
+      "tip": "special 不接 than",
+      "text": "没有比较级。",
+      "wrong": "more special than",
+      "right": "more unusual than"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "special",
+        "特别的",
+        "a special day"
+      ],
+      [
+        "particular",
+        "特定的",
+        "a particular case"
+      ],
+      [
+        "unusual",
+        "不同寻常的",
+        "an unusual sight"
+      ],
+      [
+        "ordinary",
+        "普通的",
+        "an ordinary day"
+      ],
+      [
+        "unique",
+        "独特的",
+        "a unique style"
+      ]
+    ],
+    "chant": "特别 special，特定 particular，不寻常 unusual，独特 unique。"
+  },
+  "fills": [
+    {
+      "sentence": "Today is a ___ day for her.",
+      "answer": "special",
+      "hint": "特别"
+    },
+    {
+      "sentence": "This box holds ___ gifts.",
+      "answer": "special",
+      "hint": "特别的"
+    },
+    {
+      "sentence": "Is there anything ___ tonight?",
+      "answer": "special",
+      "hint": "特别"
+    },
+    {
+      "sentence": "These children need ___ care.",
+      "answer": "special",
+      "hint": "特别"
+    },
+    {
+      "sentence": "He has a ___ talent for music.",
+      "answer": "special",
+      "hint": "特殊"
+    }
+  ],
+  "review": [
+    "复述打开宝箱的画面",
+    "记 speci 种类 + -al",
+    "副词 specially",
+    "especial 几乎不用"
+  ],
+  "writeSample": "Today is a {{w}} day for her."
+}

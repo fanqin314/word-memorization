@@ -1,0 +1,204 @@
+{
+  "word": "practise",
+  "ipaUK": "ˈpræktɪs",
+  "ipaUS": "ˈpræktɪs",
+  "pos": "v.",
+  "gloss": "练习 · 实践",
+  "skin": {
+    "name": "练习",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "practice（希腊 praktike 实行）",
+    "origin": "一遍遍做同一件事",
+    "sense": "画面里一遍遍重复同一个音"
+  },
+  "scene": {
+    "main": "女孩站在谱架前拉小提琴，老师半蹲在旁听，手跟着打拍子",
+    "sub": "一遍遍做同一件事",
+    "template": "practise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "practise",
+      "p": "/ˈpræktɪs/",
+      "m": "练习"
+    },
+    {
+      "pos": "n.",
+      "w": "practice",
+      "p": "/ˈpræktɪs/",
+      "m": "练习"
+    },
+    {
+      "pos": "adj.",
+      "w": "practical",
+      "p": "/ˈpræktɪkl/",
+      "m": "实用的"
+    },
+    {
+      "pos": "adv.",
+      "w": "practically",
+      "p": "/ˈpræktɪkli/",
+      "m": "几乎"
+    },
+    {
+      "pos": "v.",
+      "w": "train",
+      "p": "/treɪn/",
+      "m": "训练"
+    },
+    {
+      "pos": "n.",
+      "w": "drill",
+      "p": "/drɪl/",
+      "m": "操练"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "practise doing",
+      "meaning": "练习做"
+    },
+    {
+      "pattern": "practise the piano",
+      "meaning": "练琴"
+    },
+    {
+      "pattern": "in practice",
+      "meaning": "实践中"
+    },
+    {
+      "pattern": "put into practice",
+      "meaning": "付诸实践"
+    },
+    {
+      "pattern": "practice makes perfect",
+      "meaning": "熟能生巧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s the violin every day.",
+      "cn": "她每天练小提琴。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You need to {{w}} speaking English.",
+      "cn": "你需要练习说英语。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Practice makes perfect, as they say.",
+      "cn": "正如人们所说，熟能生巧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put the idea into practice.",
+      "cn": "他把这个想法付诸实践。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式动词 practise 名词 practice",
+      "text": "美式统一 practice。",
+      "wrong": "to practice (UK verb)",
+      "right": "to practise"
+    },
+    {
+      "tip": "practise doing 接动名词",
+      "text": "不接不定式。",
+      "wrong": "practise to swim",
+      "right": "practise swimming"
+    },
+    {
+      "tip": "practical 是形容词",
+      "text": "实用的用 practical。",
+      "wrong": "a practise plan",
+      "right": "a practical plan"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "practise",
+        "练习",
+        "practise speaking"
+      ],
+      [
+        "train",
+        "训练",
+        "train hard"
+      ],
+      [
+        "drill",
+        "操练",
+        "a fire drill"
+      ],
+      [
+        "exercise",
+        "锻炼",
+        "do exercise"
+      ],
+      [
+        "repeat",
+        "重复",
+        "repeat after me"
+      ]
+    ],
+    "chant": "练习 practise，训练 train，操练 drill，锻炼 exercise。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s the violin every day.",
+      "answer": "practise",
+      "hint": "练习(三单)"
+    },
+    {
+      "sentence": "You need to ___ speaking English.",
+      "answer": "practise",
+      "hint": "练习"
+    },
+    {
+      "sentence": "Practice makes perfect, as they say.",
+      "answer": "practice",
+      "hint": "练习(名词)"
+    },
+    {
+      "sentence": "He put the idea into ___.",
+      "answer": "practice",
+      "hint": "实践"
+    },
+    {
+      "sentence": "They ___d the song many times.",
+      "answer": "practise",
+      "hint": "练习(过去式)"
+    }
+  ],
+  "review": [
+    "复述跟老师拉琴的画面",
+    "记 praktike 实行",
+    "英式 practise 动词",
+    "practise doing 走动名词"
+  ],
+  "writeSample": "She {{w}}s the violin every day."
+}

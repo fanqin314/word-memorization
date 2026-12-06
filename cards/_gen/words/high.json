@@ -1,0 +1,204 @@
+{
+  "word": "high",
+  "ipaUK": "haɪ",
+  "ipaUS": "haɪ",
+  "pos": "adj.",
+  "gloss": "高的 · 高度的",
+  "skin": {
+    "name": "高的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "high（古英语 heah 高）",
+    "origin": "离地面远",
+    "sense": "画面里踮脚去够上层的架子"
+  },
+  "scene": {
+    "main": "厨房里女人踩在小凳上踮起脚，手往上伸去够最上层的架子",
+    "sub": "离地面远",
+    "template": "high",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "high",
+      "p": "/haɪ/",
+      "m": "高的"
+    },
+    {
+      "pos": "adv.",
+      "w": "high",
+      "p": "/haɪ/",
+      "m": "高高地"
+    },
+    {
+      "pos": "n.",
+      "w": "height",
+      "p": "/haɪt/",
+      "m": "高度"
+    },
+    {
+      "pos": "adj.",
+      "w": "higher",
+      "p": "/ˈhaɪə/",
+      "m": "更高的"
+    },
+    {
+      "pos": "adj.",
+      "w": "low",
+      "p": "/ləʊ/",
+      "m": "低的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tall",
+      "p": "/tɔːl/",
+      "m": "高个的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "high price",
+      "meaning": "高价"
+    },
+    {
+      "pattern": "high school",
+      "meaning": "中学"
+    },
+    {
+      "pattern": "high quality",
+      "meaning": "高质量"
+    },
+    {
+      "pattern": "high speed",
+      "meaning": "高速"
+    },
+    {
+      "pattern": "high up",
+      "meaning": "在高处"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The wall is too {{w}} to climb.",
+      "cn": "这墙太高爬不上去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Prices are {{w}} in this city.",
+      "cn": "这座城市物价很高。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He studies at a {{w}} school.",
+      "cn": "他在一所中学读书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bird flew {{w}} above us.",
+      "cn": "鸟在我们头顶高高飞过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "high 指物 tall 指人",
+      "text": "人高用 tall。",
+      "wrong": "He is very high.",
+      "right": "He is very tall."
+    },
+    {
+      "tip": "名词是 height",
+      "text": "高度用 height。",
+      "wrong": "the high of the wall",
+      "right": "the height of the wall"
+    },
+    {
+      "tip": "high school 是中学",
+      "text": "不是\"高等学校\"。",
+      "wrong": "high school university",
+      "right": "high school"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "high",
+        "高的",
+        "a high wall"
+      ],
+      [
+        "tall",
+        "高个的",
+        "a tall boy"
+      ],
+      [
+        "low",
+        "低的",
+        "a low price"
+      ],
+      [
+        "deep",
+        "深的",
+        "a deep river"
+      ],
+      [
+        "height",
+        "高度",
+        "the height of"
+      ]
+    ],
+    "chant": "高 high，人高 tall，低 low，深 deep。"
+  },
+  "fills": [
+    {
+      "sentence": "The wall is too ___ to climb.",
+      "answer": "high",
+      "hint": "高"
+    },
+    {
+      "sentence": "Prices are ___ in this city.",
+      "answer": "high",
+      "hint": "高"
+    },
+    {
+      "sentence": "He studies at a ___ school.",
+      "answer": "high",
+      "hint": "中"
+    },
+    {
+      "sentence": "The bird flew ___ above us.",
+      "answer": "high",
+      "hint": "高"
+    },
+    {
+      "sentence": "The shelf is too ___ for me.",
+      "answer": "high",
+      "hint": "高"
+    }
+  ],
+  "review": [
+    "复述踮脚够架子的画面",
+    "记 heah 高",
+    "人高用 tall",
+    "名词是 height"
+  ],
+  "writeSample": "The wall is too {{w}} to climb."
+}

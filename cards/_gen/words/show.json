@@ -1,0 +1,204 @@
+{
+  "word": "show",
+  "ipaUK": "ʃəʊ",
+  "ipaUS": "ʃoʊ",
+  "pos": "v.",
+  "gloss": "展示 · 显示 · 演出",
+  "skin": {
+    "name": "展示",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "show（古英语 sceawian 看）",
+    "origin": "把东西摆到人眼前",
+    "sense": "画面里端着碗让孩子看"
+  },
+  "scene": {
+    "main": "孩子捧着一只碗凑到妈妈面前，仰头让她看碗里的东西",
+    "sub": "摆到人眼前",
+    "template": "show",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "show",
+      "p": "/ʃəʊ/",
+      "m": "展示"
+    },
+    {
+      "pos": "n.",
+      "w": "show",
+      "p": "/ʃəʊ/",
+      "m": "演出"
+    },
+    {
+      "pos": "v.",
+      "w": "showed",
+      "p": "/ʃəʊd/",
+      "m": "展示(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "shown",
+      "p": "/ʃəʊn/",
+      "m": "展示(过去分词)"
+    },
+    {
+      "pos": "v.",
+      "w": "display",
+      "p": "/dɪˈspleɪ/",
+      "m": "陈列"
+    },
+    {
+      "pos": "v.",
+      "w": "demonstrate",
+      "p": "/ˈdemənstreɪt/",
+      "m": "演示"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "show sb sth",
+      "meaning": "给某人看某物"
+    },
+    {
+      "pattern": "show off",
+      "meaning": "炫耀"
+    },
+    {
+      "pattern": "show up",
+      "meaning": "出现"
+    },
+    {
+      "pattern": "TV show",
+      "meaning": "电视节目"
+    },
+    {
+      "pattern": "show interest",
+      "meaning": "表现出兴趣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} me your new phone.",
+      "cn": "请给我看看你的新手机。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The results {{w}} a clear change.",
+      "cn": "结果显示明显的变化。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} begins at eight.",
+      "cn": "演出八点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed up late for the class.",
+      "cn": "他上课来晚了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去分词是 shown",
+      "text": "不是 showed。",
+      "wrong": "has showed",
+      "right": "has shown"
+    },
+    {
+      "tip": "show sb sth 双宾",
+      "text": "也可 show sth to sb。",
+      "wrong": "show to me it",
+      "right": "show me it"
+    },
+    {
+      "tip": "show off 是炫耀",
+      "text": "不是\"展示出来\"。",
+      "wrong": "show out his car",
+      "right": "show off his car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "show",
+        "展示",
+        "show me the way"
+      ],
+      [
+        "display",
+        "陈列",
+        "display goods"
+      ],
+      [
+        "demonstrate",
+        "演示",
+        "demonstrate how"
+      ],
+      [
+        "exhibit",
+        "展出",
+        "exhibit paintings"
+      ],
+      [
+        "reveal",
+        "揭示",
+        "reveal the truth"
+      ]
+    ],
+    "chant": "展示 show，陈列 display，演示 demonstrate，揭示 reveal。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ me your new phone.",
+      "answer": "show",
+      "hint": "展示"
+    },
+    {
+      "sentence": "The results ___ a clear change.",
+      "answer": "show",
+      "hint": "显示"
+    },
+    {
+      "sentence": "The ___ begins at eight.",
+      "answer": "show",
+      "hint": "演出"
+    },
+    {
+      "sentence": "He ___ed up late for the class.",
+      "answer": "show",
+      "hint": "出现(过去式)"
+    },
+    {
+      "sentence": "She ___ed me how to cook it.",
+      "answer": "show",
+      "hint": "演示(过去式)"
+    }
+  ],
+  "review": [
+    "复述端碗给妈妈看的画面",
+    "记 sceawian 看",
+    "过去分词 shown",
+    "show off 是炫耀"
+  ],
+  "writeSample": "Please {{w}} me your new phone."
+}

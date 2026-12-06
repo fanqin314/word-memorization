@@ -1,0 +1,204 @@
+{
+  "word": "turn",
+  "ipaUK": "tɜːn",
+  "ipaUS": "tɜːrn",
+  "pos": "v.",
+  "gloss": "转动 · 转向 · 变成",
+  "skin": {
+    "name": "转动",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "turn（拉丁 tornare 车旋）",
+    "origin": "绕着轴把东西拧过去",
+    "sense": "画面里手握门把一转"
+  },
+  "scene": {
+    "main": "一只手伸向木门，握住黄铜门把轻轻一拧，门缝开了",
+    "sub": "绕轴拧过去",
+    "template": "turn",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "turn",
+      "p": "/tɜːn/",
+      "m": "转动"
+    },
+    {
+      "pos": "n.",
+      "w": "turn",
+      "p": "/tɜːn/",
+      "m": "轮次"
+    },
+    {
+      "pos": "n.",
+      "w": "turning",
+      "p": "/ˈtɜːnɪŋ/",
+      "m": "转弯处"
+    },
+    {
+      "pos": "v.",
+      "w": "rotate",
+      "p": "/rəʊˈteɪt/",
+      "m": "旋转"
+    },
+    {
+      "pos": "v.",
+      "w": "spin",
+      "p": "/spɪn/",
+      "m": "急转"
+    },
+    {
+      "pos": "n.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "改变"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "turn on",
+      "meaning": "打开"
+    },
+    {
+      "pattern": "turn off",
+      "meaning": "关闭"
+    },
+    {
+      "pattern": "turn around",
+      "meaning": "转身"
+    },
+    {
+      "pattern": "turn into",
+      "meaning": "变成"
+    },
+    {
+      "pattern": "in turn",
+      "meaning": "依次"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} off the light.",
+      "cn": "请把灯关掉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed the key and opened the door.",
+      "cn": "他转动钥匙开了门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} left at the next corner.",
+      "cn": "下个路口左转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Water {{w}}s into ice below zero.",
+      "cn": "零度以下水会变成冰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "turn on 是打开电器",
+      "text": "不是\"转向\"。",
+      "wrong": "turn on the corner",
+      "right": "turn at the corner"
+    },
+    {
+      "tip": "turn into 是变成",
+      "text": "不是\"转进去\"。",
+      "wrong": "turn in ice",
+      "right": "turn into ice"
+    },
+    {
+      "tip": "turn 可作名词",
+      "text": "轮次用 turn。",
+      "wrong": "It is my turning",
+      "right": "It is my turn"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "turn",
+        "转动",
+        "turn the key"
+      ],
+      [
+        "rotate",
+        "旋转",
+        "rotate the wheel"
+      ],
+      [
+        "spin",
+        "急转",
+        "spin around"
+      ],
+      [
+        "switch",
+        "切换",
+        "switch on"
+      ],
+      [
+        "become",
+        "变成",
+        "become cold"
+      ]
+    ],
+    "chant": "转动 turn，旋转 rotate，急转 spin，切换 switch。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ off the light.",
+      "answer": "turn",
+      "hint": "关"
+    },
+    {
+      "sentence": "He ___ed the key and opened the door.",
+      "answer": "turn",
+      "hint": "转(过去式)"
+    },
+    {
+      "sentence": "___ left at the next corner.",
+      "answer": "Turn",
+      "hint": "转"
+    },
+    {
+      "sentence": "Water ___s into ice below zero.",
+      "answer": "turn",
+      "hint": "变成(三单)"
+    },
+    {
+      "sentence": "It is your ___ to speak.",
+      "answer": "turn",
+      "hint": "轮次"
+    }
+  ],
+  "review": [
+    "复述拧门把的画面",
+    "记 tornare 车旋",
+    "turn on 是打开",
+    "turn into 是变成"
+  ],
+  "writeSample": "Please {{w}} off the light."
+}

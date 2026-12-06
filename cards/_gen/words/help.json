@@ -1,0 +1,204 @@
+{
+  "word": "help",
+  "ipaUK": "help",
+  "ipaUS": "help",
+  "pos": "v.",
+  "gloss": "帮助 · 有助于",
+  "skin": {
+    "name": "帮助",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "help（古英语 helpan 援助）",
+    "origin": "把手伸过去分担一点",
+    "sense": "画面里两人抬着箱子进门"
+  },
+  "scene": {
+    "main": "一个人在后面抬着纸箱，另一个人拉开门让他们进屋",
+    "sub": "伸手分担一点",
+    "template": "help",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "help",
+      "p": "/help/",
+      "m": "帮助"
+    },
+    {
+      "pos": "n.",
+      "w": "help",
+      "p": "/help/",
+      "m": "帮助"
+    },
+    {
+      "pos": "adj.",
+      "w": "helpful",
+      "p": "/ˈhelpfl/",
+      "m": "有帮助的"
+    },
+    {
+      "pos": "adj.",
+      "w": "helpless",
+      "p": "/ˈhelpləs/",
+      "m": "无助的"
+    },
+    {
+      "pos": "n.",
+      "w": "helper",
+      "p": "/ˈhelpə/",
+      "m": "帮手"
+    },
+    {
+      "pos": "v.",
+      "w": "assist",
+      "p": "/əˈsɪst/",
+      "m": "协助"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "help sb do",
+      "meaning": "帮某人做"
+    },
+    {
+      "pattern": "help with",
+      "meaning": "帮助做"
+    },
+    {
+      "pattern": "ask for help",
+      "meaning": "求助"
+    },
+    {
+      "pattern": "can not help doing",
+      "meaning": "忍不住"
+    },
+    {
+      "pattern": "be of help",
+      "meaning": "有帮助"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} me carry this box?",
+      "cn": "你能帮我搬这个箱子吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading {{w}}s us think clearly.",
+      "cn": "阅读有助于我们清晰思考。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thank you for your {{w}}.",
+      "cn": "谢谢你的帮助。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the old lady cross the road.",
+      "cn": "他帮老太太过了马路。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "help sb do 不加 to",
+      "text": "也可加 to，但通常不加。",
+      "wrong": "help me to carrying",
+      "right": "help me carry"
+    },
+    {
+      "tip": "can not help doing",
+      "text": "忍不住用动名词。",
+      "wrong": "can not help to laugh",
+      "right": "can not help laughing"
+    },
+    {
+      "tip": "名词 help 不可数",
+      "text": "不说 a help。",
+      "wrong": "a great help of you",
+      "right": "a great help"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "help",
+        "帮助",
+        "help sb do"
+      ],
+      [
+        "assist",
+        "协助",
+        "assist sb with"
+      ],
+      [
+        "support",
+        "支持",
+        "support a plan"
+      ],
+      [
+        "aid",
+        "援助",
+        "foreign aid"
+      ],
+      [
+        "serve",
+        "服务",
+        "serve guests"
+      ]
+    ],
+    "chant": "帮助 help，协助 assist，支持 support，援助 aid。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ me carry this box?",
+      "answer": "help",
+      "hint": "帮"
+    },
+    {
+      "sentence": "Reading ___s us think clearly.",
+      "answer": "help",
+      "hint": "有助于"
+    },
+    {
+      "sentence": "Thank you for your ___.",
+      "answer": "help",
+      "hint": "帮助"
+    },
+    {
+      "sentence": "He ___ed the old lady cross the road.",
+      "answer": "help",
+      "hint": "帮(过去式)"
+    },
+    {
+      "sentence": "She could not ___ laughing.",
+      "answer": "help",
+      "hint": "忍不住"
+    }
+  ],
+  "review": [
+    "复述抬箱子进门的画面",
+    "记 helpan 援助",
+    "help sb do 不加 to",
+    "名词不可数"
+  ],
+  "writeSample": "Can you {{w}} me carry this box?"
+}

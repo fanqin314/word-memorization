@@ -1,0 +1,204 @@
+{
+  "word": "quick",
+  "ipaUK": "kwɪk",
+  "ipaUS": "kwɪk",
+  "pos": "adj.",
+  "gloss": "快的 · 敏捷的",
+  "skin": {
+    "name": "快的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "quick（古英语 cwic 活）",
+    "origin": "活着的那股劲，一触就动",
+    "sense": "画面里一伸手就到眼前"
+  },
+  "scene": {
+    "main": "女人从桌边一下子探身过去，手已经抓到桌上的东西，身子还斜着",
+    "sub": "一触就动的那股劲",
+    "template": "quick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "quick",
+      "p": "/kwɪk/",
+      "m": "快的"
+    },
+    {
+      "pos": "adv.",
+      "w": "quickly",
+      "p": "/ˈkwɪkli/",
+      "m": "快速地"
+    },
+    {
+      "pos": "v.",
+      "w": "quicken",
+      "p": "/ˈkwɪkən/",
+      "m": "加快"
+    },
+    {
+      "pos": "adj.",
+      "w": "fast",
+      "p": "/fɑːst/",
+      "m": "快的"
+    },
+    {
+      "pos": "adj.",
+      "w": "rapid",
+      "p": "/ˈræpɪd/",
+      "m": "迅速的"
+    },
+    {
+      "pos": "adj.",
+      "w": "slow",
+      "p": "/sləʊ/",
+      "m": "慢的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a quick look",
+      "meaning": "快速一瞥"
+    },
+    {
+      "pattern": "quick to do",
+      "meaning": "做…很快"
+    },
+    {
+      "pattern": "quick answer",
+      "meaning": "迅速回答"
+    },
+    {
+      "pattern": "in quick succession",
+      "meaning": "接连地"
+    },
+    {
+      "pattern": "a quick meal",
+      "meaning": "快餐"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} learner.",
+      "cn": "她学东西很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He gave a {{w}} answer to the question.",
+      "cn": "他迅速回答了那个问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let us have a {{w}} lunch.",
+      "cn": "我们吃个简单的午饭吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor was {{w}} to arrive.",
+      "cn": "医生很快就到了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "quick 是形容词",
+      "text": "副词用 quickly。",
+      "wrong": "He runs quick.",
+      "right": "He runs quickly."
+    },
+    {
+      "tip": "quick 与 fast 略不同",
+      "text": "fast 侧重速度，quick 侧重时间短。",
+      "wrong": "a fast answer",
+      "right": "a quick answer"
+    },
+    {
+      "tip": "比较级 quicker",
+      "text": "不是 more quick。",
+      "wrong": "more quick",
+      "right": "quicker"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "quick",
+        "快的",
+        "a quick reply"
+      ],
+      [
+        "fast",
+        "快的",
+        "a fast car"
+      ],
+      [
+        "rapid",
+        "迅速的",
+        "rapid growth"
+      ],
+      [
+        "swift",
+        "敏捷的",
+        "a swift move"
+      ],
+      [
+        "slow",
+        "慢的",
+        "slow traffic"
+      ]
+    ],
+    "chant": "快 quick，快 fast，迅速 rapid，敏捷 swift。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a ___ learner.",
+      "answer": "quick",
+      "hint": "快"
+    },
+    {
+      "sentence": "He gave a ___ answer to the question.",
+      "answer": "quick",
+      "hint": "快"
+    },
+    {
+      "sentence": "Let us have a ___ lunch.",
+      "answer": "quick",
+      "hint": "简单"
+    },
+    {
+      "sentence": "The doctor was ___ to arrive.",
+      "answer": "quick",
+      "hint": "快"
+    },
+    {
+      "sentence": "He walked ___ly to the door.",
+      "answer": "quick",
+      "hint": "快速"
+    }
+  ],
+  "review": [
+    "复述探身抓东西的画面",
+    "记 cwic 活",
+    "副词 quickly",
+    "比较级 quicker"
+  ],
+  "writeSample": "She is a {{w}} learner."
+}

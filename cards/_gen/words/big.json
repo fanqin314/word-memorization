@@ -1,0 +1,204 @@
+{
+  "word": "big",
+  "ipaUK": "bɪɡ",
+  "ipaUS": "bɪɡ",
+  "pos": "adj.",
+  "gloss": "大的 · 大量的",
+  "skin": {
+    "name": "大的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "big（13 世纪出现，来源不明）",
+    "origin": "体量往外撑开",
+    "sense": "画面里南瓜大过人膝盖"
+  },
+  "scene": {
+    "main": "菜地里女孩站在一堆橙红大南瓜中间，南瓜快到她腰",
+    "sub": "体量往外撑开",
+    "template": "big",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "big",
+      "p": "/bɪɡ/",
+      "m": "大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bigger",
+      "p": "/ˈbɪɡə/",
+      "m": "更大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "biggest",
+      "p": "/ˈbɪɡɪst/",
+      "m": "最大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "large",
+      "p": "/lɑːdʒ/",
+      "m": "大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "huge",
+      "p": "/hjuːdʒ/",
+      "m": "巨大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "small",
+      "p": "/smɔːl/",
+      "m": "小的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a big city",
+      "meaning": "大城市"
+    },
+    {
+      "pattern": "big deal",
+      "meaning": "大事"
+    },
+    {
+      "pattern": "big enough",
+      "meaning": "足够大"
+    },
+    {
+      "pattern": "big change",
+      "meaning": "大变化"
+    },
+    {
+      "pattern": "big difference",
+      "meaning": "大差别"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in a {{w}} city.",
+      "cn": "他们住在一座大城市。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "That pumpkin is really {{w}}.",
+      "cn": "那个南瓜真大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} difference between them.",
+      "cn": "它们之间有很大差别。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The box is too {{w}} for the car.",
+      "cn": "这箱子对车来说太大了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级双写 g",
+      "text": "bigger 有两个 g。",
+      "wrong": "biger",
+      "right": "bigger"
+    },
+    {
+      "tip": "big 多指体量",
+      "text": "抽象规模常用 great。",
+      "wrong": "a big success",
+      "right": "a great success"
+    },
+    {
+      "tip": "big enough 语序",
+      "text": "enough 放形容词后。",
+      "wrong": "enough big",
+      "right": "big enough"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "big",
+        "大的",
+        "a big box"
+      ],
+      [
+        "large",
+        "大的",
+        "a large room"
+      ],
+      [
+        "huge",
+        "巨大的",
+        "a huge crowd"
+      ],
+      [
+        "great",
+        "伟大的",
+        "a great man"
+      ],
+      [
+        "giant",
+        "巨型",
+        "a giant tree"
+      ]
+    ],
+    "chant": "大 big，大 large，巨大 huge，伟大 great。"
+  },
+  "fills": [
+    {
+      "sentence": "They live in a ___ city.",
+      "answer": "big",
+      "hint": "大"
+    },
+    {
+      "sentence": "That pumpkin is really ___.",
+      "answer": "big",
+      "hint": "大"
+    },
+    {
+      "sentence": "There is a ___ difference between them.",
+      "answer": "big",
+      "hint": "大"
+    },
+    {
+      "sentence": "The box is too ___ for the car.",
+      "answer": "big",
+      "hint": "大"
+    },
+    {
+      "sentence": "He made a ___ mistake.",
+      "answer": "big",
+      "hint": "大"
+    }
+  ],
+  "review": [
+    "复述南瓜地里的画面",
+    "记 13 世纪来源不明",
+    "比较级双写 g：bigger",
+    "区分 big / large"
+  ],
+  "writeSample": "They live in a {{w}} city."
+}

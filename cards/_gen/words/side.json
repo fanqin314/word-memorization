@@ -1,0 +1,204 @@
+{
+  "word": "side",
+  "ipaUK": "saɪd",
+  "ipaUS": "saɪd",
+  "pos": "n.",
+  "gloss": "旁边 · 侧面 · 一边",
+  "skin": {
+    "name": "旁边",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "side（古英语 side 边）",
+    "origin": "贴着整体的一条边",
+    "sense": "画面里孩子贴在大柜子旁边"
+  },
+  "scene": {
+    "main": "孩子站在一只高大木柜旁边，手扶着柜边，一只猫蹲在柜顶上",
+    "sub": "贴着整体的一条边",
+    "template": "side",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "side",
+      "p": "/saɪd/",
+      "m": "旁边"
+    },
+    {
+      "pos": "adj.",
+      "w": "side",
+      "p": "/saɪd/",
+      "m": "侧面的"
+    },
+    {
+      "pos": "adv.",
+      "w": "beside",
+      "p": "/bɪˈsaɪd/",
+      "m": "在旁边"
+    },
+    {
+      "pos": "adv.",
+      "w": "sideways",
+      "p": "/ˈsaɪdweɪz/",
+      "m": "侧向地"
+    },
+    {
+      "pos": "n.",
+      "w": "edge",
+      "p": "/edʒ/",
+      "m": "边缘"
+    },
+    {
+      "pos": "n.",
+      "w": "aspect",
+      "p": "/ˈæspekt/",
+      "m": "方面"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the other side",
+      "meaning": "另一边"
+    },
+    {
+      "pattern": "side by side",
+      "meaning": "并排"
+    },
+    {
+      "pattern": "both sides",
+      "meaning": "双方"
+    },
+    {
+      "pattern": "by the side of",
+      "meaning": "在…旁边"
+    },
+    {
+      "pattern": "take sides",
+      "meaning": "站队"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cat sat by the {{w}} of the box.",
+      "cn": "猫坐在箱子旁边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They walked {{w}} by {{w}}.",
+      "cn": "他们并肩走着。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Look at the other {{w}} of the street.",
+      "cn": "看街道另一边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Both {{w}}s agreed on the plan.",
+      "cn": "双方都同意了该计划。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beside 是介词\"在…旁\"",
+      "text": "side 是名词。",
+      "wrong": "He stood side me.",
+      "right": "He stood beside me."
+    },
+    {
+      "tip": "on the side of 是\"在…一侧\"",
+      "text": "不是\"旁边\"。",
+      "wrong": "in the side",
+      "right": "on the side"
+    },
+    {
+      "tip": "side by side 不加冠词",
+      "text": "固定搭配。",
+      "wrong": "the side by the side",
+      "right": "side by side"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "side",
+        "旁边",
+        "by the side of"
+      ],
+      [
+        "beside",
+        "在旁边",
+        "sit beside me"
+      ],
+      [
+        "edge",
+        "边缘",
+        "the edge of a table"
+      ],
+      [
+        "aspect",
+        "方面",
+        "a key aspect"
+      ],
+      [
+        "direction",
+        "方向",
+        "the other direction"
+      ]
+    ],
+    "chant": "旁边 side，在旁边 beside，边缘 edge，方面 aspect。"
+  },
+  "fills": [
+    {
+      "sentence": "The cat sat by the ___ of the box.",
+      "answer": "side",
+      "hint": "旁边"
+    },
+    {
+      "sentence": "They walked ___ by ___.",
+      "answer": "side",
+      "hint": "并排"
+    },
+    {
+      "sentence": "Look at the other ___ of the street.",
+      "answer": "side",
+      "hint": "一边"
+    },
+    {
+      "sentence": "Both ___s agreed on the plan.",
+      "answer": "side",
+      "hint": "双方"
+    },
+    {
+      "sentence": "He stood at my ___.",
+      "answer": "side",
+      "hint": "旁边"
+    }
+  ],
+  "review": [
+    "复述孩子站柜子旁的画面",
+    "记 side 边",
+    "beside 是介词",
+    "side by side 并排"
+  ],
+  "writeSample": "The cat sat by the {{w}} of the box."
+}

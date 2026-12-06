@@ -1,0 +1,204 @@
+{
+  "word": "small",
+  "ipaUK": "smɔːl",
+  "ipaUS": "smɔːl",
+  "pos": "adj.",
+  "gloss": "小的 · 少的",
+  "skin": {
+    "name": "小的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "small（古英语 smæl 细小）",
+    "origin": "占的地方不多",
+    "sense": "画面里桌上一只小碗"
+  },
+  "scene": {
+    "main": "木桌上摆着一只蓝花小碗，旁边是只大碗，小碗只占一角",
+    "sub": "占的地方不多",
+    "template": "small",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "small",
+      "p": "/smɔːl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "smaller",
+      "p": "/ˈsmɔːlə/",
+      "m": "更小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "smallest",
+      "p": "/ˈsmɔːlɪst/",
+      "m": "最小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "little",
+      "p": "/ˈlɪtl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tiny",
+      "p": "/ˈtaɪni/",
+      "m": "微小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "big",
+      "p": "/bɪɡ/",
+      "m": "大的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a small number of",
+      "meaning": "少量的"
+    },
+    {
+      "pattern": "small business",
+      "meaning": "小企业"
+    },
+    {
+      "pattern": "small talk",
+      "meaning": "闲聊"
+    },
+    {
+      "pattern": "in a small way",
+      "meaning": "小规模地"
+    },
+    {
+      "pattern": "small change",
+      "meaning": "零钱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This bowl is too {{w}} for soup.",
+      "cn": "这碗盛汤太小了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They live in a {{w}} village.",
+      "cn": "他们住在一个小村子里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Only a {{w}} number came.",
+      "cn": "只来了少数人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made {{w}} talk with the guests.",
+      "cn": "他和客人闲聊了几句。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "small 指尺寸 little 常带感情",
+      "text": "两者都可但 little 更主观。",
+      "wrong": "a little house 更亲昵",
+      "right": "a small house 更中性"
+    },
+    {
+      "tip": "比较级 smaller",
+      "text": "不是 more small。",
+      "wrong": "more small",
+      "right": "smaller"
+    },
+    {
+      "tip": "small 不修饰抽象好坏",
+      "text": "不用 small good。",
+      "wrong": "a small good news",
+      "right": "a little good news"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "small",
+        "小的",
+        "a small box"
+      ],
+      [
+        "little",
+        "小的",
+        "a little girl"
+      ],
+      [
+        "tiny",
+        "微小的",
+        "a tiny insect"
+      ],
+      [
+        "big",
+        "大的",
+        "a big house"
+      ],
+      [
+        "minor",
+        "次要的",
+        "a minor problem"
+      ]
+    ],
+    "chant": "小 small，小 little，微小 tiny，大 big。"
+  },
+  "fills": [
+    {
+      "sentence": "This bowl is too ___ for soup.",
+      "answer": "small",
+      "hint": "小"
+    },
+    {
+      "sentence": "They live in a ___ village.",
+      "answer": "small",
+      "hint": "小"
+    },
+    {
+      "sentence": "Only a ___ number came.",
+      "answer": "small",
+      "hint": "少"
+    },
+    {
+      "sentence": "He made ___ talk with the guests.",
+      "answer": "small",
+      "hint": "闲"
+    },
+    {
+      "sentence": "She has ___ hands.",
+      "answer": "small",
+      "hint": "小"
+    }
+  ],
+  "review": [
+    "复述桌上一大一小两碗的画面",
+    "记 smæl 细小",
+    "比较级 smaller",
+    "与 little 情感色彩不同"
+  ],
+  "writeSample": "This bowl is too {{w}} for soup."
+}

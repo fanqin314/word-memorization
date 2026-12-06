@@ -1,0 +1,204 @@
+{
+  "word": "west",
+  "ipaUK": "west",
+  "ipaUS": "west",
+  "pos": "n.",
+  "gloss": "西方 · 西边",
+  "skin": {
+    "name": "西方",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "west（古英语 west 西）",
+    "origin": "太阳沉下去那一侧",
+    "sense": "画面里落日正压在田野尽头"
+  },
+  "scene": {
+    "main": "男人一个人站在空旷的田野里，面对天边正在下落的太阳",
+    "sub": "太阳沉下去那一侧",
+    "template": "west",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西方"
+    },
+    {
+      "pos": "adj.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西部的"
+    },
+    {
+      "pos": "adj.",
+      "w": "western",
+      "p": "/ˈwestən/",
+      "m": "西方的"
+    },
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东方"
+    },
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南方"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北方"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the west",
+      "meaning": "在西部"
+    },
+    {
+      "pattern": "west of",
+      "meaning": "…以西"
+    },
+    {
+      "pattern": "the West",
+      "meaning": "西方世界"
+    },
+    {
+      "pattern": "west wind",
+      "meaning": "西风"
+    },
+    {
+      "pattern": "go west",
+      "meaning": "向西去"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun sets in the {{w}}.",
+      "cn": "太阳在西方落下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The village lies west of the river.",
+      "cn": "村子在河以西。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They drove {{w}} for two hours.",
+      "cn": "他们向西开了两小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}ern part is drier.",
+      "cn": "西部更干燥。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "the West 指西方世界",
+      "text": "大写表文化概念。",
+      "wrong": "the west countries",
+      "right": "the West"
+    },
+    {
+      "tip": "west of 不加 the",
+      "text": "方位短语直接接。",
+      "wrong": "the west of the river 也对",
+      "right": "west of the river"
+    },
+    {
+      "tip": "western 是形容词",
+      "text": "西部的用 western。",
+      "wrong": "west part",
+      "right": "western part"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "west",
+        "西方",
+        "in the west"
+      ],
+      [
+        "western",
+        "西方的",
+        "western food"
+      ],
+      [
+        "east",
+        "东方",
+        "in the east"
+      ],
+      [
+        "north",
+        "北方",
+        "in the north"
+      ],
+      [
+        "south",
+        "南方",
+        "in the south"
+      ]
+    ],
+    "chant": "西 west，东 east，南 south，北 north。"
+  },
+  "fills": [
+    {
+      "sentence": "The sun sets in the ___.",
+      "answer": "west",
+      "hint": "西方"
+    },
+    {
+      "sentence": "The village lies ___ of the river.",
+      "answer": "west",
+      "hint": "以西"
+    },
+    {
+      "sentence": "They drove ___ for two hours.",
+      "answer": "west",
+      "hint": "向西"
+    },
+    {
+      "sentence": "The ___ern part is drier.",
+      "answer": "west",
+      "hint": "西"
+    },
+    {
+      "sentence": "He comes from the ___ of China.",
+      "answer": "west",
+      "hint": "西部"
+    }
+  ],
+  "review": [
+    "复述田野看日落的画面",
+    "记 west 西",
+    "the West 指西方世界",
+    "western 是形容词"
+  ],
+  "writeSample": "The sun sets in the {{w}}."
+}

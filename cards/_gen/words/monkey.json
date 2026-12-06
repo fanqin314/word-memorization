@@ -1,0 +1,204 @@
+{
+  "word": "monkey",
+  "ipaUK": "ˈmʌŋki",
+  "ipaUS": "ˈmʌŋki",
+  "pos": "n.",
+  "gloss": "猴子 · 调皮鬼",
+  "skin": {
+    "name": "猴子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "monkey（中古英语 monkey 猴）",
+    "origin": "挂在枝上不肯下来的小东西",
+    "sense": "画面里吊在枝上摘桃"
+  },
+  "scene": {
+    "main": "一只猴子用尾巴挂在枝头，伸手去够藤上垂下的桃子，背后是海",
+    "sub": "挂在枝上的小东西",
+    "template": "monkey",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "monkey",
+      "p": "/ˈmʌŋki/",
+      "m": "猴子"
+    },
+    {
+      "pos": "n.",
+      "w": "monkeys",
+      "p": "/ˈmʌŋkiz/",
+      "m": "猴子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "ape",
+      "p": "/eɪp/",
+      "m": "猿"
+    },
+    {
+      "pos": "n.",
+      "w": "tail",
+      "p": "/teɪl/",
+      "m": "尾巴"
+    },
+    {
+      "pos": "v.",
+      "w": "climb",
+      "p": "/klaɪm/",
+      "m": "攀爬"
+    },
+    {
+      "pos": "n.",
+      "w": "banana",
+      "p": "/bəˈnɑːnə/",
+      "m": "香蕉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a little monkey",
+      "meaning": "小猴子"
+    },
+    {
+      "pattern": "monkey around",
+      "meaning": "瞎闹"
+    },
+    {
+      "pattern": "monkey bars",
+      "meaning": "攀爬架"
+    },
+    {
+      "pattern": "a troop of monkeys",
+      "meaning": "一群猴子"
+    },
+    {
+      "pattern": "monkey business",
+      "meaning": "胡闹"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} hung from the branch.",
+      "cn": "一只猴子吊在树枝上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} reached for a peach.",
+      "cn": "猴子伸手去够桃子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}} around in class.",
+      "cn": "上课别瞎闹。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s live in this forest.",
+      "cn": "这片森林里住着猴子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 monkeys",
+      "text": "直接加 s。",
+      "wrong": "monkies",
+      "right": "monkeys"
+    },
+    {
+      "tip": "ape 是猿",
+      "text": "猩猩/猿用 ape。",
+      "wrong": "a big monkey without tail",
+      "right": "an ape"
+    },
+    {
+      "tip": "monkey around 是瞎闹",
+      "text": "不是\"到处爬\"。",
+      "wrong": "monkey about the tree",
+      "right": "monkey around"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "monkey",
+        "猴子",
+        "a small monkey"
+      ],
+      [
+        "ape",
+        "猿",
+        "a great ape"
+      ],
+      [
+        "gorilla",
+        "大猩猩",
+        "a wild gorilla"
+      ],
+      [
+        "chimp",
+        "黑猩猩",
+        "a young chimp"
+      ],
+      [
+        "tail",
+        "尾巴",
+        "a long tail"
+      ]
+    ],
+    "chant": "猴子 monkey，猿 ape，大猩猩 gorilla，尾巴 tail。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ hung from the branch.",
+      "answer": "monkey",
+      "hint": "猴子"
+    },
+    {
+      "sentence": "The ___ reached for a peach.",
+      "answer": "monkey",
+      "hint": "猴子"
+    },
+    {
+      "sentence": "Do not ___ around in class.",
+      "answer": "monkey",
+      "hint": "胡闹"
+    },
+    {
+      "sentence": "___s live in this forest.",
+      "answer": "Monkey",
+      "hint": "猴子(复数)"
+    },
+    {
+      "sentence": "The little ___ stole a banana.",
+      "answer": "monkey",
+      "hint": "猴子"
+    }
+  ],
+  "review": [
+    "复述吊枝摘桃的画面",
+    "记中古英语 monkey",
+    "复数是 monkeys",
+    "ape 是猿"
+  ],
+  "writeSample": "A {{w}} hung from the branch."
+}

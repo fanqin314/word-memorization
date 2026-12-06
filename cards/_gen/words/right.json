@@ -1,0 +1,204 @@
+{
+  "word": "right",
+  "ipaUK": "raɪt",
+  "ipaUS": "raɪt",
+  "pos": "adj.",
+  "gloss": "正确的 · 右边的 · 权利",
+  "skin": {
+    "name": "正确的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "right（古英语 riht 直的）",
+    "origin": "拉直了就是对的",
+    "sense": "画面里指着图上右边点头"
+  },
+  "scene": {
+    "main": "妈妈和孩子一起看铺开的图，妈妈的手指点在右边那块，孩子点头",
+    "sub": "拉直了就是对的",
+    "template": "right",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "正确的"
+    },
+    {
+      "pos": "adv.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "正好"
+    },
+    {
+      "pos": "n.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "权利"
+    },
+    {
+      "pos": "adj.",
+      "w": "wrong",
+      "p": "/rɒŋ/",
+      "m": "错误的"
+    },
+    {
+      "pos": "adj.",
+      "w": "correct",
+      "p": "/kəˈrekt/",
+      "m": "正确的"
+    },
+    {
+      "pos": "n.",
+      "w": "rights",
+      "p": "/raɪts/",
+      "m": "权利(复数)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "all right",
+      "meaning": "没问题"
+    },
+    {
+      "pattern": "right now",
+      "meaning": "马上"
+    },
+    {
+      "pattern": "the right way",
+      "meaning": "正确方法"
+    },
+    {
+      "pattern": "have the right to",
+      "meaning": "有权"
+    },
+    {
+      "pattern": "turn right",
+      "meaning": "右转"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You are {{w}} about the answer.",
+      "cn": "你对这个答案说对了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is the {{w}} way to do it.",
+      "cn": "这是做这事的正确方法。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn {{w}} at the corner.",
+      "cn": "在拐角处右转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone has the {{w}} to speak.",
+      "cn": "每个人都有说话的权利。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "right now 是\"马上\"",
+      "text": "不是\"现在正确\"。",
+      "wrong": "right now, he is happy",
+      "right": "right now, do it"
+    },
+    {
+      "tip": "权利常用复数",
+      "text": "rights 表各项权利。",
+      "wrong": "human right",
+      "right": "human rights"
+    },
+    {
+      "tip": "right 与 correct 有别",
+      "text": "correct 更书面。",
+      "wrong": "the right answer 也通",
+      "right": "the correct answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "right",
+        "正确的",
+        "the right way"
+      ],
+      [
+        "correct",
+        "正确的",
+        "a correct answer"
+      ],
+      [
+        "true",
+        "真的",
+        "a true story"
+      ],
+      [
+        "wrong",
+        "错误的",
+        "a wrong turn"
+      ],
+      [
+        "proper",
+        "恰当的",
+        "the proper method"
+      ]
+    ],
+    "chant": "对 right，正确 correct，真 true，错 wrong。"
+  },
+  "fills": [
+    {
+      "sentence": "You are ___ about the answer.",
+      "answer": "right",
+      "hint": "对"
+    },
+    {
+      "sentence": "This is the ___ way to do it.",
+      "answer": "right",
+      "hint": "正确"
+    },
+    {
+      "sentence": "Turn ___ at the corner.",
+      "answer": "right",
+      "hint": "右"
+    },
+    {
+      "sentence": "Everyone has the ___ to speak.",
+      "answer": "right",
+      "hint": "权利"
+    },
+    {
+      "sentence": "That is ___ what I need.",
+      "answer": "right",
+      "hint": "正好"
+    }
+  ],
+  "review": [
+    "复述指着图右边点头的画面",
+    "记 riht 直的",
+    "right now 是马上",
+    "权利常用复数"
+  ],
+  "writeSample": "You are {{w}} about the answer."
+}

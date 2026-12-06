@@ -1,0 +1,204 @@
+{
+  "word": "forget",
+  "ipaUK": "fəˈɡet",
+  "ipaUS": "fərˈɡet",
+  "pos": "v.",
+  "gloss": "忘记 · 忘带",
+  "skin": {
+    "name": "忘记",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "for-（失去）+ get（得到）",
+    "origin": "抓过的东西又丢了",
+    "sense": "画面里头顶飘着忘带的那把钥匙"
+  },
+  "scene": {
+    "main": "男人走在街上忽然停住，头顶冒出一个钥匙形状的圈，口袋里空空",
+    "sub": "抓过的东西又丢了",
+    "template": "forget",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "forget",
+      "p": "/fəˈɡet/",
+      "m": "忘记"
+    },
+    {
+      "pos": "v.",
+      "w": "forgot",
+      "p": "/fəˈɡɒt/",
+      "m": "忘记(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "forgotten",
+      "p": "/fəˈɡɒtn/",
+      "m": "忘记(过去分词)"
+    },
+    {
+      "pos": "adj.",
+      "w": "forgetful",
+      "p": "/fəˈɡetfl/",
+      "m": "健忘的"
+    },
+    {
+      "pos": "v.",
+      "w": "remember",
+      "p": "/rɪˈmembə/",
+      "m": "记得"
+    },
+    {
+      "pos": "n.",
+      "w": "memory",
+      "p": "/ˈmeməri/",
+      "m": "记忆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "forget to do",
+      "meaning": "忘记要做"
+    },
+    {
+      "pattern": "forget doing",
+      "meaning": "忘记做过"
+    },
+    {
+      "pattern": "forget about",
+      "meaning": "忘了关于"
+    },
+    {
+      "pattern": "never forget",
+      "meaning": "永不忘"
+    },
+    {
+      "pattern": "forget one name",
+      "meaning": "忘了名字"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} to lock the door.",
+      "cn": "别忘了锁门。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} his name for a moment.",
+      "cn": "我一时忘了他的名字。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}} her keys at home.",
+      "cn": "她把钥匙忘在家里了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has {{w}}ten all about it.",
+      "cn": "他把这事全忘了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "forget to do 与 doing 不同",
+      "text": "to do 是忘了要做，doing 是忘了做过。",
+      "wrong": "I forget to see it",
+      "right": "I forget seeing it"
+    },
+    {
+      "tip": "过去式是 forgot",
+      "text": "不是 forgetted。",
+      "wrong": "forgetted",
+      "right": "forgot"
+    },
+    {
+      "tip": "forget 是\"忘了\"",
+      "text": "\"落下东西\"用 leave。",
+      "wrong": "I forgot my bag at home",
+      "right": "I left my bag at home"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "forget",
+        "忘记",
+        "forget a name"
+      ],
+      [
+        "remember",
+        "记得",
+        "remember the day"
+      ],
+      [
+        "leave",
+        "落下",
+        "leave the key"
+      ],
+      [
+        "miss",
+        "错过",
+        "miss the train"
+      ],
+      [
+        "ignore",
+        "忽视",
+        "ignore the warning"
+      ]
+    ],
+    "chant": "忘记 forget，记得 remember，落下 leave，错过 miss。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ to lock the door.",
+      "answer": "forget",
+      "hint": "忘记"
+    },
+    {
+      "sentence": "I ___ his name for a moment.",
+      "answer": "forgot",
+      "hint": "忘记(过去式)"
+    },
+    {
+      "sentence": "She ___ her keys at home.",
+      "answer": "forgot",
+      "hint": "忘带(过去式)"
+    },
+    {
+      "sentence": "He has ___ten all about it.",
+      "answer": "forget",
+      "hint": "忘记(过去分词)"
+    },
+    {
+      "sentence": "Do not ___ about the meeting.",
+      "answer": "forget",
+      "hint": "忘了"
+    }
+  ],
+  "review": [
+    "复述头顶钥匙气泡的画面",
+    "记 for- 失去 + get 得到",
+    "过去式 forgot",
+    "落下东西用 leave"
+  ],
+  "writeSample": "Do not {{w}} to lock the door."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "great",
+  "ipaUK": "ɡreɪt",
+  "ipaUS": "ɡreɪt",
+  "pos": "adj.",
+  "gloss": "极好的 · 伟大的",
+  "skin": {
+    "name": "极好的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "great（古英语 greot 粗大）",
+    "origin": "体量与格调都往上走",
+    "sense": "画面里一大家子在湖边野餐"
+  },
+  "scene": {
+    "main": "湖岸边一家人摊开布野餐，孩子在浅水里玩，远处山色很好",
+    "sub": "体量与格调都往上走",
+    "template": "great",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "great",
+      "p": "/ɡreɪt/",
+      "m": "极好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "greatly",
+      "p": "/ˈɡreɪtli/",
+      "m": "大大地"
+    },
+    {
+      "pos": "n.",
+      "w": "greatness",
+      "p": "/ˈɡreɪtnəs/",
+      "m": "伟大"
+    },
+    {
+      "pos": "adj.",
+      "w": "good",
+      "p": "/ɡʊd/",
+      "m": "好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "grand",
+      "p": "/ɡrænd/",
+      "m": "宏伟的"
+    },
+    {
+      "pos": "adj.",
+      "w": "excellent",
+      "p": "/ˈeksələnt/",
+      "m": "优秀的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a great deal",
+      "meaning": "大量"
+    },
+    {
+      "pattern": "great success",
+      "meaning": "巨大成功"
+    },
+    {
+      "pattern": "great to meet you",
+      "meaning": "很高兴认识你"
+    },
+    {
+      "pattern": "the Great Wall",
+      "meaning": "长城"
+    },
+    {
+      "pattern": "of great help",
+      "meaning": "帮助很大"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a {{w}} time at the lake.",
+      "cn": "我们在湖边玩得很开心。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This book is of {{w}} help to me.",
+      "cn": "这本书对我帮助很大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to see you again.",
+      "cn": "很高兴再次见到你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spent a {{w}} deal of time on it.",
+      "cn": "他在那上面花了大量时间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "great 表\"很\"要谨慎",
+      "text": "口语里 great 可当\"很好\"。",
+      "wrong": "a very great good time",
+      "right": "a great time"
+    },
+    {
+      "tip": "a great deal 不可数",
+      "text": "后接不可数名词。",
+      "wrong": "a great deal of books",
+      "right": "a great deal of money"
+    },
+    {
+      "tip": "greatly 是副词",
+      "text": "修饰动词加 -ly。",
+      "wrong": "It helped me great.",
+      "right": "It helped me greatly."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "great",
+        "极好的",
+        "a great day"
+      ],
+      [
+        "excellent",
+        "优秀的",
+        "an excellent result"
+      ],
+      [
+        "grand",
+        "宏伟的",
+        "a grand hall"
+      ],
+      [
+        "huge",
+        "巨大的",
+        "a huge change"
+      ],
+      [
+        "wonderful",
+        "美妙的",
+        "a wonderful trip"
+      ]
+    ],
+    "chant": "极好 great，优秀 excellent，宏伟 grand，巨大 huge。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a ___ time at the lake.",
+      "answer": "great",
+      "hint": "极好的"
+    },
+    {
+      "sentence": "This book is of ___ help to me.",
+      "answer": "great",
+      "hint": "很大"
+    },
+    {
+      "sentence": "It is ___ to see you again.",
+      "answer": "great",
+      "hint": "很好"
+    },
+    {
+      "sentence": "He spent a ___ deal of time on it.",
+      "answer": "great",
+      "hint": "大量"
+    },
+    {
+      "sentence": "That is a ___ idea.",
+      "answer": "great",
+      "hint": "极好"
+    }
+  ],
+  "review": [
+    "复述湖边野餐的画面",
+    "记 greot 粗大",
+    "a great deal 后接不可数",
+    "greatly 是副词"
+  ],
+  "writeSample": "We had a {{w}} time at the lake."
+}

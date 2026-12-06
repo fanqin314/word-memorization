@@ -1,0 +1,204 @@
+{
+  "word": "problem",
+  "ipaUK": "ˈprɒbləm",
+  "ipaUS": "ˈprɑːbləm",
+  "pos": "n.",
+  "gloss": "问题 · 难题",
+  "skin": {
+    "name": "问题",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pro-（向前）+ blem（抛出）",
+    "origin": "横在路上被抛出来的事",
+    "sense": "画面里对着瘪掉的轮子发愁"
+  },
+  "scene": {
+    "main": "男人蹲在路边看着自行车，前轮完全瘪下去，他抬手挠头",
+    "sub": "横在路上被抛出来的",
+    "template": "problem",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "problem",
+      "p": "/ˈprɒbləm/",
+      "m": "问题"
+    },
+    {
+      "pos": "n.",
+      "w": "problems",
+      "p": "/ˈprɒbləmz/",
+      "m": "问题(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "trouble",
+      "p": "/ˈtrʌbl/",
+      "m": "麻烦"
+    },
+    {
+      "pos": "n.",
+      "w": "issue",
+      "p": "/ˈɪʃuː/",
+      "m": "议题"
+    },
+    {
+      "pos": "n.",
+      "w": "difficulty",
+      "p": "/ˈdɪfɪkəlti/",
+      "m": "困难"
+    },
+    {
+      "pos": "n.",
+      "w": "solution",
+      "p": "/səˈluːʃn/",
+      "m": "解决办法"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "solve a problem",
+      "meaning": "解决问题"
+    },
+    {
+      "pattern": "no problem",
+      "meaning": "没问题"
+    },
+    {
+      "pattern": "a big problem",
+      "meaning": "大问题"
+    },
+    {
+      "pattern": "face a problem",
+      "meaning": "面临问题"
+    },
+    {
+      "pattern": "problem with",
+      "meaning": "…方面的问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must solve this {{w}} today.",
+      "cn": "我们今天必须解决这个问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} with my bike.",
+      "cn": "我的自行车有问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "No {{w}}, I can help you.",
+      "cn": "没问题，我可以帮你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She faced a difficult {{w}} at work.",
+      "cn": "她在工作中遇到一个难题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "problem 不用 have a problem to",
+      "text": "解决问题用 solve。",
+      "wrong": "do a problem",
+      "right": "solve a problem"
+    },
+    {
+      "tip": "question 与 problem 不同",
+      "text": "question 是被问的问题。",
+      "wrong": "answer the problem",
+      "right": "answer the question"
+    },
+    {
+      "tip": "no problem 不用复数",
+      "text": "固定说法。",
+      "wrong": "no problems, thanks",
+      "right": "no problem, thanks"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "problem",
+        "问题",
+        "solve a problem"
+      ],
+      [
+        "question",
+        "疑问",
+        "ask a question"
+      ],
+      [
+        "trouble",
+        "麻烦",
+        "be in trouble"
+      ],
+      [
+        "issue",
+        "议题",
+        "a social issue"
+      ],
+      [
+        "difficulty",
+        "困难",
+        "have difficulty"
+      ]
+    ],
+    "chant": "问题 problem，疑问 question，麻烦 trouble，议题 issue。"
+  },
+  "fills": [
+    {
+      "sentence": "We must solve this ___ today.",
+      "answer": "problem",
+      "hint": "问题"
+    },
+    {
+      "sentence": "There is a ___ with my bike.",
+      "answer": "problem",
+      "hint": "问题"
+    },
+    {
+      "sentence": "No ___, I can help you.",
+      "answer": "problem",
+      "hint": "问题"
+    },
+    {
+      "sentence": "She faced a difficult ___ at work.",
+      "answer": "problem",
+      "hint": "难题"
+    },
+    {
+      "sentence": "The main ___ is money.",
+      "answer": "problem",
+      "hint": "问题"
+    }
+  ],
+  "review": [
+    "复述对着瘪轮子发愁的画面",
+    "记 pro- 前 + blem 抛",
+    "solve a problem 解决",
+    "区分 problem / question"
+  ],
+  "writeSample": "We must solve this {{w}} today."
+}

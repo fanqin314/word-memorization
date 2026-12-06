@@ -1,0 +1,204 @@
+{
+  "word": "call",
+  "ipaUK": "kɔːl",
+  "ipaUS": "kɔːl",
+  "pos": "v.",
+  "gloss": "打电话 · 呼喊 · 称呼",
+  "skin": {
+    "name": "打电话",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "call（古诺斯 kalla 呼喊）",
+    "origin": "张嘴喊人、把人叫过来",
+    "sense": "画面里举着手机喊话"
+  },
+  "scene": {
+    "main": "女人陷在绿色单人沙发里，举着手机贴在耳边讲话",
+    "sub": "张嘴把人喊过来",
+    "template": "call",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "call",
+      "p": "/kɔːl/",
+      "m": "打电话"
+    },
+    {
+      "pos": "n.",
+      "w": "call",
+      "p": "/kɔːl/",
+      "m": "电话"
+    },
+    {
+      "pos": "n.",
+      "w": "caller",
+      "p": "/ˈkɔːlə/",
+      "m": "来电者"
+    },
+    {
+      "pos": "v.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "打电话"
+    },
+    {
+      "pos": "n.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "铃声"
+    },
+    {
+      "pos": "n.",
+      "w": "dial",
+      "p": "/ˈdaɪəl/",
+      "m": "拨号"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "call sb",
+      "meaning": "给某人打电话"
+    },
+    {
+      "pattern": "call back",
+      "meaning": "回电话"
+    },
+    {
+      "pattern": "call for",
+      "meaning": "需要"
+    },
+    {
+      "pattern": "make a call",
+      "meaning": "打个电话"
+    },
+    {
+      "pattern": "call off",
+      "meaning": "取消"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will {{w}} you tonight.",
+      "cn": "我今晚给你打电话。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} back when you are free.",
+      "cn": "有空请回电话。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed me three times.",
+      "cn": "他给我打了三次电话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The meeting was {{w}}ed off.",
+      "cn": "会议被取消了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "call off 是取消",
+      "text": "不是\"喊走\"。",
+      "wrong": "call the meeting away",
+      "right": "call off the meeting"
+    },
+    {
+      "tip": "call for 是需要",
+      "text": "不是\"为…打电话\"。",
+      "wrong": "call for a doctor means phone",
+      "right": "call for a doctor means need"
+    },
+    {
+      "tip": "美式用 call 英式用 ring",
+      "text": "都可，别混搭。",
+      "wrong": "ring up him",
+      "right": "call him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "call",
+        "打电话",
+        "call sb"
+      ],
+      [
+        "phone",
+        "打电话",
+        "phone sb"
+      ],
+      [
+        "ring",
+        "按铃",
+        "ring the bell"
+      ],
+      [
+        "dial",
+        "拨号",
+        "dial a number"
+      ],
+      [
+        "contact",
+        "联系",
+        "contact me"
+      ]
+    ],
+    "chant": "打电话 call，打电话 phone，按铃 ring，拨号 dial，联系 contact。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ you tonight.",
+      "answer": "call",
+      "hint": "打电话"
+    },
+    {
+      "sentence": "Please ___ back when you are free.",
+      "answer": "call",
+      "hint": "回电话"
+    },
+    {
+      "sentence": "He ___ed me three times.",
+      "answer": "call",
+      "hint": "打电话(过去式)"
+    },
+    {
+      "sentence": "The meeting was ___ed off.",
+      "answer": "call",
+      "hint": "取消"
+    },
+    {
+      "sentence": "She ___ed for help at once.",
+      "answer": "call",
+      "hint": "呼喊"
+    }
+  ],
+  "review": [
+    "复述沙发里打电话的画面",
+    "记 kalla 呼喊",
+    "call off 取消 call for 需要",
+    "区分 call / phone"
+  ],
+  "writeSample": "I will {{w}} you tonight."
+}

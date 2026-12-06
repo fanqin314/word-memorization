@@ -1,0 +1,204 @@
+{
+  "word": "feel",
+  "ipaUK": "fiːl",
+  "ipaUS": "fiːl",
+  "pos": "v.",
+  "gloss": "感觉 · 触摸",
+  "skin": {
+    "name": "感觉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "feel（古英语 felan 触摸）",
+    "origin": "伸手摸一下才知道",
+    "sense": "画面里手背贴上额头"
+  },
+  "scene": {
+    "main": "妈妈用毛毯把孩子裹紧，手背贴上他的额头探温度",
+    "sub": "伸手摸一下就知道",
+    "template": "feel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "feel",
+      "p": "/fiːl/",
+      "m": "感觉"
+    },
+    {
+      "pos": "n.",
+      "w": "feeling",
+      "p": "/ˈfiːlɪŋ/",
+      "m": "感觉"
+    },
+    {
+      "pos": "n.",
+      "w": "feel",
+      "p": "/fiːl/",
+      "m": "手感"
+    },
+    {
+      "pos": "v.",
+      "w": "felt",
+      "p": "/felt/",
+      "m": "感觉(过去式)"
+    },
+    {
+      "pos": "adj.",
+      "w": "touchy",
+      "p": "/ˈtʌtʃi/",
+      "m": "敏感的"
+    },
+    {
+      "pos": "v.",
+      "w": "sense",
+      "p": "/sens/",
+      "m": "察觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel like",
+      "meaning": "感觉像"
+    },
+    {
+      "pattern": "feel better",
+      "meaning": "感觉好些"
+    },
+    {
+      "pattern": "feel at home",
+      "meaning": "感到自在"
+    },
+    {
+      "pattern": "feel free to",
+      "meaning": "随意"
+    },
+    {
+      "pattern": "feel cold",
+      "meaning": "觉得冷"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} a little tired today.",
+      "cn": "我今天觉得有点累。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} free to ask questions.",
+      "cn": "请随意提问。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s at home in this city.",
+      "cn": "她在这座城市里感到很自在。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}t the cold wind on his face.",
+      "cn": "他感到冷风吹在脸上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "feel 后接形容词",
+      "text": "不接副词。",
+      "wrong": "I feel well sad",
+      "right": "I feel sad"
+    },
+    {
+      "tip": "过去式是 felt",
+      "text": "不是 feeled。",
+      "wrong": "feeled",
+      "right": "felt"
+    },
+    {
+      "tip": "feel like doing",
+      "text": "like 后面接动名词。",
+      "wrong": "feel like to go",
+      "right": "feel like going"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "feel",
+        "感觉",
+        "feel tired"
+      ],
+      [
+        "sense",
+        "察觉",
+        "sense danger"
+      ],
+      [
+        "touch",
+        "触摸",
+        "touch the wall"
+      ],
+      [
+        "seem",
+        "似乎",
+        "seem happy"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice a change"
+      ]
+    ],
+    "chant": "感觉 feel，察觉 sense，触摸 touch，似乎 seem。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ a little tired today.",
+      "answer": "feel",
+      "hint": "感觉"
+    },
+    {
+      "sentence": "Please ___ free to ask questions.",
+      "answer": "feel",
+      "hint": "随意"
+    },
+    {
+      "sentence": "She ___s at home in this city.",
+      "answer": "feel",
+      "hint": "感到"
+    },
+    {
+      "sentence": "He ___t the cold wind on his face.",
+      "answer": "feel",
+      "hint": "感到(过去式)"
+    },
+    {
+      "sentence": "Do you ___ like a walk?",
+      "answer": "feel",
+      "hint": "想要"
+    }
+  ],
+  "review": [
+    "复述裹毯摸额头的画面",
+    "记 felan 触摸",
+    "后接形容词",
+    "过去式 felt"
+  ],
+  "writeSample": "I {{w}} a little tired today."
+}

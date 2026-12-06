@@ -1,0 +1,204 @@
+{
+  "word": "table",
+  "ipaUK": "ˈteɪbl",
+  "ipaUS": "ˈteɪbl",
+  "pos": "n.",
+  "gloss": "桌子 · 表格",
+  "skin": {
+    "name": "桌子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "table（拉丁 tabula 平板）",
+    "origin": "一块架起来的平板",
+    "sense": "画面里一家子围着平板吃饭"
+  },
+  "scene": {
+    "main": "一家人围着一张木桌坐着吃饭，桌上摆着盘子、面包和水杯",
+    "sub": "一块架起来的平板",
+    "template": "table",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "table",
+      "p": "/ˈteɪbl/",
+      "m": "桌子"
+    },
+    {
+      "pos": "n.",
+      "w": "tables",
+      "p": "/ˈteɪblz/",
+      "m": "桌子(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "desk",
+      "p": "/desk/",
+      "m": "书桌"
+    },
+    {
+      "pos": "n.",
+      "w": "chair",
+      "p": "/tʃeə/",
+      "m": "椅子"
+    },
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "板"
+    },
+    {
+      "pos": "v.",
+      "w": "lay the table",
+      "p": "/leɪ/",
+      "m": "摆餐具"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the table",
+      "meaning": "在桌上"
+    },
+    {
+      "pattern": "set the table",
+      "meaning": "摆餐具"
+    },
+    {
+      "pattern": "table tennis",
+      "meaning": "乒乓球"
+    },
+    {
+      "pattern": "a table for two",
+      "meaning": "两人桌"
+    },
+    {
+      "pattern": "turn the tables",
+      "meaning": "扭转局面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Put the plates on the {{w}}.",
+      "cn": "把盘子放在桌上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We booked a {{w}} for four.",
+      "cn": "我们订了一张四人桌。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please set the {{w}} before dinner.",
+      "cn": "晚饭前请摆好餐具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The results are shown in the {{w}}.",
+      "cn": "结果见表中。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "table 也指表格",
+      "text": "要靠上下文。",
+      "wrong": "see the desk below",
+      "right": "see the table below"
+    },
+    {
+      "tip": "desk 是书桌",
+      "text": "办公/读书用 desk。",
+      "wrong": "a study table",
+      "right": "a study desk"
+    },
+    {
+      "tip": "table tennis 不加 the",
+      "text": "不加冠词。",
+      "wrong": "the table tennis",
+      "right": "table tennis"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "table",
+        "桌子",
+        "a dinner table"
+      ],
+      [
+        "desk",
+        "书桌",
+        "a writing desk"
+      ],
+      [
+        "board",
+        "板",
+        "a blackboard"
+      ],
+      [
+        "counter",
+        "柜台",
+        "at the counter"
+      ],
+      [
+        "bench",
+        "长凳",
+        "a garden bench"
+      ]
+    ],
+    "chant": "桌子 table，书桌 desk，板 board，柜台 counter。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the plates on the ___.",
+      "answer": "table",
+      "hint": "桌子"
+    },
+    {
+      "sentence": "We booked a ___ for four.",
+      "answer": "table",
+      "hint": "桌子"
+    },
+    {
+      "sentence": "Please set the ___ before dinner.",
+      "answer": "table",
+      "hint": "桌子"
+    },
+    {
+      "sentence": "The results are shown in the ___.",
+      "answer": "table",
+      "hint": "表格"
+    },
+    {
+      "sentence": "He sat at the ___ reading.",
+      "answer": "table",
+      "hint": "桌"
+    }
+  ],
+  "review": [
+    "复述围着餐桌吃饭的画面",
+    "记 tabula 平板",
+    "table 也指表格",
+    "desk 是书桌"
+  ],
+  "writeSample": "Put the plates on the {{w}}."
+}

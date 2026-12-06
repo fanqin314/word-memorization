@@ -1,0 +1,204 @@
+{
+  "word": "begin",
+  "ipaUK": "bɪˈɡɪn",
+  "ipaUS": "bɪˈɡɪn",
+  "pos": "v.",
+  "gloss": "开始 · 着手",
+  "skin": {
+    "name": "开始",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "be-（使）+ gin（开）",
+    "origin": "让一件事从无到有地开个头",
+    "sense": "画面里指挥抬手等第一声"
+  },
+  "scene": {
+    "main": "剧院里指挥缓缓抬起双手，乐手们握好乐器，只等第一个音落下",
+    "sub": "让一件事开头",
+    "template": "begin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "begin",
+      "p": "/bɪˈɡɪn/",
+      "m": "开始"
+    },
+    {
+      "pos": "n.",
+      "w": "beginning",
+      "p": "/bɪˈɡɪnɪŋ/",
+      "m": "开端"
+    },
+    {
+      "pos": "n.",
+      "w": "beginner",
+      "p": "/bɪˈɡɪnə/",
+      "m": "初学者"
+    },
+    {
+      "pos": "v.",
+      "w": "began",
+      "p": "/bɪˈɡæn/",
+      "m": "开始(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "begun",
+      "p": "/bɪˈɡʌn/",
+      "m": "开始(过去分词)"
+    },
+    {
+      "pos": "v.",
+      "w": "start",
+      "p": "/stɑːt/",
+      "m": "开始"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "begin with",
+      "meaning": "以…开始"
+    },
+    {
+      "pattern": "begin to do",
+      "meaning": "开始做"
+    },
+    {
+      "pattern": "at the beginning",
+      "meaning": "在开头"
+    },
+    {
+      "pattern": "from beginning to end",
+      "meaning": "从头到尾"
+    },
+    {
+      "pattern": "begin a meeting",
+      "meaning": "开始会议"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The concert will {{w}} at eight.",
+      "cn": "音乐会八点开始。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us {{w}} with a simple question.",
+      "cn": "让我们从一个简单的问题开始。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The rain began to fall heavily.",
+      "cn": "雨开始下大了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has {{w}} a new course.",
+      "cn": "她开始了一门新课程。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 began",
+      "text": "不是 beginned。",
+      "wrong": "beginned",
+      "right": "began"
+    },
+    {
+      "tip": "begin doing / to do 都可",
+      "text": "意思几乎一样。",
+      "wrong": "begin to doing",
+      "right": "begin doing"
+    },
+    {
+      "tip": "名词双 n",
+      "text": "beginning 有两个 n。",
+      "wrong": "begining",
+      "right": "beginning"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "begin",
+        "开始",
+        "begin with"
+      ],
+      [
+        "start",
+        "开始",
+        "start the car"
+      ],
+      [
+        "open",
+        "开幕",
+        "open the meeting"
+      ],
+      [
+        "launch",
+        "发起",
+        "launch a plan"
+      ],
+      [
+        "set off",
+        "出发",
+        "set off early"
+      ]
+    ],
+    "chant": "开始 begin，启动 start，开幕 open，发起 launch。"
+  },
+  "fills": [
+    {
+      "sentence": "The concert will ___ at eight.",
+      "answer": "begin",
+      "hint": "开始"
+    },
+    {
+      "sentence": "Let us ___ with a simple question.",
+      "answer": "begin",
+      "hint": "开始"
+    },
+    {
+      "sentence": "The rain ___ to fall heavily.",
+      "answer": "began",
+      "hint": "开始(过去式)"
+    },
+    {
+      "sentence": "She has ___ a new course.",
+      "answer": "begun",
+      "hint": "开始(过去分词)"
+    },
+    {
+      "sentence": "The story ___s in a small village.",
+      "answer": "begin",
+      "hint": "开始"
+    }
+  ],
+  "review": [
+    "复述指挥抬手准备起奏的画面",
+    "记 be- 使 + gin 开",
+    "过去式 began 过去分词 begun",
+    "区分 begin / start"
+  ],
+  "writeSample": "The concert will {{w}} at eight."
+}

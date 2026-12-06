@@ -1,0 +1,204 @@
+{
+  "word": "people",
+  "ipaUK": "ˈpiːpl",
+  "ipaUS": "ˈpiːpl",
+  "pos": "n.",
+  "gloss": "人 · 人们 · 民族",
+  "skin": {
+    "name": "人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "people（拉丁 populus 民众）",
+    "origin": "一大群活生生的人",
+    "sense": "画面里草地上聚着一大群人"
+  },
+  "scene": {
+    "main": "公园草地上一大群人铺着布野餐、聊天、晒太阳，散得很开",
+    "sub": "一大群活生生的人",
+    "template": "people",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "people",
+      "p": "/ˈpiːpl/",
+      "m": "人"
+    },
+    {
+      "pos": "n.",
+      "w": "person",
+      "p": "/ˈpɜːsn/",
+      "m": "个人"
+    },
+    {
+      "pos": "adj.",
+      "w": "personal",
+      "p": "/ˈpɜːsənl/",
+      "m": "个人的"
+    },
+    {
+      "pos": "n.",
+      "w": "public",
+      "p": "/ˈpʌblɪk/",
+      "m": "公众"
+    },
+    {
+      "pos": "n.",
+      "w": "crowd",
+      "p": "/kraʊd/",
+      "m": "人群"
+    },
+    {
+      "pos": "adj.",
+      "w": "popular",
+      "p": "/ˈpɒpjələ/",
+      "m": "受欢迎的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "many people",
+      "meaning": "很多人"
+    },
+    {
+      "pattern": "young people",
+      "meaning": "年轻人"
+    },
+    {
+      "pattern": "people say",
+      "meaning": "人们说"
+    },
+    {
+      "pattern": "a people",
+      "meaning": "一个民族"
+    },
+    {
+      "pattern": "the people",
+      "meaning": "人民"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many {{w}} came to the park.",
+      "cn": "很多人来到公园。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Young {{w}} like this kind of music.",
+      "cn": "年轻人喜欢这类音乐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Three {{w}} were waiting outside.",
+      "cn": "三个人在外面等着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} say the weather will change.",
+      "cn": "人们说天气要变了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "people 是复数",
+      "text": "一个\"人\"用 person。",
+      "wrong": "one people",
+      "right": "one person"
+    },
+    {
+      "tip": "peoples 指民族",
+      "text": "多个民族才用 peoples。",
+      "wrong": "many peoples came",
+      "right": "many people came"
+    },
+    {
+      "tip": "people 后动词用复数",
+      "text": "不用单数。",
+      "wrong": "People is kind.",
+      "right": "People are kind."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "people",
+        "人",
+        "many people"
+      ],
+      [
+        "person",
+        "个人",
+        "a kind person"
+      ],
+      [
+        "crowd",
+        "人群",
+        "a large crowd"
+      ],
+      [
+        "public",
+        "公众",
+        "the general public"
+      ],
+      [
+        "individual",
+        "个体",
+        "each individual"
+      ]
+    ],
+    "chant": "人 people，个人 person，人群 crowd，公众 public。"
+  },
+  "fills": [
+    {
+      "sentence": "Many ___ came to the park.",
+      "answer": "people",
+      "hint": "人"
+    },
+    {
+      "sentence": "Young ___ like this kind of music.",
+      "answer": "people",
+      "hint": "人"
+    },
+    {
+      "sentence": "Three ___ were waiting outside.",
+      "answer": "people",
+      "hint": "人"
+    },
+    {
+      "sentence": "___ say the weather will change.",
+      "answer": "People",
+      "hint": "人们"
+    },
+    {
+      "sentence": "Old ___ need more rest.",
+      "answer": "people",
+      "hint": "人"
+    }
+  ],
+  "review": [
+    "复述草地人群野餐的画面",
+    "记 populus 民众",
+    "people 本身是复数",
+    "一个人的用 person"
+  ],
+  "writeSample": "Many {{w}} came to the park."
+}

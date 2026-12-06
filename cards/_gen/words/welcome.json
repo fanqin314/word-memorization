@@ -1,0 +1,204 @@
+{
+  "word": "welcome",
+  "ipaUK": "ˈwelkəm",
+  "ipaUS": "ˈwelkəm",
+  "pos": "v.",
+  "gloss": "欢迎 · 受欢迎的",
+  "skin": {
+    "name": "欢迎",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wel（好）+ come（来）",
+    "origin": "来得好，敞开接进来",
+    "sense": "画面里在门口张开双臂迎客"
+  },
+  "scene": {
+    "main": "女人站在自家门口，双臂大张开，把来客往屋里让",
+    "sub": "来得好，接进来",
+    "template": "welcome",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "welcome",
+      "p": "/ˈwelkəm/",
+      "m": "欢迎"
+    },
+    {
+      "pos": "adj.",
+      "w": "welcome",
+      "p": "/ˈwelkəm/",
+      "m": "受欢迎的"
+    },
+    {
+      "pos": "n.",
+      "w": "welcome",
+      "p": "/ˈwelkəm/",
+      "m": "欢迎"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "v.",
+      "w": "greet",
+      "p": "/ɡriːt/",
+      "m": "问候"
+    },
+    {
+      "pos": "n.",
+      "w": "hospitality",
+      "p": "/ˌhɒspɪˈtæləti/",
+      "m": "好客"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "welcome to",
+      "meaning": "欢迎来到"
+    },
+    {
+      "pattern": "you are welcome",
+      "meaning": "不客气"
+    },
+    {
+      "pattern": "warm welcome",
+      "meaning": "热烈欢迎"
+    },
+    {
+      "pattern": "welcome party",
+      "meaning": "欢迎会"
+    },
+    {
+      "pattern": "as you wish",
+      "meaning": "随你"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They gave us a warm {{w}}.",
+      "cn": "他们热情欢迎了我们。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} to our school!",
+      "cn": "欢迎来到我们学校！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You are {{w}} for the help.",
+      "cn": "不客气，帮你应该的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Any idea is {{w}}.",
+      "cn": "任何想法都受欢迎。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "you are welcome 是不客气",
+      "text": "不是\"你受欢迎\"。",
+      "wrong": "You are welcomed.",
+      "right": "You are welcome."
+    },
+    {
+      "tip": "welcome to 后接地点",
+      "text": "不加 at。",
+      "wrong": "welcome at our school",
+      "right": "welcome to our school"
+    },
+    {
+      "tip": "welcome 不用被动语态表欢迎",
+      "text": "直接 welcome sb。",
+      "wrong": "He was welcomed by us 也对",
+      "right": "We welcomed him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "welcome",
+        "欢迎",
+        "welcome to"
+      ],
+      [
+        "greet",
+        "问候",
+        "greet a guest"
+      ],
+      [
+        "receive",
+        "接待",
+        "receive guests"
+      ],
+      [
+        "accept",
+        "接受",
+        "accept an offer"
+      ],
+      [
+        "hospitality",
+        "好客",
+        "warm hospitality"
+      ]
+    ],
+    "chant": "欢迎 welcome，问候 greet，接待 receive，好客 hospitality。"
+  },
+  "fills": [
+    {
+      "sentence": "They gave us a warm ___.",
+      "answer": "welcome",
+      "hint": "欢迎"
+    },
+    {
+      "sentence": "___ to our school!",
+      "answer": "Welcome",
+      "hint": "欢迎"
+    },
+    {
+      "sentence": "You are ___ for the help.",
+      "answer": "welcome",
+      "hint": "不客气"
+    },
+    {
+      "sentence": "Any idea is ___.",
+      "answer": "welcome",
+      "hint": "受欢迎"
+    },
+    {
+      "sentence": "We held a ___ party for them.",
+      "answer": "welcome",
+      "hint": "欢迎"
+    }
+  ],
+  "review": [
+    "复述门口张开双臂的画面",
+    "记 wel 好 + come 来",
+    "you are welcome 是不客气",
+    "welcome to 接地名"
+  ],
+  "writeSample": "They gave us a warm {{w}}."
+}

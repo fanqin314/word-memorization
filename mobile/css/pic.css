@@ -35,22 +35,22 @@
 }
 /* 入场只挂在新题上（.pic-enter 由 renderPic 加、动画结束就摘掉）：
    tab 切换时 .view 会 display:none → block，常驻动画会被重新触发，
-   出现「每次回到刷词都缩放一下」的假动效 */
+   出现「每次回到刷词都缩放一下」的假动效。
+   只动 opacity、不动 transform：这块里是一张大图，位移会让整块每帧重绘 */
 .pic-wrap.pic-enter{
-  animation:picIn .26s cubic-bezier(.22,.7,.3,1) both;
-  will-change:opacity,transform;
+  animation:picIn .2s ease-out both;
 }
 @keyframes picIn{
-  from{opacity:0;transform:translateY(8px)}
-  to{opacity:1;transform:none}
+  from{opacity:0}
+  to{opacity:1}
 }
-/* 答对换题：旧题先轻轻淡出，再交给下一题淡入 */
+/* 答对换题：旧题先淡出，再交给下一题淡入；同样只动 opacity */
 .pic-wrap.pic-leave{
-  animation:picOut .16s cubic-bezier(.4,0,1,1) both;
+  animation:picOut .15s ease-in both;
   pointer-events:none;
 }
 @keyframes picOut{
-  to{opacity:0;transform:translateY(-10px)}
+  to{opacity:0}
 }
 @media (prefers-reduced-motion:reduce){
   .pic-wrap.pic-enter,.pic-wrap.pic-leave{animation:none;}
@@ -69,17 +69,21 @@
 
 /* 看词选图：词 + 音标 */
 .pic-word{
-  display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;
-  padding:4px 2px 0;
+  position:relative;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:6px;text-align:center;
+  padding:10px 2px 2px;
 }
 .pic-word .word{
   font-family:var(--display);font-size:clamp(1.6rem,7.8vw,2.1rem);line-height:1.1;
   font-weight:600;letter-spacing:-.02em;color:var(--ink);overflow-wrap:anywhere;
 }
 .pic-word .ipa{font-family:var(--mono);font-size:.85rem;color:var(--ink-faint);}
+/* 缩略图吊在右上角，不参与这列居中排版 */
 .pic-word .thumb{
+  position:absolute;right:0;top:2px;
   width:44px;height:44px;border-radius:12px;object-fit:cover;
-  margin-left:auto;border:1px solid var(--rule);
+  border:1px solid var(--rule);
 }
 
 /* 插画：外面一圈纸卡当装裱，里面照片自己收圆角 */
@@ -95,10 +99,16 @@
 }
 .pic-figure img{
   display:block;width:100%;aspect-ratio:16/10;
-  /* 高度同时受视口比例和「批注 + 选项」的固定占位约束，保证一屏放得下 */
-  max-height:max(120px, min(36vh, calc(100dvh - 588px)));
+  /* 高度同时受视口比例和「批注 + 选项」的固定占位约束，保证一屏放得下。
+     用 svh 而不是 dvh：手机浏览器的地址栏收起/展开会让 dvh 变化，
+     图片跟着一帧内改高矮，看起来就是「切回来时缩放一下」 */
+  max-height:max(120px, min(36vh, calc(100vh - 588px)));
+  max-height:max(120px, min(36vh, calc(100svh - 588px)));
   object-fit:cover;border-radius:14px;
   background:#fff;
+  /* 提到独立合成层：换题时父级做透明度过渡，图片不会被反复重栅格化 */
+  transform:translateZ(0);
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;
 }
 
 /* 选项：四张词卡，贴在底栏上沿 */
@@ -193,8 +203,10 @@
    高度先占住：批注出现、变多都不会挤动上面的图和下面的选项 */
 .pic-hints{
   display:flex;flex-direction:column;gap:8px;
-  /* 高度跟着屏幕走：正常手机给足 196px，屏幕再矮就往下收，先保选项不被裁掉 */
-  height:clamp(140px, calc(100dvh - 610px), 196px);overflow:hidden;
+  /* 高度跟着屏幕走：正常手机给足 196px，屏幕再矮就往下收，先保选项不被裁掉。
+     同样用 svh：dvh 会随地址栏伸缩，切回本页时整块提示区跟着变高变矮 */
+  height:clamp(140px, calc(100vh - 610px), 196px);
+  height:clamp(140px, calc(100svh - 610px), 196px);overflow:hidden;
 }
 .pic-hint{
   margin:0;padding:9px 12px;
@@ -222,7 +234,8 @@
   .pic-figure img{max-height:20vh;}
   .pic-opt.word{min-height:58px;padding:14px 12px 9px;}
   .pic-hint{padding:7px 10px;font-size:.74rem;line-height:1.5;}
-  .pic-hints{height:clamp(120px, calc(100dvh - 470px), 156px);}
+  .pic-hints{height:clamp(120px, calc(100vh - 470px), 156px);
+             height:clamp(120px, calc(100svh - 470px), 156px);}
   .pic-wrap{gap:10px;}
   .pic-stage{gap:10px;}
 }

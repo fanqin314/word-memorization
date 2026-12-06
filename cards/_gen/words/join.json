@@ -1,0 +1,204 @@
+{
+  "word": "join",
+  "ipaUK": "dʒɔɪn",
+  "ipaUS": "dʒɔɪn",
+  "pos": "v.",
+  "gloss": "加入 · 连接",
+  "skin": {
+    "name": "加入",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "join（拉丁 iungere 连接）",
+    "origin": "把自己接进那一圈里",
+    "sense": "画面里一个人走进围好的圈子"
+  },
+  "scene": {
+    "main": "一群人围成一圈站着说笑，中间一人举手招呼，另一个人正迈步走进去",
+    "sub": "接进那一圈里",
+    "template": "join",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "join",
+      "p": "/dʒɔɪn/",
+      "m": "加入"
+    },
+    {
+      "pos": "n.",
+      "w": "member",
+      "p": "/ˈmembə/",
+      "m": "成员"
+    },
+    {
+      "pos": "n.",
+      "w": "membership",
+      "p": "/ˈmembəʃɪp/",
+      "m": "会员资格"
+    },
+    {
+      "pos": "v.",
+      "w": "join in",
+      "p": "/dʒɔɪn ɪn/",
+      "m": "参加"
+    },
+    {
+      "pos": "v.",
+      "w": "connect",
+      "p": "/kəˈnekt/",
+      "m": "连接"
+    },
+    {
+      "pos": "n.",
+      "w": "union",
+      "p": "/ˈjuːniən/",
+      "m": "联合"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "join a club",
+      "meaning": "加入俱乐部"
+    },
+    {
+      "pattern": "join in",
+      "meaning": "参与"
+    },
+    {
+      "pattern": "join hands",
+      "meaning": "牵手"
+    },
+    {
+      "pattern": "join the army",
+      "meaning": "参军"
+    },
+    {
+      "pattern": "join us",
+      "meaning": "加入我们"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Would you like to {{w}} us?",
+      "cn": "你想加入我们吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed the music club last year.",
+      "cn": "她去年加入了音乐社。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everyone {{w}}ed in the game.",
+      "cn": "每个人都参与了游戏。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two roads {{w}} near the river.",
+      "cn": "两条路在河边汇合。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "join 不接 in 表\"加入组织\"",
+      "text": "加入俱乐部直接 join。",
+      "wrong": "join in the club",
+      "right": "join the club"
+    },
+    {
+      "tip": "join in 指参加活动",
+      "text": "活动用 join in。",
+      "wrong": "join the game party",
+      "right": "join in the game"
+    },
+    {
+      "tip": "别和 joint 混",
+      "text": "joint 是关节/联合的。",
+      "wrong": "a join disease",
+      "right": "a joint disease"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "join",
+        "加入",
+        "join a club"
+      ],
+      [
+        "attend",
+        "出席",
+        "attend a meeting"
+      ],
+      [
+        "take part in",
+        "参加",
+        "take part in a race"
+      ],
+      [
+        "enter",
+        "进入",
+        "enter a school"
+      ],
+      [
+        "connect",
+        "连接",
+        "connect two wires"
+      ]
+    ],
+    "chant": "加入 join，出席 attend，参加 take part in，进入 enter。"
+  },
+  "fills": [
+    {
+      "sentence": "Would you like to ___ us?",
+      "answer": "join",
+      "hint": "加入"
+    },
+    {
+      "sentence": "She ___ed the music club last year.",
+      "answer": "join",
+      "hint": "加入(过去式)"
+    },
+    {
+      "sentence": "Everyone ___ed in the game.",
+      "answer": "join",
+      "hint": "参与(过去式)"
+    },
+    {
+      "sentence": "The two roads ___ near the river.",
+      "answer": "join",
+      "hint": "汇合"
+    },
+    {
+      "sentence": "Come and ___ us for dinner.",
+      "answer": "join",
+      "hint": "加入"
+    }
+  ],
+  "review": [
+    "复述走入围圈的画面",
+    "记 iungere 连接",
+    "加入组织直接接宾语",
+    "join in 指参加活动"
+  ],
+  "writeSample": "Would you like to {{w}} us?"
+}

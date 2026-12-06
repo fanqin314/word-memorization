@@ -1,0 +1,204 @@
+{
+  "word": "want",
+  "ipaUK": "wɒnt",
+  "ipaUS": "wɑːnt",
+  "pos": "v.",
+  "gloss": "想要 · 需要",
+  "skin": {
+    "name": "想要",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "want（古诺斯 vanta 缺少）",
+    "origin": "觉得少了，想伸手拿",
+    "sense": "画面里伸手去够桌上的水果"
+  },
+  "scene": {
+    "main": "餐桌边小男孩探身往前，手臂伸向桌子中央那碗水果，指尖快碰上了",
+    "sub": "觉得少了就伸手",
+    "template": "want",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "want",
+      "p": "/wɒnt/",
+      "m": "想要"
+    },
+    {
+      "pos": "n.",
+      "w": "want",
+      "p": "/wɒnt/",
+      "m": "缺乏"
+    },
+    {
+      "pos": "n.",
+      "w": "wish",
+      "p": "/wɪʃ/",
+      "m": "愿望"
+    },
+    {
+      "pos": "n.",
+      "w": "need",
+      "p": "/niːd/",
+      "m": "需要"
+    },
+    {
+      "pos": "n.",
+      "w": "desire",
+      "p": "/dɪˈzaɪə/",
+      "m": "渴望"
+    },
+    {
+      "pos": "adj.",
+      "w": "wanted",
+      "p": "/ˈwɒntɪd/",
+      "m": "被通缉的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "want to do",
+      "meaning": "想要做"
+    },
+    {
+      "pattern": "want sb to do",
+      "meaning": "要某人做"
+    },
+    {
+      "pattern": "want for",
+      "meaning": "缺少"
+    },
+    {
+      "pattern": "be wanted",
+      "meaning": "被通缉"
+    },
+    {
+      "pattern": "in want of",
+      "meaning": "需要"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} a glass of water.",
+      "cn": "我想要一杯水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s to study abroad.",
+      "cn": "她想出国留学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you {{w}} to come with us?",
+      "cn": "你想跟我们一起来吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s his son to be a doctor.",
+      "cn": "他想让儿子当医生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "want to do 接不定式",
+      "text": "不接动名词。",
+      "wrong": "want going",
+      "right": "want to go"
+    },
+    {
+      "tip": "want sb to do",
+      "text": "要有 to。",
+      "wrong": "want him go",
+      "right": "want him to go"
+    },
+    {
+      "tip": "want 不用进行时",
+      "text": "状态动词一般不用。",
+      "wrong": "I am wanting water",
+      "right": "I want water"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "want",
+        "想要",
+        "want a drink"
+      ],
+      [
+        "need",
+        "需要",
+        "need help"
+      ],
+      [
+        "wish",
+        "希望",
+        "wish you luck"
+      ],
+      [
+        "hope",
+        "希望",
+        "hope to see you"
+      ],
+      [
+        "desire",
+        "渴望",
+        "desire success"
+      ]
+    ],
+    "chant": "想要 want，需要 need，希望 wish，渴望 desire。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ a glass of water.",
+      "answer": "want",
+      "hint": "想要"
+    },
+    {
+      "sentence": "She ___s to study abroad.",
+      "answer": "want",
+      "hint": "想(三单)"
+    },
+    {
+      "sentence": "Do you ___ to come with us?",
+      "answer": "want",
+      "hint": "想"
+    },
+    {
+      "sentence": "He ___s his son to be a doctor.",
+      "answer": "want",
+      "hint": "想(三单)"
+    },
+    {
+      "sentence": "They ___ a larger house.",
+      "answer": "want",
+      "hint": "想要"
+    }
+  ],
+  "review": [
+    "复述伸手够水果的画面",
+    "记 vanta 缺少",
+    "want to do 接不定式",
+    "want sb to do 别漏 to"
+  ],
+  "writeSample": "I {{w}} a glass of water."
+}

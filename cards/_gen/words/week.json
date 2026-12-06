@@ -1,0 +1,204 @@
+{
+  "word": "week",
+  "ipaUK": "wiːk",
+  "ipaUS": "wiːk",
+  "pos": "n.",
+  "gloss": "周 · 星期",
+  "skin": {
+    "name": "周",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "week（古英语 wice 轮转）",
+    "origin": "七天轮一圈",
+    "sense": "画面里一整周的格子都排好了"
+  },
+  "scene": {
+    "main": "孩子坐在地板上，面前摊着一张画满格子的周计划表，一格一格看过去",
+    "sub": "七天轮一圈",
+    "template": "week",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "周"
+    },
+    {
+      "pos": "adj.",
+      "w": "weekly",
+      "p": "/ˈwiːkli/",
+      "m": "每周的"
+    },
+    {
+      "pos": "n.",
+      "w": "weekend",
+      "p": "/ˌwiːkˈend/",
+      "m": "周末"
+    },
+    {
+      "pos": "n.",
+      "w": "day",
+      "p": "/deɪ/",
+      "m": "天"
+    },
+    {
+      "pos": "n.",
+      "w": "month",
+      "p": "/mʌnθ/",
+      "m": "月"
+    },
+    {
+      "pos": "n.",
+      "w": "year",
+      "p": "/jɪə/",
+      "m": "年"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "this week",
+      "meaning": "本周"
+    },
+    {
+      "pattern": "last week",
+      "meaning": "上周"
+    },
+    {
+      "pattern": "next week",
+      "meaning": "下周"
+    },
+    {
+      "pattern": "twice a week",
+      "meaning": "一周两次"
+    },
+    {
+      "pattern": "week by week",
+      "meaning": "一周周地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I plan my {{w}} on Sunday.",
+      "cn": "我周日规划这一周。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We meet twice a {{w}}.",
+      "cn": "我们每周见两次。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The report is due next {{w}}.",
+      "cn": "报告下周交。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works five days a {{w}}.",
+      "cn": "她每周工作五天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "this week 不加 the",
+      "text": "时间短语不加冠词。",
+      "wrong": "the this week",
+      "right": "this week"
+    },
+    {
+      "tip": "weekend 是两词合成",
+      "text": "写成 weekend。",
+      "wrong": "week end 也可",
+      "right": "weekend"
+    },
+    {
+      "tip": "weekly 是形容词",
+      "text": "每周的用 weekly。",
+      "wrong": "a week meeting",
+      "right": "a weekly meeting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "week",
+        "周",
+        "this week"
+      ],
+      [
+        "weekly",
+        "每周的",
+        "a weekly report"
+      ],
+      [
+        "weekend",
+        "周末",
+        "at the weekend"
+      ],
+      [
+        "month",
+        "月",
+        "next month"
+      ],
+      [
+        "fortnight",
+        "两周",
+        "in a fortnight"
+      ]
+    ],
+    "chant": "周 week，每周 weekly，周末 weekend，月 month。"
+  },
+  "fills": [
+    {
+      "sentence": "I plan my ___ on Sunday.",
+      "answer": "week",
+      "hint": "周"
+    },
+    {
+      "sentence": "We meet twice a ___.",
+      "answer": "week",
+      "hint": "周"
+    },
+    {
+      "sentence": "The report is due next ___.",
+      "answer": "week",
+      "hint": "周"
+    },
+    {
+      "sentence": "She works five days a ___.",
+      "answer": "week",
+      "hint": "周"
+    },
+    {
+      "sentence": "He was ill for a ___.",
+      "answer": "week",
+      "hint": "周"
+    }
+  ],
+  "review": [
+    "复述摊开周计划表的画面",
+    "记 wice 轮转",
+    "this week 不加 the",
+    "weekly 是形容词"
+  ],
+  "writeSample": "I plan my {{w}} on Sunday."
+}

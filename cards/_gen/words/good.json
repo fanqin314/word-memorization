@@ -1,0 +1,204 @@
+{
+  "word": "good",
+  "ipaUK": "ɡʊd",
+  "ipaUS": "ɡʊd",
+  "pos": "adj.",
+  "gloss": "好的 · 优质的",
+  "skin": {
+    "name": "好的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "good（古英语 god 合适）",
+    "origin": "合人心意的那一款",
+    "sense": "画面里刚出炉的面包递过去"
+  },
+  "scene": {
+    "main": "面包店里员工从架子上取下刚烤好的面包，笑着递给面前的顾客",
+    "sub": "合人心意的那一款",
+    "template": "good",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "good",
+      "p": "/ɡʊd/",
+      "m": "好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "better",
+      "p": "/ˈbetə/",
+      "m": "更好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "best",
+      "p": "/best/",
+      "m": "最好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "well",
+      "p": "/wel/",
+      "m": "好地"
+    },
+    {
+      "pos": "adj.",
+      "w": "nice",
+      "p": "/naɪs/",
+      "m": "好的"
+    },
+    {
+      "pos": "n.",
+      "w": "goodness",
+      "p": "/ˈɡʊdnəs/",
+      "m": "善良"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be good at",
+      "meaning": "擅长"
+    },
+    {
+      "pattern": "good for",
+      "meaning": "对…有益"
+    },
+    {
+      "pattern": "a good idea",
+      "meaning": "好主意"
+    },
+    {
+      "pattern": "good news",
+      "meaning": "好消息"
+    },
+    {
+      "pattern": "for good",
+      "meaning": "永久地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} at drawing.",
+      "cn": "她擅长画画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Walking is {{w}} for your health.",
+      "cn": "走路对健康有益。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is a {{w}} idea.",
+      "cn": "那是个好主意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We heard some {{w}} news today.",
+      "cn": "我们今天听到一些好消息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "good 后接 at 表擅长",
+      "text": "不是 good in。",
+      "wrong": "good in maths",
+      "right": "good at maths"
+    },
+    {
+      "tip": "副词是 well",
+      "text": "修饰动词用 well。",
+      "wrong": "He plays good.",
+      "right": "He plays well."
+    },
+    {
+      "tip": "good for 是对…有益",
+      "text": "for 别丢。",
+      "wrong": "good to health",
+      "right": "good for health"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "good",
+        "好的",
+        "a good plan"
+      ],
+      [
+        "well",
+        "好地",
+        "work well"
+      ],
+      [
+        "fine",
+        "不错的",
+        "feel fine"
+      ],
+      [
+        "great",
+        "极好的",
+        "a great day"
+      ],
+      [
+        "nice",
+        "好的",
+        "a nice trip"
+      ]
+    ],
+    "chant": "好 good，好地 well，不错 fine，极好 great。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ at drawing.",
+      "answer": "good",
+      "hint": "擅长"
+    },
+    {
+      "sentence": "Walking is ___ for your health.",
+      "answer": "good",
+      "hint": "有益"
+    },
+    {
+      "sentence": "That is a ___ idea.",
+      "answer": "good",
+      "hint": "好"
+    },
+    {
+      "sentence": "We heard some ___ news today.",
+      "answer": "good",
+      "hint": "好"
+    },
+    {
+      "sentence": "He is very ___ at chess.",
+      "answer": "good",
+      "hint": "擅长"
+    }
+  ],
+  "review": [
+    "复述面包店递面包的画面",
+    "记 god 合适",
+    "be good at 擅长",
+    "副词是 well"
+  ],
+  "writeSample": "She is {{w}} at drawing."
+}

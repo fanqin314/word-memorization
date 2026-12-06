@@ -1,0 +1,204 @@
+{
+  "word": "bath",
+  "ipaUK": "bɑːθ",
+  "ipaUS": "bæθ",
+  "pos": "n.",
+  "gloss": "洗澡 · 浴缸",
+  "skin": {
+    "name": "洗澡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bath（古英语 bæth 沐浴）",
+    "origin": "整个人泡进热水里",
+    "sense": "画面里水面浮着泡沫和一只黄鸭"
+  },
+  "scene": {
+    "main": "女人靠在浴缸里泡着热水，泡沫浮在水面，一只狗趴在缸边看她",
+    "sub": "整个人泡进热水",
+    "template": "bath",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bath",
+      "p": "/bɑːθ/",
+      "m": "洗澡"
+    },
+    {
+      "pos": "v.",
+      "w": "bathe",
+      "p": "/beɪð/",
+      "m": "给…洗澡"
+    },
+    {
+      "pos": "n.",
+      "w": "bathroom",
+      "p": "/ˈbɑːθruːm/",
+      "m": "浴室"
+    },
+    {
+      "pos": "n.",
+      "w": "bathtub",
+      "p": "/ˈbɑːθtʌb/",
+      "m": "浴缸"
+    },
+    {
+      "pos": "n.",
+      "w": "shower",
+      "p": "/ˈʃaʊə/",
+      "m": "淋浴"
+    },
+    {
+      "pos": "n.",
+      "w": "soap",
+      "p": "/səʊp/",
+      "m": "肥皂"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a bath",
+      "meaning": "洗个澡"
+    },
+    {
+      "pattern": "have a bath",
+      "meaning": "泡澡"
+    },
+    {
+      "pattern": "bath towel",
+      "meaning": "浴巾"
+    },
+    {
+      "pattern": "bath water",
+      "meaning": "洗澡水"
+    },
+    {
+      "pattern": "hot bath",
+      "meaning": "热水澡"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She takes a {{w}} every evening.",
+      "cn": "她每晚都洗澡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A hot {{w}} helps me relax.",
+      "cn": "热水澡帮我放松。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is full of warm water.",
+      "cn": "浴缸里放满了温水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ran a {{w}} for the child.",
+      "cn": "他给孩子放了洗澡水。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bath 是名词 bathe 是动词",
+      "text": "英式洗澡说 have a bath。",
+      "wrong": "I bath every day.",
+      "right": "I take a bath every day."
+    },
+    {
+      "tip": "bathroom 是浴室",
+      "text": "不是\"洗澡间\"直译。",
+      "wrong": "go to bath",
+      "right": "go to the bathroom"
+    },
+    {
+      "tip": "复数 baths 读音变",
+      "text": "th 从 /θ/ 变 /ðz/。",
+      "wrong": "two baths /bɑːθs/",
+      "right": "two baths /bɑːðz/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bath",
+        "泡澡",
+        "take a bath"
+      ],
+      [
+        "shower",
+        "淋浴",
+        "take a shower"
+      ],
+      [
+        "bathe",
+        "给…洗",
+        "bathe the baby"
+      ],
+      [
+        "swim",
+        "游泳",
+        "go swimming"
+      ],
+      [
+        "wash",
+        "洗",
+        "wash one hands"
+      ]
+    ],
+    "chant": "泡澡 bath，淋浴 shower，给…洗 bathe，游泳 swim。"
+  },
+  "fills": [
+    {
+      "sentence": "She takes a ___ every evening.",
+      "answer": "bath",
+      "hint": "洗澡"
+    },
+    {
+      "sentence": "A hot ___ helps me relax.",
+      "answer": "bath",
+      "hint": "热水澡"
+    },
+    {
+      "sentence": "The ___ is full of warm water.",
+      "answer": "bath",
+      "hint": "浴缸"
+    },
+    {
+      "sentence": "He ran a ___ for the child.",
+      "answer": "bath",
+      "hint": "洗澡水"
+    },
+    {
+      "sentence": "The dog needs a ___ after the walk.",
+      "answer": "bath",
+      "hint": "洗澡"
+    }
+  ],
+  "review": [
+    "复述浴缸泡澡的画面",
+    "记 bæth 沐浴",
+    "英式 have a bath",
+    "区分 bath / shower"
+  ],
+  "writeSample": "She takes a {{w}} every evening."
+}

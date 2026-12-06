@@ -1,0 +1,204 @@
+{
+  "word": "grow",
+  "ipaUK": "ɡrəʊ",
+  "ipaUS": "ɡroʊ",
+  "pos": "v.",
+  "gloss": "生长 · 种植 · 变得",
+  "skin": {
+    "name": "生长",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "grow（古英语 growan 生长）",
+    "origin": "一点点往上长",
+    "sense": "画面里给刚起的苗浇水"
+  },
+  "scene": {
+    "main": "菜园里女人弯着腰，拿水壶给一排向日葵幼苗浇水，土刚翻过",
+    "sub": "一点点往上长",
+    "template": "grow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "grow",
+      "p": "/ɡrəʊ/",
+      "m": "生长"
+    },
+    {
+      "pos": "v.",
+      "w": "grew",
+      "p": "/ɡruː/",
+      "m": "生长(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "grown",
+      "p": "/ɡrəʊn/",
+      "m": "生长(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "growth",
+      "p": "/ɡrəʊθ/",
+      "m": "增长"
+    },
+    {
+      "pos": "n.",
+      "w": "grower",
+      "p": "/ˈɡrəʊə/",
+      "m": "种植者"
+    },
+    {
+      "pos": "adj.",
+      "w": "grown-up",
+      "p": "/ˈɡrəʊnʌp/",
+      "m": "成年的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "grow up",
+      "meaning": "长大"
+    },
+    {
+      "pattern": "grow into",
+      "meaning": "长成"
+    },
+    {
+      "pattern": "grow crops",
+      "meaning": "种庄稼"
+    },
+    {
+      "pattern": "grow rapidly",
+      "meaning": "迅速增长"
+    },
+    {
+      "pattern": "grow out of",
+      "meaning": "因长大而不合穿"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These plants {{w}} fast in summer.",
+      "cn": "这些植物夏天长得快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children {{w}} up so quickly.",
+      "cn": "孩子长得真快。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Farmers {{w}} rice in this area.",
+      "cn": "农民在这一带种水稻。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city has {{w}}n a lot.",
+      "cn": "这座城市变化很大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 grew 分词 grown",
+      "text": "不是 growed。",
+      "wrong": "growed",
+      "right": "grew"
+    },
+    {
+      "tip": "grow up 是长大",
+      "text": "不是\"往上长\"。",
+      "wrong": "grow up a tree",
+      "right": "grow a tree"
+    },
+    {
+      "tip": "名词是 growth",
+      "text": "增长用 growth。",
+      "wrong": "the grow of sales",
+      "right": "the growth of sales"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grow",
+        "生长",
+        "grow fast"
+      ],
+      [
+        "plant",
+        "种植",
+        "plant a tree"
+      ],
+      [
+        "raise",
+        "养育",
+        "raise children"
+      ],
+      [
+        "increase",
+        "增加",
+        "increase in price"
+      ],
+      [
+        "develop",
+        "发展",
+        "develop skills"
+      ]
+    ],
+    "chant": "生长 grow，种植 plant，养育 raise，增加 increase，发展 develop。"
+  },
+  "fills": [
+    {
+      "sentence": "These plants ___ fast in summer.",
+      "answer": "grow",
+      "hint": "生长"
+    },
+    {
+      "sentence": "Children ___ up so quickly.",
+      "answer": "grow",
+      "hint": "长大"
+    },
+    {
+      "sentence": "Farmers ___ rice in this area.",
+      "answer": "grow",
+      "hint": "种植"
+    },
+    {
+      "sentence": "The city has ___n a lot.",
+      "answer": "grow",
+      "hint": "变化(过去分词)"
+    },
+    {
+      "sentence": "She wants to ___ vegetables.",
+      "answer": "grow",
+      "hint": "种"
+    }
+  ],
+  "review": [
+    "复述给幼苗浇水的画面",
+    "记 growan 生长",
+    "过去式 grew 分词 grown",
+    "grow up 长大"
+  ],
+  "writeSample": "These plants {{w}} fast in summer."
+}

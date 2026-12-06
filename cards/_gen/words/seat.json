@@ -1,0 +1,204 @@
+{
+  "word": "seat",
+  "ipaUK": "siːt",
+  "ipaUS": "siːt",
+  "pos": "n.",
+  "gloss": "座位 · 使就座",
+  "skin": {
+    "name": "座位",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "seat（古诺斯 sæti 坐处）",
+    "origin": "留给你屁股的那个位置",
+    "sense": "画面里靠窗的位子上坐着人"
+  },
+  "scene": {
+    "main": "女人坐在火车靠窗的位子上，头微偏看着窗外掠过的山与水",
+    "sub": "留给屁股的位置",
+    "template": "seat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "座位"
+    },
+    {
+      "pos": "v.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "使坐下"
+    },
+    {
+      "pos": "n.",
+      "w": "seats",
+      "p": "/siːts/",
+      "m": "座位(复数)"
+    },
+    {
+      "pos": "v.",
+      "w": "sit",
+      "p": "/sɪt/",
+      "m": "坐下"
+    },
+    {
+      "pos": "n.",
+      "w": "chair",
+      "p": "/tʃeə/",
+      "m": "椅子"
+    },
+    {
+      "pos": "n.",
+      "w": "bench",
+      "p": "/bentʃ/",
+      "m": "长椅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a seat",
+      "meaning": "请坐"
+    },
+    {
+      "pattern": "a window seat",
+      "meaning": "靠窗座位"
+    },
+    {
+      "pattern": "be seated",
+      "meaning": "就座"
+    },
+    {
+      "pattern": "seat belt",
+      "meaning": "安全带"
+    },
+    {
+      "pattern": "book a seat",
+      "meaning": "订座"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please take your {{w}}.",
+      "cn": "请就座。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I booked a {{w}} by the window.",
+      "cn": "我订了个靠窗座位。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Fasten your {{w}} belt, please.",
+      "cn": "请系好安全带。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All the {{w}}s were taken.",
+      "cn": "所有座位都被占了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take a seat 是请坐",
+      "text": "不是\"拿个座位\"。",
+      "wrong": "take a chair to sit",
+      "right": "take a seat"
+    },
+    {
+      "tip": "seat 是名词 sit 是动词",
+      "text": "别混。",
+      "wrong": "Please seat down.",
+      "right": "Please sit down."
+    },
+    {
+      "tip": "be seated 更正式",
+      "text": "正式场合用。",
+      "wrong": "Please be sit.",
+      "right": "Please be seated."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "seat",
+        "座位",
+        "a window seat"
+      ],
+      [
+        "chair",
+        "椅子",
+        "a wooden chair"
+      ],
+      [
+        "bench",
+        "长椅",
+        "a park bench"
+      ],
+      [
+        "sit",
+        "坐下",
+        "sit down"
+      ],
+      [
+        "place",
+        "位子",
+        "in my place"
+      ]
+    ],
+    "chant": "座位 seat，椅子 chair，长椅 bench，坐下 sit。"
+  },
+  "fills": [
+    {
+      "sentence": "Please take your ___.",
+      "answer": "seat",
+      "hint": "座位"
+    },
+    {
+      "sentence": "I booked a ___ by the window.",
+      "answer": "seat",
+      "hint": "座位"
+    },
+    {
+      "sentence": "Fasten your ___ belt, please.",
+      "answer": "seat",
+      "hint": "安全"
+    },
+    {
+      "sentence": "All the ___s were taken.",
+      "answer": "seat",
+      "hint": "座位"
+    },
+    {
+      "sentence": "He gave his ___ to an old man.",
+      "answer": "seat",
+      "hint": "座位"
+    }
+  ],
+  "review": [
+    "复述靠窗座位看风景的画面",
+    "记 sæti 坐处",
+    "take a seat 请坐",
+    "seat 名词 sit 动词"
+  ],
+  "writeSample": "Please take your {{w}}."
+}

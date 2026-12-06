@@ -1,0 +1,204 @@
+{
+  "word": "top",
+  "ipaUK": "tɒp",
+  "ipaUS": "tɑːp",
+  "pos": "n.",
+  "gloss": "顶部 · 顶端 · 最好的",
+  "skin": {
+    "name": "顶部",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "top（古英语 topp 顶）",
+    "origin": "最上面那一截",
+    "sense": "画面里爬上梯子修剪树顶"
+  },
+  "scene": {
+    "main": "女人站在一把木梯上，手伸向一棵大树的最高处修剪枝条",
+    "sub": "最上面那一截",
+    "template": "top",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "top",
+      "p": "/tɒp/",
+      "m": "顶部"
+    },
+    {
+      "pos": "adj.",
+      "w": "top",
+      "p": "/tɒp/",
+      "m": "最高的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bottom",
+      "p": "/ˈbɒtəm/",
+      "m": "底部"
+    },
+    {
+      "pos": "n.",
+      "w": "peak",
+      "p": "/piːk/",
+      "m": "峰顶"
+    },
+    {
+      "pos": "n.",
+      "w": "surface",
+      "p": "/ˈsɜːfɪs/",
+      "m": "表面"
+    },
+    {
+      "pos": "adj.",
+      "w": "upper",
+      "p": "/ˈʌpə/",
+      "m": "上部的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on top of",
+      "meaning": "在…上面"
+    },
+    {
+      "pattern": "at the top",
+      "meaning": "在顶部"
+    },
+    {
+      "pattern": "top student",
+      "meaning": "尖子生"
+    },
+    {
+      "pattern": "from top to bottom",
+      "meaning": "从上到下"
+    },
+    {
+      "pattern": "top floor",
+      "meaning": "顶层"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put a star on the {{w}} of the tree.",
+      "cn": "她把一颗星放在树顶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is the {{w}} student in our class.",
+      "cn": "他是我们班的尖子生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We live on the {{w}} floor.",
+      "cn": "我们住顶层。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The book is on {{w}} of the desk.",
+      "cn": "书在书桌上面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on top of 三词",
+      "text": "不是 on the top of 一定对，都可。",
+      "wrong": "on top the desk",
+      "right": "on top of the desk"
+    },
+    {
+      "tip": "top 指物不指人",
+      "text": "人高用 tall。",
+      "wrong": "a top man",
+      "right": "a tall man"
+    },
+    {
+      "tip": "at the top of 接范围",
+      "text": "山/页/名单都可用。",
+      "wrong": "in the top",
+      "right": "at the top"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "top",
+        "顶部",
+        "the top of the hill"
+      ],
+      [
+        "peak",
+        "峰顶",
+        "the mountain peak"
+      ],
+      [
+        "surface",
+        "表面",
+        "on the surface"
+      ],
+      [
+        "bottom",
+        "底部",
+        "at the bottom"
+      ],
+      [
+        "upper",
+        "上部的",
+        "the upper floor"
+      ]
+    ],
+    "chant": "顶部 top，峰顶 peak，表面 surface，底部 bottom。"
+  },
+  "fills": [
+    {
+      "sentence": "She put a star on the ___ of the tree.",
+      "answer": "top",
+      "hint": "顶部"
+    },
+    {
+      "sentence": "He is the ___ student in our class.",
+      "answer": "top",
+      "hint": "尖子"
+    },
+    {
+      "sentence": "We live on the ___ floor.",
+      "answer": "top",
+      "hint": "顶"
+    },
+    {
+      "sentence": "The book is on ___ of the desk.",
+      "answer": "top",
+      "hint": "上面"
+    },
+    {
+      "sentence": "He climbed to the ___ of the hill.",
+      "answer": "top",
+      "hint": "顶"
+    }
+  ],
+  "review": [
+    "复述爬梯剪树顶的画面",
+    "记 topp 顶",
+    "on top of 在…上面",
+    "top student 尖子生"
+  ],
+  "writeSample": "She put a star on the {{w}} of the tree."
+}

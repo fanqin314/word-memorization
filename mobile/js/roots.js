@@ -338,23 +338,39 @@ const rtG = {
   alpha: 0, raf: 0, running: false, built: false,
   w: 0, h: 0, dpr: 1, autoFrame: true,
   view: { k: 1, tx: 0, ty: 0 },
-  sel: null, hi: new Set(), dim: null
+  sel: null, hi: new Set(), dim: null,
+  /* 已展开的词根：默认全部收起，单词都折进球里，点球才摊开 */
+  open: new Set()
 };
+
+/* 单词只有在它所在的球被点开后才参与布局和绘制 */
+function rtVis(nd){
+  return !nd || nd.kind !== 'word' || (nd.parent && rtG.open.has(nd.parent.id));
+}
 
 function rtBuildGraph(){
   const nodes = [];
   rtG.links = [];
   let seq = 0;
-  const groups = rootsGroups.filter(g => g.kind !== 'solo');
-  const solo = rootsGroups.find(g => g.kind === 'solo');
-  const list = groups.slice();
-  /* 单字词根（借词）不再挂成一个几十根刺的大星：
-     按 6 个一组拆成小簇，散到外圈，视觉上是外围的碎屑而不是扇面 */
-  const clumps = [];
-  if(solo && solo.words.length){
-    for(let i = 0; i < solo.words.length; i += 6){
-      clumps.push({ kind: 'solo', label: '', meaning: '整体记忆', words: solo.words.slice(i, i + 6) });
+  /* 只有一个词的词根（含借词）在图上全是一颗颗标着「1」的小球，
+     数量最多、信息最少，统一收进一颗球里；两颗词以下的词根才算常规球 */
+  const all = rootsGroups.slice();
+  const list = all.filter(g => g.kind !== 'solo' && g.words.length >= 2);
+  const merged = [];
+  all.forEach(g => {
+    if(g.kind === 'solo' || g.words.length < 2){
+      g.words.forEach(w => merged.push({ stem: g.kind === 'solo' ? '' : (g.label || ''), word: w }));
     }
+  });
+  const clumps = [];
+  if(merged.length){
+    clumps.push({
+      kind: 'solo',
+      label: '单字',
+      meaning: '一个词根只带一个词',
+      words: merged.map(m => m.word),
+      pairs: merged
+    });
   }
 
   /* 一枚词根 + 环绕它的单词；ang/rad 是初始位置 */
@@ -365,9 +381,11 @@ function rtBuildGraph(){
       label: g.label || '',
       meaning: g.meaning || '',
       wlist: g.words.slice(),
+      kids: [],
+      pairs: g.pairs || null,
       x: Math.cos(ang) * rad, y: Math.sin(ang) * rad,
       vx: 0, vy: 0,
-      r: small ? 3.4 : 5 + Math.min(7, Math.sqrt(g.words.length) * 2.4)
+      r: small ? (g.kind === 'solo' ? 10 : 3.4) : 5 + Math.min(7, Math.sqrt(g.words.length) * 2.4)
     };
     nodes.push(root);
     const n = g.words.length;
@@ -380,11 +398,13 @@ function rtBuildGraph(){
         kind: 'word',
         label: w.word,
         word: w,
+        parent: root,
         x: root.x + Math.cos(a2) * d,
         y: root.y + Math.sin(a2) * d,
         vx: 0, vy: 0, r: 3.6
       };
       nodes.push(wn);
+      root.kids.push(wn);
       rtG.links.push({ a: root, b: wn, len: small ? 34 : 42 });
     });
   };
@@ -398,6 +418,7 @@ function rtBuildGraph(){
   clumps.forEach((g, i) => addCluster(g, i * GA * 1.6 + .8, 232 + (i % 3) * 24, true));
 
   rtG.nodes = nodes;
+  rtG.open.clear();
   rtG.alpha = 1;
   rtG.autoFrame = true;
 }
@@ -448,6 +469,7 @@ function rtFitView(){
   if(!rtG.w || !nodes.length) return;
   let minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9;
   nodes.forEach(n => {
+    if(!rtVis(n)) return;          /* 收起的球里那些单词不参与取景 */
     if(n.x < minX) minX = n.x;
     if(n.y < minY) minY = n.y;
     if(n.x > maxX) maxX = n.x;
@@ -494,8 +516,10 @@ function rtSimStep(){
   const a = rtG.alpha;
   for(let i = 0; i < n; i++){
     const p = nodes[i];
+    if(!rtVis(p)) continue;
     for(let j = i + 1; j < n; j++){
       const q = nodes[j];
+      if(!rtVis(q)) continue;
       let dx = q.x - p.x, dy = q.y - p.y;
       let d2 = dx * dx + dy * dy;
       if(d2 < .01){ dx = Math.random() - .5; dy = Math.random() - .5; d2 = .01; }
@@ -509,6 +533,7 @@ function rtSimStep(){
   }
   links.forEach(l => {
     const p = l.a, q = l.b;
+    if(!rtVis(p) || !rtVis(q)) return;
     const dx = q.x - p.x, dy = q.y - p.y;
     const d = Math.sqrt(dx * dx + dy * dy) || .001;
     const f = (d - l.len) / d * .09 * a;
@@ -517,6 +542,7 @@ function rtSimStep(){
   });
   for(let i = 0; i < n; i++){
     const p = nodes[i];
+    if(!rtVis(p)) continue;
     p.vx -= p.x * .03 * a;
     p.vy -= p.y * .03 * a;
     /* 软边界：不让图散到画布外，保持团状轮廓 */
@@ -549,6 +575,7 @@ function rtDraw(){
 
   /* 连线 */
   rtG.links.forEach(l => {
+    if(!rtVis(l.a) || !rtVis(l.b)) return;   /* 球没点开时，里面的单词和线都不画 */
     const active = sel && (l.a.id === sel || l.b.id === sel);
     if(active) ctx.strokeStyle = 'rgba(70,102,110,.78)';
     else if(dim) ctx.strokeStyle = isDim(l.a.id) && isDim(l.b.id) ? 'rgba(46,54,62,.05)' : 'rgba(46,54,62,.16)';
@@ -594,9 +621,38 @@ function rtDraw(){
   };
 
   const words = [], roots = [];
-  rtG.nodes.forEach(nd => (nd.kind === 'word' ? words : roots).push(nd));
+  rtG.nodes.forEach(nd => {
+    if(!rtVis(nd)) return;
+    (nd.kind === 'word' ? words : roots).push(nd);
+  });
   words.forEach(drawNode);
   roots.forEach(drawNode);
+
+  /* 收起的球：右上角挂一枚小计数，告诉里面还压着几个词 */
+  roots.forEach(nd => {
+    if(rtG.open.has(nd.id) || !nd.kids || !nd.kids.length) return;
+    const x = nd.x * k + tx, y = nd.y * k + ty;
+    if(x < -30 || y < -30 || x > rtG.w + 30 || y > rtG.h + 30) return;
+    const r = nd.r * fs;
+    const bx = x + r + 5, by = y - r - 3;
+    const txt = String(nd.kids.length);
+    const br = 5.5 + txt.length * 1.6;
+    const dimmed = dim ? !dim.has(nd.id) : false;
+    ctx.globalAlpha = dimmed ? .18 : 1;
+    ctx.beginPath();
+    ctx.arc(bx, by, br, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(255,255,255,.94)';
+    ctx.fill();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = 'rgba(46,54,62,.16)';
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(46,54,62,.7)';
+    ctx.font = '700 7.5px "Helvetica Neue", Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(txt, bx, by + .5);
+    ctx.globalAlpha = 1;
+  });
 
   /* 标签：词根按词数优先排，放不下就跳过，避免糊成一团 */
   const placed = [];
@@ -650,6 +706,7 @@ function rtHit(mx, my){
   const k = rtG.view.k, tx = rtG.view.tx, ty = rtG.view.ty;
   let best = null, bestD = 1e9;
   rtG.nodes.forEach(nd => {
+    if(!rtVis(nd)) return;
     const x = nd.x * k + tx, y = nd.y * k + ty;
     const d = Math.hypot(mx - x, my - y);
     const lim = nd.kind === 'word' ? 14 : 20;
@@ -767,6 +824,8 @@ function rtInitCanvas(){
 }
 
 function rtSelectNode(nd){
+  /* 点球 = 摊开 / 收回这簇单词；摊开后才点得到里面的小点 */
+  if(nd.kind !== 'word') rtToggleRoot(nd);
   rtG.sel = nd.id;
   rtG.hi = new Set([nd.id]);
   rtG.links.forEach(l => {
@@ -776,6 +835,32 @@ function rtSelectNode(nd){
   rtDraw();
   rtShowInfo(nd);
   sfxPlay('tap');
+}
+
+/* 收起的球点开：单词按一圈摆到球周围再让力学接管；再点一次收回 */
+function rtToggleRoot(root){
+  /* 单字球里几百个词，摊成小点会糊成一团：点它只把词列表展开在右下角 */
+  if(root.kind === 'solo'){
+    rtReheat(.35);
+    return;
+  }
+  if(rtG.open.has(root.id)){
+    rtG.open.delete(root.id);
+    const selNode = rtG.nodes.find(n => n.id === rtG.sel);
+    if(selNode && selNode.kind === 'word' && selNode.parent === root) rtG.sel = root.id;
+  } else {
+    rtG.open.add(root.id);
+    const kids = root.kids || [];
+    kids.forEach((w, j) => {
+      const a = (j / Math.max(1, kids.length)) * Math.PI * 2 + Math.random() * .3;
+      const d = 34 + (j % 3) * 7;
+      w.x = root.x + Math.cos(a) * d;
+      w.y = root.y + Math.sin(a) * d;
+      w.vx = w.vy = 0;
+    });
+  }
+  rtReheat(.6);
+  rtDraw();
 }
 
 function rtHideInfo(){
@@ -794,6 +879,16 @@ function rtShowInfo(nd){
       '<div class="rt-gi-t">' + esc(w.word) + '</div>' +
       '<div class="rt-gi-s">' + esc(w.gloss || '') + '</div>' +
       '<a class="rt-gi-link" href="' + esc(rtHref(w)) + '">打开词卡 ›</a>';
+  } else if(nd.kind === 'solo' && nd.pairs){
+    /* 合并出来的「单字」球：每个词带上它自己的词根，才知道为什么在这 */
+    html +=
+      '<div class="rt-gi-k">单字词根 · ' + nd.pairs.length + ' 个词</div>' +
+      '<div class="rt-gi-t">' + esc(nd.label) + '<i>' + esc(nd.meaning || '') + '</i></div>' +
+      '<div class="rt-gi-chips">' +
+        nd.pairs.map(p => '<a href="' + esc(rtHref(p.word)) + '">' +
+          '<b>' + esc(p.stem || p.word.word) + '</b>' +
+          '<span>' + esc(p.stem ? (p.word.word + ' · ' + (p.word.gloss || '')) : (p.word.gloss || '')) + '</span></a>').join('') +
+      '</div>';
   } else {
     html +=
       '<div class="rt-gi-k">' + (nd.kind === 'official' ? '核心词根' : (nd.kind === 'solo' ? '借词' : '词根')) +

@@ -1,0 +1,204 @@
+{
+  "word": "love",
+  "ipaUK": "lʌv",
+  "ipaUS": "lʌv",
+  "pos": "v.",
+  "gloss": "爱 · 热爱",
+  "skin": {
+    "name": "爱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "love（古英语 lufu 爱）",
+    "origin": "把对方放进心里最软的那块",
+    "sense": "画面里祖孙在花园门口抱在一起"
+  },
+  "scene": {
+    "main": "花园门口，老人弯下腰把小女孩整个抱进怀里，她搂着他的脖子",
+    "sub": "放进心里最软的那块",
+    "template": "love",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "love",
+      "p": "/lʌv/",
+      "m": "爱"
+    },
+    {
+      "pos": "n.",
+      "w": "love",
+      "p": "/lʌv/",
+      "m": "爱"
+    },
+    {
+      "pos": "adj.",
+      "w": "lovely",
+      "p": "/ˈlʌvli/",
+      "m": "可爱的"
+    },
+    {
+      "pos": "adj.",
+      "w": "loving",
+      "p": "/ˈlʌvɪŋ/",
+      "m": "深情的"
+    },
+    {
+      "pos": "n.",
+      "w": "lover",
+      "p": "/ˈlʌvə/",
+      "m": "爱人"
+    },
+    {
+      "pos": "n.",
+      "w": "beloved",
+      "p": "/bɪˈlʌvɪd/",
+      "m": "心爱的人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fall in love",
+      "meaning": "爱上"
+    },
+    {
+      "pattern": "love to do",
+      "meaning": "喜欢做"
+    },
+    {
+      "pattern": "with love",
+      "meaning": "带着爱"
+    },
+    {
+      "pattern": "love at first sight",
+      "meaning": "一见钟情"
+    },
+    {
+      "pattern": "in love with",
+      "meaning": "爱着"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} reading in the evening.",
+      "cn": "我喜欢晚上读书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They fell in {{w}} at college.",
+      "cn": "他们在大学相爱了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s her little dog.",
+      "cn": "她很爱她的小狗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}}ly little garden.",
+      "cn": "这是座可爱的小花园。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "love doing 表爱好",
+      "text": "love to do 表具体一次。",
+      "wrong": "I love to reading",
+      "right": "I love reading"
+    },
+    {
+      "tip": "lovely 是\"可爱的\"",
+      "text": "不是\"充满爱的\"。",
+      "wrong": "a love day",
+      "right": "a lovely day"
+    },
+    {
+      "tip": "fall in love 用 in",
+      "text": "不是 fall in love to。",
+      "wrong": "fall in love to her",
+      "right": "fall in love with her"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "love",
+        "爱",
+        "love music"
+      ],
+      [
+        "like",
+        "喜欢",
+        "like tea"
+      ],
+      [
+        "adore",
+        "钟爱",
+        "adore children"
+      ],
+      [
+        "enjoy",
+        "享受",
+        "enjoy the trip"
+      ],
+      [
+        "hate",
+        "恨",
+        "hate noise"
+      ]
+    ],
+    "chant": "爱 love，喜欢 like，钟爱 adore，享受 enjoy，恨 hate。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ reading in the evening.",
+      "answer": "love",
+      "hint": "喜欢"
+    },
+    {
+      "sentence": "They fell in ___ at college.",
+      "answer": "love",
+      "hint": "爱"
+    },
+    {
+      "sentence": "She ___s her little dog.",
+      "answer": "love",
+      "hint": "爱(三单)"
+    },
+    {
+      "sentence": "This is a ___ly little garden.",
+      "answer": "love",
+      "hint": "可爱"
+    },
+    {
+      "sentence": "He ___s his job very much.",
+      "answer": "love",
+      "hint": "热爱"
+    }
+  ],
+  "review": [
+    "复述祖孙相拥的画面",
+    "记 lufu 爱",
+    "love doing 表爱好",
+    "lovely 是可爱"
+  ],
+  "writeSample": "I {{w}} reading in the evening."
+}

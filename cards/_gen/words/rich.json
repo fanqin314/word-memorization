@@ -1,0 +1,204 @@
+{
+  "word": "rich",
+  "ipaUK": "rɪtʃ",
+  "ipaUS": "rɪtʃ",
+  "pos": "adj.",
+  "gloss": "富有的 · 丰富的",
+  "skin": {
+    "name": "富有的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "rich（古英语 rice 强盛）",
+    "origin": "手里东西多到用不完",
+    "sense": "画面里大宅前的花园与豪车"
+  },
+  "scene": {
+    "main": "女人站在一栋大宅前的花园里，旁边停着一辆深色轿车，花丛修剪整齐",
+    "sub": "东西多到用不完",
+    "template": "rich",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "rich",
+      "p": "/rɪtʃ/",
+      "m": "富有的"
+    },
+    {
+      "pos": "adj.",
+      "w": "richer",
+      "p": "/ˈrɪtʃə/",
+      "m": "更富的"
+    },
+    {
+      "pos": "n.",
+      "w": "rich",
+      "p": "/rɪtʃ/",
+      "m": "有钱人"
+    },
+    {
+      "pos": "n.",
+      "w": "wealth",
+      "p": "/welθ/",
+      "m": "财富"
+    },
+    {
+      "pos": "n.",
+      "w": "richness",
+      "p": "/ˈrɪtʃnəs/",
+      "m": "丰富"
+    },
+    {
+      "pos": "adj.",
+      "w": "poor",
+      "p": "/pɔː/",
+      "m": "穷的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the rich",
+      "meaning": "富人们"
+    },
+    {
+      "pattern": "rich in",
+      "meaning": "富含"
+    },
+    {
+      "pattern": "rich soil",
+      "meaning": "肥沃土壤"
+    },
+    {
+      "pattern": "a rich family",
+      "meaning": "富裕家庭"
+    },
+    {
+      "pattern": "rich food",
+      "meaning": "油腻丰盛的食物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He grew {{w}} by selling fruit.",
+      "cn": "他靠卖水果致富。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This soil is {{w}} in minerals.",
+      "cn": "这土壤富含矿物质。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She comes from a {{w}} family.",
+      "cn": "她出身富裕家庭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city has a {{w}} history.",
+      "cn": "这座城市历史悠久丰富。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "the rich 表\"富人\"",
+      "text": "类指复数，动词用复数。",
+      "wrong": "The rich is happy.",
+      "right": "The rich are happy."
+    },
+    {
+      "tip": "rich in 是富含",
+      "text": "不是\"有钱在\"。",
+      "wrong": "rich of vitamins",
+      "right": "rich in vitamins"
+    },
+    {
+      "tip": "富有人用 rich man",
+      "text": "不用 rich person 也行。",
+      "wrong": "a rich of man",
+      "right": "a rich man"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rich",
+        "富有的",
+        "a rich family"
+      ],
+      [
+        "wealthy",
+        "富裕的",
+        "a wealthy country"
+      ],
+      [
+        "poor",
+        "贫穷的",
+        "a poor village"
+      ],
+      [
+        "plenty",
+        "大量",
+        "plenty of time"
+      ],
+      [
+        "abundant",
+        "丰富的",
+        "abundant water"
+      ]
+    ],
+    "chant": "富有 rich，富裕 wealthy，贫穷 poor，丰富 abundant。"
+  },
+  "fills": [
+    {
+      "sentence": "He grew ___ by selling fruit.",
+      "answer": "rich",
+      "hint": "富"
+    },
+    {
+      "sentence": "This soil is ___ in minerals.",
+      "answer": "rich",
+      "hint": "富含"
+    },
+    {
+      "sentence": "She comes from a ___ family.",
+      "answer": "rich",
+      "hint": "富裕"
+    },
+    {
+      "sentence": "The city has a ___ history.",
+      "answer": "rich",
+      "hint": "丰富"
+    },
+    {
+      "sentence": "The soup is very ___.",
+      "answer": "rich",
+      "hint": "浓郁"
+    }
+  ],
+  "review": [
+    "复述大宅花园的画面",
+    "记 rice 强盛",
+    "the rich 表富人",
+    "rich in 是富含"
+  ],
+  "writeSample": "He grew {{w}} by selling fruit."
+}

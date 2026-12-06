@@ -1,0 +1,204 @@
+{
+  "word": "wrong",
+  "ipaUK": "rɒŋ",
+  "ipaUS": "rɔːŋ",
+  "pos": "adj.",
+  "gloss": "错误的 · 有毛病的",
+  "skin": {
+    "name": "错误的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wrong（古诺斯 rangr 歪的）",
+    "origin": "歪到不该去的那一侧",
+    "sense": "画面里一拍脑门懊恼"
+  },
+  "scene": {
+    "main": "男孩一拍脑门闭上眼，脚边的箱子翻倒，东西散了一地",
+    "sub": "歪到不该去的一侧",
+    "template": "wrong",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "wrong",
+      "p": "/rɒŋ/",
+      "m": "错误的"
+    },
+    {
+      "pos": "adv.",
+      "w": "wrongly",
+      "p": "/ˈrɒŋli/",
+      "m": "错误地"
+    },
+    {
+      "pos": "n.",
+      "w": "wrong",
+      "p": "/rɒŋ/",
+      "m": "错误"
+    },
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "正确的"
+    },
+    {
+      "pos": "adj.",
+      "w": "mistaken",
+      "p": "/mɪˈsteɪkən/",
+      "m": "弄错的"
+    },
+    {
+      "pos": "n.",
+      "w": "mistake",
+      "p": "/mɪˈsteɪk/",
+      "m": "错误"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go wrong",
+      "meaning": "出问题"
+    },
+    {
+      "pattern": "the wrong way",
+      "meaning": "错误方法"
+    },
+    {
+      "pattern": "be wrong about",
+      "meaning": "弄错"
+    },
+    {
+      "pattern": "in the wrong",
+      "meaning": "有错"
+    },
+    {
+      "pattern": "wrong number",
+      "meaning": "打错电话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You took the {{w}} bus.",
+      "cn": "你上错公交车了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Something has gone {{w}} with the plan.",
+      "cn": "计划出了点问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Sorry, I have the {{w}} number.",
+      "cn": "抱歉，我打错号码了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}} about the date.",
+      "cn": "他把日期弄错了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wrong 是形容词",
+      "text": "错误地用 wrongly。",
+      "wrong": "He answered wrong.",
+      "right": "He answered wrongly."
+    },
+    {
+      "tip": "go wrong 是出问题",
+      "text": "不是\"走错\"。",
+      "wrong": "go the wrong",
+      "right": "go wrong"
+    },
+    {
+      "tip": "wrong 与 mistaken 不同",
+      "text": "mistaken 常作表语。",
+      "wrong": "You are mistake.",
+      "right": "You are mistaken."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wrong",
+        "错误的",
+        "the wrong way"
+      ],
+      [
+        "mistaken",
+        "弄错的",
+        "be mistaken"
+      ],
+      [
+        "false",
+        "假的",
+        "a false name"
+      ],
+      [
+        "incorrect",
+        "不正确的",
+        "an incorrect answer"
+      ],
+      [
+        "right",
+        "正确的",
+        "the right way"
+      ]
+    ],
+    "chant": "错 wrong，弄错 mistaken，假的 false，对 right。"
+  },
+  "fills": [
+    {
+      "sentence": "You took the ___ bus.",
+      "answer": "wrong",
+      "hint": "错"
+    },
+    {
+      "sentence": "Something has gone ___ with the plan.",
+      "answer": "wrong",
+      "hint": "出问题"
+    },
+    {
+      "sentence": "Sorry, I have the ___ number.",
+      "answer": "wrong",
+      "hint": "错"
+    },
+    {
+      "sentence": "He was ___ about the date.",
+      "answer": "wrong",
+      "hint": "弄错"
+    },
+    {
+      "sentence": "That is the ___ answer.",
+      "answer": "wrong",
+      "hint": "错"
+    }
+  ],
+  "review": [
+    "复述拍脑门懊恼的画面",
+    "记 rangr 歪",
+    "go wrong 出问题",
+    "副词用 wrongly"
+  ],
+  "writeSample": "You took the {{w}} bus."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "early",
+  "ipaUK": "ˈɜːli",
+  "ipaUS": "ˈɜːrli",
+  "pos": "adj.",
+  "gloss": "早的 · 早期的",
+  "skin": {
+    "name": "早的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ear（古英语 ær 早）+ -ly",
+    "origin": "时间往前挪一点",
+    "sense": "画面里站台只有一个人"
+  },
+  "scene": {
+    "main": "清晨的站台空荡荡，天边刚泛白，一个女子提着包等第一班车",
+    "sub": "时间往前挪一点",
+    "template": "early",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "early",
+      "p": "/ˈɜːli/",
+      "m": "早的"
+    },
+    {
+      "pos": "adv.",
+      "w": "early",
+      "p": "/ˈɜːli/",
+      "m": "早"
+    },
+    {
+      "pos": "adj.",
+      "w": "earlier",
+      "p": "/ˈɜːliə/",
+      "m": "更早的"
+    },
+    {
+      "pos": "adj.",
+      "w": "late",
+      "p": "/leɪt/",
+      "m": "晚的"
+    },
+    {
+      "pos": "adv.",
+      "w": "soon",
+      "p": "/suːn/",
+      "m": "不久"
+    },
+    {
+      "pos": "n.",
+      "w": "dawn",
+      "p": "/dɔːn/",
+      "m": "黎明"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "early morning",
+      "meaning": "清晨"
+    },
+    {
+      "pattern": "early bird",
+      "meaning": "早起的人"
+    },
+    {
+      "pattern": "get up early",
+      "meaning": "早起"
+    },
+    {
+      "pattern": "as early as",
+      "meaning": "早在"
+    },
+    {
+      "pattern": "early stage",
+      "meaning": "早期阶段"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gets up {{w}} every morning.",
+      "cn": "他每天清晨就起床。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We arrived {{w}} for the flight.",
+      "cn": "我们提前到了机场。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train left {{w}} today.",
+      "cn": "今天火车提早开了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In the {{w}} morning the street is quiet.",
+      "cn": "清晨街道很安静。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "early 既可形也可副",
+      "text": "副词不必加 -ly。",
+      "wrong": "He came earlily.",
+      "right": "He came early."
+    },
+    {
+      "tip": "比较级是 earlier",
+      "text": "不是 earlyer。",
+      "wrong": "earlyer",
+      "right": "earlier"
+    },
+    {
+      "tip": "early 不是 soon",
+      "text": "early 指时间早，soon 指不久后。",
+      "wrong": "He will come early soon",
+      "right": "He will come soon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "early",
+        "早的",
+        "early morning"
+      ],
+      [
+        "late",
+        "晚的",
+        "late night"
+      ],
+      [
+        "soon",
+        "不久",
+        "come soon"
+      ],
+      [
+        "quick",
+        "快的",
+        "a quick reply"
+      ],
+      [
+        "prompt",
+        "及时的",
+        "a prompt answer"
+      ]
+    ],
+    "chant": "早 early，晚 late，不久 soon，快 quick，及时 prompt。"
+  },
+  "fills": [
+    {
+      "sentence": "He gets up ___ every morning.",
+      "answer": "early",
+      "hint": "早"
+    },
+    {
+      "sentence": "We arrived ___ for the flight.",
+      "answer": "early",
+      "hint": "提前"
+    },
+    {
+      "sentence": "The train left ___ today.",
+      "answer": "early",
+      "hint": "提早"
+    },
+    {
+      "sentence": "In the ___ morning the street is quiet.",
+      "answer": "early",
+      "hint": "清晨"
+    },
+    {
+      "sentence": "She came ten minutes ___.",
+      "answer": "early",
+      "hint": "早"
+    }
+  ],
+  "review": [
+    "复述空荡站台的画面",
+    "记 ær 早 + -ly",
+    "形副同形",
+    "比较级 earlier"
+  ],
+  "writeSample": "He gets up {{w}} every morning."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "film",
+  "ipaUK": "fɪlm",
+  "ipaUS": "fɪlm",
+  "pos": "n.",
+  "gloss": "电影 · 胶片",
+  "skin": {
+    "name": "电影",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "film（古英语 filmen 薄膜）",
+    "origin": "一层薄薄的感光层，后来指片",
+    "sense": "画面里银幕上跑着一只狐狸"
+  },
+  "scene": {
+    "main": "电影院放映厅里座位空着，银幕上一只赤狐正穿过光影",
+    "sub": "一层薄薄的影像层",
+    "template": "film",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "电影"
+    },
+    {
+      "pos": "n.",
+      "w": "movie",
+      "p": "/ˈmuːvi/",
+      "m": "电影(美式)"
+    },
+    {
+      "pos": "n.",
+      "w": "cinema",
+      "p": "/ˈsɪnəmə/",
+      "m": "电影院"
+    },
+    {
+      "pos": "n.",
+      "w": "director",
+      "p": "/dəˈrektə/",
+      "m": "导演"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "演员"
+    },
+    {
+      "pos": "v.",
+      "w": "shoot",
+      "p": "/ʃuːt/",
+      "m": "拍摄"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "see a film",
+      "meaning": "看电影"
+    },
+    {
+      "pattern": "film star",
+      "meaning": "电影明星"
+    },
+    {
+      "pattern": "film industry",
+      "meaning": "电影业"
+    },
+    {
+      "pattern": "shoot a film",
+      "meaning": "拍电影"
+    },
+    {
+      "pattern": "film festival",
+      "meaning": "电影节"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We watched a {{w}} about foxes.",
+      "cn": "我们看了一部关于狐狸的电影。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} is worth seeing twice.",
+      "cn": "这部电影值得看两遍。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts at seven.",
+      "cn": "电影七点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wants to work in the {{w}} industry.",
+      "cn": "她想进电影业工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 film 美式 movie",
+      "text": "都对，别混用在同一句里。",
+      "wrong": "a movie film",
+      "right": "a film"
+    },
+    {
+      "tip": "看电影用 see a film",
+      "text": "不是 watch a film? 都可，see 更常。",
+      "wrong": "look a film",
+      "right": "see a film"
+    },
+    {
+      "tip": "film 也可指胶片",
+      "text": "薄层也是 film。",
+      "wrong": "a film of paper",
+      "right": "a thin film of dust"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "film",
+        "电影",
+        "see a film"
+      ],
+      [
+        "movie",
+        "电影",
+        "a great movie"
+      ],
+      [
+        "cinema",
+        "电影院",
+        "go to the cinema"
+      ],
+      [
+        "drama",
+        "剧",
+        "a TV drama"
+      ],
+      [
+        "play",
+        "戏剧",
+        "a stage play"
+      ]
+    ],
+    "chant": "电影 film，电影 movie，影院 cinema，剧 drama，戏剧 play。"
+  },
+  "fills": [
+    {
+      "sentence": "We watched a ___ about foxes.",
+      "answer": "film",
+      "hint": "电影"
+    },
+    {
+      "sentence": "This ___ is worth seeing twice.",
+      "answer": "film",
+      "hint": "电影"
+    },
+    {
+      "sentence": "The ___ starts at seven.",
+      "answer": "film",
+      "hint": "电影"
+    },
+    {
+      "sentence": "She wants to work in the ___ industry.",
+      "answer": "film",
+      "hint": "电影"
+    },
+    {
+      "sentence": "There is a thin ___ of dust.",
+      "answer": "film",
+      "hint": "薄层"
+    }
+  ],
+  "review": [
+    "复述银幕上狐狸的画面",
+    "记 filmen 薄膜",
+    "英式 film 美式 movie",
+    "see a film 看电影"
+  ],
+  "writeSample": "We watched a {{w}} about foxes."
+}

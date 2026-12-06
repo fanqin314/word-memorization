@@ -1,0 +1,204 @@
+{
+  "word": "put",
+  "ipaUK": "pʊt",
+  "ipaUS": "pʊt",
+  "pos": "v.",
+  "gloss": "放 · 放置 · 使成为",
+  "skin": {
+    "name": "放",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "put（古英语 potian 推动）",
+    "origin": "把它推到该待的位置上",
+    "sense": "画面里弯腰把东西塞进柜格"
+  },
+  "scene": {
+    "main": "女人在门口弯下腰，把随身的东西一样样塞进鞋柜的格子里",
+    "sub": "推到该待的位置",
+    "template": "put",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "put",
+      "p": "/pʊt/",
+      "m": "放置"
+    },
+    {
+      "pos": "v.",
+      "w": "put",
+      "p": "/pʊt/",
+      "m": "放置(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "place",
+      "p": "/pleɪs/",
+      "m": "放置"
+    },
+    {
+      "pos": "v.",
+      "w": "set",
+      "p": "/set/",
+      "m": "安放"
+    },
+    {
+      "pos": "v.",
+      "w": "lay",
+      "p": "/leɪ/",
+      "m": "放下"
+    },
+    {
+      "pos": "v.",
+      "w": "keep",
+      "p": "/kiːp/",
+      "m": "保存"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "put on",
+      "meaning": "穿上"
+    },
+    {
+      "pattern": "put off",
+      "meaning": "推迟"
+    },
+    {
+      "pattern": "put away",
+      "meaning": "收起来"
+    },
+    {
+      "pattern": "put down",
+      "meaning": "放下"
+    },
+    {
+      "pattern": "put up with",
+      "meaning": "忍受"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the book on the desk.",
+      "cn": "请把书放在桌上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} off the meeting till Friday.",
+      "cn": "他们把会议推迟到周五。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} on your coat, it is cold.",
+      "cn": "穿上外套，天冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} up with a lot of noise.",
+      "cn": "她忍受了很多噪音。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "put 三态同形",
+      "text": "put-put-put 不加 -ed。",
+      "wrong": "putted",
+      "right": "put"
+    },
+    {
+      "tip": "put on 是穿上",
+      "text": "wear 是穿着状态。",
+      "wrong": "put on a coat all day",
+      "right": "wear a coat all day"
+    },
+    {
+      "tip": "put off 是推迟",
+      "text": "不是\"关掉\"。",
+      "wrong": "put off the light",
+      "right": "turn off the light"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "put",
+        "放",
+        "put it down"
+      ],
+      [
+        "place",
+        "放置",
+        "place it here"
+      ],
+      [
+        "set",
+        "安放",
+        "set the table"
+      ],
+      [
+        "lay",
+        "平放",
+        "lay it flat"
+      ],
+      [
+        "keep",
+        "保存",
+        "keep it safe"
+      ]
+    ],
+    "chant": "放 put，放置 place，安放 set，平放 lay，保存 keep。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the book on the desk.",
+      "answer": "put",
+      "hint": "放"
+    },
+    {
+      "sentence": "They ___ off the meeting till Friday.",
+      "answer": "put",
+      "hint": "推迟"
+    },
+    {
+      "sentence": "___ on your coat, it is cold.",
+      "answer": "Put",
+      "hint": "穿上"
+    },
+    {
+      "sentence": "She ___ up with a lot of noise.",
+      "answer": "put",
+      "hint": "忍受"
+    },
+    {
+      "sentence": "He ___ the keys in his pocket.",
+      "answer": "put",
+      "hint": "放"
+    }
+  ],
+  "review": [
+    "复述往柜格里塞东西的画面",
+    "记 potian 推动",
+    "put 三态同形",
+    "put off 是推迟"
+  ],
+  "writeSample": "Please {{w}} the book on the desk."
+}

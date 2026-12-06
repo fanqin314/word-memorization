@@ -1,0 +1,204 @@
+{
+  "word": "late",
+  "ipaUK": "leɪt",
+  "ipaUS": "leɪt",
+  "pos": "adj.",
+  "gloss": "迟的 · 晚期的",
+  "skin": {
+    "name": "迟的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "late（古英语 læt 迟缓）",
+    "origin": "该到的时候还没到",
+    "sense": "画面里背着包冲进教室"
+  },
+  "scene": {
+    "main": "教室里学生都已坐好，一个男生背着双肩包从门口冲进来，脸通红",
+    "sub": "该到还没到",
+    "template": "late",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "late",
+      "p": "/leɪt/",
+      "m": "迟的"
+    },
+    {
+      "pos": "adv.",
+      "w": "late",
+      "p": "/leɪt/",
+      "m": "迟"
+    },
+    {
+      "pos": "adv.",
+      "w": "later",
+      "p": "/ˈleɪtə/",
+      "m": "后来"
+    },
+    {
+      "pos": "adv.",
+      "w": "lately",
+      "p": "/ˈleɪtli/",
+      "m": "最近"
+    },
+    {
+      "pos": "adj.",
+      "w": "early",
+      "p": "/ˈɜːli/",
+      "m": "早的"
+    },
+    {
+      "pos": "n.",
+      "w": "delay",
+      "p": "/dɪˈleɪ/",
+      "m": "延误"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be late for",
+      "meaning": "…迟到"
+    },
+    {
+      "pattern": "stay up late",
+      "meaning": "熬夜"
+    },
+    {
+      "pattern": "late at night",
+      "meaning": "深夜"
+    },
+    {
+      "pattern": "sooner or later",
+      "meaning": "迟早"
+    },
+    {
+      "pattern": "late stage",
+      "meaning": "晚期"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}} for class again.",
+      "cn": "他又上课迟到了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She stayed up {{w}} to finish the work.",
+      "cn": "她熬夜完成了工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train arrived ten minutes {{w}}.",
+      "cn": "火车晚点了十分钟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sooner or {{w}}, he will understand.",
+      "cn": "迟早他会明白。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be late for 用 for",
+      "text": "迟到某处用 for。",
+      "wrong": "late to class",
+      "right": "late for class"
+    },
+    {
+      "tip": "lately 是\"最近\"",
+      "text": "不是\"迟地\"。",
+      "wrong": "He came lately.",
+      "right": "He came late."
+    },
+    {
+      "tip": "later 是\"后来\"",
+      "text": "时间顺序用 later。",
+      "wrong": "three days late",
+      "right": "three days later"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "late",
+        "迟的",
+        "late for class"
+      ],
+      [
+        "later",
+        "后来",
+        "see you later"
+      ],
+      [
+        "lately",
+        "最近",
+        "lately he looks tired"
+      ],
+      [
+        "delay",
+        "延误",
+        "a long delay"
+      ],
+      [
+        "early",
+        "早的",
+        "early morning"
+      ]
+    ],
+    "chant": "迟 late，后来 later，最近 lately，早 early。"
+  },
+  "fills": [
+    {
+      "sentence": "He was ___ for class again.",
+      "answer": "late",
+      "hint": "迟到"
+    },
+    {
+      "sentence": "She stayed up ___ to finish the work.",
+      "answer": "late",
+      "hint": "晚"
+    },
+    {
+      "sentence": "The train arrived ten minutes ___.",
+      "answer": "late",
+      "hint": "晚点"
+    },
+    {
+      "sentence": "Sooner or ___, he will understand.",
+      "answer": "later",
+      "hint": "迟早"
+    },
+    {
+      "sentence": "Do not be ___ for the meeting.",
+      "answer": "late",
+      "hint": "迟到"
+    }
+  ],
+  "review": [
+    "复述背包冲进教室的画面",
+    "记 læt 迟缓",
+    "迟到用 be late for",
+    "区分 later / lately"
+  ],
+  "writeSample": "He was {{w}} for class again."
+}

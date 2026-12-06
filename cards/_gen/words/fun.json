@@ -1,0 +1,204 @@
+{
+  "word": "fun",
+  "ipaUK": "fʌn",
+  "ipaUS": "fʌn",
+  "pos": "n.",
+  "gloss": "乐趣 · 好玩",
+  "skin": {
+    "name": "乐趣",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fun（中古英语 fonne 愚弄）",
+    "origin": "闹着玩出来的痛快",
+    "sense": "画面里孩子踩得水花四溅"
+  },
+  "scene": {
+    "main": "雨后路上积水，几个孩子跳进去踩得水花四溅，笑成一团",
+    "sub": "闹着玩出来的痛快",
+    "template": "fun",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fun",
+      "p": "/fʌn/",
+      "m": "乐趣"
+    },
+    {
+      "pos": "adj.",
+      "w": "fun",
+      "p": "/fʌn/",
+      "m": "好玩的"
+    },
+    {
+      "pos": "adv.",
+      "w": "funny",
+      "p": "/ˈfʌni/",
+      "m": "滑稽的"
+    },
+    {
+      "pos": "n.",
+      "w": "joy",
+      "p": "/dʒɔɪ/",
+      "m": "喜悦"
+    },
+    {
+      "pos": "n.",
+      "w": "pleasure",
+      "p": "/ˈpleʒə/",
+      "m": "愉快"
+    },
+    {
+      "pos": "adj.",
+      "w": "enjoyable",
+      "p": "/ɪnˈdʒɔɪəbl/",
+      "m": "令人愉快的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have fun",
+      "meaning": "玩得开心"
+    },
+    {
+      "pattern": "for fun",
+      "meaning": "为了好玩"
+    },
+    {
+      "pattern": "make fun of",
+      "meaning": "取笑"
+    },
+    {
+      "pattern": "so much fun",
+      "meaning": "太好玩了"
+    },
+    {
+      "pattern": "a lot of fun",
+      "meaning": "很有趣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a lot of {{w}} at the beach.",
+      "cn": "我们在海滩玩得很开心。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not make {{w}} of other people.",
+      "cn": "不要取笑别人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to jump in puddles.",
+      "cn": "踩水坑很好玩。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They swim for {{w}}, not for sport.",
+      "cn": "他们游泳是为好玩，不是为运动。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fun 不可数",
+      "text": "不能说 a fun。",
+      "wrong": "a great fun",
+      "right": "great fun"
+    },
+    {
+      "tip": "funny 是滑稽",
+      "text": "好玩的用 fun，怪的可笑用 funny。",
+      "wrong": "a fun joke about funny",
+      "right": "a funny joke"
+    },
+    {
+      "tip": "have fun 不加 a",
+      "text": "玩得开心说 have fun。",
+      "wrong": "have a fun",
+      "right": "have fun"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fun",
+        "乐趣",
+        "have fun"
+      ],
+      [
+        "funny",
+        "滑稽的",
+        "a funny face"
+      ],
+      [
+        "joy",
+        "喜悦",
+        "tears of joy"
+      ],
+      [
+        "pleasure",
+        "愉快",
+        "with pleasure"
+      ],
+      [
+        "game",
+        "游戏",
+        "play a game"
+      ]
+    ],
+    "chant": "乐趣 fun，滑稽 funny，喜悦 joy，愉快 pleasure。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a lot of ___ at the beach.",
+      "answer": "fun",
+      "hint": "乐趣"
+    },
+    {
+      "sentence": "Do not make ___ of other people.",
+      "answer": "fun",
+      "hint": "取笑"
+    },
+    {
+      "sentence": "It is ___ to jump in puddles.",
+      "answer": "fun",
+      "hint": "好玩"
+    },
+    {
+      "sentence": "They swim for ___, not for sport.",
+      "answer": "fun",
+      "hint": "好玩"
+    },
+    {
+      "sentence": "Have ___ and enjoy the day.",
+      "answer": "fun",
+      "hint": "开心"
+    }
+  ],
+  "review": [
+    "复述踩水坑的画面",
+    "记 fonne 愚弄",
+    "fun 不可数",
+    "区分 fun / funny"
+  ],
+  "writeSample": "We had a lot of {{w}} at the beach."
+}

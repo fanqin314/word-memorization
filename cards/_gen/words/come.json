@@ -1,0 +1,204 @@
+{
+  "word": "come",
+  "ipaUK": "kʌm",
+  "ipaUS": "kʌm",
+  "pos": "v.",
+  "gloss": "来 · 到达",
+  "skin": {
+    "name": "来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "come（古英语 cuman 来）",
+    "origin": "往说话人这边移动",
+    "sense": "画面里人朝门口走过来"
+  },
+  "scene": {
+    "main": "女人沿着石阶走向一栋开着门的房子，门口透出暖光",
+    "sub": "往这边移动",
+    "template": "come",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "come",
+      "p": "/kʌm/",
+      "m": "来"
+    },
+    {
+      "pos": "v.",
+      "w": "came",
+      "p": "/keɪm/",
+      "m": "来(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "come",
+      "p": "/kʌm/",
+      "m": "来(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "coming",
+      "p": "/ˈkʌmɪŋ/",
+      "m": "到来"
+    },
+    {
+      "pos": "v.",
+      "w": "arrive",
+      "p": "/əˈraɪv/",
+      "m": "到达"
+    },
+    {
+      "pos": "v.",
+      "w": "go",
+      "p": "/ɡəʊ/",
+      "m": "去"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "come in",
+      "meaning": "进来"
+    },
+    {
+      "pattern": "come from",
+      "meaning": "来自"
+    },
+    {
+      "pattern": "come back",
+      "meaning": "回来"
+    },
+    {
+      "pattern": "come true",
+      "meaning": "实现"
+    },
+    {
+      "pattern": "come on",
+      "meaning": "加油"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} in and sit down.",
+      "cn": "请进来坐下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s from a small town.",
+      "cn": "她来自一个小镇。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His dream finally {{w}} true.",
+      "cn": "他的梦想终于实现了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} back before dark.",
+      "cn": "他们天黑前回来了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "come from 是来自",
+      "text": "不是\"从…来\"字面。",
+      "wrong": "come of China",
+      "right": "come from China"
+    },
+    {
+      "tip": "过去式是 came",
+      "text": "不是 comed。",
+      "wrong": "comed",
+      "right": "came"
+    },
+    {
+      "tip": "come 是朝说话人方向",
+      "text": "去别处用 go。",
+      "wrong": "come there",
+      "right": "go there"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "come",
+        "来",
+        "come here"
+      ],
+      [
+        "arrive",
+        "到达",
+        "arrive at the station"
+      ],
+      [
+        "reach",
+        "抵达",
+        "reach the top"
+      ],
+      [
+        "go",
+        "去",
+        "go there"
+      ],
+      [
+        "enter",
+        "进入",
+        "enter the room"
+      ]
+    ],
+    "chant": "来 come，到达 arrive，抵达 reach，去 go，进入 enter。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ in and sit down.",
+      "answer": "come",
+      "hint": "进来"
+    },
+    {
+      "sentence": "She ___s from a small town.",
+      "answer": "come",
+      "hint": "来自"
+    },
+    {
+      "sentence": "His dream finally ___ true.",
+      "answer": "came",
+      "hint": "实现(过去式)"
+    },
+    {
+      "sentence": "They ___ back before dark.",
+      "answer": "came",
+      "hint": "回来(过去式)"
+    },
+    {
+      "sentence": "Winter is ___ing soon.",
+      "answer": "come",
+      "hint": "到来"
+    }
+  ],
+  "review": [
+    "复述走向门口的画面",
+    "记 cuman 来",
+    "过去式 came 过去分词 come",
+    "come from 来自"
+  ],
+  "writeSample": "Please {{w}} in and sit down."
+}

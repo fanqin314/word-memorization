@@ -1,0 +1,204 @@
+{
+  "word": "repeat",
+  "ipaUK": "rɪˈpiːt",
+  "ipaUS": "rɪˈpiːt",
+  "pos": "v.",
+  "gloss": "重复 · 重说",
+  "skin": {
+    "name": "重复",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "re-（再）+ peat（求取）",
+    "origin": "照着再来一遍",
+    "sense": "画面里两人对拍同一个动作"
+  },
+  "scene": {
+    "main": "妈妈和孩子面对面坐着，妈妈拍手做动作，孩子跟着一比一照做",
+    "sub": "照着再来一遍",
+    "template": "repeat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "repeat",
+      "p": "/rɪˈpiːt/",
+      "m": "重复"
+    },
+    {
+      "pos": "n.",
+      "w": "repetition",
+      "p": "/ˌrepəˈtɪʃn/",
+      "m": "重复"
+    },
+    {
+      "pos": "adj.",
+      "w": "repeated",
+      "p": "/rɪˈpiːtɪd/",
+      "m": "反复的"
+    },
+    {
+      "pos": "adv.",
+      "w": "repeatedly",
+      "p": "/rɪˈpiːtɪdli/",
+      "m": "反复地"
+    },
+    {
+      "pos": "v.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "复制"
+    },
+    {
+      "pos": "v.",
+      "w": "echo",
+      "p": "/ˈekəʊ/",
+      "m": "回响"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "repeat after me",
+      "meaning": "跟我念"
+    },
+    {
+      "pattern": "repeat a word",
+      "meaning": "重复一个词"
+    },
+    {
+      "pattern": "repeat the mistake",
+      "meaning": "重犯错误"
+    },
+    {
+      "pattern": "repeat oneself",
+      "meaning": "重复自己说的话"
+    },
+    {
+      "pattern": "repeat performance",
+      "meaning": "重演"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the sentence after me.",
+      "cn": "请跟我重复这个句子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} the same mistake.",
+      "cn": "不要再犯同样的错误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} that, please?",
+      "cn": "你能再说一遍吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The story was {{w}}ed three times.",
+      "cn": "这个故事被重复了三遍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "repeat 不与 again 连用",
+      "text": "本身已含\"再\"。",
+      "wrong": "repeat again",
+      "right": "repeat it"
+    },
+    {
+      "tip": "repetition 是名词",
+      "text": "重复的名词形式。",
+      "wrong": "the repeat of history",
+      "right": "the repetition of history"
+    },
+    {
+      "tip": "repeat after 是跟着念",
+      "text": "不是重复之后。",
+      "wrong": "repeat after the teacher",
+      "right": "repeat after me"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "repeat",
+        "重复",
+        "repeat a word"
+      ],
+      [
+        "copy",
+        "复制",
+        "copy the file"
+      ],
+      [
+        "echo",
+        "回响",
+        "echo in the hall"
+      ],
+      [
+        "redo",
+        "重做",
+        "redo the work"
+      ],
+      [
+        "recite",
+        "背诵",
+        "recite a poem"
+      ]
+    ],
+    "chant": "重复 repeat，复制 copy，回响 echo，重做 redo，背诵 recite。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the sentence after me.",
+      "answer": "repeat",
+      "hint": "重复"
+    },
+    {
+      "sentence": "Do not ___ the same mistake.",
+      "answer": "repeat",
+      "hint": "重犯"
+    },
+    {
+      "sentence": "Could you ___ that, please?",
+      "answer": "repeat",
+      "hint": "再说一遍"
+    },
+    {
+      "sentence": "The story was ___ed three times.",
+      "answer": "repeat",
+      "hint": "重复(过去分词)"
+    },
+    {
+      "sentence": "He ___s the word to remember it.",
+      "answer": "repeat",
+      "hint": "重复(三单)"
+    }
+  ],
+  "review": [
+    "复述对拍模仿的画面",
+    "记 re- 再 + peat 求",
+    "repeat 不与 again 连用",
+    "名词是 repetition"
+  ],
+  "writeSample": "Please {{w}} the sentence after me."
+}

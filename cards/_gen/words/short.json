@@ -1,0 +1,204 @@
+{
+  "word": "short",
+  "ipaUK": "ʃɔːt",
+  "ipaUS": "ʃɔːrt",
+  "pos": "adj.",
+  "gloss": "短的 · 矮的 · 缺乏",
+  "skin": {
+    "name": "短的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "short（古英语 sceort 短）",
+    "origin": "从一头到另一头没多长",
+    "sense": "画面里两支蜡烛一长一短"
+  },
+  "scene": {
+    "main": "桌上并排立着两支蜡烛，一支高得快到灯罩，另一支只剩一小截",
+    "sub": "没多长的那一头",
+    "template": "short",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "short",
+      "p": "/ʃɔːt/",
+      "m": "短的"
+    },
+    {
+      "pos": "adj.",
+      "w": "shorter",
+      "p": "/ˈʃɔːtə/",
+      "m": "更短的"
+    },
+    {
+      "pos": "adv.",
+      "w": "shortly",
+      "p": "/ˈʃɔːtli/",
+      "m": "不久"
+    },
+    {
+      "pos": "n.",
+      "w": "shortage",
+      "p": "/ˈʃɔːtɪdʒ/",
+      "m": "短缺"
+    },
+    {
+      "pos": "adj.",
+      "w": "long",
+      "p": "/lɒŋ/",
+      "m": "长的"
+    },
+    {
+      "pos": "adj.",
+      "w": "brief",
+      "p": "/briːf/",
+      "m": "简短的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in short",
+      "meaning": "总之"
+    },
+    {
+      "pattern": "short of",
+      "meaning": "缺少"
+    },
+    {
+      "pattern": "a short time",
+      "meaning": "短时间"
+    },
+    {
+      "pattern": "short hair",
+      "meaning": "短发"
+    },
+    {
+      "pattern": "for short",
+      "meaning": "简称"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The candle is too {{w}} to burn.",
+      "cn": "这根蜡烛太短，烧不了多久。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}}, the plan is not practical.",
+      "cn": "总之，这个计划不实际。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We are {{w}} of time.",
+      "cn": "我们时间不够。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has {{w}} brown hair.",
+      "cn": "他留着棕色短发。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "short of 是\"缺少\"",
+      "text": "不是\"短的\"。",
+      "wrong": "short in money",
+      "right": "short of money"
+    },
+    {
+      "tip": "人矮也用 short",
+      "text": "不用 low。",
+      "wrong": "a low man",
+      "right": "a short man"
+    },
+    {
+      "tip": "in short 是\"总之\"",
+      "text": "不是\"在短处\"。",
+      "wrong": "in the short",
+      "right": "in short"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "short",
+        "短的",
+        "a short break"
+      ],
+      [
+        "brief",
+        "简短的",
+        "a brief talk"
+      ],
+      [
+        "long",
+        "长的",
+        "a long road"
+      ],
+      [
+        "tall",
+        "高个的",
+        "a tall man"
+      ],
+      [
+        "small",
+        "小的",
+        "a small box"
+      ]
+    ],
+    "chant": "短 short，简短 brief，长 long，高 tall，小 small。"
+  },
+  "fills": [
+    {
+      "sentence": "The candle is too ___ to burn.",
+      "answer": "short",
+      "hint": "短"
+    },
+    {
+      "sentence": "In ___, the plan is not practical.",
+      "answer": "short",
+      "hint": "总之"
+    },
+    {
+      "sentence": "We are ___ of time.",
+      "answer": "short",
+      "hint": "缺少"
+    },
+    {
+      "sentence": "He has ___ brown hair.",
+      "answer": "short",
+      "hint": "短"
+    },
+    {
+      "sentence": "It was a ___ visit.",
+      "answer": "short",
+      "hint": "短"
+    }
+  ],
+  "review": [
+    "复述两支蜡烛的画面",
+    "记 sceort 短",
+    "short of 缺少",
+    "in short 总之"
+  ],
+  "writeSample": "The candle is too {{w}} to burn."
+}

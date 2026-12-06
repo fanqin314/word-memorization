@@ -1,0 +1,204 @@
+{
+  "word": "beard",
+  "ipaUK": "bɪəd",
+  "ipaUS": "bɪrd",
+  "pos": "n.",
+  "gloss": "胡须 · 络腮胡",
+  "skin": {
+    "name": "胡须",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "beard（古英语 beard 须）",
+    "origin": "长在下巴上的一把毛",
+    "sense": "画面里对镜修整满脸胡"
+  },
+  "scene": {
+    "main": "男人站在镜前，一手扶着下巴，满脸浓密的棕色络腮胡",
+    "sub": "下巴上那一把",
+    "template": "beard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beard",
+      "p": "/bɪəd/",
+      "m": "胡须"
+    },
+    {
+      "pos": "adj.",
+      "w": "bearded",
+      "p": "/ˈbɪədɪd/",
+      "m": "有胡须的"
+    },
+    {
+      "pos": "n.",
+      "w": "moustache",
+      "p": "/məˈstɑːʃ/",
+      "m": "八字胡"
+    },
+    {
+      "pos": "n.",
+      "w": "shave",
+      "p": "/ʃeɪv/",
+      "m": "刮胡子"
+    },
+    {
+      "pos": "n.",
+      "w": "razor",
+      "p": "/ˈreɪzə/",
+      "m": "剃刀"
+    },
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "毛发"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "grow a beard",
+      "meaning": "留胡子"
+    },
+    {
+      "pattern": "shave off a beard",
+      "meaning": "刮掉胡子"
+    },
+    {
+      "pattern": "a long beard",
+      "meaning": "长胡子"
+    },
+    {
+      "pattern": "beard trimmer",
+      "meaning": "修须器"
+    },
+    {
+      "pattern": "grey beard",
+      "meaning": "灰白胡子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has grown a thick {{w}}.",
+      "cn": "他留起了浓密的胡子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The old man stroked his {{w}} slowly.",
+      "cn": "老人慢慢捋着胡子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He shaved off his {{w}} last week.",
+      "cn": "他上周把胡子刮掉了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} covered most of his face.",
+      "cn": "胡子遮住了他大半张脸。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beard 指络腮胡",
+      "text": "上唇的胡叫 moustache。",
+      "wrong": "beard above the lip",
+      "right": "moustache above the lip"
+    },
+    {
+      "tip": "别和 bear 混",
+      "text": "bear 是熊。",
+      "wrong": "a brown bear on his face",
+      "right": "a brown beard on his face"
+    },
+    {
+      "tip": "动词是 grow 不是 wear",
+      "text": "留胡用 grow a beard。",
+      "wrong": "wear a beard",
+      "right": "grow a beard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beard",
+        "络腮胡",
+        "grow a beard"
+      ],
+      [
+        "moustache",
+        "八字胡",
+        "a thin moustache"
+      ],
+      [
+        "whisker",
+        "胡须(动物)",
+        "cat whiskers"
+      ],
+      [
+        "hair",
+        "头发",
+        "long hair"
+      ],
+      [
+        "fur",
+        "兽毛",
+        "thick fur"
+      ]
+    ],
+    "chant": "络腮胡 beard，八字胡 moustache，动物须 whisker，头发 hair。"
+  },
+  "fills": [
+    {
+      "sentence": "He has grown a thick ___.",
+      "answer": "beard",
+      "hint": "胡子"
+    },
+    {
+      "sentence": "The old man stroked his ___ slowly.",
+      "answer": "beard",
+      "hint": "胡子"
+    },
+    {
+      "sentence": "He shaved off his ___ last week.",
+      "answer": "beard",
+      "hint": "胡子"
+    },
+    {
+      "sentence": "A ___ covered most of his face.",
+      "answer": "beard",
+      "hint": "胡子"
+    },
+    {
+      "sentence": "My father has a grey ___.",
+      "answer": "beard",
+      "hint": "胡须"
+    }
+  ],
+  "review": [
+    "复述对镜修胡的画面",
+    "记 beard 古英语须",
+    "上唇胡叫 moustache",
+    "区分 beard / bear"
+  ],
+  "writeSample": "He has grown a thick {{w}}."
+}

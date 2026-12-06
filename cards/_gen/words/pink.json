@@ -1,0 +1,204 @@
+{
+  "word": "pink",
+  "ipaUK": "pɪŋk",
+  "ipaUS": "pɪŋk",
+  "pos": "adj.",
+  "gloss": "粉红色的 · 粉红",
+  "skin": {
+    "name": "粉红色的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pink（荷兰 pink 石竹花）",
+    "origin": "石竹那层浅浅的红",
+    "sense": "画面里一枝粉花开在窗边"
+  },
+  "scene": {
+    "main": "窗台上花瓶里插着一枝开满粉色花的枝条，花瓣落在窗沿",
+    "sub": "石竹那层浅浅的红",
+    "template": "pink",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "pink",
+      "p": "/pɪŋk/",
+      "m": "粉红的"
+    },
+    {
+      "pos": "n.",
+      "w": "pink",
+      "p": "/pɪŋk/",
+      "m": "粉红色"
+    },
+    {
+      "pos": "adj.",
+      "w": "red",
+      "p": "/red/",
+      "m": "红的"
+    },
+    {
+      "pos": "adj.",
+      "w": "purple",
+      "p": "/ˈpɜːpl/",
+      "m": "紫的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pale",
+      "p": "/peɪl/",
+      "m": "浅的"
+    },
+    {
+      "pos": "n.",
+      "w": "blossom",
+      "p": "/ˈblɒsəm/",
+      "m": "花"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "light pink",
+      "meaning": "浅粉"
+    },
+    {
+      "pattern": "pink flowers",
+      "meaning": "粉花"
+    },
+    {
+      "pattern": "in the pink",
+      "meaning": "身体很好"
+    },
+    {
+      "pattern": "pink cheeks",
+      "meaning": "粉红脸颊"
+    },
+    {
+      "pattern": "hot pink",
+      "meaning": "艳粉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a {{w}} dress to the party.",
+      "cn": "她穿了条粉裙子去派对。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} flowers open in spring.",
+      "cn": "粉色花朵在春天开放。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His cheeks turned {{w}} in the cold.",
+      "cn": "他脸颊冻得发红。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sky turned {{w}} at sunset.",
+      "cn": "日落时天空变成了粉色。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pink 不是 red",
+      "text": "红是 red，粉是 pink。",
+      "wrong": "a pink blood",
+      "right": "red blood"
+    },
+    {
+      "tip": "in the pink 是\"健康\"",
+      "text": "比喻用法。",
+      "wrong": "He is in the pink room",
+      "right": "He is in the pink"
+    },
+    {
+      "tip": "pink 可作名词",
+      "text": "指粉红色。",
+      "wrong": "a pink of dress",
+      "right": "a dress in pink"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pink",
+        "粉红",
+        "a pink flower"
+      ],
+      [
+        "red",
+        "红",
+        "a red apple"
+      ],
+      [
+        "purple",
+        "紫",
+        "a purple sky"
+      ],
+      [
+        "rose",
+        "玫瑰色",
+        "rose colour"
+      ],
+      [
+        "pale",
+        "浅的",
+        "a pale pink"
+      ]
+    ],
+    "chant": "粉 pink，红 red，紫 purple，玫瑰 rose。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a ___ dress to the party.",
+      "answer": "pink",
+      "hint": "粉"
+    },
+    {
+      "sentence": "The ___ flowers open in spring.",
+      "answer": "pink",
+      "hint": "粉"
+    },
+    {
+      "sentence": "His cheeks turned ___ in the cold.",
+      "answer": "pink",
+      "hint": "粉红"
+    },
+    {
+      "sentence": "The sky turned ___ at sunset.",
+      "answer": "pink",
+      "hint": "粉"
+    },
+    {
+      "sentence": "He gave her ___ roses.",
+      "answer": "pink",
+      "hint": "粉"
+    }
+  ],
+  "review": [
+    "复述窗边粉花的画面",
+    "记 pink 石竹花",
+    "pink 与 red 不同",
+    "in the pink 指健康"
+  ],
+  "writeSample": "She wore a {{w}} dress to the party."
+}

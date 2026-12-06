@@ -1,0 +1,204 @@
+{
+  "word": "bird",
+  "ipaUK": "bɜːd",
+  "ipaUS": "bɜːrd",
+  "pos": "n.",
+  "gloss": "鸟 · 禽",
+  "skin": {
+    "name": "鸟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bridd（古英语\"雏鸟\"）",
+    "origin": "会扑翅膀离地的小东西",
+    "sense": "画面里成鸟站在巢边"
+  },
+  "scene": {
+    "main": "一只知更鸟停在树枝上，身旁就是装着蛋的草巢，背后是远山和湖",
+    "sub": "会扑翅离地的小东西",
+    "template": "bird",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bird",
+      "p": "/bɜːd/",
+      "m": "鸟"
+    },
+    {
+      "pos": "n.",
+      "w": "birdcage",
+      "p": "/ˈbɜːdkeɪdʒ/",
+      "m": "鸟笼"
+    },
+    {
+      "pos": "n.",
+      "w": "nest",
+      "p": "/nest/",
+      "m": "鸟巢"
+    },
+    {
+      "pos": "n.",
+      "w": "feather",
+      "p": "/ˈfeðə/",
+      "m": "羽毛"
+    },
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "飞"
+    },
+    {
+      "pos": "n.",
+      "w": "wing",
+      "p": "/wɪŋ/",
+      "m": "翅膀"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bird nest",
+      "meaning": "鸟巢"
+    },
+    {
+      "pattern": "birds sing",
+      "meaning": "鸟鸣"
+    },
+    {
+      "pattern": "early bird",
+      "meaning": "早起的人"
+    },
+    {
+      "pattern": "bird watching",
+      "meaning": "观鸟"
+    },
+    {
+      "pattern": "a flock of birds",
+      "meaning": "一群鸟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A small {{w}} built a nest in the tree.",
+      "cn": "一只小鸟在树上筑了巢。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}}s sing early in the morning.",
+      "cn": "鸟儿清晨鸣叫。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is an early {{w}} every day.",
+      "cn": "他每天都是早起的人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} flew over the lake.",
+      "cn": "那只鸟飞过湖面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "鸟巢是 nest",
+      "text": "不是 bird house（那是鸟屋）。",
+      "wrong": "a bird home",
+      "right": "a nest"
+    },
+    {
+      "tip": "feather 是羽毛",
+      "text": "鸟的毛用 feather。",
+      "wrong": "bird hair",
+      "right": "bird feather"
+    },
+    {
+      "tip": "early bird 是比喻",
+      "text": "指早起的人。",
+      "wrong": "an early animal",
+      "right": "an early bird"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bird",
+        "鸟",
+        "a small bird"
+      ],
+      [
+        "nest",
+        "巢",
+        "build a nest"
+      ],
+      [
+        "feather",
+        "羽毛",
+        "a soft feather"
+      ],
+      [
+        "wing",
+        "翅膀",
+        "spread wings"
+      ],
+      [
+        "beak",
+        "鸟喙",
+        "a sharp beak"
+      ]
+    ],
+    "chant": "鸟 bird，巢 nest，羽毛 feather，翅膀 wing，鸟喙 beak。"
+  },
+  "fills": [
+    {
+      "sentence": "A small ___ built a nest in the tree.",
+      "answer": "bird",
+      "hint": "鸟"
+    },
+    {
+      "sentence": "The ___s sing early in the morning.",
+      "answer": "bird",
+      "hint": "鸟"
+    },
+    {
+      "sentence": "He is an early ___ every day.",
+      "answer": "bird",
+      "hint": "早起的人"
+    },
+    {
+      "sentence": "The ___ flew over the lake.",
+      "answer": "bird",
+      "hint": "鸟"
+    },
+    {
+      "sentence": "A ___ landed on the window sill.",
+      "answer": "bird",
+      "hint": "鸟"
+    }
+  ],
+  "review": [
+    "复述树枝鸟巢的画面",
+    "记 bridd 雏鸟",
+    "鸟巢是 nest",
+    "early bird 比喻早起人"
+  ],
+  "writeSample": "A small {{w}} built a nest in the tree."
+}

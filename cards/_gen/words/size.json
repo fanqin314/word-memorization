@@ -1,0 +1,204 @@
+{
+  "word": "size",
+  "ipaUK": "saɪz",
+  "ipaUS": "saɪz",
+  "pos": "n.",
+  "gloss": "大小 · 尺码",
+  "skin": {
+    "name": "大小",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "size（古法语 sise 尺寸）",
+    "origin": "把东西量一遍得来的数",
+    "sense": "画面里对着大箱子张开手比"
+  },
+  "scene": {
+    "main": "女人站在一只竖着的大行李箱旁，两手张开比出它的高度",
+    "sub": "量一遍得来的数",
+    "template": "size",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "size",
+      "p": "/saɪz/",
+      "m": "大小"
+    },
+    {
+      "pos": "n.",
+      "w": "sizes",
+      "p": "/ˈsaɪzɪz/",
+      "m": "尺码(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "measure",
+      "p": "/ˈmeʒə/",
+      "m": "尺寸"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "n.",
+      "w": "weight",
+      "p": "/weɪt/",
+      "m": "重量"
+    },
+    {
+      "pos": "n.",
+      "w": "shape",
+      "p": "/ʃeɪp/",
+      "m": "形状"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "what size",
+      "meaning": "多大尺码"
+    },
+    {
+      "pattern": "shoe size",
+      "meaning": "鞋码"
+    },
+    {
+      "pattern": "the size of",
+      "meaning": "…的大小"
+    },
+    {
+      "pattern": "right size",
+      "meaning": "合适尺码"
+    },
+    {
+      "pattern": "full size",
+      "meaning": "全尺寸"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What {{w}} shoes do you wear?",
+      "cn": "你穿多大码的鞋？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room is about the {{w}} of ours.",
+      "cn": "这房间和我们那间差不多大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have this in a larger {{w}}?",
+      "cn": "这个有大一点的码吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the box surprised me.",
+      "cn": "这箱子的尺寸让我吃惊。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "size 指尺寸不是\"号码\"",
+      "text": "号码也是 size。",
+      "wrong": "what number shoes",
+      "right": "what size shoes"
+    },
+    {
+      "tip": "the size of 表示大小",
+      "text": "不是\"大小的\"。",
+      "wrong": "the size from the box",
+      "right": "the size of the box"
+    },
+    {
+      "tip": "sizes 复数是 /ɪz/",
+      "text": "读音加一个音节。",
+      "wrong": "two sizes /saɪz/",
+      "right": "two sizes /ˈsaɪzɪz/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "size",
+        "大小",
+        "shoe size"
+      ],
+      [
+        "measure",
+        "尺寸",
+        "take a measure"
+      ],
+      [
+        "length",
+        "长度",
+        "two metres in length"
+      ],
+      [
+        "weight",
+        "重量",
+        "lose weight"
+      ],
+      [
+        "shape",
+        "形状",
+        "a round shape"
+      ]
+    ],
+    "chant": "大小 size，尺寸 measure，长度 length，重量 weight，形状 shape。"
+  },
+  "fills": [
+    {
+      "sentence": "What ___ shoes do you wear?",
+      "answer": "size",
+      "hint": "尺码"
+    },
+    {
+      "sentence": "The room is about the ___ of ours.",
+      "answer": "size",
+      "hint": "大小"
+    },
+    {
+      "sentence": "Do you have this in a larger ___?",
+      "answer": "size",
+      "hint": "码"
+    },
+    {
+      "sentence": "The ___ of the box surprised me.",
+      "answer": "size",
+      "hint": "尺寸"
+    },
+    {
+      "sentence": "He wears a medium ___.",
+      "answer": "size",
+      "hint": "尺码"
+    }
+  ],
+  "review": [
+    "复述对着行李箱比大小的画面",
+    "记 sise 尺寸",
+    "the size of 是大小",
+    "sizes 读 /ɪz/"
+  ],
+  "writeSample": "What {{w}} shoes do you wear?"
+}

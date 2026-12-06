@@ -1,0 +1,204 @@
+{
+  "word": "win",
+  "ipaUK": "wɪn",
+  "ipaUS": "wɪn",
+  "pos": "v.",
+  "gloss": "赢 · 获胜 · 赢得",
+  "skin": {
+    "name": "赢",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "win（古英语 winnan 争夺）",
+    "origin": "抢到那个第一",
+    "sense": "画面里冲过终点线举手"
+  },
+  "scene": {
+    "main": "女孩在跑道上冲过白线，双臂高举，后面的人还在追",
+    "sub": "抢到那个第一",
+    "template": "win",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "win",
+      "p": "/wɪn/",
+      "m": "赢"
+    },
+    {
+      "pos": "v.",
+      "w": "won",
+      "p": "/wʌn/",
+      "m": "赢(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "winner",
+      "p": "/ˈwɪnə/",
+      "m": "获胜者"
+    },
+    {
+      "pos": "n.",
+      "w": "win",
+      "p": "/wɪn/",
+      "m": "胜利"
+    },
+    {
+      "pos": "v.",
+      "w": "lose",
+      "p": "/luːz/",
+      "m": "输"
+    },
+    {
+      "pos": "n.",
+      "w": "victory",
+      "p": "/ˈvɪktəri/",
+      "m": "胜利"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "win a game",
+      "meaning": "赢比赛"
+    },
+    {
+      "pattern": "win a prize",
+      "meaning": "获奖"
+    },
+    {
+      "pattern": "win over",
+      "meaning": "争取到"
+    },
+    {
+      "pattern": "win hands down",
+      "meaning": "轻松获胜"
+    },
+    {
+      "pattern": "win the heart of",
+      "meaning": "赢得…的心"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our team {{w}} the match yesterday.",
+      "cn": "我们队昨天赢了比赛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s a prize every year.",
+      "cn": "她每年都获奖。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who {{w}}s the game?",
+      "cn": "谁赢了比赛？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} the hearts of the audience.",
+      "cn": "他赢得了观众的心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 won",
+      "text": "不是 winned。",
+      "wrong": "winned",
+      "right": "won"
+    },
+    {
+      "tip": "win 后接比赛",
+      "text": "beat 后接对手。",
+      "wrong": "win him",
+      "right": "beat him"
+    },
+    {
+      "tip": "现在分词双 n",
+      "text": "winning 有两个 n。",
+      "wrong": "wining",
+      "right": "winning"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "win",
+        "赢",
+        "win the game"
+      ],
+      [
+        "beat",
+        "打败",
+        "beat the team"
+      ],
+      [
+        "defeat",
+        "击败",
+        "defeat the enemy"
+      ],
+      [
+        "lose",
+        "输",
+        "lose the match"
+      ],
+      [
+        "victory",
+        "胜利",
+        "a great victory"
+      ]
+    ],
+    "chant": "赢 win，打败 beat，击败 defeat，输 lose。"
+  },
+  "fills": [
+    {
+      "sentence": "Our team ___ the match yesterday.",
+      "answer": "won",
+      "hint": "赢(过去式)"
+    },
+    {
+      "sentence": "She ___s a prize every year.",
+      "answer": "win",
+      "hint": "获(三单)"
+    },
+    {
+      "sentence": "Who ___s the game?",
+      "answer": "win",
+      "hint": "赢(三单)"
+    },
+    {
+      "sentence": "He ___ the hearts of the audience.",
+      "answer": "won",
+      "hint": "赢得(过去式)"
+    },
+    {
+      "sentence": "They ___ 3 to 1.",
+      "answer": "won",
+      "hint": "赢(过去式)"
+    }
+  ],
+  "review": [
+    "复述冲过终点线的画面",
+    "记 winnan 争夺",
+    "过去式 won",
+    "win 接比赛 beat 接人"
+  ],
+  "writeSample": "Our team {{w}} the match yesterday."
+}

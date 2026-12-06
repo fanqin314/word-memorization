@@ -1,0 +1,204 @@
+{
+  "word": "sit",
+  "ipaUK": "sɪt",
+  "ipaUS": "sɪt",
+  "pos": "v.",
+  "gloss": "坐 · 就座",
+  "skin": {
+    "name": "坐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sit（古英语 sittan 坐）",
+    "origin": "把身子压到座位上",
+    "sense": "画面里女孩在长椅上坐下"
+  },
+  "scene": {
+    "main": "小女孩一个人坐在公园木长椅上，两脚悬着来回晃",
+    "sub": "把身子压到座位上",
+    "template": "sit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "sit",
+      "p": "/sɪt/",
+      "m": "坐"
+    },
+    {
+      "pos": "v.",
+      "w": "sat",
+      "p": "/sæt/",
+      "m": "坐(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "座位"
+    },
+    {
+      "pos": "v.",
+      "w": "stand",
+      "p": "/stænd/",
+      "m": "站"
+    },
+    {
+      "pos": "v.",
+      "w": "lie",
+      "p": "/laɪ/",
+      "m": "躺"
+    },
+    {
+      "pos": "n.",
+      "w": "sitting",
+      "p": "/ˈsɪtɪŋ/",
+      "m": "一次就座"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sit down",
+      "meaning": "坐下"
+    },
+    {
+      "pattern": "sit up",
+      "meaning": "坐直"
+    },
+    {
+      "pattern": "sit still",
+      "meaning": "坐着不动"
+    },
+    {
+      "pattern": "sit at the table",
+      "meaning": "坐桌边"
+    },
+    {
+      "pattern": "sit for an exam",
+      "meaning": "参加考试"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s on the bench alone.",
+      "cn": "她独自坐在长椅上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} down and wait.",
+      "cn": "请坐下等一等。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}s at the window every morning.",
+      "cn": "他每天早上坐在窗边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} together in the front row.",
+      "cn": "他们一起坐在前排。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 sat",
+      "text": "不是 sitted。",
+      "wrong": "sitted",
+      "right": "sat"
+    },
+    {
+      "tip": "sit 不及物",
+      "text": "要接宾语用 seat。",
+      "wrong": "He sits the baby.",
+      "right": "He seats the baby."
+    },
+    {
+      "tip": "sit down 加 down",
+      "text": "单说 sit 也可但少。",
+      "wrong": "sit down here 也对",
+      "right": "sit here"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sit",
+        "坐",
+        "sit down"
+      ],
+      [
+        "seat",
+        "使就座",
+        "seat the guest"
+      ],
+      [
+        "stand",
+        "站",
+        "stand up"
+      ],
+      [
+        "lie",
+        "躺",
+        "lie on the bed"
+      ],
+      [
+        "kneel",
+        "跪",
+        "kneel down"
+      ]
+    ],
+    "chant": "坐 sit，使坐 seat，站 stand，躺 lie，跪 kneel。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s on the bench alone.",
+      "answer": "sit",
+      "hint": "坐(三单)"
+    },
+    {
+      "sentence": "Please ___ down and wait.",
+      "answer": "sit",
+      "hint": "坐下"
+    },
+    {
+      "sentence": "He ___s at the window every morning.",
+      "answer": "sit",
+      "hint": "坐(三单)"
+    },
+    {
+      "sentence": "They ___ together in the front row.",
+      "answer": "sat",
+      "hint": "坐(过去式)"
+    },
+    {
+      "sentence": "Do not ___ on that broken chair.",
+      "answer": "sit",
+      "hint": "坐"
+    }
+  ],
+  "review": [
+    "复述长椅上晃脚的小姑娘",
+    "记 sittan 坐",
+    "过去式 sat",
+    "sit 不及物 seat 及物"
+  ],
+  "writeSample": "She {{w}}s on the bench alone."
+}

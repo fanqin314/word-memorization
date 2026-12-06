@@ -1,0 +1,204 @@
+{
+  "word": "ask",
+  "ipaUK": "ɑːsk",
+  "ipaUS": "æsk",
+  "pos": "v.",
+  "gloss": "问 · 请求",
+  "skin": {
+    "name": "问",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ask（古英语 ascian 问）",
+    "origin": "开口求得一个答案",
+    "sense": "画面里山路上有人开口问路"
+  },
+  "scene": {
+    "main": "山间岔路口，背包客向过路人摊手开口问路，对方伸手指出方向",
+    "sub": "开口求个答案",
+    "template": "ask",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "ask",
+      "p": "/ɑːsk/",
+      "m": "问"
+    },
+    {
+      "pos": "n.",
+      "w": "question",
+      "p": "/ˈkwestʃən/",
+      "m": "问题"
+    },
+    {
+      "pos": "v.",
+      "w": "answer",
+      "p": "/ˈɑːnsə/",
+      "m": "回答"
+    },
+    {
+      "pos": "n.",
+      "w": "request",
+      "p": "/rɪˈkwest/",
+      "m": "请求"
+    },
+    {
+      "pos": "n.",
+      "w": "inquiry",
+      "p": "/ɪnˈkwaɪəri/",
+      "m": "询问"
+    },
+    {
+      "pos": "v.",
+      "w": "inquire",
+      "p": "/ɪnˈkwaɪə/",
+      "m": "打听"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ask a question",
+      "meaning": "问问题"
+    },
+    {
+      "pattern": "ask for help",
+      "meaning": "请求帮助"
+    },
+    {
+      "pattern": "ask sb to do",
+      "meaning": "请某人做"
+    },
+    {
+      "pattern": "ask about sth",
+      "meaning": "询问某事"
+    },
+    {
+      "pattern": "ask the way",
+      "meaning": "问路"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "May I {{w}} you a question?",
+      "cn": "我可以问你一个问题吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed the way to the station.",
+      "cn": "他打听了去车站的路。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not be afraid to {{w}} for help.",
+      "cn": "不要害怕请求帮助。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed me to close the window.",
+      "cn": "她请我关上窗户。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ask 后不双宾",
+      "text": "问某人某物用 ask sb a question。",
+      "wrong": "ask a question to him",
+      "right": "ask him a question"
+    },
+    {
+      "tip": "ask for 才是\"要\"",
+      "text": "要东西加 for。",
+      "wrong": "ask help",
+      "right": "ask for help"
+    },
+    {
+      "tip": "句中别写成 Ask 大写",
+      "text": "句首大写会漏掉占位符，例句要放句中。",
+      "wrong": "Ask me a question.",
+      "right": "May I ask you a question?"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ask",
+        "问",
+        "ask a question"
+      ],
+      [
+        "inquire",
+        "打听",
+        "inquire about"
+      ],
+      [
+        "question",
+        "质询",
+        "question the facts"
+      ],
+      [
+        "beg",
+        "乞求",
+        "beg for mercy"
+      ],
+      [
+        "request",
+        "请求",
+        "request help"
+      ]
+    ],
+    "chant": "问 ask，打听 inquire，请求 request，乞求 beg。"
+  },
+  "fills": [
+    {
+      "sentence": "May I ___ you a question?",
+      "answer": "ask",
+      "hint": "问"
+    },
+    {
+      "sentence": "He ___ed the way to the station.",
+      "answer": "ask",
+      "hint": "打听"
+    },
+    {
+      "sentence": "Do not be afraid to ___ for help.",
+      "answer": "ask",
+      "hint": "请求"
+    },
+    {
+      "sentence": "She ___ed me to close the window.",
+      "answer": "ask",
+      "hint": "请"
+    },
+    {
+      "sentence": "They ___ed about the price.",
+      "answer": "ask",
+      "hint": "询问"
+    }
+  ],
+  "review": [
+    "复述山路上问路的画面",
+    "记 ascian 开口问",
+    "要东西用 ask for",
+    "区分 ask / inquire"
+  ],
+  "writeSample": "May I {{w}} you a question?"
+}

@@ -1,0 +1,204 @@
+{
+  "word": "game",
+  "ipaUK": "ɡeɪm",
+  "ipaUS": "ɡeɪm",
+  "pos": "n.",
+  "gloss": "游戏 · 比赛",
+  "skin": {
+    "name": "游戏",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "game（古英语 gamen 娱乐）",
+    "origin": "几方按规矩玩一场",
+    "sense": "画面里棋盘铺在地板上"
+  },
+  "scene": {
+    "main": "两个孩子趴在地板上对着一盘棋，猫缩在旁边看",
+    "sub": "按规矩玩一场",
+    "template": "game",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "game",
+      "p": "/ɡeɪm/",
+      "m": "游戏"
+    },
+    {
+      "pos": "n.",
+      "w": "games",
+      "p": "/ɡeɪmz/",
+      "m": "游戏(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "玩家"
+    },
+    {
+      "pos": "n.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "比赛"
+    },
+    {
+      "pos": "v.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "玩"
+    },
+    {
+      "pos": "n.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "规则"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play a game",
+      "meaning": "玩游戏"
+    },
+    {
+      "pattern": "video game",
+      "meaning": "电子游戏"
+    },
+    {
+      "pattern": "ball game",
+      "meaning": "球赛"
+    },
+    {
+      "pattern": "game rules",
+      "meaning": "游戏规则"
+    },
+    {
+      "pattern": "win the game",
+      "meaning": "赢得比赛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They played a board {{w}} all evening.",
+      "cn": "他们下了一晚上棋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} has its own rules.",
+      "cn": "每个游戏都有自己的规则。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our team won the {{w}} yesterday.",
+      "cn": "我们队昨天赢了比赛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spends hours on video {{w}}s.",
+      "cn": "他花很多小时打电子游戏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "match 与 game 有别",
+      "text": "game 是游戏，match 多指正式比赛。",
+      "wrong": "a football game match",
+      "right": "a football match"
+    },
+    {
+      "tip": "play a game 加冠词",
+      "text": "不能直接 play game。",
+      "wrong": "play game",
+      "right": "play a game"
+    },
+    {
+      "tip": "game 也可指猎物",
+      "text": "野兽 game 不可数。",
+      "wrong": "a game of birds",
+      "right": "game birds"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "game",
+        "游戏",
+        "play a game"
+      ],
+      [
+        "match",
+        "比赛",
+        "a tennis match"
+      ],
+      [
+        "sport",
+        "运动",
+        "do sport"
+      ],
+      [
+        "play",
+        "戏剧",
+        "a stage play"
+      ],
+      [
+        "contest",
+        "竞赛",
+        "a speech contest"
+      ]
+    ],
+    "chant": "游戏 game，比赛 match，运动 sport，戏剧 play，竞赛 contest。"
+  },
+  "fills": [
+    {
+      "sentence": "They played a board ___ all evening.",
+      "answer": "game",
+      "hint": "游戏"
+    },
+    {
+      "sentence": "Every ___ has its own rules.",
+      "answer": "game",
+      "hint": "游戏"
+    },
+    {
+      "sentence": "Our team won the ___ yesterday.",
+      "answer": "game",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "He spends hours on video ___s.",
+      "answer": "game",
+      "hint": "游戏"
+    },
+    {
+      "sentence": "Let us play a ___ of chess.",
+      "answer": "game",
+      "hint": "一盘"
+    }
+  ],
+  "review": [
+    "复述地板上下棋的画面",
+    "记 gamen 娱乐",
+    "play a game 加冠词",
+    "区分 game / match"
+  ],
+  "writeSample": "They played a board {{w}} all evening."
+}

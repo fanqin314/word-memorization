@@ -1,0 +1,204 @@
+{
+  "word": "old",
+  "ipaUK": "əʊld",
+  "ipaUS": "oʊld",
+  "pos": "adj.",
+  "gloss": "老的 · 旧的",
+  "skin": {
+    "name": "老的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "old（古英语 eald 老）",
+    "origin": "日子堆得久了",
+    "sense": "画面里老狗趴在毯上不动"
+  },
+  "scene": {
+    "main": "一只年纪很大的黑狗摊在毯子上闭着眼，旁边蜷着一只小狗",
+    "sub": "日子堆得久了",
+    "template": "old",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "old",
+      "p": "/əʊld/",
+      "m": "老的"
+    },
+    {
+      "pos": "adj.",
+      "w": "older",
+      "p": "/ˈəʊldə/",
+      "m": "更老的"
+    },
+    {
+      "pos": "adj.",
+      "w": "oldest",
+      "p": "/ˈəʊldɪst/",
+      "m": "最老的"
+    },
+    {
+      "pos": "adj.",
+      "w": "young",
+      "p": "/jʌŋ/",
+      "m": "年轻的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ancient",
+      "p": "/ˈeɪnʃənt/",
+      "m": "古老的"
+    },
+    {
+      "pos": "n.",
+      "w": "age",
+      "p": "/eɪdʒ/",
+      "m": "年龄"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "how old",
+      "meaning": "多大"
+    },
+    {
+      "pattern": "old friend",
+      "meaning": "老朋友"
+    },
+    {
+      "pattern": "old days",
+      "meaning": "往昔"
+    },
+    {
+      "pattern": "years old",
+      "meaning": "…岁"
+    },
+    {
+      "pattern": "grow old",
+      "meaning": "变老"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My grandfather is eighty years {{w}}.",
+      "cn": "我爷爷八十岁了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is an {{w}} photo of my family.",
+      "cn": "这是我家的一张旧照片。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} dog sleeps all day.",
+      "cn": "那只老狗整天睡觉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He met an {{w}} friend at the station.",
+      "cn": "他在车站遇到一位老朋友。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "问年龄用 how old",
+      "text": "不用 what age 也可。",
+      "wrong": "What old are you?",
+      "right": "How old are you?"
+    },
+    {
+      "tip": "比较级 older 也可 elder",
+      "text": "elder 只用于家人。",
+      "wrong": "my older brother 也对",
+      "right": "my elder brother"
+    },
+    {
+      "tip": "years old 语序",
+      "text": "数字在前。",
+      "wrong": "old ten years",
+      "right": "ten years old"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "old",
+        "老的",
+        "an old man"
+      ],
+      [
+        "elderly",
+        "年长的",
+        "elderly people"
+      ],
+      [
+        "ancient",
+        "古老的",
+        "ancient ruins"
+      ],
+      [
+        "aged",
+        "年老的",
+        "aged trees"
+      ],
+      [
+        "young",
+        "年轻的",
+        "a young girl"
+      ]
+    ],
+    "chant": "老 old，年长 elderly，古老 ancient，年轻 young。"
+  },
+  "fills": [
+    {
+      "sentence": "My grandfather is eighty years ___.",
+      "answer": "old",
+      "hint": "岁"
+    },
+    {
+      "sentence": "This is an ___ photo of my family.",
+      "answer": "old",
+      "hint": "旧"
+    },
+    {
+      "sentence": "The ___ dog sleeps all day.",
+      "answer": "old",
+      "hint": "老"
+    },
+    {
+      "sentence": "He met an ___ friend at the station.",
+      "answer": "old",
+      "hint": "老"
+    },
+    {
+      "sentence": "She is three years ___ than me.",
+      "answer": "older",
+      "hint": "更老"
+    }
+  ],
+  "review": [
+    "复述老狗趴毯子的画面",
+    "记 eald 老",
+    "问年龄用 how old",
+    "years old 语序"
+  ],
+  "writeSample": "My grandfather is eighty years {{w}}."
+}

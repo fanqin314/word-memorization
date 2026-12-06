@@ -1,0 +1,204 @@
+{
+  "word": "climb",
+  "ipaUK": "klaɪm",
+  "ipaUS": "klaɪm",
+  "pos": "v.",
+  "gloss": "攀登 · 爬",
+  "skin": {
+    "name": "攀登",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "climb（古英语 climban 爬）",
+    "origin": "手脚并用往上贴",
+    "sense": "画面里背包客贴住岩壁"
+  },
+  "scene": {
+    "main": "背着红色背包的登山者贴在灰岩壁上，一手抓岩点，脚正往上蹬",
+    "sub": "手脚并用往上贴",
+    "template": "climb",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "climb",
+      "p": "/klaɪm/",
+      "m": "攀登"
+    },
+    {
+      "pos": "n.",
+      "w": "climber",
+      "p": "/ˈklaɪmə/",
+      "m": "登山者"
+    },
+    {
+      "pos": "n.",
+      "w": "climbing",
+      "p": "/ˈklaɪmɪŋ/",
+      "m": "攀岩"
+    },
+    {
+      "pos": "v.",
+      "w": "climbed",
+      "p": "/klaɪmd/",
+      "m": "攀登(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "mountain",
+      "p": "/ˈmaʊntən/",
+      "m": "山"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "climb a mountain",
+      "meaning": "爬山"
+    },
+    {
+      "pattern": "climb up",
+      "meaning": "往上爬"
+    },
+    {
+      "pattern": "climb over",
+      "meaning": "翻过"
+    },
+    {
+      "pattern": "go climbing",
+      "meaning": "去爬山"
+    },
+    {
+      "pattern": "climb the stairs",
+      "meaning": "爬楼梯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed the mountain at dawn.",
+      "cn": "他们黎明时爬上了山。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We plan to {{w}} that hill tomorrow.",
+      "cn": "我们打算明天爬那座小山。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cat {{w}}ed over the wall.",
+      "cn": "猫翻过了墙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He slipped while {{w}}ing the rock.",
+      "cn": "他攀岩时滑了一下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "b 不发音",
+      "text": "climb 读 /klaɪm/。",
+      "wrong": "/klaɪmb/",
+      "right": "/klaɪm/"
+    },
+    {
+      "tip": "climb up 与 climb 重复",
+      "text": "up 可省。",
+      "wrong": "climb up the mountain",
+      "right": "climb the mountain"
+    },
+    {
+      "tip": "climber 是登山者",
+      "text": "攀岩的人用 climber。",
+      "wrong": "a mountain climbing person",
+      "right": "a climber"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "climb",
+        "攀登",
+        "climb a mountain"
+      ],
+      [
+        "crawl",
+        "匍匐",
+        "crawl on the floor"
+      ],
+      [
+        "scale",
+        "攀上",
+        "scale the wall"
+      ],
+      [
+        "rise",
+        "上升",
+        "prices rise"
+      ],
+      [
+        "ascend",
+        "登上",
+        "ascend the stairs"
+      ]
+    ],
+    "chant": "攀登 climb，匍匐 crawl，攀上 scale，上升 rise。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ed the mountain at dawn.",
+      "answer": "climb",
+      "hint": "攀登(过去式)"
+    },
+    {
+      "sentence": "We plan to ___ that hill tomorrow.",
+      "answer": "climb",
+      "hint": "爬"
+    },
+    {
+      "sentence": "The cat ___ed over the wall.",
+      "answer": "climb",
+      "hint": "翻(过去式)"
+    },
+    {
+      "sentence": "He slipped while ___ing the rock.",
+      "answer": "climb",
+      "hint": "攀岩"
+    },
+    {
+      "sentence": "The path ___s steeply here.",
+      "answer": "climb",
+      "hint": "上升(三单)"
+    }
+  ],
+  "review": [
+    "复述贴岩壁攀爬的画面",
+    "记 climban 爬",
+    "b 不发音",
+    "区分 climb / crawl"
+  ],
+  "writeSample": "They {{w}}ed the mountain at dawn."
+}

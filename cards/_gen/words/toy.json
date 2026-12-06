@@ -1,0 +1,204 @@
+{
+  "word": "toy",
+  "ipaUK": "tɔɪ",
+  "ipaUS": "tɔɪ",
+  "pos": "n.",
+  "gloss": "玩具 · 玩物",
+  "skin": {
+    "name": "玩具",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "toy（中古英语 toye 玩物）",
+    "origin": "只为玩而做的小物件",
+    "sense": "画面里浴缸边摆着塑料动物"
+  },
+  "scene": {
+    "main": "浴缸边地垫上，小男孩盘腿坐着摆弄一排彩色塑料动物玩具",
+    "sub": "只为玩而做的小东西",
+    "template": "toy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toy",
+      "p": "/tɔɪ/",
+      "m": "玩具"
+    },
+    {
+      "pos": "n.",
+      "w": "toys",
+      "p": "/tɔɪz/",
+      "m": "玩具(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "doll",
+      "p": "/dɒl/",
+      "m": "玩偶"
+    },
+    {
+      "pos": "n.",
+      "w": "game",
+      "p": "/ɡeɪm/",
+      "m": "游戏"
+    },
+    {
+      "pos": "n.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "玩耍"
+    },
+    {
+      "pos": "adj.",
+      "w": "toy",
+      "p": "/tɔɪ/",
+      "m": "玩具的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a toy car",
+      "meaning": "玩具车"
+    },
+    {
+      "pattern": "toy shop",
+      "meaning": "玩具店"
+    },
+    {
+      "pattern": "soft toy",
+      "meaning": "毛绒玩具"
+    },
+    {
+      "pattern": "toy with",
+      "meaning": "摆弄/不认真考虑"
+    },
+    {
+      "pattern": "a box of toys",
+      "meaning": "一箱玩具"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boy plays with his {{w}} animals.",
+      "cn": "男孩摆弄他的玩具动物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought a soft {{w}} for the baby.",
+      "cn": "她给宝宝买了个毛绒玩具。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} shop is on the corner.",
+      "cn": "玩具店在街角。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} with that idea.",
+      "cn": "别拿那个想法开玩笑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "toy 可作动词\"摆弄\"",
+      "text": "toy with 是不认真对待。",
+      "wrong": "toy with a toy 意思不同",
+      "right": "toy with the idea"
+    },
+    {
+      "tip": "复数是 toys",
+      "text": "直接加 s。",
+      "wrong": "toies",
+      "right": "toys"
+    },
+    {
+      "tip": "doll 是玩偶",
+      "text": "人形的叫 doll。",
+      "wrong": "a girl toy",
+      "right": "a doll"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toy",
+        "玩具",
+        "a toy car"
+      ],
+      [
+        "doll",
+        "玩偶",
+        "a small doll"
+      ],
+      [
+        "game",
+        "游戏",
+        "play a game"
+      ],
+      [
+        "puzzle",
+        "拼图",
+        "a jigsaw puzzle"
+      ],
+      [
+        "model",
+        "模型",
+        "a model plane"
+      ]
+    ],
+    "chant": "玩具 toy，玩偶 doll，游戏 game，拼图 puzzle，模型 model。"
+  },
+  "fills": [
+    {
+      "sentence": "The boy plays with his ___ animals.",
+      "answer": "toy",
+      "hint": "玩具"
+    },
+    {
+      "sentence": "She bought a soft ___ for the baby.",
+      "answer": "toy",
+      "hint": "玩具"
+    },
+    {
+      "sentence": "The ___ shop is on the corner.",
+      "answer": "toy",
+      "hint": "玩具"
+    },
+    {
+      "sentence": "Do not ___ with that idea.",
+      "answer": "toy",
+      "hint": "轻率对待"
+    },
+    {
+      "sentence": "He keeps his ___s in a box.",
+      "answer": "toy",
+      "hint": "玩具(复数)"
+    }
+  ],
+  "review": [
+    "复述浴缸边摆玩具的画面",
+    "记 toye 玩物",
+    "复数是 toys",
+    "toy with 不认真对待"
+  ],
+  "writeSample": "The boy plays with his {{w}} animals."
+}

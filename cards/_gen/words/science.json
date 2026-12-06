@@ -1,0 +1,204 @@
+{
+  "word": "science",
+  "ipaUK": "ˈsaɪəns",
+  "ipaUS": "ˈsaɪəns",
+  "pos": "n.",
+  "gloss": "科学 · 学科",
+  "skin": {
+    "name": "科学",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sci（知道）+ -ence",
+    "origin": "把知道的整理成学问",
+    "sense": "画面里对着显微镜和试管"
+  },
+  "scene": {
+    "main": "两个女孩在实验室长台前，一台显微镜摆中间，旁边插着几支试管",
+    "sub": "把知道的整理成学问",
+    "template": "science",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "science",
+      "p": "/ˈsaɪəns/",
+      "m": "科学"
+    },
+    {
+      "pos": "n.",
+      "w": "scientist",
+      "p": "/ˈsaɪəntɪst/",
+      "m": "科学家"
+    },
+    {
+      "pos": "adj.",
+      "w": "scientific",
+      "p": "/ˌsaɪənˈtɪfɪk/",
+      "m": "科学的"
+    },
+    {
+      "pos": "n.",
+      "w": "technology",
+      "p": "/tekˈnɒlədʒi/",
+      "m": "技术"
+    },
+    {
+      "pos": "n.",
+      "w": "research",
+      "p": "/rɪˈsɜːtʃ/",
+      "m": "研究"
+    },
+    {
+      "pos": "n.",
+      "w": "experiment",
+      "p": "/ɪkˈsperɪmənt/",
+      "m": "实验"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "science fiction",
+      "meaning": "科幻"
+    },
+    {
+      "pattern": "science lab",
+      "meaning": "科学实验室"
+    },
+    {
+      "pattern": "computer science",
+      "meaning": "计算机科学"
+    },
+    {
+      "pattern": "science and technology",
+      "meaning": "科学技术"
+    },
+    {
+      "pattern": "a science lesson",
+      "meaning": "科学课"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} helps us understand nature.",
+      "cn": "科学帮我们理解自然。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wants to be a {{w}} teacher.",
+      "cn": "她想当科学老师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They did an experiment in {{w}} class.",
+      "cn": "他们在科学课上做了实验。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Modern {{w}} has changed our lives.",
+      "cn": "现代科学改变了我们的生活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "science 是学问 scientist 是人",
+      "text": "别混用。",
+      "wrong": "He is a science.",
+      "right": "He is a scientist."
+    },
+    {
+      "tip": "scientific 是形容词",
+      "text": "科学的方法用 scientific。",
+      "wrong": "a science method",
+      "right": "a scientific method"
+    },
+    {
+      "tip": "学科名不大写",
+      "text": "除句首外小写。",
+      "wrong": "Science and Math",
+      "right": "science and maths"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "science",
+        "科学",
+        "modern science"
+      ],
+      [
+        "scientist",
+        "科学家",
+        "a famous scientist"
+      ],
+      [
+        "technology",
+        "技术",
+        "new technology"
+      ],
+      [
+        "research",
+        "研究",
+        "do research"
+      ],
+      [
+        "experiment",
+        "实验",
+        "do an experiment"
+      ]
+    ],
+    "chant": "科学 science，科学家 scientist，技术 technology，研究 research。"
+  },
+  "fills": [
+    {
+      "sentence": "___ helps us understand nature.",
+      "answer": "Science",
+      "hint": "科学"
+    },
+    {
+      "sentence": "She wants to be a ___ teacher.",
+      "answer": "science",
+      "hint": "科学"
+    },
+    {
+      "sentence": "They did an experiment in ___ class.",
+      "answer": "science",
+      "hint": "科学"
+    },
+    {
+      "sentence": "Modern ___ has changed our lives.",
+      "answer": "science",
+      "hint": "科学"
+    },
+    {
+      "sentence": "He is a young ___ at the lab.",
+      "answer": "scientist",
+      "hint": "科学家"
+    }
+  ],
+  "review": [
+    "复述显微镜试管的画面",
+    "记 sci 知道 + -ence",
+    "scientist 是人",
+    "形容词是 scientific"
+  ],
+  "writeSample": "{{w}} helps us understand nature."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "slowly",
+  "ipaUK": "ˈsləʊli",
+  "ipaUS": "ˈsloʊli",
+  "pos": "adv.",
+  "gloss": "慢慢地 · 缓慢地",
+  "skin": {
+    "name": "慢慢地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "slow（慢）+ -ly（副词）",
+    "origin": "把动作一格一格拉长",
+    "sense": "画面里蜗牛一点点往前挪"
+  },
+  "scene": {
+    "main": "花园小路上，一只蜗牛背着壳在石缝间一点一点往前爬",
+    "sub": "把动作一格一格拉长",
+    "template": "slowly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "slowly",
+      "p": "/ˈsləʊli/",
+      "m": "慢慢地"
+    },
+    {
+      "pos": "adj.",
+      "w": "slow",
+      "p": "/sləʊ/",
+      "m": "慢的"
+    },
+    {
+      "pos": "n.",
+      "w": "slowness",
+      "p": "/ˈsləʊnəs/",
+      "m": "缓慢"
+    },
+    {
+      "pos": "adv.",
+      "w": "quickly",
+      "p": "/ˈkwɪkli/",
+      "m": "快速地"
+    },
+    {
+      "pos": "adv.",
+      "w": "gradually",
+      "p": "/ˈɡrædʒuəli/",
+      "m": "逐渐地"
+    },
+    {
+      "pos": "adv.",
+      "w": "steadily",
+      "p": "/ˈstedɪli/",
+      "m": "稳稳地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "slowly but surely",
+      "meaning": "稳扎稳打"
+    },
+    {
+      "pattern": "speak slowly",
+      "meaning": "慢慢说"
+    },
+    {
+      "pattern": "move slowly",
+      "meaning": "缓慢移动"
+    },
+    {
+      "pattern": "slowly and carefully",
+      "meaning": "又慢又小心"
+    },
+    {
+      "pattern": "slow down",
+      "meaning": "放慢"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please speak more {{w}}.",
+      "cn": "请说慢一点。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He walked {{w}} up the stairs.",
+      "cn": "他慢慢走上楼梯。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The snail moves very {{w}}.",
+      "cn": "蜗牛移动得很慢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} but surely, the plan works.",
+      "cn": "稳扎稳打，计划生效了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "slowly 是副词",
+      "text": "修饰动词用。",
+      "wrong": "He walks slow.",
+      "right": "He walks slowly."
+    },
+    {
+      "tip": "slow 也可作副词口语",
+      "text": "口语可但书面用 slowly。",
+      "wrong": "Drive slow 口语可",
+      "right": "Drive slowly"
+    },
+    {
+      "tip": "比较级 more slowly",
+      "text": "多音节加 more。",
+      "wrong": "slowlier",
+      "right": "more slowly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "slowly",
+        "慢慢地",
+        "walk slowly"
+      ],
+      [
+        "gradually",
+        "逐渐地",
+        "gradually improve"
+      ],
+      [
+        "steadily",
+        "稳稳地",
+        "steadily rise"
+      ],
+      [
+        "quickly",
+        "快速地",
+        "run quickly"
+      ],
+      [
+        "suddenly",
+        "突然",
+        "suddenly stop"
+      ]
+    ],
+    "chant": "慢慢 slowly，逐渐 gradually，稳稳 steadily，快速 quickly。"
+  },
+  "fills": [
+    {
+      "sentence": "Please speak more ___.",
+      "answer": "slowly",
+      "hint": "慢"
+    },
+    {
+      "sentence": "He walked ___ up the stairs.",
+      "answer": "slowly",
+      "hint": "慢慢"
+    },
+    {
+      "sentence": "The snail moves very ___.",
+      "answer": "slowly",
+      "hint": "慢"
+    },
+    {
+      "sentence": "___ but surely, the plan works.",
+      "answer": "Slowly",
+      "hint": "稳扎稳打"
+    },
+    {
+      "sentence": "She ___ opened the door.",
+      "answer": "slowly",
+      "hint": "慢慢"
+    }
+  ],
+  "review": [
+    "复述蜗牛爬的画面",
+    "记 slow + -ly",
+    "比较级 more slowly",
+    "口语 slow 也可作副词"
+  ],
+  "writeSample": "Please speak more {{w}}."
+}

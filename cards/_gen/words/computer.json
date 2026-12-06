@@ -1,0 +1,204 @@
+{
+  "word": "computer",
+  "ipaUK": "kəmˈpjuːtə",
+  "ipaUS": "kəmˈpjuːtər",
+  "pos": "n.",
+  "gloss": "电脑 · 计算机",
+  "skin": {
+    "name": "电脑",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "compute（计算）+ -er（机器）",
+    "origin": "替人算账算数的机器",
+    "sense": "画面里人长在屏幕前面"
+  },
+  "scene": {
+    "main": "女人坐在木桌前盯着显示器敲键盘，桌角摆着绿植和一盏台灯",
+    "sub": "替人算数的机器",
+    "template": "computer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "computer",
+      "p": "/kəmˈpjuːtə/",
+      "m": "电脑"
+    },
+    {
+      "pos": "v.",
+      "w": "compute",
+      "p": "/kəmˈpjuːt/",
+      "m": "计算"
+    },
+    {
+      "pos": "n.",
+      "w": "computing",
+      "p": "/kəmˈpjuːtɪŋ/",
+      "m": "计算技术"
+    },
+    {
+      "pos": "n.",
+      "w": "laptop",
+      "p": "/ˈlæptɒp/",
+      "m": "笔记本电脑"
+    },
+    {
+      "pos": "n.",
+      "w": "keyboard",
+      "p": "/ˈkiːbɔːd/",
+      "m": "键盘"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "use a computer",
+      "meaning": "用电脑"
+    },
+    {
+      "pattern": "computer science",
+      "meaning": "计算机科学"
+    },
+    {
+      "pattern": "personal computer",
+      "meaning": "个人电脑"
+    },
+    {
+      "pattern": "computer game",
+      "meaning": "电脑游戏"
+    },
+    {
+      "pattern": "on the computer",
+      "meaning": "在电脑上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works on a {{w}} all day.",
+      "cn": "她整天在电脑上工作。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} science is a popular subject.",
+      "cn": "计算机科学是热门学科。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} broke down this morning.",
+      "cn": "我的电脑今早坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He learned to code on an old {{w}}.",
+      "cn": "他在一台旧电脑上学编程。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "是 -er 不是 -or",
+      "text": "computer 结尾 er。",
+      "wrong": "computor",
+      "right": "computer"
+    },
+    {
+      "tip": "on the computer 用 on",
+      "text": "在电脑上用 on。",
+      "wrong": "in the computer",
+      "right": "on the computer"
+    },
+    {
+      "tip": "别把 laptop 混进来",
+      "text": "笔记本是 laptop。",
+      "wrong": "small computer book",
+      "right": "laptop"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "computer",
+        "电脑",
+        "use a computer"
+      ],
+      [
+        "laptop",
+        "笔记本",
+        "open the laptop"
+      ],
+      [
+        "tablet",
+        "平板",
+        "a tablet screen"
+      ],
+      [
+        "phone",
+        "手机",
+        "a smart phone"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "a bright screen"
+      ]
+    ],
+    "chant": "电脑 computer，笔记本 laptop，平板 tablet，手机 phone，屏幕 screen。"
+  },
+  "fills": [
+    {
+      "sentence": "She works on a ___ all day.",
+      "answer": "computer",
+      "hint": "电脑"
+    },
+    {
+      "sentence": "___ science is a popular subject.",
+      "answer": "Computer",
+      "hint": "计算机"
+    },
+    {
+      "sentence": "My ___ broke down this morning.",
+      "answer": "computer",
+      "hint": "电脑"
+    },
+    {
+      "sentence": "He learned to code on an old ___.",
+      "answer": "computer",
+      "hint": "电脑"
+    },
+    {
+      "sentence": "The ___ is on the desk.",
+      "answer": "computer",
+      "hint": "电脑"
+    }
+  ],
+  "review": [
+    "复述桌前用电脑的画面",
+    "记 compute 计算 + -er 机器",
+    "结尾是 -er",
+    "在电脑上用 on"
+  ],
+  "writeSample": "She works on a {{w}} all day."
+}

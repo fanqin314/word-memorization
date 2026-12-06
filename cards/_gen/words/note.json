@@ -1,0 +1,204 @@
+{
+  "word": "note",
+  "ipaUK": "nəʊt",
+  "ipaUS": "noʊt",
+  "pos": "n.",
+  "gloss": "便条 · 笔记 · 注意",
+  "skin": {
+    "name": "便条",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "note（拉丁 nota 记号）",
+    "origin": "随手记下的一笔",
+    "sense": "画面里两人对着本子落笔"
+  },
+  "scene": {
+    "main": "桌边两人相对而坐，一人握着笔在本子上快速写下几行字",
+    "sub": "随手记下的一笔",
+    "template": "note",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "便条"
+    },
+    {
+      "pos": "n.",
+      "w": "notes",
+      "p": "/nəʊts/",
+      "m": "笔记"
+    },
+    {
+      "pos": "v.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "注意到"
+    },
+    {
+      "pos": "n.",
+      "w": "notebook",
+      "p": "/ˈnəʊtbʊk/",
+      "m": "笔记本"
+    },
+    {
+      "pos": "n.",
+      "w": "notice",
+      "p": "/ˈnəʊtɪs/",
+      "m": "通知"
+    },
+    {
+      "pos": "adj.",
+      "w": "notable",
+      "p": "/ˈnəʊtəbl/",
+      "m": "显著的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take notes",
+      "meaning": "记笔记"
+    },
+    {
+      "pattern": "make a note",
+      "meaning": "记一笔"
+    },
+    {
+      "pattern": "a note of",
+      "meaning": "一张…的便条"
+    },
+    {
+      "pattern": "note down",
+      "meaning": "记下"
+    },
+    {
+      "pattern": "of note",
+      "meaning": "重要的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She left a {{w}} on the desk.",
+      "cn": "她在桌上留了张便条。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please take {{w}}s during the lecture.",
+      "cn": "听讲座时请记笔记。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}}d a change in his voice.",
+      "cn": "我注意到他声音有变化。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} down the number before you forget.",
+      "cn": "趁没忘把号码记下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take notes 用复数",
+      "text": "记笔记习惯用复数。",
+      "wrong": "take note s one",
+      "right": "take notes"
+    },
+    {
+      "tip": "note 作动词是\"注意到\"",
+      "text": "不是\"记下\"。",
+      "wrong": "I noted it down on paper",
+      "right": "I noted his anger"
+    },
+    {
+      "tip": "notice 是通知/注意",
+      "text": "两者不同。",
+      "wrong": "a note on the wall meaning notice",
+      "right": "a notice on the wall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "note",
+        "便条",
+        "leave a note"
+      ],
+      [
+        "notice",
+        "通知",
+        "put up a notice"
+      ],
+      [
+        "memo",
+        "备忘录",
+        "a short memo"
+      ],
+      [
+        "message",
+        "留言",
+        "leave a message"
+      ],
+      [
+        "diary",
+        "日记",
+        "keep a diary"
+      ]
+    ],
+    "chant": "便条 note，通知 notice，备忘录 memo，留言 message，日记 diary。"
+  },
+  "fills": [
+    {
+      "sentence": "She left a ___ on the desk.",
+      "answer": "note",
+      "hint": "便条"
+    },
+    {
+      "sentence": "Please take ___s during the lecture.",
+      "answer": "note",
+      "hint": "笔记"
+    },
+    {
+      "sentence": "I ___d a change in his voice.",
+      "answer": "note",
+      "hint": "注意到(过去式)"
+    },
+    {
+      "sentence": "___ down the number before you forget.",
+      "answer": "Note",
+      "hint": "记下"
+    },
+    {
+      "sentence": "He made a ___ of the meeting.",
+      "answer": "note",
+      "hint": "记录"
+    }
+  ],
+  "review": [
+    "复述两人对坐写字的画面",
+    "记 nota 记号",
+    "take notes 用复数",
+    "note 作动词是注意到"
+  ],
+  "writeSample": "She left a {{w}} on the desk."
+}

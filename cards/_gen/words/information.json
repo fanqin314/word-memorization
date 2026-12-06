@@ -1,0 +1,204 @@
+{
+  "word": "information",
+  "ipaUK": "ˌɪnfəˈmeɪʃn",
+  "ipaUS": "ˌɪnfərˈmeɪʃn",
+  "pos": "n.",
+  "gloss": "信息 · 资料",
+  "skin": {
+    "name": "信息",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "inform（告知）+ -ation（名词）",
+    "origin": "把消息装进脑子里",
+    "sense": "画面里摊开一大张报纸找消息"
+  },
+  "scene": {
+    "main": "男人俯身在桌上看一整张摊开的报纸，手指着一行行小字",
+    "sub": "把消息装进脑子",
+    "template": "information",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "information",
+      "p": "/ˌɪnfəˈmeɪʃn/",
+      "m": "信息"
+    },
+    {
+      "pos": "v.",
+      "w": "inform",
+      "p": "/ɪnˈfɔːm/",
+      "m": "通知"
+    },
+    {
+      "pos": "adj.",
+      "w": "informative",
+      "p": "/ɪnˈfɔːmətɪv/",
+      "m": "信息量大的"
+    },
+    {
+      "pos": "n.",
+      "w": "data",
+      "p": "/ˈdeɪtə/",
+      "m": "数据"
+    },
+    {
+      "pos": "n.",
+      "w": "message",
+      "p": "/ˈmesɪdʒ/",
+      "m": "消息"
+    },
+    {
+      "pos": "n.",
+      "w": "detail",
+      "p": "/ˈdiːteɪl/",
+      "m": "细节"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "information about",
+      "meaning": "关于…的信息"
+    },
+    {
+      "pattern": "a piece of information",
+      "meaning": "一条信息"
+    },
+    {
+      "pattern": "information desk",
+      "meaning": "问讯处"
+    },
+    {
+      "pattern": "for more information",
+      "meaning": "了解更多"
+    },
+    {
+      "pattern": "personal information",
+      "meaning": "个人信息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I need more {{w}} about the course.",
+      "cn": "我需要更多关于课程的信息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a useful piece of {{w}}.",
+      "cn": "这是一条有用的信息。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Ask at the {{w}} desk upstairs.",
+      "cn": "到楼上问讯处问。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please keep my {{w}} safe.",
+      "cn": "请保管好我的个人信息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "information 不可数",
+      "text": "不能说 an information。",
+      "wrong": "an information",
+      "right": "a piece of information"
+    },
+    {
+      "tip": "没有 informations",
+      "text": "复数不存在。",
+      "wrong": "many informations",
+      "right": "much information"
+    },
+    {
+      "tip": "名词不是 informance",
+      "text": "是 information。",
+      "wrong": "informance",
+      "right": "information"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "information",
+        "信息",
+        "a piece of information"
+      ],
+      [
+        "message",
+        "消息",
+        "send a message"
+      ],
+      [
+        "data",
+        "数据",
+        "collect data"
+      ],
+      [
+        "news",
+        "新闻",
+        "good news"
+      ],
+      [
+        "knowledge",
+        "知识",
+        "gain knowledge"
+      ]
+    ],
+    "chant": "信息 information，消息 message，数据 data，新闻 news，知识 knowledge。"
+  },
+  "fills": [
+    {
+      "sentence": "I need more ___ about the course.",
+      "answer": "information",
+      "hint": "信息"
+    },
+    {
+      "sentence": "This is a useful piece of ___.",
+      "answer": "information",
+      "hint": "信息"
+    },
+    {
+      "sentence": "Ask at the ___ desk upstairs.",
+      "answer": "information",
+      "hint": "问讯"
+    },
+    {
+      "sentence": "Please keep my ___ safe.",
+      "answer": "information",
+      "hint": "信息"
+    },
+    {
+      "sentence": "He gave me some useful ___.",
+      "answer": "information",
+      "hint": "信息"
+    }
+  ],
+  "review": [
+    "复述摊开报纸看信息的画面",
+    "记 inform 告知 + -ation",
+    "不可数，用 a piece of",
+    "拼写是 -mation"
+  ],
+  "writeSample": "I need more {{w}} about the course."
+}

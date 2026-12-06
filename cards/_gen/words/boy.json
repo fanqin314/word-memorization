@@ -1,0 +1,204 @@
+{
+  "word": "boy",
+  "ipaUK": "bɔɪ",
+  "ipaUS": "bɔɪ",
+  "pos": "n.",
+  "gloss": "男孩 · 儿子",
+  "skin": {
+    "name": "男孩",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "boy（中古英语 boi 仆人）",
+    "origin": "年纪小的男性",
+    "sense": "画面里一个男孩蹲在沙上"
+  },
+  "scene": {
+    "main": "海边沙滩上，一个小男孩蹲着专心堆沙堡，旁边有他的玩具",
+    "sub": "年纪小的男性",
+    "template": "boy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "boy",
+      "p": "/bɔɪ/",
+      "m": "男孩"
+    },
+    {
+      "pos": "n.",
+      "w": "boys",
+      "p": "/bɔɪz/",
+      "m": "男孩(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "girl",
+      "p": "/ɡɜːl/",
+      "m": "女孩"
+    },
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    },
+    {
+      "pos": "n.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "小孩"
+    },
+    {
+      "pos": "adj.",
+      "w": "boyish",
+      "p": "/ˈbɔɪɪʃ/",
+      "m": "男孩气的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a little boy",
+      "meaning": "小男孩"
+    },
+    {
+      "pattern": "boy friend",
+      "meaning": "男朋友"
+    },
+    {
+      "pattern": "school boy",
+      "meaning": "男学生"
+    },
+    {
+      "pattern": "boy band",
+      "meaning": "男子乐队"
+    },
+    {
+      "pattern": "boys and girls",
+      "meaning": "男孩和女孩"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is building a sand castle.",
+      "cn": "男孩正在堆沙堡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} in the class joined the game.",
+      "cn": "班里每个男孩都参加了游戏。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A little {{w}} lost his toy car.",
+      "cn": "一个小男孩丢了玩具车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s played football after school.",
+      "cn": "男孩们放学后踢足球。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 boys",
+      "text": "直接加 s。",
+      "wrong": "boies",
+      "right": "boys"
+    },
+    {
+      "tip": "boy friend 两词",
+      "text": "指男朋友要分开写。",
+      "wrong": "boyfriend 朋友",
+      "right": "boy friend"
+    },
+    {
+      "tip": "不要用 boy 称成年男",
+      "text": "成年男用 man。",
+      "wrong": "a boy of thirty",
+      "right": "a man of thirty"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "boy",
+        "男孩",
+        "a little boy"
+      ],
+      [
+        "girl",
+        "女孩",
+        "a little girl"
+      ],
+      [
+        "kid",
+        "小孩",
+        "a smart kid"
+      ],
+      [
+        "son",
+        "儿子",
+        "my son"
+      ],
+      [
+        "teenager",
+        "青少年",
+        "a teenager"
+      ]
+    ],
+    "chant": "男孩 boy，女孩 girl，小孩 kid，儿子 son。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is building a sand castle.",
+      "answer": "boy",
+      "hint": "男孩"
+    },
+    {
+      "sentence": "Every ___ in the class joined the game.",
+      "answer": "boy",
+      "hint": "男孩"
+    },
+    {
+      "sentence": "A little ___ lost his toy car.",
+      "answer": "boy",
+      "hint": "男孩"
+    },
+    {
+      "sentence": "The ___s played football after school.",
+      "answer": "boy",
+      "hint": "男孩(复数)"
+    },
+    {
+      "sentence": "She has two ___s and one girl.",
+      "answer": "boy",
+      "hint": "儿子"
+    }
+  ],
+  "review": [
+    "复述沙滩堆沙堡的画面",
+    "记 boi 仆人",
+    "复数是 boys",
+    "成年男用 man"
+  ],
+  "writeSample": "The {{w}} is building a sand castle."
+}

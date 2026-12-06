@@ -1,0 +1,204 @@
+{
+  "word": "family",
+  "ipaUK": "ˈfæməli",
+  "ipaUS": "ˈfæməli",
+  "pos": "n.",
+  "gloss": "家庭 · 家人",
+  "skin": {
+    "name": "家庭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "familia（拉丁\"一家人\"）",
+    "origin": "同一屋檐下的那群人",
+    "sense": "画面里三代人围成一桌"
+  },
+  "scene": {
+    "main": "三代人围坐在客厅桌边，老人、父母和孩子各占一位，桌上有茶点",
+    "sub": "同一屋檐下的一群",
+    "template": "family",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家庭"
+    },
+    {
+      "pos": "n.",
+      "w": "families",
+      "p": "/ˈfæməliz/",
+      "m": "家庭(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "父母"
+    },
+    {
+      "pos": "n.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "亲戚"
+    },
+    {
+      "pos": "adj.",
+      "w": "familiar",
+      "p": "/fəˈmɪliə/",
+      "m": "熟悉的"
+    },
+    {
+      "pos": "n.",
+      "w": "household",
+      "p": "/ˈhaʊshəʊld/",
+      "m": "家庭户"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "family member",
+      "meaning": "家庭成员"
+    },
+    {
+      "pattern": "family life",
+      "meaning": "家庭生活"
+    },
+    {
+      "pattern": "a big family",
+      "meaning": "大家庭"
+    },
+    {
+      "pattern": "family name",
+      "meaning": "姓"
+    },
+    {
+      "pattern": "start a family",
+      "meaning": "成家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} lives in a small town.",
+      "cn": "我家人住在一个小镇上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} member helps with the housework.",
+      "cn": "每个家庭成员都帮忙做家务。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They are like one big {{w}}.",
+      "cn": "他们就像一个大家庭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She comes from a farming {{w}}.",
+      "cn": "她出自一个务农的家庭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 families",
+      "text": "去 y 加 ies。",
+      "wrong": "familys",
+      "right": "families"
+    },
+    {
+      "tip": "family 可指家人",
+      "text": "作\"家人\"时可跟复数动词。",
+      "wrong": "My family is all here.",
+      "right": "My family are all here."
+    },
+    {
+      "tip": "family name 是姓",
+      "text": "不是\"家庭名字\"。",
+      "wrong": "family word",
+      "right": "family name"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "family",
+        "家庭",
+        "a big family"
+      ],
+      [
+        "relative",
+        "亲戚",
+        "a close relative"
+      ],
+      [
+        "household",
+        "家庭户",
+        "a small household"
+      ],
+      [
+        "home",
+        "家",
+        "at home"
+      ],
+      [
+        "couple",
+        "夫妻",
+        "a young couple"
+      ]
+    ],
+    "chant": "家庭 family，亲戚 relative，家户 household，家 home，夫妻 couple。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ lives in a small town.",
+      "answer": "family",
+      "hint": "家人"
+    },
+    {
+      "sentence": "Every ___ member helps with the housework.",
+      "answer": "family",
+      "hint": "家庭"
+    },
+    {
+      "sentence": "They are like one big ___.",
+      "answer": "family",
+      "hint": "家庭"
+    },
+    {
+      "sentence": "She comes from a farming ___.",
+      "answer": "family",
+      "hint": "家庭"
+    },
+    {
+      "sentence": "His ___ name is Wang.",
+      "answer": "family",
+      "hint": "姓"
+    }
+  ],
+  "review": [
+    "复述三代围桌的画面",
+    "记 familia 一家人",
+    "复数是 families",
+    "family name 是姓"
+  ],
+  "writeSample": "My {{w}} lives in a small town."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "hard",
+  "ipaUK": "hɑːd",
+  "ipaUS": "hɑːrd",
+  "pos": "adj.",
+  "gloss": "硬的 · 困难的 · 努力地",
+  "skin": {
+    "name": "硬的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hard（古英语 heard 硬）",
+    "origin": "压下去压不动",
+    "sense": "画面里趴在一块硬岩石上"
+  },
+  "scene": {
+    "main": "男孩趴在岸边的灰色岩石上，手撑着石面，石上一点印子都没有",
+    "sub": "压下去压不动",
+    "template": "hard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "硬的"
+    },
+    {
+      "pos": "adv.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "努力地"
+    },
+    {
+      "pos": "adv.",
+      "w": "hardly",
+      "p": "/ˈhɑːdli/",
+      "m": "几乎不"
+    },
+    {
+      "pos": "n.",
+      "w": "hardness",
+      "p": "/ˈhɑːdnəs/",
+      "m": "硬度"
+    },
+    {
+      "pos": "adj.",
+      "w": "soft",
+      "p": "/sɒft/",
+      "m": "软的"
+    },
+    {
+      "pos": "adj.",
+      "w": "difficult",
+      "p": "/ˈdɪfɪkəlt/",
+      "m": "困难的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "work hard",
+      "meaning": "努力工作"
+    },
+    {
+      "pattern": "hard to do",
+      "meaning": "难以做"
+    },
+    {
+      "pattern": "hard work",
+      "meaning": "辛苦工作"
+    },
+    {
+      "pattern": "a hard time",
+      "meaning": "艰难时刻"
+    },
+    {
+      "pattern": "hardly ever",
+      "meaning": "几乎从不"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This rock is very {{w}}.",
+      "cn": "这块岩石很硬。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She works {{w}} every day.",
+      "cn": "她每天努力工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to say goodbye.",
+      "cn": "说再见很难。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ly spoke during the meeting.",
+      "cn": "他在会上几乎没说话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hardly 是\"几乎不\"",
+      "text": "不是\"努力地\"。",
+      "wrong": "He works hardly.",
+      "right": "He works hard."
+    },
+    {
+      "tip": "hard 表\"努力\"不加 -ly",
+      "text": "副词就是 hard。",
+      "wrong": "work hardly",
+      "right": "work hard"
+    },
+    {
+      "tip": "hard work 不可数",
+      "text": "不说 a hard work。",
+      "wrong": "a hard work",
+      "right": "hard work"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hard",
+        "硬的",
+        "a hard stone"
+      ],
+      [
+        "difficult",
+        "困难的",
+        "a difficult task"
+      ],
+      [
+        "tough",
+        "艰难的",
+        "a tough job"
+      ],
+      [
+        "soft",
+        "软的",
+        "a soft bed"
+      ],
+      [
+        "firm",
+        "坚实的",
+        "firm ground"
+      ]
+    ],
+    "chant": "硬 hard，难 difficult，艰难 tough，软 soft，坚实 firm。"
+  },
+  "fills": [
+    {
+      "sentence": "This rock is very ___.",
+      "answer": "hard",
+      "hint": "硬"
+    },
+    {
+      "sentence": "She works ___ every day.",
+      "answer": "hard",
+      "hint": "努力"
+    },
+    {
+      "sentence": "It is ___ to say goodbye.",
+      "answer": "hard",
+      "hint": "难"
+    },
+    {
+      "sentence": "He ___ly spoke during the meeting.",
+      "answer": "hard",
+      "hint": "几乎不"
+    },
+    {
+      "sentence": "They had a ___ time last year.",
+      "answer": "hard",
+      "hint": "艰难"
+    }
+  ],
+  "review": [
+    "复述趴岩石的画面",
+    "记 heard 硬",
+    "hardly 是几乎不",
+    "副词就是 hard"
+  ],
+  "writeSample": "This rock is very {{w}}."
+}

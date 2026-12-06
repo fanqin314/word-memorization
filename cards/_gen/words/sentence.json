@@ -1,0 +1,204 @@
+{
+  "word": "sentence",
+  "ipaUK": "ˈsentəns",
+  "ipaUS": "ˈsentəns",
+  "pos": "n.",
+  "gloss": "句子 · 判决",
+  "skin": {
+    "name": "句子",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sent（感觉）+ -ence",
+    "origin": "一串词把意思说完整",
+    "sense": "画面里举着写有单词的卡片"
+  },
+  "scene": {
+    "main": "妈妈和孩子在桌边，孩子举着一张写有英文单词的卡片，妈妈在旁边指着读",
+    "sub": "一串词把意思说完整",
+    "template": "sentence",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sentence",
+      "p": "/ˈsentəns/",
+      "m": "句子"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    },
+    {
+      "pos": "n.",
+      "w": "phrase",
+      "p": "/freɪz/",
+      "m": "短语"
+    },
+    {
+      "pos": "n.",
+      "w": "paragraph",
+      "p": "/ˈpærəɡrɑːf/",
+      "m": "段落"
+    },
+    {
+      "pos": "n.",
+      "w": "grammar",
+      "p": "/ˈɡræmə/",
+      "m": "语法"
+    },
+    {
+      "pos": "v.",
+      "w": "judge",
+      "p": "/dʒʌdʒ/",
+      "m": "判决"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a sentence",
+      "meaning": "造句"
+    },
+    {
+      "pattern": "a complete sentence",
+      "meaning": "完整句子"
+    },
+    {
+      "pattern": "a long sentence",
+      "meaning": "长句"
+    },
+    {
+      "pattern": "sentence structure",
+      "meaning": "句子结构"
+    },
+    {
+      "pattern": "life sentence",
+      "meaning": "无期徒刑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please make a {{w}} with this word.",
+      "cn": "请用这个词造个句子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} is too long to read.",
+      "cn": "这个句子太长读不下去。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Write the {{w}} on the blackboard.",
+      "cn": "把这个句子写在黑板上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} needs a verb.",
+      "cn": "每个句子都需要动词。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sentence 也指\"判决\"",
+      "text": "法律语境下是判刑。",
+      "wrong": "a prison word",
+      "right": "a prison sentence"
+    },
+    {
+      "tip": "拼写有 en 不是 on",
+      "text": "sent-ence。",
+      "wrong": "sentance",
+      "right": "sentence"
+    },
+    {
+      "tip": "句子成分要完整",
+      "text": "一个 sentence 得有主语谓语。",
+      "wrong": "a sentence of words",
+      "right": "a complete sentence"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sentence",
+        "句子",
+        "make a sentence"
+      ],
+      [
+        "word",
+        "单词",
+        "a new word"
+      ],
+      [
+        "phrase",
+        "短语",
+        "a short phrase"
+      ],
+      [
+        "paragraph",
+        "段落",
+        "the first paragraph"
+      ],
+      [
+        "clause",
+        "从句",
+        "a main clause"
+      ]
+    ],
+    "chant": "句子 sentence，单词 word，短语 phrase，段落 paragraph。"
+  },
+  "fills": [
+    {
+      "sentence": "Please make a ___ with this word.",
+      "answer": "sentence",
+      "hint": "句子"
+    },
+    {
+      "sentence": "This ___ is too long to read.",
+      "answer": "sentence",
+      "hint": "句子"
+    },
+    {
+      "sentence": "Write the ___ on the blackboard.",
+      "answer": "sentence",
+      "hint": "句子"
+    },
+    {
+      "sentence": "Every ___ needs a verb.",
+      "answer": "sentence",
+      "hint": "句子"
+    },
+    {
+      "sentence": "He got a life ___.",
+      "answer": "sentence",
+      "hint": "判决"
+    }
+  ],
+  "review": [
+    "复述举单词卡片的画面",
+    "记 sent 感觉 + -ence",
+    "也指判决",
+    "拼写 sent-ence"
+  ],
+  "writeSample": "Please make a {{w}} with this word."
+}

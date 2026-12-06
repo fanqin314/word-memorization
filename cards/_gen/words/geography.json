@@ -1,0 +1,204 @@
+{
+  "word": "geography",
+  "ipaUK": "dʒiˈɒɡrəfi",
+  "ipaUS": "dʒiˈɑːɡrəfi",
+  "pos": "n.",
+  "gloss": "地理学 · 地形",
+  "skin": {
+    "name": "地理",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "geo（地）+ graph（写）+ -y",
+    "origin": "把大地画下来讲给人听",
+    "sense": "画面里指着一只地球仪"
+  },
+  "scene": {
+    "main": "教室里老师站在桌旁，手里扶着地球仪，孩子们围着看",
+    "sub": "把大地画下来讲",
+    "template": "geography",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "geography",
+      "p": "/dʒiˈɒɡrəfi/",
+      "m": "地理"
+    },
+    {
+      "pos": "n.",
+      "w": "geographer",
+      "p": "/dʒiˈɒɡrəfə/",
+      "m": "地理学家"
+    },
+    {
+      "pos": "adj.",
+      "w": "geographical",
+      "p": "/ˌdʒiːəˈɡræfɪkl/",
+      "m": "地理的"
+    },
+    {
+      "pos": "n.",
+      "w": "map",
+      "p": "/mæp/",
+      "m": "地图"
+    },
+    {
+      "pos": "n.",
+      "w": "earth",
+      "p": "/ɜːθ/",
+      "m": "地球"
+    },
+    {
+      "pos": "n.",
+      "w": "climate",
+      "p": "/ˈklaɪmət/",
+      "m": "气候"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "study geography",
+      "meaning": "学地理"
+    },
+    {
+      "pattern": "a geography lesson",
+      "meaning": "地理课"
+    },
+    {
+      "pattern": "physical geography",
+      "meaning": "自然地理"
+    },
+    {
+      "pattern": "a geography teacher",
+      "meaning": "地理老师"
+    },
+    {
+      "pattern": "the geography of",
+      "meaning": "…的地形"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} helps us understand the world.",
+      "cn": "地理帮我们理解世界。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We have a {{w}} lesson on Monday.",
+      "cn": "我们周一有地理课。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is good at {{w}}.",
+      "cn": "他地理很好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the area is very complex.",
+      "cn": "这一带的地形很复杂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "geo 是地不是 ge",
+      "text": "geo- 表大地。",
+      "wrong": "geology 地理? ",
+      "right": "geography 地理"
+    },
+    {
+      "tip": "重音在第二音节",
+      "text": "/dʒiˈɒɡrəfi/ 不是第一音节。",
+      "wrong": "/ˈdʒiːɒɡrəfi/",
+      "right": "/dʒiˈɒɡrəfi/"
+    },
+    {
+      "tip": "别和 geology 混",
+      "text": "geology 是地质学。",
+      "wrong": "geology class about maps",
+      "right": "geography class about maps"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "geography",
+        "地理",
+        "study geography"
+      ],
+      [
+        "geology",
+        "地质",
+        "study geology"
+      ],
+      [
+        "map",
+        "地图",
+        "read a map"
+      ],
+      [
+        "climate",
+        "气候",
+        "a warm climate"
+      ],
+      [
+        "landscape",
+        "地貌",
+        "a wild landscape"
+      ]
+    ],
+    "chant": "地理 geography，地质 geology，地图 map，气候 climate。"
+  },
+  "fills": [
+    {
+      "sentence": "___ helps us understand the world.",
+      "answer": "Geography",
+      "hint": "地理"
+    },
+    {
+      "sentence": "We have a ___ lesson on Monday.",
+      "answer": "geography",
+      "hint": "地理"
+    },
+    {
+      "sentence": "He is good at ___.",
+      "answer": "geography",
+      "hint": "地理"
+    },
+    {
+      "sentence": "The ___ of the area is very complex.",
+      "answer": "geography",
+      "hint": "地形"
+    },
+    {
+      "sentence": "She teaches ___ at school.",
+      "answer": "geography",
+      "hint": "地理"
+    }
+  ],
+  "review": [
+    "复述指地球仪的画面",
+    "记 geo 地 + graph 写",
+    "重音在第二音节",
+    "区分 geography / geology"
+  ],
+  "writeSample": "{{w}} helps us understand the world."
+}

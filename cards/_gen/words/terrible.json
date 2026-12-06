@@ -1,0 +1,204 @@
+{
+  "word": "terrible",
+  "ipaUK": "ˈterəbl",
+  "ipaUS": "ˈterəbl",
+  "pos": "adj.",
+  "gloss": "糟糕的 · 可怕的",
+  "skin": {
+    "name": "糟糕的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "terr（恐吓）+ -ible（可…的）",
+    "origin": "一入口就让人发抖",
+    "sense": "画面里对着锅里东西一脸痛苦"
+  },
+  "scene": {
+    "main": "女人面对桌上一锅颜色发暗的东西，皱着眉把头往后仰，筷子停在半空",
+    "sub": "一入口就让人发抖",
+    "template": "terrible",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "terrible",
+      "p": "/ˈterəbl/",
+      "m": "糟糕的"
+    },
+    {
+      "pos": "adv.",
+      "w": "terribly",
+      "p": "/ˈterəbli/",
+      "m": "极其"
+    },
+    {
+      "pos": "adj.",
+      "w": "terrifying",
+      "p": "/ˈterɪfaɪŋ/",
+      "m": "可怕的"
+    },
+    {
+      "pos": "n.",
+      "w": "terror",
+      "p": "/ˈterə/",
+      "m": "恐惧"
+    },
+    {
+      "pos": "adj.",
+      "w": "awful",
+      "p": "/ˈɔːfl/",
+      "m": "糟透的"
+    },
+    {
+      "pos": "adj.",
+      "w": "horrible",
+      "p": "/ˈhɒrəbl/",
+      "m": "可怕的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a terrible mistake",
+      "meaning": "大错"
+    },
+    {
+      "pattern": "terrible weather",
+      "meaning": "糟糕天气"
+    },
+    {
+      "pattern": "feel terrible",
+      "meaning": "难受极了"
+    },
+    {
+      "pattern": "a terrible time",
+      "meaning": "难熬的时光"
+    },
+    {
+      "pattern": "terribly sorry",
+      "meaning": "非常抱歉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The soup tastes {{w}}.",
+      "cn": "这汤尝起来很糟糕。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He made a {{w}} mistake in the exam.",
+      "cn": "他考试犯了个大错。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I feel {{w}} about what happened.",
+      "cn": "我对发生的事感到难受。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had {{w}} weather all week.",
+      "cn": "我们整周天气都很糟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "terrible 修饰物",
+      "text": "人难受用 feel terrible。",
+      "wrong": "a terrible man 也通",
+      "right": "feel terrible"
+    },
+    {
+      "tip": "terribly 是副词",
+      "text": "表\"极其\"。",
+      "wrong": "I am terrible sorry.",
+      "right": "I am terribly sorry."
+    },
+    {
+      "tip": "terrible 与 terrific 相反",
+      "text": "terrific 是\"极好的\"。",
+      "wrong": "a terrific mistake",
+      "right": "a terrible mistake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "terrible",
+        "糟糕的",
+        "terrible weather"
+      ],
+      [
+        "awful",
+        "糟透的",
+        "an awful smell"
+      ],
+      [
+        "horrible",
+        "可怕的",
+        "a horrible dream"
+      ],
+      [
+        "terrific",
+        "极好的",
+        "a terrific idea"
+      ],
+      [
+        "wonderful",
+        "美妙的",
+        "a wonderful day"
+      ]
+    ],
+    "chant": "糟糕 terrible，糟透 awful，可怕 horrible，极好 terrific。"
+  },
+  "fills": [
+    {
+      "sentence": "The soup tastes ___.",
+      "answer": "terrible",
+      "hint": "糟糕"
+    },
+    {
+      "sentence": "He made a ___ mistake in the exam.",
+      "answer": "terrible",
+      "hint": "大"
+    },
+    {
+      "sentence": "I feel ___ about what happened.",
+      "answer": "terrible",
+      "hint": "难受"
+    },
+    {
+      "sentence": "We had ___ weather all week.",
+      "answer": "terrible",
+      "hint": "糟"
+    },
+    {
+      "sentence": "That was a ___ experience.",
+      "answer": "terrible",
+      "hint": "可怕的"
+    }
+  ],
+  "review": [
+    "复述对着糊锅皱眉的画面",
+    "记 terr 恐吓 + -ible",
+    "terribly 表极其",
+    "terrific 意思相反"
+  ],
+  "writeSample": "The soup tastes {{w}}."
+}

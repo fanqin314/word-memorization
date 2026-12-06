@@ -1,0 +1,204 @@
+{
+  "word": "better",
+  "ipaUK": "ˈbetə",
+  "ipaUS": "ˈbetər",
+  "pos": "adj.",
+  "gloss": "更好的 · 更合适的",
+  "skin": {
+    "name": "更好的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bet（好）+ -er（比较级）",
+    "origin": "两样摆一起，好过另一件",
+    "sense": "画面里两个背包摆在桌上比"
+  },
+  "scene": {
+    "main": "女人肩上背着一个新背包，桌上还放着另一个旧背包，正在比较",
+    "sub": "两样摆一起更好",
+    "template": "better",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "better",
+      "p": "/ˈbetə/",
+      "m": "更好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "best",
+      "p": "/best/",
+      "m": "最好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "better",
+      "p": "/ˈbetə/",
+      "m": "更好地"
+    },
+    {
+      "pos": "v.",
+      "w": "improve",
+      "p": "/ɪmˈpruːv/",
+      "m": "改善"
+    },
+    {
+      "pos": "adj.",
+      "w": "worse",
+      "p": "/wɜːs/",
+      "m": "更坏的"
+    },
+    {
+      "pos": "n.",
+      "w": "improvement",
+      "p": "/ɪmˈpruːvmənt/",
+      "m": "改善"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "better than",
+      "meaning": "比…更好"
+    },
+    {
+      "pattern": "get better",
+      "meaning": "好转"
+    },
+    {
+      "pattern": "had better",
+      "meaning": "最好"
+    },
+    {
+      "pattern": "for the better",
+      "meaning": "向好的方向"
+    },
+    {
+      "pattern": "a better way",
+      "meaning": "更好的办法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This bag is {{w}} than that one.",
+      "cn": "这个包比那个好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need a {{w}} plan.",
+      "cn": "我们需要一个更好的计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You had {{w}} see a doctor.",
+      "cn": "你最好去看医生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His health is getting {{w}}.",
+      "cn": "他的身体在好转。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "better 后接 than",
+      "text": "比较要用 than。",
+      "wrong": "better that one",
+      "right": "better than that one"
+    },
+    {
+      "tip": "had better 后接原形",
+      "text": "不加 to。",
+      "wrong": "had better to go",
+      "right": "had better go"
+    },
+    {
+      "tip": "good 的比较级是 better",
+      "text": "不是 gooder。",
+      "wrong": "gooder",
+      "right": "better"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "better",
+        "更好的",
+        "better than"
+      ],
+      [
+        "best",
+        "最好的",
+        "the best"
+      ],
+      [
+        "improved",
+        "改善的",
+        "improved quality"
+      ],
+      [
+        "superior",
+        "更优的",
+        "superior to"
+      ],
+      [
+        "worse",
+        "更坏的",
+        "worse than"
+      ]
+    ],
+    "chant": "更好 better，最好 best，更坏 worse，最坏 worst。"
+  },
+  "fills": [
+    {
+      "sentence": "This bag is ___ than that one.",
+      "answer": "better",
+      "hint": "更好"
+    },
+    {
+      "sentence": "We need a ___ plan.",
+      "answer": "better",
+      "hint": "更好的"
+    },
+    {
+      "sentence": "You had ___ see a doctor.",
+      "answer": "better",
+      "hint": "最好"
+    },
+    {
+      "sentence": "His health is getting ___.",
+      "answer": "better",
+      "hint": "好转"
+    },
+    {
+      "sentence": "A ___ way is to ask first.",
+      "answer": "better",
+      "hint": "更好的"
+    }
+  ],
+  "review": [
+    "复述比较两个背包的画面",
+    "记 bet 好 + -er 比较",
+    "比较要接 than",
+    "had better 接原形"
+  ],
+  "writeSample": "This bag is {{w}} than that one."
+}

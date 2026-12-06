@@ -1,0 +1,204 @@
+{
+  "word": "sure",
+  "ipaUK": "ʃʊə",
+  "ipaUS": "ʃʊr",
+  "pos": "adj.",
+  "gloss": "确信的 · 一定的",
+  "skin": {
+    "name": "确信的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sure（拉丁 securus 安心）",
+    "origin": "心里没有一丝摇摆",
+    "sense": "画面里山路上有人笃定地指向前方"
+  },
+  "scene": {
+    "main": "山路上几名登山者停在一处，一人抬手稳稳指向远方的山口",
+    "sub": "心里没有摇摆",
+    "template": "sure",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sure",
+      "p": "/ʃʊə/",
+      "m": "确信的"
+    },
+    {
+      "pos": "adv.",
+      "w": "surely",
+      "p": "/ˈʃʊəli/",
+      "m": "确实"
+    },
+    {
+      "pos": "n.",
+      "w": "certainty",
+      "p": "/ˈsɜːtnti/",
+      "m": "确定性"
+    },
+    {
+      "pos": "adj.",
+      "w": "certain",
+      "p": "/ˈsɜːtn/",
+      "m": "确定的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unsure",
+      "p": "/ˌʌnˈʃʊə/",
+      "m": "没把握的"
+    },
+    {
+      "pos": "v.",
+      "w": "ensure",
+      "p": "/ɪnˈʃʊə/",
+      "m": "确保"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be sure of",
+      "meaning": "确信"
+    },
+    {
+      "pattern": "make sure",
+      "meaning": "确保"
+    },
+    {
+      "pattern": "for sure",
+      "meaning": "确实"
+    },
+    {
+      "pattern": "sure enough",
+      "meaning": "果然"
+    },
+    {
+      "pattern": "sure to do",
+      "meaning": "一定会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} he will come.",
+      "cn": "我确信他会来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Make {{w}} the door is locked.",
+      "cn": "确保门锁好了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}} about the way?",
+      "cn": "你确定这条路吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}} to win the match.",
+      "cn": "他一定会赢下这场比赛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be sure of 接名词",
+      "text": "sure to 接动词。",
+      "wrong": "sure of come",
+      "right": "sure to come"
+    },
+    {
+      "tip": "make sure 不加 to",
+      "text": "后面接从句。",
+      "wrong": "make sure to lock 也对",
+      "right": "make sure you lock"
+    },
+    {
+      "tip": "sure 与 certain 近义",
+      "text": "certain 更正式。",
+      "wrong": "I am sure that 可",
+      "right": "I am certain that"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sure",
+        "确信的",
+        "be sure of"
+      ],
+      [
+        "certain",
+        "确定的",
+        "be certain that"
+      ],
+      [
+        "confident",
+        "有信心的",
+        "confident of success"
+      ],
+      [
+        "unsure",
+        "没把握的",
+        "unsure about it"
+      ],
+      [
+        "doubtful",
+        "可疑的",
+        "doubtful news"
+      ]
+    ],
+    "chant": "确信 sure，确定 certain，有信心 confident，没把握 unsure。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ he will come.",
+      "answer": "sure",
+      "hint": "确信"
+    },
+    {
+      "sentence": "Make ___ the door is locked.",
+      "answer": "sure",
+      "hint": "确保"
+    },
+    {
+      "sentence": "Are you ___ about the way?",
+      "answer": "sure",
+      "hint": "确定"
+    },
+    {
+      "sentence": "He is ___ to win the match.",
+      "answer": "sure",
+      "hint": "一定"
+    },
+    {
+      "sentence": "I am not ___ what to do.",
+      "answer": "sure",
+      "hint": "确定"
+    }
+  ],
+  "review": [
+    "复述山路上指前方的画面",
+    "记 securus 安心",
+    "be sure of 接名词",
+    "make sure 确保"
+  ],
+  "writeSample": "I am {{w}} he will come."
+}

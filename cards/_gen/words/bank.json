@@ -1,0 +1,204 @@
+{
+  "word": "bank",
+  "ipaUK": "bæŋk",
+  "ipaUS": "bæŋk",
+  "pos": "n.",
+  "gloss": "银行 · 河岸",
+  "skin": {
+    "name": "银行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "banc（意大利\"长凳\"）",
+    "origin": "钱商在长凳上摆钱做生意",
+    "sense": "画面里柜台两边隔着一张桌"
+  },
+  "scene": {
+    "main": "银行里隔着柜台，男职员把单据递给面前的女客户，两人坐着办业务",
+    "sub": "钱商摆开的长凳",
+    "template": "bank",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bank",
+      "p": "/bæŋk/",
+      "m": "银行"
+    },
+    {
+      "pos": "n.",
+      "w": "banker",
+      "p": "/ˈbæŋkə/",
+      "m": "银行家"
+    },
+    {
+      "pos": "n.",
+      "w": "banking",
+      "p": "/ˈbæŋkɪŋ/",
+      "m": "银行业"
+    },
+    {
+      "pos": "n.",
+      "w": "account",
+      "p": "/əˈkaʊnt/",
+      "m": "账户"
+    },
+    {
+      "pos": "v.",
+      "w": "deposit",
+      "p": "/dɪˈpɒzɪt/",
+      "m": "存款"
+    },
+    {
+      "pos": "v.",
+      "w": "withdraw",
+      "p": "/wɪðˈdrɔː/",
+      "m": "取款"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bank account",
+      "meaning": "银行账户"
+    },
+    {
+      "pattern": "bank card",
+      "meaning": "银行卡"
+    },
+    {
+      "pattern": "go to the bank",
+      "meaning": "去银行"
+    },
+    {
+      "pattern": "bank on",
+      "meaning": "指望"
+    },
+    {
+      "pattern": "the bank of a river",
+      "meaning": "河岸"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I opened a {{w}} account yesterday.",
+      "cn": "我昨天开了个银行账户。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She works in a {{w}} near the square.",
+      "cn": "她在广场附近的一家银行工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You can {{w}} on him to help.",
+      "cn": "你可以指望他帮忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We sat on the {{w}} of the river.",
+      "cn": "我们坐在河岸上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "银行河岸同形",
+      "text": "要靠上下文区分。",
+      "wrong": "the river bank account",
+      "right": "the river bank"
+    },
+    {
+      "tip": "bank on 是\"指望\"",
+      "text": "不是\"在银行上\"。",
+      "wrong": "I bank on the desk",
+      "right": "I bank on his help"
+    },
+    {
+      "tip": "account 别漏",
+      "text": "账户是 bank account。",
+      "wrong": "bank count",
+      "right": "bank account"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bank",
+        "银行",
+        "bank account"
+      ],
+      [
+        "account",
+        "账户",
+        "a savings account"
+      ],
+      [
+        "deposit",
+        "存款",
+        "make a deposit"
+      ],
+      [
+        "withdraw",
+        "取款",
+        "withdraw cash"
+      ],
+      [
+        "cash",
+        "现金",
+        "pay in cash"
+      ]
+    ],
+    "chant": "银行 bank，账户 account，存款 deposit，取款 withdraw，现金 cash。"
+  },
+  "fills": [
+    {
+      "sentence": "I opened a ___ account yesterday.",
+      "answer": "bank",
+      "hint": "银行"
+    },
+    {
+      "sentence": "She works in a ___ near the square.",
+      "answer": "bank",
+      "hint": "银行"
+    },
+    {
+      "sentence": "You can ___ on him to help.",
+      "answer": "bank",
+      "hint": "指望"
+    },
+    {
+      "sentence": "We sat on the ___ of the river.",
+      "answer": "bank",
+      "hint": "河岸"
+    },
+    {
+      "sentence": "He put all his money in the ___.",
+      "answer": "bank",
+      "hint": "银行"
+    }
+  ],
+  "review": [
+    "复述柜台办业务的画面",
+    "记 banca 长凳",
+    "bank on 是指望",
+    "银行/河岸同形"
+  ],
+  "writeSample": "I opened a {{w}} account yesterday."
+}

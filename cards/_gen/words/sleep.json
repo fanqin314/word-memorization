@@ -1,0 +1,204 @@
+{
+  "word": "sleep",
+  "ipaUK": "sliːp",
+  "ipaUS": "sliːp",
+  "pos": "v.",
+  "gloss": "睡觉 · 睡眠",
+  "skin": {
+    "name": "睡觉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sleep（古英语 slæpan 睡）",
+    "origin": "眼睛合上，人先下线",
+    "sense": "画面里猫蜷在暖气边打盹"
+  },
+  "scene": {
+    "main": "一只白橘相间的猫蜷在暖气片旁边的地板上，睡得整个缩成一团",
+    "sub": "眼睛合上先下线",
+    "template": "sleep",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡觉"
+    },
+    {
+      "pos": "n.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡眠"
+    },
+    {
+      "pos": "v.",
+      "w": "slept",
+      "p": "/slept/",
+      "m": "睡觉(过去式)"
+    },
+    {
+      "pos": "adj.",
+      "w": "sleepy",
+      "p": "/ˈsliːpi/",
+      "m": "困的"
+    },
+    {
+      "pos": "adj.",
+      "w": "asleep",
+      "p": "/əˈsliːp/",
+      "m": "睡着的"
+    },
+    {
+      "pos": "n.",
+      "w": "dream",
+      "p": "/driːm/",
+      "m": "梦"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to sleep",
+      "meaning": "去睡"
+    },
+    {
+      "pattern": "sleep well",
+      "meaning": "睡得好"
+    },
+    {
+      "pattern": "sleep in",
+      "meaning": "睡懒觉"
+    },
+    {
+      "pattern": "lack of sleep",
+      "meaning": "睡眠不足"
+    },
+    {
+      "pattern": "a good sleep",
+      "meaning": "好好睡一觉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cat {{w}}s by the heater.",
+      "cn": "猫在暖气旁睡觉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}}t badly last night.",
+      "cn": "我昨晚睡得很差。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You need more {{w}}.",
+      "cn": "你需要多睡一点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She fell asleep in front of the TV.",
+      "cn": "她在电视机前睡着了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 slept",
+      "text": "不是 sleeped。",
+      "wrong": "sleeped",
+      "right": "slept"
+    },
+    {
+      "tip": "asleep 是表语",
+      "text": "睡着的状态用 asleep。",
+      "wrong": "He is sleep.",
+      "right": "He is asleep."
+    },
+    {
+      "tip": "go to sleep 是\"入睡\"",
+      "text": "不是\"去床上\"。",
+      "wrong": "go to sleep the bed",
+      "right": "go to bed"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sleep",
+        "睡觉",
+        "sleep well"
+      ],
+      [
+        "sleepy",
+        "困的",
+        "feel sleepy"
+      ],
+      [
+        "asleep",
+        "睡着的",
+        "fall asleep"
+      ],
+      [
+        "nap",
+        "小睡",
+        "take a nap"
+      ],
+      [
+        "rest",
+        "休息",
+        "have a rest"
+      ]
+    ],
+    "chant": "睡觉 sleep，困的 sleepy，睡着 asleep，小睡 nap。"
+  },
+  "fills": [
+    {
+      "sentence": "The cat ___s by the heater.",
+      "answer": "sleep",
+      "hint": "睡觉(三单)"
+    },
+    {
+      "sentence": "I ___t badly last night.",
+      "answer": "sleep",
+      "hint": "睡觉(过去式)"
+    },
+    {
+      "sentence": "You need more ___.",
+      "answer": "sleep",
+      "hint": "睡眠"
+    },
+    {
+      "sentence": "She fell ___ in front of the TV.",
+      "answer": "asleep",
+      "hint": "睡着"
+    },
+    {
+      "sentence": "He ___s eight hours a night.",
+      "answer": "sleep",
+      "hint": "睡(三单)"
+    }
+  ],
+  "review": [
+    "复述猫蜷暖气边的画面",
+    "记 slæpan 睡",
+    "过去式 slept",
+    "asleep 作表语"
+  ],
+  "writeSample": "The cat {{w}}s by the heater."
+}

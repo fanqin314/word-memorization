@@ -1,0 +1,204 @@
+{
+  "word": "spell",
+  "ipaUK": "spel",
+  "ipaUS": "spel",
+  "pos": "v.",
+  "gloss": "拼写 · 拼出",
+  "skin": {
+    "name": "拼写",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "spell（古英语 spellian 讲述）",
+    "origin": "把字母一个个说给人",
+    "sense": "画面里孩子跟着妈妈一个字一个字写"
+  },
+  "scene": {
+    "main": "妈妈坐在孩子身后，看着他一格一格把单词的字母写进本子",
+    "sub": "把字母一个个说出来",
+    "template": "spell",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "spell",
+      "p": "/spel/",
+      "m": "拼写"
+    },
+    {
+      "pos": "n.",
+      "w": "spelling",
+      "p": "/ˈspelɪŋ/",
+      "m": "拼法"
+    },
+    {
+      "pos": "v.",
+      "w": "spelt",
+      "p": "/spelt/",
+      "m": "拼写(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "spelled",
+      "p": "/speld/",
+      "m": "拼写(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "字母"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "spell a word",
+      "meaning": "拼一个词"
+    },
+    {
+      "pattern": "spell out",
+      "meaning": "拼出来"
+    },
+    {
+      "pattern": "correct spelling",
+      "meaning": "正确拼法"
+    },
+    {
+      "pattern": "a spelling mistake",
+      "meaning": "拼写错误"
+    },
+    {
+      "pattern": "how do you spell",
+      "meaning": "怎么拼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} your name for me?",
+      "cn": "你能为我拼一下你的名字吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}}ing mistake here.",
+      "cn": "这里有个拼写错误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the word letter by letter.",
+      "cn": "一个字母一个字母拼出这个词。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the word wrong.",
+      "cn": "他把这个词拼错了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 spelt/spelled 都可",
+      "text": "英式多用 spelt。",
+      "wrong": "spell-ed 也对",
+      "right": "spelt"
+    },
+    {
+      "tip": "spelling 双 l",
+      "text": "拼法名词是 spelling。",
+      "wrong": "speling",
+      "right": "spelling"
+    },
+    {
+      "tip": "spell out 是\"拼出来\"",
+      "text": "也有\"讲清楚\"义。",
+      "wrong": "spell out it",
+      "right": "spell it out"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "spell",
+        "拼写",
+        "spell a word"
+      ],
+      [
+        "write",
+        "写",
+        "write a letter"
+      ],
+      [
+        "read",
+        "读",
+        "read aloud"
+      ],
+      [
+        "pronounce",
+        "发音",
+        "pronounce clearly"
+      ],
+      [
+        "pronunciation",
+        "发音",
+        "good pronunciation"
+      ]
+    ],
+    "chant": "拼写 spell，写 write，读 read，发音 pronounce。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ your name for me?",
+      "answer": "spell",
+      "hint": "拼"
+    },
+    {
+      "sentence": "There is a ___ing mistake here.",
+      "answer": "spell",
+      "hint": "拼写"
+    },
+    {
+      "sentence": "___ the word letter by letter.",
+      "answer": "Spell",
+      "hint": "拼出"
+    },
+    {
+      "sentence": "He ___ed the word wrong.",
+      "answer": "spell",
+      "hint": "拼(过去式)"
+    },
+    {
+      "sentence": "How do you ___ this word?",
+      "answer": "spell",
+      "hint": "拼"
+    }
+  ],
+  "review": [
+    "复述一格一格写字母的画面",
+    "记 spellian 讲述",
+    "spelling 双 l",
+    "过去式 spelt 或 spelled"
+  ],
+  "writeSample": "Can you {{w}} your name for me?"
+}

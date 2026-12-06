@@ -1,0 +1,204 @@
+{
+  "word": "wet",
+  "ipaUK": "wet",
+  "ipaUS": "wet",
+  "pos": "adj.",
+  "gloss": "湿的 · 潮湿的",
+  "skin": {
+    "name": "湿的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wet（古英语 wæt 湿）",
+    "origin": "水浸进去还没干",
+    "sense": "画面里踩进水坑溅了一腿"
+  },
+  "scene": {
+    "main": "男孩一脚踩进路边的水坑，水花溅起来，裤脚和鞋全湿了",
+    "sub": "水浸进去还没干",
+    "template": "wet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "wet",
+      "p": "/wet/",
+      "m": "湿的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wetter",
+      "p": "/ˈwetə/",
+      "m": "更湿的"
+    },
+    {
+      "pos": "adj.",
+      "w": "dry",
+      "p": "/draɪ/",
+      "m": "干的"
+    },
+    {
+      "pos": "n.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "水"
+    },
+    {
+      "pos": "adj.",
+      "w": "damp",
+      "p": "/dæmp/",
+      "m": "微湿的"
+    },
+    {
+      "pos": "v.",
+      "w": "dry",
+      "p": "/draɪ/",
+      "m": "弄干"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wet weather",
+      "meaning": "雨天"
+    },
+    {
+      "pattern": "wet paint",
+      "meaning": "未干的漆"
+    },
+    {
+      "pattern": "get wet",
+      "meaning": "淋湿"
+    },
+    {
+      "pattern": "wet through",
+      "meaning": "湿透"
+    },
+    {
+      "pattern": "wet clothes",
+      "meaning": "湿衣服"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His shoes are {{w}} from the rain.",
+      "cn": "他的鞋被雨淋湿了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Be careful, the floor is {{w}}.",
+      "cn": "小心，地板是湿的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We had a very {{w}} summer.",
+      "cn": "我们过了个很潮湿的夏天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} her hair before cutting.",
+      "cn": "她剪发前把头发弄湿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级双 t",
+      "text": "wetter 有两个 t。",
+      "wrong": "weter",
+      "right": "wetter"
+    },
+    {
+      "tip": "wet 可作动词",
+      "text": "弄湿用 wet。",
+      "wrong": "wet down 也可",
+      "right": "wet the cloth"
+    },
+    {
+      "tip": "damp 是微湿",
+      "text": "湿透用 wet through。",
+      "wrong": "a little wet 也通",
+      "right": "damp"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wet",
+        "湿的",
+        "wet clothes"
+      ],
+      [
+        "damp",
+        "微湿的",
+        "a damp room"
+      ],
+      [
+        "dry",
+        "干的",
+        "dry clothes"
+      ],
+      [
+        "soaked",
+        "湿透的",
+        "soaked shoes"
+      ],
+      [
+        "humid",
+        "潮湿的",
+        "humid air"
+      ]
+    ],
+    "chant": "湿 wet，微湿 damp，湿透 soaked，干 dry。"
+  },
+  "fills": [
+    {
+      "sentence": "His shoes are ___ from the rain.",
+      "answer": "wet",
+      "hint": "湿"
+    },
+    {
+      "sentence": "Be careful, the floor is ___.",
+      "answer": "wet",
+      "hint": "湿"
+    },
+    {
+      "sentence": "We had a very ___ summer.",
+      "answer": "wet",
+      "hint": "潮湿"
+    },
+    {
+      "sentence": "She ___ her hair before cutting.",
+      "answer": "wet",
+      "hint": "弄湿(过去式)"
+    },
+    {
+      "sentence": "His clothes got ___ in the storm.",
+      "answer": "wet",
+      "hint": "湿"
+    }
+  ],
+  "review": [
+    "复述踩水坑溅湿的画面",
+    "记 wæt 湿",
+    "比较级 wetter 双 t",
+    "wet 也作动词"
+  ],
+  "writeSample": "His shoes are {{w}} from the rain."
+}

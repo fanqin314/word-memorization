@@ -1,0 +1,204 @@
+{
+  "word": "beginner",
+  "ipaUK": "bɪˈɡɪnə",
+  "ipaUS": "bɪˈɡɪnər",
+  "pos": "n.",
+  "gloss": "初学者 · 新手",
+  "skin": {
+    "name": "初学者",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "begin（开始）+ -er（人）",
+    "origin": "刚站到起点上的人",
+    "sense": "画面里孩子戴着浮圈刚下水"
+  },
+  "scene": {
+    "main": "泳池边妈妈扶着戴橙色浮圈的孩子，孩子脚刚碰到水面",
+    "sub": "刚站到起点上的人",
+    "template": "beginner",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beginner",
+      "p": "/bɪˈɡɪnə/",
+      "m": "初学者"
+    },
+    {
+      "pos": "n.",
+      "w": "beginning",
+      "p": "/bɪˈɡɪnɪŋ/",
+      "m": "开端"
+    },
+    {
+      "pos": "n.",
+      "w": "novice",
+      "p": "/ˈnɒvɪs/",
+      "m": "新手"
+    },
+    {
+      "pos": "n.",
+      "w": "learner",
+      "p": "/ˈlɜːnə/",
+      "m": "学习者"
+    },
+    {
+      "pos": "adj.",
+      "w": "beginner level",
+      "p": "/bɪˈɡɪnə ˈlevl/",
+      "m": "初级"
+    },
+    {
+      "pos": "n.",
+      "w": "expert",
+      "p": "/ˈekspɜːt/",
+      "m": "老手"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a beginner course",
+      "meaning": "初级课程"
+    },
+    {
+      "pattern": "for beginners",
+      "meaning": "适合初学者"
+    },
+    {
+      "pattern": "complete beginner",
+      "meaning": "完全新手"
+    },
+    {
+      "pattern": "beginner level",
+      "meaning": "初级水平"
+    },
+    {
+      "pattern": "beginner mistakes",
+      "meaning": "新手常犯的错"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This book is written for {{w}}s.",
+      "cn": "这本书是写给初学者的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "As a {{w}}, he practises every day.",
+      "cn": "作为初学者，他每天练习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The class is open to {{w}}s.",
+      "cn": "这个班对初学者开放。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Even a {{w}} can follow these steps.",
+      "cn": "连初学者都能跟上这些步骤。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "双 n 别漏",
+      "text": "beginner 里有两个 n。",
+      "wrong": "beginer",
+      "right": "beginner"
+    },
+    {
+      "tip": "-er 也表工具",
+      "text": "这里 -er 指人。",
+      "wrong": "a beginner tool",
+      "right": "a beginner course"
+    },
+    {
+      "tip": "不要用 beginner 修饰人",
+      "text": "说 a beginner，不说 beginner person。",
+      "wrong": "a beginner person",
+      "right": "a beginner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beginner",
+        "初学者",
+        "a beginner course"
+      ],
+      [
+        "novice",
+        "新手",
+        "a complete novice"
+      ],
+      [
+        "learner",
+        "学习者",
+        "a fast learner"
+      ],
+      [
+        "expert",
+        "老手",
+        "a computer expert"
+      ],
+      [
+        "amateur",
+        "业余者",
+        "an amateur player"
+      ]
+    ],
+    "chant": "初学者 beginner，新手 novice，学习者 learner，老手 expert。"
+  },
+  "fills": [
+    {
+      "sentence": "This book is written for ___s.",
+      "answer": "beginner",
+      "hint": "初学者"
+    },
+    {
+      "sentence": "As a ___, he practises every day.",
+      "answer": "beginner",
+      "hint": "初学者"
+    },
+    {
+      "sentence": "The class is open to ___s.",
+      "answer": "beginner",
+      "hint": "初学者"
+    },
+    {
+      "sentence": "Even a ___ can follow these steps.",
+      "answer": "beginner",
+      "hint": "初学者"
+    },
+    {
+      "sentence": "She is still a ___ in French.",
+      "answer": "beginner",
+      "hint": "初学者"
+    }
+  ],
+  "review": [
+    "复述孩子刚下水的画面",
+    "记 begin 开始 + -er 人",
+    "双 n 别漏",
+    "区分 beginner / novice"
+  ],
+  "writeSample": "This book is written for {{w}}s."
+}

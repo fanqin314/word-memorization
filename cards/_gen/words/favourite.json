@@ -1,0 +1,204 @@
+{
+  "word": "favourite",
+  "ipaUK": "ˈfeɪvərɪt",
+  "ipaUS": "ˈfeɪvərɪt",
+  "pos": "adj.",
+  "gloss": "最喜欢的 · 偏爱",
+  "skin": {
+    "name": "最喜欢的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "favor（偏爱）+ -ite（…的）",
+    "origin": "被偏到最前面那个",
+    "sense": "画面里孩子把熊抱得最紧"
+  },
+  "scene": {
+    "main": "小女孩盘腿坐在房间地上，怀里抱着那只泰迪熊，架子上还摆着别的玩具",
+    "sub": "被偏到最前面那个",
+    "template": "favourite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "favourite",
+      "p": "/ˈfeɪvərɪt/",
+      "m": "最喜欢的"
+    },
+    {
+      "pos": "n.",
+      "w": "favourite",
+      "p": "/ˈfeɪvərɪt/",
+      "m": "最爱"
+    },
+    {
+      "pos": "n.",
+      "w": "favor",
+      "p": "/ˈfeɪvə/",
+      "m": "偏爱"
+    },
+    {
+      "pos": "v.",
+      "w": "prefer",
+      "p": "/prɪˈfɜː/",
+      "m": "更喜欢"
+    },
+    {
+      "pos": "adj.",
+      "w": "preferred",
+      "p": "/prɪˈfɜːd/",
+      "m": "首选的"
+    },
+    {
+      "pos": "adj.",
+      "w": "beloved",
+      "p": "/bɪˈlʌvɪd/",
+      "m": "心爱的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "favourite food",
+      "meaning": "最喜欢的食物"
+    },
+    {
+      "pattern": "favourite subject",
+      "meaning": "最喜欢的科目"
+    },
+    {
+      "pattern": "my favourite",
+      "meaning": "我最喜欢的"
+    },
+    {
+      "pattern": "a favourite with",
+      "meaning": "受…喜爱"
+    },
+    {
+      "pattern": "old favourite",
+      "meaning": "旧日最爱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Blue is my {{w}} colour.",
+      "cn": "蓝色是我最喜欢的颜色。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What is your {{w}} season?",
+      "cn": "你最喜欢哪个季节？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This song is a {{w}} with students.",
+      "cn": "这首歌很受学生喜爱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She read her {{w}} book again.",
+      "cn": "她又读了一遍她最爱的那本书。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 favourite 美式 favorite",
+      "text": "少一个 u 也对。",
+      "wrong": "favourit",
+      "right": "favourite"
+    },
+    {
+      "tip": "favourite 本身已含最",
+      "text": "不必再加 most。",
+      "wrong": "the most favourite",
+      "right": "my favourite"
+    },
+    {
+      "tip": "是形容词也可是名词",
+      "text": "名词指\"最爱的东西\"。",
+      "wrong": "my favouritest",
+      "right": "my favourite"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "favourite",
+        "最喜欢的",
+        "my favourite book"
+      ],
+      [
+        "prefer",
+        "更喜欢",
+        "prefer tea"
+      ],
+      [
+        "beloved",
+        "心爱的",
+        "a beloved teacher"
+      ],
+      [
+        "popular",
+        "受欢迎的",
+        "a popular song"
+      ],
+      [
+        "ideal",
+        "理想的",
+        "the ideal place"
+      ]
+    ],
+    "chant": "最爱 favourite，更爱 prefer，心爱 beloved，受欢迎 popular。"
+  },
+  "fills": [
+    {
+      "sentence": "Blue is my ___ colour.",
+      "answer": "favourite",
+      "hint": "最喜欢的"
+    },
+    {
+      "sentence": "What is your ___ season?",
+      "answer": "favourite",
+      "hint": "最喜欢的"
+    },
+    {
+      "sentence": "This song is a ___ with students.",
+      "answer": "favourite",
+      "hint": "受欢迎"
+    },
+    {
+      "sentence": "She read her ___ book again.",
+      "answer": "favourite",
+      "hint": "最爱的"
+    },
+    {
+      "sentence": "Pizza is his ___ food.",
+      "answer": "favourite",
+      "hint": "最喜欢的"
+    }
+  ],
+  "review": [
+    "复述孩子抱熊的画面",
+    "记 favor 偏爱 + -ite",
+    "英式多一个 u",
+    "本身含最不加 most"
+  ],
+  "writeSample": "Blue is my {{w}} colour."
+}
