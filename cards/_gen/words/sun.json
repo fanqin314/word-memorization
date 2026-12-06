@@ -1,0 +1,204 @@
+{
+  "word": "sun",
+  "ipaUK": "sʌn",
+  "ipaUS": "sʌn",
+  "pos": "n.",
+  "gloss": "太阳 · 阳光",
+  "skin": {
+    "name": "沙滩上的沙堡和太阳",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古英语 sunne（太阳）",
+    "origin": "sunne 太阳：天上发光发热的那个",
+    "sense": "天上的那颗恒星"
+  },
+  "scene": {
+    "main": "海边沙滩，一座沙堡立在浅水边，周围有贝壳和小旗，天空一轮大太阳，沙被晒得发亮",
+    "sub": "天上那个发光的",
+    "template": "sun",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    },
+    {
+      "pos": "adj.",
+      "w": "sunny",
+      "p": "/ˈsʌni/",
+      "m": "晴朗的"
+    },
+    {
+      "pos": "n.",
+      "w": "sunlight",
+      "p": "/ˈsʌnlaɪt/",
+      "m": "阳光"
+    },
+    {
+      "pos": "n.",
+      "w": "sunshine",
+      "p": "/ˈsʌnʃaɪn/",
+      "m": " sunshine"
+    },
+    {
+      "pos": "n.",
+      "w": "sunset",
+      "p": "/ˈsʌnset/",
+      "m": "日落"
+    },
+    {
+      "pos": "n.",
+      "w": "sunglasses",
+      "p": "/ˈsʌnɡlɑːsɪz/",
+      "m": "墨镜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the sun",
+      "meaning": "在阳光下"
+    },
+    {
+      "pattern": "sun rise",
+      "meaning": "日出"
+    },
+    {
+      "pattern": "sunny day",
+      "meaning": "晴天"
+    },
+    {
+      "pattern": "sun bath",
+      "meaning": "日光浴"
+    },
+    {
+      "pattern": "under the sun",
+      "meaning": "太阳底下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is shining brightly.",
+      "cn": "阳光灿烂。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is a {{w}}ny day.",
+      "cn": "这是个晴天。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Don’t sit in the {{w}} too long.",
+      "cn": "别在太阳下坐太久。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We watched the sunset.",
+      "cn": "我们看了日落。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "太阳前加 the",
+      "text": "the sun，世界上独一无二的东西加定冠词。",
+      "wrong": "a sun",
+      "right": "the sun"
+    },
+    {
+      "tip": "sunny 是形容词",
+      "text": "晴朗的用 sunny，不用 sun。",
+      "wrong": "a sun day",
+      "right": "a sunny day"
+    },
+    {
+      "tip": "sun 与 son",
+      "text": "sun 太阳，son 儿子，同音别混。",
+      "wrong": "my sun",
+      "right": "my son"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sun",
+        "太阳",
+        "in the sun"
+      ],
+      [
+        "sunny",
+        "晴朗的",
+        "a sunny day"
+      ],
+      [
+        "sunlight",
+        "阳光（光）",
+        "bright sunlight"
+      ],
+      [
+        "sunshine",
+        "阳光（暖）",
+        "warm sunshine"
+      ],
+      [
+        "moon",
+        "月亮",
+        "the full moon"
+      ]
+    ],
+    "chant": "太阳 sun，晴朗 sunny，阳光 sunlight，日落 sunset，月亮 moon。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is shining brightly.",
+      "answer": "sun",
+      "hint": "太阳"
+    },
+    {
+      "sentence": "It is a ___ day.",
+      "answer": "sunny",
+      "hint": "晴朗的"
+    },
+    {
+      "sentence": "Don’t sit in the ___ too long.",
+      "answer": "sun",
+      "hint": "太阳"
+    },
+    {
+      "sentence": "We watched the ___.",
+      "answer": "sunset",
+      "hint": "日落"
+    },
+    {
+      "sentence": "My ___ is a doctor.",
+      "answer": "son",
+      "hint": "儿子"
+    }
+  ],
+  "review": [
+    "复述沙滩沙堡与大太阳的画面",
+    "记 sunne＝天上发光的",
+    "the sun 加定冠词",
+    "sun 与 son 别混"
+  ],
+  "writeSample": "On a sandy beach a sandcastle stands at the water’s edge with shells and small flags around it, a big sun in the sky and the sand lit bright."
+}

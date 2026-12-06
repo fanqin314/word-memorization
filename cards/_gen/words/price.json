@@ -1,0 +1,204 @@
+{
+  "word": "price",
+  "ipaUK": "praɪs",
+  "ipaUS": "praɪs",
+  "pos": "n.",
+  "gloss": "价格 · 价钱",
+  "skin": {
+    "name": "摊位前挑水果",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 pretium（价钱）",
+    "origin": "pret 价：东西标价多少",
+    "sense": "要付多少钱"
+  },
+  "scene": {
+    "main": "水果摊前，戴帽子的摊主站在摆满番茄的案板后，一位女顾客拎着包在挑，另一边有人端着碗在看，摊上写着价签",
+    "sub": "要付的那个数",
+    "template": "price",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "price",
+      "p": "/praɪs/",
+      "m": "价格"
+    },
+    {
+      "pos": "adj.",
+      "w": "priceless",
+      "p": "/ˈpraɪsləs/",
+      "m": "无价的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pricey",
+      "p": "/ˈpraɪsi/",
+      "m": "贵的"
+    },
+    {
+      "pos": "v.",
+      "w": "price",
+      "p": "/praɪs/",
+      "m": "给……定价"
+    },
+    {
+      "pos": "n.",
+      "w": "prize",
+      "p": "/praɪz/",
+      "m": "奖品"
+    },
+    {
+      "pos": "n.",
+      "w": "cost",
+      "p": "/kɒst/",
+      "m": "成本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at a high price",
+      "meaning": "高价"
+    },
+    {
+      "pattern": "the price of",
+      "meaning": "……的价格"
+    },
+    {
+      "pattern": "ask the price",
+      "meaning": "问价"
+    },
+    {
+      "pattern": "price tag",
+      "meaning": "价签"
+    },
+    {
+      "pattern": "cut the price",
+      "meaning": "降价"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What is the {{w}} of this hat?",
+      "cn": "这顶帽子多少钱？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is too high.",
+      "cn": "价格太高了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you lower the {{w}}?",
+      "cn": "能便宜点吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Friendship is priceless.",
+      "cn": "友谊是无价的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "price 与 prize",
+      "text": "price 价格，prize 奖品，别混。",
+      "wrong": "win the price",
+      "right": "win the prize"
+    },
+    {
+      "tip": "问价 What is the price",
+      "text": "What is the price of ...? 或 How much is ...?",
+      "wrong": "How much price is it?",
+      "right": "What is the price?"
+    },
+    {
+      "tip": "价高用 high 不用 expensive",
+      "text": "价格 high/low；东西 expensive/cheap。",
+      "wrong": "The price is expensive.",
+      "right": "The price is high."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "price",
+        "价格",
+        "a high price"
+      ],
+      [
+        "prize",
+        "奖品",
+        "win a prize"
+      ],
+      [
+        "cost",
+        "成本、花费",
+        "the cost of living"
+      ],
+      [
+        "value",
+        "价值",
+        "great value"
+      ],
+      [
+        "fee",
+        "费用（服务费）",
+        "a service fee"
+      ]
+    ],
+    "chant": "价格 price，奖品 prize，成本 cost，价值 value，费用 fee。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ of this hat?",
+      "answer": "price",
+      "hint": "价格"
+    },
+    {
+      "sentence": "The ___ is too high.",
+      "answer": "price",
+      "hint": "价格"
+    },
+    {
+      "sentence": "She won first ___.",
+      "answer": "prize",
+      "hint": "奖品"
+    },
+    {
+      "sentence": "Friendship is ___.",
+      "answer": "priceless",
+      "hint": "无价的"
+    },
+    {
+      "sentence": "The living ___ is rising.",
+      "answer": "cost",
+      "hint": "成本"
+    }
+  ],
+  "review": [
+    "复述水果摊挑水果的画面",
+    "记 pret 价＝要付多少",
+    "price 与 prize 别混",
+    "价高用 high"
+  ],
+  "writeSample": "At a fruit stall a hatted vendor stands behind a board piled with tomatoes, a woman with a bag picks through them and another person holds a bowl, price tags on the stall."
+}

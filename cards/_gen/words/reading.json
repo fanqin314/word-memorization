@@ -1,0 +1,204 @@
+{
+  "word": "reading",
+  "ipaUK": "ˈriːdɪŋ",
+  "ipaUS": "ˈriːdɪŋ",
+  "pos": "n.",
+  "gloss": "阅读 · 读物",
+  "skin": {
+    "name": "扶手椅上读书",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "read（读）+ -ing（名词后缀）",
+    "origin": "read 读＋ing 表这件事：读的行为",
+    "sense": "把字看进眼里"
+  },
+  "scene": {
+    "main": "窗边的扶手椅上，女士盘腿坐着低头读一本书，椅旁有小桌和绿植，阳光从窗子照进来，屋里很安静",
+    "sub": "把书里的字看进去",
+    "template": "reading",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "read",
+      "p": "/riːd/",
+      "m": "读"
+    },
+    {
+      "pos": "n.",
+      "w": "reader",
+      "p": "/ˈriːdə(r)/",
+      "m": "读者"
+    },
+    {
+      "pos": "n.",
+      "w": "reading",
+      "p": "/ˈriːdɪŋ/",
+      "m": "阅读"
+    },
+    {
+      "pos": "adj.",
+      "w": "readable",
+      "p": "/ˈriːdəbl/",
+      "m": "可读的"
+    },
+    {
+      "pos": "v.",
+      "w": "reread",
+      "p": "/ˌriːˈriːd/",
+      "m": "重读"
+    },
+    {
+      "pos": "n.",
+      "w": "library",
+      "p": "/ˈlaɪbrəri/",
+      "m": "图书馆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reading room",
+      "meaning": "阅览室"
+    },
+    {
+      "pattern": "reading skills",
+      "meaning": "阅读技能"
+    },
+    {
+      "pattern": "do some reading",
+      "meaning": "读点书"
+    },
+    {
+      "pattern": "reading list",
+      "meaning": "阅读书单"
+    },
+    {
+      "pattern": "light reading",
+      "meaning": "轻松读物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She enjoys {{w}} in the evening.",
+      "cn": "她喜欢晚上阅读。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is important for students.",
+      "cn": "阅读对学生很重要。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let’s do some {{w}}.",
+      "cn": "我们读点书吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a good reading habit.",
+      "cn": "他有好的阅读习惯。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "read 过去式仍读 red",
+      "text": "read 原形 /riːd/，过去式拼写同但读 /red/。",
+      "wrong": "read（过去式读 /riːd/）",
+      "right": "read /red/"
+    },
+    {
+      "tip": "reading 泛指不可数",
+      "text": "reading 表「阅读」不可数。",
+      "wrong": "a reading（泛指）",
+      "right": "reading"
+    },
+    {
+      "tip": "读书用 read a book",
+      "text": "read 直接接书，不加 at。",
+      "wrong": "read at a book",
+      "right": "read a book"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reading",
+        "阅读、读物",
+        "do some reading"
+      ],
+      [
+        "read",
+        "读（动词）",
+        "read a book"
+      ],
+      [
+        "reader",
+        "读者",
+        "a keen reader"
+      ],
+      [
+        "writing",
+        "写作",
+        "practise writing"
+      ],
+      [
+        "study",
+        "学习",
+        "study English"
+      ]
+    ],
+    "chant": "阅读 reading，读 read，读者 reader，写作 writing，学习 study。"
+  },
+  "fills": [
+    {
+      "sentence": "She enjoys ___ in the evening.",
+      "answer": "reading",
+      "hint": "阅读"
+    },
+    {
+      "sentence": "___ is important for students.",
+      "answer": "Reading",
+      "hint": "阅读"
+    },
+    {
+      "sentence": "He ___ a book yesterday.",
+      "answer": "read",
+      "hint": "读（过去式）"
+    },
+    {
+      "sentence": "She is a keen ___.",
+      "answer": "reader",
+      "hint": "读者"
+    },
+    {
+      "sentence": "Let’s do some ___.",
+      "answer": "reading",
+      "hint": "读点书"
+    }
+  ],
+  "review": [
+    "复述扶手椅上读书的画面",
+    "记 read＋ing＝读这件事",
+    "read 过去式读 /red/",
+    "记住 reading room"
+  ],
+  "writeSample": "In an armchair by the window a woman sits cross-legged reading a book, a small table and green plants beside her, sunlight coming in and the room quiet."
+}

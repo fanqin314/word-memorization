@@ -1,0 +1,204 @@
+{
+  "word": "doctor",
+  "ipaUK": "ˈdɒktə(r)",
+  "ipaUS": "ˈdɑːktər",
+  "pos": "n.",
+  "gloss": "医生 · 博士",
+  "skin": {
+    "name": "白大褂在听诊",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "拉丁 docere（教）→ doctor 有学问的人",
+    "origin": "doc 教：原本指「施教的人」，后来专指医者",
+    "sense": "懂医术、给人看病的人"
+  },
+  "scene": {
+    "main": "诊所里，穿白大褂的女医生把听诊器贴在男病人胸口，两人面对面坐着，旁边是桌椅和绿植",
+    "sub": "给人看病的那个",
+    "template": "doctor",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə(r)/",
+      "m": "医生、博士"
+    },
+    {
+      "pos": "n.",
+      "w": "dentist",
+      "p": "/ˈdentɪst/",
+      "m": "牙医"
+    },
+    {
+      "pos": "n.",
+      "w": "nurse",
+      "p": "/nɜːs/",
+      "m": "护士"
+    },
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    },
+    {
+      "pos": "v.",
+      "w": "diagnose",
+      "p": "/ˈdaɪəɡnəʊz/",
+      "m": "诊断"
+    },
+    {
+      "pos": "n.",
+      "w": "clinic",
+      "p": "/ˈklɪnɪk/",
+      "m": "诊所"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "see a doctor",
+      "meaning": "看医生"
+    },
+    {
+      "pattern": "doctor’s office",
+      "meaning": "诊所"
+    },
+    {
+      "pattern": "call the doctor",
+      "meaning": "叫医生"
+    },
+    {
+      "pattern": "family doctor",
+      "meaning": "家庭医生"
+    },
+    {
+      "pattern": "Doctor of Philosophy",
+      "meaning": "哲学博士"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You should see a {{w}}.",
+      "cn": "你该去看医生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} checked his heart.",
+      "cn": "医生检查了他的心脏。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there a {{w}} nearby?",
+      "cn": "附近有医生吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a Doctor of Philosophy.",
+      "cn": "他是哲学博士。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "doctor 兼指博士",
+      "text": " Doctor 大写头衔指博士；普通 doctor 指医生。",
+      "wrong": "He is doctor.",
+      "right": "He is a doctor."
+    },
+    {
+      "tip": "看病用 see a doctor",
+      "text": "see 表「就诊」，不用 look a doctor。",
+      "wrong": "look a doctor",
+      "right": "see a doctor"
+    },
+    {
+      "tip": "牙医是 dentist",
+      "text": "牙科专门说 dentist。",
+      "wrong": "tooth doctor",
+      "right": "dentist"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "doctor",
+        "医生、博士",
+        "see a doctor"
+      ],
+      [
+        "dentist",
+        "牙医",
+        "see a dentist"
+      ],
+      [
+        "nurse",
+        "护士",
+        "a hospital nurse"
+      ],
+      [
+        "patient",
+        "病人",
+        "a sick patient"
+      ],
+      [
+        "clinic",
+        "诊所",
+        "a small clinic"
+      ]
+    ],
+    "chant": "医生 doctor，牙医 dentist，护士 nurse，病人 patient，诊所 clinic。"
+  },
+  "fills": [
+    {
+      "sentence": "You should see a ___.",
+      "answer": "doctor",
+      "hint": "看医生"
+    },
+    {
+      "sentence": "The ___ checked his heart.",
+      "answer": "doctor",
+      "hint": "医生"
+    },
+    {
+      "sentence": "He is a ___ of Philosophy.",
+      "answer": "Doctor",
+      "hint": "博士"
+    },
+    {
+      "sentence": "My tooth hurts, I need a ___.",
+      "answer": "dentist",
+      "hint": "牙医"
+    },
+    {
+      "sentence": "The ___ takes care of patients.",
+      "answer": "nurse",
+      "hint": "护士"
+    }
+  ],
+  "review": [
+    "复述白大褂医生听诊的画面",
+    "记 doc 教＝有学问的人",
+    "doctor 也指博士",
+    "记住 see a doctor"
+  ],
+  "writeSample": "In a clinic a doctor in a white coat places a stethoscope on a male patient’s chest, the two facing each other with desks and plants nearby."
+}

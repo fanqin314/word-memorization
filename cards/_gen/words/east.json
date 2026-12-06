@@ -1,0 +1,204 @@
+{
+  "word": "east",
+  "ipaUK": "iːst",
+  "ipaUS": "iːst",
+  "pos": "n.",
+  "gloss": "东 · 东方",
+  "skin": {
+    "name": "山顶上看日出",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 ēast（东）",
+    "origin": "ēast 东：太阳升起的方向",
+    "sense": "太阳出来的那一方"
+  },
+  "scene": {
+    "main": "山脊上站着一个人，面朝太阳升起的方向，太阳正从远处山后露出，金光铺满天边，小路朝前延伸",
+    "sub": "太阳出来的那一方",
+    "template": "east",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东方"
+    },
+    {
+      "pos": "adj.",
+      "w": "eastern",
+      "p": "/ˈiːstən/",
+      "m": "东方的"
+    },
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西方"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北方"
+    },
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南方"
+    },
+    {
+      "pos": "n.",
+      "w": "sunrise",
+      "p": "/ˈsʌnraɪz/",
+      "m": "日出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the east",
+      "meaning": "在东方"
+    },
+    {
+      "pattern": "to the east of",
+      "meaning": "在……以东"
+    },
+    {
+      "pattern": "east wind",
+      "meaning": "东风"
+    },
+    {
+      "pattern": "the Middle East",
+      "meaning": "中东"
+    },
+    {
+      "pattern": "east and west",
+      "meaning": "东西方"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun rises in the {{w}}.",
+      "cn": "太阳从东方升起。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The town is to the {{w}} of the river.",
+      "cn": "小镇在河的东边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which way is {{w}}?",
+      "cn": "哪边是东？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They watched the sunrise.",
+      "cn": "他们看了日出。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "方位前加 the",
+      "text": "in the east，方位名词前加定冠词。",
+      "wrong": "in east",
+      "right": "in the east"
+    },
+    {
+      "tip": "in/to/on the east of",
+      "text": "in 在内部，to 在外部，on 接壤。",
+      "wrong": "to the east of China（内部）",
+      "right": "in the east of China"
+    },
+    {
+      "tip": "东的形容词 eastern",
+      "text": "东方的用 eastern。",
+      "wrong": "east part（少用）",
+      "right": "eastern part"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "east",
+        "东",
+        "in the east"
+      ],
+      [
+        "eastern",
+        "东方的",
+        "eastern part"
+      ],
+      [
+        "west",
+        "西",
+        "in the west"
+      ],
+      [
+        "north",
+        "北",
+        "in the north"
+      ],
+      [
+        "south",
+        "南",
+        "in the south"
+      ]
+    ],
+    "chant": "东 east，西 west，北 north，南 south，东方的 eastern。"
+  },
+  "fills": [
+    {
+      "sentence": "The sun rises in the ___.",
+      "answer": "east",
+      "hint": "东方"
+    },
+    {
+      "sentence": "Which way is ___?",
+      "answer": "east",
+      "hint": "东"
+    },
+    {
+      "sentence": "The town is to the ___ of the river.",
+      "answer": "east",
+      "hint": "东边"
+    },
+    {
+      "sentence": "It is an ___ wind.",
+      "answer": "east",
+      "hint": "东风"
+    },
+    {
+      "sentence": "The ___ part is richer.",
+      "answer": "eastern",
+      "hint": "东方的"
+    }
+  ],
+  "review": [
+    "复述山顶看日出的画面",
+    "记 ēast＝太阳升起方向",
+    "方位前加 the",
+    "分清 in/to/on the east of"
+  ],
+  "writeSample": "A lone figure stands on a ridge facing the sunrise, the sun just emerging behind distant hills, gold light spreading across the sky and a path leading forward."
+}

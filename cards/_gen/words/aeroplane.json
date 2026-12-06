@@ -1,0 +1,204 @@
+{
+  "word": "aeroplane",
+  "ipaUK": "ˈeərəpleɪn",
+  "ipaUS": "ˈerəpleɪn",
+  "pos": "n.",
+  "gloss": "飞机",
+  "skin": {
+    "name": "起飞的客机",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "aero（空中）+ plane（平面）",
+    "origin": "aero 空中＋plane 板：在天上滑的机器",
+    "sense": "带翅膀在天上飞的东西"
+  },
+  "scene": {
+    "main": "机场跑道旁，一架白身红尾的客机正抬轮起飞，机翼下是跑道线，远处是山和蓝天",
+    "sub": "在天上飞的那个",
+    "template": "aeroplane",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "aeroplane",
+      "p": "/ˈeərəpleɪn/",
+      "m": "飞机（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "airplane",
+      "p": "/ˈeəpleɪn/",
+      "m": "飞机（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "n.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "飞行员"
+    },
+    {
+      "pos": "n.",
+      "w": "wing",
+      "p": "/wɪŋ/",
+      "m": "机翼"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by aeroplane",
+      "meaning": "坐飞机"
+    },
+    {
+      "pattern": "take an aeroplane",
+      "meaning": "乘飞机"
+    },
+    {
+      "pattern": "aeroplane ticket",
+      "meaning": "机票"
+    },
+    {
+      "pattern": "airport terminal",
+      "meaning": "航站楼"
+    },
+    {
+      "pattern": "catch a flight",
+      "meaning": "赶航班"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went there by {{w}}.",
+      "cn": "我们坐飞机去那儿。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} took off on time.",
+      "cn": "飞机准时起飞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} is ours?",
+      "cn": "哪一架是我们的飞机？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The pilot landed the plane safely.",
+      "cn": "飞行员安全降落。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "aeroplane 英 airplane 美",
+      "text": "两种拼写都对，aeroplane 偏英式。",
+      "wrong": "（提示）",
+      "right": "aeroplane / airplane"
+    },
+    {
+      "tip": "坐飞机用 by",
+      "text": "by aeroplane，不加冠词。",
+      "wrong": "by an aeroplane",
+      "right": "by aeroplane"
+    },
+    {
+      "tip": "起飞是 take off",
+      "text": "起飞 take off，降落 land。",
+      "wrong": "The plane took on.",
+      "right": "The plane took off."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "aeroplane",
+        "飞机（英）",
+        "by aeroplane"
+      ],
+      [
+        "airplane",
+        "飞机（美）",
+        "by airplane"
+      ],
+      [
+        "airport",
+        "机场",
+        "at the airport"
+      ],
+      [
+        "flight",
+        "航班",
+        "a morning flight"
+      ],
+      [
+        "pilot",
+        "飞行员",
+        "a skilled pilot"
+      ]
+    ],
+    "chant": "飞机 aeroplane（英）airplane（美），机场 airport，航班 flight，飞行员 pilot。"
+  },
+  "fills": [
+    {
+      "sentence": "We went there by ___.",
+      "answer": "aeroplane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ took off on time.",
+      "answer": "aeroplane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "We arrived at the ___.",
+      "answer": "airport",
+      "hint": "机场"
+    },
+    {
+      "sentence": "The pilot landed the ___ safely.",
+      "answer": "plane",
+      "hint": "飞机"
+    },
+    {
+      "sentence": "The ___ was delayed.",
+      "answer": "flight",
+      "hint": "航班"
+    }
+  ],
+  "review": [
+    "复述客机起飞的画面",
+    "记 aero 空中＋plane 板",
+    "英 aeroplane 美 airplane",
+    "起飞 take off"
+  ],
+  "writeSample": "Beside an airport runway a white passenger plane with a red tail lifts off, runway markings beneath its wings and mountains under a blue sky beyond."
+}

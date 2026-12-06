@@ -1,0 +1,204 @@
+{
+  "word": "banana",
+  "ipaUK": "bəˈnɑːnə",
+  "ipaUS": "bəˈnænə",
+  "pos": "n.",
+  "gloss": "香蕉",
+  "skin": {
+    "name": "一手剥开香蕉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "西非语 bana（香蕉）经葡萄牙语传入",
+    "origin": "bana 香蕉：热带的一种水果",
+    "sense": "剥开皮吃的那种水果"
+  },
+  "scene": {
+    "main": "特写镜头，两只手正把一根香蕉的皮往下剥，黄色的果肉露出来，背景是浅色桌面",
+    "sub": "剥开皮吃的水果",
+    "template": "banana",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "banana",
+      "p": "/bəˈnɑːnə/",
+      "m": "香蕉"
+    },
+    {
+      "pos": "n.",
+      "w": "apple",
+      "p": "/ˈæpl/",
+      "m": "苹果"
+    },
+    {
+      "pos": "n.",
+      "w": "orange",
+      "p": "/ˈɒrɪndʒ/",
+      "m": "橙子"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "peel",
+      "p": "/piːl/",
+      "m": "果皮"
+    },
+    {
+      "pos": "n.",
+      "w": "plantain",
+      "p": "/ˈplænteɪn/",
+      "m": "大蕉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bunch of bananas",
+      "meaning": "一串香蕉"
+    },
+    {
+      "pattern": "banana peel",
+      "meaning": "香蕉皮"
+    },
+    {
+      "pattern": "eat a banana",
+      "meaning": "吃香蕉"
+    },
+    {
+      "pattern": "banana split",
+      "meaning": "香蕉船（甜品）"
+    },
+    {
+      "pattern": "green banana",
+      "meaning": "青香蕉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She peeled a {{w}}.",
+      "cn": "她剥了根香蕉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I eat a {{w}} every morning.",
+      "cn": "我每天早上吃根香蕉。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much are the {{w}}s?",
+      "cn": "香蕉多少钱？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a bunch of bananas.",
+      "cn": "他买了一串香蕉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "香蕉可数",
+      "text": "一根 a banana，一串 a bunch of bananas。",
+      "wrong": "a banana（一串）",
+      "right": "a bunch of bananas"
+    },
+    {
+      "tip": "剥皮用 peel",
+      "text": "peel a banana 剥香蕉皮。",
+      "wrong": "peel off a banana",
+      "right": "peel a banana"
+    },
+    {
+      "tip": "果皮是 peel",
+      "text": "banana peel 香蕉皮。",
+      "wrong": "banana skin（英也可）",
+      "right": "banana peel"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "banana",
+        "香蕉",
+        "peel a banana"
+      ],
+      [
+        "apple",
+        "苹果",
+        "an apple"
+      ],
+      [
+        "orange",
+        "橙子",
+        "an orange"
+      ],
+      [
+        "fruit",
+        "水果（统称）",
+        "fresh fruit"
+      ],
+      [
+        "peel",
+        "果皮",
+        "banana peel"
+      ]
+    ],
+    "chant": "香蕉 banana，苹果 apple，橙子 orange，水果 fruit，果皮 peel。"
+  },
+  "fills": [
+    {
+      "sentence": "She peeled a ___.",
+      "answer": "banana",
+      "hint": "香蕉"
+    },
+    {
+      "sentence": "I eat a ___ every morning.",
+      "answer": "banana",
+      "hint": "香蕉"
+    },
+    {
+      "sentence": "He bought a bunch of ___.",
+      "answer": "bananas",
+      "hint": "香蕉"
+    },
+    {
+      "sentence": "___ is good for you.",
+      "answer": "Fruit",
+      "hint": "水果"
+    },
+    {
+      "sentence": "Don’t slip on the ___.",
+      "answer": "peel",
+      "hint": "果皮"
+    }
+  ],
+  "review": [
+    "复述双手剥香蕉的画面",
+    "记 bana＝热带水果",
+    "一串 a bunch of bananas",
+    "剥皮 peel a banana"
+  ],
+  "writeSample": "In a close-up two hands peel the skin from a banana, the yellow flesh showing, against a pale tabletop."
+}

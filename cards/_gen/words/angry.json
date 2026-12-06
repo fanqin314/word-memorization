@@ -1,0 +1,204 @@
+{
+  "word": "angry",
+  "ipaUK": "ˈæŋɡri",
+  "ipaUS": "ˈæŋɡri",
+  "pos": "adj.",
+  "gloss": "生气的 · 愤怒的",
+  "skin": {
+    "name": "攥着拳站在山路上",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hazard",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "古英语 anger（愤怒）",
+    "origin": "anger 怒：心里憋着的气",
+    "sense": "心里憋着火"
+  },
+  "scene": {
+    "main": "山间小路上，女士停住脚步，两只手攥在胸前像是握拳，嘴巴抿着，眉头皱起，背景是树和远山",
+    "sub": "心里憋着火",
+    "template": "angry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "angry",
+      "p": "/ˈæŋɡri/",
+      "m": "生气的"
+    },
+    {
+      "pos": "n.",
+      "w": "anger",
+      "p": "/ˈæŋɡə(r)/",
+      "m": "愤怒"
+    },
+    {
+      "pos": "adv.",
+      "w": "angrily",
+      "p": "/ˈæŋɡrəli/",
+      "m": "生气地"
+    },
+    {
+      "pos": "v.",
+      "w": "anger",
+      "p": "/ˈæŋɡə(r)/",
+      "m": "激怒"
+    },
+    {
+      "pos": "adj.",
+      "w": "mad",
+      "p": "/mæd/",
+      "m": "发火的"
+    },
+    {
+      "pos": "adj.",
+      "w": "furious",
+      "p": "/ˈfjuːriəs/",
+      "m": "暴怒的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be angry with",
+      "meaning": "生某人的气"
+    },
+    {
+      "pattern": "angry about",
+      "meaning": "因某事生气"
+    },
+    {
+      "pattern": "get angry",
+      "meaning": "发火"
+    },
+    {
+      "pattern": "angry look",
+      "meaning": "愤怒的表情"
+    },
+    {
+      "pattern": "make sb angry",
+      "meaning": "惹某人生气"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was {{w}} with her brother.",
+      "cn": "她生弟弟的气。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Don’t get {{w}} over small things.",
+      "cn": "别为小事生气。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Why is he {{w}}?",
+      "cn": "他为什么生气？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spoke angrily.",
+      "cn": "他生气地说。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "angry with 接人 about 接事",
+      "text": "生某人气 with sb，因某事 about sth。",
+      "wrong": "angry at my friend（也可，但 with 更常用）",
+      "right": "angry with my friend"
+    },
+    {
+      "tip": "anger 是名词",
+      "text": "愤怒的名词是 anger，形容词 angry。",
+      "wrong": "full of angry",
+      "right": "full of anger"
+    },
+    {
+      "tip": "比较级变 y 为 i",
+      "text": "angry → angrier → angriest。",
+      "wrong": "angrier（正确）",
+      "right": "angrier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "angry",
+        "生气的",
+        "be angry with"
+      ],
+      [
+        "anger",
+        "愤怒（名词）",
+        "feel anger"
+      ],
+      [
+        "mad",
+        "发火的（口语）",
+        "go mad"
+      ],
+      [
+        "furious",
+        "暴怒的",
+        "be furious"
+      ],
+      [
+        "annoyed",
+        "恼火的",
+        "be annoyed"
+      ]
+    ],
+    "chant": "生气 angry，怒气 anger，发火 mad，暴怒 furious，恼火 annoyed。"
+  },
+  "fills": [
+    {
+      "sentence": "She was ___ with her brother.",
+      "answer": "angry",
+      "hint": "生气的"
+    },
+    {
+      "sentence": "Don’t get ___ over small things.",
+      "answer": "angry",
+      "hint": "发火"
+    },
+    {
+      "sentence": "He spoke ___.",
+      "answer": "angrily",
+      "hint": "生气地"
+    },
+    {
+      "sentence": "He was filled with ___.",
+      "answer": "anger",
+      "hint": "愤怒"
+    },
+    {
+      "sentence": "She was ___ about the news.",
+      "answer": "annoyed",
+      "hint": "恼火的"
+    }
+  ],
+  "review": [
+    "复述女士攥拳站在山路的画面",
+    "记 anger＝憋着的气",
+    "angry with 人 about 事",
+    "anger 名词 angry 形容词"
+  ],
+  "writeSample": "On a mountain path a woman stops short, both hands clenched before her chest, lips pressed tight and brows drawn, trees and far hills behind her."
+}

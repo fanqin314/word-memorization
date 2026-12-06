@@ -1,0 +1,204 @@
+{
+  "word": "spring",
+  "ipaUK": "sprɪŋ",
+  "ipaUS": "sprɪŋ",
+  "pos": "n.",
+  "gloss": "春天 · 弹簧 · 泉",
+  "skin": {
+    "name": "花园里蹲着侍弄花草",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "古英语 springan（跳、涌）",
+    "origin": "spring 涌：万物冒出来的季节",
+    "sense": "草木往上冒的时节"
+  },
+  "scene": {
+    "main": "花园里，女士蹲在花丛中侍弄花草，手扶着一株植物，四周开满各色花，背景是树和水，一派生机",
+    "sub": "草木往上冒的时节",
+    "template": "spring",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "春天"
+    },
+    {
+      "pos": "n.",
+      "w": "summer",
+      "p": "/ˈsʌmə(r)/",
+      "m": "夏天"
+    },
+    {
+      "pos": "v.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "跳、涌出"
+    },
+    {
+      "pos": "n.",
+      "w": "springtime",
+      "p": "/ˈsprɪŋtaɪm/",
+      "m": "春季"
+    },
+    {
+      "pos": "adj.",
+      "w": "springy",
+      "p": "/ˈsprɪŋi/",
+      "m": "有弹性的"
+    },
+    {
+      "pos": "n.",
+      "w": "fountain",
+      "p": "/ˈfaʊntən/",
+      "m": "喷泉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in spring",
+      "meaning": "在春天"
+    },
+    {
+      "pattern": "spring flowers",
+      "meaning": "春花"
+    },
+    {
+      "pattern": "spring break",
+      "meaning": "春假"
+    },
+    {
+      "pattern": "spring up",
+      "meaning": "涌现"
+    },
+    {
+      "pattern": "early spring",
+      "meaning": "早春"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Flowers bloom in {{w}}.",
+      "cn": "春天花开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is a lovely season.",
+      "cn": "春天是个可爱的季节。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I love the {{w}} air.",
+      "cn": "我喜欢春天的空气。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "New shops are springing up.",
+      "cn": "新店如雨后春笋般出现。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in spring 不加冠词",
+      "text": "泛指季节 in spring。",
+      "wrong": "in the spring（泛指）",
+      "right": "in spring"
+    },
+    {
+      "tip": "spring 有多义",
+      "text": "春天、弹簧、泉、跳，看语境。",
+      "wrong": "a metal spring（指季节）",
+      "right": "a metal spring"
+    },
+    {
+      "tip": "spring up 表涌现",
+      "text": "spring up＝突然出现。",
+      "wrong": "spring out（涌出）",
+      "right": "spring up"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "spring",
+        "春天",
+        "in spring"
+      ],
+      [
+        "summer",
+        "夏天",
+        "in summer"
+      ],
+      [
+        "autumn",
+        "秋天",
+        "in autumn"
+      ],
+      [
+        "winter",
+        "冬天",
+        "in winter"
+      ],
+      [
+        "fountain",
+        "喷泉",
+        "a water fountain"
+      ]
+    ],
+    "chant": "春 spring，夏 summer，秋 autumn，冬 winter，喷泉 fountain。"
+  },
+  "fills": [
+    {
+      "sentence": "Flowers bloom in ___.",
+      "answer": "spring",
+      "hint": "春天"
+    },
+    {
+      "sentence": "___ is a lovely season.",
+      "answer": "Spring",
+      "hint": "春天"
+    },
+    {
+      "sentence": "The cat ___ up and ran.",
+      "answer": "sprang",
+      "hint": "跳起"
+    },
+    {
+      "sentence": "New shops are ___ing up.",
+      "answer": "springing",
+      "hint": "涌现"
+    },
+    {
+      "sentence": "It is warm in ___.",
+      "answer": "summer",
+      "hint": "夏天"
+    }
+  ],
+  "review": [
+    "复述花园侍弄花草的画面",
+    "记 spring 涌＝万物冒出",
+    "spring 多义看语境",
+    "in spring 不加冠词"
+  ],
+  "writeSample": "In a garden a woman crouches among flower beds tending a plant, blossoms all around her, trees and water behind, the whole scene full of new life."
+}

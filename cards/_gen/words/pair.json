@@ -1,0 +1,204 @@
+{
+  "word": "pair",
+  "ipaUK": "peə(r)",
+  "ipaUS": "per",
+  "pos": "n.",
+  "gloss": "一双 · 一对 · 配对",
+  "skin": {
+    "name": "草坪上并排的两件",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "拉丁 par（相等）",
+    "origin": "par 相等：两个配成相等的一对",
+    "sense": "配在一起的两个"
+  },
+  "scene": {
+    "main": "湖边的草坪上，木长椅上叠着两条毯子，一条橘色一条绿色，挨着放在一起，像是刚好配成一对",
+    "sub": "挨在一起的两个",
+    "template": "pair",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə(r)/",
+      "m": "一双、一对"
+    },
+    {
+      "pos": "v.",
+      "w": "pair",
+      "p": "/peə(r)/",
+      "m": "配对"
+    },
+    {
+      "pos": "n.",
+      "w": "par",
+      "p": "/pɑː(r)/",
+      "m": "同等"
+    },
+    {
+      "pos": "adj.",
+      "w": "parallel",
+      "p": "/ˈpærəlel/",
+      "m": "平行的"
+    },
+    {
+      "pos": "n.",
+      "w": "compare",
+      "p": "/kəmˈpeə(r)/",
+      "m": "比较"
+    },
+    {
+      "pos": "n.",
+      "w": "repair",
+      "p": "/rɪˈpeə(r)/",
+      "m": "修理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of",
+      "meaning": "一双、一对"
+    },
+    {
+      "pattern": "pair up",
+      "meaning": "配对"
+    },
+    {
+      "pattern": "in pairs",
+      "meaning": "成对地"
+    },
+    {
+      "pattern": "pair with",
+      "meaning": "与……配对"
+    },
+    {
+      "pattern": "a pair of shoes",
+      "meaning": "一双鞋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are two blankets, a {{w}} in colour.",
+      "cn": "有两条毯子，颜色成一对。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought a {{w}} of shoes.",
+      "cn": "她买了一双鞋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Work in {{w}}s, please.",
+      "cn": "请两人一组。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The socks do not form a pair.",
+      "cn": "这两只袜子不成对。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a pair of 后接复数",
+      "text": "a pair of socks / shoes，后面名词用复数。",
+      "wrong": "a pair of sock",
+      "right": "a pair of socks"
+    },
+    {
+      "tip": "成对的用复数谓语",
+      "text": "a pair of 作主语谓语单数；two pairs of 用复数。",
+      "wrong": "A pair of shoes are new.",
+      "right": "A pair of shoes is new."
+    },
+    {
+      "tip": "pair 与 pear",
+      "text": "pair 一对，pear 梨，同音别混。",
+      "wrong": "a pear of shoes",
+      "right": "a pair of shoes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pair",
+        "一对、一双",
+        "a pair of socks"
+      ],
+      [
+        "couple",
+        "两口子、几个",
+        "a couple of days"
+      ],
+      [
+        "set",
+        "一套",
+        "a set of tools"
+      ],
+      [
+        "double",
+        "两倍",
+        "a double room"
+      ],
+      [
+        "par",
+        "同等",
+        "on a par with"
+      ]
+    ],
+    "chant": "一对 pair，一对夫妇 couple，一套 set，两倍 double，同等 par。"
+  },
+  "fills": [
+    {
+      "sentence": "She bought a ___ of shoes.",
+      "answer": "pair",
+      "hint": "一双"
+    },
+    {
+      "sentence": "Work in ___, please.",
+      "answer": "pairs",
+      "hint": "两人一组"
+    },
+    {
+      "sentence": "A ___ of shoes is new.",
+      "answer": "pair",
+      "hint": "一双"
+    },
+    {
+      "sentence": "I ate a ___ for lunch.",
+      "answer": "pear",
+      "hint": "梨"
+    },
+    {
+      "sentence": "They form a nice ___.",
+      "answer": "pair",
+      "hint": "一对"
+    }
+  ],
+  "review": [
+    "复述草坪长椅上两条毯子的画面",
+    "记 par 相等＝配成一对",
+    "a pair of 后接复数名词",
+    "pair 与 pear 别混"
+  ],
+  "writeSample": "On a lakeside lawn two blankets, one orange and one green, lie stacked side by side on a wooden bench, as if forming a matching pair."
+}

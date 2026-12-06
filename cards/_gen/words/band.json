@@ -1,0 +1,204 @@
+{
+  "word": "band",
+  "ipaUK": "bænd",
+  "ipaUS": "bænd",
+  "pos": "n.",
+  "gloss": "乐队 · 带子 · 群",
+  "skin": {
+    "name": "户外演出的乐队",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "vlines",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "古诺尔斯语 band（带子）",
+    "origin": "band 绑带：把人绑在一起的一伙",
+    "sense": "绑在一起的一伙人"
+  },
+  "scene": {
+    "main": "户外空地上，一男一女站在鼓和音箱前演唱，女的抱着乐器，旁边有人打鼓，背景是树和远山",
+    "sub": "凑在一起演出的一伙人",
+    "template": "band",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "乐队"
+    },
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuˈzɪʃn/",
+      "m": "音乐人"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    },
+    {
+      "pos": "n.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "组合、群"
+    },
+    {
+      "pos": "v.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "联合"
+    },
+    {
+      "pos": "n.",
+      "w": "rubber band",
+      "p": "/ˈrʌbə bænd/",
+      "m": "橡皮筋"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a rock band",
+      "meaning": "摇滚乐队"
+    },
+    {
+      "pattern": "band member",
+      "meaning": "乐队成员"
+    },
+    {
+      "pattern": "play in a band",
+      "meaning": "在乐队里演奏"
+    },
+    {
+      "pattern": "rubber band",
+      "meaning": "橡皮筋"
+    },
+    {
+      "pattern": "a band of",
+      "meaning": "一群……"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They play in a {{w}}.",
+      "cn": "他们在乐队里演奏。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} gave a concert.",
+      "cn": "乐队办了场音乐会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do you like?",
+      "cn": "你喜欢哪个乐队？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A band of children crossed the field.",
+      "cn": "一群孩子穿过田野。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "band 可指乐队或带子",
+      "text": "a rubber band 橡皮筋；a rock band 摇滚乐队。",
+      "wrong": "a rubber band（乐队）",
+      "right": "a rubber band"
+    },
+    {
+      "tip": "乐队作主语谓语复数（英）",
+      "text": "英式把乐队当成员时谓语用复数。",
+      "wrong": "The band are playing（英式）",
+      "right": "The band is playing（美式）"
+    },
+    {
+      "tip": "group 与 band",
+      "text": "band 多指演奏组合，group 泛指一群。",
+      "wrong": "a music band（泛指群）",
+      "right": "a music group"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "band",
+        "乐队、带子",
+        "a rock band"
+      ],
+      [
+        "group",
+        "群、组合",
+        "a music group"
+      ],
+      [
+        "musician",
+        "音乐人",
+        "a skilled musician"
+      ],
+      [
+        "concert",
+        "音乐会",
+        "go to a concert"
+      ],
+      [
+        "orchestra",
+        "管弦乐队",
+        "a symphony orchestra"
+      ]
+    ],
+    "chant": "乐队 band，组合 group，音乐人 musician，音乐会 concert，管弦乐 orchestra。"
+  },
+  "fills": [
+    {
+      "sentence": "They play in a ___.",
+      "answer": "band",
+      "hint": "乐队"
+    },
+    {
+      "sentence": "The ___ gave a concert.",
+      "answer": "band",
+      "hint": "乐队"
+    },
+    {
+      "sentence": "She tied her hair with a rubber ___.",
+      "answer": "band",
+      "hint": "橡皮筋"
+    },
+    {
+      "sentence": "Let’s go to a ___.",
+      "answer": "concert",
+      "hint": "音乐会"
+    },
+    {
+      "sentence": "A ___ of children crossed the field.",
+      "answer": "band",
+      "hint": "一群"
+    }
+  ],
+  "review": [
+    "复述户外乐队演出的画面",
+    "记 band 绑带＝绑在一起的一伙",
+    "band 也指橡皮筋",
+    "乐队谓语英美有别"
+  ],
+  "writeSample": "In an outdoor clearing a man and a woman sing before a drum and speakers, the woman holding an instrument and someone drumming beside them, trees and hills behind."
+}
