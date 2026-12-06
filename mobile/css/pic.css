@@ -126,8 +126,32 @@
              background .16s var(--ease),box-shadow .16s var(--ease);
 }
 .pic-opt:active{transform:translateY(1px);}
-.pic-opt img{display:block;width:100%;aspect-ratio:1;object-fit:cover;}
+/* 四张图是 2×2，两行叠起来最容易顶出底栏：按屏高给个上限，矮屏自动缩图而不是把第二排挤出去 */
+.pic-opt img{
+  display:block;width:100%;aspect-ratio:1;object-fit:cover;
+  max-height:clamp(92px, calc((100vh - 470px) / 2), 240px);
+  max-height:clamp(92px, calc((100svh - 470px) / 2), 240px);
+}
 .pic-opt.img{border-radius:18px;}
+/* 看词选图：点过的那张图底部压一条暗色渐变，标出这个图的英文和第一条中文义 */
+.pic-opt.img .img-tag{
+  position:absolute;left:0;right:0;bottom:0;z-index:1;
+  display:flex;flex-direction:column;gap:1px;
+  padding:16px 9px 7px;
+  background:linear-gradient(to top,rgba(18,22,26,.78),rgba(18,22,26,.45) 60%,transparent);
+  color:#fff;text-align:left;pointer-events:none;
+  opacity:0;transform:translateY(5px);
+  transition:opacity .18s var(--ease),transform .18s var(--ease);
+}
+.pic-opt.img.reveal .img-tag{opacity:1;transform:none;}
+.pic-opt.img .img-tag b{
+  font-family:var(--display);font-size:.9rem;font-weight:600;line-height:1.15;letter-spacing:-.01em;
+}
+.pic-opt.img .img-tag i{
+  font-style:normal;font-family:var(--sans);font-size:.68rem;font-weight:600;line-height:1.3;
+  color:rgba(255,255,255,.84);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
 
 /* 角上的 A / B / C / D */
 .opt-mark{
@@ -166,12 +190,12 @@
 .pic-opt.word.reveal .gloss{opacity:1;}
 
 /* 释义选项：整行文字 */
-.pic-opts.text{grid-template-columns:1fr;gap:8px;}
+.pic-opts.text{grid-template-columns:1fr;gap:7px;}
 .pic-opt.text{
-  aspect-ratio:auto;min-height:58px;
+  aspect-ratio:auto;min-height:46px;
   display:flex;align-items:center;justify-content:center;
-  padding:14px 16px 14px 30px;text-align:center;
-  font-family:var(--sans);font-size:.95rem;line-height:1.45;color:var(--ink);
+  padding:9px 14px 9px 30px;text-align:center;
+  font-family:var(--sans);font-size:.9rem;line-height:1.4;color:var(--ink);
 }
 .pic-opt.text .opt-mark{top:50%;transform:translateY(-50%);left:12px;}
 
@@ -205,13 +229,19 @@
    高度先占住：批注出现、变多都不会挤动上面的图和下面的选项 */
 .pic-hints{
   display:flex;flex-direction:column;gap:8px;
-  /* 高度跟着屏幕走：正常手机给足 196px，屏幕再矮就往下收，先保选项不被裁掉。
-     同样用 svh：dvh 会随地址栏伸缩，切回本页时整块提示区跟着变高变矮 */
-  height:clamp(140px, calc(100vh - 610px), 196px);
-  height:clamp(140px, calc(100svh - 610px), 196px);overflow:hidden;
+  /* 不锁死高度：只给上限，内容多长就长多长。
+     选项是舞台后面的兄弟节点，舞台 flex:1 会把它们顶在底部，
+     所以提示变高变矮都不会带动选项位置。 */
+  max-height:clamp(140px, calc(100vh - 610px), 196px);
+  max-height:clamp(140px, calc(100svh - 610px), 196px);
+  /* 超过上限就在提示区里滚，不做静默裁切 */
+  overflow-y:auto;overscroll-behavior:contain;
+  scrollbar-width:none;
+  margin-top:-6px;   /* 去掉小标签后正文变短，提示区整体往单词那边收一点 */
 }
+.pic-hints::-webkit-scrollbar{display:none;}
 .pic-hint{
-  margin:0;padding:9px 12px;
+  margin:0;padding:9px 12px;flex:none;   /* 提示区可滚动，里面的条目不许被压扁 */
   border-left:3px solid color-mix(in srgb,var(--ink) 22%,transparent);
   border-radius:0 12px 12px 0;
   background:color-mix(in srgb,var(--ink) 3.5%,transparent);

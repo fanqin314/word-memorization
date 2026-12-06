@@ -66,13 +66,22 @@ function picWordOptions(w){
       '</span>'
   }));
 }
-/* 看词选图：选项是四张插画 */
+/* 选项里只放第一条中文义：像「性格、品性 | 人物、角色」这种长串会把图压满 */
+function picGlossShort(w){
+  return String(w.gloss || '')
+    .split(' · ')[0]
+    .split(/[|｜]/)[0]
+    .split('、')[0]
+    .trim();
+}
+/* 看词选图：选项是四张插画；点过之后在图底亮出这个词的英文 + 短释义 */
 function picImageOptions(w){
   const all = shuffle([w].concat(picPick(PIC_OPTS - 1, w)));
   return all.map(x => ({
     key: x.word,
     correct: x.word === w.word,
-    html: '<img src="img/atlas/' + x.word + '.webp" alt="" loading="eager" decoding="async">'
+    html: '<img src="img/atlas/' + x.word + '.webp" alt="" loading="eager" decoding="async">' +
+          '<span class="img-tag"><b>' + esc(x.word) + '</b><i>' + esc(picGlossShort(x)) + '</i></span>'
   }));
 }
 /* 英文选意：选项是中文释义 */
@@ -168,29 +177,45 @@ function picPinTop(){
   if(m && m.scrollTop) m.scrollTop = 0;
 }
 
-/* 错一次给例句，错两次再加意象描述；看词选图/英文选意不给提示 */
+/* 错一次给一层提示，错两次再补一层：
+   看图选词先给例句（挖空）+ 译文，再给画面；
+   看词选图 / 英文选意先给构词拆解，再给意象句 */
 function picPaintHints(){
   const box = document.getElementById('picHints');
   if(!box) return;
   const q = picCur;
-  if(!q || q.type !== 'word' || !picWrong){ box.innerHTML = ''; return; }
+  if(!q || !picWrong){ box.innerHTML = ''; return; }
   let html = '';
-  if(picWrong >= 1){
-    const pair = picExamplePair(q.w);
-    if(pair){
-      /* 看图选词时答案就是这个词，例句里必须挖空；词形变化也要一起挖（spend → spent） */
-      const word = q.w.word;
-      let masked = pair[0].replace(new RegExp('\\b' + word + '\\w*', 'gi'), '＿＿');
-      if(masked === pair[0] && word.length > 4){
-        masked = pair[0].replace(new RegExp('\\b' + word.slice(0, 4) + '\\w*', 'gi'), '＿＿');
+
+  if(q.type === 'word'){
+    if(picWrong >= 1){
+      const pair = picExamplePair(q.w);
+      if(pair){
+        /* 看图选词时答案就是这个词，例句里必须挖空；词形变化也要一起挖（spend → spent） */
+        const word = q.w.word;
+        let masked = pair[0].replace(new RegExp('\\b' + word + '\\w*', 'gi'), '＿＿');
+        if(masked === pair[0] && word.length > 4){
+          masked = pair[0].replace(new RegExp('\\b' + word.slice(0, 4) + '\\w*', 'gi'), '＿＿');
+        }
+        html += '<p class="pic-hint"><b>例句</b>' + esc(masked) +
+          '<span class="ex-cn">' + esc(pair[1]) + '</span></p>';
       }
-      html += '<p class="pic-hint"><b>例句</b>' + esc(masked) +
-        '<span class="ex-cn">' + esc(pair[1]) + '</span></p>';
     }
-  }
-  if(picWrong >= 2){
-    const sc = String(q.w.scene || '').replace(/^[^=]*=\s*/, '').trim();
-    if(sc) html += '<p class="pic-hint"><b>画面</b>' + esc(sc) + '</p>';
+    if(picWrong >= 2){
+      const sc = String(q.w.scene || '').replace(/^[^=]*=\s*/, '').trim();
+      if(sc) html += '<p class="pic-hint"><b>画面</b>' + esc(sc) + '</p>';
+    }
+  } else {
+    /* 词已经亮在题面上了，提示就是卡片里的「构词」与「意象」两句；
+       不加小标签，把整行宽度和高度都留给正文 */
+    if(picWrong >= 1){
+      const m = String(q.w.morph || '').trim();
+      if(m) html += '<p class="pic-hint">' + esc(m) + '</p>';
+    }
+    if(picWrong >= 2){
+      const sc = String(q.w.scene || '').trim();
+      if(sc) html += '<p class="pic-hint">' + esc(sc) + '</p>';
+    }
   }
   box.innerHTML = html;
 }
@@ -233,7 +258,7 @@ function renderPic(){
   }
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
-  picFitHints();
+  picHintsKeepInView();
   picWarm();
 }
 
@@ -250,18 +275,20 @@ function picWarm(){
   if(im.decode) im.decode().catch(() => {});
 }
 
-/* 屏幕矮的时候（小屏、分屏、横屏）把提示区按真实剩余空间收一点，
-   宁可提示少露两行，也不让下面四个选项顶到底栏上沿 */
-function picFitHints(){
+/* 提示区只给高度上限，内容超出时在自己里面滚；
+   选项钉在舞台下方，不需要再按剩余空间反算提示高度 */
+function picHintsKeepInView(){
   const main = document.querySelector('.main');
   const hints = document.getElementById('picHints');
   const opts = document.querySelector('.pic-opts');
   if(!main || !hints || !opts) return;
+  /* 只有整块真的顶出可视区时，才把提示区再收一点兜底 */
   const over = opts.getBoundingClientRect().bottom - (main.getBoundingClientRect().bottom - 8);
   if(over <= 0.5) return;
-  hints.style.height = Math.max(96, Math.round(hints.getBoundingClientRect().height - over)) + 'px';
+  const cur = hints.getBoundingClientRect().height;
+  hints.style.maxHeight = Math.max(96, Math.round(cur - over)) + 'px';
 }
-window.addEventListener('resize', () => { if(picCur) picFitHints(); });
+window.addEventListener('resize', () => { if(picCur) picHintsKeepInView(); });
 
 function picChoose(i){
   if(picAnswered) return;
