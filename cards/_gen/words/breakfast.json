@@ -1,0 +1,204 @@
+{
+  "word": "breakfast",
+  "ipaUK": "ˈbrekfəst",
+  "ipaUS": "ˈbrekfəst",
+  "pos": "n.",
+  "gloss": "早餐",
+  "skin": {
+    "name": "早餐",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "break（打破）+ fast（禁食）",
+    "origin": "打破一夜的禁食",
+    "sense": "画面里女孩早晨坐在桌前吃早餐"
+  },
+  "scene": {
+    "main": "清晨的餐桌旁，女孩一边吃着盘子里的早餐一边喝饮品，窗外阳光明媚",
+    "sub": "打破一夜的禁食",
+    "template": "breakfast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "lunch",
+      "p": "/lʌntʃ/",
+      "m": "午餐"
+    },
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə/",
+      "m": "晚餐"
+    },
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "n.",
+      "w": "cereal",
+      "p": "/ˈsɪəriəl/",
+      "m": "麦片"
+    },
+    {
+      "pos": "v.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "吃早餐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have breakfast",
+      "meaning": "吃早餐"
+    },
+    {
+      "pattern": "at breakfast",
+      "meaning": "早餐时"
+    },
+    {
+      "pattern": "breakfast time",
+      "meaning": "早餐时间"
+    },
+    {
+      "pattern": "a big breakfast",
+      "meaning": "丰盛早餐"
+    },
+    {
+      "pattern": "breakfast cereal",
+      "meaning": "早餐麦片"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have {{w}} at seven every day.",
+      "cn": "我每天七点吃早餐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is the most important meal.",
+      "cn": "早餐是最重要的一餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is having {{w}} now.",
+      "cn": "她正在吃早餐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a big {{w}} together.",
+      "cn": "我们一起吃了顿丰盛早餐。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "三餐前不加冠词",
+      "text": "吃早餐用 have breakfast。",
+      "wrong": "have a breakfast at seven",
+      "right": "have breakfast at seven"
+    },
+    {
+      "tip": "break + fast 合成",
+      "text": "早餐是 breakfast 一个词。",
+      "wrong": "break fast meal",
+      "right": "breakfast"
+    },
+    {
+      "tip": "与 lunch 区分",
+      "text": "早餐 breakfast，午餐 lunch。",
+      "wrong": "lunch at seven",
+      "right": "breakfast at seven"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "breakfast",
+        "早餐",
+        "have breakfast"
+      ],
+      [
+        "lunch",
+        "午餐",
+        "have lunch"
+      ],
+      [
+        "dinner",
+        "晚餐",
+        "have dinner"
+      ],
+      [
+        "meal",
+        "一餐",
+        "a big meal"
+      ],
+      [
+        "brunch",
+        "早午餐",
+        "have brunch"
+      ]
+    ],
+    "chant": "早餐 breakfast，午餐 lunch，晚餐 dinner，早午餐 brunch。"
+  },
+  "fills": [
+    {
+      "sentence": "I have ___ at seven every day.",
+      "answer": "breakfast",
+      "hint": "早餐"
+    },
+    {
+      "sentence": "___ is the most important meal.",
+      "answer": "Breakfast",
+      "hint": "早餐"
+    },
+    {
+      "sentence": "She is having ___ now.",
+      "answer": "breakfast",
+      "hint": "早餐"
+    },
+    {
+      "sentence": "We had a big ___ together.",
+      "answer": "breakfast",
+      "hint": "早餐"
+    },
+    {
+      "sentence": "We have ___ at noon.",
+      "answer": "lunch",
+      "hint": "午餐"
+    }
+  ],
+  "review": [
+    "复述女孩吃早餐的画面",
+    "break + fast",
+    "三餐前不加冠词",
+    "区分 breakfast / lunch"
+  ],
+  "writeSample": "I have {{w}} at seven every day."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "classroom",
+  "ipaUK": "ˈklɑːsruːm",
+  "ipaUS": "ˈklæsruːm",
+  "pos": "n.",
+  "gloss": "教室",
+  "skin": {
+    "name": "教室",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "class（班级）+ room（房间）",
+    "origin": "上课用的房间",
+    "sense": "画面里教室里学生听课老师板书"
+  },
+  "scene": {
+    "main": "教室里学生坐在课桌前听课，老师站在黑板前讲解，桌椅整齐排列",
+    "sub": "上课用的房间",
+    "template": "classroom",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "classroom",
+      "p": "/ˈklɑːsruːm/",
+      "m": "教室"
+    },
+    {
+      "pos": "n.",
+      "w": "class",
+      "p": "/klɑːs/",
+      "m": "班级"
+    },
+    {
+      "pos": "n.",
+      "w": "room",
+      "p": "/ruːm/",
+      "m": "房间"
+    },
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    },
+    {
+      "pos": "n.",
+      "w": "blackboard",
+      "p": "/ˈblækbɔːd/",
+      "m": "黑板"
+    },
+    {
+      "pos": "n.",
+      "w": "desk",
+      "p": "/desk/",
+      "m": "课桌"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the classroom",
+      "meaning": "在教室里"
+    },
+    {
+      "pattern": "a big classroom",
+      "meaning": "大教室"
+    },
+    {
+      "pattern": "classroom activities",
+      "meaning": "课堂活动"
+    },
+    {
+      "pattern": "classroom rules",
+      "meaning": "课堂规则"
+    },
+    {
+      "pattern": "go to the classroom",
+      "meaning": "去教室"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are thirty students in the {{w}}.",
+      "cn": "教室里有三十名学生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We clean the {{w}} every day.",
+      "cn": "我们每天打扫教室。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is on the second floor.",
+      "cn": "教室在二楼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She left her book in the {{w}}.",
+      "cn": "她把书落在教室里了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "class + room 合成",
+      "text": "教室是一个词 classroom。",
+      "wrong": "class room of students",
+      "right": "classroom"
+    },
+    {
+      "tip": "in the classroom 用 the",
+      "text": "在教室里用 in the classroom。",
+      "wrong": "in classroom studying",
+      "right": "in the classroom studying"
+    },
+    {
+      "tip": "与 class 区分",
+      "text": "class 是班级或课，classroom 是房间。",
+      "wrong": "in the class room",
+      "right": "in the classroom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "classroom",
+        "教室",
+        "in the classroom"
+      ],
+      [
+        "class",
+        "班级",
+        "in class"
+      ],
+      [
+        "school",
+        "学校",
+        "at school"
+      ],
+      [
+        "room",
+        "房间",
+        "a small room"
+      ],
+      [
+        "library",
+        "图书馆",
+        "in the library"
+      ]
+    ],
+    "chant": "教室 classroom，班级 class，学校 school，图书馆 library。"
+  },
+  "fills": [
+    {
+      "sentence": "There are thirty students in the ___.",
+      "answer": "classroom",
+      "hint": "教室"
+    },
+    {
+      "sentence": "We clean the ___ every day.",
+      "answer": "classroom",
+      "hint": "教室"
+    },
+    {
+      "sentence": "The ___ is on the second floor.",
+      "answer": "classroom",
+      "hint": "教室"
+    },
+    {
+      "sentence": "She left her book in the ___.",
+      "answer": "classroom",
+      "hint": "教室"
+    },
+    {
+      "sentence": "Please be quiet in ___.",
+      "answer": "class",
+      "hint": "课堂"
+    }
+  ],
+  "review": [
+    "复述教室听课板书的画面",
+    "class + room",
+    "in the classroom",
+    "区分 classroom / class"
+  ],
+  "writeSample": "There are thirty students in the {{w}}."
+}

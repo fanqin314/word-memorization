@@ -1,0 +1,204 @@
+{
+  "word": "tell",
+  "ipaUK": "tel",
+  "ipaUS": "tel",
+  "pos": "v.",
+  "gloss": "告诉 · 讲述",
+  "skin": {
+    "name": "告诉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tell（讲述）",
+    "origin": "把话传给别人",
+    "sense": "画面里妈妈坐着对站着的孩子说话"
+  },
+  "scene": {
+    "main": "客厅里妈妈坐在椅子上，对站在面前的孩子说话，孩子认真听着",
+    "sub": "把话传给别人",
+    "template": "tell",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "tell",
+      "p": "/tel/",
+      "m": "告诉"
+    },
+    {
+      "pos": "v.",
+      "w": "told",
+      "p": "/təʊld/",
+      "m": "告诉(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "teller",
+      "p": "/ˈtelə/",
+      "m": "讲述者"
+    },
+    {
+      "pos": "n.",
+      "w": "telling",
+      "p": "/ˈtelɪŋ/",
+      "m": "讲述"
+    },
+    {
+      "pos": "v.",
+      "w": "retell",
+      "p": "/ˌriːˈtel/",
+      "m": "复述"
+    },
+    {
+      "pos": "n.",
+      "w": "tale",
+      "p": "/teɪl/",
+      "m": "故事"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tell a story",
+      "meaning": "讲故事"
+    },
+    {
+      "pattern": "tell the truth",
+      "meaning": "说实话"
+    },
+    {
+      "pattern": "tell sb to do",
+      "meaning": "叫某人做"
+    },
+    {
+      "pattern": "tell apart",
+      "meaning": "区分"
+    },
+    {
+      "pattern": "tell a lie",
+      "meaning": "撒谎"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My mother will {{w}} me a story tonight.",
+      "cn": "妈妈今晚给我讲个故事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} me the truth.",
+      "cn": "请告诉我真相。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She told him to sit down.",
+      "cn": "她叫他坐下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} the twins apart?",
+      "cn": "你能区分这对双胞胎吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 told",
+      "text": "不规则变化 tell-told。",
+      "wrong": "telled me",
+      "right": "told me"
+    },
+    {
+      "tip": "结构是 tell sb sth",
+      "text": "告诉某人某事双宾语。",
+      "wrong": "tell to me a story",
+      "right": "tell me a story"
+    },
+    {
+      "tip": "tell a lie 是撒谎",
+      "text": "说谎用 tell a lie。",
+      "wrong": "say a lie",
+      "right": "tell a lie"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tell",
+        "告诉",
+        "tell me"
+      ],
+      [
+        "say",
+        "说",
+        "say something"
+      ],
+      [
+        "speak",
+        "讲话",
+        "speak to"
+      ],
+      [
+        "talk",
+        "交谈",
+        "talk with"
+      ],
+      [
+        "state",
+        "陈述",
+        "state the facts"
+      ]
+    ],
+    "chant": "告诉 tell，说 say，讲话 speak，交谈 talk，陈述 state。"
+  },
+  "fills": [
+    {
+      "sentence": "My mother will ___ me a story tonight.",
+      "answer": "tell",
+      "hint": "讲述"
+    },
+    {
+      "sentence": "Please ___ me the truth.",
+      "answer": "tell",
+      "hint": "告诉"
+    },
+    {
+      "sentence": "She ___ him to sit down.",
+      "answer": "told",
+      "hint": "告诉(过去式)"
+    },
+    {
+      "sentence": "Can you ___ the twins apart?",
+      "answer": "tell",
+      "hint": "区分"
+    },
+    {
+      "sentence": "He ___ a lie yesterday.",
+      "answer": "told",
+      "hint": "撒谎"
+    }
+  ],
+  "review": [
+    "复述妈妈对孩子说话的画面",
+    "tell-told 不规则",
+    "结构是 tell sb sth",
+    "区分 tell / say"
+  ],
+  "writeSample": "My mother will {{w}} me a story tonight."
+}

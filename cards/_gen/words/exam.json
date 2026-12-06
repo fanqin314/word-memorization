@@ -1,0 +1,204 @@
+{
+  "word": "exam",
+  "ipaUK": "ɪɡˈzæm",
+  "ipaUS": "ɪɡˈzæm",
+  "pos": "n.",
+  "gloss": "考试",
+  "skin": {
+    "name": "考试",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "exam（考试）",
+    "origin": "检验所学的方式",
+    "sense": "画面里学生们坐在课桌前考试，老师监考"
+  },
+  "scene": {
+    "main": "教室里学生们低头在课桌前答题，老师站在旁边监考，桌上摆着试卷",
+    "sub": "检验所学的方式",
+    "template": "exam",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "exam",
+      "p": "/ɪɡˈzæm/",
+      "m": "考试"
+    },
+    {
+      "pos": "n.",
+      "w": "examination",
+      "p": "/ɪɡˌzæmɪˈneɪʃn/",
+      "m": "考试"
+    },
+    {
+      "pos": "v.",
+      "w": "examine",
+      "p": "/ɪɡˈzæmɪn/",
+      "m": "检查"
+    },
+    {
+      "pos": "n.",
+      "w": "test",
+      "p": "/test/",
+      "m": "测验"
+    },
+    {
+      "pos": "n.",
+      "w": "quiz",
+      "p": "/kwɪz/",
+      "m": "小测"
+    },
+    {
+      "pos": "n.",
+      "w": "examiner",
+      "p": "/ɪɡˈzæmɪnə/",
+      "m": "考官"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take an exam",
+      "meaning": "参加考试"
+    },
+    {
+      "pattern": "pass an exam",
+      "meaning": "通过考试"
+    },
+    {
+      "pattern": "fail an exam",
+      "meaning": "考试不及格"
+    },
+    {
+      "pattern": "exam paper",
+      "meaning": "试卷"
+    },
+    {
+      "pattern": "final exam",
+      "meaning": "期末考试"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We have an {{w}} next Monday.",
+      "cn": "我们下周一有考试。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She studied hard for the {{w}}.",
+      "cn": "她为考试努力学习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please hand in your {{w}} paper.",
+      "cn": "请交试卷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He passed the {{w}} easily.",
+      "cn": "他轻松通过了考试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "exam 以元音开头用 an exam。",
+      "wrong": "a exam next Monday",
+      "right": "an exam next Monday"
+    },
+    {
+      "tip": "exam 是 examination 缩写",
+      "text": "正式说法是 examination。",
+      "wrong": "examination paper",
+      "right": "exam paper"
+    },
+    {
+      "tip": "参加考试用 take",
+      "text": "参加考试用 take an exam。",
+      "wrong": "do an exam in",
+      "right": "take an exam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exam",
+        "考试",
+        "take an exam"
+      ],
+      [
+        "test",
+        "测验",
+        "a short test"
+      ],
+      [
+        "quiz",
+        "小测",
+        "a quick quiz"
+      ],
+      [
+        "examination",
+        "考试",
+        "a written examination"
+      ],
+      [
+        "assessment",
+        "评估",
+        "a final assessment"
+      ]
+    ],
+    "chant": "考试 exam，测验 test，小测 quiz，评估 assessment。"
+  },
+  "fills": [
+    {
+      "sentence": "We have an ___ next Monday.",
+      "answer": "exam",
+      "hint": "考试"
+    },
+    {
+      "sentence": "She studied hard for the ___.",
+      "answer": "exam",
+      "hint": "考试"
+    },
+    {
+      "sentence": "Please hand in your ___ paper.",
+      "answer": "exam",
+      "hint": "试卷"
+    },
+    {
+      "sentence": "He passed the ___ easily.",
+      "answer": "exam",
+      "hint": "考试"
+    },
+    {
+      "sentence": "We had a short ___.",
+      "answer": "quiz",
+      "hint": "小测"
+    }
+  ],
+  "review": [
+    "复述学生答题老师监考的画面",
+    "元音前 an exam",
+    "take an exam",
+    "区分 exam / test"
+  ],
+  "writeSample": "We have an {{w}} next Monday."
+}

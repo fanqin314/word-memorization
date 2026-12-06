@@ -1,0 +1,204 @@
+{
+  "word": "contrast",
+  "ipaUK": "ˈkɒntrɑːst",
+  "ipaUS": "ˈkɑːntræst",
+  "pos": "n. · v.",
+  "gloss": "对比 · 反差",
+  "skin": {
+    "name": "对比",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "contra-（相反）+ st（站立）",
+    "origin": "两物对立地站着",
+    "sense": "画面里树林明暗分界处坐着黑猫"
+  },
+  "scene": {
+    "main": "林间小路一半洒满阳光一半落在阴影里，一只黑猫正坐在明暗交界处",
+    "sub": "两物对立地站着",
+    "template": "contrast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "contrast",
+      "p": "/ˈkɒntrɑːst/",
+      "m": "对比"
+    },
+    {
+      "pos": "v.",
+      "w": "contrast",
+      "p": "/kənˈtrɑːst/",
+      "m": "对比"
+    },
+    {
+      "pos": "adj.",
+      "w": "contrasting",
+      "p": "/kənˈtrɑːstɪŋ/",
+      "m": "对比鲜明的"
+    },
+    {
+      "pos": "adj.",
+      "w": "contrasty",
+      "p": "/ˈkɒntræsti/",
+      "m": "反差大的"
+    },
+    {
+      "pos": "n.",
+      "w": "contradiction",
+      "p": "/ˌkɒntrəˈdɪkʃn/",
+      "m": "矛盾"
+    },
+    {
+      "pos": "v.",
+      "w": "compare",
+      "p": "/kəmˈpeə/",
+      "m": "比较"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in contrast",
+      "meaning": "相比之下"
+    },
+    {
+      "pattern": "by contrast",
+      "meaning": "对比之下"
+    },
+    {
+      "pattern": "contrast with",
+      "meaning": "与…形成对比"
+    },
+    {
+      "pattern": "sharp contrast",
+      "meaning": "鲜明对比"
+    },
+    {
+      "pattern": "make a contrast",
+      "meaning": "形成对比"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two cities are in {{w}} in many ways.",
+      "cn": "这两座城市在很多方面形成对比。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "By {{w}}, the other plan is much cheaper.",
+      "cn": "相比之下，另一个方案便宜得多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The dark cat stands in {{w}} with the bright path.",
+      "cn": "黑猫与明亮的小路形成反差。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the two paintings carefully.",
+      "cn": "她仔细对比了两幅画。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词动词重音不同",
+      "text": "名词重音在前，动词在后。",
+      "wrong": "a CON-trast of colors",
+      "right": "a CONtrast of colors"
+    },
+    {
+      "tip": "搭配 with",
+      "text": "与…对比用 contrast with。",
+      "wrong": "contrast to the bright path",
+      "right": "contrast with the bright path"
+    },
+    {
+      "tip": "compare 与 contrast 不同",
+      "text": "compare 找相同，contrast 找不同。",
+      "wrong": "compare the differences",
+      "right": "contrast the differences"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "contrast",
+        "对比",
+        "in contrast"
+      ],
+      [
+        "compare",
+        "比较",
+        "compare with"
+      ],
+      [
+        "comparison",
+        "比较",
+        "make a comparison"
+      ],
+      [
+        "difference",
+        "差异",
+        "a big difference"
+      ],
+      [
+        "opposite",
+        "相反",
+        "the opposite of"
+      ]
+    ],
+    "chant": "对比 contrast，比较 compare，差异 difference，相反 opposite。"
+  },
+  "fills": [
+    {
+      "sentence": "The two cities are in ___ in many ways.",
+      "answer": "contrast",
+      "hint": "对比"
+    },
+    {
+      "sentence": "By ___, the other plan is much cheaper.",
+      "answer": "contrast",
+      "hint": "对比"
+    },
+    {
+      "sentence": "The dark cat stands in ___ with the bright path.",
+      "answer": "contrast",
+      "hint": "反差"
+    },
+    {
+      "sentence": "She ___ed the two paintings carefully.",
+      "answer": "contrasted",
+      "hint": "对比(过去式)"
+    },
+    {
+      "sentence": "There is a sharp ___ between them.",
+      "answer": "contrast",
+      "hint": "反差"
+    }
+  ],
+  "review": [
+    "复述黑猫坐在明暗交界处的画面",
+    "记 contra- 相反 + st 站",
+    "短语 in contrast",
+    "区分 contrast / compare"
+  ],
+  "writeSample": "The two cities are in {{w}} in many ways."
+}

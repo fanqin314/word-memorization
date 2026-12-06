@@ -1,0 +1,204 @@
+{
+  "word": "age",
+  "ipaUK": "eɪdʒ",
+  "ipaUS": "eɪdʒ",
+  "pos": "n. · v.",
+  "gloss": "年龄 · 时代",
+  "skin": {
+    "name": "年龄",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "age（年龄）",
+    "origin": "一个人活过的年数",
+    "sense": "画面里一家三口在户外跑步，不同年龄一起运动"
+  },
+  "scene": {
+    "main": "一家三口在阳光下的小路上慢跑，孩子、父母和老人各有不同年龄，一起享受运动",
+    "sub": "一个人活过的年数",
+    "template": "age",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "age",
+      "p": "/eɪdʒ/",
+      "m": "年龄"
+    },
+    {
+      "pos": "adj.",
+      "w": "aged",
+      "p": "/eɪdʒd/",
+      "m": "…岁的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ancient",
+      "p": "/ˈeɪnʃənt/",
+      "m": "古代的"
+    },
+    {
+      "pos": "n.",
+      "w": "teenager",
+      "p": "/ˈtiːneɪdʒə/",
+      "m": "青少年"
+    },
+    {
+      "pos": "n.",
+      "w": "agedness",
+      "p": "/ˈeɪdʒdnəs/",
+      "m": "高龄"
+    },
+    {
+      "pos": "v.",
+      "w": "ageing",
+      "p": "/ˈeɪdʒɪŋ/",
+      "m": "变老"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the age of",
+      "meaning": "在…岁时"
+    },
+    {
+      "pattern": "under age",
+      "meaning": "未成年"
+    },
+    {
+      "pattern": "age group",
+      "meaning": "年龄组"
+    },
+    {
+      "pattern": "for ages",
+      "meaning": "很久"
+    },
+    {
+      "pattern": "come of age",
+      "meaning": "成年"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He started school at the {{w}} of six.",
+      "cn": "他六岁开始上学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "People of all {{w}}s enjoy the park.",
+      "cn": "各个年龄段的人都喜欢这个公园。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is under {{w}}.",
+      "cn": "她还未成年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This custom dates back many {{w}}s.",
+      "cn": "这个习俗可追溯到许多年前。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at the age of 是固定搭配",
+      "text": "几岁用 at the age of。",
+      "wrong": "at age of six",
+      "right": "at the age of six"
+    },
+    {
+      "tip": "aged 放名词前",
+      "text": "…岁的是 aged，放在名词前。",
+      "wrong": "a six age boy",
+      "right": "a six-year-old boy"
+    },
+    {
+      "tip": "ageing 与 aging 都对",
+      "text": "英式 ageing，美式 aging。",
+      "wrong": "ageing is",
+      "right": "aging is"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "age",
+        "年龄",
+        "at the age of"
+      ],
+      [
+        "year",
+        "岁数",
+        "six years old"
+      ],
+      [
+        "era",
+        "时代",
+        "a new era"
+      ],
+      [
+        "period",
+        "时期",
+        "a long period"
+      ],
+      [
+        "generation",
+        "一代",
+        "a young generation"
+      ]
+    ],
+    "chant": "年龄 age，时代 era，时期 period，一代 generation。"
+  },
+  "fills": [
+    {
+      "sentence": "He started school at the ___ of six.",
+      "answer": "age",
+      "hint": "年龄"
+    },
+    {
+      "sentence": "People of all ___ enjoy the park.",
+      "answer": "ages",
+      "hint": "年龄段"
+    },
+    {
+      "sentence": "She is under ___.",
+      "answer": "age",
+      "hint": "未成年"
+    },
+    {
+      "sentence": "This custom dates back many ___.",
+      "answer": "ages",
+      "hint": "年代"
+    },
+    {
+      "sentence": "He is a six-year-old boy of young ___.",
+      "answer": "age",
+      "hint": "年龄"
+    }
+  ],
+  "review": [
+    "复述一家三口跑步的画面",
+    "at the age of 固定搭配",
+    "ageing/aging 都对",
+    "区分 age / era"
+  ],
+  "writeSample": "He started school at the {{w}} of six."
+}

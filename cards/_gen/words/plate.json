@@ -1,0 +1,204 @@
+{
+  "word": "plate",
+  "ipaUK": "pleɪt",
+  "ipaUS": "pleɪt",
+  "pos": "n.",
+  "gloss": "盘子 · 碟",
+  "skin": {
+    "name": "盘子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "plate（盘子）",
+    "origin": "扁平的盛物器皿",
+    "sense": "画面里女士端着装食物的盘子递给孩子"
+  },
+  "scene": {
+    "main": "女士端着一只盛好食物的盘子递给旁边的男孩，男孩伸手接过，盘中的饭菜清晰可见",
+    "sub": "扁平的盛物器皿",
+    "template": "plate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "plate",
+      "p": "/pleɪt/",
+      "m": "盘子"
+    },
+    {
+      "pos": "n.",
+      "w": "dish",
+      "p": "/dɪʃ/",
+      "m": "碟子"
+    },
+    {
+      "pos": "n.",
+      "w": "bowl",
+      "p": "/bəʊl/",
+      "m": "碗"
+    },
+    {
+      "pos": "n.",
+      "w": "saucer",
+      "p": "/ˈsɔːsə/",
+      "m": "茶碟"
+    },
+    {
+      "pos": "n.",
+      "w": "platter",
+      "p": "/ˈplætə/",
+      "m": "大浅盘"
+    },
+    {
+      "pos": "n.",
+      "w": "plateful",
+      "p": "/ˈpleɪtfʊl/",
+      "m": "一盘的量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a plate of",
+      "meaning": "一盘…"
+    },
+    {
+      "pattern": "on the plate",
+      "meaning": "在盘子里"
+    },
+    {
+      "pattern": "dinner plate",
+      "meaning": "餐盘"
+    },
+    {
+      "pattern": "plate of food",
+      "meaning": "一盘食物"
+    },
+    {
+      "pattern": "clean your plate",
+      "meaning": "吃光盘子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She handed him a {{w}} of food.",
+      "cn": "她递给他一盘食物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is some cake on the {{w}}.",
+      "cn": "盘子里有些蛋糕。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please pass me the {{w}}.",
+      "cn": "请把盘子递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ate a whole {{w}} of pasta.",
+      "cn": "他吃了一整盘意面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a plate of 一盘",
+      "text": "一盘食物用 a plate of food。",
+      "wrong": "a plate food",
+      "right": "a plate of food"
+    },
+    {
+      "tip": "plate 与 dish 区分",
+      "text": "plate 是平盘，dish 可指菜肴。",
+      "wrong": "a dish of cake",
+      "right": "a plate of cake"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个盘子是 a plate。",
+      "wrong": "two plate",
+      "right": "two plates"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "plate",
+        "盘子",
+        "a plate of"
+      ],
+      [
+        "dish",
+        "碟子",
+        "a deep dish"
+      ],
+      [
+        "bowl",
+        "碗",
+        "a bowl of soup"
+      ],
+      [
+        "saucer",
+        "茶碟",
+        "a cup and saucer"
+      ],
+      [
+        "tray",
+        "托盘",
+        "a metal tray"
+      ]
+    ],
+    "chant": "盘子 plate，碟子 dish，碗 bowl，托盘 tray。"
+  },
+  "fills": [
+    {
+      "sentence": "She handed him a ___ of food.",
+      "answer": "plate",
+      "hint": "盘子"
+    },
+    {
+      "sentence": "There is some cake on the ___.",
+      "answer": "plate",
+      "hint": "盘子"
+    },
+    {
+      "sentence": "Please pass me the ___.",
+      "answer": "plate",
+      "hint": "盘子"
+    },
+    {
+      "sentence": "He ate a whole ___ of pasta.",
+      "answer": "plate",
+      "hint": "盘"
+    },
+    {
+      "sentence": "She served soup in a ___.",
+      "answer": "bowl",
+      "hint": "碗"
+    }
+  ],
+  "review": [
+    "复述女士递盘子的画面",
+    "a plate of",
+    "plate 与 dish 区分",
+    "复数 plates"
+  ],
+  "writeSample": "She handed him a {{w}} of food."
+}

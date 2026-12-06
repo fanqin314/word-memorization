@@ -1,0 +1,204 @@
+{
+  "word": "mistake",
+  "ipaUK": "mɪˈsteɪk",
+  "ipaUS": "mɪˈsteɪk",
+  "pos": "n. · v.",
+  "gloss": "错误 · 弄错",
+  "skin": {
+    "name": "错误",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mis-（错）+ take（拿）",
+    "origin": "拿错了做法",
+    "sense": "画面里孩子低头写字，写错了答案"
+  },
+  "scene": {
+    "main": "孩子坐在桌前低头写字，写错了答案面露懊恼，正准备改正",
+    "sub": "拿错了做法",
+    "template": "mistake",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mistake",
+      "p": "/mɪˈsteɪk/",
+      "m": "错误"
+    },
+    {
+      "pos": "v.",
+      "w": "mistake",
+      "p": "/mɪˈsteɪk/",
+      "m": "弄错"
+    },
+    {
+      "pos": "n.",
+      "w": "error",
+      "p": "/ˈerə/",
+      "m": "误差"
+    },
+    {
+      "pos": "v.",
+      "w": "misunderstand",
+      "p": "/ˌmɪsʌndəˈstænd/",
+      "m": "误解"
+    },
+    {
+      "pos": "adj.",
+      "w": "mistaken",
+      "p": "/mɪˈsteɪkən/",
+      "m": "错误的"
+    },
+    {
+      "pos": "n.",
+      "w": "fault",
+      "p": "/fɔːlt/",
+      "m": "过错"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a mistake",
+      "meaning": "犯错误"
+    },
+    {
+      "pattern": "by mistake",
+      "meaning": "错误地"
+    },
+    {
+      "pattern": "correct a mistake",
+      "meaning": "改正错误"
+    },
+    {
+      "pattern": "a big mistake",
+      "meaning": "大错"
+    },
+    {
+      "pattern": "mistake for",
+      "meaning": "误认为"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I made a {{w}} in the answer.",
+      "cn": "我在答案里犯了个错。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone makes {{w}}s sometimes.",
+      "cn": "每个人有时都会犯错。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She took the book by {{w}}.",
+      "cn": "她错拿了那本书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ok her for her sister.",
+      "cn": "他把她误认成她姐姐。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "犯错用 make",
+      "text": "犯错误是 make a mistake。",
+      "wrong": "do a mistake",
+      "right": "make a mistake"
+    },
+    {
+      "tip": "过去式 mistook",
+      "text": "不规则 mistake-mistook-mistaken。",
+      "wrong": "mistaked the answer",
+      "right": "mistook the answer"
+    },
+    {
+      "tip": "by mistake 错误地",
+      "text": "无意做错用 by mistake。",
+      "wrong": "by a mistake",
+      "right": "by mistake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mistake",
+        "错误",
+        "make a mistake"
+      ],
+      [
+        "error",
+        "误差",
+        "a small error"
+      ],
+      [
+        "fault",
+        "过错",
+        "my fault"
+      ],
+      [
+        "slip",
+        "疏忽",
+        "a slip of the tongue"
+      ],
+      [
+        "wrong",
+        "错误的",
+        "the wrong answer"
+      ]
+    ],
+    "chant": "错误 mistake，误差 error，过错 fault，疏忽 slip。"
+  },
+  "fills": [
+    {
+      "sentence": "I made a ___ in the answer.",
+      "answer": "mistake",
+      "hint": "错误"
+    },
+    {
+      "sentence": "Everyone makes ___ sometimes.",
+      "answer": "mistakes",
+      "hint": "错误"
+    },
+    {
+      "sentence": "She took the book by ___.",
+      "answer": "mistake",
+      "hint": "错误地"
+    },
+    {
+      "sentence": "He ___ook her for her sister.",
+      "answer": "mist",
+      "hint": "误认(过去式)"
+    },
+    {
+      "sentence": "That was my ___.",
+      "answer": "fault",
+      "hint": "过错"
+    }
+  ],
+  "review": [
+    "复述孩子写错答案的画面",
+    "make a mistake",
+    "mistake-mistook-mistaken",
+    "区分 mistake / error"
+  ],
+  "writeSample": "I made a {{w}} in the answer."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "class",
+  "ipaUK": "klɑːs",
+  "ipaUS": "klæs",
+  "pos": "n.",
+  "gloss": "班级 · 课",
+  "skin": {
+    "name": "班级",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "class（班级）",
+    "origin": "一起上课的一群人",
+    "sense": "画面里教室里老师给学生们上课"
+  },
+  "scene": {
+    "main": "教室里老师站在前方讲课，学生们坐在课桌前听讲，桌上摆着书本",
+    "sub": "一起上课的一群人",
+    "template": "class",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "class",
+      "p": "/klɑːs/",
+      "m": "班级"
+    },
+    {
+      "pos": "n.",
+      "w": "lesson",
+      "p": "/ˈlesn/",
+      "m": "课"
+    },
+    {
+      "pos": "n.",
+      "w": "classroom",
+      "p": "/ˈklɑːsruːm/",
+      "m": "教室"
+    },
+    {
+      "pos": "n.",
+      "w": "classmate",
+      "p": "/ˈklɑːsmeɪt/",
+      "m": "同学"
+    },
+    {
+      "pos": "adj.",
+      "w": "classical",
+      "p": "/ˈklæsɪkl/",
+      "m": "古典的"
+    },
+    {
+      "pos": "n.",
+      "w": "classification",
+      "p": "/ˌklæsɪfɪˈkeɪʃn/",
+      "m": "分类"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in class",
+      "meaning": "在课堂上"
+    },
+    {
+      "pattern": "have a class",
+      "meaning": "上课"
+    },
+    {
+      "pattern": "class meeting",
+      "meaning": "班会"
+    },
+    {
+      "pattern": "after class",
+      "meaning": "课后"
+    },
+    {
+      "pattern": "class size",
+      "meaning": "班级人数"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We have an English {{w}} at nine.",
+      "cn": "我们九点有英语课。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please be quiet in {{w}}.",
+      "cn": "请在课堂上保持安静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts in five minutes.",
+      "cn": "课五分钟后开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is in Class Three.",
+      "cn": "她在三班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in class 不加冠词",
+      "text": "在课堂上用 in class。",
+      "wrong": "in the class studying",
+      "right": "in class studying"
+    },
+    {
+      "tip": "have a class 上课",
+      "text": "上课用 have a class。",
+      "wrong": "make a class",
+      "right": "have a class"
+    },
+    {
+      "tip": "classmate 是同学",
+      "text": "同学是 classmate。",
+      "wrong": "a class mate of mine",
+      "right": "a classmate of mine"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "class",
+        "课",
+        "have a class"
+      ],
+      [
+        "lesson",
+        "课",
+        "a English lesson"
+      ],
+      [
+        "course",
+        "课程",
+        "a long course"
+      ],
+      [
+        "classroom",
+        "教室",
+        "in the classroom"
+      ],
+      [
+        "grade",
+        "年级",
+        "in grade three"
+      ]
+    ],
+    "chant": "课 class，课程 course，教室 classroom，年级 grade。"
+  },
+  "fills": [
+    {
+      "sentence": "We have an English ___ at nine.",
+      "answer": "class",
+      "hint": "课"
+    },
+    {
+      "sentence": "Please be quiet in ___.",
+      "answer": "class",
+      "hint": "课堂"
+    },
+    {
+      "sentence": "The ___ starts in five minutes.",
+      "answer": "class",
+      "hint": "课"
+    },
+    {
+      "sentence": "She is in ___ Three.",
+      "answer": "Class",
+      "hint": "班级"
+    },
+    {
+      "sentence": "He is my ___.",
+      "answer": "classmate",
+      "hint": "同学"
+    }
+  ],
+  "review": [
+    "复述老师讲课学生听讲的画面",
+    "in class 不加冠词",
+    "have a class",
+    "区分 class / course"
+  ],
+  "writeSample": "We have an English {{w}} at nine."
+}

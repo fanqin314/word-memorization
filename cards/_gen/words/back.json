@@ -1,0 +1,204 @@
+{
+  "word": "back",
+  "ipaUK": "bæk",
+  "ipaUS": "bæk",
+  "pos": "n. · adv.",
+  "gloss": "背部 · 向后",
+  "skin": {
+    "name": "背部",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "back（背部）",
+    "origin": "身体朝后的那一面",
+    "sense": "画面里女人坐在椅子上露出背影"
+  },
+  "scene": {
+    "main": "女人侧对镜头坐在木椅上，露出安静的背影，背后是明亮的窗和植物",
+    "sub": "身体朝后的那一面",
+    "template": "back",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "back",
+      "p": "/bæk/",
+      "m": "背部"
+    },
+    {
+      "pos": "adv.",
+      "w": "back",
+      "p": "/bæk/",
+      "m": "回来"
+    },
+    {
+      "pos": "n.",
+      "w": "background",
+      "p": "/ˈbækɡraʊnd/",
+      "m": "背景"
+    },
+    {
+      "pos": "n.",
+      "w": "backpack",
+      "p": "/ˈbækpæk/",
+      "m": "背包"
+    },
+    {
+      "pos": "v.",
+      "w": "back up",
+      "p": "/bæk ʌp/",
+      "m": "支持"
+    },
+    {
+      "pos": "adj.",
+      "w": "backward",
+      "p": "/ˈbækwəd/",
+      "m": "向后的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the back",
+      "meaning": "在后面"
+    },
+    {
+      "pattern": "back and forth",
+      "meaning": "来回地"
+    },
+    {
+      "pattern": "go back",
+      "meaning": "回去"
+    },
+    {
+      "pattern": "back to school",
+      "meaning": "返校"
+    },
+    {
+      "pattern": "in the background",
+      "meaning": "在背景中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sat with her {{w}} to the window.",
+      "cn": "她背对窗户坐着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please go {{w}} to your seat.",
+      "cn": "请回到你的座位。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cat moved {{w}} and forth.",
+      "cn": "猫来回走动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stood at the {{w}} of the room.",
+      "cn": "他站在房间后面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "back 可作名词和副词",
+      "text": "背部和回来说是同形。",
+      "wrong": "at back of the room",
+      "right": "at the back of the room"
+    },
+    {
+      "tip": "back and forth 固定搭配",
+      "text": "来回地是 back and forth。",
+      "wrong": "back and front",
+      "right": "back and forth"
+    },
+    {
+      "tip": "backpack 是背包",
+      "text": "背包是一个词 backpack。",
+      "wrong": "back pack on my back",
+      "right": "backpack"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "back",
+        "背部",
+        "at the back"
+      ],
+      [
+        "behind",
+        "在后面",
+        "behind the chair"
+      ],
+      [
+        "rear",
+        "后部",
+        "the rear of"
+      ],
+      [
+        "foreground",
+        "前景",
+        "in the foreground"
+      ],
+      [
+        "background",
+        "背景",
+        "in the background"
+      ]
+    ],
+    "chant": "背部 back，在后面 behind，后部 rear，背景 background。"
+  },
+  "fills": [
+    {
+      "sentence": "She sat with her ___ to the window.",
+      "answer": "back",
+      "hint": "背部"
+    },
+    {
+      "sentence": "Please go ___ to your seat.",
+      "answer": "back",
+      "hint": "回去"
+    },
+    {
+      "sentence": "The cat moved ___ and forth.",
+      "answer": "back",
+      "hint": "来回"
+    },
+    {
+      "sentence": "He stood at the ___ of the room.",
+      "answer": "back",
+      "hint": "后面"
+    },
+    {
+      "sentence": "There is a tree in the ___.",
+      "answer": "background",
+      "hint": "背景"
+    }
+  ],
+  "review": [
+    "复述女人露背影的画面",
+    "back 名副同形",
+    "back and forth 来回",
+    "区分 back / behind"
+  ],
+  "writeSample": "She sat with her {{w}} to the window."
+}

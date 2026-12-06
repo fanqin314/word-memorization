@@ -1,0 +1,204 @@
+{
+  "word": "evolve",
+  "ipaUK": "ɪˈvɒlv",
+  "ipaUS": "ɪˈvɑːlv",
+  "pos": "v.",
+  "gloss": "进化 · 演变",
+  "skin": {
+    "name": "进化",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "e-（向外）+ volve（滚动）",
+    "origin": "向外一步步展开",
+    "sense": "画面里山丘上的箭头象征一步步演化"
+  },
+  "scene": {
+    "main": "起伏的山丘上一条曲线箭头向前延伸，像生命沿着时间一步步演化",
+    "sub": "向外一步步展开",
+    "template": "evolve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "evolve",
+      "p": "/ɪˈvɒlv/",
+      "m": "进化"
+    },
+    {
+      "pos": "n.",
+      "w": "evolution",
+      "p": "/ˌiːvəˈluːʃn/",
+      "m": "进化"
+    },
+    {
+      "pos": "adj.",
+      "w": "evolutionary",
+      "p": "/ˌiːvəˈluːʃnri/",
+      "m": "进化的"
+    },
+    {
+      "pos": "v.",
+      "w": "evolved",
+      "p": "/ɪˈvɒlvd/",
+      "m": "进化(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "evolvement",
+      "p": "/ɪˈvɒlvmənt/",
+      "m": "演化"
+    },
+    {
+      "pos": "v.",
+      "w": "involve",
+      "p": "/ɪnˈvɒlv/",
+      "m": "涉及"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "evolve into",
+      "meaning": "演变成"
+    },
+    {
+      "pattern": "evolve from",
+      "meaning": "从…演化"
+    },
+    {
+      "pattern": "slowly evolve",
+      "meaning": "慢慢演变"
+    },
+    {
+      "pattern": "evolve over time",
+      "meaning": "随时间演变"
+    },
+    {
+      "pattern": "continually evolve",
+      "meaning": "不断演进"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small ideas can {{w}} into big changes.",
+      "cn": "小想法能演变成大改变。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our plan will {{w}} as we learn more.",
+      "cn": "随着了解更多，我们的计划会逐步演变。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Birds are thought to {{w}} from dinosaurs.",
+      "cn": "鸟类被认为由恐龙进化而来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The industry has {{w}}d rapidly.",
+      "cn": "这个行业迅速发展演变。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配 into / from",
+      "text": "演变成用 into，源自用 from。",
+      "wrong": "evolve to a big change",
+      "right": "evolve into a big change"
+    },
+    {
+      "tip": "名词是 evolution",
+      "text": "进化名词是 evolution。",
+      "wrong": "the evolve of species",
+      "right": "the evolution of species"
+    },
+    {
+      "tip": "别和 involve 混",
+      "text": "evolve 是演化，involve 是涉及。",
+      "wrong": "involve into",
+      "right": "evolve into"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "evolve",
+        "进化",
+        "evolve into"
+      ],
+      [
+        "develop",
+        "发展",
+        "develop into"
+      ],
+      [
+        "grow",
+        "成长",
+        "grow into"
+      ],
+      [
+        "change",
+        "改变",
+        "change into"
+      ],
+      [
+        "transform",
+        "转变",
+        "transform into"
+      ]
+    ],
+    "chant": "进化 evolve，发展 develop，成长 grow，转变 transform。"
+  },
+  "fills": [
+    {
+      "sentence": "Small ideas can ___ into big changes.",
+      "answer": "evolve",
+      "hint": "演变"
+    },
+    {
+      "sentence": "Birds are thought to ___ from dinosaurs.",
+      "answer": "evolve",
+      "hint": "进化"
+    },
+    {
+      "sentence": "Our plan will ___ as we learn more.",
+      "answer": "evolve",
+      "hint": "演变"
+    },
+    {
+      "sentence": "The industry has ___d rapidly.",
+      "answer": "evolved",
+      "hint": "演变(过去式)"
+    },
+    {
+      "sentence": "Life ___d over millions of years.",
+      "answer": "evolved",
+      "hint": "进化(过去式)"
+    }
+  ],
+  "review": [
+    "复述山丘箭头的演化画面",
+    "记 e- 向外 + volve 滚",
+    "搭配 evolve into/from",
+    "区分 evolve / involve"
+  ],
+  "writeSample": "Small ideas can {{w}} into big changes."
+}

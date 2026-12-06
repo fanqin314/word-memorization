@@ -1,0 +1,204 @@
+{
+  "word": "company",
+  "ipaUK": "ˈkʌmpəni",
+  "ipaUS": "ˈkʌmpəni",
+  "pos": "n.",
+  "gloss": "陪伴 · 公司",
+  "skin": {
+    "name": "陪伴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "com-（共同）+ pany（面包）",
+    "origin": "一起分面包的人",
+    "sense": "画面里街边咖啡座人们相伴而坐"
+  },
+  "scene": {
+    "main": "街边咖啡座里人们三三两两坐在一起聊天， bicycle 停在旁边，彼此相伴",
+    "sub": "一起分面包的人",
+    "template": "company",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "company",
+      "p": "/ˈkʌmpəni/",
+      "m": "陪伴"
+    },
+    {
+      "pos": "n.",
+      "w": "company",
+      "p": "/ˈkʌmpəni/",
+      "m": "公司"
+    },
+    {
+      "pos": "n.",
+      "w": "companion",
+      "p": "/kəmˈpæniən/",
+      "m": "同伴"
+    },
+    {
+      "pos": "v.",
+      "w": "accompany",
+      "p": "/əˈkʌmpəni/",
+      "m": "陪伴"
+    },
+    {
+      "pos": "n.",
+      "w": "corporation",
+      "p": "/ˌkɔːpəˈreɪʃn/",
+      "m": "公司"
+    },
+    {
+      "pos": "adj.",
+      "w": "companionable",
+      "p": "/kəmˈpæniənəbl/",
+      "m": "友善的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep sb company",
+      "meaning": "陪伴某人"
+    },
+    {
+      "pattern": "in company with",
+      "meaning": "与…一起"
+    },
+    {
+      "pattern": "a software company",
+      "meaning": "软件公司"
+    },
+    {
+      "pattern": "enjoy sb's company",
+      "meaning": "喜欢与某人相处"
+    },
+    {
+      "pattern": "company policy",
+      "meaning": "公司政策"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I kept her {{w}} while she was ill.",
+      "cn": "她生病时我陪着她。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He works for a big {{w}}.",
+      "cn": "他在一家大公司工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I enjoy your {{w}}.",
+      "cn": "我喜欢和你相处。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We sat in the cafe in {{w}}.",
+      "cn": "我们相伴坐在咖啡馆里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"陪伴\"不可数",
+      "text": "陪伴是抽象名词，不加 a。",
+      "wrong": "a company of her",
+      "right": "keep her company"
+    },
+    {
+      "tip": "公司可数",
+      "text": "一家公司是 a company。",
+      "wrong": "a company of three people",
+      "right": "a company"
+    },
+    {
+      "tip": "accompany 是动词",
+      "text": "陪伴动词是 accompany。",
+      "wrong": "accompany with her",
+      "right": "accompany her"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "company",
+        "陪伴",
+        "keep company"
+      ],
+      [
+        "companion",
+        "同伴",
+        "a good companion"
+      ],
+      [
+        "friend",
+        "朋友",
+        "a close friend"
+      ],
+      [
+        "corporation",
+        "公司",
+        "a big corporation"
+      ],
+      [
+        "business",
+        "生意",
+        "do business"
+      ]
+    ],
+    "chant": "陪伴 company，同伴 companion，朋友 friend，公司 corporation。"
+  },
+  "fills": [
+    {
+      "sentence": "I kept her ___ while she was ill.",
+      "answer": "company",
+      "hint": "陪伴"
+    },
+    {
+      "sentence": "He works for a big ___.",
+      "answer": "company",
+      "hint": "公司"
+    },
+    {
+      "sentence": "I enjoy your ___.",
+      "answer": "company",
+      "hint": "相处"
+    },
+    {
+      "sentence": "We sat in the cafe in ___.",
+      "answer": "company",
+      "hint": "相伴"
+    },
+    {
+      "sentence": "She is a pleasant ___.",
+      "answer": "companion",
+      "hint": "同伴"
+    }
+  ],
+  "review": [
+    "复述咖啡座人们相伴的画面",
+    "com- 共同 + pany 面包",
+    "陪伴不可数 公司可数",
+    "区分 company / companion"
+  ],
+  "writeSample": "I kept her {{w}} while she was ill."
+}

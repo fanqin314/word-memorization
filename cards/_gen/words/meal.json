@@ -1,0 +1,204 @@
+{
+  "word": "meal",
+  "ipaUK": "miːl",
+  "ipaUS": "miːl",
+  "pos": "n.",
+  "gloss": "一餐 · 饭",
+  "skin": {
+    "name": "一餐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "meal（一餐）",
+    "origin": "一次吃东西的场合",
+    "sense": "画面里一家人围桌共享丰盛晚餐"
+  },
+  "scene": {
+    "main": "一家人围坐在餐桌旁，桌上摆着热气腾腾的饭菜，大家共享一顿愉快的晚餐",
+    "sub": "一次吃东西的场合",
+    "template": "meal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早餐"
+    },
+    {
+      "pos": "n.",
+      "w": "lunch",
+      "p": "/lʌntʃ/",
+      "m": "午餐"
+    },
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə/",
+      "m": "晚餐"
+    },
+    {
+      "pos": "n.",
+      "w": "menu",
+      "p": "/ˈmenjuː/",
+      "m": "菜单"
+    },
+    {
+      "pos": "n.",
+      "w": "cooking",
+      "p": "/ˈkʊkɪŋ/",
+      "m": "烹饪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a meal",
+      "meaning": "吃一顿饭"
+    },
+    {
+      "pattern": "three meals a day",
+      "meaning": "一日三餐"
+    },
+    {
+      "pattern": "a big meal",
+      "meaning": "一顿大餐"
+    },
+    {
+      "pattern": "meal time",
+      "meaning": "用餐时间"
+    },
+    {
+      "pattern": "cook a meal",
+      "meaning": "做饭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a big {{w}} together.",
+      "cn": "我们一起吃了一顿丰盛的饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Breakfast is the most important {{w}}.",
+      "cn": "早餐是最重要的一餐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Dinner is the main {{w}} of the day.",
+      "cn": "晚餐是一天中的主餐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She cooked a quick {{w}}.",
+      "cn": "她快速做了一顿饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "have a meal 吃一顿饭",
+      "text": "吃饭用 have a meal。",
+      "wrong": "eat a meal to",
+      "right": "have a meal"
+    },
+    {
+      "tip": "meal 与 food 区分",
+      "text": "meal 是一餐，food 是食物。",
+      "wrong": "a food of three",
+      "right": "a meal of three"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一顿饭是 a meal。",
+      "wrong": "three meal a day",
+      "right": "three meals a day"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "meal",
+        "一餐",
+        "have a meal"
+      ],
+      [
+        "food",
+        "食物",
+        "some food"
+      ],
+      [
+        "dish",
+        "一道菜",
+        "a tasty dish"
+      ],
+      [
+        "breakfast",
+        "早餐",
+        "at breakfast"
+      ],
+      [
+        "snack",
+        "零食",
+        "a quick snack"
+      ]
+    ],
+    "chant": "一餐 meal，食物 food，一道菜 dish，早餐 breakfast。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a big ___ together.",
+      "answer": "meal",
+      "hint": "一餐"
+    },
+    {
+      "sentence": "Breakfast is the most important ___.",
+      "answer": "meal",
+      "hint": "餐"
+    },
+    {
+      "sentence": "Dinner is the main ___ of the day.",
+      "answer": "meal",
+      "hint": "餐"
+    },
+    {
+      "sentence": "She cooked a quick ___.",
+      "answer": "meal",
+      "hint": "饭"
+    },
+    {
+      "sentence": "We have three ___ a day.",
+      "answer": "meals",
+      "hint": "餐"
+    }
+  ],
+  "review": [
+    "复述一家人围桌吃饭的画面",
+    "have a meal",
+    "meal 可数",
+    "区分 meal / food"
+  ],
+  "writeSample": "We had a big {{w}} together."
+}

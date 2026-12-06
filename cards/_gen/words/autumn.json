@@ -1,0 +1,204 @@
+{
+  "word": "autumn",
+  "ipaUK": "ˈɔːtəm",
+  "ipaUS": "ˈɔːtəm",
+  "pos": "n.",
+  "gloss": "秋天",
+  "skin": {
+    "name": "秋天",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "autumn（秋天）",
+    "origin": "一年中收获的季节",
+    "sense": "画面里秋叶满地，女士在公园漫步"
+  },
+  "scene": {
+    "main": "公园的小路上铺满金黄的落叶，女士穿着外套漫步，树梢泛着秋日暖色",
+    "sub": "一年中收获的季节",
+    "template": "autumn",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "autumn",
+      "p": "/ˈɔːtəm/",
+      "m": "秋天"
+    },
+    {
+      "pos": "n.",
+      "w": "fall",
+      "p": "/fɔːl/",
+      "m": "秋天"
+    },
+    {
+      "pos": "n.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "春天"
+    },
+    {
+      "pos": "n.",
+      "w": "summer",
+      "p": "/ˈsʌmə/",
+      "m": "夏天"
+    },
+    {
+      "pos": "n.",
+      "w": "winter",
+      "p": "/ˈwɪntə/",
+      "m": "冬天"
+    },
+    {
+      "pos": "adj.",
+      "w": "autumnal",
+      "p": "/ɔːˈtʌmnəl/",
+      "m": "秋天的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in autumn",
+      "meaning": "在秋天"
+    },
+    {
+      "pattern": "autumn leaves",
+      "meaning": "秋叶"
+    },
+    {
+      "pattern": "early autumn",
+      "meaning": "初秋"
+    },
+    {
+      "pattern": "autumn wind",
+      "meaning": "秋风"
+    },
+    {
+      "pattern": "autumn harvest",
+      "meaning": "秋收"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} is my favourite season.",
+      "cn": "秋天是我最喜欢的季节。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} leaves turn gold.",
+      "cn": "秋叶变成金色。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is cool in {{w}}.",
+      "cn": "秋天天气凉爽。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went hiking last {{w}}.",
+      "cn": "去年秋天我们去远足了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "autumn 与 fall",
+      "text": "英式 autumn，美式 fall。",
+      "wrong": "in fall leaves",
+      "right": "in autumn leaves"
+    },
+    {
+      "tip": "季节前不加冠词泛指",
+      "text": "在秋天用 in autumn。",
+      "wrong": "in the autumn every year",
+      "right": "in autumn every year"
+    },
+    {
+      "tip": "autumnal 是形容词",
+      "text": "秋天的是 autumnal。",
+      "wrong": "an autumn feel",
+      "right": "an autumnal feel"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "autumn",
+        "秋天",
+        "in autumn"
+      ],
+      [
+        "fall",
+        "秋天",
+        "in fall"
+      ],
+      [
+        "spring",
+        "春天",
+        "in spring"
+      ],
+      [
+        "summer",
+        "夏天",
+        "in summer"
+      ],
+      [
+        "winter",
+        "冬天",
+        "in winter"
+      ]
+    ],
+    "chant": "秋天 autumn，春天 spring，夏天 summer，冬天 winter。"
+  },
+  "fills": [
+    {
+      "sentence": "___ is my favourite season.",
+      "answer": "Autumn",
+      "hint": "秋天"
+    },
+    {
+      "sentence": "The ___ leaves turn gold.",
+      "answer": "autumn",
+      "hint": "秋天"
+    },
+    {
+      "sentence": "It is cool in ___.",
+      "answer": "autumn",
+      "hint": "秋天"
+    },
+    {
+      "sentence": "We went hiking last ___.",
+      "answer": "autumn",
+      "hint": "秋天"
+    },
+    {
+      "sentence": "It was an ___al evening.",
+      "answer": "autumn",
+      "hint": "秋天的"
+    }
+  ],
+  "review": [
+    "复述秋叶满地的画面",
+    "autumn 英式 fall 美式",
+    "in autumn",
+    "区分 autumn / fall"
+  ],
+  "writeSample": "{{w}} is my favourite season."
+}

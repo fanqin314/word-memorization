@@ -1,0 +1,204 @@
+{
+  "word": "middle",
+  "ipaUK": "ˈmɪdl",
+  "ipaUS": "ˈmɪdl",
+  "pos": "n. · adj.",
+  "gloss": "中间 · 中央",
+  "skin": {
+    "name": "中间",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mid（中间）+ dle",
+    "origin": "处在两端之间的位置",
+    "sense": "画面里走廊尽头摆着一张长椅，位于正中"
+  },
+  "scene": {
+    "main": "一条明亮的走廊向远处延伸，一张长椅正摆在走廊的中间位置，两侧对称",
+    "sub": "处在两端之间的位置",
+    "template": "middle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "middle",
+      "p": "/ˈmɪdl/",
+      "m": "中间"
+    },
+    {
+      "pos": "n.",
+      "w": "center",
+      "p": "/ˈsentə/",
+      "m": "中心"
+    },
+    {
+      "pos": "adj.",
+      "w": "mid",
+      "p": "/mɪd/",
+      "m": "中间的"
+    },
+    {
+      "pos": "n.",
+      "w": "midpoint",
+      "p": "/ˈmɪdpɔɪnt/",
+      "m": "中点"
+    },
+    {
+      "pos": "n.",
+      "w": "midnight",
+      "p": "/ˈmɪdnaɪt/",
+      "m": "午夜"
+    },
+    {
+      "pos": "adj.",
+      "w": "medial",
+      "p": "/ˈmiːdiəl/",
+      "m": "中央的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the middle of",
+      "meaning": "在…中间"
+    },
+    {
+      "pattern": "middle school",
+      "meaning": "中学"
+    },
+    {
+      "pattern": "middle age",
+      "meaning": "中年"
+    },
+    {
+      "pattern": "right in the middle",
+      "meaning": "正中间"
+    },
+    {
+      "pattern": "middle of the night",
+      "meaning": "半夜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bench is in the {{w}} of the hall.",
+      "cn": "长椅在大厅中间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She stood in the {{w}} of the room.",
+      "cn": "她站在房间中央。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It happened in the {{w}} of the night.",
+      "cn": "这事发生在半夜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is in {{w}} school now.",
+      "cn": "他现在上中学。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the middle of 固定搭配",
+      "text": "在…中间用 in the middle of。",
+      "wrong": "in middle of the room",
+      "right": "in the middle of the room"
+    },
+    {
+      "tip": "middle 与 center 略不同",
+      "text": "middle 指中间段，center 指中心点。",
+      "wrong": "the center of a line",
+      "right": "the middle of a line"
+    },
+    {
+      "tip": "middle school 是中学",
+      "text": "中学是 middle school。",
+      "wrong": "middle school student",
+      "right": "a middle school student"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "middle",
+        "中间",
+        "in the middle"
+      ],
+      [
+        "center",
+        "中心",
+        "the center of"
+      ],
+      [
+        "midpoint",
+        "中点",
+        "at the midpoint"
+      ],
+      [
+        "edge",
+        "边缘",
+        "at the edge"
+      ],
+      [
+        "side",
+        "旁边",
+        "on the side"
+      ]
+    ],
+    "chant": "中间 middle，中心 center，边缘 edge，旁边 side。"
+  },
+  "fills": [
+    {
+      "sentence": "The bench is in the ___ of the hall.",
+      "answer": "middle",
+      "hint": "中间"
+    },
+    {
+      "sentence": "She stood in the ___ of the room.",
+      "answer": "middle",
+      "hint": "中央"
+    },
+    {
+      "sentence": "It happened in the ___ of the night.",
+      "answer": "middle",
+      "hint": "半夜"
+    },
+    {
+      "sentence": "He is in ___ school now.",
+      "answer": "middle",
+      "hint": "中学"
+    },
+    {
+      "sentence": "The ___ of the circle is here.",
+      "answer": "center",
+      "hint": "中心"
+    }
+  ],
+  "review": [
+    "复述走廊中央长椅的画面",
+    "in the middle of",
+    "middle / center 略不同",
+    "区分 middle / edge"
+  ],
+  "writeSample": "The bench is in the {{w}} of the hall."
+}

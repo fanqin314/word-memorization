@@ -1,0 +1,204 @@
+{
+  "word": "change",
+  "ipaUK": "tʃeɪndʒ",
+  "ipaUS": "tʃeɪndʒ",
+  "pos": "v. · n.",
+  "gloss": "改变 · 零钱",
+  "skin": {
+    "name": "改变",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "change（改变）",
+    "origin": "交换位置变成另一番模样",
+    "sense": "画面里女士在花园重新栽种花草"
+  },
+  "scene": {
+    "main": "女士蹲在花园里把一株植物重新栽进花盆，动手让花圃换了模样",
+    "sub": "交换位置变成另一番模样",
+    "template": "change",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "改变"
+    },
+    {
+      "pos": "n.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "变化"
+    },
+    {
+      "pos": "adj.",
+      "w": "changeable",
+      "p": "/ˈtʃeɪndʒəbl/",
+      "m": "多变的"
+    },
+    {
+      "pos": "n.",
+      "w": "exchange",
+      "p": "/ɪksˈtʃeɪndʒ/",
+      "m": "交换"
+    },
+    {
+      "pos": "v.",
+      "w": "changeable",
+      "p": "/ˈtʃeɪndʒəbl/",
+      "m": "可变"
+    },
+    {
+      "pos": "n.",
+      "w": "changing",
+      "p": "/ˈtʃeɪndʒɪŋ/",
+      "m": "变化"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "change into",
+      "meaning": "变成"
+    },
+    {
+      "pattern": "change from",
+      "meaning": "从…改变"
+    },
+    {
+      "pattern": "change one's mind",
+      "meaning": "改变主意"
+    },
+    {
+      "pattern": "for a change",
+      "meaning": "换换花样"
+    },
+    {
+      "pattern": "change over",
+      "meaning": "转变"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She decided to {{w}} her hairstyle.",
+      "cn": "她决定改变发型。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} our plan a little.",
+      "cn": "我们应该稍微改一下计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Here is your {{w}}, sir.",
+      "cn": "先生，这是找您的零钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The weather may {{w}} soon.",
+      "cn": "天气可能很快变化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "change into 变成",
+      "text": "变成某物用 change into。",
+      "wrong": "change to a butterfly",
+      "right": "change into a butterfly"
+    },
+    {
+      "tip": "零钱不可数",
+      "text": "零钱 change 不可数。",
+      "wrong": "a change in my pocket",
+      "right": "some change in my pocket"
+    },
+    {
+      "tip": "changeable 是多变的",
+      "text": "多变的用 changeable。",
+      "wrong": "a change weather",
+      "right": "changeable weather"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "change",
+        "改变",
+        "change a plan"
+      ],
+      [
+        "alter",
+        "改动",
+        "alter the design"
+      ],
+      [
+        "vary",
+        "变化",
+        "vary slightly"
+      ],
+      [
+        "exchange",
+        "交换",
+        "exchange gifts"
+      ],
+      [
+        "transform",
+        "转变",
+        "transform into"
+      ]
+    ],
+    "chant": "改变 change，改动 alter，变化 vary，交换 exchange。"
+  },
+  "fills": [
+    {
+      "sentence": "She decided to ___ her hairstyle.",
+      "answer": "change",
+      "hint": "改变"
+    },
+    {
+      "sentence": "We should ___ our plan a little.",
+      "answer": "change",
+      "hint": "改动"
+    },
+    {
+      "sentence": "Here is your ___, sir.",
+      "answer": "change",
+      "hint": "零钱"
+    },
+    {
+      "sentence": "The weather may ___ soon.",
+      "answer": "change",
+      "hint": "变化"
+    },
+    {
+      "sentence": "It is a ___ day.",
+      "answer": "changeable",
+      "hint": "多变的"
+    }
+  ],
+  "review": [
+    "复述女士重新栽花的画面",
+    "change 动名同形",
+    "零钱不可数",
+    "区分 change / alter"
+  ],
+  "writeSample": "She decided to {{w}} her hairstyle."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "study",
+  "ipaUK": "ˈstʌdi",
+  "ipaUS": "ˈstʌdi",
+  "pos": "v. · n.",
+  "gloss": "学习 · 书房",
+  "skin": {
+    "name": "学习",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "study（学习）",
+    "origin": "专注读书钻研",
+    "sense": "画面里女士伏案读书写字，认真钻研"
+  },
+  "scene": {
+    "main": "女士坐在书桌前一手托腮一手写字，面前摊开书本，神情专注地钻研",
+    "sub": "专注读书钻研",
+    "template": "study",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "study",
+      "p": "/ˈstʌdi/",
+      "m": "学习"
+    },
+    {
+      "pos": "n.",
+      "w": "study",
+      "p": "/ˈstʌdi/",
+      "m": "书房"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "n.",
+      "w": "studies",
+      "p": "/ˈstʌdiz/",
+      "m": "学业"
+    },
+    {
+      "pos": "adj.",
+      "w": "studious",
+      "p": "/ˈstjuːdiəs/",
+      "m": "好学的"
+    },
+    {
+      "pos": "v.",
+      "w": "learn",
+      "p": "/lɜːn/",
+      "m": "学会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "study hard",
+      "meaning": "努力学习"
+    },
+    {
+      "pattern": "study for an exam",
+      "meaning": "备考"
+    },
+    {
+      "pattern": "study English",
+      "meaning": "学英语"
+    },
+    {
+      "pattern": "a study room",
+      "meaning": "书房"
+    },
+    {
+      "pattern": "study abroad",
+      "meaning": "出国留学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She likes to {{w}} by the window.",
+      "cn": "她喜欢在窗边学习。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} English every day.",
+      "cn": "我们每天学英语。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is in his {{w}} now.",
+      "cn": "他现在在书房。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ied all night for the test.",
+      "cn": "他们为考试通宵学习。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "第三人称 studies",
+      "text": "study 三单去 y 加 ies。",
+      "wrong": "studys English",
+      "right": "studies English"
+    },
+    {
+      "tip": "过去式 studied",
+      "text": "规则变化 studied。",
+      "wrong": "studyied all night",
+      "right": "studied all night"
+    },
+    {
+      "tip": "study 与 learn 区分",
+      "text": "study 是学习过程，learn 是学会结果。",
+      "wrong": "learn English hard",
+      "right": "study English hard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "study",
+        "学习",
+        "study hard"
+      ],
+      [
+        "learn",
+        "学会",
+        "learn a skill"
+      ],
+      [
+        "read",
+        "阅读",
+        "read a book"
+      ],
+      [
+        "revise",
+        "复习",
+        "revise lessons"
+      ],
+      [
+        "research",
+        "研究",
+        "research a topic"
+      ]
+    ],
+    "chant": "学习 study，学会 learn，阅读 read，复习 revise。"
+  },
+  "fills": [
+    {
+      "sentence": "She likes to ___ by the window.",
+      "answer": "study",
+      "hint": "学习"
+    },
+    {
+      "sentence": "We ___ English every day.",
+      "answer": "study",
+      "hint": "学习"
+    },
+    {
+      "sentence": "He is in his ___ now.",
+      "answer": "study",
+      "hint": "书房"
+    },
+    {
+      "sentence": "They ___ied all night for the test.",
+      "answer": "stud",
+      "hint": "学习(过去式)"
+    },
+    {
+      "sentence": "She ___ies hard.",
+      "answer": "stud",
+      "hint": "学习(三单)"
+    }
+  ],
+  "review": [
+    "复述女士伏案钻研的画面",
+    "三单 studies 过去 studied",
+    "study 是过程 learn 是结果",
+    "区分 study / learn"
+  ],
+  "writeSample": "She likes to {{w}} by the window."
+}

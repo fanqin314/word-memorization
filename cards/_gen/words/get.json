@@ -1,0 +1,204 @@
+{
+  "word": "get",
+  "ipaUK": "ɡet",
+  "ipaUS": "ɡet",
+  "pos": "v.",
+  "gloss": "得到 · 变得",
+  "skin": {
+    "name": "得到",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "get（得到）",
+    "origin": "拿到手的东西",
+    "sense": "画面里女孩递东西给坐着的老人"
+  },
+  "scene": {
+    "main": "女孩把一杯水递给坐在椅子上的老人，老人伸手接过，得到所需的帮助",
+    "sub": "拿到手的东西",
+    "template": "get",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "get",
+      "p": "/ɡet/",
+      "m": "得到"
+    },
+    {
+      "pos": "v.",
+      "w": "got",
+      "p": "/ɡɒt/",
+      "m": "得到(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "gotten",
+      "p": "/ˈɡɒtn/",
+      "m": "得到(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "getting",
+      "p": "/ˈɡetɪŋ/",
+      "m": "得到"
+    },
+    {
+      "pos": "v.",
+      "w": "gain",
+      "p": "/ɡeɪn/",
+      "m": "获得"
+    },
+    {
+      "pos": "v.",
+      "w": "obtain",
+      "p": "/əbˈteɪn/",
+      "m": "取得"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "get up",
+      "meaning": "起床"
+    },
+    {
+      "pattern": "get to",
+      "meaning": "到达"
+    },
+    {
+      "pattern": "get along",
+      "meaning": "相处"
+    },
+    {
+      "pattern": "get a chance",
+      "meaning": "得到机会"
+    },
+    {
+      "pattern": "get better",
+      "meaning": "好转"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} a letter from my friend.",
+      "cn": "我收到朋友的一封信。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} up early tomorrow.",
+      "cn": "我们明天应该早起。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She helped the old man {{w}} a seat.",
+      "cn": "她帮老人找到座位。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It will {{w}} colder tonight.",
+      "cn": "今晚天气会变冷。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 got 分词 gotten/got",
+      "text": "英式 got，美式 gotten。",
+      "wrong": "getted a letter",
+      "right": "got a letter"
+    },
+    {
+      "tip": "get to 后接地点",
+      "text": "到达用 get to。",
+      "wrong": "get the station",
+      "right": "get to the station"
+    },
+    {
+      "tip": "get along with 相处",
+      "text": "与…相处用 get along with。",
+      "wrong": "get along him",
+      "right": "get along with him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "get",
+        "得到",
+        "get a letter"
+      ],
+      [
+        "gain",
+        "获得",
+        "gain weight"
+      ],
+      [
+        "obtain",
+        "取得",
+        "obtain a visa"
+      ],
+      [
+        "receive",
+        "收到",
+        "receive a gift"
+      ],
+      [
+        "become",
+        "变得",
+        "become better"
+      ]
+    ],
+    "chant": "得到 get，获得 gain，收到 receive，变得 become。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ a letter from my friend.",
+      "answer": "get",
+      "hint": "收到"
+    },
+    {
+      "sentence": "We should ___ up early tomorrow.",
+      "answer": "get",
+      "hint": "起床"
+    },
+    {
+      "sentence": "She helped the old man ___ a seat.",
+      "answer": "get",
+      "hint": "找到"
+    },
+    {
+      "sentence": "It will ___ colder tonight.",
+      "answer": "get",
+      "hint": "变得"
+    },
+    {
+      "sentence": "He ___ to school late.",
+      "answer": "got",
+      "hint": "到达(过去式)"
+    }
+  ],
+  "review": [
+    "复述女孩递水给老人的画面",
+    "get-got-gotten",
+    "get to 接地点",
+    "区分 get / receive"
+  ],
+  "writeSample": "I {{w}} a letter from my friend."
+}

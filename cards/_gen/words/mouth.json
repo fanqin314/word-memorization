@@ -1,0 +1,204 @@
+{
+  "word": "mouth",
+  "ipaUK": "maʊθ",
+  "ipaUS": "maʊθ",
+  "pos": "n.",
+  "gloss": "嘴 · 口腔",
+  "skin": {
+    "name": "嘴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mouth（嘴）",
+    "origin": "用来说话进食的器官",
+    "sense": "画面里牙医正给张口的女孩检查口腔"
+  },
+  "scene": {
+    "main": "牙医戴着手套，轻轻撑开女孩的嘴检查牙齿，女孩张大嘴配合",
+    "sub": "用来说话进食的器官",
+    "template": "mouth",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mouth",
+      "p": "/maʊθ/",
+      "m": "嘴"
+    },
+    {
+      "pos": "n.",
+      "w": "lip",
+      "p": "/lɪp/",
+      "m": "嘴唇"
+    },
+    {
+      "pos": "n.",
+      "w": "tooth",
+      "p": "/tuːθ/",
+      "m": "牙齿"
+    },
+    {
+      "pos": "n.",
+      "w": "tongue",
+      "p": "/tʌŋ/",
+      "m": "舌头"
+    },
+    {
+      "pos": "n.",
+      "w": "oral",
+      "p": "/ˈɔːrəl/",
+      "m": "口腔的"
+    },
+    {
+      "pos": "v.",
+      "w": "mouth",
+      "p": "/maʊθ/",
+      "m": "说出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open your mouth",
+      "meaning": "张开嘴"
+    },
+    {
+      "pattern": "mouth wash",
+      "meaning": "漱口水"
+    },
+    {
+      "pattern": "by word of mouth",
+      "meaning": "口头相传"
+    },
+    {
+      "pattern": "from mouth to mouth",
+      "meaning": "口口相传"
+    },
+    {
+      "pattern": "mouth organ",
+      "meaning": "口琴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Open your {{w}}, please.",
+      "cn": "请张开嘴。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Cover your {{w}} when you cough.",
+      "cn": "咳嗽时捂住嘴。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The dentist looked into her {{w}}.",
+      "cn": "牙医检查了她的口腔。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The news spread by word of {{w}}.",
+      "cn": "消息靠口头传开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 mouths",
+      "text": "mouth 复数是 mouths，注意发音。",
+      "wrong": "mouthes",
+      "right": "mouths"
+    },
+    {
+      "tip": "by word of mouth 口头",
+      "text": "固定短语不加 s。",
+      "wrong": "by words of mouth",
+      "right": "by word of mouth"
+    },
+    {
+      "tip": "与 lip 区分",
+      "text": "mouth 是嘴，lip 是嘴唇。",
+      "wrong": "on your mouth lip",
+      "right": "on your lips"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mouth",
+        "嘴",
+        "open your mouth"
+      ],
+      [
+        "lip",
+        "嘴唇",
+        "red lips"
+      ],
+      [
+        "tooth",
+        "牙齿",
+        "brush teeth"
+      ],
+      [
+        "tongue",
+        "舌头",
+        "stick out your tongue"
+      ],
+      [
+        "face",
+        "脸",
+        "a smiling face"
+      ]
+    ],
+    "chant": "嘴 mouth，嘴唇 lip，牙齿 tooth，舌头 tongue。"
+  },
+  "fills": [
+    {
+      "sentence": "Open your ___ please.",
+      "answer": "mouth",
+      "hint": "嘴"
+    },
+    {
+      "sentence": "Cover your ___ when you cough.",
+      "answer": "mouth",
+      "hint": "嘴"
+    },
+    {
+      "sentence": "The dentist looked into her ___.",
+      "answer": "mouth",
+      "hint": "口腔"
+    },
+    {
+      "sentence": "The news spread by word of ___.",
+      "answer": "mouth",
+      "hint": "口头"
+    },
+    {
+      "sentence": "She has red ___.",
+      "answer": "lips",
+      "hint": "嘴唇"
+    }
+  ],
+  "review": [
+    "复述牙医检查口腔的画面",
+    "复数 mouths",
+    "by word of mouth",
+    "区分 mouth / lip"
+  ],
+  "writeSample": "Open your {{w}}, please."
+}

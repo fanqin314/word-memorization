@@ -1,0 +1,204 @@
+{
+  "word": "build",
+  "ipaUK": "bɪld",
+  "ipaUS": "bɪld",
+  "pos": "v.",
+  "gloss": "建造 · 建立",
+  "skin": {
+    "name": "建造",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "build（建造）",
+    "origin": "把材料组合成形",
+    "sense": "画面里工地上的工人正在盖房子"
+  },
+  "scene": {
+    "main": "建筑工地上工人和吊车正在施工，一座新房子的框架已经立起，正在被一点点建造",
+    "sub": "把材料组合成形",
+    "template": "build",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "build",
+      "p": "/bɪld/",
+      "m": "建造"
+    },
+    {
+      "pos": "v.",
+      "w": "built",
+      "p": "/bɪlt/",
+      "m": "建造(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "building",
+      "p": "/ˈbɪldɪŋ/",
+      "m": "建筑物"
+    },
+    {
+      "pos": "n.",
+      "w": "builder",
+      "p": "/ˈbɪldə/",
+      "m": "建筑工人"
+    },
+    {
+      "pos": "n.",
+      "w": "construction",
+      "p": "/kənˈstrʌkʃn/",
+      "m": "建设"
+    },
+    {
+      "pos": "v.",
+      "w": "rebuild",
+      "p": "/ˌriːˈbɪld/",
+      "m": "重建"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "build a house",
+      "meaning": "盖房子"
+    },
+    {
+      "pattern": "build up",
+      "meaning": "逐步建立"
+    },
+    {
+      "pattern": "build a relationship",
+      "meaning": "建立关系"
+    },
+    {
+      "pattern": "build from scratch",
+      "meaning": "从零开始"
+    },
+    {
+      "pattern": "build confidence",
+      "meaning": "建立信心"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They will {{w}} a new bridge here.",
+      "cn": "他们将在这里建一座新桥。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We need to {{w}} trust first.",
+      "cn": "我们需要先建立信任。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The workers {{w}} the house last year.",
+      "cn": "工人们去年盖了这座房子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school was {{w}}t in 1990.",
+      "cn": "这所学校建于1990年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 built",
+      "text": "不规则 build-built-built。",
+      "wrong": "builded a house",
+      "right": "built a house"
+    },
+    {
+      "tip": "名词是 building",
+      "text": "建筑物是 building。",
+      "wrong": "a new build of",
+      "right": "a new building"
+    },
+    {
+      "tip": "build up 逐步增强",
+      "text": "建立信心用 build up。",
+      "wrong": "build confidence up",
+      "right": "build up confidence"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "build",
+        "建造",
+        "build a house"
+      ],
+      [
+        "construct",
+        "建设",
+        "construct a bridge"
+      ],
+      [
+        "make",
+        "制作",
+        "make a cake"
+      ],
+      [
+        "create",
+        "创造",
+        "create art"
+      ],
+      [
+        "found",
+        "创立",
+        "found a company"
+      ]
+    ],
+    "chant": "建造 build，建设 construct，创造 create，创立 found。"
+  },
+  "fills": [
+    {
+      "sentence": "They will ___ a new bridge here.",
+      "answer": "build",
+      "hint": "建造"
+    },
+    {
+      "sentence": "We need to ___ trust first.",
+      "answer": "build",
+      "hint": "建立"
+    },
+    {
+      "sentence": "The workers ___ the house last year.",
+      "answer": "built",
+      "hint": "建造"
+    },
+    {
+      "sentence": "The school was ___t in 1990.",
+      "answer": "buil",
+      "hint": "建造(分词)"
+    },
+    {
+      "sentence": "That is a new ___.",
+      "answer": "building",
+      "hint": "建筑物"
+    }
+  ],
+  "review": [
+    "复述工地盖房的画面",
+    "build-built-built",
+    "名词 building",
+    "区分 build / construct"
+  ],
+  "writeSample": "They will {{w}} a new bridge here."
+}

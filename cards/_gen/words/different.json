@@ -1,0 +1,204 @@
+{
+  "word": "different",
+  "ipaUK": "ˈdɪfrənt",
+  "ipaUS": "ˈdɪfrənt",
+  "pos": "adj.",
+  "gloss": "不同的 · 有差异的",
+  "skin": {
+    "name": "不同的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "differ（不同）+ ent",
+    "origin": "有差别的",
+    "sense": "画面里女孩挥手，身旁动物各有不同"
+  },
+  "scene": {
+    "main": "女孩笑着挥手，身旁有熊猫和其他小动物，每个模样各不相同",
+    "sub": "有差别的",
+    "template": "different",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "different",
+      "p": "/ˈdɪfrənt/",
+      "m": "不同的"
+    },
+    {
+      "pos": "adv.",
+      "w": "differently",
+      "p": "/ˈdɪfrəntli/",
+      "m": "不同地"
+    },
+    {
+      "pos": "v.",
+      "w": "differ",
+      "p": "/ˈdɪfə/",
+      "m": "不同"
+    },
+    {
+      "pos": "n.",
+      "w": "difference",
+      "p": "/ˈdɪfrəns/",
+      "m": "差异"
+    },
+    {
+      "pos": "n.",
+      "w": "diversity",
+      "p": "/daɪˈvɜːsəti/",
+      "m": "多样性"
+    },
+    {
+      "pos": "adj.",
+      "w": "indifferent",
+      "p": "/ɪnˈdɪfrənt/",
+      "m": "漠不关心的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "different from",
+      "meaning": "与…不同"
+    },
+    {
+      "pattern": "be different",
+      "meaning": "不同"
+    },
+    {
+      "pattern": "different kinds of",
+      "meaning": "不同种类的"
+    },
+    {
+      "pattern": "totally different",
+      "meaning": "完全不同"
+    },
+    {
+      "pattern": "think differently",
+      "meaning": "不同地思考"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This book is {{w}} from that one.",
+      "cn": "这本书和那本不同。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "People have {{w}} ideas about the plan.",
+      "cn": "人们对这个计划有不同看法。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The two answers are quite {{w}}.",
+      "cn": "这两个答案很不一样。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We come from {{w}} backgrounds.",
+      "cn": "我们来自不同背景。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配 from",
+      "text": "与…不同用 different from。",
+      "wrong": "different than that one",
+      "right": "different from that one"
+    },
+    {
+      "tip": "副词是 differently",
+      "text": "修饰动词用 differently。",
+      "wrong": "think different",
+      "right": "think differently"
+    },
+    {
+      "tip": "名词是 difference",
+      "text": "差异名词是 difference。",
+      "wrong": "a big different",
+      "right": "a big difference"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "different",
+        "不同的",
+        "different from"
+      ],
+      [
+        "various",
+        "各种各样的",
+        "various reasons"
+      ],
+      [
+        "diverse",
+        "多样的",
+        "a diverse group"
+      ],
+      [
+        "same",
+        "相同的",
+        "the same as"
+      ],
+      [
+        "similar",
+        "相似的",
+        "similar to"
+      ]
+    ],
+    "chant": "不同的 different，多样的 diverse，相同的 same，相似的 similar。"
+  },
+  "fills": [
+    {
+      "sentence": "This book is ___ from that one.",
+      "answer": "different",
+      "hint": "不同的"
+    },
+    {
+      "sentence": "People have ___ ideas about the plan.",
+      "answer": "different",
+      "hint": "不同的"
+    },
+    {
+      "sentence": "The two answers are quite ___.",
+      "answer": "different",
+      "hint": "不一样"
+    },
+    {
+      "sentence": "We come from ___ backgrounds.",
+      "answer": "different",
+      "hint": "不同的"
+    },
+    {
+      "sentence": "There is a big ___ between them.",
+      "answer": "difference",
+      "hint": "差异"
+    }
+  ],
+  "review": [
+    "复述女孩与动物各不相同的画面",
+    "记 differ + ent",
+    "搭配 different from",
+    "区分 different / diverse"
+  ],
+  "writeSample": "This book is {{w}} from that one."
+}

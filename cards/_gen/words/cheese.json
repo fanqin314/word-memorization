@@ -1,0 +1,204 @@
+{
+  "word": "cheese",
+  "ipaUK": "tʃiːz",
+  "ipaUS": "tʃiːz",
+  "pos": "n.",
+  "gloss": "奶酪",
+  "skin": {
+    "name": "奶酪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cheese（奶酪）",
+    "origin": "牛奶凝成的食品",
+    "sense": "画面里木板上摆着奶酪和切片面包"
+  },
+  "scene": {
+    "main": "木砧板上摆着一块 yellow 奶酪和几片切好的面包，旁边有刀具，简单美味",
+    "sub": "牛奶凝成的食品",
+    "template": "cheese",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cheese",
+      "p": "/tʃiːz/",
+      "m": "奶酪"
+    },
+    {
+      "pos": "n.",
+      "w": "milk",
+      "p": "/mɪlk/",
+      "m": "牛奶"
+    },
+    {
+      "pos": "n.",
+      "w": "butter",
+      "p": "/ˈbʌtə/",
+      "m": "黄油"
+    },
+    {
+      "pos": "n.",
+      "w": "bread",
+      "p": "/bred/",
+      "m": "面包"
+    },
+    {
+      "pos": "adj.",
+      "w": "cheesy",
+      "p": "/ˈtʃiːzi/",
+      "m": "奶酪味的"
+    },
+    {
+      "pos": "n.",
+      "w": "yogurt",
+      "p": "/ˈjɒɡət/",
+      "m": "酸奶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of cheese",
+      "meaning": "一块奶酪"
+    },
+    {
+      "pattern": "cheese cake",
+      "meaning": "奶酪蛋糕"
+    },
+    {
+      "pattern": "cream cheese",
+      "meaning": "奶油奶酪"
+    },
+    {
+      "pattern": "cheese and bread",
+      "meaning": "奶酪面包"
+    },
+    {
+      "pattern": "green cheese",
+      "meaning": "青纹奶酪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put {{w}} on the bread.",
+      "cn": "他把奶酪放在面包上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I like {{w}} and crackers.",
+      "cn": "我喜欢奶酪和饼干。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} smells strong.",
+      "cn": "这奶酪味道很浓。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a piece of {{w}}.",
+      "cn": "她买了一块奶酪。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cheese 不可数",
+      "text": "奶酪不可数，一块用 a piece of cheese。",
+      "wrong": "a cheese on bread",
+      "right": "some cheese on bread"
+    },
+    {
+      "tip": "与 cheesy 区分",
+      "text": "奶酪味的是 cheesy。",
+      "wrong": "a cheese taste",
+      "right": "a cheesy taste"
+    },
+    {
+      "tip": "与 butter 区分",
+      "text": "cheese 是奶酪，butter 是黄油。",
+      "wrong": "spread cheese on toast",
+      "right": "spread butter on toast"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cheese",
+        "奶酪",
+        "a piece of cheese"
+      ],
+      [
+        "butter",
+        "黄油",
+        "some butter"
+      ],
+      [
+        "milk",
+        "牛奶",
+        "a glass of milk"
+      ],
+      [
+        "bread",
+        "面包",
+        "a slice of bread"
+      ],
+      [
+        "yogurt",
+        "酸奶",
+        "a cup of yogurt"
+      ]
+    ],
+    "chant": "奶酪 cheese，黄油 butter，牛奶 milk，面包 bread。"
+  },
+  "fills": [
+    {
+      "sentence": "He put ___ on the bread.",
+      "answer": "cheese",
+      "hint": "奶酪"
+    },
+    {
+      "sentence": "I like ___ and crackers.",
+      "answer": "cheese",
+      "hint": "奶酪"
+    },
+    {
+      "sentence": "The ___ smells strong.",
+      "answer": "cheese",
+      "hint": "奶酪"
+    },
+    {
+      "sentence": "She bought a piece of ___.",
+      "answer": "cheese",
+      "hint": "奶酪"
+    },
+    {
+      "sentence": "Spread ___ on the toast.",
+      "answer": "butter",
+      "hint": "黄油"
+    }
+  ],
+  "review": [
+    "复述木板上奶酪面包的画面",
+    "cheese 不可数",
+    "a piece of cheese",
+    "区分 cheese / butter"
+  ],
+  "writeSample": "He put {{w}} on the bread."
+}

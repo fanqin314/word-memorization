@@ -1,0 +1,204 @@
+{
+  "word": "clock",
+  "ipaUK": "klɒk",
+  "ipaUS": "klɑːk",
+  "pos": "n.",
+  "gloss": "时钟",
+  "skin": {
+    "name": "时钟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "clock（时钟）",
+    "origin": "报时的装置",
+    "sense": "画面里女士喝茶，墙上的挂钟醒目可见"
+  },
+  "scene": {
+    "main": "女士坐在餐桌旁喝茶，身后墙上挂着一只圆挂钟，指针清楚显示着时间",
+    "sub": "报时的装置",
+    "template": "clock",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "clock",
+      "p": "/klɒk/",
+      "m": "时钟"
+    },
+    {
+      "pos": "n.",
+      "w": "watch",
+      "p": "/wɒtʃ/",
+      "m": "手表"
+    },
+    {
+      "pos": "n.",
+      "w": "hour",
+      "p": "/ˈaʊə/",
+      "m": "小时"
+    },
+    {
+      "pos": "n.",
+      "w": "timer",
+      "p": "/ˈtaɪmə/",
+      "m": "计时器"
+    },
+    {
+      "pos": "n.",
+      "w": "alarm",
+      "p": "/əˈlɑːm/",
+      "m": "闹钟"
+    },
+    {
+      "pos": "n.",
+      "w": "clockwork",
+      "p": "/ˈklɒkwɜːk/",
+      "m": "发条装置"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the clock",
+      "meaning": "在钟上"
+    },
+    {
+      "pattern": "clock in",
+      "meaning": "打卡上班"
+    },
+    {
+      "pattern": "around the clock",
+      "meaning": "日夜不停地"
+    },
+    {
+      "pattern": "alarm clock",
+      "meaning": "闹钟"
+    },
+    {
+      "pattern": "clock tower",
+      "meaning": "钟楼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} on the wall says ten.",
+      "cn": "墙上的钟显示十点。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We worked around the {{w}}.",
+      "cn": "我们日夜不停地工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} in before nine.",
+      "cn": "请在九点前打卡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She glanced at the {{w}}.",
+      "cn": "她瞥了一眼钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clock 与 watch 区分",
+      "text": "clock 是钟，watch 是手表。",
+      "wrong": "wear a clock",
+      "right": "wear a watch"
+    },
+    {
+      "tip": "around the clock 是日夜不停",
+      "text": "固定短语用 around the clock。",
+      "wrong": "around clock",
+      "right": "around the clock"
+    },
+    {
+      "tip": "钟显示时间用 says/reads",
+      "text": "钟显示用 says。",
+      "wrong": "The clock shows ten o'clock is",
+      "right": "The clock says ten"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clock",
+        "时钟",
+        "on the clock"
+      ],
+      [
+        "watch",
+        "手表",
+        "wear a watch"
+      ],
+      [
+        "timer",
+        "计时器",
+        "set a timer"
+      ],
+      [
+        "alarm",
+        "闹钟",
+        "set an alarm"
+      ],
+      [
+        "hourglass",
+        "沙漏",
+        "an hourglass"
+      ]
+    ],
+    "chant": "时钟 clock，手表 watch，计时器 timer，闹钟 alarm。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ on the wall says ten.",
+      "answer": "clock",
+      "hint": "时钟"
+    },
+    {
+      "sentence": "We worked around the ___.",
+      "answer": "clock",
+      "hint": "日夜"
+    },
+    {
+      "sentence": "Please ___ in before nine.",
+      "answer": "clock",
+      "hint": "打卡"
+    },
+    {
+      "sentence": "She glanced at the ___.",
+      "answer": "clock",
+      "hint": "钟"
+    },
+    {
+      "sentence": "He wears a new ___.",
+      "answer": "watch",
+      "hint": "手表"
+    }
+  ],
+  "review": [
+    "复述墙上挂钟的画面",
+    "clock 是钟 watch 是表",
+    "around the clock",
+    "区分 clock / watch"
+  ],
+  "writeSample": "The {{w}} on the wall says ten."
+}

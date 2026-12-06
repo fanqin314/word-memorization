@@ -1,0 +1,204 @@
+{
+  "word": "bag",
+  "ipaUK": "bæɡ",
+  "ipaUS": "bæɡ",
+  "pos": "n.",
+  "gloss": "包 · 袋子",
+  "skin": {
+    "name": "包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bag（袋子）",
+    "origin": "用来装东西的容器",
+    "sense": "画面里女士提着手袋走在街上"
+  },
+  "scene": {
+    "main": "女士提着一只浅色手袋走在小街上，袋口敞开，她神情轻松地向前走",
+    "sub": "用来装东西的容器",
+    "template": "bag",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "包"
+    },
+    {
+      "pos": "n.",
+      "w": "handbag",
+      "p": "/ˈhændbæɡ/",
+      "m": "手袋"
+    },
+    {
+      "pos": "n.",
+      "w": "backpack",
+      "p": "/ˈbækpæk/",
+      "m": "背包"
+    },
+    {
+      "pos": "n.",
+      "w": "suitcase",
+      "p": "/ˈsuːtkeɪs/",
+      "m": "行李箱"
+    },
+    {
+      "pos": "n.",
+      "w": "pocket",
+      "p": "/ˈpɒkɪt/",
+      "m": "口袋"
+    },
+    {
+      "pos": "n.",
+      "w": "baggage",
+      "p": "/ˈbæɡɪdʒ/",
+      "m": "行李"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bag of",
+      "meaning": "一袋…"
+    },
+    {
+      "pattern": "hand bag",
+      "meaning": "手提包"
+    },
+    {
+      "pattern": "carry a bag",
+      "meaning": "提着包"
+    },
+    {
+      "pattern": "school bag",
+      "meaning": "书包"
+    },
+    {
+      "pattern": "bag of rice",
+      "meaning": "一袋米"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She carried a {{w}} in her hand.",
+      "cn": "她手里提着一个包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I bought a {{w}} of apples.",
+      "cn": "我买了一袋苹果。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He put the book in his {{w}}.",
+      "cn": "他把书放进包里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} is very heavy.",
+      "cn": "她的包很重。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a bag of 一袋",
+      "text": "一袋苹果用 a bag of apples。",
+      "wrong": "a bag apples",
+      "right": "a bag of apples"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个包是 a bag。",
+      "wrong": "two bag",
+      "right": "two bags"
+    },
+    {
+      "tip": "baggage 不可数",
+      "text": "行李总称 baggage 不可数。",
+      "wrong": "many baggage",
+      "right": "much baggage"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bag",
+        "包",
+        "carry a bag"
+      ],
+      [
+        "handbag",
+        "手袋",
+        "a leather handbag"
+      ],
+      [
+        "backpack",
+        "背包",
+        "a school backpack"
+      ],
+      [
+        "suitcase",
+        "行李箱",
+        "a big suitcase"
+      ],
+      [
+        "pocket",
+        "口袋",
+        "in my pocket"
+      ]
+    ],
+    "chant": "包 bag，手袋 handbag，背包 backpack，行李箱 suitcase。"
+  },
+  "fills": [
+    {
+      "sentence": "She carried a ___ in her hand.",
+      "answer": "bag",
+      "hint": "包"
+    },
+    {
+      "sentence": "I bought a ___ of apples.",
+      "answer": "bag",
+      "hint": "袋"
+    },
+    {
+      "sentence": "He put the book in his ___.",
+      "answer": "bag",
+      "hint": "包"
+    },
+    {
+      "sentence": "Her ___ is very heavy.",
+      "answer": "bag",
+      "hint": "包"
+    },
+    {
+      "sentence": "We have much ___.",
+      "answer": "baggage",
+      "hint": "行李"
+    }
+  ],
+  "review": [
+    "复述女士提包走路的画面",
+    "a bag of",
+    "复数 bags",
+    "区分 bag / baggage"
+  ],
+  "writeSample": "She carried a {{w}} in her hand."
+}

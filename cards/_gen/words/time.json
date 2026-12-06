@@ -1,0 +1,204 @@
+{
+  "word": "time",
+  "ipaUK": "taɪm",
+  "ipaUS": "taɪm",
+  "pos": "n.",
+  "gloss": "时间 · 次数",
+  "skin": {
+    "name": "时间",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "time（时间）",
+    "origin": "事情发生的那一刻",
+    "sense": "画面里男孩吃饭，身旁摆着沙漏计时"
+  },
+  "scene": {
+    "main": "男孩坐在桌边吃饭，身旁摆着一只沙漏，细沙缓缓落下，时间悄悄流淌",
+    "sub": "事情发生的那一刻",
+    "template": "time",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "time",
+      "p": "/taɪm/",
+      "m": "时间"
+    },
+    {
+      "pos": "n.",
+      "w": "times",
+      "p": "/taɪmz/",
+      "m": "次数"
+    },
+    {
+      "pos": "n.",
+      "w": "timer",
+      "p": "/ˈtaɪmə/",
+      "m": "计时器"
+    },
+    {
+      "pos": "adj.",
+      "w": "timely",
+      "p": "/ˈtaɪmli/",
+      "m": "及时的"
+    },
+    {
+      "pos": "n.",
+      "w": "schedule",
+      "p": "/ˈʃedjuːl/",
+      "m": "日程"
+    },
+    {
+      "pos": "v.",
+      "w": "time",
+      "p": "/taɪm/",
+      "m": "计时"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on time",
+      "meaning": "准时"
+    },
+    {
+      "pattern": "in time",
+      "meaning": "及时"
+    },
+    {
+      "pattern": "have a good time",
+      "meaning": "玩得开心"
+    },
+    {
+      "pattern": "at times",
+      "meaning": "有时"
+    },
+    {
+      "pattern": "time to do",
+      "meaning": "该做…的时候"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is {{w}} to have dinner.",
+      "cn": "该吃晚饭了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had a good {{w}} at the picnic.",
+      "cn": "我们在野餐时玩得很开心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train arrived on {{w}}.",
+      "cn": "火车准时到达。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I visited them three {{w}}s.",
+      "cn": "我拜访过他们三次。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "on time 与 in time 不同",
+      "text": "on time 是准时，in time 是及时。",
+      "wrong": "in time for the train",
+      "right": "on time for the train"
+    },
+    {
+      "tip": "\"次数\"用 times",
+      "text": "三次是 three times。",
+      "wrong": "three time",
+      "right": "three times"
+    },
+    {
+      "tip": "timely 是形容词",
+      "text": "及时的是 timely。",
+      "wrong": "a time help",
+      "right": "a timely help"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "time",
+        "时间",
+        "on time"
+      ],
+      [
+        "moment",
+        "时刻",
+        "a good moment"
+      ],
+      [
+        "hour",
+        "小时",
+        "for an hour"
+      ],
+      [
+        "schedule",
+        "日程",
+        "on schedule"
+      ],
+      [
+        "occasion",
+        "场合",
+        "on occasion"
+      ]
+    ],
+    "chant": "时间 time，时刻 moment，日程 schedule，场合 occasion。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ to have dinner.",
+      "answer": "time",
+      "hint": "时间"
+    },
+    {
+      "sentence": "We had a good ___ at the picnic.",
+      "answer": "time",
+      "hint": "时光"
+    },
+    {
+      "sentence": "The train arrived on ___.",
+      "answer": "time",
+      "hint": "准时"
+    },
+    {
+      "sentence": "I visited them three ___.",
+      "answer": "times",
+      "hint": "次数"
+    },
+    {
+      "sentence": "It was a ___ help.",
+      "answer": "timely",
+      "hint": "及时的"
+    }
+  ],
+  "review": [
+    "复述男孩吃饭与沙漏的画面",
+    "on time / in time 区分",
+    "三次 three times",
+    "区分 time / moment"
+  ],
+  "writeSample": "It is {{w}} to have dinner."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "hour",
+  "ipaUK": "ˈaʊə",
+  "ipaUS": "ˈaʊər",
+  "pos": "n.",
+  "gloss": "小时 · 时刻",
+  "skin": {
+    "name": "小时",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hour（小时）",
+    "origin": "一段时间单位",
+    "sense": "画面里女孩伏案学习，桌上摆着闹钟"
+  },
+  "scene": {
+    "main": "女孩坐在书桌前专注于书本，桌上放着一只显示时间的闹钟，一小时的时光悄悄过去",
+    "sub": "一段时间单位",
+    "template": "hour",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hour",
+      "p": "/ˈaʊə/",
+      "m": "小时"
+    },
+    {
+      "pos": "n.",
+      "w": "minute",
+      "p": "/ˈmɪnɪt/",
+      "m": "分钟"
+    },
+    {
+      "pos": "n.",
+      "w": "second",
+      "p": "/ˈsekənd/",
+      "m": "秒"
+    },
+    {
+      "pos": "adv.",
+      "w": "hourly",
+      "p": "/ˈaʊəli/",
+      "m": "每小时地"
+    },
+    {
+      "pos": "n.",
+      "w": "hourglass",
+      "p": "/ˈaʊəɡlɑːs/",
+      "m": "沙漏"
+    },
+    {
+      "pos": "n.",
+      "w": "clock",
+      "p": "/klɒk/",
+      "m": "时钟"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an hour ago",
+      "meaning": "一小时前"
+    },
+    {
+      "pattern": "half an hour",
+      "meaning": "半小时"
+    },
+    {
+      "pattern": "hour by hour",
+      "meaning": "一小时一小时地"
+    },
+    {
+      "pattern": "for hours",
+      "meaning": "好几个小时"
+    },
+    {
+      "pattern": "rush hour",
+      "meaning": "高峰时段"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I studied for an {{w}} last night.",
+      "cn": "昨晚我学习了一小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It will take about half an {{w}}.",
+      "cn": "这大约需要半小时。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train leaves in an {{w}}.",
+      "cn": "火车一小时后出发。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited for {{w}}s.",
+      "cn": "我们等了好几个小时。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "hour 发音以元音开头，用 an hour。",
+      "wrong": "a hour ago",
+      "right": "an hour ago"
+    },
+    {
+      "tip": "hourly 既可形可副",
+      "text": "每小时的/地用 hourly。",
+      "wrong": "every hour meeting",
+      "right": "an hourly meeting"
+    },
+    {
+      "tip": "与 clock 区分",
+      "text": "hour 是时段，clock 是钟。",
+      "wrong": "look at the hour",
+      "right": "look at the clock"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hour",
+        "小时",
+        "for an hour"
+      ],
+      [
+        "minute",
+        "分钟",
+        "in a minute"
+      ],
+      [
+        "clock",
+        "时钟",
+        "on the clock"
+      ],
+      [
+        "time",
+        "时间",
+        "a long time"
+      ],
+      [
+        "moment",
+        "片刻",
+        "in a moment"
+      ]
+    ],
+    "chant": "小时 hour，分钟 minute，时钟 clock，片刻 moment。"
+  },
+  "fills": [
+    {
+      "sentence": "I studied for an ___ last night.",
+      "answer": "hour",
+      "hint": "小时"
+    },
+    {
+      "sentence": "It will take about half an ___.",
+      "answer": "hour",
+      "hint": "小时"
+    },
+    {
+      "sentence": "The train leaves in an ___.",
+      "answer": "hour",
+      "hint": "小时"
+    },
+    {
+      "sentence": "We waited for ___.",
+      "answer": "hours",
+      "hint": "好几个小时"
+    },
+    {
+      "sentence": "The buses come ___.",
+      "answer": "hourly",
+      "hint": "每小时地"
+    }
+  ],
+  "review": [
+    "复述女孩伏案与闹钟的画面",
+    "元音前用 an hour",
+    "半小时 half an hour",
+    "区分 hour / clock"
+  ],
+  "writeSample": "I studied for an {{w}} last night."
+}

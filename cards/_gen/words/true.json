@@ -1,0 +1,204 @@
+{
+  "word": "true",
+  "ipaUK": "truː",
+  "ipaUS": "truː",
+  "pos": "adj.",
+  "gloss": "真的 · 真实的",
+  "skin": {
+    "name": "真的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "true（真实的）",
+    "origin": "与实际相符的",
+    "sense": "画面里女孩躺着，身旁映出一只真实的猫"
+  },
+  "scene": {
+    "main": "女孩躺着望向镜子般的地方，镜中映出一只真实的猫，真假在此刻相对",
+    "sub": "与实际相符的",
+    "template": "true",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "true",
+      "p": "/truː/",
+      "m": "真的"
+    },
+    {
+      "pos": "n.",
+      "w": "truth",
+      "p": "/truːθ/",
+      "m": "真相"
+    },
+    {
+      "pos": "adv.",
+      "w": "truly",
+      "p": "/ˈtruːli/",
+      "m": "真正地"
+    },
+    {
+      "pos": "adj.",
+      "w": "truthful",
+      "p": "/ˈtruːθfl/",
+      "m": "诚实的"
+    },
+    {
+      "pos": "v.",
+      "w": "trust",
+      "p": "/trʌst/",
+      "m": "信任"
+    },
+    {
+      "pos": "adj.",
+      "w": "untrue",
+      "p": "/ˌʌnˈtruː/",
+      "m": "不真实的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "come true",
+      "meaning": "实现"
+    },
+    {
+      "pattern": "a true story",
+      "meaning": "真实故事"
+    },
+    {
+      "pattern": "true or false",
+      "meaning": "判断正误"
+    },
+    {
+      "pattern": "be true to",
+      "meaning": "忠实于"
+    },
+    {
+      "pattern": "truly speaking",
+      "meaning": "说实话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her dream finally came {{w}}.",
+      "cn": "她的梦想终于实现了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a {{w}} story from real life.",
+      "cn": "这是一个来自现实的真实故事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is the statement {{w}} or false?",
+      "cn": "这个说法是对还是错？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He remained {{w}} to his friend.",
+      "cn": "他始终忠实于朋友。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "come true 不用被动",
+      "text": "梦想实现用 come true。",
+      "wrong": "was come true",
+      "right": "came true"
+    },
+    {
+      "tip": "名词是 truth",
+      "text": "真相名词是 truth。",
+      "wrong": "the true of the matter",
+      "right": "the truth of the matter"
+    },
+    {
+      "tip": "副词是 truly",
+      "text": "真正地是 truly。",
+      "wrong": "truely speaking",
+      "right": "truly speaking"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "true",
+        "真的",
+        "come true"
+      ],
+      [
+        "real",
+        "真实的",
+        "a real cat"
+      ],
+      [
+        "actual",
+        "实际的",
+        "the actual cost"
+      ],
+      [
+        "truthful",
+        "诚实的",
+        "a truthful answer"
+      ],
+      [
+        "false",
+        "错误的",
+        "true or false"
+      ]
+    ],
+    "chant": "真的 true，真实的 real，实际的 actual，错误 false。"
+  },
+  "fills": [
+    {
+      "sentence": "Her dream finally came ___.",
+      "answer": "true",
+      "hint": "实现"
+    },
+    {
+      "sentence": "This is a ___ story from real life.",
+      "answer": "true",
+      "hint": "真实的"
+    },
+    {
+      "sentence": "Is the statement ___ or false?",
+      "answer": "true",
+      "hint": "对的"
+    },
+    {
+      "sentence": "He remained ___ to his friend.",
+      "answer": "true",
+      "hint": "忠实的"
+    },
+    {
+      "sentence": "The ___ of the matter is simple.",
+      "answer": "truth",
+      "hint": "真相"
+    }
+  ],
+  "review": [
+    "复述女孩与镜中猫的画面",
+    "come true 不用被动",
+    "名词 truth 副词 truly",
+    "区分 true / real"
+  ],
+  "writeSample": "Her dream finally came {{w}}."
+}

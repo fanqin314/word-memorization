@@ -1,0 +1,204 @@
+{
+  "word": "dress",
+  "ipaUK": "dres",
+  "ipaUS": "dres",
+  "pos": "n. · v.",
+  "gloss": "连衣裙 · 穿衣",
+  "skin": {
+    "name": "连衣裙",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "dress（连衣裙）",
+    "origin": "一件式的女装",
+    "sense": "画面里女士穿着蓝裙站在镜子前"
+  },
+  "scene": {
+    "main": "女士穿着一条浅蓝色连衣裙站在落地镜前，整理衣襟欣赏上身效果",
+    "sub": "一件式的女装",
+    "template": "dress",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "连衣裙"
+    },
+    {
+      "pos": "v.",
+      "w": "dress",
+      "p": "/dres/",
+      "m": "穿衣"
+    },
+    {
+      "pos": "n.",
+      "w": "skirt",
+      "p": "/skɜːt/",
+      "m": "裙子"
+    },
+    {
+      "pos": "n.",
+      "w": "clothes",
+      "p": "/kləʊðz/",
+      "m": "衣服"
+    },
+    {
+      "pos": "n.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "外套"
+    },
+    {
+      "pos": "adj.",
+      "w": "dressed",
+      "p": "/drest/",
+      "m": "穿好衣服的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a new dress",
+      "meaning": "一条新裙子"
+    },
+    {
+      "pattern": "get dressed",
+      "meaning": "穿好衣服"
+    },
+    {
+      "pattern": "dress up",
+      "meaning": "打扮"
+    },
+    {
+      "pattern": "evening dress",
+      "meaning": "晚礼服"
+    },
+    {
+      "pattern": "dress code",
+      "meaning": "着装要求"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is wearing a blue {{w}}.",
+      "cn": "她穿着一条蓝色连衣裙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I bought a new {{w}} yesterday.",
+      "cn": "我昨天买了一条新裙子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Get {{w}}ed quickly.",
+      "cn": "快点穿好衣服。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed up for the party.",
+      "cn": "他们为聚会盛装打扮。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dress 是连衣裙",
+      "text": "一条连衣裙是 a dress。",
+      "wrong": "a dress of blue",
+      "right": "a blue dress"
+    },
+    {
+      "tip": "get dressed 穿好衣服",
+      "text": "穿衣动作是 get dressed。",
+      "wrong": "get dress quickly",
+      "right": "get dressed quickly"
+    },
+    {
+      "tip": "clothes 常用复数",
+      "text": "衣服总称是 clothes。",
+      "wrong": "a clothes",
+      "right": "some clothes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dress",
+        "连衣裙",
+        "a blue dress"
+      ],
+      [
+        "skirt",
+        "短裙",
+        "a long skirt"
+      ],
+      [
+        "clothes",
+        "衣服",
+        "some clothes"
+      ],
+      [
+        "coat",
+        "外套",
+        "a warm coat"
+      ],
+      [
+        "suit",
+        "套装",
+        "a business suit"
+      ]
+    ],
+    "chant": "连衣裙 dress，短裙 skirt，衣服 clothes，外套 coat。"
+  },
+  "fills": [
+    {
+      "sentence": "She is wearing a blue ___.",
+      "answer": "dress",
+      "hint": "连衣裙"
+    },
+    {
+      "sentence": "I bought a new ___ yesterday.",
+      "answer": "dress",
+      "hint": "裙子"
+    },
+    {
+      "sentence": "Get ___ed quickly.",
+      "answer": "dress",
+      "hint": "穿衣"
+    },
+    {
+      "sentence": "They ___ed up for the party.",
+      "answer": "dress",
+      "hint": "打扮"
+    },
+    {
+      "sentence": "I need some warm ___.",
+      "answer": "clothes",
+      "hint": "衣服"
+    }
+  ],
+  "review": [
+    "复述女士穿蓝裙照镜的画面",
+    "a dress",
+    "get dressed",
+    "区分 dress / skirt"
+  ],
+  "writeSample": "She is wearing a blue {{w}}."
+}

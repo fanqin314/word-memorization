@@ -1,0 +1,204 @@
+{
+  "word": "salt",
+  "ipaUK": "sɔːlt",
+  "ipaUS": "sɔːlt",
+  "pos": "n. · v.",
+  "gloss": "盐",
+  "skin": {
+    "name": "盐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "salt（盐）",
+    "origin": "给食物添味的白色晶体",
+    "sense": "画面里女士往碗里撒盐调味"
+  },
+  "scene": {
+    "main": "女士捏起一撮盐，正撒进面前的碗里给食物调味，动作细致",
+    "sub": "给食物添味的白色晶体",
+    "template": "salt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "salt",
+      "p": "/sɔːlt/",
+      "m": "盐"
+    },
+    {
+      "pos": "adj.",
+      "w": "salty",
+      "p": "/ˈsɔːlti/",
+      "m": "咸的"
+    },
+    {
+      "pos": "n.",
+      "w": "pepper",
+      "p": "/ˈpepə/",
+      "m": "胡椒"
+    },
+    {
+      "pos": "n.",
+      "w": "sugar",
+      "p": "/ˈʃʊɡə/",
+      "m": "糖"
+    },
+    {
+      "pos": "v.",
+      "w": "salt",
+      "p": "/sɔːlt/",
+      "m": "加盐"
+    },
+    {
+      "pos": "n.",
+      "w": "saltshaker",
+      "p": "/ˈsɔːltʃeɪkə/",
+      "m": "盐瓶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "salt and pepper",
+      "meaning": "盐和胡椒"
+    },
+    {
+      "pattern": "a pinch of salt",
+      "meaning": "一撮盐"
+    },
+    {
+      "pattern": "add salt",
+      "meaning": "加盐"
+    },
+    {
+      "pattern": "table salt",
+      "meaning": "食盐"
+    },
+    {
+      "pattern": "salt water",
+      "meaning": "盐水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She added some {{w}} to the soup.",
+      "cn": "她往汤里加了些盐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Too much {{w}} is not healthy.",
+      "cn": "盐太多不健康。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Pass me the {{w}}, please.",
+      "cn": "请把盐递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sea water is {{w}}y.",
+      "cn": "海水是咸的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "salt 不可数",
+      "text": "盐不可数，一撮用 a pinch of salt。",
+      "wrong": "a salt in the soup",
+      "right": "some salt in the soup"
+    },
+    {
+      "tip": "salty 是形容词",
+      "text": "咸的是 salty。",
+      "wrong": "a salt taste",
+      "right": "a salty taste"
+    },
+    {
+      "tip": "与 sugar 区分",
+      "text": "salt 咸 sugar 甜。",
+      "wrong": "sugar water is salty",
+      "right": "salt water is salty"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "salt",
+        "盐",
+        "a pinch of salt"
+      ],
+      [
+        "pepper",
+        "胡椒",
+        "some pepper"
+      ],
+      [
+        "sugar",
+        "糖",
+        "a spoon of sugar"
+      ],
+      [
+        "salty",
+        "咸的",
+        "a salty soup"
+      ],
+      [
+        "sweet",
+        "甜的",
+        "a sweet cake"
+      ]
+    ],
+    "chant": "盐 salt，胡椒 pepper，糖 sugar，咸的 salty。"
+  },
+  "fills": [
+    {
+      "sentence": "She added some ___ to the soup.",
+      "answer": "salt",
+      "hint": "盐"
+    },
+    {
+      "sentence": "Too much ___ is not healthy.",
+      "answer": "salt",
+      "hint": "盐"
+    },
+    {
+      "sentence": "Pass me the ___, please.",
+      "answer": "salt",
+      "hint": "盐"
+    },
+    {
+      "sentence": "The sea water is ___.",
+      "answer": "salty",
+      "hint": "咸的"
+    },
+    {
+      "sentence": "I put ___ in my tea.",
+      "answer": "sugar",
+      "hint": "糖"
+    }
+  ],
+  "review": [
+    "复述女士撒盐的画面",
+    "salt 不可数",
+    "salty 咸的",
+    "区分 salt / sugar"
+  ],
+  "writeSample": "She added some {{w}} to the soup."
+}

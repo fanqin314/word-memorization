@@ -1,0 +1,204 @@
+{
+  "word": "funny",
+  "ipaUK": "ˈfʌni",
+  "ipaUS": "ˈfʌni",
+  "pos": "adj.",
+  "gloss": "滑稽的 · 好笑的",
+  "skin": {
+    "name": "滑稽的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fun（有趣）+ ny（充满）",
+    "origin": "充满乐趣引人发笑",
+    "sense": "画面里小丑逗得孩子们哈哈大笑"
+  },
+  "scene": {
+    "main": "小丑扮着鬼脸逗孩子，几个孩子围着他开怀大笑，气氛欢乐",
+    "sub": "充满乐趣引人发笑",
+    "template": "funny",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "funny",
+      "p": "/ˈfʌni/",
+      "m": "滑稽的"
+    },
+    {
+      "pos": "n.",
+      "w": "fun",
+      "p": "/fʌn/",
+      "m": "乐趣"
+    },
+    {
+      "pos": "v.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "笑"
+    },
+    {
+      "pos": "adj.",
+      "w": "humorous",
+      "p": "/ˈhjuːmərəs/",
+      "m": "幽默的"
+    },
+    {
+      "pos": "n.",
+      "w": "joke",
+      "p": "/dʒəʊk/",
+      "m": "笑话"
+    },
+    {
+      "pos": "adj.",
+      "w": "silly",
+      "p": "/ˈsɪli/",
+      "m": "傻的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a funny story",
+      "meaning": "好笑的故事"
+    },
+    {
+      "pattern": "look funny",
+      "meaning": "看起来好笑"
+    },
+    {
+      "pattern": "funny face",
+      "meaning": "鬼脸"
+    },
+    {
+      "pattern": "that is funny",
+      "meaning": "真好笑"
+    },
+    {
+      "pattern": "funny man",
+      "meaning": "有趣的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "That is a {{w}} story!",
+      "cn": "那是个好笑的故事！"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The clown made a {{w}} face.",
+      "cn": "小丑做了个鬼脸。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children laughed at the {{w}} show.",
+      "cn": "孩子们被滑稽表演逗笑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a lot of {{w}}.",
+      "cn": "我们玩得很开心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fun 加 ny 双写 n",
+      "text": "滑稽的是 funny，双写 n。",
+      "wrong": "funy story",
+      "right": "funny story"
+    },
+    {
+      "tip": "比较级 funnier",
+      "text": "滑稽比较级是 funnier。",
+      "wrong": "more funnier",
+      "right": "funnier"
+    },
+    {
+      "tip": "fun 是名词",
+      "text": "乐趣名词是 fun。",
+      "wrong": "a fun of laugh",
+      "right": "a lot of fun"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "funny",
+        "滑稽的",
+        "a funny story"
+      ],
+      [
+        "humorous",
+        "幽默的",
+        "a humorous man"
+      ],
+      [
+        "silly",
+        "傻的",
+        "a silly mistake"
+      ],
+      [
+        "serious",
+        "严肃的",
+        "a serious face"
+      ],
+      [
+        "amusing",
+        "好笑的",
+        "an amusing show"
+      ]
+    ],
+    "chant": "滑稽 funny，幽默 humorous，傻的 silly，严肃 serious。"
+  },
+  "fills": [
+    {
+      "sentence": "That is a ___ story!",
+      "answer": "funny",
+      "hint": "好笑的"
+    },
+    {
+      "sentence": "The clown made a ___ face.",
+      "answer": "funny",
+      "hint": "滑稽的"
+    },
+    {
+      "sentence": "The children laughed at the ___ show.",
+      "answer": "funny",
+      "hint": "滑稽的"
+    },
+    {
+      "sentence": "We had a lot of ___.",
+      "answer": "fun",
+      "hint": "乐趣"
+    },
+    {
+      "sentence": "This is ___ than that.",
+      "answer": "funnier",
+      "hint": "更滑稽"
+    }
+  ],
+  "review": [
+    "复述小丑逗笑孩子的画面",
+    "fun + ny 双写 n",
+    "funnier 更滑稽",
+    "区分 funny / humorous"
+  ],
+  "writeSample": "That is a {{w}} story!"
+}

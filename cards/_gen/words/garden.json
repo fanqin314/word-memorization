@@ -1,0 +1,204 @@
+{
+  "word": "garden",
+  "ipaUK": "ˈɡɑːdn",
+  "ipaUS": "ˈɡɑːrdn",
+  "pos": "n. · v.",
+  "gloss": "花园 · 园艺",
+  "skin": {
+    "name": "花园",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "garden（花园）",
+    "origin": "种花种菜的院子",
+    "sense": "画面里女士在花园里给花草浇水"
+  },
+  "scene": {
+    "main": "女士提着水壶在花园里给花草浇水，四周花木繁茂，小径蜿蜒",
+    "sub": "种花种菜的院子",
+    "template": "garden",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "garden",
+      "p": "/ˈɡɑːdn/",
+      "m": "花园"
+    },
+    {
+      "pos": "n.",
+      "w": "gardener",
+      "p": "/ˈɡɑːdnə/",
+      "m": "园丁"
+    },
+    {
+      "pos": "n.",
+      "w": "gardening",
+      "p": "/ˈɡɑːdnɪŋ/",
+      "m": "园艺"
+    },
+    {
+      "pos": "n.",
+      "w": "flower",
+      "p": "/ˈflaʊə/",
+      "m": "花"
+    },
+    {
+      "pos": "n.",
+      "w": "yard",
+      "p": "/jɑːd/",
+      "m": "院子"
+    },
+    {
+      "pos": "n.",
+      "w": "park",
+      "p": "/pɑːk/",
+      "m": "公园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the garden",
+      "meaning": "在花园里"
+    },
+    {
+      "pattern": "garden party",
+      "meaning": "花园聚会"
+    },
+    {
+      "pattern": "water the garden",
+      "meaning": "浇花园"
+    },
+    {
+      "pattern": "flower garden",
+      "meaning": "花园"
+    },
+    {
+      "pattern": "garden work",
+      "meaning": "园艺活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works in the {{w}} every morning.",
+      "cn": "她每天早上在花园里干活。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There are many flowers in the {{w}}.",
+      "cn": "花园里有很多花。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is watering the {{w}}.",
+      "cn": "他正在浇花园。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They had a party in the {{w}}.",
+      "cn": "他们在花园里办了聚会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the garden 用 the",
+      "text": "在花园里用 in the garden。",
+      "wrong": "in garden watering",
+      "right": "in the garden watering"
+    },
+    {
+      "tip": "gardening 是园艺",
+      "text": "园艺活动是 gardening。",
+      "wrong": "do garden work",
+      "right": "do gardening"
+    },
+    {
+      "tip": "与 yard 区分",
+      "text": "garden 种花草，yard 是空地院子。",
+      "wrong": "play in the garden lawn",
+      "right": "play in the yard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "garden",
+        "花园",
+        "in the garden"
+      ],
+      [
+        "yard",
+        "院子",
+        "in the yard"
+      ],
+      [
+        "park",
+        "公园",
+        "in the park"
+      ],
+      [
+        "gardening",
+        "园艺",
+        "do gardening"
+      ],
+      [
+        "flower",
+        "花",
+        "a red flower"
+      ]
+    ],
+    "chant": "花园 garden，院子 yard，公园 park，园艺 gardening。"
+  },
+  "fills": [
+    {
+      "sentence": "She works in the ___ every morning.",
+      "answer": "garden",
+      "hint": "花园"
+    },
+    {
+      "sentence": "There are many flowers in the ___.",
+      "answer": "garden",
+      "hint": "花园"
+    },
+    {
+      "sentence": "He is watering the ___.",
+      "answer": "garden",
+      "hint": "花园"
+    },
+    {
+      "sentence": "They had a party in the ___.",
+      "answer": "garden",
+      "hint": "花园"
+    },
+    {
+      "sentence": "She likes doing ___.",
+      "answer": "gardening",
+      "hint": "园艺"
+    }
+  ],
+  "review": [
+    "复述女士浇花的画面",
+    "in the garden",
+    "gardening 园艺",
+    "区分 garden / yard"
+  ],
+  "writeSample": "She works in the {{w}} every morning."
+}

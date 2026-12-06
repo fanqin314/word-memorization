@@ -1,0 +1,204 @@
+{
+  "word": "buy",
+  "ipaUK": "baɪ",
+  "ipaUS": "baɪ",
+  "pos": "v.",
+  "gloss": "买",
+  "skin": {
+    "name": "买",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "buy（买）",
+    "origin": "用钱换商品",
+    "sense": "画面里顾客在收银台付款购物"
+  },
+  "scene": {
+    "main": "收银台前顾客把商品交给店员，店员扫码结账，顾客付款完成购买",
+    "sub": "用钱换商品",
+    "template": "buy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "buy",
+      "p": "/baɪ/",
+      "m": "买"
+    },
+    {
+      "pos": "v.",
+      "w": "bought",
+      "p": "/bɔːt/",
+      "m": "买(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "buyer",
+      "p": "/ˈbaɪə/",
+      "m": "买家"
+    },
+    {
+      "pos": "v.",
+      "w": "purchase",
+      "p": "/ˈpɜːtʃəs/",
+      "m": "购买"
+    },
+    {
+      "pos": "v.",
+      "w": "sell",
+      "p": "/sel/",
+      "m": "卖"
+    },
+    {
+      "pos": "n.",
+      "w": "shopping",
+      "p": "/ˈʃɒpɪŋ/",
+      "m": "购物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "buy sth for",
+      "meaning": "为…买某物"
+    },
+    {
+      "pattern": "buy from",
+      "meaning": "从…购买"
+    },
+    {
+      "pattern": "buy in bulk",
+      "meaning": "批量购买"
+    },
+    {
+      "pattern": "buy online",
+      "meaning": "网上购物"
+    },
+    {
+      "pattern": "buy a gift",
+      "meaning": "买礼物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I want to {{w}} a gift for her.",
+      "cn": "我想给她买件礼物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} food at the store.",
+      "cn": "我们在商店买食物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}} a new phone last week.",
+      "cn": "她上周买了部新手机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can I {{w}} this online?",
+      "cn": "我能在网上买这个吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 bought",
+      "text": "不规则 buy-bought-bought。",
+      "wrong": "buyed a phone",
+      "right": "bought a phone"
+    },
+    {
+      "tip": "双宾语结构",
+      "text": "买给某人用 buy sb sth。",
+      "wrong": "buy a gift to her",
+      "right": "buy her a gift"
+    },
+    {
+      "tip": "与 sell 相反",
+      "text": "buy 是买，sell 是卖。",
+      "wrong": "sell a gift for her",
+      "right": "buy her a gift"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "buy",
+        "买",
+        "buy a gift"
+      ],
+      [
+        "purchase",
+        "购买",
+        "purchase a car"
+      ],
+      [
+        "sell",
+        "卖",
+        "sell a book"
+      ],
+      [
+        "order",
+        "订购",
+        "order online"
+      ],
+      [
+        "pay",
+        "支付",
+        "pay for"
+      ]
+    ],
+    "chant": "买 buy，购买 purchase，卖 sell，支付 pay。"
+  },
+  "fills": [
+    {
+      "sentence": "I want to ___ a gift for her.",
+      "answer": "buy",
+      "hint": "买"
+    },
+    {
+      "sentence": "We ___ food at the store.",
+      "answer": "buy",
+      "hint": "买"
+    },
+    {
+      "sentence": "She ___ a new phone last week.",
+      "answer": "bought",
+      "hint": "买(过去式)"
+    },
+    {
+      "sentence": "Can I ___ this online?",
+      "answer": "buy",
+      "hint": "购买"
+    },
+    {
+      "sentence": "He will ___ it to me.",
+      "answer": "sell",
+      "hint": "卖"
+    }
+  ],
+  "review": [
+    "复述收银台付款的画面",
+    "buy-bought-bought",
+    "buy sb sth 双宾语",
+    "区分 buy / sell"
+  ],
+  "writeSample": "I want to {{w}} a gift for her."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "snow",
+  "ipaUK": "snəʊ",
+  "ipaUS": "snoʊ",
+  "pos": "n. · v.",
+  "gloss": "雪 · 下雪",
+  "skin": {
+    "name": "雪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "snow（雪）",
+    "origin": "天上落下的白色冰晶",
+    "sense": "画面里孩子戴绒帽站在落雪的户外"
+  },
+  "scene": {
+    "main": "一个戴绒球帽的孩子站在户外，手中捧着雪，四周树木和地面覆着白雪，雪花飘落",
+    "sub": "天上落下的白色冰晶",
+    "template": "snow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "雪"
+    },
+    {
+      "pos": "v.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "下雪"
+    },
+    {
+      "pos": "adj.",
+      "w": "snowy",
+      "p": "/ˈsnəʊi/",
+      "m": "下雪的"
+    },
+    {
+      "pos": "n.",
+      "w": "snowman",
+      "p": "/ˈsnəʊmæn/",
+      "m": "雪人"
+    },
+    {
+      "pos": "n.",
+      "w": "snowball",
+      "p": "/ˈsnəʊbɔːl/",
+      "m": "雪球"
+    },
+    {
+      "pos": "n.",
+      "w": "ice",
+      "p": "/aɪs/",
+      "m": "冰"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a heavy snow",
+      "meaning": "一场大雪"
+    },
+    {
+      "pattern": "snow ball",
+      "meaning": "雪球"
+    },
+    {
+      "pattern": "make a snowman",
+      "meaning": "堆雪人"
+    },
+    {
+      "pattern": "in the snow",
+      "meaning": "在雪中"
+    },
+    {
+      "pattern": "snow white",
+      "meaning": "雪白"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The ground is covered with {{w}}.",
+      "cn": "地面被雪覆盖。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children like to play in the {{w}}.",
+      "cn": "孩子们喜欢在雪里玩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It began to {{w}} last night.",
+      "cn": "昨晚开始下雪了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They made a {{w}}man together.",
+      "cn": "他们一起堆了个雪人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "snow 不可数",
+      "text": "雪不可数，一场雪用 a snow。",
+      "wrong": "many snow on ground",
+      "right": "much snow on the ground"
+    },
+    {
+      "tip": "snowy 是形容词",
+      "text": "下雪的是 snowy。",
+      "wrong": "a snow day",
+      "right": "a snowy day"
+    },
+    {
+      "tip": "snowman 复数是 snowmen",
+      "text": "雪人复数是 snowmen。",
+      "wrong": "two snowmans",
+      "right": "two snowmen"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "snow",
+        "雪",
+        "in the snow"
+      ],
+      [
+        "ice",
+        "冰",
+        "on the ice"
+      ],
+      [
+        "rain",
+        "雨",
+        "in the rain"
+      ],
+      [
+        "snowy",
+        "下雪的",
+        "a snowy day"
+      ],
+      [
+        "snowman",
+        "雪人",
+        "make a snowman"
+      ]
+    ],
+    "chant": "雪 snow，冰 ice，雨 rain，雪人 snowman。"
+  },
+  "fills": [
+    {
+      "sentence": "The ground is covered with ___.",
+      "answer": "snow",
+      "hint": "雪"
+    },
+    {
+      "sentence": "Children like to play in the ___.",
+      "answer": "snow",
+      "hint": "雪"
+    },
+    {
+      "sentence": "It began to ___ last night.",
+      "answer": "snow",
+      "hint": "下雪"
+    },
+    {
+      "sentence": "It is a ___ day.",
+      "answer": "snowy",
+      "hint": "下雪的"
+    },
+    {
+      "sentence": "They made two ___.",
+      "answer": "snowmen",
+      "hint": "雪人"
+    }
+  ],
+  "review": [
+    "复述孩子捧雪的画面",
+    "snow 不可数",
+    "snowman 复数 snowmen",
+    "区分 snow / ice"
+  ],
+  "writeSample": "The ground is covered with {{w}}."
+}

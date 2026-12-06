@@ -1,0 +1,204 @@
+{
+  "word": "paper",
+  "ipaUK": "ˈpeɪpə",
+  "ipaUS": "ˈpeɪpər",
+  "pos": "n.",
+  "gloss": "纸 · 论文",
+  "skin": {
+    "name": "纸",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "paper（纸）",
+    "origin": "用纸浆压成的薄片",
+    "sense": "画面里男孩坐在桌前在纸上写字"
+  },
+  "scene": {
+    "main": "男孩坐在书桌前手握笔，在摊开的白纸上一笔一画地写字，旁边放着书本",
+    "sub": "用纸浆压成的薄片",
+    "template": "paper",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "纸"
+    },
+    {
+      "pos": "n.",
+      "w": "newspaper",
+      "p": "/ˈnjuːzpeɪpə/",
+      "m": "报纸"
+    },
+    {
+      "pos": "n.",
+      "w": "sheet",
+      "p": "/ʃiːt/",
+      "m": "一张"
+    },
+    {
+      "pos": "n.",
+      "w": "card",
+      "p": "/kɑːd/",
+      "m": "卡片"
+    },
+    {
+      "pos": "n.",
+      "w": " essay",
+      "p": "/ˈeseɪ/",
+      "m": "文章"
+    },
+    {
+      "pos": "n.",
+      "w": "notebook",
+      "p": "/ˈnəʊtbʊk/",
+      "m": "笔记本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of paper",
+      "meaning": "一张纸"
+    },
+    {
+      "pattern": "write on paper",
+      "meaning": "在纸上写"
+    },
+    {
+      "pattern": "paper clip",
+      "meaning": "回形针"
+    },
+    {
+      "pattern": "term paper",
+      "meaning": "学期论文"
+    },
+    {
+      "pattern": "paper work",
+      "meaning": "文书工作"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please give me a piece of {{w}}.",
+      "cn": "请给我一张纸。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Write your name on the {{w}}.",
+      "cn": "把名字写在纸上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is very thin.",
+      "cn": "这张纸很薄。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He published a {{w}} last year.",
+      "cn": "他去年发表了一篇论文。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "paper 不可数",
+      "text": "一张纸用 a piece of paper。",
+      "wrong": "a paper to write on",
+      "right": "a piece of paper to write on"
+    },
+    {
+      "tip": "a paper 可指论文",
+      "text": "论文是可数的 a paper。",
+      "wrong": "a piece of paper published",
+      "right": "a paper published"
+    },
+    {
+      "tip": "newspaper 是报纸",
+      "text": "报纸是一个词 newspaper。",
+      "wrong": "news paper",
+      "right": "newspaper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "paper",
+        "纸",
+        "a piece of paper"
+      ],
+      [
+        "newspaper",
+        "报纸",
+        "a newspaper"
+      ],
+      [
+        "card",
+        "卡片",
+        "a greeting card"
+      ],
+      [
+        "sheet",
+        "一张",
+        "a sheet of paper"
+      ],
+      [
+        "essay",
+        "文章",
+        "a short essay"
+      ]
+    ],
+    "chant": "纸 paper，报纸 newspaper，卡片 card，文章 essay。"
+  },
+  "fills": [
+    {
+      "sentence": "Please give me a piece of ___.",
+      "answer": "paper",
+      "hint": "纸"
+    },
+    {
+      "sentence": "Write your name on the ___.",
+      "answer": "paper",
+      "hint": "纸"
+    },
+    {
+      "sentence": "The ___ is very thin.",
+      "answer": "paper",
+      "hint": "纸"
+    },
+    {
+      "sentence": "He published a ___ last year.",
+      "answer": "paper",
+      "hint": "论文"
+    },
+    {
+      "sentence": "She reads a ___.",
+      "answer": "newspaper",
+      "hint": "报纸"
+    }
+  ],
+  "review": [
+    "复述男孩在纸上写字的画面",
+    "一张纸 a piece of paper",
+    "a paper 也指论文",
+    "区分 paper / newspaper"
+  ],
+  "writeSample": "Please give me a piece of {{w}}."
+}

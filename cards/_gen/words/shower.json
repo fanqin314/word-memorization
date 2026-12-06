@@ -1,0 +1,204 @@
+{
+  "word": "shower",
+  "ipaUK": "ˈʃaʊə",
+  "ipaUS": "ˈʃaʊər",
+  "pos": "n. · v.",
+  "gloss": "淋浴 · 阵雨",
+  "skin": {
+    "name": "淋浴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "shower（淋浴）",
+    "origin": "水从上方洒落",
+    "sense": "画面里清水像瀑布一样从上方倾泻而下"
+  },
+  "scene": {
+    "main": "清澈的水流从高处成片洒落，像一道小瀑布，正是淋浴时水倾泻而下的样子",
+    "sub": "水从上方洒落",
+    "template": "shower",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shower",
+      "p": "/ˈʃaʊə/",
+      "m": "淋浴"
+    },
+    {
+      "pos": "v.",
+      "w": "shower",
+      "p": "/ˈʃaʊə/",
+      "m": "淋浴"
+    },
+    {
+      "pos": "n.",
+      "w": "bath",
+      "p": "/bɑːθ/",
+      "m": "洗澡"
+    },
+    {
+      "pos": "n.",
+      "w": "rain",
+      "p": "/reɪn/",
+      "m": "雨"
+    },
+    {
+      "pos": "n.",
+      "w": "showerhead",
+      "p": "/ˈʃaʊəhed/",
+      "m": "花洒"
+    },
+    {
+      "pos": "adj.",
+      "w": "showery",
+      "p": "/ˈʃaʊəri/",
+      "m": "阵雨的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a shower",
+      "meaning": "洗澡"
+    },
+    {
+      "pattern": "have a shower",
+      "meaning": "淋浴"
+    },
+    {
+      "pattern": "shower curtain",
+      "meaning": "浴帘"
+    },
+    {
+      "pattern": "a shower of rain",
+      "meaning": "一阵雨"
+    },
+    {
+      "pattern": "shower with",
+      "meaning": "与…淋浴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I take a {{w}} every morning.",
+      "cn": "我每天早上洗澡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "After sports, he had a quick {{w}}.",
+      "cn": "运动后他冲了个澡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There was a short {{w}} of rain.",
+      "cn": "下了一阵短雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed and went to bed.",
+      "cn": "她洗了澡就睡了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take a shower 洗澡",
+      "text": "洗澡用 take/have a shower。",
+      "wrong": "take shower",
+      "right": "take a shower"
+    },
+    {
+      "tip": "shower 也可指阵雨",
+      "text": "一阵雨是 a shower of rain。",
+      "wrong": "a shower rain",
+      "right": "a shower of rain"
+    },
+    {
+      "tip": "与 bath 区分",
+      "text": "shower 是淋浴，bath 是泡澡。",
+      "wrong": "take a bath standing",
+      "right": "take a shower"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shower",
+        "淋浴",
+        "take a shower"
+      ],
+      [
+        "bath",
+        "泡澡",
+        "have a bath"
+      ],
+      [
+        "rain",
+        "雨",
+        "heavy rain"
+      ],
+      [
+        "spray",
+        "喷洒",
+        "a spray of water"
+      ],
+      [
+        "drizzle",
+        "细雨",
+        "light drizzle"
+      ]
+    ],
+    "chant": "淋浴 shower，泡澡 bath，雨 rain，细雨 drizzle。"
+  },
+  "fills": [
+    {
+      "sentence": "I take a ___ every morning.",
+      "answer": "shower",
+      "hint": "淋浴"
+    },
+    {
+      "sentence": "After sports, he had a quick ___.",
+      "answer": "shower",
+      "hint": "洗澡"
+    },
+    {
+      "sentence": "There was a short ___ of rain.",
+      "answer": "shower",
+      "hint": "阵雨"
+    },
+    {
+      "sentence": "She ___ed and went to bed.",
+      "answer": "showered",
+      "hint": "洗澡"
+    },
+    {
+      "sentence": "He prefers a ___ to a bath.",
+      "answer": "shower",
+      "hint": "淋浴"
+    }
+  ],
+  "review": [
+    "复述水流倾泻而下的画面",
+    "take a shower",
+    "一阵雨 a shower of rain",
+    "区分 shower / bath"
+  ],
+  "writeSample": "I take a {{w}} every morning."
+}

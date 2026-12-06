@@ -1,0 +1,204 @@
+{
+  "word": "glasses",
+  "ipaUK": "ˈɡlɑːsɪz",
+  "ipaUS": "ˈɡlæsɪz",
+  "pos": "n.",
+  "gloss": "眼镜",
+  "skin": {
+    "name": "眼镜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "glass（玻璃）+ es",
+    "origin": "戴在眼前的透明镜片",
+    "sense": "画面里女孩戴着眼镜认真看书"
+  },
+  "scene": {
+    "main": "女孩戴着一副圆框眼镜，双手捧着书认真阅读，镜片后的目光专注",
+    "sub": "戴在眼前的透明镜片",
+    "template": "glasses",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "glasses",
+      "p": "/ˈɡlɑːsɪz/",
+      "m": "眼镜"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃杯"
+    },
+    {
+      "pos": "n.",
+      "w": "lens",
+      "p": "/lenz/",
+      "m": "镜片"
+    },
+    {
+      "pos": "n.",
+      "w": "sunglasses",
+      "p": "/ˈsʌnɡlɑːsɪz/",
+      "m": "墨镜"
+    },
+    {
+      "pos": "n.",
+      "w": "frame",
+      "p": "/freɪm/",
+      "m": "镜框"
+    },
+    {
+      "pos": "v.",
+      "w": "wear",
+      "p": "/weə/",
+      "m": "戴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear glasses",
+      "meaning": "戴眼镜"
+    },
+    {
+      "pattern": "a pair of glasses",
+      "meaning": "一副眼镜"
+    },
+    {
+      "pattern": "reading glasses",
+      "meaning": "老花镜"
+    },
+    {
+      "pattern": "glasses case",
+      "meaning": "眼镜盒"
+    },
+    {
+      "pattern": "put on glasses",
+      "meaning": "戴上眼镜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wears {{w}} when reading.",
+      "cn": "她读书时戴眼镜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I need a new pair of {{w}}.",
+      "cn": "我需要一副新眼镜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where are my {{w}}?",
+      "cn": "我的眼镜在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took off his {{w}}.",
+      "cn": "他摘下眼镜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "glasses 常用复数",
+      "text": "眼镜是复数 glasses。",
+      "wrong": "a glasses",
+      "right": "a pair of glasses"
+    },
+    {
+      "tip": "一副用 pair",
+      "text": "一副眼镜是 a pair of glasses。",
+      "wrong": "two glasses of eyes",
+      "right": "two pairs of glasses"
+    },
+    {
+      "tip": "glass 是玻璃杯",
+      "text": "glass 单数指玻璃杯。",
+      "wrong": "wear a glass",
+      "right": "wear glasses"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "glasses",
+        "眼镜",
+        "wear glasses"
+      ],
+      [
+        "glass",
+        "玻璃杯",
+        "a glass of water"
+      ],
+      [
+        "sunglasses",
+        "墨镜",
+        "wear sunglasses"
+      ],
+      [
+        "lens",
+        "镜片",
+        "a camera lens"
+      ],
+      [
+        "goggles",
+        "护目镜",
+        "wear goggles"
+      ]
+    ],
+    "chant": "眼镜 glasses，玻璃杯 glass，墨镜 sunglasses，护目镜 goggles。"
+  },
+  "fills": [
+    {
+      "sentence": "She wears ___ when reading.",
+      "answer": "glasses",
+      "hint": "眼镜"
+    },
+    {
+      "sentence": "I need a new pair of ___.",
+      "answer": "glasses",
+      "hint": "眼镜"
+    },
+    {
+      "sentence": "Where are my ___.",
+      "answer": "glasses",
+      "hint": "眼镜"
+    },
+    {
+      "sentence": "He took off his ___.",
+      "answer": "glasses",
+      "hint": "眼镜"
+    },
+    {
+      "sentence": "I drank a ___ of water.",
+      "answer": "glass",
+      "hint": "玻璃杯"
+    }
+  ],
+  "review": [
+    "复述女孩戴眼镜读书的画面",
+    "glasses 用复数",
+    "a pair of glasses",
+    "区分 glasses / glass"
+  ],
+  "writeSample": "She wears {{w}} when reading."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "question",
+  "ipaUK": "ˈkwestʃən",
+  "ipaUS": "ˈkwestʃən",
+  "pos": "n. · v.",
+  "gloss": "问题 · 提问",
+  "skin": {
+    "name": "问题",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "quest（寻求）+ ion",
+    "origin": "寻求答案的话语",
+    "sense": "画面里教室里学生举手发问"
+  },
+  "scene": {
+    "main": "教室里老师站在讲台前，一名学生举手提问，其他同学回头看过来",
+    "sub": "寻求答案的话语",
+    "template": "question",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "question",
+      "p": "/ˈkwestʃən/",
+      "m": "问题"
+    },
+    {
+      "pos": "v.",
+      "w": "question",
+      "p": "/ˈkwestʃən/",
+      "m": "质疑"
+    },
+    {
+      "pos": "adj.",
+      "w": "questionable",
+      "p": "/ˈkwestʃənəbl/",
+      "m": "可疑的"
+    },
+    {
+      "pos": "n.",
+      "w": "questionnaire",
+      "p": "/ˌkwestʃəˈneə/",
+      "m": "问卷"
+    },
+    {
+      "pos": "v.",
+      "w": "questioning",
+      "p": "/ˈkwestʃənɪŋ/",
+      "m": "提问"
+    },
+    {
+      "pos": "n.",
+      "w": "query",
+      "p": "/ˈkwɪəri/",
+      "m": "询问"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ask a question",
+      "meaning": "提问"
+    },
+    {
+      "pattern": "answer a question",
+      "meaning": "回答问题"
+    },
+    {
+      "pattern": "raise a question",
+      "meaning": "提出问题"
+    },
+    {
+      "pattern": "out of the question",
+      "meaning": "不可能"
+    },
+    {
+      "pattern": "question mark",
+      "meaning": "问号"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "May I ask you a {{w}}?",
+      "cn": "我可以问你一个问题吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The teacher answered every {{w}} patiently.",
+      "cn": "老师耐心回答了每个问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is out of the {{w}}.",
+      "cn": "那是完全不可能的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Scientists {{w}} the old theory.",
+      "cn": "科学家质疑那个旧理论。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "提问用 ask a question",
+      "text": "说\"问问题\"要用 ask。",
+      "wrong": "make a question",
+      "right": "ask a question"
+    },
+    {
+      "tip": "out of the question 意为不可能",
+      "text": "不是\"在问题之外\"。",
+      "wrong": "out of question",
+      "right": "out of the question"
+    },
+    {
+      "tip": "questionable 是形容词",
+      "text": "可疑的用 questionable。",
+      "wrong": "a question answer",
+      "right": "a questionable answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "question",
+        "问题",
+        "ask a question"
+      ],
+      [
+        "problem",
+        "难题",
+        "solve a problem"
+      ],
+      [
+        "query",
+        "询问",
+        "raise a query"
+      ],
+      [
+        "doubt",
+        "怀疑",
+        "have a doubt"
+      ],
+      [
+        "issue",
+        "议题",
+        "a key issue"
+      ]
+    ],
+    "chant": "问题 question，难题 problem，询问 query，怀疑 doubt。"
+  },
+  "fills": [
+    {
+      "sentence": "May I ask you a ___?",
+      "answer": "question",
+      "hint": "问题"
+    },
+    {
+      "sentence": "The teacher answered every ___ patiently.",
+      "answer": "question",
+      "hint": "问题"
+    },
+    {
+      "sentence": "That is out of the ___.",
+      "answer": "question",
+      "hint": "不可能"
+    },
+    {
+      "sentence": "Scientists ___ the old theory.",
+      "answer": "questioned",
+      "hint": "质疑(过去式)"
+    },
+    {
+      "sentence": "That is a ___ answer.",
+      "answer": "questionable",
+      "hint": "可疑的"
+    }
+  ],
+  "review": [
+    "复述学生举手提问的画面",
+    "记 quest 寻求 + ion",
+    "提问用 ask a question",
+    "区分 question / problem"
+  ],
+  "writeSample": "May I ask you a {{w}}?"
+}

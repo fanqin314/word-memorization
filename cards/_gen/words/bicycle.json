@@ -1,0 +1,204 @@
+{
+  "word": "bicycle",
+  "ipaUK": "ˈbaɪsɪkl",
+  "ipaUS": "ˈbaɪsɪkl",
+  "pos": "n.",
+  "gloss": "自行车",
+  "skin": {
+    "name": "自行车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bi-（二）+ cycle（循环/轮）",
+    "origin": "两个轮子循环转动",
+    "sense": "画面里女士在湖边骑着两轮自行车"
+  },
+  "scene": {
+    "main": "女士骑着自行车沿湖边小路前行，两个轮子平稳转动，湖光山色在旁",
+    "sub": "两个轮子循环转动",
+    "template": "bicycle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bicycle",
+      "p": "/ˈbaɪsɪkl/",
+      "m": "自行车"
+    },
+    {
+      "pos": "n.",
+      "w": "bike",
+      "p": "/baɪk/",
+      "m": "自行车"
+    },
+    {
+      "pos": "n.",
+      "w": "cycle",
+      "p": "/ˈsaɪkl/",
+      "m": "骑车"
+    },
+    {
+      "pos": "n.",
+      "w": "rider",
+      "p": "/ˈraɪdə/",
+      "m": "骑车人"
+    },
+    {
+      "pos": "n.",
+      "w": "wheel",
+      "p": "/wiːl/",
+      "m": "轮子"
+    },
+    {
+      "pos": "n.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "出行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by bicycle",
+      "meaning": "骑自行车"
+    },
+    {
+      "pattern": "ride a bicycle",
+      "meaning": "骑自行车"
+    },
+    {
+      "pattern": "bicycle lane",
+      "meaning": "自行车道"
+    },
+    {
+      "pattern": "bicycle pump",
+      "meaning": "打气筒"
+    },
+    {
+      "pattern": "a new bicycle",
+      "meaning": "一辆新自行车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She rides a {{w}} by the lake.",
+      "cn": "她在湖边骑自行车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went there by {{w}}.",
+      "cn": "我们骑自行车去那里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} has two wheels.",
+      "cn": "这辆自行车有两个轮子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a new {{w}}.",
+      "cn": "他买了一辆新自行车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "by bicycle 不加冠词",
+      "text": "骑自行车用 by bicycle。",
+      "wrong": "by a bicycle",
+      "right": "by bicycle"
+    },
+    {
+      "tip": "bicycle 与 bike",
+      "text": "bicycle 正式，bike 口语。",
+      "wrong": "ride a bike by",
+      "right": "ride a bicycle"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一辆车是 a bicycle。",
+      "wrong": "two bicycle",
+      "right": "two bicycles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bicycle",
+        "自行车",
+        "by bicycle"
+      ],
+      [
+        "bike",
+        "自行车",
+        "ride a bike"
+      ],
+      [
+        "motorcycle",
+        "摩托车",
+        "a motorcycle"
+      ],
+      [
+        "car",
+        "汽车",
+        "by car"
+      ],
+      [
+        "cycle",
+        "骑车",
+        "go cycling"
+      ]
+    ],
+    "chant": "自行车 bicycle，口语 bike，摩托车 motorcycle，骑车 cycle。"
+  },
+  "fills": [
+    {
+      "sentence": "She rides a ___ by the lake.",
+      "answer": "bicycle",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "We went there by ___.",
+      "answer": "bicycle",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "The ___ has two wheels.",
+      "answer": "bicycle",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "He bought a new ___.",
+      "answer": "bicycle",
+      "hint": "自行车"
+    },
+    {
+      "sentence": "He rides a ___ to work.",
+      "answer": "bike",
+      "hint": "自行车"
+    }
+  ],
+  "review": [
+    "复述湖边骑车的画面",
+    "bi- 二 + cycle 轮",
+    "by bicycle 不加冠词",
+    "区分 bicycle / bike"
+  ],
+  "writeSample": "She rides a {{w}} by the lake."
+}

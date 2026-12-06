@@ -1,0 +1,204 @@
+{
+  "word": "party",
+  "ipaUK": "ˈpɑːti",
+  "ipaUS": "ˈpɑːrti",
+  "pos": "n.",
+  "gloss": "聚会 · 政党",
+  "skin": {
+    "name": "聚会",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "party（聚会）",
+    "origin": "一群人相聚欢庆",
+    "sense": "画面里众人围桌庆祝，彩带飞舞"
+  },
+  "scene": {
+    "main": "一群人围在摆满食物的桌子旁欢呼庆祝，空中飘着彩带，气氛热闹",
+    "sub": "一群人相聚欢庆",
+    "template": "party",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "party",
+      "p": "/ˈpɑːti/",
+      "m": "聚会"
+    },
+    {
+      "pos": "n.",
+      "w": "celebration",
+      "p": "/ˌselɪˈbreɪʃn/",
+      "m": "庆祝"
+    },
+    {
+      "pos": "n.",
+      "w": "festival",
+      "p": "/ˈfestɪvl/",
+      "m": "节日"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "n.",
+      "w": "host",
+      "p": "/həʊst/",
+      "m": "主人"
+    },
+    {
+      "pos": "n.",
+      "w": "political party",
+      "p": "/pəˈlɪtɪkl ˈpɑːti/",
+      "m": "政党"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a party",
+      "meaning": "举办聚会"
+    },
+    {
+      "pattern": "birthday party",
+      "meaning": "生日派对"
+    },
+    {
+      "pattern": "party time",
+      "meaning": "欢乐时光"
+    },
+    {
+      "pattern": "go to a party",
+      "meaning": "参加聚会"
+    },
+    {
+      "pattern": "party guest",
+      "meaning": "聚会客人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a {{w}} last Saturday.",
+      "cn": "上周六我们办了个聚会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was invited to a birthday {{w}}.",
+      "cn": "她被邀请参加生日派对。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} starts at seven.",
+      "cn": "聚会七点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone enjoyed the {{w}}.",
+      "cn": "每个人都享受了这次聚会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 parties",
+      "text": "party 变复数去 y 加 ies。",
+      "wrong": "partys last week",
+      "right": "parties last week"
+    },
+    {
+      "tip": "\"政党\"也是 party",
+      "text": "政治党派也叫 party。",
+      "wrong": "a party of politics",
+      "right": "a political party"
+    },
+    {
+      "tip": "have a party 举办聚会",
+      "text": "办聚会用 have a party。",
+      "wrong": "make a party",
+      "right": "have a party"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "party",
+        "聚会",
+        "have a party"
+      ],
+      [
+        "celebration",
+        "庆祝",
+        "a big celebration"
+      ],
+      [
+        "festival",
+        "节日",
+        "a spring festival"
+      ],
+      [
+        "meeting",
+        "会议",
+        "a staff meeting"
+      ],
+      [
+        "gathering",
+        "聚会",
+        "a family gathering"
+      ]
+    ],
+    "chant": "聚会 party，庆祝 celebration，节日 festival，集会 gathering。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a ___ last Saturday.",
+      "answer": "party",
+      "hint": "聚会"
+    },
+    {
+      "sentence": "She was invited to a birthday ___.",
+      "answer": "party",
+      "hint": "派对"
+    },
+    {
+      "sentence": "The ___ starts at seven.",
+      "answer": "party",
+      "hint": "聚会"
+    },
+    {
+      "sentence": "Everyone enjoyed the ___.",
+      "answer": "party",
+      "hint": "聚会"
+    },
+    {
+      "sentence": "They held two ___.",
+      "answer": "parties",
+      "hint": "聚会"
+    }
+  ],
+  "review": [
+    "复述众人围桌庆祝的画面",
+    "复数 parties",
+    "have a party",
+    "区分 party / festival"
+  ],
+  "writeSample": "We had a {{w}} last Saturday."
+}

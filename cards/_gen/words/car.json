@@ -1,0 +1,204 @@
+{
+  "word": "car",
+  "ipaUK": "kɑː",
+  "ipaUS": "kɑːr",
+  "pos": "n.",
+  "gloss": "汽车",
+  "skin": {
+    "name": "汽车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "car（汽车）",
+    "origin": "载人的机动车",
+    "sense": "画面里一家人正准备上车出行"
+  },
+  "scene": {
+    "main": "一辆汽车停在路边，车门打开，一家人正准备上车出行，阳光洒在车身上",
+    "sub": "载人的机动车",
+    "template": "car",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "car",
+      "p": "/kɑː/",
+      "m": "汽车"
+    },
+    {
+      "pos": "n.",
+      "w": "bus",
+      "p": "/bʌs/",
+      "m": "公交车"
+    },
+    {
+      "pos": "n.",
+      "w": "taxi",
+      "p": "/ˈtæksi/",
+      "m": "出租车"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    },
+    {
+      "pos": "n.",
+      "w": "garage",
+      "p": "/ˈɡærɑːʒ/",
+      "m": "车库"
+    },
+    {
+      "pos": "n.",
+      "w": "vehicle",
+      "p": "/ˈviːəkl/",
+      "m": "车辆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by car",
+      "meaning": "乘汽车"
+    },
+    {
+      "pattern": "drive a car",
+      "meaning": "开车"
+    },
+    {
+      "pattern": "car park",
+      "meaning": "停车场"
+    },
+    {
+      "pattern": "car door",
+      "meaning": "车门"
+    },
+    {
+      "pattern": "a new car",
+      "meaning": "一辆新车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They went there by {{w}}.",
+      "cn": "他们开车去了那里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My father drives a blue {{w}}.",
+      "cn": "我父亲开一辆蓝色汽车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please get into the {{w}}.",
+      "cn": "请上车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is parked outside.",
+      "cn": "车停在外面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "by car 不加冠词",
+      "text": "乘汽车用 by car。",
+      "wrong": "by a car to work",
+      "right": "by car to work"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一辆车是 a car。",
+      "wrong": "two car",
+      "right": "two cars"
+    },
+    {
+      "tip": "car 与 vehicle",
+      "text": "car 是轿车，vehicle 泛指车辆。",
+      "wrong": "a vehicle of small",
+      "right": "a small car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "car",
+        "汽车",
+        "by car"
+      ],
+      [
+        "bus",
+        "公交车",
+        "by bus"
+      ],
+      [
+        "taxi",
+        "出租车",
+        "by taxi"
+      ],
+      [
+        "vehicle",
+        "车辆",
+        "a motor vehicle"
+      ],
+      [
+        "train",
+        "火车",
+        "by train"
+      ]
+    ],
+    "chant": "汽车 car，公交车 bus，出租车 taxi，车辆 vehicle。"
+  },
+  "fills": [
+    {
+      "sentence": "They went there by ___.",
+      "answer": "car",
+      "hint": "汽车"
+    },
+    {
+      "sentence": "My father drives a blue ___.",
+      "answer": "car",
+      "hint": "汽车"
+    },
+    {
+      "sentence": "Please get into the ___.",
+      "answer": "car",
+      "hint": "汽车"
+    },
+    {
+      "sentence": "The ___ is parked outside.",
+      "answer": "car",
+      "hint": "汽车"
+    },
+    {
+      "sentence": "There are two ___ outside.",
+      "answer": "cars",
+      "hint": "汽车"
+    }
+  ],
+  "review": [
+    "复述一家人准备上车的画面",
+    "by car 不加冠词",
+    "复数 cars",
+    "区分 car / vehicle"
+  ],
+  "writeSample": "They went there by {{w}}."
+}

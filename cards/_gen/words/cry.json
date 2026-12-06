@@ -1,0 +1,204 @@
+{
+  "word": "cry",
+  "ipaUK": "kraɪ",
+  "ipaUS": "kraɪ",
+  "pos": "v. · n.",
+  "gloss": "哭 · 喊叫",
+  "skin": {
+    "name": "哭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cry（哭）",
+    "origin": "因难过而流泪",
+    "sense": "画面里母亲抱着哭泣的孩子轻轻安慰"
+  },
+  "scene": {
+    "main": "母亲抱着一个哭泣的孩子，轻拍后背安慰，孩子眼泪汪汪，神情委屈",
+    "sub": "因难过而流泪",
+    "template": "cry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cry",
+      "p": "/kraɪ/",
+      "m": "哭"
+    },
+    {
+      "pos": "v.",
+      "w": "cried",
+      "p": "/kraɪd/",
+      "m": "哭(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "tear",
+      "p": "/tɪə/",
+      "m": "眼泪"
+    },
+    {
+      "pos": "v.",
+      "w": "weep",
+      "p": "/wiːp/",
+      "m": "哭泣"
+    },
+    {
+      "pos": "n.",
+      "w": "sob",
+      "p": "/sɒb/",
+      "m": "抽泣"
+    },
+    {
+      "pos": "v.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "笑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cry out",
+      "meaning": "大声喊叫"
+    },
+    {
+      "pattern": "cry over",
+      "meaning": "为…哭泣"
+    },
+    {
+      "pattern": "cry for help",
+      "meaning": "呼救"
+    },
+    {
+      "pattern": "cry one's eyes out",
+      "meaning": "哭得死去活来"
+    },
+    {
+      "pattern": "don't cry",
+      "meaning": "别哭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The baby began to {{w}}.",
+      "cn": "婴儿开始哭了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed when she heard the news.",
+      "cn": "她听到消息时哭了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The child {{w}}ed for help.",
+      "cn": "孩子大声呼救。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Don't {{w}} over spilt milk.",
+      "cn": "不要为打翻的牛奶哭泣。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 cried",
+      "text": "规则变化去 y 加 ied。",
+      "wrong": "cryed when",
+      "right": "cried when"
+    },
+    {
+      "tip": "三单 cries",
+      "text": "第三人称单数去 y 加 ies。",
+      "wrong": "she cry often",
+      "right": "she cries often"
+    },
+    {
+      "tip": "cry 与 weep 区分",
+      "text": "cry 出声哭，weep 无声流泪。",
+      "wrong": "weep out loud",
+      "right": "cry out loud"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cry",
+        "哭",
+        "cry over"
+      ],
+      [
+        "weep",
+        "流泪",
+        "weep quietly"
+      ],
+      [
+        "sob",
+        "抽泣",
+        "sob loudly"
+      ],
+      [
+        "laugh",
+        "笑",
+        "laugh at"
+      ],
+      [
+        "shout",
+        "喊叫",
+        "shout for help"
+      ]
+    ],
+    "chant": "哭 cry，流泪 weep，抽泣 sob，笑 laugh。"
+  },
+  "fills": [
+    {
+      "sentence": "The baby began to ___.",
+      "answer": "cry",
+      "hint": "哭"
+    },
+    {
+      "sentence": "She ___ed when she heard the news.",
+      "answer": "cried",
+      "hint": "哭(过去式)"
+    },
+    {
+      "sentence": "The child ___ed for help.",
+      "answer": "cried",
+      "hint": "呼喊"
+    },
+    {
+      "sentence": "Don't ___ over spilt milk.",
+      "answer": "cry",
+      "hint": "哭泣"
+    },
+    {
+      "sentence": "She ___s often.",
+      "answer": "cries",
+      "hint": "哭(三单)"
+    }
+  ],
+  "review": [
+    "复述母亲抱孩子的画面",
+    "过去式 cried 三单 cries",
+    "cry for help 呼救",
+    "区分 cry / weep"
+  ],
+  "writeSample": "The baby began to {{w}}."
+}

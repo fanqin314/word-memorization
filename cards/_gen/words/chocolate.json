@@ -1,0 +1,204 @@
+{
+  "word": "chocolate",
+  "ipaUK": "ˈtʃɒklət",
+  "ipaUS": "ˈtʃɔːklət",
+  "pos": "n.",
+  "gloss": "巧克力",
+  "skin": {
+    "name": "巧克力",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "chocolate（巧克力）",
+    "origin": "一种可可制成的甜食",
+    "sense": "画面里两人分享盘中的巧克力甜点"
+  },
+  "scene": {
+    "main": "两人坐在桌前，盘中摆着切好的巧克力甜点，一人一块正吃得开心",
+    "sub": "一种可可制成的甜食",
+    "template": "chocolate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chocolate",
+      "p": "/ˈtʃɒklət/",
+      "m": "巧克力"
+    },
+    {
+      "pos": "n.",
+      "w": "cocoa",
+      "p": "/ˈkəʊkəʊ/",
+      "m": "可可"
+    },
+    {
+      "pos": "n.",
+      "w": "candy",
+      "p": "/ˈkændi/",
+      "m": "糖果"
+    },
+    {
+      "pos": "n.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜食"
+    },
+    {
+      "pos": "n.",
+      "w": "dessert",
+      "p": "/dɪˈzɜːt/",
+      "m": "甜点"
+    },
+    {
+      "pos": "adj.",
+      "w": "chocolaty",
+      "p": "/ˈtʃɒkləti/",
+      "m": "巧克力味的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bar of chocolate",
+      "meaning": "一块巧克力"
+    },
+    {
+      "pattern": "chocolate cake",
+      "meaning": "巧克力蛋糕"
+    },
+    {
+      "pattern": "hot chocolate",
+      "meaning": "热可可"
+    },
+    {
+      "pattern": "dark chocolate",
+      "meaning": "黑巧克力"
+    },
+    {
+      "pattern": "box of chocolates",
+      "meaning": "一盒巧克力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a bar of {{w}}.",
+      "cn": "她买了一块巧克力。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I like {{w}} cake very much.",
+      "cn": "我非常喜欢巧克力蛋糕。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}}?",
+      "cn": "你想要些巧克力吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They shared a box of {{w}}s.",
+      "cn": "他们分享了一盒巧克力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数或可数看语境",
+      "text": "泛指巧克力不可数，一块块可数。",
+      "wrong": "a chocolate bar of",
+      "right": "a bar of chocolate"
+    },
+    {
+      "tip": "a bar of 一块",
+      "text": "一条巧克力用 a bar of。",
+      "wrong": "a piece of chocolate bar",
+      "right": "a bar of chocolate"
+    },
+    {
+      "tip": "与 cocoa 区分",
+      "text": "chocolate 是巧克力，cocoa 是可可粉。",
+      "wrong": "drink chocolate cocoa",
+      "right": "drink hot chocolate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chocolate",
+        "巧克力",
+        "a bar of chocolate"
+      ],
+      [
+        "candy",
+        "糖果",
+        "a piece of candy"
+      ],
+      [
+        "dessert",
+        "甜点",
+        "a sweet dessert"
+      ],
+      [
+        "cocoa",
+        "可可",
+        "hot cocoa"
+      ],
+      [
+        "sweet",
+        "甜食",
+        "a box of sweets"
+      ]
+    ],
+    "chant": "巧克力 chocolate，糖果 candy，甜点 dessert，可可 cocoa。"
+  },
+  "fills": [
+    {
+      "sentence": "She bought a bar of ___.",
+      "answer": "chocolate",
+      "hint": "巧克力"
+    },
+    {
+      "sentence": "I like ___ cake very much.",
+      "answer": "chocolate",
+      "hint": "巧克力"
+    },
+    {
+      "sentence": "Would you like some ___.",
+      "answer": "chocolate",
+      "hint": "巧克力"
+    },
+    {
+      "sentence": "They shared a box of ___.",
+      "answer": "chocolates",
+      "hint": "巧克力"
+    },
+    {
+      "sentence": "He drinks hot ___.",
+      "answer": "cocoa",
+      "hint": "可可"
+    }
+  ],
+  "review": [
+    "复述两人分享巧克力甜点的画面",
+    "a bar of chocolate",
+    "泛指不可数",
+    "区分 chocolate / cocoa"
+  ],
+  "writeSample": "She bought a bar of {{w}}."
+}

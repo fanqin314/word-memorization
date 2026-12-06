@@ -1,0 +1,204 @@
+{
+  "word": "cola",
+  "ipaUK": "ˈkəʊlə",
+  "ipaUS": "ˈkoʊlə",
+  "pos": "n.",
+  "gloss": "可乐",
+  "skin": {
+    "name": "可乐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cola（可乐）",
+    "origin": "一种深色甜饮料",
+    "sense": "画面里琥珀色的可乐正倒进冰镇玻璃杯"
+  },
+  "scene": {
+    "main": "深褐色的可乐从瓶口倒进装满冰块的玻璃杯，泡沫泛起，清凉诱人",
+    "sub": "一种深色甜饮料",
+    "template": "cola",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cola",
+      "p": "/ˈkəʊlə/",
+      "m": "可乐"
+    },
+    {
+      "pos": "n.",
+      "w": "soda",
+      "p": "/ˈsəʊdə/",
+      "m": "汽水"
+    },
+    {
+      "pos": "n.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "饮料"
+    },
+    {
+      "pos": "n.",
+      "w": "beverage",
+      "p": "/ˈbevərɪdʒ/",
+      "m": "饮品"
+    },
+    {
+      "pos": "n.",
+      "w": "coke",
+      "p": "/kəʊk/",
+      "m": "可口可乐"
+    },
+    {
+      "pos": "n.",
+      "w": "fizz",
+      "p": "/fɪz/",
+      "m": "气泡"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bottle of cola",
+      "meaning": "一瓶可乐"
+    },
+    {
+      "pattern": "drink cola",
+      "meaning": "喝可乐"
+    },
+    {
+      "pattern": "cola with ice",
+      "meaning": "加冰可乐"
+    },
+    {
+      "pattern": "a can of cola",
+      "meaning": "一罐可乐"
+    },
+    {
+      "pattern": "sugar-free cola",
+      "meaning": "无糖可乐"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He poured some {{w}} into the glass.",
+      "cn": "他往杯里倒了些可乐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I would like a bottle of {{w}}.",
+      "cn": "我想要一瓶可乐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is poured over ice.",
+      "cn": "可乐倒在冰上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Too much {{w}} is not good for you.",
+      "cn": "喝太多可乐对你不好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "可乐不可数，按瓶/罐计数。",
+      "wrong": "a cola in the glass",
+      "right": "some cola in the glass"
+    },
+    {
+      "tip": "cola 与 coke",
+      "text": "cola 是可乐类，Coke 是品牌。",
+      "wrong": "drink a Coke cola",
+      "right": "drink a Coke"
+    },
+    {
+      "tip": "与 soda 区分",
+      "text": "soda 泛指汽水，cola 特指可乐。",
+      "wrong": "soda called cola",
+      "right": "cola"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cola",
+        "可乐",
+        "a bottle of cola"
+      ],
+      [
+        "soda",
+        "汽水",
+        "a can of soda"
+      ],
+      [
+        "juice",
+        "果汁",
+        "a glass of juice"
+      ],
+      [
+        "water",
+        "水",
+        "a bottle of water"
+      ],
+      [
+        "coffee",
+        "咖啡",
+        "a cup of coffee"
+      ]
+    ],
+    "chant": "可乐 cola，汽水 soda，果汁 juice，咖啡 coffee。"
+  },
+  "fills": [
+    {
+      "sentence": "He poured some ___ into the glass.",
+      "answer": "cola",
+      "hint": "可乐"
+    },
+    {
+      "sentence": "I would like a bottle of ___.",
+      "answer": "cola",
+      "hint": "可乐"
+    },
+    {
+      "sentence": "The ___ is poured over ice.",
+      "answer": "cola",
+      "hint": "可乐"
+    },
+    {
+      "sentence": "Too much ___ is not good for you.",
+      "answer": "cola",
+      "hint": "可乐"
+    },
+    {
+      "sentence": "She ordered a can of ___.",
+      "answer": "soda",
+      "hint": "汽水"
+    }
+  ],
+  "review": [
+    "复述可乐倒入冰杯的画面",
+    "cola 不可数",
+    "a bottle of cola",
+    "区分 cola / soda"
+  ],
+  "writeSample": "He poured some {{w}} into the glass."
+}

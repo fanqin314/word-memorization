@@ -1,0 +1,204 @@
+{
+  "word": "important",
+  "ipaUK": "ɪmˈpɔːtnt",
+  "ipaUS": "ɪmˈpɔːrtnt",
+  "pos": "adj.",
+  "gloss": "重要的 · 要紧的",
+  "skin": {
+    "name": "重要的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "im-（进入）+ port（携带）+ ant",
+    "origin": "带进来的要事",
+    "sense": "画面里男人雨中撑伞大步前行，事情紧要"
+  },
+  "scene": {
+    "main": "男人撑着伞在雨中大步向前，神色认真，像是赶去办一件要紧事",
+    "sub": "带进来的要事",
+    "template": "important",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "important",
+      "p": "/ɪmˈpɔːtnt/",
+      "m": "重要的"
+    },
+    {
+      "pos": "n.",
+      "w": "importance",
+      "p": "/ɪmˈpɔːtns/",
+      "m": "重要性"
+    },
+    {
+      "pos": "v.",
+      "w": "import",
+      "p": "/ɪmˈpɔːt/",
+      "m": "进口"
+    },
+    {
+      "pos": "adv.",
+      "w": "importantly",
+      "p": "/ɪmˈpɔːtntli/",
+      "m": "重要地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unimportant",
+      "p": "/ˌʌnɪmˈpɔːtnt/",
+      "m": "不重要的"
+    },
+    {
+      "pos": "n.",
+      "w": "importance",
+      "p": "/ɪmˈpɔːtns/",
+      "m": "重要"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be important to",
+      "meaning": "对…重要"
+    },
+    {
+      "pattern": "important role",
+      "meaning": "重要作用"
+    },
+    {
+      "pattern": "play an important part",
+      "meaning": "扮演重要角色"
+    },
+    {
+      "pattern": "most important",
+      "meaning": "最重要的"
+    },
+    {
+      "pattern": "important decision",
+      "meaning": "重要决定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is an {{w}} decision for our team.",
+      "cn": "这对我们团队是个重要决定。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Education plays an {{w}} role in life.",
+      "cn": "教育在生活中扮演重要角色。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to arrive on time.",
+      "cn": "准时到达很重要。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She stressed the {{w}} of sleep.",
+      "cn": "她强调了睡眠的重要性。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "important 以元音开头，用 an important。",
+      "wrong": "a important role",
+      "right": "an important role"
+    },
+    {
+      "tip": "名词是 importance",
+      "text": "重要性名词是 importance。",
+      "wrong": "the important of",
+      "right": "the importance of"
+    },
+    {
+      "tip": "与 import 区分",
+      "text": "important 是形容词，import 是动词进口。",
+      "wrong": "import role",
+      "right": "important role"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "important",
+        "重要的",
+        "an important role"
+      ],
+      [
+        "essential",
+        "必要的",
+        "essential to"
+      ],
+      [
+        "significant",
+        "重要的",
+        "a significant change"
+      ],
+      [
+        "major",
+        "主要的",
+        "a major issue"
+      ],
+      [
+        "trivial",
+        "琐碎的",
+        "a trivial matter"
+      ]
+    ],
+    "chant": "重要的 important，必要的 essential，重大的 significant，琐碎的 trivial。"
+  },
+  "fills": [
+    {
+      "sentence": "This is an ___ decision for our team.",
+      "answer": "important",
+      "hint": "重要的"
+    },
+    {
+      "sentence": "Education plays an ___ role in life.",
+      "answer": "important",
+      "hint": "重要的"
+    },
+    {
+      "sentence": "It is ___ to arrive on time.",
+      "answer": "important",
+      "hint": "重要的"
+    },
+    {
+      "sentence": "She stressed the ___ of sleep.",
+      "answer": "importance",
+      "hint": "重要性"
+    },
+    {
+      "sentence": "That is a ___ matter.",
+      "answer": "important",
+      "hint": "重要的"
+    }
+  ],
+  "review": [
+    "复述雨中撑伞赶路的画面",
+    "记 im- + port 携带",
+    "元音前 an important",
+    "区分 important / import"
+  ],
+  "writeSample": "This is an {{w}} decision for our team."
+}

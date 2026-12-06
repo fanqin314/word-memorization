@@ -1,0 +1,204 @@
+{
+  "word": "key",
+  "ipaUK": "kiː",
+  "ipaUS": "kiː",
+  "pos": "n. · adj.",
+  "gloss": "钥匙 · 关键",
+  "skin": {
+    "name": "钥匙",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "key（钥匙）",
+    "origin": "开锁的小工具",
+    "sense": "画面里一只手正把钥匙插进门锁"
+  },
+  "scene": {
+    "main": "一只手捏着金属钥匙，正对准门上的锁孔插入，准备开门",
+    "sub": "开锁的小工具",
+    "template": "key",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "key",
+      "p": "/kiː/",
+      "m": "钥匙"
+    },
+    {
+      "pos": "n.",
+      "w": "lock",
+      "p": "/lɒk/",
+      "m": "锁"
+    },
+    {
+      "pos": "n.",
+      "w": "keyboard",
+      "p": "/ˈkiːbɔːd/",
+      "m": "键盘"
+    },
+    {
+      "pos": "adj.",
+      "w": "key",
+      "p": "/kiː/",
+      "m": "关键的"
+    },
+    {
+      "pos": "n.",
+      "w": "keyhole",
+      "p": "/ˈkiːhəʊl/",
+      "m": "锁孔"
+    },
+    {
+      "pos": "n.",
+      "w": "keyring",
+      "p": "/ˈkiːrɪŋ/",
+      "m": "钥匙圈"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a key to",
+      "meaning": "…的钥匙"
+    },
+    {
+      "pattern": "key word",
+      "meaning": "关键词"
+    },
+    {
+      "pattern": "turn the key",
+      "meaning": "转动钥匙"
+    },
+    {
+      "pattern": "key point",
+      "meaning": "要点"
+    },
+    {
+      "pattern": "car key",
+      "meaning": "车钥匙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put the {{w}} in the door.",
+      "cn": "他把钥匙插进门里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Practice is the {{w}} to success.",
+      "cn": "练习是成功的关键。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I lost my car {{w}}.",
+      "cn": "我把车钥匙丢了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} point.",
+      "cn": "这是一个关键点。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "the key to 固定搭配",
+      "text": "…的钥匙/关键用 the key to。",
+      "wrong": "the key of the door",
+      "right": "the key to the door"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一把钥匙是 a key。",
+      "wrong": "two key",
+      "right": "two keys"
+    },
+    {
+      "tip": "key 也可作关键的",
+      "text": "形容词 key 放名词前。",
+      "wrong": "a point key",
+      "right": "a key point"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "key",
+        "钥匙",
+        "a key to"
+      ],
+      [
+        "lock",
+        "锁",
+        "on the lock"
+      ],
+      [
+        "keyboard",
+        "键盘",
+        "a computer keyboard"
+      ],
+      [
+        "answer",
+        "答案",
+        "the answer to"
+      ],
+      [
+        "secret",
+        "秘密",
+        "the secret to"
+      ]
+    ],
+    "chant": "钥匙 key，锁 lock，键盘 keyboard，答案 answer。"
+  },
+  "fills": [
+    {
+      "sentence": "He put the ___ in the door.",
+      "answer": "key",
+      "hint": "钥匙"
+    },
+    {
+      "sentence": "Practice is the ___ to success.",
+      "answer": "key",
+      "hint": "关键"
+    },
+    {
+      "sentence": "I lost my car ___.",
+      "answer": "key",
+      "hint": "钥匙"
+    },
+    {
+      "sentence": "This is a ___ point.",
+      "answer": "key",
+      "hint": "关键的"
+    },
+    {
+      "sentence": "The ___ to the door is here.",
+      "answer": "key",
+      "hint": "钥匙"
+    }
+  ],
+  "review": [
+    "复述钥匙插锁孔的画面",
+    "the key to",
+    "key 也是关键",
+    "区分 key / lock"
+  ],
+  "writeSample": "He put the {{w}} in the door."
+}

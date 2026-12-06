@@ -1,0 +1,204 @@
+{
+  "word": "tree",
+  "ipaUK": "triː",
+  "ipaUS": "triː",
+  "pos": "n.",
+  "gloss": "树 · 树木",
+  "skin": {
+    "name": "树",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tree（树）",
+    "origin": "扎根生长的植物",
+    "sense": "画面里枝叶繁茂的大树立在花丛中"
+  },
+  "scene": {
+    "main": "一棵枝叶舒展的大树立在花园中央，树下开满各色花朵，小动物在草地上活动",
+    "sub": "扎根生长的植物",
+    "template": "tree",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    },
+    {
+      "pos": "n.",
+      "w": "forest",
+      "p": "/ˈfɒrɪst/",
+      "m": "森林"
+    },
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "木头"
+    },
+    {
+      "pos": "n.",
+      "w": "branch",
+      "p": "/brɑːntʃ/",
+      "m": "树枝"
+    },
+    {
+      "pos": "n.",
+      "w": "leaf",
+      "p": "/liːf/",
+      "m": "树叶"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a big tree",
+      "meaning": "一棵大树"
+    },
+    {
+      "pattern": "tree trunk",
+      "meaning": "树干"
+    },
+    {
+      "pattern": "under the tree",
+      "meaning": "在树下"
+    },
+    {
+      "pattern": "plant a tree",
+      "meaning": "种树"
+    },
+    {
+      "pattern": "family tree",
+      "meaning": "家谱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a big {{w}} in the garden.",
+      "cn": "花园里有一棵大树。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We planted a {{w}} last spring.",
+      "cn": "去年春天我们种了一棵树。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cat sleeps under the {{w}}.",
+      "cn": "猫睡在树下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Birds are building a nest in the {{w}}.",
+      "cn": "鸟儿正在树上筑巢。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数名词",
+      "text": "一棵树是 a tree。",
+      "wrong": "plant tree",
+      "right": "plant a tree"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "多棵树是 trees。",
+      "wrong": "many tree",
+      "right": "many trees"
+    },
+    {
+      "tip": "tree 与 wood 区分",
+      "text": "tree 是树，wood 是木头。",
+      "wrong": "a piece of tree",
+      "right": "a piece of wood"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tree",
+        "树",
+        "a big tree"
+      ],
+      [
+        "forest",
+        "森林",
+        "in the forest"
+      ],
+      [
+        "bush",
+        "灌木",
+        "a green bush"
+      ],
+      [
+        "plant",
+        "植物",
+        "a green plant"
+      ],
+      [
+        "flower",
+        "花",
+        "a red flower"
+      ]
+    ],
+    "chant": "树 tree，森林 forest，灌木 bush，植物 plant。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a big ___ in the garden.",
+      "answer": "tree",
+      "hint": "树"
+    },
+    {
+      "sentence": "We planted a ___ last spring.",
+      "answer": "tree",
+      "hint": "树"
+    },
+    {
+      "sentence": "The cat sleeps under the ___.",
+      "answer": "tree",
+      "hint": "树"
+    },
+    {
+      "sentence": "Birds are in the ___.",
+      "answer": "tree",
+      "hint": "树"
+    },
+    {
+      "sentence": "There are many ___ in the park.",
+      "answer": "trees",
+      "hint": "树"
+    }
+  ],
+  "review": [
+    "复述花丛中大树的画面",
+    "a tree 可数",
+    "复数 trees",
+    "区分 tree / wood"
+  ],
+  "writeSample": "There is a big {{w}} in the garden."
+}

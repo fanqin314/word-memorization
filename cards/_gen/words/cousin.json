@@ -1,0 +1,204 @@
+{
+  "word": "cousin",
+  "ipaUK": "ˈkʌzn",
+  "ipaUS": "ˈkʌzn",
+  "pos": "n.",
+  "gloss": "堂（表）兄弟姐妹",
+  "skin": {
+    "name": "堂表亲",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cousin（堂表亲）",
+    "origin": "同一祖辈的旁支亲属",
+    "sense": "画面里一大家人在户外聚会，孩子们一起玩耍"
+  },
+  "scene": {
+    "main": "一大家人在户外草地上聚会，几个孩子围在一起玩耍，他们彼此是堂表兄弟姐妹",
+    "sub": "同一祖辈的旁支亲属",
+    "template": "cousin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cousin",
+      "p": "/ˈkʌzn/",
+      "m": "堂表亲"
+    },
+    {
+      "pos": "n.",
+      "w": "brother",
+      "p": "/ˈbrʌðə/",
+      "m": "兄弟"
+    },
+    {
+      "pos": "n.",
+      "w": "sister",
+      "p": "/ˈsɪstə/",
+      "m": "姐妹"
+    },
+    {
+      "pos": "n.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "亲戚"
+    },
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家庭"
+    },
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my cousin",
+      "meaning": "我的堂表亲"
+    },
+    {
+      "pattern": "a distant cousin",
+      "meaning": "远房亲戚"
+    },
+    {
+      "pattern": "cousin once removed",
+      "meaning": "隔代表亲"
+    },
+    {
+      "pattern": "first cousin",
+      "meaning": "嫡堂表亲"
+    },
+    {
+      "pattern": "cousin family",
+      "meaning": "亲戚一家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is coming to visit.",
+      "cn": "我的表亲要来拜访。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I played with my {{w}}s outside.",
+      "cn": "我和堂表亲们在户外玩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is my cousin on my mother's side.",
+      "cn": "她是我母亲那边的表亲。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We are {{w}}s.",
+      "cn": "我们是表亲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不分堂表 sexes",
+      "text": "英语 cousin 不分堂表也不分性别。",
+      "wrong": "my cousin brother",
+      "right": "my cousin"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个表亲是 a cousin。",
+      "wrong": "two cousin",
+      "right": "two cousins"
+    },
+    {
+      "tip": "与 relative 区分",
+      "text": "cousin 是具体表亲，relative 泛指亲戚。",
+      "wrong": "a relative cousin",
+      "right": "a cousin"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cousin",
+        "堂表亲",
+        "my cousin"
+      ],
+      [
+        "relative",
+        "亲戚",
+        "a close relative"
+      ],
+      [
+        "brother",
+        "兄弟",
+        "my brother"
+      ],
+      [
+        "friend",
+        "朋友",
+        "a good friend"
+      ],
+      [
+        "nephew",
+        "侄子",
+        "my nephew"
+      ]
+    ],
+    "chant": "堂表亲 cousin，亲戚 relative，兄弟 brother，侄子 nephew。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is coming to visit.",
+      "answer": "cousin",
+      "hint": "表亲"
+    },
+    {
+      "sentence": "I played with my ___ outside.",
+      "answer": "cousins",
+      "hint": "堂表亲"
+    },
+    {
+      "sentence": "We are ___.",
+      "answer": "cousins",
+      "hint": "表亲"
+    },
+    {
+      "sentence": "She is a close ___.",
+      "answer": "relative",
+      "hint": "亲戚"
+    },
+    {
+      "sentence": "He is my ___.",
+      "answer": "brother",
+      "hint": "兄弟"
+    }
+  ],
+  "review": [
+    "复述一家人户外聚会的画面",
+    "cousin 不分堂表性别",
+    "复数 cousins",
+    "区分 cousin / relative"
+  ],
+  "writeSample": "My {{w}} is coming to visit."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "fact",
+  "ipaUK": "fækt",
+  "ipaUS": "fækt",
+  "pos": "n.",
+  "gloss": "事实 · 真相",
+  "skin": {
+    "name": "事实",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fact（做成的）",
+    "origin": "已经做成的事实",
+    "sense": "画面里女士指着墙上的画作确凿说明"
+  },
+  "scene": {
+    "main": "女士伸手指向墙上装裱的画和资料，向旁人说明一件确凿的事情",
+    "sub": "已经做成的事实",
+    "template": "fact",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fact",
+      "p": "/fækt/",
+      "m": "事实"
+    },
+    {
+      "pos": "adj.",
+      "w": "factual",
+      "p": "/ˈfæktʃuəl/",
+      "m": "事实的"
+    },
+    {
+      "pos": "adv.",
+      "w": "actually",
+      "p": "/ˈæktʃuəli/",
+      "m": "实际上"
+    },
+    {
+      "pos": "n.",
+      "w": "factor",
+      "p": "/ˈfæktə/",
+      "m": "因素"
+    },
+    {
+      "pos": "n.",
+      "w": "truth",
+      "p": "/truːθ/",
+      "m": "真相"
+    },
+    {
+      "pos": "v.",
+      "w": "fact-check",
+      "p": "/ˈfækt tʃek/",
+      "m": "核实事实"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in fact",
+      "meaning": "事实上"
+    },
+    {
+      "pattern": "a fact of life",
+      "meaning": "生活现实"
+    },
+    {
+      "pattern": "the facts",
+      "meaning": "事实真相"
+    },
+    {
+      "pattern": "as a matter of fact",
+      "meaning": "事实上"
+    },
+    {
+      "pattern": "fact or fiction",
+      "meaning": "事实还是虚构"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In {{w}}, the story is not true.",
+      "cn": "事实上，这个故事不是真的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should check the {{w}}s first.",
+      "cn": "我们应该先核实事实。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is a well-known {{w}}.",
+      "cn": "那是众所周知的事实。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The report is full of {{w}}s.",
+      "cn": "这份报告全是事实。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in fact 与 actually 近义",
+      "text": "事实上用 in fact。",
+      "wrong": "on fact",
+      "right": "in fact"
+    },
+    {
+      "tip": "fact 是可数名词",
+      "text": "一个事实用 a fact。",
+      "wrong": "a important fact",
+      "right": "an important fact"
+    },
+    {
+      "tip": "与 truth 区分",
+      "text": "fact 是客观事实，truth 是真相。",
+      "wrong": "tell the fact",
+      "right": "tell the truth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fact",
+        "事实",
+        "in fact"
+      ],
+      [
+        "truth",
+        "真相",
+        "tell the truth"
+      ],
+      [
+        "reality",
+        "现实",
+        "in reality"
+      ],
+      [
+        "opinion",
+        "观点",
+        "in my opinion"
+      ],
+      [
+        "detail",
+        "细节",
+        "a small detail"
+      ]
+    ],
+    "chant": "事实 fact，真相 truth，现实 reality，观点 opinion。"
+  },
+  "fills": [
+    {
+      "sentence": "In ___, the story is not true.",
+      "answer": "fact",
+      "hint": "事实"
+    },
+    {
+      "sentence": "We should check the ___ first.",
+      "answer": "facts",
+      "hint": "事实"
+    },
+    {
+      "sentence": "That is a well-known ___.",
+      "answer": "fact",
+      "hint": "事实"
+    },
+    {
+      "sentence": "The report is full of ___.",
+      "answer": "facts",
+      "hint": "事实"
+    },
+    {
+      "sentence": "It is an important ___.",
+      "answer": "fact",
+      "hint": "事实"
+    }
+  ],
+  "review": [
+    "复述女士指画说明的画面",
+    "记 fact 已做成的事",
+    "短语 in fact",
+    "区分 fact / truth"
+  ],
+  "writeSample": "In {{w}}, the story is not true."
+}

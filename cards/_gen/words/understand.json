@@ -1,0 +1,204 @@
+{
+  "word": "understand",
+  "ipaUK": "ˌʌndəˈstænd",
+  "ipaUS": "ˌʌndərˈstænd",
+  "pos": "v.",
+  "gloss": "理解 · 明白",
+  "skin": {
+    "name": "理解",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "under（在下）+ stand（站）",
+    "origin": "站到下面去体会",
+    "sense": "画面里两人围着桌子交谈，一人认真倾听领会"
+  },
+  "scene": {
+    "main": "两人隔着圆桌交谈，一人比划着讲解，另一人托腮认真听，渐渐领会了意思",
+    "sub": "站到下面去体会",
+    "template": "understand",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "understand",
+      "p": "/ˌʌndəˈstænd/",
+      "m": "理解"
+    },
+    {
+      "pos": "v.",
+      "w": "understood",
+      "p": "/ˌʌndəˈstʊd/",
+      "m": "理解(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "understanding",
+      "p": "/ˌʌndəˈstændɪŋ/",
+      "m": "理解"
+    },
+    {
+      "pos": "v.",
+      "w": "misunderstand",
+      "p": "/ˌmɪsʌndəˈstænd/",
+      "m": "误解"
+    },
+    {
+      "pos": "adj.",
+      "w": "understandable",
+      "p": "/ˌʌndəˈstændəbl/",
+      "m": "可以理解的"
+    },
+    {
+      "pos": "v.",
+      "w": "comprehend",
+      "p": "/ˌkɒmprɪˈhend/",
+      "m": "领会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "understand clearly",
+      "meaning": "清楚理解"
+    },
+    {
+      "pattern": "understand each other",
+      "meaning": "互相理解"
+    },
+    {
+      "pattern": "as I understand",
+      "meaning": "据我理解"
+    },
+    {
+      "pattern": "make oneself understood",
+      "meaning": "让别人明白"
+    },
+    {
+      "pattern": "understand why",
+      "meaning": "明白为什么"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I can {{w}} your point now.",
+      "cn": "我现在能理解你的观点了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} each other better.",
+      "cn": "我们应该更好地理解彼此。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}s the instructions well.",
+      "cn": "她很好地理解了说明。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ood why she was angry.",
+      "cn": "他明白她为什么生气。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 understood",
+      "text": "不规则 understand-understood-understood。",
+      "wrong": "understanded the point",
+      "right": "understood the point"
+    },
+    {
+      "tip": "under 不是\"不理解\"",
+      "text": "understand 是理解，不是站在下面。",
+      "wrong": "under stand the meaning",
+      "right": "understand the meaning"
+    },
+    {
+      "tip": "Misunderstand 是误解",
+      "text": "误解加前缀 mis-。",
+      "wrong": "misunderstanded",
+      "right": "misunderstood"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "understand",
+        "理解",
+        "understand clearly"
+      ],
+      [
+        "comprehend",
+        "领会",
+        "comprehend fully"
+      ],
+      [
+        "grasp",
+        "掌握",
+        "grasp the idea"
+      ],
+      [
+        "realize",
+        "意识到",
+        "realize the truth"
+      ],
+      [
+        "know",
+        "知道",
+        "know the fact"
+      ]
+    ],
+    "chant": "理解 understand，领会 comprehend，掌握 grasp，意识到 realize。"
+  },
+  "fills": [
+    {
+      "sentence": "I can ___ your point now.",
+      "answer": "understand",
+      "hint": "理解"
+    },
+    {
+      "sentence": "We should ___ each other better.",
+      "answer": "understand",
+      "hint": "理解"
+    },
+    {
+      "sentence": "She ___s the instructions well.",
+      "answer": "understand",
+      "hint": "理解"
+    },
+    {
+      "sentence": "He ___ood why she was angry.",
+      "answer": "underst",
+      "hint": "明白(过去式)"
+    },
+    {
+      "sentence": "It is an ___able mistake.",
+      "answer": "understand",
+      "hint": "可理解的"
+    }
+  ],
+  "review": [
+    "复述两人交谈领会的画面",
+    "under-understood 不规则",
+    "misunderstand 误解",
+    "区分 understand / grasp"
+  ],
+  "writeSample": "I can {{w}} your point now."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "heaven",
+  "ipaUK": "ˈhevn",
+  "ipaUS": "ˈhevn",
+  "pos": "n.",
+  "gloss": "天堂 · 天空",
+  "skin": {
+    "name": "天堂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "heaven（天空）",
+    "origin": "高处明亮的天",
+    "sense": "画面里金光从天而降洒满绿色山丘"
+  },
+  "scene": {
+    "main": "一束束金色光芒从云层洒向起伏的绿色山丘，天地一片明亮安宁",
+    "sub": "高处明亮的天",
+    "template": "heaven",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "heaven",
+      "p": "/ˈhevn/",
+      "m": "天堂"
+    },
+    {
+      "pos": "adj.",
+      "w": "heavenly",
+      "p": "/ˈhevnli/",
+      "m": "天堂般的"
+    },
+    {
+      "pos": "n.",
+      "w": "sky",
+      "p": "/skaɪ/",
+      "m": "天空"
+    },
+    {
+      "pos": "n.",
+      "w": "paradise",
+      "p": "/ˈpærədaɪs/",
+      "m": "乐园"
+    },
+    {
+      "pos": "adj.",
+      "w": "heavenward",
+      "p": "/ˈhevnwəd/",
+      "m": "朝天的"
+    },
+    {
+      "pos": "n.",
+      "w": "heavens",
+      "p": "/ˈhevnz/",
+      "m": "天空"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in heaven",
+      "meaning": "在天堂"
+    },
+    {
+      "pattern": "go to heaven",
+      "meaning": "上天堂"
+    },
+    {
+      "pattern": "heaven knows",
+      "meaning": "天知道"
+    },
+    {
+      "pattern": "a heaven on earth",
+      "meaning": "人间天堂"
+    },
+    {
+      "pattern": "by heaven",
+      "meaning": "老天作证"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The green valley looked like {{w}} on earth.",
+      "cn": "这个绿色山谷宛如人间天堂。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "With books around, the library is my {{w}}.",
+      "cn": "有书相伴，图书馆就是我的天堂。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Sunlight poured down from {{w}}.",
+      "cn": "阳光从天而降。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} knows what will happen next.",
+      "cn": "天知道接下来会发生什么。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "常不加冠词泛指",
+      "text": "天堂泛指时多用 heaven。",
+      "wrong": "in the heaven",
+      "right": "in heaven"
+    },
+    {
+      "tip": "形容词是 heavenly",
+      "text": "天堂般的是 heavenly。",
+      "wrong": "a heaven feeling",
+      "right": "a heavenly feeling"
+    },
+    {
+      "tip": "与 sky 不同",
+      "text": "sky 是天空，heaven 常带情感色彩。",
+      "wrong": "look at the heaven",
+      "right": "look at the sky"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "heaven",
+        "天堂",
+        "in heaven"
+      ],
+      [
+        "sky",
+        "天空",
+        "in the sky"
+      ],
+      [
+        "paradise",
+        "乐园",
+        "a paradise on earth"
+      ],
+      [
+        "hell",
+        "地狱",
+        "in hell"
+      ],
+      [
+        "utopia",
+        "乌托邦",
+        "a perfect utopia"
+      ]
+    ],
+    "chant": "天堂 heaven，天空 sky，乐园 paradise，乌托邦 utopia。"
+  },
+  "fills": [
+    {
+      "sentence": "The green valley looked like ___ on earth.",
+      "answer": "heaven",
+      "hint": "天堂"
+    },
+    {
+      "sentence": "The library is my ___.",
+      "answer": "heaven",
+      "hint": "天堂"
+    },
+    {
+      "sentence": "Sunlight poured down from ___.",
+      "answer": "heaven",
+      "hint": "天空"
+    },
+    {
+      "sentence": "___ knows what will happen next.",
+      "answer": "Heaven",
+      "hint": "天"
+    },
+    {
+      "sentence": "It was a ___ evening.",
+      "answer": "heavenly",
+      "hint": "天堂般的"
+    }
+  ],
+  "review": [
+    "复述金光洒满山丘的画面",
+    "记 heaven 高处明亮的天",
+    "泛指天堂不加 the",
+    "区分 heaven / sky"
+  ],
+  "writeSample": "The green valley looked like {{w}} on earth."
+}

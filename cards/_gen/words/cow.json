@@ -1,0 +1,204 @@
+{
+  "word": "cow",
+  "ipaUK": "kaʊ",
+  "ipaUS": "kaʊ",
+  "pos": "n.",
+  "gloss": "母牛 · 奶牛",
+  "skin": {
+    "name": "奶牛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cow（母牛）",
+    "origin": "产奶的牛",
+    "sense": "画面里黑白花奶牛站在绿色草地上"
+  },
+  "scene": {
+    "main": "一头黑白花纹的奶牛安静站在开阔的绿色草地上，远处是树木和阳光",
+    "sub": "产奶的牛",
+    "template": "cow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cow",
+      "p": "/kaʊ/",
+      "m": "母牛"
+    },
+    {
+      "pos": "n.",
+      "w": "bull",
+      "p": "/bʊl/",
+      "m": "公牛"
+    },
+    {
+      "pos": "n.",
+      "w": "cattle",
+      "p": "/ˈkætl/",
+      "m": "牛群"
+    },
+    {
+      "pos": "n.",
+      "w": "calf",
+      "p": "/kɑːf/",
+      "m": "小牛"
+    },
+    {
+      "pos": "n.",
+      "w": "milk",
+      "p": "/mɪlk/",
+      "m": "牛奶"
+    },
+    {
+      "pos": "n.",
+      "w": "beef",
+      "p": "/biːf/",
+      "m": "牛肉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a dairy cow",
+      "meaning": "奶牛"
+    },
+    {
+      "pattern": "cow farm",
+      "meaning": "奶牛场"
+    },
+    {
+      "pattern": "milk a cow",
+      "meaning": "挤牛奶"
+    },
+    {
+      "pattern": "cow bell",
+      "meaning": "牛铃"
+    },
+    {
+      "pattern": "herd of cows",
+      "meaning": "一群牛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} was standing in the field.",
+      "cn": "一头奶牛站在田野里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The farmer milks the {{w}} every morning.",
+      "cn": "农夫每天早上给奶牛挤奶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We saw many {{w}}s on the farm.",
+      "cn": "我们在农场看到很多奶牛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} gives us milk.",
+      "cn": "奶牛给我们提供牛奶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 cows",
+      "text": "一头奶牛 a cow，多头 cows。",
+      "wrong": "many cow in the field",
+      "right": "many cows"
+    },
+    {
+      "tip": "母牛与公牛区分",
+      "text": "cow 是母牛，bull 是公牛。",
+      "wrong": "a bull gives milk",
+      "right": "a cow gives milk"
+    },
+    {
+      "tip": "cattle 是集合名词",
+      "text": "牛群 cattle 用复数动词。",
+      "wrong": "cattle is grazing",
+      "right": "cattle are grazing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cow",
+        "母牛",
+        "a dairy cow"
+      ],
+      [
+        "bull",
+        "公牛",
+        "a strong bull"
+      ],
+      [
+        "calf",
+        "小牛",
+        "a young calf"
+      ],
+      [
+        "cattle",
+        "牛群",
+        "a herd of cattle"
+      ],
+      [
+        "ox",
+        "阉牛",
+        "a strong ox"
+      ]
+    ],
+    "chant": "母牛 cow，公牛 bull，小牛 calf，牛群 cattle。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ was standing in the field.",
+      "answer": "cow",
+      "hint": "奶牛"
+    },
+    {
+      "sentence": "The farmer milks the ___ every morning.",
+      "answer": "cow",
+      "hint": "奶牛"
+    },
+    {
+      "sentence": "We saw many ___ on the farm.",
+      "answer": "cows",
+      "hint": "奶牛"
+    },
+    {
+      "sentence": "The ___ gives us milk.",
+      "answer": "cow",
+      "hint": "奶牛"
+    },
+    {
+      "sentence": "A ___ is a young cow.",
+      "answer": "calf",
+      "hint": "小牛"
+    }
+  ],
+  "review": [
+    "复述草地上奶牛的画面",
+    "复数 cows",
+    "cow 母牛 bull 公牛",
+    "cattle 用复数动词"
+  ],
+  "writeSample": "A {{w}} was standing in the field."
+}

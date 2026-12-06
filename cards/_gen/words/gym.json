@@ -1,0 +1,204 @@
+{
+  "word": "gym",
+  "ipaUK": "dʒɪm",
+  "ipaUS": "dʒɪm",
+  "pos": "n.",
+  "gloss": "健身房 · 体育馆",
+  "skin": {
+    "name": "健身房",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "gym（健身房）",
+    "origin": "锻炼身体之所",
+    "sense": "画面里人们在 gym 骑动感单车锻炼"
+  },
+  "scene": {
+    "main": "明亮的健身房里，几个人骑着动感单车，旁边还有人在做器械训练",
+    "sub": "锻炼身体之所",
+    "template": "gym",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "gym",
+      "p": "/dʒɪm/",
+      "m": "健身房"
+    },
+    {
+      "pos": "n.",
+      "w": "gymnasium",
+      "p": "/dʒɪmˈneɪziəm/",
+      "m": "体育馆"
+    },
+    {
+      "pos": "n.",
+      "w": "gymnast",
+      "p": "/ˈdʒɪmnæst/",
+      "m": "体操运动员"
+    },
+    {
+      "pos": "n.",
+      "w": "gymnastics",
+      "p": "/dʒɪmˈnæstɪks/",
+      "m": "体操"
+    },
+    {
+      "pos": "n.",
+      "w": "fitness",
+      "p": "/ˈfɪtnəs/",
+      "m": "健身"
+    },
+    {
+      "pos": "n.",
+      "w": "workout",
+      "p": "/ˈwɜːkaʊt/",
+      "m": "锻炼"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the gym",
+      "meaning": "去健身房"
+    },
+    {
+      "pattern": "at the gym",
+      "meaning": "在健身房"
+    },
+    {
+      "pattern": "gym class",
+      "meaning": "体育课"
+    },
+    {
+      "pattern": "join a gym",
+      "meaning": "加入健身房"
+    },
+    {
+      "pattern": "gym equipment",
+      "meaning": "健身器材"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He goes to the {{w}} three times a week.",
+      "cn": "他每周去三次健身房。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I often work out at the {{w}} after class.",
+      "cn": "我常课后在健身房锻炼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} class starts at six.",
+      "cn": "健身课六点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She joined a {{w}} last month.",
+      "cn": "她上个月加入了一家健身房。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "去健身房用 the",
+      "text": "go to the gym 要加 the。",
+      "wrong": "go to gym",
+      "right": "go to the gym"
+    },
+    {
+      "tip": "gymnasium 更正式",
+      "text": "学校体育馆常用 gymnasium。",
+      "wrong": "gymnastics hall",
+      "right": "gymnasium"
+    },
+    {
+      "tip": "别和 gymnastics 混",
+      "text": "gym 是场馆，gymnastics 是体操运动。",
+      "wrong": "do gym in competition",
+      "right": "do gymnastics"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gym",
+        "健身房",
+        "at the gym"
+      ],
+      [
+        "fitness center",
+        "健身中心",
+        "a fitness center"
+      ],
+      [
+        "stadium",
+        "体育场",
+        "in the stadium"
+      ],
+      [
+        "playground",
+        "操场",
+        "on the playground"
+      ],
+      [
+        "court",
+        "球场",
+        "a tennis court"
+      ]
+    ],
+    "chant": "健身房 gym，体育馆 gymnasium，体操 gymnastics，健身 fitness。"
+  },
+  "fills": [
+    {
+      "sentence": "He goes to the ___ three times a week.",
+      "answer": "gym",
+      "hint": "健身房"
+    },
+    {
+      "sentence": "I work out at the ___ after class.",
+      "answer": "gym",
+      "hint": "健身房"
+    },
+    {
+      "sentence": "The ___ class starts at six.",
+      "answer": "gym",
+      "hint": "健身"
+    },
+    {
+      "sentence": "She joined a ___ last month.",
+      "answer": "gym",
+      "hint": "健身房"
+    },
+    {
+      "sentence": "There is new ___ equipment.",
+      "answer": "gym",
+      "hint": "健身(器材)"
+    }
+  ],
+  "review": [
+    "复述健身房骑车的画面",
+    "记 gym 健身房",
+    "go to the gym 加 the",
+    "区分 gym / gymnastics"
+  ],
+  "writeSample": "He goes to the {{w}} three times a week."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "conversation",
+  "ipaUK": "ˌkɒnvəˈseɪʃn",
+  "ipaUS": "ˌkɑːnvərˈseɪʃn",
+  "pos": "n.",
+  "gloss": "交谈 · 对话",
+  "skin": {
+    "name": "交谈",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "con-（共同）+ verse（转）+ ation",
+    "origin": "两人一起轮流说话",
+    "sense": "画面里两人坐在咖啡桌旁交谈"
+  },
+  "scene": {
+    "main": "两人隔着小圆桌坐着喝咖啡，你一言我一语地聊着，气氛轻松自然",
+    "sub": "两人一起轮流说话",
+    "template": "conversation",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "conversation",
+      "p": "/ˌkɒnvəˈseɪʃn/",
+      "m": "交谈"
+    },
+    {
+      "pos": "v.",
+      "w": "converse",
+      "p": "/kənˈvɜːs/",
+      "m": "交谈"
+    },
+    {
+      "pos": "adj.",
+      "w": "conversational",
+      "p": "/ˌkɒnvəˈseɪʃənl/",
+      "m": "会话的"
+    },
+    {
+      "pos": "n.",
+      "w": "dialogue",
+      "p": "/ˈdaɪəlɒɡ/",
+      "m": "对话"
+    },
+    {
+      "pos": "n.",
+      "w": "chat",
+      "p": "/tʃæt/",
+      "m": "闲聊"
+    },
+    {
+      "pos": "n.",
+      "w": "discussion",
+      "p": "/dɪˈskʌʃn/",
+      "m": "讨论"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a conversation",
+      "meaning": "进行交谈"
+    },
+    {
+      "pattern": "in conversation",
+      "meaning": "在交谈中"
+    },
+    {
+      "pattern": "a short conversation",
+      "meaning": "简短交谈"
+    },
+    {
+      "pattern": "make conversation",
+      "meaning": "找话说"
+    },
+    {
+      "pattern": "conversation with",
+      "meaning": "与…交谈"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a long {{w}} over coffee.",
+      "cn": "我们喝咖啡时聊了很久。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} needs two listeners.",
+      "cn": "好的交谈需要两个倾听者。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is in {{w}} with a friend.",
+      "cn": "她正在和朋友交谈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was friendly and warm.",
+      "cn": "这次交谈友好而温暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 a 不用 an",
+      "text": "conversation 以辅音开头用 a。",
+      "wrong": "an conversation",
+      "right": "a conversation"
+    },
+    {
+      "tip": "with 表示和谁聊",
+      "text": "与某人交谈用 with。",
+      "wrong": "conversation to a friend",
+      "right": "conversation with a friend"
+    },
+    {
+      "tip": "converse 是动词",
+      "text": "交谈动词是 converse。",
+      "wrong": "make a converse",
+      "right": "have a conversation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "conversation",
+        "交谈",
+        "have a conversation"
+      ],
+      [
+        "dialogue",
+        "对话",
+        "a short dialogue"
+      ],
+      [
+        "chat",
+        "闲聊",
+        "have a chat"
+      ],
+      [
+        "discussion",
+        "讨论",
+        "a group discussion"
+      ],
+      [
+        "talk",
+        "谈话",
+        "a talk"
+      ]
+    ],
+    "chant": "交谈 conversation，对话 dialogue，闲聊 chat，讨论 discussion。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a long ___ over coffee.",
+      "answer": "conversation",
+      "hint": "交谈"
+    },
+    {
+      "sentence": "A good ___ needs two listeners.",
+      "answer": "conversation",
+      "hint": "交谈"
+    },
+    {
+      "sentence": "She is in ___ with a friend.",
+      "answer": "conversation",
+      "hint": "交谈"
+    },
+    {
+      "sentence": "The ___ was friendly and warm.",
+      "answer": "conversation",
+      "hint": "交谈"
+    },
+    {
+      "sentence": "We had a quick ___.",
+      "answer": "chat",
+      "hint": "闲聊"
+    }
+  ],
+  "review": [
+    "复述两人咖啡桌旁交谈的画面",
+    "con- 共同 + verse 转",
+    "have a conversation",
+    "区分 conversation / chat"
+  ],
+  "writeSample": "We had a long {{w}} over coffee."
+}

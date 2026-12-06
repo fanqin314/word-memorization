@@ -1,0 +1,204 @@
+{
+  "word": "see",
+  "ipaUK": "siː",
+  "ipaUS": "siː",
+  "pos": "v.",
+  "gloss": "看见 · 明白",
+  "skin": {
+    "name": "看见",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "see（看）",
+    "origin": "眼睛接收景象",
+    "sense": "画面里女孩坐在窗边望见彩虹"
+  },
+  "scene": {
+    "main": "女孩坐在窗边，抬头望见窗外雨后天边挂起一道彩虹，神情欣喜",
+    "sub": "眼睛接收景象",
+    "template": "see",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "see",
+      "p": "/siː/",
+      "m": "看见"
+    },
+    {
+      "pos": "v.",
+      "w": "saw",
+      "p": "/sɔː/",
+      "m": "看见(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "seen",
+      "p": "/siːn/",
+      "m": "看见(过去分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "sight",
+      "p": "/saɪt/",
+      "m": "视力"
+    },
+    {
+      "pos": "n.",
+      "w": "view",
+      "p": "/vjuː/",
+      "m": "视野"
+    },
+    {
+      "pos": "v.",
+      "w": "vision",
+      "p": "/ˈvɪʒn/",
+      "m": "愿景"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "see a movie",
+      "meaning": "看电影"
+    },
+    {
+      "pattern": "see clearly",
+      "meaning": "看清楚"
+    },
+    {
+      "pattern": "see through",
+      "meaning": "看穿"
+    },
+    {
+      "pattern": "see off",
+      "meaning": "送别"
+    },
+    {
+      "pattern": "see eye to eye",
+      "meaning": "意见一致"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you {{w}} the rainbow outside?",
+      "cn": "你能看见外面的彩虹吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} a girl sitting by the window.",
+      "cn": "我看见一个女孩坐在窗边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I will {{w}} you off at the station.",
+      "cn": "我会到车站送你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Now I {{w}} what you mean.",
+      "cn": "现在我明白你的意思了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 saw 分词 seen",
+      "text": "不规则变化：see-saw-seen。",
+      "wrong": "seeied the rainbow",
+      "right": "saw the rainbow"
+    },
+    {
+      "tip": "see 强调结果",
+      "text": "看见结果用 see，看动作用 look at。",
+      "wrong": "look at a rainbow and saw",
+      "right": "look at the rainbow"
+    },
+    {
+      "tip": "see off 是送别",
+      "text": "送行用 see sb off。",
+      "wrong": "see him to off",
+      "right": "see him off"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "see",
+        "看见",
+        "see clearly"
+      ],
+      [
+        "look",
+        "看",
+        "look at"
+      ],
+      [
+        "watch",
+        "观看",
+        "watch TV"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice a change"
+      ],
+      [
+        "observe",
+        "观察",
+        "observe carefully"
+      ]
+    ],
+    "chant": "看见 see，看 look，观看 watch，注意 notice，观察 observe。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ the rainbow outside?",
+      "answer": "see",
+      "hint": "看见"
+    },
+    {
+      "sentence": "I ___ a girl sitting by the window.",
+      "answer": "saw",
+      "hint": "看见(过去式)"
+    },
+    {
+      "sentence": "I will ___ you off at the station.",
+      "answer": "see",
+      "hint": "送别"
+    },
+    {
+      "sentence": "Now I ___ what you mean.",
+      "answer": "see",
+      "hint": "明白"
+    },
+    {
+      "sentence": "I have never ___ such a color.",
+      "answer": "seen",
+      "hint": "看见(分词)"
+    }
+  ],
+  "review": [
+    "复述窗边看彩虹的画面",
+    "see-saw-seen 不规则",
+    "see 强调结果",
+    "区分 see / look"
+  ],
+  "writeSample": "Can you {{w}} the rainbow outside?"
+}

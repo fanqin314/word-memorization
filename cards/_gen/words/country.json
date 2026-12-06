@@ -1,0 +1,204 @@
+{
+  "word": "country",
+  "ipaUK": "ˈkʌntri",
+  "ipaUS": "ˈkʌntri",
+  "pos": "n.",
+  "gloss": "国家 · 乡村",
+  "skin": {
+    "name": "国家",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "country（国家）",
+    "origin": "有边界的一片土地",
+    "sense": "画面里地球仪上显示着各个国家"
+  },
+  "scene": {
+    "main": "一只地球仪立在桌上，蓝色球面上显示着不同颜色的 countries 版图，分隔着各个国家",
+    "sub": "有边界的一片土地",
+    "template": "country",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "country",
+      "p": "/ˈkʌntri/",
+      "m": "国家"
+    },
+    {
+      "pos": "n.",
+      "w": "countries",
+      "p": "/ˈkʌntriz/",
+      "m": "国家(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "nation",
+      "p": "/ˈneɪʃn/",
+      "m": "民族国家"
+    },
+    {
+      "pos": "n.",
+      "w": "state",
+      "p": "/steɪt/",
+      "m": "州"
+    },
+    {
+      "pos": "adj.",
+      "w": "national",
+      "p": "/ˈnæʃnəl/",
+      "m": "国家的"
+    },
+    {
+      "pos": "n.",
+      "w": "countryside",
+      "p": "/ˈkʌntrisaɪd/",
+      "m": "乡村"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a foreign country",
+      "meaning": "外国"
+    },
+    {
+      "pattern": "my home country",
+      "meaning": "我的祖国"
+    },
+    {
+      "pattern": "country music",
+      "meaning": "乡村音乐"
+    },
+    {
+      "pattern": "across the country",
+      "meaning": "全国各地"
+    },
+    {
+      "pattern": "country code",
+      "meaning": "国家代码"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Which {{w}} do you come from?",
+      "cn": "你来自哪个国家？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "China is a large {{w}}.",
+      "cn": "中国是一个大国。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has visited many {{w}}ies.",
+      "cn": "他访问过很多国家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is famous for its food.",
+      "cn": "这个国家以美食闻名。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 countries",
+      "text": "country 变复数去 y 加 ies。",
+      "wrong": "many countrys",
+      "right": "many countries"
+    },
+    {
+      "tip": "国家与乡村同形",
+      "text": "country 也可指乡村。",
+      "wrong": "in the country side",
+      "right": "in the countryside"
+    },
+    {
+      "tip": "nation 与 country",
+      "text": "nation 侧重民族，country 侧重地域。",
+      "wrong": "a nation of land",
+      "right": "a country"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "country",
+        "国家",
+        "a foreign country"
+      ],
+      [
+        "nation",
+        "民族国家",
+        "a strong nation"
+      ],
+      [
+        "state",
+        "州",
+        "a large state"
+      ],
+      [
+        "countryside",
+        "乡村",
+        "in the countryside"
+      ],
+      [
+        "region",
+        "地区",
+        "a cold region"
+      ]
+    ],
+    "chant": "国家 country，民族 nation，乡村 countryside，地区 region。"
+  },
+  "fills": [
+    {
+      "sentence": "Which ___ do you come from?",
+      "answer": "country",
+      "hint": "国家"
+    },
+    {
+      "sentence": "China is a large ___.",
+      "answer": "country",
+      "hint": "国家"
+    },
+    {
+      "sentence": "He has visited many ___.",
+      "answer": "countries",
+      "hint": "国家"
+    },
+    {
+      "sentence": "The ___ is famous for its food.",
+      "answer": "country",
+      "hint": "国家"
+    },
+    {
+      "sentence": "We live in the ___.",
+      "answer": "countryside",
+      "hint": "乡村"
+    }
+  ],
+  "review": [
+    "复述地球仪显示各国的画面",
+    "复数 countries",
+    "country 也可指乡村",
+    "区分 country / nation"
+  ],
+  "writeSample": "Which {{w}} do you come from?"
+}

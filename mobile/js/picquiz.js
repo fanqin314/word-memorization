@@ -53,13 +53,17 @@ function picWordBlock(w, withThumb){
 function picFigure(w){
   return '<div class="pic-figure"><img src="img/atlas/' + w.word + '.webp" alt="" loading="eager" decoding="async"></div>';
 }
-/* 看图选词：选项是单词 + 音标 */
+/* 看图选词：选项是单词 + 音标，点过后音标换成中文释义 */
 function picWordOptions(w){
   const all = shuffle([w].concat(picPick(PIC_OPTS - 1, w)));
   return all.map(x => ({
     key: x.word,
     correct: x.word === w.word,
-    html: '<b>' + esc(x.word) + '</b><span class="ipa">/' + esc(picIpa(x)) + '/</span>'
+    html: '<b>' + esc(x.word) + '</b>' +
+      '<span class="sub">' +
+        '<span class="ipa">/' + esc(picIpa(x)) + '/</span>' +
+        '<span class="gloss">' + esc(picGloss(x)) + '</span>' +
+      '</span>'
   }));
 }
 /* 看词选图：选项是四张插画 */
@@ -132,16 +136,19 @@ function picPaintHead(list){
   if(box) box.innerHTML = picHeadHtml(list);
 }
 
-/* 例句：拿词库里的填空题还原成完整句子；没有就退回意象句 */
-function picExample(w){
-  const qa = w.q && w.q[0];
-  if(qa && qa.q){
-    return String(qa.q)
-      .replace(/<span class="first-letter">[^<]*<\/span>\s*<span class="qz-blank"><\/span>/g, w.word)
-      .replace(/<[^>]+>/g, '')
-      .trim();
-  }
-  return String(w.scene || '').replace(/^[^=]*=\s*/, '').trim();
+/* 例句与译文都取该词卡「真题例句」的第一条，中英本来就一一对应 */
+function picExamplePair(w){
+  if(typeof WORDS_QZH === 'undefined' || !w) return null;
+  const pair = WORDS_QZH[w.word];
+  return (pair && pair.length >= 2) ? pair : null;
+}
+/* 例句数据单独一份（data/qzh.js），进题目模式时补拉；拉回来若提示已打开就重画 */
+function picEnsureExamples(){
+  if(typeof WORDS_QZH !== 'undefined') return;
+  const s = document.createElement('script');
+  s.src = 'data/qzh.js';
+  s.onload = () => { if(picCur) picPaintHints(); };
+  document.head.appendChild(s);
 }
 /* 主容器被浏览器滚动（点按钮时自动滚进视野）会让整页跳一下，统一拉回顶部 */
 function picPinTop(){
@@ -157,10 +164,17 @@ function picPaintHints(){
   if(!q || q.type !== 'word' || !picWrong){ box.innerHTML = ''; return; }
   let html = '';
   if(picWrong >= 1){
-    const ex = picExample(q.w);
-    /* 看图选词时答案就是这个词，例句里要挖空，否则等于把答案念出来 */
-    const masked = ex ? ex.replace(new RegExp('\\b' + q.w.word + '\\b', 'gi'), '＿＿') : '';
-    if(masked) html += '<p class="pic-hint"><b>例句</b>' + esc(masked) + '</p>';
+    const pair = picExamplePair(q.w);
+    if(pair){
+      /* 看图选词时答案就是这个词，例句里必须挖空；词形变化也要一起挖（spend → spent） */
+      const word = q.w.word;
+      let masked = pair[0].replace(new RegExp('\\b' + word + '\\w*', 'gi'), '＿＿');
+      if(masked === pair[0] && word.length > 4){
+        masked = pair[0].replace(new RegExp('\\b' + word.slice(0, 4) + '\\w*', 'gi'), '＿＿');
+      }
+      html += '<p class="pic-hint"><b>例句</b>' + esc(masked) +
+        '<span class="ex-cn">' + esc(pair[1]) + '</span></p>';
+    }
   }
   if(picWrong >= 2){
     const sc = String(q.w.scene || '').replace(/^[^=]*=\s*/, '').trim();
@@ -197,7 +211,21 @@ function renderPic(){
   picPaintHead(list);
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
+  picFitHints();
 }
+
+/* 屏幕矮的时候（小屏、分屏、横屏）把提示区按真实剩余空间收一点，
+   宁可提示少露两行，也不让下面四个选项顶到底栏上沿 */
+function picFitHints(){
+  const main = document.querySelector('.main');
+  const hints = document.getElementById('picHints');
+  const opts = document.querySelector('.pic-opts');
+  if(!main || !hints || !opts) return;
+  const over = opts.getBoundingClientRect().bottom - (main.getBoundingClientRect().bottom - 8);
+  if(over <= 0.5) return;
+  hints.style.height = Math.max(96, Math.round(hints.getBoundingClientRect().height - over)) + 'px';
+}
+window.addEventListener('resize', () => { if(picCur) picFitHints(); });
 
 function picChoose(i){
   if(picAnswered) return;
@@ -215,7 +243,7 @@ function picChoose(i){
   clearTimeout(picTimer);
 
   if(pick.correct){
-    if(el) el.classList.add('ok');
+    if(el){ el.classList.add('ok'); el.classList.add('reveal'); }
     picWrong = 0;
     sfxPlay('rate2');
     picPaintHints();
@@ -226,7 +254,7 @@ function picChoose(i){
   }
 
   /* 只把点错的这个变红，不标出正确答案 */
-  if(el) el.classList.add('bad');
+  if(el){ el.classList.add('bad'); el.classList.add('reveal'); }
   sfxPlay('rate0');
   picWrong++;
   picPaintHints();
@@ -240,7 +268,7 @@ function picChoose(i){
   /* 红标撤掉、题目留在原地重新可选，直到答对 */
   picTimer = setTimeout(() => {
     if(picCur !== q) return;
-    if(el) el.classList.remove('bad');
+    if(el){ el.classList.remove('bad'); el.classList.remove('reveal'); }
     document.querySelectorAll('[data-pic-opt]').forEach(b => { b.disabled = false; });
     picAnswered = false;
   }, 900);
@@ -255,6 +283,13 @@ function picAdvance(){
   else {
     picStep = 0;
     picIdx = (picIdx + 1) % picQueue().length;
+  }
+  /* 先让旧题淡出一点，再换下一题淡入，换题不会硬切 */
+  const wrap = document.querySelector('.pic-wrap');
+  if(wrap){
+    wrap.classList.add('pic-leave');
+    picTimer = setTimeout(renderPic, 170);
+    return;
   }
   renderPic();
 }
@@ -322,3 +357,6 @@ function setPicMode(mode){
   picMode = next;
   picReset();
 }
+
+/* 脚本随图片模式载入，顺手把例句数据也拉下来，错一次时就能直接显示 */
+picEnsureExamples();

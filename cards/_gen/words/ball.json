@@ -1,0 +1,204 @@
+{
+  "word": "ball",
+  "ipaUK": "bɔːl",
+  "ipaUS": "bɔːl",
+  "pos": "n.",
+  "gloss": "球",
+  "skin": {
+    "name": "球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ball（球）",
+    "origin": "圆形的运动用具",
+    "sense": "画面里女孩在草地上高高抛起彩球"
+  },
+  "scene": {
+    "main": "女孩在阳光下的草地上把彩色皮球高高抛向空中，准备接住它",
+    "sub": "圆形的运动用具",
+    "template": "ball",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "balloon",
+      "p": "/bəˈluːn/",
+      "m": "气球"
+    },
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "basketball",
+      "p": "/ˈbɑːskɪtbɔːl/",
+      "m": "篮球"
+    },
+    {
+      "pos": "n.",
+      "w": "dance",
+      "p": "/dɑːns/",
+      "m": "舞会"
+    },
+    {
+      "pos": "n.",
+      "w": "baseball",
+      "p": "/ˈbeɪsbɔːl/",
+      "m": "棒球"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play ball",
+      "meaning": "打球"
+    },
+    {
+      "pattern": "throw a ball",
+      "meaning": "扔球"
+    },
+    {
+      "pattern": "a ball game",
+      "meaning": "球类比赛"
+    },
+    {
+      "pattern": "ball court",
+      "meaning": "球场"
+    },
+    {
+      "pattern": "kick the ball",
+      "meaning": "踢球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The girl threw the {{w}} into the air.",
+      "cn": "女孩把球抛向空中。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us play {{w}} after school.",
+      "cn": "放学后我们打球吧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He kicked the {{w}} hard.",
+      "cn": "他用力踢球。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children are playing with a {{w}}.",
+      "cn": "孩子们在玩球。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "play ball 不加冠词",
+      "text": "打球是 play ball。",
+      "wrong": "play the ball after school",
+      "right": "play ball after school"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个球是 a ball。",
+      "wrong": "three ball",
+      "right": "three balls"
+    },
+    {
+      "tip": "与 balloon 区分",
+      "text": "ball 是球，balloon 是气球。",
+      "wrong": "a ball is filled with air",
+      "right": "a balloon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ball",
+        "球",
+        "throw a ball"
+      ],
+      [
+        "balloon",
+        "气球",
+        "a red balloon"
+      ],
+      [
+        "football",
+        "足球",
+        "play football"
+      ],
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "sphere",
+        "球体",
+        "a perfect sphere"
+      ]
+    ],
+    "chant": "球 ball，气球 balloon，足球 football，篮球 basketball。"
+  },
+  "fills": [
+    {
+      "sentence": "The girl threw the ___ into the air.",
+      "answer": "ball",
+      "hint": "球"
+    },
+    {
+      "sentence": "Let us play ___ after school.",
+      "answer": "ball",
+      "hint": "打球"
+    },
+    {
+      "sentence": "He kicked the ___ hard.",
+      "answer": "ball",
+      "hint": "球"
+    },
+    {
+      "sentence": "The children are playing with a ___.",
+      "answer": "ball",
+      "hint": "球"
+    },
+    {
+      "sentence": "There are three ___ on the grass.",
+      "answer": "balls",
+      "hint": "球"
+    }
+  ],
+  "review": [
+    "复述女孩抛球的画面",
+    "play ball 不加冠词",
+    "复数 balls",
+    "区分 ball / balloon"
+  ],
+  "writeSample": "The girl threw the {{w}} into the air."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "half",
+  "ipaUK": "hɑːf",
+  "ipaUS": "hæf",
+  "pos": "n. · adj.",
+  "gloss": "一半 · 半",
+  "skin": {
+    "name": "一半",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "half（一半）",
+    "origin": "整体分成两份中的一份",
+    "sense": "画面里一只手托着半个三明治"
+  },
+  "scene": {
+    "main": "一只手托着被切开的三明治，正好是完整三明治的一半",
+    "sub": "整体分成两份中的一份",
+    "template": "half",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "half",
+      "p": "/hɑːf/",
+      "m": "一半"
+    },
+    {
+      "pos": "n.",
+      "w": "halves",
+      "p": "/hɑːvz/",
+      "m": "半数(复数)"
+    },
+    {
+      "pos": "v.",
+      "w": "halve",
+      "p": "/hɑːv/",
+      "m": "减半"
+    },
+    {
+      "pos": "adj.",
+      "w": "halfway",
+      "p": "/ˌhɑːfˈweɪ/",
+      "m": "中途的"
+    },
+    {
+      "pos": "n.",
+      "w": "half-hour",
+      "p": "/hɑːf ˈaʊə/",
+      "m": "半小时"
+    },
+    {
+      "pos": "adv.",
+      "w": "halfly",
+      "p": "/ˈhɑːfli/",
+      "m": "一半地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "half an hour",
+      "meaning": "半小时"
+    },
+    {
+      "pattern": "in half",
+      "meaning": "分成两半"
+    },
+    {
+      "pattern": "half of",
+      "meaning": "…的一半"
+    },
+    {
+      "pattern": "cut in half",
+      "meaning": "切成两半"
+    },
+    {
+      "pattern": "half price",
+      "meaning": "半价"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I ate {{w}} of the sandwich.",
+      "cn": "我吃了三明治的一半。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It took us half an {{w}}.",
+      "cn": "这花了我们半小时。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Cut the apple in {{w}}.",
+      "cn": "把苹果切成两半。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The price was cut in {{w}}.",
+      "cn": "价格减半了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 halves",
+      "text": "half 的复数是 halves。",
+      "wrong": "two halfs",
+      "right": "two halves"
+    },
+    {
+      "tip": "half an hour 用 an",
+      "text": "半小时是 half an hour。",
+      "wrong": "half a hour",
+      "right": "half an hour"
+    },
+    {
+      "tip": "动词是 halve",
+      "text": "减半动词是 halve。",
+      "wrong": "half the price by",
+      "right": "halve the price"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "half",
+        "一半",
+        "in half"
+      ],
+      [
+        "quarter",
+        "四分之一",
+        "a quarter of"
+      ],
+      [
+        "part",
+        "部分",
+        "a part of"
+      ],
+      [
+        "portion",
+        "一份",
+        "a portion of"
+      ],
+      [
+        "split",
+        "分开",
+        "split in two"
+      ]
+    ],
+    "chant": "一半 half，四分之一 quarter，部分 part，分开 split。"
+  },
+  "fills": [
+    {
+      "sentence": "I ate ___ of the sandwich.",
+      "answer": "half",
+      "hint": "一半"
+    },
+    {
+      "sentence": "It took us half an ___.",
+      "answer": "hour",
+      "hint": "小时"
+    },
+    {
+      "sentence": "Cut the apple in ___.",
+      "answer": "half",
+      "hint": "两半"
+    },
+    {
+      "sentence": "The price was cut in ___.",
+      "answer": "half",
+      "hint": "减半"
+    },
+    {
+      "sentence": "Two ___ of the cake were left.",
+      "answer": "halves",
+      "hint": "半数"
+    }
+  ],
+  "review": [
+    "复述手托半个三明治的画面",
+    "复数 halves",
+    "half an hour 用 an",
+    "区分 half / quarter"
+  ],
+  "writeSample": "I ate {{w}} of the sandwich."
+}

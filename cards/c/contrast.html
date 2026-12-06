@@ -3,579 +3,414 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>contrast · 对比</title>
+<title>contrast · 对比 · 反差</title>
+
 <link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 对照色板 —— contrast = 对比 / 差异 / 反差 */
-  --paper:#F5EFE4;
-  --paper-2:#EBE2CE;
-  --ink:#1A1A2E;
-  --warm:#F5A93D;
-  --warm-soft:#FBE9C8;
-  --warm-deep:#C86A1F;
-  --cool:#3A5FBF;
-  --cool-soft:#DAE3F7;
-  --cool-deep:#1B2D6B;
-  --rose:#E85A7C;
-  --rose-soft:#FBE0E8;
 
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<style>
+/* ==========================================================================
+   contrast —— 由 _gen/build.js 生成（theme: skin:对比）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--warm);
-  --cb-accent-soft:var(--warm-soft);
-  --cb-2:var(--cool);
-  --cb-2-soft:var(--cool-soft);
-  --cb-3:var(--rose);
-  --cb-3-soft:var(--rose-soft);
-}
-html,body{margin:0;padding:0;}
-/* 全页：垂直中分 + 斜纹质感 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    linear-gradient(90deg, transparent 49.7%, rgba(26,26,46,.15) 49.8%, rgba(26,26,46,.15) 50.2%, transparent 50.3%),
-    repeating-linear-gradient(135deg,
-      transparent 0 50px,
-      rgba(245,169,61,.04) 50px 52px,
-      transparent 52px 100px);
-  animation:contrastDrift 22s ease-in-out infinite alternate;
-}
-@keyframes contrastDrift{
-  0%{ opacity:.7; }
-  100%{ opacity:1; }
-}
-/* 漂浮的对比碎片 */
-.page-shards{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-.shard{
-  position:absolute;
-  opacity:0;
-  animation:shardDrift linear infinite;
-}
-/* 暖方方块 */
-.shard.warm-sq{
-  width:22px;height:22px;
-  background:var(--warm);
-  border:2px solid var(--ink);
-  border-radius:4px;
-  filter:drop-shadow(2px 2px 0 var(--ink));
-}
-/* 冷方圆形 */
-.shard.cool-ci{
-  width:22px;height:22px;
-  background:var(--cool);
-  border:2px solid var(--ink);
-  border-radius:50%;
-  filter:drop-shadow(2px 2px 0 var(--ink));
-}
-/* 玫瑰星 */
-.shard.rose-st{
-  width:20px;height:20px;
-  color:var(--rose);
-  font-size:20px;
-  line-height:20px;
-  text-align:center;
-  -webkit-text-stroke:1.2px var(--ink);
-}
-.shard.rose-st::before{
-  content:"✦";
-}
-.shard.f1{ left:6%; bottom:-40px; animation-duration:26s; }
-.shard.f2{ left:22%; bottom:-55px; animation-duration:34s; animation-delay:4s; }
-.shard.f3{ left:78%; bottom:-45px; animation-duration:30s; animation-delay:2s; }
-.shard.f4{ left:90%; bottom:-30px; animation-duration:32s; animation-delay:8s; }
-.shard.f5{ left:52%; bottom:-70px; animation-duration:26s; animation-delay:6s; }
-.shard.f6{ left:38%; bottom:-50px; animation-duration:36s; animation-delay:12s; }
-.shard.f7{ left:64%; bottom:-60px; animation-duration:24s; animation-delay:10s; }
-@keyframes shardDrift{
-  0%{ transform:translateY(0) rotate(0); opacity:0; }
-  10%{ opacity:.75; }
-  50%{ transform:translateY(-50vh) rotate(360deg); }
-  90%{ opacity:.35; }
-  100%{ transform:translateY(-118vh) rotate(720deg); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    linear-gradient(90deg,
-      #FBEED0 0%,
-      #FBF5E8 48%,
-      #FBF5E8 52%,
-      #E2E8F7 100%);
-  overflow:hidden;
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--warm) 0 22px,
-    transparent 22px 24px,
-    var(--ink) 24px 26px,
-    transparent 26px 28px,
-    var(--cool) 28px 50px,
-    transparent 50px 52px,
-    var(--ink) 52px 54px,
-    transparent 54px 56px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 中线（分割） */
-.hero-divider{
-  position:absolute;
-  top:0;bottom:0;left:50%;
-  width:4px;
-  background:
-    repeating-linear-gradient(180deg,
-      var(--warm) 0 12px,
-      var(--ink) 12px 14px,
-      var(--cool) 14px 26px,
-      var(--ink) 26px 28px);
-  transform:translateX(-50%);
-  z-index:2;
-  opacity:.7;
-  animation:dividerPulse 3s ease-in-out infinite;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-@keyframes dividerPulse{
-  0%,100%{ opacity:.5; transform:translateX(-50%) scaleY(.95); }
-  50%{ opacity:.9; transform:translateX(-50%) scaleY(1); }
-}
-/* HERO 左右对照背景装饰 */
-.hero-split{
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-  overflow:hidden;
-}
-.split-svg{width:100%;height:100%;}
-.split-arc{
-  fill:none;
-  stroke-linecap:round;
-  stroke-dasharray:600;
-  stroke-dashoffset:600;
-  animation:splitDraw 3s ease-out forwards;
-}
-.split-arc.sa1{ stroke:var(--warm); stroke-width:2.5; animation-delay:.2s; opacity:.55; }
-.split-arc.sa2{ stroke:var(--cool); stroke-width:2.5; animation-delay:.5s; opacity:.55; }
-.split-arc.sa3{ stroke:var(--rose); stroke-width:2; animation-delay:.9s; opacity:.6; }
-@keyframes splitDraw{ to{ stroke-dashoffset:0; } }
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:88px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.02em;
-  filter:drop-shadow(5px 5px 0 var(--warm-deep)) drop-shadow(-5px 5px 0 var(--cool-deep));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterSplit 1.15s cubic-bezier(.34,1.56,.64,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .3s cubic-bezier(.2,.7,.3,1), color .3s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 奇数位字母从左上暖方来，偶数位从右下冷方来 */
-.word-anim .l1{ animation-delay:.15s; color:var(--warm); --dx:-90px; --dy:-40px; }
-.word-anim .l2{ animation-delay:.28s; color:var(--cool); --dx:90px; --dy:40px; }
-.word-anim .l3{ animation-delay:.41s; color:var(--warm); --dx:-70px; --dy:-50px; }
-.word-anim .l4{ animation-delay:.54s; color:var(--cool); --dx:70px; --dy:50px; }
-.word-anim .l5{ animation-delay:.67s; color:var(--warm); --dx:-50px; --dy:-50px; }
-.word-anim .l6{ animation-delay:.80s; color:var(--cool); --dx:50px; --dy:50px; }
-.word-anim .l7{ animation-delay:.93s; color:var(--warm); --dx:-50px; --dy:50px; }
-.word-anim .l8{ animation-delay:1.06s; color:var(--cool); --dx:50px; --dy:-50px; }
-@keyframes letterSplit{
-  0%{
-    opacity:0;
-    transform:translate(var(--dx),var(--dy)) scale(.4) rotate(-30deg);
-    filter:blur(10px);
-  }
-  55%{
-    opacity:1;
-    filter:blur(0);
-    transform:translate(calc(var(--dx) * -.1), calc(var(--dy) * -.1)) scale(1.15) rotate(6deg);
-  }
-  100%{
-    opacity:1;
-    transform:translate(0,0) scale(1) rotate(0);
-    color:var(--ink);
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--rose);
-  transform:translateY(-8px) scale(1.15);
-  filter:drop-shadow(0 0 12px var(--rose));
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--warm);border:3px solid var(--ink);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--cool);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.15s forwards;
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(12deg);box-shadow:6px 6px 0 var(--cool);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cool);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:linear-gradient(90deg, var(--warm) 0%, var(--warm) 45%, var(--cool) 55%, var(--cool) 100%);
-  border:2.5px solid var(--ink);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--warm-deep), -3px -3px 0 var(--cool-deep);
-  opacity:0;animation:fadeUp .8s ease-out 1.2s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-  color:var(--paper);
-  font-weight:800;
-}
-.ipa-anim:hover{filter:brightness(1.1);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--paper);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--ink);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.4s forwards;
-  transform:rotate(1.2deg);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--ink);background:var(--rose-soft);
-  border:2.5px solid var(--ink);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--rose);
-  opacity:0;animation:fadeUp .8s ease-out 1.65s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--ink);
-  color:var(--paper);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 360px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(232,90,124,.20) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 5s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== contrast SVG 动画 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 左侧暖盘持续扩张收缩 */
-.cnt-panel-left{
-  transform-origin:90px 130px;
-  animation:leftBreathe 5s ease-in-out infinite;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-@keyframes leftBreathe{
-  0%,100%{ transform:scale(1) rotate(0); }
-  50%{ transform:scale(1.08) rotate(6deg); }
-}
-/* 右侧冷盘反向呼吸 */
-.cnt-panel-right{
-  transform-origin:270px 130px;
-  animation:rightBreathe 5s ease-in-out infinite;
-}
-@keyframes rightBreathe{
-  0%,100%{ transform:scale(1.08) rotate(-6deg); }
-  50%{ transform:scale(1) rotate(0); }
-}
-/* 中央滑动分割条 */
-.cnt-slider{
-  animation:sliderSlide 5s cubic-bezier(.65,0,.35,1) infinite;
-}
-@keyframes sliderSlide{
-  0%, 30%{ transform:translateX(0); }
-  50%, 80%{ transform:translateX(30px); }
-  95%, 100%{ transform:translateX(0); }
-}
-/* 中央光点脉冲 */
-.cnt-core{
-  animation:corePulse 3s ease-in-out infinite;
-  transform-origin:180px 130px;
-}
-@keyframes corePulse{
-  0%,100%{ opacity:.6; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.35); }
-}
-/* 上下对照标记闪烁 */
-.cnt-mark{
-  animation:markBlink 2.5s ease-in-out infinite;
-}
-.cnt-mark.m2{ animation-delay:1.25s; }
-@keyframes markBlink{
-  0%,100%{ opacity:.35; }
-  50%{ opacity:1; }
-}
-/* ========== 结束 contrast SVG 动画 ========== */
-
-.collocations{display:flex;flex-direction:column;gap:14px;}
-.compare-table tr.highlight{background:linear-gradient(90deg, var(--warm-soft) 0%, var(--cool-soft) 100%);}
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:48px;}
-}
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:124px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
-}
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:158px;}
-}
-@media print{body::before,body::after{display:none;}
-.hero-split,.hero-divider,.page-shards,.progress-bar{display:none;}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：对比 —— hero:paper / font:sans / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Helvetica Neue",Arial,"PingFang SC",sans-serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:76px;
+  --word-size-sm:36px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kconTilt .88s cubic-bezier(.24,1.3,.4,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#A8793C;}
+.word-anim .l2{animation-delay:0.11s;color:#7A4A5A;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#A8793C;}
+.word-anim .l5{animation-delay:0.32s;color:#7A4A5A;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#A8793C;}
+.word-anim .l8{animation-delay:0.53s;color:#7A4A5A;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#A8793C;}
+.word-anim .l11{animation-delay:0.74s;color:#7A4A5A;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#A8793C;}
+.word-anim .l14{animation-delay:0.95s;color:#7A4A5A;}
+@keyframes kconTilt{0%{opacity:0;transform:translateY(-12px) rotate(-7deg);}100%{opacity:1;transform:translateY(0) rotate(0);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="contrast">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-shards" aria-hidden="true">
-    <div class="shard warm-sq f1"></div>
-    <div class="shard cool-ci f2"></div>
-    <div class="shard rose-st f3"></div>
-    <div class="shard warm-sq f4"></div>
-    <div class="shard cool-ci f5"></div>
-    <div class="shard rose-st f6"></div>
-    <div class="shard warm-sq f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-    <div class="hero-divider" aria-hidden="true"></div>
-
-    <div class="hero-split" aria-hidden="true">
-      <svg class="split-svg" viewBox="0 0 860 320" preserveAspectRatio="none">
-        <path class="split-arc sa1" d="M -20 80 Q 200 60 430 160" />
-        <path class="split-arc sa2" d="M 880 80 Q 660 60 430 160" />
-        <path class="split-arc sa1" d="M -20 240 Q 200 260 430 160" />
-        <path class="split-arc sa2" d="M 880 240 Q 660 260 430 160" />
-        <path class="split-arc sa3" d="M 430 40 L 430 280" />
+    <div class="hero-art hero-art--horizon" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M0 170H900"/>
+        <path class="kit-line dim" d="M0 187H900"/>
+        <path class="kit-soft mid" d="M0 170q46-30 104-18t86 18z"/>
+        <path class="kit-soft" d="M0 170q96-22 180-10t120 10z"/>
+        <path class="kit-soft mid" d="M900 170q-46-30-104-18t-86 18z"/>
+        <path class="kit-soft" d="M900 170q-96-22-180-10t-120 10z"/>
+        <g class="kit-line dim">
+          <path d="M58 170v-26"/><path d="M82 170v-16"/><path d="M842 170v-28"/><path d="M866 170v-17"/>
+        </g>
       </svg>
     </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="contrast">
-          <span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">t</span><span class="letter l5">r</span><span class="letter l6">a</span><span class="letter l7">s</span><span class="letter l8">t</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 contrast">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="contrast"><span class="letter l1">c</span><span class="letter l2">o</span><span class="letter l3">n</span><span class="letter l4">t</span><span class="letter l5">r</span><span class="letter l6">a</span><span class="letter l7">s</span><span class="letter l8">t</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /ˈkɒntrɑːst/ &nbsp;·&nbsp; 美 /ˈkɑːntræst/</div>
-      <div class="pos-anim">n. · v.</div>
-      <div class="spell-hint">con · trast &nbsp; 对比 · 差异 · 反差</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈkɒntrɑːst/ &nbsp;·&nbsp; 美 /ˈkɑːntræst/</div>
+        <div class="pos-anim">n. · v.</div>
+      </div>
+      <div class="spell-hint">contrast &nbsp; 对比 · 反差</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词根 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          <span class="affix">contra-</span>（相对，对面）
-          + <span class="stem">st</span>（站）
-          &nbsp;→&nbsp; "站在对面比一比" → <b>对比 · 差异 · 反差</b>
+          <span class="stem stem-long">contra-（相反）+ st（站立）</span>（两物对立地站着）&nbsp;→&nbsp; "画面里树林明暗分界处坐着黑猫" → <b>对比</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">动词</div><div class="w"><span class="hl">contrast</span></div><div class="p">/kənˈtrɑːst/</div><div class="m">对比，对照（动词）</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">contrasting</div><div class="p">/kənˈtrɑːstɪŋ/</div><div class="m">形成对比的</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">contrastive</div><div class="p">/kənˈtrɑːstɪv/</div><div class="m">对比的（语言学）</div></div>
-          <div class="fam-card"><div class="pos">形容词</div><div class="w">contrary</div><div class="p">/ˈkɒntrəri/</div><div class="m">相反的（同根）</div></div>
-          <div class="fam-card"><div class="pos">动词</div><div class="w">contradict</div><div class="p">/ˌkɒntrəˈdɪkt/</div><div class="m">反驳，与…矛盾</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">controversy</div><div class="p">/ˈkɒntrəvɜːsi/</div><div class="m">争议（同根）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">contrast</div><div class="p">/ˈkɒntrɑːst/</div><div class="m">对比</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">contrast</div><div class="p">/kənˈtrɑːst/</div><div class="m">对比</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">contrasting</div><div class="p">/kənˈtrɑːstɪŋ/</div><div class="m">对比鲜明的</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">contrasty</div><div class="p">/ˈkɒntræsti/</div><div class="m">反差大的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">contradiction</div><div class="p">/ˌkɒntrəˈdɪkʃn/</div><div class="m">矛盾</div></div>
+          <div class="fam-card"><div class="pos">v.</div><div class="w">compare</div><div class="p">/kəmˈpeə/</div><div class="m">比较</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">contrast</span> = 画面一分为二：左边晴照的果园坐着白猫，右边同一片果园下着冷雨，黑猫与它相对。</p>
-          <p class="ic-sub">contra-（相对）+ st（站）→ 两样东西对着站，差别一眼看出来：对比、反差。</p>
+          <p class="ic-main"><span class="hl">contrast</span> = 林间小路一半洒满阳光一半落在阴影里，一只黑猫正坐在明暗交界处。</p>
+          <p class="ic-sub">两物对立地站着</p>
         </div>
         <div class="ic-photo">
       <img src="../../mobile/img/atlas/contrast.webp" alt="" loading="lazy" decoding="async">
       <span class="ic-credit">插画 · AI 生成</span>
-    </div>
+        </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">in contrast to / with</div><div class="meaning"><b>与……相比</b>（形成对比）</div></div>
-        <div class="collo"><div class="pattern">by contrast</div><div class="meaning"><b>相比之下</b>（句子间过渡）</div></div>
-        <div class="collo"><div class="pattern">contrast with</div><div class="meaning">与……<b>形成对比</b>（动词）</div></div>
-        <div class="collo"><div class="pattern">stark / sharp contrast</div><div class="meaning"><b>鲜明</b>对比（强调差异大）</div></div>
-        <div class="collo"><div class="pattern">draw a contrast</div><div class="meaning">做出<b>对比</b>，指出差异</div></div>
+        <div class="collo"><div class="pattern">in contrast</div><div class="meaning">相比之下</div></div>
+        <div class="collo"><div class="pattern">by contrast</div><div class="meaning">对比之下</div></div>
+        <div class="collo"><div class="pattern">contrast with</div><div class="meaning">与…形成对比</div></div>
+        <div class="collo"><div class="pattern">sharp contrast</div><div class="meaning">鲜明对比</div></div>
+        <div class="collo"><div class="pattern">make a contrast</div><div class="meaning">形成对比</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 听力</div>
-          <p class="en">The study highlights the sharp <em class="hl">contrast between</em> urban and rural living standards.</p>
-          <p class="cn">这项研究凸显了城乡生活水平的鲜明对比。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The two cities are in <em class="hl">contrast</em> in many ways.</p>
+          <p class="cn">这两座城市在很多方面形成对比。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 阅读</div>
-          <p class="en"><em class="hl">In contrast to</em> traditional methods, the new approach is far more efficient.</p>
-          <p class="cn">与传统方法相比，新方法效率要高得多。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">By <em class="hl">contrast</em>, the other plan is much cheaper.</p>
+          <p class="cn">相比之下，另一个方案便宜得多。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 阅读</div>
-          <p class="en">The two theories provide an interesting <em class="hl">contrast</em>.</p>
-          <p class="cn">这两种理论形成了有趣的对比。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">The dark cat stands in <em class="hl">contrast</em> with the bright path.</p>
+          <p class="cn">黑猫与明亮的小路形成反差。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en"><em class="hl">By contrast</em>, students who studied in groups performed better on the test.</p>
-          <p class="cn">相比之下，小组学习的学生在考试中表现更好。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">She <em class="hl">contrast</em>ed the two paintings carefully.</p>
+          <p class="cn">她仔细对比了两幅画。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">辨析</span>
-          <b>in contrast to</b> 后接名词（对比对象）；<b>by contrast</b> 单独用（句子间过渡）<br>
-          <span class="wrong">By contrast to traditional methods, ...</span> → <span class="right">In contrast to traditional methods, ...</span>
+          <span class="tip">名词动词重音不同</span>
+          名词重音在前，动词在后。<br>
+          <span class="wrong">a CON-trast of colors</span> → <span class="right">a CONtrast of colors</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">介词</span>
-          <b>contrast between A and B</b>（A 与 B 的对比）；<b>contrast with</b>（与……形成对比）<br>
-          <span class="wrong">contrast of A and B</span> → <span class="right">contrast between A and B</span>
+          <span class="tip">搭配 with</span>
+          与…对比用 contrast with。<br>
+          <span class="wrong">contrast to the bright path</span> → <span class="right">contrast with the bright path</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">重音</span>
-          名词重音在<b>首音节</b>（CON-trast）；动词重音在<b>第二音节</b>（con-TRAST）
+          <span class="tip">compare 与 contrast 不同</span>
+          compare 找相同，contrast 找不同。<br>
+          <span class="wrong">compare the differences</span> → <span class="right">contrast the differences</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight"><td>contrast</td><td>对比（凸显不同点）</td><td class="chant">找不同用 contrast</td></tr>
-          <tr><td>compare</td><td>比较（可找相似或不同）</td><td class="chant">比相似用 compare</td></tr>
-          <tr><td>distinguish</td><td>区分（辨别差异）</td><td class="chant">辨别区分 distinguish</td></tr>
-          <tr><td>differentiate</td><td>区别（使不同）</td><td class="chant">使有区别 differentiate</td></tr>
-          <tr><td>contradict</td><td>反驳（逻辑冲突）</td><td class="chant">反驳冲突 contradict</td></tr>
-          <tr><td>oppose</td><td>反对（立场对立）</td><td class="chant">立场反对是 oppose</td></tr>
+          <tr class="highlight"><td>contrast</td><td>对比</td><td class="chant">in contrast</td></tr>
+          <tr><td>compare</td><td>比较</td><td class="chant">compare with</td></tr>
+          <tr><td>comparison</td><td>比较</td><td class="chant">make a comparison</td></tr>
+          <tr><td>difference</td><td>差异</td><td class="chant">a big difference</td></tr>
+          <tr><td>opposite</td><td>相反</td><td class="chant">the opposite of</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：对比 contrast，比较 compare，差异 difference，相反 opposite。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">There is a sharp <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span> between the two paintings.</p>
-          <p class="fill-hint">提示：<b>a sharp contrast between</b>，……之间的鲜明对比</p>
+          <p class="fill-sentence">The two cities are in <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span> in many ways.</p>
+          <p class="fill-hint">提示：<b>对比</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence"><span class="first-letter">I</span><span class="blank" onclick="this.classList.toggle('revealed')">n contrast to</span> his brother, Tom is very outgoing.</p>
-          <p class="fill-hint">提示：<b>in contrast to + 名词</b>，与……相比</p>
+          <p class="fill-sentence">By <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span>, the other plan is much cheaper.</p>
+          <p class="fill-hint">提示：<b>对比</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The white dress stands out in stark <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span> with the dark background.</p>
-          <p class="fill-hint">提示：<b>in contrast with</b>，与……形成对比</p>
+          <p class="fill-sentence">The dark cat stands in <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span> with the bright path.</p>
+          <p class="fill-hint">提示：<b>反差</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Prices have risen by 5%. <span class="first-letter">B</span><span class="blank" onclick="this.classList.toggle('revealed')">y contrast</span>, wages have remained flat.</p>
-          <p class="fill-hint">提示：<b>By contrast</b>，相比之下（句首过渡）</p>
+          <p class="fill-sentence">She <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrasted</span>ed the two paintings carefully.</p>
+          <p class="fill-hint">提示：<b>对比(过去式)</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Her calm voice <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrasted</span> with the chaos around her.</p>
-          <p class="fill-hint">提示：<b>contrast with</b>，与……形成对比（动词过去式）</p>
+          <p class="fill-sentence">There is a sharp <span class="first-letter">c</span><span class="blank" onclick="this.classList.toggle('revealed')">ontrast</span> between them.</p>
+          <p class="fill-hint">提示：<b>反差</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>contrast</b> 造一句自己的句子。刻意用上今天学的一个搭配（in contrast to / by contrast / contrast between A and B）。</p>
-        <textarea id="mySentence" placeholder="例：In contrast to his quiet brother, Jack is always the loudest one in the room."></textarea>
+        <p class="wp-hint">用 <b>contrast</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The two cities are in {{w}} in many ways."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -584,16 +419,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述黑猫坐在明暗交界处的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 contra- 相反 + st 站</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>短语 in contrast</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>区分 contrast / compare</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

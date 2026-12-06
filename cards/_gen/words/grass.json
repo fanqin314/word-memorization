@@ -1,0 +1,204 @@
+{
+  "word": "grass",
+  "ipaUK": "ɡrɑːs",
+  "ipaUS": "ɡræs",
+  "pos": "n.",
+  "gloss": "草 · 草地",
+  "skin": {
+    "name": "草",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "grass（草）",
+    "origin": "地面上矮矮的绿色植物",
+    "sense": "画面里女孩在草地上观察一只兔子"
+  },
+  "scene": {
+    "main": "女孩蹲在绿色草地上，好奇地看着草丛边的一只野兔，青草茂密柔软",
+    "sub": "地面上矮矮的绿色植物",
+    "template": "grass",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grass",
+      "p": "/ɡrɑːs/",
+      "m": "草"
+    },
+    {
+      "pos": "n.",
+      "w": "lawn",
+      "p": "/lɔːn/",
+      "m": "草坪"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "田野"
+    },
+    {
+      "pos": "adj.",
+      "w": "grassy",
+      "p": "/ˈɡrɑːsi/",
+      "m": "草多的"
+    },
+    {
+      "pos": "n.",
+      "w": "hay",
+      "p": "/heɪ/",
+      "m": "干草"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the grass",
+      "meaning": "在草地上"
+    },
+    {
+      "pattern": "green grass",
+      "meaning": "绿草"
+    },
+    {
+      "pattern": "grass field",
+      "meaning": "草地"
+    },
+    {
+      "pattern": "a blade of grass",
+      "meaning": "一片草叶"
+    },
+    {
+      "pattern": "grass cutting",
+      "meaning": "割草"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The rabbit is in the {{w}}.",
+      "cn": "兔子在草丛里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children played on the {{w}}.",
+      "cn": "孩子们在草地上玩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is wet after the rain.",
+      "cn": "雨后草地湿了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is green {{w}} everywhere.",
+      "cn": "到处都是绿草。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "grass 不可数",
+      "text": "草不可数，一片草叶用 a blade of grass。",
+      "wrong": "a grass on the ground",
+      "right": "grass on the ground"
+    },
+    {
+      "tip": "on the grass 在草地上",
+      "text": "在草地上用 on the grass。",
+      "wrong": "in the grass playing",
+      "right": "on the grass playing"
+    },
+    {
+      "tip": "grassy 是形容词",
+      "text": "草多的是 grassy。",
+      "wrong": "a grass field hill",
+      "right": "a grassy hill"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grass",
+        "草",
+        "on the grass"
+      ],
+      [
+        "lawn",
+        "草坪",
+        "on the lawn"
+      ],
+      [
+        "field",
+        "田野",
+        "in the field"
+      ],
+      [
+        "plant",
+        "植物",
+        "a green plant"
+      ],
+      [
+        "hay",
+        "干草",
+        "some hay"
+      ]
+    ],
+    "chant": "草 grass，草坪 lawn，田野 field，干草 hay。"
+  },
+  "fills": [
+    {
+      "sentence": "The rabbit is in the ___.",
+      "answer": "grass",
+      "hint": "草"
+    },
+    {
+      "sentence": "Children played on the ___.",
+      "answer": "grass",
+      "hint": "草地"
+    },
+    {
+      "sentence": "The ___ is wet after the rain.",
+      "answer": "grass",
+      "hint": "草地"
+    },
+    {
+      "sentence": "There is green ___ everywhere.",
+      "answer": "grass",
+      "hint": "草"
+    },
+    {
+      "sentence": "It is a ___ hill.",
+      "answer": "grassy",
+      "hint": "草多的"
+    }
+  ],
+  "review": [
+    "复述草地观察兔子的画面",
+    "grass 不可数",
+    "on the grass",
+    "区分 grass / lawn"
+  ],
+  "writeSample": "The rabbit is in the {{w}}."
+}

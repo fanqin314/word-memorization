@@ -1,0 +1,204 @@
+{
+  "word": "read",
+  "ipaUK": "riːd",
+  "ipaUS": "riːd",
+  "pos": "v.",
+  "gloss": "读 · 阅读",
+  "skin": {
+    "name": "阅读",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "read（阅读）",
+    "origin": "看文字并理解意思",
+    "sense": "画面里女士坐在椅子上专注读书"
+  },
+  "scene": {
+    "main": "女士坐在扶手椅上，手里捧着一本书专注阅读，身旁放着小桌，神情安静",
+    "sub": "看文字并理解意思",
+    "template": "read",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "read",
+      "p": "/riːd/",
+      "m": "阅读"
+    },
+    {
+      "pos": "v.",
+      "w": "read",
+      "p": "/red/",
+      "m": "阅读(过去式)"
+    },
+    {
+      "pos": "n.",
+      "w": "reader",
+      "p": "/ˈriːdə/",
+      "m": "读者"
+    },
+    {
+      "pos": "n.",
+      "w": "reading",
+      "p": "/ˈriːdɪŋ/",
+      "m": "阅读"
+    },
+    {
+      "pos": "v.",
+      "w": "reread",
+      "p": "/ˌriːˈriːd/",
+      "m": "重读"
+    },
+    {
+      "pos": "adj.",
+      "w": "readable",
+      "p": "/ˈriːdəbl/",
+      "m": "可读的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "read a book",
+      "meaning": "读书"
+    },
+    {
+      "pattern": "read out",
+      "meaning": "朗读"
+    },
+    {
+      "pattern": "read through",
+      "meaning": "通读"
+    },
+    {
+      "pattern": "read about",
+      "meaning": "读到"
+    },
+    {
+      "pattern": "read aloud",
+      "meaning": "大声读"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She likes to {{w}} by the window.",
+      "cn": "她喜欢在窗边读书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} English every morning.",
+      "cn": "我每天早上读英语。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}} the letter aloud.",
+      "cn": "他大声读了那封信。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Have you {{w}} this book?",
+      "cn": "你读过这本书吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式拼写同形读法不同",
+      "text": "read 过去式拼 read 但读 /red/。",
+      "wrong": "readed the letter",
+      "right": "read the letter"
+    },
+    {
+      "tip": "read about 读到",
+      "text": "读到某内容用 read about。",
+      "wrong": "read on the news",
+      "right": "read about the news"
+    },
+    {
+      "tip": "reader 是读者",
+      "text": "读者是 reader。",
+      "wrong": "a read of books",
+      "right": "a reader of books"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "read",
+        "阅读",
+        "read a book"
+      ],
+      [
+        "reread",
+        "重读",
+        "reread the page"
+      ],
+      [
+        "scan",
+        "浏览",
+        "scan the text"
+      ],
+      [
+        "recite",
+        "背诵",
+        "recite a poem"
+      ],
+      [
+        "write",
+        "写",
+        "write a letter"
+      ]
+    ],
+    "chant": "读 read，重读 reread，浏览 scan，背诵 recite。"
+  },
+  "fills": [
+    {
+      "sentence": "She likes to ___ by the window.",
+      "answer": "read",
+      "hint": "读书"
+    },
+    {
+      "sentence": "I ___ English every morning.",
+      "answer": "read",
+      "hint": "读"
+    },
+    {
+      "sentence": "He ___ the letter aloud.",
+      "answer": "read",
+      "hint": "朗读"
+    },
+    {
+      "sentence": "Have you ___ this book?",
+      "answer": "read",
+      "hint": "读过"
+    },
+    {
+      "sentence": "She is a careful ___.",
+      "answer": "reader",
+      "hint": "读者"
+    }
+  ],
+  "review": [
+    "复述女士坐椅读书的画面",
+    "过去式读 /red/",
+    "read about 读到",
+    "区分 read / scan"
+  ],
+  "writeSample": "She likes to {{w}} by the window."
+}

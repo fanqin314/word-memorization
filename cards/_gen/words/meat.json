@@ -1,0 +1,204 @@
+{
+  "word": "meat",
+  "ipaUK": "miːt",
+  "ipaUS": "miːt",
+  "pos": "n.",
+  "gloss": "肉",
+  "skin": {
+    "name": "肉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "meat（肉）",
+    "origin": "作为食物的动物 flesh",
+    "sense": "画面里女士在厨房准备一盘肉"
+  },
+  "scene": {
+    "main": "女士在厨房台面前，正把一盘切好的肉摆上桌准备烹饪",
+    "sub": "作为食物的动物 flesh",
+    "template": "meat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "meat",
+      "p": "/miːt/",
+      "m": "肉"
+    },
+    {
+      "pos": "n.",
+      "w": "beef",
+      "p": "/biːf/",
+      "m": "牛肉"
+    },
+    {
+      "pos": "n.",
+      "w": "pork",
+      "p": "/pɔːk/",
+      "m": "猪肉"
+    },
+    {
+      "pos": "n.",
+      "w": "chicken",
+      "p": "/ˈtʃɪkɪn/",
+      "m": "鸡肉"
+    },
+    {
+      "pos": "adj.",
+      "w": "meaty",
+      "p": "/ˈmiːti/",
+      "m": "肉多的"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "red meat",
+      "meaning": "红肉"
+    },
+    {
+      "pattern": "meat and vegetables",
+      "meaning": "肉和蔬菜"
+    },
+    {
+      "pattern": "a piece of meat",
+      "meaning": "一块肉"
+    },
+    {
+      "pattern": "meat dish",
+      "meaning": "肉菜"
+    },
+    {
+      "pattern": "lean meat",
+      "meaning": "瘦肉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She cooked {{w}} for dinner.",
+      "cn": "她晚餐做了肉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I prefer vegetables to {{w}}.",
+      "cn": "比起肉我更喜欢蔬菜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} is very fresh.",
+      "cn": "这肉很新鲜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a piece of {{w}} on the plate.",
+      "cn": "盘子里有一块肉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "meat 不可数",
+      "text": "肉不可数，一块用 a piece of meat。",
+      "wrong": "a meat on the plate",
+      "right": "some meat on the plate"
+    },
+    {
+      "tip": "与 meet 同音不同义",
+      "text": "meat 是肉，meet 是见面。",
+      "wrong": "meet for dinner meat",
+      "right": "meat for dinner"
+    },
+    {
+      "tip": "meaty 是形容词",
+      "text": "肉多的是 meaty。",
+      "wrong": "a meat soup",
+      "right": "a meaty soup"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "meat",
+        "肉",
+        "a piece of meat"
+      ],
+      [
+        "beef",
+        "牛肉",
+        "some beef"
+      ],
+      [
+        "pork",
+        "猪肉",
+        "some pork"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "some vegetables"
+      ],
+      [
+        "fish",
+        "鱼",
+        "some fish"
+      ]
+    ],
+    "chant": "肉 meat，牛肉 beef，猪肉 pork，蔬菜 vegetable。"
+  },
+  "fills": [
+    {
+      "sentence": "She cooked ___ for dinner.",
+      "answer": "meat",
+      "hint": "肉"
+    },
+    {
+      "sentence": "I prefer vegetables to ___.",
+      "answer": "meat",
+      "hint": "肉"
+    },
+    {
+      "sentence": "This ___ is very fresh.",
+      "answer": "meat",
+      "hint": "肉"
+    },
+    {
+      "sentence": "There is a piece of ___ on the plate.",
+      "answer": "meat",
+      "hint": "肉"
+    },
+    {
+      "sentence": "Let us ___ at six.",
+      "answer": "meet",
+      "hint": "见面"
+    }
+  ],
+  "review": [
+    "复述厨房备肉的画面",
+    "meat 不可数",
+    "meat / meet 同音",
+    "区分 meat / vegetables"
+  ],
+  "writeSample": "She cooked {{w}} for dinner."
+}

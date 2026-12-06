@@ -1,0 +1,204 @@
+{
+  "word": "end",
+  "ipaUK": "end",
+  "ipaUS": "end",
+  "pos": "n. · v.",
+  "gloss": "结束 · 尽头",
+  "skin": {
+    "name": "结束",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "end（末端）",
+    "origin": "走到尽头的地方",
+    "sense": "画面里湖边小路延伸到远方，骑车人渐行渐远"
+  },
+  "scene": {
+    "main": "沿湖的小路向远方延伸直到视线的尽头，骑车人的身影渐渐远去，一天将尽",
+    "sub": "走到尽头的地方",
+    "template": "end",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "end",
+      "p": "/end/",
+      "m": "结束"
+    },
+    {
+      "pos": "v.",
+      "w": "end",
+      "p": "/end/",
+      "m": "结束"
+    },
+    {
+      "pos": "n.",
+      "w": "ending",
+      "p": "/ˈendɪŋ/",
+      "m": "结局"
+    },
+    {
+      "pos": "adj.",
+      "w": "endless",
+      "p": "/ˈendləs/",
+      "m": "无尽的"
+    },
+    {
+      "pos": "n.",
+      "w": "endpoint",
+      "p": "/ˈendpɔɪnt/",
+      "m": "终点"
+    },
+    {
+      "pos": "v.",
+      "w": "finish",
+      "p": "/ˈfɪnɪʃ/",
+      "m": "完成"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the end of",
+      "meaning": "在…结束时"
+    },
+    {
+      "pattern": "in the end",
+      "meaning": "最后"
+    },
+    {
+      "pattern": "end up",
+      "meaning": "最终成为"
+    },
+    {
+      "pattern": "come to an end",
+      "meaning": "结束"
+    },
+    {
+      "pattern": "from beginning to end",
+      "meaning": "从头到尾"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We reached the {{w}} of the road.",
+      "cn": "我们走到了路的尽头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In the {{w}}, we won the game.",
+      "cn": "最后，我们赢了比赛。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The movie has a happy {{w}}.",
+      "cn": "这部电影有个圆满结局。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The meeting will {{w}} at six.",
+      "cn": "会议六点结束。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at the end of 后接名词",
+      "text": "在…末尾用 at the end of。",
+      "wrong": "at the end of the road",
+      "right": "at the end of the road"
+    },
+    {
+      "tip": "in the end 是最后",
+      "text": "in the end 表示最终结果。",
+      "wrong": "in the end of the road",
+      "right": "at the end of the road"
+    },
+    {
+      "tip": "end up doing",
+      "text": "最终做了某事用 end up doing。",
+      "wrong": "end up to do",
+      "right": "end up doing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "end",
+        "结束",
+        "at the end"
+      ],
+      [
+        "finish",
+        "完成",
+        "finish the work"
+      ],
+      [
+        "stop",
+        "停止",
+        "stop the car"
+      ],
+      [
+        "ending",
+        "结局",
+        "a happy ending"
+      ],
+      [
+        "conclusion",
+        "结论",
+        "in conclusion"
+      ]
+    ],
+    "chant": "结束 end，完成 finish，停止 stop，结局 ending。"
+  },
+  "fills": [
+    {
+      "sentence": "We reached the ___ of the road.",
+      "answer": "end",
+      "hint": "尽头"
+    },
+    {
+      "sentence": "In the ___, we won the game.",
+      "answer": "end",
+      "hint": "最后"
+    },
+    {
+      "sentence": "The movie has a happy ___.",
+      "answer": "ending",
+      "hint": "结局"
+    },
+    {
+      "sentence": "The meeting will ___ at six.",
+      "answer": "end",
+      "hint": "结束"
+    },
+    {
+      "sentence": "He ___ed up staying home.",
+      "answer": "ended",
+      "hint": "最终"
+    }
+  ],
+  "review": [
+    "复述湖边小路尽头的画面",
+    "at the end of / in the end",
+    "end up doing",
+    "区分 end / finish"
+  ],
+  "writeSample": "We reached the {{w}} of the road."
+}

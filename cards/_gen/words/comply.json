@@ -1,0 +1,204 @@
+{
+  "word": "comply",
+  "ipaUK": "kəmˈplaɪ",
+  "ipaUS": "kəmˈplaɪ",
+  "pos": "v.",
+  "gloss": "遵守 · 服从",
+  "skin": {
+    "name": "顺从",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "com-（共同）+ ply（折叠）",
+    "origin": "与他人折向同一边",
+    "sense": "画面里一队人整齐听从指令"
+  },
+  "scene": {
+    "main": "一排穿制服的人整齐站好，面向前方伸手的指挥者，顺从地听从指令",
+    "sub": "与他人折向同一边",
+    "template": "comply",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "comply",
+      "p": "/kəmˈplaɪ/",
+      "m": "遵守"
+    },
+    {
+      "pos": "n.",
+      "w": "compliance",
+      "p": "/kəmˈplaɪəns/",
+      "m": "顺从"
+    },
+    {
+      "pos": "adj.",
+      "w": "compliant",
+      "p": "/kəmˈplaɪənt/",
+      "m": "顺从的"
+    },
+    {
+      "pos": "adj.",
+      "w": "complementary",
+      "p": "/ˌkɒmplɪˈmentri/",
+      "m": "互补的"
+    },
+    {
+      "pos": "v.",
+      "w": "complied",
+      "p": "/kəmˈplaɪd/",
+      "m": "遵守(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "complies",
+      "p": "/kəmˈplaɪz/",
+      "m": "遵守(三单)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "comply with",
+      "meaning": "遵守"
+    },
+    {
+      "pattern": "comply with rules",
+      "meaning": "遵守规则"
+    },
+    {
+      "pattern": "fully comply",
+      "meaning": "完全遵守"
+    },
+    {
+      "pattern": "fail to comply",
+      "meaning": "未能遵守"
+    },
+    {
+      "pattern": "comply with the law",
+      "meaning": "遵守法律"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All staff must {{w}} with the safety rules.",
+      "cn": "全体员工必须遵守安全规定。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} with the school regulations.",
+      "cn": "我们应当遵守校规。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The factory failed to {{w}} with the order.",
+      "cn": "工厂未能遵守该命令。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Visitors are asked to {{w}} with the guidelines.",
+      "cn": "访客被要求遵守指引。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭配介词 with",
+      "text": "遵守用 comply with，不用 comply to。",
+      "wrong": "comply to the rules",
+      "right": "comply with the rules"
+    },
+    {
+      "tip": "名词是 compliance",
+      "text": "顺从名词用 compliance。",
+      "wrong": "show compliance to",
+      "right": "show compliance with"
+    },
+    {
+      "tip": "与 comply 拼写相近的 skip",
+      "text": "comply 是遵守，不是\"复制\"。",
+      "wrong": "copy with the law",
+      "right": "comply with the law"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "comply",
+        "遵守",
+        "comply with rules"
+      ],
+      [
+        "obey",
+        "服从",
+        "obey orders"
+      ],
+      [
+        "follow",
+        "遵循",
+        "follow instructions"
+      ],
+      [
+        "yield",
+        "屈服",
+        "yield to pressure"
+      ],
+      [
+        "submit",
+        "屈服",
+        "submit to authority"
+      ]
+    ],
+    "chant": "遵守 comply，服从 obey，遵循 follow，屈服 yield，顺从 submit。"
+  },
+  "fills": [
+    {
+      "sentence": "All staff must ___ with the safety rules.",
+      "answer": "comply",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "We should ___ with the school regulations.",
+      "answer": "comply",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "The factory failed to ___ with the order.",
+      "answer": "comply",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "Visitors are asked to ___ with the guidelines.",
+      "answer": "comply",
+      "hint": "遵守"
+    },
+    {
+      "sentence": "You must ___ with the law.",
+      "answer": "comply",
+      "hint": "遵守"
+    }
+  ],
+  "review": [
+    "复述一队人听从指挥的画面",
+    "记 com- 共同 + ply 折",
+    "搭配是 comply with",
+    "区分 comply / obey"
+  ],
+  "writeSample": "All staff must {{w}} with the safety rules."
+}

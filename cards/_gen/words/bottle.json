@@ -1,0 +1,204 @@
+{
+  "word": "bottle",
+  "ipaUK": "ˈbɒtl",
+  "ipaUS": "ˈbɑːtl",
+  "pos": "n.",
+  "gloss": "瓶子",
+  "skin": {
+    "name": "瓶子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bottle（瓶子）",
+    "origin": "细口的容器",
+    "sense": "画面里玻璃瓶和水壶摆在桌上"
+  },
+  "scene": {
+    "main": "透明的玻璃瓶和高身水壶一起摆在木桌上，瓶身映着光，干净透亮",
+    "sub": "细口的容器",
+    "template": "bottle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "瓶子"
+    },
+    {
+      "pos": "n.",
+      "w": "jar",
+      "p": "/dʒɑː/",
+      "m": "罐子"
+    },
+    {
+      "pos": "n.",
+      "w": "cup",
+      "p": "/kʌp/",
+      "m": "杯子"
+    },
+    {
+      "pos": "n.",
+      "w": "bottleneck",
+      "p": "/ˈbɒtlnek/",
+      "m": "瓶颈"
+    },
+    {
+      "pos": "n.",
+      "w": "flask",
+      "p": "/flɑːsk/",
+      "m": "烧瓶"
+    },
+    {
+      "pos": "v.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "装瓶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bottle of",
+      "meaning": "一瓶…"
+    },
+    {
+      "pattern": "bottle up",
+      "meaning": "抑制"
+    },
+    {
+      "pattern": "glass bottle",
+      "meaning": "玻璃瓶"
+    },
+    {
+      "pattern": "water bottle",
+      "meaning": "水瓶"
+    },
+    {
+      "pattern": "bottle neck",
+      "meaning": "瓶颈"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He opened a {{w}} of water.",
+      "cn": "他打开一瓶水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a {{w}} on the table.",
+      "cn": "桌上有一个瓶子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please pass me the {{w}}.",
+      "cn": "请把瓶子递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d the wine herself.",
+      "cn": "她自己把酒装瓶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a bottle of 一瓶",
+      "text": "一瓶水用 a bottle of water。",
+      "wrong": "a bottle water",
+      "right": "a bottle of water"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个瓶子是 a bottle。",
+      "wrong": "two bottle",
+      "right": "two bottles"
+    },
+    {
+      "tip": "与 jar 区分",
+      "text": "bottle 口小，jar 口大。",
+      "wrong": "a wide bottle of jam",
+      "right": "a jar of jam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bottle",
+        "瓶子",
+        "a bottle of water"
+      ],
+      [
+        "jar",
+        "罐子",
+        "a jar of jam"
+      ],
+      [
+        "cup",
+        "杯子",
+        "a cup of tea"
+      ],
+      [
+        "flask",
+        "烧瓶",
+        "a water flask"
+      ],
+      [
+        "container",
+        "容器",
+        "a plastic container"
+      ]
+    ],
+    "chant": "瓶子 bottle，罐子 jar，杯子 cup，容器 container。"
+  },
+  "fills": [
+    {
+      "sentence": "He opened a ___ of water.",
+      "answer": "bottle",
+      "hint": "瓶"
+    },
+    {
+      "sentence": "There is a ___ on the table.",
+      "answer": "bottle",
+      "hint": "瓶子"
+    },
+    {
+      "sentence": "Please pass me the ___.",
+      "answer": "bottle",
+      "hint": "瓶子"
+    },
+    {
+      "sentence": "She ___d the wine herself.",
+      "answer": "bottled",
+      "hint": "装瓶"
+    },
+    {
+      "sentence": "I bought a ___ of jam.",
+      "answer": "jar",
+      "hint": "罐"
+    }
+  ],
+  "review": [
+    "复述玻璃瓶与水壶的画面",
+    "a bottle of",
+    "bottle 口小 jar 口大",
+    "区分 bottle / jar"
+  ],
+  "writeSample": "He opened a {{w}} of water."
+}

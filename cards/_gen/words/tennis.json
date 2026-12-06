@@ -1,0 +1,204 @@
+{
+  "word": "tennis",
+  "ipaUK": "ˈtenɪs",
+  "ipaUS": "ˈtenɪs",
+  "pos": "n.",
+  "gloss": "网球",
+  "skin": {
+    "name": "网球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tennis（网球）",
+    "origin": "隔网击球的游戏",
+    "sense": "画面里两人在球场挥拍打网球"
+  },
+  "scene": {
+    "main": "两人站在绿色网球场的两端，挥动球拍隔着网来回击球，动作轻快",
+    "sub": "隔网击球的游戏",
+    "template": "tennis",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tennis",
+      "p": "/ˈtenɪs/",
+      "m": "网球"
+    },
+    {
+      "pos": "n.",
+      "w": "racket",
+      "p": "/ˈrækɪt/",
+      "m": "球拍"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "court",
+      "p": "/kɔːt/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "球员"
+    },
+    {
+      "pos": "n.",
+      "w": "champion",
+      "p": "/ˈtʃæmpiən/",
+      "m": "冠军"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play tennis",
+      "meaning": "打网球"
+    },
+    {
+      "pattern": "tennis court",
+      "meaning": "网球场"
+    },
+    {
+      "pattern": "tennis racket",
+      "meaning": "网球拍"
+    },
+    {
+      "pattern": "a tennis match",
+      "meaning": "一场网球赛"
+    },
+    {
+      "pattern": "table tennis",
+      "meaning": "乒乓球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They play {{w}} every weekend.",
+      "cn": "他们每周末打网球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is good at {{w}}.",
+      "cn": "她擅长网球。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} court is over there.",
+      "cn": "网球场在那边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He won the {{w}} match.",
+      "cn": "他赢了那场网球赛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "play tennis 不加冠词",
+      "text": "球类运动前不加冠词。",
+      "wrong": "play the tennis",
+      "right": "play tennis"
+    },
+    {
+      "tip": "tennis 不可数",
+      "text": "网球运动不可数。",
+      "wrong": "a tennis to play",
+      "right": "play tennis"
+    },
+    {
+      "tip": "table tennis 是乒乓球",
+      "text": "乒乓球是 table tennis。",
+      "wrong": "play pingpong ball",
+      "right": "play table tennis"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tennis",
+        "网球",
+        "play tennis"
+      ],
+      [
+        "badminton",
+        "羽毛球",
+        "play badminton"
+      ],
+      [
+        "table tennis",
+        "乒乓球",
+        "play table tennis"
+      ],
+      [
+        "court",
+        "球场",
+        "a tennis court"
+      ],
+      [
+        "racket",
+        "球拍",
+        "a tennis racket"
+      ]
+    ],
+    "chant": "网球 tennis，羽毛球 badminton，乒乓球 table tennis。"
+  },
+  "fills": [
+    {
+      "sentence": "They play ___ every weekend.",
+      "answer": "tennis",
+      "hint": "网球"
+    },
+    {
+      "sentence": "She is good at ___.",
+      "answer": "tennis",
+      "hint": "网球"
+    },
+    {
+      "sentence": "The ___ court is over there.",
+      "answer": "tennis",
+      "hint": "网球"
+    },
+    {
+      "sentence": "He won the ___ match.",
+      "answer": "tennis",
+      "hint": "网球"
+    },
+    {
+      "sentence": "He plays ___ with a small ball on the table.",
+      "answer": "table tennis",
+      "hint": "乒乓球"
+    }
+  ],
+  "review": [
+    "复述球场打网球的画面",
+    "play tennis 不加冠词",
+    "tennis 不可数",
+    "区分 tennis / badminton"
+  ],
+  "writeSample": "They play {{w}} every weekend."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "cafe",
+  "ipaUK": "ˈkæfeɪ",
+  "ipaUS": "kæˈfeɪ",
+  "pos": "n.",
+  "gloss": "咖啡馆",
+  "skin": {
+    "name": "咖啡馆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cafe（咖啡馆）",
+    "origin": "供应咖啡的小餐馆",
+    "sense": "画面里露天咖啡座人们围着桌子喝东西"
+  },
+  "scene": {
+    "main": "街边露天咖啡座，几桌客人坐在小圆桌旁喝咖啡聊天，侍者在一旁走动",
+    "sub": "供应咖啡的小餐馆",
+    "template": "cafe",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cafe",
+      "p": "/ˈkæfeɪ/",
+      "m": "咖啡馆"
+    },
+    {
+      "pos": "n.",
+      "w": "coffee",
+      "p": "/ˈkɒfi/",
+      "m": "咖啡"
+    },
+    {
+      "pos": "n.",
+      "w": "restaurant",
+      "p": "/ˈrestərɒnt/",
+      "m": "餐厅"
+    },
+    {
+      "pos": "n.",
+      "w": "bar",
+      "p": "/bɑː/",
+      "m": "酒吧"
+    },
+    {
+      "pos": "n.",
+      "w": "teahouse",
+      "p": "/ˈtiːhaʊs/",
+      "m": "茶馆"
+    },
+    {
+      "pos": "n.",
+      "w": "menu",
+      "p": "/ˈmenjuː/",
+      "m": "菜单"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the cafe",
+      "meaning": "在咖啡馆"
+    },
+    {
+      "pattern": "go to a cafe",
+      "meaning": "去咖啡馆"
+    },
+    {
+      "pattern": "cafe terrace",
+      "meaning": "咖啡馆露台"
+    },
+    {
+      "pattern": "internet cafe",
+      "meaning": "网吧"
+    },
+    {
+      "pattern": "cafe owner",
+      "meaning": "咖啡馆老板"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We met at a small {{w}}.",
+      "cn": "我们在一家小咖啡馆见面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She works in a {{w}} near school.",
+      "cn": "她在学校附近的咖啡馆工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} serves good coffee.",
+      "cn": "这家咖啡馆咖啡不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sat outside the {{w}}.",
+      "cn": "他们坐在咖啡馆外。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 a",
+      "text": "cafe 以辅音音素开头用 a cafe。",
+      "wrong": "an cafe near school",
+      "right": "a cafe near school"
+    },
+    {
+      "tip": "与 coffee 区分",
+      "text": "cafe 是地点，coffee 是饮品。",
+      "wrong": "drink a cafe",
+      "right": "drink coffee"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一家咖啡馆是 a cafe。",
+      "wrong": "two cafe",
+      "right": "two cafes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cafe",
+        "咖啡馆",
+        "at the cafe"
+      ],
+      [
+        "restaurant",
+        "餐厅",
+        "a big restaurant"
+      ],
+      [
+        "coffee",
+        "咖啡",
+        "a cup of coffee"
+      ],
+      [
+        "bar",
+        "酒吧",
+        "at the bar"
+      ],
+      [
+        "teahouse",
+        "茶馆",
+        "a teahouse"
+      ]
+    ],
+    "chant": "咖啡馆 cafe，餐厅 restaurant，咖啡 coffee，酒吧 bar。"
+  },
+  "fills": [
+    {
+      "sentence": "We met at a small ___.",
+      "answer": "cafe",
+      "hint": "咖啡馆"
+    },
+    {
+      "sentence": "She works in a ___ near school.",
+      "answer": "cafe",
+      "hint": "咖啡馆"
+    },
+    {
+      "sentence": "The ___ serves good coffee.",
+      "answer": "cafe",
+      "hint": "咖啡馆"
+    },
+    {
+      "sentence": "They sat outside the ___.",
+      "answer": "cafe",
+      "hint": "咖啡馆"
+    },
+    {
+      "sentence": "He ordered a cup of ___.",
+      "answer": "coffee",
+      "hint": "咖啡"
+    }
+  ],
+  "review": [
+    "复述露天咖啡座的画面",
+    "a cafe",
+    "cafe 地点 coffee 饮品",
+    "区分 cafe / restaurant"
+  ],
+  "writeSample": "We met at a small {{w}}."
+}

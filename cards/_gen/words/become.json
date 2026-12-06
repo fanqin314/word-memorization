@@ -1,0 +1,204 @@
+{
+  "word": "become",
+  "ipaUK": "bɪˈkʌm",
+  "ipaUS": "bɪˈkʌm",
+  "pos": "v.",
+  "gloss": "变成 · 成为",
+  "skin": {
+    "name": "变成",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "be-（成为）+ come（来）",
+    "origin": "向着某种状态走来",
+    "sense": "画面里毛毛虫变成蝴蝶停在叶上"
+  },
+  "scene": {
+    "main": "一只斑斓的蝴蝶停在绿叶上，它是由毛毛虫一步步变来的，状态悄然完成转变",
+    "sub": "向着某种状态走来",
+    "template": "become",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "become",
+      "p": "/bɪˈkʌm/",
+      "m": "变成"
+    },
+    {
+      "pos": "v.",
+      "w": "became",
+      "p": "/bɪˈkeɪm/",
+      "m": "变成(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "become",
+      "p": "/bɪˈkʌm/",
+      "m": "变成(分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "becoming",
+      "p": "/bɪˈkʌmɪŋ/",
+      "m": "变得"
+    },
+    {
+      "pos": "v.",
+      "w": "grow",
+      "p": "/ɡrəʊ/",
+      "m": "成长为"
+    },
+    {
+      "pos": "v.",
+      "w": "turn",
+      "p": "/tɜːn/",
+      "m": "转变"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "become a doctor",
+      "meaning": "成为医生"
+    },
+    {
+      "pattern": "become famous",
+      "meaning": "成名"
+    },
+    {
+      "pattern": "become better",
+      "meaning": "变好"
+    },
+    {
+      "pattern": "become of",
+      "meaning": "发生在…身上"
+    },
+    {
+      "pattern": "become used to",
+      "meaning": "习惯于"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The caterpillar will {{w}} a butterfly.",
+      "cn": "毛毛虫会变成蝴蝶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wants to {{w}} a teacher.",
+      "cn": "她想成为一名老师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The weather is becoming cold.",
+      "cn": "天气正变冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What will {{w}} of the child?",
+      "cn": "这孩子会怎样？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 became 分词同原形",
+      "text": "不规则 become-became-become。",
+      "wrong": "becamed a teacher",
+      "right": "became a teacher"
+    },
+    {
+      "tip": "后接名词或形容词",
+      "text": "成为直接加名词或形容词。",
+      "wrong": "become as a teacher",
+      "right": "become a teacher"
+    },
+    {
+      "tip": "become used to 习惯于",
+      "text": "习惯于某事用 become used to。",
+      "wrong": "become use to",
+      "right": "become used to"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "become",
+        "变成",
+        "become a teacher"
+      ],
+      [
+        "grow",
+        "成长为",
+        "grow into"
+      ],
+      [
+        "turn",
+        "转变",
+        "turn red"
+      ],
+      [
+        "get",
+        "变得",
+        "get better"
+      ],
+      [
+        "change",
+        "改变",
+        "change into"
+      ]
+    ],
+    "chant": "变成 become，成长 grow，转变 turn，变得 get。"
+  },
+  "fills": [
+    {
+      "sentence": "The caterpillar will ___ a butterfly.",
+      "answer": "become",
+      "hint": "变成"
+    },
+    {
+      "sentence": "She wants to ___ a teacher.",
+      "answer": "become",
+      "hint": "成为"
+    },
+    {
+      "sentence": "The weather is ___ing cold.",
+      "answer": "becoming",
+      "hint": "变得"
+    },
+    {
+      "sentence": "What will ___ of the child?",
+      "answer": "become",
+      "hint": "发生"
+    },
+    {
+      "sentence": "He ___ a doctor last year.",
+      "answer": "became",
+      "hint": "成为(过去式)"
+    }
+  ],
+  "review": [
+    "复述蝴蝶停在叶上的画面",
+    "become-became-become",
+    "后直接接名词/形容词",
+    "区分 become / turn"
+  ],
+  "writeSample": "The caterpillar will {{w}} a butterfly."
+}

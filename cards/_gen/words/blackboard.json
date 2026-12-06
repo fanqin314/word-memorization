@@ -1,0 +1,204 @@
+{
+  "word": "blackboard",
+  "ipaUK": "ˈblækbɔːd",
+  "ipaUS": "ˈblækbɔːrd",
+  "pos": "n.",
+  "gloss": "黑板",
+  "skin": {
+    "name": "黑板",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "black（黑）+ board（板）",
+    "origin": "黑色的书写板",
+    "sense": "画面里老师在教室的黑板上书写"
+  },
+  "scene": {
+    "main": "教室里老师站在大黑板前用粉笔书写，学生们坐在下面认真听讲",
+    "sub": "黑色的书写板",
+    "template": "blackboard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "blackboard",
+      "p": "/ˈblækbɔːd/",
+      "m": "黑板"
+    },
+    {
+      "pos": "n.",
+      "w": "chalk",
+      "p": "/tʃɔːk/",
+      "m": "粉笔"
+    },
+    {
+      "pos": "n.",
+      "w": "whiteboard",
+      "p": "/ˈwaɪtbɔːd/",
+      "m": "白板"
+    },
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "板"
+    },
+    {
+      "pos": "n.",
+      "w": "classroom",
+      "p": "/ˈklɑːsruːm/",
+      "m": "教室"
+    },
+    {
+      "pos": "n.",
+      "w": "eraser",
+      "p": "/ɪˈreɪzə/",
+      "m": "板擦"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on the blackboard",
+      "meaning": "在黑板上"
+    },
+    {
+      "pattern": "write on the blackboard",
+      "meaning": "在黑板上写"
+    },
+    {
+      "pattern": "clean the blackboard",
+      "meaning": "擦黑板"
+    },
+    {
+      "pattern": "blackboard writing",
+      "meaning": "板书"
+    },
+    {
+      "pattern": "chalk and blackboard",
+      "meaning": "粉笔与黑板"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The teacher wrote on the {{w}}.",
+      "cn": "老师在黑板上写字。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Look at the {{w}}, please.",
+      "cn": "请看黑板。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Someone should clean the {{w}}.",
+      "cn": "该有人擦黑板了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The answer is on the {{w}}.",
+      "cn": "答案在黑板上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词用 on",
+      "text": "在黑板上用 on the blackboard。",
+      "wrong": "in the blackboard",
+      "right": "on the blackboard"
+    },
+    {
+      "tip": "合成词写一起",
+      "text": "黑板是一个词 blackboard。",
+      "wrong": "black board",
+      "right": "blackboard"
+    },
+    {
+      "tip": "与 whiteboard 区分",
+      "text": "黑板是 blackboard，白板是 whiteboard。",
+      "wrong": "write on blackboard with marker",
+      "right": "write on the whiteboard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "blackboard",
+        "黑板",
+        "on the blackboard"
+      ],
+      [
+        "whiteboard",
+        "白板",
+        "on the whiteboard"
+      ],
+      [
+        "chalk",
+        "粉笔",
+        "a piece of chalk"
+      ],
+      [
+        "board",
+        "板",
+        "a wooden board"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "on the screen"
+      ]
+    ],
+    "chant": "黑板 blackboard，白板 whiteboard，粉笔 chalk，屏幕 screen。"
+  },
+  "fills": [
+    {
+      "sentence": "The teacher wrote on the ___.",
+      "answer": "blackboard",
+      "hint": "黑板"
+    },
+    {
+      "sentence": "Look at the ___, please.",
+      "answer": "blackboard",
+      "hint": "黑板"
+    },
+    {
+      "sentence": "Someone should clean the ___.",
+      "answer": "blackboard",
+      "hint": "黑板"
+    },
+    {
+      "sentence": "The answer is on the ___.",
+      "answer": "blackboard",
+      "hint": "黑板"
+    },
+    {
+      "sentence": "He wrote with ___.",
+      "answer": "chalk",
+      "hint": "粉笔"
+    }
+  ],
+  "review": [
+    "复述老师黑板写字的画面",
+    "black + board 合成词",
+    "介词 on the blackboard",
+    "区分 blackboard / whiteboard"
+  ],
+  "writeSample": "The teacher wrote on the {{w}}."
+}

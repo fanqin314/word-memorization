@@ -1,0 +1,204 @@
+{
+  "word": "undo",
+  "ipaUK": "ʌnˈduː",
+  "ipaUS": "ʌnˈduː",
+  "pos": "v.",
+  "gloss": "解开 · 撤销",
+  "skin": {
+    "name": "撤销",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "un-（反）+ do（做）",
+    "origin": "把做过的事反过来做",
+    "sense": "画面里两只手把红色绳结解开"
+  },
+  "scene": {
+    "main": "两只手各执一端，把系紧的红色绳结一点点解开，恢复原状",
+    "sub": "把做过的事反过来做",
+    "template": "undo",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "undo",
+      "p": "/ʌnˈduː/",
+      "m": "撤销"
+    },
+    {
+      "pos": "v.",
+      "w": "undid",
+      "p": "/ʌnˈdɪd/",
+      "m": "撤销(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "undone",
+      "p": "/ʌnˈdʌn/",
+      "m": "撤销(过去分词)"
+    },
+    {
+      "pos": "v.",
+      "w": "do",
+      "p": "/duː/",
+      "m": "做"
+    },
+    {
+      "pos": "n.",
+      "w": "undoing",
+      "p": "/ʌnˈduːɪŋ/",
+      "m": "毁灭"
+    },
+    {
+      "pos": "adj.",
+      "w": "undone",
+      "p": "/ʌnˈdʌn/",
+      "m": "未完成的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "undo a knot",
+      "meaning": "解开绳结"
+    },
+    {
+      "pattern": "undo the damage",
+      "meaning": "挽回损失"
+    },
+    {
+      "pattern": "undo a button",
+      "meaning": "解开纽扣"
+    },
+    {
+      "pattern": "quickly undo",
+      "meaning": "迅速撤销"
+    },
+    {
+      "pattern": "undo what was done",
+      "meaning": "撤销所做之事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You cannot {{w}} what you have said.",
+      "cn": "你说过的话无法收回。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} the changes you made.",
+      "cn": "请撤销你做的改动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He tried to {{w}} the tight knot.",
+      "cn": "他试图解开那个紧绳结。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The button came undone.",
+      "cn": "纽扣松开了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 undid",
+      "text": "不规则变化 do→did，undo→undid。",
+      "wrong": "undoed the knot",
+      "right": "undid the knot"
+    },
+    {
+      "tip": "过去分词是 undone",
+      "text": "做完用 undone。",
+      "wrong": "has undid",
+      "right": "has undone"
+    },
+    {
+      "tip": "与 do 的否定区分",
+      "text": "undo 是撤销，不是 don't do。",
+      "wrong": "do not the button",
+      "right": "undo the button"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "undo",
+        "撤销",
+        "undo the changes"
+      ],
+      [
+        "cancel",
+        "取消",
+        "cancel the order"
+      ],
+      [
+        "reverse",
+        "逆转",
+        "reverse the decision"
+      ],
+      [
+        "untie",
+        "解开",
+        "untie the rope"
+      ],
+      [
+        "remove",
+        "移除",
+        "remove the button"
+      ]
+    ],
+    "chant": "撤销 undo，取消 cancel，逆转 reverse，解开 untie。"
+  },
+  "fills": [
+    {
+      "sentence": "You cannot ___ what you have said.",
+      "answer": "undo",
+      "hint": "收回"
+    },
+    {
+      "sentence": "Please ___ the changes you made.",
+      "answer": "undo",
+      "hint": "撤销"
+    },
+    {
+      "sentence": "He tried to ___ the tight knot.",
+      "answer": "undo",
+      "hint": "解开"
+    },
+    {
+      "sentence": "The button came ___.",
+      "answer": "undone",
+      "hint": "松开"
+    },
+    {
+      "sentence": "She ___ the ribbon quickly.",
+      "answer": "undid",
+      "hint": "解开(过去式)"
+    }
+  ],
+  "review": [
+    "复述双手解绳结的画面",
+    "记 un- 反 + do 做",
+    "过去式 undid 分词 undone",
+    "区分 undo / cancel"
+  ],
+  "writeSample": "You cannot {{w}} what you have said."
+}

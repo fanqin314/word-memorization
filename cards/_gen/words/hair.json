@@ -1,0 +1,204 @@
+{
+  "word": "hair",
+  "ipaUK": "heə",
+  "ipaUS": "her",
+  "pos": "n.",
+  "gloss": "头发",
+  "skin": {
+    "name": "头发",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hair（头发）",
+    "origin": "长在头上的丝状物",
+    "sense": "画面里女人对着镜子梳理长发"
+  },
+  "scene": {
+    "main": "女人站在落地镜前，手抚着乌黑的长发慢慢梳理，镜中映出柔顺的发丝",
+    "sub": "长在头上的丝状物",
+    "template": "hair",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "头发"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "comb",
+      "p": "/kəʊm/",
+      "m": "梳子"
+    },
+    {
+      "pos": "adj.",
+      "w": "hairy",
+      "p": "/ˈheəri/",
+      "m": "多毛的"
+    },
+    {
+      "pos": "n.",
+      "w": "haircut",
+      "p": "/ˈheəkʌt/",
+      "m": "理发"
+    },
+    {
+      "pos": "n.",
+      "w": "beard",
+      "p": "/bɪəd/",
+      "m": "胡须"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a strand of hair",
+      "meaning": "一根头发"
+    },
+    {
+      "pattern": "have a haircut",
+      "meaning": "理发"
+    },
+    {
+      "pattern": "long hair",
+      "meaning": "长发"
+    },
+    {
+      "pattern": "brush one's hair",
+      "meaning": "梳头"
+    },
+    {
+      "pattern": "hair dryer",
+      "meaning": "吹风机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has long black {{w}}.",
+      "cn": "她留着黑色长发。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He brushed his {{w}} before going out.",
+      "cn": "他出门前梳了头。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need a {{w}}cut.",
+      "cn": "我需要理个发。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a grey {{w}} on his head.",
+      "cn": "他头上有一根白头发。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "整体不可数 一根可数",
+      "text": "头发总称不可数，一根是 a hair。",
+      "wrong": "two hair on head",
+      "right": "two hairs on his head"
+    },
+    {
+      "tip": "hair 与 hairs",
+      "text": "说头发用 hair，几根用 hairs。",
+      "wrong": "my hairs are long",
+      "right": "my hair is long"
+    },
+    {
+      "tip": "haircut 是理发",
+      "text": "理发是 haircut。",
+      "wrong": "have a hair cutting",
+      "right": "have a haircut"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hair",
+        "头发",
+        "long hair"
+      ],
+      [
+        "head",
+        "头",
+        "a big head"
+      ],
+      [
+        "comb",
+        "梳子",
+        "a hair comb"
+      ],
+      [
+        "beard",
+        "胡须",
+        "a thick beard"
+      ],
+      [
+        "haircut",
+        "理发",
+        "a new haircut"
+      ]
+    ],
+    "chant": "头发 hair，头 head，梳子 comb，胡须 beard。"
+  },
+  "fills": [
+    {
+      "sentence": "She has long black ___.",
+      "answer": "hair",
+      "hint": "头发"
+    },
+    {
+      "sentence": "He brushed his ___ before going out.",
+      "answer": "hair",
+      "hint": "头发"
+    },
+    {
+      "sentence": "I need a ___.",
+      "answer": "haircut",
+      "hint": "理发"
+    },
+    {
+      "sentence": "There is a grey ___ on his head.",
+      "answer": "hair",
+      "hint": "头发"
+    },
+    {
+      "sentence": "There are two ___ on his head.",
+      "answer": "hairs",
+      "hint": "头发"
+    }
+  ],
+  "review": [
+    "复述女人对镜梳发的画面",
+    "整体 hair 一根 a hair",
+    "a haircut 理发",
+    "区分 hair / hairs"
+  ],
+  "writeSample": "She has long black {{w}}."
+}

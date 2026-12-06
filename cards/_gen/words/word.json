@@ -1,0 +1,204 @@
+{
+  "word": "word",
+  "ipaUK": "wɜːd",
+  "ipaUS": "wɜːrd",
+  "pos": "n.",
+  "gloss": "单词 · 话语",
+  "skin": {
+    "name": "单词",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "word（词）",
+    "origin": "一句话里最小的单位",
+    "sense": "画面里女孩读书，书页印着单词和插图"
+  },
+  "scene": {
+    "main": "女孩坐在桌前翻开绘本，书页上印着苹果图案和对应的单词，她正认真读出来",
+    "sub": "一句话里最小的单位",
+    "template": "word",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    },
+    {
+      "pos": "n.",
+      "w": "vocabulary",
+      "p": "/vəˈkæbjələri/",
+      "m": "词汇"
+    },
+    {
+      "pos": "n.",
+      "w": "phrase",
+      "p": "/freɪz/",
+      "m": "短语"
+    },
+    {
+      "pos": "n.",
+      "w": "sentence",
+      "p": "/ˈsentəns/",
+      "m": "句子"
+    },
+    {
+      "pos": "n.",
+      "w": "wordbook",
+      "p": "/ˈwɜːdbʊk/",
+      "m": "词汇本"
+    },
+    {
+      "pos": "adj.",
+      "w": "wordless",
+      "p": "/ˈwɜːdləs/",
+      "m": "无言的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in other words",
+      "meaning": "换句话说"
+    },
+    {
+      "pattern": "word by word",
+      "meaning": "逐字地"
+    },
+    {
+      "pattern": "keep one's word",
+      "meaning": "守信"
+    },
+    {
+      "pattern": "have a word with",
+      "meaning": "和…谈一谈"
+    },
+    {
+      "pattern": "by word of mouth",
+      "meaning": "口头相传"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I learned a new {{w}} today.",
+      "cn": "我今天学了一个新单词。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In other {{w}}s, the plan failed.",
+      "cn": "换句话说，这个计划失败了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could I have a {{w}} with you?",
+      "cn": "我能和你谈一下吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He always keeps his {{w}}.",
+      "cn": "他总是信守诺言。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in other words 用复数",
+      "text": "换言说是固定复数短语。",
+      "wrong": "in other word",
+      "right": "in other words"
+    },
+    {
+      "tip": "word 作\"消息\"不可数",
+      "text": "消息传开用 word。",
+      "wrong": "Words came that",
+      "right": "Word came that"
+    },
+    {
+      "tip": "keep one's word 守信",
+      "text": "承诺用单数 word。",
+      "wrong": "keep his words",
+      "right": "keep his word"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "word",
+        "单词",
+        "a new word"
+      ],
+      [
+        "vocabulary",
+        "词汇",
+        "a large vocabulary"
+      ],
+      [
+        "phrase",
+        "短语",
+        "a useful phrase"
+      ],
+      [
+        "sentence",
+        "句子",
+        "a long sentence"
+      ],
+      [
+        "term",
+        "术语",
+        "a technical term"
+      ]
+    ],
+    "chant": "单词 word，词汇 vocabulary，短语 phrase，句子 sentence。"
+  },
+  "fills": [
+    {
+      "sentence": "I learned a new ___ today.",
+      "answer": "word",
+      "hint": "单词"
+    },
+    {
+      "sentence": "In other ___, the plan failed.",
+      "answer": "words",
+      "hint": "换句话说"
+    },
+    {
+      "sentence": "Could I have a ___ with you?",
+      "answer": "word",
+      "hint": "谈一谈"
+    },
+    {
+      "sentence": "He always keeps his ___.",
+      "answer": "word",
+      "hint": "诺言"
+    },
+    {
+      "sentence": "___ came that he had left.",
+      "answer": "Word",
+      "hint": "消息"
+    }
+  ],
+  "review": [
+    "复述女孩读绘本的画面",
+    "word 单词与话语",
+    "in other words 用复数",
+    "区分 word / vocabulary"
+  ],
+  "writeSample": "I learned a new {{w}} today."
+}

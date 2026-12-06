@@ -1,0 +1,204 @@
+{
+  "word": "waiter",
+  "ipaUK": "ˈweɪtə",
+  "ipaUS": "ˈweɪtər",
+  "pos": "n.",
+  "gloss": "服务员 · 侍者",
+  "skin": {
+    "name": "服务员",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wait（等候）+ er（人）",
+    "origin": "在餐厅侍候客人的人",
+    "sense": "画面里男服务员在餐厅端盘服务"
+  },
+  "scene": {
+    "main": "餐厅里穿制服的男服务员端着餐盘，正在为桌边的客人上菜，态度殷勤",
+    "sub": "在餐厅侍候客人的人",
+    "template": "waiter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "waiter",
+      "p": "/ˈweɪtə/",
+      "m": "服务员"
+    },
+    {
+      "pos": "n.",
+      "w": "waitress",
+      "p": "/ˈweɪtrəs/",
+      "m": "女服务员"
+    },
+    {
+      "pos": "v.",
+      "w": "wait",
+      "p": "/weɪt/",
+      "m": "等待"
+    },
+    {
+      "pos": "n.",
+      "w": "service",
+      "p": "/ˈsɜːvɪs/",
+      "m": "服务"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "chef",
+      "p": "/ʃef/",
+      "m": "厨师"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a restaurant waiter",
+      "meaning": "餐厅服务员"
+    },
+    {
+      "pattern": "call the waiter",
+      "meaning": "叫服务员"
+    },
+    {
+      "pattern": "waiter service",
+      "meaning": "侍者服务"
+    },
+    {
+      "pattern": "head waiter",
+      "meaning": "领班"
+    },
+    {
+      "pattern": "waiter and waitress",
+      "meaning": "男女服务员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} brought us the menu.",
+      "cn": "服务员给我们拿了菜单。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We asked the {{w}} for water.",
+      "cn": "我们向服务员要水。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is very polite.",
+      "cn": "这位服务员很有礼貌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works as a {{w}}.",
+      "cn": "她做服务员工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "waiter 男 waitress 女",
+      "text": "男服务员 waiter，女服务员 waitress。",
+      "wrong": "a woman waiter",
+      "right": "a waitress"
+    },
+    {
+      "tip": "wait 是等待",
+      "text": "等待动词是 wait。",
+      "wrong": "waiter for the bus",
+      "right": "wait for the bus"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个服务员是 a waiter。",
+      "wrong": "two waiter",
+      "right": "two waiters"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "waiter",
+        "服务员",
+        "call the waiter"
+      ],
+      [
+        "waitress",
+        "女服务员",
+        "a waitress"
+      ],
+      [
+        "chef",
+        "厨师",
+        "a head chef"
+      ],
+      [
+        "customer",
+        "顾客",
+        "a regular customer"
+      ],
+      [
+        "service",
+        "服务",
+        "good service"
+      ]
+    ],
+    "chant": "服务员 waiter，女服务员 waitress，厨师 chef，顾客 customer。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ brought us the menu.",
+      "answer": "waiter",
+      "hint": "服务员"
+    },
+    {
+      "sentence": "We asked the ___ for water.",
+      "answer": "waiter",
+      "hint": "服务员"
+    },
+    {
+      "sentence": "The ___ is very polite.",
+      "answer": "waiter",
+      "hint": "服务员"
+    },
+    {
+      "sentence": "She works as a ___.",
+      "answer": "waitress",
+      "hint": "女服务员"
+    },
+    {
+      "sentence": "We ___ for the bus.",
+      "answer": "wait",
+      "hint": "等待"
+    }
+  ],
+  "review": [
+    "复述餐厅服务员上菜的画面",
+    "waiter 男 waitress 女",
+    "a waiter 可数",
+    "区分 waiter / chef"
+  ],
+  "writeSample": "The {{w}} brought us the menu."
+}

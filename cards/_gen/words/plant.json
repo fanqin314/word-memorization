@@ -1,0 +1,204 @@
+{
+  "word": "plant",
+  "ipaUK": "plɑːnt",
+  "ipaUS": "plænt",
+  "pos": "n. · v.",
+  "gloss": "植物 · 种植",
+  "skin": {
+    "name": "植物",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "plant（植物）",
+    "origin": "扎根生长的生物",
+    "sense": "画面里盆栽绿植摆在明亮窗边"
+  },
+  "scene": {
+    "main": "一盆绿叶植物栽在陶盆里，摆在明亮窗边，叶片舒展朝向阳光",
+    "sub": "扎根生长的生物",
+    "template": "plant",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    },
+    {
+      "pos": "v.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "种植"
+    },
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    },
+    {
+      "pos": "n.",
+      "w": "flower",
+      "p": "/ˈflaʊə/",
+      "m": "花"
+    },
+    {
+      "pos": "n.",
+      "w": "seed",
+      "p": "/siːd/",
+      "m": "种子"
+    },
+    {
+      "pos": "n.",
+      "w": "planting",
+      "p": "/ˈplɑːntɪŋ/",
+      "m": "种植"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a green plant",
+      "meaning": "一株绿植"
+    },
+    {
+      "pattern": "plant a tree",
+      "meaning": "种树"
+    },
+    {
+      "pattern": "house plant",
+      "meaning": "室内植物"
+    },
+    {
+      "pattern": "plant seed",
+      "meaning": "播种"
+    },
+    {
+      "pattern": "plant growth",
+      "meaning": "植物生长"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a {{w}} by the window.",
+      "cn": "窗边有一株植物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We will {{w}} trees in spring.",
+      "cn": "我们春天要种树。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} needs more water.",
+      "cn": "这株植物需要更多水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed flowers in the garden.",
+      "cn": "她在花园里种了花。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "plant 名动同形",
+      "text": "植物和种植同形。",
+      "wrong": "a plant of green",
+      "right": "a green plant"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一株植物是 a plant。",
+      "wrong": "two plant",
+      "right": "two plants"
+    },
+    {
+      "tip": "与 tree 区分",
+      "text": "plant 泛指植物，tree 是树。",
+      "wrong": "a tall plant oak",
+      "right": "a tall tree"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "plant",
+        "植物",
+        "a green plant"
+      ],
+      [
+        "tree",
+        "树",
+        "a tall tree"
+      ],
+      [
+        "flower",
+        "花",
+        "a red flower"
+      ],
+      [
+        "seed",
+        "种子",
+        "a small seed"
+      ],
+      [
+        "grass",
+        "草",
+        "green grass"
+      ]
+    ],
+    "chant": "植物 plant，树 tree，花 flower，种子 seed。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ by the window.",
+      "answer": "plant",
+      "hint": "植物"
+    },
+    {
+      "sentence": "We will ___ trees in spring.",
+      "answer": "plant",
+      "hint": "种植"
+    },
+    {
+      "sentence": "This ___ needs more water.",
+      "answer": "plant",
+      "hint": "植物"
+    },
+    {
+      "sentence": "She ___ed flowers in the garden.",
+      "answer": "planted",
+      "hint": "种植"
+    },
+    {
+      "sentence": "A ___ grows into a tree.",
+      "answer": "seed",
+      "hint": "种子"
+    }
+  ],
+  "review": [
+    "复述窗边盆栽的画面",
+    "plant 名动同形",
+    "a plant 可数",
+    "区分 plant / tree"
+  ],
+  "writeSample": "There is a {{w}} by the window."
+}

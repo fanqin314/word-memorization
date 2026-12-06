@@ -1,0 +1,204 @@
+{
+  "word": "building",
+  "ipaUK": "ˈbɪldɪŋ",
+  "ipaUS": "ˈbɪldɪŋ",
+  "pos": "n.",
+  "gloss": "建筑物 · 楼房",
+  "skin": {
+    "name": "建筑物",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "build（建造）+ ing",
+    "origin": "被建起来的东西",
+    "sense": "画面里一栋多层公寓楼矗立街边"
+  },
+  "scene": {
+    "main": "一栋多层公寓楼矗立在街道边，窗户整齐排列，楼下有树木和行人",
+    "sub": "被建起来的东西",
+    "template": "building",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "building",
+      "p": "/ˈbɪldɪŋ/",
+      "m": "建筑物"
+    },
+    {
+      "pos": "v.",
+      "w": "build",
+      "p": "/bɪld/",
+      "m": "建造"
+    },
+    {
+      "pos": "n.",
+      "w": "house",
+      "p": "/haʊs/",
+      "m": "房子"
+    },
+    {
+      "pos": "n.",
+      "w": "construction",
+      "p": "/kənˈstrʌkʃn/",
+      "m": "施工"
+    },
+    {
+      "pos": "n.",
+      "w": "architecture",
+      "p": "/ˈɑːkɪtektʃə/",
+      "m": "建筑学"
+    },
+    {
+      "pos": "n.",
+      "w": "builder",
+      "p": "/ˈbɪldə/",
+      "m": "建造者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tall building",
+      "meaning": "高楼"
+    },
+    {
+      "pattern": "office building",
+      "meaning": "办公楼"
+    },
+    {
+      "pattern": "building site",
+      "meaning": "工地"
+    },
+    {
+      "pattern": "apartment building",
+      "meaning": "公寓楼"
+    },
+    {
+      "pattern": "building code",
+      "meaning": "建筑规范"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "That {{w}} is very tall.",
+      "cn": "那栋楼很高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our school is a new {{w}}.",
+      "cn": "我们学校是一栋新楼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} has ten floors.",
+      "cn": "这栋楼有十层。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They work in an office {{w}}.",
+      "cn": "他们在一栋办公楼工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "building 是可数名词",
+      "text": "一栋楼是 a building。",
+      "wrong": "two building",
+      "right": "two buildings"
+    },
+    {
+      "tip": "build 是动词",
+      "text": "建造动词是 build。",
+      "wrong": "a new build of",
+      "right": "a new building"
+    },
+    {
+      "tip": "与 house 区分",
+      "text": "building 泛指楼房，house 是住宅。",
+      "wrong": "a house of ten floors",
+      "right": "a building of ten floors"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "building",
+        "建筑物",
+        "a tall building"
+      ],
+      [
+        "house",
+        "房子",
+        "a big house"
+      ],
+      [
+        "construction",
+        "施工",
+        "under construction"
+      ],
+      [
+        "architecture",
+        "建筑学",
+        "modern architecture"
+      ],
+      [
+        "structure",
+        "结构",
+        "a strong structure"
+      ]
+    ],
+    "chant": "建筑物 building，房子 house，施工 construction，建筑学 architecture。"
+  },
+  "fills": [
+    {
+      "sentence": "That ___ is very tall.",
+      "answer": "building",
+      "hint": "建筑物"
+    },
+    {
+      "sentence": "Our school is a new ___.",
+      "answer": "building",
+      "hint": "楼"
+    },
+    {
+      "sentence": "The ___ has ten floors.",
+      "answer": "building",
+      "hint": "楼"
+    },
+    {
+      "sentence": "They work in an office ___.",
+      "answer": "building",
+      "hint": "办公楼"
+    },
+    {
+      "sentence": "He wants to ___ a house.",
+      "answer": "build",
+      "hint": "建造"
+    }
+  ],
+  "review": [
+    "复述街边公寓楼的画面",
+    "build + ing",
+    "a building 可数",
+    "区分 building / house"
+  ],
+  "writeSample": "That {{w}} is very tall."
+}

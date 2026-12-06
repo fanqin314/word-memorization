@@ -1,0 +1,204 @@
+{
+  "word": "idea",
+  "ipaUK": "aɪˈdɪə",
+  "ipaUS": "aɪˈdiːə",
+  "pos": "n.",
+  "gloss": "主意 · 想法",
+  "skin": {
+    "name": "主意",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "idea（想法）",
+    "origin": "心里浮现的念头",
+    "sense": "画面里女士站在阳台，脑海气泡中浮现花园景象"
+  },
+  "scene": {
+    "main": "女士站在阳台扶栏边，头顶的思维气泡里浮现出种满花草的花园，一个新主意产生了",
+    "sub": "心里浮现的念头",
+    "template": "idea",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    },
+    {
+      "pos": "n.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想法"
+    },
+    {
+      "pos": "n.",
+      "w": "concept",
+      "p": "/ˈkɒnsept/",
+      "m": "概念"
+    },
+    {
+      "pos": "adj.",
+      "w": "ideal",
+      "p": "/aɪˈdɪəl/",
+      "m": "理想的"
+    },
+    {
+      "pos": "n.",
+      "w": "imagination",
+      "p": "/ɪˌmædʒɪˈneɪʃn/",
+      "m": "想象力"
+    },
+    {
+      "pos": "n.",
+      "w": "notion",
+      "p": "/ˈnəʊʃn/",
+      "m": "观念"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a good idea",
+      "meaning": "好主意"
+    },
+    {
+      "pattern": "have an idea",
+      "meaning": "有个主意"
+    },
+    {
+      "pattern": "in my idea",
+      "meaning": "依我看"
+    },
+    {
+      "pattern": "give an idea",
+      "meaning": "给出想法"
+    },
+    {
+      "pattern": "the idea of",
+      "meaning": "…的想法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "That is a great {{w}}!",
+      "cn": "那是个好主意！"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have an {{w}} for the weekend.",
+      "cn": "我对周末有个想法。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She got the {{w}} on the balcony.",
+      "cn": "她在阳台上想到了这个主意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of a garden cheered her up.",
+      "cn": "花园的想法让她高兴起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "主意以元音开头用 an idea。",
+      "wrong": "a good idea is",
+      "right": "a good idea"
+    },
+    {
+      "tip": "\"依我看\"用 in my opinion",
+      "text": "地道说法是 in my opinion。",
+      "wrong": "in my idea",
+      "right": "in my opinion"
+    },
+    {
+      "tip": "ideal 是形容词",
+      "text": "理想的是 ideal。",
+      "wrong": "an ideal of",
+      "right": "an idea"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "idea",
+        "主意",
+        "a good idea"
+      ],
+      [
+        "thought",
+        "想法",
+        "a sudden thought"
+      ],
+      [
+        "concept",
+        "概念",
+        "a basic concept"
+      ],
+      [
+        "notion",
+        "观念",
+        "a strange notion"
+      ],
+      [
+        "opinion",
+        "观点",
+        "in my opinion"
+      ]
+    ],
+    "chant": "主意 idea，想法 thought，概念 concept，观点 opinion。"
+  },
+  "fills": [
+    {
+      "sentence": "That is a great ___!",
+      "answer": "idea",
+      "hint": "主意"
+    },
+    {
+      "sentence": "I have an ___ for the weekend.",
+      "answer": "idea",
+      "hint": "想法"
+    },
+    {
+      "sentence": "She got the ___ on the balcony.",
+      "answer": "idea",
+      "hint": "主意"
+    },
+    {
+      "sentence": "The ___ of a garden cheered her up.",
+      "answer": "idea",
+      "hint": "想法"
+    },
+    {
+      "sentence": "That is my ___.",
+      "answer": "opinion",
+      "hint": "观点"
+    }
+  ],
+  "review": [
+    "复述阳台脑海浮现花园的画面",
+    "元音前 an idea",
+    "依我看 in my opinion",
+    "区分 idea / thought"
+  ],
+  "writeSample": "That is a great {{w}}!"
+}

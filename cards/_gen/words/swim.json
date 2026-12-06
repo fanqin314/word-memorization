@@ -1,0 +1,204 @@
+{
+  "word": "swim",
+  "ipaUK": "swɪm",
+  "ipaUS": "swɪm",
+  "pos": "v. · n.",
+  "gloss": "游泳",
+  "skin": {
+    "name": "游泳",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "swim（游泳）",
+    "origin": "在水中靠肢体前进",
+    "sense": "画面里男子在泳池中挥臂游泳"
+  },
+  "scene": {
+    "main": "男子在蓝色泳池中挥动双臂向前游，水花泛起，身体借着划水前进",
+    "sub": "在水中靠肢体前进",
+    "template": "swim",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "swim",
+      "p": "/swɪm/",
+      "m": "游泳"
+    },
+    {
+      "pos": "v.",
+      "w": "swam",
+      "p": "/swæm/",
+      "m": "游泳(过去式)"
+    },
+    {
+      "pos": "v.",
+      "w": "swum",
+      "p": "/swʌm/",
+      "m": "游泳(分词)"
+    },
+    {
+      "pos": "n.",
+      "w": "swimmer",
+      "p": "/ˈswɪmə/",
+      "m": "游泳者"
+    },
+    {
+      "pos": "n.",
+      "w": "swimming",
+      "p": "/ˈswɪmɪŋ/",
+      "m": "游泳"
+    },
+    {
+      "pos": "n.",
+      "w": "pool",
+      "p": "/puːl/",
+      "m": "泳池"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go swimming",
+      "meaning": "去游泳"
+    },
+    {
+      "pattern": "swim in the pool",
+      "meaning": "在泳池游泳"
+    },
+    {
+      "pattern": "swim across",
+      "meaning": "游过"
+    },
+    {
+      "pattern": "swim fast",
+      "meaning": "游得快"
+    },
+    {
+      "pattern": "swimming pool",
+      "meaning": "游泳池"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He can {{w}} very fast.",
+      "cn": "他游泳游得很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went swimming in the sea.",
+      "cn": "我们去海里游泳了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}am across the pool.",
+      "cn": "她游过了泳池。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have never {{w}}um in the sea.",
+      "cn": "我从没在海里游过泳。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不规则 swim-swam-swum",
+      "text": "过去式 swam，分词 swum。",
+      "wrong": "swimed across",
+      "right": "swam across"
+    },
+    {
+      "tip": "现在分词双写 m",
+      "text": "游泳分词 swimming 双写 m。",
+      "wrong": "swiming in pool",
+      "right": "swimming in the pool"
+    },
+    {
+      "tip": "go swimming 去游泳",
+      "text": "去游泳用 go swimming。",
+      "wrong": "go to swim in sea",
+      "right": "go swimming in the sea"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "swim",
+        "游泳",
+        "go swimming"
+      ],
+      [
+        "swimming",
+        "游泳运动",
+        "a swimming pool"
+      ],
+      [
+        "swimmer",
+        "游泳者",
+        "a good swimmer"
+      ],
+      [
+        "dive",
+        "潜水",
+        "dive into"
+      ],
+      [
+        "float",
+        "漂浮",
+        "float on water"
+      ]
+    ],
+    "chant": "游泳 swim，游泳者 swimmer，潜水 dive，漂浮 float。"
+  },
+  "fills": [
+    {
+      "sentence": "He can ___ very fast.",
+      "answer": "swim",
+      "hint": "游泳"
+    },
+    {
+      "sentence": "We went ___ in the sea.",
+      "answer": "swimming",
+      "hint": "游泳"
+    },
+    {
+      "sentence": "She ___ across the pool.",
+      "answer": "swam",
+      "hint": "游泳(过去式)"
+    },
+    {
+      "sentence": "I have never ___ in the sea.",
+      "answer": "swum",
+      "hint": "游泳(分词)"
+    },
+    {
+      "sentence": "He is a good ___.",
+      "answer": "swimmer",
+      "hint": "游泳者"
+    }
+  ],
+  "review": [
+    "复述泳池游泳的画面",
+    "swim-swam-swum",
+    "swimming 双写 m",
+    "区分 swim / dive"
+  ],
+  "writeSample": "He can {{w}} very fast."
+}

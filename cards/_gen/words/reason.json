@@ -1,0 +1,204 @@
+{
+  "word": "reason",
+  "ipaUK": "ˈriːzn",
+  "ipaUS": "ˈriːzn",
+  "pos": "n. · v.",
+  "gloss": "原因 · 推理",
+  "skin": {
+    "name": "原因",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "reason（理由）",
+    "origin": "事情成立的依据",
+    "sense": "画面里湖边两人一骑车一休憩，各有各的缘由"
+  },
+  "scene": {
+    "main": "湖边一人骑着自行车前行，一人坐在草地上休息，各自的行为背后都有自己的原因",
+    "sub": "事情成立的依据",
+    "template": "reason",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "reason",
+      "p": "/ˈriːzn/",
+      "m": "原因"
+    },
+    {
+      "pos": "v.",
+      "w": "reason",
+      "p": "/ˈriːzn/",
+      "m": "推理"
+    },
+    {
+      "pos": "adj.",
+      "w": "reasonable",
+      "p": "/ˈriːznəbl/",
+      "m": "合理的"
+    },
+    {
+      "pos": "adv.",
+      "w": "reasonably",
+      "p": "/ˈriːznəbli/",
+      "m": "合理地"
+    },
+    {
+      "pos": "n.",
+      "w": "reasoning",
+      "p": "/ˈriːznɪŋ/",
+      "m": "推理"
+    },
+    {
+      "pos": "adj.",
+      "w": "unreasonable",
+      "p": "/ʌnˈriːznəbl/",
+      "m": "不合理的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the reason for",
+      "meaning": "…的原因"
+    },
+    {
+      "pattern": "for no reason",
+      "meaning": "无缘无故"
+    },
+    {
+      "pattern": "have a reason",
+      "meaning": "有理由"
+    },
+    {
+      "pattern": "reason with",
+      "meaning": "说服"
+    },
+    {
+      "pattern": "main reason",
+      "meaning": "主要原因"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What is the {{w}} for the change?",
+      "cn": "改变的原因是什么？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is no {{w}} to worry.",
+      "cn": "没有理由担心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He sat there for no {{w}}.",
+      "cn": "他无缘无故坐在那里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed that he was late.",
+      "cn": "她推断他迟到了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reason for 后接名词",
+      "text": "…的原因是 reason for。",
+      "wrong": "the reason of the change",
+      "right": "the reason for the change"
+    },
+    {
+      "tip": "reason why 接句子",
+      "text": "原因是…用 reason why。",
+      "wrong": "the reason for he was late",
+      "right": "the reason why he was late"
+    },
+    {
+      "tip": "reasonable 是形容词",
+      "text": "合理的是 reasonable。",
+      "wrong": "a reason answer",
+      "right": "a reasonable answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reason",
+        "原因",
+        "the reason for"
+      ],
+      [
+        "cause",
+        "起因",
+        "the cause of"
+      ],
+      [
+        "excuse",
+        "借口",
+        "an excuse for"
+      ],
+      [
+        "motive",
+        "动机",
+        "a strong motive"
+      ],
+      [
+        "explanation",
+        "解释",
+        "an explanation for"
+      ]
+    ],
+    "chant": "原因 reason，起因 cause，借口 excuse，动机 motive。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ for the change?",
+      "answer": "reason",
+      "hint": "原因"
+    },
+    {
+      "sentence": "There is no ___ to worry.",
+      "answer": "reason",
+      "hint": "理由"
+    },
+    {
+      "sentence": "He sat there for no ___.",
+      "answer": "reason",
+      "hint": "缘无故"
+    },
+    {
+      "sentence": "She ___ed that he was late.",
+      "answer": "reasoned",
+      "hint": "推断"
+    },
+    {
+      "sentence": "That is a ___ answer.",
+      "answer": "reasonable",
+      "hint": "合理的"
+    }
+  ],
+  "review": [
+    "复述湖边两人不同行为的画面",
+    "reason for / reason why",
+    "reasonable 合理的",
+    "区分 reason / cause"
+  ],
+  "writeSample": "What is the {{w}} for the change?"
+}

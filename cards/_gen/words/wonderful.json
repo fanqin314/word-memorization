@@ -1,0 +1,204 @@
+{
+  "word": "wonderful",
+  "ipaUK": "ˈwʌndəfl",
+  "ipaUS": "ˈwʌndərfl",
+  "pos": "adj.",
+  "gloss": "极好的 · 精彩的",
+  "skin": {
+    "name": "极好的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wonder（惊奇）+ ful（充满）",
+    "origin": "充满惊奇的",
+    "sense": "画面里一家人在花丛中开心野餐"
+  },
+  "scene": {
+    "main": "一家人铺着野餐垫坐在开满鲜花草地上，说说笑笑，画面温暖美好",
+    "sub": "充满惊奇的",
+    "template": "wonderful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "wonderful",
+      "p": "/ˈwʌndəfl/",
+      "m": "极好的"
+    },
+    {
+      "pos": "n.",
+      "w": "wonder",
+      "p": "/ˈwʌndə/",
+      "m": "惊奇"
+    },
+    {
+      "pos": "adv.",
+      "w": "wonderfully",
+      "p": "/ˈwʌndəfli/",
+      "m": "极好地"
+    },
+    {
+      "pos": "v.",
+      "w": "wonder",
+      "p": "/ˈwʌndə/",
+      "m": "想知道"
+    },
+    {
+      "pos": "adj.",
+      "w": "wondrous",
+      "p": "/ˈwʌndrəs/",
+      "m": "奇妙的"
+    },
+    {
+      "pos": "n.",
+      "w": "wonderland",
+      "p": "/ˈwʌndəlænd/",
+      "m": "仙境"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wonderful time",
+      "meaning": "一段美好时光"
+    },
+    {
+      "pattern": "wonderful idea",
+      "meaning": "好主意"
+    },
+    {
+      "pattern": "have a wonderful day",
+      "meaning": "祝你有美好的一天"
+    },
+    {
+      "pattern": "absolutely wonderful",
+      "meaning": " absolutely 极好"
+    },
+    {
+      "pattern": "wonderful news",
+      "meaning": "好消息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a {{w}} time in the park.",
+      "cn": "我们在公园玩得很开心。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "That is a {{w}} idea!",
+      "cn": "那是个好主意！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The picnic was {{w}}.",
+      "cn": "这次野餐棒极了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} why she left early.",
+      "cn": "我想知道她为什么早走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "由 wonder 加 ful 构成",
+      "text": "名词 wonder 加 -ful 变形容词。",
+      "wrong": "full of wonderly",
+      "right": "full of wonder"
+    },
+    {
+      "tip": "与 wonderful 拼写",
+      "text": "是 wonder + ful，不是 wonderfull。",
+      "wrong": "wonderfull day",
+      "right": "wonderful day"
+    },
+    {
+      "tip": "wonder 可作动词",
+      "text": "想知道用动词 wonder。",
+      "wrong": "I am wonder why",
+      "right": "I wonder why"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wonderful",
+        "极好的",
+        "a wonderful time"
+      ],
+      [
+        "excellent",
+        "优秀的",
+        "an excellent idea"
+      ],
+      [
+        "great",
+        "很棒的",
+        "a great day"
+      ],
+      [
+        "amazing",
+        "惊人的",
+        "an amazing view"
+      ],
+      [
+        "terrible",
+        "糟糕的",
+        "a terrible day"
+      ]
+    ],
+    "chant": "极好 wonderful，优秀 excellent，惊人 amazing，糟糕 terrible。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a ___ time in the park.",
+      "answer": "wonderful",
+      "hint": "美好的"
+    },
+    {
+      "sentence": "That is a ___ idea!",
+      "answer": "wonderful",
+      "hint": "好"
+    },
+    {
+      "sentence": "The picnic was ___.",
+      "answer": "wonderful",
+      "hint": "极好的"
+    },
+    {
+      "sentence": "I ___ why she left early.",
+      "answer": "wonder",
+      "hint": "想知道"
+    },
+    {
+      "sentence": "She sings ___.",
+      "answer": "wonderfully",
+      "hint": "极好地"
+    }
+  ],
+  "review": [
+    "复述花丛野餐的画面",
+    "记 wonder + ful",
+    "注意只写一个 l",
+    "区分 wonderful / excellent"
+  ],
+  "writeSample": "We had a {{w}} time in the park."
+}

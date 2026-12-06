@@ -1,0 +1,204 @@
+{
+  "word": "sunny",
+  "ipaUK": "ˈsʌni",
+  "ipaUS": "ˈsʌni",
+  "pos": "adj.",
+  "gloss": "晴朗的 · 阳光充足",
+  "skin": {
+    "name": "晴朗的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sun（太阳）+ ny（充满）",
+    "origin": "充满阳光的",
+    "sense": "画面里阳光下露台座位明亮温暖"
+  },
+  "scene": {
+    "main": "露天咖啡座的座位沐浴在明亮阳光下，天空湛蓝，光线温暖，一切清爽",
+    "sub": "充满阳光的",
+    "template": "sunny",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sunny",
+      "p": "/ˈsʌni/",
+      "m": "晴朗的"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    },
+    {
+      "pos": "adj.",
+      "w": "sunlit",
+      "p": "/ˈsʌnlɪt/",
+      "m": "阳光照亮的"
+    },
+    {
+      "pos": "n.",
+      "w": "sunshine",
+      "p": "/ˈsʌnʃaɪn/",
+      "m": "阳光"
+    },
+    {
+      "pos": "adj.",
+      "w": "cloudy",
+      "p": "/ˈklaʊdi/",
+      "m": "多云的"
+    },
+    {
+      "pos": "n.",
+      "w": "sunlight",
+      "p": "/ˈsʌnlaɪt/",
+      "m": "日光"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a sunny day",
+      "meaning": "晴天"
+    },
+    {
+      "pattern": "sunny side",
+      "meaning": "向阳面"
+    },
+    {
+      "pattern": "sunny weather",
+      "meaning": "晴朗天气"
+    },
+    {
+      "pattern": "look on the sunny side",
+      "meaning": "乐观看待"
+    },
+    {
+      "pattern": "sunny smile",
+      "meaning": "灿烂的笑容"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} day today.",
+      "cn": "今天是个晴天。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We sat in the {{w}} spot.",
+      "cn": "我们坐在向阳处。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The weather will be {{w}}.",
+      "cn": "天气将是晴天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a {{w}} smile.",
+      "cn": "她有灿烂的笑容。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sun 加 ny 变形容词",
+      "text": "晴朗的是 sunny，双写 n。",
+      "wrong": "suny day",
+      "right": "sunny day"
+    },
+    {
+      "tip": "比较级 sunnier",
+      "text": "晴朗比较级是 sunnier。",
+      "wrong": "more sunnier",
+      "right": "sunnier"
+    },
+    {
+      "tip": "与 sunshine 区分",
+      "text": "sunny 是形容词，sunshine 是名词。",
+      "wrong": "a sunshine day",
+      "right": "a sunny day"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sunny",
+        "晴朗的",
+        "a sunny day"
+      ],
+      [
+        "cloudy",
+        "多云的",
+        "a cloudy sky"
+      ],
+      [
+        "rainy",
+        "下雨的",
+        "a rainy day"
+      ],
+      [
+        "windy",
+        "有风的",
+        "a windy day"
+      ],
+      [
+        "bright",
+        "明亮的",
+        "a bright room"
+      ]
+    ],
+    "chant": "晴朗 sunny，多云 cloudy，下雨 rainy，有风 windy。"
+  },
+  "fills": [
+    {
+      "sentence": "It is a ___ day today.",
+      "answer": "sunny",
+      "hint": "晴朗的"
+    },
+    {
+      "sentence": "We sat in the ___ spot.",
+      "answer": "sunny",
+      "hint": "向阳的"
+    },
+    {
+      "sentence": "The weather will be ___.",
+      "answer": "sunny",
+      "hint": "晴天"
+    },
+    {
+      "sentence": "She has a ___ smile.",
+      "answer": "sunny",
+      "hint": "灿烂的"
+    },
+    {
+      "sentence": "Today is ___ than yesterday.",
+      "answer": "sunnier",
+      "hint": "更晴朗"
+    }
+  ],
+  "review": [
+    "复述阳光露台的画面",
+    "sun + ny 双写 n",
+    "sunnier 更晴朗",
+    "区分 sunny / sunshine"
+  ],
+  "writeSample": "It is a {{w}} day today."
+}

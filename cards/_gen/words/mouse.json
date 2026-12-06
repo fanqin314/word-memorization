@@ -1,0 +1,204 @@
+{
+  "word": "mouse",
+  "ipaUK": "maʊs",
+  "ipaUS": "maʊs",
+  "pos": "n.",
+  "gloss": "老鼠 · 鼠标",
+  "skin": {
+    "name": "老鼠",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mouse（老鼠）",
+    "origin": "怕光的小啮齿动物",
+    "sense": "画面里小老鼠从墙角悄悄溜过"
+  },
+  "scene": {
+    "main": "一只灰色的老鼠贴着墙角悄悄溜过，尾巴细长，耳朵竖着，样子机警",
+    "sub": "怕光的小啮齿动物",
+    "template": "mouse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mouse",
+      "p": "/maʊs/",
+      "m": "老鼠"
+    },
+    {
+      "pos": "n.",
+      "w": "mice",
+      "p": "/maɪs/",
+      "m": "老鼠(复数)"
+    },
+    {
+      "pos": "n.",
+      "w": "rat",
+      "p": "/ræt/",
+      "m": "大老鼠"
+    },
+    {
+      "pos": "n.",
+      "w": "cat",
+      "p": "/kæt/",
+      "m": "猫"
+    },
+    {
+      "pos": "n.",
+      "w": "mousepad",
+      "p": "/ˈmaʊspæd/",
+      "m": "鼠标垫"
+    },
+    {
+      "pos": "n.",
+      "w": "rodent",
+      "p": "/ˈrəʊdnt/",
+      "m": "啮齿动物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a field mouse",
+      "meaning": "田鼠"
+    },
+    {
+      "pattern": "mouse trap",
+      "meaning": "捕鼠器"
+    },
+    {
+      "pattern": "quiet as a mouse",
+      "meaning": "非常安静"
+    },
+    {
+      "pattern": "computer mouse",
+      "meaning": "电脑鼠标"
+    },
+    {
+      "pattern": "play cat and mouse",
+      "meaning": "猫鼠游戏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} ran across the floor.",
+      "cn": "一只老鼠跑过地板。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There are {{w}} in the kitchen.",
+      "cn": "厨房里有老鼠。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cat is chasing a {{w}}.",
+      "cn": "猫在追老鼠。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Click the {{w}} to open the file.",
+      "cn": "点击鼠标打开文件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 mice",
+      "text": "mouse 复数是 mice。",
+      "wrong": "two mouses",
+      "right": "two mice"
+    },
+    {
+      "tip": "mouse 也指鼠标",
+      "text": "电脑鼠标也是 mouse。",
+      "wrong": "computer mice to click",
+      "right": "computer mouse"
+    },
+    {
+      "tip": "与 rat 区分",
+      "text": "mouse 小，rat 大。",
+      "wrong": "a big mouse in the hole",
+      "right": "a rat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mouse",
+        "老鼠",
+        "a small mouse"
+      ],
+      [
+        "mice",
+        "老鼠们",
+        "many mice"
+      ],
+      [
+        "rat",
+        "大老鼠",
+        "a big rat"
+      ],
+      [
+        "cat",
+        "猫",
+        "a pet cat"
+      ],
+      [
+        "rodent",
+        "啮齿动物",
+        "a small rodent"
+      ]
+    ],
+    "chant": "老鼠 mouse，复数 mice，大老鼠 rat，猫 cat。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ ran across the floor.",
+      "answer": "mouse",
+      "hint": "老鼠"
+    },
+    {
+      "sentence": "There are ___ in the kitchen.",
+      "answer": "mice",
+      "hint": "老鼠"
+    },
+    {
+      "sentence": "The cat is chasing a ___.",
+      "answer": "mouse",
+      "hint": "老鼠"
+    },
+    {
+      "sentence": "Click the ___ to open the file.",
+      "answer": "mouse",
+      "hint": "鼠标"
+    },
+    {
+      "sentence": "A big ___ is in the hole.",
+      "answer": "rat",
+      "hint": "大老鼠"
+    }
+  ],
+  "review": [
+    "复述老鼠溜过墙角的画面",
+    "复数 mice",
+    "mouse 也指鼠标",
+    "区分 mouse / rat"
+  ],
+  "writeSample": "A {{w}} ran across the floor."
+}

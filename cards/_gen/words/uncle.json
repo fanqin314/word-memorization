@@ -1,0 +1,204 @@
+{
+  "word": "uncle",
+  "ipaUK": "ˈʌŋkl",
+  "ipaUS": "ˈʌŋkl",
+  "pos": "n.",
+  "gloss": "叔伯 · 舅舅",
+  "skin": {
+    "name": "叔叔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "uncle（叔叔）",
+    "origin": "父母兄弟一辈的男性亲属",
+    "sense": "画面里长辈蹲在自行车旁和小孩说话"
+  },
+  "scene": {
+    "main": "一位成年男子蹲在自行车旁，和面前的小孩亲切交谈，是来探望的叔叔",
+    "sub": "父母兄弟一辈的男性亲属",
+    "template": "uncle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "uncle",
+      "p": "/ˈʌŋkl/",
+      "m": "叔叔"
+    },
+    {
+      "pos": "n.",
+      "w": "aunt",
+      "p": "/ɑːnt/",
+      "m": "姑姑"
+    },
+    {
+      "pos": "n.",
+      "w": "father",
+      "p": "/ˈfɑːðə/",
+      "m": "父亲"
+    },
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子"
+    },
+    {
+      "pos": "n.",
+      "w": "niece",
+      "p": "/niːs/",
+      "m": "侄女"
+    },
+    {
+      "pos": "n.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "亲戚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my uncle",
+      "meaning": "我的叔叔"
+    },
+    {
+      "pattern": "uncle and aunt",
+      "meaning": "叔叔阿姨"
+    },
+    {
+      "pattern": "favorite uncle",
+      "meaning": "最爱的叔叔"
+    },
+    {
+      "pattern": "uncle by marriage",
+      "meaning": "姻亲叔伯"
+    },
+    {
+      "pattern": "big uncle",
+      "meaning": "大伯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} came to see us.",
+      "cn": "我叔叔来看我们了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is my {{w}} on my mother's side.",
+      "cn": "他是我母亲那边的舅舅。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} helped fix the bike.",
+      "cn": "叔叔帮忙修自行车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I visited my {{w}} last summer.",
+      "cn": "去年夏天我拜访了叔叔。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "元音前用 an",
+      "text": "uncle 以元音开头用 an uncle。",
+      "wrong": "a uncle came",
+      "right": "an uncle came"
+    },
+    {
+      "tip": "统称父辈男性",
+      "text": "uncle 涵盖叔伯舅姑父。",
+      "wrong": "uncle and aunt relation",
+      "right": "uncle and aunt"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个叔叔是 an uncle。",
+      "wrong": "two uncle",
+      "right": "two uncles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "uncle",
+        "叔叔",
+        "my uncle"
+      ],
+      [
+        "aunt",
+        "姑姑",
+        "my aunt"
+      ],
+      [
+        "father",
+        "父亲",
+        "my father"
+      ],
+      [
+        "nephew",
+        "侄子",
+        "my nephew"
+      ],
+      [
+        "cousin",
+        "堂表亲",
+        "my cousin"
+      ]
+    ],
+    "chant": "叔叔 uncle，姑姑 aunt，父亲 father，侄子 nephew。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ came to see us.",
+      "answer": "uncle",
+      "hint": "叔叔"
+    },
+    {
+      "sentence": "He is my ___ on my mother's side.",
+      "answer": "uncle",
+      "hint": "舅舅"
+    },
+    {
+      "sentence": "The ___ helped fix the bike.",
+      "answer": "uncle",
+      "hint": "叔叔"
+    },
+    {
+      "sentence": "I visited my ___ last summer.",
+      "answer": "uncle",
+      "hint": "叔叔"
+    },
+    {
+      "sentence": "She is my ___.",
+      "answer": "aunt",
+      "hint": "姑姑"
+    }
+  ],
+  "review": [
+    "复述长辈与小孩交谈的画面",
+    "元音前 an uncle",
+    "uncle 统称父辈男性",
+    "区分 uncle / aunt"
+  ],
+  "writeSample": "My {{w}} came to see us."
+}

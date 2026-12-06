@@ -1,0 +1,204 @@
+{
+  "word": "sport",
+  "ipaUK": "spɔːt",
+  "ipaUS": "spɔːrt",
+  "pos": "n.",
+  "gloss": "运动 · 体育",
+  "skin": {
+    "name": "运动",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sport（运动）",
+    "origin": "需要体力的活动",
+    "sense": "画面里孩子们在草地上踢足球"
+  },
+  "scene": {
+    "main": "一群孩子在绿色草地上奔跑踢球，追着足球你争我抢，玩得满头大汗",
+    "sub": "需要体力的活动",
+    "template": "sport",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sport",
+      "p": "/spɔːt/",
+      "m": "运动"
+    },
+    {
+      "pos": "n.",
+      "w": "sports",
+      "p": "/spɔːts/",
+      "m": "体育运动"
+    },
+    {
+      "pos": "adj.",
+      "w": "sporty",
+      "p": "/ˈspɔːti/",
+      "m": "爱运动的"
+    },
+    {
+      "pos": "n.",
+      "w": "athlete",
+      "p": "/ˈæθliːt/",
+      "m": "运动员"
+    },
+    {
+      "pos": "n.",
+      "w": "game",
+      "p": "/ɡeɪm/",
+      "m": "比赛"
+    },
+    {
+      "pos": "n.",
+      "w": "exercise",
+      "p": "/ˈeksəsaɪz/",
+      "m": "锻炼"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play sport",
+      "meaning": "做运动"
+    },
+    {
+      "pattern": "sports day",
+      "meaning": "运动会"
+    },
+    {
+      "pattern": "do sports",
+      "meaning": "做运动"
+    },
+    {
+      "pattern": "sport club",
+      "meaning": "体育俱乐部"
+    },
+    {
+      "pattern": "love sports",
+      "meaning": "热爱运动"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Football is a popular {{w}}.",
+      "cn": "足球是一项受欢迎的运动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We do {{w}} every afternoon.",
+      "cn": "我们每天下午做运动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children are playing {{w}}.",
+      "cn": "孩子们正在运动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is very {{w}}y.",
+      "cn": "她很爱运动。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "play sport 不加 a",
+      "text": "做运动是 play sport 或 do sports。",
+      "wrong": "play a sport football",
+      "right": "play football"
+    },
+    {
+      "tip": "可数不可数看语境",
+      "text": "一项运动是 a sport。",
+      "wrong": "favorite sport are",
+      "right": "favorite sport is"
+    },
+    {
+      "tip": "sporty 是形容词",
+      "text": "爱运动的是 sporty。",
+      "wrong": "a sport girl",
+      "right": "a sporty girl"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sport",
+        "运动",
+        "play sport"
+      ],
+      [
+        "game",
+        "比赛",
+        "a ball game"
+      ],
+      [
+        "exercise",
+        "锻炼",
+        "do exercise"
+      ],
+      [
+        "athletics",
+        "田径",
+        "athletics meet"
+      ],
+      [
+        "fitness",
+        "健身",
+        "fitness training"
+      ]
+    ],
+    "chant": "运动 sport，比赛 game，锻炼 exercise，田径 athletics。"
+  },
+  "fills": [
+    {
+      "sentence": "Football is a popular ___.",
+      "answer": "sport",
+      "hint": "运动"
+    },
+    {
+      "sentence": "We do ___ every afternoon.",
+      "answer": "sports",
+      "hint": "运动"
+    },
+    {
+      "sentence": "The children are playing ___.",
+      "answer": "sport",
+      "hint": "运动"
+    },
+    {
+      "sentence": "She is very ___.",
+      "answer": "sporty",
+      "hint": "爱运动的"
+    },
+    {
+      "sentence": "They play a ball ___.",
+      "answer": "game",
+      "hint": "比赛"
+    }
+  ],
+  "review": [
+    "复述孩子们踢足球的画面",
+    "play sport / do sports",
+    "sporty 爱运动的",
+    "区分 sport / game"
+  ],
+  "writeSample": "Football is a popular {{w}}."
+}

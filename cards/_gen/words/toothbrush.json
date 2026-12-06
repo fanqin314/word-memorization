@@ -1,0 +1,204 @@
+{
+  "word": "toothbrush",
+  "ipaUK": "ˈtuːθbrʌʃ",
+  "ipaUS": "ˈtuːθbrʌʃ",
+  "pos": "n.",
+  "gloss": "牙刷",
+  "skin": {
+    "name": "牙刷",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tooth（牙齿）+ brush（刷子）",
+    "origin": "刷牙齿的刷子",
+    "sense": "画面里手正把牙膏挤到牙刷上"
+  },
+  "scene": {
+    "main": "一只手把牙膏挤到刷毛上，白色膏体落在牙刷头上，准备刷牙",
+    "sub": "刷牙齿的刷子",
+    "template": "toothbrush",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toothbrush",
+      "p": "/ˈtuːθbrʌʃ/",
+      "m": "牙刷"
+    },
+    {
+      "pos": "n.",
+      "w": "toothpaste",
+      "p": "/ˈtuːθpeɪst/",
+      "m": "牙膏"
+    },
+    {
+      "pos": "n.",
+      "w": "tooth",
+      "p": "/tuːθ/",
+      "m": "牙齿"
+    },
+    {
+      "pos": "n.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷子"
+    },
+    {
+      "pos": "n.",
+      "w": "mouthwash",
+      "p": "/ˈmaʊθwɒʃ/",
+      "m": "漱口水"
+    },
+    {
+      "pos": "v.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a new toothbrush",
+      "meaning": "一把新牙刷"
+    },
+    {
+      "pattern": "brush one's teeth",
+      "meaning": "刷牙"
+    },
+    {
+      "pattern": "toothbrush head",
+      "meaning": "牙刷头"
+    },
+    {
+      "pattern": "electric toothbrush",
+      "meaning": "电动牙刷"
+    },
+    {
+      "pattern": "change toothbrush",
+      "meaning": "换牙刷"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I use a new {{w}} every year.",
+      "cn": "我每年换一把新牙刷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Put toothpaste on the {{w}}.",
+      "cn": "把牙膏挤到牙刷上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is worn out.",
+      "cn": "我的牙刷用旧了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Brush your teeth with a soft {{w}}.",
+      "cn": "用软毛牙刷刷牙。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tooth + brush 合成",
+      "text": "牙刷是一个词 toothbrush。",
+      "wrong": "tooth brush of mine",
+      "right": "my toothbrush"
+    },
+    {
+      "tip": "复数 toothbrushes",
+      "text": "牙刷复数是 toothbrushes。",
+      "wrong": "two toothbrush",
+      "right": "two toothbrushes"
+    },
+    {
+      "tip": "与 toothpaste 区分",
+      "text": "toothbrush 是牙刷，toothpaste 是牙膏。",
+      "wrong": "put toothbrush on the brush",
+      "right": "put toothpaste on the toothbrush"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toothbrush",
+        "牙刷",
+        "a new toothbrush"
+      ],
+      [
+        "toothpaste",
+        "牙膏",
+        "some toothpaste"
+      ],
+      [
+        "brush",
+        "刷子",
+        "a hair brush"
+      ],
+      [
+        "tooth",
+        "牙齿",
+        "white teeth"
+      ],
+      [
+        "comb",
+        "梳子",
+        "a hair comb"
+      ]
+    ],
+    "chant": "牙刷 toothbrush，牙膏 toothpaste，牙齿 tooth，梳子 comb。"
+  },
+  "fills": [
+    {
+      "sentence": "I use a new ___ every year.",
+      "answer": "toothbrush",
+      "hint": "牙刷"
+    },
+    {
+      "sentence": "Put toothpaste on the ___.",
+      "answer": "toothbrush",
+      "hint": "牙刷"
+    },
+    {
+      "sentence": "My ___ is worn out.",
+      "answer": "toothbrush",
+      "hint": "牙刷"
+    },
+    {
+      "sentence": "Brush your teeth with a soft ___.",
+      "answer": "toothbrush",
+      "hint": "牙刷"
+    },
+    {
+      "sentence": "I need some ___.",
+      "answer": "toothpaste",
+      "hint": "牙膏"
+    }
+  ],
+  "review": [
+    "复述挤牙膏到牙刷的画面",
+    "tooth + brush",
+    "复数 toothbrushes",
+    "区分 toothbrush / toothpaste"
+  ],
+  "writeSample": "I use a new {{w}} every year."
+}

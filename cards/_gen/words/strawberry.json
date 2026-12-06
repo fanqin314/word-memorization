@@ -1,0 +1,204 @@
+{
+  "word": "strawberry",
+  "ipaUK": "ˈstrɔːbəri",
+  "ipaUS": "ˈstrɔːberi",
+  "pos": "n.",
+  "gloss": "草莓",
+  "skin": {
+    "name": "草莓",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "straw（ straw 垫）+ berry（浆果）",
+    "origin": "垫着稻草长出的浆果",
+    "sense": "画面里手正从篮中摘起一颗红草莓"
+  },
+  "scene": {
+    "main": "一只手从装满草莓的篮子里摘起一颗鲜红的草莓，果实饱满带绿叶",
+    "sub": "垫着稻草长出的浆果",
+    "template": "strawberry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "strawberry",
+      "p": "/ˈstrɔːbəri/",
+      "m": "草莓"
+    },
+    {
+      "pos": "n.",
+      "w": "berry",
+      "p": "/ˈberi/",
+      "m": "浆果"
+    },
+    {
+      "pos": "n.",
+      "w": "straw",
+      "p": "/strɔː/",
+      "m": "稻草"
+    },
+    {
+      "pos": "n.",
+      "w": "apple",
+      "p": "/ˈæpl/",
+      "m": "苹果"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "blueberry",
+      "p": "/ˈbluːbəri/",
+      "m": "蓝莓"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a basket of strawberries",
+      "meaning": "一篮草莓"
+    },
+    {
+      "pattern": "strawberry jam",
+      "meaning": "草莓酱"
+    },
+    {
+      "pattern": "strawberry cake",
+      "meaning": "草莓蛋糕"
+    },
+    {
+      "pattern": "fresh strawberries",
+      "meaning": "新鲜草莓"
+    },
+    {
+      "pattern": "pick strawberries",
+      "meaning": "摘草莓"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She picked a ripe {{w}}.",
+      "cn": "她摘了一颗熟草莓。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I like {{w}} jam on bread.",
+      "cn": "我喜欢面包抹草莓酱。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is sweet and red.",
+      "cn": "这草莓又甜又红。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are many {{w}}ies in the basket.",
+      "cn": "篮子里有很多草莓。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 strawberries",
+      "text": "去 y 加 ies。",
+      "wrong": "two strawberry",
+      "right": "two strawberries"
+    },
+    {
+      "tip": "straw + berry",
+      "text": "草莓是 straw + berry。",
+      "wrong": "straw berry cake",
+      "right": "strawberry cake"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一颗草莓是 a strawberry。",
+      "wrong": "many strawberry",
+      "right": "many strawberries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "strawberry",
+        "草莓",
+        "a red strawberry"
+      ],
+      [
+        "berry",
+        "浆果",
+        "a small berry"
+      ],
+      [
+        "blueberry",
+        "蓝莓",
+        "some blueberries"
+      ],
+      [
+        "apple",
+        "苹果",
+        "a big apple"
+      ],
+      [
+        "fruit",
+        "水果",
+        "some fruit"
+      ]
+    ],
+    "chant": "草莓 strawberry，浆果 berry，蓝莓 blueberry，水果 fruit。"
+  },
+  "fills": [
+    {
+      "sentence": "She picked a ripe ___.",
+      "answer": "strawberry",
+      "hint": "草莓"
+    },
+    {
+      "sentence": "I like ___ jam on bread.",
+      "answer": "strawberry",
+      "hint": "草莓"
+    },
+    {
+      "sentence": "The ___ is sweet and red.",
+      "answer": "strawberry",
+      "hint": "草莓"
+    },
+    {
+      "sentence": "There are many ___ in the basket.",
+      "answer": "strawberries",
+      "hint": "草莓"
+    },
+    {
+      "sentence": "He eats a ___.",
+      "answer": "blueberry",
+      "hint": "蓝莓"
+    }
+  ],
+  "review": [
+    "复述摘草莓的画面",
+    "复数 strawberries",
+    "straw + berry",
+    "区分 strawberry / berry"
+  ],
+  "writeSample": "She picked a ripe {{w}}."
+}

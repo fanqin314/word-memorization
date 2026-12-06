@@ -1,0 +1,204 @@
+{
+  "word": "cat",
+  "ipaUK": "kæt",
+  "ipaUS": "kæt",
+  "pos": "n.",
+  "gloss": "猫",
+  "skin": {
+    "name": "猫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cat（猫）",
+    "origin": "常见的家养小动物",
+    "sense": "画面里虎斑猫蜷在软垫上打盹"
+  },
+  "scene": {
+    "main": "一只虎斑猫蜷在红色软垫上闭眼打盹，阳光洒在它身上，十分慵懒",
+    "sub": "常见的家养小动物",
+    "template": "cat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cat",
+      "p": "/kæt/",
+      "m": "猫"
+    },
+    {
+      "pos": "n.",
+      "w": "kitten",
+      "p": "/ˈkɪtn/",
+      "m": "小猫"
+    },
+    {
+      "pos": "n.",
+      "w": "dog",
+      "p": "/dɒɡ/",
+      "m": "狗"
+    },
+    {
+      "pos": "n.",
+      "w": "tiger",
+      "p": "/ˈtaɪɡə/",
+      "m": "老虎"
+    },
+    {
+      "pos": "n.",
+      "w": "feline",
+      "p": "/ˈfiːlaɪn/",
+      "m": "猫科动物"
+    },
+    {
+      "pos": "n.",
+      "w": "mouse",
+      "p": "/maʊs/",
+      "m": "老鼠"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pet cat",
+      "meaning": "宠物猫"
+    },
+    {
+      "pattern": "cat nap",
+      "meaning": "打盹"
+    },
+    {
+      "pattern": "rain cats and dogs",
+      "meaning": "倾盆大雨"
+    },
+    {
+      "pattern": "let the cat out",
+      "meaning": "泄露秘密"
+    },
+    {
+      "pattern": "cat food",
+      "meaning": "猫粮"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is sleeping on the mat.",
+      "cn": "猫正睡在垫子上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have a cute {{w}} at home.",
+      "cn": "我家里有一只可爱的猫。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} curled up in the sun.",
+      "cn": "猫蜷着身子晒太阳。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is raining cats and dogs.",
+      "cn": "外面倾盆大雨。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "可数名词",
+      "text": "一只猫是 a cat。",
+      "wrong": "two cat",
+      "right": "two cats"
+    },
+    {
+      "tip": "rain cats and dogs 是倾盆大雨",
+      "text": "固定习语，不是下猫狗。",
+      "wrong": "rain cats",
+      "right": "rain cats and dogs"
+    },
+    {
+      "tip": "kitten 是小猫",
+      "text": "小猫是 kitten。",
+      "wrong": "a young cat is",
+      "right": "a kitten is"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cat",
+        "猫",
+        "a pet cat"
+      ],
+      [
+        "kitten",
+        "小猫",
+        "a little kitten"
+      ],
+      [
+        "dog",
+        "狗",
+        "a pet dog"
+      ],
+      [
+        "tiger",
+        "老虎",
+        "a big tiger"
+      ],
+      [
+        "mouse",
+        "老鼠",
+        "a small mouse"
+      ]
+    ],
+    "chant": "猫 cat，小猫 kitten，狗 dog，老虎 tiger。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is sleeping on the mat.",
+      "answer": "cat",
+      "hint": "猫"
+    },
+    {
+      "sentence": "I have a cute ___ at home.",
+      "answer": "cat",
+      "hint": "猫"
+    },
+    {
+      "sentence": "The ___ curled up in the sun.",
+      "answer": "cat",
+      "hint": "猫"
+    },
+    {
+      "sentence": "It is raining ___ and dogs.",
+      "answer": "cats",
+      "hint": "倾盆大雨"
+    },
+    {
+      "sentence": "A young cat is a ___.",
+      "answer": "kitten",
+      "hint": "小猫"
+    }
+  ],
+  "review": [
+    "复述猫蜷垫打盹的画面",
+    "a cat 可数",
+    "rain cats and dogs",
+    "区分 cat / kitten"
+  ],
+  "writeSample": "The {{w}} is sleeping on the mat."
+}

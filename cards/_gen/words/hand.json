@@ -1,0 +1,204 @@
+{
+  "word": "hand",
+  "ipaUK": "hænd",
+  "ipaUS": "hænd",
+  "pos": "n.",
+  "gloss": "手",
+  "skin": {
+    "name": "手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hand（手）",
+    "origin": "身体前端抓握的部位",
+    "sense": "画面里一只手掌摊开托着一块饼干"
+  },
+  "scene": {
+    "main": "一只手掌摊开平伸，掌心稳稳托着一块圆形饼干，手指自然张开",
+    "sub": "身体前端抓握的部位",
+    "template": "hand",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hand",
+      "p": "/hænd/",
+      "m": "手"
+    },
+    {
+      "pos": "n.",
+      "w": "arm",
+      "p": "/ɑːm/",
+      "m": "手臂"
+    },
+    {
+      "pos": "n.",
+      "w": "finger",
+      "p": "/ˈfɪŋɡə/",
+      "m": "手指"
+    },
+    {
+      "pos": "n.",
+      "w": "handful",
+      "p": "/ˈhændfʊl/",
+      "m": "一把"
+    },
+    {
+      "pos": "v.",
+      "w": "hand",
+      "p": "/hænd/",
+      "m": "递给"
+    },
+    {
+      "pos": "n.",
+      "w": "handle",
+      "p": "/ˈhændl/",
+      "m": "把手"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by hand",
+      "meaning": "手工地"
+    },
+    {
+      "pattern": "hand in hand",
+      "meaning": "手拉手"
+    },
+    {
+      "pattern": "give sb a hand",
+      "meaning": "帮某人忙"
+    },
+    {
+      "pattern": "on the other hand",
+      "meaning": "另一方面"
+    },
+    {
+      "pattern": "hand in",
+      "meaning": "上交"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held a cookie in her {{w}}.",
+      "cn": "她手里拿着一块饼干。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} in your homework.",
+      "cn": "请上交作业。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children walked hand in {{w}}.",
+      "cn": "孩子们手拉手走着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This sweater was made by {{w}}.",
+      "cn": "这件毛衣是手工织的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in one's hand 在手里",
+      "text": "手里拿着用 in one's hand。",
+      "wrong": "on her hand a cookie",
+      "right": "in her hand a cookie"
+    },
+    {
+      "tip": "by hand 手工",
+      "text": "手工做是 by hand。",
+      "wrong": "by hands",
+      "right": "by hand"
+    },
+    {
+      "tip": "hand in 上交",
+      "text": "上交作业是 hand in homework。",
+      "wrong": "hand homework in",
+      "right": "hand in homework"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hand",
+        "手",
+        "in her hand"
+      ],
+      [
+        "arm",
+        "手臂",
+        "a strong arm"
+      ],
+      [
+        "finger",
+        "手指",
+        "five fingers"
+      ],
+      [
+        "handle",
+        "把手",
+        "a door handle"
+      ],
+      [
+        "palm",
+        "手掌",
+        "in the palm"
+      ]
+    ],
+    "chant": "手 hand，手臂 arm，手指 finger，手掌 palm。"
+  },
+  "fills": [
+    {
+      "sentence": "She held a cookie in her ___.",
+      "answer": "hand",
+      "hint": "手"
+    },
+    {
+      "sentence": "Please ___ in your homework.",
+      "answer": "hand",
+      "hint": "上交"
+    },
+    {
+      "sentence": "The children walked hand in ___.",
+      "answer": "hand",
+      "hint": "手"
+    },
+    {
+      "sentence": "This sweater was made by ___.",
+      "answer": "hand",
+      "hint": "手工"
+    },
+    {
+      "sentence": "He has five ___.",
+      "answer": "fingers",
+      "hint": "手指"
+    }
+  ],
+  "review": [
+    "复述手掌托饼干的画面",
+    "in one's hand",
+    "by hand 手工",
+    "区分 hand / arm"
+  ],
+  "writeSample": "She held a cookie in her {{w}}."
+}

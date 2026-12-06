@@ -3,703 +3,411 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>heaven · 天堂</title>
+<title>heaven · 天堂 · 天空</title>
+
 <link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 天堂色板 —— heaven = 天堂 / 天国 / 乐土 / 天空 */
-  --paper:#F7F3EA;
-  --paper-2:#EDE5D3;
-  --ink:#1E2544;
-  --sky:#7CB8F0;
-  --sky-soft:#DCEAF9;
-  --cloud:#FFFFFF;
-  --cloud-soft:#F4F7FC;
-  --gold:#F2C14E;
-  --gold-soft:#FCEECB;
-  --pearl:#E8DCF0;
-  --pearl-soft:#F5EEFA;
-  --dawn:#F5A6C7;
-  --dawn-soft:#FCE4EE;
 
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<style>
+/* ==========================================================================
+   heaven —— 由 _gen/build.js 生成（theme: skin:天堂）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--sky);
-  --cb-accent-soft:var(--sky-soft);
-  --cb-2:var(--cloud);
-  --cb-2-soft:var(--cloud-soft);
-  --cb-3:var(--gold);
-  --cb-3-soft:var(--gold-soft);
-}
-html,body{margin:0;padding:0;}
-/* 全页：自上而下的光柱 + 稀疏星光 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    radial-gradient(1.5px 1.5px at 10% 20%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1px 1px at 30% 40%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 55% 15%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1px 1px at 75% 50%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 90% 25%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1px 1px at 20% 70%, #FFFFFF 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 65% 85%, #FFFFFF 50%, transparent 51%),
-    linear-gradient(180deg,
-      rgba(242,193,78,.10) 0%,
-      transparent 40%,
-      transparent 100%);
-  animation:lightBreath 10s ease-in-out infinite alternate;
-}
-@keyframes lightBreath{
-  0%{ opacity:.6; }
-  100%{ opacity:1; }
-}
-/* 漂浮的云朵 / 羽毛 / 星光 */
-.page-drift{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-/* 小云 */
-.fl.cloud{
-  width:44px;height:20px;
-  background:var(--cloud);
-  border:2px solid var(--ink);
-  border-radius:50px;
-  position:relative;
-  box-shadow:0 0 10px rgba(255,255,255,.6);
-}
-.fl.cloud::before{
-  content:"";
-  position:absolute;
-  top:-10px;left:8px;
-  width:20px;height:20px;
-  background:var(--cloud);
-  border:2px solid var(--ink);
-  border-top-width:2px;
-  border-radius:50%;
-}
-.fl.cloud::after{
-  content:"";
-  position:absolute;
-  top:-8px;left:22px;
-  width:16px;height:16px;
-  background:var(--cloud);
-  border:2px solid var(--ink);
-  border-radius:50%;
-}
-/* 羽毛 */
-.fl.feather{
-  width:14px;height:26px;
-  background:var(--pearl);
-  border:2px solid var(--ink);
-  border-radius:50% 50% 45% 45% / 60% 60% 40% 40%;
-  position:relative;
-}
-.fl.feather::before{
-  content:"";
-  position:absolute;
-  top:2px;left:50%;
-  width:1.5px;height:22px;
-  background:var(--ink);
-  transform:translateX(-50%);
-  opacity:.4;
-}
-/* 星星 */
-.fl.star{
-  width:18px;height:18px;
-  color:var(--gold);
-  font-size:18px;
-  line-height:18px;
-  text-align:center;
-  filter:drop-shadow(0 0 4px var(--gold));
-}
-.fl.star::before{
-  content:"✦";
-}
-/* 光点 */
-.fl.spark{
-  width:8px;height:8px;
-  background:var(--gold);
-  border-radius:50%;
-  box-shadow:0 0 10px var(--gold);
-}
-.fl.f1{ left:6%; bottom:-50px; animation-duration:30s; }
-.fl.f2{ left:22%; bottom:-60px; animation-duration:36s; animation-delay:4s; }
-.fl.f3{ left:78%; bottom:-40px; animation-duration:32s; animation-delay:2s; }
-.fl.f4{ left:90%; bottom:-30px; animation-duration:34s; animation-delay:8s; }
-.fl.f5{ left:52%; bottom:-70px; animation-duration:28s; animation-delay:6s; }
-.fl.f6{ left:38%; bottom:-55px; animation-duration:38s; animation-delay:12s; }
-.fl.f7{ left:64%; bottom:-45px; animation-duration:26s; animation-delay:10s; }
-@keyframes flDrift{
-  0%{ transform:translateY(0) translateX(0) rotate(0); opacity:0; }
-  10%{ opacity:.85; }
-  50%{ transform:translateY(-50vh) translateX(30px) rotate(45deg); }
-  90%{ opacity:.4; }
-  100%{ transform:translateY(-118vh) translateX(0) rotate(90deg); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    linear-gradient(180deg,
-      #CFE4FA 0%,
-      #F4E8D5 55%,
-      #FBF2E0 100%);
-  overflow:hidden;
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--sky) 0 22px,
-    transparent 22px 24px,
-    var(--gold) 24px 46px,
-    transparent 46px 48px,
-    var(--pearl) 48px 70px,
-    transparent 70px 72px,
-    var(--dawn) 72px 94px,
-    transparent 94px 96px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 光柱 */
-.hero-rays{
-  position:absolute;
-  top:0;left:50%;
-  width:600px;height:100%;
-  transform:translateX(-50%);
-  pointer-events:none;
-  z-index:0;
-  opacity:.55;
-  overflow:hidden;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.rays-svg{width:100%;height:100%;}
-.ray{
-  fill:none;
-  stroke-linecap:round;
-  stroke-dasharray:400;
-  stroke-dashoffset:400;
-  animation:rayDraw 3s ease-out forwards;
-}
-.ray.r1{ stroke:var(--gold); stroke-width:2; animation-delay:.2s; opacity:.6; }
-.ray.r2{ stroke:var(--gold); stroke-width:1.5; animation-delay:.5s; opacity:.45; }
-.ray.r3{ stroke:var(--sky); stroke-width:2; animation-delay:.8s; opacity:.5; }
-.ray.r4{ stroke:var(--gold); stroke-width:1.5; animation-delay:1.1s; opacity:.5; }
-@keyframes rayDraw{ to{ stroke-dashoffset:0; } }
-/* HERO 云层底 */
-.hero-clouds{
-  position:absolute;
-  bottom:0;left:0;right:0;
-  height:90px;
-  pointer-events:none;
-  z-index:1;
-  opacity:.85;
-}
-.cloud-blob{
-  animation:cloudDrift 20s ease-in-out infinite alternate;
-  transform-origin:center;
-}
-.cloud-blob.c2{ animation-delay:-7s; }
-.cloud-blob.c3{ animation-delay:-13s; }
-@keyframes cloudDrift{
-  0%{ transform:translateX(0); }
-  100%{ transform:translateX(20px); }
-}
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:96px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.02em;
-  filter:drop-shadow(5px 5px 0 var(--sky)) drop-shadow(0 0 24px rgba(242,193,78,.6));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterAscend 1.3s cubic-bezier(.4,1.4,.6,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .3s cubic-bezier(.2,.7,.3,1), color .3s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 每个字母从上方缓缓降落，伴随金光 */
-.word-anim .l1{ animation-delay:.15s; color:var(--sky); --dy:-70px; }
-.word-anim .l2{ animation-delay:.30s; color:var(--gold); --dy:-90px; }
-.word-anim .l3{ animation-delay:.45s; color:var(--dawn); --dy:-60px; }
-.word-anim .l4{ animation-delay:.60s; color:var(--sky); --dy:-100px; }
-.word-anim .l5{ animation-delay:.75s; color:var(--gold); --dy:-80px; }
-.word-anim .l6{ animation-delay:.90s; color:var(--pearl); --dy:-110px; }
-@keyframes letterAscend{
-  0%{
-    opacity:0;
-    transform:translateY(var(--dy)) scale(.4);
-    filter:blur(12px);
-  }
-  55%{
-    opacity:1;
-    filter:blur(0);
-    transform:translateY(4px) scale(1.15);
-  }
-  80%{
-    transform:translateY(-3px) scale(.98);
-  }
-  100%{
-    opacity:1;
-    transform:translateY(0) scale(1);
-    color:var(--ink);
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--gold);
-  transform:translateY(-8px) scale(1.12);
-  filter:drop-shadow(0 0 14px var(--gold));
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--gold);border:3px solid var(--ink);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--sky);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.15s forwards;
 }
-.speak-btn:hover{transform:translate(-2px,-2px) rotate(8deg);box-shadow:6px 6px 0 var(--sky);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sky);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:var(--gold);border:2.5px solid var(--ink);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--sky);
-  opacity:0;animation:fadeUp .8s ease-out 1.2s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-  font-weight:700;
-}
-.ipa-anim:hover{background:var(--sky);color:var(--paper);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--paper);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--ink);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.4s forwards;
-  transform:rotate(1.2deg);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--ink);background:var(--sky-soft);
-  border:2.5px solid var(--ink);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--gold);
-  opacity:0;animation:fadeUp .8s ease-out 1.65s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--ink);
-  color:var(--paper);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 340px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(242,193,78,.20) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 5s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== heaven SVG 动画 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 光柱（从上方缓缓射下） */
-.hv-ray{
-  animation:rayGlow 4s ease-in-out infinite;
-  transform-origin:center top;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-.hv-ray.r2{ animation-delay:.7s; }
-.hv-ray.r3{ animation-delay:1.4s; }
-.hv-ray.r4{ animation-delay:2.1s; }
-@keyframes rayGlow{
-  0%,100%{ opacity:.35; }
-  50%{ opacity:.85; }
-}
-/* 云层漂浮 */
-.hv-cloud{
-  animation:cloudFloat 6s ease-in-out infinite;
-  transform-origin:center;
-}
-.hv-cloud.c2{ animation-delay:-2s; }
-.hv-cloud.c3{ animation-delay:-4s; }
-@keyframes cloudFloat{
-  0%,100%{ transform:translateY(0) scale(1); }
-  50%{ transform:translateY(-4px) scale(1.03); }
-}
-/* 天国之门光晕 */
-.hv-gate-glow{
-  animation:gateGlow 3s ease-in-out infinite;
-  transform-origin:170px 100px;
-}
-@keyframes gateGlow{
-  0%,100%{ opacity:.5; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.1); }
-}
-/* 台阶逐级点亮 */
-.hv-step{
-  animation:stepLight 5s ease-in-out infinite;
-}
-.hv-step.s1{ animation-delay:0s; }
-.hv-step.s2{ animation-delay:.5s; }
-.hv-step.s3{ animation-delay:1s; }
-.hv-step.s4{ animation-delay:1.5s; }
-.hv-step.s5{ animation-delay:2s; }
-@keyframes stepLight{
-  0%, 30%{ opacity:.35; fill:var(--sky); }
-  50%{ opacity:1; fill:var(--gold); }
-  70%, 100%{ opacity:.35; fill:var(--sky); }
-}
-/* 中心天使/光环 */
-.hv-halo{
-  animation:haloPulse 2.5s ease-in-out infinite;
-  transform-origin:170px 110px;
-}
-@keyframes haloPulse{
-  0%,100%{ transform:scale(1); opacity:.9; }
-  50%{ transform:scale(1.15); opacity:1; }
-}
-/* 羽毛飘落 */
-.hv-feather{
-  animation:featherFall 4s ease-in infinite;
-}
-.hv-feather.f2{ animation-delay:1s; }
-.hv-feather.f3{ animation-delay:2s; }
-.hv-feather.f4{ animation-delay:3s; }
-@keyframes featherFall{
-  0%{ opacity:0; transform:translateY(-30px) rotate(0); }
-  15%{ opacity:1; }
-  100%{ opacity:0; transform:translateY(220px) rotate(180deg); }
-}
-/* 星光闪烁 */
-.hv-star{
-  animation:starTwinkle 2s ease-in-out infinite;
-  transform-origin:center;
-}
-.hv-star.s2{ animation-delay:.5s; }
-.hv-star.s3{ animation-delay:1s; }
-.hv-star.s4{ animation-delay:1.5s; }
-@keyframes starTwinkle{
-  0%,100%{ opacity:.4; transform:scale(.8); }
-  50%{ opacity:1; transform:scale(1.3); }
-}
-/* ========== 结束 heaven SVG 动画 ========== */
-
-.collocations{display:flex;flex-direction:column;gap:14px;}
-/* ============================================================
-   辨析表格 —— drop-shadow 跟随圆角
-   ============================================================ */
-.compare-table{
-  width:100%;border-collapse:separate;border-spacing:0 10px;
-  font-size:15px;line-height:1.7;
-}
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:56px;}
-.hero-rays{ width:400px; }
-}
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:132px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
-}
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:158px;}
-}
-@media print{body::before,body::after{display:none;}
-.hero-rays,.hero-clouds,.page-drift,.progress-bar{display:none;}
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
 
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;max-width:340px;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
+}
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
+}
+
+/* 皮肤：天堂 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:88px;
+  --word-size-sm:42px;
+  --hero-bg:repeating-linear-gradient(0deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,rgba(122,74,90,0.05) 0 1px,transparent 1px 26px),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
+}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kheaPop .78s cubic-bezier(.34,1.5,.46,1) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#A8793C;}
+.word-anim .l2{animation-delay:0.11s;color:#7A4A5A;}
+.word-anim .l3{animation-delay:0.18s;color:#4E6A62;}
+.word-anim .l4{animation-delay:0.25s;color:#A8793C;}
+.word-anim .l5{animation-delay:0.32s;color:#7A4A5A;}
+.word-anim .l6{animation-delay:0.39s;color:#4E6A62;}
+.word-anim .l7{animation-delay:0.46s;color:#A8793C;}
+.word-anim .l8{animation-delay:0.53s;color:#7A4A5A;}
+.word-anim .l9{animation-delay:0.60s;color:#4E6A62;}
+.word-anim .l10{animation-delay:0.67s;color:#A8793C;}
+.word-anim .l11{animation-delay:0.74s;color:#7A4A5A;}
+.word-anim .l12{animation-delay:0.81s;color:#4E6A62;}
+.word-anim .l13{animation-delay:0.88s;color:#A8793C;}
+.word-anim .l14{animation-delay:0.95s;color:#7A4A5A;}
+@keyframes kheaPop{0%{opacity:0;transform:scale(.62);}60%{opacity:1;transform:scale(1.09);}100%{opacity:1;transform:scale(1);}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="heaven">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-drift" aria-hidden="true">
-    <div class="fl cloud f1"></div>
-    <div class="fl feather f2"></div>
-    <div class="fl star f3"></div>
-    <div class="fl cloud f4"></div>
-    <div class="fl spark f5"></div>
-    <div class="fl feather f6"></div>
-    <div class="fl star f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-
-    <div class="hero-rays" aria-hidden="true">
-      <svg class="rays-svg" viewBox="0 0 600 400" preserveAspectRatio="none">
-        <path class="ray r1" d="M 300 0 L 120 400" />
-        <path class="ray r2" d="M 300 0 L 200 400" />
-        <path class="ray r3" d="M 300 0 L 300 400" />
-        <path class="ray r4" d="M 300 0 L 400 400" />
-        <path class="ray r2" d="M 300 0 L 480 400" />
-      </svg>
-    </div>
-
-    <div class="hero-clouds" aria-hidden="true">
-      <svg viewBox="0 0 860 90" preserveAspectRatio="none" style="width:100%;height:100%;">
-        <g class="cloud-blob c1">
-          <ellipse cx="100" cy="70" rx="80" ry="22" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="70" cy="60" rx="40" ry="20" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="140" cy="55" rx="45" ry="22" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-        </g>
-        <g class="cloud-blob c2">
-          <ellipse cx="430" cy="75" rx="100" ry="24" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="390" cy="60" rx="50" ry="24" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="480" cy="55" rx="55" ry="26" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-        </g>
-        <g class="cloud-blob c3">
-          <ellipse cx="760" cy="70" rx="85" ry="22" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="730" cy="58" rx="45" ry="20" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
-          <ellipse cx="800" cy="55" rx="50" ry="22" fill="var(--cloud)" stroke="var(--ink)" stroke-width="2"/>
+    <div class="hero-art hero-art--ripple" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <g class="kit-line">
+          <path d="M0 172q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 182q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
+          <path class="dim" d="M0 192q45 9 90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0t90 0"/>
         </g>
       </svg>
     </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="heaven">
-          <span class="letter l1">h</span><span class="letter l2">e</span><span class="letter l3">a</span><span class="letter l4">v</span><span class="letter l5">e</span><span class="letter l6">n</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 heaven">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="heaven"><span class="letter l1">h</span><span class="letter l2">e</span><span class="letter l3">a</span><span class="letter l4">v</span><span class="letter l5">e</span><span class="letter l6">n</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /ˈhevn/ &nbsp;·&nbsp; 美 /ˈhevn/</div>
-      <div class="pos-anim">n.</div>
-      <div class="spell-hint">hea · ven &nbsp; 天堂 · 天国 · 乐土</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /ˈhevn/ &nbsp;·&nbsp; 美 /ˈhevn/</div>
+        <div class="pos-anim">n.</div>
+      </div>
+      <div class="spell-hint">heaven &nbsp; 天堂 · 天空</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词源 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          古英语 <span class="stem">heofon</span>（天空，天堂）
-          &nbsp;→&nbsp; "覆盖在上方的天穹" → <b>天堂 · 天国 · 乐土</b>
+          <span class="stem">heaven（天空）</span>（高处明亮的天）&nbsp;→&nbsp; "画面里金光从天而降洒满绿色山丘" → <b>天堂</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">形容词</div><div class="w"><span class="hl">heavenly</span></div><div class="p">/ˈhevənli/</div><div class="m">天堂的；极美的</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">heavenward</div><div class="p">/ˈhevənwəd/</div><div class="m">向天堂地，朝天</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">haven</div><div class="p">/ˈheɪvn/</div><div class="m">避风港（拼写相近）</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">paradise</div><div class="p">/ˈpærədaɪs/</div><div class="m">乐园，天堂（近义词）</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">sky</div><div class="p">/skaɪ/</div><div class="m">天空（物理层面）</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">hell</div><div class="p">/hel/</div><div class="m">地狱（反义词）</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">heaven</div><div class="p">/ˈhevn/</div><div class="m">天堂</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">heavenly</div><div class="p">/ˈhevnli/</div><div class="m">天堂般的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">sky</div><div class="p">/skaɪ/</div><div class="m">天空</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">paradise</div><div class="p">/ˈpærədaɪs/</div><div class="m">乐园</div></div>
+          <div class="fam-card"><div class="pos">adj.</div><div class="w">heavenward</div><div class="p">/ˈhevnwəd/</div><div class="m">朝天的</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">heavens</div><div class="p">/ˈhevnz/</div><div class="m">天空</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">heaven</span> = 云层裂开一道口子，一架光的梯子落到山顶，小人在坡上张开双臂。</p>
-          <p class="ic-sub">古英语 heofon（天穹）→ 抬头望见的那片至高处：天堂、天空。</p>
+          <p class="ic-main"><span class="hl">heaven</span> = 一束束金色光芒从云层洒向起伏的绿色山丘，天地一片明亮安宁。</p>
+          <p class="ic-sub">高处明亮的天</p>
         </div>
         <div class="ic-photo">
       <img src="../../mobile/img/atlas/heaven.webp" alt="" loading="lazy" decoding="async">
       <span class="ic-credit">插画 · AI 生成</span>
-    </div>
+        </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">go to heaven</div><div class="meaning"><b>升入天堂</b>（委婉语：去世）</div></div>
-        <div class="collo"><div class="pattern">a heaven on earth</div><div class="meaning"><b>人间天堂</b>，人间乐土</div></div>
-        <div class="collo"><div class="pattern">Heaven knows</div><div class="meaning"><b>天知道</b>；老天作证（强调）</div></div>
-        <div class="collo"><div class="pattern">for heaven's sake</div><div class="meaning"><b>看在老天爷份上</b>（表惊讶/不耐烦）</div></div>
-        <div class="collo"><div class="pattern">in heaven</div><div class="meaning"><b>在天堂</b>；（口语）乐不可支</div></div>
+        <div class="collo"><div class="pattern">in heaven</div><div class="meaning">在天堂</div></div>
+        <div class="collo"><div class="pattern">go to heaven</div><div class="meaning">上天堂</div></div>
+        <div class="collo"><div class="pattern">heaven knows</div><div class="meaning">天知道</div></div>
+        <div class="collo"><div class="pattern">a heaven on earth</div><div class="meaning">人间天堂</div></div>
+        <div class="collo"><div class="pattern">by heaven</div><div class="meaning">老天作证</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 听力</div>
-          <p class="en">In many religious traditions, <em class="hl">heaven</em> is described as a place of eternal peace and happiness.</p>
-          <p class="cn">在许多宗教传统中，天堂被描述为永恒安宁与幸福之地。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">The green valley looked like <em class="hl">heaven</em> on earth.</p>
+          <p class="cn">这个绿色山谷宛如人间天堂。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 阅读</div>
-          <p class="en">The island is a <em class="hl">heaven</em> for nature lovers, with its untouched forests.</p>
-          <p class="cn">这座岛屿因为拥有未经破坏的森林，成为自然爱好者的天堂。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">With books around, the library is my <em class="hl">heaven</em>.</p>
+          <p class="cn">有书相伴，图书馆就是我的天堂。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 阅读</div>
-          <p class="en">The ancient Greeks believed that the <em class="hl">heavens</em> were made of a perfect, unchanging substance.</p>
-          <p class="cn">古希腊人相信天空由一种完美不变的物质构成。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Sunlight poured down from <em class="hl">heaven</em>.</p>
+          <p class="cn">阳光从天而降。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en">Traveling to a tropical beach feels like <em class="hl">heaven</em> on earth for many people.</p>
-          <p class="cn">对很多人来说，去热带海滩旅行感觉像人间天堂。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en"><em class="hl">heaven</em> knows what will happen next.</p>
+          <p class="cn">天知道接下来会发生什么。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">不可数</span>
-          heaven 通常<b>不可数</b>，不加 a/an、不加 s（宗教/比喻义）<br>
-          <span class="wrong">a heaven</span> → <span class="right">heaven</span>（但 "a heaven for X" 可数，指"某类人的乐园"）
+          <span class="tip">常不加冠词泛指</span>
+          天堂泛指时多用 heaven。<br>
+          <span class="wrong">in the heaven</span> → <span class="right">in heaven</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">heavens</span>
-          复数 <b>the heavens</b> 特指"天空、苍穹"（古语/文学用法）<br>
-          <span class="wrong">The heaven is blue.</span> → <span class="right">The heavens are blue.</span> / <span class="right">The sky is blue.</span>
+          <span class="tip">形容词是 heavenly</span>
+          天堂般的是 heavenly。<br>
+          <span class="wrong">a heaven feeling</span> → <span class="right">a heavenly feeling</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          <b>heaven</b> h-e-a-v-e-n（注意 ea 顺序）<br>
-          <span class="wrong">haven</span>（避风港）—— 少一个 e，含义完全不同！
+          <span class="tip">与 sky 不同</span>
+          sky 是天空，heaven 常带情感色彩。<br>
+          <span class="wrong">look at the heaven</span> → <span class="right">look at the sky</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>heaven</td>
-            <td>天堂（宗教/比喻，不可数）</td>
-            <td class="chant">永恒安宁叫 heaven</td>
-          </tr>
-          <tr>
-            <td>paradise</td>
-            <td>乐园（文学/比喻，更华丽）</td>
-            <td class="chant">人间乐园 paradise</td>
-          </tr>
-          <tr>
-            <td>sky</td>
-            <td>天空（物理层面）</td>
-            <td class="chant">抬头看天是 sky</td>
-          </tr>
-          <tr>
-            <td>haven</td>
-            <td>避风港（拼写相近）</td>
-            <td class="chant">安全港湾是 haven</td>
-          </tr>
-          <tr>
-            <td>utopia</td>
-            <td>乌托邦（社会/政治理想）</td>
-            <td class="chant">理想社会 utopia</td>
-          </tr>
-          <tr>
-            <td>hell</td>
-            <td>地狱（heaven 反义）</td>
-            <td class="chant">和 heaven 正相反</td>
-          </tr>
+          <tr class="highlight"><td>heaven</td><td>天堂</td><td class="chant">in heaven</td></tr>
+          <tr><td>sky</td><td>天空</td><td class="chant">in the sky</td></tr>
+          <tr><td>paradise</td><td>乐园</td><td class="chant">a paradise on earth</td></tr>
+          <tr><td>hell</td><td>地狱</td><td class="chant">in hell</td></tr>
+          <tr><td>utopia</td><td>乌托邦</td><td class="chant">a perfect utopia</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：天堂 heaven，天空 sky，乐园 paradise，乌托邦 utopia。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Many people believe that good souls go to <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> after death.</p>
-          <p class="fill-hint">提示：<b>go to heaven</b>，升入天堂（不加 the）</p>
+          <p class="fill-sentence">The green valley looked like <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> on earth.</p>
+          <p class="fill-hint">提示：<b>天堂</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">For a book lover, this library is a <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> on earth.</p>
-          <p class="fill-hint">提示：<b>a heaven on earth</b>，人间天堂</p>
+          <p class="fill-sentence">The library is my <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span>.</p>
+          <p class="fill-hint">提示：<b>天堂</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The starry <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eavens</span> stretched above them like a giant tapestry.</p>
-          <p class="fill-hint">提示：<b>the heavens</b>（复数），苍穹（文学用语）</p>
+          <p class="fill-sentence">Sunlight poured down from <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span>.</p>
+          <p class="fill-hint">提示：<b>天空</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence"><span class="first-letter">H</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> knows how much I've missed you.</p>
-          <p class="fill-hint">提示：<b>Heaven knows</b>，天知道（强调语气）</p>
+          <p class="fill-sentence"><span class="first-letter">H</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> knows what will happen next.</p>
+          <p class="fill-hint">提示：<b>天</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The small island is a natural <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eaven</span> for birdwatchers.</p>
-          <p class="fill-hint">提示：<b>a heaven for sb</b>，某类人的乐园</p>
+          <p class="fill-sentence">It was a <span class="first-letter">h</span><span class="blank" onclick="this.classList.toggle('revealed')">eavenly</span> evening.</p>
+          <p class="fill-hint">提示：<b>天堂般的</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>heaven</b> 造一句自己的句子。刻意用上今天学的一个搭配（go to heaven / a heaven on earth / Heaven knows）。</p>
-        <textarea id="mySentence" placeholder="例：For a coffee lover like me, this little café is a heaven on earth."></textarea>
+        <p class="wp-hint">用 <b>heaven</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="The green valley looked like {{w}} on earth."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -708,16 +416,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述金光洒满山丘的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 heaven 高处明亮的天</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>泛指天堂不加 the</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>区分 heaven / sky</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

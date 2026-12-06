@@ -1,0 +1,204 @@
+{
+  "word": "movie",
+  "ipaUK": "ˈmuːvi",
+  "ipaUS": "ˈmuːvi",
+  "pos": "n.",
+  "gloss": "电影",
+  "skin": {
+    "name": "电影",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "movie（电影）",
+    "origin": "会动的画面",
+    "sense": "画面里观众坐在影院看大屏幕上的影片"
+  },
+  "scene": {
+    "main": "影院里观众坐在红色座椅上，专注望着大屏幕，屏幕上正播放着飞鸟的画面",
+    "sub": "会动的画面",
+    "template": "movie",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "movie",
+      "p": "/ˈmuːvi/",
+      "m": "电影"
+    },
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "电影"
+    },
+    {
+      "pos": "n.",
+      "w": "cinema",
+      "p": "/ˈsɪnəmə/",
+      "m": "电影院"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "演员"
+    },
+    {
+      "pos": "n.",
+      "w": "show",
+      "p": "/ʃəʊ/",
+      "m": "演出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "watch a movie",
+      "meaning": "看电影"
+    },
+    {
+      "pattern": "go to the movies",
+      "meaning": "去看电影"
+    },
+    {
+      "pattern": "movie theater",
+      "meaning": "电影院"
+    },
+    {
+      "pattern": "movie star",
+      "meaning": "电影明星"
+    },
+    {
+      "pattern": "see a movie",
+      "meaning": "看电影"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We watched a {{w}} last night.",
+      "cn": "我们昨晚看了一部电影。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us go to the {{w}}s this weekend.",
+      "cn": "这周末我们去看电影吧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was really moving.",
+      "cn": "这部电影很感人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a famous {{w}} star.",
+      "cn": "她是著名电影明星。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to the movies 看电影",
+      "text": "美式去看电影是 go to the movies。",
+      "wrong": "go to movie",
+      "right": "go to the movies"
+    },
+    {
+      "tip": "movie 与 film",
+      "text": "美式 movie，英式 film。",
+      "wrong": "watch a film in America",
+      "right": "watch a movie"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一部电影是 a movie。",
+      "wrong": "two movie",
+      "right": "two movies"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "movie",
+        "电影",
+        "watch a movie"
+      ],
+      [
+        "film",
+        "电影",
+        "a film"
+      ],
+      [
+        "cinema",
+        "电影院",
+        "at the cinema"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "on the screen"
+      ],
+      [
+        "show",
+        "演出",
+        "a TV show"
+      ]
+    ],
+    "chant": "电影 movie，影院 cinema，屏幕 screen，演出 show。"
+  },
+  "fills": [
+    {
+      "sentence": "We watched a ___ last night.",
+      "answer": "movie",
+      "hint": "电影"
+    },
+    {
+      "sentence": "Let us go to the ___s this weekend.",
+      "answer": "movie",
+      "hint": "电影"
+    },
+    {
+      "sentence": "The ___ was really moving.",
+      "answer": "movie",
+      "hint": "电影"
+    },
+    {
+      "sentence": "She is a famous ___ star.",
+      "answer": "movie",
+      "hint": "电影"
+    },
+    {
+      "sentence": "He went to the ___.",
+      "answer": "cinema",
+      "hint": "电影院"
+    }
+  ],
+  "review": [
+    "复述影院看大屏幕的画面",
+    "go to the movies",
+    "movie 美式 film 英式",
+    "区分 movie / cinema"
+  ],
+  "writeSample": "We watched a {{w}} last night."
+}

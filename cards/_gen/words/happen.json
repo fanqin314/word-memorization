@@ -1,0 +1,204 @@
+{
+  "word": "happen",
+  "ipaUK": "ˈhæpən",
+  "ipaUS": "ˈhæpən",
+  "pos": "v.",
+  "gloss": "发生 · 碰巧",
+  "skin": {
+    "name": "发生",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "happen（发生）",
+    "origin": "事情落到身上",
+    "sense": "画面里女孩跑过碰倒花盆，叶子洒了一地"
+  },
+  "scene": {
+    "main": "女孩匆忙跑过窗边，碰倒了架上的花盆，泥土和绿叶洒了一地",
+    "sub": "事情落到身上",
+    "template": "happen",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "happen",
+      "p": "/ˈhæpən/",
+      "m": "发生"
+    },
+    {
+      "pos": "n.",
+      "w": "happening",
+      "p": "/ˈhæpənɪŋ/",
+      "m": "事件"
+    },
+    {
+      "pos": "v.",
+      "w": "happened",
+      "p": "/ˈhæpənd/",
+      "m": "发生(过去式)"
+    },
+    {
+      "pos": "adv.",
+      "w": "happily",
+      "p": "/ˈhæpɪli/",
+      "m": "高兴地"
+    },
+    {
+      "pos": "adj.",
+      "w": "happy",
+      "p": "/ˈhæpi/",
+      "m": "高兴的"
+    },
+    {
+      "pos": "n.",
+      "w": "happiness",
+      "p": "/ˈhæpinəs/",
+      "m": "幸福"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "happen to",
+      "meaning": "发生在…身上"
+    },
+    {
+      "pattern": "what happened",
+      "meaning": "发生了什么"
+    },
+    {
+      "pattern": "happen by chance",
+      "meaning": "偶然发生"
+    },
+    {
+      "pattern": "happen again",
+      "meaning": "再次发生"
+    },
+    {
+      "pattern": "as it happens",
+      "meaning": "碰巧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What {{w}}ed to the flower pot?",
+      "cn": "花盆怎么了？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Accidents can {{w}} at any time.",
+      "cn": "事故随时可能发生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} to meet her at the library.",
+      "cn": "我碰巧在图书馆遇到她。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The same thing will {{w}} again.",
+      "cn": "同样的事会再次发生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "happen 是不及物动词",
+      "text": "发生不能直接加宾语。",
+      "wrong": "happen the accident",
+      "right": "the accident happened"
+    },
+    {
+      "tip": "过去式加 -ed",
+      "text": "规则变化 happened。",
+      "wrong": "happenend",
+      "right": "happened"
+    },
+    {
+      "tip": "与 occur 用法接近",
+      "text": "happen to sb 用介词 to。",
+      "wrong": "happen on him",
+      "right": "happen to him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "happen",
+        "发生",
+        "what happened"
+      ],
+      [
+        "occur",
+        "发生",
+        "occur to"
+      ],
+      [
+        "take place",
+        "举行",
+        "take place"
+      ],
+      [
+        "arise",
+        "出现",
+        "problems arise"
+      ],
+      [
+        "chance",
+        "碰巧",
+        "by chance"
+      ]
+    ],
+    "chant": "发生 happen，出现 occur，举行 take place，碰巧 by chance。"
+  },
+  "fills": [
+    {
+      "sentence": "What ___ed to the flower pot?",
+      "answer": "happened",
+      "hint": "发生"
+    },
+    {
+      "sentence": "Accidents can ___ at any time.",
+      "answer": "happen",
+      "hint": "发生"
+    },
+    {
+      "sentence": "I ___ to meet her at the library.",
+      "answer": "happened",
+      "hint": "碰巧"
+    },
+    {
+      "sentence": "The same thing will ___ again.",
+      "answer": "happen",
+      "hint": "发生"
+    },
+    {
+      "sentence": "It ___ that I was there.",
+      "answer": "happened",
+      "hint": "碰巧"
+    }
+  ],
+  "review": [
+    "复述碰倒花盆的画面",
+    "happen 不及物",
+    "过去式 happened",
+    "区分 happen / occur"
+  ],
+  "writeSample": "What {{w}}ed to the flower pot?"
+}

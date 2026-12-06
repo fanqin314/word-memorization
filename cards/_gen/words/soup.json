@@ -1,0 +1,204 @@
+{
+  "word": "soup",
+  "ipaUK": "suːp",
+  "ipaUS": "suːp",
+  "pos": "n.",
+  "gloss": "汤",
+  "skin": {
+    "name": "汤",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "soup（汤）",
+    "origin": "用水煮出的食物",
+    "sense": "画面里一勺金黄的汤正倒进碗里"
+  },
+  "scene": {
+    "main": "一只勺子舀起金黄的热汤，正缓缓倒进带花纹的瓷碗里，热气腾腾",
+    "sub": "用水煮出的食物",
+    "template": "soup",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "soup",
+      "p": "/suːp/",
+      "m": "汤"
+    },
+    {
+      "pos": "n.",
+      "w": "broth",
+      "p": "/brɒθ/",
+      "m": "肉汤"
+    },
+    {
+      "pos": "n.",
+      "w": "stew",
+      "p": "/stjuː/",
+      "m": "炖菜"
+    },
+    {
+      "pos": "n.",
+      "w": "liquid",
+      "p": "/ˈlɪkwɪd/",
+      "m": "液体"
+    },
+    {
+      "pos": "n.",
+      "w": "spoon",
+      "p": "/spuːn/",
+      "m": "勺子"
+    },
+    {
+      "pos": "n.",
+      "w": "bowl",
+      "p": "/bəʊl/",
+      "m": "碗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bowl of soup",
+      "meaning": "一碗汤"
+    },
+    {
+      "pattern": "soup spoon",
+      "meaning": "汤勺"
+    },
+    {
+      "pattern": "chicken soup",
+      "meaning": "鸡汤"
+    },
+    {
+      "pattern": "clear soup",
+      "meaning": "清汤"
+    },
+    {
+      "pattern": "drink soup",
+      "meaning": "喝汤"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a bowl of hot {{w}}.",
+      "cn": "她做了一碗热汤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is poured into the bowl.",
+      "cn": "汤正倒进碗里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}}?",
+      "cn": "你想喝点汤吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Chicken {{w}} is good for you.",
+      "cn": "鸡汤对你有好处。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数名词",
+      "text": "汤不可数，一碗用 a bowl of soup。",
+      "wrong": "a soup in the bowl",
+      "right": "a bowl of soup"
+    },
+    {
+      "tip": "喝汤说 have/drink",
+      "text": "喝汤用 have soup 或 drink soup。",
+      "wrong": "eat soup",
+      "right": "have soup"
+    },
+    {
+      "tip": "与 broth 区分",
+      "text": "soup 泛指汤，broth 是清肉汤。",
+      "wrong": "clear broth soup",
+      "right": "clear broth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soup",
+        "汤",
+        "a bowl of soup"
+      ],
+      [
+        "broth",
+        "肉汤",
+        "a cup of broth"
+      ],
+      [
+        "stew",
+        "炖菜",
+        "a meat stew"
+      ],
+      [
+        "liquid",
+        "液体",
+        "a clear liquid"
+      ],
+      [
+        "porridge",
+        "粥",
+        "a bowl of porridge"
+      ]
+    ],
+    "chant": "汤 soup，肉汤 broth，炖菜 stew，粥 porridge。"
+  },
+  "fills": [
+    {
+      "sentence": "She made a bowl of hot ___.",
+      "answer": "soup",
+      "hint": "汤"
+    },
+    {
+      "sentence": "The ___ is poured into the bowl.",
+      "answer": "soup",
+      "hint": "汤"
+    },
+    {
+      "sentence": "Would you like some ___.",
+      "answer": "soup",
+      "hint": "汤"
+    },
+    {
+      "sentence": "Chicken ___ is good for you.",
+      "answer": "soup",
+      "hint": "汤"
+    },
+    {
+      "sentence": "He ate a bowl of ___.",
+      "answer": "porridge",
+      "hint": "粥"
+    }
+  ],
+  "review": [
+    "复述汤倒进碗里的画面",
+    "soup 不可数",
+    "a bowl of soup",
+    "区分 soup / broth"
+  ],
+  "writeSample": "She made a bowl of hot {{w}}."
+}

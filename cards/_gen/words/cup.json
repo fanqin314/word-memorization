@@ -1,0 +1,204 @@
+{
+  "word": "cup",
+  "ipaUK": "kʌp",
+  "ipaUS": "kʌp",
+  "pos": "n.",
+  "gloss": "杯子 · 一杯",
+  "skin": {
+    "name": "杯子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cup（杯子）",
+    "origin": "有把手的饮具",
+    "sense": "画面里一杯热饮冒着白气放在碟上"
+  },
+  "scene": {
+    "main": "一只带把手的瓷杯盛着热饮放在同色碟子上，杯口冒出袅袅白气",
+    "sub": "有把手的饮具",
+    "template": "cup",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cup",
+      "p": "/kʌp/",
+      "m": "杯子"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃杯"
+    },
+    {
+      "pos": "n.",
+      "w": "mug",
+      "p": "/mʌɡ/",
+      "m": "马克杯"
+    },
+    {
+      "pos": "n.",
+      "w": "saucer",
+      "p": "/ˈsɔːsə/",
+      "m": "茶碟"
+    },
+    {
+      "pos": "n.",
+      "w": "teacup",
+      "p": "/ˈtiːkʌp/",
+      "m": "茶杯"
+    },
+    {
+      "pos": "n.",
+      "w": "cupful",
+      "p": "/ˈkʌpfʊl/",
+      "m": "一杯的量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a cup of tea",
+      "meaning": "一杯茶"
+    },
+    {
+      "pattern": "cup and saucer",
+      "meaning": "杯碟"
+    },
+    {
+      "pattern": "fill a cup",
+      "meaning": "倒满一杯"
+    },
+    {
+      "pattern": "coffee cup",
+      "meaning": "咖啡杯"
+    },
+    {
+      "pattern": "cup of coffee",
+      "meaning": "一杯咖啡"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She poured tea into the {{w}}.",
+      "cn": "她把茶倒进杯子里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I would like a {{w}} of coffee.",
+      "cn": "我想要一杯咖啡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is very hot.",
+      "cn": "这杯很烫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He drank a whole {{w}} of milk.",
+      "cn": "他喝了一整杯牛奶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a cup of 一杯",
+      "text": "一杯茶用 a cup of tea。",
+      "wrong": "a cup tea",
+      "right": "a cup of tea"
+    },
+    {
+      "tip": "cup 与 glass 区分",
+      "text": "cup 有把手，glass 是玻璃杯。",
+      "wrong": "a glass with handle",
+      "right": "a cup"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一个杯子是 a cup。",
+      "wrong": "two cup",
+      "right": "two cups"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cup",
+        "杯子",
+        "a cup of tea"
+      ],
+      [
+        "glass",
+        "玻璃杯",
+        "a glass of water"
+      ],
+      [
+        "mug",
+        "马克杯",
+        "a big mug"
+      ],
+      [
+        "bowl",
+        "碗",
+        "a bowl of soup"
+      ],
+      [
+        "bottle",
+        "瓶子",
+        "a bottle of water"
+      ]
+    ],
+    "chant": "杯子 cup，玻璃杯 glass，马克杯 mug，碗 bowl。"
+  },
+  "fills": [
+    {
+      "sentence": "She poured tea into the ___.",
+      "answer": "cup",
+      "hint": "杯子"
+    },
+    {
+      "sentence": "I would like a ___ of coffee.",
+      "answer": "cup",
+      "hint": "一杯"
+    },
+    {
+      "sentence": "The ___ is very hot.",
+      "answer": "cup",
+      "hint": "杯子"
+    },
+    {
+      "sentence": "He drank a whole ___ of milk.",
+      "answer": "cup",
+      "hint": "杯"
+    },
+    {
+      "sentence": "He drank a ___ of water.",
+      "answer": "glass",
+      "hint": "玻璃杯"
+    }
+  ],
+  "review": [
+    "复述热饮冒气的画面",
+    "a cup of",
+    "cup 有把手",
+    "区分 cup / glass"
+  ],
+  "writeSample": "She poured tea into the {{w}}."
+}

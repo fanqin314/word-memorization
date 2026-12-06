@@ -1,0 +1,204 @@
+{
+  "word": "member",
+  "ipaUK": "ˈmembə",
+  "ipaUS": "ˈmembər",
+  "pos": "n.",
+  "gloss": "成员 · 会员",
+  "skin": {
+    "name": "成员",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "member（成员）",
+    "origin": "属于群体的一分子",
+    "sense": "画面里一排球员肩搭肩站成一队"
+  },
+  "scene": {
+    "main": "一队穿球衣的球员肩搭着肩站成一排，每个人都是球队的一份子",
+    "sub": "属于群体的一分子",
+    "template": "member",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "member",
+      "p": "/ˈmembə/",
+      "m": "成员"
+    },
+    {
+      "pos": "n.",
+      "w": "membership",
+      "p": "/ˈmembəʃɪp/",
+      "m": "会员身份"
+    },
+    {
+      "pos": "n.",
+      "w": "member state",
+      "p": "/ˈmembə steɪt/",
+      "m": "成员国"
+    },
+    {
+      "pos": "v.",
+      "w": "member",
+      "p": "/ˈmembə/",
+      "m": "记入会员"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队伍"
+    },
+    {
+      "pos": "n.",
+      "w": "participant",
+      "p": "/pɑːˈtɪsɪpənt/",
+      "m": "参与者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a member of",
+      "meaning": "…的一员"
+    },
+    {
+      "pattern": "family member",
+      "meaning": "家庭成员"
+    },
+    {
+      "pattern": "team member",
+      "meaning": "队员"
+    },
+    {
+      "pattern": "membership card",
+      "meaning": "会员卡"
+    },
+    {
+      "pattern": "become a member",
+      "meaning": "成为会员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a {{w}} of the football team.",
+      "cn": "他是足球队的一员。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} should follow the rules.",
+      "cn": "每个成员都应遵守规则。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is a family {{w}}.",
+      "cn": "她是家庭中的一员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The club has 200 {{w}}s.",
+      "cn": "这个俱乐部有200名会员。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a member of 是固定搭配",
+      "text": "…的一员用 a member of。",
+      "wrong": "member in the team",
+      "right": "a member of the team"
+    },
+    {
+      "tip": "membership 是抽象名词",
+      "text": "会员身份是 membership。",
+      "wrong": "a membership of the team",
+      "right": "a member of the team"
+    },
+    {
+      "tip": "与 participant 区分",
+      "text": "member 是成员，participant 是参与者。",
+      "wrong": "a participant of the club",
+      "right": "a member of the club"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "member",
+        "成员",
+        "a member of"
+      ],
+      [
+        "participant",
+        "参与者",
+        "a participant in"
+      ],
+      [
+        "teammate",
+        "队友",
+        "my teammate"
+      ],
+      [
+        "citizen",
+        "公民",
+        "a citizen of"
+      ],
+      [
+        "representative",
+        "代表",
+        "a representative of"
+      ]
+    ],
+    "chant": "成员 member，参与者 participant，队友 teammate，代表 representative。"
+  },
+  "fills": [
+    {
+      "sentence": "He is a ___ of the football team.",
+      "answer": "member",
+      "hint": "成员"
+    },
+    {
+      "sentence": "Every ___ should follow the rules.",
+      "answer": "member",
+      "hint": "成员"
+    },
+    {
+      "sentence": "She is a family ___.",
+      "answer": "member",
+      "hint": "一员"
+    },
+    {
+      "sentence": "The club has 200 ___.",
+      "answer": "members",
+      "hint": "会员"
+    },
+    {
+      "sentence": "I want to become a ___.",
+      "answer": "member",
+      "hint": "会员"
+    }
+  ],
+  "review": [
+    "复述球员肩搭肩站队的画面",
+    "a member of 固定搭配",
+    "membership 是会员身份",
+    "区分 member / participant"
+  ],
+  "writeSample": "He is a {{w}} of the football team."
+}

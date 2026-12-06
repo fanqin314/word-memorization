@@ -1,0 +1,204 @@
+{
+  "word": "visit",
+  "ipaUK": "ˈvɪzɪt",
+  "ipaUS": "ˈvɪzɪt",
+  "pos": "v. · n.",
+  "gloss": "拜访 · 参观",
+  "skin": {
+    "name": "拜访",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "visit（拜访）",
+    "origin": "前去探望某人",
+    "sense": "画面里女士提着篮子到访，主人出门迎接"
+  },
+  "scene": {
+    "main": "一位女士手提篮子站在门口拜访，主人走出来热情迎接，两人握手问候",
+    "sub": "前去探望某人",
+    "template": "visit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "visit",
+      "p": "/ˈvɪzɪt/",
+      "m": "拜访"
+    },
+    {
+      "pos": "n.",
+      "w": "visit",
+      "p": "/ˈvɪzɪt/",
+      "m": "访问"
+    },
+    {
+      "pos": "n.",
+      "w": "visitor",
+      "p": "/ˈvɪzɪtə/",
+      "m": "访客"
+    },
+    {
+      "pos": "v.",
+      "w": "call on",
+      "p": "/kɔːl ɒn/",
+      "m": "拜访"
+    },
+    {
+      "pos": "n.",
+      "w": "tour",
+      "p": "/tʊə/",
+      "m": "游览"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "visit a friend",
+      "meaning": "拜访朋友"
+    },
+    {
+      "pattern": "pay a visit",
+      "meaning": "进行一次访问"
+    },
+    {
+      "pattern": "visit relatives",
+      "meaning": "走亲访友"
+    },
+    {
+      "pattern": "visit a place",
+      "meaning": "参观某地"
+    },
+    {
+      "pattern": "visiting hours",
+      "meaning": "探视时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We will {{w}} our grandparents.",
+      "cn": "我们将去看望祖父母。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I want to {{w}} the museum.",
+      "cn": "我想参观博物馆。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was very pleasant.",
+      "cn": "这次拜访非常愉快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many people {{w}} the city each year.",
+      "cn": "每年有很多人参观这座城市。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "visit 是及物动词",
+      "text": "拜访某人直接加宾语。",
+      "wrong": "visit to my friend",
+      "right": "visit my friend"
+    },
+    {
+      "tip": "pay a visit to 后加 to",
+      "text": "访问用 pay a visit to。",
+      "wrong": "pay a visit my friend",
+      "right": "pay a visit to my friend"
+    },
+    {
+      "tip": "visitor 是访客",
+      "text": "访客是 visitor。",
+      "wrong": "a visit to her",
+      "right": "a visitor to her"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "visit",
+        "拜访",
+        "visit a friend"
+      ],
+      [
+        "call on",
+        "拜访",
+        "call on a friend"
+      ],
+      [
+        "tour",
+        "游览",
+        "tour the city"
+      ],
+      [
+        "travel",
+        "旅行",
+        "travel to"
+      ],
+      [
+        "meet",
+        "见面",
+        "meet a friend"
+      ]
+    ],
+    "chant": "拜访 visit，游览 tour，旅行 travel，见面 meet。"
+  },
+  "fills": [
+    {
+      "sentence": "We will ___ our grandparents.",
+      "answer": "visit",
+      "hint": "拜访"
+    },
+    {
+      "sentence": "I want to ___ the museum.",
+      "answer": "visit",
+      "hint": "参观"
+    },
+    {
+      "sentence": "The ___ was very pleasant.",
+      "answer": "visit",
+      "hint": "访问"
+    },
+    {
+      "sentence": "Many people ___ the city each year.",
+      "answer": "visit",
+      "hint": "参观"
+    },
+    {
+      "sentence": "He is a ___ here.",
+      "answer": "visitor",
+      "hint": "访客"
+    }
+  ],
+  "review": [
+    "复述门口拜访迎接的画面",
+    "visit 及物动词",
+    "pay a visit to",
+    "区分 visit / tour"
+  ],
+  "writeSample": "We will {{w}} our grandparents."
+}

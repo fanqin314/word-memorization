@@ -32,6 +32,22 @@
   flex:1;display:flex;flex-direction:column;gap:14px;
   padding:12px 16px 12px;
   height:100%;min-height:0;   /* 高度锁死：提示再多也只在中间区域里长，不把选项顶下去 */
+  animation:picIn .3s cubic-bezier(.22,.7,.3,1) both;
+}
+@keyframes picIn{
+  from{opacity:0;transform:translateY(9px) scale(.994)}
+  to{opacity:1;transform:none}
+}
+/* 答对换题：旧题先轻轻淡出，再交给下一题淡入 */
+.pic-wrap.pic-leave{
+  animation:picOut .17s cubic-bezier(.4,0,1,1) both;
+  pointer-events:none;
+}
+@keyframes picOut{
+  to{opacity:0;transform:translateY(-12px) scale(.996)}
+}
+@media (prefers-reduced-motion:reduce){
+  .pic-wrap,.pic-wrap.pic-leave{animation:none;}
 }
 /* 图上沿固定：批注出现只是往图下面长，不会把图推来推去 */
 .pic-stage{
@@ -72,7 +88,9 @@
     inset 0 0 0 1px rgba(255,255,255,.55);
 }
 .pic-figure img{
-  display:block;width:100%;aspect-ratio:16/10;max-height:40vh;
+  display:block;width:100%;aspect-ratio:16/10;
+  /* 高度同时受视口比例和「批注 + 选项」的固定占位约束，保证一屏放得下 */
+  max-height:max(120px, min(36vh, calc(100dvh - 588px)));
   object-fit:cover;border-radius:14px;
   background:#fff;
 }
@@ -116,7 +134,18 @@
   font-family:var(--display);font-size:1.12rem;font-weight:600;
   letter-spacing:-.015em;color:var(--ink);line-height:1.2;
 }
+/* 单词下面那一行：平时是音标，点过这张卡后换成中文释义。
+   两行叠在同一格里，切换只改透明度，卡片高度不会跳 */
+.pic-opt.word .sub{display:grid;place-items:center;min-height:1.1rem;padding:0 6px;}
+.pic-opt.word .sub > *{grid-area:1/1;transition:opacity .18s var(--ease);}
 .pic-opt.word .ipa{font-family:var(--mono);font-size:.68rem;color:var(--ink-faint);}
+.pic-opt.word .gloss{
+  text-align:center;
+  font-family:var(--sans);font-size:.74rem;line-height:1.3;color:var(--ink-faint);
+  opacity:0;
+}
+.pic-opt.word.reveal .ipa{opacity:0;}
+.pic-opt.word.reveal .gloss{opacity:1;}
 
 /* 释义选项：整行文字 */
 .pic-opts.text{grid-template-columns:1fr;gap:8px;}
@@ -158,7 +187,8 @@
    高度先占住：批注出现、变多都不会挤动上面的图和下面的选项 */
 .pic-hints{
   display:flex;flex-direction:column;gap:8px;
-  height:112px;overflow-y:auto;overscroll-behavior:contain;
+  /* 高度跟着屏幕走：正常手机给足 196px，屏幕再矮就往下收，先保选项不被裁掉 */
+  height:clamp(140px, calc(100dvh - 610px), 196px);overflow:hidden;
 }
 .pic-hint{
   margin:0;padding:9px 12px;
@@ -174,14 +204,19 @@
   background:none;color:var(--ink-faint);
   font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:.22em;
 }
+/* 译文另起一行：比英文小一号、更淡，不抢英文的位置 */
+.pic-hint .ex-cn{
+  display:block;margin-top:5px;
+  font-size:.78rem;line-height:1.58;color:var(--ink-faint);
+}
 @keyframes picNote{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 
 /* 屏幕矮的时候（横屏、小屏）把图与选项一起收一点，别让第二排压到底栏下面 */
 @media (max-height:700px){
-  .pic-figure img{max-height:27vh;}
-  .pic-opt.word{min-height:62px;padding:15px 12px 10px;}
-  .pic-hint{padding:7px 10px;font-size:.76rem;line-height:1.55;}
-  .pic-hints{height:100px;}
+  .pic-figure img{max-height:20vh;}
+  .pic-opt.word{min-height:58px;padding:14px 12px 9px;}
+  .pic-hint{padding:7px 10px;font-size:.74rem;line-height:1.5;}
+  .pic-hints{height:clamp(120px, calc(100dvh - 470px), 156px);}
   .pic-wrap{gap:10px;}
   .pic-stage{gap:10px;}
 }

@@ -1,0 +1,204 @@
+{
+  "word": "train",
+  "ipaUK": "treɪn",
+  "ipaUS": "treɪn",
+  "pos": "n. · v.",
+  "gloss": "火车 · 训练",
+  "skin": {
+    "name": "火车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "train（火车）",
+    "origin": "沿轨道行驶的车",
+    "sense": "画面里火车停靠站台，旅客正在上下车"
+  },
+  "scene": {
+    "main": "一列火车停靠在站台旁，车门打开，旅客提着行李正在上下车",
+    "sub": "沿轨道行驶的车",
+    "template": "train",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "train",
+      "p": "/treɪn/",
+      "m": "火车"
+    },
+    {
+      "pos": "v.",
+      "w": "train",
+      "p": "/treɪn/",
+      "m": "训练"
+    },
+    {
+      "pos": "n.",
+      "w": "trainer",
+      "p": "/ˈtreɪnə/",
+      "m": "教练"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "车站"
+    },
+    {
+      "pos": "n.",
+      "w": "railway",
+      "p": "/ˈreɪlweɪ/",
+      "m": "铁路"
+    },
+    {
+      "pos": "n.",
+      "w": "training",
+      "p": "/ˈtreɪnɪŋ/",
+      "m": "训练"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by train",
+      "meaning": "乘火车"
+    },
+    {
+      "pattern": "take a train",
+      "meaning": "坐火车"
+    },
+    {
+      "pattern": "train station",
+      "meaning": "火车站"
+    },
+    {
+      "pattern": "catch a train",
+      "meaning": "赶火车"
+    },
+    {
+      "pattern": "miss the train",
+      "meaning": "错过火车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went to Beijing by {{w}}.",
+      "cn": "我们坐火车去了北京。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} arrives at six.",
+      "cn": "火车六点到站。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need to catch the {{w}}.",
+      "cn": "我得赶火车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s hard for the race.",
+      "cn": "她为比赛刻苦训练。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "by train 不加冠词",
+      "text": "乘火车用 by train。",
+      "wrong": "by a train to Beijing",
+      "right": "by train to Beijing"
+    },
+    {
+      "tip": "train 也可作训练",
+      "text": "训练是动词 train。",
+      "wrong": "train for the race",
+      "right": "train for the race"
+    },
+    {
+      "tip": "take a train 加冠词",
+      "text": "坐火车用 take a train。",
+      "wrong": "take train",
+      "right": "take a train"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "train",
+        "火车",
+        "by train"
+      ],
+      [
+        "bus",
+        "公交车",
+        "by bus"
+      ],
+      [
+        "station",
+        "车站",
+        "at the station"
+      ],
+      [
+        "railway",
+        "铁路",
+        "a railway line"
+      ],
+      [
+        "subway",
+        "地铁",
+        "by subway"
+      ]
+    ],
+    "chant": "火车 train，车站 station，铁路 railway，地铁 subway。"
+  },
+  "fills": [
+    {
+      "sentence": "We went to Beijing by ___.",
+      "answer": "train",
+      "hint": "火车"
+    },
+    {
+      "sentence": "The ___ arrives at six.",
+      "answer": "train",
+      "hint": "火车"
+    },
+    {
+      "sentence": "I need to catch the ___.",
+      "answer": "train",
+      "hint": "火车"
+    },
+    {
+      "sentence": "She ___s hard for the race.",
+      "answer": "trains",
+      "hint": "训练"
+    },
+    {
+      "sentence": "He took a ___ to work.",
+      "answer": "bus",
+      "hint": "公交车"
+    }
+  ],
+  "review": [
+    "复述火车停靠站台的画面",
+    "by train 不加冠词",
+    "train 也是训练",
+    "区分 train / station"
+  ],
+  "writeSample": "We went to Beijing by {{w}}."
+}
