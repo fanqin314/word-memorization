@@ -1,0 +1,205 @@
+{
+  "word": "wash",
+  "ipaUK": "wɒʃ",
+  "ipaUS": "wɑːʃ",
+  "pos": "v./n.",
+  "gloss": "洗",
+  "skin": {
+    "name": "水槽前洗手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wash（洗）",
+    "origin": "古英语 wascan 指\"洗\"",
+    "sense": "用水把脏东西冲掉"
+  },
+  "scene": {
+    "main": "水槽前一位女士弯着腰在水龙头下洗手，水哗哗流着，旁边有肥皂和毛巾，厨房干净明亮",
+    "sub": "用水冲掉手上的脏",
+    "template": "wash",
+    "labels": [
+      "sink",
+      "soap"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "wash",
+      "p": "/wɒʃ/",
+      "m": "洗"
+    },
+    {
+      "pos": "n.",
+      "w": "wash",
+      "p": "/wɒʃ/",
+      "m": "洗涤"
+    },
+    {
+      "pos": "n.",
+      "w": "washing machine",
+      "p": "洗衣机"
+    },
+    {
+      "pos": "n.",
+      "w": "washroom",
+      "p": "洗手间"
+    },
+    {
+      "pos": "adj.",
+      "w": "washable",
+      "p": "/ˈwɒʃəbl/",
+      "m": "可洗的"
+    },
+    {
+      "pos": "n.",
+      "w": "washcloth",
+      "p": "/ˈwɒʃklɒθ/",
+      "m": "毛巾"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wash your hands",
+      "meaning": "洗手"
+    },
+    {
+      "pattern": "wash clothes",
+      "meaning": "洗衣服"
+    },
+    {
+      "pattern": "wash up",
+      "meaning": "洗碗"
+    },
+    {
+      "pattern": "wash away",
+      "meaning": "冲走"
+    },
+    {
+      "pattern": "washroom",
+      "meaning": "洗手间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} your hands before eating.",
+      "cn": "吃饭前请洗手。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}es clothes on Sunday.",
+      "cn": "她周日洗衣服。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need to {{w}} up.",
+      "cn": "我要去洗碗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The rain will {{w}} the dust away.",
+      "cn": "雨会把灰尘冲走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wash up 是洗碗",
+      "text": "英式 wash up 指饭后洗碗。",
+      "wrong": "wash up 指洗脸",
+      "right": "wash up 指洗碗"
+    },
+    {
+      "tip": "wash 与 clean",
+      "text": "wash 是用水洗，clean 是弄干净。",
+      "wrong": "clean your hands with water",
+      "right": "wash your hands"
+    },
+    {
+      "tip": "washing machine 是洗衣机",
+      "text": "wash machine 不对。",
+      "wrong": "a wash machine",
+      "right": "a washing machine"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wash",
+        "洗（用水）",
+        "wash hands"
+      ],
+      [
+        "clean",
+        "清洁（去污）",
+        "clean the room"
+      ],
+      [
+        "shower",
+        "洗澡",
+        "take a shower"
+      ],
+      [
+        "bath",
+        "泡澡",
+        "have a bath"
+      ],
+      [
+        "dry",
+        "擦干",
+        "dry your hands"
+      ]
+    ],
+    "chant": "洗 wash，清洁 clean，淋浴 shower，泡澡 bath，擦干 dry。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ your hands.",
+      "answer": "wash",
+      "hint": "洗"
+    },
+    {
+      "sentence": "She ___es clothes on Sunday.",
+      "answer": "washes",
+      "hint": "洗"
+    },
+    {
+      "sentence": "I need to ___ up.",
+      "answer": "wash",
+      "hint": "洗碗"
+    },
+    {
+      "sentence": "This fabric is ___.",
+      "answer": "washable",
+      "hint": "可洗的"
+    },
+    {
+      "sentence": "Take a ___ after the game.",
+      "answer": "shower",
+      "hint": "洗澡"
+    }
+  ],
+  "review": [
+    "复述女士水槽前洗手的画面",
+    "记用水冲脏的本义",
+    "分清 wash / clean / shower",
+    "记住 wash up 洗碗"
+  ],
+  "writeSample": "Please {{w}} your hands before eating."
+}

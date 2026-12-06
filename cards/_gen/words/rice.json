@@ -1,0 +1,205 @@
+{
+  "word": "rice",
+  "ipaUK": "raɪs",
+  "ipaUS": "raɪs",
+  "pos": "n.",
+  "gloss": "米饭 · 大米",
+  "skin": {
+    "name": "炉前搅动大锅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "rice（米）",
+    "origin": "希腊语 oryza 指\"稻\"",
+    "sense": "去壳后煮着吃的谷物"
+  },
+  "scene": {
+    "main": "厨房里一位女士站在炉子前，用勺子搅动一口大锅，锅里冒着热气，旁边摆着碗筷，像在煮一大锅饭",
+    "sub": "锅里翻滚的米和热水",
+    "template": "rice",
+    "labels": [
+      "pot",
+      "kitchen"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rice",
+      "p": "/raɪs/",
+      "m": "米"
+    },
+    {
+      "pos": "n.",
+      "w": "rice bowl",
+      "p": "饭碗"
+    },
+    {
+      "pos": "n.",
+      "w": "rice cooker",
+      "p": "电饭煲"
+    },
+    {
+      "pos": "n.",
+      "w": "wheat",
+      "p": "/wiːt/",
+      "m": "小麦"
+    },
+    {
+      "pos": "n.",
+      "w": "cereal",
+      "p": "/ˈsɪəriəl/",
+      "m": "谷物"
+    },
+    {
+      "pos": "n.",
+      "w": "grain",
+      "p": "/ɡreɪn/",
+      "m": "谷粒"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bowl of rice",
+      "meaning": "一碗米饭"
+    },
+    {
+      "pattern": "cook rice",
+      "meaning": "煮饭"
+    },
+    {
+      "pattern": "fried rice",
+      "meaning": "炒饭"
+    },
+    {
+      "pattern": "rice cooker",
+      "meaning": "电饭煲"
+    },
+    {
+      "pattern": "brown rice",
+      "meaning": "糙米"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is cooking {{w}} in a big pot.",
+      "cn": "她在大锅里煮饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I had a bowl of {{w}} for lunch.",
+      "cn": "我午餐吃了一碗米饭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}}?",
+      "cn": "来点米饭吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Rice is a main food in Asia.",
+      "cn": "米是亚洲的主食。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rice 不可数",
+      "text": "\"一碗米饭\"是 a bowl of rice。",
+      "wrong": "a rice",
+      "right": "a bowl of rice"
+    },
+    {
+      "tip": "rice 是米不是面",
+      "text": "rice 是大米，wheat 是小麦。",
+      "wrong": "grow rice 麦子",
+      "right": "grow wheat"
+    },
+    {
+      "tip": "rice cooker 是电饭煲",
+      "text": "rice cooker 指做饭的电器。",
+      "wrong": "a rice cook 电饭煲",
+      "right": "a rice cooker"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rice",
+        "米饭／大米",
+        "a bowl of rice"
+      ],
+      [
+        "wheat",
+        "小麦",
+        "grow wheat"
+      ],
+      [
+        "cereal",
+        "谷物（食品）",
+        "breakfast cereal"
+      ],
+      [
+        "grain",
+        "谷粒",
+        "a grain of rice"
+      ],
+      [
+        "noodle",
+        "面条",
+        "a bowl of noodles"
+      ]
+    ],
+    "chant": "米饭 rice，小麦 wheat，谷物 cereal，谷粒 grain，面条 noodle。"
+  },
+  "fills": [
+    {
+      "sentence": "She is cooking ___ in a big pot.",
+      "answer": "rice",
+      "hint": "米饭"
+    },
+    {
+      "sentence": "I had a bowl of ___ for lunch.",
+      "answer": "rice",
+      "hint": "米饭"
+    },
+    {
+      "sentence": "Would you like some ___?",
+      "answer": "rice",
+      "hint": "米饭"
+    },
+    {
+      "sentence": "They grow ___ in the fields.",
+      "answer": "wheat",
+      "hint": "小麦"
+    },
+    {
+      "sentence": "There is a grain of ___ on the table.",
+      "answer": "rice",
+      "hint": "米"
+    }
+  ],
+  "review": [
+    "复述炉前搅动大锅的画面",
+    "记去壳谷物本义",
+    "分清 rice / wheat / cereal",
+    "记住 rice 不可数"
+  ],
+  "writeSample": "She is cooking {{w}} in a big pot."
+}

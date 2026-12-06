@@ -116,17 +116,52 @@ function picModeLabel(){
 }
 function picHeadHtml(list){
   const total = list.length;
-  /* 单题模式的模式名已经在左边标签里，再写一遍就重复了；只有混合模式需要走题序 */
   const step = picMode === 'mix'
     ? '<span class="pic-step">' + PIC_STEP_LABEL[picStep] + ' · ' + (picStep + 1) + '/' + PIC_MIX + '</span>'
-    : '<span class="pic-step"></span>';
+    : '';
   const done = picMode === 'mix' ? (picIdx + (picStep + 1) / PIC_MIX) / total : (picIdx + 1) / total;
-  return '<div class="pic-head">' +
+  return '<div class="pic-meta-row">' +
       '<span class="pm-tag">' + picModeLabel() + '</span>' +
       step +
       '<span class="pic-pos">' + (picIdx + 1) + '<i>/</i>' + total + '</span>' +
     '</div>' +
     '<div class="pic-prog"><i style="width:' + Math.round(done * 100) + '%"></i></div>';
+}
+/* 题头塞进顶栏中间那一格，不再单独占一行 */
+function picPaintHead(list){
+  const box = document.getElementById('picMeta');
+  if(box) box.innerHTML = picHeadHtml(list);
+}
+
+/* 例句：拿词库里的填空题还原成完整句子；没有就退回意象句 */
+function picExample(w){
+  const qa = w.q && w.q[0];
+  if(qa && qa.q){
+    return String(qa.q)
+      .replace(/<span class="first-letter">[^<]*<\/span>\s*<span class="qz-blank"><\/span>/g, w.word)
+      .replace(/<[^>]+>/g, '')
+      .trim();
+  }
+  return String(w.scene || '').replace(/^[^=]*=\s*/, '').trim();
+}
+/* 错一次给例句，错两次再加意象描述；看词选图/英文选意不给提示 */
+function picPaintHints(){
+  const box = document.getElementById('picHints');
+  if(!box) return;
+  const q = picCur;
+  if(!q || q.type !== 'word' || !picWrong){ box.innerHTML = ''; return; }
+  let html = '';
+  if(picWrong >= 1){
+    const ex = picExample(q.w);
+    /* 看图选词时答案就是这个词，例句里要挖空，否则等于把答案念出来 */
+    const masked = ex ? ex.replace(new RegExp('\\b' + q.w.word + '\\b', 'gi'), '＿＿') : '';
+    if(masked) html += '<p class="pic-hint"><b>例句</b>' + esc(masked) + '</p>';
+  }
+  if(picWrong >= 2){
+    const sc = String(q.w.scene || '').replace(/^[^=]*=\s*/, '').trim();
+    if(sc) html += '<p class="pic-hint"><b>画面</b>' + esc(sc) + '</p>';
+  }
+  box.innerHTML = html;
 }
 
 function picHost(){
@@ -146,11 +181,11 @@ function renderPic(){
     '<button class="pic-opt ' + q.kind + '" type="button" data-pic-opt="' + i + '">' + o.html + '</button>'
   ).join('');
   host.innerHTML = '<div class="pic-wrap">' +
-      picHeadHtml(list) +
-      '<p class="pic-kicker">' + q.head + '</p>' +
       q.body +
       '<div class="pic-opts ' + q.kind + '">' + opts + '</div>' +
+      '<div class="pic-hints" id="picHints"></div>' +
     '</div>';
+  picPaintHead(list);
   const main = document.querySelector('.main');
   if(main) main.scrollTop = 0;
 }
@@ -160,34 +195,43 @@ function picChoose(i){
   /* 必须用屏幕上这道题的选项顺序判题；重新生成会洗牌，导致对错错位 */
   const q = picCur;
   if(!q) return;
-  picAnswered = true;
   const pick = q.opts[i];
   if(!pick) return;
-  q.opts.forEach((o, k) => {
-    const el = document.querySelector('[data-pic-opt="' + k + '"]');
-    if(!el) return;
-    if(o.correct) el.classList.add('ok');
-    else if(k === i) el.classList.add('bad');
-    el.disabled = true;
-  });
-  const token = q;
+  picAnswered = true;
+  const el = document.querySelector('[data-pic-opt="' + i + '"]');
+  document.querySelectorAll('[data-pic-opt]').forEach(b => { b.disabled = true; });
   clearTimeout(picTimer);
+
   if(pick.correct){
+    if(el) el.classList.add('ok');
     picWrong = 0;
     sfxPlay('rate2');
+    picPaintHints();
     picTimer = setTimeout(() => {
-      if(picCur === token && picAnswered) picAdvance();
+      if(picCur === q && picAnswered) picAdvance();
     }, 620);
     return;
   }
+
+  /* 只把点错的这个变红，不标出正确答案 */
+  if(el) el.classList.add('bad');
   sfxPlay('rate0');
   picWrong++;
-  /* 答错不给提示、不给按钮：同一题重来；连错三次才把单词卡摊开 */
+  picPaintHints();
+
+  if(picWrong >= 3){
+    picTimer = setTimeout(() => {
+      if(picCur === q) picShowCardPage(q.w);
+    }, 700);
+    return;
+  }
+  /* 红标撤掉、题目留在原地重新可选，直到答对 */
   picTimer = setTimeout(() => {
-    if(picCur !== token || !picAnswered) return;
-    if(picWrong >= 3) picShowCard(q.w);
-    else { picAnswered = false; renderPic(); }
-  }, 720);
+    if(picCur !== q) return;
+    if(el) el.classList.remove('bad');
+    document.querySelectorAll('[data-pic-opt]').forEach(b => { b.disabled = false; });
+    picAnswered = false;
+  }, 900);
 }
 
 function picAdvance(){
@@ -203,29 +247,27 @@ function picAdvance(){
   renderPic();
 }
 
-/* 连错三次：把这张卡的图、词、音标、场景和释义摊开看一眼 */
-function picShowCard(w){
+/* 连错三次：直接摊开这个词的 HTML 单词卡，返回后重做这道题 */
+function picShowCardPage(w){
   picCloseCard();
-  const sheet = document.createElement('div');
-  sheet.className = 'pic-sheet';
-  sheet.id = 'picSheet';
-  sheet.innerHTML =
-    '<div class="ps-mask" data-ps-close></div>' +
-    '<div class="ps-panel" role="dialog" aria-label="' + esc(w.word) + ' 单词卡">' +
-      '<div class="ps-figure"><img src="img/atlas/' + w.word + '.webp" alt="" decoding="async"></div>' +
-      '<div class="ps-word"><b>' + esc(w.word) + '</b><span class="ipa">/' + esc(picIpa(w)) + '/</span></div>' +
-      '<p class="ps-gloss">' + esc(w.gloss) + '</p>' +
-      (w.scene ? '<p class="ps-scene">' + esc(String(w.scene).replace(/^[^=]*=\s*/, '')) + '</p>' : '') +
-      '<button class="ps-close" id="picSheetClose" type="button">看完了，重做这道题</button>' +
-    '</div>';
-  document.body.appendChild(sheet);
+  const src = '../' + (w.file || ('cards/' + w.word.charAt(0).toLowerCase() + '/' + w.word + '.html'));
+  const box = document.createElement('div');
+  box.className = 'pic-card';
+  box.id = 'picCard';
+  box.innerHTML =
+    '<div class="pc-bar">' +
+      '<button class="pc-back" id="picCardBack" type="button">‹ 返回重做</button>' +
+      '<span class="pc-word">' + esc(w.word) + '</span>' +
+    '</div>' +
+    '<iframe src="' + src + '" title="' + esc(w.word) + ' 单词卡"></iframe>';
+  document.body.appendChild(box);
   sfxPlay('panelOpen');
 }
 function picCloseCard(){
-  const sheet = document.getElementById('picSheet');
-  if(sheet) sheet.remove();
+  const box = document.getElementById('picCard');
+  if(box) box.remove();
 }
-/* 关掉单词卡后回到同一道题，直到答对为止 */
+/* 关掉单词卡后回到同一道题，选项重新洗一遍 */
 function picRetrySame(){
   picCloseCard();
   picWrong = 0;
@@ -241,7 +283,7 @@ document.addEventListener('click', (e) => {
     picChoose(parseInt(opt.dataset.picOpt, 10));
     return;
   }
-  if(e.target.closest('#picSheetClose') || e.target.closest('.ps-mask')){
+  if(e.target.closest('#picCardBack')){
     e.preventDefault();
     picRetrySame();
   }

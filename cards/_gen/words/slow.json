@@ -1,0 +1,207 @@
+{
+  "word": "slow",
+  "ipaUK": "sləʊ",
+  "ipaUS": "sloʊ",
+  "pos": "adj.",
+  "gloss": "慢的",
+  "skin": {
+    "name": "路边慢行的乌龟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "slow（慢）",
+    "origin": "古英语 slāw 指\"迟缓\"",
+    "sense": "动作慢、速度低"
+  },
+  "scene": {
+    "main": "花园小路边一只乌龟慢慢爬着，背上有花纹，旁边是石头和低矮植物，阳光洒在草叶上",
+    "sub": "一点点往前挪的慢",
+    "template": "slow",
+    "labels": [
+      "turtle",
+      "path"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "slow",
+      "p": "/sləʊ/",
+      "m": "慢的"
+    },
+    {
+      "pos": "adv.",
+      "w": "slowly",
+      "p": "/ˈsləʊli/",
+      "m": "慢慢地"
+    },
+    {
+      "pos": "v.",
+      "w": "slow",
+      "p": "/sləʊ/",
+      "m": "放慢"
+    },
+    {
+      "pos": "n.",
+      "w": "slowness",
+      "p": "/ˈsləʊnəs/",
+      "m": "缓慢"
+    },
+    {
+      "pos": "adj.",
+      "w": "sluggish",
+      "p": "/ˈslʌɡɪʃ/",
+      "m": "迟缓的"
+    },
+    {
+      "pos": "v.",
+      "w": "slowdown",
+      "p": "/ˈsləʊdaʊn/",
+      "m": "减速"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a slow walk",
+      "meaning": "慢慢走"
+    },
+    {
+      "pattern": "slow down",
+      "meaning": "放慢"
+    },
+    {
+      "pattern": "a slow train",
+      "meaning": "慢车"
+    },
+    {
+      "pattern": "slowly but surely",
+      "meaning": "稳稳地慢"
+    },
+    {
+      "pattern": "be slow to act",
+      "meaning": "行动迟缓"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The turtle is very {{w}}.",
+      "cn": "乌龟很慢。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} down a little.",
+      "cn": "请慢一点。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He speaks {{w}}.",
+      "cn": "他说得很慢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bus is {{w}} today.",
+      "cn": "公交今天很慢。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "slow 可作副词",
+      "text": "slowly 是副词，但口语 go slow 也用 slow。",
+      "wrong": "He walks slow 正式",
+      "right": "He walks slowly"
+    },
+    {
+      "tip": "slow down 是放慢",
+      "text": "slow down 表减速。",
+      "wrong": "slow up 表减速",
+      "right": "slow down"
+    },
+    {
+      "tip": "be slow at 与 slow to",
+      "text": "be slow at sth. 不擅长，be slow to do 迟迟不做。",
+      "wrong": "slow at doing",
+      "right": "slow to do"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "slow",
+        "慢的",
+        "a slow walk"
+      ],
+      [
+        "fast",
+        "快的",
+        "a fast car"
+      ],
+      [
+        "quick",
+        "快的",
+        "a quick answer"
+      ],
+      [
+        "gradual",
+        "逐渐的",
+        "a gradual change"
+      ],
+      [
+        "rapid",
+        "迅速的",
+        "rapid growth"
+      ]
+    ],
+    "chant": "慢 slow，快 fast，迅速 quick，逐渐 gradual，飞快 rapid。"
+  },
+  "fills": [
+    {
+      "sentence": "The turtle is very ___.",
+      "answer": "slow",
+      "hint": "慢的"
+    },
+    {
+      "sentence": "Please ___ down.",
+      "answer": "slow",
+      "hint": "放慢"
+    },
+    {
+      "sentence": "He speaks ___.",
+      "answer": "slowly",
+      "hint": "慢慢地"
+    },
+    {
+      "sentence": "The train is ___ today.",
+      "answer": "slow",
+      "hint": "慢的"
+    },
+    {
+      "sentence": "There was a ___ in sales.",
+      "answer": "slowdown",
+      "hint": "减速"
+    }
+  ],
+  "review": [
+    "复述乌龟路边慢爬的画面",
+    "记迟缓本义",
+    "分清 slow / quick / gradual",
+    "记住 slow down"
+  ],
+  "writeSample": "Beside a garden path a turtle crawls slowly along, patterned shell on its back, low plants and stones around it in the sun."
+}

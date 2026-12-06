@@ -1,0 +1,8 @@
+'use strict';
+const { hero } = require('../hero-kit');
+
+module.exports = hero({
+  word: 'history',
+  art: 'grid',
+  letters: { preset: 'tilt', colors: ["#7A4A5A","#A8793C","#4E6A62"] }
+});

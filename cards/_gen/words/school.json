@@ -1,0 +1,207 @@
+{
+  "word": "school",
+  "ipaUK": "skuːl",
+  "ipaUS": "skuːl",
+  "pos": "n.",
+  "gloss": "学校",
+  "skin": {
+    "name": "教室里学生听讲",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "school（学校）",
+    "origin": "希腊语 schole 指\"闲暇、讲学\"",
+    "sense": "传授知识的地方"
+  },
+  "scene": {
+    "main": "教室里一位老师站在前方指着屏幕讲解，学生们坐在课桌前听讲，有黑板、地图和地球仪",
+    "sub": "教学生知识的地方",
+    "template": "school",
+    "labels": [
+      "teacher",
+      "classroom"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə(r)/",
+      "m": "老师"
+    },
+    {
+      "pos": "n.",
+      "w": "classroom",
+      "p": "/ˈklɑːsruːm/",
+      "m": "教室"
+    },
+    {
+      "pos": "n.",
+      "w": "scholar",
+      "p": "/ˈskɒlə(r)/",
+      "m": "学者"
+    },
+    {
+      "pos": "n.",
+      "w": "preschool",
+      "p": "/ˈpriːskuːl/",
+      "m": "幼儿园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to school",
+      "meaning": "上学"
+    },
+    {
+      "pattern": "at school",
+      "meaning": "在学校"
+    },
+    {
+      "pattern": "school bus",
+      "meaning": "校车"
+    },
+    {
+      "pattern": "after school",
+      "meaning": "放学后"
+    },
+    {
+      "pattern": "school work",
+      "meaning": "学业"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} starts at eight.",
+      "cn": "学校八点开始上课。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I walk to {{w}} every day.",
+      "cn": "我每天走路上学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "See you at {{w}}.",
+      "cn": "学校见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We have a new {{w}} building.",
+      "cn": "我们有一座新校舍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to school 不加冠词",
+      "text": "\"上学\"是 go to school，指功能。",
+      "wrong": "go to the school 指去那栋楼",
+      "right": "go to school"
+    },
+    {
+      "tip": "at school 是在校",
+      "text": "at school 指在上学。",
+      "wrong": "in the school 指在楼里",
+      "right": "at school"
+    },
+    {
+      "tip": "school 也可指学院",
+      "text": "a law school 法学院。",
+      "wrong": "a school 可数",
+      "right": "a school"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "school",
+        "学校（中小学）",
+        "go to school"
+      ],
+      [
+        "college",
+        "大学（学院）",
+        "go to college"
+      ],
+      [
+        "university",
+        "大学",
+        "a university"
+      ],
+      [
+        "classroom",
+        "教室",
+        "in the classroom"
+      ],
+      [
+        "institute",
+        "学院／机构",
+        "an institute"
+      ]
+    ],
+    "chant": "学校 school，学院 college，大学 university，教室 classroom，机构 institute。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ starts at eight.",
+      "answer": "school",
+      "hint": "学校"
+    },
+    {
+      "sentence": "I walk to ___ every day.",
+      "answer": "school",
+      "hint": "上学"
+    },
+    {
+      "sentence": "See you at ___.",
+      "answer": "school",
+      "hint": "学校"
+    },
+    {
+      "sentence": "There are thirty students in the ___.",
+      "answer": "classroom",
+      "hint": "教室"
+    },
+    {
+      "sentence": "She goes to ___ next year.",
+      "answer": "university",
+      "hint": "大学"
+    }
+  ],
+  "review": [
+    "复述教室老师讲解学生听讲的画面",
+    "记讲学之地本义",
+    "分清 school / college / university",
+    "记住 go to school 不加冠词"
+  ],
+  "writeSample": "The {{w}} starts at eight."
+}

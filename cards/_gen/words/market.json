@@ -1,0 +1,207 @@
+{
+  "word": "market",
+  "ipaUK": "ˈmɑːkɪt",
+  "ipaUS": "ˈmɑːrkɪt",
+  "pos": "n.",
+  "gloss": "市场",
+  "skin": {
+    "name": "热闹的蔬果摊位",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "market（市场）",
+    "origin": "拉丁语 mercatus 指\"买卖\"",
+    "sense": "做买卖的地方"
+  },
+  "scene": {
+    "main": "露天的市场里一排蔬果摊位，摊主站在摊后招呼，顾客挑拣水果，棚顶是彩色遮阳布，人声热闹",
+    "sub": "大家买卖东西的地方",
+    "template": "market",
+    "labels": [
+      "stalls",
+      "fruits"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "market",
+      "p": "/ˈmɑːkɪt/",
+      "m": "市场"
+    },
+    {
+      "pos": "n.",
+      "w": "supermarket",
+      "p": "/ˈsuːpəmɑːkɪt/",
+      "m": "超市"
+    },
+    {
+      "pos": "v.",
+      "w": "market",
+      "p": "/ˈmɑːkɪt/",
+      "m": "营销"
+    },
+    {
+      "pos": "n.",
+      "w": "merchant",
+      "p": "/ˈmɜːtʃənt/",
+      "m": "商人"
+    },
+    {
+      "pos": "n.",
+      "w": "commerce",
+      "p": "/ˈkɒmɜːs/",
+      "m": "商业"
+    },
+    {
+      "pos": "n.",
+      "w": "marketplace",
+      "p": "/ˈmɑːkɪtpleɪs/",
+      "m": "集市"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the market",
+      "meaning": "在市场上"
+    },
+    {
+      "pattern": "go to market",
+      "meaning": "去市场"
+    },
+    {
+      "pattern": "market price",
+      "meaning": "市价"
+    },
+    {
+      "pattern": "farmers market",
+      "meaning": "农贸市场"
+    },
+    {
+      "pattern": "market research",
+      "meaning": "市场调研"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We bought fruit at the {{w}}.",
+      "cn": "我们在市场买了水果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is very busy today.",
+      "cn": "市场今天很热闹。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Meet me at the {{w}}.",
+      "cn": "在市场见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Prices change with the {{w}}.",
+      "cn": "价格随市场变化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "market 与 supermarket",
+      "text": "market 是露天集市，supermarket 是超市。",
+      "wrong": "buy food at supermarket 口语",
+      "right": "buy food at the market"
+    },
+    {
+      "tip": "at the market 用 the",
+      "text": "\"在市场上\"是 at the market。",
+      "wrong": "at market 泛指",
+      "right": "at the market"
+    },
+    {
+      "tip": "market 也可作动词",
+      "text": "market a product 指营销产品。",
+      "wrong": "market a product 卖产品",
+      "right": "market a product 营销"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "market",
+        "集市（露天）",
+        "at the market"
+      ],
+      [
+        "supermarket",
+        "超市",
+        "in the supermarket"
+      ],
+      [
+        "shop",
+        "商店",
+        "a small shop"
+      ],
+      [
+        "mall",
+        "购物中心",
+        "at the mall"
+      ],
+      [
+        "store",
+        "商店（美式）",
+        "a store"
+      ]
+    ],
+    "chant": "市场 market，超市 supermarket，商店 shop，商场 mall，店铺 store。"
+  },
+  "fills": [
+    {
+      "sentence": "We bought fruit at the ___.",
+      "answer": "market",
+      "hint": "市场"
+    },
+    {
+      "sentence": "She works in a ___.",
+      "answer": "supermarket",
+      "hint": "超市"
+    },
+    {
+      "sentence": "The ___ is busy today.",
+      "answer": "market",
+      "hint": "市场"
+    },
+    {
+      "sentence": "Prices change with the ___.",
+      "answer": "market",
+      "hint": "市场"
+    },
+    {
+      "sentence": "They ___ the new product well.",
+      "answer": "marketed",
+      "hint": "营销"
+    }
+  ],
+  "review": [
+    "复述蔬果摊位热闹的画面",
+    "记做买卖之地的本义",
+    "分清 market / supermarket / shop",
+    "记住 at the market"
+  ],
+  "writeSample": "At an outdoor market rows of fruit and vegetable stalls line the way, vendors calling out, customers picking produce under colorful awnings."
+}

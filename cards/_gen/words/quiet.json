@@ -1,0 +1,207 @@
+{
+  "word": "quiet",
+  "ipaUK": "ˈkwaɪət",
+  "ipaUS": "ˈkwaɪət",
+  "pos": "adj.",
+  "gloss": "安静的",
+  "skin": {
+    "name": "沙发上安静看书",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "quiet（安静）",
+    "origin": "拉丁语 quietus 指\"静止的\"",
+    "sense": "没有声音的状态"
+  },
+  "scene": {
+    "main": "客厅沙发上一位女士低头安静地看书，旁边有人站着轻轻说话，屋子里光线柔和，一切都很平静",
+    "sub": "没有喧闹、轻轻的",
+    "template": "quiet",
+    "labels": [
+      "book",
+      "sofa"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    },
+    {
+      "pos": "n.",
+      "w": "quietness",
+      "p": "/ˈkwaɪətnəs/",
+      "m": "安静"
+    },
+    {
+      "pos": "adv.",
+      "w": "quietly",
+      "p": "/ˈkwaɪətli/",
+      "m": "安静地"
+    },
+    {
+      "pos": "v.",
+      "w": "quieten",
+      "p": "/ˈkwaɪətn/",
+      "m": "使安静"
+    },
+    {
+      "pos": "adj.",
+      "w": "silent",
+      "p": "/ˈsaɪlənt/",
+      "m": "沉默的"
+    },
+    {
+      "pos": "n.",
+      "w": "silence",
+      "p": "/ˈsaɪləns/",
+      "m": "寂静"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be quiet",
+      "meaning": "安静"
+    },
+    {
+      "pattern": "keep quiet",
+      "meaning": "保持安静"
+    },
+    {
+      "pattern": "a quiet room",
+      "meaning": "安静的房间"
+    },
+    {
+      "pattern": "quietly",
+      "meaning": "安静地"
+    },
+    {
+      "pattern": "in a quiet voice",
+      "meaning": "轻声地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please be {{w}} in the library.",
+      "cn": "图书馆里请安静。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She read the book {{w}}.",
+      "cn": "她安静地读书。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The room was very {{w}}.",
+      "cn": "房间很安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spoke in a {{w}} voice.",
+      "cn": "他轻声说话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "quiet 与 quite 拼写",
+      "text": "quiet 是安静，quite 是相当。",
+      "wrong": "quite room 安静的房间",
+      "right": "quiet room"
+    },
+    {
+      "tip": "quietly 是副词",
+      "text": "\"安静地\"是 quietly。",
+      "wrong": "read quiet",
+      "right": "read quietly"
+    },
+    {
+      "tip": "be quiet 是祈使",
+      "text": "Be quiet! 叫人安静。",
+      "wrong": "Quiet! 也可",
+      "right": "Be quiet!"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "quiet",
+        "安静的（小声）",
+        "be quiet"
+      ],
+      [
+        "silent",
+        "沉默的（不出声）",
+        "stay silent"
+      ],
+      [
+        "calm",
+        "平静的",
+        "a calm sea"
+      ],
+      [
+        "still",
+        "静止的",
+        "sit still"
+      ],
+      [
+        "noisy",
+        "吵闹的",
+        "a noisy room"
+      ]
+    ],
+    "chant": "安静 quiet，沉默 silent，平静 calm，静止 still，吵闹 noisy。"
+  },
+  "fills": [
+    {
+      "sentence": "Please be ___ in class.",
+      "answer": "quiet",
+      "hint": "安静"
+    },
+    {
+      "sentence": "She read ___.",
+      "answer": "quietly",
+      "hint": "安静地"
+    },
+    {
+      "sentence": "The room was very ___.",
+      "answer": "quiet",
+      "hint": "安静的"
+    },
+    {
+      "sentence": "He stayed ___.",
+      "answer": "silent",
+      "hint": "沉默"
+    },
+    {
+      "sentence": "It is a ___ day.",
+      "answer": "quite",
+      "hint": "相当"
+    }
+  ],
+  "review": [
+    "复述女士安静看书的画面",
+    "记静止无声明本义",
+    "分清 quiet / silent / calm",
+    "记住 quiet 与 quite 区别"
+  ],
+  "writeSample": "On a living-room sofa a woman reads a book quietly, another person standing nearby speaking softly, gentle light filling the room."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "house",
+  "ipaUK": "haʊs",
+  "ipaUS": "haʊs",
+  "pos": "n.",
+  "gloss": "房子",
+  "skin": {
+    "name": "红顶白墙小屋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "house（房子）",
+    "origin": "古英语 hūs 指\"住所\"",
+    "sense": "供人居住的建筑"
+  },
+  "scene": {
+    "main": "一栋红顶白墙的两层小屋立在花园里，门口站着几个人，窗台有花盆，小路通向大门，阳光明亮",
+    "sub": "供人居住的那栋建筑",
+    "template": "house",
+    "labels": [
+      "garden",
+      "door"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "house",
+      "p": "/haʊs/",
+      "m": "房子"
+    },
+    {
+      "pos": "n.",
+      "w": "home",
+      "p": "/həʊm/",
+      "m": "家"
+    },
+    {
+      "pos": "n.",
+      "w": "household",
+      "p": "/ˈhaʊshəʊld/",
+      "m": "家庭"
+    },
+    {
+      "pos": "n.",
+      "w": "housework",
+      "p": "/ˈhaʊswɜːk/",
+      "m": "家务"
+    },
+    {
+      "pos": "n.",
+      "w": "greenhouse",
+      "p": "/ˈɡriːnhaʊs/",
+      "m": "温室"
+    },
+    {
+      "pos": "n.",
+      "w": "warehouse",
+      "p": "/ˈweəhaʊs/",
+      "m": "仓库"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a big house",
+      "meaning": "大房子"
+    },
+    {
+      "pattern": "at home",
+      "meaning": "在家"
+    },
+    {
+      "pattern": "housework",
+      "meaning": "家务"
+    },
+    {
+      "pattern": "move house",
+      "meaning": "搬家"
+    },
+    {
+      "pattern": "the White House",
+      "meaning": "白宫"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in a red-roofed {{w}}.",
+      "cn": "他们住在红顶房里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I help with {{w}}work on weekends.",
+      "cn": "我周末帮忙做家务。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Welcome to our {{w}}.",
+      "cn": "欢迎来我们家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a garden behind the {{w}}.",
+      "cn": "房子后面有个花园。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "house 是建筑，home 是家",
+      "text": "house 是房子建筑，home 是有归属感的家。",
+      "wrong": "go to house 回家",
+      "right": "go home"
+    },
+    {
+      "tip": "at home 不加冠词",
+      "text": "\"在家\"是 at home。",
+      "wrong": "at the home",
+      "right": "at home"
+    },
+    {
+      "tip": "house 复数 houses",
+      "text": "houses 读 /ˈhaʊzɪz/。",
+      "wrong": "houses 发音像 house s",
+      "right": "houses"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "house",
+        "房子（建筑）",
+        "a big house"
+      ],
+      [
+        "home",
+        "家（归属）",
+        "go home"
+      ],
+      [
+        "building",
+        "建筑物",
+        "a tall building"
+      ],
+      [
+        "apartment",
+        "公寓",
+        "an apartment"
+      ],
+      [
+        "flat",
+        "公寓（英式）",
+        "a flat"
+      ]
+    ],
+    "chant": "房子 house，家 home，建筑 building，公寓 apartment，英式公寓 flat。"
+  },
+  "fills": [
+    {
+      "sentence": "They live in a red-roofed ___.",
+      "answer": "house",
+      "hint": "房子"
+    },
+    {
+      "sentence": "I do ___work on weekends.",
+      "answer": "house",
+      "hint": "家务"
+    },
+    {
+      "sentence": "Welcome to our ___.",
+      "answer": "home",
+      "hint": "家"
+    },
+    {
+      "sentence": "She lives in an ___.",
+      "answer": "apartment",
+      "hint": "公寓"
+    },
+    {
+      "sentence": "There is a garden behind the ___.",
+      "answer": "house",
+      "hint": "房子"
+    }
+  ],
+  "review": [
+    "复述红顶白墙小屋的画面",
+    "记供人居住建筑本义",
+    "分清 house / home / apartment",
+    "记住 at home 不加冠词"
+  ],
+  "writeSample": "A two-story house with a red roof and white walls stands in a garden, people at the door, flower boxes on the sills, a path leading in."
+}

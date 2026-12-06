@@ -1,0 +1,207 @@
+{
+  "word": "flower",
+  "ipaUK": "ˈflaʊə(r)",
+  "ipaUS": "ˈflaʊər",
+  "pos": "n.",
+  "gloss": "花",
+  "skin": {
+    "name": "黄花上的蜜蜂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "flower（花）",
+    "origin": "拉丁语 flos 指\"花\"",
+    "sense": "植物开出的漂亮部分"
+  },
+  "scene": {
+    "main": "一朵黄色的大花在阳光下开放，花瓣舒展，一只蜜蜂停在花心上采蜜，绿叶衬在旁边",
+    "sub": "招来蜜蜂的漂亮部分",
+    "template": "flower",
+    "labels": [
+      "bee",
+      "petals"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "flower",
+      "p": "/ˈflaʊə(r)/",
+      "m": "花"
+    },
+    {
+      "pos": "n.",
+      "w": "flour",
+      "p": "/ˈflaʊə(r)/",
+      "m": "面粉（同音）"
+    },
+    {
+      "pos": "v.",
+      "w": "flourish",
+      "p": "/ˈflʌrɪʃ/",
+      "m": "繁荣"
+    },
+    {
+      "pos": "n.",
+      "w": "flowerbed",
+      "p": "/ˈflaʊəbed/",
+      "m": "花坛"
+    },
+    {
+      "pos": "n.",
+      "w": "wildflower",
+      "p": "/ˈwaɪldflaʊə(r)/",
+      "m": "野花"
+    },
+    {
+      "pos": "n.",
+      "w": "bouquet",
+      "p": "/buˈkeɪ/",
+      "m": "花束"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a flower",
+      "meaning": "一朵花"
+    },
+    {
+      "pattern": "wild flowers",
+      "meaning": "野花"
+    },
+    {
+      "pattern": "flower garden",
+      "meaning": "花园"
+    },
+    {
+      "pattern": "pick flowers",
+      "meaning": "摘花"
+    },
+    {
+      "pattern": "flower pot",
+      "meaning": "花盆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A bee is on the yellow {{w}}.",
+      "cn": "蜜蜂停在黄花上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought a bouquet of {{w}}.",
+      "cn": "她买了一束花。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Don't pick the {{w}}.",
+      "cn": "别摘花。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Spring brings many {{w}}.",
+      "cn": "春天带来很多花。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "flower 与 flour 同音不同义",
+      "text": "flower 是花，flour 是面粉。",
+      "wrong": "add flower to the cake",
+      "right": "add flour to the cake"
+    },
+    {
+      "tip": "一朵花用 a flower",
+      "text": "a flower。",
+      "wrong": "a flower 泛指",
+      "right": "a flower"
+    },
+    {
+      "tip": "flower 可数",
+      "text": "很多花 many flowers。",
+      "wrong": "many flower",
+      "right": "many flowers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "flower",
+        "花（植物）",
+        "a yellow flower"
+      ],
+      [
+        "bloom",
+        "开花（状态）",
+        "in bloom"
+      ],
+      [
+        "blossom",
+        "花朵（果树）",
+        "cherry blossom"
+      ],
+      [
+        "plant",
+        "植物",
+        "a green plant"
+      ],
+      [
+        "flour",
+        "面粉",
+        "a bag of flour"
+      ]
+    ],
+    "chant": "花 flower，开花 bloom，果树花 blossom，植物 plant，面粉 flour。"
+  },
+  "fills": [
+    {
+      "sentence": "A bee is on the yellow ___.",
+      "answer": "flower",
+      "hint": "花"
+    },
+    {
+      "sentence": "She bought a bouquet of ___.",
+      "answer": "flowers",
+      "hint": "花"
+    },
+    {
+      "sentence": "Don't pick the ___.",
+      "answer": "flowers",
+      "hint": "花"
+    },
+    {
+      "sentence": "We need ___ to make bread.",
+      "answer": "flour",
+      "hint": "面粉"
+    },
+    {
+      "sentence": "The cherry ___ is beautiful.",
+      "answer": "blossom",
+      "hint": "花"
+    }
+  ],
+  "review": [
+    "复述黄花上蜜蜂采蜜的画面",
+    "记植物漂亮部分本义",
+    "分清 flower / flour / blossom",
+    "记住 flower 可数"
+  ],
+  "writeSample": "A large yellow flower opens in the sun, its petals spread wide, a bee busy at the center with green leaves behind."
+}

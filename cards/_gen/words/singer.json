@@ -1,0 +1,206 @@
+{
+  "word": "singer",
+  "ipaUK": "ˈsɪŋə(r)",
+  "ipaUS": "ˈsɪŋər",
+  "pos": "n.",
+  "gloss": "歌手",
+  "skin": {
+    "name": "舞台上唱歌的人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "sing（唱）+ -er（人）",
+    "origin": "唱歌的人",
+    "sense": "以唱为业的人"
+  },
+  "scene": {
+    "main": "舞台聚光灯下一位女士握着话筒唱歌，旁边有两位伴唱，深色幕布衬着，姿态投入",
+    "sub": "用嗓子唱给人听的人",
+    "template": "singer",
+    "labels": [
+      "microphone",
+      "stage"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "singer",
+      "p": "/ˈsɪŋə(r)/",
+      "m": "歌手"
+    },
+    {
+      "pos": "v.",
+      "w": "sing",
+      "p": "/sɪŋ/",
+      "m": "唱"
+    },
+    {
+      "pos": "n.",
+      "w": "song",
+      "p": "/sɒŋ/",
+      "m": "歌曲"
+    },
+    {
+      "pos": "n.",
+      "w": "singing",
+      "p": "/ˈsɪŋɪŋ/",
+      "m": "歌唱"
+    },
+    {
+      "pos": "n.",
+      "w": "singer-songwriter",
+      "p": "创作歌手"
+    },
+    {
+      "pos": "n.",
+      "w": "choir",
+      "p": "/ˈkwaɪə(r)/",
+      "m": "合唱团"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a famous singer",
+      "meaning": "著名歌手"
+    },
+    {
+      "pattern": "a pop singer",
+      "meaning": "流行歌手"
+    },
+    {
+      "pattern": "singer and songwriter",
+      "meaning": "创作歌手"
+    },
+    {
+      "pattern": "lead singer",
+      "meaning": "主唱"
+    },
+    {
+      "pattern": "a good singer",
+      "meaning": "好歌手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a famous {{w}}.",
+      "cn": "她是著名歌手。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He wants to be a {{w}}.",
+      "cn": "他想当歌手。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} sang beautifully.",
+      "cn": "歌手唱得很美。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We enjoyed the {{w}} on stage.",
+      "cn": "我们欣赏了台上的歌手。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "singer 是唱歌的人",
+      "text": "sing 是唱，singer 是歌手。",
+      "wrong": "She is a sing.",
+      "right": "She is a singer."
+    },
+    {
+      "tip": "sing 过去式 sang",
+      "text": "sing-sang-sung。",
+      "wrong": "singed 拼写错",
+      "right": "sang"
+    },
+    {
+      "tip": "singer 可数",
+      "text": "一位歌手 a singer。",
+      "wrong": "a singer 泛指",
+      "right": "a singer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "singer",
+        "歌手",
+        "a famous singer"
+      ],
+      [
+        "song",
+        "歌曲",
+        "a pop song"
+      ],
+      [
+        "musician",
+        "音乐家",
+        "a musician"
+      ],
+      [
+        "choir",
+        "合唱团",
+        "in the choir"
+      ],
+      [
+        "band",
+        "乐队",
+        "a rock band"
+      ]
+    ],
+    "chant": "歌手 singer，歌曲 song，音乐家 musician，合唱团 choir，乐队 band。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a famous ___.",
+      "answer": "singer",
+      "hint": "歌手"
+    },
+    {
+      "sentence": "He wants to be a ___.",
+      "answer": "singer",
+      "hint": "歌手"
+    },
+    {
+      "sentence": "The ___ sang beautifully.",
+      "answer": "singer",
+      "hint": "歌手"
+    },
+    {
+      "sentence": "Let's ___ a song together.",
+      "answer": "sing",
+      "hint": "唱"
+    },
+    {
+      "sentence": "That is my favorite ___.",
+      "answer": "song",
+      "hint": "歌曲"
+    }
+  ],
+  "review": [
+    "复述舞台歌手拿话筒唱歌的画面",
+    "记唱歌之人的本义",
+    "分清 singer / song / musician",
+    "记住 sing-sang-sung"
+  ],
+  "writeSample": "She is a famous {{w}}."
+}

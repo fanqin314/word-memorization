@@ -1,0 +1,207 @@
+{
+  "word": "make",
+  "ipaUK": "meɪk",
+  "ipaUS": "meɪk",
+  "pos": "v.",
+  "gloss": "做 · 制造",
+  "skin": {
+    "name": "木桌边做手工",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "make（做）",
+    "origin": "古英语 macian 指\"制作\"",
+    "sense": "用手把东西造出来"
+  },
+  "scene": {
+    "main": "木桌边一个人弯腰用工具在做手工，桌上摆着木料和零件，旁边有台灯，屋子里安静",
+    "sub": "动手把东西做出来",
+    "template": "make",
+    "labels": [
+      "tools",
+      "wood"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "make",
+      "p": "/meɪk/",
+      "m": "做"
+    },
+    {
+      "pos": "n.",
+      "w": "maker",
+      "p": "/ˈmeɪkə(r)/",
+      "m": "制作者"
+    },
+    {
+      "pos": "n.",
+      "w": "making",
+      "p": "/ˈmeɪkɪŋ/",
+      "m": "制作"
+    },
+    {
+      "pos": "v.",
+      "w": "remake",
+      "p": "/ˌriːˈmeɪk/",
+      "m": "重做"
+    },
+    {
+      "pos": "n.",
+      "w": "makeup",
+      "p": "/ˈmeɪkʌp/",
+      "m": "化妆"
+    },
+    {
+      "pos": "n.",
+      "w": "makeover",
+      "p": "/ˈmeɪkəʊvə(r)/",
+      "m": "改造"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a cake",
+      "meaning": "做蛋糕"
+    },
+    {
+      "pattern": "make friends",
+      "meaning": "交朋友"
+    },
+    {
+      "pattern": "make a mistake",
+      "meaning": "犯错误"
+    },
+    {
+      "pattern": "make progress",
+      "meaning": "取得进步"
+    },
+    {
+      "pattern": "make sure",
+      "meaning": "确保"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}}ing a cake.",
+      "cn": "她在做蛋糕。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}s models in his free time.",
+      "cn": "他空闲时做模型。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let's {{w}} a plan.",
+      "cn": "我们定个计划吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Don't {{w}} the same mistake.",
+      "cn": "别犯同样的错。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "make 过去式 made",
+      "text": "make-made-made。",
+      "wrong": "maked 拼写错",
+      "right": "made"
+    },
+    {
+      "tip": "make 与 do",
+      "text": "make 是制造，do 是做事情。",
+      "wrong": "do a cake",
+      "right": "make a cake"
+    },
+    {
+      "tip": "be made of 与 from",
+      "text": "看得出材料用 of，看不出用 from。",
+      "wrong": "Wine is made of grapes.",
+      "right": "Wine is made from grapes."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "make",
+        "制造（造出）",
+        "make a cake"
+      ],
+      [
+        "do",
+        "做（做事）",
+        "do homework"
+      ],
+      [
+        "build",
+        "建造",
+        "build a house"
+      ],
+      [
+        "create",
+        "创造",
+        "create art"
+      ],
+      [
+        "produce",
+        "生产",
+        "produce goods"
+      ]
+    ],
+    "chant": "制造 make，做事 do，建造 build，创造 create，生产 produce。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ing a cake.",
+      "answer": "making",
+      "hint": "做"
+    },
+    {
+      "sentence": "He ___ a model yesterday.",
+      "answer": "made",
+      "hint": "做"
+    },
+    {
+      "sentence": "Let's ___ a plan.",
+      "answer": "make",
+      "hint": "定"
+    },
+    {
+      "sentence": "Don't ___ the same mistake.",
+      "answer": "make",
+      "hint": "犯"
+    },
+    {
+      "sentence": "The table is ___ of wood.",
+      "answer": "made",
+      "hint": "制成"
+    }
+  ],
+  "review": [
+    "复述桌边做手工的画面",
+    "记用手造出的本义",
+    "分清 make / do / build",
+    "记住 make-made-made"
+  ],
+  "writeSample": "At a wooden table a person bends over a handcrafted project with tools, wood pieces laid out, a lamp casting light nearby."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "open",
+  "ipaUK": "ˈəʊpən",
+  "ipaUS": "ˈoʊpən",
+  "pos": "v./adj.",
+  "gloss": "打开 · 开着的",
+  "skin": {
+    "name": "木桌椅旁开着门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "open（开）",
+    "origin": "古英语 open 指\"敞开的\"",
+    "sense": "关着的东西变成不关"
+  },
+  "scene": {
+    "main": "一间屋里木桌和椅子摆着，门敞开着，能看到外面的光和树影，屋里没人，像刚有人离开",
+    "sub": "门没有关上的状态",
+    "template": "open",
+    "labels": [
+      "door",
+      "table"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "打开"
+    },
+    {
+      "pos": "adj.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "开着的"
+    },
+    {
+      "pos": "n.",
+      "w": "opening",
+      "p": "/ˈəʊpənɪŋ/",
+      "m": "开口"
+    },
+    {
+      "pos": "v.",
+      "w": "reopen",
+      "p": "/ˌriːˈəʊpən/",
+      "m": "重开"
+    },
+    {
+      "pos": "adj.",
+      "w": "open-minded",
+      "p": "思想开放的"
+    },
+    {
+      "pos": "n.",
+      "w": "opener",
+      "p": "/ˈəʊpnə(r)/",
+      "m": "开瓶器"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open the door",
+      "meaning": "开门"
+    },
+    {
+      "pattern": "be open",
+      "meaning": "开着"
+    },
+    {
+      "pattern": "open mind",
+      "meaning": "开放的心态"
+    },
+    {
+      "pattern": "in the open",
+      "meaning": "在户外"
+    },
+    {
+      "pattern": "open up",
+      "meaning": "打开"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the window.",
+      "cn": "请打开窗户。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop is {{w}} now.",
+      "cn": "商店现在开门了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Keep the door {{w}}.",
+      "cn": "让门开着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The door was wide {{w}}.",
+      "cn": "门大开着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "open 既动词又形容词",
+      "text": "open the door 是动词，the door is open 是形容词。",
+      "wrong": "The door is opened 表状态",
+      "right": "The door is open"
+    },
+    {
+      "tip": "open 的比较级",
+      "text": "more open 或 opener 都可，但 opener 多指开瓶器。",
+      "wrong": "a more open mind",
+      "right": "a more open mind"
+    },
+    {
+      "tip": "in the open 是在户外",
+      "text": "in the open 指露天。",
+      "wrong": "in open 在户外",
+      "right": "in the open"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "open",
+        "打开的",
+        "open the door"
+      ],
+      [
+        "close",
+        "关闭",
+        "close the door"
+      ],
+      [
+        "shut",
+        "关上（紧）",
+        "shut the window"
+      ],
+      [
+        "ajar",
+        "半开的",
+        "the door is ajar"
+      ],
+      [
+        "unlock",
+        "解锁",
+        "unlock the door"
+      ]
+    ],
+    "chant": "开 open，关 close，紧闭 shut，半开 ajar，解锁 unlock。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the window.",
+      "answer": "open",
+      "hint": "打开"
+    },
+    {
+      "sentence": "The shop is ___ now.",
+      "answer": "open",
+      "hint": "开着的"
+    },
+    {
+      "sentence": "Keep the door ___.",
+      "answer": "open",
+      "hint": "开着"
+    },
+    {
+      "sentence": "The door was wide ___.",
+      "answer": "open",
+      "hint": "打开"
+    },
+    {
+      "sentence": "Please ___ the door behind you.",
+      "answer": "close",
+      "hint": "关上"
+    }
+  ],
+  "review": [
+    "复述屋里门敞开的画面",
+    "记敞开本义",
+    "分清 open / close / shut",
+    "记住 open 形动同形"
+  ],
+  "writeSample": "Please {{w}} the window."
+}

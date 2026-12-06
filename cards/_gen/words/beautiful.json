@@ -1,0 +1,206 @@
+{
+  "word": "beautiful",
+  "ipaUK": "ˈbjuːtɪfl",
+  "ipaUS": "ˈbjuːtɪfl",
+  "pos": "adj.",
+  "gloss": "美丽的",
+  "skin": {
+    "name": "湖边美人鱼花园",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "beauty（美）+ -ful（充满）",
+    "origin": "充满美的",
+    "sense": "看着让人愉悦的"
+  },
+  "scene": {
+    "main": "湖边的花园里花团锦簇，一个人影在花丛中若隐若现，湖水清澈，远山如画，整个景色十分好看",
+    "sub": "满眼都是好看的",
+    "template": "beautiful",
+    "labels": [
+      "flowers",
+      "lake"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beauty",
+      "p": "/ˈbjuːti/",
+      "m": "美"
+    },
+    {
+      "pos": "adj.",
+      "w": "beautiful",
+      "p": "/ˈbjuːtɪfl/",
+      "m": "美丽的"
+    },
+    {
+      "pos": "adv.",
+      "w": "beautifully",
+      "p": "/ˈbjuːtɪfli/",
+      "m": "优美地"
+    },
+    {
+      "pos": "v.",
+      "w": "beautify",
+      "p": "/ˈbjuːtɪfaɪ/",
+      "m": "美化"
+    },
+    {
+      "pos": "adj.",
+      "w": "ugly",
+      "p": "/ˈʌɡli/",
+      "m": "丑的"
+    },
+    {
+      "pos": "n.",
+      "w": "beauty queen",
+      "p": "选美皇后"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a beautiful day",
+      "meaning": "美好的一天"
+    },
+    {
+      "pattern": "a beautiful view",
+      "meaning": "美景"
+    },
+    {
+      "pattern": "beautiful music",
+      "meaning": "优美的音乐"
+    },
+    {
+      "pattern": "look beautiful",
+      "meaning": "看起来美"
+    },
+    {
+      "pattern": "a beautiful smile",
+      "meaning": "美丽的笑容"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What a {{w}} garden!",
+      "cn": "多美的花园！"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has a {{w}} smile.",
+      "cn": "她有美丽的笑容。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The view is {{w}}.",
+      "cn": "风景很美。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sings {{w}}.",
+      "cn": "她唱得很优美。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beautiful 是形容词",
+      "text": "beauty 是名词，beautiful 是形容词。",
+      "wrong": "a beauty 指美丽",
+      "right": "a beautiful 指美丽"
+    },
+    {
+      "tip": "beautifully 是副词",
+      "text": "\"唱得美\"是 sing beautifully。",
+      "wrong": "sing beautiful",
+      "right": "sing beautifully"
+    },
+    {
+      "tip": "beautiful 多用于人或景",
+      "text": "漂亮男性也常用 handsome。",
+      "wrong": "a beautiful boy 很自然",
+      "right": "a handsome boy 更常"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beautiful",
+        "美丽的（通用）",
+        "a beautiful view"
+      ],
+      [
+        "pretty",
+        "漂亮的（小巧）",
+        "a pretty girl"
+      ],
+      [
+        "handsome",
+        "英俊的（男）",
+        "a handsome man"
+      ],
+      [
+        "lovely",
+        "可爱的",
+        "a lovely day"
+      ],
+      [
+        "ugly",
+        "丑的",
+        "an ugly face"
+      ]
+    ],
+    "chant": "美丽 beautiful，漂亮 pretty，英俊 handsome，可爱 lovely，丑 ugly。"
+  },
+  "fills": [
+    {
+      "sentence": "What a ___ garden!",
+      "answer": "beautiful",
+      "hint": "美丽的"
+    },
+    {
+      "sentence": "She sings ___.",
+      "answer": "beautifully",
+      "hint": "优美地"
+    },
+    {
+      "sentence": "He is a ___ man.",
+      "answer": "handsome",
+      "hint": "英俊的"
+    },
+    {
+      "sentence": "a ___ little girl",
+      "answer": "pretty",
+      "hint": "漂亮的"
+    },
+    {
+      "sentence": "True ___ comes from within.",
+      "answer": "beauty",
+      "hint": "真正的美来自内心"
+    }
+  ],
+  "review": [
+    "复述湖边花园美景的画面",
+    "记充满美的本义",
+    "分清 beautiful / pretty / handsome",
+    "记住 beautifully 副词"
+  ],
+  "writeSample": "What a beautiful garden it is, with flowers and a clear lake nearby."
+}

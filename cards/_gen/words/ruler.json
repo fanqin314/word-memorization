@@ -1,0 +1,207 @@
+{
+  "word": "ruler",
+  "ipaUK": "ˈruːlə(r)",
+  "ipaUS": "ˈruːlər",
+  "pos": "n.",
+  "gloss": "尺子 · 统治者",
+  "skin": {
+    "name": "桌前用尺写字",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "rules",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "rule（规则）+ -er",
+    "origin": "用来划直线的工具",
+    "sense": "定规矩、画直线的东西"
+  },
+  "scene": {
+    "main": "桌前一个人低头在纸上写字，手里拿着尺子比着直线，桌上有笔和小物件，神情认真",
+    "sub": "用来画直道的工具",
+    "template": "ruler",
+    "labels": [
+      "pencil",
+      "desk"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ruler",
+      "p": "/ˈruːlə(r)/",
+      "m": "尺子"
+    },
+    {
+      "pos": "n.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "规则"
+    },
+    {
+      "pos": "v.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "统治"
+    },
+    {
+      "pos": "n.",
+      "w": "ruling",
+      "p": "/ˈruːlɪŋ/",
+      "m": "裁定"
+    },
+    {
+      "pos": "n.",
+      "w": "regulation",
+      "p": "/ˌreɡjuˈleɪʃn/",
+      "m": "规章"
+    },
+    {
+      "pos": "n.",
+      "w": "measurement",
+      "p": "/ˈmeʒəmənt/",
+      "m": "测量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a ruler",
+      "meaning": "一把尺子"
+    },
+    {
+      "pattern": "use a ruler",
+      "meaning": "用尺子"
+    },
+    {
+      "pattern": "under the ruler",
+      "meaning": "按 ruler 统治"
+    },
+    {
+      "pattern": "ruler of the country",
+      "meaning": "国家统治者"
+    },
+    {
+      "pattern": "draw a line with a ruler",
+      "meaning": "用尺画线"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Draw a straight line with a {{w}}.",
+      "cn": "用尺子画条直线。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please follow the {{w}}.",
+      "cn": "请遵守规则。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need a {{w}} and a pencil.",
+      "cn": "我需要尺子和铅笔。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The king was a wise {{w}}.",
+      "cn": "国王是位贤明的统治者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ruler 有两个意思",
+      "text": "ruler 既是尺子也是统治者。",
+      "wrong": "a ruler 量长度",
+      "right": "a ruler 统治的人"
+    },
+    {
+      "tip": "尺子可数",
+      "text": "一把尺子 a ruler。",
+      "wrong": "buy ruler",
+      "right": "buy a ruler"
+    },
+    {
+      "tip": "rule 是规则",
+      "text": "rule 指规则，ruler 指尺或统治者。",
+      "wrong": "follow the ruler",
+      "right": "follow the rule"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ruler",
+        "尺子／统治者",
+        "use a ruler"
+      ],
+      [
+        "rule",
+        "规则",
+        "follow the rule"
+      ],
+      [
+        "measurement",
+        "测量",
+        "take a measurement"
+      ],
+      [
+        "governor",
+        "总督",
+        "a governor"
+      ],
+      [
+        "line",
+        "线",
+        "draw a line"
+      ]
+    ],
+    "chant": "尺子 ruler，规则 rule，测量 measurement，总督 governor，线 line。"
+  },
+  "fills": [
+    {
+      "sentence": "Draw a line with a ___.",
+      "answer": "ruler",
+      "hint": "尺子"
+    },
+    {
+      "sentence": "Please follow the ___.",
+      "answer": "rule",
+      "hint": "规则"
+    },
+    {
+      "sentence": "I need a ___ and a pencil.",
+      "answer": "ruler",
+      "hint": "尺子"
+    },
+    {
+      "sentence": "The king was a wise ___.",
+      "answer": "ruler",
+      "hint": "统治者"
+    },
+    {
+      "sentence": "Take a ___ of the table.",
+      "answer": "measurement",
+      "hint": "测量"
+    }
+  ],
+  "review": [
+    "复述用尺子画直线的画面",
+    "记定规矩画直线的本义",
+    "分清 ruler / rule / measurement",
+    "记住 ruler 双义"
+  ],
+  "writeSample": "Draw a straight line with a {{w}}."
+}

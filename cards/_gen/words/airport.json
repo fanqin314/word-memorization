@@ -1,0 +1,207 @@
+{
+  "word": "airport",
+  "ipaUK": "ˈeəpɔːt",
+  "ipaUS": "ˈerpɔːrt",
+  "pos": "n.",
+  "gloss": "机场",
+  "skin": {
+    "name": "机场航站楼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "air（空中）+ port（港口）",
+    "origin": "空中交通的港口",
+    "sense": "飞机起降和乘客上下的地方"
+  },
+  "scene": {
+    "main": "机场航站楼里人来人往，有人拖着行李箱，玻璃窗外停着飞机，指示牌和值机柜台清晰可见",
+    "sub": "空中交通的港口",
+    "template": "airport",
+    "labels": [
+      "plane",
+      "terminal"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "airplane",
+      "p": "/ˈeəpleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "airline",
+      "p": "/ˈeəlaɪn/",
+      "m": "航空公司"
+    },
+    {
+      "pos": "n.",
+      "w": "terminal",
+      "p": "/ˈtɜːmɪnl/",
+      "m": "航站楼"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "n.",
+      "w": "passport",
+      "p": "/ˈpɑːspɔːt/",
+      "m": "护照"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the airport",
+      "meaning": "在机场"
+    },
+    {
+      "pattern": "go to the airport",
+      "meaning": "去机场"
+    },
+    {
+      "pattern": "airport terminal",
+      "meaning": "航站楼"
+    },
+    {
+      "pattern": "an airport bus",
+      "meaning": "机场大巴"
+    },
+    {
+      "pattern": "international airport",
+      "meaning": "国际机场"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We arrived at the {{w}} early.",
+      "cn": "我们早早到了机场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was very crowded.",
+      "cn": "机场人很多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take a taxi to the {{w}}.",
+      "cn": "打车去机场。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} was delayed.",
+      "cn": "我们的航班延误了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "airport 是可数名词",
+      "text": "一座机场 an airport。",
+      "wrong": "a airport",
+      "right": "an airport"
+    },
+    {
+      "tip": "at the airport 用 the",
+      "text": "\"在机场\"是 at the airport。",
+      "wrong": "at airport",
+      "right": "at the airport"
+    },
+    {
+      "tip": "airport 是机场，airplane 是飞机",
+      "text": "airport 是地点，airplane 是交通工具。",
+      "wrong": "take an airport 坐飞机",
+      "right": "take a plane"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "airport",
+        "机场",
+        "at the airport"
+      ],
+      [
+        "airplane",
+        "飞机",
+        "by airplane"
+      ],
+      [
+        "flight",
+        "航班",
+        "a flight"
+      ],
+      [
+        "station",
+        "车站",
+        "a train station"
+      ],
+      [
+        "terminal",
+        "航站楼",
+        "the terminal"
+      ]
+    ],
+    "chant": "机场 airport，飞机 airplane，航班 flight，车站 station，航站楼 terminal。"
+  },
+  "fills": [
+    {
+      "sentence": "We arrived at the ___ early.",
+      "answer": "airport",
+      "hint": "机场"
+    },
+    {
+      "sentence": "The ___ was very crowded.",
+      "answer": "airport",
+      "hint": "机场"
+    },
+    {
+      "sentence": "Take a taxi to the ___.",
+      "answer": "airport",
+      "hint": "机场"
+    },
+    {
+      "sentence": "Our ___ was delayed.",
+      "answer": "flight",
+      "hint": "航班"
+    },
+    {
+      "sentence": "She works at the ___.",
+      "answer": "airport",
+      "hint": "机场"
+    }
+  ],
+  "review": [
+    "复述机场航站楼人来人往的画面",
+    "记空中港口本义",
+    "分清 airport / airplane / flight",
+    "记住 an airport"
+  ],
+  "writeSample": "We arrived at the {{w}} early."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "daughter",
+  "ipaUK": "ˈdɔːtə(r)",
+  "ipaUS": "ˈdɔːtər",
+  "pos": "n.",
+  "gloss": "女儿",
+  "skin": {
+    "name": "桌边的一家三口",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "daughter（女儿）",
+    "origin": "古英语 dohtor 指\"女儿\"",
+    "sense": "生下的女孩子"
+  },
+  "scene": {
+    "main": "桌边一家三口坐在一起，父母中间坐着小女孩，桌上有相框和杯子，气氛亲密温暖",
+    "sub": "家里的女孩子",
+    "template": "daughter",
+    "labels": [
+      "family",
+      "table"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "daughter",
+      "p": "/ˈdɔːtə(r)/",
+      "m": "女儿"
+    },
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    },
+    {
+      "pos": "n.",
+      "w": "granddaughter",
+      "p": "/ˈɡrændɔːtə(r)/",
+      "m": "孙女"
+    },
+    {
+      "pos": "n.",
+      "w": "daughter-in-law",
+      "p": "/ˈdɔːtər ɪn lɔː/",
+      "m": "儿媳"
+    },
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "父母"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my daughter",
+      "meaning": "我的女儿"
+    },
+    {
+      "pattern": "daughter and son",
+      "meaning": "儿女"
+    },
+    {
+      "pattern": "a loving daughter",
+      "meaning": "有爱的女儿"
+    },
+    {
+      "pattern": "eldest daughter",
+      "meaning": "长女"
+    },
+    {
+      "pattern": "daughter-in-law",
+      "meaning": "儿媳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} is five years old.",
+      "cn": "我女儿五岁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He has a son and a {{w}}.",
+      "cn": "他有一儿一女。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is your {{w}}?",
+      "cn": "你女儿在哪儿？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} looks like her.",
+      "cn": "她女儿长得像她。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "daughter 与 son",
+      "text": "daughter 女儿，son 儿子。",
+      "wrong": "a son 指女儿",
+      "right": "a daughter"
+    },
+    {
+      "tip": "daughter-in-law 复数",
+      "text": "复数是 daughters-in-law。",
+      "wrong": "daughter-in-laws",
+      "right": "daughters-in-law"
+    },
+    {
+      "tip": "my daughter 不加 a",
+      "text": "有 my 时不加冠词。",
+      "wrong": "a my daughter",
+      "right": "my daughter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "daughter",
+        "女儿",
+        "my daughter"
+      ],
+      [
+        "son",
+        "儿子",
+        "my son"
+      ],
+      [
+        "child",
+        "孩子（中性）",
+        "a child"
+      ],
+      [
+        "granddaughter",
+        "孙女",
+        "my granddaughter"
+      ],
+      [
+        "niece",
+        "侄女",
+        "my niece"
+      ]
+    ],
+    "chant": "女儿 daughter，儿子 son，孩子 child，孙女 granddaughter，侄女 niece。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is five years old.",
+      "answer": "daughter",
+      "hint": "女儿"
+    },
+    {
+      "sentence": "He has a son and a ___.",
+      "answer": "daughter",
+      "hint": "女儿"
+    },
+    {
+      "sentence": "Her ___ looks like her.",
+      "answer": "daughter",
+      "hint": "女儿"
+    },
+    {
+      "sentence": "Their ___ have grown up.",
+      "answer": "daughters",
+      "hint": "女儿们"
+    },
+    {
+      "sentence": "My ___ is my brother's wife.",
+      "answer": "sister-in-law",
+      "hint": "嫂子"
+    }
+  ],
+  "review": [
+    "复述桌边一家三口的画面",
+    "记生下女孩本义",
+    "分清 daughter / son / niece",
+    "记住 daughters-in-law"
+  ],
+  "writeSample": "My {{w}} is five years old."
+}

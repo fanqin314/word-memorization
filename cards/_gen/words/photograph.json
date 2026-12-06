@@ -1,0 +1,207 @@
+{
+  "word": "photograph",
+  "ipaUK": "ˈfəʊtəɡrɑːf",
+  "ipaUS": "ˈfoʊtəɡræf",
+  "pos": "n.",
+  "gloss": "照片",
+  "skin": {
+    "name": "桌上相框里的合影",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "photo（光）+ graph（写）",
+    "origin": "用光把影像\"写\"下来",
+    "sense": "光描出来的图像"
+  },
+  "scene": {
+    "main": "桌上摆着一个相框，里面是一家人的合影，旁边放着一台相机和花瓶，像是在回忆那次拍照",
+    "sub": "用光留下的那张影像",
+    "template": "photograph",
+    "labels": [
+      "frame",
+      "camera"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "photograph",
+      "p": "/ˈfəʊtəɡrɑːf/",
+      "m": "照片"
+    },
+    {
+      "pos": "n.",
+      "w": "photo",
+      "p": "/ˈfəʊtəʊ/",
+      "m": "照片（简称）"
+    },
+    {
+      "pos": "n.",
+      "w": "photographer",
+      "p": "/fəˈtɒɡrəfə(r)/",
+      "m": "摄影师"
+    },
+    {
+      "pos": "n.",
+      "w": "photography",
+      "p": "/fəˈtɒɡrəfi/",
+      "m": "摄影"
+    },
+    {
+      "pos": "v.",
+      "w": "photograph",
+      "p": "/ˈfəʊtəɡrɑːf/",
+      "m": "拍照"
+    },
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "相机"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a photograph",
+      "meaning": "拍照"
+    },
+    {
+      "pattern": "a family photograph",
+      "meaning": "家庭照"
+    },
+    {
+      "pattern": "a photograph of",
+      "meaning": "…的照片"
+    },
+    {
+      "pattern": "photo frame",
+      "meaning": "相框"
+    },
+    {
+      "pattern": "photography club",
+      "meaning": "摄影俱乐部"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} shows my family.",
+      "cn": "这张照片是我的家人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He took a {{w}} of the lake.",
+      "cn": "他拍了张湖的照片。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you take a {{w}} for us?",
+      "cn": "能帮我们拍张照吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She studies {{w}} at school.",
+      "cn": "她在学校学摄影。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "photo 是 photograph 简称",
+      "text": "photo 更口语，photograph 更正式。",
+      "wrong": "take a photo of 对",
+      "right": "take a photograph of"
+    },
+    {
+      "tip": "拍照用 take",
+      "text": "\"拍照\"是 take a photo。",
+      "wrong": "make a photo",
+      "right": "take a photo"
+    },
+    {
+      "tip": "photographer 是摄影师",
+      "text": "photograph 是照片，photographer 是人。",
+      "wrong": "He is a photograph.",
+      "right": "He is a photographer."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "photograph",
+        "照片（正式）",
+        "take a photograph"
+      ],
+      [
+        "photo",
+        "照片（口语）",
+        "take a photo"
+      ],
+      [
+        "picture",
+        "画／照片（泛泛）",
+        "a picture"
+      ],
+      [
+        "painting",
+        "绘画",
+        "a painting"
+      ],
+      [
+        "camera",
+        "相机",
+        "a camera"
+      ]
+    ],
+    "chant": "照片 photograph，口语 photo，图画 picture，绘画 painting，相机 camera。"
+  },
+  "fills": [
+    {
+      "sentence": "This ___ shows my family.",
+      "answer": "photograph",
+      "hint": "照片"
+    },
+    {
+      "sentence": "He took a ___ of the lake.",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "She wants to be a ___.",
+      "answer": "photographer",
+      "hint": "摄影师"
+    },
+    {
+      "sentence": "Can you take a ___ for us?",
+      "answer": "photo",
+      "hint": "照片"
+    },
+    {
+      "sentence": "She studies ___ at school.",
+      "answer": "photography",
+      "hint": "摄影"
+    }
+  ],
+  "review": [
+    "复述桌上相框合影的画面",
+    "记用光写影的本义",
+    "分清 photograph / picture / painting",
+    "记住 take a photo"
+  ],
+  "writeSample": "This {{w}} shows my family."
+}

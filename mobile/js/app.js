@@ -79,6 +79,14 @@ function renderDeckByMode(){
     renderDeckShell();
     const wrap = document.querySelector('#view-deck .deck-wrap');
     if(wrap) wrap.classList.add('pic-mode');
+    /* 牌堆的位置计数在题目模式下没意义：把它换成题头（模式 / 题序 / 进度） */
+    const posEl = document.querySelector('#view-deck .deck-pos');
+    if(posEl && !document.getElementById('picMeta')){
+      const meta = document.createElement('div');
+      meta.className = 'pic-meta';
+      meta.id = 'picMeta';
+      posEl.parentNode.replaceChild(meta, posEl);
+    }
     const stage = document.getElementById('deckStage');
     if(stage && !document.getElementById('picHost')){
       const host = document.createElement('div');

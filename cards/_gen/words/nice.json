@@ -1,0 +1,206 @@
+{
+  "word": "nice",
+  "ipaUK": "naɪs",
+  "ipaUS": "naɪs",
+  "pos": "adj.",
+  "gloss": "好的 · 美好的",
+  "skin": {
+    "name": "草地上野餐的一家",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "nice（美好）",
+    "origin": "拉丁语 nescius 原指\"无知\"，后转为\"细致\"",
+    "sense": "细致得让人舒服"
+  },
+  "scene": {
+    "main": "草地上铺着野餐布，一家人坐着吃东西、说笑，篮子和水壶摆在一旁，阳光很好，气氛愉快",
+    "sub": "让人舒服愉快的",
+    "template": "nice",
+    "labels": [
+      "picnic",
+      "family"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "nice",
+      "p": "/naɪs/",
+      "m": "好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "nicely",
+      "p": "/ˈnaɪsli/",
+      "m": "好地"
+    },
+    {
+      "pos": "n.",
+      "w": "niceness",
+      "p": "/ˈnaɪsnəs/",
+      "m": "友好"
+    },
+    {
+      "pos": "adj.",
+      "w": "nice-looking",
+      "p": "好看的"
+    },
+    {
+      "pos": "adj.",
+      "w": "naughty",
+      "p": "/ˈnɔːti/",
+      "m": "淘气的"
+    },
+    {
+      "pos": "adj.",
+      "w": "kind",
+      "p": "/kaɪnd/",
+      "m": "善良的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a nice day",
+      "meaning": "祝你有美好的一天"
+    },
+    {
+      "pattern": "nice to meet you",
+      "meaning": "很高兴认识你"
+    },
+    {
+      "pattern": "a nice person",
+      "meaning": "好人"
+    },
+    {
+      "pattern": "that's nice",
+      "meaning": "真好"
+    },
+    {
+      "pattern": "be nice to",
+      "meaning": "对…好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a {{w}} picnic.",
+      "cn": "我们野餐很愉快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It's {{w}} to meet you.",
+      "cn": "很高兴认识你。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Have a {{w}} day!",
+      "cn": "祝你今天愉快！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} person.",
+      "cn": "她是个好人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nice 是泛泛的好",
+      "text": "nice 泛泛褒义，具体用 kind/clever 等。",
+      "wrong": "a nice 很具体",
+      "right": "a nice 泛泛好"
+    },
+    {
+      "tip": "nicely 是副词",
+      "text": "\"做得好\"是 do it nicely。",
+      "wrong": "do nice",
+      "right": "do it nicely"
+    },
+    {
+      "tip": "nice to 后接人",
+      "text": "be nice to sb. 对某人好。",
+      "wrong": "be nice with sb.",
+      "right": "be nice to sb."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nice",
+        "好的（泛泛）",
+        "a nice day"
+      ],
+      [
+        "kind",
+        "善良的",
+        "a kind person"
+      ],
+      [
+        "good",
+        "好的（通用）",
+        "a good student"
+      ],
+      [
+        "pleasant",
+        "愉快的",
+        "a pleasant trip"
+      ],
+      [
+        "friendly",
+        "友好的",
+        "a friendly smile"
+      ]
+    ],
+    "chant": "好 nice，善良 kind，通用 good，愉快 pleasant，友好 friendly。"
+  },
+  "fills": [
+    {
+      "sentence": "We had a ___ picnic.",
+      "answer": "nice",
+      "hint": "美好的"
+    },
+    {
+      "sentence": "It's ___ to meet you.",
+      "answer": "nice",
+      "hint": "高兴"
+    },
+    {
+      "sentence": "Have a ___ day!",
+      "answer": "nice",
+      "hint": "美好的"
+    },
+    {
+      "sentence": "She did it ___.",
+      "answer": "nicely",
+      "hint": "好地"
+    },
+    {
+      "sentence": "Be ___ to your friends.",
+      "answer": "nice",
+      "hint": "好的"
+    }
+  ],
+  "review": [
+    "复述草地上一家野餐的画面",
+    "记细致舒服的本义",
+    "分清 nice / kind / pleasant",
+    "记住 nice to meet you"
+  ],
+  "writeSample": "On a grassy hill a family sits on a picnic blanket eating and chatting, a basket and jug beside them in bright sun."
+}

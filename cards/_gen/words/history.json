@@ -1,0 +1,207 @@
+{
+  "word": "history",
+  "ipaUK": "ˈhɪstri",
+  "ipaUS": "ˈhɪstri",
+  "pos": "n.",
+  "gloss": "历史",
+  "skin": {
+    "name": "飞机图画讲解",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "contour",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "history（历史）",
+    "origin": "希腊语 historia 指\"调查、记述\"",
+    "sense": "把过去的事记下来"
+  },
+  "scene": {
+    "main": "一户人家的墙边一位女士指着墙上的飞机图画在讲解，几个孩子围着看，像是讲飞行的发展故事",
+    "sub": "把过去的事讲给孩子听",
+    "template": "history",
+    "labels": [
+      "picture",
+      "children"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "history",
+      "p": "/ˈhɪstri/",
+      "m": "历史"
+    },
+    {
+      "pos": "adj.",
+      "w": "historical",
+      "p": "/hɪˈstɒrɪkl/",
+      "m": "历史的"
+    },
+    {
+      "pos": "adj.",
+      "w": "historic",
+      "p": "/hɪˈstɒrɪk/",
+      "m": "有历史意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "historian",
+      "p": "/hɪˈstɔːriən/",
+      "m": "历史学家"
+    },
+    {
+      "pos": "n.",
+      "w": "story",
+      "p": "/ˈstɔːri/",
+      "m": "故事"
+    },
+    {
+      "pos": "n.",
+      "w": "prehistory",
+      "p": "/ˌpriːˈhɪstri/",
+      "m": "史前"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a history lesson",
+      "meaning": "历史课"
+    },
+    {
+      "pattern": "in history",
+      "meaning": "在历史上"
+    },
+    {
+      "pattern": "make history",
+      "meaning": "创造历史"
+    },
+    {
+      "pattern": "world history",
+      "meaning": "世界历史"
+    },
+    {
+      "pattern": "a long history",
+      "meaning": "悠久历史"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is teaching the {{w}} of flight.",
+      "cn": "她在讲飞行史。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "China has a long {{w}}.",
+      "cn": "中国有悠久历史。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I like {{w}} class.",
+      "cn": "我喜欢历史课。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "That day made {{w}}.",
+      "cn": "那天创造了历史。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "history 也可指个人经历",
+      "text": "a case history 指病历。",
+      "wrong": "a history 泛指历史",
+      "right": "a history 可作经历"
+    },
+    {
+      "tip": "historic 与 historical",
+      "text": "historic 是有历史意义的，historical 是与历史有关的。",
+      "wrong": "a historical day 有意义的日子",
+      "right": "a historic day"
+    },
+    {
+      "tip": "in history 不加 the",
+      "text": "in history 指历史上。",
+      "wrong": "in the history 泛指",
+      "right": "in history"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "history",
+        "历史（学科／过去）",
+        "study history"
+      ],
+      [
+        "story",
+        "故事",
+        "a story"
+      ],
+      [
+        "past",
+        "过去",
+        "the past"
+      ],
+      [
+        "heritage",
+        "遗产",
+        "cultural heritage"
+      ],
+      [
+        "prehistory",
+        "史前",
+        "in prehistory"
+      ]
+    ],
+    "chant": "历史 history，故事 story，过去 past，遗产 heritage，史前 prehistory。"
+  },
+  "fills": [
+    {
+      "sentence": "She is teaching the ___ of flight.",
+      "answer": "history",
+      "hint": "历史"
+    },
+    {
+      "sentence": "China has a long ___.",
+      "answer": "history",
+      "hint": "历史"
+    },
+    {
+      "sentence": "I like ___ class.",
+      "answer": "history",
+      "hint": "历史"
+    },
+    {
+      "sentence": "That day made ___.",
+      "answer": "history",
+      "hint": "历史"
+    },
+    {
+      "sentence": "This is a ___ building.",
+      "answer": "historic",
+      "hint": "有历史意义的"
+    }
+  ],
+  "review": [
+    "复述讲飞机图画的画面",
+    "记调查记述本义",
+    "分清 history / story / past",
+    "记住 historic 与 historical"
+  ],
+  "writeSample": "She is teaching the {{w}} of flight."
+}

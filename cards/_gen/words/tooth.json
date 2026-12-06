@@ -1,0 +1,207 @@
+{
+  "word": "tooth",
+  "ipaUK": "tuːθ",
+  "ipaUS": "tuːθ",
+  "pos": "n.",
+  "gloss": "牙齿",
+  "skin": {
+    "name": "女孩指牙微笑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tooth（牙）",
+    "origin": "古英语 tōþ 指\"牙齿\"",
+    "sense": "嘴里咬东西的硬物"
+  },
+  "scene": {
+    "main": "一位小女孩笑着用手指着自己的牙齿，像是在展示刚长好的牙，旁边有人低头看着她，气氛温暖",
+    "sub": "张嘴露出的牙",
+    "template": "tooth",
+    "labels": [
+      "smile",
+      "mouth"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tooth",
+      "p": "/tuːθ/",
+      "m": "牙齿"
+    },
+    {
+      "pos": "n.",
+      "w": "teeth",
+      "p": "/tiːθ/",
+      "m": "牙齿（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "toothbrush",
+      "p": "/ˈtuːθbrʌʃ/",
+      "m": "牙刷"
+    },
+    {
+      "pos": "n.",
+      "w": "toothpaste",
+      "p": "/ˈtuːθpeɪst/",
+      "m": "牙膏"
+    },
+    {
+      "pos": "n.",
+      "w": "dentist",
+      "p": "/ˈdentɪst/",
+      "m": "牙医"
+    },
+    {
+      "pos": "n.",
+      "w": "toothache",
+      "p": "/ˈtuːθeɪk/",
+      "m": "牙痛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "brush your teeth",
+      "meaning": "刷牙"
+    },
+    {
+      "pattern": "a tooth",
+      "meaning": "一颗牙"
+    },
+    {
+      "pattern": "tooth paste",
+      "meaning": "牙膏"
+    },
+    {
+      "pattern": "have a tooth out",
+      "meaning": "拔牙"
+    },
+    {
+      "pattern": "sweet tooth",
+      "meaning": "爱吃甜食"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The girl is showing her {{w}}.",
+      "cn": "女孩在展示她的牙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Brush your {{w}} twice a day.",
+      "cn": "每天刷两次牙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have a {{w}}.",
+      "cn": "我牙痛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The dentist pulled out a {{w}}.",
+      "cn": "牙医拔了一颗牙。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tooth 复数是 teeth",
+      "text": "tooth → teeth，不规则变化。",
+      "wrong": "tooths 拼写错",
+      "right": "teeth"
+    },
+    {
+      "tip": "刷牙是 brush teeth",
+      "text": "brush one's teeth，用复数。",
+      "wrong": "brush my tooth",
+      "right": "brush my teeth"
+    },
+    {
+      "tip": "toothache 是不可数",
+      "text": "have a toothache 牙痛。",
+      "wrong": "have toothache 泛指",
+      "right": "have a toothache"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tooth",
+        "牙齿（单）",
+        "a tooth"
+      ],
+      [
+        "teeth",
+        "牙齿（复）",
+        "brush teeth"
+      ],
+      [
+        "dentist",
+        "牙医",
+        "see a dentist"
+      ],
+      [
+        "toothbrush",
+        "牙刷",
+        "a toothbrush"
+      ],
+      [
+        "toothpaste",
+        "牙膏",
+        "a tube of toothpaste"
+      ]
+    ],
+    "chant": "牙 tooth，复数 teeth，牙医 dentist，牙刷 toothbrush，牙膏 toothpaste。"
+  },
+  "fills": [
+    {
+      "sentence": "Brush your ___ twice a day.",
+      "answer": "teeth",
+      "hint": "牙齿"
+    },
+    {
+      "sentence": "The dentist pulled out a ___.",
+      "answer": "tooth",
+      "hint": "牙"
+    },
+    {
+      "sentence": "I have a ___.",
+      "answer": "toothache",
+      "hint": "牙痛"
+    },
+    {
+      "sentence": "She is showing her ___.",
+      "answer": "teeth",
+      "hint": "牙齿"
+    },
+    {
+      "sentence": "I need a new ___.",
+      "answer": "toothbrush",
+      "hint": "牙刷"
+    }
+  ],
+  "review": [
+    "复述女孩指牙微笑的画面",
+    "记嘴里硬物本义",
+    "分清 tooth / teeth / dentist",
+    "记住 tooth-teeth 变化"
+  ],
+  "writeSample": "The girl is showing her {{w}}."
+}

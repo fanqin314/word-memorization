@@ -1,0 +1,207 @@
+{
+  "word": "relax",
+  "ipaUK": "rɪˈlæks",
+  "ipaUS": "rɪˈlæks",
+  "pos": "v.",
+  "gloss": "放松",
+  "skin": {
+    "name": "林中吊床休息",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "re-（再）+ lax（松）",
+    "origin": "re 再＋lax 松",
+    "sense": "让紧绷的松下来"
+  },
+  "scene": {
+    "main": "树林间挂着一张吊床，一个人躺在上面闭眼休息，双脚搭在床沿，阳光从树叶间洒下，旁边绿草如茵",
+    "sub": "把绷着的身体松开",
+    "template": "relax",
+    "labels": [
+      "hammock",
+      "forest"
+    ]
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "relax",
+      "p": "/rɪˈlæks/",
+      "m": "放松"
+    },
+    {
+      "pos": "n.",
+      "w": "relaxation",
+      "p": "/ˌriːlækˈseɪʃn/",
+      "m": "放松"
+    },
+    {
+      "pos": "adj.",
+      "w": "relaxed",
+      "p": "/rɪˈlækst/",
+      "m": "放松的"
+    },
+    {
+      "pos": "adj.",
+      "w": "relaxing",
+      "p": "/rɪˈlæksɪŋ/",
+      "m": "令人放松的"
+    },
+    {
+      "pos": "v.",
+      "w": "lax",
+      "p": "/læks/",
+      "m": "松弛"
+    },
+    {
+      "pos": "adj.",
+      "w": "loose",
+      "p": "/luːs/",
+      "m": "松的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "relax at home",
+      "meaning": "在家放松"
+    },
+    {
+      "pattern": "take it easy",
+      "meaning": "放轻松"
+    },
+    {
+      "pattern": "relax your mind",
+      "meaning": "放松心情"
+    },
+    {
+      "pattern": "a relaxing day",
+      "meaning": "放松的一天"
+    },
+    {
+      "pattern": "feel relaxed",
+      "meaning": "感到放松"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}}ing in a hammock.",
+      "cn": "他在吊床上放松。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I need to {{w}} after work.",
+      "cn": "下班后我需要放松。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Just {{w}} and enjoy.",
+      "cn": "放松点，享受就好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The music is {{w}}.",
+      "cn": "这音乐让人放松。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "relaxed 与 relaxing",
+      "text": "人感到放松用 relaxed，事情令人放松用 relaxing。",
+      "wrong": "The music is relaxed.",
+      "right": "The music is relaxing."
+    },
+    {
+      "tip": "relax 后不接反身代词除非强调",
+      "text": "relax 本身即可。",
+      "wrong": "relax yourself 冗余",
+      "right": "relax"
+    },
+    {
+      "tip": "relaxation 是名词",
+      "text": "relax 是动词，relaxation 是名词。",
+      "wrong": "a relax 指放松",
+      "right": "a moment of relaxation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "relax",
+        "放松（动词）",
+        "relax at home"
+      ],
+      [
+        "rest",
+        "休息",
+        "have a rest"
+      ],
+      [
+        "calm",
+        "平静",
+        "calm down"
+      ],
+      [
+        "unwind",
+        "放松（口语）",
+        "unwind after work"
+      ],
+      [
+        "chill",
+        "放松（俚语）",
+        "chill out"
+      ]
+    ],
+    "chant": "放松 relax，休息 rest，平静 calm，解压 unwind，放松 chill。"
+  },
+  "fills": [
+    {
+      "sentence": "He is ___ing in a hammock.",
+      "answer": "relaxing",
+      "hint": "放松"
+    },
+    {
+      "sentence": "I need to ___ after work.",
+      "answer": "relax",
+      "hint": "放松"
+    },
+    {
+      "sentence": "The music is ___.",
+      "answer": "relaxing",
+      "hint": "令人放松"
+    },
+    {
+      "sentence": "I feel ___.",
+      "answer": "relaxed",
+      "hint": "放松的"
+    },
+    {
+      "sentence": "Have a ___.",
+      "answer": "rest",
+      "hint": "休息"
+    }
+  ],
+  "review": [
+    "复述林中吊床休息的画面",
+    "记再＋松的本义",
+    "分清 relaxed / relaxing / rest",
+    "记住 relax 不滥用反身"
+  ],
+  "writeSample": "He is {{w}}ing in a hammock."
+}

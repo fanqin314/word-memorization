@@ -1,0 +1,206 @@
+{
+  "word": "clean",
+  "ipaUK": "kliːn",
+  "ipaUS": "kliːn",
+  "pos": "adj./v.",
+  "gloss": "干净的 · 清洁",
+  "skin": {
+    "name": "桌边叠干净盘子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "clean（干净）",
+    "origin": "古英语 clǣne 指\"纯净\"",
+    "sense": "没有脏东西的状态"
+  },
+  "scene": {
+    "main": "桌边一个人正把洗好的盘子一个个叠起来，盘子摞得整整齐齐，桌布干净，厨房明亮",
+    "sub": "没有污渍、整整齐齐",
+    "template": "clean",
+    "labels": [
+      "plates",
+      "table"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "干净的"
+    },
+    {
+      "pos": "v.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "打扫"
+    },
+    {
+      "pos": "n.",
+      "w": "cleaner",
+      "p": "/ˈkliːnə(r)/",
+      "m": "清洁工"
+    },
+    {
+      "pos": "n.",
+      "w": "cleaning",
+      "p": "/ˈkliːnɪŋ/",
+      "m": "打扫"
+    },
+    {
+      "pos": "adj.",
+      "w": "dirty",
+      "p": "/ˈdɜːti/",
+      "m": "脏的"
+    },
+    {
+      "pos": "adv.",
+      "w": "cleanly",
+      "p": "干净地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "clean the room",
+      "meaning": "打扫房间"
+    },
+    {
+      "pattern": "a clean room",
+      "meaning": "干净的房间"
+    },
+    {
+      "pattern": "clean up",
+      "meaning": "收拾干净"
+    },
+    {
+      "pattern": "keep clean",
+      "meaning": "保持干净"
+    },
+    {
+      "pattern": "clean hands",
+      "meaning": "干净的手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plates are {{w}} and dry.",
+      "cn": "盘子又干净又干。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} my room on weekends.",
+      "cn": "我周末打扫房间。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} up the table.",
+      "cn": "请收拾桌子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Keep your hands {{w}}.",
+      "cn": "保持手干净。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clean 是形动同形",
+      "text": "a clean room 是形容词，clean the room 是动词。",
+      "wrong": "a clean the room",
+      "right": "clean the room"
+    },
+    {
+      "tip": "clean 与 wash",
+      "text": "clean 泛指弄干净，wash 是用水洗。",
+      "wrong": "wash the table 擦桌子",
+      "right": "clean the table"
+    },
+    {
+      "tip": "cleaner 是清洁工或清洁剂",
+      "text": "a cleaner 可指人或清洁剂。",
+      "wrong": "a clean 指清洁工",
+      "right": "a cleaner"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clean",
+        "干净的／打扫",
+        "clean the room"
+      ],
+      [
+        "dirty",
+        "脏的",
+        "a dirty shirt"
+      ],
+      [
+        "tidy",
+        "整洁的",
+        "a tidy desk"
+      ],
+      [
+        "wash",
+        "洗（用水）",
+        "wash hands"
+      ],
+      [
+        "sweep",
+        "扫",
+        "sweep the floor"
+      ]
+    ],
+    "chant": "干净 clean，脏 dirty，整洁 tidy，洗 wash，扫 sweep。"
+  },
+  "fills": [
+    {
+      "sentence": "The plates are ___ and dry.",
+      "answer": "clean",
+      "hint": "干净的"
+    },
+    {
+      "sentence": "I ___ my room on weekends.",
+      "answer": "clean",
+      "hint": "打扫"
+    },
+    {
+      "sentence": "Please ___ up the table.",
+      "answer": "clean",
+      "hint": "收拾"
+    },
+    {
+      "sentence": "The floor is ___.",
+      "answer": "dirty",
+      "hint": "脏的"
+    },
+    {
+      "sentence": "She is a ___.",
+      "answer": "cleaner",
+      "hint": "清洁工"
+    }
+  ],
+  "review": [
+    "复述叠干净盘子的画面",
+    "记纯净无脏的本义",
+    "分清 clean / wash / tidy",
+    "记住 clean 形动同形"
+  ],
+  "writeSample": "The plates are {{w}} and dry."
+}

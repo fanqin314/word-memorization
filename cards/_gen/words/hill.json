@@ -1,0 +1,207 @@
+{
+  "word": "hill",
+  "ipaUK": "hɪl",
+  "ipaUS": "hɪl",
+  "pos": "n.",
+  "gloss": "小山 · 山坡",
+  "skin": {
+    "name": "山间梯田",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "hills",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "hill（小山）",
+    "origin": "古英语 hyll 指\"山丘\"",
+    "sense": "比山低的小高地"
+  },
+  "scene": {
+    "main": "远处山坡上一层层的梯田顺山势铺开，绿黄相间，旁边有树和灌木，天很蓝，看着不高但绵延",
+    "sub": "层层叠叠的小山坡",
+    "template": "hill",
+    "labels": [
+      "terrace",
+      "trees"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hill",
+      "p": "/hɪl/",
+      "m": "小山"
+    },
+    {
+      "pos": "n.",
+      "w": "hillside",
+      "p": "/ˈhɪlsaɪd/",
+      "m": "山坡"
+    },
+    {
+      "pos": "adj.",
+      "w": "hilly",
+      "p": "/ˈhɪli/",
+      "m": "多山的"
+    },
+    {
+      "pos": "n.",
+      "w": "mountain",
+      "p": "/ˈmaʊntən/",
+      "m": "高山"
+    },
+    {
+      "pos": "n.",
+      "w": "valley",
+      "p": "/ˈvæli/",
+      "m": "山谷"
+    },
+    {
+      "pos": "n.",
+      "w": "hilltop",
+      "p": "/ˈhɪltɒp/",
+      "m": "山顶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "over the hill",
+      "meaning": "翻过山"
+    },
+    {
+      "pattern": "a green hill",
+      "meaning": "绿山丘"
+    },
+    {
+      "pattern": "up the hill",
+      "meaning": "上山"
+    },
+    {
+      "pattern": "hill climb",
+      "meaning": "爬山"
+    },
+    {
+      "pattern": "on the hill",
+      "meaning": "在山上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a small {{w}} near the village.",
+      "cn": "村边有座小山。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We walked up the {{w}}.",
+      "cn": "我们走上山坡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The house is on a {{w}}.",
+      "cn": "房子在山上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Green terraces cover the {{w}}.",
+      "cn": "绿色梯田覆盖山坡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hill 比 mountain 低",
+      "text": "hill 是小山，mountain 是大山。",
+      "wrong": "a hill 珠峰",
+      "right": "a mountain"
+    },
+    {
+      "tip": "on the hill 是在山上",
+      "text": "on the hill 指位于山上。",
+      "wrong": "in the hill",
+      "right": "on the hill"
+    },
+    {
+      "tip": "hilly 是形容词",
+      "text": "hilly 指多丘陵的。",
+      "wrong": "a hill area 多山",
+      "right": "a hilly area"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hill",
+        "小山",
+        "a green hill"
+      ],
+      [
+        "mountain",
+        "高山",
+        "a high mountain"
+      ],
+      [
+        "valley",
+        "山谷",
+        "a deep valley"
+      ],
+      [
+        "slope",
+        "斜坡",
+        "a steep slope"
+      ],
+      [
+        "cliff",
+        "悬崖",
+        "a high cliff"
+      ]
+    ],
+    "chant": "小山 hill，高山 mountain，山谷 valley，斜坡 slope，悬崖 cliff。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a green ___ near the village.",
+      "answer": "hill",
+      "hint": "小山"
+    },
+    {
+      "sentence": "We walked up the ___.",
+      "answer": "hill",
+      "hint": "山坡"
+    },
+    {
+      "sentence": "Everest is a ___.",
+      "answer": "mountain",
+      "hint": "高山"
+    },
+    {
+      "sentence": "The town is in a ___.",
+      "answer": "valley",
+      "hint": "山谷"
+    },
+    {
+      "sentence": "The area is ___.",
+      "answer": "hilly",
+      "hint": "多山的"
+    }
+  ],
+  "review": [
+    "复述山坡梯田的画面",
+    "记比山低的小高地本义",
+    "分清 hill / mountain / valley",
+    "记住 on the hill"
+  ],
+  "writeSample": "There is a small {{w}} near the village."
+}

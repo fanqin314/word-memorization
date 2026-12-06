@@ -1,0 +1,207 @@
+{
+  "word": "fish",
+  "ipaUK": "fɪʃ",
+  "ipaUS": "fɪʃ",
+  "pos": "n./v.",
+  "gloss": "鱼 · 钓鱼",
+  "skin": {
+    "name": "池塘游鱼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "fish（鱼）",
+    "origin": "古英语 fisc 指\"鱼\"",
+    "sense": "水里用鳃呼吸的动物"
+  },
+  "scene": {
+    "main": "清澈的池塘里几条锦鲤鱼游来游去，水面有落叶和光斑，岸边有植物，鱼的颜色鲜艳",
+    "sub": "水里游动的那些鱼",
+    "template": "fish",
+    "labels": [
+      "pond",
+      "koi"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fish",
+      "p": "/fɪʃ/",
+      "m": "鱼"
+    },
+    {
+      "pos": "n.",
+      "w": "fishes",
+      "p": "/ˈfɪʃɪz/",
+      "m": "鱼（种类）"
+    },
+    {
+      "pos": "v.",
+      "w": "fish",
+      "p": "/fɪʃ/",
+      "m": "钓鱼"
+    },
+    {
+      "pos": "n.",
+      "w": "fisherman",
+      "p": "/ˈfɪʃəmən/",
+      "m": "渔夫"
+    },
+    {
+      "pos": "n.",
+      "w": "fishing",
+      "p": "/ˈfɪʃɪŋ/",
+      "m": "钓鱼"
+    },
+    {
+      "pos": "n.",
+      "w": "seafood",
+      "p": "/ˈsiːfuːd/",
+      "m": "海鲜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go fishing",
+      "meaning": "去钓鱼"
+    },
+    {
+      "pattern": "catch a fish",
+      "meaning": "抓到鱼"
+    },
+    {
+      "pattern": "a fish pond",
+      "meaning": "鱼塘"
+    },
+    {
+      "pattern": "fishing rod",
+      "meaning": "鱼竿"
+    },
+    {
+      "pattern": "like a fish out of water",
+      "meaning": "很不适应"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are {{w}} in the pond.",
+      "cn": "池塘里有鱼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went {{w}}ing last Sunday.",
+      "cn": "我们上周日去钓鱼了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He caught a big {{w}}.",
+      "cn": "他钓到大鱼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} live in water.",
+      "cn": "鱼生活在水里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fish 单复数同形",
+      "text": "一条鱼 a fish，多条鱼 fish；强调种类用 fishes。",
+      "wrong": "many fishes 泛指多条",
+      "right": "many fish"
+    },
+    {
+      "tip": "go fishing 去钓鱼",
+      "text": "go fishing 双 f 结构。",
+      "wrong": "go fish 去钓鱼",
+      "right": "go fishing"
+    },
+    {
+      "tip": "fish 作动词是钓鱼",
+      "text": "fish in the river 在河里钓鱼。",
+      "wrong": "He fish 他钓鱼",
+      "right": "He fishes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fish",
+        "鱼／钓鱼",
+        "go fishing"
+      ],
+      [
+        "fishing",
+        "钓鱼（活动）",
+        "a fishing trip"
+      ],
+      [
+        "fisherman",
+        "渔夫",
+        "a fisherman"
+      ],
+      [
+        "seafood",
+        "海鲜",
+        "eat seafood"
+      ],
+      [
+        "pond",
+        "池塘",
+        "a fish pond"
+      ]
+    ],
+    "chant": "鱼 fish，钓鱼 fishing，渔夫 fisherman，海鲜 seafood，池塘 pond。"
+  },
+  "fills": [
+    {
+      "sentence": "There are ___ in the pond.",
+      "answer": "fish",
+      "hint": "鱼"
+    },
+    {
+      "sentence": "We went ___ing last Sunday.",
+      "answer": "fishing",
+      "hint": "钓鱼"
+    },
+    {
+      "sentence": "He caught a big ___.",
+      "answer": "fish",
+      "hint": "鱼"
+    },
+    {
+      "sentence": "A ___ stands by the river.",
+      "answer": "fisherman",
+      "hint": "渔夫"
+    },
+    {
+      "sentence": "Many kinds of ___ swim here.",
+      "answer": "fishes",
+      "hint": "鱼类"
+    }
+  ],
+  "review": [
+    "复述池塘锦鲤游动的画面",
+    "记水里鳃呼吸动物本义",
+    "分清 fish / fishing / fisherman",
+    "记住 fish 单复数同形"
+  ],
+  "writeSample": "There are {{w}} in the pond."
+}

@@ -1,0 +1,207 @@
+{
+  "word": "cloudy",
+  "ipaUK": "ˈklaʊdi",
+  "ipaUS": "ˈklaʊdi",
+  "pos": "adj.",
+  "gloss": "多云的",
+  "skin": {
+    "name": "公园乌云天",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cloud（云）+ -y",
+    "origin": "满是云的天气",
+    "sense": "天上云很多"
+  },
+  "scene": {
+    "main": "公园里天空堆着厚厚的灰乌云，草地和长椅在阴天光线下显得安静，树下没有人，像要下雨",
+    "sub": "云层压得很低",
+    "template": "cloudy",
+    "labels": [
+      "clouds",
+      "park"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "cloudy",
+      "p": "/ˈklaʊdi/",
+      "m": "多云的"
+    },
+    {
+      "pos": "n.",
+      "w": "cloud",
+      "p": "/klaʊd/",
+      "m": "云"
+    },
+    {
+      "pos": "adj.",
+      "w": "cloudless",
+      "p": "/ˈklaʊdləs/",
+      "m": "无云的"
+    },
+    {
+      "pos": "n.",
+      "w": "overcast",
+      "p": "/ˈəʊvəkɑːst/",
+      "m": "阴天"
+    },
+    {
+      "pos": "adj.",
+      "w": "sunny",
+      "p": "/ˈsʌni/",
+      "m": "晴朗的"
+    },
+    {
+      "pos": "n.",
+      "w": "rain",
+      "p": "/reɪn/",
+      "m": "雨"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a cloudy day",
+      "meaning": "阴天"
+    },
+    {
+      "pattern": "cloudy sky",
+      "meaning": "多云的天空"
+    },
+    {
+      "pattern": "get cloudy",
+      "meaning": "变阴"
+    },
+    {
+      "pattern": "cloudy weather",
+      "meaning": "阴天天气"
+    },
+    {
+      "pattern": "partly cloudy",
+      "meaning": "局部多云"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was a {{w}} day.",
+      "cn": "那是个阴天。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sky is {{w}} today.",
+      "cn": "今天天空多云。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It looks {{w}}.",
+      "cn": "看起来要阴天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Clouds make the sky {{w}}.",
+      "cn": "云让天空变得多云。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cloudy 是多云，不是下雨",
+      "text": "cloudy 指云多，rainy 才是下雨。",
+      "wrong": "It is rainy 想说多云",
+      "right": "It is cloudy"
+    },
+    {
+      "tip": "cloud 是可数名词",
+      "text": "一朵云 a cloud，很多云 clouds。",
+      "wrong": "many cloud",
+      "right": "many clouds"
+    },
+    {
+      "tip": "overcast 是阴天",
+      "text": "overcast 比 cloudy 更阴沉。",
+      "wrong": "a cloudy 指全阴",
+      "right": "an overcast sky"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cloudy",
+        "多云的",
+        "a cloudy day"
+      ],
+      [
+        "sunny",
+        "晴朗的",
+        "a sunny day"
+      ],
+      [
+        "rainy",
+        "下雨的",
+        "a rainy day"
+      ],
+      [
+        "overcast",
+        "阴沉的",
+        "an overcast sky"
+      ],
+      [
+        "clear",
+        "晴朗的",
+        "a clear sky"
+      ]
+    ],
+    "chant": "多云 cloudy，晴朗 sunny，下雨 rainy，阴沉 overcast，清澈 clear。"
+  },
+  "fills": [
+    {
+      "sentence": "It was a ___ day.",
+      "answer": "cloudy",
+      "hint": "多云的"
+    },
+    {
+      "sentence": "Look at the ___.",
+      "answer": "clouds",
+      "hint": "云"
+    },
+    {
+      "sentence": "It is a ___ day, not rainy.",
+      "answer": "cloudy",
+      "hint": "阴的"
+    },
+    {
+      "sentence": "Today is ___, so bring an umbrella.",
+      "answer": "rainy",
+      "hint": "下雨的"
+    },
+    {
+      "sentence": "The sky is ___ and blue.",
+      "answer": "clear",
+      "hint": "晴朗的"
+    }
+  ],
+  "review": [
+    "复述公园乌云低压的画面",
+    "记满是云的本义",
+    "分清 cloudy / rainy / overcast",
+    "记住 cloudy 不是下雨"
+  ],
+  "writeSample": "In a park heavy grey clouds gather overhead, the grass and empty bench quiet under the dull light, as if rain might fall."
+}

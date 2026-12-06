@@ -1,0 +1,206 @@
+{
+  "word": "gray",
+  "ipaUK": "ɡreɪ",
+  "ipaUS": "ɡreɪ",
+  "pos": "adj./n.",
+  "gloss": "灰色的",
+  "skin": {
+    "name": "围灰围巾的女士",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "gray（灰）",
+    "origin": "拉丁语 griseus 指\"灰白\"",
+    "sense": "黑白之间的颜色"
+  },
+  "scene": {
+    "main": "一位女士穿着深色大衣，围着一条灰色围巾，站在窗边，头发是深色的，灰围巾在深色衣服上很显眼",
+    "sub": "深浅之间的那个颜色",
+    "template": "gray",
+    "labels": [
+      "scarf",
+      "winter"
+    ]
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "gray",
+      "p": "/ɡreɪ/",
+      "m": "灰色的"
+    },
+    {
+      "pos": "n.",
+      "w": "grayness",
+      "p": "/ˈɡreɪnəs/",
+      "m": "灰"
+    },
+    {
+      "pos": "adj.",
+      "w": "greyish",
+      "p": "微灰的"
+    },
+    {
+      "pos": "n.",
+      "w": "greyhound",
+      "p": "/ˈɡreɪhaʊnd/",
+      "m": "灵缇犬"
+    },
+    {
+      "pos": "adj.",
+      "w": "silver",
+      "p": "/ˈsɪlvə(r)/",
+      "m": "银色的"
+    },
+    {
+      "pos": "n.",
+      "w": "ash",
+      "p": "/æʃ/",
+      "m": "灰烬"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "gray hair",
+      "meaning": "白发"
+    },
+    {
+      "pattern": "a gray sky",
+      "meaning": "灰蒙蒙的天"
+    },
+    {
+      "pattern": "gray and white",
+      "meaning": "灰白"
+    },
+    {
+      "pattern": "turn gray",
+      "meaning": "变灰白"
+    },
+    {
+      "pattern": "in the gray",
+      "meaning": "在灰暗中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a {{w}} scarf.",
+      "cn": "她围着灰围巾。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His hair has turned {{w}}.",
+      "cn": "他的头发变白了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The sky is {{w}} today.",
+      "cn": "今天天灰蒙蒙的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There was a {{w}} cat on the step.",
+      "cn": "台阶上有只灰猫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "gray 美式，grey 英式",
+      "text": "gray 是美式拼写，grey 是英式。",
+      "wrong": "grey 美式拼写",
+      "right": "gray 美式；grey 英式"
+    },
+    {
+      "tip": "gray hair 是白发",
+      "text": "gray hair 指头发变灰白，即老了。",
+      "wrong": "gray hair 指灰尘头发",
+      "right": "gray hair 指白发"
+    },
+    {
+      "tip": "颜色词作名词",
+      "text": "gray 也可作名词\"灰色\"。",
+      "wrong": "in gray 穿灰色",
+      "right": "in gray"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gray",
+        "灰色",
+        "a gray scarf"
+      ],
+      [
+        "black",
+        "黑色",
+        "a black cat"
+      ],
+      [
+        "white",
+        "白色",
+        "white hair"
+      ],
+      [
+        "silver",
+        "银色",
+        "silver hair"
+      ],
+      [
+        "pale",
+        "苍白",
+        "a pale face"
+      ]
+    ],
+    "chant": "灰 gray，黑 black，白 white，银 silver，苍白 pale。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a ___ scarf.",
+      "answer": "gray",
+      "hint": "灰色的"
+    },
+    {
+      "sentence": "His hair has turned ___.",
+      "answer": "gray",
+      "hint": "灰白"
+    },
+    {
+      "sentence": "The sky is ___ today.",
+      "answer": "gray",
+      "hint": "灰蒙蒙"
+    },
+    {
+      "sentence": "There was a ___ cat.",
+      "answer": "gray",
+      "hint": "灰色的"
+    },
+    {
+      "sentence": "British spelling is ___.",
+      "answer": "grey",
+      "hint": "英式拼写"
+    }
+  ],
+  "review": [
+    "复述女士围灰围巾的画面",
+    "记黑白之间的本义",
+    "分清 gray / grey / silver",
+    "记住 gray hair 是白发"
+  ],
+  "writeSample": "She wore a {{w}} scarf."
+}

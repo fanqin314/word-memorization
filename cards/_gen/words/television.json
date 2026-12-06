@@ -1,0 +1,207 @@
+{
+  "word": "television",
+  "ipaUK": "ˈtelɪvɪʒn",
+  "ipaUS": "ˈtelɪvɪʒn",
+  "pos": "n.",
+  "gloss": "电视",
+  "skin": {
+    "name": "客厅看电视",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "tele（远）+ vision（看）",
+    "origin": "远处传来的画面",
+    "sense": "把远处影像传来看"
+  },
+  "scene": {
+    "main": "客厅里一家人坐在沙发和椅子上看电视，屏幕上正播着节目，窗外是傍晚的光，屋里安静",
+    "sub": "把远处画面搬到眼前",
+    "template": "television",
+    "labels": [
+      "screen",
+      "sofa"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "television",
+      "p": "/ˈtelɪvɪʒn/",
+      "m": "电视"
+    },
+    {
+      "pos": "n.",
+      "w": "TV",
+      "p": "/ˌtiː ˈviː/",
+      "m": "电视（简称）"
+    },
+    {
+      "pos": "n.",
+      "w": "telephone",
+      "p": "/ˈtelɪfəʊn/",
+      "m": "电话"
+    },
+    {
+      "pos": "n.",
+      "w": "vision",
+      "p": "/ˈvɪʒn/",
+      "m": "视力"
+    },
+    {
+      "pos": "adj.",
+      "w": "visual",
+      "p": "/ˈvɪʒuəl/",
+      "m": "视觉的"
+    },
+    {
+      "pos": "n.",
+      "w": "telescope",
+      "p": "/ˈtelɪskəʊp/",
+      "m": "望远镜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "watch television",
+      "meaning": "看电视"
+    },
+    {
+      "pattern": "on television",
+      "meaning": "在电视上"
+    },
+    {
+      "pattern": "a television set",
+      "meaning": "一台电视机"
+    },
+    {
+      "pattern": "television program",
+      "meaning": "电视节目"
+    },
+    {
+      "pattern": "turn on the television",
+      "meaning": "打开电视"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They watch {{w}} every evening.",
+      "cn": "他们每晚看电视。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I saw the news on {{w}}.",
+      "cn": "我在电视上看到新闻。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn off the {{w}}.",
+      "cn": "关掉电视。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a new {{w}} in the room.",
+      "cn": "屋里有个新电视。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "television 泛指媒介不可数",
+      "text": "watch television 不加 a，一台电视 a television。",
+      "wrong": "watch a television 泛指看电视",
+      "right": "watch television"
+    },
+    {
+      "tip": "TV 是简称",
+      "text": "TV 是 television 的口语简称。",
+      "wrong": "watch TV 正式",
+      "right": "watch television"
+    },
+    {
+      "tip": "tele- 表远",
+      "text": "telephone 远声，television 远视。",
+      "wrong": "tele 表近",
+      "right": "tele 表远"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "television",
+        "电视（媒介／机）",
+        "watch television"
+      ],
+      [
+        "TV",
+        "电视（口语）",
+        "watch TV"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "a big screen"
+      ],
+      [
+        "movie",
+        "电影",
+        "a movie"
+      ],
+      [
+        "radio",
+        "收音机",
+        "listen to the radio"
+      ]
+    ],
+    "chant": "电视 television，口语 TV，屏幕 screen，电影 movie，收音机 radio。"
+  },
+  "fills": [
+    {
+      "sentence": "They watch ___ every evening.",
+      "answer": "television",
+      "hint": "电视"
+    },
+    {
+      "sentence": "I saw it on ___.",
+      "answer": "TV",
+      "hint": "电视"
+    },
+    {
+      "sentence": "Turn off the ___.",
+      "answer": "television",
+      "hint": "电视"
+    },
+    {
+      "sentence": "There is a new ___ in the room.",
+      "answer": "television",
+      "hint": "电视机"
+    },
+    {
+      "sentence": "She listens to the ___.",
+      "answer": "radio",
+      "hint": "收音机"
+    }
+  ],
+  "review": [
+    "复述客厅一家看电视的画面",
+    "记远＋看本义",
+    "分清 television / screen / movie",
+    "记住 watch television"
+  ],
+  "writeSample": "They watch {{w}} every evening."
+}

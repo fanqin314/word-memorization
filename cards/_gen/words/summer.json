@@ -1,0 +1,207 @@
+{
+  "word": "summer",
+  "ipaUK": "ˈsʌmə(r)",
+  "ipaUS": "ˈsʌmər",
+  "pos": "n.",
+  "gloss": "夏天",
+  "skin": {
+    "name": "夏日戏水池",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "summer（夏天）",
+    "origin": "古英语 sumor 指\"夏季\"",
+    "sense": "一年中最热的一段"
+  },
+  "scene": {
+    "main": "夏日的水池里几个孩子在戏水，有人戴着泳帽，阳光强烈，池边有树和草地，充满夏天的热闹",
+    "sub": "最热的那段季节",
+    "template": "summer",
+    "labels": [
+      "pool",
+      "children"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "summer",
+      "p": "/ˈsʌmə(r)/",
+      "m": "夏天"
+    },
+    {
+      "pos": "n.",
+      "w": "summertime",
+      "p": "/ˈsʌmətaɪm/",
+      "m": "夏季"
+    },
+    {
+      "pos": "adj.",
+      "w": "summery",
+      "p": "/ˈsʌməri/",
+      "m": "夏天的"
+    },
+    {
+      "pos": "n.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "春天"
+    },
+    {
+      "pos": "n.",
+      "w": "autumn",
+      "p": "/ˈɔːtəm/",
+      "m": "秋天"
+    },
+    {
+      "pos": "n.",
+      "w": "winter",
+      "p": "/ˈwɪntə(r)/",
+      "m": "冬天"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in summer",
+      "meaning": "在夏天"
+    },
+    {
+      "pattern": "summer holiday",
+      "meaning": "暑假"
+    },
+    {
+      "pattern": "summer vacation",
+      "meaning": "暑假（美）"
+    },
+    {
+      "pattern": "this summer",
+      "meaning": "今年夏天"
+    },
+    {
+      "pattern": "summer camp",
+      "meaning": "夏令营"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children swim in {{w}} here.",
+      "cn": "孩子们夏天在这里游泳。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went camping this {{w}}.",
+      "cn": "今年夏天我们去露营了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} is my favorite season.",
+      "cn": "夏天是我最喜欢的季节。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} sun is strong.",
+      "cn": "夏天的太阳很猛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in summer 不加 the",
+      "text": "\"在夏天\"是 in summer。",
+      "wrong": "in the summer 泛指每年夏天",
+      "right": "in summer"
+    },
+    {
+      "tip": "summer 首字母不大写",
+      "text": "季节名一般小写，除非标题。",
+      "wrong": "Summer is hot 句首大写",
+      "right": "Summer is hot 句首"
+    },
+    {
+      "tip": "summer 与 summertime",
+      "text": "summertime 更口语。",
+      "wrong": "in summertime 也可以",
+      "right": "in summer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "summer",
+        "夏天",
+        "in summer"
+      ],
+      [
+        "spring",
+        "春天",
+        "in spring"
+      ],
+      [
+        "autumn",
+        "秋天",
+        "in autumn"
+      ],
+      [
+        "fall",
+        "秋天（美）",
+        "in fall"
+      ],
+      [
+        "winter",
+        "冬天",
+        "in winter"
+      ]
+    ],
+    "chant": "夏 summer，春 spring，秋 autumn，美式 fall，冬 winter。"
+  },
+  "fills": [
+    {
+      "sentence": "Children swim in ___ here.",
+      "answer": "summer",
+      "hint": "夏天"
+    },
+    {
+      "sentence": "We went camping this ___.",
+      "answer": "summer",
+      "hint": "夏天"
+    },
+    {
+      "sentence": "___ is my favorite season.",
+      "answer": "Summer",
+      "hint": "夏天"
+    },
+    {
+      "sentence": "In ___ leaves fall.",
+      "answer": "autumn",
+      "hint": "秋天"
+    },
+    {
+      "sentence": "In ___ it is cold.",
+      "answer": "winter",
+      "hint": "冬天"
+    }
+  ],
+  "review": [
+    "复述孩子夏日戏水的画面",
+    "记最热季节本义",
+    "分清 summer / spring / autumn",
+    "记住 in summer 不加 the"
+  ],
+  "writeSample": "Children swim in {{w}} here."
+}

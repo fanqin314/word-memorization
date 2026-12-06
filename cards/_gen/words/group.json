@@ -1,0 +1,207 @@
+{
+  "word": "group",
+  "ipaUK": "ɡruːp",
+  "ipaUS": "ɡruːp",
+  "pos": "n.",
+  "gloss": "组 · 群",
+  "skin": {
+    "name": "草地上聚餐的一群",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "group（群）",
+    "origin": "法语 groupe 指\"一群\"",
+    "sense": "聚在一起的一些人"
+  },
+  "scene": {
+    "main": "草地上一群人围坐在一起聚餐，有人举杯有人夹菜，篮子和水壶摆着，大家有说有笑",
+    "sub": "聚在一起的那些人",
+    "template": "group",
+    "labels": [
+      "picnic",
+      "people"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "组"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队"
+    },
+    {
+      "pos": "n.",
+      "w": "crowd",
+      "p": "/kraʊd/",
+      "m": "人群"
+    },
+    {
+      "pos": "v.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "分组"
+    },
+    {
+      "pos": "n.",
+      "w": "class",
+      "p": "/klɑːs/",
+      "m": "班级"
+    },
+    {
+      "pos": "n.",
+      "w": "community",
+      "p": "/kəˈmjuːnəti/",
+      "m": "社区"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a group of",
+      "meaning": "一群"
+    },
+    {
+      "pattern": "group work",
+      "meaning": "小组作业"
+    },
+    {
+      "pattern": "in a group",
+      "meaning": "成群地"
+    },
+    {
+      "pattern": "a study group",
+      "meaning": "学习小组"
+    },
+    {
+      "pattern": "group photo",
+      "meaning": "合影"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of people are picnicking.",
+      "cn": "一群人在野餐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We work in {{w}}.",
+      "cn": "我们分组工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} photo here.",
+      "cn": "这里有张合影。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The teacher divided us into {{w}}.",
+      "cn": "老师把我们分组。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a group of 后接复数",
+      "text": "a group of students，谓语用复数还是单数看强调。",
+      "wrong": "A group of students are here.",
+      "right": "A group of students are here."
+    },
+    {
+      "tip": "group 作集合名词",
+      "text": "强调整体用单数，强调成员用复数。",
+      "wrong": "The group are discussing 强调整体",
+      "right": "The group is discussing"
+    },
+    {
+      "tip": "team 是有组织的队",
+      "text": "group 泛指一群，team 是为目标组成的队。",
+      "wrong": "a group 一起比赛",
+      "right": "a team"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "group",
+        "群／组（泛）",
+        "a group of people"
+      ],
+      [
+        "team",
+        "队（有组织）",
+        "a team"
+      ],
+      [
+        "crowd",
+        "人群（拥挤）",
+        "a crowd"
+      ],
+      [
+        "class",
+        "班级",
+        "a class"
+      ],
+      [
+        "community",
+        "社区",
+        "a community"
+      ]
+    ],
+    "chant": "群 group，队 team，人群 crowd，班级 class，社区 community。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ of people are picnicking.",
+      "answer": "group",
+      "hint": "群"
+    },
+    {
+      "sentence": "We work in ___.",
+      "answer": "groups",
+      "hint": "小组"
+    },
+    {
+      "sentence": "There is a ___ photo here.",
+      "answer": "group",
+      "hint": "合影"
+    },
+    {
+      "sentence": "The teacher divided us into ___.",
+      "answer": "groups",
+      "hint": "组"
+    },
+    {
+      "sentence": "They form a football ___.",
+      "answer": "team",
+      "hint": "队"
+    }
+  ],
+  "review": [
+    "复述草地上聚餐人群的画面",
+    "记聚在一起一些人的本义",
+    "分清 group / team / crowd",
+    "记住 a group of"
+  ],
+  "writeSample": "A {{w}} of people are picnicking."
+}

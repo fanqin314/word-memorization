@@ -1,0 +1,206 @@
+{
+  "word": "lady",
+  "ipaUK": "ˈleɪdi",
+  "ipaUS": "ˈleɪdi",
+  "pos": "n.",
+  "gloss": "女士",
+  "skin": {
+    "name": "客厅里交谈的女士",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "lady（女士）",
+    "origin": "古英语 hlāfdige 指\"掌家女主人\"",
+    "sense": "有教养的女性"
+  },
+  "scene": {
+    "main": "客厅里两位女士坐在椅子上交谈，一位穿蓝裙子一位穿棕色衣服，旁边有书架和花瓶，光线柔和",
+    "sub": "举止得体的女性",
+    "template": "lady",
+    "labels": [
+      "living room",
+      "chairs"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lady",
+      "p": "/ˈleɪdi/",
+      "m": "女士"
+    },
+    {
+      "pos": "n.",
+      "w": "ladies",
+      "p": "/ˈleɪdiz/",
+      "m": "女士们"
+    },
+    {
+      "pos": "n.",
+      "w": "gentleman",
+      "p": "/ˈdʒentlmən/",
+      "m": "绅士"
+    },
+    {
+      "pos": "n.",
+      "w": "woman",
+      "p": "/ˈwʊmən/",
+      "m": "女人"
+    },
+    {
+      "pos": "adj.",
+      "w": "ladylike",
+      "p": "/ˈleɪdilaɪk/",
+      "m": "有淑女风范的"
+    },
+    {
+      "pos": "n.",
+      "w": "first lady",
+      "p": "第一夫人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ladies and gentlemen",
+      "meaning": "女士们先生们"
+    },
+    {
+      "pattern": "a young lady",
+      "meaning": "年轻女士"
+    },
+    {
+      "pattern": "the lady in blue",
+      "meaning": "穿蓝衣的女士"
+    },
+    {
+      "pattern": "lady friend",
+      "meaning": "女性朋友"
+    },
+    {
+      "pattern": "ladies' room",
+      "meaning": "女洗手间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} in blue is my aunt.",
+      "cn": "穿蓝衣的女士是我姑姑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Ladies and {{w}}{{w}}, welcome.",
+      "cn": "女士们先生们，欢迎。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I help you, {{w}}?",
+      "cn": "需要帮忙吗，女士？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a nice old {{w}}.",
+      "cn": "她是位和蔼的老太太。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lady 复数 ladies",
+      "text": "lady 变 y 为 i 加 es：ladies。",
+      "wrong": "ladys 拼写错",
+      "right": "ladies"
+    },
+    {
+      "tip": "ladies' room 撇号",
+      "text": "复数 ladies 后撇号在 s 后：ladies' room。",
+      "wrong": "lady's room 指一位女士",
+      "right": "ladies' room"
+    },
+    {
+      "tip": "lady 比 woman 正式",
+      "text": "lady 更礼貌正式，woman 中性。",
+      "wrong": "a lady 更礼貌",
+      "right": "a woman 中性"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lady",
+        "女士（礼貌）",
+        "a young lady"
+      ],
+      [
+        "woman",
+        "女人（中性）",
+        "a woman"
+      ],
+      [
+        "gentleman",
+        "绅士",
+        "a gentleman"
+      ],
+      [
+        "man",
+        "男人",
+        "a man"
+      ],
+      [
+        "girl",
+        "女孩",
+        "a little girl"
+      ]
+    ],
+    "chant": "女士 lady，女人 woman，绅士 gentleman，男人 man，女孩 girl。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ in blue is my aunt.",
+      "answer": "lady",
+      "hint": "女士"
+    },
+    {
+      "sentence": "Ladies and ___, welcome.",
+      "answer": "gentlemen",
+      "hint": "先生们"
+    },
+    {
+      "sentence": "Where is the ___' room?",
+      "answer": "ladies",
+      "hint": "女洗手间"
+    },
+    {
+      "sentence": "She is a nice old ___.",
+      "answer": "lady",
+      "hint": "女士"
+    },
+    {
+      "sentence": "That young ___ is my sister.",
+      "answer": "woman",
+      "hint": "女人"
+    }
+  ],
+  "review": [
+    "复述客厅两位女士交谈的画面",
+    "记掌家女主人的本义",
+    "分清 lady / woman / gentleman",
+    "记住复数 ladies"
+  ],
+  "writeSample": "In a soft-lit living room two women sit in chairs talking, one in a blue dress and the other in brown, a bookshelf and vase nearby."
+}

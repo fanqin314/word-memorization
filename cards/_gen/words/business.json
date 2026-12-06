@@ -1,0 +1,207 @@
+{
+  "word": "business",
+  "ipaUK": "ˈbɪznəs",
+  "ipaUS": "ˈbɪznəs",
+  "pos": "n.",
+  "gloss": "生意 · 事务",
+  "skin": {
+    "name": "摊前交易的顾客",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "grid",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "busy（忙）+ -ness",
+    "origin": "busi 忙＋ness 名词",
+    "sense": "忙着做的事、买卖"
+  },
+  "scene": {
+    "main": "市场摊位前一位女士在和小贩交易，摊上摆着蔬果，钱递过去东西交过来，是日常买卖的一幕",
+    "sub": "忙着买卖的那件事",
+    "template": "business",
+    "labels": [
+      "stall",
+      "customer"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "business",
+      "p": "/ˈbɪznəs/",
+      "m": "生意"
+    },
+    {
+      "pos": "adj.",
+      "w": "busy",
+      "p": "/ˈbɪzi/",
+      "m": "忙的"
+    },
+    {
+      "pos": "n.",
+      "w": "businessman",
+      "p": "/ˈbɪznəsmæn/",
+      "m": "商人"
+    },
+    {
+      "pos": "n.",
+      "w": "businesswoman",
+      "p": "/ˈbɪznəswʊmən/",
+      "m": "女商人"
+    },
+    {
+      "pos": "n.",
+      "w": "company",
+      "p": "/ˈkʌmpəni/",
+      "m": "公司"
+    },
+    {
+      "pos": "adj.",
+      "w": "commercial",
+      "p": "/kəˈmɜːʃl/",
+      "m": "商业的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "do business",
+      "meaning": "做生意"
+    },
+    {
+      "pattern": "on business",
+      "meaning": "出差"
+    },
+    {
+      "pattern": "business hours",
+      "meaning": "营业时间"
+    },
+    {
+      "pattern": "a business trip",
+      "meaning": "出差"
+    },
+    {
+      "pattern": "mind your own business",
+      "meaning": "少管闲事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is doing {{w}} at the stall.",
+      "cn": "她在摊位前做生意。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is away on {{w}}.",
+      "cn": "他出差了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This is none of your {{w}}.",
+      "cn": "这不关你的事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop is open during {{w}} hours.",
+      "cn": "商店营业时间开门。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "business 作\"生意\"不可数",
+      "text": "do business 不加 a。",
+      "wrong": "do a business 泛指做生意",
+      "right": "do business"
+    },
+    {
+      "tip": "on business 是出差",
+      "text": "on business 指出差。",
+      "wrong": "on a business 出差",
+      "right": "on business"
+    },
+    {
+      "tip": "mind your own business",
+      "text": "管好你自己的事。",
+      "wrong": "mind your business",
+      "right": "mind your own business"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "business",
+        "生意／事务",
+        "do business"
+      ],
+      [
+        "company",
+        "公司",
+        "a company"
+      ],
+      [
+        "trade",
+        "贸易",
+        "international trade"
+      ],
+      [
+        "commerce",
+        "商业",
+        "commerce"
+      ],
+      [
+        "job",
+        "工作",
+        "a job"
+      ]
+    ],
+    "chant": "生意 business，公司 company，贸易 trade，商业 commerce，工作 job。"
+  },
+  "fills": [
+    {
+      "sentence": "She is doing ___ at the stall.",
+      "answer": "business",
+      "hint": "生意"
+    },
+    {
+      "sentence": "He is away on ___.",
+      "answer": "business",
+      "hint": "出差"
+    },
+    {
+      "sentence": "This is none of your ___.",
+      "answer": "business",
+      "hint": "事"
+    },
+    {
+      "sentence": "The shop is open during ___ hours.",
+      "answer": "business",
+      "hint": "营业"
+    },
+    {
+      "sentence": "He runs a small ___.",
+      "answer": "company",
+      "hint": "公司"
+    }
+  ],
+  "review": [
+    "复述摊前交易的画面",
+    "记忙着做的事本义",
+    "分清 business / company / trade",
+    "记住 do business 不加 a"
+  ],
+  "writeSample": "She is doing {{w}} at the stall."
+}

@@ -1,0 +1,206 @@
+{
+  "word": "dollar",
+  "ipaUK": "ˈdɒlə(r)",
+  "ipaUS": "ˈdɑːlər",
+  "pos": "n.",
+  "gloss": "美元",
+  "skin": {
+    "name": "厨房递钱付款",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "dollar（美元）",
+    "origin": "来自德语银币 Thaler 的简称",
+    "sense": "一种银币，后成货币单位"
+  },
+  "scene": {
+    "main": "厨房里一位女士把几张钞票递给另一位，像是在结算买东西的钱，台面上有杯子和食材，动作很自然",
+    "sub": "手里递过去的那张钱",
+    "template": "dollar",
+    "labels": [
+      "money",
+      "kitchen"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dollar",
+      "p": "/ˈdɒlə(r)/",
+      "m": "美元"
+    },
+    {
+      "pos": "n.",
+      "w": "dollars",
+      "p": "美元（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "money",
+      "p": "/ˈmʌni/",
+      "m": "钱"
+    },
+    {
+      "pos": "n.",
+      "w": "cent",
+      "p": "/sent/",
+      "m": "美分"
+    },
+    {
+      "pos": "n.",
+      "w": "cash",
+      "p": "/kæʃ/",
+      "m": "现金"
+    },
+    {
+      "pos": "n.",
+      "w": "price",
+      "p": "/praɪs/",
+      "m": "价格"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "one dollar",
+      "meaning": "一美元"
+    },
+    {
+      "pattern": "a dollar bill",
+      "meaning": "一美元纸币"
+    },
+    {
+      "pattern": "dollar sign",
+      "meaning": "美元符号"
+    },
+    {
+      "pattern": "make a dollar",
+      "meaning": "挣钱"
+    },
+    {
+      "pattern": "a dollar or two",
+      "meaning": "一两美元"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It costs five {{w}}.",
+      "cn": "这东西五美元。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I only have one {{w}}.",
+      "cn": "我只有一美元。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Here is your {{w}}.",
+      "cn": "给你的美元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A hundred cents make one {{w}}.",
+      "cn": "一百美分是一美元。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dollar 可数",
+      "text": "一美元 a dollar，多美元 dollars。",
+      "wrong": "five dollar",
+      "right": "five dollars"
+    },
+    {
+      "tip": "dollar 与 dollar sign",
+      "text": "$ 是美元符号 dollar sign。",
+      "wrong": "$ 念 dollar",
+      "right": "$ 念 dollar sign 符号"
+    },
+    {
+      "tip": "美分是 cent",
+      "text": "一美元一百美分。",
+      "wrong": "100 dollars make a cent",
+      "right": "100 cents make a dollar"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dollar",
+        "美元",
+        "one dollar"
+      ],
+      [
+        "cent",
+        "美分",
+        "a cent"
+      ],
+      [
+        "pound",
+        "英镑",
+        "a pound"
+      ],
+      [
+        "yuan",
+        "元",
+        "one yuan"
+      ],
+      [
+        "cash",
+        "现金",
+        "in cash"
+      ]
+    ],
+    "chant": "美元 dollar，美分 cent，英镑 pound，元 yuan，现金 cash。"
+  },
+  "fills": [
+    {
+      "sentence": "It costs five ___.",
+      "answer": "dollars",
+      "hint": "美元"
+    },
+    {
+      "sentence": "I only have one ___.",
+      "answer": "dollar",
+      "hint": "美元"
+    },
+    {
+      "sentence": "A hundred cents make one ___.",
+      "answer": "dollar",
+      "hint": "美元"
+    },
+    {
+      "sentence": "The symbol $ is a ___.",
+      "answer": "dollar sign",
+      "hint": "美元符号"
+    },
+    {
+      "sentence": "He paid in ___.",
+      "answer": "cash",
+      "hint": "现金"
+    }
+  ],
+  "review": [
+    "复述递钞票付款的画面",
+    "记银币本义",
+    "分清 dollar / cent / pound",
+    "记住 dollar 可数"
+  ],
+  "writeSample": "It costs five dollars, so she hands the money across the kitchen counter."
+}

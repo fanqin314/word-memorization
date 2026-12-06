@@ -1,0 +1,205 @@
+{
+  "word": "cake",
+  "ipaUK": "keɪk",
+  "ipaUS": "keɪk",
+  "pos": "n.",
+  "gloss": "蛋糕",
+  "skin": {
+    "name": "盘中的草莓蛋糕",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "confetti",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "cake（蛋糕）",
+    "origin": "古英语 cacie 指\"扁圆烤饼\"",
+    "sense": "烤成的甜面点"
+  },
+  "scene": {
+    "main": "桌上一盘切开的蛋糕，上面铺着奶油和草莓，女孩托着腮开心地看着，叉子已经准备好",
+    "sub": "甜甜的一块烤面点",
+    "template": "cake",
+    "labels": [
+      "strawberry",
+      "plate"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cake",
+      "p": "/keɪk/",
+      "m": "蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "birthday cake",
+      "p": "生日蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "pancake",
+      "p": "/ˈpænkeɪk/",
+      "m": "薄饼"
+    },
+    {
+      "pos": "n.",
+      "w": "cupcake",
+      "p": "/ˈkʌpkeɪk/",
+      "m": "纸杯蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "baker",
+      "p": "/ˈbeɪkə(r)/",
+      "m": "面包师"
+    },
+    {
+      "pos": "v.",
+      "w": "bake",
+      "p": "/beɪk/",
+      "m": "烘烤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of cake",
+      "meaning": "一块蛋糕"
+    },
+    {
+      "pattern": "birthday cake",
+      "meaning": "生日蛋糕"
+    },
+    {
+      "pattern": "make a cake",
+      "meaning": "做蛋糕"
+    },
+    {
+      "pattern": "a slice of cake",
+      "meaning": "一片蛋糕"
+    },
+    {
+      "pattern": "piece of cake 小菜一碟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a strawberry {{w}}.",
+      "cn": "她做了草莓蛋糕。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We ate birthday {{w}} at the party.",
+      "cn": "我们在聚会上吃了生日蛋糕。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}}?",
+      "cn": "来点蛋糕吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The exam was a piece of {{w}}.",
+      "cn": "考试小菜一碟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a piece of cake 也指容易",
+      "text": "a piece of cake 既是一块蛋糕，也指\"小菜一碟\"。",
+      "wrong": "The test is a piece of cake 很简单",
+      "right": "The test is a piece of cake"
+    },
+    {
+      "tip": "cake 可数也不可数",
+      "text": "整块蛋糕 a cake，切块 a piece of cake。",
+      "wrong": "eat a cake 指吃一整块",
+      "right": "eat a piece of cake"
+    },
+    {
+      "tip": "birthday cake 前不加 a 泛指",
+      "text": "at the birthday cake 不对",
+      "wrong": "have birthday cake",
+      "right": "have a birthday cake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cake",
+        "蛋糕",
+        "a piece of cake"
+      ],
+      [
+        "bread",
+        "面包",
+        "a loaf of bread"
+      ],
+      [
+        "biscuit",
+        "饼干（英式）",
+        "a biscuit"
+      ],
+      [
+        "cookie",
+        "曲奇",
+        "a cookie"
+      ],
+      [
+        "pie",
+        "派",
+        "an apple pie"
+      ]
+    ],
+    "chant": "蛋糕 cake，面包 bread，饼干 biscuit，曲奇 cookie，派 pie。"
+  },
+  "fills": [
+    {
+      "sentence": "She made a strawberry ___.",
+      "answer": "cake",
+      "hint": "蛋糕"
+    },
+    {
+      "sentence": "We ate birthday ___ at the party.",
+      "answer": "cake",
+      "hint": "蛋糕"
+    },
+    {
+      "sentence": "Would you like a piece of ___?",
+      "answer": "cake",
+      "hint": "蛋糕"
+    },
+    {
+      "sentence": "The test was a piece of ___.",
+      "answer": "cake",
+      "hint": "小菜一碟"
+    },
+    {
+      "sentence": "I had a ___ for dessert.",
+      "answer": "pie",
+      "hint": "派"
+    }
+  ],
+  "review": [
+    "复述盘中草莓蛋糕的画面",
+    "记扁圆烤饼本义",
+    "分清 cake / bread / biscuit",
+    "记住 a piece of cake 双义"
+  ],
+  "writeSample": "She made a strawberry {{w}}."
+}

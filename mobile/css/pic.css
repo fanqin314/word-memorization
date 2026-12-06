@@ -5,38 +5,41 @@
 /* 题目模式复用卡片页外壳，只把牌堆换成题目区 */
 .pic-mode .stack,
 .pic-mode .mini-card{display:none;}
-/* 牌堆的位置计数在题目模式下不会更新，留着会和题目计数打架；
-   用 visibility 保留占位，否则网格塌成两列，工具组的底槽会被拉成一整条 */
-.pic-mode .deck-pos{visibility:hidden;}
-.pic-host{position:relative;flex:1;min-height:0;overflow:auto;}
 
-.pic-wrap{
-  display:flex;flex-direction:column;gap:12px;
-  padding:14px 16px 24px;
-  min-height:100%;
+/* 顶栏中间格：题头 + 进度，替掉原来的牌堆计数 */
+.pic-meta{
+  min-width:0;display:flex;flex-direction:column;gap:4px;justify-content:center;
+  padding:0 6px;
 }
-.pic-head{
-  display:flex;align-items:center;gap:8px;
-  font-family:var(--sans);font-size:.78rem;color:var(--ink-faint);
+.pic-meta-row{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  font-family:var(--sans);font-size:.72rem;line-height:1.1;color:var(--ink-mute);
+  white-space:nowrap;
 }
-.pic-head .pm-tag{
-  padding:3px 10px;border-radius:var(--r-pill);
+.pic-meta .pm-tag{
+  padding:2px 8px;border-radius:var(--r-pill);
   background:var(--ac);color:#fff;font-weight:700;letter-spacing:.02em;
 }
-.pic-head .pic-step{flex:1;}
-.pic-head .pic-pos i{font-style:normal;opacity:.45;padding:0 1px;}
+.pic-meta .pic-step{font-size:.7rem;}
+.pic-meta .pic-pos{font-family:var(--mono);font-weight:700;color:var(--ink);}
+.pic-meta .pic-pos i{font-style:normal;opacity:.45;padding:0 1px;}
+.pic-meta .pic-prog{height:4px;border-radius:var(--r-pill);background:var(--rule);overflow:hidden;}
+.pic-meta .pic-prog i{display:block;height:100%;background:var(--ac);transition:width .32s var(--ease);}
 
-.pic-prog{height:6px;border-radius:var(--r-pill);background:var(--rule);overflow:hidden;}
-.pic-prog i{display:block;height:100%;background:var(--ac);transition:width .32s var(--ease);}
-
-.pic-kicker{
-  margin:2px 0 0;font-family:var(--sans);font-size:.8rem;color:var(--ink-faint);
+.pic-host{position:relative;flex:1;min-height:0;overflow:auto;}
+.pic-wrap{
+  display:flex;flex-direction:column;gap:12px;
+  padding:10px 16px 20px;
+  min-height:100%;
 }
+
 .pic-q{
   margin:0;padding:14px 16px;
   background:var(--card);border:1px solid var(--rule);border-radius:var(--r-lg);
   font-family:var(--sans);font-size:1rem;line-height:1.72;color:var(--ink);
 }
+
+/* 看词选图：词 + 音标 */
 .pic-word{
   display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;
   padding:6px 2px 10px;
@@ -99,29 +102,35 @@
   font-family:var(--sans);font-size:.95rem;line-height:1.45;color:var(--ink);
 }
 
-/* 连错三次弹出的单词卡 */
-.pic-sheet{
-  position:fixed;inset:0;z-index:120;
-  display:flex;align-items:center;justify-content:center;
-  padding:18px;font-family:var(--sans);
+/* 错题提示：先例句，再画面 */
+.pic-hints{display:flex;flex-direction:column;gap:8px;}
+.pic-hint{
+  margin:0;padding:10px 12px;
+  border:1px dashed var(--rule);border-radius:var(--r-md);
+  background:color-mix(in srgb,var(--ink) 3%,transparent);
+  font-family:var(--sans);font-size:.82rem;line-height:1.65;color:var(--ink-mute);
 }
-.pic-sheet .ps-mask{position:absolute;inset:0;background:rgba(20,24,28,.55);}
-.ps-panel{
-  position:relative;width:min(340px,84vw);max-height:84vh;overflow:auto;
-  display:flex;flex-direction:column;gap:8px;
-  padding:14px;border-radius:var(--r-lg);
-  background:var(--card);box-shadow:0 20px 60px rgba(0,0,0,.35);
-  animation:psIn .22s var(--ease);
+.pic-hint b{
+  display:inline-block;margin-right:7px;padding:1px 7px;border-radius:var(--r-pill);
+  background:var(--ink);color:#fff;font-size:.68rem;font-weight:700;vertical-align:1px;
 }
-.ps-figure{border-radius:var(--r-md);overflow:hidden;aspect-ratio:16/10;background:#fff;}
-.ps-figure img{display:block;width:100%;height:100%;object-fit:cover;}
-.ps-word{display:flex;align-items:baseline;gap:8px;}
-.ps-word b{font-family:var(--display);font-size:1.6rem;letter-spacing:-.02em;}
-.ps-word .ipa{font-family:var(--mono);font-size:.8rem;color:var(--ink-faint);}
-.ps-gloss{margin:0;font-size:.95rem;color:var(--ink);}
-.ps-scene{margin:0;font-size:.85rem;line-height:1.6;color:var(--ink-mute);}
-.ps-close{
-  margin-top:6px;padding:12px;border:0;border-radius:var(--r-pill);
-  background:var(--ac);color:#fff;font-weight:700;font-size:.92rem;
+
+/* 连错三次：整页盖住，里面就是这个词的 HTML 卡 */
+.pic-card{
+  position:fixed;inset:0;z-index:150;
+  display:flex;flex-direction:column;
+  background:var(--paper);
 }
-@keyframes psIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.pic-card .pc-bar{
+  flex:none;display:flex;align-items:center;gap:10px;
+  padding:8px 12px calc(8px + env(safe-area-inset-top,0px));
+  background:var(--ink);color:#fff;
+  font-family:var(--sans);
+}
+.pic-card .pc-back{
+  appearance:none;border:0;border-radius:var(--r-pill);
+  padding:7px 14px;background:rgba(255,255,255,.16);color:#fff;
+  font-family:var(--sans);font-size:.86rem;font-weight:700;
+}
+.pic-card .pc-word{font-family:var(--display);font-size:1rem;opacity:.85;}
+.pic-card iframe{flex:1;width:100%;border:0;background:var(--paper);}

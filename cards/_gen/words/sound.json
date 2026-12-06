@@ -1,0 +1,207 @@
+{
+  "word": "sound",
+  "ipaUK": "saʊnd",
+  "ipaUS": "saʊnd",
+  "pos": "n./v.",
+  "gloss": "声音 · 听起来",
+  "skin": {
+    "name": "女孩指耳听声音",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "waves",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sound（声音）",
+    "origin": "拉丁语 sonus 指\"声响\"",
+    "sense": "耳朵接收到的声响"
+  },
+  "scene": {
+    "main": "一位女士抬起手指着自己的耳朵，侧着头好像在仔细听什么，背景是窗和植物，示意安静听声",
+    "sub": "侧耳去听那声响",
+    "template": "sound",
+    "labels": [
+      "ear",
+      "listen"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    },
+    {
+      "pos": "v.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "听起来"
+    },
+    {
+      "pos": "adj.",
+      "w": "soundproof",
+      "p": "/ˈsaʊndpruːf/",
+      "m": "隔音的"
+    },
+    {
+      "pos": "n.",
+      "w": "soundtrack",
+      "p": "/ˈsaʊndtræk/",
+      "m": "音轨"
+    },
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪音"
+    },
+    {
+      "pos": "n.",
+      "w": "voice",
+      "p": "/vɔɪs/",
+      "m": "嗓音"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a sound",
+      "meaning": "发出声音"
+    },
+    {
+      "pattern": "sound good",
+      "meaning": "听起来不错"
+    },
+    {
+      "pattern": "the sound of music",
+      "meaning": "音乐声"
+    },
+    {
+      "pattern": "sound asleep",
+      "meaning": "熟睡"
+    },
+    {
+      "pattern": "sound system",
+      "meaning": "音响系统"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I heard a strange {{w}}.",
+      "cn": "我听到奇怪的声音。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "That {{w}}s like a good plan.",
+      "cn": "那听起来是个好计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn down the {{w}}.",
+      "cn": "把声音调小。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the sea is calming.",
+      "cn": "海的声音让人平静。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sound 作系动词接形容词",
+      "text": "sound good 听起来好，不用 well。",
+      "wrong": "It sounds well.",
+      "right": "It sounds good."
+    },
+    {
+      "tip": "sound 与 noise",
+      "text": "sound 中性指声音，noise 是噪音。",
+      "wrong": "a loud noise 指悦耳",
+      "right": "a loud sound"
+    },
+    {
+      "tip": "sound 与 voice",
+      "text": "voice 是人嗓音，sound 泛指声响。",
+      "wrong": "a beautiful sound of hers",
+      "right": "a beautiful voice"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sound",
+        "声音（泛指）",
+        "a strange sound"
+      ],
+      [
+        "noise",
+        "噪音",
+        "a loud noise"
+      ],
+      [
+        "voice",
+        "嗓音",
+        "a sweet voice"
+      ],
+      [
+        "music",
+        "音乐",
+        "pop music"
+      ],
+      [
+        "silence",
+        "寂静",
+        "in silence"
+      ]
+    ],
+    "chant": "声音 sound，噪音 noise，嗓音 voice，音乐 music，寂静 silence。"
+  },
+  "fills": [
+    {
+      "sentence": "I heard a strange ___.",
+      "answer": "sound",
+      "hint": "声音"
+    },
+    {
+      "sentence": "That ___s good.",
+      "answer": "sounds",
+      "hint": "听起来"
+    },
+    {
+      "sentence": "Turn down the ___.",
+      "answer": "sound",
+      "hint": "声音"
+    },
+    {
+      "sentence": "She has a sweet ___.",
+      "answer": "voice",
+      "hint": "嗓音"
+    },
+    {
+      "sentence": "That is too much ___.",
+      "answer": "noise",
+      "hint": "噪音"
+    }
+  ],
+  "review": [
+    "复述女士侧耳听声的画面",
+    "记耳朵接收声响的本义",
+    "分清 sound / noise / voice",
+    "记住 sound 后接形容词"
+  ],
+  "writeSample": "I heard a strange {{w}}."
+}

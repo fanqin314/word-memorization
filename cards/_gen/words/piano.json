@@ -1,0 +1,207 @@
+{
+  "word": "piano",
+  "ipaUK": "piˈænəʊ",
+  "ipaUS": "piˈænoʊ",
+  "pos": "n.",
+  "gloss": "钢琴",
+  "skin": {
+    "name": "舞台上的三角钢琴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "piano（钢琴）",
+    "origin": "意大利语 pianoforte 的简称，piano 弱＋forte 强",
+    "sense": "能弹强弱变化的键盘乐器"
+  },
+  "scene": {
+    "main": "舞台上一架黑色三角钢琴，一个孩子坐在琴凳上弹琴，聚光灯照着琴盖，背景是暖色幕布",
+    "sub": "能弹出强弱的大键盘乐器",
+    "template": "piano",
+    "labels": [
+      "stage",
+      "keys"
+    ]
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "piano",
+      "p": "/piˈænəʊ/",
+      "m": "钢琴"
+    },
+    {
+      "pos": "n.",
+      "w": "pianist",
+      "p": "/ˈpiːənɪst/",
+      "m": "钢琴家"
+    },
+    {
+      "pos": "n.",
+      "w": "keyboard",
+      "p": "/ˈkiːbɔːd/",
+      "m": "键盘"
+    },
+    {
+      "pos": "n.",
+      "w": "violin",
+      "p": "/ˌvaɪəˈlɪn/",
+      "m": "小提琴"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play the piano",
+      "meaning": "弹钢琴"
+    },
+    {
+      "pattern": "a grand piano",
+      "meaning": "三角钢琴"
+    },
+    {
+      "pattern": "piano lesson",
+      "meaning": "钢琴课"
+    },
+    {
+      "pattern": "at the piano",
+      "meaning": "在钢琴前"
+    },
+    {
+      "pattern": "piano keys",
+      "meaning": "琴键"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She plays the {{w}} very well.",
+      "cn": "她钢琴弹得很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He takes {{w}} lessons.",
+      "cn": "他上钢琴课。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} on the stage.",
+      "cn": "舞台上有架钢琴。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is black and shiny.",
+      "cn": "钢琴黑亮黑亮的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "乐器前加 the",
+      "text": "play the piano 要加 the。",
+      "wrong": "play piano 正式",
+      "right": "play the piano"
+    },
+    {
+      "tip": "pianist 是弹琴的人",
+      "text": "piano 是钢琴，pianist 是钢琴家。",
+      "wrong": "He is a piano.",
+      "right": "He is a pianist."
+    },
+    {
+      "tip": "piano 复数 pianos",
+      "text": "直接加 s：pianos。",
+      "wrong": "pianoes 拼写错",
+      "right": "pianos"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "piano",
+        "钢琴（键盘）",
+        "play the piano"
+      ],
+      [
+        "violin",
+        "小提琴",
+        "play the violin"
+      ],
+      [
+        "guitar",
+        "吉他",
+        "play the guitar"
+      ],
+      [
+        "keyboard",
+        "电子琴／键盘",
+        "a keyboard"
+      ],
+      [
+        "organ",
+        "风琴",
+        "play the organ"
+      ]
+    ],
+    "chant": "钢琴 piano，小提琴 violin，吉他 guitar，键盘 keyboard，风琴 organ。"
+  },
+  "fills": [
+    {
+      "sentence": "She plays the ___ well.",
+      "answer": "piano",
+      "hint": "钢琴"
+    },
+    {
+      "sentence": "He is a famous ___.",
+      "answer": "pianist",
+      "hint": "钢琴家"
+    },
+    {
+      "sentence": "There is a grand ___ on stage.",
+      "answer": "piano",
+      "hint": "钢琴"
+    },
+    {
+      "sentence": "He takes ___ lessons.",
+      "answer": "piano",
+      "hint": "钢琴"
+    },
+    {
+      "sentence": "She plays the ___ with a bow.",
+      "answer": "violin",
+      "hint": "小提琴"
+    }
+  ],
+  "review": [
+    "复述舞台三角钢琴孩子弹琴的画面",
+    "记能弹强弱的乐器本义",
+    "分清 piano / pianist / violin",
+    "记住 play the piano"
+  ],
+  "writeSample": "On a stage a black grand piano sits under a spotlight, a child at the keyboard playing, warm curtains behind."
+}
