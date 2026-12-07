@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 14:52:36",
+    "generated":  "2026-12-07 14:53:01",
     "words":  [
                   {
                       "word":  "abandon",
@@ -12639,7 +12639,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "comfort（安慰）+ -able（能…的）（让人浑身松下来的） → \"画面里整个人陷进扶手椅\" → 舒适的",
-                      "scene":  "comfortable = 一个人裹着毯子陷进单人扶手椅，脚边地毯上趴着猫，旁边落地灯亮着，窗前半垂窗帘。",
+                      "scene":  "comfortable = 一个人裹着毯子陷进单人扶手椅，脚边地毯上趴着猫，旁边立着落地灯，窗台摆着绿植。",
                       "q":  [
                                 {
                                     "q":  "This chair is so \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e that I fell asleep.",
@@ -19855,7 +19855,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "en-（在内）+ velope（包裹）（把信裹在里头的那层） → \"画面里两只手正压合封口\" → 信封",
-                      "scene":  "envelope = 两只手捏着一只蓝色信封，正把封口压合，背景是浅色的桌面和一个水瓶。",
+                      "scene":  "envelope = 两只手捏着一只蓝色信封，正把信纸往里放，信封口张开，背景是干净的浅色桌面。",
                       "q":  [
                                 {
                                     "q":  "He sealed the \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and posted it.",
