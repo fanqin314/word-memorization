@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 17:31:16",
+    "generated":  "2026-12-07 17:33:02",
     "words":  [
                   {
                       "word":  "abandon",
@@ -41719,7 +41719,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "plastic \u003c 希腊 plastikos（可塑的）（能捏成任何形状的材料） → \"便宜、耐用、也难烂\" → 塑料",
-                      "scene":  "plastic = 台面上一堆彩色保鲜盒、瓶子和水杯叠在一起，旁边散着各色瓶盖——能捏成任何形状、用完却几百年不烂的东西。",
+                      "scene":  "plastic = 台面上一堆彩色保鲜盒、瓶子和水杯叠在一起——能捏成任何形状、用完却难烂的东西。",
                       "q":  [
                                 {
                                     "q":  "The shop no longer gives free \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e bags.",
@@ -41992,7 +41992,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pocket \u003c 古法语 poke（袋子）（衣服上缝出来的小袋） → \"手插进去的地方\" → 口袋",
-                      "scene":  "pocket = 他站在衣架前，一只手插进外套侧面的那个开口里，另一只手把衣襟往里按——衣服上缝出来、专门装零碎的那只小袋。",
+                      "scene":  "pocket = 他站在衣架前，一只手插进外套侧面的那个开口里——衣服上缝出来、专装零碎的小袋。",
                       "q":  [
                                 {
                                     "q":  "He put the keys in his \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -42343,7 +42343,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pop \u003c popular 的缩写（街头巷尾都在唱的那种） → \"砰一声也用它\" → 流行音乐",
-                      "scene":  "pop = 台上的人握着麦克风唱得起劲，穿红裙的女歌手扭过身，台下一片人举着手跟着摇——街头巷尾都在放的那种曲子。",
+                      "scene":  "pop = 穿红裙的女歌手握着麦克风唱得起劲，台下一片人举着手摇——街头巷尾都在放的曲子。",
                       "q":  [
                                 {
                                     "q":  "She listens to \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e music on the bus.",
@@ -42421,7 +42421,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pork \u003c 拉丁 porcus（猪）（法语借来的\"猪肉\"） → \"活猪叫 pig\" → 猪肉",
-                      "scene":  "pork = 她把一大块烤好的肉按在砧板上，刀切下去露出白白的里层，旁边摆着烤好的蔬菜——餐桌上那个来自猪的字，只说肉不说猪。",
+                      "scene":  "pork = 她把一大块烤肉按在砧板上，刀切下去露出白白的里层——来自猪的那个字，只说肉。",
                       "q":  [
                                 {
                                     "q":  "We had roast \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and potatoes.",
@@ -42616,7 +42616,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "possibly \u003c possible（可能的）+ -ly（有那个可能地） → \"拿不准就这么说\" → 可能",
-                      "scene":  "possibly = 半边天压着雨、半边漏下阳光，她拎着篮子站在坡上抬头看，头顶飘出一个带花园的念头——去还是不去，说不准。",
+                      "scene":  "possibly = 半边天压着雨、半边漏下阳光，她拎着篮子抬头看天——去还是不去，说不准。",
                       "q":  [
                                 {
                                     "q":  "Could you \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e finish it by Friday?",
@@ -43162,7 +43162,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "prepare \u003c 拉丁 prae（先）+ parare（备好）（先把东西摆出来） → \"出门前那一套\" → 准备",
-                      "scene":  "prepare = 她把背包摊在石头上，一样样往里塞，水壶、外套、地图摊开在旁边，山和湖就在身后——出门前先把东西摆齐这件事。",
+                      "scene":  "prepare = 她把背包摊在石头上一样样往里塞，水壶和地图摆开在旁边——出门前先把东西摆齐。",
                       "q":  [
                                 {
                                     "q":  "She is \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eing for the exam in the library.",
@@ -43435,7 +43435,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "prince \u003c 拉丁 princeps（第一个）（国王家的男孩） → \"将来接位那个\" → 王子",
-                      "scene":  "prince = 宝座上的人披着白鼬皮斗篷、戴着重冠，旁边站着个佩小剑的男孩，头上一顶小金冠——国王家里将来接位的那个男孩。",
+                      "scene":  "prince = 宝座上的人披着白鼬皮斗篷，旁边站着个佩小剑、戴小金冠的男孩——将来接位的那个男孩。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e will visit the school tomorrow.",
@@ -43591,7 +43591,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "prize \u003c 拉丁 pretium（价值）（给最值那个人的东西） → \"奖杯、奖金、奖项\" → 奖品",
-                      "scene":  "prize = 花丛前他把一只金色奖杯双手递过去，接的人笑得眼睛都弯了，两个人中间隔着一排盛开的菊——比出来的第一名拿到的那件东西。",
+                      "scene":  "prize = 花丛前他把金色奖杯双手递过去，接的人笑得眼睛都弯了——比出来的第一名拿到的那件东西。",
                       "q":  [
                                 {
                                     "q":  "She won first \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the writing contest.",
@@ -43825,7 +43825,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "professor \u003c pro（公开）+ fateri（承认）（公开承认自己有学问的人） → \"大学里教书做研究的\" → 教授",
-                      "scene":  "professor = 恐龙骨架立在展厅中，一位老师抬手指着它的肋骨讲，坐着的学生仰头跟着看——在大学里教课、也做研究的那个人。",
+                      "scene":  "professor = 恐龙骨架立在展厅里，一位老师抬手讲着肋骨，坐着的学生仰头看——大学里教课做研究的人。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eP\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e Wang will give a talk on Friday.",
@@ -43942,7 +43942,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "promise \u003c 拉丁 pro（向前）+ mittere（送出）（把话先送出去、后面兑现） → \"答应了就得算\" → 承诺",
-                      "scene":  "promise = 两个孩子面对面站在水边，男孩把手里的小花递过去，眼睛看着对方等一个点头——把话先说出口、后面得兑现的那句。",
+                      "scene":  "promise = 两个孩子面对面站在水边，男孩把手里的小花递过去，等一个点头——先说出口、后面得兑现。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed to call me tonight.",
@@ -43981,7 +43981,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pronounce \u003c pro（向外）+ nuntiare（宣告）（把音送出来） → \"张嘴把这个音发出来\" → 发音",
-                      "scene":  "pronounce = 她手指点在唇边、嘴张成那个形状示范，桌对面的男孩也把手指竖在嘴前跟着学，桌上摊着书——把一个词的声音送出来这个动作。",
+                      "scene":  "pronounce = 她手指点在唇边示范口型，对面的男孩也把手指竖在嘴前跟着学——把一个词的声音送出来。",
                       "q":  [
                                 {
                                     "q":  "How do you \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e this word?",
@@ -44020,7 +44020,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "pronunciation \u003c pronounce（发音）+ -ation（念出来的那个样子） → \"口音、重音那一套\" → 发音",
-                      "scene":  "pronunciation = 男孩鼓着腮帮子使劲把那个音顶出来，女老师指着自己嘴边给他看口型，桌上摊着画了圆圈的纸——一个字念出来是什么样，说的就是它。",
+                      "scene":  "pronunciation = 男孩鼓着腮帮子把那个音顶出来，老师指着自己嘴边给他看口型——一个字念出来是什么样。",
                       "q":  [
                                 {
                                     "q":  "Her \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is much better than before.",
@@ -44098,7 +44098,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "properly \u003c proper（恰当的）+ -ly（该怎么做就怎么做） → \"做到位、不糊弄\" → 好好地",
-                      "scene":  "properly = 她把头盔的带子在下巴上扣紧、晃了晃确认不松，才抬腿跨上车座——不是随便对付，该做到的一步不落。",
+                      "scene":  "properly = 她把头盔带子在下巴上扣紧、晃了晃确认不松，才抬腿上车——该做到的一步不落。",
                       "q":  [
                                 {
                                     "q":  "The machine will not work \u003cspan class=\"first-letter\"\u003ep\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e without oil.",
@@ -44722,7 +44722,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "quarter \u003c 拉丁 quartus（第四）（一整个切成四份） → \"一刻钟、一季度都是它\" → 四分之一",
-                      "scene":  "quarter = 烤好的派被切成四份，一份已经被舀出来放在小盘上，剩下的三份还留在烤盘里——一整个平均分四份，其中的那一份。",
+                      "scene":  "quarter = 烤好的派切成四份，一份已经舀到小盘上，剩下三份还在烤盘里——一整个平均分四份里的一份。",
                       "q":  [
                                 {
                                     "q":  "It takes a \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of an hour to walk there.",
@@ -44761,7 +44761,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "queen \u003c 古英语 cwen（女人、妻子）（王室里掌权的那个女人） → \"蜂王也叫它\" → 女王",
-                      "scene":  "queen = 她披着蓝白斑纹的长斗篷站在白石露台上，头上王冠压着发，两侧卫兵持戟站定——坐在这座宫殿最上面的那个女人。",
+                      "scene":  "queen = 她披着蓝白斑纹的长斗篷站在白石露台上，两侧卫兵持戟站定——这座宫殿最上面的那个女人。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e waved to the crowd from the balcony.",
@@ -44956,7 +44956,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "quite \u003c quit（完全清除）的原义（\"完全地\"，后弱化成\"相当\"） → \"程度副词\" → 相当",
-                      "scene":  "quite = 一碗热汤已经喝掉大半，她勺子还举在嘴边，人往椅背上一靠、眉目松下来——不冷不热正合适，那个程度就说它。",
+                      "scene":  "quite = 一碗热汤喝掉大半，她勺子还举在嘴边，人往椅背上一靠——不冷不热正合适的程度。",
                       "q":  [
                                 {
                                     "q":  "The film was \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e good, actually.",
@@ -44995,7 +44995,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "quiz \u003c 18世纪\"古怪的人\"（老师出的一串怪题） → \"小测验、问答\" → 小测验",
-                      "scene":  "quiz = 那人站在白板前，板上贴着一张土星的照片，底下坐的人一个接一个举手抢答——课堂上临时来的一小串题，就是它。",
+                      "scene":  "quiz = 白板上贴着一张土星的照片，底下坐的人一个接一个举手抢答——课堂上临时的一小串题。",
                       "q":  [
                                 {
                                     "q":  "We have a short \u003cspan class=\"first-letter\"\u003eq\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every Friday.",
@@ -45424,7 +45424,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "reach \u003c 古英语 ræcan（伸手够）（手伸长去够到） → \"到了、够着了\" → 到达",
-                      "scene":  "reach = 两个人背着大包站在山顶的岩壁上，一个人抬手遮着光往远处看，山一层压着一层——走了这么久，终于到了那个地方。",
+                      "scene":  "reach = 两个人背着大包站在山顶岩壁上，一个抬手遮光往远处看——走了这么久，终于到了那地方。",
                       "q":  [
                                 {
                                     "q":  "We \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the top before noon.",
@@ -45814,7 +45814,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "recent \u003c 拉丁 recens（新鲜的）（刚出炉、刚发生的） → \"recently 是副词\" → 最近的",
-                      "scene":  "recent = 面包刚出炉，表皮绷得脆亮，旁边已经掰开一块露出里面的气孔，炉火还在后头烧着——刚发生不久的那段时间，就用它。",
+                      "scene":  "recent = 面包刚出炉，表皮绷得脆亮，旁边已经掰开一块露出气孔——刚发生不久的那段时间。",
                       "q":  [
                                 {
                                     "q":  "In \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e years the city has changed a lot.",
@@ -45892,7 +45892,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "reception \u003c re（回）+ capere（拿）（把来的人接下来） → \"前台、招待会\" → 接待处",
-                      "scene":  "reception = 前台后的人把一把钥匙推过台面，接的人手里拎着箱子、身上还带着外面的风——进门先把人接下的那个地方。",
+                      "scene":  "reception = 前台后的人把一把钥匙推过台面，接的人手里还拎着箱子——进门先把人接下的地方。",
                       "q":  [
                                 {
                                     "q":  "Please leave your key at \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -45970,7 +45970,7 @@ window.WORDS_DATA = {
                                     "cor"
                                 ],
                       "morph":  "record \u003c re（回）+ cor（心）（重新放回心里） → \"记下来、也指纪录\" → 记录",
-                      "scene":  "record = 她蹲在小店里，一张张从木箱里翻出旧唱片，手里那张已经举到眼前细看——把声音或事情留下来、以后再放的那种东西。",
+                      "scene":  "record = 她蹲在小店里翻木箱里的旧唱片，手里那张已经举到眼前细看——把声音留下来的东西。",
                       "q":  [
                                 {
                                     "q":  "Keep a \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of what you spend each day.",
@@ -46009,7 +46009,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "recorder \u003c record（记录）+ -er（工具/人）（把声音记下来的那个小机器） → \"也是竖笛\" → 录音机",
-                      "scene":  "recorder = 她举着一支银色小录音笔伸到对方嘴前，另一只手拿着本子，被采访的人微微侧头说话——把声音装进去的那个小东西。",
+                      "scene":  "recorder = 她举着一支银色小录音笔伸到对方嘴边，另一只手拿着本子记——把声音装进去的小东西。",
                       "q":  [
                                 {
                                     "q":  "She turned on the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before the talk.",
@@ -46243,7 +46243,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "refrigerator \u003c re（加强）+ frigerare（使冷）（让东西一直冷着的柜子） → \"口语叫 fridge\" → 冰箱",
-                      "scene":  "refrigerator = 她把冰箱门拉开，冷光一下子照出来，架上塞满蔬菜、水果和瓶瓶罐罐，脚边的猫抬头看——让食物一直冷着的那个柜子。",
+                      "scene":  "refrigerator = 她拉开冰箱门，冷光一下照出来，架上塞满蔬菜水果和瓶瓶罐罐——让食物一直冷着的柜子。",
                       "q":  [
                                 {
                                     "q":  "Put the milk back in the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -46360,7 +46360,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "regular \u003c 拉丁 regula（尺子、规则）（按尺子量着来） → \"定时、均匀、常来\" → 规律的",
-                      "scene":  "regular = 一排花盆摆得整整齐齐，她提着水壶一个接一个浇过去，水从上方的小管子里一滴滴落下来——按点来、不跳过去的那种做法。",
+                      "scene":  "regular = 一排花盆摆得整整齐齐，她提着水壶一个接一个浇过去——按点来、一次都不跳过。",
                       "q":  [
                                 {
                                     "q":  "She takes \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e exercise every morning.",
@@ -46594,7 +46594,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rent \u003c 拉丁 reddere（交回）（按期交回去的那笔钱） → \"租房、收租都用它\" → 租金",
-                      "scene":  "rent = 门开着，屋里的人把一串钥匙递过去，接钥匙的人手里还拎着公文包，客厅的沙发和画都归他用了——按期交钱换住处这件事。",
+                      "scene":  "rent = 门开着，屋里的人把一串钥匙递过去，接的人手里还拎着公文包——按期交钱换住处。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e goes up every June.",
@@ -46633,7 +46633,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "repair \u003c re（再）+ parare（准备）（把坏的重新弄好） → \"修东西、也修关系\" → 修理",
-                      "scene":  "repair = 男孩蹲在地上，把橙色小收音机翻过来搁在膝头，手里螺丝刀一点点往里探，旁边摊着开着的工具箱——把坏掉的东西重新弄好的过程。",
+                      "scene":  "repair = 男孩蹲在地上，把橙色小收音机翻过来搁在膝头，螺丝刀一点点往里探——把坏的东西修好。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed my radio in ten minutes.",
@@ -46750,7 +46750,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "reply \u003c re（回）+ plicare（折）（把话折回去） → \"应一声、答一句\" → 回答",
-                      "scene":  "reply = 咖啡馆里两个人面对面坐着，她身体略往前倾，手比划着，对面的人端着杯子在听——把对方的话接住、再送回去那一下。",
+                      "scene":  "reply = 咖啡馆里两个人面对面坐着，她往前倾着身子比划——把对方的话接住、再送回去。",
                       "q":  [
                                 {
                                     "q":  "He did not \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to my email.",
@@ -46789,7 +46789,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "report \u003c re（回）+ portare（带）（把消息带回来） → \"汇报、报道、报到\" → 报告",
-                      "scene":  "report = 几个人围在桌边，站着的那个手里捏着几张图表，边指边说，坐着的人抬头看——把查过的事带回来、讲给别人听的那份东西。",
+                      "scene":  "report = 几个人围在桌边，站着的那个捏着图表边指边说，坐着的抬头看——把查过的事讲给别人听。",
                       "q":  [
                                 {
                                     "q":  "Please \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e any problems to the office.",
@@ -46828,7 +46828,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "reporter \u003c report（报道）+ -er（人）（把现场带回来的人） → \"扛机器、拿话筒\" → 记者",
-                      "scene":  "reporter = 草地上摄像师扛着大机器对准这边，她把话筒伸到戴帽子的人面前，另一只手举着本子记——把现场带回编辑部的那个人。",
+                      "scene":  "reporter = 摄像师扛着大机器对准这边，她把话筒伸到那人面前，另一只手记着——把现场带回去的人。",
                       "q":  [
                                 {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e asked him about the accident.",
@@ -47179,7 +47179,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "result \u003c re（回）+ saltare（跳）（事情跳回来的那一下） → \"结局、成绩\" → 结果",
-                      "scene":  "result = 客厅地上摊着一地陶片，椅子翻倒在旁边，她站在中间低头看着，狗在门口坐着不敢进来——前面那些事跳回来的那一下。",
+                      "scene":  "result = 客厅地上摊着一地碎陶片，椅子翻倒在旁边，她站着低头看——前面那些事跳回来的那一下。",
                       "q":  [
                                 {
                                     "q":  "The exam \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es come out next week.",
@@ -47569,7 +47569,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rise \u003c 古英语 risan（起来）（自己往上升） → \"不及物，过去式 rose\" → 上升",
-                      "scene":  "rise = 那个彩色大气球慢慢离开地面，越飘越高，地上的人仰头跟着看，田野一片片摊开——自己往上走、不用别人抬的那件事。",
+                      "scene":  "rise = 彩色大气球慢慢离地，越飘越高，地上的人仰头跟着看——自己往上走、不用别人抬。",
                       "q":  [
                                 {
                                     "q":  "Prices have \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003en sharply this year.",
@@ -47725,7 +47725,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "robot \u003c 捷克 robota（苦役）（干苦活的机器） → \"流水线上那只机械臂\" → 机器人",
-                      "scene":  "robot = 流水线上一只黄色机械臂弯下去，爪子一夹就把零件提起来移到下一个位置，旁边站着个穿背带裤的工人看着——替人干重复活的那台机器。",
+                      "scene":  "robot = 黄色机械臂弯下去，爪子一夹把零件提起来移到下一道，旁边工人看着——替人干重复活的机器。",
                       "q":  [
                                 {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e arm lifted the box onto the truck.",
@@ -47764,7 +47764,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rock \u003c 中世纪拉丁 rocca（崖）（山里那块硬家伙） → \"也是摇滚\" → 岩石",
-                      "scene":  "rock = 溪水绕着一块大石头分岔流下去，一个人背着包站到石头顶上，抬脚试了试稳不稳，远处雪山一片——地上最硬的那种大块。",
+                      "scene":  "rock = 溪水绕着一块大石头分岔流下去，一个人站到石头顶上试了试稳不稳——地上最硬的那种大块。",
                       "q":  [
                                 {
                                     "q":  "The path was cut into the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -47842,7 +47842,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "roll \u003c 拉丁 rotula（小轮）（一圈一圈转着走） → \"卷起来也叫它\" → 滚动",
-                      "scene":  "roll = 她弯腰把那个橙色的球放在沙滩上，手掌在后头一推，球顺着坡滚出去，影子跟着一起走——一圈一圈转着往前这件事。",
+                      "scene":  "roll = 她弯腰把橙色球放在沙滩上，手掌在后头一推，球顺坡滚出去——一圈一圈转着往前。",
                       "q":  [
                                 {
                                     "q":  "The ball \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed under the car.",
@@ -47881,7 +47881,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "roof \u003c 古英语 hrof（顶）（屋子最上面那层） → \"屋里的是 ceiling\" → 屋顶",
-                      "scene":  "roof = 红瓦的斜坡屋顶压在房子上，从外面能透过窗看见一家人坐在暖光里，烟囱立在一头——把整个屋子盖在最上面的那层。",
+                      "scene":  "roof = 红瓦的斜坡压在房子上，从外面能透过窗看见一家人坐在暖光里——把屋子整个盖住的那层。",
                       "q":  [
                                 {
                                     "q":  "Rain was coming through the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -47959,7 +47959,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rose \u003c 拉丁 rosa（玫瑰）（带刺却最香的那朵） → \"也是 rise 的过去式\" → 玫瑰",
-                      "scene":  "rose = 戴草帽的人俯下身，鼻子凑到那朵粉色花瓣上闻，手指还捏着花梗小心避开刺，身后一整丛都开着——带刺又最香的那朵花。",
+                      "scene":  "rose = 戴草帽的人俯下身，鼻子凑到粉色花瓣上闻，手指还避着刺——带刺又最香的那朵花。",
                       "q":  [
                                 {
                                     "q":  "He gave her a bunch of red \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es.",
@@ -47998,7 +47998,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "round \u003c 拉丁 rotundus（圆的）（转一圈的形状） → \"也是\"一轮、绕过\"\" → 圆的",
-                      "scene":  "round = 小女孩趴在圆桌边，桌面整个是一圈弧线，盘子杯子都摆在弧上，她下巴搁在手背上——看不出哪边是头哪边是尾的那种形状。",
+                      "scene":  "round = 小女孩趴在圆桌边，盘子和杯子都摆在那道弧线上——看不出哪边是头哪边是尾的形状。",
                       "q":  [
                                 {
                                     "q":  "They sat at a \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e table by the window.",
@@ -48037,7 +48037,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rubber \u003c rub（擦）+ -er（能擦能弹的那种料） → \"雨靴手套都是它\" → 橡胶",
-                      "scene":  "rubber = 桌上摆着一双绿色雨靴和一副黄手套，旁边一只手正把它们往一块儿拢，桌面干干净净——踩水不湿、拉长了还能弹回来的那种材料。",
+                      "scene":  "rubber = 桌上摆着绿色雨靴和一副黄手套，旁边一只手正把它们拢到一块——踩水不湿、拉长还能弹回来的材料。",
                       "q":  [
                                 {
                                     "q":  "Wear \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e gloves when you clean the sink.",
@@ -48076,7 +48076,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rubbish \u003c 古法语 robe（废物）（该扔的那堆东西） → \"也指\"胡说\"\" → 垃圾",
-                      "scene":  "rubbish = 她把袋子往绿色桶上一倾，里面的东西哗啦掉进去，桶盖还开着，旁边的狗凑过来闻了一下——该扔出去的那堆东西。",
+                      "scene":  "rubbish = 她把袋子往绿色桶上一倾，里面的东西哗啦掉进去，狗凑过来闻——该扔出去的那堆。",
                       "q":  [
                                 {
                                     "q":  "Please put the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the bin.",
@@ -48115,7 +48115,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rude \u003c 拉丁 rudis（粗糙未琢）（没打磨过的糙） → \"说话做事不给人留面子\" → 粗鲁的",
-                      "scene":  "rude = 门口那位抱着纸袋的老人刚迈进来，一个男孩从她胳膊底下一头冲过去，袋子晃得差点掉地上，人已经跑远了——不管别人、直冲过去的那股糙劲。",
+                      "scene":  "rude = 老人抱着纸袋刚进门，一个男孩从她胳膊底下一头冲过去，人已经跑远——不管别人那股糙劲。",
                       "q":  [
                                 {
                                     "q":  "It is \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to interrupt people.",
@@ -48154,7 +48154,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "rule \u003c 拉丁 regula（直尺）（拿尺子量出来的线） → \"规定、也指统治\" → 规则",
-                      "scene":  "rule = 泳池边一排孩子站成一列，教练蹲下来比划着手势讲怎么下水，谁都不许先动——写在纸上、人人都得照着来的那几条。",
+                      "scene":  "rule = 泳池边一排孩子站成一列，教练蹲下来比划着讲怎么下水——写在纸上、人人都得照着来。",
                       "q":  [
                                 {
                                     "q":  "Everyone must follow the \u003cspan class=\"first-letter\"\u003er\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es here.",
