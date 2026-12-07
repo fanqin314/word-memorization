@@ -404,7 +404,7 @@ function buildOne(file, opt) {
 }
 
 /* ---------------- 入口 ---------------- */
-(function main() {
+(async function main() {
   const argv = process.argv.slice(2);
   const opt = {
     force: argv.includes('--force'),
@@ -429,6 +429,14 @@ function buildOne(file, opt) {
     }
     const built = files.map(f => buildOne(f, opt));
     console.log(`\n完成 ${built.length} 张，用时 ${Date.now() - startedAt} ms`);
+    /* 顺手补齐真人发音：只写 mobile/audio/，卡片零改动即生效（card-base.js 优先读 mp3、404 回落 TTS）。
+       断网/超时不阻塞，失败下轮再补。 */
+    if (!opt.dry) {
+      const { ensureAudio, summary } = require('./audio');
+      const r = await ensureAudio(built.map(b => b.data.word), { deadlineMs: 45000 });
+      const msg = summary(r);
+      if (msg) console.log('发音：' + msg);
+    }
     if (opt.sync && !opt.dry) {
       console.log('\n刷新 words-data.js …');
       execFileSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(ROOT, '更新单词数据.ps1'), '-NoSync'], { stdio: 'inherit', cwd: ROOT });
