@@ -1,0 +1,210 @@
+{
+  "word": "fair",
+  "ipaUK": "feə",
+  "ipaUS": "fer",
+  "pos": "adj. · n.",
+  "gloss": "公平的 · 集市",
+  "skin": {
+    "name": "公平的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "fair < 古英语 fæger（明亮的、好看的）",
+    "origin": "看着端正、不偏",
+    "sense": "画面里她端着大盘平均分食"
+  },
+  "scene": {
+    "main": "室内长桌旁，一位女士端着满满一大盘食物站在桌边给两个孩子分，孩子仰头看着盘子，窗边有绿植和挂灯",
+    "sub": "端得正、分得均",
+    "template": "fair",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "fair",
+      "p": "/feə/",
+      "m": "公平的"
+    },
+    {
+      "pos": "n.",
+      "w": "fairness",
+      "p": "/ˈfeənəs/",
+      "m": "公平"
+    },
+    {
+      "pos": "adv.",
+      "w": "fairly",
+      "p": "/ˈfeəli/",
+      "m": "相当；公平地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unfair",
+      "p": "/ˌʌnˈfeə/",
+      "m": "不公平的"
+    },
+    {
+      "pos": "adj.",
+      "w": "just",
+      "p": "/dʒʌst/",
+      "m": "公正的"
+    },
+    {
+      "pos": "adj.",
+      "w": "equal",
+      "p": "/ˈiːkwəl/",
+      "m": "平等的"
+    },
+    {
+      "pos": "adj.",
+      "w": "reasonable",
+      "p": "/ˈriːznəbl/",
+      "m": "合理的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be fair to somebody",
+      "meaning": "对某人公平"
+    },
+    {
+      "pattern": "a fair deal",
+      "meaning": "公平的交易"
+    },
+    {
+      "pattern": "fair enough",
+      "meaning": "有道理；可以"
+    },
+    {
+      "pattern": "fair play",
+      "meaning": "公平竞赛"
+    },
+    {
+      "pattern": "a trade fair",
+      "meaning": "贸易博览会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is not {{w}} to blame one person for the team.",
+      "cn": "把团队的问题怪到一个人身上不公平。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is {{w}} enough; let us try your way.",
+      "cn": "有道理，那就按你的办法试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The judge gave both sides a {{w}} hearing.",
+      "cn": "法官让双方都得到了公平的申述机会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hundreds of firms showed their goods at the {{w}}.",
+      "cn": "数百家公司在博览会上展出商品。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fair 是公平，fairly 是相当",
+      "text": "fairly good 表\"还不错\"。",
+      "wrong": "fair good 表还不错",
+      "right": "fairly good"
+    },
+    {
+      "tip": "对某人公平用 to",
+      "text": "不用 for。",
+      "wrong": "fair for him",
+      "right": "fair to him"
+    },
+    {
+      "tip": "fair 还有\"集市\"义",
+      "text": "job fair 是招聘会。",
+      "wrong": "a fair of job",
+      "right": "a job fair"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fair",
+        "公平的",
+        "a fair deal"
+      ],
+      [
+        "just",
+        "公正的（法律）",
+        "a just decision"
+      ],
+      [
+        "equal",
+        "平等的",
+        "equal rights"
+      ],
+      [
+        "unbiased",
+        "无偏见的",
+        "an unbiased report"
+      ],
+      [
+        "reasonable",
+        "合理的",
+        "a reasonable price"
+      ]
+    ],
+    "chant": "公平 fair，公正 just，平等 equal，合理 reasonable。"
+  },
+  "fills": [
+    {
+      "sentence": "It is not ___ to blame one person for the team.",
+      "answer": "fair",
+      "hint": "公平的"
+    },
+    {
+      "sentence": "That is ___ enough; let us try your way.",
+      "answer": "fair",
+      "hint": "有道理"
+    },
+    {
+      "sentence": "The judge gave both sides a ___ hearing.",
+      "answer": "fair",
+      "hint": "公平的"
+    },
+    {
+      "sentence": "Hundreds of firms showed their goods at the ___.",
+      "answer": "fair",
+      "hint": "博览会"
+    },
+    {
+      "sentence": "The rules must be ___ to every player.",
+      "answer": "fair",
+      "hint": "公平的"
+    }
+  ],
+  "review": [
+    "复述端大盘分食的画面",
+    "fair to sb 用 to",
+    "fairly 是\"相当\"",
+    "fair 也指集市"
+  ],
+  "writeSample": "It is not {{w}} to blame one person for the team."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "heart",
+  "ipaUK": "hɑːt",
+  "ipaUS": "hɑːrt",
+  "pos": "n.",
+  "gloss": "心脏 · 内心",
+  "skin": {
+    "name": "心 · 心脏",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "heart < 古英语 heorte，与拉丁 cor 同源",
+    "origin": "胸口里不停跳的那块",
+    "sense": "画面里医生拿着心脏模型讲解"
+  },
+  "scene": {
+    "main": "诊室里一位医生坐着，手里拿着一个心脏模型向对面的女病人讲解，桌上有绿植和文件，墙上有挂画",
+    "sub": "胸口里不停跳的那块",
+    "template": "heart",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "heart",
+      "p": "/hɑːt/",
+      "m": "心脏；内心"
+    },
+    {
+      "pos": "n.",
+      "w": "hearty",
+      "p": "/ˈhɑːti/",
+      "m": "丰盛的"
+    },
+    {
+      "pos": "adj.",
+      "w": "heartfelt",
+      "p": "/ˈhɑːtfelt/",
+      "m": "真诚的"
+    },
+    {
+      "pos": "adj.",
+      "w": "heartless",
+      "p": "/ˈhɑːtləs/",
+      "m": "无情的"
+    },
+    {
+      "pos": "n.",
+      "w": "chest",
+      "p": "/tʃest/",
+      "m": "胸膛"
+    },
+    {
+      "pos": "n.",
+      "w": "pulse",
+      "p": "/pʌls/",
+      "m": "脉搏"
+    },
+    {
+      "pos": "n.",
+      "w": "lung",
+      "p": "/lʌŋ/",
+      "m": "肺"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by heart",
+      "meaning": "凭记忆"
+    },
+    {
+      "pattern": "heart attack",
+      "meaning": "心脏病发作"
+    },
+    {
+      "pattern": "learn by heart",
+      "meaning": "背熟"
+    },
+    {
+      "pattern": "take heart",
+      "meaning": "振作"
+    },
+    {
+      "pattern": "in one's heart",
+      "meaning": "在内心深处"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor listened to his {{w}} and lungs.",
+      "cn": "医生听了他的心肺。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She learned the whole poem by {{w}}.",
+      "cn": "她把整首诗背了下来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} was beating fast before the exam.",
+      "cn": "考前我心跳得厉害。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "In his {{w}} he knew she was right.",
+      "cn": "内心他知道她是对的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"背下来\"说 learn by heart",
+      "text": "不是 remember by heart。",
+      "wrong": "remember by heart",
+      "right": "learn by heart"
+    },
+    {
+      "tip": "heart 可数",
+      "text": "复数 hearts。",
+      "wrong": "much heart",
+      "right": "many hearts"
+    },
+    {
+      "tip": "心脏病说 heart attack",
+      "text": "不接 heart disease 也可。",
+      "wrong": "a heart illness 表发作",
+      "right": "a heart attack"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "heart",
+        "心脏；内心",
+        "a kind heart"
+      ],
+      [
+        "chest",
+        "胸膛",
+        "a pain in the chest"
+      ],
+      [
+        "mind",
+        "头脑",
+        "a sharp mind"
+      ],
+      [
+        "soul",
+        "灵魂",
+        "body and soul"
+      ],
+      [
+        "pulse",
+        "脉搏",
+        "a weak pulse"
+      ]
+    ],
+    "chant": "心脏 heart，胸膛 chest，头脑 mind，灵魂 soul。"
+  },
+  "fills": [
+    {
+      "sentence": "The doctor listened to his ___ and lungs.",
+      "answer": "heart",
+      "hint": "心脏"
+    },
+    {
+      "sentence": "She learned the whole poem by ___.",
+      "answer": "heart",
+      "hint": "记忆"
+    },
+    {
+      "sentence": "My ___ was beating fast before the exam.",
+      "answer": "heart",
+      "hint": "心脏"
+    },
+    {
+      "sentence": "In his ___ he knew she was right.",
+      "answer": "heart",
+      "hint": "内心"
+    },
+    {
+      "sentence": "He pressed his hand to his ___ and sighed.",
+      "answer": "heart",
+      "hint": "胸口"
+    }
+  ],
+  "review": [
+    "复述医生拿心脏模型的画面",
+    "learn by heart 背下来",
+    "heart attack 心脏病发作",
+    "区分 heart / chest"
+  ],
+  "writeSample": "She learned the whole poem by {{w}} last night."
+}

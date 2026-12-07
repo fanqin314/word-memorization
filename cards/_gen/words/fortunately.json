@@ -1,0 +1,210 @@
+{
+  "word": "fortunately",
+  "ipaUK": "ˈfɔːtʃənətli",
+  "ipaUS": "ˈfɔːrtʃənətli",
+  "pos": "adv.",
+  "gloss": "幸运的是",
+  "skin": {
+    "name": "幸运的是",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "fortunately < fortune（运气）+ -ate + -ly；fortune < 拉丁 fors（机运）",
+    "origin": "运气落下来那一下",
+    "sense": "画面里购物袋打翻却没砸到什么"
+  },
+  "scene": {
+    "main": "街边一位女子站着低头看地上，脚边的购物袋翻倒，橙子和蔬菜散落出来，背景是灰蓝色的街道和远处行人",
+    "sub": "运气落下来那一下",
+    "template": "fortunately",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "fortunately",
+      "p": "/ˈfɔːtʃənətli/",
+      "m": "幸运的是"
+    },
+    {
+      "pos": "adj.",
+      "w": "fortunate",
+      "p": "/ˈfɔːtʃənət/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "n.",
+      "w": "fortune",
+      "p": "/ˈfɔːtʃuːn/",
+      "m": "运气；财富"
+    },
+    {
+      "pos": "adv.",
+      "w": "unfortunately",
+      "p": "/ʌnˈfɔːtʃənətli/",
+      "m": "不幸的是"
+    },
+    {
+      "pos": "adj.",
+      "w": "lucky",
+      "p": "/ˈlʌki/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    },
+    {
+      "pos": "adv.",
+      "w": "luckily",
+      "p": "/ˈlʌkɪli/",
+      "m": "幸运地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fortunately for somebody",
+      "meaning": "对某人来说幸运的是"
+    },
+    {
+      "pattern": "fortunately enough",
+      "meaning": "幸好"
+    },
+    {
+      "pattern": "make a fortune",
+      "meaning": "发财"
+    },
+    {
+      "pattern": "tell somebody's fortune",
+      "meaning": "给某人算命"
+    },
+    {
+      "pattern": "a small fortune",
+      "meaning": "一大笔钱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}, nobody was hurt in the accident.",
+      "cn": "幸运的是，事故中没有人受伤。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}, I caught the last bus.",
+      "cn": "幸好我赶上了末班车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} for us, the rain stopped before noon.",
+      "cn": "对我们来说幸运的是，中午前雨停了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}, the files had been backed up.",
+      "cn": "幸好那些文件已经备份了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fortunately 放句首要用逗号",
+      "text": "Fortunately, we arrived early。",
+      "wrong": "Fortunately we arrived early 不加逗号（可）",
+      "right": "Fortunately, we arrived early."
+    },
+    {
+      "tip": "名词是 fortune",
+      "text": "形容词是 fortunate。",
+      "wrong": "a fortunately day",
+      "right": "a fortunate day"
+    },
+    {
+      "tip": "unfortunately 是反义",
+      "text": "不是\"不幸运地\"这么生硬。",
+      "wrong": "fortunately not 表不幸",
+      "right": "unfortunately"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fortunately",
+        "幸运的是",
+        "fortunately, no one was hurt"
+      ],
+      [
+        "luckily",
+        "幸好（口语）",
+        "luckily, we were early"
+      ],
+      [
+        "unfortunately",
+        "不幸的是",
+        "unfortunately, it rained"
+      ],
+      [
+        "sadly",
+        "遗憾的是",
+        "sadly, he left"
+      ],
+      [
+        "thankfully",
+        "所幸（欣慰）",
+        "thankfully, all survived"
+      ]
+    ],
+    "chant": "幸运的是 fortunately，幸好 luckily，不幸的是 unfortunately。"
+  },
+  "fills": [
+    {
+      "sentence": "___, nobody was hurt in the accident.",
+      "answer": "Fortunately",
+      "hint": "幸运的是"
+    },
+    {
+      "sentence": "___, I caught the last bus.",
+      "answer": "Fortunately",
+      "hint": "幸好"
+    },
+    {
+      "sentence": "___ for us, the rain stopped before noon.",
+      "answer": "Fortunately",
+      "hint": "幸运的是"
+    },
+    {
+      "sentence": "___, the files had been backed up.",
+      "answer": "Fortunately",
+      "hint": "幸好"
+    },
+    {
+      "sentence": "___, she had a spare key in her bag.",
+      "answer": "Fortunately",
+      "hint": "幸运的是"
+    }
+  ],
+  "review": [
+    "复述打翻购物袋的画面",
+    "句首加逗号",
+    "反义 unfortunately",
+    "区分 fortunately / luckily"
+  ],
+  "writeSample": "{{w}}, nobody was hurt in the accident."
+}

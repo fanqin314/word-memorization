@@ -1,0 +1,210 @@
+{
+  "word": "hang",
+  "ipaUK": "hæŋ",
+  "ipaUS": "hæŋ",
+  "pos": "v.",
+  "gloss": "悬挂 · 挂起",
+  "skin": {
+    "name": "悬挂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "hang < 古英语 hon（悬挂），与\"钩\"同源",
+    "origin": "让东西吊在钩上",
+    "sense": "画面里她抬手把外套挂上钩"
+  },
+  "scene": {
+    "main": "门口一位女子举起手把外套往墙上的挂钩上挂，脚下地板上趴着一只小狗，门边有木柜和挂画",
+    "sub": "让东西吊在钩上",
+    "template": "hang",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hang",
+      "p": "/hæŋ/",
+      "m": "悬挂"
+    },
+    {
+      "pos": "n.",
+      "w": "hanger",
+      "p": "/ˈhæŋə/",
+      "m": "衣架"
+    },
+    {
+      "pos": "n.",
+      "w": "hook",
+      "p": "/hʊk/",
+      "m": "钩子"
+    },
+    {
+      "pos": "v.",
+      "w": "suspend",
+      "p": "/səˈspend/",
+      "m": "悬吊（正式）"
+    },
+    {
+      "pos": "v.",
+      "w": "drape",
+      "p": "/dreɪp/",
+      "m": "披挂"
+    },
+    {
+      "pos": "adj.",
+      "w": "hanging",
+      "p": "/ˈhæŋɪŋ/",
+      "m": "悬挂的"
+    },
+    {
+      "pos": "n.",
+      "w": "hanging",
+      "p": "/ˈhæŋɪŋ/",
+      "m": "绞刑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hang up",
+      "meaning": "挂起；挂电话"
+    },
+    {
+      "pattern": "hang a picture",
+      "meaning": "挂一幅画"
+    },
+    {
+      "pattern": "hang on",
+      "meaning": "等一下；坚持"
+    },
+    {
+      "pattern": "hang out",
+      "meaning": "闲逛"
+    },
+    {
+      "pattern": "hang around",
+      "meaning": "在附近逗留"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} her coat on the hook by the door.",
+      "cn": "她把外套挂在门边的钩上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} on, I will check for you.",
+      "cn": "等一下，我帮你查。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} a new picture above the sofa.",
+      "cn": "他们在沙发上方的墙上挂了幅新画。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} up yet; I have more to say.",
+      "cn": "先别挂，我还有话讲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 hung（吊）/ hanged（绞死）",
+      "text": "别混用。",
+      "wrong": "He was hung 表处决（错）",
+      "right": "He was hanged"
+    },
+    {
+      "tip": "hang up 是挂电话",
+      "text": "不是挂着。",
+      "wrong": "hang up the coat 表挂电话",
+      "right": "hang up the coat 表挂衣"
+    },
+    {
+      "tip": "hang on 表等一等",
+      "text": "不是吊在上面。",
+      "wrong": "hang on 表吊着",
+      "right": "hang on 表等一会"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hang",
+        "悬挂",
+        "hang a picture"
+      ],
+      [
+        "suspend",
+        "悬吊（正式）",
+        "suspend the lights"
+      ],
+      [
+        "drape",
+        "披挂",
+        "drape a cloth"
+      ],
+      [
+        "attach",
+        "固定",
+        "attach a label"
+      ],
+      [
+        "hoist",
+        "升起",
+        "hoist the flag"
+      ]
+    ],
+    "chant": "悬挂 hang，悬吊 suspend，披挂 drape，升起 hoist。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ her coat on the hook by the door.",
+      "answer": "hung",
+      "hint": "挂"
+    },
+    {
+      "sentence": "___ on, I will check for you.",
+      "answer": "Hang",
+      "hint": "等"
+    },
+    {
+      "sentence": "They ___ a new picture above the sofa.",
+      "answer": "hung",
+      "hint": "挂"
+    },
+    {
+      "sentence": "Do not ___ up yet; I have more to say.",
+      "answer": "hang",
+      "hint": "挂"
+    },
+    {
+      "sentence": "He ___ the wet towel over the chair.",
+      "answer": "hung",
+      "hint": "搭"
+    }
+  ],
+  "review": [
+    "复述挂外套的画面",
+    "hung / hanged 区别",
+    "hang up 挂电话",
+    "hang on 等一下"
+  ],
+  "writeSample": "She {{w}} her coat on the hook by the door."
+}

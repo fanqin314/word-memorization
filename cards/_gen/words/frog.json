@@ -1,0 +1,210 @@
+{
+  "word": "frog",
+  "ipaUK": "frɒɡ",
+  "ipaUS": "frɔːɡ",
+  "pos": "n.",
+  "gloss": "青蛙",
+  "skin": {
+    "name": "青蛙",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "frog < 古英语 frogga，拟其叫声",
+    "origin": "蹲在叶上一蹦一蹦的那个",
+    "sense": "画面里它蹲在荷叶上"
+  },
+  "scene": {
+    "main": "池塘水面上浮着一片大荷叶，一只青绿色青蛙蹲在叶心，周围有睡莲、芦苇和倒映的山影，水面泛着光",
+    "sub": "蹲在叶上一蹦一蹦的那个",
+    "template": "frog",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "frog",
+      "p": "/frɒɡ/",
+      "m": "青蛙"
+    },
+    {
+      "pos": "n.",
+      "w": "toad",
+      "p": "/təʊd/",
+      "m": "蟾蜍"
+    },
+    {
+      "pos": "n.",
+      "w": "tadpole",
+      "p": "/ˈtædpəʊl/",
+      "m": "蝌蚪"
+    },
+    {
+      "pos": "v.",
+      "w": "jump",
+      "p": "/dʒʌmp/",
+      "m": "跳"
+    },
+    {
+      "pos": "n.",
+      "w": "pond",
+      "p": "/pɒnd/",
+      "m": "池塘"
+    },
+    {
+      "pos": "n.",
+      "w": "lily",
+      "p": "/ˈlɪli/",
+      "m": "睡莲"
+    },
+    {
+      "pos": "adj.",
+      "w": "green",
+      "p": "/ɡriːn/",
+      "m": "绿色的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a frog jumps",
+      "meaning": "青蛙跳"
+    },
+    {
+      "pattern": "frog legs",
+      "meaning": "蛙腿"
+    },
+    {
+      "pattern": "tree frog",
+      "meaning": "树蛙"
+    },
+    {
+      "pattern": "the frog prince",
+      "meaning": "青蛙王子"
+    },
+    {
+      "pattern": "a pond full of frogs",
+      "meaning": "满是青蛙的池塘"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} jumped into the pond and disappeared.",
+      "cn": "一只青蛙跳进池塘不见了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Tadpoles grow into {{w}}s over several weeks.",
+      "cn": "蝌蚪在几周内长成青蛙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We heard {{w}}s singing by the water.",
+      "cn": "我们听见水边有青蛙在叫。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children caught a {{w}} and let it go.",
+      "cn": "孩子们抓了一只青蛙又把它放了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "frog 可数",
+      "text": "复数 frogs。",
+      "wrong": "much frog",
+      "right": "many frogs"
+    },
+    {
+      "tip": "蟾蜍是 toad",
+      "text": "不是 big frog。",
+      "wrong": "a big frog 表蟾蜍",
+      "right": "a toad"
+    },
+    {
+      "tip": "蝌蚪是 tadpole",
+      "text": "不是 small frog。",
+      "wrong": "a small frog 表蝌蚪",
+      "right": "a tadpole"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "frog",
+        "青蛙",
+        "a green frog"
+      ],
+      [
+        "toad",
+        "蟾蜍",
+        "a brown toad"
+      ],
+      [
+        "tadpole",
+        "蝌蚪",
+        "a tadpole in the pond"
+      ],
+      [
+        "lizard",
+        "蜥蜴",
+        "a small lizard"
+      ],
+      [
+        "turtle",
+        "龟",
+        "a sea turtle"
+      ]
+    ],
+    "chant": "青蛙 frog，蟾蜍 toad，蝌蚪 tadpole，蜥蜴 lizard。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ jumped into the pond and disappeared.",
+      "answer": "frog",
+      "hint": "青蛙"
+    },
+    {
+      "sentence": "Tadpoles grow into ___s over several weeks.",
+      "answer": "frog",
+      "hint": "青蛙"
+    },
+    {
+      "sentence": "We heard ___s singing by the water.",
+      "answer": "frog",
+      "hint": "青蛙"
+    },
+    {
+      "sentence": "The children caught a ___ and let it go.",
+      "answer": "frog",
+      "hint": "青蛙"
+    },
+    {
+      "sentence": "A green ___ sat still on the lily leaf.",
+      "answer": "frog",
+      "hint": "青蛙"
+    }
+  ],
+  "review": [
+    "复述荷叶上那只青蛙",
+    "复数 frogs",
+    "蟾蜍 toad / 蝌蚪 tadpole",
+    "复述画面里的睡莲"
+  ],
+  "writeSample": "A {{w}} jumped into the pond and disappeared."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "fork",
+  "ipaUK": "fɔːk",
+  "ipaUS": "fɔːrk",
+  "pos": "n.",
+  "gloss": "叉子 · 分岔",
+  "skin": {
+    "name": "叉子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "fork < 拉丁 furca（叉子、干草叉）",
+    "origin": "两根齿分开的那个东西",
+    "sense": "画面里一只手举叉叉着食物"
+  },
+  "scene": {
+    "main": "一只手举着一把银叉，叉齿上插着一块食物，下方白盘里摆着蔬菜和肉，桌面是浅木色，光线柔和",
+    "sub": "两根齿分开的那个东西",
+    "template": "fork",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fork",
+      "p": "/fɔːk/",
+      "m": "叉子；分岔"
+    },
+    {
+      "pos": "n.",
+      "w": "knife",
+      "p": "/naɪf/",
+      "m": "刀"
+    },
+    {
+      "pos": "n.",
+      "w": "spoon",
+      "p": "/spuːn/",
+      "m": "勺"
+    },
+    {
+      "pos": "n.",
+      "w": "plate",
+      "p": "/pleɪt/",
+      "m": "盘子"
+    },
+    {
+      "pos": "v.",
+      "w": "divide",
+      "p": "/dɪˈvaɪd/",
+      "m": "分开"
+    },
+    {
+      "pos": "n.",
+      "w": "branch",
+      "p": "/brɑːntʃ/",
+      "m": "分支"
+    },
+    {
+      "pos": "n.",
+      "w": "junction",
+      "p": "/ˈdʒʌŋkʃn/",
+      "m": "交叉口"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a knife and fork",
+      "meaning": "一副刀叉"
+    },
+    {
+      "pattern": "use a fork",
+      "meaning": "用叉子"
+    },
+    {
+      "pattern": "a fork in the road",
+      "meaning": "岔路口"
+    },
+    {
+      "pattern": "fork out",
+      "meaning": "掏钱"
+    },
+    {
+      "pattern": "garden fork",
+      "meaning": "园艺叉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could I have a knife and {{w}}, please?",
+      "cn": "能给我一副刀叉吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Turn left at the {{w}} in the road.",
+      "cn": "在岔路口向左转。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Western meals are eaten with a knife and {{w}}.",
+      "cn": "西餐用刀叉吃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put down his {{w}} and looked up.",
+      "cn": "他放下叉子抬起头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"一副刀叉\"用 a knife and fork",
+      "text": "配一个冠词。",
+      "wrong": "a knife and a fork 表一副",
+      "right": "a knife and fork"
+    },
+    {
+      "tip": "fork 可数",
+      "text": "复数 forks。",
+      "wrong": "much fork",
+      "right": "many forks"
+    },
+    {
+      "tip": "岔路口说 a fork in the road",
+      "text": "不接 of the road。",
+      "wrong": "a fork of the road",
+      "right": "a fork in the road"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fork",
+        "叉子",
+        "a knife and fork"
+      ],
+      [
+        "spoon",
+        "勺子",
+        "a soup spoon"
+      ],
+      [
+        "knife",
+        "刀",
+        "a sharp knife"
+      ],
+      [
+        "chopsticks",
+        "筷子",
+        "use chopsticks"
+      ],
+      [
+        "branch",
+        "分支",
+        "a branch of the tree"
+      ]
+    ],
+    "chant": "叉子 fork，勺子 spoon，刀 knife，筷子 chopsticks。"
+  },
+  "fills": [
+    {
+      "sentence": "Could I have a knife and ___, please?",
+      "answer": "fork",
+      "hint": "叉子"
+    },
+    {
+      "sentence": "Turn left at the ___ in the road.",
+      "answer": "fork",
+      "hint": "岔路口"
+    },
+    {
+      "sentence": "Western meals are eaten with a knife and ___.",
+      "answer": "fork",
+      "hint": "刀叉"
+    },
+    {
+      "sentence": "He put down his ___ and looked up.",
+      "answer": "fork",
+      "hint": "叉子"
+    },
+    {
+      "sentence": "She set a knife and ___ beside each plate.",
+      "answer": "fork",
+      "hint": "叉子"
+    }
+  ],
+  "review": [
+    "复述举叉叉食物的画面",
+    "a knife and fork 一个冠词",
+    "复数 forks",
+    "岔路口 a fork in the road"
+  ],
+  "writeSample": "Could I have a knife and {{w}}, please?"
+}

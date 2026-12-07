@@ -1,0 +1,210 @@
+{
+  "word": "foreign",
+  "ipaUK": "ˈfɒrən",
+  "ipaUS": "ˈfɔːrən",
+  "pos": "adj.",
+  "gloss": "外国的 · 陌生的",
+  "skin": {
+    "name": "外国的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "foreign < 拉丁 foris（门外）",
+    "origin": "门外那片地方",
+    "sense": "画面里候机厅里那只开着的箱子"
+  },
+  "scene": {
+    "main": "机场候机区，一名男子坐在椅子上，身旁一只打开的行李箱，落地窗外停着一架飞机，天光很亮，远处有山影",
+    "sub": "门外那片地方",
+    "template": "foreign",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "foreign",
+      "p": "/ˈfɒrən/",
+      "m": "外国的"
+    },
+    {
+      "pos": "n.",
+      "w": "foreigner",
+      "p": "/ˈfɒrənə/",
+      "m": "外国人"
+    },
+    {
+      "pos": "adv.",
+      "w": "abroad",
+      "p": "/əˈbrɔːd/",
+      "m": "在国外"
+    },
+    {
+      "pos": "adj.",
+      "w": "overseas",
+      "p": "/ˌəʊvəˈsiːz/",
+      "m": "海外的"
+    },
+    {
+      "pos": "adj.",
+      "w": "alien",
+      "p": "/ˈeɪliən/",
+      "m": "外来的"
+    },
+    {
+      "pos": "adj.",
+      "w": "domestic",
+      "p": "/dəˈmestɪk/",
+      "m": "国内的"
+    },
+    {
+      "pos": "adj.",
+      "w": "international",
+      "p": "/ˌɪntəˈnæʃnəl/",
+      "m": "国际的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a foreign country",
+      "meaning": "外国"
+    },
+    {
+      "pattern": "foreign language",
+      "meaning": "外语"
+    },
+    {
+      "pattern": "foreign trade",
+      "meaning": "对外贸易"
+    },
+    {
+      "pattern": "foreign student",
+      "meaning": "留学生"
+    },
+    {
+      "pattern": "foreign to",
+      "meaning": "与…不相干"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Learning a {{w}} language takes years of practice.",
+      "cn": "学一门外语要多年练习。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "More {{w}} students choose to study here each year.",
+      "cn": "每年有更多留学生选择来这里学习。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has never been to a {{w}} country.",
+      "cn": "他从没去过外国。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The idea is completely {{w}} to her way of thinking.",
+      "cn": "这个想法和她的思路完全不搭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"外国人\"说 foreigners",
+      "text": "不说 foreign people（不地道）。",
+      "wrong": "foreign people 表外国人",
+      "right": "foreigners"
+    },
+    {
+      "tip": "\"出国\"用 go abroad",
+      "text": "abroad 是副词，不加 to。",
+      "wrong": "go to abroad",
+      "right": "go abroad"
+    },
+    {
+      "tip": "foreign 后接 to 表陌生",
+      "text": "不接 for。",
+      "wrong": "foreign for me",
+      "right": "foreign to me"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "foreign",
+        "外国的",
+        "a foreign language"
+      ],
+      [
+        "abroad",
+        "在国外（副词）",
+        "study abroad"
+      ],
+      [
+        "overseas",
+        "海外的",
+        "overseas students"
+      ],
+      [
+        "international",
+        "国际的",
+        "an international flight"
+      ],
+      [
+        "domestic",
+        "国内的",
+        "domestic flights"
+      ]
+    ],
+    "chant": "外国的 foreign，在国外 abroad，海外的 overseas，国内的 domestic。"
+  },
+  "fills": [
+    {
+      "sentence": "Learning a ___ language takes years of practice.",
+      "answer": "foreign",
+      "hint": "外国的"
+    },
+    {
+      "sentence": "More ___ students choose to study here each year.",
+      "answer": "foreign",
+      "hint": "外国的"
+    },
+    {
+      "sentence": "He has never been to a ___ country.",
+      "answer": "foreign",
+      "hint": "外国的"
+    },
+    {
+      "sentence": "The idea is completely ___ to her way of thinking.",
+      "answer": "foreign",
+      "hint": "陌生的"
+    },
+    {
+      "sentence": "She works for a ___ company in the city.",
+      "answer": "foreign",
+      "hint": "外国的"
+    }
+  ],
+  "review": [
+    "复述候机厅开箱的画面",
+    "abroad 不加 to",
+    "foreign to 表陌生",
+    "区分 foreign / overseas"
+  ],
+  "writeSample": "Learning a {{w}} language takes years of practice."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "illness",
+  "ipaUK": "ˈɪlnəs",
+  "ipaUS": "ˈɪlnəs",
+  "pos": "n.",
+  "gloss": "疾病 · 病中",
+  "skin": {
+    "name": "疾病",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "illness < ill（病的）+ -ness（状态）",
+    "origin": "身上不对劲的那段日子",
+    "sense": "画面里病人卧床另一人站着照看"
+  },
+  "scene": {
+    "main": "卧室里一个人躺在床上盖着被子，另一个人站在床边照看，地板上趴着一只猫，窗边有挂画和台灯",
+    "sub": "身上不对劲的那段日子",
+    "template": "illness",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "illness",
+      "p": "/ˈɪlnəs/",
+      "m": "疾病"
+    },
+    {
+      "pos": "adj.",
+      "w": "ill",
+      "p": "/ɪl/",
+      "m": "生病的"
+    },
+    {
+      "pos": "n.",
+      "w": "disease",
+      "p": "/dɪˈziːz/",
+      "m": "疾病（具体）"
+    },
+    {
+      "pos": "n.",
+      "w": "sickness",
+      "p": "/ˈsɪknəs/",
+      "m": "病；恶心"
+    },
+    {
+      "pos": "n.",
+      "w": "recovery",
+      "p": "/rɪˈkʌvəri/",
+      "m": "康复"
+    },
+    {
+      "pos": "n.",
+      "w": "treatment",
+      "p": "/ˈtriːtmənt/",
+      "m": "治疗"
+    },
+    {
+      "pos": "adj.",
+      "w": "healthy",
+      "p": "/ˈhelθi/",
+      "m": "健康的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a serious illness",
+      "meaning": "重病"
+    },
+    {
+      "pattern": "mental illness",
+      "meaning": "精神疾病"
+    },
+    {
+      "pattern": "recover from an illness",
+      "meaning": "病愈"
+    },
+    {
+      "pattern": "during his illness",
+      "meaning": "在他病中"
+    },
+    {
+      "pattern": "a long illness",
+      "meaning": "久病"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She missed two months of school because of {{w}}.",
+      "cn": "她因病缺了两个月课。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A long {{w}} changed his view of life.",
+      "cn": "一场久病改变了他对生活的看法。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is recovering from a serious {{w}}.",
+      "cn": "他正从重病中康复。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Mental {{w}} is still poorly understood.",
+      "cn": "精神疾病仍被了解得很少。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "illness 可数也可不可数",
+      "text": "a serious illness。",
+      "wrong": "much illness 表一场重病",
+      "right": "a serious illness"
+    },
+    {
+      "tip": "disease 指具体病症",
+      "text": "illness 指病中状态。",
+      "wrong": "a heart illness 表心脏病",
+      "right": "heart disease"
+    },
+    {
+      "tip": "\"因病\"说 because of illness",
+      "text": "不加 the。",
+      "wrong": "because of the illness 表因病（可）",
+      "right": "because of illness"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "illness",
+        "疾病（状态）",
+        "a long illness"
+      ],
+      [
+        "disease",
+        "疾病（具体）",
+        "heart disease"
+      ],
+      [
+        "sickness",
+        "病；恶心",
+        "morning sickness"
+      ],
+      [
+        "injury",
+        "外伤",
+        "a knee injury"
+      ],
+      [
+        "condition",
+        "病况",
+        "a heart condition"
+      ]
+    ],
+    "chant": "疾病 illness，具体病 disease，恶心 sickness，外伤 injury。"
+  },
+  "fills": [
+    {
+      "sentence": "She missed two months of school because of ___.",
+      "answer": "illness",
+      "hint": "疾病"
+    },
+    {
+      "sentence": "A long ___ changed his view of life.",
+      "answer": "illness",
+      "hint": "久病"
+    },
+    {
+      "sentence": "He is recovering from a serious ___.",
+      "answer": "illness",
+      "hint": "重病"
+    },
+    {
+      "sentence": "Mental ___ is still poorly understood.",
+      "answer": "illness",
+      "hint": "疾病"
+    },
+    {
+      "sentence": "Her ___ kept her at home for a month.",
+      "answer": "illness",
+      "hint": "病"
+    }
+  ],
+  "review": [
+    "复述卧床与床边照看的人",
+    "illness 可数/不可数",
+    "disease 指具体病",
+    "because of illness"
+  ],
+  "writeSample": "She missed two months of school because of {{w}}."
+}

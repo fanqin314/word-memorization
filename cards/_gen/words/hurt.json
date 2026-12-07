@@ -1,0 +1,210 @@
+{
+  "word": "hurt",
+  "ipaUK": "hɜːt",
+  "ipaUS": "hɜːrt",
+  "pos": "v. · adj.",
+  "gloss": "使受伤 · 疼痛",
+  "skin": {
+    "name": "受伤 · 疼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "hurt 古法语 hurter（撞击），拟撞上去那下",
+    "origin": "撞到之后一直疼",
+    "sense": "画面里她蹲下看男孩膝盖的伤"
+  },
+  "scene": {
+    "main": "公园长椅旁，一位女子蹲下来查看坐在椅上的男孩的膝盖，男孩膝盖上有一处擦伤，旁边有树影和草地",
+    "sub": "撞到之后一直疼",
+    "template": "hurt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hurt",
+      "p": "/hɜːt/",
+      "m": "使受伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "hurt",
+      "p": "/hɜːt/",
+      "m": "受伤的"
+    },
+    {
+      "pos": "n.",
+      "w": "injury",
+      "p": "/ˈɪndʒəri/",
+      "m": "伤"
+    },
+    {
+      "pos": "v.",
+      "w": "injure",
+      "p": "/ˈɪndʒə/",
+      "m": "使受伤"
+    },
+    {
+      "pos": "n.",
+      "w": "pain",
+      "p": "/peɪn/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "v.",
+      "w": "wound",
+      "p": "/wuːnd/",
+      "m": "使受创伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "painful",
+      "p": "/ˈpeɪnfl/",
+      "m": "疼痛的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hurt oneself",
+      "meaning": "伤到自己"
+    },
+    {
+      "pattern": "get hurt",
+      "meaning": "受伤"
+    },
+    {
+      "pattern": "hurt somebody's feelings",
+      "meaning": "伤某人感情"
+    },
+    {
+      "pattern": "it hurts",
+      "meaning": "很疼"
+    },
+    {
+      "pattern": "badly hurt",
+      "meaning": "伤得很重"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} his knee playing football.",
+      "cn": "他踢球时伤了膝盖。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Does it {{w}} when I press here?",
+      "cn": "我按这儿疼吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Words can {{w}} more than a fall.",
+      "cn": "言语伤人有时比摔一跤更重。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two people were badly {{w}} in the crash.",
+      "cn": "两人在撞车中受了重伤。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hurt 过去式不变",
+      "text": "不是 hurted。",
+      "wrong": "hurted",
+      "right": "hurt"
+    },
+    {
+      "tip": "\"受伤\"用 be hurt 或 get hurt",
+      "text": "不用 be injured 更正式。",
+      "wrong": "be hurted",
+      "right": "be hurt"
+    },
+    {
+      "tip": "hurt 可及物",
+      "text": "\"我疼\"说 it hurts 或 I am hurt。",
+      "wrong": "I hurt 表我疼（可）",
+      "right": "It hurts"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hurt",
+        "受伤；疼（口语）",
+        "my knee hurts"
+      ],
+      [
+        "injure",
+        "使受伤（正式）",
+        "injured in the crash"
+      ],
+      [
+        "wound",
+        "使受创伤（刀枪）",
+        "wounded in battle"
+      ],
+      [
+        "ache",
+        "隐痛",
+        "my back aches"
+      ],
+      [
+        "harm",
+        "伤害（抽象）",
+        "harm the environment"
+      ]
+    ],
+    "chant": "受伤 hurt，伤 injure，创伤 wound，隐痛 ache。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ his knee playing football.",
+      "answer": "hurt",
+      "hint": "伤"
+    },
+    {
+      "sentence": "Does it ___ when I press here?",
+      "answer": "hurt",
+      "hint": "疼"
+    },
+    {
+      "sentence": "Words can ___ more than a fall.",
+      "answer": "hurt",
+      "hint": "伤人"
+    },
+    {
+      "sentence": "Two people were badly ___ in the crash.",
+      "answer": "hurt",
+      "hint": "受伤"
+    },
+    {
+      "sentence": "She ___ her back lifting the heavy box.",
+      "answer": "hurt",
+      "hint": "伤"
+    }
+  ],
+  "review": [
+    "复述蹲下看膝盖的画面",
+    "hurt 过去式不变",
+    "get hurt 受伤",
+    "区分 hurt / injure"
+  ],
+  "writeSample": "He {{w}} his knee while playing football."
+}

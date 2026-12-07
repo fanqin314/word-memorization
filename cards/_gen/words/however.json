@@ -1,0 +1,210 @@
+{
+  "word": "however",
+  "ipaUK": "haʊˈevə",
+  "ipaUS": "haʊˈevər",
+  "pos": "adv. · conj.",
+  "gloss": "然而 · 无论多",
+  "skin": {
+    "name": "然而 · 无论如何",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "however < how（如何）+ ever（无论）",
+    "origin": "不管怎么走，路还在那儿",
+    "sense": "画面里他站在山脊一边阳光一边乌云"
+  },
+  "scene": {
+    "main": "山坡上一个人拄着登山杖站在山脊，左边一束阳光照在他身上，右边压着厚厚的乌云和雨幕，草色枯黄",
+    "sub": "不管怎么走，路还在那儿",
+    "template": "however",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "however",
+      "p": "/haʊˈevə/",
+      "m": "然而"
+    },
+    {
+      "pos": "conj.",
+      "w": "but",
+      "p": "/bʌt/",
+      "m": "但是"
+    },
+    {
+      "pos": "adv.",
+      "w": "nevertheless",
+      "p": "/ˌnevəðəˈles/",
+      "m": "尽管如此"
+    },
+    {
+      "pos": "adv.",
+      "w": "although",
+      "p": "/ɔːlˈðəʊ/",
+      "m": "虽然"
+    },
+    {
+      "pos": "adv.",
+      "w": "moreover",
+      "p": "/mɔːrˈəʊvə/",
+      "m": "而且"
+    },
+    {
+      "pos": "adv.",
+      "w": "therefore",
+      "p": "/ˈðeəfɔː/",
+      "m": "因此"
+    },
+    {
+      "pos": "adv.",
+      "w": "whereas",
+      "p": "/ˌweərˈæz/",
+      "m": "而"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "however hard",
+      "meaning": "无论多努力"
+    },
+    {
+      "pattern": "however much",
+      "meaning": "无论多少"
+    },
+    {
+      "pattern": "however,",
+      "meaning": "然而（句首加逗号）"
+    },
+    {
+      "pattern": "however long it takes",
+      "meaning": "不管要多久"
+    },
+    {
+      "pattern": "however you like",
+      "meaning": "随你喜欢"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The plan was cheap; {{w}}, it failed.",
+      "cn": "这个方案很便宜，然而它失败了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} hard he tried, he could not open the door.",
+      "cn": "无论他怎么试，都打不开那扇门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} long it takes, finish the job properly.",
+      "cn": "不管要多久，把活干好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The weather was bad; {{w}}, we went out.",
+      "cn": "天气不好，尽管如此我们还是出门了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "however 连接两个句子要用分号或句号",
+      "text": "不能只用逗号连。",
+      "wrong": "It was late, however we went.",
+      "right": "It was late. However, we went."
+    },
+    {
+      "tip": "however + 形容词表\"无论多\"",
+      "text": "不是\"但是\"。",
+      "wrong": "however he tried 表无论多努力",
+      "right": "however hard he tried"
+    },
+    {
+      "tip": "but 与 however 不同类",
+      "text": "but 是连词，however 是副词。",
+      "wrong": "However it was late, we went.",
+      "right": "It was late, but we went."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "however",
+        "然而（副词）",
+        "However, it failed."
+      ],
+      [
+        "but",
+        "但是（连词）",
+        "It failed, but we tried."
+      ],
+      [
+        "nevertheless",
+        "尽管如此（正式）",
+        "Nevertheless, we went."
+      ],
+      [
+        "although",
+        "虽然（连词）",
+        "Although it rained"
+      ],
+      [
+        "whereas",
+        "而（对比）",
+        "He is tall, whereas she is short."
+      ]
+    ],
+    "chant": "然而 however，但是 but，尽管如此 nevertheless，虽然 although。"
+  },
+  "fills": [
+    {
+      "sentence": "The plan was cheap; ___, it failed.",
+      "answer": "however",
+      "hint": "然而"
+    },
+    {
+      "sentence": "___ hard he tried, he could not open the door.",
+      "answer": "However",
+      "hint": "无论"
+    },
+    {
+      "sentence": "___ long it takes, finish the job properly.",
+      "answer": "However",
+      "hint": "不管"
+    },
+    {
+      "sentence": "The weather was bad; ___, we went out.",
+      "answer": "however",
+      "hint": "尽管如此"
+    },
+    {
+      "sentence": "She was tired; ___, she kept working.",
+      "answer": "however",
+      "hint": "然而"
+    }
+  ],
+  "review": [
+    "复述山脊一边阳光一边乌云",
+    "however 是副词要分号",
+    "however + 形 表无论多",
+    "区分 but / however"
+  ],
+  "writeSample": "The plan was cheap; {{w}}, it failed in the end."
+}

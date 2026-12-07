@@ -1,0 +1,210 @@
+{
+  "word": "headache",
+  "ipaUK": "ˈhedeɪk",
+  "ipaUS": "ˈhedeɪk",
+  "pos": "n.",
+  "gloss": "头痛 · 头疼的事",
+  "skin": {
+    "name": "头痛",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "headache < head（头）+ ache（痛）",
+    "origin": "头上那处钝钝的痛",
+    "sense": "画面里她坐在沙发上按着额头"
+  },
+  "scene": {
+    "main": "客厅里一位女子坐在沙发上，一只手按着太阳穴，表情疲惫，窗边小柜上立着台灯，一只猫趴在旁边",
+    "sub": "头上那处钝钝的痛",
+    "template": "headache",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "headache",
+      "p": "/ˈhedeɪk/",
+      "m": "头痛"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "ache",
+      "p": "/eɪk/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "n.",
+      "w": "toothache",
+      "p": "/ˈtuːθeɪk/",
+      "m": "牙痛"
+    },
+    {
+      "pos": "n.",
+      "w": "stomachache",
+      "p": "/ˈstʌməkeɪk/",
+      "m": "胃痛"
+    },
+    {
+      "pos": "n.",
+      "w": "pain",
+      "p": "/peɪn/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "n.",
+      "w": "tablet",
+      "p": "/ˈtæblət/",
+      "m": "药片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a headache",
+      "meaning": "头痛"
+    },
+    {
+      "pattern": "a splitting headache",
+      "meaning": "剧烈头痛"
+    },
+    {
+      "pattern": "get rid of a headache",
+      "meaning": "消除头痛"
+    },
+    {
+      "pattern": "a headache for somebody",
+      "meaning": "让某人头疼的事"
+    },
+    {
+      "pattern": "take a tablet for a headache",
+      "meaning": "吃止痛片"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have a bad {{w}} and cannot concentrate.",
+      "cn": "我头痛得厉害，没法集中。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took a tablet and lay down until the {{w}} passed.",
+      "cn": "她吃了片药躺下，直到头痛过去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Traffic jams are a real {{w}} for commuters.",
+      "cn": "堵车对通勤族来说是件头疼的事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Too much screen time gives me a {{w}}.",
+      "cn": "盯着屏幕太久我就头痛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "headache 可数",
+      "text": "说 a headache。",
+      "wrong": "I have headache",
+      "right": "I have a headache"
+    },
+    {
+      "tip": "\"头疼的事\"也说 headache",
+      "text": "可数，指麻烦。",
+      "wrong": "a headache 表头痛（可）",
+      "right": "a headache 表头疼事"
+    },
+    {
+      "tip": "牙痛是 toothache",
+      "text": "常不可数。",
+      "wrong": "a toothache 更少见",
+      "right": "toothache"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "headache",
+        "头痛",
+        "have a headache"
+      ],
+      [
+        "toothache",
+        "牙痛",
+        "a bad toothache"
+      ],
+      [
+        "stomachache",
+        "胃痛",
+        "a stomachache"
+      ],
+      [
+        "sore throat",
+        "喉咙痛",
+        "a sore throat"
+      ],
+      [
+        "migraine",
+        "偏头痛",
+        "a migraine attack"
+      ]
+    ],
+    "chant": "头痛 headache，牙痛 toothache，胃痛 stomachache，喉咙痛 sore throat。"
+  },
+  "fills": [
+    {
+      "sentence": "I have a bad ___ and cannot concentrate.",
+      "answer": "headache",
+      "hint": "头痛"
+    },
+    {
+      "sentence": "She took a tablet and lay down until the ___ passed.",
+      "answer": "headache",
+      "hint": "头痛"
+    },
+    {
+      "sentence": "Traffic jams are a real ___ for commuters.",
+      "answer": "headache",
+      "hint": "头疼的事"
+    },
+    {
+      "sentence": "Too much screen time gives me a ___.",
+      "answer": "headache",
+      "hint": "头痛"
+    },
+    {
+      "sentence": "He went home early because of a ___.",
+      "answer": "headache",
+      "hint": "头痛"
+    }
+  ],
+  "review": [
+    "复述沙发按额头的女子",
+    "a headache 要冠词",
+    "headache 也指麻烦事",
+    "区分各种 -ache"
+  ],
+  "writeSample": "I have a bad {{w}} and cannot concentrate."
+}

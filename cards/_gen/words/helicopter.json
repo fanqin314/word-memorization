@@ -1,0 +1,210 @@
+{
+  "word": "helicopter",
+  "ipaUK": "ˈhelɪkɒptə",
+  "ipaUS": "ˈhelɪkɑːptər",
+  "pos": "n.",
+  "gloss": "直升机",
+  "skin": {
+    "name": "直升机",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "helicopter < 希腊 helix（螺旋）+ pteron（翼）",
+    "origin": "靠转翼往上拔的机器",
+    "sense": "画面里它在草地上空悬停"
+  },
+  "scene": {
+    "main": "一架红白色直升机在草地上方低空悬停，旋翼模糊，机身俯向地面，下方是连片草丛和远处的田垄",
+    "sub": "靠转翼往上拔的机器",
+    "template": "helicopter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "helicopter",
+      "p": "/ˈhelɪkɒptə/",
+      "m": "直升机"
+    },
+    {
+      "pos": "n.",
+      "w": "plane",
+      "p": "/pleɪn/",
+      "m": "飞机"
+    },
+    {
+      "pos": "n.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "飞行员"
+    },
+    {
+      "pos": "n.",
+      "w": "rotor",
+      "p": "/ˈrəʊtə/",
+      "m": "旋翼"
+    },
+    {
+      "pos": "v.",
+      "w": "land",
+      "p": "/lænd/",
+      "m": "降落"
+    },
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "飞"
+    },
+    {
+      "pos": "n.",
+      "w": "rescue",
+      "p": "/ˈreskjuː/",
+      "m": "救援"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by helicopter",
+      "meaning": "乘直升机"
+    },
+    {
+      "pattern": "a rescue helicopter",
+      "meaning": "救援直升机"
+    },
+    {
+      "pattern": "helicopter pilot",
+      "meaning": "直升机飞行员"
+    },
+    {
+      "pattern": "helicopter crash",
+      "meaning": "直升机坠毁"
+    },
+    {
+      "pattern": "helicopter ride",
+      "meaning": "乘直升机游览"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} lifted the injured climbers off the mountain.",
+      "cn": "一架直升机把受伤的登山者从山上运走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Rescue teams reached the village by {{w}}.",
+      "cn": "救援队乘直升机到达村庄。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} landed in the field behind the school.",
+      "cn": "直升机降落在学校后面的地里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} circled the building twice.",
+      "cn": "直升机绕着那栋楼飞了两圈。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "helicopter 可数",
+      "text": "复数 helicopters。",
+      "wrong": "much helicopter",
+      "right": "many helicopters"
+    },
+    {
+      "tip": "\"乘直升机\"用 by helicopter",
+      "text": "不加 a。",
+      "wrong": "by a helicopter",
+      "right": "by helicopter"
+    },
+    {
+      "tip": "直升机的\"直升\"不是 up",
+      "text": "别直译。",
+      "wrong": "a up plane",
+      "right": "a helicopter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "helicopter",
+        "直升机",
+        "a rescue helicopter"
+      ],
+      [
+        "plane",
+        "飞机",
+        "a passenger plane"
+      ],
+      [
+        "jet",
+        "喷气机",
+        "a private jet"
+      ],
+      [
+        "drone",
+        "无人机",
+        "a camera drone"
+      ],
+      [
+        "glider",
+        "滑翔机",
+        "a glider flight"
+      ]
+    ],
+    "chant": "直升机 helicopter，飞机 plane，喷气机 jet，无人机 drone。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ lifted the injured climbers off the mountain.",
+      "answer": "helicopter",
+      "hint": "直升机"
+    },
+    {
+      "sentence": "Rescue teams reached the village by ___.",
+      "answer": "helicopter",
+      "hint": "直升机"
+    },
+    {
+      "sentence": "The ___ landed in the field behind the school.",
+      "answer": "helicopter",
+      "hint": "直升机"
+    },
+    {
+      "sentence": "The ___ circled the building twice.",
+      "answer": "helicopter",
+      "hint": "直升机"
+    },
+    {
+      "sentence": "We watched the ___ rise straight up.",
+      "answer": "helicopter",
+      "hint": "直升机"
+    }
+  ],
+  "review": [
+    "复述草地上空悬停的直升机",
+    "by helicopter 不加 a",
+    "复数 helicopters",
+    "区分 helicopter / plane"
+  ],
+  "writeSample": "A {{w}} lifted the injured climbers off the mountain."
+}

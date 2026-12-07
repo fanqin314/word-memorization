@@ -1,0 +1,210 @@
+{
+  "word": "flu",
+  "ipaUK": "fluː",
+  "ipaUS": "fluː",
+  "pos": "n.",
+  "gloss": "流感",
+  "skin": {
+    "name": "流感",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "flu < influenza 的缩略，源自意大利语 influenza（影响）",
+    "origin": "天上星象落下来带来的那种病",
+    "sense": "画面里病人卧床有人递纸巾"
+  },
+  "scene": {
+    "main": "卧室床上一个人裹着被子躺着，一位女士坐在床边递过一张纸巾，床脚趴着一只黑猫，床头柜上放着水杯",
+    "sub": "星象落下来那种病",
+    "template": "flu",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "flu",
+      "p": "/fluː/",
+      "m": "流感"
+    },
+    {
+      "pos": "n.",
+      "w": "influenza",
+      "p": "/ˌɪnfluˈenzə/",
+      "m": "流行性感冒"
+    },
+    {
+      "pos": "n.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "感冒"
+    },
+    {
+      "pos": "n.",
+      "w": "fever",
+      "p": "/ˈfiːvə/",
+      "m": "发烧"
+    },
+    {
+      "pos": "n.",
+      "w": "cough",
+      "p": "/kɒf/",
+      "m": "咳嗽"
+    },
+    {
+      "pos": "n.",
+      "w": "virus",
+      "p": "/ˈvaɪrəs/",
+      "m": "病毒"
+    },
+    {
+      "pos": "v.",
+      "w": "infect",
+      "p": "/ɪnˈfekt/",
+      "m": "传染"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "catch the flu",
+      "meaning": "得流感"
+    },
+    {
+      "pattern": "have the flu",
+      "meaning": "患流感"
+    },
+    {
+      "pattern": "flu virus",
+      "meaning": "流感病毒"
+    },
+    {
+      "pattern": "a flu jab",
+      "meaning": "流感疫苗"
+    },
+    {
+      "pattern": "down with flu",
+      "meaning": "因流感病倒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I caught the {{w}} and stayed home for a week.",
+      "cn": "我得了流感，在家待了一周。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} spreads quickly in crowded places.",
+      "cn": "流感在人多的地方传播很快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Getting a {{w}} jab each autumn protects the elderly.",
+      "cn": "每年秋天打流感疫苗能保护老人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was down with {{w}} and missed three classes.",
+      "cn": "她因流感病倒，缺了三节课。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "flu 前通常加 the",
+      "text": "catch the flu。",
+      "wrong": "catch flu 表得流感（口语可）",
+      "right": "catch the flu"
+    },
+    {
+      "tip": "flu 不可数",
+      "text": "不说 a flu。",
+      "wrong": "a flu",
+      "right": "the flu"
+    },
+    {
+      "tip": "cold 是普通感冒",
+      "text": "flu 更重。",
+      "wrong": "flu 表普通感冒",
+      "right": "a cold 表普通感冒"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "flu",
+        "流感",
+        "catch the flu"
+      ],
+      [
+        "cold",
+        "感冒",
+        "a bad cold"
+      ],
+      [
+        "fever",
+        "发烧",
+        "a high fever"
+      ],
+      [
+        "cough",
+        "咳嗽",
+        "a dry cough"
+      ],
+      [
+        "virus",
+        "病毒",
+        "a flu virus"
+      ]
+    ],
+    "chant": "流感 flu，感冒 cold，发烧 fever，咳嗽 cough。"
+  },
+  "fills": [
+    {
+      "sentence": "I caught the ___ and stayed home for a week.",
+      "answer": "flu",
+      "hint": "流感"
+    },
+    {
+      "sentence": "The ___ spreads quickly in crowded places.",
+      "answer": "flu",
+      "hint": "流感"
+    },
+    {
+      "sentence": "Getting a ___ jab each autumn protects the elderly.",
+      "answer": "flu",
+      "hint": "流感"
+    },
+    {
+      "sentence": "She was down with ___ and missed three classes.",
+      "answer": "flu",
+      "hint": "流感"
+    },
+    {
+      "sentence": "He is in bed with ___ and a high fever.",
+      "answer": "flu",
+      "hint": "流感"
+    }
+  ],
+  "review": [
+    "复述卧床递纸巾的画面",
+    "catch the flu 要 the",
+    "flu 不可数",
+    "区分 flu / cold"
+  ],
+  "writeSample": "I caught the {{w}} and stayed home for a week."
+}

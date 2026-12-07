@@ -1,0 +1,210 @@
+{
+  "word": "housewife",
+  "ipaUK": "ˈhaʊswaɪf",
+  "ipaUS": "ˈhaʊswaɪf",
+  "pos": "n.",
+  "gloss": "家庭主妇",
+  "skin": {
+    "name": "家庭主妇",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "housewife < house（家）+ wife（妇女）",
+    "origin": "留在家里操持的那个人",
+    "sense": "画面里她在室内叠衣物"
+  },
+  "scene": {
+    "main": "室内一位女子站在篮子旁叠衣物，篮里堆着洗净的衣服，一个小孩坐在地毯上玩玩具，墙边有绿植和挂画",
+    "sub": "留在家里操持的那个人",
+    "template": "housewife",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "housewife",
+      "p": "/ˈhaʊswaɪf/",
+      "m": "家庭主妇"
+    },
+    {
+      "pos": "n.",
+      "w": "housework",
+      "p": "/ˈhaʊswɜːk/",
+      "m": "家务"
+    },
+    {
+      "pos": "n.",
+      "w": "household",
+      "p": "/ˈhaʊshəʊld/",
+      "m": "家庭"
+    },
+    {
+      "pos": "n.",
+      "w": "husband",
+      "p": "/ˈhʌzbənd/",
+      "m": "丈夫"
+    },
+    {
+      "pos": "n.",
+      "w": "homemaker",
+      "p": "/ˈhəʊmmeɪkə/",
+      "m": "持家者"
+    },
+    {
+      "pos": "n.",
+      "w": "parent",
+      "p": "/ˈpeərənt/",
+      "m": "家长"
+    },
+    {
+      "pos": "n.",
+      "w": "chore",
+      "p": "/tʃɔː/",
+      "m": "家务活"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a full-time housewife",
+      "meaning": "全职主妇"
+    },
+    {
+      "pattern": "housewife duties",
+      "meaning": "主妇的职责"
+    },
+    {
+      "pattern": "a housewife of forty",
+      "meaning": "四十岁的家庭主妇"
+    },
+    {
+      "pattern": "housework and childcare",
+      "meaning": "家务与育儿"
+    },
+    {
+      "pattern": "stay-at-home parent",
+      "meaning": "全职家长"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her mother was a {{w}} who raised four children.",
+      "cn": "她母亲是养育四个孩子的家庭主妇。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of today may also work from home.",
+      "cn": "如今的家庭主妇也可能在家工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Many {{w}}es do unpaid work worth a full salary.",
+      "cn": "许多家庭主妇做的无偿劳动相当于一份全薪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The word {{w}} is less common than homemaker today.",
+      "cn": "housewife 这个词如今不如 homemaker 常用。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 housewives",
+      "text": "f 变 ves。",
+      "wrong": "housewifes",
+      "right": "housewives"
+    },
+    {
+      "tip": "housework 不可数",
+      "text": "不说 a housework。",
+      "wrong": "a housework",
+      "right": "housework"
+    },
+    {
+      "tip": "homemaker 更中立",
+      "text": "housewife 略旧。",
+      "wrong": "housewife 只指现代",
+      "right": "housewife 略旧用法"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "housewife",
+        "家庭主妇",
+        "a full-time housewife"
+      ],
+      [
+        "homemaker",
+        "持家者（中性）",
+        "a homemaker"
+      ],
+      [
+        "housework",
+        "家务（不可数）",
+        "share the housework"
+      ],
+      [
+        "household",
+        "一家人；家户",
+        "a five-person household"
+      ],
+      [
+        "parent",
+        "家长",
+        "a single parent"
+      ]
+    ],
+    "chant": "家庭主妇 housewife，持家者 homemaker，家务 housework，家户 household。"
+  },
+  "fills": [
+    {
+      "sentence": "Her mother was a ___ who raised four children.",
+      "answer": "housewife",
+      "hint": "家庭主妇"
+    },
+    {
+      "sentence": "The ___ of today may also work from home.",
+      "answer": "housewife",
+      "hint": "家庭主妇"
+    },
+    {
+      "sentence": "Many ___es do unpaid work worth a full salary.",
+      "answer": "housewife",
+      "hint": "家庭主妇"
+    },
+    {
+      "sentence": "The word ___ is less common than homemaker today.",
+      "answer": "housewife",
+      "hint": "家庭主妇"
+    },
+    {
+      "sentence": "She has been a ___ since her son was born.",
+      "answer": "housewife",
+      "hint": "家庭主妇"
+    }
+  ],
+  "review": [
+    "复述叠衣物的女子",
+    "复数 housewives",
+    "housework 不可数",
+    "homemaker 更中性"
+  ],
+  "writeSample": "Her mother was a {{w}} who raised four children."
+}

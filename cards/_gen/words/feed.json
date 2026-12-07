@@ -1,0 +1,210 @@
+{
+  "word": "feed",
+  "ipaUK": "fiːd",
+  "ipaUS": "fiːd",
+  "pos": "v.",
+  "gloss": "喂养 · 供给",
+  "skin": {
+    "name": "喂养",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "feed < 古英语 fedan（喂养），与 food 同源",
+    "origin": "把吃的递到嘴边",
+    "sense": "画面里男孩给猫狗倒食"
+  },
+  "scene": {
+    "main": "室内地毯上，一个男孩蹲着把袋里的食物倒进两只碗，一只猫和一只狗低头在吃，窗边有绿植和矮柜",
+    "sub": "把吃的递到嘴边",
+    "template": "feed",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "feed",
+      "p": "/fiːd/",
+      "m": "喂养"
+    },
+    {
+      "pos": "n.",
+      "w": "food",
+      "p": "/fuːd/",
+      "m": "食物"
+    },
+    {
+      "pos": "n.",
+      "w": "feeder",
+      "p": "/ˈfiːdə/",
+      "m": "饲养器；进食者"
+    },
+    {
+      "pos": "n.",
+      "w": "feeding",
+      "p": "/ˈfiːdɪŋ/",
+      "m": "喂养"
+    },
+    {
+      "pos": "v.",
+      "w": "nourish",
+      "p": "/ˈnʌrɪʃ/",
+      "m": "滋养"
+    },
+    {
+      "pos": "v.",
+      "w": "raise",
+      "p": "/reɪz/",
+      "m": "饲养；抚养"
+    },
+    {
+      "pos": "v.",
+      "w": "starve",
+      "p": "/stɑːv/",
+      "m": "挨饿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feed the baby",
+      "meaning": "给孩子喂奶"
+    },
+    {
+      "pattern": "feed on",
+      "meaning": "以…为食"
+    },
+    {
+      "pattern": "feed the animals",
+      "meaning": "喂动物"
+    },
+    {
+      "pattern": "be fed up with",
+      "meaning": "受够了"
+    },
+    {
+      "pattern": "feed into",
+      "meaning": "输入到"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s the cat twice a day.",
+      "cn": "她一天喂两次猫。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Have you {{w}} the dog yet?",
+      "cn": "狗喂了吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Owls {{w}} on small animals at night.",
+      "cn": "猫头鹰夜里以小动物为食。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} up with his excuses.",
+      "cn": "我听够他的借口了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 fed",
+      "text": "不是 feeded。",
+      "wrong": "feeded",
+      "right": "fed"
+    },
+    {
+      "tip": "feed on 表以…为食",
+      "text": "不用 feed at。",
+      "wrong": "feed at insects",
+      "right": "feed on insects"
+    },
+    {
+      "tip": "fed up with 表\"受够了\"",
+      "text": "不是\"喂饱了\"。",
+      "wrong": "fed up with 表喂饱",
+      "right": "fed up with 表受够"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "feed",
+        "喂养（给吃）",
+        "feed the cat"
+      ],
+      [
+        "raise",
+        "饲养（养大）",
+        "raise cattle"
+      ],
+      [
+        "nourish",
+        "滋养（正式）",
+        "nourish the body"
+      ],
+      [
+        "serve",
+        "上菜",
+        "serve dinner"
+      ],
+      [
+        "eat",
+        "吃（自己）",
+        "eat lunch"
+      ]
+    ],
+    "chant": "喂养 feed，饲养 raise，滋养 nourish，上菜 serve。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s the cat twice a day.",
+      "answer": "feed",
+      "hint": "喂"
+    },
+    {
+      "sentence": "Have you ___ the dog yet?",
+      "answer": "fed",
+      "hint": "喂"
+    },
+    {
+      "sentence": "Owls ___ on small animals at night.",
+      "answer": "feed",
+      "hint": "以…为食"
+    },
+    {
+      "sentence": "I am ___ up with his excuses.",
+      "answer": "fed",
+      "hint": "受够"
+    },
+    {
+      "sentence": "Please do not ___ the birds in the park.",
+      "answer": "feed",
+      "hint": "喂"
+    }
+  ],
+  "review": [
+    "复述男孩倒食给猫狗的画面",
+    "过去式 fed",
+    "feed on 表以…为食",
+    "fed up with 表受够"
+  ],
+  "writeSample": "She {{w}}s the cat twice a day before school."
+}

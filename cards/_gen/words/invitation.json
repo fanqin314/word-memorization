@@ -1,0 +1,210 @@
+{
+  "word": "invitation",
+  "ipaUK": "ˌɪnvɪˈteɪʃn",
+  "ipaUS": "ˌɪnvɪˈteɪʃn",
+  "pos": "n.",
+  "gloss": "邀请 · 请柬",
+  "skin": {
+    "name": "邀请 · 请柬",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "invitation < in-（向）+ vocare（叫）",
+    "origin": "把你叫过来的那句话",
+    "sense": "画面里她把请柬递给对方"
+  },
+  "scene": {
+    "main": "花园里一位穿橙色长裙的女子站着，把一张卡片递给面前的男人，两人之间隔着一小段距离，背后是花丛和柏树",
+    "sub": "把你叫过来的那句话",
+    "template": "invitation",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "invitation",
+      "p": "/ˌɪnvɪˈteɪʃn/",
+      "m": "邀请"
+    },
+    {
+      "pos": "v.",
+      "w": "invite",
+      "p": "/ɪnˈvaɪt/",
+      "m": "邀请"
+    },
+    {
+      "pos": "adj.",
+      "w": "inviting",
+      "p": "/ɪnˈvaɪtɪŋ/",
+      "m": "诱人的"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "n.",
+      "w": "host",
+      "p": "/həʊst/",
+      "m": "主人"
+    },
+    {
+      "pos": "n.",
+      "w": "party",
+      "p": "/ˈpɑːti/",
+      "m": "聚会"
+    },
+    {
+      "pos": "v.",
+      "w": "decline",
+      "p": "/dɪˈklaɪn/",
+      "m": "谢绝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "accept an invitation",
+      "meaning": "接受邀请"
+    },
+    {
+      "pattern": "decline an invitation",
+      "meaning": "谢绝邀请"
+    },
+    {
+      "pattern": "a wedding invitation",
+      "meaning": "婚礼请柬"
+    },
+    {
+      "pattern": "at the invitation of",
+      "meaning": "应…之邀"
+    },
+    {
+      "pattern": "an invitation to dinner",
+      "meaning": "晚餐邀请"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She accepted the {{w}} without hesitation.",
+      "cn": "她毫不犹豫地接受了邀请。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Thank you for your kind {{w}} to the party.",
+      "cn": "谢谢你盛情邀请我参加聚会。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have an {{w}} to dinner on Friday.",
+      "cn": "我周五有个晚餐邀约。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He declined the {{w}} politely.",
+      "cn": "他礼貌地谢绝了邀请。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "invitation 可数",
+      "text": "复数 invitations。",
+      "wrong": "much invitation",
+      "right": "many invitations"
+    },
+    {
+      "tip": "\"邀请某人\"用 invite sb to",
+      "text": "不接 invite sb for a party。",
+      "wrong": "invite sb for a party",
+      "right": "invite sb to a party"
+    },
+    {
+      "tip": "inviting 是形容词\"诱人的\"",
+      "text": "不是\"邀请中\"。",
+      "wrong": "an inviting meal 表正在邀请的饭",
+      "right": "an inviting meal 表诱人的饭"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "invitation",
+        "邀请；请柬",
+        "a wedding invitation"
+      ],
+      [
+        "invite",
+        "邀请（动词）",
+        "invite a friend"
+      ],
+      [
+        "request",
+        "请求",
+        "a formal request"
+      ],
+      [
+        "offer",
+        "提议；提供",
+        "a job offer"
+      ],
+      [
+        "call",
+        "召唤",
+        "answer the call"
+      ]
+    ],
+    "chant": "邀请 invitation，动词 invite，请求 request，提议 offer。"
+  },
+  "fills": [
+    {
+      "sentence": "She accepted the ___ without hesitation.",
+      "answer": "invitation",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "Thank you for your kind ___ to the party.",
+      "answer": "invitation",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "I have an ___ to dinner on Friday.",
+      "answer": "invitation",
+      "hint": "邀约"
+    },
+    {
+      "sentence": "He declined the ___ politely.",
+      "answer": "invitation",
+      "hint": "邀请"
+    },
+    {
+      "sentence": "The card in her hand was a wedding ___.",
+      "answer": "invitation",
+      "hint": "请柬"
+    }
+  ],
+  "review": [
+    "复述花园里递请柬的画面",
+    "invitation 可数",
+    "invite sb to",
+    "inviting 是诱人的"
+  ],
+  "writeSample": "Thank you for your kind {{w}} to the party."
+}

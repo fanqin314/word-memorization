@@ -1,0 +1,210 @@
+{
+  "word": "gardener",
+  "ipaUK": "ˈɡɑːdnə",
+  "ipaUS": "ˈɡɑːrdnər",
+  "pos": "n.",
+  "gloss": "园丁 · 园艺爱好者",
+  "skin": {
+    "name": "园丁",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "gardener < garden（园子）+ -er（人）",
+    "origin": "在园子里动手的那个人",
+    "sense": "画面里他蹲在花圃里栽花"
+  },
+  "scene": {
+    "main": "花园花圃里一个穿背带裤的人蹲着，手里拿着小铲在栽花苗，周围开着白花和黄花的矮丛，远处是蓝灰山影",
+    "sub": "在园子里动手的那个人",
+    "template": "gardener",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "gardener",
+      "p": "/ˈɡɑːdnə/",
+      "m": "园丁"
+    },
+    {
+      "pos": "n.",
+      "w": "garden",
+      "p": "/ˈɡɑːdn/",
+      "m": "花园"
+    },
+    {
+      "pos": "n.",
+      "w": "gardening",
+      "p": "/ˈɡɑːdnɪŋ/",
+      "m": "园艺"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    },
+    {
+      "pos": "n.",
+      "w": "seed",
+      "p": "/siːd/",
+      "m": "种子"
+    },
+    {
+      "pos": "v.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "浇水"
+    },
+    {
+      "pos": "n.",
+      "w": "soil",
+      "p": "/sɔɪl/",
+      "m": "土壤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a keen gardener",
+      "meaning": "热心的园艺爱好者"
+    },
+    {
+      "pattern": "head gardener",
+      "meaning": "园艺主管"
+    },
+    {
+      "pattern": "gardener tools",
+      "meaning": "园艺工具"
+    },
+    {
+      "pattern": "hire a gardener",
+      "meaning": "雇园丁"
+    },
+    {
+      "pattern": "a market gardener",
+      "meaning": "菜农"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} comes twice a week to cut the grass.",
+      "cn": "园丁每周来两次修剪草坪。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My grandfather is a keen {{w}} and grows his own vegetables.",
+      "cn": "我爷爷爱园艺，自己种菜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We hired a {{w}} to tidy the garden.",
+      "cn": "我们雇了个园丁收拾花园。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} planted roses along the wall.",
+      "cn": "园丁沿着墙种了玫瑰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "gardener 与 garden 差一个 r",
+      "text": " gardener 是人。",
+      "wrong": "gardener 表花园",
+      "right": "garden 表花园"
+    },
+    {
+      "tip": "\"做园艺\"说 do the gardening",
+      "text": "不说 do gardener。",
+      "wrong": "do gardener",
+      "right": "do the gardening"
+    },
+    {
+      "tip": "gardener 可数",
+      "text": "复数 gardeners。",
+      "wrong": "much gardener",
+      "right": "many gardeners"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gardener",
+        "园丁",
+        "a keen gardener"
+      ],
+      [
+        "farmer",
+        "农民",
+        "a dairy farmer"
+      ],
+      [
+        "garden",
+        "花园",
+        "a small garden"
+      ],
+      [
+        "gardening",
+        "园艺（活动）",
+        "do the gardening"
+      ],
+      [
+        "botanist",
+        "植物学家",
+        "a famous botanist"
+      ]
+    ],
+    "chant": "园丁 gardener，农民 farmer，花园 garden，园艺 gardening。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ comes twice a week to cut the grass.",
+      "answer": "gardener",
+      "hint": "园丁"
+    },
+    {
+      "sentence": "My grandfather is a keen ___ and grows his own vegetables.",
+      "answer": "gardener",
+      "hint": "园艺爱好者"
+    },
+    {
+      "sentence": "We hired a ___ to tidy the garden.",
+      "answer": "gardener",
+      "hint": "园丁"
+    },
+    {
+      "sentence": "The ___ planted roses along the wall.",
+      "answer": "gardener",
+      "hint": "园丁"
+    },
+    {
+      "sentence": "A ___ was watering the flower beds.",
+      "answer": "gardener",
+      "hint": "园丁"
+    }
+  ],
+  "review": [
+    "复述花圃栽花的那个人",
+    "gardener 是人 / garden 是园",
+    "do the gardening",
+    "复数 gardeners"
+  ],
+  "writeSample": "The {{w}} comes twice a week to cut the grass."
+}

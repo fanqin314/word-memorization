@@ -1,0 +1,210 @@
+{
+  "word": "gate",
+  "ipaUK": "ɡeɪt",
+  "ipaUS": "ɡeɪt",
+  "pos": "n.",
+  "gloss": "大门 · 登机口",
+  "skin": {
+    "name": "大门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "gate < 古英语 geat（门、开口）",
+    "origin": "院墙上的那个开口",
+    "sense": "画面里她扶着木栅栏门"
+  },
+  "scene": {
+    "main": "一道木栅栏门开在矮墙之间，一位穿橙色裙子的女子站在门口手扶门扇，身后是花草和小径，远处有淡淡山影",
+    "sub": "院墙上的那个开口",
+    "template": "gate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "gate",
+      "p": "/ɡeɪt/",
+      "m": "大门；登机口"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː/",
+      "m": "门（室内）"
+    },
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "n.",
+      "w": "fence",
+      "p": "/fens/",
+      "m": "栅栏"
+    },
+    {
+      "pos": "n.",
+      "w": "exit",
+      "p": "/ˈeksɪt/",
+      "m": "出口"
+    },
+    {
+      "pos": "n.",
+      "w": "gateway",
+      "p": "/ˈɡeɪtweɪ/",
+      "m": "通道"
+    },
+    {
+      "pos": "v.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "打开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open the gate",
+      "meaning": "打开大门"
+    },
+    {
+      "pattern": "the front gate",
+      "meaning": "前门"
+    },
+    {
+      "pattern": "boarding gate",
+      "meaning": "登机口"
+    },
+    {
+      "pattern": "gate keeper",
+      "meaning": "门卫"
+    },
+    {
+      "pattern": "close the gate",
+      "meaning": "关上大门"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please close the {{w}} when you leave.",
+      "cn": "离开时请关上大门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Your flight leaves from {{w}} twelve.",
+      "cn": "你的航班从十二号登机口起飞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A small wooden {{w}} led into the garden.",
+      "cn": "一道小木门通向花园。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited at the school {{w}} for the bus.",
+      "cn": "我们在校门口等公交。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "gate 是院门/大门",
+      "text": "屋内的门用 door。",
+      "wrong": "the gate of the room",
+      "right": "the door of the room"
+    },
+    {
+      "tip": "登机口也是 gate",
+      "text": "Gate 12。",
+      "wrong": "a gate for the plane 表登机口（可）",
+      "right": "Gate 12"
+    },
+    {
+      "tip": "gate 可数",
+      "text": "复数 gates。",
+      "wrong": "much gate",
+      "right": "many gates"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gate",
+        "大门；登机口",
+        "the front gate"
+      ],
+      [
+        "door",
+        "门（室内）",
+        "open the door"
+      ],
+      [
+        "entrance",
+        "入口",
+        "the main entrance"
+      ],
+      [
+        "exit",
+        "出口",
+        "the emergency exit"
+      ],
+      [
+        "gateway",
+        "门户",
+        "a gateway to Asia"
+      ]
+    ],
+    "chant": "大门 gate，室内门 door，入口 entrance，出口 exit。"
+  },
+  "fills": [
+    {
+      "sentence": "Please close the ___ when you leave.",
+      "answer": "gate",
+      "hint": "大门"
+    },
+    {
+      "sentence": "Your flight leaves from ___ twelve.",
+      "answer": "Gate",
+      "hint": "登机口"
+    },
+    {
+      "sentence": "A small wooden ___ led into the garden.",
+      "answer": "gate",
+      "hint": "门"
+    },
+    {
+      "sentence": "We waited at the school ___ for the bus.",
+      "answer": "gate",
+      "hint": "校门"
+    },
+    {
+      "sentence": "The ___ keeper waved us through.",
+      "answer": "gate",
+      "hint": "大门"
+    }
+  ],
+  "review": [
+    "复述扶木栅栏门的人",
+    "gate 院门 / door 室内门",
+    "boarding gate 登机口",
+    "复数 gates"
+  ],
+  "writeSample": "Please close the {{w}} when you leave the garden."
+}

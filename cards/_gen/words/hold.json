@@ -1,0 +1,210 @@
+{
+  "word": "hold",
+  "ipaUK": "həʊld",
+  "ipaUS": "hoʊld",
+  "pos": "v.",
+  "gloss": "握住 · 容纳 · 举行",
+  "skin": {
+    "name": "握住 · 举行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "hold < 古英语 healdan（握住、守住）",
+    "origin": "把它端在手里不掉",
+    "sense": "画面里母亲端碗给孩子盛饭"
+  },
+  "scene": {
+    "main": "饭桌旁一位母亲端着碗给坐在桌前的孩子盛饭，桌上有菜和汤，窗边有绿植，光线温暖",
+    "sub": "把它端在手里不掉",
+    "template": "hold",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hold",
+      "p": "/həʊld/",
+      "m": "握住；举行"
+    },
+    {
+      "pos": "n.",
+      "w": "holder",
+      "p": "/ˈhəʊldə/",
+      "m": "持有者；支架"
+    },
+    {
+      "pos": "n.",
+      "w": "grip",
+      "p": "/ɡrɪp/",
+      "m": "紧握"
+    },
+    {
+      "pos": "v.",
+      "w": "carry",
+      "p": "/ˈkæri/",
+      "m": "携带"
+    },
+    {
+      "pos": "v.",
+      "w": "contain",
+      "p": "/kənˈteɪn/",
+      "m": "容纳"
+    },
+    {
+      "pos": "v.",
+      "w": "keep",
+      "p": "/kiːp/",
+      "m": "保持"
+    },
+    {
+      "pos": "n.",
+      "w": "holding",
+      "p": "/ˈhəʊldɪŋ/",
+      "m": "持有物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hold a meeting",
+      "meaning": "开会"
+    },
+    {
+      "pattern": "hold on",
+      "meaning": "等一下；坚持"
+    },
+    {
+      "pattern": "hold up",
+      "meaning": "举起；耽误"
+    },
+    {
+      "pattern": "hold your breath",
+      "meaning": "屏住呼吸"
+    },
+    {
+      "pattern": "hold a record",
+      "meaning": "保持纪录"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} the bowl with both hands.",
+      "cn": "她双手端着碗。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The hall can {{w}} five hundred people.",
+      "cn": "这个大厅能容纳五百人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} on a moment; I will get him.",
+      "cn": "稍等，我去叫他。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} a meeting every Monday morning.",
+      "cn": "他们每周一上午开会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 held",
+      "text": "不是 holded。",
+      "wrong": "holded",
+      "right": "held"
+    },
+    {
+      "tip": "hold on 表稍等",
+      "text": "不是抓住。",
+      "wrong": "hold on 表抓住（也可）",
+      "right": "hold on 表稍等"
+    },
+    {
+      "tip": "\"容纳\"用 hold 或 contain",
+      "text": "hold 更常用于空间。",
+      "wrong": "hold 500 people（正确）",
+      "right": "hold 500 people"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hold",
+        "握住；容纳",
+        "hold a cup"
+      ],
+      [
+        "grip",
+        "紧握",
+        "grip the rail"
+      ],
+      [
+        "carry",
+        "携带",
+        "carry a bag"
+      ],
+      [
+        "contain",
+        "含（成分）",
+        "contain sugar"
+      ],
+      [
+        "keep",
+        "保持",
+        "keep quiet"
+      ]
+    ],
+    "chant": "握住 hold，紧握 grip，携带 carry，容纳 contain。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ the bowl with both hands.",
+      "answer": "held",
+      "hint": "端"
+    },
+    {
+      "sentence": "The hall can ___ five hundred people.",
+      "answer": "hold",
+      "hint": "容纳"
+    },
+    {
+      "sentence": "___ on a moment; I will get him.",
+      "answer": "Hold",
+      "hint": "稍等"
+    },
+    {
+      "sentence": "They ___ a meeting every Monday morning.",
+      "answer": "hold",
+      "hint": "开"
+    },
+    {
+      "sentence": "He ___ the door open for the old lady.",
+      "answer": "held",
+      "hint": "扶"
+    }
+  ],
+  "review": [
+    "复述母亲端碗盛饭的画面",
+    "held 不规则",
+    "hold on 稍等",
+    "区分 hold / contain"
+  ],
+  "writeSample": "The hall can {{w}} five hundred people at once."
+}

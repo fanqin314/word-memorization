@@ -1,0 +1,210 @@
+{
+  "word": "international",
+  "ipaUK": "ˌɪntəˈnæʃnəl",
+  "ipaUS": "ˌɪntərˈnæʃnəl",
+  "pos": "adj.",
+  "gloss": "国际的",
+  "skin": {
+    "name": "国际的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "international < inter-（之间）+ nation（国家）+ -al",
+    "origin": "国家与国家之间那条线",
+    "sense": "画面里一圈人围着大地球仪"
+  },
+  "scene": {
+    "main": "一间大厅里一圈穿着不同服饰的人围坐在一张大桌旁，桌子中央立着一个巨大的地球仪，墙面是浅色",
+    "sub": "国家与国家之间那条线",
+    "template": "international",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "international",
+      "p": "/ˌɪntəˈnæʃnəl/",
+      "m": "国际的"
+    },
+    {
+      "pos": "n.",
+      "w": "nation",
+      "p": "/ˈneɪʃn/",
+      "m": "国家；民族"
+    },
+    {
+      "pos": "adj.",
+      "w": "national",
+      "p": "/ˈnæʃnəl/",
+      "m": "国家的"
+    },
+    {
+      "pos": "adj.",
+      "w": "domestic",
+      "p": "/dəˈmestɪk/",
+      "m": "国内的"
+    },
+    {
+      "pos": "adj.",
+      "w": "global",
+      "p": "/ˈɡləʊbl/",
+      "m": "全球的"
+    },
+    {
+      "pos": "adj.",
+      "w": "foreign",
+      "p": "/ˈfɒrən/",
+      "m": "外国的"
+    },
+    {
+      "pos": "adv.",
+      "w": "internationally",
+      "p": "/ˌɪntəˈnæʃnəli/",
+      "m": "国际上"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an international flight",
+      "meaning": "国际航班"
+    },
+    {
+      "pattern": "international trade",
+      "meaning": "国际贸易"
+    },
+    {
+      "pattern": "international students",
+      "meaning": "留学生"
+    },
+    {
+      "pattern": "international law",
+      "meaning": "国际法"
+    },
+    {
+      "pattern": "an international company",
+      "meaning": "跨国公司"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city hosts an {{w}} film festival every year.",
+      "cn": "这座城市每年举办国际电影节。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} trade benefits both countries.",
+      "cn": "国际贸易对两国都有利。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this an {{w}} call or a local one?",
+      "cn": "这是国际长途还是本地电话？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Students from forty countries attend the {{w}} school.",
+      "cn": "来自四十个国家的学生就读这所国际学校。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "international 是形容词",
+      "text": "\"在国际上\"用 internationally。",
+      "wrong": "He works international",
+      "right": "He works internationally"
+    },
+    {
+      "tip": "不写 inter-national",
+      "text": "一个词。",
+      "wrong": "inter national flight",
+      "right": "international flight"
+    },
+    {
+      "tip": "global 指全球范围",
+      "text": "international 指国与国之间。",
+      "wrong": "a global flight 表国际航班",
+      "right": "an international flight"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "international",
+        "国际的",
+        "an international flight"
+      ],
+      [
+        "national",
+        "国家的",
+        "a national holiday"
+      ],
+      [
+        "global",
+        "全球的",
+        "global warming"
+      ],
+      [
+        "foreign",
+        "外国的",
+        "a foreign country"
+      ],
+      [
+        "domestic",
+        "国内的",
+        "domestic flights"
+      ]
+    ],
+    "chant": "国际 international，国家 national，全球 global，国内 domestic。"
+  },
+  "fills": [
+    {
+      "sentence": "The city hosts an ___ film festival every year.",
+      "answer": "international",
+      "hint": "国际的"
+    },
+    {
+      "sentence": "___ trade benefits both countries.",
+      "answer": "International",
+      "hint": "国际"
+    },
+    {
+      "sentence": "Is this an ___ call or a local one?",
+      "answer": "international",
+      "hint": "国际"
+    },
+    {
+      "sentence": "Students from forty countries attend the ___ school.",
+      "answer": "international",
+      "hint": "国际"
+    },
+    {
+      "sentence": "She works for an ___ aid group.",
+      "answer": "international",
+      "hint": "国际"
+    }
+  ],
+  "review": [
+    "复述围着地球仪的一圈人",
+    "international 形容词",
+    "internationally 副词",
+    "区分 international / global"
+  ],
+  "writeSample": "The city hosts an {{w}} film festival every year."
+}

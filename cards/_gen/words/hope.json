@@ -1,0 +1,210 @@
+{
+  "word": "hope",
+  "ipaUK": "həʊp",
+  "ipaUS": "hoʊp",
+  "pos": "n. · v.",
+  "gloss": "希望 · 盼望",
+  "skin": {
+    "name": "希望",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "hope < 古英语 hopian（盼望）",
+    "origin": "心里朝前伸的那只手",
+    "sense": "画面里她趴在窗台望向向日葵"
+  },
+  "scene": {
+    "main": "窗边一个女孩趴在窗台上望向窗外，窗外开着大朵向日葵，窗台上有小盆栽，阳光从外面照进来",
+    "sub": "心里朝前伸的那只手",
+    "template": "hope",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hope",
+      "p": "/həʊp/",
+      "m": "希望"
+    },
+    {
+      "pos": "v.",
+      "w": "hope",
+      "p": "/həʊp/",
+      "m": "希望"
+    },
+    {
+      "pos": "adj.",
+      "w": "hopeful",
+      "p": "/ˈhəʊpfl/",
+      "m": "抱有希望的"
+    },
+    {
+      "pos": "adv.",
+      "w": "hopefully",
+      "p": "/ˈhəʊpfəli/",
+      "m": "但愿"
+    },
+    {
+      "pos": "adj.",
+      "w": "hopeless",
+      "p": "/ˈhəʊpləs/",
+      "m": "无望的"
+    },
+    {
+      "pos": "n.",
+      "w": "wish",
+      "p": "/wɪʃ/",
+      "m": "愿望"
+    },
+    {
+      "pos": "n.",
+      "w": "expectation",
+      "p": "/ˌekspekˈteɪʃn/",
+      "m": "期待"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hope for",
+      "meaning": "希望得到"
+    },
+    {
+      "pattern": "in the hope of",
+      "meaning": "怀着…的希望"
+    },
+    {
+      "pattern": "lose hope",
+      "meaning": "失去希望"
+    },
+    {
+      "pattern": "give up hope",
+      "meaning": "放弃希望"
+    },
+    {
+      "pattern": "hope to do",
+      "meaning": "希望做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} you will feel better soon.",
+      "cn": "希望你早日好起来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We are still {{w}}ing for a reply.",
+      "cn": "我们仍在等回音。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} to see you at the meeting.",
+      "cn": "希望会上见到你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They kept the lights on in the {{w}} of being found.",
+      "cn": "他们留着灯，盼着被发现。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hope 后接从句不用 that 省略？可省",
+      "text": "I hope he comes。",
+      "wrong": "I hope him to come",
+      "right": "I hope he comes"
+    },
+    {
+      "tip": "hope for 表希望得到",
+      "text": "hope to do 表希望自己做。",
+      "wrong": "hope to a reply",
+      "right": "hope for a reply"
+    },
+    {
+      "tip": "hopefully 表\"但愿\"",
+      "text": "不是\"充满希望地\"（也可）。",
+      "wrong": "hopefully 只表充满希望",
+      "right": "hopefully 也表但愿"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hope",
+        "希望（可实现）",
+        "hope to pass"
+      ],
+      [
+        "wish",
+        "愿望（多虚拟）",
+        "wish I could fly"
+      ],
+      [
+        "expect",
+        "预期",
+        "expect rain"
+      ],
+      [
+        "dream",
+        "梦想",
+        "a childhood dream"
+      ],
+      [
+        "despair",
+        "绝望",
+        "in despair"
+      ]
+    ],
+    "chant": "希望 hope，愿望 wish，预期 expect，绝望 despair。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ you will feel better soon.",
+      "answer": "hope",
+      "hint": "希望"
+    },
+    {
+      "sentence": "We are still ___ing for a reply.",
+      "answer": "hope",
+      "hint": "希望"
+    },
+    {
+      "sentence": "I ___ to see you at the meeting.",
+      "answer": "hope",
+      "hint": "希望"
+    },
+    {
+      "sentence": "They kept the lights on in the ___ of being found.",
+      "answer": "hope",
+      "hint": "希望"
+    },
+    {
+      "sentence": "Never give up ___ , even after a bad result.",
+      "answer": "hope",
+      "hint": "希望"
+    }
+  ],
+  "review": [
+    "复述窗台望向向日葵的女孩",
+    "hope for / hope to do",
+    "hopefully 表但愿",
+    "区分 hope / wish"
+  ],
+  "writeSample": "I {{w}} you will feel better soon."
+}

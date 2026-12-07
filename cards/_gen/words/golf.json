@@ -1,0 +1,210 @@
+{
+  "word": "golf",
+  "ipaUK": "ɡɒlf",
+  "ipaUS": "ɡɔːlf",
+  "pos": "n.",
+  "gloss": "高尔夫球",
+  "skin": {
+    "name": "高尔夫球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "golf 中古荷兰语 colf（棍、棒）",
+    "origin": "拿杆把球打进洞",
+    "sense": "画面里他在草地上挥杆"
+  },
+  "scene": {
+    "main": "高尔夫球场草地上一个男人正挥杆击球，球在球座上，远处有柏树、沙坑和一片水面，天边挂着太阳",
+    "sub": "拿杆把球打进洞",
+    "template": "golf",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "golf",
+      "p": "/ɡɒlf/",
+      "m": "高尔夫球"
+    },
+    {
+      "pos": "n.",
+      "w": "golfer",
+      "p": "/ˈɡɒlfə/",
+      "m": "高尔夫球手"
+    },
+    {
+      "pos": "n.",
+      "w": "club",
+      "p": "/klʌb/",
+      "m": "球杆；俱乐部"
+    },
+    {
+      "pos": "n.",
+      "w": "course",
+      "p": "/kɔːs/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "tee",
+      "p": "/tiː/",
+      "m": "球座"
+    },
+    {
+      "pos": "n.",
+      "w": "hole",
+      "p": "/həʊl/",
+      "m": "球洞"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play golf",
+      "meaning": "打高尔夫"
+    },
+    {
+      "pattern": "a golf course",
+      "meaning": "高尔夫球场"
+    },
+    {
+      "pattern": "golf club",
+      "meaning": "球杆；俱乐部"
+    },
+    {
+      "pattern": "a round of golf",
+      "meaning": "一场高尔夫"
+    },
+    {
+      "pattern": "golf ball",
+      "meaning": "高尔夫球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He plays {{w}} every Sunday morning.",
+      "cn": "他每周日早上打高尔夫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} course covers over a hundred acres.",
+      "cn": "这个高尔夫球场占地一百多英亩。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you want a round of {{w}} this weekend?",
+      "cn": "这周末打一场高尔夫吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took up {{w}} after she retired.",
+      "cn": "她退休后开始打高尔夫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "golf 不可数",
+      "text": "不说 a golf。",
+      "wrong": "a golf",
+      "right": "a game of golf"
+    },
+    {
+      "tip": "\"打高尔夫\"说 play golf",
+      "text": "不加 the。",
+      "wrong": "play the golf",
+      "right": "play golf"
+    },
+    {
+      "tip": "球杆是 golf club",
+      "text": "俱乐部也是这个词。",
+      "wrong": "a golf stick",
+      "right": "a golf club"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "golf",
+        "高尔夫",
+        "play golf"
+      ],
+      [
+        "tennis",
+        "网球",
+        "play tennis"
+      ],
+      [
+        "cricket",
+        "板球",
+        "play cricket"
+      ],
+      [
+        "bowling",
+        "保龄球",
+        "go bowling"
+      ],
+      [
+        "billiards",
+        "台球",
+        "play billiards"
+      ]
+    ],
+    "chant": "高尔夫 golf，网球 tennis，板球 cricket，保龄球 bowling。"
+  },
+  "fills": [
+    {
+      "sentence": "He plays ___ every Sunday morning.",
+      "answer": "golf",
+      "hint": "高尔夫"
+    },
+    {
+      "sentence": "The ___ course covers over a hundred acres.",
+      "answer": "golf",
+      "hint": "高尔夫"
+    },
+    {
+      "sentence": "Do you want a round of ___ this weekend?",
+      "answer": "golf",
+      "hint": "高尔夫"
+    },
+    {
+      "sentence": "She took up ___ after she retired.",
+      "answer": "golf",
+      "hint": "高尔夫"
+    },
+    {
+      "sentence": "He carried his ___ clubs over his shoulder.",
+      "answer": "golf",
+      "hint": "高尔夫"
+    }
+  ],
+  "review": [
+    "复述挥杆击球的画面",
+    "play golf 不加 the",
+    "golf 不可数",
+    "golf club 球杆"
+  ],
+  "writeSample": "He plays {{w}} every Sunday morning at the club."
+}

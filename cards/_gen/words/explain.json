@@ -1,0 +1,210 @@
+{
+  "word": "explain",
+  "ipaUK": "ɪkˈspleɪn",
+  "ipaUS": "ɪkˈspleɪn",
+  "pos": "v.",
+  "gloss": "解释 · 说明",
+  "skin": {
+    "name": "解释",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "explain < ex-（出）+ planus（平的）",
+    "origin": "把皱的地方摊平",
+    "sense": "画面里她指着桌上发光的球讲解"
+  },
+  "scene": {
+    "main": "室内，一位女士站在桌旁伸手指着桌上一颗发光的球体，男孩坐在桌前仰头听，窗外是深蓝夜空和稀疏星点",
+    "sub": "把话摊平说清",
+    "template": "explain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "explain",
+      "p": "/ɪkˈspleɪn/",
+      "m": "解释"
+    },
+    {
+      "pos": "n.",
+      "w": "explanation",
+      "p": "/ˌekspləˈneɪʃn/",
+      "m": "解释"
+    },
+    {
+      "pos": "adj.",
+      "w": "explanatory",
+      "p": "/ɪkˈsplænətri/",
+      "m": "说明性的"
+    },
+    {
+      "pos": "adj.",
+      "w": "explainable",
+      "p": "/ɪkˈspleɪnəbl/",
+      "m": "可解释的"
+    },
+    {
+      "pos": "v.",
+      "w": "describe",
+      "p": "/dɪˈskraɪb/",
+      "m": "描述"
+    },
+    {
+      "pos": "n.",
+      "w": "description",
+      "p": "/dɪˈskrɪpʃn/",
+      "m": "描述"
+    },
+    {
+      "pos": "v.",
+      "w": "clarify",
+      "p": "/ˈklærəfaɪ/",
+      "m": "澄清"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "explain something to somebody",
+      "meaning": "向某人解释某事"
+    },
+    {
+      "pattern": "explain why",
+      "meaning": "解释为什么"
+    },
+    {
+      "pattern": "explain clearly",
+      "meaning": "清楚地说明"
+    },
+    {
+      "pattern": "explain yourself",
+      "meaning": "说明自己的行为"
+    },
+    {
+      "pattern": "a clear explanation",
+      "meaning": "清楚的解释"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} the rule to me again?",
+      "cn": "能把规则再给我讲一遍吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed why the plan had failed.",
+      "cn": "她说明了计划失败的原因。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The teacher {{w}}ed the diagram to the whole class.",
+      "cn": "老师给全班讲解这张图。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed himself in a few quiet words.",
+      "cn": "他用几句平静的话说明了自己的行为。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不能说 explain me sth",
+      "text": "要 explain sth to sb。",
+      "wrong": "explain me the rule",
+      "right": "explain the rule to me"
+    },
+    {
+      "tip": "名词是 explanation",
+      "text": "不是 explaination。",
+      "wrong": "explaination",
+      "right": "explanation"
+    },
+    {
+      "tip": "问原因用 explain why",
+      "text": "不用 explain that。",
+      "wrong": "explain that he was late 表原因",
+      "right": "explain why he was late"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "explain",
+        "解释（讲清道理）",
+        "explain the rule"
+      ],
+      [
+        "describe",
+        "描述（说是什么样）",
+        "describe the room"
+      ],
+      [
+        "tell",
+        "告诉",
+        "tell me the truth"
+      ],
+      [
+        "clarify",
+        "澄清",
+        "clarify the point"
+      ],
+      [
+        "show",
+        "演示",
+        "show how it works"
+      ]
+    ],
+    "chant": "解释 explain，描述 describe，澄清 clarify，演示 show。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you ___ the rule to me again?",
+      "answer": "explain",
+      "hint": "解释"
+    },
+    {
+      "sentence": "She ___ed why the plan had failed.",
+      "answer": "explain",
+      "hint": "说明"
+    },
+    {
+      "sentence": "The teacher ___ed the diagram to the whole class.",
+      "answer": "explain",
+      "hint": "讲解"
+    },
+    {
+      "sentence": "He ___ed himself in a few quiet words.",
+      "answer": "explain",
+      "hint": "说明"
+    },
+    {
+      "sentence": "Let me ___ what I mean by that word.",
+      "answer": "explain",
+      "hint": "解释"
+    }
+  ],
+  "review": [
+    "复述指着发光球讲解的画面",
+    "要 explain sth to sb",
+    "名词 explanation",
+    "区分 explain / describe"
+  ],
+  "writeSample": "Could you {{w}} the rule to me again, please?"
+}

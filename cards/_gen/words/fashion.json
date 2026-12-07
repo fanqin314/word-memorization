@@ -1,0 +1,210 @@
+{
+  "word": "fashion",
+  "ipaUK": "ˈfæʃn",
+  "ipaUS": "ˈfæʃn",
+  "pos": "n.",
+  "gloss": "时尚 · 时装",
+  "skin": {
+    "name": "时尚",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "fashion < 拉丁 facere（做）→ factio（制作）",
+    "origin": "做出来的那个样子",
+    "sense": "画面里店里试衣照镜"
+  },
+  "scene": {
+    "main": "服装店里三位女士各自挑衣、照镜、比量，衣架上挂满外套和裙子，地上是暖色木地板，墙上有装饰画",
+    "sub": "做出来的那个样子",
+    "template": "fashion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fashion",
+      "p": "/ˈfæʃn/",
+      "m": "时尚"
+    },
+    {
+      "pos": "adj.",
+      "w": "fashionable",
+      "p": "/ˈfæʃnəbl/",
+      "m": "时髦的"
+    },
+    {
+      "pos": "adv.",
+      "w": "fashionably",
+      "p": "/ˈfæʃnəbli/",
+      "m": "时髦地"
+    },
+    {
+      "pos": "n.",
+      "w": "style",
+      "p": "/staɪl/",
+      "m": "风格"
+    },
+    {
+      "pos": "n.",
+      "w": "trend",
+      "p": "/trend/",
+      "m": "趋势"
+    },
+    {
+      "pos": "n.",
+      "w": "vogue",
+      "p": "/vəʊɡ/",
+      "m": "时髦（书面）"
+    },
+    {
+      "pos": "adj.",
+      "w": "outdated",
+      "p": "/ˌaʊtˈdeɪtɪd/",
+      "m": "过时的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in fashion",
+      "meaning": "流行"
+    },
+    {
+      "pattern": "out of fashion",
+      "meaning": "过时"
+    },
+    {
+      "pattern": "fashion show",
+      "meaning": "时装秀"
+    },
+    {
+      "pattern": "fashion designer",
+      "meaning": "时装设计师"
+    },
+    {
+      "pattern": "the latest fashion",
+      "meaning": "最新款式"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Short skirts came back into {{w}} this year.",
+      "cn": "短裙今年又流行起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Chasing every {{w}} costs more than it gives.",
+      "cn": "追每一个潮流，花的比得到的多。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That coat went out of {{w}} years ago.",
+      "cn": "那件外套多年前就过时了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works as a {{w}} designer in Milan.",
+      "cn": "她在米兰做时装设计师。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"流行\"用 in fashion",
+      "text": "不用 on fashion。",
+      "wrong": "on fashion",
+      "right": "in fashion"
+    },
+    {
+      "tip": "fashionable 是形容词",
+      "text": "不说 fashion clothes 表时髦。",
+      "wrong": "fashion clothes 表时髦",
+      "right": "fashionable clothes"
+    },
+    {
+      "tip": "in a ... fashion 表\"以…方式\"",
+      "text": "与\"时尚\"是两个用法。",
+      "wrong": "in a strange fashion 表时尚",
+      "right": "in a strange fashion 表方式"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fashion",
+        "时尚（整体风气）",
+        "in fashion"
+      ],
+      [
+        "style",
+        "风格",
+        "a simple style"
+      ],
+      [
+        "trend",
+        "趋势",
+        "the latest trend"
+      ],
+      [
+        "vogue",
+        "时髦（书面）",
+        "in vogue"
+      ],
+      [
+        "custom",
+        "习俗",
+        "local custom"
+      ]
+    ],
+    "chant": "时尚 fashion，风格 style，趋势 trend，习俗 custom。"
+  },
+  "fills": [
+    {
+      "sentence": "Short skirts came back into ___ this year.",
+      "answer": "fashion",
+      "hint": "流行"
+    },
+    {
+      "sentence": "Chasing every ___ costs more than it gives.",
+      "answer": "fashion",
+      "hint": "潮流"
+    },
+    {
+      "sentence": "That coat went out of ___ years ago.",
+      "answer": "fashion",
+      "hint": "过时"
+    },
+    {
+      "sentence": "She works as a ___ designer in Milan.",
+      "answer": "fashion",
+      "hint": "时装"
+    },
+    {
+      "sentence": "Blue jeans never really go out of ___.",
+      "answer": "fashion",
+      "hint": "流行"
+    }
+  ],
+  "review": [
+    "复述服装店里挑衣的人",
+    "in / out of fashion",
+    "fashionable 是形容词",
+    "区分 fashion / style / trend"
+  ],
+  "writeSample": "Chasing every {{w}} costs more than it gives."
+}

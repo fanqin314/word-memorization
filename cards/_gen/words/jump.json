@@ -1,0 +1,210 @@
+{
+  "word": "jump",
+  "ipaUK": "dʒʌmp",
+  "ipaUS": "dʒʌmp",
+  "pos": "v. · n.",
+  "gloss": "跳 · 跳跃",
+  "skin": {
+    "name": "跳",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "jump 拟声，落地那一下的\"嘭\"",
+    "origin": "把脚从地面弹起来",
+    "sense": "画面里女孩跳过河边的石头"
+  },
+  "scene": {
+    "main": "河边草地上一名女孩双脚离地跳起来，头发扬起，一只小狗在她旁边跟着跳，背景是树丛和流水",
+    "sub": "把脚从地面弹起来",
+    "template": "jump",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "jump",
+      "p": "/dʒʌmp/",
+      "m": "跳"
+    },
+    {
+      "pos": "n.",
+      "w": "jump",
+      "p": "/dʒʌmp/",
+      "m": "跳跃"
+    },
+    {
+      "pos": "n.",
+      "w": "jumper",
+      "p": "/ˈdʒʌmpə/",
+      "m": "跳跃者；毛衣"
+    },
+    {
+      "pos": "v.",
+      "w": "leap",
+      "p": "/liːp/",
+      "m": "跃"
+    },
+    {
+      "pos": "v.",
+      "w": "hop",
+      "p": "/hɒp/",
+      "m": "单脚跳"
+    },
+    {
+      "pos": "v.",
+      "w": "skip",
+      "p": "/skɪp/",
+      "m": "蹦跳；跳绳"
+    },
+    {
+      "pos": "n.",
+      "w": "landing",
+      "p": "/ˈlændɪŋ/",
+      "m": "落地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "jump up",
+      "meaning": "跳起来"
+    },
+    {
+      "pattern": "jump over",
+      "meaning": "跳过"
+    },
+    {
+      "pattern": "jump into",
+      "meaning": "跳进"
+    },
+    {
+      "pattern": "jump at the chance",
+      "meaning": "抓住机会"
+    },
+    {
+      "pattern": "a long jump",
+      "meaning": "跳远"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boy {{w}}ed over the fence and ran off.",
+      "cn": "男孩跳过栅栏跑走了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed into the pool without hesitating.",
+      "cn": "她毫不犹豫地跳进泳池。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed at the chance to study abroad.",
+      "cn": "他抓住了出国留学的机会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cat {{w}}ed onto the table and sat down.",
+      "cn": "猫跳上桌子坐了下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "jump 双写 p",
+      "text": "jumped / jumping（不双写）。",
+      "wrong": "jumpped",
+      "right": "jumped"
+    },
+    {
+      "tip": "\"跳过\"用 jump over",
+      "text": "不接 jump across 表矮物。",
+      "wrong": "jump the fence over",
+      "right": "jump over the fence"
+    },
+    {
+      "tip": "hop 是单脚跳",
+      "text": "skip 是蹦跳。",
+      "wrong": "hop 表双脚跳",
+      "right": "jump 表双脚跳"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "jump",
+        "跳（双脚）",
+        "jump over a fence"
+      ],
+      [
+        "leap",
+        "跃（更远）",
+        "leap across the stream"
+      ],
+      [
+        "hop",
+        "单脚跳",
+        "hop on one foot"
+      ],
+      [
+        "skip",
+        "蹦跳；跳绳",
+        "skip rope"
+      ],
+      [
+        "dive",
+        "跳水",
+        "dive into the pool"
+      ]
+    ],
+    "chant": "跳 jump，跃 leap，单脚跳 hop，跳绳 skip。"
+  },
+  "fills": [
+    {
+      "sentence": "The boy ___ed over the fence and ran off.",
+      "answer": "jump",
+      "hint": "跳过"
+    },
+    {
+      "sentence": "She ___ed into the pool without hesitating.",
+      "answer": "jump",
+      "hint": "跳进"
+    },
+    {
+      "sentence": "He ___ed at the chance to study abroad.",
+      "answer": "jump",
+      "hint": "抓住"
+    },
+    {
+      "sentence": "The cat ___ed onto the table and sat down.",
+      "answer": "jump",
+      "hint": "跳上"
+    },
+    {
+      "sentence": "They ___ed across the small stream one by one.",
+      "answer": "jump",
+      "hint": "跳过"
+    }
+  ],
+  "review": [
+    "复述河边跳跃的女孩与狗",
+    "jumped 不双写 p",
+    "jump over 跳过",
+    "区分 jump / hop / leap"
+  ],
+  "writeSample": "The boy {{w}}ed over the fence and ran off."
+}

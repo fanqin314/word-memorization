@@ -1,0 +1,210 @@
+{
+  "word": "granddaughter",
+  "ipaUK": "ˈɡrændɔːtə",
+  "ipaUS": "ˈɡrændɔːtər",
+  "pos": "n.",
+  "gloss": "孙女 · 外孙女",
+  "skin": {
+    "name": "孙女 · 外孙女",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "granddaughter < grand（上一辈）+ daughter（女儿）",
+    "origin": "女儿的女儿",
+    "sense": "画面里老人腿上坐着小女孩"
+  },
+  "scene": {
+    "main": "室内一位老奶奶坐在扶手椅上，一个小女孩挨着她坐，另一位女子站着手里拿着一本书，地上有只猫，墙边放着绿植",
+    "sub": "女儿的女儿",
+    "template": "granddaughter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "granddaughter",
+      "p": "/ˈɡrændɔːtə/",
+      "m": "孙女"
+    },
+    {
+      "pos": "n.",
+      "w": "grandson",
+      "p": "/ˈɡrændsʌn/",
+      "m": "孙子"
+    },
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə/",
+      "m": "祖父"
+    },
+    {
+      "pos": "n.",
+      "w": "daughter",
+      "p": "/ˈdɔːtə/",
+      "m": "女儿"
+    },
+    {
+      "pos": "n.",
+      "w": "grandchild",
+      "p": "/ˈɡræntʃaɪld/",
+      "m": "孙辈"
+    },
+    {
+      "pos": "n.",
+      "w": "grandparent",
+      "p": "/ˈɡrænpeərənt/",
+      "m": "祖父母"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my granddaughter",
+      "meaning": "我的孙女"
+    },
+    {
+      "pattern": "a proud grandmother",
+      "meaning": "自豪的祖母"
+    },
+    {
+      "pattern": "grandchildren",
+      "meaning": "孙辈"
+    },
+    {
+      "pattern": "the eldest granddaughter",
+      "meaning": "长孙女"
+    },
+    {
+      "pattern": "visit her granddaughter",
+      "meaning": "看望孙女"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} comes to stay every summer.",
+      "cn": "她的孙女每年夏天来住。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He taught his {{w}} to ride a bike.",
+      "cn": "他教孙女骑自行车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our {{w}} starts school this year.",
+      "cn": "我们孙女今年上学。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old woman smiled at her {{w}}.",
+      "cn": "老妇人对着孙女笑了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英语不分内外",
+      "text": "granddaughter 兼指孙女和外孙女。",
+      "wrong": "granddaughter 只指孙女",
+      "right": "granddaughter 两义皆有"
+    },
+    {
+      "tip": "复数 granddaughters",
+      "text": "不是 granddaughteres。",
+      "wrong": "granddaughters 拼错",
+      "right": "granddaughters"
+    },
+    {
+      "tip": "孙辈统称 grandchildren",
+      "text": "不分性别。",
+      "wrong": "grandchilds",
+      "right": "grandchildren"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "granddaughter",
+        "孙女；外孙女",
+        "my granddaughter"
+      ],
+      [
+        "grandson",
+        "孙子；外孙",
+        "my grandson"
+      ],
+      [
+        "grandchild",
+        "孙辈（不分性别）",
+        "two grandchildren"
+      ],
+      [
+        "niece",
+        "侄女；外甥女",
+        "my niece"
+      ],
+      [
+        "daughter",
+        "女儿",
+        "my daughter"
+      ]
+    ],
+    "chant": "孙女 granddaughter，孙子 grandson，孙辈 grandchildren，侄女 niece。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ comes to stay every summer.",
+      "answer": "granddaughter",
+      "hint": "孙女"
+    },
+    {
+      "sentence": "He taught his ___ to ride a bike.",
+      "answer": "granddaughter",
+      "hint": "孙女"
+    },
+    {
+      "sentence": "Our ___ starts school this year.",
+      "answer": "granddaughter",
+      "hint": "孙女"
+    },
+    {
+      "sentence": "The old woman smiled at her ___.",
+      "answer": "granddaughter",
+      "hint": "孙女"
+    },
+    {
+      "sentence": "She showed her ___ the old family photos.",
+      "answer": "granddaughter",
+      "hint": "孙女"
+    }
+  ],
+  "review": [
+    "复述老人与小女孩的画面",
+    "不分内外孙女",
+    "孙辈 grandchildren",
+    "区分 granddaughter / niece"
+  ],
+  "writeSample": "Her {{w}} comes to stay every summer."
+}

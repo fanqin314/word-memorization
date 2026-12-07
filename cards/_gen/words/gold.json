@@ -1,0 +1,210 @@
+{
+  "word": "gold",
+  "ipaUK": "ɡəʊld",
+  "ipaUS": "ɡoʊld",
+  "pos": "n. · adj.",
+  "gloss": "黄金 · 金色的",
+  "skin": {
+    "name": "黄金",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "gold < 古英语 gold，与\"黄\"同源",
+    "origin": "黄得发亮那块金属",
+    "sense": "画面里她举起金饰对光"
+  },
+  "scene": {
+    "main": "厨房里一位女子举起手里一枚金饰对着光细看，桌上摆着一只小盘，盘里堆着几块金属，旁边有绿植和陶罐",
+    "sub": "黄得发亮那块金属",
+    "template": "gold",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "gold",
+      "p": "/ɡəʊld/",
+      "m": "黄金"
+    },
+    {
+      "pos": "adj.",
+      "w": "golden",
+      "p": "/ˈɡəʊldən/",
+      "m": "金色的"
+    },
+    {
+      "pos": "n.",
+      "w": "silver",
+      "p": "/ˈsɪlvə/",
+      "m": "银"
+    },
+    {
+      "pos": "n.",
+      "w": "metal",
+      "p": "/ˈmetl/",
+      "m": "金属"
+    },
+    {
+      "pos": "n.",
+      "w": "jewel",
+      "p": "/ˈdʒuːəl/",
+      "m": "宝石"
+    },
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "n.",
+      "w": "mine",
+      "p": "/maɪn/",
+      "m": "矿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a gold ring",
+      "meaning": "金戒指"
+    },
+    {
+      "pattern": "pure gold",
+      "meaning": "纯金"
+    },
+    {
+      "pattern": "gold medal",
+      "meaning": "金牌"
+    },
+    {
+      "pattern": "a gold mine",
+      "meaning": "金矿"
+    },
+    {
+      "pattern": "worth its weight in gold",
+      "meaning": "极为宝贵"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a thin {{w}} ring on her finger.",
+      "cn": "她手指上戴着一枚细金戒指。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He won a {{w}} medal in the swimming race.",
+      "cn": "他在游泳比赛中摘得金牌。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this real {{w}} or just painted?",
+      "cn": "这是真金还是镀的？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The price of {{w}} rose again this month.",
+      "cn": "金价这个月又涨了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "gold 是名词，golden 是形容词",
+      "text": "gold ring 指材质，golden 指颜色。",
+      "wrong": "a gold sky",
+      "right": "a golden sky"
+    },
+    {
+      "tip": "gold 不可数",
+      "text": "不说 a gold。",
+      "wrong": "a gold",
+      "right": "some gold"
+    },
+    {
+      "tip": "\"金牌\"说 gold medal",
+      "text": "不说 golden medal。",
+      "wrong": "a golden medal",
+      "right": "a gold medal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gold",
+        "黄金（金属）",
+        "a gold ring"
+      ],
+      [
+        "golden",
+        "金色的",
+        "golden hair"
+      ],
+      [
+        "silver",
+        "银",
+        "a silver spoon"
+      ],
+      [
+        "copper",
+        "铜",
+        "copper wire"
+      ],
+      [
+        "jewel",
+        "宝石",
+        "a precious jewel"
+      ]
+    ],
+    "chant": "黄金 gold，金色 golden，银 silver，铜 copper。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a thin ___ ring on her finger.",
+      "answer": "gold",
+      "hint": "金"
+    },
+    {
+      "sentence": "He won a ___ medal in the swimming race.",
+      "answer": "gold",
+      "hint": "金牌"
+    },
+    {
+      "sentence": "Is this real ___ or just painted?",
+      "answer": "gold",
+      "hint": "金子"
+    },
+    {
+      "sentence": "The price of ___ rose again this month.",
+      "answer": "gold",
+      "hint": "黄金"
+    },
+    {
+      "sentence": "The old coin was made of pure ___.",
+      "answer": "gold",
+      "hint": "黄金"
+    }
+  ],
+  "review": [
+    "复述举起金饰对光的画面",
+    "gold 名词 / golden 形容词",
+    "gold medal 金牌",
+    "gold 不可数"
+  ],
+  "writeSample": "She wore a thin {{w}} ring on her finger."
+}

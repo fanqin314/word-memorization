@@ -1,0 +1,210 @@
+{
+  "word": "glue",
+  "ipaUK": "ɡluː",
+  "ipaUS": "ɡluː",
+  "pos": "n. · v.",
+  "gloss": "胶水 · 粘合",
+  "skin": {
+    "name": "胶水 · 粘",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "glue < 拉丁 glus（黏胶），与 gluten 同源",
+    "origin": "把两片东西黏住的那层",
+    "sense": "画面里小孩在粘彩纸做手工"
+  },
+  "scene": {
+    "main": "桌上一个孩子低头做手工，正把一片彩纸往硬卡上贴，桌上有剪刀、胶水瓶和散落的彩纸，窗边有绿植",
+    "sub": "把两片东西黏住的那层",
+    "template": "glue",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "glue",
+      "p": "/ɡluː/",
+      "m": "胶水"
+    },
+    {
+      "pos": "v.",
+      "w": "glue",
+      "p": "/ɡluː/",
+      "m": "粘贴"
+    },
+    {
+      "pos": "n.",
+      "w": "paste",
+      "p": "/peɪst/",
+      "m": "浆糊"
+    },
+    {
+      "pos": "n.",
+      "w": "tape",
+      "p": "/teɪp/",
+      "m": "胶带"
+    },
+    {
+      "pos": "v.",
+      "w": "stick",
+      "p": "/stɪk/",
+      "m": "粘住"
+    },
+    {
+      "pos": "v.",
+      "w": "attach",
+      "p": "/əˈtætʃ/",
+      "m": "固定"
+    },
+    {
+      "pos": "n.",
+      "w": "scissors",
+      "p": "/ˈsɪzəz/",
+      "m": "剪刀"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bottle of glue",
+      "meaning": "一瓶胶水"
+    },
+    {
+      "pattern": "glue something to",
+      "meaning": "把…粘到"
+    },
+    {
+      "pattern": "super glue",
+      "meaning": "强力胶"
+    },
+    {
+      "pattern": "glue the pieces together",
+      "meaning": "把碎片粘起来"
+    },
+    {
+      "pattern": "be glued to",
+      "meaning": "盯着不放"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He used {{w}} to stick the photos in the book.",
+      "cn": "他用胶水把照片贴在册子里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Pass me the {{w}}, please.",
+      "cn": "把胶水递给我。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The children {{w}}d paper shapes onto card.",
+      "cn": "孩子们把纸形粘到卡纸上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was {{w}}d to the screen all evening.",
+      "cn": "她整晚盯着屏幕不放。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "glue 作动词要双写？不用",
+      "text": "glued / gluing。",
+      "wrong": "glueing 更少见",
+      "right": "gluing"
+    },
+    {
+      "tip": "\"粘到\"用 glue to",
+      "text": "不接 on。",
+      "wrong": "glue on the wall",
+      "right": "glue to the wall"
+    },
+    {
+      "tip": "胶水不可数",
+      "text": "不说 a glue。",
+      "wrong": "a glue",
+      "right": "a bottle of glue"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "glue",
+        "胶水",
+        "a bottle of glue"
+      ],
+      [
+        "paste",
+        "浆糊",
+        "flour paste"
+      ],
+      [
+        "tape",
+        "胶带",
+        "a roll of tape"
+      ],
+      [
+        "cement",
+        "水泥；黏合剂",
+        "a bag of cement"
+      ],
+      [
+        "stick",
+        "粘住（动词）",
+        "stick it on"
+      ]
+    ],
+    "chant": "胶水 glue，浆糊 paste，胶带 tape，粘住 stick。"
+  },
+  "fills": [
+    {
+      "sentence": "He used ___ to stick the photos in the book.",
+      "answer": "glue",
+      "hint": "胶水"
+    },
+    {
+      "sentence": "Pass me the ___, please.",
+      "answer": "glue",
+      "hint": "胶水"
+    },
+    {
+      "sentence": "The children ___d paper shapes onto card.",
+      "answer": "glue",
+      "hint": "粘"
+    },
+    {
+      "sentence": "She was ___d to the screen all evening.",
+      "answer": "glue",
+      "hint": "盯住"
+    },
+    {
+      "sentence": "A few drops of ___ held the broken cup together.",
+      "answer": "glue",
+      "hint": "胶水"
+    }
+  ],
+  "review": [
+    "复述小孩粘彩纸的画面",
+    "gluing 不双写",
+    "glue to 粘到",
+    "区分 glue / paste / tape"
+  ],
+  "writeSample": "He used {{w}} to stick the photos in the book."
+}

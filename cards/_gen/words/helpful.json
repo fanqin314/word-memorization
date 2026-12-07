@@ -1,0 +1,210 @@
+{
+  "word": "helpful",
+  "ipaUK": "ˈhelpfl",
+  "ipaUS": "ˈhelpfl",
+  "pos": "adj.",
+  "gloss": "有帮助的 · 乐于助人的",
+  "skin": {
+    "name": "有帮助的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "helpful < help（帮助）+ -ful（充满）",
+    "origin": "伸手就能递上东西",
+    "sense": "画面里她踮脚从高柜取物"
+  },
+  "scene": {
+    "main": "厨房里一位女子踮脚举手从高处柜子里取东西，另一只手扶着柜门，脚边站着一只小狗，台面上有陶罐和绿植",
+    "sub": "伸手就能递上东西",
+    "template": "helpful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "helpful",
+      "p": "/ˈhelpfl/",
+      "m": "有帮助的"
+    },
+    {
+      "pos": "v.",
+      "w": "help",
+      "p": "/help/",
+      "m": "帮助"
+    },
+    {
+      "pos": "n.",
+      "w": "help",
+      "p": "/help/",
+      "m": "帮助"
+    },
+    {
+      "pos": "adj.",
+      "w": "helpless",
+      "p": "/ˈhelpləs/",
+      "m": "无助的"
+    },
+    {
+      "pos": "adj.",
+      "w": "useful",
+      "p": "/ˈjuːsfl/",
+      "m": "有用的"
+    },
+    {
+      "pos": "n.",
+      "w": "assistant",
+      "p": "/əˈsɪstənt/",
+      "m": "助手"
+    },
+    {
+      "pos": "adj.",
+      "w": "kind",
+      "p": "/kaɪnd/",
+      "m": "友善的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be helpful to",
+      "meaning": "对…有帮助"
+    },
+    {
+      "pattern": "a helpful suggestion",
+      "meaning": "有用的建议"
+    },
+    {
+      "pattern": "helpful staff",
+      "meaning": "热心的员工"
+    },
+    {
+      "pattern": "helpful advice",
+      "meaning": "有益的忠告"
+    },
+    {
+      "pattern": "extremely helpful",
+      "meaning": "非常有帮助"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "The staff were friendly and very {{w}}.",
+      "cn": "员工很友好，也非常乐于助人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This guide is {{w}} for first-time visitors.",
+      "cn": "这本指南对第一次来的人很有帮助。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thank you, that was really {{w}}.",
+      "cn": "谢谢，那真的帮了大忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} advice saved me a lot of time.",
+      "cn": "他有益的建议替我省了很多时间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "helpful 是形容词",
+      "text": "\"帮助地\"要用 in a helpful way。",
+      "wrong": "He helpedly answered",
+      "right": "He answered helpfully"
+    },
+    {
+      "tip": "\"对…有帮助\"用 helpful to",
+      "text": "不接 for。",
+      "wrong": "helpful for me",
+      "right": "helpful to me"
+    },
+    {
+      "tip": "useful 指东西有用",
+      "text": "helpful 多指人或言行。",
+      "wrong": "a useful person 表乐于助人",
+      "right": "a helpful person"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "helpful",
+        "有帮助的（人/言行）",
+        "a helpful neighbour"
+      ],
+      [
+        "useful",
+        "有用的（物）",
+        "a useful tool"
+      ],
+      [
+        "kind",
+        "友善的",
+        "a kind word"
+      ],
+      [
+        "supportive",
+        "支持的",
+        "a supportive family"
+      ],
+      [
+        "helpless",
+        "无助的",
+        "a helpless feeling"
+      ]
+    ],
+    "chant": "有帮助 helpful，有用的 useful，友善的 kind，支持的 supportive。"
+  },
+  "fills": [
+    {
+      "sentence": "The staff were friendly and very ___.",
+      "answer": "helpful",
+      "hint": "乐于助人的"
+    },
+    {
+      "sentence": "This guide is ___ for first-time visitors.",
+      "answer": "helpful",
+      "hint": "有帮助的"
+    },
+    {
+      "sentence": "Thank you, that was really ___.",
+      "answer": "helpful",
+      "hint": "有帮助"
+    },
+    {
+      "sentence": "His ___ advice saved me a lot of time.",
+      "answer": "helpful",
+      "hint": "有益的"
+    },
+    {
+      "sentence": "A ___ neighbour carried the boxes upstairs.",
+      "answer": "helpful",
+      "hint": "热心"
+    }
+  ],
+  "review": [
+    "复述踮脚取物的女子",
+    "helpful to 对…有帮助",
+    "helpful 指人/言行",
+    "区分 helpful / useful"
+  ],
+  "writeSample": "The staff were friendly and very {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "handwriting",
+  "ipaUK": "ˈhændraɪtɪŋ",
+  "ipaUS": "ˈhændraɪtɪŋ",
+  "pos": "n.",
+  "gloss": "笔迹 · 手写",
+  "skin": {
+    "name": "笔迹 · 手写",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "handwriting < hand（手）+ writing（写）",
+    "origin": "手自己写出来的样子",
+    "sense": "画面里羽毛笔在纸上写连笔"
+  },
+  "scene": {
+    "main": "一只手握着笔在浅色纸上写字，纸面上是流畅的连笔线条，笔尖压出墨痕，背景是柔和的浅蓝灰色",
+    "sub": "手自己写出来的样子",
+    "template": "handwriting",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "handwriting",
+      "p": "/ˈhændraɪtɪŋ/",
+      "m": "笔迹"
+    },
+    {
+      "pos": "n.",
+      "w": "hand",
+      "p": "/hænd/",
+      "m": "手"
+    },
+    {
+      "pos": "n.",
+      "w": "writing",
+      "p": "/ˈraɪtɪŋ/",
+      "m": "书写；作品"
+    },
+    {
+      "pos": "n.",
+      "w": "signature",
+      "p": "/ˈsɪɡnətʃə/",
+      "m": "签名"
+    },
+    {
+      "pos": "adj.",
+      "w": "legible",
+      "p": "/ˈledʒəbl/",
+      "m": "清晰可读的"
+    },
+    {
+      "pos": "adj.",
+      "w": "neat",
+      "p": "/niːt/",
+      "m": "整洁的"
+    },
+    {
+      "pos": "n.",
+      "w": "font",
+      "p": "/fɒnt/",
+      "m": "字体"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "clear handwriting",
+      "meaning": "清楚的笔迹"
+    },
+    {
+      "pattern": "neat handwriting",
+      "meaning": "工整的字"
+    },
+    {
+      "pattern": "handwriting style",
+      "meaning": "书写风格"
+    },
+    {
+      "pattern": "in somebody's handwriting",
+      "meaning": "某人的笔迹"
+    },
+    {
+      "pattern": "bad handwriting",
+      "meaning": "字迹潦草"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} is small but very clear.",
+      "cn": "她的字小但很清楚。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Teachers can tell a student by his {{w}}.",
+      "cn": "老师凭笔迹就能认出学生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I cannot read his {{w}} at all.",
+      "cn": "我完全看不懂他的字。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The letter was in my mother's {{w}}.",
+      "cn": "这封信是我母亲的笔迹。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "handwriting 不可数",
+      "text": "不说 a handwriting。",
+      "wrong": "a handwriting",
+      "right": "handwriting"
+    },
+    {
+      "tip": "\"字迹清楚\"用 clear / legible",
+      "text": "不用 good 就行。",
+      "wrong": "a good handwriting",
+      "right": "clear handwriting"
+    },
+    {
+      "tip": "font 是印刷字体",
+      "text": "不是手写。",
+      "wrong": "a handwriting font 表笔迹",
+      "right": "a font 表字体"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "handwriting",
+        "笔迹（手写）",
+        "neat handwriting"
+      ],
+      [
+        "writing",
+        "书写（行为）",
+        "creative writing"
+      ],
+      [
+        "signature",
+        "签名",
+        "put your signature"
+      ],
+      [
+        "font",
+        "字体（印刷）",
+        "a bold font"
+      ],
+      [
+        "script",
+        "手写体；剧本",
+        "a handwritten script"
+      ]
+    ],
+    "chant": "笔迹 handwriting，书写 writing，签名 signature，字体 font。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ is small but very clear.",
+      "answer": "handwriting",
+      "hint": "笔迹"
+    },
+    {
+      "sentence": "Teachers can tell a student by his ___.",
+      "answer": "handwriting",
+      "hint": "笔迹"
+    },
+    {
+      "sentence": "I cannot read his ___ at all.",
+      "answer": "handwriting",
+      "hint": "字"
+    },
+    {
+      "sentence": "The letter was in my mother's ___.",
+      "answer": "handwriting",
+      "hint": "笔迹"
+    },
+    {
+      "sentence": "His ___ has improved a lot this term.",
+      "answer": "handwriting",
+      "hint": "字迹"
+    }
+  ],
+  "review": [
+    "复述纸上连笔字迹的画面",
+    "handwriting 不可数",
+    "clear / legible 形容字迹",
+    "font 是印刷字体"
+  ],
+  "writeSample": "Her {{w}} is small but very clear to read."
+}

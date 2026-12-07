@@ -1,0 +1,210 @@
+{
+  "word": "fight",
+  "ipaUK": "faɪt",
+  "ipaUS": "faɪt",
+  "pos": "v. · n.",
+  "gloss": "打斗 · 斗争",
+  "skin": {
+    "name": "打架 · 斗争",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "fight < 古英语 feohtan（打斗）",
+    "origin": "手对上手的那一下",
+    "sense": "画面里两人在垫上对打"
+  },
+  "scene": {
+    "main": "铺着蓝垫的场地上，两名穿白色道服的选手一攻一守姿势拉开，背景有教练和其他学员，墙上挂着太阳形装饰",
+    "sub": "手对上手的那一下",
+    "template": "fight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fight",
+      "p": "/faɪt/",
+      "m": "打斗"
+    },
+    {
+      "pos": "n.",
+      "w": "fight",
+      "p": "/faɪt/",
+      "m": "斗争"
+    },
+    {
+      "pos": "n.",
+      "w": "fighter",
+      "p": "/ˈfaɪtə/",
+      "m": "斗士；战机"
+    },
+    {
+      "pos": "n.",
+      "w": "fighting",
+      "p": "/ˈfaɪtɪŋ/",
+      "m": "战斗"
+    },
+    {
+      "pos": "v.",
+      "w": "struggle",
+      "p": "/ˈstrʌɡl/",
+      "m": "挣扎"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战役"
+    },
+    {
+      "pos": "v.",
+      "w": "quarrel",
+      "p": "/ˈkwɒrəl/",
+      "m": "争吵"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fight for freedom",
+      "meaning": "为自由而战"
+    },
+    {
+      "pattern": "fight against",
+      "meaning": "与…斗争"
+    },
+    {
+      "pattern": "a street fight",
+      "meaning": "街头斗殴"
+    },
+    {
+      "pattern": "fight back",
+      "meaning": "反击"
+    },
+    {
+      "pattern": "put up a fight",
+      "meaning": "奋力抵抗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two boys were told not to {{w}} at school.",
+      "cn": "两个孩子被要求在学校不许打架。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Doctors are still {{w}}ing against the disease.",
+      "cn": "医生们仍在与这种疾病斗争。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}} for his country and came home safe.",
+      "cn": "他为国作战，平安归来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The little town put up a {{w}} against the flood.",
+      "cn": "小镇奋起抗洪。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式是 fought",
+      "text": "不是 fighted。",
+      "wrong": "fighted",
+      "right": "fought"
+    },
+    {
+      "tip": "for 表为了，against 表对抗",
+      "text": "方向不能混。",
+      "wrong": "fight for the enemy 表对抗",
+      "right": "fight against the enemy"
+    },
+    {
+      "tip": "quarrel 是吵架不动手",
+      "text": "fight 可动手。",
+      "wrong": "fight 只指吵架",
+      "right": "quarrel 指吵架"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fight",
+        "打斗；斗争",
+        "fight against disease"
+      ],
+      [
+        "battle",
+        "战役",
+        "a famous battle"
+      ],
+      [
+        "war",
+        "战争",
+        "a long war"
+      ],
+      [
+        "quarrel",
+        "争吵",
+        "a family quarrel"
+      ],
+      [
+        "struggle",
+        "挣扎",
+        "struggle to stand"
+      ]
+    ],
+    "chant": "打斗 fight，战役 battle，战争 war，争吵 quarrel。"
+  },
+  "fills": [
+    {
+      "sentence": "The two boys were told not to ___ at school.",
+      "answer": "fight",
+      "hint": "打架"
+    },
+    {
+      "sentence": "Doctors are still ___ing against the disease.",
+      "answer": "fight",
+      "hint": "斗争"
+    },
+    {
+      "sentence": "He ___ for his country and came home safe.",
+      "answer": "fought",
+      "hint": "作战"
+    },
+    {
+      "sentence": "The little town put up a ___ against the flood.",
+      "answer": "fight",
+      "hint": "抵抗"
+    },
+    {
+      "sentence": "They had to ___ for every metre of ground.",
+      "answer": "fight",
+      "hint": "拼争"
+    }
+  ],
+  "review": [
+    "复述垫上对打的两人",
+    "过去式 fought",
+    "for / against 方向",
+    "区分 fight / quarrel"
+  ],
+  "writeSample": "Doctors are still {{w}}ing against the disease."
+}

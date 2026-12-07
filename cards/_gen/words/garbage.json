@@ -1,0 +1,210 @@
+{
+  "word": "garbage",
+  "ipaUK": "ˈɡɑːbɪdʒ",
+  "ipaUS": "ˈɡɑːrbɪdʒ",
+  "pos": "n.",
+  "gloss": "垃圾",
+  "skin": {
+    "name": "垃圾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "garbage 中古英语，源自\"丢弃的杂碎\"",
+    "origin": "该扔掉的那些东西",
+    "sense": "画面里她往绿桶里倒垃圾"
+  },
+  "scene": {
+    "main": "院子里一位女子正把袋里的东西倒进一只绿色带轮垃圾桶，桶边有花丛和灌木，地面是石砖，天光柔和",
+    "sub": "该扔掉的那些东西",
+    "template": "garbage",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "garbage",
+      "p": "/ˈɡɑːbɪdʒ/",
+      "m": "垃圾"
+    },
+    {
+      "pos": "n.",
+      "w": "rubbish",
+      "p": "/ˈrʌbɪʃ/",
+      "m": "垃圾（英式）"
+    },
+    {
+      "pos": "n.",
+      "w": "trash",
+      "p": "/træʃ/",
+      "m": "垃圾（美式）"
+    },
+    {
+      "pos": "n.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "废弃物"
+    },
+    {
+      "pos": "n.",
+      "w": "litter",
+      "p": "/ˈlɪtə/",
+      "m": "（乱扔的）杂物"
+    },
+    {
+      "pos": "v.",
+      "w": "recycle",
+      "p": "/ˌriːˈsaɪkl/",
+      "m": "回收"
+    },
+    {
+      "pos": "n.",
+      "w": "bin",
+      "p": "/bɪn/",
+      "m": "垃圾桶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "garbage can",
+      "meaning": "垃圾桶（美式）"
+    },
+    {
+      "pattern": "take out the garbage",
+      "meaning": "倒垃圾"
+    },
+    {
+      "pattern": "garbage bag",
+      "meaning": "垃圾袋"
+    },
+    {
+      "pattern": "household garbage",
+      "meaning": "生活垃圾"
+    },
+    {
+      "pattern": "garbage truck",
+      "meaning": "垃圾车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you take out the {{w}} tonight?",
+      "cn": "今晚能把垃圾拿出去吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is collected every Tuesday.",
+      "cn": "垃圾每周二收一次。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Much household {{w}} could be recycled.",
+      "cn": "许多生活垃圾是可以回收的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not leave {{w}} on the beach.",
+      "cn": "别在海滩上留垃圾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "garbage 不可数",
+      "text": "不说 a garbage。",
+      "wrong": "a garbage",
+      "right": "some garbage"
+    },
+    {
+      "tip": "英式说 rubbish",
+      "text": "美式说 garbage / trash。",
+      "wrong": "rubbish 是美式",
+      "right": "rubbish 是英式"
+    },
+    {
+      "tip": "\"倒垃圾\"用 take out",
+      "text": "不用 throw out the garbage 也可。",
+      "wrong": "put out the garbage 表倒",
+      "right": "take out the garbage"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "garbage",
+        "垃圾（美式）",
+        "take out the garbage"
+      ],
+      [
+        "rubbish",
+        "垃圾（英式）",
+        "a rubbish bin"
+      ],
+      [
+        "trash",
+        "垃圾（美式口语）",
+        "trash can"
+      ],
+      [
+        "waste",
+        "废弃物（工业）",
+        "industrial waste"
+      ],
+      [
+        "litter",
+        "乱扔的杂物",
+        "pick up litter"
+      ]
+    ],
+    "chant": "垃圾 garbage，英式 rubbish，废弃物 waste，乱扔 litter。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you take out the ___ tonight?",
+      "answer": "garbage",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "The ___ is collected every Tuesday.",
+      "answer": "garbage",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "Much household ___ could be recycled.",
+      "answer": "garbage",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "Do not leave ___ on the beach.",
+      "answer": "garbage",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "A ___ truck stopped outside the gate.",
+      "answer": "garbage",
+      "hint": "垃圾"
+    }
+  ],
+  "review": [
+    "复述往绿桶倒垃圾的画面",
+    "garbage 不可数",
+    "英式 rubbish",
+    "take out the garbage"
+  ],
+  "writeSample": "Could you take out the {{w}} tonight before dinner?"
+}

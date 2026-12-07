@@ -1,0 +1,210 @@
+{
+  "word": "except",
+  "ipaUK": "ɪkˈsept",
+  "ipaUS": "ɪkˈsept",
+  "pos": "prep. · conj.",
+  "gloss": "除…之外",
+  "skin": {
+    "name": "除…之外",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "except < ex-（出）+ capere（拿）",
+    "origin": "把它拿出去，不算在内",
+    "sense": "画面里那孩子独自站在圈外"
+  },
+  "scene": {
+    "main": "一群孩子手拉手围成一圈站在草地上，最左边一个短发女孩独自站在圈外低头看地，四周是浅米色背景和几丛草",
+    "sub": "被拿出去的那一个",
+    "template": "except",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "except",
+      "p": "/ɪkˈsept/",
+      "m": "除…之外"
+    },
+    {
+      "pos": "n.",
+      "w": "exception",
+      "p": "/ɪkˈsepʃn/",
+      "m": "例外"
+    },
+    {
+      "pos": "adj.",
+      "w": "exceptional",
+      "p": "/ɪkˈsepʃənl/",
+      "m": "杰出的；例外的"
+    },
+    {
+      "pos": "adv.",
+      "w": "exceptionally",
+      "p": "/ɪkˈsepʃənəli/",
+      "m": "极其"
+    },
+    {
+      "pos": "conj.",
+      "w": "unless",
+      "p": "/ənˈles/",
+      "m": "除非"
+    },
+    {
+      "pos": "prep.",
+      "w": "besides",
+      "p": "/bɪˈsaɪdz/",
+      "m": "除…之外还有"
+    },
+    {
+      "pos": "n.",
+      "w": "exclusion",
+      "p": "/ɪkˈskluːʒn/",
+      "m": "排除"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "except for",
+      "meaning": "除…之外（美中不足）"
+    },
+    {
+      "pattern": "except that",
+      "meaning": "除了…这一点"
+    },
+    {
+      "pattern": "nothing except",
+      "meaning": "只有"
+    },
+    {
+      "pattern": "everyone except me",
+      "meaning": "除我以外的所有人"
+    },
+    {
+      "pattern": "except when",
+      "meaning": "除非在…时"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Everyone was invited {{w}} Tom.",
+      "cn": "除了汤姆，大家都被邀请了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room is silent {{w}} for the rain.",
+      "cn": "除了雨声，屋里一片安静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I go to work every day {{w}} Sunday.",
+      "cn": "除了星期天我每天都上班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She knew nothing {{w}} that he was late.",
+      "cn": "除了他迟到这件事，她什么都不知道。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "except 后接名词不用 of",
+      "text": "直接用 except + 名词。",
+      "wrong": "except of Tom",
+      "right": "except Tom"
+    },
+    {
+      "tip": "except 排除，besides 追加",
+      "text": "方向正好相反。",
+      "wrong": "besides Tom 表排除",
+      "right": "except Tom"
+    },
+    {
+      "tip": "accept 是\"接受\"",
+      "text": "别把 except 当 accept 用。",
+      "wrong": "except the gift 表接受",
+      "right": "accept the gift"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "except",
+        "除…之外（排除）",
+        "everyone except me"
+      ],
+      [
+        "besides",
+        "除…之外还有（追加）",
+        "besides English, French"
+      ],
+      [
+        "but",
+        "除…之外（书面）",
+        "no one but you"
+      ],
+      [
+        "apart from",
+        "除…之外（两义皆可）",
+        "apart from the price"
+      ],
+      [
+        "except for",
+        "要不是…（美中不足）",
+        "except for the noise"
+      ]
+    ],
+    "chant": "排除用 except，追加用 besides，书面用 but。"
+  },
+  "fills": [
+    {
+      "sentence": "Everyone was invited ___ Tom.",
+      "answer": "except",
+      "hint": "除…之外"
+    },
+    {
+      "sentence": "The room is silent ___ for the rain.",
+      "answer": "except",
+      "hint": "除…之外"
+    },
+    {
+      "sentence": "I go to work every day ___ Sunday.",
+      "answer": "except",
+      "hint": "除…之外"
+    },
+    {
+      "sentence": "She knew nothing ___ that he was late.",
+      "answer": "except",
+      "hint": "除…之外"
+    },
+    {
+      "sentence": "All the seats were taken ___ one in the front.",
+      "answer": "except",
+      "hint": "除…之外"
+    }
+  ],
+  "review": [
+    "复述圈外那个孩子的画面",
+    "记 except 排除 / besides 追加",
+    "accept 别写成 except",
+    "except for 表美中不足"
+  ],
+  "writeSample": "Everyone was invited {{w}} Tom, who stayed at home."
+}

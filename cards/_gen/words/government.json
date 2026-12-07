@@ -1,0 +1,210 @@
+{
+  "word": "government",
+  "ipaUK": "ˈɡʌvənmənt",
+  "ipaUS": "ˈɡʌvərnmənt",
+  "pos": "n.",
+  "gloss": "政府",
+  "skin": {
+    "name": "政府",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "government < govern（掌舵）+ -ment；govern < 拉丁 gubernare 掌舵",
+    "origin": "握着舵的那一方",
+    "sense": "画面里众人围桌看建筑模型"
+  },
+  "scene": {
+    "main": "会议室里几个人围坐在长桌旁，桌上摆着一座建筑与街区的模型，背后是大窗和城市远景，光线明亮",
+    "sub": "握着舵的那一方",
+    "template": "government",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "government",
+      "p": "/ˈɡʌvənmənt/",
+      "m": "政府"
+    },
+    {
+      "pos": "v.",
+      "w": "govern",
+      "p": "/ˈɡʌvn/",
+      "m": "治理"
+    },
+    {
+      "pos": "n.",
+      "w": "governor",
+      "p": "/ˈɡʌvənə/",
+      "m": "州长；管理者"
+    },
+    {
+      "pos": "n.",
+      "w": "politics",
+      "p": "/ˈpɒlətɪks/",
+      "m": "政治"
+    },
+    {
+      "pos": "n.",
+      "w": "minister",
+      "p": "/ˈmɪnɪstə/",
+      "m": "部长"
+    },
+    {
+      "pos": "n.",
+      "w": "policy",
+      "p": "/ˈpɒləsi/",
+      "m": "政策"
+    },
+    {
+      "pos": "n.",
+      "w": "state",
+      "p": "/steɪt/",
+      "m": "国家；州"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the local government",
+      "meaning": "地方政府"
+    },
+    {
+      "pattern": "government policy",
+      "meaning": "政府政策"
+    },
+    {
+      "pattern": "government officials",
+      "meaning": "政府官员"
+    },
+    {
+      "pattern": "form a government",
+      "meaning": "组阁"
+    },
+    {
+      "pattern": "government spending",
+      "meaning": "政府支出"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has promised to build more schools.",
+      "cn": "政府承诺建更多学校。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} policy on housing affects every family.",
+      "cn": "政府的住房政策影响每个家庭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} announced a new tax cut.",
+      "cn": "政府宣布了一项新减税。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Local {{w}} is responsible for rubbish collection.",
+      "cn": "垃圾清运由地方政府负责。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "government 是集合名词",
+      "text": "英式可用复数动词。",
+      "wrong": "The government have 表错",
+      "right": "The government has（美式常见）"
+    },
+    {
+      "tip": "\"政府\"不加 the 有时指制度",
+      "text": "the government 指具体一届。",
+      "wrong": "Government has 表具体一届",
+      "right": "The government has"
+    },
+    {
+      "tip": "govern 是动词",
+      "text": "government 是名词。",
+      "wrong": "government the country",
+      "right": "govern the country"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "government",
+        "政府",
+        "the local government"
+      ],
+      [
+        "state",
+        "国家；州",
+        "a state school"
+      ],
+      [
+        "administration",
+        "政府（美式）",
+        "the new administration"
+      ],
+      [
+        "authority",
+        "当局",
+        "the local authority"
+      ],
+      [
+        "parliament",
+        "议会",
+        "a member of parliament"
+      ]
+    ],
+    "chant": "政府 government，国家 state，当局 authority，议会 parliament。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ has promised to build more schools.",
+      "answer": "government",
+      "hint": "政府"
+    },
+    {
+      "sentence": "___ policy on housing affects every family.",
+      "answer": "Government",
+      "hint": "政府"
+    },
+    {
+      "sentence": "The ___ announced a new tax cut.",
+      "answer": "government",
+      "hint": "政府"
+    },
+    {
+      "sentence": "Local ___ is responsible for rubbish collection.",
+      "answer": "government",
+      "hint": "政府"
+    },
+    {
+      "sentence": "The ___ was criticised for the slow response.",
+      "answer": "government",
+      "hint": "政府"
+    }
+  ],
+  "review": [
+    "复述围桌看建筑模型的画面",
+    "govern 是动词",
+    "集合名词主谓一致",
+    "区分 government / state"
+  ],
+  "writeSample": "The {{w}} has promised to build more schools."
+}

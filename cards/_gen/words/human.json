@@ -1,0 +1,210 @@
+{
+  "word": "human",
+  "ipaUK": "ˈhjuːmən",
+  "ipaUS": "ˈhjuːmən",
+  "pos": "adj. · n.",
+  "gloss": "人类的 · 人",
+  "skin": {
+    "name": "人类的 · 人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "human < 拉丁 humanus < homo（人）",
+    "origin": "与泥土同源的那个物种",
+    "sense": "画面里人手与机械手并排放"
+  },
+  "scene": {
+    "main": "一只真人的手与一只金属机械手并排放在浅色台面上，指尖几乎相触，背景有叶形图案和蓝绿色块",
+    "sub": "与泥土同源的那个物种",
+    "template": "human",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "human",
+      "p": "/ˈhjuːmən/",
+      "m": "人类的"
+    },
+    {
+      "pos": "n.",
+      "w": "human",
+      "p": "/ˈhjuːmən/",
+      "m": "人"
+    },
+    {
+      "pos": "n.",
+      "w": "humanity",
+      "p": "/hjuːˈmænəti/",
+      "m": "人类；人性"
+    },
+    {
+      "pos": "adj.",
+      "w": "humane",
+      "p": "/hjuːˈmeɪn/",
+      "m": "人道的"
+    },
+    {
+      "pos": "n.",
+      "w": "humankind",
+      "p": "/ˌhjuːmənˈkaɪnd/",
+      "m": "人类"
+    },
+    {
+      "pos": "n.",
+      "w": "person",
+      "p": "/ˈpɜːsn/",
+      "m": "个人"
+    },
+    {
+      "pos": "adj.",
+      "w": "robot",
+      "p": "/ˈrəʊbɒt/",
+      "m": "机器人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "human being",
+      "meaning": "人"
+    },
+    {
+      "pattern": "human rights",
+      "meaning": "人权"
+    },
+    {
+      "pattern": "human nature",
+      "meaning": "人性"
+    },
+    {
+      "pattern": "human body",
+      "meaning": "人体"
+    },
+    {
+      "pattern": "human error",
+      "meaning": "人为失误"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} being needs clean water and air.",
+      "cn": "每个人都需要干净的水和空气。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Most accidents are caused by {{w}} error.",
+      "cn": "多数事故由人为失误造成。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Robots cannot replace {{w}} contact.",
+      "cn": "机器人无法取代人与人的接触。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The study looks at how {{w}}s make decisions.",
+      "cn": "这项研究考察人如何做决定。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "human 作名词可数",
+      "text": "a human / humans。",
+      "wrong": "a human being（正确）",
+      "right": "a human（可）"
+    },
+    {
+      "tip": "humane 是\"人道的\"",
+      "text": "别与 human 混。",
+      "wrong": "a humane error",
+      "right": "a human error"
+    },
+    {
+      "tip": "humanity 指人类整体",
+      "text": "也可指人性。",
+      "wrong": "a humanity 表一个人",
+      "right": "humanity 表人类"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "human",
+        "人（物种）",
+        "a human being"
+      ],
+      [
+        "person",
+        "个人",
+        "a kind person"
+      ],
+      [
+        "humane",
+        "人道的",
+        "a humane treatment"
+      ],
+      [
+        "humanity",
+        "人类；人性",
+        "the future of humanity"
+      ],
+      [
+        "mankind",
+        "人类（旧用法）",
+        "for all mankind"
+      ]
+    ],
+    "chant": "人类的 human，个人 person，人道的 humane，人类 humanity。"
+  },
+  "fills": [
+    {
+      "sentence": "Every ___ being needs clean water and air.",
+      "answer": "human",
+      "hint": "人"
+    },
+    {
+      "sentence": "Most accidents are caused by ___ error.",
+      "answer": "human",
+      "hint": "人为"
+    },
+    {
+      "sentence": "Robots cannot replace ___ contact.",
+      "answer": "human",
+      "hint": "人与人的"
+    },
+    {
+      "sentence": "The study looks at how ___s make decisions.",
+      "answer": "human",
+      "hint": "人"
+    },
+    {
+      "sentence": "The robot arm moved just like a ___ hand.",
+      "answer": "human",
+      "hint": "人的"
+    }
+  ],
+  "review": [
+    "复述人手与机械手并排",
+    "human 可数",
+    "humane 是人道的",
+    "humanity 指人类"
+  ],
+  "writeSample": "Most accidents are caused by {{w}} error."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "heavy",
+  "ipaUK": "ˈhevi",
+  "ipaUS": "ˈhevi",
+  "pos": "adj.",
+  "gloss": "重的 · 沉重的",
+  "skin": {
+    "name": "重的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "heavy < 古英语 hefig（重的），与 heave（举起）同源",
+    "origin": "抱起来往下坠",
+    "sense": "画面里他弯腰提沉重行李箱"
+  },
+  "scene": {
+    "main": "室内一个人弯着腰吃力地提起一只大行李箱，箱身鼓满，旁边有扶手椅和木地板，窗外是天光",
+    "sub": "抱起来往下坠",
+    "template": "heavy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "heavy",
+      "p": "/ˈhevi/",
+      "m": "重的"
+    },
+    {
+      "pos": "adv.",
+      "w": "heavily",
+      "p": "/ˈhevɪli/",
+      "m": "沉重地"
+    },
+    {
+      "pos": "n.",
+      "w": "weight",
+      "p": "/weɪt/",
+      "m": "重量"
+    },
+    {
+      "pos": "adj.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "轻的"
+    },
+    {
+      "pos": "adj.",
+      "w": "weighty",
+      "p": "/ˈweɪti/",
+      "m": "有分量的"
+    },
+    {
+      "pos": "v.",
+      "w": "carry",
+      "p": "/ˈkæri/",
+      "m": "搬"
+    },
+    {
+      "pos": "n.",
+      "w": "load",
+      "p": "/ləʊd/",
+      "m": "负荷"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "heavy rain",
+      "meaning": "大雨"
+    },
+    {
+      "pattern": "heavy traffic",
+      "meaning": "交通拥堵"
+    },
+    {
+      "pattern": "a heavy bag",
+      "meaning": "沉重的包"
+    },
+    {
+      "pattern": "heavy smoker",
+      "meaning": "烟瘾大的人"
+    },
+    {
+      "pattern": "heavy industry",
+      "meaning": "重工业"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This box is too {{w}} for one person to lift.",
+      "cn": "这个箱子太重，一个人抬不动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} rain kept us indoors all weekend.",
+      "cn": "大雨把我们关在屋里整个周末。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The traffic was {{w}} on the way home.",
+      "cn": "回家路上堵得厉害。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a {{w}} smoker and coughs every morning.",
+      "cn": "他烟瘾很大，每天早上都咳。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"雨大\"用 heavy rain",
+      "text": "不用 big rain。",
+      "wrong": "big rain",
+      "right": "heavy rain"
+    },
+    {
+      "tip": "heavy 的副词是 heavily",
+      "text": "不是 heavy 加 ly 拼错。",
+      "wrong": "heavyly",
+      "right": "heavily"
+    },
+    {
+      "tip": "heavy 反义 light",
+      "text": "注意 light 也指\"轻的/光\"",
+      "wrong": "unheavy",
+      "right": "light"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "heavy",
+        "重的",
+        "a heavy box"
+      ],
+      [
+        "weight",
+        "重量（名词）",
+        "its weight"
+      ],
+      [
+        "light",
+        "轻的",
+        "a light bag"
+      ],
+      [
+        "weighty",
+        "有分量的",
+        "a weighty decision"
+      ],
+      [
+        "dense",
+        "浓密的",
+        "dense fog"
+      ]
+    ],
+    "chant": "重的 heavy，重量 weight，轻的 light，浓的 dense。"
+  },
+  "fills": [
+    {
+      "sentence": "This box is too ___ for one person to lift.",
+      "answer": "heavy",
+      "hint": "重的"
+    },
+    {
+      "sentence": "___ rain kept us indoors all weekend.",
+      "answer": "Heavy",
+      "hint": "大的"
+    },
+    {
+      "sentence": "The traffic was ___ on the way home.",
+      "answer": "heavy",
+      "hint": "拥堵的"
+    },
+    {
+      "sentence": "He is a ___ smoker and coughs every morning.",
+      "answer": "heavy",
+      "hint": "烟瘾大的"
+    },
+    {
+      "sentence": "The suitcase was so ___ that he had to drag it.",
+      "answer": "heavy",
+      "hint": "重的"
+    }
+  ],
+  "review": [
+    "复述提起大行李箱的人",
+    "heavy rain 大雨",
+    "副词 heavily",
+    "区分 heavy / light"
+  ],
+  "writeSample": "This box is too {{w}} for one person to lift."
+}

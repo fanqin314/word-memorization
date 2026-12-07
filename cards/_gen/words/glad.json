@@ -1,0 +1,210 @@
+{
+  "word": "glad",
+  "ipaUK": "ɡlæd",
+  "ipaUS": "ɡlæd",
+  "pos": "adj.",
+  "gloss": "高兴的 · 乐意的",
+  "skin": {
+    "name": "高兴的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "glad < 古英语 glæd（明亮的、发亮的）",
+    "origin": "脸上一下亮起来",
+    "sense": "画面里两人在门口抱在一起"
+  },
+  "scene": {
+    "main": "门口两人紧紧拥抱，一个人背着包刚进门，旁边地板上趴着一只黑猫，墙边放着绿植和衣帽架",
+    "sub": "脸上一下亮起来",
+    "template": "glad",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "glad",
+      "p": "/ɡlæd/",
+      "m": "高兴的"
+    },
+    {
+      "pos": "adj.",
+      "w": "happy",
+      "p": "/ˈhæpi/",
+      "m": "快乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "gladness",
+      "p": "/ˈɡlædnəs/",
+      "m": "喜悦"
+    },
+    {
+      "pos": "adj.",
+      "w": "pleased",
+      "p": "/pliːzd/",
+      "m": "满意的"
+    },
+    {
+      "pos": "adj.",
+      "w": "delighted",
+      "p": "/dɪˈlaɪtɪd/",
+      "m": "欣喜的"
+    },
+    {
+      "pos": "v.",
+      "w": "please",
+      "p": "/pliːz/",
+      "m": "使高兴"
+    },
+    {
+      "pos": "adj.",
+      "w": "sad",
+      "p": "/sæd/",
+      "m": "难过的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be glad to do",
+      "meaning": "乐意做"
+    },
+    {
+      "pattern": "glad about",
+      "meaning": "为…高兴"
+    },
+    {
+      "pattern": "I am glad that",
+      "meaning": "我很高兴"
+    },
+    {
+      "pattern": "glad to see you",
+      "meaning": "很高兴见到你"
+    },
+    {
+      "pattern": "too glad",
+      "meaning": "太高兴了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I am {{w}} you could come.",
+      "cn": "你能来我很高兴。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We are {{w}} to help whenever you need us.",
+      "cn": "你需要的时候我们随时乐意帮忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was {{w}} to hear the good news.",
+      "cn": "听到好消息她很高兴。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave a {{w}} smile and shook my hand.",
+      "cn": "他露出高兴的笑，和我握了手。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "glad 作表语",
+      "text": "不说 a glad man 更常见用 happy。",
+      "wrong": "a glad boy",
+      "right": "a happy boy"
+    },
+    {
+      "tip": "\"乐意做\"用 glad to do",
+      "text": "不接 doing。",
+      "wrong": "glad doing it",
+      "right": "glad to do it"
+    },
+    {
+      "tip": "glad about 后接名词",
+      "text": "从句用 glad that。",
+      "wrong": "glad for the news",
+      "right": "glad about the news"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "glad",
+        "高兴的（一时）",
+        "glad to see you"
+      ],
+      [
+        "happy",
+        "快乐的（较持久）",
+        "a happy child"
+      ],
+      [
+        "pleased",
+        "满意的",
+        "pleased with the result"
+      ],
+      [
+        "delighted",
+        "欣喜的（更强）",
+        "delighted to hear it"
+      ],
+      [
+        "sad",
+        "难过的",
+        "sad news"
+      ]
+    ],
+    "chant": "高兴 glad，快乐 happy，满意 pleased，欣喜 delighted。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ you could come.",
+      "answer": "glad",
+      "hint": "高兴的"
+    },
+    {
+      "sentence": "We are ___ to help whenever you need us.",
+      "answer": "glad",
+      "hint": "乐意的"
+    },
+    {
+      "sentence": "She was ___ to hear the good news.",
+      "answer": "glad",
+      "hint": "高兴的"
+    },
+    {
+      "sentence": "He gave a ___ smile and shook my hand.",
+      "answer": "glad",
+      "hint": "高兴的"
+    },
+    {
+      "sentence": "I would be ___ to answer any questions.",
+      "answer": "glad",
+      "hint": "乐意的"
+    }
+  ],
+  "review": [
+    "复述门口拥抱的两人",
+    "glad 多作表语",
+    "glad to do",
+    "区分 glad / happy"
+  ],
+  "writeSample": "I am {{w}} you could come to the party."
+}

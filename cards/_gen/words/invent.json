@@ -1,0 +1,210 @@
+{
+  "word": "invent",
+  "ipaUK": "ɪnˈvent",
+  "ipaUS": "ɪnˈvent",
+  "pos": "v.",
+  "gloss": "发明 · 编造",
+  "skin": {
+    "name": "发明",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "invent < in-（向）+ venire（来）",
+    "origin": "想到的办法来到眼前",
+    "sense": "画面里他举长杆打树上的果子"
+  },
+  "scene": {
+    "main": "果园里一个男人举着一根长杆向上敲打枝头的果子，地上放着一只篮子，几颗果子已经落下，远处是山影",
+    "sub": "想到的办法来到眼前",
+    "template": "invent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "invent",
+      "p": "/ɪnˈvent/",
+      "m": "发明"
+    },
+    {
+      "pos": "n.",
+      "w": "invention",
+      "p": "/ɪnˈvenʃn/",
+      "m": "发明"
+    },
+    {
+      "pos": "n.",
+      "w": "inventor",
+      "p": "/ɪnˈventə/",
+      "m": "发明者"
+    },
+    {
+      "pos": "adj.",
+      "w": "inventive",
+      "p": "/ɪnˈventɪv/",
+      "m": "有创造力的"
+    },
+    {
+      "pos": "v.",
+      "w": "discover",
+      "p": "/dɪˈskʌvə/",
+      "m": "发现"
+    },
+    {
+      "pos": "n.",
+      "w": "creation",
+      "p": "/kriˈeɪʃn/",
+      "m": "创造"
+    },
+    {
+      "pos": "n.",
+      "w": "patent",
+      "p": "/ˈpætnt/",
+      "m": "专利"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "invent a machine",
+      "meaning": "发明机器"
+    },
+    {
+      "pattern": "invent an excuse",
+      "meaning": "编个借口"
+    },
+    {
+      "pattern": "a great invention",
+      "meaning": "伟大发明"
+    },
+    {
+      "pattern": "invent the wheel",
+      "meaning": "多此一举"
+    },
+    {
+      "pattern": "patent an invention",
+      "meaning": "为发明申请专利"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The telephone was {{w}}ed in the nineteenth century.",
+      "cn": "电话是十九世纪发明的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nobody knows who {{w}}ed this simple tool.",
+      "cn": "没人知道这件简单工具是谁发明的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed an excuse and left early.",
+      "cn": "他编了个借口提前走了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}}ion saves farmers hours of work.",
+      "cn": "她的发明替农民省下几小时劳作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "invent 是\"发明\"，discover 是\"发现\"",
+      "text": "别用混。",
+      "wrong": "invent America",
+      "right": "discover America"
+    },
+    {
+      "tip": "名词是 invention",
+      "text": "发明者 inventor。",
+      "wrong": "an invent of the phone",
+      "right": "the invention of the phone"
+    },
+    {
+      "tip": "\"编借口\"也用 invent",
+      "text": "可数。",
+      "wrong": "invent an excuse（正确）",
+      "right": "invent an excuse"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "invent",
+        "发明（造出新的）",
+        "invent a machine"
+      ],
+      [
+        "discover",
+        "发现（本来存在）",
+        "discover a planet"
+      ],
+      [
+        "create",
+        "创造",
+        "create a system"
+      ],
+      [
+        "design",
+        "设计",
+        "design a chair"
+      ],
+      [
+        "patent",
+        "申请专利",
+        "patent an idea"
+      ]
+    ],
+    "chant": "发明 invent，发现 discover，创造 create，设计 design。"
+  },
+  "fills": [
+    {
+      "sentence": "The telephone was ___ed in the nineteenth century.",
+      "answer": "invent",
+      "hint": "发明"
+    },
+    {
+      "sentence": "Nobody knows who ___ed this simple tool.",
+      "answer": "invent",
+      "hint": "发明"
+    },
+    {
+      "sentence": "He ___ed an excuse and left early.",
+      "answer": "invent",
+      "hint": "编"
+    },
+    {
+      "sentence": "Her ___ion saves farmers hours of work.",
+      "answer": "invent",
+      "hint": "发明"
+    },
+    {
+      "sentence": "They ___ed a cheap way to clean the water.",
+      "answer": "invent",
+      "hint": "发明"
+    }
+  ],
+  "review": [
+    "复述举杆打果子的人",
+    "invent 发明 / discover 发现",
+    "invention 名词",
+    "编借口也用 invent"
+  ],
+  "writeSample": "Nobody knows who {{w}}ed this simple tool."
+}

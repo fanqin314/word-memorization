@@ -1,0 +1,210 @@
+{
+  "word": "haircut",
+  "ipaUK": "ˈheəkʌt",
+  "ipaUS": "ˈherkʌt",
+  "pos": "n.",
+  "gloss": "理发 · 发型",
+  "skin": {
+    "name": "理发",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "haircut < hair（头发）+ cut（剪）",
+    "origin": "把头发剪短那件事",
+    "sense": "画面里理发师正在剪"
+  },
+  "scene": {
+    "main": "理发店里，理发师站着给坐在椅上的顾客剪头发，两人都围着布，墙上有一面圆镜，旁边摆着绿植和工具台",
+    "sub": "把头发剪短那件事",
+    "template": "haircut",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "haircut",
+      "p": "/ˈheəkʌt/",
+      "m": "理发；发型"
+    },
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "头发"
+    },
+    {
+      "pos": "n.",
+      "w": "barber",
+      "p": "/ˈbɑːbə/",
+      "m": "理发师（男）"
+    },
+    {
+      "pos": "n.",
+      "w": "hairdresser",
+      "p": "/ˈheədresə/",
+      "m": "发型师"
+    },
+    {
+      "pos": "v.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "剪"
+    },
+    {
+      "pos": "n.",
+      "w": "style",
+      "p": "/staɪl/",
+      "m": "发型；风格"
+    },
+    {
+      "pos": "n.",
+      "w": "scissors",
+      "p": "/ˈsɪzəz/",
+      "m": "剪刀"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "get a haircut",
+      "meaning": "去理发"
+    },
+    {
+      "pattern": "have a haircut",
+      "meaning": "理发"
+    },
+    {
+      "pattern": "a short haircut",
+      "meaning": "短发发型"
+    },
+    {
+      "pattern": "a new haircut",
+      "meaning": "新发型"
+    },
+    {
+      "pattern": "haircut appointment",
+      "meaning": "理发预约"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need a {{w}} before the interview.",
+      "cn": "面试前我得去理个发。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She came back from the shop with a new {{w}}.",
+      "cn": "她从店里回来换了个新发型。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A simple {{w}} can make you look much tidier.",
+      "cn": "一个简单的发型能让你显得利落很多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He pays twenty pounds for a {{w}}.",
+      "cn": "他理一次发花二十镑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"理发\"用 get / have a haircut",
+      "text": "不说 cut my hair（也可但指自己剪）。",
+      "wrong": "do a haircut",
+      "right": "get a haircut"
+    },
+    {
+      "tip": "hair 不可数",
+      "text": "不说 hairs 表整头头发。",
+      "wrong": "hairs 表整头头发",
+      "right": "hair"
+    },
+    {
+      "tip": "haircut 可数",
+      "text": "复数 haircuts。",
+      "wrong": "much haircut",
+      "right": "many haircuts"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "haircut",
+        "理发；发型",
+        "get a haircut"
+      ],
+      [
+        "hairstyle",
+        "发型（样式）",
+        "a new hairstyle"
+      ],
+      [
+        "barber",
+        "理发师（男）",
+        "go to the barber"
+      ],
+      [
+        "hairdresser",
+        "发型师",
+        "a good hairdresser"
+      ],
+      [
+        "shave",
+        "刮胡子",
+        "a close shave"
+      ]
+    ],
+    "chant": "理发 haircut，发型 hairstyle，理发师 barber，发型师 hairdresser。"
+  },
+  "fills": [
+    {
+      "sentence": "I need a ___ before the interview.",
+      "answer": "haircut",
+      "hint": "理发"
+    },
+    {
+      "sentence": "She came back from the shop with a new ___.",
+      "answer": "haircut",
+      "hint": "发型"
+    },
+    {
+      "sentence": "A simple ___ can make you look much tidier.",
+      "answer": "haircut",
+      "hint": "发型"
+    },
+    {
+      "sentence": "He pays twenty pounds for a ___.",
+      "answer": "haircut",
+      "hint": "理发"
+    },
+    {
+      "sentence": "He got a short ___ before joining the army.",
+      "answer": "haircut",
+      "hint": "发型"
+    }
+  ],
+  "review": [
+    "复述理发师剪发的画面",
+    "get a haircut",
+    "hair 不可数",
+    "区分 haircut / hairstyle"
+  ],
+  "writeSample": "I need a {{w}} before the interview tomorrow."
+}

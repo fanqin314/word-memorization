@@ -1,0 +1,210 @@
+{
+  "word": "final",
+  "ipaUK": "ˈfaɪnl",
+  "ipaUS": "ˈfaɪnl",
+  "pos": "adj. · n.",
+  "gloss": "最后的 · 决赛",
+  "skin": {
+    "name": "最后的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "final < 拉丁 finis（终点、界）",
+    "origin": "走到最后那一步",
+    "sense": "画面里工人把箱子搬上推车"
+  },
+  "scene": {
+    "main": "仓库里一名穿背带裤的工人弯腰把纸箱搬起放到推车上，身后堆着一摞纸箱，墙是米白色，头顶吊着一盏灯",
+    "sub": "走到最后那一步",
+    "template": "final",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "最后的"
+    },
+    {
+      "pos": "n.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "决赛"
+    },
+    {
+      "pos": "adv.",
+      "w": "finally",
+      "p": "/ˈfaɪnəli/",
+      "m": "终于"
+    },
+    {
+      "pos": "v.",
+      "w": "finalize",
+      "p": "/ˈfaɪnəlaɪz/",
+      "m": "最终确定"
+    },
+    {
+      "pos": "v.",
+      "w": "finish",
+      "p": "/ˈfɪnɪʃ/",
+      "m": "完成"
+    },
+    {
+      "pos": "adj.",
+      "w": "last",
+      "p": "/lɑːst/",
+      "m": "最末的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ultimate",
+      "p": "/ˈʌltɪmət/",
+      "m": "终极的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the final answer",
+      "meaning": "最终答案"
+    },
+    {
+      "pattern": "the final exam",
+      "meaning": "期末考试"
+    },
+    {
+      "pattern": "in the final",
+      "meaning": "在决赛中"
+    },
+    {
+      "pattern": "final decision",
+      "meaning": "最终决定"
+    },
+    {
+      "pattern": "final result",
+      "meaning": "最终结果"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} decision rests with the manager.",
+      "cn": "最终决定权在经理手上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We reached the {{w}} stage of the project.",
+      "cn": "我们到了项目的最后阶段。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} exam is next Friday.",
+      "cn": "期末考试在下周五。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our team lost in the {{w}} by one goal.",
+      "cn": "我们队在决赛中一球之差落败。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "finally 是副词\"终于\"",
+      "text": "final 是形容词。",
+      "wrong": "final he came 表终于",
+      "right": "finally he came"
+    },
+    {
+      "tip": "final 强调终结，last 强调顺序",
+      "text": "两者不总能互换。",
+      "wrong": "the last exam 表期末考试",
+      "right": "the final exam"
+    },
+    {
+      "tip": "\"决赛\"说 the final",
+      "text": "也可说 the finals。",
+      "wrong": "the final match 表决赛（也可）",
+      "right": "the final"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "final",
+        "最后的（终结）",
+        "the final decision"
+      ],
+      [
+        "last",
+        "最末的（顺序）",
+        "the last page"
+      ],
+      [
+        "ultimate",
+        "终极的",
+        "the ultimate goal"
+      ],
+      [
+        "eventual",
+        "最终的（结果）",
+        "the eventual winner"
+      ],
+      [
+        "concluding",
+        "结束的",
+        "the concluding part"
+      ]
+    ],
+    "chant": "终结 final，最末 last，终极 ultimate，结果 eventual。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ decision rests with the manager.",
+      "answer": "final",
+      "hint": "最终的"
+    },
+    {
+      "sentence": "We reached the ___ stage of the project.",
+      "answer": "final",
+      "hint": "最后的"
+    },
+    {
+      "sentence": "The ___ exam is next Friday.",
+      "answer": "final",
+      "hint": "期末"
+    },
+    {
+      "sentence": "Our team lost in the ___ by one goal.",
+      "answer": "final",
+      "hint": "决赛"
+    },
+    {
+      "sentence": "This is my ___ offer; take it or leave it.",
+      "answer": "final",
+      "hint": "最后的"
+    }
+  ],
+  "review": [
+    "复述工人搬箱的画面",
+    "finally 是副词\"终于\"",
+    "决赛 the final",
+    "区分 final / last"
+  ],
+  "writeSample": "The {{w}} decision rests with the manager alone."
+}

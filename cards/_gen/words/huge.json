@@ -1,0 +1,210 @@
+{
+  "word": "huge",
+  "ipaUK": "hjuːdʒ",
+  "ipaUS": "hjuːdʒ",
+  "pos": "adj.",
+  "gloss": "巨大的",
+  "skin": {
+    "name": "巨大的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "huge < 古法语 ahuge（巨大）",
+    "origin": "大到占满一整片",
+    "sense": "画面里一只很大的狗趴着睡"
+  },
+  "scene": {
+    "main": "室内地板上趴着一只体型很大的长毛狗正在睡觉，旁边一只小猫也蜷着睡，阳光洒在花纹地毯上",
+    "sub": "大到占满一整片",
+    "template": "huge",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "huge",
+      "p": "/hjuːdʒ/",
+      "m": "巨大的"
+    },
+    {
+      "pos": "adv.",
+      "w": "hugely",
+      "p": "/ˈhjuːdʒli/",
+      "m": "极大地"
+    },
+    {
+      "pos": "adj.",
+      "w": "enormous",
+      "p": "/ɪˈnɔːməs/",
+      "m": "庞大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "giant",
+      "p": "/ˈdʒaɪənt/",
+      "m": "巨大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tiny",
+      "p": "/ˈtaɪni/",
+      "m": "极小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "vast",
+      "p": "/vɑːst/",
+      "m": "广阔的"
+    },
+    {
+      "pos": "n.",
+      "w": "size",
+      "p": "/saɪz/",
+      "m": "尺寸"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a huge amount",
+      "meaning": "大量"
+    },
+    {
+      "pattern": "huge success",
+      "meaning": "巨大成功"
+    },
+    {
+      "pattern": "huge difference",
+      "meaning": "巨大差别"
+    },
+    {
+      "pattern": "a huge crowd",
+      "meaning": "一大群人"
+    },
+    {
+      "pattern": "huge impact",
+      "meaning": "巨大影响"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} crowd gathered outside the stadium.",
+      "cn": "一大群人聚在体育场外。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The internet has made a {{w}} difference to study.",
+      "cn": "互联网给学习带来了巨大变化。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Their new house is {{w}}.",
+      "cn": "他们的新房子很大。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The film was a {{w}} success around the world.",
+      "cn": "这部电影在全世界大获成功。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "huge 不用 very 修饰",
+      "text": "huge 本身已是\"巨大\"。",
+      "wrong": "very huge",
+      "right": "huge"
+    },
+    {
+      "tip": "huge 可作表语",
+      "text": "The house is huge。",
+      "wrong": "a huge of house",
+      "right": "a huge house"
+    },
+    {
+      "tip": "vast 指面积广阔",
+      "text": "huge 泛指体积大。",
+      "wrong": "a vast dog",
+      "right": "a huge dog"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "huge",
+        "巨大的（口语常用）",
+        "a huge crowd"
+      ],
+      [
+        "enormous",
+        "庞大的（更强）",
+        "an enormous building"
+      ],
+      [
+        "giant",
+        "巨大的（像巨人）",
+        "a giant tree"
+      ],
+      [
+        "vast",
+        "广阔的（面积）",
+        "a vast desert"
+      ],
+      [
+        "tiny",
+        "极小的",
+        "a tiny insect"
+      ]
+    ],
+    "chant": "巨大 huge，庞大 enormous，广阔 vast，极小 tiny。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ crowd gathered outside the stadium.",
+      "answer": "huge",
+      "hint": "巨大的"
+    },
+    {
+      "sentence": "The internet has made a ___ difference to study.",
+      "answer": "huge",
+      "hint": "巨大的"
+    },
+    {
+      "sentence": "Their new house is ___.",
+      "answer": "huge",
+      "hint": "很大"
+    },
+    {
+      "sentence": "The film was a ___ success around the world.",
+      "answer": "huge",
+      "hint": "巨大的"
+    },
+    {
+      "sentence": "He carried a ___ box up the stairs.",
+      "answer": "huge",
+      "hint": "巨大的"
+    }
+  ],
+  "review": [
+    "复述趴着睡的大狗",
+    "huge 不用 very 修饰",
+    "vast 指面积",
+    "区分 huge / enormous"
+  ],
+  "writeSample": "The internet has made a {{w}} difference to study."
+}

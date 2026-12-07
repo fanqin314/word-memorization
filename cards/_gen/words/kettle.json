@@ -1,0 +1,210 @@
+{
+  "word": "kettle",
+  "ipaUK": "ˈketl",
+  "ipaUS": "ˈketl",
+  "pos": "n.",
+  "gloss": "水壶 · 烧水壶",
+  "skin": {
+    "name": "水壶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "kettle < 古诺斯 ketill（壶、锅）",
+    "origin": "烧水用的那个圆肚",
+    "sense": "画面里深蓝水壶正冒热气"
+  },
+  "scene": {
+    "main": "厨房台面上放着一只深蓝色搪瓷水壶，壶嘴正冒出白色热气，旁边有两只杯子和一盘水果，背景是浅色墙",
+    "sub": "烧水用的那个圆肚",
+    "template": "kettle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "kettle",
+      "p": "/ˈketl/",
+      "m": "水壶"
+    },
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "锅；壶"
+    },
+    {
+      "pos": "n.",
+      "w": "teapot",
+      "p": "/ˈtiːpɒt/",
+      "m": "茶壶"
+    },
+    {
+      "pos": "n.",
+      "w": "cup",
+      "p": "/kʌp/",
+      "m": "杯子"
+    },
+    {
+      "pos": "v.",
+      "w": "boil",
+      "p": "/bɔɪl/",
+      "m": "煮沸"
+    },
+    {
+      "pos": "n.",
+      "w": "steam",
+      "p": "/stiːm/",
+      "m": "蒸汽"
+    },
+    {
+      "pos": "n.",
+      "w": "stove",
+      "p": "/stəʊv/",
+      "m": "炉子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "put the kettle on",
+      "meaning": "烧上水"
+    },
+    {
+      "pattern": "a kettle of water",
+      "meaning": "一壶水"
+    },
+    {
+      "pattern": "electric kettle",
+      "meaning": "电水壶"
+    },
+    {
+      "pattern": "the kettle boils",
+      "meaning": "水开了"
+    },
+    {
+      "pattern": "kettle of fish",
+      "meaning": "另一回事（习语）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you put the {{w}} on for tea?",
+      "cn": "能烧壶水泡茶吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} boiled and whistled loudly.",
+      "cn": "水壶烧开了，尖叫起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "An electric {{w}} boils water in two minutes.",
+      "cn": "电水壶两分钟就能烧开水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She filled the {{w}} from the tap.",
+      "cn": "她用自来水把水壶灌满。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "kettle 可数",
+      "text": "复数 kettles。",
+      "wrong": "much kettle",
+      "right": "many kettles"
+    },
+    {
+      "tip": "\"烧水\"说 put the kettle on",
+      "text": "不说 boil the kettle（也可）。",
+      "wrong": "do the kettle",
+      "right": "put the kettle on"
+    },
+    {
+      "tip": "teapot 是茶壶",
+      "text": "kettle 是烧水壶。",
+      "wrong": "a kettle of tea 表茶壶",
+      "right": "a teapot of tea"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kettle",
+        "烧水壶",
+        "an electric kettle"
+      ],
+      [
+        "teapot",
+        "茶壶",
+        "a china teapot"
+      ],
+      [
+        "pot",
+        "锅",
+        "a soup pot"
+      ],
+      [
+        "pan",
+        "平底锅",
+        "a frying pan"
+      ],
+      [
+        "flask",
+        "保温瓶",
+        "a thermos flask"
+      ]
+    ],
+    "chant": "烧水壶 kettle，茶壶 teapot，锅 pot，平底锅 pan。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you put the ___ on for tea?",
+      "answer": "kettle",
+      "hint": "水壶"
+    },
+    {
+      "sentence": "The ___ boiled and whistled loudly.",
+      "answer": "kettle",
+      "hint": "水壶"
+    },
+    {
+      "sentence": "An electric ___ boils water in two minutes.",
+      "answer": "kettle",
+      "hint": "水壶"
+    },
+    {
+      "sentence": "She filled the ___ from the tap.",
+      "answer": "kettle",
+      "hint": "水壶"
+    },
+    {
+      "sentence": "Steam rose from the spout of the ___.",
+      "answer": "kettle",
+      "hint": "水壶"
+    }
+  ],
+  "review": [
+    "复述台面冒热气的水壶",
+    "put the kettle on 烧水",
+    "kettle 烧水壶 / teapot 茶壶",
+    "复数 kettles"
+  ],
+  "writeSample": "Could you put the {{w}} on for tea, please?"
+}

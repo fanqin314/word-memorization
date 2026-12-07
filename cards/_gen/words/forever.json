@@ -1,0 +1,210 @@
+{
+  "word": "forever",
+  "ipaUK": "fərˈevə",
+  "ipaUS": "fərˈevər",
+  "pos": "adv.",
+  "gloss": "永远 · 一直",
+  "skin": {
+    "name": "永远",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "forever < for（一直）+ ever（任何时候）",
+    "origin": "一直到最后那一刻",
+    "sense": "画面里树下两人身后一道无限符号"
+  },
+  "scene": {
+    "main": "大树下站着一对男女，两人并肩相对，身后浮着一道金色的无限符号光环，草地上散着落叶，远处是山影",
+    "sub": "一直到最后那一刻",
+    "template": "forever",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "forever",
+      "p": "/fərˈevə/",
+      "m": "永远"
+    },
+    {
+      "pos": "adv.",
+      "w": "ever",
+      "p": "/ˈevə/",
+      "m": "曾经；任何时候"
+    },
+    {
+      "pos": "adj.",
+      "w": "eternal",
+      "p": "/ɪˈtɜːnl/",
+      "m": "永恒的"
+    },
+    {
+      "pos": "adj.",
+      "w": "permanent",
+      "p": "/ˈpɜːmənənt/",
+      "m": "永久的"
+    },
+    {
+      "pos": "adv.",
+      "w": "always",
+      "p": "/ˈɔːlweɪz/",
+      "m": "总是"
+    },
+    {
+      "pos": "adv.",
+      "w": "temporarily",
+      "p": "/ˈtemprərəli/",
+      "m": "暂时地"
+    },
+    {
+      "pos": "n.",
+      "w": "eternity",
+      "p": "/ɪˈtɜːnəti/",
+      "m": "永恒"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "live forever",
+      "meaning": "永生"
+    },
+    {
+      "pattern": "last forever",
+      "meaning": "永远持续"
+    },
+    {
+      "pattern": "forever and ever",
+      "meaning": "永永远远"
+    },
+    {
+      "pattern": "gone forever",
+      "meaning": "一去不返"
+    },
+    {
+      "pattern": "take forever",
+      "meaning": "花很长时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "No one can live {{w}} in a changing world.",
+      "cn": "在不断变化的世界里没人能永生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Sorry I am late; the bus took {{w}}.",
+      "cn": "抱歉迟到了，公交慢得要命。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old bridge is gone {{w}}.",
+      "cn": "那座老桥永远消失了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their friendship lasted {{w}}.",
+      "cn": "他们的友谊持续了一辈子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "forever 是一个词",
+      "text": "不写成 for ever（英式旧写法可）。",
+      "wrong": "for ever 表永远（旧式）",
+      "right": "forever"
+    },
+    {
+      "tip": "take forever 表\"很久\"",
+      "text": "不是真的永远。",
+      "wrong": "took forever 表真永远",
+      "right": "took forever 表很久"
+    },
+    {
+      "tip": "forever 不与进行时连用表将来",
+      "text": "用 will last forever。",
+      "wrong": "is lasting forever",
+      "right": "will last forever"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "forever",
+        "永远（口语）",
+        "last forever"
+      ],
+      [
+        "always",
+        "总是（频率）",
+        "always late"
+      ],
+      [
+        "eternal",
+        "永恒的（书面）",
+        "eternal love"
+      ],
+      [
+        "permanent",
+        "永久的（状态）",
+        "a permanent job"
+      ],
+      [
+        "temporarily",
+        "暂时地",
+        "closed temporarily"
+      ]
+    ],
+    "chant": "永远 forever，总是 always，永恒 eternal，永久 permanent。"
+  },
+  "fills": [
+    {
+      "sentence": "No one can live ___ in a changing world.",
+      "answer": "forever",
+      "hint": "永远"
+    },
+    {
+      "sentence": "Sorry I am late; the bus took ___.",
+      "answer": "forever",
+      "hint": "很久"
+    },
+    {
+      "sentence": "The old bridge is gone ___.",
+      "answer": "forever",
+      "hint": "永远"
+    },
+    {
+      "sentence": "Their friendship lasted ___.",
+      "answer": "forever",
+      "hint": "永远"
+    },
+    {
+      "sentence": "He promised to stay ___ and then left.",
+      "answer": "forever",
+      "hint": "永远"
+    }
+  ],
+  "review": [
+    "复述树下无限符号的画面",
+    "forever 是一个词",
+    "take forever 表很久",
+    "区分 forever / always"
+  ],
+  "writeSample": "No one can live {{w}} in a changing world."
+}

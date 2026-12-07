@@ -1,0 +1,210 @@
+{
+  "word": "honey",
+  "ipaUK": "ˈhʌni",
+  "ipaUS": "ˈhʌni",
+  "pos": "n.",
+  "gloss": "蜂蜜 · 亲爱的",
+  "skin": {
+    "name": "蜂蜜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "honey < 古英语 hunig（蜜）",
+    "origin": "蜂巢里那层稠甜的",
+    "sense": "画面里蜜棒从罐里提起滴蜜"
+  },
+  "scene": {
+    "main": "桌上摆着一罐金黄色蜂蜜，一根蜂蜜棒正从罐里提起往下滴蜜，旁边放着蜂巢块和白花，背景是淡蓝远山",
+    "sub": "蜂巢里那层稠甜的",
+    "template": "honey",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "honey",
+      "p": "/ˈhʌni/",
+      "m": "蜂蜜"
+    },
+    {
+      "pos": "n.",
+      "w": "bee",
+      "p": "/biː/",
+      "m": "蜜蜂"
+    },
+    {
+      "pos": "n.",
+      "w": "hive",
+      "p": "/haɪv/",
+      "m": "蜂巢"
+    },
+    {
+      "pos": "n.",
+      "w": "wax",
+      "p": "/wæks/",
+      "m": "蜂蜡"
+    },
+    {
+      "pos": "n.",
+      "w": "sugar",
+      "p": "/ˈʃʊɡə/",
+      "m": "糖"
+    },
+    {
+      "pos": "n.",
+      "w": "jar",
+      "p": "/dʒɑː/",
+      "m": "罐"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a jar of honey",
+      "meaning": "一罐蜂蜜"
+    },
+    {
+      "pattern": "honey bee",
+      "meaning": "蜜蜂"
+    },
+    {
+      "pattern": "wild honey",
+      "meaning": "野蜂蜜"
+    },
+    {
+      "pattern": "honey comb",
+      "meaning": "蜂巢"
+    },
+    {
+      "pattern": "as sweet as honey",
+      "meaning": "甜如蜜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put a spoon of {{w}} in her tea.",
+      "cn": "她往茶里放了一勺蜂蜜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Local {{w}} is said to help with colds.",
+      "cn": "据说本地蜂蜜对感冒有好处。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} comes from flowers in the hills.",
+      "cn": "这蜂蜜来自山里的花。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bees turn flower nectar into {{w}}.",
+      "cn": "蜜蜂把花蜜变成蜂蜜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "honey 不可数",
+      "text": "不说 a honey。",
+      "wrong": "a honey",
+      "right": "a jar of honey"
+    },
+    {
+      "tip": "\"蜂蜜\"与\"亲爱的\"同词",
+      "text": "看语境分辨。",
+      "wrong": "honey 只指蜂蜜",
+      "right": "honey 也作称呼"
+    },
+    {
+      "tip": "bee 是蜜蜂，honey 是蜜",
+      "text": "别混。",
+      "wrong": "a honey 表蜜蜂",
+      "right": "a bee"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "honey",
+        "蜂蜜",
+        "a jar of honey"
+      ],
+      [
+        "bee",
+        "蜜蜂",
+        "a busy bee"
+      ],
+      [
+        "hive",
+        "蜂巢",
+        "a bee hive"
+      ],
+      [
+        "syrup",
+        "糖浆",
+        "maple syrup"
+      ],
+      [
+        "sugar",
+        "糖",
+        "two spoons of sugar"
+      ]
+    ],
+    "chant": "蜂蜜 honey，蜜蜂 bee，蜂巢 hive，糖浆 syrup。"
+  },
+  "fills": [
+    {
+      "sentence": "She put a spoon of ___ in her tea.",
+      "answer": "honey",
+      "hint": "蜂蜜"
+    },
+    {
+      "sentence": "Local ___ is said to help with colds.",
+      "answer": "honey",
+      "hint": "蜂蜜"
+    },
+    {
+      "sentence": "This ___ comes from flowers in the hills.",
+      "answer": "honey",
+      "hint": "蜂蜜"
+    },
+    {
+      "sentence": "Bees turn flower nectar into ___.",
+      "answer": "honey",
+      "hint": "蜂蜜"
+    },
+    {
+      "sentence": "He spread ___ on a slice of bread.",
+      "answer": "honey",
+      "hint": "蜂蜜"
+    }
+  ],
+  "review": [
+    "复述蜜棒滴蜜的画面",
+    "honey 不可数",
+    "bee 蜜蜂 / hive 蜂巢",
+    "同词也作称呼"
+  ],
+  "writeSample": "She put a spoon of {{w}} in her tea."
+}

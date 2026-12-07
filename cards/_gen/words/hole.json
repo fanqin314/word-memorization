@@ -1,0 +1,210 @@
+{
+  "word": "hole",
+  "ipaUK": "həʊl",
+  "ipaUS": "hoʊl",
+  "pos": "n.",
+  "gloss": "洞 · 孔",
+  "skin": {
+    "name": "洞 · 孔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "hole < 古英语 hol（空、凹陷）",
+    "origin": "布上破出来的那个空",
+    "sense": "画面里男孩举起破洞的袜子"
+  },
+  "scene": {
+    "main": "一个男孩双手举起一只条纹袜子，袜子中间破了一个明显的圆洞，他抬头看着袜子，背景是浅暖色墙面",
+    "sub": "布上破出来的那个空",
+    "template": "hole",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hole",
+      "p": "/həʊl/",
+      "m": "洞"
+    },
+    {
+      "pos": "adj.",
+      "w": "hollow",
+      "p": "/ˈhɒləʊ/",
+      "m": "空心的"
+    },
+    {
+      "pos": "n.",
+      "w": "gap",
+      "p": "/ɡæp/",
+      "m": "缺口"
+    },
+    {
+      "pos": "n.",
+      "w": "opening",
+      "p": "/ˈəʊpnɪŋ/",
+      "m": "开口"
+    },
+    {
+      "pos": "n.",
+      "w": "pit",
+      "p": "/pɪt/",
+      "m": "坑"
+    },
+    {
+      "pos": "v.",
+      "w": "dig",
+      "p": "/dɪɡ/",
+      "m": "挖"
+    },
+    {
+      "pos": "v.",
+      "w": "fill",
+      "p": "/fɪl/",
+      "m": "填"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a hole in",
+      "meaning": "…上有个洞"
+    },
+    {
+      "pattern": "dig a hole",
+      "meaning": "挖个坑"
+    },
+    {
+      "pattern": "fill a hole",
+      "meaning": "填洞"
+    },
+    {
+      "pattern": "black hole",
+      "meaning": "黑洞"
+    },
+    {
+      "pattern": "a hole in the wall",
+      "meaning": "墙上的洞"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a {{w}} in the roof where the rain comes in.",
+      "cn": "屋顶有个洞，雨水从那儿漏进来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He dug a {{w}} and planted the young tree.",
+      "cn": "他挖了个坑把小树种下。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My sock has a {{w}} in the toe.",
+      "cn": "我袜子的脚尖破了个洞。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Workers filled the {{w}}s in the road.",
+      "cn": "工人把路面上的坑填平了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"…上有个洞\"用 a hole in",
+      "text": "不用 on。",
+      "wrong": "a hole on my sock",
+      "right": "a hole in my sock"
+    },
+    {
+      "tip": "hole 可数",
+      "text": "复数 holes。",
+      "wrong": "much hole",
+      "right": "many holes"
+    },
+    {
+      "tip": "whole 是完全的",
+      "text": "与 hole 同音不同义。",
+      "wrong": "a whole in the wall",
+      "right": "a hole in the wall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hole",
+        "洞",
+        "a hole in the roof"
+      ],
+      [
+        "gap",
+        "缺口",
+        "a gap in the fence"
+      ],
+      [
+        "opening",
+        "开口",
+        "a narrow opening"
+      ],
+      [
+        "pit",
+        "坑",
+        "a deep pit"
+      ],
+      [
+        "cave",
+        "洞穴",
+        "a dark cave"
+      ]
+    ],
+    "chant": "洞 hole，缺口 gap，开口 opening，坑 pit。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ in the roof where the rain comes in.",
+      "answer": "hole",
+      "hint": "洞"
+    },
+    {
+      "sentence": "He dug a ___ and planted the young tree.",
+      "answer": "hole",
+      "hint": "坑"
+    },
+    {
+      "sentence": "My sock has a ___ in the toe.",
+      "answer": "hole",
+      "hint": "洞"
+    },
+    {
+      "sentence": "Workers filled the ___s in the road.",
+      "answer": "hole",
+      "hint": "坑"
+    },
+    {
+      "sentence": "A mouse ran into a small ___ in the wall.",
+      "answer": "hole",
+      "hint": "洞"
+    }
+  ],
+  "review": [
+    "复述举起破洞袜子的男孩",
+    "a hole in 不用 on",
+    "whole 同音不同义",
+    "复数 holes"
+  ],
+  "writeSample": "There is a {{w}} in the roof where the rain comes in."
+}

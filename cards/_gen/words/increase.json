@@ -1,0 +1,210 @@
+{
+  "word": "increase",
+  "ipaUK": "ɪnˈkriːs",
+  "ipaUS": "ɪnˈkriːs",
+  "pos": "v. · n.",
+  "gloss": "增加 · 增长",
+  "skin": {
+    "name": "增加",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "increase < in-（向）+ crescere（生长）",
+    "origin": "一点点往上长",
+    "sense": "画面里她在揉面的台前用电子秤"
+  },
+  "scene": {
+    "main": "厨房里一位女子站着揉面团，桌上摆着一台电子秤和一篮面包，架上有陶罐和绿植，光线从窗外进来",
+    "sub": "一点点往上长",
+    "template": "increase",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "increase",
+      "p": "/ɪnˈkriːs/",
+      "m": "增加"
+    },
+    {
+      "pos": "n.",
+      "w": "increase",
+      "p": "/ˈɪŋkriːs/",
+      "m": "增长"
+    },
+    {
+      "pos": "v.",
+      "w": "decrease",
+      "p": "/dɪˈkriːs/",
+      "m": "减少"
+    },
+    {
+      "pos": "n.",
+      "w": "growth",
+      "p": "/ɡrəʊθ/",
+      "m": "增长"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升"
+    },
+    {
+      "pos": "v.",
+      "w": "reduce",
+      "p": "/rɪˈdjuːs/",
+      "m": "减少"
+    },
+    {
+      "pos": "n.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上涨"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "increase by",
+      "meaning": "增加了（幅度）"
+    },
+    {
+      "pattern": "increase to",
+      "meaning": "增加到（结果）"
+    },
+    {
+      "pattern": "an increase in",
+      "meaning": "…的增长"
+    },
+    {
+      "pattern": "increase sharply",
+      "meaning": "急剧上升"
+    },
+    {
+      "pattern": "price increase",
+      "meaning": "涨价"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The number of students has {{w}}d by ten percent.",
+      "cn": "学生人数增加了百分之十。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "An {{w}} in exercise improves sleep quality.",
+      "cn": "增加运动能改善睡眠质量。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Fares will {{w}} from next month.",
+      "cn": "票价下月起上涨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sales {{w}}d sharply after the advert appeared.",
+      "cn": "广告播出后销量急剧上升。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "increase by 是幅度，to 是结果",
+      "text": "别混。",
+      "wrong": "increase to 10% 表幅度",
+      "right": "increase by 10%"
+    },
+    {
+      "tip": "名词重音在前",
+      "text": "/ˈɪŋkriːs/。",
+      "wrong": "/ɪnˈkriːs/ 作名词",
+      "right": "/ˈɪŋkriːs/ 作名词"
+    },
+    {
+      "tip": "an increase in 不接 of",
+      "text": "an increase of 也可表幅度。",
+      "wrong": "an increase on sales",
+      "right": "an increase in sales"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "increase",
+        "增加（数量）",
+        "increase by 10%"
+      ],
+      [
+        "rise",
+        "上升（不及物）",
+        "prices rise"
+      ],
+      [
+        "grow",
+        "增长（自然）",
+        "the economy grows"
+      ],
+      [
+        "reduce",
+        "减少",
+        "reduce costs"
+      ],
+      [
+        "decrease",
+        "下降",
+        "decrease slowly"
+      ]
+    ],
+    "chant": "增加 increase，上升 rise，增长 grow，减少 reduce。"
+  },
+  "fills": [
+    {
+      "sentence": "The number of students has ___d by ten percent.",
+      "answer": "increase",
+      "hint": "增加"
+    },
+    {
+      "sentence": "An ___ in exercise improves sleep quality.",
+      "answer": "increase",
+      "hint": "增长"
+    },
+    {
+      "sentence": "Fares will ___ from next month.",
+      "answer": "increase",
+      "hint": "上涨"
+    },
+    {
+      "sentence": "Sales ___d sharply after the advert appeared.",
+      "answer": "increase",
+      "hint": "上升"
+    },
+    {
+      "sentence": "They had to ___ the price of milk.",
+      "answer": "increase",
+      "hint": "提高"
+    }
+  ],
+  "review": [
+    "复述厨房揉面与电子秤",
+    "increase by / to 区别",
+    "名词重音在前",
+    "区分 increase / rise"
+  ],
+  "writeSample": "The number of students has {{w}}d by ten percent."
+}

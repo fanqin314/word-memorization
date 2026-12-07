@@ -1,0 +1,210 @@
+{
+  "word": "file",
+  "ipaUK": "faɪl",
+  "ipaUS": "faɪl",
+  "pos": "n. · v.",
+  "gloss": "文件 · 归档",
+  "skin": {
+    "name": "文件 · 归档",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "file < 拉丁 filum（线）",
+    "origin": "按一根线串起来归档",
+    "sense": "画面里她翻着打开的文件夹"
+  },
+  "scene": {
+    "main": "办公桌前，一位女士坐着翻看一份打开的文件夹，桌上摆着电脑和笔筒，窗外天色明亮，室内有绿植",
+    "sub": "按一根线串起的那叠",
+    "template": "file",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "file",
+      "p": "/faɪl/",
+      "m": "文件"
+    },
+    {
+      "pos": "v.",
+      "w": "file",
+      "p": "/faɪl/",
+      "m": "归档；提出"
+    },
+    {
+      "pos": "n.",
+      "w": "filing",
+      "p": "/ˈfaɪlɪŋ/",
+      "m": "归档"
+    },
+    {
+      "pos": "n.",
+      "w": "folder",
+      "p": "/ˈfəʊldə/",
+      "m": "文件夹"
+    },
+    {
+      "pos": "n.",
+      "w": "document",
+      "p": "/ˈdɒkjumənt/",
+      "m": "文档"
+    },
+    {
+      "pos": "n.",
+      "w": "record",
+      "p": "/ˈrekɔːd/",
+      "m": "记录"
+    },
+    {
+      "pos": "v.",
+      "w": "archive",
+      "p": "/ˈɑːkaɪv/",
+      "m": "存档"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open a file",
+      "meaning": "打开文件"
+    },
+    {
+      "pattern": "a file of papers",
+      "meaning": "一叠文件"
+    },
+    {
+      "pattern": "file a complaint",
+      "meaning": "提出投诉"
+    },
+    {
+      "pattern": "on file",
+      "meaning": "存档"
+    },
+    {
+      "pattern": "save the file",
+      "meaning": "保存文件"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please keep the {{w}} in a safe place.",
+      "cn": "请把文件放在安全的地方。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every student has a personal {{w}} at the office.",
+      "cn": "每个学生在办公室都有一份个人档案。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you send me the {{w}} by email?",
+      "cn": "能把文件用邮件发我吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d a complaint about the noise.",
+      "cn": "她就噪音问题提出了投诉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "file 可数",
+      "text": "复数 files。",
+      "wrong": "much file",
+      "right": "many files"
+    },
+    {
+      "tip": "\"提出投诉\"用 file",
+      "text": "不用 put。",
+      "wrong": "put a complaint",
+      "right": "file a complaint"
+    },
+    {
+      "tip": "folder 指实物文件夹",
+      "text": "file 指文件或档案。",
+      "wrong": "a file on the desk 表实物夹",
+      "right": "a folder on the desk"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "file",
+        "文件；归档",
+        "open a file"
+      ],
+      [
+        "folder",
+        "文件夹",
+        "a paper folder"
+      ],
+      [
+        "document",
+        "文档",
+        "a Word document"
+      ],
+      [
+        "record",
+        "记录",
+        "medical records"
+      ],
+      [
+        "archive",
+        "档案（存档）",
+        "the national archive"
+      ]
+    ],
+    "chant": "文件 file，文件夹 folder，文档 document，档案 archive。"
+  },
+  "fills": [
+    {
+      "sentence": "Please keep the ___ in a safe place.",
+      "answer": "file",
+      "hint": "文件"
+    },
+    {
+      "sentence": "Every student has a personal ___ at the office.",
+      "answer": "file",
+      "hint": "档案"
+    },
+    {
+      "sentence": "Could you send me the ___ by email?",
+      "answer": "file",
+      "hint": "文件"
+    },
+    {
+      "sentence": "She ___d a complaint about the noise.",
+      "answer": "file",
+      "hint": "提出"
+    },
+    {
+      "sentence": "The ___ was too large to attach to the email.",
+      "answer": "file",
+      "hint": "文件"
+    }
+  ],
+  "review": [
+    "复述翻文件夹的画面",
+    "file a complaint 提投诉",
+    "复数 files",
+    "区分 file / folder"
+  ],
+  "writeSample": "Please keep the {{w}} in a safe place at home."
+}

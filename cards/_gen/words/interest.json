@@ -1,0 +1,210 @@
+{
+  "word": "interest",
+  "ipaUK": "ˈɪntrəst",
+  "ipaUS": "ˈɪntrəst",
+  "pos": "n. · v.",
+  "gloss": "兴趣 · 利息",
+  "skin": {
+    "name": "兴趣 · 利息",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "interest < inter-（之间）+ esse（在）",
+    "origin": "心落在两样东西之间",
+    "sense": "画面里女孩用放大镜看蝴蝶"
+  },
+  "scene": {
+    "main": "一个女孩趴在草丛边俯身用放大镜看花上的一只蝴蝶，周围开着大朵黄花和白花，阳光照在她脸上",
+    "sub": "心落在两样东西之间",
+    "template": "interest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "interest",
+      "p": "/ˈɪntrəst/",
+      "m": "兴趣"
+    },
+    {
+      "pos": "v.",
+      "w": "interest",
+      "p": "/ˈɪntrəst/",
+      "m": "使感兴趣"
+    },
+    {
+      "pos": "adj.",
+      "w": "interesting",
+      "p": "/ˈɪntrəstɪŋ/",
+      "m": "有趣的"
+    },
+    {
+      "pos": "adj.",
+      "w": "interested",
+      "p": "/ˈɪntrəstɪd/",
+      "m": "感兴趣的"
+    },
+    {
+      "pos": "adj.",
+      "w": "boring",
+      "p": "/ˈbɔːrɪŋ/",
+      "m": "无聊的"
+    },
+    {
+      "pos": "n.",
+      "w": "hobby",
+      "p": "/ˈhɒbi/",
+      "m": "爱好"
+    },
+    {
+      "pos": "n.",
+      "w": "curiosity",
+      "p": "/ˌkjʊəriˈɒsəti/",
+      "m": "好奇心"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be interested in",
+      "meaning": "对…感兴趣"
+    },
+    {
+      "pattern": "show interest in",
+      "meaning": "对…表现出兴趣"
+    },
+    {
+      "pattern": "lose interest",
+      "meaning": "失去兴趣"
+    },
+    {
+      "pattern": "take an interest in",
+      "meaning": "对…产生兴趣"
+    },
+    {
+      "pattern": "interest rate",
+      "meaning": "利率"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has a strong {{w}} in plants and insects.",
+      "cn": "她对植物和昆虫有浓厚兴趣。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He showed no {{w}} in the offer.",
+      "cn": "他对这个提议毫无兴趣。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What are your {{w}}s outside work?",
+      "cn": "工作之外你有什么爱好？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bank raised the {{w}} rate last month.",
+      "cn": "银行上月提高了利率。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "interested 修饰人，interesting 修饰物",
+      "text": "别用反。",
+      "wrong": "I am interesting in it",
+      "right": "I am interested in it"
+    },
+    {
+      "tip": "\"对…感兴趣\"用 in",
+      "text": "不接 on。",
+      "wrong": "interested on music",
+      "right": "interested in music"
+    },
+    {
+      "tip": "interest 可数（爱好）也可不可数（兴趣）",
+      "text": "interests 指各种爱好。",
+      "wrong": "much interests",
+      "right": "many interests"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "interest",
+        "兴趣",
+        "an interest in music"
+      ],
+      [
+        "hobby",
+        "爱好（具体活动）",
+        "his hobby is fishing"
+      ],
+      [
+        "curiosity",
+        "好奇心",
+        "out of curiosity"
+      ],
+      [
+        "concern",
+        "关切",
+        "a matter of concern"
+      ],
+      [
+        "profit",
+        "利润",
+        "annual profit"
+      ]
+    ],
+    "chant": "兴趣 interest，爱好 hobby，好奇 curiosity，关切 concern。"
+  },
+  "fills": [
+    {
+      "sentence": "She has a strong ___ in plants and insects.",
+      "answer": "interest",
+      "hint": "兴趣"
+    },
+    {
+      "sentence": "He showed no ___ in the offer.",
+      "answer": "interest",
+      "hint": "兴趣"
+    },
+    {
+      "sentence": "What are your ___s outside work?",
+      "answer": "interest",
+      "hint": "爱好"
+    },
+    {
+      "sentence": "The bank raised the ___ rate last month.",
+      "answer": "interest",
+      "hint": "利息"
+    },
+    {
+      "sentence": "I am ___ed in old maps.",
+      "answer": "interest",
+      "hint": "感兴趣"
+    }
+  ],
+  "review": [
+    "复述放大镜看蝴蝶的女孩",
+    "interested 人 / interesting 物",
+    "be interested in",
+    "interest 也指利息"
+  ],
+  "writeSample": "She has a strong {{w}} in plants and insects."
+}

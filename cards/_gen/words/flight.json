@@ -1,0 +1,210 @@
+{
+  "word": "flight",
+  "ipaUK": "flaɪt",
+  "ipaUS": "flaɪt",
+  "pos": "n.",
+  "gloss": "航班 · 飞行",
+  "skin": {
+    "name": "航班 · 飞行",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "flight < 古英语 flyht（飞）< fleogan（飞）",
+    "origin": "离地飞出去那一段",
+    "sense": "画面里机舱里整理行李架"
+  },
+  "scene": {
+    "main": "机舱过道里，空乘站在座位上方举手整理头顶的行李架，几排乘客坐着，舱内有一排圆形舷窗和暖色灯光",
+    "sub": "离地飞出去的那一段",
+    "template": "flight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班；飞行"
+    },
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "飞"
+    },
+    {
+      "pos": "n.",
+      "w": "flyer",
+      "p": "/ˈflaɪə/",
+      "m": "飞行者；传单"
+    },
+    {
+      "pos": "n.",
+      "w": "flying",
+      "p": "/ˈflaɪɪŋ/",
+      "m": "飞行"
+    },
+    {
+      "pos": "n.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "飞行员"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "aviation",
+      "p": "/ˌeɪviˈeɪʃn/",
+      "m": "航空"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a flight to Paris",
+      "meaning": "飞巴黎的航班"
+    },
+    {
+      "pattern": "book a flight",
+      "meaning": "订机票"
+    },
+    {
+      "pattern": "flight number",
+      "meaning": "航班号"
+    },
+    {
+      "pattern": "miss a flight",
+      "meaning": "误机"
+    },
+    {
+      "pattern": "in flight",
+      "meaning": "飞行中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} leaves at seven tomorrow morning.",
+      "cn": "我的航班明早七点起飞。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was delayed by two hours.",
+      "cn": "航班延误了两小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Booking a {{w}} early usually costs less.",
+      "cn": "早订机票通常更便宜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Birds rest during their long {{w}} south.",
+      "cn": "鸟在南飞的长途中会休息。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "flight 是名词，fly 是动词",
+      "text": "不能说 I flight to Paris。",
+      "wrong": "I flight to Paris",
+      "right": "I fly to Paris"
+    },
+    {
+      "tip": "\"误机\"用 miss",
+      "text": "不用 lose。",
+      "wrong": "lose the flight",
+      "right": "miss the flight"
+    },
+    {
+      "tip": "flight 也指一段楼梯",
+      "text": "a flight of stairs。",
+      "wrong": "a flight of stair",
+      "right": "a flight of stairs"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "flight",
+        "航班；飞行",
+        "a direct flight"
+      ],
+      [
+        "fly",
+        "飞（动词）",
+        "fly to Paris"
+      ],
+      [
+        "journey",
+        "旅程",
+        "a long journey"
+      ],
+      [
+        "voyage",
+        "航行",
+        "a sea voyage"
+      ],
+      [
+        "trip",
+        "出行",
+        "a business trip"
+      ]
+    ],
+    "chant": "航班 flight，飞行 fly，旅程 journey，航行 voyage。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ leaves at seven tomorrow morning.",
+      "answer": "flight",
+      "hint": "航班"
+    },
+    {
+      "sentence": "The ___ was delayed by two hours.",
+      "answer": "flight",
+      "hint": "航班"
+    },
+    {
+      "sentence": "Booking a ___ early usually costs less.",
+      "answer": "flight",
+      "hint": "机票"
+    },
+    {
+      "sentence": "Birds rest during their long ___ south.",
+      "answer": "flight",
+      "hint": "飞行"
+    },
+    {
+      "sentence": "Please have your ticket ready before the ___ boards.",
+      "answer": "flight",
+      "hint": "航班"
+    }
+  ],
+  "review": [
+    "复述机舱整理行李架的画面",
+    "flight 名词 / fly 动词",
+    "miss a flight",
+    "a flight of stairs"
+  ],
+  "writeSample": "My {{w}} leaves at seven tomorrow morning."
+}

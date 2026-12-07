@@ -1,0 +1,210 @@
+{
+  "word": "factory",
+  "ipaUK": "ˈfæktri",
+  "ipaUS": "ˈfæktəri",
+  "pos": "n.",
+  "gloss": "工厂",
+  "skin": {
+    "name": "工厂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "factory < fact（做）+ -ory（场所）",
+    "origin": "做东西的那间大屋",
+    "sense": "画面里一排自行车在生产线上"
+  },
+  "scene": {
+    "main": "高大的厂房里工人蹲在一排自行车旁装配，头顶是钢架和长条大窗，地上散着轮圈和工具，光线从侧窗斜照进来",
+    "sub": "做东西的那间大屋",
+    "template": "factory",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "factory",
+      "p": "/ˈfæktri/",
+      "m": "工厂"
+    },
+    {
+      "pos": "n.",
+      "w": "fact",
+      "p": "/fækt/",
+      "m": "事实"
+    },
+    {
+      "pos": "n.",
+      "w": "factor",
+      "p": "/ˈfæktə/",
+      "m": "因素"
+    },
+    {
+      "pos": "v.",
+      "w": "manufacture",
+      "p": "/ˌmænjuˈfæktʃə/",
+      "m": "制造"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "厂；设备"
+    },
+    {
+      "pos": "n.",
+      "w": "workshop",
+      "p": "/ˈwɜːkʃɒp/",
+      "m": "车间"
+    },
+    {
+      "pos": "adj.",
+      "w": "industrial",
+      "p": "/ɪnˈdʌstriəl/",
+      "m": "工业的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "work in a factory",
+      "meaning": "在工厂工作"
+    },
+    {
+      "pattern": "a car factory",
+      "meaning": "汽车厂"
+    },
+    {
+      "pattern": "factory workers",
+      "meaning": "工人"
+    },
+    {
+      "pattern": "factory floor",
+      "meaning": "车间"
+    },
+    {
+      "pattern": "close down a factory",
+      "meaning": "关闭工厂"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} turns out a thousand bikes a day.",
+      "cn": "这家厂一天生产一千辆自行车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many {{w}} jobs have been replaced by machines.",
+      "cn": "许多工厂岗位已被机器取代。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My uncle works in a shoe {{w}}.",
+      "cn": "我叔叔在一家鞋厂上班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} closed and the town lost its income.",
+      "cn": "老厂关门，小镇失去了收入。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 factories",
+      "text": "y 变 ies。",
+      "wrong": "factorys",
+      "right": "factories"
+    },
+    {
+      "tip": "\"在工厂\"用 in",
+      "text": "不用 on。",
+      "wrong": "on a factory",
+      "right": "in a factory"
+    },
+    {
+      "tip": "plant 也可指厂",
+      "text": "a car plant 汽车厂。",
+      "wrong": "a plant of car",
+      "right": "a car plant"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "factory",
+        "工厂（制造）",
+        "a car factory"
+      ],
+      [
+        "plant",
+        "厂（大型设备）",
+        "a power plant"
+      ],
+      [
+        "workshop",
+        "车间",
+        "a small workshop"
+      ],
+      [
+        "mill",
+        "磨坊；纱厂",
+        "a cotton mill"
+      ],
+      [
+        "studio",
+        "工作室",
+        "a photo studio"
+      ]
+    ],
+    "chant": "工厂 factory，电厂 plant，车间 workshop，纱厂 mill。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ turns out a thousand bikes a day.",
+      "answer": "factory",
+      "hint": "工厂"
+    },
+    {
+      "sentence": "Many ___ jobs have been replaced by machines.",
+      "answer": "factory",
+      "hint": "工厂"
+    },
+    {
+      "sentence": "My uncle works in a shoe ___.",
+      "answer": "factory",
+      "hint": "工厂"
+    },
+    {
+      "sentence": "The old ___ closed and the town lost its income.",
+      "answer": "factory",
+      "hint": "工厂"
+    },
+    {
+      "sentence": "Smoke from the ___ covered the whole valley.",
+      "answer": "factory",
+      "hint": "工厂"
+    }
+  ],
+  "review": [
+    "复述厂房里装配自行车的画面",
+    "复数 factories",
+    "in a factory",
+    "区分 factory / plant"
+  ],
+  "writeSample": "The {{w}} turns out a thousand bikes a day."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "joke",
+  "ipaUK": "dʒəʊk",
+  "ipaUS": "dʒoʊk",
+  "pos": "n. · v.",
+  "gloss": "笑话 · 玩笑",
+  "skin": {
+    "name": "笑话 · 开玩笑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "joke < 拉丁 jocus（玩笑、打趣）",
+    "origin": "说一句故意不认真的话",
+    "sense": "画面里几个人围桌大笑"
+  },
+  "scene": {
+    "main": "餐厅里几个人围桌坐着大笑，桌上有饭菜和杯子，一个孩子也在笑，桌下趴着一只小狗，灯光温暖",
+    "sub": "说一句故意不认真的话",
+    "template": "joke",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "joke",
+      "p": "/dʒəʊk/",
+      "m": "笑话"
+    },
+    {
+      "pos": "v.",
+      "w": "joke",
+      "p": "/dʒəʊk/",
+      "m": "开玩笑"
+    },
+    {
+      "pos": "adj.",
+      "w": "joking",
+      "p": "/ˈdʒəʊkɪŋ/",
+      "m": "开玩笑的"
+    },
+    {
+      "pos": "n.",
+      "w": "humour",
+      "p": "/ˈhjuːmə/",
+      "m": "幽默"
+    },
+    {
+      "pos": "adj.",
+      "w": "funny",
+      "p": "/ˈfʌni/",
+      "m": "好笑的"
+    },
+    {
+      "pos": "v.",
+      "w": "laugh",
+      "p": "/lɑːf/",
+      "m": "笑"
+    },
+    {
+      "pos": "n.",
+      "w": "laughter",
+      "p": "/ˈlɑːftə/",
+      "m": "笑声"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tell a joke",
+      "meaning": "讲笑话"
+    },
+    {
+      "pattern": "make a joke",
+      "meaning": "开玩笑"
+    },
+    {
+      "pattern": "play a joke on",
+      "meaning": "捉弄"
+    },
+    {
+      "pattern": "joke about",
+      "meaning": "拿…开玩笑"
+    },
+    {
+      "pattern": "no joke",
+      "meaning": "不是闹着玩的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He told a funny {{w}} and everyone laughed.",
+      "cn": "他讲了个好笑的笑话，大家都笑了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} about someone's appearance.",
+      "cn": "别拿别人的长相开玩笑。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you joking or serious?",
+      "cn": "你是开玩笑还是认真的？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Losing that money was no {{w}}.",
+      "cn": "丢了那笔钱可不是闹着玩的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"讲笑话\"用 tell",
+      "text": "不用 say。",
+      "wrong": "say a joke",
+      "right": "tell a joke"
+    },
+    {
+      "tip": "joke about 表拿…开玩笑",
+      "text": "不接 on。",
+      "wrong": "joke on his weight",
+      "right": "joke about his weight"
+    },
+    {
+      "tip": "play a joke on sb 表捉弄",
+      "text": "不是玩笑话。",
+      "wrong": "play a joke to him",
+      "right": "play a joke on him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "joke",
+        "笑话（说出来的）",
+        "tell a joke"
+      ],
+      [
+        "fun",
+        "乐趣",
+        "have fun"
+      ],
+      [
+        "humour",
+        "幽默（气质）",
+        "a sense of humour"
+      ],
+      [
+        "trick",
+        "恶作剧手段",
+        "a cheap trick"
+      ],
+      [
+        "laughter",
+        "笑声",
+        "burst into laughter"
+      ]
+    ],
+    "chant": "笑话 joke，乐趣 fun，幽默 humour，笑声 laughter。"
+  },
+  "fills": [
+    {
+      "sentence": "He told a funny ___ and everyone laughed.",
+      "answer": "joke",
+      "hint": "笑话"
+    },
+    {
+      "sentence": "Do not ___ about someone's appearance.",
+      "answer": "joke",
+      "hint": "开玩笑"
+    },
+    {
+      "sentence": "Are you ___ing or serious?",
+      "answer": "joke",
+      "hint": "开玩笑"
+    },
+    {
+      "sentence": "Losing that money was no ___.",
+      "answer": "joke",
+      "hint": "闹着玩"
+    },
+    {
+      "sentence": "She made a ___ about the weather to break the silence.",
+      "answer": "joke",
+      "hint": "玩笑"
+    }
+  ],
+  "review": [
+    "复述围桌大笑的一群人",
+    "tell a joke 讲笑话",
+    "joke about 拿…开玩笑",
+    "no joke 不是闹着玩"
+  ],
+  "writeSample": "He told a funny {{w}} and everyone laughed."
+}

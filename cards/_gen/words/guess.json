@@ -1,0 +1,210 @@
+{
+  "word": "guess",
+  "ipaUK": "ɡes",
+  "ipaUS": "ɡes",
+  "pos": "v. · n.",
+  "gloss": "猜测",
+  "skin": {
+    "name": "猜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "guess < 古英语 gessan（估计、揣度）",
+    "origin": "没量就报个数",
+    "sense": "画面里男孩被蒙着眼睛猜"
+  },
+  "scene": {
+    "main": "室内地毯上一个男孩被布条蒙住眼睛坐着，一个女孩跪在他面前笑着等他猜，旁边散着布偶玩具，窗外是庭院",
+    "sub": "没量就报个数",
+    "template": "guess",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "guess",
+      "p": "/ɡes/",
+      "m": "猜"
+    },
+    {
+      "pos": "n.",
+      "w": "guess",
+      "p": "/ɡes/",
+      "m": "猜测"
+    },
+    {
+      "pos": "n.",
+      "w": "guesswork",
+      "p": "/ˈɡeswɜːk/",
+      "m": "猜测性的工作"
+    },
+    {
+      "pos": "v.",
+      "w": "estimate",
+      "p": "/ˈestɪmeɪt/",
+      "m": "估计"
+    },
+    {
+      "pos": "v.",
+      "w": "suppose",
+      "p": "/səˈpəʊz/",
+      "m": "假设"
+    },
+    {
+      "pos": "n.",
+      "w": "prediction",
+      "p": "/prɪˈdɪkʃn/",
+      "m": "预测"
+    },
+    {
+      "pos": "adj.",
+      "w": "certain",
+      "p": "/ˈsɜːtn/",
+      "m": "确定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "guess what",
+      "meaning": "你猜怎么着"
+    },
+    {
+      "pattern": "a wild guess",
+      "meaning": "瞎猜"
+    },
+    {
+      "pattern": "guess right",
+      "meaning": "猜对"
+    },
+    {
+      "pattern": "have a guess",
+      "meaning": "猜一猜"
+    },
+    {
+      "pattern": "anybody's guess",
+      "meaning": "谁也说不准"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} what happened at school today!",
+      "cn": "你猜今天学校出了什么事！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}}ed the answer and got it right.",
+      "cn": "我猜了个答案，居然对了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nobody can {{w}} what the price will be next year.",
+      "cn": "没人能猜出明年的价格。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Have a {{w}} before you look at the answer.",
+      "cn": "看答案之前先猜一猜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"你猜怎么着\"说 Guess what",
+      "text": "不加 that。",
+      "wrong": "Guess that what",
+      "right": "Guess what"
+    },
+    {
+      "tip": "guess 后可接从句",
+      "text": "I guess he is right。",
+      "wrong": "I guess him right",
+      "right": "I guess he is right"
+    },
+    {
+      "tip": "guess 可数（名词）",
+      "text": "make a guess。",
+      "wrong": "much guess",
+      "right": "a guess"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "guess",
+        "猜（凭直觉）",
+        "have a guess"
+      ],
+      [
+        "estimate",
+        "估计（有依据）",
+        "estimate the cost"
+      ],
+      [
+        "suppose",
+        "假设",
+        "I suppose so"
+      ],
+      [
+        "predict",
+        "预测（未来）",
+        "predict the result"
+      ],
+      [
+        "know",
+        "知道",
+        "I know the answer"
+      ]
+    ],
+    "chant": "猜测 guess，估计 estimate，假设 suppose，预测 predict。"
+  },
+  "fills": [
+    {
+      "sentence": "___ what happened at school today!",
+      "answer": "Guess",
+      "hint": "猜"
+    },
+    {
+      "sentence": "I ___ed the answer and got it right.",
+      "answer": "guess",
+      "hint": "猜"
+    },
+    {
+      "sentence": "Nobody can ___ what the price will be next year.",
+      "answer": "guess",
+      "hint": "猜"
+    },
+    {
+      "sentence": "Have a ___ before you look at the answer.",
+      "answer": "guess",
+      "hint": "猜"
+    },
+    {
+      "sentence": "It was only a ___ but it turned out right.",
+      "answer": "guess",
+      "hint": "猜测"
+    }
+  ],
+  "review": [
+    "复述蒙眼猜谜的两个孩子",
+    "Guess what 不加 that",
+    "可接从句",
+    "区分 guess / estimate"
+  ],
+  "writeSample": "Nobody can {{w}} what the price will be next year."
+}

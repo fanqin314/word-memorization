@@ -1,0 +1,210 @@
+{
+  "word": "fresh",
+  "ipaUK": "freʃ",
+  "ipaUS": "freʃ",
+  "pos": "adj.",
+  "gloss": "新鲜的 · 清新的",
+  "skin": {
+    "name": "新鲜的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "fresh < 古英语 fersc（不咸的、新的）",
+    "origin": "刚从地里出来那股劲",
+    "sense": "画面里她弯腰采草莓"
+  },
+  "scene": {
+    "main": "菜园里一位戴草帽的女子弯着腰在草莓丛间采摘，藤篮里已装满红草莓，白花开在叶间，远处是田垄和淡山",
+    "sub": "刚从地里出来那股劲",
+    "template": "fresh",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "fresh",
+      "p": "/freʃ/",
+      "m": "新鲜的"
+    },
+    {
+      "pos": "adv.",
+      "w": "freshly",
+      "p": "/ˈfreʃli/",
+      "m": "刚…地"
+    },
+    {
+      "pos": "adj.",
+      "w": "stale",
+      "p": "/steɪl/",
+      "m": "不新鲜的"
+    },
+    {
+      "pos": "adj.",
+      "w": "new",
+      "p": "/njuː/",
+      "m": "新的"
+    },
+    {
+      "pos": "v.",
+      "w": "refresh",
+      "p": "/rɪˈfreʃ/",
+      "m": "使恢复"
+    },
+    {
+      "pos": "n.",
+      "w": "freshness",
+      "p": "/ˈfreʃnəs/",
+      "m": "新鲜"
+    },
+    {
+      "pos": "n.",
+      "w": "freshman",
+      "p": "/ˈfreʃmən/",
+      "m": "大一新生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fresh fruit",
+      "meaning": "新鲜水果"
+    },
+    {
+      "pattern": "fresh air",
+      "meaning": "新鲜空气"
+    },
+    {
+      "pattern": "fresh water",
+      "meaning": "淡水"
+    },
+    {
+      "pattern": "a fresh start",
+      "meaning": "重新开始"
+    },
+    {
+      "pattern": "fresh bread",
+      "meaning": "刚出炉的面包"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The market sells {{w}} vegetables every morning.",
+      "cn": "这个市场每天早上卖新鲜蔬菜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A walk in the park gives you {{w}} air and clear thoughts.",
+      "cn": "在公园走走能呼吸新鲜空气、理清思路。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could I have a glass of {{w}} water?",
+      "cn": "能给我一杯白水吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Moving to a new city gave her a {{w}} start.",
+      "cn": "搬到新城市让她重新开始。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fresh 是形容词",
+      "text": "\"新鲜地\"要用 freshly。",
+      "wrong": "cook fresh 表新鲜地做",
+      "right": "cook freshly"
+    },
+    {
+      "tip": "fresh water 指淡水",
+      "text": "不是\"新鲜的水\"。",
+      "wrong": "fresh water 表新鲜的水",
+      "right": "fresh water 表淡水"
+    },
+    {
+      "tip": "fresh 可修饰人表\"精神好\"",
+      "text": "也可表\"无礼\"。",
+      "wrong": "fresh 只修饰食物",
+      "right": "fresh 也表精神好"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fresh",
+        "新鲜的",
+        "fresh fruit"
+      ],
+      [
+        "new",
+        "新的",
+        "a new phone"
+      ],
+      [
+        "raw",
+        "生的",
+        "raw fish"
+      ],
+      [
+        "stale",
+        "不新鲜的",
+        "stale bread"
+      ],
+      [
+        "clean",
+        "干净的",
+        "clean water"
+      ]
+    ],
+    "chant": "新鲜 fresh，新的 new，生的 raw，不新鲜 stale。"
+  },
+  "fills": [
+    {
+      "sentence": "The market sells ___ vegetables every morning.",
+      "answer": "fresh",
+      "hint": "新鲜的"
+    },
+    {
+      "sentence": "A walk in the park gives you ___ air and clear thoughts.",
+      "answer": "fresh",
+      "hint": "新鲜的"
+    },
+    {
+      "sentence": "Could I have a glass of ___ water?",
+      "answer": "fresh",
+      "hint": "白（淡）的"
+    },
+    {
+      "sentence": "Moving to a new city gave her a ___ start.",
+      "answer": "fresh",
+      "hint": "全新的"
+    },
+    {
+      "sentence": "The bakery sells ___ bread twice a day.",
+      "answer": "fresh",
+      "hint": "刚出炉的"
+    }
+  ],
+  "review": [
+    "复述菜园采草莓的画面",
+    "fresh water 是淡水",
+    "freshly 是副词",
+    "区分 fresh / new / raw"
+  ],
+  "writeSample": "The market sells {{w}} vegetables every morning."
+}

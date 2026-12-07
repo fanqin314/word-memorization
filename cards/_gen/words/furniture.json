@@ -1,0 +1,210 @@
+{
+  "word": "furniture",
+  "ipaUK": "ˈfɜːnɪtʃə",
+  "ipaUS": "ˈfɜːrnɪtʃər",
+  "pos": "n.",
+  "gloss": "家具",
+  "skin": {
+    "name": "家具",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "furniture < 法语 fournir（提供、装备）",
+    "origin": "把屋子装备起来的那些东西",
+    "sense": "画面里沙发书架和扶手椅"
+  },
+  "scene": {
+    "main": "暖色调的客厅里摆着一张浅色布艺沙发、一张小茶几、一面书架和一把扶手椅，地上是木地板和一块浅色地毯",
+    "sub": "把屋子装备起来的那些东西",
+    "template": "furniture",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "furniture",
+      "p": "/ˈfɜːnɪtʃə/",
+      "m": "家具"
+    },
+    {
+      "pos": "n.",
+      "w": "furnishings",
+      "p": "/ˈfɜːnɪʃɪŋz/",
+      "m": "室内陈设"
+    },
+    {
+      "pos": "v.",
+      "w": "furnish",
+      "p": "/ˈfɜːnɪʃ/",
+      "m": "配备家具"
+    },
+    {
+      "pos": "n.",
+      "w": "sofa",
+      "p": "/ˈsəʊfə/",
+      "m": "沙发"
+    },
+    {
+      "pos": "n.",
+      "w": "shelf",
+      "p": "/ʃelf/",
+      "m": "架子"
+    },
+    {
+      "pos": "n.",
+      "w": "cabinet",
+      "p": "/ˈkæbɪnət/",
+      "m": "柜子"
+    },
+    {
+      "pos": "n.",
+      "w": "desk",
+      "p": "/desk/",
+      "m": "书桌"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of furniture",
+      "meaning": "一件家具"
+    },
+    {
+      "pattern": "office furniture",
+      "meaning": "办公家具"
+    },
+    {
+      "pattern": "furniture shop",
+      "meaning": "家具店"
+    },
+    {
+      "pattern": "move the furniture",
+      "meaning": "搬家具"
+    },
+    {
+      "pattern": "furnished flat",
+      "meaning": "带家具的公寓"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The room has very little {{w}} in it.",
+      "cn": "这屋里家具很少。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We bought a new piece of {{w}} for the living room.",
+      "cn": "我们给客厅买了一件新家具。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The flat comes fully furnished.",
+      "cn": "这套公寓带全套家具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He moved the {{w}} to clean the floor.",
+      "cn": "他把家具挪开擦地板。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "furniture 不可数",
+      "text": "说 a piece of furniture。",
+      "wrong": "a furniture",
+      "right": "a piece of furniture"
+    },
+    {
+      "tip": "复数不加 s",
+      "text": "不说 furnitures。",
+      "wrong": "furnitures",
+      "right": "pieces of furniture"
+    },
+    {
+      "tip": "furnish 是动词",
+      "text": "furnish a room 表配家具。",
+      "wrong": "furniture a room",
+      "right": "furnish a room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "furniture",
+        "家具（总称）",
+        "a piece of furniture"
+      ],
+      [
+        "furnishings",
+        "室内陈设",
+        "soft furnishings"
+      ],
+      [
+        "sofa",
+        "沙发",
+        "a leather sofa"
+      ],
+      [
+        "cabinet",
+        "柜子",
+        "a kitchen cabinet"
+      ],
+      [
+        "shelf",
+        "架子",
+        "a bookshelf"
+      ]
+    ],
+    "chant": "家具 furniture，陈设 furnishings，沙发 sofa，架子 shelf。"
+  },
+  "fills": [
+    {
+      "sentence": "The room has very little ___ in it.",
+      "answer": "furniture",
+      "hint": "家具"
+    },
+    {
+      "sentence": "We bought a new piece of ___ for the living room.",
+      "answer": "furniture",
+      "hint": "家具"
+    },
+    {
+      "sentence": "The flat comes fully ___.",
+      "answer": "furnished",
+      "hint": "配家具"
+    },
+    {
+      "sentence": "He moved the ___ to clean the floor.",
+      "answer": "furniture",
+      "hint": "家具"
+    },
+    {
+      "sentence": "Every piece of ___ in the room was old.",
+      "answer": "furniture",
+      "hint": "家具"
+    }
+  ],
+  "review": [
+    "复述客厅里的沙发书架",
+    "furniture 不可数",
+    "a piece of furniture",
+    "furnish 是动词"
+  ],
+  "writeSample": "We bought a new piece of {{w}} for the living room."
+}

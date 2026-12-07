@@ -1,0 +1,210 @@
+{
+  "word": "grape",
+  "ipaUK": "ɡreɪp",
+  "ipaUS": "ɡreɪp",
+  "pos": "n.",
+  "gloss": "葡萄",
+  "skin": {
+    "name": "葡萄",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "grape < 古法语 grape（一串葡萄）",
+    "origin": "一串挤在一起的小圆果",
+    "sense": "画面里手提起一串紫葡萄"
+  },
+  "scene": {
+    "main": "一只手从桌上提起一串紫葡萄，旁边一只白碗里盛着苹果、橙子和桃子，背景是墙上的绿植和陶罐",
+    "sub": "一串挤在一起的小圆果",
+    "template": "grape",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grape",
+      "p": "/ɡreɪp/",
+      "m": "葡萄"
+    },
+    {
+      "pos": "n.",
+      "w": "vine",
+      "p": "/vaɪn/",
+      "m": "藤"
+    },
+    {
+      "pos": "n.",
+      "w": "wine",
+      "p": "/waɪn/",
+      "m": "葡萄酒"
+    },
+    {
+      "pos": "n.",
+      "w": "vineyard",
+      "p": "/ˈvɪnjəd/",
+      "m": "葡萄园"
+    },
+    {
+      "pos": "n.",
+      "w": "raisin",
+      "p": "/ˈreɪzn/",
+      "m": "葡萄干"
+    },
+    {
+      "pos": "n.",
+      "w": "bunch",
+      "p": "/bʌntʃ/",
+      "m": "一串"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bunch of grapes",
+      "meaning": "一串葡萄"
+    },
+    {
+      "pattern": "grape juice",
+      "meaning": "葡萄汁"
+    },
+    {
+      "pattern": "sour grapes",
+      "meaning": "酸葡萄（心理）"
+    },
+    {
+      "pattern": "grape vine",
+      "meaning": "葡萄藤"
+    },
+    {
+      "pattern": "seedless grapes",
+      "meaning": "无籽葡萄"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a bunch of {{w}}s at the market.",
+      "cn": "她在市场买了一串葡萄。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These {{w}}s are sweeter than the ones we had last week.",
+      "cn": "这串葡萄比上周的甜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like some {{w}} juice?",
+      "cn": "要喝点葡萄汁吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s hang in heavy bunches under the leaves.",
+      "cn": "葡萄在叶下垂成沉甸甸的一串。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"一串葡萄\"用 a bunch of",
+      "text": "不说 a grape。",
+      "wrong": "a grape 表一串",
+      "right": "a bunch of grapes"
+    },
+    {
+      "tip": "grape 可数",
+      "text": "复数 grapes。",
+      "wrong": "much grape",
+      "right": "many grapes"
+    },
+    {
+      "tip": "raisin 是葡萄干",
+      "text": "不是 small grape。",
+      "wrong": "a small grape 表葡萄干",
+      "right": "a raisin"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grape",
+        "葡萄",
+        "a bunch of grapes"
+      ],
+      [
+        "raisin",
+        "葡萄干",
+        "raisins in the cake"
+      ],
+      [
+        "cherry",
+        "樱桃",
+        "a bowl of cherries"
+      ],
+      [
+        "berry",
+        "浆果",
+        "red berries"
+      ],
+      [
+        "plum",
+        "李子",
+        "a ripe plum"
+      ]
+    ],
+    "chant": "葡萄 grape，葡萄干 raisin，樱桃 cherry，李子 plum。"
+  },
+  "fills": [
+    {
+      "sentence": "She bought a bunch of ___s at the market.",
+      "answer": "grape",
+      "hint": "葡萄"
+    },
+    {
+      "sentence": "These ___s are sweeter than the ones we had last week.",
+      "answer": "grape",
+      "hint": "葡萄"
+    },
+    {
+      "sentence": "Would you like some ___ juice?",
+      "answer": "grape",
+      "hint": "葡萄"
+    },
+    {
+      "sentence": "The ___s hang in heavy bunches under the leaves.",
+      "answer": "grape",
+      "hint": "葡萄"
+    },
+    {
+      "sentence": "He picked one ___ and put it in his mouth.",
+      "answer": "grape",
+      "hint": "葡萄"
+    }
+  ],
+  "review": [
+    "复述提起紫葡萄的手",
+    "a bunch of grapes",
+    "复数 grapes",
+    "葡萄干 raisin"
+  ],
+  "writeSample": "She bought a bunch of {{w}}s at the market."
+}

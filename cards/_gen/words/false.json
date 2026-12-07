@@ -1,0 +1,210 @@
+{
+  "word": "false",
+  "ipaUK": "fɔːls",
+  "ipaUS": "fɔːls",
+  "pos": "adj.",
+  "gloss": "假的 · 错的",
+  "skin": {
+    "name": "假的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "false < 拉丁 fallere（欺骗）",
+    "origin": "让人信错的",
+    "sense": "画面里她望着窗外的雨"
+  },
+  "scene": {
+    "main": "窗边一位女子托腮坐着望向外面的雨，窗玻璃上挂着水痕，室内有绿植和台灯，整体色调偏灰蓝",
+    "sub": "让人信错了的那一面",
+    "template": "false",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "false",
+      "p": "/fɔːls/",
+      "m": "假的"
+    },
+    {
+      "pos": "adv.",
+      "w": "falsely",
+      "p": "/ˈfɔːlsli/",
+      "m": "错误地"
+    },
+    {
+      "pos": "n.",
+      "w": "falsehood",
+      "p": "/ˈfɔːlshʊd/",
+      "m": "谎言"
+    },
+    {
+      "pos": "v.",
+      "w": "falsify",
+      "p": "/ˈfɔːlsɪfaɪ/",
+      "m": "伪造"
+    },
+    {
+      "pos": "adj.",
+      "w": "fake",
+      "p": "/feɪk/",
+      "m": "伪造的"
+    },
+    {
+      "pos": "adj.",
+      "w": "untrue",
+      "p": "/ˌʌnˈtruː/",
+      "m": "不真实的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wrong",
+      "p": "/rɒŋ/",
+      "m": "错误的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a false name",
+      "meaning": "假名"
+    },
+    {
+      "pattern": "false teeth",
+      "meaning": "假牙"
+    },
+    {
+      "pattern": "true or false",
+      "meaning": "对还是错"
+    },
+    {
+      "pattern": "a false alarm",
+      "meaning": "虚惊一场"
+    },
+    {
+      "pattern": "false information",
+      "meaning": "虚假信息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave a {{w}} name to the police.",
+      "cn": "他向警方报了个假名字。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "False news spreads faster than the truth.",
+      "cn": "假消息比真相传得更快。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this statement true or {{w}}?",
+      "cn": "这句话是对还是错？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The fire was a {{w}} alarm and nobody was hurt.",
+      "cn": "那场火是虚惊，没人受伤。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "information 不可数",
+      "text": "不说 false informations。",
+      "wrong": "false informations",
+      "right": "false information"
+    },
+    {
+      "tip": "false 的反义是 true",
+      "text": "不是所有场合都能换 wrong。",
+      "wrong": "unfalse",
+      "right": "true"
+    },
+    {
+      "tip": "false alarm 是固定搭配",
+      "text": "表虚惊一场。",
+      "wrong": "a wrong alarm",
+      "right": "a false alarm"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "false",
+        "假的（与真相对）",
+        "a false name"
+      ],
+      [
+        "fake",
+        "伪造的（物件）",
+        "a fake watch"
+      ],
+      [
+        "untrue",
+        "不真实的",
+        "an untrue story"
+      ],
+      [
+        "wrong",
+        "错的",
+        "the wrong answer"
+      ],
+      [
+        "artificial",
+        "人造的",
+        "artificial flowers"
+      ]
+    ],
+    "chant": "假 false，伪造 fake，不实 untrue，错 wrong。"
+  },
+  "fills": [
+    {
+      "sentence": "He gave a ___ name to the police.",
+      "answer": "false",
+      "hint": "假的"
+    },
+    {
+      "sentence": "___ news spreads faster than the truth.",
+      "answer": "False",
+      "hint": "虚假的"
+    },
+    {
+      "sentence": "Is this statement true or ___?",
+      "answer": "false",
+      "hint": "错的"
+    },
+    {
+      "sentence": "The fire was a ___ alarm and nobody was hurt.",
+      "answer": "false",
+      "hint": "虚惊"
+    },
+    {
+      "sentence": "The report was based on ___ information.",
+      "answer": "false",
+      "hint": "虚假的"
+    }
+  ],
+  "review": [
+    "复述窗边望雨的画面",
+    "false 反义 true",
+    "fake 指伪造物件",
+    "false alarm 是虚惊"
+  ],
+  "writeSample": "He gave a {{w}} name to the police that night."
+}

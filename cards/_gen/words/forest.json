@@ -1,0 +1,210 @@
+{
+  "word": "forest",
+  "ipaUK": "ˈfɒrɪst",
+  "ipaUS": "ˈfɔːrɪst",
+  "pos": "n.",
+  "gloss": "森林",
+  "skin": {
+    "name": "森林",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "forest < 拉丁 foris（门外）+ -est（最）",
+    "origin": "门外最远那一片林子",
+    "sense": "画面里高树林间有条小路"
+  },
+  "scene": {
+    "main": "高大的针叶林里一条小路向前延伸，远处是覆雪的山峰，路上站着一个背行囊的人，阳光从树缝间斜射下来",
+    "sub": "门外最远那一片林子",
+    "template": "forest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "forest",
+      "p": "/ˈfɒrɪst/",
+      "m": "森林"
+    },
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "树林"
+    },
+    {
+      "pos": "n.",
+      "w": "jungle",
+      "p": "/ˈdʒʌŋɡl/",
+      "m": "丛林"
+    },
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    },
+    {
+      "pos": "n.",
+      "w": "rainforest",
+      "p": "/ˈreɪnfɒrɪst/",
+      "m": "雨林"
+    },
+    {
+      "pos": "n.",
+      "w": "timber",
+      "p": "/ˈtɪmbə/",
+      "m": "木材"
+    },
+    {
+      "pos": "adj.",
+      "w": "wooden",
+      "p": "/ˈwʊdn/",
+      "m": "木制的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a dense forest",
+      "meaning": "茂密的森林"
+    },
+    {
+      "pattern": "forest fire",
+      "meaning": "森林火灾"
+    },
+    {
+      "pattern": "tropical forest",
+      "meaning": "热带森林"
+    },
+    {
+      "pattern": "cut down forests",
+      "meaning": "砍伐森林"
+    },
+    {
+      "pattern": "a forest path",
+      "meaning": "林间小路"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked through the {{w}} for three hours.",
+      "cn": "他们在森林里走了三个小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Cutting down {{w}}s destroys homes for wildlife.",
+      "cn": "砍伐森林毁掉了野生动物的家。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} fire burned for a week.",
+      "cn": "一场森林大火烧了一周。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The path led deep into the {{w}}.",
+      "cn": "小路一直通到森林深处。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "forest 可数",
+      "text": "复数 forests。",
+      "wrong": "much forest 表多片森林",
+      "right": "many forests"
+    },
+    {
+      "tip": "\"林间\"用 in the forest",
+      "text": "不用 on。",
+      "wrong": "on the forest",
+      "right": "in the forest"
+    },
+    {
+      "tip": "wood 指小片树林",
+      "text": "forest 指大片。",
+      "wrong": "a small forest 表小树林（可）",
+      "right": "a small wood"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "forest",
+        "森林（大片）",
+        "a dense forest"
+      ],
+      [
+        "wood",
+        "树林（小片）",
+        "a small wood"
+      ],
+      [
+        "jungle",
+        "丛林（热带）",
+        "a tropical jungle"
+      ],
+      [
+        "grove",
+        "果树林",
+        "an orange grove"
+      ],
+      [
+        "rainforest",
+        "雨林",
+        "the Amazon rainforest"
+      ]
+    ],
+    "chant": "森林 forest，树林 wood，丛林 jungle，雨林 rainforest。"
+  },
+  "fills": [
+    {
+      "sentence": "They walked through the ___ for three hours.",
+      "answer": "forest",
+      "hint": "森林"
+    },
+    {
+      "sentence": "Cutting down ___s destroys homes for wildlife.",
+      "answer": "forest",
+      "hint": "森林"
+    },
+    {
+      "sentence": "A ___ fire burned for a week.",
+      "answer": "forest",
+      "hint": "森林"
+    },
+    {
+      "sentence": "The path led deep into the ___.",
+      "answer": "forest",
+      "hint": "森林"
+    },
+    {
+      "sentence": "Tall pines covered the hillside ___.",
+      "answer": "forest",
+      "hint": "森林"
+    }
+  ],
+  "review": [
+    "复述林间小路与雪山",
+    "forest 可数",
+    "in the forest",
+    "区分 forest / wood"
+  ],
+  "writeSample": "They walked through the {{w}} for three hours."
+}

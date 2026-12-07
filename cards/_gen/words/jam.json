@@ -1,0 +1,210 @@
+{
+  "word": "jam",
+  "ipaUK": "dʒæm",
+  "ipaUS": "dʒæm",
+  "pos": "n. · v.",
+  "gloss": "果酱 · 堵塞",
+  "skin": {
+    "name": "果酱 · 卡住",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "jam 拟声，果肉挤烂那一下；动词\"卡住\"同源",
+    "origin": "把果子压成稠糊",
+    "sense": "画面里一只手把果酱抹在吐司上"
+  },
+  "scene": {
+    "main": "桌上放着一只玻璃罐装的红色果酱，旁边有几颗草莓，一只手拿刀正把果酱抹在一片吐司上，背景是浅色窗帘",
+    "sub": "把果子压成稠糊",
+    "template": "jam",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "jam",
+      "p": "/dʒæm/",
+      "m": "果酱"
+    },
+    {
+      "pos": "v.",
+      "w": "jam",
+      "p": "/dʒæm/",
+      "m": "卡住；塞满"
+    },
+    {
+      "pos": "n.",
+      "w": "jelly",
+      "p": "/ˈdʒeli/",
+      "m": "果冻"
+    },
+    {
+      "pos": "n.",
+      "w": "traffic jam",
+      "p": "/ˈtræfɪk dʒæm/",
+      "m": "交通堵塞"
+    },
+    {
+      "pos": "n.",
+      "w": "butter",
+      "p": "/ˈbʌtə/",
+      "m": "黄油"
+    },
+    {
+      "pos": "n.",
+      "w": "toast",
+      "p": "/təʊst/",
+      "m": "吐司"
+    },
+    {
+      "pos": "n.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "罐；瓶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "strawberry jam",
+      "meaning": "草莓酱"
+    },
+    {
+      "pattern": "a jar of jam",
+      "meaning": "一罐果酱"
+    },
+    {
+      "pattern": "traffic jam",
+      "meaning": "交通堵塞"
+    },
+    {
+      "pattern": "in a jam",
+      "meaning": "陷入困境"
+    },
+    {
+      "pattern": "jam the door",
+      "meaning": "把门卡住"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She spread {{w}} on a slice of toast.",
+      "cn": "她把果酱抹在一片吐司上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We were stuck in a traffic {{w}} for an hour.",
+      "cn": "我们被堵在路上一个小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Homemade {{w}} tastes better than the shop kind.",
+      "cn": "自制果酱比店里买的好吃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The drawer {{w}}med and would not open.",
+      "cn": "抽屉卡住了，打不开。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "jam 不可数（果酱）",
+      "text": "不说 a jam 表一罐。",
+      "wrong": "a jam",
+      "right": "a jar of jam"
+    },
+    {
+      "tip": "\"交通堵塞\"是 traffic jam",
+      "text": "可数。",
+      "wrong": "a traffic 表堵塞",
+      "right": "a traffic jam"
+    },
+    {
+      "tip": "jelly 是果冻",
+      "text": "不是果酱。",
+      "wrong": "jelly 表果酱",
+      "right": "jam 表果酱"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "jam",
+        "果酱（带果肉）",
+        "strawberry jam"
+      ],
+      [
+        "jelly",
+        "果冻",
+        "orange jelly"
+      ],
+      [
+        "marmalade",
+        "橘子酱",
+        "orange marmalade"
+      ],
+      [
+        "butter",
+        "黄油",
+        "bread and butter"
+      ],
+      [
+        "honey",
+        "蜂蜜",
+        "a jar of honey"
+      ]
+    ],
+    "chant": "果酱 jam，果冻 jelly，橘子酱 marmalade，黄油 butter。"
+  },
+  "fills": [
+    {
+      "sentence": "She spread ___ on a slice of toast.",
+      "answer": "jam",
+      "hint": "果酱"
+    },
+    {
+      "sentence": "We were stuck in a traffic ___ for an hour.",
+      "answer": "jam",
+      "hint": "堵塞"
+    },
+    {
+      "sentence": "Homemade ___ tastes better than the shop kind.",
+      "answer": "jam",
+      "hint": "果酱"
+    },
+    {
+      "sentence": "The drawer ___med and would not open.",
+      "answer": "jam",
+      "hint": "卡"
+    },
+    {
+      "sentence": "He put a spoon of strawberry ___ on the bread.",
+      "answer": "jam",
+      "hint": "果酱"
+    }
+  ],
+  "review": [
+    "复述抹果酱的手",
+    "jam 果酱不可数",
+    "traffic jam 可数",
+    "jelly 是果冻"
+  ],
+  "writeSample": "She spread {{w}} on a slice of toast."
+}

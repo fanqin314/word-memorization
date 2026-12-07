@@ -1,0 +1,210 @@
+{
+  "word": "garage",
+  "ipaUK": "ˈɡærɑːʒ",
+  "ipaUS": "ɡəˈrɑːʒ",
+  "pos": "n.",
+  "gloss": "车库 · 修车厂",
+  "skin": {
+    "name": "车库",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "garage < 法语 garer（停放）",
+    "origin": "把车停进去的地方",
+    "sense": "画面里卷帘门开着停着蓝车"
+  },
+  "scene": {
+    "main": "一栋房子的车库卷帘门向上打开，里面停着一辆蓝色轿车，墙上挂着工具和一辆自行车，门外是石板路和绿植",
+    "sub": "把车停进去的地方",
+    "template": "garage",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "garage",
+      "p": "/ˈɡærɑːʒ/",
+      "m": "车库"
+    },
+    {
+      "pos": "v.",
+      "w": "park",
+      "p": "/pɑːk/",
+      "m": "停车"
+    },
+    {
+      "pos": "n.",
+      "w": "car",
+      "p": "/kɑː/",
+      "m": "汽车"
+    },
+    {
+      "pos": "n.",
+      "w": "driveway",
+      "p": "/ˈdraɪvweɪ/",
+      "m": "车道"
+    },
+    {
+      "pos": "n.",
+      "w": "workshop",
+      "p": "/ˈwɜːkʃɒp/",
+      "m": "修车间"
+    },
+    {
+      "pos": "n.",
+      "w": "mechanic",
+      "p": "/məˈkænɪk/",
+      "m": "机修工"
+    },
+    {
+      "pos": "n.",
+      "w": "shed",
+      "p": "/ʃed/",
+      "m": "棚屋"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "park in the garage",
+      "meaning": "把车停进车库"
+    },
+    {
+      "pattern": "a two-car garage",
+      "meaning": "双车位车库"
+    },
+    {
+      "pattern": "take the car to the garage",
+      "meaning": "把车送去修"
+    },
+    {
+      "pattern": "garage door",
+      "meaning": "车库门"
+    },
+    {
+      "pattern": "garage sale",
+      "meaning": "旧货出售"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He keeps his bike in the {{w}}.",
+      "cn": "他把自行车放在车库里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car is at the {{w}} for repairs.",
+      "cn": "车在修车厂修。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our {{w}} is too small for a second car.",
+      "cn": "我们的车库放不下第二辆车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held a {{w}} sale on Saturday.",
+      "cn": "她周六办了个旧货出售。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "garage 可数",
+      "text": "复数 garages。",
+      "wrong": "much garage",
+      "right": "many garages"
+    },
+    {
+      "tip": "\"在车库\"用 in",
+      "text": "不用 at the garage 表停车。",
+      "wrong": "at the garage 表停车",
+      "right": "in the garage"
+    },
+    {
+      "tip": "英式读音重音在前",
+      "text": "/ˈɡærɑːʒ/。",
+      "wrong": "/ɡəˈrɑːʒ/ 英式",
+      "right": "/ˈɡærɑːʒ/ 英式"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "garage",
+        "车库",
+        "a two-car garage"
+      ],
+      [
+        "shed",
+        "棚屋",
+        "a garden shed"
+      ],
+      [
+        "car park",
+        "停车场（英式）",
+        "a multi-storey car park"
+      ],
+      [
+        "workshop",
+        "修车间",
+        "a car workshop"
+      ],
+      [
+        "driveway",
+        "车道",
+        "a long driveway"
+      ]
+    ],
+    "chant": "车库 garage，棚屋 shed，停车场 car park，车道 driveway。"
+  },
+  "fills": [
+    {
+      "sentence": "He keeps his bike in the ___.",
+      "answer": "garage",
+      "hint": "车库"
+    },
+    {
+      "sentence": "The car is at the ___ for repairs.",
+      "answer": "garage",
+      "hint": "修车厂"
+    },
+    {
+      "sentence": "Our ___ is too small for a second car.",
+      "answer": "garage",
+      "hint": "车库"
+    },
+    {
+      "sentence": "She held a ___ sale on Saturday.",
+      "answer": "garage",
+      "hint": "旧货"
+    },
+    {
+      "sentence": "He left the ___ door open all night.",
+      "answer": "garage",
+      "hint": "车库"
+    }
+  ],
+  "review": [
+    "复述开着的车库与蓝车",
+    "复数 garages",
+    "in the garage",
+    "garage sale 旧货出售"
+  ],
+  "writeSample": "He keeps his bike in the {{w}} behind the house."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "imagine",
+  "ipaUK": "ɪˈmædʒɪn",
+  "ipaUS": "ɪˈmædʒɪn",
+  "pos": "v.",
+  "gloss": "想象 · 设想",
+  "skin": {
+    "name": "想象",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "imagine < 拉丁 imago（影像）",
+    "origin": "在心里先画出一幅画",
+    "sense": "画面里他躺着想象飞越雪山"
+  },
+  "scene": {
+    "main": "室内一个人躺在沙发上闭着眼，头顶浮出一幅画面：一个人张开双臂飞越雪山与云海，脚边有一只狗趴在地毯上",
+    "sub": "在心里先画出一幅画",
+    "template": "imagine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "imagine",
+      "p": "/ɪˈmædʒɪn/",
+      "m": "想象"
+    },
+    {
+      "pos": "n.",
+      "w": "imagination",
+      "p": "/ɪˌmædʒɪˈneɪʃn/",
+      "m": "想象力"
+    },
+    {
+      "pos": "adj.",
+      "w": "imaginative",
+      "p": "/ɪˈmædʒɪnətɪv/",
+      "m": "富有想象力的"
+    },
+    {
+      "pos": "adj.",
+      "w": "imaginary",
+      "p": "/ɪˈmædʒɪnəri/",
+      "m": "虚构的"
+    },
+    {
+      "pos": "adj.",
+      "w": "imaginable",
+      "p": "/ɪˈmædʒɪnəbl/",
+      "m": "可想象的"
+    },
+    {
+      "pos": "v.",
+      "w": "picture",
+      "p": "/ˈpɪktʃə/",
+      "m": "设想"
+    },
+    {
+      "pos": "n.",
+      "w": "vision",
+      "p": "/ˈvɪʒn/",
+      "m": "愿景"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "imagine doing",
+      "meaning": "想象做某事"
+    },
+    {
+      "pattern": "as you can imagine",
+      "meaning": "如你所想"
+    },
+    {
+      "pattern": "just imagine",
+      "meaning": "试想"
+    },
+    {
+      "pattern": "an imaginary friend",
+      "meaning": "想象中的朋友"
+    },
+    {
+      "pattern": "beyond imagination",
+      "meaning": "难以想象"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Can you {{w}} living without a phone for a week?",
+      "cn": "你能想象一周不用手机吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "As you can {{w}}, the trip was exhausting.",
+      "cn": "如你所想，这趟旅程累坏了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I cannot {{w}} what he was thinking.",
+      "cn": "我无法想象他当时在想什么。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The story is set in an {{w}} country.",
+      "cn": "故事发生在一个虚构的国家。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "imagine 后接动名词",
+      "text": "不说 imagine to do。",
+      "wrong": "imagine to fly",
+      "right": "imagine flying"
+    },
+    {
+      "tip": "imaginary 是\"虚构的\"",
+      "text": "imaginative 是\"有想象力的\"。",
+      "wrong": "an imaginative friend 表虚构朋友",
+      "right": "an imaginary friend"
+    },
+    {
+      "tip": "imagine 不接 that 省略？可接",
+      "text": "I imagine he is tired。",
+      "wrong": "I imagine him tired",
+      "right": "I imagine he is tired"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "imagine",
+        "想象（脑中作画）",
+        "imagine a flying man"
+      ],
+      [
+        "picture",
+        "设想（画面）",
+        "picture the scene"
+      ],
+      [
+        "suppose",
+        "假设",
+        "suppose you are right"
+      ],
+      [
+        "dream",
+        "做梦；梦想",
+        "dream of flying"
+      ],
+      [
+        "fantasize",
+        "幻想",
+        "fantasize about winning"
+      ]
+    ],
+    "chant": "想象 imagine，设想 picture，假设 suppose，梦想 dream。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___ living without a phone for a week?",
+      "answer": "imagine",
+      "hint": "想象"
+    },
+    {
+      "sentence": "As you can ___, the trip was exhausting.",
+      "answer": "imagine",
+      "hint": "想象"
+    },
+    {
+      "sentence": "I cannot ___ what he was thinking.",
+      "answer": "imagine",
+      "hint": "想象"
+    },
+    {
+      "sentence": "The story is set in an ___ country.",
+      "answer": "imaginary",
+      "hint": "虚构的"
+    },
+    {
+      "sentence": "She likes to ___ she is flying over the mountains.",
+      "answer": "imagine",
+      "hint": "想象"
+    }
+  ],
+  "review": [
+    "复述沙发上想象飞行的人",
+    "imagine doing",
+    "imaginary 虚构的",
+    "区分 imagine / picture"
+  ],
+  "writeSample": "Can you {{w}} living without a phone for a week?"
+}

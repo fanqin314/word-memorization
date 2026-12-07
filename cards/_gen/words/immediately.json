@@ -1,0 +1,210 @@
+{
+  "word": "immediately",
+  "ipaUK": "ɪˈmiːdiətli",
+  "ipaUS": "ɪˈmiːdiətli",
+  "pos": "adv.",
+  "gloss": "立刻 · 立即",
+  "skin": {
+    "name": "立刻",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "immediately < immediate（无间隔的）+ -ly；im-（不）+ mediatus（在中间）",
+    "origin": "中间一点空档都不留",
+    "sense": "画面里她匆匆走过孩子身边"
+  },
+  "scene": {
+    "main": "室内一位女子快步从桌边走过，孩子坐在桌旁抬头看她，地上有只小狗，窗边挂着帘子和绿植",
+    "sub": "中间一点空档都不留",
+    "template": "immediately",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "immediately",
+      "p": "/ɪˈmiːdiətli/",
+      "m": "立刻"
+    },
+    {
+      "pos": "adj.",
+      "w": "immediate",
+      "p": "/ɪˈmiːdiət/",
+      "m": "立即的；直接的"
+    },
+    {
+      "pos": "adj.",
+      "w": "instant",
+      "p": "/ˈɪnstənt/",
+      "m": "瞬间的"
+    },
+    {
+      "pos": "adv.",
+      "w": "instantly",
+      "p": "/ˈɪnstəntli/",
+      "m": "立刻"
+    },
+    {
+      "pos": "adv.",
+      "w": "at once",
+      "p": "/ət wʌns/",
+      "m": "马上"
+    },
+    {
+      "pos": "adv.",
+      "w": "gradually",
+      "p": "/ˈɡrædʒuəli/",
+      "m": "逐渐地"
+    },
+    {
+      "pos": "n.",
+      "w": "delay",
+      "p": "/dɪˈleɪ/",
+      "m": "延迟"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "immediately after",
+      "meaning": "紧接着"
+    },
+    {
+      "pattern": "immediately before",
+      "meaning": "就在之前"
+    },
+    {
+      "pattern": "answer immediately",
+      "meaning": "立刻回答"
+    },
+    {
+      "pattern": "immediately available",
+      "meaning": "立即可用"
+    },
+    {
+      "pattern": "immediately below",
+      "meaning": "正下方"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She recognised him {{w}} and smiled.",
+      "cn": "她立刻认出了他，笑了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Call the doctor {{w}} if the pain gets worse.",
+      "cn": "如果疼得更厉害，立刻叫医生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} after the meeting, he left the office.",
+      "cn": "会议一结束他就离开了办公室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} cause was a loose wire.",
+      "cn": "直接原因是电线松了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "immediately 也可作连词",
+      "text": "immediately he arrived 表一…就。",
+      "wrong": "immediately when he arrived",
+      "right": "immediately he arrived"
+    },
+    {
+      "tip": "immediate 是形容词",
+      "text": "immediately 是副词。",
+      "wrong": "He left immediate",
+      "right": "He left immediately"
+    },
+    {
+      "tip": "\"立刻\"不用 in immediately",
+      "text": "in 多余。",
+      "wrong": "in immediately",
+      "right": "immediately"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "immediately",
+        "立刻",
+        "leave immediately"
+      ],
+      [
+        "instantly",
+        "瞬间（更快）",
+        "instantly recognisable"
+      ],
+      [
+        "at once",
+        "马上（口语）",
+        "come at once"
+      ],
+      [
+        "soon",
+        "不久",
+        "see you soon"
+      ],
+      [
+        "gradually",
+        "逐渐地",
+        "gradually improved"
+      ]
+    ],
+    "chant": "立刻 immediately，瞬间 instantly，马上 at once，逐渐 gradually。"
+  },
+  "fills": [
+    {
+      "sentence": "She recognised him ___ and smiled.",
+      "answer": "immediately",
+      "hint": "立刻"
+    },
+    {
+      "sentence": "Call the doctor ___ if the pain gets worse.",
+      "answer": "immediately",
+      "hint": "立刻"
+    },
+    {
+      "sentence": "___ after the meeting, he left the office.",
+      "answer": "Immediately",
+      "hint": "紧接着"
+    },
+    {
+      "sentence": "The ___ cause was a loose wire.",
+      "answer": "immediate",
+      "hint": "直接的"
+    },
+    {
+      "sentence": "He answered ___ without thinking.",
+      "answer": "immediately",
+      "hint": "立刻"
+    }
+  ],
+  "review": [
+    "复述快步走过孩子身边的人",
+    "immediate 形容词 / immediately 副词",
+    "immediately after 紧接着",
+    "区分 immediately / instantly"
+  ],
+  "writeSample": "Call the doctor {{w}} if the pain gets worse."
+}

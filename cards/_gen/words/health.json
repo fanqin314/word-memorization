@@ -1,0 +1,210 @@
+{
+  "word": "health",
+  "ipaUK": "helθ",
+  "ipaUS": "helθ",
+  "pos": "n.",
+  "gloss": "健康 · 卫生",
+  "skin": {
+    "name": "健康",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "health < 古英语 hælth < hal（完整的）",
+    "origin": "身上各处都完整无恙",
+    "sense": "画面里医生正给病人做检查"
+  },
+  "scene": {
+    "main": "诊室里一位医生站着给坐着的男病人检查手臂，旁边有绿植和挂画，窗光落在白色床单上，室内很整洁",
+    "sub": "身上各处都完整无恙",
+    "template": "health",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "health",
+      "p": "/helθ/",
+      "m": "健康"
+    },
+    {
+      "pos": "adj.",
+      "w": "healthy",
+      "p": "/ˈhelθi/",
+      "m": "健康的"
+    },
+    {
+      "pos": "adv.",
+      "w": "healthily",
+      "p": "/ˈhelθɪli/",
+      "m": "健康地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unhealthy",
+      "p": "/ʌnˈhelθi/",
+      "m": "不健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "fitness",
+      "p": "/ˈfɪtnəs/",
+      "m": "体能"
+    },
+    {
+      "pos": "n.",
+      "w": "illness",
+      "p": "/ˈɪlnəs/",
+      "m": "疾病"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə/",
+      "m": "医生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "good health",
+      "meaning": "身体健康"
+    },
+    {
+      "pattern": "health care",
+      "meaning": "医疗保健"
+    },
+    {
+      "pattern": "mental health",
+      "meaning": "心理健康"
+    },
+    {
+      "pattern": "in good health",
+      "meaning": "健康状况良好"
+    },
+    {
+      "pattern": "health problem",
+      "meaning": "健康问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Regular exercise is the key to good {{w}}.",
+      "cn": "规律运动是健康的关键。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} has improved since he stopped smoking.",
+      "cn": "戒烟之后他的健康好转了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is in excellent {{w}} for her age.",
+      "cn": "以她的年龄来说她身体极好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Mental {{w}} matters as much as physical {{w}}.",
+      "cn": "心理健康和身体健康同样重要。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "health 是名词，healthy 是形容词",
+      "text": "不说 in healthy。",
+      "wrong": "in healthy 表健康状态",
+      "right": "in good health"
+    },
+    {
+      "tip": "health 不可数",
+      "text": "不说 a health。",
+      "wrong": "a health",
+      "right": "health"
+    },
+    {
+      "tip": "\"身体健康\"说 good health",
+      "text": "不接 body health。",
+      "wrong": "body health",
+      "right": "good health"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "health",
+        "健康（状态）",
+        "good health"
+      ],
+      [
+        "healthy",
+        "健康的（形容词）",
+        "a healthy diet"
+      ],
+      [
+        "fitness",
+        "体能",
+        "physical fitness"
+      ],
+      [
+        "illness",
+        "疾病",
+        "a serious illness"
+      ],
+      [
+        "wellness",
+        "康养（商业）",
+        "a wellness centre"
+      ]
+    ],
+    "chant": "健康 health，健康的 healthy，体能 fitness，疾病 illness。"
+  },
+  "fills": [
+    {
+      "sentence": "Regular exercise is the key to good ___.",
+      "answer": "health",
+      "hint": "健康"
+    },
+    {
+      "sentence": "His ___ has improved since he stopped smoking.",
+      "answer": "health",
+      "hint": "健康"
+    },
+    {
+      "sentence": "She is in excellent ___ for her age.",
+      "answer": "health",
+      "hint": "健康"
+    },
+    {
+      "sentence": "Mental ___ matters as much as physical ___.",
+      "answer": "health",
+      "hint": "健康"
+    },
+    {
+      "sentence": "Poor diet damages your ___ slowly.",
+      "answer": "health",
+      "hint": "健康"
+    }
+  ],
+  "review": [
+    "复述诊室检查的画面",
+    "health 名词 / healthy 形容词",
+    "in good health",
+    "health 不可数"
+  ],
+  "writeSample": "Regular exercise is the key to good {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "heat",
+  "ipaUK": "hiːt",
+  "ipaUS": "hiːt",
+  "pos": "n. · v.",
+  "gloss": "热 · 加热",
+  "skin": {
+    "name": "热 · 加热",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "heat < 古英语 hætu（热），与 hot 同源",
+    "origin": "晒在身上那股烫",
+    "sense": "画面里她在烈日街头扇风"
+  },
+  "scene": {
+    "main": "阳光强烈的街道上一位女子边走边用帽子扇风，地面泛着反光，背景是白墙房屋和柏树，太阳高挂",
+    "sub": "晒在身上那股烫",
+    "template": "heat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "热"
+    },
+    {
+      "pos": "v.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "加热"
+    },
+    {
+      "pos": "n.",
+      "w": "heater",
+      "p": "/ˈhiːtə/",
+      "m": "加热器"
+    },
+    {
+      "pos": "adj.",
+      "w": "hot",
+      "p": "/hɒt/",
+      "m": "热的"
+    },
+    {
+      "pos": "adj.",
+      "w": "heated",
+      "p": "/ˈhiːtɪd/",
+      "m": "加热的；激烈的"
+    },
+    {
+      "pos": "n.",
+      "w": "warmth",
+      "p": "/wɔːmθ/",
+      "m": "温暖"
+    },
+    {
+      "pos": "v.",
+      "w": "cool",
+      "p": "/kuːl/",
+      "m": "冷却"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the heat of the sun",
+      "meaning": "太阳的热"
+    },
+    {
+      "pattern": "heat up",
+      "meaning": "加热"
+    },
+    {
+      "pattern": "heat wave",
+      "meaning": "热浪"
+    },
+    {
+      "pattern": "in the heat",
+      "meaning": "在酷热中"
+    },
+    {
+      "pattern": "take the heat out of",
+      "meaning": "缓和…的紧张"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} in the kitchen was unbearable.",
+      "cn": "厨房里的热让人受不了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} the soup gently for five minutes.",
+      "cn": "把汤慢慢加热五分钟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We stayed indoors during the midday {{w}}.",
+      "cn": "正午最热的时候我们待在室内。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} wave hit the city last August.",
+      "cn": "去年八月一场热浪袭击了这座城市。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "heat 是名词/动词",
+      "text": "hot 是形容词。",
+      "wrong": "The weather is heat",
+      "right": "The weather is hot"
+    },
+    {
+      "tip": "heat up 表加热",
+      "text": "不是变热（也可）。",
+      "wrong": "heat the soup up 表加热（正确）",
+      "right": "heat up the soup"
+    },
+    {
+      "tip": "heat 不可数",
+      "text": "不说 a heat。",
+      "wrong": "a heat",
+      "right": "the heat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "heat",
+        "热（名词/动词）",
+        "the heat of summer"
+      ],
+      [
+        "hot",
+        "热的（形容词）",
+        "a hot day"
+      ],
+      [
+        "warmth",
+        "温暖",
+        "the warmth of the fire"
+      ],
+      [
+        "temperature",
+        "温度",
+        "a high temperature"
+      ],
+      [
+        "boil",
+        "煮沸",
+        "boil the water"
+      ]
+    ],
+    "chant": "热 heat，热的 hot，温暖 warmth，温度 temperature。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ in the kitchen was unbearable.",
+      "answer": "heat",
+      "hint": "热"
+    },
+    {
+      "sentence": "___ the soup gently for five minutes.",
+      "answer": "Heat",
+      "hint": "加热"
+    },
+    {
+      "sentence": "We stayed indoors during the midday ___.",
+      "answer": "heat",
+      "hint": "酷热"
+    },
+    {
+      "sentence": "A ___ wave hit the city last August.",
+      "answer": "heat",
+      "hint": "热"
+    },
+    {
+      "sentence": "The ___ from the fire filled the room.",
+      "answer": "heat",
+      "hint": "热"
+    }
+  ],
+  "review": [
+    "复述烈日扇风的女子",
+    "heat 名词/动词，hot 形容词",
+    "heat up 加热",
+    "heat 不可数"
+  ],
+  "writeSample": "The {{w}} in the kitchen was quite unbearable."
+}

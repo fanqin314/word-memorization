@@ -1,0 +1,210 @@
+{
+  "word": "hit",
+  "ipaUK": "hɪt",
+  "ipaUS": "hɪt",
+  "pos": "v. · n.",
+  "gloss": "打 · 击中 · 热门",
+  "skin": {
+    "name": "打 · 击中",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "hit < 古诺斯 hitta（碰上、打中）",
+    "origin": "拍面撞上球那一下",
+    "sense": "画面里她在球场挥拍击球"
+  },
+  "scene": {
+    "main": "网球场上一位女选手侧身挥拍击球，球在拍面前方，场边有球网和绿树，天空清亮",
+    "sub": "拍面撞上球那一下",
+    "template": "hit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hit",
+      "p": "/hɪt/",
+      "m": "打；击中"
+    },
+    {
+      "pos": "n.",
+      "w": "hit",
+      "p": "/hɪt/",
+      "m": "热门；打击"
+    },
+    {
+      "pos": "n.",
+      "w": "strike",
+      "p": "/straɪk/",
+      "m": "击打"
+    },
+    {
+      "pos": "v.",
+      "w": "beat",
+      "p": "/biːt/",
+      "m": "打败；敲"
+    },
+    {
+      "pos": "v.",
+      "w": "knock",
+      "p": "/nɒk/",
+      "m": "敲"
+    },
+    {
+      "pos": "v.",
+      "w": "punch",
+      "p": "/pʌntʃ/",
+      "m": "用拳打"
+    },
+    {
+      "pos": "n.",
+      "w": "impact",
+      "p": "/ˈɪmpækt/",
+      "m": "冲击"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hit the ball",
+      "meaning": "击球"
+    },
+    {
+      "pattern": "hit the road",
+      "meaning": "上路"
+    },
+    {
+      "pattern": "a big hit",
+      "meaning": "大热门"
+    },
+    {
+      "pattern": "hit the target",
+      "meaning": "击中目标"
+    },
+    {
+      "pattern": "be hit by",
+      "meaning": "受到…打击"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} the ball hard and won the point.",
+      "cn": "她狠狠击球赢下这一分。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The song became a big {{w}} that summer.",
+      "cn": "那首歌那年夏天成了大热门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car {{w}} the wall but nobody was hurt.",
+      "cn": "车撞上墙，但没人受伤。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The storm {{w}} the coast on Friday night.",
+      "cn": "暴风雨周五夜里袭击了海岸。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hit 过去式仍是 hit",
+      "text": "不是 hitted。",
+      "wrong": "hitted",
+      "right": "hit"
+    },
+    {
+      "tip": "\"打某人\"直接 hit sb",
+      "text": "不加 on。",
+      "wrong": "hit on his head",
+      "right": "hit him on the head"
+    },
+    {
+      "tip": "hit 可数（名词）",
+      "text": "a big hit。",
+      "wrong": "much hit",
+      "right": "a big hit"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hit",
+        "打；击中",
+        "hit the ball"
+      ],
+      [
+        "beat",
+        "打败；连续敲",
+        "beat the team"
+      ],
+      [
+        "strike",
+        "击打（一次）",
+        "strike a match"
+      ],
+      [
+        "knock",
+        "敲",
+        "knock on the door"
+      ],
+      [
+        "punch",
+        "用拳打",
+        "punch a bag"
+      ]
+    ],
+    "chant": "击中 hit，打败 beat，敲 strike，拳打 punch。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ the ball hard and won the point.",
+      "answer": "hit",
+      "hint": "击"
+    },
+    {
+      "sentence": "The song became a big ___ that summer.",
+      "answer": "hit",
+      "hint": "热门"
+    },
+    {
+      "sentence": "The car ___ the wall but nobody was hurt.",
+      "answer": "hit",
+      "hint": "撞"
+    },
+    {
+      "sentence": "The storm ___ the coast on Friday night.",
+      "answer": "hit",
+      "hint": "袭击"
+    },
+    {
+      "sentence": "He ___ his head on the low door frame.",
+      "answer": "hit",
+      "hint": "撞"
+    }
+  ],
+  "review": [
+    "复述球场挥拍击球的画面",
+    "hit 过去式不变",
+    "a big hit 大热门",
+    "区分 hit / beat"
+  ],
+  "writeSample": "She {{w}} the ball hard and won the point."
+}

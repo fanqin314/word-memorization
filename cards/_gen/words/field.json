@@ -1,0 +1,210 @@
+{
+  "word": "field",
+  "ipaUK": "fiːld",
+  "ipaUS": "fiːld",
+  "pos": "n.",
+  "gloss": "田野 · 领域",
+  "skin": {
+    "name": "田野 · 领域",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "field < 古英语 feld（开阔地）",
+    "origin": "围栏外那片平地",
+    "sense": "画面里绿草地上羊群吃草"
+  },
+  "scene": {
+    "main": "起伏的绿色草地上，一群白色的羊散开吃草，远处有白墙红顶的农舍和成排的树，天边浮着薄云",
+    "sub": "围栏外那片平地",
+    "template": "field",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "田野；领域"
+    },
+    {
+      "pos": "n.",
+      "w": "fieldwork",
+      "p": "/ˈfiːldwɜːk/",
+      "m": "实地考察"
+    },
+    {
+      "pos": "n.",
+      "w": "fielder",
+      "p": "/ˈfiːldə/",
+      "m": "（球类）守场员"
+    },
+    {
+      "pos": "n.",
+      "w": "meadow",
+      "p": "/ˈmedəʊ/",
+      "m": "草甸"
+    },
+    {
+      "pos": "n.",
+      "w": "area",
+      "p": "/ˈeəriə/",
+      "m": "区域"
+    },
+    {
+      "pos": "n.",
+      "w": "domain",
+      "p": "/dəˈmeɪn/",
+      "m": "领域（正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "farmland",
+      "p": "/ˈfɑːmlænd/",
+      "m": "农田"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the field",
+      "meaning": "在田野里；在实地"
+    },
+    {
+      "pattern": "a football field",
+      "meaning": "足球场"
+    },
+    {
+      "pattern": "field of study",
+      "meaning": "研究领域"
+    },
+    {
+      "pattern": "magnetic field",
+      "meaning": "磁场"
+    },
+    {
+      "pattern": "field work",
+      "meaning": "野外考察"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Cows were grazing in the {{w}} behind the house.",
+      "cn": "牛在屋后的田野里吃草。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is a leading expert in this {{w}}.",
+      "cn": "她是这个领域的顶尖专家。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children played football on the {{w}}.",
+      "cn": "孩子们在球场上踢球。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Students do {{w}} work in the village each summer.",
+      "cn": "学生每年夏天到村里做实地调查。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"在田野\"用 in the field",
+      "text": "on the field 多指球场。",
+      "wrong": "on the field 表田地",
+      "right": "in the field"
+    },
+    {
+      "tip": "说领域要加 of",
+      "text": "the field of medicine。",
+      "wrong": "the field medicine",
+      "right": "the field of medicine"
+    },
+    {
+      "tip": "球场英式说 pitch",
+      "text": "美式才说 field。",
+      "wrong": "a football field 是英式",
+      "right": "a football pitch"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "field",
+        "田野；领域",
+        "a field of wheat"
+      ],
+      [
+        "meadow",
+        "草甸",
+        "a green meadow"
+      ],
+      [
+        "farmland",
+        "农田",
+        "fertile farmland"
+      ],
+      [
+        "area",
+        "区域",
+        "a quiet area"
+      ],
+      [
+        "domain",
+        "领域（正式）",
+        "the domain of science"
+      ]
+    ],
+    "chant": "田野 field，草甸 meadow，农田 farmland，领域 domain。"
+  },
+  "fills": [
+    {
+      "sentence": "Cows were grazing in the ___ behind the house.",
+      "answer": "field",
+      "hint": "田野"
+    },
+    {
+      "sentence": "She is a leading expert in this ___.",
+      "answer": "field",
+      "hint": "领域"
+    },
+    {
+      "sentence": "The children played football on the ___.",
+      "answer": "field",
+      "hint": "球场"
+    },
+    {
+      "sentence": "Students do ___ work in the village each summer.",
+      "answer": "field",
+      "hint": "实地"
+    },
+    {
+      "sentence": "A narrow path runs across the ___.",
+      "answer": "field",
+      "hint": "田野"
+    }
+  ],
+  "review": [
+    "复述草地羊群的画面",
+    "in the field 表在田里",
+    "领域说 the field of",
+    "英式球场 pitch"
+  ],
+  "writeSample": "Cows were grazing in the {{w}} behind the house."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "glove",
+  "ipaUK": "ɡlʌv",
+  "ipaUS": "ɡlʌv",
+  "pos": "n.",
+  "gloss": "手套",
+  "skin": {
+    "name": "手套",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "glove < 古英语 glof，与\"手掌\"同源",
+    "origin": "套住手掌的那层皮",
+    "sense": "画面里她戴上红手套端详双手"
+  },
+  "scene": {
+    "main": "一位女子举起双手，手上戴着红色皮手套，正低头端详自己的手指，背景是淡蓝色天空和灰绿衣领，光线清亮",
+    "sub": "套住手掌的那层皮",
+    "template": "glove",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "glove",
+      "p": "/ɡlʌv/",
+      "m": "手套"
+    },
+    {
+      "pos": "n.",
+      "w": "mitten",
+      "p": "/ˈmɪtn/",
+      "m": "连指手套"
+    },
+    {
+      "pos": "n.",
+      "w": "hand",
+      "p": "/hænd/",
+      "m": "手"
+    },
+    {
+      "pos": "n.",
+      "w": "finger",
+      "p": "/ˈfɪŋɡə/",
+      "m": "手指"
+    },
+    {
+      "pos": "n.",
+      "w": "scarf",
+      "p": "/skɑːf/",
+      "m": "围巾"
+    },
+    {
+      "pos": "n.",
+      "w": "hat",
+      "p": "/hæt/",
+      "m": "帽子"
+    },
+    {
+      "pos": "n.",
+      "w": "sleeve",
+      "p": "/sliːv/",
+      "m": "袖子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of gloves",
+      "meaning": "一副手套"
+    },
+    {
+      "pattern": "put on gloves",
+      "meaning": "戴上手套"
+    },
+    {
+      "pattern": "take off gloves",
+      "meaning": "摘下手套"
+    },
+    {
+      "pattern": "rubber gloves",
+      "meaning": "橡胶手套"
+    },
+    {
+      "pattern": "boxing gloves",
+      "meaning": "拳击手套"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wear your {{w}}s; it is freezing outside.",
+      "cn": "戴手套，外面冷得要命。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lost one {{w}} on the way home.",
+      "cn": "他回家路上丢了一只手套。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A pair of warm {{w}}s makes a useful winter gift.",
+      "cn": "一副暖和的手套是很实用的冬礼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor put on rubber {{w}}s before the examination.",
+      "cn": "检查前医生戴上橡胶手套。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "glove 一般成对用",
+      "text": "说 a pair of gloves。",
+      "wrong": "a gloves",
+      "right": "a pair of gloves"
+    },
+    {
+      "tip": "戴手套用 put on",
+      "text": "不用 wear on。",
+      "wrong": "wear on gloves",
+      "right": "put on gloves"
+    },
+    {
+      "tip": "手套分指，mitten 不分指",
+      "text": "别混。",
+      "wrong": "a mitten 表分指手套",
+      "right": "a glove 表分指手套"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "glove",
+        "手套（分指）",
+        "a pair of gloves"
+      ],
+      [
+        "mitten",
+        "连指手套",
+        "warm mittens"
+      ],
+      [
+        "scarf",
+        "围巾",
+        "a wool scarf"
+      ],
+      [
+        "sleeve",
+        "袖子",
+        "roll up your sleeves"
+      ],
+      [
+        "sock",
+        "袜子",
+        "a pair of socks"
+      ]
+    ],
+    "chant": "手套 glove，连指手套 mitten，围巾 scarf，袜子 sock。"
+  },
+  "fills": [
+    {
+      "sentence": "Wear your ___s; it is freezing outside.",
+      "answer": "glove",
+      "hint": "手套"
+    },
+    {
+      "sentence": "He lost one ___ on the way home.",
+      "answer": "glove",
+      "hint": "手套"
+    },
+    {
+      "sentence": "A pair of warm ___s makes a useful winter gift.",
+      "answer": "glove",
+      "hint": "手套"
+    },
+    {
+      "sentence": "The doctor put on rubber ___s before the examination.",
+      "answer": "glove",
+      "hint": "手套"
+    },
+    {
+      "sentence": "She pulled off her ___s and warmed her hands.",
+      "answer": "glove",
+      "hint": "手套"
+    }
+  ],
+  "review": [
+    "复述戴红手套端详双手的画面",
+    "a pair of gloves",
+    "put on / take off",
+    "区分 glove / mitten"
+  ],
+  "writeSample": "Wear your {{w}}s; it is freezing outside today."
+}

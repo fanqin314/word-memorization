@@ -1,0 +1,210 @@
+{
+  "word": "hide",
+  "ipaUK": "haɪd",
+  "ipaUS": "haɪd",
+  "pos": "v.",
+  "gloss": "躲藏 · 隐藏",
+  "skin": {
+    "name": "躲藏",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "hide < 古英语 hydan（藏起来），与\"皮\"同源",
+    "origin": "把自己盖住不让人看见",
+    "sense": "画面里他蹲在沙发后面"
+  },
+  "scene": {
+    "main": "客厅里一个男孩蹲在沙发后只露出半个头，似乎正躲着谁，远处另一个人背对着站着，地毯上有玩具",
+    "sub": "把自己盖住不让人看见",
+    "template": "hide",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hide",
+      "p": "/haɪd/",
+      "m": "躲藏"
+    },
+    {
+      "pos": "n.",
+      "w": "hiding",
+      "p": "/ˈhaɪdɪŋ/",
+      "m": "躲藏"
+    },
+    {
+      "pos": "adj.",
+      "w": "hidden",
+      "p": "/ˈhɪdn/",
+      "m": "隐藏的"
+    },
+    {
+      "pos": "v.",
+      "w": "cover",
+      "p": "/ˈkʌvə/",
+      "m": "遮盖"
+    },
+    {
+      "pos": "v.",
+      "w": "conceal",
+      "p": "/kənˈsiːl/",
+      "m": "隐藏（正式）"
+    },
+    {
+      "pos": "v.",
+      "w": "reveal",
+      "p": "/rɪˈviːl/",
+      "m": "揭示"
+    },
+    {
+      "pos": "v.",
+      "w": "seek",
+      "p": "/siːk/",
+      "m": "寻找"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hide and seek",
+      "meaning": "捉迷藏"
+    },
+    {
+      "pattern": "hide from somebody",
+      "meaning": "躲着某人"
+    },
+    {
+      "pattern": "hide something from",
+      "meaning": "把…瞒着"
+    },
+    {
+      "pattern": "hide behind",
+      "meaning": "躲在…后面"
+    },
+    {
+      "pattern": "hide the truth",
+      "meaning": "隐瞒真相"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children hid behind the sofa and giggled.",
+      "cn": "孩子们躲在沙发后面偷笑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She could not {{w}} her disappointment.",
+      "cn": "她掩饰不住自己的失望。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Quick, {{w}} before he sees you!",
+      "cn": "快躲起来，别让他看见你！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He hid the money under a floorboard.",
+      "cn": "他把钱藏在了一块地板下面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 hid，过去分词 hidden",
+      "text": "不是 hided。",
+      "wrong": "hided",
+      "right": "hid / hidden"
+    },
+    {
+      "tip": "hide 可及物",
+      "text": "hide sth from sb。",
+      "wrong": "hide sth to sb",
+      "right": "hide sth from sb"
+    },
+    {
+      "tip": "hidden 是形容词",
+      "text": "a hidden door。",
+      "wrong": "a hid door",
+      "right": "a hidden door"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hide",
+        "躲藏",
+        "hide behind a door"
+      ],
+      [
+        "conceal",
+        "隐藏（正式）",
+        "conceal the truth"
+      ],
+      [
+        "cover",
+        "遮盖",
+        "cover the food"
+      ],
+      [
+        "disguise",
+        "伪装",
+        "disguise oneself"
+      ],
+      [
+        "reveal",
+        "揭示",
+        "reveal a secret"
+      ]
+    ],
+    "chant": "躲藏 hide，隐藏 conceal，遮盖 cover，揭示 reveal。"
+  },
+  "fills": [
+    {
+      "sentence": "The children like to ___ behind the sofa and giggle.",
+      "answer": "hide",
+      "hint": "躲"
+    },
+    {
+      "sentence": "She could not ___ her disappointment.",
+      "answer": "hide",
+      "hint": "掩饰"
+    },
+    {
+      "sentence": "Quick, ___ before he sees you!",
+      "answer": "hide",
+      "hint": "躲"
+    },
+    {
+      "sentence": "He tried to ___ the money under a floorboard.",
+      "answer": "hide",
+      "hint": "藏"
+    },
+    {
+      "sentence": "They played ___ and seek in the garden.",
+      "answer": "hide",
+      "hint": "捉迷"
+    }
+  ],
+  "review": [
+    "复述沙发后躲藏的男孩",
+    "hid / hidden",
+    "hide sth from sb",
+    "区分 hide / conceal"
+  ],
+  "writeSample": "The children {{w}} behind the sofa and giggled."
+}

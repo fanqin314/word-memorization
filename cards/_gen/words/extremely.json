@@ -1,0 +1,210 @@
+{
+  "word": "extremely",
+  "ipaUK": "ɪkˈstriːmli",
+  "ipaUS": "ɪkˈstriːmli",
+  "pos": "adv.",
+  "gloss": "极其 · 非常",
+  "skin": {
+    "name": "极其",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "extremely < extreme（最外的）+ -ly",
+    "origin": "一直走到最外面那头",
+    "sense": "画面里雪中人缩在最冷处"
+  },
+  "scene": {
+    "main": "雪地里一个裹着厚围巾和长大衣的人站在结冰的喷泉旁，四周积雪和秃树，天色灰白，喷泉的石沿上挂着一层冰",
+    "sub": "一直走到最外面那头",
+    "template": "extremely",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "extremely",
+      "p": "/ɪkˈstriːmli/",
+      "m": "极其"
+    },
+    {
+      "pos": "adj.",
+      "w": "extreme",
+      "p": "/ɪkˈstriːm/",
+      "m": "极端的"
+    },
+    {
+      "pos": "n.",
+      "w": "extremity",
+      "p": "/ɪkˈstreməti/",
+      "m": "末端；绝境"
+    },
+    {
+      "pos": "adv.",
+      "w": "exceedingly",
+      "p": "/ɪkˈsiːdɪŋli/",
+      "m": "非常（正式）"
+    },
+    {
+      "pos": "adv.",
+      "w": "highly",
+      "p": "/ˈhaɪli/",
+      "m": "高度地"
+    },
+    {
+      "pos": "adv.",
+      "w": "utterly",
+      "p": "/ˈʌtəli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "adv.",
+      "w": "intensely",
+      "p": "/ɪnˈtensli/",
+      "m": "强烈地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "extremely important",
+      "meaning": "极其重要"
+    },
+    {
+      "pattern": "extremely cold",
+      "meaning": "极冷"
+    },
+    {
+      "pattern": "extremely difficult",
+      "meaning": "非常困难"
+    },
+    {
+      "pattern": "extremely useful",
+      "meaning": "非常有用"
+    },
+    {
+      "pattern": "an extreme case",
+      "meaning": "极端情况"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is {{w}} cold outside, so wear a coat.",
+      "cn": "外面极冷，穿件大衣。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The exam was {{w}} difficult for most students.",
+      "cn": "这场考试对多数学生来说极难。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thanks, that was {{w}} kind of you.",
+      "cn": "谢谢，你真是太好了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Water is {{w}} important to every living thing.",
+      "cn": "水对一切生物都极其重要。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "extremely 修饰形容词或副词",
+      "text": "不直接修饰动词。",
+      "wrong": "I extremely like it",
+      "right": "I like it extremely much"
+    },
+    {
+      "tip": "不用于比较级",
+      "text": "不说 more extremely。",
+      "wrong": "more extremely cold",
+      "right": "extremely cold"
+    },
+    {
+      "tip": "extremely 比 very 更强",
+      "text": "书面语更常见。",
+      "wrong": "very extremely cold",
+      "right": "extremely cold"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "extremely",
+        "极其（最外层）",
+        "extremely cold"
+      ],
+      [
+        "very",
+        "很",
+        "very cold"
+      ],
+      [
+        "quite",
+        "相当",
+        "quite cold"
+      ],
+      [
+        "fairly",
+        "颇为（弱）",
+        "fairly cold"
+      ],
+      [
+        "highly",
+        "高度地（评价）",
+        "highly skilled"
+      ]
+    ],
+    "chant": "极其 extremely，很 very，相当 quite，颇为 fairly。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ cold outside, so wear a coat.",
+      "answer": "extremely",
+      "hint": "极其"
+    },
+    {
+      "sentence": "The exam was ___ difficult for most students.",
+      "answer": "extremely",
+      "hint": "极其"
+    },
+    {
+      "sentence": "Thanks, that was ___ kind of you.",
+      "answer": "extremely",
+      "hint": "极其"
+    },
+    {
+      "sentence": "Water is ___ important to every living thing.",
+      "answer": "extremely",
+      "hint": "极其"
+    },
+    {
+      "sentence": "She was ___ tired after the long journey.",
+      "answer": "extremely",
+      "hint": "极其"
+    }
+  ],
+  "review": [
+    "复述雪中喷泉旁的人",
+    "extremely 修饰形副",
+    "比 very 更强更书面",
+    "区分 very / quite / fairly"
+  ],
+  "writeSample": "It is {{w}} cold outside, so wear a warm coat."
+}

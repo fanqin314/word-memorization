@@ -1,0 +1,210 @@
+{
+  "word": "introduce",
+  "ipaUK": "ˌɪntrəˈdjuːs",
+  "ipaUS": "ˌɪntrəˈduːs",
+  "pos": "v.",
+  "gloss": "介绍 · 引进",
+  "skin": {
+    "name": "介绍 · 引进",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "introduce < intro-（向内）+ ducere（引导）",
+    "origin": "把人引到彼此面前",
+    "sense": "画面里一人伸手为另两人介绍"
+  },
+  "scene": {
+    "main": "室内三个男人站着，中间一人侧身伸手向另一人作介绍，三人都穿正装，背景是浅色墙和绿植",
+    "sub": "把人引到彼此面前",
+    "template": "introduce",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "introduce",
+      "p": "/ˌɪntrəˈdjuːs/",
+      "m": "介绍"
+    },
+    {
+      "pos": "n.",
+      "w": "introduction",
+      "p": "/ˌɪntrəˈdʌkʃn/",
+      "m": "介绍；引言"
+    },
+    {
+      "pos": "adj.",
+      "w": "introductory",
+      "p": "/ˌɪntrəˈdʌktəri/",
+      "m": "入门的"
+    },
+    {
+      "pos": "v.",
+      "w": "present",
+      "p": "/prɪˈzent/",
+      "m": "介绍；呈现"
+    },
+    {
+      "pos": "n.",
+      "w": "acquaintance",
+      "p": "/əˈkweɪntəns/",
+      "m": "认识的人"
+    },
+    {
+      "pos": "n.",
+      "w": "meeting",
+      "p": "/ˈmiːtɪŋ/",
+      "m": "会面"
+    },
+    {
+      "pos": "v.",
+      "w": "import",
+      "p": "/ɪmˈpɔːt/",
+      "m": "进口"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "introduce A to B",
+      "meaning": "把 A 介绍给 B"
+    },
+    {
+      "pattern": "introduce yourself",
+      "meaning": "自我介绍"
+    },
+    {
+      "pattern": "introduce a new law",
+      "meaning": "推行新法律"
+    },
+    {
+      "pattern": "a brief introduction",
+      "meaning": "简短的介绍"
+    },
+    {
+      "pattern": "introduce a product",
+      "meaning": "推出产品"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Let me {{w}} you to my colleague.",
+      "cn": "让我把你介绍给我的同事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The school {{w}}d a new course last term.",
+      "cn": "学校上学期开设了一门新课程。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} yourself to the group.",
+      "cn": "请向小组做个自我介绍。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company will {{w}} three new phones this autumn.",
+      "cn": "公司今秋将推出三款新手机。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "introduce A to B 方向不能反",
+      "text": "把 A 介绍给 B。",
+      "wrong": "introduce B to A 表把 B 介绍给 A",
+      "right": "introduce A to B"
+    },
+    {
+      "tip": "名词是 introduction",
+      "text": "不是 introduce。",
+      "wrong": "an introduce to the book",
+      "right": "an introduction to the book"
+    },
+    {
+      "tip": "\"自我介绍\"说 introduce oneself",
+      "text": "不接 myself to me。",
+      "wrong": "introduce myself to me",
+      "right": "introduce myself"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "introduce",
+        "介绍（引见）",
+        "introduce a friend"
+      ],
+      [
+        "present",
+        "介绍；呈现（正式）",
+        "present a prize"
+      ],
+      [
+        "recommend",
+        "推荐",
+        "recommend a book"
+      ],
+      [
+        "import",
+        "进口",
+        "import goods"
+      ],
+      [
+        "launch",
+        "推出（产品）",
+        "launch a phone"
+      ]
+    ],
+    "chant": "介绍 introduce，呈现 present，推荐 recommend，推出 launch。"
+  },
+  "fills": [
+    {
+      "sentence": "Let me ___ you to my colleague.",
+      "answer": "introduce",
+      "hint": "介绍"
+    },
+    {
+      "sentence": "The school ___d a new course last term.",
+      "answer": "introduce",
+      "hint": "开设"
+    },
+    {
+      "sentence": "Please ___ yourself to the group.",
+      "answer": "introduce",
+      "hint": "介绍"
+    },
+    {
+      "sentence": "The company will ___ three new phones this autumn.",
+      "answer": "introduce",
+      "hint": "推出"
+    },
+    {
+      "sentence": "She ___d her sister to the class.",
+      "answer": "introduce",
+      "hint": "介绍"
+    }
+  ],
+  "review": [
+    "复述三人互相介绍的场面",
+    "introduce A to B",
+    "名词 introduction",
+    "区分 introduce / present"
+  ],
+  "writeSample": "Please {{w}} yourself to the whole group."
+}

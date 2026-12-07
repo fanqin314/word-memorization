@@ -1,0 +1,210 @@
+{
+  "word": "guide",
+  "ipaUK": "ɡaɪd",
+  "ipaUS": "ɡaɪd",
+  "pos": "n. · v.",
+  "gloss": "导游 · 指引",
+  "skin": {
+    "name": "导游 · 引导",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "guide < 古法语 guider（引路）",
+    "origin": "走在前面带路的人",
+    "sense": "画面里他举着小旗带游客"
+  },
+  "scene": {
+    "main": "古迹遗址前，一个导游举着小旗子带领一群游客走过，背后是残存的石拱门和石柱，地上散着石块，天光很亮",
+    "sub": "走在前面带路的人",
+    "template": "guide",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "导游；指南"
+    },
+    {
+      "pos": "v.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "指引"
+    },
+    {
+      "pos": "n.",
+      "w": "guidance",
+      "p": "/ˈɡaɪdns/",
+      "m": "指导"
+    },
+    {
+      "pos": "n.",
+      "w": "tourist",
+      "p": "/ˈtʊərɪst/",
+      "m": "游客"
+    },
+    {
+      "pos": "n.",
+      "w": "leader",
+      "p": "/ˈliːdə/",
+      "m": "领队"
+    },
+    {
+      "pos": "n.",
+      "w": "map",
+      "p": "/mæp/",
+      "m": "地图"
+    },
+    {
+      "pos": "v.",
+      "w": "lead",
+      "p": "/liːd/",
+      "m": "带领"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tour guide",
+      "meaning": "导游"
+    },
+    {
+      "pattern": "a guide book",
+      "meaning": "旅游指南"
+    },
+    {
+      "pattern": "guide somebody to",
+      "meaning": "引某人到"
+    },
+    {
+      "pattern": "under the guidance of",
+      "meaning": "在…指导下"
+    },
+    {
+      "pattern": "a tourist guide",
+      "meaning": "导游；旅游手册"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} told us the history of the old town.",
+      "cn": "导游给我们讲老城的历史。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good teacher {{w}}s students instead of giving answers.",
+      "cn": "好老师引导学生而不是直接给答案。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} asked us to stay together.",
+      "cn": "导游让我们别走散。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote a {{w}} to the local museums.",
+      "cn": "她写了一本本地博物馆指南。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "guide 可数",
+      "text": "复数 guides。",
+      "wrong": "much guide",
+      "right": "many guides"
+    },
+    {
+      "tip": "\"在…指导下\"用 under the guidance of",
+      "text": "不接 guide of。",
+      "wrong": "under the guide of",
+      "right": "under the guidance of"
+    },
+    {
+      "tip": "guide 可作动词",
+      "text": "guide sb to a place。",
+      "wrong": "guide sb to go",
+      "right": "guide sb to a place"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "guide",
+        "导游；指南",
+        "a tour guide"
+      ],
+      [
+        "leader",
+        "领队",
+        "the team leader"
+      ],
+      [
+        "instructor",
+        "教练；讲师",
+        "a driving instructor"
+      ],
+      [
+        "manual",
+        "手册",
+        "a user manual"
+      ],
+      [
+        "map",
+        "地图",
+        "a road map"
+      ]
+    ],
+    "chant": "导游 guide，领队 leader，教练 instructor，手册 manual。"
+  },
+  "fills": [
+    {
+      "sentence": "Our ___ told us the history of the old town.",
+      "answer": "guide",
+      "hint": "导游"
+    },
+    {
+      "sentence": "A good teacher ___s students instead of giving answers.",
+      "answer": "guide",
+      "hint": "引导"
+    },
+    {
+      "sentence": "The ___ asked us to stay together.",
+      "answer": "guide",
+      "hint": "导游"
+    },
+    {
+      "sentence": "She wrote a ___ to the local museums.",
+      "answer": "guide",
+      "hint": "指南"
+    },
+    {
+      "sentence": "He raised his flag and ___d the group inside.",
+      "answer": "guide",
+      "hint": "引导"
+    }
+  ],
+  "review": [
+    "复述举旗带游客的导游",
+    "复数 guides",
+    "under the guidance of",
+    "guide 名词/动词"
+  ],
+  "writeSample": "Our {{w}} told us the history of the old town."
+}

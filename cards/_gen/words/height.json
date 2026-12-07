@@ -1,0 +1,210 @@
+{
+  "word": "height",
+  "ipaUK": "haɪt",
+  "ipaUS": "haɪt",
+  "pos": "n.",
+  "gloss": "高度 · 身高",
+  "skin": {
+    "name": "高度 · 身高",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "height < 古英语 hiehthu < heah（高）",
+    "origin": "从上到下的那一段",
+    "sense": "画面里母亲给孩子量身高"
+  },
+  "scene": {
+    "main": "室内墙边，一位母亲蹲着给两个孩子比量身高，孩子贴着墙站直，墙上有刻痕，地上有只小狗，窗边有绿植",
+    "sub": "从上到下的那一段",
+    "template": "height",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "height",
+      "p": "/haɪt/",
+      "m": "高度"
+    },
+    {
+      "pos": "adj.",
+      "w": "high",
+      "p": "/haɪ/",
+      "m": "高的"
+    },
+    {
+      "pos": "adv.",
+      "w": "highly",
+      "p": "/ˈhaɪli/",
+      "m": "高度地"
+    },
+    {
+      "pos": "n.",
+      "w": "depth",
+      "p": "/depθ/",
+      "m": "深度"
+    },
+    {
+      "pos": "n.",
+      "w": "width",
+      "p": "/wɪdθ/",
+      "m": "宽度"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "n.",
+      "w": "altitude",
+      "p": "/ˈæltɪtjuːd/",
+      "m": "海拔"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at a height of",
+      "meaning": "在…高度"
+    },
+    {
+      "pattern": "in height",
+      "meaning": "在高度上"
+    },
+    {
+      "pattern": "the height of summer",
+      "meaning": "盛夏"
+    },
+    {
+      "pattern": "fear of heights",
+      "meaning": "恐高"
+    },
+    {
+      "pattern": "average height",
+      "meaning": "平均身高"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What is the {{w}} of that building?",
+      "cn": "那栋楼有多高？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is above average {{w}} for his age.",
+      "cn": "以他的年龄来说他高于平均身高。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a fear of {{w}}s.",
+      "cn": "她恐高。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plane climbed to a {{w}} of ten thousand metres.",
+      "cn": "飞机爬升到一万米高度。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "height 是名词，high 是形容词",
+      "text": "不说 ten metres high 也行，但问高度用 what height。",
+      "wrong": "What is the high of it",
+      "right": "What is the height of it"
+    },
+    {
+      "tip": "\"恐高\"是 fear of heights",
+      "text": "复数。",
+      "wrong": "fear of height",
+      "right": "fear of heights"
+    },
+    {
+      "tip": "height 可数",
+      "text": "复数 heights。",
+      "wrong": "much height",
+      "right": "many heights"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "height",
+        "高度",
+        "the height of the wall"
+      ],
+      [
+        "high",
+        "高的（形容词）",
+        "a high wall"
+      ],
+      [
+        "altitude",
+        "海拔",
+        "high altitude"
+      ],
+      [
+        "depth",
+        "深度",
+        "the depth of the lake"
+      ],
+      [
+        "width",
+        "宽度",
+        "the width of the road"
+      ]
+    ],
+    "chant": "高度 height，深度 depth，宽度 width，长度 length。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ of that building?",
+      "answer": "height",
+      "hint": "高度"
+    },
+    {
+      "sentence": "He is above average ___ for his age.",
+      "answer": "height",
+      "hint": "身高"
+    },
+    {
+      "sentence": "She has a fear of ___s.",
+      "answer": "height",
+      "hint": "高度"
+    },
+    {
+      "sentence": "The plane climbed to a ___ of ten thousand metres.",
+      "answer": "height",
+      "hint": "高度"
+    },
+    {
+      "sentence": "Mark your child's ___ on the wall each year.",
+      "answer": "height",
+      "hint": "身高"
+    }
+  ],
+  "review": [
+    "复述墙边量身高的画面",
+    "height 名词 / high 形容词",
+    "fear of heights 恐高",
+    "区分 height / altitude"
+  ],
+  "writeSample": "What is the {{w}} of that tall building?"
+}

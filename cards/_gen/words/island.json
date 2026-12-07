@@ -1,0 +1,210 @@
+{
+  "word": "island",
+  "ipaUK": "ˈaɪlənd",
+  "ipaUS": "ˈaɪlənd",
+  "pos": "n.",
+  "gloss": "岛屿",
+  "skin": {
+    "name": "岛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "island < 古英语 iegland（水中的地）；s 是被 isle 带进来的错拼",
+    "origin": "四面都是水的那块地",
+    "sense": "画面里海上小岛旁一只小船"
+  },
+  "scene": {
+    "main": "碧蓝海面上一座小岛长着几棵棕榈和绿丛，岛边浮着一只小船，远处海天相接，云朵低垂",
+    "sub": "四面都是水的那块地",
+    "template": "island",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "island",
+      "p": "/ˈaɪlənd/",
+      "m": "岛屿"
+    },
+    {
+      "pos": "n.",
+      "w": "isle",
+      "p": "/aɪl/",
+      "m": "小岛（书面）"
+    },
+    {
+      "pos": "n.",
+      "w": "peninsula",
+      "p": "/pəˈnɪnsjələ/",
+      "m": "半岛"
+    },
+    {
+      "pos": "n.",
+      "w": "coast",
+      "p": "/kəʊst/",
+      "m": "海岸"
+    },
+    {
+      "pos": "n.",
+      "w": "shore",
+      "p": "/ʃɔː/",
+      "m": "岸"
+    },
+    {
+      "pos": "n.",
+      "w": "mainland",
+      "p": "/ˈmeɪnlænd/",
+      "m": "大陆"
+    },
+    {
+      "pos": "adj.",
+      "w": "isolated",
+      "p": "/ˈaɪsəleɪtɪd/",
+      "m": "孤立的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a small island",
+      "meaning": "小岛"
+    },
+    {
+      "pattern": "a desert island",
+      "meaning": "荒岛"
+    },
+    {
+      "pattern": "island life",
+      "meaning": "岛上生活"
+    },
+    {
+      "pattern": "on an island",
+      "meaning": "在岛上"
+    },
+    {
+      "pattern": "the island of",
+      "meaning": "…岛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They spent a week on a small {{w}}.",
+      "cn": "他们在一个小岛上待了一周。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Rising sea levels threaten low-lying {{w}}s.",
+      "cn": "海平面上升威胁低洼岛屿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ferry takes tourists to the {{w}} twice a day.",
+      "cn": "渡船每天两趟送游客上岛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has no cars and only one shop.",
+      "cn": "这座岛上没有汽车，只有一家店。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "island 的 s 不发音",
+      "text": "读 /ˈaɪlənd/。",
+      "wrong": "/ˈaɪzlənd/",
+      "right": "/ˈaɪlənd/"
+    },
+    {
+      "tip": "\"在岛上\"用 on",
+      "text": "不用 in。",
+      "wrong": "in the island",
+      "right": "on the island"
+    },
+    {
+      "tip": "island 可数",
+      "text": "复数 islands。",
+      "wrong": "much island",
+      "right": "many islands"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "island",
+        "岛",
+        "a small island"
+      ],
+      [
+        "isle",
+        "小岛（书面）",
+        "the Isle of Wight"
+      ],
+      [
+        "peninsula",
+        "半岛",
+        "the Iberian Peninsula"
+      ],
+      [
+        "mainland",
+        "大陆",
+        "back to the mainland"
+      ],
+      [
+        "coast",
+        "海岸",
+        "along the coast"
+      ]
+    ],
+    "chant": "岛 island，半岛 peninsula，大陆 mainland，海岸 coast。"
+  },
+  "fills": [
+    {
+      "sentence": "They spent a week on a small ___.",
+      "answer": "island",
+      "hint": "岛"
+    },
+    {
+      "sentence": "Rising sea levels threaten low-lying ___s.",
+      "answer": "island",
+      "hint": "岛屿"
+    },
+    {
+      "sentence": "The ferry takes tourists to the ___ twice a day.",
+      "answer": "island",
+      "hint": "岛"
+    },
+    {
+      "sentence": "The ___ has no cars and only one shop.",
+      "answer": "island",
+      "hint": "岛"
+    },
+    {
+      "sentence": "A single boat floated near the ___.",
+      "answer": "island",
+      "hint": "岛"
+    }
+  ],
+  "review": [
+    "复述海上小岛与小船",
+    "s 不发音",
+    "on the island",
+    "复数 islands"
+  ],
+  "writeSample": "They spent a week on a small {{w}} last summer."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "excuse",
+  "ipaUK": "ɪkˈskjuːz",
+  "ipaUS": "ɪkˈskjuːz",
+  "pos": "v. · n.",
+  "gloss": "原谅 · 借口",
+  "skin": {
+    "name": "借口 · 原谅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "excuse < ex-（出）+ causa（理由、诉讼）",
+    "origin": "把理由摆出来好脱身",
+    "sense": "画面里那人站在门边侧身说话"
+  },
+  "scene": {
+    "main": "暖黄的餐厅里几个人围着餐桌吃饭，一名穿深色西装的男子站在门边侧身说话，一只手扶着门框，墙上悬着吊灯",
+    "sub": "摆出来的那条理由",
+    "template": "excuse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "excuse",
+      "p": "/ɪkˈskjuːz/",
+      "m": "原谅"
+    },
+    {
+      "pos": "n.",
+      "w": "excuse",
+      "p": "/ɪkˈskjuːs/",
+      "m": "借口"
+    },
+    {
+      "pos": "adj.",
+      "w": "excusable",
+      "p": "/ɪkˈskjuːzəbl/",
+      "m": "可原谅的"
+    },
+    {
+      "pos": "v.",
+      "w": "apologize",
+      "p": "/əˈpɒlədʒaɪz/",
+      "m": "道歉"
+    },
+    {
+      "pos": "n.",
+      "w": "apology",
+      "p": "/əˈpɒlədʒi/",
+      "m": "歉意"
+    },
+    {
+      "pos": "v.",
+      "w": "forgive",
+      "p": "/fəˈɡɪv/",
+      "m": "原谅"
+    },
+    {
+      "pos": "n.",
+      "w": "pardon",
+      "p": "/ˈpɑːdn/",
+      "m": "宽恕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make an excuse",
+      "meaning": "找借口"
+    },
+    {
+      "pattern": "excuse me",
+      "meaning": "劳驾；对不起"
+    },
+    {
+      "pattern": "a poor excuse",
+      "meaning": "站不住脚的借口"
+    },
+    {
+      "pattern": "excuse somebody for",
+      "meaning": "原谅某人某事"
+    },
+    {
+      "pattern": "without excuse",
+      "meaning": "毫无理由"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} me, could you tell me the way?",
+      "cn": "劳驾，能告诉我怎么走吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made an {{w}} and left the table early.",
+      "cn": "他找了个借口提前离席。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nothing can {{w}} treating a friend like that.",
+      "cn": "那样对待朋友，任何理由都开脱不了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d herself and slipped out of the room.",
+      "cn": "她道了声歉就溜出房间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "excuse me 用于搭话",
+      "text": "道歉该用 sorry。",
+      "wrong": "Excuse me, I am late. 表道歉",
+      "right": "Sorry, I am late."
+    },
+    {
+      "tip": "名动同形不同音",
+      "text": "动词 /ɪkˈskjuːz/，名词 /ɪkˈskjuːs/。",
+      "wrong": "/ɪkˈskjuːz/ 作名词",
+      "right": "/ɪkˈskjuːs/ 作名词"
+    },
+    {
+      "tip": "\"找借口\"用 make",
+      "text": "不用 take。",
+      "wrong": "take an excuse",
+      "right": "make an excuse"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "excuse",
+        "借口；原谅",
+        "a poor excuse"
+      ],
+      [
+        "reason",
+        "原因",
+        "the reason for it"
+      ],
+      [
+        "apology",
+        "道歉",
+        "a written apology"
+      ],
+      [
+        "pretext",
+        "托词（正式）",
+        "a pretext for war"
+      ],
+      [
+        "forgive",
+        "原谅（内心）",
+        "forgive a friend"
+      ]
+    ],
+    "chant": "借口 excuse，原因 reason，道歉 apology，托词 pretext。"
+  },
+  "fills": [
+    {
+      "sentence": "___ me, could you tell me the way?",
+      "answer": "Excuse",
+      "hint": "劳驾"
+    },
+    {
+      "sentence": "He made an ___ and left the table early.",
+      "answer": "excuse",
+      "hint": "借口"
+    },
+    {
+      "sentence": "Nothing can ___ treating a friend like that.",
+      "answer": "excuse",
+      "hint": "开脱"
+    },
+    {
+      "sentence": "She ___d herself and slipped out of the room.",
+      "answer": "excuse",
+      "hint": "道歉"
+    },
+    {
+      "sentence": "Stop making ___s and finish your work.",
+      "answer": "excuse",
+      "hint": "借口"
+    }
+  ],
+  "review": [
+    "复述餐厅门边那人的画面",
+    "excuse me 是搭话不是道歉",
+    "名动同形不同音",
+    "区分 excuse / reason"
+  ],
+  "writeSample": "He made an {{w}} and left the table early."
+}

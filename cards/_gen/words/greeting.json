@@ -1,0 +1,210 @@
+{
+  "word": "greeting",
+  "ipaUK": "ˈɡriːtɪŋ",
+  "ipaUS": "ˈɡriːtɪŋ",
+  "pos": "n.",
+  "gloss": "问候 · 招呼",
+  "skin": {
+    "name": "问候",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "greeting < greet（问候）+ -ing；greet < 古英语 gretan（相遇说话）",
+    "origin": "迎面碰上时那几句话",
+    "sense": "画面里他捧着花站在门口"
+  },
+  "scene": {
+    "main": "门口一个男人手捧一束花站着，门内一位女子转过身来，门外有绿植和石阶，光从侧面照进来",
+    "sub": "迎面碰上时那几句话",
+    "template": "greeting",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "greeting",
+      "p": "/ˈɡriːtɪŋ/",
+      "m": "问候"
+    },
+    {
+      "pos": "v.",
+      "w": "greet",
+      "p": "/ɡriːt/",
+      "m": "问候"
+    },
+    {
+      "pos": "n.",
+      "w": "hello",
+      "p": "/həˈləʊ/",
+      "m": "你好"
+    },
+    {
+      "pos": "n.",
+      "w": "welcome",
+      "p": "/ˈwelkəm/",
+      "m": "欢迎"
+    },
+    {
+      "pos": "n.",
+      "w": "farewell",
+      "p": "/ˌfeəˈwel/",
+      "m": "告别"
+    },
+    {
+      "pos": "n.",
+      "w": "salute",
+      "p": "/səˈluːt/",
+      "m": "敬礼"
+    },
+    {
+      "pos": "n.",
+      "w": "bow",
+      "p": "/baʊ/",
+      "m": "鞠躬"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a warm greeting",
+      "meaning": "热情的问候"
+    },
+    {
+      "pattern": "exchange greetings",
+      "meaning": "互相问候"
+    },
+    {
+      "pattern": "greeting card",
+      "meaning": "贺卡"
+    },
+    {
+      "pattern": "a greeting from",
+      "meaning": "来自…的问候"
+    },
+    {
+      "pattern": "nod a greeting",
+      "meaning": "点头致意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He waved a friendly {{w}} from across the road.",
+      "cn": "他在路那边友好地挥手打了个招呼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please send my {{w}}s to your family.",
+      "cn": "请代我向你家人问好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She answered the phone with a cheerful {{w}}.",
+      "cn": "她接电话时愉快地问了声好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They exchanged {{w}}s and sat down to talk.",
+      "cn": "他们互相问了好，坐下来聊天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "greeting 可数",
+      "text": "复数 greetings。",
+      "wrong": "much greeting",
+      "right": "many greetings"
+    },
+    {
+      "tip": "\"致以问候\"用 send greetings to",
+      "text": "不接 for。",
+      "wrong": "greetings for your family",
+      "right": "greetings to your family"
+    },
+    {
+      "tip": "greet 是动词",
+      "text": "greeting 是名词。",
+      "wrong": "greeting him 表动词",
+      "right": "greet him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "greeting",
+        "问候",
+        "a warm greeting"
+      ],
+      [
+        "welcome",
+        "欢迎",
+        "a warm welcome"
+      ],
+      [
+        "farewell",
+        "告别",
+        "a farewell party"
+      ],
+      [
+        "salute",
+        "敬礼",
+        "a military salute"
+      ],
+      [
+        "bow",
+        "鞠躬",
+        "a deep bow"
+      ]
+    ],
+    "chant": "问候 greeting，欢迎 welcome，告别 farewell，敬礼 salute。"
+  },
+  "fills": [
+    {
+      "sentence": "He waved a friendly ___ from across the road.",
+      "answer": "greeting",
+      "hint": "招呼"
+    },
+    {
+      "sentence": "Please send my ___s to your family.",
+      "answer": "greeting",
+      "hint": "问候"
+    },
+    {
+      "sentence": "She answered the phone with a cheerful ___.",
+      "answer": "greeting",
+      "hint": "问候"
+    },
+    {
+      "sentence": "They exchanged ___s and sat down to talk.",
+      "answer": "greeting",
+      "hint": "问候"
+    },
+    {
+      "sentence": "A simple ___ can make a stranger feel welcome.",
+      "answer": "greeting",
+      "hint": "问候"
+    }
+  ],
+  "review": [
+    "复述捧花站在门口的男人",
+    "greetings 复数表问好",
+    "greet 是动词",
+    "区分 greeting / welcome"
+  ],
+  "writeSample": "Please send my {{w}}s to your family at home."
+}

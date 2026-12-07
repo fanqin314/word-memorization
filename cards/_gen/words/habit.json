@@ -1,0 +1,210 @@
+{
+  "word": "habit",
+  "ipaUK": "ˈhæbɪt",
+  "ipaUS": "ˈhæbɪt",
+  "pos": "n.",
+  "gloss": "习惯",
+  "skin": {
+    "name": "习惯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "habit < 拉丁 habitus（持有、状态）< habere（持有）",
+    "origin": "反复做而留在身上的状态",
+    "sense": "画面里她站在水池边刷牙"
+  },
+  "scene": {
+    "main": "厨房水池边一位女子站着，手里拿着牙刷正在刷牙，面前有一面镜子和水龙头，旁边放着绿植和陶罐",
+    "sub": "反复做而留在身上的状态",
+    "template": "habit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "habit",
+      "p": "/ˈhæbɪt/",
+      "m": "习惯"
+    },
+    {
+      "pos": "adj.",
+      "w": "habitual",
+      "p": "/həˈbɪtʃuəl/",
+      "m": "习惯性的"
+    },
+    {
+      "pos": "adv.",
+      "w": "habitually",
+      "p": "/həˈbɪtʃuəli/",
+      "m": "习惯性地"
+    },
+    {
+      "pos": "n.",
+      "w": "custom",
+      "p": "/ˈkʌstəm/",
+      "m": "习俗"
+    },
+    {
+      "pos": "n.",
+      "w": "routine",
+      "p": "/ruːˈtiːn/",
+      "m": "常规"
+    },
+    {
+      "pos": "v.",
+      "w": "quit",
+      "p": "/kwɪt/",
+      "m": "戒掉"
+    },
+    {
+      "pos": "adj.",
+      "w": "addicted",
+      "p": "/əˈdɪktɪd/",
+      "m": "上瘾的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "form a habit",
+      "meaning": "养成习惯"
+    },
+    {
+      "pattern": "break a habit",
+      "meaning": "改掉习惯"
+    },
+    {
+      "pattern": "out of habit",
+      "meaning": "出于习惯"
+    },
+    {
+      "pattern": "eating habits",
+      "meaning": "饮食习惯"
+    },
+    {
+      "pattern": "be in the habit of",
+      "meaning": "有…的习惯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading before bed is a good {{w}} to build.",
+      "cn": "睡前阅读是个值得养成的好习惯。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He smoked out of {{w}}, not because he enjoyed it.",
+      "cn": "他抽烟是出于习惯，不是喜欢。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is hard to break the {{w}} of checking your phone.",
+      "cn": "看手机的习惯很难改。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Poor eating {{w}}s cause many health problems.",
+      "cn": "不良饮食习惯造成很多健康问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "habit 可数",
+      "text": "复数 habits。",
+      "wrong": "much habit",
+      "right": "many habits"
+    },
+    {
+      "tip": "\"养成习惯\"用 form",
+      "text": "也可 develop。",
+      "wrong": "make a habit 表养成（可）",
+      "right": "form a habit"
+    },
+    {
+      "tip": "custom 指社会习俗",
+      "text": "habit 指个人习惯。",
+      "wrong": "a social habit 表习俗",
+      "right": "a social custom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "habit",
+        "习惯（个人）",
+        "a good habit"
+      ],
+      [
+        "custom",
+        "习俗（社会）",
+        "a local custom"
+      ],
+      [
+        "routine",
+        "常规（固定流程）",
+        "the morning routine"
+      ],
+      [
+        "practice",
+        "做法；练习",
+        "common practice"
+      ],
+      [
+        "tendency",
+        "倾向",
+        "a tendency to worry"
+      ]
+    ],
+    "chant": "习惯 habit，习俗 custom，常规 routine，倾向 tendency。"
+  },
+  "fills": [
+    {
+      "sentence": "Reading before bed is a good ___ to build.",
+      "answer": "habit",
+      "hint": "习惯"
+    },
+    {
+      "sentence": "He smoked out of ___, not because he enjoyed it.",
+      "answer": "habit",
+      "hint": "习惯"
+    },
+    {
+      "sentence": "It is hard to break the ___ of checking your phone.",
+      "answer": "habit",
+      "hint": "习惯"
+    },
+    {
+      "sentence": "Poor eating ___s cause many health problems.",
+      "answer": "habit",
+      "hint": "习惯"
+    },
+    {
+      "sentence": "She is in the ___ of walking to work.",
+      "answer": "habit",
+      "hint": "习惯"
+    }
+  ],
+  "review": [
+    "复述水池边刷牙的女子",
+    "habit 可数",
+    "form / break a habit",
+    "区分 habit / custom"
+  ],
+  "writeSample": "Reading before bed is a good {{w}} to build."
+}

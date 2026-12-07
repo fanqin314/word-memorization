@@ -1,0 +1,210 @@
+{
+  "word": "insect",
+  "ipaUK": "ˈɪnsekt",
+  "ipaUS": "ˈɪnsekt",
+  "pos": "n.",
+  "gloss": "昆虫",
+  "skin": {
+    "name": "昆虫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "insect < 拉丁 in-（入）+ secare（切）",
+    "origin": "身体被切成几节的小东西",
+    "sense": "画面里女孩凑近看叶子上的虫"
+  },
+  "scene": {
+    "main": "一个女孩俯身凑近一片宽大的树叶，叶面上停着一只带斑点的甲虫，她睁大眼睛看着，背景是水边和芦苇",
+    "sub": "身体被切成几节的小东西",
+    "template": "insect",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "insect",
+      "p": "/ˈɪnsekt/",
+      "m": "昆虫"
+    },
+    {
+      "pos": "n.",
+      "w": "bug",
+      "p": "/bʌɡ/",
+      "m": "虫子"
+    },
+    {
+      "pos": "n.",
+      "w": "beetle",
+      "p": "/ˈbiːtl/",
+      "m": "甲虫"
+    },
+    {
+      "pos": "n.",
+      "w": "butterfly",
+      "p": "/ˈbʌtəflaɪ/",
+      "m": "蝴蝶"
+    },
+    {
+      "pos": "n.",
+      "w": "ant",
+      "p": "/ænt/",
+      "m": "蚂蚁"
+    },
+    {
+      "pos": "n.",
+      "w": "spider",
+      "p": "/ˈspaɪdə/",
+      "m": "蜘蛛"
+    },
+    {
+      "pos": "n.",
+      "w": "worm",
+      "p": "/wɜːm/",
+      "m": "蠕虫"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "insect bite",
+      "meaning": "虫咬"
+    },
+    {
+      "pattern": "insect repellent",
+      "meaning": "驱虫剂"
+    },
+    {
+      "pattern": "a harmful insect",
+      "meaning": "害虫"
+    },
+    {
+      "pattern": "insect species",
+      "meaning": "昆虫种类"
+    },
+    {
+      "pattern": "insects swarm",
+      "meaning": "昆虫成群"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bees and ants are {{w}}s that live in groups.",
+      "cn": "蜜蜂和蚂蚁是群居昆虫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many birds feed on {{w}}s in summer.",
+      "cn": "许多鸟夏天以昆虫为食。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Bring {{w}} repellent for the forest walk.",
+      "cn": "去林子里走要带驱虫剂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The number of {{w}} species is falling fast.",
+      "cn": "昆虫种类数量正快速下降。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "蜘蛛不是 insect",
+      "text": "spider 属蛛形纲。",
+      "wrong": "a spider is an insect",
+      "right": "a spider is not an insect"
+    },
+    {
+      "tip": "insect 可数",
+      "text": "复数 insects。",
+      "wrong": "much insect",
+      "right": "many insects"
+    },
+    {
+      "tip": "insect 是昆虫总称",
+      "text": "bug 更口语。",
+      "wrong": "insect 表所有小虫",
+      "right": "insect 指六足昆虫"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "insect",
+        "昆虫（六足）",
+        "a flying insect"
+      ],
+      [
+        "bug",
+        "虫子（口语）",
+        "a tiny bug"
+      ],
+      [
+        "beetle",
+        "甲虫",
+        "a black beetle"
+      ],
+      [
+        "spider",
+        "蜘蛛",
+        "a large spider"
+      ],
+      [
+        "worm",
+        "蠕虫",
+        "an earthworm"
+      ]
+    ],
+    "chant": "昆虫 insect，虫子 bug，甲虫 beetle，蜘蛛 spider。"
+  },
+  "fills": [
+    {
+      "sentence": "Bees and ants are ___s that live in groups.",
+      "answer": "insect",
+      "hint": "昆虫"
+    },
+    {
+      "sentence": "Many birds feed on ___s in summer.",
+      "answer": "insect",
+      "hint": "昆虫"
+    },
+    {
+      "sentence": "Bring ___ repellent for the forest walk.",
+      "answer": "insect",
+      "hint": "驱虫"
+    },
+    {
+      "sentence": "The number of ___ species is falling fast.",
+      "answer": "insect",
+      "hint": "昆虫"
+    },
+    {
+      "sentence": "A small ___ crawled across the leaf.",
+      "answer": "insect",
+      "hint": "昆虫"
+    }
+  ],
+  "review": [
+    "复述女孩看叶上甲虫的画面",
+    "insect 六足，蜘蛛不算",
+    "复数 insects",
+    "区分 insect / bug"
+  ],
+  "writeSample": "Bees and ants are {{w}}s that live in groups."
+}

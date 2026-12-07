@@ -1,0 +1,210 @@
+{
+  "word": "jazz",
+  "ipaUK": "dʒæz",
+  "ipaUS": "dʒæz",
+  "pos": "n.",
+  "gloss": "爵士乐",
+  "skin": {
+    "name": "爵士乐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "jazz 美式俚语，20 世纪初出现，确切来源不明",
+    "origin": "让人坐不住想跟着晃的调子",
+    "sense": "画面里乐队在舞台吹萨克斯"
+  },
+  "scene": {
+    "main": "昏暗的俱乐部里一支乐队在舞台上演奏，前景一名乐手吹着萨克斯，后面有贝斯和鼓，台下观众坐着听，灯光偏暖",
+    "sub": "让人坐不住想跟着晃的调子",
+    "template": "jazz",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "jazz",
+      "p": "/dʒæz/",
+      "m": "爵士乐"
+    },
+    {
+      "pos": "n.",
+      "w": "blues",
+      "p": "/bluːz/",
+      "m": "布鲁斯"
+    },
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "乐队"
+    },
+    {
+      "pos": "n.",
+      "w": "saxophone",
+      "p": "/ˈsæksəfəʊn/",
+      "m": "萨克斯"
+    },
+    {
+      "pos": "n.",
+      "w": "rhythm",
+      "p": "/ˈrɪðəm/",
+      "m": "节奏"
+    },
+    {
+      "pos": "n.",
+      "w": "melody",
+      "p": "/ˈmelədi/",
+      "m": "旋律"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "jazz music",
+      "meaning": "爵士乐"
+    },
+    {
+      "pattern": "a jazz band",
+      "meaning": "爵士乐队"
+    },
+    {
+      "pattern": "jazz club",
+      "meaning": "爵士俱乐部"
+    },
+    {
+      "pattern": "free jazz",
+      "meaning": "自由爵士"
+    },
+    {
+      "pattern": "all that jazz",
+      "meaning": "诸如此类（口语）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bar plays {{w}} every Friday night.",
+      "cn": "这家酒吧每周五晚放爵士乐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} began in New Orleans over a century ago.",
+      "cn": "爵士乐一个多世纪前起源于新奥尔良。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you like {{w}} or classical music?",
+      "cn": "你喜欢爵士还是古典？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} band played until midnight.",
+      "cn": "爵士乐队一直演奏到午夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "jazz 不可数",
+      "text": "不说 a jazz。",
+      "wrong": "a jazz",
+      "right": "jazz"
+    },
+    {
+      "tip": "\"爵士乐\"不是 jazz music 才行",
+      "text": "两者都可。",
+      "wrong": "jazz song 表爵士乐（可）",
+      "right": "jazz"
+    },
+    {
+      "tip": "jazz 也指\"诸如此类\"",
+      "text": "and all that jazz。",
+      "wrong": "jazz 只指音乐",
+      "right": "jazz 也指诸如此类"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "jazz",
+        "爵士乐",
+        "a jazz band"
+      ],
+      [
+        "blues",
+        "布鲁斯",
+        "the blues"
+      ],
+      [
+        "rock",
+        "摇滚",
+        "rock music"
+      ],
+      [
+        "classical",
+        "古典",
+        "classical music"
+      ],
+      [
+        "folk",
+        "民谣",
+        "folk songs"
+      ]
+    ],
+    "chant": "爵士 jazz，布鲁斯 blues，摇滚 rock，民谣 folk。"
+  },
+  "fills": [
+    {
+      "sentence": "The bar plays ___ every Friday night.",
+      "answer": "jazz",
+      "hint": "爵士乐"
+    },
+    {
+      "sentence": "___ began in New Orleans over a century ago.",
+      "answer": "Jazz",
+      "hint": "爵士乐"
+    },
+    {
+      "sentence": "Do you like ___ or classical music?",
+      "answer": "jazz",
+      "hint": "爵士"
+    },
+    {
+      "sentence": "The ___ band played until midnight.",
+      "answer": "jazz",
+      "hint": "爵士"
+    },
+    {
+      "sentence": "He learned to play ___ on an old piano.",
+      "answer": "jazz",
+      "hint": "爵士乐"
+    }
+  ],
+  "review": [
+    "复述俱乐部吹萨克斯的乐手",
+    "jazz 不可数",
+    "jazz band 爵士乐队",
+    "区分 jazz / blues"
+  ],
+  "writeSample": "The bar plays {{w}} every Friday night."
+}

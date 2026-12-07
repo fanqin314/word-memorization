@@ -1,0 +1,210 @@
+{
+  "word": "flag",
+  "ipaUK": "flæɡ",
+  "ipaUS": "flæɡ",
+  "pos": "n. · v.",
+  "gloss": "旗帜 · 标记",
+  "skin": {
+    "name": "旗",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "flag 中古英语 flagge（飘动的布）",
+    "origin": "挂起来让人看见的那块布",
+    "sense": "画面里旗杆上大旗迎风"
+  },
+  "scene": {
+    "main": "一根高旗杆立在空地上，一面蓝白红横条纹的大旗迎风展开，背景是低矮建筑和晴空，旗面被风吹得鼓起",
+    "sub": "挂起来让人看见的那块布",
+    "template": "flag",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "flag",
+      "p": "/flæɡ/",
+      "m": "旗帜"
+    },
+    {
+      "pos": "v.",
+      "w": "flag",
+      "p": "/flæɡ/",
+      "m": "打旗号；变弱"
+    },
+    {
+      "pos": "n.",
+      "w": "banner",
+      "p": "/ˈbænə/",
+      "m": "横幅"
+    },
+    {
+      "pos": "n.",
+      "w": "standard",
+      "p": "/ˈstændəd/",
+      "m": "军旗；标准"
+    },
+    {
+      "pos": "n.",
+      "w": "pennant",
+      "p": "/ˈpenənt/",
+      "m": "三角旗"
+    },
+    {
+      "pos": "v.",
+      "w": "signal",
+      "p": "/ˈsɪɡnəl/",
+      "m": "示意"
+    },
+    {
+      "pos": "adj.",
+      "w": "national",
+      "p": "/ˈnæʃnəl/",
+      "m": "国家的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "raise the flag",
+      "meaning": "升旗"
+    },
+    {
+      "pattern": "national flag",
+      "meaning": "国旗"
+    },
+    {
+      "pattern": "flag down",
+      "meaning": "招手拦下"
+    },
+    {
+      "pattern": "the flag is up",
+      "meaning": "旗帜升起"
+    },
+    {
+      "pattern": "wave a flag",
+      "meaning": "挥旗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The national {{w}} flies above the school gate.",
+      "cn": "国旗在学校大门上方飘扬。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ged down a taxi in the rain.",
+      "cn": "他在雨里拦下一辆出租车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Athletes carried their {{w}} into the stadium.",
+      "cn": "运动员举着旗帜走进体育场。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A red {{w}} marks the dangerous part of the beach.",
+      "cn": "红旗标出了海滩的危险区。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "flag 可数",
+      "text": "复数 flags。",
+      "wrong": "much flag",
+      "right": "many flags"
+    },
+    {
+      "tip": "\"升旗\"用 raise",
+      "text": "不用 rise a flag。",
+      "wrong": "rise the flag",
+      "right": "raise the flag"
+    },
+    {
+      "tip": "flag down 是\"拦车\"",
+      "text": "不是把旗放倒。",
+      "wrong": "flag down 表降旗",
+      "right": "flag down 表拦下"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "flag",
+        "旗帜",
+        "the national flag"
+      ],
+      [
+        "banner",
+        "横幅",
+        "a long banner"
+      ],
+      [
+        "standard",
+        "军旗",
+        "the royal standard"
+      ],
+      [
+        "pennant",
+        "三角旗",
+        "a team pennant"
+      ],
+      [
+        "sign",
+        "牌子",
+        "a road sign"
+      ]
+    ],
+    "chant": "旗帜 flag，横幅 banner，军旗 standard，牌子 sign。"
+  },
+  "fills": [
+    {
+      "sentence": "The national ___ flies above the school gate.",
+      "answer": "flag",
+      "hint": "国旗"
+    },
+    {
+      "sentence": "He ___ged down a taxi in the rain.",
+      "answer": "flag",
+      "hint": "拦下"
+    },
+    {
+      "sentence": "Athletes carried their ___ into the stadium.",
+      "answer": "flag",
+      "hint": "旗帜"
+    },
+    {
+      "sentence": "A red ___ marks the dangerous part of the beach.",
+      "answer": "flag",
+      "hint": "旗"
+    },
+    {
+      "sentence": "They ___ged the ship as it entered the harbour.",
+      "answer": "flag",
+      "hint": "打旗号"
+    }
+  ],
+  "review": [
+    "复述旗杆上的条纹旗",
+    "raise the flag 升旗",
+    "flag down 拦车",
+    "区分 flag / banner"
+  ],
+  "writeSample": "The national {{w}} flies above the school gate."
+}

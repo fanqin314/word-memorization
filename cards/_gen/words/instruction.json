@@ -1,0 +1,210 @@
+{
+  "word": "instruction",
+  "ipaUK": "ɪnˈstrʌkʃn",
+  "ipaUS": "ɪnˈstrʌkʃn",
+  "pos": "n.",
+  "gloss": "说明 · 指示 · 教学",
+  "skin": {
+    "name": "说明 · 指导",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "instruction < in-（向）+ struere（堆建）",
+    "origin": "一层层搭起来的说明",
+    "sense": "画面里母女照着做一起揉面"
+  },
+  "scene": {
+    "main": "厨房里一位母亲和女儿并排站在桌前一起揉面团，两人动作一致，桌上摆着面粉和搅拌碗，架上有陶罐和绿植",
+    "sub": "一层层搭起来的说明",
+    "template": "instruction",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "instruction",
+      "p": "/ɪnˈstrʌkʃn/",
+      "m": "说明；指导"
+    },
+    {
+      "pos": "v.",
+      "w": "instruct",
+      "p": "/ɪnˈstrʌkt/",
+      "m": "指示；教授"
+    },
+    {
+      "pos": "n.",
+      "w": "instructor",
+      "p": "/ɪnˈstrʌktə/",
+      "m": "教练；讲师"
+    },
+    {
+      "pos": "adj.",
+      "w": "instructive",
+      "p": "/ɪnˈstrʌktɪv/",
+      "m": "有教育意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向；指示"
+    },
+    {
+      "pos": "n.",
+      "w": "manual",
+      "p": "/ˈmænjuəl/",
+      "m": "手册"
+    },
+    {
+      "pos": "v.",
+      "w": "teach",
+      "p": "/tiːtʃ/",
+      "m": "教"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "follow the instructions",
+      "meaning": "按说明做"
+    },
+    {
+      "pattern": "clear instructions",
+      "meaning": "清楚的说明"
+    },
+    {
+      "pattern": "instructions for use",
+      "meaning": "使用说明"
+    },
+    {
+      "pattern": "under instruction",
+      "meaning": "按指示"
+    },
+    {
+      "pattern": "give instructions",
+      "meaning": "下指示"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Read the {{w}}s before you use the machine.",
+      "cn": "用机器前先读说明。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The teacher gave clear {{w}}s for the task.",
+      "cn": "老师把任务要求讲得很清楚。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I followed the {{w}}s but it still did not work.",
+      "cn": "我照说明做了，可还是不行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Swimming {{w}} is given every Saturday morning.",
+      "cn": "游泳课每周六上午上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "instruction 指说明常用复数",
+      "text": "instructions。",
+      "wrong": "an instruction manual 表手册（正确）",
+      "right": "instructions"
+    },
+    {
+      "tip": "instruct 是动词",
+      "text": "instruction 是名词。",
+      "wrong": "instruction him to go",
+      "right": "instruct him to go"
+    },
+    {
+      "tip": "\"按说明\"用 follow",
+      "text": "不用 do。",
+      "wrong": "do the instructions",
+      "right": "follow the instructions"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "instruction",
+        "说明；指导",
+        "follow the instructions"
+      ],
+      [
+        "direction",
+        "方向；指示",
+        "ask for directions"
+      ],
+      [
+        "manual",
+        "手册",
+        "a user manual"
+      ],
+      [
+        "guidance",
+        "指导（抽象）",
+        "career guidance"
+      ],
+      [
+        "order",
+        "命令",
+        "give an order"
+      ]
+    ],
+    "chant": "说明 instruction，指示 direction，手册 manual，命令 order。"
+  },
+  "fills": [
+    {
+      "sentence": "Read the ___s before you use the machine.",
+      "answer": "instruction",
+      "hint": "说明"
+    },
+    {
+      "sentence": "The teacher gave clear ___s for the task.",
+      "answer": "instruction",
+      "hint": "说明"
+    },
+    {
+      "sentence": "I followed the ___s but it still did not work.",
+      "answer": "instruction",
+      "hint": "说明"
+    },
+    {
+      "sentence": "Swimming ___ is given every Saturday morning.",
+      "answer": "instruction",
+      "hint": "教学"
+    },
+    {
+      "sentence": "She gave ___s to the driver in a low voice.",
+      "answer": "instruction",
+      "hint": "指示"
+    }
+  ],
+  "review": [
+    "复述母女一起揉面的画面",
+    "instructions 常用复数",
+    "follow the instructions",
+    "区分 instruction / direction"
+  ],
+  "writeSample": "Read the {{w}}s before you use the machine."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "hurry",
+  "ipaUK": "ˈhʌri",
+  "ipaUS": "ˈhɜːri",
+  "pos": "v. · n.",
+  "gloss": "赶快 · 匆忙",
+  "skin": {
+    "name": "匆忙 · 赶快",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "hurry 中古英语 horien，拟匆忙的脚步声",
+    "origin": "脚底下赶起来",
+    "sense": "画面里有人背着包跑向公交"
+  },
+  "scene": {
+    "main": "街道上一辆公交车停靠在站台，一个人背着包快步跑向车门，路面泛着光，远处是建筑和树",
+    "sub": "脚底下赶起来",
+    "template": "hurry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "hurry",
+      "p": "/ˈhʌri/",
+      "m": "赶快"
+    },
+    {
+      "pos": "n.",
+      "w": "hurry",
+      "p": "/ˈhʌri/",
+      "m": "匆忙"
+    },
+    {
+      "pos": "adj.",
+      "w": "hurried",
+      "p": "/ˈhʌrid/",
+      "m": "匆忙的"
+    },
+    {
+      "pos": "adv.",
+      "w": "hurriedly",
+      "p": "/ˈhʌrɪdli/",
+      "m": "匆忙地"
+    },
+    {
+      "pos": "v.",
+      "w": "rush",
+      "p": "/rʌʃ/",
+      "m": "冲"
+    },
+    {
+      "pos": "n.",
+      "w": "haste",
+      "p": "/heɪst/",
+      "m": "急速"
+    },
+    {
+      "pos": "adj.",
+      "w": "slow",
+      "p": "/sləʊ/",
+      "m": "慢的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hurry up",
+      "meaning": "快点"
+    },
+    {
+      "pattern": "in a hurry",
+      "meaning": "匆忙地"
+    },
+    {
+      "pattern": "hurry home",
+      "meaning": "赶回家"
+    },
+    {
+      "pattern": "no hurry",
+      "meaning": "不着急"
+    },
+    {
+      "pattern": "hurry somebody",
+      "meaning": "催某人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} up, or we will miss the train.",
+      "cn": "快点，不然要误火车了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She left in a {{w}} and forgot her keys.",
+      "cn": "她匆匆离开，忘了带钥匙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} the children; they need time to think.",
+      "cn": "别催孩子，他们需要时间思考。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is no {{w}}; the shop stays open late.",
+      "cn": "不用急，那家店开得晚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hurry up 是\"快点\"",
+      "text": "不是\"匆忙地\"。",
+      "wrong": "in hurry up",
+      "right": "in a hurry"
+    },
+    {
+      "tip": "hurry 双写 r? 不双写 y 变 i",
+      "text": "hurried / hurrying。",
+      "wrong": "hurryed",
+      "right": "hurried"
+    },
+    {
+      "tip": "\"不着急\"说 no hurry",
+      "text": "不加 a。",
+      "wrong": "no a hurry",
+      "right": "no hurry"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hurry",
+        "赶快（有目的）",
+        "hurry home"
+      ],
+      [
+        "rush",
+        "冲（更快更乱）",
+        "rush to the door"
+      ],
+      [
+        "haste",
+        "急速（书面）",
+        "in haste"
+      ],
+      [
+        "dash",
+        "猛冲",
+        "dash for the bus"
+      ],
+      [
+        "slow",
+        "慢的",
+        "slow down"
+      ]
+    ],
+    "chant": "赶快 hurry，冲 rush，急速 haste，猛冲 dash。"
+  },
+  "fills": [
+    {
+      "sentence": "___ up, or we will miss the train.",
+      "answer": "Hurry",
+      "hint": "快点"
+    },
+    {
+      "sentence": "She left in a ___ and forgot her keys.",
+      "answer": "hurry",
+      "hint": "匆忙"
+    },
+    {
+      "sentence": "Do not ___ the children; they need time to think.",
+      "answer": "hurry",
+      "hint": "催"
+    },
+    {
+      "sentence": "There is no ___; the shop stays open late.",
+      "answer": "hurry",
+      "hint": "急"
+    },
+    {
+      "sentence": "He ___ed to the station without breakfast.",
+      "answer": "hurry",
+      "hint": "赶"
+    }
+  ],
+  "review": [
+    "复述跑向公交的人",
+    "hurry up 快点",
+    "in a hurry 匆忙",
+    "hurried 双写 r? 不，改 y 为 i"
+  ],
+  "writeSample": "Do not {{w}} the children; they need time to think."
+}

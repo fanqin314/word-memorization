@@ -1,0 +1,210 @@
+{
+  "word": "fit",
+  "ipaUK": "fɪt",
+  "ipaUS": "fɪt",
+  "pos": "v. · adj.",
+  "gloss": "合身 · 健康的",
+  "skin": {
+    "name": "合身 · 适合",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "fit 中古英语 fit（相配、恰好）",
+    "origin": "刚好卡进那个尺寸",
+    "sense": "画面里她在镜前试外套"
+  },
+  "scene": {
+    "main": "服装店的镜子前，一位女士抬手整理身上米色外套的衣领，身后衣架上挂着几件衣服，身旁站着一位店员",
+    "sub": "刚好卡进那个尺寸",
+    "template": "fit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fit",
+      "p": "/fɪt/",
+      "m": "合身"
+    },
+    {
+      "pos": "adj.",
+      "w": "fit",
+      "p": "/fɪt/",
+      "m": "健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "fitting",
+      "p": "/ˈfɪtɪŋ/",
+      "m": "试衣；配件"
+    },
+    {
+      "pos": "n.",
+      "w": "fitness",
+      "p": "/ˈfɪtnəs/",
+      "m": "健康"
+    },
+    {
+      "pos": "adj.",
+      "w": "unfit",
+      "p": "/ˌʌnˈfɪt/",
+      "m": "不合适的"
+    },
+    {
+      "pos": "v.",
+      "w": "suit",
+      "p": "/suːt/",
+      "m": "适合"
+    },
+    {
+      "pos": "v.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "相配"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fit well",
+      "meaning": "合身"
+    },
+    {
+      "pattern": "be fit for",
+      "meaning": "适合"
+    },
+    {
+      "pattern": "keep fit",
+      "meaning": "保持健康"
+    },
+    {
+      "pattern": "fit in",
+      "meaning": "融入"
+    },
+    {
+      "pattern": "a good fit",
+      "meaning": "合适的人/物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "These shoes do not {{w}} me; they are too tight.",
+      "cn": "这双鞋不合脚，太紧了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She swims every day to keep {{w}}.",
+      "cn": "她每天游泳保持健康。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He never really {{w}}ted in at the new school.",
+      "cn": "他在新学校一直没真正融入。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The job is a good {{w}} for her skills.",
+      "cn": "这份工作和她的技能很匹配。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fit 双写 t",
+      "text": "fitted / fitting。",
+      "wrong": "fited",
+      "right": "fitted"
+    },
+    {
+      "tip": "fit 指尺寸，suit 指合意",
+      "text": "fit 是合身，suit 是衬人。",
+      "wrong": "This colour fits you 表衬人",
+      "right": "This colour suits you"
+    },
+    {
+      "tip": "keep fit 不加 the",
+      "text": "表保持健康。",
+      "wrong": "keep the fit",
+      "right": "keep fit"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fit",
+        "合身（尺寸）",
+        "the shoes fit"
+      ],
+      [
+        "suit",
+        "适合（合意）",
+        "the colour suits you"
+      ],
+      [
+        "match",
+        "相配",
+        "the tie matches"
+      ],
+      [
+        "suit",
+        "一套西装",
+        "a dark suit"
+      ],
+      [
+        "size",
+        "尺码",
+        "size 40"
+      ]
+    ],
+    "chant": "合身 fit，衬人 suit，相配 match，尺码 size。"
+  },
+  "fills": [
+    {
+      "sentence": "These shoes do not ___ me; they are too tight.",
+      "answer": "fit",
+      "hint": "合脚"
+    },
+    {
+      "sentence": "She swims every day to keep ___.",
+      "answer": "fit",
+      "hint": "健康"
+    },
+    {
+      "sentence": "He never really ___ted in at the new school.",
+      "answer": "fit",
+      "hint": "融入"
+    },
+    {
+      "sentence": "The job is a good ___ for her skills.",
+      "answer": "fit",
+      "hint": "匹配"
+    },
+    {
+      "sentence": "The jacket ___s you perfectly across the shoulders.",
+      "answer": "fit",
+      "hint": "合身"
+    }
+  ],
+  "review": [
+    "复述镜前试衣的画面",
+    "双写 t：fitted",
+    "fit 尺寸 / suit 合意",
+    "keep fit 保持健康"
+  ],
+  "writeSample": "These shoes do not {{w}} me; they are too tight."
+}

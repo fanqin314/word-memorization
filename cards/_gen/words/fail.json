@@ -1,0 +1,210 @@
+{
+  "word": "fail",
+  "ipaUK": "feɪl",
+  "ipaUS": "feɪl",
+  "pos": "v.",
+  "gloss": "失败 · 没做到",
+  "skin": {
+    "name": "失败",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "fail < 拉丁 fallere（失手、欺骗）",
+    "origin": "手滑了没抓住",
+    "sense": "画面里蛋糕塌了人抱着头"
+  },
+  "scene": {
+    "main": "厨房台面一片狼藉，一位女子双手抱头靠在台边，面前那只蛋糕中间塌了下去，旁边散着面粉袋和碗，光线从窗外照进来",
+    "sub": "手滑没抓住的那一下",
+    "template": "fail",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fail",
+      "p": "/feɪl/",
+      "m": "失败"
+    },
+    {
+      "pos": "n.",
+      "w": "failure",
+      "p": "/ˈfeɪljə/",
+      "m": "失败"
+    },
+    {
+      "pos": "n.",
+      "w": "failing",
+      "p": "/ˈfeɪlɪŋ/",
+      "m": "缺点"
+    },
+    {
+      "pos": "adj.",
+      "w": "failed",
+      "p": "/feɪld/",
+      "m": "失败的"
+    },
+    {
+      "pos": "v.",
+      "w": "succeed",
+      "p": "/səkˈsiːd/",
+      "m": "成功"
+    },
+    {
+      "pos": "n.",
+      "w": "success",
+      "p": "/səkˈses/",
+      "m": "成功"
+    },
+    {
+      "pos": "adj.",
+      "w": "unsuccessful",
+      "p": "/ˌʌnsəkˈsesfl/",
+      "m": "不成功的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fail to do",
+      "meaning": "未能做到"
+    },
+    {
+      "pattern": "fail an exam",
+      "meaning": "考试不及格"
+    },
+    {
+      "pattern": "without fail",
+      "meaning": "必定"
+    },
+    {
+      "pattern": "fail in business",
+      "meaning": "生意失败"
+    },
+    {
+      "pattern": "a failed plan",
+      "meaning": "失败的计划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the driving test twice.",
+      "cn": "他驾照考试挂了两次。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "If you never try, you will never {{w}}.",
+      "cn": "不去试，就永远不会失败。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed to hand in the report on time.",
+      "cn": "她没能按时交报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plan {{w}}ed because nobody checked the numbers.",
+      "cn": "计划失败是因为没人核对数字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fail to do 表没做到",
+      "text": "不说 fail doing。",
+      "wrong": "fail doing it",
+      "right": "fail to do it"
+    },
+    {
+      "tip": "名词是 failure",
+      "text": "不是 fail。",
+      "wrong": "a fail of the plan",
+      "right": "the failure of the plan"
+    },
+    {
+      "tip": "考试不及格直接 fail",
+      "text": "不是 fail on。",
+      "wrong": "fail on the exam",
+      "right": "fail the exam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fail",
+        "失败（没达到）",
+        "fail the exam"
+      ],
+      [
+        "lose",
+        "输（对手）",
+        "lose the game"
+      ],
+      [
+        "miss",
+        "错过",
+        "miss the train"
+      ],
+      [
+        "collapse",
+        "崩溃",
+        "the market collapsed"
+      ],
+      [
+        "flop",
+        "彻底失败（口语）",
+        "the film flopped"
+      ]
+    ],
+    "chant": "失败 fail，输掉 lose，错过 miss，崩溃 collapse。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the driving test twice.",
+      "answer": "fail",
+      "hint": "不及格"
+    },
+    {
+      "sentence": "If you never try, you will never ___.",
+      "answer": "fail",
+      "hint": "失败"
+    },
+    {
+      "sentence": "She ___ed to hand in the report on time.",
+      "answer": "fail",
+      "hint": "没能"
+    },
+    {
+      "sentence": "The plan ___ed because nobody checked the numbers.",
+      "answer": "fail",
+      "hint": "失败"
+    },
+    {
+      "sentence": "Do not ___ just because the first try went wrong.",
+      "answer": "fail",
+      "hint": "失败"
+    }
+  ],
+  "review": [
+    "复述塌掉的蛋糕与抱头的人",
+    "fail to do 表没做到",
+    "名词 failure",
+    "区分 fail / lose"
+  ],
+  "writeSample": "If you never try, you will never {{w}} at all."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "fear",
+  "ipaUK": "fɪə",
+  "ipaUS": "fɪr",
+  "pos": "n. · v.",
+  "gloss": "恐惧 · 害怕",
+  "skin": {
+    "name": "害怕",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "fear < 古英语 fær（突然袭击）",
+    "origin": "突然扑上来的那种感觉",
+    "sense": "画面里大人牵着孩子望洞口"
+  },
+  "scene": {
+    "main": "山间一个黑洞洞的岩洞口，一位大人牵着小孩的手站在洞口向里望，两人背对镜头，四周是灰蓝岩壁和远处山影",
+    "sub": "突然扑上来的那种感觉",
+    "template": "fear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fear",
+      "p": "/fɪə/",
+      "m": "恐惧"
+    },
+    {
+      "pos": "v.",
+      "w": "fear",
+      "p": "/fɪə/",
+      "m": "害怕"
+    },
+    {
+      "pos": "adj.",
+      "w": "fearful",
+      "p": "/ˈfɪəfl/",
+      "m": "可怕的；担心的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fearless",
+      "p": "/ˈfɪələs/",
+      "m": "无所畏惧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "afraid",
+      "p": "/əˈfreɪd/",
+      "m": "害怕的"
+    },
+    {
+      "pos": "v.",
+      "w": "frighten",
+      "p": "/ˈfraɪtn/",
+      "m": "使害怕"
+    },
+    {
+      "pos": "v.",
+      "w": "scare",
+      "p": "/skeə/",
+      "m": "使惊恐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fear of heights",
+      "meaning": "恐高"
+    },
+    {
+      "pattern": "for fear of",
+      "meaning": "以免"
+    },
+    {
+      "pattern": "in fear",
+      "meaning": "惊恐地"
+    },
+    {
+      "pattern": "overcome fear",
+      "meaning": "克服恐惧"
+    },
+    {
+      "pattern": "no fear",
+      "meaning": "不怕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many people have a {{w}} of speaking in public.",
+      "cn": "很多人害怕当众讲话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She walked home in {{w}} of the dark street.",
+      "cn": "她提心吊胆地走过黑漆漆的街道回家。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}}; the dog will not bite.",
+      "cn": "别怕，这狗不咬人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stayed silent for {{w}} of saying the wrong thing.",
+      "cn": "他不出声，怕说错话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "afraid 是形容词，要 be afraid",
+      "text": "不能拿 fear 当形容词谓语。",
+      "wrong": "I fear of dogs 表害怕",
+      "right": "I am afraid of dogs"
+    },
+    {
+      "tip": "fear 作动词直接跟宾语",
+      "text": "fear dogs 就够。",
+      "wrong": "I fear of dogs",
+      "right": "I fear dogs"
+    },
+    {
+      "tip": "for fear of 后接动名词",
+      "text": "不接 to do。",
+      "wrong": "for fear to fail",
+      "right": "for fear of failing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fear",
+        "恐惧（名词/动词）",
+        "a fear of heights"
+      ],
+      [
+        "afraid",
+        "害怕的（形容词）",
+        "afraid of dogs"
+      ],
+      [
+        "fright",
+        "惊吓（突然）",
+        "a fright"
+      ],
+      [
+        "terror",
+        "恐怖（极强）",
+        "in terror"
+      ],
+      [
+        "worry",
+        "担心",
+        "worry about money"
+      ]
+    ],
+    "chant": "恐惧 fear，害怕 afraid，惊吓 fright，担心 worry。"
+  },
+  "fills": [
+    {
+      "sentence": "Many people have a ___ of speaking in public.",
+      "answer": "fear",
+      "hint": "恐惧"
+    },
+    {
+      "sentence": "She walked home in ___ of the dark street.",
+      "answer": "fear",
+      "hint": "恐惧"
+    },
+    {
+      "sentence": "Do not ___; the dog will not bite.",
+      "answer": "fear",
+      "hint": "害怕"
+    },
+    {
+      "sentence": "He stayed silent for ___ of saying the wrong thing.",
+      "answer": "fear",
+      "hint": "害怕"
+    },
+    {
+      "sentence": "The child shook with ___ at the sound.",
+      "answer": "fear",
+      "hint": "恐惧"
+    }
+  ],
+  "review": [
+    "复述洞口牵手望进去的画面",
+    "afraid 是形容词",
+    "for fear of + doing",
+    "区分 fear / terror"
+  ],
+  "writeSample": "Many people have a {{w}} of speaking in public."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "fix",
+  "ipaUK": "fɪks",
+  "ipaUS": "fɪks",
+  "pos": "v.",
+  "gloss": "修理 · 固定",
+  "skin": {
+    "name": "修理 · 固定",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "fix < 拉丁 fixus（固定住）",
+    "origin": "把它钉牢不再晃",
+    "sense": "画面里他蹲着修自行车"
+  },
+  "scene": {
+    "main": "户外树旁，一个人蹲着修一辆自行车，后轮被架起，旁边地上放着扳手和零件，远处是田野和低垂的太阳",
+    "sub": "钉牢了不再晃",
+    "template": "fix",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "fix",
+      "p": "/fɪks/",
+      "m": "修理；固定"
+    },
+    {
+      "pos": "adj.",
+      "w": "fixed",
+      "p": "/fɪkst/",
+      "m": "固定的"
+    },
+    {
+      "pos": "n.",
+      "w": "fixture",
+      "p": "/ˈfɪkstʃə/",
+      "m": "固定设施"
+    },
+    {
+      "pos": "v.",
+      "w": "repair",
+      "p": "/rɪˈpeə/",
+      "m": "修理"
+    },
+    {
+      "pos": "v.",
+      "w": "mend",
+      "p": "/mend/",
+      "m": "缝补"
+    },
+    {
+      "pos": "v.",
+      "w": "settle",
+      "p": "/ˈsetl/",
+      "m": "解决"
+    },
+    {
+      "pos": "v.",
+      "w": "arrange",
+      "p": "/əˈreɪndʒ/",
+      "m": "安排"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fix a bike",
+      "meaning": "修自行车"
+    },
+    {
+      "pattern": "fix a date",
+      "meaning": "定日期"
+    },
+    {
+      "pattern": "fix one's eyes on",
+      "meaning": "盯着"
+    },
+    {
+      "pattern": "fix up",
+      "meaning": "安排；修补"
+    },
+    {
+      "pattern": "fix the problem",
+      "meaning": "解决问题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the broken chair in ten minutes.",
+      "cn": "他用十分钟修好了那把坏椅子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}} my bike before Sunday?",
+      "cn": "周日前能把我的自行车修好吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} the date before booking tickets.",
+      "cn": "订票前我们得先把日期定下来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her eyes on the door and waited.",
+      "cn": "她盯着门等着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fix 加 ing 不双写 x",
+      "text": "fixing / fixed。",
+      "wrong": "fixxing",
+      "right": "fixing"
+    },
+    {
+      "tip": "修理英式更常用 repair",
+      "text": "fix 更口语。",
+      "wrong": "fix 只指安装",
+      "right": "fix 也指修理"
+    },
+    {
+      "tip": "fix a date 是\"定下日期\"",
+      "text": "不是改日期。",
+      "wrong": "fix a date 表改正日期",
+      "right": "fix a date 表定下日期"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fix",
+        "修理（口语）",
+        "fix the bike"
+      ],
+      [
+        "repair",
+        "修理（正式）",
+        "repair the road"
+      ],
+      [
+        "mend",
+        "缝补",
+        "mend socks"
+      ],
+      [
+        "install",
+        "安装",
+        "install a fan"
+      ],
+      [
+        "settle",
+        "解决（问题）",
+        "settle a dispute"
+      ]
+    ],
+    "chant": "修理 fix，修复 repair，缝补 mend，安装 install。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the broken chair in ten minutes.",
+      "answer": "fix",
+      "hint": "修好"
+    },
+    {
+      "sentence": "Can you ___ my bike before Sunday?",
+      "answer": "fix",
+      "hint": "修"
+    },
+    {
+      "sentence": "We must ___ the date before booking tickets.",
+      "answer": "fix",
+      "hint": "定下"
+    },
+    {
+      "sentence": "She ___ed her eyes on the door and waited.",
+      "answer": "fix",
+      "hint": "盯住"
+    },
+    {
+      "sentence": "The plumber came to ___ the leaking pipe.",
+      "answer": "fix",
+      "hint": "修理"
+    }
+  ],
+  "review": [
+    "复述树旁修自行车的画面",
+    "fixed / fixing 不双写",
+    "fix a date 定日期",
+    "区分 fix / repair"
+  ],
+  "writeSample": "Can you {{w}} my bike before Sunday morning?"
+}

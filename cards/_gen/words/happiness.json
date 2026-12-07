@@ -1,0 +1,210 @@
+{
+  "word": "happiness",
+  "ipaUK": "ˈhæpinəs",
+  "ipaUS": "ˈhæpinəs",
+  "pos": "n.",
+  "gloss": "幸福 · 快乐",
+  "skin": {
+    "name": "幸福",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "happiness < happy（快乐）+ -ness（状态）< 古诺斯 happ（运气）",
+    "origin": "好运落在身上那种状态",
+    "sense": "画面里一家三口和狗在地毯上玩"
+  },
+  "scene": {
+    "main": "客厅地毯上一家三口坐在一起玩耍，父母和孩子都笑着，孩子手里有玩具，旁边一只小狗趴着，窗外是庭院",
+    "sub": "好运落在身上那种状态",
+    "template": "happiness",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "happiness",
+      "p": "/ˈhæpinəs/",
+      "m": "幸福"
+    },
+    {
+      "pos": "adj.",
+      "w": "happy",
+      "p": "/ˈhæpi/",
+      "m": "快乐的"
+    },
+    {
+      "pos": "adv.",
+      "w": "happily",
+      "p": "/ˈhæpɪli/",
+      "m": "快乐地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unhappy",
+      "p": "/ʌnˈhæpi/",
+      "m": "不快乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "joy",
+      "p": "/dʒɔɪ/",
+      "m": "喜悦"
+    },
+    {
+      "pos": "n.",
+      "w": "delight",
+      "p": "/dɪˈlaɪt/",
+      "m": "愉快"
+    },
+    {
+      "pos": "n.",
+      "w": "sadness",
+      "p": "/ˈsædnəs/",
+      "m": "悲伤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "true happiness",
+      "meaning": "真正的幸福"
+    },
+    {
+      "pattern": "find happiness",
+      "meaning": "找到幸福"
+    },
+    {
+      "pattern": "the pursuit of happiness",
+      "meaning": "对幸福的追求"
+    },
+    {
+      "pattern": "family happiness",
+      "meaning": "家庭幸福"
+    },
+    {
+      "pattern": "bring happiness to",
+      "meaning": "给…带来快乐"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "Money alone does not bring {{w}}.",
+      "cn": "光有钱并不能带来幸福。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her face was full of {{w}} when she heard the news.",
+      "cn": "听到消息她满脸幸福。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I wish you every {{w}} in your new home.",
+      "cn": "祝你在新家一切幸福。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small routines add more {{w}} than big purchases.",
+      "cn": "小小的日常比大笔购物更能增添幸福。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "happiness 不可数",
+      "text": "不说 a happiness。",
+      "wrong": "a happiness",
+      "right": "happiness"
+    },
+    {
+      "tip": "happy 是形容词",
+      "text": "happiness 是名词。",
+      "wrong": "She is happiness",
+      "right": "She is happy"
+    },
+    {
+      "tip": "joy 更强调\"喜悦\"",
+      "text": "happiness 更泛指幸福。",
+      "wrong": "joy 表幸福状态",
+      "right": "happiness 表幸福状态"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "happiness",
+        "幸福（状态）",
+        "family happiness"
+      ],
+      [
+        "joy",
+        "喜悦（强烈）",
+        "tears of joy"
+      ],
+      [
+        "pleasure",
+        "愉快（体验）",
+        "a real pleasure"
+      ],
+      [
+        "delight",
+        "欣喜",
+        "to my delight"
+      ],
+      [
+        "sadness",
+        "悲伤",
+        "a sense of sadness"
+      ]
+    ],
+    "chant": "幸福 happiness，喜悦 joy，愉快 pleasure，悲伤 sadness。"
+  },
+  "fills": [
+    {
+      "sentence": "Money alone does not bring ___.",
+      "answer": "happiness",
+      "hint": "幸福"
+    },
+    {
+      "sentence": "Her face was full of ___ when she heard the news.",
+      "answer": "happiness",
+      "hint": "幸福"
+    },
+    {
+      "sentence": "I wish you every ___ in your new home.",
+      "answer": "happiness",
+      "hint": "幸福"
+    },
+    {
+      "sentence": "Small routines add more ___ than big purchases.",
+      "answer": "happiness",
+      "hint": "幸福"
+    },
+    {
+      "sentence": "The children shouted with ___.",
+      "answer": "happiness",
+      "hint": "快乐"
+    }
+  ],
+  "review": [
+    "复述一家三口和狗的画面",
+    "happiness 不可数",
+    "happy 是形容词",
+    "区分 happiness / joy"
+  ],
+  "writeSample": "Money alone does not bring {{w}} to a family."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "guest",
+  "ipaUK": "ɡest",
+  "ipaUS": "ɡest",
+  "pos": "n.",
+  "gloss": "客人 · 宾客",
+  "skin": {
+    "name": "客人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "guest < 古英语 gæst，与 host（主人）同源，皆为\"外来者\"",
+    "origin": "被请进门的那位",
+    "sense": "画面里他提着箱子站在门外"
+  },
+  "scene": {
+    "main": "门口一位女子站在门内，一个男人提着箱子站在门外台阶上，门外有绿植和石墙，暖光从屋内透出来",
+    "sub": "被请进门的那位",
+    "template": "guest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "n.",
+      "w": "host",
+      "p": "/həʊst/",
+      "m": "主人"
+    },
+    {
+      "pos": "n.",
+      "w": "visitor",
+      "p": "/ˈvɪzɪtə/",
+      "m": "来访者"
+    },
+    {
+      "pos": "n.",
+      "w": "stranger",
+      "p": "/ˈstreɪndʒə/",
+      "m": "陌生人"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "guesthouse",
+      "p": "/ˈɡesthaʊs/",
+      "m": "客栈"
+    },
+    {
+      "pos": "v.",
+      "w": "invite",
+      "p": "/ɪnˈvaɪt/",
+      "m": "邀请"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a guest at the party",
+      "meaning": "聚会上的客人"
+    },
+    {
+      "pattern": "house guest",
+      "meaning": "留宿的客人"
+    },
+    {
+      "pattern": "guest room",
+      "meaning": "客房"
+    },
+    {
+      "pattern": "be my guest",
+      "meaning": "请自便"
+    },
+    {
+      "pattern": "guest list",
+      "meaning": "宾客名单"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had ten {{w}}s for dinner last night.",
+      "cn": "昨晚我们有十位客人来吃饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} was given a small gift at the door.",
+      "cn": "每位客人在门口都收到一份小礼物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Make yourself at home; you are our {{w}}.",
+      "cn": "别拘束，你是我们的客人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel has forty {{w}} rooms on two floors.",
+      "cn": "这家酒店两层共有四十间客房。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "guest 与 host 方向相反",
+      "text": "guest 客人，host 主人。",
+      "wrong": "the guest welcomed us 表主人",
+      "right": "the host welcomed us"
+    },
+    {
+      "tip": "\"请自便\"说 be my guest",
+      "text": "不是 be my guest 表客人",
+      "wrong": "be my guest 表客人",
+      "right": "be my guest 表请自便"
+    },
+    {
+      "tip": "guest 可数",
+      "text": "复数 guests。",
+      "wrong": "much guest",
+      "right": "many guests"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "guest",
+        "客人（被邀请）",
+        "a dinner guest"
+      ],
+      [
+        "host",
+        "主人",
+        "the host of the party"
+      ],
+      [
+        "visitor",
+        "来访者",
+        "a museum visitor"
+      ],
+      [
+        "customer",
+        "顾客",
+        "a regular customer"
+      ],
+      [
+        "stranger",
+        "陌生人",
+        "talk to a stranger"
+      ]
+    ],
+    "chant": "客人 guest，主人 host，来访者 visitor，顾客 customer。"
+  },
+  "fills": [
+    {
+      "sentence": "We had ten ___s for dinner last night.",
+      "answer": "guest",
+      "hint": "客人"
+    },
+    {
+      "sentence": "Every ___ was given a small gift at the door.",
+      "answer": "guest",
+      "hint": "客人"
+    },
+    {
+      "sentence": "Make yourself at home; you are our ___.",
+      "answer": "guest",
+      "hint": "客人"
+    },
+    {
+      "sentence": "The hotel has forty ___ rooms on two floors.",
+      "answer": "guest",
+      "hint": "客房"
+    },
+    {
+      "sentence": "She greeted each ___ with a warm smile.",
+      "answer": "guest",
+      "hint": "客人"
+    }
+  ],
+  "review": [
+    "复述门口提箱的男人",
+    "guest 客 / host 主",
+    "be my guest 请自便",
+    "复数 guests"
+  ],
+  "writeSample": "We had ten {{w}}s for dinner last night."
+}

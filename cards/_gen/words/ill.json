@@ -1,0 +1,210 @@
+{
+  "word": "ill",
+  "ipaUK": "ɪl",
+  "ipaUS": "ɪl",
+  "pos": "adj.",
+  "gloss": "生病的 · 坏的",
+  "skin": {
+    "name": "生病的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "ill < 古诺斯 illr（坏的）",
+    "origin": "身上哪儿都不对劲",
+    "sense": "画面里病人躺床上盖着被子"
+  },
+  "scene": {
+    "main": "卧室床上一个人躺着，脸侧向一边，身上盖着被子，床头柜上放着碗，一只猫趴在被子旁边，窗外透进光",
+    "sub": "身上哪儿都不对劲",
+    "template": "ill",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ill",
+      "p": "/ɪl/",
+      "m": "生病的"
+    },
+    {
+      "pos": "n.",
+      "w": "illness",
+      "p": "/ˈɪlnəs/",
+      "m": "疾病"
+    },
+    {
+      "pos": "adj.",
+      "w": "sick",
+      "p": "/sɪk/",
+      "m": "生病的（美式）"
+    },
+    {
+      "pos": "adj.",
+      "w": "unwell",
+      "p": "/ʌnˈwel/",
+      "m": "不适的"
+    },
+    {
+      "pos": "n.",
+      "w": "disease",
+      "p": "/dɪˈziːz/",
+      "m": "疾病"
+    },
+    {
+      "pos": "adj.",
+      "w": "healthy",
+      "p": "/ˈhelθi/",
+      "m": "健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be ill",
+      "meaning": "生病"
+    },
+    {
+      "pattern": "fall ill",
+      "meaning": "病倒"
+    },
+    {
+      "pattern": "seriously ill",
+      "meaning": "病得很重"
+    },
+    {
+      "pattern": "mentally ill",
+      "meaning": "精神上有病"
+    },
+    {
+      "pattern": "ill health",
+      "meaning": "健康不佳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She was {{w}} and stayed in bed all day.",
+      "cn": "她病了，在床上躺了一天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He fell {{w}} after working without a break.",
+      "cn": "他连续工作不休之后病倒了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Being {{w}} for a week cost him his holiday.",
+      "cn": "病了一周让他泡汤了假期。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} child was taken to hospital at once.",
+      "cn": "那个生病的孩子被立刻送去了医院。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ill 多作表语",
+      "text": "定语用 sick 更常见。",
+      "wrong": "an ill boy",
+      "right": "a sick boy"
+    },
+    {
+      "tip": "英式 ill，美式 sick",
+      "text": "都可表生病。",
+      "wrong": "ill 是美式",
+      "right": "sick 是美式"
+    },
+    {
+      "tip": "ill 也可表\"坏的\"",
+      "text": "ill effects 不良影响。",
+      "wrong": "ill 只表生病",
+      "right": "ill 也表不良"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ill",
+        "生病的（英式）",
+        "fall ill"
+      ],
+      [
+        "sick",
+        "生病的（美式）",
+        "feel sick"
+      ],
+      [
+        "unwell",
+        "不适（委婉）",
+        "slightly unwell"
+      ],
+      [
+        "disease",
+        "疾病（名词）",
+        "heart disease"
+      ],
+      [
+        "patient",
+        "病人",
+        "a patient in bed"
+      ]
+    ],
+    "chant": "生病 ill，美式 sick，不适 unwell，疾病 disease。"
+  },
+  "fills": [
+    {
+      "sentence": "She was ___ and stayed in bed all day.",
+      "answer": "ill",
+      "hint": "生病的"
+    },
+    {
+      "sentence": "He fell ___ after working without a break.",
+      "answer": "ill",
+      "hint": "病"
+    },
+    {
+      "sentence": "Being ___ for a week cost him his holiday.",
+      "answer": "ill",
+      "hint": "病"
+    },
+    {
+      "sentence": "The ___ child was taken to hospital at once.",
+      "answer": "ill",
+      "hint": "生病的"
+    },
+    {
+      "sentence": "He looked ___ and had no appetite.",
+      "answer": "ill",
+      "hint": "不适"
+    }
+  ],
+  "review": [
+    "复述卧床的病人与猫",
+    "ill 多作表语",
+    "美式用 sick",
+    "ill effects 不良影响"
+  ],
+  "writeSample": "He fell {{w}} after working without a break."
+}

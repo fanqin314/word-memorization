@@ -1,0 +1,210 @@
+{
+  "word": "gallery",
+  "ipaUK": "ˈɡæləri",
+  "ipaUS": "ˈɡæləri",
+  "pos": "n.",
+  "gloss": "美术馆 · 画廊",
+  "skin": {
+    "name": "美术馆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "gallery < 中世纪拉丁 galeria（门廊、长廊）",
+    "origin": "沿着长廊一路挂画",
+    "sense": "画面里人们站着看墙上的画"
+  },
+  "scene": {
+    "main": "美术馆大厅里墙上挂着几幅画，几个人站着仰头看画，中间摆着一张长条木凳，地面是灰色石材，光从高窗落下",
+    "sub": "沿着长廊一路挂画",
+    "template": "gallery",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "gallery",
+      "p": "/ˈɡæləri/",
+      "m": "美术馆"
+    },
+    {
+      "pos": "n.",
+      "w": "museum",
+      "p": "/mjuˈziːəm/",
+      "m": "博物馆"
+    },
+    {
+      "pos": "n.",
+      "w": "exhibition",
+      "p": "/ˌeksɪˈbɪʃn/",
+      "m": "展览"
+    },
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "画作"
+    },
+    {
+      "pos": "n.",
+      "w": "artist",
+      "p": "/ˈɑːtɪst/",
+      "m": "艺术家"
+    },
+    {
+      "pos": "n.",
+      "w": "canvas",
+      "p": "/ˈkænvəs/",
+      "m": "画布"
+    },
+    {
+      "pos": "n.",
+      "w": "exhibit",
+      "p": "/ɪɡˈzɪbɪt/",
+      "m": "展品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an art gallery",
+      "meaning": "美术馆"
+    },
+    {
+      "pattern": "a picture gallery",
+      "meaning": "画廊"
+    },
+    {
+      "pattern": "gallery owner",
+      "meaning": "画廊老板"
+    },
+    {
+      "pattern": "visit a gallery",
+      "meaning": "参观美术馆"
+    },
+    {
+      "pattern": "the National Gallery",
+      "meaning": "国家美术馆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We spent the afternoon in an art {{w}}.",
+      "cn": "我们在美术馆待了一下午。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} shows works by young artists.",
+      "cn": "这家画廊展出年轻艺术家的作品。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is the {{w}} open on Mondays?",
+      "cn": "美术馆周一开门吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A small crowd gathered in front of the {{w}}.",
+      "cn": "一小群人聚在画廊门前。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 galleries",
+      "text": "y 变 ies。",
+      "wrong": "gallerys",
+      "right": "galleries"
+    },
+    {
+      "tip": "gallery 指美术馆",
+      "text": "museum 指博物馆。",
+      "wrong": "a history gallery 表历史博物馆",
+      "right": "a history museum"
+    },
+    {
+      "tip": "\"看电影\"不叫 gallery",
+      "text": "画廊只展画。",
+      "wrong": "a film gallery",
+      "right": "a cinema"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "gallery",
+        "美术馆；画廊",
+        "an art gallery"
+      ],
+      [
+        "museum",
+        "博物馆",
+        "a science museum"
+      ],
+      [
+        "exhibition",
+        "展览（活动）",
+        "an art exhibition"
+      ],
+      [
+        "studio",
+        "工作室",
+        "a photo studio"
+      ],
+      [
+        "theatre",
+        "剧院",
+        "a small theatre"
+      ]
+    ],
+    "chant": "画廊 gallery，博物馆 museum，展览 exhibition，工作室 studio。"
+  },
+  "fills": [
+    {
+      "sentence": "We spent the afternoon in an art ___.",
+      "answer": "gallery",
+      "hint": "美术馆"
+    },
+    {
+      "sentence": "The ___ shows works by young artists.",
+      "answer": "gallery",
+      "hint": "画廊"
+    },
+    {
+      "sentence": "Is the ___ open on Mondays?",
+      "answer": "gallery",
+      "hint": "美术馆"
+    },
+    {
+      "sentence": "A small crowd gathered in front of the ___.",
+      "answer": "gallery",
+      "hint": "画廊"
+    },
+    {
+      "sentence": "Her first show opened at a small ___ downtown.",
+      "answer": "gallery",
+      "hint": "画廊"
+    }
+  ],
+  "review": [
+    "复述看画的几个人",
+    "复数 galleries",
+    "gallery 画廊 / museum 博物馆",
+    "区分 gallery / exhibition"
+  ],
+  "writeSample": "We spent the afternoon in an art {{w}} downtown."
+}

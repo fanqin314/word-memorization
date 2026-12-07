@@ -1,0 +1,210 @@
+{
+  "word": "goat",
+  "ipaUK": "ɡəʊt",
+  "ipaUS": "ɡoʊt",
+  "pos": "n.",
+  "gloss": "山羊",
+  "skin": {
+    "name": "山羊",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "goat < 古英语 gat，与\"山羊\"同源",
+    "origin": "爱往高处爬的那个",
+    "sense": "画面里它站在山坡岩石上"
+  },
+  "scene": {
+    "main": "山坡上一只棕色山羊站在岩石上低头吃草，四周是稀疏灌木和裸岩，远处是起伏山峦和晴空",
+    "sub": "爱往高处爬的那个",
+    "template": "goat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "goat",
+      "p": "/ɡəʊt/",
+      "m": "山羊"
+    },
+    {
+      "pos": "n.",
+      "w": "sheep",
+      "p": "/ʃiːp/",
+      "m": "绵羊"
+    },
+    {
+      "pos": "n.",
+      "w": "lamb",
+      "p": "/læm/",
+      "m": "羔羊"
+    },
+    {
+      "pos": "n.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "小山羊"
+    },
+    {
+      "pos": "n.",
+      "w": "horn",
+      "p": "/hɔːn/",
+      "m": "角"
+    },
+    {
+      "pos": "n.",
+      "w": "herd",
+      "p": "/hɜːd/",
+      "m": "兽群"
+    },
+    {
+      "pos": "n.",
+      "w": "farmer",
+      "p": "/ˈfɑːmə/",
+      "m": "农场主"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep goats",
+      "meaning": "养山羊"
+    },
+    {
+      "pattern": "a mountain goat",
+      "meaning": "山地山羊"
+    },
+    {
+      "pattern": "goat cheese",
+      "meaning": "山羊奶酪"
+    },
+    {
+      "pattern": "goat milk",
+      "meaning": "羊奶"
+    },
+    {
+      "pattern": "a herd of goats",
+      "meaning": "一群山羊"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} climbed the steep rock with ease.",
+      "cn": "那只山羊轻松爬上陡岩。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Farmers in the hills keep {{w}}s for milk.",
+      "cn": "山里农民养山羊取奶。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Look at that {{w}} on the roof!",
+      "cn": "看屋顶上那只山羊！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A young {{w}} followed its mother up the path.",
+      "cn": "一只小山羊跟着母羊沿小路上山。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "goat 与 sheep 不同",
+      "text": "sheep 单复数同形。",
+      "wrong": "two sheeps",
+      "right": "two sheep"
+    },
+    {
+      "tip": "goat 可数",
+      "text": "复数 goats。",
+      "wrong": "much goat",
+      "right": "many goats"
+    },
+    {
+      "tip": "小山羊说 kid",
+      "text": "不是 small goat。",
+      "wrong": "a small goat 表小山羊（可）",
+      "right": "a kid"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "goat",
+        "山羊",
+        "a mountain goat"
+      ],
+      [
+        "sheep",
+        "绵羊",
+        "a flock of sheep"
+      ],
+      [
+        "lamb",
+        "羔羊",
+        "roast lamb"
+      ],
+      [
+        "kid",
+        "小山羊",
+        "a young kid"
+      ],
+      [
+        "cattle",
+        "牛（群）",
+        "a herd of cattle"
+      ]
+    ],
+    "chant": "山羊 goat，绵羊 sheep，羔羊 lamb，小山羊 kid。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ climbed the steep rock with ease.",
+      "answer": "goat",
+      "hint": "山羊"
+    },
+    {
+      "sentence": "Farmers in the hills keep ___s for milk.",
+      "answer": "goat",
+      "hint": "山羊"
+    },
+    {
+      "sentence": "Look at that ___ on the roof!",
+      "answer": "goat",
+      "hint": "山羊"
+    },
+    {
+      "sentence": "A young ___ followed its mother up the path.",
+      "answer": "goat",
+      "hint": "山羊"
+    },
+    {
+      "sentence": "The ___ ate every leaf it could reach.",
+      "answer": "goat",
+      "hint": "山羊"
+    }
+  ],
+  "review": [
+    "复述岩石上的山羊",
+    "goat 可数",
+    "sheep 单复数同形",
+    "区分 goat / sheep"
+  ],
+  "writeSample": "The {{w}} climbed the steep rock with ease."
+}

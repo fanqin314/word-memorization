@@ -1,0 +1,210 @@
+{
+  "word": "heating",
+  "ipaUK": "ˈhiːtɪŋ",
+  "ipaUS": "ˈhiːtɪŋ",
+  "pos": "n.",
+  "gloss": "暖气 · 供暖",
+  "skin": {
+    "name": "暖气 · 供暖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "heating < heat（加热）+ -ing",
+    "origin": "让屋子一直暖着的系统",
+    "sense": "画面里男孩蹲在暖气片旁取暖"
+  },
+  "scene": {
+    "main": "室内一个男孩蹲在靠窗的暖气片旁伸手取暖，窗外是积雪的屋顶和树，地板上趴着一只猫，室内暖光",
+    "sub": "让屋子一直暖着的系统",
+    "template": "heating",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "heating",
+      "p": "/ˈhiːtɪŋ/",
+      "m": "暖气"
+    },
+    {
+      "pos": "n.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "热"
+    },
+    {
+      "pos": "n.",
+      "w": "heater",
+      "p": "/ˈhiːtə/",
+      "m": "加热器"
+    },
+    {
+      "pos": "n.",
+      "w": "radiator",
+      "p": "/ˈreɪdieɪtə/",
+      "m": "暖气片"
+    },
+    {
+      "pos": "n.",
+      "w": "boiler",
+      "p": "/ˈbɔɪlə/",
+      "m": "锅炉"
+    },
+    {
+      "pos": "adj.",
+      "w": "central",
+      "p": "/ˈsentrəl/",
+      "m": "中央的"
+    },
+    {
+      "pos": "v.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "使暖和"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "central heating",
+      "meaning": "集中供暖"
+    },
+    {
+      "pattern": "turn on the heating",
+      "meaning": "开暖气"
+    },
+    {
+      "pattern": "heating bill",
+      "meaning": "取暖费"
+    },
+    {
+      "pattern": "heating system",
+      "meaning": "供暖系统"
+    },
+    {
+      "pattern": "underfloor heating",
+      "meaning": "地暖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you turn up the {{w}}? It is freezing.",
+      "cn": "能把暖气开大点吗？冻死了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} bill doubles in winter.",
+      "cn": "我们冬天的取暖费翻倍。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The flat has central {{w}} and double glazing.",
+      "cn": "这套公寓有集中供暖和双层玻璃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} came on at six every morning.",
+      "cn": "暖气每天早上六点开始供暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "heating 不可数",
+      "text": "不说 a heating。",
+      "wrong": "a heating",
+      "right": "the heating"
+    },
+    {
+      "tip": "\"暖气片\"是 radiator",
+      "text": "不是 heating。",
+      "wrong": "the heating on the wall",
+      "right": "the radiator"
+    },
+    {
+      "tip": "英式说 heating，美式说 heat",
+      "text": "别混。",
+      "wrong": "the heating 是美式",
+      "right": "heat 是美式"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "heating",
+        "暖气（系统）",
+        "turn on the heating"
+      ],
+      [
+        "heater",
+        "加热器",
+        "a room heater"
+      ],
+      [
+        "radiator",
+        "暖气片",
+        "a cold radiator"
+      ],
+      [
+        "boiler",
+        "锅炉",
+        "a gas boiler"
+      ],
+      [
+        "air conditioning",
+        "空调",
+        "air conditioning in the car"
+      ]
+    ],
+    "chant": "暖气 heating，暖气片 radiator，锅炉 boiler，空调 air conditioning。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you turn up the ___? It is freezing.",
+      "answer": "heating",
+      "hint": "暖气"
+    },
+    {
+      "sentence": "Our ___ bill doubles in winter.",
+      "answer": "heating",
+      "hint": "取暖"
+    },
+    {
+      "sentence": "The flat has central ___ and double glazing.",
+      "answer": "heating",
+      "hint": "供暖"
+    },
+    {
+      "sentence": "The ___ came on at six every morning.",
+      "answer": "heating",
+      "hint": "暖气"
+    },
+    {
+      "sentence": "He turned the ___ down before going to bed.",
+      "answer": "heating",
+      "hint": "暖气"
+    }
+  ],
+  "review": [
+    "复述男孩蹲暖气片旁的画面",
+    "heating 不可数",
+    "radiator 是暖气片",
+    "英式 heating / 美式 heat"
+  ],
+  "writeSample": "Could you turn up the {{w}}? It is freezing."
+}

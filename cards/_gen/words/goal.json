@@ -1,0 +1,210 @@
+{
+  "word": "goal",
+  "ipaUK": "ɡəʊl",
+  "ipaUS": "ɡoʊl",
+  "pos": "n.",
+  "gloss": "目标 · 进球",
+  "skin": {
+    "name": "目标 · 球门",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "goal 中古英语 gol（边界、终点）",
+    "origin": "划到线就算成的那个点",
+    "sense": "画面里游泳者朝池边游去"
+  },
+  "scene": {
+    "main": "游泳池里一个人正朝池边游去，泳道尽头池岸上立着黄色标志牌，岸上有柏树和远山，水面反着光",
+    "sub": "划到线就算成的那个点",
+    "template": "goal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "目标；进球"
+    },
+    {
+      "pos": "n.",
+      "w": "aim",
+      "p": "/eɪm/",
+      "m": "目的"
+    },
+    {
+      "pos": "n.",
+      "w": "target",
+      "p": "/ˈtɑːɡɪt/",
+      "m": "靶子；指标"
+    },
+    {
+      "pos": "n.",
+      "w": "objective",
+      "p": "/əbˈdʒektɪv/",
+      "m": "目标（正式）"
+    },
+    {
+      "pos": "n.",
+      "w": "ambition",
+      "p": "/æmˈbɪʃn/",
+      "m": "抱负"
+    },
+    {
+      "pos": "v.",
+      "w": "achieve",
+      "p": "/əˈtʃiːv/",
+      "m": "达到"
+    },
+    {
+      "pos": "n.",
+      "w": "score",
+      "p": "/skɔː/",
+      "m": "得分"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "set a goal",
+      "meaning": "设定目标"
+    },
+    {
+      "pattern": "achieve a goal",
+      "meaning": "达成目标"
+    },
+    {
+      "pattern": "score a goal",
+      "meaning": "进一球"
+    },
+    {
+      "pattern": "the winning goal",
+      "meaning": "制胜球"
+    },
+    {
+      "pattern": "long-term goal",
+      "meaning": "长期目标"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "My {{w}} is to pass the exam this term.",
+      "cn": "我的目标是这学期通过考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He scored the winning {{w}} in the last minute.",
+      "cn": "他在最后一分钟打进制胜球。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is your main {{w}} for this year?",
+      "cn": "你今年主要目标是什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company set a clear {{w}} for next year.",
+      "cn": "公司为明年定下了明确目标。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"进球\"用 score a goal",
+      "text": "不说 get a goal。",
+      "wrong": "get a goal",
+      "right": "score a goal"
+    },
+    {
+      "tip": "goal 可数",
+      "text": "复数 goals。",
+      "wrong": "much goal",
+      "right": "many goals"
+    },
+    {
+      "tip": "goal 有两个义",
+      "text": "目标 / 球门，看语境。",
+      "wrong": "a football goal 表目标",
+      "right": "a football goal 表球门"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "goal",
+        "目标；进球",
+        "score a goal"
+      ],
+      [
+        "aim",
+        "目的（意图）",
+        "the aim of the study"
+      ],
+      [
+        "target",
+        "指标（量化）",
+        "hit the target"
+      ],
+      [
+        "objective",
+        "目标（正式）",
+        "a clear objective"
+      ],
+      [
+        "ambition",
+        "抱负",
+        "his lifelong ambition"
+      ]
+    ],
+    "chant": "目标 goal，目的 aim，指标 target，抱负 ambition。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is to pass the exam this term.",
+      "answer": "goal",
+      "hint": "目标"
+    },
+    {
+      "sentence": "He scored the winning ___ in the last minute.",
+      "answer": "goal",
+      "hint": "进球"
+    },
+    {
+      "sentence": "What is your main ___ for this year?",
+      "answer": "goal",
+      "hint": "目标"
+    },
+    {
+      "sentence": "The company set a clear ___ for next year.",
+      "answer": "goal",
+      "hint": "目标"
+    },
+    {
+      "sentence": "They worked all season to reach that ___.",
+      "answer": "goal",
+      "hint": "目标"
+    }
+  ],
+  "review": [
+    "复述泳池朝池边游的画面",
+    "score a goal 进球",
+    "set / achieve a goal",
+    "区分 goal / aim / target"
+  ],
+  "writeSample": "My {{w}} is to pass the exam this term."
+}

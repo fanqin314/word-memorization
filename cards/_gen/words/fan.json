@@ -1,0 +1,210 @@
+{
+  "word": "fan",
+  "ipaUK": "fæn",
+  "ipaUS": "fæn",
+  "pos": "n.",
+  "gloss": "粉丝 · 风扇",
+  "skin": {
+    "name": "球迷 · 粉丝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "fan（球迷）< fanatic（狂热者）的缩略；另支 fan（风扇）< 拉丁 vannus（簸箕）",
+    "origin": "狂热到每场都要到场的人",
+    "sense": "画面里看台上挥围巾的那个"
+  },
+  "scene": {
+    "main": "足球场看台上观众举手欢呼，前景一个戴红蓝条纹围巾的男人高举双手，场地上球员在远处奔跑，天上有云",
+    "sub": "狂热到每场必到的人",
+    "template": "fan",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "fan",
+      "p": "/fæn/",
+      "m": "粉丝；风扇"
+    },
+    {
+      "pos": "n.",
+      "w": "fanatic",
+      "p": "/fəˈnætɪk/",
+      "m": "狂热者"
+    },
+    {
+      "pos": "adj.",
+      "w": "fantastic",
+      "p": "/fænˈtæstɪk/",
+      "m": "极好的"
+    },
+    {
+      "pos": "n.",
+      "w": "supporter",
+      "p": "/səˈpɔːtə/",
+      "m": "支持者"
+    },
+    {
+      "pos": "n.",
+      "w": "follower",
+      "p": "/ˈfɒləʊə/",
+      "m": "追随者"
+    },
+    {
+      "pos": "n.",
+      "w": "admirer",
+      "p": "/ədˈmaɪərə/",
+      "m": "仰慕者"
+    },
+    {
+      "pos": "adj.",
+      "w": "enthusiastic",
+      "p": "/ɪnˌθjuːziˈæstɪk/",
+      "m": "热情的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a football fan",
+      "meaning": "足球迷"
+    },
+    {
+      "pattern": "a big fan of",
+      "meaning": "…的超级粉丝"
+    },
+    {
+      "pattern": "fan club",
+      "meaning": "粉丝俱乐部"
+    },
+    {
+      "pattern": "an electric fan",
+      "meaning": "电风扇"
+    },
+    {
+      "pattern": "fans cheered",
+      "meaning": "球迷欢呼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I am a big {{w}} of that band.",
+      "cn": "我是那支乐队的铁粉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Thousands of {{w}}s filled the stadium.",
+      "cn": "数千名球迷挤满了球场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A true {{w}} stays with the team after a loss.",
+      "cn": "真正的球迷在输球后也不离不弃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He turned on the electric {{w}} because the room was hot.",
+      "cn": "屋里太热，他打开了电风扇。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "fan 指人时可数",
+      "text": "复数 fans。",
+      "wrong": "much fans",
+      "right": "many fans"
+    },
+    {
+      "tip": "a fan of 后接名词",
+      "text": "不接 to。",
+      "wrong": "a fan to music",
+      "right": "a fan of music"
+    },
+    {
+      "tip": "风扇也是 fan",
+      "text": "electric fan 是电扇。",
+      "wrong": "an electric fan 表球迷",
+      "right": "an electric fan 表电扇"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "fan",
+        "粉丝；风扇",
+        "a big fan of jazz"
+      ],
+      [
+        "supporter",
+        "支持者",
+        "a party supporter"
+      ],
+      [
+        "follower",
+        "追随者",
+        "a follower online"
+      ],
+      [
+        "admirer",
+        "仰慕者",
+        "a secret admirer"
+      ],
+      [
+        "audience",
+        "观众（整体）",
+        "a large audience"
+      ]
+    ],
+    "chant": "粉丝 fan，支持者 supporter，追随者 follower，观众 audience。"
+  },
+  "fills": [
+    {
+      "sentence": "I am a big ___ of that band.",
+      "answer": "fan",
+      "hint": "粉丝"
+    },
+    {
+      "sentence": "Thousands of ___s filled the stadium.",
+      "answer": "fan",
+      "hint": "球迷"
+    },
+    {
+      "sentence": "A true ___ stays with the team after a loss.",
+      "answer": "fan",
+      "hint": "球迷"
+    },
+    {
+      "sentence": "He turned on the electric ___ because the room was hot.",
+      "answer": "fan",
+      "hint": "风扇"
+    },
+    {
+      "sentence": "She has been a ___ of the club since childhood.",
+      "answer": "fan",
+      "hint": "粉丝"
+    }
+  ],
+  "review": [
+    "复述看台挥围巾的男人",
+    "fan 可数，复数 fans",
+    "a fan of",
+    "fan 也指风扇"
+  ],
+  "writeSample": "I am a big {{w}} of that band and their songs."
+}

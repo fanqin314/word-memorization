@@ -1,0 +1,210 @@
+{
+  "word": "impossible",
+  "ipaUK": "ɪmˈpɒsəbl",
+  "ipaUS": "ɪmˈpɑːsəbl",
+  "pos": "adj.",
+  "gloss": "不可能的 · 难以忍受的",
+  "skin": {
+    "name": "不可能的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "impossible < im-（不）+ possible（可能的）",
+    "origin": "这条路根本走不通",
+    "sense": "画面里两人抬沙发卡在门口"
+  },
+  "scene": {
+    "main": "客厅里两名工人抬着一只巨大的沙发想穿过门框，沙发卡在门口进不去，两人侧着身子使力，地板是木色的",
+    "sub": "这条路根本走不通",
+    "template": "impossible",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "impossible",
+      "p": "/ɪmˈpɒsəbl/",
+      "m": "不可能的"
+    },
+    {
+      "pos": "adj.",
+      "w": "possible",
+      "p": "/ˈpɒsəbl/",
+      "m": "可能的"
+    },
+    {
+      "pos": "n.",
+      "w": "possibility",
+      "p": "/ˌpɒsəˈbɪləti/",
+      "m": "可能性"
+    },
+    {
+      "pos": "adj.",
+      "w": "impractical",
+      "p": "/ɪmˈpræktɪkl/",
+      "m": "不切实际的"
+    },
+    {
+      "pos": "adv.",
+      "w": "impossibly",
+      "p": "/ɪmˈpɒsəbli/",
+      "m": "不可能地"
+    },
+    {
+      "pos": "adj.",
+      "w": "hopeless",
+      "p": "/ˈhəʊpləs/",
+      "m": "无望的"
+    },
+    {
+      "pos": "v.",
+      "w": "manage",
+      "p": "/ˈmænɪdʒ/",
+      "m": "设法做到"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "it is impossible to",
+      "meaning": "不可能做"
+    },
+    {
+      "pattern": "next to impossible",
+      "meaning": "几乎不可能"
+    },
+    {
+      "pattern": "impossible task",
+      "meaning": "不可能的任务"
+    },
+    {
+      "pattern": "find it impossible",
+      "meaning": "觉得做不到"
+    },
+    {
+      "pattern": "make it impossible",
+      "meaning": "使之不可能"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is {{w}} to please everyone at once.",
+      "cn": "同时让所有人满意是不可能的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sofa was {{w}} to get through the narrow door.",
+      "cn": "那只沙发根本过不了窄门。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Finding a seat at noon is next to {{w}}.",
+      "cn": "中午找座位几乎不可能。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Bad weather made the climb {{w}}.",
+      "cn": "坏天气让这次攀登变得不可能。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "impossible 不用人作主语",
+      "text": "不说 I am impossible to go。",
+      "wrong": "I am impossible to go",
+      "right": "It is impossible for me to go"
+    },
+    {
+      "tip": "possible 前用 it 作形式主语",
+      "text": "It is possible that…",
+      "wrong": "That is possible to rain",
+      "right": "It is possible that it will rain"
+    },
+    {
+      "tip": "impossible 反义 possible",
+      "text": "别丢 im-。",
+      "wrong": "possible 表不可能",
+      "right": "impossible"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "impossible",
+        "不可能的",
+        "an impossible task"
+      ],
+      [
+        "impractical",
+        "不切实际的",
+        "an impractical plan"
+      ],
+      [
+        "unlikely",
+        "不太可能",
+        "an unlikely story"
+      ],
+      [
+        "hopeless",
+        "无望的",
+        "a hopeless case"
+      ],
+      [
+        "difficult",
+        "困难的（仍可能）",
+        "a difficult choice"
+      ]
+    ],
+    "chant": "不可能 impossible，不实际 impractical，不太可能 unlikely，困难 difficult。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ to please everyone at once.",
+      "answer": "impossible",
+      "hint": "不可能的"
+    },
+    {
+      "sentence": "The sofa was ___ to get through the narrow door.",
+      "answer": "impossible",
+      "hint": "不可能的"
+    },
+    {
+      "sentence": "Finding a seat at noon is next to ___.",
+      "answer": "impossible",
+      "hint": "不可能"
+    },
+    {
+      "sentence": "Bad weather made the climb ___.",
+      "answer": "impossible",
+      "hint": "不可能"
+    },
+    {
+      "sentence": "It is ___ to finish the work in one hour.",
+      "answer": "impossible",
+      "hint": "不可能的"
+    }
+  ],
+  "review": [
+    "复述沙发卡在门口的画面",
+    "用 it 作形式主语",
+    "next to impossible",
+    "区分 impossible / unlikely"
+  ],
+  "writeSample": "It is {{w}} to please everyone at once."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "female",
+  "ipaUK": "ˈfiːmeɪl",
+  "ipaUS": "ˈfiːmeɪl",
+  "pos": "adj. · n.",
+  "gloss": "女性的 · 雌性",
+  "skin": {
+    "name": "雌性的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "female < 拉丁 femella（femina 女人 的小称）",
+    "origin": "雌的那一方",
+    "sense": "画面里母狮带着幼崽"
+  },
+  "scene": {
+    "main": "大树荫下，一只母狮侧卧着，三只幼崽挤在旁边，远处一轮落日，草色枯黄，树影横在地上",
+    "sub": "雌的那一方",
+    "template": "female",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "female",
+      "p": "/ˈfiːmeɪl/",
+      "m": "女性的"
+    },
+    {
+      "pos": "n.",
+      "w": "female",
+      "p": "/ˈfiːmeɪl/",
+      "m": "女性；雌性"
+    },
+    {
+      "pos": "adj.",
+      "w": "male",
+      "p": "/meɪl/",
+      "m": "男性的"
+    },
+    {
+      "pos": "n.",
+      "w": "woman",
+      "p": "/ˈwʊmən/",
+      "m": "女人"
+    },
+    {
+      "pos": "adj.",
+      "w": "feminine",
+      "p": "/ˈfemənɪn/",
+      "m": "女性化的"
+    },
+    {
+      "pos": "n.",
+      "w": "gender",
+      "p": "/ˈdʒendə/",
+      "m": "性别"
+    },
+    {
+      "pos": "n.",
+      "w": "sex",
+      "p": "/seks/",
+      "m": "性别"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a female worker",
+      "meaning": "女工"
+    },
+    {
+      "pattern": "female students",
+      "meaning": "女学生"
+    },
+    {
+      "pattern": "a female voice",
+      "meaning": "女声"
+    },
+    {
+      "pattern": "the female sex",
+      "meaning": "女性"
+    },
+    {
+      "pattern": "a female animal",
+      "meaning": "雌性动物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company hired more {{w}} engineers this year.",
+      "cn": "公司今年招了更多女工程师。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Female students make up half of the class.",
+      "cn": "女生占了班里一半。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} voice answered the phone.",
+      "cn": "接电话的是一个女声。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lion hunts for the whole group.",
+      "cn": "母狮为整个狮群捕猎。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "female 可作定语",
+      "text": "female engineer 很自然。",
+      "wrong": "female of engineer",
+      "right": "female engineer"
+    },
+    {
+      "tip": "male 与 female 成对",
+      "text": "互为反义。",
+      "wrong": "man 作形容词表男",
+      "right": "male"
+    },
+    {
+      "tip": "female 也指动物",
+      "text": "不限于人。",
+      "wrong": "female 只指人",
+      "right": "female 也指雌性动物"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "female",
+        "女性的；雌的",
+        "a female doctor"
+      ],
+      [
+        "male",
+        "男性的；雄的",
+        "a male nurse"
+      ],
+      [
+        "woman",
+        "女人（名词）",
+        "a young woman"
+      ],
+      [
+        "feminine",
+        "女性化的",
+        "a feminine voice"
+      ],
+      [
+        "gender",
+        "性别（社会）",
+        "gender equality"
+      ]
+    ],
+    "chant": "女性 female，男性 male，女人 woman，性别 gender。"
+  },
+  "fills": [
+    {
+      "sentence": "The company hired more ___ engineers this year.",
+      "answer": "female",
+      "hint": "女性的"
+    },
+    {
+      "sentence": "___ students make up half of the class.",
+      "answer": "Female",
+      "hint": "女性的"
+    },
+    {
+      "sentence": "A ___ voice answered the phone.",
+      "answer": "female",
+      "hint": "女性的"
+    },
+    {
+      "sentence": "The ___ lion hunts for the whole group.",
+      "answer": "female",
+      "hint": "雌性的"
+    },
+    {
+      "sentence": "The ___ bird is duller in colour than the male.",
+      "answer": "female",
+      "hint": "雌性的"
+    }
+  ],
+  "review": [
+    "复述母狮带幼崽的画面",
+    "female 可作定语",
+    "与 male 成对",
+    "区分 female / feminine"
+  ],
+  "writeSample": "The company hired more {{w}} engineers this year."
+}

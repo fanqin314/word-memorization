@@ -1,0 +1,210 @@
+{
+  "word": "hall",
+  "ipaUK": "hɔːl",
+  "ipaUS": "hɔːl",
+  "pos": "n.",
+  "gloss": "门厅 · 大厅",
+  "skin": {
+    "name": "门厅 · 大厅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "hall < 古英语 heall（大厅、有顶的宽屋）",
+    "origin": "进门第一间宽屋",
+    "sense": "画面里门厅挂着外套铺着红毯"
+  },
+  "scene": {
+    "main": "室内门厅里靠墙立着衣帽架，架上挂着几件外套，地上铺着红纹地毯，一扇门通向里屋，角落有绿植和木凳",
+    "sub": "进门第一间宽屋",
+    "template": "hall",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "hall",
+      "p": "/hɔːl/",
+      "m": "门厅；大厅"
+    },
+    {
+      "pos": "n.",
+      "w": "hallway",
+      "p": "/ˈhɔːlweɪ/",
+      "m": "走廊"
+    },
+    {
+      "pos": "n.",
+      "w": "lobby",
+      "p": "/ˈlɒbi/",
+      "m": "大堂"
+    },
+    {
+      "pos": "n.",
+      "w": "corridor",
+      "p": "/ˈkɒrɪdɔː/",
+      "m": "走廊"
+    },
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "n.",
+      "w": "room",
+      "p": "/ruːm/",
+      "m": "房间"
+    },
+    {
+      "pos": "n.",
+      "w": "staircase",
+      "p": "/ˈsteəkeɪs/",
+      "m": "楼梯"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the entrance hall",
+      "meaning": "门厅"
+    },
+    {
+      "pattern": "a dining hall",
+      "meaning": "餐厅；食堂"
+    },
+    {
+      "pattern": "a concert hall",
+      "meaning": "音乐厅"
+    },
+    {
+      "pattern": "hall way",
+      "meaning": "走廊（hallway）"
+    },
+    {
+      "pattern": "town hall",
+      "meaning": "市政厅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Leave your coat in the {{w}} by the door.",
+      "cn": "把外套留在门边的门厅里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students eat lunch in the dining {{w}} at noon.",
+      "cn": "学生中午在食堂吃饭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The meeting is in the main {{w}} at nine.",
+      "cn": "会议九点在大厅举行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A wide {{w}} leads to the library.",
+      "cn": "一条宽走廊通向图书馆。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "hall 可数",
+      "text": "复数 halls。",
+      "wrong": "much hall",
+      "right": "many halls"
+    },
+    {
+      "tip": "\"走廊\"美式 hall，英式 corridor",
+      "text": "两者都可。",
+      "wrong": "a hall 表走廊（可）",
+      "right": "a corridor"
+    },
+    {
+      "tip": "音乐厅说 concert hall",
+      "text": "不接 music hall（那是杂耍剧场）。",
+      "wrong": "a music hall 表音乐厅",
+      "right": "a concert hall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "hall",
+        "门厅；大厅",
+        "the entrance hall"
+      ],
+      [
+        "hallway",
+        "走廊",
+        "a narrow hallway"
+      ],
+      [
+        "lobby",
+        "大堂（酒店）",
+        "the hotel lobby"
+      ],
+      [
+        "corridor",
+        "走廊（英式）",
+        "a long corridor"
+      ],
+      [
+        "auditorium",
+        "礼堂",
+        "the school auditorium"
+      ]
+    ],
+    "chant": "门厅 hall，大堂 lobby，走廊 corridor，礼堂 auditorium。"
+  },
+  "fills": [
+    {
+      "sentence": "Leave your coat in the ___ by the door.",
+      "answer": "hall",
+      "hint": "门厅"
+    },
+    {
+      "sentence": "Students eat lunch in the dining ___ at noon.",
+      "answer": "hall",
+      "hint": "食堂"
+    },
+    {
+      "sentence": "The meeting is in the main ___ at nine.",
+      "answer": "hall",
+      "hint": "大厅"
+    },
+    {
+      "sentence": "A wide ___ leads to the library.",
+      "answer": "hall",
+      "hint": "走廊"
+    },
+    {
+      "sentence": "The keys are hanging in the ___.",
+      "answer": "hall",
+      "hint": "门厅"
+    }
+  ],
+  "review": [
+    "复述门厅挂外套的画面",
+    "dining hall 食堂",
+    "concert hall 音乐厅",
+    "区分 hall / lobby"
+  ],
+  "writeSample": "Leave your coat in the {{w}} by the door."
+}

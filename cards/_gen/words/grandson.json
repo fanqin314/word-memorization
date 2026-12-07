@@ -1,0 +1,210 @@
+{
+  "word": "grandson",
+  "ipaUK": "ˈɡrændsʌn",
+  "ipaUS": "ˈɡrændsʌn",
+  "pos": "n.",
+  "gloss": "孙子 · 外孙",
+  "skin": {
+    "name": "孙子 · 外孙",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "grandson < grand（上一辈）+ son（儿子）",
+    "origin": "儿子的儿子",
+    "sense": "画面里老夫妇与男孩相拥"
+  },
+  "scene": {
+    "main": "户外墙边，一对老年夫妇和一个男孩站在一起，三人相互拥抱交谈，背后是浅色石墙和树影，天光明亮",
+    "sub": "儿子的儿子",
+    "template": "grandson",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "grandson",
+      "p": "/ˈɡrændsʌn/",
+      "m": "孙子"
+    },
+    {
+      "pos": "n.",
+      "w": "granddaughter",
+      "p": "/ˈɡrændɔːtə/",
+      "m": "孙女"
+    },
+    {
+      "pos": "n.",
+      "w": "grandfather",
+      "p": "/ˈɡrænfɑːðə/",
+      "m": "祖父"
+    },
+    {
+      "pos": "n.",
+      "w": "grandmother",
+      "p": "/ˈɡrænmʌðə/",
+      "m": "祖母"
+    },
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    },
+    {
+      "pos": "n.",
+      "w": "grandchild",
+      "p": "/ˈɡræntʃaɪld/",
+      "m": "孙辈"
+    },
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my grandson",
+      "meaning": "我的孙子"
+    },
+    {
+      "pattern": "the youngest grandson",
+      "meaning": "最小的孙子"
+    },
+    {
+      "pattern": "proud grandparents",
+      "meaning": "自豪的祖父母"
+    },
+    {
+      "pattern": "take his grandson fishing",
+      "meaning": "带孙子钓鱼"
+    },
+    {
+      "pattern": "grandchildren",
+      "meaning": "孙辈"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their {{w}} lives with them now.",
+      "cn": "他们的孙子现在和他们一起住。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He takes his {{w}} fishing every Saturday.",
+      "cn": "他每周六带孙子去钓鱼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is only three years old.",
+      "cn": "我孙子才三岁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} helped his grandfather in the garden.",
+      "cn": "孙子在花园里帮祖父干活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英语不分内外",
+      "text": "grandson 兼指孙子和外孙。",
+      "wrong": "grandson 只指孙子",
+      "right": "grandson 两义皆有"
+    },
+    {
+      "tip": "复数 grandsons",
+      "text": "不是 grandsones。",
+      "wrong": "grandsons 拼错",
+      "right": "grandsons"
+    },
+    {
+      "tip": "孙子不是 nephew",
+      "text": "nephew 是侄子。",
+      "wrong": "my grandson 表侄子",
+      "right": "my nephew 表侄子"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "grandson",
+        "孙子；外孙",
+        "my grandson"
+      ],
+      [
+        "granddaughter",
+        "孙女；外孙女",
+        "my granddaughter"
+      ],
+      [
+        "nephew",
+        "侄子；外甥",
+        "my nephew"
+      ],
+      [
+        "son",
+        "儿子",
+        "my son"
+      ],
+      [
+        "grandchild",
+        "孙辈",
+        "two grandchildren"
+      ]
+    ],
+    "chant": "孙子 grandson，孙女 granddaughter，侄子 nephew，儿子 son。"
+  },
+  "fills": [
+    {
+      "sentence": "Their ___ lives with them now.",
+      "answer": "grandson",
+      "hint": "孙子"
+    },
+    {
+      "sentence": "He takes his ___ fishing every Saturday.",
+      "answer": "grandson",
+      "hint": "钓鱼的孙子"
+    },
+    {
+      "sentence": "My ___ is only three years old.",
+      "answer": "grandson",
+      "hint": "孙子"
+    },
+    {
+      "sentence": "The ___ helped his grandfather in the garden.",
+      "answer": "grandson",
+      "hint": "孙子"
+    },
+    {
+      "sentence": "She bought her ___ a small model plane.",
+      "answer": "grandson",
+      "hint": "孙子"
+    }
+  ],
+  "review": [
+    "复述老夫妇与男孩相拥的画面",
+    "不分内外孙子",
+    "nephew 是侄子",
+    "孙辈 grandchildren"
+  ],
+  "writeSample": "Their {{w}} lives with them now."
+}
