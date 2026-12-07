@@ -1,0 +1,204 @@
+{
+  "word": "bone",
+  "ipaUK": "bəʊn",
+  "ipaUS": "boʊn",
+  "pos": "n.",
+  "gloss": "骨头 · 骨骼",
+  "skin": {
+    "name": "骨头",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bone < bon（骨）",
+    "origin": "撑着身体的硬条",
+    "sense": "画面里她指着骨架讲构造"
+  },
+  "scene": {
+    "main": "屋内立着一具人体骨架模型，一位女子抬手指着骨架的肩部讲解，旁边摆着绿植",
+    "sub": "撑着身体的硬条",
+    "template": "bone",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bone",
+      "p": "/bəʊn/",
+      "m": "骨头"
+    },
+    {
+      "pos": "n.",
+      "w": "skeleton",
+      "p": "/ˈskelɪtn/",
+      "m": "骨架"
+    },
+    {
+      "pos": "n.",
+      "w": "muscle",
+      "p": "/ˈmʌsl/",
+      "m": "肌肉"
+    },
+    {
+      "pos": "n.",
+      "w": "joint",
+      "p": "/dʒɔɪnt/",
+      "m": "关节"
+    },
+    {
+      "pos": "n.",
+      "w": "skull",
+      "p": "/skʌl/",
+      "m": "头骨"
+    },
+    {
+      "pos": "n.",
+      "w": "rib",
+      "p": "/rɪb/",
+      "m": "肋骨"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "break a bone",
+      "meaning": "骨折"
+    },
+    {
+      "pattern": "bone structure",
+      "meaning": "骨骼结构"
+    },
+    {
+      "pattern": "to the bone",
+      "meaning": "彻骨"
+    },
+    {
+      "pattern": "bone marrow",
+      "meaning": "骨髓"
+    },
+    {
+      "pattern": "a bone in the arm",
+      "meaning": "手臂上的一块骨"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She pointed at the {{w}}s of the model.",
+      "cn": "她指着模型的骨头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He broke a {{w}} in his leg last year.",
+      "cn": "他去年腿骨折了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The soup is made with {{w}}s.",
+      "cn": "这汤是用骨头熬的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cold went through him to the {{w}}.",
+      "cn": "寒气透进他的骨头里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bone 是可数名词",
+      "text": "一块骨说 a bone。",
+      "wrong": "a piece of bone 表一根骨",
+      "right": "a bone"
+    },
+    {
+      "tip": "\"骨折\"说 break a bone",
+      "text": "不用 break the bone。",
+      "wrong": "break the leg bone",
+      "right": "break a bone in the leg"
+    },
+    {
+      "tip": "与 skeleton 不同",
+      "text": "skeleton 是整副骨架。",
+      "wrong": "a bone of the body 表骨架",
+      "right": "the skeleton"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bone",
+        "骨头",
+        "break a bone"
+      ],
+      [
+        "skeleton",
+        "骨架",
+        "a human skeleton"
+      ],
+      [
+        "muscle",
+        "肌肉",
+        "strong muscles"
+      ],
+      [
+        "joint",
+        "关节",
+        "a knee joint"
+      ],
+      [
+        "skull",
+        "头骨",
+        "a white skull"
+      ]
+    ],
+    "chant": "骨头 bone，骨架 skeleton，肌肉 muscle，关节 joint。"
+  },
+  "fills": [
+    {
+      "sentence": "She pointed at the ___s of the model.",
+      "answer": "bone",
+      "hint": "骨头"
+    },
+    {
+      "sentence": "He broke a ___ in his leg last year.",
+      "answer": "bone",
+      "hint": "骨头"
+    },
+    {
+      "sentence": "The soup is made with ___s.",
+      "answer": "bone",
+      "hint": "骨头"
+    },
+    {
+      "sentence": "The cold went through him to the ___.",
+      "answer": "bone",
+      "hint": "骨头"
+    },
+    {
+      "sentence": "The dog buried a ___ in the garden.",
+      "answer": "bone",
+      "hint": "骨头"
+    }
+  ],
+  "review": [
+    "复述指着骨架讲解的画面",
+    "记 bone 骨",
+    "骨折说 break a bone",
+    "区分 bone / skeleton"
+  ],
+  "writeSample": "She pointed at the {{w}}s of the model."
+}

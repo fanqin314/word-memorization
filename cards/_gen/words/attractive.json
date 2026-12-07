@@ -1,0 +1,204 @@
+{
+  "word": "attractive",
+  "ipaUK": "əˈtræktɪv",
+  "ipaUS": "əˈtræktɪv",
+  "pos": "adj.",
+  "gloss": "有魅力的 · 好看的",
+  "skin": {
+    "name": "好看的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "at-（向）+ tract（拉）+ -ive",
+    "origin": "能把人拉过去的样子",
+    "sense": "画面里这园子让人挪不开眼"
+  },
+  "scene": {
+    "main": "花园里喷泉在阳光下喷着水花，白色雕塑立在花坛中间，修剪整齐的绿篱一路排开",
+    "sub": "能把人拉过去的样子",
+    "template": "attractive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "attractive",
+      "p": "/əˈtræktɪv/",
+      "m": "好看的"
+    },
+    {
+      "pos": "v.",
+      "w": "attract",
+      "p": "/əˈtrækt/",
+      "m": "吸引"
+    },
+    {
+      "pos": "n.",
+      "w": "attraction",
+      "p": "/əˈtrækʃn/",
+      "m": "吸引力"
+    },
+    {
+      "pos": "adj.",
+      "w": "unattractive",
+      "p": "/ˌʌnəˈtræktɪv/",
+      "m": "不好看的"
+    },
+    {
+      "pos": "adj.",
+      "w": "beautiful",
+      "p": "/ˈbjuːtɪfl/",
+      "m": "美丽的"
+    },
+    {
+      "pos": "n.",
+      "w": "charm",
+      "p": "/tʃɑːm/",
+      "m": "魅力"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an attractive garden",
+      "meaning": "迷人的花园"
+    },
+    {
+      "pattern": "attractive price",
+      "meaning": "诱人的价格"
+    },
+    {
+      "pattern": "attractive offer",
+      "meaning": "有吸引力的条件"
+    },
+    {
+      "pattern": "physically attractive",
+      "meaning": "外表好看"
+    },
+    {
+      "pattern": "attractive to",
+      "meaning": "对…有吸引力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The garden is very {{w}} in spring.",
+      "cn": "这花园春天非常迷人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They offered an {{w}} price for the flat.",
+      "cn": "他们为这套公寓出了个诱人的价格。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The park is {{w}} to young families.",
+      "cn": "这个公园对年轻家庭很有吸引力。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has an {{w}} smile.",
+      "cn": "她笑起来很有魅力。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "动词是 attract",
+      "text": "attractive 是形容词。",
+      "wrong": "The garden attracts 表花园吸引",
+      "right": "The garden is attractive"
+    },
+    {
+      "tip": "介词用 to",
+      "text": "\"对…有吸引力\"用 attractive to。",
+      "wrong": "attractive for young people",
+      "right": "attractive to young people"
+    },
+    {
+      "tip": "与 beautiful 分工",
+      "text": "attractive 强调\"招人喜欢\"，范围更广。",
+      "wrong": "an attractive flower 表好看的花",
+      "right": "a beautiful flower"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "attractive",
+        "有魅力的",
+        "an attractive offer"
+      ],
+      [
+        "beautiful",
+        "美丽的",
+        "a beautiful view"
+      ],
+      [
+        "pretty",
+        "漂亮的",
+        "a pretty dress"
+      ],
+      [
+        "charming",
+        "迷人的",
+        "a charming village"
+      ],
+      [
+        "unattractive",
+        "不好看的",
+        "an unattractive design"
+      ]
+    ],
+    "chant": "有魅力 attractive，美丽 beautiful，漂亮 pretty，迷人 charming。"
+  },
+  "fills": [
+    {
+      "sentence": "The garden is very ___ in spring.",
+      "answer": "attractive",
+      "hint": "迷人"
+    },
+    {
+      "sentence": "They offered an ___ price for the flat.",
+      "answer": "attractive",
+      "hint": "诱人"
+    },
+    {
+      "sentence": "The park is ___ to young families.",
+      "answer": "attractive",
+      "hint": "有吸引力"
+    },
+    {
+      "sentence": "She has an ___ smile.",
+      "answer": "attractive",
+      "hint": "有魅力"
+    },
+    {
+      "sentence": "The shop window looks quite ___.",
+      "answer": "attractive",
+      "hint": "好看"
+    }
+  ],
+  "review": [
+    "复述喷泉雕塑花园的画面",
+    "记 at- 向 + tract 拉",
+    "attractive to",
+    "区分 attractive / beautiful"
+  ],
+  "writeSample": "The garden is very {{w}} in spring."
+}

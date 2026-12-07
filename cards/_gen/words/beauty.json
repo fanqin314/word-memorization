@@ -1,0 +1,204 @@
+{
+  "word": "beauty",
+  "ipaUK": "ˈbjuːti",
+  "ipaUS": "ˈbjuːti",
+  "pos": "n.",
+  "gloss": "美 · 美丽",
+  "skin": {
+    "name": "美",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "beaut（美）+ -y（名词）",
+    "origin": "让人看着就舒服的那个",
+    "sense": "画面里山谷湖光照得人停步"
+  },
+  "scene": {
+    "main": "山谷里一泓湖水映着雪山，岸边开满野花，两个人站在小径上望着这片景色",
+    "sub": "看着就舒服的那个",
+    "template": "beauty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "beauty",
+      "p": "/ˈbjuːti/",
+      "m": "美"
+    },
+    {
+      "pos": "adj.",
+      "w": "beautiful",
+      "p": "/ˈbjuːtɪfl/",
+      "m": "美丽的"
+    },
+    {
+      "pos": "adv.",
+      "w": "beautifully",
+      "p": "/ˈbjuːtɪfli/",
+      "m": "美丽地"
+    },
+    {
+      "pos": "v.",
+      "w": "beautify",
+      "p": "/ˈbjuːtɪfaɪ/",
+      "m": "美化"
+    },
+    {
+      "pos": "n.",
+      "w": "beautician",
+      "p": "/bjuːˈtɪʃn/",
+      "m": "美容师"
+    },
+    {
+      "pos": "adj.",
+      "w": "ugly",
+      "p": "/ˈʌɡli/",
+      "m": "丑的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the beauty of nature",
+      "meaning": "自然之美"
+    },
+    {
+      "pattern": "beauty salon",
+      "meaning": "美容院"
+    },
+    {
+      "pattern": "a beauty spot",
+      "meaning": "风景区"
+    },
+    {
+      "pattern": "great beauty",
+      "meaning": "极美"
+    },
+    {
+      "pattern": "beauty contest",
+      "meaning": "选美比赛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the valley stopped them.",
+      "cn": "山谷的美让他们停下脚步。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We enjoyed the {{w}} of nature there.",
+      "cn": "我们在那里欣赏自然之美。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This lake is famous for its {{w}}.",
+      "cn": "这湖以美闻名。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was struck by the {{w}} of the snow peaks.",
+      "cn": "她被雪峰之美震住了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形容词是 beautiful",
+      "text": "beauty 是名词。",
+      "wrong": "a beauty girl",
+      "right": "a beautiful girl"
+    },
+    {
+      "tip": "beauty 可指美人",
+      "text": "也可指\"美妙之处\"。",
+      "wrong": "the beautiful of it",
+      "right": "the beauty of it"
+    },
+    {
+      "tip": "复数 beauties",
+      "text": "少见但存在。",
+      "wrong": "beautyes",
+      "right": "beauties"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beauty",
+        "美",
+        "the beauty of nature"
+      ],
+      [
+        "beautiful",
+        "美丽的",
+        "a beautiful view"
+      ],
+      [
+        "charm",
+        "魅力",
+        "personal charm"
+      ],
+      [
+        "grace",
+        "优雅",
+        "move with grace"
+      ],
+      [
+        "ugly",
+        "丑的",
+        "an ugly wall"
+      ]
+    ],
+    "chant": "美 beauty，美丽 beautiful，魅力 charm，优雅 grace。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ of the valley stopped them.",
+      "answer": "beauty",
+      "hint": "美"
+    },
+    {
+      "sentence": "We enjoyed the ___ of nature there.",
+      "answer": "beauty",
+      "hint": "美"
+    },
+    {
+      "sentence": "This lake is famous for its ___.",
+      "answer": "beauty",
+      "hint": "美"
+    },
+    {
+      "sentence": "She was struck by the ___ of the snow peaks.",
+      "answer": "beauty",
+      "hint": "美"
+    },
+    {
+      "sentence": "The garden shows the ___ of simple design.",
+      "answer": "beauty",
+      "hint": "美"
+    }
+  ],
+  "review": [
+    "复述山谷湖光雪山的画面",
+    "记 beaut 美 + y 名词",
+    "形容词是 beautiful",
+    "区分 beauty / beautiful"
+  ],
+  "writeSample": "The {{w}} of the valley stopped them."
+}

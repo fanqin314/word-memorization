@@ -1,0 +1,204 @@
+{
+  "word": "almost",
+  "ipaUK": "ˈɔːlməʊst",
+  "ipaUS": "ˈɔːlmoʊst",
+  "pos": "adv.",
+  "gloss": "几乎 · 差不多",
+  "skin": {
+    "name": "几乎",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "al-（全）+ most（大多数）",
+    "origin": "差不多就是全部了",
+    "sense": "画面里她几乎撞到终点带"
+  },
+  "scene": {
+    "main": "田径跑道上，一位女选手冲过终点，红色带子被撞得飞起，身后是空旷的跑道",
+    "sub": "差不多就是全部了",
+    "template": "almost",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "almost",
+      "p": "/ˈɔːlməʊst/",
+      "m": "几乎"
+    },
+    {
+      "pos": "adj.",
+      "w": "most",
+      "p": "/məʊst/",
+      "m": "最多的"
+    },
+    {
+      "pos": "adv.",
+      "w": "nearly",
+      "p": "/ˈnɪəli/",
+      "m": "将近"
+    },
+    {
+      "pos": "adv.",
+      "w": "hardly",
+      "p": "/ˈhɑːdli/",
+      "m": "几乎不"
+    },
+    {
+      "pos": "adj.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完全的"
+    },
+    {
+      "pos": "adv.",
+      "w": "partly",
+      "p": "/ˈpɑːtli/",
+      "m": "部分地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "almost all",
+      "meaning": "几乎所有"
+    },
+    {
+      "pattern": "almost never",
+      "meaning": "几乎从不"
+    },
+    {
+      "pattern": "almost ready",
+      "meaning": "快准备好了"
+    },
+    {
+      "pattern": "almost every day",
+      "meaning": "几乎每天"
+    },
+    {
+      "pattern": "almost certainly",
+      "meaning": "几乎肯定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was {{w}} at the finishing line.",
+      "cn": "她几乎到终点了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} all the students passed the test.",
+      "cn": "几乎所有学生都通过了考试。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The work is {{w}} finished.",
+      "cn": "工作快完成了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} never eats breakfast.",
+      "cn": "他几乎从不吃早饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "almost 不修饰名词",
+      "text": "\"几乎所有人\"用 almost all。",
+      "wrong": "almost people",
+      "right": "almost all people"
+    },
+    {
+      "tip": "与 nearly 近义",
+      "text": "肯定句可换，nearly 不与 never 连。",
+      "wrong": "nearly never",
+      "right": "almost never"
+    },
+    {
+      "tip": "almost no 可连用",
+      "text": "\"几乎没有\"用 almost no。",
+      "wrong": "almost not any",
+      "right": "almost no"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "almost",
+        "几乎",
+        "almost all"
+      ],
+      [
+        "nearly",
+        "将近",
+        "nearly finished"
+      ],
+      [
+        "hardly",
+        "几乎不",
+        "hardly any"
+      ],
+      [
+        "about",
+        "大约",
+        "about ten"
+      ],
+      [
+        "mostly",
+        "大部分",
+        "mostly sunny"
+      ]
+    ],
+    "chant": "几乎 almost，将近 nearly，几乎不 hardly，大部分 mostly。"
+  },
+  "fills": [
+    {
+      "sentence": "She was ___ at the finishing line.",
+      "answer": "almost",
+      "hint": "几乎"
+    },
+    {
+      "sentence": "___ all the students passed the test.",
+      "answer": "Almost",
+      "hint": "几乎所有"
+    },
+    {
+      "sentence": "The work is ___ finished.",
+      "answer": "almost",
+      "hint": "几乎"
+    },
+    {
+      "sentence": "He ___ never eats breakfast.",
+      "answer": "almost",
+      "hint": "几乎"
+    },
+    {
+      "sentence": "It is ___ time to go home.",
+      "answer": "almost",
+      "hint": "快要"
+    }
+  ],
+  "review": [
+    "复述冲过终点线的画面",
+    "记 al- 全 + most 大多数",
+    "almost all 修饰名词",
+    "区分 almost / nearly"
+  ],
+  "writeSample": "She was {{w}} at the finishing line."
+}

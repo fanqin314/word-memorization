@@ -1,0 +1,204 @@
+{
+  "word": "candle",
+  "ipaUK": "ˈkændl",
+  "ipaUS": "ˈkændl",
+  "pos": "n.",
+  "gloss": "蜡烛",
+  "skin": {
+    "name": "蜡烛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "candle < cand（发光）",
+    "origin": "点着就亮的那根",
+    "sense": "画面里烛火在木桌上摇"
+  },
+  "scene": {
+    "main": "木桌上立着一支点燃的细蜡烛，黄铜烛台上烛火轻轻摇，旁边是一只深色陶罐",
+    "sub": "点着就亮的那根",
+    "template": "candle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "candle",
+      "p": "/ˈkændl/",
+      "m": "蜡烛"
+    },
+    {
+      "pos": "n.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "光"
+    },
+    {
+      "pos": "n.",
+      "w": "flame",
+      "p": "/fleɪm/",
+      "m": "火焰"
+    },
+    {
+      "pos": "v.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "点燃"
+    },
+    {
+      "pos": "n.",
+      "w": "candlestick",
+      "p": "/ˈkændlstɪk/",
+      "m": "烛台"
+    },
+    {
+      "pos": "n.",
+      "w": "wax",
+      "p": "/wæks/",
+      "m": "蜡"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "light a candle",
+      "meaning": "点蜡烛"
+    },
+    {
+      "pattern": "blow out the candle",
+      "meaning": "吹灭蜡烛"
+    },
+    {
+      "pattern": "by candle light",
+      "meaning": "借烛光"
+    },
+    {
+      "pattern": "a candle flame",
+      "meaning": "烛火"
+    },
+    {
+      "pattern": "candle wax",
+      "meaning": "蜡烛泪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} burned quietly on the wooden table.",
+      "cn": "一支蜡烛在木桌上静静燃着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She lit a {{w}} when the power went off.",
+      "cn": "停电时她点了一支蜡烛。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He blew out all the {{w}}s at once.",
+      "cn": "他一口气吹灭了所有蜡烛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We read by {{w}} light that night.",
+      "cn": "那晚我们借着烛光读书。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "点蜡烛用 light",
+      "text": "熄灭用 blow out。",
+      "wrong": "open the candle",
+      "right": "light the candle"
+    },
+    {
+      "tip": "\"借烛光\"用 by candle light",
+      "text": "不加 the。",
+      "wrong": "by the candle light",
+      "right": "by candle light"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "candles。",
+      "wrong": "candlees",
+      "right": "candles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "candle",
+        "蜡烛",
+        "light a candle"
+      ],
+      [
+        "lamp",
+        "灯",
+        "a desk lamp"
+      ],
+      [
+        "torch",
+        "手电",
+        "a torch in hand"
+      ],
+      [
+        "flame",
+        "火焰",
+        "a small flame"
+      ],
+      [
+        "lantern",
+        "灯笼",
+        "a paper lantern"
+      ]
+    ],
+    "chant": "蜡烛 candle，灯 lamp，手电 torch，灯笼 lantern。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ burned quietly on the wooden table.",
+      "answer": "candle",
+      "hint": "蜡烛"
+    },
+    {
+      "sentence": "She lit a ___ when the power went off.",
+      "answer": "candle",
+      "hint": "蜡烛"
+    },
+    {
+      "sentence": "He blew out all the ___s at once.",
+      "answer": "candle",
+      "hint": "蜡烛"
+    },
+    {
+      "sentence": "We read by ___ light that night.",
+      "answer": "candle",
+      "hint": "烛"
+    },
+    {
+      "sentence": "The ___ flame moved in the wind.",
+      "answer": "candle",
+      "hint": "蜡烛"
+    }
+  ],
+  "review": [
+    "复述木桌烛火的画面",
+    "记 cand 发光",
+    "点蜡烛用 light",
+    "区分 candle / lamp"
+  ],
+  "writeSample": "A {{w}} burned quietly on the wooden table."
+}

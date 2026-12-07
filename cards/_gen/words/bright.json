@@ -1,0 +1,204 @@
+{
+  "word": "bright",
+  "ipaUK": "braɪt",
+  "ipaUS": "braɪt",
+  "pos": "adj.",
+  "gloss": "明亮的 · 聪明的",
+  "skin": {
+    "name": "明亮的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bright < berht（光亮）",
+    "origin": "亮到晃眼",
+    "sense": "画面里晨光把餐桌照得发白"
+  },
+  "scene": {
+    "main": "窗边的早餐桌旁坐着一个孩子，阳光穿过玻璃把桌面照得发亮，盘子里的食物颜色鲜亮",
+    "sub": "亮到晃眼",
+    "template": "bright",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "bright",
+      "p": "/braɪt/",
+      "m": "明亮的"
+    },
+    {
+      "pos": "adv.",
+      "w": "brightly",
+      "p": "/ˈbraɪtli/",
+      "m": "明亮地"
+    },
+    {
+      "pos": "v.",
+      "w": "brighten",
+      "p": "/ˈbraɪtn/",
+      "m": "使明亮"
+    },
+    {
+      "pos": "n.",
+      "w": "brightness",
+      "p": "/ˈbraɪtnəs/",
+      "m": "亮度"
+    },
+    {
+      "pos": "adj.",
+      "w": "dark",
+      "p": "/dɑːk/",
+      "m": "暗的"
+    },
+    {
+      "pos": "adj.",
+      "w": "clever",
+      "p": "/ˈklevə/",
+      "m": "聪明的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bright morning",
+      "meaning": "明亮的早晨"
+    },
+    {
+      "pattern": "bright colours",
+      "meaning": "鲜艳的颜色"
+    },
+    {
+      "pattern": "bright idea",
+      "meaning": "好主意"
+    },
+    {
+      "pattern": "bright future",
+      "meaning": "光明的未来"
+    },
+    {
+      "pattern": "bright student",
+      "meaning": "聪明的学生"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The kitchen was {{w}} with morning sun.",
+      "cn": "厨房被晨光照得通亮。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wore a {{w}} yellow dress.",
+      "cn": "她穿了一条鲜黄的裙子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is a {{w}} idea!",
+      "cn": "那是个好主意！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a {{w}} student in our class.",
+      "cn": "他是我们班一个聪明的学生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bright 兼指\"聪明\"",
+      "text": "口语常用。",
+      "wrong": "a bright mind 表聪明",
+      "right": "a bright idea"
+    },
+    {
+      "tip": "与 light 不同",
+      "text": "light 偏\"光线\"，bright 偏\"明亮的\"。",
+      "wrong": "a light room 表亮房",
+      "right": "a bright room"
+    },
+    {
+      "tip": "brightly 修饰动词",
+      "text": "形容词用 bright。",
+      "wrong": "shines bright 表很亮",
+      "right": "shines brightly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bright",
+        "明亮的",
+        "a bright room"
+      ],
+      [
+        "light",
+        "明亮的(光线)",
+        "a light room"
+      ],
+      [
+        "clever",
+        "聪明的",
+        "a clever boy"
+      ],
+      [
+        "shiny",
+        "有光泽的",
+        "shiny shoes"
+      ],
+      [
+        "dark",
+        "暗的",
+        "a dark night"
+      ]
+    ],
+    "chant": "明亮 bright，聪明 clever，有光泽 shiny，暗 dark。"
+  },
+  "fills": [
+    {
+      "sentence": "The kitchen was ___ with morning sun.",
+      "answer": "bright",
+      "hint": "明亮"
+    },
+    {
+      "sentence": "She wore a ___ yellow dress.",
+      "answer": "bright",
+      "hint": "鲜艳"
+    },
+    {
+      "sentence": "That is a ___ idea!",
+      "answer": "bright",
+      "hint": "好"
+    },
+    {
+      "sentence": "He is a ___ student in our class.",
+      "answer": "bright",
+      "hint": "聪明"
+    },
+    {
+      "sentence": "The room was ___ and warm.",
+      "answer": "bright",
+      "hint": "明亮"
+    }
+  ],
+  "review": [
+    "复述晨光照亮餐桌的画面",
+    "记 bright 光亮",
+    "bright idea 表好主意",
+    "区分 bright / light"
+  ],
+  "writeSample": "The kitchen was {{w}} with morning sun."
+}

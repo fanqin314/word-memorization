@@ -1,0 +1,204 @@
+{
+  "word": "bee",
+  "ipaUK": "biː",
+  "ipaUS": "biː",
+  "pos": "n.",
+  "gloss": "蜜蜂",
+  "skin": {
+    "name": "蜜蜂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bee < bhi（嗡嗡）",
+    "origin": "嗡嗡响的那种虫",
+    "sense": "画面里它伏在橙花上采蜜"
+  },
+  "scene": {
+    "main": "一朵橙红的大花上停着一只黄黑相间的蜜蜂，翅膀微微张开，背后是淡蓝的天",
+    "sub": "嗡嗡响的那种虫",
+    "template": "bee",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bee",
+      "p": "/biː/",
+      "m": "蜜蜂"
+    },
+    {
+      "pos": "n.",
+      "w": "honey",
+      "p": "/ˈhʌni/",
+      "m": "蜂蜜"
+    },
+    {
+      "pos": "n.",
+      "w": "wax",
+      "p": "/wæks/",
+      "m": "蜡"
+    },
+    {
+      "pos": "n.",
+      "w": "insect",
+      "p": "/ˈɪnsekt/",
+      "m": "昆虫"
+    },
+    {
+      "pos": "n.",
+      "w": "hive",
+      "p": "/haɪv/",
+      "m": "蜂箱"
+    },
+    {
+      "pos": "n.",
+      "w": "sting",
+      "p": "/stɪŋ/",
+      "m": "蛰"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a busy bee",
+      "meaning": "忙碌的人"
+    },
+    {
+      "pattern": "queen bee",
+      "meaning": "蜂王"
+    },
+    {
+      "pattern": "bee hive",
+      "meaning": "蜂箱"
+    },
+    {
+      "pattern": "bee sting",
+      "meaning": "蜂蜇"
+    },
+    {
+      "pattern": "as busy as a bee",
+      "meaning": "忙得像蜜蜂"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} was resting on the orange flower.",
+      "cn": "一只蜜蜂停在橙色的花上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s make honey from flower juice.",
+      "cn": "蜜蜂用花汁酿蜜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is as busy as a {{w}} today.",
+      "cn": "他今天忙得团团转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s live in a wooden hive.",
+      "cn": "蜜蜂住在木蜂箱里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bee 与 be 同音",
+      "text": "be 是\"是\"。",
+      "wrong": "a bee in the garden 表昆虫",
+      "right": "a bee in the garden"
+    },
+    {
+      "tip": "蜜蜂 sting",
+      "text": "不用 bite。",
+      "wrong": "The bee bit me",
+      "right": "The bee stung me"
+    },
+    {
+      "tip": "复数是 bees",
+      "text": "不加 es。",
+      "wrong": "beeies",
+      "right": "bees"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bee",
+        "蜜蜂",
+        "a busy bee"
+      ],
+      [
+        "wasp",
+        "黄蜂",
+        "a big wasp"
+      ],
+      [
+        "ant",
+        "蚂蚁",
+        "a line of ants"
+      ],
+      [
+        "butterfly",
+        "蝴蝶",
+        "a bright butterfly"
+      ],
+      [
+        "honey",
+        "蜂蜜",
+        "sweet honey"
+      ]
+    ],
+    "chant": "蜜蜂 bee，黄蜂 wasp，蚂蚁 ant，蝴蝶 butterfly。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ was resting on the orange flower.",
+      "answer": "bee",
+      "hint": "蜜蜂"
+    },
+    {
+      "sentence": "___s make honey from flower juice.",
+      "answer": "Bee",
+      "hint": "蜜蜂"
+    },
+    {
+      "sentence": "He is as busy as a ___ today.",
+      "answer": "bee",
+      "hint": "蜜蜂"
+    },
+    {
+      "sentence": "The ___s live in a wooden hive.",
+      "answer": "bee",
+      "hint": "蜜蜂"
+    },
+    {
+      "sentence": "A ___ flew past my ear.",
+      "answer": "bee",
+      "hint": "蜜蜂"
+    }
+  ],
+  "review": [
+    "复述蜜蜂伏在花上的画面",
+    "记 bee 嗡嗡",
+    "蜜蜂蜇用 sting",
+    "区分 bee / wasp"
+  ],
+  "writeSample": "A {{w}} was resting on the orange flower."
+}

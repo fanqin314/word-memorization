@@ -1,0 +1,204 @@
+{
+  "word": "chemistry",
+  "ipaUK": "ˈkemɪstri",
+  "ipaUS": "ˈkemɪstri",
+  "pos": "n.",
+  "gloss": "化学",
+  "skin": {
+    "name": "化学",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "chem（炼金）+ -istry（学科）",
+    "origin": "讲物质怎么变的那门课",
+    "sense": "画面里两个学生在试管前操作"
+  },
+  "scene": {
+    "main": "实验台前两名学生一起操作试管和烧瓶，一人举着试管看颜色，桌上摆着几只玻璃器皿",
+    "sub": "讲物质怎么变的那门课",
+    "template": "chemistry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chemistry",
+      "p": "/ˈkemɪstri/",
+      "m": "化学"
+    },
+    {
+      "pos": "n.",
+      "w": "chemist",
+      "p": "/ˈkemɪst/",
+      "m": "化学家"
+    },
+    {
+      "pos": "adj.",
+      "w": "chemical",
+      "p": "/ˈkemɪkl/",
+      "m": "化学的"
+    },
+    {
+      "pos": "n.",
+      "w": "biology",
+      "p": "/baɪˈɒlədʒi/",
+      "m": "生物学"
+    },
+    {
+      "pos": "n.",
+      "w": "physics",
+      "p": "/ˈfɪzɪks/",
+      "m": "物理学"
+    },
+    {
+      "pos": "n.",
+      "w": "lab",
+      "p": "/læb/",
+      "m": "实验室"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "study chemistry",
+      "meaning": "学化学"
+    },
+    {
+      "pattern": "chemistry lab",
+      "meaning": "化学实验室"
+    },
+    {
+      "pattern": "organic chemistry",
+      "meaning": "有机化学"
+    },
+    {
+      "pattern": "chemistry class",
+      "meaning": "化学课"
+    },
+    {
+      "pattern": "a chemistry teacher",
+      "meaning": "化学老师"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two students are doing a {{w}} experiment.",
+      "cn": "这两名学生在做化学实验。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} explains how substances change.",
+      "cn": "化学解释物质如何变化。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our {{w}} lab is on the second floor.",
+      "cn": "我们的化学实验室在二楼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took {{w}} as her main subject.",
+      "cn": "她把化学作为主修科目。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "学科名不大写",
+      "text": "除句首外 chemistry 小写。",
+      "wrong": "I like Chemistry 表泛指",
+      "right": "I like chemistry"
+    },
+    {
+      "tip": "化学家是 chemist",
+      "text": "英式里 chemist 还指药店。",
+      "wrong": "a chemistry man 表化学家",
+      "right": "a chemist"
+    },
+    {
+      "tip": "化学物质是 chemical",
+      "text": "可作名词。",
+      "wrong": "a chemistry substance",
+      "right": "a chemical"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chemistry",
+        "化学",
+        "study chemistry"
+      ],
+      [
+        "physics",
+        "物理学",
+        "modern physics"
+      ],
+      [
+        "biology",
+        "生物学",
+        "marine biology"
+      ],
+      [
+        "chemical",
+        "化学品",
+        "harmful chemicals"
+      ],
+      [
+        "lab",
+        "实验室",
+        "a science lab"
+      ]
+    ],
+    "chant": "化学 chemistry，物理学 physics，生物学 biology，化学品 chemical。"
+  },
+  "fills": [
+    {
+      "sentence": "The two students are doing a ___ experiment.",
+      "answer": "chemistry",
+      "hint": "化学"
+    },
+    {
+      "sentence": "___ explains how substances change.",
+      "answer": "Chemistry",
+      "hint": "化学"
+    },
+    {
+      "sentence": "Our ___ lab is on the second floor.",
+      "answer": "chemistry",
+      "hint": "化学"
+    },
+    {
+      "sentence": "She took ___ as her main subject.",
+      "answer": "chemistry",
+      "hint": "化学"
+    },
+    {
+      "sentence": "He mixed two ___s in the tube.",
+      "answer": "chemical",
+      "hint": "化学品"
+    }
+  ],
+  "review": [
+    "复述学生做实验的画面",
+    "记 chem 炼金 + istry 学科",
+    "化学家是 chemist",
+    "区分 chemistry / chemical"
+  ],
+  "writeSample": "The two students are doing a {{w}} experiment."
+}

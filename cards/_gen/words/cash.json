@@ -1,0 +1,204 @@
+{
+  "word": "cash",
+  "ipaUK": "kæʃ",
+  "ipaUS": "kæʃ",
+  "pos": "n.",
+  "gloss": "现金",
+  "skin": {
+    "name": "现金",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cash < caisse（钱箱）",
+    "origin": "能从手里递出去的现钱",
+    "sense": "画面里她把纸币递到摊主手里"
+  },
+  "scene": {
+    "main": "水果摊前一位顾客从手里递出纸币，摊主伸手接过，摊上堆着红苹果，身后是湖水",
+    "sub": "能从手里递出去的现钱",
+    "template": "cash",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cash",
+      "p": "/kæʃ/",
+      "m": "现金"
+    },
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "纸币"
+    },
+    {
+      "pos": "n.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "零钱"
+    },
+    {
+      "pos": "n.",
+      "w": "card",
+      "p": "/kɑːd/",
+      "m": "卡"
+    },
+    {
+      "pos": "n.",
+      "w": "payment",
+      "p": "/ˈpeɪmənt/",
+      "m": "付款"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pay in cash",
+      "meaning": "用现金支付"
+    },
+    {
+      "pattern": "cash desk",
+      "meaning": "收银台"
+    },
+    {
+      "pattern": "cash machine",
+      "meaning": "取款机"
+    },
+    {
+      "pattern": "short of cash",
+      "meaning": "手头紧"
+    },
+    {
+      "pattern": "cash only",
+      "meaning": "只收现金"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She paid the fruit seller in {{w}}.",
+      "cn": "她用现金付给水果摊主。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This small shop only takes {{w}}.",
+      "cn": "这家小店只收现金。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have no {{w}} with me today.",
+      "cn": "我今天身上没现钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He drew some {{w}} from the machine.",
+      "cn": "他从取款机取了些现金。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pay in cash 用 in",
+      "text": "不说 pay by cash。",
+      "wrong": "pay by cash",
+      "right": "pay in cash"
+    },
+    {
+      "tip": "cash 不可数",
+      "text": "不说 a cash。",
+      "wrong": "a cash 表一笔现金",
+      "right": "some cash"
+    },
+    {
+      "tip": "cash 与 change 不同",
+      "text": "change 是找的零钱。",
+      "wrong": "keep the cash 表留零钱",
+      "right": "keep the change"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cash",
+        "现金",
+        "pay in cash"
+      ],
+      [
+        "coin",
+        "硬币",
+        "a gold coin"
+      ],
+      [
+        "note",
+        "纸币",
+        "a ten-yuan note"
+      ],
+      [
+        "change",
+        "零钱",
+        "keep the change"
+      ],
+      [
+        "card",
+        "卡",
+        "pay by card"
+      ]
+    ],
+    "chant": "现金 cash，硬币 coin，纸币 note，零钱 change。"
+  },
+  "fills": [
+    {
+      "sentence": "She paid the fruit seller in ___.",
+      "answer": "cash",
+      "hint": "现金"
+    },
+    {
+      "sentence": "This small shop only takes ___.",
+      "answer": "cash",
+      "hint": "现金"
+    },
+    {
+      "sentence": "I have no ___ with me today.",
+      "answer": "cash",
+      "hint": "现钱"
+    },
+    {
+      "sentence": "He drew some ___ from the machine.",
+      "answer": "cash",
+      "hint": "现金"
+    },
+    {
+      "sentence": "They asked for ___ instead of a card.",
+      "answer": "cash",
+      "hint": "现金"
+    }
+  ],
+  "review": [
+    "复述递纸币买苹果的画面",
+    "记 cash 钱箱",
+    "pay in cash",
+    "区分 cash / change"
+  ],
+  "writeSample": "She paid the fruit seller in {{w}}."
+}

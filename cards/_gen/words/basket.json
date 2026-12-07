@@ -1,0 +1,204 @@
+{
+  "word": "basket",
+  "ipaUK": "ˈbɑːskɪt",
+  "ipaUS": "ˈbæskɪt",
+  "pos": "n.",
+  "gloss": "篮子 · 筐",
+  "skin": {
+    "name": "篮子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bask（编）+ -et（小）",
+    "origin": "用枝条编成的容器",
+    "sense": "画面里满篮的苹果堆成小山"
+  },
+  "scene": {
+    "main": "木桌上放着一只编织篮子，里头堆满了红苹果，桌边铺着格纹桌布",
+    "sub": "用枝条编成的容器",
+    "template": "basket",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "basket",
+      "p": "/ˈbɑːskɪt/",
+      "m": "篮子"
+    },
+    {
+      "pos": "n.",
+      "w": "basketful",
+      "p": "/ˈbɑːskɪtfʊl/",
+      "m": "一篮"
+    },
+    {
+      "pos": "n.",
+      "w": "box",
+      "p": "/bɒks/",
+      "m": "箱子"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "袋子"
+    },
+    {
+      "pos": "n.",
+      "w": "container",
+      "p": "/kənˈteɪnə/",
+      "m": "容器"
+    },
+    {
+      "pos": "n.",
+      "w": "handle",
+      "p": "/ˈhændl/",
+      "m": "提手"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a basket of fruit",
+      "meaning": "一篮水果"
+    },
+    {
+      "pattern": "shopping basket",
+      "meaning": "购物篮"
+    },
+    {
+      "pattern": "put in a basket",
+      "meaning": "放进篮子"
+    },
+    {
+      "pattern": "wicker basket",
+      "meaning": "藤篮"
+    },
+    {
+      "pattern": "basket case",
+      "meaning": "一团糟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was full of red apples.",
+      "cn": "篮子里装满了红苹果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She carried a {{w}} of fruit to the table.",
+      "cn": "她端着一篮水果到桌边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the bread in the {{w}}, please.",
+      "cn": "请把面包放进篮子里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a wicker {{w}} at the market.",
+      "cn": "他在市场上买了一只藤篮。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "basket 是编的容器",
+      "text": "方硬容器用 box。",
+      "wrong": "a wooden basket 表木箱",
+      "right": "a wooden box"
+    },
+    {
+      "tip": "一篮用 a basket of",
+      "text": "a basketful 也可。",
+      "wrong": "a basket fruits",
+      "right": "a basket of fruit"
+    },
+    {
+      "tip": "购物篮不是购物车",
+      "text": "购物车是 trolley 或 cart。",
+      "wrong": "push a shopping basket 表推车",
+      "right": "push a shopping trolley"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "basket",
+        "篮子",
+        "a basket of fruit"
+      ],
+      [
+        "box",
+        "箱子",
+        "a wooden box"
+      ],
+      [
+        "bag",
+        "袋子",
+        "a paper bag"
+      ],
+      [
+        "cart",
+        "推车",
+        "a shopping cart"
+      ],
+      [
+        "bucket",
+        "桶",
+        "a water bucket"
+      ]
+    ],
+    "chant": "篮子 basket，箱子 box，袋子 bag，桶 bucket。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ was full of red apples.",
+      "answer": "basket",
+      "hint": "篮子"
+    },
+    {
+      "sentence": "She carried a ___ of fruit to the table.",
+      "answer": "basket",
+      "hint": "篮子"
+    },
+    {
+      "sentence": "Put the bread in the ___, please.",
+      "answer": "basket",
+      "hint": "篮子"
+    },
+    {
+      "sentence": "He bought a wicker ___ at the market.",
+      "answer": "basket",
+      "hint": "篮子"
+    },
+    {
+      "sentence": "The ___ has a strong handle.",
+      "answer": "basket",
+      "hint": "篮子"
+    }
+  ],
+  "review": [
+    "复述满篮苹果的画面",
+    "记 bask 编 + et 小",
+    "a basket of fruit",
+    "区分 basket / box"
+  ],
+  "writeSample": "The {{w}} was full of red apples."
+}

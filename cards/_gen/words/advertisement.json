@@ -1,0 +1,204 @@
+{
+  "word": "advertisement",
+  "ipaUK": "ədˈvɜːtɪsmənt",
+  "ipaUS": "ˌædvərˈtaɪzmənt",
+  "pos": "n.",
+  "gloss": "广告 · 宣传",
+  "skin": {
+    "name": "广告",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ vert（转）+ -isement",
+    "origin": "把目光转向这边",
+    "sense": "画面里他被橱窗的牌子吸引"
+  },
+  "scene": {
+    "main": "街边店铺的玻璃橱窗前，一位男士停下脚步，橱窗里立着一张画着红色自行车的广告牌",
+    "sub": "把目光转向这边",
+    "template": "advertisement",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "advertisement",
+      "p": "/ədˈvɜːtɪsmənt/",
+      "m": "广告"
+    },
+    {
+      "pos": "v.",
+      "w": "advertise",
+      "p": "/ˈædvətaɪz/",
+      "m": "做广告"
+    },
+    {
+      "pos": "n.",
+      "w": "ad",
+      "p": "/æd/",
+      "m": "广告(口语)"
+    },
+    {
+      "pos": "n.",
+      "w": "advertising",
+      "p": "/ˈædvətaɪzɪŋ/",
+      "m": "广告业"
+    },
+    {
+      "pos": "n.",
+      "w": "advertiser",
+      "p": "/ˈædvətaɪzə/",
+      "m": "广告主"
+    },
+    {
+      "pos": "adj.",
+      "w": "advertised",
+      "p": "/ˈædvətaɪzd/",
+      "m": "广告宣传的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "put an advertisement",
+      "meaning": "登广告"
+    },
+    {
+      "pattern": "job advertisement",
+      "meaning": "招聘广告"
+    },
+    {
+      "pattern": "advertisement for",
+      "meaning": "为…做的广告"
+    },
+    {
+      "pattern": "online advertisement",
+      "meaning": "网络广告"
+    },
+    {
+      "pattern": "advertisement board",
+      "meaning": "广告牌"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stopped to read the {{w}} in the window.",
+      "cn": "他停下来看橱窗里的广告。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many companies {{w}} their goods online.",
+      "cn": "许多公司在网上为商品做广告。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I saw a job {{w}} in the paper.",
+      "cn": "我在报上看到一则招聘广告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} shows a red bicycle.",
+      "cn": "这则广告上画着一辆红色自行车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "动词是 advertise",
+      "text": "做广告的动作要用动词。",
+      "wrong": "They advertisement the car",
+      "right": "They advertise the car"
+    },
+    {
+      "tip": "口语缩写是 ad",
+      "text": "口语常说 ad。",
+      "wrong": "an advert 英式口语",
+      "right": "an ad"
+    },
+    {
+      "tip": "介词是 for",
+      "text": "\"为某物做广告\"用 for。",
+      "wrong": "an ad of shoes",
+      "right": "an ad for shoes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "advertisement",
+        "广告",
+        "a job advertisement"
+      ],
+      [
+        "advertising",
+        "广告业",
+        "the advertising industry"
+      ],
+      [
+        "poster",
+        "海报",
+        "a wall poster"
+      ],
+      [
+        "notice",
+        "告示",
+        "a notice on the door"
+      ],
+      [
+        "slogan",
+        "广告语",
+        "a clever slogan"
+      ]
+    ],
+    "chant": "广告 advertisement，广告业 advertising，海报 poster，告示 notice。"
+  },
+  "fills": [
+    {
+      "sentence": "He stopped to read the ___ in the window.",
+      "answer": "advertisement",
+      "hint": "广告"
+    },
+    {
+      "sentence": "Many companies ___ their goods online.",
+      "answer": "advertise",
+      "hint": "做广告"
+    },
+    {
+      "sentence": "I saw a job ___ in the paper.",
+      "answer": "advertisement",
+      "hint": "广告"
+    },
+    {
+      "sentence": "The ___ shows a red bicycle.",
+      "answer": "advertisement",
+      "hint": "广告"
+    },
+    {
+      "sentence": "They put an ___ on the wall.",
+      "answer": "advertisement",
+      "hint": "广告"
+    }
+  ],
+  "review": [
+    "复述驻足看橱窗广告的画面",
+    "记 ad- 向 + vert 转",
+    "动词是 advertise",
+    "区分 advertisement / advertising"
+  ],
+  "writeSample": "He stopped to read the {{w}} in the window."
+}

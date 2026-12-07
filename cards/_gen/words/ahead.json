@@ -1,0 +1,204 @@
+{
+  "word": "ahead",
+  "ipaUK": "əˈhed",
+  "ipaUS": "əˈhed",
+  "pos": "adv.",
+  "gloss": "在前面 · 向前",
+  "skin": {
+    "name": "在前面",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ head（头）",
+    "origin": "走在头里",
+    "sense": "画面里他走在队伍最前"
+  },
+  "scene": {
+    "main": "森林小路上，一个人背着包走在前面，另一个跟在后面，远处群山泛着晨光",
+    "sub": "走在头里",
+    "template": "ahead",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "ahead",
+      "p": "/əˈhed/",
+      "m": "在前面"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "adv.",
+      "w": "behind",
+      "p": "/bɪˈhaɪnd/",
+      "m": "在后面"
+    },
+    {
+      "pos": "n.",
+      "w": "lead",
+      "p": "/liːd/",
+      "m": "领先"
+    },
+    {
+      "pos": "adv.",
+      "w": "forward",
+      "p": "/ˈfɔːwəd/",
+      "m": "向前"
+    },
+    {
+      "pos": "n.",
+      "w": "future",
+      "p": "/ˈfjuːtʃə/",
+      "m": "未来"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go ahead",
+      "meaning": "继续；请便"
+    },
+    {
+      "pattern": "ahead of",
+      "meaning": "在…前面"
+    },
+    {
+      "pattern": "look ahead",
+      "meaning": "向前看"
+    },
+    {
+      "pattern": "straight ahead",
+      "meaning": "一直向前"
+    },
+    {
+      "pattern": "plan ahead",
+      "meaning": "提前计划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He walked {{w}} along the forest path.",
+      "cn": "他沿着林间小路走在前面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should plan {{w}} for the exam.",
+      "cn": "我们应提前为考试做计划。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Go {{w}} and turn left at the corner.",
+      "cn": "一直往前走，在拐角左转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is far {{w}} of the others.",
+      "cn": "她远远领先于其他人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ahead of 表在前面",
+      "text": "\"在…之前\"用 ahead of。",
+      "wrong": "ahead the class",
+      "right": "ahead of the class"
+    },
+    {
+      "tip": "go ahead 是固定语",
+      "text": "表示\"请便、继续\"。",
+      "wrong": "go ahead of you 表请便",
+      "right": "go ahead"
+    },
+    {
+      "tip": "ahead 是副词",
+      "text": "不能直接修饰名词。",
+      "wrong": "the ahead road",
+      "right": "the road ahead"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ahead",
+        "在前面",
+        "go ahead"
+      ],
+      [
+        "forward",
+        "向前",
+        "move forward"
+      ],
+      [
+        "before",
+        "在…之前",
+        "before lunch"
+      ],
+      [
+        "behind",
+        "在后面",
+        "stay behind"
+      ],
+      [
+        "front",
+        "前部",
+        "in front of"
+      ]
+    ],
+    "chant": "在前面 ahead，向前 forward，在后面 behind，前部 front。"
+  },
+  "fills": [
+    {
+      "sentence": "He walked ___ along the forest path.",
+      "answer": "ahead",
+      "hint": "在前面"
+    },
+    {
+      "sentence": "We should plan ___ for the exam.",
+      "answer": "ahead",
+      "hint": "提前"
+    },
+    {
+      "sentence": "Go ___ and turn left at the corner.",
+      "answer": "ahead",
+      "hint": "向前"
+    },
+    {
+      "sentence": "She is far ___ of the others.",
+      "answer": "ahead",
+      "hint": "领先"
+    },
+    {
+      "sentence": "The road ___ is full of stones.",
+      "answer": "ahead",
+      "hint": "前方"
+    }
+  ],
+  "review": [
+    "复述林间小路前行的画面",
+    "记 a- 在 + head 头",
+    "ahead of 表在…前面",
+    "区分 ahead / forward"
+  ],
+  "writeSample": "He walked {{w}} along the forest path."
+}

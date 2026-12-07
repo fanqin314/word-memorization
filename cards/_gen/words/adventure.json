@@ -1,0 +1,204 @@
+{
+  "word": "adventure",
+  "ipaUK": "ədˈventʃə",
+  "ipaUS": "ədˈventʃər",
+  "pos": "n.",
+  "gloss": "冒险 · 奇遇",
+  "skin": {
+    "name": "冒险",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ vent（来）+ -ure",
+    "origin": "将要来到的未知之事",
+    "sense": "画面里他们踏上摇晃的吊桥"
+  },
+  "scene": {
+    "main": "山谷间一道吊桥横跨河面，两个人一前一后走上桥，牛群在河边低头吃草",
+    "sub": "将要来到的未知之事",
+    "template": "adventure",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "adventure",
+      "p": "/ədˈventʃə/",
+      "m": "冒险"
+    },
+    {
+      "pos": "n.",
+      "w": "adventurer",
+      "p": "/ədˈventʃərə/",
+      "m": "冒险家"
+    },
+    {
+      "pos": "adj.",
+      "w": "adventurous",
+      "p": "/ədˈventʃərəs/",
+      "m": "爱冒险的"
+    },
+    {
+      "pos": "n.",
+      "w": "venture",
+      "p": "/ˈventʃə/",
+      "m": "风险事业"
+    },
+    {
+      "pos": "n.",
+      "w": "journey",
+      "p": "/ˈdʒɜːni/",
+      "m": "旅程"
+    },
+    {
+      "pos": "n.",
+      "w": "risk",
+      "p": "/rɪsk/",
+      "m": "风险"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a great adventure",
+      "meaning": "一次伟大冒险"
+    },
+    {
+      "pattern": "go on an adventure",
+      "meaning": "去冒险"
+    },
+    {
+      "pattern": "adventure story",
+      "meaning": "冒险故事"
+    },
+    {
+      "pattern": "sense of adventure",
+      "meaning": "冒险精神"
+    },
+    {
+      "pattern": "adventure travel",
+      "meaning": "探险旅行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They crossed the bridge on a wild {{w}}.",
+      "cn": "他们在一次狂野的冒险中走过了那座桥。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading opens a new {{w}} for us.",
+      "cn": "阅读为我们打开一场新的冒险。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He loves {{w}} stories about the sea.",
+      "cn": "他喜欢关于大海的冒险故事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their trip turned into a real {{w}}.",
+      "cn": "他们的旅行变成了一场真正的冒险。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词后缀是 -ure",
+      "text": "adventure 是名词。",
+      "wrong": "an adventuring story",
+      "right": "an adventure story"
+    },
+    {
+      "tip": "形容词是 adventurous",
+      "text": "\"爱冒险的\"用形容词。",
+      "wrong": "an adventure man",
+      "right": "an adventurous man"
+    },
+    {
+      "tip": "venture 指风险事业",
+      "text": "商业上常说 joint venture。",
+      "wrong": "a business adventure",
+      "right": "a business venture"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "adventure",
+        "冒险",
+        "go on an adventure"
+      ],
+      [
+        "venture",
+        "风险事业",
+        "a joint venture"
+      ],
+      [
+        "journey",
+        "旅程",
+        "a long journey"
+      ],
+      [
+        "risk",
+        "风险",
+        "take a risk"
+      ],
+      [
+        "trip",
+        "出行",
+        "a short trip"
+      ]
+    ],
+    "chant": "冒险 adventure，风险事业 venture，旅程 journey，风险 risk。"
+  },
+  "fills": [
+    {
+      "sentence": "They crossed the bridge on a wild ___.",
+      "answer": "adventure",
+      "hint": "冒险"
+    },
+    {
+      "sentence": "Reading opens a new ___ for us.",
+      "answer": "adventure",
+      "hint": "冒险"
+    },
+    {
+      "sentence": "He loves ___ stories about the sea.",
+      "answer": "adventure",
+      "hint": "冒险"
+    },
+    {
+      "sentence": "Their trip turned into a real ___.",
+      "answer": "adventure",
+      "hint": "冒险"
+    },
+    {
+      "sentence": "She is a girl with a sense of ___.",
+      "answer": "adventure",
+      "hint": "冒险精神"
+    }
+  ],
+  "review": [
+    "复述两人走过吊桥的画面",
+    "记 ad- 向 + vent 来",
+    "go on an adventure",
+    "区分 adventure / venture"
+  ],
+  "writeSample": "They crossed the bridge on a wild {{w}}."
+}

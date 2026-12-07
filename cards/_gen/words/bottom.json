@@ -1,0 +1,204 @@
+{
+  "word": "bottom",
+  "ipaUK": "ˈbɒtəm",
+  "ipaUS": "ˈbɑːtəm",
+  "pos": "n.",
+  "gloss": "底部 · 最下面",
+  "skin": {
+    "name": "底部",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bottom < botm（底部）",
+    "origin": "最底下的那一层",
+    "sense": "画面里橘子全沉在袋底"
+  },
+  "scene": {
+    "main": "一只布袋敞着口，里头装满橘子，几只已经滚到袋底，桌布铺在旁边",
+    "sub": "最底下的那一层",
+    "template": "bottom",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bottom",
+      "p": "/ˈbɒtəm/",
+      "m": "底部"
+    },
+    {
+      "pos": "n.",
+      "w": "top",
+      "p": "/tɒp/",
+      "m": "顶部"
+    },
+    {
+      "pos": "n.",
+      "w": "base",
+      "p": "/beɪs/",
+      "m": "基底"
+    },
+    {
+      "pos": "adj.",
+      "w": "low",
+      "p": "/ləʊ/",
+      "m": "低的"
+    },
+    {
+      "pos": "n.",
+      "w": "depth",
+      "p": "/depθ/",
+      "m": "深度"
+    },
+    {
+      "pos": "adv.",
+      "w": "down",
+      "p": "/daʊn/",
+      "m": "向下"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at the bottom of",
+      "meaning": "在…底部"
+    },
+    {
+      "pattern": "from top to bottom",
+      "meaning": "从上到下"
+    },
+    {
+      "pattern": "bottom line",
+      "meaning": "底线"
+    },
+    {
+      "pattern": "the bottom of the page",
+      "meaning": "页面底部"
+    },
+    {
+      "pattern": "get to the bottom of",
+      "meaning": "弄清真相"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The oranges rolled to the {{w}} of the bag.",
+      "cn": "橘子滚到了袋底。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Write your name at the {{w}} of the page.",
+      "cn": "把你的名字写在页面底部。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We cleaned the house from top to {{w}}.",
+      "cn": "我们把房子从上到下打扫了一遍。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The ship sank to the {{w}} of the sea.",
+      "cn": "船沉到海底。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at the bottom of",
+      "text": "\"在…底部\"用 at。",
+      "wrong": "in the bottom of the bag",
+      "right": "at the bottom of the bag"
+    },
+    {
+      "tip": "与 base 不同",
+      "text": "base 偏底座、基础。",
+      "wrong": "the bottom of the mountain 表山基",
+      "right": "the base of the mountain"
+    },
+    {
+      "tip": "bottom 也指\"末端\"",
+      "text": "页面底部也说 bottom。",
+      "wrong": "the end of the page 表页末",
+      "right": "the bottom of the page"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bottom",
+        "底部",
+        "at the bottom"
+      ],
+      [
+        "top",
+        "顶部",
+        "at the top"
+      ],
+      [
+        "base",
+        "基底",
+        "the base of the tower"
+      ],
+      [
+        "floor",
+        "地面",
+        "on the floor"
+      ],
+      [
+        "depth",
+        "深度",
+        "the depth of the lake"
+      ]
+    ],
+    "chant": "底部 bottom，顶部 top，基底 base，深度 depth。"
+  },
+  "fills": [
+    {
+      "sentence": "The oranges rolled to the ___ of the bag.",
+      "answer": "bottom",
+      "hint": "底部"
+    },
+    {
+      "sentence": "Write your name at the ___ of the page.",
+      "answer": "bottom",
+      "hint": "底部"
+    },
+    {
+      "sentence": "We cleaned the house from top to ___.",
+      "answer": "bottom",
+      "hint": "底部"
+    },
+    {
+      "sentence": "The ship sank to the ___ of the sea.",
+      "answer": "bottom",
+      "hint": "海底"
+    },
+    {
+      "sentence": "Her name was at the ___ of the list.",
+      "answer": "bottom",
+      "hint": "末尾"
+    }
+  ],
+  "review": [
+    "复述袋里橘子的画面",
+    "记 bottom 底部",
+    "at the bottom of",
+    "区分 bottom / base"
+  ],
+  "writeSample": "The oranges rolled to the {{w}} of the bag."
+}

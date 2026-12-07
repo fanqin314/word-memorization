@@ -1,0 +1,204 @@
+{
+  "word": "button",
+  "ipaUK": "ˈbʌtn",
+  "ipaUS": "ˈbʌtn",
+  "pos": "n.",
+  "gloss": "按钮 · 纽扣",
+  "skin": {
+    "name": "按钮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "button < bouton（纽扣）",
+    "origin": "一按就动的那颗",
+    "sense": "画面里洗衣机上那颗圆钮"
+  },
+  "scene": {
+    "main": "洗衣机正面一个圆形的控制钮特写，钮边有刻度，后面是半开的机门和干净的厨房",
+    "sub": "一按就动的那颗",
+    "template": "button",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "button",
+      "p": "/ˈbʌtn/",
+      "m": "按钮"
+    },
+    {
+      "pos": "v.",
+      "w": "press",
+      "p": "/pres/",
+      "m": "按"
+    },
+    {
+      "pos": "n.",
+      "w": "switch",
+      "p": "/swɪtʃ/",
+      "m": "开关"
+    },
+    {
+      "pos": "n.",
+      "w": "key",
+      "p": "/kiː/",
+      "m": "按键"
+    },
+    {
+      "pos": "n.",
+      "w": "knob",
+      "p": "/nɒb/",
+      "m": "旋钮"
+    },
+    {
+      "pos": "v.",
+      "w": "fasten",
+      "p": "/ˈfɑːsn/",
+      "m": "系上"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "press the button",
+      "meaning": "按按钮"
+    },
+    {
+      "pattern": "push a button",
+      "meaning": "按一下"
+    },
+    {
+      "pattern": "button up",
+      "meaning": "扣好"
+    },
+    {
+      "pattern": "the button on the shirt",
+      "meaning": "衬衫上的纽扣"
+    },
+    {
+      "pattern": "power button",
+      "meaning": "电源键"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Press the round {{w}} to start the machine.",
+      "cn": "按下圆形按钮启动机器。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed up his coat against the wind.",
+      "cn": "他扣好大衣挡风。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} turns on the light?",
+      "cn": "哪个按钮开灯？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} came off her sleeve.",
+      "cn": "她袖子上掉了一颗纽扣。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "按钮与纽扣同词",
+      "text": "靠语境区分。",
+      "wrong": "a button of the shirt 表按钮",
+      "right": "a button on the shirt"
+    },
+    {
+      "tip": "\"按下\"用 press",
+      "text": "也可用 push。",
+      "wrong": "open the button",
+      "right": "press the button"
+    },
+    {
+      "tip": "button up 表扣好",
+      "text": "固定短语。",
+      "wrong": "button the coat 表扣上",
+      "right": "button up the coat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "button",
+        "按钮",
+        "press the button"
+      ],
+      [
+        "switch",
+        "开关",
+        "flip the switch"
+      ],
+      [
+        "knob",
+        "旋钮",
+        "turn the knob"
+      ],
+      [
+        "key",
+        "按键",
+        "hit the key"
+      ],
+      [
+        "handle",
+        "把手",
+        "pull the handle"
+      ]
+    ],
+    "chant": "按钮 button，开关 switch，旋钮 knob，按键 key。"
+  },
+  "fills": [
+    {
+      "sentence": "Press the round ___ to start the machine.",
+      "answer": "button",
+      "hint": "按钮"
+    },
+    {
+      "sentence": "He ___ed up his coat against the wind.",
+      "answer": "button",
+      "hint": "扣"
+    },
+    {
+      "sentence": "Which ___ turns on the light?",
+      "answer": "button",
+      "hint": "按钮"
+    },
+    {
+      "sentence": "A ___ came off her sleeve.",
+      "answer": "button",
+      "hint": "纽扣"
+    },
+    {
+      "sentence": "She pressed the red ___ in a hurry.",
+      "answer": "button",
+      "hint": "按钮"
+    }
+  ],
+  "review": [
+    "复述洗衣机圆钮的画面",
+    "记 button 纽扣/按钮",
+    "按下用 press",
+    "区分 button / switch"
+  ],
+  "writeSample": "Press the round {{w}} to start the machine."
+}

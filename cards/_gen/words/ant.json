@@ -1,0 +1,204 @@
+{
+  "word": "ant",
+  "ipaUK": "ænt",
+  "ipaUS": "ænt",
+  "pos": "n.",
+  "gloss": "蚂蚁",
+  "skin": {
+    "name": "蚂蚁",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ant < em（蚂蚁）",
+    "origin": "那种小小的爬虫",
+    "sense": "画面里它拖着面包屑爬走"
+  },
+  "scene": {
+    "main": "厨房的瓷砖地板上，一只黑色蚂蚁正拖着一块面包屑往前爬，旁边立着一只陶土罐",
+    "sub": "那种小小的爬虫",
+    "template": "ant",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ant",
+      "p": "/ænt/",
+      "m": "蚂蚁"
+    },
+    {
+      "pos": "n.",
+      "w": "insect",
+      "p": "/ˈɪnsekt/",
+      "m": "昆虫"
+    },
+    {
+      "pos": "n.",
+      "w": "bee",
+      "p": "/biː/",
+      "m": "蜜蜂"
+    },
+    {
+      "pos": "n.",
+      "w": "butterfly",
+      "p": "/ˈbʌtəflaɪ/",
+      "m": "蝴蝶"
+    },
+    {
+      "pos": "n.",
+      "w": "spider",
+      "p": "/ˈspaɪdə/",
+      "m": "蜘蛛"
+    },
+    {
+      "pos": "n.",
+      "w": "nest",
+      "p": "/nest/",
+      "m": "巢"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a line of ants",
+      "meaning": "一队蚂蚁"
+    },
+    {
+      "pattern": "ant nest",
+      "meaning": "蚁巢"
+    },
+    {
+      "pattern": "worker ant",
+      "meaning": "工蚁"
+    },
+    {
+      "pattern": "ant hill",
+      "meaning": "蚁丘"
+    },
+    {
+      "pattern": "black ant",
+      "meaning": "黑蚂蚁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A black {{w}} was carrying a crumb across the floor.",
+      "cn": "一只黑蚂蚁正拖着面包屑穿过地板。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A line of {{w}}s climbed up the wall.",
+      "cn": "一队蚂蚁爬上了墙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}s live together in a nest.",
+      "cn": "蚂蚁一起住在巢里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s found the sugar in a minute.",
+      "cn": "蚂蚁一分钟就找到了糖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ant 与 aunt 读音相近",
+      "text": "aunt 是姑妈、姨妈。",
+      "wrong": "my ant came to visit",
+      "right": "my aunt came to visit"
+    },
+    {
+      "tip": "复数直接加 s",
+      "text": "ants 而不是 antes。",
+      "wrong": "antes",
+      "right": "ants"
+    },
+    {
+      "tip": "ant 是昆虫不是害虫统称",
+      "text": "害虫一般说 pest。",
+      "wrong": "ants and other ants",
+      "right": "ants and other pests"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ant",
+        "蚂蚁",
+        "a line of ants"
+      ],
+      [
+        "bee",
+        "蜜蜂",
+        "a busy bee"
+      ],
+      [
+        "spider",
+        "蜘蛛",
+        "a big spider"
+      ],
+      [
+        "insect",
+        "昆虫",
+        "a small insect"
+      ],
+      [
+        "pest",
+        "害虫",
+        "a garden pest"
+      ]
+    ],
+    "chant": "蚂蚁 ant，蜜蜂 bee，蜘蛛 spider，昆虫 insect。"
+  },
+  "fills": [
+    {
+      "sentence": "A black ___ was carrying a crumb across the floor.",
+      "answer": "ant",
+      "hint": "蚂蚁"
+    },
+    {
+      "sentence": "A line of ___s climbed up the wall.",
+      "answer": "ant",
+      "hint": "蚂蚁"
+    },
+    {
+      "sentence": "___s live together in a nest.",
+      "answer": "Ant",
+      "hint": "蚂蚁"
+    },
+    {
+      "sentence": "The ___s found the sugar in a minute.",
+      "answer": "ant",
+      "hint": "蚂蚁"
+    },
+    {
+      "sentence": "An ___ is a very small insect.",
+      "answer": "ant",
+      "hint": "蚂蚁"
+    }
+  ],
+  "review": [
+    "复述蚂蚁拖面包屑的画面",
+    "记 ant 蚂蚁",
+    "别与 aunt 混",
+    "区分 ant / insect"
+  ],
+  "writeSample": "A black {{w}} was carrying a crumb across the floor."
+}

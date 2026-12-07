@@ -1,0 +1,204 @@
+{
+  "word": "attention",
+  "ipaUK": "əˈtenʃn",
+  "ipaUS": "əˈtenʃn",
+  "pos": "n.",
+  "gloss": "注意 · 注意力",
+  "skin": {
+    "name": "注意",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "at-（向）+ tent（伸）+ -ion",
+    "origin": "把心神往那边伸",
+    "sense": "画面里两个孩子低头只做手上一件事"
+  },
+  "scene": {
+    "main": "桌前两个孩子低头做手工，一个人捏着纸片，一个人盯着手里的活儿，谁都没抬头",
+    "sub": "把心神往那边伸",
+    "template": "attention",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "attention",
+      "p": "/əˈtenʃn/",
+      "m": "注意"
+    },
+    {
+      "pos": "v.",
+      "w": "attend",
+      "p": "/əˈtend/",
+      "m": "出席"
+    },
+    {
+      "pos": "adj.",
+      "w": "attentive",
+      "p": "/əˈtentɪv/",
+      "m": "专心的"
+    },
+    {
+      "pos": "adv.",
+      "w": "attentively",
+      "p": "/əˈtentɪvli/",
+      "m": "专心地"
+    },
+    {
+      "pos": "n.",
+      "w": "focus",
+      "p": "/ˈfəʊkəs/",
+      "m": "专注"
+    },
+    {
+      "pos": "v.",
+      "w": "notice",
+      "p": "/ˈnəʊtɪs/",
+      "m": "注意到"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pay attention to",
+      "meaning": "注意"
+    },
+    {
+      "pattern": "draw attention",
+      "meaning": "引起注意"
+    },
+    {
+      "pattern": "attract attention",
+      "meaning": "吸引注意"
+    },
+    {
+      "pattern": "with attention",
+      "meaning": "专注地"
+    },
+    {
+      "pattern": "attention span",
+      "meaning": "注意力持续时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please pay {{w}} to the teacher.",
+      "cn": "请注意听老师讲。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The children gave full {{w}} to the work.",
+      "cn": "孩子们全神贯注地做活儿。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His loud voice drew everyone's {{w}}.",
+      "cn": "他大声说话吸引了所有人的注意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Reading needs close {{w}}.",
+      "cn": "阅读需要专注。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pay attention to 的 to 是介词",
+      "text": "后接名词或动名词。",
+      "wrong": "pay attention to read",
+      "right": "pay attention to reading"
+    },
+    {
+      "tip": "attention 不可数",
+      "text": "不加 s。",
+      "wrong": "many attentions",
+      "right": "much attention"
+    },
+    {
+      "tip": "动词是 attend",
+      "text": "attend 意为\"出席\"。",
+      "wrong": "attention the meeting",
+      "right": "attend the meeting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "attention",
+        "注意",
+        "pay attention to"
+      ],
+      [
+        "focus",
+        "专注",
+        "focus on"
+      ],
+      [
+        "care",
+        "留心",
+        "take care"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice the sign"
+      ],
+      [
+        "interest",
+        "兴趣",
+        "show interest in"
+      ]
+    ],
+    "chant": "注意 attention，专注 focus，留心 care，注意 notice。"
+  },
+  "fills": [
+    {
+      "sentence": "Please pay ___ to the teacher.",
+      "answer": "attention",
+      "hint": "注意"
+    },
+    {
+      "sentence": "The children gave full ___ to the work.",
+      "answer": "attention",
+      "hint": "注意"
+    },
+    {
+      "sentence": "His loud voice drew everyone's ___.",
+      "answer": "attention",
+      "hint": "注意"
+    },
+    {
+      "sentence": "Reading needs close ___.",
+      "answer": "attention",
+      "hint": "专注"
+    },
+    {
+      "sentence": "She paid no ___ to the noise.",
+      "answer": "attention",
+      "hint": "注意"
+    }
+  ],
+  "review": [
+    "复述两个孩子低头做手工的画面",
+    "记 at- 向 + tent 伸",
+    "pay attention to + 名词",
+    "区分 attention / focus"
+  ],
+  "writeSample": "Please pay {{w}} to the teacher."
+}

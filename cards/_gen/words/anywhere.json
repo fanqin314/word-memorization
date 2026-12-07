@@ -1,0 +1,204 @@
+{
+  "word": "anywhere",
+  "ipaUK": "ˈeniweə",
+  "ipaUS": "ˈeniwer",
+  "pos": "adv.",
+  "gloss": "在任何地方 · 到处",
+  "skin": {
+    "name": "在任何地方",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "any（任何）+ where（地方）",
+    "origin": "随便哪个地方",
+    "sense": "画面里她在园中随处散步"
+  },
+  "scene": {
+    "main": "花园小径上，一位穿长裙的女子随意走着，两旁是喷泉、雕塑和修剪整齐的柏树",
+    "sub": "随便哪个地方",
+    "template": "anywhere",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "anywhere",
+      "p": "/ˈeniweə/",
+      "m": "在任何地方"
+    },
+    {
+      "pos": "adv.",
+      "w": "somewhere",
+      "p": "/ˈsʌmweə/",
+      "m": "在某处"
+    },
+    {
+      "pos": "adv.",
+      "w": "nowhere",
+      "p": "/ˈnəʊweə/",
+      "m": "无处"
+    },
+    {
+      "pos": "adv.",
+      "w": "everywhere",
+      "p": "/ˈevriweə/",
+      "m": "到处"
+    },
+    {
+      "pos": "n.",
+      "w": "place",
+      "p": "/pleɪs/",
+      "m": "地方"
+    },
+    {
+      "pos": "n.",
+      "w": "spot",
+      "p": "/spɒt/",
+      "m": "地点"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "anywhere else",
+      "meaning": "其他任何地方"
+    },
+    {
+      "pattern": "go anywhere",
+      "meaning": "到处走"
+    },
+    {
+      "pattern": "not anywhere",
+      "meaning": "哪里都不"
+    },
+    {
+      "pattern": "anywhere in the world",
+      "meaning": "世界任何地方"
+    },
+    {
+      "pattern": "from anywhere",
+      "meaning": "从任何地方"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You can walk {{w}} in this garden.",
+      "cn": "你可以在这个花园里随意走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I cannot find my keys {{w}}.",
+      "cn": "我哪里都找不到钥匙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is there a bank {{w}} near here?",
+      "cn": "这附近哪里有银行吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This plant grows {{w}} in the south.",
+      "cn": "这种植物在南方到处生长。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "anywhere 用于疑问否定",
+      "text": "肯定句用 somewhere。",
+      "wrong": "I saw him anywhere",
+      "right": "I saw him somewhere"
+    },
+    {
+      "tip": "与 everywhere 不同",
+      "text": "everywhere 是\"到处\"，全部。",
+      "wrong": "I looked anywhere 表全找遍",
+      "right": "I looked everywhere"
+    },
+    {
+      "tip": "anywhere 是副词",
+      "text": "不能直接加名词。",
+      "wrong": "anywhere place",
+      "right": "any place"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "anywhere",
+        "任何地方",
+        "anywhere else"
+      ],
+      [
+        "somewhere",
+        "某处",
+        "somewhere quiet"
+      ],
+      [
+        "nowhere",
+        "无处",
+        "nowhere to go"
+      ],
+      [
+        "everywhere",
+        "到处",
+        "everywhere in town"
+      ],
+      [
+        "place",
+        "地方",
+        "a nice place"
+      ]
+    ],
+    "chant": "任何地方 anywhere，某处 somewhere，无处 nowhere，到处 everywhere。"
+  },
+  "fills": [
+    {
+      "sentence": "You can walk ___ in this garden.",
+      "answer": "anywhere",
+      "hint": "任何地方"
+    },
+    {
+      "sentence": "I cannot find my keys ___.",
+      "answer": "anywhere",
+      "hint": "哪里都"
+    },
+    {
+      "sentence": "Is there a bank ___ near here?",
+      "answer": "anywhere",
+      "hint": "哪里"
+    },
+    {
+      "sentence": "This plant grows ___ in the south.",
+      "answer": "anywhere",
+      "hint": "到处"
+    },
+    {
+      "sentence": "Did you go ___ last weekend?",
+      "answer": "anywhere",
+      "hint": "哪里"
+    }
+  ],
+  "review": [
+    "复述园中随意散步的画面",
+    "记 any 任何 + where 地方",
+    "anywhere 用于疑问否定",
+    "区分 anywhere / everywhere"
+  ],
+  "writeSample": "You can walk {{w}} in this garden."
+}

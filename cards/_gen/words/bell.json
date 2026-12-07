@@ -1,0 +1,204 @@
+{
+  "word": "bell",
+  "ipaUK": "bel",
+  "ipaUS": "bel",
+  "pos": "n.",
+  "gloss": "铃 · 钟",
+  "skin": {
+    "name": "铃",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bell < bell（钟）",
+    "origin": "一按就响的那个",
+    "sense": "画面里海边车铃在风里响"
+  },
+  "scene": {
+    "main": "海边小路上一个男子骑着车，路边一位女子走着，车把上的铜铃在风里轻轻响",
+    "sub": "一按就响的那个",
+    "template": "bell",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bell",
+      "p": "/bel/",
+      "m": "铃"
+    },
+    {
+      "pos": "n.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "铃声"
+    },
+    {
+      "pos": "n.",
+      "w": "clock",
+      "p": "/klɒk/",
+      "m": "钟"
+    },
+    {
+      "pos": "v.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "按铃"
+    },
+    {
+      "pos": "n.",
+      "w": "alarm",
+      "p": "/əˈlɑːm/",
+      "m": "警报"
+    },
+    {
+      "pos": "n.",
+      "w": "whistle",
+      "p": "/ˈwɪsl/",
+      "m": "哨子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ring the bell",
+      "meaning": "按铃"
+    },
+    {
+      "pattern": "door bell",
+      "meaning": "门铃"
+    },
+    {
+      "pattern": "the bell rings",
+      "meaning": "铃响"
+    },
+    {
+      "pattern": "school bell",
+      "meaning": "上课铃"
+    },
+    {
+      "pattern": "bell tower",
+      "meaning": "钟楼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He rang the {{w}} as he passed the walker.",
+      "cn": "经过行人时他按了车铃。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The school {{w}} rang at eight sharp.",
+      "cn": "上课铃八点准时响了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please ring the door {{w}} twice.",
+      "cn": "请按两下门铃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The church {{w}} woke the whole village.",
+      "cn": "教堂的钟声唤醒了整个村子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"按铃\"用 ring",
+      "text": "不说 press the bell 更自然。",
+      "wrong": "open the bell",
+      "right": "ring the bell"
+    },
+    {
+      "tip": "bell 与 ball 不同",
+      "text": "ball 是球。",
+      "wrong": "kick the bell",
+      "right": "kick the ball"
+    },
+    {
+      "tip": "铃声是 the bell rings",
+      "text": "不用 sounds。",
+      "wrong": "the bell sounds",
+      "right": "the bell rings"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bell",
+        "铃",
+        "ring the bell"
+      ],
+      [
+        "clock",
+        "钟(计时)",
+        "a wall clock"
+      ],
+      [
+        "alarm",
+        "警报",
+        "a fire alarm"
+      ],
+      [
+        "whistle",
+        "哨子",
+        "blow a whistle"
+      ],
+      [
+        "ring",
+        "铃声",
+        "the ring of bells"
+      ]
+    ],
+    "chant": "铃 bell，钟 clock，警报 alarm，哨子 whistle。"
+  },
+  "fills": [
+    {
+      "sentence": "He rang the ___ as he passed the walker.",
+      "answer": "bell",
+      "hint": "铃"
+    },
+    {
+      "sentence": "The school ___ rang at eight sharp.",
+      "answer": "bell",
+      "hint": "铃"
+    },
+    {
+      "sentence": "Please ring the door ___ twice.",
+      "answer": "bell",
+      "hint": "门铃"
+    },
+    {
+      "sentence": "The church ___ woke the whole village.",
+      "answer": "bell",
+      "hint": "钟"
+    },
+    {
+      "sentence": "She heard the ___ ring and ran to class.",
+      "answer": "bell",
+      "hint": "铃"
+    }
+  ],
+  "review": [
+    "复述海边车铃响的画面",
+    "记 bell 铃",
+    "按铃用 ring",
+    "区分 bell / clock"
+  ],
+  "writeSample": "He rang the {{w}} as he passed the walker."
+}

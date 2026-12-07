@@ -1,0 +1,204 @@
+{
+  "word": "candy",
+  "ipaUK": "ˈkændi",
+  "ipaUS": "ˈkændi",
+  "pos": "n.",
+  "gloss": "糖果",
+  "skin": {
+    "name": "糖果",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "candy < cand（糖）",
+    "origin": "甜得粘手的那颗",
+    "sense": "画面里她从玻璃碗里拣一颗"
+  },
+  "scene": {
+    "main": "一只手伸进玻璃碗里，从一堆五颜六色的糖粒中捏起一颗，桌布是格纹的",
+    "sub": "甜得粘手的那颗",
+    "template": "candy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "candy",
+      "p": "/ˈkændi/",
+      "m": "糖果(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "糖果(英)"
+    },
+    {
+      "pos": "n.",
+      "w": "chocolate",
+      "p": "/ˈtʃɒklət/",
+      "m": "巧克力"
+    },
+    {
+      "pos": "n.",
+      "w": "sugar",
+      "p": "/ˈʃʊɡə/",
+      "m": "糖"
+    },
+    {
+      "pos": "n.",
+      "w": "dessert",
+      "p": "/dɪˈzɜːt/",
+      "m": "甜点"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of candy",
+      "meaning": "一颗糖"
+    },
+    {
+      "pattern": "candy shop",
+      "meaning": "糖果店"
+    },
+    {
+      "pattern": "cotton candy",
+      "meaning": "棉花糖"
+    },
+    {
+      "pattern": "candy bar",
+      "meaning": "糖棒"
+    },
+    {
+      "pattern": "too much candy",
+      "meaning": "太多糖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She picked a {{w}} from the glass bowl.",
+      "cn": "她从玻璃碗里挑了一颗糖。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children eat too much {{w}} at festivals.",
+      "cn": "节日里孩子吃太多糖。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not eat {{w}} before dinner.",
+      "cn": "饭前别吃糖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} shop smells of sugar.",
+      "cn": "糖果店满是糖味。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式 candy，英式 sweet",
+      "text": "美语 candy 更常用。",
+      "wrong": "a candy in London 表糖果",
+      "right": "a sweet in London"
+    },
+    {
+      "tip": "candy 常不可数",
+      "text": "数颗说 pieces of candy。",
+      "wrong": "two candies 表两颗",
+      "right": "two pieces of candy"
+    },
+    {
+      "tip": "糖果不是\"蛋糕\"",
+      "text": "蛋糕是 cake。",
+      "wrong": "a birthday candy",
+      "right": "a birthday cake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "candy",
+        "糖果",
+        "a piece of candy"
+      ],
+      [
+        "sweet",
+        "糖果(英)",
+        "a bag of sweets"
+      ],
+      [
+        "chocolate",
+        "巧克力",
+        "a bar of chocolate"
+      ],
+      [
+        "cake",
+        "蛋糕",
+        "a birthday cake"
+      ],
+      [
+        "dessert",
+        "甜点",
+        "a light dessert"
+      ]
+    ],
+    "chant": "糖果 candy，英式 sweet，巧克力 chocolate，蛋糕 cake。"
+  },
+  "fills": [
+    {
+      "sentence": "She picked a ___ from the glass bowl.",
+      "answer": "candy",
+      "hint": "糖果"
+    },
+    {
+      "sentence": "Children eat too much ___ at festivals.",
+      "answer": "candy",
+      "hint": "糖"
+    },
+    {
+      "sentence": "Do not eat ___ before dinner.",
+      "answer": "candy",
+      "hint": "糖"
+    },
+    {
+      "sentence": "The ___ shop smells of sugar.",
+      "answer": "candy",
+      "hint": "糖果"
+    },
+    {
+      "sentence": "The bowl was full of colourful ___.",
+      "answer": "candy",
+      "hint": "糖果"
+    }
+  ],
+  "review": [
+    "复述从玻璃碗拣糖的画面",
+    "记 candy 糖",
+    "美式 candy 英式 sweet",
+    "区分 candy / cake"
+  ],
+  "writeSample": "She picked a {{w}} from the glass bowl."
+}

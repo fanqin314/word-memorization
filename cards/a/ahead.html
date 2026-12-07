@@ -3,700 +3,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ahead · 向前</title>
+<title>ahead · 在前面 · 向前</title>
+
 <link rel="stylesheet" href="../../card-base.css">
-<style>:root{
-  /* 地平线色板 —— ahead = 在前面 / 向前 / 提前 / 领先 */
-  --paper:#F5EFE4;
-  --paper-2:#E6DDCC;
-  --ink:#0F1A2A;
-  --horizon:#FF8C42;
-  --horizon-soft:#FFE0CC;
-  --dawn:#FFC93C;
-  --dawn-soft:#FFF1C7;
-  --sky:#4FC3E8;
-  --sky-soft:#D7EFF8;
-  --dusk:#8B5CF6;
-  --dusk-soft:#E5DDFE;
-  --deep:#0A0E1A;
 
-  --shadow-hard:7px 7px 0 var(--ink);
-  --shadow-hard-sm:4px 4px 0 var(--ink);
-  --radius-lg:28px;
-  --radius-md:20px;
+<style>
+/* ==========================================================================
+   ahead —— 由 _gen/build.js 生成（theme: skin:在前面）
+   改动请改 JSON / 主题，不要手改本文件。
+   ========================================================================== */
+/* ==========================================================================
+   _hero.css —— 生成卡公共骨架（hero / 意象 SVG / 组件纠偏 / 响应式）
+   主题文件只负责：:root 配色、body::before 底纹、.hero 背景、少量装饰。
+   ========================================================================== */
 
-  /* 公共组件语义色 —— 供 card-base.css 使用 */
-  --cb-accent:var(--horizon);
-  --cb-accent-soft:var(--horizon-soft);
-  --cb-2:var(--dawn);
-  --cb-2-soft:var(--dawn-soft);
-  --cb-3:var(--sky);
-  --cb-3-soft:var(--sky-soft);
-  --cb-deep:var(--deep);
-}
-html,body{margin:0;padding:0;}
-/* 全页：向前延伸的透视线 */
-body::before{
-  content:"";
-  position:fixed;inset:0;
-  pointer-events:none;z-index:0;
-  background-image:
-    repeating-linear-gradient(100deg,
-      transparent 0 80px,
-      rgba(255,140,66,.05) 80px 82px,
-      transparent 82px 160px),
-    repeating-linear-gradient(100deg,
-      transparent 0 130px,
-      rgba(79,195,232,.04) 130px 132px,
-      transparent 132px 260px);
-  animation:perspectiveFlow 8s linear infinite;
-}
-@keyframes perspectiveFlow{
-  to{ background-position:-160px 0, -260px 0; }
-}
-/* 漂浮的方向碎片 */
-.page-floats{
-  position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;
-}
-/* 向右箭头 */
-.fl.arrow{
-  width:0;height:0;
-  border-top:7px solid transparent;
-  border-bottom:7px solid transparent;
-  border-left:14px solid var(--horizon);
-  filter:drop-shadow(1.5px 1.5px 0 var(--ink));
-}
-.fl.arrow.sky{ border-left-color:var(--sky); }
-.fl.arrow.dusk{ border-left-color:var(--dusk); }
-/* 距离刻度 */
-.fl.tick{
-  width:3px;height:14px;
-  background:var(--dawn);
-  border-radius:2px;
-  box-shadow:1.5px 1.5px 0 var(--ink);
-}
-/* 小星 */
-.fl.star{
-  width:14px;height:14px;
-  color:var(--dawn);
-  font-size:14px;
-  line-height:14px;
-  text-align:center;
-}
-.fl.star::before{ content:"✦"; }
-.fl.f1{ left:6%; bottom:-40px; animation-duration:22s; }
-.fl.f2{ left:22%; bottom:-55px; animation-duration:28s; animation-delay:3s; }
-.fl.f3{ left:78%; bottom:-45px; animation-duration:24s; animation-delay:1.5s; }
-.fl.f4{ left:90%; bottom:-30px; animation-duration:26s; animation-delay:6s; }
-.fl.f5{ left:52%; bottom:-70px; animation-duration:20s; animation-delay:4.5s; }
-.fl.f6{ left:38%; bottom:-50px; animation-duration:30s; animation-delay:9s; }
-.fl.f7{ left:64%; bottom:-60px; animation-duration:18s; animation-delay:7.5s; }
-@keyframes flDrift{
-  0%{ transform:translateX(0) translateY(0); opacity:0; }
-  10%{ opacity:.85; }
-  50%{ transform:translateX(30px) translateY(-50vh); }
-  90%{ opacity:.35; }
-  100%{ transform:translateX(60px) translateY(-118vh); opacity:0; }
-}
-.hero,.body-wrap{position:relative;z-index:2;}
-/* ============ HERO ============ */
 .hero{
-  position:relative;
-  padding:80px 64px 60px;
+  position:relative;overflow:hidden;
   border-bottom:3px solid var(--ink);
-  background:
-    linear-gradient(180deg,
-      #0A0E1A 0%,
-      #2A1A3D 40%,
-      #C4421A 80%,
-      #FFC93C 100%);
-  overflow:hidden;
-  color:var(--paper);
+  background:var(--hero-bg,linear-gradient(180deg,#F4E3D4 0%,#E2C2A6 100%));
+  color:var(--hero-ink,var(--ink));
 }
-.hero-band{
-  position:absolute;
-  top:0;left:0;right:0;height:18px;
-  background:repeating-linear-gradient(90deg,
-    var(--horizon) 0 22px,
-    transparent 22px 24px,
-    var(--dawn) 24px 46px,
-    transparent 46px 48px,
-    var(--sky) 48px 70px,
-    transparent 70px 72px,
-    var(--dusk) 72px 94px,
-    transparent 94px 96px);
-  border-bottom:3px solid var(--ink);
-  z-index:3;
+.hero-inner{
+  position:relative;z-index:2;
+  padding:var(--hero-pad,76px 64px 56px);
+  text-align:var(--hero-align,center);
 }
-/* HERO 地平线 + 太阳 */
-.hero-horizon{
-  position:absolute;
-  bottom:0;left:0;right:0;
-  height:180px;
-  pointer-events:none;
-  z-index:0;
-  overflow:hidden;
+.word-row{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
 }
-.horizon-svg{width:100%;height:100%;}
-.sun-halo{
-  animation:sunBreath 5s ease-in-out infinite;
-  transform-origin:430px 180px;
-}
-@keyframes sunBreath{
-  0%,100%{ opacity:.75; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.1); }
-}
-.horizon-line{
-  stroke:var(--paper);
-  stroke-width:2;
-  opacity:.5;
-  stroke-dasharray:6 10;
-  animation:horizonFlow 6s linear infinite;
-}
-@keyframes horizonFlow{
-  to{ stroke-dashoffset:-64; }
-}
-/* HERO 透视道路 */
-.hero-road{
-  position:absolute;
-  bottom:0;left:50%;
-  transform:translateX(-50%);
-  width:900px;
-  height:300px;
-  pointer-events:none;
-  z-index:0;
-  opacity:.45;
-  overflow:hidden;
-}
-.road-svg{width:100%;height:100%;}
-.road-line{
-  fill:none;
-  stroke:var(--ink);
-  stroke-width:2;
-  opacity:.6;
-}
-.road-dash{
-  fill:none;
-  stroke:var(--paper);
-  stroke-width:2.5;
-  stroke-dasharray:14 12;
-  animation:roadMove 3s linear infinite;
-}
-@keyframes roadMove{
-  to{ stroke-dashoffset:-52; }
-}
-/* HERO 侧向速度线 */
-.hero-speed{
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-  overflow:hidden;
-}
-.speed-line{
-  position:absolute;
-  height:2.5px;
-  border-radius:2px;
-  background:linear-gradient(90deg, transparent, var(--dawn), transparent);
-  opacity:0;
-  animation:speedDash 2.4s ease-in infinite;
-}
-.speed-line.s1{ top:24%; left:-30%; width:34%; animation-delay:0s; }
-.speed-line.s2{ top:40%; left:-45%; width:28%; animation-delay:.6s; background:linear-gradient(90deg, transparent, var(--sky), transparent); }
-.speed-line.s3{ top:58%; left:-38%; width:32%; animation-delay:1.2s; background:linear-gradient(90deg, transparent, var(--horizon), transparent); }
-.speed-line.s4{ top:72%; left:-22%; width:26%; animation-delay:1.8s; }
-@keyframes speedDash{
-  0%{ opacity:0; transform:translateX(0); }
-  15%{ opacity:.85; }
-  80%{ opacity:.55; }
-  100%{ opacity:0; transform:translateX(180vw); }
-}
-.hero-inner{position:relative;z-index:2;text-align:center;}
 .word-anim{
   display:inline-block;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:110px;
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.02em;
-  color:var(--paper);
-  filter:drop-shadow(6px 6px 0 var(--horizon)) drop-shadow(-3px 3px 0 var(--sky));
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:var(--word-size,100px);font-weight:900;line-height:1.02;letter-spacing:-.02em;
+  color:var(--hero-word,var(--hero-ink,var(--ink)));
+  filter:drop-shadow(6px 6px 0 var(--word-shadow,var(--cb-accent)));
 }
 .word-anim .letter{
   display:inline-block;opacity:0;
-  animation:letterFlyIn 1.05s cubic-bezier(.2,1.3,.4,1) forwards;
-  will-change:transform,opacity;
-  transition:transform .25s cubic-bezier(.2,.7,.3,1), color .25s;
+  animation:mtLetter .9s cubic-bezier(.4,1.4,.6,1) forwards;
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),color .25s;
 }
-/* 每个字母从后方远处飞向前方 */
-.word-anim .l1{ animation-delay:.10s; color:var(--sky); }
-.word-anim .l2{ animation-delay:.20s; color:var(--dawn); }
-.word-anim .l3{ animation-delay:.30s; color:var(--paper); }
-.word-anim .l4{ animation-delay:.40s; color:var(--horizon); }
-.word-anim .l5{ animation-delay:.50s; color:var(--paper); }
-@keyframes letterFlyIn{
-  0%{
-    opacity:0;
-    transform:perspective(400px) translateZ(-260px) translateX(-30px) scale(.2);
-    filter:blur(14px);
-  }
-  55%{
-    opacity:1;
-    filter:blur(0);
-    transform:perspective(400px) translateZ(40px) translateX(4px) scale(1.15);
-  }
-  80%{
-    transform:perspective(400px) translateZ(-10px) translateX(-2px) scale(1.02);
-  }
-  100%{
-    opacity:1;
-    transform:perspective(400px) translateZ(0) translateX(0) scale(1);
-    color:var(--paper);
-  }
+.word-anim .letter:nth-child(1){animation-delay:.05s}
+.word-anim .letter:nth-child(2){animation-delay:.13s}
+.word-anim .letter:nth-child(3){animation-delay:.21s}
+.word-anim .letter:nth-child(4){animation-delay:.29s}
+.word-anim .letter:nth-child(5){animation-delay:.37s}
+.word-anim .letter:nth-child(6){animation-delay:.45s}
+.word-anim .letter:nth-child(7){animation-delay:.53s}
+.word-anim .letter:nth-child(8){animation-delay:.61s}
+.word-anim .letter:nth-child(9){animation-delay:.69s}
+.word-anim .letter:nth-child(10){animation-delay:.77s}
+.word-anim .letter:nth-child(11){animation-delay:.85s}
+.word-anim .letter:nth-child(12){animation-delay:.93s}
+.word-anim .letter:nth-child(13){animation-delay:1.01s}
+.word-anim .letter:nth-child(14){animation-delay:1.09s}
+.word-anim .letter:nth-child(15){animation-delay:1.17s}
+.word-anim .letter:nth-child(16){animation-delay:1.25s}
+@keyframes mtLetter{
+  0%{opacity:0;transform:translateY(-34px) scale(1.45) rotate(-7deg);filter:blur(7px);}
+  60%{opacity:1;filter:blur(0);transform:translateY(3px) scale(.95);}
+  100%{opacity:1;filter:blur(0);transform:translateY(0) scale(1);}
 }
-.word-anim .letter:hover{
-  color:var(--dawn);
-  transform:translateX(6px) translateY(-6px) scale(1.12);
-  filter:drop-shadow(0 0 16px var(--dawn));
+@keyframes mtLetterBounce{
+  0%{opacity:0;transform:translateY(-30px) scale(.6);}
+  62%{opacity:1;transform:translateY(6px) scale(1.08);}
+  100%{opacity:1;transform:translateY(0) scale(1);}
+}
+.word-anim .letter:hover{color:var(--cb-accent);transform:translateY(-7px) scale(1.08);}
+
+.hero-meta{
+  margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:var(--hero-justify,center);
+}
+.ipa-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:14px;font-weight:700;letter-spacing:.05em;
+  background:var(--cb-2-soft);color:var(--hero-ink,var(--ink));
+  border:2.5px solid var(--ink);padding:5px 16px;border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-accent);cursor:pointer;transform:rotate(-1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .86s forwards;
+}
+.pos-anim{
+  font-family:var(--font-display,"Helvetica Neue",Arial,sans-serif);
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--deep);color:var(--paper);
+  padding:5px 14px;border-radius:999px;border:2px solid var(--ink);
+  transform:rotate(1.2deg);
+  opacity:0;animation:mtUp .7s ease-out .98s forwards;
+}
+.spell-hint{
+  display:inline-block;margin-top:20px;padding:8px 18px;
+  font-size:12px;letter-spacing:.12em;
+  background:var(--cb-3-soft);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:3px 3px 0 var(--cb-3);transform:rotate(-.8deg);
+  color:var(--hero-hint,var(--ink));
+  opacity:0;animation:mtUp .7s ease-out 1.12s forwards;
 }
 .speak-btn{
   display:inline-flex;align-items:center;justify-content:center;
-  width:46px;height:46px;margin-left:14px;vertical-align:middle;
-  background:var(--dawn);border:3px solid var(--paper);
-  border-radius:50%;cursor:pointer;font-size:20px;
-  box-shadow:4px 4px 0 var(--horizon);
+  width:44px;height:44px;flex-shrink:0;
+  background:var(--cb-accent);border:3px solid var(--ink);border-radius:50%;
+  cursor:pointer;font-size:19px;
+  box-shadow:4px 4px 0 var(--cb-3);
   transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;
-  opacity:0;animation:fadeUp .8s ease-out 1.05s forwards;
 }
-.speak-btn:hover{transform:translate(3px,-3px) rotate(12deg);box-shadow:6px 6px 0 var(--horizon);}
-.speak-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--horizon);}
-.speak-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
-@keyframes speakPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15) rotate(-6deg);}}
-.ipa-anim{
-  margin-top:20px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;color:var(--ink);letter-spacing:.06em;
-  background:var(--dawn);border:2.5px solid var(--paper);
-  display:inline-block;padding:5px 18px;border-radius:999px;
-  box-shadow:3px 3px 0 var(--horizon);
-  opacity:0;animation:fadeUp .8s ease-out 1.1s forwards;
-  transform:rotate(-1.5deg);
-  cursor:pointer;
-  font-weight:700;
-}
-.ipa-anim:hover{background:var(--sky);}
-.pos-anim{
-  margin-top:14px;font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:12px;color:var(--paper);letter-spacing:.22em;text-transform:uppercase;
-  background:var(--deep);display:inline-block;padding:5px 16px;border-radius:999px;
-  opacity:0;animation:fadeUp .8s ease-out 1.25s forwards;
-  transform:rotate(1.2deg);
-  border:2px solid var(--ink);
-}
-@keyframes fadeUp{0%{opacity:0;transform:translateY(8px) rotate(0);}100%{opacity:1;transform:translateY(0) rotate(var(--r,0));}}
-.spell-hint{
-  display:inline-block;margin-top:24px;padding:9px 20px;
-  font-family:"Helvetica Neue",Arial,sans-serif;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--paper);background:rgba(10,14,26,.85);
-  border:2.5px solid var(--paper);
-  border-radius:999px;
-  box-shadow:3px 3px 0 var(--sky);
-  opacity:0;animation:fadeUp .8s ease-out 1.45s forwards;
-  transform:rotate(-1deg);
-}
-/* ============ 主体 ============ */
-.body-wrap{padding:60px 64px 0;}
-/* 意象卡 */
-.image-card{
-  background:var(--deep);
-  color:var(--paper);
-  border:3px solid var(--ink);
-  border-radius:var(--radius-lg);
-  box-shadow:var(--shadow-hard);
-  padding:36px 32px;
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  grid-template-columns:1fr 360px;
-  gap:28px;
-  align-items:center;
-  transform:rotate(-.6deg);
+.speak-btn:hover{transform:translate(-2px,-2px) rotate(10deg);box-shadow:6px 6px 0 var(--cb-3);}
+.speak-btn.speaking{animation:mtPulse .6s ease-in-out infinite;}
+@keyframes mtPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.14) rotate(-5deg);}}
+@keyframes mtUp{0%{opacity:0;transform:translateY(9px);}100%{opacity:1;transform:translateY(0);}}
+
+/* 意象卡 SVG 纠偏：避免继承尺寸把画面拉变形 */
+.image-card .ic-svg{width:100%!important;height:auto!important;}
+.image-card .ic-svg svg{width:100%!important;height:auto!important;max-width:340px;overflow:visible;}
+
+/* 搭配条：主题若要自绘装饰请用 ::after，base 的 ::before 色条保留 */
+.collo .pattern{white-space:normal!important;}
+
+/* 意象卡：暗底 + 主题辉光 + 点阵，给插画留出层次 */
+.image-card::before{
+  content:"";position:absolute;right:-80px;top:-90px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,var(--cb-accent),transparent 66%);
+  opacity:.2;pointer-events:none;z-index:0;
 }
 .image-card::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(120deg,transparent 30%,rgba(255,140,66,.18) 50%,transparent 70%);
-  transform:translateX(-100%);
-  animation:sheen 5s ease-in-out 2s infinite;
-  pointer-events:none;
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(circle,rgba(255,252,245,.18) 1px,transparent 1.4px);
+  background-size:18px 18px;opacity:.45;
+  -webkit-mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
+  mask-image:radial-gradient(62% 62% at 78% 48%,#000 26%,transparent 78%);
 }
-@keyframes sheen{0%,100%{transform:translateX(-100%);}50%{transform:translateX(100%);}}
-/* ========== ahead SVG 动画 ========== */
+.image-card .ic-text,.image-card .ic-svg,.image-card .ic-photo{position:relative;z-index:2;}
 
-/* 远处地平线上的太阳 */
-.ah-sun{
-  animation:sunGlow 4s ease-in-out infinite;
-  transform-origin:180px 195px;
+/* 照片插画（词光 Word Atlas · CC BY 4.0）：正方形画面，圆角收边、压在暗底上 */
+.image-card .ic-photo{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.image-card .ic-photo img{
+  display:block;width:100%;height:auto;max-width:340px;border-radius:10px;
+  box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);
 }
-@keyframes sunGlow{
-  0%,100%{ opacity:.75; transform:scale(1); }
-  50%{ opacity:1; transform:scale(1.12); }
+/* CC BY 4.0 要求署名，这行不能删 */
+.image-card .ic-credit{
+  font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;
+  color:rgba(251,246,236,.52);
 }
-/* 太阳光晕向外扩散 */
-.ah-rays{
-  animation:raysPulse 4s ease-in-out infinite;
-  transform-origin:180px 195px;
-}
-@keyframes raysPulse{
-  0%,100%{ opacity:.4; transform:scale(.95); }
-  50%{ opacity:.85; transform:scale(1.15); }
-}
-/* 透视道路上的流动虚线 */
-.ah-road{
-  animation:roadFlow 2.5s linear infinite;
-}
-@keyframes roadFlow{
-  to{ stroke-dashoffset:-60; }
-}
-/* 前景箭头的脉冲推进 */
-.ah-arrow{
-  animation:arrowPush 3s cubic-bezier(.4,.1,.6,1) infinite;
-  transform-origin:80px 200px;
-}
-@keyframes arrowPush{
-  0%, 30%{ transform:translateX(0); }
-  50%, 70%{ transform:translateX(14px); }
-  95%, 100%{ transform:translateX(0); }
-}
-/* 箭头速度拖尾 */
-.ah-trail{
-  animation:trailPulse 3s cubic-bezier(.4,.1,.6,1) infinite;
-  transform-origin:80px 200px;
-}
-@keyframes trailPulse{
-  0%, 30%{ opacity:.3; transform:translateX(0); }
-  50%, 70%{ opacity:1; transform:translateX(14px); }
-  95%, 100%{ opacity:.3; transform:translateX(0); }
-}
-/* 路边里程碑点亮 */
-.ah-mile{
-  animation:mileLight 3s ease-in-out infinite;
-}
-.ah-mile.m2{ animation-delay:.4s; }
-.ah-mile.m3{ animation-delay:.8s; }
-.ah-mile.m4{ animation-delay:1.2s; }
-@keyframes mileLight{
-  0%, 20%{ fill:var(--horizon-soft); }
-  40%, 60%{ fill:var(--dawn); }
-  80%, 100%{ fill:var(--horizon-soft); }
-}
-/* 天空星星闪烁 */
-.ah-star{
-  animation:starFlicker 2.5s ease-in-out infinite;
-}
-.ah-star.s2{ animation-delay:.6s; }
-.ah-star.s3{ animation-delay:1.2s; }
-.ah-star.s4{ animation-delay:1.8s; }
-@keyframes starFlicker{
-  0%,100%{ opacity:.35; transform:scale(.85); }
-  50%{ opacity:1; transform:scale(1.2); }
-}
-/* 时间指针（提前） */
-.ah-clock-hand{
-  transform-origin:280px 210px;
-  animation:handSpin 6s linear infinite;
-}
-@keyframes handSpin{
-  to{ transform:rotate(360deg); }
-}
-/* ========== 结束 ahead SVG 动画 ========== */
 
-.collocations{display:flex;flex-direction:column;gap:14px;}
-/* 辨析表 drop-shadow */
-.compare-table{
-  width:100%;border-collapse:separate;border-spacing:0 10px;
-  font-size:15px;line-height:1.7;
+/* 场景插画：浅色描边 + 标注芯片，保证深色卡上看得清 */
+.ic-svg{--sc-line:#FBF6EC;--sc-dim:rgba(251,246,236,.55);}
+.sc-pop{transform-origin:center;animation:scPop 5.6s cubic-bezier(.34,1.56,.64,1) infinite;}
+@keyframes scPop{
+  0%,8%{opacity:0;transform:translateY(14px) scale(.86) rotate(-3deg);}
+  24%,76%{opacity:1;transform:translateY(0) scale(1) rotate(0);}
+  92%,100%{opacity:0;transform:translateY(-6px) scale(.97);}
 }
-@keyframes answerPop{0%{transform:scale(.85);opacity:.5;}60%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
-@media (max-width:640px){.hero{padding:50px 22px 40px;}
-.word-anim{font-size:64px;}
-.hero-road{ width:600px; }
-.hero-horizon{ height:130px; }
+.sc-float{animation:scFloat 5.6s ease-in-out infinite;}
+@keyframes scFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.sc-link{fill:none;stroke:var(--sc-dim);stroke-width:1.5;stroke-dasharray:4 5;animation:scLink 5.6s linear infinite;}
+@keyframes scLink{to{stroke-dashoffset:-18;}}
+.sc-label text{font-family:"Songti SC","Noto Serif SC",serif;font-size:10px;font-weight:700;fill:var(--ink);}
+
+@media (max-width:640px){
+  .hero-inner{padding:46px 20px 34px;}
+  .word-anim{font-size:var(--word-size-sm,54px);}
+  .word-row{gap:8px;}
+  .speak-btn{width:38px;height:38px;font-size:16px;}
+  .hero-meta{gap:8px;}
+  .ipa-anim{font-size:12px;}
+  .image-card{grid-template-columns:1fr!important;padding:26px 20px;}
 }
-@media (min-width:1100px){.hero{padding:100px 80px 80px;}
-.hero-band{height:24px;}
-.word-anim{font-size:150px;}
-.speak-btn{width:56px;height:56px;font-size:26px;}
-.ipa-anim{font-size:18px;padding:6px 22px;}
-.pos-anim{font-size:13px;padding:6px 20px;}
-.spell-hint{font-size:13px;padding:10px 24px;}
-.collo:nth-child(5){grid-column:1 / -1;}
+
+/* 皮肤：在前面 —— hero:paper / font:serif / motif:none */
+:root{
+  --paper:#F8F2E7;
+  --paper-2:#E4D7C2;
+  --cb-accent:#7A4A5A;
+  --cb-accent-soft:#EBDDE3;
+  --cb-2:#A8793C;
+  --cb-2-soft:#EFE4CB;
+  --cb-3:#4E6A62;
+  --cb-3-soft:#DEE7E1;
+  --ink:#1F1A1C;
+  --deep:#281F22;
+  --cb-deep:#281F22;
+  --font-display:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --hero-align:center;
+  --hero-justify:center;
+  --word-size:100px;
+  --word-size-sm:48px;
+  --hero-bg:radial-gradient(58% 76% at 0% 0%,rgba(122,74,90,0.1) 0%,transparent 66%),radial-gradient(38% 52% at 0% 0%,rgba(122,74,90,0.06) 0%,transparent 72%),#F8F2E7;
+  --hero-ink:#1F1A1C;
+  --hero-word:#1F1A1C;
+  --word-shadow:#7A4A5A;
+  --hero-pad:84px 56px 62px;
 }
-@media (min-width:1500px){.hero{padding:120px 100px 96px;}
-.word-anim{font-size:180px;}
-}
-@media print{body::before,body::after{display:none;}
-.hero-horizon,.hero-road,.hero-speed,.page-floats,.progress-bar{display:none;}
-}
-.image-card .ic-photo{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;}
-.image-card .ic-photo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 30px -20px rgba(20,15,12,.65),0 0 0 1px rgba(251,246,236,.14);}
-.image-card .ic-credit{font-family:var(--font-mono,monospace);font-size:10px;letter-spacing:.04em;color:rgba(251,246,236,.52);}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;background:#7A4A5A;z-index:3;pointer-events:none;}
+.hero .ipa-anim,.hero .spell-hint{color:#1F1A1C;}
+.root-line .stem{color:#FFF8EC;}
+.section-title,.image-card .ic-label{font-family:var(--font-display);}
+.image-card .ic-label,.image-card .ic-main .hl{color:#FBF5E9;}
+.word-anim{font-weight:900;letter-spacing:0;}
+@keyframes skDrift{to{background-position:64px 64px;}}
+@keyframes skDriftX{to{background-position:56px 0;}}
+
+
+.hero-art{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;color:var(--hero-ink,var(--ink));}
+.hero-art svg{position:absolute;left:0;right:0;bottom:2px;width:100%;height:auto;}
+.hero-art .kit-line{fill:none;stroke:currentColor;stroke-width:1.7;opacity:.55;stroke-linecap:round;}
+.hero-art .kit-line.dim{opacity:.3;}
+.hero-art .kit-line.c1{stroke:var(--cb-accent);opacity:.72;}
+.hero-art .kit-soft{stroke:none;fill:currentColor;fill-opacity:.13;}
+.hero-art .kit-soft.mid{fill-opacity:.26;}
+.hero-art .kit-soft.c1{fill:var(--cb-accent);fill-opacity:.22;}
+.word-anim .letter{opacity:0;animation:kaheType .42s steps(2,end) forwards;}
+.word-anim .l1{animation-delay:0.04s;color:#4E6A62;}
+.word-anim .l2{animation-delay:0.11s;color:#A8793C;}
+.word-anim .l3{animation-delay:0.18s;color:#7A4A3A;}
+.word-anim .l4{animation-delay:0.25s;color:#4E6A62;}
+.word-anim .l5{animation-delay:0.32s;color:#A8793C;}
+.word-anim .l6{animation-delay:0.39s;color:#7A4A3A;}
+.word-anim .l7{animation-delay:0.46s;color:#4E6A62;}
+.word-anim .l8{animation-delay:0.53s;color:#A8793C;}
+.word-anim .l9{animation-delay:0.60s;color:#7A4A3A;}
+.word-anim .l10{animation-delay:0.67s;color:#4E6A62;}
+.word-anim .l11{animation-delay:0.74s;color:#A8793C;}
+.word-anim .l12{animation-delay:0.81s;color:#7A4A3A;}
+.word-anim .l13{animation-delay:0.88s;color:#4E6A62;}
+.word-anim .l14{animation-delay:0.95s;color:#A8793C;}
+@keyframes kaheType{0%{opacity:0;}100%{opacity:1;}}
+@media (prefers-reduced-motion:reduce){.word-anim .letter{opacity:1;animation:none;}.hero-art svg{animation:none;}}
 </style>
 </head>
+
 <body data-word="ahead">
 
 <div class="progress-bar" id="progressBar"></div>
 
 <article class="page">
 
-  <div class="page-floats" aria-hidden="true">
-    <div class="fl arrow f1"></div>
-    <div class="fl tick f2"></div>
-    <div class="fl star f3"></div>
-    <div class="fl arrow sky f4"></div>
-    <div class="fl arrow dusk f5"></div>
-    <div class="fl tick f6"></div>
-    <div class="fl star f7"></div>
-  </div>
-
   <section class="hero">
-    <div class="hero-band" aria-hidden="true"></div>
-
-    <div class="hero-speed" aria-hidden="true">
-      <div class="speed-line s1"></div>
-      <div class="speed-line s2"></div>
-      <div class="speed-line s3"></div>
-      <div class="speed-line s4"></div>
-    </div>
-
-    <div class="hero-horizon" aria-hidden="true">
-      <svg class="horizon-svg" viewBox="0 0 860 180" preserveAspectRatio="none">
-        <defs>
-          <radialGradient id="heroSun" cx="50%" cy="100%" r="60%">
-            <stop offset="0%" stop-color="#FFE080" stop-opacity="1"/>
-            <stop offset="40%" stop-color="#FFC93C" stop-opacity=".7"/>
-            <stop offset="100%" stop-color="#FF8C42" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <ellipse class="sun-halo" cx="430" cy="180" rx="280" ry="140" fill="url(#heroSun)"/>
-        <path class="horizon-line" d="M 0 140 L 860 140"/>
-        <path class="horizon-line" d="M 0 160 L 860 160"/>
+    <div class="hero-art hero-art--arch" aria-hidden="true">
+      <svg viewBox="0 0 900 200" preserveAspectRatio="none" role="presentation">
+        <path class="kit-line" d="M118 200V92q0-48 48-48h568q48 0 48 48v108"/>
+        <path class="kit-line dim" d="M138 200V96q0-30 30-30h564q30 0 30 30v104"/>
+        <g class="kit-line"><path d="M118 200h24"/><path d="M758 200h24"/></g>
       </svg>
     </div>
-
-    <div class="hero-road" aria-hidden="true">
-      <svg class="road-svg" viewBox="0 0 900 300" preserveAspectRatio="none">
-        <!-- 透视道路（向远处收缩）-->
-        <path class="road-line" d="M 100 300 L 380 100 L 520 100 L 800 300"/>
-        <path class="road-line" d="M 100 300 L 380 100" transform="translate(60 0)"/>
-        <path class="road-dash" d="M 450 300 L 450 100"/>
-      </svg>
-    </div>
-
     <div class="hero-inner">
-      <div>
-        <span class="word-anim" aria-label="ahead">
-          <span class="letter l1">a</span><span class="letter l2">h</span><span class="letter l3">e</span><span class="letter l4">a</span><span class="letter l5">d</span>
-        </span>
-        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读 ahead">🔊</button>
+      <div class="word-row">
+        <span class="word-anim" aria-label="ahead"><span class="letter l1">a</span><span class="letter l2">h</span><span class="letter l3">e</span><span class="letter l4">a</span><span class="letter l5">d</span></span>
+        <button class="speak-btn" id="speakBtn" title="点击听发音" aria-label="朗读">🔊</button>
       </div>
-      <div class="ipa-anim" id="ipaBtn" title="点击再听一次">英 /əˈhed/ &nbsp;·&nbsp; 美 /əˈhed/</div>
-      <div class="pos-anim">adv.</div>
-      <div class="spell-hint">a · head &nbsp; 在前面 · 向前 · 提前 · 领先</div>
+      <div class="hero-meta">
+        <div class="ipa-anim" id="ipaBtn">英 /əˈhed/ &nbsp;·&nbsp; 美 /əˈhed/</div>
+        <div class="pos-anim">adv.</div>
+      </div>
+      <div class="spell-hint">ahead &nbsp; 在前面 · 向前</div>
     </div>
   </section>
 
   <div class="body-wrap">
 
+    <!-- 1 词根 · 词族 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">1</span>
-        <span>词源 · 词族</span>
-      </h2>
+      <h2 class="section-title"><span class="num">1</span><span>词根 · 词族</span></h2>
       <div class="root-family">
         <div class="root-line">
-          古英语 <span class="stem">on heafod</span>（在头前）
-          &nbsp;→&nbsp; "在……头上/前面" → <b>在前面 · 向前 · 提前</b>
+          <span class="stem">a-（在）+ head（头）</span>（走在头里）&nbsp;→&nbsp; "画面里他走在队伍最前" → <b>在前面</b>
         </div>
         <div class="fam-grid">
-          <div class="fam-card"><div class="pos">副词</div><div class="w"><span class="hl">ahead</span></div><div class="p">/əˈhed/</div><div class="m">在前面，向前</div></div>
-          <div class="fam-card"><div class="pos">名词</div><div class="w">head</div><div class="p">/hed/</div><div class="m">头；领导；顶端</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">behind</div><div class="p">/bɪˈhaɪnd/</div><div class="m">在后面（反义）</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">forward</div><div class="p">/ˈfɔːwəd/</div><div class="m">向前（近义）</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">onward</div><div class="p">/ˈɒnwəd/</div><div class="m">向前，继续</div></div>
-          <div class="fam-card"><div class="pos">副词</div><div class="w">beforehand</div><div class="p">/bɪˈfɔːhænd/</div><div class="m">事先，提前</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">ahead</div><div class="p">/əˈhed/</div><div class="m">在前面</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">head</div><div class="p">/hed/</div><div class="m">头</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">behind</div><div class="p">/bɪˈhaɪnd/</div><div class="m">在后面</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">lead</div><div class="p">/liːd/</div><div class="m">领先</div></div>
+          <div class="fam-card"><div class="pos">adv.</div><div class="w">forward</div><div class="p">/ˈfɔːwəd/</div><div class="m">向前</div></div>
+          <div class="fam-card"><div class="pos">n.</div><div class="w">future</div><div class="p">/ˈfjuːtʃə/</div><div class="m">未来</div></div>
         </div>
       </div>
     </section>
 
+    <!-- 2 意象卡 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">2</span>
-        <span>意象卡 · 一句话记住</span>
-      </h2>
+      <h2 class="section-title"><span class="num">2</span><span>意象卡 · 一句话记住</span></h2>
       <div class="image-card">
         <div class="ic-text">
           <div class="ic-label">核心画面</div>
-          <p class="ic-main"><span class="hl">ahead</span> = 两个背包客走过木桥往雪山去，戴帽子的人走在前面，小路一直往前延伸。</p>
-          <p class="ic-sub">a-（在）+ head（头、前端）→ 处在队伍最前端：在前面；时间上朝前：提前。</p>
+          <p class="ic-main"><span class="hl">ahead</span> = 森林小路上，一个人背着包走在前面，另一个跟在后面，远处群山泛着晨光。</p>
+          <p class="ic-sub">走在头里</p>
         </div>
         <div class="ic-photo">
-          <img src="../../mobile/img/atlas/ahead.webp" alt="" loading="lazy" decoding="async">
-          <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
+      <img src="../../mobile/img/atlas/ahead.webp" alt="" loading="lazy" decoding="async">
+      <span class="ic-credit">插画 · Word Atlas Contributors / CC BY 4.0</span>
         </div>
       </div>
     </section>
 
+    <!-- 3 核心搭配 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">3</span>
-        <span>核心搭配 · 语块记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">3</span><span>核心搭配 · 语块记忆</span></h2>
       <div class="collocations">
-        <div class="collo"><div class="pattern">ahead of</div><div class="meaning">在……<b>前面</b> / <b>早于</b>（时间或空间）</div></div>
-        <div class="collo"><div class="pattern">go ahead</div><div class="meaning"><b>请便</b>；开始吧（口语常用）</div></div>
-        <div class="collo"><div class="pattern">straight ahead</div><div class="meaning"><b>一直向前</b>（方向指引）</div></div>
-        <div class="collo"><div class="pattern">look / plan ahead</div><div class="meaning"><b>向前看</b> / <b>提前计划</b></div></div>
-        <div class="collo"><div class="pattern">ahead of schedule</div><div class="meaning"><b>提前</b>完成（比计划早）</div></div>
+        <div class="collo"><div class="pattern">go ahead</div><div class="meaning">继续；请便</div></div>
+        <div class="collo"><div class="pattern">ahead of</div><div class="meaning">在…前面</div></div>
+        <div class="collo"><div class="pattern">look ahead</div><div class="meaning">向前看</div></div>
+        <div class="collo"><div class="pattern">straight ahead</div><div class="meaning">一直向前</div></div>
+        <div class="collo"><div class="pattern">plan ahead</div><div class="meaning">提前计划</div></div>
       </div>
     </section>
 
+    <!-- 4 真题例句 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">4</span>
-        <span>真题例句 · 语境记忆</span>
-      </h2>
+      <h2 class="section-title"><span class="num">4</span><span>真题例句 · 语境记忆</span></h2>
       <div class="real-exs">
         <div class="real-ex">
-          <div class="src">2023 托福 · 听力</div>
-          <p class="en">The student completed the report <em class="hl">ahead of</em> the deadline.</p>
-          <p class="cn">这个学生提前完成了报告（早于截止日期）。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">He walked <em class="hl">ahead</em> along the forest path.</p>
+          <p class="cn">他沿着林间小路走在前面。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2022 雅思 · 阅读</div>
-          <p class="en">Countries that invest in education are often years <em class="hl">ahead of</em> those that do not.</p>
-          <p class="cn">投资教育的国家往往领先那些不投资的国家数年。</p>
+          <div class="src">四级 · 写作模板</div>
+          <p class="en">We should plan <em class="hl">ahead</em> for the exam.</p>
+          <p class="cn">我们应提前为考试做计划。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2021 六级 · 听力</div>
-          <p class="en">It is wise to think <em class="hl">ahead</em> when making career decisions.</p>
-          <p class="cn">在做职业决策时提前思考是明智的。</p>
+          <div class="src">四级 · 听力场景</div>
+          <p class="en">Go <em class="hl">ahead</em> and turn left at the corner.</p>
+          <p class="cn">一直往前走，在拐角左转。</p>
         </div>
         <div class="real-ex">
-          <div class="src">2020 四级 · 完形</div>
-          <p class="en">The company is far <em class="hl">ahead</em> of its competitors in innovation.</p>
-          <p class="cn">这家公司在创新方面远远领先于竞争对手。</p>
+          <div class="src">四级 · 阅读同源句</div>
+          <p class="en">She is far <em class="hl">ahead</em> of the others.</p>
+          <p class="cn">她远远领先于其他人。</p>
         </div>
       </div>
     </section>
 
+    <!-- 5 易错提醒 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">5</span>
-        <span>易错提醒 · 先防错</span>
-      </h2>
+      <h2 class="section-title"><span class="num">5</span><span>易错提醒 · 先防错</span></h2>
       <div class="pitfall">
         <div class="pitfall-item">
-          <span class="tip">介词</span>
-          ahead 后面接 <b>of</b> 才跟宾语；单独用表示"在前面"<br>
-          <span class="wrong">ahead the car</span> → <span class="right">ahead of the car</span>
+          <span class="tip">ahead of 表在前面</span>
+          "在…之前"用 ahead of。<br>
+          <span class="wrong">ahead the class</span> → <span class="right">ahead of the class</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">拼写</span>
-          <b>ahead</b> = a + head（一个"头"在前面）<br>
-          <span class="wrong">a head of time</span> → <span class="right">ahead of time</span>（一个词！）
+          <span class="tip">go ahead 是固定语</span>
+          表示"请便、继续"。<br>
+          <span class="wrong">go ahead of you 表请便</span> → <span class="right">go ahead</span>
         </div>
         <div class="pitfall-item">
-          <span class="tip">辨析</span>
-          <b>ahead</b>（在前面/提前） vs <b>forward</b>（向前，方向）<br>
-          a head 不是"一个头"的意思——整体副词才是"在前面"
+          <span class="tip">ahead 是副词</span>
+          不能直接修饰名词。<br>
+          <span class="wrong">the ahead road</span> → <span class="right">the road ahead</span>
         </div>
       </div>
     </section>
 
+    <!-- 6 易混辨析 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">6</span>
-        <span>易混辨析 · 一句话区分</span>
-      </h2>
+      <h2 class="section-title"><span class="num">6</span><span>易混辨析 · 一句话区分</span></h2>
       <table class="compare-table">
         <tbody>
-          <tr class="highlight">
-            <td>ahead</td>
-            <td>在前面 / 提前（位置、时间）</td>
-            <td class="chant">在参照物前方是 ahead</td>
-          </tr>
-          <tr>
-            <td>forward</td>
-            <td>向前（方向）</td>
-            <td class="chant">朝向是 forward</td>
-          </tr>
-          <tr>
-            <td>before</td>
-            <td>在……之前（时间/空间）</td>
-            <td class="chant">时间点前用 before</td>
-          </tr>
-          <tr>
-            <td>behind</td>
-            <td>在后面（ahead 反义）</td>
-            <td class="chant">相反方向是 behind</td>
-          </tr>
-          <tr>
-            <td>in advance</td>
-            <td>提前（固定短语，强调动作）</td>
-            <td class="chant">具体"预先做"用 in advance</td>
-          </tr>
-          <tr>
-            <td>beforehand</td>
-            <td>事先（时间副词）</td>
-            <td class="chant">事先一个词 beforehand</td>
-          </tr>
+          <tr class="highlight"><td>ahead</td><td>在前面</td><td class="chant">go ahead</td></tr>
+          <tr><td>forward</td><td>向前</td><td class="chant">move forward</td></tr>
+          <tr><td>before</td><td>在…之前</td><td class="chant">before lunch</td></tr>
+          <tr><td>behind</td><td>在后面</td><td class="chant">stay behind</td></tr>
+          <tr><td>front</td><td>前部</td><td class="chant">in front of</td></tr>
         </tbody>
       </table>
+      <p class="review-tip">口诀：在前面 ahead，向前 forward，在后面 behind，前部 front。</p>
     </section>
 
+    <!-- 7 首字母填空 -->
     <section class="section self-test">
-      <h2 class="section-title">
-        <span class="num">7</span>
-        <span>首字母填空 · 提取练习</span>
-      </h2>
+      <h2 class="section-title"><span class="num">7</span><span>首字母填空 · 提取练习</span></h2>
       <p class="hint">先自己想完整单词，再点空格看答案。<b>想不出来的，在纸上写一遍。</b></p>
-
       <div class="fill-list">
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Go <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span>, I'm listening.</p>
-          <p class="fill-hint">提示：<b>go ahead</b>，"请便/你说吧"（口语常用）</p>
+          <p class="fill-sentence">He walked <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> along the forest path.</p>
+          <p class="fill-hint">提示：<b>在前面</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">She finished the project three days <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head of</span> schedule.</p>
-          <p class="fill-hint">提示：<b>ahead of schedule</b>，提前于计划</p>
+          <p class="fill-sentence">We should plan <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> for the exam.</p>
+          <p class="fill-hint">提示：<b>提前</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">The road stretches <span class="first-letter">s</span><span class="blank" onclick="this.classList.toggle('revealed')">traight ahead</span> for miles.</p>
-          <p class="fill-hint">提示：<b>straight ahead</b>，一直向前</p>
+          <p class="fill-sentence">Go <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> and turn left at the corner.</p>
+          <p class="fill-hint">提示：<b>向前</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">Our team is two goals <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> of our rivals.</p>
-          <p class="fill-hint">提示：<b>ahead of</b>（领先于），空间/比分通用</p>
+          <p class="fill-sentence">She is far <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> of the others.</p>
+          <p class="fill-hint">提示：<b>领先</b></p>
         </div>
-
         <div class="fill-item reveal-left">
-          <p class="fill-sentence">It's important to <span class="first-letter">p</span><span class="blank" onclick="this.classList.toggle('revealed')">lan ahead</span> before starting a new business.</p>
-          <p class="fill-hint">⚠️ 陷阱：这里要 <b>plan ahead</b>（提前规划），不要只填 ahead</p>
+          <p class="fill-sentence">The road <span class="first-letter">a</span><span class="blank" onclick="this.classList.toggle('revealed')">head</span> is full of stones.</p>
+          <p class="fill-hint">提示：<b>前方</b></p>
         </div>
       </div>
     </section>
 
+    <!-- 8 造句练习 -->
     <section class="section reveal-scale">
-      <h2 class="section-title">
-        <span class="num">8</span>
-        <span>造句练习 · 产出</span>
-      </h2>
+      <h2 class="section-title"><span class="num">8</span><span>造句练习 · 产出</span></h2>
       <div class="write-practice">
-        <p class="wp-hint">用 <b>ahead</b> 造一句自己的句子。刻意用上今天学的一个搭配（ahead of / go ahead / plan ahead）。</p>
-        <textarea id="mySentence" placeholder="例：Our flight arrived ahead of schedule thanks to the strong tailwind."></textarea>
+        <p class="wp-hint">用 <b>ahead</b> 造一句自己的句子，刻意用上今天学的一个搭配。</p>
+        <textarea id="mySentence" placeholder="He walked {{w}} along the forest path."></textarea>
         <div class="wp-actions">
           <button class="wp-btn" id="saveBtn">💾 保存到本地</button>
           <button class="wp-btn ghost" id="clearBtn">清空</button>
@@ -705,16 +414,14 @@ body::before{
       </div>
     </section>
 
+    <!-- 9 复习打卡 -->
     <section class="section reveal">
-      <h2 class="section-title">
-        <span class="num">9</span>
-        <span>复习打卡 · 点击标记</span>
-      </h2>
+      <h2 class="section-title"><span class="num">9</span><span>复习打卡 · 点击标记</span></h2>
       <div class="review-grid" id="reviewGrid">
-        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>填空自测</div></div>
-        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>回忆搭配</div></div>
-        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>自己造句</div></div>
-        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>辨析易混词</div></div>
+        <div class="review-day" data-day="d1"><div class="day">D1</div><div class="task">今天<br>复述林间小路前行的画面</div></div>
+        <div class="review-day" data-day="d3"><div class="day">D3</div><div class="task">三天后<br>记 a- 在 + head 头</div></div>
+        <div class="review-day" data-day="d7"><div class="day">D7</div><div class="task">一周后<br>ahead of 表在…前面</div></div>
+        <div class="review-day" data-day="d15"><div class="day">D15</div><div class="task">半月后<br>区分 ahead / forward</div></div>
       </div>
       <p class="review-tip">💡 打卡状态保存在本地浏览器，刷新不丢</p>
     </section>

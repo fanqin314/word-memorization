@@ -1,0 +1,204 @@
+{
+  "word": "boss",
+  "ipaUK": "bɒs",
+  "ipaUS": "bɔːs",
+  "pos": "n.",
+  "gloss": "老板 · 上司",
+  "skin": {
+    "name": "老板",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "boss < baas（主人）",
+    "origin": "说了算的那个人",
+    "sense": "画面里他站在工人中间指点"
+  },
+  "scene": {
+    "main": "作坊里一位穿围裙的老板站在中间，抬手比划着安排活儿，几名工人围在长桌旁做手上的事",
+    "sub": "说了算的那个人",
+    "template": "boss",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "boss",
+      "p": "/bɒs/",
+      "m": "老板"
+    },
+    {
+      "pos": "n.",
+      "w": "manager",
+      "p": "/ˈmænɪdʒə/",
+      "m": "经理"
+    },
+    {
+      "pos": "n.",
+      "w": "employer",
+      "p": "/ɪmˈplɔɪə/",
+      "m": "雇主"
+    },
+    {
+      "pos": "n.",
+      "w": "employee",
+      "p": "/ɪmˈplɔɪiː/",
+      "m": "雇员"
+    },
+    {
+      "pos": "n.",
+      "w": "leader",
+      "p": "/ˈliːdə/",
+      "m": "领导"
+    },
+    {
+      "pos": "n.",
+      "w": "staff",
+      "p": "/stɑːf/",
+      "m": "员工"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my boss",
+      "meaning": "我老板"
+    },
+    {
+      "pattern": "boss around",
+      "meaning": "颐指气使"
+    },
+    {
+      "pattern": "the boss of the shop",
+      "meaning": "店主"
+    },
+    {
+      "pattern": "ask the boss",
+      "meaning": "问老板"
+    },
+    {
+      "pattern": "a strict boss",
+      "meaning": "严厉的老板"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} told the workers to finish by noon.",
+      "cn": "老板让工人中午前干完。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My {{w}} is strict but fair.",
+      "cn": "我的老板严厉但公正。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I will ask my {{w}} for a day off.",
+      "cn": "我要向老板请一天假。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She became the {{w}} of a small shop.",
+      "cn": "她成了一家小店的老板。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "boss 口语，manager 正式",
+      "text": "公文里用 manager。",
+      "wrong": "the boss of the company 正式场合",
+      "right": "the manager of the company"
+    },
+    {
+      "tip": "boss around 表使唤",
+      "text": "固定短语。",
+      "wrong": "boss me 表使唤我",
+      "right": "boss me around"
+    },
+    {
+      "tip": "老板是人是职位",
+      "text": "职位说 manager 或 head。",
+      "wrong": "a boss position 表老板职",
+      "right": "a managerial position"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "boss",
+        "老板",
+        "my boss"
+      ],
+      [
+        "manager",
+        "经理",
+        "the sales manager"
+      ],
+      [
+        "employer",
+        "雇主",
+        "a large employer"
+      ],
+      [
+        "leader",
+        "领导",
+        "a team leader"
+      ],
+      [
+        "staff",
+        "员工",
+        "the whole staff"
+      ]
+    ],
+    "chant": "老板 boss，经理 manager，雇主 employer，员工 staff。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ told the workers to finish by noon.",
+      "answer": "boss",
+      "hint": "老板"
+    },
+    {
+      "sentence": "My ___ is strict but fair.",
+      "answer": "boss",
+      "hint": "老板"
+    },
+    {
+      "sentence": "I will ask my ___ for a day off.",
+      "answer": "boss",
+      "hint": "老板"
+    },
+    {
+      "sentence": "She became the ___ of a small shop.",
+      "answer": "boss",
+      "hint": "老板"
+    },
+    {
+      "sentence": "His ___ praised him for the good work.",
+      "answer": "boss",
+      "hint": "老板"
+    }
+  ],
+  "review": [
+    "复述作坊里安排活儿的画面",
+    "记 boss 说了算的人",
+    "书面用 manager",
+    "区分 boss / manager"
+  ],
+  "writeSample": "The {{w}} told the workers to finish by noon."
+}

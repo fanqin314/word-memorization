@@ -1,0 +1,204 @@
+{
+  "word": "accept",
+  "ipaUK": "əkˈsept",
+  "ipaUS": "əkˈsept",
+  "pos": "v.",
+  "gloss": "接受 · 认可",
+  "skin": {
+    "name": "接受",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ac-（向）+ cept（拿）",
+    "origin": "伸手把它接下来",
+    "sense": "画面里她笑着接过花束"
+  },
+  "scene": {
+    "main": "咖啡馆门外的桌旁坐着两个人，一人把一束花递过去，另一人伸手接下，桌上有咖啡和一只猫",
+    "sub": "伸手接下",
+    "template": "accept",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "accept",
+      "p": "/əkˈsept/",
+      "m": "接受"
+    },
+    {
+      "pos": "n.",
+      "w": "acceptance",
+      "p": "/əkˈseptəns/",
+      "m": "接受"
+    },
+    {
+      "pos": "adj.",
+      "w": "acceptable",
+      "p": "/əkˈseptəbl/",
+      "m": "可接受的"
+    },
+    {
+      "pos": "adj.",
+      "w": "accepted",
+      "p": "/əkˈseptɪd/",
+      "m": "公认的"
+    },
+    {
+      "pos": "v.",
+      "w": "receive",
+      "p": "/rɪˈsiːv/",
+      "m": "收到"
+    },
+    {
+      "pos": "v.",
+      "w": "refuse",
+      "p": "/rɪˈfjuːz/",
+      "m": "拒绝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "accept an offer",
+      "meaning": "接受提议"
+    },
+    {
+      "pattern": "accept an invitation",
+      "meaning": "接受邀请"
+    },
+    {
+      "pattern": "accept responsibility",
+      "meaning": "承担责任"
+    },
+    {
+      "pattern": "widely accepted",
+      "meaning": "被广泛接受"
+    },
+    {
+      "pattern": "accept the fact",
+      "meaning": "接受事实"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the flowers with a smile.",
+      "cn": "她笑着接下了花。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should {{w}} different opinions.",
+      "cn": "我们应当接受不同意见。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed an offer from the company.",
+      "cn": "他接受了那家公司的工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The idea is now widely {{w}}ed.",
+      "cn": "这个想法现在被广泛接受。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "accept 与 receive 不同",
+      "text": "receive 是收到，accept 是接受。",
+      "wrong": "I received the gift but did not accept it",
+      "right": "I received it but did not accept it"
+    },
+    {
+      "tip": "名词是 acceptance",
+      "text": "\"接受\"的名词形式。",
+      "wrong": "his accept",
+      "right": "his acceptance"
+    },
+    {
+      "tip": "别与 except 混",
+      "text": "except 是\"除…之外\"。",
+      "wrong": "accept for you",
+      "right": "except for you"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "accept",
+        "接受",
+        "accept an offer"
+      ],
+      [
+        "receive",
+        "收到",
+        "receive a letter"
+      ],
+      [
+        "agree",
+        "同意",
+        "agree with you"
+      ],
+      [
+        "take",
+        "拿取",
+        "take the gift"
+      ],
+      [
+        "refuse",
+        "拒绝",
+        "refuse to go"
+      ]
+    ],
+    "chant": "接受 accept，收到 receive，同意 agree，拒绝 refuse。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the flowers with a smile.",
+      "answer": "accept",
+      "hint": "接受"
+    },
+    {
+      "sentence": "We should ___ different opinions.",
+      "answer": "accept",
+      "hint": "接受"
+    },
+    {
+      "sentence": "He ___ed an offer from the company.",
+      "answer": "accept",
+      "hint": "接受"
+    },
+    {
+      "sentence": "The idea is now widely ___ed.",
+      "answer": "accept",
+      "hint": "接受"
+    },
+    {
+      "sentence": "I cannot ___ such a low price.",
+      "answer": "accept",
+      "hint": "接受"
+    }
+  ],
+  "review": [
+    "复述接过花束的画面",
+    "记 ac- 向 + cept 拿",
+    "accept 不是 receive",
+    "区分 accept / except"
+  ],
+  "writeSample": "She {{w}}ed the flowers with a smile."
+}

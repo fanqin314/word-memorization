@@ -1,0 +1,204 @@
+{
+  "word": "celebrate",
+  "ipaUK": "ˈselɪbreɪt",
+  "ipaUS": "ˈselɪbreɪt",
+  "pos": "v.",
+  "gloss": "庆祝 · 庆贺",
+  "skin": {
+    "name": "庆祝",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "celebr（人多）+ -ate（动词）",
+    "origin": "一群人凑起来庆贺",
+    "sense": "画面里一家人围着蛋糕吹蜡烛"
+  },
+  "scene": {
+    "main": "餐桌边一家人围着一个插了蜡烛的蛋糕，父亲低头点蜡烛，孩子凑近要吹，母亲笑着看",
+    "sub": "一群人凑起来庆贺",
+    "template": "celebrate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "celebrate",
+      "p": "/ˈselɪbreɪt/",
+      "m": "庆祝"
+    },
+    {
+      "pos": "n.",
+      "w": "celebration",
+      "p": "/ˌselɪˈbreɪʃn/",
+      "m": "庆祝活动"
+    },
+    {
+      "pos": "n.",
+      "w": "party",
+      "p": "/ˈpɑːti/",
+      "m": "聚会"
+    },
+    {
+      "pos": "n.",
+      "w": "festival",
+      "p": "/ˈfestɪvl/",
+      "m": "节日"
+    },
+    {
+      "pos": "adj.",
+      "w": "celebrated",
+      "p": "/ˈselɪbreɪtɪd/",
+      "m": "著名的"
+    },
+    {
+      "pos": "n.",
+      "w": "anniversary",
+      "p": "/ˌænɪˈvɜːsəri/",
+      "m": "周年纪念"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "celebrate a birthday",
+      "meaning": "庆祝生日"
+    },
+    {
+      "pattern": "celebrate with",
+      "meaning": "与…一起庆祝"
+    },
+    {
+      "pattern": "celebrate success",
+      "meaning": "庆祝成功"
+    },
+    {
+      "pattern": "a celebration party",
+      "meaning": "庆功宴"
+    },
+    {
+      "pattern": "celebrate the festival",
+      "meaning": "过节"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The family {{w}}d the boy's birthday together.",
+      "cn": "一家人一起给孩子过生日。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}}d the win with a big dinner.",
+      "cn": "我们用一顿大餐庆祝胜利。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How do you {{w}} the Spring Festival?",
+      "cn": "你们怎么过春节？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d until midnight.",
+      "cn": "他们庆祝到半夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 celebration",
+      "text": "庆祝活动。",
+      "wrong": "his celebrate",
+      "right": "his celebration"
+    },
+    {
+      "tip": "celebrate 后不接 for",
+      "text": "直接带宾语。",
+      "wrong": "celebrate for the win",
+      "right": "celebrate the win"
+    },
+    {
+      "tip": "别与 famous 混",
+      "text": "celebrated 作定语表\"著名的\"。",
+      "wrong": "a celebrate writer",
+      "right": "a celebrated writer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "celebrate",
+        "庆祝",
+        "celebrate a birthday"
+      ],
+      [
+        "congratulate",
+        "祝贺(人)",
+        "congratulate you"
+      ],
+      [
+        "party",
+        "聚会",
+        "hold a party"
+      ],
+      [
+        "festival",
+        "节日",
+        "a spring festival"
+      ],
+      [
+        "anniversary",
+        "周年",
+        "the tenth anniversary"
+      ]
+    ],
+    "chant": "庆祝 celebrate，祝贺 congratulate，聚会 party，周年 anniversary。"
+  },
+  "fills": [
+    {
+      "sentence": "The family ___d the boy's birthday together.",
+      "answer": "celebrate",
+      "hint": "庆祝"
+    },
+    {
+      "sentence": "We ___d the win with a big dinner.",
+      "answer": "celebrate",
+      "hint": "庆祝"
+    },
+    {
+      "sentence": "How do you ___ the Spring Festival?",
+      "answer": "celebrate",
+      "hint": "过"
+    },
+    {
+      "sentence": "They ___d until midnight.",
+      "answer": "celebrate",
+      "hint": "庆祝"
+    },
+    {
+      "sentence": "She ___d her graduation with friends.",
+      "answer": "celebrate",
+      "hint": "庆祝"
+    }
+  ],
+  "review": [
+    "复述围蛋糕吹蜡烛的画面",
+    "记 celebr 人多 + ate 动词",
+    "名词 celebration",
+    "区分 celebrate / congratulate"
+  ],
+  "writeSample": "The family {{w}}d the boy's birthday together."
+}

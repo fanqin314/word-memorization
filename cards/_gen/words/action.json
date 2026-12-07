@@ -1,0 +1,204 @@
+{
+  "word": "action",
+  "ipaUK": "ˈækʃn",
+  "ipaUS": "ˈækʃn",
+  "pos": "n.",
+  "gloss": "行动 · 动作",
+  "skin": {
+    "name": "行动",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "act（做）+ -ion（名词后缀）",
+    "origin": "做出来的那件事",
+    "sense": "画面里她弯腰擦着地板"
+  },
+  "scene": {
+    "main": "客厅里，一位女子弯腰用抹布擦地板，身旁放着一只蓝色水桶，阳光斜照进屋",
+    "sub": "做出来的那件事",
+    "template": "action",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "v.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "行动"
+    },
+    {
+      "pos": "adj.",
+      "w": "active",
+      "p": "/ˈæktɪv/",
+      "m": "活跃的"
+    },
+    {
+      "pos": "n.",
+      "w": "activity",
+      "p": "/ækˈtɪvəti/",
+      "m": "活动"
+    },
+    {
+      "pos": "n.",
+      "w": "reaction",
+      "p": "/riˈækʃn/",
+      "m": "反应"
+    },
+    {
+      "pos": "adj.",
+      "w": "actionable",
+      "p": "/ˈækʃənəbl/",
+      "m": "可执行的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take action",
+      "meaning": "采取行动"
+    },
+    {
+      "pattern": "in action",
+      "meaning": "在行动中"
+    },
+    {
+      "pattern": "course of action",
+      "meaning": "行动方案"
+    },
+    {
+      "pattern": "action plan",
+      "meaning": "行动计划"
+    },
+    {
+      "pattern": "put into action",
+      "meaning": "付诸实施"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must take {{w}} to protect the river.",
+      "cn": "我们必须采取行动保护这条河。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is time to put the plan into {{w}}.",
+      "cn": "是时候把计划付诸实施了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "His quick {{w}} saved the old man.",
+      "cn": "他的迅速行动救了那位老人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The film is full of {{w}} from the start.",
+      "cn": "这部电影从头到尾都是动作场面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take action 不带冠词",
+      "text": "\"采取行动\"是固定搭配。",
+      "wrong": "take an action against",
+      "right": "take action against"
+    },
+    {
+      "tip": "action 是名词",
+      "text": "不能说 action sth。",
+      "wrong": "action the plan",
+      "right": "put the plan into action"
+    },
+    {
+      "tip": "重音在第一节",
+      "text": "读音 AC-tion。",
+      "wrong": "ac-TION",
+      "right": "AC-tion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "action",
+        "行动",
+        "take action"
+      ],
+      [
+        "act",
+        "行为",
+        "an act of kindness"
+      ],
+      [
+        "deed",
+        "事迹",
+        "a good deed"
+      ],
+      [
+        "move",
+        "举措",
+        "a smart move"
+      ],
+      [
+        "step",
+        "步骤",
+        "the next step"
+      ]
+    ],
+    "chant": "行动 action，行为 act，事迹 deed，举措 move。"
+  },
+  "fills": [
+    {
+      "sentence": "We must take ___ to protect the river.",
+      "answer": "action",
+      "hint": "行动"
+    },
+    {
+      "sentence": "It is time to put the plan into ___.",
+      "answer": "action",
+      "hint": "实施"
+    },
+    {
+      "sentence": "His quick ___ saved the old man.",
+      "answer": "action",
+      "hint": "行动"
+    },
+    {
+      "sentence": "The film is full of ___ from the start.",
+      "answer": "action",
+      "hint": "动作"
+    },
+    {
+      "sentence": "They agreed on a course of ___.",
+      "answer": "action",
+      "hint": "方案"
+    }
+  ],
+  "review": [
+    "复述女子擦地板的画面",
+    "记 act 做 + ion 名词",
+    "take action 不带冠词",
+    "区分 action / act"
+  ],
+  "writeSample": "We must take {{w}} to protect the river."
+}

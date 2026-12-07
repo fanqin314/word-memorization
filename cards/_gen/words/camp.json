@@ -1,0 +1,204 @@
+{
+  "word": "camp",
+  "ipaUK": "kæmp",
+  "ipaUS": "kæmp",
+  "pos": "n. · v.",
+  "gloss": "营地 · 露营",
+  "skin": {
+    "name": "营地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "camp < campus（平地）",
+    "origin": "在野地上扎的那一片",
+    "sense": "画面里帐篷围成一小圈"
+  },
+  "scene": {
+    "main": "山谷林间空地上搭着几顶帐篷，中间生着一堆火，几个人围着火堆忙着手上的事",
+    "sub": "在野地上扎的那一片",
+    "template": "camp",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "camp",
+      "p": "/kæmp/",
+      "m": "营地"
+    },
+    {
+      "pos": "v.",
+      "w": "camp",
+      "p": "/kæmp/",
+      "m": "露营"
+    },
+    {
+      "pos": "n.",
+      "w": "camping",
+      "p": "/ˈkæmpɪŋ/",
+      "m": "露营活动"
+    },
+    {
+      "pos": "n.",
+      "w": "tent",
+      "p": "/tent/",
+      "m": "帐篷"
+    },
+    {
+      "pos": "n.",
+      "w": "camper",
+      "p": "/ˈkæmpə/",
+      "m": "露营者"
+    },
+    {
+      "pos": "n.",
+      "w": "campfire",
+      "p": "/ˈkæmpfaɪə/",
+      "m": "营火"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go camping",
+      "meaning": "去露营"
+    },
+    {
+      "pattern": "summer camp",
+      "meaning": "夏令营"
+    },
+    {
+      "pattern": "set up camp",
+      "meaning": "扎营"
+    },
+    {
+      "pattern": "camp fire",
+      "meaning": "营火"
+    },
+    {
+      "pattern": "a camp site",
+      "meaning": "营地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They set up {{w}} beside the lake.",
+      "cn": "他们在湖边扎营。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went {{w}}ing in the mountains last summer.",
+      "cn": "去年夏天我们去山里露营。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children sang around the {{w}} fire.",
+      "cn": "孩子们围着营火唱歌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A summer {{w}} teaches kids new skills.",
+      "cn": "夏令营教孩子新技能。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go camping 用动名词",
+      "text": "不说 go to camp 表去露营",
+      "wrong": "go to camp 表参加营",
+      "right": "go camping"
+    },
+    {
+      "tip": "camp 与 campsite 不同",
+      "text": "campsite 是具体的营地地点。",
+      "wrong": "a camp site 表营地地点",
+      "right": "a campsite"
+    },
+    {
+      "tip": "\"扎营\"用 set up camp",
+      "text": "固定搭配。",
+      "wrong": "make camp 表扎营",
+      "right": "set up camp"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "camp",
+        "营地",
+        "set up camp"
+      ],
+      [
+        "tent",
+        "帐篷",
+        "a small tent"
+      ],
+      [
+        "campfire",
+        "营火",
+        "sit by the campfire"
+      ],
+      [
+        "campsite",
+        "营地(地点)",
+        "a quiet campsite"
+      ],
+      [
+        "hike",
+        "徒步",
+        "go hiking"
+      ]
+    ],
+    "chant": "营地 camp，帐篷 tent，营火 campfire，徒步 hike。"
+  },
+  "fills": [
+    {
+      "sentence": "They set up ___ beside the lake.",
+      "answer": "camp",
+      "hint": "营地"
+    },
+    {
+      "sentence": "We went ___ing in the mountains last summer.",
+      "answer": "camp",
+      "hint": "露营"
+    },
+    {
+      "sentence": "The children sang around the ___ fire.",
+      "answer": "camp",
+      "hint": "营火"
+    },
+    {
+      "sentence": "A summer ___ teaches kids new skills.",
+      "answer": "camp",
+      "hint": "夏令营"
+    },
+    {
+      "sentence": "The ___ was quiet after midnight.",
+      "answer": "camp",
+      "hint": "营地"
+    }
+  ],
+  "review": [
+    "复述山谷帐篷营火的画面",
+    "记 camp 平地",
+    "go camping",
+    "区分 camp / campsite"
+  ],
+  "writeSample": "They set up {{w}} beside the lake."
+}

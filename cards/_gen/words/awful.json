@@ -1,0 +1,204 @@
+{
+  "word": "awful",
+  "ipaUK": "ˈɔːfl",
+  "ipaUS": "ˈɔːfl",
+  "pos": "adj.",
+  "gloss": "糟糕的 · 令人难受的",
+  "skin": {
+    "name": "糟糕的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "awe（敬畏）+ -ful（满）",
+    "origin": "重得让人抬不起头",
+    "sense": "画面里她对着汤扶住额头"
+  },
+  "scene": {
+    "main": "餐桌前一位女子用手扶住额头，面前的汤碗一口没动，肩膀微微塌下去",
+    "sub": "重得让人抬不起头",
+    "template": "awful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "awful",
+      "p": "/ˈɔːfl/",
+      "m": "糟糕的"
+    },
+    {
+      "pos": "adv.",
+      "w": "awfully",
+      "p": "/ˈɔːfli/",
+      "m": "非常"
+    },
+    {
+      "pos": "adj.",
+      "w": "terrible",
+      "p": "/ˈterəbl/",
+      "m": "可怕的"
+    },
+    {
+      "pos": "adj.",
+      "w": "horrible",
+      "p": "/ˈhɒrəbl/",
+      "m": "令人厌恶的"
+    },
+    {
+      "pos": "adj.",
+      "w": "great",
+      "p": "/ɡreɪt/",
+      "m": "很好的"
+    },
+    {
+      "pos": "n.",
+      "w": "disaster",
+      "p": "/dɪˈzɑːstə/",
+      "m": "灾难"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel awful",
+      "meaning": "感觉很难受"
+    },
+    {
+      "pattern": "an awful day",
+      "meaning": "糟糕的一天"
+    },
+    {
+      "pattern": "awful weather",
+      "meaning": "恶劣天气"
+    },
+    {
+      "pattern": "awful smell",
+      "meaning": "难闻的味道"
+    },
+    {
+      "pattern": "look awful",
+      "meaning": "看上去很糟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She felt {{w}} after the long trip.",
+      "cn": "长途旅行后她难受得厉害。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "What {{w}} weather we are having!",
+      "cn": "我们这天气真糟糕！"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The soup tastes {{w}}.",
+      "cn": "这汤味道很糟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was an {{w}} day from start to finish.",
+      "cn": "这一天从头到尾都糟透了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "awful 口语可作\"非常\"",
+      "text": "awfully 可表程度。",
+      "wrong": "awful good 表非常好",
+      "right": "awfully good"
+    },
+    {
+      "tip": "不是\"充满敬畏\"",
+      "text": "现代义已转为\"糟糕的\"。",
+      "wrong": "an awful respect",
+      "right": "a deep respect"
+    },
+    {
+      "tip": "与 awesome 不同",
+      "text": "awesome 是\"极好的\"。",
+      "wrong": "an awesome day 表糟糕一天",
+      "right": "an awful day"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "awful",
+        "糟糕的",
+        "an awful day"
+      ],
+      [
+        "terrible",
+        "可怕的",
+        "a terrible mistake"
+      ],
+      [
+        "horrible",
+        "令人厌恶的",
+        "a horrible smell"
+      ],
+      [
+        "bad",
+        "坏的",
+        "a bad idea"
+      ],
+      [
+        "great",
+        "很好的",
+        "a great day"
+      ]
+    ],
+    "chant": "糟糕 awful，可怕 terrible，厌恶 horrible，很好 great。"
+  },
+  "fills": [
+    {
+      "sentence": "She felt ___ after the long trip.",
+      "answer": "awful",
+      "hint": "难受"
+    },
+    {
+      "sentence": "What ___ weather we are having!",
+      "answer": "awful",
+      "hint": "糟糕"
+    },
+    {
+      "sentence": "The soup tastes ___.",
+      "answer": "awful",
+      "hint": "很糟"
+    },
+    {
+      "sentence": "It was an ___ day from start to finish.",
+      "answer": "awful",
+      "hint": "糟糕"
+    },
+    {
+      "sentence": "I have an ___ headache today.",
+      "answer": "awful",
+      "hint": "难受"
+    }
+  ],
+  "review": [
+    "复述对着汤扶额头的画面",
+    "记 awe 敬畏 + ful 满",
+    "现代义是\"糟糕的\"",
+    "区分 awful / awesome"
+  ],
+  "writeSample": "She felt {{w}} after the long trip."
+}

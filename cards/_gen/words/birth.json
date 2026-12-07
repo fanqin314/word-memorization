@@ -1,0 +1,204 @@
+{
+  "word": "birth",
+  "ipaUK": "bɜːθ",
+  "ipaUS": "bɜːrθ",
+  "pos": "n.",
+  "gloss": "出生 · 诞生",
+  "skin": {
+    "name": "出生",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "birth < ber（带来）",
+    "origin": "被带到这世上的那一刻",
+    "sense": "画面里她怀里抱着刚出生的孩子"
+  },
+  "scene": {
+    "main": "产房里一位母亲靠在床头，怀里抱着裹好的新生儿，护士站在床边低头照看",
+    "sub": "被带到这世上的那一刻",
+    "template": "birth",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "birth",
+      "p": "/bɜːθ/",
+      "m": "出生"
+    },
+    {
+      "pos": "n.",
+      "w": "birthday",
+      "p": "/ˈbɜːθdeɪ/",
+      "m": "生日"
+    },
+    {
+      "pos": "adj.",
+      "w": "born",
+      "p": "/bɔːn/",
+      "m": "出生的"
+    },
+    {
+      "pos": "n.",
+      "w": "baby",
+      "p": "/ˈbeɪbi/",
+      "m": "婴儿"
+    },
+    {
+      "pos": "n.",
+      "w": "death",
+      "p": "/deθ/",
+      "m": "死亡"
+    },
+    {
+      "pos": "n.",
+      "w": "origin",
+      "p": "/ˈɒrɪdʒɪn/",
+      "m": "起源"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "date of birth",
+      "meaning": "出生日期"
+    },
+    {
+      "pattern": "give birth to",
+      "meaning": "生下"
+    },
+    {
+      "pattern": "birth rate",
+      "meaning": "出生率"
+    },
+    {
+      "pattern": "from birth",
+      "meaning": "从出生起"
+    },
+    {
+      "pattern": "birth place",
+      "meaning": "出生地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She gave {{w}} to a healthy baby girl.",
+      "cn": "她生下了一个健康的女婴。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please write your date of {{w}} here.",
+      "cn": "请在这里写下你的出生日期。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} rate has fallen in recent years.",
+      "cn": "近年来出生率下降了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has been blind from {{w}}.",
+      "cn": "他天生失明。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"生下\"用 give birth to",
+      "text": "不说 give birth a baby。",
+      "wrong": "give birth a boy",
+      "right": "give birth to a boy"
+    },
+    {
+      "tip": "形容词是 born",
+      "text": "be born 用被动形式。",
+      "wrong": "I birth in 2005",
+      "right": "I was born in 2005"
+    },
+    {
+      "tip": "birth 与 birthday 不同",
+      "text": "birthday 是生日那天。",
+      "wrong": "my birth is May 1 表生日",
+      "right": "my birthday is May 1"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "birth",
+        "出生",
+        "date of birth"
+      ],
+      [
+        "birthday",
+        "生日",
+        "happy birthday"
+      ],
+      [
+        "born",
+        "出生的",
+        "be born in"
+      ],
+      [
+        "origin",
+        "起源",
+        "the origin of life"
+      ],
+      [
+        "death",
+        "死亡",
+        "date of death"
+      ]
+    ],
+    "chant": "出生 birth，生日 birthday，出生的 born，起源 origin。"
+  },
+  "fills": [
+    {
+      "sentence": "She gave ___ to a healthy baby girl.",
+      "answer": "birth",
+      "hint": "出生"
+    },
+    {
+      "sentence": "Please write your date of ___ here.",
+      "answer": "birth",
+      "hint": "出生"
+    },
+    {
+      "sentence": "The ___ rate has fallen in recent years.",
+      "answer": "birth",
+      "hint": "出生"
+    },
+    {
+      "sentence": "He has been blind from ___.",
+      "answer": "birth",
+      "hint": "出生"
+    },
+    {
+      "sentence": "The ___ of her son changed her life.",
+      "answer": "birth",
+      "hint": "出生"
+    }
+  ],
+  "review": [
+    "复述产房抱新生儿的画面",
+    "记 birth 带来",
+    "give birth to",
+    "区分 birth / birthday"
+  ],
+  "writeSample": "She gave {{w}} to a healthy baby girl."
+}

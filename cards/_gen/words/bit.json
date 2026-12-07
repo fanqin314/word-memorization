@@ -1,0 +1,204 @@
+{
+  "word": "bit",
+  "ipaUK": "bɪt",
+  "ipaUS": "bɪt",
+  "pos": "n.",
+  "gloss": "一点 · 一小块",
+  "skin": {
+    "name": "一点",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bit < bitan（一小块）",
+    "origin": "切下来的一点点",
+    "sense": "画面里盘里只剩小小一角"
+  },
+  "scene": {
+    "main": "白瓷盘里放着一小块切好的蛋糕，旁边搁着一把叉子，桌布是浅色的",
+    "sub": "切下来的一点点",
+    "template": "bit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bit",
+      "p": "/bɪt/",
+      "m": "一点"
+    },
+    {
+      "pos": "adj.",
+      "w": "little",
+      "p": "/ˈlɪtl/",
+      "m": "小的"
+    },
+    {
+      "pos": "n.",
+      "w": "piece",
+      "p": "/piːs/",
+      "m": "一块"
+    },
+    {
+      "pos": "n.",
+      "w": "part",
+      "p": "/pɑːt/",
+      "m": "部分"
+    },
+    {
+      "pos": "adv.",
+      "w": "slightly",
+      "p": "/ˈslaɪtli/",
+      "m": "稍微"
+    },
+    {
+      "pos": "n.",
+      "w": "crumb",
+      "p": "/krʌm/",
+      "m": "碎屑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bit of",
+      "meaning": "一点儿"
+    },
+    {
+      "pattern": "a bit",
+      "meaning": "有点"
+    },
+    {
+      "pattern": "bit by bit",
+      "meaning": "一点一点"
+    },
+    {
+      "pattern": "quite a bit",
+      "meaning": "相当多"
+    },
+    {
+      "pattern": "not a bit",
+      "meaning": "一点也不"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Only a {{w}} of cake was left on the plate.",
+      "cn": "盘子里只剩一小块蛋糕。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am a {{w}} tired after the walk.",
+      "cn": "走完这段路我有点累。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wait a {{w}}, please.",
+      "cn": "请稍等一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He learned the skill {{w}} by {{w}}.",
+      "cn": "他一点一点学会了这门手艺。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a bit of 接不可数名词",
+      "text": "可数用 a few。",
+      "wrong": "a bit of apples",
+      "right": "a few apples"
+    },
+    {
+      "tip": "a bit 修饰形容词",
+      "text": "\"有点\"用 a bit。",
+      "wrong": "a bit of tired",
+      "right": "a bit tired"
+    },
+    {
+      "tip": "bit 是 bite 的过去式",
+      "text": "别与咬混。",
+      "wrong": "He bit the cake 表咬",
+      "right": "He bit into the cake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bit",
+        "一点",
+        "a bit tired"
+      ],
+      [
+        "piece",
+        "一块",
+        "a piece of cake"
+      ],
+      [
+        "little",
+        "少量",
+        "a little water"
+      ],
+      [
+        "few",
+        "几个",
+        "a few books"
+      ],
+      [
+        "slightly",
+        "稍微",
+        "slightly late"
+      ]
+    ],
+    "chant": "一点 bit，一块 piece，少量 little，几个 few。"
+  },
+  "fills": [
+    {
+      "sentence": "Only a ___ of cake was left on the plate.",
+      "answer": "bit",
+      "hint": "一点"
+    },
+    {
+      "sentence": "I am a ___ tired after the walk.",
+      "answer": "bit",
+      "hint": "有点"
+    },
+    {
+      "sentence": "Wait a ___, please.",
+      "answer": "bit",
+      "hint": "一下"
+    },
+    {
+      "sentence": "He learned the skill ___ by ___.",
+      "answer": "bit",
+      "hint": "一点"
+    },
+    {
+      "sentence": "She is a ___ worried about the exam.",
+      "answer": "bit",
+      "hint": "有点"
+    }
+  ],
+  "review": [
+    "复述盘里一小块蛋糕的画面",
+    "记 bit 一小块",
+    "a bit of + 不可数",
+    "区分 bit / few"
+  ],
+  "writeSample": "Only a {{w}} of cake was left on the plate."
+}

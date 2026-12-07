@@ -1,0 +1,204 @@
+{
+  "word": "army",
+  "ipaUK": "ˈɑːmi",
+  "ipaUS": "ˈɑːrmi",
+  "pos": "n.",
+  "gloss": "军队 · 陆军",
+  "skin": {
+    "name": "军队",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "arm（武器）+ -y（集合）",
+    "origin": "拿着武器的一群人",
+    "sense": "画面里他们在野外列队"
+  },
+  "scene": {
+    "main": "野外空地上，一队穿军装的人在卡车旁列队集合，身后是连绵的山",
+    "sub": "拿着武器的一群人",
+    "template": "army",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "army",
+      "p": "/ˈɑːmi/",
+      "m": "军队"
+    },
+    {
+      "pos": "n.",
+      "w": "soldier",
+      "p": "/ˈsəʊldʒə/",
+      "m": "士兵"
+    },
+    {
+      "pos": "n.",
+      "w": "navy",
+      "p": "/ˈneɪvi/",
+      "m": "海军"
+    },
+    {
+      "pos": "n.",
+      "w": "force",
+      "p": "/fɔːs/",
+      "m": "部队"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战役"
+    },
+    {
+      "pos": "n.",
+      "w": "weapon",
+      "p": "/ˈwepən/",
+      "m": "武器"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "join the army",
+      "meaning": "参军"
+    },
+    {
+      "pattern": "the army",
+      "meaning": "陆军"
+    },
+    {
+      "pattern": "army officer",
+      "meaning": "军官"
+    },
+    {
+      "pattern": "in the army",
+      "meaning": "在部队"
+    },
+    {
+      "pattern": "army base",
+      "meaning": "军事基地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He joined the {{w}} at eighteen.",
+      "cn": "他十八岁参军。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} set up a camp in the valley.",
+      "cn": "军队在山谷里扎营。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her brother is in the {{w}} now.",
+      "cn": "她哥哥现在在部队。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} marched through the town.",
+      "cn": "军队穿过小镇行进。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "army 指陆军",
+      "text": "海军是 navy，空军 air force。",
+      "wrong": "the army and the army",
+      "right": "the army and the navy"
+    },
+    {
+      "tip": "集体名词",
+      "text": "作主语时谓语可用单或复。",
+      "wrong": "The army are 少见",
+      "right": "The army is ready"
+    },
+    {
+      "tip": "参军用 join",
+      "text": "不说 enter the army。",
+      "wrong": "enter the army",
+      "right": "join the army"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "army",
+        "陆军",
+        "join the army"
+      ],
+      [
+        "navy",
+        "海军",
+        "the navy"
+      ],
+      [
+        "soldier",
+        "士兵",
+        "a young soldier"
+      ],
+      [
+        "force",
+        "部队",
+        "the air force"
+      ],
+      [
+        "troop",
+        "队伍",
+        "troops moved north"
+      ]
+    ],
+    "chant": "陆军 army，海军 navy，士兵 soldier，部队 force。"
+  },
+  "fills": [
+    {
+      "sentence": "He joined the ___ at eighteen.",
+      "answer": "army",
+      "hint": "军队"
+    },
+    {
+      "sentence": "The ___ set up a camp in the valley.",
+      "answer": "army",
+      "hint": "军队"
+    },
+    {
+      "sentence": "Her brother is in the ___ now.",
+      "answer": "army",
+      "hint": "部队"
+    },
+    {
+      "sentence": "The ___ marched through the town.",
+      "answer": "army",
+      "hint": "军队"
+    },
+    {
+      "sentence": "The ___ trained in the mountains.",
+      "answer": "army",
+      "hint": "军队"
+    }
+  ],
+  "review": [
+    "复述军人在卡车旁列队的画面",
+    "记 arm 武器 + y 集合",
+    "army 专指陆军",
+    "区分 army / navy"
+  ],
+  "writeSample": "He joined the {{w}} at eighteen."
+}

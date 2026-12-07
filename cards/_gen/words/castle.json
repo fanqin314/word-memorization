@@ -1,0 +1,204 @@
+{
+  "word": "castle",
+  "ipaUK": "ˈkɑːsl",
+  "ipaUS": "ˈkæsl",
+  "pos": "n.",
+  "gloss": "城堡",
+  "skin": {
+    "name": "城堡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "castle < castel（堡垒）",
+    "origin": "围起墙来的那座大屋",
+    "sense": "画面里塔楼倒映在湖面上"
+  },
+  "scene": {
+    "main": "湖边一座带尖塔的古堡立在岩石上，塔楼在平静的湖面上留下倒影，背后是青山",
+    "sub": "围起墙来的那座大屋",
+    "template": "castle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "castle",
+      "p": "/ˈkɑːsl/",
+      "m": "城堡"
+    },
+    {
+      "pos": "n.",
+      "w": "tower",
+      "p": "/ˈtaʊə/",
+      "m": "塔"
+    },
+    {
+      "pos": "n.",
+      "w": "palace",
+      "p": "/ˈpæləs/",
+      "m": "宫殿"
+    },
+    {
+      "pos": "n.",
+      "w": "wall",
+      "p": "/wɔːl/",
+      "m": "墙"
+    },
+    {
+      "pos": "n.",
+      "w": "fort",
+      "p": "/fɔːt/",
+      "m": "要塞"
+    },
+    {
+      "pos": "n.",
+      "w": "king",
+      "p": "/kɪŋ/",
+      "m": "国王"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an old castle",
+      "meaning": "古堡"
+    },
+    {
+      "pattern": "castle wall",
+      "meaning": "城墙"
+    },
+    {
+      "pattern": "visit a castle",
+      "meaning": "参观城堡"
+    },
+    {
+      "pattern": "sand castle",
+      "meaning": "沙堡"
+    },
+    {
+      "pattern": "castle in the air",
+      "meaning": "空中楼阁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} stands beside the lake.",
+      "cn": "古堡立在湖边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We visited a {{w}} with tall towers.",
+      "cn": "我们参观了一座高塔城堡。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children built a sand {{w}} on the beach.",
+      "cn": "孩子们在沙滩上堆了座沙堡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} walls are a metre thick.",
+      "cn": "城堡的墙有一米厚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "castle 的 t 不发音",
+      "text": "读作 KAH-sel。",
+      "wrong": "cas-tle 表逐字母读",
+      "right": "KAH-sel"
+    },
+    {
+      "tip": "castle 与 palace 不同",
+      "text": "palace 是宫殿，不住防御。",
+      "wrong": "the king's castle 表宫殿",
+      "right": "the king's palace"
+    },
+    {
+      "tip": "\"空中楼阁\"是习语",
+      "text": "castle in the air。",
+      "wrong": "a castle in the sky 表习语",
+      "right": "a castle in the air"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "castle",
+        "城堡",
+        "an old castle"
+      ],
+      [
+        "palace",
+        "宫殿",
+        "the summer palace"
+      ],
+      [
+        "tower",
+        "塔",
+        "a stone tower"
+      ],
+      [
+        "fort",
+        "要塞",
+        "a hill fort"
+      ],
+      [
+        "wall",
+        "城墙",
+        "the city wall"
+      ]
+    ],
+    "chant": "城堡 castle，宫殿 palace，塔 tower，要塞 fort。"
+  },
+  "fills": [
+    {
+      "sentence": "The old ___ stands beside the lake.",
+      "answer": "castle",
+      "hint": "城堡"
+    },
+    {
+      "sentence": "We visited a ___ with tall towers.",
+      "answer": "castle",
+      "hint": "城堡"
+    },
+    {
+      "sentence": "The children built a sand ___ on the beach.",
+      "answer": "castle",
+      "hint": "沙堡"
+    },
+    {
+      "sentence": "The ___ walls are a metre thick.",
+      "answer": "castle",
+      "hint": "城堡"
+    },
+    {
+      "sentence": "A king once lived in this ___.",
+      "answer": "castle",
+      "hint": "城堡"
+    }
+  ],
+  "review": [
+    "复述湖边古堡倒影的画面",
+    "记 castle 堡垒",
+    "t 不发音",
+    "区分 castle / palace"
+  ],
+  "writeSample": "The old {{w}} stands beside the lake."
+}

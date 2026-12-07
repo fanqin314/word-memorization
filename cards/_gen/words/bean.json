@@ -1,0 +1,204 @@
+{
+  "word": "bean",
+  "ipaUK": "biːn",
+  "ipaUS": "biːn",
+  "pos": "n.",
+  "gloss": "豆 · 豆类",
+  "skin": {
+    "name": "豆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bean < bhe（生长）",
+    "origin": "豆荚里长出的那粒",
+    "sense": "画面里她剥着豆荚落豆入碗"
+  },
+  "scene": {
+    "main": "桌上放着一只大碗，一双手正把豆荚掰开，豆粒一颗颗落进碗里，旁边还堆着几根豆荚",
+    "sub": "豆荚里长出的那粒",
+    "template": "bean",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bean",
+      "p": "/biːn/",
+      "m": "豆"
+    },
+    {
+      "pos": "n.",
+      "w": "pea",
+      "p": "/piː/",
+      "m": "豌豆"
+    },
+    {
+      "pos": "n.",
+      "w": "soy",
+      "p": "/sɔɪ/",
+      "m": "大豆"
+    },
+    {
+      "pos": "n.",
+      "w": "seed",
+      "p": "/siːd/",
+      "m": "种子"
+    },
+    {
+      "pos": "n.",
+      "w": "pod",
+      "p": "/pɒd/",
+      "m": "豆荚"
+    },
+    {
+      "pos": "n.",
+      "w": "corn",
+      "p": "/kɔːn/",
+      "m": "玉米"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "green beans",
+      "meaning": "四季豆"
+    },
+    {
+      "pattern": "coffee beans",
+      "meaning": "咖啡豆"
+    },
+    {
+      "pattern": "baked beans",
+      "meaning": "焗豆"
+    },
+    {
+      "pattern": "bean soup",
+      "meaning": "豆汤"
+    },
+    {
+      "pattern": "full of beans",
+      "meaning": "精力充沛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She shelled the {{w}}s into a big bowl.",
+      "cn": "她把豆子剥进一只大碗里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We grow green {{w}}s in the garden.",
+      "cn": "我们在园子里种四季豆。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This soup is made from {{w}}s.",
+      "cn": "这汤是用豆子做的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Coffee {{w}}s come from warm countries.",
+      "cn": "咖啡豆来自热带国家。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bean 泛指豆类",
+      "text": "豌豆常说 pea。",
+      "wrong": "a bowl of beans 指豌豆",
+      "right": "a bowl of peas"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "beans。",
+      "wrong": "beanies",
+      "right": "beans"
+    },
+    {
+      "tip": "\"精力充沛\"用 full of beans",
+      "text": "口语说法。",
+      "wrong": "full of beans 表累",
+      "right": "full of beans"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bean",
+        "豆",
+        "green beans"
+      ],
+      [
+        "pea",
+        "豌豆",
+        "a bowl of peas"
+      ],
+      [
+        "soy",
+        "大豆",
+        "soy sauce"
+      ],
+      [
+        "corn",
+        "玉米",
+        "sweet corn"
+      ],
+      [
+        "seed",
+        "种子",
+        "a small seed"
+      ]
+    ],
+    "chant": "豆 bean，豌豆 pea，大豆 soy，玉米 corn。"
+  },
+  "fills": [
+    {
+      "sentence": "She shelled the ___s into a big bowl.",
+      "answer": "bean",
+      "hint": "豆"
+    },
+    {
+      "sentence": "We grow green ___s in the garden.",
+      "answer": "bean",
+      "hint": "豆"
+    },
+    {
+      "sentence": "This soup is made from ___s.",
+      "answer": "bean",
+      "hint": "豆"
+    },
+    {
+      "sentence": "Coffee ___s come from warm countries.",
+      "answer": "bean",
+      "hint": "咖啡豆"
+    },
+    {
+      "sentence": "He planted a ___ in the pot.",
+      "answer": "bean",
+      "hint": "豆"
+    }
+  ],
+  "review": [
+    "复述剥豆入碗的画面",
+    "记 bean 豆",
+    "green beans 四季豆",
+    "区分 bean / pea"
+  ],
+  "writeSample": "She shelled the {{w}}s into a big bowl."
+}

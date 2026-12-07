@@ -1,0 +1,204 @@
+{
+  "word": "bake",
+  "ipaUK": "beɪk",
+  "ipaUS": "beɪk",
+  "pos": "v.",
+  "gloss": "烘焙 · 烤",
+  "skin": {
+    "name": "烘焙",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bake < bac（烤）",
+    "origin": "用干热把它烤透",
+    "sense": "画面里她从烤箱取出烤好的面包"
+  },
+  "scene": {
+    "main": "厨房里一位女子弯腰从烤箱里取出烤盘，盘里的面包鼓得金黄，热气扑到脸上",
+    "sub": "用干热把它烤透",
+    "template": "bake",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "bake",
+      "p": "/beɪk/",
+      "m": "烘焙"
+    },
+    {
+      "pos": "n.",
+      "w": "baker",
+      "p": "/ˈbeɪkə/",
+      "m": "面包师"
+    },
+    {
+      "pos": "n.",
+      "w": "bakery",
+      "p": "/ˈbeɪkəri/",
+      "m": "面包店"
+    },
+    {
+      "pos": "n.",
+      "w": "baking",
+      "p": "/ˈbeɪkɪŋ/",
+      "m": "烘焙"
+    },
+    {
+      "pos": "v.",
+      "w": "roast",
+      "p": "/rəʊst/",
+      "m": "烤(肉)"
+    },
+    {
+      "pos": "v.",
+      "w": "fry",
+      "p": "/fraɪ/",
+      "m": "煎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bake bread",
+      "meaning": "烤面包"
+    },
+    {
+      "pattern": "bake a cake",
+      "meaning": "烤蛋糕"
+    },
+    {
+      "pattern": "freshly baked",
+      "meaning": "刚出炉的"
+    },
+    {
+      "pattern": "bake in the oven",
+      "meaning": "在烤箱里烤"
+    },
+    {
+      "pattern": "home-baked",
+      "meaning": "自家烤的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s bread every Saturday morning.",
+      "cn": "她每个周六早上烤面包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My mother taught me to {{w}} a cake.",
+      "cn": "妈妈教我烤蛋糕。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The kitchen smells of freshly {{w}}d bread.",
+      "cn": "厨房里满是刚出炉面包的香味。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} the pie for thirty minutes.",
+      "cn": "把派烤三十分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bake 用于面包糕点",
+      "text": "烤肉多用 roast。",
+      "wrong": "bake a chicken 表烤鸡",
+      "right": "roast a chicken"
+    },
+    {
+      "tip": "过去式 baked",
+      "text": "规则变化。",
+      "wrong": "He baken bread",
+      "right": "He baked bread"
+    },
+    {
+      "tip": "名词是 baker / bakery",
+      "text": "人用 baker，店用 bakery。",
+      "wrong": "go to the baker 表去店里",
+      "right": "go to the bakery"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bake",
+        "烘焙",
+        "bake bread"
+      ],
+      [
+        "roast",
+        "烤(肉)",
+        "roast beef"
+      ],
+      [
+        "fry",
+        "煎",
+        "fry an egg"
+      ],
+      [
+        "boil",
+        "煮",
+        "boil water"
+      ],
+      [
+        "grill",
+        "烧烤",
+        "grill fish"
+      ]
+    ],
+    "chant": "烘焙 bake，烤肉 roast，煎 fry，煮 boil。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s bread every Saturday morning.",
+      "answer": "bake",
+      "hint": "烤"
+    },
+    {
+      "sentence": "My mother taught me to ___ a cake.",
+      "answer": "bake",
+      "hint": "烤"
+    },
+    {
+      "sentence": "The kitchen smells of freshly ___d bread.",
+      "answer": "bake",
+      "hint": "烤"
+    },
+    {
+      "sentence": "___ the pie for thirty minutes.",
+      "answer": "Bake",
+      "hint": "烤"
+    },
+    {
+      "sentence": "He likes to ___ biscuits at home.",
+      "answer": "bake",
+      "hint": "烘焙"
+    }
+  ],
+  "review": [
+    "复述取出烤盘面包的画面",
+    "记 bake 干热烤",
+    "bake 用于面包糕点",
+    "区分 bake / roast"
+  ],
+  "writeSample": "She {{w}}s bread every Saturday morning."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "advice",
+  "ipaUK": "ədˈvaɪs",
+  "ipaUS": "ədˈvaɪs",
+  "pos": "n.",
+  "gloss": "建议 · 忠告",
+  "skin": {
+    "name": "建议",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ vis（看）+ -e",
+    "origin": "看清了再告诉你",
+    "sense": "画面里他比划着给她出主意"
+  },
+  "scene": {
+    "main": "店铺门前停着两辆自行车，两个人站着说话，一人抬手比划着给对方出主意",
+    "sub": "看清了再告诉你",
+    "template": "advice",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "advice",
+      "p": "/ədˈvaɪs/",
+      "m": "建议"
+    },
+    {
+      "pos": "v.",
+      "w": "advise",
+      "p": "/ədˈvaɪz/",
+      "m": "建议"
+    },
+    {
+      "pos": "n.",
+      "w": "adviser",
+      "p": "/ədˈvaɪzə/",
+      "m": "顾问"
+    },
+    {
+      "pos": "adj.",
+      "w": "advisable",
+      "p": "/ədˈvaɪzəbl/",
+      "m": "可取的"
+    },
+    {
+      "pos": "n.",
+      "w": "suggestion",
+      "p": "/səˈdʒestʃən/",
+      "m": "提议"
+    },
+    {
+      "pos": "n.",
+      "w": "tip",
+      "p": "/tɪp/",
+      "m": "小建议"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "give advice",
+      "meaning": "给建议"
+    },
+    {
+      "pattern": "take advice",
+      "meaning": "接受建议"
+    },
+    {
+      "pattern": "a piece of advice",
+      "meaning": "一条建议"
+    },
+    {
+      "pattern": "advice on",
+      "meaning": "关于…的建议"
+    },
+    {
+      "pattern": "ask for advice",
+      "meaning": "征求意见"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave me some useful {{w}} on cycling.",
+      "cn": "他给了我一些骑车的实用建议。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should listen to our teacher's {{w}}.",
+      "cn": "我们应当听取老师的建议。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let me give you a piece of {{w}}.",
+      "cn": "我给你一条建议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She asked for {{w}} about the trip.",
+      "cn": "她询问了关于这次旅行的建议。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "advice 不可数",
+      "text": "不能加 s，要说 a piece of advice。",
+      "wrong": "many advices",
+      "right": "much advice"
+    },
+    {
+      "tip": "动词是 advise",
+      "text": "advice 是名词，advise 是动词。",
+      "wrong": "He adviced me",
+      "right": "He advised me"
+    },
+    {
+      "tip": "介词是 on",
+      "text": "\"关于…的建议\"用 advice on。",
+      "wrong": "advice of the plan",
+      "right": "advice on the plan"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "advice",
+        "建议(不可数)",
+        "a piece of advice"
+      ],
+      [
+        "advise",
+        "建议(动词)",
+        "advise sb to do"
+      ],
+      [
+        "suggestion",
+        "提议",
+        "make a suggestion"
+      ],
+      [
+        "tip",
+        "小窍门",
+        "a useful tip"
+      ],
+      [
+        "opinion",
+        "意见",
+        "in my opinion"
+      ]
+    ],
+    "chant": "建议 advice 不可数，动词 advise，提议 suggestion，小窍门 tip。"
+  },
+  "fills": [
+    {
+      "sentence": "He gave me some useful ___ on cycling.",
+      "answer": "advice",
+      "hint": "建议"
+    },
+    {
+      "sentence": "We should listen to our teacher's ___.",
+      "answer": "advice",
+      "hint": "建议"
+    },
+    {
+      "sentence": "Let me give you a piece of ___.",
+      "answer": "advice",
+      "hint": "建议"
+    },
+    {
+      "sentence": "She asked for ___ about the trip.",
+      "answer": "advice",
+      "hint": "建议"
+    },
+    {
+      "sentence": "His ___ helped me a lot.",
+      "answer": "advice",
+      "hint": "建议"
+    }
+  ],
+  "review": [
+    "复述两人在车旁交谈的画面",
+    "记 ad- 向 + vis 看",
+    "advice 不可数",
+    "区分 advice / advise"
+  ],
+  "writeSample": "He gave me some useful {{w}} on cycling."
+}

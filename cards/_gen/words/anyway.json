@@ -1,0 +1,204 @@
+{
+  "word": "anyway",
+  "ipaUK": "ˈeniweɪ",
+  "ipaUS": "ˈeniweɪ",
+  "pos": "adv.",
+  "gloss": "无论如何 · 反正",
+  "skin": {
+    "name": "无论如何",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "any（任何）+ way（方式）",
+    "origin": "不管怎样都得走",
+    "sense": "画面里他撑着伞照样出门"
+  },
+  "scene": {
+    "main": "雨中的街道上，一位戴帽男子撑伞走着，雨水在路面汇成小溪，他并不急着躲",
+    "sub": "不管怎样都得走",
+    "template": "anyway",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "anyway",
+      "p": "/ˈeniweɪ/",
+      "m": "无论如何"
+    },
+    {
+      "pos": "n.",
+      "w": "way",
+      "p": "/weɪ/",
+      "m": "方式"
+    },
+    {
+      "pos": "adv.",
+      "w": "however",
+      "p": "/haʊˈevə/",
+      "m": "然而"
+    },
+    {
+      "pos": "adv.",
+      "w": "therefore",
+      "p": "/ˈðeəfɔː/",
+      "m": "因此"
+    },
+    {
+      "pos": "adv.",
+      "w": "besides",
+      "p": "/bɪˈsaɪdz/",
+      "m": "此外"
+    },
+    {
+      "pos": "conj.",
+      "w": "although",
+      "p": "/ɔːlˈðəʊ/",
+      "m": "虽然"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "anyway and anyhow",
+      "meaning": "反正一样"
+    },
+    {
+      "pattern": "thanks anyway",
+      "meaning": "还是谢谢你"
+    },
+    {
+      "pattern": "but anyway",
+      "meaning": "不过话说回来"
+    },
+    {
+      "pattern": "go anyway",
+      "meaning": "照样去"
+    },
+    {
+      "pattern": "try anyway",
+      "meaning": "无论如何试一下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was raining, but he went out {{w}}.",
+      "cn": "下着雨，但他还是出门了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}, we should try our best.",
+      "cn": "无论如何，我们都该尽力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thanks {{w}} for your help.",
+      "cn": "不管怎样，谢谢你的帮助。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was tired but finished it {{w}}.",
+      "cn": "她累了，但还是完成了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "anyway 表转折",
+      "text": "意思是\"不管怎样\"。",
+      "wrong": "anyway 表\"以任何方式\"",
+      "right": "in any way"
+    },
+    {
+      "tip": "与 any way 分开写不同",
+      "text": "any way 是\"任何方式\"。",
+      "wrong": "Is there anyway to help",
+      "right": "Is there any way to help"
+    },
+    {
+      "tip": "anyway 不放句首表因果",
+      "text": "因果用 therefore。",
+      "wrong": "Anyway it rained, so we stayed",
+      "right": "It rained, so we stayed"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "anyway",
+        "无论如何",
+        "go anyway"
+      ],
+      [
+        "however",
+        "然而",
+        "however, it failed"
+      ],
+      [
+        "therefore",
+        "因此",
+        "therefore we left"
+      ],
+      [
+        "besides",
+        "此外",
+        "besides, it is late"
+      ],
+      [
+        "anyhow",
+        "反正",
+        "anyhow, thanks"
+      ]
+    ],
+    "chant": "无论如何 anyway，然而 however，因此 therefore，此外 besides。"
+  },
+  "fills": [
+    {
+      "sentence": "It was raining, but he went out ___.",
+      "answer": "anyway",
+      "hint": "还是"
+    },
+    {
+      "sentence": "___, we should try our best.",
+      "answer": "Anyway",
+      "hint": "无论如何"
+    },
+    {
+      "sentence": "Thanks ___ for your help.",
+      "answer": "anyway",
+      "hint": "不管怎样"
+    },
+    {
+      "sentence": "She was tired but finished it ___.",
+      "answer": "anyway",
+      "hint": "还是"
+    },
+    {
+      "sentence": "I will go ___ if you do not come.",
+      "answer": "anyway",
+      "hint": "照样"
+    }
+  ],
+  "review": [
+    "复述雨中撑伞照走的画面",
+    "记 any 任何 + way 方式",
+    "anyway 与 any way 不同",
+    "区分 anyway / however"
+  ],
+  "writeSample": "It was raining, but he went out {{w}}."
+}

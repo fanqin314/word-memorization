@@ -1,0 +1,204 @@
+{
+  "word": "alone",
+  "ipaUK": "əˈləʊn",
+  "ipaUS": "əˈloʊn",
+  "pos": "adj. · adv.",
+  "gloss": "独自 · 单独",
+  "skin": {
+    "name": "独自的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "al-（全）+ one（一个）",
+    "origin": "只剩一个人",
+    "sense": "画面里她一人坐在椅中"
+  },
+  "scene": {
+    "main": "客厅里一位女子独自坐在绿色扶手椅上，手里捧着杯子，四周安静，只有一盆绿植陪着她",
+    "sub": "只剩一个人",
+    "template": "alone",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "alone",
+      "p": "/əˈləʊn/",
+      "m": "独自的"
+    },
+    {
+      "pos": "adj.",
+      "w": "lonely",
+      "p": "/ˈləʊnli/",
+      "m": "孤独的"
+    },
+    {
+      "pos": "n.",
+      "w": "loneliness",
+      "p": "/ˈləʊnlinəs/",
+      "m": "孤独"
+    },
+    {
+      "pos": "adj.",
+      "w": "single",
+      "p": "/ˈsɪŋɡl/",
+      "m": "单身的"
+    },
+    {
+      "pos": "n.",
+      "w": "company",
+      "p": "/ˈkʌmpəni/",
+      "m": "陪伴"
+    },
+    {
+      "pos": "adv.",
+      "w": "together",
+      "p": "/təˈɡeðə/",
+      "m": "一起"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "leave sb alone",
+      "meaning": "不打扰某人"
+    },
+    {
+      "pattern": "live alone",
+      "meaning": "独居"
+    },
+    {
+      "pattern": "go alone",
+      "meaning": "独自去"
+    },
+    {
+      "pattern": "let alone",
+      "meaning": "更不用说"
+    },
+    {
+      "pattern": "all alone",
+      "meaning": "孤零零"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sat {{w}} in the armchair by the window.",
+      "cn": "她独自坐在窗边的扶手椅上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He lives {{w}} in a small flat.",
+      "cn": "他独自住在一间小公寓里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please leave me {{w}} for a while.",
+      "cn": "请让我一个人待一会儿。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She could not walk, let {{w}} run.",
+      "cn": "她连走都不能，更别说跑了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "与 lonely 不同",
+      "text": "alone 是独自，lonely 是孤独感。",
+      "wrong": "He feels alone in a crowd 表孤独",
+      "right": "He feels lonely in a crowd"
+    },
+    {
+      "tip": "alone 不作定语",
+      "text": "多作表语或副词。",
+      "wrong": "an alone girl",
+      "right": "a girl alone"
+    },
+    {
+      "tip": "let alone 是固定语",
+      "text": "意为\"更不用说\"。",
+      "wrong": "let him alone 表别打扰他",
+      "right": "let alone run"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "alone",
+        "独自",
+        "live alone"
+      ],
+      [
+        "lonely",
+        "孤独的",
+        "feel lonely"
+      ],
+      [
+        "single",
+        "单身的",
+        "a single man"
+      ],
+      [
+        "only",
+        "仅仅",
+        "only one"
+      ],
+      [
+        "apart",
+        "分开",
+        "live apart"
+      ]
+    ],
+    "chant": "独自 alone，孤独 lonely，单身 single，一起 together。"
+  },
+  "fills": [
+    {
+      "sentence": "She sat ___ in the armchair by the window.",
+      "answer": "alone",
+      "hint": "独自"
+    },
+    {
+      "sentence": "He lives ___ in a small flat.",
+      "answer": "alone",
+      "hint": "独自"
+    },
+    {
+      "sentence": "Please leave me ___ for a while.",
+      "answer": "alone",
+      "hint": "一个人"
+    },
+    {
+      "sentence": "She could not walk, let ___ run.",
+      "answer": "alone",
+      "hint": "更不用说"
+    },
+    {
+      "sentence": "He likes to work ___.",
+      "answer": "alone",
+      "hint": "独自"
+    }
+  ],
+  "review": [
+    "复述独坐扶手椅的画面",
+    "记 al- 全 + one 一个",
+    "alone 与 lonely 不同",
+    "区分 alone / lonely"
+  ],
+  "writeSample": "She sat {{w}} in the armchair by the window."
+}

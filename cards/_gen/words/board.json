@@ -1,0 +1,204 @@
+{
+  "word": "board",
+  "ipaUK": "bɔːd",
+  "ipaUS": "bɔːrd",
+  "pos": "n. · v.",
+  "gloss": "木板 · 登机 · 董事会",
+  "skin": {
+    "name": "木板",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "board < bord（木板）",
+    "origin": "平铺开的那块板",
+    "sense": "画面里他推着锯子走直线"
+  },
+  "scene": {
+    "main": "木工坊里一位师傅双手推着锯子，正把一块长木板锯出直线，木屑落了一地",
+    "sub": "平铺开的那块板",
+    "template": "board",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "木板"
+    },
+    {
+      "pos": "n.",
+      "w": "blackboard",
+      "p": "/ˈblækbɔːd/",
+      "m": "黑板"
+    },
+    {
+      "pos": "n.",
+      "w": "keyboard",
+      "p": "/ˈkiːbɔːd/",
+      "m": "键盘"
+    },
+    {
+      "pos": "adj.",
+      "w": "bored",
+      "p": "/bɔːd/",
+      "m": "无聊的"
+    },
+    {
+      "pos": "adj.",
+      "w": "boring",
+      "p": "/ˈbɔːrɪŋ/",
+      "m": "令人厌烦的"
+    },
+    {
+      "pos": "v.",
+      "w": "aboard",
+      "p": "/əˈbɔːd/",
+      "m": "在船上"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on board",
+      "meaning": "在船/机上"
+    },
+    {
+      "pattern": "board a plane",
+      "meaning": "登机"
+    },
+    {
+      "pattern": "cut a board",
+      "meaning": "锯木板"
+    },
+    {
+      "pattern": "board of directors",
+      "meaning": "董事会"
+    },
+    {
+      "pattern": "across the board",
+      "meaning": "全面地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sawed the {{w}} into two pieces.",
+      "cn": "他把木板锯成两段。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Passengers began to {{w}} the plane at nine.",
+      "cn": "旅客九点开始登机。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please put the notice on the {{w}}.",
+      "cn": "请把通知钉到木板上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of directors meets every month.",
+      "cn": "董事会每月开会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bored 与 boring 不同",
+      "text": "人 bored，物 boring。",
+      "wrong": "I am boring 表我无聊",
+      "right": "I am bored"
+    },
+    {
+      "tip": "board 作动词是\"登\"",
+      "text": "\"登机\"用 board the plane。",
+      "wrong": "board in the plane",
+      "right": "board the plane"
+    },
+    {
+      "tip": "on board 不带 the",
+      "text": "\"在船上\"说 on board。",
+      "wrong": "on the board 表在板上",
+      "right": "on board"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "board",
+        "木板",
+        "a wooden board"
+      ],
+      [
+        "blackboard",
+        "黑板",
+        "write on the blackboard"
+      ],
+      [
+        "plank",
+        "厚板",
+        "a heavy plank"
+      ],
+      [
+        "sheet",
+        "薄片",
+        "a sheet of paper"
+      ],
+      [
+        "panel",
+        "面板",
+        "a control panel"
+      ]
+    ],
+    "chant": "木板 board，黑板 blackboard，厚板 plank，面板 panel。"
+  },
+  "fills": [
+    {
+      "sentence": "He sawed the ___ into two pieces.",
+      "answer": "board",
+      "hint": "木板"
+    },
+    {
+      "sentence": "Passengers began to ___ the plane at nine.",
+      "answer": "board",
+      "hint": "登机"
+    },
+    {
+      "sentence": "Please put the notice on the ___.",
+      "answer": "board",
+      "hint": "木板"
+    },
+    {
+      "sentence": "The ___ of directors meets every month.",
+      "answer": "board",
+      "hint": "董事会"
+    },
+    {
+      "sentence": "She wrote the answer on the ___.",
+      "answer": "board",
+      "hint": "板"
+    }
+  ],
+  "review": [
+    "复述木工锯板的画面",
+    "记 board 木板",
+    "bored 与 boring 分工",
+    "区分 board / plank"
+  ],
+  "writeSample": "He sawed the {{w}} into two pieces."
+}

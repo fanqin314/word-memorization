@@ -1,0 +1,204 @@
+{
+  "word": "century",
+  "ipaUK": "ˈsentʃəri",
+  "ipaUS": "ˈsentʃəri",
+  "pos": "n.",
+  "gloss": "世纪 · 百年",
+  "skin": {
+    "name": "世纪",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cent（百）+ -ury",
+    "origin": "一百个年头",
+    "sense": "画面里老桥已站了几百年"
+  },
+  "scene": {
+    "main": "一座古老的石拱桥跨在河上，桥洞里正划出一条小船，两岸是层层叠叠的老屋与山",
+    "sub": "一百个年头",
+    "template": "century",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "century",
+      "p": "/ˈsentʃəri/",
+      "m": "世纪"
+    },
+    {
+      "pos": "n.",
+      "w": "decade",
+      "p": "/ˈdekeɪd/",
+      "m": "十年"
+    },
+    {
+      "pos": "n.",
+      "w": "year",
+      "p": "/jɪə/",
+      "m": "年"
+    },
+    {
+      "pos": "n.",
+      "w": "age",
+      "p": "/eɪdʒ/",
+      "m": "时代"
+    },
+    {
+      "pos": "adj.",
+      "w": "ancient",
+      "p": "/ˈeɪnʃənt/",
+      "m": "古代的"
+    },
+    {
+      "pos": "n.",
+      "w": "period",
+      "p": "/ˈpɪəriəd/",
+      "m": "时期"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the 21st century",
+      "meaning": "在21世纪"
+    },
+    {
+      "pattern": "for centuries",
+      "meaning": "几个世纪以来"
+    },
+    {
+      "pattern": "a century ago",
+      "meaning": "一个世纪前"
+    },
+    {
+      "pattern": "the last century",
+      "meaning": "上个世纪"
+    },
+    {
+      "pattern": "turn of the century",
+      "meaning": "世纪之交"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The stone bridge has stood here for {{w}}s.",
+      "cn": "这座石桥在这里立了几百年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Life changed greatly in the last {{w}}.",
+      "cn": "上个世纪生活变化很大。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The castle was built in the twelfth {{w}}.",
+      "cn": "这座城堡建于十二世纪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We live in the twenty-first {{w}}.",
+      "cn": "我们生活在二十一世纪。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "序数词 + century",
+      "text": "\"21世纪\"用 the 21st century。",
+      "wrong": "the century 21 表21世纪",
+      "right": "the 21st century"
+    },
+    {
+      "tip": "century 是百年",
+      "text": "十年是 decade。",
+      "wrong": "a century of ten years 表十年",
+      "right": "a decade"
+    },
+    {
+      "tip": "复数变 y 为 ies",
+      "text": "centuries。",
+      "wrong": "centurys",
+      "right": "centuries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "century",
+        "世纪",
+        "the 21st century"
+      ],
+      [
+        "decade",
+        "十年",
+        "the past decade"
+      ],
+      [
+        "year",
+        "年",
+        "last year"
+      ],
+      [
+        "age",
+        "时代",
+        "the stone age"
+      ],
+      [
+        "period",
+        "时期",
+        "a short period"
+      ]
+    ],
+    "chant": "世纪 century，十年 decade，年 year，时代 age。"
+  },
+  "fills": [
+    {
+      "sentence": "The stone bridge has stood here for ___s.",
+      "answer": "century",
+      "hint": "世纪"
+    },
+    {
+      "sentence": "Life changed greatly in the last ___.",
+      "answer": "century",
+      "hint": "世纪"
+    },
+    {
+      "sentence": "The castle was built in the twelfth ___.",
+      "answer": "century",
+      "hint": "世纪"
+    },
+    {
+      "sentence": "We live in the twenty-first ___.",
+      "answer": "century",
+      "hint": "世纪"
+    },
+    {
+      "sentence": "Trade grew fast in that ___.",
+      "answer": "century",
+      "hint": "世纪"
+    }
+  ],
+  "review": [
+    "复述古桥小船的画面",
+    "记 cent 百 + ury",
+    "十年是 decade",
+    "区分 century / decade"
+  ],
+  "writeSample": "The stone bridge has stood here for {{w}}s."
+}

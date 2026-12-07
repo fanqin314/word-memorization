@@ -1,0 +1,204 @@
+{
+  "word": "actress",
+  "ipaUK": "ˈæktrəs",
+  "ipaUS": "ˈæktrəs",
+  "pos": "n.",
+  "gloss": "女演员",
+  "skin": {
+    "name": "女演员",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "act（演）+ -ress（女性）",
+    "origin": "在台上演的那个女人",
+    "sense": "画面里她谢幕于红幕前"
+  },
+  "scene": {
+    "main": "舞台中央，一位女演员穿着白色长裙张开双臂谢幕，台下一排黑色剪影，红色幕布垂在两侧",
+    "sub": "在台上演的那个女人",
+    "template": "actress",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "actress",
+      "p": "/ˈæktrəs/",
+      "m": "女演员"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "男演员"
+    },
+    {
+      "pos": "v.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "表演"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "n.",
+      "w": "drama",
+      "p": "/ˈdrɑːmə/",
+      "m": "戏剧"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "舞台"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a famous actress",
+      "meaning": "著名女演员"
+    },
+    {
+      "pattern": "leading actress",
+      "meaning": "女主角"
+    },
+    {
+      "pattern": "film actress",
+      "meaning": "电影女演员"
+    },
+    {
+      "pattern": "best actress",
+      "meaning": "最佳女演员"
+    },
+    {
+      "pattern": "the actress plays",
+      "meaning": "这位女演员扮演"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} bowed to the audience.",
+      "cn": "女演员向观众鞠躬。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She became a famous {{w}} at twenty.",
+      "cn": "她二十岁成了著名女演员。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} played the queen in the film.",
+      "cn": "这位女演员在片中演女王。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She won the best {{w}} award.",
+      "cn": "她获得了最佳女演员奖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "男演员是 actor",
+      "text": "actress 专指女演员。",
+      "wrong": "a woman actor 正式场合",
+      "right": "an actress"
+    },
+    {
+      "tip": "后缀 -ress 表女性",
+      "text": "waitress 女服务员同源。",
+      "wrong": "waiter 表女服务员",
+      "right": "waitress"
+    },
+    {
+      "tip": "act 是动词",
+      "text": "actress 是名词，不能作谓语。",
+      "wrong": "She actress in the film",
+      "right": "She acts in the film"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "actress",
+        "女演员",
+        "a famous actress"
+      ],
+      [
+        "actor",
+        "男演员",
+        "a famous actor"
+      ],
+      [
+        "artist",
+        "艺术家",
+        "a young artist"
+      ],
+      [
+        "singer",
+        "歌手",
+        "a pop singer"
+      ],
+      [
+        "dancer",
+        "舞者",
+        "a ballet dancer"
+      ]
+    ],
+    "chant": "女演员 actress，男演员 actor，艺术家 artist，歌手 singer。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ bowed to the audience.",
+      "answer": "actress",
+      "hint": "女演员"
+    },
+    {
+      "sentence": "She became a famous ___ at twenty.",
+      "answer": "actress",
+      "hint": "女演员"
+    },
+    {
+      "sentence": "The ___ played the queen in the film.",
+      "answer": "actress",
+      "hint": "女演员"
+    },
+    {
+      "sentence": "She won the best ___ award.",
+      "answer": "actress",
+      "hint": "女演员"
+    },
+    {
+      "sentence": "The young ___ has a beautiful voice.",
+      "answer": "actress",
+      "hint": "女演员"
+    }
+  ],
+  "review": [
+    "复述红幕前谢幕的画面",
+    "记 act 演 + ress 女性",
+    "男演员是 actor",
+    "区分 actress / actor"
+  ],
+  "writeSample": "The {{w}} bowed to the audience."
+}

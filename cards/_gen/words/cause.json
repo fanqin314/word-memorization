@@ -1,0 +1,204 @@
+{
+  "word": "cause",
+  "ipaUK": "kɔːz",
+  "ipaUS": "kɔːz",
+  "pos": "n. · v.",
+  "gloss": "原因 · 引起",
+  "skin": {
+    "name": "原因",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cause < caus（缘由）",
+    "origin": "让事情发生的那一头",
+    "sense": "画面里水正从裂口喷出来"
+  },
+  "scene": {
+    "main": "墙角的水管裂了口，水柱喷出来在地上积成一片，一位维修工蹲下来查看接头",
+    "sub": "让事情发生的那一头",
+    "template": "cause",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cause",
+      "p": "/kɔːz/",
+      "m": "原因"
+    },
+    {
+      "pos": "v.",
+      "w": "cause",
+      "p": "/kɔːz/",
+      "m": "引起"
+    },
+    {
+      "pos": "n.",
+      "w": "reason",
+      "p": "/ˈriːzn/",
+      "m": "理由"
+    },
+    {
+      "pos": "n.",
+      "w": "result",
+      "p": "/rɪˈzʌlt/",
+      "m": "结果"
+    },
+    {
+      "pos": "n.",
+      "w": "effect",
+      "p": "/ɪˈfekt/",
+      "m": "效果"
+    },
+    {
+      "pos": "n.",
+      "w": "excuse",
+      "p": "/ɪkˈskjuːs/",
+      "m": "借口"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the cause of",
+      "meaning": "…的原因"
+    },
+    {
+      "pattern": "cause trouble",
+      "meaning": "惹麻烦"
+    },
+    {
+      "pattern": "cause damage",
+      "meaning": "造成损害"
+    },
+    {
+      "pattern": "root cause",
+      "meaning": "根本原因"
+    },
+    {
+      "pattern": "cause and effect",
+      "meaning": "因果"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The broken pipe was the {{w}} of the flood.",
+      "cn": "破裂的水管是积水的原因。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Heavy rain {{w}}d the delay.",
+      "cn": "大雨造成了延误。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What {{w}}d the accident?",
+      "cn": "是什么引起了这场事故？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must find the root {{w}} of the problem.",
+      "cn": "我们必须找到问题的根本原因。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cause 与 reason 不同",
+      "text": "cause 多指客观起因。",
+      "wrong": "the reason of the fire 表起因",
+      "right": "the cause of the fire"
+    },
+    {
+      "tip": "cause sb to do",
+      "text": "\"使某人做\"用不定式。",
+      "wrong": "cause him cry",
+      "right": "cause him to cry"
+    },
+    {
+      "tip": "cause 可数",
+      "text": "the cause，causes 复数。",
+      "wrong": "much cause 表多个原因",
+      "right": "many causes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cause",
+        "原因",
+        "the cause of it"
+      ],
+      [
+        "reason",
+        "理由",
+        "the reason for it"
+      ],
+      [
+        "result",
+        "结果",
+        "as a result"
+      ],
+      [
+        "effect",
+        "效果",
+        "side effects"
+      ],
+      [
+        "excuse",
+        "借口",
+        "a poor excuse"
+      ]
+    ],
+    "chant": "原因 cause，理由 reason，结果 result，借口 excuse。"
+  },
+  "fills": [
+    {
+      "sentence": "The broken pipe was the ___ of the flood.",
+      "answer": "cause",
+      "hint": "原因"
+    },
+    {
+      "sentence": "Heavy rain ___d the delay.",
+      "answer": "cause",
+      "hint": "造成"
+    },
+    {
+      "sentence": "What ___d the accident?",
+      "answer": "cause",
+      "hint": "引起"
+    },
+    {
+      "sentence": "We must find the root ___ of the problem.",
+      "answer": "cause",
+      "hint": "原因"
+    },
+    {
+      "sentence": "Careless driving often ___s accidents.",
+      "answer": "cause",
+      "hint": "造成"
+    }
+  ],
+  "review": [
+    "复述水管漏水喷水的画面",
+    "记 cause 缘由",
+    "cause sb to do",
+    "区分 cause / reason"
+  ],
+  "writeSample": "The broken pipe was the {{w}} of the flood."
+}

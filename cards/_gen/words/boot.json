@@ -1,0 +1,204 @@
+{
+  "word": "boot",
+  "ipaUK": "buːt",
+  "ipaUS": "buːt",
+  "pos": "n.",
+  "gloss": "靴子 · 长靴",
+  "skin": {
+    "name": "靴子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "boot < bot（鞋）",
+    "origin": "套到小腿的那双",
+    "sense": "画面里他踩着水洼走"
+  },
+  "scene": {
+    "main": "田边一处水洼，一个孩子穿着高筒雨靴一脚踩进去，水花四溅，远处是河与草地",
+    "sub": "套到小腿的那双",
+    "template": "boot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "靴子"
+    },
+    {
+      "pos": "n.",
+      "w": "shoe",
+      "p": "/ʃuː/",
+      "m": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "sandal",
+      "p": "/ˈsændl/",
+      "m": "凉鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "slipper",
+      "p": "/ˈslɪpə/",
+      "m": "拖鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "sock",
+      "p": "/sɒk/",
+      "m": "袜子"
+    },
+    {
+      "pos": "n.",
+      "w": "leather",
+      "p": "/ˈleðə/",
+      "m": "皮革"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of boots",
+      "meaning": "一双靴子"
+    },
+    {
+      "pattern": "rain boots",
+      "meaning": "雨靴"
+    },
+    {
+      "pattern": "football boots",
+      "meaning": "足球鞋"
+    },
+    {
+      "pattern": "boots and socks",
+      "meaning": "靴子和袜子"
+    },
+    {
+      "pattern": "pull on boots",
+      "meaning": "套上靴子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child jumped into the puddle in his {{w}}s.",
+      "cn": "孩子穿着靴子跳进水洼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She put on her rain {{w}}s before going out.",
+      "cn": "她出门前穿上雨靴。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "These {{w}}s are too small for me.",
+      "cn": "这双靴子对我来说太小了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cleaned the mud off his {{w}}s.",
+      "cn": "他把靴子上的泥擦掉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "靴子成双",
+      "text": "说 a pair of boots。",
+      "wrong": "a boots 表一双靴子",
+      "right": "a pair of boots"
+    },
+    {
+      "tip": "boot 与 shoe 不同",
+      "text": "靴子过小腿，鞋到脚踝。",
+      "wrong": "a high shoe 表靴子",
+      "right": "a boot"
+    },
+    {
+      "tip": "plurals 加 s",
+      "text": "boots。",
+      "wrong": "booties",
+      "right": "boots"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "boot",
+        "靴子",
+        "a pair of boots"
+      ],
+      [
+        "shoe",
+        "鞋",
+        "a pair of shoes"
+      ],
+      [
+        "sandal",
+        "凉鞋",
+        "summer sandals"
+      ],
+      [
+        "slipper",
+        "拖鞋",
+        "soft slippers"
+      ],
+      [
+        "sock",
+        "袜子",
+        "a pair of socks"
+      ]
+    ],
+    "chant": "靴子 boot，鞋 shoe，凉鞋 sandal，拖鞋 slipper。"
+  },
+  "fills": [
+    {
+      "sentence": "The child jumped into the puddle in his ___s.",
+      "answer": "boot",
+      "hint": "靴子"
+    },
+    {
+      "sentence": "She put on her rain ___s before going out.",
+      "answer": "boot",
+      "hint": "雨靴"
+    },
+    {
+      "sentence": "These ___s are too small for me.",
+      "answer": "boot",
+      "hint": "靴子"
+    },
+    {
+      "sentence": "He cleaned the mud off his ___s.",
+      "answer": "boot",
+      "hint": "靴子"
+    },
+    {
+      "sentence": "A pair of leather ___s stood by the door.",
+      "answer": "boot",
+      "hint": "靴子"
+    }
+  ],
+  "review": [
+    "复述踩水洼溅水的画面",
+    "记 boot 靴",
+    "一双用 a pair of",
+    "区分 boot / shoe"
+  ],
+  "writeSample": "The child jumped into the puddle in his {{w}}s."
+}

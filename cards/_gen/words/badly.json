@@ -1,0 +1,204 @@
+{
+  "word": "badly",
+  "ipaUK": "ˈbædli",
+  "ipaUS": "ˈbædli",
+  "pos": "adv.",
+  "gloss": "差劲地 · 严重地",
+  "skin": {
+    "name": "差劲地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bad（坏）+ -ly（副词）",
+    "origin": "坏地做",
+    "sense": "画面里她烤坏的蛋糕摊在案上"
+  },
+  "scene": {
+    "main": "厨房案板上一块蛋糕烤糊塌陷，一位女子双手捂住脸，地上还落着碎屑",
+    "sub": "坏地做",
+    "template": "badly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "badly",
+      "p": "/ˈbædli/",
+      "m": "差劲地"
+    },
+    {
+      "pos": "adj.",
+      "w": "bad",
+      "p": "/bæd/",
+      "m": "坏的"
+    },
+    {
+      "pos": "adv.",
+      "w": "well",
+      "p": "/wel/",
+      "m": "好地"
+    },
+    {
+      "pos": "adv.",
+      "w": "poorly",
+      "p": "/ˈpɔːli/",
+      "m": "糟糕地"
+    },
+    {
+      "pos": "n.",
+      "w": "damage",
+      "p": "/ˈdæmɪdʒ/",
+      "m": "损害"
+    },
+    {
+      "pos": "adj.",
+      "w": "serious",
+      "p": "/ˈsɪəriəs/",
+      "m": "严重的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "badly hurt",
+      "meaning": "伤得很重"
+    },
+    {
+      "pattern": "badly need",
+      "meaning": "非常需要"
+    },
+    {
+      "pattern": "do badly",
+      "meaning": "表现不好"
+    },
+    {
+      "pattern": "badly damaged",
+      "meaning": "严重损坏"
+    },
+    {
+      "pattern": "sleep badly",
+      "meaning": "睡不好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She baked the cake {{w}} and it fell apart.",
+      "cn": "她把蛋糕烤坏了，散成了一团。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He did {{w}} in the maths test.",
+      "cn": "他数学考得很差。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The car was {{w}} damaged in the crash.",
+      "cn": "那辆车在撞车中严重受损。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} need more time.",
+      "cn": "我们非常需要更多时间。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "badly 也可表\"非常\"",
+      "text": "badly need 是\"急需\"。",
+      "wrong": "badly good",
+      "right": "very good"
+    },
+    {
+      "tip": "比较级是 worse",
+      "text": "badly 的比较级为 worse。",
+      "wrong": "more badly",
+      "right": "worse"
+    },
+    {
+      "tip": "与 bad 词性不同",
+      "text": "bad 是形容词，badly 是副词。",
+      "wrong": "He did bad",
+      "right": "He did badly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "badly",
+        "差劲地",
+        "do badly"
+      ],
+      [
+        "poorly",
+        "糟糕地",
+        "poorly paid"
+      ],
+      [
+        "seriously",
+        "严重地",
+        "seriously ill"
+      ],
+      [
+        "well",
+        "好地",
+        "do well"
+      ],
+      [
+        "hard",
+        "努力地",
+        "work hard"
+      ]
+    ],
+    "chant": "差劲 badly，糟糕 poorly，严重 seriously，好地 well。"
+  },
+  "fills": [
+    {
+      "sentence": "She baked the cake ___ and it fell apart.",
+      "answer": "badly",
+      "hint": "糟"
+    },
+    {
+      "sentence": "He did ___ in the maths test.",
+      "answer": "badly",
+      "hint": "差"
+    },
+    {
+      "sentence": "The car was ___ damaged in the crash.",
+      "answer": "badly",
+      "hint": "严重"
+    },
+    {
+      "sentence": "We ___ need more time.",
+      "answer": "badly",
+      "hint": "非常"
+    },
+    {
+      "sentence": "She slept ___ before the exam.",
+      "answer": "badly",
+      "hint": "不好"
+    }
+  ],
+  "review": [
+    "复述烤坏蛋糕捂脸的图像",
+    "记 bad + ly 副词",
+    "badly need 表急需",
+    "区分 bad / badly"
+  ],
+  "writeSample": "She baked the cake {{w}} and it fell apart."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "certainly",
+  "ipaUK": "ˈsɜːtnli",
+  "ipaUS": "ˈsɜːrtnli",
+  "pos": "adv.",
+  "gloss": "当然 · 肯定地",
+  "skin": {
+    "name": "当然",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "certain（确定）+ -ly（副词）",
+    "origin": "拿得稳稳地说",
+    "sense": "画面里她点头示意没问题"
+  },
+  "scene": {
+    "main": "窗边沙发上一位女子抬起手朝门口示意，脸上带着应允的神情，阳光从窗子照进来",
+    "sub": "拿得稳稳地说",
+    "template": "certainly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "certainly",
+      "p": "/ˈsɜːtnli/",
+      "m": "当然"
+    },
+    {
+      "pos": "adj.",
+      "w": "certain",
+      "p": "/ˈsɜːtn/",
+      "m": "确定的"
+    },
+    {
+      "pos": "n.",
+      "w": "certainty",
+      "p": "/ˈsɜːtnti/",
+      "m": "确定性"
+    },
+    {
+      "pos": "adv.",
+      "w": "surely",
+      "p": "/ˈʃʊəli/",
+      "m": "确实"
+    },
+    {
+      "pos": "adv.",
+      "w": "definitely",
+      "p": "/ˈdefɪnətli/",
+      "m": "肯定地"
+    },
+    {
+      "pos": "adv.",
+      "w": "perhaps",
+      "p": "/pəˈhæps/",
+      "m": "也许"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "certainly not",
+      "meaning": "当然不"
+    },
+    {
+      "pattern": "yes, certainly",
+      "meaning": "当然可以"
+    },
+    {
+      "pattern": "almost certainly",
+      "meaning": "几乎肯定"
+    },
+    {
+      "pattern": "certainly true",
+      "meaning": "确实如此"
+    },
+    {
+      "pattern": "most certainly",
+      "meaning": "毫无疑问"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She will {{w}} agree to help us.",
+      "cn": "她肯定会同意帮我们。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}, you may use my bike.",
+      "cn": "当然，你可以用我的自行车。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} not, that is too dangerous.",
+      "cn": "当然不行，那太危险了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}} the best player here.",
+      "cn": "他确实是这里最好的球员。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "certainly 修饰动词",
+      "text": "放助动词后。",
+      "wrong": "He certain will come",
+      "right": "He will certainly come"
+    },
+    {
+      "tip": "回答请求用 certainly",
+      "text": "表\"当然可以\"。",
+      "wrong": "certain 表当然可以",
+      "right": "certainly"
+    },
+    {
+      "tip": "与 surely 语气不同",
+      "text": "certainly 更肯定。",
+      "wrong": "sure it is 表口语",
+      "right": "certainly it is"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "certainly",
+        "当然",
+        "certainly not"
+      ],
+      [
+        "surely",
+        "确实",
+        "surely you know"
+      ],
+      [
+        "definitely",
+        "肯定地",
+        "definitely right"
+      ],
+      [
+        "perhaps",
+        "也许",
+        "perhaps later"
+      ],
+      [
+        "probably",
+        "大概",
+        "probably true"
+      ]
+    ],
+    "chant": "当然 certainly，确实 surely，肯定 definitely，也许 perhaps。"
+  },
+  "fills": [
+    {
+      "sentence": "She will ___ agree to help us.",
+      "answer": "certainly",
+      "hint": "肯定"
+    },
+    {
+      "sentence": "___, you may use my bike.",
+      "answer": "Certainly",
+      "hint": "当然"
+    },
+    {
+      "sentence": "___ not, that is too dangerous.",
+      "answer": "Certainly",
+      "hint": "当然"
+    },
+    {
+      "sentence": "He is ___ the best player here.",
+      "answer": "certainly",
+      "hint": "确实"
+    },
+    {
+      "sentence": "I will ___ be there on time.",
+      "answer": "certainly",
+      "hint": "肯定"
+    }
+  ],
+  "review": [
+    "复述窗边示意应允的画面",
+    "记 certain + ly",
+    "回答请求用 certainly",
+    "区分 certainly / perhaps"
+  ],
+  "writeSample": "She will {{w}} agree to help us."
+}

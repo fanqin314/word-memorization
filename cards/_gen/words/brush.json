@@ -1,0 +1,204 @@
+{
+  "word": "brush",
+  "ipaUK": "brʌʃ",
+  "ipaUS": "brʌʃ",
+  "pos": "n. · v.",
+  "gloss": "刷子 · 刷",
+  "skin": {
+    "name": "刷子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "brush < brus（刷）",
+    "origin": "一刷一刷地擦",
+    "sense": "画面里他刷着靴上的泥"
+  },
+  "scene": {
+    "main": "一只手握着一把硬毛刷，正在一只旧靴上用力来回刷，盆里泛起白色泡沫",
+    "sub": "一刷一刷地擦",
+    "template": "brush",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷子"
+    },
+    {
+      "pos": "v.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷"
+    },
+    {
+      "pos": "n.",
+      "w": "toothbrush",
+      "p": "/ˈtuːθbrʌʃ/",
+      "m": "牙刷"
+    },
+    {
+      "pos": "n.",
+      "w": "paintbrush",
+      "p": "/ˈpeɪntbrʌʃ/",
+      "m": "画笔"
+    },
+    {
+      "pos": "v.",
+      "w": "comb",
+      "p": "/kəʊm/",
+      "m": "梳"
+    },
+    {
+      "pos": "v.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "清洁"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "brush your teeth",
+      "meaning": "刷牙"
+    },
+    {
+      "pattern": "a paint brush",
+      "meaning": "画笔"
+    },
+    {
+      "pattern": "brush off",
+      "meaning": "拍掉"
+    },
+    {
+      "pattern": "brush up on",
+      "meaning": "复习"
+    },
+    {
+      "pattern": "hair brush",
+      "meaning": "发梳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the mud off his boots.",
+      "cn": "他把靴子上的泥刷掉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} your teeth twice a day.",
+      "cn": "每天刷两次牙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need a {{w}} for my hair.",
+      "cn": "我需要一把发梳。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed up on her English before the trip.",
+      "cn": "出发前她复习了英语。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "brush 可名可动",
+      "text": "作动词直接带宾语。",
+      "wrong": "brush with the teeth 表刷牙",
+      "right": "brush your teeth"
+    },
+    {
+      "tip": "复数 brushes 加 es",
+      "text": "以 sh 结尾。",
+      "wrong": "brushs",
+      "right": "brushes"
+    },
+    {
+      "tip": "brush up on 表复习",
+      "text": "固定短语。",
+      "wrong": "brush up English",
+      "right": "brush up on English"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "brush",
+        "刷子",
+        "a hair brush"
+      ],
+      [
+        "comb",
+        "梳子",
+        "a wooden comb"
+      ],
+      [
+        "broom",
+        "扫帚",
+        "sweep with a broom"
+      ],
+      [
+        "toothbrush",
+        "牙刷",
+        "a new toothbrush"
+      ],
+      [
+        "paintbrush",
+        "画笔",
+        "a thin paintbrush"
+      ]
+    ],
+    "chant": "刷子 brush，梳子 comb，扫帚 broom，画笔 paintbrush。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the mud off his boots.",
+      "answer": "brush",
+      "hint": "刷"
+    },
+    {
+      "sentence": "___ your teeth twice a day.",
+      "answer": "Brush",
+      "hint": "刷"
+    },
+    {
+      "sentence": "I need a ___ for my hair.",
+      "answer": "brush",
+      "hint": "梳子"
+    },
+    {
+      "sentence": "She ___ed up on her English before the trip.",
+      "answer": "brush",
+      "hint": "复习"
+    },
+    {
+      "sentence": "He gave his coat a quick ___.",
+      "answer": "brush",
+      "hint": "刷"
+    }
+  ],
+  "review": [
+    "复述刷靴子的画面",
+    "记 brush 刷",
+    "复数 brushes",
+    "区分 brush / comb"
+  ],
+  "writeSample": "He {{w}}ed the mud off his boots."
+}

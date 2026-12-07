@@ -1,0 +1,204 @@
+{
+  "word": "chance",
+  "ipaUK": "tʃɑːns",
+  "ipaUS": "tʃæns",
+  "pos": "n.",
+  "gloss": "机会 · 可能性",
+  "skin": {
+    "name": "机会",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "chance < cad（落下）",
+    "origin": "忽然落到手边的机会",
+    "sense": "画面里一大一小在场上对打"
+  },
+  "scene": {
+    "main": "网球场上一个大人带着小孩对打，孩子挥拍追着球跑，远处的海面泛着光",
+    "sub": "忽然落到手边的机会",
+    "template": "chance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chance",
+      "p": "/tʃɑːns/",
+      "m": "机会"
+    },
+    {
+      "pos": "n.",
+      "w": "opportunity",
+      "p": "/ˌɒpəˈtjuːnəti/",
+      "m": "良机"
+    },
+    {
+      "pos": "n.",
+      "w": "possibility",
+      "p": "/ˌpɒsəˈbɪləti/",
+      "m": "可能性"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    },
+    {
+      "pos": "v.",
+      "w": "risk",
+      "p": "/rɪsk/",
+      "m": "冒险"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a chance to",
+      "meaning": "有机会做"
+    },
+    {
+      "pattern": "by chance",
+      "meaning": "偶然"
+    },
+    {
+      "pattern": "take a chance",
+      "meaning": "冒险一试"
+    },
+    {
+      "pattern": "a good chance of",
+      "meaning": "很可能"
+    },
+    {
+      "pattern": "give sb a chance",
+      "meaning": "给某人机会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boy had a {{w}} to play with his father.",
+      "cn": "男孩有机会和父亲一起打球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We met by {{w}} at the station.",
+      "cn": "我们在车站偶然相遇。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a good {{w}} of rain tonight.",
+      "cn": "今晚很可能下雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Give him another {{w}} to try.",
+      "cn": "再给他一次尝试的机会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "chance to do",
+      "text": "\"有机会做\"用不定式。",
+      "wrong": "a chance of play 表有机会玩",
+      "right": "a chance to play"
+    },
+    {
+      "tip": "by chance 不带冠词",
+      "text": "\"偶然\"用 by chance。",
+      "wrong": "by a chance",
+      "right": "by chance"
+    },
+    {
+      "tip": "chance 与 opportunity 分工",
+      "text": "opportunity 偏正式、难得。",
+      "wrong": "a chance to study 也可",
+      "right": "an opportunity to study"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chance",
+        "机会",
+        "take a chance"
+      ],
+      [
+        "opportunity",
+        "良机",
+        "a golden opportunity"
+      ],
+      [
+        "possibility",
+        "可能性",
+        "a real possibility"
+      ],
+      [
+        "luck",
+        "运气",
+        "good luck"
+      ],
+      [
+        "risk",
+        "风险",
+        "take a risk"
+      ]
+    ],
+    "chant": "机会 chance，良机 opportunity，可能性 possibility，运气 luck。"
+  },
+  "fills": [
+    {
+      "sentence": "The boy had a ___ to play with his father.",
+      "answer": "chance",
+      "hint": "机会"
+    },
+    {
+      "sentence": "We met by ___ at the station.",
+      "answer": "chance",
+      "hint": "偶然"
+    },
+    {
+      "sentence": "There is a good ___ of rain tonight.",
+      "answer": "chance",
+      "hint": "可能"
+    },
+    {
+      "sentence": "Give him another ___ to try.",
+      "answer": "chance",
+      "hint": "机会"
+    },
+    {
+      "sentence": "She took a ___ and invested her money.",
+      "answer": "chance",
+      "hint": "冒险"
+    }
+  ],
+  "review": [
+    "复述球场上父子对打的画面",
+    "记 chance 落下",
+    "by chance 偶然",
+    "区分 chance / opportunity"
+  ],
+  "writeSample": "The boy had a {{w}} to play with his father."
+}

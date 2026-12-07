@@ -1,0 +1,204 @@
+{
+  "word": "ankle",
+  "ipaUK": "ˈæŋkl",
+  "ipaUS": "ˈæŋkl",
+  "pos": "n.",
+  "gloss": "脚踝 · 踝关节",
+  "skin": {
+    "name": "脚踝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ank（弯）+ -le（小）",
+    "origin": "脚上那个会弯的地方",
+    "sense": "画面里她揉着自己的脚踝"
+  },
+  "scene": {
+    "main": "山石上坐着一位女子，她弯下腰用手按住自己的脚踝，远处的雪峰在阳光下泛白",
+    "sub": "脚上那个会弯的地方",
+    "template": "ankle",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ankle",
+      "p": "/ˈæŋkl/",
+      "m": "脚踝"
+    },
+    {
+      "pos": "n.",
+      "w": "knee",
+      "p": "/niː/",
+      "m": "膝"
+    },
+    {
+      "pos": "n.",
+      "w": "wrist",
+      "p": "/rɪst/",
+      "m": "手腕"
+    },
+    {
+      "pos": "n.",
+      "w": "elbow",
+      "p": "/ˈelbəʊ/",
+      "m": "肘"
+    },
+    {
+      "pos": "n.",
+      "w": "heel",
+      "p": "/hiːl/",
+      "m": "脚跟"
+    },
+    {
+      "pos": "n.",
+      "w": "shoulder",
+      "p": "/ˈʃəʊldə/",
+      "m": "肩"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "twist one's ankle",
+      "meaning": "扭伤脚踝"
+    },
+    {
+      "pattern": "ankle injury",
+      "meaning": "脚踝伤"
+    },
+    {
+      "pattern": "ankle boots",
+      "meaning": "短靴"
+    },
+    {
+      "pattern": "sprain an ankle",
+      "meaning": "崴脚"
+    },
+    {
+      "pattern": "thick ankle",
+      "meaning": "脚踝粗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She hurt her {{w}} while climbing the rocks.",
+      "cn": "她爬岩石时伤了脚踝。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He twisted his {{w}} in the match.",
+      "cn": "他在比赛中扭伤了脚踝。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor wrapped my {{w}} tightly.",
+      "cn": "医生把我的脚踝紧紧包扎起来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} was still painful a week later.",
+      "cn": "一周后她的脚踝还疼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ankle 是脚踝",
+      "text": "\"膝盖\"是 knee，别混。",
+      "wrong": "My ankle hurts 表膝盖疼",
+      "right": "My knee hurts"
+    },
+    {
+      "tip": "动词搭配是 twist",
+      "text": "\"扭伤\"用 twist 或 sprain。",
+      "wrong": "break his ankle 表扭伤",
+      "right": "twist his ankle"
+    },
+    {
+      "tip": "复数直接加 s",
+      "text": "ankles，不加 es。",
+      "wrong": "ankleies",
+      "right": "ankles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ankle",
+        "脚踝",
+        "twist one's ankle"
+      ],
+      [
+        "knee",
+        "膝",
+        "bend the knee"
+      ],
+      [
+        "wrist",
+        "手腕",
+        "a thin wrist"
+      ],
+      [
+        "heel",
+        "脚跟",
+        "high heels"
+      ],
+      [
+        "elbow",
+        "肘",
+        "touch the elbow"
+      ]
+    ],
+    "chant": "脚踝 ankle，膝盖 knee，手腕 wrist，手肘 elbow。"
+  },
+  "fills": [
+    {
+      "sentence": "She hurt her ___ while climbing the rocks.",
+      "answer": "ankle",
+      "hint": "脚踝"
+    },
+    {
+      "sentence": "He twisted his ___ in the match.",
+      "answer": "ankle",
+      "hint": "脚踝"
+    },
+    {
+      "sentence": "The doctor wrapped my ___ tightly.",
+      "answer": "ankle",
+      "hint": "脚踝"
+    },
+    {
+      "sentence": "Her ___ was still painful a week later.",
+      "answer": "ankle",
+      "hint": "脚踝"
+    },
+    {
+      "sentence": "He wears a bandage on his ___.",
+      "answer": "ankle",
+      "hint": "脚踝"
+    }
+  ],
+  "review": [
+    "复述山石上揉脚踝的画面",
+    "记 ank 弯 + le 小",
+    "扭伤用 twist / sprain",
+    "区分 ankle / knee"
+  ],
+  "writeSample": "She hurt her {{w}} while climbing the rocks."
+}

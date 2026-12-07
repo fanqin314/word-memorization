@@ -1,0 +1,204 @@
+{
+  "word": "bridge",
+  "ipaUK": "brɪdʒ",
+  "ipaUS": "brɪdʒ",
+  "pos": "n.",
+  "gloss": "桥 · 桥梁",
+  "skin": {
+    "name": "桥",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bridge < brug（桥）",
+    "origin": "架在两岸之间的那道",
+    "sense": "画面里石拱桥下有小船划过"
+  },
+  "scene": {
+    "main": "一座石拱桥跨过河面，桥下一条小船正要穿过拱洞，两岸是层层房屋与山",
+    "sub": "架在两岸之间的那道",
+    "template": "bridge",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bridge",
+      "p": "/brɪdʒ/",
+      "m": "桥"
+    },
+    {
+      "pos": "n.",
+      "w": "arch",
+      "p": "/ɑːtʃ/",
+      "m": "拱"
+    },
+    {
+      "pos": "n.",
+      "w": "river",
+      "p": "/ˈrɪvə/",
+      "m": "河"
+    },
+    {
+      "pos": "n.",
+      "w": "tunnel",
+      "p": "/ˈtʌnl/",
+      "m": "隧道"
+    },
+    {
+      "pos": "n.",
+      "w": "road",
+      "p": "/rəʊd/",
+      "m": "路"
+    },
+    {
+      "pos": "v.",
+      "w": "cross",
+      "p": "/krɒs/",
+      "m": "穿过"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cross the bridge",
+      "meaning": "过桥"
+    },
+    {
+      "pattern": "a stone bridge",
+      "meaning": "石桥"
+    },
+    {
+      "pattern": "bridge over the river",
+      "meaning": "河上的桥"
+    },
+    {
+      "pattern": "build a bridge",
+      "meaning": "建桥"
+    },
+    {
+      "pattern": "burn one's bridges",
+      "meaning": "断自己后路"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A stone {{w}} crosses the river here.",
+      "cn": "这里有一座石桥跨河。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We walked across the old {{w}} at dusk.",
+      "cn": "黄昏时我们走过那座老桥。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is closed for repairs.",
+      "cn": "这座桥因维修封闭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A small boat passed under the {{w}}.",
+      "cn": "一条小船从桥下穿过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"过桥\"用 cross",
+      "text": "不说 pass the bridge。",
+      "wrong": "pass the bridge 表路过",
+      "right": "cross the bridge"
+    },
+    {
+      "tip": "bridge 是桥",
+      "text": "bridge over 表跨在…上。",
+      "wrong": "a bridge on the river 表河上桥",
+      "right": "a bridge over the river"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "bridges。",
+      "wrong": "bridgees",
+      "right": "bridges"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bridge",
+        "桥",
+        "cross the bridge"
+      ],
+      [
+        "tunnel",
+        "隧道",
+        "through the tunnel"
+      ],
+      [
+        "arch",
+        "拱",
+        "a stone arch"
+      ],
+      [
+        "road",
+        "路",
+        "a wide road"
+      ],
+      [
+        "pier",
+        "码头",
+        "at the pier"
+      ]
+    ],
+    "chant": "桥 bridge，隧道 tunnel，拱 arch，路 road。"
+  },
+  "fills": [
+    {
+      "sentence": "A stone ___ crosses the river here.",
+      "answer": "bridge",
+      "hint": "桥"
+    },
+    {
+      "sentence": "We walked across the old ___ at dusk.",
+      "answer": "bridge",
+      "hint": "桥"
+    },
+    {
+      "sentence": "The ___ is closed for repairs.",
+      "answer": "bridge",
+      "hint": "桥"
+    },
+    {
+      "sentence": "A small boat passed under the ___.",
+      "answer": "bridge",
+      "hint": "桥"
+    },
+    {
+      "sentence": "They built a new ___ over the river.",
+      "answer": "bridge",
+      "hint": "桥"
+    }
+  ],
+  "review": [
+    "复述石拱桥下过船的画面",
+    "记 bridge 桥",
+    "过桥用 cross",
+    "区分 bridge / tunnel"
+  ],
+  "writeSample": "A stone {{w}} crosses the river here."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "balloon",
+  "ipaUK": "bəˈluːn",
+  "ipaUS": "bəˈluːn",
+  "pos": "n.",
+  "gloss": "气球",
+  "skin": {
+    "name": "气球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ball（球）+ -oon（大）",
+    "origin": "吹大的那只球",
+    "sense": "画面里孩子举着黄气球"
+  },
+  "scene": {
+    "main": "桌边站着一个小孩，手里举着一只黄色气球，桌上摆着插了蜡烛的生日蛋糕",
+    "sub": "吹大的那只球",
+    "template": "balloon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "balloon",
+      "p": "/bəˈluːn/",
+      "m": "气球"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "party",
+      "p": "/ˈpɑːti/",
+      "m": "聚会"
+    },
+    {
+      "pos": "n.",
+      "w": "birthday",
+      "p": "/ˈbɜːθdeɪ/",
+      "m": "生日"
+    },
+    {
+      "pos": "v.",
+      "w": "blow",
+      "p": "/bləʊ/",
+      "m": "吹"
+    },
+    {
+      "pos": "n.",
+      "w": "string",
+      "p": "/strɪŋ/",
+      "m": "细绳"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "blow up a balloon",
+      "meaning": "吹气球"
+    },
+    {
+      "pattern": "a red balloon",
+      "meaning": "一只红气球"
+    },
+    {
+      "pattern": "balloon flies",
+      "meaning": "气球飞走"
+    },
+    {
+      "pattern": "hot-air balloon",
+      "meaning": "热气球"
+    },
+    {
+      "pattern": "pop a balloon",
+      "meaning": "扎破气球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child held a yellow {{w}} in his hand.",
+      "cn": "孩子手里举着一只黄气球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We blew up ten {{w}}s for the party.",
+      "cn": "我们为聚会吹了十个气球。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} flew away over the roof.",
+      "cn": "气球飞过屋顶飘走了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A hot-air {{w}} rose above the valley.",
+      "cn": "一只热气球升上山谷上空。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "气球本身是 balloon",
+      "text": "\"球\"是 ball。",
+      "wrong": "play with a balloon 表玩球",
+      "right": "play with a ball"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "balloons。",
+      "wrong": "balloonies",
+      "right": "balloons"
+    },
+    {
+      "tip": "吹气球用 blow up",
+      "text": "不用 blow。",
+      "wrong": "blow a balloon",
+      "right": "blow up a balloon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "balloon",
+        "气球",
+        "a red balloon"
+      ],
+      [
+        "ball",
+        "球",
+        "kick the ball"
+      ],
+      [
+        "kite",
+        "风筝",
+        "fly a kite"
+      ],
+      [
+        "bubble",
+        "泡泡",
+        "soap bubbles"
+      ],
+      [
+        "flag",
+        "旗子",
+        "a national flag"
+      ]
+    ],
+    "chant": "气球 balloon，球 ball，风筝 kite，泡泡 bubble。"
+  },
+  "fills": [
+    {
+      "sentence": "The child held a yellow ___ in his hand.",
+      "answer": "balloon",
+      "hint": "气球"
+    },
+    {
+      "sentence": "We blew up ten ___s for the party.",
+      "answer": "balloon",
+      "hint": "气球"
+    },
+    {
+      "sentence": "The ___ flew away over the roof.",
+      "answer": "balloon",
+      "hint": "气球"
+    },
+    {
+      "sentence": "A hot-air ___ rose above the valley.",
+      "answer": "balloon",
+      "hint": "热气球"
+    },
+    {
+      "sentence": "She tied the ___ to the chair.",
+      "answer": "balloon",
+      "hint": "气球"
+    }
+  ],
+  "review": [
+    "复述孩子举黄气球的画面",
+    "记 ball 球 + oon 大",
+    "吹气球说 blow up",
+    "区分 balloon / ball"
+  ],
+  "writeSample": "The child held a yellow {{w}} in his hand."
+}

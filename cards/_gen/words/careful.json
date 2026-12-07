@@ -1,0 +1,204 @@
+{
+  "word": "careful",
+  "ipaUK": "ˈkeəfl",
+  "ipaUS": "ˈkerfl",
+  "pos": "adj.",
+  "gloss": "小心的 · 仔细的",
+  "skin": {
+    "name": "小心的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "care（在意）+ -ful（满）",
+    "origin": "满心都放在手上",
+    "sense": "画面里她端着杯子慢慢走"
+  },
+  "scene": {
+    "main": "一位女子端着一只杯子侧身走过屋子，脚步放慢，眼睛盯着杯沿，桌上插着一瓶花",
+    "sub": "满心都放在手上",
+    "template": "careful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "careful",
+      "p": "/ˈkeəfl/",
+      "m": "小心的"
+    },
+    {
+      "pos": "adv.",
+      "w": "carefully",
+      "p": "/ˈkeəfli/",
+      "m": "小心地"
+    },
+    {
+      "pos": "adj.",
+      "w": "careless",
+      "p": "/ˈkeələs/",
+      "m": "粗心的"
+    },
+    {
+      "pos": "n.",
+      "w": "care",
+      "p": "/keə/",
+      "m": "关心"
+    },
+    {
+      "pos": "adj.",
+      "w": "cautious",
+      "p": "/ˈkɔːʃəs/",
+      "m": "谨慎的"
+    },
+    {
+      "pos": "n.",
+      "w": "attention",
+      "p": "/əˈtenʃn/",
+      "m": "注意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be careful of",
+      "meaning": "小心"
+    },
+    {
+      "pattern": "careful with",
+      "meaning": "对…小心"
+    },
+    {
+      "pattern": "careful study",
+      "meaning": "仔细研究"
+    },
+    {
+      "pattern": "careful driver",
+      "meaning": "谨慎的司机"
+    },
+    {
+      "pattern": "careful planning",
+      "meaning": "周密的计划"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was {{w}} not to spill the tea.",
+      "cn": "她小心地不让茶洒出来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Be {{w}} when you cross the road.",
+      "cn": "过马路时要小心。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is a {{w}} driver.",
+      "cn": "他是个谨慎的司机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} planning saved them a lot of money.",
+      "cn": "周密的计划为他们省了很多钱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be careful of / with",
+      "text": "\"小心某物\"用 of 或 with。",
+      "wrong": "be careful to the glass",
+      "right": "be careful with the glass"
+    },
+    {
+      "tip": "副词是 carefully",
+      "text": "修饰动词用副词。",
+      "wrong": "drive careful",
+      "right": "drive carefully"
+    },
+    {
+      "tip": "与 careless 相反",
+      "text": "careless 表粗心。",
+      "wrong": "a careful mistake",
+      "right": "a careless mistake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "careful",
+        "小心的",
+        "be careful"
+      ],
+      [
+        "careless",
+        "粗心的",
+        "a careless slip"
+      ],
+      [
+        "cautious",
+        "谨慎的",
+        "a cautious step"
+      ],
+      [
+        "attentive",
+        "专注的",
+        "an attentive listener"
+      ],
+      [
+        "exact",
+        "精确的",
+        "exact figures"
+      ]
+    ],
+    "chant": "小心 careful，粗心 careless，谨慎 cautious，专注 attentive。"
+  },
+  "fills": [
+    {
+      "sentence": "She was ___ not to spill the tea.",
+      "answer": "careful",
+      "hint": "小心"
+    },
+    {
+      "sentence": "Be ___ when you cross the road.",
+      "answer": "careful",
+      "hint": "小心"
+    },
+    {
+      "sentence": "He is a ___ driver.",
+      "answer": "careful",
+      "hint": "谨慎"
+    },
+    {
+      "sentence": "___ planning saved them a lot of money.",
+      "answer": "Careful",
+      "hint": "周密"
+    },
+    {
+      "sentence": "The nurse was very ___ with the baby.",
+      "answer": "careful",
+      "hint": "小心"
+    }
+  ],
+  "review": [
+    "复述端杯慢走的画面",
+    "记 care 在意 + ful 满",
+    "be careful with",
+    "区分 careful / careless"
+  ],
+  "writeSample": "She was {{w}} not to spill the tea."
+}

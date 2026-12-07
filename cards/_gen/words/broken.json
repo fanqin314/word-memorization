@@ -1,0 +1,204 @@
+{
+  "word": "broken",
+  "ipaUK": "ˈbrəʊkən",
+  "ipaUS": "ˈbroʊkən",
+  "pos": "adj.",
+  "gloss": "破碎的 · 坏了的",
+  "skin": {
+    "name": "破碎的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "break（破）的过去分词",
+    "origin": "被弄碎了的那样子",
+    "sense": "画面里瓷片散了一地"
+  },
+  "scene": {
+    "main": "瓷砖地上散着一只碎裂的蓝白瓷盘，碎片摊开一片，旁边斜靠着一把扫帚",
+    "sub": "被弄碎了的那样子",
+    "template": "broken",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "broken",
+      "p": "/ˈbrəʊkən/",
+      "m": "破碎的"
+    },
+    {
+      "pos": "v.",
+      "w": "break",
+      "p": "/breɪk/",
+      "m": "打破"
+    },
+    {
+      "pos": "n.",
+      "w": "breakage",
+      "p": "/ˈbreɪkɪdʒ/",
+      "m": "破损"
+    },
+    {
+      "pos": "adj.",
+      "w": "unbroken",
+      "p": "/ʌnˈbrəʊkən/",
+      "m": "完好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "damaged",
+      "p": "/ˈdæmɪdʒd/",
+      "m": "损坏的"
+    },
+    {
+      "pos": "n.",
+      "w": "piece",
+      "p": "/piːs/",
+      "m": "碎片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a broken cup",
+      "meaning": "打碎的杯子"
+    },
+    {
+      "pattern": "broken glass",
+      "meaning": "碎玻璃"
+    },
+    {
+      "pattern": "broken home",
+      "meaning": "破碎的家庭"
+    },
+    {
+      "pattern": "broken promise",
+      "meaning": "失信的诺言"
+    },
+    {
+      "pattern": "get broken",
+      "meaning": "被弄坏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} plate lay in pieces on the floor.",
+      "cn": "一只碎盘子散在地上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Be careful of the {{w}} glass.",
+      "cn": "小心碎玻璃。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My watch is {{w}} and needs repair.",
+      "cn": "我的表坏了，需要修。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He swept up the {{w}} pieces quietly.",
+      "cn": "他默默把碎片扫起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "broken 是形容词",
+      "text": "\"打破\"的动词是 break。",
+      "wrong": "The cup breaks 表碎了",
+      "right": "The cup is broken"
+    },
+    {
+      "tip": "过去分词作定语",
+      "text": "放在名词前。",
+      "wrong": "a glass broken 表碎玻璃",
+      "right": "a broken glass"
+    },
+    {
+      "tip": "别与 broke 混",
+      "text": "broke 是过去式。",
+      "wrong": "He broken the cup",
+      "right": "He broke the cup"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "broken",
+        "破碎的",
+        "a broken cup"
+      ],
+      [
+        "damaged",
+        "受损的",
+        "a damaged car"
+      ],
+      [
+        "cracked",
+        "有裂纹的",
+        "a cracked wall"
+      ],
+      [
+        "torn",
+        "撕破的",
+        "a torn page"
+      ],
+      [
+        "whole",
+        "完整的",
+        "the whole cake"
+      ]
+    ],
+    "chant": "破碎 broken，受损 damaged，裂开 cracked，完整 whole。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ plate lay in pieces on the floor.",
+      "answer": "broken",
+      "hint": "碎"
+    },
+    {
+      "sentence": "Be careful of the ___ glass.",
+      "answer": "broken",
+      "hint": "碎"
+    },
+    {
+      "sentence": "My watch is ___ and needs repair.",
+      "answer": "broken",
+      "hint": "坏"
+    },
+    {
+      "sentence": "He swept up the ___ pieces quietly.",
+      "answer": "broken",
+      "hint": "碎"
+    },
+    {
+      "sentence": "She threw away the ___ bowl.",
+      "answer": "broken",
+      "hint": "破"
+    }
+  ],
+  "review": [
+    "复述地上碎瓷片的画面",
+    "记 break 的过去分词",
+    "broken 是形容词",
+    "区分 broken / damaged"
+  ],
+  "writeSample": "A {{w}} plate lay in pieces on the floor."
+}

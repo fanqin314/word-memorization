@@ -1,0 +1,204 @@
+{
+  "word": "cherry",
+  "ipaUK": "ˈtʃeri",
+  "ipaUS": "ˈtʃeri",
+  "pos": "n.",
+  "gloss": "樱桃",
+  "skin": {
+    "name": "樱桃",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cherry < cerise（樱桃）",
+    "origin": "红透的那颗小果",
+    "sense": "画面里她摘下果子放进碗里"
+  },
+  "scene": {
+    "main": "一只手从树枝上摘下一颗红透的樱桃，正往白碗里放，碗里已经堆了半碗，背景是湖与山",
+    "sub": "红透的那颗小果",
+    "template": "cherry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cherry",
+      "p": "/ˈtʃeri/",
+      "m": "樱桃"
+    },
+    {
+      "pos": "n.",
+      "w": "berry",
+      "p": "/ˈberi/",
+      "m": "浆果"
+    },
+    {
+      "pos": "n.",
+      "w": "peach",
+      "p": "/piːtʃ/",
+      "m": "桃子"
+    },
+    {
+      "pos": "n.",
+      "w": "plum",
+      "p": "/plʌm/",
+      "m": "李子"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bowl of cherries",
+      "meaning": "一碗樱桃"
+    },
+    {
+      "pattern": "cherry tree",
+      "meaning": "樱桃树"
+    },
+    {
+      "pattern": "cherry blossom",
+      "meaning": "樱花"
+    },
+    {
+      "pattern": "red as a cherry",
+      "meaning": "红得像樱桃"
+    },
+    {
+      "pattern": "pick cherries",
+      "meaning": "摘樱桃"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She picked a red {{w}} and dropped it into the bowl.",
+      "cn": "她摘了一颗红樱桃放进碗里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} trees bloom in early spring.",
+      "cn": "樱桃树在早春开花。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "These {{w}}ies are sweet and juicy.",
+      "cn": "这些樱桃又甜又多汁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A bowl of {{w}}ies stood on the table.",
+      "cn": "桌上放着一碗樱桃。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数变 y 为 ies",
+      "text": "cherries。",
+      "wrong": "cherrys",
+      "right": "cherries"
+    },
+    {
+      "tip": "cherry 与 berry 不同",
+      "text": "berry 是浆果统称。",
+      "wrong": "a cherry of the bush 表浆果",
+      "right": "a berry"
+    },
+    {
+      "tip": "樱花是 cherry blossom",
+      "text": "不是 cherry flower。",
+      "wrong": "cherry flowers 表樱花",
+      "right": "cherry blossom"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cherry",
+        "樱桃",
+        "a red cherry"
+      ],
+      [
+        "berry",
+        "浆果",
+        "a wild berry"
+      ],
+      [
+        "peach",
+        "桃子",
+        "a sweet peach"
+      ],
+      [
+        "plum",
+        "李子",
+        "a purple plum"
+      ],
+      [
+        "grape",
+        "葡萄",
+        "a bunch of grapes"
+      ]
+    ],
+    "chant": "樱桃 cherry，浆果 berry，桃子 peach，李子 plum。"
+  },
+  "fills": [
+    {
+      "sentence": "She picked a red ___ and dropped it into the bowl.",
+      "answer": "cherry",
+      "hint": "樱桃"
+    },
+    {
+      "sentence": "The ___ trees bloom in early spring.",
+      "answer": "cherry",
+      "hint": "樱桃"
+    },
+    {
+      "sentence": "These ___ies are sweet and juicy.",
+      "answer": "cherry",
+      "hint": "樱桃"
+    },
+    {
+      "sentence": "A bowl of ___ies stood on the table.",
+      "answer": "cherry",
+      "hint": "樱桃"
+    },
+    {
+      "sentence": "The cake was topped with a single ___.",
+      "answer": "cherry",
+      "hint": "樱桃"
+    }
+  ],
+  "review": [
+    "复述摘樱桃入碗的画面",
+    "记 cherry 樱桃",
+    "复数 cherries",
+    "区分 cherry / berry"
+  ],
+  "writeSample": "She picked a red {{w}} and dropped it into the bowl."
+}

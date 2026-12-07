@@ -1,0 +1,204 @@
+{
+  "word": "calendar",
+  "ipaUK": "ˈkælɪndə",
+  "ipaUS": "ˈkælɪndər",
+  "pos": "n.",
+  "gloss": "日历 · 日程表",
+  "skin": {
+    "name": "日历",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "calend（宣告）+ -ar",
+    "origin": "把日子排开的那张",
+    "sense": "画面里她往墙上换新的那一页"
+  },
+  "scene": {
+    "main": "墙边一位女子踮脚整理挂着的日历，桌上摊着行李包和几件衣物，窗上贴着图画",
+    "sub": "把日子排开的那张",
+    "template": "calendar",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "calendar",
+      "p": "/ˈkælɪndə/",
+      "m": "日历"
+    },
+    {
+      "pos": "n.",
+      "w": "date",
+      "p": "/deɪt/",
+      "m": "日期"
+    },
+    {
+      "pos": "n.",
+      "w": "month",
+      "p": "/mʌnθ/",
+      "m": "月"
+    },
+    {
+      "pos": "n.",
+      "w": "schedule",
+      "p": "/ˈʃedjuːl/",
+      "m": "日程"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "周"
+    },
+    {
+      "pos": "n.",
+      "w": "diary",
+      "p": "/ˈdaɪəri/",
+      "m": "日记本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wall calendar",
+      "meaning": "挂历"
+    },
+    {
+      "pattern": "mark the calendar",
+      "meaning": "在日历上标出"
+    },
+    {
+      "pattern": "lunar calendar",
+      "meaning": "农历"
+    },
+    {
+      "pattern": "calendar year",
+      "meaning": "日历年"
+    },
+    {
+      "pattern": "check the calendar",
+      "meaning": "查日历"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She marked the trip on the {{w}}.",
+      "cn": "她把旅行标在日历上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I check the {{w}} every morning.",
+      "cn": "我每天早上看日历。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} says the exam is on Friday.",
+      "cn": "日历上写着考试在周五。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A new {{w}} hangs above the desk.",
+      "cn": "桌上方挂着一本新日历。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "与 diary 不同",
+      "text": "calendar 排日子，diary 记事情。",
+      "wrong": "write my day in the calendar",
+      "right": "write my day in my diary"
+    },
+    {
+      "tip": "\"农历\"说 lunar calendar",
+      "text": "不用 Chinese calendar。",
+      "wrong": "the old calendar 表农历",
+      "right": "the lunar calendar"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "calendars。",
+      "wrong": "calendaries",
+      "right": "calendars"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "calendar",
+        "日历",
+        "a wall calendar"
+      ],
+      [
+        "diary",
+        "日记本",
+        "keep a diary"
+      ],
+      [
+        "schedule",
+        "日程",
+        "a tight schedule"
+      ],
+      [
+        "timetable",
+        "时刻表",
+        "a train timetable"
+      ],
+      [
+        "date",
+        "日期",
+        "today's date"
+      ]
+    ],
+    "chant": "日历 calendar，日记本 diary，日程 schedule，时刻表 timetable。"
+  },
+  "fills": [
+    {
+      "sentence": "She marked the trip on the ___.",
+      "answer": "calendar",
+      "hint": "日历"
+    },
+    {
+      "sentence": "I check the ___ every morning.",
+      "answer": "calendar",
+      "hint": "日历"
+    },
+    {
+      "sentence": "The ___ says the exam is on Friday.",
+      "answer": "calendar",
+      "hint": "日历"
+    },
+    {
+      "sentence": "A new ___ hangs above the desk.",
+      "answer": "calendar",
+      "hint": "日历"
+    },
+    {
+      "sentence": "He crossed the days off on the ___.",
+      "answer": "calendar",
+      "hint": "日历"
+    }
+  ],
+  "review": [
+    "复述墙上换日历的画面",
+    "记 calend 宣告 + ar",
+    "农历 lunar calendar",
+    "区分 calendar / diary"
+  ],
+  "writeSample": "She marked the trip on the {{w}}."
+}

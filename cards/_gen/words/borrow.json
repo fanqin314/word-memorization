@@ -1,0 +1,204 @@
+{
+  "word": "borrow",
+  "ipaUK": "ˈbɒrəʊ",
+  "ipaUS": "ˈbɔːroʊ",
+  "pos": "v.",
+  "gloss": "借 · 借入",
+  "skin": {
+    "name": "借入",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "borr（借）+ -ow",
+    "origin": "先拿来用，回头还",
+    "sense": "画面里她把书递到他手上"
+  },
+  "scene": {
+    "main": "门口一位女子把一本书递到男士手上，两人隔门说话，门内墙上挂着外衣",
+    "sub": "先拿来用，回头还",
+    "template": "borrow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "borrow",
+      "p": "/ˈbɒrəʊ/",
+      "m": "借入"
+    },
+    {
+      "pos": "v.",
+      "w": "lend",
+      "p": "/lend/",
+      "m": "借出"
+    },
+    {
+      "pos": "n.",
+      "w": "loan",
+      "p": "/ləʊn/",
+      "m": "贷款"
+    },
+    {
+      "pos": "n.",
+      "w": "debt",
+      "p": "/det/",
+      "m": "债"
+    },
+    {
+      "pos": "v.",
+      "w": "return",
+      "p": "/rɪˈtɜːn/",
+      "m": "归还"
+    },
+    {
+      "pos": "n.",
+      "w": "library",
+      "p": "/ˈlaɪbrəri/",
+      "m": "图书馆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "borrow from",
+      "meaning": "向…借"
+    },
+    {
+      "pattern": "borrow a book",
+      "meaning": "借书"
+    },
+    {
+      "pattern": "borrow money",
+      "meaning": "借钱"
+    },
+    {
+      "pattern": "borrow time",
+      "meaning": "争取时间"
+    },
+    {
+      "pattern": "return what you borrow",
+      "meaning": "有借有还"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed a book from her neighbour.",
+      "cn": "她从邻居那儿借了一本书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "May I {{w}} your pen for a moment?",
+      "cn": "我能借用一下你的笔吗？"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed money to pay the fee.",
+      "cn": "他借钱付了这笔费用。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Books {{w}}ed from the library are due Friday.",
+      "cn": "从图书馆借的书周五到期。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "borrow 是\"借入\"",
+      "text": "\"借出\"用 lend。",
+      "wrong": "Can you borrow me your pen",
+      "right": "Can you lend me your pen"
+    },
+    {
+      "tip": "介词用 from",
+      "text": "\"向某人借\"用 borrow from。",
+      "wrong": "borrow to him",
+      "right": "borrow from him"
+    },
+    {
+      "tip": "borrow 可接双宾",
+      "text": "borrow sb sth 较少，多接 from。",
+      "wrong": "borrow me a book 不规范",
+      "right": "borrow a book from me"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "borrow",
+        "借入",
+        "borrow a book"
+      ],
+      [
+        "lend",
+        "借出",
+        "lend me a pen"
+      ],
+      [
+        "loan",
+        "贷款",
+        "a bank loan"
+      ],
+      [
+        "return",
+        "归还",
+        "return the book"
+      ],
+      [
+        "rent",
+        "租",
+        "rent a flat"
+      ]
+    ],
+    "chant": "借入 borrow，借出 lend，贷款 loan，归还 return。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed a book from her neighbour.",
+      "answer": "borrow",
+      "hint": "借入"
+    },
+    {
+      "sentence": "May I ___ your pen for a moment?",
+      "answer": "borrow",
+      "hint": "借用"
+    },
+    {
+      "sentence": "He ___ed money to pay the fee.",
+      "answer": "borrow",
+      "hint": "借"
+    },
+    {
+      "sentence": "Books ___ed from the library are due Friday.",
+      "answer": "borrow",
+      "hint": "借"
+    },
+    {
+      "sentence": "I want to ___ two books from you.",
+      "answer": "borrow",
+      "hint": "借"
+    }
+  ],
+  "review": [
+    "复述门口递书的画面",
+    "记 borrow 借入",
+    "借出是 lend",
+    "区分 borrow / lend"
+  ],
+  "writeSample": "She {{w}}ed a book from her neighbour."
+}

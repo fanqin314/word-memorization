@@ -1,0 +1,204 @@
+{
+  "word": "calculator",
+  "ipaUK": "ˈkælkjuleɪtə",
+  "ipaUS": "ˈkælkjuleɪtər",
+  "pos": "n.",
+  "gloss": "计算器",
+  "skin": {
+    "name": "计算器",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "calcul（算）+ -ator（工具）",
+    "origin": "帮着算数的那只",
+    "sense": "画面里她一边敲一边记"
+  },
+  "scene": {
+    "main": "书桌前一位女子低头按着计算器，另一只手握着笔在纸上记，旁边放着笔记本电脑和一只杯子",
+    "sub": "帮着算数的那只",
+    "template": "calculator",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "calculator",
+      "p": "/ˈkælkjuleɪtə/",
+      "m": "计算器"
+    },
+    {
+      "pos": "v.",
+      "w": "calculate",
+      "p": "/ˈkælkjuleɪt/",
+      "m": "计算"
+    },
+    {
+      "pos": "n.",
+      "w": "calculation",
+      "p": "/ˌkælkjuˈleɪʃn/",
+      "m": "计算"
+    },
+    {
+      "pos": "n.",
+      "w": "maths",
+      "p": "/mæθs/",
+      "m": "数学"
+    },
+    {
+      "pos": "n.",
+      "w": "number",
+      "p": "/ˈnʌmbə/",
+      "m": "数字"
+    },
+    {
+      "pos": "n.",
+      "w": "total",
+      "p": "/ˈtəʊtl/",
+      "m": "总数"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "use a calculator",
+      "meaning": "用计算器"
+    },
+    {
+      "pattern": "pocket calculator",
+      "meaning": "袖珍计算器"
+    },
+    {
+      "pattern": "work out on a calculator",
+      "meaning": "用计算器算"
+    },
+    {
+      "pattern": "calculator app",
+      "meaning": "计算器应用"
+    },
+    {
+      "pattern": "do the sums",
+      "meaning": "算账"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She worked out the total on a {{w}}.",
+      "cn": "她用计算器算出了总数。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We are not allowed to use a {{w}} in the exam.",
+      "cn": "考试时不许用计算器。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} has run out of battery.",
+      "cn": "我的计算器没电了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He checked the figures twice with his {{w}}.",
+      "cn": "他用计算器把数字核了两遍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "动词是 calculate",
+      "text": "calculator 是工具。",
+      "wrong": "He calculator the cost",
+      "right": "He calculated the cost"
+    },
+    {
+      "tip": "calculator 指人或物",
+      "text": "指\"计算者\"也用该词。",
+      "wrong": "a calculate machine",
+      "right": "a calculator"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "calculators。",
+      "wrong": "calculatores",
+      "right": "calculators"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "calculator",
+        "计算器",
+        "use a calculator"
+      ],
+      [
+        "calculate",
+        "计算",
+        "calculate the cost"
+      ],
+      [
+        "abacus",
+        "算盘",
+        "a wooden abacus"
+      ],
+      [
+        "computer",
+        "电脑",
+        "a laptop computer"
+      ],
+      [
+        "ruler",
+        "尺子",
+        "a long ruler"
+      ]
+    ],
+    "chant": "计算器 calculator，计算 calculate，算盘 abacus，电脑 computer。"
+  },
+  "fills": [
+    {
+      "sentence": "She worked out the total on a ___.",
+      "answer": "calculator",
+      "hint": "计算器"
+    },
+    {
+      "sentence": "We are not allowed to use a ___ in the exam.",
+      "answer": "calculator",
+      "hint": "计算器"
+    },
+    {
+      "sentence": "My ___ has run out of battery.",
+      "answer": "calculator",
+      "hint": "计算器"
+    },
+    {
+      "sentence": "He checked the figures twice with his ___.",
+      "answer": "calculator",
+      "hint": "计算器"
+    },
+    {
+      "sentence": "The ___ showed a small mistake.",
+      "answer": "calculator",
+      "hint": "计算器"
+    }
+  ],
+  "review": [
+    "复述按计算器记账的画面",
+    "记 calcul 算 + ator 工具",
+    "动词是 calculate",
+    "区分 calculator / computer"
+  ],
+  "writeSample": "She worked out the total on a {{w}}."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "badminton",
+  "ipaUK": "ˈbædmɪntən",
+  "ipaUS": "ˈbædmɪntən",
+  "pos": "n.",
+  "gloss": "羽毛球运动",
+  "skin": {
+    "name": "羽毛球",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "badminton（地名 Badminton）",
+    "origin": "源自那座庄园的运动",
+    "sense": "画面里两人在网前对打"
+  },
+  "scene": {
+    "main": "草地间的球场上两个人隔着网对打羽毛球，一只白色羽球正飞在半空，远处是湖与山",
+    "sub": "源自那座庄园的运动",
+    "template": "badminton",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "badminton",
+      "p": "/ˈbædmɪntən/",
+      "m": "羽毛球"
+    },
+    {
+      "pos": "n.",
+      "w": "tennis",
+      "p": "/ˈtenɪs/",
+      "m": "网球"
+    },
+    {
+      "pos": "n.",
+      "w": "racket",
+      "p": "/ˈrækɪt/",
+      "m": "球拍"
+    },
+    {
+      "pos": "n.",
+      "w": "shuttlecock",
+      "p": "/ˈʃʌtlkɒk/",
+      "m": "羽毛球"
+    },
+    {
+      "pos": "n.",
+      "w": "court",
+      "p": "/kɔːt/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "比赛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play badminton",
+      "meaning": "打羽毛球"
+    },
+    {
+      "pattern": "badminton court",
+      "meaning": "羽毛球场"
+    },
+    {
+      "pattern": "badminton racket",
+      "meaning": "羽毛球拍"
+    },
+    {
+      "pattern": "a game of badminton",
+      "meaning": "一场羽毛球"
+    },
+    {
+      "pattern": "badminton player",
+      "meaning": "羽毛球运动员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They play {{w}} every Sunday morning.",
+      "cn": "他们每周日早上打羽毛球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is easier than tennis for beginners.",
+      "cn": "对初学者来说羽毛球比网球容易。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I left my {{w}} racket at school.",
+      "cn": "我把羽毛球拍落在学校了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} court is behind the gym.",
+      "cn": "我们的羽毛球场在体育馆后面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "运动前用 play",
+      "text": "play badminton，不加 the。",
+      "wrong": "play the badminton",
+      "right": "play badminton"
+    },
+    {
+      "tip": "羽毛球本身是 shuttlecock",
+      "text": "口语也说 birdie。",
+      "wrong": "hit the badminton 表打球",
+      "right": "hit the shuttlecock"
+    },
+    {
+      "tip": "球拍是 racket",
+      "text": "不是 bat。",
+      "wrong": "a badminton bat",
+      "right": "a badminton racket"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "badminton",
+        "羽毛球",
+        "play badminton"
+      ],
+      [
+        "tennis",
+        "网球",
+        "play tennis"
+      ],
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "table tennis",
+        "乒乓球",
+        "play table tennis"
+      ],
+      [
+        "volleyball",
+        "排球",
+        "play volleyball"
+      ]
+    ],
+    "chant": "羽毛球 badminton，网球 tennis，篮球 basketball，排球 volleyball。"
+  },
+  "fills": [
+    {
+      "sentence": "They play ___ every Sunday morning.",
+      "answer": "badminton",
+      "hint": "羽毛球"
+    },
+    {
+      "sentence": "___ is easier than tennis for beginners.",
+      "answer": "Badminton",
+      "hint": "羽毛球"
+    },
+    {
+      "sentence": "I left my ___ racket at school.",
+      "answer": "badminton",
+      "hint": "羽毛球"
+    },
+    {
+      "sentence": "Our ___ court is behind the gym.",
+      "answer": "badminton",
+      "hint": "羽毛球"
+    },
+    {
+      "sentence": "She won the ___ match yesterday.",
+      "answer": "badminton",
+      "hint": "羽毛球"
+    }
+  ],
+  "review": [
+    "复述网前对打羽球的画面",
+    "记源自 Badminton 庄园",
+    "play badminton 不加 the",
+    "区分 badminton / tennis"
+  ],
+  "writeSample": "They play {{w}} every Sunday morning."
+}

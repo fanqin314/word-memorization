@@ -1,0 +1,204 @@
+{
+  "word": "bowl",
+  "ipaUK": "bəʊl",
+  "ipaUS": "boʊl",
+  "pos": "n.",
+  "gloss": "碗",
+  "skin": {
+    "name": "碗",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bowl < bolla（圆器）",
+    "origin": "兜得住汤的那只",
+    "sense": "画面里碗里热气还没散"
+  },
+  "scene": {
+    "main": "木桌上一只蓝花碗盛着热汤，旁边摆着一把勺子、两块面包和格纹餐巾",
+    "sub": "兜得住汤的那只",
+    "template": "bowl",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bowl",
+      "p": "/bəʊl/",
+      "m": "碗"
+    },
+    {
+      "pos": "n.",
+      "w": "plate",
+      "p": "/pleɪt/",
+      "m": "盘子"
+    },
+    {
+      "pos": "n.",
+      "w": "cup",
+      "p": "/kʌp/",
+      "m": "杯子"
+    },
+    {
+      "pos": "n.",
+      "w": "dish",
+      "p": "/dɪʃ/",
+      "m": "碟"
+    },
+    {
+      "pos": "n.",
+      "w": "spoon",
+      "p": "/spuːn/",
+      "m": "勺子"
+    },
+    {
+      "pos": "n.",
+      "w": "soup",
+      "p": "/suːp/",
+      "m": "汤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bowl of soup",
+      "meaning": "一碗汤"
+    },
+    {
+      "pattern": "a bowl of rice",
+      "meaning": "一碗饭"
+    },
+    {
+      "pattern": "mixing bowl",
+      "meaning": "搅拌碗"
+    },
+    {
+      "pattern": "wash the bowls",
+      "meaning": "洗碗"
+    },
+    {
+      "pattern": "empty bowl",
+      "meaning": "空碗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of hot soup stood on the table.",
+      "cn": "桌上放着一碗热汤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He ate two {{w}}s of rice.",
+      "cn": "他吃了两碗饭。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Pass me the {{w}}, please.",
+      "cn": "请把碗递给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was empty in a minute.",
+      "cn": "碗一分钟就见底了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一\"碗\"用 a bowl of",
+      "text": "不说 a bowl rice。",
+      "wrong": "a bowl rice",
+      "right": "a bowl of rice"
+    },
+    {
+      "tip": "碗与盘不同",
+      "text": "plate 是浅盘。",
+      "wrong": "a bowl of meat 表一盘肉",
+      "right": "a plate of meat"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "bowls。",
+      "wrong": "bowlies",
+      "right": "bowls"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bowl",
+        "碗",
+        "a bowl of soup"
+      ],
+      [
+        "plate",
+        "盘子",
+        "a plate of fish"
+      ],
+      [
+        "cup",
+        "杯子",
+        "a cup of tea"
+      ],
+      [
+        "dish",
+        "碟",
+        "a small dish"
+      ],
+      [
+        "pot",
+        "锅",
+        "a cooking pot"
+      ]
+    ],
+    "chant": "碗 bowl，盘 plate，杯 cup，锅 pot。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ of hot soup stood on the table.",
+      "answer": "bowl",
+      "hint": "碗"
+    },
+    {
+      "sentence": "He ate two ___s of rice.",
+      "answer": "bowl",
+      "hint": "碗"
+    },
+    {
+      "sentence": "Pass me the ___, please.",
+      "answer": "bowl",
+      "hint": "碗"
+    },
+    {
+      "sentence": "The ___ was empty in a minute.",
+      "answer": "bowl",
+      "hint": "碗"
+    },
+    {
+      "sentence": "She filled the ___ with salad.",
+      "answer": "bowl",
+      "hint": "碗"
+    }
+  ],
+  "review": [
+    "复述桌上热汤的画面",
+    "记 bowl 圆器",
+    "a bowl of",
+    "区分 bowl / plate"
+  ],
+  "writeSample": "A {{w}} of hot soup stood on the table."
+}

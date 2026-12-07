@@ -1,0 +1,204 @@
+{
+  "word": "ability",
+  "ipaUK": "əˈbɪləti",
+  "ipaUS": "əˈbɪləti",
+  "pos": "n.",
+  "gloss": "能力 · 才能",
+  "skin": {
+    "name": "能力",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "abil（能）+ -ity（名词后缀）",
+    "origin": "能够做事的那种性质",
+    "sense": "画面里孩子骑车一路向上"
+  },
+  "scene": {
+    "main": "山间公路，大人骑车跟在孩子身后，孩子举起一只手表示自己行，两旁黄绿的树影铺在路上",
+    "sub": "能够做事的本事",
+    "template": "ability",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ability",
+      "p": "/əˈbɪləti/",
+      "m": "能力"
+    },
+    {
+      "pos": "adj.",
+      "w": "able",
+      "p": "/ˈeɪbl/",
+      "m": "能够的"
+    },
+    {
+      "pos": "v.",
+      "w": "enable",
+      "p": "/ɪˈneɪbl/",
+      "m": "使能够"
+    },
+    {
+      "pos": "adj.",
+      "w": "unable",
+      "p": "/ʌnˈeɪbl/",
+      "m": "不能的"
+    },
+    {
+      "pos": "adj.",
+      "w": "disabled",
+      "p": "/dɪsˈeɪbld/",
+      "m": "有残疾的"
+    },
+    {
+      "pos": "n.",
+      "w": "abilities",
+      "p": "/əˈbɪlətiz/",
+      "m": "能力(复数)"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the ability to do",
+      "meaning": "做…的能力"
+    },
+    {
+      "pattern": "natural ability",
+      "meaning": "天赋"
+    },
+    {
+      "pattern": "lose the ability",
+      "meaning": "失去能力"
+    },
+    {
+      "pattern": "ability in maths",
+      "meaning": "数学能力"
+    },
+    {
+      "pattern": "to the best of one's ability",
+      "meaning": "尽最大努力"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has the {{w}} to solve hard problems.",
+      "cn": "她有解决难题的能力。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Practice improves our {{w}} to learn.",
+      "cn": "练习提高我们的学习能力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He lost the {{w}} to walk after the crash.",
+      "cn": "事故后他失去了行走能力。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} in maths surprised the teacher.",
+      "cn": "她的数学能力让老师吃惊。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词不是 able",
+      "text": "\"能力\"用名词 ability。",
+      "wrong": "his able to swim",
+      "right": "his ability to swim"
+    },
+    {
+      "tip": "后接不定式 to do",
+      "text": "ability to do 而非 ability of doing。",
+      "wrong": "the ability of swimming",
+      "right": "the ability to swim"
+    },
+    {
+      "tip": "与 capacity 分工",
+      "text": "ability 偏习得，capacity 偏容量。",
+      "wrong": "the capacity to solve",
+      "right": "the ability to solve"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ability",
+        "能力",
+        "the ability to do"
+      ],
+      [
+        "skill",
+        "技能",
+        "a practical skill"
+      ],
+      [
+        "talent",
+        "天赋",
+        "a talent for music"
+      ],
+      [
+        "power",
+        "力量",
+        "the power to act"
+      ],
+      [
+        "capacity",
+        "容量",
+        "a capacity for work"
+      ]
+    ],
+    "chant": "能力 ability，技能 skill，天赋 talent，力量 power。"
+  },
+  "fills": [
+    {
+      "sentence": "She has the ___ to solve hard problems.",
+      "answer": "ability",
+      "hint": "能力"
+    },
+    {
+      "sentence": "Practice improves our ___ to learn.",
+      "answer": "ability",
+      "hint": "能力"
+    },
+    {
+      "sentence": "He lost the ___ to walk after the crash.",
+      "answer": "ability",
+      "hint": "能力"
+    },
+    {
+      "sentence": "Her ___ in maths surprised the teacher.",
+      "answer": "ability",
+      "hint": "能力"
+    },
+    {
+      "sentence": "He showed a natural ___ for music.",
+      "answer": "ability",
+      "hint": "天赋"
+    }
+  ],
+  "review": [
+    "复述孩子骑车举手的画面",
+    "记 abil 能 + ity 名词",
+    "the ability to do",
+    "区分 ability / skill"
+  ],
+  "writeSample": "She has the {{w}} to solve hard problems."
+}

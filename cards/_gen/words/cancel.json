@@ -1,0 +1,204 @@
+{
+  "word": "cancel",
+  "ipaUK": "ˈkænsl",
+  "ipaUS": "ˈkænsl",
+  "pos": "v.",
+  "gloss": "取消 · 撤销",
+  "skin": {
+    "name": "取消",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cancel < cancell（划掉格子）",
+    "origin": "把定好的划掉",
+    "sense": "画面里一家人把垫子卷起来"
+  },
+  "scene": {
+    "main": "野外的草地上，一家人正把铺开的毯子和食盒收起来，孩子抱着一卷垫子往回走",
+    "sub": "把定好的划掉",
+    "template": "cancel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cancel",
+      "p": "/ˈkænsl/",
+      "m": "取消"
+    },
+    {
+      "pos": "n.",
+      "w": "cancellation",
+      "p": "/ˌkænsəˈleɪʃn/",
+      "m": "取消"
+    },
+    {
+      "pos": "v.",
+      "w": "postpone",
+      "p": "/pəˈspəʊn/",
+      "m": "推迟"
+    },
+    {
+      "pos": "v.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "预订"
+    },
+    {
+      "pos": "v.",
+      "w": "confirm",
+      "p": "/kənˈfɜːm/",
+      "m": "确认"
+    },
+    {
+      "pos": "adj.",
+      "w": "cancelled",
+      "p": "/ˈkænsld/",
+      "m": "被取消的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cancel a meeting",
+      "meaning": "取消会议"
+    },
+    {
+      "pattern": "cancel the order",
+      "meaning": "取消订单"
+    },
+    {
+      "pattern": "cancel out",
+      "meaning": "抵消"
+    },
+    {
+      "pattern": "cancel a flight",
+      "meaning": "取消航班"
+    },
+    {
+      "pattern": "be cancelled",
+      "meaning": "被取消"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}led the picnic because of rain.",
+      "cn": "因为下雨他们取消了野餐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The flight was {{w}}led at the last minute.",
+      "cn": "航班在最后一刻被取消。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need to {{w}} my appointment.",
+      "cn": "我得取消预约。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two effects {{w}} each other out.",
+      "cn": "这两种效果相互抵消。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式双写 l",
+      "text": "cancelled，美式 canceled。",
+      "wrong": "canceled 英式",
+      "right": "cancelled"
+    },
+    {
+      "tip": "cancel out 表抵消",
+      "text": "固定短语。",
+      "wrong": "cancel each other 表抵消",
+      "right": "cancel each other out"
+    },
+    {
+      "tip": "名词是 cancellation",
+      "text": "双写 l。",
+      "wrong": "his cancel",
+      "right": "his cancellation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cancel",
+        "取消",
+        "cancel the meeting"
+      ],
+      [
+        "postpone",
+        "推迟",
+        "postpone the trip"
+      ],
+      [
+        "delay",
+        "延误",
+        "delay the flight"
+      ],
+      [
+        "confirm",
+        "确认",
+        "confirm the booking"
+      ],
+      [
+        "quit",
+        "退出",
+        "quit the team"
+      ]
+    ],
+    "chant": "取消 cancel，推迟 postpone，延误 delay，确认 confirm。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___led the picnic because of rain.",
+      "answer": "cancel",
+      "hint": "取消"
+    },
+    {
+      "sentence": "The flight was ___led at the last minute.",
+      "answer": "cancel",
+      "hint": "取消"
+    },
+    {
+      "sentence": "I need to ___ my appointment.",
+      "answer": "cancel",
+      "hint": "取消"
+    },
+    {
+      "sentence": "The two effects ___ each other out.",
+      "answer": "cancel",
+      "hint": "抵消"
+    },
+    {
+      "sentence": "She ___led her order this morning.",
+      "answer": "cancel",
+      "hint": "取消"
+    }
+  ],
+  "review": [
+    "复述一家人收起垫子的画面",
+    "记 cancel 划掉",
+    "英式 cancelled 双写 l",
+    "区分 cancel / postpone"
+  ],
+  "writeSample": "They {{w}}led the picnic because of rain."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "ancient",
+  "ipaUK": "ˈeɪnʃənt",
+  "ipaUS": "ˈeɪnʃənt",
+  "pos": "adj.",
+  "gloss": "古代的 · 古老的",
+  "skin": {
+    "name": "古代的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "anci（前）+ -ent（形容词）",
+    "origin": "很久以前就有的",
+    "sense": "画面里石柱倒在山坡上"
+  },
+  "scene": {
+    "main": "山坡上立着古希腊神庙的残柱，一个旅人坐在断石边歇脚，远处是蓝得发白的天空",
+    "sub": "很久以前就有的",
+    "template": "ancient",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ancient",
+      "p": "/ˈeɪnʃənt/",
+      "m": "古代的"
+    },
+    {
+      "pos": "adj.",
+      "w": "old",
+      "p": "/əʊld/",
+      "m": "旧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "historic",
+      "p": "/hɪˈstɒrɪk/",
+      "m": "有历史意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "history",
+      "p": "/ˈhɪstri/",
+      "m": "历史"
+    },
+    {
+      "pos": "adj.",
+      "w": "modern",
+      "p": "/ˈmɒdn/",
+      "m": "现代的"
+    },
+    {
+      "pos": "n.",
+      "w": "antique",
+      "p": "/ænˈtiːk/",
+      "m": "古董"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ancient times",
+      "meaning": "古代"
+    },
+    {
+      "pattern": "ancient Greece",
+      "meaning": "古希腊"
+    },
+    {
+      "pattern": "ancient ruins",
+      "meaning": "古代遗迹"
+    },
+    {
+      "pattern": "ancient city",
+      "meaning": "古城"
+    },
+    {
+      "pattern": "ancient culture",
+      "meaning": "古代文化"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}} stone columns stood here for centuries.",
+      "cn": "这些古代石柱在这里矗立了几百年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We visited an {{w}} temple on the hill.",
+      "cn": "我们参观了山上的古庙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "In {{w}} times people wrote on stone.",
+      "cn": "古代人们把字写在石头上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} city was buried under sand.",
+      "cn": "这座古城被埋在沙下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ancient 指年代久远",
+      "text": "老旧的家具用 old。",
+      "wrong": "an ancient chair 表古旧的椅子",
+      "right": "an old chair"
+    },
+    {
+      "tip": "不与 very old 重复",
+      "text": "ancient 本身已是\"很古\"。",
+      "wrong": "very ancient times",
+      "right": "ancient times"
+    },
+    {
+      "tip": "名词是 antiquity",
+      "text": "\"古代\"抽象名词用 antiquity。",
+      "wrong": "the ancient of Greece",
+      "right": "the antiquity of Greece"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ancient",
+        "古代的",
+        "ancient ruins"
+      ],
+      [
+        "old",
+        "旧的",
+        "an old house"
+      ],
+      [
+        "historic",
+        "有历史意义的",
+        "a historic day"
+      ],
+      [
+        "antique",
+        "古董",
+        "an antique vase"
+      ],
+      [
+        "modern",
+        "现代的",
+        "modern art"
+      ]
+    ],
+    "chant": "古代 ancient，旧 old，历史性 historic，古董 antique。"
+  },
+  "fills": [
+    {
+      "sentence": "These ___ stone columns stood here for centuries.",
+      "answer": "ancient",
+      "hint": "古代的"
+    },
+    {
+      "sentence": "We visited an ___ temple on the hill.",
+      "answer": "ancient",
+      "hint": "古老的"
+    },
+    {
+      "sentence": "In ___ times people wrote on stone.",
+      "answer": "ancient",
+      "hint": "古代"
+    },
+    {
+      "sentence": "The ___ city was buried under sand.",
+      "answer": "ancient",
+      "hint": "古代的"
+    },
+    {
+      "sentence": "They study ___ Greek art.",
+      "answer": "ancient",
+      "hint": "古代的"
+    }
+  ],
+  "review": [
+    "复述神庙残柱的画面",
+    "记 anci 前 + ent 形容词",
+    "ancient 指年代久远",
+    "区分 ancient / old"
+  ],
+  "writeSample": "These {{w}} stone columns stood here for centuries."
+}

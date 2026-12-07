@@ -1,0 +1,204 @@
+{
+  "word": "beat",
+  "ipaUK": "biːt",
+  "ipaUS": "biːt",
+  "pos": "v. · n.",
+  "gloss": "打败 · 敲打 · 节拍",
+  "skin": {
+    "name": "打败",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "beat < beatan（打）",
+    "origin": "一下一下把它打下去",
+    "sense": "画面里他落子把对手压住"
+  },
+  "scene": {
+    "main": "木桌前两个人对坐下棋，一人托着下巴思考，另一人已经稳稳落子占了上风",
+    "sub": "一下一下把它打下去",
+    "template": "beat",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "beat",
+      "p": "/biːt/",
+      "m": "打败"
+    },
+    {
+      "pos": "v.",
+      "w": "win",
+      "p": "/wɪn/",
+      "m": "赢"
+    },
+    {
+      "pos": "v.",
+      "w": "defeat",
+      "p": "/dɪˈfiːt/",
+      "m": "击败"
+    },
+    {
+      "pos": "n.",
+      "w": "victory",
+      "p": "/ˈvɪktəri/",
+      "m": "胜利"
+    },
+    {
+      "pos": "n.",
+      "w": "rhythm",
+      "p": "/ˈrɪðəm/",
+      "m": "节拍"
+    },
+    {
+      "pos": "adj.",
+      "w": "beaten",
+      "p": "/ˈbiːtn/",
+      "m": "被打败的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "beat sb at",
+      "meaning": "在某方面打败某人"
+    },
+    {
+      "pattern": "beat the record",
+      "meaning": "打破纪录"
+    },
+    {
+      "pattern": "heart beats",
+      "meaning": "心跳"
+    },
+    {
+      "pattern": "beat the drum",
+      "meaning": "敲鼓"
+    },
+    {
+      "pattern": "beat about the bush",
+      "meaning": "拐弯抹角"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} his friend at chess.",
+      "cn": "他下棋赢了朋友。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our team {{w}} theirs by two goals.",
+      "cn": "我们队以两球优势击败了他们。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her heart {{w}} fast before the race.",
+      "cn": "赛前她的心跳得很快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} the world record last year.",
+      "cn": "她去年打破了世界纪录。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式仍是 beat",
+      "text": "过去分词是 beaten。",
+      "wrong": "He beated me",
+      "right": "He beat me"
+    },
+    {
+      "tip": "beat sb at sth",
+      "text": "\"在某方面赢\"用 at。",
+      "wrong": "beat him in chess 也可",
+      "right": "beat him at chess"
+    },
+    {
+      "tip": "win 后接比赛",
+      "text": "win 接比赛，beat 接对手。",
+      "wrong": "win him",
+      "right": "beat him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beat",
+        "打败",
+        "beat the team"
+      ],
+      [
+        "win",
+        "赢",
+        "win the match"
+      ],
+      [
+        "defeat",
+        "击败",
+        "defeat the enemy"
+      ],
+      [
+        "hit",
+        "打",
+        "hit the ball"
+      ],
+      [
+        "strike",
+        "击打",
+        "strike a match"
+      ]
+    ],
+    "chant": "打败 beat，赢 win，击败 defeat，打 hit。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ his friend at chess.",
+      "answer": "beat",
+      "hint": "打败"
+    },
+    {
+      "sentence": "Our team ___ theirs by two goals.",
+      "answer": "beat",
+      "hint": "击败"
+    },
+    {
+      "sentence": "Her heart ___ fast before the race.",
+      "answer": "beat",
+      "hint": "跳"
+    },
+    {
+      "sentence": "She ___ the world record last year.",
+      "answer": "beat",
+      "hint": "打破"
+    },
+    {
+      "sentence": "They ___ us in the final match.",
+      "answer": "beat",
+      "hint": "打败"
+    }
+  ],
+  "review": [
+    "复述桌前对坐下棋的画面",
+    "记 beat 打",
+    "过去式仍是 beat",
+    "区分 beat / win"
+  ],
+  "writeSample": "He {{w}} his friend at chess."
+}

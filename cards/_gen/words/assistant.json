@@ -1,0 +1,204 @@
+{
+  "word": "assistant",
+  "ipaUK": "əˈsɪstənt",
+  "ipaUS": "əˈsɪstənt",
+  "pos": "n.",
+  "gloss": "助手 · 助理",
+  "skin": {
+    "name": "助手",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "as-（向）+ sist（站）+ -ant（人）",
+    "origin": "站在旁边帮手的那个",
+    "sense": "画面里他蹲在车旁递工具"
+  },
+  "scene": {
+    "main": "自行车店门口，一位技师蹲下修着车轮，另一个店员站在旁边递工具，车架上挂着招牌",
+    "sub": "站在旁边帮手的那个",
+    "template": "assistant",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "assistant",
+      "p": "/əˈsɪstənt/",
+      "m": "助手"
+    },
+    {
+      "pos": "v.",
+      "w": "assist",
+      "p": "/əˈsɪst/",
+      "m": "协助"
+    },
+    {
+      "pos": "n.",
+      "w": "assistance",
+      "p": "/əˈsɪstəns/",
+      "m": "帮助"
+    },
+    {
+      "pos": "n.",
+      "w": "helper",
+      "p": "/ˈhelpə/",
+      "m": "帮手"
+    },
+    {
+      "pos": "n.",
+      "w": "partner",
+      "p": "/ˈpɑːtnə/",
+      "m": "搭档"
+    },
+    {
+      "pos": "n.",
+      "w": "manager",
+      "p": "/ˈmænɪdʒə/",
+      "m": "经理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "shop assistant",
+      "meaning": "店员"
+    },
+    {
+      "pattern": "personal assistant",
+      "meaning": "私人助理"
+    },
+    {
+      "pattern": "assistant manager",
+      "meaning": "副经理"
+    },
+    {
+      "pattern": "a teaching assistant",
+      "meaning": "助教"
+    },
+    {
+      "pattern": "assist sb with",
+      "meaning": "帮某人做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} handed him a wrench.",
+      "cn": "助手递给他一把扳手。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She works as a shop {{w}} after class.",
+      "cn": "她课后去做店员。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} will answer your questions.",
+      "cn": "我的助手会回答你的问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was promoted to {{w}} manager.",
+      "cn": "他被提升为副经理。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "动词是 assist",
+      "text": "assistant 是名词。",
+      "wrong": "He assistant me",
+      "right": "He assists me"
+    },
+    {
+      "tip": "assist sb with sth",
+      "text": "\"帮某人做\"用 with。",
+      "wrong": "assist me to the work",
+      "right": "assist me with the work"
+    },
+    {
+      "tip": "与 helper 语气不同",
+      "text": "assistant 偏职务，helper 偏帮手。",
+      "wrong": "my assist",
+      "right": "my assistant"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "assistant",
+        "助手",
+        "a shop assistant"
+      ],
+      [
+        "helper",
+        "帮手",
+        "a willing helper"
+      ],
+      [
+        "partner",
+        "搭档",
+        "a business partner"
+      ],
+      [
+        "manager",
+        "经理",
+        "the sales manager"
+      ],
+      [
+        "clerk",
+        "职员",
+        "a bank clerk"
+      ]
+    ],
+    "chant": "助手 assistant，帮手 helper，搭档 partner，经理 manager。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ handed him a wrench.",
+      "answer": "assistant",
+      "hint": "助手"
+    },
+    {
+      "sentence": "She works as a shop ___ after class.",
+      "answer": "assistant",
+      "hint": "店员"
+    },
+    {
+      "sentence": "My ___ will answer your questions.",
+      "answer": "assistant",
+      "hint": "助手"
+    },
+    {
+      "sentence": "He was promoted to ___ manager.",
+      "answer": "assistant",
+      "hint": "副"
+    },
+    {
+      "sentence": "The ___ carried the boxes for us.",
+      "answer": "assistant",
+      "hint": "助手"
+    }
+  ],
+  "review": [
+    "复述车店里递工具的画面",
+    "记 as- 向 + sist 站",
+    "动词是 assist",
+    "区分 assistant / helper"
+  ],
+  "writeSample": "The {{w}} handed him a wrench."
+}

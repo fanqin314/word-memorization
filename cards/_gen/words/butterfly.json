@@ -1,0 +1,204 @@
+{
+  "word": "butterfly",
+  "ipaUK": "ˈbʌtəflaɪ",
+  "ipaUS": "ˈbʌtərflaɪ",
+  "pos": "n.",
+  "gloss": "蝴蝶",
+  "skin": {
+    "name": "蝴蝶",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "butter（黄油）+ fly（飞）",
+    "origin": "翅膀像黄油片飞的东西",
+    "sense": "画面里它停在紫花上一动不动"
+  },
+  "scene": {
+    "main": "一只黄黑相间的大蝴蝶停在一朵紫色的花上，翅膀摊开，背后是模糊的绿野",
+    "sub": "翅膀像黄油片飞的东西",
+    "template": "butterfly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "butterfly",
+      "p": "/ˈbʌtəflaɪ/",
+      "m": "蝴蝶"
+    },
+    {
+      "pos": "n.",
+      "w": "insect",
+      "p": "/ˈɪnsekt/",
+      "m": "昆虫"
+    },
+    {
+      "pos": "n.",
+      "w": "moth",
+      "p": "/mɒθ/",
+      "m": "蛾"
+    },
+    {
+      "pos": "n.",
+      "w": "wing",
+      "p": "/wɪŋ/",
+      "m": "翅膀"
+    },
+    {
+      "pos": "n.",
+      "w": "flower",
+      "p": "/ˈflaʊə/",
+      "m": "花"
+    },
+    {
+      "pos": "n.",
+      "w": "bee",
+      "p": "/biː/",
+      "m": "蜜蜂"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a butterfly",
+      "meaning": "一只蝴蝶"
+    },
+    {
+      "pattern": "butterflies in the stomach",
+      "meaning": "心里发慌"
+    },
+    {
+      "pattern": "butterfly stroke",
+      "meaning": "蝶泳"
+    },
+    {
+      "pattern": "collect butterflies",
+      "meaning": "采集蝴蝶"
+    },
+    {
+      "pattern": "a pair of wings",
+      "meaning": "一对翅膀"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A yellow {{w}} rested on the purple flower.",
+      "cn": "一只黄蝴蝶停在紫花上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s flew over the garden all morning.",
+      "cn": "整个上午蝴蝶在花园里飞。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I felt {{w}}s in my stomach before the speech.",
+      "cn": "演讲前我心里直发慌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} opened and closed its wings.",
+      "cn": "蝴蝶一张一合地扇着翅膀。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数变 y 为 ies",
+      "text": "butterflies。",
+      "wrong": "butterflys",
+      "right": "butterflies"
+    },
+    {
+      "tip": "蝴蝶与蛾不同",
+      "text": "moth 是蛾，夜里活动。",
+      "wrong": "a night butterfly 表蛾",
+      "right": "a moth"
+    },
+    {
+      "tip": "蝶泳是 butterfly stroke",
+      "text": "固定说法。",
+      "wrong": "butterfly swim 表蝶泳",
+      "right": "butterfly stroke"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "butterfly",
+        "蝴蝶",
+        "a yellow butterfly"
+      ],
+      [
+        "moth",
+        "蛾",
+        "a grey moth"
+      ],
+      [
+        "bee",
+        "蜜蜂",
+        "a busy bee"
+      ],
+      [
+        "dragonfly",
+        "蜻蜓",
+        "a red dragonfly"
+      ],
+      [
+        "insect",
+        "昆虫",
+        "a small insect"
+      ]
+    ],
+    "chant": "蝴蝶 butterfly，蛾 moth，蜜蜂 bee，蜻蜓 dragonfly。"
+  },
+  "fills": [
+    {
+      "sentence": "A yellow ___ rested on the purple flower.",
+      "answer": "butterfly",
+      "hint": "蝴蝶"
+    },
+    {
+      "sentence": "___s flew over the garden all morning.",
+      "answer": "Butterfly",
+      "hint": "蝴蝶"
+    },
+    {
+      "sentence": "I felt ___s in my stomach before the speech.",
+      "answer": "butterfly",
+      "hint": "蝴蝶"
+    },
+    {
+      "sentence": "The ___ opened and closed its wings.",
+      "answer": "butterfly",
+      "hint": "蝴蝶"
+    },
+    {
+      "sentence": "She caught a blue ___ in the field.",
+      "answer": "butterfly",
+      "hint": "蝴蝶"
+    }
+  ],
+  "review": [
+    "复述蝴蝶停紫花的画面",
+    "记 butter 黄油 + fly 飞",
+    "复数 butterflies",
+    "区分 butterfly / moth"
+  ],
+  "writeSample": "A yellow {{w}} rested on the purple flower."
+}

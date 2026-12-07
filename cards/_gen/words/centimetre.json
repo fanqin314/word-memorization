@@ -1,0 +1,204 @@
+{
+  "word": "centimetre",
+  "ipaUK": "ˈsentɪmiːtə",
+  "ipaUS": "ˈsentɪmiːtər",
+  "pos": "n.",
+  "gloss": "厘米",
+  "skin": {
+    "name": "厘米",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "centi（百）+ metre（米）",
+    "origin": "一米的百分之一",
+    "sense": "画面里指尖捏着那一小格"
+  },
+  "scene": {
+    "main": "一只手的两根手指捏住一个极小的方块，指甲边缘贴着刻度，背景是浅色的桌面",
+    "sub": "一米的百分之一",
+    "template": "centimetre",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "centimetre",
+      "p": "/ˈsentɪmiːtə/",
+      "m": "厘米"
+    },
+    {
+      "pos": "n.",
+      "w": "metre",
+      "p": "/ˈmiːtə/",
+      "m": "米"
+    },
+    {
+      "pos": "n.",
+      "w": "kilometre",
+      "p": "/ˈkɪləmiːtə/",
+      "m": "千米"
+    },
+    {
+      "pos": "n.",
+      "w": "millimetre",
+      "p": "/ˈmɪlimiːtə/",
+      "m": "毫米"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "n.",
+      "w": "ruler",
+      "p": "/ˈruːlə/",
+      "m": "尺子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ten centimetres long",
+      "meaning": "十厘米长"
+    },
+    {
+      "pattern": "a few centimetres",
+      "meaning": "几厘米"
+    },
+    {
+      "pattern": "square centimetre",
+      "meaning": "平方厘米"
+    },
+    {
+      "pattern": "measure in centimetres",
+      "meaning": "用厘米量"
+    },
+    {
+      "pattern": "two centimetres wide",
+      "meaning": "两厘米宽"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cube is only one {{w}} wide.",
+      "cn": "这个方块只有一厘米宽。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The line is ten {{w}}s long.",
+      "cn": "这条线十厘米长。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Cut it two {{w}}s shorter.",
+      "cn": "把它剪短两厘米。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plant grew three {{w}}s in a week.",
+      "cn": "这株植物一周长了三厘米。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 centimetre，美式 centimeter",
+      "text": "拼写差一个字母。",
+      "wrong": "centimeter 英式",
+      "right": "centimetre"
+    },
+    {
+      "tip": "缩写 cm",
+      "text": "写作 5 cm。",
+      "wrong": "5 cms 不规范",
+      "right": "5 cm"
+    },
+    {
+      "tip": "centi- 是百分之一",
+      "text": "century 是百年，同源。",
+      "wrong": "a centimetre of a metre 表一米",
+      "right": "one hundredth of a metre"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "centimetre",
+        "厘米",
+        "five centimetres"
+      ],
+      [
+        "metre",
+        "米",
+        "two metres tall"
+      ],
+      [
+        "kilometre",
+        "千米",
+        "ten kilometres away"
+      ],
+      [
+        "millimetre",
+        "毫米",
+        "a millimetre thick"
+      ],
+      [
+        "inch",
+        "英寸",
+        "six inches"
+      ]
+    ],
+    "chant": "厘米 centimetre，米 metre，千米 kilometre，毫米 millimetre。"
+  },
+  "fills": [
+    {
+      "sentence": "The cube is only one ___ wide.",
+      "answer": "centimetre",
+      "hint": "厘米"
+    },
+    {
+      "sentence": "The line is ten ___s long.",
+      "answer": "centimetre",
+      "hint": "厘米"
+    },
+    {
+      "sentence": "Cut it two ___s shorter.",
+      "answer": "centimetre",
+      "hint": "厘米"
+    },
+    {
+      "sentence": "The plant grew three ___s in a week.",
+      "answer": "centimetre",
+      "hint": "厘米"
+    },
+    {
+      "sentence": "She is one hundred and sixty ___s tall.",
+      "answer": "centimetre",
+      "hint": "厘米"
+    }
+  ],
+  "review": [
+    "复述指尖捏小方块的画面",
+    "记 centi 百 + metre 米",
+    "缩写 cm",
+    "区分 centimetre / metre"
+  ],
+  "writeSample": "The cube is only one {{w}} wide."
+}

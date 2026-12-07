@@ -1,0 +1,204 @@
+{
+  "word": "active",
+  "ipaUK": "ˈæktɪv",
+  "ipaUS": "ˈæktɪv",
+  "pos": "adj.",
+  "gloss": "活跃 · 积极的",
+  "skin": {
+    "name": "活跃的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "act（做）+ -ive（倾向）",
+    "origin": "总在动的",
+    "sense": "画面里两人一路踩着车"
+  },
+  "scene": {
+    "main": "山间公路上，一男一女并排骑着自行车，两人边骑边笑，天色明亮，路边草叶被风压弯",
+    "sub": "总在动的",
+    "template": "active",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "active",
+      "p": "/ˈæktɪv/",
+      "m": "活跃的"
+    },
+    {
+      "pos": "n.",
+      "w": "activity",
+      "p": "/ækˈtɪvəti/",
+      "m": "活动"
+    },
+    {
+      "pos": "adv.",
+      "w": "actively",
+      "p": "/ˈæktɪvli/",
+      "m": "积极地"
+    },
+    {
+      "pos": "v.",
+      "w": "activate",
+      "p": "/ˈæktɪveɪt/",
+      "m": "激活"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "adj.",
+      "w": "inactive",
+      "p": "/ɪnˈæktɪv/",
+      "m": "不活跃的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be active in",
+      "meaning": "积极参与"
+    },
+    {
+      "pattern": "active role",
+      "meaning": "积极作用"
+    },
+    {
+      "pattern": "physically active",
+      "meaning": "身体活跃"
+    },
+    {
+      "pattern": "active member",
+      "meaning": "活跃成员"
+    },
+    {
+      "pattern": "active volcano",
+      "meaning": "活火山"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She stays {{w}} by cycling every morning.",
+      "cn": "她每天早晨骑车保持活力。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students should be {{w}} in class discussions.",
+      "cn": "学生应积极参与课堂讨论。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is an {{w}} member of the club.",
+      "cn": "他是俱乐部的活跃成员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Regular exercise keeps us {{w}}.",
+      "cn": "规律运动让我们保持活跃。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "介词是 in",
+      "text": "\"积极参与\"用 be active in。",
+      "wrong": "be active at the club",
+      "right": "be active in the club"
+    },
+    {
+      "tip": "副词是 actively",
+      "text": "修饰动词用 actively。",
+      "wrong": "active take part",
+      "right": "actively take part"
+    },
+    {
+      "tip": "与 activity 词性不同",
+      "text": "activity 是名词。",
+      "wrong": "join an active",
+      "right": "join an activity"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "active",
+        "活跃的",
+        "an active member"
+      ],
+      [
+        "busy",
+        "忙的",
+        "a busy day"
+      ],
+      [
+        "energetic",
+        "精力充沛的",
+        "an energetic child"
+      ],
+      [
+        "lively",
+        "生动的",
+        "a lively talk"
+      ],
+      [
+        "inactive",
+        "不活跃的",
+        "an inactive account"
+      ]
+    ],
+    "chant": "活跃 active，忙碌 busy，精力充沛 energetic，生动 lively。"
+  },
+  "fills": [
+    {
+      "sentence": "She stays ___ by cycling every morning.",
+      "answer": "active",
+      "hint": "活跃"
+    },
+    {
+      "sentence": "Students should be ___ in class discussions.",
+      "answer": "active",
+      "hint": "积极"
+    },
+    {
+      "sentence": "He is an ___ member of the club.",
+      "answer": "active",
+      "hint": "活跃"
+    },
+    {
+      "sentence": "Regular exercise keeps us ___.",
+      "answer": "active",
+      "hint": "活跃"
+    },
+    {
+      "sentence": "My grandfather is still ___ at eighty.",
+      "answer": "active",
+      "hint": "活跃"
+    }
+  ],
+  "review": [
+    "复述两人骑车的画面",
+    "记 act 做 + ive 倾向",
+    "be active in",
+    "区分 active / busy"
+  ],
+  "writeSample": "She stays {{w}} by cycling every morning."
+}

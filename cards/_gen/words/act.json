@@ -1,0 +1,204 @@
+{
+  "word": "act",
+  "ipaUK": "ækt",
+  "ipaUS": "ækt",
+  "pos": "v. · n.",
+  "gloss": "行动 · 表演",
+  "skin": {
+    "name": "行动",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "act（做、驱动）",
+    "origin": "动手去做",
+    "sense": "画面里她弯腰动手收拾"
+  },
+  "scene": {
+    "main": "厨房里，一位系围裙的女子弯腰打开水槽下的柜门，双手正忙着收拾里面的东西",
+    "sub": "动手去做",
+    "template": "act",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "act",
+      "p": "/ækt/",
+      "m": "行动"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "adj.",
+      "w": "active",
+      "p": "/ˈæktɪv/",
+      "m": "活跃的"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "男演员"
+    },
+    {
+      "pos": "n.",
+      "w": "actress",
+      "p": "/ˈæktrəs/",
+      "m": "女演员"
+    },
+    {
+      "pos": "n.",
+      "w": "activity",
+      "p": "/ækˈtɪvəti/",
+      "m": "活动"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "act as",
+      "meaning": "充当"
+    },
+    {
+      "pattern": "act on",
+      "meaning": "依照…行事"
+    },
+    {
+      "pattern": "take action",
+      "meaning": "采取行动"
+    },
+    {
+      "pattern": "in action",
+      "meaning": "在行动中"
+    },
+    {
+      "pattern": "act quickly",
+      "meaning": "迅速行动"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must {{w}} now before it is too late.",
+      "cn": "我们必须在还不算太晚时行动起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed as our guide for the day.",
+      "cn": "他那天充当我们的向导。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed quickly and saved the child.",
+      "cn": "她迅速行动救了那个孩子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government will {{w}} on the report.",
+      "cn": "政府将依据报告采取行动。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "act 与 action 词性不同",
+      "text": "act 可作动词，action 只作名词。",
+      "wrong": "He actions quickly",
+      "right": "He acts quickly"
+    },
+    {
+      "tip": "act as 表充当",
+      "text": "\"充当\"用 act as。",
+      "wrong": "act a guide",
+      "right": "act as a guide"
+    },
+    {
+      "tip": "act on 表依照",
+      "text": "依据某物行事用 act on。",
+      "wrong": "act the report",
+      "right": "act on the report"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "act",
+        "行动",
+        "act at once"
+      ],
+      [
+        "action",
+        "行动(名)",
+        "take action"
+      ],
+      [
+        "behave",
+        "举止",
+        "behave well"
+      ],
+      [
+        "perform",
+        "表演",
+        "perform on stage"
+      ],
+      [
+        "do",
+        "做",
+        "do the work"
+      ]
+    ],
+    "chant": "行动 act，名词 action，举止 behave，表演 perform。"
+  },
+  "fills": [
+    {
+      "sentence": "We must ___ now before it is too late.",
+      "answer": "act",
+      "hint": "行动"
+    },
+    {
+      "sentence": "He ___ed as our guide for the day.",
+      "answer": "act",
+      "hint": "充当"
+    },
+    {
+      "sentence": "She ___ed quickly and saved the child.",
+      "answer": "act",
+      "hint": "行动"
+    },
+    {
+      "sentence": "The government will ___ on the report.",
+      "answer": "act",
+      "hint": "依照…行事"
+    },
+    {
+      "sentence": "Think carefully before you ___.",
+      "answer": "act",
+      "hint": "行动"
+    }
+  ],
+  "review": [
+    "复述女子弯腰收拾柜子的画面",
+    "记 act 做",
+    "act as 表充当",
+    "区分 act / action"
+  ],
+  "writeSample": "We must {{w}} now before it is too late."
+}

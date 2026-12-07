@@ -1,0 +1,204 @@
+{
+  "word": "allow",
+  "ipaUK": "əˈlaʊ",
+  "ipaUS": "əˈlaʊ",
+  "pos": "v.",
+  "gloss": "允许 · 准许",
+  "skin": {
+    "name": "允许",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "al-（向）+ low（许可）",
+    "origin": "点头放他过去",
+    "sense": "画面里柜台后的人点头放行"
+  },
+  "scene": {
+    "main": "图书室柜台后面站着工作人员，一位读者递上书，两人隔桌交谈，身后书架排满书",
+    "sub": "点头放他过去",
+    "template": "allow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "allow",
+      "p": "/əˈlaʊ/",
+      "m": "允许"
+    },
+    {
+      "pos": "n.",
+      "w": "allowance",
+      "p": "/əˈlaʊəns/",
+      "m": "津贴"
+    },
+    {
+      "pos": "adj.",
+      "w": "allowable",
+      "p": "/əˈlaʊəbl/",
+      "m": "可允许的"
+    },
+    {
+      "pos": "v.",
+      "w": "permit",
+      "p": "/pəˈmɪt/",
+      "m": "准许"
+    },
+    {
+      "pos": "v.",
+      "w": "forbid",
+      "p": "/fəˈbɪd/",
+      "m": "禁止"
+    },
+    {
+      "pos": "n.",
+      "w": "permission",
+      "p": "/pəˈmɪʃn/",
+      "m": "许可"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "allow sb to do",
+      "meaning": "允许某人做"
+    },
+    {
+      "pattern": "allow for",
+      "meaning": "考虑到"
+    },
+    {
+      "pattern": "be allowed to",
+      "meaning": "被允许"
+    },
+    {
+      "pattern": "allow smoking",
+      "meaning": "允许吸烟"
+    },
+    {
+      "pattern": "allow enough time",
+      "meaning": "留出足够时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library {{w}}s students to borrow ten books.",
+      "cn": "图书馆允许学生借十本书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We are not {{w}}ed to use phones in class.",
+      "cn": "我们上课不许用手机。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} enough time for the trip.",
+      "cn": "请为这趟行程留足时间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His parents {{w}} him to stay up late.",
+      "cn": "他父母允许他熬夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "allow sb to do",
+      "text": "不能接动词原形。",
+      "wrong": "allow him go",
+      "right": "allow him to go"
+    },
+    {
+      "tip": "不接 that 从句",
+      "text": "用 allow sb to do 结构。",
+      "wrong": "allow that he goes",
+      "right": "allow him to go"
+    },
+    {
+      "tip": "allow for 表考虑",
+      "text": "\"考虑到\"用 allow for。",
+      "wrong": "allow the traffic",
+      "right": "allow for the traffic"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "allow",
+        "允许",
+        "allow sb to do"
+      ],
+      [
+        "permit",
+        "准许(正式)",
+        "permit sb to do"
+      ],
+      [
+        "let",
+        "让",
+        "let sb do"
+      ],
+      [
+        "forbid",
+        "禁止",
+        "forbid sb to do"
+      ],
+      [
+        "agree",
+        "同意",
+        "agree to do"
+      ]
+    ],
+    "chant": "允许 allow，准许 permit，让 let，禁止 forbid。"
+  },
+  "fills": [
+    {
+      "sentence": "The library ___s students to borrow ten books.",
+      "answer": "allow",
+      "hint": "允许"
+    },
+    {
+      "sentence": "We are not ___ed to use phones in class.",
+      "answer": "allow",
+      "hint": "允许"
+    },
+    {
+      "sentence": "Please ___ enough time for the trip.",
+      "answer": "allow",
+      "hint": "留出"
+    },
+    {
+      "sentence": "His parents ___ him to stay up late.",
+      "answer": "allow",
+      "hint": "允许"
+    },
+    {
+      "sentence": "Smoking is not ___ed here.",
+      "answer": "allow",
+      "hint": "允许"
+    }
+  ],
+  "review": [
+    "复述柜台递书的画面",
+    "记 al- 向 + low 许可",
+    "allow sb to do",
+    "区分 allow / let"
+  ],
+  "writeSample": "The library {{w}}s students to borrow ten books."
+}

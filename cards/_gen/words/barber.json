@@ -1,0 +1,204 @@
+{
+  "word": "barber",
+  "ipaUK": "ˈbɑːbə",
+  "ipaUS": "ˈbɑːrbər",
+  "pos": "n.",
+  "gloss": "理发师",
+  "skin": {
+    "name": "理发师",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "barb（胡须）+ -er（人）",
+    "origin": "专管胡须头发的人",
+    "sense": "画面里他正给客人修剪"
+  },
+  "scene": {
+    "main": "理发店里一位理发师站在椅后，正为坐着的男士修剪头发，墙上一面大镜子照着两人",
+    "sub": "专管胡须头发的人",
+    "template": "barber",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "barber",
+      "p": "/ˈbɑːbə/",
+      "m": "理发师"
+    },
+    {
+      "pos": "n.",
+      "w": "haircut",
+      "p": "/ˈheəkʌt/",
+      "m": "理发"
+    },
+    {
+      "pos": "n.",
+      "w": "salon",
+      "p": "/ˈsælɒn/",
+      "m": "美发店"
+    },
+    {
+      "pos": "n.",
+      "w": "scissors",
+      "p": "/ˈsɪzəz/",
+      "m": "剪刀"
+    },
+    {
+      "pos": "n.",
+      "w": "comb",
+      "p": "/kəʊm/",
+      "m": "梳子"
+    },
+    {
+      "pos": "n.",
+      "w": "razor",
+      "p": "/ˈreɪzə/",
+      "m": "剃刀"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "barber shop",
+      "meaning": "理发店"
+    },
+    {
+      "pattern": "go to the barber",
+      "meaning": "去理发"
+    },
+    {
+      "pattern": "the barber cuts",
+      "meaning": "理发师修剪"
+    },
+    {
+      "pattern": "a barber's chair",
+      "meaning": "理发椅"
+    },
+    {
+      "pattern": "barber's pole",
+      "meaning": "理发店转筒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} cut his hair short.",
+      "cn": "理发师把他的头发剪短了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I go to the {{w}} every month.",
+      "cn": "我每个月去理发。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} shop is next to the bank.",
+      "cn": "理发店在银行旁边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} sharpened his scissors.",
+      "cn": "理发师磨了磨剪刀。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "barber 多为男士理发",
+      "text": "女士美发师常说 hairdresser。",
+      "wrong": "a barber for ladies 表女美发师",
+      "right": "a hairdresser"
+    },
+    {
+      "tip": "去理发说 go to the barber",
+      "text": "不说 cut hair。",
+      "wrong": "I will cut my hair at the barber 表让别人剪",
+      "right": "I will have my hair cut"
+    },
+    {
+      "tip": "barber 是人是店的一部分",
+      "text": "店说 barber shop。",
+      "wrong": "go to the barber shop 指店",
+      "right": "go to the barber"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "barber",
+        "理发师",
+        "go to the barber"
+      ],
+      [
+        "hairdresser",
+        "美发师",
+        "a good hairdresser"
+      ],
+      [
+        "haircut",
+        "理发",
+        "get a haircut"
+      ],
+      [
+        "salon",
+        "美发店",
+        "a hair salon"
+      ],
+      [
+        "stylist",
+        "造型师",
+        "a hair stylist"
+      ]
+    ],
+    "chant": "理发师 barber，美发师 hairdresser，理发 haircut，美发店 salon。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ cut his hair short.",
+      "answer": "barber",
+      "hint": "理发师"
+    },
+    {
+      "sentence": "I go to the ___ every month.",
+      "answer": "barber",
+      "hint": "理发师"
+    },
+    {
+      "sentence": "The ___ shop is next to the bank.",
+      "answer": "barber",
+      "hint": "理发"
+    },
+    {
+      "sentence": "The ___ sharpened his scissors.",
+      "answer": "barber",
+      "hint": "理发师"
+    },
+    {
+      "sentence": "He waited in the ___ chair.",
+      "answer": "barber",
+      "hint": "理发"
+    }
+  ],
+  "review": [
+    "复述镜前修剪头发的画面",
+    "记 barb 胡须 + er 人",
+    "go to the barber",
+    "区分 barber / hairdresser"
+  ],
+  "writeSample": "The {{w}} cut his hair short."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "bench",
+  "ipaUK": "bentʃ",
+  "ipaUS": "bentʃ",
+  "pos": "n.",
+  "gloss": "长凳 · 长椅",
+  "skin": {
+    "name": "长凳",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bench < bank（长条）",
+    "origin": "一条能坐几个人的板",
+    "sense": "画面里两人坐在湖边聊着"
+  },
+  "scene": {
+    "main": "湖边长椅上并肩坐着两个人，正聊得起劲，身后是平静的湖水和远处的山",
+    "sub": "能坐几个人的那条板",
+    "template": "bench",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bench",
+      "p": "/bentʃ/",
+      "m": "长凳"
+    },
+    {
+      "pos": "n.",
+      "w": "chair",
+      "p": "/tʃeə/",
+      "m": "椅子"
+    },
+    {
+      "pos": "n.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "座位"
+    },
+    {
+      "pos": "n.",
+      "w": "stool",
+      "p": "/stuːl/",
+      "m": "凳子"
+    },
+    {
+      "pos": "n.",
+      "w": "sofa",
+      "p": "/ˈsəʊfə/",
+      "m": "沙发"
+    },
+    {
+      "pos": "n.",
+      "w": "park",
+      "p": "/pɑːk/",
+      "m": "公园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sit on a bench",
+      "meaning": "坐在长椅上"
+    },
+    {
+      "pattern": "park bench",
+      "meaning": "公园长椅"
+    },
+    {
+      "pattern": "a wooden bench",
+      "meaning": "木长椅"
+    },
+    {
+      "pattern": "bench by the lake",
+      "meaning": "湖边长椅"
+    },
+    {
+      "pattern": "work bench",
+      "meaning": "工作台"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sat on a {{w}} beside the lake.",
+      "cn": "他们坐在湖边的长椅上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is a wooden {{w}} under the tree.",
+      "cn": "树下有一条木长椅。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We rested on a park {{w}}.",
+      "cn": "我们在公园长椅上歇脚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "An old man fed the birds from his {{w}}.",
+      "cn": "一位老人坐在长椅上喂鸟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "bench 是长凳",
+      "text": "单人椅是 chair。",
+      "wrong": "a bench for one 表单人椅",
+      "right": "a chair"
+    },
+    {
+      "tip": "介词用 on",
+      "text": "坐在长椅上用 on。",
+      "wrong": "sit in the bench",
+      "right": "sit on the bench"
+    },
+    {
+      "tip": "bench 也指工作台",
+      "text": "木工台也说 bench。",
+      "wrong": "a work chair 表工作台",
+      "right": "a work bench"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bench",
+        "长凳",
+        "sit on a bench"
+      ],
+      [
+        "chair",
+        "椅子",
+        "sit on a chair"
+      ],
+      [
+        "stool",
+        "凳子",
+        "a kitchen stool"
+      ],
+      [
+        "sofa",
+        "沙发",
+        "a soft sofa"
+      ],
+      [
+        "seat",
+        "座位",
+        "a window seat"
+      ]
+    ],
+    "chant": "长凳 bench，椅子 chair，凳子 stool，沙发 sofa。"
+  },
+  "fills": [
+    {
+      "sentence": "They sat on a ___ beside the lake.",
+      "answer": "bench",
+      "hint": "长椅"
+    },
+    {
+      "sentence": "There is a wooden ___ under the tree.",
+      "answer": "bench",
+      "hint": "长椅"
+    },
+    {
+      "sentence": "We rested on a park ___.",
+      "answer": "bench",
+      "hint": "长椅"
+    },
+    {
+      "sentence": "An old man fed the birds from his ___.",
+      "answer": "bench",
+      "hint": "长椅"
+    },
+    {
+      "sentence": "He painted the old ___ green.",
+      "answer": "bench",
+      "hint": "长椅"
+    }
+  ],
+  "review": [
+    "复述湖边长椅聊天的画面",
+    "记 bench 长板",
+    "介词用 on",
+    "区分 bench / chair"
+  ],
+  "writeSample": "They sat on a {{w}} beside the lake."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "among",
+  "ipaUK": "əˈmʌŋ",
+  "ipaUS": "əˈmʌŋ",
+  "pos": "prep.",
+  "gloss": "在…中间 · 在…之中",
+  "skin": {
+    "name": "在…中间",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ mong（人群）",
+    "origin": "夹在一群里面",
+    "sense": "画面里她站在花丛当中"
+  },
+  "scene": {
+    "main": "向日葵花田里，一个小女孩被高高的花茎围在中间，阳光照在明黄的花瓣上",
+    "sub": "夹在一群里面",
+    "template": "among",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "among",
+      "p": "/əˈmʌŋ/",
+      "m": "在…中间"
+    },
+    {
+      "pos": "prep.",
+      "w": "between",
+      "p": "/bɪˈtwiːn/",
+      "m": "在两者之间"
+    },
+    {
+      "pos": "n.",
+      "w": "crowd",
+      "p": "/kraʊd/",
+      "m": "人群"
+    },
+    {
+      "pos": "n.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "群体"
+    },
+    {
+      "pos": "prep.",
+      "w": "within",
+      "p": "/wɪˈðɪn/",
+      "m": "在…之内"
+    },
+    {
+      "pos": "adj.",
+      "w": "middle",
+      "p": "/ˈmɪdl/",
+      "m": "中间的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "among the crowd",
+      "meaning": "在人群中"
+    },
+    {
+      "pattern": "among others",
+      "meaning": "其中包括"
+    },
+    {
+      "pattern": "among the best",
+      "meaning": "属于最好的"
+    },
+    {
+      "pattern": "divide among",
+      "meaning": "在…之间分配"
+    },
+    {
+      "pattern": "among friends",
+      "meaning": "在朋友中间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She stood {{w}} the tall sunflowers.",
+      "cn": "她站在高高的向日葵中间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is popular {{w}} his classmates.",
+      "cn": "他在同学中很受欢迎。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The money was divided {{w}} the five workers.",
+      "cn": "这笔钱在五名工人之间分配。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} the best students in our class.",
+      "cn": "她是我们班最好的学生之一。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "among 用于三者以上",
+      "text": "两者之间用 between。",
+      "wrong": "among the two boys",
+      "right": "between the two boys"
+    },
+    {
+      "tip": "后接复数或集合名词",
+      "text": "不接单数可数名词。",
+      "wrong": "among a crowd",
+      "right": "among the crowd"
+    },
+    {
+      "tip": "与 between 分工",
+      "text": "两者分配用 between。",
+      "wrong": "divide among the two",
+      "right": "divide between the two"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "among",
+        "在…中间(多者)",
+        "among the crowd"
+      ],
+      [
+        "between",
+        "在两者之间",
+        "between you and me"
+      ],
+      [
+        "in",
+        "在里面",
+        "in the room"
+      ],
+      [
+        "within",
+        "在…之内",
+        "within a week"
+      ],
+      [
+        "midst",
+        "当中(文语)",
+        "in the midst of"
+      ]
+    ],
+    "chant": "多者中间 among，两者之间 between，里面 in，之内 within。"
+  },
+  "fills": [
+    {
+      "sentence": "She stood ___ the tall sunflowers.",
+      "answer": "among",
+      "hint": "在中间"
+    },
+    {
+      "sentence": "He is popular ___ his classmates.",
+      "answer": "among",
+      "hint": "在…中"
+    },
+    {
+      "sentence": "The money was divided ___ the five workers.",
+      "answer": "among",
+      "hint": "分配"
+    },
+    {
+      "sentence": "She is ___ the best students in our class.",
+      "answer": "among",
+      "hint": "属于"
+    },
+    {
+      "sentence": "They talked quietly ___ themselves.",
+      "answer": "among",
+      "hint": "彼此之间"
+    }
+  ],
+  "review": [
+    "复述向日葵花田中的画面",
+    "记 a- 在 + mong 人群",
+    "among 用于三者以上",
+    "区分 among / between"
+  ],
+  "writeSample": "She stood {{w}} the tall sunflowers."
+}

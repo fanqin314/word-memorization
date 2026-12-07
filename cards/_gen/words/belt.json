@@ -1,0 +1,204 @@
+{
+  "word": "belt",
+  "ipaUK": "belt",
+  "ipaUS": "belt",
+  "pos": "n.",
+  "gloss": "腰带 · 皮带",
+  "skin": {
+    "name": "腰带",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "belt < balt（带）",
+    "origin": "绕腰一圈的那条",
+    "sense": "画面里他腰上系着一条宽皮带"
+  },
+  "scene": {
+    "main": "一个人的腰部特写，衬衫下摆塞进裤腰，一条深色皮带扣得整整齐齐",
+    "sub": "绕腰一圈的那条",
+    "template": "belt",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "belt",
+      "p": "/belt/",
+      "m": "腰带"
+    },
+    {
+      "pos": "n.",
+      "w": "strap",
+      "p": "/stræp/",
+      "m": "带子"
+    },
+    {
+      "pos": "n.",
+      "w": "buckle",
+      "p": "/ˈbʌkl/",
+      "m": "带扣"
+    },
+    {
+      "pos": "n.",
+      "w": "tie",
+      "p": "/taɪ/",
+      "m": "领带"
+    },
+    {
+      "pos": "n.",
+      "w": "waist",
+      "p": "/weɪst/",
+      "m": "腰"
+    },
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "箍带"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear a belt",
+      "meaning": "系腰带"
+    },
+    {
+      "pattern": "safety belt",
+      "meaning": "安全带"
+    },
+    {
+      "pattern": "tighten one's belt",
+      "meaning": "勒紧腰带节约"
+    },
+    {
+      "pattern": "seat belt",
+      "meaning": "座椅安全带"
+    },
+    {
+      "pattern": "belt buckle",
+      "meaning": "皮带扣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore a dark {{w}} with his trousers.",
+      "cn": "他在裤子外系了一条深色腰带。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please fasten your seat {{w}} before take-off.",
+      "cn": "起飞前请系好安全带。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is too tight after dinner.",
+      "cn": "饭后我的腰带太紧了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a leather {{w}} at the market.",
+      "cn": "她在市场上买了一条皮带。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "安全带是 seat belt",
+      "text": "也可说 safety belt。",
+      "wrong": "a sit belt",
+      "right": "a seat belt"
+    },
+    {
+      "tip": "\"勒紧腰带\"是习语",
+      "text": "tighten one's belt 表节约。",
+      "wrong": "loosen the belt 表节约",
+      "right": "tighten the belt"
+    },
+    {
+      "tip": "belt 与 waist 不同",
+      "text": "waist 是身体部位。",
+      "wrong": "a wide waist 表腰带宽",
+      "right": "a wide belt"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "belt",
+        "腰带",
+        "wear a belt"
+      ],
+      [
+        "strap",
+        "带子",
+        "a shoulder strap"
+      ],
+      [
+        "tie",
+        "领带",
+        "a silk tie"
+      ],
+      [
+        "buckle",
+        "带扣",
+        "a silver buckle"
+      ],
+      [
+        "band",
+        "箍带",
+        "a rubber band"
+      ]
+    ],
+    "chant": "腰带 belt，带子 strap，领带 tie，带扣 buckle。"
+  },
+  "fills": [
+    {
+      "sentence": "He wore a dark ___ with his trousers.",
+      "answer": "belt",
+      "hint": "腰带"
+    },
+    {
+      "sentence": "Please fasten your seat ___ before take-off.",
+      "answer": "belt",
+      "hint": "安全带"
+    },
+    {
+      "sentence": "My ___ is too tight after dinner.",
+      "answer": "belt",
+      "hint": "腰带"
+    },
+    {
+      "sentence": "She bought a leather ___ at the market.",
+      "answer": "belt",
+      "hint": "皮带"
+    },
+    {
+      "sentence": "He loosened his ___ and sat down.",
+      "answer": "belt",
+      "hint": "腰带"
+    }
+  ],
+  "review": [
+    "复述腰部皮带的特写画面",
+    "记 belt 带",
+    "安全带是 seat belt",
+    "区分 belt / waist"
+  ],
+  "writeSample": "He wore a dark {{w}} with his trousers."
+}

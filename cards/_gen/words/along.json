@@ -1,0 +1,204 @@
+{
+  "word": "along",
+  "ipaUK": "əˈlɒŋ",
+  "ipaUS": "əˈlɔːŋ",
+  "pos": "prep.",
+  "gloss": "沿着 · 顺着",
+  "skin": {
+    "name": "沿着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ long（长）",
+    "origin": "顺着那条长线走",
+    "sense": "画面里两人沿河岸向前"
+  },
+  "scene": {
+    "main": "河岸小路上，两个人一前一后沿着水边散步，对岸是层层山峦，水面平静",
+    "sub": "顺着那条长线走",
+    "template": "along",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "along",
+      "p": "/əˈlɒŋ/",
+      "m": "沿着"
+    },
+    {
+      "pos": "adj.",
+      "w": "long",
+      "p": "/lɒŋ/",
+      "m": "长的"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "v.",
+      "w": "lengthen",
+      "p": "/ˈleŋθən/",
+      "m": "加长"
+    },
+    {
+      "pos": "adv.",
+      "w": "alongside",
+      "p": "/əˌlɒŋˈsaɪd/",
+      "m": "在旁边"
+    },
+    {
+      "pos": "adj.",
+      "w": "long-term",
+      "p": "/ˌlɒŋˈtɜːm/",
+      "m": "长期的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "along the river",
+      "meaning": "沿着河"
+    },
+    {
+      "pattern": "walk along",
+      "meaning": "沿着…走"
+    },
+    {
+      "pattern": "along with",
+      "meaning": "与…一起"
+    },
+    {
+      "pattern": "get along with",
+      "meaning": "与…相处"
+    },
+    {
+      "pattern": "all along",
+      "meaning": "一直"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked {{w}} the river in the evening.",
+      "cn": "傍晚他们沿着河散步。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Trees are planted {{w}} the road.",
+      "cn": "道路两旁种着树。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I get {{w}} well with my classmates.",
+      "cn": "我和同学相处得很好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She brought her sister {{w}} with her.",
+      "cn": "她带着妹妹一起来了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "along 表沿着",
+      "text": "后面接路线名词。",
+      "wrong": "walk across the river 表沿着走",
+      "right": "walk along the river"
+    },
+    {
+      "tip": "get along with 表相处",
+      "text": "\"与…相处\"是固定搭配。",
+      "wrong": "get along to him",
+      "right": "get along with him"
+    },
+    {
+      "tip": "along with 表一起",
+      "text": "\"连同\"用 along with。",
+      "wrong": "along him",
+      "right": "along with him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "along",
+        "沿着",
+        "walk along the road"
+      ],
+      [
+        "across",
+        "横穿",
+        "walk across the road"
+      ],
+      [
+        "through",
+        "穿过",
+        "walk through the park"
+      ],
+      [
+        "beside",
+        "在旁边",
+        "sit beside me"
+      ],
+      [
+        "besides",
+        "除…之外",
+        "besides that"
+      ]
+    ],
+    "chant": "沿着 along，横穿 across，穿过 through，在旁边 beside。"
+  },
+  "fills": [
+    {
+      "sentence": "They walked ___ the river in the evening.",
+      "answer": "along",
+      "hint": "沿着"
+    },
+    {
+      "sentence": "Trees are planted ___ the road.",
+      "answer": "along",
+      "hint": "沿着"
+    },
+    {
+      "sentence": "I get ___ well with my classmates.",
+      "answer": "along",
+      "hint": "相处"
+    },
+    {
+      "sentence": "She brought her sister ___ with her.",
+      "answer": "along",
+      "hint": "一起"
+    },
+    {
+      "sentence": "We drove ___ the coast for hours.",
+      "answer": "along",
+      "hint": "沿着"
+    }
+  ],
+  "review": [
+    "复述沿河散步的画面",
+    "记 a- 在 + long 长",
+    "get along with 表相处",
+    "区分 along / across"
+  ],
+  "writeSample": "They walked {{w}} the river in the evening."
+}

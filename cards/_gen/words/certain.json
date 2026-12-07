@@ -1,0 +1,204 @@
+{
+  "word": "certain",
+  "ipaUK": "ˈsɜːtn",
+  "ipaUS": "ˈsɜːrtn",
+  "pos": "adj.",
+  "gloss": "确定的 · 某个",
+  "skin": {
+    "name": "确定的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "cert（确定）+ -ain",
+    "origin": "心里已经拿稳了",
+    "sense": "画面里孩子指着柜子说就是这个"
+  },
+  "scene": {
+    "main": "客厅里一个孩子站直身子，抬手指着靠墙的木柜，脸上是拿准了的神情",
+    "sub": "心里已经拿稳了",
+    "template": "certain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "certain",
+      "p": "/ˈsɜːtn/",
+      "m": "确定的"
+    },
+    {
+      "pos": "adv.",
+      "w": "certainly",
+      "p": "/ˈsɜːtnli/",
+      "m": "当然"
+    },
+    {
+      "pos": "n.",
+      "w": "certainty",
+      "p": "/ˈsɜːtnti/",
+      "m": "确定性"
+    },
+    {
+      "pos": "adj.",
+      "w": "uncertain",
+      "p": "/ʌnˈsɜːtn/",
+      "m": "不确定的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sure",
+      "p": "/ʃʊə/",
+      "m": "确信的"
+    },
+    {
+      "pos": "n.",
+      "w": "doubt",
+      "p": "/daʊt/",
+      "m": "怀疑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be certain of",
+      "meaning": "确信"
+    },
+    {
+      "pattern": "for certain",
+      "meaning": "肯定地"
+    },
+    {
+      "pattern": "a certain person",
+      "meaning": "某个人"
+    },
+    {
+      "pattern": "make certain",
+      "meaning": "弄清楚"
+    },
+    {
+      "pattern": "certain to do",
+      "meaning": "必定做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} that the key is in the drawer.",
+      "cn": "我确定钥匙在抽屉里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is {{w}} to pass the exam.",
+      "cn": "他一定能通过考试。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}} about the time?",
+      "cn": "你确定时间吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} friend of mine lives here.",
+      "cn": "我的一位朋友住在这里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be certain of / that",
+      "text": "确信用 of 或从句。",
+      "wrong": "be certain to the answer",
+      "right": "be certain of the answer"
+    },
+    {
+      "tip": "certain 也表\"某个\"",
+      "text": "a certain man 指\"某人\"。",
+      "wrong": "a certainly man",
+      "right": "a certain man"
+    },
+    {
+      "tip": "副词是 certainly",
+      "text": "certain 是形容词。",
+      "wrong": "He certain will come",
+      "right": "He certainly will come"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "certain",
+        "确定的",
+        "be certain of"
+      ],
+      [
+        "sure",
+        "确信的",
+        "be sure about"
+      ],
+      [
+        "confident",
+        "有信心的",
+        "confident of winning"
+      ],
+      [
+        "uncertain",
+        "不确定的",
+        "uncertain about it"
+      ],
+      [
+        "exact",
+        "准确的",
+        "the exact time"
+      ]
+    ],
+    "chant": "确定 certain，确信 sure，有信心 confident，不确定 uncertain。"
+  },
+  "fills": [
+    {
+      "sentence": "I am ___ that the key is in the drawer.",
+      "answer": "certain",
+      "hint": "确定"
+    },
+    {
+      "sentence": "He is ___ to pass the exam.",
+      "answer": "certain",
+      "hint": "必定"
+    },
+    {
+      "sentence": "Are you ___ about the time?",
+      "answer": "certain",
+      "hint": "确定"
+    },
+    {
+      "sentence": "A ___ friend of mine lives here.",
+      "answer": "certain",
+      "hint": "某个"
+    },
+    {
+      "sentence": "She felt ___ that she was right.",
+      "answer": "certain",
+      "hint": "确定"
+    }
+  ],
+  "review": [
+    "复述孩子指柜子的画面",
+    "记 cert 确定 + ain",
+    "be certain of",
+    "区分 certain / sure"
+  ],
+  "writeSample": "I am {{w}} that the key is in the drawer."
+}

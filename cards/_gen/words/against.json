@@ -1,0 +1,204 @@
+{
+  "word": "against",
+  "ipaUK": "əˈɡenst",
+  "ipaUS": "əˈɡenst",
+  "pos": "prep.",
+  "gloss": "反对 · 对抗",
+  "skin": {
+    "name": "反对",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "again（对着）+ -st",
+    "origin": "面对面顶上去",
+    "sense": "画面里两队人使劲对着拉"
+  },
+  "scene": {
+    "main": "草地上两队人正拔河，绳子绷得笔直，双方身体后倾，远处湖面停着几条白色帆船",
+    "sub": "面对面顶上去",
+    "template": "against",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "against",
+      "p": "/əˈɡenst/",
+      "m": "反对"
+    },
+    {
+      "pos": "prep.",
+      "w": "again",
+      "p": "/əˈɡen/",
+      "m": "再"
+    },
+    {
+      "pos": "n.",
+      "w": "opposition",
+      "p": "/ˌɒpəˈzɪʃn/",
+      "m": "反对"
+    },
+    {
+      "pos": "v.",
+      "w": "oppose",
+      "p": "/əˈpəʊz/",
+      "m": "反对"
+    },
+    {
+      "pos": "adj.",
+      "w": "opposite",
+      "p": "/ˈɒpəzɪt/",
+      "m": "相反的"
+    },
+    {
+      "pos": "n.",
+      "w": "rival",
+      "p": "/ˈraɪvl/",
+      "m": "对手"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "against the rules",
+      "meaning": "违反规则"
+    },
+    {
+      "pattern": "fight against",
+      "meaning": "与…斗争"
+    },
+    {
+      "pattern": "lean against",
+      "meaning": "靠着"
+    },
+    {
+      "pattern": "against one's will",
+      "meaning": "违背意愿"
+    },
+    {
+      "pattern": "vote against",
+      "meaning": "投票反对"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two teams pulled {{w}} each other on the grass.",
+      "cn": "两队在草地上互相对拉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must fight {{w}} pollution together.",
+      "cn": "我们必须共同对抗污染。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} the school rules.",
+      "cn": "这违反校规。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He leaned {{w}} the wall and waited.",
+      "cn": "他靠着墙等。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "against 是介词",
+      "text": "后面必须跟名词或代词。",
+      "wrong": "He against the plan",
+      "right": "He is against the plan"
+    },
+    {
+      "tip": "lean against 表靠",
+      "text": "\"靠在…上\"用 lean against。",
+      "wrong": "lean on the wall 表靠墙站",
+      "right": "lean against the wall"
+    },
+    {
+      "tip": "反对的动词是 oppose",
+      "text": "oppose 直接带宾语。",
+      "wrong": "oppose against the plan",
+      "right": "oppose the plan"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "against",
+        "反对",
+        "be against the plan"
+      ],
+      [
+        "oppose",
+        "反对(动词)",
+        "oppose the plan"
+      ],
+      [
+        "for",
+        "支持",
+        "be for the plan"
+      ],
+      [
+        "with",
+        "和…一起",
+        "go with us"
+      ],
+      [
+        "toward",
+        "朝向",
+        "walk toward the door"
+      ]
+    ],
+    "chant": "反对 against，反对 oppose，支持 for，一起 with。"
+  },
+  "fills": [
+    {
+      "sentence": "Two teams pulled ___ each other on the grass.",
+      "answer": "against",
+      "hint": "对着"
+    },
+    {
+      "sentence": "We must fight ___ pollution together.",
+      "answer": "against",
+      "hint": "对抗"
+    },
+    {
+      "sentence": "It is ___ the school rules.",
+      "answer": "against",
+      "hint": "违反"
+    },
+    {
+      "sentence": "He leaned ___ the wall and waited.",
+      "answer": "against",
+      "hint": "靠着"
+    },
+    {
+      "sentence": "She voted ___ the new plan.",
+      "answer": "against",
+      "hint": "反对"
+    }
+  ],
+  "review": [
+    "复述草地拔河的画面",
+    "记 again 对着 + st",
+    "be against 表反对",
+    "区分 against / oppose"
+  ],
+  "writeSample": "Two teams pulled {{w}} each other on the grass."
+}

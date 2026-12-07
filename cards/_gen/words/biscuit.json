@@ -1,0 +1,204 @@
+{
+  "word": "biscuit",
+  "ipaUK": "ˈbɪskɪt",
+  "ipaUS": "ˈbɪskɪt",
+  "pos": "n.",
+  "gloss": "饼干",
+  "skin": {
+    "name": "饼干",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bis（两次）+ cuit（烤）",
+    "origin": "烤过两遍的薄饼",
+    "sense": "画面里手从碗里拿起一块"
+  },
+  "scene": {
+    "main": "桌上放着一只蓝花碗，里头码着几块圆饼干，一只手正拿起一块，旁边摆着茶杯和格纹布",
+    "sub": "烤过两遍的薄饼",
+    "template": "biscuit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "biscuit",
+      "p": "/ˈbɪskɪt/",
+      "m": "饼干(英)"
+    },
+    {
+      "pos": "n.",
+      "w": "cookie",
+      "p": "/ˈkʊki/",
+      "m": "饼干(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "cracker",
+      "p": "/ˈkrækə/",
+      "m": "苏打饼干"
+    },
+    {
+      "pos": "n.",
+      "w": "cake",
+      "p": "/keɪk/",
+      "m": "蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "snack",
+      "p": "/snæk/",
+      "m": "零食"
+    },
+    {
+      "pos": "n.",
+      "w": "tea",
+      "p": "/tiː/",
+      "m": "茶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a packet of biscuits",
+      "meaning": "一包饼干"
+    },
+    {
+      "pattern": "chocolate biscuit",
+      "meaning": "巧克力饼干"
+    },
+    {
+      "pattern": "dunk a biscuit",
+      "meaning": "蘸饼干"
+    },
+    {
+      "pattern": "biscuits and tea",
+      "meaning": "饼干配茶"
+    },
+    {
+      "pattern": "take a biscuit",
+      "meaning": "拿一块饼干"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took a {{w}} from the blue bowl.",
+      "cn": "他从蓝碗里拿了一块饼干。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had tea and {{w}}s in the garden.",
+      "cn": "我们在园子里喝茶吃饼干。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She bought two packets of {{w}}s.",
+      "cn": "她买了两包饼干。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}}s are still warm from the oven.",
+      "cn": "这些饼干刚从烤箱拿出来还热着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 biscuit，美式 cookie",
+      "text": "美国 cookie 更常用。",
+      "wrong": "a biscuit in New York 指饼干",
+      "right": "a cookie in New York"
+    },
+    {
+      "tip": "可数名词",
+      "text": "一块说 a biscuit。",
+      "wrong": "a piece of biscuit 表一块",
+      "right": "a biscuit"
+    },
+    {
+      "tip": "复数加 s",
+      "text": "biscuits。",
+      "wrong": "biscuities",
+      "right": "biscuits"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "biscuit",
+        "饼干(英)",
+        "a packet of biscuits"
+      ],
+      [
+        "cookie",
+        "饼干(美)",
+        "a chocolate cookie"
+      ],
+      [
+        "cracker",
+        "苏打饼干",
+        "cheese crackers"
+      ],
+      [
+        "cake",
+        "蛋糕",
+        "a birthday cake"
+      ],
+      [
+        "snack",
+        "零食",
+        "a quick snack"
+      ]
+    ],
+    "chant": "饼干 biscuit，美式 cookie，苏打饼 cracker，蛋糕 cake。"
+  },
+  "fills": [
+    {
+      "sentence": "He took a ___ from the blue bowl.",
+      "answer": "biscuit",
+      "hint": "饼干"
+    },
+    {
+      "sentence": "We had tea and ___s in the garden.",
+      "answer": "biscuit",
+      "hint": "饼干"
+    },
+    {
+      "sentence": "She bought two packets of ___s.",
+      "answer": "biscuit",
+      "hint": "饼干"
+    },
+    {
+      "sentence": "These ___s are still warm from the oven.",
+      "answer": "biscuit",
+      "hint": "饼干"
+    },
+    {
+      "sentence": "He dipped a ___ into his tea.",
+      "answer": "biscuit",
+      "hint": "饼干"
+    }
+  ],
+  "review": [
+    "复述碗里拿饼干的画面",
+    "记 bis 两次 + cuit 烤",
+    "英式 biscuit 美式 cookie",
+    "区分 biscuit / cake"
+  ],
+  "writeSample": "He took a {{w}} from the blue bowl."
+}

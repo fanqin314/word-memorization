@@ -1,0 +1,204 @@
+{
+  "word": "awake",
+  "ipaUK": "əˈweɪk",
+  "ipaUS": "əˈweɪk",
+  "pos": "adj.",
+  "gloss": "醒着的 · 未睡的",
+  "skin": {
+    "name": "醒着的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ wake（醒）",
+    "origin": "已经睁着眼了",
+    "sense": "画面里他半夜睁着眼睛"
+  },
+  "scene": {
+    "main": "夜里一个人躺在床上睁着眼睛望着天花板，被子盖到胸口，窗外挂着一轮圆月",
+    "sub": "已经睁着眼了",
+    "template": "awake",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "awake",
+      "p": "/əˈweɪk/",
+      "m": "醒着的"
+    },
+    {
+      "pos": "v.",
+      "w": "wake",
+      "p": "/weɪk/",
+      "m": "醒来"
+    },
+    {
+      "pos": "adj.",
+      "w": "asleep",
+      "p": "/əˈsliːp/",
+      "m": "睡着的"
+    },
+    {
+      "pos": "adj.",
+      "w": "alert",
+      "p": "/əˈlɜːt/",
+      "m": "警觉的"
+    },
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "起身"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "stay awake",
+      "meaning": "保持清醒"
+    },
+    {
+      "pattern": "wide awake",
+      "meaning": "完全清醒"
+    },
+    {
+      "pattern": "keep sb awake",
+      "meaning": "使某人睡不着"
+    },
+    {
+      "pattern": "be awake all night",
+      "meaning": "整夜未眠"
+    },
+    {
+      "pattern": "awake at night",
+      "meaning": "夜里醒着"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lay {{w}} until the moon rose.",
+      "cn": "他躺着直到月亮升起还没睡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Coffee keeps me {{w}} at night.",
+      "cn": "咖啡让我夜里睡不着。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I was still {{w}} at two in the morning.",
+      "cn": "凌晨两点我还醒着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The noise kept the baby {{w}}.",
+      "cn": "噪音让婴儿一直醒着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "awake 多作表语",
+      "text": "定语用 waking 或直接说 a person who is awake。",
+      "wrong": "an awake child",
+      "right": "a child who is awake"
+    },
+    {
+      "tip": "\"醒来\"用 wake up",
+      "text": "不说 awake up。",
+      "wrong": "awake up at six",
+      "right": "wake up at six"
+    },
+    {
+      "tip": "过去式是 awoke",
+      "text": "wake 的过去式为 woke。",
+      "wrong": "He waked early",
+      "right": "He woke early"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "awake",
+        "醒着的",
+        "stay awake"
+      ],
+      [
+        "asleep",
+        "睡着的",
+        "fast asleep"
+      ],
+      [
+        "alert",
+        "警觉的",
+        "stay alert"
+      ],
+      [
+        "wake",
+        "醒来",
+        "wake up"
+      ],
+      [
+        "rise",
+        "起身",
+        "rise early"
+      ]
+    ],
+    "chant": "醒着 awake，睡着 asleep，警觉 alert，醒来 wake。"
+  },
+  "fills": [
+    {
+      "sentence": "He lay ___ until the moon rose.",
+      "answer": "awake",
+      "hint": "醒着"
+    },
+    {
+      "sentence": "Coffee keeps me ___ at night.",
+      "answer": "awake",
+      "hint": "睡不着"
+    },
+    {
+      "sentence": "I was still ___ at two in the morning.",
+      "answer": "awake",
+      "hint": "醒着"
+    },
+    {
+      "sentence": "The noise kept the baby ___.",
+      "answer": "awake",
+      "hint": "醒着"
+    },
+    {
+      "sentence": "She stayed ___ all night long.",
+      "answer": "awake",
+      "hint": "清醒"
+    }
+  ],
+  "review": [
+    "复述半夜睁眼看天花板的画面",
+    "记 a- 在 + wake 醒",
+    "awake 多作表语",
+    "区分 awake / asleep"
+  ],
+  "writeSample": "He lay {{w}} until the moon rose."
+}

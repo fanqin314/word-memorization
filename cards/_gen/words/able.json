@@ -1,0 +1,204 @@
+{
+  "word": "able",
+  "ipaUK": "ˈeɪbl",
+  "ipaUS": "ˈeɪbl",
+  "pos": "adj.",
+  "gloss": "能够 · 有能力的",
+  "skin": {
+    "name": "能够的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "able < hab（握持）",
+    "origin": "手里握得住就办得到",
+    "sense": "画面里她水中自如游动"
+  },
+  "scene": {
+    "main": "泳池边，一位穿泳衣的女子正游在水中，另一位坐在池沿为她鼓劲，阳光落在水面上一片碎金",
+    "sub": "握得住的本事",
+    "template": "able",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "able",
+      "p": "/ˈeɪbl/",
+      "m": "能够的"
+    },
+    {
+      "pos": "n.",
+      "w": "ability",
+      "p": "/əˈbɪləti/",
+      "m": "能力"
+    },
+    {
+      "pos": "v.",
+      "w": "enable",
+      "p": "/ɪˈneɪbl/",
+      "m": "使能够"
+    },
+    {
+      "pos": "adj.",
+      "w": "unable",
+      "p": "/ʌnˈeɪbl/",
+      "m": "不能的"
+    },
+    {
+      "pos": "adv.",
+      "w": "ably",
+      "p": "/ˈeɪbli/",
+      "m": "能干地"
+    },
+    {
+      "pos": "n.",
+      "w": "enablement",
+      "p": "/ɪˈneɪblmənt/",
+      "m": "赋能"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be able to do",
+      "meaning": "能够做"
+    },
+    {
+      "pattern": "able-bodied",
+      "meaning": "体格健全的"
+    },
+    {
+      "pattern": "fully able",
+      "meaning": "完全能够"
+    },
+    {
+      "pattern": "able student",
+      "meaning": "有能力的学生"
+    },
+    {
+      "pattern": "be able to swim",
+      "meaning": "会游泳"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} to swim across the pool.",
+      "cn": "她能游过整个泳池。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We are {{w}} to finish the work today.",
+      "cn": "我们今天能完成这项工作。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Will you be {{w}} to come tomorrow?",
+      "cn": "你明天能来吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}} to solve the problem alone.",
+      "cn": "他能独自解决这个问题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "后接动词原形",
+      "text": "be able to 后不加 ing。",
+      "wrong": "he is able to swimming",
+      "right": "he is able to swim"
+    },
+    {
+      "tip": "不与 can 连用",
+      "text": "can 与 be able to 二选一。",
+      "wrong": "he can be able to swim",
+      "right": "he is able to swim"
+    },
+    {
+      "tip": "比较级用 better able",
+      "text": "\"更能够\"说 better able。",
+      "wrong": "more able to help",
+      "right": "better able to help"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "able",
+        "能够的",
+        "be able to"
+      ],
+      [
+        "capable",
+        "有能力的",
+        "be capable of"
+      ],
+      [
+        "skilled",
+        "熟练的",
+        "a skilled worker"
+      ],
+      [
+        "competent",
+        "胜任的",
+        "competent for the job"
+      ],
+      [
+        "qualified",
+        "合格的",
+        "qualified to teach"
+      ]
+    ],
+    "chant": "能够 able，胜任 capable，熟练 skilled，合格 qualified。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ to swim across the pool.",
+      "answer": "able",
+      "hint": "能够"
+    },
+    {
+      "sentence": "We are ___ to finish the work today.",
+      "answer": "able",
+      "hint": "能够"
+    },
+    {
+      "sentence": "Will you be ___ to come tomorrow?",
+      "answer": "able",
+      "hint": "能够"
+    },
+    {
+      "sentence": "He was ___ to solve the problem alone.",
+      "answer": "able",
+      "hint": "能够"
+    },
+    {
+      "sentence": "She is ___ to speak three languages.",
+      "answer": "able",
+      "hint": "能够"
+    }
+  ],
+  "review": [
+    "复述泳池游泳的画面",
+    "记 able 握得住",
+    "be able to do",
+    "区分 able / capable"
+  ],
+  "writeSample": "She is {{w}} to swim across the pool."
+}

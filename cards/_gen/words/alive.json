@@ -1,0 +1,204 @@
+{
+  "word": "alive",
+  "ipaUK": "əˈlaɪv",
+  "ipaUS": "əˈlaɪv",
+  "pos": "adj.",
+  "gloss": "活着的 · 有生气的",
+  "skin": {
+    "name": "活着的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ live（活）",
+    "origin": "还在活着",
+    "sense": "画面里那盆绿植长得正旺"
+  },
+  "scene": {
+    "main": "窗台上一只陶土花盆里长着茂盛的绿植，叶片挺立，地上散落几片黄叶，阳光透窗照进来",
+    "sub": "还在活着",
+    "template": "alive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    },
+    {
+      "pos": "v.",
+      "w": "live",
+      "p": "/lɪv/",
+      "m": "生活"
+    },
+    {
+      "pos": "adj.",
+      "w": "living",
+      "p": "/ˈlɪvɪŋ/",
+      "m": "活着的"
+    },
+    {
+      "pos": "n.",
+      "w": "life",
+      "p": "/laɪf/",
+      "m": "生命"
+    },
+    {
+      "pos": "adj.",
+      "w": "dead",
+      "p": "/ded/",
+      "m": "死的"
+    },
+    {
+      "pos": "n.",
+      "w": "survival",
+      "p": "/səˈvaɪvl/",
+      "m": "生存"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "stay alive",
+      "meaning": "活着"
+    },
+    {
+      "pattern": "come alive",
+      "meaning": "活跃起来"
+    },
+    {
+      "pattern": "keep alive",
+      "meaning": "使存活"
+    },
+    {
+      "pattern": "alive with",
+      "meaning": "充满"
+    },
+    {
+      "pattern": "be alive to",
+      "meaning": "意识到"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plant is still {{w}} after the cold winter.",
+      "cn": "这株植物熬过寒冬还活着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Music makes the whole city come {{w}}.",
+      "cn": "音乐让整座城市活起来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They found the lost dog {{w}} in the woods.",
+      "cn": "他们在树林里找到走失的狗还活着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lake is {{w}} with fish.",
+      "cn": "这湖里满是鱼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "alive 作表语",
+      "text": "不能放在名词前，定语用 living。",
+      "wrong": "an alive plant",
+      "right": "a living plant"
+    },
+    {
+      "tip": "重音在后",
+      "text": "读音 a-LIVE。",
+      "wrong": "A-live",
+      "right": "a-LIVE"
+    },
+    {
+      "tip": "come alive 表活跃",
+      "text": "\"活起来\"用 come alive。",
+      "wrong": "become living",
+      "right": "come alive"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "alive",
+        "活着的(表语)",
+        "stay alive"
+      ],
+      [
+        "living",
+        "活着的(定语)",
+        "a living language"
+      ],
+      [
+        "live",
+        "现场的",
+        "a live show"
+      ],
+      [
+        "dead",
+        "死的",
+        "a dead tree"
+      ],
+      [
+        "lively",
+        "活泼的",
+        "a lively girl"
+      ]
+    ],
+    "chant": "活着 alive 作表语，定语 living，现场 live，死后 dead。"
+  },
+  "fills": [
+    {
+      "sentence": "The plant is still ___ after the cold winter.",
+      "answer": "alive",
+      "hint": "活着"
+    },
+    {
+      "sentence": "Music makes the whole city come ___.",
+      "answer": "alive",
+      "hint": "活跃"
+    },
+    {
+      "sentence": "They found the lost dog ___ in the woods.",
+      "answer": "alive",
+      "hint": "活着"
+    },
+    {
+      "sentence": "The lake is ___ with fish.",
+      "answer": "alive",
+      "hint": "充满"
+    },
+    {
+      "sentence": "He is lucky to be ___ after the crash.",
+      "answer": "alive",
+      "hint": "活着"
+    }
+  ],
+  "review": [
+    "复述窗台绿植的画面",
+    "记 a- 在 + live 活",
+    "alive 只能作表语",
+    "区分 alive / living"
+  ],
+  "writeSample": "The plant is still {{w}} after the cold winter."
+}

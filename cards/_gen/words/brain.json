@@ -1,0 +1,204 @@
+{
+  "word": "brain",
+  "ipaUK": "breɪn",
+  "ipaUS": "breɪn",
+  "pos": "n.",
+  "gloss": "大脑 · 头脑",
+  "skin": {
+    "name": "大脑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "brain < brag（脑）",
+    "origin": "装在头骨里的那一团",
+    "sense": "画面里她对照模型研究它"
+  },
+  "scene": {
+    "main": "实验室里一位女子站在台前，手里托着一个大脑模型，旁边摆着头骨模型和玻璃器皿",
+    "sub": "装在头骨里的那一团",
+    "template": "brain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "brain",
+      "p": "/breɪn/",
+      "m": "大脑"
+    },
+    {
+      "pos": "n.",
+      "w": "mind",
+      "p": "/maɪnd/",
+      "m": "心智"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想法"
+    },
+    {
+      "pos": "n.",
+      "w": "memory",
+      "p": "/ˈmeməri/",
+      "m": "记忆"
+    },
+    {
+      "pos": "adj.",
+      "w": "mental",
+      "p": "/ˈmentl/",
+      "m": "精神的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the human brain",
+      "meaning": "人脑"
+    },
+    {
+      "pattern": "brain power",
+      "meaning": "脑力"
+    },
+    {
+      "pattern": "brain drain",
+      "meaning": "人才流失"
+    },
+    {
+      "pattern": "use your brain",
+      "meaning": "动脑筋"
+    },
+    {
+      "pattern": "brain injury",
+      "meaning": "脑损伤"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held a model of the {{w}} in her hands.",
+      "cn": "她手里托着一个大脑模型。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading is good exercise for the {{w}}.",
+      "cn": "阅读对大脑是很好的锻炼。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Use your {{w}} before you answer.",
+      "cn": "回答前先动动脑筋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} needs oxygen to work well.",
+      "cn": "大脑需要氧气才能好好工作。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "brain 是器官",
+      "text": "\"心思\"常说 mind。",
+      "wrong": "in my brain 表心里想",
+      "right": "in my mind"
+    },
+    {
+      "tip": "brain 与 head 不同",
+      "text": "head 是整个头。",
+      "wrong": "a pain in the brain 表头痛",
+      "right": "a headache"
+    },
+    {
+      "tip": "brain 可数",
+      "text": "the brain，brains 表多个脑。",
+      "wrong": "much brain 表脑子好",
+      "right": "a good brain"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "brain",
+        "大脑",
+        "the human brain"
+      ],
+      [
+        "mind",
+        "心智",
+        "change your mind"
+      ],
+      [
+        "head",
+        "头",
+        "nod your head"
+      ],
+      [
+        "memory",
+        "记忆",
+        "a good memory"
+      ],
+      [
+        "thought",
+        "想法",
+        "a deep thought"
+      ]
+    ],
+    "chant": "大脑 brain，心智 mind，头 head，记忆 memory。"
+  },
+  "fills": [
+    {
+      "sentence": "She held a model of the ___ in her hands.",
+      "answer": "brain",
+      "hint": "大脑"
+    },
+    {
+      "sentence": "Reading is good exercise for the ___.",
+      "answer": "brain",
+      "hint": "大脑"
+    },
+    {
+      "sentence": "Use your ___ before you answer.",
+      "answer": "brain",
+      "hint": "脑筋"
+    },
+    {
+      "sentence": "The ___ needs oxygen to work well.",
+      "answer": "brain",
+      "hint": "大脑"
+    },
+    {
+      "sentence": "He studies how the ___ remembers faces.",
+      "answer": "brain",
+      "hint": "大脑"
+    }
+  ],
+  "review": [
+    "复述托着大脑模型的画面",
+    "记 brain 脑",
+    "\"心思\"用 mind",
+    "区分 brain / mind"
+  ],
+  "writeSample": "She held a model of the {{w}} in her hands."
+}

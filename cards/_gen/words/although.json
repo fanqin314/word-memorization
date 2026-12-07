@@ -1,0 +1,204 @@
+{
+  "word": "although",
+  "ipaUK": "ɔːlˈðəʊ",
+  "ipaUS": "ɔːlˈðoʊ",
+  "pos": "conj.",
+  "gloss": "虽然 · 尽管",
+  "skin": {
+    "name": "虽然",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "al（全）+ though（虽然）",
+    "origin": "就算这样也",
+    "sense": "画面里下雨她照样走"
+  },
+  "scene": {
+    "main": "山湖边的小路上，一位女子撑着一把红伞在雨中前行，天空阴沉，远山被雾罩住",
+    "sub": "就算这样也",
+    "template": "although",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "conj.",
+      "w": "although",
+      "p": "/ɔːlˈðəʊ/",
+      "m": "虽然"
+    },
+    {
+      "pos": "conj.",
+      "w": "though",
+      "p": "/ðəʊ/",
+      "m": "虽然"
+    },
+    {
+      "pos": "conj.",
+      "w": "even though",
+      "p": "/ˈiːvn ðəʊ/",
+      "m": "即使"
+    },
+    {
+      "pos": "conj.",
+      "w": "however",
+      "p": "/haʊˈevə/",
+      "m": "然而"
+    },
+    {
+      "pos": "conj.",
+      "w": "but",
+      "p": "/bʌt/",
+      "m": "但是"
+    },
+    {
+      "pos": "conj.",
+      "w": "despite",
+      "p": "/dɪˈspaɪt/",
+      "m": "尽管"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "although it rained",
+      "meaning": "虽然下雨了"
+    },
+    {
+      "pattern": "although he is young",
+      "meaning": "虽然他年轻"
+    },
+    {
+      "pattern": "although not",
+      "meaning": "虽然不是"
+    },
+    {
+      "pattern": "although so",
+      "meaning": "虽然如此"
+    },
+    {
+      "pattern": "although tired",
+      "meaning": "虽然累"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} it was raining, she went out.",
+      "cn": "虽然下着雨，她还是出门了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} he is young, he works hard.",
+      "cn": "虽然他年轻，但工作很努力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} tired, they kept walking.",
+      "cn": "虽然累，他们还是继续走。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} the plan failed, we learned a lot.",
+      "cn": "虽然计划失败了，我们学到很多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不与 but 连用",
+      "text": "中文说\"虽然…但是\"，英文只留一个。",
+      "wrong": "Although it rained, but she went out",
+      "right": "Although it rained, she went out"
+    },
+    {
+      "tip": "后接从句",
+      "text": "只接名词时用 despite。",
+      "wrong": "although the rain",
+      "right": "despite the rain"
+    },
+    {
+      "tip": "与 though 通用",
+      "text": "though 更口语，可放句末。",
+      "wrong": "Although, I agree 表不自然",
+      "right": "Though, I agree"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "although",
+        "虽然",
+        "although it rained"
+      ],
+      [
+        "though",
+        "虽然(口语)",
+        "even though"
+      ],
+      [
+        "despite",
+        "尽管(介词)",
+        "despite the rain"
+      ],
+      [
+        "but",
+        "但是",
+        "small but strong"
+      ],
+      [
+        "however",
+        "然而",
+        "however, it failed"
+      ]
+    ],
+    "chant": "虽然 although，尽管 despite，但是 but，然而 however。"
+  },
+  "fills": [
+    {
+      "sentence": "___ it was raining, she went out.",
+      "answer": "Although",
+      "hint": "虽然"
+    },
+    {
+      "sentence": "___ he is young, he works hard.",
+      "answer": "Although",
+      "hint": "虽然"
+    },
+    {
+      "sentence": "___ tired, they kept walking.",
+      "answer": "Although",
+      "hint": "虽然"
+    },
+    {
+      "sentence": "___ the plan failed, we learned a lot.",
+      "answer": "Although",
+      "hint": "虽然"
+    },
+    {
+      "sentence": "___ she was ill, she came to class.",
+      "answer": "Although",
+      "hint": "虽然"
+    }
+  ],
+  "review": [
+    "复述雨中撑红伞的画面",
+    "记 al 全 + though 虽然",
+    "although 不与 but 连用",
+    "区分 although / despite"
+  ],
+  "writeSample": "{{w}} it was raining, she went out."
+}

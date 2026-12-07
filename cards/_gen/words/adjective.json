@@ -1,0 +1,204 @@
+{
+  "word": "adjective",
+  "ipaUK": "ˈædʒɪktɪv",
+  "ipaUS": "ˈædʒɪktɪv",
+  "pos": "n.",
+  "gloss": "形容词",
+  "skin": {
+    "name": "形容词",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ad-（向）+ ject（扔）+ -ive",
+    "origin": "扔到名词边上的词",
+    "sense": "画面里她指着东西为它添形容"
+  },
+  "scene": {
+    "main": "屋里，一位大人俯身与孩子面对面，指着孩子手里的东西一句句讲它是什么样子",
+    "sub": "扔到名词边上的词",
+    "template": "adjective",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "adjective",
+      "p": "/ˈædʒɪktɪv/",
+      "m": "形容词"
+    },
+    {
+      "pos": "n.",
+      "w": "noun",
+      "p": "/naʊn/",
+      "m": "名词"
+    },
+    {
+      "pos": "n.",
+      "w": "verb",
+      "p": "/vɜːb/",
+      "m": "动词"
+    },
+    {
+      "pos": "n.",
+      "w": "adverb",
+      "p": "/ˈædvɜːb/",
+      "m": "副词"
+    },
+    {
+      "pos": "adj.",
+      "w": "adjectival",
+      "p": "/ˌædʒɪkˈtaɪvl/",
+      "m": "形容词性的"
+    },
+    {
+      "pos": "adv.",
+      "w": "adjectivally",
+      "p": "/ˌædʒɪkˈtaɪvəli/",
+      "m": "作形容词地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an adjective",
+      "meaning": "一个形容词"
+    },
+    {
+      "pattern": "adjective phrase",
+      "meaning": "形容词短语"
+    },
+    {
+      "pattern": "use an adjective",
+      "meaning": "使用形容词"
+    },
+    {
+      "pattern": "comparative adjective",
+      "meaning": "比较级形容词"
+    },
+    {
+      "pattern": "descriptive adjective",
+      "meaning": "描写性形容词"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The word \"beautiful\" is an {{w}} here.",
+      "cn": "beautiful 这个词这里是形容词。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Use a strong {{w}} to describe the scene.",
+      "cn": "用一个有力的形容词描写这个场景。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the {{w}} before the noun here.",
+      "cn": "在这里把形容词放在名词前。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} comes after the verb.",
+      "cn": "这个形容词位于动词之后。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "与 adverb 区分",
+      "text": "adverb 是副词。",
+      "wrong": "an adverb like beautiful",
+      "right": "an adjective like beautiful"
+    },
+    {
+      "tip": "形容词修饰名词",
+      "text": "多数位于名词前。",
+      "wrong": "a car beautiful",
+      "right": "a beautiful car"
+    },
+    {
+      "tip": "系动词后也用形容词",
+      "text": "look / feel 后用形容词。",
+      "wrong": "She looks happily",
+      "right": "She looks happy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "adjective",
+        "形容词",
+        "an adjective"
+      ],
+      [
+        "adverb",
+        "副词",
+        "an adverb"
+      ],
+      [
+        "noun",
+        "名词",
+        "a noun"
+      ],
+      [
+        "verb",
+        "动词",
+        "a verb"
+      ],
+      [
+        "phrase",
+        "短语",
+        "a phrase"
+      ]
+    ],
+    "chant": "形容词 adjective，副词 adverb，名词 noun，动词 verb。"
+  },
+  "fills": [
+    {
+      "sentence": "The word beautiful is an ___ here.",
+      "answer": "adjective",
+      "hint": "形容词"
+    },
+    {
+      "sentence": "Use a strong ___ to describe the scene.",
+      "answer": "adjective",
+      "hint": "形容词"
+    },
+    {
+      "sentence": "Put the ___ before the noun here.",
+      "answer": "adjective",
+      "hint": "形容词"
+    },
+    {
+      "sentence": "This ___ comes after the verb.",
+      "answer": "adjective",
+      "hint": "形容词"
+    },
+    {
+      "sentence": "The word quick is an ___, not a noun.",
+      "answer": "adjective",
+      "hint": "形容词"
+    }
+  ],
+  "review": [
+    "复述大人教孩子描述的画面",
+    "记 ad- 向 + ject 扔",
+    "形容词修饰名词",
+    "区分 adjective / adverb"
+  ],
+  "writeSample": "The word beautiful is an {{w}} here."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "carpet",
+  "ipaUK": "ˈkɑːpɪt",
+  "ipaUS": "ˈkɑːrpɪt",
+  "pos": "n.",
+  "gloss": "地毯",
+  "skin": {
+    "name": "地毯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "carpet < carpir（毛织物）",
+    "origin": "铺满地面的那层",
+    "sense": "画面里孩子坐在地毯上玩"
+  },
+  "scene": {
+    "main": "客厅里一个孩子坐在地毯上摆弄玩具，地毯上有大块花纹，身后是沙发和书架",
+    "sub": "铺满地面的那层",
+    "template": "carpet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "carpet",
+      "p": "/ˈkɑːpɪt/",
+      "m": "地毯"
+    },
+    {
+      "pos": "n.",
+      "w": "rug",
+      "p": "/rʌɡ/",
+      "m": "小地毯"
+    },
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː/",
+      "m": "地板"
+    },
+    {
+      "pos": "n.",
+      "w": "mat",
+      "p": "/mæt/",
+      "m": "垫子"
+    },
+    {
+      "pos": "n.",
+      "w": "curtain",
+      "p": "/ˈkɜːtn/",
+      "m": "窗帘"
+    },
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "木头"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a red carpet",
+      "meaning": "红地毯"
+    },
+    {
+      "pattern": "on the carpet",
+      "meaning": "在地毯上"
+    },
+    {
+      "pattern": "wall-to-wall carpet",
+      "meaning": "满铺地毯"
+    },
+    {
+      "pattern": "carpet cleaner",
+      "meaning": "地毯清洁剂"
+    },
+    {
+      "pattern": "lay a carpet",
+      "meaning": "铺地毯"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child played on the {{w}} with toys.",
+      "cn": "孩子坐在地毯上玩玩具。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They laid a new {{w}} in the living room.",
+      "cn": "他们在客厅铺了新地毯。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please take off your shoes on the {{w}}.",
+      "cn": "在地毯上请脱鞋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was soft and warm.",
+      "cn": "这地毯又软又暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "carpet 铺满地面",
+      "text": "小地毯是 rug。",
+      "wrong": "a small carpet by the bed 表床边小垫",
+      "right": "a small rug"
+    },
+    {
+      "tip": "介词用 on",
+      "text": "在地毯上用 on。",
+      "wrong": "in the carpet",
+      "right": "on the carpet"
+    },
+    {
+      "tip": "carpet 与 mat 不同",
+      "text": "mat 是门垫。",
+      "wrong": "a door carpet 表门垫",
+      "right": "a door mat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "carpet",
+        "地毯",
+        "a red carpet"
+      ],
+      [
+        "rug",
+        "小地毯",
+        "a small rug"
+      ],
+      [
+        "mat",
+        "垫子",
+        "a door mat"
+      ],
+      [
+        "floor",
+        "地板",
+        "a wooden floor"
+      ],
+      [
+        "curtain",
+        "窗帘",
+        "a thick curtain"
+      ]
+    ],
+    "chant": "地毯 carpet，小毯 rug，垫子 mat，地板 floor。"
+  },
+  "fills": [
+    {
+      "sentence": "The child played on the ___ with toys.",
+      "answer": "carpet",
+      "hint": "地毯"
+    },
+    {
+      "sentence": "They laid a new ___ in the living room.",
+      "answer": "carpet",
+      "hint": "地毯"
+    },
+    {
+      "sentence": "Please take off your shoes on the ___.",
+      "answer": "carpet",
+      "hint": "地毯"
+    },
+    {
+      "sentence": "The ___ was soft and warm.",
+      "answer": "carpet",
+      "hint": "地毯"
+    },
+    {
+      "sentence": "She spilled juice on the ___.",
+      "answer": "carpet",
+      "hint": "地毯"
+    }
+  ],
+  "review": [
+    "复述孩子坐地毯玩的画面",
+    "记 carpet 毛织物",
+    "小地毯是 rug",
+    "区分 carpet / mat"
+  ],
+  "writeSample": "The child played on the {{w}} with toys."
+}

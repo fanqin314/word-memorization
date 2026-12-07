@@ -1,0 +1,204 @@
+{
+  "word": "care",
+  "ipaUK": "keə",
+  "ipaUS": "ker",
+  "pos": "n. · v.",
+  "gloss": "关心 · 照顾 · 在意",
+  "skin": {
+    "name": "关心",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "care < caru（忧虑）",
+    "origin": "放在心上才去照看",
+    "sense": "画面里她握着老人的手"
+  },
+  "scene": {
+    "main": "屋里一位护理人员坐在老人身边，双手握着老人的手说话，旁边摆着绿植和一张照片",
+    "sub": "放在心上才去照看",
+    "template": "care",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "care",
+      "p": "/keə/",
+      "m": "关心"
+    },
+    {
+      "pos": "adj.",
+      "w": "careful",
+      "p": "/ˈkeəfl/",
+      "m": "小心的"
+    },
+    {
+      "pos": "adj.",
+      "w": "careless",
+      "p": "/ˈkeələs/",
+      "m": "粗心的"
+    },
+    {
+      "pos": "v.",
+      "w": "care",
+      "p": "/keə/",
+      "m": "在意"
+    },
+    {
+      "pos": "n.",
+      "w": "carer",
+      "p": "/ˈkeərə/",
+      "m": "护理者"
+    },
+    {
+      "pos": "n.",
+      "w": "attention",
+      "p": "/əˈtenʃn/",
+      "m": "注意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take care of",
+      "meaning": "照顾"
+    },
+    {
+      "pattern": "care about",
+      "meaning": "在乎"
+    },
+    {
+      "pattern": "care for",
+      "meaning": "照料"
+    },
+    {
+      "pattern": "with care",
+      "meaning": "小心地"
+    },
+    {
+      "pattern": "health care",
+      "meaning": "医疗保健"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s for the old man every day.",
+      "cn": "她每天照料这位老人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should take {{w}} of our parents.",
+      "cn": "我们应当照顾父母。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He does not {{w}} about the money.",
+      "cn": "他不在乎钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Handle the glass with {{w}}.",
+      "cn": "小心拿这个玻璃杯。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "care about 表在乎",
+      "text": "care for 表照料。",
+      "wrong": "care of the old man 表照料",
+      "right": "care for the old man"
+    },
+    {
+      "tip": "take care of 固定搭配",
+      "text": "不能省 of。",
+      "wrong": "take care the baby",
+      "right": "take care of the baby"
+    },
+    {
+      "tip": "形容词 careful",
+      "text": "careful 与 careless 相对。",
+      "wrong": "a care person",
+      "right": "a careful person"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "care",
+        "关心",
+        "care about you"
+      ],
+      [
+        "careful",
+        "小心的",
+        "be careful"
+      ],
+      [
+        "careless",
+        "粗心的",
+        "a careless mistake"
+      ],
+      [
+        "attention",
+        "注意",
+        "pay attention"
+      ],
+      [
+        "concern",
+        "关切",
+        "show concern"
+      ]
+    ],
+    "chant": "关心 care，小心 careful，粗心 careless，注意 attention。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___s for the old man every day.",
+      "answer": "care",
+      "hint": "照料"
+    },
+    {
+      "sentence": "We should take ___ of our parents.",
+      "answer": "care",
+      "hint": "照顾"
+    },
+    {
+      "sentence": "He does not ___ about the money.",
+      "answer": "care",
+      "hint": "在乎"
+    },
+    {
+      "sentence": "Handle the glass with ___.",
+      "answer": "care",
+      "hint": "小心"
+    },
+    {
+      "sentence": "The nurse showed great ___ for him.",
+      "answer": "care",
+      "hint": "关心"
+    }
+  ],
+  "review": [
+    "复述握着老人手的画面",
+    "记 care 放在心上",
+    "care about / care for",
+    "区分 care / careful"
+  ],
+  "writeSample": "She {{w}}s for the old man every day."
+}

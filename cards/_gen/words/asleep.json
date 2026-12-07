@@ -1,0 +1,204 @@
+{
+  "word": "asleep",
+  "ipaUK": "əˈsliːp",
+  "ipaUS": "əˈsliːp",
+  "pos": "adj.",
+  "gloss": "睡着的 · 熟睡的",
+  "skin": {
+    "name": "睡着的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "a-（在）+ sleep（睡）",
+    "origin": "已经睡过去了",
+    "sense": "画面里孩子抱着熊睡熟"
+  },
+  "scene": {
+    "main": "小床上一个孩子抱着泰迪熊睡熟了，身上盖着彩色拼接的被子，窗帘拉着一半",
+    "sub": "已经睡过去了",
+    "template": "asleep",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "asleep",
+      "p": "/əˈsliːp/",
+      "m": "睡着的"
+    },
+    {
+      "pos": "v.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡觉"
+    },
+    {
+      "pos": "adj.",
+      "w": "sleepy",
+      "p": "/ˈsliːpi/",
+      "m": "困的"
+    },
+    {
+      "pos": "adj.",
+      "w": "awake",
+      "p": "/əˈweɪk/",
+      "m": "醒着的"
+    },
+    {
+      "pos": "n.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡眠"
+    },
+    {
+      "pos": "v.",
+      "w": "wake",
+      "p": "/weɪk/",
+      "m": "醒来"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fall asleep",
+      "meaning": "睡着"
+    },
+    {
+      "pattern": "be asleep",
+      "meaning": "在睡"
+    },
+    {
+      "pattern": "fast asleep",
+      "meaning": "睡得很熟"
+    },
+    {
+      "pattern": "sound asleep",
+      "meaning": "酣睡"
+    },
+    {
+      "pattern": "half asleep",
+      "meaning": "半睡半醒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child was fast {{w}} with his bear.",
+      "cn": "孩子抱着熊睡得很熟。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He fell {{w}} as soon as he lay down.",
+      "cn": "他一躺下就睡着了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "She was {{w}} when the phone rang.",
+      "cn": "电话响时她正睡着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The whole house was {{w}} at midnight.",
+      "cn": "午夜时整座房子的人都睡了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "asleep 只作表语",
+      "text": "定语用 sleeping。",
+      "wrong": "an asleep child",
+      "right": "a sleeping child"
+    },
+    {
+      "tip": "\"入睡\"用 fall asleep",
+      "text": "不说 become asleep。",
+      "wrong": "become asleep",
+      "right": "fall asleep"
+    },
+    {
+      "tip": "与 sleepy 不同",
+      "text": "sleepy 是\"困的\"，还没睡。",
+      "wrong": "I am asleep 表困",
+      "right": "I am sleepy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "asleep",
+        "睡着的",
+        "fall asleep"
+      ],
+      [
+        "sleepy",
+        "困的",
+        "feel sleepy"
+      ],
+      [
+        "awake",
+        "醒着的",
+        "stay awake"
+      ],
+      [
+        "sleeping",
+        "睡着的(定语)",
+        "a sleeping baby"
+      ],
+      [
+        "tired",
+        "累的",
+        "too tired to move"
+      ]
+    ],
+    "chant": "睡着 asleep，困 sleepy，醒着 awake，累 tired。"
+  },
+  "fills": [
+    {
+      "sentence": "The child was fast ___ with his bear.",
+      "answer": "asleep",
+      "hint": "睡着"
+    },
+    {
+      "sentence": "He fell ___ as soon as he lay down.",
+      "answer": "asleep",
+      "hint": "入睡"
+    },
+    {
+      "sentence": "She was ___ when the phone rang.",
+      "answer": "asleep",
+      "hint": "睡着"
+    },
+    {
+      "sentence": "The whole house was ___ at midnight.",
+      "answer": "asleep",
+      "hint": "睡着"
+    },
+    {
+      "sentence": "I could not fall ___ last night.",
+      "answer": "asleep",
+      "hint": "入睡"
+    }
+  ],
+  "review": [
+    "复述孩子抱熊睡熟的画面",
+    "记 a- 在 + sleep 睡",
+    "asleep 只作表语",
+    "区分 asleep / sleepy"
+  ],
+  "writeSample": "The child was fast {{w}} with his bear."
+}

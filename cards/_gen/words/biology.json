@@ -1,0 +1,204 @@
+{
+  "word": "biology",
+  "ipaUK": "baɪˈɒlədʒi",
+  "ipaUS": "baɪˈɑːlədʒi",
+  "pos": "n.",
+  "gloss": "生物学",
+  "skin": {
+    "name": "生物学",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bio（生命）+ -logy（学科）",
+    "origin": "讲生命的这门学问",
+    "sense": "画面里她盯着显微镜里的细胞"
+  },
+  "scene": {
+    "main": "书桌前一位女子低头看显微镜，旁边架子上放着细胞模型和彩色图示",
+    "sub": "讲生命的这门学问",
+    "template": "biology",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "biology",
+      "p": "/baɪˈɒlədʒi/",
+      "m": "生物学"
+    },
+    {
+      "pos": "n.",
+      "w": "biologist",
+      "p": "/baɪˈɒlədʒɪst/",
+      "m": "生物学家"
+    },
+    {
+      "pos": "adj.",
+      "w": "biological",
+      "p": "/ˌbaɪəˈlɒdʒɪkl/",
+      "m": "生物的"
+    },
+    {
+      "pos": "n.",
+      "w": "chemistry",
+      "p": "/ˈkemɪstri/",
+      "m": "化学"
+    },
+    {
+      "pos": "n.",
+      "w": "physics",
+      "p": "/ˈfɪzɪks/",
+      "m": "物理学"
+    },
+    {
+      "pos": "n.",
+      "w": "science",
+      "p": "/ˈsaɪəns/",
+      "m": "科学"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "study biology",
+      "meaning": "学生物"
+    },
+    {
+      "pattern": "biology class",
+      "meaning": "生物课"
+    },
+    {
+      "pattern": "marine biology",
+      "meaning": "海洋生物学"
+    },
+    {
+      "pattern": "biology lab",
+      "meaning": "生物实验室"
+    },
+    {
+      "pattern": "a biology teacher",
+      "meaning": "生物老师"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She studies {{w}} at college.",
+      "cn": "她在大学读生物学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} helps us understand living things.",
+      "cn": "生物学帮我们理解生物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our {{w}} class meets on Monday.",
+      "cn": "我们的生物课在周一。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He looked at cells under the {{w}} microscope.",
+      "cn": "他用生物显微镜观察细胞。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "学科名不大写",
+      "text": "除句首外 biology 小写。",
+      "wrong": "I like Biology 表泛指",
+      "right": "I like biology"
+    },
+    {
+      "tip": "-logy 表学科",
+      "text": "geology 地质学，psychology 心理学。",
+      "wrong": "biologic 表学科名",
+      "right": "biology"
+    },
+    {
+      "tip": "biology 指学科",
+      "text": "具体生物体是 organism。",
+      "wrong": "a biology in the pond",
+      "right": "an organism in the pond"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "biology",
+        "生物学",
+        "study biology"
+      ],
+      [
+        "chemistry",
+        "化学",
+        "organic chemistry"
+      ],
+      [
+        "physics",
+        "物理学",
+        "modern physics"
+      ],
+      [
+        "science",
+        "科学",
+        "a science teacher"
+      ],
+      [
+        "geography",
+        "地理",
+        "world geography"
+      ]
+    ],
+    "chant": "生物学 biology，化学 chemistry，物理学 physics，科学 science。"
+  },
+  "fills": [
+    {
+      "sentence": "She studies ___ at college.",
+      "answer": "biology",
+      "hint": "生物学"
+    },
+    {
+      "sentence": "___ helps us understand living things.",
+      "answer": "Biology",
+      "hint": "生物学"
+    },
+    {
+      "sentence": "Our ___ class meets on Monday.",
+      "answer": "biology",
+      "hint": "生物"
+    },
+    {
+      "sentence": "He looked at cells under the ___ microscope.",
+      "answer": "biology",
+      "hint": "生物"
+    },
+    {
+      "sentence": "He wants to become a ___ teacher.",
+      "answer": "biology",
+      "hint": "生物"
+    }
+  ],
+  "review": [
+    "复述显微镜前看细胞的画面",
+    "记 bio 生命 + logy 学科",
+    "学科名不大写",
+    "区分 biology / chemistry"
+  ],
+  "writeSample": "She studies {{w}} at college."
+}

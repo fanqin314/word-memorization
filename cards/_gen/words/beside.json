@@ -1,0 +1,204 @@
+{
+  "word": "beside",
+  "ipaUK": "bɪˈsaɪd",
+  "ipaUS": "bɪˈsaɪd",
+  "pos": "prep.",
+  "gloss": "在…旁边",
+  "skin": {
+    "name": "在…旁边",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "be-（在）+ side（边）",
+    "origin": "紧挨在那一边",
+    "sense": "画面里靴子就搁在门边上"
+  },
+  "scene": {
+    "main": "一扇深蓝色的门旁，靠墙放着一双沾了泥的雨靴，门垫铺在门槛前",
+    "sub": "紧挨在那一边",
+    "template": "beside",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "prep.",
+      "w": "beside",
+      "p": "/bɪˈsaɪd/",
+      "m": "在旁边"
+    },
+    {
+      "pos": "n.",
+      "w": "side",
+      "p": "/saɪd/",
+      "m": "边"
+    },
+    {
+      "pos": "prep.",
+      "w": "besides",
+      "p": "/bɪˈsaɪdz/",
+      "m": "除…之外"
+    },
+    {
+      "pos": "adv.",
+      "w": "alongside",
+      "p": "/əˌlɒŋˈsaɪd/",
+      "m": "在旁边"
+    },
+    {
+      "pos": "adv.",
+      "w": "nearby",
+      "p": "/ˌnɪəˈbaɪ/",
+      "m": "附近"
+    },
+    {
+      "pos": "n.",
+      "w": "edge",
+      "p": "/edʒ/",
+      "m": "边缘"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "beside the door",
+      "meaning": "在门边"
+    },
+    {
+      "pattern": "sit beside me",
+      "meaning": "坐在我旁边"
+    },
+    {
+      "pattern": "beside the river",
+      "meaning": "在河边"
+    },
+    {
+      "pattern": "beside oneself",
+      "meaning": "情绪失控"
+    },
+    {
+      "pattern": "stand beside",
+      "meaning": "站在旁边"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A pair of boots stood {{w}} the blue door.",
+      "cn": "一双雨靴放在蓝门旁边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please sit {{w}} me during the meeting.",
+      "cn": "开会时请坐在我旁边。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shop is {{w}} the bank.",
+      "cn": "那家店在银行旁边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She walked {{w}} the river for an hour.",
+      "cn": "她沿着河边走了一小时。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "beside 是\"在旁边\"",
+      "text": "besides 是\"除…之外\"。",
+      "wrong": "Besides me sat a girl 表旁边",
+      "right": "Beside me sat a girl"
+    },
+    {
+      "tip": "beside 是介词",
+      "text": "后面必须跟名词。",
+      "wrong": "He stood beside",
+      "right": "He stood beside me"
+    },
+    {
+      "tip": "与 besides 拼写只差 s",
+      "text": "意思完全不同。",
+      "wrong": "besides the door 表在门旁",
+      "right": "beside the door"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "beside",
+        "在旁边",
+        "sit beside me"
+      ],
+      [
+        "besides",
+        "除…之外",
+        "besides that"
+      ],
+      [
+        "near",
+        "靠近",
+        "near the school"
+      ],
+      [
+        "alongside",
+        "并排",
+        "work alongside him"
+      ],
+      [
+        "next to",
+        "紧挨",
+        "next to the door"
+      ]
+    ],
+    "chant": "在旁边 beside，除…之外 besides，靠近 near，紧挨 next to。"
+  },
+  "fills": [
+    {
+      "sentence": "A pair of boots stood ___ the blue door.",
+      "answer": "beside",
+      "hint": "在旁边"
+    },
+    {
+      "sentence": "Please sit ___ me during the meeting.",
+      "answer": "beside",
+      "hint": "旁边"
+    },
+    {
+      "sentence": "The shop is ___ the bank.",
+      "answer": "beside",
+      "hint": "旁边"
+    },
+    {
+      "sentence": "She walked ___ the river for an hour.",
+      "answer": "beside",
+      "hint": "沿"
+    },
+    {
+      "sentence": "A small table stands ___ the bed.",
+      "answer": "beside",
+      "hint": "旁边"
+    }
+  ],
+  "review": [
+    "复述蓝门旁雨靴的画面",
+    "记 be- 在 + side 边",
+    "beside 与 besides 差一个 s",
+    "区分 beside / besides"
+  ],
+  "writeSample": "A pair of boots stood {{w}} the blue door."
+}

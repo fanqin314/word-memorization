@@ -1,0 +1,204 @@
+{
+  "word": "belong",
+  "ipaUK": "bɪˈlɒŋ",
+  "ipaUS": "bɪˈlɔːŋ",
+  "pos": "v.",
+  "gloss": "属于 · 归属",
+  "skin": {
+    "name": "属于",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "be-（使）+ long（属于）",
+    "origin": "本来就该在这一处",
+    "sense": "画面里两个孩子分一枝花"
+  },
+  "scene": {
+    "main": "草地上两个孩子蹲着，一个把手里的小花递给另一个，两人凑得很近",
+    "sub": "本来就该在这一处",
+    "template": "belong",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "belong",
+      "p": "/bɪˈlɒŋ/",
+      "m": "属于"
+    },
+    {
+      "pos": "n.",
+      "w": "belongings",
+      "p": "/bɪˈlɒŋɪŋz/",
+      "m": "财物"
+    },
+    {
+      "pos": "n.",
+      "w": "owner",
+      "p": "/ˈəʊnə/",
+      "m": "所有者"
+    },
+    {
+      "pos": "n.",
+      "w": "membership",
+      "p": "/ˈmembəʃɪp/",
+      "m": "成员资格"
+    },
+    {
+      "pos": "v.",
+      "w": "own",
+      "p": "/əʊn/",
+      "m": "拥有"
+    },
+    {
+      "pos": "n.",
+      "w": "property",
+      "p": "/ˈprɒpəti/",
+      "m": "财产"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "belong to",
+      "meaning": "属于"
+    },
+    {
+      "pattern": "belong here",
+      "meaning": "属于这里"
+    },
+    {
+      "pattern": "sense of belonging",
+      "meaning": "归属感"
+    },
+    {
+      "pattern": "personal belongings",
+      "meaning": "随身物品"
+    },
+    {
+      "pattern": "belong together",
+      "meaning": "相配"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This little flower {{w}}s to the girl.",
+      "cn": "这朵小花是那个女孩的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He feels he {{w}}s to this team.",
+      "cn": "他觉得自己属于这个队。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please take your {{w}}ings with you.",
+      "cn": "请带上你的随身物品。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These books {{w}} on that shelf.",
+      "cn": "这些书该放在那个架子上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "belong to 不用被动",
+      "text": "不说 is belonged to。",
+      "wrong": "This is belonged to me",
+      "right": "This belongs to me"
+    },
+    {
+      "tip": "belong 无进行时",
+      "text": "不说 is belonging。",
+      "wrong": "He is belonging to the club",
+      "right": "He belongs to the club"
+    },
+    {
+      "tip": "belongings 是财物",
+      "text": "不是\"属于\"的复数。",
+      "wrong": "his belonging 表财物",
+      "right": "his belongings"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "belong",
+        "属于",
+        "belong to me"
+      ],
+      [
+        "own",
+        "拥有",
+        "own a car"
+      ],
+      [
+        "possess",
+        "拥有(正式)",
+        "possess skills"
+      ],
+      [
+        "membership",
+        "成员资格",
+        "club membership"
+      ],
+      [
+        "property",
+        "财产",
+        "private property"
+      ]
+    ],
+    "chant": "属于 belong，拥有 own，持有 possess，财产 property。"
+  },
+  "fills": [
+    {
+      "sentence": "This little flower ___s to the girl.",
+      "answer": "belong",
+      "hint": "属于"
+    },
+    {
+      "sentence": "He feels he ___s to this team.",
+      "answer": "belong",
+      "hint": "归属"
+    },
+    {
+      "sentence": "Please take your ___ings with you.",
+      "answer": "belong",
+      "hint": "随身"
+    },
+    {
+      "sentence": "These books ___ on that shelf.",
+      "answer": "belong",
+      "hint": "属于"
+    },
+    {
+      "sentence": "That bike ___s to my brother.",
+      "answer": "belong",
+      "hint": "属于"
+    }
+  ],
+  "review": [
+    "复述两个孩子分一枝花的画面",
+    "记 be- 使 + long 属于",
+    "belong to 无被动",
+    "区分 belong / own"
+  ],
+  "writeSample": "This little flower {{w}}s to the girl."
+}

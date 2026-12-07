@@ -1,0 +1,204 @@
+{
+  "word": "bill",
+  "ipaUK": "bɪl",
+  "ipaUS": "bɪl",
+  "pos": "n.",
+  "gloss": "账单 · 钞票",
+  "skin": {
+    "name": "账单",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "bill < bil（单子）",
+    "origin": "记着该付多少的那张纸",
+    "sense": "画面里服务员把单子送到桌边"
+  },
+  "scene": {
+    "main": "餐厅里一位穿马甲的服务员端着托盘走到桌边，把一张折好的单子放在客人手边",
+    "sub": "记着该付多少的那张纸",
+    "template": "bill",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "bill",
+      "p": "/bɪl/",
+      "m": "账单"
+    },
+    {
+      "pos": "n.",
+      "w": "check",
+      "p": "/tʃek/",
+      "m": "账单(美)"
+    },
+    {
+      "pos": "n.",
+      "w": "receipt",
+      "p": "/rɪˈsiːt/",
+      "m": "收据"
+    },
+    {
+      "pos": "n.",
+      "w": "payment",
+      "p": "/ˈpeɪmənt/",
+      "m": "付款"
+    },
+    {
+      "pos": "v.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "支付"
+    },
+    {
+      "pos": "n.",
+      "w": "cost",
+      "p": "/kɒst/",
+      "m": "费用"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pay the bill",
+      "meaning": "付账"
+    },
+    {
+      "pattern": "electricity bill",
+      "meaning": "电费单"
+    },
+    {
+      "pattern": "the bill comes to",
+      "meaning": "账单共计"
+    },
+    {
+      "pattern": "foot the bill",
+      "meaning": "付账"
+    },
+    {
+      "pattern": "bill for the meal",
+      "meaning": "餐费账单"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The waiter brought the {{w}} to their table.",
+      "cn": "服务员把账单送到他们桌边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let me pay the {{w}} this time.",
+      "cn": "这次让我付账。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} comes to fifty yuan.",
+      "cn": "账单总共五十元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our electricity {{w}} doubled in winter.",
+      "cn": "我们冬天的电费翻了一倍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式账单说 check",
+      "text": "英式用 bill。",
+      "wrong": "ask for the bill 美式",
+      "right": "ask for the check"
+    },
+    {
+      "tip": "bill 与 receipt 不同",
+      "text": "receipt 是付完的收据。",
+      "wrong": "keep the bill 表收据",
+      "right": "keep the receipt"
+    },
+    {
+      "tip": "付账用 pay",
+      "text": "不说 pay for the bill 多余。",
+      "wrong": "pay for the bill",
+      "right": "pay the bill"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "bill",
+        "账单",
+        "pay the bill"
+      ],
+      [
+        "receipt",
+        "收据",
+        "a hotel receipt"
+      ],
+      [
+        "check",
+        "账单(美)",
+        "ask for the check"
+      ],
+      [
+        "invoice",
+        "发票",
+        "a company invoice"
+      ],
+      [
+        "cost",
+        "费用",
+        "the cost of living"
+      ]
+    ],
+    "chant": "账单 bill，收据 receipt，发票 invoice，费用 cost。"
+  },
+  "fills": [
+    {
+      "sentence": "The waiter brought the ___ to their table.",
+      "answer": "bill",
+      "hint": "账单"
+    },
+    {
+      "sentence": "Let me pay the ___ this time.",
+      "answer": "bill",
+      "hint": "账单"
+    },
+    {
+      "sentence": "The ___ comes to fifty yuan.",
+      "answer": "bill",
+      "hint": "账单"
+    },
+    {
+      "sentence": "Our electricity ___ doubled in winter.",
+      "answer": "bill",
+      "hint": "电费单"
+    },
+    {
+      "sentence": "He asked for the ___ after dinner.",
+      "answer": "bill",
+      "hint": "账单"
+    }
+  ],
+  "review": [
+    "复述服务员送账单的画面",
+    "记 bill 单子",
+    "美式说 check",
+    "区分 bill / receipt"
+  ],
+  "writeSample": "The waiter brought the {{w}} to their table."
+}

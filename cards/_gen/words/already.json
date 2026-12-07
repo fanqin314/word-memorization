@@ -1,0 +1,204 @@
+{
+  "word": "already",
+  "ipaUK": "ɔːlˈredi",
+  "ipaUS": "ɔːlˈredi",
+  "pos": "adv.",
+  "gloss": "已经 · 早已",
+  "skin": {
+    "name": "已经",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "al-（全）+ ready（准备好）",
+    "origin": "全都准备妥了",
+    "sense": "画面里架子早已摆好"
+  },
+  "scene": {
+    "main": "屋里一位女子端着杯子站着，身后木架上物品已经摆放整齐，窗上挂着布帘",
+    "sub": "全都准备妥了",
+    "template": "already",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "already",
+      "p": "/ɔːlˈredi/",
+      "m": "已经"
+    },
+    {
+      "pos": "adj.",
+      "w": "ready",
+      "p": "/ˈredi/",
+      "m": "准备好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "yet",
+      "p": "/jet/",
+      "m": "还"
+    },
+    {
+      "pos": "adv.",
+      "w": "still",
+      "p": "/stɪl/",
+      "m": "仍然"
+    },
+    {
+      "pos": "v.",
+      "w": "prepare",
+      "p": "/prɪˈpeə/",
+      "m": "准备"
+    },
+    {
+      "pos": "n.",
+      "w": "readiness",
+      "p": "/ˈredinəs/",
+      "m": "准备就绪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "already done",
+      "meaning": "已经做完"
+    },
+    {
+      "pattern": "already known",
+      "meaning": "已知的"
+    },
+    {
+      "pattern": "have already",
+      "meaning": "已经"
+    },
+    {
+      "pattern": "all ready",
+      "meaning": "全都准备好"
+    },
+    {
+      "pattern": "already finished",
+      "meaning": "已经完成"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shelves were {{w}} full of books.",
+      "cn": "架子上已经摆满了书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have {{w}} finished my homework.",
+      "cn": "我已经做完作业了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Has she {{w}} left the office?",
+      "cn": "她已经离开办公室了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He had {{w}} eaten when I arrived.",
+      "cn": "我到的时候他已经吃过了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "already 多用于肯定句",
+      "text": "疑问和否定常用 yet。",
+      "wrong": "I have not finished already",
+      "right": "I have not finished yet"
+    },
+    {
+      "tip": "位置在助动词之后",
+      "text": "放在 have / has 后面。",
+      "wrong": "already I have done it",
+      "right": "I have already done it"
+    },
+    {
+      "tip": "与 all ready 区别",
+      "text": "all ready 是\"全都准备好\"。",
+      "wrong": "The bags are already",
+      "right": "The bags are all ready"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "already",
+        "已经",
+        "have already left"
+      ],
+      [
+        "yet",
+        "还(疑问否定)",
+        "not yet"
+      ],
+      [
+        "still",
+        "仍然",
+        "still here"
+      ],
+      [
+        "just",
+        "刚刚",
+        "just left"
+      ],
+      [
+        "ever",
+        "曾经",
+        "ever seen"
+      ]
+    ],
+    "chant": "已经 already，还没 yet，仍然 still，刚刚 just。"
+  },
+  "fills": [
+    {
+      "sentence": "The shelves were ___ full of books.",
+      "answer": "already",
+      "hint": "已经"
+    },
+    {
+      "sentence": "I have ___ finished my homework.",
+      "answer": "already",
+      "hint": "已经"
+    },
+    {
+      "sentence": "Has she ___ left the office?",
+      "answer": "already",
+      "hint": "已经"
+    },
+    {
+      "sentence": "He had ___ eaten when I arrived.",
+      "answer": "already",
+      "hint": "已经"
+    },
+    {
+      "sentence": "They have ___ bought the tickets.",
+      "answer": "already",
+      "hint": "已经"
+    }
+  ],
+  "review": [
+    "复述摆好的木架前的画面",
+    "记 al- 全 + ready 准备",
+    "already 用于肯定句",
+    "区分 already / yet"
+  ],
+  "writeSample": "The shelves were {{w}} full of books."
+}
