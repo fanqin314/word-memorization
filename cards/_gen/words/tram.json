@@ -1,0 +1,210 @@
+{
+  "word": "tram",
+  "ipaUK": "træm",
+  "ipaUS": "træm",
+  "pos": "n.",
+  "gloss": "有轨电车",
+  "skin": {
+    "name": "有轨电车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tram < 中古荷兰语 trame（横梁）",
+    "origin": "车底卡在两根钢轨上的那辆",
+    "sense": "只在轨道上跑的公交"
+  },
+  "scene": {
+    "main": "一辆红皮有轨电车贴着地面那道钢轨滑过来，街上的人让到一边——沿着轨道跑、不用方向盘的公交车",
+    "sub": "美式叫 streetcar，指车不指轨",
+    "template": "tram",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tram",
+      "p": "/træm/",
+      "m": "有轨电车"
+    },
+    {
+      "pos": "n.",
+      "w": "streetcar",
+      "p": "/ˈstriːtkɑː/",
+      "m": "有轨电车（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "rail",
+      "p": "/reɪl/",
+      "m": "铁轨"
+    },
+    {
+      "pos": "n.",
+      "w": "track",
+      "p": "/træk/",
+      "m": "轨道"
+    },
+    {
+      "pos": "n.",
+      "w": "bus",
+      "p": "/bʌs/",
+      "m": "公共汽车"
+    },
+    {
+      "pos": "n.",
+      "w": "stop",
+      "p": "/stɒp/",
+      "m": "车站"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "catch a tram",
+      "meaning": "赶上有轨电车"
+    },
+    {
+      "pattern": "tram stop",
+      "meaning": "有轨电车站"
+    },
+    {
+      "pattern": "tram network",
+      "meaning": "有轨电车网络"
+    },
+    {
+      "pattern": "by tram",
+      "meaning": "坐有轨电车"
+    },
+    {
+      "pattern": "take the tram",
+      "meaning": "搭乘电车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let us take the {{w}} to the museum.",
+      "cn": "我们坐电车去博物馆吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} runs along the old street every ten minutes.",
+      "cn": "电车每十分钟沿老街跑一趟。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The city brought back the {{w}} to cut traffic.",
+      "cn": "城市恢复了电车来减少车流。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited at the {{w}} stop in the rain.",
+      "cn": "我们冒雨在电车站等车。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tram 指车不指轨",
+      "text": "轨道叫 track。",
+      "wrong": "tram 表轨道",
+      "right": "tram 表电车"
+    },
+    {
+      "tip": "美式说 streetcar",
+      "text": "英式才叫 tram。",
+      "wrong": "美式也说 tram",
+      "right": "美式常说 streetcar"
+    },
+    {
+      "tip": "上车用 take 或 catch",
+      "text": "说 take the tram。",
+      "wrong": "take on the tram",
+      "right": "take the tram"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tram",
+        "有轨电车",
+        "take the tram"
+      ],
+      [
+        "bus",
+        "公交车",
+        "catch a bus"
+      ],
+      [
+        "subway",
+        "地铁",
+        "by subway"
+      ],
+      [
+        "train",
+        "火车",
+        "a night train"
+      ],
+      [
+        "streetcar",
+        "有轨电车（美）",
+        "an old streetcar"
+      ]
+    ],
+    "chant": "电车 tram，公交 bus，地铁 subway。"
+  },
+  "fills": [
+    {
+      "sentence": "Let us take the ___ to the museum.",
+      "answer": "tram",
+      "hint": "电车"
+    },
+    {
+      "sentence": "The ___ runs along the old street.",
+      "answer": "tram",
+      "hint": "电车"
+    },
+    {
+      "sentence": "We waited at the ___ stop in the rain.",
+      "answer": "tram",
+      "hint": "电车"
+    },
+    {
+      "sentence": "The city brought back the ___ to cut traffic.",
+      "answer": "tram",
+      "hint": "电车"
+    },
+    {
+      "sentence": "The ___ was full of people at six.",
+      "answer": "tram",
+      "hint": "电车"
+    }
+  ],
+  "review": [
+    "复述红皮电车滑过轨道的画面",
+    "tram 指车",
+    "美式 streetcar",
+    "take the tram"
+  ],
+  "writeSample": "Let us take the {{w}} to the museum this morning."
+}

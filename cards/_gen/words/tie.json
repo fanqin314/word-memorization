@@ -1,0 +1,210 @@
+{
+  "word": "tie",
+  "ipaUK": "taɪ",
+  "ipaUS": "taɪ",
+  "pos": "v./n.",
+  "gloss": "系 · 领带 · 联系",
+  "skin": {
+    "name": "系 · 领带 · 联系",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "tie < 古英语 tigan（拴）",
+    "origin": "用绳子绕两圈拉紧",
+    "sense": "系上，也指把人拴住的关系"
+  },
+  "scene": {
+    "main": "她蹲在湖边草地上，把散落的木柴归成一捆，绳子绕两圈再拉紧打结——让几样东西被同一根绳拴住",
+    "sub": "现在分词是 tying，不是 tieing",
+    "template": "tie",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "tie",
+      "p": "/taɪ/",
+      "m": "系；绑"
+    },
+    {
+      "pos": "v.",
+      "w": "untie",
+      "p": "/ʌnˈtaɪ/",
+      "m": "解开"
+    },
+    {
+      "pos": "n.",
+      "w": "knot",
+      "p": "/nɒt/",
+      "m": "结"
+    },
+    {
+      "pos": "n.",
+      "w": "rope",
+      "p": "/rəʊp/",
+      "m": "绳子"
+    },
+    {
+      "pos": "n.",
+      "w": "connection",
+      "p": "/kəˈnekʃn/",
+      "m": "联系"
+    },
+    {
+      "pos": "v.",
+      "w": "bind",
+      "p": "/baɪnd/",
+      "m": "捆；绑"
+    },
+    {
+      "pos": "n.",
+      "w": "necktie",
+      "p": "/ˈnektaɪ/",
+      "m": "领带"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tie a knot",
+      "meaning": "打结"
+    },
+    {
+      "pattern": "wear a tie",
+      "meaning": "戴领带"
+    },
+    {
+      "pattern": "family ties",
+      "meaning": "家庭纽带"
+    },
+    {
+      "pattern": "strengthen ties",
+      "meaning": "加强联系"
+    },
+    {
+      "pattern": "tie up",
+      "meaning": "捆好；占用"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He wore a blue {{w}} to the interview.",
+      "cn": "他系了条蓝领带去面试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d the boat to the tree.",
+      "cn": "他们把船拴在树上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Trade {{w}}s between the two cities are strong.",
+      "cn": "两座城市间贸易往来密切。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d her hair back with a ribbon.",
+      "cn": "她用丝带把头发系在脑后。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "现在分词是 tying",
+      "text": "去 ie 加 ing。",
+      "wrong": "tieing",
+      "right": "tying"
+    },
+    {
+      "tip": "关系义常用复数",
+      "text": "ties 表纽带。",
+      "wrong": "a strong tie between them",
+      "right": "strong ties between them"
+    },
+    {
+      "tip": "tie 的反义是 untie",
+      "text": "解开是 untie。",
+      "wrong": "untie 表把东西拴上",
+      "right": "untie 表解开"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tie",
+        "系；领带",
+        "tie a knot"
+      ],
+      [
+        "bind",
+        "捆；装订",
+        "bind the books"
+      ],
+      [
+        "fasten",
+        "扣紧",
+        "fasten your seat belt"
+      ],
+      [
+        "knot",
+        "结",
+        "tie a knot"
+      ],
+      [
+        "link",
+        "连接",
+        "link the two"
+      ]
+    ],
+    "chant": "打结 tie，解开 untie，领带也是 tie。"
+  },
+  "fills": [
+    {
+      "sentence": "He wore a blue ___ to the interview.",
+      "answer": "tie",
+      "hint": "领带"
+    },
+    {
+      "sentence": "They ___d the boat to the tree.",
+      "answer": "tie",
+      "hint": "拴"
+    },
+    {
+      "sentence": "Trade ___s between the two cities are strong.",
+      "answer": "tie",
+      "hint": "联系"
+    },
+    {
+      "sentence": "She ___d her hair back with a ribbon.",
+      "answer": "tie",
+      "hint": "系"
+    },
+    {
+      "sentence": "It is hard to ___ this knot in the dark.",
+      "answer": "tie",
+      "hint": "打"
+    }
+  ],
+  "review": [
+    "复述湖边捆木柴的画面",
+    "现在分词 tying",
+    "ties 常用复数",
+    "untie 反义"
+  ],
+  "writeSample": "They {{w}}d the boat to the tree by the lake."
+}

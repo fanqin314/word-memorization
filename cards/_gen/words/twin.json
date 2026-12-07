@@ -1,0 +1,210 @@
+{
+  "word": "twin",
+  "ipaUK": "twɪn",
+  "ipaUS": "twɪn",
+  "pos": "n./adj.",
+  "gloss": "双胞胎之一 · 成对的",
+  "skin": {
+    "name": "双胞胎 · 成对的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "twin < 古英语 twinn（成双）",
+    "origin": "一次生下来的两个",
+    "sense": "成对的东西也能叫 twin"
+  },
+  "scene": {
+    "main": "她把两个裹在同一条花布里的婴儿一起抱在怀里，两个小脑袋挨着——同一个妈妈一胎生下的两个",
+    "sub": "双胞胎之一是 a twin，两个是 twins",
+    "template": "twin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "twin",
+      "p": "/twɪn/",
+      "m": "双胞胎之一"
+    },
+    {
+      "pos": "adj.",
+      "w": "twin",
+      "p": "/twɪn/",
+      "m": "成对的"
+    },
+    {
+      "pos": "n.",
+      "w": "twins",
+      "p": "/twɪnz/",
+      "m": "双胞胎"
+    },
+    {
+      "pos": "n.",
+      "w": "brother",
+      "p": "/ˈbrʌðə/",
+      "m": "兄弟"
+    },
+    {
+      "pos": "n.",
+      "w": "sister",
+      "p": "/ˈsɪstə/",
+      "m": "姐妹"
+    },
+    {
+      "pos": "adj.",
+      "w": "identical",
+      "p": "/aɪˈdentɪkl/",
+      "m": "完全相同的"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一对"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "identical twins",
+      "meaning": "同卵双胞胎"
+    },
+    {
+      "pattern": "twin sister",
+      "meaning": "双胞胎姐妹"
+    },
+    {
+      "pattern": "twin beds",
+      "meaning": "两张单人床"
+    },
+    {
+      "pattern": "twin brother",
+      "meaning": "双胞胎兄弟"
+    },
+    {
+      "pattern": "a twin room",
+      "meaning": "双床房"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a {{w}} brother at our school.",
+      "cn": "她有个双胞胎哥哥在我们学校。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s look exactly the same.",
+      "cn": "这对双胞胎长得一模一样。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We booked a {{w}} room for two nights.",
+      "cn": "我们订了两晚的双床房。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is the older of the {{w}}s by ten minutes.",
+      "cn": "他是双胞胎里大十分钟的那个。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一个是 a twin",
+      "text": "两个说 the twins。",
+      "wrong": "two twin",
+      "right": "the twins"
+    },
+    {
+      "tip": "同卵说 identical twins",
+      "text": "不用 same。",
+      "wrong": "same twins",
+      "right": "identical twins"
+    },
+    {
+      "tip": "作定语不变复数",
+      "text": "twin beds。",
+      "wrong": "twins beds",
+      "right": "twin beds"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "twin",
+        "双胞胎之一",
+        "my twin sister"
+      ],
+      [
+        "twins",
+        "双胞胎（两人）",
+        "the twins are here"
+      ],
+      [
+        "identical",
+        "完全相同的",
+        "identical twins"
+      ],
+      [
+        "pair",
+        "一对",
+        "a pair of shoes"
+      ],
+      [
+        "double",
+        "双的",
+        "a double bed"
+      ]
+    ],
+    "chant": "双胞胎 twin，两个是 twins，同卵 identical twins。"
+  },
+  "fills": [
+    {
+      "sentence": "She has a ___ brother at our school.",
+      "answer": "twin",
+      "hint": "双胞胎"
+    },
+    {
+      "sentence": "The ___s look exactly the same.",
+      "answer": "twin",
+      "hint": "双胞胎"
+    },
+    {
+      "sentence": "We booked a ___ room for two nights.",
+      "answer": "twin",
+      "hint": "双床"
+    },
+    {
+      "sentence": "He is the older of the ___s.",
+      "answer": "twin",
+      "hint": "双胞胎"
+    },
+    {
+      "sentence": "They are ___ sisters and share one room.",
+      "answer": "twin",
+      "hint": "双胞胎"
+    }
+  ],
+  "review": [
+    "复述抱两个婴儿的画面",
+    "a twin / twins",
+    "identical twins",
+    "twin beds"
+  ],
+  "writeSample": "She has a {{w}} brother at our school."
+}

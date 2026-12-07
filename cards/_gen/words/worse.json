@@ -1,0 +1,210 @@
+{
+  "word": "worse",
+  "ipaUK": "wɜːs",
+  "ipaUS": "wɜːrs",
+  "pos": "adj./adv.",
+  "gloss": "更差的 · 更糟地",
+  "skin": {
+    "name": "更差的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "worse < 古英语 wiersa（更坏）",
+    "origin": "bad 的比较级",
+    "sense": "比原来那一步更差"
+  },
+  "scene": {
+    "main": "两把伞并排摆着，左边那把撑得整齐，右边骨架全折了、伞面翻上去——两个比起来更糟的那个",
+    "sub": "bad 的比较级，最高级是 worst",
+    "template": "worse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "worse",
+      "p": "/wɜːs/",
+      "m": "更差的"
+    },
+    {
+      "pos": "adj.",
+      "w": "worst",
+      "p": "/wɜːst/",
+      "m": "最差的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bad",
+      "p": "/bæd/",
+      "m": "坏的"
+    },
+    {
+      "pos": "adv.",
+      "w": "badly",
+      "p": "/ˈbædli/",
+      "m": "严重地"
+    },
+    {
+      "pos": "v.",
+      "w": "worsen",
+      "p": "/ˈwɜːsn/",
+      "m": "恶化"
+    },
+    {
+      "pos": "adj.",
+      "w": "better",
+      "p": "/ˈbetə/",
+      "m": "更好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "best",
+      "p": "/best/",
+      "m": "最好的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "get worse",
+      "meaning": "变得更糟"
+    },
+    {
+      "pattern": "even worse",
+      "meaning": "甚至更糟"
+    },
+    {
+      "pattern": "make matters worse",
+      "meaning": "使情况更糟"
+    },
+    {
+      "pattern": "worse than before",
+      "meaning": "比以前更差"
+    },
+    {
+      "pattern": "a worse situation",
+      "meaning": "更糟的局面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The weather is getting {{w}}.",
+      "cn": "天气越来越糟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He did {{w}} than last time in the test.",
+      "cn": "这次考试他比上次差。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "To make matters {{w}}, the bus broke down.",
+      "cn": "更糟的是，车还坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The pain in his leg grew {{w}} at night.",
+      "cn": "他夜里腿疼得更厉害。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "worse 是比较级",
+      "text": "不说 more bad。",
+      "wrong": "more bad",
+      "right": "worse"
+    },
+    {
+      "tip": "最高级是 worst",
+      "text": "不是 the worse。",
+      "wrong": "the worse of all",
+      "right": "the worst of all"
+    },
+    {
+      "tip": "比较用 than",
+      "text": "不是 that。",
+      "wrong": "worse that before",
+      "right": "worse than before"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "worse",
+        "更差的",
+        "get worse"
+      ],
+      [
+        "worst",
+        "最差的",
+        "the worst day"
+      ],
+      [
+        "bad",
+        "坏的",
+        "a bad idea"
+      ],
+      [
+        "better",
+        "更好的",
+        "feel better"
+      ],
+      [
+        "worsen",
+        "恶化",
+        "the situation worsened"
+      ]
+    ],
+    "chant": "坏 bad，更坏 worse，最坏 worst。"
+  },
+  "fills": [
+    {
+      "sentence": "The weather is getting ___.",
+      "answer": "worse",
+      "hint": "更糟"
+    },
+    {
+      "sentence": "He did ___ than last time in the test.",
+      "answer": "worse",
+      "hint": "更差"
+    },
+    {
+      "sentence": "To make matters ___, the bus broke down.",
+      "answer": "worse",
+      "hint": "更糟"
+    },
+    {
+      "sentence": "The pain in his leg grew ___ at night.",
+      "answer": "worse",
+      "hint": "更厉害"
+    },
+    {
+      "sentence": "This plan is ___ than the last one.",
+      "answer": "worse",
+      "hint": "更差"
+    }
+  ],
+  "review": [
+    "复述两把伞对比的画面",
+    "bad 的比较级",
+    "make matters worse",
+    "最高级 worst"
+  ],
+  "writeSample": "The weather is getting {{w}}, so take an umbrella."
+}

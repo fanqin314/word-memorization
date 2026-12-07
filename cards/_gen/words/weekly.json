@@ -1,0 +1,210 @@
+{
+  "word": "weekly",
+  "ipaUK": "ˈwiːkli",
+  "ipaUS": "ˈwiːkli",
+  "pos": "adj./adv.",
+  "gloss": "每周的 · 每周一次 · 周刊",
+  "skin": {
+    "name": "每周的 · 周刊",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "weekly = week（周）+ ly",
+    "origin": "每七天来一次",
+    "sense": "作名词是周刊"
+  },
+  "scene": {
+    "main": "她推着装满果蔬的购物车走在货架之间，条纹衫袖子卷起，篮里塞一整周的量——每隔七天来一次的那种",
+    "sub": "形容词和副词都是 weekly",
+    "template": "weekly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "weekly",
+      "p": "/ˈwiːkli/",
+      "m": "每周的"
+    },
+    {
+      "pos": "adv.",
+      "w": "weekly",
+      "p": "/ˈwiːkli/",
+      "m": "每周一次"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "星期"
+    },
+    {
+      "pos": "adj.",
+      "w": "daily",
+      "p": "/ˈdeɪli/",
+      "m": "每日的"
+    },
+    {
+      "pos": "adj.",
+      "w": "monthly",
+      "p": "/ˈmʌnθli/",
+      "m": "每月的"
+    },
+    {
+      "pos": "adj.",
+      "w": "yearly",
+      "p": "/ˈjɪəli/",
+      "m": "每年的"
+    },
+    {
+      "pos": "n.",
+      "w": "magazine",
+      "p": "/ˌmæɡəˈziːn/",
+      "m": "杂志"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a weekly meeting",
+      "meaning": "每周例会"
+    },
+    {
+      "pattern": "weekly earnings",
+      "meaning": "周收入"
+    },
+    {
+      "pattern": "published weekly",
+      "meaning": "每周出版"
+    },
+    {
+      "pattern": "a weekly report",
+      "meaning": "周报"
+    },
+    {
+      "pattern": "twice weekly",
+      "meaning": "每周两次"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We have a {{w}} meeting on Monday.",
+      "cn": "我们周一有每周例会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The magazine is published {{w}}.",
+      "cn": "这本杂志每周出版。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please send me a {{w}} report.",
+      "cn": "请每周给我一份报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He visits his parents {{w}}.",
+      "cn": "他每周去看父母。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形容词副词同形",
+      "text": "a weekly meeting；meet weekly。",
+      "wrong": "every weekly meeting",
+      "right": "a weekly meeting"
+    },
+    {
+      "tip": "不说 every weekly",
+      "text": "weekly 本身含「每」。",
+      "wrong": "every weekly meeting",
+      "right": "every week 或 a weekly meeting"
+    },
+    {
+      "tip": "weekly 不是周末",
+      "text": "周末是 weekend。",
+      "wrong": "weekly 表周末",
+      "right": "weekend 才表周末"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weekly",
+        "每周的",
+        "a weekly report"
+      ],
+      [
+        "daily",
+        "每日的",
+        "daily news"
+      ],
+      [
+        "monthly",
+        "每月的",
+        "a monthly bill"
+      ],
+      [
+        "yearly",
+        "每年的",
+        "a yearly review"
+      ],
+      [
+        "weekend",
+        "周末",
+        "at the weekend"
+      ]
+    ],
+    "chant": "每日 daily，每周 weekly，每月 monthly。"
+  },
+  "fills": [
+    {
+      "sentence": "We have a ___ meeting on Monday.",
+      "answer": "weekly",
+      "hint": "每周"
+    },
+    {
+      "sentence": "The magazine is published ___.",
+      "answer": "weekly",
+      "hint": "每周"
+    },
+    {
+      "sentence": "Please send me a ___ report.",
+      "answer": "weekly",
+      "hint": "每周"
+    },
+    {
+      "sentence": "He visits his parents ___.",
+      "answer": "weekly",
+      "hint": "每周"
+    },
+    {
+      "sentence": "They hold two ___ meetings.",
+      "answer": "weekly",
+      "hint": "每周"
+    }
+  ],
+  "review": [
+    "复述推购物车的画面",
+    "形容词副词同形",
+    "不说 every weekly",
+    "与 weekend 区别"
+  ],
+  "writeSample": "We have a {{w}} meeting every Monday morning."
+}

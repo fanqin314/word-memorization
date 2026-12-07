@@ -1,0 +1,210 @@
+{
+  "word": "usual",
+  "ipaUK": "ˈjuːʒuəl",
+  "ipaUS": "ˈjuːʒuəl",
+  "pos": "adj.",
+  "gloss": "通常的 · 惯常的",
+  "skin": {
+    "name": "通常的 · 惯常的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "usual < 拉丁语 usus（使用、习惯）",
+    "origin": "每次都是这一套",
+    "sense": "照旧、不出意外"
+  },
+  "scene": {
+    "main": "靠窗那个座位上，他照例摊开报纸，女服务员端着盘子过来点头，狗在桌下趴着——每次都这样、不出意外",
+    "sub": "as usual 是照常，than usual 是比平时",
+    "template": "usual",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "usual",
+      "p": "/ˈjuːʒuəl/",
+      "m": "通常的"
+    },
+    {
+      "pos": "adv.",
+      "w": "usually",
+      "p": "/ˈjuːʒuəli/",
+      "m": "通常"
+    },
+    {
+      "pos": "adj.",
+      "w": "unusual",
+      "p": "/ʌnˈjuːʒuəl/",
+      "m": "不寻常的"
+    },
+    {
+      "pos": "adv.",
+      "w": "unusually",
+      "p": "/ʌnˈjuːʒuəli/",
+      "m": "异常地"
+    },
+    {
+      "pos": "adj.",
+      "w": "normal",
+      "p": "/ˈnɔːml/",
+      "m": "正常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "common",
+      "p": "/ˈkɒmən/",
+      "m": "常见的"
+    },
+    {
+      "pos": "n.",
+      "w": "routine",
+      "p": "/ruːˈtiːn/",
+      "m": "常规"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "as usual",
+      "meaning": "像往常一样"
+    },
+    {
+      "pattern": "the usual routine",
+      "meaning": "惯常的生活规律"
+    },
+    {
+      "pattern": "than usual",
+      "meaning": "比平时"
+    },
+    {
+      "pattern": "the usual way",
+      "meaning": "惯常做法"
+    },
+    {
+      "pattern": "business as usual",
+      "meaning": "照常营业"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He arrived late, as {{w}}.",
+      "cn": "他照例迟到了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She got up earlier than {{w}} that day.",
+      "cn": "那天她比平时起得早。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We met at the {{w}} place.",
+      "cn": "我们在老地方见面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop is busier than {{w}} before the holiday.",
+      "cn": "节前店里比平时忙。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "as usual 不加 the",
+      "text": "固定说法。",
+      "wrong": "as the usual",
+      "right": "as usual"
+    },
+    {
+      "tip": "than usual 表比平时",
+      "text": "不加 ly。",
+      "wrong": "than usually",
+      "right": "than usual"
+    },
+    {
+      "tip": "usual 是形容词",
+      "text": "副词是 usually。",
+      "wrong": "as usually",
+      "right": "as usual"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "usual",
+        "通常的",
+        "the usual place"
+      ],
+      [
+        "usually",
+        "通常（副词）",
+        "I usually walk"
+      ],
+      [
+        "normal",
+        "正常的",
+        "normal weather"
+      ],
+      [
+        "common",
+        "常见的",
+        "a common mistake"
+      ],
+      [
+        "routine",
+        "常规",
+        "daily routine"
+      ]
+    ],
+    "chant": "通常的 usual，副词 usually，比平时 than usual。"
+  },
+  "fills": [
+    {
+      "sentence": "He arrived late, as ___.",
+      "answer": "usual",
+      "hint": "往常"
+    },
+    {
+      "sentence": "She got up earlier than ___ that day.",
+      "answer": "usual",
+      "hint": "平时"
+    },
+    {
+      "sentence": "We met at the ___ place.",
+      "answer": "usual",
+      "hint": "惯常的"
+    },
+    {
+      "sentence": "The shop is busier than ___ before the holiday.",
+      "answer": "usual",
+      "hint": "平时"
+    },
+    {
+      "sentence": "That is not his ___ way of working.",
+      "answer": "usual",
+      "hint": "惯常"
+    }
+  ],
+  "review": [
+    "复述靠窗看报的画面",
+    "as usual 不加 the",
+    "than usual",
+    "usual 是形容词"
+  ],
+  "writeSample": "He arrived late again, as {{w}}, and nobody cared."
+}

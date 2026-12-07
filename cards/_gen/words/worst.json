@@ -1,0 +1,210 @@
+{
+  "word": "worst",
+  "ipaUK": "wɜːst",
+  "ipaUS": "wɜːrst",
+  "pos": "adj./n.",
+  "gloss": "最差的 · 最糟的情况",
+  "skin": {
+    "name": "最差的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "worst < 古英语 wierrest（最坏）",
+    "origin": "bad 的最高级",
+    "sense": "一排里最差的那个"
+  },
+  "scene": {
+    "main": "她两手抱住头趴在桌上，面前摆着插了蜡烛的巧克力蛋糕、派和一堆甜点，一口没动——一堆里最差的那个结局",
+    "sub": "worse 是比较级，worst 是最高级",
+    "template": "worst",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "worst",
+      "p": "/wɜːst/",
+      "m": "最差的"
+    },
+    {
+      "pos": "adj.",
+      "w": "worse",
+      "p": "/wɜːs/",
+      "m": "更差的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bad",
+      "p": "/bæd/",
+      "m": "坏的"
+    },
+    {
+      "pos": "adj.",
+      "w": "best",
+      "p": "/best/",
+      "m": "最好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "badly",
+      "p": "/ˈbædli/",
+      "m": "严重地"
+    },
+    {
+      "pos": "v.",
+      "w": "worsen",
+      "p": "/ˈwɜːsn/",
+      "m": "恶化"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the worst possible outcome",
+      "meaning": "最坏的可能结果"
+    },
+    {
+      "pattern": "at worst",
+      "meaning": "在最坏的情况下"
+    },
+    {
+      "pattern": "prepare for the worst",
+      "meaning": "做最坏的打算"
+    },
+    {
+      "pattern": "worst affected",
+      "meaning": "受影响最严重的"
+    },
+    {
+      "pattern": "the worst day of my life",
+      "meaning": "我人生最糟的一天"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "That was the {{w}} film I have seen.",
+      "cn": "那是我看过最差的电影。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "At {{w}}, we will lose one day.",
+      "cn": "最坏也就是耽误一天。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The south was the {{w}} affected area.",
+      "cn": "南方是受灾最重的地区。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must prepare for the {{w}}.",
+      "cn": "我们必须做最坏的打算。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "worst 是最高级",
+      "text": "不说 most bad。",
+      "wrong": "most bad",
+      "right": "the worst"
+    },
+    {
+      "tip": "前面常加 the",
+      "text": "最高级带定冠词。",
+      "wrong": "worst day of my life 中间少 the",
+      "right": "the worst day of my life"
+    },
+    {
+      "tip": "at worst 不加 the",
+      "text": "固定短语。",
+      "wrong": "at the worst",
+      "right": "at worst"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "worst",
+        "最差的",
+        "the worst film"
+      ],
+      [
+        "worse",
+        "更差的",
+        "get worse"
+      ],
+      [
+        "bad",
+        "坏的",
+        "a bad day"
+      ],
+      [
+        "best",
+        "最好的",
+        "the best choice"
+      ],
+      [
+        "poor",
+        "差的",
+        "poor quality"
+      ]
+    ],
+    "chant": "坏 bad，更坏 worse，最坏 worst。"
+  },
+  "fills": [
+    {
+      "sentence": "That was the ___ film I have seen.",
+      "answer": "worst",
+      "hint": "最差"
+    },
+    {
+      "sentence": "At ___, we will lose one day.",
+      "answer": "worst",
+      "hint": "最坏"
+    },
+    {
+      "sentence": "The south was the ___ affected area.",
+      "answer": "worst",
+      "hint": "最严重"
+    },
+    {
+      "sentence": "We must prepare for the ___.",
+      "answer": "worst",
+      "hint": "最坏情况"
+    },
+    {
+      "sentence": "It was the ___ day of my life.",
+      "answer": "worst",
+      "hint": "最糟"
+    }
+  ],
+  "review": [
+    "复述抱头趴桌的画面",
+    "worst 是最高级",
+    "at worst",
+    "the worst day"
+  ],
+  "writeSample": "That was the {{w}} film I have ever seen."
+}

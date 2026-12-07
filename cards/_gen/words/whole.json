@@ -1,0 +1,210 @@
+{
+  "word": "whole",
+  "ipaUK": "həʊl",
+  "ipaUS": "hoʊl",
+  "pos": "adj./n.",
+  "gloss": "整个的 · 完整的 · 整体",
+  "skin": {
+    "name": "整个的 · 整体",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "whole < 古英语 hal（完好）",
+    "origin": "一样不缺，从头到尾",
+    "sense": "和 all 位置相反"
+  },
+  "scene": {
+    "main": "木砧板上放着一整条圆面包，还没有切过一刀，旁边那把刀搁着——一样不缺、从头到尾整个的",
+    "sub": "the whole day = all the day",
+    "template": "whole",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "whole",
+      "p": "/həʊl/",
+      "m": "整个的"
+    },
+    {
+      "pos": "adv.",
+      "w": "wholly",
+      "p": "/ˈhəʊlli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "n.",
+      "w": "wholeness",
+      "p": "/ˈhəʊlnəs/",
+      "m": "完整"
+    },
+    {
+      "pos": "adj.",
+      "w": "entire",
+      "p": "/ɪnˈtaɪə/",
+      "m": "全部的"
+    },
+    {
+      "pos": "adj.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完整的"
+    },
+    {
+      "pos": "adj.",
+      "w": "partial",
+      "p": "/ˈpɑːʃl/",
+      "m": "部分的"
+    },
+    {
+      "pos": "n.",
+      "w": "part",
+      "p": "/pɑːt/",
+      "m": "部分"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the whole day",
+      "meaning": "一整天"
+    },
+    {
+      "pattern": "as a whole",
+      "meaning": "作为整体"
+    },
+    {
+      "pattern": "on the whole",
+      "meaning": "总的来说"
+    },
+    {
+      "pattern": "a whole range of",
+      "meaning": "各种各样的"
+    },
+    {
+      "pattern": "the whole family",
+      "meaning": "全家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He slept the {{w}} afternoon.",
+      "cn": "他睡了一下午。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "On the {{w}}, the plan worked well.",
+      "cn": "总的来说，计划很顺利。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} class went to the museum.",
+      "cn": "全班都去了博物馆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We spent the {{w}} morning cleaning the flat.",
+      "cn": "我们花了一上午打扫公寓。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "语序和 all 相反",
+      "text": "all 在前，whole 在后。",
+      "wrong": "all the day 也说 the day whole",
+      "right": "the whole day = all the day"
+    },
+    {
+      "tip": "on the whole 是总的来说",
+      "text": "the 不能省。",
+      "wrong": "on whole",
+      "right": "on the whole"
+    },
+    {
+      "tip": "whole 是形容词",
+      "text": "the whole of 后接 the + 名词。",
+      "wrong": "whole of day",
+      "right": "the whole of the day"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "whole",
+        "整个的",
+        "the whole day"
+      ],
+      [
+        "entire",
+        "全部的",
+        "the entire class"
+      ],
+      [
+        "complete",
+        "完整的",
+        "a complete set"
+      ],
+      [
+        "all",
+        "所有的",
+        "all the books"
+      ],
+      [
+        "partial",
+        "部分的",
+        "partial payment"
+      ]
+    ],
+    "chant": "整个 whole，全部 entire，部分 partial。"
+  },
+  "fills": [
+    {
+      "sentence": "He slept the ___ afternoon.",
+      "answer": "whole",
+      "hint": "整个"
+    },
+    {
+      "sentence": "On the ___, the plan worked well.",
+      "answer": "whole",
+      "hint": "总的来说"
+    },
+    {
+      "sentence": "The ___ class went to the museum.",
+      "answer": "whole",
+      "hint": "整个"
+    },
+    {
+      "sentence": "We spent the ___ morning cleaning.",
+      "answer": "whole",
+      "hint": "整个"
+    },
+    {
+      "sentence": "He ate the ___ cake by himself.",
+      "answer": "whole",
+      "hint": "整个"
+    }
+  ],
+  "review": [
+    "复述整条面包的画面",
+    "语序 the whole day",
+    "on the whole",
+    "as a whole"
+  ],
+  "writeSample": "He slept the {{w}} afternoon after the exam."
+}

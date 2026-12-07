@@ -1,0 +1,210 @@
+{
+  "word": "wooden",
+  "ipaUK": "ˈwʊdn",
+  "ipaUS": "ˈwʊdn",
+  "pos": "adj.",
+  "gloss": "木制的 · 呆板的",
+  "skin": {
+    "name": "木制的 · 呆板的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "wooden = wood（木）+ en（质的）",
+    "origin": "用木头做成的",
+    "sense": "引申为动作僵硬的"
+  },
+  "scene": {
+    "main": "他坐在低凳上拿锤子往椅面上钉，木椅框架已经立起来，地上散着木屑——用木头做成的那一种",
+    "sub": "woody 是木质感的，不一样",
+    "template": "wooden",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "wooden",
+      "p": "/ˈwʊdn/",
+      "m": "木制的"
+    },
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "木材"
+    },
+    {
+      "pos": "adj.",
+      "w": "wooded",
+      "p": "/ˈwʊdɪd/",
+      "m": "长满树的"
+    },
+    {
+      "pos": "adj.",
+      "w": "woody",
+      "p": "/ˈwʊdi/",
+      "m": "木质的"
+    },
+    {
+      "pos": "n.",
+      "w": "furniture",
+      "p": "/ˈfɜːnɪtʃə/",
+      "m": "家具"
+    },
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː/",
+      "m": "地板"
+    },
+    {
+      "pos": "adj.",
+      "w": "stiff",
+      "p": "/stɪf/",
+      "m": "僵硬的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wooden floor",
+      "meaning": "木地板"
+    },
+    {
+      "pattern": "wooden furniture",
+      "meaning": "木制家具"
+    },
+    {
+      "pattern": "wooden spoon",
+      "meaning": "木勺"
+    },
+    {
+      "pattern": "wooden performance",
+      "meaning": "呆板的表演"
+    },
+    {
+      "pattern": "a wooden box",
+      "meaning": "木箱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The room has a {{w}} floor.",
+      "cn": "房间铺着木地板。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She stirred the soup with a {{w}} spoon.",
+      "cn": "她用木勺搅汤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "All the {{w}} furniture was made by hand.",
+      "cn": "所有木家具都是手工做的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His acting was a little {{w}} at first.",
+      "cn": "他的表演一开始有点僵。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wooden 是木制的",
+      "text": "说材质用的。",
+      "wrong": "wooden 表木头本身",
+      "right": "a wooden chair 表木制的椅子"
+    },
+    {
+      "tip": "woody 是木质感",
+      "text": "气味、口感用它。",
+      "wrong": "wooden 表气味像木头",
+      "right": "woody 表木质感的"
+    },
+    {
+      "tip": "wooden 修饰名词",
+      "text": "不单独当名词用。",
+      "wrong": "a wooden 表一件木器",
+      "right": "a wooden chair 表一把木椅"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wooden",
+        "木制的",
+        "a wooden spoon"
+      ],
+      [
+        "woody",
+        "木质的",
+        "a woody smell"
+      ],
+      [
+        "wooded",
+        "长满树的",
+        "a wooded hill"
+      ],
+      [
+        "stiff",
+        "僵硬的",
+        "a stiff neck"
+      ],
+      [
+        "wood",
+        "木材",
+        "a piece of wood"
+      ]
+    ],
+    "chant": "木制的 wooden，木质的 woody，木材 wood。"
+  },
+  "fills": [
+    {
+      "sentence": "The room has a ___ floor.",
+      "answer": "wooden",
+      "hint": "木"
+    },
+    {
+      "sentence": "She stirred the soup with a ___ spoon.",
+      "answer": "wooden",
+      "hint": "木"
+    },
+    {
+      "sentence": "All the ___ furniture was made by hand.",
+      "answer": "wooden",
+      "hint": "木制"
+    },
+    {
+      "sentence": "His acting was a little ___ at first.",
+      "answer": "wooden",
+      "hint": "呆板"
+    },
+    {
+      "sentence": "He sat on a ___ chair by the fire.",
+      "answer": "wooden",
+      "hint": "木制"
+    }
+  ],
+  "review": [
+    "复述钉椅面的画面",
+    "wooden 与 woody",
+    "wooden 表材质",
+    "引申为呆板"
+  ],
+  "writeSample": "The room has a {{w}} floor and old furniture."
+}

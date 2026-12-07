@@ -1,0 +1,210 @@
+{
+  "word": "vase",
+  "ipaUK": "vɑːz",
+  "ipaUS": "veɪs",
+  "pos": "n.",
+  "gloss": "花瓶",
+  "skin": {
+    "name": "花瓶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "vase < 拉丁语 vas（容器）",
+    "origin": "肚子空着、口收得小",
+    "sense": "专用来插花的那只"
+  },
+  "scene": {
+    "main": "窗台上那只玻璃瓶里插着几支橙色郁金香，日头斜着打进来，瓶身在桌面映出一小片光——专用来插花的容器",
+    "sub": "英式读 /vɑːz/，美式读 /veɪs/",
+    "template": "vase",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "vase",
+      "p": "/vɑːz/",
+      "m": "花瓶"
+    },
+    {
+      "pos": "n.",
+      "w": "flower",
+      "p": "/ˈflaʊə/",
+      "m": "花"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃"
+    },
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "盆；罐"
+    },
+    {
+      "pos": "n.",
+      "w": "jar",
+      "p": "/dʒɑː/",
+      "m": "广口瓶"
+    },
+    {
+      "pos": "n.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "瓶子"
+    },
+    {
+      "pos": "n.",
+      "w": "bowl",
+      "p": "/bəʊl/",
+      "m": "碗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a vase of flowers",
+      "meaning": "一瓶花"
+    },
+    {
+      "pattern": "a glass vase",
+      "meaning": "玻璃花瓶"
+    },
+    {
+      "pattern": "a ceramic vase",
+      "meaning": "陶瓷花瓶"
+    },
+    {
+      "pattern": "put flowers in a vase",
+      "meaning": "把花插进瓶里"
+    },
+    {
+      "pattern": "a tall vase",
+      "meaning": "高花瓶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the flowers in the {{w}}, please.",
+      "cn": "请把花插进花瓶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A blue {{w}} stood on the window sill.",
+      "cn": "窗台上放着个蓝花瓶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She knocked the {{w}} off the table.",
+      "cn": "她把花瓶从桌上碰掉了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was filled with white roses.",
+      "cn": "瓶里插满了白玫瑰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "两种读音都对",
+      "text": "英式 /vɑːz/，美式 /veɪs/。",
+      "wrong": "vase 只有 /veɪs/ 一种读音",
+      "right": "vase 英读 /vɑːz/ 美读 /veɪs/"
+    },
+    {
+      "tip": "专指花器",
+      "text": "不是水罐。",
+      "wrong": "vase 表装水的瓶子",
+      "right": "vase 专指花器"
+    },
+    {
+      "tip": "可数",
+      "text": "两只要说 vases。",
+      "wrong": "two vase",
+      "right": "two vases"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "vase",
+        "花瓶",
+        "a glass vase"
+      ],
+      [
+        "pot",
+        "盆；罐",
+        "a flower pot"
+      ],
+      [
+        "jar",
+        "广口瓶",
+        "a jar of honey"
+      ],
+      [
+        "bottle",
+        "瓶子",
+        "a water bottle"
+      ],
+      [
+        "bowl",
+        "碗",
+        "a bowl of rice"
+      ]
+    ],
+    "chant": "插花是 vase，种花是 pot，装酱是 jar。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the flowers in the ___, please.",
+      "answer": "vase",
+      "hint": "花瓶"
+    },
+    {
+      "sentence": "A blue ___ stood on the window sill.",
+      "answer": "vase",
+      "hint": "花瓶"
+    },
+    {
+      "sentence": "She knocked the ___ off the table.",
+      "answer": "vase",
+      "hint": "花瓶"
+    },
+    {
+      "sentence": "The ___ was filled with white roses.",
+      "answer": "vase",
+      "hint": "花瓶"
+    },
+    {
+      "sentence": "Two ___s were broken in the move.",
+      "answer": "vase",
+      "hint": "花瓶"
+    }
+  ],
+  "review": [
+    "复述窗台郁金香的画面",
+    "英式 / 美式读音",
+    "vase 与 pot",
+    "复数 vases"
+  ],
+  "writeSample": "Put the flowers in the {{w}} on the window sill."
+}

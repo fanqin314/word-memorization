@@ -6,16 +6,17 @@
 - 两件套：`cards/_gen/words/<w>.json`（数据）+ `cards/_gen/heroes/<w>.js`（眉头，用 `hero-kit`）→ `node cards/_gen/build.js <w...> --force`。有 `mobile/img/atlas/<w>.webp` 就自动走插画，`scenes/<w>.js` 变死代码，不必写。
 - JSON 契约（强校验）：family 6~8、collocations 5、examples 4、pitfalls 3、compare.rows 5~6、fills 5、review 4。
 - **pitfalls 必须写成短语级对照**：`wrong` / `right` 两边都是英文短语（`much robot → many robots`）。写成"两词一样 → 有差别"这类概念判断不合规范（第 15 轮为此返工 167/300 条）。自查：`wrong`/`right` 里没有 `[A-Za-z]` 就是不合格。
+- **每写完一批 25 词就立刻跑校验，别攒到最后**：第 16 轮四批分别退回 19 / 29 / 14 / 23 条不合格（全是「可数 / 不可数」「只指 A / 也指 B」），因为每批都攒着等到最后才发现。校验脚本要一次查四项：`scene.main` 上下限 34~49、pitfalls 两侧含英文、fills 每条含 `___`、每条 example 含 `{{w}}`。
 - 例句占位符**只有 `{{w}}`**；变形自己写后缀（y 结尾动词用 must/will/can + 原形）。写完必跑 `grep -rho '{{[a-z]*}}' cards/_gen/words/*.json | sort | uniq -c`。
 - **fills 的 5 句每条必须含 `___`**，漏一处 `build.js` 会报「填空题缺少 ___ 占位」并**中断整个 build**（后续词全部不生成）。批量写完先跑一遍检查脚本。
-- `writeSample` 必须 >20 字符，短句最容易翻车（'What is your {{w}}?' 只有 18）。句首大写的词（Let/Ask/Think）要把 `{{w}}` 挪进句中，否则没有占位符。
+- `writeSample` 必须 >20 字符，短句最容易翻车（'What is your {{w}}?' 只有 18；`I have a {{w}} ache.` 恰好 20 也不算 >20）。写在 30 字符上下最稳，句首大写的词（Let/Ask/Think）要把 `{{w}}` 挪进句中，否则没有占位符。
 - `writeSample` 里的 `{{w}}` 由 build 自动替换（2026-12-07 修，之前漏了，全库 844 张造句框 placeholder 直接露出 `{{w}}`）。自检时如果又看到 `placeholder` 里带 `{{w}}`，就是这里的替换被回退了。
 - 文案必须**先看图再写**：词光图是通用场景插画，不针对词义生成，先写文案再套图必错位。且**只写图里确实出现的人/物**——凭想象补"站着的人""窗帘""水瓶"必返工（第 12 轮改了 3 张）。
 
 ## 意象卡文案：借图说词，不是图注（2026-12-07 用户要求）
 - **`scene.main` 必须是"画面起头 → `——` → 落到词义"**，禁止清点物件（"旁边有两只杯子和一盘水果，背景是浅色墙"这种）。用户原话："不要是只对图片的描述，更多是借图片描述单词方便记忆"。
 - 标准句式：`<图里那个最典型的形态/动作>——<这词指什么/干什么用/和别的词差在哪>`。例：`那只深蓝搪瓷壶肚子鼓、嘴往上翘，水一滚就从嘴里喷白汽——专管烧开水的就它，有盖有把手，不装别的`。
-- 长度 **34~49 字（49 是硬线）**，中位控制在 40~43：`.ic-main` 22px 在 430 宽屏上正好 3 行；超 50 字会到 4 行，压扁首屏。**写完必须跑一遍长度统计**——第 15 轮凭"写全画面"的直觉写，39/100 超限（最长 64），全部返工。`build.js` 渲染时自动补句号，文案末尾不写句号。
+- 长度 **34~49 字（49 是硬线，34 是下限，两头都容易踩）**，中位控制在 40~43：`.ic-main` 22px 在 430 宽屏上正好 3 行；超 50 字会到 4 行，压扁首屏，不足 34 字则显得单薄、图片压过文字。**写完必须跑一遍上下限统计**——第 15 轮 39/100 超上限（最长 64），第 16 轮每批又有 2~6 条掉到 32~33。`build.js` 渲染时自动补句号，文案末尾不写句号。
 - 抽象词/虚词照样这么写：抓图里的一个转折点落到词义——`however`="左边一片阳光、右边一片雨幕压下来——同一件事偏有两种说法"；`except`="只有一个女孩被留在圈外——它是圈里那些之外的那一个"。
 - `scene.sub`=一句更口语的锚点/辨析（"烧水的那只，不是泡茶的杯"/"先划一堆，再把它划出去"），**不复述 main**。
 - 中文引号用「」，不用 ASCII `"`。
@@ -43,6 +44,8 @@
 
 ## 选词与取图
 - **选词必须对齐 `cards/_gen/data/cet4.txt`（四级大纲 4524 词）+ atlas 的 `cefr` 字段分层**，按 A1→A2→B1→B2 推进。**不要按 atlas 词库字母序挑**——前 9 轮那么做导致完成度倒金字塔（A1 61%/A2 10%/B1 14%/B2 8%）。
+- **当前进度（第 16 轮后）**：卡片 1575 张、覆盖率 33.1%。A2 池 `.tmp/r12_pool.json` 已取到索引 532（末词 text），**只剩 75 词**，再做一轮 A2 就见底，之后要换 B1 池（按 atlas `cefr` 取 3 级）。
+- 计覆盖率别直接读 cet4.txt 的行（首行有 UTF-8 BOM 和「大学英语四级词汇表」标题）：跳过 BOM/标题行、按空白与逗号切词、只留纯字母 token，再去和 `cards/*/*.html` 的文件名求交。
   - atlas 每条 `words[i] = [word_lower, word, zh, ipa, cefr(0~5), topic(索引), media]`；CEFR 映射 `['A1','A2','B1','B2','C1','C2']`，topic 查 `idx['topics']`。
   - 剔除：纯虚词/代词/数词（about/and/by/eighteen/first…）、专有名词（国名/语言/月份/星期）、助动词变体。
 - 取图顺序：Word Atlas（`api.github.com/repos/designfuchen/word-atlas/contents/public/atlas/img/<w>.webp` 取 base64 `content`，最稳；raw/jsdelivr 常 502）→ 其它 CC0/CC BY → AI 生成 → 手绘。
@@ -54,7 +57,7 @@
 ## 发音与音频（2026-12-07 补）
 - `card-base.js` 早已实现**真人音频优先 + TTS 回落**：先请求 `mobile/audio/<word小写>.mp3`，404 或播放失败才走 `speechSynthesis`（en-US / rate .85），并置 `speechMiss` 下次直接 TTS。**卡片零改动即生效**——1176 张卡全引同一个 card-base.js，丢文件进目录即可，以后 build 的新卡自动继承。
 - **发音已全自动，不用额外一步**：`build.js` 收尾会自动调 `cards/_gen/audio.js`，只给本次 build 的词补 mp3（已有则跳过）。断网/超时 45s 上限后放弃、不阻塞 build。手动全库补：`node cards/_gen/audio.js`（1170 词约 3s，全是本地 stat 跳过）。源 `raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/us/<w>.mp3`，raw 直连**不需要 token**；只写 `mobile/audio/`，不碰卡片。
-- 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。全库 1460 词有真人音，15 MB，平均 8~10 KB/词。
+- 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。全库 1560 词有真人音（第 16 轮补齐 100/100），约 16 MB，平均 8~10 KB/词。
 - **build 自动补音频会大面积失败，属常态**：一批 100 词通常只成功 20 来个、失败七八十个（raw 连续请求后限流）。把失败的词按 **24 个一组**再喂 `node cards/_gen/audio.js <w...>`，每组 1~2 个失败，再补最后一小组即可；不要指望 build 一次补完。
 - **15 个词 atlas 未收录**（anticipate/correlate/dilemma/emphasize/ephemeral/gregarious/judicious/kinetic/lucid/persist/reflect/suspend/sustain/ubiquitous/xenophobia），请求 404 自动回落 TTS，属正常行为，别去"修"。
 - `mobile/sw.js` 的 `cacheFirst` 只缓存 `ok`/`opaque` 响应，404 不进缓存，补音频后不用升 CACHE 版本号。

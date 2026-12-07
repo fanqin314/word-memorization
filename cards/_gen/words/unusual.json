@@ -1,0 +1,210 @@
+{
+  "word": "unusual",
+  "ipaUK": "ʌnˈjuːʒuəl",
+  "ipaUS": "ʌnˈjuːʒuəl",
+  "pos": "adj.",
+  "gloss": "不寻常的 · 特别的",
+  "skin": {
+    "name": "不寻常的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "unusual = un（不）+ usual（平常的）",
+    "origin": "和平时那套不一样",
+    "sense": "少见，但不等于奇怪"
+  },
+  "scene": {
+    "main": "她在摊前举起一根分叉成两条的胡萝卜，眉毛挑起来，摊上其余的都直溜溜——和常见样子不一样的",
+    "sub": "It is unusual for sb to do 很常用",
+    "template": "unusual",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "unusual",
+      "p": "/ʌnˈjuːʒuəl/",
+      "m": "不寻常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "usual",
+      "p": "/ˈjuːʒuəl/",
+      "m": "通常的"
+    },
+    {
+      "pos": "adv.",
+      "w": "unusually",
+      "p": "/ʌnˈjuːʒuəli/",
+      "m": "异常地"
+    },
+    {
+      "pos": "adj.",
+      "w": "uncommon",
+      "p": "/ʌnˈkɒmən/",
+      "m": "少见的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ordinary",
+      "p": "/ˈɔːdnri/",
+      "m": "普通的"
+    },
+    {
+      "pos": "adj.",
+      "w": "strange",
+      "p": "/streɪndʒ/",
+      "m": "奇怪的"
+    },
+    {
+      "pos": "adj.",
+      "w": "rare",
+      "p": "/reə/",
+      "m": "稀有的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "unusual circumstances",
+      "meaning": "特殊情况"
+    },
+    {
+      "pattern": "an unusual feature",
+      "meaning": "不寻常的特征"
+    },
+    {
+      "pattern": "highly unusual",
+      "meaning": "极不寻常"
+    },
+    {
+      "pattern": "an unusual name",
+      "meaning": "少见的名字"
+    },
+    {
+      "pattern": "nothing unusual",
+      "meaning": "没什么异常"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} for him to be late.",
+      "cn": "他迟到是很少见的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bird has an {{w}} call.",
+      "cn": "这种鸟的叫声很特别。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nothing {{w}} happened that night.",
+      "cn": "那晚没发生什么异常。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is not {{w}} to see snow here in May.",
+      "cn": "这儿五月下雪并不稀奇。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "用 It is unusual for sb to do",
+      "text": "不用 that。",
+      "wrong": "It is unusual that him to come",
+      "right": "It is unusual for him to come"
+    },
+    {
+      "tip": "反义是 usual",
+      "text": "不是 common。",
+      "wrong": "unusual 反义是 common",
+      "right": "unusual 反义是 usual"
+    },
+    {
+      "tip": "不一定带贬义",
+      "text": "只是少见。",
+      "wrong": "unusual 表奇怪得不好",
+      "right": "unusual 只表少见"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "unusual",
+        "不寻常的",
+        "an unusual name"
+      ],
+      [
+        "uncommon",
+        "少见的",
+        "an uncommon plant"
+      ],
+      [
+        "strange",
+        "奇怪的",
+        "a strange noise"
+      ],
+      [
+        "rare",
+        "稀有的",
+        "a rare bird"
+      ],
+      [
+        "usual",
+        "通常的",
+        "the usual way"
+      ]
+    ],
+    "chant": "少见 unusual，奇怪 strange，稀有 rare。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ for him to be late.",
+      "answer": "unusual",
+      "hint": "少见"
+    },
+    {
+      "sentence": "The bird has an ___ call.",
+      "answer": "unusual",
+      "hint": "特别的"
+    },
+    {
+      "sentence": "Nothing ___ happened that night.",
+      "answer": "unusual",
+      "hint": "异常"
+    },
+    {
+      "sentence": "It is not ___ to see snow here in May.",
+      "answer": "unusual",
+      "hint": "稀奇"
+    },
+    {
+      "sentence": "That is a very ___ way to travel.",
+      "answer": "unusual",
+      "hint": "不寻常的"
+    }
+  ],
+  "review": [
+    "复述双头胡萝卜的画面",
+    "It is unusual for sb to do",
+    "反义 usual",
+    "与 strange 区别"
+  ],
+  "writeSample": "It is {{w}} for him to be late for class."
+}

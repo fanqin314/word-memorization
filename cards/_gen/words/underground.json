@@ -1,0 +1,210 @@
+{
+  "word": "underground",
+  "ipaUK": "ˈʌndəɡraʊnd",
+  "ipaUS": "ˈʌndərɡraʊnd",
+  "pos": "adj./n.",
+  "gloss": "地下的 · 地下 · 地铁",
+  "skin": {
+    "name": "地下的 · 地铁",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "underground = under（下）+ ground（地面）",
+    "origin": "地面之下那一层",
+    "sense": "地铁也叫 the underground"
+  },
+  "scene": {
+    "main": "地面之下挖出好几层车位，一排排车停在水泥柱之间，头顶就是街道和树——地面以下的那一层",
+    "sub": "英式 the underground 指地铁",
+    "template": "underground",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "underground",
+      "p": "/ˈʌndəɡraʊnd/",
+      "m": "地下的"
+    },
+    {
+      "pos": "n.",
+      "w": "underground",
+      "p": "/ˈʌndəɡraʊnd/",
+      "m": "地铁（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "subway",
+      "p": "/ˈsʌbweɪ/",
+      "m": "地铁（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "tunnel",
+      "p": "/ˈtʌnl/",
+      "m": "隧道"
+    },
+    {
+      "pos": "n.",
+      "w": "basement",
+      "p": "/ˈbeɪsmənt/",
+      "m": "地下室"
+    },
+    {
+      "pos": "adv.",
+      "w": "above",
+      "p": "/əˈbʌv/",
+      "m": "在上面"
+    },
+    {
+      "pos": "n.",
+      "w": "ground",
+      "p": "/ɡraʊnd/",
+      "m": "地面"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "underground station",
+      "meaning": "地铁站"
+    },
+    {
+      "pattern": "underground car park",
+      "meaning": "地下停车场"
+    },
+    {
+      "pattern": "travel underground",
+      "meaning": "在地下乘车"
+    },
+    {
+      "pattern": "go underground",
+      "meaning": "转入秘密活动"
+    },
+    {
+      "pattern": "underground water",
+      "meaning": "地下水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take the {{w}} to the city centre.",
+      "cn": "坐地铁去市中心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They built an {{w}} car park under the square.",
+      "cn": "他们在广场下修了地下停车场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is faster than the bus.",
+      "cn": "地铁比公交快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The river runs {{w}} for two kilometres.",
+      "cn": "这条河在地下流了两公里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式指地铁",
+      "text": "美式说 subway。",
+      "wrong": "the underground 表地道",
+      "right": "the underground 表地铁"
+    },
+    {
+      "tip": "形容词重音在后",
+      "text": "名词重音在前。",
+      "wrong": "/ˈʌndəɡraʊnd/ 是形容词读音",
+      "right": "/ˌʌndəˈɡraʊnd/ 是形容词读音"
+    },
+    {
+      "tip": "美式地铁说 subway",
+      "text": "英式指地下通道。",
+      "wrong": "subway 在英式表地铁",
+      "right": "subway 在美式表地铁"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "underground",
+        "地下的；地铁（英）",
+        "the London underground"
+      ],
+      [
+        "subway",
+        "地铁（美）",
+        "by subway"
+      ],
+      [
+        "tunnel",
+        "隧道",
+        "through the tunnel"
+      ],
+      [
+        "basement",
+        "地下室",
+        "in the basement"
+      ],
+      [
+        "overground",
+        "地上的",
+        "an overground line"
+      ]
+    ],
+    "chant": "地下 underground，地铁英式 underground、美式 subway。"
+  },
+  "fills": [
+    {
+      "sentence": "Take the ___ to the city centre.",
+      "answer": "underground",
+      "hint": "地铁"
+    },
+    {
+      "sentence": "They built an ___ car park under the square.",
+      "answer": "underground",
+      "hint": "地下"
+    },
+    {
+      "sentence": "The ___ is faster than the bus.",
+      "answer": "underground",
+      "hint": "地铁"
+    },
+    {
+      "sentence": "The river runs ___ for two kilometres.",
+      "answer": "underground",
+      "hint": "在地下"
+    },
+    {
+      "sentence": "We waited at the ___ station.",
+      "answer": "underground",
+      "hint": "地铁"
+    }
+  ],
+  "review": [
+    "复述地下停车场的画面",
+    "英式地铁用法",
+    "形容词重音后移",
+    "美式 subway"
+  ],
+  "writeSample": "Take the {{w}} to the city centre, it is faster."
+}

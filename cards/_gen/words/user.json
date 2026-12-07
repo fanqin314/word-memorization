@@ -1,0 +1,210 @@
+{
+  "word": "user",
+  "ipaUK": "ˈjuːzə",
+  "ipaUS": "ˈjuːzə",
+  "pos": "n.",
+  "gloss": "使用者 · 用户",
+  "skin": {
+    "name": "使用者 · 用户",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "user = use（用）+ er（人）",
+    "origin": "手上正在用它的那个人",
+    "sense": "账户、道路、软件都能接"
+  },
+  "scene": {
+    "main": "她坐在书桌前敲笔记本，一盏吊灯垂下来照着桌面，猫在桌下蜷着——正在用这件东西的那个人",
+    "sub": "user account 是用户账户",
+    "template": "user",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "user",
+      "p": "/ˈjuːzə/",
+      "m": "使用者"
+    },
+    {
+      "pos": "v.",
+      "w": "use",
+      "p": "/juːz/",
+      "m": "使用"
+    },
+    {
+      "pos": "adj.",
+      "w": "useful",
+      "p": "/ˈjuːsfl/",
+      "m": "有用的"
+    },
+    {
+      "pos": "adj.",
+      "w": "usable",
+      "p": "/ˈjuːzəbl/",
+      "m": "可用的"
+    },
+    {
+      "pos": "n.",
+      "w": "usage",
+      "p": "/ˈjuːsɪdʒ/",
+      "m": "用法"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "account",
+      "p": "/əˈkaʊnt/",
+      "m": "账户"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "user account",
+      "meaning": "用户账户"
+    },
+    {
+      "pattern": "user feedback",
+      "meaning": "用户反馈"
+    },
+    {
+      "pattern": "road user",
+      "meaning": "道路使用者"
+    },
+    {
+      "pattern": "regular user",
+      "meaning": "经常使用者"
+    },
+    {
+      "pattern": "user name",
+      "meaning": "用户名"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Every {{w}} needs a password.",
+      "cn": "每个用户都需要密码。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The app has ten million {{w}}s.",
+      "cn": "这个应用有一千万用户。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We welcome {{w}} feedback on the new design.",
+      "cn": "我们欢迎用户对新设计提意见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Cyclists are road {{w}}s too.",
+      "cn": "骑车的人也是道路使用者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "s 读 /z/",
+      "text": "因为来自 use。",
+      "wrong": "user 读 /s/",
+      "right": "user 读 /z/"
+    },
+    {
+      "tip": "user 指人",
+      "text": "usage 才是用法。",
+      "wrong": "user 表用法",
+      "right": "usage 才表用法"
+    },
+    {
+      "tip": "账户说 user account",
+      "text": "这里不加 s。",
+      "wrong": "users account",
+      "right": "user account"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "user",
+        "使用者",
+        "a regular user"
+      ],
+      [
+        "customer",
+        "顾客",
+        "a happy customer"
+      ],
+      [
+        "client",
+        "客户",
+        "a bank client"
+      ],
+      [
+        "usage",
+        "用法",
+        "water usage"
+      ],
+      [
+        "account",
+        "账户",
+        "open an account"
+      ]
+    ],
+    "chant": "使用者 user，用法 usage，顾客 customer。"
+  },
+  "fills": [
+    {
+      "sentence": "Every ___ needs a password.",
+      "answer": "user",
+      "hint": "用户"
+    },
+    {
+      "sentence": "The app has ten million ___s.",
+      "answer": "user",
+      "hint": "用户"
+    },
+    {
+      "sentence": "We welcome ___ feedback on the design.",
+      "answer": "user",
+      "hint": "用户"
+    },
+    {
+      "sentence": "Cyclists are road ___s too.",
+      "answer": "user",
+      "hint": "使用者"
+    },
+    {
+      "sentence": "This ___ name is already taken.",
+      "answer": "user",
+      "hint": "用户"
+    }
+  ],
+  "review": [
+    "复述桌前敲笔记本的画面",
+    "s 读 /z/",
+    "user 与 usage",
+    "user account"
+  ],
+  "writeSample": "Every {{w}} needs a password to log in."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "zebra",
+  "ipaUK": "ˈzebrə",
+  "ipaUS": "ˈziːbrə",
+  "pos": "n.",
+  "gloss": "斑马",
+  "skin": {
+    "name": "斑马",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "zebra < 葡萄牙语 zebra（野驴）",
+    "origin": "一身黑白条纹的野马",
+    "sense": "斑马线也叫 zebra crossing"
+  },
+  "scene": {
+    "main": "斑马站在水洼边低头喝水，黑白条纹在日光下一道道分明，背后是草原和远山——非洲那种一身条纹的野马",
+    "sub": "zebra crossing 是斑马线",
+    "template": "zebra",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "zebra",
+      "p": "/ˈzebrə/",
+      "m": "斑马"
+    },
+    {
+      "pos": "n.",
+      "w": "stripe",
+      "p": "/straɪp/",
+      "m": "条纹"
+    },
+    {
+      "pos": "n.",
+      "w": "horse",
+      "p": "/hɔːs/",
+      "m": "马"
+    },
+    {
+      "pos": "n.",
+      "w": "animal",
+      "p": "/ˈænɪml/",
+      "m": "动物"
+    },
+    {
+      "pos": "n.",
+      "w": "crossing",
+      "p": "/ˈkrɒsɪŋ/",
+      "m": "人行横道"
+    },
+    {
+      "pos": "n.",
+      "w": "Africa",
+      "p": "/ˈæfrɪkə/",
+      "m": "非洲"
+    },
+    {
+      "pos": "n.",
+      "w": "herd",
+      "p": "/hɜːd/",
+      "m": "兽群"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a herd of zebras",
+      "meaning": "一群斑马"
+    },
+    {
+      "pattern": "zebra stripes",
+      "meaning": "斑马条纹"
+    },
+    {
+      "pattern": "zebra crossing",
+      "meaning": "斑马线"
+    },
+    {
+      "pattern": "a young zebra",
+      "meaning": "小斑马"
+    },
+    {
+      "pattern": "black and white like a zebra",
+      "meaning": "像斑马一样黑白相间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} was drinking at the river.",
+      "cn": "一只斑马在河边喝水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Each {{w}} has its own stripe pattern.",
+      "cn": "每只斑马条纹都不一样。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Walk across at the {{w}} crossing.",
+      "cn": "走斑马线过马路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A herd of {{w}}s moved across the plain.",
+      "cn": "一群斑马穿过平原。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 zebras",
+      "text": "直接加 s。",
+      "wrong": "two zebra",
+      "right": "two zebras"
+    },
+    {
+      "tip": "斑马线说 zebra crossing",
+      "text": "英式说法。",
+      "wrong": "zebra line",
+      "right": "zebra crossing"
+    },
+    {
+      "tip": "条纹是 stripe",
+      "text": "zebra 是动物。",
+      "wrong": "zebra 表条纹",
+      "right": "stripe 才表条纹"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "zebra",
+        "斑马",
+        "a young zebra"
+      ],
+      [
+        "horse",
+        "马",
+        "ride a horse"
+      ],
+      [
+        "stripe",
+        "条纹",
+        "black stripes"
+      ],
+      [
+        "crossing",
+        "人行横道",
+        "zebra crossing"
+      ],
+      [
+        "herd",
+        "兽群",
+        "a herd of cows"
+      ]
+    ],
+    "chant": "斑马 zebra，条纹 stripe，斑马线 zebra crossing。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ was drinking at the river.",
+      "answer": "zebra",
+      "hint": "斑马"
+    },
+    {
+      "sentence": "Each ___ has its own stripe pattern.",
+      "answer": "zebra",
+      "hint": "斑马"
+    },
+    {
+      "sentence": "Walk across at the ___ crossing.",
+      "answer": "zebra",
+      "hint": "斑马"
+    },
+    {
+      "sentence": "A herd of ___s moved across the plain.",
+      "answer": "zebra",
+      "hint": "斑马"
+    },
+    {
+      "sentence": "The ___ has black and white stripes.",
+      "answer": "zebra",
+      "hint": "斑马"
+    }
+  ],
+  "review": [
+    "复述水洼边饮水的斑马",
+    "复数 zebras",
+    "zebra crossing",
+    "stripe 是条纹"
+  ],
+  "writeSample": "A {{w}} was drinking quietly at the river."
+}

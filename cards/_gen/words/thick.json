@@ -1,0 +1,210 @@
+{
+  "word": "thick",
+  "ipaUK": "θɪk",
+  "ipaUS": "θɪk",
+  "pos": "adj.",
+  "gloss": "厚的 · 浓的 · 密的",
+  "skin": {
+    "name": "厚的 · 浓的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "thick < 古英语 thicce（密实）",
+    "origin": "两个面之间隔着一段距离",
+    "sense": "厚、粗、浓都用它"
+  },
+  "scene": {
+    "main": "她把一床鼓鼓的羽绒被掀起来搭到床垫上，被子堆得老高——上下两层之间隔着一大段距离",
+    "sub": "厚被子，也说雾浓、头发密",
+    "template": "thick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "thick",
+      "p": "/θɪk/",
+      "m": "厚的"
+    },
+    {
+      "pos": "n.",
+      "w": "thickness",
+      "p": "/ˈθɪknəs/",
+      "m": "厚度"
+    },
+    {
+      "pos": "v.",
+      "w": "thicken",
+      "p": "/ˈθɪkən/",
+      "m": "变厚；变浓"
+    },
+    {
+      "pos": "adv.",
+      "w": "thickly",
+      "p": "/ˈθɪkli/",
+      "m": "厚厚地"
+    },
+    {
+      "pos": "adj.",
+      "w": "thin",
+      "p": "/θɪn/",
+      "m": "薄的"
+    },
+    {
+      "pos": "n.",
+      "w": "fog",
+      "p": "/fɒɡ/",
+      "m": "雾"
+    },
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "头发"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "thick fog",
+      "meaning": "浓雾"
+    },
+    {
+      "pattern": "thick hair",
+      "meaning": "浓密的头发"
+    },
+    {
+      "pattern": "thick soup",
+      "meaning": "浓汤"
+    },
+    {
+      "pattern": "a thick layer",
+      "meaning": "厚厚一层"
+    },
+    {
+      "pattern": "two metres thick",
+      "meaning": "两米厚"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ice is ten centimetres {{w}}.",
+      "cn": "冰有十厘米厚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} fog covered the whole valley.",
+      "cn": "浓雾盖住了整个山谷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She cut a {{w}} slice of bread.",
+      "cn": "她切了一片厚面包。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has {{w}} black hair and a warm smile.",
+      "cn": "他头发又黑又密，笑起来很暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形容液体是黏稠",
+      "text": "跟温度无关。",
+      "wrong": "thick soup 表汤很烫",
+      "right": "thick soup 表汤很稠"
+    },
+    {
+      "tip": "反义是 thin",
+      "text": "头发密说 thick。",
+      "wrong": "thick hair 反义是 short hair",
+      "right": "thick hair 反义是 thin hair"
+    },
+    {
+      "tip": "厚多少用数词加单位",
+      "text": "数字在前。",
+      "wrong": "The wall is thick two metres.",
+      "right": "The wall is two metres thick."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thick",
+        "厚的",
+        "a thick coat"
+      ],
+      [
+        "thin",
+        "薄的",
+        "a thin sheet"
+      ],
+      [
+        "dense",
+        "稠密的",
+        "dense fog"
+      ],
+      [
+        "fat",
+        "胖的",
+        "a fat cat"
+      ],
+      [
+        "heavy",
+        "沉重的",
+        "heavy rain"
+      ]
+    ],
+    "chant": "厚的 thick，薄的 thin，雾浓也用 thick。"
+  },
+  "fills": [
+    {
+      "sentence": "The ice is ten centimetres ___.",
+      "answer": "thick",
+      "hint": "厚"
+    },
+    {
+      "sentence": "A ___ fog covered the whole valley.",
+      "answer": "thick",
+      "hint": "浓"
+    },
+    {
+      "sentence": "She cut a ___ slice of bread.",
+      "answer": "thick",
+      "hint": "厚的"
+    },
+    {
+      "sentence": "He has ___ black hair.",
+      "answer": "thick",
+      "hint": "浓密的"
+    },
+    {
+      "sentence": "The wall is two metres ___.",
+      "answer": "thick",
+      "hint": "厚"
+    }
+  ],
+  "review": [
+    "复述掀厚被子的画面",
+    "反义 thin",
+    "数词 + 单位 + thick",
+    "浓雾浓汤都用它"
+  ],
+  "writeSample": "The ice on the lake is ten centimetres {{w}}."
+}

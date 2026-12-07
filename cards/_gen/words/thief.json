@@ -1,0 +1,210 @@
+{
+  "word": "thief",
+  "ipaUK": "θiːf",
+  "ipaUS": "θiːf",
+  "pos": "n.",
+  "gloss": "小偷 · 窃贼",
+  "skin": {
+    "name": "小偷 · 窃贼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "thief < 古英语 theof（偷的人）",
+    "origin": "伸手拿别人东西的那个人",
+    "sense": "专指偷，不指抢"
+  },
+  "scene": {
+    "main": "集市上他侧着身回头张望，一只手悄悄伸向旁边摊位，卖菜的女人还在低头——趁人不注意拿东西的人",
+    "sub": "复数是 thieves，抢东西的叫 robber",
+    "template": "thief",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "thief",
+      "p": "/θiːf/",
+      "m": "小偷"
+    },
+    {
+      "pos": "n.",
+      "w": "theft",
+      "p": "/θeft/",
+      "m": "盗窃"
+    },
+    {
+      "pos": "v.",
+      "w": "thieve",
+      "p": "/θiːv/",
+      "m": "偷窃"
+    },
+    {
+      "pos": "n.",
+      "w": "robber",
+      "p": "/ˈrɒbə/",
+      "m": "抢劫者"
+    },
+    {
+      "pos": "v.",
+      "w": "steal",
+      "p": "/stiːl/",
+      "m": "偷"
+    },
+    {
+      "pos": "n.",
+      "w": "police",
+      "p": "/pəˈliːs/",
+      "m": "警察"
+    },
+    {
+      "pos": "n.",
+      "w": "thieves",
+      "p": "/θiːvz/",
+      "m": "小偷（复数）"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "catch a thief",
+      "meaning": "抓住小偷"
+    },
+    {
+      "pattern": "a bicycle thief",
+      "meaning": "偷自行车的人"
+    },
+    {
+      "pattern": "a petty thief",
+      "meaning": "小偷小摸的人"
+    },
+    {
+      "pattern": "a car thief",
+      "meaning": "偷车贼"
+    },
+    {
+      "pattern": "set a thief to catch a thief",
+      "meaning": "以贼捉贼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was caught near the market.",
+      "cn": "小偷在市场附近被抓。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} took her bag on the bus.",
+      "cn": "小偷在公交上拿走了她的包。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Never leave your bike where a {{w}} can reach it.",
+      "cn": "别把车停在贼能顺手拿到的地方。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}ves were seen running away.",
+      "cn": "有人看见两个小偷跑掉了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 thieves",
+      "text": "f 变 v 加 es。",
+      "wrong": "two thiefs",
+      "right": "two thieves"
+    },
+    {
+      "tip": "thief 是偷的人",
+      "text": "抢东西是 robber。",
+      "wrong": "thief 指抢东西的人",
+      "right": "robber 才指抢劫的"
+    },
+    {
+      "tip": "steal 才是动词",
+      "text": "偷东西用 steal。",
+      "wrong": "He thiefed my bike.",
+      "right": "He stole my bike."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thief",
+        "小偷",
+        "catch a thief"
+      ],
+      [
+        "robber",
+        "抢劫者",
+        "a bank robber"
+      ],
+      [
+        "burglar",
+        "入室盗窃者",
+        "a house burglar"
+      ],
+      [
+        "shoplifter",
+        "商店偷窃者",
+        "a shoplifter"
+      ],
+      [
+        "steal",
+        "偷（动词）",
+        "steal a bike"
+      ]
+    ],
+    "chant": "偷东西的 thief，抢劫的 robber，入室的 burglar。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ was caught near the market.",
+      "answer": "thief",
+      "hint": "小偷"
+    },
+    {
+      "sentence": "A ___ took her bag on the bus.",
+      "answer": "thief",
+      "hint": "小偷"
+    },
+    {
+      "sentence": "Two ___ves were seen running away.",
+      "answer": "thief",
+      "hint": "小偷"
+    },
+    {
+      "sentence": "Never leave your bike where a ___ can reach it.",
+      "answer": "thief",
+      "hint": "小偷"
+    },
+    {
+      "sentence": "He is only a petty ___.",
+      "answer": "thief",
+      "hint": "小偷"
+    }
+  ],
+  "review": [
+    "复述集市回头张望的画面",
+    "复数 thieves",
+    "robber 与 thief 分工",
+    "steal 是动词"
+  ],
+  "writeSample": "A {{w}} took her bag on the bus."
+}

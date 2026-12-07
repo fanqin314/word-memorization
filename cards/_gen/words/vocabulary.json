@@ -1,0 +1,210 @@
+{
+  "word": "vocabulary",
+  "ipaUK": "vəˈkæbjələri",
+  "ipaUS": "voʊˈkæbjəleri",
+  "pos": "n.",
+  "gloss": "词汇 · 词汇量",
+  "skin": {
+    "name": "词汇 · 词汇量",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "vocabulary < 拉丁语 vocabularium（词表）",
+    "origin": "脑子里那一整架词",
+    "sense": "单个叫 word，总量才叫它"
+  },
+  "scene": {
+    "main": "女孩侧过脸，头发那一块变成了一整架书架，一层层塞满书脊——一个人脑子里存着的那些词",
+    "sub": "单个词叫 word，总量叫 vocabulary",
+    "template": "vocabulary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "vocabulary",
+      "p": "/vəˈkæbjələri/",
+      "m": "词汇量"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    },
+    {
+      "pos": "n.",
+      "w": "phrase",
+      "p": "/freɪz/",
+      "m": "短语"
+    },
+    {
+      "pos": "n.",
+      "w": "dictionary",
+      "p": "/ˈdɪkʃənri/",
+      "m": "词典"
+    },
+    {
+      "pos": "n.",
+      "w": "language",
+      "p": "/ˈlæŋɡwɪdʒ/",
+      "m": "语言"
+    },
+    {
+      "pos": "n.",
+      "w": "grammar",
+      "p": "/ˈɡræmə/",
+      "m": "语法"
+    },
+    {
+      "pos": "n.",
+      "w": "lexicon",
+      "p": "/ˈleksɪkən/",
+      "m": "词库"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "expand your vocabulary",
+      "meaning": "扩大词汇量"
+    },
+    {
+      "pattern": "a limited vocabulary",
+      "meaning": "有限的词汇量"
+    },
+    {
+      "pattern": "academic vocabulary",
+      "meaning": "学术词汇"
+    },
+    {
+      "pattern": "technical vocabulary",
+      "meaning": "专业术语"
+    },
+    {
+      "pattern": "a wide vocabulary",
+      "meaning": "丰富的词汇"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Reading is the best way to build {{w}}.",
+      "cn": "阅读是积累词汇最好的办法。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a wide {{w}} for a first-year student.",
+      "cn": "作为大一学生他词汇量很大。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Note down new {{w}} in a small book.",
+      "cn": "把新词记在小本子上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of this article is quite hard.",
+      "cn": "这篇文章的词汇挺难。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "单个词说 word",
+      "text": "vocabulary 是总量。",
+      "wrong": "a vocabulary 表一个单词",
+      "right": "a word 才表一个单词"
+    },
+    {
+      "tip": "不可数",
+      "text": "说 a large vocabulary。",
+      "wrong": "many vocabularies",
+      "right": "a large vocabulary"
+    },
+    {
+      "tip": "一般用单数",
+      "text": "不拿它表多种词表。",
+      "wrong": "English vocabularies 表英语词汇量",
+      "right": "English vocabulary 表英语词汇量"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "vocabulary",
+        "词汇量",
+        "build your vocabulary"
+      ],
+      [
+        "word",
+        "单词",
+        "a new word"
+      ],
+      [
+        "phrase",
+        "短语",
+        "a set phrase"
+      ],
+      [
+        "dictionary",
+        "词典",
+        "look it up in a dictionary"
+      ],
+      [
+        "grammar",
+        "语法",
+        "English grammar"
+      ]
+    ],
+    "chant": "单词 word，词汇量 vocabulary，词典 dictionary。"
+  },
+  "fills": [
+    {
+      "sentence": "Reading is the best way to build ___.",
+      "answer": "vocabulary",
+      "hint": "词汇量"
+    },
+    {
+      "sentence": "He has a wide ___ for a first-year student.",
+      "answer": "vocabulary",
+      "hint": "词汇量"
+    },
+    {
+      "sentence": "Note down new ___ in a small book.",
+      "answer": "vocabulary",
+      "hint": "词汇"
+    },
+    {
+      "sentence": "The ___ of this article is quite hard.",
+      "answer": "vocabulary",
+      "hint": "词汇"
+    },
+    {
+      "sentence": "She wants to expand her English ___.",
+      "answer": "vocabulary",
+      "hint": "词汇量"
+    }
+  ],
+  "review": [
+    "复述头发变书架的画面",
+    "word 与 vocabulary",
+    "不可数",
+    "expand vocabulary"
+  ],
+  "writeSample": "Reading is the best way to build your {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "traffic",
+  "ipaUK": "ˈtræfɪk",
+  "ipaUS": "ˈtræfɪk",
+  "pos": "n.",
+  "gloss": "交通 · 车流 · 流量",
+  "skin": {
+    "name": "交通 · 车流",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "traffic < 意大利语 traffico（买卖）",
+    "origin": "路上跑着的那些车和人",
+    "sense": "车流、人流、网络流量"
+  },
+  "scene": {
+    "main": "窄街被车塞满，黄出租车、红巴士、蓝轿车一辆贴一辆排在路口——路上同时在动的那一片车",
+    "sub": "traffic 不可数，不说 a traffic",
+    "template": "traffic",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "traffic",
+      "p": "/ˈtræfɪk/",
+      "m": "交通"
+    },
+    {
+      "pos": "n.",
+      "w": "jam",
+      "p": "/dʒæm/",
+      "m": "拥堵"
+    },
+    {
+      "pos": "n.",
+      "w": "congestion",
+      "p": "/kənˈdʒestʃən/",
+      "m": "拥堵"
+    },
+    {
+      "pos": "n.",
+      "w": "vehicle",
+      "p": "/ˈviːəkl/",
+      "m": "车辆"
+    },
+    {
+      "pos": "n.",
+      "w": "road",
+      "p": "/rəʊd/",
+      "m": "道路"
+    },
+    {
+      "pos": "n.",
+      "w": "flow",
+      "p": "/fləʊ/",
+      "m": "流动"
+    },
+    {
+      "pos": "n.",
+      "w": "crossing",
+      "p": "/ˈkrɒsɪŋ/",
+      "m": "人行横道"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "heavy traffic",
+      "meaning": "繁忙的交通"
+    },
+    {
+      "pattern": "traffic congestion",
+      "meaning": "交通拥堵"
+    },
+    {
+      "pattern": "traffic lights",
+      "meaning": "交通信号灯"
+    },
+    {
+      "pattern": "internet traffic",
+      "meaning": "网络流量"
+    },
+    {
+      "pattern": "a traffic jam",
+      "meaning": "堵车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is terrible at this hour.",
+      "cn": "这个点路上堵得厉害。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We were stuck in {{w}} for an hour.",
+      "cn": "我们堵在路上一个小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The city has built new roads to reduce {{w}}.",
+      "cn": "城市修了新路来缓解交通。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Wait for the {{w}} lights to turn green.",
+      "cn": "等信号灯变绿再走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "交通不可数",
+      "text": "不说 a traffic。",
+      "wrong": "a heavy traffic",
+      "right": "heavy traffic"
+    },
+    {
+      "tip": "信号灯常复数",
+      "text": "灯是一组。",
+      "wrong": "a traffic lights",
+      "right": "traffic lights"
+    },
+    {
+      "tip": "堵车说 traffic jam",
+      "text": "固定说法。",
+      "wrong": "traffic block",
+      "right": "traffic jam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "traffic",
+        "交通",
+        "heavy traffic"
+      ],
+      [
+        "congestion",
+        "拥堵",
+        "road congestion"
+      ],
+      [
+        "vehicle",
+        "车辆",
+        "a heavy vehicle"
+      ],
+      [
+        "road",
+        "道路",
+        "a narrow road"
+      ],
+      [
+        "jam",
+        "拥堵",
+        "a traffic jam"
+      ]
+    ],
+    "chant": "交通 traffic，拥堵 jam，车流也是 traffic。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is terrible at this hour.",
+      "answer": "traffic",
+      "hint": "交通"
+    },
+    {
+      "sentence": "We were stuck in ___ for an hour.",
+      "answer": "traffic",
+      "hint": "车流"
+    },
+    {
+      "sentence": "The city built new roads to reduce ___.",
+      "answer": "traffic",
+      "hint": "交通"
+    },
+    {
+      "sentence": "Wait for the ___ lights to turn green.",
+      "answer": "traffic",
+      "hint": "交通"
+    },
+    {
+      "sentence": "There was little ___ on the road last night.",
+      "answer": "traffic",
+      "hint": "车辆"
+    }
+  ],
+  "review": [
+    "复述窄街塞满车的画面",
+    "不可数",
+    "traffic lights 复数",
+    "traffic jam"
+  ],
+  "writeSample": "The {{w}} is terrible at this hour of the day."
+}

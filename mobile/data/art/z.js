@@ -1,2 +1,2 @@
 /* 由 cards/_gen/split-data.js 从 words-data.js 生成，请勿手工编辑。 */
-window.WORDS_ART = Object.assign(window.WORDS_ART || {}, {"zeal":{"css":"","mst":".card.m1[data-word=\"zeal\"]{--mst-ink:#201311;--mst-accent:#D6402B;--mst-paper:#F8EFE7;--mst-hero:#F8EFE7;}"}});
+window.WORDS_ART = Object.assign(window.WORDS_ART || {}, {"zeal":{"css":"","mst":".card.m1[data-word=\"zeal\"]{--mst-ink:#201311;--mst-accent:#D6402B;--mst-paper:#F8EFE7;--mst-hero:#F8EFE7;}"},"zebra":{"css":"","mst":".card.m1[data-word=\"zebra\"]{--mst-ink:#231C18;--mst-accent:#7A4A3A;--mst-paper:#F6F1E4;--mst-hero:repeating-linear-gradient(180deg,rgba(122,74,58,0.07) 0 1px,transparent 1px 22px),#F6F1E4);}"}});

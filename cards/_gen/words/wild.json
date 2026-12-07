@@ -1,0 +1,210 @@
+{
+  "word": "wild",
+  "ipaUK": "waɪld",
+  "ipaUS": "waɪld",
+  "pos": "adj./n.",
+  "gloss": "野生的 · 失控的 · 野外",
+  "skin": {
+    "name": "野生的 · 狂热的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "wild < 古英语 wilde（未驯）",
+    "origin": "没人管、自己长起来",
+    "sense": "野生的，也指失控的"
+  },
+  "scene": {
+    "main": "山谷里那只雄鹿站在溪边抬头，周围草坡上还有几只低头吃草，没有一道围栏——没人管、自己长起来的那片",
+    "sub": "in the wild 是「在野外」，the 不能省",
+    "template": "wild",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "wild",
+      "p": "/waɪld/",
+      "m": "野生的；失控的"
+    },
+    {
+      "pos": "adv.",
+      "w": "wildly",
+      "p": "/ˈwaɪldli/",
+      "m": "狂野地"
+    },
+    {
+      "pos": "n.",
+      "w": "wildness",
+      "p": "/ˈwaɪldnəs/",
+      "m": "野性"
+    },
+    {
+      "pos": "adj.",
+      "w": "tame",
+      "p": "/teɪm/",
+      "m": "驯服的"
+    },
+    {
+      "pos": "n.",
+      "w": "forest",
+      "p": "/ˈfɒrɪst/",
+      "m": "森林"
+    },
+    {
+      "pos": "n.",
+      "w": "nature",
+      "p": "/ˈneɪtʃə/",
+      "m": "自然"
+    },
+    {
+      "pos": "n.",
+      "w": "animal",
+      "p": "/ˈænɪml/",
+      "m": "动物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wild animals",
+      "meaning": "野生动物"
+    },
+    {
+      "pattern": "in the wild",
+      "meaning": "在野外"
+    },
+    {
+      "pattern": "go wild",
+      "meaning": "变得狂热"
+    },
+    {
+      "pattern": "wild flowers",
+      "meaning": "野花"
+    },
+    {
+      "pattern": "run wild",
+      "meaning": "撒野"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "These {{w}} flowers grow by the road.",
+      "cn": "这些野花长在路边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Few of these birds survive in the {{w}}.",
+      "cn": "这种鸟在野外存活的很少。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The crowd went {{w}} when the team scored.",
+      "cn": "球队进球时观众沸腾了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We walked through {{w}} country for two days.",
+      "cn": "我们在荒野里走了两天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the wild 要加 the",
+      "text": "固定短语。",
+      "wrong": "in wild",
+      "right": "in the wild"
+    },
+    {
+      "tip": "wild 不等于凶猛",
+      "text": "野生的也温和。",
+      "wrong": "wild animals 表凶猛的动物",
+      "right": "wild animals 表野生的动物"
+    },
+    {
+      "tip": "反义是 tame",
+      "text": "不是 quiet。",
+      "wrong": "wild 反义是 quiet",
+      "right": "wild 反义是 tame"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wild",
+        "野生的",
+        "wild horses"
+      ],
+      [
+        "tame",
+        "驯服的",
+        "a tame rabbit"
+      ],
+      [
+        "natural",
+        "自然的",
+        "natural beauty"
+      ],
+      [
+        "crazy",
+        "疯狂的",
+        "a crazy idea"
+      ],
+      [
+        "free",
+        "自由的",
+        "set it free"
+      ]
+    ],
+    "chant": "野生 wild，驯服 tame，野外 in the wild。"
+  },
+  "fills": [
+    {
+      "sentence": "These ___ flowers grow by the road.",
+      "answer": "wild",
+      "hint": "野"
+    },
+    {
+      "sentence": "Few of these birds survive in the ___.",
+      "answer": "wild",
+      "hint": "野外"
+    },
+    {
+      "sentence": "The crowd went ___ when the team scored.",
+      "answer": "wild",
+      "hint": "狂热"
+    },
+    {
+      "sentence": "We walked through ___ country for two days.",
+      "answer": "wild",
+      "hint": "荒的"
+    },
+    {
+      "sentence": "That horse is still too ___ to ride.",
+      "answer": "wild",
+      "hint": "野"
+    }
+  ],
+  "review": [
+    "复述溪边鹿群的画面",
+    "in the wild 加 the",
+    "反义 tame",
+    "go wild 变狂热"
+  ],
+  "writeSample": "These {{w}} flowers grow along the road every spring."
+}

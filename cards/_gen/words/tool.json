@@ -1,0 +1,210 @@
+{
+  "word": "tool",
+  "ipaUK": "tuːl",
+  "ipaUS": "tuːl",
+  "pos": "n.",
+  "gloss": "工具 · 手段",
+  "skin": {
+    "name": "工具",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "tool < 古英语 tol（器具）",
+    "origin": "手里拿的、干活用的家伙",
+    "sense": "引申为达成目的的手段"
+  },
+  "scene": {
+    "main": "他弯腰在院里修那把旧椅子，地上摊开锤子、卷尺和螺丝刀——干活时拿在手里使劲的那件家伙",
+    "sub": "tool 可数，equipment 不可数",
+    "template": "tool",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tool",
+      "p": "/tuːl/",
+      "m": "工具"
+    },
+    {
+      "pos": "n.",
+      "w": "toolbox",
+      "p": "/ˈtuːlbɒks/",
+      "m": "工具箱"
+    },
+    {
+      "pos": "n.",
+      "w": "toolkit",
+      "p": "/ˈtuːlkɪt/",
+      "m": "工具包"
+    },
+    {
+      "pos": "n.",
+      "w": "implement",
+      "p": "/ˈɪmplɪmənt/",
+      "m": "用具"
+    },
+    {
+      "pos": "n.",
+      "w": "device",
+      "p": "/dɪˈvaɪs/",
+      "m": "装置"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "equipment",
+      "p": "/ɪˈkwɪpmənt/",
+      "m": "设备"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "hand tools",
+      "meaning": "手工工具"
+    },
+    {
+      "pattern": "power tools",
+      "meaning": "电动工具"
+    },
+    {
+      "pattern": "a useful tool",
+      "meaning": "实用工具"
+    },
+    {
+      "pattern": "a tool for learning",
+      "meaning": "学习工具"
+    },
+    {
+      "pattern": "a set of tools",
+      "meaning": "一套工具"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the {{w}}s back in the box.",
+      "cn": "把工具放回箱子里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A hammer is a simple but useful {{w}}.",
+      "cn": "锤子简单却很有用。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Language is a {{w}} for thinking.",
+      "cn": "语言是思考的工具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a new set of {{w}}s for the workshop.",
+      "cn": "他给工坊买了一套新工具。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tool 可数，equipment 不可数",
+      "text": "设备不加 s。",
+      "wrong": "many equipments",
+      "right": "much equipment"
+    },
+    {
+      "tip": "泛指工具用复数",
+      "text": "一堆用 tools。",
+      "wrong": "a tool 表所有工具",
+      "right": "tools 表一批工具"
+    },
+    {
+      "tip": "「学习工具」用 for doing",
+      "text": "介词后接动名词。",
+      "wrong": "a tool for learn",
+      "right": "a tool for learning"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tool",
+        "工具",
+        "hand tools"
+      ],
+      [
+        "device",
+        "装置",
+        "a small device"
+      ],
+      [
+        "machine",
+        "机器",
+        "a washing machine"
+      ],
+      [
+        "instrument",
+        "器械；乐器",
+        "a musical instrument"
+      ],
+      [
+        "equipment",
+        "设备（不可数）",
+        "office equipment"
+      ]
+    ],
+    "chant": "工具 tool，器械 device，设备 equipment 不可数。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the ___s back in the box.",
+      "answer": "tool",
+      "hint": "工具"
+    },
+    {
+      "sentence": "A hammer is a simple but useful ___.",
+      "answer": "tool",
+      "hint": "工具"
+    },
+    {
+      "sentence": "Language is a ___ for thinking.",
+      "answer": "tool",
+      "hint": "工具"
+    },
+    {
+      "sentence": "He bought a new set of ___s.",
+      "answer": "tool",
+      "hint": "工具"
+    },
+    {
+      "sentence": "These ___s are too old to use.",
+      "answer": "tool",
+      "hint": "工具"
+    }
+  ],
+  "review": [
+    "复述院里修椅子的画面",
+    "tool 可数 / equipment 不可数",
+    "a set of tools",
+    "引申义手段"
+  ],
+  "writeSample": "Put the {{w}}s back in the box when you finish."
+}

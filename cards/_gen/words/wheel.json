@@ -1,0 +1,210 @@
+{
+  "word": "wheel",
+  "ipaUK": "wiːl",
+  "ipaUS": "wiːl",
+  "pos": "n./v.",
+  "gloss": "轮子 · 方向盘 · 推着走",
+  "skin": {
+    "name": "轮子 · 方向盘",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wheel < 古英语 hweol（轮）",
+    "origin": "撑着车往前滚的那个圆",
+    "sense": "方向盘也叫 the wheel"
+  },
+  "scene": {
+    "main": "他把卸下来的那只车轮举到眼前对着光转，辐条一根根扫过去，车架还架在旁边——撑着车往前滚的那个圆",
+    "sub": "开车的说法是 behind the wheel",
+    "template": "wheel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wheel",
+      "p": "/wiːl/",
+      "m": "轮子"
+    },
+    {
+      "pos": "n.",
+      "w": "wheelchair",
+      "p": "/ˈwiːltʃeə/",
+      "m": "轮椅"
+    },
+    {
+      "pos": "adj.",
+      "w": "wheeled",
+      "p": "/wiːld/",
+      "m": "有轮的"
+    },
+    {
+      "pos": "n.",
+      "w": "tyre",
+      "p": "/ˈtaɪə/",
+      "m": "轮胎"
+    },
+    {
+      "pos": "n.",
+      "w": "axle",
+      "p": "/ˈæksl/",
+      "m": "车轴"
+    },
+    {
+      "pos": "v.",
+      "w": "roll",
+      "p": "/rəʊl/",
+      "m": "滚"
+    },
+    {
+      "pos": "n.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "圆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "front wheel",
+      "meaning": "前轮"
+    },
+    {
+      "pattern": "steering wheel",
+      "meaning": "方向盘"
+    },
+    {
+      "pattern": "behind the wheel",
+      "meaning": "在开车"
+    },
+    {
+      "pattern": "wheel a trolley",
+      "meaning": "推手推车"
+    },
+    {
+      "pattern": "the wheels of a bike",
+      "meaning": "自行车轮"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "One {{w}} of my bike is broken.",
+      "cn": "我自行车的一个轮子坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He fell asleep behind the {{w}}.",
+      "cn": "他开车时睡着了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The front {{w}} got stuck in the mud.",
+      "cn": "前轮陷进泥里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her bike along the path.",
+      "cn": "她推着自行车沿小路走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "开车说 behind the wheel",
+      "text": "指坐在方向盘后。",
+      "wrong": "behind the wheel 表在修车",
+      "right": "behind the wheel 表在开车"
+    },
+    {
+      "tip": "轮子可数",
+      "text": "两个轮子说 wheels。",
+      "wrong": "two wheel",
+      "right": "two wheels"
+    },
+    {
+      "tip": "轮胎是 tyre",
+      "text": "轮子整体是 wheel。",
+      "wrong": "wheel 表轮胎",
+      "right": "tyre 才表轮胎"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wheel",
+        "轮子",
+        "the front wheel"
+      ],
+      [
+        "tyre",
+        "轮胎",
+        "a flat tyre"
+      ],
+      [
+        "steering wheel",
+        "方向盘",
+        "hold the steering wheel"
+      ],
+      [
+        "circle",
+        "圆",
+        "draw a circle"
+      ],
+      [
+        "roll",
+        "滚",
+        "roll the ball"
+      ]
+    ],
+    "chant": "轮子 wheel，轮胎 tyre，方向盘 steering wheel。"
+  },
+  "fills": [
+    {
+      "sentence": "One ___ of my bike is broken.",
+      "answer": "wheel",
+      "hint": "轮子"
+    },
+    {
+      "sentence": "He fell asleep behind the ___.",
+      "answer": "wheel",
+      "hint": "方向盘"
+    },
+    {
+      "sentence": "The front ___ got stuck in the mud.",
+      "answer": "wheel",
+      "hint": "轮子"
+    },
+    {
+      "sentence": "She ___ed her bike along the path.",
+      "answer": "wheel",
+      "hint": "推"
+    },
+    {
+      "sentence": "Two ___s came off the cart.",
+      "answer": "wheel",
+      "hint": "轮子"
+    }
+  ],
+  "review": [
+    "复述举车轮对光的画面",
+    "behind the wheel 是开车",
+    "tyre 是轮胎",
+    "可数"
+  ],
+  "writeSample": "One {{w}} of my bike was broken this morning."
+}

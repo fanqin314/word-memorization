@@ -1,0 +1,210 @@
+{
+  "word": "ugly",
+  "ipaUK": "ˈʌɡli",
+  "ipaUS": "ˈʌɡli",
+  "pos": "adj.",
+  "gloss": "丑陋的 · 难看的 · 险恶的",
+  "skin": {
+    "name": "丑陋的 · 难看的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ugly < 古诺斯语 uggligr（可怕的）",
+    "origin": "看第一眼就想避开",
+    "sense": "难看，也指局面难看"
+  },
+  "scene": {
+    "main": "那间小屋墙皮一块块剥落，门框歪着，屋顶缺了几片瓦，门前野草快齐膝——看着就让人不想多看两眼",
+    "sub": "比较级 uglier，形容人外貌不礼貌",
+    "template": "ugly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ugly",
+      "p": "/ˈʌɡli/",
+      "m": "丑陋的"
+    },
+    {
+      "pos": "n.",
+      "w": "ugliness",
+      "p": "/ˈʌɡlinəs/",
+      "m": "丑陋"
+    },
+    {
+      "pos": "adj.",
+      "w": "beautiful",
+      "p": "/ˈbjuːtɪfl/",
+      "m": "美的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pretty",
+      "p": "/ˈprɪti/",
+      "m": "漂亮的"
+    },
+    {
+      "pos": "adj.",
+      "w": "plain",
+      "p": "/pleɪn/",
+      "m": "朴素的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unattractive",
+      "p": "/ˌʌnəˈtræktɪv/",
+      "m": "不好看的"
+    },
+    {
+      "pos": "adj.",
+      "w": "nasty",
+      "p": "/ˈnɑːsti/",
+      "m": "恶劣的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ugly building",
+      "meaning": "难看的建筑"
+    },
+    {
+      "pattern": "ugly sight",
+      "meaning": "不堪入目的景象"
+    },
+    {
+      "pattern": "turn ugly",
+      "meaning": "变得险恶"
+    },
+    {
+      "pattern": "ugly confrontation",
+      "meaning": "激烈冲突"
+    },
+    {
+      "pattern": "ugly duckling",
+      "meaning": "丑小鸭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The new building looks quite {{w}}.",
+      "cn": "那栋新楼看着挺难看。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The argument turned {{w}} after midnight.",
+      "cn": "午夜之后争执变得难看了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He drew an {{w}} face on the board.",
+      "cn": "他在黑板上画了张丑脸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was an {{w}} scene at the station.",
+      "cn": "车站那一幕实在不堪。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "比较级 uglier",
+      "text": "双比较级是错的。",
+      "wrong": "more uglier",
+      "right": "uglier"
+    },
+    {
+      "tip": "形容人外貌很失礼",
+      "text": "别当面说人丑。",
+      "wrong": "She is ugly. 表客气",
+      "right": "She is ugly. 表失礼"
+    },
+    {
+      "tip": "局面险恶也用 ugly",
+      "text": "turn ugly 是变糟。",
+      "wrong": "turn ugly 表变好看",
+      "right": "turn ugly 表变得险恶"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ugly",
+        "难看的",
+        "an ugly building"
+      ],
+      [
+        "plain",
+        "朴素的",
+        "a plain dress"
+      ],
+      [
+        "unattractive",
+        "不好看的",
+        "an unattractive design"
+      ],
+      [
+        "nasty",
+        "恶劣的",
+        "a nasty smell"
+      ],
+      [
+        "beautiful",
+        "美的",
+        "a beautiful garden"
+      ]
+    ],
+    "chant": "难看 ugly，朴素 plain，好看 beautiful。"
+  },
+  "fills": [
+    {
+      "sentence": "The new building looks quite ___.",
+      "answer": "ugly",
+      "hint": "难看"
+    },
+    {
+      "sentence": "The argument turned ___ after midnight.",
+      "answer": "ugly",
+      "hint": "险恶"
+    },
+    {
+      "sentence": "He drew an ___ face on the board.",
+      "answer": "ugly",
+      "hint": "丑"
+    },
+    {
+      "sentence": "It was an ___ scene at the station.",
+      "answer": "ugly",
+      "hint": "难看的"
+    },
+    {
+      "sentence": "That is the ___st chair I have ever seen.",
+      "answer": "ugly",
+      "hint": "最难看"
+    }
+  ],
+  "review": [
+    "复述破旧小屋的画面",
+    "比较级 uglier",
+    "形容人要谨慎",
+    "turn ugly"
+  ],
+  "writeSample": "The new building near the station looks quite {{w}}."
+}

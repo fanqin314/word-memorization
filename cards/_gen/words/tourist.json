@@ -1,0 +1,210 @@
+{
+  "word": "tourist",
+  "ipaUK": "ˈtʊərɪst",
+  "ipaUS": "ˈtʊrɪst",
+  "pos": "n.",
+  "gloss": "游客 · 观光者",
+  "skin": {
+    "name": "游客",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "tourist = tour（游览）+ ist（人）",
+    "origin": "专门出来逛的那种人",
+    "sense": "背包到处看的那个人"
+  },
+  "scene": {
+    "main": "他背着大包站在山崖边，抬手遮着太阳望向对岸那座城堡，山脚下是蓝绿的湖——专门跑来看风景的那个人",
+    "sub": "tourist 是人，tourism 是行业",
+    "template": "tourist",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tourist",
+      "p": "/ˈtʊərɪst/",
+      "m": "游客"
+    },
+    {
+      "pos": "n.",
+      "w": "tourism",
+      "p": "/ˈtʊərɪzəm/",
+      "m": "旅游业"
+    },
+    {
+      "pos": "n.",
+      "w": "tour",
+      "p": "/tʊə/",
+      "m": "游览"
+    },
+    {
+      "pos": "n.",
+      "w": "visitor",
+      "p": "/ˈvɪzɪtə/",
+      "m": "来访者"
+    },
+    {
+      "pos": "n.",
+      "w": "traveller",
+      "p": "/ˈtrævələ/",
+      "m": "旅行者"
+    },
+    {
+      "pos": "n.",
+      "w": "sightseer",
+      "p": "/ˈsaɪtsiːə/",
+      "m": "观光客"
+    },
+    {
+      "pos": "n.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "导游"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tourist attraction",
+      "meaning": "旅游景点"
+    },
+    {
+      "pattern": "tourist destination",
+      "meaning": "旅游目的地"
+    },
+    {
+      "pattern": "tourist information",
+      "meaning": "旅游咨询"
+    },
+    {
+      "pattern": "overseas tourists",
+      "meaning": "海外游客"
+    },
+    {
+      "pattern": "a tourist trap",
+      "meaning": "宰客的景点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Thousands of {{w}}s visit the lake every year.",
+      "cn": "每年成千上万游客来这个湖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old street is a famous {{w}} attraction.",
+      "cn": "这条老街是著名景点。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s often ask for a map at the gate.",
+      "cn": "游客常在门口要一张地图。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Local people are used to seeing {{w}}s here.",
+      "cn": "本地人习惯在这儿看到游客。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "游客是 tourist，行业是 tourism",
+      "text": "行业词尾不同。",
+      "wrong": "tourism attraction",
+      "right": "tourist attraction"
+    },
+    {
+      "tip": "修饰名词时用单数",
+      "text": "定语不加 s。",
+      "wrong": "tourists attractions",
+      "right": "tourist attractions"
+    },
+    {
+      "tip": "visitor 不一定是来玩的",
+      "text": "visitor 中性。",
+      "wrong": "visitor 就是游客",
+      "right": "tourist 才是来看风景的"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tourist",
+        "游客",
+        "a foreign tourist"
+      ],
+      [
+        "visitor",
+        "来访者",
+        "a visitor to the school"
+      ],
+      [
+        "traveller",
+        "旅行者",
+        "a tired traveller"
+      ],
+      [
+        "sightseer",
+        "观光客",
+        "a crowd of sightseers"
+      ],
+      [
+        "tour",
+        "游览",
+        "a city tour"
+      ]
+    ],
+    "chant": "游客 tourist，旅游业 tourism，景点 tourist attraction。"
+  },
+  "fills": [
+    {
+      "sentence": "Thousands of ___s visit the lake every year.",
+      "answer": "tourist",
+      "hint": "游客"
+    },
+    {
+      "sentence": "The old street is a famous ___ attraction.",
+      "answer": "tourist",
+      "hint": "旅游"
+    },
+    {
+      "sentence": "___s often ask for a map at the gate.",
+      "answer": "tourist",
+      "hint": "游客"
+    },
+    {
+      "sentence": "Local people are used to seeing ___s here.",
+      "answer": "tourist",
+      "hint": "游客"
+    },
+    {
+      "sentence": "This beach is full of ___s in summer.",
+      "answer": "tourist",
+      "hint": "游客"
+    }
+  ],
+  "review": [
+    "复述山崖看城堡的画面",
+    "tourist 与 tourism",
+    "tourist attraction",
+    "修饰名词用单数"
+  ],
+  "writeSample": "Thousands of {{w}}s visit the lake every year."
+}

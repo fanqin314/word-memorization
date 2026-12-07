@@ -1,0 +1,210 @@
+{
+  "word": "volleyball",
+  "ipaUK": "ˈvɒlibɔːl",
+  "ipaUS": "ˈvɑːlibɔːl",
+  "pos": "n.",
+  "gloss": "排球运动 · 排球",
+  "skin": {
+    "name": "排球",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "volleyball = volley（截击）+ ball（球）",
+    "origin": "隔着高网把球拍过去",
+    "sense": "沙滩上也打，球不落地"
+  },
+  "scene": {
+    "main": "沙地上两个人同时跳起来，一只手朝网那边的球拍下去，另外两人在沙里等着——隔着高网把球打过去的那种",
+    "sub": "play volleyball 不加冠词",
+    "template": "volleyball",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "volleyball",
+      "p": "/ˈvɒlibɔːl/",
+      "m": "排球"
+    },
+    {
+      "pos": "n.",
+      "w": "basketball",
+      "p": "/ˈbɑːskɪtbɔːl/",
+      "m": "篮球"
+    },
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "net",
+      "p": "/net/",
+      "m": "网"
+    },
+    {
+      "pos": "n.",
+      "w": "court",
+      "p": "/kɔːt/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队"
+    },
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "沙滩"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play volleyball",
+      "meaning": "打排球"
+    },
+    {
+      "pattern": "beach volleyball",
+      "meaning": "沙滩排球"
+    },
+    {
+      "pattern": "volleyball court",
+      "meaning": "排球场"
+    },
+    {
+      "pattern": "volleyball team",
+      "meaning": "排球队"
+    },
+    {
+      "pattern": "a game of volleyball",
+      "meaning": "一场排球赛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We play {{w}} on Friday afternoons.",
+      "cn": "我们周五下午打排球。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Beach {{w}} is popular on this coast.",
+      "cn": "这个海岸沙滩排球很流行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Our {{w}} team won the match yesterday.",
+      "cn": "我们排球队昨天赢了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} court is behind the gym.",
+      "cn": "排球场在体育馆后面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "打球不加冠词",
+      "text": "play volleyball。",
+      "wrong": "play the volleyball",
+      "right": "play volleyball"
+    },
+    {
+      "tip": "指运动时不可数",
+      "text": "不数「几项运动」。",
+      "wrong": "two volleyballs 表两项运动",
+      "right": "volleyball 表运动不可数"
+    },
+    {
+      "tip": "球本身可数",
+      "text": "a volleyball 是一个球。",
+      "wrong": "a volleyball 表一项运动",
+      "right": "a volleyball 表一个球"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "volleyball",
+        "排球",
+        "play volleyball"
+      ],
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "football",
+        "足球",
+        "play football"
+      ],
+      [
+        "tennis",
+        "网球",
+        "play tennis"
+      ],
+      [
+        "badminton",
+        "羽毛球",
+        "play badminton"
+      ]
+    ],
+    "chant": "排球 volleyball，篮球 basketball，球类前面不加 the。"
+  },
+  "fills": [
+    {
+      "sentence": "We play ___ on Friday afternoons.",
+      "answer": "volleyball",
+      "hint": "排球"
+    },
+    {
+      "sentence": "Beach ___ is popular on this coast.",
+      "answer": "volleyball",
+      "hint": "排球"
+    },
+    {
+      "sentence": "Our ___ team won the match yesterday.",
+      "answer": "volleyball",
+      "hint": "排球"
+    },
+    {
+      "sentence": "The ___ court is behind the gym.",
+      "answer": "volleyball",
+      "hint": "排球场"
+    },
+    {
+      "sentence": "They need a new ___ for the game.",
+      "answer": "volleyball",
+      "hint": "排球"
+    }
+  ],
+  "review": [
+    "复述沙滩扣球的画面",
+    "play volleyball 不加 the",
+    "球可数、运动不可数",
+    "beach volleyball"
+  ],
+  "writeSample": "We play {{w}} on the beach every Friday afternoon."
+}

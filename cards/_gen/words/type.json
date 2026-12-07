@@ -1,0 +1,210 @@
+{
+  "word": "type",
+  "ipaUK": "taɪp",
+  "ipaUS": "taɪp",
+  "pos": "n./v.",
+  "gloss": "类型 · 种类 · 打字",
+  "skin": {
+    "name": "类型 · 打字",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "type < 希腊语 typos（印痕）",
+    "origin": "同一类东西留下的同一个印",
+    "sense": "种类，也指敲键盘打字"
+  },
+  "scene": {
+    "main": "她把刚出炉的一盘面包端到台面上，身后架子上还摆着七八种不同样子的——同一类东西里分出来的那种",
+    "sub": "type 也能作动词，指打字",
+    "template": "type",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "type",
+      "p": "/taɪp/",
+      "m": "类型"
+    },
+    {
+      "pos": "v.",
+      "w": "type",
+      "p": "/taɪp/",
+      "m": "打字"
+    },
+    {
+      "pos": "n.",
+      "w": "typist",
+      "p": "/ˈtaɪpɪst/",
+      "m": "打字员"
+    },
+    {
+      "pos": "n.",
+      "w": "typing",
+      "p": "/ˈtaɪpɪŋ/",
+      "m": "打字"
+    },
+    {
+      "pos": "n.",
+      "w": "kind",
+      "p": "/kaɪnd/",
+      "m": "种类"
+    },
+    {
+      "pos": "n.",
+      "w": "sort",
+      "p": "/sɔːt/",
+      "m": "种类"
+    },
+    {
+      "pos": "n.",
+      "w": "category",
+      "p": "/ˈkætəɡəri/",
+      "m": "类别"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a type of",
+      "meaning": "一种"
+    },
+    {
+      "pattern": "blood type",
+      "meaning": "血型"
+    },
+    {
+      "pattern": "type a message",
+      "meaning": "打字输入消息"
+    },
+    {
+      "pattern": "different types of",
+      "meaning": "不同种类的"
+    },
+    {
+      "pattern": "type in",
+      "meaning": "输入"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What {{w}} of music do you like?",
+      "cn": "你喜欢哪类音乐？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} of plant needs little water.",
+      "cn": "这种植物不需要多少水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She can {{w}} sixty words a minute.",
+      "cn": "她一分钟能打六十个字。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are several {{w}}s of tea in the shop.",
+      "cn": "店里有好几种茶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "type of 后可单数",
+      "text": "一种东西用单数。",
+      "wrong": "a type of apples",
+      "right": "a type of apple"
+    },
+    {
+      "tip": "多种类型说 types of",
+      "text": "后面名词照旧。",
+      "wrong": "types of teas",
+      "right": "types of tea"
+    },
+    {
+      "tip": "打字用 type",
+      "text": "print 是印刷。",
+      "wrong": "type the letter 表印信",
+      "right": "type the letter 表打信"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "type",
+        "类型",
+        "a type of tea"
+      ],
+      [
+        "kind",
+        "种类",
+        "what kind of car"
+      ],
+      [
+        "sort",
+        "种类",
+        "this sort of thing"
+      ],
+      [
+        "category",
+        "类别",
+        "a price category"
+      ],
+      [
+        "class",
+        "等级；班级",
+        "first class"
+      ]
+    ],
+    "chant": "类型 type，种类 kind，类别 category。"
+  },
+  "fills": [
+    {
+      "sentence": "What ___ of music do you like?",
+      "answer": "type",
+      "hint": "类型"
+    },
+    {
+      "sentence": "This ___ of plant needs little water.",
+      "answer": "type",
+      "hint": "种类"
+    },
+    {
+      "sentence": "She can ___ sixty words a minute.",
+      "answer": "type",
+      "hint": "打字"
+    },
+    {
+      "sentence": "There are several ___s of tea in the shop.",
+      "answer": "type",
+      "hint": "种类"
+    },
+    {
+      "sentence": "Please ___ in your name and address.",
+      "answer": "type",
+      "hint": "打字"
+    }
+  ],
+  "review": [
+    "复述面包店摆样式的画面",
+    "a type of + 单数",
+    "types of",
+    "打字义"
+  ],
+  "writeSample": "What {{w}} of music do you like best?"
+}

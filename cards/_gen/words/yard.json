@@ -1,0 +1,210 @@
+{
+  "word": "yard",
+  "ipaUK": "jɑːd",
+  "ipaUS": "jɑːrd",
+  "pos": "n.",
+  "gloss": "院子 · 庭院 · 码",
+  "skin": {
+    "name": "院子 · 码",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "yard < 古英语 geard（围场）",
+    "origin": "房子前面围出来那块",
+    "sense": "也是长度单位「码」"
+  },
+  "scene": {
+    "main": "房子门前的草地上，一个小孩正追着球踢，篱笆围起一圈，边上种着灌木和花——房子前面围出来的那块空地",
+    "sub": "英式这种院子多说 garden",
+    "template": "yard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "yard",
+      "p": "/jɑːd/",
+      "m": "院子；码"
+    },
+    {
+      "pos": "n.",
+      "w": "garden",
+      "p": "/ˈɡɑːdn/",
+      "m": "花园"
+    },
+    {
+      "pos": "n.",
+      "w": "courtyard",
+      "p": "/ˈkɔːtjɑːd/",
+      "m": "庭院"
+    },
+    {
+      "pos": "n.",
+      "w": "fence",
+      "p": "/fens/",
+      "m": "篱笆"
+    },
+    {
+      "pos": "n.",
+      "w": "lawn",
+      "p": "/lɔːn/",
+      "m": "草坪"
+    },
+    {
+      "pos": "n.",
+      "w": "metre",
+      "p": "/ˈmiːtə/",
+      "m": "米"
+    },
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "back yard",
+      "meaning": "后院"
+    },
+    {
+      "pattern": "school yard",
+      "meaning": "校园"
+    },
+    {
+      "pattern": "a yard of fabric",
+      "meaning": "一码布料"
+    },
+    {
+      "pattern": "in the yard",
+      "meaning": "在院子里"
+    },
+    {
+      "pattern": "front yard",
+      "meaning": "前院"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children are playing in the {{w}}.",
+      "cn": "孩子们在院子里玩。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is an old tree in our back {{w}}.",
+      "cn": "我们后院有一棵老树。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He cut the grass in the front {{w}}.",
+      "cn": "他割了前院的草。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought two {{w}}s of cloth.",
+      "cn": "她买了两码布。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式 yard，英式 garden",
+      "text": "住宅院子英式多说 garden。",
+      "wrong": "英式也说 yard 表院子",
+      "right": "英式常说 garden"
+    },
+    {
+      "tip": "在院子里说 in the yard",
+      "text": "介词用 in。",
+      "wrong": "on the yard",
+      "right": "in the yard"
+    },
+    {
+      "tip": "码是长度单位",
+      "text": "一码约 0.914 米。",
+      "wrong": "a yard 表一码见方",
+      "right": "a yard 表一码长"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "yard",
+        "院子",
+        "in the yard"
+      ],
+      [
+        "garden",
+        "花园",
+        "a small garden"
+      ],
+      [
+        "courtyard",
+        "庭院",
+        "an inner courtyard"
+      ],
+      [
+        "lawn",
+        "草坪",
+        "cut the lawn"
+      ],
+      [
+        "fence",
+        "篱笆",
+        "a wooden fence"
+      ]
+    ],
+    "chant": "院子 yard，花园 garden，篱笆 fence。"
+  },
+  "fills": [
+    {
+      "sentence": "The children are playing in the ___.",
+      "answer": "yard",
+      "hint": "院子"
+    },
+    {
+      "sentence": "There is an old tree in our back ___.",
+      "answer": "yard",
+      "hint": "院子"
+    },
+    {
+      "sentence": "He cut the grass in the front ___.",
+      "answer": "yard",
+      "hint": "院子"
+    },
+    {
+      "sentence": "She bought two ___s of cloth.",
+      "answer": "yard",
+      "hint": "码"
+    },
+    {
+      "sentence": "A dog was sleeping in the ___.",
+      "answer": "yard",
+      "hint": "院子"
+    }
+  ],
+  "review": [
+    "复述院里踢球的画面",
+    "美式 yard / 英式 garden",
+    "in the yard",
+    "码也是 yard"
+  ],
+  "writeSample": "The children are playing football in the {{w}}."
+}

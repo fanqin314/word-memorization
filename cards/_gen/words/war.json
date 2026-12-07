@@ -1,0 +1,210 @@
+{
+  "word": "war",
+  "ipaUK": "wɔː",
+  "ipaUS": "wɔːr",
+  "pos": "n.",
+  "gloss": "战争 · 斗争",
+  "skin": {
+    "name": "战争 · 斗争",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "war < 古高地德语 werra（混乱）",
+    "origin": "两边拿武器对着打",
+    "sense": "引申为长期对抗"
+  },
+  "scene": {
+    "main": "山谷里拉起一道防线，坡上支着帐篷，天边几架飞机排成一行压过来——两边拿枪对着打的那些年",
+    "sub": "at war 处于交战状态，不加冠词",
+    "template": "war",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "war",
+      "p": "/wɔː/",
+      "m": "战争"
+    },
+    {
+      "pos": "n.",
+      "w": "warfare",
+      "p": "/ˈwɔːfeə/",
+      "m": "作战"
+    },
+    {
+      "pos": "n.",
+      "w": "wartime",
+      "p": "/ˈwɔːtaɪm/",
+      "m": "战时"
+    },
+    {
+      "pos": "n.",
+      "w": "peace",
+      "p": "/piːs/",
+      "m": "和平"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战役"
+    },
+    {
+      "pos": "n.",
+      "w": "army",
+      "p": "/ˈɑːmi/",
+      "m": "军队"
+    },
+    {
+      "pos": "n.",
+      "w": "soldier",
+      "p": "/ˈsəʊldʒə/",
+      "m": "士兵"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "civil war",
+      "meaning": "内战"
+    },
+    {
+      "pattern": "at war",
+      "meaning": "处于交战状态"
+    },
+    {
+      "pattern": "declare war",
+      "meaning": "宣战"
+    },
+    {
+      "pattern": "war on poverty",
+      "meaning": "消除贫困的斗争"
+    },
+    {
+      "pattern": "go to war",
+      "meaning": "开战"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The country was at {{w}} for eight years.",
+      "cn": "这个国家打了八年仗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} changed the lives of millions.",
+      "cn": "战争改变了数百万人的生活。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They declared {{w}} on the neighbouring state.",
+      "cn": "他们向邻国宣战。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many families left the city during the {{w}}.",
+      "cn": "战争期间很多家庭离开了城市。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at war 不加冠词",
+      "text": "固定说法。",
+      "wrong": "at the war",
+      "right": "at war"
+    },
+    {
+      "tip": "战争可数",
+      "text": "两场说 wars。",
+      "wrong": "two war",
+      "right": "two wars"
+    },
+    {
+      "tip": "反义是 peace",
+      "text": "不是 quiet。",
+      "wrong": "war 反义是 quiet",
+      "right": "war 反义是 peace"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "war",
+        "战争",
+        "a long war"
+      ],
+      [
+        "battle",
+        "战役",
+        "a famous battle"
+      ],
+      [
+        "fight",
+        "打斗",
+        "a street fight"
+      ],
+      [
+        "conflict",
+        "冲突",
+        "an armed conflict"
+      ],
+      [
+        "peace",
+        "和平",
+        "live in peace"
+      ]
+    ],
+    "chant": "战争 war，战役 battle，和平 peace。"
+  },
+  "fills": [
+    {
+      "sentence": "The country was at ___ for eight years.",
+      "answer": "war",
+      "hint": "战争"
+    },
+    {
+      "sentence": "The ___ changed the lives of millions.",
+      "answer": "war",
+      "hint": "战争"
+    },
+    {
+      "sentence": "They declared ___ on the neighbouring state.",
+      "answer": "war",
+      "hint": "战争"
+    },
+    {
+      "sentence": "Many families left during the ___.",
+      "answer": "war",
+      "hint": "战争"
+    },
+    {
+      "sentence": "Two ___s broke out in that century.",
+      "answer": "war",
+      "hint": "战争"
+    }
+  ],
+  "review": [
+    "复述山谷防线的画面",
+    "at war 不加冠词",
+    "可数，复数 wars",
+    "反义 peace"
+  ],
+  "writeSample": "The country was at {{w}} for eight long years."
+}

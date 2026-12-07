@@ -1,0 +1,210 @@
+{
+  "word": "waste",
+  "ipaUK": "weɪst",
+  "ipaUS": "weɪst",
+  "pos": "v./n.",
+  "gloss": "浪费 · 废物 · 垃圾",
+  "skin": {
+    "name": "浪费 · 废物",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "waste < 拉丁语 vastare（毁掉）",
+    "origin": "该用的没用上，白扔掉",
+    "sense": "浪费这个动作，也指扔掉的东西"
+  },
+  "scene": {
+    "main": "她转身走开，水龙头还开着，水柱直直冲进池子里流走，灶上没人看——该用的时候没用上、白扔掉",
+    "sub": "waste time doing，不用 to do",
+    "template": "waste",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "浪费"
+    },
+    {
+      "pos": "n.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "废物；浪费"
+    },
+    {
+      "pos": "adj.",
+      "w": "wasteful",
+      "p": "/ˈweɪstfl/",
+      "m": "浪费的"
+    },
+    {
+      "pos": "adv.",
+      "w": "wastefully",
+      "p": "/ˈweɪstfəli/",
+      "m": "浪费地"
+    },
+    {
+      "pos": "n.",
+      "w": "rubbish",
+      "p": "/ˈrʌbɪʃ/",
+      "m": "垃圾"
+    },
+    {
+      "pos": "v.",
+      "w": "save",
+      "p": "/seɪv/",
+      "m": "节省"
+    },
+    {
+      "pos": "n.",
+      "w": "rubbish bin",
+      "p": "/ˈrʌbɪʃ bɪn/",
+      "m": "垃圾桶"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "waste time",
+      "meaning": "浪费时间"
+    },
+    {
+      "pattern": "a waste of money",
+      "meaning": "浪费金钱"
+    },
+    {
+      "pattern": "household waste",
+      "meaning": "生活垃圾"
+    },
+    {
+      "pattern": "food waste",
+      "meaning": "食物浪费"
+    },
+    {
+      "pattern": "waste water",
+      "meaning": "废水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}} water in the shower.",
+      "cn": "洗澡别浪费水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} of time to argue with him.",
+      "cn": "跟他争是浪费时间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The city collects household {{w}} every morning.",
+      "cn": "城市每天早上收生活垃圾。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We should cut down on food {{w}}.",
+      "cn": "我们应该减少食物浪费。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "后接动名词",
+      "text": "不用 to do。",
+      "wrong": "waste time to talk",
+      "right": "waste time talking"
+    },
+    {
+      "tip": "a waste of 是固定搭配",
+      "text": "of 不能省。",
+      "wrong": "a waste money",
+      "right": "a waste of money"
+    },
+    {
+      "tip": "废物不可数",
+      "text": "不说 many wastes。",
+      "wrong": "many wastes",
+      "right": "a lot of waste"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "waste",
+        "浪费；废物",
+        "waste time"
+      ],
+      [
+        "rubbish",
+        "垃圾",
+        "throw away rubbish"
+      ],
+      [
+        "spend",
+        "花费",
+        "spend money"
+      ],
+      [
+        "save",
+        "节省",
+        "save water"
+      ],
+      [
+        "garbage",
+        "垃圾（美）",
+        "garbage bag"
+      ]
+    ],
+    "chant": "浪费 waste，垃圾 rubbish，节省 save。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ water in the shower.",
+      "answer": "waste",
+      "hint": "浪费"
+    },
+    {
+      "sentence": "It is a ___ of time to argue with him.",
+      "answer": "waste",
+      "hint": "浪费"
+    },
+    {
+      "sentence": "The city collects household ___ every morning.",
+      "answer": "waste",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "We should cut down on food ___.",
+      "answer": "waste",
+      "hint": "浪费"
+    },
+    {
+      "sentence": "That is a ___ of money and energy.",
+      "answer": "waste",
+      "hint": "浪费"
+    }
+  ],
+  "review": [
+    "复述水龙头开着的画面",
+    "waste time doing",
+    "a waste of",
+    "不可数"
+  ],
+  "writeSample": "Do not {{w}} water when you take a shower."
+}

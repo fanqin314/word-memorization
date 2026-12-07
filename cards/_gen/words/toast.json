@@ -1,0 +1,210 @@
+{
+  "word": "toast",
+  "ipaUK": "təʊst",
+  "ipaUS": "toʊst",
+  "pos": "n./v.",
+  "gloss": "烤面包片 · 烘烤 · 祝酒",
+  "skin": {
+    "name": "烤面包片 · 祝酒",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "toast < 拉丁语 torrere（烘烤）",
+    "origin": "面包片烤到焦黄发脆",
+    "sense": "举杯祝酒也叫 toast"
+  },
+  "scene": {
+    "main": "台面上那只浅蓝烤面包机弹起，两片吐司蹦出来，边缘已经烤成焦黄——把面包片烘到变色发脆的那一步",
+    "sub": "烤面包片不可数，一次祝酒可数",
+    "template": "toast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toast",
+      "p": "/təʊst/",
+      "m": "烤面包片"
+    },
+    {
+      "pos": "n.",
+      "w": "toaster",
+      "p": "/ˈtəʊstə/",
+      "m": "烤面包机"
+    },
+    {
+      "pos": "adj.",
+      "w": "toasted",
+      "p": "/ˈtəʊstɪd/",
+      "m": "烤过的"
+    },
+    {
+      "pos": "n.",
+      "w": "bread",
+      "p": "/bred/",
+      "m": "面包"
+    },
+    {
+      "pos": "v.",
+      "w": "bake",
+      "p": "/beɪk/",
+      "m": "烘烤"
+    },
+    {
+      "pos": "v.",
+      "w": "propose",
+      "p": "/prəˈpəʊz/",
+      "m": "提议"
+    },
+    {
+      "pos": "n.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "薄片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a slice of toast",
+      "meaning": "一片烤面包"
+    },
+    {
+      "pattern": "toast bread",
+      "meaning": "烤面包"
+    },
+    {
+      "pattern": "propose a toast",
+      "meaning": "提议干杯"
+    },
+    {
+      "pattern": "a toast to someone",
+      "meaning": "为某人祝酒"
+    },
+    {
+      "pattern": "burnt toast",
+      "meaning": "烤煳的面包"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have {{w}} and coffee every morning.",
+      "cn": "我每天早上吃烤面包喝咖啡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the bread until it turned brown.",
+      "cn": "她把面包烤到发褐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us raise our glasses and drink a {{w}} to the team.",
+      "cn": "我们举杯为团队干一杯。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two slices of {{w}} were waiting on the plate.",
+      "cn": "盘子里放着两片烤面包。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "烤面包不可数",
+      "text": "数片要加 slice。",
+      "wrong": "two toasts 表两片烤面包",
+      "right": "two slices of toast"
+    },
+    {
+      "tip": "祝酒时能说 a toast",
+      "text": "敬一杯可数。",
+      "wrong": "a toast 表一片面包",
+      "right": "a toast 表一次祝酒"
+    },
+    {
+      "tip": "toast 作动词是烘烤",
+      "text": "是烤不是抹。",
+      "wrong": "toast the bread 表抹酱",
+      "right": "toast the bread 表烤一下"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toast",
+        "烤面包片",
+        "a slice of toast"
+      ],
+      [
+        "bread",
+        "面包",
+        "a loaf of bread"
+      ],
+      [
+        "bake",
+        "烘烤",
+        "bake a cake"
+      ],
+      [
+        "roast",
+        "烤（肉）",
+        "roast chicken"
+      ],
+      [
+        "grill",
+        "炙烤",
+        "grilled fish"
+      ]
+    ],
+    "chant": "面包 bread，烤一下 toast，烤面包机 toaster。"
+  },
+  "fills": [
+    {
+      "sentence": "I have ___ and coffee every morning.",
+      "answer": "toast",
+      "hint": "烤面包"
+    },
+    {
+      "sentence": "She ___ed the bread until it turned brown.",
+      "answer": "toast",
+      "hint": "烤"
+    },
+    {
+      "sentence": "Let us drink a ___ to the team.",
+      "answer": "toast",
+      "hint": "祝酒"
+    },
+    {
+      "sentence": "Two slices of ___ were on the plate.",
+      "answer": "toast",
+      "hint": "烤面包"
+    },
+    {
+      "sentence": "The ___ popped up and the bread was ready.",
+      "answer": "toaster",
+      "hint": "烤面包机"
+    }
+  ],
+  "review": [
+    "复述烤面包机弹起的画面",
+    "不可数 / a toast 可数",
+    "toast 作动词",
+    "toaster 是机器"
+  ],
+  "writeSample": "I have {{w}} and coffee every morning."
+}

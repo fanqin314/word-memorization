@@ -1,0 +1,210 @@
+{
+  "word": "weight",
+  "ipaUK": "weɪt",
+  "ipaUS": "weɪt",
+  "pos": "n.",
+  "gloss": "重量 · 体重 · 重要性",
+  "skin": {
+    "name": "重量 · 体重",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "weight = weigh（称）+ t",
+    "origin": "拎起来手上感到的沉",
+    "sense": "分量，也指重要性"
+  },
+  "scene": {
+    "main": "她把那只鼓鼓的大包整个挎在臂上，肩膀往一边坠，走一步身子歪一下——拎起来手上感到的那股沉",
+    "sub": "weight 是名词，weigh 是动词",
+    "template": "weight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "weight",
+      "p": "/weɪt/",
+      "m": "重量"
+    },
+    {
+      "pos": "v.",
+      "w": "weigh",
+      "p": "/weɪ/",
+      "m": "称；重"
+    },
+    {
+      "pos": "adj.",
+      "w": "weightless",
+      "p": "/ˈweɪtləs/",
+      "m": "失重的"
+    },
+    {
+      "pos": "adj.",
+      "w": "weighty",
+      "p": "/ˈweɪti/",
+      "m": "沉重的；重要的"
+    },
+    {
+      "pos": "n.",
+      "w": "kilo",
+      "p": "/ˈkiːləʊ/",
+      "m": "公斤"
+    },
+    {
+      "pos": "n.",
+      "w": "scale",
+      "p": "/skeɪl/",
+      "m": "秤"
+    },
+    {
+      "pos": "n.",
+      "w": "size",
+      "p": "/saɪz/",
+      "m": "尺寸"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lose weight",
+      "meaning": "减重"
+    },
+    {
+      "pattern": "gain weight",
+      "meaning": "增重"
+    },
+    {
+      "pattern": "lift weights",
+      "meaning": "举重训练"
+    },
+    {
+      "pattern": "give weight to",
+      "meaning": "重视"
+    },
+    {
+      "pattern": "put on weight",
+      "meaning": "长胖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} of this box?",
+      "cn": "这个箱子多重？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lost ten kilos of {{w}} in a year.",
+      "cn": "他一年减了十公斤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She lifts {{w}}s three times a week.",
+      "cn": "她一周举三次铁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor asked about his {{w}} and diet.",
+      "cn": "医生问了他的体重和饮食。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "weight 是名词",
+      "text": "动词是 weigh。",
+      "wrong": "How much does it weight?",
+      "right": "How much does it weigh?"
+    },
+    {
+      "tip": "减重说 lose weight",
+      "text": "不加 the。",
+      "wrong": "lose the weight",
+      "right": "lose weight"
+    },
+    {
+      "tip": "重物用复数 weights",
+      "text": "举铁说 lift weights。",
+      "wrong": "lift weight",
+      "right": "lift weights"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weight",
+        "重量",
+        "lose weight"
+      ],
+      [
+        "weigh",
+        "称；重",
+        "weigh the box"
+      ],
+      [
+        "mass",
+        "质量",
+        "the mass of an object"
+      ],
+      [
+        "heavy",
+        "重的",
+        "a heavy bag"
+      ],
+      [
+        "size",
+        "尺寸",
+        "the size of the room"
+      ]
+    ],
+    "chant": "重量 weight，称重 weigh，一公斤 a kilo。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ of this box?",
+      "answer": "weight",
+      "hint": "重量"
+    },
+    {
+      "sentence": "He lost ten kilos of ___ in a year.",
+      "answer": "weight",
+      "hint": "体重"
+    },
+    {
+      "sentence": "She lifts ___s three times a week.",
+      "answer": "weight",
+      "hint": "重物"
+    },
+    {
+      "sentence": "The doctor asked about his ___.",
+      "answer": "weight",
+      "hint": "体重"
+    },
+    {
+      "sentence": "Please weigh it and tell me the ___.",
+      "answer": "weight",
+      "hint": "重量"
+    }
+  ],
+  "review": [
+    "复述挎大包的画面",
+    "weight 名词 / weigh 动词",
+    "lose weight",
+    "lift weights"
+  ],
+  "writeSample": "What is the {{w}} of this box of books?"
+}

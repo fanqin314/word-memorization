@@ -1,0 +1,210 @@
+{
+  "word": "vacation",
+  "ipaUK": "vəˈkeɪʃn",
+  "ipaUS": "veɪˈkeɪʃn",
+  "pos": "n./v.",
+  "gloss": "假期 · 度假",
+  "skin": {
+    "name": "假期 · 度假",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "vacation < 拉丁语 vacare（空着）",
+    "origin": "时间空出来不用干活",
+    "sense": "美式说假期，英式说 holiday"
+  },
+  "scene": {
+    "main": "湖边的草地上支起一顶黄帐篷，爸爸带着孩子在水边钓鱼，妈妈在收拾东西——不用上班上学的那段日子",
+    "sub": "美式 vacation，英式 holiday",
+    "template": "vacation",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "vacation",
+      "p": "/vəˈkeɪʃn/",
+      "m": "假期"
+    },
+    {
+      "pos": "n.",
+      "w": "vacationer",
+      "p": "/vəˈkeɪʃnə/",
+      "m": "度假者"
+    },
+    {
+      "pos": "n.",
+      "w": "holiday",
+      "p": "/ˈhɒlədeɪ/",
+      "m": "假日（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "出行"
+    },
+    {
+      "pos": "n.",
+      "w": "rest",
+      "p": "/rest/",
+      "m": "休息"
+    },
+    {
+      "pos": "n.",
+      "w": "travel",
+      "p": "/ˈtrævl/",
+      "m": "旅行"
+    },
+    {
+      "pos": "n.",
+      "w": "camp",
+      "p": "/kæmp/",
+      "m": "营地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on vacation",
+      "meaning": "在度假"
+    },
+    {
+      "pattern": "take a vacation",
+      "meaning": "休假"
+    },
+    {
+      "pattern": "summer vacation",
+      "meaning": "暑假"
+    },
+    {
+      "pattern": "paid vacation",
+      "meaning": "带薪假期"
+    },
+    {
+      "pattern": "a vacation spot",
+      "meaning": "度假地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They are on {{w}} in the south.",
+      "cn": "他们正在南方度假。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The summer {{w}} lasts two months.",
+      "cn": "暑假有两个月。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I plan to take a {{w}} after the exam.",
+      "cn": "我打算考完休个假。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We spent our {{w}} by the lake.",
+      "cn": "我们在湖边过的假。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式说 vacation",
+      "text": "英式说 holiday。",
+      "wrong": "英式也说 vacation 表假期",
+      "right": "英式常说 holiday"
+    },
+    {
+      "tip": "度假说 on vacation",
+      "text": "介词是 on。",
+      "wrong": "in vacation",
+      "right": "on vacation"
+    },
+    {
+      "tip": "休假说 take a vacation",
+      "text": "要加冠词。",
+      "wrong": "take vacation",
+      "right": "take a vacation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "vacation",
+        "假期（美）",
+        "on vacation"
+      ],
+      [
+        "holiday",
+        "假日（英）",
+        "a summer holiday"
+      ],
+      [
+        "trip",
+        "出行",
+        "a short trip"
+      ],
+      [
+        "leave",
+        "请假",
+        "on leave"
+      ],
+      [
+        "weekend",
+        "周末",
+        "at the weekend"
+      ]
+    ],
+    "chant": "假期 vacation，英式 holiday，请假 leave。"
+  },
+  "fills": [
+    {
+      "sentence": "They are on ___ in the south.",
+      "answer": "vacation",
+      "hint": "度假"
+    },
+    {
+      "sentence": "The summer ___ lasts two months.",
+      "answer": "vacation",
+      "hint": "假期"
+    },
+    {
+      "sentence": "I plan to take a ___ after the exam.",
+      "answer": "vacation",
+      "hint": "假"
+    },
+    {
+      "sentence": "We spent our ___ by the lake.",
+      "answer": "vacation",
+      "hint": "假期"
+    },
+    {
+      "sentence": "She is on ___ until next Monday.",
+      "answer": "vacation",
+      "hint": "休假"
+    }
+  ],
+  "review": [
+    "复述湖边露营的画面",
+    "美式 / 英式用词",
+    "on vacation",
+    "take a vacation"
+  ],
+  "writeSample": "They are on {{w}} in the south for two weeks."
+}

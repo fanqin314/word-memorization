@@ -1,0 +1,210 @@
+{
+  "word": "tidy",
+  "ipaUK": "ˈtaɪdi",
+  "ipaUS": "ˈtaɪdi",
+  "pos": "adj./v.",
+  "gloss": "整洁的 · 收拾整齐",
+  "skin": {
+    "name": "整洁的 · 收拾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tidy < 中古英语 tidy（适时）",
+    "origin": "每样东西都回到自己位置",
+    "sense": "不只干净，还摆得整齐"
+  },
+  "scene": {
+    "main": "床铺得平平整整，被子叠好压在床尾，草编篮并排摆在床脚，墙上的画都挂得端端正正——东西各在各的位置",
+    "sub": "tidy 讲摆放，clean 讲没有脏东西",
+    "template": "tidy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "整洁的"
+    },
+    {
+      "pos": "v.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "收拾"
+    },
+    {
+      "pos": "n.",
+      "w": "tidiness",
+      "p": "/ˈtaɪdinəs/",
+      "m": "整洁"
+    },
+    {
+      "pos": "adv.",
+      "w": "tidily",
+      "p": "/ˈtaɪdili/",
+      "m": "整齐地"
+    },
+    {
+      "pos": "adj.",
+      "w": "untidy",
+      "p": "/ʌnˈtaɪdi/",
+      "m": "不整齐的"
+    },
+    {
+      "pos": "adj.",
+      "w": "neat",
+      "p": "/niːt/",
+      "m": "整齐的"
+    },
+    {
+      "pos": "adj.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "干净的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep tidy",
+      "meaning": "保持整洁"
+    },
+    {
+      "pattern": "tidy up",
+      "meaning": "收拾整齐"
+    },
+    {
+      "pattern": "neat and tidy",
+      "meaning": "干净整齐"
+    },
+    {
+      "pattern": "a tidy sum",
+      "meaning": "一笔可观的钱"
+    },
+    {
+      "pattern": "tidy away",
+      "meaning": "收拾起来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} up your room before dinner.",
+      "cn": "晚饭前把房间收拾好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her desk is always {{w}} and well lit.",
+      "cn": "她的书桌总是又整齐又亮堂。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He keeps his tools {{w}} in a box.",
+      "cn": "他把工具整齐地收在箱子里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The garden looked {{w}} after the rain.",
+      "cn": "雨后花园显得很清爽整齐。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tidy 与 clean 分工",
+      "text": "tidy 只管摆放。",
+      "wrong": "a tidy room 表房间没灰尘",
+      "right": "a tidy room 表东西摆得整齐"
+    },
+    {
+      "tip": "tidy 也能作动词",
+      "text": "tidy up 是收拾。",
+      "wrong": "tidy up 表弄乱",
+      "right": "tidy up 表收拾好"
+    },
+    {
+      "tip": "反义是 untidy",
+      "text": "乱用 untidy。",
+      "wrong": "untidy 表不干净",
+      "right": "untidy 表不整齐"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tidy",
+        "整洁的",
+        "a tidy desk"
+      ],
+      [
+        "neat",
+        "整齐的",
+        "neat handwriting"
+      ],
+      [
+        "clean",
+        "干净的",
+        "clean water"
+      ],
+      [
+        "orderly",
+        "有秩序的",
+        "an orderly line"
+      ],
+      [
+        "messy",
+        "乱糟糟的",
+        "a messy room"
+      ]
+    ],
+    "chant": "整齐是 tidy，干净是 clean，乱是 messy。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ up your room before dinner.",
+      "answer": "tidy",
+      "hint": "收拾"
+    },
+    {
+      "sentence": "Her desk is always ___ and well lit.",
+      "answer": "tidy",
+      "hint": "整齐"
+    },
+    {
+      "sentence": "He keeps his tools ___ in a box.",
+      "answer": "tidy",
+      "hint": "整齐地"
+    },
+    {
+      "sentence": "The garden looked ___ after the rain.",
+      "answer": "tidy",
+      "hint": "整洁"
+    },
+    {
+      "sentence": "My room is never ___ for long.",
+      "answer": "tidy",
+      "hint": "整洁的"
+    }
+  ],
+  "review": [
+    "复述铺得平整的床",
+    "tidy 与 clean 分工",
+    "tidy up 收拾",
+    "反义 untidy"
+  ],
+  "writeSample": "Please {{w}} up your room before dinner."
+}

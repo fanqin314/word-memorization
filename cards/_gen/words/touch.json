@@ -1,0 +1,210 @@
+{
+  "word": "touch",
+  "ipaUK": "tʌtʃ",
+  "ipaUS": "tʌtʃ",
+  "pos": "v./n.",
+  "gloss": "触摸 · 触觉 · 感动",
+  "skin": {
+    "name": "触摸 · 感动",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "touch < 古法语 tochier（碰）",
+    "origin": "手指碰上东西那一下",
+    "sense": "碰得深了就叫感动"
+  },
+  "scene": {
+    "main": "她蹲在草地上，慢慢把手伸向那只白兔，指尖刚要碰到背毛，兔子没有跑——手指碰上东西的那一下",
+    "sub": "keep in touch 是保持联系",
+    "template": "touch",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "touch",
+      "p": "/tʌtʃ/",
+      "m": "触摸；感动"
+    },
+    {
+      "pos": "adj.",
+      "w": "touching",
+      "p": "/ˈtʌtʃɪŋ/",
+      "m": "动人的"
+    },
+    {
+      "pos": "adj.",
+      "w": "touched",
+      "p": "/tʌtʃt/",
+      "m": "受感动的"
+    },
+    {
+      "pos": "adj.",
+      "w": "untouched",
+      "p": "/ʌnˈtʌtʃt/",
+      "m": "未动过的"
+    },
+    {
+      "pos": "v.",
+      "w": "feel",
+      "p": "/fiːl/",
+      "m": "感觉"
+    },
+    {
+      "pos": "n.",
+      "w": "contact",
+      "p": "/ˈkɒntækt/",
+      "m": "接触"
+    },
+    {
+      "pos": "n.",
+      "w": "sense",
+      "p": "/sens/",
+      "m": "感觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep in touch",
+      "meaning": "保持联系"
+    },
+    {
+      "pattern": "lose touch",
+      "meaning": "失去联系"
+    },
+    {
+      "pattern": "sense of touch",
+      "meaning": "触觉"
+    },
+    {
+      "pattern": "deeply touched",
+      "meaning": "深受感动"
+    },
+    {
+      "pattern": "touch on",
+      "meaning": "提及"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}} the paintings in the museum.",
+      "cn": "别碰博物馆里的画。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We still keep in {{w}} after graduation.",
+      "cn": "毕业后我们还保持联系。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her letter {{w}}ed me deeply.",
+      "cn": "她的信让我很感动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the dog gently on the head.",
+      "cn": "他轻轻摸了摸狗的头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "保持联系用 keep in touch with",
+      "text": "with 不能换成 to。",
+      "wrong": "keep in touch to you",
+      "right": "keep in touch with you"
+    },
+    {
+      "tip": "touch 还有感动义",
+      "text": "被动式常表感动。",
+      "wrong": "I was touched 表我被碰了一下",
+      "right": "I was touched 表我被感动了"
+    },
+    {
+      "tip": "提及话题用 touch on",
+      "text": "加 on 才是提及。",
+      "wrong": "touch the topic 表提及",
+      "right": "touch on the topic 表提及"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "touch",
+        "触摸",
+        "touch the wall"
+      ],
+      [
+        "feel",
+        "感觉",
+        "feel the wind"
+      ],
+      [
+        "contact",
+        "接触；联系",
+        "eye contact"
+      ],
+      [
+        "hold",
+        "握住",
+        "hold my hand"
+      ],
+      [
+        "reach",
+        "伸手够",
+        "reach the top"
+      ]
+    ],
+    "chant": "碰是 touch，摸是 feel，联系是 keep in touch。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ the paintings in the museum.",
+      "answer": "touch",
+      "hint": "碰"
+    },
+    {
+      "sentence": "We still keep in ___ after graduation.",
+      "answer": "touch",
+      "hint": "联系"
+    },
+    {
+      "sentence": "Her letter ___ed me deeply.",
+      "answer": "touch",
+      "hint": "感动"
+    },
+    {
+      "sentence": "He ___ed the dog gently on the head.",
+      "answer": "touch",
+      "hint": "摸"
+    },
+    {
+      "sentence": "Keep in ___ with me when you arrive.",
+      "answer": "touch",
+      "hint": "联系"
+    }
+  ],
+  "review": [
+    "复述伸手摸兔子的画面",
+    "keep in touch with",
+    "感动义",
+    "touch on 提及"
+  ],
+  "writeSample": "We still keep in {{w}} after graduation."
+}

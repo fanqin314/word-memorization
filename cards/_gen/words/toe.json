@@ -1,0 +1,210 @@
+{
+  "word": "toe",
+  "ipaUK": "təʊ",
+  "ipaUS": "toʊ",
+  "pos": "n.",
+  "gloss": "脚趾 · 鞋尖",
+  "skin": {
+    "name": "脚趾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "toe < 古英语 ta（脚趾）",
+    "origin": "脚掌最前那五根",
+    "sense": "手指是 finger，脚趾才是 toe"
+  },
+  "scene": {
+    "main": "她坐在沙滩上伸直两条腿，低头用指尖捏住自己的小脚趾，黄帽歪在脑后——脚最前头那一截",
+    "sub": "大脚趾是 the big toe",
+    "template": "toe",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "toe",
+      "p": "/təʊ/",
+      "m": "脚趾"
+    },
+    {
+      "pos": "n.",
+      "w": "toenail",
+      "p": "/ˈtəʊneɪl/",
+      "m": "脚趾甲"
+    },
+    {
+      "pos": "n.",
+      "w": "finger",
+      "p": "/ˈfɪŋɡə/",
+      "m": "手指"
+    },
+    {
+      "pos": "n.",
+      "w": "foot",
+      "p": "/fʊt/",
+      "m": "脚"
+    },
+    {
+      "pos": "n.",
+      "w": "heel",
+      "p": "/hiːl/",
+      "m": "脚跟"
+    },
+    {
+      "pos": "n.",
+      "w": "ankle",
+      "p": "/ˈæŋkl/",
+      "m": "脚踝"
+    },
+    {
+      "pos": "n.",
+      "w": "sole",
+      "p": "/səʊl/",
+      "m": "脚底"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "big toe",
+      "meaning": "大脚趾"
+    },
+    {
+      "pattern": "little toe",
+      "meaning": "小脚趾"
+    },
+    {
+      "pattern": "stub your toe",
+      "meaning": "脚趾撞到硬物"
+    },
+    {
+      "pattern": "from head to toe",
+      "meaning": "从头到脚"
+    },
+    {
+      "pattern": "on your toes",
+      "meaning": "保持警觉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I hurt my {{w}} against the table leg.",
+      "cn": "我脚趾撞到桌腿了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sand was warm under her {{w}}s.",
+      "cn": "沙子在她脚趾下是暖的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She looked at me from head to {{w}}.",
+      "cn": "她从头到脚打量了我一番。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore socks with a hole in the big {{w}}.",
+      "cn": "他袜子的后脚趾处破了个洞。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "手指 finger，脚趾 toe",
+      "text": "别混用。",
+      "wrong": "finger 指脚趾",
+      "right": "toe 指脚趾"
+    },
+    {
+      "tip": "大脚趾说 the big toe",
+      "text": "不用 finger。",
+      "wrong": "the big finger",
+      "right": "the big toe"
+    },
+    {
+      "tip": "脚趾撞到用 stub",
+      "text": "撞到说 stub。",
+      "wrong": "stub your toe 表剪脚趾甲",
+      "right": "stub your toe 表脚趾撞到"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "toe",
+        "脚趾",
+        "the big toe"
+      ],
+      [
+        "finger",
+        "手指",
+        "little finger"
+      ],
+      [
+        "heel",
+        "脚跟",
+        "on my heel"
+      ],
+      [
+        "foot",
+        "脚",
+        "my left foot"
+      ],
+      [
+        "nail",
+        "指甲",
+        "cut your nails"
+      ]
+    ],
+    "chant": "手是 finger，脚是 toe，脚跟 heel，脚踝 ankle。"
+  },
+  "fills": [
+    {
+      "sentence": "I hurt my ___ against the table leg.",
+      "answer": "toe",
+      "hint": "脚趾"
+    },
+    {
+      "sentence": "The sand was warm under her ___.",
+      "answer": "toe",
+      "hint": "脚趾"
+    },
+    {
+      "sentence": "She looked at me from head to ___.",
+      "answer": "toe",
+      "hint": "脚趾"
+    },
+    {
+      "sentence": "He has a hole in the big ___ of his sock.",
+      "answer": "toe",
+      "hint": "脚趾"
+    },
+    {
+      "sentence": "Keep on your ___ and watch the road.",
+      "answer": "toes",
+      "hint": "脚趾"
+    }
+  ],
+  "review": [
+    "复述沙滩捏脚趾的画面",
+    "toe 与 finger",
+    "the big toe",
+    "from head to toe"
+  ],
+  "writeSample": "I hurt my {{w}} against the table leg."
+}

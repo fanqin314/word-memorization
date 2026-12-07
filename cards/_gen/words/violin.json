@@ -1,0 +1,210 @@
+{
+  "word": "violin",
+  "ipaUK": "ˌvaɪəˈlɪn",
+  "ipaUS": "ˌvaɪəˈlɪn",
+  "pos": "n.",
+  "gloss": "小提琴",
+  "skin": {
+    "name": "小提琴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "violin < 意大利语 violino（小提琴）",
+    "origin": "架在肩窝里用弓磨弦",
+    "sense": "四根弦，音最高的那个"
+  },
+  "scene": {
+    "main": "她穿一身深蓝长裙站着，琴搁在肩窝里，弓拉到一半，眼睛半闭——架在肩头用弓磨弦的那件木器",
+    "sub": "拉小提琴说 play the violin",
+    "template": "violin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "violin",
+      "p": "/ˌvaɪəˈlɪn/",
+      "m": "小提琴"
+    },
+    {
+      "pos": "n.",
+      "w": "violinist",
+      "p": "/ˌvaɪəˈlɪnɪst/",
+      "m": "小提琴手"
+    },
+    {
+      "pos": "n.",
+      "w": "cello",
+      "p": "/ˈtʃeləʊ/",
+      "m": "大提琴"
+    },
+    {
+      "pos": "n.",
+      "w": "bow",
+      "p": "/bəʊ/",
+      "m": "琴弓"
+    },
+    {
+      "pos": "n.",
+      "w": "string",
+      "p": "/strɪŋ/",
+      "m": "弦"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play the violin",
+      "meaning": "拉小提琴"
+    },
+    {
+      "pattern": "violin lessons",
+      "meaning": "小提琴课"
+    },
+    {
+      "pattern": "a violin concerto",
+      "meaning": "小提琴协奏曲"
+    },
+    {
+      "pattern": "tune a violin",
+      "meaning": "给小提琴调音"
+    },
+    {
+      "pattern": "a violin case",
+      "meaning": "琴盒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She plays the {{w}} very well.",
+      "cn": "她小提琴拉得很好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has played the {{w}} since childhood.",
+      "cn": "他从小拉小提琴。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} solo was beautiful.",
+      "cn": "那段小提琴独奏很美。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A young {{w}}ist stood on the stage.",
+      "cn": "一位年轻小提琴手站在台上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "乐器前加 the",
+      "text": "play the violin。",
+      "wrong": "play violin",
+      "right": "play the violin"
+    },
+    {
+      "tip": "小提琴手是 violinist",
+      "text": "加 -ist 表人。",
+      "wrong": "violinist 表小提琴",
+      "right": "violinist 指人"
+    },
+    {
+      "tip": "可数",
+      "text": "两把说 violins。",
+      "wrong": "two violin",
+      "right": "two violins"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "violin",
+        "小提琴",
+        "play the violin"
+      ],
+      [
+        "cello",
+        "大提琴",
+        "play the cello"
+      ],
+      [
+        "piano",
+        "钢琴",
+        "play the piano"
+      ],
+      [
+        "guitar",
+        "吉他",
+        "play the guitar"
+      ],
+      [
+        "violinist",
+        "小提琴手",
+        "a young violinist"
+      ]
+    ],
+    "chant": "小提琴 violin，大提琴 cello，拉琴的人 violinist。"
+  },
+  "fills": [
+    {
+      "sentence": "She plays the ___ very well.",
+      "answer": "violin",
+      "hint": "小提琴"
+    },
+    {
+      "sentence": "He has played the ___ since childhood.",
+      "answer": "violin",
+      "hint": "小提琴"
+    },
+    {
+      "sentence": "The ___ solo was beautiful.",
+      "answer": "violin",
+      "hint": "小提琴"
+    },
+    {
+      "sentence": "A young ___ist stood on the stage.",
+      "answer": "violin",
+      "hint": "小提琴"
+    },
+    {
+      "sentence": "He put the ___ back in its case.",
+      "answer": "violin",
+      "hint": "小提琴"
+    }
+  ],
+  "review": [
+    "复述深蓝长裙拉琴的画面",
+    "play the violin 加 the",
+    "violinist 是人",
+    "与 cello 区别"
+  ],
+  "writeSample": "She plays the {{w}} very well for her age."
+}

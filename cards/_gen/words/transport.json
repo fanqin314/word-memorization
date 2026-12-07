@@ -1,0 +1,210 @@
+{
+  "word": "transport",
+  "ipaUK": "ˈtrænspɔːt",
+  "ipaUS": "ˈtrænspɔːrt",
+  "pos": "n./v.",
+  "gloss": "交通运输 · 运送",
+  "skin": {
+    "name": "运输 · 交通",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "transport = trans（穿过）+ port（带）",
+    "origin": "把人和货从这头带到那头",
+    "sense": "交通系统，也是运送这个动作"
+  },
+  "scene": {
+    "main": "站台上人们提着箱子往蓝色巴士门口挪，后面还停着一列长车——把人或货从一个地方挪到另一个地方",
+    "sub": "public transport 是公共交通",
+    "template": "transport",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "transport",
+      "p": "/ˈtrænspɔːt/",
+      "m": "交通；运输"
+    },
+    {
+      "pos": "v.",
+      "w": "transport",
+      "p": "/trænˈspɔːt/",
+      "m": "运送"
+    },
+    {
+      "pos": "n.",
+      "w": "transportation",
+      "p": "/ˌtrænspɔːˈteɪʃn/",
+      "m": "运输（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "transporter",
+      "p": "/trænˈspɔːtə/",
+      "m": "运输机"
+    },
+    {
+      "pos": "n.",
+      "w": "vehicle",
+      "p": "/ˈviːəkl/",
+      "m": "车辆"
+    },
+    {
+      "pos": "n.",
+      "w": "system",
+      "p": "/ˈsɪstəm/",
+      "m": "系统"
+    },
+    {
+      "pos": "n.",
+      "w": "passenger",
+      "p": "/ˈpæsɪndʒə/",
+      "m": "乘客"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "public transport",
+      "meaning": "公共交通"
+    },
+    {
+      "pattern": "transport links",
+      "meaning": "交通联系"
+    },
+    {
+      "pattern": "transport goods",
+      "meaning": "运输货物"
+    },
+    {
+      "pattern": "transport network",
+      "meaning": "交通网络"
+    },
+    {
+      "pattern": "means of transport",
+      "meaning": "交通方式"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Public {{w}} in this city is cheap.",
+      "cn": "这座城市的公共交通很便宜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The goods were {{w}}ed by rail.",
+      "cn": "货物由铁路运走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Bikes are a green means of {{w}}.",
+      "cn": "自行车是绿色交通方式。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "New {{w}} links will open next year.",
+      "cn": "新的交通线路明年开通。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词重音在前",
+      "text": "动词重音在后。",
+      "wrong": "重音在 -port 时是名词",
+      "right": "重音在 -port 时是动词"
+    },
+    {
+      "tip": "transport 不可数",
+      "text": "不说 a transport。",
+      "wrong": "a public transport",
+      "right": "public transport"
+    },
+    {
+      "tip": "英美用词不同",
+      "text": "英国人爱用 transport。",
+      "wrong": "美式常写 transport 表运输",
+      "right": "美式常写 transportation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "transport",
+        "交通；运送",
+        "public transport"
+      ],
+      [
+        "transportation",
+        "运输（美）",
+        "the transportation system"
+      ],
+      [
+        "traffic",
+        "车流",
+        "heavy traffic"
+      ],
+      [
+        "delivery",
+        "投递",
+        "free delivery"
+      ],
+      [
+        "carry",
+        "携带",
+        "carry a bag"
+      ]
+    ],
+    "chant": "交通系统 transport，路上车流 traffic。"
+  },
+  "fills": [
+    {
+      "sentence": "Public ___ in this city is cheap.",
+      "answer": "transport",
+      "hint": "交通"
+    },
+    {
+      "sentence": "The goods were ___ed by rail.",
+      "answer": "transport",
+      "hint": "运输"
+    },
+    {
+      "sentence": "Bikes are a green means of ___.",
+      "answer": "transport",
+      "hint": "交通"
+    },
+    {
+      "sentence": "New ___ links will open next year.",
+      "answer": "transport",
+      "hint": "交通"
+    },
+    {
+      "sentence": "It is hard to ___ such a big box.",
+      "answer": "transport",
+      "hint": "运送"
+    }
+  ],
+  "review": [
+    "复述站台提箱上车的画面",
+    "名词重音在前",
+    "public transport",
+    "美式 transportation"
+  ],
+  "writeSample": "Public {{w}} in this city is cheap and fast."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "weak",
+  "ipaUK": "wiːk",
+  "ipaUS": "wiːk",
+  "pos": "adj.",
+  "gloss": "虚弱的 · 薄弱的 · 淡的",
+  "skin": {
+    "name": "虚弱的 · 薄弱的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "weak < 古诺斯语 veikr（软）",
+    "origin": "身上使不出那股劲",
+    "sense": "力气、证据、信号都能弱"
+  },
+  "scene": {
+    "main": "他缩在沙发一角，毯子拉到下巴，女人端着水杯俯身看他，狗趴在脚边——身上使不出劲的那个状态",
+    "sub": "weak 与 week 同音，别写混",
+    "template": "weak",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "weak",
+      "p": "/wiːk/",
+      "m": "虚弱的"
+    },
+    {
+      "pos": "n.",
+      "w": "weakness",
+      "p": "/ˈwiːknəs/",
+      "m": "虚弱；弱点"
+    },
+    {
+      "pos": "v.",
+      "w": "weaken",
+      "p": "/ˈwiːkən/",
+      "m": "削弱"
+    },
+    {
+      "pos": "adv.",
+      "w": "weakly",
+      "p": "/ˈwiːkli/",
+      "m": "虚弱地"
+    },
+    {
+      "pos": "adj.",
+      "w": "strong",
+      "p": "/strɒŋ/",
+      "m": "强壮的"
+    },
+    {
+      "pos": "adj.",
+      "w": "feeble",
+      "p": "/ˈfiːbl/",
+      "m": "衰弱的"
+    },
+    {
+      "pos": "n.",
+      "w": "strength",
+      "p": "/streŋθ/",
+      "m": "力量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel weak",
+      "meaning": "感到虚弱"
+    },
+    {
+      "pattern": "weak evidence",
+      "meaning": "薄弱的证据"
+    },
+    {
+      "pattern": "weak signal",
+      "meaning": "微弱的信号"
+    },
+    {
+      "pattern": "weak tea",
+      "meaning": "淡茶"
+    },
+    {
+      "pattern": "a weak point",
+      "meaning": "弱点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He felt {{w}} after the long walk.",
+      "cn": "走长路后他觉得浑身没劲。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The report is based on {{w}} evidence.",
+      "cn": "这份报告依据的证据很薄弱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The phone signal is very {{w}} here.",
+      "cn": "这里手机信号很弱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This tea is too {{w}} for me.",
+      "cn": "这茶对我来说太淡了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "weak 与 week 同音",
+      "text": "读法一样写法不同。",
+      "wrong": "weak 表星期",
+      "right": "week 表星期"
+    },
+    {
+      "tip": "证据信号也用 weak",
+      "text": "不只身体弱。",
+      "wrong": "weak 只表身体弱",
+      "right": "weak evidence 表证据薄弱"
+    },
+    {
+      "tip": "反义是 strong",
+      "text": "不是 hard。",
+      "wrong": "weak 反义是 hard",
+      "right": "weak 反义是 strong"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weak",
+        "虚弱的",
+        "feel weak"
+      ],
+      [
+        "feeble",
+        "衰弱的",
+        "a feeble voice"
+      ],
+      [
+        "fragile",
+        "易碎的",
+        "a fragile box"
+      ],
+      [
+        "thin",
+        "稀薄的",
+        "thin air"
+      ],
+      [
+        "strong",
+        "强壮的",
+        "a strong man"
+      ]
+    ],
+    "chant": "虚弱 weak，强壮 strong，弱点 weakness。"
+  },
+  "fills": [
+    {
+      "sentence": "He felt ___ after the long walk.",
+      "answer": "weak",
+      "hint": "虚弱"
+    },
+    {
+      "sentence": "The report is based on ___ evidence.",
+      "answer": "weak",
+      "hint": "薄弱的"
+    },
+    {
+      "sentence": "The phone signal is very ___ here.",
+      "answer": "weak",
+      "hint": "弱"
+    },
+    {
+      "sentence": "This tea is too ___ for me.",
+      "answer": "weak",
+      "hint": "淡"
+    },
+    {
+      "sentence": "Her greatest ___ is shyness.",
+      "answer": "weakness",
+      "hint": "弱点"
+    }
+  ],
+  "review": [
+    "复述沙发上盖毯子的画面",
+    "weak 与 week 同音",
+    "证据薄弱也用 weak",
+    "weakness 是弱点"
+  ],
+  "writeSample": "He felt {{w}} after the long walk up the hill."
+}

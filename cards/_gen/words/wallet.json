@@ -1,0 +1,210 @@
+{
+  "word": "wallet",
+  "ipaUK": "ˈwɒlɪt",
+  "ipaUS": "ˈwɑːlɪt",
+  "pos": "n.",
+  "gloss": "钱包 · 皮夹",
+  "skin": {
+    "name": "钱包 · 皮夹",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "wallet < 古法语 walet（包）",
+    "origin": "对折起来揣在兜里",
+    "sense": "装纸币和卡的那个"
+  },
+  "scene": {
+    "main": "一只大手摊开那只棕色皮夹，夹层里塞着几张纸币和一叠卡片，边角已经磨白——对折起来装钱和卡的那个",
+    "sub": "英式女用钱包常说 purse",
+    "template": "wallet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wallet",
+      "p": "/ˈwɒlɪt/",
+      "m": "钱包"
+    },
+    {
+      "pos": "n.",
+      "w": "purse",
+      "p": "/pɜːs/",
+      "m": "女用钱包"
+    },
+    {
+      "pos": "n.",
+      "w": "money",
+      "p": "/ˈmʌni/",
+      "m": "钱"
+    },
+    {
+      "pos": "n.",
+      "w": "card",
+      "p": "/kɑːd/",
+      "m": "卡片"
+    },
+    {
+      "pos": "n.",
+      "w": "pocket",
+      "p": "/ˈpɒkɪt/",
+      "m": "口袋"
+    },
+    {
+      "pos": "n.",
+      "w": "cash",
+      "p": "/kæʃ/",
+      "m": "现金"
+    },
+    {
+      "pos": "n.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "零钱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "leather wallet",
+      "meaning": "皮钱包"
+    },
+    {
+      "pattern": "digital wallet",
+      "meaning": "数字钱包"
+    },
+    {
+      "pattern": "lost wallet",
+      "meaning": "遗失的钱包"
+    },
+    {
+      "pattern": "take out your wallet",
+      "meaning": "掏出钱包"
+    },
+    {
+      "pattern": "a wallet full of cards",
+      "meaning": "塞满卡的钱包"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I left my {{w}} at home.",
+      "cn": "我把钱包落在家里了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took a ten-yuan note from his {{w}}.",
+      "cn": "他从钱包里拿出一张十元钞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Someone handed in a lost {{w}} at the desk.",
+      "cn": "有人把捡到的钱包交到服务台。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} was full of old receipts.",
+      "cn": "她的钱包里塞满了旧收据。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "装纸币和卡的是 wallet",
+      "text": "硬币罐另有词。",
+      "wrong": "wallet 表硬币罐",
+      "right": "硬币罐是 coin jar"
+    },
+    {
+      "tip": "女用钱包常说 purse",
+      "text": "英式更常见。",
+      "wrong": "purse 只指手提包",
+      "right": "purse 在英式常指女用钱包"
+    },
+    {
+      "tip": "复数是 wallets",
+      "text": "直接加 s。",
+      "wrong": "two wallet",
+      "right": "two wallets"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wallet",
+        "钱包",
+        "a leather wallet"
+      ],
+      [
+        "purse",
+        "女用钱包",
+        "in her purse"
+      ],
+      [
+        "pocket",
+        "口袋",
+        "in my pocket"
+      ],
+      [
+        "bag",
+        "包",
+        "a shopping bag"
+      ],
+      [
+        "cash",
+        "现金",
+        "pay in cash"
+      ]
+    ],
+    "chant": "男用皮夹 wallet，女用钱包 purse，现金 cash。"
+  },
+  "fills": [
+    {
+      "sentence": "I left my ___ at home.",
+      "answer": "wallet",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "He took a ten-yuan note from his ___.",
+      "answer": "wallet",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "Someone handed in a lost ___ at the desk.",
+      "answer": "wallet",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "Her ___ was full of old receipts.",
+      "answer": "wallet",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "Two ___s were found in the taxi.",
+      "answer": "wallet",
+      "hint": "钱包"
+    }
+  ],
+  "review": [
+    "复述摊开皮夹的画面",
+    "wallet 与 purse",
+    "复数 wallets",
+    "装卡装钞"
+  ],
+  "writeSample": "I left my {{w}} at home this morning."
+}

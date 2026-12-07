@@ -1,0 +1,210 @@
+{
+  "word": "truck",
+  "ipaUK": "trʌk",
+  "ipaUS": "trʌk",
+  "pos": "n./v.",
+  "gloss": "卡车 · 载货汽车",
+  "skin": {
+    "name": "卡车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "truck < 希腊语 trokhos（轮子）",
+    "origin": "架在轮子上专拉货的大车",
+    "sense": "美式说法，英式叫 lorry"
+  },
+  "scene": {
+    "main": "蓝色货车后门翻上去敞着，一个男人抱起箱子往车厢里塞，旁边水果摊刚摆开——专拉货的大个儿汽车",
+    "sub": "美式 truck，英式常说 lorry",
+    "template": "truck",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "truck",
+      "p": "/trʌk/",
+      "m": "卡车"
+    },
+    {
+      "pos": "n.",
+      "w": "trucker",
+      "p": "/ˈtrʌkə/",
+      "m": "卡车司机"
+    },
+    {
+      "pos": "n.",
+      "w": "trucking",
+      "p": "/ˈtrʌkɪŋ/",
+      "m": "货运业"
+    },
+    {
+      "pos": "n.",
+      "w": "lorry",
+      "p": "/ˈlɒri/",
+      "m": "卡车（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    },
+    {
+      "pos": "n.",
+      "w": "goods",
+      "p": "/ɡʊdz/",
+      "m": "货物"
+    },
+    {
+      "pos": "n.",
+      "w": "van",
+      "p": "/væn/",
+      "m": "厢式货车"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "delivery truck",
+      "meaning": "送货卡车"
+    },
+    {
+      "pattern": "truck driver",
+      "meaning": "卡车司机"
+    },
+    {
+      "pattern": "truck goods",
+      "meaning": "用卡车运货"
+    },
+    {
+      "pattern": "a truck load",
+      "meaning": "一卡车"
+    },
+    {
+      "pattern": "by truck",
+      "meaning": "用卡车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} is waiting outside the gate.",
+      "cn": "门外停着一辆卡车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was loaded with boxes of fruit.",
+      "cn": "卡车上装满了水果箱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} the goods to the north every week.",
+      "cn": "他们每周用卡车把货往北运。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} driver stopped for a rest.",
+      "cn": "卡车司机停下来歇了一会儿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式用 truck",
+      "text": "英式说 lorry。",
+      "wrong": "英式常说 truck 表卡车",
+      "right": "英式常说 lorry"
+    },
+    {
+      "tip": "truck 能作动词",
+      "text": "意思是运送。",
+      "wrong": "truck 只当名词",
+      "right": "truck the goods 也对"
+    },
+    {
+      "tip": "卡车司机是 truck driver",
+      "text": "不是 truckman。",
+      "wrong": "truckman",
+      "right": "truck driver"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "truck",
+        "卡车",
+        "a delivery truck"
+      ],
+      [
+        "lorry",
+        "卡车（英）",
+        "a big lorry"
+      ],
+      [
+        "van",
+        "厢式货车",
+        "a white van"
+      ],
+      [
+        "car",
+        "小汽车",
+        "a red car"
+      ],
+      [
+        "bus",
+        "公交车",
+        "a school bus"
+      ]
+    ],
+    "chant": "卡车 truck，英式 lorry，小货车 van。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ is waiting outside the gate.",
+      "answer": "truck",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "The ___ was loaded with boxes of fruit.",
+      "answer": "truck",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "They ___ the goods to the north every week.",
+      "answer": "truck",
+      "hint": "运"
+    },
+    {
+      "sentence": "The ___ driver stopped for a rest.",
+      "answer": "truck",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "He drives a big ___ for the factory.",
+      "answer": "truck",
+      "hint": "卡车"
+    }
+  ],
+  "review": [
+    "复述蓝色货车装货的画面",
+    "美式 / 英式用词",
+    "truck driver",
+    "与 van 区别"
+  ],
+  "writeSample": "A {{w}} is waiting outside the gate with boxes."
+}

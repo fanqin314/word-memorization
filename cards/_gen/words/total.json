@@ -1,0 +1,210 @@
+{
+  "word": "total",
+  "ipaUK": "ˈtəʊtl",
+  "ipaUS": "ˈtoʊtl",
+  "pos": "adj./n.",
+  "gloss": "总的 · 总数 · 合计",
+  "skin": {
+    "name": "总的 · 总数",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "total < 拉丁语 totus（全部）",
+    "origin": "一个不落全加起来",
+    "sense": "总数，也指彻底的"
+  },
+  "scene": {
+    "main": "她跪在地板上，把散落一地的硬币一枚枚拾进篮子，篮里已堆着面包和青菜——全部加到一块的那笔数",
+    "sub": "in total 是「总共」",
+    "template": "total",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "total",
+      "p": "/ˈtəʊtl/",
+      "m": "总的；完全的"
+    },
+    {
+      "pos": "adv.",
+      "w": "totally",
+      "p": "/ˈtəʊtəli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "n.",
+      "w": "totality",
+      "p": "/təʊˈtæləti/",
+      "m": "全体"
+    },
+    {
+      "pos": "adj.",
+      "w": "whole",
+      "p": "/həʊl/",
+      "m": "整个的"
+    },
+    {
+      "pos": "adj.",
+      "w": "entire",
+      "p": "/ɪnˈtaɪə/",
+      "m": "全部的"
+    },
+    {
+      "pos": "adj.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完整的"
+    },
+    {
+      "pos": "n.",
+      "w": "sum",
+      "p": "/sʌm/",
+      "m": "总数"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "total cost",
+      "meaning": "总费用"
+    },
+    {
+      "pattern": "in total",
+      "meaning": "总共"
+    },
+    {
+      "pattern": "a total of",
+      "meaning": "总计……"
+    },
+    {
+      "pattern": "total silence",
+      "meaning": "一片寂静"
+    },
+    {
+      "pattern": "the grand total",
+      "meaning": "总计金额"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} cost came to three hundred yuan.",
+      "cn": "总费用是三百元。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There were twenty people in {{w}}.",
+      "cn": "总共有二十个人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room was in {{w}} silence.",
+      "cn": "房间里一片寂静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a {{w}} stranger to me.",
+      "cn": "他对我来说完全是个陌生人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in total 表总共",
+      "text": "副词义用 totally。",
+      "wrong": "in total 表完全地",
+      "right": "totally 才表完全地"
+    },
+    {
+      "tip": "total 作形容词是彻底的",
+      "text": "全陌生用它。",
+      "wrong": "a total stranger 表陌生人的总数",
+      "right": "a total stranger 表完全陌生的人"
+    },
+    {
+      "tip": "a total of 后接复数",
+      "text": "后面跟复数名词。",
+      "wrong": "a total of five book",
+      "right": "a total of five books"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "total",
+        "总的；总数",
+        "the total cost"
+      ],
+      [
+        "whole",
+        "整个的",
+        "the whole day"
+      ],
+      [
+        "entire",
+        "全部的",
+        "the entire class"
+      ],
+      [
+        "complete",
+        "完整的",
+        "a complete set"
+      ],
+      [
+        "sum",
+        "总数",
+        "a large sum"
+      ]
+    ],
+    "chant": "全部 total，彻底 totally，总共 in total。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ cost came to three hundred yuan.",
+      "answer": "total",
+      "hint": "总的"
+    },
+    {
+      "sentence": "There were twenty people in ___.",
+      "answer": "total",
+      "hint": "总共"
+    },
+    {
+      "sentence": "The room was in ___ silence.",
+      "answer": "total",
+      "hint": "完全的"
+    },
+    {
+      "sentence": "He is a ___ stranger to me.",
+      "answer": "total",
+      "hint": "完全的"
+    },
+    {
+      "sentence": "The ___ of the bill is ninety yuan.",
+      "answer": "total",
+      "hint": "总数"
+    }
+  ],
+  "review": [
+    "复述拾硬币进篮的画面",
+    "in total 表总共",
+    "total 表彻底",
+    "a total of + 复数"
+  ],
+  "writeSample": "The {{w}} cost came to three hundred yuan."
+}

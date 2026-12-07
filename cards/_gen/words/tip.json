@@ -1,0 +1,210 @@
+{
+  "word": "tip",
+  "ipaUK": "tɪp",
+  "ipaUS": "tɪp",
+  "pos": "n./v.",
+  "gloss": "窍门 · 尖端 · 小费",
+  "skin": {
+    "name": "建议 · 尖端 · 小费",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "tip < 中古英语 tip（尖端）",
+    "origin": "东西最末的那一点",
+    "sense": "从「尖」引申出窍门和小费"
+  },
+  "scene": {
+    "main": "两人蹲在菜畦边，戴草帽的男人弯下腰指着菜根旁的土，女人跟着低头看——过来人顺口给的那条小办法",
+    "sub": "tip 还有尖端和小费两个意思",
+    "template": "tip",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tip",
+      "p": "/tɪp/",
+      "m": "窍门；尖端；小费"
+    },
+    {
+      "pos": "n.",
+      "w": "advice",
+      "p": "/ədˈvaɪs/",
+      "m": "建议"
+    },
+    {
+      "pos": "n.",
+      "w": "hint",
+      "p": "/hɪnt/",
+      "m": "提示"
+    },
+    {
+      "pos": "n.",
+      "w": "top",
+      "p": "/tɒp/",
+      "m": "顶端"
+    },
+    {
+      "pos": "n.",
+      "w": "end",
+      "p": "/end/",
+      "m": "末端"
+    },
+    {
+      "pos": "v.",
+      "w": "advise",
+      "p": "/ədˈvaɪz/",
+      "m": "建议"
+    },
+    {
+      "pos": "n.",
+      "w": "gratuity",
+      "p": "/ɡrəˈtjuːəti/",
+      "m": "小费"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a useful tip",
+      "meaning": "实用建议"
+    },
+    {
+      "pattern": "the tip of the tongue",
+      "meaning": "舌尖"
+    },
+    {
+      "pattern": "leave a tip",
+      "meaning": "留下小费"
+    },
+    {
+      "pattern": "a tip for beginners",
+      "meaning": "给初学者的窍门"
+    },
+    {
+      "pattern": "on the tip of my tongue",
+      "meaning": "话到嘴边想不起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Here is a {{w}} for learning new words.",
+      "cn": "这里有个记单词的窍门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He left a {{w}} on the table and stood up.",
+      "cn": "他在桌上留了小费就起身了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the pen broke on the paper.",
+      "cn": "笔尖在纸上断了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her name is on the {{w}} of my tongue.",
+      "cn": "她的名字就在我嘴边。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tip 可数，advice 不可数",
+      "text": "一条建议说 a tip。",
+      "wrong": "an advice",
+      "right": "a tip"
+    },
+    {
+      "tip": "笔尖也用 tip",
+      "text": "尖端都算。",
+      "wrong": "the tip of the pen 表笔杆",
+      "right": "the tip of the pen 表笔尖"
+    },
+    {
+      "tip": "小费说 leave a tip",
+      "text": "留小费用它。",
+      "wrong": "pay the tip 表给小费",
+      "right": "leave a tip 表给小费"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tip",
+        "窍门；小费",
+        "a useful tip"
+      ],
+      [
+        "advice",
+        "建议（不可数）",
+        "a piece of advice"
+      ],
+      [
+        "hint",
+        "提示",
+        "give a hint"
+      ],
+      [
+        "clue",
+        "线索",
+        "no clue at all"
+      ],
+      [
+        "top",
+        "顶端",
+        "the top of the hill"
+      ]
+    ],
+    "chant": "建议 tip，窍门 tip，小费 tip，笔尖也是 tip。"
+  },
+  "fills": [
+    {
+      "sentence": "Here is a ___ for learning new words.",
+      "answer": "tip",
+      "hint": "窍门"
+    },
+    {
+      "sentence": "He left a ___ on the table.",
+      "answer": "tip",
+      "hint": "小费"
+    },
+    {
+      "sentence": "The ___ of the pen broke.",
+      "answer": "tip",
+      "hint": "笔尖"
+    },
+    {
+      "sentence": "Her name is on the ___ of my tongue.",
+      "answer": "tip",
+      "hint": "舌尖"
+    },
+    {
+      "sentence": "That is a very useful ___ for beginners.",
+      "answer": "tip",
+      "hint": "建议"
+    }
+  ],
+  "review": [
+    "复述菜畦边指土的画面",
+    "tip 可数 / advice 不可数",
+    "尖端义",
+    "leave a tip"
+  ],
+  "writeSample": "Here is a useful {{w}} for learning new words."
+}

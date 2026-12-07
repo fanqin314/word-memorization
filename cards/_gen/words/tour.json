@@ -1,0 +1,210 @@
+{
+  "word": "tour",
+  "ipaUK": "tʊə",
+  "ipaUS": "tʊr",
+  "pos": "n./v.",
+  "gloss": "游览 · 参观 · 巡回",
+  "skin": {
+    "name": "游览 · 巡游",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "tour < 拉丁语 tornus（转一圈）",
+    "origin": "绕一圈把地方看遍",
+    "sense": "多站巡游也叫 tour"
+  },
+  "scene": {
+    "main": "一群人跟着戴帽子的向导穿过花园，向导抬手指向远处的拱廊，队伍边走边抬头看——有人带着绕一圈看个遍",
+    "sub": "tour 强调绕一圈，trip 只说出趟门",
+    "template": "tour",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tour",
+      "p": "/tʊə/",
+      "m": "游览"
+    },
+    {
+      "pos": "n.",
+      "w": "tourism",
+      "p": "/ˈtʊərɪzəm/",
+      "m": "旅游业"
+    },
+    {
+      "pos": "n.",
+      "w": "tourist",
+      "p": "/ˈtʊərɪst/",
+      "m": "游客"
+    },
+    {
+      "pos": "adj.",
+      "w": "touring",
+      "p": "/ˈtʊərɪŋ/",
+      "m": "巡回的"
+    },
+    {
+      "pos": "n.",
+      "w": "journey",
+      "p": "/ˈdʒɜːni/",
+      "m": "旅程"
+    },
+    {
+      "pos": "n.",
+      "w": "trip",
+      "p": "/trɪp/",
+      "m": "出行"
+    },
+    {
+      "pos": "v.",
+      "w": "travel",
+      "p": "/ˈtrævl/",
+      "m": "旅行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "guided tour",
+      "meaning": "有导游的游览"
+    },
+    {
+      "pattern": "walking tour",
+      "meaning": "徒步游览"
+    },
+    {
+      "pattern": "concert tour",
+      "meaning": "巡回演唱会"
+    },
+    {
+      "pattern": "go on tour",
+      "meaning": "进行巡回"
+    },
+    {
+      "pattern": "a tour of the city",
+      "meaning": "环城游览"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We took a guided {{w}} of the old town.",
+      "cn": "我们跟着导游逛了老城。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The band is on {{w}} in Asia this month.",
+      "cn": "乐队这个月在亚洲巡演。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} lasts about two hours.",
+      "cn": "这趟游览大约两小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed the country by train last summer.",
+      "cn": "去年夏天他们坐火车游了全国。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tour 强调多站绕行",
+      "text": "一趟出门用 trip。",
+      "wrong": "a tour 就是一次短途出门",
+      "right": "a trip 才泛指一次出行"
+    },
+    {
+      "tip": "巡演说 go on tour",
+      "text": "固定搭配。",
+      "wrong": "go to tour",
+      "right": "go on tour"
+    },
+    {
+      "tip": "游客是 tourist",
+      "text": "人加 ist。",
+      "wrong": "a tour 指游客",
+      "right": "a tourist 指游客"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tour",
+        "游览；巡回",
+        "a guided tour"
+      ],
+      [
+        "trip",
+        "出行",
+        "a business trip"
+      ],
+      [
+        "journey",
+        "旅程",
+        "a long journey"
+      ],
+      [
+        "travel",
+        "旅行（泛）",
+        "travel abroad"
+      ],
+      [
+        "voyage",
+        "航行",
+        "a sea voyage"
+      ]
+    ],
+    "chant": "绕一圈 tour，出一趟门 trip，长途 journey。"
+  },
+  "fills": [
+    {
+      "sentence": "We took a guided ___ of the old town.",
+      "answer": "tour",
+      "hint": "游览"
+    },
+    {
+      "sentence": "The band is on ___ in Asia this month.",
+      "answer": "tour",
+      "hint": "巡回"
+    },
+    {
+      "sentence": "The ___ lasts about two hours.",
+      "answer": "tour",
+      "hint": "游览"
+    },
+    {
+      "sentence": "They ___ed the country by train.",
+      "answer": "tour",
+      "hint": "游历"
+    },
+    {
+      "sentence": "A walking ___ is the best way to see it.",
+      "answer": "tour",
+      "hint": "游览"
+    }
+  ],
+  "review": [
+    "复述跟着向导逛花园的画面",
+    "tour 与 trip",
+    "go on tour",
+    "tourist 是人"
+  ],
+  "writeSample": "We took a guided {{w}} of the old town."
+}

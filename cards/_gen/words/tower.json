@@ -1,0 +1,210 @@
+{
+  "word": "tower",
+  "ipaUK": "ˈtaʊə",
+  "ipaUS": "ˈtaʊər",
+  "pos": "n./v.",
+  "gloss": "塔 · 塔楼 · 高耸",
+  "skin": {
+    "name": "塔 · 高楼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "tower < 拉丁语 turris（塔）",
+    "origin": "又细又高、独自立着",
+    "sense": "远高过周围的就是它"
+  },
+  "scene": {
+    "main": "一座石头方塔立在坡顶，塔身细得几乎不合比例，周围是红瓦房和柏树——比四周都高出一大截的竖楼",
+    "sub": "作动词是「远高于」，常接 over",
+    "template": "tower",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tower",
+      "p": "/ˈtaʊə/",
+      "m": "塔"
+    },
+    {
+      "pos": "adj.",
+      "w": "towering",
+      "p": "/ˈtaʊərɪŋ/",
+      "m": "高耸的"
+    },
+    {
+      "pos": "n.",
+      "w": "spire",
+      "p": "/ˈspaɪə/",
+      "m": "尖顶"
+    },
+    {
+      "pos": "n.",
+      "w": "turret",
+      "p": "/ˈtʌrət/",
+      "m": "小塔楼"
+    },
+    {
+      "pos": "n.",
+      "w": "building",
+      "p": "/ˈbɪldɪŋ/",
+      "m": "建筑"
+    },
+    {
+      "pos": "n.",
+      "w": "skyscraper",
+      "p": "/ˈskaɪskreɪpə/",
+      "m": "摩天楼"
+    },
+    {
+      "pos": "adj.",
+      "w": "tall",
+      "p": "/tɔːl/",
+      "m": "高的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a clock tower",
+      "meaning": "钟楼"
+    },
+    {
+      "pattern": "a watch tower",
+      "meaning": "瞭望塔"
+    },
+    {
+      "pattern": "tower above",
+      "meaning": "高耸于……之上"
+    },
+    {
+      "pattern": "tower over",
+      "meaning": "远高于"
+    },
+    {
+      "pattern": "an ivory tower",
+      "meaning": "象牙塔"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The church {{w}} can be seen from the river.",
+      "cn": "从河上就能看到教堂塔楼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A stone {{w}} stands on the top of the hill.",
+      "cn": "山顶上立着一座石塔。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The building {{w}}s over the small houses around it.",
+      "cn": "这栋楼远高过周围的矮房。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He climbed the {{w}} to see the whole town.",
+      "cn": "他爬上塔去看整个小镇。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "作动词常接 over 或 above",
+      "text": "比较对象要带介词。",
+      "wrong": "He towers his brother.",
+      "right": "He towers over his brother."
+    },
+    {
+      "tip": "塔是 tower，尖顶是 spire",
+      "text": "尖顶另有词。",
+      "wrong": "a church tower 表教堂尖顶",
+      "right": "a church spire 表教堂尖顶"
+    },
+    {
+      "tip": "钟楼说 clock tower",
+      "text": "两个词分开写。",
+      "wrong": "a clocktower",
+      "right": "a clock tower"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tower",
+        "塔",
+        "a stone tower"
+      ],
+      [
+        "spire",
+        "尖顶",
+        "a church spire"
+      ],
+      [
+        "turret",
+        "小塔楼",
+        "a corner turret"
+      ],
+      [
+        "skyscraper",
+        "摩天楼",
+        "a glass skyscraper"
+      ],
+      [
+        "building",
+        "建筑",
+        "a tall building"
+      ]
+    ],
+    "chant": "塔 tower，尖顶 spire，摩天楼 skyscraper。"
+  },
+  "fills": [
+    {
+      "sentence": "The church ___ can be seen from the river.",
+      "answer": "tower",
+      "hint": "塔楼"
+    },
+    {
+      "sentence": "A stone ___ stands on the top of the hill.",
+      "answer": "tower",
+      "hint": "塔"
+    },
+    {
+      "sentence": "The building ___s over the small houses.",
+      "answer": "tower",
+      "hint": "高耸"
+    },
+    {
+      "sentence": "He climbed the ___ to see the whole town.",
+      "answer": "tower",
+      "hint": "塔"
+    },
+    {
+      "sentence": "The clock ___ struck twelve.",
+      "answer": "tower",
+      "hint": "钟楼"
+    }
+  ],
+  "review": [
+    "复述坡顶石塔的画面",
+    "tower over",
+    "tower 与 spire",
+    "clock tower"
+  ],
+  "writeSample": "A stone {{w}} stands on the top of the hill."
+}

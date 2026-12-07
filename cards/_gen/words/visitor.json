@@ -1,0 +1,210 @@
+{
+  "word": "visitor",
+  "ipaUK": "ˈvɪzɪtə",
+  "ipaUS": "ˈvɪzɪtə",
+  "pos": "n.",
+  "gloss": "访客 · 参观者 · 游客",
+  "skin": {
+    "name": "访客 · 参观者",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "visitor = visit（访问）+ or（人）",
+    "origin": "进门来看人或看地方的那位",
+    "sense": "参观者、访客、游客都算"
+  },
+  "scene": {
+    "main": "长廊尽头那扇门开着，她提着包一步步走进来，穿深色西装的男子侧身引路——来看人或看地方的这位",
+    "sub": "visitor 指人，visit 是动作",
+    "template": "visitor",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "visitor",
+      "p": "/ˈvɪzɪtə/",
+      "m": "访客"
+    },
+    {
+      "pos": "v.",
+      "w": "visit",
+      "p": "/ˈvɪzɪt/",
+      "m": "访问"
+    },
+    {
+      "pos": "n.",
+      "w": "visit",
+      "p": "/ˈvɪzɪt/",
+      "m": "一次访问"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "客人"
+    },
+    {
+      "pos": "n.",
+      "w": "tourist",
+      "p": "/ˈtʊərɪst/",
+      "m": "游客"
+    },
+    {
+      "pos": "n.",
+      "w": "centre",
+      "p": "/ˈsentə/",
+      "m": "中心"
+    },
+    {
+      "pos": "n.",
+      "w": "reception",
+      "p": "/rɪˈsepʃn/",
+      "m": "接待处"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "attract visitors",
+      "meaning": "吸引游客"
+    },
+    {
+      "pattern": "overseas visitors",
+      "meaning": "海外访客"
+    },
+    {
+      "pattern": "visitor centre",
+      "meaning": "游客中心"
+    },
+    {
+      "pattern": "a frequent visitor",
+      "meaning": "常客"
+    },
+    {
+      "pattern": "visitors book",
+      "meaning": "留言簿"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The museum gets many {{w}}s every day.",
+      "cn": "博物馆每天来很多参观者。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s are asked not to touch the paintings.",
+      "cn": "参观者被要求不要碰画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is a frequent {{w}} to our office.",
+      "cn": "他是我们办公室的常客。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} centre is near the main gate.",
+      "cn": "游客中心在大门附近。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "visitor 指人",
+      "text": "visit 是动作。",
+      "wrong": "visitor 表访问这个动作",
+      "right": "visit 才表动作"
+    },
+    {
+      "tip": "复数是 visitors",
+      "text": "直接加 s。",
+      "wrong": "two visitor",
+      "right": "two visitors"
+    },
+    {
+      "tip": "中心说 visitor centre",
+      "text": "定语用单数。",
+      "wrong": "visitors centre",
+      "right": "visitor centre"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "visitor",
+        "访客",
+        "a visitor to the school"
+      ],
+      [
+        "guest",
+        "客人",
+        "a hotel guest"
+      ],
+      [
+        "tourist",
+        "游客",
+        "a foreign tourist"
+      ],
+      [
+        "visit",
+        "访问（动词）",
+        "visit a friend"
+      ],
+      [
+        "customer",
+        "顾客",
+        "a regular customer"
+      ]
+    ],
+    "chant": "来访的人 visitor，访问这个动作 visit。"
+  },
+  "fills": [
+    {
+      "sentence": "The museum gets many ___s every day.",
+      "answer": "visitor",
+      "hint": "参观者"
+    },
+    {
+      "sentence": "___s are asked not to touch the paintings.",
+      "answer": "Visitor",
+      "hint": "参观者"
+    },
+    {
+      "sentence": "He is a frequent ___ to our office.",
+      "answer": "visitor",
+      "hint": "常客"
+    },
+    {
+      "sentence": "The ___ centre is near the main gate.",
+      "answer": "visitor",
+      "hint": "游客"
+    },
+    {
+      "sentence": "Two ___s arrived before noon.",
+      "answer": "visitor",
+      "hint": "访客"
+    }
+  ],
+  "review": [
+    "复述长廊被引路的画面",
+    "visitor 与 visit",
+    "复数 visitors",
+    "visitor centre"
+  ],
+  "writeSample": "The museum gets thousands of {{w}}s every year."
+}

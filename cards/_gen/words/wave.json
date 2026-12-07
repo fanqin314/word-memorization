@@ -1,0 +1,210 @@
+{
+  "word": "wave",
+  "ipaUK": "weɪv",
+  "ipaUS": "weɪv",
+  "pos": "n./v.",
+  "gloss": "海浪 · 波 · 挥手",
+  "skin": {
+    "name": "浪 · 挥手",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wave < 古英语 wafian（挥动）",
+    "origin": "水面被风推起来的那一长条",
+    "sense": "手来回摆也是 wave"
+  },
+  "scene": {
+    "main": "一道浪从海面上鼓起来，白沫翻到顶上，砸在沙子上又退回去——风把水面推高的那一条",
+    "sub": "挥手也是 wave，wave at 某人",
+    "template": "wave",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wave",
+      "p": "/weɪv/",
+      "m": "浪；波"
+    },
+    {
+      "pos": "v.",
+      "w": "wave",
+      "p": "/weɪv/",
+      "m": "挥手"
+    },
+    {
+      "pos": "adj.",
+      "w": "wavy",
+      "p": "/ˈweɪvi/",
+      "m": "波浪形的"
+    },
+    {
+      "pos": "n.",
+      "w": "sea",
+      "p": "/siː/",
+      "m": "海"
+    },
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "沙滩"
+    },
+    {
+      "pos": "n.",
+      "w": "signal",
+      "p": "/ˈsɪɡnəl/",
+      "m": "信号"
+    },
+    {
+      "pos": "n.",
+      "w": "hand",
+      "p": "/hænd/",
+      "m": "手"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wave goodbye",
+      "meaning": "挥手告别"
+    },
+    {
+      "pattern": "wave at someone",
+      "meaning": "向某人挥手"
+    },
+    {
+      "pattern": "sound waves",
+      "meaning": "声波"
+    },
+    {
+      "pattern": "a wave of protests",
+      "meaning": "一波抗议"
+    },
+    {
+      "pattern": "a big wave",
+      "meaning": "大浪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d at us from the door.",
+      "cn": "她在门口朝我们挥手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A huge {{w}} hit the small boat.",
+      "cn": "一个大浪打在小船上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}d goodbye and walked away.",
+      "cn": "他挥手告别就走了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sound {{w}}s travel much faster in water.",
+      "cn": "声波在水里快得多。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "向某人挥手用 wave at",
+      "text": "wave to 也行。",
+      "wrong": "wave on someone",
+      "right": "wave at someone"
+    },
+    {
+      "tip": "浪可数",
+      "text": "两个浪说 waves。",
+      "wrong": "two wave",
+      "right": "two waves"
+    },
+    {
+      "tip": "wave 也是名词",
+      "text": "a wave of 表一波。",
+      "wrong": "wave at 只能作动词",
+      "right": "a wave of 表一波"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wave",
+        "浪；挥手",
+        "a big wave"
+      ],
+      [
+        "tide",
+        "潮",
+        "the tide is out"
+      ],
+      [
+        "swing",
+        "摆动",
+        "swing your arms"
+      ],
+      [
+        "shake",
+        "摇",
+        "shake hands"
+      ],
+      [
+        "signal",
+        "信号",
+        "send a signal"
+      ]
+    ],
+    "chant": "海浪 wave，挥手 wave，一波抗议也是 wave。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___d at us from the door.",
+      "answer": "wave",
+      "hint": "挥手"
+    },
+    {
+      "sentence": "A huge ___ hit the small boat.",
+      "answer": "wave",
+      "hint": "浪"
+    },
+    {
+      "sentence": "He ___d goodbye and walked away.",
+      "answer": "wave",
+      "hint": "挥手"
+    },
+    {
+      "sentence": "Sound ___s travel faster in water.",
+      "answer": "wave",
+      "hint": "波"
+    },
+    {
+      "sentence": "Two big ___s broke on the rocks.",
+      "answer": "wave",
+      "hint": "浪"
+    }
+  ],
+  "review": [
+    "复述海面起浪的画面",
+    "wave at 向某人挥手",
+    "浪可数",
+    "声波也是 wave"
+  ],
+  "writeSample": "She {{w}}d at us from the door of the train."
+}

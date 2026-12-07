@@ -1,0 +1,210 @@
+{
+  "word": "voice",
+  "ipaUK": "vɔɪs",
+  "ipaUS": "vɔɪs",
+  "pos": "n./v.",
+  "gloss": "嗓音 · 发言权 · 表达",
+  "skin": {
+    "name": "嗓音 · 发言权",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "voice < 拉丁语 vox（声音）",
+    "origin": "从喉咙里出来的那个",
+    "sense": "嗓音，也指发言权"
+  },
+  "scene": {
+    "main": "穿红裙的女人站着抬起一只手，围坐的几个人都抬头看她，笑意在脸上——开口时从喉咙里出来的那个声音",
+    "sub": "raise your voice 是提高嗓门",
+    "template": "voice",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "voice",
+      "p": "/vɔɪs/",
+      "m": "嗓音"
+    },
+    {
+      "pos": "v.",
+      "w": "voice",
+      "p": "/vɔɪs/",
+      "m": "表达"
+    },
+    {
+      "pos": "adj.",
+      "w": "voiced",
+      "p": "/vɔɪst/",
+      "m": "有声的"
+    },
+    {
+      "pos": "adj.",
+      "w": "voiceless",
+      "p": "/ˈvɔɪsləs/",
+      "m": "无声的"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    },
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪音"
+    },
+    {
+      "pos": "n.",
+      "w": "throat",
+      "p": "/θrəʊt/",
+      "m": "喉咙"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "raise your voice",
+      "meaning": "提高嗓门"
+    },
+    {
+      "pattern": "a voice in decisions",
+      "meaning": "决策中的发言权"
+    },
+    {
+      "pattern": "voice concerns",
+      "meaning": "表达担忧"
+    },
+    {
+      "pattern": "lose your voice",
+      "meaning": "嗓子失声"
+    },
+    {
+      "pattern": "in a low voice",
+      "meaning": "低声地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a soft {{w}} on the phone.",
+      "cn": "她电话里的声音很轻。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lost his {{w}} after the long speech.",
+      "cn": "长时间讲话后他嗓子哑了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Students should have a {{w}} in school decisions.",
+      "cn": "学生在学校决策中应有发言权。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not raise your {{w}} at the child.",
+      "cn": "别冲孩子提高嗓门。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "voice 指人的嗓音",
+      "text": "泛指声音用 sound。",
+      "wrong": "voice 泛指一切声音",
+      "right": "sound 才泛指声音"
+    },
+    {
+      "tip": "发言权也用 voice",
+      "text": "a voice in decisions。",
+      "wrong": "a voice in 表在旁边说话",
+      "right": "a voice in 表有发言权"
+    },
+    {
+      "tip": "失声说 lose your voice",
+      "text": "不是 lose sound。",
+      "wrong": "lose your sound",
+      "right": "lose your voice"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "voice",
+        "嗓音",
+        "a soft voice"
+      ],
+      [
+        "sound",
+        "声音（泛）",
+        "the sound of rain"
+      ],
+      [
+        "noise",
+        "噪音",
+        "traffic noise"
+      ],
+      [
+        "tone",
+        "语气",
+        "a friendly tone"
+      ],
+      [
+        "speech",
+        "讲话",
+        "a short speech"
+      ]
+    ],
+    "chant": "人的嗓音 voice，泛称声音 sound，噪音 noise。"
+  },
+  "fills": [
+    {
+      "sentence": "She has a soft ___ on the phone.",
+      "answer": "voice",
+      "hint": "嗓音"
+    },
+    {
+      "sentence": "He lost his ___ after the long speech.",
+      "answer": "voice",
+      "hint": "嗓子"
+    },
+    {
+      "sentence": "Students should have a ___ in school decisions.",
+      "answer": "voice",
+      "hint": "发言权"
+    },
+    {
+      "sentence": "Do not raise your ___ at the child.",
+      "answer": "voice",
+      "hint": "嗓门"
+    },
+    {
+      "sentence": "He spoke in a low ___ at the back.",
+      "answer": "voice",
+      "hint": "声音"
+    }
+  ],
+  "review": [
+    "复述红裙讲话的画面",
+    "voice 与 sound",
+    "发言权义",
+    "lose your voice"
+  ],
+  "writeSample": "She has a soft {{w}} and a warm smile."
+}

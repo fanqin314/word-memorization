@@ -1,0 +1,210 @@
+{
+  "word": "weekday",
+  "ipaUK": "ˈwiːkdeɪ",
+  "ipaUS": "ˈwiːkdeɪ",
+  "pos": "n.",
+  "gloss": "工作日 · 周一至周五",
+  "skin": {
+    "name": "工作日",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "weekday = week（周）+ day（日）",
+    "origin": "一周里要干活的那几天",
+    "sense": "周一到周五"
+  },
+  "scene": {
+    "main": "站台上人们排队往列车门里挤，几个背书包的孩子顺着站台往外走——周一到周五上班上学的那几天",
+    "sub": "weekday 指周一到周五",
+    "template": "weekday",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "weekday",
+      "p": "/ˈwiːkdeɪ/",
+      "m": "工作日"
+    },
+    {
+      "pos": "n.",
+      "w": "weekend",
+      "p": "/ˌwiːkˈend/",
+      "m": "周末"
+    },
+    {
+      "pos": "n.",
+      "w": "week",
+      "p": "/wiːk/",
+      "m": "星期"
+    },
+    {
+      "pos": "adv.",
+      "w": "weekly",
+      "p": "/ˈwiːkli/",
+      "m": "每周"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "早晨"
+    },
+    {
+      "pos": "n.",
+      "w": "office",
+      "p": "/ˈɒfɪs/",
+      "m": "办公室"
+    },
+    {
+      "pos": "n.",
+      "w": "holiday",
+      "p": "/ˈhɒlədeɪ/",
+      "m": "假日"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on weekdays",
+      "meaning": "在工作日"
+    },
+    {
+      "pattern": "weekday mornings",
+      "meaning": "工作日早晨"
+    },
+    {
+      "pattern": "a weekday service",
+      "meaning": "工作日班次"
+    },
+    {
+      "pattern": "every weekday",
+      "meaning": "每个工作日"
+    },
+    {
+      "pattern": "a weekday evening",
+      "meaning": "工作日晚上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bus runs every ten minutes on {{w}}s.",
+      "cn": "工作日公交每十分钟一班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I get up at six on {{w}}s.",
+      "cn": "工作日我六点起床。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The library is quiet on {{w}} mornings.",
+      "cn": "工作日早上图书馆很安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There are fewer trains on {{w}}s than at weekends.",
+      "cn": "工作日列车比周末少。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "指周一到周五",
+      "text": "不含周末。",
+      "wrong": "weekday 包含周末",
+      "right": "weekend 才是周末"
+    },
+    {
+      "tip": "工作日说 on weekdays",
+      "text": "介词用 on。",
+      "wrong": "in weekdays",
+      "right": "on weekdays"
+    },
+    {
+      "tip": "只讲日期类型",
+      "text": "不保证那天上班。",
+      "wrong": "weekday 必指要上班",
+      "right": "weekday 不保证当天上班"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "weekday",
+        "工作日",
+        "on weekdays"
+      ],
+      [
+        "weekend",
+        "周末",
+        "at the weekend"
+      ],
+      [
+        "week",
+        "星期",
+        "next week"
+      ],
+      [
+        "daily",
+        "每日的",
+        "daily news"
+      ],
+      [
+        "weekly",
+        "每周的",
+        "a weekly meeting"
+      ]
+    ],
+    "chant": "工作日 weekday，周末 weekend，一周 week。"
+  },
+  "fills": [
+    {
+      "sentence": "The bus runs every ten minutes on ___s.",
+      "answer": "weekday",
+      "hint": "工作日"
+    },
+    {
+      "sentence": "I get up at six on ___s.",
+      "answer": "weekday",
+      "hint": "工作日"
+    },
+    {
+      "sentence": "The library is quiet on ___ mornings.",
+      "answer": "weekday",
+      "hint": "工作日"
+    },
+    {
+      "sentence": "There are fewer trains on ___s than at weekends.",
+      "answer": "weekday",
+      "hint": "工作日"
+    },
+    {
+      "sentence": "He works late every ___.",
+      "answer": "weekday",
+      "hint": "工作日"
+    }
+  ],
+  "review": [
+    "复述站台挤车的画面",
+    "周一到周五",
+    "on weekdays",
+    "与 weekend 相对"
+  ],
+  "writeSample": "The bus runs every ten minutes on {{w}}s."
+}

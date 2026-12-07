@@ -1,0 +1,210 @@
+{
+  "word": "wedding",
+  "ipaUK": "ˈwedɪŋ",
+  "ipaUS": "ˈwedɪŋ",
+  "pos": "n.",
+  "gloss": "婚礼",
+  "skin": {
+    "name": "婚礼",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "wedding = wed（娶、嫁）+ ding",
+    "origin": "把两个人正式结成夫妻",
+    "sense": "仪式那天叫 wedding"
+  },
+  "scene": {
+    "main": "花拱门下新娘白裙、新郎深色西装并排站着，两边坐着一排排宾客——把两个人正式结成夫妻的那场仪式",
+    "sub": "婚礼是 wedding，婚姻关系是 marriage",
+    "template": "wedding",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wedding",
+      "p": "/ˈwedɪŋ/",
+      "m": "婚礼"
+    },
+    {
+      "pos": "v.",
+      "w": "wed",
+      "p": "/wed/",
+      "m": "结婚"
+    },
+    {
+      "pos": "n.",
+      "w": "marriage",
+      "p": "/ˈmærɪdʒ/",
+      "m": "婚姻"
+    },
+    {
+      "pos": "n.",
+      "w": "bride",
+      "p": "/braɪd/",
+      "m": "新娘"
+    },
+    {
+      "pos": "n.",
+      "w": "groom",
+      "p": "/ɡruːm/",
+      "m": "新郎"
+    },
+    {
+      "pos": "n.",
+      "w": "guest",
+      "p": "/ɡest/",
+      "m": "宾客"
+    },
+    {
+      "pos": "n.",
+      "w": "ceremony",
+      "p": "/ˈserəməni/",
+      "m": "仪式"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wedding ceremony",
+      "meaning": "婚礼仪式"
+    },
+    {
+      "pattern": "wedding reception",
+      "meaning": "婚宴"
+    },
+    {
+      "pattern": "wedding anniversary",
+      "meaning": "结婚纪念日"
+    },
+    {
+      "pattern": "attend a wedding",
+      "meaning": "参加婚礼"
+    },
+    {
+      "pattern": "a wedding dress",
+      "meaning": "婚纱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We are going to a {{w}} on Saturday.",
+      "cn": "周六我们要去参加婚礼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was held in a small garden.",
+      "cn": "婚礼在一个小花园里举行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They will celebrate their tenth {{w}} next month.",
+      "cn": "下个月他们庆祝结婚十周年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "More than a hundred guests came to the {{w}}.",
+      "cn": "一百多位宾客来参加了婚礼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wedding 是婚礼",
+      "text": "关系才叫 marriage。",
+      "wrong": "wedding 表婚姻状态",
+      "right": "marriage 才表婚姻关系"
+    },
+    {
+      "tip": "婚礼可数",
+      "text": "两场说 weddings。",
+      "wrong": "two wedding",
+      "right": "two weddings"
+    },
+    {
+      "tip": "婚宴说 wedding reception",
+      "text": "party 指那群人。",
+      "wrong": "wedding party 表婚宴",
+      "right": "wedding reception 表婚宴"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wedding",
+        "婚礼",
+        "attend a wedding"
+      ],
+      [
+        "marriage",
+        "婚姻",
+        "a happy marriage"
+      ],
+      [
+        "ceremony",
+        "仪式",
+        "the opening ceremony"
+      ],
+      [
+        "anniversary",
+        "周年",
+        "wedding anniversary"
+      ],
+      [
+        "bride",
+        "新娘",
+        "the bride in white"
+      ]
+    ],
+    "chant": "婚礼 wedding，婚姻 marriage，新娘 bride。"
+  },
+  "fills": [
+    {
+      "sentence": "We are going to a ___ on Saturday.",
+      "answer": "wedding",
+      "hint": "婚礼"
+    },
+    {
+      "sentence": "The ___ was held in a small garden.",
+      "answer": "wedding",
+      "hint": "婚礼"
+    },
+    {
+      "sentence": "They will celebrate their tenth ___ next month.",
+      "answer": "wedding",
+      "hint": "结婚"
+    },
+    {
+      "sentence": "More than a hundred guests came to the ___.",
+      "answer": "wedding",
+      "hint": "婚礼"
+    },
+    {
+      "sentence": "Two ___s were held in the same hotel.",
+      "answer": "wedding",
+      "hint": "婚礼"
+    }
+  ],
+  "review": [
+    "复述花拱门下新人的画面",
+    "wedding 与 marriage",
+    "可数",
+    "wedding reception"
+  ],
+  "writeSample": "We are going to a {{w}} in the countryside on Saturday."
+}

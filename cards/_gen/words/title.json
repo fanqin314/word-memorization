@@ -1,0 +1,210 @@
+{
+  "word": "title",
+  "ipaUK": "ˈtaɪtl",
+  "ipaUS": "ˈtaɪtl",
+  "pos": "n.",
+  "gloss": "标题 · 书名 · 头衔",
+  "skin": {
+    "name": "标题 · 头衔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "title < 拉丁语 titulus（铭牌）",
+    "origin": "刻在东西上的那行字",
+    "sense": "书名、头衔、冠军称号"
+  },
+  "scene": {
+    "main": "深蓝封面的厚书上浮起一顶金冠，两侧伸出橄榄枝——写在最上头、一眼就看到的那个名字",
+    "sub": "书名是 title，文章标题也是 title",
+    "template": "title",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "title",
+      "p": "/ˈtaɪtl/",
+      "m": "标题；头衔"
+    },
+    {
+      "pos": "adj.",
+      "w": "titled",
+      "p": "/ˈtaɪtld/",
+      "m": "有头衔的"
+    },
+    {
+      "pos": "adj.",
+      "w": "untitled",
+      "p": "/ʌnˈtaɪtld/",
+      "m": "无标题的"
+    },
+    {
+      "pos": "n.",
+      "w": "heading",
+      "p": "/ˈhedɪŋ/",
+      "m": "小标题"
+    },
+    {
+      "pos": "n.",
+      "w": "name",
+      "p": "/neɪm/",
+      "m": "名字"
+    },
+    {
+      "pos": "n.",
+      "w": "rank",
+      "p": "/ræŋk/",
+      "m": "级别"
+    },
+    {
+      "pos": "n.",
+      "w": "headline",
+      "p": "/ˈhedlaɪn/",
+      "m": "头条标题"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "book title",
+      "meaning": "书名"
+    },
+    {
+      "pattern": "job title",
+      "meaning": "职位名称"
+    },
+    {
+      "pattern": "win the title",
+      "meaning": "夺得冠军"
+    },
+    {
+      "pattern": "defend a title",
+      "meaning": "卫冕"
+    },
+    {
+      "pattern": "under the title of",
+      "meaning": "以……为标题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} of the book?",
+      "cn": "这本书叫什么名字？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} tells you what the article is about.",
+      "cn": "标题告诉你文章讲什么。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Put your name and {{w}} at the top.",
+      "cn": "把姓名和头衔写在最上面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She won the {{w}} three years in a row.",
+      "cn": "她连拿三年冠军。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "title 是名称，topic 是话题",
+      "text": "一个在外一个在内。",
+      "wrong": "the title of the discussion 表讨论的话题",
+      "right": "the topic of the discussion 表讨论的话题"
+    },
+    {
+      "tip": "头衔也用 title",
+      "text": "职位名也算。",
+      "wrong": "a job title 表工作内容",
+      "right": "a job title 表职位名称"
+    },
+    {
+      "tip": "夺冠说 win the title",
+      "text": "固定搭配。",
+      "wrong": "get the title 表夺冠",
+      "right": "win the title 表夺冠"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "title",
+        "标题；头衔",
+        "the book title"
+      ],
+      [
+        "heading",
+        "小标题",
+        "a section heading"
+      ],
+      [
+        "name",
+        "名字",
+        "my name"
+      ],
+      [
+        "topic",
+        "话题",
+        "the topic today"
+      ],
+      [
+        "headline",
+        "头条",
+        "front page headline"
+      ]
+    ],
+    "chant": "书名 title，话题 topic，头条 headline。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ of the book?",
+      "answer": "title",
+      "hint": "书名"
+    },
+    {
+      "sentence": "The ___ tells you what the article is about.",
+      "answer": "title",
+      "hint": "标题"
+    },
+    {
+      "sentence": "Put your name and ___ at the top.",
+      "answer": "title",
+      "hint": "头衔"
+    },
+    {
+      "sentence": "She won the ___ three years in a row.",
+      "answer": "title",
+      "hint": "冠军"
+    },
+    {
+      "sentence": "The film has no ___ yet.",
+      "answer": "title",
+      "hint": "片名"
+    }
+  ],
+  "review": [
+    "复述金冠浮在书上的画面",
+    "title 与 topic",
+    "头衔义",
+    "win the title"
+  ],
+  "writeSample": "What is the {{w}} of the book you are reading?"
+}

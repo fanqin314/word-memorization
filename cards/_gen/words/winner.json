@@ -1,0 +1,210 @@
+{
+  "word": "winner",
+  "ipaUK": "ˈwɪnə",
+  "ipaUS": "ˈwɪnər",
+  "pos": "n.",
+  "gloss": "获胜者 · 优胜者",
+  "skin": {
+    "name": "获胜者",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "winner = win（赢）+ er（人）",
+    "origin": "比到最后站着的那个",
+    "sense": "赢的人、赢的东西都算"
+  },
+  "scene": {
+    "main": "三个女孩在草坪上抱成一团，中间那个被架起来举着金杯，彩带从头顶落下来——比到最后赢下的那个",
+    "sub": "输的一方是 loser",
+    "template": "winner",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "winner",
+      "p": "/ˈwɪnə/",
+      "m": "获胜者"
+    },
+    {
+      "pos": "v.",
+      "w": "win",
+      "p": "/wɪn/",
+      "m": "赢"
+    },
+    {
+      "pos": "adj.",
+      "w": "winning",
+      "p": "/ˈwɪnɪŋ/",
+      "m": "获胜的"
+    },
+    {
+      "pos": "n.",
+      "w": "loser",
+      "p": "/ˈluːzə/",
+      "m": "失败者"
+    },
+    {
+      "pos": "n.",
+      "w": "prize",
+      "p": "/praɪz/",
+      "m": "奖品"
+    },
+    {
+      "pos": "n.",
+      "w": "victory",
+      "p": "/ˈvɪktəri/",
+      "m": "胜利"
+    },
+    {
+      "pos": "n.",
+      "w": "champion",
+      "p": "/ˈtʃæmpiən/",
+      "m": "冠军"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a prize winner",
+      "meaning": "获奖者"
+    },
+    {
+      "pattern": "the overall winner",
+      "meaning": "总冠军"
+    },
+    {
+      "pattern": "a clear winner",
+      "meaning": "明显的赢家"
+    },
+    {
+      "pattern": "the winner of the match",
+      "meaning": "比赛胜者"
+    },
+    {
+      "pattern": "a Nobel winner",
+      "meaning": "诺奖得主"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will get a gold cup.",
+      "cn": "获胜者会得到一座金杯。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was the {{w}} of the writing contest.",
+      "cn": "她是作文比赛的优胜者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There can only be one {{w}} in a final.",
+      "cn": "决赛只能有一个赢家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s were announced at nine.",
+      "cn": "九点公布了获奖名单。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "获胜者是 winner",
+      "text": "win 是动词。",
+      "wrong": "win 指人",
+      "right": "winner 才指人"
+    },
+    {
+      "tip": "win 才是动词",
+      "text": "winner 只能当名词。",
+      "wrong": "winner 是动词",
+      "right": "win 才是动词"
+    },
+    {
+      "tip": "复数是 winners",
+      "text": "直接加 s。",
+      "wrong": "two winner",
+      "right": "two winners"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "winner",
+        "获胜者",
+        "the winner of the race"
+      ],
+      [
+        "loser",
+        "失败者",
+        "a sore loser"
+      ],
+      [
+        "champion",
+        "冠军",
+        "the world champion"
+      ],
+      [
+        "victory",
+        "胜利",
+        "a narrow victory"
+      ],
+      [
+        "win",
+        "赢（动词）",
+        "win the game"
+      ]
+    ],
+    "chant": "赢的动作 win，赢的人 winner，输的人 loser。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ will get a gold cup.",
+      "answer": "winner",
+      "hint": "获胜者"
+    },
+    {
+      "sentence": "She was the ___ of the writing contest.",
+      "answer": "winner",
+      "hint": "优胜者"
+    },
+    {
+      "sentence": "There can only be one ___ in a final.",
+      "answer": "winner",
+      "hint": "赢家"
+    },
+    {
+      "sentence": "The ___s were announced at nine.",
+      "answer": "winner",
+      "hint": "获奖者"
+    },
+    {
+      "sentence": "He is a two-time ___ of the race.",
+      "answer": "winner",
+      "hint": "冠军"
+    }
+  ],
+  "review": [
+    "复述举金杯的画面",
+    "winner 指人",
+    "win 是动词",
+    "与 loser 相对"
+  ],
+  "writeSample": "The {{w}} will get a gold cup and a medal."
+}

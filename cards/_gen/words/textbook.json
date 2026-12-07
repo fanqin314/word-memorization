@@ -1,0 +1,210 @@
+{
+  "word": "textbook",
+  "ipaUK": "ˈtekstbʊk",
+  "ipaUS": "ˈtekstbʊk",
+  "pos": "n.",
+  "gloss": "教科书 · 课本",
+  "skin": {
+    "name": "教科书 · 课本",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "textbook = text（文字）+ book（书）",
+    "origin": "一整本印满字的册子",
+    "sense": "课堂上照着学的就是它"
+  },
+  "scene": {
+    "main": "桌上摊着一本厚书，翻开的每页都印着植物插图，放大镜压在上面——上课要照着它一课课学的",
+    "sub": "不是随便一本书，是教材",
+    "template": "textbook",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "textbook",
+      "p": "/ˈtekstbʊk/",
+      "m": "教科书"
+    },
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "n.",
+      "w": "lesson",
+      "p": "/ˈlesn/",
+      "m": "课"
+    },
+    {
+      "pos": "n.",
+      "w": "page",
+      "p": "/peɪdʒ/",
+      "m": "页"
+    },
+    {
+      "pos": "n.",
+      "w": "chapter",
+      "p": "/ˈtʃæptə/",
+      "m": "章"
+    },
+    {
+      "pos": "n.",
+      "w": "exercise",
+      "p": "/ˈeksəsaɪz/",
+      "m": "练习"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a school textbook",
+      "meaning": "学校教材"
+    },
+    {
+      "pattern": "a textbook example",
+      "meaning": "典型例子"
+    },
+    {
+      "pattern": "open your textbook",
+      "meaning": "打开课本"
+    },
+    {
+      "pattern": "a textbook publisher",
+      "meaning": "教材出版社"
+    },
+    {
+      "pattern": "an English textbook",
+      "meaning": "英语课本"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please open your {{w}} to page twenty.",
+      "cn": "请把课本翻到第二十页。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is used in most middle schools.",
+      "cn": "这本教材多数中学都在用。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The teacher asked us to read the new {{w}}.",
+      "cn": "老师让我们看新课本。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His story is a {{w}} example of hard work.",
+      "cn": "他的故事是刻苦的典型例子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "textbook 是教材",
+      "text": "专指课本。",
+      "wrong": "read a textbook 表随便看一本书",
+      "right": "read a textbook 表看教材"
+    },
+    {
+      "tip": "也能当形容词",
+      "text": "形容词义是典型。",
+      "wrong": "a textbook case 表课本里的例子",
+      "right": "a textbook case 表典型案例"
+    },
+    {
+      "tip": "复数是 textbooks",
+      "text": "直接加 s。",
+      "wrong": "two textbook",
+      "right": "two textbooks"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "textbook",
+        "教科书",
+        "an English textbook"
+      ],
+      [
+        "book",
+        "书",
+        "a story book"
+      ],
+      [
+        "notebook",
+        "笔记本",
+        "write in a notebook"
+      ],
+      [
+        "lesson",
+        "一课",
+        "Lesson Five"
+      ],
+      [
+        "exercise",
+        "练习",
+        "do the exercises"
+      ]
+    ],
+    "chant": "课本 textbook，练习 exercise，一章叫 chapter。"
+  },
+  "fills": [
+    {
+      "sentence": "Please open your ___ to page twenty.",
+      "answer": "textbook",
+      "hint": "课本"
+    },
+    {
+      "sentence": "This ___ is used in most middle schools.",
+      "answer": "textbook",
+      "hint": "教材"
+    },
+    {
+      "sentence": "The teacher asked us to read the new ___.",
+      "answer": "textbook",
+      "hint": "课本"
+    },
+    {
+      "sentence": "His story is a ___ example of hard work.",
+      "answer": "textbook",
+      "hint": "典型的"
+    },
+    {
+      "sentence": "I left my ___ in the classroom.",
+      "answer": "textbook",
+      "hint": "课本"
+    }
+  ],
+  "review": [
+    "复述桌上摊书与放大镜",
+    "textbook 是教材",
+    "形容词义「典型的」",
+    "与 book 区别"
+  ],
+  "writeSample": "Please open your {{w}} to page twenty."
+}

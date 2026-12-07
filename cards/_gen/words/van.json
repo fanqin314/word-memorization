@@ -1,0 +1,210 @@
+{
+  "word": "van",
+  "ipaUK": "væn",
+  "ipaUS": "væn",
+  "pos": "n.",
+  "gloss": "厢式货车 · 面包车",
+  "skin": {
+    "name": "厢式货车 · 面包车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "van < caravan 的缩略（车队）",
+    "origin": "后头封起来专装东西",
+    "sense": "比卡车小，比轿车能装"
+  },
+  "scene": {
+    "main": "白色厢式车后门大开，他抱着纸箱弯身往里放，车厢里已经堆了好几个——后面封闭、专拉东西的小货车",
+    "sub": "比 truck 小，比 car 能装",
+    "template": "van",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "van",
+      "p": "/væn/",
+      "m": "厢式货车"
+    },
+    {
+      "pos": "n.",
+      "w": "truck",
+      "p": "/trʌk/",
+      "m": "卡车"
+    },
+    {
+      "pos": "n.",
+      "w": "lorry",
+      "p": "/ˈlɒri/",
+      "m": "卡车（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "box",
+      "p": "/bɒks/",
+      "m": "箱子"
+    },
+    {
+      "pos": "n.",
+      "w": "delivery",
+      "p": "/dɪˈlɪvəri/",
+      "m": "送货"
+    },
+    {
+      "pos": "v.",
+      "w": "load",
+      "p": "/ləʊd/",
+      "m": "装载"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "delivery van",
+      "meaning": "送货车"
+    },
+    {
+      "pattern": "hire a van",
+      "meaning": "租一辆厢式货车"
+    },
+    {
+      "pattern": "load a van",
+      "meaning": "往车上装货"
+    },
+    {
+      "pattern": "a moving van",
+      "meaning": "搬家货车"
+    },
+    {
+      "pattern": "by van",
+      "meaning": "用货车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We hired a {{w}} to move the furniture.",
+      "cn": "我们租了辆货车搬家具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A white {{w}} stopped outside the shop.",
+      "cn": "一辆白色货车停在店外。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} the boxes to the new office.",
+      "cn": "他们用货车把箱子运到新办公室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was full of fruit and vegetables.",
+      "cn": "车上装满了水果和蔬菜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "后面是封闭的",
+      "text": "不是敞篷车。",
+      "wrong": "van 表敞篷货车",
+      "right": "van 指封闭厢式车"
+    },
+    {
+      "tip": "比 truck 小",
+      "text": "能装家具。",
+      "wrong": "van 就是卡车",
+      "right": "van 是小货车"
+    },
+    {
+      "tip": "装货说 load a van",
+      "text": "不加 in。",
+      "wrong": "load in the van",
+      "right": "load a van"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "van",
+        "厢式货车",
+        "a delivery van"
+      ],
+      [
+        "truck",
+        "卡车",
+        "a big truck"
+      ],
+      [
+        "lorry",
+        "卡车（英）",
+        "a heavy lorry"
+      ],
+      [
+        "car",
+        "小汽车",
+        "a family car"
+      ],
+      [
+        "bus",
+        "公交车",
+        "a school bus"
+      ]
+    ],
+    "chant": "小货车 van，大卡车 truck / lorry。"
+  },
+  "fills": [
+    {
+      "sentence": "We hired a ___ to move the furniture.",
+      "answer": "van",
+      "hint": "货车"
+    },
+    {
+      "sentence": "A white ___ stopped outside the shop.",
+      "answer": "van",
+      "hint": "货车"
+    },
+    {
+      "sentence": "They ___ the boxes to the new office.",
+      "answer": "van",
+      "hint": "用货车运"
+    },
+    {
+      "sentence": "The ___ was full of fruit.",
+      "answer": "van",
+      "hint": "货车"
+    },
+    {
+      "sentence": "He loaded the ___ in ten minutes.",
+      "answer": "van",
+      "hint": "货车"
+    }
+  ],
+  "review": [
+    "复述往车厢塞纸箱的画面",
+    "van 是封闭货厢",
+    "与 truck 大小对比",
+    "load a van"
+  ],
+  "writeSample": "We hired a {{w}} to move the furniture last week."
+}

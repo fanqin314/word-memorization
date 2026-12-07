@@ -1,0 +1,210 @@
+{
+  "word": "topic",
+  "ipaUK": "ˈtɒpɪk",
+  "ipaUS": "ˈtɑːpɪk",
+  "pos": "n.",
+  "gloss": "话题 · 主题",
+  "skin": {
+    "name": "话题 · 主题",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "topic < 希腊语 topos（地方）",
+    "origin": "大家围着说话的那个点",
+    "sense": "讨论、写作、研究的主题"
+  },
+  "scene": {
+    "main": "一圈孩子围着圆桌坐，中间摊着一张地图，扎马尾的女孩伸手指着图上某处——一群人正围着说的那件事",
+    "sub": "topic 是内容，title 是那行字",
+    "template": "topic",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "topic",
+      "p": "/ˈtɒpɪk/",
+      "m": "话题"
+    },
+    {
+      "pos": "adj.",
+      "w": "topical",
+      "p": "/ˈtɒpɪkl/",
+      "m": "时兴话题的"
+    },
+    {
+      "pos": "n.",
+      "w": "subject",
+      "p": "/ˈsʌbdʒɪkt/",
+      "m": "科目；主题"
+    },
+    {
+      "pos": "n.",
+      "w": "theme",
+      "p": "/θiːm/",
+      "m": "主题"
+    },
+    {
+      "pos": "n.",
+      "w": "issue",
+      "p": "/ˈɪʃuː/",
+      "m": "议题"
+    },
+    {
+      "pos": "n.",
+      "w": "discussion",
+      "p": "/dɪˈskʌʃn/",
+      "m": "讨论"
+    },
+    {
+      "pos": "n.",
+      "w": "title",
+      "p": "/ˈtaɪtl/",
+      "m": "标题"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a topic of discussion",
+      "meaning": "讨论的话题"
+    },
+    {
+      "pattern": "a controversial topic",
+      "meaning": "有争议的话题"
+    },
+    {
+      "pattern": "change the topic",
+      "meaning": "换个话题"
+    },
+    {
+      "pattern": "a research topic",
+      "meaning": "研究课题"
+    },
+    {
+      "pattern": "off topic",
+      "meaning": "跑题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let us change the {{w}} and talk about music.",
+      "cn": "换个话题，聊聊音乐吧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Climate change is a hot {{w}} in class.",
+      "cn": "气候变化是课堂上的热门话题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Choose a {{w}} you really care about.",
+      "cn": "挑一个你真正在意的话题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His answer went off the {{w}} again.",
+      "cn": "他的回答又跑题了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "topic 是话题，title 是标题",
+      "text": "内容对字面。",
+      "wrong": "the topic of the article 表文章标题",
+      "right": "the title of the article 表文章标题"
+    },
+    {
+      "tip": "换话题说 change the topic",
+      "text": "the 不能省。",
+      "wrong": "change topic",
+      "right": "change the topic"
+    },
+    {
+      "tip": "跑题说 off topic",
+      "text": "不用加 the。",
+      "wrong": "off the topic",
+      "right": "off topic"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "topic",
+        "话题",
+        "a hot topic"
+      ],
+      [
+        "subject",
+        "主题；科目",
+        "my favourite subject"
+      ],
+      [
+        "theme",
+        "主题",
+        "the theme of the film"
+      ],
+      [
+        "issue",
+        "议题",
+        "a social issue"
+      ],
+      [
+        "title",
+        "标题",
+        "the title of the book"
+      ]
+    ],
+    "chant": "话题 topic，主题 theme，标题 title。"
+  },
+  "fills": [
+    {
+      "sentence": "Let us change the ___ and talk about music.",
+      "answer": "topic",
+      "hint": "话题"
+    },
+    {
+      "sentence": "Climate change is a hot ___ in class.",
+      "answer": "topic",
+      "hint": "话题"
+    },
+    {
+      "sentence": "Choose a ___ you really care about.",
+      "answer": "topic",
+      "hint": "话题"
+    },
+    {
+      "sentence": "His answer went off the ___.",
+      "answer": "topic",
+      "hint": "主题"
+    },
+    {
+      "sentence": "That is a difficult ___ to discuss.",
+      "answer": "topic",
+      "hint": "话题"
+    }
+  ],
+  "review": [
+    "复述圆桌讨论地图的画面",
+    "topic 与 title",
+    "change the topic",
+    "off topic 跑题"
+  ],
+  "writeSample": "Let us change the {{w}} and talk about music."
+}

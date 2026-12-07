@@ -1,0 +1,210 @@
+{
+  "word": "unlucky",
+  "ipaUK": "ʌnˈlʌki",
+  "ipaUS": "ʌnˈlʌki",
+  "pos": "adj.",
+  "gloss": "倒霉的 · 不幸的",
+  "skin": {
+    "name": "倒霉的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "unlucky = un（不）+ luck（运气）+ y",
+    "origin": "运气绕开了这个人",
+    "sense": "也说某样东西不吉利"
+  },
+  "scene": {
+    "main": "雨里那辆黄色巴士贴着路边冲过去，水花整片泼起，撑伞的女人来不及躲——倒霉事偏巧落在自己头上",
+    "sub": "unlucky 讲运气，unhappy 讲心情",
+    "template": "unlucky",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "unlucky",
+      "p": "/ʌnˈlʌki/",
+      "m": "倒霉的"
+    },
+    {
+      "pos": "adj.",
+      "w": "lucky",
+      "p": "/ˈlʌki/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    },
+    {
+      "pos": "adv.",
+      "w": "unluckily",
+      "p": "/ʌnˈlʌkili/",
+      "m": "不巧"
+    },
+    {
+      "pos": "adj.",
+      "w": "unfortunate",
+      "p": "/ʌnˈfɔːtʃənət/",
+      "m": "不幸的"
+    },
+    {
+      "pos": "n.",
+      "w": "chance",
+      "p": "/tʃɑːns/",
+      "m": "偶然"
+    },
+    {
+      "pos": "adj.",
+      "w": "fortunate",
+      "p": "/ˈfɔːtʃənət/",
+      "m": "幸运的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "unlucky in love",
+      "meaning": "情场失意"
+    },
+    {
+      "pattern": "unlucky enough to",
+      "meaning": "不幸竟然"
+    },
+    {
+      "pattern": "an unlucky day",
+      "meaning": "倒霉的一天"
+    },
+    {
+      "pattern": "an unlucky number",
+      "meaning": "不吉利的数字"
+    },
+    {
+      "pattern": "be unlucky with",
+      "meaning": "在……上运气差"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Today is really an {{w}} day for me.",
+      "cn": "今天对我来说真是倒霉的一天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}} enough to lose his keys twice.",
+      "cn": "他倒霉到丢了两次钥匙。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Thirteen is thought to be an {{w}} number.",
+      "cn": "十三被认为不吉利。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is often {{w}} with the weather.",
+      "cn": "她常在天气上运气不好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "unlucky 讲运气",
+      "text": "心情差是 unhappy。",
+      "wrong": "unlucky 表心情不好",
+      "right": "unhappy 才表心情不好"
+    },
+    {
+      "tip": "比较级 unluckier",
+      "text": "也可说 more unlucky。",
+      "wrong": "unluckier 不能加 more",
+      "right": "unluckier 也可以"
+    },
+    {
+      "tip": "不吉利也说 unlucky",
+      "text": "an unlucky number。",
+      "wrong": "unlucky number 表幸运数字",
+      "right": "unlucky number 表不吉利数字"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "unlucky",
+        "倒霉的",
+        "an unlucky day"
+      ],
+      [
+        "unhappy",
+        "不快乐的",
+        "feel unhappy"
+      ],
+      [
+        "unfortunate",
+        "不幸的",
+        "an unfortunate mistake"
+      ],
+      [
+        "lucky",
+        "幸运的",
+        "a lucky man"
+      ],
+      [
+        "bad luck",
+        "坏运气",
+        "what bad luck"
+      ]
+    ],
+    "chant": "运气差 unlucky，心情差 unhappy，别混。"
+  },
+  "fills": [
+    {
+      "sentence": "Today is really an ___ day for me.",
+      "answer": "unlucky",
+      "hint": "倒霉"
+    },
+    {
+      "sentence": "He was ___ enough to lose his keys twice.",
+      "answer": "unlucky",
+      "hint": "不幸"
+    },
+    {
+      "sentence": "Thirteen is thought to be an ___ number.",
+      "answer": "unlucky",
+      "hint": "不吉利"
+    },
+    {
+      "sentence": "She is often ___ with the weather.",
+      "answer": "unlucky",
+      "hint": "运气差"
+    },
+    {
+      "sentence": "He felt ___ about missing the train.",
+      "answer": "unhappy",
+      "hint": "不开心"
+    }
+  ],
+  "review": [
+    "复述巴士溅水的画面",
+    "unlucky 讲运气",
+    "与 unhappy 区别",
+    "an unlucky day"
+  ],
+  "writeSample": "Today is really an {{w}} day for me, everything went wrong."
+}

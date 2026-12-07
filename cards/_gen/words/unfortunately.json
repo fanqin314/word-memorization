@@ -1,0 +1,210 @@
+{
+  "word": "unfortunately",
+  "ipaUK": "ʌnˈfɔːtʃənətli",
+  "ipaUS": "ʌnˈfɔːrtʃənətli",
+  "pos": "adv.",
+  "gloss": "不幸的是 · 遗憾的是",
+  "skin": {
+    "name": "不幸的是",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "unfortunately = un（不）+ fortune（运气）+ ate + ly",
+    "origin": "运气不站在这一边",
+    "sense": "句首一声叹气就是这个"
+  },
+  "scene": {
+    "main": "野餐布刚铺开，雨就泼下来，一家人站在草地上，男人扶住额头，孩子们抬头看天——事与愿违的那一声叹气",
+    "sub": "常放句首，后面加逗号",
+    "template": "unfortunately",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "unfortunately",
+      "p": "/ʌnˈfɔːtʃənətli/",
+      "m": "不幸的是"
+    },
+    {
+      "pos": "adj.",
+      "w": "unfortunate",
+      "p": "/ʌnˈfɔːtʃənət/",
+      "m": "不幸的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fortunate",
+      "p": "/ˈfɔːtʃənət/",
+      "m": "幸运的"
+    },
+    {
+      "pos": "adv.",
+      "w": "fortunately",
+      "p": "/ˈfɔːtʃənətli/",
+      "m": "幸运的是"
+    },
+    {
+      "pos": "n.",
+      "w": "fortune",
+      "p": "/ˈfɔːtʃuːn/",
+      "m": "运气"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    },
+    {
+      "pos": "adj.",
+      "w": "lucky",
+      "p": "/ˈlʌki/",
+      "m": "幸运的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "unfortunately for someone",
+      "meaning": "对某人来说不幸"
+    },
+    {
+      "pattern": "unfortunately not",
+      "meaning": "遗憾的是并非如此"
+    },
+    {
+      "pattern": "unfortunately for us",
+      "meaning": "对我们不幸的是"
+    },
+    {
+      "pattern": "unfortunately, no",
+      "meaning": "很遗憾，不行"
+    },
+    {
+      "pattern": "unfortunately enough",
+      "meaning": "偏偏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}, the train was late again.",
+      "cn": "不幸的是，火车又晚了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}, nobody brought an umbrella.",
+      "cn": "遗憾的是没人带伞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}, the plan did not work.",
+      "cn": "很遗憾，计划没成。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} for him, the shop had closed.",
+      "cn": "对他来说不幸的是店关门了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "常放句首加逗号",
+      "text": "后面要停顿。",
+      "wrong": "unfortunately 后不加逗号",
+      "right": "unfortunately, 后面加逗号"
+    },
+    {
+      "tip": "反义是 fortunately",
+      "text": "一个幸运一个不幸。",
+      "wrong": "fortunately 表不幸",
+      "right": "fortunately 表幸运"
+    },
+    {
+      "tip": "它是副词",
+      "text": "形容词是 unfortunate。",
+      "wrong": "unfortunate 当副词用",
+      "right": "unfortunately 才是副词"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "unfortunately",
+        "不幸的是",
+        "unfortunately, it rained"
+      ],
+      [
+        "fortunately",
+        "幸运的是",
+        "fortunately, we won"
+      ],
+      [
+        "sadly",
+        "可惜",
+        "sadly, he left"
+      ],
+      [
+        "regrettably",
+        "遗憾的是",
+        "regrettably, no"
+      ],
+      [
+        "unlucky",
+        "倒霉的",
+        "an unlucky day"
+      ]
+    ],
+    "chant": "幸运的是 fortunately，不幸的是 unfortunately。"
+  },
+  "fills": [
+    {
+      "sentence": "___, the train was late again.",
+      "answer": "Unfortunately",
+      "hint": "不幸的是"
+    },
+    {
+      "sentence": "___, nobody brought an umbrella.",
+      "answer": "Unfortunately",
+      "hint": "遗憾的是"
+    },
+    {
+      "sentence": "___, the plan did not work.",
+      "answer": "Unfortunately",
+      "hint": "很遗憾"
+    },
+    {
+      "sentence": "___ for him, the shop had closed.",
+      "answer": "Unfortunately",
+      "hint": "不幸"
+    },
+    {
+      "sentence": "___, we missed the last bus.",
+      "answer": "Unfortunately",
+      "hint": "不幸的是"
+    }
+  ],
+  "review": [
+    "复述雨中野餐的画面",
+    "句首 + 逗号",
+    "反义 fortunately",
+    "是副词不是形容词"
+  ],
+  "writeSample": "{{w}}, the train was late again this morning."
+}

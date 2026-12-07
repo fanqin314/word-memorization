@@ -1,0 +1,210 @@
+{
+  "word": "wish",
+  "ipaUK": "wɪʃ",
+  "ipaUS": "wɪʃ",
+  "pos": "v./n.",
+  "gloss": "希望 · 愿望 · 祝愿",
+  "skin": {
+    "name": "希望 · 愿望 · 祝愿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "wish < 古英语 wyscan（盼望）",
+    "origin": "心里盼着某件事成",
+    "sense": "也用来祝人好运"
+  },
+  "scene": {
+    "main": "她站在窗边两手合在胸前，抬眼望着外面的院子，嘴唇动了动没出声——心里盼着某件事成真的那一下",
+    "sub": "make a wish 是许愿",
+    "template": "wish",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "wish",
+      "p": "/wɪʃ/",
+      "m": "希望；祝愿"
+    },
+    {
+      "pos": "n.",
+      "w": "wish",
+      "p": "/wɪʃ/",
+      "m": "愿望"
+    },
+    {
+      "pos": "adj.",
+      "w": "wishful",
+      "p": "/ˈwɪʃfl/",
+      "m": "一厢情愿的"
+    },
+    {
+      "pos": "v.",
+      "w": "hope",
+      "p": "/həʊp/",
+      "m": "希望"
+    },
+    {
+      "pos": "n.",
+      "w": "desire",
+      "p": "/dɪˈzaɪə/",
+      "m": "渴望"
+    },
+    {
+      "pos": "n.",
+      "w": "dream",
+      "p": "/driːm/",
+      "m": "梦想"
+    },
+    {
+      "pos": "n.",
+      "w": "luck",
+      "p": "/lʌk/",
+      "m": "运气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a wish",
+      "meaning": "许愿"
+    },
+    {
+      "pattern": "wish someone luck",
+      "meaning": "祝某人好运"
+    },
+    {
+      "pattern": "best wishes",
+      "meaning": "美好祝愿"
+    },
+    {
+      "pattern": "wish to do something",
+      "meaning": "希望做某事"
+    },
+    {
+      "pattern": "as you wish",
+      "meaning": "随你"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} you good luck in the exam.",
+      "cn": "祝你考试顺利。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a {{w}} before blowing out the candles.",
+      "cn": "吹蜡烛前她许了个愿。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} I could speak French.",
+      "cn": "但愿我会说法语。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "With best {{w}}es from all of us.",
+      "cn": "附上我们所有人的美好祝愿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "祝愿说 wish sb sth",
+      "text": "不加 to。",
+      "wrong": "wish to you good luck",
+      "right": "wish you good luck"
+    },
+    {
+      "tip": "遗憾用过去式",
+      "text": "现在不成立的事说 could。",
+      "wrong": "I wish I can fly",
+      "right": "I wish I could fly"
+    },
+    {
+      "tip": "许愿说 make a wish",
+      "text": "固定搭配。",
+      "wrong": "do a wish",
+      "right": "make a wish"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wish",
+        "希望；祝愿",
+        "wish you luck"
+      ],
+      [
+        "hope",
+        "希望",
+        "hope to see you"
+      ],
+      [
+        "want",
+        "想要",
+        "want a drink"
+      ],
+      [
+        "desire",
+        "渴望",
+        "a strong desire"
+      ],
+      [
+        "dream",
+        "梦想",
+        "a dream come true"
+      ]
+    ],
+    "chant": "许愿 make a wish，祝好运 wish you luck。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ you good luck in the exam.",
+      "answer": "wish",
+      "hint": "祝"
+    },
+    {
+      "sentence": "She made a ___ before blowing out the candles.",
+      "answer": "wish",
+      "hint": "愿望"
+    },
+    {
+      "sentence": "I ___ I could speak French.",
+      "answer": "wish",
+      "hint": "但愿"
+    },
+    {
+      "sentence": "With best ___es from all of us.",
+      "answer": "wish",
+      "hint": "祝愿"
+    },
+    {
+      "sentence": "He ___ed her a happy birthday.",
+      "answer": "wish",
+      "hint": "祝"
+    }
+  ],
+  "review": [
+    "复述窗边合掌的画面",
+    "wish sb sth 结构",
+    "wish + 过去式表遗憾",
+    "best wishes"
+  ],
+  "writeSample": "I {{w}} you good luck in the exam tomorrow."
+}

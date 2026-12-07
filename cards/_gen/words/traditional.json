@@ -1,0 +1,210 @@
+{
+  "word": "traditional",
+  "ipaUK": "trəˈdɪʃənl",
+  "ipaUS": "trəˈdɪʃənl",
+  "pos": "adj.",
+  "gloss": "传统的 · 沿袭已久的",
+  "skin": {
+    "name": "传统的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "traditional = tradition（传统）+ al",
+    "origin": "一辈辈传下来的做法",
+    "sense": "照老法子来，不一定落后"
+  },
+  "scene": {
+    "main": "老奶奶和小女孩戴着花头巾坐在草席上，手飞快地把竹条编成篮子——一代代传下来的那套做法",
+    "sub": "traditional 讲来历，不强分好坏",
+    "template": "traditional",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "traditional",
+      "p": "/trəˈdɪʃənl/",
+      "m": "传统的"
+    },
+    {
+      "pos": "n.",
+      "w": "tradition",
+      "p": "/trəˈdɪʃn/",
+      "m": "传统"
+    },
+    {
+      "pos": "adv.",
+      "w": "traditionally",
+      "p": "/trəˈdɪʃənəli/",
+      "m": "传统上"
+    },
+    {
+      "pos": "n.",
+      "w": "traditionalist",
+      "p": "/trəˈdɪʃənəlɪst/",
+      "m": "守旧者"
+    },
+    {
+      "pos": "adj.",
+      "w": "conventional",
+      "p": "/kənˈvenʃənl/",
+      "m": "常规的"
+    },
+    {
+      "pos": "adj.",
+      "w": "modern",
+      "p": "/ˈmɒdn/",
+      "m": "现代的"
+    },
+    {
+      "pos": "n.",
+      "w": "custom",
+      "p": "/ˈkʌstəm/",
+      "m": "习俗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "traditional customs",
+      "meaning": "传统习俗"
+    },
+    {
+      "pattern": "traditional crafts",
+      "meaning": "传统手工艺"
+    },
+    {
+      "pattern": "traditional methods",
+      "meaning": "传统方法"
+    },
+    {
+      "pattern": "traditional food",
+      "meaning": "传统食物"
+    },
+    {
+      "pattern": "a traditional family",
+      "meaning": "传统家庭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They still cook {{w}} food at festivals.",
+      "cn": "过节他们还做传统食物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} methods are not always slower.",
+      "cn": "传统方法不一定更慢。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The village is famous for its {{w}} crafts.",
+      "cn": "这个村子以传统手工艺闻名。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Dragon boat racing is a {{w}} custom here.",
+      "cn": "赛龙舟是这里的传统习俗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "traditional 不等于落后",
+      "text": "只讲来历。",
+      "wrong": "traditional methods 表落后的方法",
+      "right": "traditional methods 表老办法"
+    },
+    {
+      "tip": "副词是 traditionally",
+      "text": "加 ly 变副词。",
+      "wrong": "traditional speaking",
+      "right": "traditionally speaking"
+    },
+    {
+      "tip": "形容词不省 al",
+      "text": "名词是 tradition。",
+      "wrong": "a tradition festival",
+      "right": "a traditional festival"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "traditional",
+        "传统的",
+        "traditional food"
+      ],
+      [
+        "conventional",
+        "常规的",
+        "conventional wisdom"
+      ],
+      [
+        "customary",
+        "习惯上的",
+        "a customary gift"
+      ],
+      [
+        "modern",
+        "现代的",
+        "modern art"
+      ],
+      [
+        "classic",
+        "经典的",
+        "a classic design"
+      ]
+    ],
+    "chant": "传统 traditional，习俗 custom，现代的 modern。"
+  },
+  "fills": [
+    {
+      "sentence": "They still cook ___ food at festivals.",
+      "answer": "traditional",
+      "hint": "传统的"
+    },
+    {
+      "sentence": "___ methods are not always slower.",
+      "answer": "Traditional",
+      "hint": "传统的"
+    },
+    {
+      "sentence": "The village is famous for its ___ crafts.",
+      "answer": "traditional",
+      "hint": "传统"
+    },
+    {
+      "sentence": "Dragon boat racing is a ___ custom here.",
+      "answer": "traditional",
+      "hint": "传统"
+    },
+    {
+      "sentence": "She wore a ___ dress at the wedding.",
+      "answer": "traditional",
+      "hint": "传统的"
+    }
+  ],
+  "review": [
+    "复述编竹篮的一老一小",
+    "traditional 不是落后",
+    "副词 traditionally",
+    "与 modern 相对"
+  ],
+  "writeSample": "The village is famous for its {{w}} crafts."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "towel",
+  "ipaUK": "ˈtaʊəl",
+  "ipaUS": "ˈtaʊəl",
+  "pos": "n./v.",
+  "gloss": "毛巾 · 浴巾 · 擦干",
+  "skin": {
+    "name": "毛巾 · 浴巾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "towel < 古法语 toaille（布）",
+    "origin": "专用来擦干的那块布",
+    "sense": "浴巾、手巾都叫 towel"
+  },
+  "scene": {
+    "main": "她从泳池里上来，把白毛巾搭在肩上擦还在滴水的头发，脚边是浅蓝的池水——擦身子用的那块厚布",
+    "sub": "厨房纸巾是 paper towel",
+    "template": "towel",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "towel",
+      "p": "/ˈtaʊəl/",
+      "m": "毛巾"
+    },
+    {
+      "pos": "n.",
+      "w": "towelling",
+      "p": "/ˈtaʊəlɪŋ/",
+      "m": "毛巾布"
+    },
+    {
+      "pos": "n.",
+      "w": "bath",
+      "p": "/bɑːθ/",
+      "m": "洗澡"
+    },
+    {
+      "pos": "n.",
+      "w": "flannel",
+      "p": "/ˈflænl/",
+      "m": "洗脸巾"
+    },
+    {
+      "pos": "v.",
+      "w": "dry",
+      "p": "/draɪ/",
+      "m": "擦干"
+    },
+    {
+      "pos": "n.",
+      "w": "cloth",
+      "p": "/klɒθ/",
+      "m": "布"
+    },
+    {
+      "pos": "n.",
+      "w": "napkin",
+      "p": "/ˈnæpkɪn/",
+      "m": "餐巾"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bath towel",
+      "meaning": "浴巾"
+    },
+    {
+      "pattern": "hand towel",
+      "meaning": "擦手巾"
+    },
+    {
+      "pattern": "paper towel",
+      "meaning": "厨房纸巾"
+    },
+    {
+      "pattern": "towel dry",
+      "meaning": "用毛巾擦干"
+    },
+    {
+      "pattern": "throw in the towel",
+      "meaning": "认输"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you pass me a clean {{w}}?",
+      "cn": "能递给我一条干净毛巾吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He dried his hands on a paper {{w}}.",
+      "cn": "他用纸巾擦干了手。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The hotel provides fresh {{w}}s every day.",
+      "cn": "旅馆每天提供新毛巾。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrapped the baby in a soft {{w}}.",
+      "cn": "她用软毛巾把婴儿裹起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "毛巾可数",
+      "text": "两条用复数。",
+      "wrong": "two towel",
+      "right": "two towels"
+    },
+    {
+      "tip": "paper towel 是纸巾",
+      "text": "不是布做的。",
+      "wrong": "a paper towel 表布毛巾",
+      "right": "a paper towel 表吸水纸巾"
+    },
+    {
+      "tip": "擦干说 towel dry",
+      "text": "dry 在后面。",
+      "wrong": "towel dry 表用毛巾洗",
+      "right": "towel dry 表用毛巾擦干"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "towel",
+        "毛巾",
+        "a bath towel"
+      ],
+      [
+        "cloth",
+        "布",
+        "a wet cloth"
+      ],
+      [
+        "flannel",
+        "洗脸巾",
+        "a soft flannel"
+      ],
+      [
+        "napkin",
+        "餐巾",
+        "a paper napkin"
+      ],
+      [
+        "paper towel",
+        "纸巾",
+        "roll of paper towels"
+      ]
+    ],
+    "chant": "毛巾 towel，纸巾 paper towel，认输 throw in the towel。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you pass me a clean ___?",
+      "answer": "towel",
+      "hint": "毛巾"
+    },
+    {
+      "sentence": "He dried his hands on a paper ___.",
+      "answer": "towel",
+      "hint": "纸巾"
+    },
+    {
+      "sentence": "The hotel provides fresh ___s every day.",
+      "answer": "towel",
+      "hint": "毛巾"
+    },
+    {
+      "sentence": "She wrapped the baby in a soft ___.",
+      "answer": "towel",
+      "hint": "毛巾"
+    },
+    {
+      "sentence": "Do not throw in the ___ so early.",
+      "answer": "towel",
+      "hint": "认输"
+    }
+  ],
+  "review": [
+    "复述泳池边擦头发的画面",
+    "可数，复数 towels",
+    "paper towel 是纸巾",
+    "throw in the towel"
+  ],
+  "writeSample": "Can you pass me a clean {{w}}, please?"
+}

@@ -1,0 +1,210 @@
+{
+  "word": "trouble",
+  "ipaUK": "ˈtrʌbl",
+  "ipaUS": "ˈtrʌbl",
+  "pos": "n./v.",
+  "gloss": "麻烦 · 困难 · 故障",
+  "skin": {
+    "name": "麻烦 · 困难",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "trouble < 拉丁语 turbidus（混乱）",
+    "origin": "水搅浑了那种状态",
+    "sense": "麻烦、故障、费心都算"
+  },
+  "scene": {
+    "main": "他蹲在坡上对着那辆自行车发愁，链条挂下来了，一手沾着油，眉头皱着——事情出了岔、一时弄不顺",
+    "sub": "have trouble doing 是固定搭配",
+    "template": "trouble",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "trouble",
+      "p": "/ˈtrʌbl/",
+      "m": "麻烦"
+    },
+    {
+      "pos": "adj.",
+      "w": "troubled",
+      "p": "/ˈtrʌbld/",
+      "m": "苦恼的"
+    },
+    {
+      "pos": "adj.",
+      "w": "troublesome",
+      "p": "/ˈtrʌblsəm/",
+      "m": "麻烦的"
+    },
+    {
+      "pos": "n.",
+      "w": "difficulty",
+      "p": "/ˈdɪfɪkəlti/",
+      "m": "困难"
+    },
+    {
+      "pos": "n.",
+      "w": "problem",
+      "p": "/ˈprɒbləm/",
+      "m": "问题"
+    },
+    {
+      "pos": "v.",
+      "w": "bother",
+      "p": "/ˈbɒðə/",
+      "m": "打扰"
+    },
+    {
+      "pos": "n.",
+      "w": "fault",
+      "p": "/fɔːlt/",
+      "m": "故障"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have trouble doing",
+      "meaning": "做某事有困难"
+    },
+    {
+      "pattern": "get into trouble",
+      "meaning": "惹上麻烦"
+    },
+    {
+      "pattern": "engine trouble",
+      "meaning": "发动机故障"
+    },
+    {
+      "pattern": "take the trouble to do",
+      "meaning": "费心去做"
+    },
+    {
+      "pattern": "in trouble",
+      "meaning": "处于困境"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I had {{w}} finding your house.",
+      "cn": "我找你家费了不少劲。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car had engine {{w}} on the way.",
+      "cn": "车在路上发动机出了故障。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Sorry to {{w}} you, but I need help.",
+      "cn": "抱歉打扰，我需要帮忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He got into {{w}} for being late again.",
+      "cn": "他又迟到惹了麻烦。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "后接动名词",
+      "text": "不用 to do。",
+      "wrong": "have trouble to do",
+      "right": "have trouble doing"
+    },
+    {
+      "tip": "故障也说 trouble",
+      "text": "engine trouble 不加 s。",
+      "wrong": "engine troubles 表单数",
+      "right": "engine trouble 不加 s"
+    },
+    {
+      "tip": "in trouble 是陷困境",
+      "text": "不加 the。",
+      "wrong": "in the trouble",
+      "right": "in trouble"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "trouble",
+        "麻烦",
+        "have trouble doing"
+      ],
+      [
+        "problem",
+        "问题",
+        "solve a problem"
+      ],
+      [
+        "difficulty",
+        "困难",
+        "with difficulty"
+      ],
+      [
+        "bother",
+        "打扰",
+        "sorry to bother you"
+      ],
+      [
+        "fault",
+        "故障；过错",
+        "an engine fault"
+      ]
+    ],
+    "chant": "麻烦 trouble，问题 problem，困难 difficulty。"
+  },
+  "fills": [
+    {
+      "sentence": "I had ___ finding your house.",
+      "answer": "trouble",
+      "hint": "困难"
+    },
+    {
+      "sentence": "The car had engine ___ on the way.",
+      "answer": "trouble",
+      "hint": "故障"
+    },
+    {
+      "sentence": "Sorry to ___ you, but I need help.",
+      "answer": "trouble",
+      "hint": "打扰"
+    },
+    {
+      "sentence": "He got into ___ for being late again.",
+      "answer": "trouble",
+      "hint": "麻烦"
+    },
+    {
+      "sentence": "She took the ___ to write me a long letter.",
+      "answer": "trouble",
+      "hint": "费心"
+    }
+  ],
+  "review": [
+    "复述蹲着修车的画面",
+    "have trouble doing",
+    "engine trouble",
+    "get into trouble"
+  ],
+  "writeSample": "I had {{w}} finding your house last night."
+}

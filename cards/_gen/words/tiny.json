@@ -1,0 +1,210 @@
+{
+  "word": "tiny",
+  "ipaUK": "ˈtaɪni",
+  "ipaUS": "ˈtaɪni",
+  "pos": "adj.",
+  "gloss": "极小的 · 微小的",
+  "skin": {
+    "name": "极小的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "tiny < 中古英语 tine（一点点）",
+    "origin": "小到要凑近才看得清",
+    "sense": "比 small 更小、更惊人"
+  },
+  "scene": {
+    "main": "一只大手把食指伸到镜头前，指尖上蹲着一只小得刚够站住的青蛙，背后一片大叶子——小到让人不太敢碰",
+    "sub": "比 small 还小，说小得惊人",
+    "template": "tiny",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "tiny",
+      "p": "/ˈtaɪni/",
+      "m": "极小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "small",
+      "p": "/smɔːl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "little",
+      "p": "/ˈlɪtl/",
+      "m": "小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "minute",
+      "p": "/maɪˈnjuːt/",
+      "m": "微小的"
+    },
+    {
+      "pos": "adj.",
+      "w": "huge",
+      "p": "/hjuːdʒ/",
+      "m": "巨大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "enormous",
+      "p": "/ɪˈnɔːməs/",
+      "m": "庞大的"
+    },
+    {
+      "pos": "n.",
+      "w": "size",
+      "p": "/saɪz/",
+      "m": "大小"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a tiny amount",
+      "meaning": "极少量"
+    },
+    {
+      "pattern": "a tiny fraction",
+      "meaning": "极小部分"
+    },
+    {
+      "pattern": "a tiny village",
+      "meaning": "小村庄"
+    },
+    {
+      "pattern": "a tiny bit",
+      "meaning": "一点点"
+    },
+    {
+      "pattern": "tiny hands",
+      "meaning": "小手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} hole in the roof.",
+      "cn": "屋顶上有个很小的洞。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in a {{w}} village by the sea.",
+      "cn": "他们住在海边一个小村子里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Only a {{w}} fraction of the students agreed.",
+      "cn": "只有极少数学生同意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} bird sat on her finger.",
+      "cn": "那只极小的鸟停在她手指上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tiny 比 small 语气强",
+      "text": "带点惊叹。",
+      "wrong": "a tiny mistake 表普通小错",
+      "right": "a tiny mistake 表错得极小"
+    },
+    {
+      "tip": "比较级是 tinier",
+      "text": "y 变 i 加 er。",
+      "wrong": "more tiny",
+      "right": "tinier"
+    },
+    {
+      "tip": "tiny 只能当形容词",
+      "text": "后面要接名词。",
+      "wrong": "a tiny of water",
+      "right": "a tiny drop of water"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tiny",
+        "极小的",
+        "a tiny hole"
+      ],
+      [
+        "small",
+        "小的",
+        "a small room"
+      ],
+      [
+        "little",
+        "小的",
+        "a little girl"
+      ],
+      [
+        "minute",
+        "微小的",
+        "minute details"
+      ],
+      [
+        "huge",
+        "巨大的",
+        "a huge house"
+      ]
+    ],
+    "chant": "很小 small，极小 tiny，小到看不见 minute。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ hole in the roof.",
+      "answer": "tiny",
+      "hint": "很小的"
+    },
+    {
+      "sentence": "They live in a ___ village by the sea.",
+      "answer": "tiny",
+      "hint": "小"
+    },
+    {
+      "sentence": "Only a ___ fraction of the students agreed.",
+      "answer": "tiny",
+      "hint": "极小的"
+    },
+    {
+      "sentence": "The ___ bird sat on her finger.",
+      "answer": "tiny",
+      "hint": "极小的"
+    },
+    {
+      "sentence": "Her room is small but very ___.",
+      "answer": "tiny",
+      "hint": "极小"
+    }
+  ],
+  "review": [
+    "复述指尖上的小青蛙",
+    "比 small 更强",
+    "tinier / tiniest",
+    "与 minute 区别"
+  ],
+  "writeSample": "There is a {{w}} hole in the roof of the hut."
+}

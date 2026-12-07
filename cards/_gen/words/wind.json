@@ -1,0 +1,210 @@
+{
+  "word": "wind",
+  "ipaUK": "wɪnd",
+  "ipaUS": "wɪnd",
+  "pos": "n./v.",
+  "gloss": "风 · 缠绕 · 蜿蜒",
+  "skin": {
+    "name": "风 · 缠绕",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "wind < 古英语 wind（风）",
+    "origin": "空气整片流动起来",
+    "sense": "另一个读法指缠绕"
+  },
+  "scene": {
+    "main": "她把两只手伸出去接天上飘下来的黄叶，落叶成片横着飞，帽子也被卷起来——空气整片流动起来的那股劲",
+    "sub": "风读 /wɪnd/，缠绕读 /waɪnd/",
+    "template": "wind",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wind",
+      "p": "/wɪnd/",
+      "m": "风"
+    },
+    {
+      "pos": "v.",
+      "w": "wind",
+      "p": "/waɪnd/",
+      "m": "缠绕"
+    },
+    {
+      "pos": "adj.",
+      "w": "windy",
+      "p": "/ˈwɪndi/",
+      "m": "有风的"
+    },
+    {
+      "pos": "adj.",
+      "w": "winding",
+      "p": "/ˈwaɪndɪŋ/",
+      "m": "蜿蜒的"
+    },
+    {
+      "pos": "n.",
+      "w": "breeze",
+      "p": "/briːz/",
+      "m": "微风"
+    },
+    {
+      "pos": "n.",
+      "w": "storm",
+      "p": "/stɔːm/",
+      "m": "暴风雨"
+    },
+    {
+      "pos": "n.",
+      "w": "air",
+      "p": "/eə/",
+      "m": "空气"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a gust of wind",
+      "meaning": "一阵风"
+    },
+    {
+      "pattern": "wind power",
+      "meaning": "风能"
+    },
+    {
+      "pattern": "wind a clock",
+      "meaning": "给钟上发条"
+    },
+    {
+      "pattern": "wind through",
+      "meaning": "蜿蜒穿过"
+    },
+    {
+      "pattern": "strong wind",
+      "meaning": "大风"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is strong today.",
+      "cn": "今天风很大。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A cold {{w}} came from the north.",
+      "cn": "一阵冷风从北边来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The road {{w}}s through the valley.",
+      "cn": "这条路蜿蜒穿过山谷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the old clock every Sunday.",
+      "cn": "他每周日给老钟上发条。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "风读 /wɪnd/",
+      "text": "缠绕读 /waɪnd/。",
+      "wrong": "缠绕读 /wɪnd/",
+      "right": "缠绕读 /waɪnd/"
+    },
+    {
+      "tip": "过去式是 wound",
+      "text": "不是 winded。",
+      "wrong": "winded",
+      "right": "wound"
+    },
+    {
+      "tip": "风不可数",
+      "text": "不说 a strong winds。",
+      "wrong": "a strong winds",
+      "right": "a strong wind"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wind",
+        "风",
+        "a cold wind"
+      ],
+      [
+        "breeze",
+        "微风",
+        "a light breeze"
+      ],
+      [
+        "storm",
+        "暴风雨",
+        "a heavy storm"
+      ],
+      [
+        "air",
+        "空气",
+        "fresh air"
+      ],
+      [
+        "windy",
+        "有风的",
+        "a windy day"
+      ]
+    ],
+    "chant": "风 wind，微风 breeze，有风的 windy。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is strong today.",
+      "answer": "wind",
+      "hint": "风"
+    },
+    {
+      "sentence": "A cold ___ came from the north.",
+      "answer": "wind",
+      "hint": "风"
+    },
+    {
+      "sentence": "The road ___s through the valley.",
+      "answer": "wind",
+      "hint": "蜿蜒"
+    },
+    {
+      "sentence": "He ___ed the old clock on Sunday.",
+      "answer": "wind",
+      "hint": "上发条"
+    },
+    {
+      "sentence": "A gust of ___ blew the hat away.",
+      "answer": "wind",
+      "hint": "风"
+    }
+  ],
+  "review": [
+    "复述接落叶的画面",
+    "两个读音",
+    "过去式 wound",
+    "与 breeze 区别"
+  ],
+  "writeSample": "The {{w}} is strong today, so wear a warm coat."
+}

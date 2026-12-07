@@ -1,0 +1,210 @@
+{
+  "word": "theatre",
+  "ipaUK": "ˈθɪətə",
+  "ipaUS": "ˈθiːətər",
+  "pos": "n.",
+  "gloss": "剧院 · 戏剧",
+  "skin": {
+    "name": "剧院 · 戏剧",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "theatre < 希腊语 theatron（看的地方）",
+    "origin": "围起来专供人看戏的场地",
+    "sense": "演戏的建筑与戏剧本身"
+  },
+  "scene": {
+    "main": "红绒幕布拉开，一对男女演员在灯下相拥起舞，台下坐满一排排观众——专门让人坐着看戏的地方",
+    "sub": "英式写 theatre，美式写 theater",
+    "template": "theatre",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "theatre",
+      "p": "/ˈθɪətə/",
+      "m": "剧院"
+    },
+    {
+      "pos": "adj.",
+      "w": "theatrical",
+      "p": "/θiˈætrɪkl/",
+      "m": "戏剧的"
+    },
+    {
+      "pos": "n.",
+      "w": "drama",
+      "p": "/ˈdrɑːmə/",
+      "m": "戏剧"
+    },
+    {
+      "pos": "n.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "戏剧；剧本"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "舞台"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "演员"
+    },
+    {
+      "pos": "n.",
+      "w": "audience",
+      "p": "/ˈɔːdiəns/",
+      "m": "观众"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to the theatre",
+      "meaning": "去看戏"
+    },
+    {
+      "pattern": "a theatre company",
+      "meaning": "剧团"
+    },
+    {
+      "pattern": "musical theatre",
+      "meaning": "音乐剧"
+    },
+    {
+      "pattern": "an operating theatre",
+      "meaning": "手术室"
+    },
+    {
+      "pattern": "the theatre world",
+      "meaning": "戏剧界"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We went to the {{w}} last Saturday.",
+      "cn": "上周六我们去看戏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} was built a hundred years ago.",
+      "cn": "这座老剧院建于一百年前。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has worked in the {{w}} all her life.",
+      "cn": "她一辈子都在戏剧圈里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was full half an hour before the play.",
+      "cn": "开演前半小时剧院就满了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "theatre 是看戏的地方",
+      "text": "电影去 cinema。",
+      "wrong": "go to the theatre 表去电影院",
+      "right": "go to the theatre 表去看戏"
+    },
+    {
+      "tip": "英式拼写 theatre",
+      "text": "美式写作 theater。",
+      "wrong": "theater 是英式拼法",
+      "right": "theater 是美式拼法"
+    },
+    {
+      "tip": "也指手术室",
+      "text": "医院里也用它。",
+      "wrong": "an operating theatre 表歌剧院",
+      "right": "an operating theatre 表手术室"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "theatre",
+        "剧院",
+        "go to the theatre"
+      ],
+      [
+        "cinema",
+        "电影院",
+        "go to the cinema"
+      ],
+      [
+        "opera",
+        "歌剧院",
+        "the opera house"
+      ],
+      [
+        "stage",
+        "舞台",
+        "on stage"
+      ],
+      [
+        "drama",
+        "戏剧",
+        "a TV drama"
+      ]
+    ],
+    "chant": "看戏去 theatre，看电影去 cinema，演戏的台子是 stage。"
+  },
+  "fills": [
+    {
+      "sentence": "We went to the ___ last Saturday.",
+      "answer": "theatre",
+      "hint": "剧院"
+    },
+    {
+      "sentence": "The old ___ was built a hundred years ago.",
+      "answer": "theatre",
+      "hint": "剧院"
+    },
+    {
+      "sentence": "She has worked in the ___ all her life.",
+      "answer": "theatre",
+      "hint": "戏剧"
+    },
+    {
+      "sentence": "The ___ was full before the play.",
+      "answer": "theatre",
+      "hint": "剧院"
+    },
+    {
+      "sentence": "He is a famous ___ actor.",
+      "answer": "theatre",
+      "hint": "戏剧"
+    }
+  ],
+  "review": [
+    "复述红幕舞台的画面",
+    "英式 theatre / 美式 theater",
+    "手术室也说 theatre",
+    "与 cinema 区别"
+  ],
+  "writeSample": "We went to the {{w}} last Saturday."
+}

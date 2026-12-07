@@ -1,0 +1,210 @@
+{
+  "word": "timetable",
+  "ipaUK": "ˈtaɪmteɪbl",
+  "ipaUS": "ˈtaɪmteɪbl",
+  "pos": "n.",
+  "gloss": "时间表 · 时刻表 · 课程表",
+  "skin": {
+    "name": "时间表 · 课程表",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "timetable = time（时间）+ table（表）",
+    "origin": "一张列着几点做什么的表格",
+    "sense": "课程表、列车时刻表都算"
+  },
+  "scene": {
+    "main": "小女孩踮脚站在课表墙前，把一张卡片贴进格子里，旁边挂钟指着上课的点——一天几节课全写在这上面",
+    "sub": "英式 timetable，美式 schedule",
+    "template": "timetable",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "timetable",
+      "p": "/ˈtaɪmteɪbl/",
+      "m": "时间表"
+    },
+    {
+      "pos": "n.",
+      "w": "schedule",
+      "p": "/ˈʃedjuːl/",
+      "m": "日程；时刻表"
+    },
+    {
+      "pos": "n.",
+      "w": "plan",
+      "p": "/plæn/",
+      "m": "计划"
+    },
+    {
+      "pos": "n.",
+      "w": "agenda",
+      "p": "/əˈdʒendə/",
+      "m": "议程"
+    },
+    {
+      "pos": "n.",
+      "w": "calendar",
+      "p": "/ˈkælɪndə/",
+      "m": "日历"
+    },
+    {
+      "pos": "n.",
+      "w": "table",
+      "p": "/ˈteɪbl/",
+      "m": "表格"
+    },
+    {
+      "pos": "n.",
+      "w": "time",
+      "p": "/taɪm/",
+      "m": "时间"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "train timetable",
+      "meaning": "列车时刻表"
+    },
+    {
+      "pattern": "school timetable",
+      "meaning": "学校课程表"
+    },
+    {
+      "pattern": "a revised timetable",
+      "meaning": "调整后的时间表"
+    },
+    {
+      "pattern": "a busy timetable",
+      "meaning": "排得满满的日程"
+    },
+    {
+      "pattern": "on the timetable",
+      "meaning": "在时刻表上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Check the train {{w}} before you leave.",
+      "cn": "走之前看下列车时刻表。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our school {{w}} changes every term.",
+      "cn": "我们学校课程表每学期变一次。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I have a busy {{w}} this week.",
+      "cn": "我这周日程排得很满。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new {{w}} starts next Monday.",
+      "cn": "新时刻表下周一生效。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式用 timetable",
+      "text": "美式说 schedule。",
+      "wrong": "美式也说 timetable",
+      "right": "美式常说 schedule"
+    },
+    {
+      "tip": "时刻表上写什么",
+      "text": "介词用 on。",
+      "wrong": "at the timetable",
+      "right": "on the timetable"
+    },
+    {
+      "tip": "按时刻表发车",
+      "text": "准点说 on time。",
+      "wrong": "The train leaves in timetable.",
+      "right": "The train leaves on time."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "timetable",
+        "时间表",
+        "a school timetable"
+      ],
+      [
+        "schedule",
+        "日程",
+        "a tight schedule"
+      ],
+      [
+        "plan",
+        "计划",
+        "make a plan"
+      ],
+      [
+        "calendar",
+        "日历",
+        "a wall calendar"
+      ],
+      [
+        "agenda",
+        "议程",
+        "the meeting agenda"
+      ]
+    ],
+    "chant": "课程表 timetable，日程 schedule，日历 calendar。"
+  },
+  "fills": [
+    {
+      "sentence": "Check the train ___ before you leave.",
+      "answer": "timetable",
+      "hint": "时刻表"
+    },
+    {
+      "sentence": "Our school ___ changes every term.",
+      "answer": "timetable",
+      "hint": "课程表"
+    },
+    {
+      "sentence": "I have a busy ___ this week.",
+      "answer": "timetable",
+      "hint": "日程"
+    },
+    {
+      "sentence": "The new ___ starts next Monday.",
+      "answer": "timetable",
+      "hint": "时刻表"
+    },
+    {
+      "sentence": "The class is not on the ___.",
+      "answer": "timetable",
+      "hint": "表上"
+    }
+  ],
+  "review": [
+    "复述课表墙贴卡片的画面",
+    "英式 / 美式用词",
+    "on the timetable",
+    "与 schedule 区别"
+  ],
+  "writeSample": "Check the train {{w}} before you leave home."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "worry",
+  "ipaUK": "ˈwʌri",
+  "ipaUS": "ˈwɜːri",
+  "pos": "v./n.",
+  "gloss": "担心 · 忧虑 · 使担忧",
+  "skin": {
+    "name": "担心 · 忧虑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "worry < 古英语 wyrgan（掐住）",
+    "origin": "心里被一件事掐着",
+    "sense": "担心，也指使人担心"
+  },
+  "scene": {
+    "main": "她一只手撑着下巴，眉毛皱起来，眼睛盯着窗玻璃外面，桌上摊着几页纸没看——心里反复想那件没把握的事",
+    "sub": "worry about，形容词是 worried",
+    "template": "worry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "worry",
+      "p": "/ˈwʌri/",
+      "m": "担心"
+    },
+    {
+      "pos": "n.",
+      "w": "worry",
+      "p": "/ˈwʌri/",
+      "m": "忧虑"
+    },
+    {
+      "pos": "adj.",
+      "w": "worried",
+      "p": "/ˈwʌrid/",
+      "m": "担心的"
+    },
+    {
+      "pos": "adj.",
+      "w": "worrying",
+      "p": "/ˈwʌriɪŋ/",
+      "m": "令人担忧的"
+    },
+    {
+      "pos": "v.",
+      "w": "concern",
+      "p": "/kənˈsɜːn/",
+      "m": "涉及；使担心"
+    },
+    {
+      "pos": "n.",
+      "w": "anxiety",
+      "p": "/æŋˈzaɪəti/",
+      "m": "焦虑"
+    },
+    {
+      "pos": "adj.",
+      "w": "calm",
+      "p": "/kɑːm/",
+      "m": "平静的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "worry about",
+      "meaning": "担心"
+    },
+    {
+      "pattern": "a major worry",
+      "meaning": "一大忧虑"
+    },
+    {
+      "pattern": "cause worry",
+      "meaning": "引起担忧"
+    },
+    {
+      "pattern": "financial worries",
+      "meaning": "经济忧虑"
+    },
+    {
+      "pattern": "do not worry",
+      "meaning": "别担心"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}} about the test.",
+      "cn": "别为考试担心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s about her son all the time.",
+      "cn": "她一直为儿子担心。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Money is his biggest {{w}} right now.",
+      "cn": "钱是他眼下最大的忧虑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The news {{w}}ed his parents a lot.",
+      "cn": "这消息让他父母很担心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "担心某事用 worry about",
+      "text": "介词是 about。",
+      "wrong": "worry of it",
+      "right": "worry about it"
+    },
+    {
+      "tip": "worried 描述人",
+      "text": "进行式多表「让人担心」。",
+      "wrong": "I am worrying 表我很担心",
+      "right": "I am worried 表我很担心"
+    },
+    {
+      "tip": "worries 可作名词复数",
+      "text": "many worries。",
+      "wrong": "many worry",
+      "right": "many worries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "worry",
+        "担心",
+        "worry about money"
+      ],
+      [
+        "concern",
+        "关切",
+        "show concern"
+      ],
+      [
+        "anxiety",
+        "焦虑",
+        "deep anxiety"
+      ],
+      [
+        "care",
+        "在乎",
+        "I care about you"
+      ],
+      [
+        "calm",
+        "平静的",
+        "stay calm"
+      ]
+    ],
+    "chant": "担心 worry，形容词 worried，别担心 do not worry。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ about the test.",
+      "answer": "worry",
+      "hint": "担心"
+    },
+    {
+      "sentence": "She ___s about her son all the time.",
+      "answer": "worry",
+      "hint": "担心"
+    },
+    {
+      "sentence": "Money is his biggest ___ right now.",
+      "answer": "worry",
+      "hint": "忧虑"
+    },
+    {
+      "sentence": "The news ___ed his parents a lot.",
+      "answer": "worry",
+      "hint": "使担心"
+    },
+    {
+      "sentence": "Try not to ___ so much about it.",
+      "answer": "worry",
+      "hint": "担心"
+    }
+  ],
+  "review": [
+    "复述撑脸皱眉的画面",
+    "worry about",
+    "worried 描述人",
+    "可作名词"
+  ],
+  "writeSample": "Do not {{w}} about the test, you have studied hard."
+}

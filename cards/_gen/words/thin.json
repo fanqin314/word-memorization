@@ -1,0 +1,210 @@
+{
+  "word": "thin",
+  "ipaUK": "θɪn",
+  "ipaUS": "θɪn",
+  "pos": "adj.",
+  "gloss": "薄的 · 细的 · 瘦的",
+  "skin": {
+    "name": "薄的 · 瘦的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "thin < 古英语 thynne（细）",
+    "origin": "两面贴得很近，没什么肉",
+    "sense": "薄、细、瘦都一个词"
+  },
+  "scene": {
+    "main": "她举起一片切得透光的黄瓜对着窗光看，另一只手按着砧板上那根整瓜——薄得几乎透明的那个状态",
+    "sub": "说人瘦常用 thin，夸人瘦用 slim",
+    "template": "thin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "thin",
+      "p": "/θɪn/",
+      "m": "薄的"
+    },
+    {
+      "pos": "adv.",
+      "w": "thinly",
+      "p": "/ˈθɪnli/",
+      "m": "薄薄地"
+    },
+    {
+      "pos": "n.",
+      "w": "thinness",
+      "p": "/ˈθɪnnəs/",
+      "m": "薄；瘦"
+    },
+    {
+      "pos": "adj.",
+      "w": "thick",
+      "p": "/θɪk/",
+      "m": "厚的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fat",
+      "p": "/fæt/",
+      "m": "胖的"
+    },
+    {
+      "pos": "adj.",
+      "w": "slim",
+      "p": "/slɪm/",
+      "m": "苗条的"
+    },
+    {
+      "pos": "v.",
+      "w": "thin out",
+      "p": "/θɪn aʊt/",
+      "m": "变稀疏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a thin layer",
+      "meaning": "薄薄的一层"
+    },
+    {
+      "pattern": "thin slices",
+      "meaning": "薄片"
+    },
+    {
+      "pattern": "thin air",
+      "meaning": "稀薄的空气"
+    },
+    {
+      "pattern": "thin out",
+      "meaning": "变稀疏；疏除"
+    },
+    {
+      "pattern": "thin ice",
+      "meaning": "薄冰"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Cut the meat into {{w}} slices.",
+      "cn": "把肉切成薄片。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} layer of dust covered the desk.",
+      "cn": "桌上落了薄薄一层灰。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The ice on the river is too {{w}} to walk on.",
+      "cn": "河上的冰太薄，走不得。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He looked tired and much {{w}}ner than before.",
+      "cn": "他一脸疲惫，比以前瘦多了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "thin 与 slim 感情色彩不同",
+      "text": "slim 带赞美。",
+      "wrong": "You look slim today. 表嫌人瘦",
+      "right": "You look slim today. 表夸人"
+    },
+    {
+      "tip": "thin 也能作动词",
+      "text": "thin out 是变稀。",
+      "wrong": "thin out 表变胖",
+      "right": "thin out 表变稀"
+    },
+    {
+      "tip": "反义分两种",
+      "text": "薄对 thick，瘦对 fat。",
+      "wrong": "thin 反义只有 fat",
+      "right": "thin 的反义是 thick 或 fat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thin",
+        "薄的；瘦的",
+        "thin ice"
+      ],
+      [
+        "slim",
+        "苗条的",
+        "a slim figure"
+      ],
+      [
+        "skinny",
+        "瘦得皮包骨",
+        "skinny arms"
+      ],
+      [
+        "lean",
+        "精瘦的",
+        "lean meat"
+      ],
+      [
+        "thick",
+        "厚的",
+        "a thick book"
+      ]
+    ],
+    "chant": "薄的 thin，瘦的 thin，苗条的 slim。"
+  },
+  "fills": [
+    {
+      "sentence": "Cut the meat into ___ slices.",
+      "answer": "thin",
+      "hint": "薄"
+    },
+    {
+      "sentence": "A ___ layer of dust covered the desk.",
+      "answer": "thin",
+      "hint": "薄薄一层"
+    },
+    {
+      "sentence": "The ice is too ___ to walk on.",
+      "answer": "thin",
+      "hint": "薄"
+    },
+    {
+      "sentence": "He looked much ___ner than before.",
+      "answer": "thin",
+      "hint": "瘦"
+    },
+    {
+      "sentence": "The mountain air is very ___.",
+      "answer": "thin",
+      "hint": "稀薄"
+    }
+  ],
+  "review": [
+    "复述对光看黄瓜片的画面",
+    "thin / slim 感情色彩",
+    "反义 thick 与 fat",
+    "thin out"
+  ],
+  "writeSample": "Cut the meat into {{w}} slices, please."
+}

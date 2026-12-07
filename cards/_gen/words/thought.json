@@ -1,0 +1,210 @@
+{
+  "word": "thought",
+  "ipaUK": "θɔːt",
+  "ipaUS": "θɔːt",
+  "pos": "n./v.",
+  "gloss": "想法 · 思考 · 想（过去式）",
+  "skin": {
+    "name": "想法 · 思考",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "thought = think 的名词与过去式",
+    "origin": "脑子里转着的那句话",
+    "sense": "具体念头可数，思考不可数"
+  },
+  "scene": {
+    "main": "她站在蓝门前，手搭在门把上没推，头顶浮出一个气泡，里面是一只钟和一轮太阳——脑子里正转着的那件事",
+    "sub": "thought 也是 think 的过去式",
+    "template": "thought",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想法"
+    },
+    {
+      "pos": "v.",
+      "w": "think",
+      "p": "/θɪŋk/",
+      "m": "想"
+    },
+    {
+      "pos": "n.",
+      "w": "thinker",
+      "p": "/ˈθɪŋkə/",
+      "m": "思想家"
+    },
+    {
+      "pos": "adj.",
+      "w": "thoughtful",
+      "p": "/ˈθɔːtfl/",
+      "m": "体贴的；深思的"
+    },
+    {
+      "pos": "adj.",
+      "w": "thoughtless",
+      "p": "/ˈθɔːtləs/",
+      "m": "欠考虑的"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    },
+    {
+      "pos": "n.",
+      "w": "mind",
+      "p": "/maɪnd/",
+      "m": "头脑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "give it some thought",
+      "meaning": "仔细考虑一下"
+    },
+    {
+      "pattern": "deep in thought",
+      "meaning": "陷入沉思"
+    },
+    {
+      "pattern": "a sudden thought",
+      "meaning": "突然冒出的念头"
+    },
+    {
+      "pattern": "food for thought",
+      "meaning": "引人深思的东西"
+    },
+    {
+      "pattern": "on second thoughts",
+      "meaning": "转念一想"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Give it some {{w}} before you decide.",
+      "cn": "决定前先想一想。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sat by the window, deep in {{w}}.",
+      "cn": "他坐在窗边陷入沉思。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The book gave me a lot of food for {{w}}.",
+      "cn": "这本书给了我很多思考。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} you were still in Beijing.",
+      "cn": "我以为你还在北京。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "thought 是 think 的过去式",
+      "text": "时态看语境。",
+      "wrong": "I thought about it 表现在想",
+      "right": "I thought about it 表过去想"
+    },
+    {
+      "tip": "具体念头可数",
+      "text": "一个念头用 a。",
+      "wrong": "an interesting thoughts",
+      "right": "an interesting thought"
+    },
+    {
+      "tip": "food for thought 不是食物",
+      "text": "是个比喻。",
+      "wrong": "food for thought 表食物",
+      "right": "food for thought 表引人深思"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "thought",
+        "想法",
+        "a sudden thought"
+      ],
+      [
+        "idea",
+        "主意",
+        "a good idea"
+      ],
+      [
+        "thinking",
+        "思路",
+        "clear thinking"
+      ],
+      [
+        "mind",
+        "头脑",
+        "make up your mind"
+      ],
+      [
+        "consider",
+        "考虑",
+        "consider the plan"
+      ]
+    ],
+    "chant": "想是 think，想过是 thought，想出来的东西也是 thought。"
+  },
+  "fills": [
+    {
+      "sentence": "Give it some ___ before you decide.",
+      "answer": "thought",
+      "hint": "考虑"
+    },
+    {
+      "sentence": "He sat by the window, deep in ___.",
+      "answer": "thought",
+      "hint": "沉思"
+    },
+    {
+      "sentence": "The book gave me a lot of food for ___.",
+      "answer": "thought",
+      "hint": "思考"
+    },
+    {
+      "sentence": "I ___ you were still in Beijing.",
+      "answer": "thought",
+      "hint": "以为"
+    },
+    {
+      "sentence": "A sudden ___ crossed my mind.",
+      "answer": "thought",
+      "hint": "念头"
+    }
+  ],
+  "review": [
+    "复述门前气泡的画面",
+    "thought 是过去式",
+    "可数 / 不可数",
+    "food for thought"
+  ],
+  "writeSample": "Give it some {{w}} before you decide."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "unhappy",
+  "ipaUK": "ʌnˈhæpi",
+  "ipaUS": "ʌnˈhæpi",
+  "pos": "adj.",
+  "gloss": "不快乐的 · 不满意的",
+  "skin": {
+    "name": "不快乐的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "unhappy = un（不）+ happy（快乐）",
+    "origin": "心里那块堵着",
+    "sense": "不开心，也表示不满意"
+  },
+  "scene": {
+    "main": "她抱着膝盖坐在窗边的篮子上，脸贴着手背看窗外的雨，半天不动——心里堵着一块、笑不出来",
+    "sub": "be unhappy with 是对……不满意",
+    "template": "unhappy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "unhappy",
+      "p": "/ʌnˈhæpi/",
+      "m": "不快乐的"
+    },
+    {
+      "pos": "adj.",
+      "w": "happy",
+      "p": "/ˈhæpi/",
+      "m": "快乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "happiness",
+      "p": "/ˈhæpinəs/",
+      "m": "幸福"
+    },
+    {
+      "pos": "n.",
+      "w": "unhappiness",
+      "p": "/ʌnˈhæpinəs/",
+      "m": "不快"
+    },
+    {
+      "pos": "adv.",
+      "w": "unhappily",
+      "p": "/ʌnˈhæpili/",
+      "m": "不快地"
+    },
+    {
+      "pos": "adj.",
+      "w": "sad",
+      "p": "/sæd/",
+      "m": "难过的"
+    },
+    {
+      "pos": "adj.",
+      "w": "miserable",
+      "p": "/ˈmɪzrəbl/",
+      "m": "痛苦的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel unhappy",
+      "meaning": "感到不快乐"
+    },
+    {
+      "pattern": "unhappy with the service",
+      "meaning": "对服务不满意"
+    },
+    {
+      "pattern": "an unhappy childhood",
+      "meaning": "不快乐的童年"
+    },
+    {
+      "pattern": "unhappy about",
+      "meaning": "对……不满"
+    },
+    {
+      "pattern": "look unhappy",
+      "meaning": "看起来不高兴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She looked {{w}} after the exam.",
+      "cn": "考完她看着不开心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many customers were {{w}} with the new policy.",
+      "cn": "很多顾客对新政策不满意。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He had an {{w}} childhood in the countryside.",
+      "cn": "他在乡下度过了不快乐的童年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not make your parents {{w}} about your study.",
+      "cn": "别让父母为你的学习不痛快。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "unhappy with 表不满意",
+      "text": "不只是不开心。",
+      "wrong": "unhappy with 表开心",
+      "right": "unhappy with 表对……不满意"
+    },
+    {
+      "tip": "反义是 happy",
+      "text": "不是 sad。",
+      "wrong": "unhappy 反义是 sad",
+      "right": "unhappy 反义是 happy"
+    },
+    {
+      "tip": "y 变 i 加 ly",
+      "text": "不写成 unhappyly。",
+      "wrong": "unhappyly",
+      "right": "unhappily"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "unhappy",
+        "不快乐的",
+        "feel unhappy"
+      ],
+      [
+        "sad",
+        "难过的",
+        "a sad story"
+      ],
+      [
+        "miserable",
+        "痛苦的",
+        "a miserable day"
+      ],
+      [
+        "upset",
+        "心烦的",
+        "look upset"
+      ],
+      [
+        "happy",
+        "快乐的",
+        "a happy child"
+      ]
+    ],
+    "chant": "不快乐 unhappy，难过 sad，心烦 upset。"
+  },
+  "fills": [
+    {
+      "sentence": "She looked ___ after the exam.",
+      "answer": "unhappy",
+      "hint": "不开心"
+    },
+    {
+      "sentence": "Many customers were ___ with the new policy.",
+      "answer": "unhappy",
+      "hint": "不满意"
+    },
+    {
+      "sentence": "He had an ___ childhood in the countryside.",
+      "answer": "unhappy",
+      "hint": "不快乐的"
+    },
+    {
+      "sentence": "Do not make your parents ___ about it.",
+      "answer": "unhappy",
+      "hint": "不痛快"
+    },
+    {
+      "sentence": "He was clearly ___ with the answer.",
+      "answer": "unhappy",
+      "hint": "不满意"
+    }
+  ],
+  "review": [
+    "复述窗边抱膝的画面",
+    "unhappy with 不满意",
+    "反义 happy",
+    "副词 unhappily"
+  ],
+  "writeSample": "She looked {{w}} after the exam, so I spoke to her."
+}

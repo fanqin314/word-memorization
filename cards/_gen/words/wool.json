@@ -1,0 +1,210 @@
+{
+  "word": "wool",
+  "ipaUK": "wʊl",
+  "ipaUS": "wʊl",
+  "pos": "n.",
+  "gloss": "羊毛 · 毛线 · 毛料",
+  "skin": {
+    "name": "羊毛 · 毛线",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "wool < 古英语 wull（羊毛）",
+    "origin": "羊身上剪下来的那层",
+    "sense": "毛线、毛料都从这来"
+  },
+  "scene": {
+    "main": "白绵羊站在草坡上，脚边两只柳条筐，一筐是剪下的毛团，一筐是彩色的线球——羊身上剪下来能织的那层",
+    "sub": "不可数，一团毛线 a ball of wool",
+    "template": "wool",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wool",
+      "p": "/wʊl/",
+      "m": "羊毛"
+    },
+    {
+      "pos": "adj.",
+      "w": "woollen",
+      "p": "/ˈwʊlən/",
+      "m": "羊毛的"
+    },
+    {
+      "pos": "adj.",
+      "w": "woolly",
+      "p": "/ˈwʊli/",
+      "m": "毛茸茸的"
+    },
+    {
+      "pos": "n.",
+      "w": "sheep",
+      "p": "/ʃiːp/",
+      "m": "羊"
+    },
+    {
+      "pos": "n.",
+      "w": "yarn",
+      "p": "/jɑːn/",
+      "m": "纱线"
+    },
+    {
+      "pos": "n.",
+      "w": "sweater",
+      "p": "/ˈswetə/",
+      "m": "毛衣"
+    },
+    {
+      "pos": "n.",
+      "w": "cotton",
+      "p": "/ˈkɒtn/",
+      "m": "棉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pure wool",
+      "meaning": "纯羊毛"
+    },
+    {
+      "pattern": "a ball of wool",
+      "meaning": "一团毛线"
+    },
+    {
+      "pattern": "wool blanket",
+      "meaning": "羊毛毯"
+    },
+    {
+      "pattern": "wool production",
+      "meaning": "羊毛生产"
+    },
+    {
+      "pattern": "a wool coat",
+      "meaning": "毛料大衣"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This sweater is made of {{w}}.",
+      "cn": "这件毛衣是羊毛的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought two balls of {{w}} for the scarf.",
+      "cn": "她买了两团毛线织围巾。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} keeps you warm in winter.",
+      "cn": "冬天羊毛能保暖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sheep are cut for {{w}} every spring.",
+      "cn": "每年春天给羊剪毛。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "wool 不可数",
+      "text": "要数说 a ball of wool。",
+      "wrong": "two wools 表两团毛线",
+      "right": "two balls of wool"
+    },
+    {
+      "tip": "形容词是 woollen",
+      "text": "表材质用它。",
+      "wrong": "wool 的形容词是 wooly",
+      "right": "wool 的形容词是 woollen"
+    },
+    {
+      "tip": "wool 指羊毛",
+      "text": "毛衣是 sweater。",
+      "wrong": "wool 表毛衣",
+      "right": "wool 表羊毛"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wool",
+        "羊毛",
+        "a wool sweater"
+      ],
+      [
+        "cotton",
+        "棉",
+        "a cotton shirt"
+      ],
+      [
+        "silk",
+        "丝绸",
+        "a silk dress"
+      ],
+      [
+        "yarn",
+        "纱线",
+        "a ball of yarn"
+      ],
+      [
+        "sheep",
+        "羊",
+        "a flock of sheep"
+      ]
+    ],
+    "chant": "羊毛 wool，棉 cotton，丝 silk。"
+  },
+  "fills": [
+    {
+      "sentence": "This sweater is made of ___.",
+      "answer": "wool",
+      "hint": "羊毛"
+    },
+    {
+      "sentence": "She bought two balls of ___ for the scarf.",
+      "answer": "wool",
+      "hint": "毛线"
+    },
+    {
+      "sentence": "___ keeps you warm in winter.",
+      "answer": "Wool",
+      "hint": "羊毛"
+    },
+    {
+      "sentence": "The sheep are cut for ___ every spring.",
+      "answer": "wool",
+      "hint": "羊毛"
+    },
+    {
+      "sentence": "He wore a thick ___ coat.",
+      "answer": "wool",
+      "hint": "毛料"
+    }
+  ],
+  "review": [
+    "复述绵羊与毛线筐的画面",
+    "不可数，a ball of wool",
+    "woollen 是形容词",
+    "与 cotton 对比"
+  ],
+  "writeSample": "This sweater is made of pure {{w}} from the north."
+}

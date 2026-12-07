@@ -1,0 +1,210 @@
+{
+  "word": "wood",
+  "ipaUK": "wʊd",
+  "ipaUS": "wʊd",
+  "pos": "n.",
+  "gloss": "木材 · 木头 · 树林",
+  "skin": {
+    "name": "木材 · 树林",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "wood < 古英语 widu（树）",
+    "origin": "树干里那层硬的",
+    "sense": "木材，也指一小片树林"
+  },
+  "scene": {
+    "main": "他弯腰推着刨子在木板上走，木花一卷卷翻下来，台边堆着锯好的料——树上取下来能锯能钉的料",
+    "sub": "木材不可数，树林说 the woods",
+    "template": "wood",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "木材；树林"
+    },
+    {
+      "pos": "adj.",
+      "w": "wooden",
+      "p": "/ˈwʊdn/",
+      "m": "木制的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wooded",
+      "p": "/ˈwʊdɪd/",
+      "m": "长满树的"
+    },
+    {
+      "pos": "n.",
+      "w": "woodland",
+      "p": "/ˈwʊdlənd/",
+      "m": "林地"
+    },
+    {
+      "pos": "n.",
+      "w": "timber",
+      "p": "/ˈtɪmbə/",
+      "m": "木材"
+    },
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    },
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "木板"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "solid wood",
+      "meaning": "实木"
+    },
+    {
+      "pattern": "wood carving",
+      "meaning": "木雕"
+    },
+    {
+      "pattern": "a piece of wood",
+      "meaning": "一块木头"
+    },
+    {
+      "pattern": "walk in the woods",
+      "meaning": "在树林里散步"
+    },
+    {
+      "pattern": "made of wood",
+      "meaning": "木头做的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This table is made of {{w}}.",
+      "cn": "这张桌子是木头的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} into small pieces.",
+      "cn": "他把木头劈成小块。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We walked through the {{w}}s after lunch.",
+      "cn": "午饭后我们在树林里散步。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old house was built of {{w}} and stone.",
+      "cn": "这座老房子是木石结构的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "木材不可数",
+      "text": "要数得说 pieces of wood。",
+      "wrong": "two woods 表两块木头",
+      "right": "two pieces of wood"
+    },
+    {
+      "tip": "树林用复数 the woods",
+      "text": "固定说法。",
+      "wrong": "in the wood 表树林里",
+      "right": "in the woods 表树林里"
+    },
+    {
+      "tip": "wood 与 would 同音",
+      "text": "一个是木头一个是「将」。",
+      "wrong": "wood 表将",
+      "right": "would 表将"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "wood",
+        "木材",
+        "a piece of wood"
+      ],
+      [
+        "wooden",
+        "木制的",
+        "a wooden box"
+      ],
+      [
+        "timber",
+        "木材（建材）",
+        "timber trade"
+      ],
+      [
+        "forest",
+        "森林",
+        "a pine forest"
+      ],
+      [
+        "tree",
+        "树",
+        "a tall tree"
+      ]
+    ],
+    "chant": "木材 wood，木制的 wooden，森林 forest。"
+  },
+  "fills": [
+    {
+      "sentence": "This table is made of ___.",
+      "answer": "wood",
+      "hint": "木头"
+    },
+    {
+      "sentence": "He cut the ___ into small pieces.",
+      "answer": "wood",
+      "hint": "木头"
+    },
+    {
+      "sentence": "We walked through the ___s after lunch.",
+      "answer": "wood",
+      "hint": "树林"
+    },
+    {
+      "sentence": "The house was built of ___ and stone.",
+      "answer": "wood",
+      "hint": "木材"
+    },
+    {
+      "sentence": "She put two pieces of ___ on the fire.",
+      "answer": "wood",
+      "hint": "木柴"
+    }
+  ],
+  "review": [
+    "复述刨木板的画面",
+    "木材不可数",
+    "the woods 是树林",
+    "wooden 是形容词"
+  ],
+  "writeSample": "This table is made of {{w}} from my grandfather."
+}
