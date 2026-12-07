@@ -381,7 +381,7 @@ $payload = [ordered]@{
   artCss = $artCss
   mst = $mst
 }
-$json = $payload | ConvertTo-Json -Depth 20
+$json = $payload | ConvertTo-Json -Depth 20 -Compress
 $js = "/* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */`nwindow.WORDS_DATA = " + $json + ";`n"
 
 # 归一化：把 generated 时间戳替换成空值，用于比较「除时间戳外」的内容

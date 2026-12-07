@@ -3006,7 +3006,20 @@ function reviewDone(word){
 /* 待复习：已经开始打卡但还没走完四轮，且尚未标记为已掌握 */
 function isDue(word){ const n = reviewDone(word); return n > 0 && n < REVIEW_DAYS.length && rec(word).mastery !== 2; }
 
-const chipsPref = localStorage.getItem('wc_chips_user');
+/* 其它标签页改了学习记录 / 打卡时同步本页，避免两个标签页互相覆盖 */
+window.addEventListener('storage', (e) => {
+  const key = e.key || '';
+  const isStore = e.key === STORE_KEY || e.key === null;
+  const isReview = key.length > REVIEW_SUFFIX.length && key.slice(-REVIEW_SUFFIX.length) === REVIEW_SUFFIX;
+  if(!isStore && !isReview) return;
+  if(isStore) store = load();
+  reviewCache = null;
+  render(false);
+  if(currentWord) syncDrawerActions();
+});
+
+let chipsPref = null;
+try{ chipsPref = localStorage.getItem('wc_chips_user'); }catch(e){}
 const state = {
   q:'', sort:'az', layout:'comfort', root:'all', mastery:'all',
   // 1280 以下默认折叠词根筛选；用户手动点过就以他的选择为准
@@ -3252,11 +3265,20 @@ function updateScrollSpy(){
   for(const s of secs){ if(s.getBoundingClientRect().top <= 150) cur = s.dataset.root; }
   nav.querySelectorAll('[data-jump]').forEach(b => b.classList.toggle('on', b.dataset.jump === cur));
 }
-window.addEventListener('scroll', () => { if(isGroup()) updateScrollSpy(); }, { passive:true });
+/* 滚动事件每帧最多处理一次，避免一帧内多次布局读取 */
+let spyTick = 0;
+function queueScrollSpy(){
+  if(spyTick) return;
+  spyTick = requestAnimationFrame(() => {
+    spyTick = 0;
+    if(isGroup()) updateScrollSpy();
+  });
+}
+window.addEventListener('scroll', queueScrollSpy, { passive:true });
 // 宽屏下主区是独立滚动容器，导航高亮要跟着它走
 const mainBody = document.querySelector('.main-body');
-if(mainBody) mainBody.addEventListener('scroll', () => { if(isGroup()) updateScrollSpy(); }, { passive:true });
-window.addEventListener('resize', () => { if(isGroup()) updateScrollSpy(); });
+if(mainBody) mainBody.addEventListener('scroll', queueScrollSpy, { passive:true });
+window.addEventListener('resize', queueScrollSpy);
 
 /* ============================================================
    预览抽屉
@@ -3488,12 +3510,14 @@ document.getElementById('rootChips').addEventListener('click', (e) => {
 });
 document.getElementById('chipsToggle').addEventListener('click', () => {
   state.chipsCollapsed = !state.chipsCollapsed;
-  localStorage.setItem('wc_chips_user', state.chipsCollapsed ? '1' : '0');
+  try{ localStorage.setItem('wc_chips_user', state.chipsCollapsed ? '1' : '0'); }catch(e){}
   document.getElementById('chipsWrap').classList.toggle('collapsed', state.chipsCollapsed);
 });
 /* 未手动设置过时，跟随视口宽度自动折叠/展开 */
 window.addEventListener('resize', () => {
-  if(localStorage.getItem('wc_chips_user')) return;
+  let saved = null;
+  try{ saved = localStorage.getItem('wc_chips_user'); }catch(e){}
+  if(saved) return;
   const collapsed = window.matchMedia('(max-width:1280px)').matches;
   if(collapsed === state.chipsCollapsed) return;
   state.chipsCollapsed = collapsed;
@@ -4766,8 +4790,13 @@ window.addEventListener('resize', () => {
   if(!btn || !col) return;
   const scroller = () => (col.scrollHeight > col.clientHeight + 1 ? col : document.scrollingElement || document.documentElement);
   const sync = () => btn.classList.toggle('show', scroller().scrollTop > 240);
-  col.addEventListener('scroll', sync, {passive:true});
-  window.addEventListener('scroll', sync, {passive:true});
+  let topTick = 0;
+  const queueSync = () => {
+    if(topTick) return;
+    topTick = requestAnimationFrame(() => { topTick = 0; sync(); });
+  };
+  col.addEventListener('scroll', queueSync, {passive:true});
+  window.addEventListener('scroll', queueSync, {passive:true});
   window.addEventListener('resize', sync, {passive:true});
   btn.addEventListener('click', () => {
     scroller().scrollTo({ top:0, behavior:'smooth' });

@@ -22,11 +22,26 @@
   /* ---------- 阅读进度条 ---------- */
   var progressBar = document.getElementById('progressBar');
   if (progressBar) {
-    window.addEventListener('scroll', function () {
+    var progressMax = 1, progressTick = 0;
+    var measureProgress = function () {
       var h = document.documentElement;
-      var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
-      progressBar.style.width = (scrolled * 100) + '%';
-    }, { passive: true });
+      progressMax = Math.max(1, h.scrollHeight - h.clientHeight);
+    };
+    var paintProgress = function () {
+      progressTick = 0;
+      var h = document.documentElement;
+      progressBar.style.width = Math.min(100, h.scrollTop / progressMax * 100) + '%';
+    };
+    var queueProgress = function () {
+      if (progressTick) return;
+      progressTick = requestAnimationFrame(paintProgress);
+    };
+    measureProgress();
+    paintProgress();
+    window.addEventListener('scroll', queueProgress, { passive: true });
+    /* 图片 / 字体加载完高度会变，重新量一次；不每次滚动都读 scrollHeight */
+    window.addEventListener('resize', measureProgress, { passive: true });
+    window.addEventListener('load', measureProgress);
   }
 
   /* ---------- 分段入场 ---------- */
@@ -73,10 +88,20 @@
       reviewObserver.observe(reviewGridEl);
     }
   } else {
+    /* 没有 IntersectionObserver 的旧浏览器：用短间隔依次点亮，保留分段入场 */
+    var seq = 0;
+    var later = function (fn) {
+      var delay = Math.min(seq++, 14) * 70;
+      setTimeout(fn, delay);
+    };
     document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale')
-      .forEach(function (el) { el.classList.add('visible'); });
-    document.querySelectorAll('.compare-table tbody tr').forEach(function (r) { r.classList.add('row-visible'); });
-    document.querySelectorAll('.review-day').forEach(function (d) { d.classList.add('day-visible'); });
+      .forEach(function (el) { later(function () { el.classList.add('visible'); }); });
+    document.querySelectorAll('.compare-table tbody tr').forEach(function (r) {
+      later(function () { r.classList.add('row-visible'); });
+    });
+    document.querySelectorAll('.review-day').forEach(function (d) {
+      later(function () { d.classList.add('day-visible'); });
+    });
   }
 
   /* ---------- 填空：点击显示 / 回弹 ---------- */
@@ -141,16 +166,21 @@
   var mySentence = document.getElementById('mySentence');
   if (mySentence) {
     var savedMsg = document.getElementById('savedMsg');
-    var saved = localStorage.getItem(SENTENCE_KEY);
+    var saved = '';
+    try { saved = localStorage.getItem(SENTENCE_KEY) || ''; } catch (e) {}
     if (saved) mySentence.value = saved;
 
     var saveBtn = document.getElementById('saveBtn');
     if (saveBtn) {
       saveBtn.addEventListener('click', function () {
-        localStorage.setItem(SENTENCE_KEY, mySentence.value);
-        if (savedMsg) {
-          savedMsg.classList.add('show');
-          setTimeout(function () { savedMsg.classList.remove('show'); }, 1800);
+        try {
+          localStorage.setItem(SENTENCE_KEY, mySentence.value);
+          if (savedMsg) {
+            savedMsg.classList.add('show');
+            setTimeout(function () { savedMsg.classList.remove('show'); }, 1800);
+          }
+        } catch (e) {
+          alert('本机存储不可用，造句没有保存');
         }
       });
     }
@@ -158,7 +188,7 @@
     if (clearBtn) {
       clearBtn.addEventListener('click', function () {
         mySentence.value = '';
-        localStorage.removeItem(SENTENCE_KEY);
+        try { localStorage.removeItem(SENTENCE_KEY); } catch (e) {}
       });
     }
   }
@@ -174,7 +204,14 @@
     day.addEventListener('click', function () {
       day.classList.toggle('done');
       reviewState[key] = day.classList.contains('done');
-      localStorage.setItem(REVIEW_KEY, JSON.stringify(reviewState));
+      try {
+        localStorage.setItem(REVIEW_KEY, JSON.stringify(reviewState));
+      } catch (e) {
+        /* 存不下就回退，避免界面显示已打卡但记录没有写进去 */
+        day.classList.toggle('done');
+        reviewState[key] = !reviewState[key];
+        alert('本机存储不可用，打卡没有保存');
+      }
     });
   });
 })();
