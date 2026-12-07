@@ -1,0 +1,210 @@
+{
+  "word": "pound",
+  "ipaUK": "paʊnd",
+  "ipaUS": "paʊnd",
+  "pos": "n.",
+  "gloss": "磅 · 英镑",
+  "skin": {
+    "name": "磅 · 英镑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "pound < 拉丁 pondus（重量）",
+    "origin": "秤上称出来的那份重",
+    "sense": "英国的钱也叫它"
+  },
+  "scene": {
+    "main": "摊主把一袋刚挑好的红苹果递过来，果堆旁摆着纸箱，买的人伸手接——论重量卖东西时，秤上跳的那个单位",
+    "sub": "英国的钱也叫 pound",
+    "template": "pound",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pound",
+      "p": "/paʊnd/",
+      "m": "磅；英镑"
+    },
+    {
+      "pos": "v.",
+      "w": "pound",
+      "p": "/paʊnd/",
+      "m": "猛敲；怦怦跳"
+    },
+    {
+      "pos": "n.",
+      "w": "kilo",
+      "p": "/ˈkiːləʊ/",
+      "m": "公斤"
+    },
+    {
+      "pos": "n.",
+      "w": "weight",
+      "p": "/weɪt/",
+      "m": "重量"
+    },
+    {
+      "pos": "n.",
+      "w": "scale",
+      "p": "/skeɪl/",
+      "m": "秤"
+    },
+    {
+      "pos": "n.",
+      "w": "penny",
+      "p": "/ˈpeni/",
+      "m": "便士"
+    },
+    {
+      "pos": "adj.",
+      "w": "heavy",
+      "p": "/ˈhevi/",
+      "m": "重的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the British pound",
+      "meaning": "英镑"
+    },
+    {
+      "pattern": "a pound of butter",
+      "meaning": "一磅黄油"
+    },
+    {
+      "pattern": "pound on the door",
+      "meaning": "猛敲门"
+    },
+    {
+      "pattern": "a pounding heart",
+      "meaning": "心怦怦直跳"
+    },
+    {
+      "pattern": "five pounds",
+      "meaning": "五英镑；五磅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ticket costs twenty {{w}}s.",
+      "cn": "这张票二十英镑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a {{w}} of tomatoes.",
+      "cn": "她买了一磅西红柿。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed on the door until someone opened.",
+      "cn": "他一直捶门直到有人开。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My heart was {{w}}ing after the run.",
+      "cn": "跑完我心怦怦直跳。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 pounds",
+      "text": "直接加 s。",
+      "wrong": "two poundes",
+      "right": "two pounds"
+    },
+    {
+      "tip": "一磅约 0.45 公斤",
+      "text": "不是一公斤。",
+      "wrong": "A pound is a kilo.",
+      "right": "A pound is about 0.45 kg."
+    },
+    {
+      "tip": "\"捶门\"是 pound on the door",
+      "text": "加 on。",
+      "wrong": "pound the door",
+      "right": "pound on the door"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pound",
+        "磅；英镑",
+        "two pounds"
+      ],
+      [
+        "kilo",
+        "公斤",
+        "two kilos"
+      ],
+      [
+        "penny",
+        "便士",
+        "fifty pence"
+      ],
+      [
+        "weight",
+        "重量",
+        "the weight of it"
+      ],
+      [
+        "scale",
+        "秤",
+        "on the scale"
+      ]
+    ],
+    "chant": "重量 pound，钱也 pound，一镑一百便士。"
+  },
+  "fills": [
+    {
+      "sentence": "The ticket costs twenty ___s.",
+      "answer": "pound",
+      "hint": "英镑"
+    },
+    {
+      "sentence": "She bought a ___ of tomatoes.",
+      "answer": "pound",
+      "hint": "磅"
+    },
+    {
+      "sentence": "He ___ed on the door until someone opened.",
+      "answer": "pound",
+      "hint": "捶"
+    },
+    {
+      "sentence": "My heart was ___ing after the run.",
+      "answer": "pound",
+      "hint": "怦怦跳"
+    },
+    {
+      "sentence": "It weighs about a ___ and a half.",
+      "answer": "pound",
+      "hint": "磅"
+    }
+  ],
+  "review": [
+    "复述递苹果的画面",
+    "两义：重量/钱",
+    "复数 pounds",
+    "与 penny 关系"
+  ],
+  "writeSample": "The ticket costs twenty {{w}}s."
+}

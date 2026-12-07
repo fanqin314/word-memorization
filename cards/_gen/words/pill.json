@@ -1,0 +1,210 @@
+{
+  "word": "pill",
+  "ipaUK": "pɪl",
+  "ipaUS": "pɪl",
+  "pos": "n.",
+  "gloss": "药丸 · 药片",
+  "skin": {
+    "name": "药丸 · 药片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pill < 拉丁 pilula（小球）",
+    "origin": "压成药片的一小粒",
+    "sense": "吞下去就完事"
+  },
+  "scene": {
+    "main": "她掌心托着一颗白色小药片，另一只手端着水杯——吞下去就完事的那种药",
+    "sub": "take a pill 是服药",
+    "template": "pill",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pill",
+      "p": "/pɪl/",
+      "m": "药丸；药片"
+    },
+    {
+      "pos": "n.",
+      "w": "medicine",
+      "p": "/ˈmedsn/",
+      "m": "药（总称）"
+    },
+    {
+      "pos": "n.",
+      "w": "tablet",
+      "p": "/ˈtæblət/",
+      "m": "药片"
+    },
+    {
+      "pos": "n.",
+      "w": "capsule",
+      "p": "/ˈkæpsjuːl/",
+      "m": "胶囊"
+    },
+    {
+      "pos": "n.",
+      "w": "dose",
+      "p": "/dəʊs/",
+      "m": "一剂"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə/",
+      "m": "医生"
+    },
+    {
+      "pos": "n.",
+      "w": "painkiller",
+      "p": "/ˈpeɪnkɪlə/",
+      "m": "止痛药"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a pill",
+      "meaning": "服药"
+    },
+    {
+      "pattern": "swallow a pill",
+      "meaning": "吞药片"
+    },
+    {
+      "pattern": "a vitamin pill",
+      "meaning": "维生素片"
+    },
+    {
+      "pattern": "sleeping pills",
+      "meaning": "安眠药"
+    },
+    {
+      "pattern": "the pill",
+      "meaning": "口服避孕药"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take one {{w}} after each meal.",
+      "cn": "每餐后服一片。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He swallowed the {{w}} with a glass of water.",
+      "cn": "他就着一杯水把药片吞了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "These {{w}}s help you sleep.",
+      "cn": "这些药片能帮你入睡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She forgot to take her {{w}} this morning.",
+      "cn": "她早上忘了吃药。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "吃药是 take a pill",
+      "text": "不用 eat。",
+      "wrong": "eat a pill",
+      "right": "take a pill"
+    },
+    {
+      "tip": "medicine 常不可数",
+      "text": "pill 可数。",
+      "wrong": "take a medicine",
+      "right": "take medicine"
+    },
+    {
+      "tip": "复数 pills",
+      "text": "直接加 s。",
+      "wrong": "pilles",
+      "right": "pills"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pill",
+        "药片",
+        "take a pill"
+      ],
+      [
+        "medicine",
+        "药（总称）",
+        "take medicine"
+      ],
+      [
+        "tablet",
+        "药片",
+        "two tablets a day"
+      ],
+      [
+        "capsule",
+        "胶囊",
+        "a fish oil capsule"
+      ],
+      [
+        "dose",
+        "一剂",
+        "the right dose"
+      ]
+    ],
+    "chant": "药片 pill，药水 medicine，一次的量 dose。"
+  },
+  "fills": [
+    {
+      "sentence": "Take one ___ after each meal.",
+      "answer": "pill",
+      "hint": "药片"
+    },
+    {
+      "sentence": "He swallowed the ___ with water.",
+      "answer": "pill",
+      "hint": "药片"
+    },
+    {
+      "sentence": "These ___s help you sleep.",
+      "answer": "pill",
+      "hint": "药片"
+    },
+    {
+      "sentence": "She forgot to take her ___ this morning.",
+      "answer": "pill",
+      "hint": "药"
+    },
+    {
+      "sentence": "Do not eat the ___ with juice.",
+      "answer": "pill",
+      "hint": "药片"
+    }
+  ],
+  "review": [
+    "复述掌心药片的画面",
+    "take a pill",
+    "medicine 不可数",
+    "the pill 特指"
+  ],
+  "writeSample": "Take one {{w}} after each meal."
+}

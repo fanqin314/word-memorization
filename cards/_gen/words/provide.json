@@ -1,0 +1,210 @@
+{
+  "word": "provide",
+  "ipaUK": "prəˈvaɪd",
+  "ipaUS": "prəˈvaɪd",
+  "pos": "v.",
+  "gloss": "提供 · 供养",
+  "skin": {
+    "name": "提供",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "provide < pro（向前）+ videre（看）",
+    "origin": "提前看见需要",
+    "sense": "把缺的东西给出去"
+  },
+  "scene": {
+    "main": "她把一条毯子抖开，双手递到坐着的老人肩上，顺手替他压了压边——看见别人缺什么，就把它给出去",
+    "sub": "provide sb with sth",
+    "template": "provide",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "provide",
+      "p": "/prəˈvaɪd/",
+      "m": "提供"
+    },
+    {
+      "pos": "n.",
+      "w": "provider",
+      "p": "/prəˈvaɪdə/",
+      "m": "提供者"
+    },
+    {
+      "pos": "n.",
+      "w": "provision",
+      "p": "/prəˈvɪʒn/",
+      "m": "供应；条款"
+    },
+    {
+      "pos": "v.",
+      "w": "supply",
+      "p": "/səˈplaɪ/",
+      "m": "供应"
+    },
+    {
+      "pos": "v.",
+      "w": "offer",
+      "p": "/ˈɒfə/",
+      "m": "提供；给予"
+    },
+    {
+      "pos": "n.",
+      "w": "support",
+      "p": "/səˈpɔːt/",
+      "m": "支持"
+    },
+    {
+      "pos": "v.",
+      "w": "give",
+      "p": "/ɡɪv/",
+      "m": "给"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "provide support",
+      "meaning": "提供支持"
+    },
+    {
+      "pattern": "provide access to",
+      "meaning": "提供使用…的机会"
+    },
+    {
+      "pattern": "provide someone with something",
+      "meaning": "向某人提供某物"
+    },
+    {
+      "pattern": "provide for a family",
+      "meaning": "养家"
+    },
+    {
+      "pattern": "provide an answer",
+      "meaning": "给出答案"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The school {{w}}s free lunch for pupils.",
+      "cn": "学校为学生提供免费午餐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The website {{w}}s useful information.",
+      "cn": "这个网站提供有用信息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He works hard to {{w}} for his family.",
+      "cn": "他努力工作养家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d us with food and blankets.",
+      "cn": "他们给我们提供了食物和毯子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "provide sb with sth",
+      "text": "不说 provide sb sth。",
+      "wrong": "provide me a pen",
+      "right": "provide me with a pen"
+    },
+    {
+      "tip": "provide for 是\"供养\"",
+      "text": "不是\"提供\"。",
+      "wrong": "provide for a meeting",
+      "right": "provide for a family"
+    },
+    {
+      "tip": "名词是 provision",
+      "text": "不是 provide。",
+      "wrong": "the provide of food",
+      "right": "the provision of food"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "provide",
+        "提供",
+        "provide support"
+      ],
+      [
+        "offer",
+        "主动给予",
+        "offer help"
+      ],
+      [
+        "supply",
+        "供应",
+        "supply goods"
+      ],
+      [
+        "support",
+        "支持",
+        "give support"
+      ],
+      [
+        "provider",
+        "提供者",
+        "a service provider"
+      ]
+    ],
+    "chant": "提供 provide，主动 offer，供应 supply。"
+  },
+  "fills": [
+    {
+      "sentence": "The school ___s free lunch for pupils.",
+      "answer": "provide",
+      "hint": "提供"
+    },
+    {
+      "sentence": "The website ___s useful information.",
+      "answer": "provide",
+      "hint": "提供"
+    },
+    {
+      "sentence": "He works hard to ___ for his family.",
+      "answer": "provide",
+      "hint": "供养"
+    },
+    {
+      "sentence": "They ___d us with food and blankets.",
+      "answer": "provide",
+      "hint": "提供"
+    },
+    {
+      "sentence": "This job ___s a good chance to learn.",
+      "answer": "provide",
+      "hint": "提供"
+    }
+  ],
+  "review": [
+    "复述递毯子的画面",
+    "provide sb with sth",
+    "provide for 供养",
+    "与 offer 区别"
+  ],
+  "writeSample": "The school {{w}}s free lunch for pupils."
+}

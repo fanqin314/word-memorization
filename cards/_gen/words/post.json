@@ -1,0 +1,210 @@
+{
+  "word": "post",
+  "ipaUK": "pəʊst",
+  "ipaUS": "poʊst",
+  "pos": "v.",
+  "gloss": "邮寄 · 邮件 · 职位",
+  "skin": {
+    "name": "邮寄 · 邮件",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "post < 拉丁 positus（放、安置）",
+    "origin": "把东西放到该去的地方",
+    "sense": "寄信；也指岗位"
+  },
+  "scene": {
+    "main": "他挎着包站在门口，把一封信递到开门的人手里，对方侧身让他进来——把东西送到该去的地方这件事",
+    "sub": "英式 post，美式 mail",
+    "template": "post",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮寄；发布"
+    },
+    {
+      "pos": "n.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮件；职位"
+    },
+    {
+      "pos": "n.",
+      "w": "postage",
+      "p": "/ˈpəʊstɪdʒ/",
+      "m": "邮费"
+    },
+    {
+      "pos": "adj.",
+      "w": "postal",
+      "p": "/ˈpəʊstl/",
+      "m": "邮政的"
+    },
+    {
+      "pos": "v.",
+      "w": "mail",
+      "p": "/meɪl/",
+      "m": "邮寄（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "信"
+    },
+    {
+      "pos": "n.",
+      "w": "position",
+      "p": "/pəˈzɪʃn/",
+      "m": "职位"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by post",
+      "meaning": "通过邮寄"
+    },
+    {
+      "pattern": "post a letter",
+      "meaning": "寄信"
+    },
+    {
+      "pattern": "post online",
+      "meaning": "在网上发布"
+    },
+    {
+      "pattern": "apply for a post",
+      "meaning": "申请职位"
+    },
+    {
+      "pattern": "post office",
+      "meaning": "邮局"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I will {{w}} the photos to you tomorrow.",
+      "cn": "我明天把照片寄给你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the news on her page.",
+      "cn": "她把这个消息发在自己页面上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He applied for a {{w}} in the city.",
+      "cn": "他申请了城里的一份工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please send it by {{w}}, not by email.",
+      "cn": "请邮寄，别发邮件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 post，美式 mail",
+      "text": "别混用。",
+      "wrong": "post it to me 在美式",
+      "right": "mail it to me"
+    },
+    {
+      "tip": "post 也指\"职位\"",
+      "text": "apply for a post。",
+      "wrong": "apply for a post 表\"邮寄\"",
+      "right": "apply for a post 表\"职位\""
+    },
+    {
+      "tip": "过去式 posted",
+      "text": "不双写 t。",
+      "wrong": "postted",
+      "right": "posted"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "post",
+        "邮寄（英）",
+        "post a letter"
+      ],
+      [
+        "mail",
+        "邮寄（美）",
+        "mail it to me"
+      ],
+      [
+        "post (n.)",
+        "职位",
+        "apply for a post"
+      ],
+      [
+        "post office",
+        "邮局",
+        "go to the post office"
+      ],
+      [
+        "postage",
+        "邮费",
+        "pay the postage"
+      ]
+    ],
+    "chant": "英式 post，美式 mail，职位也叫 post。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ the photos to you tomorrow.",
+      "answer": "post",
+      "hint": "寄"
+    },
+    {
+      "sentence": "She ___ed the news on her page.",
+      "answer": "post",
+      "hint": "发布"
+    },
+    {
+      "sentence": "He applied for a ___ in the city.",
+      "answer": "post",
+      "hint": "职位"
+    },
+    {
+      "sentence": "Please send it by ___, not by email.",
+      "answer": "post",
+      "hint": "邮寄"
+    },
+    {
+      "sentence": "The ___ office closes at six.",
+      "answer": "post",
+      "hint": "邮"
+    }
+  ],
+  "review": [
+    "复述门口递信的画面",
+    "post 两义",
+    "英式与美式",
+    "过去式 posted"
+  ],
+  "writeSample": "I will {{w}} the photos to you tomorrow."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "pea",
+  "ipaUK": "piː",
+  "ipaUS": "piː",
+  "pos": "n.",
+  "gloss": "豌豆",
+  "skin": {
+    "name": "豌豆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pea < 希腊 pison（豌豆）",
+    "origin": "荚里滚出来的圆粒",
+    "sense": "一颗一颗吃"
+  },
+  "scene": {
+    "main": "木碗里滚着一颗颗圆绿豆子，旁边拆开的豆荚还翘着——从荚里剥出来、一颗一颗吃的那种豆",
+    "sub": "一颗 pea，一盘是 peas",
+    "template": "pea",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pea",
+      "p": "/piː/",
+      "m": "豌豆"
+    },
+    {
+      "pos": "n.",
+      "w": "peas",
+      "p": "/piːz/",
+      "m": "豌豆（复数）"
+    },
+    {
+      "pos": "n.",
+      "w": "bean",
+      "p": "/biːn/",
+      "m": "豆子"
+    },
+    {
+      "pos": "n.",
+      "w": "pod",
+      "p": "/pɒd/",
+      "m": "豆荚"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "soup",
+      "p": "/suːp/",
+      "m": "汤"
+    },
+    {
+      "pos": "adj.",
+      "w": "green",
+      "p": "/ɡriːn/",
+      "m": "绿色的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "frozen peas",
+      "meaning": "冷冻豌豆"
+    },
+    {
+      "pattern": "pea soup",
+      "meaning": "豌豆汤"
+    },
+    {
+      "pattern": "a pea pod",
+      "meaning": "一个豆荚"
+    },
+    {
+      "pattern": "green peas",
+      "meaning": "青豌豆"
+    },
+    {
+      "pattern": "as alike as two peas",
+      "meaning": "一模一样"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She added a cup of {{w}}s to the soup.",
+      "cn": "她往汤里加了一杯豌豆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The twins are as alike as two {{w}}s.",
+      "cn": "那对双胞胎长得一模一样。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Frozen {{w}}s keep most of their vitamins.",
+      "cn": "冷冻豌豆能保住大部分维生素。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He pushed the {{w}}s to the side of his plate.",
+      "cn": "他把豌豆拨到盘子边上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一盘豌豆用复数",
+      "text": "peas。",
+      "wrong": "a plate of pea",
+      "right": "a plate of peas"
+    },
+    {
+      "tip": "\"一颗\"说 a pea",
+      "text": "不是 a peas。",
+      "wrong": "a peas",
+      "right": "a pea"
+    },
+    {
+      "tip": "豆荚是 pod",
+      "text": "不是 pea。",
+      "wrong": "a pea of beans",
+      "right": "a pea pod"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pea",
+        "豌豆",
+        "green peas"
+      ],
+      [
+        "bean",
+        "豆子",
+        "coffee beans"
+      ],
+      [
+        "pod",
+        "豆荚",
+        "a pea pod"
+      ],
+      [
+        "corn",
+        "玉米",
+        "sweet corn"
+      ],
+      [
+        "soup",
+        "汤",
+        "pea soup"
+      ]
+    ],
+    "chant": "豌豆 pea，复数 peas，豆荚 pod。"
+  },
+  "fills": [
+    {
+      "sentence": "She added a cup of ___s to the soup.",
+      "answer": "pea",
+      "hint": "豌豆"
+    },
+    {
+      "sentence": "The twins are as alike as two ___s.",
+      "answer": "pea",
+      "hint": "豌豆"
+    },
+    {
+      "sentence": "Frozen ___s keep most of their vitamins.",
+      "answer": "pea",
+      "hint": "豌豆"
+    },
+    {
+      "sentence": "He pushed the ___s to the side.",
+      "answer": "pea",
+      "hint": "豌豆"
+    },
+    {
+      "sentence": "We grow ___s in the garden.",
+      "answer": "pea",
+      "hint": "豌豆"
+    }
+  ],
+  "review": [
+    "复述木碗豆荚的画面",
+    "一颗 a pea / 一盘 peas",
+    "pod 是豆荚",
+    "同音词 pee"
+  ],
+  "writeSample": "Frozen {{w}}s keep most of their vitamins."
+}

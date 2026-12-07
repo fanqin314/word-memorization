@@ -1,0 +1,210 @@
+{
+  "word": "passenger",
+  "ipaUK": "ˈpæsɪndʒə",
+  "ipaUS": "ˈpæsɪndʒər",
+  "pos": "n.",
+  "gloss": "乘客 · 旅客",
+  "skin": {
+    "name": "乘客",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "passenger < 古法语 passager（过路人）",
+    "origin": "花钱搭车走一段的人",
+    "sense": "自己不开车"
+  },
+  "scene": {
+    "main": "她抱着包坐在车厢座位上，前头是穿制服的司机——车不是她开的，她只是坐车的人",
+    "sub": "坐车的，不是开车的",
+    "template": "passenger",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "passenger",
+      "p": "/ˈpæsɪndʒə/",
+      "m": "乘客"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "n.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "座位"
+    },
+    {
+      "pos": "n.",
+      "w": "ticket",
+      "p": "/ˈtɪkɪt/",
+      "m": "车票"
+    },
+    {
+      "pos": "n.",
+      "w": "crew",
+      "p": "/kruː/",
+      "m": "机组；乘务组"
+    },
+    {
+      "pos": "n.",
+      "w": "traveller",
+      "p": "/ˈtrævələ/",
+      "m": "旅行者"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a passenger train",
+      "meaning": "客运列车"
+    },
+    {
+      "pattern": "the passenger seat",
+      "meaning": "副驾驶座"
+    },
+    {
+      "pattern": "passenger numbers",
+      "meaning": "乘客数量"
+    },
+    {
+      "pattern": "a front-seat passenger",
+      "meaning": "前排乘客"
+    },
+    {
+      "pattern": "passengers on board",
+      "meaning": "机上乘客"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "All {{w}}s must wear a seat belt.",
+      "cn": "所有乘客都必须系安全带。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} asked the driver to stop.",
+      "cn": "那位乘客让司机停车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} numbers rose by ten percent.",
+      "cn": "乘客数量增长了百分之十。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sat in the {{w}} seat beside me.",
+      "cn": "他坐在我旁边的副驾驶座。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "passenger 可数",
+      "text": "复数 passengers。",
+      "wrong": "much passenger",
+      "right": "many passengers"
+    },
+    {
+      "tip": "司机是 driver",
+      "text": "乘客不含司机。",
+      "wrong": "the passenger drove the bus",
+      "right": "the driver drove the bus"
+    },
+    {
+      "tip": "\"坐公交\"说 by bus",
+      "text": "不用 by passenger。",
+      "wrong": "go by passenger",
+      "right": "go by bus"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "passenger",
+        "乘客",
+        "a train passenger"
+      ],
+      [
+        "driver",
+        "司机",
+        "a bus driver"
+      ],
+      [
+        "traveller",
+        "旅行者",
+        "a tired traveller"
+      ],
+      [
+        "crew",
+        "乘务组",
+        "the cabin crew"
+      ],
+      [
+        "passenger seat",
+        "副驾驶座",
+        "sit in the passenger seat"
+      ]
+    ],
+    "chant": "坐车的是 passenger，开车的是 driver。"
+  },
+  "fills": [
+    {
+      "sentence": "All ___s must wear a seat belt.",
+      "answer": "passenger",
+      "hint": "乘客"
+    },
+    {
+      "sentence": "The ___ asked the driver to stop.",
+      "answer": "passenger",
+      "hint": "乘客"
+    },
+    {
+      "sentence": "___ numbers rose by ten percent.",
+      "answer": "Passenger",
+      "hint": "乘客"
+    },
+    {
+      "sentence": "He sat in the ___ seat beside me.",
+      "answer": "passenger",
+      "hint": "副驾驶"
+    },
+    {
+      "sentence": "The ___ waited on the platform.",
+      "answer": "passenger",
+      "hint": "乘客"
+    }
+  ],
+  "review": [
+    "复述抱包坐车的画面",
+    "复数 passengers",
+    "passenger seat",
+    "与 driver 相对"
+  ],
+  "writeSample": "All {{w}}s must wear a seat belt."
+}

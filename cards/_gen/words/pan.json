@@ -1,0 +1,210 @@
+{
+  "word": "pan",
+  "ipaUK": "pæn",
+  "ipaUS": "pæn",
+  "pos": "n.",
+  "gloss": "平底锅 · 煎锅",
+  "skin": {
+    "name": "平底锅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "pan < 古英语 panne（锅）",
+    "origin": "浅口厚底的铁家伙",
+    "sense": "有柄敞口、火上煎"
+  },
+  "scene": {
+    "main": "她端着平底锅把饼翻了个面，灶台上一摞盘子等着装——有柄、敞口、专门在火上煎东西的那口锅",
+    "sub": "煎锅，不是炖汤的 pot",
+    "template": "pan",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pan",
+      "p": "/pæn/",
+      "m": "平底锅"
+    },
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "炖锅；深锅"
+    },
+    {
+      "pos": "n.",
+      "w": "pan lid",
+      "p": "/—/",
+      "m": "锅盖"
+    },
+    {
+      "pos": "v.",
+      "w": "fry",
+      "p": "/fraɪ/",
+      "m": "煎；油炸"
+    },
+    {
+      "pos": "n.",
+      "w": "stove",
+      "p": "/stəʊv/",
+      "m": "炉灶"
+    },
+    {
+      "pos": "n.",
+      "w": "oven",
+      "p": "/ˈʌvn/",
+      "m": "烤箱"
+    },
+    {
+      "pos": "n.",
+      "w": "wok",
+      "p": "/wɒk/",
+      "m": "炒锅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a frying pan",
+      "meaning": "煎锅"
+    },
+    {
+      "pattern": "a baking pan",
+      "meaning": "烤盘"
+    },
+    {
+      "pattern": "heat the pan",
+      "meaning": "把锅烧热"
+    },
+    {
+      "pattern": "a pan of oil",
+      "meaning": "一锅油"
+    },
+    {
+      "pattern": "be panned by critics",
+      "meaning": "受到评论家严厉批评"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Heat the {{w}} before you add the oil.",
+      "cn": "放油前先把锅烧热。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put the fish into a hot {{w}}.",
+      "cn": "她把鱼放进热锅里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nothing sticks to this {{w}}.",
+      "cn": "这口锅什么都不粘。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He washed the {{w}} and hung it up.",
+      "cn": "他洗了锅挂起来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pan 是浅口平底锅",
+      "text": "深锅用 pot。",
+      "wrong": "boil soup in a pan",
+      "right": "boil soup in a pot"
+    },
+    {
+      "tip": "复数 pans",
+      "text": "不是 panes。",
+      "wrong": "two panes",
+      "right": "two pans"
+    },
+    {
+      "tip": "\"严厉批评\"是动词义",
+      "text": "过去式 panned。",
+      "wrong": "He pan the film",
+      "right": "He panned the film"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pan",
+        "平底锅",
+        "a frying pan"
+      ],
+      [
+        "pot",
+        "深锅",
+        "a pot of soup"
+      ],
+      [
+        "wok",
+        "炒锅",
+        "a hot wok"
+      ],
+      [
+        "baking pan",
+        "烤盘",
+        "a square baking pan"
+      ],
+      [
+        "oven",
+        "烤箱",
+        "put it in the oven"
+      ]
+    ],
+    "chant": "煎用 pan，炖用 pot，炒用 wok，烤用 oven。"
+  },
+  "fills": [
+    {
+      "sentence": "Heat the ___ before you add the oil.",
+      "answer": "pan",
+      "hint": "锅"
+    },
+    {
+      "sentence": "She put the fish into a hot ___.",
+      "answer": "pan",
+      "hint": "锅"
+    },
+    {
+      "sentence": "Nothing sticks to this ___.",
+      "answer": "pan",
+      "hint": "锅"
+    },
+    {
+      "sentence": "He washed the ___ and hung it up.",
+      "answer": "pan",
+      "hint": "锅"
+    },
+    {
+      "sentence": "Take the ___ off the stove.",
+      "answer": "pan",
+      "hint": "锅"
+    }
+  ],
+  "review": [
+    "复述翻饼的画面",
+    "pan 与 pot 区别",
+    "frying pan",
+    "复数 pans"
+  ],
+  "writeSample": "Heat the {{w}} before you add the oil."
+}

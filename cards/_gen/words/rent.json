@@ -1,0 +1,210 @@
+{
+  "word": "rent",
+  "ipaUK": "rent",
+  "ipaUS": "rent",
+  "pos": "v.",
+  "gloss": "租金 · 租用",
+  "skin": {
+    "name": "租金 · 租",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "rent < 拉丁 reddere（交回）",
+    "origin": "按期交回去的那笔钱",
+    "sense": "租房、收租都用它"
+  },
+  "scene": {
+    "main": "门开着，屋里的人把一串钥匙递过去，接钥匙的人手里还拎着公文包，客厅的沙发和画都归他用了——按期交钱换住处这件事",
+    "sub": "rent out 是\"出租\"",
+    "template": "rent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rent",
+      "p": "/rent/",
+      "m": "租金"
+    },
+    {
+      "pos": "v.",
+      "w": "rent",
+      "p": "/rent/",
+      "m": "租用；出租"
+    },
+    {
+      "pos": "n.",
+      "w": "rental",
+      "p": "/ˈrentl/",
+      "m": "租金；租赁"
+    },
+    {
+      "pos": "n.",
+      "w": "renter",
+      "p": "/ˈrentə/",
+      "m": "租户"
+    },
+    {
+      "pos": "n.",
+      "w": "tenant",
+      "p": "/ˈtenənt/",
+      "m": "房客"
+    },
+    {
+      "pos": "n.",
+      "w": "landlord",
+      "p": "/ˈlændlɔːd/",
+      "m": "房东"
+    },
+    {
+      "pos": "v.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "付"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pay rent",
+      "meaning": "付租金"
+    },
+    {
+      "pattern": "rent a flat",
+      "meaning": "租公寓"
+    },
+    {
+      "pattern": "rent out a room",
+      "meaning": "出租房间"
+    },
+    {
+      "pattern": "monthly rent",
+      "meaning": "月租"
+    },
+    {
+      "pattern": "the rent is due",
+      "meaning": "该交房租了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} goes up every June.",
+      "cn": "租金每年六月涨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} a small flat near the school.",
+      "cn": "他们在学校附近租了个小公寓。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}s out her spare room to students.",
+      "cn": "她把空房间租给学生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We paid three months’ {{w}} in advance.",
+      "cn": "我们预付了三个月房租。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "出租说 rent out",
+      "text": "租入说 rent。",
+      "wrong": "rent out 表\"租入\"",
+      "right": "rent out 表\"出租\""
+    },
+    {
+      "tip": "付房租 pay the rent",
+      "text": "加 the。",
+      "wrong": "pay for the rent",
+      "right": "pay the rent"
+    },
+    {
+      "tip": "房客是 tenant",
+      "text": "房东是 landlord。",
+      "wrong": "the landlord 表\"房客\"",
+      "right": "the landlord 表\"房东\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rent",
+        "租金；租",
+        "pay rent"
+      ],
+      [
+        "rent out",
+        "出租",
+        "rent out a room"
+      ],
+      [
+        "tenant",
+        "房客",
+        "the new tenant"
+      ],
+      [
+        "landlord",
+        "房东",
+        "the landlord came"
+      ],
+      [
+        "borrow",
+        "借入",
+        "borrow a book"
+      ]
+    ],
+    "chant": "租进租出都用 rent，明确出租加 out。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ goes up every June.",
+      "answer": "rent",
+      "hint": "租金"
+    },
+    {
+      "sentence": "They ___ a small flat near the school.",
+      "answer": "rent",
+      "hint": "租"
+    },
+    {
+      "sentence": "She ___s out her spare room to students.",
+      "answer": "rent",
+      "hint": "出租"
+    },
+    {
+      "sentence": "We paid three months’ ___ in advance.",
+      "answer": "rent",
+      "hint": "房租"
+    },
+    {
+      "sentence": "The ___ is due on the first.",
+      "answer": "rent",
+      "hint": "租金"
+    }
+  ],
+  "review": [
+    "复述递钥匙的画面",
+    "rent out 出租",
+    "tenant 与 landlord",
+    "不可数"
+  ],
+  "writeSample": "The {{w}} goes up every June."
+}

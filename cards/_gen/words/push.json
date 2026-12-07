@@ -1,0 +1,210 @@
+{
+  "word": "push",
+  "ipaUK": "pʊʃ",
+  "ipaUS": "pʊʃ",
+  "pos": "v.",
+  "gloss": "推 · 按 · 敦促",
+  "skin": {
+    "name": "推 · 按",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "push < 拉丁 pulsare（推、敲）",
+    "origin": "往外使的那股劲",
+    "sense": "跟 pull 反着"
+  },
+  "scene": {
+    "main": "她双手扶着购物车扶手往前走，车里堆着东西，货架从两边一路退过去——朝外使力、让东西往前走那个动作",
+    "sub": "朝自己拉是 pull",
+    "template": "push",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "push",
+      "p": "/pʊʃ/",
+      "m": "推；按"
+    },
+    {
+      "pos": "v.",
+      "w": "pull",
+      "p": "/pʊl/",
+      "m": "拉"
+    },
+    {
+      "pos": "adj.",
+      "w": "pushy",
+      "p": "/ˈpʊʃi/",
+      "m": "强势的；爱催的"
+    },
+    {
+      "pos": "n.",
+      "w": "push",
+      "p": "/pʊʃ/",
+      "m": "推动"
+    },
+    {
+      "pos": "v.",
+      "w": "press",
+      "p": "/pres/",
+      "m": "按；压"
+    },
+    {
+      "pos": "v.",
+      "w": "urge",
+      "p": "/ɜːdʒ/",
+      "m": "敦促"
+    },
+    {
+      "pos": "n.",
+      "w": "effort",
+      "p": "/ˈefət/",
+      "m": "努力"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "push a button",
+      "meaning": "按按钮"
+    },
+    {
+      "pattern": "push someone to do something",
+      "meaning": "敦促某人做某事"
+    },
+    {
+      "pattern": "push for reform",
+      "meaning": "力争改革"
+    },
+    {
+      "pattern": "push up prices",
+      "meaning": "推高价格"
+    },
+    {
+      "pattern": "push the door open",
+      "meaning": "把门推开"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the green button to start.",
+      "cn": "按绿色按钮启动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the heavy box to the corner.",
+      "cn": "她把重箱子推到角落。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They are {{w}}ing for a change in the law.",
+      "cn": "他们正力争修改法律。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not {{w}} him too hard.",
+      "cn": "别把他逼得太紧。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "推是 push，拉是 pull",
+      "text": "别混。",
+      "wrong": "push the door 表拉",
+      "right": "pull the door"
+    },
+    {
+      "tip": "按按钮也可用 press",
+      "text": "两种都对。",
+      "wrong": "push the button 表\"不能用\"",
+      "right": "push / press the button 都对"
+    },
+    {
+      "tip": "pushy 是贬义",
+      "text": "\"太强势\"。",
+      "wrong": "a pushy mother 表\"褒义\"",
+      "right": "a pushy mother 表\"贬义\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "push",
+        "推",
+        "push the cart"
+      ],
+      [
+        "pull",
+        "拉",
+        "pull the cart"
+      ],
+      [
+        "press",
+        "按；压",
+        "press a key"
+      ],
+      [
+        "push for",
+        "力争",
+        "push for reform"
+      ],
+      [
+        "pushy",
+        "强势的",
+        "a pushy salesman"
+      ]
+    ],
+    "chant": "推 push，拉 pull，按 press 也行。"
+  },
+  "fills": [
+    {
+      "sentence": "___ the green button to start.",
+      "answer": "Push",
+      "hint": "按"
+    },
+    {
+      "sentence": "She ___ed the heavy box to the corner.",
+      "answer": "push",
+      "hint": "推"
+    },
+    {
+      "sentence": "They are ___ing for a change in the law.",
+      "answer": "push",
+      "hint": "力争"
+    },
+    {
+      "sentence": "Do not ___ him too hard.",
+      "answer": "push",
+      "hint": "逼"
+    },
+    {
+      "sentence": "He ___ed the door open with one hand.",
+      "answer": "push",
+      "hint": "推"
+    }
+  ],
+  "review": [
+    "复述推购物车的画面",
+    "与 pull 相反",
+    "push for 力争",
+    "pushy 贬义"
+  ],
+  "writeSample": "{{w}} the green button to start."
+}

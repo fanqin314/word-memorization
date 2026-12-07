@@ -1,0 +1,210 @@
+{
+  "word": "reply",
+  "ipaUK": "rɪˈplaɪ",
+  "ipaUS": "rɪˈplaɪ",
+  "pos": "v.",
+  "gloss": "回答 · 答复",
+  "skin": {
+    "name": "回答 · 答复",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "reply < re（回）+ plicare（折）",
+    "origin": "把话折回去",
+    "sense": "应一声、答一句"
+  },
+  "scene": {
+    "main": "咖啡馆里两个人面对面坐着，她身体略往前倾，手比划着，对面的人端着杯子在听——把对方的话接住、再送回去那一下",
+    "sub": "reply to 后接人或消息",
+    "template": "reply",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "reply",
+      "p": "/rɪˈplaɪ/",
+      "m": "回答"
+    },
+    {
+      "pos": "n.",
+      "w": "reply",
+      "p": "/rɪˈplaɪ/",
+      "m": "回答；答复"
+    },
+    {
+      "pos": "v.",
+      "w": "answer",
+      "p": "/ˈɑːnsə/",
+      "m": "回答"
+    },
+    {
+      "pos": "n.",
+      "w": "response",
+      "p": "/rɪˈspɒns/",
+      "m": "回应"
+    },
+    {
+      "pos": "v.",
+      "w": "respond",
+      "p": "/rɪˈspɒnd/",
+      "m": "作答"
+    },
+    {
+      "pos": "adj.",
+      "w": "prompt",
+      "p": "/prɒmpt/",
+      "m": "及时的"
+    },
+    {
+      "pos": "n.",
+      "w": "message",
+      "p": "/ˈmesɪdʒ/",
+      "m": "消息"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reply to a message",
+      "meaning": "回复消息"
+    },
+    {
+      "pattern": "a prompt reply",
+      "meaning": "及时的答复"
+    },
+    {
+      "pattern": "in reply to",
+      "meaning": "作为对…的答复"
+    },
+    {
+      "pattern": "reply at once",
+      "meaning": "马上回复"
+    },
+    {
+      "pattern": "no reply",
+      "meaning": "没有答复"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He did not {{w}} to my email.",
+      "cn": "他没回我邮件。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ied at once, which surprised me.",
+      "cn": "她立刻回了，我很意外。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In {{w}} to your letter, I am glad to help.",
+      "cn": "兹复来信，我很乐意帮忙。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I waited two days for a {{w}}.",
+      "cn": "答复我等了两天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reply to 不能省 to",
+      "text": "reply to him。",
+      "wrong": "reply him",
+      "right": "reply to him"
+    },
+    {
+      "tip": "过去式 replied",
+      "text": "y 变 i。",
+      "wrong": "replyed",
+      "right": "replied"
+    },
+    {
+      "tip": "\"作为答复\"in reply to",
+      "text": "固定搭配。",
+      "wrong": "in reply of",
+      "right": "in reply to"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reply",
+        "回答；回复",
+        "reply to an email"
+      ],
+      [
+        "answer",
+        "回答",
+        "answer the phone"
+      ],
+      [
+        "respond",
+        "回应",
+        "respond quickly"
+      ],
+      [
+        "response",
+        "回应（名词）",
+        "no response"
+      ],
+      [
+        "answer (n.)",
+        "答案",
+        "the right answer"
+      ]
+    ],
+    "chant": "回信 reply to，接电话 answer。"
+  },
+  "fills": [
+    {
+      "sentence": "He did not ___ to my email.",
+      "answer": "reply",
+      "hint": "回复"
+    },
+    {
+      "sentence": "She ___ied at once, which surprised me.",
+      "answer": "reply",
+      "hint": "回复"
+    },
+    {
+      "sentence": "In ___ to your letter, I am glad to help.",
+      "answer": "reply",
+      "hint": "答复"
+    },
+    {
+      "sentence": "I waited two days for a ___.",
+      "answer": "reply",
+      "hint": "答复"
+    },
+    {
+      "sentence": "Please ___ to this message by Friday.",
+      "answer": "reply",
+      "hint": "回复"
+    }
+  ],
+  "review": [
+    "复述咖啡馆对谈的画面",
+    "reply to 不能省",
+    "过去式 replied",
+    "与 answer 区别"
+  ],
+  "writeSample": "He did not {{w}} to my email."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "prince",
+  "ipaUK": "prɪns",
+  "ipaUS": "prɪns",
+  "pos": "n.",
+  "gloss": "王子 · 亲王",
+  "skin": {
+    "name": "王子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "prince < 拉丁 princeps（第一个）",
+    "origin": "国王家的男孩",
+    "sense": "将来接位那个"
+  },
+  "scene": {
+    "main": "宝座上的人披着白鼬皮斗篷、戴着重冠，旁边站着个佩小剑的男孩，头上一顶小金冠——国王家里将来接位的那个男孩",
+    "sub": "女的是 princess",
+    "template": "prince",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "prince",
+      "p": "/prɪns/",
+      "m": "王子"
+    },
+    {
+      "pos": "n.",
+      "w": "princess",
+      "p": "/ˌprɪnˈses/",
+      "m": "公主"
+    },
+    {
+      "pos": "n.",
+      "w": "king",
+      "p": "/kɪŋ/",
+      "m": "国王"
+    },
+    {
+      "pos": "n.",
+      "w": "queen",
+      "p": "/kwiːn/",
+      "m": "女王"
+    },
+    {
+      "pos": "n.",
+      "w": "crown",
+      "p": "/kraʊn/",
+      "m": "王冠"
+    },
+    {
+      "pos": "n.",
+      "w": "throne",
+      "p": "/θrəʊn/",
+      "m": "王座"
+    },
+    {
+      "pos": "n.",
+      "w": "palace",
+      "p": "/ˈpæləs/",
+      "m": "宫殿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the crown prince",
+      "meaning": "王储"
+    },
+    {
+      "pattern": "a young prince",
+      "meaning": "年轻的王子"
+    },
+    {
+      "pattern": "the prince of Wales",
+      "meaning": "威尔士亲王"
+    },
+    {
+      "pattern": "a fairy-tale prince",
+      "meaning": "童话里的王子"
+    },
+    {
+      "pattern": "Prince Charming",
+      "meaning": "白马王子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will visit the school tomorrow.",
+      "cn": "王子明天要来学校。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The young {{w}} learned to ride a horse.",
+      "cn": "小王子学骑马。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In the story, a {{w}} breaks the spell.",
+      "cn": "故事里一位王子破解了咒语。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} stood beside the throne.",
+      "cn": "王子站在王座旁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "prince 是男",
+      "text": "女的是 princess。",
+      "wrong": "a prince 表公主",
+      "right": "a princess"
+    },
+    {
+      "tip": "也指亲王",
+      "text": "不只王子。",
+      "wrong": "the Prince of Wales 表\"王子\"",
+      "right": "the Prince of Wales 也可指\"亲王\""
+    },
+    {
+      "tip": "称呼首字母大写",
+      "text": "Prince Charles。",
+      "wrong": "prince Charles",
+      "right": "Prince Charles"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "prince",
+        "王子",
+        "the young prince"
+      ],
+      [
+        "princess",
+        "公主",
+        "a fairy-tale princess"
+      ],
+      [
+        "king",
+        "国王",
+        "the old king"
+      ],
+      [
+        "queen",
+        "女王",
+        "the queen waved"
+      ],
+      [
+        "throne",
+        "王座",
+        "sit on the throne"
+      ]
+    ],
+    "chant": "王子 prince，公主 princess，国王 king，女王 queen。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ will visit the school tomorrow.",
+      "answer": "prince",
+      "hint": "王子"
+    },
+    {
+      "sentence": "The young ___ learned to ride a horse.",
+      "answer": "prince",
+      "hint": "王子"
+    },
+    {
+      "sentence": "In the story, a ___ breaks the spell.",
+      "answer": "prince",
+      "hint": "王子"
+    },
+    {
+      "sentence": "The ___ stood beside the throne.",
+      "answer": "prince",
+      "hint": "王子"
+    },
+    {
+      "sentence": "He is the crown ___ of that country.",
+      "answer": "prince",
+      "hint": "王储"
+    }
+  ],
+  "review": [
+    "复述宝座旁男孩的画面",
+    "与 princess 配对",
+    "也指亲王",
+    "首字母大写"
+  ],
+  "writeSample": "The {{w}} will visit the school tomorrow."
+}

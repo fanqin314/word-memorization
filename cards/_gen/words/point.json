@@ -1,0 +1,210 @@
+{
+  "word": "point",
+  "ipaUK": "pɔɪnt",
+  "ipaUS": "pɔɪnt",
+  "pos": "n.",
+  "gloss": "观点 · 要点 · 指",
+  "skin": {
+    "name": "观点 · 指着",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "point < 拉丁 punctum（刺的小孔）",
+    "origin": "尖头戳到的那一点",
+    "sense": "话说到的那一点"
+  },
+  "scene": {
+    "main": "她站在桌边，伸出一根手指指向桌面，坐着的两个人一起看过去——话说到关键处，手就指过去的那一下",
+    "sub": "point at 是指着；make a point 是提出观点",
+    "template": "point",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "point",
+      "p": "/pɔɪnt/",
+      "m": "观点；要点"
+    },
+    {
+      "pos": "v.",
+      "w": "point",
+      "p": "/pɔɪnt/",
+      "m": "指向"
+    },
+    {
+      "pos": "adj.",
+      "w": "pointed",
+      "p": "/ˈpɔɪntɪd/",
+      "m": "尖的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pointless",
+      "p": "/ˈpɔɪntləs/",
+      "m": "无意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "viewpoint",
+      "p": "/ˈvjuːpɔɪnt/",
+      "m": "观点"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "想法"
+    },
+    {
+      "pos": "v.",
+      "w": "show",
+      "p": "/ʃəʊ/",
+      "m": "指示"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a point",
+      "meaning": "提出观点"
+    },
+    {
+      "pattern": "the main point",
+      "meaning": "要点"
+    },
+    {
+      "pattern": "a point of view",
+      "meaning": "看法"
+    },
+    {
+      "pattern": "point at something",
+      "meaning": "指着某物"
+    },
+    {
+      "pattern": "to the point",
+      "meaning": "切题"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "That is a good {{w}}, but I disagree.",
+      "cn": "这个观点不错，但我不同意。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed at the sign above the door.",
+      "cn": "他指着门上方的牌子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The main {{w}} is stated in the first line.",
+      "cn": "要点在第一行就说明了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her answer was short and to the {{w}}.",
+      "cn": "她的回答简短而切题。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "指着用 point at",
+      "text": "提出观点是 make a point。",
+      "wrong": "point a point",
+      "right": "make a point"
+    },
+    {
+      "tip": "pointless 是\"没意义\"",
+      "text": "不是\"没尖\"。",
+      "wrong": "a pointless knife 表没意义",
+      "right": "a blunt knife"
+    },
+    {
+      "tip": "point 可数",
+      "text": "two points。",
+      "wrong": "much point",
+      "right": "many points"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "point",
+        "观点；指着",
+        "make a point"
+      ],
+      [
+        "point at",
+        "指着",
+        "point at the map"
+      ],
+      [
+        "point to",
+        "指向",
+        "point to the future"
+      ],
+      [
+        "viewpoint",
+        "看法",
+        "from my viewpoint"
+      ],
+      [
+        "pointless",
+        "无意义的",
+        "a pointless argument"
+      ]
+    ],
+    "chant": "观点 a point，指着 point at，没意义 pointless。"
+  },
+  "fills": [
+    {
+      "sentence": "That is a good ___, but I disagree.",
+      "answer": "point",
+      "hint": "观点"
+    },
+    {
+      "sentence": "He ___ed at the sign above the door.",
+      "answer": "point",
+      "hint": "指"
+    },
+    {
+      "sentence": "The main ___ is in the first line.",
+      "answer": "point",
+      "hint": "要点"
+    },
+    {
+      "sentence": "Her answer was short and to the ___.",
+      "answer": "point",
+      "hint": "切题"
+    },
+    {
+      "sentence": "There is no ___ in arguing now.",
+      "answer": "point",
+      "hint": "意义"
+    }
+  ],
+  "review": [
+    "复述手指桌面的画面",
+    "point at 与 point to",
+    "make a point",
+    "pointless 反义"
+  ],
+  "writeSample": "He {{w}}ed at the sign above the door."
+}

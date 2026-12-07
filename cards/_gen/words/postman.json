@@ -1,0 +1,210 @@
+{
+  "word": "postman",
+  "ipaUK": "ˈpəʊstmən",
+  "ipaUS": "ˈpoʊstmən",
+  "pos": "n.",
+  "gloss": "邮递员",
+  "skin": {
+    "name": "邮递员",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "postman < post（邮件）+ man（人）",
+    "origin": "挎包挨家送信的那个",
+    "sense": "美式叫 mail carrier"
+  },
+  "scene": {
+    "main": "他穿着深蓝制服、挎着鼓鼓的邮包，站在门口把那封信递过去，等着人签收——天天按门铃、挨家送信的那个人",
+    "sub": "女的是 postwoman",
+    "template": "postman",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "postman",
+      "p": "/ˈpəʊstmən/",
+      "m": "邮递员"
+    },
+    {
+      "pos": "n.",
+      "w": "postwoman",
+      "p": "/ˈpəʊstwʊmən/",
+      "m": "女邮递员"
+    },
+    {
+      "pos": "n.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮件；邮寄"
+    },
+    {
+      "pos": "adj.",
+      "w": "postal",
+      "p": "/ˈpəʊstl/",
+      "m": "邮政的"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "信"
+    },
+    {
+      "pos": "n.",
+      "w": "parcel",
+      "p": "/ˈpɑːsl/",
+      "m": "包裹"
+    },
+    {
+      "pos": "n.",
+      "w": "delivery",
+      "p": "/dɪˈlɪvəri/",
+      "m": "投递"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the local postman",
+      "meaning": "当地邮递员"
+    },
+    {
+      "pattern": "work as a postman",
+      "meaning": "当邮递员"
+    },
+    {
+      "pattern": "the postman’s round",
+      "meaning": "邮递员的投递路线"
+    },
+    {
+      "pattern": "a postman in uniform",
+      "meaning": "穿制服的邮递员"
+    },
+    {
+      "pattern": "the postman rings twice",
+      "meaning": "邮差总按两次铃"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} comes before eight every morning.",
+      "cn": "邮递员每天八点前到。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} always stops to say hello.",
+      "cn": "我们这儿的邮递员总会停下来打招呼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He worked as a {{w}} for ten years.",
+      "cn": "他当了十年邮递员。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} left a parcel by the door.",
+      "cn": "邮递员把包裹放在门口。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 postmen",
+      "text": "不是 postmans。",
+      "wrong": "two postmans",
+      "right": "two postmen"
+    },
+    {
+      "tip": "女的是 postwoman",
+      "text": "别硬套。",
+      "wrong": "a woman postman",
+      "right": "a postwoman"
+    },
+    {
+      "tip": "美式说 mail carrier",
+      "text": "不叫 postman。",
+      "wrong": "a postman 在美式常用",
+      "right": "a mail carrier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "postman",
+        "邮递员",
+        "the local postman"
+      ],
+      [
+        "post",
+        "邮件；邮寄",
+        "by post"
+      ],
+      [
+        "parcel",
+        "包裹",
+        "a heavy parcel"
+      ],
+      [
+        "delivery",
+        "投递",
+        "a delivery van"
+      ],
+      [
+        "postal",
+        "邮政的",
+        "postal service"
+      ]
+    ],
+    "chant": "送信 postman，邮件 post，包裹 parcel。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ comes before eight every morning.",
+      "answer": "postman",
+      "hint": "邮递员"
+    },
+    {
+      "sentence": "Our ___ always stops to say hello.",
+      "answer": "postman",
+      "hint": "邮递员"
+    },
+    {
+      "sentence": "He worked as a ___ for ten years.",
+      "answer": "postman",
+      "hint": "邮递员"
+    },
+    {
+      "sentence": "The ___ left a parcel by the door.",
+      "answer": "postman",
+      "hint": "邮递员"
+    },
+    {
+      "sentence": "Two ___men came up the street.",
+      "answer": "post",
+      "hint": "邮递"
+    }
+  ],
+  "review": [
+    "复述蓝制服挎包的画面",
+    "复数 postmen",
+    "postwoman",
+    "美式 mail carrier"
+  ],
+  "writeSample": "The {{w}} comes before eight every morning."
+}

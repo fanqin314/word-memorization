@@ -1,0 +1,210 @@
+{
+  "word": "race",
+  "ipaUK": "reɪs",
+  "ipaUS": "reɪs",
+  "pos": "n.",
+  "gloss": "赛跑 · 比赛 · 种族",
+  "skin": {
+    "name": "赛跑 · 比赛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "race < 古诺斯语 ras（奔跑）",
+    "origin": "一群人一起往前冲",
+    "sense": "也是\"种族\""
+  },
+  "scene": {
+    "main": "跑道上她撞开终点线，彩带一下子散开，后面几个人还在追，看台上有人站起来喊——比谁先到的那一场",
+    "sub": "race 也指\"种族\"",
+    "template": "race",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "race",
+      "p": "/reɪs/",
+      "m": "赛跑；种族"
+    },
+    {
+      "pos": "v.",
+      "w": "race",
+      "p": "/reɪs/",
+      "m": "竞速；飞奔"
+    },
+    {
+      "pos": "n.",
+      "w": "racer",
+      "p": "/ˈreɪsə/",
+      "m": "赛车手；参赛者"
+    },
+    {
+      "pos": "n.",
+      "w": "racing",
+      "p": "/ˈreɪsɪŋ/",
+      "m": "赛车运动"
+    },
+    {
+      "pos": "adj.",
+      "w": "racial",
+      "p": "/ˈreɪʃl/",
+      "m": "种族的"
+    },
+    {
+      "pos": "n.",
+      "w": "winner",
+      "p": "/ˈwɪnə/",
+      "m": "获胜者"
+    },
+    {
+      "pos": "n.",
+      "w": "track",
+      "p": "/træk/",
+      "m": "跑道"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "win a race",
+      "meaning": "赢得比赛"
+    },
+    {
+      "pattern": "a relay race",
+      "meaning": "接力赛"
+    },
+    {
+      "pattern": "regardless of race",
+      "meaning": "不分种族"
+    },
+    {
+      "pattern": "race against time",
+      "meaning": "争分夺秒"
+    },
+    {
+      "pattern": "a horse race",
+      "meaning": "赛马"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She came second in the {{w}}.",
+      "cn": "她在比赛中得了第二。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d to the station to catch the train.",
+      "cn": "他们飞奔去车站赶火车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "People of every {{w}} joined the march.",
+      "cn": "各个种族的人都参加了游行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was a {{w}} against time to finish the bridge.",
+      "cn": "修完这座桥就是和时间赛跑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "赛跑是 race",
+      "text": "跑动是 run。",
+      "wrong": "I race every morning 表慢跑",
+      "right": "I run every morning"
+    },
+    {
+      "tip": "球赛用 match",
+      "text": "不用 race。",
+      "wrong": "a football race",
+      "right": "a football match"
+    },
+    {
+      "tip": "也指种族",
+      "text": "别只看比赛。",
+      "wrong": "people of every race 表\"比赛\"",
+      "right": "people of every race 表\"种族\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "race",
+        "赛跑",
+        "win a race"
+      ],
+      [
+        "run",
+        "跑",
+        "run fast"
+      ],
+      [
+        "match",
+        "比赛（球类）",
+        "a football match"
+      ],
+      [
+        "competition",
+        "比赛（竞赛）",
+        "a writing competition"
+      ],
+      [
+        "track",
+        "跑道",
+        "on the track"
+      ]
+    ],
+    "chant": "赛跑 race，球赛 match，竞赛 competition。"
+  },
+  "fills": [
+    {
+      "sentence": "She came second in the ___.",
+      "answer": "race",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "They ___d to the station to catch the train.",
+      "answer": "race",
+      "hint": "飞奔"
+    },
+    {
+      "sentence": "People of every ___ joined the march.",
+      "answer": "race",
+      "hint": "种族"
+    },
+    {
+      "sentence": "It was a ___ against time.",
+      "answer": "race",
+      "hint": "赛跑"
+    },
+    {
+      "sentence": "He won the 100-metre ___.",
+      "answer": "race",
+      "hint": "赛跑"
+    }
+  ],
+  "review": [
+    "复述撞线的画面",
+    "两义：比赛/种族",
+    "与 match 区别",
+    "race against time"
+  ],
+  "writeSample": "She came second in the {{w}}."
+}

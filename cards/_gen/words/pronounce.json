@@ -1,0 +1,210 @@
+{
+  "word": "pronounce",
+  "ipaUK": "prəˈnaʊns",
+  "ipaUS": "prəˈnaʊns",
+  "pos": "v.",
+  "gloss": "发音 · 宣布",
+  "skin": {
+    "name": "发音",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "pronounce < pro（向外）+ nuntiare（宣告）",
+    "origin": "把音送出来",
+    "sense": "张嘴把这个音发出来"
+  },
+  "scene": {
+    "main": "她手指点在唇边、嘴张成那个形状示范，桌对面的男孩也把手指竖在嘴前跟着学，桌上摊着书——把一个词的声音送出来这个动作",
+    "sub": "名词是 pronunciation",
+    "template": "pronounce",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "pronounce",
+      "p": "/prəˈnaʊns/",
+      "m": "发音；宣布"
+    },
+    {
+      "pos": "n.",
+      "w": "pronunciation",
+      "p": "/prəˌnʌnsiˈeɪʃn/",
+      "m": "发音"
+    },
+    {
+      "pos": "v.",
+      "w": "mispronounce",
+      "p": "/ˌmɪsprəˈnaʊns/",
+      "m": "读错"
+    },
+    {
+      "pos": "adj.",
+      "w": "pronounceable",
+      "p": "/prəˈnaʊnsəbl/",
+      "m": "可发音的"
+    },
+    {
+      "pos": "v.",
+      "w": "say",
+      "p": "/seɪ/",
+      "m": "说"
+    },
+    {
+      "pos": "v.",
+      "w": "speak",
+      "p": "/spiːk/",
+      "m": "讲"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pronounce a word",
+      "meaning": "读出单词"
+    },
+    {
+      "pattern": "pronounce correctly",
+      "meaning": "正确发音"
+    },
+    {
+      "pattern": "pronounce someone innocent",
+      "meaning": "宣布某人无罪"
+    },
+    {
+      "pattern": "pronounce the name",
+      "meaning": "读这个名字"
+    },
+    {
+      "pattern": "hard to pronounce",
+      "meaning": "难读"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "How do you {{w}} this word?",
+      "cn": "这个词怎么念？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many learners {{w}} the \"th\" sound wrongly.",
+      "cn": "很多学习者把 th 音读错。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The judge {{w}}d him innocent.",
+      "cn": "法官宣布他无罪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her name is hard to {{w}}.",
+      "cn": "她的名字很难念。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词是 pronunciation",
+      "text": "中间没有 o。",
+      "wrong": "pronounciation",
+      "right": "pronunciation"
+    },
+    {
+      "tip": "过去式 pronounced",
+      "text": "加 d。",
+      "wrong": "pronouncet",
+      "right": "pronounced"
+    },
+    {
+      "tip": "也可指\"宣布\"",
+      "text": "pronounce a verdict。",
+      "wrong": "pronounce a word 表\"宣布\"",
+      "right": "pronounce a verdict 表\"宣布\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pronounce",
+        "发音（动词）",
+        "pronounce a word"
+      ],
+      [
+        "pronunciation",
+        "发音（名词）",
+        "clear pronunciation"
+      ],
+      [
+        "mispronounce",
+        "读错",
+        "mispronounce my name"
+      ],
+      [
+        "speak",
+        "讲话",
+        "speak English"
+      ],
+      [
+        "say",
+        "说",
+        "say it again"
+      ]
+    ],
+    "chant": "发音的动词 pronounce，名词 pronunciation。"
+  },
+  "fills": [
+    {
+      "sentence": "How do you ___ this word?",
+      "answer": "pronounce",
+      "hint": "发音"
+    },
+    {
+      "sentence": "Many learners ___ the \"th\" sound wrongly.",
+      "answer": "pronounce",
+      "hint": "读"
+    },
+    {
+      "sentence": "The judge ___d him innocent.",
+      "answer": "pronounce",
+      "hint": "宣布"
+    },
+    {
+      "sentence": "Her name is hard to ___.",
+      "answer": "pronounce",
+      "hint": "读"
+    },
+    {
+      "sentence": "He ___s every word very clearly.",
+      "answer": "pronounce",
+      "hint": "发音"
+    }
+  ],
+  "review": [
+    "复述口型示范的画面",
+    "名词拼写 pronunciation",
+    "还有\"宣布\"义",
+    "过去式 pronounced"
+  ],
+  "writeSample": "How do you {{w}} this word?"
+}

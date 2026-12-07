@@ -1,0 +1,210 @@
+{
+  "word": "rock",
+  "ipaUK": "rɒk",
+  "ipaUS": "rɑːk",
+  "pos": "n.",
+  "gloss": "岩石 · 摇滚乐",
+  "skin": {
+    "name": "岩石 · 摇滚",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "rock < 中世纪拉丁 rocca（崖）",
+    "origin": "山里那块硬家伙",
+    "sense": "也是摇滚"
+  },
+  "scene": {
+    "main": "溪水绕着一块大石头分岔流下去，一个人背着包站到石头顶上，抬脚试了试稳不稳，远处雪山一片——地上最硬的那种大块",
+    "sub": "不可数指材料，可数指一块",
+    "template": "rock",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rock",
+      "p": "/rɒk/",
+      "m": "岩石；摇滚"
+    },
+    {
+      "pos": "adj.",
+      "w": "rocky",
+      "p": "/ˈrɒki/",
+      "m": "多岩石的"
+    },
+    {
+      "pos": "n.",
+      "w": "stone",
+      "p": "/stəʊn/",
+      "m": "石头"
+    },
+    {
+      "pos": "n.",
+      "w": "cliff",
+      "p": "/klɪf/",
+      "m": "悬崖"
+    },
+    {
+      "pos": "n.",
+      "w": "boulder",
+      "p": "/ˈbəʊldə/",
+      "m": "大圆石"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "v.",
+      "w": "swing",
+      "p": "/swɪŋ/",
+      "m": "摇动"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "solid rock",
+      "meaning": "坚硬的岩石"
+    },
+    {
+      "pattern": "rock music",
+      "meaning": "摇滚乐"
+    },
+    {
+      "pattern": "a rock formation",
+      "meaning": "岩层；岩石构造"
+    },
+    {
+      "pattern": "rock a baby",
+      "meaning": "轻摇婴儿"
+    },
+    {
+      "pattern": "as hard as a rock",
+      "meaning": "硬得像石头"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The path was cut into the {{w}}.",
+      "cn": "这条路是从岩石里凿出来的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He climbed onto a flat {{w}} to rest.",
+      "cn": "他爬到一块平石头上休息。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "My brother only listens to {{w}} music.",
+      "cn": "我哥只听摇滚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boat hit a {{w}} near the shore.",
+      "cn": "船在岸边撞上了礁石。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一块石头 a rock",
+      "text": "材料不可数。",
+      "wrong": "a lot of rocks 表材料",
+      "right": "solid rock"
+    },
+    {
+      "tip": "rock 也指摇滚",
+      "text": "rock music。",
+      "wrong": "rock musics",
+      "right": "rock music"
+    },
+    {
+      "tip": "多石的是 rocky",
+      "text": "不是 rockly。",
+      "wrong": "a rockly path",
+      "right": "a rocky path"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rock",
+        "岩石；摇滚",
+        "a big rock"
+      ],
+      [
+        "stone",
+        "石头",
+        "a small stone"
+      ],
+      [
+        "cliff",
+        "悬崖",
+        "stand on the cliff"
+      ],
+      [
+        "rock music",
+        "摇滚乐",
+        "listen to rock music"
+      ],
+      [
+        "rocky",
+        "多石的",
+        "a rocky path"
+      ]
+    ],
+    "chant": "大块 rock，小块 stone，悬崖 cliff。"
+  },
+  "fills": [
+    {
+      "sentence": "The path was cut into the ___.",
+      "answer": "rock",
+      "hint": "岩石"
+    },
+    {
+      "sentence": "He climbed onto a flat ___ to rest.",
+      "answer": "rock",
+      "hint": "石头"
+    },
+    {
+      "sentence": "My brother only listens to ___ music.",
+      "answer": "rock",
+      "hint": "摇滚"
+    },
+    {
+      "sentence": "The boat hit a ___ near the shore.",
+      "answer": "rock",
+      "hint": "礁石"
+    },
+    {
+      "sentence": "The ground here is solid ___.",
+      "answer": "rock",
+      "hint": "岩石"
+    }
+  ],
+  "review": [
+    "复述站上溪边大石",
+    "可数/不可数",
+    "与 stone 大小",
+    "rock music"
+  ],
+  "writeSample": "The path was cut into the {{w}}."
+}

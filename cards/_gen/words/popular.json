@@ -1,0 +1,210 @@
+{
+  "word": "popular",
+  "ipaUK": "ˈpɒpjələ",
+  "ipaUS": "ˈpɑːpjələr",
+  "pos": "adj.",
+  "gloss": "受欢迎的 · 流行的",
+  "skin": {
+    "name": "受欢迎的 · 流行的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "popular < 拉丁 populus（人民）",
+    "origin": "人民都喜欢的",
+    "sense": "受欢迎、大众的"
+  },
+  "scene": {
+    "main": "傍晚这家小馆子门口挤满了人，端着杯子站在外头聊天，座位早就没了——大家都愿意来的那种受欢迎",
+    "sub": "受欢迎用 popular with",
+    "template": "popular",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "popular",
+      "p": "/ˈpɒpjələ/",
+      "m": "受欢迎的"
+    },
+    {
+      "pos": "n.",
+      "w": "popularity",
+      "p": "/ˌpɒpjuˈlærəti/",
+      "m": "受欢迎"
+    },
+    {
+      "pos": "v.",
+      "w": "popularise",
+      "p": "/ˈpɒpjələraɪz/",
+      "m": "使流行"
+    },
+    {
+      "pos": "adj.",
+      "w": "unpopular",
+      "p": "/ʌnˈpɒpjələ/",
+      "m": "不受欢迎的"
+    },
+    {
+      "pos": "adj.",
+      "w": "famous",
+      "p": "/ˈfeɪməs/",
+      "m": "著名的"
+    },
+    {
+      "pos": "adj.",
+      "w": "common",
+      "p": "/ˈkɒmən/",
+      "m": "常见的"
+    },
+    {
+      "pos": "n.",
+      "w": "favourite",
+      "p": "/ˈfeɪvərɪt/",
+      "m": "最爱"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "popular with students",
+      "meaning": "受学生欢迎"
+    },
+    {
+      "pattern": "increasingly popular",
+      "meaning": "越来越受欢迎"
+    },
+    {
+      "pattern": "popular culture",
+      "meaning": "大众文化"
+    },
+    {
+      "pattern": "popular science",
+      "meaning": "通俗科学"
+    },
+    {
+      "pattern": "a popular choice",
+      "meaning": "热门选择"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This song is very {{w}} with young people.",
+      "cn": "这首歌在年轻人中很受欢迎。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The course has become {{w}} in recent years.",
+      "cn": "这门课近年变得很受欢迎。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Online shopping is {{w}} for its low prices.",
+      "cn": "网购因价格低而流行。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wrote about {{w}} culture for a magazine.",
+      "cn": "他为一家杂志写大众文化。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"受…欢迎\"用 with",
+      "text": "不用 by。",
+      "wrong": "popular by students",
+      "right": "popular with students"
+    },
+    {
+      "tip": "popular 是形容词",
+      "text": "名词 popularity。",
+      "wrong": "gain popular",
+      "right": "gain popularity"
+    },
+    {
+      "tip": "famous 是\"出名\"",
+      "text": "popular 是\"受欢迎\"。",
+      "wrong": "He is famous 表受欢迎",
+      "right": "famous"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "popular",
+        "受欢迎的",
+        "popular with kids"
+      ],
+      [
+        "famous",
+        "著名的",
+        "a famous writer"
+      ],
+      [
+        "common",
+        "常见的",
+        "a common mistake"
+      ],
+      [
+        "unpopular",
+        "不受欢迎的",
+        "an unpopular rule"
+      ],
+      [
+        "popularity",
+        "人气",
+        "gain popularity"
+      ]
+    ],
+    "chant": "受欢迎 popular，出名 famous，常见 common。"
+  },
+  "fills": [
+    {
+      "sentence": "This song is very ___ with young people.",
+      "answer": "popular",
+      "hint": "受欢迎"
+    },
+    {
+      "sentence": "The course has become ___ in recent years.",
+      "answer": "popular",
+      "hint": "受欢迎"
+    },
+    {
+      "sentence": "Online shopping is ___ for its low prices.",
+      "answer": "popular",
+      "hint": "流行"
+    },
+    {
+      "sentence": "He wrote about ___ culture.",
+      "answer": "popular",
+      "hint": "大众"
+    },
+    {
+      "sentence": "The new cafe is ___ with students.",
+      "answer": "popular",
+      "hint": "受欢迎"
+    }
+  ],
+  "review": [
+    "复述小馆子挤满人",
+    "popular with",
+    "与 famous 区别",
+    "popularity 名词"
+  ],
+  "writeSample": "This song is very {{w}} with young people."
+}

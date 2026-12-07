@@ -1,0 +1,210 @@
+{
+  "word": "refuse",
+  "ipaUK": "rɪˈfjuːz",
+  "ipaUS": "rɪˈfjuːz",
+  "pos": "v.",
+  "gloss": "拒绝 · 谢绝",
+  "skin": {
+    "name": "拒绝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "refuse < re（回）+ fundere（倒）",
+    "origin": "把递过来的推回去",
+    "sense": "不接、不答应"
+  },
+  "scene": {
+    "main": "盘子又递到眼前，她抬起手掌朝外一挡，头轻轻一偏，嘴边还带着笑——递过来的东西被推回去那一下",
+    "sub": "refuse to do，不用 refusing doing",
+    "template": "refuse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "refuse",
+      "p": "/rɪˈfjuːz/",
+      "m": "拒绝"
+    },
+    {
+      "pos": "n.",
+      "w": "refusal",
+      "p": "/rɪˈfjuːzl/",
+      "m": "拒绝"
+    },
+    {
+      "pos": "n.",
+      "w": "refuse",
+      "p": "/ˈrefjuːs/",
+      "m": "垃圾（名词，重音在前）"
+    },
+    {
+      "pos": "v.",
+      "w": "accept",
+      "p": "/əkˈsept/",
+      "m": "接受"
+    },
+    {
+      "pos": "v.",
+      "w": "decline",
+      "p": "/dɪˈklaɪn/",
+      "m": "婉拒"
+    },
+    {
+      "pos": "v.",
+      "w": "reject",
+      "p": "/rɪˈdʒekt/",
+      "m": "拒绝；驳回"
+    },
+    {
+      "pos": "adj.",
+      "w": "willing",
+      "p": "/ˈwɪlɪŋ/",
+      "m": "愿意的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "refuse to do something",
+      "meaning": "拒绝做某事"
+    },
+    {
+      "pattern": "refuse an offer",
+      "meaning": "谢绝提议"
+    },
+    {
+      "pattern": "refuse permission",
+      "meaning": "不予许可"
+    },
+    {
+      "pattern": "refuse collection",
+      "meaning": "垃圾收运"
+    },
+    {
+      "pattern": "flatly refuse",
+      "meaning": "断然拒绝"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d to answer the question.",
+      "cn": "他拒绝回答这个问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d the offer politely.",
+      "cn": "她礼貌地谢绝了这份好意。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop {{w}}s to take back opened goods.",
+      "cn": "这家店不收已拆封的货。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d to sign the paper.",
+      "cn": "他们拒绝签字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "refuse to do",
+      "text": "不用 doing。",
+      "wrong": "refuse going",
+      "right": "refuse to go"
+    },
+    {
+      "tip": "名词 refuse 是\"垃圾\"",
+      "text": "重音在前。",
+      "wrong": "refuse 名词读 /rɪˈfjuːz/",
+      "right": "读 /ˈrefjuːs/"
+    },
+    {
+      "tip": "婉拒是 decline",
+      "text": "refuse 更直接。",
+      "wrong": "refuse 与 decline 一样强",
+      "right": "refuse 比 decline 更强"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "refuse",
+        "拒绝",
+        "refuse to go"
+      ],
+      [
+        "decline",
+        "婉拒",
+        "decline an invitation"
+      ],
+      [
+        "reject",
+        "驳回",
+        "reject the plan"
+      ],
+      [
+        "accept",
+        "接受",
+        "accept the offer"
+      ],
+      [
+        "refusal",
+        "拒绝（名词）",
+        "a firm refusal"
+      ]
+    ],
+    "chant": "拒绝 refuse，婉拒 decline，驳回 reject。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___d to answer the question.",
+      "answer": "refuse",
+      "hint": "拒绝"
+    },
+    {
+      "sentence": "She ___d the offer politely.",
+      "answer": "refuse",
+      "hint": "谢绝"
+    },
+    {
+      "sentence": "The shop ___s to take back opened goods.",
+      "answer": "refuse",
+      "hint": "拒绝"
+    },
+    {
+      "sentence": "They ___d to sign the paper.",
+      "answer": "refuse",
+      "hint": "拒绝"
+    },
+    {
+      "sentence": "Her ___al surprised everyone.",
+      "answer": "refuse",
+      "hint": "拒绝"
+    }
+  ],
+  "review": [
+    "复述抬手挡回的画面",
+    "refuse to do",
+    "名词 refuse 是垃圾",
+    "与 decline 程度"
+  ],
+  "writeSample": "He {{w}}d to answer the question."
+}

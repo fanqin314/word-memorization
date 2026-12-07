@@ -1,0 +1,210 @@
+{
+  "word": "runner",
+  "ipaUK": "ˈrʌnə",
+  "ipaUS": "ˈrʌnər",
+  "pos": "n.",
+  "gloss": "跑步者 · 赛跑选手",
+  "skin": {
+    "name": "跑步者",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "runner < run（跑）+ -n- + -er（人）",
+    "origin": "一直在跑的那个人",
+    "sense": "runner-up 是亚军"
+  },
+  "scene": {
+    "main": "她沿着湖边那条土路往前跑，头发扎成马尾在背后甩，水在左边亮着，脚下扬起一点尘——一直在跑的那个身影",
+    "sub": "runner-up 是亚军",
+    "template": "runner",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "runner",
+      "p": "/ˈrʌnə/",
+      "m": "跑步者"
+    },
+    {
+      "pos": "v.",
+      "w": "run",
+      "p": "/rʌn/",
+      "m": "跑"
+    },
+    {
+      "pos": "n.",
+      "w": "running",
+      "p": "/ˈrʌnɪŋ/",
+      "m": "跑步"
+    },
+    {
+      "pos": "n.",
+      "w": "marathon",
+      "p": "/ˈmærəθən/",
+      "m": "马拉松"
+    },
+    {
+      "pos": "n.",
+      "w": "athlete",
+      "p": "/ˈæθliːt/",
+      "m": "运动员"
+    },
+    {
+      "pos": "n.",
+      "w": "coach",
+      "p": "/kəʊtʃ/",
+      "m": "教练"
+    },
+    {
+      "pos": "n.",
+      "w": "race",
+      "p": "/reɪs/",
+      "m": "赛跑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a long-distance runner",
+      "meaning": "长跑运动员"
+    },
+    {
+      "pattern": "a marathon runner",
+      "meaning": "马拉松选手"
+    },
+    {
+      "pattern": "a keen runner",
+      "meaning": "热衷跑步的人"
+    },
+    {
+      "pattern": "the runner-up",
+      "meaning": "亚军"
+    },
+    {
+      "pattern": "a fast runner",
+      "meaning": "跑得快的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is the fastest {{w}} in our class.",
+      "cn": "她是我们班跑得最快的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s set off at seven in the morning.",
+      "cn": "跑者们早上七点出发。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He came second, so he was the {{w}}-up.",
+      "cn": "他得了第二，也就是亚军。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} got a bottle of water at the finish.",
+      "cn": "每位选手在终点领到一瓶水。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "双写 n 加 er",
+      "text": "runner。",
+      "wrong": "runer",
+      "right": "runner"
+    },
+    {
+      "tip": "亚军是 runner-up",
+      "text": "不是 winner-up。",
+      "wrong": "winner-up",
+      "right": "runner-up"
+    },
+    {
+      "tip": "复数 runners",
+      "text": "直接加 s。",
+      "wrong": "runneres",
+      "right": "runners"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "runner",
+        "跑步者",
+        "a fast runner"
+      ],
+      [
+        "running",
+        "跑步",
+        "go running"
+      ],
+      [
+        "athlete",
+        "运动员",
+        "a young athlete"
+      ],
+      [
+        "runner-up",
+        "亚军",
+        "the runner-up"
+      ],
+      [
+        "race",
+        "赛跑",
+        "run a race"
+      ]
+    ],
+    "chant": "跑步的人 runner，跑步 running，亚军 runner-up。"
+  },
+  "fills": [
+    {
+      "sentence": "She is the fastest ___ in our class.",
+      "answer": "runner",
+      "hint": "跑步者"
+    },
+    {
+      "sentence": "The ___s set off at seven in the morning.",
+      "answer": "runner",
+      "hint": "选手"
+    },
+    {
+      "sentence": "He came second, so he was the ___-up.",
+      "answer": "runner",
+      "hint": "亚军"
+    },
+    {
+      "sentence": "Every ___ got a bottle of water at the finish.",
+      "answer": "runner",
+      "hint": "选手"
+    },
+    {
+      "sentence": "Two ___s dropped out of the race.",
+      "answer": "runner",
+      "hint": "选手"
+    }
+  ],
+  "review": [
+    "复述湖边跑步的画面",
+    "双写 n",
+    "runner-up 亚军",
+    "-er 指人"
+  ],
+  "writeSample": "She is the fastest {{w}} in our class."
+}

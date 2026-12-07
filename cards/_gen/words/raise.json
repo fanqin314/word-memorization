@@ -1,0 +1,210 @@
+{
+  "word": "raise",
+  "ipaUK": "reɪz",
+  "ipaUS": "reɪz",
+  "pos": "v.",
+  "gloss": "举起 · 提高 · 养育",
+  "skin": {
+    "name": "举起 · 提高",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "raise < 古诺斯语 reisa（使立起）",
+    "origin": "把东西举上去",
+    "sense": "也是\"养、筹\""
+  },
+  "scene": {
+    "main": "教室里那个女孩把手举过桌面，手臂笔直地停在空中，等着老师点她——把东西往上抬、让它高起来那个动作",
+    "sub": "及物动词；rise 是自己升",
+    "template": "raise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "raise",
+      "p": "/reɪz/",
+      "m": "举起；提高"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升"
+    },
+    {
+      "pos": "v.",
+      "w": "lift",
+      "p": "/lɪft/",
+      "m": "举起；抬起"
+    },
+    {
+      "pos": "n.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "增长"
+    },
+    {
+      "pos": "v.",
+      "w": "grow",
+      "p": "/ɡrəʊ/",
+      "m": "种植；生长"
+    },
+    {
+      "pos": "v.",
+      "w": "collect",
+      "p": "/kəˈlekt/",
+      "m": "募集"
+    },
+    {
+      "pos": "n.",
+      "w": "increase",
+      "p": "/ˈɪŋkriːs/",
+      "m": "增加"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "raise awareness",
+      "meaning": "提高认识"
+    },
+    {
+      "pattern": "raise funds",
+      "meaning": "筹集资金"
+    },
+    {
+      "pattern": "raise a child",
+      "meaning": "养育孩子"
+    },
+    {
+      "pattern": "raise a question",
+      "meaning": "提出问题"
+    },
+    {
+      "pattern": "raise your hand",
+      "meaning": "举手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} your hand if you know.",
+      "cn": "知道的请举手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d money for the hospital.",
+      "cn": "他们为医院筹了钱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The campaign aims to {{w}} awareness of waste.",
+      "cn": "这场活动旨在提高对浪费的认识。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}}d by his grandmother.",
+      "cn": "他是奶奶带大的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "raise 及物",
+      "text": "rise 不及物。",
+      "wrong": "prices raise",
+      "right": "prices rise"
+    },
+    {
+      "tip": "过去式 raised",
+      "text": "rise 的是 rose。",
+      "wrong": "He rise his hand",
+      "right": "He raised his hand"
+    },
+    {
+      "tip": "养孩子用 raise",
+      "text": "也可 bring up。",
+      "wrong": "grow a child",
+      "right": "raise a child"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "raise",
+        "举起（及物）",
+        "raise your hand"
+      ],
+      [
+        "rise",
+        "上升（不及物）",
+        "the sun rises"
+      ],
+      [
+        "lift",
+        "抬起",
+        "lift the box"
+      ],
+      [
+        "grow",
+        "种植",
+        "grow rice"
+      ],
+      [
+        "increase",
+        "增加",
+        "increase prices"
+      ]
+    ],
+    "chant": "举手 raise，太阳升起 rise，抬起 lift。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ your hand if you know.",
+      "answer": "raise",
+      "hint": "举"
+    },
+    {
+      "sentence": "They ___d money for the hospital.",
+      "answer": "raise",
+      "hint": "筹"
+    },
+    {
+      "sentence": "The campaign aims to ___ awareness of waste.",
+      "answer": "raise",
+      "hint": "提高"
+    },
+    {
+      "sentence": "He was ___d by his grandmother.",
+      "answer": "raise",
+      "hint": "养育"
+    },
+    {
+      "sentence": "Do not ___ your voice at me.",
+      "answer": "raise",
+      "hint": "提高"
+    }
+  ],
+  "review": [
+    "复述举手等点名的画面",
+    "raise 及物 / rise 不及物",
+    "过去式 raised",
+    "raise money 筹款"
+  ],
+  "writeSample": "Please {{w}} your hand if you know."
+}

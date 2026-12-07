@@ -1,0 +1,210 @@
+{
+  "word": "roll",
+  "ipaUK": "rəʊl",
+  "ipaUS": "roʊl",
+  "pos": "v.",
+  "gloss": "滚动 · 卷起",
+  "skin": {
+    "name": "滚动 · 卷",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "roll < 拉丁 rotula（小轮）",
+    "origin": "一圈一圈转着走",
+    "sense": "卷起来也叫它"
+  },
+  "scene": {
+    "main": "她弯腰把那个橙色的球放在沙滩上，手掌在后头一推，球顺着坡滚出去，影子跟着一起走——一圈一圈转着往前这件事",
+    "sub": "roll up your sleeves 是卷袖子",
+    "template": "roll",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "roll",
+      "p": "/rəʊl/",
+      "m": "滚动；卷"
+    },
+    {
+      "pos": "n.",
+      "w": "roll",
+      "p": "/rəʊl/",
+      "m": "一卷；小面包"
+    },
+    {
+      "pos": "n.",
+      "w": "roller",
+      "p": "/ˈrəʊlə/",
+      "m": "滚筒；卷发筒"
+    },
+    {
+      "pos": "v.",
+      "w": "spin",
+      "p": "/spɪn/",
+      "m": "旋转"
+    },
+    {
+      "pos": "v.",
+      "w": "turn",
+      "p": "/tɜːn/",
+      "m": "转动"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "v.",
+      "w": "unfold",
+      "p": "/ʌnˈfəʊld/",
+      "m": "展开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "roll down a hill",
+      "meaning": "滚下山坡"
+    },
+    {
+      "pattern": "roll up your sleeves",
+      "meaning": "卷起袖子"
+    },
+    {
+      "pattern": "a roll of paper",
+      "meaning": "一卷纸"
+    },
+    {
+      "pattern": "a bread roll",
+      "meaning": "小圆面包"
+    },
+    {
+      "pattern": "roll out",
+      "meaning": "铺开；推出"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The ball {{w}}ed under the car.",
+      "cn": "球滚到车底下了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed up his sleeves and washed the dishes.",
+      "cn": "他卷起袖子洗碗。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She bought a {{w}} of paper for the poster.",
+      "cn": "她买了一卷纸做海报。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old bus {{w}}ed slowly down the hill.",
+      "cn": "那辆旧公交慢慢溜下山坡。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "卷起是 roll up",
+      "text": "铺开是 roll out。",
+      "wrong": "roll up the map 表\"铺开\"",
+      "right": "roll up the map 表\"卷起\""
+    },
+    {
+      "tip": "与 row 不同",
+      "text": "row 是\"划船、一排\"。",
+      "wrong": "roll a boat",
+      "right": "row a boat"
+    },
+    {
+      "tip": "一卷是 a roll of",
+      "text": "量词别丢。",
+      "wrong": "a roll paper",
+      "right": "a roll of paper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "roll",
+        "滚动；卷",
+        "roll the ball"
+      ],
+      [
+        "spin",
+        "旋转",
+        "spin a wheel"
+      ],
+      [
+        "roll up",
+        "卷起",
+        "roll up your sleeves"
+      ],
+      [
+        "a roll of",
+        "一卷",
+        "a roll of paper"
+      ],
+      [
+        "bread roll",
+        "小圆面包",
+        "a warm bread roll"
+      ]
+    ],
+    "chant": "滚动 roll，旋转 spin，卷起 roll up。"
+  },
+  "fills": [
+    {
+      "sentence": "The ball ___ed under the car.",
+      "answer": "roll",
+      "hint": "滚"
+    },
+    {
+      "sentence": "He ___ed up his sleeves and washed up.",
+      "answer": "roll",
+      "hint": "卷"
+    },
+    {
+      "sentence": "She bought a ___ of paper for the poster.",
+      "answer": "roll",
+      "hint": "卷"
+    },
+    {
+      "sentence": "The old bus ___ed slowly down the hill.",
+      "answer": "roll",
+      "hint": "滚"
+    },
+    {
+      "sentence": "Do not ___ your eyes at me.",
+      "answer": "roll",
+      "hint": "转"
+    }
+  ],
+  "review": [
+    "复述推球滚动的画面",
+    "roll up / roll out",
+    "与 spin 区别",
+    "a roll of 一卷"
+  ],
+  "writeSample": "The ball {{w}}ed under the car."
+}

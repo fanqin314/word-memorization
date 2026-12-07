@@ -1,0 +1,210 @@
+{
+  "word": "rise",
+  "ipaUK": "raɪz",
+  "ipaUS": "raɪz",
+  "pos": "v.",
+  "gloss": "上升 · 增加",
+  "skin": {
+    "name": "上升 · 涨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "rise < 古英语 risan（起来）",
+    "origin": "自己往上升",
+    "sense": "不及物，过去式 rose"
+  },
+  "scene": {
+    "main": "那个彩色大气球慢慢离开地面，越飘越高，地上的人仰头跟着看，田野一片片摊开——自己往上走、不用别人抬的那件事",
+    "sub": "不及物；及物的\"抬起\"是 raise",
+    "template": "rise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升；起身"
+    },
+    {
+      "pos": "n.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "增长；上涨"
+    },
+    {
+      "pos": "adj.",
+      "w": "rising",
+      "p": "/ˈraɪzɪŋ/",
+      "m": "上升的"
+    },
+    {
+      "pos": "v.",
+      "w": "raise",
+      "p": "/reɪz/",
+      "m": "举起（及物）"
+    },
+    {
+      "pos": "v.",
+      "w": "increase",
+      "p": "/ɪnˈkriːs/",
+      "m": "增加"
+    },
+    {
+      "pos": "v.",
+      "w": "fall",
+      "p": "/fɔːl/",
+      "m": "下降"
+    },
+    {
+      "pos": "n.",
+      "w": "sunrise",
+      "p": "/ˈsʌnraɪz/",
+      "m": "日出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a sharp rise",
+      "meaning": "急剧上涨"
+    },
+    {
+      "pattern": "rise steadily",
+      "meaning": "稳步上升"
+    },
+    {
+      "pattern": "rise to your feet",
+      "meaning": "站起身"
+    },
+    {
+      "pattern": "a rise in prices",
+      "meaning": "物价上涨"
+    },
+    {
+      "pattern": "the sun rises",
+      "meaning": "太阳升起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Prices have {{w}}n sharply this year.",
+      "cn": "今年物价急剧上涨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun {{w}}s at six in summer.",
+      "cn": "夏天太阳六点升起。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}} to his feet and left the room.",
+      "cn": "他站起身离开了房间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There has been a {{w}} in house prices.",
+      "cn": "房价出现了上涨。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rise 不及物",
+      "text": "raise 及物。",
+      "wrong": "Prices raised last year.",
+      "right": "Prices rose last year."
+    },
+    {
+      "tip": "过去式 rose，分词 risen",
+      "text": "不是 rised。",
+      "wrong": "has rised",
+      "right": "has risen"
+    },
+    {
+      "tip": "物价上涨 a rise in prices",
+      "text": "用 in。",
+      "wrong": "a rise of prices 更常说 in",
+      "right": "a rise in prices"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rise",
+        "上升（不及物）",
+        "prices rise"
+      ],
+      [
+        "raise",
+        "举起（及物）",
+        "raise prices"
+      ],
+      [
+        "increase",
+        "增加",
+        "increase sales"
+      ],
+      [
+        "fall",
+        "下降",
+        "prices fall"
+      ],
+      [
+        "sunrise",
+        "日出",
+        "before sunrise"
+      ]
+    ],
+    "chant": "自己升 rise，把物抬 raise，过去式 rose。"
+  },
+  "fills": [
+    {
+      "sentence": "Prices have ___n sharply this year.",
+      "answer": "rise",
+      "hint": "上涨"
+    },
+    {
+      "sentence": "The sun ___s at six in summer.",
+      "answer": "rise",
+      "hint": "升起"
+    },
+    {
+      "sentence": "He ___ to his feet and left.",
+      "answer": "rise",
+      "hint": "站起"
+    },
+    {
+      "sentence": "There has been a ___ in house prices.",
+      "answer": "rise",
+      "hint": "上涨"
+    },
+    {
+      "sentence": "Smoke was ___ing from the chimney.",
+      "answer": "rise",
+      "hint": "升起"
+    }
+  ],
+  "review": [
+    "复述热气球升空的画面",
+    "不及物 vs raise",
+    "rose / risen",
+    "a rise in"
+  ],
+  "writeSample": "Prices have {{w}}n sharply this year."
+}

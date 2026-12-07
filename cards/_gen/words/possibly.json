@@ -1,0 +1,210 @@
+{
+  "word": "possibly",
+  "ipaUK": "ˈpɒsəbli",
+  "ipaUS": "ˈpɑːsəbli",
+  "pos": "adv.",
+  "gloss": "可能 · 也许",
+  "skin": {
+    "name": "可能 · 也许",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "possibly < possible（可能的）+ -ly",
+    "origin": "有那个可能地",
+    "sense": "拿不准就这么说"
+  },
+  "scene": {
+    "main": "半边天压着雨、半边漏下阳光，她拎着篮子站在坡上抬头看，头顶飘出一个带花园的念头——去还是不去，说不准",
+    "sub": "can’t possibly 是\"绝不可能\"",
+    "template": "possibly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "possibly",
+      "p": "/ˈpɒsəbli/",
+      "m": "可能；也许"
+    },
+    {
+      "pos": "adj.",
+      "w": "possible",
+      "p": "/ˈpɒsəbl/",
+      "m": "可能的"
+    },
+    {
+      "pos": "n.",
+      "w": "possibility",
+      "p": "/ˌpɒsəˈbɪləti/",
+      "m": "可能性"
+    },
+    {
+      "pos": "adj.",
+      "w": "impossible",
+      "p": "/ɪmˈpɒsəbl/",
+      "m": "不可能的"
+    },
+    {
+      "pos": "adv.",
+      "w": "probably",
+      "p": "/ˈprɒbəbli/",
+      "m": "很可能"
+    },
+    {
+      "pos": "adv.",
+      "w": "perhaps",
+      "p": "/pəˈhæps/",
+      "m": "也许"
+    },
+    {
+      "pos": "adj.",
+      "w": "likely",
+      "p": "/ˈlaɪkli/",
+      "m": "可能的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "could possibly",
+      "meaning": "或许能够"
+    },
+    {
+      "pattern": "quite possibly",
+      "meaning": "很有可能"
+    },
+    {
+      "pattern": "can’t possibly",
+      "meaning": "绝不可能"
+    },
+    {
+      "pattern": "as soon as possible",
+      "meaning": "尽快"
+    },
+    {
+      "pattern": "possibly the best",
+      "meaning": "可能是最好的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} finish it by Friday?",
+      "cn": "你有可能周五前做完吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is quite {{w}} the best player here.",
+      "cn": "他很可能是这里最好的球员。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I cannot {{w}} agree with you.",
+      "cn": "我绝不能同意你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The delay was {{w}} caused by snow.",
+      "cn": "延误可能是雪造成的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "can’t possibly 语气强",
+      "text": "表\"绝不可能\"。",
+      "wrong": "I can’t possibly go 表\"不能去\"",
+      "right": "I can’t possibly go 表\"绝不可能\""
+    },
+    {
+      "tip": "possibly 是副词",
+      "text": "possible 是形容词。",
+      "wrong": "a possibly answer",
+      "right": "a possible answer"
+    },
+    {
+      "tip": "quite possibly 很常见",
+      "text": "别漏 quite。",
+      "wrong": "possibly the best 更常说 quite possibly",
+      "right": "quite possibly the best"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "possibly",
+        "可能",
+        "quite possibly"
+      ],
+      [
+        "probably",
+        "很可能",
+        "probably right"
+      ],
+      [
+        "perhaps",
+        "也许",
+        "perhaps later"
+      ],
+      [
+        "possible",
+        "可能的",
+        "a possible answer"
+      ],
+      [
+        "impossible",
+        "不可能的",
+        "nearly impossible"
+      ]
+    ],
+    "chant": "possibly 可能，probably 很可能，impossibly 不可能。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you ___ finish it by Friday?",
+      "answer": "possibly",
+      "hint": "可能"
+    },
+    {
+      "sentence": "He is quite ___ the best player here.",
+      "answer": "possibly",
+      "hint": "很可能"
+    },
+    {
+      "sentence": "I cannot ___ agree with you.",
+      "answer": "possibly",
+      "hint": "绝"
+    },
+    {
+      "sentence": "The delay was ___ caused by snow.",
+      "answer": "possibly",
+      "hint": "可能"
+    },
+    {
+      "sentence": "She is ___ the kindest person I know.",
+      "answer": "possibly",
+      "hint": "也许"
+    }
+  ],
+  "review": [
+    "复述半边雨半边晴",
+    "can’t possibly 很强",
+    "与 probably 程度差",
+    "possible 形容词"
+  ],
+  "writeSample": "Could you {{w}} finish it by Friday?"
+}

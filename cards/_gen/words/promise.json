@@ -1,0 +1,210 @@
+{
+  "word": "promise",
+  "ipaUK": "ˈprɒmɪs",
+  "ipaUS": "ˈprɑːmɪs",
+  "pos": "v.",
+  "gloss": "承诺 · 诺言",
+  "skin": {
+    "name": "承诺 · 答应",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "promise < 拉丁 pro（向前）+ mittere（送出）",
+    "origin": "把话先送出去、后面兑现",
+    "sense": "答应了就得算"
+  },
+  "scene": {
+    "main": "两个孩子面对面站在水边，男孩把手里的小花递过去，眼睛看着对方等一个点头——把话先说出口、后面得兑现的那句",
+    "sub": "promise to do，不用 promise doing",
+    "template": "promise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "promise",
+      "p": "/ˈprɒmɪs/",
+      "m": "承诺；答应"
+    },
+    {
+      "pos": "n.",
+      "w": "promise",
+      "p": "/ˈprɒmɪs/",
+      "m": "诺言；潜力"
+    },
+    {
+      "pos": "adj.",
+      "w": "promising",
+      "p": "/ˈprɒmɪsɪŋ/",
+      "m": "有前景的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unpromising",
+      "p": "/ʌnˈprɒmɪsɪŋ/",
+      "m": "没前途的"
+    },
+    {
+      "pos": "n.",
+      "w": "agreement",
+      "p": "/əˈɡriːmənt/",
+      "m": "约定"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "诺言"
+    },
+    {
+      "pos": "v.",
+      "w": "swear",
+      "p": "/sweə/",
+      "m": "发誓"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep a promise",
+      "meaning": "信守承诺"
+    },
+    {
+      "pattern": "break a promise",
+      "meaning": "违背诺言"
+    },
+    {
+      "pattern": "promise to do something",
+      "meaning": "承诺做某事"
+    },
+    {
+      "pattern": "show promise",
+      "meaning": "展现潜力"
+    },
+    {
+      "pattern": "make a promise",
+      "meaning": "许下诺言"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}d to call me tonight.",
+      "cn": "他答应今晚给我打电话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She always keeps her {{w}}s.",
+      "cn": "她总是信守诺言。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The young player shows great {{w}}.",
+      "cn": "这名年轻选手很有潜力。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not make a {{w}} you cannot keep.",
+      "cn": "别许下做不到的诺言。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "promise to do",
+      "text": "不用 doing。",
+      "wrong": "promise going",
+      "right": "promise to go"
+    },
+    {
+      "tip": "守诺言用 keep",
+      "text": "违背用 break。",
+      "wrong": "hold a promise",
+      "right": "keep a promise"
+    },
+    {
+      "tip": "promising 是\"有前途\"",
+      "text": "不是\"在承诺\"。",
+      "wrong": "a promising answer 表\"承诺\"",
+      "right": "a promising answer 表\"有前途\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "promise",
+        "承诺",
+        "keep a promise"
+      ],
+      [
+        "agree",
+        "同意",
+        "agree with you"
+      ],
+      [
+        "swear",
+        "发誓",
+        "swear to tell the truth"
+      ],
+      [
+        "promising",
+        "有前景的",
+        "a promising student"
+      ],
+      [
+        "word",
+        "诺言",
+        "give my word"
+      ]
+    ],
+    "chant": "许下 promise，守住 keep，违背 break。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___d to call me tonight.",
+      "answer": "promise",
+      "hint": "答应"
+    },
+    {
+      "sentence": "She always keeps her ___s.",
+      "answer": "promise",
+      "hint": "诺言"
+    },
+    {
+      "sentence": "The young player shows great ___.",
+      "answer": "promise",
+      "hint": "潜力"
+    },
+    {
+      "sentence": "Do not make a ___ you cannot keep.",
+      "answer": "promise",
+      "hint": "诺言"
+    },
+    {
+      "sentence": "They ___d never to tell anyone.",
+      "answer": "promise",
+      "hint": "承诺"
+    }
+  ],
+  "review": [
+    "复述递花等点头的画面",
+    "promise to do",
+    "keep/break a promise",
+    "promising 有前景"
+  ],
+  "writeSample": "He {{w}}d to call me tonight."
+}

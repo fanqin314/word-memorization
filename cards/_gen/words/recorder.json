@@ -1,0 +1,210 @@
+{
+  "word": "recorder",
+  "ipaUK": "rɪˈkɔːdə",
+  "ipaUS": "rɪˈkɔːrdər",
+  "pos": "n.",
+  "gloss": "录音机 · 竖笛",
+  "skin": {
+    "name": "录音机 · 竖笛",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "recorder < record（记录）+ -er（工具/人）",
+    "origin": "把声音记下来的那个小机器",
+    "sense": "也是竖笛"
+  },
+  "scene": {
+    "main": "她举着一支银色小录音笔伸到对方嘴前，另一只手拿着本子，被采访的人微微侧头说话——把声音装进去的那个小东西",
+    "sub": "play the recorder 是吹竖笛",
+    "template": "recorder",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "recorder",
+      "p": "/rɪˈkɔːdə/",
+      "m": "录音机；竖笛"
+    },
+    {
+      "pos": "v.",
+      "w": "record",
+      "p": "/rɪˈkɔːd/",
+      "m": "录制"
+    },
+    {
+      "pos": "n.",
+      "w": "recording",
+      "p": "/rɪˈkɔːdɪŋ/",
+      "m": "录音"
+    },
+    {
+      "pos": "n.",
+      "w": "microphone",
+      "p": "/ˈmaɪkrəfəʊn/",
+      "m": "麦克风"
+    },
+    {
+      "pos": "n.",
+      "w": "tape",
+      "p": "/teɪp/",
+      "m": "磁带"
+    },
+    {
+      "pos": "n.",
+      "w": "voice",
+      "p": "/vɔɪs/",
+      "m": "声音"
+    },
+    {
+      "pos": "n.",
+      "w": "instrument",
+      "p": "/ˈɪnstrəmənt/",
+      "m": "乐器"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a digital recorder",
+      "meaning": "数字录音机"
+    },
+    {
+      "pattern": "a voice recorder",
+      "meaning": "录音设备"
+    },
+    {
+      "pattern": "play the recorder",
+      "meaning": "吹竖笛"
+    },
+    {
+      "pattern": "a tape recorder",
+      "meaning": "磁带录音机"
+    },
+    {
+      "pattern": "a video recorder",
+      "meaning": "录像机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She turned on the {{w}} before the talk.",
+      "cn": "讲座前她打开了录音机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He kept a {{w}} in his pocket all day.",
+      "cn": "他整天在口袋里揣着录音笔。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every pupil learns to play the {{w}} at this school.",
+      "cn": "这所学校每个学生都学吹竖笛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} picked up every word.",
+      "cn": "录音机把每个字都录了下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "play the recorder 是吹竖笛",
+      "text": "不是放录音。",
+      "wrong": "play the recorder 表\"播放\"",
+      "right": "play the recorder 表\"吹竖笛\""
+    },
+    {
+      "tip": "复数 recorders",
+      "text": "直接加 s。",
+      "wrong": "recorderes",
+      "right": "recorders"
+    },
+    {
+      "tip": "也指记录员",
+      "text": "不只机器。",
+      "wrong": "a recorder 表\"机器\"",
+      "right": "a recorder 也可指\"记录员\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "recorder",
+        "录音机；竖笛",
+        "a voice recorder"
+      ],
+      [
+        "record",
+        "记录；录制",
+        "record a song"
+      ],
+      [
+        "microphone",
+        "麦克风",
+        "a wireless microphone"
+      ],
+      [
+        "tape",
+        "磁带",
+        "an old tape"
+      ],
+      [
+        "instrument",
+        "乐器",
+        "a musical instrument"
+      ]
+    ],
+    "chant": "录音机 recorder，麦克风 microphone，乐器 instrument。"
+  },
+  "fills": [
+    {
+      "sentence": "She turned on the ___ before the talk.",
+      "answer": "recorder",
+      "hint": "录音机"
+    },
+    {
+      "sentence": "He kept a ___ in his pocket all day.",
+      "answer": "recorder",
+      "hint": "录音笔"
+    },
+    {
+      "sentence": "Every pupil learns to play the ___ here.",
+      "answer": "recorder",
+      "hint": "竖笛"
+    },
+    {
+      "sentence": "The ___ picked up every word.",
+      "answer": "recorder",
+      "hint": "录音机"
+    },
+    {
+      "sentence": "Two ___s were left on the desk.",
+      "answer": "recorder",
+      "hint": "录音机"
+    }
+  ],
+  "review": [
+    "复述举录音笔的画面",
+    "play the recorder 吹竖笛",
+    "也指记录员",
+    "复数直接加 s"
+  ],
+  "writeSample": "She turned on the {{w}} before the talk."
+}

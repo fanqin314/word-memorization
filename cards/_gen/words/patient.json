@@ -1,0 +1,210 @@
+{
+  "word": "patient",
+  "ipaUK": "ˈpeɪʃnt",
+  "ipaUS": "ˈpeɪʃnt",
+  "pos": "n.",
+  "gloss": "病人 · 有耐心的",
+  "skin": {
+    "name": "病人 · 有耐心的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "patient < 拉丁 pati（忍受）",
+    "origin": "正在忍着的那个人",
+    "sense": "看病的人和能忍的人"
+  },
+  "scene": {
+    "main": "医生把听诊器贴上她的后背，她坐着配合呼吸——来看病的那个人，也是「能忍的」那个词",
+    "sub": "名词是病人，形容词是耐心的",
+    "template": "patient",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    },
+    {
+      "pos": "adj.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "有耐心的"
+    },
+    {
+      "pos": "n.",
+      "w": "patience",
+      "p": "/ˈpeɪʃns/",
+      "m": "耐心"
+    },
+    {
+      "pos": "adv.",
+      "w": "patiently",
+      "p": "/ˈpeɪʃntli/",
+      "m": "耐心地"
+    },
+    {
+      "pos": "adj.",
+      "w": "impatient",
+      "p": "/ɪmˈpeɪʃnt/",
+      "m": "不耐烦的"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə/",
+      "m": "医生"
+    },
+    {
+      "pos": "n.",
+      "w": "treatment",
+      "p": "/ˈtriːtmənt/",
+      "m": "治疗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "treat a patient",
+      "meaning": "治疗患者"
+    },
+    {
+      "pattern": "patient care",
+      "meaning": "患者护理"
+    },
+    {
+      "pattern": "be patient with",
+      "meaning": "对…有耐心"
+    },
+    {
+      "pattern": "a patient of mine",
+      "meaning": "我的一位病人"
+    },
+    {
+      "pattern": "wait patiently",
+      "meaning": "耐心等待"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor asked the {{w}} to lie down.",
+      "cn": "医生让病人躺下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please be {{w}}; the bus is coming.",
+      "cn": "耐心点，车快来了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nurses look after {{w}}s day and night.",
+      "cn": "护士日夜照顾病人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is very {{w}} with young children.",
+      "cn": "他对小孩很有耐心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"对…有耐心\"用 with",
+      "text": "不用 to。",
+      "wrong": "patient to children",
+      "right": "patient with children"
+    },
+    {
+      "tip": "\"耐心\"是 patience",
+      "text": "不是 patient。",
+      "wrong": "I have no patient",
+      "right": "I have no patience"
+    },
+    {
+      "tip": "patient 作名词是病人",
+      "text": "复数 patients。",
+      "wrong": "much patient",
+      "right": "many patients"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "patient (n.)",
+        "病人",
+        "treat a patient"
+      ],
+      [
+        "patient (adj.)",
+        "有耐心的",
+        "be patient with"
+      ],
+      [
+        "patience",
+        "耐心",
+        "lose patience"
+      ],
+      [
+        "impatient",
+        "不耐烦的",
+        "an impatient driver"
+      ],
+      [
+        "doctor",
+        "医生",
+        "see a doctor"
+      ]
+    ],
+    "chant": "病人 patient，耐心 patience，不耐烦 impatient。"
+  },
+  "fills": [
+    {
+      "sentence": "The doctor asked the ___ to lie down.",
+      "answer": "patient",
+      "hint": "病人"
+    },
+    {
+      "sentence": "Please be ___; the bus is coming.",
+      "answer": "patient",
+      "hint": "耐心的"
+    },
+    {
+      "sentence": "Nurses look after ___s day and night.",
+      "answer": "patient",
+      "hint": "病人"
+    },
+    {
+      "sentence": "He is very ___ with young children.",
+      "answer": "patient",
+      "hint": "耐心的"
+    },
+    {
+      "sentence": "She lost her ___ after an hour.",
+      "answer": "patience",
+      "hint": "耐心"
+    }
+  ],
+  "review": [
+    "复述听诊的画面",
+    "两个词性",
+    "patient with",
+    "patience 是名词"
+  ],
+  "writeSample": "Please be {{w}}; the bus is coming."
+}

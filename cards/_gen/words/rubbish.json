@@ -1,0 +1,210 @@
+{
+  "word": "rubbish",
+  "ipaUK": "ˈrʌbɪʃ",
+  "ipaUS": "ˈrʌbɪʃ",
+  "pos": "n.",
+  "gloss": "垃圾 · 废话",
+  "skin": {
+    "name": "垃圾 · 废话",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "rubbish < 古法语 robe（废物）",
+    "origin": "该扔的那堆东西",
+    "sense": "也指\"胡说\""
+  },
+  "scene": {
+    "main": "她把袋子往绿色桶上一倾，里面的东西哗啦掉进去，桶盖还开着，旁边的狗凑过来闻了一下——该扔出去的那堆东西",
+    "sub": "英式 rubbish，美式 garbage",
+    "template": "rubbish",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rubbish",
+      "p": "/ˈrʌbɪʃ/",
+      "m": "垃圾；废话"
+    },
+    {
+      "pos": "n.",
+      "w": "garbage",
+      "p": "/ˈɡɑːbɪdʒ/",
+      "m": "垃圾（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "trash",
+      "p": "/træʃ/",
+      "m": "垃圾（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "废物"
+    },
+    {
+      "pos": "n.",
+      "w": "bin",
+      "p": "/bɪn/",
+      "m": "垃圾桶"
+    },
+    {
+      "pos": "v.",
+      "w": "throw away",
+      "p": "/—/",
+      "m": "扔掉"
+    },
+    {
+      "pos": "adj.",
+      "w": "dirty",
+      "p": "/ˈdɜːti/",
+      "m": "脏的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "household rubbish",
+      "meaning": "生活垃圾"
+    },
+    {
+      "pattern": "a rubbish bin",
+      "meaning": "垃圾桶"
+    },
+    {
+      "pattern": "collect rubbish",
+      "meaning": "收集垃圾"
+    },
+    {
+      "pattern": "talk rubbish",
+      "meaning": "胡说八道"
+    },
+    {
+      "pattern": "a pile of rubbish",
+      "meaning": "一堆垃圾"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please put the {{w}} in the bin.",
+      "cn": "请把垃圾扔进桶里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The street was full of {{w}} after the fair.",
+      "cn": "集市过后街上满是垃圾。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not talk {{w}}; give me a real answer.",
+      "cn": "别胡说，给我个正经答案。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} is collected every Tuesday.",
+      "cn": "垃圾每周二收。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "rubbish 不可数",
+      "text": "不说 a rubbish。",
+      "wrong": "a rubbish",
+      "right": "some rubbish"
+    },
+    {
+      "tip": "胡说 talk rubbish",
+      "text": "不用 say rubbish。",
+      "wrong": "say rubbish",
+      "right": "talk rubbish"
+    },
+    {
+      "tip": "英式 rubbish",
+      "text": "美式 garbage。",
+      "wrong": "rubbish 在美式更常说",
+      "right": "garbage"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rubbish",
+        "垃圾（英）",
+        "throw out the rubbish"
+      ],
+      [
+        "garbage",
+        "垃圾（美）",
+        "take out the garbage"
+      ],
+      [
+        "waste",
+        "废物",
+        "factory waste"
+      ],
+      [
+        "bin",
+        "垃圾桶",
+        "the rubbish bin"
+      ],
+      [
+        "trash",
+        "垃圾（美口语）",
+        "a trash can"
+      ]
+    ],
+    "chant": "英式 rubbish，美式 garbage/trash。"
+  },
+  "fills": [
+    {
+      "sentence": "Please put the ___ in the bin.",
+      "answer": "rubbish",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "The street was full of ___ after the fair.",
+      "answer": "rubbish",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "Do not talk ___; give me a real answer.",
+      "answer": "rubbish",
+      "hint": "胡说"
+    },
+    {
+      "sentence": "___ is collected every Tuesday.",
+      "answer": "Rubbish",
+      "hint": "垃圾"
+    },
+    {
+      "sentence": "He cleared the ___ from the yard.",
+      "answer": "rubbish",
+      "hint": "垃圾"
+    }
+  ],
+  "review": [
+    "复述倒垃圾的画面",
+    "不可数",
+    "英式/美式",
+    "talk rubbish 胡说"
+  ],
+  "writeSample": "Please put the {{w}} in the bin."
+}

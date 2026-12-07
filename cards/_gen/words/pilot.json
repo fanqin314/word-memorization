@@ -1,0 +1,210 @@
+{
+  "word": "pilot",
+  "ipaUK": "ˈpaɪlət",
+  "ipaUS": "ˈpaɪlət",
+  "pos": "n.",
+  "gloss": "飞行员 · 试点的",
+  "skin": {
+    "name": "飞行员",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pilot < 希腊 pedon（舵）",
+    "origin": "掌舵把船带出去的人",
+    "sense": "现在指开飞机的"
+  },
+  "scene": {
+    "main": "他戴着肩章坐在驾驶舱里，手握操纵杆，前方跑道一直铺到天边——把整架飞机带上去的那个人",
+    "sub": "民航的；a pilot project 是试点",
+    "template": "pilot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "飞行员"
+    },
+    {
+      "pos": "adj.",
+      "w": "pilot",
+      "p": "/ˈpaɪlət/",
+      "m": "试点的"
+    },
+    {
+      "pos": "n.",
+      "w": "cockpit",
+      "p": "/ˈkɒkpɪt/",
+      "m": "驾驶舱"
+    },
+    {
+      "pos": "n.",
+      "w": "flight",
+      "p": "/flaɪt/",
+      "m": "航班"
+    },
+    {
+      "pos": "n.",
+      "w": "crew",
+      "p": "/kruː/",
+      "m": "机组"
+    },
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "驾驶；飞"
+    },
+    {
+      "pos": "n.",
+      "w": "captain",
+      "p": "/ˈkæptɪn/",
+      "m": "机长；船长"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an airline pilot",
+      "meaning": "民航飞行员"
+    },
+    {
+      "pattern": "a pilot scheme",
+      "meaning": "试点计划"
+    },
+    {
+      "pattern": "a pilot study",
+      "meaning": "初步试验研究"
+    },
+    {
+      "pattern": "pilot a programme",
+      "meaning": "试行一个项目"
+    },
+    {
+      "pattern": "a fighter pilot",
+      "meaning": "战斗机飞行员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} told us to fasten our seat belts.",
+      "cn": "飞行员让我们系好安全带。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She dreams of becoming a {{w}}.",
+      "cn": "她梦想成为飞行员。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They ran a {{w}} project in two schools.",
+      "cn": "他们在两所学校搞了个试点项目。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} landed the plane safely in the storm.",
+      "cn": "飞行员在暴风雨中安全降落。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pilot 可数",
+      "text": "a pilot。",
+      "wrong": "a pilots",
+      "right": "a pilot"
+    },
+    {
+      "tip": "a pilot study 是\"初步研究\"",
+      "text": "不是\"飞行员研究\"。",
+      "wrong": "a study of pilots 表初步研究",
+      "right": "a pilot study"
+    },
+    {
+      "tip": "pilot 也可作动词",
+      "text": "\"试行\"。",
+      "wrong": "pilot 只作名词",
+      "right": "pilot a programme"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pilot",
+        "飞行员",
+        "an airline pilot"
+      ],
+      [
+        "captain",
+        "机长",
+        "the captain spoke"
+      ],
+      [
+        "crew",
+        "机组",
+        "the cabin crew"
+      ],
+      [
+        "pilot (adj.)",
+        "试点的",
+        "a pilot project"
+      ],
+      [
+        "flight",
+        "航班",
+        "a night flight"
+      ]
+    ],
+    "chant": "开飞机的是 pilot，机长是 captain，一组人是 crew。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ told us to fasten our seat belts.",
+      "answer": "pilot",
+      "hint": "飞行员"
+    },
+    {
+      "sentence": "She dreams of becoming a ___.",
+      "answer": "pilot",
+      "hint": "飞行员"
+    },
+    {
+      "sentence": "They ran a ___ project in two schools.",
+      "answer": "pilot",
+      "hint": "试点"
+    },
+    {
+      "sentence": "The ___ landed the plane safely.",
+      "answer": "pilot",
+      "hint": "飞行员"
+    },
+    {
+      "sentence": "A ___ must check the instruments first.",
+      "answer": "pilot",
+      "hint": "飞行员"
+    }
+  ],
+  "review": [
+    "复述驾驶舱握杆的画面",
+    "pilot 也是\"试点的\"",
+    "机长是 captain",
+    "不是 plane driver"
+  ],
+  "writeSample": "She dreams of becoming a {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "quiz",
+  "ipaUK": "kwɪz",
+  "ipaUS": "kwɪz",
+  "pos": "n.",
+  "gloss": "小测验 · 问答",
+  "skin": {
+    "name": "小测验",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "quiz < 18世纪\"古怪的人\"",
+    "origin": "老师出的一串怪题",
+    "sense": "小测验、问答"
+  },
+  "scene": {
+    "main": "那人站在白板前，板上贴着一张土星的照片，底下坐的人一个接一个举手抢答——课堂上临时来的一小串题，就是它",
+    "sub": "复数是 quizzes",
+    "template": "quiz",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "quiz",
+      "p": "/kwɪz/",
+      "m": "小测验"
+    },
+    {
+      "pos": "v.",
+      "w": "quiz",
+      "p": "/kwɪz/",
+      "m": "测问"
+    },
+    {
+      "pos": "n.",
+      "w": "test",
+      "p": "/test/",
+      "m": "考试"
+    },
+    {
+      "pos": "n.",
+      "w": "exam",
+      "p": "/ɪɡˈzæm/",
+      "m": "大考"
+    },
+    {
+      "pos": "n.",
+      "w": "question",
+      "p": "/ˈkwestʃən/",
+      "m": "问题"
+    },
+    {
+      "pos": "n.",
+      "w": "answer",
+      "p": "/ˈɑːnsə/",
+      "m": "答案"
+    },
+    {
+      "pos": "n.",
+      "w": "competition",
+      "p": "/ˌkɒmpəˈtɪʃn/",
+      "m": "比赛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a quiz",
+      "meaning": "参加小测验"
+    },
+    {
+      "pattern": "a general knowledge quiz",
+      "meaning": "常识问答"
+    },
+    {
+      "pattern": "quiz someone on",
+      "meaning": "就…测问某人"
+    },
+    {
+      "pattern": "a short quiz",
+      "meaning": "小测"
+    },
+    {
+      "pattern": "a pop quiz",
+      "meaning": "随堂小测"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We have a short {{w}} every Friday.",
+      "cn": "我们每周五有一次小测。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}zed the class on last week’s words.",
+      "cn": "他就上周的单词测问了全班。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The online {{w}} takes only ten minutes.",
+      "cn": "这个在线测验只要十分钟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She got full marks on the {{w}}.",
+      "cn": "她这次小测拿了满分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 quizzes",
+      "text": "双写 z。",
+      "wrong": "two quizs",
+      "right": "two quizzes"
+    },
+    {
+      "tip": "quiz 比 test 小",
+      "text": "exam 更大。",
+      "wrong": "a final quiz 表大考",
+      "right": "a final exam"
+    },
+    {
+      "tip": "参加说 take a quiz",
+      "text": "不说 join。",
+      "wrong": "join a quiz",
+      "right": "take a quiz"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "quiz",
+        "小测验",
+        "take a quiz"
+      ],
+      [
+        "test",
+        "考试",
+        "a maths test"
+      ],
+      [
+        "exam",
+        "大考",
+        "the final exam"
+      ],
+      [
+        "question",
+        "问题",
+        "ask a question"
+      ],
+      [
+        "competition",
+        "比赛",
+        "a singing competition"
+      ]
+    ],
+    "chant": "小测 quiz，考试 test，大考 exam。"
+  },
+  "fills": [
+    {
+      "sentence": "We have a short ___ every Friday.",
+      "answer": "quiz",
+      "hint": "小测"
+    },
+    {
+      "sentence": "He ___zed the class on last week’s words.",
+      "answer": "quiz",
+      "hint": "测问"
+    },
+    {
+      "sentence": "The online ___ takes only ten minutes.",
+      "answer": "quiz",
+      "hint": "测验"
+    },
+    {
+      "sentence": "She got full marks on the ___.",
+      "answer": "quiz",
+      "hint": "小测"
+    },
+    {
+      "sentence": "Two ___zes were held this month.",
+      "answer": "quiz",
+      "hint": "小测"
+    }
+  ],
+  "review": [
+    "复述白板抢答的画面",
+    "复数 quizzes",
+    "与 test/exam 大小",
+    "take a quiz"
+  ],
+  "writeSample": "We have a short {{w}} every Friday."
+}

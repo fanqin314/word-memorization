@@ -1,0 +1,210 @@
+{
+  "word": "pardon",
+  "ipaUK": "ˈpɑːdən",
+  "ipaUS": "ˈpɑːrdən",
+  "pos": "int.",
+  "gloss": "请再说一遍 · 原谅",
+  "skin": {
+    "name": "请再说一遍 · 原谅",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pardon < 拉丁 per（完全）+ donare（给）",
+    "origin": "把过错整个给出去",
+    "sense": "没听清请再说一遍"
+  },
+  "scene": {
+    "main": "她手停在半空、眉头一皱，对面的人还在往下说——没听清，请人再说一遍就甩这个词",
+    "sub": "Pardon? 语调上扬，就是「你说啥」",
+    "template": "pardon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "int.",
+      "w": "pardon",
+      "p": "/ˈpɑːdn/",
+      "m": "请再说一遍"
+    },
+    {
+      "pos": "v.",
+      "w": "pardon",
+      "p": "/ˈpɑːdn/",
+      "m": "原谅；赦免"
+    },
+    {
+      "pos": "adj.",
+      "w": "pardonable",
+      "p": "/ˈpɑːdnəbl/",
+      "m": "可原谅的"
+    },
+    {
+      "pos": "v.",
+      "w": "forgive",
+      "p": "/fəˈɡɪv/",
+      "m": "原谅"
+    },
+    {
+      "pos": "n.",
+      "w": "forgiveness",
+      "p": "/fəˈɡɪvnəs/",
+      "m": "宽恕"
+    },
+    {
+      "pos": "adj.",
+      "w": "sorry",
+      "p": "/ˈsɒri/",
+      "m": "抱歉的"
+    },
+    {
+      "pos": "v.",
+      "w": "excuse",
+      "p": "/ɪkˈskjuːz/",
+      "m": "原谅；宽恕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pardon me",
+      "meaning": "请原谅；劳驾"
+    },
+    {
+      "pattern": "I beg your pardon",
+      "meaning": "请再说一遍"
+    },
+    {
+      "pattern": "pardon my French",
+      "meaning": "恕我说句粗话"
+    },
+    {
+      "pattern": "grant a pardon",
+      "meaning": "给予赦免"
+    },
+    {
+      "pattern": "ask for a pardon",
+      "meaning": "请求赦免"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}}? I did not catch your name.",
+      "cn": "再说一遍？我没听清你的名字。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The governor granted him a {{w}}.",
+      "cn": "州长赦免了他。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} me for interrupting you.",
+      "cn": "请原谅我打断你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He asked the teacher’s {{w}} for being late.",
+      "cn": "他因迟到请求老师原谅。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "没听清说 Pardon?",
+      "text": "升调。",
+      "wrong": "Pardon. 降调表没听清",
+      "right": "Pardon? 升调"
+    },
+    {
+      "tip": "pardon me 是\"劳驾\"",
+      "text": "pardon 后接 me。",
+      "wrong": "pardon I",
+      "right": "pardon me"
+    },
+    {
+      "tip": "名词义是\"赦免\"",
+      "text": "grant a pardon。",
+      "wrong": "give a pardon",
+      "right": "grant a pardon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pardon",
+        "请再说一遍",
+        "Pardon? Say it again."
+      ],
+      [
+        "sorry",
+        "抱歉",
+        "Sorry I am late."
+      ],
+      [
+        "excuse me",
+        "打扰一下",
+        "Excuse me, where is it?"
+      ],
+      [
+        "forgive",
+        "原谅",
+        "forgive a mistake"
+      ],
+      [
+        "pardon (n.)",
+        "赦免",
+        "grant a pardon"
+      ]
+    ],
+    "chant": "没听清说 Pardon，撞到人说 Sorry，开口问路说 Excuse me。"
+  },
+  "fills": [
+    {
+      "sentence": "___? I did not catch your name.",
+      "answer": "Pardon",
+      "hint": "再说一遍"
+    },
+    {
+      "sentence": "___ me for interrupting you.",
+      "answer": "Pardon",
+      "hint": "请原谅"
+    },
+    {
+      "sentence": "The governor granted him a ___.",
+      "answer": "pardon",
+      "hint": "赦免"
+    },
+    {
+      "sentence": "He asked the teacher’s ___ for being late.",
+      "answer": "pardon",
+      "hint": "原谅"
+    },
+    {
+      "sentence": "___, could you speak more slowly?",
+      "answer": "Pardon",
+      "hint": "再说一遍"
+    }
+  ],
+  "review": [
+    "复述皱眉没听清的画面",
+    "Pardon? 要升调",
+    "pardon me 是劳驾",
+    "名词义是赦免"
+  ],
+  "writeSample": "{{w}}? I did not catch your name."
+}

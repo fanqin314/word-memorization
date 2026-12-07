@@ -1,0 +1,210 @@
+{
+  "word": "round",
+  "ipaUK": "raʊnd",
+  "ipaUS": "raʊnd",
+  "pos": "adj.",
+  "gloss": "圆的 · 一轮 · 绕过",
+  "skin": {
+    "name": "圆的 · 一轮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "round < 拉丁 rotundus（圆的）",
+    "origin": "转一圈的形状",
+    "sense": "也是\"一轮、绕过\""
+  },
+  "scene": {
+    "main": "小女孩趴在圆桌边，桌面整个是一圈弧线，盘子杯子都摆在弧上，她下巴搁在手背上——看不出哪边是头哪边是尾的那种形状",
+    "sub": "英式介词用 round，美式 around",
+    "template": "round",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "round",
+      "p": "/raʊnd/",
+      "m": "圆的"
+    },
+    {
+      "pos": "n.",
+      "w": "round",
+      "p": "/raʊnd/",
+      "m": "一轮；一回合"
+    },
+    {
+      "pos": "adj.",
+      "w": "roundness",
+      "p": "/ˈraʊndnəs/",
+      "m": "圆"
+    },
+    {
+      "pos": "adj.",
+      "w": "rounded",
+      "p": "/ˈraʊndɪd/",
+      "m": "圆润的"
+    },
+    {
+      "pos": "adj.",
+      "w": "circular",
+      "p": "/ˈsɜːkjələ/",
+      "m": "环形的"
+    },
+    {
+      "pos": "adj.",
+      "w": "square",
+      "p": "/skweə/",
+      "m": "方的"
+    },
+    {
+      "pos": "prep.",
+      "w": "around",
+      "p": "/əˈraʊnd/",
+      "m": "围绕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a round table",
+      "meaning": "圆桌"
+    },
+    {
+      "pattern": "a round of talks",
+      "meaning": "一轮会谈"
+    },
+    {
+      "pattern": "walk round the lake",
+      "meaning": "绕湖散步"
+    },
+    {
+      "pattern": "a round face",
+      "meaning": "圆脸"
+    },
+    {
+      "pattern": "all year round",
+      "meaning": "一年到头"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They sat at a {{w}} table by the window.",
+      "cn": "他们坐在窗边的圆桌旁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The next {{w}} of talks starts on Monday.",
+      "cn": "下一轮会谈周一开始。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We walked {{w}} the lake after dinner.",
+      "cn": "饭后我们绕着湖走了一圈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop is open all year {{w}}.",
+      "cn": "这家店一年到头都开。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "圆的 round",
+      "text": "方的 square。",
+      "wrong": "a square table 表圆",
+      "right": "a round table"
+    },
+    {
+      "tip": "美式介词多用 around",
+      "text": "英式 round。",
+      "wrong": "walk round 在美式更常说 around",
+      "right": "around"
+    },
+    {
+      "tip": "一轮是 a round of",
+      "text": "量词别丢。",
+      "wrong": "a round talks",
+      "right": "a round of talks"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "round",
+        "圆的",
+        "a round table"
+      ],
+      [
+        "around",
+        "围绕（美）",
+        "walk around"
+      ],
+      [
+        "circular",
+        "环形的",
+        "a circular path"
+      ],
+      [
+        "square",
+        "方的",
+        "a square box"
+      ],
+      [
+        "a round of",
+        "一轮",
+        "a round of talks"
+      ]
+    ],
+    "chant": "圆的 round，绕圈 round/around，一轮也是 round。"
+  },
+  "fills": [
+    {
+      "sentence": "They sat at a ___ table by the window.",
+      "answer": "round",
+      "hint": "圆"
+    },
+    {
+      "sentence": "The next ___ of talks starts on Monday.",
+      "answer": "round",
+      "hint": "一轮"
+    },
+    {
+      "sentence": "We walked ___ the lake after dinner.",
+      "answer": "round",
+      "hint": "绕"
+    },
+    {
+      "sentence": "The shop is open all year ___.",
+      "answer": "round",
+      "hint": "到头"
+    },
+    {
+      "sentence": "She has a ___ face and bright eyes.",
+      "answer": "round",
+      "hint": "圆"
+    }
+  ],
+  "review": [
+    "复述圆桌边的画面",
+    "与 around 差别",
+    "a round of 一轮",
+    "可作介词"
+  ],
+  "writeSample": "They sat at a {{w}} table by the window."
+}

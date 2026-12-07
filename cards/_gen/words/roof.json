@@ -1,0 +1,210 @@
+{
+  "word": "roof",
+  "ipaUK": "ruːf",
+  "ipaUS": "ruːf",
+  "pos": "n.",
+  "gloss": "屋顶",
+  "skin": {
+    "name": "屋顶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "roof < 古英语 hrof（顶）",
+    "origin": "屋子最上面那层",
+    "sense": "屋里的是 ceiling"
+  },
+  "scene": {
+    "main": "红瓦的斜坡屋顶压在房子上，从外面能透过窗看见一家人坐在暖光里，烟囱立在一头——把整个屋子盖在最上面的那层",
+    "sub": "复数是 roofs",
+    "template": "roof",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "roof",
+      "p": "/ruːf/",
+      "m": "屋顶"
+    },
+    {
+      "pos": "n.",
+      "w": "ceiling",
+      "p": "/ˈsiːlɪŋ/",
+      "m": "天花板"
+    },
+    {
+      "pos": "n.",
+      "w": "tile",
+      "p": "/taɪl/",
+      "m": "瓦片"
+    },
+    {
+      "pos": "n.",
+      "w": "rooftop",
+      "p": "/ˈruːftɒp/",
+      "m": "屋顶平台"
+    },
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː/",
+      "m": "地板"
+    },
+    {
+      "pos": "n.",
+      "w": "wall",
+      "p": "/wɔːl/",
+      "m": "墙"
+    },
+    {
+      "pos": "v.",
+      "w": "cover",
+      "p": "/ˈkʌvə/",
+      "m": "覆盖"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a flat roof",
+      "meaning": "平屋顶"
+    },
+    {
+      "pattern": "roof tiles",
+      "meaning": "屋顶瓦片"
+    },
+    {
+      "pattern": "under one roof",
+      "meaning": "在同一屋檐下"
+    },
+    {
+      "pattern": "a roof leak",
+      "meaning": "屋顶漏水"
+    },
+    {
+      "pattern": "the roof of the house",
+      "meaning": "房顶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Rain was coming through the {{w}}.",
+      "cn": "雨从屋顶漏进来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They climbed onto the {{w}} to see the city.",
+      "cn": "他们爬上屋顶看城市。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Three families live under one {{w}}.",
+      "cn": "三家人住在一个屋檐下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was covered with red tiles.",
+      "cn": "屋顶铺着红瓦。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 roofs",
+      "text": "不是 rooves。",
+      "wrong": "two rooves",
+      "right": "two roofs"
+    },
+    {
+      "tip": "屋里的是 ceiling",
+      "text": "外面的是 roof。",
+      "wrong": "the ceiling of the house 表屋顶",
+      "right": "the roof"
+    },
+    {
+      "tip": "\"同一屋檐\"under one roof",
+      "text": "不用 ceiling。",
+      "wrong": "under one ceiling",
+      "right": "under one roof"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "roof",
+        "屋顶",
+        "a red roof"
+      ],
+      [
+        "ceiling",
+        "天花板",
+        "a high ceiling"
+      ],
+      [
+        "floor",
+        "地板",
+        "a wooden floor"
+      ],
+      [
+        "rooftop",
+        "屋顶平台",
+        "a rooftop garden"
+      ],
+      [
+        "tile",
+        "瓦片",
+        "roof tiles"
+      ]
+    ],
+    "chant": "外面 roof，里面 ceiling，脚底 floor。"
+  },
+  "fills": [
+    {
+      "sentence": "Rain was coming through the ___.",
+      "answer": "roof",
+      "hint": "屋顶"
+    },
+    {
+      "sentence": "They climbed onto the ___ to see the city.",
+      "answer": "roof",
+      "hint": "屋顶"
+    },
+    {
+      "sentence": "Three families live under one ___.",
+      "answer": "roof",
+      "hint": "屋檐"
+    },
+    {
+      "sentence": "The ___ was covered with red tiles.",
+      "answer": "roof",
+      "hint": "屋顶"
+    },
+    {
+      "sentence": "Two ___s were damaged in the storm.",
+      "answer": "roof",
+      "hint": "屋顶"
+    }
+  ],
+  "review": [
+    "复述红瓦屋顶的画面",
+    "复数 roofs",
+    "与 ceiling 内外",
+    "under one roof"
+  ],
+  "writeSample": "Rain was coming through the {{w}}."
+}

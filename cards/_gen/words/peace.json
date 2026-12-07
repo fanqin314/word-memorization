@@ -1,0 +1,210 @@
+{
+  "word": "peace",
+  "ipaUK": "piːs",
+  "ipaUS": "piːs",
+  "pos": "n.",
+  "gloss": "和平 · 安宁",
+  "skin": {
+    "name": "和平 · 安宁",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "peace < 拉丁 pax（和平）",
+    "origin": "刀收起来的那天",
+    "sense": "没有枪炮也没人吵"
+  },
+  "scene": {
+    "main": "田里几个人一起收菜，孩子在旁边跑，狗趴着晒太阳——没有枪炮、也没人吵架的那种安稳",
+    "sub": "peace of mind 是心里踏实",
+    "template": "peace",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "peace",
+      "p": "/piːs/",
+      "m": "和平；安宁"
+    },
+    {
+      "pos": "adj.",
+      "w": "peaceful",
+      "p": "/ˈpiːsfl/",
+      "m": "平静的"
+    },
+    {
+      "pos": "adv.",
+      "w": "peacefully",
+      "p": "/ˈpiːsfli/",
+      "m": "平静地"
+    },
+    {
+      "pos": "n.",
+      "w": "war",
+      "p": "/wɔː/",
+      "m": "战争"
+    },
+    {
+      "pos": "n.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静"
+    },
+    {
+      "pos": "v.",
+      "w": "settle",
+      "p": "/ˈsetl/",
+      "m": "解决；安顿"
+    },
+    {
+      "pos": "n.",
+      "w": "agreement",
+      "p": "/əˈɡriːmənt/",
+      "m": "协议"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lasting peace",
+      "meaning": "持久和平"
+    },
+    {
+      "pattern": "peace and quiet",
+      "meaning": "清静"
+    },
+    {
+      "pattern": "peace of mind",
+      "meaning": "安心"
+    },
+    {
+      "pattern": "peace talks",
+      "meaning": "和平谈判"
+    },
+    {
+      "pattern": "in peace",
+      "meaning": "安静地；平安地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The two sides signed a {{w}} agreement.",
+      "cn": "双方签署了和平协议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wants some {{w}} and quiet.",
+      "cn": "他想要点清静。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Saving money gives you {{w}} of mind.",
+      "cn": "存钱能让你安心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village has lived in {{w}} for years.",
+      "cn": "这个村子多年来安宁无事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "peace 不可数",
+      "text": "不说 a peace。",
+      "wrong": "a peace",
+      "right": "peace"
+    },
+    {
+      "tip": "piece 是\"一块\"",
+      "text": "peace 是\"和平\"。",
+      "wrong": "a peace of cake",
+      "right": "a piece of cake"
+    },
+    {
+      "tip": "peaceful 是形容词",
+      "text": "peace 是名词。",
+      "wrong": "a peace evening",
+      "right": "a peaceful evening"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "peace",
+        "和平",
+        "live in peace"
+      ],
+      [
+        "war",
+        "战争",
+        "a long war"
+      ],
+      [
+        "peaceful",
+        "平静的",
+        "a peaceful evening"
+      ],
+      [
+        "quiet",
+        "安静",
+        "a quiet room"
+      ],
+      [
+        "peace of mind",
+        "安心",
+        "give me peace of mind"
+      ]
+    ],
+    "chant": "和平 peace，战争 war，平静的 peaceful。"
+  },
+  "fills": [
+    {
+      "sentence": "The two sides signed a ___ agreement.",
+      "answer": "peace",
+      "hint": "和平"
+    },
+    {
+      "sentence": "He wants some ___ and quiet.",
+      "answer": "peace",
+      "hint": "清静"
+    },
+    {
+      "sentence": "Saving money gives you ___ of mind.",
+      "answer": "peace",
+      "hint": "安心"
+    },
+    {
+      "sentence": "The village has lived in ___ for years.",
+      "answer": "peace",
+      "hint": "和平"
+    },
+    {
+      "sentence": "They talked ___ talks for a week.",
+      "answer": "peace",
+      "hint": "和平"
+    }
+  ],
+  "review": [
+    "复述田间收菜的画面",
+    "不可数",
+    "peace of mind",
+    "与 piece 别混"
+  ],
+  "writeSample": "He wants some {{w}} and quiet."
+}

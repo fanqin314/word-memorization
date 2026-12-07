@@ -1,0 +1,210 @@
+{
+  "word": "princess",
+  "ipaUK": "ˌprɪnˈses",
+  "ipaUS": "ˈprɪnses",
+  "pos": "n.",
+  "gloss": "公主 · 王妃",
+  "skin": {
+    "name": "公主",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "princess < prince（王子）+ -ess（女性）",
+    "origin": "王室里的女孩",
+    "sense": "国王的女儿或王子的妻"
+  },
+  "scene": {
+    "main": "阳台栏杆后探出个小女孩，蓝裙子垂到脚边，身后站着头戴王冠的一对夫妇——国王家里那个女孩，就是她",
+    "sub": "男的是 prince；重音英美不同",
+    "template": "princess",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "princess",
+      "p": "/ˌprɪnˈses/",
+      "m": "公主；王妃"
+    },
+    {
+      "pos": "n.",
+      "w": "prince",
+      "p": "/prɪns/",
+      "m": "王子"
+    },
+    {
+      "pos": "n.",
+      "w": "queen",
+      "p": "/kwiːn/",
+      "m": "女王；王后"
+    },
+    {
+      "pos": "n.",
+      "w": "king",
+      "p": "/kɪŋ/",
+      "m": "国王"
+    },
+    {
+      "pos": "n.",
+      "w": "crown",
+      "p": "/kraʊn/",
+      "m": "王冠"
+    },
+    {
+      "pos": "n.",
+      "w": "castle",
+      "p": "/ˈkɑːsl/",
+      "m": "城堡"
+    },
+    {
+      "pos": "n.",
+      "w": "gown",
+      "p": "/ɡaʊn/",
+      "m": "长裙；礼服"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a royal princess",
+      "meaning": "王室公主"
+    },
+    {
+      "pattern": "a fairy-tale princess",
+      "meaning": "童话公主"
+    },
+    {
+      "pattern": "the princess of Wales",
+      "meaning": "威尔士王妃"
+    },
+    {
+      "pattern": "a princess dress",
+      "meaning": "公主裙"
+    },
+    {
+      "pattern": "Princess Anne",
+      "meaning": "安妮公主"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The little {{w}} waved from the balcony.",
+      "cn": "小公主从阳台上挥手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She dressed as a {{w}} for the party.",
+      "cn": "她扮成公主去参加聚会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} married the prince at last.",
+      "cn": "公主最后嫁给了王子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every child in the room wanted to be a {{w}}.",
+      "cn": "屋里每个孩子都想当公主。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英美重音不同",
+      "text": "英式在后。",
+      "wrong": "英美都读 /ˈprɪnses/",
+      "right": "英 /ˌprɪnˈses/"
+    },
+    {
+      "tip": "复数 princesses",
+      "text": "加 es。",
+      "wrong": "two princesss",
+      "right": "two princesses"
+    },
+    {
+      "tip": "也指王妃",
+      "text": "不只国王的女儿。",
+      "wrong": "a princess 表\"国王的女儿\"",
+      "right": "a princess 也可指\"王妃\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "princess",
+        "公主",
+        "a fairy-tale princess"
+      ],
+      [
+        "prince",
+        "王子",
+        "the young prince"
+      ],
+      [
+        "queen",
+        "王后；女王",
+        "the queen waved"
+      ],
+      [
+        "crown",
+        "王冠",
+        "a gold crown"
+      ],
+      [
+        "castle",
+        "城堡",
+        "a stone castle"
+      ]
+    ],
+    "chant": "公主 princess，王子 prince，复数加 es。"
+  },
+  "fills": [
+    {
+      "sentence": "The little ___ waved from the balcony.",
+      "answer": "princess",
+      "hint": "公主"
+    },
+    {
+      "sentence": "She dressed as a ___ for the party.",
+      "answer": "princess",
+      "hint": "公主"
+    },
+    {
+      "sentence": "The ___ married the prince at last.",
+      "answer": "princess",
+      "hint": "公主"
+    },
+    {
+      "sentence": "Every child wanted to be a ___.",
+      "answer": "princess",
+      "hint": "公主"
+    },
+    {
+      "sentence": "Two ___es came to the ball.",
+      "answer": "princess",
+      "hint": "公主"
+    }
+  ],
+  "review": [
+    "复述阳台探头的画面",
+    "英美重音差异",
+    "也指王妃",
+    "复数 princesses"
+  ],
+  "writeSample": "The little {{w}} waved from the balcony."
+}

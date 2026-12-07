@@ -1,0 +1,210 @@
+{
+  "word": "purse",
+  "ipaUK": "pɜːs",
+  "ipaUS": "pɝːs",
+  "pos": "n.",
+  "gloss": "钱包 · 手袋",
+  "skin": {
+    "name": "钱包 · 手袋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "purse < 希腊 byrsa（皮袋）",
+    "origin": "装钱的小皮袋",
+    "sense": "英式零钱包、美式手袋"
+  },
+  "scene": {
+    "main": "集市摊前她把包夹在胳膊下，低头从里头抠出零钱递过去，肩带还挂在手腕上——装钱和零碎的那只小包",
+    "sub": "英式多指零钱包",
+    "template": "purse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "purse",
+      "p": "/pɜːs/",
+      "m": "钱包；手袋"
+    },
+    {
+      "pos": "n.",
+      "w": "wallet",
+      "p": "/ˈwɒlɪt/",
+      "m": "（男式）钱包"
+    },
+    {
+      "pos": "n.",
+      "w": "pocket",
+      "p": "/ˈpɒkɪt/",
+      "m": "口袋"
+    },
+    {
+      "pos": "n.",
+      "w": "money",
+      "p": "/ˈmʌni/",
+      "m": "钱"
+    },
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "包"
+    },
+    {
+      "pos": "v.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "付款"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a leather purse",
+      "meaning": "皮质零钱包"
+    },
+    {
+      "pattern": "the public purse",
+      "meaning": "公共财政"
+    },
+    {
+      "pattern": "purse your lips",
+      "meaning": "噘起嘴唇"
+    },
+    {
+      "pattern": "open her purse",
+      "meaning": "打开钱包"
+    },
+    {
+      "pattern": "a small purse",
+      "meaning": "小钱包"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She took a coin from her {{w}}.",
+      "cn": "她从钱包里拿出一枚硬币。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} was empty by Friday.",
+      "cn": "到周五我钱包就空了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He pursed his lips and said nothing.",
+      "cn": "他噘起嘴什么也没说。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The project is funded from the public {{w}}.",
+      "cn": "这个项目由公共财政出资。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式指零钱包",
+      "text": "美式常指手袋。",
+      "wrong": "a purse 在美式表\"零钱包\"",
+      "right": "a purse 在美式也指\"手袋\""
+    },
+    {
+      "tip": "男式钱包是 wallet",
+      "text": "别混。",
+      "wrong": "a man’s purse 更常说",
+      "right": "a wallet"
+    },
+    {
+      "tip": "purse your lips 是\"噘嘴\"",
+      "text": "也可作动词。",
+      "wrong": "purse 只作名词",
+      "right": "purse your lips"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "purse",
+        "钱包；手袋",
+        "a leather purse"
+      ],
+      [
+        "wallet",
+        "男式钱包",
+        "a brown wallet"
+      ],
+      [
+        "bag",
+        "包",
+        "a shopping bag"
+      ],
+      [
+        "pocket",
+        "口袋",
+        "in my pocket"
+      ],
+      [
+        "coin",
+        "硬币",
+        "a gold coin"
+      ]
+    ],
+    "chant": "女用 purse，男用 wallet，衣服上的是 pocket。"
+  },
+  "fills": [
+    {
+      "sentence": "She took a coin from her ___.",
+      "answer": "purse",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "My ___ was empty by Friday.",
+      "answer": "purse",
+      "hint": "钱包"
+    },
+    {
+      "sentence": "He ___d his lips and said nothing.",
+      "answer": "purse",
+      "hint": "噘"
+    },
+    {
+      "sentence": "The project is funded from the public ___.",
+      "answer": "purse",
+      "hint": "财政"
+    },
+    {
+      "sentence": "She dropped her ___ on the chair.",
+      "answer": "purse",
+      "hint": "手袋"
+    }
+  ],
+  "review": [
+    "复述集市掏零钱的画面",
+    "与 wallet 区别",
+    "作动词\"噘嘴\"",
+    "public purse 公共财政"
+  ],
+  "writeSample": "She took a coin from her {{w}}."
+}

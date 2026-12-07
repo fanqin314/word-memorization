@@ -1,0 +1,210 @@
+{
+  "word": "physics",
+  "ipaUK": "ˈfɪzɪks",
+  "ipaUS": "ˈfɪzɪks",
+  "pos": "n.",
+  "gloss": "物理学",
+  "skin": {
+    "name": "物理学",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "physics < 希腊 physis（自然）+ -ics（学问）",
+    "origin": "研究自然本性的学问",
+    "sense": "力热电光那一套"
+  },
+  "scene": {
+    "main": "她提着细线吊起两个小球，桌上摆着磁铁和电池——专门研究力、电、光这些规矩的那门学问",
+    "sub": "物理学家是 physicist",
+    "template": "physics",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "physics",
+      "p": "/ˈfɪzɪks/",
+      "m": "物理学"
+    },
+    {
+      "pos": "n.",
+      "w": "physicist",
+      "p": "/ˈfɪzɪsɪst/",
+      "m": "物理学家"
+    },
+    {
+      "pos": "adj.",
+      "w": "physical",
+      "p": "/ˈfɪzɪkl/",
+      "m": "身体的；物理的"
+    },
+    {
+      "pos": "n.",
+      "w": "chemistry",
+      "p": "/ˈkemɪstri/",
+      "m": "化学"
+    },
+    {
+      "pos": "n.",
+      "w": "biology",
+      "p": "/baɪˈɒlədʒi/",
+      "m": "生物学"
+    },
+    {
+      "pos": "n.",
+      "w": "science",
+      "p": "/ˈsaɪəns/",
+      "m": "科学"
+    },
+    {
+      "pos": "n.",
+      "w": "experiment",
+      "p": "/ɪkˈsperɪmənt/",
+      "m": "实验"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "study physics",
+      "meaning": "学习物理学"
+    },
+    {
+      "pattern": "the laws of physics",
+      "meaning": "物理定律"
+    },
+    {
+      "pattern": "nuclear physics",
+      "meaning": "核物理学"
+    },
+    {
+      "pattern": "a physics class",
+      "meaning": "物理课"
+    },
+    {
+      "pattern": "physics and chemistry",
+      "meaning": "物理和化学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She majors in {{w}} at university.",
+      "cn": "她在大学主修物理。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The laws of {{w}} cannot be broken.",
+      "cn": "物理定律无法违背。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} explains why the ball falls down.",
+      "cn": "物理能解释球为什么会落下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} teacher set up the experiment.",
+      "cn": "我们的物理老师搭起了这个实验。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "physics 谓语用单数",
+      "text": "虽以 s 结尾。",
+      "wrong": "Physics are hard.",
+      "right": "Physics is hard."
+    },
+    {
+      "tip": "物理学家是 physicist",
+      "text": "不是 physician（内科医生）。",
+      "wrong": "a famous physician 指物理学家",
+      "right": "a famous physicist"
+    },
+    {
+      "tip": "physical 是形容词",
+      "text": "physics 是学科。",
+      "wrong": "physics exercise",
+      "right": "physical exercise"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "physics",
+        "物理学",
+        "study physics"
+      ],
+      [
+        "chemist",
+        "化学家",
+        "a young chemist"
+      ],
+      [
+        "physical",
+        "身体的",
+        "physical exercise"
+      ],
+      [
+        "physicist",
+        "物理学家",
+        "a famous physicist"
+      ],
+      [
+        "experiment",
+        "实验",
+        "do an experiment"
+      ]
+    ],
+    "chant": "物理 physics，物理学家 physicist，身体的 physical。"
+  },
+  "fills": [
+    {
+      "sentence": "She majors in ___ at university.",
+      "answer": "physics",
+      "hint": "物理"
+    },
+    {
+      "sentence": "The laws of ___ cannot be broken.",
+      "answer": "physics",
+      "hint": "物理"
+    },
+    {
+      "sentence": "___ explains why the ball falls down.",
+      "answer": "Physics",
+      "hint": "物理"
+    },
+    {
+      "sentence": "Our ___ teacher set up the experiment.",
+      "answer": "physics",
+      "hint": "物理"
+    },
+    {
+      "sentence": "He wants to be a ___ one day.",
+      "answer": "physicist",
+      "hint": "物理学家"
+    }
+  ],
+  "review": [
+    "复述吊球与磁铁的画面",
+    "单数谓语",
+    "physicist 不是 physician",
+    "physical 形容词"
+  ],
+  "writeSample": "She majors in {{w}} at university."
+}

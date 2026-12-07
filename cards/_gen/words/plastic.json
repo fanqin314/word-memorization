@@ -1,0 +1,210 @@
+{
+  "word": "plastic",
+  "ipaUK": "ˈplæstɪk",
+  "ipaUS": "ˈplæstɪk",
+  "pos": "n.",
+  "gloss": "塑料 · 塑料制的",
+  "skin": {
+    "name": "塑料",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "plastic < 希腊 plastikos（可塑的）",
+    "origin": "能捏成任何形状的材料",
+    "sense": "便宜、耐用、也难烂"
+  },
+  "scene": {
+    "main": "台面上一堆彩色保鲜盒、瓶子和水杯叠在一起，旁边散着各色瓶盖——能捏成任何形状、用完却几百年不烂的东西",
+    "sub": "材料不可数；a plastic 指一种塑料",
+    "template": "plastic",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "plastic",
+      "p": "/ˈplæstɪk/",
+      "m": "塑料"
+    },
+    {
+      "pos": "adj.",
+      "w": "plastic",
+      "p": "/ˈplæstɪk/",
+      "m": "塑料制的"
+    },
+    {
+      "pos": "n.",
+      "w": "plasticity",
+      "p": "/plæˈstɪsəti/",
+      "m": "可塑性"
+    },
+    {
+      "pos": "n.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "垃圾"
+    },
+    {
+      "pos": "n.",
+      "w": "packaging",
+      "p": "/ˈpækɪdʒɪŋ/",
+      "m": "包装"
+    },
+    {
+      "pos": "v.",
+      "w": "recycle",
+      "p": "/ˌriːˈsaɪkl/",
+      "m": "回收"
+    },
+    {
+      "pos": "n.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "瓶子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "single-use plastic",
+      "meaning": "一次性塑料"
+    },
+    {
+      "pattern": "plastic waste",
+      "meaning": "塑料垃圾"
+    },
+    {
+      "pattern": "plastic packaging",
+      "meaning": "塑料包装"
+    },
+    {
+      "pattern": "recycled plastic",
+      "meaning": "再生塑料"
+    },
+    {
+      "pattern": "a plastic bag",
+      "meaning": "塑料袋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The shop no longer gives free {{w}} bags.",
+      "cn": "这家店不再免费提供塑料袋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} waste harms sea animals.",
+      "cn": "塑料垃圾危害海洋动物。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should cut down on single-use {{w}}.",
+      "cn": "我们应减少一次性塑料。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This bottle is made of recycled {{w}}.",
+      "cn": "这个瓶子是再生塑料做的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "塑料材料不可数",
+      "text": "不说 a plastic。",
+      "wrong": "a plastic",
+      "right": "some plastic"
+    },
+    {
+      "tip": "形容词同形",
+      "text": "a plastic bag。",
+      "wrong": "a bag of plastic 表材质",
+      "right": "a plastic bag"
+    },
+    {
+      "tip": "橡皮是 rubber",
+      "text": "不是 plastic。",
+      "wrong": "a plastic 指橡皮",
+      "right": "a rubber"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "plastic",
+        "塑料",
+        "a plastic bag"
+      ],
+      [
+        "rubber",
+        "橡胶",
+        "a rubber ball"
+      ],
+      [
+        "glass",
+        "玻璃",
+        "a glass bottle"
+      ],
+      [
+        "metal",
+        "金属",
+        "a metal box"
+      ],
+      [
+        "waste",
+        "垃圾",
+        "plastic waste"
+      ]
+    ],
+    "chant": "塑料 plastic，橡胶 rubber，玻璃 glass。"
+  },
+  "fills": [
+    {
+      "sentence": "The shop no longer gives free ___ bags.",
+      "answer": "plastic",
+      "hint": "塑料"
+    },
+    {
+      "sentence": "___ waste harms sea animals.",
+      "answer": "Plastic",
+      "hint": "塑料"
+    },
+    {
+      "sentence": "We should cut down on single-use ___.",
+      "answer": "plastic",
+      "hint": "塑料"
+    },
+    {
+      "sentence": "This bottle is made of recycled ___.",
+      "answer": "plastic",
+      "hint": "塑料"
+    },
+    {
+      "sentence": "He packed the books in a ___ box.",
+      "answer": "plastic",
+      "hint": "塑料"
+    }
+  ],
+  "review": [
+    "复述彩色保鲜盒的画面",
+    "作材料不可数",
+    "也作形容词",
+    "橡皮是 rubber"
+  ],
+  "writeSample": "We should cut down on single-use {{w}}."
+}

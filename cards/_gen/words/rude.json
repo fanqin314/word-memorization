@@ -1,0 +1,210 @@
+{
+  "word": "rude",
+  "ipaUK": "ruːd",
+  "ipaUS": "ruːd",
+  "pos": "adj.",
+  "gloss": "粗鲁的 · 无礼的",
+  "skin": {
+    "name": "粗鲁的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "rude < 拉丁 rudis（粗糙未琢）",
+    "origin": "没打磨过的糙",
+    "sense": "说话做事不给人留面子"
+  },
+  "scene": {
+    "main": "门口那位抱着纸袋的老人刚迈进来，一个男孩从她胳膊底下一头冲过去，袋子晃得差点掉地上，人已经跑远了——不管别人、直冲过去的那股糙劲",
+    "sub": "对某人无礼用 rude to",
+    "template": "rude",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "rude",
+      "p": "/ruːd/",
+      "m": "粗鲁的"
+    },
+    {
+      "pos": "adv.",
+      "w": "rudely",
+      "p": "/ˈruːdli/",
+      "m": "粗鲁地"
+    },
+    {
+      "pos": "n.",
+      "w": "rudeness",
+      "p": "/ˈruːdnəs/",
+      "m": "粗鲁"
+    },
+    {
+      "pos": "adj.",
+      "w": "polite",
+      "p": "/pəˈlaɪt/",
+      "m": "有礼貌的"
+    },
+    {
+      "pos": "adj.",
+      "w": "impolite",
+      "p": "/ˌɪmpəˈlaɪt/",
+      "m": "不礼貌的"
+    },
+    {
+      "pos": "n.",
+      "w": "manner",
+      "p": "/ˈmænə/",
+      "m": "举止"
+    },
+    {
+      "pos": "adj.",
+      "w": "gentle",
+      "p": "/ˈdʒentl/",
+      "m": "温和的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be rude to someone",
+      "meaning": "对某人无礼"
+    },
+    {
+      "pattern": "rude behaviour",
+      "meaning": "粗鲁的行为"
+    },
+    {
+      "pattern": "a rude remark",
+      "meaning": "无礼的话"
+    },
+    {
+      "pattern": "a rude awakening",
+      "meaning": "猛然醒悟"
+    },
+    {
+      "pattern": "downright rude",
+      "meaning": "十分无礼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to interrupt people.",
+      "cn": "打断别人说话是不礼貌的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}} to the waiter for no reason.",
+      "cn": "他无缘无故对服务员无礼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She made a {{w}} remark and left.",
+      "cn": "她说了句难听话就走了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not be {{w}} to your guests.",
+      "cn": "别对客人无礼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"对某人无礼\"用 to",
+      "text": "不用 with。",
+      "wrong": "rude with her",
+      "right": "rude to her"
+    },
+    {
+      "tip": "副词 rudely",
+      "text": "别用形容词。",
+      "wrong": "He spoke rude.",
+      "right": "He spoke rudely."
+    },
+    {
+      "tip": "反义是 polite",
+      "text": "不是 unrude。",
+      "wrong": "unrude",
+      "right": "polite"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rude",
+        "粗鲁的",
+        "a rude reply"
+      ],
+      [
+        "impolite",
+        "不礼貌的",
+        "an impolite question"
+      ],
+      [
+        "polite",
+        "有礼貌的",
+        "a polite smile"
+      ],
+      [
+        "rudely",
+        "粗鲁地",
+        "speak rudely"
+      ],
+      [
+        "gentle",
+        "温和的",
+        "a gentle voice"
+      ]
+    ],
+    "chant": "粗鲁 rude，不礼貌 impolite，有礼 polite。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ to interrupt people.",
+      "answer": "rude",
+      "hint": "不礼貌"
+    },
+    {
+      "sentence": "He was ___ to the waiter for no reason.",
+      "answer": "rude",
+      "hint": "无礼"
+    },
+    {
+      "sentence": "She made a ___ remark and left.",
+      "answer": "rude",
+      "hint": "难听"
+    },
+    {
+      "sentence": "Do not be ___ to your guests.",
+      "answer": "rude",
+      "hint": "无礼"
+    },
+    {
+      "sentence": "He spoke ___ly to his teacher.",
+      "answer": "rude",
+      "hint": "粗鲁"
+    }
+  ],
+  "review": [
+    "复述孩子冲撞老人的画面",
+    "rude to",
+    "impolite 更轻",
+    "rudely 副词"
+  ],
+  "writeSample": "It is {{w}} to interrupt people."
+}

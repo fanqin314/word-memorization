@@ -1,0 +1,210 @@
+{
+  "word": "reader",
+  "ipaUK": "ˈriːdə",
+  "ipaUS": "ˈriːdər",
+  "pos": "n.",
+  "gloss": "读者 · 读物",
+  "skin": {
+    "name": "读者",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "reader < read（读）+ -er（人）",
+    "origin": "捧书在读的那个人",
+    "sense": "也指读物和读卡器"
+  },
+  "scene": {
+    "main": "她整个人窝在黄色扶手椅里，书摊在膝上，脚边一只黑白猫蜷着睡——捧着书一行行走下去的那个人",
+    "sub": "也指分级读物和读卡器",
+    "template": "reader",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "reader",
+      "p": "/ˈriːdə/",
+      "m": "读者；读物"
+    },
+    {
+      "pos": "v.",
+      "w": "read",
+      "p": "/riːd/",
+      "m": "阅读"
+    },
+    {
+      "pos": "n.",
+      "w": "reading",
+      "p": "/ˈriːdɪŋ/",
+      "m": "阅读"
+    },
+    {
+      "pos": "adj.",
+      "w": "readable",
+      "p": "/ˈriːdəbl/",
+      "m": "可读的"
+    },
+    {
+      "pos": "n.",
+      "w": "writer",
+      "p": "/ˈraɪtə/",
+      "m": "作者"
+    },
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "adj.",
+      "w": "avid",
+      "p": "/ˈævɪd/",
+      "m": "热衷的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an avid reader",
+      "meaning": "热衷阅读的人"
+    },
+    {
+      "pattern": "a card reader",
+      "meaning": "读卡器"
+    },
+    {
+      "pattern": "a graded reader",
+      "meaning": "分级读物"
+    },
+    {
+      "pattern": "a slow reader",
+      "meaning": "读得慢的人"
+    },
+    {
+      "pattern": "readers of the magazine",
+      "meaning": "杂志读者"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is a fast {{w}} of English novels.",
+      "cn": "她读英文小说很快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The magazine has thousands of {{w}}s.",
+      "cn": "这本杂志有几千名读者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Write clearly so that every {{w}} understands.",
+      "cn": "写得清楚，让每个读者都看懂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He began as a {{w}} and became a writer.",
+      "cn": "他从读者变成了作者。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "读者是 reader",
+      "text": "作者是 writer。",
+      "wrong": "a reader of the book 表\"作者\"",
+      "right": "a reader of the book 表\"读者\""
+    },
+    {
+      "tip": "读物也叫 reader",
+      "text": "a graded reader。",
+      "wrong": "reader 只指\"人\"",
+      "right": "a graded reader 表\"读物\""
+    },
+    {
+      "tip": "read 过去式读 /red/",
+      "text": "拼写不变。",
+      "wrong": "He readed the book",
+      "right": "He read the book"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reader",
+        "读者",
+        "an avid reader"
+      ],
+      [
+        "writer",
+        "作者",
+        "a famous writer"
+      ],
+      [
+        "reading",
+        "阅读",
+        "reading skills"
+      ],
+      [
+        "readable",
+        "可读的",
+        "a readable book"
+      ],
+      [
+        "book",
+        "书",
+        "a thick book"
+      ]
+    ],
+    "chant": "读的人 reader，写的人 writer。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a fast ___ of English novels.",
+      "answer": "reader",
+      "hint": "读者"
+    },
+    {
+      "sentence": "The magazine has thousands of ___s.",
+      "answer": "reader",
+      "hint": "读者"
+    },
+    {
+      "sentence": "Write clearly so that every ___ understands.",
+      "answer": "reader",
+      "hint": "读者"
+    },
+    {
+      "sentence": "He began as a ___ and became a writer.",
+      "answer": "reader",
+      "hint": "读者"
+    },
+    {
+      "sentence": "This graded ___ suits beginners.",
+      "answer": "reader",
+      "hint": "读物"
+    }
+  ],
+  "review": [
+    "复述窝在椅子里看书的画面",
+    "也指读物",
+    "read 过去式读 /red/",
+    "与 writer 相对"
+  ],
+  "writeSample": "She is a fast {{w}} of English novels."
+}

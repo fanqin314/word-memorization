@@ -1,0 +1,210 @@
+{
+  "word": "polite",
+  "ipaUK": "pəˈlaɪt",
+  "ipaUS": "pəˈlaɪt",
+  "pos": "adj.",
+  "gloss": "有礼貌的 · 客气的",
+  "skin": {
+    "name": "有礼貌的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "polite < 拉丁 politus（打磨过的）",
+    "origin": "打磨得圆滑不扎人",
+    "sense": "说话做事有分寸"
+  },
+  "scene": {
+    "main": "车上人挤着，他站起来把座位让给拄拐的老太太，还伸手扶了一把——不图什么、就是让人舒服的那份分寸",
+    "sub": "对某人有礼貌用 polite to",
+    "template": "polite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "polite",
+      "p": "/pəˈlaɪt/",
+      "m": "有礼貌的"
+    },
+    {
+      "pos": "adv.",
+      "w": "politely",
+      "p": "/pəˈlaɪtli/",
+      "m": "礼貌地"
+    },
+    {
+      "pos": "n.",
+      "w": "politeness",
+      "p": "/pəˈlaɪtnəs/",
+      "m": "礼貌"
+    },
+    {
+      "pos": "adj.",
+      "w": "impolite",
+      "p": "/ˌɪmpəˈlaɪt/",
+      "m": "不礼貌的"
+    },
+    {
+      "pos": "adj.",
+      "w": "rude",
+      "p": "/ruːd/",
+      "m": "粗鲁的"
+    },
+    {
+      "pos": "adj.",
+      "w": "friendly",
+      "p": "/ˈfrendli/",
+      "m": "友好的"
+    },
+    {
+      "pos": "n.",
+      "w": "manner",
+      "p": "/ˈmænə/",
+      "m": "举止"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be polite to someone",
+      "meaning": "对某人有礼貌"
+    },
+    {
+      "pattern": "a polite request",
+      "meaning": "礼貌的请求"
+    },
+    {
+      "pattern": "polite conversation",
+      "meaning": "客气的交谈"
+    },
+    {
+      "pattern": "a polite refusal",
+      "meaning": "婉言拒绝"
+    },
+    {
+      "pattern": "polite behaviour",
+      "meaning": "有礼的举止"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is always {{w}} to the old man next door.",
+      "cn": "他对隔壁老人总是很有礼貌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She gave a {{w}} smile and left.",
+      "cn": "她客气地笑了笑就走了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is {{w}} to say thank you.",
+      "cn": "说谢谢是有礼貌的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He refused the offer in a {{w}} way.",
+      "cn": "他婉言谢绝了这份好意。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"对某人有礼貌\"用 to",
+      "text": "不用 with。",
+      "wrong": "polite with him",
+      "right": "polite to him"
+    },
+    {
+      "tip": "polite 是形容词",
+      "text": "副词 politely。",
+      "wrong": "He answered polite.",
+      "right": "He answered politely."
+    },
+    {
+      "tip": "反义是 rude",
+      "text": "不是 unpolite。",
+      "wrong": "unpolite",
+      "right": "rude"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "polite",
+        "有礼貌的",
+        "a polite reply"
+      ],
+      [
+        "rude",
+        "粗鲁的",
+        "a rude answer"
+      ],
+      [
+        "friendly",
+        "友好的",
+        "a friendly smile"
+      ],
+      [
+        "impolite",
+        "不礼貌的",
+        "an impolite gesture"
+      ],
+      [
+        "politely",
+        "礼貌地",
+        "refuse politely"
+      ]
+    ],
+    "chant": "有礼 polite，无礼 rude，副词 politely。"
+  },
+  "fills": [
+    {
+      "sentence": "He is always ___ to the old man next door.",
+      "answer": "polite",
+      "hint": "有礼貌"
+    },
+    {
+      "sentence": "She gave a ___ smile and left.",
+      "answer": "polite",
+      "hint": "客气"
+    },
+    {
+      "sentence": "It is ___ to say thank you.",
+      "answer": "polite",
+      "hint": "有礼貌"
+    },
+    {
+      "sentence": "He refused the offer in a ___ way.",
+      "answer": "polite",
+      "hint": "婉言"
+    },
+    {
+      "sentence": "The waiter spoke ___ly to every guest.",
+      "answer": "polite",
+      "hint": "礼貌"
+    }
+  ],
+  "review": [
+    "复述让座的画面",
+    "polite to 某人",
+    "rude 反义",
+    "politely 副词"
+  ],
+  "writeSample": "He is always {{w}} to the old man next door."
+}

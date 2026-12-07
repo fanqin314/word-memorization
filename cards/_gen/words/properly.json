@@ -1,0 +1,210 @@
+{
+  "word": "properly",
+  "ipaUK": "ˈprɒpəli",
+  "ipaUS": "ˈprɑːpərli",
+  "pos": "adv.",
+  "gloss": "好好地 · 恰当地",
+  "skin": {
+    "name": "好好地 · 恰当地",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "properly < proper（恰当的）+ -ly",
+    "origin": "该怎么做就怎么做",
+    "sense": "做到位、不糊弄"
+  },
+  "scene": {
+    "main": "她把头盔的带子在下巴上扣紧、晃了晃确认不松，才抬腿跨上车座——不是随便对付，该做到的一步不落",
+    "sub": "形容词是 proper",
+    "template": "properly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "properly",
+      "p": "/ˈprɒpəli/",
+      "m": "好好地；恰当地"
+    },
+    {
+      "pos": "adj.",
+      "w": "proper",
+      "p": "/ˈprɒpə/",
+      "m": "恰当的；正确的"
+    },
+    {
+      "pos": "adj.",
+      "w": "improper",
+      "p": "/ɪmˈprɒpə/",
+      "m": "不恰当的"
+    },
+    {
+      "pos": "adv.",
+      "w": "improperly",
+      "p": "/ɪmˈprɒpəli/",
+      "m": "不当地"
+    },
+    {
+      "pos": "adv.",
+      "w": "correctly",
+      "p": "/kəˈrektli/",
+      "m": "正确地"
+    },
+    {
+      "pos": "adv.",
+      "w": "carefully",
+      "p": "/ˈkeəfəli/",
+      "m": "小心地"
+    },
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "对的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "function properly",
+      "meaning": "正常运作"
+    },
+    {
+      "pattern": "behave properly",
+      "meaning": "举止得体"
+    },
+    {
+      "pattern": "properly trained",
+      "meaning": "受过充分培训"
+    },
+    {
+      "pattern": "properly equipped",
+      "meaning": "配备齐全"
+    },
+    {
+      "pattern": "do it properly",
+      "meaning": "好好做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The machine will not work {{w}} without oil.",
+      "cn": "不加润滑油机器就不能正常运转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Make sure the door closes {{w}}.",
+      "cn": "确保门能关严。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children should be {{w}} trained before riding.",
+      "cn": "孩子骑车前应受到充分训练。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He never learned to read {{w}}.",
+      "cn": "他从没学会好好读书。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "修饰动作用 properly",
+      "text": "修饰名词用 proper。",
+      "wrong": "a properly car",
+      "right": "a proper car"
+    },
+    {
+      "tip": "反义是 improperly",
+      "text": "不是 unproperly。",
+      "wrong": "unproperly",
+      "right": "improperly"
+    },
+    {
+      "tip": "与 correctly 近义",
+      "text": "properly 更强调到位。",
+      "wrong": "The machine runs correctly. 表运转正常",
+      "right": "runs properly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "properly",
+        "好好地",
+        "work properly"
+      ],
+      [
+        "proper",
+        "恰当的",
+        "the proper way"
+      ],
+      [
+        "correctly",
+        "正确地",
+        "answer correctly"
+      ],
+      [
+        "carefully",
+        "小心地",
+        "drive carefully"
+      ],
+      [
+        "improperly",
+        "不当地",
+        "improperly used"
+      ]
+    ],
+    "chant": "动作 properly，名词 proper，反义 improperly。"
+  },
+  "fills": [
+    {
+      "sentence": "The machine will not work ___ without oil.",
+      "answer": "properly",
+      "hint": "正常"
+    },
+    {
+      "sentence": "Make sure the door closes ___.",
+      "answer": "properly",
+      "hint": "严实"
+    },
+    {
+      "sentence": "Children should be ___ trained before riding.",
+      "answer": "properly",
+      "hint": "充分"
+    },
+    {
+      "sentence": "He never learned to read ___.",
+      "answer": "properly",
+      "hint": "好好地"
+    },
+    {
+      "sentence": "The room was ___ cleaned.",
+      "answer": "properly",
+      "hint": "彻底"
+    }
+  ],
+  "review": [
+    "复述扣头盔带的画面",
+    "修饰动作",
+    "与 proper 分工",
+    "与 correctly 差别"
+  ],
+  "writeSample": "The machine will not work {{w}} without oil."
+}

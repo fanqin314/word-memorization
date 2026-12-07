@@ -1,0 +1,210 @@
+{
+  "word": "pork",
+  "ipaUK": "pɔːk",
+  "ipaUS": "pɔːrk",
+  "pos": "n.",
+  "gloss": "猪肉",
+  "skin": {
+    "name": "猪肉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pork < 拉丁 porcus（猪）",
+    "origin": "法语借来的\"猪肉\"",
+    "sense": "活猪叫 pig"
+  },
+  "scene": {
+    "main": "她把一大块烤好的肉按在砧板上，刀切下去露出白白的里层，旁边摆着烤好的蔬菜——餐桌上那个来自猪的字，只说肉不说猪",
+    "sub": "不可数；活猪是 pig",
+    "template": "pork",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pork",
+      "p": "/pɔːk/",
+      "m": "猪肉"
+    },
+    {
+      "pos": "n.",
+      "w": "pig",
+      "p": "/pɪɡ/",
+      "m": "猪"
+    },
+    {
+      "pos": "n.",
+      "w": "beef",
+      "p": "/biːf/",
+      "m": "牛肉"
+    },
+    {
+      "pos": "n.",
+      "w": "mutton",
+      "p": "/ˈmʌtn/",
+      "m": "羊肉"
+    },
+    {
+      "pos": "n.",
+      "w": "chicken",
+      "p": "/ˈtʃɪkɪn/",
+      "m": "鸡肉"
+    },
+    {
+      "pos": "n.",
+      "w": "meat",
+      "p": "/miːt/",
+      "m": "肉"
+    },
+    {
+      "pos": "v.",
+      "w": "roast",
+      "p": "/rəʊst/",
+      "m": "烤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "roast pork",
+      "meaning": "烤猪肉"
+    },
+    {
+      "pattern": "a pork chop",
+      "meaning": "猪排"
+    },
+    {
+      "pattern": "minced pork",
+      "meaning": "猪肉末"
+    },
+    {
+      "pattern": "pork belly",
+      "meaning": "五花肉"
+    },
+    {
+      "pattern": "sweet and sour pork",
+      "meaning": "咕咾肉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We had roast {{w}} and potatoes.",
+      "cn": "我们吃了烤猪肉和土豆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a kilo of {{w}} at the market.",
+      "cn": "她在市场买了一公斤猪肉。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is cheaper than beef here.",
+      "cn": "这里的猪肉比牛肉便宜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} into thin slices.",
+      "cn": "他把猪肉切成薄片。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pork 不可数",
+      "text": "不说 a pork。",
+      "wrong": "a pork",
+      "right": "some pork"
+    },
+    {
+      "tip": "活猪是 pig",
+      "text": "pork 只说肉。",
+      "wrong": "I saw a pork in the field",
+      "right": "I saw a pig"
+    },
+    {
+      "tip": "牛肉是 beef",
+      "text": "不要类推。",
+      "wrong": "cow meat",
+      "right": "beef"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pork",
+        "猪肉",
+        "roast pork"
+      ],
+      [
+        "pig",
+        "猪",
+        "a fat pig"
+      ],
+      [
+        "beef",
+        "牛肉",
+        "beef soup"
+      ],
+      [
+        "mutton",
+        "羊肉",
+        "mutton stew"
+      ],
+      [
+        "meat",
+        "肉（总称）",
+        "eat less meat"
+      ]
+    ],
+    "chant": "猪是 pig，猪肉 pork；牛是 cow，牛肉 beef。"
+  },
+  "fills": [
+    {
+      "sentence": "We had roast ___ and potatoes.",
+      "answer": "pork",
+      "hint": "猪肉"
+    },
+    {
+      "sentence": "She bought a kilo of ___ at the market.",
+      "answer": "pork",
+      "hint": "猪肉"
+    },
+    {
+      "sentence": "___ is cheaper than beef here.",
+      "answer": "Pork",
+      "hint": "猪肉"
+    },
+    {
+      "sentence": "He cut the ___ into thin slices.",
+      "answer": "pork",
+      "hint": "猪肉"
+    },
+    {
+      "sentence": "I would like a ___ chop, please.",
+      "answer": "pork",
+      "hint": "猪排"
+    }
+  ],
+  "review": [
+    "复述切烤肉的画面",
+    "不可数",
+    "pig 与 pork 分工",
+    "beef/mutton 同类"
+  ],
+  "writeSample": "We had roast {{w}} and potatoes."
+}

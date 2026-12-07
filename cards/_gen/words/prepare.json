@@ -1,0 +1,210 @@
+{
+  "word": "prepare",
+  "ipaUK": "prɪˈpeə",
+  "ipaUS": "prɪˈper",
+  "pos": "v.",
+  "gloss": "准备 · 预备",
+  "skin": {
+    "name": "准备",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "prepare < 拉丁 prae（先）+ parare（备好）",
+    "origin": "先把东西摆出来",
+    "sense": "出门前那一套"
+  },
+  "scene": {
+    "main": "她把背包摊在石头上，一样样往里塞，水壶、外套、地图摊开在旁边，山和湖就在身后——出门前先把东西摆齐这件事",
+    "sub": "prepare for 接名词，prepare to 接动词",
+    "template": "prepare",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "prepare",
+      "p": "/prɪˈpeə/",
+      "m": "准备"
+    },
+    {
+      "pos": "n.",
+      "w": "preparation",
+      "p": "/ˌprepəˈreɪʃn/",
+      "m": "准备"
+    },
+    {
+      "pos": "adj.",
+      "w": "prepared",
+      "p": "/prɪˈpeəd/",
+      "m": "有准备的"
+    },
+    {
+      "pos": "adj.",
+      "w": "preparatory",
+      "p": "/prɪˈpærətri/",
+      "m": "预备的"
+    },
+    {
+      "pos": "v.",
+      "w": "arrange",
+      "p": "/əˈreɪndʒ/",
+      "m": "安排"
+    },
+    {
+      "pos": "v.",
+      "w": "plan",
+      "p": "/plæn/",
+      "m": "计划"
+    },
+    {
+      "pos": "adj.",
+      "w": "ready",
+      "p": "/ˈredi/",
+      "m": "准备好的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "prepare for an exam",
+      "meaning": "准备考试"
+    },
+    {
+      "pattern": "prepare a meal",
+      "meaning": "准备饭菜"
+    },
+    {
+      "pattern": "prepare a report",
+      "meaning": "撰写报告"
+    },
+    {
+      "pattern": "prepare to leave",
+      "meaning": "准备离开"
+    },
+    {
+      "pattern": "be well prepared",
+      "meaning": "准备充分"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is {{w}}ing for the exam in the library.",
+      "cn": "她在图书馆准备考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d a simple meal for us.",
+      "cn": "他给我们做了一顿简单的饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} for the worst.",
+      "cn": "我们必须做最坏的打算。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d to leave at dawn.",
+      "cn": "他们准备天亮时出发。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "prepare for + 名词",
+      "text": "prepare to + 动词。",
+      "wrong": "prepare for leave",
+      "right": "prepare to leave"
+    },
+    {
+      "tip": "\"准备好了\"是 be ready",
+      "text": "不是 be prepare。",
+      "wrong": "I am prepare",
+      "right": "I am ready"
+    },
+    {
+      "tip": "名词是 preparation",
+      "text": "不是 prepare。",
+      "wrong": "exam prepare",
+      "right": "exam preparation"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "prepare",
+        "准备（动作）",
+        "prepare a meal"
+      ],
+      [
+        "be ready",
+        "准备好了（状态）",
+        "dinner is ready"
+      ],
+      [
+        "preparation",
+        "准备工作",
+        "exam preparation"
+      ],
+      [
+        "arrange",
+        "安排",
+        "arrange a meeting"
+      ],
+      [
+        "plan",
+        "计划",
+        "plan a trip"
+      ]
+    ],
+    "chant": "动作 prepare，状态 be ready，名词 preparation。"
+  },
+  "fills": [
+    {
+      "sentence": "She is ___ing for the exam in the library.",
+      "answer": "prepare",
+      "hint": "准备"
+    },
+    {
+      "sentence": "He ___d a simple meal for us.",
+      "answer": "prepare",
+      "hint": "准备"
+    },
+    {
+      "sentence": "We must ___ for the worst.",
+      "answer": "prepare",
+      "hint": "准备"
+    },
+    {
+      "sentence": "They ___d to leave at dawn.",
+      "answer": "prepare",
+      "hint": "准备"
+    },
+    {
+      "sentence": "The room was ___d for the guests.",
+      "answer": "prepare",
+      "hint": "准备"
+    }
+  ],
+  "review": [
+    "复述摊开背包的画面",
+    "prepare for / to",
+    "与 be ready 区别",
+    "preparation 名词"
+  ],
+  "writeSample": "She is {{w}}ing for the exam in the library."
+}

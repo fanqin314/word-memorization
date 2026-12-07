@@ -1,0 +1,210 @@
+{
+  "word": "present",
+  "ipaUK": "ˈpreznt",
+  "ipaUS": "ˈpreznt",
+  "pos": "adj.",
+  "gloss": "在场的 · 现在的 · 礼物",
+  "skin": {
+    "name": "在场的 · 礼物",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "present < 拉丁 prae（前）+ esse（在）",
+    "origin": "就在眼前、在场",
+    "sense": "礼物、现在都是它"
+  },
+  "scene": {
+    "main": "一排孩子站得整整齐齐，老师站在旁边，一个都不缺地对着镜头——该到的都到了，一个没落下",
+    "sub": "作名词是\"礼物\"；at present 是\"目前\"",
+    "template": "present",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "present",
+      "p": "/ˈpreznt/",
+      "m": "在场的；现在的"
+    },
+    {
+      "pos": "n.",
+      "w": "present",
+      "p": "/ˈpreznt/",
+      "m": "礼物；现在"
+    },
+    {
+      "pos": "v.",
+      "w": "present",
+      "p": "/prɪˈzent/",
+      "m": "展示；颁发"
+    },
+    {
+      "pos": "n.",
+      "w": "presentation",
+      "p": "/ˌpreznˈteɪʃn/",
+      "m": "演示；报告"
+    },
+    {
+      "pos": "n.",
+      "w": "presence",
+      "p": "/ˈprezns/",
+      "m": "出席；存在"
+    },
+    {
+      "pos": "n.",
+      "w": "gift",
+      "p": "/ɡɪft/",
+      "m": "礼物"
+    },
+    {
+      "pos": "n.",
+      "w": "absence",
+      "p": "/ˈæbsəns/",
+      "m": "缺席"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be present at",
+      "meaning": "出席"
+    },
+    {
+      "pattern": "at present",
+      "meaning": "目前"
+    },
+    {
+      "pattern": "present evidence",
+      "meaning": "提供证据"
+    },
+    {
+      "pattern": "a birthday present",
+      "meaning": "生日礼物"
+    },
+    {
+      "pattern": "the present situation",
+      "meaning": "目前的情况"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "All the students were {{w}} at the meeting.",
+      "cn": "所有学生都到会了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "At {{w}} we have no plan to move.",
+      "cn": "目前我们没有搬的计划。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She gave me a {{w}} for my birthday.",
+      "cn": "她送了我一件生日礼物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the report to the class.",
+      "cn": "他向全班做了报告。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"出席\"用 be present at",
+      "text": "不用 in。",
+      "wrong": "present in the meeting",
+      "right": "present at the meeting"
+    },
+    {
+      "tip": "动词重音在后",
+      "text": "名词形容词在前。",
+      "wrong": "present a gift 读 ˈpreznt",
+      "right": "读 /prɪˈzent/"
+    },
+    {
+      "tip": "at present 是\"目前\"",
+      "text": "不是\"在场\"。",
+      "wrong": "at present 表\"在现场\"",
+      "right": "at present 表\"目前\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "present (adj.)",
+        "在场的",
+        "be present at"
+      ],
+      [
+        "present (n.)",
+        "礼物",
+        "a birthday present"
+      ],
+      [
+        "present (v.)",
+        "展示；颁发",
+        "present an award"
+      ],
+      [
+        "at present",
+        "目前",
+        "at present no"
+      ],
+      [
+        "absence",
+        "缺席",
+        "in his absence"
+      ]
+    ],
+    "chant": "在场的 present，礼物 present，重音一变就是\"颁发\"。"
+  },
+  "fills": [
+    {
+      "sentence": "All the students were ___ at the meeting.",
+      "answer": "present",
+      "hint": "在场"
+    },
+    {
+      "sentence": "At ___, we have no plan to move.",
+      "answer": "present",
+      "hint": "目前"
+    },
+    {
+      "sentence": "She gave me a ___ for my birthday.",
+      "answer": "present",
+      "hint": "礼物"
+    },
+    {
+      "sentence": "He ___ed the report to the class.",
+      "answer": "present",
+      "hint": "做报告"
+    },
+    {
+      "sentence": "Your ___ is required at the ceremony.",
+      "answer": "presence",
+      "hint": "出席"
+    }
+  ],
+  "review": [
+    "复述孩子排队的画面",
+    "重音区分词性",
+    "be present at",
+    "at present"
+  ],
+  "writeSample": "All the students were {{w}} at the meeting."
+}

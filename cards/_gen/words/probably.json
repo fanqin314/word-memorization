@@ -1,0 +1,210 @@
+{
+  "word": "probably",
+  "ipaUK": "ˈprɒbəbli",
+  "ipaUS": "ˈprɑːbəbli",
+  "pos": "adv.",
+  "gloss": "很可能 · 大概",
+  "skin": {
+    "name": "很可能 · 大概",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "probably < probable（很可能的）+ -ly",
+    "origin": "十有八九地",
+    "sense": "比 perhaps 更肯定"
+  },
+  "scene": {
+    "main": "她站在门口把大衣拢紧，抬头看天边压过来的乌云，脚却还没迈出去——十有八九要下，心里已经算过一遍",
+    "sub": "放在实义动词前、be 动词后",
+    "template": "probably",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "probably",
+      "p": "/ˈprɒbəbli/",
+      "m": "很可能"
+    },
+    {
+      "pos": "adj.",
+      "w": "probable",
+      "p": "/ˈprɒbəbl/",
+      "m": "很可能的"
+    },
+    {
+      "pos": "n.",
+      "w": "probability",
+      "p": "/ˌprɒbəˈbɪləti/",
+      "m": "概率"
+    },
+    {
+      "pos": "adj.",
+      "w": "improbable",
+      "p": "/ɪmˈprɒbəbl/",
+      "m": "不太可能的"
+    },
+    {
+      "pos": "adv.",
+      "w": "perhaps",
+      "p": "/pəˈhæps/",
+      "m": "也许"
+    },
+    {
+      "pos": "adv.",
+      "w": "possibly",
+      "p": "/ˈpɒsəbli/",
+      "m": "可能"
+    },
+    {
+      "pos": "adv.",
+      "w": "certainly",
+      "p": "/ˈsɜːtnli/",
+      "m": "肯定"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "will probably",
+      "meaning": "很可能会"
+    },
+    {
+      "pattern": "probably not",
+      "meaning": "大概不会"
+    },
+    {
+      "pattern": "probably because",
+      "meaning": "很可能是因为"
+    },
+    {
+      "pattern": "most probably",
+      "meaning": "最有可能"
+    },
+    {
+      "pattern": "quite probably",
+      "meaning": "颇为可能"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It will {{w}} rain this afternoon.",
+      "cn": "今天下午很可能会下雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} the busiest person here.",
+      "cn": "她很可能是这里最忙的人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He did not come; he was {{w}} ill.",
+      "cn": "他没来，大概是病了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The flight is {{w}} delayed by the fog.",
+      "cn": "航班很可能因大雾延误。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "probably 放动词前",
+      "text": "be 动词后。",
+      "wrong": "He probably is late. 更常说 is probably",
+      "right": "He is probably late."
+    },
+    {
+      "tip": "比 perhaps 肯定",
+      "text": "程度不同。",
+      "wrong": "perhaps 与 probably 一样肯定",
+      "right": "probably 更肯定"
+    },
+    {
+      "tip": "形容词是 probable",
+      "text": "不是 probably。",
+      "wrong": "a probably result",
+      "right": "a probable result"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "probably",
+        "很可能",
+        "probably rain"
+      ],
+      [
+        "perhaps",
+        "也许",
+        "perhaps later"
+      ],
+      [
+        "possibly",
+        "可能",
+        "quite possibly"
+      ],
+      [
+        "certainly",
+        "肯定",
+        "certainly right"
+      ],
+      [
+        "maybe",
+        "也许（口语）",
+        "maybe not"
+      ]
+    ],
+    "chant": "perhaps 也许，possibly 可能，probably 很可能，certainly 肯定。"
+  },
+  "fills": [
+    {
+      "sentence": "It will ___ rain this afternoon.",
+      "answer": "probably",
+      "hint": "很可能"
+    },
+    {
+      "sentence": "She is ___ the busiest person here.",
+      "answer": "probably",
+      "hint": "很可能"
+    },
+    {
+      "sentence": "He did not come; he was ___ ill.",
+      "answer": "probably",
+      "hint": "大概"
+    },
+    {
+      "sentence": "The flight is ___ delayed by the fog.",
+      "answer": "probably",
+      "hint": "很可能"
+    },
+    {
+      "sentence": "___ not, but let us try.",
+      "answer": "Probably",
+      "hint": "大概"
+    }
+  ],
+  "review": [
+    "复述门口看乌云的画面",
+    "词序位置",
+    "与 perhaps 程度差",
+    "probable 形容词"
+  ],
+  "writeSample": "It will {{w}} rain this afternoon."
+}

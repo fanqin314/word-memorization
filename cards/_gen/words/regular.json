@@ -1,0 +1,210 @@
+{
+  "word": "regular",
+  "ipaUK": "ˈreɡjələ",
+  "ipaUS": "ˈreɡjələr",
+  "pos": "adj.",
+  "gloss": "规律的 · 定期的",
+  "skin": {
+    "name": "规律的 · 定期的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "regular < 拉丁 regula（尺子、规则）",
+    "origin": "按尺子量着来",
+    "sense": "定时、均匀、常来"
+  },
+  "scene": {
+    "main": "一排花盆摆得整整齐齐，她提着水壶一个接一个浇过去，水从上方的小管子里一滴滴落下来——按点来、不跳过去的那种做法",
+    "sub": "常客是 a regular",
+    "template": "regular",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "regular",
+      "p": "/ˈreɡjələ/",
+      "m": "规律的；定期的"
+    },
+    {
+      "pos": "adv.",
+      "w": "regularly",
+      "p": "/ˈreɡjələli/",
+      "m": "定期地"
+    },
+    {
+      "pos": "n.",
+      "w": "regularity",
+      "p": "/ˌreɡjuˈlærəti/",
+      "m": "规律性"
+    },
+    {
+      "pos": "adj.",
+      "w": "irregular",
+      "p": "/ɪˈreɡjələ/",
+      "m": "不规律的"
+    },
+    {
+      "pos": "adj.",
+      "w": "steady",
+      "p": "/ˈstedi/",
+      "m": "稳定的"
+    },
+    {
+      "pos": "adj.",
+      "w": "normal",
+      "p": "/ˈnɔːml/",
+      "m": "正常的"
+    },
+    {
+      "pos": "n.",
+      "w": "habit",
+      "p": "/ˈhæbɪt/",
+      "m": "习惯"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "regular exercise",
+      "meaning": "规律运动"
+    },
+    {
+      "pattern": "at regular intervals",
+      "meaning": "每隔固定时间"
+    },
+    {
+      "pattern": "a regular customer",
+      "meaning": "常客"
+    },
+    {
+      "pattern": "a regular pattern",
+      "meaning": "规则的模式"
+    },
+    {
+      "pattern": "on a regular basis",
+      "meaning": "定期地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She takes {{w}} exercise every morning.",
+      "cn": "她每天早上规律锻炼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bus runs at {{w}} intervals.",
+      "cn": "这趟车按固定间隔发车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is a {{w}} customer at that café.",
+      "cn": "他是那家咖啡馆的常客。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Keep {{w}} hours and you will sleep better.",
+      "cn": "作息规律就睡得好些。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "副词是 regularly",
+      "text": "不是 regular。",
+      "wrong": "He comes regular.",
+      "right": "He comes regularly."
+    },
+    {
+      "tip": "\"常客\"是 a regular",
+      "text": "可作名词。",
+      "wrong": "a regular customer 只作定语",
+      "right": "a regular 可作名词\"常客\""
+    },
+    {
+      "tip": "不规律是 irregular",
+      "text": "不是 unregular。",
+      "wrong": "unregular",
+      "right": "irregular"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "regular",
+        "规律的",
+        "regular exercise"
+      ],
+      [
+        "irregular",
+        "不规律的",
+        "irregular hours"
+      ],
+      [
+        "steady",
+        "稳定的",
+        "a steady rise"
+      ],
+      [
+        "normal",
+        "正常的",
+        "normal weather"
+      ],
+      [
+        "regularly",
+        "定期地",
+        "exercise regularly"
+      ]
+    ],
+    "chant": "规律 regular，不规律 irregular，定期 regularly。"
+  },
+  "fills": [
+    {
+      "sentence": "She takes ___ exercise every morning.",
+      "answer": "regular",
+      "hint": "规律"
+    },
+    {
+      "sentence": "The bus runs at ___ intervals.",
+      "answer": "regular",
+      "hint": "固定"
+    },
+    {
+      "sentence": "He is a ___ customer at that cafe.",
+      "answer": "regular",
+      "hint": "常客"
+    },
+    {
+      "sentence": "Keep ___ hours and you will sleep better.",
+      "answer": "regular",
+      "hint": "规律"
+    },
+    {
+      "sentence": "They meet ___ly on Fridays.",
+      "answer": "regular",
+      "hint": "定期"
+    }
+  ],
+  "review": [
+    "复述浇一排花盆的画面",
+    "与 continuous 区别",
+    "regularly 副词",
+    "名词可指常客"
+  ],
+  "writeSample": "She takes {{w}} exercise every morning."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "pronunciation",
+  "ipaUK": "prəˌnʌnsiˈeɪʃn",
+  "ipaUS": "prəˌnʌnsiˈeɪʃn",
+  "pos": "n.",
+  "gloss": "发音 · 读音",
+  "skin": {
+    "name": "发音",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pronunciation < pronounce（发音）+ -ation",
+    "origin": "念出来的那个样子",
+    "sense": "口音、重音那一套"
+  },
+  "scene": {
+    "main": "男孩鼓着腮帮子使劲把那个音顶出来，女老师指着自己嘴边给他看口型，桌上摊着画了圆圈的纸——一个字念出来是什么样，说的就是它",
+    "sub": "动词是 pronounce",
+    "template": "pronunciation",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pronunciation",
+      "p": "/prəˌnʌnsiˈeɪʃn/",
+      "m": "发音"
+    },
+    {
+      "pos": "v.",
+      "w": "pronounce",
+      "p": "/prəˈnaʊns/",
+      "m": "发音"
+    },
+    {
+      "pos": "n.",
+      "w": "mispronunciation",
+      "p": "/ˌmɪsprəˌnʌnsiˈeɪʃn/",
+      "m": "读音错误"
+    },
+    {
+      "pos": "n.",
+      "w": "accent",
+      "p": "/ˈæksent/",
+      "m": "口音"
+    },
+    {
+      "pos": "n.",
+      "w": "stress",
+      "p": "/stres/",
+      "m": "重音"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "音"
+    },
+    {
+      "pos": "n.",
+      "w": "practice",
+      "p": "/ˈpræktɪs/",
+      "m": "练习"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "clear pronunciation",
+      "meaning": "清晰的发音"
+    },
+    {
+      "pattern": "correct pronunciation",
+      "meaning": "正确发音"
+    },
+    {
+      "pattern": "improve your pronunciation",
+      "meaning": "改善发音"
+    },
+    {
+      "pattern": "pronunciation practice",
+      "meaning": "发音练习"
+    },
+    {
+      "pattern": "the pronunciation of a word",
+      "meaning": "一个词的读音"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Her {{w}} is much better than before.",
+      "cn": "她的发音比以前好多了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Practise the {{w}} of each new word.",
+      "cn": "练习每个新词的读音。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}} makes you easier to understand.",
+      "cn": "发音好更容易被听懂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The teacher corrected my {{w}} twice.",
+      "cn": "老师纠正了我两次发音。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "拼写没有 o",
+      "text": "不是 pronounciation。",
+      "wrong": "pronounciation",
+      "right": "pronunciation"
+    },
+    {
+      "tip": "名词，动词是 pronounce",
+      "text": "别混。",
+      "wrong": "pronunciation a word",
+      "right": "pronounce a word"
+    },
+    {
+      "tip": "口音是 accent",
+      "text": "不是 pronunciation。",
+      "wrong": "a southern pronunciation",
+      "right": "a southern accent"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pronunciation",
+        "发音（名词）",
+        "clear pronunciation"
+      ],
+      [
+        "pronounce",
+        "发音（动词）",
+        "pronounce it"
+      ],
+      [
+        "accent",
+        "口音",
+        "a southern accent"
+      ],
+      [
+        "stress",
+        "重音",
+        "word stress"
+      ],
+      [
+        "sound",
+        "音",
+        "a hard sound"
+      ]
+    ],
+    "chant": "读出来的样子 pronunciation，读的动作 pronounce。"
+  },
+  "fills": [
+    {
+      "sentence": "Her ___ is much better than before.",
+      "answer": "pronunciation",
+      "hint": "发音"
+    },
+    {
+      "sentence": "Practise the ___ of each new word.",
+      "answer": "pronunciation",
+      "hint": "读音"
+    },
+    {
+      "sentence": "Good ___ makes you easier to understand.",
+      "answer": "pronunciation",
+      "hint": "发音"
+    },
+    {
+      "sentence": "The teacher corrected my ___ twice.",
+      "answer": "pronunciation",
+      "hint": "发音"
+    },
+    {
+      "sentence": "He is working on his ___ every day.",
+      "answer": "pronunciation",
+      "hint": "发音"
+    }
+  ],
+  "review": [
+    "复述鼓腮顶音的画面",
+    "拼写没有 o",
+    "动词 pronounce",
+    "与 accent 区别"
+  ],
+  "writeSample": "Her {{w}} is much better than before."
+}

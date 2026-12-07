@@ -1,0 +1,210 @@
+{
+  "word": "report",
+  "ipaUK": "rɪˈpɔːt",
+  "ipaUS": "rɪˈpɔːrt",
+  "pos": "n.",
+  "gloss": "报告 · 报道 · 报到",
+  "skin": {
+    "name": "报告 · 报道",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "report < re（回）+ portare（带）",
+    "origin": "把消息带回来",
+    "sense": "汇报、报道、报到"
+  },
+  "scene": {
+    "main": "几个人围在桌边，站着的那个手里捏着几张图表，边指边说，坐着的人抬头看——把查过的事带回来、讲给别人听的那份东西",
+    "sub": "report on 是\"就…报道\"",
+    "template": "report",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "report",
+      "p": "/rɪˈpɔːt/",
+      "m": "报告；报道"
+    },
+    {
+      "pos": "v.",
+      "w": "report",
+      "p": "/rɪˈpɔːt/",
+      "m": "报告；报道"
+    },
+    {
+      "pos": "n.",
+      "w": "reporter",
+      "p": "/rɪˈpɔːtə/",
+      "m": "记者"
+    },
+    {
+      "pos": "n.",
+      "w": "reporting",
+      "p": "/rɪˈpɔːtɪŋ/",
+      "m": "报道工作"
+    },
+    {
+      "pos": "v.",
+      "w": "describe",
+      "p": "/dɪˈskraɪb/",
+      "m": "描述"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "文章"
+    },
+    {
+      "pos": "n.",
+      "w": "record",
+      "p": "/ˈrekɔːd/",
+      "m": "记录"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "write a report",
+      "meaning": "撰写报告"
+    },
+    {
+      "pattern": "a news report",
+      "meaning": "新闻报道"
+    },
+    {
+      "pattern": "report a problem",
+      "meaning": "报告问题"
+    },
+    {
+      "pattern": "report for duty",
+      "meaning": "报到上班"
+    },
+    {
+      "pattern": "report on",
+      "meaning": "就…进行报道"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} any problems to the office.",
+      "cn": "有问题请向办公室报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote a {{w}} on air pollution.",
+      "cn": "她写了一篇关于空气污染的报告。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} says sales rose by ten percent.",
+      "cn": "报告称销量增长了百分之十。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed for duty at seven.",
+      "cn": "他七点报到上班。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "report on 是\"报道\"",
+      "text": "report sth 是\"报告\"。",
+      "wrong": "report on a problem 表\"报告问题\"",
+      "right": "report on a problem 表\"报道某事\""
+    },
+    {
+      "tip": "reporter 是人",
+      "text": "不是内容。",
+      "wrong": "He is a report.",
+      "right": "He is a reporter."
+    },
+    {
+      "tip": "报到是 report for duty",
+      "text": "不用 to。",
+      "wrong": "report to duty",
+      "right": "report for duty"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "report",
+        "报告；报道",
+        "write a report"
+      ],
+      [
+        "article",
+        "文章",
+        "a newspaper article"
+      ],
+      [
+        "reporter",
+        "记者",
+        "a TV reporter"
+      ],
+      [
+        "record",
+        "记录",
+        "keep a record"
+      ],
+      [
+        "report for duty",
+        "报到",
+        "report for duty at eight"
+      ]
+    ],
+    "chant": "报告 report，记者 reporter，文章 article。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ any problems to the office.",
+      "answer": "report",
+      "hint": "报告"
+    },
+    {
+      "sentence": "She wrote a ___ on air pollution.",
+      "answer": "report",
+      "hint": "报告"
+    },
+    {
+      "sentence": "The ___ says sales rose by ten percent.",
+      "answer": "report",
+      "hint": "报告"
+    },
+    {
+      "sentence": "He ___ed for duty at seven.",
+      "answer": "report",
+      "hint": "报到"
+    },
+    {
+      "sentence": "They ___ed the accident at once.",
+      "answer": "report",
+      "hint": "报告"
+    }
+  ],
+  "review": [
+    "复述围桌讲图表的画面",
+    "report on 用法",
+    "reporter 是人",
+    "也可作动词"
+  ],
+  "writeSample": "Please {{w}} any problems to the office."
+}

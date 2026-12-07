@@ -1,0 +1,210 @@
+{
+  "word": "paragraph",
+  "ipaUK": "ˈpærəɡrɑːf",
+  "ipaUS": "ˈpærəɡræf",
+  "pos": "n.",
+  "gloss": "段落 · 段",
+  "skin": {
+    "name": "段落",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "paragraph < 希腊 para（旁）+ graphein（写）",
+    "origin": "写在旁边的一小段",
+    "sense": "文章里一段一段"
+  },
+  "scene": {
+    "main": "一列火车由好几节车厢一节一节挂起来，正开过石拱桥——文章也是这么一段接一段往下排",
+    "sub": "一段，不是一整篇",
+    "template": "paragraph",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "paragraph",
+      "p": "/ˈpærəɡrɑːf/",
+      "m": "段落"
+    },
+    {
+      "pos": "n.",
+      "w": "sentence",
+      "p": "/ˈsentəns/",
+      "m": "句子"
+    },
+    {
+      "pos": "n.",
+      "w": "passage",
+      "p": "/ˈpæsɪdʒ/",
+      "m": "一段文字"
+    },
+    {
+      "pos": "n.",
+      "w": "title",
+      "p": "/ˈtaɪtl/",
+      "m": "标题"
+    },
+    {
+      "pos": "n.",
+      "w": "essay",
+      "p": "/ˈeseɪ/",
+      "m": "短文；议论文"
+    },
+    {
+      "pos": "n.",
+      "w": "chapter",
+      "p": "/ˈtʃæptə/",
+      "m": "章"
+    },
+    {
+      "pos": "n.",
+      "w": "line",
+      "p": "/laɪn/",
+      "m": "行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the opening paragraph",
+      "meaning": "开头段"
+    },
+    {
+      "pattern": "the concluding paragraph",
+      "meaning": "结尾段"
+    },
+    {
+      "pattern": "a short paragraph",
+      "meaning": "短段落"
+    },
+    {
+      "pattern": "in the first paragraph",
+      "meaning": "在第一段"
+    },
+    {
+      "pattern": "a paragraph about",
+      "meaning": "关于…的一段"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Read the first {{w}} and answer the question.",
+      "cn": "读第一段并回答问题。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Each {{w}} should have one main idea.",
+      "cn": "每段应只有一个中心意思。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Start a new {{w}} when the topic changes.",
+      "cn": "话题变了就另起一段。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The last {{w}} sums up the whole passage.",
+      "cn": "最后一段总结全文。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "paragraph 可数",
+      "text": "a paragraph。",
+      "wrong": "a paragraphs",
+      "right": "a paragraph"
+    },
+    {
+      "tip": "\"在第一段\"用 in",
+      "text": "不用 on。",
+      "wrong": "on the first paragraph",
+      "right": "in the first paragraph"
+    },
+    {
+      "tip": "sentence 是句子",
+      "text": "段是 paragraph。",
+      "wrong": "a long paragraph 指句子",
+      "right": "a long sentence"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "paragraph",
+        "段落",
+        "the first paragraph"
+      ],
+      [
+        "sentence",
+        "句子",
+        "a long sentence"
+      ],
+      [
+        "passage",
+        "一段文字",
+        "read the passage"
+      ],
+      [
+        "chapter",
+        "章",
+        "chapter three"
+      ],
+      [
+        "title",
+        "标题",
+        "the title of the text"
+      ]
+    ],
+    "chant": "句是 sentence，段是 paragraph，章是 chapter。"
+  },
+  "fills": [
+    {
+      "sentence": "Read the first ___ and answer the question.",
+      "answer": "paragraph",
+      "hint": "段落"
+    },
+    {
+      "sentence": "Each ___ should have one main idea.",
+      "answer": "paragraph",
+      "hint": "段落"
+    },
+    {
+      "sentence": "Start a new ___ when the topic changes.",
+      "answer": "paragraph",
+      "hint": "段落"
+    },
+    {
+      "sentence": "The last ___ sums up the passage.",
+      "answer": "paragraph",
+      "hint": "段落"
+    },
+    {
+      "sentence": "Write a short ___ about your family.",
+      "answer": "paragraph",
+      "hint": "段落"
+    }
+  ],
+  "review": [
+    "复述火车一节节相连",
+    "paragraph 与 sentence 区别",
+    "in the first paragraph",
+    "chapter 是章"
+  ],
+  "writeSample": "Each {{w}} should have one main idea."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "petrol",
+  "ipaUK": "ˈpetrəl",
+  "ipaUS": "ˈpetrəl",
+  "pos": "n.",
+  "gloss": "汽油",
+  "skin": {
+    "name": "汽油",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "petrol < 拉丁 petroleum（岩石油）",
+    "origin": "从石头里榨出来的油",
+    "sense": "灌进油箱让车跑"
+  },
+  "scene": {
+    "main": "他握着油枪插进车身侧面的孔，油表滴答往上走——灌进油箱、让车跑起来的那种液体",
+    "sub": "英式 petrol，美式 gas",
+    "template": "petrol",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "petrol",
+      "p": "/ˈpetrəl/",
+      "m": "汽油（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "gasoline",
+      "p": "/ˈɡæsəliːn/",
+      "m": "汽油（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "gas",
+      "p": "/ɡæs/",
+      "m": "汽油（美口语）"
+    },
+    {
+      "pos": "n.",
+      "w": "diesel",
+      "p": "/ˈdiːzl/",
+      "m": "柴油"
+    },
+    {
+      "pos": "n.",
+      "w": "fuel",
+      "p": "/ˈfjuːəl/",
+      "m": "燃料"
+    },
+    {
+      "pos": "n.",
+      "w": "engine",
+      "p": "/ˈendʒɪn/",
+      "m": "发动机"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "站"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a petrol station",
+      "meaning": "加油站"
+    },
+    {
+      "pattern": "unleaded petrol",
+      "meaning": "无铅汽油"
+    },
+    {
+      "pattern": "petrol prices",
+      "meaning": "汽油价格"
+    },
+    {
+      "pattern": "run out of petrol",
+      "meaning": "汽油用尽"
+    },
+    {
+      "pattern": "fill up with petrol",
+      "meaning": "加满汽油"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We stopped at a {{w}} station near the bridge.",
+      "cn": "我们在桥边的一个加油站停下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} prices went up again this month.",
+      "cn": "这个月汽油价格又涨了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The car ran out of {{w}} on the motorway.",
+      "cn": "车在高速上没油了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He filled the tank with {{w}}.",
+      "cn": "他给油箱加满了汽油。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "petrol 不可数",
+      "text": "不说 a petrol。",
+      "wrong": "a petrol",
+      "right": "some petrol"
+    },
+    {
+      "tip": "加油站是 petrol station",
+      "text": "不是 petrol shop。",
+      "wrong": "petrol shop",
+      "right": "petrol station"
+    },
+    {
+      "tip": "美式说 gas",
+      "text": "英式 petrol。",
+      "wrong": "a gas station 在英式",
+      "right": "a petrol station"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "petrol",
+        "汽油（英）",
+        "a petrol station"
+      ],
+      [
+        "gas",
+        "汽油（美）",
+        "fill it with gas"
+      ],
+      [
+        "diesel",
+        "柴油",
+        "a diesel engine"
+      ],
+      [
+        "fuel",
+        "燃料",
+        "fossil fuel"
+      ],
+      [
+        "engine",
+        "发动机",
+        "start the engine"
+      ]
+    ],
+    "chant": "英式 petrol，美式 gas，柴油 diesel。"
+  },
+  "fills": [
+    {
+      "sentence": "We stopped at a ___ station near the bridge.",
+      "answer": "petrol",
+      "hint": "汽油"
+    },
+    {
+      "sentence": "___ prices went up again this month.",
+      "answer": "Petrol",
+      "hint": "汽油"
+    },
+    {
+      "sentence": "The car ran out of ___ on the motorway.",
+      "answer": "petrol",
+      "hint": "汽油"
+    },
+    {
+      "sentence": "He filled the tank with ___.",
+      "answer": "petrol",
+      "hint": "汽油"
+    },
+    {
+      "sentence": "The ___ tank is almost empty.",
+      "answer": "petrol",
+      "hint": "汽油"
+    }
+  ],
+  "review": [
+    "复述油枪加油的画面",
+    "不可数",
+    "英式/美式差别",
+    "petrol station"
+  ],
+  "writeSample": "We stopped at a {{w}} station near the bridge."
+}

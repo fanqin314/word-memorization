@@ -1,0 +1,210 @@
+{
+  "word": "recent",
+  "ipaUK": "ˈriːsnt",
+  "ipaUS": "ˈriːsnt",
+  "pos": "adj.",
+  "gloss": "最近的 · 近来的",
+  "skin": {
+    "name": "最近的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "recent < 拉丁 recens（新鲜的）",
+    "origin": "刚出炉、刚发生的",
+    "sense": "recently 是副词"
+  },
+  "scene": {
+    "main": "面包刚出炉，表皮绷得脆亮，旁边已经掰开一块露出里面的气孔，炉火还在后头烧着——刚发生不久的那段时间，就用它",
+    "sub": "in recent years 是\"近年来\"",
+    "template": "recent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "recent",
+      "p": "/ˈriːsnt/",
+      "m": "最近的"
+    },
+    {
+      "pos": "adv.",
+      "w": "recently",
+      "p": "/ˈriːsntli/",
+      "m": "最近"
+    },
+    {
+      "pos": "n.",
+      "w": "recency",
+      "p": "/ˈriːsnsi/",
+      "m": "新近"
+    },
+    {
+      "pos": "adj.",
+      "w": "latest",
+      "p": "/ˈleɪtɪst/",
+      "m": "最新的"
+    },
+    {
+      "pos": "adj.",
+      "w": "early",
+      "p": "/ˈɜːli/",
+      "m": "早期的"
+    },
+    {
+      "pos": "adj.",
+      "w": "old",
+      "p": "/əʊld/",
+      "m": "旧的"
+    },
+    {
+      "pos": "n.",
+      "w": "past",
+      "p": "/pɑːst/",
+      "m": "过去"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "recent research",
+      "meaning": "近期研究"
+    },
+    {
+      "pattern": "recent developments",
+      "meaning": "近期进展"
+    },
+    {
+      "pattern": "in recent years",
+      "meaning": "近年来"
+    },
+    {
+      "pattern": "a recent visit",
+      "meaning": "最近的访问"
+    },
+    {
+      "pattern": "recent news",
+      "meaning": "近期消息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "In {{w}} years the city has changed a lot.",
+      "cn": "近年来这座城市变化很大。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} research supports this idea.",
+      "cn": "近期研究支持这个观点。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} book sold well.",
+      "cn": "他最近出的书卖得不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Have you seen her {{w}} work?",
+      "cn": "你看过她近期的作品吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "recent 是形容词",
+      "text": "副词 recently。",
+      "wrong": "He recent came back.",
+      "right": "He recently came back."
+    },
+    {
+      "tip": "in recent years 配完成时",
+      "text": "不配一般过去时。",
+      "wrong": "In recent years he visited twice.",
+      "right": "has visited twice"
+    },
+    {
+      "tip": "recent 不指将来",
+      "text": "\"即将\"用 coming。",
+      "wrong": "the recent week 表下周",
+      "right": "the coming week"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "recent",
+        "最近的（形容词）",
+        "recent news"
+      ],
+      [
+        "recently",
+        "最近（副词）",
+        "recently arrived"
+      ],
+      [
+        "latest",
+        "最新的",
+        "the latest model"
+      ],
+      [
+        "early",
+        "早期的",
+        "early years"
+      ],
+      [
+        "past",
+        "过去的",
+        "in the past"
+      ]
+    ],
+    "chant": "形容词 recent，副词 recently，最新 latest。"
+  },
+  "fills": [
+    {
+      "sentence": "In ___ years the city has changed a lot.",
+      "answer": "recent",
+      "hint": "最近"
+    },
+    {
+      "sentence": "___ research supports this idea.",
+      "answer": "Recent",
+      "hint": "近期"
+    },
+    {
+      "sentence": "His ___ book sold well.",
+      "answer": "recent",
+      "hint": "最近"
+    },
+    {
+      "sentence": "Have you seen her ___ work?",
+      "answer": "recent",
+      "hint": "近期"
+    },
+    {
+      "sentence": "They moved here ___ly.",
+      "answer": "recent",
+      "hint": "最近"
+    }
+  ],
+  "review": [
+    "复述刚出炉面包的画面",
+    "形容词 vs recently",
+    "in recent years 配完成时",
+    "不指将来"
+  ],
+  "writeSample": "In {{w}} years the city has changed a lot."
+}

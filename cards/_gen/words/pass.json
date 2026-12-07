@@ -1,0 +1,210 @@
+{
+  "word": "pass",
+  "ipaUK": "pɑːs",
+  "ipaUS": "pæs",
+  "pos": "v.",
+  "gloss": "经过 · 通过 · 传递",
+  "skin": {
+    "name": "经过 · 通过",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pass < 拉丁 passus（步）",
+    "origin": "迈过去这一步",
+    "sense": "从旁边过、不停"
+  },
+  "scene": {
+    "main": "骑车的人从店门口一晃而过，店主站在门里望着他背影——从旁边过去、不停下，就是这个动作",
+    "sub": "考试过了也用 pass",
+    "template": "pass",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "pass",
+      "p": "/pɑːs/",
+      "m": "经过；通过"
+    },
+    {
+      "pos": "n.",
+      "w": "passing",
+      "p": "/ˈpɑːsɪŋ/",
+      "m": "经过；逝去"
+    },
+    {
+      "pos": "n.",
+      "w": "passer-by",
+      "p": "/ˌpɑːsəˈbaɪ/",
+      "m": "路人"
+    },
+    {
+      "pos": "n.",
+      "w": "passage",
+      "p": "/ˈpæsɪdʒ/",
+      "m": "通道；段落"
+    },
+    {
+      "pos": "v.",
+      "w": "cross",
+      "p": "/krɒs/",
+      "m": "穿过"
+    },
+    {
+      "pos": "v.",
+      "w": "fail",
+      "p": "/feɪl/",
+      "m": "不及格"
+    },
+    {
+      "pos": "n.",
+      "w": "password",
+      "p": "/ˈpɑːswɜːd/",
+      "m": "密码"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pass an exam",
+      "meaning": "通过考试"
+    },
+    {
+      "pattern": "pass the ball",
+      "meaning": "传球"
+    },
+    {
+      "pattern": "pass through",
+      "meaning": "穿过"
+    },
+    {
+      "pattern": "pass by",
+      "meaning": "路过"
+    },
+    {
+      "pattern": "pass the time",
+      "meaning": "打发时间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed the exam without much effort.",
+      "cn": "她没费多大力气就通过了考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} the salt to the person beside him.",
+      "cn": "他把盐递给他旁边的人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} the old church every morning.",
+      "cn": "我们每天早上经过那座老教堂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bill will {{w}} the vote next week.",
+      "cn": "这项法案下周通过表决。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 passed",
+      "text": "别写成 passt。",
+      "wrong": "He passt the shop",
+      "right": "He passed the shop"
+    },
+    {
+      "tip": "walk past 不是 walk pass",
+      "text": "past 是介词。",
+      "wrong": "walk pass the bank",
+      "right": "walk past the bank"
+    },
+    {
+      "tip": "及格是 pass",
+      "text": "参加考试是 take。",
+      "wrong": "I passed the exam 表参加",
+      "right": "take the exam"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pass",
+        "通过；经过",
+        "pass the exam"
+      ],
+      [
+        "cross",
+        "穿过",
+        "cross the road"
+      ],
+      [
+        "fail",
+        "不及格",
+        "fail the test"
+      ],
+      [
+        "pass by",
+        "路过",
+        "pass by the shop"
+      ],
+      [
+        "pass on",
+        "转交；传下去",
+        "pass on the message"
+      ]
+    ],
+    "chant": "考试过了 pass，路上过了 pass，东西递过去还是 pass。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the exam without much effort.",
+      "answer": "pass",
+      "hint": "通过"
+    },
+    {
+      "sentence": "He ___ the salt to the person beside him.",
+      "answer": "pass",
+      "hint": "递"
+    },
+    {
+      "sentence": "We ___ the old church every morning.",
+      "answer": "pass",
+      "hint": "经过"
+    },
+    {
+      "sentence": "The bill will ___ the vote next week.",
+      "answer": "pass",
+      "hint": "通过"
+    },
+    {
+      "sentence": "Please ___ the message to the others.",
+      "answer": "pass",
+      "hint": "传递"
+    }
+  ],
+  "review": [
+    "复述骑车过店门的画面",
+    "past 与 pass 别混",
+    "take an exam / pass an exam",
+    "过去式 passed"
+  ],
+  "writeSample": "We {{w}} the old church every morning."
+}

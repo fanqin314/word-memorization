@@ -1,0 +1,210 @@
+{
+  "word": "refrigerator",
+  "ipaUK": "rɪˈfrɪdʒəreɪtə",
+  "ipaUS": "rɪˈfrɪdʒəreɪtər",
+  "pos": "n.",
+  "gloss": "冰箱 · 冷藏柜",
+  "skin": {
+    "name": "冰箱",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "refrigerator < re（加强）+ frigerare（使冷）",
+    "origin": "让东西一直冷着的柜子",
+    "sense": "口语叫 fridge"
+  },
+  "scene": {
+    "main": "她把冰箱门拉开，冷光一下子照出来，架上塞满蔬菜、水果和瓶瓶罐罐，脚边的猫抬头看——让食物一直冷着的那个柜子",
+    "sub": "口语说 fridge",
+    "template": "refrigerator",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "refrigerator",
+      "p": "/rɪˈfrɪdʒəreɪtə/",
+      "m": "冰箱"
+    },
+    {
+      "pos": "n.",
+      "w": "fridge",
+      "p": "/frɪdʒ/",
+      "m": "冰箱（口语）"
+    },
+    {
+      "pos": "v.",
+      "w": "refrigerate",
+      "p": "/rɪˈfrɪdʒəreɪt/",
+      "m": "冷藏"
+    },
+    {
+      "pos": "n.",
+      "w": "refrigeration",
+      "p": "/rɪˌfrɪdʒəˈreɪʃn/",
+      "m": "制冷"
+    },
+    {
+      "pos": "n.",
+      "w": "freezer",
+      "p": "/ˈfriːzə/",
+      "m": "冷冻柜"
+    },
+    {
+      "pos": "adj.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "冷的"
+    },
+    {
+      "pos": "n.",
+      "w": "food",
+      "p": "/fuːd/",
+      "m": "食物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open the refrigerator",
+      "meaning": "打开冰箱"
+    },
+    {
+      "pattern": "store food in the refrigerator",
+      "meaning": "把食物存放在冰箱里"
+    },
+    {
+      "pattern": "the refrigerator door",
+      "meaning": "冰箱门"
+    },
+    {
+      "pattern": "keep it in the refrigerator",
+      "meaning": "放在冰箱里"
+    },
+    {
+      "pattern": "a small refrigerator",
+      "meaning": "小冰箱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the milk back in the {{w}}.",
+      "cn": "把牛奶放回冰箱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has been running all night.",
+      "cn": "冰箱开了一整夜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Store the medicine in the {{w}}, not the freezer.",
+      "cn": "把药放冷藏室，不是冷冻室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stood by the open {{w}}, looking for something.",
+      "cn": "他站在开着的冰箱前找东西。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "口语说 fridge",
+      "text": "全称较长。",
+      "wrong": "Put it in the refrigerater.",
+      "right": "Put it in the fridge."
+    },
+    {
+      "tip": "拼写是 refrigerator",
+      "text": "不是 refrigerater。",
+      "wrong": "refrigerater",
+      "right": "refrigerator"
+    },
+    {
+      "tip": "冷冻室是 freezer",
+      "text": "不是 refrigerator。",
+      "wrong": "put it in the refrigerator 表\"冷冻\"",
+      "right": "put it in the refrigerator 表\"冷藏\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "refrigerator",
+        "冰箱",
+        "open the refrigerator"
+      ],
+      [
+        "fridge",
+        "冰箱（口语）",
+        "in the fridge"
+      ],
+      [
+        "freezer",
+        "冷冻柜",
+        "put it in the freezer"
+      ],
+      [
+        "refrigerate",
+        "冷藏",
+        "refrigerate the milk"
+      ],
+      [
+        "oven",
+        "烤箱",
+        "a hot oven"
+      ]
+    ],
+    "chant": "冰箱 refrigerator，口语 fridge，冷冻 freezer。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the milk back in the ___.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "The ___ has been running all night.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "Store the medicine in the ___.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "He stood by the open ___.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    },
+    {
+      "sentence": "There are two ___s in the shop.",
+      "answer": "refrigerator",
+      "hint": "冰箱"
+    }
+  ],
+  "review": [
+    "复述开冰箱门的画面",
+    "口语 fridge",
+    "与 freezer 区别",
+    "复数规则"
+  ],
+  "writeSample": "Put the milk back in the {{w}}."
+}

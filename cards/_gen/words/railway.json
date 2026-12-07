@@ -1,0 +1,210 @@
+{
+  "word": "railway",
+  "ipaUK": "ˈreɪlweɪ",
+  "ipaUS": "ˈreɪlweɪ",
+  "pos": "n.",
+  "gloss": "铁路",
+  "skin": {
+    "name": "铁路",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "railway < rail（铁轨）+ way（路）",
+    "origin": "铺着两道铁的路",
+    "sense": "火车跑的那条"
+  },
+  "scene": {
+    "main": "一列火车沿着两道铁轨从田野那头开过来，远处山丘起伏，铁轨一直铺到看不见的地方——专给火车跑的那条路",
+    "sub": "美式说 railroad",
+    "template": "railway",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "railway",
+      "p": "/ˈreɪlweɪ/",
+      "m": "铁路（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "railroad",
+      "p": "/ˈreɪlrəʊd/",
+      "m": "铁路（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "rail",
+      "p": "/reɪl/",
+      "m": "铁轨；栏杆"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "车站"
+    },
+    {
+      "pos": "n.",
+      "w": "train",
+      "p": "/treɪn/",
+      "m": "火车"
+    },
+    {
+      "pos": "n.",
+      "w": "track",
+      "p": "/træk/",
+      "m": "轨道"
+    },
+    {
+      "pos": "n.",
+      "w": "network",
+      "p": "/ˈnetwɜːk/",
+      "m": "网络"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a railway station",
+      "meaning": "火车站"
+    },
+    {
+      "pattern": "a railway line",
+      "meaning": "铁路线"
+    },
+    {
+      "pattern": "a railway network",
+      "meaning": "铁路网"
+    },
+    {
+      "pattern": "railway infrastructure",
+      "meaning": "铁路基础设施"
+    },
+    {
+      "pattern": "a railway bridge",
+      "meaning": "铁路桥"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} runs along the river.",
+      "cn": "铁路沿着河走。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They built a new {{w}} across the plain.",
+      "cn": "他们在平原上修了一条新铁路。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} network links the two cities.",
+      "cn": "铁路网连接着这两座城市。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He worked on the {{w}} for thirty years.",
+      "cn": "他在铁路上干了三十年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 railway，美式 railroad",
+      "text": "别混。",
+      "wrong": "a railroad station 在英式",
+      "right": "a railway station"
+    },
+    {
+      "tip": "rail 是单根铁轨",
+      "text": "railway 是整条路。",
+      "wrong": "a railway 表\"一根铁轨\"",
+      "right": "a railway 表\"整条铁路\""
+    },
+    {
+      "tip": "火车站 railway station",
+      "text": "train station 也常见。",
+      "wrong": "railway station 表\"不能用\"",
+      "right": "railway station / train station 都能用"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "railway",
+        "铁路（英）",
+        "a railway line"
+      ],
+      [
+        "railroad",
+        "铁路（美）",
+        "an old railroad"
+      ],
+      [
+        "rail",
+        "铁轨",
+        "a steel rail"
+      ],
+      [
+        "track",
+        "轨道",
+        "on the track"
+      ],
+      [
+        "station",
+        "车站",
+        "a railway station"
+      ]
+    ],
+    "chant": "英式 railway，美式 railroad，单根是 rail。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ runs along the river.",
+      "answer": "railway",
+      "hint": "铁路"
+    },
+    {
+      "sentence": "They built a new ___ across the plain.",
+      "answer": "railway",
+      "hint": "铁路"
+    },
+    {
+      "sentence": "The ___ network links the two cities.",
+      "answer": "railway",
+      "hint": "铁路"
+    },
+    {
+      "sentence": "He worked on the ___ for thirty years.",
+      "answer": "railway",
+      "hint": "铁路"
+    },
+    {
+      "sentence": "A ___ bridge crosses the valley.",
+      "answer": "railway",
+      "hint": "铁路"
+    }
+  ],
+  "review": [
+    "复述铁轨进山的画面",
+    "英式/美式差别",
+    "rail 是单根铁轨",
+    "railway network"
+  ],
+  "writeSample": "The {{w}} runs along the river."
+}

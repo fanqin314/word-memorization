@@ -1,0 +1,210 @@
+{
+  "word": "repair",
+  "ipaUK": "rɪˈpeə",
+  "ipaUS": "rɪˈper",
+  "pos": "v.",
+  "gloss": "修理 · 维修",
+  "skin": {
+    "name": "修理",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "repair < re（再）+ parare（准备）",
+    "origin": "把坏的重新弄好",
+    "sense": "修东西、也修关系"
+  },
+  "scene": {
+    "main": "男孩蹲在地上，把橙色小收音机翻过来搁在膝头，手里螺丝刀一点点往里探，旁边摊着开着的工具箱——把坏掉的东西重新弄好的过程",
+    "sub": "beyond repair 是\"无法修复\"",
+    "template": "repair",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "repair",
+      "p": "/rɪˈpeə/",
+      "m": "修理"
+    },
+    {
+      "pos": "n.",
+      "w": "repair",
+      "p": "/rɪˈpeə/",
+      "m": "修理；维修"
+    },
+    {
+      "pos": "adj.",
+      "w": "repairable",
+      "p": "/rɪˈpeərəbl/",
+      "m": "可修的"
+    },
+    {
+      "pos": "adj.",
+      "w": "irreparable",
+      "p": "/ɪˈrepərəbl/",
+      "m": "无法弥补的"
+    },
+    {
+      "pos": "n.",
+      "w": "repairer",
+      "p": "/rɪˈpeərə/",
+      "m": "修理工"
+    },
+    {
+      "pos": "v.",
+      "w": "fix",
+      "p": "/fɪks/",
+      "m": "修；固定"
+    },
+    {
+      "pos": "n.",
+      "w": "tool",
+      "p": "/tuːl/",
+      "m": "工具"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "repair damage",
+      "meaning": "修复损坏"
+    },
+    {
+      "pattern": "carry out repairs",
+      "meaning": "进行维修"
+    },
+    {
+      "pattern": "beyond repair",
+      "meaning": "无法修复"
+    },
+    {
+      "pattern": "in good repair",
+      "meaning": "保养良好"
+    },
+    {
+      "pattern": "under repair",
+      "meaning": "在维修中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed my radio in ten minutes.",
+      "cn": "他十分钟就修好了我的收音机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bridge is under {{w}} until May.",
+      "cn": "这座桥修到五月。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The old car is beyond {{w}}.",
+      "cn": "这辆旧车没法修了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They carried out {{w}}s on the roof.",
+      "cn": "他们修了屋顶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "修不了 beyond repair",
+      "text": "不是 beyond repairing。",
+      "wrong": "beyond repairing",
+      "right": "beyond repair"
+    },
+    {
+      "tip": "名词常用复数 repairs",
+      "text": "carry out repairs。",
+      "wrong": "carry out repair",
+      "right": "carry out repairs"
+    },
+    {
+      "tip": "修理与 fix 都能用",
+      "text": "repair 更正式。",
+      "wrong": "fix 只指\"补衣服\"",
+      "right": "fix a bike 也能用"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "repair",
+        "修理",
+        "repair a bike"
+      ],
+      [
+        "fix",
+        "修；固定",
+        "fix the tap"
+      ],
+      [
+        "beyond repair",
+        "无法修复",
+        "damaged beyond repair"
+      ],
+      [
+        "under repair",
+        "在维修",
+        "the road is under repair"
+      ],
+      [
+        "repairer",
+        "修理工",
+        "a watch repairer"
+      ]
+    ],
+    "chant": "修理 repair 或 fix，修不了 beyond repair。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed my radio in ten minutes.",
+      "answer": "repair",
+      "hint": "修"
+    },
+    {
+      "sentence": "The bridge is under ___ until May.",
+      "answer": "repair",
+      "hint": "维修"
+    },
+    {
+      "sentence": "The old car is beyond ___.",
+      "answer": "repair",
+      "hint": "修复"
+    },
+    {
+      "sentence": "They carried out ___s on the roof.",
+      "answer": "repair",
+      "hint": "维修"
+    },
+    {
+      "sentence": "The shop ___s shoes and bags.",
+      "answer": "repair",
+      "hint": "修理"
+    }
+  ],
+  "review": [
+    "复述蹲地修收音机",
+    "beyond repair",
+    "under repair",
+    "名词常用复数"
+  ],
+  "writeSample": "He {{w}}ed my radio in ten minutes."
+}

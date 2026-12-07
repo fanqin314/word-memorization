@@ -1,0 +1,210 @@
+{
+  "word": "passport",
+  "ipaUK": "ˈpɑːspɔːt",
+  "ipaUS": "ˈpæspɔːrt",
+  "pos": "n.",
+  "gloss": "护照",
+  "skin": {
+    "name": "护照",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "passport < pass（通过）+ port（港口）",
+    "origin": "过港口要亮的那张纸",
+    "sense": "跨国必须带"
+  },
+  "scene": {
+    "main": "他把一本深色小本子递过柜台，柜台后的人低头核对——出国过关必须亮出来的那本证",
+    "sub": "跨国的身份证",
+    "template": "passport",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "passport",
+      "p": "/ˈpɑːspɔːt/",
+      "m": "护照"
+    },
+    {
+      "pos": "n.",
+      "w": "visa",
+      "p": "/ˈviːzə/",
+      "m": "签证"
+    },
+    {
+      "pos": "n.",
+      "w": "identity",
+      "p": "/aɪˈdentəti/",
+      "m": "身份"
+    },
+    {
+      "pos": "n.",
+      "w": "immigration",
+      "p": "/ˌɪmɪˈɡreɪʃn/",
+      "m": "入境审查"
+    },
+    {
+      "pos": "n.",
+      "w": "luggage",
+      "p": "/ˈlʌɡɪdʒ/",
+      "m": "行李"
+    },
+    {
+      "pos": "n.",
+      "w": "airport",
+      "p": "/ˈeəpɔːt/",
+      "m": "机场"
+    },
+    {
+      "pos": "n.",
+      "w": "document",
+      "p": "/ˈdɒkjumənt/",
+      "m": "文件；证件"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a valid passport",
+      "meaning": "有效护照"
+    },
+    {
+      "pattern": "renew a passport",
+      "meaning": "换发护照"
+    },
+    {
+      "pattern": "passport control",
+      "meaning": "护照查验处"
+    },
+    {
+      "pattern": "a passport to success",
+      "meaning": "成功的通行证"
+    },
+    {
+      "pattern": "show your passport",
+      "meaning": "出示护照"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please show your {{w}} at the desk.",
+      "cn": "请在柜台出示你的护照。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} expires next March.",
+      "cn": "我的护照明年三月到期。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Language skills are a {{w}} to a good job.",
+      "cn": "语言能力是通往好工作的通行证。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They queued for an hour at {{w}} control.",
+      "cn": "他们在护照查验处排了一小时队。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "passport 可数",
+      "text": "a passport。",
+      "wrong": "a passports",
+      "right": "a passport"
+    },
+    {
+      "tip": "a passport to + 名词",
+      "text": "不接动词。",
+      "wrong": "a passport to succeed",
+      "right": "a passport to success"
+    },
+    {
+      "tip": "拼写两个 s",
+      "text": "pass + port。",
+      "wrong": "pasport",
+      "right": "passport"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "passport",
+        "护照",
+        "a valid passport"
+      ],
+      [
+        "visa",
+        "签证",
+        "a student visa"
+      ],
+      [
+        "identity card",
+        "身份证",
+        "show your identity card"
+      ],
+      [
+        "ticket",
+        "票",
+        "a plane ticket"
+      ],
+      [
+        "passport control",
+        "护照查验处",
+        "wait at passport control"
+      ]
+    ],
+    "chant": "出国带 passport，入境看 visa，过关走 passport control。"
+  },
+  "fills": [
+    {
+      "sentence": "Please show your ___ at the desk.",
+      "answer": "passport",
+      "hint": "护照"
+    },
+    {
+      "sentence": "My ___ expires next March.",
+      "answer": "passport",
+      "hint": "护照"
+    },
+    {
+      "sentence": "Language skills are a ___ to a good job.",
+      "answer": "passport",
+      "hint": "通行证"
+    },
+    {
+      "sentence": "They queued at ___ control.",
+      "answer": "passport",
+      "hint": "护照查验"
+    },
+    {
+      "sentence": "Pack your ___ with your tickets.",
+      "answer": "passport",
+      "hint": "护照"
+    }
+  ],
+  "review": [
+    "复述递本子过柜台的画面",
+    "a passport to + 名词",
+    "与 visa 区别",
+    "拼写两个 s"
+  ],
+  "writeSample": "Please show your {{w}} at the desk."
+}

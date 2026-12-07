@@ -1,0 +1,210 @@
+{
+  "word": "reporter",
+  "ipaUK": "rɪˈpɔːtə",
+  "ipaUS": "rɪˈpɔːrtər",
+  "pos": "n.",
+  "gloss": "记者",
+  "skin": {
+    "name": "记者",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "reporter < report（报道）+ -er（人）",
+    "origin": "把现场带回来的人",
+    "sense": "扛机器、拿话筒"
+  },
+  "scene": {
+    "main": "草地上摄像师扛着大机器对准这边，她把话筒伸到戴帽子的人面前，另一只手举着本子记——把现场带回编辑部的那个人",
+    "sub": "journalist 范围更广",
+    "template": "reporter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "reporter",
+      "p": "/rɪˈpɔːtə/",
+      "m": "记者"
+    },
+    {
+      "pos": "n.",
+      "w": "journalist",
+      "p": "/ˈdʒɜːnəlɪst/",
+      "m": "新闻工作者"
+    },
+    {
+      "pos": "v.",
+      "w": "report",
+      "p": "/rɪˈpɔːt/",
+      "m": "报道"
+    },
+    {
+      "pos": "n.",
+      "w": "interview",
+      "p": "/ˈɪntəvjuː/",
+      "m": "采访"
+    },
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "摄像机"
+    },
+    {
+      "pos": "n.",
+      "w": "news",
+      "p": "/njuːz/",
+      "m": "新闻"
+    },
+    {
+      "pos": "n.",
+      "w": "editor",
+      "p": "/ˈedɪtə/",
+      "m": "编辑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a news reporter",
+      "meaning": "新闻记者"
+    },
+    {
+      "pattern": "a television reporter",
+      "meaning": "电视记者"
+    },
+    {
+      "pattern": "a sports reporter",
+      "meaning": "体育记者"
+    },
+    {
+      "pattern": "a reporter for the Times",
+      "meaning": "《泰晤士报》记者"
+    },
+    {
+      "pattern": "a foreign reporter",
+      "meaning": "外国记者"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} asked him about the accident.",
+      "cn": "一名记者向他询问事故情况。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works as a {{w}} for a local paper.",
+      "cn": "她在一家地方报纸当记者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s waited outside the hospital all night.",
+      "cn": "记者们在医院外守了一夜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} took notes during the interview.",
+      "cn": "记者在采访中做记录。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 reporters",
+      "text": "直接加 s。",
+      "wrong": "reporterss",
+      "right": "reporters"
+    },
+    {
+      "tip": "不要与 report 混",
+      "text": "一个是人。",
+      "wrong": "a report asked me",
+      "right": "a reporter asked me"
+    },
+    {
+      "tip": "journalist 范围更广",
+      "text": "reporter 偏跑现场。",
+      "wrong": "reporter 与 journalist 一样",
+      "right": "journalist 范围更广"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reporter",
+        "记者",
+        "a TV reporter"
+      ],
+      [
+        "journalist",
+        "新闻工作者",
+        "a young journalist"
+      ],
+      [
+        "editor",
+        "编辑",
+        "the chief editor"
+      ],
+      [
+        "interview",
+        "采访",
+        "give an interview"
+      ],
+      [
+        "camera",
+        "摄像机",
+        "a TV camera"
+      ]
+    ],
+    "chant": "跑现场的 reporter，写稿的 journalist，改稿的 editor。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ asked him about the accident.",
+      "answer": "reporter",
+      "hint": "记者"
+    },
+    {
+      "sentence": "She works as a ___ for a local paper.",
+      "answer": "reporter",
+      "hint": "记者"
+    },
+    {
+      "sentence": "___s waited outside the hospital all night.",
+      "answer": "Reporter",
+      "hint": "记者"
+    },
+    {
+      "sentence": "The ___ took notes during the interview.",
+      "answer": "reporter",
+      "hint": "记者"
+    },
+    {
+      "sentence": "Two ___s came to the school fair.",
+      "answer": "reporter",
+      "hint": "记者"
+    }
+  ],
+  "review": [
+    "复述扛机器采访的画面",
+    "与 journalist 区别",
+    "复数直接加 s",
+    "与 report 不同"
+  ],
+  "writeSample": "A {{w}} asked him about the accident."
+}

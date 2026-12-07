@@ -1,0 +1,210 @@
+{
+  "word": "pepper",
+  "ipaUK": "ˈpepə",
+  "ipaUS": "ˈpepər",
+  "pos": "n.",
+  "gloss": "胡椒 · 辣椒",
+  "skin": {
+    "name": "胡椒 · 辣椒",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pepper < 拉丁 piper（胡椒）",
+    "origin": "晒干磨成粉的小黑粒",
+    "sense": "让菜发辣的调料"
+  },
+  "scene": {
+    "main": "她捏起一撮黑粉末往锅里撒，旁边摆着蒜和碗——让菜发辣发香的那味调料",
+    "sub": "胡椒粉；青椒红椒也叫 pepper",
+    "template": "pepper",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pepper",
+      "p": "/ˈpepə/",
+      "m": "胡椒；辣椒"
+    },
+    {
+      "pos": "adj.",
+      "w": "peppery",
+      "p": "/ˈpepəri/",
+      "m": "辛辣的"
+    },
+    {
+      "pos": "n.",
+      "w": "salt",
+      "p": "/sɔːlt/",
+      "m": "盐"
+    },
+    {
+      "pos": "n.",
+      "w": "spice",
+      "p": "/spaɪs/",
+      "m": "香料"
+    },
+    {
+      "pos": "n.",
+      "w": "chilli",
+      "p": "/ˈtʃɪli/",
+      "m": "辣椒"
+    },
+    {
+      "pos": "v.",
+      "w": "sprinkle",
+      "p": "/ˈsprɪŋkl/",
+      "m": "撒"
+    },
+    {
+      "pos": "adj.",
+      "w": "hot",
+      "p": "/hɒt/",
+      "m": "辣的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "black pepper",
+      "meaning": "黑胡椒"
+    },
+    {
+      "pattern": "red pepper",
+      "meaning": "红椒"
+    },
+    {
+      "pattern": "salt and pepper",
+      "meaning": "盐和胡椒"
+    },
+    {
+      "pattern": "ground pepper",
+      "meaning": "胡椒粉"
+    },
+    {
+      "pattern": "pepper something with",
+      "meaning": "在某物中大量加入"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Add some salt and {{w}} to the soup.",
+      "cn": "往汤里加点盐和胡椒。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the red {{w}} into thin strips.",
+      "cn": "他把红椒切成细条。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The report was peppered with figures.",
+      "cn": "这份报告里塞满了数字。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This sauce is too {{w}}y for me.",
+      "cn": "这酱对我来说太辣了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "胡椒粉不可数",
+      "text": "不说 a pepper 指粉末。",
+      "wrong": "a pepper of salt",
+      "right": "some pepper"
+    },
+    {
+      "tip": "一个甜椒可说 a pepper",
+      "text": "要分语境。",
+      "wrong": "I bought pepper 表一个甜椒",
+      "right": "I bought a pepper"
+    },
+    {
+      "tip": "peppery 是形容词",
+      "text": "\"辛辣的\"。",
+      "wrong": "a pepper taste",
+      "right": "a peppery taste"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pepper",
+        "胡椒；辣椒",
+        "black pepper"
+      ],
+      [
+        "salt",
+        "盐",
+        "salt and pepper"
+      ],
+      [
+        "chilli",
+        "辣椒",
+        "hot chilli"
+      ],
+      [
+        "spice",
+        "香料",
+        "a warm spice"
+      ],
+      [
+        "sauce",
+        "酱",
+        "a pepper sauce"
+      ]
+    ],
+    "chant": "盐 salt，胡椒 pepper，辣的是 hot。"
+  },
+  "fills": [
+    {
+      "sentence": "Add some salt and ___ to the soup.",
+      "answer": "pepper",
+      "hint": "胡椒"
+    },
+    {
+      "sentence": "He cut the red ___ into thin strips.",
+      "answer": "pepper",
+      "hint": "辣椒"
+    },
+    {
+      "sentence": "The report was ___ed with figures.",
+      "answer": "pepper",
+      "hint": "塞满"
+    },
+    {
+      "sentence": "This sauce is too ___y for me.",
+      "answer": "pepper",
+      "hint": "辣"
+    },
+    {
+      "sentence": "Pass me the ground ___, please.",
+      "answer": "pepper",
+      "hint": "胡椒粉"
+    }
+  ],
+  "review": [
+    "复述撒黑粉的画面",
+    "粉末不可数",
+    "甜椒可说 a pepper",
+    "peppery 形容词"
+  ],
+  "writeSample": "Add some salt and {{w}} to the soup."
+}

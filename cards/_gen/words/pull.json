@@ -1,0 +1,210 @@
+{
+  "word": "pull",
+  "ipaUK": "pʊl",
+  "ipaUS": "pʊl",
+  "pos": "v.",
+  "gloss": "拉 · 拖 · 拔",
+  "skin": {
+    "name": "拉 · 拖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pull < 古英语 pullian（拽）",
+    "origin": "往自己这边拽",
+    "sense": "跟 push 反着"
+  },
+  "scene": {
+    "main": "小男孩攥着红色小车的绳子往后倒退着走，车跟着他滑，狗在旁边绕着跑——朝自己这边使劲的那个动作",
+    "sub": "朝外推是 push",
+    "template": "pull",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "pull",
+      "p": "/pʊl/",
+      "m": "拉；拖"
+    },
+    {
+      "pos": "v.",
+      "w": "push",
+      "p": "/pʊʃ/",
+      "m": "推"
+    },
+    {
+      "pos": "v.",
+      "w": "drag",
+      "p": "/dræɡ/",
+      "m": "拖"
+    },
+    {
+      "pos": "v.",
+      "w": "draw",
+      "p": "/drɔː/",
+      "m": "拉；画"
+    },
+    {
+      "pos": "n.",
+      "w": "pull",
+      "p": "/pʊl/",
+      "m": "拉力"
+    },
+    {
+      "pos": "v.",
+      "w": "pull out",
+      "p": "/—/",
+      "m": "拔出；退出"
+    },
+    {
+      "pos": "v.",
+      "w": "pull up",
+      "p": "/—/",
+      "m": "停下"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pull a muscle",
+      "meaning": "拉伤肌肉"
+    },
+    {
+      "pattern": "pull a door open",
+      "meaning": "把门拉开"
+    },
+    {
+      "pattern": "pull out a tooth",
+      "meaning": "拔牙"
+    },
+    {
+      "pattern": "the gravitational pull",
+      "meaning": "引力"
+    },
+    {
+      "pattern": "pull up",
+      "meaning": "停车"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the handle and the door opens.",
+      "cn": "拉一下把手门就开。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the box across the floor.",
+      "cn": "他把箱子从地板上拖过去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} the chair too fast.",
+      "cn": "别把椅子拉得太快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The moon’s {{w}} causes the tides.",
+      "cn": "月球的引力造成潮汐。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"拉\"是 pull",
+      "text": "\"推\"是 push。",
+      "wrong": "pull the door open 表推",
+      "right": "push the door open"
+    },
+    {
+      "tip": "pull up 是\"停车\"",
+      "text": "不是\"拉上来\"。",
+      "wrong": "pull up the rope",
+      "right": "pull up outside the gate"
+    },
+    {
+      "tip": "拉伤是 pull a muscle",
+      "text": "冠词用 a。",
+      "wrong": "pull the muscle",
+      "right": "pull a muscle"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pull",
+        "拉",
+        "pull the rope"
+      ],
+      [
+        "push",
+        "推",
+        "push the door"
+      ],
+      [
+        "drag",
+        "拖",
+        "drag a bag"
+      ],
+      [
+        "pull up",
+        "停车",
+        "pull up outside"
+      ],
+      [
+        "pull out",
+        "拔出；退出",
+        "pull out a tooth"
+      ]
+    ],
+    "chant": "拉 pull，推 push，拖 drag。"
+  },
+  "fills": [
+    {
+      "sentence": "___ the handle and the door opens.",
+      "answer": "Pull",
+      "hint": "拉"
+    },
+    {
+      "sentence": "He ___ed the box across the floor.",
+      "answer": "pull",
+      "hint": "拖"
+    },
+    {
+      "sentence": "Do not ___ the chair too fast.",
+      "answer": "pull",
+      "hint": "拉"
+    },
+    {
+      "sentence": "The moon’s ___ causes the tides.",
+      "answer": "pull",
+      "hint": "引力"
+    },
+    {
+      "sentence": "The car ___ed up outside the gate.",
+      "answer": "pull",
+      "hint": "停"
+    }
+  ],
+  "review": [
+    "复述拉小车的画面",
+    "与 push 相反",
+    "pull up 停车",
+    "pull a muscle 拉伤"
+  ],
+  "writeSample": "{{w}} the handle and the door opens."
+}

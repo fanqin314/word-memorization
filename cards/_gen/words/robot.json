@@ -1,0 +1,210 @@
+{
+  "word": "robot",
+  "ipaUK": "ˈrəʊbɒt",
+  "ipaUS": "ˈroʊbɑːt",
+  "pos": "n.",
+  "gloss": "机器人",
+  "skin": {
+    "name": "机器人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "robot < 捷克 robota（苦役）",
+    "origin": "干苦活的机器",
+    "sense": "流水线上那只机械臂"
+  },
+  "scene": {
+    "main": "流水线上一只黄色机械臂弯下去，爪子一夹就把零件提起来移到下一个位置，旁边站着个穿背带裤的工人看着——替人干重复活的那台机器",
+    "sub": "机器人学是 robotics",
+    "template": "robot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "robot",
+      "p": "/ˈrəʊbɒt/",
+      "m": "机器人"
+    },
+    {
+      "pos": "adj.",
+      "w": "robotic",
+      "p": "/rəʊˈbɒtɪk/",
+      "m": "机器人的；呆板的"
+    },
+    {
+      "pos": "n.",
+      "w": "robotics",
+      "p": "/rəʊˈbɒtɪks/",
+      "m": "机器人学"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "arm",
+      "p": "/ɑːm/",
+      "m": "机械臂；手臂"
+    },
+    {
+      "pos": "adj.",
+      "w": "automatic",
+      "p": "/ˌɔːtəˈmætɪk/",
+      "m": "自动的"
+    },
+    {
+      "pos": "n.",
+      "w": "factory",
+      "p": "/ˈfæktri/",
+      "m": "工厂"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an industrial robot",
+      "meaning": "工业机器人"
+    },
+    {
+      "pattern": "a robot arm",
+      "meaning": "机械臂"
+    },
+    {
+      "pattern": "an autonomous robot",
+      "meaning": "自主机器人"
+    },
+    {
+      "pattern": "a robot vacuum",
+      "meaning": "扫地机器人"
+    },
+    {
+      "pattern": "work like a robot",
+      "meaning": "像机器一样干活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} arm lifted the box onto the truck.",
+      "cn": "一只机械臂把箱子搬上卡车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s now do much of the work in this factory.",
+      "cn": "这家工厂现在很多活由机器人干。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Some {{w}}s can clean the floor by themselves.",
+      "cn": "有些机器人能自己扫地。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He studies {{w}}ics at university.",
+      "cn": "他在大学学机器人学。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "robot 可数",
+      "text": "two robots。",
+      "wrong": "much robot",
+      "right": "many robots"
+    },
+    {
+      "tip": "robotics 是学科",
+      "text": "谓语用单数。",
+      "wrong": "Robotics are popular.",
+      "right": "Robotics is popular."
+    },
+    {
+      "tip": "robotic 是形容词",
+      "text": "\"呆板的\"也用它。",
+      "wrong": "a robot voice 表呆板",
+      "right": "a robotic voice"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "robot",
+        "机器人",
+        "an industrial robot"
+      ],
+      [
+        "machine",
+        "机器",
+        "a washing machine"
+      ],
+      [
+        "robotic",
+        "机器人的",
+        "a robotic arm"
+      ],
+      [
+        "robotics",
+        "机器人学",
+        "study robotics"
+      ],
+      [
+        "automatic",
+        "自动的",
+        "an automatic door"
+      ]
+    ],
+    "chant": "机器 robot，机械臂 robot arm，学科 robotics。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ arm lifted the box onto the truck.",
+      "answer": "robot",
+      "hint": "机器"
+    },
+    {
+      "sentence": "___s now do much of the work here.",
+      "answer": "Robot",
+      "hint": "机器人"
+    },
+    {
+      "sentence": "Some ___s can clean the floor by themselves.",
+      "answer": "robot",
+      "hint": "机器人"
+    },
+    {
+      "sentence": "He studies ___ics at university.",
+      "answer": "robot",
+      "hint": "机器人"
+    },
+    {
+      "sentence": "The factory bought two new ___s.",
+      "answer": "robot",
+      "hint": "机器人"
+    }
+  ],
+  "review": [
+    "复述机械臂抓零件的画面",
+    "robotics 是学科",
+    "robotic 形容词",
+    "可数名词"
+  ],
+  "writeSample": "A {{w}} arm lifted the box onto the truck."
+}

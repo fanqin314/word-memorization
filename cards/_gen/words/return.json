@@ -1,0 +1,210 @@
+{
+  "word": "return",
+  "ipaUK": "rɪˈtɜːn",
+  "ipaUS": "rɪˈtɝːn",
+  "pos": "v.",
+  "gloss": "返回 · 归还",
+  "skin": {
+    "name": "返回 · 归还",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "return < re（回）+ tornare（转）",
+    "origin": "转过身往回走",
+    "sense": "回去、还回去"
+  },
+  "scene": {
+    "main": "柜台前她把一本书放上台面，两只手推过去，柜台后的人接住翻了一下——借走的东西又回到原来的地方",
+    "sub": "通常不再加 back",
+    "template": "return",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "return",
+      "p": "/rɪˈtɜːn/",
+      "m": "返回；归还"
+    },
+    {
+      "pos": "n.",
+      "w": "return",
+      "p": "/rɪˈtɜːn/",
+      "m": "回来；回报"
+    },
+    {
+      "pos": "adj.",
+      "w": "returnable",
+      "p": "/rɪˈtɜːnəbl/",
+      "m": "可退还的"
+    },
+    {
+      "pos": "v.",
+      "w": "go back",
+      "p": "/—/",
+      "m": "回去"
+    },
+    {
+      "pos": "v.",
+      "w": "give back",
+      "p": "/—/",
+      "m": "归还"
+    },
+    {
+      "pos": "n.",
+      "w": "ticket",
+      "p": "/ˈtɪkɪt/",
+      "m": "票"
+    },
+    {
+      "pos": "n.",
+      "w": "library",
+      "p": "/ˈlaɪbrəri/",
+      "m": "图书馆"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "return home",
+      "meaning": "回家"
+    },
+    {
+      "pattern": "return to work",
+      "meaning": "重返岗位"
+    },
+    {
+      "pattern": "in return for",
+      "meaning": "作为…的回报"
+    },
+    {
+      "pattern": "return on investment",
+      "meaning": "投资回报"
+    },
+    {
+      "pattern": "a return ticket",
+      "meaning": "往返票"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} the book by Friday.",
+      "cn": "请周五前还书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed to his home town last spring.",
+      "cn": "去年春天他回到家乡。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She gave him a gift in {{w}} for his help.",
+      "cn": "她送了他一件礼物以回报他的帮助。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited for his {{w}} from abroad.",
+      "cn": "我们等他回国。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不说 return back",
+      "text": "return 已含\"回\"。",
+      "wrong": "return back home",
+      "right": "return home"
+    },
+    {
+      "tip": "往返票是 a return ticket",
+      "text": "不是 returned ticket。",
+      "wrong": "a returned ticket",
+      "right": "a return ticket"
+    },
+    {
+      "tip": "作名词可数",
+      "text": "a return。",
+      "wrong": "a return 不能加冠词",
+      "right": "a return"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "return",
+        "返回；归还",
+        "return the book"
+      ],
+      [
+        "go back",
+        "回去",
+        "go back home"
+      ],
+      [
+        "give back",
+        "归还",
+        "give back the pen"
+      ],
+      [
+        "in return",
+        "作为回报",
+        "in return for help"
+      ],
+      [
+        "return ticket",
+        "往返票",
+        "a return ticket"
+      ]
+    ],
+    "chant": "返回、归还都 return，别说 return back。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the book by Friday.",
+      "answer": "return",
+      "hint": "归还"
+    },
+    {
+      "sentence": "He ___ed to his home town last spring.",
+      "answer": "return",
+      "hint": "返回"
+    },
+    {
+      "sentence": "She gave him a gift in ___ for his help.",
+      "answer": "return",
+      "hint": "回报"
+    },
+    {
+      "sentence": "We waited for his ___ from abroad.",
+      "answer": "return",
+      "hint": "归来"
+    },
+    {
+      "sentence": "I would like a ___ ticket to Beijing.",
+      "answer": "return",
+      "hint": "往返"
+    }
+  ],
+  "review": [
+    "复述柜台还书的画面",
+    "不说 return back",
+    "in return for",
+    "return ticket 往返"
+  ],
+  "writeSample": "Please {{w}} the book by Friday."
+}

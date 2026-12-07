@@ -1,0 +1,210 @@
+{
+  "word": "pie",
+  "ipaUK": "paɪ",
+  "ipaUS": "paɪ",
+  "pos": "n.",
+  "gloss": "馅饼 · 派",
+  "skin": {
+    "name": "馅饼 · 派",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "pie < 中世纪英语 pie（馅饼）",
+    "origin": "面皮包着馅烤出来",
+    "sense": "切开一块块吃"
+  },
+  "scene": {
+    "main": "烤得金黄的一整个派摆在盘里，边缘捏出花边——底下是面皮、中间塞馅，切开吃的",
+    "sub": "苹果派 apple pie；饼图是 pie chart",
+    "template": "pie",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pie",
+      "p": "/paɪ/",
+      "m": "馅饼"
+    },
+    {
+      "pos": "n.",
+      "w": "pastry",
+      "p": "/ˈpeɪstri/",
+      "m": "酥皮点心"
+    },
+    {
+      "pos": "n.",
+      "w": "cake",
+      "p": "/keɪk/",
+      "m": "蛋糕"
+    },
+    {
+      "pos": "n.",
+      "w": "filling",
+      "p": "/ˈfɪlɪŋ/",
+      "m": "馅"
+    },
+    {
+      "pos": "n.",
+      "w": "oven",
+      "p": "/ˈʌvn/",
+      "m": "烤箱"
+    },
+    {
+      "pos": "n.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "片；块"
+    },
+    {
+      "pos": "n.",
+      "w": "apple",
+      "p": "/ˈæpl/",
+      "m": "苹果"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "apple pie",
+      "meaning": "苹果派"
+    },
+    {
+      "pattern": "meat pie",
+      "meaning": "肉馅饼"
+    },
+    {
+      "pattern": "a slice of pie",
+      "meaning": "一块馅饼"
+    },
+    {
+      "pattern": "a pie chart",
+      "meaning": "饼图"
+    },
+    {
+      "pattern": "as easy as pie",
+      "meaning": "易如反掌"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She baked an apple {{w}} for the party.",
+      "cn": "她为聚会烤了个苹果派。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Cut me a small slice of {{w}}, please.",
+      "cn": "请给我切一小块派。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The report shows the data in a {{w}} chart.",
+      "cn": "报告用饼图展示数据。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The test was as easy as {{w}}.",
+      "cn": "这次考试易如反掌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "饼图是 pie chart",
+      "text": "不能只说 pie。",
+      "wrong": "a pie of sales",
+      "right": "a pie chart of sales"
+    },
+    {
+      "tip": "一块说 a slice of pie",
+      "text": "量词用 slice。",
+      "wrong": "a slice of pies",
+      "right": "a slice of pie"
+    },
+    {
+      "tip": "pie 可数",
+      "text": "an apple pie。",
+      "wrong": "much pie",
+      "right": "many pies"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pie",
+        "馅饼",
+        "an apple pie"
+      ],
+      [
+        "cake",
+        "蛋糕",
+        "a birthday cake"
+      ],
+      [
+        "pastry",
+        "酥皮点心",
+        "a sweet pastry"
+      ],
+      [
+        "pie chart",
+        "饼图",
+        "a pie chart"
+      ],
+      [
+        "slice",
+        "一块",
+        "a slice of pie"
+      ]
+    ],
+    "chant": "苹果派 apple pie，饼图 pie chart，一块 a slice。"
+  },
+  "fills": [
+    {
+      "sentence": "She baked an apple ___ for the party.",
+      "answer": "pie",
+      "hint": "派"
+    },
+    {
+      "sentence": "Cut me a small slice of ___, please.",
+      "answer": "pie",
+      "hint": "派"
+    },
+    {
+      "sentence": "The report shows the data in a ___ chart.",
+      "answer": "pie",
+      "hint": "饼"
+    },
+    {
+      "sentence": "The test was as easy as ___.",
+      "answer": "pie",
+      "hint": "易如反掌"
+    },
+    {
+      "sentence": "There is one slice of ___ left.",
+      "answer": "pie",
+      "hint": "派"
+    }
+  ],
+  "review": [
+    "复述金黄派的画面",
+    "pie chart 是饼图",
+    "a slice of pie",
+    "as easy as pie"
+  ],
+  "writeSample": "She baked an apple {{w}} for the party."
+}

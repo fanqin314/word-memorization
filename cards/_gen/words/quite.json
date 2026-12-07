@@ -1,0 +1,210 @@
+{
+  "word": "quite",
+  "ipaUK": "kwaɪt",
+  "ipaUS": "kwaɪt",
+  "pos": "adv.",
+  "gloss": "相当 · 完全",
+  "skin": {
+    "name": "相当 · 完全",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "quite < quit（完全清除）的原义",
+    "origin": "\"完全地\"，后弱化成\"相当\"",
+    "sense": "程度副词"
+  },
+  "scene": {
+    "main": "一碗热汤已经喝掉大半，她勺子还举在嘴边，人往椅背上一靠、眉目松下来——不冷不热正合适，那个程度就说它",
+    "sub": "quite a few 是\"相当多\"",
+    "template": "quite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "quite",
+      "p": "/kwaɪt/",
+      "m": "相当；完全"
+    },
+    {
+      "pos": "adv.",
+      "w": "very",
+      "p": "/ˈveri/",
+      "m": "很"
+    },
+    {
+      "pos": "adv.",
+      "w": "rather",
+      "p": "/ˈrɑːðə/",
+      "m": "相当；宁可"
+    },
+    {
+      "pos": "adv.",
+      "w": "fairly",
+      "p": "/ˈfeəli/",
+      "m": "相当；公平地"
+    },
+    {
+      "pos": "adv.",
+      "w": "completely",
+      "p": "/kəmˈpliːtli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    },
+    {
+      "pos": "adv.",
+      "w": "almost",
+      "p": "/ˈɔːlməʊst/",
+      "m": "几乎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "quite good",
+      "meaning": "相当不错"
+    },
+    {
+      "pattern": "quite a few",
+      "meaning": "相当多"
+    },
+    {
+      "pattern": "quite different",
+      "meaning": "完全不同"
+    },
+    {
+      "pattern": "not quite",
+      "meaning": "不完全；差一点"
+    },
+    {
+      "pattern": "quite a lot",
+      "meaning": "相当多"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The film was {{w}} good, actually.",
+      "cn": "这电影其实相当不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} a few students stayed behind.",
+      "cn": "相当多学生留了下来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am not {{w}} sure about that.",
+      "cn": "我对此不太确定。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two answers are {{w}} different.",
+      "cn": "这两个答案完全不同。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "quite a few 是\"相当多\"",
+      "text": "不是\"很少\"。",
+      "wrong": "quite a few people 表\"几个人\"",
+      "right": "quite a few people 表\"很多人\""
+    },
+    {
+      "tip": "not quite 是\"差一点\"",
+      "text": "不是\"完全不\"。",
+      "wrong": "not quite ready 表\"完全不\"",
+      "right": "not quite ready 表\"差一点\""
+    },
+    {
+      "tip": "与 quiet 差一个字母",
+      "text": "别写混。",
+      "wrong": "a quite room",
+      "right": "a quiet room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "quite",
+        "相当",
+        "quite good"
+      ],
+      [
+        "very",
+        "很",
+        "very good"
+      ],
+      [
+        "rather",
+        "相当（略贬）",
+        "rather cold"
+      ],
+      [
+        "fairly",
+        "还算",
+        "fairly easy"
+      ],
+      [
+        "not quite",
+        "不太",
+        "not quite ready"
+      ]
+    ],
+    "chant": "quite 相当，very 很，quite a few 是不少。"
+  },
+  "fills": [
+    {
+      "sentence": "The film was ___ good, actually.",
+      "answer": "quite",
+      "hint": "相当"
+    },
+    {
+      "sentence": "___ a few students stayed behind.",
+      "answer": "Quite",
+      "hint": "相当"
+    },
+    {
+      "sentence": "I am not ___ sure about that.",
+      "answer": "quite",
+      "hint": "完全"
+    },
+    {
+      "sentence": "The two answers are ___ different.",
+      "answer": "quite",
+      "hint": "完全"
+    },
+    {
+      "sentence": "She is ___ a good singer.",
+      "answer": "quite",
+      "hint": "相当"
+    }
+  ],
+  "review": [
+    "复述喝汤放松的画面",
+    "quite a few 表多",
+    "not quite 差一点",
+    "与 quiet 别混"
+  ],
+  "writeSample": "The film was {{w}} good, actually."
+}

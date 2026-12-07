@@ -1,0 +1,210 @@
+{
+  "word": "playground",
+  "ipaUK": "ˈpleɪɡraʊnd",
+  "ipaUS": "ˈpleɪɡraʊnd",
+  "pos": "n.",
+  "gloss": "操场 · 游乐场",
+  "skin": {
+    "name": "操场 · 游乐场",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "playground < play（玩）+ ground（场地）",
+    "origin": "专门给小孩撒欢的地方",
+    "sense": "滑梯秋千都在"
+  },
+  "scene": {
+    "main": "一个孩子挂在秋千上荡得老高，另一个正从滑梯上滑下来，地上铺着沙——专门让小孩撒欢的那块场地",
+    "sub": "指儿童玩的，不是专业体育场",
+    "template": "playground",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "playground",
+      "p": "/ˈpleɪɡraʊnd/",
+      "m": "操场；游乐场"
+    },
+    {
+      "pos": "v.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "玩"
+    },
+    {
+      "pos": "n.",
+      "w": "swing",
+      "p": "/swɪŋ/",
+      "m": "秋千"
+    },
+    {
+      "pos": "n.",
+      "w": "slide",
+      "p": "/slaɪd/",
+      "m": "滑梯"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "运动场"
+    },
+    {
+      "pos": "n.",
+      "w": "stadium",
+      "p": "/ˈsteɪdiəm/",
+      "m": "体育场"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a school playground",
+      "meaning": "学校操场"
+    },
+    {
+      "pattern": "playground equipment",
+      "meaning": "游乐场设施"
+    },
+    {
+      "pattern": "an adventure playground",
+      "meaning": "探险游乐场"
+    },
+    {
+      "pattern": "in the playground",
+      "meaning": "在操场上"
+    },
+    {
+      "pattern": "a playground game",
+      "meaning": "操场游戏"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children ran into the {{w}} after class.",
+      "cn": "下课后孩子们跑进操场。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "New {{w}} equipment was put in last month.",
+      "cn": "上个月装上了新的游乐设施。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The school {{w}} is open to children at four.",
+      "cn": "学校操场四点对孩子开放。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She waited by the {{w}} gate.",
+      "cn": "她在操场门口等着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "playground 是儿童玩的",
+      "text": "体育场是 stadium。",
+      "wrong": "a football playground",
+      "right": "a football stadium"
+    },
+    {
+      "tip": "\"在操场上\"用 in 或 on",
+      "text": "两种都有。",
+      "wrong": "at the playground 更常说 in",
+      "right": "in the playground"
+    },
+    {
+      "tip": "合成词连写",
+      "text": "playground。",
+      "wrong": "play ground",
+      "right": "playground"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "playground",
+        "操场；游乐场",
+        "a school playground"
+      ],
+      [
+        "field",
+        "运动场",
+        "a football field"
+      ],
+      [
+        "stadium",
+        "体育场",
+        "a new stadium"
+      ],
+      [
+        "swing",
+        "秋千",
+        "play on the swing"
+      ],
+      [
+        "slide",
+        "滑梯",
+        "go down the slide"
+      ]
+    ],
+    "chant": "小孩玩的是 playground，踢球的是 field，比赛的是 stadium。"
+  },
+  "fills": [
+    {
+      "sentence": "The children ran into the ___ after class.",
+      "answer": "playground",
+      "hint": "操场"
+    },
+    {
+      "sentence": "New ___ equipment was put in last month.",
+      "answer": "playground",
+      "hint": "游乐"
+    },
+    {
+      "sentence": "The school ___ is open at four.",
+      "answer": "playground",
+      "hint": "操场"
+    },
+    {
+      "sentence": "She waited by the ___ gate.",
+      "answer": "playground",
+      "hint": "操场"
+    },
+    {
+      "sentence": "There is a big ___ behind the school.",
+      "answer": "playground",
+      "hint": "操场"
+    }
+  ],
+  "review": [
+    "复述秋千滑梯的画面",
+    "与 stadium 区别",
+    "in the playground",
+    "合成词连写"
+  ],
+  "writeSample": "The children ran into the {{w}} after class."
+}

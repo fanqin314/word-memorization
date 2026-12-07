@@ -1,0 +1,210 @@
+{
+  "word": "pillow",
+  "ipaUK": "ˈpɪləʊ",
+  "ipaUS": "ˈpɪloʊ",
+  "pos": "n.",
+  "gloss": "枕头",
+  "skin": {
+    "name": "枕头",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pillow < 古英语 pyle（垫子）",
+    "origin": "垫在脑袋下面的软东西",
+    "sense": "睡觉才用"
+  },
+  "scene": {
+    "main": "她侧躺着，头陷进软枕里，床头灯还亮着——睡觉垫在脑袋底下的那个方东西",
+    "sub": "枕头是 pillow，靠垫是 cushion",
+    "template": "pillow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pillow",
+      "p": "/ˈpɪləʊ/",
+      "m": "枕头"
+    },
+    {
+      "pos": "n.",
+      "w": "pillowcase",
+      "p": "/ˈpɪləʊkeɪs/",
+      "m": "枕套"
+    },
+    {
+      "pos": "n.",
+      "w": "cushion",
+      "p": "/ˈkʊʃn/",
+      "m": "靠垫"
+    },
+    {
+      "pos": "n.",
+      "w": "blanket",
+      "p": "/ˈblæŋkɪt/",
+      "m": "毯子"
+    },
+    {
+      "pos": "n.",
+      "w": "mattress",
+      "p": "/ˈmætrəs/",
+      "m": "床垫"
+    },
+    {
+      "pos": "n.",
+      "w": "bed",
+      "p": "/bed/",
+      "m": "床"
+    },
+    {
+      "pos": "v.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡觉"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a soft pillow",
+      "meaning": "软枕头"
+    },
+    {
+      "pattern": "a feather pillow",
+      "meaning": "羽毛枕"
+    },
+    {
+      "pattern": "a pillow cover",
+      "meaning": "枕套"
+    },
+    {
+      "pattern": "put your head on the pillow",
+      "meaning": "把头枕在枕头上"
+    },
+    {
+      "pattern": "fluff the pillow",
+      "meaning": "把枕头拍松"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He fell asleep as soon as his head hit the {{w}}.",
+      "cn": "他头一沾枕头就睡着了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is too soft for my neck.",
+      "cn": "这枕头对我脖子来说太软了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She changed the {{w}}cases every week.",
+      "cn": "她每周换枕套。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put an extra {{w}} under his back.",
+      "cn": "他在背后多垫了个枕头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "枕头是 pillow",
+      "text": "靠垫是 cushion。",
+      "wrong": "sleep on a cushion 表枕头",
+      "right": "sleep on a pillow"
+    },
+    {
+      "tip": "枕套是 pillowcase",
+      "text": "不是 pillow。",
+      "wrong": "a clean pillow 表枕套",
+      "right": "a clean pillowcase"
+    },
+    {
+      "tip": "pillow 可数",
+      "text": "a pillow。",
+      "wrong": "much pillow",
+      "right": "many pillows"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pillow",
+        "枕头",
+        "a soft pillow"
+      ],
+      [
+        "cushion",
+        "靠垫",
+        "a sofa cushion"
+      ],
+      [
+        "pillowcase",
+        "枕套",
+        "a clean pillowcase"
+      ],
+      [
+        "blanket",
+        "毯子",
+        "a warm blanket"
+      ],
+      [
+        "mattress",
+        "床垫",
+        "a hard mattress"
+      ]
+    ],
+    "chant": "睡的 pillow，靠的 cushion，套子 pillowcase。"
+  },
+  "fills": [
+    {
+      "sentence": "He fell asleep as soon as his head hit the ___.",
+      "answer": "pillow",
+      "hint": "枕头"
+    },
+    {
+      "sentence": "This ___ is too soft for my neck.",
+      "answer": "pillow",
+      "hint": "枕头"
+    },
+    {
+      "sentence": "She changed the ___cases every week.",
+      "answer": "pillow",
+      "hint": "枕套"
+    },
+    {
+      "sentence": "He put an extra ___ under his back.",
+      "answer": "pillow",
+      "hint": "枕头"
+    },
+    {
+      "sentence": "There are two ___s on the bed.",
+      "answer": "pillow",
+      "hint": "枕头"
+    }
+  ],
+  "review": [
+    "复述侧躺入睡的画面",
+    "与 cushion 区别",
+    "pillowcase 枕套",
+    "可数"
+  ],
+  "writeSample": "He fell asleep as soon as his head hit the {{w}}."
+}

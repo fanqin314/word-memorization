@@ -1,0 +1,210 @@
+{
+  "word": "panda",
+  "ipaUK": "ˈpændə",
+  "ipaUS": "ˈpændə",
+  "pos": "n.",
+  "gloss": "熊猫 · 大熊猫",
+  "skin": {
+    "name": "熊猫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "panda < 尼泊尔语 panda（食竹者）",
+    "origin": "只吃竹子的黑白熊",
+    "sense": "中国山里的那个"
+  },
+  "scene": {
+    "main": "它坐在竹丛里，抱着竹竿啃，黑白两色圆滚滚——只有中国山里才有的那种熊",
+    "sub": "黑白的，红熊猫是另一种",
+    "template": "panda",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "panda",
+      "p": "/ˈpændə/",
+      "m": "大熊猫"
+    },
+    {
+      "pos": "n.",
+      "w": "bear",
+      "p": "/beə/",
+      "m": "熊"
+    },
+    {
+      "pos": "n.",
+      "w": "bamboo",
+      "p": "/ˌbæmˈbuː/",
+      "m": "竹子"
+    },
+    {
+      "pos": "n.",
+      "w": "cub",
+      "p": "/kʌb/",
+      "m": "幼崽"
+    },
+    {
+      "pos": "n.",
+      "w": "habitat",
+      "p": "/ˈhæbɪtæt/",
+      "m": "栖息地"
+    },
+    {
+      "pos": "adj.",
+      "w": "endangered",
+      "p": "/ɪnˈdeɪndʒəd/",
+      "m": "濒危的"
+    },
+    {
+      "pos": "n.",
+      "w": "zoo",
+      "p": "/zuː/",
+      "m": "动物园"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a giant panda",
+      "meaning": "大熊猫"
+    },
+    {
+      "pattern": "a panda cub",
+      "meaning": "熊猫幼崽"
+    },
+    {
+      "pattern": "panda habitat",
+      "meaning": "熊猫栖息地"
+    },
+    {
+      "pattern": "protect pandas",
+      "meaning": "保护熊猫"
+    },
+    {
+      "pattern": "a panda reserve",
+      "meaning": "熊猫保护区"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} ate bamboo for three hours.",
+      "cn": "那只熊猫吃了三小时竹子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Wild {{w}}s live only in China.",
+      "cn": "野生熊猫只生活在中国。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must protect the {{w}} and its home.",
+      "cn": "我们必须保护熊猫和它的家园。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A baby {{w}} weighs only about a hundred grams.",
+      "cn": "熊猫幼崽只有一百克左右。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "panda 可数",
+      "text": "复数 pandas。",
+      "wrong": "much panda",
+      "right": "many pandas"
+    },
+    {
+      "tip": "大熊猫说 giant panda",
+      "text": "小熊猫是 red panda。",
+      "wrong": "a small panda 表大熊猫",
+      "right": "a giant panda"
+    },
+    {
+      "tip": "panda 前要冠词",
+      "text": "a panda。",
+      "wrong": "I saw panda",
+      "right": "I saw a panda"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "panda",
+        "大熊猫",
+        "a giant panda"
+      ],
+      [
+        "bear",
+        "熊",
+        "a brown bear"
+      ],
+      [
+        "bamboo",
+        "竹子",
+        "fresh bamboo"
+      ],
+      [
+        "cub",
+        "幼崽",
+        "a tiger cub"
+      ],
+      [
+        "endangered",
+        "濒危的",
+        "an endangered species"
+      ]
+    ],
+    "chant": "吃竹子的 panda，黑白两色的 bear。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ ate bamboo for three hours.",
+      "answer": "panda",
+      "hint": "熊猫"
+    },
+    {
+      "sentence": "Wild ___s live only in China.",
+      "answer": "panda",
+      "hint": "熊猫"
+    },
+    {
+      "sentence": "We must protect the ___.",
+      "answer": "panda",
+      "hint": "熊猫"
+    },
+    {
+      "sentence": "A baby ___ sleeps most of the day.",
+      "answer": "panda",
+      "hint": "熊猫"
+    },
+    {
+      "sentence": "The ___ is a symbol of China.",
+      "answer": "panda",
+      "hint": "熊猫"
+    }
+  ],
+  "review": [
+    "复述抱竹啃的画面",
+    "giant panda",
+    "red panda 是另一种",
+    "复数 pandas"
+  ],
+  "writeSample": "Wild {{w}}s live only in China."
+}

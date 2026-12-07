@@ -1,0 +1,210 @@
+{
+  "word": "professor",
+  "ipaUK": "prəˈfesə",
+  "ipaUS": "prəˈfesər",
+  "pos": "n.",
+  "gloss": "教授",
+  "skin": {
+    "name": "教授",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "professor < pro（公开）+ fateri（承认）",
+    "origin": "公开承认自己有学问的人",
+    "sense": "大学里教书做研究的"
+  },
+  "scene": {
+    "main": "恐龙骨架立在展厅中，一位老师抬手指着它的肋骨讲，坐着的学生仰头跟着看——在大学里教课、也做研究的那个人",
+    "sub": "缩写 Prof.；大学老师泛称也用",
+    "template": "professor",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "professor",
+      "p": "/prəˈfesə/",
+      "m": "教授"
+    },
+    {
+      "pos": "n.",
+      "w": "professorship",
+      "p": "/prəˈfesəʃɪp/",
+      "m": "教授职位"
+    },
+    {
+      "pos": "adj.",
+      "w": "professorial",
+      "p": "/ˌprɒfəˈsɔːriəl/",
+      "m": "教授的"
+    },
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə/",
+      "m": "老师"
+    },
+    {
+      "pos": "n.",
+      "w": "lecturer",
+      "p": "/ˈlektʃərə/",
+      "m": "讲师"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "n.",
+      "w": "university",
+      "p": "/ˌjuːnɪˈvɜːsəti/",
+      "m": "大学"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a university professor",
+      "meaning": "大学教授"
+    },
+    {
+      "pattern": "a professor of economics",
+      "meaning": "经济学教授"
+    },
+    {
+      "pattern": "a visiting professor",
+      "meaning": "客座教授"
+    },
+    {
+      "pattern": "Professor Li",
+      "meaning": "李教授"
+    },
+    {
+      "pattern": "a former professor",
+      "meaning": "昔日教授"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} Wang will give a talk on Friday.",
+      "cn": "王教授周五要做讲座。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} of history at that university.",
+      "cn": "她是那所大学的历史教授。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} answered every question patiently.",
+      "cn": "教授耐心回答了每个问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He became a {{w}} at the age of thirty-five.",
+      "cn": "他三十五岁当上教授。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "称呼加姓，首字母大写",
+      "text": "Professor Wang。",
+      "wrong": "professor wang",
+      "right": "Professor Wang"
+    },
+    {
+      "tip": "讲师是 lecturer",
+      "text": "别都叫教授。",
+      "wrong": "a lecturer 译\"教授\"",
+      "right": "a lecturer 译\"讲师\""
+    },
+    {
+      "tip": "复数 professors",
+      "text": "直接加 s。",
+      "wrong": "professores",
+      "right": "professors"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "professor",
+        "教授",
+        "Professor Li"
+      ],
+      [
+        "teacher",
+        "老师",
+        "a maths teacher"
+      ],
+      [
+        "lecturer",
+        "讲师",
+        "a young lecturer"
+      ],
+      [
+        "student",
+        "学生",
+        "a college student"
+      ],
+      [
+        "university",
+        "大学",
+        "a famous university"
+      ]
+    ],
+    "chant": "教授 professor，讲师 lecturer，老师 teacher。"
+  },
+  "fills": [
+    {
+      "sentence": "___ Wang will give a talk on Friday.",
+      "answer": "Professor",
+      "hint": "教授"
+    },
+    {
+      "sentence": "She is a ___ of history at that university.",
+      "answer": "professor",
+      "hint": "教授"
+    },
+    {
+      "sentence": "The ___ answered every question patiently.",
+      "answer": "professor",
+      "hint": "教授"
+    },
+    {
+      "sentence": "He became a ___ at thirty-five.",
+      "answer": "professor",
+      "hint": "教授"
+    },
+    {
+      "sentence": "A visiting ___ joined us this term.",
+      "answer": "professor",
+      "hint": "教授"
+    }
+  ],
+  "review": [
+    "复述展厅讲骨架的画面",
+    "缩写 Prof.",
+    "称呼语首字母大写",
+    "讲师 lecturer"
+  ],
+  "writeSample": "She is a {{w}} of history at that university."
+}

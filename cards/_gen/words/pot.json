@@ -1,0 +1,210 @@
+{
+  "word": "pot",
+  "ipaUK": "pɒt",
+  "ipaUS": "pɑːt",
+  "pos": "n.",
+  "gloss": "锅 · 罐 · 盆",
+  "skin": {
+    "name": "锅 · 罐",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pot < 古英语 pott（罐）",
+    "origin": "深肚子的陶/金属家伙",
+    "sense": "炖、煮、插花都用它"
+  },
+  "scene": {
+    "main": "炉子上那口深锅咕嘟咕嘟翻着泡，胡萝卜和菜叶在里头打转，白汽一股股往上冒——肚子深、能炖能煮的那种",
+    "sub": "煎锅是 pan，pot 更深",
+    "template": "pot",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "锅；罐；盆"
+    },
+    {
+      "pos": "n.",
+      "w": "pan",
+      "p": "/pæn/",
+      "m": "平底锅"
+    },
+    {
+      "pos": "n.",
+      "w": "potato",
+      "p": "/pəˈteɪtəʊ/",
+      "m": "土豆"
+    },
+    {
+      "pos": "n.",
+      "w": "lid",
+      "p": "/lɪd/",
+      "m": "盖"
+    },
+    {
+      "pos": "n.",
+      "w": "saucepan",
+      "p": "/ˈsɔːspən/",
+      "m": "深平底锅"
+    },
+    {
+      "pos": "v.",
+      "w": "boil",
+      "p": "/bɔɪl/",
+      "m": "煮沸"
+    },
+    {
+      "pos": "n.",
+      "w": "plant",
+      "p": "/plɑːnt/",
+      "m": "植物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pot of soup",
+      "meaning": "一锅汤"
+    },
+    {
+      "pattern": "a plant pot",
+      "meaning": "花盆"
+    },
+    {
+      "pattern": "a pot of tea",
+      "meaning": "一壶茶"
+    },
+    {
+      "pattern": "pot plants",
+      "meaning": "把植物栽入盆中"
+    },
+    {
+      "pattern": "a cooking pot",
+      "meaning": "炖锅"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Leave the soup in the {{w}} for ten minutes.",
+      "cn": "让汤在锅里再放十分钟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put the plant into a bigger {{w}}.",
+      "cn": "她把植物换进了一个更大的盆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They made a {{w}} of tea for the guests.",
+      "cn": "他们给客人沏了一壶茶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} boiled over on the stove.",
+      "cn": "锅在炉子上潽出来了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "深锅 pot，浅锅 pan",
+      "text": "别混。",
+      "wrong": "fry an egg in a pot",
+      "right": "fry an egg in a pan"
+    },
+    {
+      "tip": "a pot of tea 是\"一壶茶\"",
+      "text": "不是\"一锅茶\"。",
+      "wrong": "a pot of tea 表\"一锅\"",
+      "right": "a pot of tea 表\"一壶\""
+    },
+    {
+      "tip": "pot 可数",
+      "text": "two pots。",
+      "wrong": "much pot",
+      "right": "many pots"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pot",
+        "深锅",
+        "a pot of soup"
+      ],
+      [
+        "pan",
+        "平底锅",
+        "a frying pan"
+      ],
+      [
+        "saucepan",
+        "深平底锅",
+        "a small saucepan"
+      ],
+      [
+        "plant pot",
+        "花盆",
+        "a clay plant pot"
+      ],
+      [
+        "kettle",
+        "水壶",
+        "put the kettle on"
+      ]
+    ],
+    "chant": "深锅 pot，浅锅 pan，水壶 kettle。"
+  },
+  "fills": [
+    {
+      "sentence": "Leave the soup in the ___ for ten minutes.",
+      "answer": "pot",
+      "hint": "锅"
+    },
+    {
+      "sentence": "She put the plant into a bigger ___.",
+      "answer": "pot",
+      "hint": "盆"
+    },
+    {
+      "sentence": "They made a ___ of tea for the guests.",
+      "answer": "pot",
+      "hint": "壶"
+    },
+    {
+      "sentence": "The ___ boiled over on the stove.",
+      "answer": "pot",
+      "hint": "锅"
+    },
+    {
+      "sentence": "Wash the ___ after cooking.",
+      "answer": "pot",
+      "hint": "锅"
+    }
+  ],
+  "review": [
+    "复述深锅炖菜的画面",
+    "pot 与 pan 深浅",
+    "a pot of tea",
+    "花盆 plant pot"
+  ],
+  "writeSample": "Leave the soup in the {{w}} for ten minutes."
+}

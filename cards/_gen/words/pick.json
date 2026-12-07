@@ -1,0 +1,210 @@
+{
+  "word": "pick",
+  "ipaUK": "pɪk",
+  "ipaUS": "pɪk",
+  "pos": "v.",
+  "gloss": "挑选 · 采摘",
+  "skin": {
+    "name": "挑选 · 采摘",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pick < 古英语 pician（挑、啄）",
+    "origin": "从一堆里把它挑出来",
+    "sense": "选一个或摘一个"
+  },
+  "scene": {
+    "main": "她站在架子前抬手，从一排马克杯里挑出一只——一堆里选一个，或者从枝上摘下来",
+    "sub": "挑选；摘果子也用 pick",
+    "template": "pick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "pick",
+      "p": "/pɪk/",
+      "m": "挑选；采摘"
+    },
+    {
+      "pos": "n.",
+      "w": "pick",
+      "p": "/pɪk/",
+      "m": "选择；首选"
+    },
+    {
+      "pos": "adj.",
+      "w": "picky",
+      "p": "/ˈpɪki/",
+      "m": "挑剔的"
+    },
+    {
+      "pos": "v.",
+      "w": "choose",
+      "p": "/tʃuːz/",
+      "m": "选择"
+    },
+    {
+      "pos": "v.",
+      "w": "select",
+      "p": "/sɪˈlekt/",
+      "m": "精选"
+    },
+    {
+      "pos": "v.",
+      "w": "collect",
+      "p": "/kəˈlekt/",
+      "m": "收集"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pick a winner",
+      "meaning": "选出获胜者"
+    },
+    {
+      "pattern": "pick fruit",
+      "meaning": "采摘水果"
+    },
+    {
+      "pattern": "pick carefully",
+      "meaning": "仔细挑选"
+    },
+    {
+      "pattern": "take your pick",
+      "meaning": "随你挑选"
+    },
+    {
+      "pattern": "pick up",
+      "meaning": "捡起；接人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the one you like best.",
+      "cn": "挑你最喜欢的那个。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed apples in the garden all morning.",
+      "cn": "他们一上午都在园子里摘苹果。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Take your {{w}} from these three books.",
+      "cn": "这三本书里随你挑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed up the paper from the floor.",
+      "cn": "他从地上捡起了那张纸。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"捡起来\"要加 up",
+      "text": "单用 pick 不行。",
+      "wrong": "pick the pen from the floor",
+      "right": "pick up the pen"
+    },
+    {
+      "tip": "过去式 picked",
+      "text": "不双写 k。",
+      "wrong": "pickked",
+      "right": "picked"
+    },
+    {
+      "tip": "picky 是\"挑剔\"",
+      "text": "不是\"能挑\"。",
+      "wrong": "a picky child 表\"可选\"",
+      "right": "a picky child 表\"挑剔\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pick",
+        "挑选",
+        "pick a colour"
+      ],
+      [
+        "choose",
+        "选择",
+        "choose a major"
+      ],
+      [
+        "select",
+        "精选",
+        "select the best"
+      ],
+      [
+        "pick up",
+        "捡起",
+        "pick up the phone"
+      ],
+      [
+        "pick on",
+        "挑剔；找茬",
+        "pick on someone"
+      ]
+    ],
+    "chant": "挑是 pick，捡起 pick up，挑剔是 picky。"
+  },
+  "fills": [
+    {
+      "sentence": "___ the one you like best.",
+      "answer": "Pick",
+      "hint": "挑"
+    },
+    {
+      "sentence": "They ___ed apples in the garden.",
+      "answer": "pick",
+      "hint": "摘"
+    },
+    {
+      "sentence": "Take your ___ from these three books.",
+      "answer": "pick",
+      "hint": "挑选"
+    },
+    {
+      "sentence": "He ___ed up the paper from the floor.",
+      "answer": "pick",
+      "hint": "捡"
+    },
+    {
+      "sentence": "Do not be so ___y about food.",
+      "answer": "pick",
+      "hint": "挑剔"
+    }
+  ],
+  "review": [
+    "复述架子前挑杯子的画面",
+    "pick up 才是捡起",
+    "过去式 picked",
+    "picky 挑剔"
+  ],
+  "writeSample": "{{w}} the one you like best."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "penny",
+  "ipaUK": "ˈpeni",
+  "ipaUS": "ˈpeni",
+  "pos": "n.",
+  "gloss": "便士 · 一分钱",
+  "skin": {
+    "name": "便士",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "penny < 古英语 penig（便士）",
+    "origin": "英国最小的那枚铜板",
+    "sense": "一镑的一百分之一"
+  },
+  "scene": {
+    "main": "他把一枚硬币塞进小猪存钱罐，桌上还散着几枚——英国最小的那种铜板，一镑的一百分之一",
+    "sub": "英国铜板；复数 pence",
+    "template": "penny",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "penny",
+      "p": "/ˈpeni/",
+      "m": "便士"
+    },
+    {
+      "pos": "n.",
+      "w": "pence",
+      "p": "/pens/",
+      "m": "便士（金额复数）"
+    },
+    {
+      "pos": "adj.",
+      "w": "penniless",
+      "p": "/ˈpeniləs/",
+      "m": "身无分文的"
+    },
+    {
+      "pos": "n.",
+      "w": "pound",
+      "p": "/paʊnd/",
+      "m": "英镑"
+    },
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "n.",
+      "w": "money",
+      "p": "/ˈmʌni/",
+      "m": "钱"
+    },
+    {
+      "pos": "n.",
+      "w": "cent",
+      "p": "/sent/",
+      "m": "分"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "every penny",
+      "meaning": "每一分钱"
+    },
+    {
+      "pattern": "not a penny",
+      "meaning": "一分钱也没有"
+    },
+    {
+      "pattern": "worth every penny",
+      "meaning": "物有所值"
+    },
+    {
+      "pattern": "a penny coin",
+      "meaning": "一便士硬币"
+    },
+    {
+      "pattern": "count the pennies",
+      "meaning": "精打细算"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It costs fifty {{w}} at the corner shop.",
+      "cn": "街角小店卖五十便士。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He saves every {{w}} he earns.",
+      "cn": "他挣的每一分钱都存着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The ticket was worth every {{w}}.",
+      "cn": "这张票花得值。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She put a {{w}} into the box.",
+      "cn": "她往盒子里放了一枚便士。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "金额复数是 pence",
+      "text": "几枚硬币才说 pennies。",
+      "wrong": "fifty pennies 表金额",
+      "right": "fifty pence"
+    },
+    {
+      "tip": "penny 可数",
+      "text": "a penny。",
+      "wrong": "much penny",
+      "right": "many pennies"
+    },
+    {
+      "tip": "penniless 是形容词",
+      "text": "\"一贫如洗\"。",
+      "wrong": "He was penny.",
+      "right": "He was penniless."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "penny",
+        "便士",
+        "a penny coin"
+      ],
+      [
+        "pence",
+        "便士（金额）",
+        "fifty pence"
+      ],
+      [
+        "pound",
+        "英镑",
+        "ten pounds"
+      ],
+      [
+        "cent",
+        "分",
+        "fifty cents"
+      ],
+      [
+        "coin",
+        "硬币",
+        "a gold coin"
+      ]
+    ],
+    "chant": "一枚 penny，金额 pence，一镑一百 pence。"
+  },
+  "fills": [
+    {
+      "sentence": "It costs fifty ___ at the corner shop.",
+      "answer": "pence",
+      "hint": "便士"
+    },
+    {
+      "sentence": "He saves every ___ he earns.",
+      "answer": "penny",
+      "hint": "一分钱"
+    },
+    {
+      "sentence": "The ticket was worth every ___.",
+      "answer": "penny",
+      "hint": "一分钱"
+    },
+    {
+      "sentence": "She put a ___ into the box.",
+      "answer": "penny",
+      "hint": "便士"
+    },
+    {
+      "sentence": "He was left ___ after the trip.",
+      "answer": "penniless",
+      "hint": "身无分文"
+    }
+  ],
+  "review": [
+    "复述投存钱罐的画面",
+    "pence 与 pennies",
+    "pound 的关系",
+    "penniless 形容词"
+  ],
+  "writeSample": "He saves every {{w}} he earns."
+}

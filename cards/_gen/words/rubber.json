@@ -1,0 +1,210 @@
+{
+  "word": "rubber",
+  "ipaUK": "ˈrʌbə",
+  "ipaUS": "ˈrʌbər",
+  "pos": "n.",
+  "gloss": "橡胶 · 橡皮",
+  "skin": {
+    "name": "橡胶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "rubber < rub（擦）+ -er",
+    "origin": "能擦能弹的那种料",
+    "sense": "雨靴手套都是它"
+  },
+  "scene": {
+    "main": "桌上摆着一双绿色雨靴和一副黄手套，旁边一只手正把它们往一块儿拢，桌面干干净净——踩水不湿、拉长了还能弹回来的那种材料",
+    "sub": "橡胶不可数；橡皮可数",
+    "template": "rubber",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rubber",
+      "p": "/ˈrʌbə/",
+      "m": "橡胶；橡皮"
+    },
+    {
+      "pos": "adj.",
+      "w": "rubbery",
+      "p": "/ˈrʌbəri/",
+      "m": "橡胶似的"
+    },
+    {
+      "pos": "n.",
+      "w": "eraser",
+      "p": "/ɪˈreɪzə/",
+      "m": "橡皮（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "glove",
+      "p": "/ɡlʌv/",
+      "m": "手套"
+    },
+    {
+      "pos": "n.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "靴子"
+    },
+    {
+      "pos": "adj.",
+      "w": "elastic",
+      "p": "/ɪˈlæstɪk/",
+      "m": "有弹性的"
+    },
+    {
+      "pos": "n.",
+      "w": "tyre",
+      "p": "/ˈtaɪə/",
+      "m": "轮胎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "natural rubber",
+      "meaning": "天然橡胶"
+    },
+    {
+      "pattern": "a rubber band",
+      "meaning": "橡皮筋"
+    },
+    {
+      "pattern": "rubber gloves",
+      "meaning": "橡胶手套"
+    },
+    {
+      "pattern": "rubber boots",
+      "meaning": "橡胶靴"
+    },
+    {
+      "pattern": "a rubber tyre",
+      "meaning": "橡胶轮胎"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wear {{w}} gloves when you clean the sink.",
+      "cn": "清洗水槽时戴上橡胶手套。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These boots are made of {{w}}.",
+      "cn": "这双靴子是橡胶做的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} bands hold the papers together.",
+      "cn": "橡皮筋把纸捆在一起。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Malaysia sells a lot of natural {{w}}.",
+      "cn": "马来西亚出口大量天然橡胶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "橡胶不可数",
+      "text": "a rubber 指橡皮。",
+      "wrong": "a rubber 表\"橡胶材料\"",
+      "right": "a rubber 表\"一块橡皮\""
+    },
+    {
+      "tip": "橡皮筋是 rubber band",
+      "text": "不是 rubber rope。",
+      "wrong": "a rubber rope",
+      "right": "a rubber band"
+    },
+    {
+      "tip": "rubbery 是形容词",
+      "text": "\"像橡胶的\"。",
+      "wrong": "a rubber taste",
+      "right": "a rubbery taste"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rubber",
+        "橡胶",
+        "a rubber ball"
+      ],
+      [
+        "eraser",
+        "橡皮（美）",
+        "a pencil eraser"
+      ],
+      [
+        "rubber band",
+        "橡皮筋",
+        "a red rubber band"
+      ],
+      [
+        "plastic",
+        "塑料",
+        "a plastic cup"
+      ],
+      [
+        "elastic",
+        "有弹性的",
+        "an elastic band"
+      ]
+    ],
+    "chant": "橡胶 rubber，橡皮 eraser，橡皮筋 rubber band。"
+  },
+  "fills": [
+    {
+      "sentence": "Wear ___ gloves when you clean the sink.",
+      "answer": "rubber",
+      "hint": "橡胶"
+    },
+    {
+      "sentence": "These boots are made of ___.",
+      "answer": "rubber",
+      "hint": "橡胶"
+    },
+    {
+      "sentence": "___ bands hold the papers together.",
+      "answer": "Rubber",
+      "hint": "橡皮"
+    },
+    {
+      "sentence": "Malaysia sells a lot of natural ___.",
+      "answer": "rubber",
+      "hint": "橡胶"
+    },
+    {
+      "sentence": "The ___ tyre was worn smooth.",
+      "answer": "rubber",
+      "hint": "橡胶"
+    }
+  ],
+  "review": [
+    "复述雨靴手套的画面",
+    "材料不可数",
+    "美式橡皮 eraser",
+    "rubbery 形容词"
+  ],
+  "writeSample": "Wear {{w}} gloves when you clean the sink."
+}

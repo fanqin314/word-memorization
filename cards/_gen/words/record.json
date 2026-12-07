@@ -1,0 +1,210 @@
+{
+  "word": "record",
+  "ipaUK": "ˈrekɔːd",
+  "ipaUS": "ˈrekərd",
+  "pos": "n.",
+  "gloss": "记录 · 唱片 · 纪录",
+  "skin": {
+    "name": "记录 · 唱片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "record < re（回）+ cor（心）",
+    "origin": "重新放回心里",
+    "sense": "记下来、也指纪录"
+  },
+  "scene": {
+    "main": "她蹲在小店里，一张张从木箱里翻出旧唱片，手里那张已经举到眼前细看——把声音或事情留下来、以后再放的那种东西",
+    "sub": "名词重音在前，动词在后",
+    "template": "record",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "record",
+      "p": "/ˈrekɔːd/",
+      "m": "记录；唱片；纪录"
+    },
+    {
+      "pos": "v.",
+      "w": "record",
+      "p": "/rɪˈkɔːd/",
+      "m": "记录；录音"
+    },
+    {
+      "pos": "n.",
+      "w": "recorder",
+      "p": "/rɪˈkɔːdə/",
+      "m": "录音机"
+    },
+    {
+      "pos": "n.",
+      "w": "recording",
+      "p": "/rɪˈkɔːdɪŋ/",
+      "m": "录音"
+    },
+    {
+      "pos": "v.",
+      "w": "keep",
+      "p": "/kiːp/",
+      "m": "保留"
+    },
+    {
+      "pos": "n.",
+      "w": "diary",
+      "p": "/ˈdaɪəri/",
+      "m": "日记"
+    },
+    {
+      "pos": "v.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "记下"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep a record",
+      "meaning": "保留记录"
+    },
+    {
+      "pattern": "medical records",
+      "meaning": "医疗档案"
+    },
+    {
+      "pattern": "break a record",
+      "meaning": "打破纪录"
+    },
+    {
+      "pattern": "record a conversation",
+      "meaning": "录下谈话"
+    },
+    {
+      "pattern": "on record",
+      "meaning": "有记录可查"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Keep a {{w}} of what you spend each day.",
+      "cn": "把每天的花销记下来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She broke the world {{w}} last year.",
+      "cn": "她去年打破了世界纪录。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed the interview on his phone.",
+      "cn": "他用手机录下了采访。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school keeps {{w}}s of every student.",
+      "cn": "学校保存着每个学生的档案。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "名词重音在前，动词在后",
+      "text": "别一律读。",
+      "wrong": "reCORD a song 读 /ˈrekɔːd/",
+      "right": "读 /rɪˈkɔːd/"
+    },
+    {
+      "tip": "破纪录说 break a record",
+      "text": "不用 open。",
+      "wrong": "open a record",
+      "right": "break a record"
+    },
+    {
+      "tip": "\"记录\"用 of",
+      "text": "keep a record of。",
+      "wrong": "keep a record for what you spend",
+      "right": "of what you spend"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "record (n.)",
+        "记录；纪录",
+        "break a record"
+      ],
+      [
+        "record (v.)",
+        "录制",
+        "record a song"
+      ],
+      [
+        "recorder",
+        "录音机",
+        "a voice recorder"
+      ],
+      [
+        "diary",
+        "日记",
+        "keep a diary"
+      ],
+      [
+        "note",
+        "记下",
+        "note it down"
+      ]
+    ],
+    "chant": "记录 record，重音一挪就成\"录制\"。"
+  },
+  "fills": [
+    {
+      "sentence": "Keep a ___ of what you spend each day.",
+      "answer": "record",
+      "hint": "记录"
+    },
+    {
+      "sentence": "She broke the world ___ last year.",
+      "answer": "record",
+      "hint": "纪录"
+    },
+    {
+      "sentence": "He ___ed the interview on his phone.",
+      "answer": "record",
+      "hint": "录"
+    },
+    {
+      "sentence": "The school keeps ___s of every student.",
+      "answer": "record",
+      "hint": "档案"
+    },
+    {
+      "sentence": "This is the best ___ so far.",
+      "answer": "record",
+      "hint": "成绩"
+    }
+  ],
+  "review": [
+    "复述翻旧唱片的画面",
+    "重音区分词性",
+    "break a record",
+    "medical records"
+  ],
+  "writeSample": "Keep a {{w}} of what you spend each day."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "reception",
+  "ipaUK": "rɪˈsepʃn",
+  "ipaUS": "rɪˈsepʃn",
+  "pos": "n.",
+  "gloss": "接待处 · 招待会",
+  "skin": {
+    "name": "接待处 · 招待会",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "reception < re（回）+ capere（拿）",
+    "origin": "把来的人接下来",
+    "sense": "前台、招待会"
+  },
+  "scene": {
+    "main": "前台后的人把一把钥匙推过台面，接的人手里拎着箱子、身上还带着外面的风——进门先把人接下的那个地方",
+    "sub": "at reception 是在前台",
+    "template": "reception",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "reception",
+      "p": "/rɪˈsepʃn/",
+      "m": "接待处；招待会"
+    },
+    {
+      "pos": "n.",
+      "w": "receptionist",
+      "p": "/rɪˈsepʃənɪst/",
+      "m": "前台接待员"
+    },
+    {
+      "pos": "v.",
+      "w": "receive",
+      "p": "/rɪˈsiːv/",
+      "m": "收到；接待"
+    },
+    {
+      "pos": "adj.",
+      "w": "receptive",
+      "p": "/rɪˈseptɪv/",
+      "m": "乐于接受的"
+    },
+    {
+      "pos": "n.",
+      "w": "hotel",
+      "p": "/həʊˈtel/",
+      "m": "旅馆"
+    },
+    {
+      "pos": "n.",
+      "w": "desk",
+      "p": "/desk/",
+      "m": "台；桌"
+    },
+    {
+      "pos": "n.",
+      "w": "welcome",
+      "p": "/ˈwelkəm/",
+      "m": "欢迎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the reception desk",
+      "meaning": "接待台"
+    },
+    {
+      "pattern": "a wedding reception",
+      "meaning": "婚宴"
+    },
+    {
+      "pattern": "poor reception",
+      "meaning": "信号接收差"
+    },
+    {
+      "pattern": "a warm reception",
+      "meaning": "热情欢迎"
+    },
+    {
+      "pattern": "at reception",
+      "meaning": "在前台"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please leave your key at {{w}}.",
+      "cn": "请把钥匙留在前台。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}ist gave us a map of the city.",
+      "cn": "前台给了我们一张城市地图。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They held the wedding {{w}} in a garden.",
+      "cn": "他们在花园里办了婚宴。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The phone signal has poor {{w}} here.",
+      "cn": "这里的手机信号很差。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"在前台\"用 at reception",
+      "text": "不用 in。",
+      "wrong": "in reception",
+      "right": "at reception"
+    },
+    {
+      "tip": "接待员是 receptionist",
+      "text": "不是 reception。",
+      "wrong": "She is a reception.",
+      "right": "She is a receptionist."
+    },
+    {
+      "tip": "也指\"信号接收\"",
+      "text": "poor reception。",
+      "wrong": "poor reception 表\"接待不好\"",
+      "right": "poor reception 表\"信号差\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reception",
+        "接待处",
+        "at reception"
+      ],
+      [
+        "receptionist",
+        "接待员",
+        "a hotel receptionist"
+      ],
+      [
+        "receive",
+        "收到",
+        "receive a call"
+      ],
+      [
+        "desk",
+        "前台；桌",
+        "the front desk"
+      ],
+      [
+        "welcome",
+        "欢迎",
+        "a warm welcome"
+      ]
+    ],
+    "chant": "接待处 reception，接待员 receptionist。"
+  },
+  "fills": [
+    {
+      "sentence": "Please leave your key at ___.",
+      "answer": "reception",
+      "hint": "前台"
+    },
+    {
+      "sentence": "The ___ist gave us a map of the city.",
+      "answer": "reception",
+      "hint": "接待"
+    },
+    {
+      "sentence": "They held the wedding ___ in a garden.",
+      "answer": "reception",
+      "hint": "婚宴"
+    },
+    {
+      "sentence": "The phone signal has poor ___ here.",
+      "answer": "reception",
+      "hint": "信号"
+    },
+    {
+      "sentence": "She works at the ___ desk of a hotel.",
+      "answer": "reception",
+      "hint": "接待"
+    }
+  ],
+  "review": [
+    "复述前台递钥匙的画面",
+    "at reception",
+    "receptionist 是人",
+    "还有\"信号\"义"
+  ],
+  "writeSample": "Please leave your key at {{w}}."
+}

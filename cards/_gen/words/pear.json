@@ -1,0 +1,210 @@
+{
+  "word": "pear",
+  "ipaUK": "peə",
+  "ipaUS": "per",
+  "pos": "n.",
+  "gloss": "梨",
+  "skin": {
+    "name": "梨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "pear < 拉丁 pirum（梨）",
+    "origin": "上窄下圆的那只果子",
+    "sense": "咬着出水"
+  },
+  "scene": {
+    "main": "一只青黄的梨立在桌上，旁边半个切开，露出白瓤和几粒籽——上窄下圆、咬着出水的那种水果",
+    "sub": "和 pair 同音，别写错",
+    "template": "pear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pear",
+      "p": "/peə/",
+      "m": "梨"
+    },
+    {
+      "pos": "n.",
+      "w": "apple",
+      "p": "/ˈæpl/",
+      "m": "苹果"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "juice",
+      "p": "/dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "n.",
+      "w": "tree",
+      "p": "/triː/",
+      "m": "树"
+    },
+    {
+      "pos": "adj.",
+      "w": "ripe",
+      "p": "/raɪp/",
+      "m": "熟的"
+    },
+    {
+      "pos": "adj.",
+      "w": "juicy",
+      "p": "/ˈdʒuːsi/",
+      "m": "多汁的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a ripe pear",
+      "meaning": "熟梨"
+    },
+    {
+      "pattern": "a pear tree",
+      "meaning": "梨树"
+    },
+    {
+      "pattern": "pear juice",
+      "meaning": "梨汁"
+    },
+    {
+      "pattern": "a slice of pear",
+      "meaning": "一片梨"
+    },
+    {
+      "pattern": "peeled pears",
+      "meaning": "削了皮的梨"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She picked a {{w}} from the tree.",
+      "cn": "她从树上摘了个梨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is sweet and juicy.",
+      "cn": "这个梨又甜又多汁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We planted two {{w}} trees last spring.",
+      "cn": "去年春天我们种了两棵梨树。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} into four pieces.",
+      "cn": "他把梨切成四块。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pear 与 pair 同音",
+      "text": "别写错。",
+      "wrong": "a pear of shoes",
+      "right": "a pair of shoes"
+    },
+    {
+      "tip": "pear 可数",
+      "text": "a pear。",
+      "wrong": "a pears",
+      "right": "a pear"
+    },
+    {
+      "tip": "复数 pears",
+      "text": "直接加 s。",
+      "wrong": "two peares",
+      "right": "two pears"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pear",
+        "梨",
+        "a ripe pear"
+      ],
+      [
+        "apple",
+        "苹果",
+        "a red apple"
+      ],
+      [
+        "peach",
+        "桃",
+        "a sweet peach"
+      ],
+      [
+        "juice",
+        "果汁",
+        "pear juice"
+      ],
+      [
+        "ripe",
+        "熟的",
+        "a ripe pear"
+      ]
+    ],
+    "chant": "梨是 pear，一对是 pair，同音不同字。"
+  },
+  "fills": [
+    {
+      "sentence": "She picked a ___ from the tree.",
+      "answer": "pear",
+      "hint": "梨"
+    },
+    {
+      "sentence": "This ___ is sweet and juicy.",
+      "answer": "pear",
+      "hint": "梨"
+    },
+    {
+      "sentence": "We planted two ___ trees last spring.",
+      "answer": "pear",
+      "hint": "梨"
+    },
+    {
+      "sentence": "He cut the ___ into four pieces.",
+      "answer": "pear",
+      "hint": "梨"
+    },
+    {
+      "sentence": "The ___ juice is on the table.",
+      "answer": "pear",
+      "hint": "梨"
+    }
+  ],
+  "review": [
+    "复述整梨切半的画面",
+    "与 pair 同音",
+    "复数 pears",
+    "pear tree"
+  ],
+  "writeSample": "This {{w}} is sweet and juicy."
+}

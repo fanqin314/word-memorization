@@ -1,0 +1,210 @@
+{
+  "word": "pocket",
+  "ipaUK": "ˈpɒkɪt",
+  "ipaUS": "ˈpɑːkɪt",
+  "pos": "n.",
+  "gloss": "口袋 · 袖珍的",
+  "skin": {
+    "name": "口袋 · 袖珍的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "pocket < 古法语 poke（袋子）",
+    "origin": "衣服上缝出来的小袋",
+    "sense": "手插进去的地方"
+  },
+  "scene": {
+    "main": "他站在衣架前，一只手插进外套侧面的那个开口里，另一只手把衣襟往里按——衣服上缝出来、专门装零碎的那只小袋",
+    "sub": "pocket money 是零花钱",
+    "template": "pocket",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pocket",
+      "p": "/ˈpɒkɪt/",
+      "m": "口袋"
+    },
+    {
+      "pos": "adj.",
+      "w": "pocket",
+      "p": "/ˈpɒkɪt/",
+      "m": "袖珍的"
+    },
+    {
+      "pos": "n.",
+      "w": "pocketful",
+      "p": "/ˈpɒkɪtfʊl/",
+      "m": "一满袋"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "包"
+    },
+    {
+      "pos": "n.",
+      "w": "purse",
+      "p": "/pɜːs/",
+      "m": "钱包"
+    },
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "adj.",
+      "w": "empty",
+      "p": "/ˈempti/",
+      "m": "空的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a coat pocket",
+      "meaning": "外套口袋"
+    },
+    {
+      "pattern": "pocket money",
+      "meaning": "零花钱"
+    },
+    {
+      "pattern": "out of pocket",
+      "meaning": "自掏腰包的"
+    },
+    {
+      "pattern": "a pocket dictionary",
+      "meaning": "袖珍词典"
+    },
+    {
+      "pattern": "in my pocket",
+      "meaning": "在我口袋里"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He put the keys in his {{w}}.",
+      "cn": "他把钥匙放进口袋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have no {{w}} money left.",
+      "cn": "我没零花钱了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She pulled a note out of her {{w}}.",
+      "cn": "她从口袋里掏出一张纸币。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} dictionary goes everywhere with me.",
+      "cn": "这本袖珍词典我到哪都带着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "口袋是 pocket",
+      "text": "包是 bag。",
+      "wrong": "in my bag pocket",
+      "right": "in my pocket"
+    },
+    {
+      "tip": "pocket money 是零花钱",
+      "text": "不是\"口袋里的钱\"。",
+      "wrong": "money in the pocket 才叫",
+      "right": "pocket money"
+    },
+    {
+      "tip": "作定语是\"袖珍的\"",
+      "text": "a pocket dictionary。",
+      "wrong": "a pocket of dictionary",
+      "right": "a pocket dictionary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pocket",
+        "口袋",
+        "a coat pocket"
+      ],
+      [
+        "bag",
+        "包",
+        "a shopping bag"
+      ],
+      [
+        "purse",
+        "钱包",
+        "a leather purse"
+      ],
+      [
+        "pocket (adj.)",
+        "袖珍的",
+        "a pocket dictionary"
+      ],
+      [
+        "pocket money",
+        "零花钱",
+        "save pocket money"
+      ]
+    ],
+    "chant": "衣兜 pocket，包是 bag，零花是 pocket money。"
+  },
+  "fills": [
+    {
+      "sentence": "He put the keys in his ___.",
+      "answer": "pocket",
+      "hint": "口袋"
+    },
+    {
+      "sentence": "I have no ___ money left.",
+      "answer": "pocket",
+      "hint": "零花"
+    },
+    {
+      "sentence": "She pulled a note out of her ___.",
+      "answer": "pocket",
+      "hint": "口袋"
+    },
+    {
+      "sentence": "This ___ dictionary goes everywhere with me.",
+      "answer": "pocket",
+      "hint": "袖珍"
+    },
+    {
+      "sentence": "He searched every ___ for the coin.",
+      "answer": "pocket",
+      "hint": "口袋"
+    }
+  ],
+  "review": [
+    "复述手插衣兜的画面",
+    "与 bag 区别",
+    "pocket money",
+    "作定语表袖珍"
+  ],
+  "writeSample": "He put the keys in his {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "ring",
+  "ipaUK": "rɪŋ",
+  "ipaUS": "rɪŋ",
+  "pos": "n.",
+  "gloss": "戒指 · 铃响 · 打电话",
+  "skin": {
+    "name": "戒指 · 响铃",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ring < 古英语 hring（圈）",
+    "origin": "一个圆圈",
+    "sense": "套手指的、响的"
+  },
+  "scene": {
+    "main": "一只手把那枚细圈捏在指间举起来，光从钻面上一闪，底下打开的盒子里还躺着一枚——套在手指上的一圈金属",
+    "sub": "过去式 rang，过去分词 rung",
+    "template": "ring",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "戒指；圆环"
+    },
+    {
+      "pos": "v.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "响铃；打电话"
+    },
+    {
+      "pos": "n.",
+      "w": "ringing",
+      "p": "/ˈrɪŋɪŋ/",
+      "m": "铃声"
+    },
+    {
+      "pos": "n.",
+      "w": "bell",
+      "p": "/bel/",
+      "m": "铃"
+    },
+    {
+      "pos": "n.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "圆圈"
+    },
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "环；带"
+    },
+    {
+      "pos": "n.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "电话"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wedding ring",
+      "meaning": "结婚戒指"
+    },
+    {
+      "pattern": "ring the doorbell",
+      "meaning": "按门铃"
+    },
+    {
+      "pattern": "give someone a ring",
+      "meaning": "给某人打电话"
+    },
+    {
+      "pattern": "a ring of trees",
+      "meaning": "一圈树"
+    },
+    {
+      "pattern": "ring up",
+      "meaning": "打电话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The phone has been {{w}}ing for a minute.",
+      "cn": "电话响了一分钟了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a silver {{w}} on her finger.",
+      "cn": "她手指上戴着一枚银戒指。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I will {{w}} you when I get home.",
+      "cn": "我到家给你打电话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children sat in a {{w}} around the fire.",
+      "cn": "孩子们围成一圈坐在火边。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式 rang，分词 rung",
+      "text": "不是 ringed。",
+      "wrong": "He ringed the bell",
+      "right": "He rang the bell"
+    },
+    {
+      "tip": "\"打电话\"说 give a ring",
+      "text": "英式口语。",
+      "wrong": "ring to him",
+      "right": "give him a ring"
+    },
+    {
+      "tip": "a ring of 是\"一圈\"",
+      "text": "不是\"一枚戒指\"。",
+      "wrong": "a ring of trees 表\"一枚戒指\"",
+      "right": "a ring of trees 表\"一圈树\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ring",
+        "戒指；响铃",
+        "a wedding ring"
+      ],
+      [
+        "bell",
+        "铃",
+        "ring the bell"
+      ],
+      [
+        "circle",
+        "圆圈",
+        "draw a circle"
+      ],
+      [
+        "band",
+        "环；带",
+        "a rubber band"
+      ],
+      [
+        "phone",
+        "电话",
+        "answer the phone"
+      ]
+    ],
+    "chant": "环形 ring，响铃 ring，过去式 rang。"
+  },
+  "fills": [
+    {
+      "sentence": "The phone has been ___ing for a minute.",
+      "answer": "ring",
+      "hint": "响"
+    },
+    {
+      "sentence": "She wore a silver ___ on her finger.",
+      "answer": "ring",
+      "hint": "戒指"
+    },
+    {
+      "sentence": "I will ___ you when I get home.",
+      "answer": "ring",
+      "hint": "打电话"
+    },
+    {
+      "sentence": "The children sat in a ___ around the fire.",
+      "answer": "ring",
+      "hint": "一圈"
+    },
+    {
+      "sentence": "He ___ the doorbell twice.",
+      "answer": "ring",
+      "hint": "按（过去式）"
+    }
+  ],
+  "review": [
+    "复述举戒指的画面",
+    "rang / rung",
+    "ring sb 打电话",
+    "a ring of 一圈"
+  ],
+  "writeSample": "The phone has been {{w}}ing for a minute."
+}

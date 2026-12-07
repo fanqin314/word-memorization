@@ -1,0 +1,210 @@
+{
+  "word": "receive",
+  "ipaUK": "rɪˈsiːv",
+  "ipaUS": "rɪˈsiːv",
+  "pos": "v.",
+  "gloss": "收到 · 接待",
+  "skin": {
+    "name": "收到 · 接待",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "receive < 拉丁 recipere（接回）",
+    "origin": "把送来的东西接下来",
+    "sense": "收到、接待"
+  },
+  "scene": {
+    "main": "门开了，她把一个纸箱递过来，他两手接住、往怀里带了一下——别人递来的东西落到自己手上那个动作",
+    "sub": "receipt 是收据",
+    "template": "receive",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "receive",
+      "p": "/rɪˈsiːv/",
+      "m": "收到；接待"
+    },
+    {
+      "pos": "n.",
+      "w": "receiver",
+      "p": "/rɪˈsiːvə/",
+      "m": "听筒；接收者"
+    },
+    {
+      "pos": "n.",
+      "w": "reception",
+      "p": "/rɪˈsepʃn/",
+      "m": "接待；招待会"
+    },
+    {
+      "pos": "n.",
+      "w": "receipt",
+      "p": "/rɪˈsiːt/",
+      "m": "收据"
+    },
+    {
+      "pos": "v.",
+      "w": "accept",
+      "p": "/əkˈsept/",
+      "m": "接受"
+    },
+    {
+      "pos": "v.",
+      "w": "get",
+      "p": "/ɡet/",
+      "m": "得到"
+    },
+    {
+      "pos": "v.",
+      "w": "send",
+      "p": "/send/",
+      "m": "寄出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "receive an email",
+      "meaning": "收到邮件"
+    },
+    {
+      "pattern": "receive treatment",
+      "meaning": "接受治疗"
+    },
+    {
+      "pattern": "receive a warm welcome",
+      "meaning": "受到热烈欢迎"
+    },
+    {
+      "pattern": "receive a letter",
+      "meaning": "收到信"
+    },
+    {
+      "pattern": "receive an award",
+      "meaning": "获奖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Did you {{w}} my message?",
+      "cn": "你收到我的消息了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d a warm welcome at the airport.",
+      "cn": "他在机场受到热烈欢迎。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}d the prize on behalf of the team.",
+      "cn": "她代表团队领了奖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Patients {{w}} free treatment here.",
+      "cn": "病人在这里接受免费治疗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "receive 是\"收到\"",
+      "text": "accept 是\"愿意接受\"。",
+      "wrong": "I received the gift 表\"愿意接受\"",
+      "right": "I received the gift 表\"收到\""
+    },
+    {
+      "tip": "receipt 里 p 不发音",
+      "text": "读 /rɪˈsiːt/。",
+      "wrong": "读 /rɪˈsiːpt/",
+      "right": "读 /rɪˈsiːt/"
+    },
+    {
+      "tip": "不接双宾语",
+      "text": "receive sth from sb。",
+      "wrong": "receive me a gift",
+      "right": "receive a gift from him"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "receive",
+        "收到",
+        "receive a letter"
+      ],
+      [
+        "accept",
+        "接受",
+        "accept the offer"
+      ],
+      [
+        "get",
+        "得到（口语）",
+        "get a gift"
+      ],
+      [
+        "send",
+        "寄出",
+        "send a letter"
+      ],
+      [
+        "receipt",
+        "收据",
+        "keep the receipt"
+      ]
+    ],
+    "chant": "收到 receive，接受 accept，寄出 send。"
+  },
+  "fills": [
+    {
+      "sentence": "Did you ___ my message?",
+      "answer": "receive",
+      "hint": "收到"
+    },
+    {
+      "sentence": "He ___d a warm welcome at the airport.",
+      "answer": "receive",
+      "hint": "受到"
+    },
+    {
+      "sentence": "She ___d the prize for the team.",
+      "answer": "receive",
+      "hint": "领"
+    },
+    {
+      "sentence": "Patients ___ free treatment here.",
+      "answer": "receive",
+      "hint": "接受"
+    },
+    {
+      "sentence": "Please confirm when you ___ the parcel.",
+      "answer": "receive",
+      "hint": "收到"
+    }
+  ],
+  "review": [
+    "复述门口接箱子的画面",
+    "与 accept 区别",
+    "receipt 的 p 不读",
+    "不接双宾"
+  ],
+  "writeSample": "Did you {{w}} my message?"
+}

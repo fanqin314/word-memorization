@@ -1,0 +1,210 @@
+{
+  "word": "prize",
+  "ipaUK": "praɪz",
+  "ipaUS": "praɪz",
+  "pos": "n.",
+  "gloss": "奖品 · 奖金",
+  "skin": {
+    "name": "奖品 · 奖金",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "prize < 拉丁 pretium（价值）",
+    "origin": "给最值那个人的东西",
+    "sense": "奖杯、奖金、奖项"
+  },
+  "scene": {
+    "main": "花丛前他把一只金色奖杯双手递过去，接的人笑得眼睛都弯了，两个人中间隔着一排盛开的菊——比出来的第一名拿到的那件东西",
+    "sub": "一等奖 first prize",
+    "template": "prize",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "prize",
+      "p": "/praɪz/",
+      "m": "奖品；奖金"
+    },
+    {
+      "pos": "v.",
+      "w": "prize",
+      "p": "/praɪz/",
+      "m": "珍视"
+    },
+    {
+      "pos": "adj.",
+      "w": "prized",
+      "p": "/praɪzd/",
+      "m": "珍贵的"
+    },
+    {
+      "pos": "n.",
+      "w": "award",
+      "p": "/əˈwɔːd/",
+      "m": "奖项"
+    },
+    {
+      "pos": "n.",
+      "w": "reward",
+      "p": "/rɪˈwɔːd/",
+      "m": "报酬；奖赏"
+    },
+    {
+      "pos": "n.",
+      "w": "winner",
+      "p": "/ˈwɪnə/",
+      "m": "获胜者"
+    },
+    {
+      "pos": "v.",
+      "w": "win",
+      "p": "/wɪn/",
+      "m": "赢得"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "win a prize",
+      "meaning": "获奖"
+    },
+    {
+      "pattern": "first prize",
+      "meaning": "一等奖"
+    },
+    {
+      "pattern": "prize money",
+      "meaning": "奖金"
+    },
+    {
+      "pattern": "highly prized",
+      "meaning": "备受珍视的"
+    },
+    {
+      "pattern": "the Nobel Prize",
+      "meaning": "诺贝尔奖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She won first {{w}} in the writing contest.",
+      "cn": "她在写作比赛里得了一等奖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was a trip to Beijing.",
+      "cn": "奖品是一次北京之旅。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His old bike is his most {{w}}d possession.",
+      "cn": "那辆旧自行车是他最珍视的东西。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They shared the {{w}} money equally.",
+      "cn": "他们平分了奖金。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "奖品是 prize",
+      "text": "价格是 price。",
+      "wrong": "the price was a cup 表奖品",
+      "right": "the prize was a cup"
+    },
+    {
+      "tip": "一等奖 first prize",
+      "text": "不加 the 也可。",
+      "wrong": "the first prize 更常说 first prize",
+      "right": "first prize"
+    },
+    {
+      "tip": "作动词是\"珍视\"",
+      "text": "be highly prized。",
+      "wrong": "prize 只作名词",
+      "right": "a highly prized gift"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "prize",
+        "奖品",
+        "win a prize"
+      ],
+      [
+        "price",
+        "价格",
+        "a high price"
+      ],
+      [
+        "award",
+        "奖项",
+        "an award ceremony"
+      ],
+      [
+        "reward",
+        "报酬",
+        "a cash reward"
+      ],
+      [
+        "winner",
+        "获胜者",
+        "the winner of the race"
+      ]
+    ],
+    "chant": "奖品 prize，价格 price，就差一个字母。"
+  },
+  "fills": [
+    {
+      "sentence": "She won first ___ in the writing contest.",
+      "answer": "prize",
+      "hint": "奖"
+    },
+    {
+      "sentence": "The ___ was a trip to Beijing.",
+      "answer": "prize",
+      "hint": "奖品"
+    },
+    {
+      "sentence": "His old bike is his most ___d possession.",
+      "answer": "prize",
+      "hint": "珍视"
+    },
+    {
+      "sentence": "They shared the ___ money equally.",
+      "answer": "prize",
+      "hint": "奖金"
+    },
+    {
+      "sentence": "He was given a ___ for his honesty.",
+      "answer": "prize",
+      "hint": "奖励"
+    }
+  ],
+  "review": [
+    "复述递奖杯的画面",
+    "与 price 别混",
+    "作动词\"珍视\"",
+    "first prize"
+  ],
+  "writeSample": "She won first {{w}} in the writing contest."
+}

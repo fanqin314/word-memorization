@@ -8,6 +8,7 @@
 - 例句占位符**只有 `{{w}}`**；变形自己写后缀（y 结尾动词用 must/will/can + 原形）。写完必跑 `grep -rho '{{[a-z]*}}' cards/_gen/words/*.json | sort | uniq -c`。
 - **fills 的 5 句每条必须含 `___`**，漏一处 `build.js` 会报「填空题缺少 ___ 占位」并**中断整个 build**（后续词全部不生成）。批量写完先跑一遍检查脚本。
 - `writeSample` 必须 >20 字符，短句最容易翻车（'What is your {{w}}?' 只有 18）。句首大写的词（Let/Ask/Think）要把 `{{w}}` 挪进句中，否则没有占位符。
+- `writeSample` 里的 `{{w}}` 由 build 自动替换（2026-12-07 修，之前漏了，全库 844 张造句框 placeholder 直接露出 `{{w}}`）。自检时如果又看到 `placeholder` 里带 `{{w}}`，就是这里的替换被回退了。
 - 文案必须**先看图再写**：词光图是通用场景插画，不针对词义生成，先写文案再套图必错位。且**只写图里确实出现的人/物**——凭想象补"站着的人""窗帘""水瓶"必返工（第 12 轮改了 3 张）。
 
 ## 意象卡文案：借图说词，不是图注（2026-12-07 用户要求）
@@ -67,6 +68,7 @@
 
 ## 常用操作
 - 刷新索引（不推送）：`& "D:\apt\英语单词\更新单词数据.ps1" -NoSync`。
-- 截图自检：`python -m http.server 8765 --bind 127.0.0.1` + playwright-cli（file:// 被拦），每页单独 open 等 ≥2s；必须 `browser().newContext()` 否则吃到旧 SW 缓存。整页截图用 `run-code` + `page.screenshot({fullPage:true})`，并先给 `.reveal*` 加 `.visible`。
+- 截图自检：`python -m http.server 8765 --bind 127.0.0.1` + playwright-cli（file:// 被拦），每页单独 open 等 ≥2s；必须 `browser().newContext()` 否则吃到旧 SW 缓存。整页截图用 `run-code` + `page.screenshot({fullPage:true})`，并先给 `.reveal*` 加 `.visible`。**视口必须 `page.setViewportSize({width:430,height:932})`**——`page.context().newPage()` 默认是 1200px 桌面宽，量出来的行数/间距全废。
+- `playwright-cli run-code --filename=...` 只回显代码、**不打印 `console.log`**；要把测量值读出来就 `throw new Error('TAG::'+rows.join('|'))`，借错误信息回显。眉头/入场动画类截图要等 ≥2600ms，否则最后几个字母还在淡入，会被误判成"糊成一团"。
 - 临时文件放项目 `.tmp/`（`/tmp` 两次调用不持久）。
 - push 401 时用内联 URL：`git push "https://<PAT>@github.com/fanqin314/<repo>.git" main`。

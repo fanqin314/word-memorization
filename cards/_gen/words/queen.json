@@ -1,0 +1,210 @@
+{
+  "word": "queen",
+  "ipaUK": "kwiːn",
+  "ipaUS": "kwiːn",
+  "pos": "n.",
+  "gloss": "女王 · 王后",
+  "skin": {
+    "name": "女王 · 王后",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "queen < 古英语 cwen（女人、妻子）",
+    "origin": "王室里掌权的那个女人",
+    "sense": "蜂王也叫它"
+  },
+  "scene": {
+    "main": "她披着蓝白斑纹的长斗篷站在白石露台上，头上王冠压着发，两侧卫兵持戟站定——坐在这座宫殿最上面的那个女人",
+    "sub": "国王的妻子或在位的女王",
+    "template": "queen",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "queen",
+      "p": "/kwiːn/",
+      "m": "女王；王后"
+    },
+    {
+      "pos": "n.",
+      "w": "king",
+      "p": "/kɪŋ/",
+      "m": "国王"
+    },
+    {
+      "pos": "n.",
+      "w": "prince",
+      "p": "/prɪns/",
+      "m": "王子"
+    },
+    {
+      "pos": "n.",
+      "w": "princess",
+      "p": "/ˌprɪnˈses/",
+      "m": "公主"
+    },
+    {
+      "pos": "n.",
+      "w": "crown",
+      "p": "/kraʊn/",
+      "m": "王冠"
+    },
+    {
+      "pos": "n.",
+      "w": "throne",
+      "p": "/θrəʊn/",
+      "m": "王座"
+    },
+    {
+      "pos": "n.",
+      "w": "palace",
+      "p": "/ˈpæləs/",
+      "m": "宫殿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the queen bee",
+      "meaning": "蜂王"
+    },
+    {
+      "pattern": "the reigning queen",
+      "meaning": "在位女王"
+    },
+    {
+      "pattern": "the king and queen",
+      "meaning": "国王与王后"
+    },
+    {
+      "pattern": "Queen Elizabeth",
+      "meaning": "伊丽莎白女王"
+    },
+    {
+      "pattern": "a beauty queen",
+      "meaning": "选美冠军"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} waved to the crowd from the balcony.",
+      "cn": "女王在阳台上向人群挥手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} ruled the country for forty years.",
+      "cn": "这位女王统治国家四十年。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Only one bee in the hive is a {{w}}.",
+      "cn": "蜂巢里只有一只是蜂王。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The king and {{w}} arrived together.",
+      "cn": "国王和王后一同抵达。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "称呼首字母大写",
+      "text": "Queen Elizabeth。",
+      "wrong": "queen Elizabeth",
+      "right": "Queen Elizabeth"
+    },
+    {
+      "tip": "国王的妻子也是 queen",
+      "text": "不只女王。",
+      "wrong": "the queen 表\"在位女王\"",
+      "right": "the queen 也可指\"王后\""
+    },
+    {
+      "tip": "the queen bee 是蜂王",
+      "text": "写成两个词。",
+      "wrong": "a queenbee",
+      "right": "a queen bee"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "queen",
+        "女王；王后",
+        "the queen waved"
+      ],
+      [
+        "king",
+        "国王",
+        "the old king"
+      ],
+      [
+        "princess",
+        "公主",
+        "a fairy-tale princess"
+      ],
+      [
+        "crown",
+        "王冠",
+        "a gold crown"
+      ],
+      [
+        "throne",
+        "王座",
+        "the throne room"
+      ]
+    ],
+    "chant": "国王 king，女王 queen，公主 princess。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ waved to the crowd from the balcony.",
+      "answer": "queen",
+      "hint": "女王"
+    },
+    {
+      "sentence": "The ___ ruled the country for forty years.",
+      "answer": "queen",
+      "hint": "女王"
+    },
+    {
+      "sentence": "Only one bee in the hive is a ___.",
+      "answer": "queen",
+      "hint": "蜂王"
+    },
+    {
+      "sentence": "The king and ___ arrived together.",
+      "answer": "queen",
+      "hint": "王后"
+    },
+    {
+      "sentence": "She wore a crown like a ___.",
+      "answer": "queen",
+      "hint": "女王"
+    }
+  ],
+  "review": [
+    "复述露台斗篷的画面",
+    "两义：在位/国王之妻",
+    "queen bee 蜂王",
+    "首字母大写"
+  ],
+  "writeSample": "The {{w}} waved to the crowd from the balcony."
+}

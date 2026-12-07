@@ -1,0 +1,210 @@
+{
+  "word": "planet",
+  "ipaUK": "ˈplænɪt",
+  "ipaUS": "ˈplænɪt",
+  "pos": "n.",
+  "gloss": "行星",
+  "skin": {
+    "name": "行星",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "planet < 希腊 planetes（游走者）",
+    "origin": "天上会走的那些光点",
+    "sense": "绕太阳转的一大块"
+  },
+  "scene": {
+    "main": "一颗蓝色星球悬在星空里，太阳从侧面照过来，旁边还挂着一个小月亮——绕着恒星转的那一大块",
+    "sub": "the planet 常指地球；恒星是 star",
+    "template": "planet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "planet",
+      "p": "/ˈplænɪt/",
+      "m": "行星"
+    },
+    {
+      "pos": "adj.",
+      "w": "planetary",
+      "p": "/ˈplænətri/",
+      "m": "行星的"
+    },
+    {
+      "pos": "n.",
+      "w": "star",
+      "p": "/stɑː/",
+      "m": "恒星"
+    },
+    {
+      "pos": "n.",
+      "w": "moon",
+      "p": "/muːn/",
+      "m": "卫星；月亮"
+    },
+    {
+      "pos": "n.",
+      "w": "earth",
+      "p": "/ɜːθ/",
+      "m": "地球"
+    },
+    {
+      "pos": "n.",
+      "w": "space",
+      "p": "/speɪs/",
+      "m": "太空"
+    },
+    {
+      "pos": "v.",
+      "w": "orbit",
+      "p": "/ˈɔːbɪt/",
+      "m": "绕轨道运行"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a distant planet",
+      "meaning": "遥远的行星"
+    },
+    {
+      "pattern": "orbit a planet",
+      "meaning": "绕行星运行"
+    },
+    {
+      "pattern": "protect the planet",
+      "meaning": "保护地球"
+    },
+    {
+      "pattern": "on another planet",
+      "meaning": "在另一个星球上"
+    },
+    {
+      "pattern": "the red planet",
+      "meaning": "红色星球（火星）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Mars is the fourth {{w}} from the sun.",
+      "cn": "火星是离太阳第四近的行星。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We must protect the {{w}} we live on.",
+      "cn": "我们必须保护赖以生存的地球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Scientists found water on a distant {{w}}.",
+      "cn": "科学家在一颗遥远行星上发现了水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The satellite orbits the {{w}} twice a day.",
+      "cn": "这颗卫星每天绕行星两圈。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "火星是 planet",
+      "text": "太阳是 star。",
+      "wrong": "The sun is a planet.",
+      "right": "The sun is a star."
+    },
+    {
+      "tip": "\"在地球上\"用 on",
+      "text": "不用 in。",
+      "wrong": "in the planet",
+      "right": "on the planet"
+    },
+    {
+      "tip": "planetary 是形容词",
+      "text": "不是 planetory。",
+      "wrong": "planetory",
+      "right": "planetary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "planet",
+        "行星",
+        "the red planet"
+      ],
+      [
+        "star",
+        "恒星",
+        "a bright star"
+      ],
+      [
+        "moon",
+        "卫星",
+        "the moon"
+      ],
+      [
+        "earth",
+        "地球",
+        "on earth"
+      ],
+      [
+        "orbit",
+        "绕行",
+        "orbit the sun"
+      ]
+    ],
+    "chant": "绕太阳转的是 planet，自己发光的是 star。"
+  },
+  "fills": [
+    {
+      "sentence": "Mars is the fourth ___ from the sun.",
+      "answer": "planet",
+      "hint": "行星"
+    },
+    {
+      "sentence": "We must protect the ___ we live on.",
+      "answer": "planet",
+      "hint": "地球"
+    },
+    {
+      "sentence": "Scientists found water on a distant ___.",
+      "answer": "planet",
+      "hint": "行星"
+    },
+    {
+      "sentence": "The satellite orbits the ___ twice a day.",
+      "answer": "planet",
+      "hint": "行星"
+    },
+    {
+      "sentence": "Earth is the only ___ with life.",
+      "answer": "planet",
+      "hint": "行星"
+    }
+  ],
+  "review": [
+    "复述蓝色星球悬空的画面",
+    "planet 与 star 区别",
+    "the planet 指地球",
+    "planetary 形容词"
+  ],
+  "writeSample": "We must protect the {{w}} we live on."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "path",
+  "ipaUK": "pɑːθ",
+  "ipaUS": "pæθ",
+  "pos": "n.",
+  "gloss": "小路 · 途径",
+  "skin": {
+    "name": "小路 · 途径",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "path < 古英语 pæþ（小路）",
+    "origin": "脚踩出来的那一条",
+    "sense": "只够人走"
+  },
+  "scene": {
+    "main": "一条窄土路从林子里钻出来，一个人背着包正往里走——只够人走、车开不进的那种小路",
+    "sub": "a path to success 是引申",
+    "template": "path",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "path",
+      "p": "/pɑːθ/",
+      "m": "小路；途径"
+    },
+    {
+      "pos": "n.",
+      "w": "road",
+      "p": "/rəʊd/",
+      "m": "公路"
+    },
+    {
+      "pos": "n.",
+      "w": "track",
+      "p": "/træk/",
+      "m": "小径；轨迹"
+    },
+    {
+      "pos": "n.",
+      "w": "route",
+      "p": "/ruːt/",
+      "m": "路线"
+    },
+    {
+      "pos": "n.",
+      "w": "way",
+      "p": "/weɪ/",
+      "m": "路；方式"
+    },
+    {
+      "pos": "adj.",
+      "w": "narrow",
+      "p": "/ˈnærəʊ/",
+      "m": "窄的"
+    },
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "follow a path",
+      "meaning": "沿小路走"
+    },
+    {
+      "pattern": "a career path",
+      "meaning": "职业发展道路"
+    },
+    {
+      "pattern": "a flight path",
+      "meaning": "飞行路线"
+    },
+    {
+      "pattern": "a path to success",
+      "meaning": "通往成功的道路"
+    },
+    {
+      "pattern": "clear a path",
+      "meaning": "清出一条路"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Follow this {{w}} and you will reach the lake.",
+      "cn": "沿这条小路走就能到湖边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was too narrow for a car.",
+      "cn": "这条路太窄，车开不进去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading opened a new {{w}} for her.",
+      "cn": "阅读为她打开了一条新路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Leaves covered the {{w}} through the woods.",
+      "cn": "落叶盖住了穿过林子的小路。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "path 复数是 paths",
+      "text": "不是 pathes。",
+      "wrong": "two pathes",
+      "right": "two paths"
+    },
+    {
+      "tip": "a path to + 名词",
+      "text": "不接动词。",
+      "wrong": "a path to succeed",
+      "right": "a path to success"
+    },
+    {
+      "tip": "车走 road，人走 path",
+      "text": "别混。",
+      "wrong": "a car drove along the path",
+      "right": "the road"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "path",
+        "小路",
+        "a narrow path"
+      ],
+      [
+        "road",
+        "公路",
+        "a busy road"
+      ],
+      [
+        "track",
+        "小径",
+        "a muddy track"
+      ],
+      [
+        "route",
+        "路线",
+        "the shortest route"
+      ],
+      [
+        "way",
+        "路；方式",
+        "the way home"
+      ]
+    ],
+    "chant": "人走 path，车走 road，送货走 route。"
+  },
+  "fills": [
+    {
+      "sentence": "Follow this ___ and you will reach the lake.",
+      "answer": "path",
+      "hint": "小路"
+    },
+    {
+      "sentence": "The ___ was too narrow for a car.",
+      "answer": "path",
+      "hint": "小路"
+    },
+    {
+      "sentence": "Reading opened a new ___ for her.",
+      "answer": "path",
+      "hint": "道路"
+    },
+    {
+      "sentence": "Leaves covered the ___ through the woods.",
+      "answer": "path",
+      "hint": "小路"
+    },
+    {
+      "sentence": "They cleared a ___ across the field.",
+      "answer": "path",
+      "hint": "小路"
+    }
+  ],
+  "review": [
+    "复述林间土路的画面",
+    "a path to + 名词",
+    "复数 paths",
+    "与 road 区别"
+  ],
+  "writeSample": "Follow this {{w}} and you will reach the lake."
+}

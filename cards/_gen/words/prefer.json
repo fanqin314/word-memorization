@@ -1,0 +1,210 @@
+{
+  "word": "prefer",
+  "ipaUK": "prɪˈfɜː",
+  "ipaUS": "prɪˈfɝː",
+  "pos": "v.",
+  "gloss": "更喜欢 · 宁愿",
+  "skin": {
+    "name": "更喜欢",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "prefer < 拉丁 prae（在前）+ ferre（拿）",
+    "origin": "把这一样拿到前面",
+    "sense": "两样里更想要这个"
+  },
+  "scene": {
+    "main": "桌上摆着一块蛋糕和一碗水果，她伸手直接去够那碗水果——两样都在眼前，手却伸向了更想要的那个",
+    "sub": "prefer A to B；过去式 preferred",
+    "template": "prefer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "prefer",
+      "p": "/prɪˈfɜː/",
+      "m": "更喜欢"
+    },
+    {
+      "pos": "n.",
+      "w": "preference",
+      "p": "/ˈprefrəns/",
+      "m": "偏好"
+    },
+    {
+      "pos": "adj.",
+      "w": "preferable",
+      "p": "/ˈprefrəbl/",
+      "m": "更好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "preferably",
+      "p": "/ˈprefrəbli/",
+      "m": "最好；宁可"
+    },
+    {
+      "pos": "v.",
+      "w": "choose",
+      "p": "/tʃuːz/",
+      "m": "选择"
+    },
+    {
+      "pos": "v.",
+      "w": "like",
+      "p": "/laɪk/",
+      "m": "喜欢"
+    },
+    {
+      "pos": "adj.",
+      "w": "favourite",
+      "p": "/ˈfeɪvərɪt/",
+      "m": "最爱的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "prefer A to B",
+      "meaning": "比起 B 更喜欢 A"
+    },
+    {
+      "pattern": "prefer to do",
+      "meaning": "更愿意做"
+    },
+    {
+      "pattern": "would prefer",
+      "meaning": "宁愿；更想"
+    },
+    {
+      "pattern": "prefer doing",
+      "meaning": "更喜欢做"
+    },
+    {
+      "pattern": "prefer tea to coffee",
+      "meaning": "更喜欢茶而不是咖啡"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} tea to coffee.",
+      "cn": "比起咖啡我更喜欢茶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s to walk rather than take the bus.",
+      "cn": "她宁愿走路也不坐车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Most students {{w}} studying in the morning.",
+      "cn": "多数学生更喜欢早上学习。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Would you {{w}} to stay or leave?",
+      "cn": "你更想留下还是走？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "prefer A to B",
+      "text": "不用 than。",
+      "wrong": "I prefer tea than coffee",
+      "right": "I prefer tea to coffee"
+    },
+    {
+      "tip": "过去式 preferred",
+      "text": "双写 r。",
+      "wrong": "prefered",
+      "right": "preferred"
+    },
+    {
+      "tip": "prefer to do 或 doing",
+      "text": "不用 prefer do。",
+      "wrong": "I prefer go home",
+      "right": "I prefer to go home"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "prefer",
+        "更喜欢",
+        "prefer tea to coffee"
+      ],
+      [
+        "like",
+        "喜欢",
+        "like tea"
+      ],
+      [
+        "would rather",
+        "宁愿",
+        "would rather walk"
+      ],
+      [
+        "preference",
+        "偏好",
+        "a personal preference"
+      ],
+      [
+        "preferable",
+        "更好的",
+        "a preferable choice"
+      ]
+    ],
+    "chant": "更喜欢 prefer，用 to 不用 than。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ tea to coffee.",
+      "answer": "prefer",
+      "hint": "更喜欢"
+    },
+    {
+      "sentence": "She ___s to walk rather than take the bus.",
+      "answer": "prefer",
+      "hint": "宁愿"
+    },
+    {
+      "sentence": "Most students ___ studying in the morning.",
+      "answer": "prefer",
+      "hint": "更喜欢"
+    },
+    {
+      "sentence": "Would you ___ to stay or leave?",
+      "answer": "prefer",
+      "hint": "更想"
+    },
+    {
+      "sentence": "He ___red the quiet one.",
+      "answer": "prefer",
+      "hint": "更喜欢"
+    }
+  ],
+  "review": [
+    "复述伸手取水果碗",
+    "prefer A to B",
+    "过去式双写 r",
+    "preference 名词"
+  ],
+  "writeSample": "I {{w}} tea to coffee."
+}

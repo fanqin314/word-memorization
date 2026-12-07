@@ -1,0 +1,210 @@
+{
+  "word": "rule",
+  "ipaUK": "ruːl",
+  "ipaUS": "ruːl",
+  "pos": "n.",
+  "gloss": "规则 · 规定 · 统治",
+  "skin": {
+    "name": "规则 · 统治",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "rule < 拉丁 regula（直尺）",
+    "origin": "拿尺子量出来的线",
+    "sense": "规定、也指统治"
+  },
+  "scene": {
+    "main": "泳池边一排孩子站成一列，教练蹲下来比划着手势讲怎么下水，谁都不许先动——写在纸上、人人都得照着来的那几条",
+    "sub": "as a rule 是\"通常\"",
+    "template": "rule",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "规则；统治"
+    },
+    {
+      "pos": "v.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "统治；裁定"
+    },
+    {
+      "pos": "n.",
+      "w": "ruler",
+      "p": "/ˈruːlə/",
+      "m": "尺子；统治者"
+    },
+    {
+      "pos": "n.",
+      "w": "ruling",
+      "p": "/ˈruːlɪŋ/",
+      "m": "裁决"
+    },
+    {
+      "pos": "n.",
+      "w": "regulation",
+      "p": "/ˌreɡjuˈleɪʃn/",
+      "m": "规章"
+    },
+    {
+      "pos": "v.",
+      "w": "follow",
+      "p": "/ˈfɒləʊ/",
+      "m": "遵守"
+    },
+    {
+      "pos": "v.",
+      "w": "obey",
+      "p": "/əˈbeɪ/",
+      "m": "服从"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "follow the rules",
+      "meaning": "遵守规则"
+    },
+    {
+      "pattern": "break a rule",
+      "meaning": "违反规定"
+    },
+    {
+      "pattern": "as a rule",
+      "meaning": "通常"
+    },
+    {
+      "pattern": "rule out",
+      "meaning": "排除"
+    },
+    {
+      "pattern": "the rules of the game",
+      "meaning": "游戏规则"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everyone must follow the {{w}}s here.",
+      "cn": "这里人人都要守规矩。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "As a {{w}}, he arrives before eight.",
+      "cn": "他通常八点前到。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We cannot {{w}} out that possibility.",
+      "cn": "我们不能排除那种可能。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The king {{w}}d the country for fifty years.",
+      "cn": "这位国王统治国家五十年。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "遵守规则 follow the rules",
+      "text": "常用复数。",
+      "wrong": "follow the rule 更常说 rules",
+      "right": "the rules"
+    },
+    {
+      "tip": "排除是 rule out",
+      "text": "不是 rule off。",
+      "wrong": "rule off",
+      "right": "rule out"
+    },
+    {
+      "tip": "尺子与统治者都是 ruler",
+      "text": "看语境。",
+      "wrong": "a ruler 只指\"尺子\"",
+      "right": "a ruler 也可指\"统治者\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "rule",
+        "规则",
+        "follow the rules"
+      ],
+      [
+        "regulation",
+        "规章",
+        "safety regulations"
+      ],
+      [
+        "ruler",
+        "尺子；统治者",
+        "a long ruler"
+      ],
+      [
+        "rule out",
+        "排除",
+        "rule out a cause"
+      ],
+      [
+        "as a rule",
+        "通常",
+        "as a rule, he is late"
+      ]
+    ],
+    "chant": "规则 rule，规章 regulation，尺子 ruler。"
+  },
+  "fills": [
+    {
+      "sentence": "Everyone must follow the ___s here.",
+      "answer": "rule",
+      "hint": "规则"
+    },
+    {
+      "sentence": "As a ___, he arrives before eight.",
+      "answer": "rule",
+      "hint": "通常"
+    },
+    {
+      "sentence": "We cannot ___ out that possibility.",
+      "answer": "rule",
+      "hint": "排除"
+    },
+    {
+      "sentence": "The king ___d the country for fifty years.",
+      "answer": "rule",
+      "hint": "统治"
+    },
+    {
+      "sentence": "That is against the ___s of the game.",
+      "answer": "rule",
+      "hint": "规则"
+    }
+  ],
+  "review": [
+    "复述泳池边列队的画面",
+    "as a rule 通常",
+    "rule out 排除",
+    "ruler 两义"
+  ],
+  "writeSample": "Everyone must follow the {{w}}s here."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "quarter",
+  "ipaUK": "ˈkwɔːtə",
+  "ipaUS": "ˈkwɔːrtər",
+  "pos": "n.",
+  "gloss": "四分之一 · 一刻钟",
+  "skin": {
+    "name": "四分之一 · 一刻钟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "quarter < 拉丁 quartus（第四）",
+    "origin": "一整个切成四份",
+    "sense": "一刻钟、一季度都是它"
+  },
+  "scene": {
+    "main": "烤好的派被切成四份，一份已经被舀出来放在小盘上，剩下的三份还留在烤盘里——一整个平均分四份，其中的那一份",
+    "sub": "a quarter of an hour 是一刻钟",
+    "template": "quarter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "quarter",
+      "p": "/ˈkwɔːtə/",
+      "m": "四分之一；季度"
+    },
+    {
+      "pos": "adj.",
+      "w": "quarterly",
+      "p": "/ˈkwɔːtəli/",
+      "m": "季度的"
+    },
+    {
+      "pos": "n.",
+      "w": "half",
+      "p": "/hɑːf/",
+      "m": "一半"
+    },
+    {
+      "pos": "n.",
+      "w": "third",
+      "p": "/θɜːd/",
+      "m": "三分之一"
+    },
+    {
+      "pos": "n.",
+      "w": "fourth",
+      "p": "/fɔːθ/",
+      "m": "第四；四分之一"
+    },
+    {
+      "pos": "n.",
+      "w": "season",
+      "p": "/ˈsiːzn/",
+      "m": "季节"
+    },
+    {
+      "pos": "n.",
+      "w": "district",
+      "p": "/ˈdɪstrɪkt/",
+      "m": "区域"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a quarter of",
+      "meaning": "…的四分之一"
+    },
+    {
+      "pattern": "a quarter of an hour",
+      "meaning": "一刻钟"
+    },
+    {
+      "pattern": "the first quarter",
+      "meaning": "第一季度"
+    },
+    {
+      "pattern": "the historic quarter",
+      "meaning": "历史街区"
+    },
+    {
+      "pattern": "three quarters",
+      "meaning": "四分之三"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It takes a {{w}} of an hour to walk there.",
+      "cn": "走过去要一刻钟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of the class was absent.",
+      "cn": "班里四分之一的人缺席。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Sales rose in the second {{w}}.",
+      "cn": "第二季度销量上升。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They live in the old {{w}} of the city.",
+      "cn": "他们住在老城区。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "四分之一 a quarter of",
+      "text": "不加 s。",
+      "wrong": "a quarters of the class",
+      "right": "a quarter of the class"
+    },
+    {
+      "tip": "三刻钟 three quarters",
+      "text": "复数加 s。",
+      "wrong": "three quarter of an hour",
+      "right": "three quarters of an hour"
+    },
+    {
+      "tip": "也指季度",
+      "text": "first quarter。",
+      "wrong": "the first quarter 表\"分数\"",
+      "right": "the first quarter 表\"季度\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "quarter",
+        "四分之一",
+        "a quarter of it"
+      ],
+      [
+        "half",
+        "一半",
+        "half of it"
+      ],
+      [
+        "third",
+        "三分之一",
+        "a third of it"
+      ],
+      [
+        "quarter (time)",
+        "一刻钟",
+        "a quarter past two"
+      ],
+      [
+        "quarterly",
+        "季度的",
+        "a quarterly report"
+      ]
+    ],
+    "chant": "四分之一 quarter，一半 half，季度也 quarter。"
+  },
+  "fills": [
+    {
+      "sentence": "It takes a ___ of an hour to walk there.",
+      "answer": "quarter",
+      "hint": "一刻钟"
+    },
+    {
+      "sentence": "A ___ of the class was absent.",
+      "answer": "quarter",
+      "hint": "四分之一"
+    },
+    {
+      "sentence": "Sales rose in the second ___.",
+      "answer": "quarter",
+      "hint": "季度"
+    },
+    {
+      "sentence": "They live in the old ___ of the city.",
+      "answer": "quarter",
+      "hint": "街区"
+    },
+    {
+      "sentence": "Three ___s of the land is forest.",
+      "answer": "quarter",
+      "hint": "四分之一"
+    }
+  ],
+  "review": [
+    "复述派切四份的画面",
+    "a quarter of an hour",
+    "three quarters",
+    "也指季度"
+  ],
+  "writeSample": "It takes a {{w}} of an hour to walk there."
+}

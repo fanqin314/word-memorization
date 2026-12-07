@@ -1,0 +1,210 @@
+{
+  "word": "painter",
+  "ipaUK": "ˈpeɪntə",
+  "ipaUS": "ˈpeɪntər",
+  "pos": "n.",
+  "gloss": "画家 · 油漆工",
+  "skin": {
+    "name": "画家 · 油漆工",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "painter < paint（画、涂）+ -er（人）",
+    "origin": "拿颜料往面上涂的人",
+    "sense": "靠一支笔吃饭"
+  },
+  "scene": {
+    "main": "她一手托着调色盘、一手把笔按在画布上，画里是橙色的果子——靠画笔吃饭的人，就是它",
+    "sub": "画家，刷墙的也叫 painter",
+    "template": "painter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "painter",
+      "p": "/ˈpeɪntə/",
+      "m": "画家；油漆工"
+    },
+    {
+      "pos": "v.",
+      "w": "paint",
+      "p": "/peɪnt/",
+      "m": "画；油漆"
+    },
+    {
+      "pos": "n.",
+      "w": "paint",
+      "p": "/peɪnt/",
+      "m": "颜料；油漆"
+    },
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "画作；绘画"
+    },
+    {
+      "pos": "n.",
+      "w": "artist",
+      "p": "/ˈɑːtɪst/",
+      "m": "艺术家"
+    },
+    {
+      "pos": "n.",
+      "w": "drawing",
+      "p": "/ˈdrɔːɪŋ/",
+      "m": "素描"
+    },
+    {
+      "pos": "n.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "画笔；刷子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a landscape painter",
+      "meaning": "风景画家"
+    },
+    {
+      "pattern": "a portrait painter",
+      "meaning": "肖像画家"
+    },
+    {
+      "pattern": "a house painter",
+      "meaning": "房屋油漆工"
+    },
+    {
+      "pattern": "a famous painter",
+      "meaning": "名画家"
+    },
+    {
+      "pattern": "a talented painter",
+      "meaning": "有天赋的画家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} mixed two colours on his palette.",
+      "cn": "那位画家在调色盘上把两种颜色调在一起。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wants to be a {{w}} when she grows up.",
+      "cn": "她长大后想当画家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} notices what others pass by.",
+      "cn": "好的画家能看见别人路过的东西。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} spent a month on one small canvas.",
+      "cn": "这位画家在一张小画布上花了一个月。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "painter 可数",
+      "text": "复数 painters。",
+      "wrong": "much painter",
+      "right": "many painters"
+    },
+    {
+      "tip": "painting 是画作",
+      "text": "画家是 painter。",
+      "wrong": "He is a painting.",
+      "right": "He is a painter."
+    },
+    {
+      "tip": "paint 是动词",
+      "text": "\"画画\"说 paint a picture。",
+      "wrong": "painter a picture",
+      "right": "paint a picture"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "painter",
+        "画家；油漆工",
+        "a portrait painter"
+      ],
+      [
+        "artist",
+        "艺术家",
+        "a street artist"
+      ],
+      [
+        "painting",
+        "画作",
+        "an oil painting"
+      ],
+      [
+        "drawing",
+        "素描",
+        "a pencil drawing"
+      ],
+      [
+        "brush",
+        "画笔",
+        "a wide brush"
+      ]
+    ],
+    "chant": "画画的 painter，画出的 painting，手里的 brush。"
+  },
+  "fills": [
+    {
+      "sentence": "She wants to be a ___ when she grows up.",
+      "answer": "painter",
+      "hint": "画家"
+    },
+    {
+      "sentence": "The ___ mixed two colours on his palette.",
+      "answer": "painter",
+      "hint": "画家"
+    },
+    {
+      "sentence": "A house ___ came to fix the wall.",
+      "answer": "painter",
+      "hint": "油漆工"
+    },
+    {
+      "sentence": "The ___ spent a month on one small canvas.",
+      "answer": "painter",
+      "hint": "画家"
+    },
+    {
+      "sentence": "A good ___ notices what others pass by.",
+      "answer": "painter",
+      "hint": "画家"
+    }
+  ],
+  "review": [
+    "复述画架前调色的画面",
+    "painter 的两层意思",
+    "painting 是画作",
+    "paint 作动词"
+  ],
+  "writeSample": "She wants to be a {{w}} when she grows up."
+}

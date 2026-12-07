@@ -1,0 +1,210 @@
+{
+  "word": "pop",
+  "ipaUK": "pɒp",
+  "ipaUS": "pɑːp",
+  "pos": "n.",
+  "gloss": "流行音乐 · 砰然",
+  "skin": {
+    "name": "流行音乐 · 砰",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "pop < popular 的缩写",
+    "origin": "街头巷尾都在唱的那种",
+    "sense": "砰一声也用它"
+  },
+  "scene": {
+    "main": "台上的人握着麦克风唱得起劲，穿红裙的女歌手扭过身，台下一片人举着手跟着摇——街头巷尾都在放的那种曲子",
+    "sub": "pop music；美式口语里 soda 也叫 pop",
+    "template": "pop",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pop",
+      "p": "/pɒp/",
+      "m": "流行音乐"
+    },
+    {
+      "pos": "v.",
+      "w": "pop",
+      "p": "/pɒp/",
+      "m": "爆开；突然出现"
+    },
+    {
+      "pos": "adj.",
+      "w": "popular",
+      "p": "/ˈpɒpjələ/",
+      "m": "流行的"
+    },
+    {
+      "pos": "n.",
+      "w": "singer",
+      "p": "/ˈsɪŋə/",
+      "m": "歌手"
+    },
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "乐队"
+    },
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "演唱会"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pop music",
+      "meaning": "流行音乐"
+    },
+    {
+      "pattern": "a pop song",
+      "meaning": "流行歌曲"
+    },
+    {
+      "pattern": "pop a balloon",
+      "meaning": "弄爆气球"
+    },
+    {
+      "pattern": "pop into a shop",
+      "meaning": "顺便进店"
+    },
+    {
+      "pattern": "pop up",
+      "meaning": "突然出现"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She listens to {{w}} music on the bus.",
+      "cn": "她在公交上听流行音乐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The balloon {{w}}ped in his hands.",
+      "cn": "气球在他手里爆了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A new café has {{w}}ped up near the station.",
+      "cn": "车站附近突然开了家新咖啡馆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will {{w}} into the shop for milk.",
+      "cn": "我顺路进店买点牛奶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "流行乐是 pop music",
+      "text": "music 不可数。",
+      "wrong": "pop musics",
+      "right": "pop music"
+    },
+    {
+      "tip": "作动词是\"爆开\"",
+      "text": "pop a balloon。",
+      "wrong": "pop 只作名词",
+      "right": "pop a balloon"
+    },
+    {
+      "tip": "美语 pop 也指汽水",
+      "text": "别与音乐混。",
+      "wrong": "a can of pop 表\"音乐\"",
+      "right": "a can of pop 表\"汽水\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pop",
+        "流行音乐",
+        "pop music"
+      ],
+      [
+        "rock",
+        "摇滚",
+        "rock music"
+      ],
+      [
+        "jazz",
+        "爵士",
+        "jazz music"
+      ],
+      [
+        "classical",
+        "古典的",
+        "classical music"
+      ],
+      [
+        "pop up",
+        "突然出现",
+        "shops pop up"
+      ]
+    ],
+    "chant": "流行 pop，摇滚 rock，爵士 jazz，古典 classical。"
+  },
+  "fills": [
+    {
+      "sentence": "She listens to ___ music on the bus.",
+      "answer": "pop",
+      "hint": "流行"
+    },
+    {
+      "sentence": "The balloon ___ped in his hands.",
+      "answer": "pop",
+      "hint": "爆"
+    },
+    {
+      "sentence": "A new cafe has ___ped up near the station.",
+      "answer": "pop",
+      "hint": "突然出现"
+    },
+    {
+      "sentence": "I will ___ into the shop for milk.",
+      "answer": "pop",
+      "hint": "顺路去"
+    },
+    {
+      "sentence": "He is a ___ singer from Shanghai.",
+      "answer": "pop",
+      "hint": "流行"
+    }
+  ],
+  "review": [
+    "复述台上唱歌的画面",
+    "pop music",
+    "作动词爆开",
+    "与 rock 并列"
+  ],
+  "writeSample": "She listens to {{w}} music on the bus."
+}

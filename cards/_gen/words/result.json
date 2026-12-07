@@ -1,0 +1,210 @@
+{
+  "word": "result",
+  "ipaUK": "rɪˈzʌlt",
+  "ipaUS": "rɪˈzʌlt",
+  "pos": "n.",
+  "gloss": "结果 · 成绩",
+  "skin": {
+    "name": "结果 · 成绩",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "result < re（回）+ saltare（跳）",
+    "origin": "事情跳回来的那一下",
+    "sense": "结局、成绩"
+  },
+  "scene": {
+    "main": "客厅地上摊着一地陶片，椅子翻倒在旁边，她站在中间低头看着，狗在门口坐着不敢进来——前面那些事跳回来的那一下",
+    "sub": "as a result 是\"因此\"",
+    "template": "result",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "result",
+      "p": "/rɪˈzʌlt/",
+      "m": "结果；成绩"
+    },
+    {
+      "pos": "v.",
+      "w": "result in",
+      "p": "/—/",
+      "m": "导致"
+    },
+    {
+      "pos": "v.",
+      "w": "result from",
+      "p": "/—/",
+      "m": "由…造成"
+    },
+    {
+      "pos": "n.",
+      "w": "effect",
+      "p": "/ɪˈfekt/",
+      "m": "效果"
+    },
+    {
+      "pos": "n.",
+      "w": "cause",
+      "p": "/kɔːz/",
+      "m": "原因"
+    },
+    {
+      "pos": "n.",
+      "w": "score",
+      "p": "/skɔː/",
+      "m": "分数"
+    },
+    {
+      "pos": "adj.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "最终的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "as a result",
+      "meaning": "因此"
+    },
+    {
+      "pattern": "result in",
+      "meaning": "导致"
+    },
+    {
+      "pattern": "result from",
+      "meaning": "由…造成"
+    },
+    {
+      "pattern": "exam results",
+      "meaning": "考试成绩"
+    },
+    {
+      "pattern": "the result of",
+      "meaning": "…的结果"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The exam {{w}}s come out next week.",
+      "cn": "考试成绩下周出。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The delay {{w}}ed from heavy snow.",
+      "cn": "延误是大雪造成的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He worked hard, and as a {{w}} he passed.",
+      "cn": "他努力了，因此通过了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new rule {{w}}ed in fewer accidents.",
+      "cn": "新规定使事故减少了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "result in 后接结果",
+      "text": "result from 后接原因。",
+      "wrong": "The delay resulted in heavy snow",
+      "right": "resulted from"
+    },
+    {
+      "tip": "因此是 as a result",
+      "text": "不加 s。",
+      "wrong": "as a results",
+      "right": "as a result"
+    },
+    {
+      "tip": "考试成绩 results",
+      "text": "常用复数。",
+      "wrong": "the exam result 更常说 results",
+      "right": "the exam results"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "result",
+        "结果",
+        "the result of it"
+      ],
+      [
+        "result in",
+        "导致",
+        "result in failure"
+      ],
+      [
+        "result from",
+        "由…造成",
+        "result from carelessness"
+      ],
+      [
+        "effect",
+        "效果",
+        "have an effect"
+      ],
+      [
+        "score",
+        "分数",
+        "a high score"
+      ]
+    ],
+    "chant": "导致 result in，起因 result from，因此 as a result。"
+  },
+  "fills": [
+    {
+      "sentence": "The exam ___s come out next week.",
+      "answer": "result",
+      "hint": "成绩"
+    },
+    {
+      "sentence": "The delay ___ed from heavy snow.",
+      "answer": "result",
+      "hint": "造成"
+    },
+    {
+      "sentence": "He worked hard, and as a ___ he passed.",
+      "answer": "result",
+      "hint": "结果"
+    },
+    {
+      "sentence": "The new rule ___ed in fewer accidents.",
+      "answer": "result",
+      "hint": "导致"
+    },
+    {
+      "sentence": "The ___ of the match surprised us.",
+      "answer": "result",
+      "hint": "结果"
+    }
+  ],
+  "review": [
+    "复述一地碎陶片的画面",
+    "result in / from",
+    "as a result",
+    "可数名词"
+  ],
+  "writeSample": "The exam {{w}}s come out next week."
+}

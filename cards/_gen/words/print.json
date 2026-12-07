@@ -1,0 +1,210 @@
+{
+  "word": "print",
+  "ipaUK": "prɪnt",
+  "ipaUS": "prɪnt",
+  "pos": "v.",
+  "gloss": "打印 · 印刷",
+  "skin": {
+    "name": "打印 · 印刷",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "print < 拉丁 premere（压）",
+    "origin": "把字压到纸上",
+    "sense": "现在也指打印"
+  },
+  "scene": {
+    "main": "他坐在桌前，桌上那台机器正一点点吐出彩色的照片，纸边还带着温度——把屏幕上的东西压到纸上的动作",
+    "sub": "print out 是打印出来",
+    "template": "print",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "print",
+      "p": "/prɪnt/",
+      "m": "打印；印刷"
+    },
+    {
+      "pos": "n.",
+      "w": "print",
+      "p": "/prɪnt/",
+      "m": "印刷字体；印痕"
+    },
+    {
+      "pos": "n.",
+      "w": "printer",
+      "p": "/ˈprɪntə/",
+      "m": "打印机"
+    },
+    {
+      "pos": "n.",
+      "w": "printing",
+      "p": "/ˈprɪntɪŋ/",
+      "m": "印刷"
+    },
+    {
+      "pos": "v.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "复印"
+    },
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "纸"
+    },
+    {
+      "pos": "adj.",
+      "w": "printed",
+      "p": "/ˈprɪntɪd/",
+      "m": "印好的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "print a document",
+      "meaning": "打印文件"
+    },
+    {
+      "pattern": "small print",
+      "meaning": "小号字；细则"
+    },
+    {
+      "pattern": "in print",
+      "meaning": "仍在出版"
+    },
+    {
+      "pattern": "out of print",
+      "meaning": "已绝版"
+    },
+    {
+      "pattern": "print out",
+      "meaning": "打印出来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} two copies for me?",
+      "cn": "你能给我打印两份吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The book is still in {{w}} after fifty years.",
+      "cn": "这本书五十年后仍在出版。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Read the small {{w}} before you sign.",
+      "cn": "签字前先看小字条款。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed out the letter and filed it.",
+      "cn": "他把信打印出来归档了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"打印出来\"说 print out",
+      "text": "也可 print sth out。",
+      "wrong": "print out the file 更常说",
+      "right": "print the file out"
+    },
+    {
+      "tip": "out of print 是\"绝版\"",
+      "text": "不是\"打印不出\"。",
+      "wrong": "The printer is out of print",
+      "right": "The book is out of print"
+    },
+    {
+      "tip": "printer 是打印机",
+      "text": "也可指印刷工。",
+      "wrong": "a printer 表\"印刷工\"",
+      "right": "a printer 表\"打印机\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "print",
+        "打印",
+        "print a file"
+      ],
+      [
+        "print out",
+        "打印出来",
+        "print it out"
+      ],
+      [
+        "copy",
+        "复印",
+        "copy the page"
+      ],
+      [
+        "printer",
+        "打印机",
+        "a colour printer"
+      ],
+      [
+        "in print",
+        "在出版",
+        "still in print"
+      ]
+    ],
+    "chant": "打印 print，打印出来 print out，绝版 out of print。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you ___ two copies for me?",
+      "answer": "print",
+      "hint": "打印"
+    },
+    {
+      "sentence": "The book is still in ___ after fifty years.",
+      "answer": "print",
+      "hint": "出版"
+    },
+    {
+      "sentence": "Read the small ___ before you sign.",
+      "answer": "print",
+      "hint": "小字"
+    },
+    {
+      "sentence": "He ___ed out the letter and filed it.",
+      "answer": "print",
+      "hint": "打印"
+    },
+    {
+      "sentence": "The ___er is out of paper.",
+      "answer": "print",
+      "hint": "打印"
+    }
+  ],
+  "review": [
+    "复述吐照片的画面",
+    "print out",
+    "in/out of print",
+    "printer 是机器"
+  ],
+  "writeSample": "Could you {{w}} two copies for me?"
+}

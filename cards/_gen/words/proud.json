@@ -1,0 +1,210 @@
+{
+  "word": "proud",
+  "ipaUK": "praʊd",
+  "ipaUS": "praʊd",
+  "pos": "adj.",
+  "gloss": "自豪的 · 骄傲的",
+  "skin": {
+    "name": "自豪的 · 骄傲的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "proud < 古法语 prud（勇敢、可敬）",
+    "origin": "挺直腰板的那种感觉",
+    "sense": "为孩子、为成绩"
+  },
+  "scene": {
+    "main": "父亲一只手搭在孩子肩上，两人对着桌上的点心笑，眼睛都亮着——心里那口气挺起来、觉得值了的感觉",
+    "sub": "be proud of 是\"为…自豪\"",
+    "template": "proud",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "proud",
+      "p": "/praʊd/",
+      "m": "自豪的"
+    },
+    {
+      "pos": "n.",
+      "w": "pride",
+      "p": "/praɪd/",
+      "m": "自豪；自尊"
+    },
+    {
+      "pos": "adv.",
+      "w": "proudly",
+      "p": "/ˈpraʊdli/",
+      "m": "自豪地"
+    },
+    {
+      "pos": "adj.",
+      "w": "ashamed",
+      "p": "/əˈʃeɪmd/",
+      "m": "羞愧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pleased",
+      "p": "/pliːzd/",
+      "m": "高兴的"
+    },
+    {
+      "pos": "n.",
+      "w": "honour",
+      "p": "/ˈɒnə/",
+      "m": "荣誉"
+    },
+    {
+      "pos": "v.",
+      "w": "admire",
+      "p": "/ədˈmaɪə/",
+      "m": "钦佩"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be proud of",
+      "meaning": "为…自豪"
+    },
+    {
+      "pattern": "proud to be",
+      "meaning": "以身为…而自豪"
+    },
+    {
+      "pattern": "make someone proud",
+      "meaning": "让某人自豪"
+    },
+    {
+      "pattern": "too proud to ask",
+      "meaning": "太好面子不肯问"
+    },
+    {
+      "pattern": "a proud moment",
+      "meaning": "自豪的时刻"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "His parents are {{w}} of his progress.",
+      "cn": "他父母为他的进步感到自豪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} to be part of this team.",
+      "cn": "我为能成为这支队伍的一员而自豪。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was too {{w}} to ask for help.",
+      "cn": "她太好面子，不肯求助。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The whole town felt {{w}} of the young doctor.",
+      "cn": "全镇都为这位年轻医生感到骄傲。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"为…自豪\"用 of",
+      "text": "不用 for。",
+      "wrong": "proud for you",
+      "right": "proud of you"
+    },
+    {
+      "tip": "名词是 pride",
+      "text": "不是 proudness。",
+      "wrong": "proudness",
+      "right": "pride"
+    },
+    {
+      "tip": "副词 proudly",
+      "text": "别用形容词。",
+      "wrong": "He smiled proud.",
+      "right": "He smiled proudly."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "proud",
+        "自豪的",
+        "proud of you"
+      ],
+      [
+        "pride",
+        "自豪（名词）",
+        "take pride in"
+      ],
+      [
+        "pleased",
+        "高兴的",
+        "pleased with"
+      ],
+      [
+        "ashamed",
+        "羞愧的",
+        "ashamed of"
+      ],
+      [
+        "proudly",
+        "自豪地",
+        "smile proudly"
+      ]
+    ],
+    "chant": "自豪 proud，名词 pride，副词 proudly。"
+  },
+  "fills": [
+    {
+      "sentence": "His parents are ___ of his progress.",
+      "answer": "proud",
+      "hint": "自豪"
+    },
+    {
+      "sentence": "I am ___ to be part of this team.",
+      "answer": "proud",
+      "hint": "自豪"
+    },
+    {
+      "sentence": "She was too ___ to ask for help.",
+      "answer": "proud",
+      "hint": "好面子"
+    },
+    {
+      "sentence": "The whole town felt ___ of him.",
+      "answer": "proud",
+      "hint": "骄傲"
+    },
+    {
+      "sentence": "He smiled ___ly at his son.",
+      "answer": "proud",
+      "hint": "自豪"
+    }
+  ],
+  "review": [
+    "复述父子合影的画面",
+    "proud of",
+    "名词 pride",
+    "可带贬义"
+  ],
+  "writeSample": "His parents are {{w}} of his progress."
+}

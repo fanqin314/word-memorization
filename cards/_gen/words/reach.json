@@ -1,0 +1,210 @@
+{
+  "word": "reach",
+  "ipaUK": "riːtʃ",
+  "ipaUS": "riːtʃ",
+  "pos": "v.",
+  "gloss": "到达 · 伸手够到",
+  "skin": {
+    "name": "到达 · 够到",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "reach < 古英语 ræcan（伸手够）",
+    "origin": "手伸长去够到",
+    "sense": "到了、够着了"
+  },
+  "scene": {
+    "main": "两个人背着大包站在山顶的岩壁上，一个人抬手遮着光往远处看，山一层压着一层——走了这么久，终于到了那个地方",
+    "sub": "reach 后直接接地点，不加 at",
+    "template": "reach",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "reach",
+      "p": "/riːtʃ/",
+      "m": "到达；够到"
+    },
+    {
+      "pos": "n.",
+      "w": "reach",
+      "p": "/riːtʃ/",
+      "m": "可及范围"
+    },
+    {
+      "pos": "adj.",
+      "w": "reachable",
+      "p": "/ˈriːtʃəbl/",
+      "m": "可到达的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unreachable",
+      "p": "/ʌnˈriːtʃəbl/",
+      "m": "够不到的"
+    },
+    {
+      "pos": "v.",
+      "w": "arrive",
+      "p": "/əˈraɪv/",
+      "m": "到达"
+    },
+    {
+      "pos": "v.",
+      "w": "arrive at",
+      "p": "/—/",
+      "m": "抵达（小地方）"
+    },
+    {
+      "pos": "n.",
+      "w": "destination",
+      "p": "/ˌdestɪˈneɪʃn/",
+      "m": "目的地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "reach a destination",
+      "meaning": "到达目的地"
+    },
+    {
+      "pattern": "reach an agreement",
+      "meaning": "达成协议"
+    },
+    {
+      "pattern": "reach for something",
+      "meaning": "伸手拿某物"
+    },
+    {
+      "pattern": "out of reach",
+      "meaning": "够不着"
+    },
+    {
+      "pattern": "within reach",
+      "meaning": "够得着"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We {{w}}ed the top before noon.",
+      "cn": "我们中午前到了山顶。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed for the book on the shelf.",
+      "cn": "她伸手去够架子上的书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The two sides {{w}}ed an agreement at last.",
+      "cn": "双方最终达成了协议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Keep medicine out of children’s {{w}}.",
+      "cn": "把药放在孩子够不到的地方。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "reach 后不加 at",
+      "text": "reach the station。",
+      "wrong": "reach at the station",
+      "right": "reach the station"
+    },
+    {
+      "tip": "arrive 要加 at 或 in",
+      "text": "reach 不加。",
+      "wrong": "arrive the station",
+      "right": "arrive at the station"
+    },
+    {
+      "tip": "够不着 out of reach",
+      "text": "固定搭配。",
+      "wrong": "out of reaching",
+      "right": "out of reach"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "reach",
+        "到达（及物）",
+        "reach the top"
+      ],
+      [
+        "arrive at",
+        "到达（小地方）",
+        "arrive at the station"
+      ],
+      [
+        "arrive in",
+        "到达（大地方）",
+        "arrive in Beijing"
+      ],
+      [
+        "get to",
+        "到达（口语）",
+        "get to school"
+      ],
+      [
+        "out of reach",
+        "够不着",
+        "keep it out of reach"
+      ]
+    ],
+    "chant": "reach 直接接地点，arrive 要加 at 或 in。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ed the top before noon.",
+      "answer": "reach",
+      "hint": "到达"
+    },
+    {
+      "sentence": "She ___ed for the book on the shelf.",
+      "answer": "reach",
+      "hint": "够"
+    },
+    {
+      "sentence": "The two sides ___ed an agreement at last.",
+      "answer": "reach",
+      "hint": "达成"
+    },
+    {
+      "sentence": "Keep medicine out of children’s ___.",
+      "answer": "reach",
+      "hint": "够到"
+    },
+    {
+      "sentence": "He ___ed the station in ten minutes.",
+      "answer": "reach",
+      "hint": "到达"
+    }
+  ],
+  "review": [
+    "复述山顶望远的画面",
+    "reach 后不加介词",
+    "与 arrive 分工",
+    "out of reach"
+  ],
+  "writeSample": "We {{w}}ed the top before noon."
+}

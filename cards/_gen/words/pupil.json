@@ -1,0 +1,210 @@
+{
+  "word": "pupil",
+  "ipaUK": "ˈpjuːpɪl",
+  "ipaUS": "ˈpjuːpɪl",
+  "pos": "n.",
+  "gloss": "小学生 · 瞳孔",
+  "skin": {
+    "name": "小学生 · 瞳孔",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "pupil < 拉丁 pupilla（小女孩、瞳孔）",
+    "origin": "被人看着长大的小孩",
+    "sense": "小学生；也是眼里的瞳"
+  },
+  "scene": {
+    "main": "教室窗边，老师抬手讲着什么，课桌后一个小男孩把手臂举得老高，等着被叫到——还在念小学的那个孩子",
+    "sub": "大学生是 student",
+    "template": "pupil",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pupil",
+      "p": "/ˈpjuːpɪl/",
+      "m": "小学生；瞳孔"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    },
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə/",
+      "m": "老师"
+    },
+    {
+      "pos": "n.",
+      "w": "classmate",
+      "p": "/ˈklɑːsmeɪt/",
+      "m": "同学"
+    },
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    },
+    {
+      "pos": "n.",
+      "w": "primary",
+      "p": "/ˈpraɪməri/",
+      "m": "初级的；小学的"
+    },
+    {
+      "pos": "n.",
+      "w": "eye",
+      "p": "/aɪ/",
+      "m": "眼睛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a primary school pupil",
+      "meaning": "小学生"
+    },
+    {
+      "pattern": "a former pupil",
+      "meaning": "昔日学生；校友"
+    },
+    {
+      "pattern": "dilated pupils",
+      "meaning": "放大的瞳孔"
+    },
+    {
+      "pattern": "pupils and teachers",
+      "meaning": "师生"
+    },
+    {
+      "pattern": "a bright pupil",
+      "meaning": "聪明的学生"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "There are forty {{w}}s in that class.",
+      "cn": "那个班有四十个学生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was a {{w}} at this school ten years ago.",
+      "cn": "十年前她在这所学校念书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Teachers should treat every {{w}} fairly.",
+      "cn": "老师应公平对待每个学生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The doctor checked his {{w}}s with a light.",
+      "cn": "医生用灯检查了他的瞳孔。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "pupil 多指中小学生",
+      "text": "大学生是 student。",
+      "wrong": "a university pupil",
+      "right": "a university student"
+    },
+    {
+      "tip": "复数 pupils",
+      "text": "直接加 s。",
+      "wrong": "pupiles",
+      "right": "pupils"
+    },
+    {
+      "tip": "也指瞳孔",
+      "text": "看语境。",
+      "wrong": "the pupils of the eye 表\"学生\"",
+      "right": "the pupils of the eye 指\"瞳孔\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pupil",
+        "小学生",
+        "a primary school pupil"
+      ],
+      [
+        "student",
+        "学生",
+        "a college student"
+      ],
+      [
+        "classmate",
+        "同学",
+        "my classmate"
+      ],
+      [
+        "teacher",
+        "老师",
+        "an English teacher"
+      ],
+      [
+        "school",
+        "学校",
+        "go to school"
+      ]
+    ],
+    "chant": "小学 pupil，大学 student，同班 classmate。"
+  },
+  "fills": [
+    {
+      "sentence": "There are forty ___s in that class.",
+      "answer": "pupil",
+      "hint": "学生"
+    },
+    {
+      "sentence": "She was a ___ at this school ten years ago.",
+      "answer": "pupil",
+      "hint": "学生"
+    },
+    {
+      "sentence": "Teachers should treat every ___ fairly.",
+      "answer": "pupil",
+      "hint": "学生"
+    },
+    {
+      "sentence": "The doctor checked his ___s with a light.",
+      "answer": "pupil",
+      "hint": "瞳孔"
+    },
+    {
+      "sentence": "Every ___ wore a white shirt.",
+      "answer": "pupil",
+      "hint": "学生"
+    }
+  ],
+  "review": [
+    "复述举手等叫的画面",
+    "与 student 区别",
+    "也指瞳孔",
+    "复数 pupils"
+  ],
+  "writeSample": "There are forty {{w}}s in that class."
+}

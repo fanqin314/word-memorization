@@ -1,0 +1,210 @@
+{
+  "word": "palace",
+  "ipaUK": "ˈpæləs",
+  "ipaUS": "ˈpæləs",
+  "pos": "n.",
+  "gloss": "宫殿 · 王宫",
+  "skin": {
+    "name": "宫殿",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "palace < 拉丁 palatium（帕拉蒂诺山）",
+    "origin": "罗马皇帝山上那座大宅",
+    "sense": "国王住的那种房子"
+  },
+  "scene": {
+    "main": "她披着蓝白斗篷站在白石栏后，脚下是层层花园和柏树，远处一片屋顶——国王住的那种大宅子",
+    "sub": "不是普通房子，是王宫",
+    "template": "palace",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "palace",
+      "p": "/ˈpæləs/",
+      "m": "宫殿；王宫"
+    },
+    {
+      "pos": "adj.",
+      "w": "palatial",
+      "p": "/pəˈleɪʃl/",
+      "m": "宫殿般的"
+    },
+    {
+      "pos": "n.",
+      "w": "castle",
+      "p": "/ˈkɑːsl/",
+      "m": "城堡"
+    },
+    {
+      "pos": "n.",
+      "w": "palace gardens",
+      "p": "/—/",
+      "m": "宫殿庭园"
+    },
+    {
+      "pos": "n.",
+      "w": "throne",
+      "p": "/θrəʊn/",
+      "m": "王座"
+    },
+    {
+      "pos": "n.",
+      "w": "kingdom",
+      "p": "/ˈkɪŋdəm/",
+      "m": "王国"
+    },
+    {
+      "pos": "n.",
+      "w": "mansion",
+      "p": "/ˈmænʃn/",
+      "m": "豪宅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the royal palace",
+      "meaning": "王宫"
+    },
+    {
+      "pattern": "the presidential palace",
+      "meaning": "总统府"
+    },
+    {
+      "pattern": "palace grounds",
+      "meaning": "宫殿庭园"
+    },
+    {
+      "pattern": "a palace gate",
+      "meaning": "宫门"
+    },
+    {
+      "pattern": "visit a palace",
+      "meaning": "参观宫殿"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The old {{w}} stands beside the river.",
+      "cn": "那座旧宫殿就在河边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Tourists queue for hours to enter the {{w}}.",
+      "cn": "游客排队几小时就为进宫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} was built more than five hundred years ago.",
+      "cn": "这座宫殿建于五百多年前。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked through the {{w}} gardens at sunset.",
+      "cn": "日落时他们走过宫殿花园。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "palace 可数",
+      "text": "说 a palace。",
+      "wrong": "a palaces",
+      "right": "a palace"
+    },
+    {
+      "tip": "castle 是有防御的城堡",
+      "text": "palace 是住的宫殿。",
+      "wrong": "They lived in a palace 指城堡",
+      "right": "castle"
+    },
+    {
+      "tip": "palatial 是形容词",
+      "text": "\"宫殿般的\"。",
+      "wrong": "a palace house",
+      "right": "a palatial house"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "palace",
+        "宫殿",
+        "the royal palace"
+      ],
+      [
+        "castle",
+        "城堡",
+        "a stone castle"
+      ],
+      [
+        "mansion",
+        "豪宅",
+        "a country mansion"
+      ],
+      [
+        "throne",
+        "王座",
+        "sit on the throne"
+      ],
+      [
+        "kingdom",
+        "王国",
+        "a rich kingdom"
+      ]
+    ],
+    "chant": "国王住的 palace，打仗守的 castle，有钱人住的 mansion。"
+  },
+  "fills": [
+    {
+      "sentence": "The old ___ stands beside the river.",
+      "answer": "palace",
+      "hint": "宫殿"
+    },
+    {
+      "sentence": "Tourists queue to enter the ___.",
+      "answer": "palace",
+      "hint": "宫殿"
+    },
+    {
+      "sentence": "They walked through the ___ gardens.",
+      "answer": "palace",
+      "hint": "宫殿"
+    },
+    {
+      "sentence": "The ___ was built five hundred years ago.",
+      "answer": "palace",
+      "hint": "宫殿"
+    },
+    {
+      "sentence": "Guards stand at the ___ gate.",
+      "answer": "palace",
+      "hint": "宫门"
+    }
+  ],
+  "review": [
+    "复述石栏花园的画面",
+    "palace 与 castle 区别",
+    "palatial 是形容词",
+    "palace grounds"
+  ],
+  "writeSample": "The old {{w}} stands beside the river."
+}

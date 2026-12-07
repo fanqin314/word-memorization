@@ -1,0 +1,210 @@
+{
+  "word": "pleasant",
+  "ipaUK": "ˈpleznt",
+  "ipaUS": "ˈpleznt",
+  "pos": "adj.",
+  "gloss": "令人愉快的 · 宜人的",
+  "skin": {
+    "name": "令人愉快的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pleasant < please（使高兴）+ -ant",
+    "origin": "让人心里舒坦的",
+    "sense": "天气、人、气氛都行"
+  },
+  "scene": {
+    "main": "两个人靠着树坐在草地上，湖面一片亮，风把草吹得往一边倒——让人待着就不想走的那种舒服",
+    "sub": "形容事物；人自己高兴用 pleased",
+    "template": "pleasant",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "pleasant",
+      "p": "/ˈpleznt/",
+      "m": "令人愉快的"
+    },
+    {
+      "pos": "adv.",
+      "w": "pleasantly",
+      "p": "/ˈplezntli/",
+      "m": "愉快地"
+    },
+    {
+      "pos": "adj.",
+      "w": "pleased",
+      "p": "/pliːzd/",
+      "m": "感到高兴的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unpleasant",
+      "p": "/ʌnˈpleznt/",
+      "m": "令人不快的"
+    },
+    {
+      "pos": "n.",
+      "w": "pleasure",
+      "p": "/ˈpleʒə/",
+      "m": "愉快；乐事"
+    },
+    {
+      "pos": "adj.",
+      "w": "nice",
+      "p": "/naɪs/",
+      "m": "好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "comfortable",
+      "p": "/ˈkʌmftəbl/",
+      "m": "舒适的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pleasant weather",
+      "meaning": "宜人的天气"
+    },
+    {
+      "pattern": "a pleasant surprise",
+      "meaning": "惊喜"
+    },
+    {
+      "pattern": "a pleasant atmosphere",
+      "meaning": "愉快的氛围"
+    },
+    {
+      "pattern": "pleasant to talk to",
+      "meaning": "聊起来舒服"
+    },
+    {
+      "pattern": "a pleasant voice",
+      "meaning": "悦耳的嗓音"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We had {{w}} weather all week.",
+      "cn": "我们一整周天气都很好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is always {{w}} to her guests.",
+      "cn": "她对客人总是很和气。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was a {{w}} surprise to see him there.",
+      "cn": "在那儿见到他真是个惊喜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The room has a {{w}} smell of coffee.",
+      "cn": "屋里有股好闻的咖啡味。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "事物 pleasant，人 pleased",
+      "text": "别混。",
+      "wrong": "I am pleasant to see you",
+      "right": "I am pleased to see you"
+    },
+    {
+      "tip": "pleasant 修饰名词",
+      "text": "a pleasant day。",
+      "wrong": "a pleased day",
+      "right": "a pleasant day"
+    },
+    {
+      "tip": "unpleasant 是反义",
+      "text": "不是\"不客气\"。",
+      "wrong": "an unpleasant smell 表\"礼貌\"",
+      "right": "an unpleasant smell 表\"令人不快\""
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pleasant",
+        "令人愉快的",
+        "a pleasant day"
+      ],
+      [
+        "pleased",
+        "感到高兴的",
+        "I am pleased"
+      ],
+      [
+        "unpleasant",
+        "令人不快的",
+        "an unpleasant smell"
+      ],
+      [
+        "pleasure",
+        "愉快",
+        "with pleasure"
+      ],
+      [
+        "comfortable",
+        "舒适的",
+        "a comfortable chair"
+      ]
+    ],
+    "chant": "事物 pleasant，自己 pleased，名词 pleasure。"
+  },
+  "fills": [
+    {
+      "sentence": "We had ___ weather all week.",
+      "answer": "pleasant",
+      "hint": "宜人的"
+    },
+    {
+      "sentence": "She is always ___ to her guests.",
+      "answer": "pleasant",
+      "hint": "和气"
+    },
+    {
+      "sentence": "It was a ___ surprise to see him.",
+      "answer": "pleasant",
+      "hint": "令人愉快"
+    },
+    {
+      "sentence": "The room has a ___ smell of coffee.",
+      "answer": "pleasant",
+      "hint": "好闻"
+    },
+    {
+      "sentence": "They spent a ___ afternoon by the lake.",
+      "answer": "pleasant",
+      "hint": "愉快的"
+    }
+  ],
+  "review": [
+    "复述湖边靠树的画面",
+    "与 pleased 分工",
+    "unpleasant 反义",
+    "pleasure 是名词"
+  ],
+  "writeSample": "We had {{w}} weather all week."
+}

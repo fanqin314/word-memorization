@@ -1,0 +1,210 @@
+{
+  "word": "protect",
+  "ipaUK": "prəˈtekt",
+  "ipaUS": "prəˈtekt",
+  "pos": "v.",
+  "gloss": "保护 · 防护",
+  "skin": {
+    "name": "保护",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "protect < pro（在前）+ tegere（盖）",
+    "origin": "在前面替你盖上",
+    "sense": "把人或东西护住"
+  },
+  "scene": {
+    "main": "戴着黄手套的两只手把一朵玫瑰轻轻拢在中间，手指避开刺、托住花瓣——在前面替你挡住、不让它受伤这件事",
+    "sub": "protect sb from sth",
+    "template": "protect",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "protect",
+      "p": "/prəˈtekt/",
+      "m": "保护"
+    },
+    {
+      "pos": "n.",
+      "w": "protection",
+      "p": "/prəˈtekʃn/",
+      "m": "保护"
+    },
+    {
+      "pos": "adj.",
+      "w": "protective",
+      "p": "/prəˈtektɪv/",
+      "m": "保护的"
+    },
+    {
+      "pos": "n.",
+      "w": "protector",
+      "p": "/prəˈtektə/",
+      "m": "保护者"
+    },
+    {
+      "pos": "adj.",
+      "w": "unprotected",
+      "p": "/ˌʌnprəˈtektɪd/",
+      "m": "无防护的"
+    },
+    {
+      "pos": "v.",
+      "w": "defend",
+      "p": "/dɪˈfend/",
+      "m": "防卫"
+    },
+    {
+      "pos": "adj.",
+      "w": "safe",
+      "p": "/seɪf/",
+      "m": "安全的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "protect the environment",
+      "meaning": "保护环境"
+    },
+    {
+      "pattern": "protect against disease",
+      "meaning": "预防疾病"
+    },
+    {
+      "pattern": "protect from harm",
+      "meaning": "保护免受伤害"
+    },
+    {
+      "pattern": "protect privacy",
+      "meaning": "保护隐私"
+    },
+    {
+      "pattern": "protect wildlife",
+      "meaning": "保护野生动物"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We must {{w}} the forest from fire.",
+      "cn": "我们必须保护森林免遭火灾。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Sunglasses {{w}} your eyes from strong light.",
+      "cn": "墨镜能保护眼睛免受强光。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone should {{w}} the environment.",
+      "cn": "每个人都应保护环境。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The law {{w}}s workers’ rights.",
+      "cn": "法律保护工人的权利。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "protect sb from sth",
+      "text": "不用 to。",
+      "wrong": "protect you to harm",
+      "right": "protect you from harm"
+    },
+    {
+      "tip": "名词是 protection",
+      "text": "不是 protect。",
+      "wrong": "under protect",
+      "right": "under protection"
+    },
+    {
+      "tip": "protective 是形容词",
+      "text": "protective clothing。",
+      "wrong": "protect clothing",
+      "right": "protective clothing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "protect",
+        "保护",
+        "protect the forest"
+      ],
+      [
+        "defend",
+        "防卫",
+        "defend the city"
+      ],
+      [
+        "prevent",
+        "阻止",
+        "prevent a fire"
+      ],
+      [
+        "protection",
+        "保护（名词）",
+        "under protection"
+      ],
+      [
+        "protective",
+        "防护的",
+        "protective clothing"
+      ]
+    ],
+    "chant": "保护 protect，防卫 defend，阻止 prevent。"
+  },
+  "fills": [
+    {
+      "sentence": "We must ___ the forest from fire.",
+      "answer": "protect",
+      "hint": "保护"
+    },
+    {
+      "sentence": "Sunglasses ___ your eyes from strong light.",
+      "answer": "protect",
+      "hint": "保护"
+    },
+    {
+      "sentence": "Everyone should ___ the environment.",
+      "answer": "protect",
+      "hint": "保护"
+    },
+    {
+      "sentence": "The law ___s workers’ rights.",
+      "answer": "protect",
+      "hint": "保护"
+    },
+    {
+      "sentence": "Wear a hat to ___ yourself from the sun.",
+      "answer": "protect",
+      "hint": "防护"
+    }
+  ],
+  "review": [
+    "复述捧玫瑰的画面",
+    "protect from / against",
+    "与 defend 区别",
+    "protection 名词"
+  ],
+  "writeSample": "We must {{w}} the forest from fire."
+}

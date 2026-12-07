@@ -1,0 +1,210 @@
+{
+  "word": "percent",
+  "ipaUK": "pəˈsent",
+  "ipaUS": "pərˈsent",
+  "pos": "adv.",
+  "gloss": "百分之…",
+  "skin": {
+    "name": "百分之…",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "percent < per（每）+ cent（一百）",
+    "origin": "每一百里占几份",
+    "sense": "折成一百来算"
+  },
+  "scene": {
+    "main": "木框里排满圆珠，只有左上角一小片染成蓝——不管总数多少，都折成一百份来算的那几份",
+    "sub": "写成 5%，读 five percent",
+    "template": "percent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "percent",
+      "p": "/pəˈsent/",
+      "m": "百分之…"
+    },
+    {
+      "pos": "n.",
+      "w": "percentage",
+      "p": "/pəˈsentɪdʒ/",
+      "m": "百分比"
+    },
+    {
+      "pos": "n.",
+      "w": "cent",
+      "p": "/sent/",
+      "m": "分"
+    },
+    {
+      "pos": "n.",
+      "w": "fraction",
+      "p": "/ˈfrækʃn/",
+      "m": "分数；小部分"
+    },
+    {
+      "pos": "n.",
+      "w": "ratio",
+      "p": "/ˈreɪʃiəʊ/",
+      "m": "比率"
+    },
+    {
+      "pos": "adj.",
+      "w": "total",
+      "p": "/ˈtəʊtl/",
+      "m": "总的"
+    },
+    {
+      "pos": "n.",
+      "w": "increase",
+      "p": "/ˈɪŋkriːs/",
+      "m": "增长"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ten percent of",
+      "meaning": "百分之十的"
+    },
+    {
+      "pattern": "a five percent increase",
+      "meaning": "百分之五的增长"
+    },
+    {
+      "pattern": "one hundred percent",
+      "meaning": "百分之百"
+    },
+    {
+      "pattern": "percent of students",
+      "meaning": "百分之几的学生"
+    },
+    {
+      "pattern": "rise by ten percent",
+      "meaning": "上升百分之十"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "About sixty {{w}} of the students passed.",
+      "cn": "大约百分之六十的学生通过了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Prices rose by five {{w}} last year.",
+      "cn": "去年物价上涨了百分之五。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am one hundred {{w}} sure about it.",
+      "cn": "这件事我百分之百确定。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Only a small {{w}} of the land is farmed.",
+      "cn": "只有一小部分土地被耕种。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "数字后写 percent",
+      "text": "不加 s。",
+      "wrong": "five percents",
+      "right": "five percent"
+    },
+    {
+      "tip": "后面常接 of",
+      "text": "ten percent of students。",
+      "wrong": "ten percent students",
+      "right": "ten percent of students"
+    },
+    {
+      "tip": "名词用 percentage",
+      "text": "不用 percent。",
+      "wrong": "a high percent",
+      "right": "a high percentage"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "percent",
+        "百分之…",
+        "ten percent"
+      ],
+      [
+        "percentage",
+        "百分比",
+        "a high percentage"
+      ],
+      [
+        "fraction",
+        "分数",
+        "a small fraction"
+      ],
+      [
+        "ratio",
+        "比率",
+        "the ratio of boys to girls"
+      ],
+      [
+        "increase",
+        "增长",
+        "a ten percent increase"
+      ]
+    ],
+    "chant": "数字后写 percent，名词要用 percentage。"
+  },
+  "fills": [
+    {
+      "sentence": "About sixty ___ of the students passed.",
+      "answer": "percent",
+      "hint": "百分之"
+    },
+    {
+      "sentence": "Prices rose by five ___ last year.",
+      "answer": "percent",
+      "hint": "百分之"
+    },
+    {
+      "sentence": "I am one hundred ___ sure about it.",
+      "answer": "percent",
+      "hint": "百分之"
+    },
+    {
+      "sentence": "Only a small ___ of the land is farmed.",
+      "answer": "percent",
+      "hint": "百分比"
+    },
+    {
+      "sentence": "A ten ___ increase was reported.",
+      "answer": "percent",
+      "hint": "百分之"
+    }
+  ],
+  "review": [
+    "复述珠框蓝白分块",
+    "percent 与 percentage",
+    "后面接 of",
+    "前面直接跟数字"
+  ],
+  "writeSample": "Prices rose by five {{w}} last year."
+}

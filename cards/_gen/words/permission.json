@@ -1,0 +1,210 @@
+{
+  "word": "permission",
+  "ipaUK": "pəˈmɪʃn",
+  "ipaUS": "pərˈmɪʃn",
+  "pos": "n.",
+  "gloss": "许可 · 准许",
+  "skin": {
+    "name": "许可",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "permission < per（通过）+ mittere（放）",
+    "origin": "让你放行的那一刻",
+    "sense": "先问过、点头才能做"
+  },
+  "scene": {
+    "main": "孩子伸手去够架子上的罐子，母亲站在旁边点了下头——先问过、得到点头才能做的那件事",
+    "sub": "不可数，不说 a permission",
+    "template": "permission",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "permission",
+      "p": "/pəˈmɪʃn/",
+      "m": "许可"
+    },
+    {
+      "pos": "v.",
+      "w": "permit",
+      "p": "/pəˈmɪt/",
+      "m": "允许"
+    },
+    {
+      "pos": "n.",
+      "w": "permit",
+      "p": "/ˈpɜːmɪt/",
+      "m": "许可证"
+    },
+    {
+      "pos": "adj.",
+      "w": "permissible",
+      "p": "/pəˈmɪsəbl/",
+      "m": "可允许的"
+    },
+    {
+      "pos": "v.",
+      "w": "allow",
+      "p": "/əˈlaʊ/",
+      "m": "允许"
+    },
+    {
+      "pos": "v.",
+      "w": "forbid",
+      "p": "/fəˈbɪd/",
+      "m": "禁止"
+    },
+    {
+      "pos": "n.",
+      "w": "approval",
+      "p": "/əˈpruːvl/",
+      "m": "批准"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ask for permission",
+      "meaning": "请求许可"
+    },
+    {
+      "pattern": "give permission",
+      "meaning": "给予许可"
+    },
+    {
+      "pattern": "without permission",
+      "meaning": "未经许可"
+    },
+    {
+      "pattern": "permission to do something",
+      "meaning": "做某事的许可"
+    },
+    {
+      "pattern": "get permission",
+      "meaning": "得到准许"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "You need {{w}} to park here.",
+      "cn": "在这里停车需要许可。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He left the room without {{w}}.",
+      "cn": "他未经许可离开了房间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Ask your parents for {{w}} first.",
+      "cn": "先向你父母请求许可。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school gave {{w}} for the trip.",
+      "cn": "学校批准了这次出行。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "permission 不可数",
+      "text": "不说 a permission。",
+      "wrong": "a permission",
+      "right": "permission"
+    },
+    {
+      "tip": "动词是 permit",
+      "text": "不是 permission。",
+      "wrong": "I permission you to go",
+      "right": "I permit you to go"
+    },
+    {
+      "tip": "\"做某事的许可\"用 to do",
+      "text": "不用 of doing。",
+      "wrong": "permission of going",
+      "right": "permission to go"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "permission",
+        "许可（不可数）",
+        "ask for permission"
+      ],
+      [
+        "permit (n.)",
+        "许可证",
+        "a work permit"
+      ],
+      [
+        "allow",
+        "允许（动词）",
+        "allow me to help"
+      ],
+      [
+        "forbid",
+        "禁止",
+        "forbid smoking"
+      ],
+      [
+        "approval",
+        "批准",
+        "get approval"
+      ]
+    ],
+    "chant": "许可 permission 不可数，动词 permit，许可证 a permit。"
+  },
+  "fills": [
+    {
+      "sentence": "You need ___ to park here.",
+      "answer": "permission",
+      "hint": "许可"
+    },
+    {
+      "sentence": "He left the room without ___.",
+      "answer": "permission",
+      "hint": "许可"
+    },
+    {
+      "sentence": "Ask your parents for ___ first.",
+      "answer": "permission",
+      "hint": "许可"
+    },
+    {
+      "sentence": "The school gave ___ for the trip.",
+      "answer": "permission",
+      "hint": "批准"
+    },
+    {
+      "sentence": "She asked ___ to leave early.",
+      "answer": "permission",
+      "hint": "许可"
+    }
+  ],
+  "review": [
+    "复述母亲点头的画面",
+    "不可数名词",
+    "permit 是动词",
+    "permission to do"
+  ],
+  "writeSample": "You need {{w}} to park here."
+}
