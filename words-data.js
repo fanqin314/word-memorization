@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 16:45:09",
+    "generated":  "2026-12-07 16:45:32",
     "words":  [
                   {
                       "word":  "abandon",
@@ -23477,7 +23477,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "forest \u003c 拉丁 foris（门外）+ -est（最）（门外最远那一片林子） → \"画面里高树林间有条小路\" → 森林",
-                      "scene":  "forest = 高大的针叶林里一条小路向前延伸，远处是覆雪的山峰，路上站着一个背行囊的人，阳光从树缝间斜射下来。",
+                      "scene":  "forest = 针叶树一棵挨一棵站到看不见头，小路上只有一个背行囊的人——成片长树、走半天出不去的地方，就是它。",
                       "q":  [
                                 {
                                     "q":  "They walked through the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for three hours.",
@@ -23516,7 +23516,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "forever \u003c for（一直）+ ever（任何时候）（一直到最后那一刻） → \"画面里树下两人身后一道无限符号\" → 永远",
-                      "scene":  "forever = 大树下站着一对男女，两人并肩相对，身后浮着一道金色的无限符号光环，草地上散着落叶，远处是山影。",
+                      "scene":  "forever = 两个人并肩站在大树下，身后的光绕成一个圈，绕不出去——没有尽头、一直这么下去，就是它。",
                       "q":  [
                                 {
                                     "q":  "No one can live \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in a changing world.",
@@ -23594,7 +23594,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fork \u003c 拉丁 furca（叉子、干草叉）（两根齿分开的那个东西） → \"画面里一只手举叉叉着食物\" → 叉子",
-                      "scene":  "fork = 一只手举着一把银叉，叉齿上插着一块食物，下方白盘里摆着蔬菜和肉，桌面是浅木色，光线柔和。",
+                      "scene":  "fork = 一只手举着那把前端分岔的餐具，叉齿上还插着一块——在盘里戳东西吃、前端分几个齿的，就是它。",
                       "q":  [
                                 {
                                     "q":  "Could I have a knife and \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please?",
@@ -23867,7 +23867,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fortunately \u003c fortune（运气）+ -ate + -ly；fortune \u003c 拉丁 fors（机运）（运气落下来那一下） → \"画面里购物袋打翻却没砸到什么\" → 幸运的是",
-                      "scene":  "fortunately = 街边一位女子站着低头看地上，脚边的购物袋翻倒，橙子和蔬菜散落出来，背景是灰蓝色的街道和远处行人。",
+                      "scene":  "fortunately = 购物袋翻在地上，橙子滚了一路，她却笑着蹲下去捡——倒霉里头撞上的那份运气，就用它。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eF\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, nobody was hurt in the accident.",
@@ -24062,7 +24062,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fresh \u003c 古英语 fersc（不咸的、新的）（刚从地里出来那股劲） → \"画面里她弯腰采草莓\" → 新鲜的",
-                      "scene":  "fresh = 菜园里一位戴草帽的女子弯着腰在草莓丛间采摘，藤篮里已装满红草莓，白花开在叶间，远处是田垄和淡山。",
+                      "scene":  "fresh = 戴草帽的人弯在草莓丛里现摘，篮子里还搁着白花——刚离枝、没放过一天的那些，就用它。",
                       "q":  [
                                 {
                                     "q":  "The market sells \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e vegetables every morning.",
@@ -24218,7 +24218,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "frog \u003c 古英语 frogga，拟其叫声（蹲在叶上一蹦一蹦的那个） → \"画面里它蹲在荷叶上\" → 青蛙",
-                      "scene":  "frog = 池塘水面上浮着一片大荷叶，一只青绿色青蛙蹲在叶心，周围有睡莲、芦苇和倒映的山影，水面泛着光。",
+                      "scene":  "frog = 一片荷叶浮在水面上，绿油油一只蹲在叶心，鼓着眼睛不动——会跳、专吃虫的那种小东西，就是它。",
                       "q":  [
                                 {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e jumped into the pond and disappeared.",
@@ -24491,7 +24491,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "furniture \u003c 法语 fournir（提供、装备）（把屋子装备起来的那些东西） → \"画面里沙发书架和扶手椅\" → 家具",
-                      "scene":  "furniture = 暖色调的客厅里摆着一张浅色布艺沙发、一张小茶几、一面书架和一把扶手椅，地上是木地板和一块浅色地毯。",
+                      "scene":  "furniture = 一间屋子被沙发、茶几、书架、扶手椅填得整整齐齐——搬得动、拿来把房间撑起来的这些大件，合起来就是它。",
                       "q":  [
                                 {
                                     "q":  "The room has very little \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in it.",
@@ -24569,7 +24569,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "gallery \u003c 中世纪拉丁 galeria（门廊、长廊）（沿着长廊一路挂画） → \"画面里人们站着看墙上的画\" → 美术馆",
-                      "scene":  "gallery = 美术馆大厅里墙上挂着几幅画，几个人站着仰头看画，中间摆着一张长条木凳，地面是灰色石材，光从高窗落下。",
+                      "scene":  "gallery = 灰石大厅里一幅幅画挂满墙，人仰着头一列走过去——专门挂画给人看的那条长廊，就是它。",
                       "q":  [
                                 {
                                     "q":  "We spent the afternoon in an art \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -24647,7 +24647,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "garage \u003c 法语 garer（停放）（把车停进去的地方） → \"画面里卷帘门开着停着蓝车\" → 车库",
-                      "scene":  "garage = 一栋房子的车库卷帘门向上打开，里面停着一辆蓝色轿车，墙上挂着工具和一辆自行车，门外是石板路和绿植。",
+                      "scene":  "garage = 卷帘门往上卷开，里头停着一辆车，墙上挂着工具——专门给车住的那间屋，就是它。",
                       "q":  [
                                 {
                                     "q":  "He keeps his bike in the \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -24686,7 +24686,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "garbage 中古英语，源自\"丢弃的杂碎\"（该扔掉的那些东西） → \"画面里她往绿桶里倒垃圾\" → 垃圾",
-                      "scene":  "garbage = 院子里一位女子正把袋里的东西倒进一只绿色带轮垃圾桶，桶边有花丛和灌木，地面是石砖，天光柔和。",
+                      "scene":  "garbage = 她把袋里的东西一股脑倒进带轮子的大桶，桶边就是花丛——家里不要了、等着被拉走的那些，就是它。",
                       "q":  [
                                 {
                                     "q":  "Could you take out the \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e tonight?",
@@ -24764,7 +24764,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "gardener \u003c garden（园子）+ -er（人）（在园子里动手的那个人） → \"画面里他蹲在花圃里栽花\" → 园丁",
-                      "scene":  "gardener = 花园花圃里一个穿背带裤的人蹲着，手里拿着小铲在栽花苗，周围开着白花和黄花的矮丛，远处是蓝灰山影。",
+                      "scene":  "gardener = 穿背带裤的人蹲在花圃里，用小铲一株株把苗栽下去——天天跟土和花草打交道的那个人，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e comes twice a week to cut the grass.",
@@ -24842,7 +24842,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "gate \u003c 古英语 geat（门、开口）（院墙上的那个开口） → \"画面里她扶着木栅栏门\" → 大门",
-                      "scene":  "gate = 一道木栅栏门开在矮墙之间，一位穿橙色裙子的女子站在门口手扶门扇，身后是花草和小径，远处有淡淡山影。",
+                      "scene":  "gate = 矮墙之间留出一道木栅栏，她扶着门扇站在那儿——进出院子必须先过的那一关，就是它。",
                       "q":  [
                                 {
                                     "q":  "Please close the \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e when you leave.",
@@ -25037,7 +25037,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "gift \u003c 古英语 gift（给予之物）（递到手里的那份东西） → \"画面里孩子把礼盒递给老人\" → 礼物",
-                      "scene":  "gift = 室内桌旁，一个孩子双手把一个包装好的礼盒递给坐着的老奶奶，桌上放着一只点着蜡烛的蛋糕，暖光落在两人身上。",
+                      "scene":  "gift = 孩子双手把包好的盒子捧到奶奶面前，蛋糕上的蜡烛还亮着——特意包起来送人的那一份，就是它。",
                       "q":  [
                                 {
                                     "q":  "She gave him a small \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for his birthday.",
@@ -25193,7 +25193,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "glad \u003c 古英语 glæd（明亮的、发亮的）（脸上一下亮起来） → \"画面里两人在门口抱在一起\" → 高兴的",
-                      "scene":  "glad = 门口两人紧紧拥抱，一个人背着包刚进门，旁边地板上趴着一只黑猫，墙边放着绿植和衣帽架。",
+                      "scene":  "glad = 门一开，两个人抱在一块儿不撒手，包还背在肩上——见着人就高兴成这样的那种心情，就是它。",
                       "q":  [
                                 {
                                     "q":  "I am \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you could come.",
@@ -25349,7 +25349,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "glove \u003c 古英语 glof，与\"手掌\"同源（套住手掌的那层皮） → \"画面里她戴上红手套端详双手\" → 手套",
-                      "scene":  "glove = 一位女子举起双手，手上戴着红色皮手套，正低头端详自己的手指，背景是淡蓝色天空和灰绿衣领，光线清亮。",
+                      "scene":  "glove = 她把戴红皮手套的手举起来，低头一根根看自己的手指——五根分开包住、护着手的东西，就是它。",
                       "q":  [
                                 {
                                     "q":  "Wear your \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es; it is freezing outside.",
@@ -25388,7 +25388,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "glue \u003c 拉丁 glus（黏胶），与 gluten 同源（把两片东西黏住的那层） → \"画面里小孩在粘彩纸做手工\" → 胶水",
-                      "scene":  "glue = 桌上一个孩子低头做手工，正把一片彩纸往硬卡上贴，桌上有剪刀、胶水瓶和散落的彩纸，窗边有绿植。",
+                      "scene":  "glue = 孩子把一片彩纸按在硬卡上不撒手，桌上立着一小瓶——让两片东西粘住分不开的，就是它。",
                       "q":  [
                                 {
                                     "q":  "He used \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to stick the photos in the book.",
@@ -25427,7 +25427,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "goal 中古英语 gol（边界、终点）（划到线就算成的那个点） → \"画面里游泳者朝池边游去\" → 目标",
-                      "scene":  "goal = 游泳池里一个人正朝池边游去，泳道尽头池岸上立着黄色标志牌，岸上有柏树和远山，水面反着光。",
+                      "scene":  "goal = 泳道尽头那块黄牌子已经到眼前了，他还在往前划——一心要够到的那条终点线，就是它。",
                       "q":  [
                                 {
                                     "q":  "My \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is to pass the exam this term.",
@@ -25466,7 +25466,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "goat \u003c 古英语 gat，与\"山羊\"同源（爱往高处爬的那个） → \"画面里它站在山坡岩石上\" → 山羊",
-                      "scene":  "goat = 山坡上一只棕色山羊站在岩石上低头吃草，四周是稀疏灌木和裸岩，远处是起伏山峦和晴空。",
+                      "scene":  "goat = 一只棕色的家伙站在岩石上低头啃草，坡陡得别的东西上不去——下巴挂胡子、哪儿都能爬的，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e climbed the steep rock with ease.",
@@ -25505,7 +25505,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "gold \u003c 古英语 gold，与\"黄\"同源（黄得发亮那块金属） → \"画面里她举起金饰对光\" → 黄金",
-                      "scene":  "gold = 厨房里一位女子举起手里一枚金饰对着光细看，桌上摆着一只小盘，盘里堆着几块金属，旁边有绿植和陶罐。",
+                      "scene":  "gold = 她捏起一小块举到光下转着看，黄得发亮——沉、软、压在手里坠手的那种贵金属，就是它。",
                       "q":  [
                                 {
                                     "q":  "She wore a thin \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e ring on her finger.",
@@ -25544,7 +25544,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "golf 中古荷兰语 colf（棍、棒）（拿杆把球打进洞） → \"画面里他在草地上挥杆\" → 高尔夫球",
-                      "scene":  "golf = 高尔夫球场草地上一个男人正挥杆击球，球在球座上，远处有柏树、沙坑和一片水面，天边挂着太阳。",
+                      "scene":  "golf = 草地上他抡起杆把小白球打出去，一杆飞出几百米——用杆把球送进远处小洞的那项运动，就是它。",
                       "q":  [
                                 {
                                     "q":  "He plays \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every Sunday morning.",
@@ -25622,7 +25622,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "government \u003c govern（掌舵）+ -ment；govern \u003c 拉丁 gubernare 掌舵（握着舵的那一方） → \"画面里众人围桌看建筑模型\" → 政府",
-                      "scene":  "government = 会议室里几个人围坐在长桌旁，桌上摆着一座建筑与街区的模型，背后是大窗和城市远景，光线明亮。",
+                      "scene":  "government = 长桌上摆着一整片城市的模型，几个人围着它定事——管这一城一国的那个班子，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e has promised to build more schools.",
@@ -25700,7 +25700,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "granddaughter \u003c grand（上一辈）+ daughter（女儿）（女儿的女儿） → \"画面里老人腿上坐着小女孩\" → 孙女",
-                      "scene":  "granddaughter = 室内一位老奶奶坐在扶手椅上，一个小女孩挨着她坐，另一位女子站着手里拿着一本书，地上有只猫，墙边放着绿植。",
+                      "scene":  "granddaughter = 小女孩挨着奶奶挤在同一张扶手椅里，谁也不起身——儿子家的女儿、女儿家的女儿，都叫它。",
                       "q":  [
                                 {
                                     "q":  "Her \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e comes to stay every summer.",
@@ -25856,7 +25856,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "grandson \u003c grand（上一辈）+ son（儿子）（儿子的儿子） → \"画面里老夫妇与男孩相拥\" → 孙子",
-                      "scene":  "grandson = 户外墙边，一对老年夫妇和一个男孩站在一起，三人相互拥抱交谈，背后是浅色石墙和树影，天光明亮。",
+                      "scene":  "grandson = 老两口把男孩搂在中间，三个人站在墙边说个没完——儿女家里那个男孩，就叫它。",
                       "q":  [
                                 {
                                     "q":  "Their \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e lives with them now.",
@@ -25895,7 +25895,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "grape \u003c 古法语 grape（一串葡萄）（一串挤在一起的小圆果） → \"画面里手提起一串紫葡萄\" → 葡萄",
-                      "scene":  "grape = 一只手从桌上提起一串紫葡萄，旁边一只白碗里盛着苹果、橙子和桃子，背景是墙上的绿植和陶罐。",
+                      "scene":  "grape = 一只手从桌上提起一整串，紫得发亮，一颗挨一颗挤着长——成串挂在藤上的那种小圆果，就是它。",
                       "q":  [
                                 {
                                     "q":  "She bought a bunch of \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es at the market.",
@@ -26090,7 +26090,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "greeting \u003c greet（问候）+ -ing；greet \u003c 古英语 gretan（相遇说话）（迎面碰上时那几句话） → \"画面里他捧着花站在门口\" → 问候",
-                      "scene":  "greeting = 门口一个男人手捧一束花站着，门内一位女子转过身来，门外有绿植和石阶，光从侧面照进来。",
+                      "scene":  "greeting = 他捧着一束花站在门口，门里的人刚转过身来——见面头一句话、头一个动作，就是它。",
                       "q":  [
                                 {
                                     "q":  "He waved a friendly \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from across the road.",
