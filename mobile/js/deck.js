@@ -533,7 +533,7 @@ function renderDeckShell(){
         '</button>' +
         '<span class="deck-pos"><b id="deckPos">1</b><i aria-hidden="true">/</i><b id="deckTotal">' + (deckExam ? examRun.items.length : queue.length) + '</b></span>' +
         '<span class="deck-tools">' +
-        (deckScoped || deckExam ? '<button class="undo-btn" id="scopeExitBtn" type="button" aria-label="退出当前牌组">退出</button>' : '') +
+        (deckScoped || deckExam ? '<button class="undo-btn tool-in" id="scopeExitBtn" type="button" aria-label="退出当前牌组">退出</button>' : '') +
         '<button class="undo-btn icon" id="undoBtn" type="button" aria-label="撤回上一张" title="撤回上一张" hidden>' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h9a6 6 0 0 1 0 12h-2"/></svg>' +
         '</button>' +
@@ -721,7 +721,17 @@ let undoSnap = null;
 
 function setUndoVisible(v){
   const btn = document.getElementById('undoBtn');
-  if(btn) btn.hidden = !v;
+  if(!btn) return;
+  if(v){
+    btn.hidden = false;
+    /* 重新触发入场动画：先摘类、强制回流，再加回去 */
+    btn.classList.remove('tool-in');
+    void btn.offsetWidth;
+    btn.classList.add('tool-in');
+  } else {
+    btn.hidden = true;
+    btn.classList.remove('tool-in');
+  }
 }
 
 /* 在评分/跳过发生前拍快照，撤回时原样还原 */

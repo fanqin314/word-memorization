@@ -425,6 +425,7 @@
 }
 @media (prefers-reduced-motion:reduce){
   .deck-shelf,.deck-shelf .sect,.deck-mini,.stack{transition:none !important;}
+  .tool-in{animation:none !important;}
   .deck-stage.pick-open .deck-mini,
   .deck-stage.pick-open .shelf-aura,
   .deck-stage.pick-open .shelf-tip i::after,
@@ -456,6 +457,12 @@
 .gloss-btn svg,.sfx-btn svg{width:14px;height:14px;display:block;}
 .undo-btn:active,.gloss-btn:active,.sfx-btn:active{transform:scale(.94);background:color-mix(in srgb,var(--ink) 7%,transparent);}
 .undo-btn[hidden]{display:none;}
+/* 动态出现的按钮（撤回 / 退出牌组）弹一下，别硬生生蹦出来 */
+@keyframes toolPop{
+  from{opacity:0;transform:scale(.72) translateX(4px);}
+  to{opacity:1;transform:none;}
+}
+.tool-in{animation:toolPop .22s var(--spring);}
 /* 开启态：比凹槽再深一点、再压一层内阴影，读起来是「按下去卡住」 */
 .gloss-btn.on,.sfx-btn.off{
   background:color-mix(in srgb,var(--ink) 10%,transparent);
