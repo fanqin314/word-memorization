@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 16:45:32",
+    "generated":  "2026-12-07 16:45:55",
     "words":  [
                   {
                       "word":  "abandon",
@@ -26324,7 +26324,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "guess \u003c 古英语 gessan（估计、揣度）（没量就报个数） → \"画面里男孩被蒙着眼睛猜\" → 猜测",
-                      "scene":  "guess = 室内地毯上一个男孩被布条蒙住眼睛坐着，一个女孩跪在他面前笑着等他猜，旁边散着布偶玩具，窗外是庭院。",
+                      "scene":  "guess = 布条蒙住眼睛，他得凭刚才那句话的声音说出对面是谁——没凭据、只能试着说，就是它。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eG\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e what happened at school today!",
@@ -26363,7 +26363,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "guest \u003c 古英语 gæst，与 host（主人）同源，皆为\"外来者\"（被请进门的那位） → \"画面里他提着箱子站在门外\" → 客人",
-                      "scene":  "guest = 门口一位女子站在门内，一个男人提着箱子站在门外台阶上，门外有绿植和石墙，暖光从屋内透出来。",
+                      "scene":  "guest = 提着箱子的人站在门外台阶上，门里的人已经侧身让路——被请来住上几天的那位，就是它。",
                       "q":  [
                                 {
                                     "q":  "We had ten \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es for dinner last night.",
@@ -26402,7 +26402,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "guide \u003c 古法语 guider（引路）（走在前面带路的人） → \"画面里他举着小旗带游客\" → 导游",
-                      "scene":  "guide = 古迹遗址前，一个导游举着小旗子带领一群游客走过，背后是残存的石拱门和石柱，地上散着石块，天光很亮。",
+                      "scene":  "guide = 举着小旗的人走在最前头，后面跟一串，一路讲这是哪年留下的——带路又讲解的那个，就是它。",
                       "q":  [
                                 {
                                     "q":  "Our \u003cspan class=\"first-letter\"\u003eg\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e told us the history of the old town.",
@@ -26558,7 +26558,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "habit \u003c 拉丁 habitus（持有、状态）\u003c habere（持有）（反复做而留在身上的状态） → \"画面里她站在水池边刷牙\" → 习惯",
-                      "scene":  "habit = 厨房水池边一位女子站着，手里拿着牙刷正在刷牙，面前有一面镜子和水龙头，旁边放着绿植和陶罐。",
+                      "scene":  "habit = 她站在水池边刷牙，眼睛都不用看镜子——天天这么重复、不用想就做出来的事，就是它。",
                       "q":  [
                                 {
                                     "q":  "Reading before bed is a good \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to build.",
@@ -26636,7 +26636,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "haircut \u003c hair（头发）+ cut（剪）（把头发剪短那件事） → \"画面里理发师正在剪\" → 理发",
-                      "scene":  "haircut = 理发店里，理发师站着给坐在椅上的顾客剪头发，两人都围着布，墙上有一面圆镜，旁边摆着绿植和工具台。",
+                      "scene":  "haircut = 理发师围布一系，剪子从耳后往上推——把头发剪短这一趟、这个动作，都叫它。",
                       "q":  [
                                 {
                                     "q":  "I need a \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before the interview.",
@@ -26714,7 +26714,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hall \u003c 古英语 heall（大厅、有顶的宽屋）（进门第一间宽屋） → \"画面里门厅挂着外套铺着红毯\" → 门厅",
-                      "scene":  "hall = 室内门厅里靠墙立着衣帽架，架上挂着几件外套，地上铺着红纹地毯，一扇门通向里屋，角落有绿植和木凳。",
+                      "scene":  "hall = 进门先过这一间，外套挂在架子上，地毯一路铺进里屋——屋里最当道的那个过道厅，就是它。",
                       "q":  [
                                 {
                                     "q":  "Leave your coat in the \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e by the door.",
@@ -26792,7 +26792,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "handwriting \u003c hand（手）+ writing（写）（手自己写出来的样子） → \"画面里羽毛笔在纸上写连笔\" → 笔迹",
-                      "scene":  "handwriting = 一只手握着笔在浅色纸上写字，纸面上是流畅的连笔线条，笔尖压出墨痕，背景是柔和的浅蓝灰色。",
+                      "scene":  "handwriting = 笔尖在纸上连着一路拉过去，笔画粗细一看就是手写的——落在纸上的这套字迹，就是它。",
                       "q":  [
                                 {
                                     "q":  "Her \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is small but very clear.",
@@ -26831,7 +26831,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hang \u003c 古英语 hon（悬挂），与\"钩\"同源（让东西吊在钩上） → \"画面里她抬手把外套挂上钩\" → 悬挂",
-                      "scene":  "hang = 门口一位女子举起手把外套往墙上的挂钩上挂，脚下地板上趴着一只小狗，门边有木柜和挂画。",
+                      "scene":  "hang = 她抬手把外套往钩子上一搭，衣服就吊在那儿——从上头挂住、底下悬空的这个动作，就是它。",
                       "q":  [
                                 {
                                     "q":  "She \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e her coat on the hook by the door.",
@@ -26909,7 +26909,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "happiness \u003c happy（快乐）+ -ness（状态）\u003c 古诺斯 happ（运气）（好运落在身上那种状态） → \"画面里一家三口和狗在地毯上玩\" → 幸福",
-                      "scene":  "happiness = 客厅地毯上一家三口坐在一起玩耍，父母和孩子都笑着，孩子手里有玩具，旁边一只小狗趴着，窗外是庭院。",
+                      "scene":  "happiness = 一家三口坐在地毯上玩成一团，谁脸上都挂着笑——这种从心里往外冒的松快，就是它。",
                       "q":  [
                                 {
                                     "q":  "Money alone does not bring \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -27104,7 +27104,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "headache \u003c head（头）+ ache（痛）（头上那处钝钝的痛） → \"画面里她坐在沙发上按着额头\" → 头痛",
-                      "scene":  "headache = 客厅里一位女子坐在沙发上，一只手按着太阳穴，表情疲惫，窗边小柜上立着台灯，一只猫趴在旁边。",
+                      "scene":  "headache = 她一只手死死按着太阳穴，眼睛都懒得抬——脑袋里一跳一跳、干什么都没劲的那种疼，就是它。",
                       "q":  [
                                 {
                                     "q":  "I have a bad \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and cannot concentrate.",
@@ -27143,7 +27143,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "health \u003c 古英语 hælth \u003c hal（完整的）（身上各处都完整无恙） → \"画面里医生正给病人做检查\" → 健康",
-                      "scene":  "health = 诊室里一位医生站着给坐着的男病人检查手臂，旁边有绿植和挂画，窗光落在白色床单上，室内很整洁。",
+                      "scene":  "health = 医生托着他的手臂一寸寸按过去，看有没有哪里不对——身子这台机器整体好不好，用它说。",
                       "q":  [
                                 {
                                     "q":  "Regular exercise is the key to good \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -27255,7 +27255,7 @@ window.WORDS_DATA = {
                                     "cor"
                                 ],
                       "morph":  "heart \u003c 古英语 heorte，与拉丁 cor 同源（胸口里不停跳的那块） → \"画面里医生拿着心脏模型讲解\" → 心脏",
-                      "scene":  "heart = 诊室里一位医生坐着，手里拿着一个心脏模型向对面的女病人讲解，桌上有绿植和文件，墙上有挂画。",
+                      "scene":  "heart = 医生手里捏着一颗模型，指着它跟对面的人讲——胸口里那个一刻不停往全身泵血的，就是它。",
                       "q":  [
                                 {
                                     "q":  "The doctor listened to his \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and lungs.",
@@ -27294,7 +27294,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "heat \u003c 古英语 hætu（热），与 hot 同源（晒在身上那股烫） → \"画面里她在烈日街头扇风\" → 热",
-                      "scene":  "heat = 阳光强烈的街道上一位女子边走边用帽子扇风，地面泛着反光，背景是白墙房屋和柏树，太阳高挂。",
+                      "scene":  "heat = 太阳直晒下来，她一边走一边拿帽子扇，地面晃得发白——那种让人喘不上气的烫，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the kitchen was unbearable.",
@@ -27333,7 +27333,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "heating \u003c heat（加热）+ -ing（让屋子一直暖着的系统） → \"画面里男孩蹲在暖气片旁取暖\" → 暖气",
-                      "scene":  "heating = 室内一个男孩蹲在靠窗的暖气片旁伸手取暖，窗外是积雪的屋顶和树，地板上趴着一只猫，室内暖光。",
+                      "scene":  "heating = 窗外屋顶还压着雪，他蹲在暖气片旁边把手伸过去——天一冷就往屋里送暖的那套设备，就是它。",
                       "q":  [
                                 {
                                     "q":  "Could you turn up the \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e? It is freezing.",
@@ -27411,7 +27411,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "heavy \u003c 古英语 hefig（重的），与 heave（举起）同源（抱起来往下坠） → \"画面里他弯腰提沉重行李箱\" → 重的",
-                      "scene":  "heavy = 室内一个人弯着腰吃力地提起一只大行李箱，箱身鼓满，旁边有扶手椅和木地板，窗外是天光。",
+                      "scene":  "heavy = 他弓着背两手抓住箱子往上抬，脸都憋红了——沉得一提起来就费劲，这个词说的就是这个。",
                       "q":  [
                                 {
                                     "q":  "This box is too \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for one person to lift.",
@@ -27450,7 +27450,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "height \u003c 古英语 hiehthu \u003c heah（高）（从上到下的那一段） → \"画面里母亲给孩子量身高\" → 高度",
-                      "scene":  "height = 室内墙边，一位母亲蹲着给两个孩子比量身高，孩子贴着墙站直，墙上有刻痕，地上有只小狗，窗边有绿植。",
+                      "scene":  "height = 两个孩子贴着墙站直，母亲蹲下来平着看，墙上一道道刻着——从脚底到头顶那一段多长，就是它。",
                       "q":  [
                                 {
                                     "q":  "What is the \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of that building?",
@@ -27489,7 +27489,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "helicopter \u003c 希腊 helix（螺旋）+ pteron（翼）（靠转翼往上拔的机器） → \"画面里它在草地上空悬停\" → 直升机",
-                      "scene":  "helicopter = 一架红白色直升机在草地上方低空悬停，旋翼模糊，机身俯向地面，下方是连片草丛和远处的田垄。",
+                      "scene":  "helicopter = 一架红白的机器压得低低地悬在草地上，头顶的桨转成一片模糊——不靠跑道、原地就能起落的，就是它。",
                       "q":  [
                                 {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e lifted the injured climbers off the mountain.",
@@ -27567,7 +27567,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "helpful \u003c help（帮助）+ -ful（充满）（伸手就能递上东西） → \"画面里她踮脚从高柜取物\" → 有帮助的",
-                      "scene":  "helpful = 厨房里一位女子踮脚举手从高处柜子里取东西，另一只手扶着柜门，脚边站着一只小狗，台面上有陶罐和绿植。",
+                      "scene":  "helpful = 她踮起脚去够高柜，旁边那个人伸手接了一把——正好补上别人缺的那一下，就说它。",
                       "q":  [
                                 {
                                     "q":  "The staff were friendly and very \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -27606,7 +27606,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hide \u003c 古英语 hydan（藏起来），与\"皮\"同源（把自己盖住不让人看见） → \"画面里他蹲在沙发后面\" → 躲藏",
-                      "scene":  "hide = 客厅里一个男孩蹲在沙发后只露出半个头，似乎正躲着谁，远处另一个人背对着站着，地毯上有玩具。",
+                      "scene":  "hide = 沙发背后只露出半个脑袋，前面那个人还在找他——把自己放低、不让看见，就是它。",
                       "q":  [
                                 {
                                     "q":  "The children like to \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e behind the sofa and giggle.",
@@ -27762,7 +27762,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hit \u003c 古诺斯 hitta（碰上、打中）（拍面撞上球那一下） → \"画面里她在球场挥拍击球\" → 打",
-                      "scene":  "hit = 网球场上一位女选手侧身挥拍击球，球在拍面前方，场边有球网和绿树，天空清亮。",
+                      "scene":  "hit = 球到眼前，她侧身把拍子抡过去，一下打中——手上使力碰上去这一下，就是它。",
                       "q":  [
                                 {
                                     "q":  "She \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the ball hard and won the point.",
@@ -27840,7 +27840,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hold \u003c 古英语 healdan（握住、守住）（把它端在手里不掉） → \"画面里母亲端碗给孩子盛饭\" → 握住",
-                      "scene":  "hold = 饭桌旁一位母亲端着碗给坐在桌前的孩子盛饭，桌上有菜和汤，窗边有绿植，光线温暖。",
+                      "scene":  "hold = 她一手端稳碗、一手往里盛，碗一直没离手——托着不让掉、不让撒，就是它。",
                       "q":  [
                                 {
                                     "q":  "She \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the bowl with both hands.",
@@ -27879,7 +27879,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hole \u003c 古英语 hol（空、凹陷）（布上破出来的那个空） → \"画面里男孩举起破洞的袜子\" → 洞",
-                      "scene":  "hole = 一个男孩双手举起一只条纹袜子，袜子中间破了一个明显的圆洞，他抬头看着袜子，背景是浅暖色墙面。",
+                      "scene":  "hole = 他把袜子举起来对着光，正中间破出一个圆窟窿——东西上穿通了的那一块，就是它。",
                       "q":  [
                                 {
                                     "q":  "There is a \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the roof where the rain comes in.",
@@ -27996,7 +27996,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "honey \u003c 古英语 hunig（蜜）（蜂巢里那层稠甜的） → \"画面里蜜棒从罐里提起滴蜜\" → 蜂蜜",
-                      "scene":  "honey = 桌上摆着一罐金黄色蜂蜜，一根蜂蜜棒正从罐里提起往下滴蜜，旁边放着蜂巢块和白花，背景是淡蓝远山。",
+                      "scene":  "honey = 棒子从罐里提起来，金黄的一线还挂着往下滴——蜂采回来酿得又稠又甜的那一罐，就是它。",
                       "q":  [
                                 {
                                     "q":  "She put a spoon of \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in her tea.",
@@ -28035,7 +28035,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hope \u003c 古英语 hopian（盼望）（心里朝前伸的那只手） → \"画面里她趴在窗台望向向日葵\" → 希望",
-                      "scene":  "hope = 窗边一个女孩趴在窗台上望向窗外，窗外开着大朵向日葵，窗台上有小盆栽，阳光从外面照进来。",
+                      "scene":  "hope = 她趴在窗台上往外看，外面一整片向日葵正开着——还没来、却认定会来的好事，就是这份心。",
                       "q":  [
                                 {
                                     "q":  "I \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you will feel better soon.",
@@ -28308,7 +28308,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "housewife \u003c house（家）+ wife（妇女）（留在家里操持的那个人） → \"画面里她在室内叠衣物\" → 家庭主妇",
-                      "scene":  "housewife = 室内一位女子站在篮子旁叠衣物，篮里堆着洗净的衣服，一个小孩坐在地毯上玩玩具，墙边有绿植和挂画。",
+                      "scene":  "housewife = 篮里的干净衣服一件件被她叠平码好，孩子就在脚边玩——留在家里操持这些的那个人，就是它。",
                       "q":  [
                                 {
                                     "q":  "Her mother was a \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e who raised four children.",
