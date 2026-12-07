@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 14:46:34",
+    "generated":  "2026-12-07 14:52:36",
     "words":  [
                   {
                       "word":  "abandon",
@@ -16540,7 +16540,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "de-（向下）+ struere（堆起）（把堆起来的推翻） → \"画面里大树倒下压塌木棚\" → 摧毁",
-                      "scene":  "destroy = 林中一棵大树连根倒下，压坏了旁边的木棚，一个人站在塌了的门口。",
+                      "scene":  "destroy = 林中一棵大树连根倒下，压塌了旁边的木棚，棚顶塌下半边，草叶被压折。",
                       "q":  [
                                 {
                                     "q":  "The storm \u003cspan class=\"first-letter\"\u003ed\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed half the village.",
