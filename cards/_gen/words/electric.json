@@ -1,0 +1,204 @@
+{
+  "word": "electric",
+  "ipaUK": "ɪˈlektrɪk",
+  "ipaUS": "ɪˈlektrɪk",
+  "pos": "adj.",
+  "gloss": "电的 · 电动的",
+  "skin": {
+    "name": "电的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "electr（琥珀，摩擦生电）+ -ic",
+    "origin": "琥珀擦出来的那股",
+    "sense": "画面里女孩对着电扇吹风"
+  },
+  "scene": {
+    "main": "书桌前一个女孩对着电风扇吹风，头发被吹得飘起来，窗外日头正毒，桌上摊着书",
+    "sub": "琥珀擦出来的那股",
+    "template": "electric",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "electric",
+      "p": "/ɪˈlektrɪk/",
+      "m": "电的"
+    },
+    {
+      "pos": "n.",
+      "w": "electricity",
+      "p": "/ɪˌlekˈtrɪsəti/",
+      "m": "电"
+    },
+    {
+      "pos": "adj.",
+      "w": "electrical",
+      "p": "/ɪˈlektrɪkl/",
+      "m": "电气工程的"
+    },
+    {
+      "pos": "n.",
+      "w": "fan",
+      "p": "/fæn/",
+      "m": "风扇"
+    },
+    {
+      "pos": "n.",
+      "w": "power",
+      "p": "/ˈpaʊə/",
+      "m": "电力"
+    },
+    {
+      "pos": "n.",
+      "w": "battery",
+      "p": "/ˈbætəri/",
+      "m": "电池"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "electric fan",
+      "meaning": "电扇"
+    },
+    {
+      "pattern": "electric car",
+      "meaning": "电动车"
+    },
+    {
+      "pattern": "electric light",
+      "meaning": "电灯"
+    },
+    {
+      "pattern": "electric shock",
+      "meaning": "电击"
+    },
+    {
+      "pattern": "electric kettle",
+      "meaning": "电水壶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She turned on the {{w}} fan.",
+      "cn": "她打开了电扇。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} cars are quieter than petrol ones.",
+      "cn": "电动车比汽油车安静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} kettle has stopped working.",
+      "cn": "电水壶坏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not touch it, or you may get an {{w}} shock.",
+      "cn": "别碰，会触电。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "electric 与 electrical",
+      "text": "electric 指用电的器具，electrical 指电气类。",
+      "wrong": "an electric engineer",
+      "right": "an electrical engineer"
+    },
+    {
+      "tip": "electricity 是名词",
+      "text": "不可数。",
+      "wrong": "an electricity",
+      "right": "electricity"
+    },
+    {
+      "tip": "electric 多作定语",
+      "text": "表语可引申为\"紧绷的\"。",
+      "wrong": "The air is electric 表气氛紧张",
+      "right": "The air is electric"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "electric",
+        "电的",
+        "an electric fan"
+      ],
+      [
+        "electrical",
+        "电气工程的",
+        "electrical engineering"
+      ],
+      [
+        "electronic",
+        "电子的",
+        "an electronic device"
+      ],
+      [
+        "electricity",
+        "电",
+        "save electricity"
+      ],
+      [
+        "power",
+        "电力",
+        "power cut"
+      ]
+    ],
+    "chant": "电的 electric，电气的 electrical，电子的 electronic，电 electricity。"
+  },
+  "fills": [
+    {
+      "sentence": "She turned on the ___ fan.",
+      "answer": "electric",
+      "hint": "电"
+    },
+    {
+      "sentence": "___ cars are quieter than petrol ones.",
+      "answer": "Electric",
+      "hint": "电动"
+    },
+    {
+      "sentence": "The ___ kettle has stopped working.",
+      "answer": "electric",
+      "hint": "电"
+    },
+    {
+      "sentence": "Do not touch it, or you may get an ___ shock.",
+      "answer": "electric",
+      "hint": "电"
+    },
+    {
+      "sentence": "He bought an ___ bike last month.",
+      "answer": "electric",
+      "hint": "电动"
+    }
+  ],
+  "review": [
+    "复述对着电扇吹风的女孩",
+    "记 electric / electrical 之别",
+    "electricity 不可数",
+    "electric shock 触电"
+  ],
+  "writeSample": "She turned on the {{w}} fan."
+}

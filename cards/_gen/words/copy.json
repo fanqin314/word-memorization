@@ -1,0 +1,204 @@
+{
+  "word": "copy",
+  "ipaUK": "ˈkɒpi",
+  "ipaUS": "ˈkɑːpi",
+  "pos": "n. · v.",
+  "gloss": "副本 · 抄写",
+  "skin": {
+    "name": "副本",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "copy < copia（丰足、抄本）",
+    "origin": "照着再出一份",
+    "sense": "画面里她举起两张一样的照片"
+  },
+  "scene": {
+    "main": "桌边一位女子把两张一模一样的照片并排举在眼前比对，桌上一只猫趴着，背后是书架",
+    "sub": "照着再出一份",
+    "template": "copy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "副本"
+    },
+    {
+      "pos": "v.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "抄写"
+    },
+    {
+      "pos": "n.",
+      "w": "original",
+      "p": "/əˈrɪdʒənl/",
+      "m": "原件"
+    },
+    {
+      "pos": "n.",
+      "w": "photocopy",
+      "p": "/ˈfəʊtəʊkɒpi/",
+      "m": "复印"
+    },
+    {
+      "pos": "v.",
+      "w": "repeat",
+      "p": "/rɪˈpiːt/",
+      "m": "重复"
+    },
+    {
+      "pos": "n.",
+      "w": "version",
+      "p": "/ˈvɜːʃn/",
+      "m": "版本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a copy of the letter",
+      "meaning": "信的副本"
+    },
+    {
+      "pattern": "make a copy",
+      "meaning": "复印一份"
+    },
+    {
+      "pattern": "copy down",
+      "meaning": "抄下来"
+    },
+    {
+      "pattern": "hard copy",
+      "meaning": "纸质件"
+    },
+    {
+      "pattern": "copy and paste",
+      "meaning": "复制粘贴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please make a {{w}} of this page for me.",
+      "cn": "这页请帮我复印一份。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} answers from a classmate.",
+      "cn": "不要抄同学的答案。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need a hard {{w}} of the report.",
+      "cn": "我需要报告的纸质件。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} of the book was sold out.",
+      "cn": "这本书每一本都卖光了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "copy 可数",
+      "text": "复数 copies。",
+      "wrong": "two copys",
+      "right": "two copies"
+    },
+    {
+      "tip": "copy 与 imitate 不同",
+      "text": "imitate 是模仿举止。",
+      "wrong": "copy his voice 表模仿嗓音",
+      "right": "imitate his voice"
+    },
+    {
+      "tip": "\"抄下来\"是 copy down",
+      "text": "不是 copy up。",
+      "wrong": "copy up the notes",
+      "right": "copy down the notes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "copy",
+        "副本",
+        "a copy of the letter"
+      ],
+      [
+        "original",
+        "原件",
+        "the original photo"
+      ],
+      [
+        "photocopy",
+        "复印件",
+        "a photocopy of my ID"
+      ],
+      [
+        "print",
+        "打印件",
+        "a colour print"
+      ],
+      [
+        "version",
+        "版本",
+        "the latest version"
+      ]
+    ],
+    "chant": "副本 copy，原件 original，复印件 photocopy，版本 version。"
+  },
+  "fills": [
+    {
+      "sentence": "Please make a ___ of this page for me.",
+      "answer": "copy",
+      "hint": "副本"
+    },
+    {
+      "sentence": "Do not ___ answers from a classmate.",
+      "answer": "copy",
+      "hint": "抄"
+    },
+    {
+      "sentence": "I need a hard ___ of the report.",
+      "answer": "copy",
+      "hint": "纸质件"
+    },
+    {
+      "sentence": "Every ___ of the book was sold out.",
+      "answer": "copy",
+      "hint": "本"
+    },
+    {
+      "sentence": "She kept a ___ of every letter.",
+      "answer": "copy",
+      "hint": "副本"
+    }
+  ],
+  "review": [
+    "复述举起两张照片比对的女子",
+    "记 copy 副本/抄写",
+    "复数 copies",
+    "区分 copy / imitate"
+  ],
+  "writeSample": "Please make a {{w}} of this page for me."
+}

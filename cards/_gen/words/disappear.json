@@ -1,0 +1,204 @@
+{
+  "word": "disappear",
+  "ipaUK": "ˌdɪsəˈpɪə",
+  "ipaUS": "ˌdɪsəˈpɪr",
+  "pos": "v.",
+  "gloss": "消失 · 不见",
+  "skin": {
+    "name": "消失",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "dis-（不）+ appear（出现）",
+    "origin": "从眼里退出去",
+    "sense": "画面里小船正驶进白雾"
+  },
+  "scene": {
+    "main": "湖面浮着一层白雾，一只小船正驶进去，轮廓越来越淡，岸边立着几棵松",
+    "sub": "从眼里退出去",
+    "template": "disappear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "disappear",
+      "p": "/ˌdɪsəˈpɪə/",
+      "m": "消失"
+    },
+    {
+      "pos": "n.",
+      "w": "disappearance",
+      "p": "/ˌdɪsəˈpɪərəns/",
+      "m": "消失"
+    },
+    {
+      "pos": "v.",
+      "w": "appear",
+      "p": "/əˈpɪə/",
+      "m": "出现"
+    },
+    {
+      "pos": "v.",
+      "w": "vanish",
+      "p": "/ˈvænɪʃ/",
+      "m": "突然不见"
+    },
+    {
+      "pos": "adj.",
+      "w": "gone",
+      "p": "/ɡɒn/",
+      "m": "不见了"
+    },
+    {
+      "pos": "v.",
+      "w": "fade",
+      "p": "/feɪd/",
+      "m": "变淡"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "disappear from sight",
+      "meaning": "从视野里消失"
+    },
+    {
+      "pattern": "disappear into",
+      "meaning": "消失在…中"
+    },
+    {
+      "pattern": "disappear without trace",
+      "meaning": "消失得无影无踪"
+    },
+    {
+      "pattern": "a sudden disappearance",
+      "meaning": "突然消失"
+    },
+    {
+      "pattern": "disappear overnight",
+      "meaning": "一夜之间不见"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boat {{w}}ed into the mist.",
+      "cn": "小船消失在雾里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Many old customs have {{w}}ed.",
+      "cn": "许多旧习俗消失了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My keys have {{w}}ed again.",
+      "cn": "我的钥匙又不见了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sun {{w}}ed behind the clouds.",
+      "cn": "太阳躲进云后。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "disappear 是不及物",
+      "text": "没有被动。",
+      "wrong": "The keys were disappeared",
+      "right": "The keys disappeared"
+    },
+    {
+      "tip": "disappear 与 vanish",
+      "text": "vanish 更突然。",
+      "wrong": "disappear suddenly 表突然（可）",
+      "right": "vanish"
+    },
+    {
+      "tip": "拼写双 p",
+      "text": "dis + appear。",
+      "wrong": "disapear",
+      "right": "disappear"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "disappear",
+        "消失",
+        "disappear into fog"
+      ],
+      [
+        "vanish",
+        "突然不见",
+        "vanish without trace"
+      ],
+      [
+        "fade",
+        "变淡",
+        "fade away"
+      ],
+      [
+        "appear",
+        "出现",
+        "appear at the door"
+      ],
+      [
+        "hide",
+        "躲藏",
+        "hide behind a tree"
+      ]
+    ],
+    "chant": "消失 disappear，突然不见 vanish，变淡 fade，出现 appear。"
+  },
+  "fills": [
+    {
+      "sentence": "The boat ___ed into the mist.",
+      "answer": "disappear",
+      "hint": "消失"
+    },
+    {
+      "sentence": "Many old customs have ___ed.",
+      "answer": "disappear",
+      "hint": "消失"
+    },
+    {
+      "sentence": "My keys have ___ed again.",
+      "answer": "disappear",
+      "hint": "不见"
+    },
+    {
+      "sentence": "The sun ___ed behind the clouds.",
+      "answer": "disappear",
+      "hint": "躲"
+    },
+    {
+      "sentence": "The path ___ed into the woods.",
+      "answer": "disappear",
+      "hint": "消失"
+    }
+  ],
+  "review": [
+    "复述驶进白雾的小船",
+    "记 dis + appear",
+    "不及物，无被动",
+    "拼写双 p"
+  ],
+  "writeSample": "The boat {{w}}ed into the mist."
+}

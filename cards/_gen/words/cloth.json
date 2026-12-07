@@ -1,0 +1,204 @@
+{
+  "word": "cloth",
+  "ipaUK": "klɒθ",
+  "ipaUS": "klɔːθ",
+  "pos": "n.",
+  "gloss": "布 · 一块织物",
+  "skin": {
+    "name": "布",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "cloth 与 clothes 同源",
+    "origin": "一块织出来的面",
+    "sense": "画面里她正用剪子裁开"
+  },
+  "scene": {
+    "main": "一位女子站在长桌前，用剪子沿画好的线裁开一块墨绿布料，桌上摊着尺子和线轴",
+    "sub": "一块织出来的面",
+    "template": "cloth",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cloth",
+      "p": "/klɒθ/",
+      "m": "布"
+    },
+    {
+      "pos": "n.",
+      "w": "clothes",
+      "p": "/kləʊðz/",
+      "m": "衣服"
+    },
+    {
+      "pos": "n.",
+      "w": "clothing",
+      "p": "/ˈkləʊðɪŋ/",
+      "m": "衣物"
+    },
+    {
+      "pos": "n.",
+      "w": "cotton",
+      "p": "/ˈkɒtn/",
+      "m": "棉"
+    },
+    {
+      "pos": "n.",
+      "w": "wool",
+      "p": "/wʊl/",
+      "m": "羊毛"
+    },
+    {
+      "pos": "n.",
+      "w": "scissors",
+      "p": "/ˈsɪzəz/",
+      "m": "剪子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of cloth",
+      "meaning": "一块布"
+    },
+    {
+      "pattern": "table cloth",
+      "meaning": "桌布"
+    },
+    {
+      "pattern": "cloth bag",
+      "meaning": "布袋"
+    },
+    {
+      "pattern": "wet cloth",
+      "meaning": "湿布"
+    },
+    {
+      "pattern": "cut the cloth",
+      "meaning": "裁布"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She spread a clean {{w}} over the table.",
+      "cn": "她把一块干净布铺在桌上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This bag is made of {{w}}, not paper.",
+      "cn": "这个袋子是布做的，不是纸的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wipe it with a wet {{w}} first.",
+      "cn": "先用湿布擦一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} along a straight line.",
+      "cn": "他沿着直线把布裁开。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cloth 不可数表材料",
+      "text": "复数 cloths 指抹布。",
+      "wrong": "two cloths 表两块布",
+      "right": "two pieces of cloth"
+    },
+    {
+      "tip": "clothes 才是衣服",
+      "text": "永远复数。",
+      "wrong": "a cloth 表一件衣服",
+      "right": "a piece of clothing"
+    },
+    {
+      "tip": "cloth 不读 /kləʊθ/",
+      "text": "cloth 短元音，clothes 长元音。",
+      "wrong": "cloth 读成 clothes",
+      "right": "cloth /klɒθ/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cloth",
+        "布",
+        "a piece of cloth"
+      ],
+      [
+        "clothes",
+        "衣服",
+        "warm clothes"
+      ],
+      [
+        "clothing",
+        "衣物总称",
+        "winter clothing"
+      ],
+      [
+        "fabric",
+        "织物",
+        "a soft fabric"
+      ],
+      [
+        "towel",
+        "毛巾",
+        "a dry towel"
+      ]
+    ],
+    "chant": "布 cloth，衣服 clothes，衣物 clothing，织物 fabric。"
+  },
+  "fills": [
+    {
+      "sentence": "She spread a clean ___ over the table.",
+      "answer": "cloth",
+      "hint": "布"
+    },
+    {
+      "sentence": "This bag is made of ___, not paper.",
+      "answer": "cloth",
+      "hint": "布"
+    },
+    {
+      "sentence": "Wipe it with a wet ___ first.",
+      "answer": "cloth",
+      "hint": "布"
+    },
+    {
+      "sentence": "He cut the ___ along a straight line.",
+      "answer": "cloth",
+      "hint": "布"
+    },
+    {
+      "sentence": "A red ___ covered the small table.",
+      "answer": "cloth",
+      "hint": "桌布"
+    }
+  ],
+  "review": [
+    "复述裁布的画面",
+    "记 cloth 不可数",
+    "clothes 永远复数",
+    "区分 cloth / clothing"
+  ],
+  "writeSample": "She spread a clean {{w}} over the table."
+}

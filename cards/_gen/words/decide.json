@@ -1,0 +1,204 @@
+{
+  "word": "decide",
+  "ipaUK": "dɪˈsaɪd",
+  "ipaUS": "dɪˈsaɪd",
+  "pos": "v.",
+  "gloss": "决定",
+  "skin": {
+    "name": "决定",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "de-（去掉）+ cid（切）",
+    "origin": "一刀切下去不再犹豫",
+    "sense": "画面里众人在岔口商量"
+  },
+  "scene": {
+    "main": "山径岔口立着路牌，几名徒步者停下来抬头看，一人抬手指着其中一条",
+    "sub": "一刀切下去不再犹豫",
+    "template": "decide",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "decide",
+      "p": "/dɪˈsaɪd/",
+      "m": "决定"
+    },
+    {
+      "pos": "n.",
+      "w": "decision",
+      "p": "/dɪˈsɪʒn/",
+      "m": "决定"
+    },
+    {
+      "pos": "adj.",
+      "w": "decisive",
+      "p": "/dɪˈsaɪsɪv/",
+      "m": "果断的"
+    },
+    {
+      "pos": "v.",
+      "w": "choose",
+      "p": "/tʃuːz/",
+      "m": "选择"
+    },
+    {
+      "pos": "v.",
+      "w": "hesitate",
+      "p": "/ˈhezɪteɪt/",
+      "m": "犹豫"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "decide to do",
+      "meaning": "决定做"
+    },
+    {
+      "pattern": "decide on",
+      "meaning": "选定"
+    },
+    {
+      "pattern": "decide against",
+      "meaning": "决定不做"
+    },
+    {
+      "pattern": "decide for yourself",
+      "meaning": "自己决定"
+    },
+    {
+      "pattern": "a difficult decision",
+      "meaning": "艰难的决定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d to take the lower path.",
+      "cn": "他们决定走下面那条路。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}d on the blue dress.",
+      "cn": "她选定了蓝裙子。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Have you {{w}}d yet?",
+      "cn": "你决定了吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}d against going out in the rain.",
+      "cn": "我们决定下雨不出门。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "decide 后接 to do",
+      "text": "不接 doing。",
+      "wrong": "decide going",
+      "right": "decide to go"
+    },
+    {
+      "tip": "decide on 表选定",
+      "text": "on 不省。",
+      "wrong": "decide the blue one 表选定（口语可）",
+      "right": "decide on the blue one"
+    },
+    {
+      "tip": "decide 不直接接人",
+      "text": "说 decide for sb。",
+      "wrong": "decide me",
+      "right": "decide for me"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "decide",
+        "决定",
+        "decide to stay"
+      ],
+      [
+        "choose",
+        "选择",
+        "choose a book"
+      ],
+      [
+        "determine",
+        "确定",
+        "determine the date"
+      ],
+      [
+        "settle",
+        "定下",
+        "settle the matter"
+      ],
+      [
+        "hesitate",
+        "犹豫",
+        "hesitate to ask"
+      ]
+    ],
+    "chant": "决定 decide，选择 choose，确定 determine，犹豫 hesitate。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___d to take the lower path.",
+      "answer": "decide",
+      "hint": "决定"
+    },
+    {
+      "sentence": "She ___d on the blue dress.",
+      "answer": "decide",
+      "hint": "选定"
+    },
+    {
+      "sentence": "Have you ___d yet?",
+      "answer": "decide",
+      "hint": "决定"
+    },
+    {
+      "sentence": "We ___d against going out in the rain.",
+      "answer": "decide",
+      "hint": "决定"
+    },
+    {
+      "sentence": "He could not ___ which way to go.",
+      "answer": "decide",
+      "hint": "决定"
+    }
+  ],
+  "review": [
+    "复述岔口看路牌的一队人",
+    "记 de + cid 切",
+    "decide to do",
+    "decide on 选定"
+  ],
+  "writeSample": "They {{w}}d to take the lower path."
+}

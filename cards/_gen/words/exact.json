@@ -1,0 +1,204 @@
+{
+  "word": "exact",
+  "ipaUK": "ɪɡˈzækt",
+  "ipaUS": "ɪɡˈzækt",
+  "pos": "adj.",
+  "gloss": "精确的 · 确切的",
+  "skin": {
+    "name": "精确的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ act（做、驱动）",
+    "origin": "一毫不差做出来",
+    "sense": "画面里匠人用尺量皮革"
+  },
+  "scene": {
+    "main": "一位匠人在长桌上用尺量一块皮革，桌上摆着刀与锥，窗外是山影",
+    "sub": "一毫不差做出来",
+    "template": "exact",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "exact",
+      "p": "/ɪɡˈzækt/",
+      "m": "精确的"
+    },
+    {
+      "pos": "adv.",
+      "w": "exactly",
+      "p": "/ɪɡˈzæktli/",
+      "m": "恰好"
+    },
+    {
+      "pos": "adj.",
+      "w": "accurate",
+      "p": "/ˈækjərət/",
+      "m": "准确的"
+    },
+    {
+      "pos": "adj.",
+      "w": "approximate",
+      "p": "/əˈprɒksɪmət/",
+      "m": "大约的"
+    },
+    {
+      "pos": "n.",
+      "w": "detail",
+      "p": "/ˈdiːteɪl/",
+      "m": "细节"
+    },
+    {
+      "pos": "v.",
+      "w": "measure",
+      "p": "/ˈmeʒə/",
+      "m": "测量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the exact time",
+      "meaning": "确切时间"
+    },
+    {
+      "pattern": "to be exact",
+      "meaning": "确切地说"
+    },
+    {
+      "pattern": "the exact spot",
+      "meaning": "确切的点"
+    },
+    {
+      "pattern": "exact measurements",
+      "meaning": "精确尺寸"
+    },
+    {
+      "pattern": "an exact copy",
+      "meaning": "一模一样的副本"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Give me the {{w}} time of the train.",
+      "cn": "告诉我火车的确切时间。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Cut the cloth to the {{w}} size.",
+      "cn": "按精确尺寸把布裁开。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It was, to be {{w}}, ten past six.",
+      "cn": "确切说，是六点十分。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is an {{w}} copy of the original.",
+      "cn": "这是原件的精确复制。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "exact 与 accurate",
+      "text": "exact 指丝毫不差，accurate 指准确无误。",
+      "wrong": "an exact answer 表准确答案（可）",
+      "right": "an accurate answer"
+    },
+    {
+      "tip": "exactly 是副词",
+      "text": "exact 是形容词。",
+      "wrong": "It is exact what I need",
+      "right": "It is exactly what I need"
+    },
+    {
+      "tip": "to be exact 固定",
+      "text": "不加 the。",
+      "wrong": "to be the exact",
+      "right": "to be exact"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exact",
+        "精确的",
+        "the exact time"
+      ],
+      [
+        "accurate",
+        "准确的",
+        "accurate data"
+      ],
+      [
+        "precise",
+        "精密的",
+        "a precise measurement"
+      ],
+      [
+        "approximate",
+        "大约的",
+        "an approximate figure"
+      ],
+      [
+        "correct",
+        "正确的",
+        "the correct answer"
+      ]
+    ],
+    "chant": "精确 exact，准确 accurate，精密 precise，大约 approximate。"
+  },
+  "fills": [
+    {
+      "sentence": "Give me the ___ time of the train.",
+      "answer": "exact",
+      "hint": "确切"
+    },
+    {
+      "sentence": "Cut the cloth to the ___ size.",
+      "answer": "exact",
+      "hint": "精确"
+    },
+    {
+      "sentence": "It was, to be ___, ten past six.",
+      "answer": "exact",
+      "hint": "确切"
+    },
+    {
+      "sentence": "This is an ___ copy of the original.",
+      "answer": "exact",
+      "hint": "精确"
+    },
+    {
+      "sentence": "No one knows the ___ number of visitors.",
+      "answer": "exact",
+      "hint": "确切"
+    }
+  ],
+  "review": [
+    "复述匠人量皮革的画面",
+    "记 exact 形 / exactly 副",
+    "to be exact",
+    "exact / accurate 之别"
+  ],
+  "writeSample": "Give me the {{w}} time of the train."
+}

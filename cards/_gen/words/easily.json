@@ -1,0 +1,204 @@
+{
+  "word": "easily",
+  "ipaUK": "ˈiːzəli",
+  "ipaUS": "ˈiːzəli",
+  "pos": "adv.",
+  "gloss": "容易地 · 轻易地",
+  "skin": {
+    "name": "容易地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "easy（容易）+ -ly（地）",
+    "origin": "不用使劲那样",
+    "sense": "画面里小女孩一拉就开了"
+  },
+  "scene": {
+    "main": "一个小女孩站在矮柜前，一只手轻轻一拉，那只抽屉就滑了出来，屋里有沙发和落地灯",
+    "sub": "不用使劲那样",
+    "template": "easily",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "easily",
+      "p": "/ˈiːzəli/",
+      "m": "容易地"
+    },
+    {
+      "pos": "adj.",
+      "w": "easy",
+      "p": "/ˈiːzi/",
+      "m": "容易的"
+    },
+    {
+      "pos": "n.",
+      "w": "ease",
+      "p": "/iːz/",
+      "m": "轻松"
+    },
+    {
+      "pos": "adv.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "费力地"
+    },
+    {
+      "pos": "adj.",
+      "w": "simple",
+      "p": "/ˈsɪmpl/",
+      "m": "简单的"
+    },
+    {
+      "pos": "adj.",
+      "w": "difficult",
+      "p": "/ˈdɪfɪkəlt/",
+      "m": "困难的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "easily understood",
+      "meaning": "容易理解"
+    },
+    {
+      "pattern": "easily broken",
+      "meaning": "易碎"
+    },
+    {
+      "pattern": "easily the best",
+      "meaning": "无疑是最好的"
+    },
+    {
+      "pattern": "breathe easily",
+      "meaning": "松一口气"
+    },
+    {
+      "pattern": "find easily",
+      "meaning": "容易找到"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The drawer opened {{w}}.",
+      "cn": "抽屉轻轻一拉就开了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This word is {{w}} confused with another.",
+      "cn": "这个词很容易和另一个混。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You can {{w}} find the shop on the corner.",
+      "cn": "那家店在拐角，很容易找到。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} the best player here.",
+      "cn": "她无疑是这里最好的球员。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "easily 不是 easy",
+      "text": "easy 是形容词。",
+      "wrong": "It is easily 表它容易（误）",
+      "right": "It is easy"
+    },
+    {
+      "tip": "easily 表\"容易地\"",
+      "text": "也可引申为\"轻易\"。",
+      "wrong": "He easily passed 表轻易通过",
+      "right": "He passed easily"
+    },
+    {
+      "tip": "easily 与 easy 位置不同",
+      "text": "easy 作定语。",
+      "wrong": "an easily job",
+      "right": "an easy job"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "easily",
+        "容易地",
+        "open easily"
+      ],
+      [
+        "easy",
+        "容易的",
+        "an easy test"
+      ],
+      [
+        "simply",
+        "简单地",
+        "simply say no"
+      ],
+      [
+        "quickly",
+        "快速地",
+        "walk quickly"
+      ],
+      [
+        "hardly",
+        "几乎不",
+        "hardly ever"
+      ]
+    ],
+    "chant": "容易地 easily，容易的 easy，简单地 simply，几乎不 hardly。"
+  },
+  "fills": [
+    {
+      "sentence": "The drawer opened ___.",
+      "answer": "easily",
+      "hint": "容易地"
+    },
+    {
+      "sentence": "This word is ___ confused with another.",
+      "answer": "easily",
+      "hint": "容易"
+    },
+    {
+      "sentence": "You can ___ find the shop on the corner.",
+      "answer": "easily",
+      "hint": "容易"
+    },
+    {
+      "sentence": "She is ___ the best player here.",
+      "answer": "easily",
+      "hint": "无疑"
+    },
+    {
+      "sentence": "The glass broke ___ in his hand.",
+      "answer": "easily",
+      "hint": "轻易"
+    }
+  ],
+  "review": [
+    "复述小女孩拉开抽屉的画面",
+    "记 easily 副 / easy 形",
+    "easily the best 表无疑",
+    "区分 easily / hardly"
+  ],
+  "writeSample": "The drawer opened {{w}}."
+}

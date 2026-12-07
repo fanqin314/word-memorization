@@ -1,0 +1,204 @@
+{
+  "word": "ending",
+  "ipaUK": "ˈendɪŋ",
+  "ipaUS": "ˈendɪŋ",
+  "pos": "n.",
+  "gloss": "结尾 · 结局",
+  "skin": {
+    "name": "结尾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "end（末端）+ -ing",
+    "origin": "走到头那一段",
+    "sense": "画面里演员拉手向台下鞠躬"
+  },
+  "scene": {
+    "main": "舞台上演员手拉手向台下鞠躬，红幕在两侧垂着，观众坐在暗处",
+    "sub": "走到头那一段",
+    "template": "ending",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ending",
+      "p": "/ˈendɪŋ/",
+      "m": "结尾"
+    },
+    {
+      "pos": "n.",
+      "w": "end",
+      "p": "/end/",
+      "m": "末端"
+    },
+    {
+      "pos": "v.",
+      "w": "end",
+      "p": "/end/",
+      "m": "结束"
+    },
+    {
+      "pos": "n.",
+      "w": "beginning",
+      "p": "/bɪˈɡɪnɪŋ/",
+      "m": "开头"
+    },
+    {
+      "pos": "n.",
+      "w": "conclusion",
+      "p": "/kənˈkluːʒn/",
+      "m": "结论"
+    },
+    {
+      "pos": "adj.",
+      "w": "final",
+      "p": "/ˈfaɪnl/",
+      "m": "最后的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a happy ending",
+      "meaning": "圆满结局"
+    },
+    {
+      "pattern": "the ending of the film",
+      "meaning": "电影的结尾"
+    },
+    {
+      "pattern": "a surprise ending",
+      "meaning": "意外的结尾"
+    },
+    {
+      "pattern": "beginning and ending",
+      "meaning": "开头与结尾"
+    },
+    {
+      "pattern": "a sad ending",
+      "meaning": "悲伤的结局"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The film has a happy {{w}}.",
+      "cn": "这部电影结局圆满。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} of the story surprised everyone.",
+      "cn": "故事的结尾让所有人意外。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I missed the {{w}} of the play.",
+      "cn": "我错过了戏的结尾。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} is also a new start.",
+      "cn": "每个结束也是新的开始。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ending 是名词",
+      "text": "end 可名可动。",
+      "wrong": "The story ends 也对",
+      "right": "The story has a good ending"
+    },
+    {
+      "tip": "ending 可数",
+      "text": "复数 endings。",
+      "wrong": "much ending",
+      "right": "many endings"
+    },
+    {
+      "tip": "happy ending 固定",
+      "text": "不说 happy end。",
+      "wrong": "a happy end",
+      "right": "a happy ending"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ending",
+        "结尾",
+        "a happy ending"
+      ],
+      [
+        "beginning",
+        "开头",
+        "the beginning of May"
+      ],
+      [
+        "conclusion",
+        "结尾；结论",
+        "in conclusion"
+      ],
+      [
+        "finale",
+        "终场",
+        "the grand finale"
+      ],
+      [
+        "result",
+        "结果",
+        "the final result"
+      ]
+    ],
+    "chant": "结尾 ending，开头 beginning，结论 conclusion，终场 finale。"
+  },
+  "fills": [
+    {
+      "sentence": "The film has a happy ___.",
+      "answer": "ending",
+      "hint": "结局"
+    },
+    {
+      "sentence": "The ___ of the story surprised everyone.",
+      "answer": "ending",
+      "hint": "结尾"
+    },
+    {
+      "sentence": "I missed the ___ of the play.",
+      "answer": "ending",
+      "hint": "结尾"
+    },
+    {
+      "sentence": "Every ___ is also a new start.",
+      "answer": "ending",
+      "hint": "结束"
+    },
+    {
+      "sentence": "She changed the ___ of her essay twice.",
+      "answer": "ending",
+      "hint": "结尾"
+    }
+  ],
+  "review": [
+    "复述演员鞠躬谢幕的画面",
+    "记 ending 名 / end 名动",
+    "happy ending",
+    "区分 ending / conclusion"
+  ],
+  "writeSample": "The film has a happy {{w}}."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "essay",
+  "ipaUK": "ˈeseɪ",
+  "ipaUS": "ˈeseɪ",
+  "pos": "n.",
+  "gloss": "文章 · 短文",
+  "skin": {
+    "name": "文章",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "essay < exagium（称量）",
+    "origin": "把想法称一称写下来",
+    "sense": "画面里她伏案写文章"
+  },
+  "scene": {
+    "main": "一位女子伏在桌前写文章，笔记本摊开，旁边堆着书和一杯茶，窗外是山",
+    "sub": "把想法称一称写下来",
+    "template": "essay",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "essay",
+      "p": "/ˈeseɪ/",
+      "m": "文章；论文"
+    },
+    {
+      "pos": "n.",
+      "w": "article",
+      "p": "/ˈɑːtɪkl/",
+      "m": "文章（报刊）"
+    },
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "论文"
+    },
+    {
+      "pos": "n.",
+      "w": "writing",
+      "p": "/ˈraɪtɪŋ/",
+      "m": "写作"
+    },
+    {
+      "pos": "n.",
+      "w": "paragraph",
+      "p": "/ˈpærəɡrɑːf/",
+      "m": "段落"
+    },
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "write an essay",
+      "meaning": "写文章"
+    },
+    {
+      "pattern": "a short essay",
+      "meaning": "短文"
+    },
+    {
+      "pattern": "an essay on",
+      "meaning": "关于…的文章"
+    },
+    {
+      "pattern": "essay question",
+      "meaning": "论述题"
+    },
+    {
+      "pattern": "mark an essay",
+      "meaning": "批改作文"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrote an {{w}} on city life.",
+      "cn": "她写了一篇关于城市生活的文章。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} must be handed in on Friday.",
+      "cn": "文章周五必须交。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How long should the {{w}} be?",
+      "cn": "这篇文章要写多长？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} won a small prize.",
+      "cn": "他的文章得了个小奖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "essay 指短文或论文",
+      "text": "article 指报刊文章。",
+      "wrong": "a newspaper essay",
+      "right": "a newspaper article"
+    },
+    {
+      "tip": "essay 可数",
+      "text": "复数 essays。",
+      "wrong": "much essay",
+      "right": "many essays"
+    },
+    {
+      "tip": "an essay on 用 on",
+      "text": "不用 of。",
+      "wrong": "an essay of war",
+      "right": "an essay on war"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "essay",
+        "短文；论文",
+        "a short essay"
+      ],
+      [
+        "article",
+        "报刊文章",
+        "a magazine article"
+      ],
+      [
+        "paper",
+        "学术论文",
+        "a research paper"
+      ],
+      [
+        "report",
+        "报告",
+        "a school report"
+      ],
+      [
+        "composition",
+        "作文",
+        "a composition class"
+      ]
+    ],
+    "chant": "短文 essay，报刊文章 article，论文 paper，作文 composition。"
+  },
+  "fills": [
+    {
+      "sentence": "She wrote an ___ on city life.",
+      "answer": "essay",
+      "hint": "文章"
+    },
+    {
+      "sentence": "The ___ must be handed in on Friday.",
+      "answer": "essay",
+      "hint": "文章"
+    },
+    {
+      "sentence": "How long should the ___ be?",
+      "answer": "essay",
+      "hint": "文章"
+    },
+    {
+      "sentence": "His ___ won a small prize.",
+      "answer": "essay",
+      "hint": "文章"
+    },
+    {
+      "sentence": "He spent all night on the history ___.",
+      "answer": "essay",
+      "hint": "论文"
+    }
+  ],
+  "review": [
+    "复述伏案写文章的女子",
+    "记 essay / article 之别",
+    "an essay on",
+    "复数 essays"
+  ],
+  "writeSample": "She wrote an {{w}} on city life."
+}

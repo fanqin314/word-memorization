@@ -1,0 +1,204 @@
+{
+  "word": "equipment",
+  "ipaUK": "ɪˈkwɪpmənt",
+  "ipaUS": "ɪˈkwɪpmənt",
+  "pos": "n.",
+  "gloss": "设备 · 装备",
+  "skin": {
+    "name": "设备",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "equip（装备）+ -ment",
+    "origin": "配齐那一套家什",
+    "sense": "画面里他跪在帐篷前整理装备"
+  },
+  "scene": {
+    "main": "帐篷前一个人跪着整理装备，睡袋、背包和锅具摊在草地上，远处是山",
+    "sub": "配齐那一套家什",
+    "template": "equipment",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "equipment",
+      "p": "/ɪˈkwɪpmənt/",
+      "m": "设备"
+    },
+    {
+      "pos": "v.",
+      "w": "equip",
+      "p": "/ɪˈkwɪp/",
+      "m": "装备"
+    },
+    {
+      "pos": "n.",
+      "w": "tool",
+      "p": "/tuːl/",
+      "m": "工具"
+    },
+    {
+      "pos": "n.",
+      "w": "device",
+      "p": "/dɪˈvaɪs/",
+      "m": "装置"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "adj.",
+      "w": "useful",
+      "p": "/ˈjuːsfl/",
+      "m": "有用的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "office equipment",
+      "meaning": "办公设备"
+    },
+    {
+      "pattern": "camping equipment",
+      "meaning": "露营装备"
+    },
+    {
+      "pattern": "a piece of equipment",
+      "meaning": "一件设备"
+    },
+    {
+      "pattern": "laboratory equipment",
+      "meaning": "实验室设备"
+    },
+    {
+      "pattern": "equip somebody with",
+      "meaning": "给某人配备"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They carried all the {{w}} up the hill.",
+      "cn": "他们把装备全背上山。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The lab bought new {{w}} last term.",
+      "cn": "实验室上学期买了新设备。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Each piece of {{w}} is checked twice.",
+      "cn": "每件设备都要检查两遍。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Good {{w}} makes the work safer.",
+      "cn": "好设备让工作更安全。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "equipment 不可数",
+      "text": "不说 an equipment。",
+      "wrong": "many equipments",
+      "right": "a piece of equipment"
+    },
+    {
+      "tip": "equip 双写 p",
+      "text": "equipped / equipping。",
+      "wrong": "equiped",
+      "right": "equipped"
+    },
+    {
+      "tip": "\"一件设备\"用 a piece of",
+      "text": "不用 a set 混。",
+      "wrong": "an equipment",
+      "right": "a piece of equipment"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "equipment",
+        "设备",
+        "office equipment"
+      ],
+      [
+        "tool",
+        "工具",
+        "a hand tool"
+      ],
+      [
+        "device",
+        "装置",
+        "a small device"
+      ],
+      [
+        "machine",
+        "机器",
+        "a heavy machine"
+      ],
+      [
+        "gear",
+        "装备（口语）",
+        "climbing gear"
+      ]
+    ],
+    "chant": "设备 equipment，工具 tool，装置 device，机器 machine。"
+  },
+  "fills": [
+    {
+      "sentence": "They carried all the ___ up the hill.",
+      "answer": "equipment",
+      "hint": "装备"
+    },
+    {
+      "sentence": "The lab bought new ___ last term.",
+      "answer": "equipment",
+      "hint": "设备"
+    },
+    {
+      "sentence": "Each piece of ___ is checked twice.",
+      "answer": "equipment",
+      "hint": "设备"
+    },
+    {
+      "sentence": "Good ___ makes the work safer.",
+      "answer": "equipment",
+      "hint": "设备"
+    },
+    {
+      "sentence": "He packed the camping ___ into the car.",
+      "answer": "equipment",
+      "hint": "装备"
+    }
+  ],
+  "review": [
+    "复述帐篷前整理装备的人",
+    "记 equipment 不可数",
+    "a piece of equipment",
+    "equip 双写 p"
+  ],
+  "writeSample": "They carried all the {{w}} up the hill."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "empty",
+  "ipaUK": "ˈempti",
+  "ipaUS": "ˈempti",
+  "pos": "adj. · v.",
+  "gloss": "空的 · 倒空",
+  "skin": {
+    "name": "空的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "empty < 古英 aemettig（空闲）",
+    "origin": "里面什么都不剩",
+    "sense": "画面里她把空碗举到眼前"
+  },
+  "scene": {
+    "main": "一个女孩把一只空碗举到眼前看，桌上铺着蓝白格布，窗边有绿植和画",
+    "sub": "里面什么都不剩",
+    "template": "empty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "empty",
+      "p": "/ˈempti/",
+      "m": "空的"
+    },
+    {
+      "pos": "v.",
+      "w": "empty",
+      "p": "/ˈempti/",
+      "m": "倒空"
+    },
+    {
+      "pos": "adj.",
+      "w": "full",
+      "p": "/fʊl/",
+      "m": "满的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bare",
+      "p": "/beə/",
+      "m": "光秃的"
+    },
+    {
+      "pos": "n.",
+      "w": "space",
+      "p": "/speɪs/",
+      "m": "空间"
+    },
+    {
+      "pos": "adj.",
+      "w": "vacant",
+      "p": "/ˈveɪkənt/",
+      "m": "空着的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an empty room",
+      "meaning": "空房间"
+    },
+    {
+      "pattern": "empty the bin",
+      "meaning": "倒垃圾"
+    },
+    {
+      "pattern": "empty promises",
+      "meaning": "空头承诺"
+    },
+    {
+      "pattern": "on an empty stomach",
+      "meaning": "空腹"
+    },
+    {
+      "pattern": "empty handed",
+      "meaning": "空手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She held up an {{w}} bowl and laughed.",
+      "cn": "她举起空碗笑起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please {{w}} the bin before you leave.",
+      "cn": "走之前把垃圾桶倒了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The classroom was {{w}} at seven.",
+      "cn": "七点教室是空的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not take medicine on an {{w}} stomach.",
+      "cn": "别空腹吃药。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "empty 形动同形",
+      "text": "过去式 emptied。",
+      "wrong": "emptied 写成 emptyed",
+      "right": "emptied"
+    },
+    {
+      "tip": "empty 与 vacant",
+      "text": "vacant 指座位空着可坐。",
+      "wrong": "a vacant bottle 表空瓶（可）",
+      "right": "an empty bottle"
+    },
+    {
+      "tip": "on an empty stomach",
+      "text": "固定搭配带 an。",
+      "wrong": "on empty stomach",
+      "right": "on an empty stomach"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "empty",
+        "空的",
+        "an empty box"
+      ],
+      [
+        "full",
+        "满的",
+        "a full cup"
+      ],
+      [
+        "bare",
+        "光秃的",
+        "bare branches"
+      ],
+      [
+        "vacant",
+        "空置的",
+        "a vacant seat"
+      ],
+      [
+        "hollow",
+        "中空的",
+        "a hollow tree"
+      ]
+    ],
+    "chant": "空的 empty，满的 full，光秃 bare，空置 vacant。"
+  },
+  "fills": [
+    {
+      "sentence": "She held up an ___ bowl and laughed.",
+      "answer": "empty",
+      "hint": "空"
+    },
+    {
+      "sentence": "Please ___ the bin before you leave.",
+      "answer": "empty",
+      "hint": "倒空"
+    },
+    {
+      "sentence": "The classroom was ___ at seven.",
+      "answer": "empty",
+      "hint": "空"
+    },
+    {
+      "sentence": "Do not take medicine on an ___ stomach.",
+      "answer": "empty",
+      "hint": "空"
+    },
+    {
+      "sentence": "He found the drawer completely ___.",
+      "answer": "empty",
+      "hint": "空的"
+    }
+  ],
+  "review": [
+    "复述举空碗的女孩",
+    "记 empty 形动同形",
+    "emptied 拼写",
+    "on an empty stomach"
+  ],
+  "writeSample": "She held up an {{w}} bowl and laughed."
+}

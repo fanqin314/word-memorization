@@ -1,0 +1,204 @@
+{
+  "word": "crowd",
+  "ipaUK": "kraʊd",
+  "ipaUS": "kraʊd",
+  "pos": "n.",
+  "gloss": "人群",
+  "skin": {
+    "name": "人群",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "crowd < crudan（挤压）",
+    "origin": "挤在一处的一群人",
+    "sense": "画面里广场上人头攒动"
+  },
+  "scene": {
+    "main": "旧城广场上喷泉边挤满人群，有人站着交谈，有人坐在台阶上，两侧是带百叶窗的老楼",
+    "sub": "挤在一处的一群人",
+    "template": "crowd",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "crowd",
+      "p": "/kraʊd/",
+      "m": "人群"
+    },
+    {
+      "pos": "adj.",
+      "w": "crowded",
+      "p": "/ˈkraʊdɪd/",
+      "m": "拥挤的"
+    },
+    {
+      "pos": "n.",
+      "w": "audience",
+      "p": "/ˈɔːdiəns/",
+      "m": "观众"
+    },
+    {
+      "pos": "n.",
+      "w": "public",
+      "p": "/ˈpʌblɪk/",
+      "m": "公众"
+    },
+    {
+      "pos": "v.",
+      "w": "gather",
+      "p": "/ˈɡæðə/",
+      "m": "聚集"
+    },
+    {
+      "pos": "adj.",
+      "w": "empty",
+      "p": "/ˈempti/",
+      "m": "空荡的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a large crowd",
+      "meaning": "一大群人"
+    },
+    {
+      "pattern": "crowds of people",
+      "meaning": "成群的人"
+    },
+    {
+      "pattern": "stand out from the crowd",
+      "meaning": "出众"
+    },
+    {
+      "pattern": "a crowded street",
+      "meaning": "拥挤的街道"
+    },
+    {
+      "pattern": "follow the crowd",
+      "meaning": "随大流"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} gathered in front of the fountain.",
+      "cn": "一群人聚在喷泉前。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The street was {{w}}ed at noon.",
+      "cn": "中午街上挤满了人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Try to avoid the {{w}} at the entrance.",
+      "cn": "尽量别走入口的人堆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He does not follow the {{w}}.",
+      "cn": "他不随大流。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "crowd 可数",
+      "text": "复数 crowds。",
+      "wrong": "much crowd",
+      "right": "many crowds"
+    },
+    {
+      "tip": "crowded 是形容词",
+      "text": "街道拥挤说 crowded。",
+      "wrong": "The street is crowd",
+      "right": "The street is crowded"
+    },
+    {
+      "tip": "a crowd of 后接复数",
+      "text": "a crowd of people。",
+      "wrong": "a crowd of person",
+      "right": "a crowd of people"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "crowd",
+        "人群",
+        "a large crowd"
+      ],
+      [
+        "audience",
+        "观众",
+        "a happy audience"
+      ],
+      [
+        "public",
+        "公众",
+        "the general public"
+      ],
+      [
+        "group",
+        "一群",
+        "a small group"
+      ],
+      [
+        "queue",
+        "队伍",
+        "a long queue"
+      ]
+    ],
+    "chant": "人群 crowd，观众 audience，公众 public，队伍 queue。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ gathered in front of the fountain.",
+      "answer": "crowd",
+      "hint": "人群"
+    },
+    {
+      "sentence": "The street was ___ed at noon.",
+      "answer": "crowd",
+      "hint": "拥挤"
+    },
+    {
+      "sentence": "Try to avoid the ___ at the entrance.",
+      "answer": "crowd",
+      "hint": "人堆"
+    },
+    {
+      "sentence": "He does not follow the ___.",
+      "answer": "crowd",
+      "hint": "大流"
+    },
+    {
+      "sentence": "___s of people waited outside the gate.",
+      "answer": "Crowd",
+      "hint": "一群"
+    }
+  ],
+  "review": [
+    "复述广场喷泉边的人堆",
+    "记 crowded 形容词",
+    "stand out from the crowd",
+    "区分 crowd / audience"
+  ],
+  "writeSample": "A {{w}} gathered in front of the fountain."
+}

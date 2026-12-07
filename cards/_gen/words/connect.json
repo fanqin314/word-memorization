@@ -1,0 +1,204 @@
+{
+  "word": "connect",
+  "ipaUK": "kəˈnekt",
+  "ipaUS": "kəˈnekt",
+  "pos": "v.",
+  "gloss": "连接 · 联系",
+  "skin": {
+    "name": "连接",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ nect（系）",
+    "origin": "把两头系上",
+    "sense": "画面里她把插头按进插座"
+  },
+  "scene": {
+    "main": "窗边一位女子蹲下身子，把电源插头按进墙上的插座，窗外是湖面和远山",
+    "sub": "把两头系上",
+    "template": "connect",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "connect",
+      "p": "/kəˈnekt/",
+      "m": "连接"
+    },
+    {
+      "pos": "n.",
+      "w": "connection",
+      "p": "/kəˈnekʃn/",
+      "m": "联系"
+    },
+    {
+      "pos": "v.",
+      "w": "disconnect",
+      "p": "/ˌdɪskəˈnekt/",
+      "m": "断开"
+    },
+    {
+      "pos": "n.",
+      "w": "plug",
+      "p": "/plʌɡ/",
+      "m": "插头"
+    },
+    {
+      "pos": "n.",
+      "w": "cable",
+      "p": "/ˈkeɪbl/",
+      "m": "电缆"
+    },
+    {
+      "pos": "v.",
+      "w": "link",
+      "p": "/lɪŋk/",
+      "m": "连接"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "connect to the internet",
+      "meaning": "连上网"
+    },
+    {
+      "pattern": "connect A with B",
+      "meaning": "把 A 和 B 连起来"
+    },
+    {
+      "pattern": "be connected with",
+      "meaning": "与…有关"
+    },
+    {
+      "pattern": "a direct connection",
+      "meaning": "直接联系"
+    },
+    {
+      "pattern": "connect the printer",
+      "meaning": "接上打印机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} the cable before you switch on.",
+      "cn": "开机前先把线接上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good roads {{w}} the village with the town.",
+      "cn": "好路把村子和镇子连起来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I cannot {{w}} to the wifi here.",
+      "cn": "这里我连不上无线网。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two events are closely {{w}}ed.",
+      "cn": "这两件事关系密切。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "connect 后接 to 或 with",
+      "text": "connect A to B。",
+      "wrong": "connect A and B 表物理接上（口语可）",
+      "right": "connect A to B"
+    },
+    {
+      "tip": "名词是 connection",
+      "text": "双 n。",
+      "wrong": "conection",
+      "right": "connection"
+    },
+    {
+      "tip": "be connected with 表\"有关\"",
+      "text": "不是物理连接。",
+      "wrong": "connected to the crime 表有关",
+      "right": "connected with the crime"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "connect",
+        "连接",
+        "connect the cable"
+      ],
+      [
+        "link",
+        "连接",
+        "link the two roads"
+      ],
+      [
+        "join",
+        "接合",
+        "join the pipes"
+      ],
+      [
+        "attach",
+        "附上",
+        "attach a file"
+      ],
+      [
+        "disconnect",
+        "断开",
+        "disconnect the power"
+      ]
+    ],
+    "chant": "连接 connect，连接 link，接合 join，断开 disconnect。"
+  },
+  "fills": [
+    {
+      "sentence": "___ the cable before you switch on.",
+      "answer": "Connect",
+      "hint": "连接"
+    },
+    {
+      "sentence": "Good roads ___ the village with the town.",
+      "answer": "connect",
+      "hint": "连接"
+    },
+    {
+      "sentence": "I cannot ___ to the wifi here.",
+      "answer": "connect",
+      "hint": "连"
+    },
+    {
+      "sentence": "The two events are closely ___ed.",
+      "answer": "connect",
+      "hint": "有关"
+    },
+    {
+      "sentence": "A short bridge ___s the two banks.",
+      "answer": "connect",
+      "hint": "连接"
+    }
+  ],
+  "review": [
+    "复述蹲下插插头的画面",
+    "记 con + nect 系",
+    "connect A to B",
+    "名词 connection 双 n"
+  ],
+  "writeSample": "{{w}} the cable before you switch on."
+}

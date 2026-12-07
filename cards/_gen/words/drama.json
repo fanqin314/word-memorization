@@ -1,0 +1,204 @@
+{
+  "word": "drama",
+  "ipaUK": "ˈdrɑːmə",
+  "ipaUS": "ˈdrɑːmə",
+  "pos": "n.",
+  "gloss": "戏剧 · 剧作",
+  "skin": {
+    "name": "戏剧",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "drama < dran（做、演）",
+    "origin": "扮起来演的那出",
+    "sense": "画面里两人穿戏服对戏"
+  },
+  "scene": {
+    "main": "舞台上一男一女穿着戏服对戏，红幕在两侧拉开，台下坐满观众的背影",
+    "sub": "扮起来演的那出",
+    "template": "drama",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "drama",
+      "p": "/ˈdrɑːmə/",
+      "m": "戏剧"
+    },
+    {
+      "pos": "adj.",
+      "w": "dramatic",
+      "p": "/drəˈmætɪk/",
+      "m": "戏剧性的"
+    },
+    {
+      "pos": "n.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "剧本；戏"
+    },
+    {
+      "pos": "n.",
+      "w": "actor",
+      "p": "/ˈæktə/",
+      "m": "演员"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "舞台"
+    },
+    {
+      "pos": "n.",
+      "w": "theatre",
+      "p": "/ˈθɪətə/",
+      "m": "剧院"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a TV drama",
+      "meaning": "电视剧"
+    },
+    {
+      "pattern": "drama school",
+      "meaning": "戏剧学校"
+    },
+    {
+      "pattern": "a drama club",
+      "meaning": "剧社"
+    },
+    {
+      "pattern": "the drama of",
+      "meaning": "…的戏剧性"
+    },
+    {
+      "pattern": "stage drama",
+      "meaning": "舞台剧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She joined the {{w}} club in her first term.",
+      "cn": "她第一学期加入了剧社。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} ends with a quiet scene.",
+      "cn": "这出戏以一场静戏收尾。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We watched a {{w}} on television.",
+      "cn": "我们在电视上看了一部剧。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the match kept us awake.",
+      "cn": "比赛的戏剧性让我们睡不着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "drama 可数",
+      "text": "a drama 一出戏。",
+      "wrong": "much drama 表很多戏（可）",
+      "right": "many dramas"
+    },
+    {
+      "tip": "drama 与 play",
+      "text": "play 指具体剧本。",
+      "wrong": "a stage play 也对",
+      "right": "a drama"
+    },
+    {
+      "tip": "dramatic 是形容词",
+      "text": "不是\"戏剧\"。",
+      "wrong": "a dramatic 表一出戏（误）",
+      "right": "a drama"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "drama",
+        "戏剧",
+        "a TV drama"
+      ],
+      [
+        "play",
+        "剧本",
+        "a one-act play"
+      ],
+      [
+        "opera",
+        "歌剧",
+        "a comic opera"
+      ],
+      [
+        "comedy",
+        "喜剧",
+        "a light comedy"
+      ],
+      [
+        "tragedy",
+        "悲剧",
+        "a Greek tragedy"
+      ]
+    ],
+    "chant": "戏剧 drama，剧本 play，歌剧 opera，喜剧 comedy。"
+  },
+  "fills": [
+    {
+      "sentence": "She joined the ___ club in her first term.",
+      "answer": "drama",
+      "hint": "戏剧"
+    },
+    {
+      "sentence": "The ___ ends with a quiet scene.",
+      "answer": "drama",
+      "hint": "戏"
+    },
+    {
+      "sentence": "We watched a ___ on television.",
+      "answer": "drama",
+      "hint": "剧"
+    },
+    {
+      "sentence": "The ___ of the match kept us awake.",
+      "answer": "drama",
+      "hint": "戏剧性"
+    },
+    {
+      "sentence": "He wrote a short ___ for the class.",
+      "answer": "drama",
+      "hint": "剧本"
+    }
+  ],
+  "review": [
+    "复述台上对戏的两人",
+    "记 drama / play 之别",
+    "dramatic 形容词",
+    "drama club 剧社"
+  ],
+  "writeSample": "She joined the {{w}} club in her first term."
+}

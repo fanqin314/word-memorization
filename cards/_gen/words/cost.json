@@ -1,0 +1,210 @@
+{
+  "word": "cost",
+  "ipaUK": "kɒst",
+  "ipaUS": "kɔːst",
+  "pos": "n. · v.",
+  "gloss": "费用 · 花费",
+  "skin": {
+    "name": "费用",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "cost < constare（站着付出）",
+    "origin": "为它掏出去的那些",
+    "sense": "画面里她在收银台前结账"
+  },
+  "scene": {
+    "main": "超市收银台前，一位女子提着装满蔬菜的篮子，手里捏着钱，收银员正扫货，柜台上摆着绿植",
+    "sub": "为它掏出去的那些",
+    "template": "cost",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cost",
+      "p": "/kɒst/",
+      "m": "费用"
+    },
+    {
+      "pos": "v.",
+      "w": "cost",
+      "p": "/kɒst/",
+      "m": "花费"
+    },
+    {
+      "pos": "adj.",
+      "w": "costly",
+      "p": "/ˈkɒstli/",
+      "m": "昂贵的"
+    },
+    {
+      "pos": "n.",
+      "w": "price",
+      "p": "/praɪs/",
+      "m": "价格"
+    },
+    {
+      "pos": "v.",
+      "w": "spend",
+      "p": "/spend/",
+      "m": "花费"
+    },
+    {
+      "pos": "adj.",
+      "w": "cheap",
+      "p": "/tʃiːp/",
+      "m": "便宜的"
+    },
+    {
+      "pos": "adj.",
+      "w": "expensive",
+      "p": "/ɪkˈspensɪv/",
+      "m": "贵的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the cost of living",
+      "meaning": "生活成本"
+    },
+    {
+      "pattern": "at any cost",
+      "meaning": "不惜代价"
+    },
+    {
+      "pattern": "cost a lot",
+      "meaning": "花很多钱"
+    },
+    {
+      "pattern": "low cost",
+      "meaning": "低成本"
+    },
+    {
+      "pattern": "cover the cost",
+      "meaning": "支付费用"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The trip {{w}} us less than we expected.",
+      "cn": "这趟旅行花的比我们预想的少。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must cut the {{w}} of production.",
+      "cn": "我们必须降低成本。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much does the ticket {{w}}?",
+      "cn": "票多少钱？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of living has risen sharply.",
+      "cn": "生活成本涨得厉害。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cost 过去式不变",
+      "text": "cost - cost - cost。",
+      "wrong": "costed 表花费",
+      "right": "cost"
+    },
+    {
+      "tip": "主语是物不是人",
+      "text": "人花费用 spend。",
+      "wrong": "I cost ten yuan",
+      "right": "It cost me ten yuan"
+    },
+    {
+      "tip": "costly 是形容词",
+      "text": "不是副词。",
+      "wrong": "It costs highly",
+      "right": "It is costly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cost",
+        "费用",
+        "the cost of the trip"
+      ],
+      [
+        "price",
+        "价格",
+        "the price of oil"
+      ],
+      [
+        "fee",
+        "服务费",
+        "a service fee"
+      ],
+      [
+        "charge",
+        "收费",
+        "a small charge"
+      ],
+      [
+        "expense",
+        "开支",
+        "travel expenses"
+      ]
+    ],
+    "chant": "费用 cost，价格 price，服务费 fee，开支 expense。"
+  },
+  "fills": [
+    {
+      "sentence": "The trip ___ us less than we expected.",
+      "answer": "cost",
+      "hint": "花费"
+    },
+    {
+      "sentence": "We must cut the ___ of production.",
+      "answer": "cost",
+      "hint": "成本"
+    },
+    {
+      "sentence": "How much does the ticket ___?",
+      "answer": "cost",
+      "hint": "花"
+    },
+    {
+      "sentence": "The ___ of living has risen sharply.",
+      "answer": "cost",
+      "hint": "成本"
+    },
+    {
+      "sentence": "It ___ me two hours to get there.",
+      "answer": "cost",
+      "hint": "花费"
+    }
+  ],
+  "review": [
+    "复述收银台前结账的女子",
+    "记 cost 三态同形",
+    "人花费用 spend",
+    "区分 cost / price"
+  ],
+  "writeSample": "The trip {{w}} us less than we expected."
+}

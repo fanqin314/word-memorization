@@ -1,0 +1,204 @@
+{
+  "word": "cross",
+  "ipaUK": "krɒs",
+  "ipaUS": "krɔːs",
+  "pos": "v. · n.",
+  "gloss": "穿过 · 十字",
+  "skin": {
+    "name": "穿过",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "cross < crux（十字架）",
+    "origin": "横过去那一道",
+    "sense": "画面里她正走过斑马线"
+  },
+  "scene": {
+    "main": "一位女子走在斑马线上过马路，两侧汽车停着等，远处一行行道树与楼",
+    "sub": "横过去那一道",
+    "template": "cross",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cross",
+      "p": "/krɒs/",
+      "m": "穿过"
+    },
+    {
+      "pos": "n.",
+      "w": "cross",
+      "p": "/krɒs/",
+      "m": "十字"
+    },
+    {
+      "pos": "n.",
+      "w": "crossing",
+      "p": "/ˈkrɒsɪŋ/",
+      "m": "人行横道"
+    },
+    {
+      "pos": "prep.",
+      "w": "across",
+      "p": "/əˈkrɒs/",
+      "m": "横过"
+    },
+    {
+      "pos": "adj.",
+      "w": "cross",
+      "p": "/krɒs/",
+      "m": "生气的（英口语）"
+    },
+    {
+      "pos": "n.",
+      "w": "bridge",
+      "p": "/brɪdʒ/",
+      "m": "桥"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cross the road",
+      "meaning": "过马路"
+    },
+    {
+      "pattern": "zebra crossing",
+      "meaning": "斑马线"
+    },
+    {
+      "pattern": "cross out",
+      "meaning": "划掉"
+    },
+    {
+      "pattern": "cross your mind",
+      "meaning": "忽然想到"
+    },
+    {
+      "pattern": "a cross wind",
+      "meaning": "侧风"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Look both ways before you {{w}} the road.",
+      "cn": "过马路前看两边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} out the wrong answers first.",
+      "cn": "先把错答案划掉。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Use the crossing to {{w}} the street.",
+      "cn": "走人行横道过街。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The idea never {{w}}ed my mind.",
+      "cn": "这念头我从没想过。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cross 与 across 不同",
+      "text": "cross 是动词，across 是介词。",
+      "wrong": "cross the street 表过街（正确）",
+      "right": "walk across the street"
+    },
+    {
+      "tip": "cross out 表划掉",
+      "text": "不是穿过去。",
+      "wrong": "cross the word 表划掉词",
+      "right": "cross out the word"
+    },
+    {
+      "tip": "crossing 是名词",
+      "text": "人行横道。",
+      "wrong": "cross road 表斑马线",
+      "right": "zebra crossing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cross",
+        "穿过",
+        "cross the road"
+      ],
+      [
+        "across",
+        "横过",
+        "walk across the road"
+      ],
+      [
+        "pass",
+        "经过",
+        "pass the bank"
+      ],
+      [
+        "through",
+        "穿过（内部）",
+        "through the tunnel"
+      ],
+      [
+        "over",
+        "越过",
+        "over the wall"
+      ]
+    ],
+    "chant": "穿过 cross，横过 across，经过 pass，越过 over。"
+  },
+  "fills": [
+    {
+      "sentence": "Look both ways before you ___ the road.",
+      "answer": "cross",
+      "hint": "过"
+    },
+    {
+      "sentence": "___ out the wrong answers first.",
+      "answer": "Cross",
+      "hint": "划掉"
+    },
+    {
+      "sentence": "Use the crossing to ___ the street.",
+      "answer": "cross",
+      "hint": "过"
+    },
+    {
+      "sentence": "The idea never ___ed my mind.",
+      "answer": "cross",
+      "hint": "想到"
+    },
+    {
+      "sentence": "They ___ed the river by boat.",
+      "answer": "cross",
+      "hint": "渡过"
+    }
+  ],
+  "review": [
+    "复述斑马线上的女子",
+    "记 cross 动 / across 介",
+    "cross out 划掉",
+    "区分 cross / across"
+  ],
+  "writeSample": "Look both ways before you {{w}} the road."
+}

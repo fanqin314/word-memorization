@@ -1,0 +1,204 @@
+{
+  "word": "clear",
+  "ipaUK": "klɪə",
+  "ipaUS": "klɪr",
+  "pos": "adj. · v.",
+  "gloss": "清楚的 · 清除",
+  "skin": {
+    "name": "清楚的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "clear < clarus（明亮）",
+    "origin": "亮得一眼看透",
+    "sense": "画面里镜筒里的山棱分明"
+  },
+  "scene": {
+    "main": "一副双筒望远镜正对雪山，两只镜片里山脊、云层与雪线纤毫可见，镜身压住画面下半",
+    "sub": "亮得一眼看透",
+    "template": "clear",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "clear",
+      "p": "/klɪə/",
+      "m": "清楚的"
+    },
+    {
+      "pos": "adv.",
+      "w": "clearly",
+      "p": "/ˈklɪəli/",
+      "m": "清楚地"
+    },
+    {
+      "pos": "n.",
+      "w": "clarity",
+      "p": "/ˈklærəti/",
+      "m": "清晰"
+    },
+    {
+      "pos": "v.",
+      "w": "clear",
+      "p": "/klɪə/",
+      "m": "清除"
+    },
+    {
+      "pos": "adj.",
+      "w": "unclear",
+      "p": "/ˌʌnˈklɪə/",
+      "m": "不清楚的"
+    },
+    {
+      "pos": "v.",
+      "w": "explain",
+      "p": "/ɪkˈspleɪn/",
+      "m": "说明"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "clear sky",
+      "meaning": "晴空"
+    },
+    {
+      "pattern": "make it clear",
+      "meaning": "说清楚"
+    },
+    {
+      "pattern": "clear up",
+      "meaning": "放晴；收拾"
+    },
+    {
+      "pattern": "a clear answer",
+      "meaning": "明确的回答"
+    },
+    {
+      "pattern": "keep clear of",
+      "meaning": "远离"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The sky was {{w}} after three days of rain.",
+      "cn": "下了三天雨，天放晴了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please make your point {{w}} and short.",
+      "cn": "请把观点说得清楚简短。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The picture on this screen is very {{w}}.",
+      "cn": "这块屏幕上的画面很清楚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the table before the guests came.",
+      "cn": "客人来之前他收拾了桌子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clear 形副同形",
+      "text": "作副词时多说 clearly。",
+      "wrong": "speak clear",
+      "right": "speak clearly"
+    },
+    {
+      "tip": "clear up 有两个意思",
+      "text": "放晴 / 收拾。",
+      "wrong": "clear the sky",
+      "right": "the sky clears up"
+    },
+    {
+      "tip": "clear 与 clean 不同",
+      "text": "clean 是干净。",
+      "wrong": "a clear room 表干净",
+      "right": "a clean room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clear",
+        "清楚的",
+        "a clear photo"
+      ],
+      [
+        "clean",
+        "干净的",
+        "a clean shirt"
+      ],
+      [
+        "obvious",
+        "明显的",
+        "an obvious mistake"
+      ],
+      [
+        "bright",
+        "明亮的",
+        "a bright room"
+      ],
+      [
+        "plain",
+        "明白的",
+        "plain words"
+      ]
+    ],
+    "chant": "清楚 clear，干净 clean，明显 obvious，明亮 bright。"
+  },
+  "fills": [
+    {
+      "sentence": "The sky was ___ after three days of rain.",
+      "answer": "clear",
+      "hint": "晴朗"
+    },
+    {
+      "sentence": "Please make your point ___ and short.",
+      "answer": "clear",
+      "hint": "清楚"
+    },
+    {
+      "sentence": "The picture on this screen is very ___.",
+      "answer": "clear",
+      "hint": "清楚"
+    },
+    {
+      "sentence": "He ___ed the table before the guests came.",
+      "answer": "clear",
+      "hint": "收拾"
+    },
+    {
+      "sentence": "Keep ___ of the wet floor.",
+      "answer": "clear",
+      "hint": "远离"
+    }
+  ],
+  "review": [
+    "复述望远镜里的雪山",
+    "记 clear < clarus 明亮",
+    "clear up 两义",
+    "区分 clear / clean"
+  ],
+  "writeSample": "The sky was {{w}} after three days of rain."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "customer",
+  "ipaUK": "ˈkʌstəmə",
+  "ipaUS": "ˈkʌstəmər",
+  "pos": "n.",
+  "gloss": "顾客",
+  "skin": {
+    "name": "顾客",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "custom（惯例、惠顾）+ -er（人）",
+    "origin": "常来照顾生意的那个人",
+    "sense": "画面里店员把纸袋递给他"
+  },
+  "scene": {
+    "main": "柜台后店员把一个纸袋递给面前的顾客，柜台上摆着一盆绿植，墙上挂着画",
+    "sub": "常来照顾生意的那个人",
+    "template": "customer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "client",
+      "p": "/ˈklaɪənt/",
+      "m": "客户"
+    },
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "n.",
+      "w": "service",
+      "p": "/ˈsɜːvɪs/",
+      "m": "服务"
+    },
+    {
+      "pos": "n.",
+      "w": "assistant",
+      "p": "/əˈsɪstənt/",
+      "m": "店员"
+    },
+    {
+      "pos": "n.",
+      "w": "market",
+      "p": "/ˈmɑːkɪt/",
+      "m": "市场"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a regular customer",
+      "meaning": "老主顾"
+    },
+    {
+      "pattern": "customer service",
+      "meaning": "客户服务"
+    },
+    {
+      "pattern": "serve a customer",
+      "meaning": "接待顾客"
+    },
+    {
+      "pattern": "the customer is always right",
+      "meaning": "顾客永远是对的"
+    },
+    {
+      "pattern": "a loyal customer",
+      "meaning": "忠实顾客"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The assistant handed the {{w}} a paper bag.",
+      "cn": "店员把纸袋递给顾客。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Good {{w}} service keeps people coming back.",
+      "cn": "好的客服让人回头。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We have a {{w}} waiting at the counter.",
+      "cn": "柜台有顾客在等。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most of their {{w}}s are local families.",
+      "cn": "他们的顾客多是本地家庭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "customer 指买东西的人",
+      "text": "client 指律师、会计的客户。",
+      "wrong": "a lawyer customer",
+      "right": "a lawyer client"
+    },
+    {
+      "tip": "customer 可数",
+      "text": "复数 customers。",
+      "wrong": "much customer",
+      "right": "many customers"
+    },
+    {
+      "tip": "customer service 不可数",
+      "text": "不说 a customer service。",
+      "wrong": "a customer service 表一项客服",
+      "right": "customer service"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "customer",
+        "顾客",
+        "a regular customer"
+      ],
+      [
+        "client",
+        "客户",
+        "a bank client"
+      ],
+      [
+        "guest",
+        "客人",
+        "a hotel guest"
+      ],
+      [
+        "passenger",
+        "乘客",
+        "a train passenger"
+      ],
+      [
+        "visitor",
+        "来访者",
+        "a museum visitor"
+      ]
+    ],
+    "chant": "顾客 customer，客户 client，客人 guest，乘客 passenger。"
+  },
+  "fills": [
+    {
+      "sentence": "The assistant handed the ___ a paper bag.",
+      "answer": "customer",
+      "hint": "顾客"
+    },
+    {
+      "sentence": "Good ___ service keeps people coming back.",
+      "answer": "customer",
+      "hint": "客户"
+    },
+    {
+      "sentence": "We have a ___ waiting at the counter.",
+      "answer": "customer",
+      "hint": "顾客"
+    },
+    {
+      "sentence": "Most of their ___s are local families.",
+      "answer": "customer",
+      "hint": "顾客"
+    },
+    {
+      "sentence": "A ___ asked to try on the shoes.",
+      "answer": "customer",
+      "hint": "顾客"
+    }
+  ],
+  "review": [
+    "复述店员递纸袋的画面",
+    "记 customer / client 之别",
+    "复数 customers",
+    "customer service 不可数"
+  ],
+  "writeSample": "The assistant handed the {{w}} a paper bag."
+}

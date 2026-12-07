@@ -1,0 +1,204 @@
+{
+  "word": "dish",
+  "ipaUK": "dɪʃ",
+  "ipaUS": "dɪʃ",
+  "pos": "n.",
+  "gloss": "盘子 · 一道菜",
+  "skin": {
+    "name": "盘子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "dish < discus（圆盘）",
+    "origin": "一只浅浅的圆盘",
+    "sense": "画面里草莓正被放进玻璃碗"
+  },
+  "scene": {
+    "main": "一只手把一颗草莓放到盛满草莓的玻璃碗里，桌布是蓝白格子，旁边一盆绿植",
+    "sub": "一只浅浅的圆盘",
+    "template": "dish",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dish",
+      "p": "/dɪʃ/",
+      "m": "盘子；菜"
+    },
+    {
+      "pos": "n.",
+      "w": "plate",
+      "p": "/pleɪt/",
+      "m": "平盘"
+    },
+    {
+      "pos": "n.",
+      "w": "bowl",
+      "p": "/bəʊl/",
+      "m": "碗"
+    },
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "n.",
+      "w": "recipe",
+      "p": "/ˈresəpi/",
+      "m": "食谱"
+    },
+    {
+      "pos": "v.",
+      "w": "wash",
+      "p": "/wɒʃ/",
+      "m": "洗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "do the dishes",
+      "meaning": "洗碗"
+    },
+    {
+      "pattern": "a main dish",
+      "meaning": "主菜"
+    },
+    {
+      "pattern": "a local dish",
+      "meaning": "地方菜"
+    },
+    {
+      "pattern": "a dish of strawberries",
+      "meaning": "一盘草莓"
+    },
+    {
+      "pattern": "dish out",
+      "meaning": "分发（口语）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She set a {{w}} of strawberries on the table.",
+      "cn": "她把一盘草莓放到桌上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} is made with fresh tomatoes.",
+      "cn": "这道菜用新鲜西红柿做。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who is going to do the {{w}}es?",
+      "cn": "谁来洗碗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every region has its own {{w}}es.",
+      "cn": "每个地方都有自己的菜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dish 与 plate",
+      "text": "dish 可深可浅，plate 是平盘。",
+      "wrong": "a soup plate 表汤碗",
+      "right": "a soup dish"
+    },
+    {
+      "tip": "\"洗碗\"用 do the dishes",
+      "text": "复数。",
+      "wrong": "do the dish",
+      "right": "do the dishes"
+    },
+    {
+      "tip": "dish 也可指一道菜",
+      "text": "不只是一只盘。",
+      "wrong": "a dish food",
+      "right": "a dish"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dish",
+        "盘；菜",
+        "a local dish"
+      ],
+      [
+        "plate",
+        "平盘",
+        "a dinner plate"
+      ],
+      [
+        "bowl",
+        "碗",
+        "a bowl of rice"
+      ],
+      [
+        "course",
+        "一道菜",
+        "a three-course meal"
+      ],
+      [
+        "tray",
+        "托盘",
+        "a tea tray"
+      ]
+    ],
+    "chant": "盘子 dish，平盘 plate，碗 bowl，托盘 tray。"
+  },
+  "fills": [
+    {
+      "sentence": "She set a ___ of strawberries on the table.",
+      "answer": "dish",
+      "hint": "盘"
+    },
+    {
+      "sentence": "This ___ is made with fresh tomatoes.",
+      "answer": "dish",
+      "hint": "菜"
+    },
+    {
+      "sentence": "Who is going to do the ___es?",
+      "answer": "dish",
+      "hint": "碗"
+    },
+    {
+      "sentence": "Every region has its own ___es.",
+      "answer": "dish",
+      "hint": "菜"
+    },
+    {
+      "sentence": "He passed me a shallow ___ of soup.",
+      "answer": "dish",
+      "hint": "碗"
+    }
+  ],
+  "review": [
+    "复述草莓玻璃碗的画面",
+    "记 do the dishes 复数",
+    "dish 也可指一道菜",
+    "区分 dish / plate"
+  ],
+  "writeSample": "She set a {{w}} of strawberries on the table."
+}

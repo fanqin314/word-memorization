@@ -1,0 +1,204 @@
+{
+  "word": "clever",
+  "ipaUK": "ˈklevə",
+  "ipaUS": "ˈklevər",
+  "pos": "adj.",
+  "gloss": "聪明的 · 机灵的",
+  "skin": {
+    "name": "聪明的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "clever < 古英 cliver（手快）",
+    "origin": "手快眼利的那股机灵",
+    "sense": "画面里孩子钻到沙发底下找"
+  },
+  "scene": {
+    "main": "一个男孩趴低身子钻到沙发底下摸索，母亲弯腰在旁指着一处，客厅墙上挂着画",
+    "sub": "手快眼利的那股机灵",
+    "template": "clever",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "clever",
+      "p": "/ˈklevə/",
+      "m": "聪明的"
+    },
+    {
+      "pos": "adj.",
+      "w": "smart",
+      "p": "/smɑːt/",
+      "m": "机灵的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wise",
+      "p": "/waɪz/",
+      "m": "有智慧的"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    },
+    {
+      "pos": "adv.",
+      "w": "cleverly",
+      "p": "/ˈklevəli/",
+      "m": "巧妙地"
+    },
+    {
+      "pos": "adj.",
+      "w": "stupid",
+      "p": "/ˈstjuːpɪd/",
+      "m": "笨的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a clever idea",
+      "meaning": "妙主意"
+    },
+    {
+      "pattern": "clever at maths",
+      "meaning": "擅长数学"
+    },
+    {
+      "pattern": "a clever trick",
+      "meaning": "巧妙的办法"
+    },
+    {
+      "pattern": "too clever by half",
+      "meaning": "聪明过头"
+    },
+    {
+      "pattern": "clever with hands",
+      "meaning": "手巧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was a {{w}} way to save space.",
+      "cn": "那是个省地方的巧办法。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She is {{w}} at finding shortcuts.",
+      "cn": "她很会找捷径。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "That was a {{w}} answer for a child.",
+      "cn": "对一个孩子来说那回答很聪明。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}} with his hands.",
+      "cn": "他手很巧。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clever 指机灵，不指学识",
+      "text": "学者用 learned。",
+      "wrong": "a clever professor 表博学",
+      "right": "a learned professor"
+    },
+    {
+      "tip": "比较级 cleverer",
+      "text": "也可 more clever。",
+      "wrong": "most cleverest",
+      "right": "cleverest"
+    },
+    {
+      "tip": "clever 有时带贬义",
+      "text": "\"小聪明\"。",
+      "wrong": "a clever answer 表狡猾（口语）",
+      "right": "a smart answer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clever",
+        "机灵的",
+        "a clever boy"
+      ],
+      [
+        "smart",
+        "聪明的",
+        "a smart answer"
+      ],
+      [
+        "wise",
+        "有智慧的",
+        "a wise old man"
+      ],
+      [
+        "bright",
+        "聪颖的",
+        "a bright student"
+      ],
+      [
+        "skilful",
+        "熟练的",
+        "a skilful worker"
+      ]
+    ],
+    "chant": "机灵 clever，聪明 smart，有智慧 wise，手巧 skilful。"
+  },
+  "fills": [
+    {
+      "sentence": "It was a ___ way to save space.",
+      "answer": "clever",
+      "hint": "巧妙的"
+    },
+    {
+      "sentence": "She is ___ at finding shortcuts.",
+      "answer": "clever",
+      "hint": "擅长"
+    },
+    {
+      "sentence": "That was a ___ answer for a child.",
+      "answer": "clever",
+      "hint": "聪明"
+    },
+    {
+      "sentence": "He is ___ with his hands.",
+      "answer": "clever",
+      "hint": "手巧"
+    },
+    {
+      "sentence": "What a ___ little trick!",
+      "answer": "clever",
+      "hint": "巧妙的"
+    }
+  ],
+  "review": [
+    "复述钻沙发底下找东西的男孩",
+    "记 clever 指机灵非学识",
+    "clever with hands 手巧",
+    "区分 clever / wise"
+  ],
+  "writeSample": "It was a {{w}} way to save space."
+}

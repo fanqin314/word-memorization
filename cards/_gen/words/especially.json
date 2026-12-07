@@ -1,0 +1,204 @@
+{
+  "word": "especially",
+  "ipaUK": "ɪˈspeʃəli",
+  "ipaUS": "ɪˈspeʃəli",
+  "pos": "adv.",
+  "gloss": "尤其 · 特别",
+  "skin": {
+    "name": "尤其",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "especial（特别的）+ -ly（地）",
+    "origin": "从一堆里挑出来那样",
+    "sense": "画面里桌上摆满一碗碗水果"
+  },
+  "scene": {
+    "main": "一个女孩坐在桌前，面前摆满一碗碗水果，她伸手在其中挑，窗外是蓝天",
+    "sub": "从一堆里挑出来那样",
+    "template": "especially",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "especially",
+      "p": "/ɪˈspeʃəli/",
+      "m": "尤其"
+    },
+    {
+      "pos": "adj.",
+      "w": "especial",
+      "p": "/ɪˈspeʃl/",
+      "m": "特别的"
+    },
+    {
+      "pos": "adv.",
+      "w": "particularly",
+      "p": "/pəˈtɪkjələli/",
+      "m": "特别"
+    },
+    {
+      "pos": "adv.",
+      "w": "specially",
+      "p": "/ˈspeʃəli/",
+      "m": "专门地"
+    },
+    {
+      "pos": "adj.",
+      "w": "special",
+      "p": "/ˈspeʃl/",
+      "m": "特别的"
+    },
+    {
+      "pos": "adv.",
+      "w": "generally",
+      "p": "/ˈdʒenərəli/",
+      "m": "通常"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "especially for",
+      "meaning": "专门为"
+    },
+    {
+      "pattern": "especially when",
+      "meaning": "尤其当"
+    },
+    {
+      "pattern": "especially good at",
+      "meaning": "特别擅长"
+    },
+    {
+      "pattern": "not especially",
+      "meaning": "不特别"
+    },
+    {
+      "pattern": "especially in winter",
+      "meaning": "尤其在冬天"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I like fruit, {{w}} strawberries.",
+      "cn": "我喜欢水果，尤其草莓。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The road is dangerous, {{w}} at night.",
+      "cn": "这条路危险，尤其夜里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is not {{w}} cold today.",
+      "cn": "今天不算特别冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} good at drawing.",
+      "cn": "她特别擅长画画。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "especially 与 specially",
+      "text": "especially 表尤其，specially 表专门。",
+      "wrong": "made especially for you 表专门（应 specially）",
+      "right": "made specially for you"
+    },
+    {
+      "tip": "别漏中间的 al",
+      "text": "especially。",
+      "wrong": "especally",
+      "right": "especially"
+    },
+    {
+      "tip": "especially 可放句首",
+      "text": "Especially in winter...。",
+      "wrong": "Especially, in winter 表尤其",
+      "right": "Especially in winter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "especially",
+        "尤其",
+        "especially in winter"
+      ],
+      [
+        "specially",
+        "专门地",
+        "made specially for you"
+      ],
+      [
+        "particularly",
+        "特别",
+        "particularly useful"
+      ],
+      [
+        "mostly",
+        "大多",
+        "mostly students"
+      ],
+      [
+        "generally",
+        "通常",
+        "generally speaking"
+      ]
+    ],
+    "chant": "尤其 especially，专门 specially，特别 particularly，通常 generally。"
+  },
+  "fills": [
+    {
+      "sentence": "I like fruit, ___ strawberries.",
+      "answer": "especially",
+      "hint": "尤其"
+    },
+    {
+      "sentence": "The road is dangerous, ___ at night.",
+      "answer": "especially",
+      "hint": "尤其"
+    },
+    {
+      "sentence": "It is not ___ cold today.",
+      "answer": "especially",
+      "hint": "特别"
+    },
+    {
+      "sentence": "She is ___ good at drawing.",
+      "answer": "especially",
+      "hint": "特别"
+    },
+    {
+      "sentence": "The shop is busy, ___ on Sundays.",
+      "answer": "especially",
+      "hint": "尤其"
+    }
+  ],
+  "review": [
+    "复述桌上摆满水果的女孩",
+    "记 especially / specially 之别",
+    "especially when",
+    "not especially"
+  ],
+  "writeSample": "I like fruit, {{w}} strawberries."
+}

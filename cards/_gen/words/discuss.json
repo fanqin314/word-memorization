@@ -1,0 +1,204 @@
+{
+  "word": "discuss",
+  "ipaUK": "dɪˈskʌs",
+  "ipaUS": "dɪˈskʌs",
+  "pos": "v.",
+  "gloss": "讨论",
+  "skin": {
+    "name": "讨论",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "dis-（分开）+ cut（摇、击）",
+    "origin": "把话头敲开来说",
+    "sense": "画面里三人围着草图纸"
+  },
+  "scene": {
+    "main": "三个人围在桌边，桌上摊着一张桥的草图，一人指着图说话，另两人低头看",
+    "sub": "把话头敲开来说",
+    "template": "discuss",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "discuss",
+      "p": "/dɪˈskʌs/",
+      "m": "讨论"
+    },
+    {
+      "pos": "n.",
+      "w": "discussion",
+      "p": "/dɪˈskʌʃn/",
+      "m": "讨论"
+    },
+    {
+      "pos": "v.",
+      "w": "talk",
+      "p": "/tɔːk/",
+      "m": "谈"
+    },
+    {
+      "pos": "v.",
+      "w": "argue",
+      "p": "/ˈɑːɡjuː/",
+      "m": "争论"
+    },
+    {
+      "pos": "n.",
+      "w": "topic",
+      "p": "/ˈtɒpɪk/",
+      "m": "话题"
+    },
+    {
+      "pos": "n.",
+      "w": "meeting",
+      "p": "/ˈmiːtɪŋ/",
+      "m": "会议"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "discuss a plan",
+      "meaning": "讨论方案"
+    },
+    {
+      "pattern": "discuss with somebody",
+      "meaning": "与某人讨论"
+    },
+    {
+      "pattern": "discuss the details",
+      "meaning": "讨论细节"
+    },
+    {
+      "pattern": "a heated discussion",
+      "meaning": "激烈讨论"
+    },
+    {
+      "pattern": "under discussion",
+      "meaning": "在讨论中"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed the bridge design for an hour.",
+      "cn": "他们讨论桥的设计讨论了一小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We will {{w}} the plan tomorrow morning.",
+      "cn": "明天上午我们讨论这个方案。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Let us {{w}} it after lunch.",
+      "cn": "午饭后我们再谈这事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The matter is still under {{w}}ion.",
+      "cn": "这事还在讨论中。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "discuss 直接接宾语",
+      "text": "不加 about。",
+      "wrong": "discuss about the plan",
+      "right": "discuss the plan"
+    },
+    {
+      "tip": "discuss 是动词",
+      "text": "名词 discussion。",
+      "wrong": "have a discuss",
+      "right": "have a discussion"
+    },
+    {
+      "tip": "under discussion 不加 the",
+      "text": "固定搭配。",
+      "wrong": "under the discussion",
+      "right": "under discussion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "discuss",
+        "讨论",
+        "discuss the plan"
+      ],
+      [
+        "talk about",
+        "谈论",
+        "talk about weather"
+      ],
+      [
+        "argue",
+        "争论",
+        "argue over money"
+      ],
+      [
+        "debate",
+        "辩论",
+        "debate the topic"
+      ],
+      [
+        "negotiate",
+        "谈判",
+        "negotiate a deal"
+      ]
+    ],
+    "chant": "讨论 discuss，谈论 talk about，辩论 debate，谈判 negotiate。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ed the bridge design for an hour.",
+      "answer": "discuss",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "We will ___ the plan tomorrow morning.",
+      "answer": "discuss",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "Let us ___ it after lunch.",
+      "answer": "discuss",
+      "hint": "谈"
+    },
+    {
+      "sentence": "The matter is still under ___ion.",
+      "answer": "discuss",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "The class ___ed the poem in groups.",
+      "answer": "discuss",
+      "hint": "讨论"
+    }
+  ],
+  "review": [
+    "复述围着桥草图的三个人",
+    "记 discuss 不加 about",
+    "名词 discussion",
+    "under discussion"
+  ],
+  "writeSample": "They {{w}}ed the bridge design for an hour."
+}

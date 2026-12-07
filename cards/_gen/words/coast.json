@@ -1,0 +1,204 @@
+{
+  "word": "coast",
+  "ipaUK": "kəʊst",
+  "ipaUS": "koʊst",
+  "pos": "n.",
+  "gloss": "海岸",
+  "skin": {
+    "name": "海岸",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "coast < costa（肋骨、侧边）",
+    "origin": "陆地靠着海的那道边",
+    "sense": "画面里一家人沿浪线走"
+  },
+  "scene": {
+    "main": "一家人赤脚走在沙滩上，左侧赭红崖壁直落海面，白浪一层层推上沙，天上一轮红日",
+    "sub": "陆地靠着海的那道边",
+    "template": "coast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "coast",
+      "p": "/kəʊst/",
+      "m": "海岸"
+    },
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "沙滩"
+    },
+    {
+      "pos": "n.",
+      "w": "shore",
+      "p": "/ʃɔː/",
+      "m": "岸"
+    },
+    {
+      "pos": "adj.",
+      "w": "coastal",
+      "p": "/ˈkəʊstl/",
+      "m": "沿海的"
+    },
+    {
+      "pos": "n.",
+      "w": "cliff",
+      "p": "/klɪf/",
+      "m": "悬崖"
+    },
+    {
+      "pos": "n.",
+      "w": "wave",
+      "p": "/weɪv/",
+      "m": "浪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "along the coast",
+      "meaning": "沿海岸"
+    },
+    {
+      "pattern": "the east coast",
+      "meaning": "东海岸"
+    },
+    {
+      "pattern": "coast line",
+      "meaning": "海岸线"
+    },
+    {
+      "pattern": "a coastal town",
+      "meaning": "海滨小镇"
+    },
+    {
+      "pattern": "off the coast",
+      "meaning": "离岸不远的海上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They drove along the {{w}} for two hours.",
+      "cn": "他们沿海岸开了两小时车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} here is famous for its red cliffs.",
+      "cn": "这里的海岸以红崖出名。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "A small town on the west {{w}} is our stop.",
+      "cn": "西海岸一个小镇是我们的落脚点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Fishing boats stayed close to the {{w}}.",
+      "cn": "渔船都贴着海岸走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "coast 指海岸线",
+      "text": "beach 指沙滩。",
+      "wrong": "play on the coast 表在沙滩玩",
+      "right": "play on the beach"
+    },
+    {
+      "tip": "on the coast 更常用",
+      "text": "不用 in。",
+      "wrong": "in the coast",
+      "right": "on the coast"
+    },
+    {
+      "tip": "coastal 是形容词",
+      "text": "coast 是名词。",
+      "wrong": "coast town",
+      "right": "coastal town"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "coast",
+        "海岸",
+        "along the coast"
+      ],
+      [
+        "beach",
+        "沙滩",
+        "a sandy beach"
+      ],
+      [
+        "shore",
+        "岸边",
+        "the far shore"
+      ],
+      [
+        "cliff",
+        "悬崖",
+        "a high cliff"
+      ],
+      [
+        "harbour",
+        "港口",
+        "a busy harbour"
+      ]
+    ],
+    "chant": "海岸 coast，沙滩 beach，岸边 shore，悬崖 cliff。"
+  },
+  "fills": [
+    {
+      "sentence": "They drove along the ___ for two hours.",
+      "answer": "coast",
+      "hint": "海岸"
+    },
+    {
+      "sentence": "The ___ here is famous for its red cliffs.",
+      "answer": "coast",
+      "hint": "海岸"
+    },
+    {
+      "sentence": "A small town on the west ___ is our stop.",
+      "answer": "coast",
+      "hint": "海岸"
+    },
+    {
+      "sentence": "Fishing boats stayed close to the ___.",
+      "answer": "coast",
+      "hint": "海岸"
+    },
+    {
+      "sentence": "A cold wind blew in from the ___.",
+      "answer": "coast",
+      "hint": "海岸"
+    }
+  ],
+  "review": [
+    "复述沙滩上一家人的画面",
+    "记 coast 海岸线 / beach 沙滩",
+    "on the coast",
+    "区分 coast / shore"
+  ],
+  "writeSample": "They drove along the {{w}} for two hours."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "definitely",
+  "ipaUK": "ˈdefɪnətli",
+  "ipaUS": "ˈdefɪnətli",
+  "pos": "adv.",
+  "gloss": "肯定地 · 绝对地",
+  "skin": {
+    "name": "肯定地",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "definite（定死的）+ -ly（地）",
+    "origin": "钉死了那样地",
+    "sense": "画面里他抬手指着相框确认"
+  },
+  "scene": {
+    "main": "客厅里一位男子坐在沙发上抬手指着墙上的相框，一位女子站在一旁听他说",
+    "sub": "钉死了那样地",
+    "template": "definitely",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "definitely",
+      "p": "/ˈdefɪnətli/",
+      "m": "肯定地"
+    },
+    {
+      "pos": "adj.",
+      "w": "definite",
+      "p": "/ˈdefɪnət/",
+      "m": "明确的"
+    },
+    {
+      "pos": "adv.",
+      "w": "certainly",
+      "p": "/ˈsɜːtnli/",
+      "m": "当然"
+    },
+    {
+      "pos": "adv.",
+      "w": "probably",
+      "p": "/ˈprɒbəbli/",
+      "m": "大概"
+    },
+    {
+      "pos": "adj.",
+      "w": "sure",
+      "p": "/ʃʊə/",
+      "m": "确定的"
+    },
+    {
+      "pos": "n.",
+      "w": "doubt",
+      "p": "/daʊt/",
+      "m": "怀疑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "definitely not",
+      "meaning": "绝对不"
+    },
+    {
+      "pattern": "definitely yes",
+      "meaning": "当然是"
+    },
+    {
+      "pattern": "almost definitely",
+      "meaning": "几乎肯定"
+    },
+    {
+      "pattern": "a definite answer",
+      "meaning": "明确的回答"
+    },
+    {
+      "pattern": "without doubt",
+      "meaning": "无疑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will {{w}} be there by eight.",
+      "cn": "我八点前肯定到。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is {{w}} the best choice for us.",
+      "cn": "这肯定是我们的最佳选择。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you coming? {{w}}!",
+      "cn": "你来吗？当然来！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}} remembers locking the door.",
+      "cn": "他确定自己锁了门。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "definitely 拼写",
+      "text": "finite 中间是 i。",
+      "wrong": "definately",
+      "right": "definitely"
+    },
+    {
+      "tip": "definitely 与 definitively",
+      "text": "后者表\"最终地\"。",
+      "wrong": "definitely decided 表一锤定音",
+      "right": "definitively decided"
+    },
+    {
+      "tip": "别用在疑问句表疑问",
+      "text": "疑问用 probably。",
+      "wrong": "Definitely? 表是吗（口语）",
+      "right": "Probably?"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "definitely",
+        "肯定地",
+        "definitely true"
+      ],
+      [
+        "certainly",
+        "当然",
+        "certainly not"
+      ],
+      [
+        "probably",
+        "大概",
+        "probably late"
+      ],
+      [
+        "possibly",
+        "也许",
+        "possibly wrong"
+      ],
+      [
+        "absolutely",
+        "绝对",
+        "absolutely right"
+      ]
+    ],
+    "chant": "肯定 definitely，当然 certainly，大概 probably，绝对 absolutely。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ be there by eight.",
+      "answer": "definitely",
+      "hint": "肯定"
+    },
+    {
+      "sentence": "This is ___ the best choice for us.",
+      "answer": "definitely",
+      "hint": "肯定"
+    },
+    {
+      "sentence": "Are you coming? ___!",
+      "answer": "Definitely",
+      "hint": "当然"
+    },
+    {
+      "sentence": "He ___ remembers locking the door.",
+      "answer": "definitely",
+      "hint": "确定"
+    },
+    {
+      "sentence": "That is ___ not what I meant.",
+      "answer": "definitely",
+      "hint": "绝对"
+    }
+  ],
+  "review": [
+    "复述指着相框说话的男子",
+    "记 finite 的拼写",
+    "definitely / definitively",
+    "肯定程度排序"
+  ],
+  "writeSample": "I will {{w}} be there by eight."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "expect",
+  "ipaUK": "ɪkˈspekt",
+  "ipaUS": "ɪkˈspekt",
+  "pos": "v.",
+  "gloss": "期待 · 预料",
+  "skin": {
+    "name": "期待",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ spect（看）",
+    "origin": "往外头望着等",
+    "sense": "画面里她撑伞站在坡上望远处"
+  },
+  "scene": {
+    "main": "阴云下一位女子撑开红伞站在坡上，望着远处的湖面，风把草压低",
+    "sub": "往外头望着等",
+    "template": "expect",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "expect",
+      "p": "/ɪkˈspekt/",
+      "m": "期待"
+    },
+    {
+      "pos": "n.",
+      "w": "expectation",
+      "p": "/ˌekspekˈteɪʃn/",
+      "m": "期望"
+    },
+    {
+      "pos": "adj.",
+      "w": "expected",
+      "p": "/ɪkˈspektɪd/",
+      "m": "预期的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unexpected",
+      "p": "/ˌʌnɪkˈspektɪd/",
+      "m": "意外的"
+    },
+    {
+      "pos": "v.",
+      "w": "hope",
+      "p": "/həʊp/",
+      "m": "希望"
+    },
+    {
+      "pos": "v.",
+      "w": "wait",
+      "p": "/weɪt/",
+      "m": "等"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "expect to do",
+      "meaning": "预计做"
+    },
+    {
+      "pattern": "expect somebody to do",
+      "meaning": "指望某人做"
+    },
+    {
+      "pattern": "as expected",
+      "meaning": "如预期"
+    },
+    {
+      "pattern": "beyond expectation",
+      "meaning": "超出预期"
+    },
+    {
+      "pattern": "expect rain",
+      "meaning": "预计有雨"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} rain by evening.",
+      "cn": "我们预计傍晚有雨。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I did not {{w}} to see you here.",
+      "cn": "我没料到会在这儿见到你。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train is {{w}}ed at six.",
+      "cn": "火车预计六点到。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The result was better than {{w}}ed.",
+      "cn": "结果比预期的好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "expect 后接不定式",
+      "text": "expect sb to do。",
+      "wrong": "I expect him coming",
+      "right": "I expect him to come"
+    },
+    {
+      "tip": "expect 与 wait for",
+      "text": "expect 是预料，wait for 是等。",
+      "wrong": "I am expecting the bus 表在等车（可）",
+      "right": "I am waiting for the bus"
+    },
+    {
+      "tip": "expected 是形容词",
+      "text": "be expected to。",
+      "wrong": "He is expect to come",
+      "right": "He is expected to come"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "expect",
+        "期待；预料",
+        "expect rain"
+      ],
+      [
+        "hope",
+        "希望",
+        "hope to win"
+      ],
+      [
+        "wait for",
+        "等待",
+        "wait for a bus"
+      ],
+      [
+        "predict",
+        "预测",
+        "predict the result"
+      ],
+      [
+        "suppose",
+        "猜想",
+        "I suppose so"
+      ]
+    ],
+    "chant": "期待 expect，希望 hope，等待 wait for，预测 predict。"
+  },
+  "fills": [
+    {
+      "sentence": "We ___ rain by evening.",
+      "answer": "expect",
+      "hint": "预计"
+    },
+    {
+      "sentence": "I did not ___ to see you here.",
+      "answer": "expect",
+      "hint": "料到"
+    },
+    {
+      "sentence": "The train is ___ed at six.",
+      "answer": "expect",
+      "hint": "预计"
+    },
+    {
+      "sentence": "The result was better than ___ed.",
+      "answer": "expect",
+      "hint": "预期"
+    },
+    {
+      "sentence": "She ___s him to call tonight.",
+      "answer": "expect",
+      "hint": "指望"
+    }
+  ],
+  "review": [
+    "复述撑伞望湖的女子",
+    "记 expect sb to do",
+    "be expected to",
+    "区分 expect / wait for"
+  ],
+  "writeSample": "We {{w}} rain by evening."
+}

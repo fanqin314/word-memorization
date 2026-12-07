@@ -1,0 +1,204 @@
+{
+  "word": "completely",
+  "ipaUK": "kəmˈpliːtli",
+  "ipaUS": "kəmˈpliːtli",
+  "pos": "adv.",
+  "gloss": "完全地 · 彻底地",
+  "skin": {
+    "name": "完全地",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "complete（完整）+ -ly（地）",
+    "origin": "一点不剩地",
+    "sense": "画面里水一直倒到杯口"
+  },
+  "scene": {
+    "main": "一只手提着玻璃壶往杯里倒水，水面刚好顶到杯沿，一滴也没有溢出来",
+    "sub": "一点不剩地",
+    "template": "completely",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "completely",
+      "p": "/kəmˈpliːtli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "adj.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完整的"
+    },
+    {
+      "pos": "adv.",
+      "w": "totally",
+      "p": "/ˈtəʊtəli/",
+      "m": "完全"
+    },
+    {
+      "pos": "adv.",
+      "w": "entirely",
+      "p": "/ɪnˈtaɪəli/",
+      "m": "全部地"
+    },
+    {
+      "pos": "adv.",
+      "w": "partly",
+      "p": "/ˈpɑːtli/",
+      "m": "部分地"
+    },
+    {
+      "pos": "n.",
+      "w": "completion",
+      "p": "/kəmˈpliːʃn/",
+      "m": "完成"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "completely different",
+      "meaning": "完全不同"
+    },
+    {
+      "pattern": "completely wrong",
+      "meaning": "完全错"
+    },
+    {
+      "pattern": "completely free",
+      "meaning": "完全免费"
+    },
+    {
+      "pattern": "completely forget",
+      "meaning": "彻底忘记"
+    },
+    {
+      "pattern": "completely change",
+      "meaning": "彻底改变"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two plans are {{w}} different.",
+      "cn": "这两个方案完全不同。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I {{w}} forgot about the meeting.",
+      "cn": "我把会忘得一干二净。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The glass was {{w}} full.",
+      "cn": "杯子装得满满的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village was {{w}} cut off by snow.",
+      "cn": "村子被雪完全封住了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "completely 不修饰名词",
+      "text": "修饰形容词或动词。",
+      "wrong": "a completely room",
+      "right": "a completely empty room"
+    },
+    {
+      "tip": "别与 complete 混",
+      "text": "complete 是形容词或动词。",
+      "wrong": "It is complete full",
+      "right": "It is completely full"
+    },
+    {
+      "tip": "completely 不与比较级连用",
+      "text": "说 much better。",
+      "wrong": "completely better",
+      "right": "much better"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "completely",
+        "完全地",
+        "completely full"
+      ],
+      [
+        "totally",
+        "完全",
+        "totally wrong"
+      ],
+      [
+        "entirely",
+        "全部地",
+        "entirely new"
+      ],
+      [
+        "partly",
+        "部分地",
+        "partly true"
+      ],
+      [
+        "nearly",
+        "几乎",
+        "nearly done"
+      ]
+    ],
+    "chant": "完全 completely，全部 entirely，部分 partly，几乎 nearly。"
+  },
+  "fills": [
+    {
+      "sentence": "The two plans are ___ different.",
+      "answer": "completely",
+      "hint": "完全"
+    },
+    {
+      "sentence": "I ___ forgot about the meeting.",
+      "answer": "completely",
+      "hint": "彻底"
+    },
+    {
+      "sentence": "The glass was ___ full.",
+      "answer": "completely",
+      "hint": "完全"
+    },
+    {
+      "sentence": "The village was ___ cut off by snow.",
+      "answer": "completely",
+      "hint": "完全"
+    },
+    {
+      "sentence": "Her answer was ___ wrong.",
+      "answer": "completely",
+      "hint": "完全"
+    }
+  ],
+  "review": [
+    "复述倒水到杯口的画面",
+    "记 complete + ly",
+    "不修饰名词",
+    "区分 completely / partly"
+  ],
+  "writeSample": "The two plans are {{w}} different."
+}

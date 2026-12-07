@@ -1,0 +1,204 @@
+{
+  "word": "event",
+  "ipaUK": "ɪˈvent",
+  "ipaUS": "ɪˈvent",
+  "pos": "n.",
+  "gloss": "事件 · 活动",
+  "skin": {
+    "name": "事件",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "e-（出）+ ven（来）+ -t",
+    "origin": "发生出来那件事",
+    "sense": "画面里广场上挂满彩旗"
+  },
+  "scene": {
+    "main": "小镇广场上挂满彩旗，人群熙攘，有人摆摊有人交谈，背后是旧城的楼",
+    "sub": "发生出来那件事",
+    "template": "event",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "event",
+      "p": "/ɪˈvent/",
+      "m": "事件；活动"
+    },
+    {
+      "pos": "adj.",
+      "w": "eventful",
+      "p": "/ɪˈventfl/",
+      "m": "多事的"
+    },
+    {
+      "pos": "n.",
+      "w": "activity",
+      "p": "/ækˈtɪvəti/",
+      "m": "活动"
+    },
+    {
+      "pos": "n.",
+      "w": "occasion",
+      "p": "/əˈkeɪʒn/",
+      "m": "场合"
+    },
+    {
+      "pos": "n.",
+      "w": "incident",
+      "p": "/ˈɪnsɪdənt/",
+      "m": "事件（小）"
+    },
+    {
+      "pos": "adj.",
+      "w": "major",
+      "p": "/ˈmeɪdʒə/",
+      "m": "重大的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a social event",
+      "meaning": "社交活动"
+    },
+    {
+      "pattern": "in the event of",
+      "meaning": "万一发生"
+    },
+    {
+      "pattern": "a major event",
+      "meaning": "重大事件"
+    },
+    {
+      "pattern": "a sporting event",
+      "meaning": "体育赛事"
+    },
+    {
+      "pattern": "the main event",
+      "meaning": "主要活动"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The festival is the biggest {{w}} of the year.",
+      "cn": "这个节庆是一年中最大的活动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In the {{w}} of rain, the match will move indoors.",
+      "cn": "万一下雨，比赛改到室内。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Two hundred people came to the {{w}}.",
+      "cn": "两百人参加了这场活动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was an {{w}} she never forgot.",
+      "cn": "那是她永远忘不掉的一件事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "event 与 incident",
+      "text": "incident 多指不愉快的小事件。",
+      "wrong": "a happy incident 表愉快的事（可）",
+      "right": "a happy event"
+    },
+    {
+      "tip": "in the event of 表万一",
+      "text": "后接名词。",
+      "wrong": "in the event of it rains",
+      "right": "in the event of rain"
+    },
+    {
+      "tip": "event 可数",
+      "text": "复数 events。",
+      "wrong": "much event",
+      "right": "many events"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "event",
+        "事件；活动",
+        "a social event"
+      ],
+      [
+        "incident",
+        "小事件",
+        "a small incident"
+      ],
+      [
+        "occasion",
+        "场合",
+        "a formal occasion"
+      ],
+      [
+        "activity",
+        "活动",
+        "outdoor activities"
+      ],
+      [
+        "affair",
+        "事务",
+        "a public affair"
+      ]
+    ],
+    "chant": "事件 event，小事件 incident，场合 occasion，活动 activity。"
+  },
+  "fills": [
+    {
+      "sentence": "The festival is the biggest ___ of the year.",
+      "answer": "event",
+      "hint": "活动"
+    },
+    {
+      "sentence": "In the ___ of rain, the match will move indoors.",
+      "answer": "event",
+      "hint": "万一"
+    },
+    {
+      "sentence": "Two hundred people came to the ___.",
+      "answer": "event",
+      "hint": "活动"
+    },
+    {
+      "sentence": "It was an ___ she never forgot.",
+      "answer": "event",
+      "hint": "事"
+    },
+    {
+      "sentence": "The school holds a sports ___ every spring.",
+      "answer": "event",
+      "hint": "赛事"
+    }
+  ],
+  "review": [
+    "复述挂满彩旗的广场",
+    "记 in the event of",
+    "event / incident 之别",
+    "复数 events"
+  ],
+  "writeSample": "The festival is the biggest {{w}} of the year."
+}

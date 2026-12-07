@@ -1,0 +1,204 @@
+{
+  "word": "diary",
+  "ipaUK": "ˈdaɪəri",
+  "ipaUS": "ˈdaɪəri",
+  "pos": "n.",
+  "gloss": "日记本",
+  "skin": {
+    "name": "日记本",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "diary < dies（日）",
+    "origin": "一天一页的那本",
+    "sense": "画面里男孩趴在灯下写"
+  },
+  "scene": {
+    "main": "夜里一个男孩趴在桌前写日记，台灯照在纸上，墙上贴着几张照片，猫睡在床脚",
+    "sub": "一天一页的那本",
+    "template": "diary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "diary",
+      "p": "/ˈdaɪəri/",
+      "m": "日记本"
+    },
+    {
+      "pos": "n.",
+      "w": "journal",
+      "p": "/ˈdʒɜːnl/",
+      "m": "日志"
+    },
+    {
+      "pos": "n.",
+      "w": "calendar",
+      "p": "/ˈkælɪndə/",
+      "m": "日历"
+    },
+    {
+      "pos": "n.",
+      "w": "record",
+      "p": "/ˈrekɔːd/",
+      "m": "记录"
+    },
+    {
+      "pos": "v.",
+      "w": "write",
+      "p": "/raɪt/",
+      "m": "写"
+    },
+    {
+      "pos": "adj.",
+      "w": "daily",
+      "p": "/ˈdeɪli/",
+      "m": "每日的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "keep a diary",
+      "meaning": "记日记"
+    },
+    {
+      "pattern": "a travel diary",
+      "meaning": "旅行日记"
+    },
+    {
+      "pattern": "write in a diary",
+      "meaning": "在日记里写"
+    },
+    {
+      "pattern": "a page of the diary",
+      "meaning": "日记的一页"
+    },
+    {
+      "pattern": "a daily diary",
+      "meaning": "日程本"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He kept a {{w}} all through his first year.",
+      "cn": "他第一年一直记日记。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wrote two lines in her {{w}} and slept.",
+      "cn": "她在日记里写了两行就睡了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I left my {{w}} on the train.",
+      "cn": "我把日记本落在火车上了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was full of small drawings.",
+      "cn": "日记本里画满了小画。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "diary 是日记本",
+      "text": "dairy 是奶制品。",
+      "wrong": "a dairy 表日记",
+      "right": "a diary"
+    },
+    {
+      "tip": "复数 diaries",
+      "text": "变 y 为 ies。",
+      "wrong": "diarys",
+      "right": "diaries"
+    },
+    {
+      "tip": "记日记用 keep",
+      "text": "也可 write a diary。",
+      "wrong": "do a diary",
+      "right": "keep a diary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "diary",
+        "日记本",
+        "keep a diary"
+      ],
+      [
+        "journal",
+        "日志",
+        "a work journal"
+      ],
+      [
+        "calendar",
+        "日历",
+        "a wall calendar"
+      ],
+      [
+        "notebook",
+        "笔记本",
+        "a small notebook"
+      ],
+      [
+        "schedule",
+        "日程",
+        "a busy schedule"
+      ]
+    ],
+    "chant": "日记本 diary，日志 journal，日历 calendar，笔记本 notebook。"
+  },
+  "fills": [
+    {
+      "sentence": "He kept a ___ all through his first year.",
+      "answer": "diary",
+      "hint": "日记"
+    },
+    {
+      "sentence": "She wrote two lines in her ___ and slept.",
+      "answer": "diary",
+      "hint": "日记"
+    },
+    {
+      "sentence": "I left my ___ on the train.",
+      "answer": "diary",
+      "hint": "日记本"
+    },
+    {
+      "sentence": "The ___ was full of small drawings.",
+      "answer": "diary",
+      "hint": "日记本"
+    },
+    {
+      "sentence": "Every night he wrote in his ___.",
+      "answer": "diary",
+      "hint": "日记"
+    }
+  ],
+  "review": [
+    "复述灯下写日记的男孩",
+    "记 diary / dairy 之别",
+    "复数 diaries",
+    "keep a diary"
+  ],
+  "writeSample": "He kept a {{w}} all through his first year."
+}

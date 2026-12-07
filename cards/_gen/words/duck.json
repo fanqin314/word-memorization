@@ -1,0 +1,204 @@
+{
+  "word": "duck",
+  "ipaUK": "dʌk",
+  "ipaUS": "dʌk",
+  "pos": "n. · v.",
+  "gloss": "鸭子 · 低头躲",
+  "skin": {
+    "name": "鸭子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "duck < 古英 duce（潜水者）",
+    "origin": "一头扎进水里的",
+    "sense": "画面里母鸭带小鸭游过"
+  },
+  "scene": {
+    "main": "池塘里一只母鸭带着几只小鸭游过，水面浮着芦苇，倒影拉长",
+    "sub": "一头扎进水里的",
+    "template": "duck",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "duck",
+      "p": "/dʌk/",
+      "m": "鸭子"
+    },
+    {
+      "pos": "v.",
+      "w": "duck",
+      "p": "/dʌk/",
+      "m": "低头躲"
+    },
+    {
+      "pos": "n.",
+      "w": "goose",
+      "p": "/ɡuːs/",
+      "m": "鹅"
+    },
+    {
+      "pos": "n.",
+      "w": "hen",
+      "p": "/hen/",
+      "m": "母鸡"
+    },
+    {
+      "pos": "n.",
+      "w": "pond",
+      "p": "/pɒnd/",
+      "m": "池塘"
+    },
+    {
+      "pos": "n.",
+      "w": "feather",
+      "p": "/ˈfeðə/",
+      "m": "羽毛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a wild duck",
+      "meaning": "野鸭"
+    },
+    {
+      "pattern": "duck down",
+      "meaning": "低头躲开"
+    },
+    {
+      "pattern": "roast duck",
+      "meaning": "烤鸭"
+    },
+    {
+      "pattern": "like a duck to water",
+      "meaning": "如鱼得水"
+    },
+    {
+      "pattern": "duck pond",
+      "meaning": "鸭池"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} led her young across the pond.",
+      "cn": "一只母鸭带着小鸭游过池塘。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed just as the ball flew past.",
+      "cn": "球飞过来时他一低头躲开了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We had roast {{w}} for dinner.",
+      "cn": "晚饭我们吃了烤鸭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took to the new job like a {{w}} to water.",
+      "cn": "她对新工作如鱼得水。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "duck 可数",
+      "text": "复数 ducks。",
+      "wrong": "much duck 表鸭肉（可）",
+      "right": "many ducks"
+    },
+    {
+      "tip": "duck 也作动词",
+      "text": "表低头躲。",
+      "wrong": "duck his head 表低头（可）",
+      "right": "duck behind the wall"
+    },
+    {
+      "tip": "公鸭是 drake",
+      "text": "母鸭才叫 duck。",
+      "wrong": "a male duck 表公鸭（可）",
+      "right": "a drake"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "duck",
+        "鸭",
+        "a wild duck"
+      ],
+      [
+        "goose",
+        "鹅",
+        "a grey goose"
+      ],
+      [
+        "hen",
+        "母鸡",
+        "a laying hen"
+      ],
+      [
+        "swan",
+        "天鹅",
+        "a white swan"
+      ],
+      [
+        "chicken",
+        "鸡",
+        "roast chicken"
+      ]
+    ],
+    "chant": "鸭 duck，鹅 goose，鸡 chicken，天鹅 swan。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ led her young across the pond.",
+      "answer": "duck",
+      "hint": "鸭"
+    },
+    {
+      "sentence": "He ___ed just as the ball flew past.",
+      "answer": "duck",
+      "hint": "低头躲"
+    },
+    {
+      "sentence": "We had roast ___ for dinner.",
+      "answer": "duck",
+      "hint": "鸭"
+    },
+    {
+      "sentence": "She took to the new job like a ___ to water.",
+      "answer": "duck",
+      "hint": "鸭"
+    },
+    {
+      "sentence": "Three ___s swam close to the bank.",
+      "answer": "duck",
+      "hint": "鸭"
+    }
+  ],
+  "review": [
+    "复述母鸭带小鸭的画面",
+    "记 duck 名/动两用",
+    "复数 ducks",
+    "like a duck to water"
+  ],
+  "writeSample": "A {{w}} led her young across the pond."
+}

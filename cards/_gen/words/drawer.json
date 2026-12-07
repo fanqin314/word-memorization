@@ -1,0 +1,204 @@
+{
+  "word": "drawer",
+  "ipaUK": "drɔː",
+  "ipaUS": "drɔː",
+  "pos": "n.",
+  "gloss": "抽屉",
+  "skin": {
+    "name": "抽屉",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "draw（拉）+ -er（物）",
+    "origin": "能拉出来的那一格",
+    "sense": "画面里抽屉被拉开露出小格"
+  },
+  "scene": {
+    "main": "一个人拉开一张木桌的抽屉，里面隔成许多小格，装着零碎物件，台灯在旁照",
+    "sub": "能拉出来的那一格",
+    "template": "drawer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "drawer",
+      "p": "/drɔː/",
+      "m": "抽屉"
+    },
+    {
+      "pos": "v.",
+      "w": "draw",
+      "p": "/drɔː/",
+      "m": "拉；画"
+    },
+    {
+      "pos": "n.",
+      "w": "shelf",
+      "p": "/ʃelf/",
+      "m": "架子"
+    },
+    {
+      "pos": "n.",
+      "w": "cupboard",
+      "p": "/ˈkʌbəd/",
+      "m": "橱柜"
+    },
+    {
+      "pos": "n.",
+      "w": "chest",
+      "p": "/tʃest/",
+      "m": "柜子"
+    },
+    {
+      "pos": "v.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "打开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "open a drawer",
+      "meaning": "拉开抽屉"
+    },
+    {
+      "pattern": "the top drawer",
+      "meaning": "最上面的抽屉"
+    },
+    {
+      "pattern": "a chest of drawers",
+      "meaning": "五斗柜"
+    },
+    {
+      "pattern": "in the drawer",
+      "meaning": "在抽屉里"
+    },
+    {
+      "pattern": "lock a drawer",
+      "meaning": "锁抽屉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He pulled open the {{w}} and looked inside.",
+      "cn": "他拉开抽屉往里看。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The keys are in the top {{w}}.",
+      "cn": "钥匙在最上面的抽屉里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} is stuck again.",
+      "cn": "这个抽屉又卡住了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A chest of {{w}}s stood by the wall.",
+      "cn": "墙边立着一只五斗柜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "drawer 与 draw",
+      "text": "drawer 是抽屉或拉的人。",
+      "wrong": "a draw 表抽屉",
+      "right": "a drawer"
+    },
+    {
+      "tip": "发音 /drɔː/",
+      "text": "不读 /ˈdrɔːə/。",
+      "wrong": "读成 draw-er",
+      "right": "/drɔː/"
+    },
+    {
+      "tip": "复数 drawers",
+      "text": "英口语也指内裤。",
+      "wrong": "draweres",
+      "right": "drawers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "drawer",
+        "抽屉",
+        "open the drawer"
+      ],
+      [
+        "shelf",
+        "架子",
+        "a bookshelf"
+      ],
+      [
+        "cupboard",
+        "橱柜",
+        "the kitchen cupboard"
+      ],
+      [
+        "box",
+        "箱子",
+        "a wooden box"
+      ],
+      [
+        "chest",
+        "大柜",
+        "a chest of drawers"
+      ]
+    ],
+    "chant": "抽屉 drawer，架子 shelf，橱柜 cupboard，箱子 box。"
+  },
+  "fills": [
+    {
+      "sentence": "He pulled open the ___ and looked inside.",
+      "answer": "drawer",
+      "hint": "抽屉"
+    },
+    {
+      "sentence": "The keys are in the top ___.",
+      "answer": "drawer",
+      "hint": "抽屉"
+    },
+    {
+      "sentence": "This ___ is stuck again.",
+      "answer": "drawer",
+      "hint": "抽屉"
+    },
+    {
+      "sentence": "A chest of ___s stood by the wall.",
+      "answer": "drawer",
+      "hint": "抽屉"
+    },
+    {
+      "sentence": "She kept the letters in a bottom ___.",
+      "answer": "drawer",
+      "hint": "抽屉"
+    }
+  ],
+  "review": [
+    "复述拉开的小格抽屉",
+    "记读音 /drɔː/",
+    "a chest of drawers",
+    "区分 drawer / shelf"
+  ],
+  "writeSample": "He pulled open the {{w}} and looked inside."
+}

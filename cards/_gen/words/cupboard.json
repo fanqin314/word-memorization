@@ -1,0 +1,204 @@
+{
+  "word": "cupboard",
+  "ipaUK": "ˈkʌbəd",
+  "ipaUS": "ˈkʌbərd",
+  "pos": "n.",
+  "gloss": "橱柜",
+  "skin": {
+    "name": "橱柜",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "cup（杯）+ board（板）",
+    "origin": "放杯盘的板架",
+    "sense": "画面里她把碗往吊柜里放"
+  },
+  "scene": {
+    "main": "厨房里一位女子踮脚把一只碗放进吊柜，柜里码着成摞的盘子和杯子，窗边立着绿植",
+    "sub": "放杯盘的板架",
+    "template": "cupboard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cupboard",
+      "p": "/ˈkʌbəd/",
+      "m": "橱柜"
+    },
+    {
+      "pos": "n.",
+      "w": "shelf",
+      "p": "/ʃelf/",
+      "m": "架子"
+    },
+    {
+      "pos": "n.",
+      "w": "cabinet",
+      "p": "/ˈkæbɪnət/",
+      "m": "柜子"
+    },
+    {
+      "pos": "n.",
+      "w": "drawer",
+      "p": "/drɔː/",
+      "m": "抽屉"
+    },
+    {
+      "pos": "n.",
+      "w": "kitchen",
+      "p": "/ˈkɪtʃɪn/",
+      "m": "厨房"
+    },
+    {
+      "pos": "n.",
+      "w": "plate",
+      "p": "/pleɪt/",
+      "m": "盘子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "kitchen cupboard",
+      "meaning": "厨房橱柜"
+    },
+    {
+      "pattern": "in the cupboard",
+      "meaning": "在柜子里"
+    },
+    {
+      "pattern": "a cupboard door",
+      "meaning": "柜门"
+    },
+    {
+      "pattern": "empty the cupboard",
+      "meaning": "把柜子腾空"
+    },
+    {
+      "pattern": "a wall cupboard",
+      "meaning": "吊柜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plates are kept in the top {{w}}.",
+      "cn": "盘子放在最上面的柜子里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She reached up and closed the {{w}} door.",
+      "cn": "她抬手把柜门关上。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The tea is in the {{w}} on your left.",
+      "cn": "茶在你左边的柜子里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A mouse had got into the {{w}}.",
+      "cn": "一只老鼠钻进了橱柜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cupboard 的 p 不发音",
+      "text": "读 /ˈkʌbəd/。",
+      "wrong": "读成 /ˈkʌpbɔːd/",
+      "right": "/ˈkʌbəd/"
+    },
+    {
+      "tip": "cupboard 与 cabinet",
+      "text": "cabinet 多为立柜。",
+      "wrong": "a kitchen cabinet 表吊柜（也可）",
+      "right": "a kitchen cupboard"
+    },
+    {
+      "tip": "复数 cupboards",
+      "text": "直接加 s。",
+      "wrong": "cupboardes",
+      "right": "cupboards"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cupboard",
+        "橱柜",
+        "the kitchen cupboard"
+      ],
+      [
+        "cabinet",
+        "柜子",
+        "a filing cabinet"
+      ],
+      [
+        "shelf",
+        "架子",
+        "a bookshelf"
+      ],
+      [
+        "drawer",
+        "抽屉",
+        "open the drawer"
+      ],
+      [
+        "wardrobe",
+        "衣柜",
+        "a wooden wardrobe"
+      ]
+    ],
+    "chant": "橱柜 cupboard，柜子 cabinet，架子 shelf，抽屉 drawer。"
+  },
+  "fills": [
+    {
+      "sentence": "The plates are kept in the top ___.",
+      "answer": "cupboard",
+      "hint": "橱柜"
+    },
+    {
+      "sentence": "She reached up and closed the ___ door.",
+      "answer": "cupboard",
+      "hint": "柜"
+    },
+    {
+      "sentence": "The tea is in the ___ on your left.",
+      "answer": "cupboard",
+      "hint": "柜子"
+    },
+    {
+      "sentence": "A mouse had got into the ___.",
+      "answer": "cupboard",
+      "hint": "橱柜"
+    },
+    {
+      "sentence": "He stacked the bowls in the ___.",
+      "answer": "cupboard",
+      "hint": "柜子"
+    }
+  ],
+  "review": [
+    "复述往吊柜里放碗的画面",
+    "记 p 不发音",
+    "复数 cupboards",
+    "区分 cupboard / cabinet"
+  ],
+  "writeSample": "The plates are kept in the top {{w}}."
+}

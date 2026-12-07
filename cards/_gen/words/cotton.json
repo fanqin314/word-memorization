@@ -1,0 +1,204 @@
+{
+  "word": "cotton",
+  "ipaUK": "ˈkɒtn",
+  "ipaUS": "ˈkɑːtn",
+  "pos": "n.",
+  "gloss": "棉花 · 棉布",
+  "skin": {
+    "name": "棉花",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "cotton < qutn（棉）",
+    "origin": "桃里裂出的那团白",
+    "sense": "画面里农人俯身摘棉桃"
+  },
+  "scene": {
+    "main": "戴草帽的农人在田间俯身摘棉花，棉桃裂开露出白絮，远处是一垄垄田和落日",
+    "sub": "桃里裂出的那团白",
+    "template": "cotton",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cotton",
+      "p": "/ˈkɒtn/",
+      "m": "棉花"
+    },
+    {
+      "pos": "n.",
+      "w": "wool",
+      "p": "/wʊl/",
+      "m": "羊毛"
+    },
+    {
+      "pos": "n.",
+      "w": "silk",
+      "p": "/sɪlk/",
+      "m": "丝"
+    },
+    {
+      "pos": "n.",
+      "w": "cloth",
+      "p": "/klɒθ/",
+      "m": "布"
+    },
+    {
+      "pos": "adj.",
+      "w": "soft",
+      "p": "/sɒft/",
+      "m": "柔软的"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "田"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cotton field",
+      "meaning": "棉田"
+    },
+    {
+      "pattern": "pure cotton",
+      "meaning": "纯棉"
+    },
+    {
+      "pattern": "cotton shirt",
+      "meaning": "棉衬衫"
+    },
+    {
+      "pattern": "pick cotton",
+      "meaning": "摘棉花"
+    },
+    {
+      "pattern": "cotton wool",
+      "meaning": "脱脂棉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wore a plain {{w}} shirt.",
+      "cn": "他穿了件素色棉衬衫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is picked by hand in some regions.",
+      "cn": "有些地方棉花还是手工摘。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is this shirt pure {{w}}?",
+      "cn": "这衬衫是纯棉的吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "White {{w}} filled the fields in autumn.",
+      "cn": "秋天白棉铺满田垄。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cotton 不可数",
+      "text": "不说 a cotton。",
+      "wrong": "a cotton 表一件棉衣",
+      "right": "a cotton shirt"
+    },
+    {
+      "tip": "cotton 指材料",
+      "text": "棉田是 cotton field。",
+      "wrong": "cotton garden",
+      "right": "cotton field"
+    },
+    {
+      "tip": "纯棉说 pure cotton",
+      "text": "不用 real cotton。",
+      "wrong": "true cotton",
+      "right": "pure cotton"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cotton",
+        "棉",
+        "a cotton shirt"
+      ],
+      [
+        "wool",
+        "羊毛",
+        "a wool coat"
+      ],
+      [
+        "silk",
+        "丝",
+        "a silk scarf"
+      ],
+      [
+        "linen",
+        "亚麻",
+        "a linen dress"
+      ],
+      [
+        "cloth",
+        "布",
+        "a piece of cloth"
+      ]
+    ],
+    "chant": "棉 cotton，羊毛 wool，丝 silk，亚麻 linen。"
+  },
+  "fills": [
+    {
+      "sentence": "He wore a plain ___ shirt.",
+      "answer": "cotton",
+      "hint": "棉"
+    },
+    {
+      "sentence": "___ is picked by hand in some regions.",
+      "answer": "Cotton",
+      "hint": "棉花"
+    },
+    {
+      "sentence": "Is this shirt pure ___?",
+      "answer": "cotton",
+      "hint": "棉"
+    },
+    {
+      "sentence": "White ___ filled the fields in autumn.",
+      "answer": "cotton",
+      "hint": "棉花"
+    },
+    {
+      "sentence": "She wiped the table with ___ wool.",
+      "answer": "cotton",
+      "hint": "脱脂棉"
+    }
+  ],
+  "review": [
+    "复述田间摘棉的农人",
+    "记 cotton 不可数",
+    "纯棉 pure cotton",
+    "区分 cotton / wool"
+  ],
+  "writeSample": "He wore a plain {{w}} shirt."
+}

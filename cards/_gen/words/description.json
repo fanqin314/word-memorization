@@ -1,0 +1,204 @@
+{
+  "word": "description",
+  "ipaUK": "dɪˈskrɪpʃn",
+  "ipaUS": "dɪˈskrɪpʃn",
+  "pos": "n.",
+  "gloss": "描述 · 说明",
+  "skin": {
+    "name": "描述",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "de-（向下）+ scrib（写）+ -tion",
+    "origin": "一笔一笔写下来",
+    "sense": "画面里他摊手比划着讲"
+  },
+  "scene": {
+    "main": "长椅上一位男子摊手向旁边的女子讲述，头顶浮出一个气泡，里面画着一只小狗",
+    "sub": "一笔一笔写下来",
+    "template": "description",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "description",
+      "p": "/dɪˈskrɪpʃn/",
+      "m": "描述"
+    },
+    {
+      "pos": "v.",
+      "w": "describe",
+      "p": "/dɪˈskraɪb/",
+      "m": "描述"
+    },
+    {
+      "pos": "adj.",
+      "w": "descriptive",
+      "p": "/dɪˈskrɪptɪv/",
+      "m": "描写的"
+    },
+    {
+      "pos": "n.",
+      "w": "detail",
+      "p": "/ˈdiːteɪl/",
+      "m": "细节"
+    },
+    {
+      "pos": "n.",
+      "w": "account",
+      "p": "/əˈkaʊnt/",
+      "m": "叙述"
+    },
+    {
+      "pos": "adj.",
+      "w": "vague",
+      "p": "/veɪɡ/",
+      "m": "含糊的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a detailed description",
+      "meaning": "详细描述"
+    },
+    {
+      "pattern": "match the description",
+      "meaning": "符合描述"
+    },
+    {
+      "pattern": "beyond description",
+      "meaning": "难以形容"
+    },
+    {
+      "pattern": "a job description",
+      "meaning": "职位说明"
+    },
+    {
+      "pattern": "give a description of",
+      "meaning": "描述"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} matched the man they saw.",
+      "cn": "这描述与他们见到的人相符。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Write a short {{w}} of your home town.",
+      "cn": "写一段你家乡的简短描述。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you give me a {{w}} of the bag?",
+      "cn": "你能描述一下那个包吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The view was beautiful beyond {{w}}.",
+      "cn": "那景美得难以形容。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "describe 是动词",
+      "text": "description 是名词。",
+      "wrong": "Can you description it",
+      "right": "Can you describe it"
+    },
+    {
+      "tip": "description 可数",
+      "text": "a description 一段描述。",
+      "wrong": "much description",
+      "right": "a detailed description"
+    },
+    {
+      "tip": "beyond description 固定",
+      "text": "不加 the。",
+      "wrong": "beyond the description",
+      "right": "beyond description"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "description",
+        "描述",
+        "a detailed description"
+      ],
+      [
+        "explanation",
+        "解释",
+        "a clear explanation"
+      ],
+      [
+        "account",
+        "叙述",
+        "an eye-witness account"
+      ],
+      [
+        "summary",
+        "摘要",
+        "a short summary"
+      ],
+      [
+        "definition",
+        "定义",
+        "a dictionary definition"
+      ]
+    ],
+    "chant": "描述 description，解释 explanation，叙述 account，摘要 summary。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ matched the man they saw.",
+      "answer": "description",
+      "hint": "描述"
+    },
+    {
+      "sentence": "Write a short ___ of your home town.",
+      "answer": "description",
+      "hint": "描述"
+    },
+    {
+      "sentence": "Can you give me a ___ of the bag?",
+      "answer": "description",
+      "hint": "描述"
+    },
+    {
+      "sentence": "The view was beautiful beyond ___.",
+      "answer": "description",
+      "hint": "形容"
+    },
+    {
+      "sentence": "Her ___ of the accident was very clear.",
+      "answer": "description",
+      "hint": "描述"
+    }
+  ],
+  "review": [
+    "复述长椅上比划讲述的男子",
+    "记 describe 动 / description 名",
+    "beyond description",
+    "区分 description / explanation"
+  ],
+  "writeSample": "The {{w}} matched the man they saw."
+}

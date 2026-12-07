@@ -1,0 +1,204 @@
+{
+  "word": "decision",
+  "ipaUK": "dɪˈsɪʒn",
+  "ipaUS": "dɪˈsɪʒn",
+  "pos": "n.",
+  "gloss": "决定 · 决心",
+  "skin": {
+    "name": "决定",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "decide（切下）+ -ion（名词）",
+    "origin": "切下去的那一刀",
+    "sense": "画面里他一个人往前走"
+  },
+  "scene": {
+    "main": "一名徒步者独自沿林间小径往前走，背包在肩，两侧是松树，远处山影和落日",
+    "sub": "切下去的那一刀",
+    "template": "decision",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "decision",
+      "p": "/dɪˈsɪʒn/",
+      "m": "决定"
+    },
+    {
+      "pos": "v.",
+      "w": "decide",
+      "p": "/dɪˈsaɪd/",
+      "m": "决定"
+    },
+    {
+      "pos": "adj.",
+      "w": "decisive",
+      "p": "/dɪˈsaɪsɪv/",
+      "m": "果断的"
+    },
+    {
+      "pos": "n.",
+      "w": "choice",
+      "p": "/tʃɔɪs/",
+      "m": "选择"
+    },
+    {
+      "pos": "n.",
+      "w": "judgment",
+      "p": "/ˈdʒʌdʒmənt/",
+      "m": "判断"
+    },
+    {
+      "pos": "v.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "改变"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a decision",
+      "meaning": "做决定"
+    },
+    {
+      "pattern": "a final decision",
+      "meaning": "最终决定"
+    },
+    {
+      "pattern": "reach a decision",
+      "meaning": "达成决定"
+    },
+    {
+      "pattern": "change your mind",
+      "meaning": "改变主意"
+    },
+    {
+      "pattern": "a hard decision",
+      "meaning": "艰难的决定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was not an easy {{w}} to leave home.",
+      "cn": "离家不是个容易的决定。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must reach a {{w}} before Friday.",
+      "cn": "周五前我们必须定下来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} is yours to make.",
+      "cn": "这个决定由你来做。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made the {{w}} alone and walked on.",
+      "cn": "他独自做了决定，继续往前走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"做决定\"用 make",
+      "text": "不用 do。",
+      "wrong": "do a decision",
+      "right": "make a decision"
+    },
+    {
+      "tip": "decision 可数",
+      "text": "复数 decisions。",
+      "wrong": "much decision",
+      "right": "many decisions"
+    },
+    {
+      "tip": "decide 是动词",
+      "text": "decision 是名词。",
+      "wrong": "He decision to go",
+      "right": "He decided to go"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "decision",
+        "决定",
+        "a final decision"
+      ],
+      [
+        "choice",
+        "选择",
+        "a hard choice"
+      ],
+      [
+        "judgment",
+        "判断",
+        "a fair judgment"
+      ],
+      [
+        "plan",
+        "计划",
+        "a travel plan"
+      ],
+      [
+        "conclusion",
+        "结论",
+        "reach a conclusion"
+      ]
+    ],
+    "chant": "决定 decision，选择 choice，判断 judgment，结论 conclusion。"
+  },
+  "fills": [
+    {
+      "sentence": "It was not an easy ___ to leave home.",
+      "answer": "decision",
+      "hint": "决定"
+    },
+    {
+      "sentence": "We must reach a ___ before Friday.",
+      "answer": "decision",
+      "hint": "决定"
+    },
+    {
+      "sentence": "The ___ is yours to make.",
+      "answer": "decision",
+      "hint": "决定"
+    },
+    {
+      "sentence": "He made the ___ alone and walked on.",
+      "answer": "decision",
+      "hint": "决定"
+    },
+    {
+      "sentence": "She changed her ___ at the last minute.",
+      "answer": "decision",
+      "hint": "决定"
+    }
+  ],
+  "review": [
+    "复述独自上路的那名徒步者",
+    "记 make a decision",
+    "decision 可数",
+    "decide 是动词"
+  ],
+  "writeSample": "It was not an easy {{w}} to leave home."
+}

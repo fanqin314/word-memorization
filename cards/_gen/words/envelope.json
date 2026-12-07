@@ -1,0 +1,204 @@
+{
+  "word": "envelope",
+  "ipaUK": "ˈenvələʊp",
+  "ipaUS": "ˈenvəloʊp",
+  "pos": "n.",
+  "gloss": "信封",
+  "skin": {
+    "name": "信封",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "en-（在内）+ velope（包裹）",
+    "origin": "把信裹在里头的那层",
+    "sense": "画面里两只手正压合封口"
+  },
+  "scene": {
+    "main": "两只手捏着一只蓝色信封，正把封口压合，背景是浅色的桌面和一个水瓶",
+    "sub": "把信裹在里头的那层",
+    "template": "envelope",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "envelope",
+      "p": "/ˈenvələʊp/",
+      "m": "信封"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "信"
+    },
+    {
+      "pos": "n.",
+      "w": "stamp",
+      "p": "/stæmp/",
+      "m": "邮票"
+    },
+    {
+      "pos": "n.",
+      "w": "address",
+      "p": "/əˈdres/",
+      "m": "地址"
+    },
+    {
+      "pos": "v.",
+      "w": "seal",
+      "p": "/siːl/",
+      "m": "封口"
+    },
+    {
+      "pos": "n.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮政"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "seal an envelope",
+      "meaning": "封信封"
+    },
+    {
+      "pattern": "address an envelope",
+      "meaning": "在信封上写地址"
+    },
+    {
+      "pattern": "a brown envelope",
+      "meaning": "牛皮纸信封"
+    },
+    {
+      "pattern": "inside the envelope",
+      "meaning": "信封里"
+    },
+    {
+      "pattern": "push the envelope",
+      "meaning": "突破常规"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sealed the {{w}} and posted it.",
+      "cn": "他封好信封寄了出去。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Write the address clearly on the {{w}}.",
+      "cn": "在信封上把地址写清楚。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a letter in the brown {{w}}.",
+      "cn": "牛皮纸信封里有一封信。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She opened the {{w}} with a knife.",
+      "cn": "她用刀拆开信封。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "envelope 重音在前",
+      "text": "/ˈenvələʊp/。",
+      "wrong": "读成 enveLOPE",
+      "right": "ENvelope"
+    },
+    {
+      "tip": "envelope 可数",
+      "text": "复数 envelopes。",
+      "wrong": "much envelope",
+      "right": "many envelopes"
+    },
+    {
+      "tip": "信封不是 envelop",
+      "text": "envelop 是动词\"包住\"。",
+      "wrong": "an envelop 表信封（误）",
+      "right": "an envelope"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "envelope",
+        "信封",
+        "seal the envelope"
+      ],
+      [
+        "letter",
+        "信",
+        "a short letter"
+      ],
+      [
+        "parcel",
+        "包裹",
+        "send a parcel"
+      ],
+      [
+        "package",
+        "包裹",
+        "a paper package"
+      ],
+      [
+        "stamp",
+        "邮票",
+        "a first-class stamp"
+      ]
+    ],
+    "chant": "信封 envelope，信 letter，包裹 parcel，邮票 stamp。"
+  },
+  "fills": [
+    {
+      "sentence": "He sealed the ___ and posted it.",
+      "answer": "envelope",
+      "hint": "信封"
+    },
+    {
+      "sentence": "Write the address clearly on the ___.",
+      "answer": "envelope",
+      "hint": "信封"
+    },
+    {
+      "sentence": "There is a letter in the brown ___.",
+      "answer": "envelope",
+      "hint": "信封"
+    },
+    {
+      "sentence": "She opened the ___ with a knife.",
+      "answer": "envelope",
+      "hint": "信封"
+    },
+    {
+      "sentence": "A small ___ lay on the mat.",
+      "answer": "envelope",
+      "hint": "信封"
+    }
+  ],
+  "review": [
+    "复述压合封口的两只手",
+    "记 envelope / envelop",
+    "重音在前",
+    "复数 envelopes"
+  ],
+  "writeSample": "He sealed the {{w}} and posted it."
+}

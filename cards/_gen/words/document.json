@@ -1,0 +1,204 @@
+{
+  "word": "document",
+  "ipaUK": "ˈdɒkjumənt",
+  "ipaUS": "ˈdɑːkjumənt",
+  "pos": "n.",
+  "gloss": "文件 · 文档",
+  "skin": {
+    "name": "文件",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "doc（教、示）+ -ment",
+    "origin": "写下来作凭据的东西",
+    "sense": "画面里她一手拿文件一手按电脑"
+  },
+  "scene": {
+    "main": "书桌前一位女子一手拿着一张盖了章的文件，另一只手放在笔记本电脑上，窗边有绿植",
+    "sub": "写下来作凭据的东西",
+    "template": "document",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "document",
+      "p": "/ˈdɒkjumənt/",
+      "m": "文件"
+    },
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "纸张；文件"
+    },
+    {
+      "pos": "n.",
+      "w": "file",
+      "p": "/faɪl/",
+      "m": "档案"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "表格"
+    },
+    {
+      "pos": "v.",
+      "w": "sign",
+      "p": "/saɪn/",
+      "m": "签字"
+    },
+    {
+      "pos": "adj.",
+      "w": "official",
+      "p": "/əˈfɪʃl/",
+      "m": "正式的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an official document",
+      "meaning": "正式文件"
+    },
+    {
+      "pattern": "sign a document",
+      "meaning": "签署文件"
+    },
+    {
+      "pattern": "a travel document",
+      "meaning": "旅行证件"
+    },
+    {
+      "pattern": "copy the document",
+      "meaning": "复印文件"
+    },
+    {
+      "pattern": "document a process",
+      "meaning": "记录流程"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please sign the {{w}} at the bottom.",
+      "cn": "请在文件末页签字。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Keep all {{w}}s in one folder.",
+      "cn": "把所有文件放在一个夹子里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "You need two travel {{w}}s.",
+      "cn": "你需要两份旅行证件。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was stamped and returned.",
+      "cn": "文件盖了章退了回来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "document 名词重音在前",
+      "text": "/ˈdɒkjumənt/，动词重音在后。",
+      "wrong": "名词读成 doCUment",
+      "right": "DOcument"
+    },
+    {
+      "tip": "document 可数",
+      "text": "复数 documents。",
+      "wrong": "much document",
+      "right": "many documents"
+    },
+    {
+      "tip": "document 也作动词",
+      "text": "表\"记录\"。",
+      "wrong": "document the meeting 表记录会议",
+      "right": "document the meeting"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "document",
+        "文件",
+        "an official document"
+      ],
+      [
+        "file",
+        "档案",
+        "open the file"
+      ],
+      [
+        "form",
+        "表格",
+        "fill in a form"
+      ],
+      [
+        "paper",
+        "论文；纸张",
+        "a sheet of paper"
+      ],
+      [
+        "record",
+        "记录",
+        "keep a record"
+      ]
+    ],
+    "chant": "文件 document，档案 file，表格 form，记录 record。"
+  },
+  "fills": [
+    {
+      "sentence": "Please sign the ___ at the bottom.",
+      "answer": "document",
+      "hint": "文件"
+    },
+    {
+      "sentence": "Keep all ___s in one folder.",
+      "answer": "document",
+      "hint": "文件"
+    },
+    {
+      "sentence": "You need two travel ___s.",
+      "answer": "document",
+      "hint": "证件"
+    },
+    {
+      "sentence": "The ___ was stamped and returned.",
+      "answer": "document",
+      "hint": "文件"
+    },
+    {
+      "sentence": "She filed the ___ in a grey box.",
+      "answer": "document",
+      "hint": "文件"
+    }
+  ],
+  "review": [
+    "复述手持文件的女子",
+    "记名词重音在前",
+    "document 可数",
+    "document 也作动词"
+  ],
+  "writeSample": "Please sign the {{w}} at the bottom."
+}

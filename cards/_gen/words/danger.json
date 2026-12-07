@@ -1,0 +1,204 @@
+{
+  "word": "danger",
+  "ipaUK": "ˈdeɪndʒə",
+  "ipaUS": "ˈdeɪndʒər",
+  "pos": "n.",
+  "gloss": "危险",
+  "skin": {
+    "name": "危险",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "danger < dominus（主人，掌权）",
+    "origin": "由人摆布的那处境",
+    "sense": "画面里崖边一人探身去拉另一人"
+  },
+  "scene": {
+    "main": "崖边两名徒步者，一人俯身去拉另一人的手，脚下就是深谷与湖面，风把草压低",
+    "sub": "由人摆布的那处境",
+    "template": "danger",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "danger",
+      "p": "/ˈdeɪndʒə/",
+      "m": "危险"
+    },
+    {
+      "pos": "adj.",
+      "w": "dangerous",
+      "p": "/ˈdeɪndʒərəs/",
+      "m": "危险的"
+    },
+    {
+      "pos": "adj.",
+      "w": "safe",
+      "p": "/seɪf/",
+      "m": "安全的"
+    },
+    {
+      "pos": "n.",
+      "w": "safety",
+      "p": "/ˈseɪfti/",
+      "m": "安全"
+    },
+    {
+      "pos": "n.",
+      "w": "risk",
+      "p": "/rɪsk/",
+      "m": "风险"
+    },
+    {
+      "pos": "v.",
+      "w": "warn",
+      "p": "/wɔːn/",
+      "m": "警告"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in danger",
+      "meaning": "处于危险中"
+    },
+    {
+      "pattern": "out of danger",
+      "meaning": "脱离危险"
+    },
+    {
+      "pattern": "a danger to",
+      "meaning": "对…是危险"
+    },
+    {
+      "pattern": "danger sign",
+      "meaning": "危险标志"
+    },
+    {
+      "pattern": "face danger",
+      "meaning": "面对危险"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The climbers were in great {{w}} on the cliff.",
+      "cn": "登山者在崖上处境很危险。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Thin ice is a {{w}} to children.",
+      "cn": "薄冰对孩子是危险。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is out of {{w}} now.",
+      "cn": "他现在脱离危险了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A red sign warns of the {{w}}.",
+      "cn": "一块红牌警告这处危险。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in danger 不加 the",
+      "text": "固定搭配。",
+      "wrong": "in the danger",
+      "right": "in danger"
+    },
+    {
+      "tip": "danger 名 / dangerous 形",
+      "text": "别混用。",
+      "wrong": "a danger road",
+      "right": "a dangerous road"
+    },
+    {
+      "tip": "a danger to 后接对象",
+      "text": "不是 for。",
+      "wrong": "a danger for children",
+      "right": "a danger to children"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "danger",
+        "危险",
+        "in danger"
+      ],
+      [
+        "risk",
+        "风险",
+        "take a risk"
+      ],
+      [
+        "threat",
+        "威胁",
+        "a threat to health"
+      ],
+      [
+        "hazard",
+        "隐患",
+        "a fire hazard"
+      ],
+      [
+        "safety",
+        "安全",
+        "road safety"
+      ]
+    ],
+    "chant": "危险 danger，风险 risk，威胁 threat，安全 safety。"
+  },
+  "fills": [
+    {
+      "sentence": "The climbers were in great ___ on the cliff.",
+      "answer": "danger",
+      "hint": "危险"
+    },
+    {
+      "sentence": "Thin ice is a ___ to children.",
+      "answer": "danger",
+      "hint": "危险"
+    },
+    {
+      "sentence": "He is out of ___ now.",
+      "answer": "danger",
+      "hint": "危险"
+    },
+    {
+      "sentence": "A red sign warns of the ___.",
+      "answer": "danger",
+      "hint": "危险"
+    },
+    {
+      "sentence": "The old bridge is a ___ to traffic.",
+      "answer": "danger",
+      "hint": "危险"
+    }
+  ],
+  "review": [
+    "复述崖边拉人的一幕",
+    "记 in danger 不加 the",
+    "danger 名 / dangerous 形",
+    "a danger to"
+  ],
+  "writeSample": "The climbers were in great {{w}} on the cliff."
+}

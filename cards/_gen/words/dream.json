@@ -1,0 +1,204 @@
+{
+  "word": "dream",
+  "ipaUK": "driːm",
+  "ipaUS": "driːm",
+  "pos": "n. · v.",
+  "gloss": "梦 · 梦想",
+  "skin": {
+    "name": "梦",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "dream < 古英 drom（欢闹）",
+    "origin": "睡里演的那一场",
+    "sense": "画面里孩子骑鲸飞过云"
+  },
+  "scene": {
+    "main": "一个孩子睡着了，头顶冒出一个梦的气泡，气泡里他骑在鲸背上飞过云层",
+    "sub": "睡里演的那一场",
+    "template": "dream",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "dream",
+      "p": "/driːm/",
+      "m": "梦"
+    },
+    {
+      "pos": "v.",
+      "w": "dream",
+      "p": "/driːm/",
+      "m": "做梦"
+    },
+    {
+      "pos": "n.",
+      "w": "nightmare",
+      "p": "/ˈnaɪtmeə/",
+      "m": "噩梦"
+    },
+    {
+      "pos": "n.",
+      "w": "wish",
+      "p": "/wɪʃ/",
+      "m": "愿望"
+    },
+    {
+      "pos": "n.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡眠"
+    },
+    {
+      "pos": "adj.",
+      "w": "real",
+      "p": "/rɪəl/",
+      "m": "真实的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have a dream",
+      "meaning": "做梦；有梦想"
+    },
+    {
+      "pattern": "dream of",
+      "meaning": "梦想"
+    },
+    {
+      "pattern": "a bad dream",
+      "meaning": "噩梦"
+    },
+    {
+      "pattern": "come true",
+      "meaning": "实现"
+    },
+    {
+      "pattern": "dream about",
+      "meaning": "梦到"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She had a strange {{w}} about flying whales.",
+      "cn": "她做了个怪梦，梦见会飞的鲸。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} is to become an engineer.",
+      "cn": "他的梦想是当工程师。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}}ed about the exam all night.",
+      "cn": "我一夜都梦到考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The little shop was her life long {{w}}.",
+      "cn": "这家小店是她一生的梦想。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dream of 表梦想",
+      "text": "about 表梦到。",
+      "wrong": "dream to be a doctor",
+      "right": "dream of being a doctor"
+    },
+    {
+      "tip": "过去式 dreamed 或 dreamt",
+      "text": "两者都可。",
+      "wrong": "dreamed 写成 dreamd",
+      "right": "dreamed"
+    },
+    {
+      "tip": "dream 可数",
+      "text": "复数 dreams。",
+      "wrong": "much dream",
+      "right": "many dreams"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dream",
+        "梦",
+        "a strange dream"
+      ],
+      [
+        "nightmare",
+        "噩梦",
+        "a terrible nightmare"
+      ],
+      [
+        "wish",
+        "愿望",
+        "make a wish"
+      ],
+      [
+        "goal",
+        "目标",
+        "reach a goal"
+      ],
+      [
+        "hope",
+        "希望",
+        "a ray of hope"
+      ]
+    ],
+    "chant": "梦 dream，噩梦 nightmare，愿望 wish，目标 goal。"
+  },
+  "fills": [
+    {
+      "sentence": "She had a strange ___ about flying whales.",
+      "answer": "dream",
+      "hint": "梦"
+    },
+    {
+      "sentence": "His ___ is to become an engineer.",
+      "answer": "dream",
+      "hint": "梦想"
+    },
+    {
+      "sentence": "I ___ed about the exam all night.",
+      "answer": "dream",
+      "hint": "梦到"
+    },
+    {
+      "sentence": "The little shop was her life long ___.",
+      "answer": "dream",
+      "hint": "梦想"
+    },
+    {
+      "sentence": "He woke from a bad ___ at three.",
+      "answer": "dream",
+      "hint": "梦"
+    }
+  ],
+  "review": [
+    "复述孩子骑鲸飞过云的梦",
+    "记 dream of / about 之别",
+    "dreamed / dreamt",
+    "区分 dream / wish"
+  ],
+  "writeSample": "She had a strange {{w}} about flying whales."
+}

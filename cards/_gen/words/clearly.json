@@ -1,0 +1,204 @@
+{
+  "word": "clearly",
+  "ipaUK": "ˈklɪəli",
+  "ipaUS": "ˈklɪrli",
+  "pos": "adv.",
+  "gloss": "清楚地 · 显然",
+  "skin": {
+    "name": "清楚地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "clear（清楚）+ -ly（地）",
+    "origin": "看得清那样地",
+    "sense": "画面里窗上那只鸟连羽毛都数得清"
+  },
+  "scene": {
+    "main": "一只蓝背橙胸的小鸟停在窗台，逆光下羽毛纹理分明，窗外枝条虚成一片浅影",
+    "sub": "看得清那样地",
+    "template": "clearly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "clearly",
+      "p": "/ˈklɪəli/",
+      "m": "清楚地"
+    },
+    {
+      "pos": "adj.",
+      "w": "clear",
+      "p": "/klɪə/",
+      "m": "清楚的"
+    },
+    {
+      "pos": "adv.",
+      "w": "obviously",
+      "p": "/ˈɒbviəsli/",
+      "m": "显然"
+    },
+    {
+      "pos": "adv.",
+      "w": "plainly",
+      "p": "/ˈpleɪnli/",
+      "m": "明白地"
+    },
+    {
+      "pos": "n.",
+      "w": "clarity",
+      "p": "/ˈklærəti/",
+      "m": "清晰"
+    },
+    {
+      "pos": "v.",
+      "w": "explain",
+      "p": "/ɪkˈspleɪn/",
+      "m": "解释"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "speak clearly",
+      "meaning": "说清楚"
+    },
+    {
+      "pattern": "clearly understand",
+      "meaning": "清楚理解"
+    },
+    {
+      "pattern": "clearly visible",
+      "meaning": "清晰可见"
+    },
+    {
+      "pattern": "clearly stated",
+      "meaning": "写明"
+    },
+    {
+      "pattern": "see clearly",
+      "meaning": "看明白"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bird was {{w}} visible against the glass.",
+      "cn": "那只鸟在玻璃前看得清清楚楚。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please state your reason {{w}} in one sentence.",
+      "cn": "请用一句话把理由说清楚。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I could not hear you {{w}} on the phone.",
+      "cn": "电话里我没听清你说话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} remembers the day they met.",
+      "cn": "她清楚地记得他们相识那天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "clearly 修饰动词",
+      "text": "放动词前后均可。",
+      "wrong": "He speaks clearly 表清楚地说（正确）",
+      "right": "He is clearly tired"
+    },
+    {
+      "tip": "clearly 不等于 cleanly",
+      "text": "cleanly 是干净利落。",
+      "wrong": "write cleanly 表写清楚",
+      "right": "write clearly"
+    },
+    {
+      "tip": "句首 Clearly 表\"显然\"",
+      "text": "不是\"清楚地\"。",
+      "wrong": "Clearly, he spoke. 表说清楚",
+      "right": "He spoke clearly"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "clearly",
+        "清楚地",
+        "speak clearly"
+      ],
+      [
+        "obviously",
+        "显然",
+        "obviously wrong"
+      ],
+      [
+        "exactly",
+        "确切地",
+        "exactly right"
+      ],
+      [
+        "directly",
+        "直接地",
+        "speak directly"
+      ],
+      [
+        "loudly",
+        "大声地",
+        "say it loudly"
+      ]
+    ],
+    "chant": "清楚 clearly，显然 obviously，确切 exactly，直接 directly。"
+  },
+  "fills": [
+    {
+      "sentence": "The bird was ___ visible against the glass.",
+      "answer": "clearly",
+      "hint": "清楚地"
+    },
+    {
+      "sentence": "Please state your reason ___ in one sentence.",
+      "answer": "clearly",
+      "hint": "清楚地"
+    },
+    {
+      "sentence": "I could not hear you ___ on the phone.",
+      "answer": "clearly",
+      "hint": "清楚地"
+    },
+    {
+      "sentence": "She ___ remembers the day they met.",
+      "answer": "clearly",
+      "hint": "清楚地"
+    },
+    {
+      "sentence": "The sign ___ says no parking.",
+      "answer": "clearly",
+      "hint": "清楚地"
+    }
+  ],
+  "review": [
+    "复述窗台上那只鸟",
+    "记 clear + ly",
+    "Clearly 句首表\"显然\"",
+    "区分 clearly / cleanly"
+  ],
+  "writeSample": "The bird was {{w}} visible against the glass."
+}

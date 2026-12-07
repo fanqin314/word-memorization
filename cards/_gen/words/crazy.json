@@ -1,0 +1,204 @@
+{
+  "word": "crazy",
+  "ipaUK": "ˈkreɪzi",
+  "ipaUS": "ˈkreɪzi",
+  "pos": "adj.",
+  "gloss": "疯狂的 · 痴迷的",
+  "skin": {
+    "name": "疯狂的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "crazy < craze（裂开、失常）",
+    "origin": "脑子裂了缝的",
+    "sense": "画面里两人在雪地里疯跑"
+  },
+  "scene": {
+    "main": "雪地里两个人张开手臂奔跑打闹，厚外套和围巾裹着，远山覆雪，天上一轮红日",
+    "sub": "脑子裂了缝的",
+    "template": "crazy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "crazy",
+      "p": "/ˈkreɪzi/",
+      "m": "疯狂的"
+    },
+    {
+      "pos": "n.",
+      "w": "craze",
+      "p": "/kreɪz/",
+      "m": "狂热"
+    },
+    {
+      "pos": "adj.",
+      "w": "mad",
+      "p": "/mæd/",
+      "m": "发疯的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wild",
+      "p": "/waɪld/",
+      "m": "狂野的"
+    },
+    {
+      "pos": "adj.",
+      "w": "silly",
+      "p": "/ˈsɪli/",
+      "m": "傻的"
+    },
+    {
+      "pos": "adv.",
+      "w": "madly",
+      "p": "/ˈmædli/",
+      "m": "疯狂地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "be crazy about",
+      "meaning": "痴迷于"
+    },
+    {
+      "pattern": "go crazy",
+      "meaning": "发疯"
+    },
+    {
+      "pattern": "a crazy idea",
+      "meaning": "疯狂的想法"
+    },
+    {
+      "pattern": "drive somebody crazy",
+      "meaning": "把某人逼疯"
+    },
+    {
+      "pattern": "crazy with joy",
+      "meaning": "欣喜若狂"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is {{w}} about old bicycles.",
+      "cn": "他痴迷旧自行车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "That sounds like a {{w}} idea, but it may work.",
+      "cn": "那听着像个疯主意，不过也许行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The noise is driving me {{w}}.",
+      "cn": "这噪声快把我逼疯了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They ran {{w}} in the first snow.",
+      "cn": "初雪里他们疯跑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be crazy about 表痴迷",
+      "text": "about 不换 for。",
+      "wrong": "crazy for music 表痴迷（也可）",
+      "right": "crazy about music"
+    },
+    {
+      "tip": "比较级 crazier",
+      "text": "变 y 为 i。",
+      "wrong": "more crazy 也可",
+      "right": "crazier"
+    },
+    {
+      "tip": "crazy 口语可指\"很棒\"",
+      "text": "看语气。",
+      "wrong": "crazy good 表很差",
+      "right": "crazy good 表极好"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "crazy",
+        "疯狂的",
+        "a crazy plan"
+      ],
+      [
+        "mad",
+        "发疯的",
+        "go mad"
+      ],
+      [
+        "wild",
+        "狂野的",
+        "a wild party"
+      ],
+      [
+        "silly",
+        "傻的",
+        "a silly joke"
+      ],
+      [
+        "wild about",
+        "极喜欢",
+        "wild about sport"
+      ]
+    ],
+    "chant": "疯狂 crazy，发疯 mad，狂野 wild，傻 silly。"
+  },
+  "fills": [
+    {
+      "sentence": "He is ___ about old bicycles.",
+      "answer": "crazy",
+      "hint": "痴迷"
+    },
+    {
+      "sentence": "That sounds like a ___ idea, but it may work.",
+      "answer": "crazy",
+      "hint": "疯狂"
+    },
+    {
+      "sentence": "The noise is driving me ___.",
+      "answer": "crazy",
+      "hint": "发疯"
+    },
+    {
+      "sentence": "They ran ___ in the first snow.",
+      "answer": "crazy",
+      "hint": "疯狂"
+    },
+    {
+      "sentence": "She went ___ when she heard the news.",
+      "answer": "crazy",
+      "hint": "发疯"
+    }
+  ],
+  "review": [
+    "复述雪地里疯跑的两人",
+    "记 be crazy about",
+    "比较级 crazier",
+    "区分 crazy / mad"
+  ],
+  "writeSample": "He is {{w}} about old bicycles."
+}

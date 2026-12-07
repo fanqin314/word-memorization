@@ -1,0 +1,204 @@
+{
+  "word": "engine",
+  "ipaUK": "ˈendʒɪn",
+  "ipaUS": "ˈendʒɪn",
+  "pos": "n.",
+  "gloss": "发动机 · 引擎",
+  "skin": {
+    "name": "发动机",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "engine < ingenium（天赋、巧思）",
+    "origin": "靠巧思做出会转的那台",
+    "sense": "画面里修理工俯身在车头里"
+  },
+  "scene": {
+    "main": "一名修车工俯身在掀开的车头盖里，握着扳手，机件油亮，身上是蓝色工装",
+    "sub": "靠巧思做出会转的那台",
+    "template": "engine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "engine",
+      "p": "/ˈendʒɪn/",
+      "m": "发动机"
+    },
+    {
+      "pos": "n.",
+      "w": "motor",
+      "p": "/ˈməʊtə/",
+      "m": "马达"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "fuel",
+      "p": "/ˈfjuːəl/",
+      "m": "燃料"
+    },
+    {
+      "pos": "n.",
+      "w": "car",
+      "p": "/kɑː/",
+      "m": "汽车"
+    },
+    {
+      "pos": "v.",
+      "w": "repair",
+      "p": "/rɪˈpeə/",
+      "m": "修理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "start the engine",
+      "meaning": "发动引擎"
+    },
+    {
+      "pattern": "a car engine",
+      "meaning": "汽车发动机"
+    },
+    {
+      "pattern": "the engine broke down",
+      "meaning": "引擎坏了"
+    },
+    {
+      "pattern": "engine oil",
+      "meaning": "机油"
+    },
+    {
+      "pattern": "a search engine",
+      "meaning": "搜索引擎"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He opened the bonnet and checked the {{w}}.",
+      "cn": "他打开车头盖检查发动机。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} started after three tries.",
+      "cn": "试了三次引擎才发动。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is something wrong with the {{w}}.",
+      "cn": "发动机有毛病。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A search {{w}} can find it in seconds.",
+      "cn": "搜索引擎几秒就能找到。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "engine 与 motor",
+      "text": "motor 多指电动机。",
+      "wrong": "an electric engine 表电动机（可）",
+      "right": "an electric motor"
+    },
+    {
+      "tip": "\"发动引擎\"用 start",
+      "text": "不用 open。",
+      "wrong": "open the engine",
+      "right": "start the engine"
+    },
+    {
+      "tip": "engine 可数",
+      "text": "复数 engines。",
+      "wrong": "much engine",
+      "right": "many engines"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "engine",
+        "发动机",
+        "a car engine"
+      ],
+      [
+        "motor",
+        "马达",
+        "an electric motor"
+      ],
+      [
+        "machine",
+        "机器",
+        "a washing machine"
+      ],
+      [
+        "turbine",
+        "涡轮",
+        "a steam turbine"
+      ],
+      [
+        "generator",
+        "发电机",
+        "a power generator"
+      ]
+    ],
+    "chant": "发动机 engine，马达 motor，机器 machine，涡轮 turbine。"
+  },
+  "fills": [
+    {
+      "sentence": "He opened the bonnet and checked the ___.",
+      "answer": "engine",
+      "hint": "发动机"
+    },
+    {
+      "sentence": "The ___ started after three tries.",
+      "answer": "engine",
+      "hint": "引擎"
+    },
+    {
+      "sentence": "There is something wrong with the ___.",
+      "answer": "engine",
+      "hint": "发动机"
+    },
+    {
+      "sentence": "A search ___ can find it in seconds.",
+      "answer": "engine",
+      "hint": "搜索"
+    },
+    {
+      "sentence": "Oil was leaking from the ___.",
+      "answer": "engine",
+      "hint": "发动机"
+    }
+  ],
+  "review": [
+    "复述俯身修车的工人",
+    "记 engine / motor 之别",
+    "start the engine",
+    "search engine 搜索引擎"
+  ],
+  "writeSample": "He opened the bonnet and checked the {{w}}."
+}

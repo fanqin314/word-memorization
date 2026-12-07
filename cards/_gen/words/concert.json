@@ -1,0 +1,204 @@
+{
+  "word": "concert",
+  "ipaUK": "ˈkɒnsət",
+  "ipaUS": "ˈkɑːnsərt",
+  "pos": "n.",
+  "gloss": "音乐会",
+  "skin": {
+    "name": "音乐会",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ cert（较量）",
+    "origin": "几件乐器凑在一处比着奏",
+    "sense": "画面里大提琴与钢琴同台"
+  },
+  "scene": {
+    "main": "舞台上一人拉大提琴一人弹三角钢琴，暖黄顶光落下来，台下坐满听众的背影",
+    "sub": "几件乐器凑在一处比着奏",
+    "template": "concert",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "concert",
+      "p": "/ˈkɒnsət/",
+      "m": "音乐会"
+    },
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuˈzɪʃn/",
+      "m": "音乐家"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "舞台"
+    },
+    {
+      "pos": "n.",
+      "w": "ticket",
+      "p": "/ˈtɪkɪt/",
+      "m": "票"
+    },
+    {
+      "pos": "n.",
+      "w": "audience",
+      "p": "/ˈɔːdiəns/",
+      "m": "听众"
+    },
+    {
+      "pos": "v.",
+      "w": "perform",
+      "p": "/pəˈfɔːm/",
+      "m": "演出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to a concert",
+      "meaning": "去听音乐会"
+    },
+    {
+      "pattern": "a live concert",
+      "meaning": "现场音乐会"
+    },
+    {
+      "pattern": "concert hall",
+      "meaning": "音乐厅"
+    },
+    {
+      "pattern": "give a concert",
+      "meaning": "开音乐会"
+    },
+    {
+      "pattern": "a rock concert",
+      "meaning": "摇滚音乐会"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We went to a {{w}} in the old hall.",
+      "cn": "我们去老音乐厅听了场音乐会。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} starts at eight, so leave early.",
+      "cn": "音乐会八点开始，早点走。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I could not get a {{w}} ticket.",
+      "cn": "我没买到音乐会票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} hall was full an hour before.",
+      "cn": "开演前一小时音乐厅就坐满了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "concert 是音乐会",
+      "text": "独奏会才是 recital。",
+      "wrong": "a piano concert 表独奏会",
+      "right": "a piano recital"
+    },
+    {
+      "tip": "in concert 表\"一致\"",
+      "text": "不指在音乐会上。",
+      "wrong": "sing in concert 表齐唱",
+      "right": "act in concert with"
+    },
+    {
+      "tip": "\"开音乐会\"用 give",
+      "text": "不用 make。",
+      "wrong": "make a concert",
+      "right": "give a concert"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "concert",
+        "音乐会",
+        "a live concert"
+      ],
+      [
+        "recital",
+        "独奏会",
+        "a piano recital"
+      ],
+      [
+        "opera",
+        "歌剧",
+        "watch an opera"
+      ],
+      [
+        "show",
+        "演出",
+        "a comedy show"
+      ],
+      [
+        "festival",
+        "音乐节",
+        "a jazz festival"
+      ]
+    ],
+    "chant": "音乐会 concert，独奏会 recital，歌剧 opera，演出 show。"
+  },
+  "fills": [
+    {
+      "sentence": "We went to a ___ in the old hall.",
+      "answer": "concert",
+      "hint": "音乐会"
+    },
+    {
+      "sentence": "The ___ starts at eight, so leave early.",
+      "answer": "concert",
+      "hint": "音乐会"
+    },
+    {
+      "sentence": "I could not get a ___ ticket.",
+      "answer": "concert",
+      "hint": "音乐会"
+    },
+    {
+      "sentence": "The ___ hall was full an hour before.",
+      "answer": "concert",
+      "hint": "音乐厅"
+    },
+    {
+      "sentence": "She gave a ___ for the whole school.",
+      "answer": "concert",
+      "hint": "音乐会"
+    }
+  ],
+  "review": [
+    "复述大提琴与钢琴同台的画面",
+    "记 con + cert",
+    "\"开音乐会\"用 give",
+    "区分 concert / recital"
+  ],
+  "writeSample": "We went to a {{w}} in the old hall."
+}

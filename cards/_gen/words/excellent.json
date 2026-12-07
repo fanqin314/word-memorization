@@ -1,0 +1,204 @@
+{
+  "word": "excellent",
+  "ipaUK": "ˈeksələnt",
+  "ipaUS": "ˈeksələnt",
+  "pos": "adj.",
+  "gloss": "极好的 · 出色的",
+  "skin": {
+    "name": "极好的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ cell（高）+ -ent",
+    "origin": "高出一头那样",
+    "sense": "画面里厨师端汤给客人"
+  },
+  "scene": {
+    "main": "厨师把一碗汤端到客人面前，客人抬头笑着道谢，餐厅里挂着灯，桌上摆着餐具",
+    "sub": "高出一头那样",
+    "template": "excellent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "excellent",
+      "p": "/ˈeksələnt/",
+      "m": "极好的"
+    },
+    {
+      "pos": "n.",
+      "w": "excellence",
+      "p": "/ˈeksələns/",
+      "m": "卓越"
+    },
+    {
+      "pos": "adj.",
+      "w": "good",
+      "p": "/ɡʊd/",
+      "m": "好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "perfect",
+      "p": "/ˈpɜːfɪkt/",
+      "m": "完美的"
+    },
+    {
+      "pos": "adj.",
+      "w": "poor",
+      "p": "/pɔː/",
+      "m": "差的"
+    },
+    {
+      "pos": "adv.",
+      "w": "very well",
+      "p": "/ˈveri wel/",
+      "m": "很好"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "excellent work",
+      "meaning": "出色的工作"
+    },
+    {
+      "pattern": "an excellent idea",
+      "meaning": "极好的主意"
+    },
+    {
+      "pattern": "excellent at",
+      "meaning": "擅长"
+    },
+    {
+      "pattern": "excellent quality",
+      "meaning": "优良品质"
+    },
+    {
+      "pattern": "excellent condition",
+      "meaning": "状况极好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The soup was {{w}}.",
+      "cn": "这汤非常好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She did {{w}} work on the project.",
+      "cn": "她在这个项目上做得非常出色。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Your report is {{w}}, thank you.",
+      "cn": "你的报告很好，谢谢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car is in {{w}} condition.",
+      "cn": "这辆车状况极好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "excellent 不用 very 修饰",
+      "text": "本身已含最高程度。",
+      "wrong": "very excellent",
+      "right": "excellent"
+    },
+    {
+      "tip": "excellent 可作感叹",
+      "text": "Excellent! 表太好了。",
+      "wrong": "Excellent 表优秀（可）",
+      "right": "Excellent!"
+    },
+    {
+      "tip": "excellence 是名词",
+      "text": "excellent 是形容词。",
+      "wrong": "He is excellence at maths",
+      "right": "He is excellent at maths"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "excellent",
+        "极好的",
+        "excellent work"
+      ],
+      [
+        "perfect",
+        "完美的",
+        "a perfect day"
+      ],
+      [
+        "good",
+        "好的",
+        "a good book"
+      ],
+      [
+        "outstanding",
+        "杰出的",
+        "outstanding results"
+      ],
+      [
+        "poor",
+        "差的",
+        "poor service"
+      ]
+    ],
+    "chant": "极好 excellent，完美 perfect，杰出的 outstanding，差的 poor。"
+  },
+  "fills": [
+    {
+      "sentence": "The soup was ___.",
+      "answer": "excellent",
+      "hint": "极好"
+    },
+    {
+      "sentence": "She did ___ work on the project.",
+      "answer": "excellent",
+      "hint": "出色"
+    },
+    {
+      "sentence": "Your report is ___, thank you.",
+      "answer": "excellent",
+      "hint": "很好"
+    },
+    {
+      "sentence": "The car is in ___ condition.",
+      "answer": "excellent",
+      "hint": "极好"
+    },
+    {
+      "sentence": "He is ___ at explaining hard ideas.",
+      "answer": "excellent",
+      "hint": "擅长"
+    }
+  ],
+  "review": [
+    "复述厨师端汤的画面",
+    "记不用 very 修饰",
+    "excellence 名词",
+    "Excellent! 感叹"
+  ],
+  "writeSample": "The soup was {{w}}, so we asked for more."
+}

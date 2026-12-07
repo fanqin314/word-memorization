@@ -1,0 +1,204 @@
+{
+  "word": "cucumber",
+  "ipaUK": "ˈkjuːkʌmbə",
+  "ipaUS": "ˈkjuːkʌmbər",
+  "pos": "n.",
+  "gloss": "黄瓜",
+  "skin": {
+    "name": "黄瓜",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "cucumber < cucumis（黄瓜）",
+    "origin": "架上挂着的青条",
+    "sense": "画面里她正在砧板上切片"
+  },
+  "scene": {
+    "main": "厨房里一位女子在木砧板上切黄瓜，刀边码着薄片，旁边一碗拌好的沙拉",
+    "sub": "架上挂着的青条",
+    "template": "cucumber",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cucumber",
+      "p": "/ˈkjuːkʌmbə/",
+      "m": "黄瓜"
+    },
+    {
+      "pos": "n.",
+      "w": "tomato",
+      "p": "/təˈmɑːtəʊ/",
+      "m": "西红柿"
+    },
+    {
+      "pos": "n.",
+      "w": "salad",
+      "p": "/ˈsæləd/",
+      "m": "沙拉"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "adj.",
+      "w": "fresh",
+      "p": "/freʃ/",
+      "m": "新鲜的"
+    },
+    {
+      "pos": "v.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "切片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a fresh cucumber",
+      "meaning": "一根新鲜黄瓜"
+    },
+    {
+      "pattern": "cucumber salad",
+      "meaning": "黄瓜沙拉"
+    },
+    {
+      "pattern": "slice a cucumber",
+      "meaning": "把黄瓜切片"
+    },
+    {
+      "pattern": "as cool as a cucumber",
+      "meaning": "非常镇定"
+    },
+    {
+      "pattern": "pickled cucumber",
+      "meaning": "腌黄瓜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She sliced a {{w}} into a green bowl.",
+      "cn": "她把一根黄瓜切进绿碗里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} salad goes well with fish.",
+      "cn": "黄瓜沙拉配鱼很好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Add one {{w}} and two tomatoes.",
+      "cn": "加一根黄瓜两个西红柿。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He stayed as cool as a {{w}}.",
+      "cn": "他镇定得很。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cucumber 可数",
+      "text": "复数 cucumbers。",
+      "wrong": "much cucumber 表很多根",
+      "right": "many cucumbers"
+    },
+    {
+      "tip": "黄瓜算蔬菜",
+      "text": "不按水果说。",
+      "wrong": "a cucumber fruit",
+      "right": "a cucumber"
+    },
+    {
+      "tip": "as cool as a cucumber",
+      "text": "固定比喻，别改词。",
+      "wrong": "as cold as a cucumber",
+      "right": "as cool as a cucumber"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cucumber",
+        "黄瓜",
+        "a fresh cucumber"
+      ],
+      [
+        "tomato",
+        "西红柿",
+        "a red tomato"
+      ],
+      [
+        "pumpkin",
+        "南瓜",
+        "a big pumpkin"
+      ],
+      [
+        "pepper",
+        "椒",
+        "a green pepper"
+      ],
+      [
+        "salad",
+        "沙拉",
+        "a mixed salad"
+      ]
+    ],
+    "chant": "黄瓜 cucumber，西红柿 tomato，南瓜 pumpkin，椒 pepper。"
+  },
+  "fills": [
+    {
+      "sentence": "She sliced a ___ into a green bowl.",
+      "answer": "cucumber",
+      "hint": "黄瓜"
+    },
+    {
+      "sentence": "A ___ salad goes well with fish.",
+      "answer": "cucumber",
+      "hint": "黄瓜"
+    },
+    {
+      "sentence": "Add one ___ and two tomatoes.",
+      "answer": "cucumber",
+      "hint": "黄瓜"
+    },
+    {
+      "sentence": "He stayed as cool as a ___.",
+      "answer": "cucumber",
+      "hint": "黄瓜"
+    },
+    {
+      "sentence": "Two ___s lay in the bottom of the bag.",
+      "answer": "cucumber",
+      "hint": "黄瓜"
+    }
+  ],
+  "review": [
+    "复述厨房切黄瓜的画面",
+    "记 cucumber 可数",
+    "as cool as a cucumber",
+    "区分 cucumber / tomato"
+  ],
+  "writeSample": "She sliced a {{w}} into a green bowl."
+}

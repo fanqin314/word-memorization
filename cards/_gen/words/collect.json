@@ -1,0 +1,204 @@
+{
+  "word": "collect",
+  "ipaUK": "kəˈlekt",
+  "ipaUS": "kəˈlekt",
+  "pos": "v.",
+  "gloss": "收集 · 收藏",
+  "skin": {
+    "name": "收集",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "col-（一起）+ lect（挑选）",
+    "origin": "把散着的挑到一处",
+    "sense": "画面里他把贝壳一个个码进木盒"
+  },
+  "scene": {
+    "main": "海边一个男孩跪在沙上，把捡来的贝壳一枚枚放进木托盘，身后是礁石和一片海",
+    "sub": "把散着的挑到一处",
+    "template": "collect",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "collect",
+      "p": "/kəˈlekt/",
+      "m": "收集"
+    },
+    {
+      "pos": "n.",
+      "w": "collection",
+      "p": "/kəˈlekʃn/",
+      "m": "收藏"
+    },
+    {
+      "pos": "n.",
+      "w": "collector",
+      "p": "/kəˈlektə/",
+      "m": "收藏者"
+    },
+    {
+      "pos": "v.",
+      "w": "gather",
+      "p": "/ˈɡæðə/",
+      "m": "聚集"
+    },
+    {
+      "pos": "v.",
+      "w": "pick up",
+      "p": "/pɪk ʌp/",
+      "m": "捡起"
+    },
+    {
+      "pos": "n.",
+      "w": "stamp",
+      "p": "/stæmp/",
+      "m": "邮票"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "collect stamps",
+      "meaning": "集邮"
+    },
+    {
+      "pattern": "collect data",
+      "meaning": "收集数据"
+    },
+    {
+      "pattern": "collect shells",
+      "meaning": "捡贝壳"
+    },
+    {
+      "pattern": "a private collection",
+      "meaning": "私人收藏"
+    },
+    {
+      "pattern": "collect money for",
+      "meaning": "为…募捐"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s shells every time he visits the sea.",
+      "cn": "他每次去海边都捡贝壳。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}}ed data from three hundred students.",
+      "cn": "我们从三百名学生那里收集了数据。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My brother {{w}}s old coins.",
+      "cn": "我弟弟收藏旧硬币。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}ion was shown in the town museum.",
+      "cn": "这批收藏在小镇博物馆展出。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "collect 与 gather 不同",
+      "text": "collect 有挑选，gather 只是聚。",
+      "wrong": "collect the crowd",
+      "right": "gather the crowd"
+    },
+    {
+      "tip": "\"集邮\"是 collect stamps",
+      "text": "不说 gather stamps。",
+      "wrong": "gather stamps",
+      "right": "collect stamps"
+    },
+    {
+      "tip": "collection 是收藏品",
+      "text": "collecting 是行为。",
+      "wrong": "his collecting of stamps 表收藏品",
+      "right": "his stamp collection"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "collect",
+        "收集",
+        "collect coins"
+      ],
+      [
+        "gather",
+        "聚集",
+        "gather wood"
+      ],
+      [
+        "pick up",
+        "捡起",
+        "pick up litter"
+      ],
+      [
+        "select",
+        "挑选",
+        "select a gift"
+      ],
+      [
+        "store",
+        "储存",
+        "store grain"
+      ]
+    ],
+    "chant": "收集 collect，聚集 gather，捡起 pick up，挑选 select。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___s shells every time he visits the sea.",
+      "answer": "collect",
+      "hint": "收集"
+    },
+    {
+      "sentence": "We ___ed data from three hundred students.",
+      "answer": "collect",
+      "hint": "收集"
+    },
+    {
+      "sentence": "My brother ___s old coins.",
+      "answer": "collect",
+      "hint": "收藏"
+    },
+    {
+      "sentence": "The ___ion was shown in the town museum.",
+      "answer": "collect",
+      "hint": "收藏"
+    },
+    {
+      "sentence": "They ___ed money for the flooded village.",
+      "answer": "collect",
+      "hint": "募捐"
+    }
+  ],
+  "review": [
+    "复述沙滩捡贝壳的男孩",
+    "记 col + lect 挑选",
+    "collection 是收藏品",
+    "区分 collect / gather"
+  ],
+  "writeSample": "He {{w}}s shells every time he visits the sea."
+}

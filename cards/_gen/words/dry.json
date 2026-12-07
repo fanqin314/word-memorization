@@ -1,0 +1,204 @@
+{
+  "word": "dry",
+  "ipaUK": "draɪ",
+  "ipaUS": "draɪ",
+  "pos": "adj. · v.",
+  "gloss": "干的 · 弄干",
+  "skin": {
+    "name": "干的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "dry < 古英 dryge（干）",
+    "origin": "水汽都散掉那样",
+    "sense": "画面里她把床单挂上晾绳"
+  },
+  "scene": {
+    "main": "两只手把洗好的白底蓝条纹床单挂上晾衣绳，阳光直晒在布面上，后面是篱笆与草",
+    "sub": "水汽都散掉那样",
+    "template": "dry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "dry",
+      "p": "/draɪ/",
+      "m": "干的"
+    },
+    {
+      "pos": "v.",
+      "w": "dry",
+      "p": "/draɪ/",
+      "m": "弄干"
+    },
+    {
+      "pos": "n.",
+      "w": "drought",
+      "p": "/draʊt/",
+      "m": "干旱"
+    },
+    {
+      "pos": "adj.",
+      "w": "wet",
+      "p": "/wet/",
+      "m": "湿的"
+    },
+    {
+      "pos": "adj.",
+      "w": "damp",
+      "p": "/dæmp/",
+      "m": "潮的"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dry clothes",
+      "meaning": "晾干衣服"
+    },
+    {
+      "pattern": "dry weather",
+      "meaning": "干燥的天气"
+    },
+    {
+      "pattern": "dry your hands",
+      "meaning": "擦干手"
+    },
+    {
+      "pattern": "run dry",
+      "meaning": "干涸"
+    },
+    {
+      "pattern": "dry up",
+      "meaning": "干透；枯竭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hang the sheets out to {{w}} in the sun.",
+      "cn": "把床单挂出去晒太阳晾干。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The weather has been {{w}} for weeks.",
+      "cn": "天气已经干燥好几周了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My throat is {{w}} after the long talk.",
+      "cn": "讲了这么久我嗓子发干。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The well ran {{w}} in August.",
+      "cn": "八月里井干涸了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dry 形动同形",
+      "text": "过去式 dried。",
+      "wrong": "dryed",
+      "right": "dried"
+    },
+    {
+      "tip": "dried 是\"晒干的\"",
+      "text": "形容词。",
+      "wrong": "dry fruit 表果干（英式可）",
+      "right": "dried fruit"
+    },
+    {
+      "tip": "dry up 表干透",
+      "text": "不是\"向上干\"。",
+      "wrong": "dry out 表变干（也可）",
+      "right": "dry up"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dry",
+        "干的",
+        "dry clothes"
+      ],
+      [
+        "wet",
+        "湿的",
+        "wet grass"
+      ],
+      [
+        "damp",
+        "潮的",
+        "a damp room"
+      ],
+      [
+        "dried",
+        "晒干的",
+        "dried fish"
+      ],
+      [
+        "empty",
+        "空的",
+        "an empty well"
+      ]
+    ],
+    "chant": "干的 dry，湿的 wet，潮的 damp，晒干的 dried。"
+  },
+  "fills": [
+    {
+      "sentence": "Hang the sheets out to ___ in the sun.",
+      "answer": "dry",
+      "hint": "晾干"
+    },
+    {
+      "sentence": "The weather has been ___ for weeks.",
+      "answer": "dry",
+      "hint": "干燥"
+    },
+    {
+      "sentence": "My throat is ___ after the long talk.",
+      "answer": "dry",
+      "hint": "干"
+    },
+    {
+      "sentence": "The well ran ___ in August.",
+      "answer": "dry",
+      "hint": "干涸"
+    },
+    {
+      "sentence": "She wiped the table ___ with a cloth.",
+      "answer": "dry",
+      "hint": "擦干"
+    }
+  ],
+  "review": [
+    "复述晾床单的画面",
+    "记过去式 dried",
+    "dry / dried 之别",
+    "run dry 干涸"
+  ],
+  "writeSample": "Hang the sheets out to {{w}} in the sun."
+}

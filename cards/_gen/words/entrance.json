@@ -1,0 +1,204 @@
+{
+  "word": "entrance",
+  "ipaUK": "ˈentrəns",
+  "ipaUS": "ˈentrəns",
+  "pos": "n.",
+  "gloss": "入口 · 入学",
+  "skin": {
+    "name": "入口",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "enter（进入）+ -ance（名词）",
+    "origin": "能走进来的那个口",
+    "sense": "画面里人群正沿台阶进大门"
+  },
+  "scene": {
+    "main": "一群人沿着台阶走向一座大建筑的正门，门内透出光，两侧立着柱子",
+    "sub": "能走进来的那个口",
+    "template": "entrance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "v.",
+      "w": "enter",
+      "p": "/ˈentə/",
+      "m": "进入"
+    },
+    {
+      "pos": "n.",
+      "w": "exit",
+      "p": "/ˈeksɪt/",
+      "m": "出口"
+    },
+    {
+      "pos": "n.",
+      "w": "gate",
+      "p": "/ɡeɪt/",
+      "m": "大门"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː/",
+      "m": "门"
+    },
+    {
+      "pos": "n.",
+      "w": "hall",
+      "p": "/hɔːl/",
+      "m": "大厅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the main entrance",
+      "meaning": "正门"
+    },
+    {
+      "pattern": "entrance exam",
+      "meaning": "入学考试"
+    },
+    {
+      "pattern": "at the entrance",
+      "meaning": "在入口处"
+    },
+    {
+      "pattern": "entrance fee",
+      "meaning": "入场费"
+    },
+    {
+      "pattern": "block the entrance",
+      "meaning": "堵住入口"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They waited at the {{w}} of the museum.",
+      "cn": "他们在博物馆入口等着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} exam is held in June.",
+      "cn": "入学考试在六月举行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Meet me by the main {{w}}.",
+      "cn": "在正门等我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a small {{w}} fee.",
+      "cn": "有少量入场费。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "entrance 重音在前",
+      "text": "/ˈentrəns/。",
+      "wrong": "读成 enTRANCE",
+      "right": "ENtrance"
+    },
+    {
+      "tip": "entrance to 用 to",
+      "text": "比 of 更常用。",
+      "wrong": "the entrance of the park",
+      "right": "the entrance to the park"
+    },
+    {
+      "tip": "entrance 与 enter",
+      "text": "名词与动词。",
+      "wrong": "the enter of the hall",
+      "right": "the entrance to the hall"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "entrance",
+        "入口",
+        "the main entrance"
+      ],
+      [
+        "exit",
+        "出口",
+        "the fire exit"
+      ],
+      [
+        "gate",
+        "大门",
+        "the garden gate"
+      ],
+      [
+        "doorway",
+        "门口",
+        "stand in the doorway"
+      ],
+      [
+        "lobby",
+        "门厅",
+        "the hotel lobby"
+      ]
+    ],
+    "chant": "入口 entrance，出口 exit，大门 gate，门厅 lobby。"
+  },
+  "fills": [
+    {
+      "sentence": "They waited at the ___ of the museum.",
+      "answer": "entrance",
+      "hint": "入口"
+    },
+    {
+      "sentence": "The ___ exam is held in June.",
+      "answer": "entrance",
+      "hint": "入学"
+    },
+    {
+      "sentence": "Meet me by the main ___.",
+      "answer": "entrance",
+      "hint": "正门"
+    },
+    {
+      "sentence": "There is a small ___ fee.",
+      "answer": "entrance",
+      "hint": "入场"
+    },
+    {
+      "sentence": "A guard stood at the ___.",
+      "answer": "entrance",
+      "hint": "入口"
+    }
+  ],
+  "review": [
+    "复述走上台阶的人群",
+    "记 entrance to",
+    "重音在前",
+    "区分 entrance / exit"
+  ],
+  "writeSample": "They waited at the {{w}} of the museum."
+}

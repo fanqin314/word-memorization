@@ -1,0 +1,204 @@
+{
+  "word": "exactly",
+  "ipaUK": "ɪɡˈzæktli",
+  "ipaUS": "ɪɡˈzæktli",
+  "pos": "adv.",
+  "gloss": "恰好 · 精确地",
+  "skin": {
+    "name": "恰好",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "exact（精确）+ -ly（地）",
+    "origin": "一毫不差地",
+    "sense": "画面里天平两端正好持平"
+  },
+  "scene": {
+    "main": "一位系围裙的女子在天平上称东西，两端托盘正好持平，桌上放着面粉袋和碗",
+    "sub": "一毫不差地",
+    "template": "exactly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "exactly",
+      "p": "/ɪɡˈzæktli/",
+      "m": "恰好"
+    },
+    {
+      "pos": "adj.",
+      "w": "exact",
+      "p": "/ɪɡˈzækt/",
+      "m": "精确的"
+    },
+    {
+      "pos": "adv.",
+      "w": "precisely",
+      "p": "/prɪˈsaɪsli/",
+      "m": "精确地"
+    },
+    {
+      "pos": "adv.",
+      "w": "roughly",
+      "p": "/ˈrʌfli/",
+      "m": "大约"
+    },
+    {
+      "pos": "adv.",
+      "w": "just",
+      "p": "/dʒʌst/",
+      "m": "正好"
+    },
+    {
+      "pos": "adj.",
+      "w": "right",
+      "p": "/raɪt/",
+      "m": "对的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "exactly right",
+      "meaning": "完全正确"
+    },
+    {
+      "pattern": "exactly the same",
+      "meaning": "一模一样"
+    },
+    {
+      "pattern": "not exactly",
+      "meaning": "不完全是"
+    },
+    {
+      "pattern": "exactly what I mean",
+      "meaning": "正是我的意思"
+    },
+    {
+      "pattern": "at exactly eight",
+      "meaning": "正好八点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two pans balanced {{w}}.",
+      "cn": "两个秤盘正好持平。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "That is {{w}} what I wanted to say.",
+      "cn": "那正是我想说的。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It started at {{w}} eight.",
+      "cn": "正好八点开始的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The copies are {{w}} the same.",
+      "cn": "这些副本一模一样。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "not exactly 表\"不完全是\"",
+      "text": "语气委婉。",
+      "wrong": "not exactly 表完全不对（可）",
+      "right": "not exactly"
+    },
+    {
+      "tip": "exactly 放句末表赞同",
+      "text": "Exactly! 表没错。",
+      "wrong": "Exactly! 表精确地（误）",
+      "right": "Exactly!"
+    },
+    {
+      "tip": "exactly 不与比较级连用",
+      "text": "说 much better。",
+      "wrong": "exactly better",
+      "right": "much better"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exactly",
+        "恰好",
+        "exactly eight"
+      ],
+      [
+        "precisely",
+        "精确地",
+        "precisely at noon"
+      ],
+      [
+        "roughly",
+        "大约",
+        "roughly ten"
+      ],
+      [
+        "just",
+        "正好",
+        "just right"
+      ],
+      [
+        "about",
+        "大约",
+        "about an hour"
+      ]
+    ],
+    "chant": "恰好 exactly，精确 precisely，大约 roughly，正好 just。"
+  },
+  "fills": [
+    {
+      "sentence": "The two pans balanced ___.",
+      "answer": "exactly",
+      "hint": "正好"
+    },
+    {
+      "sentence": "That is ___ what I wanted to say.",
+      "answer": "exactly",
+      "hint": "正是"
+    },
+    {
+      "sentence": "It started at ___ eight.",
+      "answer": "exactly",
+      "hint": "正好"
+    },
+    {
+      "sentence": "The copies are ___ the same.",
+      "answer": "exactly",
+      "hint": "完全"
+    },
+    {
+      "sentence": "He arrived ___ on time.",
+      "answer": "exactly",
+      "hint": "恰好"
+    }
+  ],
+  "review": [
+    "复述天平持平的画面",
+    "记 exact + ly",
+    "not exactly 委婉否定",
+    "exactly the same"
+  ],
+  "writeSample": "The two pans balanced {{w}}."
+}

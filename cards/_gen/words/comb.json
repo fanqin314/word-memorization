@@ -1,0 +1,204 @@
+{
+  "word": "comb",
+  "ipaUK": "kəʊm",
+  "ipaUS": "koʊm",
+  "pos": "n. · v.",
+  "gloss": "梳子 · 梳理",
+  "skin": {
+    "name": "梳子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "comb < 齿状工具",
+    "origin": "一排齿顺着过去",
+    "sense": "画面里镜中的她正梳长发"
+  },
+  "scene": {
+    "main": "一位姑娘对着梳妆镜梳长发，梳齿穿过发梢，镜里映出她的脸和蓝底白点的裙子",
+    "sub": "一排齿顺着过去",
+    "template": "comb",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "comb",
+      "p": "/kəʊm/",
+      "m": "梳子"
+    },
+    {
+      "pos": "v.",
+      "w": "comb",
+      "p": "/kəʊm/",
+      "m": "梳理"
+    },
+    {
+      "pos": "n.",
+      "w": "brush",
+      "p": "/brʌʃ/",
+      "m": "刷子"
+    },
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "头发"
+    },
+    {
+      "pos": "n.",
+      "w": "mirror",
+      "p": "/ˈmɪrə/",
+      "m": "镜子"
+    },
+    {
+      "pos": "v.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "整理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "comb your hair",
+      "meaning": "梳头"
+    },
+    {
+      "pattern": "a fine comb",
+      "meaning": "细齿梳"
+    },
+    {
+      "pattern": "comb through",
+      "meaning": "仔细搜查"
+    },
+    {
+      "pattern": "a wooden comb",
+      "meaning": "木梳"
+    },
+    {
+      "pattern": "comb out",
+      "meaning": "梳理开"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her hair in front of the mirror.",
+      "cn": "她对着镜子梳头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} your hair before we leave.",
+      "cn": "出门前把头发梳好。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I lost my {{w}} somewhere in the room.",
+      "cn": "我的梳子丢在屋里某处了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Police {{w}}ed the field for clues.",
+      "cn": "警察在田里细细搜查线索。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "comb 的 b 不发音",
+      "text": "读 /kəʊm/。",
+      "wrong": "读成 /kɒmb/",
+      "right": "/kəʊm/"
+    },
+    {
+      "tip": "梳头用 comb 或 brush",
+      "text": "brush 是刷。",
+      "wrong": "comb with a brush 表用梳子梳",
+      "right": "comb your hair"
+    },
+    {
+      "tip": "comb through 表细查",
+      "text": "不是\"梳过去\"。",
+      "wrong": "comb the papers 表梳理文件",
+      "right": "comb through the papers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "comb",
+        "梳子",
+        "a wooden comb"
+      ],
+      [
+        "brush",
+        "刷子",
+        "a hair brush"
+      ],
+      [
+        "mirror",
+        "镜子",
+        "look in the mirror"
+      ],
+      [
+        "scissors",
+        "剪子",
+        "a pair of scissors"
+      ],
+      [
+        "towel",
+        "毛巾",
+        "a clean towel"
+      ]
+    ],
+    "chant": "梳子 comb，刷子 brush，镜子 mirror，剪子 scissors。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed her hair in front of the mirror.",
+      "answer": "comb",
+      "hint": "梳"
+    },
+    {
+      "sentence": "___ your hair before we leave.",
+      "answer": "Comb",
+      "hint": "梳"
+    },
+    {
+      "sentence": "I lost my ___ somewhere in the room.",
+      "answer": "comb",
+      "hint": "梳子"
+    },
+    {
+      "sentence": "Police ___ed the field for clues.",
+      "answer": "comb",
+      "hint": "搜查"
+    },
+    {
+      "sentence": "A small wooden ___ lay on the table.",
+      "answer": "comb",
+      "hint": "梳子"
+    }
+  ],
+  "review": [
+    "复述镜前梳头的姑娘",
+    "记 b 不发音",
+    "comb through 表细查",
+    "区分 comb / brush"
+  ],
+  "writeSample": "She {{w}}ed her hair in front of the mirror."
+}

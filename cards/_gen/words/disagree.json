@@ -1,0 +1,204 @@
+{
+  "word": "disagree",
+  "ipaUK": "ˌdɪsəˈɡriː",
+  "ipaUS": "ˌdɪsəˈɡriː",
+  "pos": "v.",
+  "gloss": "不同意 · 有分歧",
+  "skin": {
+    "name": "不同意",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "dis-（不）+ agree（同意）",
+    "origin": "不往一处点头",
+    "sense": "画面里两人面对面绷着"
+  },
+  "scene": {
+    "main": "客厅里两个人面对面站着，一人抬手比划，另一人抱着手臂，气氛绷着",
+    "sub": "不往一处点头",
+    "template": "disagree",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "disagree",
+      "p": "/ˌdɪsəˈɡriː/",
+      "m": "不同意"
+    },
+    {
+      "pos": "n.",
+      "w": "disagreement",
+      "p": "/ˌdɪsəˈɡriːmənt/",
+      "m": "分歧"
+    },
+    {
+      "pos": "v.",
+      "w": "agree",
+      "p": "/əˈɡriː/",
+      "m": "同意"
+    },
+    {
+      "pos": "n.",
+      "w": "argument",
+      "p": "/ˈɑːɡjumənt/",
+      "m": "争论"
+    },
+    {
+      "pos": "v.",
+      "w": "argue",
+      "p": "/ˈɑːɡjuː/",
+      "m": "争论"
+    },
+    {
+      "pos": "n.",
+      "w": "opinion",
+      "p": "/əˈpɪnjən/",
+      "m": "意见"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "disagree with somebody",
+      "meaning": "不同意某人"
+    },
+    {
+      "pattern": "disagree about",
+      "meaning": "在…上有分歧"
+    },
+    {
+      "pattern": "strongly disagree",
+      "meaning": "强烈反对"
+    },
+    {
+      "pattern": "a disagreement over",
+      "meaning": "关于…的分歧"
+    },
+    {
+      "pattern": "agree to differ",
+      "meaning": "各持己见"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} with you on this point.",
+      "cn": "这一点我不同意你。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}}d about where to spend the holiday.",
+      "cn": "他们在去哪度假上有分歧。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We {{w}}d, but we stayed friends.",
+      "cn": "我们有分歧，但还是朋友。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two reports {{w}} on the cause.",
+      "cn": "两份报告对起因说法不一。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "disagree with 人",
+      "text": "about 或 on 事。",
+      "wrong": "disagree to you",
+      "right": "disagree with you"
+    },
+    {
+      "tip": "过去式 disagreed",
+      "text": "直接加 d。",
+      "wrong": "disagreed 写成 disaggreed",
+      "right": "disagreed"
+    },
+    {
+      "tip": "disagreement 可数",
+      "text": "a disagreement。",
+      "wrong": "much disagreement 表很多分歧（可）",
+      "right": "many disagreements"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "disagree",
+        "不同意",
+        "disagree with him"
+      ],
+      [
+        "argue",
+        "争论",
+        "argue about money"
+      ],
+      [
+        "object",
+        "反对",
+        "object to the plan"
+      ],
+      [
+        "refuse",
+        "拒绝",
+        "refuse to go"
+      ],
+      [
+        "agree",
+        "同意",
+        "agree with you"
+      ]
+    ],
+    "chant": "不同意 disagree，争论 argue，反对 object，同意 agree。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ with you on this point.",
+      "answer": "disagree",
+      "hint": "不同意"
+    },
+    {
+      "sentence": "They ___d about where to spend the holiday.",
+      "answer": "disagree",
+      "hint": "有分歧"
+    },
+    {
+      "sentence": "We ___d, but we stayed friends.",
+      "answer": "disagree",
+      "hint": "不一致"
+    },
+    {
+      "sentence": "The two reports ___ on the cause.",
+      "answer": "disagree",
+      "hint": "说法不一"
+    },
+    {
+      "sentence": "He ___s with the new rule.",
+      "answer": "disagree",
+      "hint": "不同意"
+    }
+  ],
+  "review": [
+    "复述面对面绷着的两人",
+    "记 disagree with 人",
+    "disagreement 可数",
+    "区分 disagree / argue"
+  ],
+  "writeSample": "I {{w}} with you on this point."
+}

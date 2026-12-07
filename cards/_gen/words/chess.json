@@ -1,0 +1,210 @@
+{
+  "word": "chess",
+  "ipaUK": "tʃes",
+  "ipaUS": "tʃes",
+  "pos": "n.",
+  "gloss": "国际象棋",
+  "skin": {
+    "name": "国际象棋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "chess < esches（棋盘格）",
+    "origin": "一格一格的方格盘",
+    "sense": "画面里两个孩子隔盘对坐"
+  },
+  "scene": {
+    "main": "窗边小桌前两个孩子对坐下棋，黑白格子棋盘摆在中间，窗台一排绿植，桌下蜷着一只猫",
+    "sub": "一格一格的方格盘",
+    "template": "chess",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "chess",
+      "p": "/tʃes/",
+      "m": "国际象棋"
+    },
+    {
+      "pos": "n.",
+      "w": "chessboard",
+      "p": "/ˈtʃesbɔːd/",
+      "m": "棋盘"
+    },
+    {
+      "pos": "n.",
+      "w": "piece",
+      "p": "/piːs/",
+      "m": "棋子"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "棋手"
+    },
+    {
+      "pos": "n.",
+      "w": "game",
+      "p": "/ɡeɪm/",
+      "m": "棋局"
+    },
+    {
+      "pos": "v.",
+      "w": "play",
+      "p": "/pleɪ/",
+      "m": "下（棋）"
+    },
+    {
+      "pos": "n.",
+      "w": "checkmate",
+      "p": "/ˈtʃekmeɪt/",
+      "m": "将死"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play chess",
+      "meaning": "下国际象棋"
+    },
+    {
+      "pattern": "a game of chess",
+      "meaning": "一盘棋"
+    },
+    {
+      "pattern": "chess board",
+      "meaning": "棋盘"
+    },
+    {
+      "pattern": "chess club",
+      "meaning": "棋社"
+    },
+    {
+      "pattern": "a chess piece",
+      "meaning": "一枚棋子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He taught me to play {{w}} on rainy afternoons.",
+      "cn": "下雨的午后他教我下棋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Playing {{w}} trains you to think ahead.",
+      "cn": "下棋能训练你往前想几步。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you want a game of {{w}} after dinner?",
+      "cn": "晚饭后下一盘棋吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She moved one {{w}} piece and smiled.",
+      "cn": "她动了一枚棋子，笑了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "chess 不可数",
+      "text": "说 a game of chess，不说 a chess。",
+      "wrong": "play a chess",
+      "right": "play a game of chess"
+    },
+    {
+      "tip": "棋子是 piece",
+      "text": "形容质地用 wooden piece。",
+      "wrong": "a chess of wood",
+      "right": "a wooden chess piece"
+    },
+    {
+      "tip": "下棋动词用 play",
+      "text": "不用 do。",
+      "wrong": "do chess",
+      "right": "play chess"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "chess",
+        "国际象棋",
+        "play chess"
+      ],
+      [
+        "checkers",
+        "跳棋",
+        "a game of checkers"
+      ],
+      [
+        "go",
+        "围棋",
+        "play go"
+      ],
+      [
+        "poker",
+        "扑克",
+        "a game of poker"
+      ],
+      [
+        "board game",
+        "棋类游戏",
+        "a family board game"
+      ]
+    ],
+    "chant": "国际象棋 chess，围棋 go，跳棋 checkers，扑克 poker。"
+  },
+  "fills": [
+    {
+      "sentence": "He taught me to play ___ on rainy afternoons.",
+      "answer": "chess",
+      "hint": "国际象棋"
+    },
+    {
+      "sentence": "Playing ___ trains you to think ahead.",
+      "answer": "chess",
+      "hint": "国际象棋"
+    },
+    {
+      "sentence": "Do you want a game of ___ after dinner?",
+      "answer": "chess",
+      "hint": "一盘棋"
+    },
+    {
+      "sentence": "She moved one ___ piece and smiled.",
+      "answer": "chess",
+      "hint": "棋子"
+    },
+    {
+      "sentence": "They sat down for a quiet game of ___.",
+      "answer": "chess",
+      "hint": "一盘棋"
+    }
+  ],
+  "review": [
+    "复述窗边两个孩子下棋的画面",
+    "记 chess 不可数，用 a game of",
+    "棋子是 piece",
+    "区分 chess / go"
+  ],
+  "writeSample": "He taught me to play {{w}} on rainy afternoons."
+}

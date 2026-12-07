@@ -1,0 +1,204 @@
+{
+  "word": "distance",
+  "ipaUK": "ˈdɪstəns",
+  "ipaUS": "ˈdɪstəns",
+  "pos": "n.",
+  "gloss": "距离 · 远处",
+  "skin": {
+    "name": "距离",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "dis-（分开）+ sta（站）+ -ance",
+    "origin": "两头隔着站开",
+    "sense": "画面里人与山隔得很远"
+  },
+  "scene": {
+    "main": "辽阔的湖面连着远山，岸线上几个小小的人影走得很远，草坡在前景铺开",
+    "sub": "两头隔着站开",
+    "template": "distance",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "distance",
+      "p": "/ˈdɪstəns/",
+      "m": "距离"
+    },
+    {
+      "pos": "adj.",
+      "w": "distant",
+      "p": "/ˈdɪstənt/",
+      "m": "遥远的"
+    },
+    {
+      "pos": "adj.",
+      "w": "far",
+      "p": "/fɑː/",
+      "m": "远的"
+    },
+    {
+      "pos": "adj.",
+      "w": "near",
+      "p": "/nɪə/",
+      "m": "近的"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "v.",
+      "w": "measure",
+      "p": "/ˈmeʒə/",
+      "m": "测量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the distance",
+      "meaning": "在远处"
+    },
+    {
+      "pattern": "a long distance",
+      "meaning": "长距离"
+    },
+    {
+      "pattern": "keep your distance",
+      "meaning": "保持距离"
+    },
+    {
+      "pattern": "distance learning",
+      "meaning": "远程学习"
+    },
+    {
+      "pattern": "at a distance of",
+      "meaning": "在…距离处"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A boat moved slowly in the {{w}}.",
+      "cn": "远处一只船慢慢移动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} between the two towns is ten miles.",
+      "cn": "两镇相距十英里。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Keep your {{w}} from the fire.",
+      "cn": "离火远一点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She studies by {{w}} learning.",
+      "cn": "她通过远程学习上课。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the distance 加 the",
+      "text": "固定搭配。",
+      "wrong": "in distance",
+      "right": "in the distance"
+    },
+    {
+      "tip": "distance 可数",
+      "text": "a long distance。",
+      "wrong": "much distance 表很远（可）",
+      "right": "a long distance"
+    },
+    {
+      "tip": "distant 是形容词",
+      "text": "不指\"距离\"。",
+      "wrong": "a distance town",
+      "right": "a distant town"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "distance",
+        "距离",
+        "a long distance"
+      ],
+      [
+        "length",
+        "长度",
+        "the length of the room"
+      ],
+      [
+        "gap",
+        "间隔",
+        "a gap between cars"
+      ],
+      [
+        "range",
+        "范围",
+        "within range"
+      ],
+      [
+        "space",
+        "空间",
+        "open space"
+      ]
+    ],
+    "chant": "距离 distance，长度 length，间隔 gap，范围 range。"
+  },
+  "fills": [
+    {
+      "sentence": "A boat moved slowly in the ___.",
+      "answer": "distance",
+      "hint": "远处"
+    },
+    {
+      "sentence": "The ___ between the two towns is ten miles.",
+      "answer": "distance",
+      "hint": "距离"
+    },
+    {
+      "sentence": "Keep your ___ from the fire.",
+      "answer": "distance",
+      "hint": "距离"
+    },
+    {
+      "sentence": "She studies by ___ learning.",
+      "answer": "distance",
+      "hint": "远程"
+    },
+    {
+      "sentence": "We walked a long ___ that day.",
+      "answer": "distance",
+      "hint": "距离"
+    }
+  ],
+  "review": [
+    "复述远处湖上的小船",
+    "记 in the distance",
+    "distance 可数",
+    "distant 形容词"
+  ],
+  "writeSample": "A boat moved slowly in the {{w}}."
+}

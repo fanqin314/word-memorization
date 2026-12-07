@@ -1,0 +1,204 @@
+{
+  "word": "couple",
+  "ipaUK": "ˈkʌpl",
+  "ipaUS": "ˈkʌpl",
+  "pos": "n.",
+  "gloss": "一对 · 夫妇",
+  "skin": {
+    "name": "一对",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "couple < copula（联结）",
+    "origin": "被系在一处的两个",
+    "sense": "画面里两人同看一本书"
+  },
+  "scene": {
+    "main": "一男一女并肩坐在沙发上合看一本书，脚边茶几上摆着花瓶，墙上挂着画",
+    "sub": "被系在一处的两个",
+    "template": "couple",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "couple",
+      "p": "/ˈkʌpl/",
+      "m": "一对"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一双"
+    },
+    {
+      "pos": "n.",
+      "w": "partner",
+      "p": "/ˈpɑːtnə/",
+      "m": "伴侣"
+    },
+    {
+      "pos": "adj.",
+      "w": "married",
+      "p": "/ˈmærid/",
+      "m": "已婚的"
+    },
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家庭"
+    },
+    {
+      "pos": "n.",
+      "w": "pair of",
+      "p": "/peə əv/",
+      "m": "一对"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a married couple",
+      "meaning": "一对夫妻"
+    },
+    {
+      "pattern": "a couple of",
+      "meaning": "几个"
+    },
+    {
+      "pattern": "a young couple",
+      "meaning": "一对年轻夫妇"
+    },
+    {
+      "pattern": "in couples",
+      "meaning": "成双地"
+    },
+    {
+      "pattern": "a couple of days",
+      "meaning": "两三天"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A young {{w}} sat reading on the sofa.",
+      "cn": "一对年轻夫妇坐在沙发上看书。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I will be back in a {{w}} of days.",
+      "cn": "我过两三天回来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} next door have a baby.",
+      "cn": "隔壁那对夫妻有了孩子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They came to the party in {{w}}s.",
+      "cn": "他们成双成对地来参加聚会。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a couple of 表\"几个\"",
+      "text": "不是\"一对\"。",
+      "wrong": "a couple of 表恰好两个（口语可）",
+      "right": "a couple of days"
+    },
+    {
+      "tip": "couple 指两人",
+      "text": "一队人用 group。",
+      "wrong": "a couple of students 表一队学生",
+      "right": "a group of students"
+    },
+    {
+      "tip": "夫妻用 couple",
+      "text": "不说 a pair of people。",
+      "wrong": "a pair of couple",
+      "right": "a married couple"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "couple",
+        "一对",
+        "a young couple"
+      ],
+      [
+        "pair",
+        "一双",
+        "a pair of shoes"
+      ],
+      [
+        "partner",
+        "伴侣",
+        "my partner"
+      ],
+      [
+        "twins",
+        "双胞胎",
+        "the twins"
+      ],
+      [
+        "family",
+        "家庭",
+        "a large family"
+      ]
+    ],
+    "chant": "一对 couple，一双 pair，伴侣 partner，家庭 family。"
+  },
+  "fills": [
+    {
+      "sentence": "A young ___ sat reading on the sofa.",
+      "answer": "couple",
+      "hint": "夫妇"
+    },
+    {
+      "sentence": "I will be back in a ___ of days.",
+      "answer": "couple",
+      "hint": "两三"
+    },
+    {
+      "sentence": "The ___ next door have a baby.",
+      "answer": "couple",
+      "hint": "夫妻"
+    },
+    {
+      "sentence": "They came to the party in ___s.",
+      "answer": "couple",
+      "hint": "成双"
+    },
+    {
+      "sentence": "An old ___ walked slowly along the river.",
+      "answer": "couple",
+      "hint": "夫妇"
+    }
+  ],
+  "review": [
+    "复述沙发上看书的一对",
+    "记 a couple of 表几个",
+    "in couples 成双",
+    "区分 couple / pair"
+  ],
+  "writeSample": "A young {{w}} sat reading on the sofa."
+}

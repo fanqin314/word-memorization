@@ -1,0 +1,204 @@
+{
+  "word": "discover",
+  "ipaUK": "dɪˈskʌvə",
+  "ipaUS": "dɪˈskʌvər",
+  "pos": "v.",
+  "gloss": "发现",
+  "skin": {
+    "name": "发现",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "dis-（去掉）+ cover（盖子）",
+    "origin": "把盖子揭开",
+    "sense": "画面里孩子抬头看瀑布"
+  },
+  "scene": {
+    "main": "一个背着包的孩子站在丛林里，抬头看着从岩壁跌下来的瀑布，水雾腾起",
+    "sub": "把盖子揭开",
+    "template": "discover",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "discover",
+      "p": "/dɪˈskʌvə/",
+      "m": "发现"
+    },
+    {
+      "pos": "n.",
+      "w": "discovery",
+      "p": "/dɪˈskʌvəri/",
+      "m": "发现"
+    },
+    {
+      "pos": "n.",
+      "w": "explorer",
+      "p": "/ɪkˈsplɔːrə/",
+      "m": "探险者"
+    },
+    {
+      "pos": "v.",
+      "w": "find",
+      "p": "/faɪnd/",
+      "m": "找到"
+    },
+    {
+      "pos": "v.",
+      "w": "invent",
+      "p": "/ɪnˈvent/",
+      "m": "发明"
+    },
+    {
+      "pos": "n.",
+      "w": "secret",
+      "p": "/ˈsiːkrət/",
+      "m": "秘密"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "discover the truth",
+      "meaning": "发现真相"
+    },
+    {
+      "pattern": "make a discovery",
+      "meaning": "有所发现"
+    },
+    {
+      "pattern": "discover a new world",
+      "meaning": "发现新世界"
+    },
+    {
+      "pattern": "scientific discovery",
+      "meaning": "科学发现"
+    },
+    {
+      "pattern": "discover that",
+      "meaning": "发现（某事）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed a waterfall behind the trees.",
+      "cn": "他们在林后发现一道瀑布。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Scientists have {{w}}ed a new species.",
+      "cn": "科学家发现了一个新物种。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}}ed the mistake too late.",
+      "cn": "我发现错误时已经太晚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}y changed our view of the sea.",
+      "cn": "这一发现改变了我们对海洋的看法。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "discover 与 invent",
+      "text": "发现已有，发明未有。",
+      "wrong": "discover the telephone",
+      "right": "invent the telephone"
+    },
+    {
+      "tip": "discover 后接 that 从句",
+      "text": "口语常用。",
+      "wrong": "discover him to be 表发现他是（可）",
+      "right": "discover that he was"
+    },
+    {
+      "tip": "discovery 复数 discoveries",
+      "text": "变 y 为 ies。",
+      "wrong": "discoverys",
+      "right": "discoveries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "discover",
+        "发现",
+        "discover a cave"
+      ],
+      [
+        "find",
+        "找到",
+        "find the key"
+      ],
+      [
+        "invent",
+        "发明",
+        "invent a machine"
+      ],
+      [
+        "explore",
+        "探索",
+        "explore the forest"
+      ],
+      [
+        "notice",
+        "注意到",
+        "notice a change"
+      ]
+    ],
+    "chant": "发现 discover，找到 find，发明 invent，探索 explore。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ed a waterfall behind the trees.",
+      "answer": "discover",
+      "hint": "发现"
+    },
+    {
+      "sentence": "Scientists have ___ed a new species.",
+      "answer": "discover",
+      "hint": "发现"
+    },
+    {
+      "sentence": "I ___ed the mistake too late.",
+      "answer": "discover",
+      "hint": "发现"
+    },
+    {
+      "sentence": "The ___y changed our view of the sea.",
+      "answer": "discover",
+      "hint": "发现"
+    },
+    {
+      "sentence": "She ___ed a small door behind the shelf.",
+      "answer": "discover",
+      "hint": "发现"
+    }
+  ],
+  "review": [
+    "复述丛林里看瀑布的孩子",
+    "记 dis + cover 揭盖",
+    "discover / invent",
+    "discovery 复数"
+  ],
+  "writeSample": "They {{w}}ed a waterfall behind the trees."
+}

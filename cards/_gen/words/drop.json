@@ -1,0 +1,204 @@
+{
+  "word": "drop",
+  "ipaUK": "drɒp",
+  "ipaUS": "drɑːp",
+  "pos": "v. · n.",
+  "gloss": "掉落 · 一滴",
+  "skin": {
+    "name": "掉落",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "drop < droppa（滴）",
+    "origin": "一滴掉下来的那下",
+    "sense": "画面里她手里的袋子一歪"
+  },
+  "scene": {
+    "main": "人行道上一位女子牵着一条小狗往前走，手里的纸袋歪了一下，东西正往下落",
+    "sub": "一滴掉下来的那下",
+    "template": "drop",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "drop",
+      "p": "/drɒp/",
+      "m": "掉落"
+    },
+    {
+      "pos": "n.",
+      "w": "drop",
+      "p": "/drɒp/",
+      "m": "一滴"
+    },
+    {
+      "pos": "v.",
+      "w": "fall",
+      "p": "/fɔːl/",
+      "m": "落下"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升"
+    },
+    {
+      "pos": "n.",
+      "w": "tear",
+      "p": "/tɪə/",
+      "m": "泪"
+    },
+    {
+      "pos": "adj.",
+      "w": "wet",
+      "p": "/wet/",
+      "m": "湿的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "drop by",
+      "meaning": "顺便来访"
+    },
+    {
+      "pattern": "drop out",
+      "meaning": "退学；退出"
+    },
+    {
+      "pattern": "a drop of water",
+      "meaning": "一滴水"
+    },
+    {
+      "pattern": "drop off",
+      "meaning": "放下；睡着"
+    },
+    {
+      "pattern": "drop in price",
+      "meaning": "价格下跌"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A coin {{w}}ped from her pocket.",
+      "cn": "一枚硬币从她口袋里掉了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} by my office when you are free.",
+      "cn": "有空来我办公室坐坐。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is not a {{w}} of milk left.",
+      "cn": "一点牛奶都不剩了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Prices {{w}}ped sharply last month.",
+      "cn": "上个月价格猛跌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "drop 双写 p",
+      "text": "dropped / dropping。",
+      "wrong": "droped",
+      "right": "dropped"
+    },
+    {
+      "tip": "drop by 表顺便拜访",
+      "text": "不是\"掉下去\"。",
+      "wrong": "drop in the office 表顺便来",
+      "right": "drop by the office"
+    },
+    {
+      "tip": "a drop of 后接不可数",
+      "text": "a drop of water。",
+      "wrong": "a drop of apples",
+      "right": "a drop of juice"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "drop",
+        "掉落",
+        "drop the key"
+      ],
+      [
+        "fall",
+        "落下",
+        "leaves fall"
+      ],
+      [
+        "spill",
+        "洒出",
+        "spill the milk"
+      ],
+      [
+        "lower",
+        "降低",
+        "lower the price"
+      ],
+      [
+        "slip",
+        "滑落",
+        "slip from my hand"
+      ]
+    ],
+    "chant": "掉落 drop，落下 fall，洒出 spill，滑落 slip。"
+  },
+  "fills": [
+    {
+      "sentence": "A coin ___ped from her pocket.",
+      "answer": "drop",
+      "hint": "掉"
+    },
+    {
+      "sentence": "___ by my office when you are free.",
+      "answer": "Drop",
+      "hint": "顺便来"
+    },
+    {
+      "sentence": "There is not a ___ of milk left.",
+      "answer": "drop",
+      "hint": "一滴"
+    },
+    {
+      "sentence": "Prices ___ped sharply last month.",
+      "answer": "drop",
+      "hint": "下跌"
+    },
+    {
+      "sentence": "He ___ped the cup and it broke.",
+      "answer": "drop",
+      "hint": "掉"
+    }
+  ],
+  "review": [
+    "复述牵狗掉东西的女子",
+    "记 drop 双写 p",
+    "drop by 顺便来",
+    "区分 drop / fall"
+  ],
+  "writeSample": "A coin {{w}}ped from her pocket."
+}

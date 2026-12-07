@@ -1,0 +1,204 @@
+{
+  "word": "classmate",
+  "ipaUK": "ˈklɑːsmeɪt",
+  "ipaUS": "ˈklæsmeɪt",
+  "pos": "n.",
+  "gloss": "同班同学",
+  "skin": {
+    "name": "同班同学",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "class（班）+ mate（同伴）",
+    "origin": "同班的那个伴",
+    "sense": "画面里两人并桌坐着"
+  },
+  "scene": {
+    "main": "教室里老师站在黑板前，两个学生并排坐在课桌前，桌上摊着课本，窗边摆着地球仪",
+    "sub": "同班的那个伴",
+    "template": "classmate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "classmate",
+      "p": "/ˈklɑːsmeɪt/",
+      "m": "同班同学"
+    },
+    {
+      "pos": "n.",
+      "w": "schoolmate",
+      "p": "/ˈskuːlmeɪt/",
+      "m": "校友"
+    },
+    {
+      "pos": "n.",
+      "w": "roommate",
+      "p": "/ˈruːmmeɪt/",
+      "m": "室友"
+    },
+    {
+      "pos": "n.",
+      "w": "teammate",
+      "p": "/ˈtiːmmeɪt/",
+      "m": "队友"
+    },
+    {
+      "pos": "n.",
+      "w": "class",
+      "p": "/klɑːs/",
+      "m": "班级"
+    },
+    {
+      "pos": "n.",
+      "w": "friend",
+      "p": "/frend/",
+      "m": "朋友"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my classmate",
+      "meaning": "我的同班同学"
+    },
+    {
+      "pattern": "a former classmate",
+      "meaning": "老同学"
+    },
+    {
+      "pattern": "classmates and teachers",
+      "meaning": "同学和老师"
+    },
+    {
+      "pattern": "help a classmate",
+      "meaning": "帮助同学"
+    },
+    {
+      "pattern": "a close classmate",
+      "meaning": "要好的同学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} lent me her notes before the exam.",
+      "cn": "考前我的同学把笔记借给我。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is the {{w}} I sit next to.",
+      "cn": "他就是坐我旁边的同学。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "One of my {{w}}es moved to another city.",
+      "cn": "我的一位同学搬去了别的城市。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She met an old {{w}} at the station.",
+      "cn": "她在车站遇到一位老同学。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "-mate 复合词连写",
+      "text": "classmate 一个词。",
+      "wrong": "class mate",
+      "right": "classmate"
+    },
+    {
+      "tip": "复数 classmates",
+      "text": "直接加 s。",
+      "wrong": "classmatees",
+      "right": "classmates"
+    },
+    {
+      "tip": "classmate 同班，schoolmate 同校",
+      "text": "别混。",
+      "wrong": "a schoolmate in my class",
+      "right": "a classmate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "classmate",
+        "同班同学",
+        "my classmate Li"
+      ],
+      [
+        "schoolmate",
+        "校友",
+        "an old schoolmate"
+      ],
+      [
+        "roommate",
+        "室友",
+        "my college roommate"
+      ],
+      [
+        "teammate",
+        "队友",
+        "a strong teammate"
+      ],
+      [
+        "partner",
+        "搭档",
+        "a dance partner"
+      ]
+    ],
+    "chant": "同班 classmate，同校 schoolmate，室友 roommate，队友 teammate。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ lent me her notes before the exam.",
+      "answer": "classmate",
+      "hint": "同学"
+    },
+    {
+      "sentence": "He is the ___ I sit next to.",
+      "answer": "classmate",
+      "hint": "同学"
+    },
+    {
+      "sentence": "One of my ___es moved to another city.",
+      "answer": "classmate",
+      "hint": "同学"
+    },
+    {
+      "sentence": "She met an old ___ at the station.",
+      "answer": "classmate",
+      "hint": "老同学"
+    },
+    {
+      "sentence": "Every ___ in my class signed the card.",
+      "answer": "classmate",
+      "hint": "同学"
+    }
+  ],
+  "review": [
+    "复述并桌坐的两个学生",
+    "记 class + mate",
+    "复数 classmates",
+    "区分 classmate / schoolmate"
+  ],
+  "writeSample": "My {{w}} lent me her notes before the exam."
+}

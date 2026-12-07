@@ -1,0 +1,204 @@
+{
+  "word": "exit",
+  "ipaUK": "ˈeksɪt",
+  "ipaUS": "ˈeksɪt",
+  "pos": "n. · v.",
+  "gloss": "出口 · 退出",
+  "skin": {
+    "name": "出口",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ex-（出）+ it（走）",
+    "origin": "走出去的那个口",
+    "sense": "画面里人们从门洞往外走"
+  },
+  "scene": {
+    "main": "人们从一个门洞里往外走，门外是亮着的街道和远处的楼，队伍排到门内",
+    "sub": "走出去的那个口",
+    "template": "exit",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "exit",
+      "p": "/ˈeksɪt/",
+      "m": "出口"
+    },
+    {
+      "pos": "v.",
+      "w": "exit",
+      "p": "/ˈeksɪt/",
+      "m": "退出"
+    },
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː/",
+      "m": "门"
+    },
+    {
+      "pos": "n.",
+      "w": "way out",
+      "p": "/weɪ aʊt/",
+      "m": "出路"
+    },
+    {
+      "pos": "v.",
+      "w": "leave",
+      "p": "/liːv/",
+      "m": "离开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "emergency exit",
+      "meaning": "紧急出口"
+    },
+    {
+      "pattern": "exit sign",
+      "meaning": "出口标志"
+    },
+    {
+      "pattern": "the exit door",
+      "meaning": "出口门"
+    },
+    {
+      "pattern": "exit the building",
+      "meaning": "离开大楼"
+    },
+    {
+      "pattern": "no exit",
+      "meaning": "无出口"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is at the back of the hall.",
+      "cn": "出口在大厅后部。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Follow the green {{w}} signs.",
+      "cn": "跟着绿色出口标志走。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Where is the nearest {{w}}?",
+      "cn": "最近的出口在哪？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} through the side door.",
+      "cn": "请从侧门离开。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "exit 名动同形",
+      "text": "exit the room 也对。",
+      "wrong": "exit from the room 表离开（可）",
+      "right": "exit the room"
+    },
+    {
+      "tip": "exit 与 entrance",
+      "text": "一出一进。",
+      "wrong": "the enter 表入口（误）",
+      "right": "the entrance"
+    },
+    {
+      "tip": "emergency exit 固定",
+      "text": "不加 s。",
+      "wrong": "emergencies exit",
+      "right": "emergency exit"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "exit",
+        "出口",
+        "the emergency exit"
+      ],
+      [
+        "entrance",
+        "入口",
+        "the main entrance"
+      ],
+      [
+        "gate",
+        "大门",
+        "the station gate"
+      ],
+      [
+        "doorway",
+        "门口",
+        "in the doorway"
+      ],
+      [
+        "way out",
+        "出路",
+        "find a way out"
+      ]
+    ],
+    "chant": "出口 exit，入口 entrance，大门 gate，出路 way out。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ is at the back of the hall.",
+      "answer": "exit",
+      "hint": "出口"
+    },
+    {
+      "sentence": "Follow the green ___ signs.",
+      "answer": "exit",
+      "hint": "出口"
+    },
+    {
+      "sentence": "Where is the nearest ___?",
+      "answer": "exit",
+      "hint": "出口"
+    },
+    {
+      "sentence": "Please ___ through the side door.",
+      "answer": "exit",
+      "hint": "离开"
+    },
+    {
+      "sentence": "A red ___ sign glowed in the dark.",
+      "answer": "exit",
+      "hint": "出口"
+    }
+  ],
+  "review": [
+    "复述门洞外走的人群",
+    "记 exit 名动同形",
+    "emergency exit",
+    "区分 exit / entrance"
+  ],
+  "writeSample": "The {{w}} is at the back of the hall."
+}

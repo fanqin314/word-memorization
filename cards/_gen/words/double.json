@@ -1,0 +1,204 @@
+{
+  "word": "double",
+  "ipaUK": "ˈdʌbl",
+  "ipaUS": "ˈdʌbl",
+  "pos": "adj. · v.",
+  "gloss": "双的 · 加倍",
+  "skin": {
+    "name": "双的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "double < duplus（两倍）",
+    "origin": "两份叠在一处",
+    "sense": "画面里托盘上是两份一样的餐"
+  },
+  "scene": {
+    "main": "一位侍者端着托盘，盘里放着两份一模一样的餐食，餐厅里摆着桌椅和吊灯",
+    "sub": "两份叠在一处",
+    "template": "double",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "double",
+      "p": "/ˈdʌbl/",
+      "m": "双的"
+    },
+    {
+      "pos": "v.",
+      "w": "double",
+      "p": "/ˈdʌbl/",
+      "m": "加倍"
+    },
+    {
+      "pos": "adv.",
+      "w": "twice",
+      "p": "/twaɪs/",
+      "m": "两次"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一双"
+    },
+    {
+      "pos": "adj.",
+      "w": "single",
+      "p": "/ˈsɪŋɡl/",
+      "m": "单的"
+    },
+    {
+      "pos": "n.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "副本"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a double room",
+      "meaning": "双人房"
+    },
+    {
+      "pattern": "double the price",
+      "meaning": "价钱翻倍"
+    },
+    {
+      "pattern": "a double bed",
+      "meaning": "双人床"
+    },
+    {
+      "pattern": "double check",
+      "meaning": "再核对一遍"
+    },
+    {
+      "pattern": "in double figures",
+      "meaning": "两位数"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He ordered a {{w}} portion of rice.",
+      "cn": "他点了双份米饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The price has {{w}}d in two years.",
+      "cn": "两年里价格翻了一倍。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I booked a {{w}} room for two nights.",
+      "cn": "我订了双人房住两晚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} check the numbers before sending.",
+      "cn": "发出前把数字再核一遍。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "double 形动同形",
+      "text": "看位置判断。",
+      "wrong": "The price doubles 也对",
+      "right": "The price doubled"
+    },
+    {
+      "tip": "double 与 twice",
+      "text": "twice 是两倍次数。",
+      "wrong": "double times",
+      "right": "twice"
+    },
+    {
+      "tip": "double room 指一张大床",
+      "text": "两张床是 twin room。",
+      "wrong": "a double room 表两张床",
+      "right": "a twin room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "double",
+        "双的",
+        "a double bed"
+      ],
+      [
+        "single",
+        "单的",
+        "a single room"
+      ],
+      [
+        "twin",
+        "两张床的",
+        "a twin room"
+      ],
+      [
+        "pair",
+        "一双",
+        "a pair of gloves"
+      ],
+      [
+        "twice",
+        "两倍",
+        "twice as much"
+      ]
+    ],
+    "chant": "双的 double，单的 single，两床 twin，两倍 twice。"
+  },
+  "fills": [
+    {
+      "sentence": "He ordered a ___ portion of rice.",
+      "answer": "double",
+      "hint": "双份"
+    },
+    {
+      "sentence": "The price has ___d in two years.",
+      "answer": "double",
+      "hint": "翻倍"
+    },
+    {
+      "sentence": "I booked a ___ room for two nights.",
+      "answer": "double",
+      "hint": "双人"
+    },
+    {
+      "sentence": "___ check the numbers before sending.",
+      "answer": "Double",
+      "hint": "再"
+    },
+    {
+      "sentence": "Their income is ___ what it was.",
+      "answer": "double",
+      "hint": "两倍"
+    }
+  ],
+  "review": [
+    "复述端两份餐的侍者",
+    "记 double 形动同形",
+    "double / twice",
+    "twin room 才是两张床"
+  ],
+  "writeSample": "He ordered a {{w}} portion of rice."
+}

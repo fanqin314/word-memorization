@@ -1,0 +1,204 @@
+{
+  "word": "education",
+  "ipaUK": "ˌedʒuˈkeɪʃn",
+  "ipaUS": "ˌedʒuˈkeɪʃn",
+  "pos": "n.",
+  "gloss": "教育",
+  "skin": {
+    "name": "教育",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "e-（出）+ duc（引）+ -ation",
+    "origin": "把人往外引出来",
+    "sense": "画面里老师指着地球仪"
+  },
+  "scene": {
+    "main": "教室里一位老师站在桌边指着地球仪，几个孩子围坐着抬头看，墙上挂着图画",
+    "sub": "把人往外引出来",
+    "template": "education",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "education",
+      "p": "/ˌedʒuˈkeɪʃn/",
+      "m": "教育"
+    },
+    {
+      "pos": "v.",
+      "w": "educate",
+      "p": "/ˈedʒukeɪt/",
+      "m": "教育"
+    },
+    {
+      "pos": "adj.",
+      "w": "educational",
+      "p": "/ˌedʒuˈkeɪʃənl/",
+      "m": "有教育意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    },
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə/",
+      "m": "老师"
+    },
+    {
+      "pos": "n.",
+      "w": "knowledge",
+      "p": "/ˈnɒlɪdʒ/",
+      "m": "知识"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "higher education",
+      "meaning": "高等教育"
+    },
+    {
+      "pattern": "receive an education",
+      "meaning": "接受教育"
+    },
+    {
+      "pattern": "education system",
+      "meaning": "教育制度"
+    },
+    {
+      "pattern": "physical education",
+      "meaning": "体育课"
+    },
+    {
+      "pattern": "a good education",
+      "meaning": "良好的教育"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She received a good {{w}} in a small town.",
+      "cn": "她在一个小镇接受了良好教育。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} changes more than one life.",
+      "cn": "教育改变的不止一个人的人生。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "He works in the {{w}} department.",
+      "cn": "他在教育部门工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The trip was an {{w}} in itself.",
+      "cn": "这趟旅行本身就是一种教育。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "education 不可数",
+      "text": "a good education 可指一种教育。",
+      "wrong": "many educations",
+      "right": "a good education"
+    },
+    {
+      "tip": "educate 是动词",
+      "text": "education 是名词。",
+      "wrong": "He education me",
+      "right": "He educated me"
+    },
+    {
+      "tip": "educational 表有教育意义",
+      "text": "不限于\"教育的\"。",
+      "wrong": "an education book 表教育类书（可）",
+      "right": "an educational book"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "education",
+        "教育",
+        "higher education"
+      ],
+      [
+        "training",
+        "培训",
+        "job training"
+      ],
+      [
+        "teaching",
+        "教学",
+        "the teaching of maths"
+      ],
+      [
+        "schooling",
+        "学校教育",
+        "years of schooling"
+      ],
+      [
+        "knowledge",
+        "知识",
+        "wide knowledge"
+      ]
+    ],
+    "chant": "教育 education，培训 training，教学 teaching，知识 knowledge。"
+  },
+  "fills": [
+    {
+      "sentence": "She received a good ___ in a small town.",
+      "answer": "education",
+      "hint": "教育"
+    },
+    {
+      "sentence": "___ changes more than one life.",
+      "answer": "Education",
+      "hint": "教育"
+    },
+    {
+      "sentence": "He works in the ___ department.",
+      "answer": "education",
+      "hint": "教育"
+    },
+    {
+      "sentence": "The trip was an ___ in itself.",
+      "answer": "education",
+      "hint": "教育"
+    },
+    {
+      "sentence": "Every child has a right to ___.",
+      "answer": "education",
+      "hint": "教育"
+    }
+  ],
+  "review": [
+    "复述指着地球仪的老师",
+    "记 e + duc 引出",
+    "education 不可数",
+    "区分 education / training"
+  ],
+  "writeSample": "She received a good {{w}} in a small town."
+}

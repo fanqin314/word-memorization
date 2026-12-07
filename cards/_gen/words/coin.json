@@ -1,0 +1,204 @@
+{
+  "word": "coin",
+  "ipaUK": "kɔɪn",
+  "ipaUS": "kɔɪn",
+  "pos": "n.",
+  "gloss": "硬币",
+  "skin": {
+    "name": "硬币",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "coin < cuneus（楔子）",
+    "origin": "模具压出图案的那枚",
+    "sense": "画面里他把一枚投进猪罐"
+  },
+  "scene": {
+    "main": "一个男孩把一枚硬币投进陶猪存钱罐，桌上散着几枚，窗外透进一角蓝天和绿植",
+    "sub": "模具压出图案的那枚",
+    "template": "coin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "coin",
+      "p": "/kɔɪn/",
+      "m": "硬币"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "纸币"
+    },
+    {
+      "pos": "n.",
+      "w": "cash",
+      "p": "/kæʃ/",
+      "m": "现金"
+    },
+    {
+      "pos": "n.",
+      "w": "change",
+      "p": "/tʃeɪndʒ/",
+      "m": "零钱"
+    },
+    {
+      "pos": "n.",
+      "w": "wallet",
+      "p": "/ˈwɒlɪt/",
+      "m": "钱包"
+    },
+    {
+      "pos": "v.",
+      "w": "save",
+      "p": "/seɪv/",
+      "m": "存"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a gold coin",
+      "meaning": "金币"
+    },
+    {
+      "pattern": "toss a coin",
+      "meaning": "抛硬币"
+    },
+    {
+      "pattern": "coin collection",
+      "meaning": "硬币收藏"
+    },
+    {
+      "pattern": "in coins",
+      "meaning": "用硬币"
+    },
+    {
+      "pattern": "the other side of the coin",
+      "meaning": "事情的另一面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He dropped a {{w}} into the piggy bank.",
+      "cn": "他把一枚硬币投进存钱罐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They tossed a {{w}} to decide who would go.",
+      "cn": "他们抛硬币决定谁去。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you have a {{w}} for the trolley?",
+      "cn": "你有硬币推购物车吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Old {{w}}s lay in a small wooden box.",
+      "cn": "小木盒里躺着几枚旧硬币。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "coin 可数",
+      "text": "复数 coins。",
+      "wrong": "much coin",
+      "right": "many coins"
+    },
+    {
+      "tip": "\"抛硬币\"用 toss",
+      "text": "不用 throw 更地道。",
+      "wrong": "throw a coin 表抛硬币",
+      "right": "toss a coin"
+    },
+    {
+      "tip": "纸币是 note 或 bill",
+      "text": "coin 只是硬币。",
+      "wrong": "paper coin",
+      "right": "a paper note"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "coin",
+        "硬币",
+        "a silver coin"
+      ],
+      [
+        "note",
+        "纸币",
+        "a ten-yuan note"
+      ],
+      [
+        "cash",
+        "现金",
+        "pay in cash"
+      ],
+      [
+        "change",
+        "零钱",
+        "keep the change"
+      ],
+      [
+        "token",
+        "代币",
+        "a bus token"
+      ]
+    ],
+    "chant": "硬币 coin，纸币 note，现金 cash，零钱 change。"
+  },
+  "fills": [
+    {
+      "sentence": "He dropped a ___ into the piggy bank.",
+      "answer": "coin",
+      "hint": "硬币"
+    },
+    {
+      "sentence": "They tossed a ___ to decide who would go.",
+      "answer": "coin",
+      "hint": "硬币"
+    },
+    {
+      "sentence": "Do you have a ___ for the trolley?",
+      "answer": "coin",
+      "hint": "硬币"
+    },
+    {
+      "sentence": "Old ___s lay in a small wooden box.",
+      "answer": "coin",
+      "hint": "硬币"
+    },
+    {
+      "sentence": "She counted the ___s in her hand.",
+      "answer": "coin",
+      "hint": "硬币"
+    }
+  ],
+  "review": [
+    "复述投币进猪罐的画面",
+    "记 coin 硬币 / note 纸币",
+    "抛硬币 toss a coin",
+    "复数 coins"
+  ],
+  "writeSample": "He dropped a {{w}} into the piggy bank."
+}

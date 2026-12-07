@@ -1,0 +1,204 @@
+{
+  "word": "competition",
+  "ipaUK": "ˌkɒmpəˈtɪʃn",
+  "ipaUS": "ˌkɑːmpəˈtɪʃn",
+  "pos": "n.",
+  "gloss": "比赛 · 竞争",
+  "skin": {
+    "name": "比赛",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "com-（共同）+ pet（追求）+ -ition",
+    "origin": "几个人同时追一个目标",
+    "sense": "画面里两人并肩冲栏"
+  },
+  "scene": {
+    "main": "跑道上男女两名选手同时跨过栏架，手臂摆开，看台在远处，日头正高",
+    "sub": "几个人同时追一个目标",
+    "template": "competition",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "competition",
+      "p": "/ˌkɒmpəˈtɪʃn/",
+      "m": "比赛"
+    },
+    {
+      "pos": "n.",
+      "w": "competitor",
+      "p": "/kəmˈpetɪtə/",
+      "m": "参赛者"
+    },
+    {
+      "pos": "v.",
+      "w": "compete",
+      "p": "/kəmˈpiːt/",
+      "m": "竞争"
+    },
+    {
+      "pos": "adj.",
+      "w": "competitive",
+      "p": "/kəmˈpetətɪv/",
+      "m": "有竞争力的"
+    },
+    {
+      "pos": "n.",
+      "w": "contest",
+      "p": "/ˈkɒntest/",
+      "m": "竞赛"
+    },
+    {
+      "pos": "n.",
+      "w": "prize",
+      "p": "/praɪz/",
+      "m": "奖品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enter a competition",
+      "meaning": "参加比赛"
+    },
+    {
+      "pattern": "win a competition",
+      "meaning": "赢得比赛"
+    },
+    {
+      "pattern": "stiff competition",
+      "meaning": "激烈的竞争"
+    },
+    {
+      "pattern": "face competition",
+      "meaning": "面对竞争"
+    },
+    {
+      "pattern": "a writing competition",
+      "meaning": "写作比赛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She entered a {{w}} and came second.",
+      "cn": "她参加了一场比赛，得了第二。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} for jobs is getting harder.",
+      "cn": "求职竞争越来越难。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} closes on Friday.",
+      "cn": "比赛周五截止。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Small shops face {{w}} from big chains.",
+      "cn": "小店面临连锁店的竞争。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "competition 是比赛",
+      "text": "competitor 是选手。",
+      "wrong": "He is a competition 表他是选手",
+      "right": "He is a competitor"
+    },
+    {
+      "tip": "compete 后接 with 或 for",
+      "text": "compete with sb, for sth。",
+      "wrong": "compete against for 混用",
+      "right": "compete for the prize"
+    },
+    {
+      "tip": "competitive 是形容词",
+      "text": "别当名词用。",
+      "wrong": "a competitive 表比赛",
+      "right": "a competition"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "competition",
+        "比赛",
+        "a writing competition"
+      ],
+      [
+        "contest",
+        "竞赛",
+        "a speech contest"
+      ],
+      [
+        "match",
+        "一场比赛",
+        "a football match"
+      ],
+      [
+        "game",
+        "球赛/游戏",
+        "a close game"
+      ],
+      [
+        "race",
+        "赛跑",
+        "a boat race"
+      ]
+    ],
+    "chant": "比赛 competition，竞赛 contest，球赛 match，赛跑 race。"
+  },
+  "fills": [
+    {
+      "sentence": "She entered a ___ and came second.",
+      "answer": "competition",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "___ for jobs is getting harder.",
+      "answer": "Competition",
+      "hint": "竞争"
+    },
+    {
+      "sentence": "The ___ closes on Friday.",
+      "answer": "competition",
+      "hint": "比赛"
+    },
+    {
+      "sentence": "Small shops face ___ from big chains.",
+      "answer": "competition",
+      "hint": "竞争"
+    },
+    {
+      "sentence": "He won first prize in the singing ___.",
+      "answer": "competition",
+      "hint": "比赛"
+    }
+  ],
+  "review": [
+    "复述两人并肩跨栏的画面",
+    "记 com + pet 追求",
+    "competitor 是选手",
+    "区分 competition / contest"
+  ],
+  "writeSample": "She entered a {{w}} and came second."
+}

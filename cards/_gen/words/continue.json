@@ -1,0 +1,204 @@
+{
+  "word": "continue",
+  "ipaUK": "kənˈtɪnjuː",
+  "ipaUS": "kənˈtɪnjuː",
+  "pos": "v.",
+  "gloss": "继续 · 持续",
+  "skin": {
+    "name": "继续",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ tenere（握住）",
+    "origin": "一直握着不撒手",
+    "sense": "画面里队伍沿山径往上"
+  },
+  "scene": {
+    "main": "三名徒步者沿山径一前一后往上走，路边立着一棵大树，远处是雪山与湖",
+    "sub": "一直握着不撒手",
+    "template": "continue",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "continue",
+      "p": "/kənˈtɪnjuː/",
+      "m": "继续"
+    },
+    {
+      "pos": "adj.",
+      "w": "continuous",
+      "p": "/kənˈtɪnjuəs/",
+      "m": "连续不断的"
+    },
+    {
+      "pos": "n.",
+      "w": "continuation",
+      "p": "/kənˌtɪnjuˈeɪʃn/",
+      "m": "延续"
+    },
+    {
+      "pos": "v.",
+      "w": "keep on",
+      "p": "/kiːp ɒn/",
+      "m": "继续"
+    },
+    {
+      "pos": "v.",
+      "w": "stop",
+      "p": "/stɒp/",
+      "m": "停止"
+    },
+    {
+      "pos": "n.",
+      "w": "pause",
+      "p": "/pɔːz/",
+      "m": "停顿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "continue to do",
+      "meaning": "继续做"
+    },
+    {
+      "pattern": "continue doing",
+      "meaning": "继续做"
+    },
+    {
+      "pattern": "continue with",
+      "meaning": "继续进行"
+    },
+    {
+      "pattern": "a continuous line",
+      "meaning": "一条不断的线"
+    },
+    {
+      "pattern": "to be continued",
+      "meaning": "未完待续"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d up the path after a short rest.",
+      "cn": "歇了一会儿他们继续沿小径往上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The rain {{w}}d all night.",
+      "cn": "雨下了一整夜。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} with your story.",
+      "cn": "请接着讲你的故事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The noise {{w}}d for hours.",
+      "cn": "噪声持续了几个小时。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "continue 后接 to do 或 doing",
+      "text": "意思基本相同。",
+      "wrong": "continue to doing",
+      "right": "continue to do"
+    },
+    {
+      "tip": "过去式 continued",
+      "text": "continue + d。",
+      "wrong": "continueed",
+      "right": "continued"
+    },
+    {
+      "tip": "continuous 与 continual 不同",
+      "text": "continual 指反复发生。",
+      "wrong": "continual rain 表不停地下",
+      "right": "continuous rain"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "continue",
+        "继续",
+        "continue the work"
+      ],
+      [
+        "keep on",
+        "接着做",
+        "keep on trying"
+      ],
+      [
+        "carry on",
+        "继续进行",
+        "carry on with it"
+      ],
+      [
+        "last",
+        "持续",
+        "the rain lasted"
+      ],
+      [
+        "pause",
+        "暂停",
+        "pause for a moment"
+      ]
+    ],
+    "chant": "继续 continue，接着做 keep on，持续 last，暂停 pause。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___d up the path after a short rest.",
+      "answer": "continue",
+      "hint": "继续"
+    },
+    {
+      "sentence": "The rain ___d all night.",
+      "answer": "continue",
+      "hint": "持续"
+    },
+    {
+      "sentence": "Please ___ with your story.",
+      "answer": "continue",
+      "hint": "继续"
+    },
+    {
+      "sentence": "The noise ___d for hours.",
+      "answer": "continue",
+      "hint": "持续"
+    },
+    {
+      "sentence": "We will ___ the lesson tomorrow.",
+      "answer": "continue",
+      "hint": "继续"
+    }
+  ],
+  "review": [
+    "复述山径上的一队徒步者",
+    "记 con + tenere 握住",
+    "continue to do / doing",
+    "区分 continuous / continual"
+  ],
+  "writeSample": "They {{w}}d up the path after a short rest."
+}

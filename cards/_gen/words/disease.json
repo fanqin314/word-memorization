@@ -1,0 +1,204 @@
+{
+  "word": "disease",
+  "ipaUK": "dɪˈziːz",
+  "ipaUS": "dɪˈziːz",
+  "pos": "n.",
+  "gloss": "疾病",
+  "skin": {
+    "name": "疾病",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "dis-（不）+ ease（安适）",
+    "origin": "身上不安适的那状态",
+    "sense": "画面里医生正给病人听诊"
+  },
+  "scene": {
+    "main": "一位挂着听诊器的医生俯身给坐在椅子上的病人检查，病人裹着毯子，屋里摆着绿植",
+    "sub": "身上不安适的那状态",
+    "template": "disease",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "disease",
+      "p": "/dɪˈziːz/",
+      "m": "疾病"
+    },
+    {
+      "pos": "n.",
+      "w": "illness",
+      "p": "/ˈɪlnəs/",
+      "m": "病"
+    },
+    {
+      "pos": "adj.",
+      "w": "sick",
+      "p": "/sɪk/",
+      "m": "生病的"
+    },
+    {
+      "pos": "n.",
+      "w": "health",
+      "p": "/helθ/",
+      "m": "健康"
+    },
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    },
+    {
+      "pos": "v.",
+      "w": "cure",
+      "p": "/kjʊə/",
+      "m": "治愈"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a serious disease",
+      "meaning": "重病"
+    },
+    {
+      "pattern": "heart disease",
+      "meaning": "心脏病"
+    },
+    {
+      "pattern": "catch a disease",
+      "meaning": "染病"
+    },
+    {
+      "pattern": "the spread of disease",
+      "meaning": "疾病传播"
+    },
+    {
+      "pattern": "cure a disease",
+      "meaning": "治好一种病"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Heart {{w}} is common in older people.",
+      "cn": "心脏病在老年人中常见。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Clean water prevents many {{w}}s.",
+      "cn": "干净的水能防很多病。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} spreads through the air.",
+      "cn": "这种病通过空气传播。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He caught a strange {{w}} in the south.",
+      "cn": "他在南方染上一种怪病。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "disease 可数",
+      "text": "复数 diseases。",
+      "wrong": "much disease",
+      "right": "many diseases"
+    },
+    {
+      "tip": "disease 与 illness",
+      "text": "disease 指具体病症。",
+      "wrong": "a serious illness 表重病（可）",
+      "right": "a serious disease"
+    },
+    {
+      "tip": "拼写 dis + ease",
+      "text": "中间是 ea。",
+      "wrong": "desease",
+      "right": "disease"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "disease",
+        "疾病",
+        "heart disease"
+      ],
+      [
+        "illness",
+        "病（状态）",
+        "a long illness"
+      ],
+      [
+        "sickness",
+        "恶心；病",
+        "a feeling of sickness"
+      ],
+      [
+        "injury",
+        "外伤",
+        "a leg injury"
+      ],
+      [
+        "health",
+        "健康",
+        "good health"
+      ]
+    ],
+    "chant": "疾病 disease，病 illness，外伤 injury，健康 health。"
+  },
+  "fills": [
+    {
+      "sentence": "Heart ___ is common in older people.",
+      "answer": "disease",
+      "hint": "疾病"
+    },
+    {
+      "sentence": "Clean water prevents many ___s.",
+      "answer": "disease",
+      "hint": "病"
+    },
+    {
+      "sentence": "The ___ spreads through the air.",
+      "answer": "disease",
+      "hint": "病"
+    },
+    {
+      "sentence": "He caught a strange ___ in the south.",
+      "answer": "disease",
+      "hint": "病"
+    },
+    {
+      "sentence": "The doctor could not name the ___.",
+      "answer": "disease",
+      "hint": "病"
+    }
+  ],
+  "review": [
+    "复述医生给病人听诊的画面",
+    "记 dis + ease",
+    "disease 可数",
+    "区分 disease / illness"
+  ],
+  "writeSample": "Heart {{w}} is common in older people."
+}

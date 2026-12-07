@@ -1,0 +1,204 @@
+{
+  "word": "earn",
+  "ipaUK": "ɜːn",
+  "ipaUS": "ɜːrn",
+  "pos": "v.",
+  "gloss": "赚得 · 赢得",
+  "skin": {
+    "name": "赚得",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "earn < 古英 earnian（收获）",
+    "origin": "出力换来的那份",
+    "sense": "画面里两人握手谈定活计"
+  },
+  "scene": {
+    "main": "菜园边一位农人与一位女子握手，两人身后是刚翻过的地和一畦菜",
+    "sub": "出力换来的那份",
+    "template": "earn",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "earn",
+      "p": "/ɜːn/",
+      "m": "赚得"
+    },
+    {
+      "pos": "n.",
+      "w": "earnings",
+      "p": "/ˈɜːnɪŋz/",
+      "m": "收入"
+    },
+    {
+      "pos": "n.",
+      "w": "income",
+      "p": "/ˈɪnkʌm/",
+      "m": "收入"
+    },
+    {
+      "pos": "n.",
+      "w": "salary",
+      "p": "/ˈsæləri/",
+      "m": "薪水"
+    },
+    {
+      "pos": "v.",
+      "w": "spend",
+      "p": "/spend/",
+      "m": "花"
+    },
+    {
+      "pos": "v.",
+      "w": "deserve",
+      "p": "/dɪˈzɜːv/",
+      "m": "应得"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "earn money",
+      "meaning": "挣钱"
+    },
+    {
+      "pattern": "earn a living",
+      "meaning": "谋生"
+    },
+    {
+      "pattern": "earn respect",
+      "meaning": "赢得尊重"
+    },
+    {
+      "pattern": "earn a salary",
+      "meaning": "挣工资"
+    },
+    {
+      "pattern": "earn interest",
+      "meaning": "生利息"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s his living by repairing bikes.",
+      "cn": "他靠修车谋生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed enough to pay for the course.",
+      "cn": "她挣的钱够付课程费。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "How much do you {{w}} a month?",
+      "cn": "你一个月挣多少？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His honesty {{w}}ed him respect.",
+      "cn": "他的诚实为他赢得尊重。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "earn 与 win",
+      "text": "win 是赢得比赛。",
+      "wrong": "earn a match",
+      "right": "win a match"
+    },
+    {
+      "tip": "earn 后接钱或尊重",
+      "text": "不直接接人。",
+      "wrong": "earn me 表给我挣",
+      "right": "earn money for me"
+    },
+    {
+      "tip": "earnings 用复数",
+      "text": "表收入。",
+      "wrong": "his earning",
+      "right": "his earnings"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "earn",
+        "挣得",
+        "earn a living"
+      ],
+      [
+        "win",
+        "赢得",
+        "win a prize"
+      ],
+      [
+        "gain",
+        "获得",
+        "gain experience"
+      ],
+      [
+        "receive",
+        "收到",
+        "receive a letter"
+      ],
+      [
+        "deserve",
+        "应得",
+        "deserve a rest"
+      ]
+    ],
+    "chant": "挣得 earn，赢得 win，获得 gain，收到 receive。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___s his living by repairing bikes.",
+      "answer": "earn",
+      "hint": "挣"
+    },
+    {
+      "sentence": "She ___ed enough to pay for the course.",
+      "answer": "earn",
+      "hint": "挣"
+    },
+    {
+      "sentence": "How much do you ___ a month?",
+      "answer": "earn",
+      "hint": "挣"
+    },
+    {
+      "sentence": "His honesty ___ed him respect.",
+      "answer": "earn",
+      "hint": "赢得"
+    },
+    {
+      "sentence": "They ___ed good money that summer.",
+      "answer": "earn",
+      "hint": "挣"
+    }
+  ],
+  "review": [
+    "复述菜园边握手的两人",
+    "记 earn / win 之别",
+    "earnings 复数",
+    "earn a living 谋生"
+  ],
+  "writeSample": "He {{w}}s his living by repairing bikes."
+}

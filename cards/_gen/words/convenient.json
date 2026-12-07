@@ -1,0 +1,204 @@
+{
+  "word": "convenient",
+  "ipaUK": "kənˈviːniənt",
+  "ipaUS": "kənˈviːniənt",
+  "pos": "adj.",
+  "gloss": "方便的",
+  "skin": {
+    "name": "方便的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "con-（一起）+ venire（来）",
+    "origin": "凑到一处正好合用",
+    "sense": "画面里她坐车也能办自己的事"
+  },
+  "scene": {
+    "main": "一位女子靠坐在列车座椅上低头看手机，车窗外海面不断后退，头顶行李架空着",
+    "sub": "凑到一处正好合用",
+    "template": "convenient",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "convenient",
+      "p": "/kənˈviːniənt/",
+      "m": "方便的"
+    },
+    {
+      "pos": "n.",
+      "w": "convenience",
+      "p": "/kənˈviːniəns/",
+      "m": "便利"
+    },
+    {
+      "pos": "adv.",
+      "w": "conveniently",
+      "p": "/kənˈviːniəntli/",
+      "m": "方便地"
+    },
+    {
+      "pos": "adj.",
+      "w": "handy",
+      "p": "/ˈhændi/",
+      "m": "手边方便的"
+    },
+    {
+      "pos": "adj.",
+      "w": "nearby",
+      "p": "/ˌnɪəˈbaɪ/",
+      "m": "附近的"
+    },
+    {
+      "pos": "adj.",
+      "w": "inconvenient",
+      "p": "/ˌɪnkənˈviːniənt/",
+      "m": "不便的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a convenient time",
+      "meaning": "方便的时间"
+    },
+    {
+      "pattern": "convenience store",
+      "meaning": "便利店"
+    },
+    {
+      "pattern": "at your convenience",
+      "meaning": "在您方便时"
+    },
+    {
+      "pattern": "convenient for",
+      "meaning": "离…方便"
+    },
+    {
+      "pattern": "a convenient excuse",
+      "meaning": "顺手的借口"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel is {{w}} for the station.",
+      "cn": "这家旅馆离车站方便。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Let us meet at a {{w}} time for you.",
+      "cn": "我们挑你方便的时间见。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} store on the corner.",
+      "cn": "拐角有家便利店。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Online banking is {{w}} for most people.",
+      "cn": "网上银行对多数人很方便。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不以人作主语",
+      "text": "不说 I am convenient。",
+      "wrong": "I am convenient tomorrow",
+      "right": "Tomorrow is convenient for me"
+    },
+    {
+      "tip": "for 引出对象",
+      "text": "convenient for sb。",
+      "wrong": "convenient to me",
+      "right": "convenient for me"
+    },
+    {
+      "tip": "别与 comfortable 混",
+      "text": "comfortable 指身体舒服。",
+      "wrong": "a convenient chair 表舒服椅子",
+      "right": "a comfortable chair"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "convenient",
+        "方便的",
+        "a convenient shop"
+      ],
+      [
+        "comfortable",
+        "舒适的",
+        "a comfortable seat"
+      ],
+      [
+        "handy",
+        "顺手好用的",
+        "a handy tool"
+      ],
+      [
+        "nearby",
+        "附近的",
+        "a nearby school"
+      ],
+      [
+        "available",
+        "可用的",
+        "tickets available"
+      ]
+    ],
+    "chant": "方便 convenient，舒适 comfortable，顺手 handy，可用 available。"
+  },
+  "fills": [
+    {
+      "sentence": "The hotel is ___ for the station.",
+      "answer": "convenient",
+      "hint": "方便"
+    },
+    {
+      "sentence": "Let us meet at a ___ time for you.",
+      "answer": "convenient",
+      "hint": "方便"
+    },
+    {
+      "sentence": "Online banking is ___ for most people.",
+      "answer": "convenient",
+      "hint": "方便"
+    },
+    {
+      "sentence": "The new bus line is very ___ for students.",
+      "answer": "convenient",
+      "hint": "方便"
+    },
+    {
+      "sentence": "Is Friday ___ for the meeting?",
+      "answer": "convenient",
+      "hint": "方便"
+    }
+  ],
+  "review": [
+    "复述列车上刷手机的女子",
+    "记 con + venire 来",
+    "不以人作主语",
+    "区分 convenient / comfortable"
+  ],
+  "writeSample": "The hotel is {{w}} for the station."
+}

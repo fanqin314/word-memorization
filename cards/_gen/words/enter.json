@@ -1,0 +1,204 @@
+{
+  "word": "enter",
+  "ipaUK": "ˈentə",
+  "ipaUS": "ˈentər",
+  "pos": "v.",
+  "gloss": "进入 · 录入",
+  "skin": {
+    "name": "进入",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "enter < intrare（进入）",
+    "origin": "从外头跨进去",
+    "sense": "画面里孩子跨出门槛"
+  },
+  "scene": {
+    "main": "一个孩子从明亮的屋子里跨出门槛，一只脚正要落到外面的地上，门框在侧面",
+    "sub": "从外头跨进去",
+    "template": "enter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "enter",
+      "p": "/ˈentə/",
+      "m": "进入"
+    },
+    {
+      "pos": "n.",
+      "w": "entrance",
+      "p": "/ˈentrəns/",
+      "m": "入口"
+    },
+    {
+      "pos": "v.",
+      "w": "exit",
+      "p": "/ˈeksɪt/",
+      "m": "退出"
+    },
+    {
+      "pos": "v.",
+      "w": "leave",
+      "p": "/liːv/",
+      "m": "离开"
+    },
+    {
+      "pos": "v.",
+      "w": "join",
+      "p": "/dʒɔɪn/",
+      "m": "加入"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː/",
+      "m": "门"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "enter the room",
+      "meaning": "进屋"
+    },
+    {
+      "pattern": "enter a competition",
+      "meaning": "参加比赛"
+    },
+    {
+      "pattern": "enter into",
+      "meaning": "开始（讨论）"
+    },
+    {
+      "pattern": "enter university",
+      "meaning": "上大学"
+    },
+    {
+      "pattern": "enter data",
+      "meaning": "录入数据"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the room without knocking.",
+      "cn": "他没敲门就进了屋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed the competition at fifteen.",
+      "cn": "她十五岁参加了这项比赛。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} through the side door.",
+      "cn": "请从侧门进。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} your name in the box below.",
+      "cn": "在下面方框里填名字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "enter 及物",
+      "text": "enter the room 对。",
+      "wrong": "enter into the room",
+      "right": "enter the room"
+    },
+    {
+      "tip": "enter 后不接 to",
+      "text": "直接接宾语。",
+      "wrong": "enter to the room",
+      "right": "enter the room"
+    },
+    {
+      "tip": "entrance 是名词",
+      "text": "指入口。",
+      "wrong": "the enter of the building",
+      "right": "the entrance of the building"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enter",
+        "进入",
+        "enter the hall"
+      ],
+      [
+        "entrance",
+        "入口",
+        "the main entrance"
+      ],
+      [
+        "exit",
+        "出口",
+        "the emergency exit"
+      ],
+      [
+        "join",
+        "加入",
+        "join the club"
+      ],
+      [
+        "leave",
+        "离开",
+        "leave the house"
+      ]
+    ],
+    "chant": "进入 enter，入口 entrance，出口 exit，离开 leave。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the room without knocking.",
+      "answer": "enter",
+      "hint": "进入"
+    },
+    {
+      "sentence": "She ___ed the competition at fifteen.",
+      "answer": "enter",
+      "hint": "参加"
+    },
+    {
+      "sentence": "Please ___ through the side door.",
+      "answer": "enter",
+      "hint": "进"
+    },
+    {
+      "sentence": "___ your name in the box below.",
+      "answer": "Enter",
+      "hint": "填"
+    },
+    {
+      "sentence": "The key would not ___ the lock.",
+      "answer": "enter",
+      "hint": "插进"
+    }
+  ],
+  "review": [
+    "复述跨出门槛的孩子",
+    "记 enter 直接接宾语",
+    "entrance 是名词",
+    "区分 enter / exit"
+  ],
+  "writeSample": "He {{w}}ed the room without knocking."
+}

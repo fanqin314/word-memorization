@@ -1,0 +1,204 @@
+{
+  "word": "countryside",
+  "ipaUK": "ˈkʌntrisaɪd",
+  "ipaUS": "ˈkʌntrisaɪd",
+  "pos": "n.",
+  "gloss": "乡下 · 乡野",
+  "skin": {
+    "name": "乡下",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "country（乡野）+ side（一带）",
+    "origin": "城外的这一片",
+    "sense": "画面里一个人骑车走远"
+  },
+  "scene": {
+    "main": "一条小路穿过开花的田野，一个人骑着车往远处去，两侧是篱笆与草坡，村庄和丘陵在尽头",
+    "sub": "城外的这一片",
+    "template": "countryside",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "countryside",
+      "p": "/ˈkʌntrisaɪd/",
+      "m": "乡下"
+    },
+    {
+      "pos": "n.",
+      "w": "country",
+      "p": "/ˈkʌntri/",
+      "m": "国家；乡下"
+    },
+    {
+      "pos": "adj.",
+      "w": "rural",
+      "p": "/ˈrʊərəl/",
+      "m": "农村的"
+    },
+    {
+      "pos": "adj.",
+      "w": "urban",
+      "p": "/ˈɜːbən/",
+      "m": "城市的"
+    },
+    {
+      "pos": "n.",
+      "w": "village",
+      "p": "/ˈvɪlɪdʒ/",
+      "m": "村庄"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "田野"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the countryside",
+      "meaning": "在乡下"
+    },
+    {
+      "pattern": "the quiet countryside",
+      "meaning": "安静的乡野"
+    },
+    {
+      "pattern": "a walk in the countryside",
+      "meaning": "乡间散步"
+    },
+    {
+      "pattern": "rural areas",
+      "meaning": "农村地区"
+    },
+    {
+      "pattern": "country life",
+      "meaning": "乡村生活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They moved to the {{w}} last spring.",
+      "cn": "去年春天他们搬到了乡下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is quiet compared with the city.",
+      "cn": "跟城里比乡下很安静。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We spent the weekend in the {{w}}.",
+      "cn": "我们在乡下过了周末。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} around the village is all green.",
+      "cn": "村子周围的乡野一片绿。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the countryside 加 the",
+      "text": "固定搭配。",
+      "wrong": "in countryside",
+      "right": "in the countryside"
+    },
+    {
+      "tip": "countryside 不可数",
+      "text": "不说 a countryside。",
+      "wrong": "a beautiful countryside",
+      "right": "beautiful countryside"
+    },
+    {
+      "tip": "country 指国家",
+      "text": "指乡下时口语用 the country。",
+      "wrong": "go to the country 表去国外",
+      "right": "go to the country 表去乡下"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "countryside",
+        "乡下",
+        "a walk in the countryside"
+      ],
+      [
+        "village",
+        "村庄",
+        "a small village"
+      ],
+      [
+        "rural",
+        "农村的",
+        "a rural school"
+      ],
+      [
+        "country",
+        "国家",
+        "a foreign country"
+      ],
+      [
+        "field",
+        "田野",
+        "a wheat field"
+      ]
+    ],
+    "chant": "乡下 countryside，村庄 village，农村的 rural，田野 field。"
+  },
+  "fills": [
+    {
+      "sentence": "They moved to the ___ last spring.",
+      "answer": "countryside",
+      "hint": "乡下"
+    },
+    {
+      "sentence": "The ___ is quiet compared with the city.",
+      "answer": "countryside",
+      "hint": "乡野"
+    },
+    {
+      "sentence": "We spent the weekend in the ___.",
+      "answer": "countryside",
+      "hint": "乡下"
+    },
+    {
+      "sentence": "The ___ around the village is all green.",
+      "answer": "countryside",
+      "hint": "乡野"
+    },
+    {
+      "sentence": "She loves long walks in the ___.",
+      "answer": "countryside",
+      "hint": "乡间"
+    }
+  ],
+  "review": [
+    "复述骑车走远的那条小路",
+    "记 in the countryside 加 the",
+    "不可数",
+    "区分 countryside / village"
+  ],
+  "writeSample": "They moved to the {{w}} last spring."
+}

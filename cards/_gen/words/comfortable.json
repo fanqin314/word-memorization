@@ -1,0 +1,204 @@
+{
+  "word": "comfortable",
+  "ipaUK": "ˈkʌmftəbl",
+  "ipaUS": "ˈkʌmftəbl",
+  "pos": "adj.",
+  "gloss": "舒适的 · 自在的",
+  "skin": {
+    "name": "舒适的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "comfort（安慰）+ -able（能…的）",
+    "origin": "让人浑身松下来的",
+    "sense": "画面里整个人陷进扶手椅"
+  },
+  "scene": {
+    "main": "一个人裹着毯子陷进单人扶手椅，脚边地毯上趴着猫，旁边落地灯亮着，窗前半垂窗帘",
+    "sub": "让人浑身松下来的",
+    "template": "comfortable",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "comfortable",
+      "p": "/ˈkʌmftəbl/",
+      "m": "舒适的"
+    },
+    {
+      "pos": "n.",
+      "w": "comfort",
+      "p": "/ˈkʌmfət/",
+      "m": "舒适"
+    },
+    {
+      "pos": "adv.",
+      "w": "comfortably",
+      "p": "/ˈkʌmftəbli/",
+      "m": "舒适地"
+    },
+    {
+      "pos": "adj.",
+      "w": "uncomfortable",
+      "p": "/ʌnˈkʌmftəbl/",
+      "m": "不舒服的"
+    },
+    {
+      "pos": "adj.",
+      "w": "relaxed",
+      "p": "/rɪˈlækst/",
+      "m": "放松的"
+    },
+    {
+      "pos": "n.",
+      "w": "armchair",
+      "p": "/ˈɑːmtʃeə/",
+      "m": "扶手椅"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel comfortable",
+      "meaning": "觉得舒服"
+    },
+    {
+      "pattern": "a comfortable chair",
+      "meaning": "舒服的椅子"
+    },
+    {
+      "pattern": "comfortable with",
+      "meaning": "对…自在"
+    },
+    {
+      "pattern": "make yourself comfortable",
+      "meaning": "别拘束"
+    },
+    {
+      "pattern": "comfortable shoes",
+      "meaning": "合脚的鞋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This chair is so {{w}} that I fell asleep.",
+      "cn": "这椅子太舒服，我睡着了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Wear {{w}} shoes for the long walk.",
+      "cn": "走长路要穿合脚的鞋。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Are you {{w}} with the new schedule?",
+      "cn": "你对新时间表还习惯吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She felt {{w}} enough to ask a question.",
+      "cn": "她觉得自在到可以提问。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "comfortable 修物也修人",
+      "text": "人不舒服也说 I am not comfortable。",
+      "wrong": "The bed is comfort",
+      "right": "The bed is comfortable"
+    },
+    {
+      "tip": "别与 convenient 混",
+      "text": "convenient 指事方便。",
+      "wrong": "a comfortable time 表方便的时间",
+      "right": "a convenient time"
+    },
+    {
+      "tip": "拼写注意 -able",
+      "text": "comfort + able。",
+      "wrong": "comfortible",
+      "right": "comfortable"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "comfortable",
+        "舒适的",
+        "a comfortable bed"
+      ],
+      [
+        "convenient",
+        "方便的",
+        "a convenient shop"
+      ],
+      [
+        "cosy",
+        "暖和舒适的",
+        "a cosy room"
+      ],
+      [
+        "relaxed",
+        "放松的",
+        "a relaxed mood"
+      ],
+      [
+        "easy",
+        "轻松的",
+        "an easy chair"
+      ]
+    ],
+    "chant": "舒适 comfortable，方便 convenient，暖和 cosy，放松 relaxed。"
+  },
+  "fills": [
+    {
+      "sentence": "This chair is so ___ that I fell asleep.",
+      "answer": "comfortable",
+      "hint": "舒适的"
+    },
+    {
+      "sentence": "Wear ___ shoes for the long walk.",
+      "answer": "comfortable",
+      "hint": "合脚的"
+    },
+    {
+      "sentence": "Are you ___ with the new schedule?",
+      "answer": "comfortable",
+      "hint": "习惯"
+    },
+    {
+      "sentence": "She felt ___ enough to ask a question.",
+      "answer": "comfortable",
+      "hint": "自在"
+    },
+    {
+      "sentence": "Make yourself ___ while I make tea.",
+      "answer": "comfortable",
+      "hint": "别拘束"
+    }
+  ],
+  "review": [
+    "复述裹毯陷进扶手椅的画面",
+    "记 comfort + able",
+    "别与 convenient 混",
+    "make yourself comfortable"
+  ],
+  "writeSample": "This chair is so {{w}} that I fell asleep."
+}

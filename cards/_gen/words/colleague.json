@@ -1,0 +1,204 @@
+{
+  "word": "colleague",
+  "ipaUK": "ˈkɒliːɡ",
+  "ipaUS": "ˈkɑːliːɡ",
+  "pos": "n.",
+  "gloss": "同事",
+  "skin": {
+    "name": "同事",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "col-（共同）+ league（结盟）",
+    "origin": "一起被派去做事的人",
+    "sense": "画面里两人各守一张桌子"
+  },
+  "scene": {
+    "main": "办公室里一男一女各坐一张桌子，对着笔记本电脑做事，窗边立着绿植，头顶吊灯垂下来",
+    "sub": "一起被派去做事的人",
+    "template": "colleague",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "colleague",
+      "p": "/ˈkɒliːɡ/",
+      "m": "同事"
+    },
+    {
+      "pos": "n.",
+      "w": "partner",
+      "p": "/ˈpɑːtnə/",
+      "m": "伙伴"
+    },
+    {
+      "pos": "n.",
+      "w": "boss",
+      "p": "/bɒs/",
+      "m": "上司"
+    },
+    {
+      "pos": "n.",
+      "w": "staff",
+      "p": "/stɑːf/",
+      "m": "员工"
+    },
+    {
+      "pos": "adj.",
+      "w": "professional",
+      "p": "/prəˈfeʃənl/",
+      "m": "专业的"
+    },
+    {
+      "pos": "n.",
+      "w": "office",
+      "p": "/ˈɒfɪs/",
+      "m": "办公室"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a close colleague",
+      "meaning": "关系近的同事"
+    },
+    {
+      "pattern": "former colleague",
+      "meaning": "前同事"
+    },
+    {
+      "pattern": "colleagues at work",
+      "meaning": "工作上的同事"
+    },
+    {
+      "pattern": "talk with a colleague",
+      "meaning": "和同事谈"
+    },
+    {
+      "pattern": "a senior colleague",
+      "meaning": "资深同事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} helped me finish the report.",
+      "cn": "同事帮我完成了报告。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} makes long hours easier.",
+      "cn": "好同事让加班好过些。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "I share this office with two {{w}}s.",
+      "cn": "我和两位同事共用这间办公室。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She met a former {{w}} for lunch.",
+      "cn": "她和一位前同事吃了午饭。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "colleague 指同单位",
+      "text": "同学是 classmate。",
+      "wrong": "my school colleague",
+      "right": "my classmate"
+    },
+    {
+      "tip": "colleague 比 coworker 正式",
+      "text": "口语可用 coworker。",
+      "wrong": "my work colleague",
+      "right": "my colleague"
+    },
+    {
+      "tip": "注意拼写 ie",
+      "text": "colleague 中间是 eague。",
+      "wrong": "collegue",
+      "right": "colleague"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "colleague",
+        "同事",
+        "a close colleague"
+      ],
+      [
+        "classmate",
+        "同学",
+        "an old classmate"
+      ],
+      [
+        "partner",
+        "搭档",
+        "a business partner"
+      ],
+      [
+        "employer",
+        "雇主",
+        "a fair employer"
+      ],
+      [
+        "staff",
+        "员工总称",
+        "the office staff"
+      ]
+    ],
+    "chant": "同事 colleague，同学 classmate，搭档 partner，员工 staff。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ helped me finish the report.",
+      "answer": "colleague",
+      "hint": "同事"
+    },
+    {
+      "sentence": "A good ___ makes long hours easier.",
+      "answer": "colleague",
+      "hint": "同事"
+    },
+    {
+      "sentence": "I share this office with two ___s.",
+      "answer": "colleague",
+      "hint": "同事"
+    },
+    {
+      "sentence": "She met a former ___ for lunch.",
+      "answer": "colleague",
+      "hint": "前同事"
+    },
+    {
+      "sentence": "He asked a ___ to check the figures.",
+      "answer": "colleague",
+      "hint": "同事"
+    }
+  ],
+  "review": [
+    "复述两人各守一桌的办公室",
+    "记 col + league",
+    "复数 colleagues",
+    "区分 colleague / classmate"
+  ],
+  "writeSample": "My {{w}} helped me finish the report."
+}

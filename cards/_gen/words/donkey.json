@@ -1,0 +1,204 @@
+{
+  "word": "donkey",
+  "ipaUK": "ˈdɒŋki",
+  "ipaUS": "ˈdɑːŋki",
+  "pos": "n.",
+  "gloss": "驴",
+  "skin": {
+    "name": "驴",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "donkey 或与 dun（灰褐）有关",
+    "origin": "灰褐色那头长耳",
+    "sense": "画面里它驮着篮子站在篱边"
+  },
+  "scene": {
+    "main": "篱笆边站着一头驮着两只篮子的灰驴，背后是橄榄树和石墙，天上一轮落日",
+    "sub": "灰褐色那头长耳",
+    "template": "donkey",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "donkey",
+      "p": "/ˈdɒŋki/",
+      "m": "驴"
+    },
+    {
+      "pos": "n.",
+      "w": "horse",
+      "p": "/hɔːs/",
+      "m": "马"
+    },
+    {
+      "pos": "n.",
+      "w": "mule",
+      "p": "/mjuːl/",
+      "m": "骡"
+    },
+    {
+      "pos": "n.",
+      "w": "farm",
+      "p": "/fɑːm/",
+      "m": "农场"
+    },
+    {
+      "pos": "n.",
+      "w": "load",
+      "p": "/ləʊd/",
+      "m": "负载"
+    },
+    {
+      "pos": "adj.",
+      "w": "stubborn",
+      "p": "/ˈstʌbən/",
+      "m": "固执的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a donkey cart",
+      "meaning": "驴车"
+    },
+    {
+      "pattern": "ride a donkey",
+      "meaning": "骑驴"
+    },
+    {
+      "pattern": "as stubborn as a donkey",
+      "meaning": "固执得像头驴"
+    },
+    {
+      "pattern": "a pack donkey",
+      "meaning": "驮驴"
+    },
+    {
+      "pattern": "donkey work",
+      "meaning": "苦活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A grey {{w}} stood by the fence with two baskets.",
+      "cn": "一头灰驴驮着两只篮子站在篱边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "In the village, a {{w}} still carries wood.",
+      "cn": "村里还有驴在驮柴。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} refused to move.",
+      "cn": "那头驴不肯走。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is as stubborn as a {{w}}.",
+      "cn": "他固执得像头驴。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 donkeys",
+      "text": "直接加 s。",
+      "wrong": "donkies",
+      "right": "donkeys"
+    },
+    {
+      "tip": "donkey 与 mule",
+      "text": "mule 是骡。",
+      "wrong": "a horse donkey",
+      "right": "a mule"
+    },
+    {
+      "tip": "驴叫是 bray",
+      "text": "不是 cry。",
+      "wrong": "The donkey cried",
+      "right": "The donkey brayed"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "donkey",
+        "驴",
+        "a grey donkey"
+      ],
+      [
+        "horse",
+        "马",
+        "ride a horse"
+      ],
+      [
+        "mule",
+        "骡",
+        "a strong mule"
+      ],
+      [
+        "camel",
+        "骆驼",
+        "a desert camel"
+      ],
+      [
+        "ox",
+        "牛",
+        "a working ox"
+      ]
+    ],
+    "chant": "驴 donkey，马 horse，骡 mule，骆驼 camel。"
+  },
+  "fills": [
+    {
+      "sentence": "A grey ___ stood by the fence with two baskets.",
+      "answer": "donkey",
+      "hint": "驴"
+    },
+    {
+      "sentence": "In the village, a ___ still carries wood.",
+      "answer": "donkey",
+      "hint": "驴"
+    },
+    {
+      "sentence": "The ___ refused to move.",
+      "answer": "donkey",
+      "hint": "驴"
+    },
+    {
+      "sentence": "He is as stubborn as a ___.",
+      "answer": "donkey",
+      "hint": "驴"
+    },
+    {
+      "sentence": "Two ___s pulled the small cart.",
+      "answer": "donkey",
+      "hint": "驴"
+    }
+  ],
+  "review": [
+    "复述篱边驮篮的灰驴",
+    "记复数 donkeys",
+    "驴叫 bray",
+    "区分 donkey / mule"
+  ],
+  "writeSample": "A grey {{w}} stood by the fence with two baskets."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "electricity",
+  "ipaUK": "ɪˌlekˈtrɪsəti",
+  "ipaUS": "ɪˌlekˈtrɪsəti",
+  "pos": "n.",
+  "gloss": "电 · 电力",
+  "skin": {
+    "name": "电",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "electric（电的）+ -ity（性质）",
+    "origin": "那股能点灯的东西",
+    "sense": "画面里手一插插头灯就亮了"
+  },
+  "scene": {
+    "main": "一只手把插头插进墙上的插座，旁边的台灯随即亮起，暖光照在木柜上",
+    "sub": "那股能点灯的东西",
+    "template": "electricity",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "electricity",
+      "p": "/ɪˌlekˈtrɪsəti/",
+      "m": "电"
+    },
+    {
+      "pos": "adj.",
+      "w": "electric",
+      "p": "/ɪˈlektrɪk/",
+      "m": "电的"
+    },
+    {
+      "pos": "n.",
+      "w": "power",
+      "p": "/ˈpaʊə/",
+      "m": "电力"
+    },
+    {
+      "pos": "n.",
+      "w": "wire",
+      "p": "/ˈwaɪə/",
+      "m": "电线"
+    },
+    {
+      "pos": "n.",
+      "w": "socket",
+      "p": "/ˈsɒkɪt/",
+      "m": "插座"
+    },
+    {
+      "pos": "n.",
+      "w": "bill",
+      "p": "/bɪl/",
+      "m": "账单"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "electricity bill",
+      "meaning": "电费单"
+    },
+    {
+      "pattern": "generate electricity",
+      "meaning": "发电"
+    },
+    {
+      "pattern": "cut off electricity",
+      "meaning": "断电"
+    },
+    {
+      "pattern": "save electricity",
+      "meaning": "省电"
+    },
+    {
+      "pattern": "a supply of electricity",
+      "meaning": "供电"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village had no {{w}} until last year.",
+      "cn": "这个村子去年才通电。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Wind farms generate {{w}} without coal.",
+      "cn": "风电场不用煤就能发电。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} went off at midnight.",
+      "cn": "半夜停电了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Turn off the lights to save {{w}}.",
+      "cn": "关灯省电。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "electricity 不可数",
+      "text": "不说 an electricity。",
+      "wrong": "an electricity 表一次电",
+      "right": "electricity"
+    },
+    {
+      "tip": "\"停电\"说 power cut",
+      "text": "也可说 the electricity went off。",
+      "wrong": "the electricity cut",
+      "right": "the power cut"
+    },
+    {
+      "tip": "发电用 generate",
+      "text": "不用 make（口语可）。",
+      "wrong": "make electricity 表发电（可）",
+      "right": "generate electricity"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "electricity",
+        "电",
+        "save electricity"
+      ],
+      [
+        "power",
+        "电力",
+        "a power station"
+      ],
+      [
+        "energy",
+        "能源",
+        "solar energy"
+      ],
+      [
+        "current",
+        "电流",
+        "an electric current"
+      ],
+      [
+        "voltage",
+        "电压",
+        "high voltage"
+      ]
+    ],
+    "chant": "电 electricity，电力 power，能源 energy，电流 current。"
+  },
+  "fills": [
+    {
+      "sentence": "The village had no ___ until last year.",
+      "answer": "electricity",
+      "hint": "电"
+    },
+    {
+      "sentence": "Wind farms generate ___ without coal.",
+      "answer": "electricity",
+      "hint": "电"
+    },
+    {
+      "sentence": "The ___ went off at midnight.",
+      "answer": "electricity",
+      "hint": "电"
+    },
+    {
+      "sentence": "Turn off the lights to save ___.",
+      "answer": "electricity",
+      "hint": "电"
+    },
+    {
+      "sentence": "Our ___ bill doubled this winter.",
+      "answer": "electricity",
+      "hint": "电费"
+    }
+  ],
+  "review": [
+    "复述插插头灯亮的画面",
+    "记 electricity 不可数",
+    "generate electricity 发电",
+    "power cut 停电"
+  ],
+  "writeSample": "The village had no {{w}} until last year."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "curtain",
+  "ipaUK": "ˈkɜːtn",
+  "ipaUS": "ˈkɜːrtn",
+  "pos": "n.",
+  "gloss": "窗帘 · 幕布",
+  "skin": {
+    "name": "窗帘",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "curtain < cortina（帘）",
+    "origin": "垂下来挡住的那幅",
+    "sense": "画面里她伸手把帘拉开"
+  },
+  "scene": {
+    "main": "卧室里一位女子伸手把深蓝窗帘往一侧拉开，光从窗外透进来，床在右侧",
+    "sub": "垂下来挡住的那幅",
+    "template": "curtain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "curtain",
+      "p": "/ˈkɜːtn/",
+      "m": "窗帘"
+    },
+    {
+      "pos": "n.",
+      "w": "blind",
+      "p": "/blaɪnd/",
+      "m": "百叶帘"
+    },
+    {
+      "pos": "n.",
+      "w": "window",
+      "p": "/ˈwɪndəʊ/",
+      "m": "窗"
+    },
+    {
+      "pos": "v.",
+      "w": "draw",
+      "p": "/drɔː/",
+      "m": "拉（帘）"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "舞台"
+    },
+    {
+      "pos": "adj.",
+      "w": "heavy",
+      "p": "/ˈhevi/",
+      "m": "厚重的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "draw the curtains",
+      "meaning": "拉上窗帘"
+    },
+    {
+      "pattern": "open the curtains",
+      "meaning": "拉开窗帘"
+    },
+    {
+      "pattern": "a pair of curtains",
+      "meaning": "一对窗帘"
+    },
+    {
+      "pattern": "curtain call",
+      "meaning": "谢幕"
+    },
+    {
+      "pattern": "behind the curtain",
+      "meaning": "在帘后"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She drew the {{w}}s and the room went dark.",
+      "cn": "她拉上窗帘，屋里暗下来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Open the {{w}}s and let the sun in.",
+      "cn": "拉开窗帘让太阳进来。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}}s are too long for this window.",
+      "cn": "这窗帘对这个窗太长。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He hid behind the {{w}} until she left.",
+      "cn": "他躲在帘后直到她走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"拉上窗帘\"用 draw",
+      "text": "close 也可。",
+      "wrong": "pull the curtain up 表拉上",
+      "right": "draw the curtains"
+    },
+    {
+      "tip": "curtain 可数",
+      "text": "一对说 a pair of curtains。",
+      "wrong": "a curtain 表一对（也可）",
+      "right": "a pair of curtains"
+    },
+    {
+      "tip": "curtain 与 blind",
+      "text": "blind 是百叶帘。",
+      "wrong": "a window curtain 表百叶帘",
+      "right": "a window blind"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "curtain",
+        "窗帘",
+        "draw the curtains"
+      ],
+      [
+        "blind",
+        "百叶帘",
+        "pull down the blind"
+      ],
+      [
+        "shade",
+        "遮光帘",
+        "a window shade"
+      ],
+      [
+        "screen",
+        "屏风",
+        "a folding screen"
+      ],
+      [
+        "cover",
+        "罩子",
+        "a sofa cover"
+      ]
+    ],
+    "chant": "窗帘 curtain，百叶帘 blind，屏风 screen，罩子 cover。"
+  },
+  "fills": [
+    {
+      "sentence": "She drew the ___s and the room went dark.",
+      "answer": "curtain",
+      "hint": "窗帘"
+    },
+    {
+      "sentence": "Open the ___s and let the sun in.",
+      "answer": "curtain",
+      "hint": "窗帘"
+    },
+    {
+      "sentence": "The ___s are too long for this window.",
+      "answer": "curtain",
+      "hint": "窗帘"
+    },
+    {
+      "sentence": "He hid behind the ___ until she left.",
+      "answer": "curtain",
+      "hint": "帘"
+    },
+    {
+      "sentence": "A pair of blue ___s hung at the window.",
+      "answer": "curtain",
+      "hint": "窗帘"
+    }
+  ],
+  "review": [
+    "复述拉开蓝窗帘的画面",
+    "记 draw the curtains",
+    "a pair of curtains",
+    "区分 curtain / blind"
+  ],
+  "writeSample": "She drew the {{w}}s and the room went dark."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "elevator",
+  "ipaUK": "ˈelɪveɪtə",
+  "ipaUS": "ˈelɪveɪtər",
+  "pos": "n.",
+  "gloss": "电梯（美式）",
+  "skin": {
+    "name": "电梯",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "e-（出）+ lev（轻、举）+ -ator",
+    "origin": "把人举上去的那只箱",
+    "sense": "画面里她拖着箱子站在电梯口"
+  },
+  "scene": {
+    "main": "一位女子拖着行李箱站在电梯门口，门正开着，箱内灯光明亮，墙上有绿植",
+    "sub": "把人举上去的那只箱",
+    "template": "elevator",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "elevator",
+      "p": "/ˈelɪveɪtə/",
+      "m": "电梯（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "lift",
+      "p": "/lɪft/",
+      "m": "电梯（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "stairs",
+      "p": "/steəz/",
+      "m": "楼梯"
+    },
+    {
+      "pos": "n.",
+      "w": "floor",
+      "p": "/flɔː/",
+      "m": "楼层"
+    },
+    {
+      "pos": "v.",
+      "w": "rise",
+      "p": "/raɪz/",
+      "m": "上升"
+    },
+    {
+      "pos": "n.",
+      "w": "button",
+      "p": "/ˈbʌtn/",
+      "m": "按钮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take the elevator",
+      "meaning": "乘电梯"
+    },
+    {
+      "pattern": "elevator button",
+      "meaning": "电梯按钮"
+    },
+    {
+      "pattern": "elevator door",
+      "meaning": "电梯门"
+    },
+    {
+      "pattern": "a lift to the fifth floor",
+      "meaning": "到五楼的电梯"
+    },
+    {
+      "pattern": "out of order",
+      "meaning": "故障"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took the {{w}} to the tenth floor.",
+      "cn": "她乘电梯到十楼。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is out of order again.",
+      "cn": "电梯又坏了。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Press the {{w}} button twice.",
+      "cn": "把电梯按钮按两下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We waited five minutes for the {{w}}.",
+      "cn": "我们等电梯等了五分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式 elevator，英式 lift",
+      "text": "考试两种都可能出现。",
+      "wrong": "用 lift 表电梯（美式不用）",
+      "right": "elevator"
+    },
+    {
+      "tip": "乘电梯用 take",
+      "text": "ride 为美式口语。",
+      "wrong": "ride the elevator 表乘（可）",
+      "right": "take the elevator"
+    },
+    {
+      "tip": "楼层用 floor",
+      "text": "不用 layer。",
+      "wrong": "the tenth layer",
+      "right": "the tenth floor"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "elevator",
+        "电梯（美）",
+        "take the elevator"
+      ],
+      [
+        "lift",
+        "电梯（英）",
+        "wait for the lift"
+      ],
+      [
+        "escalator",
+        "扶梯",
+        "a moving escalator"
+      ],
+      [
+        "stairs",
+        "楼梯",
+        "climb the stairs"
+      ],
+      [
+        "ramp",
+        "坡道",
+        "a wheelchair ramp"
+      ]
+    ],
+    "chant": "电梯 elevator，英式 lift，扶梯 escalator，楼梯 stairs。"
+  },
+  "fills": [
+    {
+      "sentence": "She took the ___ to the tenth floor.",
+      "answer": "elevator",
+      "hint": "电梯"
+    },
+    {
+      "sentence": "The ___ is out of order again.",
+      "answer": "elevator",
+      "hint": "电梯"
+    },
+    {
+      "sentence": "Press the ___ button twice.",
+      "answer": "elevator",
+      "hint": "电梯"
+    },
+    {
+      "sentence": "We waited five minutes for the ___.",
+      "answer": "elevator",
+      "hint": "电梯"
+    },
+    {
+      "sentence": "The ___ doors closed before I could run.",
+      "answer": "elevator",
+      "hint": "电梯"
+    }
+  ],
+  "review": [
+    "复述拖箱站在电梯口的女子",
+    "记美 elevator / 英 lift",
+    "take the elevator",
+    "楼层用 floor"
+  ],
+  "writeSample": "She took the {{w}} to the tenth floor."
+}

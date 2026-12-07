@@ -1,0 +1,204 @@
+{
+  "word": "direction",
+  "ipaUK": "dəˈrekʃn",
+  "ipaUS": "dəˈrekʃn",
+  "pos": "n.",
+  "gloss": "方向 · 指路",
+  "skin": {
+    "name": "方向",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "direct（指直）+ -ion",
+    "origin": "指着的那一头",
+    "sense": "画面里他在路牌前抬头看"
+  },
+  "scene": {
+    "main": "岔路口立着木牌，一名徒步者站在牌前抬头看，手指着其中一块，远处是草坡与山",
+    "sub": "指着的那一头",
+    "template": "direction",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向"
+    },
+    {
+      "pos": "v.",
+      "w": "direct",
+      "p": "/dəˈrekt/",
+      "m": "指路；导演"
+    },
+    {
+      "pos": "adj.",
+      "w": "direct",
+      "p": "/dəˈrekt/",
+      "m": "直接的"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北"
+    },
+    {
+      "pos": "n.",
+      "w": "way",
+      "p": "/weɪ/",
+      "m": "路"
+    },
+    {
+      "pos": "n.",
+      "w": "map",
+      "p": "/mæp/",
+      "m": "地图"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the direction of",
+      "meaning": "朝…方向"
+    },
+    {
+      "pattern": "ask for directions",
+      "meaning": "问路"
+    },
+    {
+      "pattern": "the opposite direction",
+      "meaning": "相反方向"
+    },
+    {
+      "pattern": "under the direction of",
+      "meaning": "在…指导下"
+    },
+    {
+      "pattern": "a sense of direction",
+      "meaning": "方向感"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He walked in the {{w}} of the lake.",
+      "cn": "他朝湖的方向走。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Ask a local for {{w}}s at the corner.",
+      "cn": "在拐角向本地人问路。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "We are going in the wrong {{w}}.",
+      "cn": "我们走错方向了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a good sense of {{w}}.",
+      "cn": "她方向感很好。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"问路\"用 directions 复数",
+      "text": "ask for directions。",
+      "wrong": "ask for a direction",
+      "right": "ask for directions"
+    },
+    {
+      "tip": "in the direction of",
+      "text": "of 不省。",
+      "wrong": "in direction of",
+      "right": "in the direction of"
+    },
+    {
+      "tip": "direction 可数",
+      "text": "复数 directions。",
+      "wrong": "much direction",
+      "right": "many directions"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "direction",
+        "方向",
+        "in that direction"
+      ],
+      [
+        "way",
+        "路",
+        "this way"
+      ],
+      [
+        "route",
+        "路线",
+        "a bus route"
+      ],
+      [
+        "position",
+        "位置",
+        "in position"
+      ],
+      [
+        "course",
+        "航向",
+        "change course"
+      ]
+    ],
+    "chant": "方向 direction，路线 route，位置 position，航向 course。"
+  },
+  "fills": [
+    {
+      "sentence": "He walked in the ___ of the lake.",
+      "answer": "direction",
+      "hint": "方向"
+    },
+    {
+      "sentence": "Ask a local for ___s at the corner.",
+      "answer": "direction",
+      "hint": "路"
+    },
+    {
+      "sentence": "We are going in the wrong ___.",
+      "answer": "direction",
+      "hint": "方向"
+    },
+    {
+      "sentence": "She has a good sense of ___.",
+      "answer": "direction",
+      "hint": "方向"
+    },
+    {
+      "sentence": "The wind changed ___ at noon.",
+      "answer": "direction",
+      "hint": "方向"
+    }
+  ],
+  "review": [
+    "复述路牌前抬头看的人",
+    "记 ask for directions 复数",
+    "in the direction of",
+    "direction 可数"
+  ],
+  "writeSample": "He walked in the {{w}} of the lake."
+}

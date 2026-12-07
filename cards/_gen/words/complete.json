@@ -1,0 +1,204 @@
+{
+  "word": "complete",
+  "ipaUK": "kəmˈpliːt",
+  "ipaUS": "kəmˈpliːt",
+  "pos": "adj. · v.",
+  "gloss": "完整的 · 完成",
+  "skin": {
+    "name": "完整的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "com-（完全）+ plere（填满）",
+    "origin": "填满到不缺一块",
+    "sense": "画面里他把最后一块按上去"
+  },
+  "scene": {
+    "main": "山巅岩石上一个人举起手臂，把最后一块拼片按进半空中拼好的那幅图，背后是雪山与湖",
+    "sub": "填满到不缺一块",
+    "template": "complete",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完整的"
+    },
+    {
+      "pos": "v.",
+      "w": "complete",
+      "p": "/kəmˈpliːt/",
+      "m": "完成"
+    },
+    {
+      "pos": "adv.",
+      "w": "completely",
+      "p": "/kəmˈpliːtli/",
+      "m": "完全地"
+    },
+    {
+      "pos": "n.",
+      "w": "completion",
+      "p": "/kəmˈpliːʃn/",
+      "m": "完成"
+    },
+    {
+      "pos": "adj.",
+      "w": "incomplete",
+      "p": "/ˌɪnkəmˈpliːt/",
+      "m": "不完整的"
+    },
+    {
+      "pos": "v.",
+      "w": "finish",
+      "p": "/ˈfɪnɪʃ/",
+      "m": "结束"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "complete a task",
+      "meaning": "完成任务"
+    },
+    {
+      "pattern": "a complete set",
+      "meaning": "一整套"
+    },
+    {
+      "pattern": "complete with",
+      "meaning": "连同…一起"
+    },
+    {
+      "pattern": "in complete silence",
+      "meaning": "鸦雀无声"
+    },
+    {
+      "pattern": "complete the form",
+      "meaning": "填完表格"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please {{w}} the form in black ink.",
+      "cn": "请用黑笔填完表格。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}d the course in six months.",
+      "cn": "他用六个月修完了课程。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is the set {{w}}, or is a piece missing?",
+      "cn": "这套是齐的吗，还是缺一件？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The room fell into {{w}} silence.",
+      "cn": "屋里一下子鸦雀无声。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "complete 形动同形",
+      "text": "看位置判断。",
+      "wrong": "He complete the work",
+      "right": "He completed the work"
+    },
+    {
+      "tip": "complete 与 finish 近义",
+      "text": "complete 更正式。",
+      "wrong": "finish a form 表填表（口语）",
+      "right": "complete a form"
+    },
+    {
+      "tip": "\"完全地\"是 completely",
+      "text": "不用 complete。",
+      "wrong": "complete different",
+      "right": "completely different"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "complete",
+        "完整的",
+        "a complete set"
+      ],
+      [
+        "finish",
+        "结束",
+        "finish the meal"
+      ],
+      [
+        "whole",
+        "整个的",
+        "the whole day"
+      ],
+      [
+        "total",
+        "完全的",
+        "total silence"
+      ],
+      [
+        "entire",
+        "全部的",
+        "the entire class"
+      ]
+    ],
+    "chant": "完整 complete，结束 finish，整个 whole，全部 entire。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the form in black ink.",
+      "answer": "complete",
+      "hint": "填"
+    },
+    {
+      "sentence": "He ___d the course in six months.",
+      "answer": "complete",
+      "hint": "完成"
+    },
+    {
+      "sentence": "Is the set ___, or is a piece missing?",
+      "answer": "complete",
+      "hint": "齐全"
+    },
+    {
+      "sentence": "The room fell into ___ silence.",
+      "answer": "complete",
+      "hint": "完全的"
+    },
+    {
+      "sentence": "She needs one more stamp to ___ the set.",
+      "answer": "complete",
+      "hint": "凑齐"
+    }
+  ],
+  "review": [
+    "复述把最后一块拼片按上去的画面",
+    "记 com + plere 填满",
+    "complete / finish 之别",
+    "completely 是副词"
+  ],
+  "writeSample": "Please {{w}} the form in black ink."
+}

@@ -1,0 +1,204 @@
+{
+  "word": "dead",
+  "ipaUK": "ded",
+  "ipaUS": "ded",
+  "pos": "adj.",
+  "gloss": "死的 · 枯的",
+  "skin": {
+    "name": "死的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "dead < 古英 dead（已死）",
+    "origin": "气断了的那样子",
+    "sense": "画面里桌上那盆叶子枯了"
+  },
+  "scene": {
+    "main": "桌上一盆叶子发黄卷曲的植物，旁边放着草帽、手套和剪子，一位女子低头看着它",
+    "sub": "气断了的那样子",
+    "template": "dead",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "dead",
+      "p": "/ded/",
+      "m": "死的"
+    },
+    {
+      "pos": "v.",
+      "w": "die",
+      "p": "/daɪ/",
+      "m": "死"
+    },
+    {
+      "pos": "n.",
+      "w": "death",
+      "p": "/deθ/",
+      "m": "死亡"
+    },
+    {
+      "pos": "adj.",
+      "w": "dying",
+      "p": "/ˈdaɪɪŋ/",
+      "m": "垂死的"
+    },
+    {
+      "pos": "adj.",
+      "w": "alive",
+      "p": "/əˈlaɪv/",
+      "m": "活着的"
+    },
+    {
+      "pos": "adj.",
+      "w": "living",
+      "p": "/ˈlɪvɪŋ/",
+      "m": "活着的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dead end",
+      "meaning": "死胡同"
+    },
+    {
+      "pattern": "dead tired",
+      "meaning": "累极了"
+    },
+    {
+      "pattern": "dead silence",
+      "meaning": "死寂"
+    },
+    {
+      "pattern": "the dead",
+      "meaning": "死者"
+    },
+    {
+      "pattern": "a dead phone",
+      "meaning": "没电的手机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plant was {{w}} by the end of winter.",
+      "cn": "那盆植物到冬末就枯死了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The street is a {{w}} end for cars.",
+      "cn": "这条路对汽车来说是死胡同。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "My phone is {{w}; I need a charger.",
+      "cn": "我手机没电了，得要充电器。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} silence fell over the room.",
+      "cn": "屋里一片死寂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "dead 是形容词",
+      "text": "动词是 die，名词是 death。",
+      "wrong": "He dead last year",
+      "right": "He died last year"
+    },
+    {
+      "tip": "the dead 表死者",
+      "text": "作复数。",
+      "wrong": "the deads",
+      "right": "the dead"
+    },
+    {
+      "tip": "dead 可表\"没电\"",
+      "text": "口语常见。",
+      "wrong": "My phone died 表没电（也对）",
+      "right": "My phone is dead"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "dead",
+        "死的",
+        "a dead plant"
+      ],
+      [
+        "dying",
+        "垂死的",
+        "a dying fire"
+      ],
+      [
+        "alive",
+        "活着的",
+        "still alive"
+      ],
+      [
+        "living",
+        "活着的",
+        "a living language"
+      ],
+      [
+        "death",
+        "死亡",
+        "cause of death"
+      ]
+    ],
+    "chant": "死的 dead，垂死 dying，活着 alive，死亡 death。"
+  },
+  "fills": [
+    {
+      "sentence": "The plant was ___ by the end of winter.",
+      "answer": "dead",
+      "hint": "枯死"
+    },
+    {
+      "sentence": "The street is a ___ end for cars.",
+      "answer": "dead",
+      "hint": "死"
+    },
+    {
+      "sentence": "My phone is ___; I need a charger.",
+      "answer": "dead",
+      "hint": "没电"
+    },
+    {
+      "sentence": "A ___ silence fell over the room.",
+      "answer": "dead",
+      "hint": "死寂"
+    },
+    {
+      "sentence": "The leaves looked ___ after the frost.",
+      "answer": "dead",
+      "hint": "死的"
+    }
+  ],
+  "review": [
+    "复述桌上那盆枯植物",
+    "记 dead 形 / die 动 / death 名",
+    "dead end 死胡同",
+    "the dead 表死者"
+  ],
+  "writeSample": "The plant was {{w}} by the end of winter."
+}

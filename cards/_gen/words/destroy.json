@@ -1,0 +1,204 @@
+{
+  "word": "destroy",
+  "ipaUK": "dɪˈstrɔɪ",
+  "ipaUS": "dɪˈstrɔɪ",
+  "pos": "v.",
+  "gloss": "摧毁 · 毁掉",
+  "skin": {
+    "name": "摧毁",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "de-（向下）+ struere（堆起）",
+    "origin": "把堆起来的推翻",
+    "sense": "画面里大树倒下压塌木棚"
+  },
+  "scene": {
+    "main": "林中一棵大树连根倒下，压坏了旁边的木棚，一个人站在塌了的门口",
+    "sub": "把堆起来的推翻",
+    "template": "destroy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "destroy",
+      "p": "/dɪˈstrɔɪ/",
+      "m": "摧毁"
+    },
+    {
+      "pos": "n.",
+      "w": "destruction",
+      "p": "/dɪˈstrʌkʃn/",
+      "m": "破坏"
+    },
+    {
+      "pos": "adj.",
+      "w": "destructive",
+      "p": "/dɪˈstrʌktɪv/",
+      "m": "破坏性的"
+    },
+    {
+      "pos": "v.",
+      "w": "damage",
+      "p": "/ˈdæmɪdʒ/",
+      "m": "损坏"
+    },
+    {
+      "pos": "v.",
+      "w": "ruin",
+      "p": "/ˈruːɪn/",
+      "m": "毁掉"
+    },
+    {
+      "pos": "v.",
+      "w": "build",
+      "p": "/bɪld/",
+      "m": "建造"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "destroy the environment",
+      "meaning": "破坏环境"
+    },
+    {
+      "pattern": "be destroyed by fire",
+      "meaning": "被火烧毁"
+    },
+    {
+      "pattern": "destroy evidence",
+      "meaning": "销毁证据"
+    },
+    {
+      "pattern": "complete destruction",
+      "meaning": "彻底破坏"
+    },
+    {
+      "pattern": "destroy confidence",
+      "meaning": "摧毁信心"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The storm {{w}}ed half the village.",
+      "cn": "风暴毁掉了半个村子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Plastic waste {{w}}s sea life.",
+      "cn": "塑料垃圾毁掉海洋生物。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The fire {{w}}ed the whole warehouse.",
+      "cn": "火烧毁了整个仓库。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old shed was {{w}}ed by the fallen tree.",
+      "cn": "倒下的树砸毁了旧木棚。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "destroy 与 damage",
+      "text": "destroy 是彻底毁，damage 是损坏。",
+      "wrong": "damage it completely 表彻底毁（可）",
+      "right": "destroy it"
+    },
+    {
+      "tip": "destroy 的被动要加 be",
+      "text": "说 be destroyed。",
+      "wrong": "The house destroyed 表被毁（缺 was）",
+      "right": "The house was destroyed"
+    },
+    {
+      "tip": "destruction 是名词",
+      "text": "不可数。",
+      "wrong": "a destruction",
+      "right": "destruction"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "destroy",
+        "摧毁",
+        "destroy the town"
+      ],
+      [
+        "damage",
+        "损坏",
+        "damage the car"
+      ],
+      [
+        "ruin",
+        "毁掉",
+        "ruin the plan"
+      ],
+      [
+        "break",
+        "打破",
+        "break the glass"
+      ],
+      [
+        "build",
+        "建造",
+        "build a house"
+      ]
+    ],
+    "chant": "摧毁 destroy，损坏 damage，毁掉 ruin，建造 build。"
+  },
+  "fills": [
+    {
+      "sentence": "The storm ___ed half the village.",
+      "answer": "destroy",
+      "hint": "摧毁"
+    },
+    {
+      "sentence": "Plastic waste ___s sea life.",
+      "answer": "destroy",
+      "hint": "毁掉"
+    },
+    {
+      "sentence": "The fire ___ed the whole warehouse.",
+      "answer": "destroy",
+      "hint": "烧毁"
+    },
+    {
+      "sentence": "The old shed was ___ed by the fallen tree.",
+      "answer": "destroy",
+      "hint": "砸毁"
+    },
+    {
+      "sentence": "War ___ed the ancient city.",
+      "answer": "destroy",
+      "hint": "摧毁"
+    }
+  ],
+  "review": [
+    "复述大树压塌木棚的画面",
+    "记 de + struere 推翻",
+    "destroy 彻底 / damage 部分",
+    "destruction 不可数"
+  ],
+  "writeSample": "The storm {{w}}ed half the village."
+}

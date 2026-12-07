@@ -1,0 +1,204 @@
+{
+  "word": "drawing",
+  "ipaUK": "ˈdrɔːɪŋ",
+  "ipaUS": "ˈdrɔːɪŋ",
+  "pos": "n.",
+  "gloss": "图画 · 素描",
+  "skin": {
+    "name": "图画",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "draw（画）+ -ing",
+    "origin": "笔在纸上走过的痕",
+    "sense": "画面里桌上摊着一张猫的素描"
+  },
+  "scene": {
+    "main": "桌上摊着一张铅笔画的猫，笔触清楚，旁边散着几支铅笔和一盏小台灯",
+    "sub": "笔在纸上走过的痕",
+    "template": "drawing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "drawing",
+      "p": "/ˈdrɔːɪŋ/",
+      "m": "图画；素描"
+    },
+    {
+      "pos": "v.",
+      "w": "draw",
+      "p": "/drɔː/",
+      "m": "画"
+    },
+    {
+      "pos": "n.",
+      "w": "painting",
+      "p": "/ˈpeɪntɪŋ/",
+      "m": "油画"
+    },
+    {
+      "pos": "n.",
+      "w": "sketch",
+      "p": "/sketʃ/",
+      "m": "速写"
+    },
+    {
+      "pos": "n.",
+      "w": "pencil",
+      "p": "/ˈpensl/",
+      "m": "铅笔"
+    },
+    {
+      "pos": "n.",
+      "w": "artist",
+      "p": "/ˈɑːtɪst/",
+      "m": "画家"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pencil drawing",
+      "meaning": "铅笔画"
+    },
+    {
+      "pattern": "a drawing of a cat",
+      "meaning": "一幅猫的画"
+    },
+    {
+      "pattern": "drawing paper",
+      "meaning": "画纸"
+    },
+    {
+      "pattern": "life drawing",
+      "meaning": "人体写生"
+    },
+    {
+      "pattern": "do a drawing",
+      "meaning": "画一幅画"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A pencil {{w}} of a cat lay on the desk.",
+      "cn": "桌上一张猫的铅笔画。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}}s are simple but full of life.",
+      "cn": "他的画简单却有生气。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} class starts at nine.",
+      "cn": "绘画课九点开始。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She pinned the {{w}} above her bed.",
+      "cn": "她把那幅画钉在床头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "drawing 与 painting",
+      "text": "drawing 用笔，painting 用颜料。",
+      "wrong": "an oil drawing",
+      "right": "an oil painting"
+    },
+    {
+      "tip": "drawing 可数",
+      "text": "复数 drawings。",
+      "wrong": "much drawing 表很多画（可）",
+      "right": "many drawings"
+    },
+    {
+      "tip": "draw 的动名词是 drawing",
+      "text": "不双写。",
+      "wrong": "drawwing",
+      "right": "drawing"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "drawing",
+        "素描",
+        "a pencil drawing"
+      ],
+      [
+        "painting",
+        "油画",
+        "a wall painting"
+      ],
+      [
+        "sketch",
+        "速写",
+        "a quick sketch"
+      ],
+      [
+        "picture",
+        "图片",
+        "a picture book"
+      ],
+      [
+        "photo",
+        "照片",
+        "a family photo"
+      ]
+    ],
+    "chant": "素描 drawing，油画 painting，速写 sketch，图片 picture。"
+  },
+  "fills": [
+    {
+      "sentence": "A pencil ___ of a cat lay on the desk.",
+      "answer": "drawing",
+      "hint": "画"
+    },
+    {
+      "sentence": "His ___s are simple but full of life.",
+      "answer": "drawing",
+      "hint": "画"
+    },
+    {
+      "sentence": "The ___ class starts at nine.",
+      "answer": "drawing",
+      "hint": "绘画"
+    },
+    {
+      "sentence": "She pinned the ___ above her bed.",
+      "answer": "drawing",
+      "hint": "画"
+    },
+    {
+      "sentence": "He made a careful ___ of the bridge.",
+      "answer": "drawing",
+      "hint": "素描"
+    }
+  ],
+  "review": [
+    "复述桌上那张猫的素描",
+    "记 drawing 用笔 / painting 用颜料",
+    "复数 drawings",
+    "区分 drawing / sketch"
+  ],
+  "writeSample": "A pencil {{w}} of a cat lay on the desk."
+}

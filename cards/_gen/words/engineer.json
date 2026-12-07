@@ -1,0 +1,204 @@
+{
+  "word": "engineer",
+  "ipaUK": "ˌendʒɪˈnɪə",
+  "ipaUS": "ˌendʒɪˈnɪr",
+  "pos": "n.",
+  "gloss": "工程师",
+  "skin": {
+    "name": "工程师",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "engine（机械）+ -eer（人）",
+    "origin": "跟机器打交道的那个人",
+    "sense": "画面里她戴着安全帽看图纸"
+  },
+  "scene": {
+    "main": "戴安全帽的女子站在工地边，手里摊着图纸，背后是正在架起的桥和起重机",
+    "sub": "跟机器打交道的那个人",
+    "template": "engineer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "engineer",
+      "p": "/ˌendʒɪˈnɪə/",
+      "m": "工程师"
+    },
+    {
+      "pos": "n.",
+      "w": "engineering",
+      "p": "/ˌendʒɪˈnɪərɪŋ/",
+      "m": "工程学"
+    },
+    {
+      "pos": "n.",
+      "w": "design",
+      "p": "/dɪˈzaɪn/",
+      "m": "设计"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "site",
+      "p": "/saɪt/",
+      "m": "工地"
+    },
+    {
+      "pos": "v.",
+      "w": "build",
+      "p": "/bɪld/",
+      "m": "建造"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a civil engineer",
+      "meaning": "土木工程师"
+    },
+    {
+      "pattern": "an electrical engineer",
+      "meaning": "电气工程师"
+    },
+    {
+      "pattern": "chief engineer",
+      "meaning": "总工程师"
+    },
+    {
+      "pattern": "engineering course",
+      "meaning": "工程课程"
+    },
+    {
+      "pattern": "a software engineer",
+      "meaning": "软件工程师"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a young {{w}} on the bridge project.",
+      "cn": "她是桥梁项目上的年轻工程师。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He studied {{w}}ing at a technical college.",
+      "cn": "他在工学院学工程。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} checked the drawings twice.",
+      "cn": "工程师把图纸核了两遍。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "An {{w}} must think about safety first.",
+      "cn": "工程师首先要考虑安全。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "engineer 是名词",
+      "text": "engineering 是学科。",
+      "wrong": "He studies engineer",
+      "right": "He studies engineering"
+    },
+    {
+      "tip": "engineering 不可数",
+      "text": "不说 an engineering。",
+      "wrong": "an engineering",
+      "right": "engineering"
+    },
+    {
+      "tip": "engineer 可数",
+      "text": "复数 engineers。",
+      "wrong": "much engineer",
+      "right": "many engineers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "engineer",
+        "工程师",
+        "a civil engineer"
+      ],
+      [
+        "technician",
+        "技术员",
+        "a lab technician"
+      ],
+      [
+        "architect",
+        "建筑师",
+        "a famous architect"
+      ],
+      [
+        "mechanic",
+        "修理工",
+        "a car mechanic"
+      ],
+      [
+        "designer",
+        "设计师",
+        "a dress designer"
+      ]
+    ],
+    "chant": "工程师 engineer，技术员 technician，建筑师 architect，修理工 mechanic。"
+  },
+  "fills": [
+    {
+      "sentence": "She is a young ___ on the bridge project.",
+      "answer": "engineer",
+      "hint": "工程师"
+    },
+    {
+      "sentence": "He studied ___ing at a technical college.",
+      "answer": "engineer",
+      "hint": "工程"
+    },
+    {
+      "sentence": "The ___ checked the drawings twice.",
+      "answer": "engineer",
+      "hint": "工程师"
+    },
+    {
+      "sentence": "An ___ must think about safety first.",
+      "answer": "engineer",
+      "hint": "工程师"
+    },
+    {
+      "sentence": "Two ___s signed the design plan.",
+      "answer": "engineer",
+      "hint": "工程师"
+    }
+  ],
+  "review": [
+    "复述戴安全帽看图纸的女子",
+    "记 engineer / engineering",
+    "engineering 不可数",
+    "区分 engineer / mechanic"
+  ],
+  "writeSample": "She is a young {{w}} on the bridge project."
+}

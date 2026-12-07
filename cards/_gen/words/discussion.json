@@ -1,0 +1,204 @@
+{
+  "word": "discussion",
+  "ipaUK": "dɪˈskʌʃn",
+  "ipaUS": "dɪˈskʌʃn",
+  "pos": "n.",
+  "gloss": "讨论 · 商议",
+  "skin": {
+    "name": "讨论",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "discuss（讨论）+ -ion",
+    "origin": "把话摊开的那个过程",
+    "sense": "画面里几个人围着长桌翻资料"
+  },
+  "scene": {
+    "main": "几个人围坐长桌，各自翻着资料交谈，桌上堆着文件与笔，头顶吊灯亮着",
+    "sub": "把话摊开的那个过程",
+    "template": "discussion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "discussion",
+      "p": "/dɪˈskʌʃn/",
+      "m": "讨论"
+    },
+    {
+      "pos": "v.",
+      "w": "discuss",
+      "p": "/dɪˈskʌs/",
+      "m": "讨论"
+    },
+    {
+      "pos": "n.",
+      "w": "meeting",
+      "p": "/ˈmiːtɪŋ/",
+      "m": "会议"
+    },
+    {
+      "pos": "n.",
+      "w": "debate",
+      "p": "/dɪˈbeɪt/",
+      "m": "辩论"
+    },
+    {
+      "pos": "n.",
+      "w": "conversation",
+      "p": "/ˌkɒnvəˈseɪʃn/",
+      "m": "谈话"
+    },
+    {
+      "pos": "adj.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "公开的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a group discussion",
+      "meaning": "小组讨论"
+    },
+    {
+      "pattern": "have a discussion",
+      "meaning": "进行讨论"
+    },
+    {
+      "pattern": "a heated discussion",
+      "meaning": "激烈的讨论"
+    },
+    {
+      "pattern": "under discussion",
+      "meaning": "在讨论中"
+    },
+    {
+      "pattern": "after much discussion",
+      "meaning": "经过反复讨论"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lasted two hours.",
+      "cn": "讨论持续了两小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We had a long {{w}} about the budget.",
+      "cn": "我们就预算讨论了很久。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The topic is still under {{w}}.",
+      "cn": "这个话题还在讨论中。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "After much {{w}}, they agreed.",
+      "cn": "反复讨论之后他们达成一致。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "discussion 可数",
+      "text": "a discussion 一场讨论。",
+      "wrong": "much discussion 表大量讨论（可）",
+      "right": "many discussions"
+    },
+    {
+      "tip": "have a discussion about",
+      "text": "about 不省。",
+      "wrong": "have a discussion of the plan 表对方案的讨论（可）",
+      "right": "have a discussion about the plan"
+    },
+    {
+      "tip": "discussion 与 debate",
+      "text": "debate 是双方对辩。",
+      "wrong": "a discussion between two sides 表辩论",
+      "right": "a debate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "discussion",
+        "讨论",
+        "a group discussion"
+      ],
+      [
+        "debate",
+        "辩论",
+        "a class debate"
+      ],
+      [
+        "conversation",
+        "谈话",
+        "a short conversation"
+      ],
+      [
+        "meeting",
+        "会议",
+        "a morning meeting"
+      ],
+      [
+        "negotiation",
+        "谈判",
+        "peace negotiations"
+      ]
+    ],
+    "chant": "讨论 discussion，辩论 debate，谈话 conversation，会议 meeting。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ lasted two hours.",
+      "answer": "discussion",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "We had a long ___ about the budget.",
+      "answer": "discussion",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "The topic is still under ___.",
+      "answer": "discussion",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "After much ___, they agreed.",
+      "answer": "discussion",
+      "hint": "讨论"
+    },
+    {
+      "sentence": "The ___ turned to the coming exam.",
+      "answer": "discussion",
+      "hint": "讨论"
+    }
+  ],
+  "review": [
+    "复述长桌翻资料的一群人",
+    "记 discuss + ion",
+    "have a discussion about",
+    "discussion / debate"
+  ],
+  "writeSample": "The {{w}} lasted two hours."
+}

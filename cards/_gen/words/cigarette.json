@@ -1,0 +1,210 @@
+{
+  "word": "cigarette",
+  "ipaUK": "ˌsɪɡəˈret",
+  "ipaUS": "ˌsɪɡəˈret",
+  "pos": "n.",
+  "gloss": "香烟",
+  "skin": {
+    "name": "香烟",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "cigarette < cigare（雪茄）+ -ette（小）",
+    "origin": "小雪茄",
+    "sense": "画面里它搁在烟灰缸上冒烟"
+  },
+  "scene": {
+    "main": "一只白瓷烟灰缸搁在画面中央，上面横着一支点燃的纸烟，烟灰堆着，背后是深红叶与蓝圆",
+    "sub": "小雪茄",
+    "template": "cigarette",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cigarette",
+      "p": "/ˌsɪɡəˈret/",
+      "m": "香烟"
+    },
+    {
+      "pos": "n.",
+      "w": "cigar",
+      "p": "/sɪˈɡɑː/",
+      "m": "雪茄"
+    },
+    {
+      "pos": "n.",
+      "w": "smoker",
+      "p": "/ˈsməʊkə/",
+      "m": "吸烟者"
+    },
+    {
+      "pos": "v.",
+      "w": "smoke",
+      "p": "/sməʊk/",
+      "m": "吸烟"
+    },
+    {
+      "pos": "n.",
+      "w": "ash",
+      "p": "/æʃ/",
+      "m": "灰"
+    },
+    {
+      "pos": "n.",
+      "w": "lighter",
+      "p": "/ˈlaɪtə/",
+      "m": "打火机"
+    },
+    {
+      "pos": "n.",
+      "w": "tobacco",
+      "p": "/təˈbækəʊ/",
+      "m": "烟草"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "light a cigarette",
+      "meaning": "点一支烟"
+    },
+    {
+      "pattern": "put out a cigarette",
+      "meaning": "掐灭香烟"
+    },
+    {
+      "pattern": "a pack of cigarettes",
+      "meaning": "一包烟"
+    },
+    {
+      "pattern": "cigarette smoke",
+      "meaning": "香烟的烟"
+    },
+    {
+      "pattern": "give up cigarettes",
+      "meaning": "戒烟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put out the {{w}} and opened the window.",
+      "cn": "他掐灭烟，把窗打开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Smoking a {{w}} harms more than the smoker.",
+      "cn": "抽一支烟受害的不止抽烟的人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "No {{w}}s are allowed in this building.",
+      "cn": "这栋楼里不许吸烟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A half-smoked {{w}} lay in the ashtray.",
+      "cn": "烟灰缸里躺着半支烟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cigarette 可数",
+      "text": "复数 cigarettes。",
+      "wrong": "much cigarette",
+      "right": "many cigarettes"
+    },
+    {
+      "tip": "\"点烟\"用 light",
+      "text": "不用 open。",
+      "wrong": "open a cigarette",
+      "right": "light a cigarette"
+    },
+    {
+      "tip": "戒烟说 give up",
+      "text": "也可 quit smoking。",
+      "wrong": "stop cigarettes",
+      "right": "give up cigarettes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cigarette",
+        "香烟",
+        "a lit cigarette"
+      ],
+      [
+        "cigar",
+        "雪茄",
+        "a thick cigar"
+      ],
+      [
+        "pipe",
+        "烟斗",
+        "smoke a pipe"
+      ],
+      [
+        "tobacco",
+        "烟草",
+        "raw tobacco"
+      ],
+      [
+        "lighter",
+        "打火机",
+        "a plastic lighter"
+      ]
+    ],
+    "chant": "香烟 cigarette，雪茄 cigar，烟斗 pipe，烟草 tobacco。"
+  },
+  "fills": [
+    {
+      "sentence": "He put out the ___ and opened the window.",
+      "answer": "cigarette",
+      "hint": "香烟"
+    },
+    {
+      "sentence": "Smoking a ___ harms more than the smoker.",
+      "answer": "cigarette",
+      "hint": "香烟"
+    },
+    {
+      "sentence": "No ___s are allowed in this building.",
+      "answer": "cigarette",
+      "hint": "香烟"
+    },
+    {
+      "sentence": "A half-smoked ___ lay in the ashtray.",
+      "answer": "cigarette",
+      "hint": "香烟"
+    },
+    {
+      "sentence": "She lit a ___ and stared out of the window.",
+      "answer": "cigarette",
+      "hint": "香烟"
+    }
+  ],
+  "review": [
+    "复述烟灰缸上那支烟的画面",
+    "记 -ette 表小",
+    "复数 cigarettes",
+    "区分 cigarette / cigar"
+  ],
+  "writeSample": "He put out the {{w}} and opened the window."
+}

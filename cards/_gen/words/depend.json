@@ -1,0 +1,204 @@
+{
+  "word": "depend",
+  "ipaUK": "dɪˈpend",
+  "ipaUS": "dɪˈpend",
+  "pos": "v.",
+  "gloss": "依靠 · 取决于",
+  "skin": {
+    "name": "依靠",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "de-（向下）+ pend（挂）",
+    "origin": "挂在下头由它撑着",
+    "sense": "画面里母亲的手搭在孩子肩上"
+  },
+  "scene": {
+    "main": "门口一位母亲把手搭在孩子肩上，两人一起望着外面压下来的乌云",
+    "sub": "挂在下头由它撑着",
+    "template": "depend",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "depend",
+      "p": "/dɪˈpend/",
+      "m": "依靠"
+    },
+    {
+      "pos": "adj.",
+      "w": "dependent",
+      "p": "/dɪˈpendənt/",
+      "m": "依赖的"
+    },
+    {
+      "pos": "adj.",
+      "w": "independent",
+      "p": "/ˌɪndɪˈpendənt/",
+      "m": "独立的"
+    },
+    {
+      "pos": "n.",
+      "w": "dependence",
+      "p": "/dɪˈpendəns/",
+      "m": "依赖"
+    },
+    {
+      "pos": "v.",
+      "w": "rely",
+      "p": "/rɪˈlaɪ/",
+      "m": "依靠"
+    },
+    {
+      "pos": "n.",
+      "w": "support",
+      "p": "/səˈpɔːt/",
+      "m": "支持"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "depend on",
+      "meaning": "依靠；取决于"
+    },
+    {
+      "pattern": "it depends",
+      "meaning": "看情况"
+    },
+    {
+      "pattern": "depend upon",
+      "meaning": "依靠"
+    },
+    {
+      "pattern": "be dependent on",
+      "meaning": "依赖于"
+    },
+    {
+      "pattern": "financial dependence",
+      "meaning": "经济依赖"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Children {{w}} on their parents for food and shelter.",
+      "cn": "孩子靠父母提供吃住。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The result {{w}}s on how hard you work.",
+      "cn": "结果取决于你多努力。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Will it rain? It {{w}}s.",
+      "cn": "会下雨吗？看情况。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village {{w}}s on one well for water.",
+      "cn": "全村靠一口井取水。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "depend on 不能省 on",
+      "text": "口语里省，书面要。",
+      "wrong": "depend the weather",
+      "right": "depend on the weather"
+    },
+    {
+      "tip": "dependent 是形容词",
+      "text": "dependent on。",
+      "wrong": "He is depend on me",
+      "right": "He depends on me"
+    },
+    {
+      "tip": "It depends 固定说法",
+      "text": "不加 on 也可。",
+      "wrong": "It is depend",
+      "right": "It depends"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "depend on",
+        "依靠",
+        "depend on parents"
+      ],
+      [
+        "rely on",
+        "信赖",
+        "rely on a friend"
+      ],
+      [
+        "count on",
+        "指望",
+        "count on me"
+      ],
+      [
+        "independent",
+        "独立的",
+        "an independent life"
+      ],
+      [
+        "trust",
+        "信任",
+        "trust his word"
+      ]
+    ],
+    "chant": "依靠 depend on，信赖 rely on，指望 count on，独立 independent。"
+  },
+  "fills": [
+    {
+      "sentence": "Children ___ on their parents for food and shelter.",
+      "answer": "depend",
+      "hint": "依靠"
+    },
+    {
+      "sentence": "The result ___s on how hard you work.",
+      "answer": "depend",
+      "hint": "取决于"
+    },
+    {
+      "sentence": "Will it rain? It ___s.",
+      "answer": "depend",
+      "hint": "看情况"
+    },
+    {
+      "sentence": "The village ___s on one well for water.",
+      "answer": "depend",
+      "hint": "依靠"
+    },
+    {
+      "sentence": "You can ___ on her to be on time.",
+      "answer": "depend",
+      "hint": "指望"
+    }
+  ],
+  "review": [
+    "复述门口望云的母子",
+    "记 de + pend 挂",
+    "depend on 不省 on",
+    "It depends 看情况"
+  ],
+  "writeSample": "Children {{w}} on their parents for food and shelter."
+}

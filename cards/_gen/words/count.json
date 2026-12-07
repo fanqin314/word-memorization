@@ -1,0 +1,204 @@
+{
+  "word": "count",
+  "ipaUK": "kaʊnt",
+  "ipaUS": "kaʊnt",
+  "pos": "v. · n.",
+  "gloss": "数 · 计数",
+  "skin": {
+    "name": "数",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "count < computare（一起算）",
+    "origin": "一个一个点过去",
+    "sense": "画面里她把苹果数进篮子"
+  },
+  "scene": {
+    "main": "一个女孩跪在草地上，把红苹果一个一个数进篮子，身后立着一棵树，远处山影淡淡",
+    "sub": "一个一个点过去",
+    "template": "count",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "count",
+      "p": "/kaʊnt/",
+      "m": "数"
+    },
+    {
+      "pos": "n.",
+      "w": "count",
+      "p": "/kaʊnt/",
+      "m": "计数"
+    },
+    {
+      "pos": "adj.",
+      "w": "countless",
+      "p": "/ˈkaʊntləs/",
+      "m": "无数的"
+    },
+    {
+      "pos": "n.",
+      "w": "counter",
+      "p": "/ˈkaʊntə/",
+      "m": "柜台"
+    },
+    {
+      "pos": "v.",
+      "w": "calculate",
+      "p": "/ˈkælkjuleɪt/",
+      "m": "计算"
+    },
+    {
+      "pos": "n.",
+      "w": "number",
+      "p": "/ˈnʌmbə/",
+      "m": "数字"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "count to ten",
+      "meaning": "数到十"
+    },
+    {
+      "pattern": "count on",
+      "meaning": "依靠"
+    },
+    {
+      "pattern": "count in",
+      "meaning": "算进去"
+    },
+    {
+      "pattern": "keep count",
+      "meaning": "记数"
+    },
+    {
+      "pattern": "lose count",
+      "meaning": "数不清"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the apples into the basket.",
+      "cn": "她把苹果数进篮子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You can {{w}} on me for help.",
+      "cn": "你可以指望我帮忙。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the change before you leave.",
+      "cn": "走之前把零钱点一下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There were {{w}}less stars that night.",
+      "cn": "那晚星星数不清。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "count on 表依靠",
+      "text": "不是\"数上去\"。",
+      "wrong": "count on the table 表数桌子",
+      "right": "count on him"
+    },
+    {
+      "tip": "count 可数名词",
+      "text": "keep count of。",
+      "wrong": "keep the count of 表记数",
+      "right": "keep count of"
+    },
+    {
+      "tip": "countless 是形容词",
+      "text": "别当名词。",
+      "wrong": "countless of stars",
+      "right": "countless stars"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "count",
+        "数",
+        "count the money"
+      ],
+      [
+        "calculate",
+        "计算",
+        "calculate the area"
+      ],
+      [
+        "measure",
+        "测量",
+        "measure the room"
+      ],
+      [
+        "number",
+        "给…编号",
+        "number the pages"
+      ],
+      [
+        "estimate",
+        "估算",
+        "estimate the cost"
+      ]
+    ],
+    "chant": "数 count，计算 calculate，测量 measure，估算 estimate。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the apples into the basket.",
+      "answer": "count",
+      "hint": "数"
+    },
+    {
+      "sentence": "You can ___ on me for help.",
+      "answer": "count",
+      "hint": "依靠"
+    },
+    {
+      "sentence": "___ the change before you leave.",
+      "answer": "Count",
+      "hint": "数"
+    },
+    {
+      "sentence": "There were ___less stars that night.",
+      "answer": "count",
+      "hint": "无数"
+    },
+    {
+      "sentence": "He lost ___ of the laps.",
+      "answer": "count",
+      "hint": "记数"
+    }
+  ],
+  "review": [
+    "复述数苹果的女孩",
+    "记 count on 依靠",
+    "countless 无数",
+    "区分 count / calculate"
+  ],
+  "writeSample": "She {{w}}ed the apples into the basket."
+}

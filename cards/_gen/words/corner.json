@@ -1,0 +1,204 @@
+{
+  "word": "corner",
+  "ipaUK": "ˈkɔːnə",
+  "ipaUS": "ˈkɔːrnər",
+  "pos": "n.",
+  "gloss": "角落 · 拐角",
+  "skin": {
+    "name": "角落",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "corner < cornu（角）",
+    "origin": "两条边碰到的那一点",
+    "sense": "画面里一把空椅待在墙角"
+  },
+  "scene": {
+    "main": "房间一角摆着一把空着的木扶手椅，旁边小几上立着一盏台灯，墙上挂着画，侧边一盆绿植",
+    "sub": "两条边碰到的那一点",
+    "template": "corner",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "corner",
+      "p": "/ˈkɔːnə/",
+      "m": "角落"
+    },
+    {
+      "pos": "n.",
+      "w": "edge",
+      "p": "/edʒ/",
+      "m": "边缘"
+    },
+    {
+      "pos": "n.",
+      "w": "side",
+      "p": "/saɪd/",
+      "m": "侧面"
+    },
+    {
+      "pos": "n.",
+      "w": "angle",
+      "p": "/ˈæŋɡl/",
+      "m": "角"
+    },
+    {
+      "pos": "n.",
+      "w": "bend",
+      "p": "/bend/",
+      "m": "转弯处"
+    },
+    {
+      "pos": "adj.",
+      "w": "central",
+      "p": "/ˈsentrəl/",
+      "m": "中央的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the corner",
+      "meaning": "在角落里"
+    },
+    {
+      "pattern": "on the corner",
+      "meaning": "在拐角处"
+    },
+    {
+      "pattern": "around the corner",
+      "meaning": "就在附近；即将到来"
+    },
+    {
+      "pattern": "corner shop",
+      "meaning": "街角小店"
+    },
+    {
+      "pattern": "cut corners",
+      "meaning": "偷工减料"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "An old chair stood in the {{w}} of the room.",
+      "cn": "屋角立着一把旧椅子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The bank is on the {{w}} of the street.",
+      "cn": "银行在街角。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn left at the next {{w}}.",
+      "cn": "下一个路口左转。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Spring is just around the {{w}}.",
+      "cn": "春天就在眼前了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the corner 与 on the corner",
+      "text": "室内用 in，街角用 on。",
+      "wrong": "on the corner of the room",
+      "right": "in the corner of the room"
+    },
+    {
+      "tip": "around the corner 表\"快到了\"",
+      "text": "不只指空间。",
+      "wrong": "in the corner 表即将到来",
+      "right": "around the corner"
+    },
+    {
+      "tip": "corner 可数",
+      "text": "复数 corners。",
+      "wrong": "much corner",
+      "right": "many corners"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "corner",
+        "角落",
+        "in the corner"
+      ],
+      [
+        "edge",
+        "边缘",
+        "the edge of the table"
+      ],
+      [
+        "angle",
+        "角度",
+        "a sharp angle"
+      ],
+      [
+        "bend",
+        "弯处",
+        "a bend in the road"
+      ],
+      [
+        "centre",
+        "中心",
+        "the centre of town"
+      ]
+    ],
+    "chant": "角落 corner，边缘 edge，角度 angle，弯处 bend。"
+  },
+  "fills": [
+    {
+      "sentence": "An old chair stood in the ___ of the room.",
+      "answer": "corner",
+      "hint": "角落"
+    },
+    {
+      "sentence": "The bank is on the ___ of the street.",
+      "answer": "corner",
+      "hint": "拐角"
+    },
+    {
+      "sentence": "Turn left at the next ___.",
+      "answer": "corner",
+      "hint": "路口"
+    },
+    {
+      "sentence": "Spring is just around the ___.",
+      "answer": "corner",
+      "hint": "即将到来"
+    },
+    {
+      "sentence": "He sat quietly in a dark ___.",
+      "answer": "corner",
+      "hint": "角落"
+    }
+  ],
+  "review": [
+    "复述房间一角那把空椅",
+    "记 in the corner / on the corner",
+    "around the corner 两义",
+    "区分 corner / edge"
+  ],
+  "writeSample": "An old chair stood in the {{w}} of the room."
+}

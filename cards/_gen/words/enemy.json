@@ -1,0 +1,204 @@
+{
+  "word": "enemy",
+  "ipaUK": "ˈenəmi",
+  "ipaUS": "ˈenəmi",
+  "pos": "n.",
+  "gloss": "敌人 · 仇敌",
+  "skin": {
+    "name": "敌人",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "en-（不）+ ami（朋友）",
+    "origin": "不是朋友的那个",
+    "sense": "画面里两人在院中对峙"
+  },
+  "scene": {
+    "main": "城堡院子里，一个披甲的人与另一个持剑的人隔着一小段石地对峙，旗子在风里",
+    "sub": "不是朋友的那个",
+    "template": "enemy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "enemy",
+      "p": "/ˈenəmi/",
+      "m": "敌人"
+    },
+    {
+      "pos": "n.",
+      "w": "friend",
+      "p": "/frend/",
+      "m": "朋友"
+    },
+    {
+      "pos": "n.",
+      "w": "rival",
+      "p": "/ˈraɪvl/",
+      "m": "对手"
+    },
+    {
+      "pos": "n.",
+      "w": "ally",
+      "p": "/ˈælaɪ/",
+      "m": "盟友"
+    },
+    {
+      "pos": "adj.",
+      "w": "hostile",
+      "p": "/ˈhɒstaɪl/",
+      "m": "敌对的"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战斗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make enemies",
+      "meaning": "树敌"
+    },
+    {
+      "pattern": "a natural enemy",
+      "meaning": "天敌"
+    },
+    {
+      "pattern": "the enemy",
+      "meaning": "敌军"
+    },
+    {
+      "pattern": "an old enemy",
+      "meaning": "老对手"
+    },
+    {
+      "pattern": "friend or enemy",
+      "meaning": "是友是敌"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two men had been {{w}}ies for years.",
+      "cn": "这两个人多年为敌。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Fear is the {{w}} of clear thinking.",
+      "cn": "恐惧是清晰思考的敌人。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They became {{w}}ies after the argument.",
+      "cn": "那次争吵后他们成了仇人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The bird has few natural {{w}}ies.",
+      "cn": "这种鸟几乎没有天敌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 enemies",
+      "text": "变 y 为 ies。",
+      "wrong": "enemys",
+      "right": "enemies"
+    },
+    {
+      "tip": "the enemy 可表敌军",
+      "text": "作集合名词。",
+      "wrong": "the enemies 表敌军（可）",
+      "right": "the enemy"
+    },
+    {
+      "tip": "enemy 与 rival",
+      "text": "rival 是竞争者。",
+      "wrong": "a business enemy",
+      "right": "a business rival"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "enemy",
+        "敌人",
+        "a natural enemy"
+      ],
+      [
+        "rival",
+        "对手",
+        "a strong rival"
+      ],
+      [
+        "opponent",
+        "对方",
+        "a worthy opponent"
+      ],
+      [
+        "ally",
+        "盟友",
+        "a close ally"
+      ],
+      [
+        "friend",
+        "朋友",
+        "an old friend"
+      ]
+    ],
+    "chant": "敌人 enemy，对手 rival，对方 opponent，盟友 ally。"
+  },
+  "fills": [
+    {
+      "sentence": "The two men had been ___ies for years.",
+      "answer": "enemy",
+      "hint": "敌"
+    },
+    {
+      "sentence": "Fear is the ___ of clear thinking.",
+      "answer": "enemy",
+      "hint": "敌人"
+    },
+    {
+      "sentence": "They became ___ies after the argument.",
+      "answer": "enemy",
+      "hint": "仇人"
+    },
+    {
+      "sentence": "The bird has few natural ___ies.",
+      "answer": "enemy",
+      "hint": "天敌"
+    },
+    {
+      "sentence": "He made many ___ies in the debate.",
+      "answer": "enemy",
+      "hint": "敌人"
+    }
+  ],
+  "review": [
+    "复述院中对峙的两人",
+    "记复数 enemies",
+    "the enemy 表敌军",
+    "区分 enemy / rival"
+  ],
+  "writeSample": "The two men had been {{w}}ies for years."
+}

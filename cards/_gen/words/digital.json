@@ -1,0 +1,204 @@
+{
+  "word": "digital",
+  "ipaUK": "ˈdɪdʒɪtl",
+  "ipaUS": "ˈdɪdʒɪtl",
+  "pos": "adj.",
+  "gloss": "数字的 · 数码的",
+  "skin": {
+    "name": "数字的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "digit（手指、数字）+ -al",
+    "origin": "用手指一个一个数出来的",
+    "sense": "画面里他举起相机对着花"
+  },
+  "scene": {
+    "main": "湖边花丛前一个人举起相机拍照，机身屏幕朝外，背后是湖面和雪山",
+    "sub": "用手指一个一个数出来的",
+    "template": "digital",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "digital",
+      "p": "/ˈdɪdʒɪtl/",
+      "m": "数字的"
+    },
+    {
+      "pos": "n.",
+      "w": "digit",
+      "p": "/ˈdɪdʒɪt/",
+      "m": "数字"
+    },
+    {
+      "pos": "adj.",
+      "w": "electronic",
+      "p": "/ɪˌlekˈtrɒnɪk/",
+      "m": "电子的"
+    },
+    {
+      "pos": "n.",
+      "w": "camera",
+      "p": "/ˈkæmərə/",
+      "m": "相机"
+    },
+    {
+      "pos": "adj.",
+      "w": "analogue",
+      "p": "/ˈænəlɒɡ/",
+      "m": "模拟的"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "digital camera",
+      "meaning": "数码相机"
+    },
+    {
+      "pattern": "digital age",
+      "meaning": "数字时代"
+    },
+    {
+      "pattern": "digital payment",
+      "meaning": "数字支付"
+    },
+    {
+      "pattern": "digital clock",
+      "meaning": "数字钟"
+    },
+    {
+      "pattern": "digital skills",
+      "meaning": "数字技能"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took the photo with a {{w}} camera.",
+      "cn": "他用数码相机拍了这张照片。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} payment is common in cities now.",
+      "cn": "如今城里数字支付很普遍。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} clock says half past six.",
+      "cn": "数字钟显示六点半。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We live in a {{w}} age.",
+      "cn": "我们生活在数字时代。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "digital 是形容词",
+      "text": "名词是 digit。",
+      "wrong": "a digital 表数字",
+      "right": "digital data"
+    },
+    {
+      "tip": "digital 与 electronic",
+      "text": "electronic 泛指电子。",
+      "wrong": "a digital device 表电子设备（可）",
+      "right": "an electronic device"
+    },
+    {
+      "tip": "digital 不指\"手指的\"",
+      "text": "解剖义少用。",
+      "wrong": "digital finger",
+      "right": "finger"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "digital",
+        "数字的",
+        "a digital camera"
+      ],
+      [
+        "electronic",
+        "电子的",
+        "an electronic ticket"
+      ],
+      [
+        "analogue",
+        "模拟的",
+        "an analogue watch"
+      ],
+      [
+        "online",
+        "在线的",
+        "an online course"
+      ],
+      [
+        "automatic",
+        "自动的",
+        "an automatic door"
+      ]
+    ],
+    "chant": "数字的 digital，电子的 electronic，模拟的 analogue，在线的 online。"
+  },
+  "fills": [
+    {
+      "sentence": "He took the photo with a ___ camera.",
+      "answer": "digital",
+      "hint": "数码"
+    },
+    {
+      "sentence": "___ payment is common in cities now.",
+      "answer": "Digital",
+      "hint": "数字"
+    },
+    {
+      "sentence": "The ___ clock says half past six.",
+      "answer": "digital",
+      "hint": "数字"
+    },
+    {
+      "sentence": "We live in a ___ age.",
+      "answer": "digital",
+      "hint": "数字"
+    },
+    {
+      "sentence": "She keeps all her notes in ___ form.",
+      "answer": "digital",
+      "hint": "数字"
+    }
+  ],
+  "review": [
+    "复述举相机拍照的人",
+    "记 digit 数字 + al",
+    "digital / electronic",
+    "digital payment"
+  ],
+  "writeSample": "He took the photo with a {{w}} camera."
+}

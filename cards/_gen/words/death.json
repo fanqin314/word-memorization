@@ -1,0 +1,204 @@
+{
+  "word": "death",
+  "ipaUK": "deθ",
+  "ipaUS": "deθ",
+  "pos": "n.",
+  "gloss": "死亡",
+  "skin": {
+    "name": "死亡",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "death < 古英 death（死）",
+    "origin": "气断那一刻",
+    "sense": "画面里一家人围坐在树下"
+  },
+  "scene": {
+    "main": "一家人和一只狗围坐在树下草地上，都低着头，远处是林子和山，天光很静",
+    "sub": "气断那一刻",
+    "template": "death",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "death",
+      "p": "/deθ/",
+      "m": "死亡"
+    },
+    {
+      "pos": "v.",
+      "w": "die",
+      "p": "/daɪ/",
+      "m": "死"
+    },
+    {
+      "pos": "adj.",
+      "w": "dead",
+      "p": "/ded/",
+      "m": "死的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fatal",
+      "p": "/ˈfeɪtl/",
+      "m": "致命的"
+    },
+    {
+      "pos": "n.",
+      "w": "life",
+      "p": "/laɪf/",
+      "m": "生命"
+    },
+    {
+      "pos": "n.",
+      "w": "loss",
+      "p": "/lɒs/",
+      "m": "失去"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the cause of death",
+      "meaning": "死因"
+    },
+    {
+      "pattern": "life and death",
+      "meaning": "生死"
+    },
+    {
+      "pattern": "to death",
+      "meaning": "到极点"
+    },
+    {
+      "pattern": "a sudden death",
+      "meaning": "猝死"
+    },
+    {
+      "pattern": "fear death",
+      "meaning": "怕死"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the old tree saddened the village.",
+      "cn": "老树死了，村里人都难过。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} was a shock to everyone.",
+      "cn": "他的死让所有人震惊。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The cause of {{w}} was not clear.",
+      "cn": "死因不清楚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They worked themselves to {{w}}.",
+      "cn": "他们累得要死。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "death 是名词",
+      "text": "动词 die，形容词 dead。",
+      "wrong": "He death in 1990",
+      "right": "He died in 1990"
+    },
+    {
+      "tip": "to death 表程度",
+      "text": "不是\"去死\"。",
+      "wrong": "bored to die",
+      "right": "bored to death"
+    },
+    {
+      "tip": "death 一般不加 a",
+      "text": "抽象不可数。",
+      "wrong": "a death of the tree 表一棵树的死",
+      "right": "the death of the tree"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "death",
+        "死亡",
+        "cause of death"
+      ],
+      [
+        "dying",
+        "垂死",
+        "his dying words"
+      ],
+      [
+        "funeral",
+        "葬礼",
+        "attend a funeral"
+      ],
+      [
+        "loss",
+        "失去",
+        "the loss of a friend"
+      ],
+      [
+        "life",
+        "生命",
+        "a long life"
+      ]
+    ],
+    "chant": "死亡 death，垂死 dying，葬礼 funeral，生命 life。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ of the old tree saddened the village.",
+      "answer": "death",
+      "hint": "死"
+    },
+    {
+      "sentence": "His ___ was a shock to everyone.",
+      "answer": "death",
+      "hint": "死"
+    },
+    {
+      "sentence": "The cause of ___ was not clear.",
+      "answer": "death",
+      "hint": "死"
+    },
+    {
+      "sentence": "They worked themselves to ___.",
+      "answer": "death",
+      "hint": "极点"
+    },
+    {
+      "sentence": "She never recovered from the ___ of her dog.",
+      "answer": "death",
+      "hint": "死"
+    }
+  ],
+  "review": [
+    "复述树下围坐的一家人",
+    "记 death 名 / die 动 / dead 形",
+    "to death 表程度",
+    "区分 death / dying"
+  ],
+  "writeSample": "The {{w}} of the old tree saddened the village."
+}

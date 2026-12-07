@@ -1,0 +1,204 @@
+{
+  "word": "director",
+  "ipaUK": "dəˈrektə",
+  "ipaUS": "dəˈrektər",
+  "pos": "n.",
+  "gloss": "主任 · 导演",
+  "skin": {
+    "name": "主任",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "direct（指导）+ -or（人）",
+    "origin": "站在前头指的那个人",
+    "sense": "画面里她坐在长桌一头"
+  },
+  "scene": {
+    "main": "长桌一头一位女子主持讨论，两侧坐着几个人，桌上摊着文件，头顶吊灯垂下来",
+    "sub": "站在前头指的那个人",
+    "template": "director",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "director",
+      "p": "/dəˈrektə/",
+      "m": "主任；导演"
+    },
+    {
+      "pos": "v.",
+      "w": "direct",
+      "p": "/dəˈrekt/",
+      "m": "导演；指导"
+    },
+    {
+      "pos": "n.",
+      "w": "manager",
+      "p": "/ˈmænɪdʒə/",
+      "m": "经理"
+    },
+    {
+      "pos": "n.",
+      "w": "film",
+      "p": "/fɪlm/",
+      "m": "电影"
+    },
+    {
+      "pos": "n.",
+      "w": "staff",
+      "p": "/stɑːf/",
+      "m": "员工"
+    },
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "董事会"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the film director",
+      "meaning": "电影导演"
+    },
+    {
+      "pattern": "managing director",
+      "meaning": "总经理"
+    },
+    {
+      "pattern": "a board director",
+      "meaning": "董事"
+    },
+    {
+      "pattern": "the director of studies",
+      "meaning": "教务主任"
+    },
+    {
+      "pattern": "a school director",
+      "meaning": "校长"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} asked for a shorter scene.",
+      "cn": "导演要求把这场戏缩短。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was made {{w}} of the company last year.",
+      "cn": "她去年被任命为公司董事。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} will see you at three.",
+      "cn": "主任三点见你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} sat at the head of the table.",
+      "cn": "主任坐在长桌一头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "director 指负责人",
+      "text": "manager 指经理。",
+      "wrong": "a shop director 表店长（可）",
+      "right": "a shop manager"
+    },
+    {
+      "tip": "film director 不用 maker",
+      "text": "制片人是 producer。",
+      "wrong": "film maker 表电影制作人",
+      "right": "film director"
+    },
+    {
+      "tip": "director 可数",
+      "text": "复数 directors。",
+      "wrong": "much director",
+      "right": "many directors"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "director",
+        "主任；导演",
+        "the film director"
+      ],
+      [
+        "manager",
+        "经理",
+        "a bank manager"
+      ],
+      [
+        "producer",
+        "制片人",
+        "a film producer"
+      ],
+      [
+        "head",
+        "负责人",
+        "the head of school"
+      ],
+      [
+        "chief",
+        "首领",
+        "the chief engineer"
+      ]
+    ],
+    "chant": "导演 director，经理 manager，制片人 producer，负责人 head。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ asked for a shorter scene.",
+      "answer": "director",
+      "hint": "导演"
+    },
+    {
+      "sentence": "She was made ___ of the company last year.",
+      "answer": "director",
+      "hint": "董事"
+    },
+    {
+      "sentence": "The ___ will see you at three.",
+      "answer": "director",
+      "hint": "主任"
+    },
+    {
+      "sentence": "The ___ sat at the head of the table.",
+      "answer": "director",
+      "hint": "主任"
+    },
+    {
+      "sentence": "He works as a film ___ in Beijing.",
+      "answer": "director",
+      "hint": "导演"
+    }
+  ],
+  "review": [
+    "复述长桌一头主持的女子",
+    "记 direct + or",
+    "director / manager",
+    "film director"
+  ],
+  "writeSample": "The {{w}} asked for a shorter scene."
+}

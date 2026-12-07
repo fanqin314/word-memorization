@@ -1,0 +1,204 @@
+{
+  "word": "difference",
+  "ipaUK": "ˈdɪfrəns",
+  "ipaUS": "ˈdɪfrəns",
+  "pos": "n.",
+  "gloss": "差别 · 不同",
+  "skin": {
+    "name": "差别",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "dif-（分开）+ fer（带）+ -ence",
+    "origin": "把两样带到两边比",
+    "sense": "画面里两只一样的杯子并排"
+  },
+  "scene": {
+    "main": "桌上并排放着两只花纹相同的马克杯，一个女孩托着腮把两杯对比着看",
+    "sub": "把两样带到两边比",
+    "template": "difference",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "difference",
+      "p": "/ˈdɪfrəns/",
+      "m": "差别"
+    },
+    {
+      "pos": "adj.",
+      "w": "different",
+      "p": "/ˈdɪfrənt/",
+      "m": "不同的"
+    },
+    {
+      "pos": "adv.",
+      "w": "differently",
+      "p": "/ˈdɪfrəntli/",
+      "m": "不同地"
+    },
+    {
+      "pos": "v.",
+      "w": "differ",
+      "p": "/ˈdɪfə/",
+      "m": "不同"
+    },
+    {
+      "pos": "adj.",
+      "w": "similar",
+      "p": "/ˈsɪmələ/",
+      "m": "相似的"
+    },
+    {
+      "pos": "adj.",
+      "w": "same",
+      "p": "/seɪm/",
+      "m": "相同的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a difference",
+      "meaning": "起作用；有影响"
+    },
+    {
+      "pattern": "tell the difference",
+      "meaning": "分辨差别"
+    },
+    {
+      "pattern": "a big difference",
+      "meaning": "很大差别"
+    },
+    {
+      "pattern": "the difference between",
+      "meaning": "…之间的差别"
+    },
+    {
+      "pattern": "no difference",
+      "meaning": "没有差别"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Can you tell the {{w}} between the two cups?",
+      "cn": "你能分辨这两只杯子的不同吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "One small habit can make a big {{w}}.",
+      "cn": "一个小习惯能带来大不同。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is no {{w}} in price.",
+      "cn": "价格上没有差别。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} lies in the handle.",
+      "cn": "不同在于把手。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "difference 可数",
+      "text": "复数 differences。",
+      "wrong": "much difference 表很多差别（不可数用法）",
+      "right": "many differences"
+    },
+    {
+      "tip": "different from 英美用法",
+      "text": "英式常用 from。",
+      "wrong": "different than 表不同（美式口语）",
+      "right": "different from"
+    },
+    {
+      "tip": "make a difference 固定",
+      "text": "不加 the 表起作用。",
+      "wrong": "make the difference 表决定性作用（也可）",
+      "right": "make a difference"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "difference",
+        "差别",
+        "a big difference"
+      ],
+      [
+        "similarity",
+        "相似处",
+        "a close similarity"
+      ],
+      [
+        "change",
+        "变化",
+        "a small change"
+      ],
+      [
+        "gap",
+        "差距",
+        "the wage gap"
+      ],
+      [
+        "contrast",
+        "对比",
+        "a sharp contrast"
+      ]
+    ],
+    "chant": "差别 difference，相似 similarity，差距 gap，对比 contrast。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you tell the ___ between the two cups?",
+      "answer": "difference",
+      "hint": "差别"
+    },
+    {
+      "sentence": "One small habit can make a big ___.",
+      "answer": "difference",
+      "hint": "不同"
+    },
+    {
+      "sentence": "There is no ___ in price.",
+      "answer": "difference",
+      "hint": "差别"
+    },
+    {
+      "sentence": "The ___ lies in the handle.",
+      "answer": "difference",
+      "hint": "不同"
+    },
+    {
+      "sentence": "These two plans differ in one small ___.",
+      "answer": "difference",
+      "hint": "差别"
+    }
+  ],
+  "review": [
+    "复述比对两只杯子的女孩",
+    "记 make a difference",
+    "difference 可数",
+    "different from"
+  ],
+  "writeSample": "Can you tell the {{w}} between the two cups?"
+}

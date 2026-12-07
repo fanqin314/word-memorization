@@ -1,0 +1,204 @@
+{
+  "word": "common",
+  "ipaUK": "ˈkɒmən",
+  "ipaUS": "ˈkɑːmən",
+  "pos": "adj.",
+  "gloss": "常见的 · 共同的",
+  "skin": {
+    "name": "常见的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "com-（共同）+ mun（义务）",
+    "origin": "大家都有份的",
+    "sense": "画面里小径两侧开满同一种白花"
+  },
+  "scene": {
+    "main": "一条石板小径穿过草地，两侧密密开着同一种白瓣黄心的雏菊，远处是山影与落日",
+    "sub": "大家都有份的",
+    "template": "common",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "common",
+      "p": "/ˈkɒmən/",
+      "m": "常见的"
+    },
+    {
+      "pos": "adv.",
+      "w": "commonly",
+      "p": "/ˈkɒmənli/",
+      "m": "通常"
+    },
+    {
+      "pos": "adj.",
+      "w": "rare",
+      "p": "/reə/",
+      "m": "稀少的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ordinary",
+      "p": "/ˈɔːdnri/",
+      "m": "普通的"
+    },
+    {
+      "pos": "n.",
+      "w": "sense",
+      "p": "/sens/",
+      "m": "判断力"
+    },
+    {
+      "pos": "adj.",
+      "w": "usual",
+      "p": "/ˈjuːʒuəl/",
+      "m": "惯常的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in common",
+      "meaning": "共同点"
+    },
+    {
+      "pattern": "common sense",
+      "meaning": "常识"
+    },
+    {
+      "pattern": "a common mistake",
+      "meaning": "常见错误"
+    },
+    {
+      "pattern": "common knowledge",
+      "meaning": "众所周知"
+    },
+    {
+      "pattern": "the common good",
+      "meaning": "公共利益"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} mistake among beginners.",
+      "cn": "这是初学者常犯的错误。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The two books have a lot in {{w}}.",
+      "cn": "这两本书有很多共同点。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to see snow here in March.",
+      "cn": "这里三月下雪很常见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Common sense tells you to lock the door.",
+      "cn": "常识告诉你要锁门。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "have ... in common",
+      "text": "不说 have common。",
+      "wrong": "we have many commons",
+      "right": "we have a lot in common"
+    },
+    {
+      "tip": "common 表常见，ordinary 表普通",
+      "text": "不指质量差。",
+      "wrong": "a common quality 表质量差",
+      "right": "an ordinary quality"
+    },
+    {
+      "tip": "common sense 不可数",
+      "text": "不加 a。",
+      "wrong": "a common sense",
+      "right": "common sense"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "common",
+        "常见的",
+        "a common word"
+      ],
+      [
+        "ordinary",
+        "普通的",
+        "an ordinary day"
+      ],
+      [
+        "normal",
+        "正常的",
+        "normal weather"
+      ],
+      [
+        "usual",
+        "惯常的",
+        "the usual time"
+      ],
+      [
+        "rare",
+        "稀少的",
+        "a rare bird"
+      ]
+    ],
+    "chant": "常见 common，普通 ordinary，正常 normal，稀少 rare。"
+  },
+  "fills": [
+    {
+      "sentence": "This is a ___ mistake among beginners.",
+      "answer": "common",
+      "hint": "常见的"
+    },
+    {
+      "sentence": "The two books have a lot in ___.",
+      "answer": "common",
+      "hint": "共同点"
+    },
+    {
+      "sentence": "It is ___ to see snow here in March.",
+      "answer": "common",
+      "hint": "常见"
+    },
+    {
+      "sentence": "___ sense tells you to lock the door.",
+      "answer": "Common",
+      "hint": "常识"
+    },
+    {
+      "sentence": "They share a ___ interest in music.",
+      "answer": "common",
+      "hint": "共同的"
+    }
+  ],
+  "review": [
+    "复述小径两侧的雏菊",
+    "记 in common 共同点",
+    "common / ordinary 之别",
+    "common sense 不可数"
+  ],
+  "writeSample": "This is a {{w}} mistake among beginners."
+}

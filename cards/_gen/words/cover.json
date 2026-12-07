@@ -1,0 +1,204 @@
+{
+  "word": "cover",
+  "ipaUK": "ˈkʌvə",
+  "ipaUS": "ˈkʌvər",
+  "pos": "v. · n.",
+  "gloss": "覆盖 · 封面",
+  "skin": {
+    "name": "覆盖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "cover < cooperire（完全遮住）",
+    "origin": "整个盖上去",
+    "sense": "画面里布角被掖进篮沿"
+  },
+  "scene": {
+    "main": "两只手把一块蓝白条纹布盖到盛面包的篮子上，布角顺着篮沿掖下去",
+    "sub": "整个盖上去",
+    "template": "cover",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "cover",
+      "p": "/ˈkʌvə/",
+      "m": "覆盖"
+    },
+    {
+      "pos": "n.",
+      "w": "cover",
+      "p": "/ˈkʌvə/",
+      "m": "封面"
+    },
+    {
+      "pos": "n.",
+      "w": "lid",
+      "p": "/lɪd/",
+      "m": "盖子"
+    },
+    {
+      "pos": "adj.",
+      "w": "covered",
+      "p": "/ˈkʌvəd/",
+      "m": "盖着的"
+    },
+    {
+      "pos": "v.",
+      "w": "uncover",
+      "p": "/ʌnˈkʌvə/",
+      "m": "揭开"
+    },
+    {
+      "pos": "n.",
+      "w": "blanket",
+      "p": "/ˈblæŋkɪt/",
+      "m": "毯子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cover the table",
+      "meaning": "铺桌子"
+    },
+    {
+      "pattern": "be covered with",
+      "meaning": "被…盖住"
+    },
+    {
+      "pattern": "cover a story",
+      "meaning": "报道一件事"
+    },
+    {
+      "pattern": "from cover to cover",
+      "meaning": "从头到尾"
+    },
+    {
+      "pattern": "cover the cost",
+      "meaning": "抵付费用"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the bread with a clean cloth.",
+      "cn": "她用干净布把面包盖住。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The hills were {{w}}ed with snow.",
+      "cn": "山上覆满了雪。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Who will {{w}} the night shift?",
+      "cn": "谁顶夜班？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He read the book from {{w}} to {{w}}.",
+      "cn": "他把这本书从头读到尾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be covered with 最常用",
+      "text": "by 也可但少。",
+      "wrong": "covered by snow 表被雪盖（可）",
+      "right": "covered with snow"
+    },
+    {
+      "tip": "cover 名动同形",
+      "text": "封面也是 cover。",
+      "wrong": "the book s cover 表书皮",
+      "right": "the cover of the book"
+    },
+    {
+      "tip": "discover 义为揭开",
+      "text": "不是 cover 的日常反义。",
+      "wrong": "uncover 表发现（也可）",
+      "right": "discover"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cover",
+        "覆盖",
+        "cover the food"
+      ],
+      [
+        "hide",
+        "藏",
+        "hide the key"
+      ],
+      [
+        "wrap",
+        "包裹",
+        "wrap a gift"
+      ],
+      [
+        "protect",
+        "保护",
+        "protect the screen"
+      ],
+      [
+        "uncover",
+        "揭开",
+        "uncover the truth"
+      ]
+    ],
+    "chant": "覆盖 cover，藏 hide，包裹 wrap，揭开 uncover。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the bread with a clean cloth.",
+      "answer": "cover",
+      "hint": "盖"
+    },
+    {
+      "sentence": "The hills were ___ed with snow.",
+      "answer": "cover",
+      "hint": "覆盖"
+    },
+    {
+      "sentence": "Who will ___ the night shift?",
+      "answer": "cover",
+      "hint": "顶"
+    },
+    {
+      "sentence": "He read the book from ___ to cover.",
+      "answer": "cover",
+      "hint": "封面"
+    },
+    {
+      "sentence": "A thick blanket ___ed the child.",
+      "answer": "cover",
+      "hint": "盖"
+    }
+  ],
+  "review": [
+    "复述给面包篮盖布的画面",
+    "记 be covered with",
+    "名动同形",
+    "discover 是揭开盖子"
+  ],
+  "writeSample": "She {{w}}ed the bread with a clean cloth."
+}

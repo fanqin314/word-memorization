@@ -1,0 +1,204 @@
+{
+  "word": "environment",
+  "ipaUK": "ɪnˈvaɪrənmənt",
+  "ipaUS": "ɪnˈvaɪrənmənt",
+  "pos": "n.",
+  "gloss": "环境",
+  "skin": {
+    "name": "环境",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "environ（围绕）+ -ment",
+    "origin": "围着我们的那一圈",
+    "sense": "画面里清亮的河穿过林间"
+  },
+  "scene": {
+    "main": "一条清亮的河从林间穿过，河底石子可见，岸边树影落下，远处是雪山与草坡",
+    "sub": "围着我们的那一圈",
+    "template": "environment",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "environment",
+      "p": "/ɪnˈvaɪrənmənt/",
+      "m": "环境"
+    },
+    {
+      "pos": "adj.",
+      "w": "environmental",
+      "p": "/ɪnˌvaɪrənˈmentl/",
+      "m": "环境的"
+    },
+    {
+      "pos": "n.",
+      "w": "nature",
+      "p": "/ˈneɪtʃə/",
+      "m": "自然"
+    },
+    {
+      "pos": "n.",
+      "w": "pollution",
+      "p": "/pəˈluːʃn/",
+      "m": "污染"
+    },
+    {
+      "pos": "v.",
+      "w": "protect",
+      "p": "/prəˈtekt/",
+      "m": "保护"
+    },
+    {
+      "pos": "adj.",
+      "w": "green",
+      "p": "/ɡriːn/",
+      "m": "环保的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "protect the environment",
+      "meaning": "保护环境"
+    },
+    {
+      "pattern": "the natural environment",
+      "meaning": "自然环境"
+    },
+    {
+      "pattern": "environmental protection",
+      "meaning": "环境保护"
+    },
+    {
+      "pattern": "a quiet environment",
+      "meaning": "安静的环境"
+    },
+    {
+      "pattern": "working environment",
+      "meaning": "工作环境"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The river is part of the local {{w}}.",
+      "cn": "这条河是当地环境的一部分。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We should protect the {{w}} for the next generation.",
+      "cn": "我们应为下一代保护环境。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The office has a pleasant {{w}}.",
+      "cn": "这间办公室环境不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}al damage is hard to repair.",
+      "cn": "环境破坏很难修复。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "environment 常用单数",
+      "text": "指整体环境。",
+      "wrong": "an environments",
+      "right": "the environment"
+    },
+    {
+      "tip": "environment 与 surroundings",
+      "text": "surroundings 指周边事物。",
+      "wrong": "the environment around me 表周边（可）",
+      "right": "my surroundings"
+    },
+    {
+      "tip": "environmental 形容词",
+      "text": "长词注意拼写。",
+      "wrong": "enviromental",
+      "right": "environmental"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "environment",
+        "环境",
+        "protect the environment"
+      ],
+      [
+        "surroundings",
+        "周边",
+        "pleasant surroundings"
+      ],
+      [
+        "nature",
+        "自然",
+        "the beauty of nature"
+      ],
+      [
+        "condition",
+        "条件",
+        "working conditions"
+      ],
+      [
+        "climate",
+        "气候",
+        "a mild climate"
+      ]
+    ],
+    "chant": "环境 environment，周边 surroundings，自然 nature，条件 conditions。"
+  },
+  "fills": [
+    {
+      "sentence": "The river is part of the local ___.",
+      "answer": "environment",
+      "hint": "环境"
+    },
+    {
+      "sentence": "We should protect the ___ for the next generation.",
+      "answer": "environment",
+      "hint": "环境"
+    },
+    {
+      "sentence": "The office has a pleasant ___.",
+      "answer": "environment",
+      "hint": "环境"
+    },
+    {
+      "sentence": "___al damage is hard to repair.",
+      "answer": "environment",
+      "hint": "环境"
+    },
+    {
+      "sentence": "Children learn best in a calm ___.",
+      "answer": "environment",
+      "hint": "环境"
+    }
+  ],
+  "review": [
+    "复述林间那条清亮的河",
+    "记 environ 围绕 + ment",
+    "常用单数 the environment",
+    "environmental 拼写"
+  ],
+  "writeSample": "The river is part of the local {{w}}."
+}

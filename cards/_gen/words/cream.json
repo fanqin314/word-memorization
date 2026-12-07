@@ -1,0 +1,204 @@
+{
+  "word": "cream",
+  "ipaUK": "kriːm",
+  "ipaUS": "kriːm",
+  "pos": "n.",
+  "gloss": "奶油 · 乳霜",
+  "skin": {
+    "name": "奶油",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "cream < creme（乳脂）",
+    "origin": "浮在奶面上那层",
+    "sense": "画面里它被浇在草莓上"
+  },
+  "scene": {
+    "main": "一只手提着小壶把奶油浇在一碗草莓上，草莓堆成小山，旁边搁着一把银勺",
+    "sub": "浮在奶面上那层",
+    "template": "cream",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cream",
+      "p": "/kriːm/",
+      "m": "奶油"
+    },
+    {
+      "pos": "adj.",
+      "w": "creamy",
+      "p": "/ˈkriːmi/",
+      "m": "奶油般的"
+    },
+    {
+      "pos": "n.",
+      "w": "milk",
+      "p": "/mɪlk/",
+      "m": "牛奶"
+    },
+    {
+      "pos": "n.",
+      "w": "butter",
+      "p": "/ˈbʌtə/",
+      "m": "黄油"
+    },
+    {
+      "pos": "n.",
+      "w": "ice cream",
+      "p": "/ˌaɪs ˈkriːm/",
+      "m": "冰淇淋"
+    },
+    {
+      "pos": "n.",
+      "w": "sauce",
+      "p": "/sɔːs/",
+      "m": "酱汁"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ice cream",
+      "meaning": "冰淇淋"
+    },
+    {
+      "pattern": "whipped cream",
+      "meaning": "打发的奶油"
+    },
+    {
+      "pattern": "a cream cake",
+      "meaning": "奶油蛋糕"
+    },
+    {
+      "pattern": "skin cream",
+      "meaning": "护肤霜"
+    },
+    {
+      "pattern": "the cream of",
+      "meaning": "精华"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She poured {{w}} over the strawberries.",
+      "cn": "她把奶油浇在草莓上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Two coffees, one with {{w}} and one without.",
+      "cn": "两杯咖啡，一杯加奶一杯不加。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do you want ice {{w}} for dessert?",
+      "cn": "甜点要冰淇淋吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cake was thick with fresh {{w}}.",
+      "cn": "蛋糕上抹了厚厚的新鲜奶油。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cream 不可数",
+      "text": "一份奶油说 a bowl of cream。",
+      "wrong": "a cream 表一份奶油",
+      "right": "a bowl of cream"
+    },
+    {
+      "tip": "ice cream 两个词",
+      "text": "中间有空格。",
+      "wrong": "icecream",
+      "right": "ice cream"
+    },
+    {
+      "tip": "cream 也指护肤霜",
+      "text": "语境区分。",
+      "wrong": "a hand cream 表奶油",
+      "right": "hand cream"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cream",
+        "奶油",
+        "fresh cream"
+      ],
+      [
+        "butter",
+        "黄油",
+        "melted butter"
+      ],
+      [
+        "milk",
+        "牛奶",
+        "a glass of milk"
+      ],
+      [
+        "sauce",
+        "酱汁",
+        "tomato sauce"
+      ],
+      [
+        "yoghurt",
+        "酸奶",
+        "plain yoghurt"
+      ]
+    ],
+    "chant": "奶油 cream，黄油 butter，牛奶 milk，酱汁 sauce。"
+  },
+  "fills": [
+    {
+      "sentence": "She poured ___ over the strawberries.",
+      "answer": "cream",
+      "hint": "奶油"
+    },
+    {
+      "sentence": "Two coffees, one with ___ and one without.",
+      "answer": "cream",
+      "hint": "奶油"
+    },
+    {
+      "sentence": "Do you want ice ___ for dessert?",
+      "answer": "cream",
+      "hint": "冰淇淋"
+    },
+    {
+      "sentence": "The cake was thick with fresh ___.",
+      "answer": "cream",
+      "hint": "奶油"
+    },
+    {
+      "sentence": "A bowl of whipped ___ stood on the table.",
+      "answer": "cream",
+      "hint": "奶油"
+    }
+  ],
+  "review": [
+    "复述往草莓上浇奶油的画面",
+    "记 cream 不可数",
+    "ice cream 两词",
+    "区分 cream / butter"
+  ],
+  "writeSample": "She poured {{w}} over the strawberries."
+}

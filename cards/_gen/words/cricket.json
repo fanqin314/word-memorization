@@ -1,0 +1,204 @@
+{
+  "word": "cricket",
+  "ipaUK": "ˈkrɪkɪt",
+  "ipaUS": "ˈkrɪkɪt",
+  "pos": "n.",
+  "gloss": "板球 · 蟋蟀",
+  "skin": {
+    "name": "板球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "cricket 或与 criquet（小棍）有关",
+    "origin": "草地上一根小棍与球",
+    "sense": "画面里击球手正挥板"
+  },
+  "scene": {
+    "main": "草地上一名白衣击球手挥板击球，身后守门员蹲着等球，远处是树和蓝天",
+    "sub": "草地上一根小棍与球",
+    "template": "cricket",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "cricket",
+      "p": "/ˈkrɪkɪt/",
+      "m": "板球；蟋蟀"
+    },
+    {
+      "pos": "n.",
+      "w": "bat",
+      "p": "/bæt/",
+      "m": "球板"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "比赛"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队"
+    },
+    {
+      "pos": "n.",
+      "w": "field",
+      "p": "/fiːld/",
+      "m": "球场"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play cricket",
+      "meaning": "打板球"
+    },
+    {
+      "pattern": "a cricket match",
+      "meaning": "板球赛"
+    },
+    {
+      "pattern": "cricket bat",
+      "meaning": "板球板"
+    },
+    {
+      "pattern": "not cricket",
+      "meaning": "不公平（英口语）"
+    },
+    {
+      "pattern": "cricket ground",
+      "meaning": "板球场"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They played {{w}} all afternoon on the green.",
+      "cn": "他们在草地上打了一下午板球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is popular in England, India and Australia.",
+      "cn": "板球在英、印、澳很流行。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} match was stopped by rain.",
+      "cn": "板球赛因雨停了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} sang in the grass at night.",
+      "cn": "夜里草丛里有蟋蟀叫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "cricket 两义",
+      "text": "板球 / 蟋蟀，看语境。",
+      "wrong": "a cricket in the field 表板球（含糊）",
+      "right": "a cricket chirping"
+    },
+    {
+      "tip": "打板球用 play",
+      "text": "不用 do。",
+      "wrong": "do cricket",
+      "right": "play cricket"
+    },
+    {
+      "tip": "球板是 bat",
+      "text": "不是 board。",
+      "wrong": "a cricket board",
+      "right": "a cricket bat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "cricket",
+        "板球",
+        "a cricket match"
+      ],
+      [
+        "baseball",
+        "棒球",
+        "a baseball game"
+      ],
+      [
+        "tennis",
+        "网球",
+        "play tennis"
+      ],
+      [
+        "football",
+        "足球",
+        "a football team"
+      ],
+      [
+        "golf",
+        "高尔夫",
+        "play golf"
+      ]
+    ],
+    "chant": "板球 cricket，棒球 baseball，网球 tennis，足球 football。"
+  },
+  "fills": [
+    {
+      "sentence": "They played ___ all afternoon on the green.",
+      "answer": "cricket",
+      "hint": "板球"
+    },
+    {
+      "sentence": "___ is popular in England, India and Australia.",
+      "answer": "Cricket",
+      "hint": "板球"
+    },
+    {
+      "sentence": "The ___ match was stopped by rain.",
+      "answer": "cricket",
+      "hint": "板球"
+    },
+    {
+      "sentence": "A ___ sang in the grass at night.",
+      "answer": "cricket",
+      "hint": "蟋蟀"
+    },
+    {
+      "sentence": "He carried his ___ bat under one arm.",
+      "answer": "cricket",
+      "hint": "板球"
+    }
+  ],
+  "review": [
+    "复述挥板击球的白衣选手",
+    "记 cricket 两义",
+    "球板是 bat",
+    "区分 cricket / baseball"
+  ],
+  "writeSample": "They played {{w}} all afternoon on the green."
+}

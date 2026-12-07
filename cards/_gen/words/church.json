@@ -1,0 +1,210 @@
+{
+  "word": "church",
+  "ipaUK": "tʃɜːtʃ",
+  "ipaUS": "tʃɜːrtʃ",
+  "pos": "n.",
+  "gloss": "教堂",
+  "skin": {
+    "name": "教堂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "church < kyriakon（主的屋）",
+    "origin": "归主的那间屋子",
+    "sense": "画面里它立在坡上路边"
+  },
+  "scene": {
+    "main": "石砌教堂带着方形钟楼立在坡上，两个人沿石径走向拱门，两侧是柏树与远山，天边一轮落日",
+    "sub": "归主的那间屋子",
+    "template": "church",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "church",
+      "p": "/tʃɜːtʃ/",
+      "m": "教堂"
+    },
+    {
+      "pos": "n.",
+      "w": "temple",
+      "p": "/ˈtempl/",
+      "m": "庙宇"
+    },
+    {
+      "pos": "n.",
+      "w": "tower",
+      "p": "/ˈtaʊə/",
+      "m": "塔楼"
+    },
+    {
+      "pos": "n.",
+      "w": "bell",
+      "p": "/bel/",
+      "m": "钟"
+    },
+    {
+      "pos": "n.",
+      "w": "priest",
+      "p": "/priːst/",
+      "m": "神父"
+    },
+    {
+      "pos": "n.",
+      "w": "prayer",
+      "p": "/preə/",
+      "m": "祈祷"
+    },
+    {
+      "pos": "v.",
+      "w": "pray",
+      "p": "/preɪ/",
+      "m": "祈祷"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go to church",
+      "meaning": "去教堂做礼拜"
+    },
+    {
+      "pattern": "a church bell",
+      "meaning": "教堂的钟"
+    },
+    {
+      "pattern": "church tower",
+      "meaning": "钟楼"
+    },
+    {
+      "pattern": "a village church",
+      "meaning": "乡村教堂"
+    },
+    {
+      "pattern": "the church yard",
+      "meaning": "教堂墓地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} stands at the end of the lane.",
+      "cn": "那座老教堂立在小巷尽头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We heard the {{w}} bell ring at six.",
+      "cn": "我们听见教堂六点敲钟。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "They were married in a small country {{w}}.",
+      "cn": "他们在一座乡村小教堂结婚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Tourists walked up the path to the {{w}}.",
+      "cn": "游客沿小路走上教堂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go to church 不加 the",
+      "text": "表去做礼拜。",
+      "wrong": "go to the church 表去做礼拜",
+      "right": "go to church"
+    },
+    {
+      "tip": "复数 churches",
+      "text": "以 ch 结尾加 es。",
+      "wrong": "churchs",
+      "right": "churches"
+    },
+    {
+      "tip": "church 指建筑也指教会",
+      "text": "看语境。",
+      "wrong": "a church building 表教会",
+      "right": "a church"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "church",
+        "教堂",
+        "a village church"
+      ],
+      [
+        "temple",
+        "庙宇",
+        "a mountain temple"
+      ],
+      [
+        "mosque",
+        "清真寺",
+        "a grand mosque"
+      ],
+      [
+        "cathedral",
+        "大教堂",
+        "a stone cathedral"
+      ],
+      [
+        "chapel",
+        "小礼拜堂",
+        "a small chapel"
+      ]
+    ],
+    "chant": "教堂 church，庙宇 temple，清真寺 mosque，大教堂 cathedral。"
+  },
+  "fills": [
+    {
+      "sentence": "The old ___ stands at the end of the lane.",
+      "answer": "church",
+      "hint": "教堂"
+    },
+    {
+      "sentence": "We heard the ___ bell ring at six.",
+      "answer": "church",
+      "hint": "教堂"
+    },
+    {
+      "sentence": "They were married in a small country ___.",
+      "answer": "church",
+      "hint": "教堂"
+    },
+    {
+      "sentence": "Tourists walked up the path to the ___.",
+      "answer": "church",
+      "hint": "教堂"
+    },
+    {
+      "sentence": "A tall ___ tower rose above the roofs.",
+      "answer": "church",
+      "hint": "教堂"
+    }
+  ],
+  "review": [
+    "复述坡上教堂与石径的画面",
+    "记 go to church 不加 the",
+    "复数 churches",
+    "区分 church / cathedral"
+  ],
+  "writeSample": "The old {{w}} stands at the end of the lane."
+}

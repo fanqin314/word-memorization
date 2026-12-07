@@ -1,0 +1,204 @@
+{
+  "word": "earth",
+  "ipaUK": "ɜːθ",
+  "ipaUS": "ɜːrθ",
+  "pos": "n.",
+  "gloss": "地球 · 泥土",
+  "skin": {
+    "name": "地球",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "earth < 古英 eorthe（土）",
+    "origin": "脚下这一层土",
+    "sense": "画面里地球悬在星空中"
+  },
+  "scene": {
+    "main": "太空中一颗蓝绿相间的地球，白色云带缠绕，右上角一轮刺眼的太阳，四周是黑的",
+    "sub": "脚下这一层土",
+    "template": "earth",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "earth",
+      "p": "/ɜːθ/",
+      "m": "地球；泥土"
+    },
+    {
+      "pos": "n.",
+      "w": "world",
+      "p": "/wɜːld/",
+      "m": "世界"
+    },
+    {
+      "pos": "n.",
+      "w": "soil",
+      "p": "/sɔɪl/",
+      "m": "土壤"
+    },
+    {
+      "pos": "n.",
+      "w": "ground",
+      "p": "/ɡraʊnd/",
+      "m": "地面"
+    },
+    {
+      "pos": "adj.",
+      "w": "global",
+      "p": "/ˈɡləʊbl/",
+      "m": "全球的"
+    },
+    {
+      "pos": "n.",
+      "w": "planet",
+      "p": "/ˈplænɪt/",
+      "m": "行星"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on earth",
+      "meaning": "究竟；在世上"
+    },
+    {
+      "pattern": "the earth",
+      "meaning": "地球"
+    },
+    {
+      "pattern": "down to earth",
+      "meaning": "务实的"
+    },
+    {
+      "pattern": "earth science",
+      "meaning": "地球科学"
+    },
+    {
+      "pattern": "come back to earth",
+      "meaning": "回到现实"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} turns once a day.",
+      "cn": "地球一天转一圈。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must take care of the {{w}}.",
+      "cn": "我们必须爱护地球。"
+    },
+    {
+      "src": "四级 · 听力场景",
+      "en": "What on {{w}} are you doing?",
+      "cn": "你到底在干什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a down to {{w}} person.",
+      "cn": "他是个务实的人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "earth 指地球常加 the",
+      "text": "the earth。",
+      "wrong": "Earth is round 也可",
+      "right": "the earth"
+    },
+    {
+      "tip": "earth 与 world",
+      "text": "world 指世人或世界。",
+      "wrong": "all over the earth 表全世界（可）",
+      "right": "all over the world"
+    },
+    {
+      "tip": "on earth 表\"究竟\"",
+      "text": "用于疑问句加强语气。",
+      "wrong": "What on the earth 表加强（少用）",
+      "right": "What on earth"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "earth",
+        "地球",
+        "the earth"
+      ],
+      [
+        "world",
+        "世界",
+        "the whole world"
+      ],
+      [
+        "soil",
+        "土壤",
+        "rich soil"
+      ],
+      [
+        "ground",
+        "地面",
+        "on the ground"
+      ],
+      [
+        "planet",
+        "行星",
+        "another planet"
+      ]
+    ],
+    "chant": "地球 earth，世界 world，土壤 soil，地面 ground。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ turns once a day.",
+      "answer": "earth",
+      "hint": "地球"
+    },
+    {
+      "sentence": "We must take care of the ___.",
+      "answer": "earth",
+      "hint": "地球"
+    },
+    {
+      "sentence": "What on ___ are you doing?",
+      "answer": "earth",
+      "hint": "究竟"
+    },
+    {
+      "sentence": "He is a down to ___ person.",
+      "answer": "earth",
+      "hint": "务实"
+    },
+    {
+      "sentence": "The box fell to the ___ with a crash.",
+      "answer": "earth",
+      "hint": "地面"
+    }
+  ],
+  "review": [
+    "复述太空中那颗地球",
+    "记 the earth 加 the",
+    "on earth 表究竟",
+    "区分 earth / world"
+  ],
+  "writeSample": "The {{w}} turns once a day."
+}
