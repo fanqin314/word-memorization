@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 16:43:52",
+    "generated":  "2026-12-07 16:45:09",
     "words":  [
                   {
                       "word":  "abandon",
@@ -20596,7 +20596,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "except \u003c ex-（出）+ capere（拿）（把它拿出去，不算在内） → \"画面里那孩子独自站在圈外\" → 除…之外",
-                      "scene":  "except = 一圈孩子手拉手，只有一个女孩被留在圈外低头站着——它就是\"圈里这些之外的那一个\"，不算进数。",
+                      "scene":  "except = 一圈孩子手拉手，只有一个女孩被留在圈外低头站着——它是圈里那些之外的那一个，划掉，不算进数。",
                       "q":  [
                                 {
                                     "q":  "Everyone was invited \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e Tom.",
@@ -20713,7 +20713,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "excuse \u003c ex-（出）+ causa（理由、诉讼）（把理由摆出来好脱身） → \"画面里那人站在门边侧身说话\" → 原谅",
-                      "scene":  "excuse = 暖黄的餐厅里几个人围着餐桌吃饭，一名穿深色西装的男子站在门边侧身说话，一只手扶着门框，墙上悬着吊灯。",
+                      "scene":  "excuse = 饭吃到一半，有人扶着门框侧身说声抱歉就离席了——脱身的由头、走开前那句抱歉，都是它。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eE\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me, could you tell me the way?",
@@ -21025,7 +21025,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "explain \u003c ex-（出）+ planus（平的）（把皱的地方摊平） → \"画面里她指着桌上发光的球讲解\" → 解释",
-                      "scene":  "explain = 室内，一位女士站在桌旁伸手指着桌上一颗发光的球体，男孩坐在桌前仰头听，窗外是深蓝夜空和稀疏星点。",
+                      "scene":  "explain = 黑夜里她把桌上那颗发光的东西指给男孩看，一句句讲给他听——把不懂的讲成懂的，就是它。",
                       "q":  [
                                 {
                                     "q":  "Could you \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the rule to me again?",
@@ -21103,7 +21103,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "extra \u003c 拉丁 extra（在外、之外）（在定额之外多出来的） → \"画面里拱门外另有人端托盘进来\" → 额外的",
-                      "scene":  "extra = 地中海式庭院里有石砌拱门，一名女子端着托盘从拱门外走进来，另一名女子坐在桌边，远处是蓝灰色的山影和柏树。",
+                      "scene":  "extra = 桌上已经摆好了，她又端着一盘从拱门外进来——原先没算进去、多出来的那一份，就是它。",
                       "q":  [
                                 {
                                     "q":  "We need an \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e chair for the guest.",
@@ -21142,7 +21142,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "extremely \u003c extreme（最外的）+ -ly（一直走到最外面那头） → \"画面里雪中人缩在最冷处\" → 极其",
-                      "scene":  "extremely = 雪地里一个裹着厚围巾和长大衣的人站在结冰的喷泉旁，四周积雪和秃树，天色灰白，喷泉的石沿上挂着一层冰。",
+                      "scene":  "extremely = 裹着厚围巾站在结冰的喷泉旁，冷得连石头都挂上冰——程度顶到头，才用这个词。",
                       "q":  [
                                 {
                                     "q":  "It is \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e cold outside, so wear a coat.",
@@ -21371,7 +21371,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "factory \u003c fact（做）+ -ory（场所）（做东西的那间大屋） → \"画面里一排自行车在生产线上\" → 工厂",
-                      "scene":  "factory = 高大的厂房里工人蹲在一排自行车旁装配，头顶是钢架和长条大窗，地上散着轮圈和工具，光线从侧窗斜照进来。",
+                      "scene":  "factory = 高顶厂房里一排自行车正被手工装起来，地上散着轮圈和扳手——成批造东西的那栋大屋子，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e turns out a thousand bikes a day.",
@@ -21410,7 +21410,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fail \u003c 拉丁 fallere（失手、欺骗）（手滑了没抓住） → \"画面里蛋糕塌了人抱着头\" → 失败",
-                      "scene":  "fail = 厨房台面一片狼藉，一位女子双手抱头靠在台边，面前那只蛋糕中间塌了下去，旁边散着面粉袋和碗，光线从窗外照进来。",
+                      "scene":  "fail = 蛋糕在炉里塌成中间一个坑，她抱着头靠在台边——该成的事没成，这个结果就叫它。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the driving test twice.",
@@ -21449,7 +21449,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fair \u003c 古英语 fæger（明亮的、好看的）（看着端正、不偏） → \"画面里她端着大盘平均分食\" → 公平的",
-                      "scene":  "fair = 室内长桌旁，一位女士端着满满一大盘食物站在桌边给两个孩子分，孩子仰头看着盘子，窗边有绿植和挂灯。",
+                      "scene":  "fair = 一盘菜她挨个往两个孩子碗里分，谁也不少谁也不多——这样做就叫公平，不偏哪一边。",
                       "q":  [
                                 {
                                     "q":  "It is not \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to blame one person for the team.",
@@ -21527,7 +21527,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "false \u003c 拉丁 fallere（欺骗）（让人信错的） → \"画面里她望着窗外的雨\" → 假的",
-                      "scene":  "false = 窗边一位女子托腮坐着望向外面的雨，窗玻璃上挂着水痕，室内有绿植和台灯，整体色调偏灰蓝。",
+                      "scene":  "false = 窗上挂着雨痕，她托腮望着外面发愣，把猜的当成了真的——跟事实对不上的，就是它。",
                       "q":  [
                                 {
                                     "q":  "He gave a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e name to the police.",
@@ -21644,7 +21644,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fan（球迷）\u003c fanatic（狂热者）的缩略；另支 fan（风扇）\u003c 拉丁 vannus（簸箕）（狂热到每场都要到场的人） → \"画面里看台上挥围巾的那个\" → 粉丝",
-                      "scene":  "fan = 足球场看台上观众举手欢呼，前景一个戴红蓝条纹围巾的男人高举双手，场地上球员在远处奔跑，天上有云。",
+                      "scene":  "fan = 看台上那个裹红蓝条纹围巾、高举双手喊的人，主队进球他比谁都疯——死心塌地追一支队的，就是它。",
                       "q":  [
                                 {
                                     "q":  "I am a big \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of that band.",
@@ -21761,7 +21761,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fashion \u003c 拉丁 facere（做）→ factio（制作）（做出来的那个样子） → \"画面里店里试衣照镜\" → 时尚",
-                      "scene":  "fashion = 服装店里三位女士各自挑衣、照镜、比量，衣架上挂满外套和裙子，地上是暖色木地板，墙上有装饰画。",
+                      "scene":  "fashion = 试衣镜前挨个比、挨个换，衣架上挂满这一季刚上的款——大家眼下都这么穿，就叫它。",
                       "q":  [
                                 {
                                     "q":  "Short skirts came back into \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e this year.",
@@ -21956,7 +21956,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fear \u003c 古英语 fær（突然袭击）（突然扑上来的那种感觉） → \"画面里大人牵着孩子望洞口\" → 恐惧",
-                      "scene":  "fear = 山间一个黑洞洞的岩洞口，一位大人牵着小孩的手站在洞口向里望，两人背对镜头，四周是灰蓝岩壁和远处山影。",
+                      "scene":  "fear = 大人牵着孩子停在黑洞口，两人都没往里迈一步——知道里面有东西、脚却不敢动，就是它。",
                       "q":  [
                                 {
                                     "q":  "Many people have a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of speaking in public.",
@@ -21995,7 +21995,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "feed \u003c 古英语 fedan（喂养），与 food 同源（把吃的递到嘴边） → \"画面里男孩给猫狗倒食\" → 喂养",
-                      "scene":  "feed = 室内地毯上，一个男孩蹲着把袋里的食物倒进两只碗，一只猫和一只狗低头在吃，窗边有绿植和矮柜。",
+                      "scene":  "feed = 男孩蹲下来把袋里的食物分进两只碗，猫和狗埋着头吃——把吃的送到别人嘴边，就是它。",
                       "q":  [
                                 {
                                     "q":  "She \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es the cat twice a day.",
@@ -22151,7 +22151,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "female \u003c 拉丁 femella（femina 女人 的小称）（雌的那一方） → \"画面里母狮带着幼崽\" → 女性的",
-                      "scene":  "female = 大树荫下，一只母狮侧卧着，三只幼崽挤在旁边，远处一轮落日，草色枯黄，树影横在地上。",
+                      "scene":  "female = 树荫下那头母狮侧躺着，三只幼崽挤在它肚子边——能生育、带崽的那一性别，就用它。",
                       "q":  [
                                 {
                                     "q":  "The company hired more \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e engineers this year.",
@@ -22229,7 +22229,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "field \u003c 古英语 feld（开阔地）（围栏外那片平地） → \"画面里绿草地上羊群吃草\" → 田野",
-                      "scene":  "field = 起伏的绿色草地上，一群白色的羊散开吃草，远处有白墙红顶的农舍和成排的树，天边浮着薄云。",
+                      "scene":  "field = 起伏的草坡上羊群散开吃草，一直铺到远处的农舍——围起来种东西养东西的那一大片，就是它。",
                       "q":  [
                                 {
                                     "q":  "Cows were grazing in the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e behind the house.",
@@ -22268,7 +22268,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fight \u003c 古英语 feohtan（打斗）（手对上手的那一下） → \"画面里两人在垫上对打\" → 打斗",
-                      "scene":  "fight = 铺着蓝垫的场地上，两名穿白色道服的选手一攻一守姿势拉开，背景有教练和其他学员，墙上挂着太阳形装饰。",
+                      "scene":  "fight = 蓝垫上两个白道服的人一个进一个退，谁也不肯先松手——动手分高下的这一场，就是它。",
                       "q":  [
                                 {
                                     "q":  "The two boys were told not to \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e at school.",
@@ -22346,7 +22346,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "file \u003c 拉丁 filum（线）（按一根线串起来归档） → \"画面里她翻着打开的文件夹\" → 文件",
-                      "scene":  "file = 办公桌前，一位女士坐着翻看一份打开的文件夹，桌上摆着电脑和笔筒，窗外天色明亮，室内有绿植。",
+                      "scene":  "file = 她坐在桌前翻一本打开的资料夹，一页页按顺序过——归好档、随时能抽出来的那些纸，就是它。",
                       "q":  [
                                 {
                                     "q":  "Please keep the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in a safe place.",
@@ -22463,7 +22463,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "final \u003c 拉丁 finis（终点、界）（走到最后那一步） → \"画面里工人把箱子搬上推车\" → 最后的",
-                      "scene":  "final = 仓库里一名穿背带裤的工人弯腰把纸箱搬起放到推车上，身后堆着一摞纸箱，墙是米白色，头顶吊着一盏灯。",
+                      "scene":  "final = 仓库里他把最后一批箱子搬上推车，身后那摞已经清空——排到末尾、没有下一个的，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e decision rests with the manager.",
@@ -22658,7 +22658,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "finger \u003c 古英语 finger，与\"五\"同源（手上那五根之一） → \"画面里一只手伸向桃子\" → 手指",
-                      "scene":  "finger = 一只手从画面右下伸向枝头，指尖刚碰上一颗熟透的橙红色桃子，背景是蓝天和淡远山影，叶片在阳光下透亮。",
+                      "scene":  "finger = 一只手从画面外伸上去，用最前面那一小截碰了碰枝头的桃子——手上分岔出来的这五根，就是它。",
                       "q":  [
                                 {
                                     "q":  "She cut her \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e while chopping vegetables.",
@@ -22853,7 +22853,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fit 中古英语 fit（相配、恰好）（刚好卡进那个尺寸） → \"画面里她在镜前试外套\" → 合身",
-                      "scene":  "fit = 服装店的镜子前，一位女士抬手整理身上米色外套的衣领，身后衣架上挂着几件衣服，身旁站着一位店员。",
+                      "scene":  "fit = 她站在镜前抻了抻外套的领子，肩线正好落在肩上——衣服跟身子对得上，就说它。",
                       "q":  [
                                 {
                                     "q":  "These shoes do not \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e me; they are too tight.",
@@ -22892,7 +22892,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "fix \u003c 拉丁 fixus（固定住）（把它钉牢不再晃） → \"画面里他蹲着修自行车\" → 修理",
-                      "scene":  "fix = 户外树旁，一个人蹲着修一辆自行车，后轮被架起，旁边地上放着扳手和零件，远处是田野和低垂的太阳。",
+                      "scene":  "fix = 车后轮架起来，他蹲在树旁把松掉的零件一件件装回去——让坏了的东西重新能用，就是它。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed the broken chair in ten minutes.",
@@ -22931,7 +22931,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "flag 中古英语 flagge（飘动的布）（挂起来让人看见的那块布） → \"画面里旗杆上大旗迎风\" → 旗帜",
-                      "scene":  "flag = 一根高旗杆立在空地上，一面蓝白红横条纹的大旗迎风展开，背景是低矮建筑和晴空，旗面被风吹得鼓起。",
+                      "scene":  "flag = 一根高杆上那面蓝白红横条的布被风吹得鼓起来，远处一眼就认出是谁——挂上杆代表一方的，就是它。",
                       "q":  [
                                 {
                                     "q":  "The national \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e flies above the school gate.",
@@ -23048,7 +23048,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "flight \u003c 古英语 flyht（飞）\u003c fleogan（飞）（离地飞出去那一段） → \"画面里机舱里整理行李架\" → 航班",
-                      "scene":  "flight = 机舱过道里，空乘站在座位上方举手整理头顶的行李架，几排乘客坐着，舱内有一排圆形舷窗和暖色灯光。",
+                      "scene":  "flight = 舱里空乘正抬手把行李架推严实，一排舷窗外全是云——从一地飞到另一地这一趟，就是它。",
                       "q":  [
                                 {
                                     "q":  "My \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e leaves at seven tomorrow morning.",
@@ -23165,7 +23165,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "flu \u003c influenza 的缩略，源自意大利语 influenza（影响）（天上星象落下来带来的那种病） → \"画面里病人卧床有人递纸巾\" → 流感",
-                      "scene":  "flu = 卧室床上一个人裹着被子躺着，一位女士坐在床边递过一张纸巾，床脚趴着一只黑猫，床头柜上放着水杯。",
+                      "scene":  "flu = 床上的人裹紧被子，床边递来一张纸巾，水杯搁在床头柜上——秋冬一来就成片倒下的那种病，就是它。",
                       "q":  [
                                 {
                                     "q":  "I caught the \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and stayed home for a week.",
@@ -23438,7 +23438,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "foreign \u003c 拉丁 foris（门外）（门外那片地方） → \"画面里候机厅里那只开着的箱子\" → 外国的",
-                      "scene":  "foreign = 机场候机区，一名男子坐在椅子上，身旁一只打开的行李箱，落地窗外停着一架飞机，天光很亮，远处有山影。",
+                      "scene":  "foreign = 候机区里他守着一只敞开的行李箱，窗外停着要飞出去的那架——不属于本国、要过海关才到的地方，用它。",
                       "q":  [
                                 {
                                     "q":  "Learning a \u003cspan class=\"first-letter\"\u003ef\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e language takes years of practice.",
