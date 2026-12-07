@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 18:14:22",
+    "generated":  "2026-12-07 18:19:43",
     "words":  [
                   {
                       "word":  "abandon",
@@ -57343,7 +57343,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "theatre \u003c 希腊语 theatron（看的地方）（围起来专供人看戏的场地） → \"演戏的建筑与戏剧本身\" → 剧院",
-                      "scene":  "theatre = 红绒幕布拉开，一对男女演员在灯下相拥起舞，台下坐满一排排观众——专门让人坐着看戏的地方。",
+                      "scene":  "theatre = 红绒幕布拉开，台上几个演员穿着戏服一人一句地唱，台下坐满一排排观众——专门让人坐着看戏的地方。",
                       "q":  [
                                 {
                                     "q":  "We went to the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e last Saturday.",
@@ -57460,7 +57460,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "thick \u003c 古英语 thicce（密实）（两个面之间隔着一段距离） → \"厚、粗、浓都用它\" → 厚的",
-                      "scene":  "thick = 她把一床鼓鼓的羽绒被掀起来搭到床垫上，被子堆得老高——上下两层之间隔着一大段距离。",
+                      "scene":  "thick = 她把那床橘红的绗缝被掀起来翻到一边，厚厚一层压在被单上——上下两层之间隔着一大段距离。",
                       "q":  [
                                 {
                                     "q":  "The ice is ten centimetres \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -57499,7 +57499,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "thief \u003c 古英语 theof（偷的人）（伸手拿别人东西的那个人） → \"专指偷，不指抢\" → 小偷",
-                      "scene":  "thief = 集市上他侧着身回头张望，一只手悄悄伸向旁边摊位，卖菜的女人还在低头——趁人不注意拿东西的人。",
+                      "scene":  "thief = 集市上他侧过身回头张望，一只手正摸向旁边女人挎着的篮子，她还望着摊上——趁人不注意拿东西的人。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e was caught near the market.",
@@ -57538,7 +57538,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "thin \u003c 古英语 thynne（细）（两面贴得很近，没什么肉） → \"薄、细、瘦都一个词\" → 薄的",
-                      "scene":  "thin = 她举起一片切得透光的黄瓜对着窗光看，另一只手按着砧板上那根整瓜——薄得几乎透明的那个状态。",
+                      "scene":  "thin = 她举起一片切得透光的黄瓜片对着窗光看，另一只手还攥着那根没切完的整瓜——薄得几乎透明的那个状态。",
                       "q":  [
                                 {
                                     "q":  "Cut the meat into \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e slices.",
@@ -57694,7 +57694,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "thought = think 的名词与过去式（脑子里转着的那句话） → \"具体念头可数，思考不可数\" → 想法",
-                      "scene":  "thought = 她站在蓝门前，手搭在门把上没推，头顶浮出一个气泡，里面是一只钟和一轮太阳——脑子里正转着的那件事。",
+                      "scene":  "thought = 她站在蓝门前，一只手抵着下巴没敲门，头顶浮出一个气泡，里面是一只钟——脑子里正转着的那件事。",
                       "q":  [
                                 {
                                     "q":  "Give it some \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before you decide.",
@@ -57889,7 +57889,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tidy \u003c 中古英语 tidy（适时）（每样东西都回到自己位置） → \"不只干净，还摆得整齐\" → 整洁的",
-                      "scene":  "tidy = 床铺得平平整整，被子叠好压在床尾，草编篮并排摆在床脚，墙上的画都挂得端端正正——东西各在各的位置。",
+                      "scene":  "tidy = 被子铺得平平整整，两只草编筐并排摆在床脚，墙上的画挂得端端正正——东西各在各的位置。",
                       "q":  [
                                 {
                                     "q":  "Please \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up your room before dinner.",
@@ -58084,7 +58084,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "timetable = time（时间）+ table（表）（一张列着几点做什么的表格） → \"课程表、列车时刻表都算\" → 时间表",
-                      "scene":  "timetable = 小女孩踮脚站在课表墙前，把一张卡片贴进格子里，旁边挂钟指着上课的点——一天几节课全写在这上面。",
+                      "scene":  "timetable = 小女孩踮脚站在课表墙前，指着格子里的卡片，旁边挂钟指着上课的点——一天几节课全写在这里。",
                       "q":  [
                                 {
                                     "q":  "Check the train \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e before you leave.",
@@ -58162,7 +58162,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tip \u003c 中古英语 tip（尖端）（东西最末的那一点） → \"从「尖」引申出窍门和小费\" → 窍门",
-                      "scene":  "tip = 两人蹲在菜畦边，戴草帽的男人弯下腰指着菜根旁的土，女人跟着低头看——过来人顺口给的那条小办法。",
+                      "scene":  "tip = 两人蹲在番茄架旁，戴草帽的男人捏着藤蔓往竹竿上绑，女人也低头弄自己那株——过来人顺手教的一条办法。",
                       "q":  [
                                 {
                                     "q":  "Here is a \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for learning new words.",
@@ -58318,7 +58318,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "toe \u003c 古英语 ta（脚趾）（脚掌最前那五根） → \"手指是 finger，脚趾才是 toe\" → 脚趾",
-                      "scene":  "toe = 她坐在沙滩上伸直两条腿，低头用指尖捏住自己的小脚趾，黄帽歪在脑后——脚最前头那一截。",
+                      "scene":  "toe = 她坐在沙滩上把一条腿屈起来，低头张开脚趾看自己的脚，草帽戴在头上——脚最前头那一截。",
                       "q":  [
                                 {
                                     "q":  "I hurt my \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e against the table leg.",
@@ -58474,7 +58474,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tool \u003c 古英语 tol（器具）（手里拿的、干活用的家伙） → \"引申为达成目的的手段\" → 工具",
-                      "scene":  "tool = 他弯腰在院里修那把旧椅子，地上摊开锤子、卷尺和螺丝刀——干活时拿在手里使劲的那件家伙。",
+                      "scene":  "tool = 他跪在垫子上修那把旧木椅，手里握着螺丝刀，地上摊着锤子和钳子——干活时拿在手里使劲的那件家伙。",
                       "q":  [
                                 {
                                     "q":  "Put the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es back in the box.",
@@ -58669,7 +58669,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "topic \u003c 希腊语 topos（地方）（大家围着说话的那个点） → \"讨论、写作、研究的主题\" → 话题",
-                      "scene":  "topic = 一圈孩子围着圆桌坐，中间摊着一张地图，扎马尾的女孩伸手指着图上某处——一群人正围着说的那件事。",
+                      "scene":  "topic = 一圈孩子围着圆桌坐，桌上摆着一座火山模型，一个女孩摊开手讲给大家听——一群人正围着说的那件事。",
                       "q":  [
                                 {
                                     "q":  "Let us change the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and talk about music.",
@@ -58747,7 +58747,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "touch \u003c 古法语 tochier（碰）（手指碰上东西那一下） → \"碰得深了就叫感动\" → 触摸",
-                      "scene":  "touch = 她蹲在草地上，慢慢把手伸向那只白兔，指尖刚要碰到背毛，兔子没有跑——手指碰上东西的那一下。",
+                      "scene":  "touch = 她蹲在草地上，慢慢把手伸向那只棕色的兔子，指尖落在背上，兔子眯着眼没跑——手指碰上东西的那一下。",
                       "q":  [
                                 {
                                     "q":  "Do not \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e the paintings in the museum.",
@@ -58786,7 +58786,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tour \u003c 拉丁语 tornus（转一圈）（绕一圈把地方看遍） → \"多站巡游也叫 tour\" → 游览",
-                      "scene":  "tour = 一群人跟着戴帽子的向导穿过花园，向导抬手指向远处的拱廊，队伍边走边抬头看——有人带着绕一圈看个遍。",
+                      "scene":  "tour = 一群人跟着前面那个女向导往前走，她抬手朝城堡的拱廊指了指，队伍边听边抬头——有人带着绕一圈看个遍。",
                       "q":  [
                                 {
                                     "q":  "We took a guided \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of the old town.",
@@ -58825,7 +58825,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tourist = tour（游览）+ ist（人）（专门出来逛的那种人） → \"背包到处看的那个人\" → 游客",
-                      "scene":  "tourist = 他背着大包站在山崖边，抬手遮着太阳望向对岸那座城堡，山脚下是蓝绿的湖——专门跑来看风景的那个人。",
+                      "scene":  "tourist = 他背着绿包站在岩石上，举起相机对着对岸那座城堡，山脚下是蓝绿的湖——专门跑来看风景的那个人。",
                       "q":  [
                                 {
                                     "q":  "Thousands of \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es visit the lake every year.",
@@ -59020,7 +59020,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "traditional = tradition（传统）+ al（一辈辈传下来的做法） → \"照老法子来，不一定落后\" → 传统的",
-                      "scene":  "traditional = 老奶奶和小女孩戴着花头巾坐在草席上，手飞快地把竹条编成篮子——一代代传下来的那套做法。",
+                      "scene":  "traditional = 老奶奶和小女孩坐在草席上，手飞快地把草秆编进篮子里，身边摆着几只编好的——一代代传下来的那套做法。",
                       "q":  [
                                 {
                                     "q":  "They still cook \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e food at festivals.",
@@ -59137,7 +59137,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "training = train（训练）+ ing（反复练到会做） → \"技能培训和体能训练都算\" → 培训",
-                      "scene":  "training = 厨房案台前两人系着围裙，男人把面团按扁示范，女人跟着学——跟着别人反复练到会。",
+                      "scene":  "training = 两人都系着围裙坐在陶轮前，男人的手正把泥坯往上提，女人跟着学——跟着别人反复练到会。",
                       "q":  [
                                 {
                                     "q":  "All new staff receive two weeks of \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -59176,7 +59176,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "tram \u003c 中古荷兰语 trame（横梁）（车底卡在两根钢轨上的那辆） → \"只在轨道上跑的公交\" → 有轨电车",
-                      "scene":  "tram = 一辆红皮有轨电车贴着地面那道钢轨滑过来，街上的人让到一边——沿着轨道跑、不用方向盘的公交车。",
+                      "scene":  "tram = 一辆红皮有轨电车贴着钢轨停住，乘客抬脚往门口上，电线在头顶——沿着轨道跑、不用方向盘的公交车。",
                       "q":  [
                                 {
                                     "q":  "Let us take the \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to the museum.",
@@ -59488,7 +59488,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "trouble \u003c 拉丁语 turbidus（混乱）（水搅浑了那种状态） → \"麻烦、故障、费心都算\" → 麻烦",
-                      "scene":  "trouble = 他蹲在坡上对着那辆自行车发愁，链条挂下来了，一手沾着油，眉头皱着——事情出了岔、一时弄不顺。",
+                      "scene":  "trouble = 她蹲在坡上对着那辆自行车发愁，链条脱了下来，一手沾着油，眉头皱着——事情出了岔、一时弄不顺。",
                       "q":  [
                                 {
                                     "q":  "I had \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e finding your house.",
@@ -59761,7 +59761,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "type \u003c 希腊语 typos（印痕）（同一类东西留下的同一个印） → \"种类，也指敲键盘打字\" → 类型",
-                      "scene":  "type = 她把刚出炉的一盘面包端到台面上，身后架子上还摆着七八种不同样子的——同一类东西里分出来的那种。",
+                      "scene":  "type = 她把手里那个刚出炉的圆面包摆到台面上，旁边几只筐里装着好几种不同的面包——同一类里分出来的那种。",
                       "q":  [
                                 {
                                     "q":  "What \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of music do you like?",
@@ -59839,7 +59839,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "ugly \u003c 古诺斯语 uggligr（可怕的）（看第一眼就想避开） → \"难看，也指局面难看\" → 丑陋的",
-                      "scene":  "ugly = 那间小屋墙皮一块块剥落，门框歪着，屋顶缺了几片瓦，门前野草快齐膝——看着就让人不想多看两眼。",
+                      "scene":  "ugly = 那间小屋的白墙皮一块块剥落，蓝门掉漆，墙根下长着野花，屋檐锈了一条——旧得让人不想多看两眼。",
                       "q":  [
                                 {
                                     "q":  "The new building looks quite \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -60112,7 +60112,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "unhappy = un（不）+ happy（快乐）（心里那块堵着） → \"不开心，也表示不满意\" → 不快乐的",
-                      "scene":  "unhappy = 她抱着膝盖坐在窗边的篮子上，脸贴着手背看窗外的雨，半天不动——心里堵着一块、笑不出来。",
+                      "scene":  "unhappy = 她坐在窗边的长凳上，一只手托着腮看窗外的雨，身边放着野餐篮——心里堵着一块、笑不出来。",
                       "q":  [
                                 {
                                     "q":  "She looked \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after the exam.",
@@ -60542,7 +60542,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "user = use（用）+ er（人）（手上正在用它的那个人） → \"账户、道路、软件都能接\" → 使用者",
-                      "scene":  "user = 她坐在书桌前敲笔记本，一盏吊灯垂下来照着桌面，猫在桌下蜷着——正在用这件东西的那个人。",
+                      "scene":  "user = 她坐在桌前用平板，一盏吊灯垂下来照着桌面，猫在脚边的垫子上趴着——正在用这件东西的那个人。",
                       "q":  [
                                 {
                                     "q":  "Every \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e needs a password.",
@@ -60581,7 +60581,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "usual \u003c 拉丁语 usus（使用、习惯）（每次都是这一套） → \"照旧、不出意外\" → 通常的",
-                      "scene":  "usual = 靠窗那个座位上，他照例摊开报纸，女服务员端着盘子过来点头，狗在桌下趴着——每次都这样、不出意外。",
+                      "scene":  "usual = 靠窗那张桌子旁，他手撑着下巴坐着，女服务员弯身给他上咖啡，狗趴在椅子边——每次都这样、不出意外。",
                       "q":  [
                                 {
                                     "q":  "He arrived late, as \u003cspan class=\"first-letter\"\u003eu\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -60620,7 +60620,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "vacation \u003c 拉丁语 vacare（空着）（时间空出来不用干活） → \"美式说假期，英式说 holiday\" → 假期",
-                      "scene":  "vacation = 湖边的草地上支起一顶黄帐篷，爸爸带着孩子在水边钓鱼，妈妈在收拾东西——不用上班上学的那段日子。",
+                      "scene":  "vacation = 湖边支着一顶黄帐篷，一家人搬了椅子坐在水边看山，狗趴在旁边——不用上班上学的那段日子。",
                       "q":  [
                                 {
                                     "q":  "They are on \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in the south.",
@@ -60815,7 +60815,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "vase \u003c 拉丁语 vas（容器）（肚子空着、口收得小） → \"专用来插花的那只\" → 花瓶",
-                      "scene":  "vase = 窗台上那只玻璃瓶里插着几支橙色郁金香，日头斜着打进来，瓶身在桌面映出一小片光——专用来插花的容器。",
+                      "scene":  "vase = 木桌上那只玻璃瓶里插着几支橙色郁金香，日光斜着穿窗进来，瓶身在桌面投出一片亮——专用来插花的容器。",
                       "q":  [
                                 {
                                     "q":  "Put the flowers in the \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, please.",
@@ -61166,7 +61166,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "visitor = visit（访问）+ or（人）（进门来看人或看地方的那位） → \"参观者、访客、游客都算\" → 访客",
-                      "scene":  "visitor = 长廊尽头那扇门开着，她提着包一步步走进来，穿深色西装的男子侧身引路——来看人或看地方的这位。",
+                      "scene":  "visitor = 长廊尽头那扇门开着，她提着包一步步走进来，穿深色套装的人侧身给她引路——来看人或看地方的这位。",
                       "q":  [
                                 {
                                     "q":  "The museum gets many \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es every day.",
@@ -61205,7 +61205,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "vocabulary \u003c 拉丁语 vocabularium（词表）（脑子里那一整架词） → \"单个叫 word，总量才叫它\" → 词汇",
-                      "scene":  "vocabulary = 女孩侧过脸，头发那一块变成了一整架书架，一层层塞满书脊——一个人脑子里存着的那些词。",
+                      "scene":  "vocabulary = 女孩侧过脸，头顶像盒子一样翻开，里面一格一格装着书、动物和地球仪——一个人脑子里存着的那些词。",
                       "q":  [
                                 {
                                     "q":  "Reading is the best way to build \u003cspan class=\"first-letter\"\u003ev\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -61712,7 +61712,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "war \u003c 古高地德语 werra（混乱）（两边拿武器对着打） → \"引申为长期对抗\" → 战争",
-                      "scene":  "war = 山谷里拉起一道防线，坡上支着帐篷，天边几架飞机排成一行压过来——两边拿枪对着打的那些年。",
+                      "scene":  "war = 山谷两边各占一道山脊，顶上插着旗、架着火炮，中间一条河分开——两边拿枪对着打的那些年。",
                       "q":  [
                                 {
                                     "q":  "The country was at \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e for eight years.",
@@ -62063,7 +62063,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "weak \u003c 古诺斯语 veikr（软）（身上使不出那股劲） → \"力气、证据、信号都能弱\" → 虚弱的",
-                      "scene":  "weak = 他缩在沙发一角，毯子拉到下巴，女人端着水杯俯身看他，狗趴在脚边——身上使不出劲的那个状态。",
+                      "scene":  "weak = 她歪在沙发上扶着额头，男人坐在旁边给她倒水，猫在脚边的地毯上睡——身上使不出劲的那个状态。",
                       "q":  [
                                 {
                                     "q":  "He felt \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e after the long walk.",
@@ -62648,7 +62648,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "wheel \u003c 古英语 hweol（轮）（撑着车往前滚的那个圆） → \"方向盘也叫 the wheel\" → 轮子",
-                      "scene":  "wheel = 他把卸下来的那只车轮举到眼前对着光转，辐条一根根扫过去，车架还架在旁边——撑着车往前滚的那个圆。",
+                      "scene":  "wheel = 他一手把卸下来的车轮举到胸前，另一手扶着胎面看，车架还架在旁边——撑着车往前滚的那个圆。",
                       "q":  [
                                 {
                                     "q":  "One \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of my bike is broken.",
@@ -63506,7 +63506,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "worry \u003c 古英语 wyrgan（掐住）（心里被一件事掐着） → \"担心，也指使人担心\" → 担心",
-                      "scene":  "worry = 她一只手撑着下巴，眉毛皱起来，眼睛盯着窗玻璃外面，桌上摊着几页纸没看——心里反复想那件没把握的事。",
+                      "scene":  "worry = 她一只手撑着下巴，眉毛皱着，眼睛盯着窗玻璃外面，院墙上一只黑猫走过——心里反复想那件没把握的事。",
                       "q":  [
                                 {
                                     "q":  "Do not \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e about the test.",
@@ -63818,7 +63818,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "yard \u003c 古英语 geard（围场）（房子前面围出来那块） → \"也是长度单位「码」\" → 院子",
-                      "scene":  "yard = 房子门前的草地上，一个小孩正追着球踢，篱笆围起一圈，边上种着灌木和花——房子前面围出来的那块空地。",
+                      "scene":  "yard = 房子门前的空地上，一个小孩正抬脚踢球，木质围栏圈起一圈，墙根摆着花盆——房子前面围出来的那块地。",
                       "q":  [
                                 {
                                     "q":  "The children are playing in the \u003cspan class=\"first-letter\"\u003ey\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
