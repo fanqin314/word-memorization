@@ -41,7 +41,7 @@
 
 ## 发音与音频（2026-12-07 补）
 - `card-base.js` 早已实现**真人音频优先 + TTS 回落**：先请求 `mobile/audio/<word小写>.mp3`，404 或播放失败才走 `speechSynthesis`（en-US / rate .85），并置 `speechMiss` 下次直接 TTS。**卡片零改动即生效**——1176 张卡全引同一个 card-base.js，丢文件进目录即可，以后 build 的新卡自动继承。
-- 批量补音频：`python .tmp/dl_audio.py [--acc us|uk] [--limit N]`。源 `https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/<acc>/<id>.mp3`，raw 直连**不需要 token**，8 并发 1100 个约 2 分钟；只写 `mobile/audio/`，不碰卡片。脚本会跳过已存在文件，要覆盖先手动删。
+- **发音已全自动，不用额外一步**：`build.js` 收尾会自动调 `cards/_gen/audio.js`，只给本次 build 的词补 mp3（已有则跳过）。断网/超时 45s 上限后放弃、不阻塞 build。手动全库补：`node cards/_gen/audio.js`（1170 词约 3s，全是本地 stat 跳过）。源 `raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/us/<w>.mp3`，raw 直连**不需要 token**；只写 `mobile/audio/`，不碰卡片。
 - 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。1155/1170 词有真人音（98.7%），9.2 MB，平均 8.1 KB/词。
 - **15 个词 atlas 未收录**（anticipate/correlate/dilemma/emphasize/ephemeral/gregarious/judicious/kinetic/lucid/persist/reflect/suspend/sustain/ubiquitous/xenophobia），请求 404 自动回落 TTS，属正常行为，别去"修"。
 - `mobile/sw.js` 的 `cacheFirst` 只缓存 `ok`/`opaque` 响应，404 不进缓存，补音频后不用升 CACHE 版本号。
