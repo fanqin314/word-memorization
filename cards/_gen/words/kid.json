@@ -1,0 +1,210 @@
+{
+  "word": "kid",
+  "ipaUK": "kɪd",
+  "ipaUS": "kɪd",
+  "pos": "n. · v.",
+  "gloss": "小孩 · 开玩笑",
+  "skin": {
+    "name": "小孩",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "kid < 古诺斯 kið（小山羊）",
+    "origin": "小羊羔，后来指小孩",
+    "sense": "个头只到大人腰的那些"
+  },
+  "scene": {
+    "main": "溪水边两个孩子蹲下玩水，袖口全湿了也没停手——还没长大、个头只到大人腰的那些，就是它",
+    "sub": "口语里比 child 更常见",
+    "template": "kid",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "小孩"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "n.",
+      "w": "childhood",
+      "p": "/ˈtʃaɪldhʊd/",
+      "m": "童年"
+    },
+    {
+      "pos": "n.",
+      "w": "baby",
+      "p": "/ˈbeɪbi/",
+      "m": "婴儿"
+    },
+    {
+      "pos": "v.",
+      "w": "kid",
+      "p": "/kɪd/",
+      "m": "开玩笑"
+    },
+    {
+      "pos": "n.",
+      "w": "teenager",
+      "p": "/ˈtiːneɪdʒə/",
+      "m": "青少年"
+    },
+    {
+      "pos": "n.",
+      "w": "school kid",
+      "p": "/skuːl kɪd/",
+      "m": "学生娃"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a little kid",
+      "meaning": "小孩子"
+    },
+    {
+      "pattern": "kids of my age",
+      "meaning": "和我同龄的孩子"
+    },
+    {
+      "pattern": "just kidding",
+      "meaning": "开玩笑的"
+    },
+    {
+      "pattern": "kid somebody",
+      "meaning": "逗某人"
+    },
+    {
+      "pattern": "school kids",
+      "meaning": "上学的孩子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}}s were playing by the river all afternoon.",
+      "cn": "孩子们在河边玩了一下午。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I was only {{w}}ding, so do not take it seriously.",
+      "cn": "我只是开玩笑，别当真。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Every {{w}} in the class got a small gift.",
+      "cn": "班上每个孩子都得到一份小礼物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is still a {{w}} and knows nothing about money.",
+      "cn": "他还是个孩子，完全不懂钱的事。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "kid 偏口语",
+      "text": "正式文章里用 child。",
+      "wrong": "the kid 在论文里指儿童",
+      "right": "the child 在论文里更合适"
+    },
+    {
+      "tip": "kid 也能作动词",
+      "text": "意思是\"开玩笑\"。",
+      "wrong": "kid 只指小孩",
+      "right": "You are kidding 是开玩笑"
+    },
+    {
+      "tip": "复数 kids 直接加 s",
+      "text": "不是 kiddes。",
+      "wrong": "kiddes",
+      "right": "kids"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kid",
+        "小孩（口语）",
+        "a little kid"
+      ],
+      [
+        "child",
+        "孩子（正式）",
+        "a child of six"
+      ],
+      [
+        "baby",
+        "婴儿",
+        "a sleeping baby"
+      ],
+      [
+        "teenager",
+        "青少年",
+        "a shy teenager"
+      ],
+      [
+        "boy",
+        "男孩",
+        "a tall boy"
+      ]
+    ],
+    "chant": "口语 kid，正式 child，吃奶的 baby，十几岁 teenager。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___s were playing by the river all afternoon.",
+      "answer": "kid",
+      "hint": "小孩"
+    },
+    {
+      "sentence": "I was only ___ding, do not take it seriously.",
+      "answer": "kid",
+      "hint": "开玩笑"
+    },
+    {
+      "sentence": "Every ___ in the class got a small gift.",
+      "answer": "kid",
+      "hint": "孩子"
+    },
+    {
+      "sentence": "He is still a ___ and knows nothing about money.",
+      "answer": "kid",
+      "hint": "孩子"
+    },
+    {
+      "sentence": "The ___s ran to the bus as soon as school was over.",
+      "answer": "kid",
+      "hint": "孩子"
+    }
+  ],
+  "review": [
+    "复述溪边玩水的画面",
+    "书面用 child，口语用 kid",
+    "kid 还表开玩笑",
+    "复数 kids"
+  ],
+  "writeSample": "The {{w}}s were playing by the river all afternoon."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "leather",
+  "ipaUK": "ˈleðə",
+  "ipaUS": "ˈleðər",
+  "pos": "n.",
+  "gloss": "皮革",
+  "skin": {
+    "name": "皮革",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "leather < 古英语 leþer（皮）",
+    "origin": "从兽皮硝出来的材料",
+    "sense": "能做鞋包的那种厚皮"
+  },
+  "scene": {
+    "main": "作坊里她手里捏着一块厚实的棕色皮子，旁边摆着做好的包和锥子——从兽皮硝出来、能缝成鞋包的，就是它",
+    "sub": "真皮才叫 leather",
+    "template": "leather",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "leather",
+      "p": "/ˈleðə/",
+      "m": "皮革"
+    },
+    {
+      "pos": "adj.",
+      "w": "leathery",
+      "p": "/ˈleðəri/",
+      "m": "皮革似的"
+    },
+    {
+      "pos": "n.",
+      "w": "skin",
+      "p": "/skɪn/",
+      "m": "皮肤"
+    },
+    {
+      "pos": "n.",
+      "w": "fur",
+      "p": "/fɜː/",
+      "m": "毛皮"
+    },
+    {
+      "pos": "n.",
+      "w": "wool",
+      "p": "/wʊl/",
+      "m": "羊毛"
+    },
+    {
+      "pos": "n.",
+      "w": "cloth",
+      "p": "/klɒθ/",
+      "m": "布料"
+    },
+    {
+      "pos": "n.",
+      "w": "hide",
+      "p": "/haɪd/",
+      "m": "兽皮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a leather bag",
+      "meaning": "皮包"
+    },
+    {
+      "pattern": "leather shoes",
+      "meaning": "皮鞋"
+    },
+    {
+      "pattern": "genuine leather",
+      "meaning": "真皮"
+    },
+    {
+      "pattern": "a leather jacket",
+      "meaning": "皮夹克"
+    },
+    {
+      "pattern": "leather goods",
+      "meaning": "皮具"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She bought a {{w}} bag that lasted ten years.",
+      "cn": "她买的皮包用了十年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}} shoes need polishing once a month.",
+      "cn": "这双皮鞋每月要擦一次。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sofa is covered in soft brown {{w}}.",
+      "cn": "沙发表面是柔软的棕色皮革。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Real {{w}} smells different from plastic.",
+      "cn": "真皮的味道和塑料不一样。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "leather 不可数",
+      "text": "说 a leather bag，不说 a leather。",
+      "wrong": "a leather 表一张皮",
+      "right": "a piece of leather"
+    },
+    {
+      "tip": "真皮是 genuine leather",
+      "text": "标签上常见这个词。",
+      "wrong": "false leather 表真皮",
+      "right": "genuine leather"
+    },
+    {
+      "tip": "皮革是材料，皮是皮肤",
+      "text": "人皮说 skin。",
+      "wrong": "his leather 表他的皮肤",
+      "right": "his skin"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "leather",
+        "皮革（加工过）",
+        "a leather bag"
+      ],
+      [
+        "skin",
+        "皮肤",
+        "soft skin"
+      ],
+      [
+        "fur",
+        "毛皮",
+        "a fur coat"
+      ],
+      [
+        "wool",
+        "羊毛",
+        "a wool sweater"
+      ],
+      [
+        "cloth",
+        "布料",
+        "a cloth bag"
+      ]
+    ],
+    "chant": "加工的皮 leather，人或动物的皮 skin，带毛的是 fur。"
+  },
+  "fills": [
+    {
+      "sentence": "She bought a ___ bag that lasted ten years.",
+      "answer": "leather",
+      "hint": "皮"
+    },
+    {
+      "sentence": "These ___ shoes need polishing once a month.",
+      "answer": "leather",
+      "hint": "皮"
+    },
+    {
+      "sentence": "The sofa is covered in soft brown ___.",
+      "answer": "leather",
+      "hint": "皮革"
+    },
+    {
+      "sentence": "Real ___ smells different from plastic.",
+      "answer": "leather",
+      "hint": "真皮"
+    },
+    {
+      "sentence": "The workshop makes small ___ goods by hand.",
+      "answer": "leather",
+      "hint": "皮革"
+    }
+  ],
+  "review": [
+    "复述捏着棕色皮子的画面",
+    "不可数",
+    "genuine leather 真皮",
+    "皮是 skin，加工后叫 leather"
+  ],
+  "writeSample": "She bought a {{w}} bag that lasted ten years."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "notice",
+  "ipaUK": "ˈnəʊtɪs",
+  "ipaUS": "ˈnoʊtɪs",
+  "pos": "v. · n.",
+  "gloss": "注意到 · 通知",
+  "skin": {
+    "name": "注意到",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "notice < 拉丁 notitia（知晓）",
+    "origin": "眼睛被勾住那一下",
+    "sense": "看见并记住了"
+  },
+  "scene": {
+    "main": "女孩趴在窗台上，忽然盯住树枝上那只鸟，鸟也回过头来看她——眼睛被什么勾住的那一下，就是它",
+    "sub": "notice sb do / doing",
+    "template": "notice",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "notice",
+      "p": "/ˈnəʊtɪs/",
+      "m": "注意到"
+    },
+    {
+      "pos": "adj.",
+      "w": "noticeable",
+      "p": "/ˈnəʊtɪsəbl/",
+      "m": "明显的"
+    },
+    {
+      "pos": "n.",
+      "w": "note",
+      "p": "/nəʊt/",
+      "m": "便条；记录"
+    },
+    {
+      "pos": "v.",
+      "w": "observe",
+      "p": "/əbˈzɜːv/",
+      "m": "观察"
+    },
+    {
+      "pos": "v.",
+      "w": "spot",
+      "p": "/spɒt/",
+      "m": "发现"
+    },
+    {
+      "pos": "v.",
+      "w": "ignore",
+      "p": "/ɪɡˈnɔː/",
+      "m": "无视"
+    },
+    {
+      "pos": "n.",
+      "w": "attention",
+      "p": "/əˈtenʃn/",
+      "m": "注意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "notice somebody do",
+      "meaning": "注意到某人做"
+    },
+    {
+      "pattern": "take no notice of",
+      "meaning": "不理睬"
+    },
+    {
+      "pattern": "a notice board",
+      "meaning": "公告板"
+    },
+    {
+      "pattern": "at short notice",
+      "meaning": "临时通知"
+    },
+    {
+      "pattern": "give notice",
+      "meaning": "提出辞呈"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}}d a bird on the branch outside.",
+      "cn": "我注意到窗外树枝上有只鸟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She did not {{w}} that her bag was open.",
+      "cn": "她没注意到包开着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He took no {{w}} of my advice.",
+      "cn": "他根本没理我的建议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The meeting was called at short {{w}}.",
+      "cn": "会议是临时通知的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "notice sb do / doing 都行",
+      "text": "含义略有差别。",
+      "wrong": "notice sb to do",
+      "right": "notice sb do"
+    },
+    {
+      "tip": "notice 主要表\"注意到\"",
+      "text": "通知多用 inform。",
+      "wrong": "notice 表通知",
+      "right": "inform"
+    },
+    {
+      "tip": "notice 也可作名词",
+      "text": "指墙上的公告。",
+      "wrong": "notice 只作动词",
+      "right": "两者都能"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "notice",
+        "注意到",
+        "notice a change"
+      ],
+      [
+        "note",
+        "记下",
+        "note the date"
+      ],
+      [
+        "observe",
+        "观察",
+        "observe the sky"
+      ],
+      [
+        "spot",
+        "发现",
+        "spot a mistake"
+      ],
+      [
+        "ignore",
+        "无视",
+        "ignore the call"
+      ]
+    ],
+    "chant": "注意到 notice，记下 note，观察 observe，发现 spot。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___d a bird on the branch outside.",
+      "answer": "notice",
+      "hint": "注意到"
+    },
+    {
+      "sentence": "She did not ___ that her bag was open.",
+      "answer": "notice",
+      "hint": "注意"
+    },
+    {
+      "sentence": "He took no ___ of my advice.",
+      "answer": "notice",
+      "hint": "理会"
+    },
+    {
+      "sentence": "The meeting was called at short ___.",
+      "answer": "notice",
+      "hint": "通知"
+    },
+    {
+      "sentence": "I did not ___ the sign until it was too late.",
+      "answer": "notice",
+      "hint": "看到"
+    }
+  ],
+  "review": [
+    "复述窗台看鸟的画面",
+    "notice sb do / doing",
+    "表\"注意到\"不是通知",
+    "at short notice"
+  ],
+  "writeSample": "I {{w}}d a bird on the branch outside."
+}

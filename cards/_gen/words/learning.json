@@ -1,0 +1,210 @@
+{
+  "word": "learning",
+  "ipaUK": "ˈlɜːnɪŋ",
+  "ipaUS": "ˈlɜːrnɪŋ",
+  "pos": "n.",
+  "gloss": "学习 · 学识",
+  "skin": {
+    "name": "学习；学识",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "learning < learn（学会）+ -ing",
+    "origin": "学会这件事的过程",
+    "sense": "把不会的一点点变成会的"
+  },
+  "scene": {
+    "main": "大人和孩子并排坐着，一张纸在两人手里翻来折去，台灯亮着——把不会的一点点变成会的，就是它",
+    "sub": "不可数，learn 的名词",
+    "template": "learning",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "learning",
+      "p": "/ˈlɜːnɪŋ/",
+      "m": "学习"
+    },
+    {
+      "pos": "v.",
+      "w": "learn",
+      "p": "/lɜːn/",
+      "m": "学会"
+    },
+    {
+      "pos": "n.",
+      "w": "learner",
+      "p": "/ˈlɜːnə/",
+      "m": "学习者"
+    },
+    {
+      "pos": "n.",
+      "w": "study",
+      "p": "/ˈstʌdi/",
+      "m": "学习；研究"
+    },
+    {
+      "pos": "n.",
+      "w": "education",
+      "p": "/ˌedʒuˈkeɪʃn/",
+      "m": "教育"
+    },
+    {
+      "pos": "adj.",
+      "w": "learned",
+      "p": "/ˈlɜːnɪd/",
+      "m": "博学的"
+    },
+    {
+      "pos": "n.",
+      "w": "training",
+      "p": "/ˈtreɪnɪŋ/",
+      "m": "培训"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "language learning",
+      "meaning": "语言学习"
+    },
+    {
+      "pattern": "lifelong learning",
+      "meaning": "终身学习"
+    },
+    {
+      "pattern": "a learning habit",
+      "meaning": "学习习惯"
+    },
+    {
+      "pattern": "learning by doing",
+      "meaning": "边做边学"
+    },
+    {
+      "pattern": "distance learning",
+      "meaning": "远程学习"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Language {{w}} takes time and daily practice.",
+      "cn": "语言学习需要时间和每天练习。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The school encourages {{w}} by doing.",
+      "cn": "学校鼓励边做边学。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Lifelong {{w}} keeps the mind active.",
+      "cn": "终身学习让头脑保持活跃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has a real love of {{w}}.",
+      "cn": "他真心喜欢学习。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "learning 不可数",
+      "text": "不说 a learning。",
+      "wrong": "a learning 表一次学习",
+      "right": "learning"
+    },
+    {
+      "tip": "learn 是\"学会\"，study 是用功",
+      "text": "结果和过程之差。",
+      "wrong": "I study English 表已学会",
+      "right": "learn 表学会结果"
+    },
+    {
+      "tip": "learned 作形容词读两音节",
+      "text": "/ˈlɜːnɪd/ 表博学。",
+      "wrong": "/lɜːnd/ 表博学",
+      "right": "/ˈlɜːnɪd/ 表博学"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "learning",
+        "学习（过程/学识）",
+        "language learning"
+      ],
+      [
+        "study",
+        "学习（用功）",
+        "a study plan"
+      ],
+      [
+        "education",
+        "教育",
+        "a good education"
+      ],
+      [
+        "training",
+        "培训",
+        "job training"
+      ],
+      [
+        "knowledge",
+        "知识",
+        "a wide knowledge"
+      ]
+    ],
+    "chant": "学的过程 learning，用功 study，正规教育 education，岗位培训 training。"
+  },
+  "fills": [
+    {
+      "sentence": "Language ___ takes time and daily practice.",
+      "answer": "learning",
+      "hint": "学习"
+    },
+    {
+      "sentence": "The school encourages ___ by doing.",
+      "answer": "learning",
+      "hint": "学习"
+    },
+    {
+      "sentence": "Lifelong ___ keeps the mind active.",
+      "answer": "learning",
+      "hint": "学习"
+    },
+    {
+      "sentence": "He has a real love of ___.",
+      "answer": "learning",
+      "hint": "学问"
+    },
+    {
+      "sentence": "Online ___ has become common in recent years.",
+      "answer": "learning",
+      "hint": "学习"
+    }
+  ],
+  "review": [
+    "复述两人一起折纸的画面",
+    "不可数",
+    "learn 是学会，study 是用功",
+    "lifelong learning 终身学习"
+  ],
+  "writeSample": "Language {{w}} takes time and daily practice."
+}

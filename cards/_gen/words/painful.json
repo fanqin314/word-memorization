@@ -1,0 +1,210 @@
+{
+  "word": "painful",
+  "ipaUK": "ˈpeɪnfl",
+  "ipaUS": "ˈpeɪnfl",
+  "pos": "adj.",
+  "gloss": "疼痛的 · 痛苦的",
+  "skin": {
+    "name": "疼痛的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "painful < pain（痛）+ -ful（充满）",
+    "origin": "疼到受不了",
+    "sense": "让人皱眉的那种"
+  },
+  "scene": {
+    "main": "她坐在台阶上双手抱着脚，脸皱成一团，那只脚怎么都不敢落地——疼到让人受不了的，就说它是这样",
+    "sub": "形容词，名词是 pain",
+    "template": "painful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "painful",
+      "p": "/ˈpeɪnfl/",
+      "m": "疼痛的"
+    },
+    {
+      "pos": "n.",
+      "w": "pain",
+      "p": "/peɪn/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "adv.",
+      "w": "painfully",
+      "p": "/ˈpeɪnfəli/",
+      "m": "痛苦地"
+    },
+    {
+      "pos": "adj.",
+      "w": "sore",
+      "p": "/sɔː/",
+      "m": "酸痛的"
+    },
+    {
+      "pos": "adj.",
+      "w": "aching",
+      "p": "/ˈeɪkɪŋ/",
+      "m": "隐痛的"
+    },
+    {
+      "pos": "v.",
+      "w": "hurt",
+      "p": "/hɜːt/",
+      "m": "使疼痛"
+    },
+    {
+      "pos": "adj.",
+      "w": "comfortable",
+      "p": "/ˈkʌmftəbl/",
+      "m": "舒服的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a painful injury",
+      "meaning": "疼痛的伤"
+    },
+    {
+      "pattern": "painful memories",
+      "meaning": "痛苦的回忆"
+    },
+    {
+      "pattern": "it is painful to",
+      "meaning": "做…很难受"
+    },
+    {
+      "pattern": "painfully slow",
+      "meaning": "慢得难受"
+    },
+    {
+      "pattern": "a painful decision",
+      "meaning": "痛苦的决定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has a {{w}} cut on his foot.",
+      "cn": "他脚上有一道很疼的伤口。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was {{w}} to watch her struggle.",
+      "cn": "看她挣扎很难受。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The process was slow and {{w}}.",
+      "cn": "这个过程又慢又痛苦。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Walking became {{w}} after the long hike.",
+      "cn": "长途徒步之后走路都疼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "painful 是\"令人疼的\"",
+      "text": "也能指心理痛苦。",
+      "wrong": "painful 只指身体",
+      "right": "两者都指"
+    },
+    {
+      "tip": "形容词 painful，名词 pain",
+      "text": "别混。",
+      "wrong": "painful 作名词",
+      "right": "pain"
+    },
+    {
+      "tip": "painfully 是副词",
+      "text": "修饰形容词。",
+      "wrong": "painful 作副词",
+      "right": "painfully"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "painful",
+        "疼痛的",
+        "a painful cut"
+      ],
+      [
+        "pain",
+        "疼痛",
+        "a sharp pain"
+      ],
+      [
+        "sore",
+        "酸痛的",
+        "a sore throat"
+      ],
+      [
+        "aching",
+        "隐痛的",
+        "aching legs"
+      ],
+      [
+        "comfortable",
+        "舒服的",
+        "a comfortable chair"
+      ]
+    ],
+    "chant": "疼的 painful，疼痛 pain，酸痛 sore，舒服 comfortable。"
+  },
+  "fills": [
+    {
+      "sentence": "He has a ___ cut on his foot.",
+      "answer": "painful",
+      "hint": "疼"
+    },
+    {
+      "sentence": "It was ___ to watch her struggle.",
+      "answer": "painful",
+      "hint": "难受"
+    },
+    {
+      "sentence": "The process was slow and ___.",
+      "answer": "painful",
+      "hint": "痛苦"
+    },
+    {
+      "sentence": "Walking became ___ after the long hike.",
+      "answer": "painful",
+      "hint": "疼"
+    },
+    {
+      "sentence": "It was a ___ decision to leave the team.",
+      "answer": "painful",
+      "hint": "痛苦"
+    }
+  ],
+  "review": [
+    "复述台阶抱脚的画面",
+    "形容词，名词 pain",
+    "也能指心理痛苦",
+    "副词 painfully"
+  ],
+  "writeSample": "He has a {{w}} cut on his foot."
+}

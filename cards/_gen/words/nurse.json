@@ -1,0 +1,210 @@
+{
+  "word": "nurse",
+  "ipaUK": "nɜːs",
+  "ipaUS": "nɜːrs",
+  "pos": "n. · v.",
+  "gloss": "护士 · 护理",
+  "skin": {
+    "name": "护士",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "nurse < 拉丁 nutrire（喂养）",
+    "origin": "照看人的那位",
+    "sense": "病房里守着病人"
+  },
+  "scene": {
+    "main": "穿蓝制服的人俯下身，托着病人的手臂一寸一寸看——病房里专门照看人的那位，就是它",
+    "sub": "nurse 也能作动词：护理",
+    "template": "nurse",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "nurse",
+      "p": "/nɜːs/",
+      "m": "护士"
+    },
+    {
+      "pos": "n.",
+      "w": "nursing",
+      "p": "/ˈnɜːsɪŋ/",
+      "m": "护理"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə/",
+      "m": "医生"
+    },
+    {
+      "pos": "n.",
+      "w": "patient",
+      "p": "/ˈpeɪʃnt/",
+      "m": "病人"
+    },
+    {
+      "pos": "n.",
+      "w": "hospital",
+      "p": "/ˈhɒspɪtl/",
+      "m": "医院"
+    },
+    {
+      "pos": "v.",
+      "w": "care",
+      "p": "/keə/",
+      "m": "照料"
+    },
+    {
+      "pos": "v.",
+      "w": "treat",
+      "p": "/triːt/",
+      "m": "治疗"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a head nurse",
+      "meaning": "护士长"
+    },
+    {
+      "pattern": "a male nurse",
+      "meaning": "男护士"
+    },
+    {
+      "pattern": "nurse a patient",
+      "meaning": "护理病人"
+    },
+    {
+      "pattern": "nurse a cold",
+      "meaning": "感冒拖养着"
+    },
+    {
+      "pattern": "a nursing home",
+      "meaning": "养老院"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} checked his arm every two hours.",
+      "cn": "护士每两小时查一次他的手臂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She works as a {{w}} in a children hospital.",
+      "cn": "她在一家儿童医院当护士。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed a bad cold for a week.",
+      "cn": "他一场重感冒拖了一周。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} spoke gently to the old man.",
+      "cn": "护士温和地跟老人说话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nurse 是护士，doctor 是医生",
+      "text": "别混。",
+      "wrong": "nurse 表医生",
+      "right": "doctor"
+    },
+    {
+      "tip": "nurse 可作动词",
+      "text": "表\"护理、调养\"。",
+      "wrong": "nurse 只作名词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "男护士是 a male nurse",
+      "text": "不说 man nurse。",
+      "wrong": "man nurse",
+      "right": "male nurse"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nurse",
+        "护士",
+        "a night nurse"
+      ],
+      [
+        "doctor",
+        "医生",
+        "see a doctor"
+      ],
+      [
+        "patient",
+        "病人",
+        "a patient of mine"
+      ],
+      [
+        "hospital",
+        "医院",
+        "go to hospital"
+      ],
+      [
+        "care",
+        "照料",
+        "care for the old"
+      ]
+    ],
+    "chant": "护士 nurse，医生 doctor，病人 patient，医院 hospital。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ checked his arm every two hours.",
+      "answer": "nurse",
+      "hint": "护士"
+    },
+    {
+      "sentence": "She works as a ___ in a children hospital.",
+      "answer": "nurse",
+      "hint": "护士"
+    },
+    {
+      "sentence": "He ___ed a bad cold for a week.",
+      "answer": "nurse",
+      "hint": "拖养"
+    },
+    {
+      "sentence": "The ___ spoke gently to the old man.",
+      "answer": "nurse",
+      "hint": "护士"
+    },
+    {
+      "sentence": "A ___ came in to change the bandage.",
+      "answer": "nurse",
+      "hint": "护士"
+    }
+  ],
+  "review": [
+    "复述俯身查手臂的画面",
+    "nurse 护士，doctor 医生",
+    "可作动词表护理",
+    "male nurse"
+  ],
+  "writeSample": "The {{w}} checked his arm every two hours."
+}

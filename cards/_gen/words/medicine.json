@@ -1,0 +1,210 @@
+{
+  "word": "medicine",
+  "ipaUK": "ˈmedsn",
+  "ipaUS": "ˈmedɪsn",
+  "pos": "n.",
+  "gloss": "药 · 医学",
+  "skin": {
+    "name": "药 · 医学",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "medicine < 拉丁 medicina（医术）",
+    "origin": "治病那一套",
+    "sense": "病了要吃、能把人调回来"
+  },
+  "scene": {
+    "main": "穿白褂的人捏着一小瓶，对着病人交代怎么吃、吃几次——病了要吃、能把人调回来的那些，就是它",
+    "sub": "take medicine，不用 eat",
+    "template": "medicine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "medicine",
+      "p": "/ˈmedsn/",
+      "m": "药；医学"
+    },
+    {
+      "pos": "adj.",
+      "w": "medical",
+      "p": "/ˈmedɪkl/",
+      "m": "医学的"
+    },
+    {
+      "pos": "n.",
+      "w": "medication",
+      "p": "/ˌmedɪˈkeɪʃn/",
+      "m": "药物"
+    },
+    {
+      "pos": "n.",
+      "w": "drug",
+      "p": "/drʌɡ/",
+      "m": "药物；毒品"
+    },
+    {
+      "pos": "n.",
+      "w": "pill",
+      "p": "/pɪl/",
+      "m": "药丸"
+    },
+    {
+      "pos": "n.",
+      "w": "cure",
+      "p": "/kjʊə/",
+      "m": "疗法"
+    },
+    {
+      "pos": "n.",
+      "w": "doctor",
+      "p": "/ˈdɒktə/",
+      "m": "医生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take medicine",
+      "meaning": "吃药"
+    },
+    {
+      "pattern": "Chinese medicine",
+      "meaning": "中医；中药"
+    },
+    {
+      "pattern": "a dose of medicine",
+      "meaning": "一服药"
+    },
+    {
+      "pattern": "study medicine",
+      "meaning": "学医"
+    },
+    {
+      "pattern": "a medicine bottle",
+      "meaning": "药瓶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take this {{w}} twice a day after meals.",
+      "cn": "这药一天两次，饭后吃。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She studied {{w}} for six years in Beijing.",
+      "cn": "她在北京学了六年医。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The doctor gave him some {{w}} for the cough.",
+      "cn": "医生给他开了止咳药。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Chinese {{w}} works slowly but gently.",
+      "cn": "中药见效慢但温和。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"吃药\"是 take medicine",
+      "text": "不用 eat。",
+      "wrong": "eat medicine",
+      "right": "take medicine"
+    },
+    {
+      "tip": "medicine 统称不可数",
+      "text": "说 some medicine。",
+      "wrong": "a medicine 表一种药（可以）",
+      "right": "两者都可"
+    },
+    {
+      "tip": "medicine 也指\"医学\"",
+      "text": "不只指药。",
+      "wrong": "medicine 只指药",
+      "right": "也指医学"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "medicine",
+        "药；医学",
+        "take medicine"
+      ],
+      [
+        "drug",
+        "药物；毒品",
+        "a new drug"
+      ],
+      [
+        "pill",
+        "药丸",
+        "a sleeping pill"
+      ],
+      [
+        "cure",
+        "疗法",
+        "a cure for colds"
+      ],
+      [
+        "remedy",
+        "偏方",
+        "a home remedy"
+      ]
+    ],
+    "chant": "药 medicine，药丸 pill，疗法 cure，偏方 remedy。"
+  },
+  "fills": [
+    {
+      "sentence": "Take this ___ twice a day after meals.",
+      "answer": "medicine",
+      "hint": "药"
+    },
+    {
+      "sentence": "She studied ___ for six years in Beijing.",
+      "answer": "medicine",
+      "hint": "医学"
+    },
+    {
+      "sentence": "The doctor gave him some ___ for the cough.",
+      "answer": "medicine",
+      "hint": "药"
+    },
+    {
+      "sentence": "Chinese ___ works slowly but gently.",
+      "answer": "medicine",
+      "hint": "中药"
+    },
+    {
+      "sentence": "He forgot to take his ___ this morning.",
+      "answer": "medicine",
+      "hint": "药"
+    }
+  ],
+  "review": [
+    "复述白褂递药瓶的画面",
+    "take 不用 eat",
+    "统称不可数",
+    "也指医学"
+  ],
+  "writeSample": "Take this {{w}} twice a day after meals."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "mix",
+  "ipaUK": "mɪks",
+  "ipaUS": "mɪks",
+  "pos": "v. · n.",
+  "gloss": "混合 · 掺和",
+  "skin": {
+    "name": "混合",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "mix < 拉丁 miscere（掺和）",
+    "origin": "两样搅到一块",
+    "sense": "分不出来了"
+  },
+  "scene": {
+    "main": "她把碗里的东西一圈圈搅开，两样渐渐分不出来了——把不同的掺到一块儿，就是它",
+    "sub": "mix A with B",
+    "template": "mix",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "mix",
+      "p": "/mɪks/",
+      "m": "混合"
+    },
+    {
+      "pos": "n.",
+      "w": "mixture",
+      "p": "/ˈmɪkstʃə/",
+      "m": "混合物"
+    },
+    {
+      "pos": "adj.",
+      "w": "mixed",
+      "p": "/mɪkst/",
+      "m": "混合的"
+    },
+    {
+      "pos": "v.",
+      "w": "blend",
+      "p": "/blend/",
+      "m": "调和"
+    },
+    {
+      "pos": "v.",
+      "w": "combine",
+      "p": "/kəmˈbaɪn/",
+      "m": "结合"
+    },
+    {
+      "pos": "v.",
+      "w": "stir",
+      "p": "/stɜː/",
+      "m": "搅拌"
+    },
+    {
+      "pos": "v.",
+      "w": "separate",
+      "p": "/ˈsepəreɪt/",
+      "m": "分开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "mix A with B",
+      "meaning": "把 A 和 B 混"
+    },
+    {
+      "pattern": "mix up",
+      "meaning": "搞混"
+    },
+    {
+      "pattern": "a mix of",
+      "meaning": "…的混合"
+    },
+    {
+      "pattern": "mix well",
+      "meaning": "拌匀"
+    },
+    {
+      "pattern": "ready-mixed",
+      "meaning": "预拌的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} the flour with water until smooth.",
+      "cn": "把面粉和水搅到顺滑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The class is a {{w}} of ages and backgrounds.",
+      "cn": "这个班年龄和背景都很杂。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed up the two names again.",
+      "cn": "他又把两个名字搞混了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed the salad gently with her hands.",
+      "cn": "她用手轻轻拌沙拉。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"把 A 和 B 混\"用 mix A with B",
+      "text": "比 and 更地道。",
+      "wrong": "mix A to B",
+      "right": "mix A with B"
+    },
+    {
+      "tip": "mix up 是\"搞混\"",
+      "text": "不是\"拌匀\"。",
+      "wrong": "mix up 表拌匀",
+      "right": "stir 表拌匀"
+    },
+    {
+      "tip": "名词是 mixture",
+      "text": "不是 mixure。",
+      "wrong": "mixure",
+      "right": "mixture"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mix",
+        "混合",
+        "mix the paint"
+      ],
+      [
+        "mixture",
+        "混合物",
+        "a mixture of gases"
+      ],
+      [
+        "blend",
+        "调和",
+        "blend the tea"
+      ],
+      [
+        "combine",
+        "结合",
+        "combine two plans"
+      ],
+      [
+        "stir",
+        "搅拌",
+        "stir the soup"
+      ]
+    ],
+    "chant": "混合 mix，混合物 mixture，调和 blend，搅拌 stir。"
+  },
+  "fills": [
+    {
+      "sentence": "Gently ___ the flour with water until smooth.",
+      "answer": "mix",
+      "hint": "混合"
+    },
+    {
+      "sentence": "The class is a ___ of ages and backgrounds.",
+      "answer": "mix",
+      "hint": "混合"
+    },
+    {
+      "sentence": "He ___ed up the two names again.",
+      "answer": "mix",
+      "hint": "搞混"
+    },
+    {
+      "sentence": "She ___ed the salad gently with her hands.",
+      "answer": "mix",
+      "hint": "拌"
+    },
+    {
+      "sentence": "___ the eggs and sugar in a large bowl.",
+      "answer": "Mix",
+      "hint": "搅拌"
+    }
+  ],
+  "review": [
+    "复述搅碗的画面",
+    "mix A with B",
+    "mix up 是搞混",
+    "名词 mixture"
+  ],
+  "writeSample": "Gently {{w}} the flour with water until smooth."
+}

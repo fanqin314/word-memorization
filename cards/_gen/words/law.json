@@ -1,0 +1,210 @@
+{
+  "word": "law",
+  "ipaUK": "lɔː",
+  "ipaUS": "lɔː",
+  "pos": "n.",
+  "gloss": "法律 · 法规",
+  "skin": {
+    "name": "法律",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "law < 古诺斯 lag（既定之物）",
+    "origin": "定下来不能改的规矩",
+    "sense": "人人得守的那套条文"
+  },
+  "scene": {
+    "main": "高台上穿黑袍的法官坐着，下面的人站着不敢出声——一国之内人人得守的那套条文，就是它",
+    "sub": "break the law 是犯法",
+    "template": "law",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "law",
+      "p": "/lɔː/",
+      "m": "法律"
+    },
+    {
+      "pos": "n.",
+      "w": "lawyer",
+      "p": "/ˈlɔːjə/",
+      "m": "律师"
+    },
+    {
+      "pos": "adj.",
+      "w": "legal",
+      "p": "/ˈliːɡl/",
+      "m": "合法的"
+    },
+    {
+      "pos": "adj.",
+      "w": "illegal",
+      "p": "/ɪˈliːɡl/",
+      "m": "非法的"
+    },
+    {
+      "pos": "n.",
+      "w": "rule",
+      "p": "/ruːl/",
+      "m": "规则"
+    },
+    {
+      "pos": "n.",
+      "w": "court",
+      "p": "/kɔːt/",
+      "m": "法院"
+    },
+    {
+      "pos": "n.",
+      "w": "justice",
+      "p": "/ˈdʒʌstɪs/",
+      "m": "公正"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "break the law",
+      "meaning": "违法"
+    },
+    {
+      "pattern": "by law",
+      "meaning": "依法"
+    },
+    {
+      "pattern": "pass a law",
+      "meaning": "通过法律"
+    },
+    {
+      "pattern": "the law says",
+      "meaning": "法律规定"
+    },
+    {
+      "pattern": "obey the law",
+      "meaning": "守法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everyone must obey the {{w}}, rich or poor.",
+      "cn": "不论贫富，人人都得守法。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The new {{w}} will take effect next month.",
+      "cn": "新法下月生效。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He studied {{w}} at university for four years.",
+      "cn": "他在大学读了四年法律。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is against the {{w}} to park here.",
+      "cn": "在这儿停车是违法的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"违法\"是 break the law",
+      "text": "不说 do against law。",
+      "wrong": "do against the law",
+      "right": "break the law"
+    },
+    {
+      "tip": "\"学法律\"是 study law",
+      "text": "不加冠词。",
+      "wrong": "study a law",
+      "right": "study law"
+    },
+    {
+      "tip": "总称用 the law",
+      "text": "不加 s。",
+      "wrong": "the laws 表法律总称",
+      "right": "the law 表法律总称"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "law",
+        "法律",
+        "break the law"
+      ],
+      [
+        "rule",
+        "规则",
+        "school rules"
+      ],
+      [
+        "regulation",
+        "规章",
+        "safety regulations"
+      ],
+      [
+        "justice",
+        "公正",
+        "a sense of justice"
+      ],
+      [
+        "right",
+        "权利",
+        "human rights"
+      ]
+    ],
+    "chant": "国家定的是 law，小范围的是 rule，成文细则叫 regulation。"
+  },
+  "fills": [
+    {
+      "sentence": "Everyone must obey the ___, rich or poor.",
+      "answer": "law",
+      "hint": "法律"
+    },
+    {
+      "sentence": "The new ___ will take effect next month.",
+      "answer": "law",
+      "hint": "法律"
+    },
+    {
+      "sentence": "He studied ___ at university for four years.",
+      "answer": "law",
+      "hint": "法律"
+    },
+    {
+      "sentence": "It is against the ___ to park here.",
+      "answer": "law",
+      "hint": "法律"
+    },
+    {
+      "sentence": "She became a judge after twenty years in ___.",
+      "answer": "law",
+      "hint": "法律界"
+    }
+  ],
+  "review": [
+    "复述法官坐高台的画面",
+    "break the law 违法",
+    "study law 不加冠词",
+    "总称 the law"
+  ],
+  "writeSample": "Everyone must obey the {{w}}, rich or poor."
+}

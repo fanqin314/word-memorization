@@ -1,0 +1,210 @@
+{
+  "word": "lab",
+  "ipaUK": "læb",
+  "ipaUS": "læb",
+  "pos": "n.",
+  "gloss": "实验室",
+  "skin": {
+    "name": "实验室",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "lab < laboratory 缩写 < laborare（劳作）",
+    "origin": "干活做实验的地方",
+    "sense": "试管烧杯摆一排"
+  },
+  "scene": {
+    "main": "三个穿白褂的人围在台边，试管烧杯摆成一排，显微镜也架着——专门做实验的那间屋，就是它",
+    "sub": "laboratory 的口语缩写",
+    "template": "lab",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lab",
+      "p": "/læb/",
+      "m": "实验室"
+    },
+    {
+      "pos": "n.",
+      "w": "laboratory",
+      "p": "/ləˈbɒrətri/",
+      "m": "实验室（全称）"
+    },
+    {
+      "pos": "n.",
+      "w": "experiment",
+      "p": "/ɪkˈsperɪmənt/",
+      "m": "实验"
+    },
+    {
+      "pos": "n.",
+      "w": "test tube",
+      "p": "/ˈtest tjuːb/",
+      "m": "试管"
+    },
+    {
+      "pos": "n.",
+      "w": "scientist",
+      "p": "/ˈsaɪəntɪst/",
+      "m": "科学家"
+    },
+    {
+      "pos": "n.",
+      "w": "research",
+      "p": "/rɪˈsɜːtʃ/",
+      "m": "研究"
+    },
+    {
+      "pos": "n.",
+      "w": "equipment",
+      "p": "/ɪˈkwɪpmənt/",
+      "m": "设备"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the lab",
+      "meaning": "在实验室里"
+    },
+    {
+      "pattern": "lab work",
+      "meaning": "实验课"
+    },
+    {
+      "pattern": "a lab report",
+      "meaning": "实验报告"
+    },
+    {
+      "pattern": "lab equipment",
+      "meaning": "实验设备"
+    },
+    {
+      "pattern": "a chemistry lab",
+      "meaning": "化学实验室"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We did the experiment in the chemistry {{w}}.",
+      "cn": "我们在化学实验室做这个实验。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "All {{w}} work must follow the safety rules.",
+      "cn": "所有实验操作都得遵守安全规定。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He spent the whole night in the {{w}}.",
+      "cn": "他在实验室待了一整夜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The samples were sent to an outside {{w}}.",
+      "cn": "样本被送到外部实验室。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lab 是口语缩写",
+      "text": "正式写作写 laboratory。",
+      "wrong": "论文里写 lab 更正式",
+      "right": "laboratory"
+    },
+    {
+      "tip": "\"做实验\"是 do an experiment",
+      "text": "不用 make。",
+      "wrong": "make an experiment",
+      "right": "do an experiment"
+    },
+    {
+      "tip": "in the lab 要有 the",
+      "text": "不说 in lab。",
+      "wrong": "in lab",
+      "right": "in the lab"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lab",
+        "实验室（口语）",
+        "in the lab"
+      ],
+      [
+        "laboratory",
+        "实验室（正式）",
+        "a research laboratory"
+      ],
+      [
+        "workshop",
+        "车间",
+        "a car workshop"
+      ],
+      [
+        "studio",
+        "工作室",
+        "a photo studio"
+      ],
+      [
+        "classroom",
+        "教室",
+        "a bright classroom"
+      ]
+    ],
+    "chant": "口语 lab，正式 laboratory，车间 workshop，工作室 studio。"
+  },
+  "fills": [
+    {
+      "sentence": "We did the experiment in the chemistry ___.",
+      "answer": "lab",
+      "hint": "实验室"
+    },
+    {
+      "sentence": "All ___ work must follow the safety rules.",
+      "answer": "lab",
+      "hint": "实验"
+    },
+    {
+      "sentence": "He spent the whole night in the ___.",
+      "answer": "lab",
+      "hint": "实验室"
+    },
+    {
+      "sentence": "The samples were sent to an outside ___.",
+      "answer": "lab",
+      "hint": "实验室"
+    },
+    {
+      "sentence": "She cleaned every ___ bench before leaving.",
+      "answer": "lab",
+      "hint": "实验"
+    }
+  ],
+  "review": [
+    "复述白褂围台边的画面",
+    "lab 是 laboratory 缩写",
+    "do an experiment",
+    "in the lab 要 the"
+  ],
+  "writeSample": "We did the experiment in the chemistry {{w}}."
+}

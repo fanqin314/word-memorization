@@ -1,0 +1,210 @@
+{
+  "word": "missing",
+  "ipaUK": "ˈmɪsɪŋ",
+  "ipaUS": "ˈmɪsɪŋ",
+  "pos": "adj.",
+  "gloss": "不见的 · 缺失的",
+  "skin": {
+    "name": "不见的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "missing < miss（缺失）+ -ing",
+    "origin": "该在却不在",
+    "sense": "找不着了"
+  },
+  "scene": {
+    "main": "孩子趴在地上往沙发底下伸手去摸，脸几乎贴着地板——该在那儿、却怎么也找不着了，就说它是这样",
+    "sub": "missing 是形容词，不是动词",
+    "template": "missing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "missing",
+      "p": "/ˈmɪsɪŋ/",
+      "m": "不见的"
+    },
+    {
+      "pos": "v.",
+      "w": "miss",
+      "p": "/mɪs/",
+      "m": "错过；想念"
+    },
+    {
+      "pos": "adj.",
+      "w": "lost",
+      "p": "/lɒst/",
+      "m": "丢失的"
+    },
+    {
+      "pos": "adj.",
+      "w": "gone",
+      "p": "/ɡɒn/",
+      "m": "走了的"
+    },
+    {
+      "pos": "adj.",
+      "w": "absent",
+      "p": "/ˈæbsənt/",
+      "m": "缺席的"
+    },
+    {
+      "pos": "n.",
+      "w": "lack",
+      "p": "/læk/",
+      "m": "缺少"
+    },
+    {
+      "pos": "v.",
+      "w": "search",
+      "p": "/sɜːtʃ/",
+      "m": "搜寻"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go missing",
+      "meaning": "不见了"
+    },
+    {
+      "pattern": "a missing child",
+      "meaning": "失踪的孩子"
+    },
+    {
+      "pattern": "missing pages",
+      "meaning": "缺页"
+    },
+    {
+      "pattern": "be missing from",
+      "meaning": "从…里缺了"
+    },
+    {
+      "pattern": "report somebody missing",
+      "meaning": "报某人失踪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "One page is {{w}} from the report.",
+      "cn": "报告少了一页。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The cat has been {{w}} since Sunday.",
+      "cn": "猫从星期天就不见了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Police are still searching for the {{w}} boy.",
+      "cn": "警方仍在寻找失踪的男孩。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two names are {{w}} from the list.",
+      "cn": "名单上少了两个名字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "missing 是形容词",
+      "text": "不能当动词用。",
+      "wrong": "He missings.",
+      "right": "He is missing."
+    },
+    {
+      "tip": "\"不见了\"用 go missing",
+      "text": "或 be missing。",
+      "wrong": "get missing",
+      "right": "go missing"
+    },
+    {
+      "tip": "missing 后接 from",
+      "text": "表\"缺于…\"。",
+      "wrong": "missing of",
+      "right": "missing from"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "missing",
+        "不见的",
+        "the missing key"
+      ],
+      [
+        "lost",
+        "丢失的",
+        "a lost dog"
+      ],
+      [
+        "gone",
+        "走了的",
+        "he is gone"
+      ],
+      [
+        "absent",
+        "缺席的",
+        "absent from class"
+      ],
+      [
+        "lack",
+        "缺少",
+        "lack of water"
+      ]
+    ],
+    "chant": "不见的 missing，丢了的 lost，缺席的 absent，缺 lack。"
+  },
+  "fills": [
+    {
+      "sentence": "One page is ___ from the report.",
+      "answer": "missing",
+      "hint": "缺了"
+    },
+    {
+      "sentence": "The cat has been ___ since Sunday.",
+      "answer": "missing",
+      "hint": "不见"
+    },
+    {
+      "sentence": "Police are still searching for the ___ boy.",
+      "answer": "missing",
+      "hint": "失踪"
+    },
+    {
+      "sentence": "Two names are ___ from the list.",
+      "answer": "missing",
+      "hint": "少了"
+    },
+    {
+      "sentence": "Her keys are ___ again.",
+      "answer": "missing",
+      "hint": "不见"
+    }
+  ],
+  "review": [
+    "复述趴地找东西的画面",
+    "是形容词，不是动词",
+    "go missing / be missing",
+    "missing from"
+  ],
+  "writeSample": "One page is {{w}} from the report."
+}

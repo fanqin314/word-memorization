@@ -1,0 +1,210 @@
+{
+  "word": "lake",
+  "ipaUK": "leɪk",
+  "ipaUS": "leɪk",
+  "pos": "n.",
+  "gloss": "湖",
+  "skin": {
+    "name": "湖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "lake < 拉丁 lacus（水池）",
+    "origin": "四周被陆地圈住的水",
+    "sense": "不往外流的一大片静水"
+  },
+  "scene": {
+    "main": "山谷中间摊开一大片静水，一只小船在湖面上慢慢划——四面被陆地圈住、不往外流的那片水，就是它",
+    "sub": "比 pond 大，比 sea 小",
+    "template": "lake",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lake",
+      "p": "/leɪk/",
+      "m": "湖"
+    },
+    {
+      "pos": "n.",
+      "w": "pond",
+      "p": "/pɒnd/",
+      "m": "池塘"
+    },
+    {
+      "pos": "n.",
+      "w": "river",
+      "p": "/ˈrɪvə/",
+      "m": "河"
+    },
+    {
+      "pos": "n.",
+      "w": "sea",
+      "p": "/siː/",
+      "m": "海"
+    },
+    {
+      "pos": "n.",
+      "w": "shore",
+      "p": "/ʃɔː/",
+      "m": "岸"
+    },
+    {
+      "pos": "n.",
+      "w": "pool",
+      "p": "/puːl/",
+      "m": "水池"
+    },
+    {
+      "pos": "adj.",
+      "w": "lakeside",
+      "p": "/ˈleɪksaɪd/",
+      "m": "湖边的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by the lake",
+      "meaning": "在湖边"
+    },
+    {
+      "pattern": "swim in the lake",
+      "meaning": "在湖里游泳"
+    },
+    {
+      "pattern": "a frozen lake",
+      "meaning": "结冰的湖"
+    },
+    {
+      "pattern": "lake water",
+      "meaning": "湖水"
+    },
+    {
+      "pattern": "the lake surface",
+      "meaning": "湖面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They rented a small boat and rowed across the {{w}}.",
+      "cn": "他们租了条小船划过湖面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is frozen from December to March.",
+      "cn": "这个湖从十二月冻到三月。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We camped by a quiet {{w}} in the mountains.",
+      "cn": "我们在山里一个安静的湖边扎营。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} reflects the mountains like a mirror.",
+      "cn": "湖面像镜子一样映着山。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lake 比 pond 大得多",
+      "text": "pond 是院子里的池塘。",
+      "wrong": "pond 指大湖",
+      "right": "lake 指大湖"
+    },
+    {
+      "tip": "\"在湖边\"是 by the lake",
+      "text": "on the lake 是在湖面上。",
+      "wrong": "on the lake 表在湖边",
+      "right": "by the lake 表在湖边"
+    },
+    {
+      "tip": "lake 可数",
+      "text": "两个湖是 two lakes。",
+      "wrong": "two lake",
+      "right": "two lakes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lake",
+        "湖",
+        "a quiet lake"
+      ],
+      [
+        "pond",
+        "池塘",
+        "a garden pond"
+      ],
+      [
+        "river",
+        "河",
+        "a wide river"
+      ],
+      [
+        "sea",
+        "海",
+        "the deep sea"
+      ],
+      [
+        "pool",
+        "水池",
+        "a swimming pool"
+      ]
+    ],
+    "chant": "湖 lake，池塘 pond，河 river，海 sea。"
+  },
+  "fills": [
+    {
+      "sentence": "They rented a small boat and rowed across the ___.",
+      "answer": "lake",
+      "hint": "湖"
+    },
+    {
+      "sentence": "The ___ is frozen from December to March.",
+      "answer": "lake",
+      "hint": "湖"
+    },
+    {
+      "sentence": "We camped by a quiet ___ in the mountains.",
+      "answer": "lake",
+      "hint": "湖"
+    },
+    {
+      "sentence": "The ___ reflects the mountains like a mirror.",
+      "answer": "lake",
+      "hint": "湖"
+    },
+    {
+      "sentence": "Fish are hard to catch in this shallow ___.",
+      "answer": "lake",
+      "hint": "湖"
+    }
+  ],
+  "review": [
+    "复述山谷静水小船的画面",
+    "lake 大于 pond，小于 sea",
+    "by the lake 是湖边",
+    "湖面 the lake surface"
+  ],
+  "writeSample": "They rented a small boat and rowed across the {{w}}."
+}

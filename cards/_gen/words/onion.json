@@ -1,0 +1,210 @@
+{
+  "word": "onion",
+  "ipaUK": "ˈʌnjən",
+  "ipaUS": "ˈʌnjən",
+  "pos": "n.",
+  "gloss": "洋葱",
+  "skin": {
+    "name": "洋葱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "onion < 拉丁 unio（单一、一颗）",
+    "origin": "一层套一层的一颗",
+    "sense": "切开辣眼睛"
+  },
+  "scene": {
+    "main": "砧板上一个整的、一个切开的，一层层往里套着——外面干皮、里头一层一层的那个球茎，就是它",
+    "sub": "切它容易流泪",
+    "template": "onion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "onion",
+      "p": "/ˈʌnjən/",
+      "m": "洋葱"
+    },
+    {
+      "pos": "n.",
+      "w": "garlic",
+      "p": "/ˈɡɑːlɪk/",
+      "m": "大蒜"
+    },
+    {
+      "pos": "n.",
+      "w": "vegetable",
+      "p": "/ˈvedʒtəbl/",
+      "m": "蔬菜"
+    },
+    {
+      "pos": "n.",
+      "w": "bulb",
+      "p": "/bʌlb/",
+      "m": "球茎"
+    },
+    {
+      "pos": "n.",
+      "w": "layer",
+      "p": "/ˈleɪə/",
+      "m": "一层"
+    },
+    {
+      "pos": "n.",
+      "w": "soup",
+      "p": "/suːp/",
+      "m": "汤"
+    },
+    {
+      "pos": "v.",
+      "w": "chop",
+      "p": "/tʃɒp/",
+      "m": "切碎"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a slice of onion",
+      "meaning": "一片洋葱"
+    },
+    {
+      "pattern": "fried onion",
+      "meaning": "炒洋葱"
+    },
+    {
+      "pattern": "onion soup",
+      "meaning": "洋葱汤"
+    },
+    {
+      "pattern": "chop an onion",
+      "meaning": "切洋葱"
+    },
+    {
+      "pattern": "spring onion",
+      "meaning": "小葱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Chop the {{w}} finely before frying it.",
+      "cn": "把洋葱切细再下锅。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The soup tastes better with a little {{w}}.",
+      "cn": "汤里加一点洋葱更好吃。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Cutting {{w}}s always makes me cry.",
+      "cn": "切洋葱总让我流泪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He planted {{w}}s along the edge of the garden.",
+      "cn": "他在园子边上种了一排洋葱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "onion 可数",
+      "text": "two onions。",
+      "wrong": "two onion",
+      "right": "two onions"
+    },
+    {
+      "tip": "切片说 some onion",
+      "text": "整头说 an onion。",
+      "wrong": "两者混用",
+      "right": "两者都对"
+    },
+    {
+      "tip": "onion 前用 an",
+      "text": "元音开头。",
+      "wrong": "a onion",
+      "right": "an onion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "onion",
+        "洋葱",
+        "a red onion"
+      ],
+      [
+        "garlic",
+        "大蒜",
+        "a clove of garlic"
+      ],
+      [
+        "leek",
+        "韭葱",
+        "a leek soup"
+      ],
+      [
+        "bulb",
+        "球茎",
+        "a tulip bulb"
+      ],
+      [
+        "vegetable",
+        "蔬菜",
+        "fresh vegetables"
+      ]
+    ],
+    "chant": "洋葱 onion，大蒜 garlic，韭葱 leek，蔬菜 vegetable。"
+  },
+  "fills": [
+    {
+      "sentence": "Chop the ___ finely before frying it.",
+      "answer": "onion",
+      "hint": "洋葱"
+    },
+    {
+      "sentence": "The soup tastes better with a little ___.",
+      "answer": "onion",
+      "hint": "洋葱"
+    },
+    {
+      "sentence": "Cutting ___s always makes me cry.",
+      "answer": "onion",
+      "hint": "洋葱"
+    },
+    {
+      "sentence": "He planted ___s along the edge of the garden.",
+      "answer": "onion",
+      "hint": "洋葱"
+    },
+    {
+      "sentence": "Add one ___ and two carrots to the pot.",
+      "answer": "onion",
+      "hint": "洋葱"
+    }
+  ],
+  "review": [
+    "复述砧板洋葱的画面",
+    "可数，onions",
+    "前用 an",
+    "切时辣眼"
+  ],
+  "writeSample": "Chop the {{w}} finely before frying it."
+}

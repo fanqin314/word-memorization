@@ -1,0 +1,210 @@
+{
+  "word": "manage",
+  "ipaUK": "ˈmænɪdʒ",
+  "ipaUS": "ˈmænɪdʒ",
+  "pos": "v.",
+  "gloss": "设法做到 · 管理",
+  "skin": {
+    "name": "设法做到",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "manage < 意大利 maneggiare（驾驭马匹）",
+    "origin": "把缰绳攥在手里",
+    "sense": "手忙脚乱还是办成了"
+  },
+  "scene": {
+    "main": "她一手拎两个包、一手还提着袋子，一级级往上登——手忙脚乱却还是把事办成了，就是它",
+    "sub": "manage to do 是\"终于做到\"",
+    "template": "manage",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "manage",
+      "p": "/ˈmænɪdʒ/",
+      "m": "设法做到；管理"
+    },
+    {
+      "pos": "n.",
+      "w": "manager",
+      "p": "/ˈmænɪdʒə/",
+      "m": "经理"
+    },
+    {
+      "pos": "n.",
+      "w": "management",
+      "p": "/ˈmænɪdʒmənt/",
+      "m": "管理"
+    },
+    {
+      "pos": "v.",
+      "w": "handle",
+      "p": "/ˈhændl/",
+      "m": "应对"
+    },
+    {
+      "pos": "v.",
+      "w": "cope",
+      "p": "/kəʊp/",
+      "m": "应付"
+    },
+    {
+      "pos": "v.",
+      "w": "run",
+      "p": "/rʌn/",
+      "m": "经营"
+    },
+    {
+      "pos": "v.",
+      "w": "control",
+      "p": "/kənˈtrəʊl/",
+      "m": "控制"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "manage to do",
+      "meaning": "设法做到"
+    },
+    {
+      "pattern": "manage a company",
+      "meaning": "管理公司"
+    },
+    {
+      "pattern": "manage time",
+      "meaning": "安排时间"
+    },
+    {
+      "pattern": "manage without",
+      "meaning": "没有…也将就"
+    },
+    {
+      "pattern": "manage on",
+      "meaning": "靠…维持"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d to finish the report before midnight.",
+      "cn": "她赶在午夜前完成了报告。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s a small team of eight people.",
+      "cn": "他管着一个八人的小团队。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "How do you {{w}} without a car out here?",
+      "cn": "在这儿没车你怎么过？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}d on very little money that year.",
+      "cn": "那一年他们靠很少的钱撑了下来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "manage to do 是\"终于做到\"",
+      "text": "不是\"管理做\"。",
+      "wrong": "manage doing",
+      "right": "manage to do"
+    },
+    {
+      "tip": "manage 后接 to do",
+      "text": "不接 doing，常考。",
+      "wrong": "manage finishing",
+      "right": "manage to finish"
+    },
+    {
+      "tip": "\"管公司\"是 manage a company",
+      "text": "不用 manage for。",
+      "wrong": "manage for a company",
+      "right": "manage a company"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "manage",
+        "设法做到",
+        "manage to arrive"
+      ],
+      [
+        "manager",
+        "经理",
+        "a shop manager"
+      ],
+      [
+        "handle",
+        "应对",
+        "handle a problem"
+      ],
+      [
+        "cope",
+        "应付",
+        "cope with stress"
+      ],
+      [
+        "control",
+        "控制",
+        "control the speed"
+      ]
+    ],
+    "chant": "终于做到 manage to do，管事 manage，应付局面 cope。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___d to finish the report before midnight.",
+      "answer": "manage",
+      "hint": "设法"
+    },
+    {
+      "sentence": "He ___s a small team of eight people.",
+      "answer": "manage",
+      "hint": "管理"
+    },
+    {
+      "sentence": "How do you ___ without a car out here?",
+      "answer": "manage",
+      "hint": "应付"
+    },
+    {
+      "sentence": "They ___d on very little money that year.",
+      "answer": "manage",
+      "hint": "维持"
+    },
+    {
+      "sentence": "I ___d to catch the last train.",
+      "answer": "manage",
+      "hint": "设法"
+    }
+  ],
+  "review": [
+    "复述提包上楼的画面",
+    "manage to do 终于做到",
+    "不接 doing",
+    "cope with 应付"
+  ],
+  "writeSample": "She {{w}}d to finish the report before midnight."
+}

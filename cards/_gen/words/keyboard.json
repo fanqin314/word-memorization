@@ -1,0 +1,210 @@
+{
+  "word": "keyboard",
+  "ipaUK": "ˈkiːbɔːd",
+  "ipaUS": "ˈkiːbɔːd",
+  "pos": "n.",
+  "gloss": "键盘",
+  "skin": {
+    "name": "键盘",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "keyboard < key（键）+ board（板）",
+    "origin": "一块排满按键的板子",
+    "sense": "十指敲方块，字就跳上屏幕"
+  },
+  "scene": {
+    "main": "十根手指在一块排满小方块的板上敲个不停，屏幕上的字一个个跳出来——打字、输东西全靠这块板",
+    "sub": "敲的是板，不是屏幕",
+    "template": "keyboard",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "keyboard",
+      "p": "/ˈkiːbɔːd/",
+      "m": "键盘"
+    },
+    {
+      "pos": "n.",
+      "w": "key",
+      "p": "/kiː/",
+      "m": "键；钥匙"
+    },
+    {
+      "pos": "n.",
+      "w": "board",
+      "p": "/bɔːd/",
+      "m": "板"
+    },
+    {
+      "pos": "n.",
+      "w": "mouse",
+      "p": "/maʊs/",
+      "m": "鼠标"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    },
+    {
+      "pos": "n.",
+      "w": "laptop",
+      "p": "/ˈlæptɒp/",
+      "m": "笔记本电脑"
+    },
+    {
+      "pos": "v.",
+      "w": "type",
+      "p": "/taɪp/",
+      "m": "打字"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "computer keyboard",
+      "meaning": "电脑键盘"
+    },
+    {
+      "pattern": "on the keyboard",
+      "meaning": "在键盘上"
+    },
+    {
+      "pattern": "keyboard shortcut",
+      "meaning": "快捷键"
+    },
+    {
+      "pattern": "press a key",
+      "meaning": "按一个键"
+    },
+    {
+      "pattern": "keyboard and mouse",
+      "meaning": "键盘和鼠标"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is dirty and some keys stick.",
+      "cn": "我的键盘脏了，有几个键卡住。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He types faster on a {{w}} than on a phone.",
+      "cn": "他用键盘打字比用手机快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} makes long writing much easier.",
+      "cn": "一块好键盘让长篇写作轻松许多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Coffee spilled over the {{w}} and ruined it.",
+      "cn": "咖啡洒在键盘上，把它泡坏了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "key 是\"键\"，不是\"钥匙\"",
+      "text": "键盘上一格一格的那叫 key。",
+      "wrong": "key of the door 指键盘键",
+      "right": "key 也指门上钥匙"
+    },
+    {
+      "tip": "keyboard 是整块板",
+      "text": "单个按键说 key。",
+      "wrong": "a keyboard 指一个按键",
+      "right": "a key 指一个按键"
+    },
+    {
+      "tip": "\"打字\"用 type",
+      "text": "不说 write on the keyboard。",
+      "wrong": "write on the keyboard",
+      "right": "type on the keyboard"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "keyboard",
+        "键盘",
+        "type on a keyboard"
+      ],
+      [
+        "key",
+        "键；钥匙",
+        "press the key"
+      ],
+      [
+        "mouse",
+        "鼠标",
+        "click the mouse"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "on the screen"
+      ],
+      [
+        "button",
+        "按钮",
+        "press the button"
+      ]
+    ],
+    "chant": "键盘 keyboard，单个键 key，鼠标 mouse，屏幕 screen。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is dirty and some keys stick.",
+      "answer": "keyboard",
+      "hint": "键盘"
+    },
+    {
+      "sentence": "He types faster on a ___ than on a phone.",
+      "answer": "keyboard",
+      "hint": "键盘"
+    },
+    {
+      "sentence": "A good ___ makes long writing much easier.",
+      "answer": "keyboard",
+      "hint": "键盘"
+    },
+    {
+      "sentence": "Coffee spilled over the ___ and ruined it.",
+      "answer": "keyboard",
+      "hint": "键盘"
+    },
+    {
+      "sentence": "She cleaned the ___ with a small brush.",
+      "answer": "keyboard",
+      "hint": "键盘"
+    }
+  ],
+  "review": [
+    "复述十指敲方块的画面",
+    "key 是键，keyboard 是整块",
+    "打字用 type",
+    "分清 keyboard / key"
+  ],
+  "writeSample": "My {{w}} is dirty and some keys stick."
+}

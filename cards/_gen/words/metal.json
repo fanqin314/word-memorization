@@ -1,0 +1,210 @@
+{
+  "word": "metal",
+  "ipaUK": "ˈmetl",
+  "ipaUS": "ˈmetl",
+  "pos": "n.",
+  "gloss": "金属",
+  "skin": {
+    "name": "金属",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "metal < 希腊 metallon（矿）",
+    "origin": "从矿里炼出来的",
+    "sense": "硬、能敲能焊"
+  },
+  "scene": {
+    "main": "他手里卷着一块银亮的薄板，工作台上还压着几张——硬、能敲能焊、导电导热的那种材料，就是它",
+    "sub": "形容词是 metallic",
+    "template": "metal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "metal",
+      "p": "/ˈmetl/",
+      "m": "金属"
+    },
+    {
+      "pos": "adj.",
+      "w": "metallic",
+      "p": "/məˈtælɪk/",
+      "m": "金属的"
+    },
+    {
+      "pos": "n.",
+      "w": "steel",
+      "p": "/stiːl/",
+      "m": "钢"
+    },
+    {
+      "pos": "n.",
+      "w": "iron",
+      "p": "/ˈaɪən/",
+      "m": "铁"
+    },
+    {
+      "pos": "n.",
+      "w": "gold",
+      "p": "/ɡəʊld/",
+      "m": "黄金"
+    },
+    {
+      "pos": "n.",
+      "w": "material",
+      "p": "/məˈtɪəriəl/",
+      "m": "材料"
+    },
+    {
+      "pos": "n.",
+      "w": "alloy",
+      "p": "/ˈælɔɪ/",
+      "m": "合金"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of metal",
+      "meaning": "一块金属"
+    },
+    {
+      "pattern": "heavy metal",
+      "meaning": "重金属"
+    },
+    {
+      "pattern": "metal work",
+      "meaning": "金属活儿"
+    },
+    {
+      "pattern": "scrap metal",
+      "meaning": "废金属"
+    },
+    {
+      "pattern": "a metal box",
+      "meaning": "金属盒"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The frame is made of light {{w}}.",
+      "cn": "这个框架是轻金属做的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the {{w}} sheet into two halves.",
+      "cn": "他把金属板切成两半。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Scrap {{w}} is collected and melted again.",
+      "cn": "废金属被回收再熔化。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The door has a cold {{w}} handle.",
+      "cn": "这扇门有一个冰凉的金属把手。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "统称不可数",
+      "text": "说 a piece of metal。",
+      "wrong": "a metal 表一块金属",
+      "right": "a piece of metal"
+    },
+    {
+      "tip": "形容词是 metallic",
+      "text": "不是 metal。",
+      "wrong": "a metal sound",
+      "right": "a metallic sound"
+    },
+    {
+      "tip": "metal 与 medal 拼写不同",
+      "text": "medal 是奖牌。",
+      "wrong": "a metal 表奖牌",
+      "right": "a medal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "metal",
+        "金属",
+        "a piece of metal"
+      ],
+      [
+        "metallic",
+        "金属的",
+        "a metallic taste"
+      ],
+      [
+        "steel",
+        "钢",
+        "a steel bridge"
+      ],
+      [
+        "iron",
+        "铁",
+        "an iron gate"
+      ],
+      [
+        "material",
+        "材料",
+        "building materials"
+      ]
+    ],
+    "chant": "金属 metal，金属的 metallic，钢 steel，铁 iron。"
+  },
+  "fills": [
+    {
+      "sentence": "The frame is made of light ___.",
+      "answer": "metal",
+      "hint": "金属"
+    },
+    {
+      "sentence": "He cut the ___ sheet into two halves.",
+      "answer": "metal",
+      "hint": "金属"
+    },
+    {
+      "sentence": "Scrap ___ is collected and melted again.",
+      "answer": "metal",
+      "hint": "废金属"
+    },
+    {
+      "sentence": "The door has a cold ___ handle.",
+      "answer": "metal",
+      "hint": "金属"
+    },
+    {
+      "sentence": "The box is too heavy because it is made of ___.",
+      "answer": "metal",
+      "hint": "金属"
+    }
+  ],
+  "review": [
+    "复述卷着金属板的画面",
+    "统称不可数",
+    "metallic 是形容词",
+    "medal 是奖牌"
+  ],
+  "writeSample": "The frame is made of light {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "lovely",
+  "ipaUK": "ˈlʌvli",
+  "ipaUS": "ˈlʌvli",
+  "pos": "adj.",
+  "gloss": "美好的 · 可爱的",
+  "skin": {
+    "name": "美好的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "lovely < love（爱）+ -ly",
+    "origin": "让人见了就想爱",
+    "sense": "看着心里舒服"
+  },
+  "scene": {
+    "main": "窗边桌上摆着一大束黄花，她坐着看得出神——看着让人心里舒服、忍不住想夸的，就是它",
+    "sub": "口语里约等于 very nice",
+    "template": "lovely",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "lovely",
+      "p": "/ˈlʌvli/",
+      "m": "美好的"
+    },
+    {
+      "pos": "n.",
+      "w": "love",
+      "p": "/lʌv/",
+      "m": "爱"
+    },
+    {
+      "pos": "adj.",
+      "w": "loving",
+      "p": "/ˈlʌvɪŋ/",
+      "m": "有爱的"
+    },
+    {
+      "pos": "adj.",
+      "w": "beautiful",
+      "p": "/ˈbjuːtɪfl/",
+      "m": "美丽的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pleasant",
+      "p": "/ˈpleznt/",
+      "m": "愉快的"
+    },
+    {
+      "pos": "adj.",
+      "w": "charming",
+      "p": "/ˈtʃɑːmɪŋ/",
+      "m": "迷人的"
+    },
+    {
+      "pos": "adj.",
+      "w": "nice",
+      "p": "/naɪs/",
+      "m": "好的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a lovely day",
+      "meaning": "美好的一天"
+    },
+    {
+      "pattern": "lovely weather",
+      "meaning": "好天气"
+    },
+    {
+      "pattern": "look lovely",
+      "meaning": "看着好看"
+    },
+    {
+      "pattern": "a lovely idea",
+      "meaning": "好主意"
+    },
+    {
+      "pattern": "how lovely",
+      "meaning": "真好啊"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What a {{w}} garden you have!",
+      "cn": "你的花园真美！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had {{w}} weather all week.",
+      "cn": "我们这一周天气都很好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She looked {{w}} in that blue dress.",
+      "cn": "她穿那条蓝裙子很好看。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was {{w}} of you to help us.",
+      "cn": "你来帮我们真是太好了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lovely 是\"美好、可爱\"",
+      "text": "不指爱情，爱情是 loving。",
+      "wrong": "a lovely wife 表有爱的妻子",
+      "right": "a loving wife"
+    },
+    {
+      "tip": "lovely 用 a，不用 an",
+      "text": "辅音开头。",
+      "wrong": "an lovely day",
+      "right": "a lovely day"
+    },
+    {
+      "tip": "lovely 是口语常用词",
+      "text": "正式文书少用。",
+      "wrong": "公文里写 lovely",
+      "right": "公文写 favourable"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lovely",
+        "美好的",
+        "a lovely day"
+      ],
+      [
+        "beautiful",
+        "美丽的",
+        "a beautiful view"
+      ],
+      [
+        "nice",
+        "好的",
+        "a nice person"
+      ],
+      [
+        "pleasant",
+        "愉快的",
+        "a pleasant trip"
+      ],
+      [
+        "loving",
+        "有爱的",
+        "a loving family"
+      ]
+    ],
+    "chant": "美好 lovely，美丽 beautiful，愉快 pleasant，有爱 loving。"
+  },
+  "fills": [
+    {
+      "sentence": "What a ___ garden you have!",
+      "answer": "lovely",
+      "hint": "美"
+    },
+    {
+      "sentence": "We had ___ weather all week.",
+      "answer": "lovely",
+      "hint": "好"
+    },
+    {
+      "sentence": "She looked ___ in that blue dress.",
+      "answer": "lovely",
+      "hint": "好看"
+    },
+    {
+      "sentence": "It was ___ of you to help us.",
+      "answer": "lovely",
+      "hint": "好"
+    },
+    {
+      "sentence": "They spent a ___ afternoon by the lake.",
+      "answer": "lovely",
+      "hint": "美好"
+    }
+  ],
+  "review": [
+    "复述窗边看花的画面",
+    "lovely 是口语好词",
+    "不指爱情（那是 loving）",
+    "冠词用 a"
+  ],
+  "writeSample": "What a {{w}} garden you have!"
+}

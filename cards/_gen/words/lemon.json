@@ -1,0 +1,210 @@
+{
+  "word": "lemon",
+  "ipaUK": "ˈlemən",
+  "ipaUS": "ˈlemən",
+  "pos": "n.",
+  "gloss": "柠檬",
+  "skin": {
+    "name": "柠檬",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "lemon < 波斯 limun（柑橘）",
+    "origin": "那种酸得眯眼的黄果",
+    "sense": "黄皮、酸汁"
+  },
+  "scene": {
+    "main": "木砧板上搁着一个黄得发亮的果子，旁边切开的半个露出果肉——酸得让人眯眼的那种黄皮果，就是它",
+    "sub": "黄的是 lemon，绿的是 lime",
+    "template": "lemon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lemon",
+      "p": "/ˈlemən/",
+      "m": "柠檬"
+    },
+    {
+      "pos": "n.",
+      "w": "lemonade",
+      "p": "/ˌleməˈneɪd/",
+      "m": "柠檬水"
+    },
+    {
+      "pos": "n.",
+      "w": "lime",
+      "p": "/laɪm/",
+      "m": "青柠"
+    },
+    {
+      "pos": "n.",
+      "w": "orange",
+      "p": "/ˈɒrɪndʒ/",
+      "m": "橙子"
+    },
+    {
+      "pos": "adj.",
+      "w": "sour",
+      "p": "/ˈsaʊə/",
+      "m": "酸的"
+    },
+    {
+      "pos": "n.",
+      "w": "juice",
+      "p": "/dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "n.",
+      "w": "peel",
+      "p": "/piːl/",
+      "m": "果皮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lemon juice",
+      "meaning": "柠檬汁"
+    },
+    {
+      "pattern": "a slice of lemon",
+      "meaning": "一片柠檬"
+    },
+    {
+      "pattern": "lemon tea",
+      "meaning": "柠檬茶"
+    },
+    {
+      "pattern": "squeeze a lemon",
+      "meaning": "挤柠檬"
+    },
+    {
+      "pattern": "lemon peel",
+      "meaning": "柠檬皮"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Add a few drops of {{w}} juice to the fish.",
+      "cn": "往鱼上滴几滴柠檬汁。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She likes {{w}} tea with a little honey.",
+      "cn": "她喜欢加一点蜂蜜的柠檬茶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Squeeze the {{w}} and pour the juice over the salad.",
+      "cn": "挤柠檬，把汁浇在沙拉上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}}s in this shop are fresh and cheap.",
+      "cn": "这家店的柠檬又新鲜又便宜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lemon 可数",
+      "text": "one lemon, two lemons。",
+      "wrong": "a lemon 不可数",
+      "right": "a lemon 可数"
+    },
+    {
+      "tip": "果汁是不可数",
+      "text": "some lemon juice。",
+      "wrong": "a lemon juice",
+      "right": "some lemon juice"
+    },
+    {
+      "tip": "sour 是形容词",
+      "text": "说味道酸用 sour。",
+      "wrong": "It tastes lemon.",
+      "right": "It tastes sour."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lemon",
+        "柠檬",
+        "a slice of lemon"
+      ],
+      [
+        "lime",
+        "青柠",
+        "lime juice"
+      ],
+      [
+        "orange",
+        "橙子",
+        "an orange"
+      ],
+      [
+        "sour",
+        "酸的",
+        "a sour taste"
+      ],
+      [
+        "grapefruit",
+        "西柚",
+        "a grapefruit"
+      ]
+    ],
+    "chant": "黄的是 lemon，绿的是 lime，甜的是 orange。"
+  },
+  "fills": [
+    {
+      "sentence": "Add a few drops of ___ juice to the fish.",
+      "answer": "lemon",
+      "hint": "柠檬"
+    },
+    {
+      "sentence": "She likes ___ tea with a little honey.",
+      "answer": "lemon",
+      "hint": "柠檬"
+    },
+    {
+      "sentence": "Squeeze the ___ and pour the juice over the salad.",
+      "answer": "lemon",
+      "hint": "柠檬"
+    },
+    {
+      "sentence": "The ___s in this shop are fresh and cheap.",
+      "answer": "lemon",
+      "hint": "柠檬"
+    },
+    {
+      "sentence": "A thin slice of ___ makes the water taste better.",
+      "answer": "lemon",
+      "hint": "柠檬"
+    }
+  ],
+  "review": [
+    "复述砧板上黄果的画面",
+    "可数，lemons",
+    "lemon juice 不可数",
+    "味道酸用 sour"
+  ],
+  "writeSample": "Add a few drops of {{w}} juice to the fish."
+}

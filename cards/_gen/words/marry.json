@@ -1,0 +1,210 @@
+{
+  "word": "marry",
+  "ipaUK": "ˈmæri",
+  "ipaUS": "ˈmæri",
+  "pos": "v.",
+  "gloss": "结婚 · 嫁娶",
+  "skin": {
+    "name": "结婚",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "marry < 拉丁 maritus（丈夫）",
+    "origin": "结成一家人",
+    "sense": "花拱门下两人对面站"
+  },
+  "scene": {
+    "main": "花拱门下两个人面对面站着，一个穿白纱，旁边站满人——两个人正式结成一家这件事，就是它",
+    "sub": "marry sb，不加 with",
+    "template": "marry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "marry",
+      "p": "/ˈmæri/",
+      "m": "结婚"
+    },
+    {
+      "pos": "n.",
+      "w": "marriage",
+      "p": "/ˈmærɪdʒ/",
+      "m": "婚姻"
+    },
+    {
+      "pos": "adj.",
+      "w": "married",
+      "p": "/ˈmærid/",
+      "m": "已婚的"
+    },
+    {
+      "pos": "n.",
+      "w": "wedding",
+      "p": "/ˈwedɪŋ/",
+      "m": "婚礼"
+    },
+    {
+      "pos": "adj.",
+      "w": "single",
+      "p": "/ˈsɪŋɡl/",
+      "m": "单身的"
+    },
+    {
+      "pos": "v.",
+      "w": "divorce",
+      "p": "/dɪˈvɔːs/",
+      "m": "离婚"
+    },
+    {
+      "pos": "n.",
+      "w": "husband",
+      "p": "/ˈhʌzbənd/",
+      "m": "丈夫"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "marry somebody",
+      "meaning": "和某人结婚"
+    },
+    {
+      "pattern": "get married",
+      "meaning": "结婚"
+    },
+    {
+      "pattern": "be married to",
+      "meaning": "与…已婚"
+    },
+    {
+      "pattern": "marry into",
+      "meaning": "嫁入"
+    },
+    {
+      "pattern": "a married couple",
+      "meaning": "一对夫妻"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They {{w}}ied in a small church last June.",
+      "cn": "他们去年六月在一座小教堂结婚。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}}ied to a doctor from the same town.",
+      "cn": "她嫁给了一个同镇的医生。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Will you {{w}} me?",
+      "cn": "你愿意嫁给我吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ied late, at the age of forty.",
+      "cn": "他结婚晚，四十岁才成家。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"和某人结婚\"是 marry sb",
+      "text": "不加 with。",
+      "wrong": "marry with him",
+      "right": "marry him"
+    },
+    {
+      "tip": "\"结婚了\"是 get married",
+      "text": "状态用 be married。",
+      "wrong": "get marry",
+      "right": "get married"
+    },
+    {
+      "tip": "\"与…已婚\"是 be married to",
+      "text": "不用 with。",
+      "wrong": "be married with sb",
+      "right": "be married to sb"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "marry",
+        "结婚",
+        "marry him"
+      ],
+      [
+        "marriage",
+        "婚姻",
+        "a happy marriage"
+      ],
+      [
+        "married",
+        "已婚的",
+        "a married man"
+      ],
+      [
+        "wedding",
+        "婚礼",
+        "a summer wedding"
+      ],
+      [
+        "divorce",
+        "离婚",
+        "file for divorce"
+      ]
+    ],
+    "chant": "结婚 marry，婚姻 marriage，已婚的 married，婚礼 wedding。"
+  },
+  "fills": [
+    {
+      "sentence": "They ___ied in a small church last June.",
+      "answer": "marry",
+      "hint": "结婚"
+    },
+    {
+      "sentence": "She is ___ied to a doctor from the same town.",
+      "answer": "marry",
+      "hint": "嫁"
+    },
+    {
+      "sentence": "Will you ___ me?",
+      "answer": "marry",
+      "hint": "嫁"
+    },
+    {
+      "sentence": "He ___ied late, at the age of forty.",
+      "answer": "marry",
+      "hint": "成家"
+    },
+    {
+      "sentence": "They plan to ___ next spring.",
+      "answer": "marry",
+      "hint": "结婚"
+    }
+  ],
+  "review": [
+    "复述花拱门下新人的画面",
+    "marry sb 不加 with",
+    "get married 表动作",
+    "be married to"
+  ],
+  "writeSample": "They {{w}}ied in a small church last June."
+}

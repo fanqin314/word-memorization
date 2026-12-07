@@ -1,0 +1,210 @@
+{
+  "word": "loud",
+  "ipaUK": "laʊd",
+  "ipaUS": "laʊd",
+  "pos": "adj. · adv.",
+  "gloss": "响亮的 · 大声的",
+  "skin": {
+    "name": "响亮的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "loud < 古英语 hlud（声音大）",
+    "origin": "声音传得远",
+    "sense": "震得耳朵发麻"
+  },
+  "scene": {
+    "main": "他抡起鼓棒砸下去，鼓面震得人耳朵发麻——声音大到盖过别的、想不听都不行的，就是它",
+    "sub": "loud 是声音大，不是东西大",
+    "template": "loud",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "loud",
+      "p": "/laʊd/",
+      "m": "响亮的"
+    },
+    {
+      "pos": "adv.",
+      "w": "loudly",
+      "p": "/ˈlaʊdli/",
+      "m": "大声地"
+    },
+    {
+      "pos": "adv.",
+      "w": "aloud",
+      "p": "/əˈlaʊd/",
+      "m": "出声地"
+    },
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪声"
+    },
+    {
+      "pos": "adj.",
+      "w": "noisy",
+      "p": "/ˈnɔɪzi/",
+      "m": "吵闹的"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "out loud",
+      "meaning": "出声地"
+    },
+    {
+      "pattern": "loud music",
+      "meaning": "大音量的音乐"
+    },
+    {
+      "pattern": "a loud voice",
+      "meaning": "大嗓门"
+    },
+    {
+      "pattern": "loud and clear",
+      "meaning": "清楚响亮"
+    },
+    {
+      "pattern": "too loud",
+      "meaning": "太响"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The music was so {{w}} that we had to shout.",
+      "cn": "音乐太响，我们只能喊话。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He read the letter {{w}} to the whole family.",
+      "cn": "他把信大声念给全家听。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please turn the radio down; it is too {{w}}.",
+      "cn": "把收音机调小点，太响了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her voice came through {{w}} and clear.",
+      "cn": "她的声音清晰响亮地传过来。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "loud 是形容词，loudly 是副词",
+      "text": "修饰动词用 loudly。",
+      "wrong": "speak loud 表大声说（口语可）",
+      "right": "speak loudly"
+    },
+    {
+      "tip": "aloud 是\"出声地\"",
+      "text": "不是\"大声地\"。",
+      "wrong": "read aloud 表大声读",
+      "right": "aloud 表出声"
+    },
+    {
+      "tip": "声音大不用 big",
+      "text": "用 loud。",
+      "wrong": "a big voice 表嗓门大",
+      "right": "a loud voice"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "loud",
+        "响的",
+        "a loud bang"
+      ],
+      [
+        "loudly",
+        "响亮地",
+        "shout loudly"
+      ],
+      [
+        "aloud",
+        "出声地",
+        "read aloud"
+      ],
+      [
+        "noisy",
+        "吵闹的",
+        "a noisy street"
+      ],
+      [
+        "quiet",
+        "安静的",
+        "a quiet room"
+      ]
+    ],
+    "chant": "声音大 loud，大声地 loudly，出声地 aloud，吵闹的 noisy。"
+  },
+  "fills": [
+    {
+      "sentence": "The music was so ___ that we had to shout.",
+      "answer": "loud",
+      "hint": "响"
+    },
+    {
+      "sentence": "He read the letter ___ to the whole family.",
+      "answer": "loud",
+      "hint": "大声"
+    },
+    {
+      "sentence": "Please turn the radio down; it is too ___.",
+      "answer": "loud",
+      "hint": "响"
+    },
+    {
+      "sentence": "Her voice came through ___ and clear.",
+      "answer": "loud",
+      "hint": "响亮"
+    },
+    {
+      "sentence": "A ___ bang made everyone jump.",
+      "answer": "loud",
+      "hint": "响"
+    }
+  ],
+  "review": [
+    "复述敲大鼓的画面",
+    "loud 形容词，loudly 副词",
+    "aloud 是出声地",
+    "不用 big 说声音"
+  ],
+  "writeSample": "The music was so {{w}} that we had to shout."
+}

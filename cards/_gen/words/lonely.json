@@ -1,0 +1,210 @@
+{
+  "word": "lonely",
+  "ipaUK": "ˈləʊnli",
+  "ipaUS": "ˈloʊnli",
+  "pos": "adj.",
+  "gloss": "孤独的 · 寂寞的",
+  "skin": {
+    "name": "孤独的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "lonely < alone（独自）+ -ly",
+    "origin": "独自一人的滋味",
+    "sense": "身边没人，心里发空"
+  },
+  "scene": {
+    "main": "公园长椅上一个人坐着，远处草地上几个人说笑成一堆——身边没人、心里发空的那种，就是它",
+    "sub": "lonely 是心里空，alone 是独自",
+    "template": "lonely",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "lonely",
+      "p": "/ˈləʊnli/",
+      "m": "孤独的"
+    },
+    {
+      "pos": "adj.",
+      "w": "alone",
+      "p": "/əˈləʊn/",
+      "m": "独自的"
+    },
+    {
+      "pos": "n.",
+      "w": "loneliness",
+      "p": "/ˈləʊnlinəs/",
+      "m": "孤独"
+    },
+    {
+      "pos": "adj.",
+      "w": "lone",
+      "p": "/ləʊn/",
+      "m": "单独的"
+    },
+    {
+      "pos": "adj.",
+      "w": "solitary",
+      "p": "/ˈsɒlətri/",
+      "m": "独居的"
+    },
+    {
+      "pos": "adj.",
+      "w": "isolated",
+      "p": "/ˈaɪsəleɪtɪd/",
+      "m": "与世隔绝的"
+    },
+    {
+      "pos": "n.",
+      "w": "companion",
+      "p": "/kəmˈpæniən/",
+      "m": "同伴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel lonely",
+      "meaning": "感到孤独"
+    },
+    {
+      "pattern": "a lonely old man",
+      "meaning": "孤独的老人"
+    },
+    {
+      "pattern": "a lonely road",
+      "meaning": "荒凉的路"
+    },
+    {
+      "pattern": "lonely at heart",
+      "meaning": "心里空落"
+    },
+    {
+      "pattern": "live alone",
+      "meaning": "独自生活"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She felt {{w}} in the big city at first.",
+      "cn": "初到大城市时她觉得孤单。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old man lives alone but is never {{w}}.",
+      "cn": "老人独居，却从不觉得孤单。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} road ran through the empty fields.",
+      "cn": "一条荒凉的路穿过空荡的田野。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many students feel {{w}} during their first term.",
+      "cn": "许多学生第一学期会感到孤独。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lonely 是心情，alone 是状态",
+      "text": "一个人不一定孤独。",
+      "wrong": "alone 表孤独",
+      "right": "lonely 表孤独"
+    },
+    {
+      "tip": "lonely 带 -ly 但是形容词",
+      "text": "不是副词。",
+      "wrong": "He walked lonely.",
+      "right": "He walked alone."
+    },
+    {
+      "tip": "名词是 loneliness",
+      "text": "不是 lonelyness。",
+      "wrong": "lonelyness",
+      "right": "loneliness"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lonely",
+        "孤独的",
+        "a lonely night"
+      ],
+      [
+        "alone",
+        "独自的",
+        "live alone"
+      ],
+      [
+        "solitary",
+        "独居的",
+        "a solitary life"
+      ],
+      [
+        "isolated",
+        "孤立的",
+        "an isolated village"
+      ],
+      [
+        "single",
+        "单身的",
+        "a single man"
+      ]
+    ],
+    "chant": "心里空是 lonely，一个人是 alone，单身是 single。"
+  },
+  "fills": [
+    {
+      "sentence": "She felt ___ in the big city at first.",
+      "answer": "lonely",
+      "hint": "孤独"
+    },
+    {
+      "sentence": "The old man lives alone but is never ___.",
+      "answer": "lonely",
+      "hint": "孤单"
+    },
+    {
+      "sentence": "A ___ road ran through the empty fields.",
+      "answer": "lonely",
+      "hint": "荒凉"
+    },
+    {
+      "sentence": "Many students feel ___ during their first term.",
+      "answer": "lonely",
+      "hint": "孤独"
+    },
+    {
+      "sentence": "He felt ___ after his friends moved away.",
+      "answer": "lonely",
+      "hint": "寂寞"
+    }
+  ],
+  "review": [
+    "复述长椅独坐的画面",
+    "lonely 心情，alone 状态",
+    "-ly 但是形容词",
+    "名词 loneliness"
+  ],
+  "writeSample": "She felt {{w}} in the big city at first."
+}

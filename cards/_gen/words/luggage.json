@@ -1,0 +1,210 @@
+{
+  "word": "luggage",
+  "ipaUK": "ˈlʌɡɪdʒ",
+  "ipaUS": "ˈlʌɡɪdʒ",
+  "pos": "n.",
+  "gloss": "行李",
+  "skin": {
+    "name": "行李",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "luggage < lug（拖拽）+ -age（集合）",
+    "origin": "拖着走的那些东西",
+    "sense": "大包小箱一车推着"
+  },
+  "scene": {
+    "main": "机场里一车箱子叠得老高，人推着往前走，窗外停着飞机——出门带的这些大包小箱，合起来就是它",
+    "sub": "不可数，不说 a luggage",
+    "template": "luggage",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "luggage",
+      "p": "/ˈlʌɡɪdʒ/",
+      "m": "行李（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "baggage",
+      "p": "/ˈbæɡɪdʒ/",
+      "m": "行李（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "suitcase",
+      "p": "/ˈsuːtkeɪs/",
+      "m": "手提箱"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "包"
+    },
+    {
+      "pos": "n.",
+      "w": "pack",
+      "p": "/pæk/",
+      "m": "打包"
+    },
+    {
+      "pos": "n.",
+      "w": "trunk",
+      "p": "/trʌŋk/",
+      "m": "大箱"
+    },
+    {
+      "pos": "n.",
+      "w": "cart",
+      "p": "/kɑːt/",
+      "m": "推车"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a piece of luggage",
+      "meaning": "一件行李"
+    },
+    {
+      "pattern": "hand luggage",
+      "meaning": "随身行李"
+    },
+    {
+      "pattern": "a luggage cart",
+      "meaning": "行李车"
+    },
+    {
+      "pattern": "check the luggage",
+      "meaning": "托运行李"
+    },
+    {
+      "pattern": "luggage allowance",
+      "meaning": "行李限额"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "You can take one piece of {{w}} on the plane.",
+      "cn": "上飞机可以带一件行李。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her {{w}} was lost between two airports.",
+      "cn": "她的行李在两个机场之间丢了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He put the {{w}} on the cart and walked out.",
+      "cn": "他把行李放上推车走了出去。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hand {{w}} must fit under the seat.",
+      "cn": "随身行李必须能放进座位下面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "luggage 不可数",
+      "text": "说 a piece of luggage。",
+      "wrong": "a luggage",
+      "right": "a piece of luggage"
+    },
+    {
+      "tip": "美式常用 baggage",
+      "text": "意思一样。",
+      "wrong": "baggage 指别的",
+      "right": "两者都是行李"
+    },
+    {
+      "tip": "\"收拾行李\"说 pack",
+      "text": "不用 make luggage。",
+      "wrong": "make luggage",
+      "right": "pack"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "luggage",
+        "行李（英）",
+        "a piece of luggage"
+      ],
+      [
+        "baggage",
+        "行李（美）",
+        "hand baggage"
+      ],
+      [
+        "suitcase",
+        "手提箱",
+        "a heavy suitcase"
+      ],
+      [
+        "bag",
+        "包",
+        "a shoulder bag"
+      ],
+      [
+        "trunk",
+        "大箱",
+        "a wooden trunk"
+      ]
+    ],
+    "chant": "行李 luggage / baggage，箱子 suitcase，包 bag。"
+  },
+  "fills": [
+    {
+      "sentence": "You can take one piece of ___ on the plane.",
+      "answer": "luggage",
+      "hint": "行李"
+    },
+    {
+      "sentence": "Her ___ was lost between two airports.",
+      "answer": "luggage",
+      "hint": "行李"
+    },
+    {
+      "sentence": "He put the ___ on the cart and walked out.",
+      "answer": "luggage",
+      "hint": "行李"
+    },
+    {
+      "sentence": "Hand ___ must fit under the seat.",
+      "answer": "luggage",
+      "hint": "行李"
+    },
+    {
+      "sentence": "The ___ allowance is twenty kilos.",
+      "answer": "luggage",
+      "hint": "行李"
+    }
+  ],
+  "review": [
+    "复述推车堆箱的画面",
+    "不可数，a piece of",
+    "英 luggage，美 baggage",
+    "复数不加 s"
+  ],
+  "writeSample": "You can take one piece of {{w}} on the plane."
+}

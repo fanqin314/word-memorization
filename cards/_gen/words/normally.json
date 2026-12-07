@@ -1,0 +1,210 @@
+{
+  "word": "normally",
+  "ipaUK": "ˈnɔːməli",
+  "ipaUS": "ˈnɔːrməli",
+  "pos": "adv.",
+  "gloss": "通常 · 正常情况下",
+  "skin": {
+    "name": "通常",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "normally < normal（正常）+ -ly",
+    "origin": "照平常那样",
+    "sense": "十回九回都如此"
+  },
+  "scene": {
+    "main": "这条小路她每天都走一趟，远处那栋楼就是她的去处——照老规矩、十回有九回都这样，就用它说",
+    "sub": "位置多在动词前",
+    "template": "normally",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "normally",
+      "p": "/ˈnɔːməli/",
+      "m": "通常"
+    },
+    {
+      "pos": "adj.",
+      "w": "normal",
+      "p": "/ˈnɔːml/",
+      "m": "正常的"
+    },
+    {
+      "pos": "adv.",
+      "w": "usually",
+      "p": "/ˈjuːʒuəli/",
+      "m": "通常"
+    },
+    {
+      "pos": "adv.",
+      "w": "generally",
+      "p": "/ˈdʒenrəli/",
+      "m": "一般地"
+    },
+    {
+      "pos": "adv.",
+      "w": "rarely",
+      "p": "/ˈreəli/",
+      "m": "很少"
+    },
+    {
+      "pos": "adv.",
+      "w": "always",
+      "p": "/ˈɔːlweɪz/",
+      "m": "总是"
+    },
+    {
+      "pos": "adj.",
+      "w": "abnormal",
+      "p": "/æbˈnɔːml/",
+      "m": "反常的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "normally work",
+      "meaning": "通常工作"
+    },
+    {
+      "pattern": "normally quiet",
+      "meaning": "通常安静"
+    },
+    {
+      "pattern": "normally take",
+      "meaning": "通常花（时间）"
+    },
+    {
+      "pattern": "normally at home",
+      "meaning": "通常在家"
+    },
+    {
+      "pattern": "behave normally",
+      "meaning": "举止如常"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} get up at six.",
+      "cn": "我通常六点起床。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop is {{w}} closed on Mondays.",
+      "cn": "这家店周一通常关门。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is {{w}} very quiet in class.",
+      "cn": "他在班上通常很安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was late, which is not {{w}} for her.",
+      "cn": "她迟到了，这不像她平常。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "normally 是副词，normal 是形容词",
+      "text": "别混。",
+      "wrong": "He is normal late.",
+      "right": "He is normally late."
+    },
+    {
+      "tip": "位置在动词前或句首",
+      "text": "少放句末。",
+      "wrong": "get up normally",
+      "right": "normally get up"
+    },
+    {
+      "tip": "normally 不等于 always",
+      "text": "只表\"通常\"。",
+      "wrong": "normally 表总是",
+      "right": "always"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "normally",
+        "通常",
+        "normally quiet"
+      ],
+      [
+        "usually",
+        "通常",
+        "usually late"
+      ],
+      [
+        "generally",
+        "一般地",
+        "generally speaking"
+      ],
+      [
+        "rarely",
+        "很少",
+        "rarely seen"
+      ],
+      [
+        "always",
+        "总是",
+        "always ready"
+      ]
+    ],
+    "chant": "通常 normally，一般 usually，很少 rarely，总是 always。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ get up at six.",
+      "answer": "normally",
+      "hint": "通常"
+    },
+    {
+      "sentence": "The shop is ___ closed on Mondays.",
+      "answer": "normally",
+      "hint": "通常"
+    },
+    {
+      "sentence": "He is ___ very quiet in class.",
+      "answer": "normally",
+      "hint": "通常"
+    },
+    {
+      "sentence": "She was late, which is not ___ for her.",
+      "answer": "normally",
+      "hint": "平常"
+    },
+    {
+      "sentence": "The train ___ arrives on time.",
+      "answer": "normally",
+      "hint": "通常"
+    }
+  ],
+  "review": [
+    "复述小路走去楼里的画面",
+    "副词，修饰动词",
+    "不等于 always",
+    "位置在动词前"
+  ],
+  "writeSample": "I {{w}} get up at six."
+}

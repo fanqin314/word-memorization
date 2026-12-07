@@ -1,0 +1,210 @@
+{
+  "word": "normal",
+  "ipaUK": "ˈnɔːml",
+  "ipaUS": "ˈnɔːrml",
+  "pos": "adj.",
+  "gloss": "正常的 · 通常的",
+  "skin": {
+    "name": "正常的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "normal < 拉丁 norma（规矩）",
+    "origin": "照着规矩来的",
+    "sense": "没出岔子"
+  },
+  "scene": {
+    "main": "一家四口照常围在餐桌边吃饭，谁也没多说什么——跟平常一个样、一点岔子没出的，就用它形容",
+    "sub": "反义是 abnormal",
+    "template": "normal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "normal",
+      "p": "/ˈnɔːml/",
+      "m": "正常的"
+    },
+    {
+      "pos": "adv.",
+      "w": "normally",
+      "p": "/ˈnɔːməli/",
+      "m": "通常"
+    },
+    {
+      "pos": "adj.",
+      "w": "abnormal",
+      "p": "/æbˈnɔːml/",
+      "m": "反常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "usual",
+      "p": "/ˈjuːʒuəl/",
+      "m": "通常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ordinary",
+      "p": "/ˈɔːdnri/",
+      "m": "普通的"
+    },
+    {
+      "pos": "adj.",
+      "w": "strange",
+      "p": "/streɪndʒ/",
+      "m": "奇怪的"
+    },
+    {
+      "pos": "n.",
+      "w": "standard",
+      "p": "/ˈstændəd/",
+      "m": "标准"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "as normal",
+      "meaning": "照常"
+    },
+    {
+      "pattern": "normal life",
+      "meaning": "正常生活"
+    },
+    {
+      "pattern": "a normal day",
+      "meaning": "平常的一天"
+    },
+    {
+      "pattern": "above normal",
+      "meaning": "高于正常"
+    },
+    {
+      "pattern": "return to normal",
+      "meaning": "恢复正常"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Everything looked {{w}} when I got home.",
+      "cn": "我到家时一切看着都正常。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is {{w}} to feel tired after such a trip.",
+      "cn": "这样一趟下来累是正常的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The train was late, which is not {{w}}.",
+      "cn": "火车晚点了，这不正常。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Life slowly returned to {{w}} after the flood.",
+      "cn": "洪水过后生活慢慢恢复正常。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "normal 反义 abnormal",
+      "text": "不用 unnormal。",
+      "wrong": "unnormal",
+      "right": "abnormal"
+    },
+    {
+      "tip": "\"照常\"是 as normal",
+      "text": "不用 like normal。",
+      "wrong": "like normal",
+      "right": "as normal"
+    },
+    {
+      "tip": "normally 是副词",
+      "text": "修饰动词。",
+      "wrong": "normal 作副词",
+      "right": "normally"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "normal",
+        "正常的",
+        "a normal day"
+      ],
+      [
+        "usual",
+        "通常的",
+        "as usual"
+      ],
+      [
+        "ordinary",
+        "普通的",
+        "an ordinary man"
+      ],
+      [
+        "abnormal",
+        "反常的",
+        "abnormal weather"
+      ],
+      [
+        "standard",
+        "标准的",
+        "standard size"
+      ]
+    ],
+    "chant": "正常 normal，通常 usual，普通 ordinary，反常 abnormal。"
+  },
+  "fills": [
+    {
+      "sentence": "Everything looked ___ when I got home.",
+      "answer": "normal",
+      "hint": "正常"
+    },
+    {
+      "sentence": "It is ___ to feel tired after such a trip.",
+      "answer": "normal",
+      "hint": "正常"
+    },
+    {
+      "sentence": "The train was late, which is not ___.",
+      "answer": "normal",
+      "hint": "正常"
+    },
+    {
+      "sentence": "Life slowly returned to ___ after the flood.",
+      "answer": "normal",
+      "hint": "正常"
+    },
+    {
+      "sentence": "Things are back to ___ after the holiday.",
+      "answer": "normal",
+      "hint": "正常"
+    }
+  ],
+  "review": [
+    "复述一家四口吃饭的画面",
+    "反义 abnormal",
+    "as normal 照常",
+    "副词 normally"
+  ],
+  "writeSample": "Everything looked {{w}} when I got home."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "oil",
+  "ipaUK": "ɔɪl",
+  "ipaUS": "ɔɪl",
+  "pos": "n. · v.",
+  "gloss": "石油 · 油",
+  "skin": {
+    "name": "石油 · 油",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "oil < 拉丁 oleum（油）",
+    "origin": "地底下抽上来的黑稠",
+    "sense": "也指做菜的油"
+  },
+  "scene": {
+    "main": "田野上一台磕头机一起一落，脚边那滩黑亮的东西黏得发稠——从地下抽上来、能炼汽油的，就是它",
+    "sub": "oil 也指食用油",
+    "template": "oil",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "oil",
+      "p": "/ɔɪl/",
+      "m": "石油；油"
+    },
+    {
+      "pos": "adj.",
+      "w": "oily",
+      "p": "/ˈɔɪli/",
+      "m": "油腻的"
+    },
+    {
+      "pos": "n.",
+      "w": "petrol",
+      "p": "/ˈpetrəl/",
+      "m": "汽油（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "fuel",
+      "p": "/ˈfjuːəl/",
+      "m": "燃料"
+    },
+    {
+      "pos": "n.",
+      "w": "gas",
+      "p": "/ɡæs/",
+      "m": "汽油（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "grease",
+      "p": "/ɡriːs/",
+      "m": "油脂"
+    },
+    {
+      "pos": "v.",
+      "w": "pour",
+      "p": "/pɔː/",
+      "m": "倒"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "crude oil",
+      "meaning": "原油"
+    },
+    {
+      "pattern": "cooking oil",
+      "meaning": "食用油"
+    },
+    {
+      "pattern": "an oil field",
+      "meaning": "油田"
+    },
+    {
+      "pattern": "oil prices",
+      "meaning": "油价"
+    },
+    {
+      "pattern": "pour oil",
+      "meaning": "倒油"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The country exports crude {{w}} to many regions.",
+      "cn": "该国向许多地区出口原油。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Heat the {{w}} in the pan before adding the eggs.",
+      "cn": "下蛋前先把锅里的油烧热。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} prices rose sharply last month.",
+      "cn": "上个月油价大幅上涨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The machine needs a drop of {{w}} now and then.",
+      "cn": "这机器时不时要滴点油。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "oil 统称不可数",
+      "text": "说 some oil。",
+      "wrong": "an oil 表一种油（可以）",
+      "right": "两者看语境"
+    },
+    {
+      "tip": "石油是 crude oil",
+      "text": "汽油是 petrol。",
+      "wrong": "oil 表汽油",
+      "right": "petrol"
+    },
+    {
+      "tip": "oily 是形容词",
+      "text": "表\"油腻的\"。",
+      "wrong": "oil 作形容词",
+      "right": "oily"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "oil",
+        "油",
+        "a bottle of oil"
+      ],
+      [
+        "petrol",
+        "汽油（英）",
+        "a litre of petrol"
+      ],
+      [
+        "gas",
+        "汽油（美）",
+        "a gas station"
+      ],
+      [
+        "fuel",
+        "燃料",
+        "fossil fuel"
+      ],
+      [
+        "grease",
+        "油脂",
+        "a spot of grease"
+      ]
+    ],
+    "chant": "油 oil，汽油 petrol / gas，燃料 fuel，油脂 grease。"
+  },
+  "fills": [
+    {
+      "sentence": "The country exports crude ___ to many regions.",
+      "answer": "oil",
+      "hint": "石油"
+    },
+    {
+      "sentence": "Heat the ___ in the pan before adding the eggs.",
+      "answer": "oil",
+      "hint": "油"
+    },
+    {
+      "sentence": "___ prices rose sharply last month.",
+      "answer": "Oil",
+      "hint": "石油"
+    },
+    {
+      "sentence": "The machine needs a drop of ___ now and then.",
+      "answer": "oil",
+      "hint": "油"
+    },
+    {
+      "sentence": "The salad is dressed with olive ___.",
+      "answer": "oil",
+      "hint": "油"
+    }
+  ],
+  "review": [
+    "复述磕头机抽油的画面",
+    "统称不可数",
+    "crude oil 原油",
+    "petrol 是汽油"
+  ],
+  "writeSample": "The country exports crude {{w}} to many regions."
+}

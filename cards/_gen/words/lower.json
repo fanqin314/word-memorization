@@ -1,0 +1,210 @@
+{
+  "word": "lower",
+  "ipaUK": "ˈləʊə",
+  "ipaUS": "ˈloʊər",
+  "pos": "v. · adj.",
+  "gloss": "放低 · 较低的",
+  "skin": {
+    "name": "放低",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "lower < low（低）+ -er（比较）",
+    "origin": "往下挪一档",
+    "sense": "让位置降下来"
+  },
+  "scene": {
+    "main": "她扶着架子上的东西一点点往下挪，孩子站在旁边仰头看——让位置往下走、变低，就是它",
+    "sub": "也是 low 的比较级",
+    "template": "lower",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "lower",
+      "p": "/ˈləʊə/",
+      "m": "放低"
+    },
+    {
+      "pos": "adj.",
+      "w": "low",
+      "p": "/ləʊ/",
+      "m": "低的"
+    },
+    {
+      "pos": "v.",
+      "w": "reduce",
+      "p": "/rɪˈdjuːs/",
+      "m": "减少"
+    },
+    {
+      "pos": "v.",
+      "w": "drop",
+      "p": "/drɒp/",
+      "m": "使落下"
+    },
+    {
+      "pos": "v.",
+      "w": "raise",
+      "p": "/reɪz/",
+      "m": "提高"
+    },
+    {
+      "pos": "n.",
+      "w": "height",
+      "p": "/haɪt/",
+      "m": "高度"
+    },
+    {
+      "pos": "adj.",
+      "w": "lower",
+      "p": "/ˈləʊə/",
+      "m": "较低的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lower the price",
+      "meaning": "降价"
+    },
+    {
+      "pattern": "lower one’s voice",
+      "meaning": "压低声音"
+    },
+    {
+      "pattern": "lower the window",
+      "meaning": "把窗摇下来"
+    },
+    {
+      "pattern": "the lower floor",
+      "meaning": "下面一层"
+    },
+    {
+      "pattern": "lower than",
+      "meaning": "比…低"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed the box slowly onto the floor.",
+      "cn": "她把箱子慢慢放到地上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop {{w}}ed its prices before the holiday.",
+      "cn": "节前店里降了价。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed his voice so nobody could hear.",
+      "cn": "他压低声音，没人听得见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The kitchen is on the {{w}} floor.",
+      "cn": "厨房在下面一层。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lower 既是动词，也是 low 的比较级",
+      "text": "看它在句中的位置。",
+      "wrong": "lower 只作形容词",
+      "right": "两种用法都有"
+    },
+    {
+      "tip": "\"降价\"是 lower the price",
+      "text": "也可说 reduce。",
+      "wrong": "low the price",
+      "right": "lower the price"
+    },
+    {
+      "tip": "lower 后不接 down",
+      "text": "本身已含向下。",
+      "wrong": "lower down the box",
+      "right": "lower the box"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lower",
+        "放低",
+        "lower the box"
+      ],
+      [
+        "low",
+        "低的",
+        "a low wall"
+      ],
+      [
+        "reduce",
+        "减少",
+        "reduce costs"
+      ],
+      [
+        "drop",
+        "使落下",
+        "drop the bag"
+      ],
+      [
+        "raise",
+        "提高",
+        "raise prices"
+      ]
+    ],
+    "chant": "放低 lower，低的 low，减少 reduce，提高 raise。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed the box slowly onto the floor.",
+      "answer": "lower",
+      "hint": "放低"
+    },
+    {
+      "sentence": "The shop ___ed its prices before the holiday.",
+      "answer": "lower",
+      "hint": "降"
+    },
+    {
+      "sentence": "He ___ed his voice so nobody could hear.",
+      "answer": "lower",
+      "hint": "压低"
+    },
+    {
+      "sentence": "The kitchen is on the ___ floor.",
+      "answer": "lower",
+      "hint": "下面"
+    },
+    {
+      "sentence": "They decided to ___ the flag at sunset.",
+      "answer": "lower",
+      "hint": "降下"
+    }
+  ],
+  "review": [
+    "复述往下挪东西的画面",
+    "lower 动词 + 比较级",
+    "lower the price 降价",
+    "不接 down"
+  ],
+  "writeSample": "She {{w}}ed the box slowly onto the floor."
+}

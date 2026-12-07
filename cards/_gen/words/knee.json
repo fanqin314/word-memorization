@@ -1,0 +1,210 @@
+{
+  "word": "knee",
+  "ipaUK": "niː",
+  "ipaUS": "niː",
+  "pos": "n.",
+  "gloss": "膝盖",
+  "skin": {
+    "name": "膝盖",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "knee < 古英语 cneo（膝）",
+    "origin": "腿上能弯的那个轴",
+    "sense": "大腿小腿接头处"
+  },
+  "scene": {
+    "main": "她坐在岩石上，一只手按着腿中间那个能弯的关节——大腿和小腿接头的这一处，就是它",
+    "sub": "k 不发音，读 /niː/",
+    "template": "knee",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "knee",
+      "p": "/niː/",
+      "m": "膝盖"
+    },
+    {
+      "pos": "v.",
+      "w": "kneel",
+      "p": "/niːl/",
+      "m": "跪下"
+    },
+    {
+      "pos": "n.",
+      "w": "leg",
+      "p": "/leɡ/",
+      "m": "腿"
+    },
+    {
+      "pos": "n.",
+      "w": "thigh",
+      "p": "/θaɪ/",
+      "m": "大腿"
+    },
+    {
+      "pos": "n.",
+      "w": "ankle",
+      "p": "/ˈæŋkl/",
+      "m": "脚踝"
+    },
+    {
+      "pos": "n.",
+      "w": "joint",
+      "p": "/dʒɔɪnt/",
+      "m": "关节"
+    },
+    {
+      "pos": "adj.",
+      "w": "knee-deep",
+      "p": "/ˌniː ˈdiːp/",
+      "m": "齐膝深"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on one’s knees",
+      "meaning": "跪着"
+    },
+    {
+      "pattern": "hurt one’s knee",
+      "meaning": "伤到膝盖"
+    },
+    {
+      "pattern": "a knee injury",
+      "meaning": "膝伤"
+    },
+    {
+      "pattern": "bend the knee",
+      "meaning": "屈膝"
+    },
+    {
+      "pattern": "knee-high",
+      "meaning": "及膝高"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He fell and cut his {{w}} on the stone steps.",
+      "cn": "他摔倒，在石阶上磕破了膝盖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She knelt on one {{w}} to tie her shoe.",
+      "cn": "她单膝跪下来系鞋带。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The old man has a bad {{w}} and walks slowly.",
+      "cn": "老人膝盖不好，走路很慢。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The water was {{w}}-deep along the path.",
+      "cn": "小路上的水齐膝深。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "knee 的 k 不发音",
+      "text": "读 /niː/。",
+      "wrong": "读成 /kniː/",
+      "right": "读 /niː/"
+    },
+    {
+      "tip": "跪是 kneel，过去式 knelt",
+      "text": "不说 kneed down。",
+      "wrong": "kneed down",
+      "right": "knelt down"
+    },
+    {
+      "tip": "knee 只是关节",
+      "text": "整条腿说 leg。",
+      "wrong": "knee 指整条腿",
+      "right": "knee 只指关节"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "knee",
+        "膝盖",
+        "on his knees"
+      ],
+      [
+        "leg",
+        "腿",
+        "a long leg"
+      ],
+      [
+        "thigh",
+        "大腿",
+        "thick thighs"
+      ],
+      [
+        "ankle",
+        "脚踝",
+        "a twisted ankle"
+      ],
+      [
+        "joint",
+        "关节",
+        "a sore joint"
+      ]
+    ],
+    "chant": "膝盖 knee，整条腿 leg，大腿 thigh，脚踝 ankle。"
+  },
+  "fills": [
+    {
+      "sentence": "He fell and cut his ___ on the stone steps.",
+      "answer": "knee",
+      "hint": "膝盖"
+    },
+    {
+      "sentence": "She knelt on one ___ to tie her shoe.",
+      "answer": "knee",
+      "hint": "膝盖"
+    },
+    {
+      "sentence": "The old man has a bad ___ and walks slowly.",
+      "answer": "knee",
+      "hint": "膝盖"
+    },
+    {
+      "sentence": "The water was ___-deep along the path.",
+      "answer": "knee",
+      "hint": "齐膝"
+    },
+    {
+      "sentence": "He hurt his ___ while playing basketball.",
+      "answer": "knee",
+      "hint": "膝盖"
+    }
+  ],
+  "review": [
+    "复述按着膝关节的画面",
+    "k 不发音",
+    "跪是 kneel-knelt",
+    "分清 knee / leg"
+  ],
+  "writeSample": "He fell and cut his {{w}} on the stone steps."
+}

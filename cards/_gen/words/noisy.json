@@ -1,0 +1,210 @@
+{
+  "word": "noisy",
+  "ipaUK": "ˈnɔɪzi",
+  "ipaUS": "ˈnɔɪzi",
+  "pos": "adj.",
+  "gloss": "吵闹的 · 嘈杂的",
+  "skin": {
+    "name": "吵闹的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "noisy < noise（噪音）+ -y",
+    "origin": "吵得人受不了",
+    "sense": "满耳朵都是响"
+  },
+  "scene": {
+    "main": "洗衣机一转起来她就死死捂着耳朵，连猫都缩起脖子——声音吵到让人待不住的，就说这地方这样",
+    "sub": "noisy 形容词，noise 名词",
+    "template": "noisy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "noisy",
+      "p": "/ˈnɔɪzi/",
+      "m": "吵闹的"
+    },
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪音"
+    },
+    {
+      "pos": "adj.",
+      "w": "loud",
+      "p": "/laʊd/",
+      "m": "响的"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    },
+    {
+      "pos": "adj.",
+      "w": "silent",
+      "p": "/ˈsaɪlənt/",
+      "m": "无声的"
+    },
+    {
+      "pos": "adj.",
+      "w": "crowded",
+      "p": "/ˈkraʊdɪd/",
+      "m": "拥挤的"
+    },
+    {
+      "pos": "adj.",
+      "w": "busy",
+      "p": "/ˈbɪzi/",
+      "m": "繁忙的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a noisy street",
+      "meaning": "吵闹的街"
+    },
+    {
+      "pattern": "noisy neighbours",
+      "meaning": "吵闹的邻居"
+    },
+    {
+      "pattern": "a noisy class",
+      "meaning": "闹哄哄的班"
+    },
+    {
+      "pattern": "too noisy",
+      "meaning": "太吵"
+    },
+    {
+      "pattern": "noisy children",
+      "meaning": "吵嚷的孩子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The street outside is too {{w}} to sleep.",
+      "cn": "外面街上太吵，睡不着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We moved because of the {{w}} neighbours.",
+      "cn": "我们因为邻居太吵搬了家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was a {{w}} party that lasted till two.",
+      "cn": "那场聚会有够吵，一直到两点。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The classroom was {{w}} before the teacher came.",
+      "cn": "老师来之前教室很吵。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "noisy 是形容词，noise 是名词",
+      "text": "别混。",
+      "wrong": "a noise street",
+      "right": "a noisy street"
+    },
+    {
+      "tip": "说地方吵用 noisy",
+      "text": "不用 noise。",
+      "wrong": "a noise place",
+      "right": "a noisy place"
+    },
+    {
+      "tip": "noisy 反义 quiet",
+      "text": "silent 是\"无声\"。",
+      "wrong": "noisy 反义 silent",
+      "right": "quiet"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "noisy",
+        "吵闹的",
+        "a noisy room"
+      ],
+      [
+        "loud",
+        "响的",
+        "a loud bang"
+      ],
+      [
+        "quiet",
+        "安静的",
+        "a quiet street"
+      ],
+      [
+        "silent",
+        "无声的",
+        "a silent night"
+      ],
+      [
+        "crowded",
+        "拥挤的",
+        "a crowded bus"
+      ]
+    ],
+    "chant": "吵闹的 noisy，响的 loud，安静的 quiet，无声的 silent。"
+  },
+  "fills": [
+    {
+      "sentence": "The street outside is too ___ to sleep.",
+      "answer": "noisy",
+      "hint": "吵"
+    },
+    {
+      "sentence": "We moved because of the ___ neighbours.",
+      "answer": "noisy",
+      "hint": "吵"
+    },
+    {
+      "sentence": "It was a ___ party that lasted till two.",
+      "answer": "noisy",
+      "hint": "吵"
+    },
+    {
+      "sentence": "The classroom was ___ before the teacher came.",
+      "answer": "noisy",
+      "hint": "闹"
+    },
+    {
+      "sentence": "The market is always ___ on Saturdays.",
+      "answer": "noisy",
+      "hint": "嘈杂"
+    }
+  ],
+  "review": [
+    "复述捂耳朵的画面",
+    "形容词 vs noise 名词",
+    "反义 quiet",
+    "too noisy to do"
+  ],
+  "writeSample": "The street outside is too {{w}} to sleep."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "mess",
+  "ipaUK": "mes",
+  "ipaUS": "mes",
+  "pos": "n. · v.",
+  "gloss": "混乱 · 一团糟",
+  "skin": {
+    "name": "一团糟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "mess < 古法语 mes（一道菜）",
+    "origin": "桌上搅成一锅",
+    "sense": "该整齐的地方乱成一团"
+  },
+  "scene": {
+    "main": "台面上碗、擀面杖、面团、瓶子全挤在一起，没处下手——该整齐的地方乱成这样，就叫它",
+    "sub": "in a mess 是一片乱",
+    "template": "mess",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mess",
+      "p": "/mes/",
+      "m": "混乱"
+    },
+    {
+      "pos": "adj.",
+      "w": "messy",
+      "p": "/ˈmesi/",
+      "m": "凌乱的"
+    },
+    {
+      "pos": "n.",
+      "w": "chaos",
+      "p": "/ˈkeɪɒs/",
+      "m": "混乱局面"
+    },
+    {
+      "pos": "n.",
+      "w": "clutter",
+      "p": "/ˈklʌtə/",
+      "m": "杂物"
+    },
+    {
+      "pos": "n.",
+      "w": "disorder",
+      "p": "/dɪsˈɔːdə/",
+      "m": "无序"
+    },
+    {
+      "pos": "adj.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "整洁的"
+    },
+    {
+      "pos": "v.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "清理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in a mess",
+      "meaning": "一片混乱"
+    },
+    {
+      "pattern": "make a mess",
+      "meaning": "弄得一团糟"
+    },
+    {
+      "pattern": "a mess of",
+      "meaning": "把…搞乱"
+    },
+    {
+      "pattern": "mess up",
+      "meaning": "搞砸"
+    },
+    {
+      "pattern": "what a mess",
+      "meaning": "真是一团乱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The kitchen was in a terrible {{w}} after dinner.",
+      "cn": "晚饭后厨房一片狼藉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not make a {{w}} in the living room.",
+      "cn": "别把客厅弄得一团乱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed up the whole plan in one minute.",
+      "cn": "他一分钟就把整个计划搞砸了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "What a {{w}} you have made of the report!",
+      "cn": "你把报告写成什么样了！"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"一片乱\"是 in a mess",
+      "text": "要加 a。",
+      "wrong": "in mess",
+      "right": "in a mess"
+    },
+    {
+      "tip": "mess 可数",
+      "text": "a mess。",
+      "wrong": "mess 只作形容词",
+      "right": "也能数"
+    },
+    {
+      "tip": "mess up 是\"搞砸\"",
+      "text": "不是\"收拾\"。",
+      "wrong": "mess up 表整理",
+      "right": "tidy up 表整理"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mess",
+        "混乱",
+        "in a mess"
+      ],
+      [
+        "messy",
+        "凌乱的",
+        "a messy room"
+      ],
+      [
+        "chaos",
+        "混乱局面",
+        "total chaos"
+      ],
+      [
+        "clutter",
+        "杂物",
+        "too much clutter"
+      ],
+      [
+        "disorder",
+        "无序",
+        "in disorder"
+      ]
+    ],
+    "chant": "一团乱是 mess，凌乱的 messy，彻底乱 chaos，收拾是 tidy up。"
+  },
+  "fills": [
+    {
+      "sentence": "The kitchen was in a terrible ___ after dinner.",
+      "answer": "mess",
+      "hint": "狼藉"
+    },
+    {
+      "sentence": "Do not make a ___ in the living room.",
+      "answer": "mess",
+      "hint": "一团乱"
+    },
+    {
+      "sentence": "He ___ed up the whole plan in one minute.",
+      "answer": "mess",
+      "hint": "搞砸"
+    },
+    {
+      "sentence": "What a ___ you have made of the report!",
+      "answer": "mess",
+      "hint": "一团糟"
+    },
+    {
+      "sentence": "Her desk is always in a ___.",
+      "answer": "mess",
+      "hint": "混乱"
+    }
+  ],
+  "review": [
+    "复述台面堆满东西的画面",
+    "in a mess 要 a",
+    "messy 是形容词",
+    "mess up 是搞砸"
+  ],
+  "writeSample": "The kitchen was in a terrible {{w}} after dinner."
+}

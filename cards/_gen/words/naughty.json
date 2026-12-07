@@ -1,0 +1,210 @@
+{
+  "word": "naughty",
+  "ipaUK": "ˈnɔːti",
+  "ipaUS": "ˈnɔːti",
+  "pos": "adj.",
+  "gloss": "淘气的 · 调皮的",
+  "skin": {
+    "name": "淘气的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "naughty < naught（无、坏）",
+    "origin": "不听话那一点",
+    "sense": "专挑不让干的干"
+  },
+  "scene": {
+    "main": "孩子趴在地板上不肯起来，沙发上的抱枕被推倒了——大人说不听、专挑不让干的事干，就说他这样",
+    "sub": "说小孩，语气不重",
+    "template": "naughty",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "naughty",
+      "p": "/ˈnɔːti/",
+      "m": "淘气的"
+    },
+    {
+      "pos": "adj.",
+      "w": "mischievous",
+      "p": "/ˈmɪstʃɪvəs/",
+      "m": "调皮的"
+    },
+    {
+      "pos": "adj.",
+      "w": "playful",
+      "p": "/ˈpleɪfl/",
+      "m": "爱玩的"
+    },
+    {
+      "pos": "adj.",
+      "w": "bad",
+      "p": "/bæd/",
+      "m": "坏的"
+    },
+    {
+      "pos": "adj.",
+      "w": "good",
+      "p": "/ɡʊd/",
+      "m": "乖的"
+    },
+    {
+      "pos": "v.",
+      "w": "behave",
+      "p": "/bɪˈheɪv/",
+      "m": "表现"
+    },
+    {
+      "pos": "v.",
+      "w": "spoil",
+      "p": "/spɔɪl/",
+      "m": "宠坏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a naughty child",
+      "meaning": "淘气的孩子"
+    },
+    {
+      "pattern": "be naughty",
+      "meaning": "不听话"
+    },
+    {
+      "pattern": "naughty behaviour",
+      "meaning": "淘气的行为"
+    },
+    {
+      "pattern": "a naughty joke",
+      "meaning": "有点坏的玩笑"
+    },
+    {
+      "pattern": "naughty but nice",
+      "meaning": "坏得可爱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} boy hid his sister’s shoes.",
+      "cn": "那个淘气男孩把妹妹的鞋藏了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not be {{w}} in front of the guests.",
+      "cn": "有客人在别闹。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She gave him a {{w}} smile and ran off.",
+      "cn": "她冲他调皮一笑就跑开了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was a {{w}} joke, but nobody minded.",
+      "cn": "那玩笑有点坏，但没人在意。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "naughty 多用于小孩",
+      "text": "说大人偏调侃。",
+      "wrong": "正式场合用 naughty",
+      "right": "正式用 badly behaved"
+    },
+    {
+      "tip": "拼写里有 gh",
+      "text": "但不发音。",
+      "wrong": "nauty",
+      "right": "naughty"
+    },
+    {
+      "tip": "naughty 语气不重",
+      "text": "不是\"邪恶\"。",
+      "wrong": "naughty 表邪恶",
+      "right": "只表淘气"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "naughty",
+        "淘气的",
+        "a naughty boy"
+      ],
+      [
+        "mischievous",
+        "调皮的",
+        "a mischievous grin"
+      ],
+      [
+        "playful",
+        "爱玩的",
+        "a playful dog"
+      ],
+      [
+        "bad",
+        "坏的",
+        "a bad habit"
+      ],
+      [
+        "good",
+        "乖的",
+        "a good child"
+      ]
+    ],
+    "chant": "淘气 naughty，调皮 mischievous，爱玩 playful，乖 good。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ boy hid his sister’s shoes.",
+      "answer": "naughty",
+      "hint": "淘气"
+    },
+    {
+      "sentence": "Do not be ___ in front of the guests.",
+      "answer": "naughty",
+      "hint": "闹"
+    },
+    {
+      "sentence": "She gave him a ___ smile and ran off.",
+      "answer": "naughty",
+      "hint": "调皮"
+    },
+    {
+      "sentence": "It was a ___ joke, but nobody minded.",
+      "answer": "naughty",
+      "hint": "有点坏"
+    },
+    {
+      "sentence": "The ___ child would not sit still.",
+      "answer": "naughty",
+      "hint": "淘气"
+    }
+  ],
+  "review": [
+    "复述趴地不起的画面",
+    "多用于小孩",
+    "gh 不发音",
+    "语气不重"
+  ],
+  "writeSample": "The {{w}} boy hid his sister’s shoes."
+}

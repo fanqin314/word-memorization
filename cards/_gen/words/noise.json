@@ -1,0 +1,210 @@
+{
+  "word": "noise",
+  "ipaUK": "nɔɪz",
+  "ipaUS": "nɔɪz",
+  "pos": "n.",
+  "gloss": "噪音 · 响声",
+  "skin": {
+    "name": "噪音",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "noise < 拉丁 nausea（不适）",
+    "origin": "让人不舒服的响",
+    "sense": "不想听偏钻进耳朵"
+  },
+  "scene": {
+    "main": "街上工人蹲着用机器凿地，声浪一下下砸过来，路过的人都侧头躲——不想听、偏往耳朵里钻的，就是它",
+    "sub": "noise 是噪音，sound 是声音",
+    "template": "noise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪音"
+    },
+    {
+      "pos": "adj.",
+      "w": "noisy",
+      "p": "/ˈnɔɪzi/",
+      "m": "吵闹的"
+    },
+    {
+      "pos": "n.",
+      "w": "sound",
+      "p": "/saʊnd/",
+      "m": "声音"
+    },
+    {
+      "pos": "adj.",
+      "w": "loud",
+      "p": "/laʊd/",
+      "m": "响的"
+    },
+    {
+      "pos": "n.",
+      "w": "racket",
+      "p": "/ˈrækɪt/",
+      "m": "喧闹"
+    },
+    {
+      "pos": "n.",
+      "w": "silence",
+      "p": "/ˈsaɪləns/",
+      "m": "寂静"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a noise",
+      "meaning": "弄出响声"
+    },
+    {
+      "pattern": "a loud noise",
+      "meaning": "很大的响声"
+    },
+    {
+      "pattern": "noise pollution",
+      "meaning": "噪音污染"
+    },
+    {
+      "pattern": "background noise",
+      "meaning": "背景噪声"
+    },
+    {
+      "pattern": "without noise",
+      "meaning": "不出声地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The machine makes a strange {{w}} at night.",
+      "cn": "这台机器夜里发出怪响。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please do not make so much {{w}}.",
+      "cn": "别弄出这么大动静。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} pollution is a problem in big cities.",
+      "cn": "噪音污染是大城市的问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I heard a {{w}} outside and went to look.",
+      "cn": "我听见外面有响动就出去看。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "noise 是\"噪音\"，sound 是\"声音\"",
+      "text": "中性场合用 sound。",
+      "wrong": "noise 表所有声音",
+      "right": "sound"
+    },
+    {
+      "tip": "大响声是 a loud noise",
+      "text": "不用 a big noise。",
+      "wrong": "a big noise",
+      "right": "a loud noise"
+    },
+    {
+      "tip": "make a noise 常带冠词",
+      "text": "也可 make noise。",
+      "wrong": "make noise",
+      "right": "make a noise"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "noise",
+        "噪音",
+        "make a noise"
+      ],
+      [
+        "sound",
+        "声音",
+        "a strange sound"
+      ],
+      [
+        "voice",
+        "嗓音",
+        "a low voice"
+      ],
+      [
+        "racket",
+        "喧闹",
+        "stop that racket"
+      ],
+      [
+        "silence",
+        "寂静",
+        "a long silence"
+      ]
+    ],
+    "chant": "噪音 noise，声音 sound，嗓音 voice，喧闹 racket。"
+  },
+  "fills": [
+    {
+      "sentence": "The machine makes a strange ___ at night.",
+      "answer": "noise",
+      "hint": "响声"
+    },
+    {
+      "sentence": "Please do not make so much ___.",
+      "answer": "noise",
+      "hint": "动静"
+    },
+    {
+      "sentence": "___ pollution is a problem in big cities.",
+      "answer": "Noise",
+      "hint": "噪音"
+    },
+    {
+      "sentence": "I heard a ___ outside and went to look.",
+      "answer": "noise",
+      "hint": "响动"
+    },
+    {
+      "sentence": "The ___ from the road kept her awake.",
+      "answer": "noise",
+      "hint": "噪音"
+    }
+  ],
+  "review": [
+    "复述凿地声浪的画面",
+    "noise 噪音，sound 声音",
+    "a loud noise",
+    "noise pollution"
+  ],
+  "writeSample": "The machine makes a strange {{w}} at night."
+}

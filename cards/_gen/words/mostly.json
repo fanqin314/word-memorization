@@ -1,0 +1,210 @@
+{
+  "word": "mostly",
+  "ipaUK": "ˈməʊstli",
+  "ipaUS": "ˈmoʊstli",
+  "pos": "adv.",
+  "gloss": "大部分地 · 主要地",
+  "skin": {
+    "name": "大部分地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "mostly < most（最多）+ -ly",
+    "origin": "十件里占绝大半",
+    "sense": "大体上是这样"
+  },
+  "scene": {
+    "main": "一只手从果盘里拿走一个苹果，碗里还剩一堆梨——十件事里占了绝大多数的，就用它说",
+    "sub": "mostly 是副词，不是 most",
+    "template": "mostly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "mostly",
+      "p": "/ˈməʊstli/",
+      "m": "大部分地"
+    },
+    {
+      "pos": "adj.",
+      "w": "most",
+      "p": "/məʊst/",
+      "m": "最多的"
+    },
+    {
+      "pos": "adv.",
+      "w": "almost",
+      "p": "/ˈɔːlməʊst/",
+      "m": "几乎"
+    },
+    {
+      "pos": "adv.",
+      "w": "mainly",
+      "p": "/ˈmeɪnli/",
+      "m": "主要地"
+    },
+    {
+      "pos": "adv.",
+      "w": "largely",
+      "p": "/ˈlɑːdʒli/",
+      "m": "大体上"
+    },
+    {
+      "pos": "adv.",
+      "w": "partly",
+      "p": "/ˈpɑːtli/",
+      "m": "部分地"
+    },
+    {
+      "pos": "adv.",
+      "w": "entirely",
+      "p": "/ɪnˈtaɪəli/",
+      "m": "完全地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "mostly because",
+      "meaning": "多半因为"
+    },
+    {
+      "pattern": "mostly on weekends",
+      "meaning": "多半在周末"
+    },
+    {
+      "pattern": "mostly young people",
+      "meaning": "多半是年轻人"
+    },
+    {
+      "pattern": "mostly quiet",
+      "meaning": "大多安静"
+    },
+    {
+      "pattern": "mostly done",
+      "meaning": "大体完成"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The guests were {{w}} students and teachers.",
+      "cn": "客人多半是师生。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} work at home these days.",
+      "cn": "这些天我主要在家办公。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The street is {{w}} quiet at night.",
+      "cn": "这条街晚上大多很安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The work is {{w}} finished.",
+      "cn": "活儿大体上完成了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mostly 是副词",
+      "text": "不能说 mostly of them。",
+      "wrong": "mostly of them",
+      "right": "most of them"
+    },
+    {
+      "tip": "mostly 不等于 most",
+      "text": "most 是\"大多数\"。",
+      "wrong": "mostly 表 most",
+      "right": "most 表大多数"
+    },
+    {
+      "tip": "位置在动词前或句首",
+      "text": "不放在动词后。",
+      "wrong": "work mostly（也可，但少见）",
+      "right": "mostly work"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mostly",
+        "大部分地",
+        "mostly students"
+      ],
+      [
+        "most",
+        "大多数",
+        "most people"
+      ],
+      [
+        "almost",
+        "几乎",
+        "almost done"
+      ],
+      [
+        "mainly",
+        "主要地",
+        "mainly because"
+      ],
+      [
+        "partly",
+        "部分地",
+        "partly true"
+      ]
+    ],
+    "chant": "大部分 mostly，大多数 most，几乎 almost，主要地 mainly。"
+  },
+  "fills": [
+    {
+      "sentence": "The guests were ___ students and teachers.",
+      "answer": "mostly",
+      "hint": "多半"
+    },
+    {
+      "sentence": "I ___ work at home these days.",
+      "answer": "mostly",
+      "hint": "主要"
+    },
+    {
+      "sentence": "The street is ___ quiet at night.",
+      "answer": "mostly",
+      "hint": "大多"
+    },
+    {
+      "sentence": "The work is ___ finished.",
+      "answer": "mostly",
+      "hint": "大体"
+    },
+    {
+      "sentence": "The class is ___ girls this year.",
+      "answer": "mostly",
+      "hint": "大部分"
+    }
+  ],
+  "review": [
+    "复述拿苹果剩梨的画面",
+    "副词，不是 most",
+    "mostly ≠ most",
+    "位置在动词前"
+  ],
+  "writeSample": "The guests were {{w}} students and teachers."
+}

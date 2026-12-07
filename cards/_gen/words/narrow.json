@@ -1,0 +1,210 @@
+{
+  "word": "narrow",
+  "ipaUK": "ˈnærəʊ",
+  "ipaUS": "ˈnæroʊ",
+  "pos": "adj. · v.",
+  "gloss": "窄的 · 狭窄的",
+  "skin": {
+    "name": "窄的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "narrow < 古英语 nearu（紧）",
+    "origin": "两墙之间只留一道缝",
+    "sense": "得侧身过"
+  },
+  "scene": {
+    "main": "老城两堵高墙之间只留一条石板缝，两个人并肩走都费劲——宽度不够、得侧着身过的，就说它",
+    "sub": "反义是 wide",
+    "template": "narrow",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "narrow",
+      "p": "/ˈnærəʊ/",
+      "m": "窄的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wide",
+      "p": "/waɪd/",
+      "m": "宽的"
+    },
+    {
+      "pos": "n.",
+      "w": "width",
+      "p": "/wɪdθ/",
+      "m": "宽度"
+    },
+    {
+      "pos": "adj.",
+      "w": "thin",
+      "p": "/θɪn/",
+      "m": "细的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tight",
+      "p": "/taɪt/",
+      "m": "紧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "broad",
+      "p": "/brɔːd/",
+      "m": "宽阔的"
+    },
+    {
+      "pos": "adj.",
+      "w": "narrow-minded",
+      "p": "/ˌnærəʊ ˈmaɪndɪd/",
+      "m": "心胸窄的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a narrow street",
+      "meaning": "窄街"
+    },
+    {
+      "pattern": "narrow down",
+      "meaning": "缩小范围"
+    },
+    {
+      "pattern": "a narrow escape",
+      "meaning": "死里逃生"
+    },
+    {
+      "pattern": "narrow-minded",
+      "meaning": "心胸狭窄"
+    },
+    {
+      "pattern": "a narrow gap",
+      "meaning": "一道窄缝"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The old town is full of {{w}} stone lanes.",
+      "cn": "老城满是窄窄的石板巷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}}ed the choices down to three.",
+      "cn": "我们把选项缩到了三个。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was a {{w}} escape; the car almost hit him.",
+      "cn": "真险，车差点撞上他。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The path is too {{w}} for two people.",
+      "cn": "这条路太窄，两人走不开。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "narrow 反义是 wide",
+      "text": "不是 big。",
+      "wrong": "narrow 反义 big",
+      "right": "wide"
+    },
+    {
+      "tip": "narrow 可作动词",
+      "text": "narrow down 缩小范围。",
+      "wrong": "narrow 只作形容词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "\"差点出事\"是 a narrow escape",
+      "text": "固定说法。",
+      "wrong": "a near escape 更常用（也可）",
+      "right": "a narrow escape"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "narrow",
+        "窄的",
+        "a narrow lane"
+      ],
+      [
+        "wide",
+        "宽的",
+        "a wide road"
+      ],
+      [
+        "thin",
+        "细的",
+        "a thin line"
+      ],
+      [
+        "tight",
+        "紧的",
+        "a tight fit"
+      ],
+      [
+        "broad",
+        "宽阔的",
+        "broad shoulders"
+      ]
+    ],
+    "chant": "窄的 narrow，宽的 wide，细的 thin，紧的 tight。"
+  },
+  "fills": [
+    {
+      "sentence": "The old town is full of ___ stone lanes.",
+      "answer": "narrow",
+      "hint": "窄"
+    },
+    {
+      "sentence": "We ___ed the choices down to three.",
+      "answer": "narrow",
+      "hint": "缩小"
+    },
+    {
+      "sentence": "It was a ___ escape; the car almost hit him.",
+      "answer": "narrow",
+      "hint": "险"
+    },
+    {
+      "sentence": "The path is too ___ for two people.",
+      "answer": "narrow",
+      "hint": "窄"
+    },
+    {
+      "sentence": "The boat slipped through a ___ gap in the rocks.",
+      "answer": "narrow",
+      "hint": "窄"
+    }
+  ],
+  "review": [
+    "复述窄巷迎面过人的画面",
+    "反义 wide",
+    "narrow down 缩小",
+    "a narrow escape"
+  ],
+  "writeSample": "The old town is full of {{w}} stone lanes."
+}

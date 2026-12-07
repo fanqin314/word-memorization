@@ -1,0 +1,210 @@
+{
+  "word": "model",
+  "ipaUK": "ˈmɒdl",
+  "ipaUS": "ˈmɑːdl",
+  "pos": "n. · v.",
+  "gloss": "模型 · 榜样",
+  "skin": {
+    "name": "模型",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "model < 拉丁 modus（尺度）",
+    "origin": "按比例缩小的样子",
+    "sense": "照真东西做的小样"
+  },
+  "scene": {
+    "main": "她蹲在河边，把捡来的石子一块块往上垒，垒出一个小样子——照着真东西缩小做出来的，就是它",
+    "sub": "model 也指模特、榜样",
+    "template": "model",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "model",
+      "p": "/ˈmɒdl/",
+      "m": "模型；模特"
+    },
+    {
+      "pos": "n.",
+      "w": "copy",
+      "p": "/ˈkɒpi/",
+      "m": "仿制品"
+    },
+    {
+      "pos": "n.",
+      "w": "example",
+      "p": "/ɪɡˈzɑːmpl/",
+      "m": "例子"
+    },
+    {
+      "pos": "n.",
+      "w": "pattern",
+      "p": "/ˈpætn/",
+      "m": "样式"
+    },
+    {
+      "pos": "n.",
+      "w": "prototype",
+      "p": "/ˈprəʊtətaɪp/",
+      "m": "原型"
+    },
+    {
+      "pos": "v.",
+      "w": "imitate",
+      "p": "/ˈɪmɪteɪt/",
+      "m": "模仿"
+    },
+    {
+      "pos": "n.",
+      "w": "sample",
+      "p": "/ˈsɑːmpl/",
+      "m": "样品"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a model of",
+      "meaning": "…的模型"
+    },
+    {
+      "pattern": "a role model",
+      "meaning": "榜样"
+    },
+    {
+      "pattern": "a model plane",
+      "meaning": "模型飞机"
+    },
+    {
+      "pattern": "model oneself on",
+      "meaning": "以…为榜样"
+    },
+    {
+      "pattern": "a fashion model",
+      "meaning": "时装模特"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He built a {{w}} of the bridge from matches.",
+      "cn": "他用火柴搭了一座桥的模型。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a {{w}} to everyone in the class.",
+      "cn": "她是全班人的榜样。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} plane flew across the field.",
+      "cn": "那架模型飞机飞过了田野。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The factory uses a {{w}} to test the design.",
+      "cn": "工厂用模型来测试设计。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "model 也可指\"榜样\"",
+      "text": "不只模型。",
+      "wrong": "model 只指模型",
+      "right": "role model 是榜样"
+    },
+    {
+      "tip": "\"模仿某人\"是 model oneself on",
+      "text": "用 on。",
+      "wrong": "model oneself after 更常见（英）",
+      "right": "两者都能"
+    },
+    {
+      "tip": "时装模特是 fashion model",
+      "text": "不是 model 单独。",
+      "wrong": "model 表时装模特",
+      "right": "fashion model"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "model",
+        "模型；模特",
+        "a model of the ship"
+      ],
+      [
+        "copy",
+        "仿制品",
+        "a cheap copy"
+      ],
+      [
+        "example",
+        "例子",
+        "a clear example"
+      ],
+      [
+        "pattern",
+        "样式",
+        "a dress pattern"
+      ],
+      [
+        "prototype",
+        "原型",
+        "the first prototype"
+      ]
+    ],
+    "chant": "模型 model，仿制品 copy，例子 example，原型 prototype。"
+  },
+  "fills": [
+    {
+      "sentence": "He built a ___ of the bridge from matches.",
+      "answer": "model",
+      "hint": "模型"
+    },
+    {
+      "sentence": "She is a ___ to everyone in the class.",
+      "answer": "model",
+      "hint": "榜样"
+    },
+    {
+      "sentence": "The ___ plane flew across the field.",
+      "answer": "model",
+      "hint": "模型"
+    },
+    {
+      "sentence": "The factory uses a ___ to test the design.",
+      "answer": "model",
+      "hint": "模型"
+    },
+    {
+      "sentence": "He is a good role ___ for young players.",
+      "answer": "model",
+      "hint": "榜样"
+    }
+  ],
+  "review": [
+    "复述河边垒石子的画面",
+    "model 也表榜样",
+    "model oneself on",
+    "fashion model 模特"
+  ],
+  "writeSample": "He built a {{w}} of the bridge from matches."
+}

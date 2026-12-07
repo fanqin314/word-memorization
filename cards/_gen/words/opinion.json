@@ -1,0 +1,210 @@
+{
+  "word": "opinion",
+  "ipaUK": "əˈpɪnjən",
+  "ipaUS": "əˈpɪnjən",
+  "pos": "n.",
+  "gloss": "意见 · 看法",
+  "skin": {
+    "name": "意见",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "opinion < 拉丁 opinari（认为）",
+    "origin": "各人心里那套",
+    "sense": "没有定论的事怎么想"
+  },
+  "scene": {
+    "main": "两个人站在那件弯来弯去的雕塑前，一个抱臂皱眉，一个抬手指着——各人心里那套说法，就是它",
+    "sub": "in my opinion 依我看",
+    "template": "opinion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "opinion",
+      "p": "/əˈpɪnjən/",
+      "m": "意见"
+    },
+    {
+      "pos": "v.",
+      "w": "think",
+      "p": "/θɪŋk/",
+      "m": "认为"
+    },
+    {
+      "pos": "n.",
+      "w": "view",
+      "p": "/vjuː/",
+      "m": "观点"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "想法"
+    },
+    {
+      "pos": "n.",
+      "w": "belief",
+      "p": "/bɪˈliːf/",
+      "m": "信念"
+    },
+    {
+      "pos": "n.",
+      "w": "comment",
+      "p": "/ˈkɒment/",
+      "m": "评论"
+    },
+    {
+      "pos": "v.",
+      "w": "argue",
+      "p": "/ˈɑːɡjuː/",
+      "m": "争论"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in my opinion",
+      "meaning": "依我看"
+    },
+    {
+      "pattern": "a strong opinion",
+      "meaning": "强烈的看法"
+    },
+    {
+      "pattern": "public opinion",
+      "meaning": "公众舆论"
+    },
+    {
+      "pattern": "have an opinion",
+      "meaning": "有看法"
+    },
+    {
+      "pattern": "an opinion poll",
+      "meaning": "民意调查"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "In my {{w}}, the plan needs more time.",
+      "cn": "依我看，这个计划需要更多时间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Public {{w}} has changed a lot this year.",
+      "cn": "今年公众舆论变化很大。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Everyone is entitled to their own {{w}}.",
+      "cn": "人人都有权有自己的看法。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a high {{w}} of his work.",
+      "cn": "她对他的工作评价很高。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"依我看\"是 in my opinion",
+      "text": "不用 on。",
+      "wrong": "on my opinion",
+      "right": "in my opinion"
+    },
+    {
+      "tip": "opinion 可数",
+      "text": "two opinions。",
+      "wrong": "two opinion",
+      "right": "two opinions"
+    },
+    {
+      "tip": "opinion 是看法，不是事实",
+      "text": "别跟 fact 混。",
+      "wrong": "opinion 表事实",
+      "right": "fact"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "opinion",
+        "意见",
+        "in my opinion"
+      ],
+      [
+        "view",
+        "观点",
+        "a personal view"
+      ],
+      [
+        "idea",
+        "想法",
+        "a good idea"
+      ],
+      [
+        "belief",
+        "信念",
+        "a strong belief"
+      ],
+      [
+        "comment",
+        "评论",
+        "leave a comment"
+      ]
+    ],
+    "chant": "意见 opinion，观点 view，想法 idea，评论 comment。"
+  },
+  "fills": [
+    {
+      "sentence": "In my ___, the plan needs more time.",
+      "answer": "opinion",
+      "hint": "看法"
+    },
+    {
+      "sentence": "Public ___ has changed a lot this year.",
+      "answer": "opinion",
+      "hint": "舆论"
+    },
+    {
+      "sentence": "Everyone is entitled to their own ___.",
+      "answer": "opinion",
+      "hint": "意见"
+    },
+    {
+      "sentence": "She has a high ___ of his work.",
+      "answer": "opinion",
+      "hint": "评价"
+    },
+    {
+      "sentence": "They asked students for their ___ on the change.",
+      "answer": "opinion",
+      "hint": "意见"
+    }
+  ],
+  "review": [
+    "复述雕塑前两人的画面",
+    "in my opinion 用 in",
+    "可数",
+    "看法≠事实"
+  ],
+  "writeSample": "In my {{w}}, the plan needs more time."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "nail",
+  "ipaUK": "neɪl",
+  "ipaUS": "neɪl",
+  "pos": "n. · v.",
+  "gloss": "指甲 · 钉子",
+  "skin": {
+    "name": "指甲 · 钉子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "nail < 古英语 nægl（钉）",
+    "origin": "指尖那层硬片，也指铁钉",
+    "sense": "两样都又硬又薄"
+  },
+  "scene": {
+    "main": "一只手捏着另一只的手指，指甲钳一合剪下一小片——指尖上那层硬片，也叫墙上钉东西的小铁件",
+    "sub": "既是指甲也是钉子",
+    "template": "nail",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "nail",
+      "p": "/neɪl/",
+      "m": "指甲；钉子"
+    },
+    {
+      "pos": "n.",
+      "w": "fingernail",
+      "p": "/ˈfɪŋɡəneɪl/",
+      "m": "手指甲"
+    },
+    {
+      "pos": "n.",
+      "w": "screw",
+      "p": "/skruː/",
+      "m": "螺丝"
+    },
+    {
+      "pos": "n.",
+      "w": "hammer",
+      "p": "/ˈhæmə/",
+      "m": "锤子"
+    },
+    {
+      "pos": "v.",
+      "w": "hit",
+      "p": "/hɪt/",
+      "m": "敲"
+    },
+    {
+      "pos": "n.",
+      "w": "polish",
+      "p": "/ˈpɒlɪʃ/",
+      "m": "指甲油"
+    },
+    {
+      "pos": "n.",
+      "w": "toe",
+      "p": "/təʊ/",
+      "m": "脚趾"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "nail clippers",
+      "meaning": "指甲钳"
+    },
+    {
+      "pattern": "bite one’s nails",
+      "meaning": "咬指甲"
+    },
+    {
+      "pattern": "hammer a nail",
+      "meaning": "钉钉子"
+    },
+    {
+      "pattern": "nail polish",
+      "meaning": "指甲油"
+    },
+    {
+      "pattern": "hit the nail on the head",
+      "meaning": "一针见血"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She cut her {{w}}s short before cooking.",
+      "cn": "做饭前她把指甲剪短了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He hammered a {{w}} into the wall.",
+      "cn": "他往墙上钉了一颗钉子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not bite your {{w}}s; it is a bad habit.",
+      "cn": "别咬指甲，那是坏习惯。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You hit the {{w}} on the head with that answer.",
+      "cn": "你那个回答一针见血。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nail 既指指甲也指钉子",
+      "text": "靠上下文分辨。",
+      "wrong": "nail 只指指甲",
+      "right": "两者都是"
+    },
+    {
+      "tip": "手指甲是 fingernail",
+      "text": "脚趾甲是 toenail。",
+      "wrong": "都是 nail（也行）",
+      "right": "fingernail 更明确"
+    },
+    {
+      "tip": "nail 可数",
+      "text": "two nails。",
+      "wrong": "two nail",
+      "right": "two nails"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nail",
+        "指甲；钉子",
+        "a long nail"
+      ],
+      [
+        "fingernail",
+        "手指甲",
+        "clean fingernails"
+      ],
+      [
+        "screw",
+        "螺丝",
+        "a loose screw"
+      ],
+      [
+        "hammer",
+        "锤子",
+        "a heavy hammer"
+      ],
+      [
+        "clip",
+        "修剪",
+        "clip the nail"
+      ]
+    ],
+    "chant": "指甲 nail，手指甲 fingernail，螺丝 screw，锤子 hammer。"
+  },
+  "fills": [
+    {
+      "sentence": "She cut her ___s short before cooking.",
+      "answer": "nail",
+      "hint": "指甲"
+    },
+    {
+      "sentence": "He hammered a ___ into the wall.",
+      "answer": "nail",
+      "hint": "钉子"
+    },
+    {
+      "sentence": "Do not bite your ___s; it is a bad habit.",
+      "answer": "nail",
+      "hint": "指甲"
+    },
+    {
+      "sentence": "You hit the ___ on the head with that answer.",
+      "answer": "nail",
+      "hint": "钉子"
+    },
+    {
+      "sentence": "There is a ___ sticking out of the board.",
+      "answer": "nail",
+      "hint": "钉子"
+    }
+  ],
+  "review": [
+    "复述剪指甲的画面",
+    "指甲和钉子同词",
+    "fingernail / toenail",
+    "一针见血 hit the nail"
+  ],
+  "writeSample": "She cut her {{w}}s short before cooking."
+}

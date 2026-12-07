@@ -1,0 +1,210 @@
+{
+  "word": "mile",
+  "ipaUK": "maɪl",
+  "ipaUS": "maɪl",
+  "pos": "n.",
+  "gloss": "英里",
+  "skin": {
+    "name": "英里",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "mile < 拉丁 milia（一千步）",
+    "origin": "一千个双步",
+    "sense": "比公里长出一截"
+  },
+  "scene": {
+    "main": "乡间小路一直伸到远处的村子，骑车的人在上面小成一点——比公里长出一大截的那个距离单位，就是它",
+    "sub": "1 mile 约 1.6 公里",
+    "template": "mile",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mile",
+      "p": "/maɪl/",
+      "m": "英里"
+    },
+    {
+      "pos": "n.",
+      "w": "kilometer",
+      "p": "/ˈkɪləmiːtə/",
+      "m": "公里"
+    },
+    {
+      "pos": "n.",
+      "w": "meter",
+      "p": "/ˈmiːtə/",
+      "m": "米"
+    },
+    {
+      "pos": "n.",
+      "w": "yard",
+      "p": "/jɑːd/",
+      "m": "码"
+    },
+    {
+      "pos": "n.",
+      "w": "distance",
+      "p": "/ˈdɪstəns/",
+      "m": "距离"
+    },
+    {
+      "pos": "n.",
+      "w": "mileage",
+      "p": "/ˈmaɪlɪdʒ/",
+      "m": "里程"
+    },
+    {
+      "pos": "n.",
+      "w": "speed",
+      "p": "/spiːd/",
+      "m": "速度"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "miles away",
+      "meaning": "好几英里外"
+    },
+    {
+      "pattern": "a mile long",
+      "meaning": "一英里长"
+    },
+    {
+      "pattern": "miles per hour",
+      "meaning": "每小时英里"
+    },
+    {
+      "pattern": "miss by a mile",
+      "meaning": "差得远"
+    },
+    {
+      "pattern": "miles of",
+      "meaning": "成片的（路）"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The nearest shop is two {{w}}s away.",
+      "cn": "最近的店在两英里外。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked for {{w}}s along the river.",
+      "cn": "他们沿河走了好几英里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The car was doing sixty {{w}}s an hour.",
+      "cn": "车速每小时六十英里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His guess was off by a {{w}}.",
+      "cn": "他猜得差了老大一截。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英里 mile，公里 kilometer",
+      "text": "别把两者换算错。",
+      "wrong": "1 mile 表 1 公里",
+      "right": "1 mile 约 1.6 公里"
+    },
+    {
+      "tip": "复数是 miles",
+      "text": "直接加 s。",
+      "wrong": "milees",
+      "right": "miles"
+    },
+    {
+      "tip": "\"好几英里\"用 miles of",
+      "text": "不用 mile of。",
+      "wrong": "mile of",
+      "right": "miles of"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mile",
+        "英里",
+        "two miles away"
+      ],
+      [
+        "kilometer",
+        "公里",
+        "five kilometers"
+      ],
+      [
+        "meter",
+        "米",
+        "three meters"
+      ],
+      [
+        "yard",
+        "码",
+        "ten yards"
+      ],
+      [
+        "distance",
+        "距离",
+        "a long distance"
+      ]
+    ],
+    "chant": "英里 mile，公里 kilometer，码 yard，米 meter。"
+  },
+  "fills": [
+    {
+      "sentence": "The nearest shop is two ___s away.",
+      "answer": "mile",
+      "hint": "英里"
+    },
+    {
+      "sentence": "They walked for ___s along the river.",
+      "answer": "mile",
+      "hint": "英里"
+    },
+    {
+      "sentence": "The car was doing sixty ___s an hour.",
+      "answer": "mile",
+      "hint": "英里"
+    },
+    {
+      "sentence": "His guess was off by a ___.",
+      "answer": "mile",
+      "hint": "英里"
+    },
+    {
+      "sentence": "The beach is only a ___ from here.",
+      "answer": "mile",
+      "hint": "英里"
+    }
+  ],
+  "review": [
+    "复述乡间公路的画面",
+    "1 mile 约 1.6 公里",
+    "复数 miles",
+    "miles of 成片"
+  ],
+  "writeSample": "The nearest shop is two {{w}}s away."
+}

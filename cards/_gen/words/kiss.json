@@ -1,0 +1,210 @@
+{
+  "word": "kiss",
+  "ipaUK": "kɪs",
+  "ipaUS": "kɪs",
+  "pos": "v. · n.",
+  "gloss": "吻 · 亲吻",
+  "skin": {
+    "name": "吻",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "kiss < 古英语 cyssan（亲吻）",
+    "origin": "嘴贴上去那一下",
+    "sense": "嘴唇一碰，意思就到了"
+  },
+  "scene": {
+    "main": "她俯下身，嘴唇在孩子额头上轻轻一碰就抬起来——用嘴唇贴上去表达喜爱的动作，就是它",
+    "sub": "亲额头、亲脸都算",
+    "template": "kiss",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "kiss",
+      "p": "/kɪs/",
+      "m": "亲吻"
+    },
+    {
+      "pos": "n.",
+      "w": "kiss",
+      "p": "/kɪs/",
+      "m": "一个吻"
+    },
+    {
+      "pos": "v.",
+      "w": "hug",
+      "p": "/hʌɡ/",
+      "m": "拥抱"
+    },
+    {
+      "pos": "n.",
+      "w": "hug",
+      "p": "/hʌɡ/",
+      "m": "拥抱"
+    },
+    {
+      "pos": "n.",
+      "w": "embrace",
+      "p": "/ɪmˈbreɪs/",
+      "m": "拥抱"
+    },
+    {
+      "pos": "v.",
+      "w": "touch",
+      "p": "/tʌtʃ/",
+      "m": "触摸"
+    },
+    {
+      "pos": "n.",
+      "w": "goodbye kiss",
+      "p": "/ˌɡʊdˈbaɪ kɪs/",
+      "m": "告别吻"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "kiss somebody goodbye",
+      "meaning": "与某人吻别"
+    },
+    {
+      "pattern": "give somebody a kiss",
+      "meaning": "亲某人一下"
+    },
+    {
+      "pattern": "a goodbye kiss",
+      "meaning": "告别的吻"
+    },
+    {
+      "pattern": "blow a kiss",
+      "meaning": "飞吻"
+    },
+    {
+      "pattern": "kiss on the cheek",
+      "meaning": "亲脸颊"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed her son on the forehead and left.",
+      "cn": "她亲了儿子额头一下才走。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave his daughter a quick {{w}} before school.",
+      "cn": "上学前他匆匆亲了女儿一下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}}ed goodbye at the station.",
+      "cn": "他们在车站吻别。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The mother {{w}}ed the baby goodnight.",
+      "cn": "母亲亲了宝宝道晚安。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "亲某处用 on",
+      "text": "kiss sb on the cheek。",
+      "wrong": "kiss sb in the cheek",
+      "right": "kiss sb on the cheek"
+    },
+    {
+      "tip": "kiss 可数",
+      "text": "a kiss / two kisses。",
+      "wrong": "a kiss 不可数",
+      "right": "a kiss 可数"
+    },
+    {
+      "tip": "吻别是 kiss goodbye",
+      "text": "不说 kiss bye。",
+      "wrong": "kiss bye",
+      "right": "kiss goodbye"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kiss",
+        "吻",
+        "kiss the baby"
+      ],
+      [
+        "hug",
+        "拥抱",
+        "hug a friend"
+      ],
+      [
+        "embrace",
+        "拥抱（正式）",
+        "embrace warmly"
+      ],
+      [
+        "touch",
+        "触摸",
+        "touch the screen"
+      ],
+      [
+        "greet",
+        "问候",
+        "greet the guests"
+      ]
+    ],
+    "chant": "吻是 kiss，抱是 hug，正式点用 embrace。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed her son on the forehead and left.",
+      "answer": "kiss",
+      "hint": "亲"
+    },
+    {
+      "sentence": "He gave his daughter a quick ___ before school.",
+      "answer": "kiss",
+      "hint": "吻"
+    },
+    {
+      "sentence": "They ___ed goodbye at the station.",
+      "answer": "kiss",
+      "hint": "吻别"
+    },
+    {
+      "sentence": "The mother ___ed the baby goodnight.",
+      "answer": "kiss",
+      "hint": "亲"
+    },
+    {
+      "sentence": "She blew him a ___ from the window.",
+      "answer": "kiss",
+      "hint": "飞吻"
+    }
+  ],
+  "review": [
+    "复述亲额头的画面",
+    "kiss sb on the cheek",
+    "blow a kiss 是飞吻",
+    "名词可数"
+  ],
+  "writeSample": "She {{w}}ed her son on the forehead and left."
+}

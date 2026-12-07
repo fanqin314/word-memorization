@@ -1,0 +1,210 @@
+{
+  "word": "matter",
+  "ipaUK": "ˈmætə",
+  "ipaUS": "ˈmætər",
+  "pos": "n. · v.",
+  "gloss": "事情 · 要紧",
+  "skin": {
+    "name": "事情",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "matter < 拉丁 materia（材料）",
+    "origin": "摆在面前这堆事",
+    "sense": "出了状况要人过问"
+  },
+  "scene": {
+    "main": "花园里一个人蹲着弄花，另一个站在栅栏边比手划脚——出了状况、非要人过问的那件事，就是它",
+    "sub": "It doesn’t matter 是没关系",
+    "template": "matter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "matter",
+      "p": "/ˈmætə/",
+      "m": "事情；物质"
+    },
+    {
+      "pos": "v.",
+      "w": "matter",
+      "p": "/ˈmætə/",
+      "m": "要紧"
+    },
+    {
+      "pos": "n.",
+      "w": "issue",
+      "p": "/ˈɪʃuː/",
+      "m": "议题"
+    },
+    {
+      "pos": "n.",
+      "w": "problem",
+      "p": "/ˈprɒbləm/",
+      "m": "问题"
+    },
+    {
+      "pos": "n.",
+      "w": "affair",
+      "p": "/əˈfeə/",
+      "m": "事务"
+    },
+    {
+      "pos": "n.",
+      "w": "substance",
+      "p": "/ˈsʌbstəns/",
+      "m": "物质"
+    },
+    {
+      "pos": "adj.",
+      "w": "important",
+      "p": "/ɪmˈpɔːtnt/",
+      "m": "重要的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "what is the matter",
+      "meaning": "怎么了"
+    },
+    {
+      "pattern": "no matter",
+      "meaning": "不管"
+    },
+    {
+      "pattern": "a matter of time",
+      "meaning": "时间问题"
+    },
+    {
+      "pattern": "as a matter of fact",
+      "meaning": "事实上"
+    },
+    {
+      "pattern": "it does not matter",
+      "meaning": "没关系"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} with your leg?",
+      "cn": "你的腿怎么了？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It does not {{w}} if you are five minutes late.",
+      "cn": "迟到五分钟没关系。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This is a {{w}} of great importance.",
+      "cn": "这是一件极重要的事。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "No {{w}} how hard he tried, he failed.",
+      "cn": "不管多努力，他还是失败了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "no matter 后接疑问词",
+      "text": "no matter how / what。",
+      "wrong": "no matter that",
+      "right": "no matter how"
+    },
+    {
+      "tip": "\"怎么了\"要 the",
+      "text": "What is the matter。",
+      "wrong": "What is matter",
+      "right": "What is the matter"
+    },
+    {
+      "tip": "matter 作动词多用于否定疑问",
+      "text": "It does not matter。",
+      "wrong": "It matters much 表很重要（少用）",
+      "right": "It matters a lot"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "matter",
+        "事情",
+        "a small matter"
+      ],
+      [
+        "issue",
+        "议题",
+        "a hot issue"
+      ],
+      [
+        "problem",
+        "问题",
+        "solve a problem"
+      ],
+      [
+        "affair",
+        "事务",
+        "public affairs"
+      ],
+      [
+        "substance",
+        "物质",
+        "a solid substance"
+      ]
+    ],
+    "chant": "一件事 matter，议题 issue，难题 problem，物质 substance。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ with your leg?",
+      "answer": "matter",
+      "hint": "问题"
+    },
+    {
+      "sentence": "It does not ___ if you are five minutes late.",
+      "answer": "matter",
+      "hint": "要紧"
+    },
+    {
+      "sentence": "This is a ___ of great importance.",
+      "answer": "matter",
+      "hint": "事情"
+    },
+    {
+      "sentence": "No ___ how hard he tried, he failed.",
+      "answer": "matter",
+      "hint": "不管"
+    },
+    {
+      "sentence": "As a ___ of fact, I have never met him.",
+      "answer": "matter",
+      "hint": "事实"
+    }
+  ],
+  "review": [
+    "复述栅栏边争执的画面",
+    "no matter how",
+    "What is the matter",
+    "it does not matter"
+  ],
+  "writeSample": "What is the {{w}} with your leg?"
+}

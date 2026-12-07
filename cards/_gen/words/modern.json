@@ -1,0 +1,210 @@
+{
+  "word": "modern",
+  "ipaUK": "ˈmɒdn",
+  "ipaUS": "ˈmɑːdərn",
+  "pos": "adj.",
+  "gloss": "现代的 · 新式的",
+  "skin": {
+    "name": "现代的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "modern < 拉丁 modernus（当下）",
+    "origin": "眼下这一路的",
+    "sense": "跟老式对着来"
+  },
+  "scene": {
+    "main": "水边立着一栋平顶、大玻璃窗的房子，线条干净得没有多余装饰——跟老式对着来的这一路做法，就是它",
+    "sub": "反义是 old-fashioned",
+    "template": "modern",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "modern",
+      "p": "/ˈmɒdn/",
+      "m": "现代的"
+    },
+    {
+      "pos": "v.",
+      "w": "modernize",
+      "p": "/ˈmɒdənaɪz/",
+      "m": "使现代化"
+    },
+    {
+      "pos": "n.",
+      "w": "modernity",
+      "p": "/məˈdɜːnəti/",
+      "m": "现代性"
+    },
+    {
+      "pos": "adj.",
+      "w": "contemporary",
+      "p": "/kənˈtemprəri/",
+      "m": "当代的"
+    },
+    {
+      "pos": "adj.",
+      "w": "current",
+      "p": "/ˈkʌrənt/",
+      "m": "当前的"
+    },
+    {
+      "pos": "adj.",
+      "w": "ancient",
+      "p": "/ˈeɪnʃənt/",
+      "m": "古代的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fashionable",
+      "p": "/ˈfæʃnəbl/",
+      "m": "时髦的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "modern times",
+      "meaning": "现代"
+    },
+    {
+      "pattern": "modern art",
+      "meaning": "现代艺术"
+    },
+    {
+      "pattern": "modern life",
+      "meaning": "现代生活"
+    },
+    {
+      "pattern": "a modern building",
+      "meaning": "现代建筑"
+    },
+    {
+      "pattern": "modern technology",
+      "meaning": "现代技术"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The city has many {{w}} buildings by the river.",
+      "cn": "这座城市河边有很多现代建筑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} life moves much faster than before.",
+      "cn": "现代生活比以前快得多。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She likes {{w}} art more than old paintings.",
+      "cn": "比起古画她更喜欢现代艺术。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The house was {{w}} in every detail.",
+      "cn": "这房子每一处细节都很现代。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "modern 是\"现代的\"，不表\"时髦\"",
+      "text": "时髦用 fashionable。",
+      "wrong": "modern 表时髦",
+      "right": "fashionable"
+    },
+    {
+      "tip": "反义用 ancient 或 old-fashioned",
+      "text": "不用 unmodern。",
+      "wrong": "unmodern",
+      "right": "old-fashioned"
+    },
+    {
+      "tip": "比较级常用 more modern",
+      "text": "不说 moderner。",
+      "wrong": "moderner",
+      "right": "more modern"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "modern",
+        "现代的",
+        "modern art"
+      ],
+      [
+        "contemporary",
+        "当代的",
+        "contemporary music"
+      ],
+      [
+        "current",
+        "当前的",
+        "the current year"
+      ],
+      [
+        "ancient",
+        "古代的",
+        "ancient China"
+      ],
+      [
+        "fashionable",
+        "时髦的",
+        "a fashionable coat"
+      ]
+    ],
+    "chant": "现代 modern，当代 contemporary，当前 current，古代 ancient。"
+  },
+  "fills": [
+    {
+      "sentence": "The city has many ___ buildings by the river.",
+      "answer": "modern",
+      "hint": "现代"
+    },
+    {
+      "sentence": "___ life moves much faster than before.",
+      "answer": "Modern",
+      "hint": "现代"
+    },
+    {
+      "sentence": "She likes ___ art more than old paintings.",
+      "answer": "modern",
+      "hint": "现代"
+    },
+    {
+      "sentence": "The house was ___ in every detail.",
+      "answer": "modern",
+      "hint": "现代"
+    },
+    {
+      "sentence": "They moved into a ___ flat last month.",
+      "answer": "modern",
+      "hint": "新式"
+    }
+  ],
+  "review": [
+    "复述玻璃房画面的",
+    "modern 不等于时髦",
+    "反义 old-fashioned",
+    "more modern"
+  ],
+  "writeSample": "The city has many {{w}} buildings by the river."
+}

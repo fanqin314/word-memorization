@@ -1,0 +1,210 @@
+{
+  "word": "necklace",
+  "ipaUK": "ˈnekləs",
+  "ipaUS": "ˈnekləs",
+  "pos": "n.",
+  "gloss": "项链",
+  "skin": {
+    "name": "项链",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "necklace < neck（脖子）+ lace（带子）",
+    "origin": "挂在脖子上的一圈",
+    "sense": "坠子贴着皮肤"
+  },
+  "scene": {
+    "main": "她抬手摸着锁骨上那串东西，坠子贴着皮肤——挂在脖子上一圈的饰物，就是它",
+    "sub": "neck + lace，挂脖子上的",
+    "template": "necklace",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "necklace",
+      "p": "/ˈnekləs/",
+      "m": "项链"
+    },
+    {
+      "pos": "n.",
+      "w": "neck",
+      "p": "/nek/",
+      "m": "脖子"
+    },
+    {
+      "pos": "n.",
+      "w": "ring",
+      "p": "/rɪŋ/",
+      "m": "戒指"
+    },
+    {
+      "pos": "n.",
+      "w": "bracelet",
+      "p": "/ˈbreɪslət/",
+      "m": "手镯"
+    },
+    {
+      "pos": "n.",
+      "w": "earring",
+      "p": "/ˈɪərɪŋ/",
+      "m": "耳环"
+    },
+    {
+      "pos": "n.",
+      "w": "jewel",
+      "p": "/ˈdʒuːəl/",
+      "m": "宝石"
+    },
+    {
+      "pos": "n.",
+      "w": "chain",
+      "p": "/tʃeɪn/",
+      "m": "链子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a gold necklace",
+      "meaning": "金项链"
+    },
+    {
+      "pattern": "wear a necklace",
+      "meaning": "戴项链"
+    },
+    {
+      "pattern": "a pearl necklace",
+      "meaning": "珍珠项链"
+    },
+    {
+      "pattern": "fasten a necklace",
+      "meaning": "扣上项链"
+    },
+    {
+      "pattern": "a necklace of beads",
+      "meaning": "一串珠链"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She wore a silver {{w}} to the party.",
+      "cn": "她戴着一条银项链去参加聚会。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave her a {{w}} on their anniversary.",
+      "cn": "结婚纪念日他送了她一条项链。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} broke and the beads fell everywhere.",
+      "cn": "项链断了，珠子撒了一地。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} belonged to my grandmother.",
+      "cn": "这条项链是我祖母的。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "necklace 是项链",
+      "text": "戒指是 ring。",
+      "wrong": "necklace 表戒指",
+      "right": "ring"
+    },
+    {
+      "tip": "necklace 可数",
+      "text": "two necklaces。",
+      "wrong": "two necklace",
+      "right": "two necklaces"
+    },
+    {
+      "tip": "戴项链用 wear",
+      "text": "不用 put on 之外的形式也行。",
+      "wrong": "put a necklace",
+      "right": "wear a necklace"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "necklace",
+        "项链",
+        "a pearl necklace"
+      ],
+      [
+        "ring",
+        "戒指",
+        "a gold ring"
+      ],
+      [
+        "bracelet",
+        "手镯",
+        "a silver bracelet"
+      ],
+      [
+        "earring",
+        "耳环",
+        "a pair of earrings"
+      ],
+      [
+        "chain",
+        "链子",
+        "a thin chain"
+      ]
+    ],
+    "chant": "项链 necklace，戒指 ring，手镯 bracelet，耳环 earring。"
+  },
+  "fills": [
+    {
+      "sentence": "She wore a silver ___ to the party.",
+      "answer": "necklace",
+      "hint": "项链"
+    },
+    {
+      "sentence": "He gave her a ___ on their anniversary.",
+      "answer": "necklace",
+      "hint": "项链"
+    },
+    {
+      "sentence": "The ___ broke and the beads fell everywhere.",
+      "answer": "necklace",
+      "hint": "项链"
+    },
+    {
+      "sentence": "This ___ belonged to my grandmother.",
+      "answer": "necklace",
+      "hint": "项链"
+    },
+    {
+      "sentence": "She keeps her ___ in a small box.",
+      "answer": "necklace",
+      "hint": "项链"
+    }
+  ],
+  "review": [
+    "复述摸项链坠子的画面",
+    "neck + lace",
+    "可数，necklaces",
+    "戴用 wear"
+  ],
+  "writeSample": "She wore a silver {{w}} to the party."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "organize",
+  "ipaUK": "ˈɔːɡənaɪz",
+  "ipaUS": "ˈɔːrɡənaɪz",
+  "pos": "v.",
+  "gloss": "组织 · 整理",
+  "skin": {
+    "name": "组织",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "organize < 希腊 organon（工具、器官）",
+    "origin": "把零件装成一台",
+    "sense": "散的人和事拢到一块"
+  },
+  "scene": {
+    "main": "露天场地上几个人搬箱子、摆桌子，一个在中间指派谁去哪儿——把散着的人和事拢到一块儿办成，就是它",
+    "sub": "organize 也指整理东西",
+    "template": "organize",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "organize",
+      "p": "/ˈɔːɡənaɪz/",
+      "m": "组织"
+    },
+    {
+      "pos": "n.",
+      "w": "organization",
+      "p": "/ˌɔːɡənaɪˈzeɪʃn/",
+      "m": "组织；机构"
+    },
+    {
+      "pos": "n.",
+      "w": "organizer",
+      "p": "/ˈɔːɡənaɪzə/",
+      "m": "组织者"
+    },
+    {
+      "pos": "v.",
+      "w": "arrange",
+      "p": "/əˈreɪndʒ/",
+      "m": "安排"
+    },
+    {
+      "pos": "v.",
+      "w": "plan",
+      "p": "/plæn/",
+      "m": "计划"
+    },
+    {
+      "pos": "v.",
+      "w": "manage",
+      "p": "/ˈmænɪdʒ/",
+      "m": "管理"
+    },
+    {
+      "pos": "v.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "整理"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "organize a meeting",
+      "meaning": "组织会议"
+    },
+    {
+      "pattern": "organize a trip",
+      "meaning": "安排旅行"
+    },
+    {
+      "pattern": "organize one’s time",
+      "meaning": "安排时间"
+    },
+    {
+      "pattern": "well organized",
+      "meaning": "有条理的"
+    },
+    {
+      "pattern": "organize into",
+      "meaning": "归并成"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}d the whole trip in two days.",
+      "cn": "她两天就把整趟行程安排好了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need to {{w}} the files before Friday.",
+      "cn": "周五前我们得把文件整理好。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The event was {{w}}d by a group of students.",
+      "cn": "这次活动由一群学生组织。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s his desk every Friday afternoon.",
+      "cn": "他每周五下午整理办公桌。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "organize 既能\"组织活动\"也能\"整理东西\"",
+      "text": "看宾语。",
+      "wrong": "organize 只表组织",
+      "right": "两者都能"
+    },
+    {
+      "tip": "名词是 organization",
+      "text": "不是 organisasion。",
+      "wrong": "organisasion",
+      "right": "organization"
+    },
+    {
+      "tip": "英式过去式也可写 organised",
+      "text": "-ise 在英式常见。",
+      "wrong": "英式只写 organized",
+      "right": "两者都可"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "organize",
+        "组织",
+        "organize a party"
+      ],
+      [
+        "arrange",
+        "安排",
+        "arrange a meeting"
+      ],
+      [
+        "plan",
+        "计划",
+        "plan the route"
+      ],
+      [
+        "manage",
+        "管理",
+        "manage a team"
+      ],
+      [
+        "tidy",
+        "整理",
+        "tidy the desk"
+      ]
+    ],
+    "chant": "组织 organize，安排 arrange，计划 plan，整理 tidy。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___d the whole trip in two days.",
+      "answer": "organize",
+      "hint": "安排"
+    },
+    {
+      "sentence": "We need to ___ the files before Friday.",
+      "answer": "organize",
+      "hint": "整理"
+    },
+    {
+      "sentence": "The event was ___d by a group of students.",
+      "answer": "organize",
+      "hint": "组织"
+    },
+    {
+      "sentence": "He ___s his desk every Friday afternoon.",
+      "answer": "organize",
+      "hint": "整理"
+    },
+    {
+      "sentence": "They ___d a concert to raise money.",
+      "answer": "organize",
+      "hint": "组织"
+    }
+  ],
+  "review": [
+    "复述露天场地的画面",
+    "组织 + 整理两义",
+    "名词 organization",
+    "英式亦可 organised"
+  ],
+  "writeSample": "She {{w}}d the whole trip in two days."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "oven",
+  "ipaUK": "ˈʌvn",
+  "ipaUS": "ˈʌvn",
+  "pos": "n.",
+  "gloss": "烤箱",
+  "skin": {
+    "name": "烤箱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "oven < 古英语 ofen（炉）",
+    "origin": "关起来用热烤",
+    "sense": "箱门一开一阵热"
+  },
+  "scene": {
+    "main": "她拉开箱门，把一盘拌好的东西推了进去，热气一下扑到脸上——关起来用热把食物烤熟的那一格，就是它",
+    "sub": "oven 烤，stove 是灶",
+    "template": "oven",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "oven",
+      "p": "/ˈʌvn/",
+      "m": "烤箱"
+    },
+    {
+      "pos": "n.",
+      "w": "stove",
+      "p": "/stəʊv/",
+      "m": "灶台"
+    },
+    {
+      "pos": "n.",
+      "w": "microwave",
+      "p": "/ˈmaɪkrəweɪv/",
+      "m": "微波炉"
+    },
+    {
+      "pos": "v.",
+      "w": "bake",
+      "p": "/beɪk/",
+      "m": "烘"
+    },
+    {
+      "pos": "v.",
+      "w": "roast",
+      "p": "/rəʊst/",
+      "m": "烤（肉）"
+    },
+    {
+      "pos": "v.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "加热"
+    },
+    {
+      "pos": "n.",
+      "w": "kitchen",
+      "p": "/ˈkɪtʃɪn/",
+      "m": "厨房"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the oven",
+      "meaning": "在烤箱里"
+    },
+    {
+      "pattern": "a hot oven",
+      "meaning": "烧热的烤箱"
+    },
+    {
+      "pattern": "bake in the oven",
+      "meaning": "用烤箱烘"
+    },
+    {
+      "pattern": "oven door",
+      "meaning": "烤箱门"
+    },
+    {
+      "pattern": "oven glove",
+      "meaning": "隔热手套"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the cake in the {{w}} for forty minutes.",
+      "cn": "把蛋糕放进烤箱四十分钟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} door was hot to the touch.",
+      "cn": "烤箱门摸着发烫。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She took the bread out of the {{w}}.",
+      "cn": "她把面包从烤箱里取出来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Heat the {{w}} to two hundred degrees first.",
+      "cn": "先把烤箱预热到两百度。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "oven 是烤箱，stove 是灶台",
+      "text": "两者别混。",
+      "wrong": "oven 表灶台",
+      "right": "stove"
+    },
+    {
+      "tip": "\"在烤箱里\"用 in",
+      "text": "on 是放在上面。",
+      "wrong": "on the oven",
+      "right": "in the oven"
+    },
+    {
+      "tip": "oven 可数",
+      "text": "two ovens。",
+      "wrong": "two oven",
+      "right": "two ovens"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "oven",
+        "烤箱",
+        "a hot oven"
+      ],
+      [
+        "stove",
+        "灶台",
+        "on the stove"
+      ],
+      [
+        "microwave",
+        "微波炉",
+        "a microwave oven"
+      ],
+      [
+        "bake",
+        "烘",
+        "bake bread"
+      ],
+      [
+        "roast",
+        "烤（肉）",
+        "roast chicken"
+      ]
+    ],
+    "chant": "烤箱 oven，灶台 stove，微波炉 microwave，烘 bake。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the cake in the ___ for forty minutes.",
+      "answer": "oven",
+      "hint": "烤箱"
+    },
+    {
+      "sentence": "The ___ door was hot to the touch.",
+      "answer": "oven",
+      "hint": "烤箱"
+    },
+    {
+      "sentence": "She took the bread out of the ___.",
+      "answer": "oven",
+      "hint": "烤箱"
+    },
+    {
+      "sentence": "Heat the ___ to two hundred degrees first.",
+      "answer": "oven",
+      "hint": "烤箱"
+    },
+    {
+      "sentence": "The pie is still in the ___.",
+      "answer": "oven",
+      "hint": "烤箱"
+    }
+  ],
+  "review": [
+    "复述开箱门放烤盘的画面",
+    "oven 烤，stove 灶",
+    "in the oven",
+    "可数"
+  ],
+  "writeSample": "Put the cake in the {{w}} for forty minutes."
+}

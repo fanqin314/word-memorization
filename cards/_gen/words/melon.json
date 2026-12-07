@@ -1,0 +1,210 @@
+{
+  "word": "melon",
+  "ipaUK": "ˈmelən",
+  "ipaUS": "ˈmelən",
+  "pos": "n.",
+  "gloss": "甜瓜 · 蜜瓜",
+  "skin": {
+    "name": "甜瓜",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "melon < 希腊 melon（苹果）",
+    "origin": "皮硬汁多的大果",
+    "sense": "切开露出橙肉"
+  },
+  "scene": {
+    "main": "木桌上一只整的搁着，旁边半个切开的露出橙色果肉——皮硬、里头甜又多水的那种大果，就是它",
+    "sub": "watermelon 是西瓜",
+    "template": "melon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "melon",
+      "p": "/ˈmelən/",
+      "m": "甜瓜"
+    },
+    {
+      "pos": "n.",
+      "w": "watermelon",
+      "p": "/ˈwɔːtəmelən/",
+      "m": "西瓜"
+    },
+    {
+      "pos": "n.",
+      "w": "pumpkin",
+      "p": "/ˈpʌmpkɪn/",
+      "m": "南瓜"
+    },
+    {
+      "pos": "n.",
+      "w": "fruit",
+      "p": "/fruːt/",
+      "m": "水果"
+    },
+    {
+      "pos": "n.",
+      "w": "juice",
+      "p": "/dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "n.",
+      "w": "seed",
+      "p": "/siːd/",
+      "m": "种子"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a slice of melon",
+      "meaning": "一片甜瓜"
+    },
+    {
+      "pattern": "honeydew melon",
+      "meaning": "蜜瓜"
+    },
+    {
+      "pattern": "melon seeds",
+      "meaning": "瓜子"
+    },
+    {
+      "pattern": "melon juice",
+      "meaning": "甜瓜汁"
+    },
+    {
+      "pattern": "a ripe melon",
+      "meaning": "熟了的甜瓜"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He cut the {{w}} into thin slices for breakfast.",
+      "cn": "他把甜瓜切薄片当早餐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} is sweet and full of juice.",
+      "cn": "这只甜瓜又甜又多汁。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She scooped the seeds out of the {{w}}.",
+      "cn": "她把甜瓜的籽挖了出来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s ripen fast in this heat.",
+      "cn": "天这么热，甜瓜熟得快。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "melon 是甜瓜，西瓜是 watermelon",
+      "text": "别只说 melon。",
+      "wrong": "melon 指西瓜",
+      "right": "watermelon"
+    },
+    {
+      "tip": "melon 可数",
+      "text": "two melons。",
+      "wrong": "two melon",
+      "right": "two melons"
+    },
+    {
+      "tip": "重音在第一音节",
+      "text": "读 /ˈmelən/。",
+      "wrong": "读 /məˈlɒn/",
+      "right": "读 /ˈmelən/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "melon",
+        "甜瓜",
+        "a slice of melon"
+      ],
+      [
+        "watermelon",
+        "西瓜",
+        "a big watermelon"
+      ],
+      [
+        "pumpkin",
+        "南瓜",
+        "a pumpkin pie"
+      ],
+      [
+        "fruit",
+        "水果",
+        "fresh fruit"
+      ],
+      [
+        "gourd",
+        "葫芦",
+        "a bitter gourd"
+      ]
+    ],
+    "chant": "甜瓜 melon，西瓜 watermelon，南瓜 pumpkin。"
+  },
+  "fills": [
+    {
+      "sentence": "He cut the ___ into thin slices for breakfast.",
+      "answer": "melon",
+      "hint": "甜瓜"
+    },
+    {
+      "sentence": "This ___ is sweet and full of juice.",
+      "answer": "melon",
+      "hint": "甜瓜"
+    },
+    {
+      "sentence": "She scooped the seeds out of the ___.",
+      "answer": "melon",
+      "hint": "甜瓜"
+    },
+    {
+      "sentence": "___s ripen fast in this heat.",
+      "answer": "melon",
+      "hint": "甜瓜"
+    },
+    {
+      "sentence": "A ripe ___ smells sweet even from outside.",
+      "answer": "melon",
+      "hint": "甜瓜"
+    }
+  ],
+  "review": [
+    "复述桌上切开的瓜的画面",
+    "melon 不等于西瓜",
+    "可数，melons",
+    "重音在第一音节"
+  ],
+  "writeSample": "He cut the {{w}} into thin slices for breakfast."
+}

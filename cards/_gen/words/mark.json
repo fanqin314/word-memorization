@@ -1,0 +1,210 @@
+{
+  "word": "mark",
+  "ipaUK": "mɑːk",
+  "ipaUS": "mɑːrk",
+  "pos": "n. · v.",
+  "gloss": "记号 · 标记",
+  "skin": {
+    "name": "记号",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "mark < 古英语 mearc（边界）",
+    "origin": "划一道做个界",
+    "sense": "东西碰过留下的痕"
+  },
+  "scene": {
+    "main": "杯子从木桌上提起来，桌面上留下一圈湿印子——东西碰过、留下能看出来的痕迹，就是它",
+    "sub": "英式里分数也叫 mark",
+    "template": "mark",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mark",
+      "p": "/mɑːk/",
+      "m": "记号；分数"
+    },
+    {
+      "pos": "n.",
+      "w": "marker",
+      "p": "/ˈmɑːkə/",
+      "m": "记号笔"
+    },
+    {
+      "pos": "n.",
+      "w": "sign",
+      "p": "/saɪn/",
+      "m": "标志"
+    },
+    {
+      "pos": "n.",
+      "w": "trace",
+      "p": "/treɪs/",
+      "m": "踪迹"
+    },
+    {
+      "pos": "n.",
+      "w": "score",
+      "p": "/skɔː/",
+      "m": "得分"
+    },
+    {
+      "pos": "n.",
+      "w": "symbol",
+      "p": "/ˈsɪmbl/",
+      "m": "符号"
+    },
+    {
+      "pos": "v.",
+      "w": "remark",
+      "p": "/rɪˈmɑːk/",
+      "m": "评论"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "leave a mark",
+      "meaning": "留下痕迹"
+    },
+    {
+      "pattern": "a question mark",
+      "meaning": "问号"
+    },
+    {
+      "pattern": "full marks",
+      "meaning": "满分"
+    },
+    {
+      "pattern": "mark the spot",
+      "meaning": "标出位置"
+    },
+    {
+      "pattern": "a birthmark",
+      "meaning": "胎记"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The wet glass left a {{w}} on the wooden table.",
+      "cn": "湿杯子在木桌上留下一个印子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Put a {{w}} beside the names you know.",
+      "cn": "在你认识的名字旁打个记号。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She got full {{w}}s in the listening test.",
+      "cn": "她听力考试得了满分。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old tree {{w}}s the spot where they met.",
+      "cn": "那棵老树标出了他们相遇的地方。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mark 可数",
+      "text": "痕迹和分数都用它。",
+      "wrong": "a mark 只表痕迹",
+      "right": "也能表分数"
+    },
+    {
+      "tip": "\"留下痕迹\"是 leave a mark",
+      "text": "更常用。",
+      "wrong": "make a mark 表同样意思",
+      "right": "leave a mark"
+    },
+    {
+      "tip": "问号是 question mark",
+      "text": "不说 question sign。",
+      "wrong": "question sign",
+      "right": "question mark"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mark",
+        "记号",
+        "leave a mark"
+      ],
+      [
+        "sign",
+        "标志",
+        "a road sign"
+      ],
+      [
+        "trace",
+        "踪迹",
+        "no trace left"
+      ],
+      [
+        "score",
+        "得分",
+        "a high score"
+      ],
+      [
+        "symbol",
+        "符号",
+        "a chemical symbol"
+      ]
+    ],
+    "chant": "痕迹 mark，标志 sign，踪迹 trace，符号 symbol。"
+  },
+  "fills": [
+    {
+      "sentence": "The wet glass left a ___ on the wooden table.",
+      "answer": "mark",
+      "hint": "印子"
+    },
+    {
+      "sentence": "Put a ___ beside the names you know.",
+      "answer": "mark",
+      "hint": "记号"
+    },
+    {
+      "sentence": "She got full ___s in the listening test.",
+      "answer": "mark",
+      "hint": "分数"
+    },
+    {
+      "sentence": "The old tree ___s the spot where they met.",
+      "answer": "mark",
+      "hint": "标出"
+    },
+    {
+      "sentence": "There was a dirty ___ on the white wall.",
+      "answer": "mark",
+      "hint": "痕迹"
+    }
+  ],
+  "review": [
+    "复述杯子留水印的画面",
+    "可数，痕迹+分数",
+    "leave a mark",
+    "question mark 问号"
+  ],
+  "writeSample": "The wet glass left a {{w}} on the wooden table."
+}

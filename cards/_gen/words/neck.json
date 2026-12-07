@@ -1,0 +1,210 @@
+{
+  "word": "neck",
+  "ipaUK": "nek",
+  "ipaUS": "nek",
+  "pos": "n.",
+  "gloss": "脖子 · 颈",
+  "skin": {
+    "name": "脖子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "neck < 古英语 hnecca（颈）",
+    "origin": "头跟身子接的那段",
+    "sense": "能转能动"
+  },
+  "scene": {
+    "main": "她坐着，身后那人两手从肩上往下按，一路推到脖颈根——头和身子接起来的那一段，就是它",
+    "sub": "neck 也指瓶子的细颈",
+    "template": "neck",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "neck",
+      "p": "/nek/",
+      "m": "脖子"
+    },
+    {
+      "pos": "n.",
+      "w": "throat",
+      "p": "/θrəʊt/",
+      "m": "喉咙"
+    },
+    {
+      "pos": "n.",
+      "w": "shoulder",
+      "p": "/ˈʃəʊldə/",
+      "m": "肩"
+    },
+    {
+      "pos": "n.",
+      "w": "collar",
+      "p": "/ˈkɒlə/",
+      "m": "衣领"
+    },
+    {
+      "pos": "n.",
+      "w": "back",
+      "p": "/bæk/",
+      "m": "背"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "necklace",
+      "p": "/ˈnekləs/",
+      "m": "项链"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a stiff neck",
+      "meaning": "脖子僵了"
+    },
+    {
+      "pattern": "neck and neck",
+      "meaning": "并驾齐驱"
+    },
+    {
+      "pattern": "up to one’s neck",
+      "meaning": "深陷其中"
+    },
+    {
+      "pattern": "a bottleneck",
+      "meaning": "瓶颈"
+    },
+    {
+      "pattern": "neck pain",
+      "meaning": "脖子疼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He has a stiff {{w}} from sleeping badly.",
+      "cn": "他睡姿不好，脖子僵了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The two runners were {{w}} and {{w}} at the finish.",
+      "cn": "两名跑者在终点并驾齐驱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The bottle has a long thin {{w}}.",
+      "cn": "这个瓶子的颈又长又细。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wore a scarf around her {{w}}.",
+      "cn": "她脖子上围着围巾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "neck 是外部，throat 是内部",
+      "text": "嗓子疼说 sore throat。",
+      "wrong": "sore neck 表嗓子疼",
+      "right": "sore throat"
+    },
+    {
+      "tip": "脖子僵是 a stiff neck",
+      "text": "固定说法。",
+      "wrong": "a hard neck",
+      "right": "a stiff neck"
+    },
+    {
+      "tip": "瓶颈是 bottleneck",
+      "text": "写成 one word。",
+      "wrong": "bottle neck",
+      "right": "bottleneck"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "neck",
+        "脖子",
+        "a stiff neck"
+      ],
+      [
+        "throat",
+        "喉咙",
+        "a sore throat"
+      ],
+      [
+        "shoulder",
+        "肩",
+        "a broad shoulder"
+      ],
+      [
+        "collar",
+        "衣领",
+        "a white collar"
+      ],
+      [
+        "back",
+        "背",
+        "a sore back"
+      ]
+    ],
+    "chant": "脖子 neck，喉咙 throat，肩 shoulder，领子 collar。"
+  },
+  "fills": [
+    {
+      "sentence": "He has a stiff ___ from sleeping badly.",
+      "answer": "neck",
+      "hint": "脖子"
+    },
+    {
+      "sentence": "The two runners were ___ and ___ at the finish.",
+      "answer": "neck",
+      "hint": "并驾"
+    },
+    {
+      "sentence": "The bottle has a long thin ___.",
+      "answer": "neck",
+      "hint": "颈"
+    },
+    {
+      "sentence": "She wore a scarf around her ___.",
+      "answer": "neck",
+      "hint": "脖子"
+    },
+    {
+      "sentence": "He hurt his ___ in the accident.",
+      "answer": "neck",
+      "hint": "脖子"
+    }
+  ],
+  "review": [
+    "复述按肩颈的画面",
+    "neck 外部，throat 内部",
+    "a stiff neck",
+    "bottleneck 一个词"
+  ],
+  "writeSample": "He has a stiff {{w}} from sleeping badly."
+}

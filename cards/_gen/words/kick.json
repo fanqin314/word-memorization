@@ -1,0 +1,210 @@
+{
+  "word": "kick",
+  "ipaUK": "kɪk",
+  "ipaUS": "kɪk",
+  "pos": "v. · n.",
+  "gloss": "踢",
+  "skin": {
+    "name": "踢",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "kick < 中古英语 kiken（踢）",
+    "origin": "一脚踹出去",
+    "sense": "脚背一甩，球就飞了"
+  },
+  "scene": {
+    "main": "草地上一脚把球踹飞出去，球还在半空没落地——用脚使的那一下，就是它",
+    "sub": "手是 throw，脚是它",
+    "template": "kick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "kick",
+      "p": "/kɪk/",
+      "m": "踢"
+    },
+    {
+      "pos": "n.",
+      "w": "kick",
+      "p": "/kɪk/",
+      "m": "一脚；快感"
+    },
+    {
+      "pos": "v.",
+      "w": "throw",
+      "p": "/θrəʊ/",
+      "m": "扔"
+    },
+    {
+      "pos": "v.",
+      "w": "punch",
+      "p": "/pʌntʃ/",
+      "m": "用拳打"
+    },
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "进球"
+    },
+    {
+      "pos": "v.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "踢（口语）"
+    },
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "kick a ball",
+      "meaning": "踢球"
+    },
+    {
+      "pattern": "kick off",
+      "meaning": "开球；开始"
+    },
+    {
+      "pattern": "kick the habit",
+      "meaning": "戒掉习惯"
+    },
+    {
+      "pattern": "a free kick",
+      "meaning": "任意球"
+    },
+    {
+      "pattern": "kick somebody out",
+      "meaning": "把某人赶出去"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed the ball into the net from thirty metres.",
+      "cn": "他从三十米外把球踢进网。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The match {{w}}s off at three this afternoon.",
+      "cn": "比赛今天下午三点开球。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It took him years to {{w}} the habit of smoking.",
+      "cn": "他花了好几年才戒掉烟。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed off her shoes and ran to the sea.",
+      "cn": "她踢掉鞋跑向大海。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "踢用脚，throw 用手",
+      "text": "足球是 kick 不是 throw。",
+      "wrong": "throw the ball with the foot",
+      "right": "kick the ball"
+    },
+    {
+      "tip": "kick off 是\"开始\"",
+      "text": "由开球引申而来。",
+      "wrong": "kick on the match",
+      "right": "kick off the match"
+    },
+    {
+      "tip": "过去式 kicked",
+      "text": "不用双写 k。",
+      "wrong": "kickked",
+      "right": "kicked"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kick",
+        "用脚踢",
+        "kick a ball"
+      ],
+      [
+        "throw",
+        "用手扔",
+        "throw a stone"
+      ],
+      [
+        "punch",
+        "用拳打",
+        "punch a bag"
+      ],
+      [
+        "hit",
+        "打中",
+        "hit the target"
+      ],
+      [
+        "boot",
+        "踢（口语）",
+        "boot the ball"
+      ]
+    ],
+    "chant": "脚上 kick，手上 throw，拳头 punch，打中 hit。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the ball into the net from thirty metres.",
+      "answer": "kick",
+      "hint": "踢"
+    },
+    {
+      "sentence": "The match ___s off at three this afternoon.",
+      "answer": "kick",
+      "hint": "开球"
+    },
+    {
+      "sentence": "It took him years to ___ the habit of smoking.",
+      "answer": "kick",
+      "hint": "戒掉"
+    },
+    {
+      "sentence": "She ___ed off her shoes and ran to the sea.",
+      "answer": "kick",
+      "hint": "踢掉"
+    },
+    {
+      "sentence": "The baby ___ed the blanket off in his sleep.",
+      "answer": "kick",
+      "hint": "踢开"
+    }
+  ],
+  "review": [
+    "复述草地踹球的画面",
+    "脚用 kick，手用 throw",
+    "kick off 是开始",
+    "过去式 kicked"
+  ],
+  "writeSample": "He {{w}}ed the ball into the net from thirty metres."
+}

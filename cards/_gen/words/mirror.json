@@ -1,0 +1,210 @@
+{
+  "word": "mirror",
+  "ipaUK": "ˈmɪrə",
+  "ipaUS": "ˈmɪrər",
+  "pos": "n. · v.",
+  "gloss": "镜子 · 反映",
+  "skin": {
+    "name": "镜子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "mirror < 拉丁 mirari（惊奇地看）",
+    "origin": "照见自己的东西",
+    "sense": "照出另一个你"
+  },
+  "scene": {
+    "main": "她站在洗手台前抬手梳头，镜子里的人跟她一模一样地动——照出另一个你的那块玻璃，就是它",
+    "sub": "mirror 也能作动词：反映",
+    "template": "mirror",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mirror",
+      "p": "/ˈmɪrə/",
+      "m": "镜子"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃"
+    },
+    {
+      "pos": "v.",
+      "w": "reflect",
+      "p": "/rɪˈflekt/",
+      "m": "反射"
+    },
+    {
+      "pos": "n.",
+      "w": "reflection",
+      "p": "/rɪˈflekʃn/",
+      "m": "倒影"
+    },
+    {
+      "pos": "n.",
+      "w": "image",
+      "p": "/ˈɪmɪdʒ/",
+      "m": "影像"
+    },
+    {
+      "pos": "n.",
+      "w": "shadow",
+      "p": "/ˈʃædəʊ/",
+      "m": "影子"
+    },
+    {
+      "pos": "v.",
+      "w": "shine",
+      "p": "/ʃaɪn/",
+      "m": "发亮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "look in the mirror",
+      "meaning": "照镜子"
+    },
+    {
+      "pattern": "a rear-view mirror",
+      "meaning": "后视镜"
+    },
+    {
+      "pattern": "a mirror image",
+      "meaning": "镜像"
+    },
+    {
+      "pattern": "a bathroom mirror",
+      "meaning": "浴室镜"
+    },
+    {
+      "pattern": "mirror somebody",
+      "meaning": "照着某人做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She looked in the {{w}} and fixed her hair.",
+      "cn": "她照了照镜子，理了理头发。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lake was a {{w}} for the whole mountain.",
+      "cn": "湖面把整座山映了出来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The two plans are {{w}} images of each other.",
+      "cn": "这两个方案互为镜像。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed her movements without a word.",
+      "cn": "他一言不发地照着她的动作做。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "照镜子是 look in the mirror",
+      "text": "用 in 不用 at。",
+      "wrong": "look at the mirror",
+      "right": "look in the mirror"
+    },
+    {
+      "tip": "mirror 也能作动词",
+      "text": "表示\"反映、照做\"。",
+      "wrong": "mirror 只作名词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "后视镜是 rear-view mirror",
+      "text": "固定说法。",
+      "wrong": "back mirror",
+      "right": "rear-view mirror"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mirror",
+        "镜子",
+        "look in the mirror"
+      ],
+      [
+        "glass",
+        "玻璃",
+        "a piece of glass"
+      ],
+      [
+        "reflect",
+        "反射",
+        "reflect light"
+      ],
+      [
+        "image",
+        "影像",
+        "a clear image"
+      ],
+      [
+        "shadow",
+        "影子",
+        "a long shadow"
+      ]
+    ],
+    "chant": "镜子 mirror，玻璃 glass，反射 reflect，影像 image。"
+  },
+  "fills": [
+    {
+      "sentence": "She looked in the ___ and fixed her hair.",
+      "answer": "mirror",
+      "hint": "镜子"
+    },
+    {
+      "sentence": "The lake was a ___ for the whole mountain.",
+      "answer": "mirror",
+      "hint": "镜子"
+    },
+    {
+      "sentence": "The two plans are ___ images of each other.",
+      "answer": "mirror",
+      "hint": "镜像"
+    },
+    {
+      "sentence": "He ___ed her movements without a word.",
+      "answer": "mirror",
+      "hint": "照做"
+    },
+    {
+      "sentence": "There is a small ___ above the washbasin.",
+      "answer": "mirror",
+      "hint": "镜子"
+    }
+  ],
+  "review": [
+    "复述照镜梳头的画面",
+    "look in the mirror",
+    "可作动词表反映",
+    "rear-view mirror"
+  ],
+  "writeSample": "She looked in the {{w}} and fixed her hair."
+}

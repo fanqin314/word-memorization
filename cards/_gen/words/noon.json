@@ -1,0 +1,210 @@
+{
+  "word": "noon",
+  "ipaUK": "nuːn",
+  "ipaUS": "nuːn",
+  "pos": "n.",
+  "gloss": "中午 · 正午",
+  "skin": {
+    "name": "中午",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "noon < 拉丁 nona（第九小时）",
+    "origin": "一天走到正中",
+    "sense": "太阳最高那一刻"
+  },
+  "scene": {
+    "main": "日头正悬在头顶，广场上的人围坐着吃饭，影子缩得只剩脚边一点——一天走到正中的那个点，就是它",
+    "sub": "at noon 不加 the",
+    "template": "noon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "noon",
+      "p": "/nuːn/",
+      "m": "中午"
+    },
+    {
+      "pos": "n.",
+      "w": "midday",
+      "p": "/ˌmɪdˈdeɪ/",
+      "m": "正午"
+    },
+    {
+      "pos": "n.",
+      "w": "midnight",
+      "p": "/ˈmɪdnaɪt/",
+      "m": "午夜"
+    },
+    {
+      "pos": "n.",
+      "w": "afternoon",
+      "p": "/ˌɑːftəˈnuːn/",
+      "m": "下午"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "上午"
+    },
+    {
+      "pos": "n.",
+      "w": "lunchtime",
+      "p": "/ˈlʌntʃtaɪm/",
+      "m": "午饭时间"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at noon",
+      "meaning": "在中午"
+    },
+    {
+      "pattern": "by noon",
+      "meaning": "到中午"
+    },
+    {
+      "pattern": "high noon",
+      "meaning": "正午时分"
+    },
+    {
+      "pattern": "the noon meal",
+      "meaning": "午饭"
+    },
+    {
+      "pattern": "around noon",
+      "meaning": "中午前后"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We meet for lunch at {{w}} every day.",
+      "cn": "我们每天中午一起吃饭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "By {{w}} the temperature had reached thirty.",
+      "cn": "到中午气温就到了三十度。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The market is busiest around {{w}}.",
+      "cn": "市场中午前后最热闹。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He never gets up before {{w}} on Sundays.",
+      "cn": "星期天他中午前从不起床。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at noon 不加 the",
+      "text": "也不加 in。",
+      "wrong": "in the noon",
+      "right": "at noon"
+    },
+    {
+      "tip": "noon 不可数",
+      "text": "不加 s。",
+      "wrong": "noons",
+      "right": "无此用法"
+    },
+    {
+      "tip": "noon 指十二点整",
+      "text": "之后说 afternoon。",
+      "wrong": "noon 表下午",
+      "right": "afternoon"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "noon",
+        "中午",
+        "at noon"
+      ],
+      [
+        "midday",
+        "正午",
+        "at midday"
+      ],
+      [
+        "midnight",
+        "午夜",
+        "at midnight"
+      ],
+      [
+        "afternoon",
+        "下午",
+        "in the afternoon"
+      ],
+      [
+        "morning",
+        "上午",
+        "in the morning"
+      ]
+    ],
+    "chant": "中午 noon，正午 midday，午夜 midnight，下午 afternoon。"
+  },
+  "fills": [
+    {
+      "sentence": "We meet for lunch at ___ every day.",
+      "answer": "noon",
+      "hint": "中午"
+    },
+    {
+      "sentence": "By ___ the temperature had reached thirty.",
+      "answer": "noon",
+      "hint": "中午"
+    },
+    {
+      "sentence": "The market is busiest around ___.",
+      "answer": "noon",
+      "hint": "中午"
+    },
+    {
+      "sentence": "He never gets up before ___ on Sundays.",
+      "answer": "noon",
+      "hint": "中午"
+    },
+    {
+      "sentence": "The bell rings at ___ sharp.",
+      "answer": "noon",
+      "hint": "中午"
+    }
+  ],
+  "review": [
+    "复述广场围坐吃饭的画面",
+    "at noon 不加 the",
+    "十二点整",
+    "不可数"
+  ],
+  "writeSample": "We meet for lunch at {{w}} every day."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "knowledge",
+  "ipaUK": "ˈnɒlɪdʒ",
+  "ipaUS": "ˈnɑːlɪdʒ",
+  "pos": "n.",
+  "gloss": "知识 · 了解",
+  "skin": {
+    "name": "知识",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "knowledge < know（知道）+ -ledge（状态）",
+    "origin": "知道这件事本身",
+    "sense": "装进脑子、能拿出来用"
+  },
+  "scene": {
+    "main": "林子里他抬手指着远处山谷，把看到的一样样讲给身后的孩子——装进脑子、能拿出来用的这些，就是它",
+    "sub": "不可数，不说 a knowledge",
+    "template": "knowledge",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "knowledge",
+      "p": "/ˈnɒlɪdʒ/",
+      "m": "知识"
+    },
+    {
+      "pos": "v.",
+      "w": "know",
+      "p": "/nəʊ/",
+      "m": "知道"
+    },
+    {
+      "pos": "adj.",
+      "w": "knowledgeable",
+      "p": "/ˈnɒlɪdʒəbl/",
+      "m": "博学的"
+    },
+    {
+      "pos": "adj.",
+      "w": "known",
+      "p": "/nəʊn/",
+      "m": "已知的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unknown",
+      "p": "/ˌʌnˈnəʊn/",
+      "m": "未知的"
+    },
+    {
+      "pos": "n.",
+      "w": "wisdom",
+      "p": "/ˈwɪzdəm/",
+      "m": "智慧"
+    },
+    {
+      "pos": "n.",
+      "w": "information",
+      "p": "/ˌɪnfəˈmeɪʃn/",
+      "m": "信息"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a good knowledge of",
+      "meaning": "对…很了解"
+    },
+    {
+      "pattern": "general knowledge",
+      "meaning": "常识"
+    },
+    {
+      "pattern": "to my knowledge",
+      "meaning": "据我所知"
+    },
+    {
+      "pattern": "gain knowledge",
+      "meaning": "获得知识"
+    },
+    {
+      "pattern": "knowledge of English",
+      "meaning": "英语知识"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a good {{w}} of Chinese history.",
+      "cn": "她对中国历史很了解。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "To my {{w}}, he has never left the country.",
+      "cn": "据我所知，他从未离开过这个国家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Reading widely is the easiest way to gain {{w}}.",
+      "cn": "广泛阅读是获取知识最省力的方式。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} of the local language helped a lot.",
+      "cn": "他懂当地语言，帮了大忙。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "knowledge 不可数",
+      "text": "不加 s，不说 knowledges。",
+      "wrong": "knowledges",
+      "right": "knowledge"
+    },
+    {
+      "tip": "\"某方面的了解\"可说 a good knowledge of",
+      "text": "是固定搭配。",
+      "wrong": "a knowledges of",
+      "right": "a good knowledge of"
+    },
+    {
+      "tip": "\"据我所知\"是 to my knowledge",
+      "text": "不用 in my knowledge。",
+      "wrong": "in my knowledge",
+      "right": "to my knowledge"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "knowledge",
+        "知识（系统）",
+        "knowledge of law"
+      ],
+      [
+        "information",
+        "信息（零散）",
+        "some information"
+      ],
+      [
+        "wisdom",
+        "智慧",
+        "words of wisdom"
+      ],
+      [
+        "skill",
+        "技能",
+        "a useful skill"
+      ],
+      [
+        "learning",
+        "学识",
+        "a man of learning"
+      ]
+    ],
+    "chant": "系统的是 knowledge，零散的是 information，用得好的叫 wisdom。"
+  },
+  "fills": [
+    {
+      "sentence": "She has a good ___ of Chinese history.",
+      "answer": "knowledge",
+      "hint": "了解"
+    },
+    {
+      "sentence": "To my ___, he has never left the country.",
+      "answer": "knowledge",
+      "hint": "所知"
+    },
+    {
+      "sentence": "Reading widely is the easiest way to gain ___.",
+      "answer": "knowledge",
+      "hint": "知识"
+    },
+    {
+      "sentence": "His ___ of the local language helped a lot.",
+      "answer": "knowledge",
+      "hint": "知识"
+    },
+    {
+      "sentence": "The course gives students practical ___ of farming.",
+      "answer": "knowledge",
+      "hint": "知识"
+    }
+  ],
+  "review": [
+    "复述指着山谷讲解的画面",
+    "不可数，不加 s",
+    "to my knowledge 据我所知",
+    "动词是 know"
+  ],
+  "writeSample": "She has a good {{w}} of Chinese history."
+}

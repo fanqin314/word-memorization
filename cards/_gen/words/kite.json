@@ -1,0 +1,210 @@
+{
+  "word": "kite",
+  "ipaUK": "kaɪt",
+  "ipaUS": "kaɪt",
+  "pos": "n.",
+  "gloss": "风筝",
+  "skin": {
+    "name": "风筝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "kite < 古英语 cyta（鸢鸟）",
+    "origin": "一种飞得高的鸟，后指纸鸢",
+    "sense": "一根线牵着，靠风托着"
+  },
+  "scene": {
+    "main": "海边草地上孩子扯着线往后退，天上那只彩色的越飘越高——靠风托着、手里一根线牵住的，就是它",
+    "sub": "线是 string，动词用 fly",
+    "template": "kite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "kite",
+      "p": "/kaɪt/",
+      "m": "风筝"
+    },
+    {
+      "pos": "n.",
+      "w": "string",
+      "p": "/strɪŋ/",
+      "m": "线"
+    },
+    {
+      "pos": "v.",
+      "w": "fly",
+      "p": "/flaɪ/",
+      "m": "放（风筝）"
+    },
+    {
+      "pos": "n.",
+      "w": "wind",
+      "p": "/wɪnd/",
+      "m": "风"
+    },
+    {
+      "pos": "n.",
+      "w": "balloon",
+      "p": "/bəˈluːn/",
+      "m": "气球"
+    },
+    {
+      "pos": "adj.",
+      "w": "windy",
+      "p": "/ˈwɪndi/",
+      "m": "有风的"
+    },
+    {
+      "pos": "n.",
+      "w": "tail",
+      "p": "/teɪl/",
+      "m": "尾巴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fly a kite",
+      "meaning": "放风筝"
+    },
+    {
+      "pattern": "a kite string",
+      "meaning": "风筝线"
+    },
+    {
+      "pattern": "go kiting",
+      "meaning": "去放风筝"
+    },
+    {
+      "pattern": "a paper kite",
+      "meaning": "纸风筝"
+    },
+    {
+      "pattern": "the kite rose",
+      "meaning": "风筝升起来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children were flying a {{w}} on the beach.",
+      "cn": "孩子们在海滩上放风筝。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} rose higher as the wind grew stronger.",
+      "cn": "风一大，风筝就飞得更高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He let out more string to keep the {{w}} up.",
+      "cn": "他放出更多线让风筝保持在高处。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A red {{w}} hung above the field all afternoon.",
+      "cn": "一只红风筝在田野上空挂了一下午。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "放风筝用 fly a kite",
+      "text": "不用 play。",
+      "wrong": "play a kite",
+      "right": "fly a kite"
+    },
+    {
+      "tip": "kite 也能指\"鸢\"这种鸟",
+      "text": "看语境分辨。",
+      "wrong": "kite 只指风筝",
+      "right": "a kite 也能是鸟名"
+    },
+    {
+      "tip": "风筝线是 string",
+      "text": "比 line 更地道。",
+      "wrong": "kite line",
+      "right": "kite string"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kite",
+        "风筝",
+        "fly a kite"
+      ],
+      [
+        "balloon",
+        "气球",
+        "a red balloon"
+      ],
+      [
+        "plane",
+        "飞机",
+        "a paper plane"
+      ],
+      [
+        "glider",
+        "滑翔机",
+        "a glider"
+      ],
+      [
+        "string",
+        "线",
+        "a ball of string"
+      ]
+    ],
+    "chant": "风筝 kite，气球 balloon，纸飞机 paper plane。"
+  },
+  "fills": [
+    {
+      "sentence": "The children were flying a ___ on the beach.",
+      "answer": "kite",
+      "hint": "风筝"
+    },
+    {
+      "sentence": "The ___ rose higher as the wind grew stronger.",
+      "answer": "kite",
+      "hint": "风筝"
+    },
+    {
+      "sentence": "He let out more string to keep the ___ up.",
+      "answer": "kite",
+      "hint": "风筝"
+    },
+    {
+      "sentence": "A red ___ hung above the field all afternoon.",
+      "answer": "kite",
+      "hint": "风筝"
+    },
+    {
+      "sentence": "Their ___ got caught in a tall tree.",
+      "answer": "kite",
+      "hint": "风筝"
+    }
+  ],
+  "review": [
+    "复述海边牵线的画面",
+    "fly a kite 不用 play",
+    "线是 string",
+    "风越大飞得越高"
+  ],
+  "writeSample": "The children were flying a {{w}} on the beach."
+}

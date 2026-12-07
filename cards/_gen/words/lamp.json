@@ -1,0 +1,210 @@
+{
+  "word": "lamp",
+  "ipaUK": "læmp",
+  "ipaUS": "læmp",
+  "pos": "n.",
+  "gloss": "灯",
+  "skin": {
+    "name": "灯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "lamp < 希腊 lampas（火把）",
+    "origin": "一小团火，后指灯",
+    "sense": "照一小块地方"
+  },
+  "scene": {
+    "main": "床头柜上那盏亮着，光落在翻开的书页上，窗外已经黑了——给一小块地方照明的这个物件，就是它",
+    "sub": "台灯、路灯都算，吊灯不算",
+    "template": "lamp",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lamp",
+      "p": "/læmp/",
+      "m": "灯"
+    },
+    {
+      "pos": "n.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "光；灯"
+    },
+    {
+      "pos": "n.",
+      "w": "bulb",
+      "p": "/bʌlb/",
+      "m": "灯泡"
+    },
+    {
+      "pos": "n.",
+      "w": "shade",
+      "p": "/ʃeɪd/",
+      "m": "灯罩"
+    },
+    {
+      "pos": "n.",
+      "w": "lantern",
+      "p": "/ˈlæntən/",
+      "m": "灯笼"
+    },
+    {
+      "pos": "n.",
+      "w": "candle",
+      "p": "/ˈkændl/",
+      "m": "蜡烛"
+    },
+    {
+      "pos": "v.",
+      "w": "switch on",
+      "p": "/swɪtʃ ɒn/",
+      "m": "打开"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "turn on the lamp",
+      "meaning": "开灯"
+    },
+    {
+      "pattern": "a desk lamp",
+      "meaning": "台灯"
+    },
+    {
+      "pattern": "a street lamp",
+      "meaning": "路灯"
+    },
+    {
+      "pattern": "lamp light",
+      "meaning": "灯光"
+    },
+    {
+      "pattern": "by the lamp",
+      "meaning": "在灯下"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She turned on the {{w}} and began to read.",
+      "cn": "她打开灯开始读书。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A small {{w}} stood on the bedside table.",
+      "cn": "床头柜上立着一盏小灯。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The street {{w}}s came on at seven.",
+      "cn": "路灯七点亮了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He read by the {{w}} until midnight.",
+      "cn": "他在灯下读到半夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lamp 是灯具，light 是光",
+      "text": "开灯常说 turn on the light。",
+      "wrong": "turn on the lamp 表开灯（也可以）",
+      "right": "两者都行"
+    },
+    {
+      "tip": "台灯是 desk lamp",
+      "text": "不说 table light。",
+      "wrong": "table light",
+      "right": "desk lamp"
+    },
+    {
+      "tip": "lamp 可数",
+      "text": "one lamp, two lamps。",
+      "wrong": "a lamp 不可数",
+      "right": "a lamp 可数"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lamp",
+        "灯（灯具）",
+        "a bedside lamp"
+      ],
+      [
+        "light",
+        "光；灯",
+        "turn on the light"
+      ],
+      [
+        "bulb",
+        "灯泡",
+        "change the bulb"
+      ],
+      [
+        "lantern",
+        "灯笼",
+        "a paper lantern"
+      ],
+      [
+        "candle",
+        "蜡烛",
+        "light a candle"
+      ]
+    ],
+    "chant": "灯具 lamp，光是 light，灯泡 bulb，灯笼 lantern。"
+  },
+  "fills": [
+    {
+      "sentence": "She turned on the ___ and began to read.",
+      "answer": "lamp",
+      "hint": "灯"
+    },
+    {
+      "sentence": "A small ___ stood on the bedside table.",
+      "answer": "lamp",
+      "hint": "灯"
+    },
+    {
+      "sentence": "The street ___s came on at seven.",
+      "answer": "lamp",
+      "hint": "路灯"
+    },
+    {
+      "sentence": "He read by the ___ until midnight.",
+      "answer": "lamp",
+      "hint": "灯"
+    },
+    {
+      "sentence": "The ___ shade was dirty and needed washing.",
+      "answer": "lamp",
+      "hint": "灯"
+    }
+  ],
+  "review": [
+    "复述床头灯照书页的画面",
+    "lamp 是灯具，light 是光",
+    "desk lamp 台灯",
+    "复数 lamps"
+  ],
+  "writeSample": "She turned on the {{w}} and began to read."
+}

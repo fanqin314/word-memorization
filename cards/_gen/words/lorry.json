@@ -1,0 +1,210 @@
+{
+  "word": "lorry",
+  "ipaUK": "ˈlɒri",
+  "ipaUS": "ˈlɔːri",
+  "pos": "n.",
+  "gloss": "卡车 · 货车",
+  "skin": {
+    "name": "卡车",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "lorry < 19 世纪英国方言（货车）",
+    "origin": "拉货用的大车",
+    "sense": "后斗敞开往里码箱"
+  },
+  "scene": {
+    "main": "厢式大车停在店门口，后门敞着，两个人一箱箱往里码——专门拉货的那种大车，就是它",
+    "sub": "英式 lorry，美式 truck",
+    "template": "lorry",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lorry",
+      "p": "/ˈlɒri/",
+      "m": "卡车（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "truck",
+      "p": "/trʌk/",
+      "m": "卡车（美）"
+    },
+    {
+      "pos": "n.",
+      "w": "van",
+      "p": "/væn/",
+      "m": "厢式小货车"
+    },
+    {
+      "pos": "n.",
+      "w": "driver",
+      "p": "/ˈdraɪvə/",
+      "m": "司机"
+    },
+    {
+      "pos": "n.",
+      "w": "cargo",
+      "p": "/ˈkɑːɡəʊ/",
+      "m": "货物"
+    },
+    {
+      "pos": "n.",
+      "w": "load",
+      "p": "/ləʊd/",
+      "m": "装载量"
+    },
+    {
+      "pos": "n.",
+      "w": "transport",
+      "p": "/ˈtrænspɔːt/",
+      "m": "运输"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a lorry driver",
+      "meaning": "卡车司机"
+    },
+    {
+      "pattern": "by lorry",
+      "meaning": "用卡车（运）"
+    },
+    {
+      "pattern": "a heavy lorry",
+      "meaning": "重型卡车"
+    },
+    {
+      "pattern": "load a lorry",
+      "meaning": "装车"
+    },
+    {
+      "pattern": "a lorry load of",
+      "meaning": "一整车的"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} was parked outside the shop, half loaded.",
+      "cn": "一辆卡车停在店外，装了一半。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The goods are sent by {{w}} to the coast.",
+      "cn": "货物用卡车运到海边。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A heavy {{w}} blocked the narrow road.",
+      "cn": "一辆重型卡车堵住了窄路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He works as a {{w}} driver in the north.",
+      "cn": "他在北方当卡车司机。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 lorry，美式 truck",
+      "text": "同一辆车两个名。",
+      "wrong": "lorry 在美式最常用",
+      "right": "美式用 truck"
+    },
+    {
+      "tip": "\"开卡车\"是 drive a lorry",
+      "text": "不用 ride。",
+      "wrong": "ride a lorry",
+      "right": "drive a lorry"
+    },
+    {
+      "tip": "复数是 lorries",
+      "text": "把 y 改成 ies。",
+      "wrong": "two lorrys",
+      "right": "two lorries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lorry",
+        "卡车（英）",
+        "a lorry driver"
+      ],
+      [
+        "truck",
+        "卡车（美）",
+        "a truck load"
+      ],
+      [
+        "van",
+        "厢式小货车",
+        "a delivery van"
+      ],
+      [
+        "cart",
+        "手推车",
+        "a shopping cart"
+      ],
+      [
+        "trailer",
+        "拖车",
+        "a truck trailer"
+      ]
+    ],
+    "chant": "英式 lorry，美式 truck，小货 van，手推 cart。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ was parked outside the shop, half loaded.",
+      "answer": "lorry",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "The goods are sent by ___ to the coast.",
+      "answer": "lorry",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "A heavy ___ blocked the narrow road.",
+      "answer": "lorry",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "He works as a ___ driver in the north.",
+      "answer": "lorry",
+      "hint": "卡车"
+    },
+    {
+      "sentence": "Two ___s queued at the gate all morning.",
+      "answer": "lorry",
+      "hint": "卡车"
+    }
+  ],
+  "review": [
+    "复述店门口装车的画面",
+    "英式 lorry，美式 truck",
+    "drive 不用 ride",
+    "复数 lorries"
+  ],
+  "writeSample": "A {{w}} was parked outside the shop, half loaded."
+}

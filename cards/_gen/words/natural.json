@@ -1,0 +1,210 @@
+{
+  "word": "natural",
+  "ipaUK": "ˈnætʃrəl",
+  "ipaUS": "ˈnætʃrəl",
+  "pos": "adj.",
+  "gloss": "天然的 · 自然的",
+  "skin": {
+    "name": "天然的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "natural < nature（天性）+ -al",
+    "origin": "没经人手",
+    "sense": "自己长成这样"
+  },
+  "scene": {
+    "main": "溪水从石头缝里淌过去，苔藓爬到岸边，没人来收拾过——没经人手、自己长成这样的，就是它",
+    "sub": "反义是 artificial",
+    "template": "natural",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "natural",
+      "p": "/ˈnætʃrəl/",
+      "m": "天然的"
+    },
+    {
+      "pos": "n.",
+      "w": "nature",
+      "p": "/ˈneɪtʃə/",
+      "m": "大自然"
+    },
+    {
+      "pos": "adv.",
+      "w": "naturally",
+      "p": "/ˈnætʃrəli/",
+      "m": "自然地"
+    },
+    {
+      "pos": "adj.",
+      "w": "artificial",
+      "p": "/ˌɑːtɪˈfɪʃl/",
+      "m": "人造的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wild",
+      "p": "/waɪld/",
+      "m": "野生的"
+    },
+    {
+      "pos": "adj.",
+      "w": "pure",
+      "p": "/pjʊə/",
+      "m": "纯的"
+    },
+    {
+      "pos": "adj.",
+      "w": "man-made",
+      "p": "/ˌmæn ˈmeɪd/",
+      "m": "人造的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "natural resources",
+      "meaning": "自然资源"
+    },
+    {
+      "pattern": "natural beauty",
+      "meaning": "自然之美"
+    },
+    {
+      "pattern": "in its natural state",
+      "meaning": "在原生态下"
+    },
+    {
+      "pattern": "natural light",
+      "meaning": "自然光"
+    },
+    {
+      "pattern": "natural disaster",
+      "meaning": "自然灾害"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The park is famous for its {{w}} beauty.",
+      "cn": "这个公园以自然之美闻名。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This juice has no artificial colours; it is all {{w}}.",
+      "cn": "这果汁没有人工色素，全是天然的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She speaks in a {{w}}, relaxed way.",
+      "cn": "她说话自然放松。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} light is better for reading than a lamp.",
+      "cn": "自然光比台灯更适合读书。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "natural 反义 artificial",
+      "text": "不是 unnatural（那表\"做作\"）。",
+      "wrong": "natural 反义 fake",
+      "right": "artificial"
+    },
+    {
+      "tip": "naturally 是副词",
+      "text": "表\"自然地、当然\"。",
+      "wrong": "natural 作副词",
+      "right": "naturally"
+    },
+    {
+      "tip": "\"自然资源\"常用复数",
+      "text": "natural resources。",
+      "wrong": "natural resource（单数也行）",
+      "right": "natural resources"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "natural",
+        "天然的",
+        "natural honey"
+      ],
+      [
+        "artificial",
+        "人造的",
+        "artificial light"
+      ],
+      [
+        "man-made",
+        "人造的",
+        "a man-made lake"
+      ],
+      [
+        "wild",
+        "野生的",
+        "wild flowers"
+      ],
+      [
+        "pure",
+        "纯的",
+        "pure water"
+      ]
+    ],
+    "chant": "天然 natural，人造 artificial，野生 wild，纯净 pure。"
+  },
+  "fills": [
+    {
+      "sentence": "The park is famous for its ___ beauty.",
+      "answer": "natural",
+      "hint": "自然"
+    },
+    {
+      "sentence": "This juice has no artificial colours; it is all ___.",
+      "answer": "natural",
+      "hint": "天然"
+    },
+    {
+      "sentence": "She speaks in a ___, relaxed way.",
+      "answer": "natural",
+      "hint": "自然"
+    },
+    {
+      "sentence": "___ light is better for reading than a lamp.",
+      "answer": "Natural",
+      "hint": "自然"
+    },
+    {
+      "sentence": "The country is rich in ___ resources.",
+      "answer": "natural",
+      "hint": "自然"
+    }
+  ],
+  "review": [
+    "复述溪边苔藓的画面",
+    "反义 artificial",
+    "naturally 副词",
+    "natural resources"
+  ],
+  "writeSample": "The park is famous for its {{w}} beauty."
+}

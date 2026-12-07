@@ -1,0 +1,210 @@
+{
+  "word": "northwest",
+  "ipaUK": "ˌnɔːθˈwest",
+  "ipaUS": "ˌnɔːrθˈwest",
+  "pos": "n. · adj.",
+  "gloss": "西北 · 西北部",
+  "skin": {
+    "name": "西北",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "northwest < north（北）+ west（西）",
+    "origin": "北和西中间那一格",
+    "sense": "罗盘上偏上左"
+  },
+  "scene": {
+    "main": "一张地图摊开，山和河全挤在那一角往这边拐，风也从那儿来——西和北之间那一块方位，就是它",
+    "sub": "配 southeast / southwest",
+    "template": "northwest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "northwest",
+      "p": "/ˌnɔːθˈwest/",
+      "m": "西北"
+    },
+    {
+      "pos": "n.",
+      "w": "northeast",
+      "p": "/ˌnɔːθˈiːst/",
+      "m": "东北"
+    },
+    {
+      "pos": "n.",
+      "w": "southwest",
+      "p": "/ˌsaʊθˈwest/",
+      "m": "西南"
+    },
+    {
+      "pos": "n.",
+      "w": "southeast",
+      "p": "/ˌsaʊθˈiːst/",
+      "m": "东南"
+    },
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北"
+    },
+    {
+      "pos": "n.",
+      "w": "compass",
+      "p": "/ˈkʌmpəs/",
+      "m": "指南针"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the northwest",
+      "meaning": "在西北部"
+    },
+    {
+      "pattern": "a northwest wind",
+      "meaning": "西北风"
+    },
+    {
+      "pattern": "northwest China",
+      "meaning": "中国西北"
+    },
+    {
+      "pattern": "the northwest corner",
+      "meaning": "西北角"
+    },
+    {
+      "pattern": "towards the northwest",
+      "meaning": "朝西北"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Heavy rain is expected in the {{w}} tonight.",
+      "cn": "今晚西北部预计有大雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} part of the island is wild and empty.",
+      "cn": "岛的西北部荒凉无人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} wind brought cold air from the hills.",
+      "cn": "西北风把山里的冷空气吹来了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They sailed towards the {{w}} at dawn.",
+      "cn": "他们天亮时向西北航行。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "方位词前常加 the",
+      "text": "in the northwest。",
+      "wrong": "in northwest（地名可）",
+      "right": "两者看语境"
+    },
+    {
+      "tip": "northwest 也可作形容词",
+      "text": "a northwest wind。",
+      "wrong": "northwest 只作名词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "英语先说 north 再说 west",
+      "text": "中文说\"西北\"。",
+      "wrong": "westnorth",
+      "right": "northwest"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "northwest",
+        "西北",
+        "in the northwest"
+      ],
+      [
+        "northeast",
+        "东北",
+        "in the northeast"
+      ],
+      [
+        "southwest",
+        "西南",
+        "to the southwest"
+      ],
+      [
+        "southeast",
+        "东南",
+        "in the southeast"
+      ],
+      [
+        "compass",
+        "指南针",
+        "a compass needle"
+      ]
+    ],
+    "chant": "西北 northwest，东北 northeast，西南 southwest，东南 southeast。"
+  },
+  "fills": [
+    {
+      "sentence": "Heavy rain is expected in the ___ tonight.",
+      "answer": "northwest",
+      "hint": "西北"
+    },
+    {
+      "sentence": "The ___ part of the island is wild and empty.",
+      "answer": "northwest",
+      "hint": "西北"
+    },
+    {
+      "sentence": "A ___ wind brought cold air from the hills.",
+      "answer": "northwest",
+      "hint": "西北"
+    },
+    {
+      "sentence": "They sailed towards the ___ at dawn.",
+      "answer": "northwest",
+      "hint": "西北"
+    },
+    {
+      "sentence": "The dry land lies to the ___ of the river.",
+      "answer": "northwest",
+      "hint": "西北"
+    }
+  ],
+  "review": [
+    "复述地图西北角",
+    "先 north 后 west",
+    "可作形容词",
+    "in the northwest"
+  ],
+  "writeSample": "Heavy rain is expected in the {{w}} tonight."
+}

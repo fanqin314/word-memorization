@@ -1,0 +1,210 @@
+{
+  "word": "packet",
+  "ipaUK": "ˈpækɪt",
+  "ipaUS": "ˈpækɪt",
+  "pos": "n.",
+  "gloss": "小包 · 小袋",
+  "skin": {
+    "name": "小包",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "packet < pack（包）+ -et（小）",
+    "origin": "巴掌大的小袋",
+    "sense": "撕开就能掏"
+  },
+  "scene": {
+    "main": "她坐在山石上，撕开一个小纸袋的封口往里掏——装一点东西、巴掌大的那种小袋，就是它",
+    "sub": "a packet of 一包",
+    "template": "packet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "packet",
+      "p": "/ˈpækɪt/",
+      "m": "小包"
+    },
+    {
+      "pos": "n.",
+      "w": "pack",
+      "p": "/pæk/",
+      "m": "一包"
+    },
+    {
+      "pos": "n.",
+      "w": "package",
+      "p": "/ˈpækɪdʒ/",
+      "m": "包裹"
+    },
+    {
+      "pos": "n.",
+      "w": "bag",
+      "p": "/bæɡ/",
+      "m": "袋子"
+    },
+    {
+      "pos": "n.",
+      "w": "box",
+      "p": "/bɒks/",
+      "m": "盒"
+    },
+    {
+      "pos": "n.",
+      "w": "sachet",
+      "p": "/ˈsæʃeɪ/",
+      "m": "小袋"
+    },
+    {
+      "pos": "v.",
+      "w": "wrap",
+      "p": "/ræp/",
+      "m": "包起来"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a packet of",
+      "meaning": "一包"
+    },
+    {
+      "pattern": "a packet of biscuits",
+      "meaning": "一包饼干"
+    },
+    {
+      "pattern": "open a packet",
+      "meaning": "拆开一包"
+    },
+    {
+      "pattern": "packet soup",
+      "meaning": "袋装汤料"
+    },
+    {
+      "pattern": "a small packet",
+      "meaning": "一个小包"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He opened a {{w}} of biscuits and shared them.",
+      "cn": "他拆开一包饼干分给大家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Add a whole {{w}} of seeds to the soil.",
+      "cn": "往土里撒一整包种子。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The medicine comes in small {{w}}s.",
+      "cn": "这药是小包装的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She pulled a {{w}} of tissues from her bag.",
+      "cn": "她从包里掏出一小包纸巾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "packet 比 pack 小",
+      "text": "-et 有\"小\"的意思。",
+      "wrong": "两者一样",
+      "right": "packet 更小"
+    },
+    {
+      "tip": "a packet of 后接复数名词",
+      "text": "a packet of biscuits。",
+      "wrong": "a packet of biscuit",
+      "right": "a packet of biscuits"
+    },
+    {
+      "tip": "packet 可数",
+      "text": "two packets。",
+      "wrong": "two packet",
+      "right": "two packets"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "packet",
+        "小包",
+        "a packet of tea"
+      ],
+      [
+        "pack",
+        "一包",
+        "a pack of cards"
+      ],
+      [
+        "package",
+        "包裹",
+        "a heavy package"
+      ],
+      [
+        "bag",
+        "袋子",
+        "a paper bag"
+      ],
+      [
+        "box",
+        "盒",
+        "a box of eggs"
+      ]
+    ],
+    "chant": "小包 packet，一包 pack，包裹 package，盒子 box。"
+  },
+  "fills": [
+    {
+      "sentence": "He opened a ___ of biscuits and shared them.",
+      "answer": "packet",
+      "hint": "包"
+    },
+    {
+      "sentence": "Add a whole ___ of seeds to the soil.",
+      "answer": "packet",
+      "hint": "包"
+    },
+    {
+      "sentence": "The medicine comes in small ___s.",
+      "answer": "packet",
+      "hint": "包"
+    },
+    {
+      "sentence": "She pulled a ___ of tissues from her bag.",
+      "answer": "packet",
+      "hint": "包"
+    },
+    {
+      "sentence": "He bought a ___ of cigarettes at the corner shop.",
+      "answer": "packet",
+      "hint": "包"
+    }
+  ],
+  "review": [
+    "复述山石上拆袋的画面",
+    "-et 表小",
+    "a packet of + 复数",
+    "可数"
+  ],
+  "writeSample": "He opened a {{w}} of biscuits and shared them."
+}

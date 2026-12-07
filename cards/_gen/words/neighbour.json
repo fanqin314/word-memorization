@@ -1,0 +1,210 @@
+{
+  "word": "neighbour",
+  "ipaUK": "ˈneɪbə",
+  "ipaUS": "ˈneɪbər",
+  "pos": "n.",
+  "gloss": "邻居",
+  "skin": {
+    "name": "邻居",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "neighbour < neigh（近）+ bour（住户）",
+    "origin": "住在旁边那家",
+    "sense": "隔一道栅栏"
+  },
+  "scene": {
+    "main": "隔着花园矮栅栏，她端着一盘吃的往对面递，那边的人伸手来接——住在你旁边那几家的，就是它",
+    "sub": "美式拼 neighbor",
+    "template": "neighbour",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "neighbour",
+      "p": "/ˈneɪbə/",
+      "m": "邻居"
+    },
+    {
+      "pos": "n.",
+      "w": "neighbourhood",
+      "p": "/ˈneɪbəhʊd/",
+      "m": "街区"
+    },
+    {
+      "pos": "n.",
+      "w": "neighbor",
+      "p": "/ˈneɪbə/",
+      "m": "邻居（美）"
+    },
+    {
+      "pos": "adv.",
+      "w": "nearby",
+      "p": "/ˌnɪəˈbaɪ/",
+      "m": "附近"
+    },
+    {
+      "pos": "n.",
+      "w": "friend",
+      "p": "/frend/",
+      "m": "朋友"
+    },
+    {
+      "pos": "n.",
+      "w": "community",
+      "p": "/kəˈmjuːnəti/",
+      "m": "社区"
+    },
+    {
+      "pos": "n.",
+      "w": "next door",
+      "p": "/nekst dɔː/",
+      "m": "隔壁"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "next-door neighbour",
+      "meaning": "隔壁邻居"
+    },
+    {
+      "pattern": "a good neighbour",
+      "meaning": "好邻居"
+    },
+    {
+      "pattern": "a neighbour of mine",
+      "meaning": "我的一位邻居"
+    },
+    {
+      "pattern": "neighbour states",
+      "meaning": "邻国"
+    },
+    {
+      "pattern": "love thy neighbour",
+      "meaning": "爱邻如己"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Our {{w}}s are very quiet at night.",
+      "cn": "我们的邻居晚上很安静。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She asked her next-door {{w}} to water the plants.",
+      "cn": "她请隔壁邻居帮忙浇花。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The two countries are close {{w}}s.",
+      "cn": "这两个国家是近邻。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a good {{w}} who always helps.",
+      "cn": "他是个热心帮忙的好邻居。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 neighbour，美式 neighbor",
+      "text": "差一个 u。",
+      "wrong": "美式写 neighbour",
+      "right": "美式写 neighbor"
+    },
+    {
+      "tip": "neighbour 可数",
+      "text": "two neighbours。",
+      "wrong": "two neighbour",
+      "right": "two neighbours"
+    },
+    {
+      "tip": "\"隔壁邻居\"加连字符",
+      "text": "next-door neighbour。",
+      "wrong": "next door neighbour（也可）",
+      "right": "next-door neighbour"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "neighbour",
+        "邻居",
+        "a kind neighbour"
+      ],
+      [
+        "neighbourhood",
+        "街区",
+        "a quiet neighbourhood"
+      ],
+      [
+        "nearby",
+        "附近",
+        "a nearby shop"
+      ],
+      [
+        "community",
+        "社区",
+        "the local community"
+      ],
+      [
+        "friend",
+        "朋友",
+        "a close friend"
+      ]
+    ],
+    "chant": "邻居 neighbour，街区 neighbourhood，社区 community，朋友 friend。"
+  },
+  "fills": [
+    {
+      "sentence": "Our ___s are very quiet at night.",
+      "answer": "neighbour",
+      "hint": "邻居"
+    },
+    {
+      "sentence": "She asked her next-door ___ to water the plants.",
+      "answer": "neighbour",
+      "hint": "邻居"
+    },
+    {
+      "sentence": "The two countries are close ___s.",
+      "answer": "neighbour",
+      "hint": "邻国"
+    },
+    {
+      "sentence": "He is a good ___ who always helps.",
+      "answer": "neighbour",
+      "hint": "邻居"
+    },
+    {
+      "sentence": "My ___ lent me his ladder.",
+      "answer": "neighbour",
+      "hint": "邻居"
+    }
+  ],
+  "review": [
+    "复述栅栏递盘子的画面",
+    "英 neighbour，美 neighbor",
+    "可数",
+    "next-door 加连字符"
+  ],
+  "writeSample": "Our {{w}}s are very quiet at night."
+}

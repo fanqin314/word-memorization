@@ -1,0 +1,210 @@
+{
+  "word": "neighbourhood",
+  "ipaUK": "ˈneɪbəhʊd",
+  "ipaUS": "ˈneɪbərhʊd",
+  "pos": "n.",
+  "gloss": "街区 · 社区",
+  "skin": {
+    "name": "街区",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "neighbourhood < neighbour（邻居）+ -hood（范围）",
+    "origin": "邻居们住的那一片",
+    "sense": "一条街连着几条巷"
+  },
+  "scene": {
+    "main": "一条街上两旁一排排房子挨着，树在中间撑开，人行道空着——同一片住着人的这一范围，就是它",
+    "sub": "-hood 表\"一片区域\"",
+    "template": "neighbourhood",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "neighbourhood",
+      "p": "/ˈneɪbəhʊd/",
+      "m": "街区"
+    },
+    {
+      "pos": "n.",
+      "w": "neighbour",
+      "p": "/ˈneɪbə/",
+      "m": "邻居"
+    },
+    {
+      "pos": "n.",
+      "w": "area",
+      "p": "/ˈeəriə/",
+      "m": "地区"
+    },
+    {
+      "pos": "n.",
+      "w": "district",
+      "p": "/ˈdɪstrɪkt/",
+      "m": "区"
+    },
+    {
+      "pos": "n.",
+      "w": "community",
+      "p": "/kəˈmjuːnəti/",
+      "m": "社区"
+    },
+    {
+      "pos": "n.",
+      "w": "zone",
+      "p": "/zəʊn/",
+      "m": "地带"
+    },
+    {
+      "pos": "n.",
+      "w": "locality",
+      "p": "/ləʊˈkæləti/",
+      "m": "所在地"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the neighbourhood",
+      "meaning": "在这一带"
+    },
+    {
+      "pattern": "a quiet neighbourhood",
+      "meaning": "安静的街区"
+    },
+    {
+      "pattern": "neighbourhood watch",
+      "meaning": "邻里守望"
+    },
+    {
+      "pattern": "the whole neighbourhood",
+      "meaning": "整个街区"
+    },
+    {
+      "pattern": "a poor neighbourhood",
+      "meaning": "贫困街区"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They live in a friendly {{w}} near the park.",
+      "cn": "他们住在公园附近一个友善的街区。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The whole {{w}} came out to watch the parade.",
+      "cn": "整个街区的人都出来看游行。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "House prices vary from one {{w}} to another.",
+      "cn": "房价各街区不同。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is a good school in the {{w}}.",
+      "cn": "这一带有很好的学校。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "neighbourhood 比 neighbour 大",
+      "text": "一个是人，一个是片区。",
+      "wrong": "两者混用",
+      "right": "两者不同"
+    },
+    {
+      "tip": "英式 neighbourhood，美式 neighborhood",
+      "text": "差一个 u。",
+      "wrong": "美式写 neighbourhood",
+      "right": "美式写 neighborhood"
+    },
+    {
+      "tip": "\"在附近\"是 in the neighbourhood",
+      "text": "要加 the。",
+      "wrong": "in neighbourhood",
+      "right": "in the neighbourhood"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "neighbourhood",
+        "街区",
+        "a quiet neighbourhood"
+      ],
+      [
+        "neighbour",
+        "邻居",
+        "my neighbour"
+      ],
+      [
+        "area",
+        "地区",
+        "a rural area"
+      ],
+      [
+        "district",
+        "行政区",
+        "the school district"
+      ],
+      [
+        "community",
+        "社区",
+        "a small community"
+      ]
+    ],
+    "chant": "邻居 neighbour，街区 neighbourhood，地区 area，区 district。"
+  },
+  "fills": [
+    {
+      "sentence": "They live in a friendly ___ near the park.",
+      "answer": "neighbourhood",
+      "hint": "街区"
+    },
+    {
+      "sentence": "The whole ___ came out to watch the parade.",
+      "answer": "neighbourhood",
+      "hint": "街区"
+    },
+    {
+      "sentence": "House prices vary from one ___ to another.",
+      "answer": "neighbourhood",
+      "hint": "街区"
+    },
+    {
+      "sentence": "There is a good school in the ___.",
+      "answer": "neighbourhood",
+      "hint": "这一带"
+    },
+    {
+      "sentence": "A new library has opened in the ___.",
+      "answer": "neighbourhood",
+      "hint": "街区"
+    }
+  ],
+  "review": [
+    "复述一排房子的街道",
+    "比 neighbour 大",
+    "英式多一个 u",
+    "in the neighbourhood"
+  ],
+  "writeSample": "They live in a friendly {{w}} near the park."
+}

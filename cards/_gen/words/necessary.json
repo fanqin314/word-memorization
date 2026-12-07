@@ -1,0 +1,210 @@
+{
+  "word": "necessary",
+  "ipaUK": "ˈnesəsəri",
+  "ipaUS": "ˈnesəseri",
+  "pos": "adj.",
+  "gloss": "必要的 · 必需的",
+  "skin": {
+    "name": "必要的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "necessary < 拉丁 necesse（不可免）",
+    "origin": "躲不掉的那一样",
+    "sense": "少了就办不成"
+  },
+  "scene": {
+    "main": "她扶着自行车停在路边，抬头望着什么，包还挎在肩上——少了就办不成的那一样，就说它是这样",
+    "sub": "It is necessary to do",
+    "template": "necessary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "necessary",
+      "p": "/ˈnesəsəri/",
+      "m": "必要的"
+    },
+    {
+      "pos": "adv.",
+      "w": "necessarily",
+      "p": "/ˈnesəsərəli/",
+      "m": "必然地"
+    },
+    {
+      "pos": "n.",
+      "w": "necessity",
+      "p": "/nəˈsesəti/",
+      "m": "必需品"
+    },
+    {
+      "pos": "n.",
+      "w": "need",
+      "p": "/niːd/",
+      "m": "需要"
+    },
+    {
+      "pos": "adj.",
+      "w": "essential",
+      "p": "/ɪˈsenʃl/",
+      "m": "必不可少的"
+    },
+    {
+      "pos": "adj.",
+      "w": "optional",
+      "p": "/ˈɒpʃənl/",
+      "m": "可选的"
+    },
+    {
+      "pos": "adj.",
+      "w": "required",
+      "p": "/rɪˈkwaɪəd/",
+      "m": "必需的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "if necessary",
+      "meaning": "如有必要"
+    },
+    {
+      "pattern": "it is necessary to",
+      "meaning": "有必要做"
+    },
+    {
+      "pattern": "a necessary step",
+      "meaning": "必要的一步"
+    },
+    {
+      "pattern": "take the necessary steps",
+      "meaning": "采取必要措施"
+    },
+    {
+      "pattern": "absolutely necessary",
+      "meaning": "绝对必要"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It is {{w}} to book the tickets early.",
+      "cn": "早订票是必要的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Take warm clothes; they will be {{w}} up there.",
+      "cn": "带厚衣服，上面用得着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Food is a basic {{w}}, not a luxury.",
+      "cn": "食物是基本必需，不是奢侈。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I will stay another day if {{w}}.",
+      "cn": "有必要的话我再待一天。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"没有必要\"是 not necessary",
+      "text": "不说 no necessary。",
+      "wrong": "no necessary",
+      "right": "not necessary"
+    },
+    {
+      "tip": "it is necessary to do",
+      "text": "后接 to do。",
+      "wrong": "necessary doing",
+      "right": "necessary to do"
+    },
+    {
+      "tip": "拼写一个 c 一个 s",
+      "text": "常写错。",
+      "wrong": "neccessary",
+      "right": "necessary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "necessary",
+        "必要的",
+        "if necessary"
+      ],
+      [
+        "essential",
+        "必不可少的",
+        "an essential tool"
+      ],
+      [
+        "required",
+        "必需的",
+        "required reading"
+      ],
+      [
+        "optional",
+        "可选的",
+        "an optional class"
+      ],
+      [
+        "need",
+        "需要",
+        "no need to go"
+      ]
+    ],
+    "chant": "必要 necessary，必不可缺 essential，必需 required，可选 optional。"
+  },
+  "fills": [
+    {
+      "sentence": "It is ___ to book the tickets early.",
+      "answer": "necessary",
+      "hint": "必要"
+    },
+    {
+      "sentence": "Take warm clothes; they will be ___ up there.",
+      "answer": "necessary",
+      "hint": "用得着"
+    },
+    {
+      "sentence": "It is ___ to keep the kitchen clean.",
+      "answer": "necessary",
+      "hint": "必要"
+    },
+    {
+      "sentence": "I will stay another day if ___.",
+      "answer": "necessary",
+      "hint": "必要"
+    },
+    {
+      "sentence": "It is ___ to wear a helmet on site.",
+      "answer": "necessary",
+      "hint": "必要"
+    }
+  ],
+  "review": [
+    "复述扶车站立的画面",
+    "not necessary 表没必要",
+    "necessary to do",
+    "拼写注意 c 和 s"
+  ],
+  "writeSample": "It is {{w}} to book the tickets early."
+}

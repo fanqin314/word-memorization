@@ -1,0 +1,210 @@
+{
+  "word": "leader",
+  "ipaUK": "ˈliːdə",
+  "ipaUS": "ˈliːdər",
+  "pos": "n.",
+  "gloss": "领导者 · 队长",
+  "skin": {
+    "name": "领导者",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "leader < lead（带领）+ -er（人）",
+    "origin": "走在前面带路的人",
+    "sense": "别人跟着他走"
+  },
+  "scene": {
+    "main": "山路上他走在队伍最前头，后面的孩子一个跟一个——走在前面、别人跟着他走的那位，就是它",
+    "sub": "-er 就是\"带头的人\"",
+    "template": "leader",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "leader",
+      "p": "/ˈliːdə/",
+      "m": "领导者"
+    },
+    {
+      "pos": "v.",
+      "w": "lead",
+      "p": "/liːd/",
+      "m": "带领"
+    },
+    {
+      "pos": "n.",
+      "w": "leadership",
+      "p": "/ˈliːdəʃɪp/",
+      "m": "领导力"
+    },
+    {
+      "pos": "n.",
+      "w": "follower",
+      "p": "/ˈfɒləʊə/",
+      "m": "追随者"
+    },
+    {
+      "pos": "n.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "向导"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "负责人"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "团队"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a team leader",
+      "meaning": "队长"
+    },
+    {
+      "pattern": "world leaders",
+      "meaning": "各国领导人"
+    },
+    {
+      "pattern": "follow the leader",
+      "meaning": "跟着领头人"
+    },
+    {
+      "pattern": "a strong leader",
+      "meaning": "强势的领导"
+    },
+    {
+      "pattern": "leader of the party",
+      "meaning": "党魁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She was chosen as the {{w}} of the group.",
+      "cn": "她被选为小组的负责人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A good {{w}} listens before giving orders.",
+      "cn": "好的领导者先听再下命令。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "World {{w}}s met to discuss the crisis.",
+      "cn": "各国领导人会晤商讨这场危机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He followed the {{w}} along the narrow path.",
+      "cn": "他跟着领头人走那条窄路。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "leader 是\"人\"，lead 是\"动作\"",
+      "text": "别把名词当动词用。",
+      "wrong": "He leaders the team.",
+      "right": "He leads the team."
+    },
+    {
+      "tip": "leadership 是领导力",
+      "text": "不可数。",
+      "wrong": "a leadership 表领导力",
+      "right": "leadership"
+    },
+    {
+      "tip": "\"队长\"是 team leader",
+      "text": "不说 team header。",
+      "wrong": "team header",
+      "right": "team leader"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "leader",
+        "领导者",
+        "a team leader"
+      ],
+      [
+        "guide",
+        "向导",
+        "a mountain guide"
+      ],
+      [
+        "head",
+        "负责人",
+        "the head of the school"
+      ],
+      [
+        "manager",
+        "经理",
+        "a shop manager"
+      ],
+      [
+        "follower",
+        "追随者",
+        "his followers"
+      ]
+    ],
+    "chant": "带人的是 leader，带路的是 guide，管事的是 head。"
+  },
+  "fills": [
+    {
+      "sentence": "She was chosen as the ___ of the group.",
+      "answer": "leader",
+      "hint": "负责人"
+    },
+    {
+      "sentence": "A good ___ listens before giving orders.",
+      "answer": "leader",
+      "hint": "领导者"
+    },
+    {
+      "sentence": "World ___s met to discuss the crisis.",
+      "answer": "leader",
+      "hint": "领导人"
+    },
+    {
+      "sentence": "He followed the ___ along the narrow path.",
+      "answer": "leader",
+      "hint": "领头人"
+    },
+    {
+      "sentence": "Our ___ gave a short speech before the game.",
+      "answer": "leader",
+      "hint": "队长"
+    }
+  ],
+  "review": [
+    "复述走在队伍最前的画面",
+    "leader 是人，lead 是动作",
+    "team leader 队长",
+    "leadership 领导力"
+  ],
+  "writeSample": "She was chosen as the {{w}} of the group."
+}

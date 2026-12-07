@@ -1,0 +1,210 @@
+{
+  "word": "musical",
+  "ipaUK": "ˈmjuːzɪkl",
+  "ipaUS": "ˈmjuːzɪkl",
+  "pos": "adj. · n.",
+  "gloss": "音乐的 · 音乐剧",
+  "skin": {
+    "name": "音乐的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "musical < music（音乐）+ -al",
+    "origin": "跟音乐有关的",
+    "sense": "或天生好听那股劲"
+  },
+  "scene": {
+    "main": "小女孩架着小提琴拉起来，更小的孩子坐着听得入神——跟音乐有关、或天生就带这股劲的，就是它",
+    "sub": "musical 也是\"音乐剧\"",
+    "template": "musical",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "musical",
+      "p": "/ˈmjuːzɪkl/",
+      "m": "音乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuˈzɪʃn/",
+      "m": "音乐家"
+    },
+    {
+      "pos": "n.",
+      "w": "melody",
+      "p": "/ˈmelədi/",
+      "m": "旋律"
+    },
+    {
+      "pos": "n.",
+      "w": "tune",
+      "p": "/tjuːn/",
+      "m": "曲调"
+    },
+    {
+      "pos": "n.",
+      "w": "instrument",
+      "p": "/ˈɪnstrəmənt/",
+      "m": "乐器"
+    },
+    {
+      "pos": "n.",
+      "w": "song",
+      "p": "/sɒŋ/",
+      "m": "歌"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a musical family",
+      "meaning": "音乐之家"
+    },
+    {
+      "pattern": "musical talent",
+      "meaning": "音乐天赋"
+    },
+    {
+      "pattern": "a musical instrument",
+      "meaning": "乐器"
+    },
+    {
+      "pattern": "a musical evening",
+      "meaning": "音乐之夜"
+    },
+    {
+      "pattern": "a Broadway musical",
+      "meaning": "百老汇音乐剧"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She comes from a very {{w}} family.",
+      "cn": "她出身于一个很有音乐氛围的家庭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has real {{w}} talent.",
+      "cn": "他有真正的音乐天赋。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Can you play a {{w}} instrument?",
+      "cn": "你会演奏乐器吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We watched a {{w}} on Broadway last summer.",
+      "cn": "去年夏天我们在百老汇看了一场音乐剧。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "musical 是形容词，music 是名词",
+      "text": "别混。",
+      "wrong": "a music family",
+      "right": "a musical family"
+    },
+    {
+      "tip": "musical 也可作名词",
+      "text": "指音乐剧。",
+      "wrong": "musical 只作形容词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "乐器是 musical instrument",
+      "text": "固定搭配。",
+      "wrong": "music instrument",
+      "right": "musical instrument"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "musical",
+        "音乐的",
+        "a musical voice"
+      ],
+      [
+        "music",
+        "音乐",
+        "classical music"
+      ],
+      [
+        "musician",
+        "音乐家",
+        "a young musician"
+      ],
+      [
+        "melody",
+        "旋律",
+        "a simple melody"
+      ],
+      [
+        "tune",
+        "曲调",
+        "an old tune"
+      ]
+    ],
+    "chant": "音乐的 musical，音乐 music，音乐家 musician，旋律 melody。"
+  },
+  "fills": [
+    {
+      "sentence": "She comes from a very ___ family.",
+      "answer": "musical",
+      "hint": "音乐"
+    },
+    {
+      "sentence": "He has real ___ talent.",
+      "answer": "musical",
+      "hint": "音乐"
+    },
+    {
+      "sentence": "Can you play a ___ instrument?",
+      "answer": "musical",
+      "hint": "音乐"
+    },
+    {
+      "sentence": "We watched a ___ on Broadway last summer.",
+      "answer": "musical",
+      "hint": "音乐剧"
+    },
+    {
+      "sentence": "The evening was full of ___ entertainment.",
+      "answer": "musical",
+      "hint": "音乐"
+    }
+  ],
+  "review": [
+    "复述拉小提琴的画面",
+    "musical 形容词",
+    "也指音乐剧",
+    "musical instrument"
+  ],
+  "writeSample": "She comes from a very {{w}} family."
+}

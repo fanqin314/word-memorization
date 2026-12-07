@@ -1,0 +1,210 @@
+{
+  "word": "kill",
+  "ipaUK": "kɪl",
+  "ipaUS": "kɪl",
+  "pos": "v.",
+  "gloss": "杀死 · 消磨",
+  "skin": {
+    "name": "杀死",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "kill < 中古英语 killen（打击）",
+    "origin": "一击下去，命就没了",
+    "sense": "手上的劲一收，活的不动了"
+  },
+  "scene": {
+    "main": "她蹲在菜地里伸手掐住刚拔起的那一株，手上一用劲——让活的东西断气的这个动作，就是它",
+    "sub": "比 hurt 重，结果是没了",
+    "template": "kill",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "kill",
+      "p": "/kɪl/",
+      "m": "杀死"
+    },
+    {
+      "pos": "n.",
+      "w": "killer",
+      "p": "/ˈkɪlə/",
+      "m": "杀手"
+    },
+    {
+      "pos": "n.",
+      "w": "killing",
+      "p": "/ˈkɪlɪŋ/",
+      "m": "杀害"
+    },
+    {
+      "pos": "adj.",
+      "w": "dead",
+      "p": "/ded/",
+      "m": "死的"
+    },
+    {
+      "pos": "n.",
+      "w": "death",
+      "p": "/deθ/",
+      "m": "死亡"
+    },
+    {
+      "pos": "v.",
+      "w": "murder",
+      "p": "/ˈmɜːdə/",
+      "m": "谋杀"
+    },
+    {
+      "pos": "v.",
+      "w": "hurt",
+      "p": "/hɜːt/",
+      "m": "弄伤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "kill time",
+      "meaning": "消磨时间"
+    },
+    {
+      "pattern": "kill somebody",
+      "meaning": "杀死某人"
+    },
+    {
+      "pattern": "kill the pain",
+      "meaning": "止痛"
+    },
+    {
+      "pattern": "be killed in",
+      "meaning": "死于（事故）"
+    },
+    {
+      "pattern": "kill two birds with one stone",
+      "meaning": "一石二鸟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The frost {{w}}ed the young plants overnight.",
+      "cn": "霜一夜之间把幼苗冻死了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed two hours waiting at the airport.",
+      "cn": "他在机场干等了两小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Thousands of birds were {{w}}ed by the oil spill.",
+      "cn": "数千只鸟死于这次漏油。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This medicine will {{w}} the pain for a few hours.",
+      "cn": "这药能止痛几个小时。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "kill 是\"致死\"，hurt 是\"弄伤\"",
+      "text": "程度差一截。",
+      "wrong": "hurt 表杀死",
+      "right": "kill 表杀死"
+    },
+    {
+      "tip": "kill time 不是\"杀时间\"",
+      "text": "是消磨时间。",
+      "wrong": "kill time 表浪费时间",
+      "right": "kill time 表消磨时间"
+    },
+    {
+      "tip": "遇难用被动 be killed in",
+      "text": "不用 die by。",
+      "wrong": "die by the accident",
+      "right": "be killed in the accident"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kill",
+        "弄死",
+        "kill the weeds"
+      ],
+      [
+        "hurt",
+        "弄伤",
+        "hurt his knee"
+      ],
+      [
+        "wound",
+        "使受伤（武器）",
+        "wounded in war"
+      ],
+      [
+        "murder",
+        "谋杀",
+        "murder a man"
+      ],
+      [
+        "die",
+        "死亡（自己死）",
+        "the plant died"
+      ]
+    ],
+    "chant": "弄死 kill，弄伤 hurt，谋杀 murder，自己死 die。"
+  },
+  "fills": [
+    {
+      "sentence": "The frost ___ed the young plants overnight.",
+      "answer": "kill",
+      "hint": "冻死"
+    },
+    {
+      "sentence": "He ___ed two hours waiting at the airport.",
+      "answer": "kill",
+      "hint": "消磨"
+    },
+    {
+      "sentence": "Thousands of birds were ___ed by the oil spill.",
+      "answer": "kill",
+      "hint": "死亡"
+    },
+    {
+      "sentence": "This medicine will ___ the pain for a few hours.",
+      "answer": "kill",
+      "hint": "止住"
+    },
+    {
+      "sentence": "The farmer ___ed the weeds with a hoe.",
+      "answer": "kill",
+      "hint": "除掉"
+    }
+  ],
+  "review": [
+    "复述菜地掐断植株的画面",
+    "kill 致死，hurt 弄伤",
+    "kill time 是消磨时间",
+    "被动 be killed in"
+  ],
+  "writeSample": "The frost {{w}}ed the young plants overnight."
+}

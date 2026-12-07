@@ -1,0 +1,210 @@
+{
+  "word": "mug",
+  "ipaUK": "mʌɡ",
+  "ipaUS": "mʌɡ",
+  "pos": "n.",
+  "gloss": "马克杯 · 大杯",
+  "skin": {
+    "name": "马克杯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "mug < 16 世纪（大杯子）",
+    "origin": "带大把手的粗杯",
+    "sense": "能一手攥住喝"
+  },
+  "scene": {
+    "main": "桌上那只带大把手的杯子正冒热气，旁边搁着一只红水壶——比茶杯粗、能一手攥住喝的那种，就是它",
+    "sub": "有把手才叫 mug",
+    "template": "mug",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mug",
+      "p": "/mʌɡ/",
+      "m": "马克杯"
+    },
+    {
+      "pos": "n.",
+      "w": "cup",
+      "p": "/kʌp/",
+      "m": "杯子"
+    },
+    {
+      "pos": "n.",
+      "w": "glass",
+      "p": "/ɡlɑːs/",
+      "m": "玻璃杯"
+    },
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "壶"
+    },
+    {
+      "pos": "n.",
+      "w": "kettle",
+      "p": "/ˈketl/",
+      "m": "烧水壶"
+    },
+    {
+      "pos": "n.",
+      "w": "handle",
+      "p": "/ˈhændl/",
+      "m": "把手"
+    },
+    {
+      "pos": "v.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "喝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a coffee mug",
+      "meaning": "咖啡杯"
+    },
+    {
+      "pattern": "a mug of tea",
+      "meaning": "一大杯茶"
+    },
+    {
+      "pattern": "a beer mug",
+      "meaning": "啤酒杯"
+    },
+    {
+      "pattern": "a mug warmer",
+      "meaning": "杯垫加热器"
+    },
+    {
+      "pattern": "a chipped mug",
+      "meaning": "缺口的杯子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She filled her {{w}} with hot coffee.",
+      "cn": "她把马克杯倒满热咖啡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave me a {{w}} of tea and sat down.",
+      "cn": "他给我一杯茶就坐下了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} has a small chip on the handle.",
+      "cn": "这个马克杯把手上缺了一小块。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A pottery {{w}} keeps tea warm longer.",
+      "cn": "陶杯能让茶保温更久。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mug 比 cup 粗大",
+      "text": "都带把手。",
+      "wrong": "mug 等于 cup",
+      "right": "mug 更大更厚"
+    },
+    {
+      "tip": "mug 可数",
+      "text": "two mugs。",
+      "wrong": "two mug",
+      "right": "two mugs"
+    },
+    {
+      "tip": "mug 还能作动词\"抢劫\"",
+      "text": "口语用法。",
+      "wrong": "mug 只指杯子",
+      "right": "也能作动词"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mug",
+        "马克杯",
+        "a coffee mug"
+      ],
+      [
+        "cup",
+        "杯子",
+        "a tea cup"
+      ],
+      [
+        "glass",
+        "玻璃杯",
+        "a glass of water"
+      ],
+      [
+        "pot",
+        "壶",
+        "a tea pot"
+      ],
+      [
+        "kettle",
+        "烧水壶",
+        "an electric kettle"
+      ]
+    ],
+    "chant": "粗杯 mug，小杯 cup，玻璃杯 glass，烧水壶 kettle。"
+  },
+  "fills": [
+    {
+      "sentence": "She filled her ___ with hot coffee.",
+      "answer": "mug",
+      "hint": "马克杯"
+    },
+    {
+      "sentence": "He gave me a ___ of tea and sat down.",
+      "answer": "mug",
+      "hint": "大杯"
+    },
+    {
+      "sentence": "The ___ has a small chip on the handle.",
+      "answer": "mug",
+      "hint": "马克杯"
+    },
+    {
+      "sentence": "A pottery ___ keeps tea warm longer.",
+      "answer": "mug",
+      "hint": "杯子"
+    },
+    {
+      "sentence": "He keeps his pens in an old ___.",
+      "answer": "mug",
+      "hint": "杯子"
+    }
+  ],
+  "review": [
+    "复述冒热气的带把杯子",
+    "mug 比 cup 粗",
+    "可数，mugs",
+    "也能作动词表抢劫"
+  ],
+  "writeSample": "She filled her {{w}} with hot coffee."
+}

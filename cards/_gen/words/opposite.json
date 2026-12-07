@@ -1,0 +1,210 @@
+{
+  "word": "opposite",
+  "ipaUK": "ˈɒpəzɪt",
+  "ipaUS": "ˈɑːpəzɪt",
+  "pos": "adj. · prep.",
+  "gloss": "相反的 · 对面",
+  "skin": {
+    "name": "相反的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "opposite < 拉丁 opponere（对着放）",
+    "origin": "掉个个儿",
+    "sense": "方向正好反"
+  },
+  "scene": {
+    "main": "山路上两个人背对背走开，一个往东一个往西，越走越远——方向正好掉个个儿的，就说它",
+    "sub": "前面常加 the",
+    "template": "opposite",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "opposite",
+      "p": "/ˈɒpəzɪt/",
+      "m": "相反的"
+    },
+    {
+      "pos": "v.",
+      "w": "oppose",
+      "p": "/əˈpəʊz/",
+      "m": "反对"
+    },
+    {
+      "pos": "n.",
+      "w": "opposition",
+      "p": "/ˌɒpəˈzɪʃn/",
+      "m": "反对"
+    },
+    {
+      "pos": "prep.",
+      "w": "across from",
+      "p": "/əˈkrɒs frəm/",
+      "m": "在…对面"
+    },
+    {
+      "pos": "adj.",
+      "w": "contrary",
+      "p": "/ˈkɒntrəri/",
+      "m": "相反的"
+    },
+    {
+      "pos": "adj.",
+      "w": "same",
+      "p": "/seɪm/",
+      "m": "相同的"
+    },
+    {
+      "pos": "adj.",
+      "w": "facing",
+      "p": "/ˈfeɪsɪŋ/",
+      "m": "面向"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the opposite side",
+      "meaning": "对面一侧"
+    },
+    {
+      "pattern": "opposite to",
+      "meaning": "与…相反"
+    },
+    {
+      "pattern": "in the opposite direction",
+      "meaning": "朝相反方向"
+    },
+    {
+      "pattern": "the opposite of",
+      "meaning": "…的反面"
+    },
+    {
+      "pattern": "just opposite",
+      "meaning": "正对面"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bank is {{w}} the post office.",
+      "cn": "银行在邮局对面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked off in {{w}} directions.",
+      "cn": "他们朝相反方向走开了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Hot is the {{w}} of cold.",
+      "cn": "热是冷的反面。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He sat {{w}} me at the table.",
+      "cn": "他坐在我对面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "opposite 前常加 the",
+      "text": "the opposite side。",
+      "wrong": "opposite side 单独用（也可）",
+      "right": "the opposite side"
+    },
+    {
+      "tip": "\"与…相反\"是 opposite to",
+      "text": "口语常省 to。",
+      "wrong": "opposite than",
+      "right": "opposite to"
+    },
+    {
+      "tip": "opposite 是介词也是形容词",
+      "text": "看后面有没有名词。",
+      "wrong": "只能作形容词",
+      "right": "两者都能"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "opposite",
+        "相反的",
+        "the opposite side"
+      ],
+      [
+        "across from",
+        "在…对面",
+        "across from the bank"
+      ],
+      [
+        "contrary",
+        "相反的",
+        "contrary to"
+      ],
+      [
+        "same",
+        "相同的",
+        "the same day"
+      ],
+      [
+        "facing",
+        "面向",
+        "facing the sea"
+      ]
+    ],
+    "chant": "相反 opposite，对面 across from，相同 same。"
+  },
+  "fills": [
+    {
+      "sentence": "The bank is ___ the post office.",
+      "answer": "opposite",
+      "hint": "对面"
+    },
+    {
+      "sentence": "They walked off in ___ directions.",
+      "answer": "opposite",
+      "hint": "相反"
+    },
+    {
+      "sentence": "Hot is the ___ of cold.",
+      "answer": "opposite",
+      "hint": "反面"
+    },
+    {
+      "sentence": "He sat ___ me at the table.",
+      "answer": "opposite",
+      "hint": "对面"
+    },
+    {
+      "sentence": "The shop is on the ___ side of the street.",
+      "answer": "opposite",
+      "hint": "对面"
+    }
+  ],
+  "review": [
+    "复述背向走开的画面",
+    "前加 the",
+    "opposite to 与…相反",
+    "可作介词"
+  ],
+  "writeSample": "The bank is {{w}} the post office."
+}

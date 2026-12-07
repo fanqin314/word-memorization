@@ -1,0 +1,210 @@
+{
+  "word": "king",
+  "ipaUK": "kɪŋ",
+  "ipaUS": "kɪŋ",
+  "pos": "n.",
+  "gloss": "国王",
+  "skin": {
+    "name": "国王",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "king < 古英语 cyning（部族首领）",
+    "origin": "一族之中坐头把交椅的",
+    "sense": "宝座上那位，下面跪一片"
+  },
+  "scene": {
+    "main": "高背宝座上坐着戴王冠的那位，台阶下的人跪着不敢抬头——一国坐到最高那把椅子上的，就是它",
+    "sub": "配 queen，一男一女",
+    "template": "king",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "king",
+      "p": "/kɪŋ/",
+      "m": "国王"
+    },
+    {
+      "pos": "n.",
+      "w": "kingdom",
+      "p": "/ˈkɪŋdəm/",
+      "m": "王国"
+    },
+    {
+      "pos": "n.",
+      "w": "queen",
+      "p": "/kwiːn/",
+      "m": "女王；王后"
+    },
+    {
+      "pos": "n.",
+      "w": "prince",
+      "p": "/prɪns/",
+      "m": "王子"
+    },
+    {
+      "pos": "n.",
+      "w": "crown",
+      "p": "/kraʊn/",
+      "m": "王冠"
+    },
+    {
+      "pos": "n.",
+      "w": "throne",
+      "p": "/θrəʊn/",
+      "m": "王座"
+    },
+    {
+      "pos": "adj.",
+      "w": "royal",
+      "p": "/ˈrɔɪəl/",
+      "m": "王室的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the king of",
+      "meaning": "…之王"
+    },
+    {
+      "pattern": "king and queen",
+      "meaning": "国王与王后"
+    },
+    {
+      "pattern": "a king-size bed",
+      "meaning": "特大号床"
+    },
+    {
+      "pattern": "crown a king",
+      "meaning": "给国王加冕"
+    },
+    {
+      "pattern": "the king’s palace",
+      "meaning": "王宫"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} ruled the country for forty years.",
+      "cn": "这位国王统治该国四十年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lion is called the {{w}} of the forest.",
+      "cn": "狮子被称作森林之王。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} and queen walked slowly into the hall.",
+      "cn": "国王和王后缓步走进大厅。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was crowned {{w}} at the age of nine.",
+      "cn": "他九岁时加冕为王。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "king 是男性，女性是 queen",
+      "text": "不能混用。",
+      "wrong": "the king 指女王",
+      "right": "the queen 指女王"
+    },
+    {
+      "tip": "王国是 kingdom",
+      "text": "不是 kingland。",
+      "wrong": "kingland",
+      "right": "kingdom"
+    },
+    {
+      "tip": "\"…之王\"用 the king of",
+      "text": "不接 for。",
+      "wrong": "the king for pop",
+      "right": "the king of pop"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "king",
+        "国王",
+        "the king of Spain"
+      ],
+      [
+        "queen",
+        "女王；王后",
+        "the queen"
+      ],
+      [
+        "prince",
+        "王子",
+        "the young prince"
+      ],
+      [
+        "emperor",
+        "皇帝",
+        "the Roman emperor"
+      ],
+      [
+        "ruler",
+        "统治者",
+        "a cruel ruler"
+      ]
+    ],
+    "chant": "国王 king，女王 queen，王子 prince，皇帝 emperor。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ ruled the country for forty years.",
+      "answer": "king",
+      "hint": "国王"
+    },
+    {
+      "sentence": "The lion is called the ___ of the forest.",
+      "answer": "king",
+      "hint": "王"
+    },
+    {
+      "sentence": "The ___ and queen walked slowly into the hall.",
+      "answer": "king",
+      "hint": "国王"
+    },
+    {
+      "sentence": "He was crowned ___ at the age of nine.",
+      "answer": "king",
+      "hint": "国王"
+    },
+    {
+      "sentence": "The old ___ handed the crown to his son.",
+      "answer": "king",
+      "hint": "国王"
+    }
+  ],
+  "review": [
+    "复述宝座跪拜的画面",
+    "王国是 kingdom",
+    "女性是 queen",
+    "the king of 表…之王"
+  ],
+  "writeSample": "The {{w}} ruled the country for forty years."
+}

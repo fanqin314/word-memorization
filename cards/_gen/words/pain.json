@@ -1,0 +1,210 @@
+{
+  "word": "pain",
+  "ipaUK": "peɪn",
+  "ipaUS": "peɪn",
+  "pos": "n.",
+  "gloss": "疼痛 · 痛苦",
+  "skin": {
+    "name": "疼痛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "pain < 拉丁 poena（惩罚）",
+    "origin": "一阵阵地刺",
+    "sense": "身上哪处不对劲"
+  },
+  "scene": {
+    "main": "她坐在椅子上弯下腰，两手抱着脚踝揉，鞋已经踢到一边——身上哪处一阵阵往心口刺的，就是它",
+    "sub": "in pain 是疼着",
+    "template": "pain",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "pain",
+      "p": "/peɪn/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "adj.",
+      "w": "painful",
+      "p": "/ˈpeɪnfl/",
+      "m": "疼痛的"
+    },
+    {
+      "pos": "n.",
+      "w": "ache",
+      "p": "/eɪk/",
+      "m": "隐痛"
+    },
+    {
+      "pos": "v.",
+      "w": "hurt",
+      "p": "/hɜːt/",
+      "m": "受伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "sore",
+      "p": "/sɔː/",
+      "m": "酸痛的"
+    },
+    {
+      "pos": "n.",
+      "w": "injury",
+      "p": "/ˈɪndʒəri/",
+      "m": "伤"
+    },
+    {
+      "pos": "n.",
+      "w": "comfort",
+      "p": "/ˈkʌmfət/",
+      "m": "舒适"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in pain",
+      "meaning": "疼着"
+    },
+    {
+      "pattern": "a sharp pain",
+      "meaning": "剧痛"
+    },
+    {
+      "pattern": "back pain",
+      "meaning": "背痛"
+    },
+    {
+      "pattern": "no pain no gain",
+      "meaning": "不付出无收获"
+    },
+    {
+      "pattern": "pain relief",
+      "meaning": "止痛"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She felt a sharp {{w}} in her ankle.",
+      "cn": "她觉得脚踝一阵剧痛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was in great {{w}} after the fall.",
+      "cn": "摔下来后他疼得厉害。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The medicine eased the {{w}} within an hour.",
+      "cn": "药一小时内就减轻了疼痛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "No {{w}}, no gain, as they say.",
+      "cn": "俗话说，不付出就没收获。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in pain 是\"疼着\"",
+      "text": "不加 the。",
+      "wrong": "in the pain",
+      "right": "in pain"
+    },
+    {
+      "tip": "a pain 指一阵痛",
+      "text": "统称时不可数。",
+      "wrong": "pain 只不可数",
+      "right": "两者都能"
+    },
+    {
+      "tip": "形容词是 painful",
+      "text": "不是 pain。",
+      "wrong": "pain 作形容词",
+      "right": "painful"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "pain",
+        "疼痛",
+        "a sharp pain"
+      ],
+      [
+        "ache",
+        "隐痛",
+        "a dull ache"
+      ],
+      [
+        "hurt",
+        "受伤",
+        "my leg hurts"
+      ],
+      [
+        "sore",
+        "酸痛的",
+        "a sore throat"
+      ],
+      [
+        "injury",
+        "伤",
+        "a knee injury"
+      ]
+    ],
+    "chant": "疼痛 pain，隐痛 ache，受伤 hurt，酸痛的 sore。"
+  },
+  "fills": [
+    {
+      "sentence": "She felt a sharp ___ in her ankle.",
+      "answer": "pain",
+      "hint": "剧痛"
+    },
+    {
+      "sentence": "He was in great ___ after the fall.",
+      "answer": "pain",
+      "hint": "疼痛"
+    },
+    {
+      "sentence": "The medicine eased the ___ within an hour.",
+      "answer": "pain",
+      "hint": "疼痛"
+    },
+    {
+      "sentence": "No ___, no gain, as they say.",
+      "answer": "pain",
+      "hint": "付出"
+    },
+    {
+      "sentence": "She has a dull ___ in her back.",
+      "answer": "pain",
+      "hint": "痛"
+    }
+  ],
+  "review": [
+    "复述弯腰揉脚踝的画面",
+    "in pain 不加 the",
+    "painful 是形容词",
+    "a sharp pain"
+  ],
+  "writeSample": "She felt a sharp {{w}} in her ankle."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "noun",
+  "ipaUK": "naʊn",
+  "ipaUS": "naʊn",
+  "pos": "n.",
+  "gloss": "名词",
+  "skin": {
+    "name": "名词",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "noun < 拉丁 nomen（名字）",
+    "origin": "给东西起的名",
+    "sense": "人、物、事那一类词"
+  },
+  "scene": {
+    "main": "老师指着桌上的地球仪，把地上这些物件的名字一个一个点给男孩——给万事万物起名的那一类词，就是它",
+    "sub": "noun 就是\"名字\"那一类",
+    "template": "noun",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "noun",
+      "p": "/naʊn/",
+      "m": "名词"
+    },
+    {
+      "pos": "n.",
+      "w": "verb",
+      "p": "/vɜːb/",
+      "m": "动词"
+    },
+    {
+      "pos": "n.",
+      "w": "adjective",
+      "p": "/ˈædʒɪktɪv/",
+      "m": "形容词"
+    },
+    {
+      "pos": "n.",
+      "w": "adverb",
+      "p": "/ˈædvɜːb/",
+      "m": "副词"
+    },
+    {
+      "pos": "n.",
+      "w": "pronoun",
+      "p": "/ˈprəʊnaʊn/",
+      "m": "代词"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    },
+    {
+      "pos": "n.",
+      "w": "grammar",
+      "p": "/ˈɡræmə/",
+      "m": "语法"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a countable noun",
+      "meaning": "可数名词"
+    },
+    {
+      "pattern": "a proper noun",
+      "meaning": "专有名词"
+    },
+    {
+      "pattern": "a noun phrase",
+      "meaning": "名词短语"
+    },
+    {
+      "pattern": "noun and verb",
+      "meaning": "名词和动词"
+    },
+    {
+      "pattern": "an abstract noun",
+      "meaning": "抽象名词"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The word book is a {{w}}.",
+      "cn": "book 这个词是名词。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every sentence needs at least one {{w}} or pronoun.",
+      "cn": "每个句子至少要有一个名词或代词。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A proper {{w}} begins with a capital letter.",
+      "cn": "专有名词首字母要大写。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Change the {{w}} into its plural form.",
+      "cn": "把这个名词改成复数形式。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "noun 是名词，verb 是动词",
+      "text": "词性别混。",
+      "wrong": "noun 表动词",
+      "right": "verb"
+    },
+    {
+      "tip": "noun 可数",
+      "text": "two nouns。",
+      "wrong": "two noun",
+      "right": "two nouns"
+    },
+    {
+      "tip": "专有名词是 proper noun",
+      "text": "不是 own noun。",
+      "wrong": "own noun",
+      "right": "proper noun"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "noun",
+        "名词",
+        "a countable noun"
+      ],
+      [
+        "verb",
+        "动词",
+        "a linking verb"
+      ],
+      [
+        "adjective",
+        "形容词",
+        "an adjective phrase"
+      ],
+      [
+        "adverb",
+        "副词",
+        "an adverb of time"
+      ],
+      [
+        "pronoun",
+        "代词",
+        "a personal pronoun"
+      ]
+    ],
+    "chant": "名词 noun，动词 verb，形容词 adjective，副词 adverb。"
+  },
+  "fills": [
+    {
+      "sentence": "The word book is a ___.",
+      "answer": "noun",
+      "hint": "名词"
+    },
+    {
+      "sentence": "Every sentence needs at least one ___ or pronoun.",
+      "answer": "noun",
+      "hint": "名词"
+    },
+    {
+      "sentence": "A proper ___ begins with a capital letter.",
+      "answer": "noun",
+      "hint": "名词"
+    },
+    {
+      "sentence": "Change the ___ into its plural form.",
+      "answer": "noun",
+      "hint": "名词"
+    },
+    {
+      "sentence": "The ___ comes before the verb here.",
+      "answer": "noun",
+      "hint": "名词"
+    }
+  ],
+  "review": [
+    "复述指地球仪讲名字的画面",
+    "noun 名词，verb 动词",
+    "proper noun 专有名词",
+    "可数，nouns"
+  ],
+  "writeSample": "The word book is a {{w}}."
+}

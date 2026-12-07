@@ -1,0 +1,210 @@
+{
+  "word": "midday",
+  "ipaUK": "ˌmɪdˈdeɪ",
+  "ipaUS": "ˌmɪdˈdeɪ",
+  "pos": "n.",
+  "gloss": "正午 · 中午",
+  "skin": {
+    "name": "正午",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "midday < mid（中间）+ day（一天）",
+    "origin": "一天的当中",
+    "sense": "太阳最高那阵"
+  },
+  "scene": {
+    "main": "日头正顶在头上，树影缩成脚下一小团，一家人铺开布吃饭——一天里太阳最高那阵，就是它",
+    "sub": "midday 前后就是 noon",
+    "template": "midday",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "midday",
+      "p": "/ˌmɪdˈdeɪ/",
+      "m": "正午"
+    },
+    {
+      "pos": "n.",
+      "w": "midnight",
+      "p": "/ˈmɪdnaɪt/",
+      "m": "午夜"
+    },
+    {
+      "pos": "n.",
+      "w": "noon",
+      "p": "/nuːn/",
+      "m": "中午"
+    },
+    {
+      "pos": "n.",
+      "w": "afternoon",
+      "p": "/ˌɑːftəˈnuːn/",
+      "m": "下午"
+    },
+    {
+      "pos": "n.",
+      "w": "morning",
+      "p": "/ˈmɔːnɪŋ/",
+      "m": "上午"
+    },
+    {
+      "pos": "n.",
+      "w": "lunchtime",
+      "p": "/ˈlʌntʃtaɪm/",
+      "m": "午饭时间"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at midday",
+      "meaning": "在正午"
+    },
+    {
+      "pattern": "around midday",
+      "meaning": "中午前后"
+    },
+    {
+      "pattern": "the midday meal",
+      "meaning": "午饭"
+    },
+    {
+      "pattern": "the midday sun",
+      "meaning": "正午的太阳"
+    },
+    {
+      "pattern": "by midday",
+      "meaning": "到中午"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We stopped for lunch at {{w}}.",
+      "cn": "我们中午停下来吃午饭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} sun was too strong to work in.",
+      "cn": "正午的太阳太毒，没法干活。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "By {{w}} the market was already empty.",
+      "cn": "到中午市场已经空了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They agreed to meet around {{w}}.",
+      "cn": "他们约在中午前后见面。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at midday 不加 the",
+      "text": "也不加 in。",
+      "wrong": "in the midday",
+      "right": "at midday"
+    },
+    {
+      "tip": "midday 与 noon 基本同义",
+      "text": "noon 更常用。",
+      "wrong": "midday 表午夜",
+      "right": "midnight 表午夜"
+    },
+    {
+      "tip": "midday 不可数",
+      "text": "不加 s。",
+      "wrong": "two middays",
+      "right": "无此用法"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "midday",
+        "正午",
+        "at midday"
+      ],
+      [
+        "noon",
+        "中午",
+        "at noon"
+      ],
+      [
+        "midnight",
+        "午夜",
+        "at midnight"
+      ],
+      [
+        "afternoon",
+        "下午",
+        "in the afternoon"
+      ],
+      [
+        "morning",
+        "上午",
+        "in the morning"
+      ]
+    ],
+    "chant": "正午 midday，中午 noon，午夜 midnight，下午 afternoon。"
+  },
+  "fills": [
+    {
+      "sentence": "We stopped for lunch at ___.",
+      "answer": "midday",
+      "hint": "正午"
+    },
+    {
+      "sentence": "The ___ sun was too strong to work in.",
+      "answer": "midday",
+      "hint": "正午"
+    },
+    {
+      "sentence": "By ___ the market was already empty.",
+      "answer": "midday",
+      "hint": "中午"
+    },
+    {
+      "sentence": "They agreed to meet around ___.",
+      "answer": "midday",
+      "hint": "中午"
+    },
+    {
+      "sentence": "The ___ heat made everyone stay indoors.",
+      "answer": "midday",
+      "hint": "正午"
+    }
+  ],
+  "review": [
+    "复述树下野餐的画面",
+    "at midday 不加 the",
+    "与 noon 同义",
+    "不可数"
+  ],
+  "writeSample": "We stopped for lunch at {{w}}."
+}

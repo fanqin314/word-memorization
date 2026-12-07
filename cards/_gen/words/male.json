@@ -1,0 +1,210 @@
+{
+  "word": "male",
+  "ipaUK": "meɪl",
+  "ipaUS": "meɪl",
+  "pos": "adj. · n.",
+  "gloss": "雄性的 · 男性的",
+  "skin": {
+    "name": "雄性的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "male < 拉丁 masculus（男性）",
+    "origin": "负责配种那一方",
+    "sense": "跟 female 相对"
+  },
+  "scene": {
+    "main": "湖面上两只鸭子并排游，一只头颈绿得发亮，另一只灰褐——同一物种里承担这一性别角色的，就是它",
+    "sub": "配 female，人和动物都能用",
+    "template": "male",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "male",
+      "p": "/meɪl/",
+      "m": "雄性的"
+    },
+    {
+      "pos": "adj.",
+      "w": "female",
+      "p": "/ˈfiːmeɪl/",
+      "m": "雌性的"
+    },
+    {
+      "pos": "adj.",
+      "w": "masculine",
+      "p": "/ˈmæskjəlɪn/",
+      "m": "男性的"
+    },
+    {
+      "pos": "n.",
+      "w": "man",
+      "p": "/mæn/",
+      "m": "男人"
+    },
+    {
+      "pos": "n.",
+      "w": "boy",
+      "p": "/bɔɪ/",
+      "m": "男孩"
+    },
+    {
+      "pos": "n.",
+      "w": "gender",
+      "p": "/ˈdʒendə/",
+      "m": "性别"
+    },
+    {
+      "pos": "n.",
+      "w": "male-dominated",
+      "p": "/meɪl ˈdɒmɪneɪtɪd/",
+      "m": "男性主导的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a male student",
+      "meaning": "男学生"
+    },
+    {
+      "pattern": "male and female",
+      "meaning": "男和女"
+    },
+    {
+      "pattern": "a male voice",
+      "meaning": "男声"
+    },
+    {
+      "pattern": "a male nurse",
+      "meaning": "男护士"
+    },
+    {
+      "pattern": "the male of the species",
+      "meaning": "该物种的雄性"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Both {{w}} and female students can join the club.",
+      "cn": "男女学生都能加入这个社团。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} bird has brighter feathers.",
+      "cn": "雄鸟的羽毛更鲜艳。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is the only {{w}} nurse on the ward.",
+      "cn": "他是病房里唯一的男护士。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the species guards the nest.",
+      "cn": "这一物种的雄性负责守巢。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "male 多用于生物性别，man 指人",
+      "text": "a male nurse 更地道。",
+      "wrong": "a man nurse",
+      "right": "a male nurse"
+    },
+    {
+      "tip": "male 也能作名词",
+      "text": "the male of the species。",
+      "wrong": "male 只作形容词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "male 与 mail 同音",
+      "text": "靠语境分辨。",
+      "wrong": "拼 male 表邮件",
+      "right": "邮件是 mail"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "male",
+        "雄的",
+        "a male bird"
+      ],
+      [
+        "female",
+        "雌的",
+        "a female voice"
+      ],
+      [
+        "masculine",
+        "男性的",
+        "a masculine face"
+      ],
+      [
+        "man",
+        "男人",
+        "a tall man"
+      ],
+      [
+        "boy",
+        "男孩",
+        "a school boy"
+      ]
+    ],
+    "chant": "雄性 male，雌性 female，男性的 masculine，成年男 man。"
+  },
+  "fills": [
+    {
+      "sentence": "Both ___ and female students can join the club.",
+      "answer": "male",
+      "hint": "男"
+    },
+    {
+      "sentence": "The ___ bird has brighter feathers.",
+      "answer": "male",
+      "hint": "雄"
+    },
+    {
+      "sentence": "He is the only ___ nurse on the ward.",
+      "answer": "male",
+      "hint": "男"
+    },
+    {
+      "sentence": "The ___ of the species guards the nest.",
+      "answer": "male",
+      "hint": "雄性"
+    },
+    {
+      "sentence": "A ___ voice answered the phone.",
+      "answer": "male",
+      "hint": "男"
+    }
+  ],
+  "review": [
+    "复述两只鸭子的画面",
+    "male 生物性别，man 指人",
+    "可作名词",
+    "与 mail 同音"
+  ],
+  "writeSample": "Both {{w}} and female students can join the club."
+}

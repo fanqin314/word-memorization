@@ -1,0 +1,210 @@
+{
+  "word": "meaning",
+  "ipaUK": "ˈmiːnɪŋ",
+  "ipaUS": "ˈmiːnɪŋ",
+  "pos": "n.",
+  "gloss": "意思 · 含义",
+  "skin": {
+    "name": "意思",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "meaning < mean（意指）+ -ing",
+    "origin": "想说的那层",
+    "sense": "字背后指的东西"
+  },
+  "scene": {
+    "main": "她举起一张画着红苹果的卡片，男孩盯着看，嘴还张着——一个词、一个动作背后想说的那层，就是它",
+    "sub": "动词是 mean，不是 meaning",
+    "template": "meaning",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "meaning",
+      "p": "/ˈmiːnɪŋ/",
+      "m": "意思"
+    },
+    {
+      "pos": "v.",
+      "w": "mean",
+      "p": "/miːn/",
+      "m": "意指"
+    },
+    {
+      "pos": "adj.",
+      "w": "meaningful",
+      "p": "/ˈmiːnɪŋfl/",
+      "m": "有意义的"
+    },
+    {
+      "pos": "adj.",
+      "w": "meaningless",
+      "p": "/ˈmiːnɪŋləs/",
+      "m": "无意义的"
+    },
+    {
+      "pos": "n.",
+      "w": "sense",
+      "p": "/sens/",
+      "m": "意义"
+    },
+    {
+      "pos": "n.",
+      "w": "definition",
+      "p": "/ˌdefɪˈnɪʃn/",
+      "m": "定义"
+    },
+    {
+      "pos": "v.",
+      "w": "imply",
+      "p": "/ɪmˈplaɪ/",
+      "m": "暗示"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the meaning of",
+      "meaning": "…的意思"
+    },
+    {
+      "pattern": "a deeper meaning",
+      "meaning": "更深一层的含义"
+    },
+    {
+      "pattern": "well-meaning",
+      "meaning": "本意好的"
+    },
+    {
+      "pattern": "no meaning",
+      "meaning": "没有意义"
+    },
+    {
+      "pattern": "the meaning of life",
+      "meaning": "人生的意义"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} of this word?",
+      "cn": "这个词是什么意思？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The poem has a deeper {{w}} than it seems.",
+      "cn": "这首诗的含意比表面深。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her words carried no {{w}} for him.",
+      "cn": "她的话对他毫无意义。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is a well-{{w}} man who often says the wrong thing.",
+      "cn": "他本意是好的，可常说不对话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "meaning 是名词，mean 是动词",
+      "text": "别混。",
+      "wrong": "I do not meaning it.",
+      "right": "I do not mean it."
+    },
+    {
+      "tip": "\"有意义的\"是 meaningful",
+      "text": "不是 meaning。",
+      "wrong": "a meaning job",
+      "right": "a meaningful job"
+    },
+    {
+      "tip": "the meaning of 后接名词",
+      "text": "不接 to do。",
+      "wrong": "the meaning to live",
+      "right": "the meaning of life"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "meaning",
+        "意思",
+        "the meaning of a word"
+      ],
+      [
+        "sense",
+        "意义",
+        "in a sense"
+      ],
+      [
+        "definition",
+        "定义",
+        "a clear definition"
+      ],
+      [
+        "implication",
+        "含意",
+        "the implication of the move"
+      ],
+      [
+        "signal",
+        "信号",
+        "a weak signal"
+      ]
+    ],
+    "chant": "意思是 meaning，意义 sense，定义 definition，含意 implication。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ of this word?",
+      "answer": "meaning",
+      "hint": "意思"
+    },
+    {
+      "sentence": "The poem has a deeper ___ than it seems.",
+      "answer": "meaning",
+      "hint": "含意"
+    },
+    {
+      "sentence": "Her words carried no ___ for him.",
+      "answer": "meaning",
+      "hint": "意义"
+    },
+    {
+      "sentence": "He is a well-___ man who often says the wrong thing.",
+      "answer": "meaning",
+      "hint": "本意"
+    },
+    {
+      "sentence": "Every detail in the picture has a ___ .",
+      "answer": "meaning",
+      "hint": "含义"
+    }
+  ],
+  "review": [
+    "复述举卡片讲词的画面",
+    "meaning 名词，mean 动词",
+    "meaningful 有意义的",
+    "the meaning of"
+  ],
+  "writeSample": "What is the {{w}} of this word?"
+}

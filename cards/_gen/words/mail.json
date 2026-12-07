@@ -1,0 +1,210 @@
+{
+  "word": "mail",
+  "ipaUK": "meɪl",
+  "ipaUS": "meɪl",
+  "pos": "n. · v.",
+  "gloss": "邮件 · 邮寄",
+  "skin": {
+    "name": "邮件",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "mail < 古法语 male（袋子）",
+    "origin": "一袋信件",
+    "sense": "寄来送去的那一堆信"
+  },
+  "scene": {
+    "main": "穿制服的人背着邮包站在门口，把一叠信递过去——寄来送去、装在袋子里的那些信，就是它",
+    "sub": "美式 mail，英式 post",
+    "template": "mail",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mail",
+      "p": "/meɪl/",
+      "m": "邮件"
+    },
+    {
+      "pos": "n.",
+      "w": "email",
+      "p": "/ˈiːmeɪl/",
+      "m": "电子邮件"
+    },
+    {
+      "pos": "n.",
+      "w": "mailbox",
+      "p": "/ˈmeɪlbɒks/",
+      "m": "邮箱"
+    },
+    {
+      "pos": "n.",
+      "w": "post",
+      "p": "/pəʊst/",
+      "m": "邮件（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "postman",
+      "p": "/ˈpəʊstmən/",
+      "m": "邮递员"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "信"
+    },
+    {
+      "pos": "n.",
+      "w": "package",
+      "p": "/ˈpækɪdʒ/",
+      "m": "包裹"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by mail",
+      "meaning": "邮寄"
+    },
+    {
+      "pattern": "mail a letter",
+      "meaning": "寄信"
+    },
+    {
+      "pattern": "check the mail",
+      "meaning": "查邮件"
+    },
+    {
+      "pattern": "junk mail",
+      "meaning": "垃圾邮件"
+    },
+    {
+      "pattern": "air mail",
+      "meaning": "航空邮件"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I will {{w}} the forms to you tomorrow.",
+      "cn": "我明天把表格寄给你。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She checks her {{w}} every morning at nine.",
+      "cn": "她每天早上九点查邮件。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The letter came by air {{w}} in three days.",
+      "cn": "这封信航空邮寄三天就到了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He threw the junk {{w}} straight into the bin.",
+      "cn": "他把垃圾邮件直接扔进了垃圾桶。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式 mail，英式 post",
+      "text": "同一样东西两个名。",
+      "wrong": "mail 在英式不能指邮件",
+      "right": "两者在英式都能懂"
+    },
+    {
+      "tip": "email 现在不加连字符",
+      "text": "直接连写。",
+      "wrong": "e-mail 更老式",
+      "right": "email"
+    },
+    {
+      "tip": "\"寄信\"说 mail a letter",
+      "text": "也可 post a letter。",
+      "wrong": "send a mail 表寄信",
+      "right": "mail a letter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mail",
+        "邮件（美）",
+        "by mail"
+      ],
+      [
+        "post",
+        "邮件（英）",
+        "by post"
+      ],
+      [
+        "email",
+        "电子邮件",
+        "send an email"
+      ],
+      [
+        "letter",
+        "信",
+        "a short letter"
+      ],
+      [
+        "package",
+        "包裹",
+        "a heavy package"
+      ]
+    ],
+    "chant": "美式 mail，英式 post，电子的 email，单封 letter。"
+  },
+  "fills": [
+    {
+      "sentence": "I will ___ the forms to you tomorrow.",
+      "answer": "mail",
+      "hint": "寄"
+    },
+    {
+      "sentence": "She checks her ___ every morning at nine.",
+      "answer": "mail",
+      "hint": "邮件"
+    },
+    {
+      "sentence": "The letter came by air ___ in three days.",
+      "answer": "mail",
+      "hint": "邮寄"
+    },
+    {
+      "sentence": "He threw the junk ___ straight into the bin.",
+      "answer": "mail",
+      "hint": "邮件"
+    },
+    {
+      "sentence": "Please ___ the contract before Friday.",
+      "answer": "mail",
+      "hint": "寄"
+    }
+  ],
+  "review": [
+    "复述邮包递信的画面",
+    "英 post，美 mail",
+    "email 连写",
+    "junk mail 垃圾邮件"
+  ],
+  "writeSample": "I will {{w}} the forms to you tomorrow."
+}

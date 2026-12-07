@@ -1,0 +1,210 @@
+{
+  "word": "nature",
+  "ipaUK": "ˈneɪtʃə",
+  "ipaUS": "ˈneɪtʃər",
+  "pos": "n.",
+  "gloss": "大自然 · 本性",
+  "skin": {
+    "name": "大自然",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "nature < 拉丁 natura（天生）",
+    "origin": "生来就这样",
+    "sense": "山水草木虫鸟这一整套"
+  },
+  "scene": {
+    "main": "孩子站在野花丛里抬头，一只蝴蝶从眼前飞过去——山、水、草木、虫鸟合起来的这一整套，就是它",
+    "sub": "in nature 是在自然界",
+    "template": "nature",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "nature",
+      "p": "/ˈneɪtʃə/",
+      "m": "大自然；本性"
+    },
+    {
+      "pos": "adj.",
+      "w": "natural",
+      "p": "/ˈnætʃrəl/",
+      "m": "天然的"
+    },
+    {
+      "pos": "adv.",
+      "w": "naturally",
+      "p": "/ˈnætʃrəli/",
+      "m": "自然地"
+    },
+    {
+      "pos": "n.",
+      "w": "environment",
+      "p": "/ɪnˈvaɪrənmənt/",
+      "m": "环境"
+    },
+    {
+      "pos": "n.",
+      "w": "character",
+      "p": "/ˈkærəktə/",
+      "m": "性格"
+    },
+    {
+      "pos": "adj.",
+      "w": "wild",
+      "p": "/waɪld/",
+      "m": "野生的"
+    },
+    {
+      "pos": "n.",
+      "w": "outdoors",
+      "p": "/ˌaʊtˈdɔːz/",
+      "m": "户外"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in nature",
+      "meaning": "在自然界"
+    },
+    {
+      "pattern": "by nature",
+      "meaning": "天生"
+    },
+    {
+      "pattern": "human nature",
+      "meaning": "人性"
+    },
+    {
+      "pattern": "the laws of nature",
+      "meaning": "自然规律"
+    },
+    {
+      "pattern": "a lover of nature",
+      "meaning": "热爱自然的人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We spent the weekend enjoying {{w}}.",
+      "cn": "我们周末去亲近大自然。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is shy by {{w}}.",
+      "cn": "他天生害羞。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It is not in her {{w}} to complain.",
+      "cn": "抱怨不是她的性格。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The balance of {{w}} is easily broken.",
+      "cn": "自然的平衡很容易被打破。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nature 表\"大自然\"不加冠词",
+      "text": "表\"性质\"要 the。",
+      "wrong": "the nature 表大自然",
+      "right": "nature 表大自然"
+    },
+    {
+      "tip": "by nature 是\"天生\"",
+      "text": "in nature 是\"在自然界\"。",
+      "wrong": "两者混用",
+      "right": "两者不同"
+    },
+    {
+      "tip": "nature 不可数",
+      "text": "不加 s。",
+      "wrong": "natures",
+      "right": "无此用法"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nature",
+        "大自然",
+        "the beauty of nature"
+      ],
+      [
+        "natural",
+        "天然的",
+        "natural gas"
+      ],
+      [
+        "environment",
+        "环境",
+        "protect the environment"
+      ],
+      [
+        "character",
+        "性格",
+        "a strong character"
+      ],
+      [
+        "outdoors",
+        "户外",
+        "sleep outdoors"
+      ]
+    ],
+    "chant": "大自然 nature，天然的 natural，环境 environment，性格 character。"
+  },
+  "fills": [
+    {
+      "sentence": "We spent the weekend enjoying ___.",
+      "answer": "nature",
+      "hint": "大自然"
+    },
+    {
+      "sentence": "He is shy by ___.",
+      "answer": "nature",
+      "hint": "天生"
+    },
+    {
+      "sentence": "It is not in her ___ to complain.",
+      "answer": "nature",
+      "hint": "性格"
+    },
+    {
+      "sentence": "The balance of ___ is easily broken.",
+      "answer": "nature",
+      "hint": "自然"
+    },
+    {
+      "sentence": "She loves walking in ___ every morning.",
+      "answer": "nature",
+      "hint": "大自然"
+    }
+  ],
+  "review": [
+    "复述花丛看蝴蝶的画面",
+    "大自然不加冠词",
+    "by nature 天生",
+    "不可数"
+  ],
+  "writeSample": "We spent the weekend enjoying {{w}}."
+}

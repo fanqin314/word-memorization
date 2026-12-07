@@ -1,0 +1,210 @@
+{
+  "word": "nervous",
+  "ipaUK": "ˈnɜːvəs",
+  "ipaUS": "ˈnɜːrvəs",
+  "pos": "adj.",
+  "gloss": "紧张的 · 不安的",
+  "skin": {
+    "name": "紧张的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "nervous < 拉丁 nervus（筋、神经）",
+    "origin": "神经绷着",
+    "sense": "心里发慌怕出错"
+  },
+  "scene": {
+    "main": "她站在走廊尽头，两手把包带攥得死紧，眼睛盯着眼前那扇门——心里发慌、怕出岔子的那种状态，就是它",
+    "sub": "名词是 nerve（神经）",
+    "template": "nervous",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "nervous",
+      "p": "/ˈnɜːvəs/",
+      "m": "紧张的"
+    },
+    {
+      "pos": "n.",
+      "w": "nerve",
+      "p": "/nɜːv/",
+      "m": "神经"
+    },
+    {
+      "pos": "adv.",
+      "w": "nervously",
+      "p": "/ˈnɜːvəsli/",
+      "m": "紧张地"
+    },
+    {
+      "pos": "adj.",
+      "w": "anxious",
+      "p": "/ˈæŋkʃəs/",
+      "m": "焦虑的"
+    },
+    {
+      "pos": "adj.",
+      "w": "worried",
+      "p": "/ˈwʌrid/",
+      "m": "担心的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tense",
+      "p": "/tens/",
+      "m": "绷紧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "calm",
+      "p": "/kɑːm/",
+      "m": "镇定的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel nervous",
+      "meaning": "感到紧张"
+    },
+    {
+      "pattern": "nervous about",
+      "meaning": "对…紧张"
+    },
+    {
+      "pattern": "a nervous smile",
+      "meaning": "紧张的微笑"
+    },
+    {
+      "pattern": "get nervous",
+      "meaning": "紧张起来"
+    },
+    {
+      "pattern": "the nervous system",
+      "meaning": "神经系统"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She felt {{w}} before the interview.",
+      "cn": "面试前她很紧张。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gets {{w}} when he speaks in public.",
+      "cn": "当众讲话他就紧张。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not be {{w}}; you have practised enough.",
+      "cn": "别紧张，你练得够多了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} system controls how the body reacts.",
+      "cn": "神经系统控制身体的反应。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "\"对…紧张\"用 nervous about",
+      "text": "不用 of。",
+      "wrong": "nervous of",
+      "right": "nervous about"
+    },
+    {
+      "tip": "nervous 是形容词",
+      "text": "名词是 nerve。",
+      "wrong": "nervous 表神经",
+      "right": "nerve"
+    },
+    {
+      "tip": "nervously 是副词",
+      "text": "用来修饰动词。",
+      "wrong": "nervous 作副词",
+      "right": "nervously"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nervous",
+        "紧张的",
+        "a nervous speaker"
+      ],
+      [
+        "anxious",
+        "焦虑的",
+        "anxious about the result"
+      ],
+      [
+        "worried",
+        "担心的",
+        "worried parents"
+      ],
+      [
+        "tense",
+        "绷紧的",
+        "a tense moment"
+      ],
+      [
+        "calm",
+        "镇定的",
+        "stay calm"
+      ]
+    ],
+    "chant": "紧张 nervous，焦虑 anxious，担心 worried，镇定 calm。"
+  },
+  "fills": [
+    {
+      "sentence": "She felt ___ before the interview.",
+      "answer": "nervous",
+      "hint": "紧张"
+    },
+    {
+      "sentence": "He gets ___ when he speaks in public.",
+      "answer": "nervous",
+      "hint": "紧张"
+    },
+    {
+      "sentence": "Do not be ___; you have practised enough.",
+      "answer": "nervous",
+      "hint": "紧张"
+    },
+    {
+      "sentence": "The ___ system controls how the body reacts.",
+      "answer": "nervous",
+      "hint": "神经"
+    },
+    {
+      "sentence": "She gave a ___ laugh and looked away.",
+      "answer": "nervous",
+      "hint": "紧张"
+    }
+  ],
+  "review": [
+    "复述走廊攥包带的画面",
+    "nervous about",
+    "名词 nerve",
+    "副词 nervously"
+  ],
+  "writeSample": "She felt {{w}} before the interview."
+}

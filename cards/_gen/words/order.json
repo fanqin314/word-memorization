@@ -1,0 +1,210 @@
+{
+  "word": "order",
+  "ipaUK": "ˈɔːdə",
+  "ipaUS": "ˈɔːrdər",
+  "pos": "n. · v.",
+  "gloss": "顺序 · 命令 · 点单",
+  "skin": {
+    "name": "顺序 · 命令",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "order < 拉丁 ordo（行列）",
+    "origin": "一行行排好",
+    "sense": "谁先谁后不乱"
+  },
+  "scene": {
+    "main": "她把架子上的碗一只只挪正，大的在下、小的在上排成一列——谁先谁后不乱套，这个排法就是它",
+    "sub": "in order to 是为了",
+    "template": "order",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "order",
+      "p": "/ˈɔːdə/",
+      "m": "顺序；订单"
+    },
+    {
+      "pos": "adj.",
+      "w": "orderly",
+      "p": "/ˈɔːdəli/",
+      "m": "整齐的"
+    },
+    {
+      "pos": "n.",
+      "w": "disorder",
+      "p": "/dɪsˈɔːdə/",
+      "m": "混乱"
+    },
+    {
+      "pos": "n.",
+      "w": "command",
+      "p": "/kəˈmɑːnd/",
+      "m": "命令"
+    },
+    {
+      "pos": "n.",
+      "w": "sequence",
+      "p": "/ˈsiːkwəns/",
+      "m": "次序"
+    },
+    {
+      "pos": "v.",
+      "w": "arrange",
+      "p": "/əˈreɪndʒ/",
+      "m": "安排"
+    },
+    {
+      "pos": "adj.",
+      "w": "tidy",
+      "p": "/ˈtaɪdi/",
+      "m": "整洁的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in order",
+      "meaning": "按顺序；整齐"
+    },
+    {
+      "pattern": "out of order",
+      "meaning": "坏了"
+    },
+    {
+      "pattern": "in order to",
+      "meaning": "为了"
+    },
+    {
+      "pattern": "place an order",
+      "meaning": "下订单"
+    },
+    {
+      "pattern": "keep order",
+      "meaning": "维持秩序"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the books back in {{w}} on the shelf.",
+      "cn": "把书按顺序放回架上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lift is out of {{w}} again.",
+      "cn": "电梯又坏了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed a coffee and sat by the window.",
+      "cn": "她点了杯咖啡坐到窗边。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He spoke slowly in {{w}} to be understood.",
+      "cn": "他慢慢说，好让人听懂。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in order to 后接动词原形",
+      "text": "表\"为了\"。",
+      "wrong": "in order to doing",
+      "right": "in order to do"
+    },
+    {
+      "tip": "out of order 是\"坏了\"",
+      "text": "不是\"没顺序\"。",
+      "wrong": "out of order 表没顺序",
+      "right": "表故障"
+    },
+    {
+      "tip": "order 可数（订单）",
+      "text": "two orders。",
+      "wrong": "two order",
+      "right": "two orders"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "order",
+        "顺序",
+        "in the right order"
+      ],
+      [
+        "sequence",
+        "次序",
+        "the sequence of events"
+      ],
+      [
+        "command",
+        "命令",
+        "give a command"
+      ],
+      [
+        "arrange",
+        "安排",
+        "arrange the chairs"
+      ],
+      [
+        "tidy",
+        "整齐的",
+        "a tidy room"
+      ]
+    ],
+    "chant": "顺序 order，次序 sequence，命令 command，安排 arrange。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the books back in ___ on the shelf.",
+      "answer": "order",
+      "hint": "顺序"
+    },
+    {
+      "sentence": "The lift is out of ___ again.",
+      "answer": "order",
+      "hint": "故障"
+    },
+    {
+      "sentence": "She ___ed a coffee and sat by the window.",
+      "answer": "order",
+      "hint": "点"
+    },
+    {
+      "sentence": "He spoke slowly in ___ to be understood.",
+      "answer": "order",
+      "hint": "为了"
+    },
+    {
+      "sentence": "The names are listed in alphabetical ___.",
+      "answer": "order",
+      "hint": "顺序"
+    }
+  ],
+  "review": [
+    "复述摆碗排成一列的画面",
+    "in order 按顺序",
+    "out of order 坏了",
+    "in order to 为了"
+  ],
+  "writeSample": "Put the books back in {{w}} on the shelf."
+}

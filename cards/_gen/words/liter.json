@@ -1,0 +1,210 @@
+{
+  "word": "liter",
+  "ipaUK": "ˈliːtə",
+  "ipaUS": "ˈliːtər",
+  "pos": "n.",
+  "gloss": "升（容量）",
+  "skin": {
+    "name": "升",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "liter < 法语 litre < 希腊 litra（重量单位）",
+    "origin": "量液体的一个单位",
+    "sense": "水面一格一格往上涨"
+  },
+  "scene": {
+    "main": "手把水壶一倾，水柱落进带刻度的方缸，缸里的水面一格一格往上涨——量液体的那个单位，就是它",
+    "sub": "美式 liter，英式 litre",
+    "template": "liter",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "liter",
+      "p": "/ˈliːtə/",
+      "m": "升"
+    },
+    {
+      "pos": "n.",
+      "w": "litre",
+      "p": "/ˈliːtə/",
+      "m": "升（英式）"
+    },
+    {
+      "pos": "n.",
+      "w": "milliliter",
+      "p": "/ˈmɪliliːtə/",
+      "m": "毫升"
+    },
+    {
+      "pos": "n.",
+      "w": "gallon",
+      "p": "/ˈɡælən/",
+      "m": "加仑"
+    },
+    {
+      "pos": "n.",
+      "w": "volume",
+      "p": "/ˈvɒljuːm/",
+      "m": "体积"
+    },
+    {
+      "pos": "n.",
+      "w": "capacity",
+      "p": "/kəˈpæsəti/",
+      "m": "容量"
+    },
+    {
+      "pos": "n.",
+      "w": "container",
+      "p": "/kənˈteɪnə/",
+      "m": "容器"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a liter of milk",
+      "meaning": "一升牛奶"
+    },
+    {
+      "pattern": "two liters of water",
+      "meaning": "两升水"
+    },
+    {
+      "pattern": "liters per minute",
+      "meaning": "每分钟多少升"
+    },
+    {
+      "pattern": "a liter bottle",
+      "meaning": "一升装的瓶"
+    },
+    {
+      "pattern": "fuel per liter",
+      "meaning": "每升燃油"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He drinks two {{w}}s of water every day.",
+      "cn": "他每天喝两升水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The tank holds forty {{w}}s of fuel.",
+      "cn": "这个油箱能装四十升油。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} of milk costs about ten yuan.",
+      "cn": "一升牛奶大约十块钱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a two-{{w}} bottle of juice.",
+      "cn": "她买了一瓶两升装的果汁。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式拼 liter，英式拼 litre",
+      "text": "意思一样。",
+      "wrong": "英式里写 liter",
+      "right": "litre"
+    },
+    {
+      "tip": "复数直接加 s",
+      "text": "two liters。",
+      "wrong": "literes",
+      "right": "liters"
+    },
+    {
+      "tip": "\"一升牛奶\"是 a liter of milk",
+      "text": "不能说 a liter milk。",
+      "wrong": "a liter milk",
+      "right": "a liter of milk"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "liter",
+        "升",
+        "two liters"
+      ],
+      [
+        "milliliter",
+        "毫升",
+        "500 milliliters"
+      ],
+      [
+        "gallon",
+        "加仑",
+        "a gallon of petrol"
+      ],
+      [
+        "volume",
+        "体积",
+        "the volume of the box"
+      ],
+      [
+        "capacity",
+        "容量",
+        "tank capacity"
+      ]
+    ],
+    "chant": "升 liter，毫升 milliliter，加仑 gallon。"
+  },
+  "fills": [
+    {
+      "sentence": "He drinks two ___s of water every day.",
+      "answer": "liter",
+      "hint": "升"
+    },
+    {
+      "sentence": "The tank holds forty ___s of fuel.",
+      "answer": "liter",
+      "hint": "升"
+    },
+    {
+      "sentence": "A ___ of milk costs about ten yuan.",
+      "answer": "liter",
+      "hint": "升"
+    },
+    {
+      "sentence": "She bought a two-___ bottle of juice.",
+      "answer": "liter",
+      "hint": "升"
+    },
+    {
+      "sentence": "The engine uses six ___s of oil per hour.",
+      "answer": "liter",
+      "hint": "升"
+    }
+  ],
+  "review": [
+    "复述倒水入缸的画面",
+    "美式 liter，英式 litre",
+    "复数 liters",
+    "a liter of milk"
+  ],
+  "writeSample": "He drinks two {{w}}s of water every day."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "mobile",
+  "ipaUK": "ˈməʊbaɪl",
+  "ipaUS": "ˈmoʊbl",
+  "pos": "adj. · n.",
+  "gloss": "可移动的 · 手机",
+  "skin": {
+    "name": "可移动的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "mobile < 拉丁 mobilis（会动的）",
+    "origin": "能挪动的",
+    "sense": "开到哪儿就在哪儿开张"
+  },
+  "scene": {
+    "main": "白色货车停在村口，后门一敞，立刻有人围上来挑——能开到哪儿、就在哪儿开张的，就是它",
+    "sub": "英式 mobile 还是手机",
+    "template": "mobile",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "mobile",
+      "p": "/ˈməʊbaɪl/",
+      "m": "可移动的"
+    },
+    {
+      "pos": "n.",
+      "w": "mobile",
+      "p": "/ˈməʊbaɪl/",
+      "m": "手机（英）"
+    },
+    {
+      "pos": "v.",
+      "w": "move",
+      "p": "/muːv/",
+      "m": "移动"
+    },
+    {
+      "pos": "n.",
+      "w": "movement",
+      "p": "/ˈmuːvmənt/",
+      "m": "movement"
+    },
+    {
+      "pos": "adj.",
+      "w": "portable",
+      "p": "/ˈpɔːtəbl/",
+      "m": "便携的"
+    },
+    {
+      "pos": "adj.",
+      "w": "fixed",
+      "p": "/fɪkst/",
+      "m": "固定的"
+    },
+    {
+      "pos": "n.",
+      "w": "mobility",
+      "p": "/məʊˈbɪləti/",
+      "m": "流动性"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a mobile phone",
+      "meaning": "手机"
+    },
+    {
+      "pattern": "a mobile home",
+      "meaning": "活动房"
+    },
+    {
+      "pattern": "a mobile number",
+      "meaning": "手机号"
+    },
+    {
+      "pattern": "on the move",
+      "meaning": "在移动中"
+    },
+    {
+      "pattern": "a mobile library",
+      "meaning": "流动图书馆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He answered his {{w}} in the middle of dinner.",
+      "cn": "吃饭吃到一半他接了手机。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library runs a {{w}} service to remote villages.",
+      "cn": "图书馆给偏远村子开流动服务。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please give me your {{w}} number.",
+      "cn": "请把你的手机号给我。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Older people are less {{w}} than they used to be.",
+      "cn": "上了年纪的人没以前那么好动了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式 mobile 就是手机",
+      "text": "美式说 cell phone。",
+      "wrong": "mobile 在美式最常指手机",
+      "right": "美式 cell phone"
+    },
+    {
+      "tip": "mobile 前用 a",
+      "text": "a mobile。",
+      "wrong": "an mobile",
+      "right": "a mobile"
+    },
+    {
+      "tip": "mobile 可作名词",
+      "text": "口语里就指手机。",
+      "wrong": "mobile 只作形容词",
+      "right": "两者都能"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mobile",
+        "可移动的",
+        "a mobile shop"
+      ],
+      [
+        "portable",
+        "便携的",
+        "a portable radio"
+      ],
+      [
+        "movable",
+        "可挪动的",
+        "movable parts"
+      ],
+      [
+        "fixed",
+        "固定的",
+        "a fixed seat"
+      ],
+      [
+        "cell phone",
+        "手机（美）",
+        "a new cell phone"
+      ]
+    ],
+    "chant": "可移动 mobile，便携 portable，固定 fixed，美式手机 cell phone。"
+  },
+  "fills": [
+    {
+      "sentence": "He answered his ___ in the middle of dinner.",
+      "answer": "mobile",
+      "hint": "手机"
+    },
+    {
+      "sentence": "The library runs a ___ service to remote villages.",
+      "answer": "mobile",
+      "hint": "流动"
+    },
+    {
+      "sentence": "Please give me your ___ number.",
+      "answer": "mobile",
+      "hint": "手机"
+    },
+    {
+      "sentence": "Older people are less ___ than they used to be.",
+      "answer": "mobile",
+      "hint": "好动"
+    },
+    {
+      "sentence": "A ___ shop drives into the village twice a week.",
+      "answer": "mobile",
+      "hint": "流动"
+    }
+  ],
+  "review": [
+    "复述村口流动货车",
+    "英 mobile = 手机",
+    "美式说 cell phone",
+    "portable 便携"
+  ],
+  "writeSample": "He answered his {{w}} in the middle of dinner."
+}

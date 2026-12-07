@@ -1,0 +1,210 @@
+{
+  "word": "midnight",
+  "ipaUK": "ˈmɪdnaɪt",
+  "ipaUS": "ˈmɪdnaɪt",
+  "pos": "n.",
+  "gloss": "午夜 · 半夜",
+  "skin": {
+    "name": "午夜",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "midnight < mid（中间）+ night（夜）",
+    "origin": "夜的正当中",
+    "sense": "一天结束、新一天开始"
+  },
+  "scene": {
+    "main": "窗外的天已经黑透，她坐在桌前托着腮，墙上的钟指着十二——一天刚过完、新一天刚开始那一刻，就是它",
+    "sub": "at midnight 不加 the",
+    "template": "midnight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "midnight",
+      "p": "/ˈmɪdnaɪt/",
+      "m": "午夜"
+    },
+    {
+      "pos": "n.",
+      "w": "midday",
+      "p": "/ˌmɪdˈdeɪ/",
+      "m": "正午"
+    },
+    {
+      "pos": "n.",
+      "w": "night",
+      "p": "/naɪt/",
+      "m": "夜晚"
+    },
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "傍晚"
+    },
+    {
+      "pos": "n.",
+      "w": "dawn",
+      "p": "/dɔːn/",
+      "m": "黎明"
+    },
+    {
+      "pos": "adj.",
+      "w": "late",
+      "p": "/leɪt/",
+      "m": "晚的"
+    },
+    {
+      "pos": "n.",
+      "w": "clock",
+      "p": "/klɒk/",
+      "m": "钟"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at midnight",
+      "meaning": "在午夜"
+    },
+    {
+      "pattern": "past midnight",
+      "meaning": "过了半夜"
+    },
+    {
+      "pattern": "a midnight snack",
+      "meaning": "宵夜"
+    },
+    {
+      "pattern": "the midnight sky",
+      "meaning": "午夜的天空"
+    },
+    {
+      "pattern": "before midnight",
+      "meaning": "午夜前"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The train leaves at {{w}} sharp.",
+      "cn": "火车午夜准点开。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He often works past {{w}} on his project.",
+      "cn": "他常为项目干到半夜以后。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She made a {{w}} snack of noodles.",
+      "cn": "她做了碗面当宵夜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The city is quiet after {{w}}.",
+      "cn": "午夜之后城市很安静。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at midnight 不加 the",
+      "text": "也不加 in。",
+      "wrong": "in the midnight",
+      "right": "at midnight"
+    },
+    {
+      "tip": "midnight 指零点",
+      "text": "之后叫 early morning。",
+      "wrong": "midnight 表深夜",
+      "right": "指零点整"
+    },
+    {
+      "tip": "midnight 不可数",
+      "text": "不加 s。",
+      "wrong": "two midnights",
+      "right": "无此用法"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "midnight",
+        "午夜",
+        "at midnight"
+      ],
+      [
+        "midday",
+        "正午",
+        "at midday"
+      ],
+      [
+        "night",
+        "夜晚",
+        "at night"
+      ],
+      [
+        "evening",
+        "傍晚",
+        "in the evening"
+      ],
+      [
+        "dawn",
+        "黎明",
+        "at dawn"
+      ]
+    ],
+    "chant": "午夜 midnight，正午 midday，夜晚 night，黎明 dawn。"
+  },
+  "fills": [
+    {
+      "sentence": "The train leaves at ___ sharp.",
+      "answer": "midnight",
+      "hint": "午夜"
+    },
+    {
+      "sentence": "He often works past ___ on his project.",
+      "answer": "midnight",
+      "hint": "半夜"
+    },
+    {
+      "sentence": "She made a ___ snack of noodles.",
+      "answer": "midnight",
+      "hint": "宵夜"
+    },
+    {
+      "sentence": "The city is quiet after ___.",
+      "answer": "midnight",
+      "hint": "午夜"
+    },
+    {
+      "sentence": "The party went on until ___.",
+      "answer": "midnight",
+      "hint": "午夜"
+    }
+  ],
+  "review": [
+    "复述托腮看钟的画面",
+    "at midnight 不加 the",
+    "指零点整",
+    "不可数"
+  ],
+  "writeSample": "The train leaves at {{w}} sharp."
+}

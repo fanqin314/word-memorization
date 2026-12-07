@@ -1,0 +1,210 @@
+{
+  "word": "northeast",
+  "ipaUK": "ˌnɔːθˈiːst",
+  "ipaUS": "ˌnɔːrθˈiːst",
+  "pos": "n. · adj.",
+  "gloss": "东北 · 东北部",
+  "skin": {
+    "name": "东北",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "northeast < north（北）+ east（东）",
+    "origin": "北和东中间那一格",
+    "sense": "罗盘上偏上右"
+  },
+  "scene": {
+    "main": "地图上山脊和河道一直往那个方向走，指南针的针尖也偏在那儿——东和北之间那四分之一，就是它",
+    "sub": "northeast 也可作形容词",
+    "template": "northeast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "northeast",
+      "p": "/ˌnɔːθˈiːst/",
+      "m": "东北"
+    },
+    {
+      "pos": "n.",
+      "w": "northwest",
+      "p": "/ˌnɔːθˈwest/",
+      "m": "西北"
+    },
+    {
+      "pos": "n.",
+      "w": "southeast",
+      "p": "/ˌsaʊθˈiːst/",
+      "m": "东南"
+    },
+    {
+      "pos": "n.",
+      "w": "southwest",
+      "p": "/ˌsaʊθˈwest/",
+      "m": "西南"
+    },
+    {
+      "pos": "n.",
+      "w": "north",
+      "p": "/nɔːθ/",
+      "m": "北"
+    },
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东"
+    },
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the northeast",
+      "meaning": "在东北部"
+    },
+    {
+      "pattern": "a northeast wind",
+      "meaning": "东北风"
+    },
+    {
+      "pattern": "northeast China",
+      "meaning": "中国东北"
+    },
+    {
+      "pattern": "the northeast corner",
+      "meaning": "东北角"
+    },
+    {
+      "pattern": "towards the northeast",
+      "meaning": "朝东北"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The village lies in the {{w}} of the country.",
+      "cn": "村子位于该国的东北部。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A cold {{w}} wind blew all night.",
+      "cn": "整夜刮着寒冷的东北风。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They walked towards the {{w}} for two hours.",
+      "cn": "他们朝东北走了两个小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} corner of the map is mountain land.",
+      "cn": "地图东北角是山区。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "方位词前常加 the",
+      "text": "in the northeast。",
+      "wrong": "in northeast（地名可）",
+      "right": "两者看语境"
+    },
+    {
+      "tip": "northeast 也可作形容词",
+      "text": "a northeast wind。",
+      "wrong": "northeast 只作名词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "英语先说 north 再说 east",
+      "text": "中文是\"东北\"。",
+      "wrong": "eastnorth",
+      "right": "northeast"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "northeast",
+        "东北",
+        "in the northeast"
+      ],
+      [
+        "northwest",
+        "西北",
+        "in the northwest"
+      ],
+      [
+        "southeast",
+        "东南",
+        "to the southeast"
+      ],
+      [
+        "southwest",
+        "西南",
+        "in the southwest"
+      ],
+      [
+        "direction",
+        "方向",
+        "in that direction"
+      ]
+    ],
+    "chant": "东北 northeast，西北 northwest，东南 southeast，西南 southwest。"
+  },
+  "fills": [
+    {
+      "sentence": "The village lies in the ___ of the country.",
+      "answer": "northeast",
+      "hint": "东北"
+    },
+    {
+      "sentence": "A cold ___ wind blew all night.",
+      "answer": "northeast",
+      "hint": "东北"
+    },
+    {
+      "sentence": "They walked towards the ___ for two hours.",
+      "answer": "northeast",
+      "hint": "东北"
+    },
+    {
+      "sentence": "The ___ corner of the map is mountain land.",
+      "answer": "northeast",
+      "hint": "东北"
+    },
+    {
+      "sentence": "Heavy snow hit the ___ of the province.",
+      "answer": "northeast",
+      "hint": "东北部"
+    }
+  ],
+  "review": [
+    "复述罗盘指向的画面",
+    "先 north 后 east",
+    "可作形容词",
+    "in the northeast"
+  ],
+  "writeSample": "The village lies in the {{w}} of the country."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "nephew",
+  "ipaUK": "ˈnefjuː",
+  "ipaUS": "ˈnefjuː",
+  "pos": "n.",
+  "gloss": "侄子 · 外甥",
+  "skin": {
+    "name": "侄子 · 外甥",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "nephew < 拉丁 nepos（孙、侄）",
+    "origin": "兄弟姐妹家的男孩",
+    "sense": "隔着辈的那个男亲"
+  },
+  "scene": {
+    "main": "她把这个小孩举得高高的，旁边的年轻女子笑着看——兄弟姐妹家里的那个男孩，就是它",
+    "sub": "配 niece，一男一女",
+    "template": "nephew",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子；外甥"
+    },
+    {
+      "pos": "n.",
+      "w": "niece",
+      "p": "/niːs/",
+      "m": "侄女；外甥女"
+    },
+    {
+      "pos": "n.",
+      "w": "uncle",
+      "p": "/ˈʌŋkl/",
+      "m": "叔叔；舅舅"
+    },
+    {
+      "pos": "n.",
+      "w": "aunt",
+      "p": "/ɑːnt/",
+      "m": "姑姨；舅妈"
+    },
+    {
+      "pos": "n.",
+      "w": "cousin",
+      "p": "/ˈkʌzn/",
+      "m": "表亲"
+    },
+    {
+      "pos": "n.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "亲戚"
+    },
+    {
+      "pos": "n.",
+      "w": "son",
+      "p": "/sʌn/",
+      "m": "儿子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my nephew",
+      "meaning": "我侄子"
+    },
+    {
+      "pattern": "a nephew of mine",
+      "meaning": "我的一位侄子"
+    },
+    {
+      "pattern": "nephew and niece",
+      "meaning": "侄甥"
+    },
+    {
+      "pattern": "a young nephew",
+      "meaning": "小侄子"
+    },
+    {
+      "pattern": "his little nephew",
+      "meaning": "他的小侄子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} starts school this September.",
+      "cn": "我侄子今年九月上学。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She took her {{w}} to the zoo on Sunday.",
+      "cn": "星期天她带侄子去了动物园。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He has two {{w}}s and one niece.",
+      "cn": "他有两个侄子一个侄女。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The boy in the photo is my {{w}}.",
+      "cn": "照片里的男孩是我外甥。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nephew 是男，niece 是女",
+      "text": "别混。",
+      "wrong": "nephew 表侄女",
+      "right": "niece"
+    },
+    {
+      "tip": "nephew 的 ph 读 /f/",
+      "text": "不读 /p/。",
+      "wrong": "读成 /ˈnepjuː/",
+      "right": "读 /ˈnefjuː/"
+    },
+    {
+      "tip": "中文\"侄子/外甥\"都译 nephew",
+      "text": "英文不区分。",
+      "wrong": "nephew 只表侄子",
+      "right": "两种都算"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nephew",
+        "侄子；外甥",
+        "my young nephew"
+      ],
+      [
+        "niece",
+        "侄女；外甥女",
+        "my little niece"
+      ],
+      [
+        "uncle",
+        "叔叔；舅舅",
+        "my uncle"
+      ],
+      [
+        "aunt",
+        "姑姨；舅妈",
+        "my aunt"
+      ],
+      [
+        "cousin",
+        "表亲",
+        "a cousin of mine"
+      ]
+    ],
+    "chant": "侄子外甥 nephew，侄女外甥女 niece，叔伯 uncle，姑姨 aunt。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ starts school this September.",
+      "answer": "nephew",
+      "hint": "侄子"
+    },
+    {
+      "sentence": "She took her ___ to the zoo on Sunday.",
+      "answer": "nephew",
+      "hint": "侄子"
+    },
+    {
+      "sentence": "He has two ___s and one niece.",
+      "answer": "nephew",
+      "hint": "侄子"
+    },
+    {
+      "sentence": "The boy in the photo is my ___.",
+      "answer": "nephew",
+      "hint": "外甥"
+    },
+    {
+      "sentence": "Her ___ came to stay for the summer.",
+      "answer": "nephew",
+      "hint": "侄子"
+    }
+  ],
+  "review": [
+    "复述举小孩的画面",
+    "男 nephew 女 niece",
+    "ph 读 /f/",
+    "中文两种都译 nephew"
+  ],
+  "writeSample": "My {{w}} starts school this September."
+}

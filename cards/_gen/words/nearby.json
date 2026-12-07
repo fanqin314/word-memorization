@@ -1,0 +1,210 @@
+{
+  "word": "nearby",
+  "ipaUK": "ˌnɪəˈbaɪ",
+  "ipaUS": "ˌnɪrˈbaɪ",
+  "pos": "adj. · adv.",
+  "gloss": "附近的 · 在附近",
+  "skin": {
+    "name": "附近的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "nearby < near（近）+ by（旁）",
+    "origin": "就在旁边",
+    "sense": "拐个弯就到"
+  },
+  "scene": {
+    "main": "街角那家店门口，她站着往橱窗里看，走过去也就几步——离得不远、拐个弯就到的，就用它",
+    "sub": "nearby 后面不加 to",
+    "template": "nearby",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "nearby",
+      "p": "/ˌnɪəˈbaɪ/",
+      "m": "附近的"
+    },
+    {
+      "pos": "prep.",
+      "w": "near",
+      "p": "/nɪə/",
+      "m": "靠近"
+    },
+    {
+      "pos": "adj.",
+      "w": "close",
+      "p": "/kləʊs/",
+      "m": "近的"
+    },
+    {
+      "pos": "adj.",
+      "w": "next to",
+      "p": "/nekst tuː/",
+      "m": "紧邻"
+    },
+    {
+      "pos": "adj.",
+      "w": "far",
+      "p": "/fɑː/",
+      "m": "远的"
+    },
+    {
+      "pos": "n.",
+      "w": "neighbourhood",
+      "p": "/ˈneɪbəhʊd/",
+      "m": "街区"
+    },
+    {
+      "pos": "adv.",
+      "w": "around",
+      "p": "/əˈraʊnd/",
+      "m": "附近"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a nearby shop",
+      "meaning": "附近的店"
+    },
+    {
+      "pattern": "nearby villages",
+      "meaning": "附近的村子"
+    },
+    {
+      "pattern": "live nearby",
+      "meaning": "住在附近"
+    },
+    {
+      "pattern": "the nearby area",
+      "meaning": "附近一带"
+    },
+    {
+      "pattern": "stay nearby",
+      "meaning": "住在附近"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} shop that sells fresh bread.",
+      "cn": "附近有一家店卖新鲜面包。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Several {{w}} villages were cut off by the flood.",
+      "cn": "附近几个村子被洪水隔断了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She lives {{w}} and often walks over.",
+      "cn": "她住得不远，常走过来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} hills are good for walking.",
+      "cn": "附近的小山适合散步。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "nearby 后不加 to",
+      "text": "直接修饰名词。",
+      "wrong": "nearby to the school",
+      "right": "nearby school"
+    },
+    {
+      "tip": "nearby 可作形容词和副词",
+      "text": "看它在句中的位置。",
+      "wrong": "nearby 只作形容词",
+      "right": "两者都能"
+    },
+    {
+      "tip": "near 是介词，nearby 不是",
+      "text": "near the school / a nearby school。",
+      "wrong": "nearby the school",
+      "right": "near the school"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "nearby",
+        "附近的",
+        "a nearby town"
+      ],
+      [
+        "near",
+        "靠近",
+        "near the sea"
+      ],
+      [
+        "close",
+        "近的",
+        "a close friend"
+      ],
+      [
+        "next to",
+        "紧邻",
+        "next to the bank"
+      ],
+      [
+        "far",
+        "远的",
+        "far away"
+      ]
+    ],
+    "chant": "附近的 nearby，靠近 near，近的 close，紧邻 next to。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ shop that sells fresh bread.",
+      "answer": "nearby",
+      "hint": "附近"
+    },
+    {
+      "sentence": "Several ___ villages were cut off by the flood.",
+      "answer": "nearby",
+      "hint": "附近"
+    },
+    {
+      "sentence": "She lives ___ and often walks over.",
+      "answer": "nearby",
+      "hint": "附近"
+    },
+    {
+      "sentence": "The ___ hills are good for walking.",
+      "answer": "nearby",
+      "hint": "附近"
+    },
+    {
+      "sentence": "He found work in a ___ factory.",
+      "answer": "nearby",
+      "hint": "附近"
+    }
+  ],
+  "review": [
+    "复述店门口看橱窗的画面",
+    "不加 to",
+    "形容词+副词",
+    "near 是介词"
+  ],
+  "writeSample": "There is a {{w}} shop that sells fresh bread."
+}

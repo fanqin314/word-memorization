@@ -1,0 +1,210 @@
+{
+  "word": "mind",
+  "ipaUK": "maɪnd",
+  "ipaUS": "maɪnd",
+  "pos": "n. · v.",
+  "gloss": "头脑 · 介意",
+  "skin": {
+    "name": "头脑",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "mind < 古英语 gemynd（记忆）",
+    "origin": "记着事儿的那处",
+    "sense": "想事情、装念头的地方"
+  },
+  "scene": {
+    "main": "他埋头摆弄手里那堆小零件，头上像浮着几何图形——想事情、装念头的那一处，就是它",
+    "sub": "Never mind 是没关系",
+    "template": "mind",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mind",
+      "p": "/maɪnd/",
+      "m": "头脑"
+    },
+    {
+      "pos": "v.",
+      "w": "mind",
+      "p": "/maɪnd/",
+      "m": "介意"
+    },
+    {
+      "pos": "n.",
+      "w": "brain",
+      "p": "/breɪn/",
+      "m": "脑"
+    },
+    {
+      "pos": "n.",
+      "w": "thought",
+      "p": "/θɔːt/",
+      "m": "想法"
+    },
+    {
+      "pos": "adj.",
+      "w": "mental",
+      "p": "/ˈmentl/",
+      "m": "心理的"
+    },
+    {
+      "pos": "v.",
+      "w": "remember",
+      "p": "/rɪˈmembə/",
+      "m": "记得"
+    },
+    {
+      "pos": "v.",
+      "w": "care",
+      "p": "/keə/",
+      "m": "在意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "never mind",
+      "meaning": "没关系"
+    },
+    {
+      "pattern": "change one’s mind",
+      "meaning": "改主意"
+    },
+    {
+      "pattern": "make up one’s mind",
+      "meaning": "下定决心"
+    },
+    {
+      "pattern": "keep in mind",
+      "meaning": "记着"
+    },
+    {
+      "pattern": "mind doing",
+      "meaning": "介意做"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you {{w}} closing the window?",
+      "cn": "你介意把窗关上吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I have changed my {{w}} about the trip.",
+      "cn": "关于这次旅行我改主意了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has a sharp {{w}} for numbers.",
+      "cn": "她对数字反应很快。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Never {{w}}, we can try again tomorrow.",
+      "cn": "没关系，明天再试。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mind doing 用动名词",
+      "text": "不接 to do。",
+      "wrong": "mind to close",
+      "right": "mind closing"
+    },
+    {
+      "tip": "\"改主意\"是 change one’s mind",
+      "text": "要有 one’s。",
+      "wrong": "change mind",
+      "right": "change one’s mind"
+    },
+    {
+      "tip": "keep in mind 是\"记着\"",
+      "text": "固定搭配。",
+      "wrong": "keep on mind",
+      "right": "keep in mind"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mind",
+        "头脑",
+        "a sharp mind"
+      ],
+      [
+        "brain",
+        "脑（器官）",
+        "the human brain"
+      ],
+      [
+        "thought",
+        "想法",
+        "a quick thought"
+      ],
+      [
+        "mental",
+        "心理的",
+        "mental health"
+      ],
+      [
+        "heart",
+        "心",
+        "from the heart"
+      ]
+    ],
+    "chant": "头脑 mind，脑子 brain，想法 thought，心理的 mental。"
+  },
+  "fills": [
+    {
+      "sentence": "Would you ___ closing the window?",
+      "answer": "mind",
+      "hint": "介意"
+    },
+    {
+      "sentence": "I have changed my ___ about the trip.",
+      "answer": "mind",
+      "hint": "主意"
+    },
+    {
+      "sentence": "She has a sharp ___ for numbers.",
+      "answer": "mind",
+      "hint": "头脑"
+    },
+    {
+      "sentence": "Never ___, we can try again tomorrow.",
+      "answer": "mind",
+      "hint": "介意"
+    },
+    {
+      "sentence": "Keep it in ___ that the shop closes early.",
+      "answer": "mind",
+      "hint": "记着"
+    }
+  ],
+  "review": [
+    "复述摆弄零件的画面",
+    "mind doing 用 -ing",
+    "change one’s mind",
+    "Never mind 没关系"
+  ],
+  "writeSample": "Would you {{w}} closing the window?"
+}

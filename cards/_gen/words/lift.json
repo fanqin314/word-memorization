@@ -1,0 +1,210 @@
+{
+  "word": "lift",
+  "ipaUK": "lɪft",
+  "ipaUS": "lɪft",
+  "pos": "v. · n.",
+  "gloss": "举起 · 电梯",
+  "skin": {
+    "name": "举起；电梯",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "lift < 古诺斯 lypta（举高）",
+    "origin": "把东西从低处搬高",
+    "sense": "使力让东西离地"
+  },
+  "scene": {
+    "main": "两个人一人托一边，把箱子抬起来往上够架子——使力让东西离开地面往上去，就是它",
+    "sub": "英式里 lift 还是电梯",
+    "template": "lift",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "lift",
+      "p": "/lɪft/",
+      "m": "举起"
+    },
+    {
+      "pos": "n.",
+      "w": "lift",
+      "p": "/lɪft/",
+      "m": "电梯（英）"
+    },
+    {
+      "pos": "n.",
+      "w": "elevator",
+      "p": "/ˈelɪveɪtə/",
+      "m": "电梯（美）"
+    },
+    {
+      "pos": "v.",
+      "w": "raise",
+      "p": "/reɪz/",
+      "m": "举起；提高"
+    },
+    {
+      "pos": "v.",
+      "w": "carry",
+      "p": "/ˈkæri/",
+      "m": "搬运"
+    },
+    {
+      "pos": "v.",
+      "w": "drop",
+      "p": "/drɒp/",
+      "m": "放下"
+    },
+    {
+      "pos": "n.",
+      "w": "weight",
+      "p": "/weɪt/",
+      "m": "重量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lift a box",
+      "meaning": "搬箱子"
+    },
+    {
+      "pattern": "lift up",
+      "meaning": "举起来"
+    },
+    {
+      "pattern": "give somebody a lift",
+      "meaning": "让某人搭车"
+    },
+    {
+      "pattern": "take the lift",
+      "meaning": "坐电梯"
+    },
+    {
+      "pattern": "lift weights",
+      "meaning": "举重"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed the box onto the top shelf.",
+      "cn": "他把箱子举到最上层架子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Could you {{w}} the table while I clean under it?",
+      "cn": "我把桌下擦一下，你抬一下桌子好吗？"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed her head and looked at the sky.",
+      "cn": "她抬起头看天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave me a {{w}} to the station.",
+      "cn": "他让我搭车去车站。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lift 和 raise 都能\"举\"",
+      "text": "raise 更书面，lift 更具体。",
+      "wrong": "raise the box 表不自然",
+      "right": "两者皆可，raise 更书面"
+    },
+    {
+      "tip": "英式电梯 lift，美式 elevator",
+      "text": "别混用。",
+      "wrong": "lift 在美式指电梯",
+      "right": "美式说 elevator"
+    },
+    {
+      "tip": "give sb a lift 是\"搭车\"",
+      "text": "不是给一部电梯。",
+      "wrong": "give a lift 表搬东西",
+      "right": "give a lift 表让搭车"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lift",
+        "举起（具体）",
+        "lift a box"
+      ],
+      [
+        "raise",
+        "提高（抽象）",
+        "raise prices"
+      ],
+      [
+        "carry",
+        "搬运",
+        "carry a bag"
+      ],
+      [
+        "push",
+        "推",
+        "push the door"
+      ],
+      [
+        "drop",
+        "放下",
+        "drop the bag"
+      ]
+    ],
+    "chant": "搬起东西 lift，提高价格 raise，搬着走 carry。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the box onto the top shelf.",
+      "answer": "lift",
+      "hint": "举"
+    },
+    {
+      "sentence": "Could you ___ the table while I clean under it?",
+      "answer": "lift",
+      "hint": "抬"
+    },
+    {
+      "sentence": "She ___ed her head and looked at the sky.",
+      "answer": "lift",
+      "hint": "抬"
+    },
+    {
+      "sentence": "He gave me a ___ to the station.",
+      "answer": "lift",
+      "hint": "搭车"
+    },
+    {
+      "sentence": "The bag is too heavy for one person to ___.",
+      "answer": "lift",
+      "hint": "举起"
+    }
+  ],
+  "review": [
+    "复述两人抬箱上架的画面",
+    "lift 具体，raise 抽象",
+    "英式 lift 是电梯",
+    "give a lift 是搭车"
+  ],
+  "writeSample": "He {{w}}ed the box onto the top shelf."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "land",
+  "ipaUK": "lænd",
+  "ipaUS": "lænd",
+  "pos": "n. · v.",
+  "gloss": "陆地 · 土地",
+  "skin": {
+    "name": "陆地；土地",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "land < 古英语 land（地）",
+    "origin": "脚下这块硬地",
+    "sense": "不长在水里的那部分"
+  },
+  "scene": {
+    "main": "海崖边上几个人站着往远处指，脚下是硬的土石，崖下全是水——不长在水里的那部分地面，就是它",
+    "sub": "飞机落地也说 land",
+    "template": "land",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "land",
+      "p": "/lænd/",
+      "m": "陆地；土地"
+    },
+    {
+      "pos": "v.",
+      "w": "land",
+      "p": "/lænd/",
+      "m": "着陆"
+    },
+    {
+      "pos": "n.",
+      "w": "island",
+      "p": "/ˈaɪlənd/",
+      "m": "岛"
+    },
+    {
+      "pos": "n.",
+      "w": "soil",
+      "p": "/sɔɪl/",
+      "m": "土壤"
+    },
+    {
+      "pos": "n.",
+      "w": "ground",
+      "p": "/ɡraʊnd/",
+      "m": "地面"
+    },
+    {
+      "pos": "n.",
+      "w": "property",
+      "p": "/ˈprɒpəti/",
+      "m": "地产"
+    },
+    {
+      "pos": "n.",
+      "w": "farmer",
+      "p": "/ˈfɑːmə/",
+      "m": "农民"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "by land",
+      "meaning": "走陆路"
+    },
+    {
+      "pattern": "farm land",
+      "meaning": "农田"
+    },
+    {
+      "pattern": "land on",
+      "meaning": "降落在"
+    },
+    {
+      "pattern": "a piece of land",
+      "meaning": "一块地"
+    },
+    {
+      "pattern": "reach land",
+      "meaning": "靠岸"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "After three weeks at sea they finally saw {{w}}.",
+      "cn": "在海上漂了三周，他们终于看见陆地。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The plane {{w}}ed safely in heavy rain.",
+      "cn": "飞机在大雨中安全着陆。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This {{w}} has been farmed for centuries.",
+      "cn": "这块地被耕种了好几百年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They travelled to the north by {{w}}.",
+      "cn": "他们走陆路去了北方。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "land 作\"陆地\"不可数",
+      "text": "要说 a piece of land。",
+      "wrong": "a land 表一块地",
+      "right": "a piece of land"
+    },
+    {
+      "tip": "\"降落在\"用 land on",
+      "text": "跑道用 on。",
+      "wrong": "landed in the runway",
+      "right": "landed on the runway"
+    },
+    {
+      "tip": "island 里的 s 不发音",
+      "text": "读 /ˈaɪlənd/。",
+      "wrong": "读成 /ˈaɪslənd/",
+      "right": "读 /ˈaɪlənd/"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "land",
+        "陆地",
+        "by land"
+      ],
+      [
+        "island",
+        "岛",
+        "a small island"
+      ],
+      [
+        "soil",
+        "土壤",
+        "rich soil"
+      ],
+      [
+        "ground",
+        "地面",
+        "on the ground"
+      ],
+      [
+        "earth",
+        "地球；泥土",
+        "the earth"
+      ]
+    ],
+    "chant": "陆地 land，岛 island，土壤 soil，地面 ground。"
+  },
+  "fills": [
+    {
+      "sentence": "After three weeks at sea they finally saw ___.",
+      "answer": "land",
+      "hint": "陆地"
+    },
+    {
+      "sentence": "The plane ___ed safely in heavy rain.",
+      "answer": "land",
+      "hint": "着陆"
+    },
+    {
+      "sentence": "This ___ has been farmed for centuries.",
+      "answer": "land",
+      "hint": "土地"
+    },
+    {
+      "sentence": "They travelled to the north by ___.",
+      "answer": "land",
+      "hint": "陆路"
+    },
+    {
+      "sentence": "The birds flew west and would not ___ until dusk.",
+      "answer": "land",
+      "hint": "降落"
+    }
+  ],
+  "review": [
+    "复述海崖指远处的画面",
+    "陆地不可数，a piece of land",
+    "land on 是着陆",
+    "island 的 s 不发音"
+  ],
+  "writeSample": "After three weeks at sea they finally saw {{w}}."
+}

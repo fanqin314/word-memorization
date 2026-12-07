@@ -1,0 +1,210 @@
+{
+  "word": "lip",
+  "ipaUK": "lɪp",
+  "ipaUS": "lɪp",
+  "pos": "n.",
+  "gloss": "嘴唇",
+  "skin": {
+    "name": "嘴唇",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "lip < 古英语 lippa（唇）",
+    "origin": "嘴上下那两片软肉",
+    "sense": "能张能合的两片"
+  },
+  "scene": {
+    "main": "她抬起手指，按在自己嘴边那两片软肉上——嘴上下这两片能张能合的，就是它",
+    "sub": "上下各一片，常说复数 lips",
+    "template": "lip",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "lip",
+      "p": "/lɪp/",
+      "m": "嘴唇"
+    },
+    {
+      "pos": "n.",
+      "w": "mouth",
+      "p": "/maʊθ/",
+      "m": "嘴"
+    },
+    {
+      "pos": "n.",
+      "w": "tongue",
+      "p": "/tʌŋ/",
+      "m": "舌头"
+    },
+    {
+      "pos": "n.",
+      "w": "tooth",
+      "p": "/tuːθ/",
+      "m": "牙齿"
+    },
+    {
+      "pos": "n.",
+      "w": "cheek",
+      "p": "/tʃiːk/",
+      "m": "脸颊"
+    },
+    {
+      "pos": "n.",
+      "w": "lipstick",
+      "p": "/ˈlɪpstɪk/",
+      "m": "口红"
+    },
+    {
+      "pos": "n.",
+      "w": "balm",
+      "p": "/bɑːm/",
+      "m": "润唇膏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bite one’s lip",
+      "meaning": "咬住嘴唇"
+    },
+    {
+      "pattern": "on one’s lips",
+      "meaning": "挂在嘴边"
+    },
+    {
+      "pattern": "lip balm",
+      "meaning": "润唇膏"
+    },
+    {
+      "pattern": "upper lip",
+      "meaning": "上唇"
+    },
+    {
+      "pattern": "seal one’s lips",
+      "meaning": "闭口不言"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She bit her {{w}} to keep from laughing.",
+      "cn": "她咬住嘴唇忍住笑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The wind dried my {{w}}s in ten minutes.",
+      "cn": "风十分钟就把我的嘴唇吹干了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He pressed his {{w}}s together and said nothing.",
+      "cn": "他抿紧嘴唇什么都没说。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her name was on everyone’s {{w}}s that week.",
+      "cn": "那一周人人都在议论她的名字。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "人常说复数 lips",
+      "text": "a lip 指一片嘴唇。",
+      "wrong": "her lip 指一片",
+      "right": "her lips 指双唇"
+    },
+    {
+      "tip": "咬嘴唇是 bite one’s lip",
+      "text": "不用 bite the lip。",
+      "wrong": "bite the lip",
+      "right": "bite one’s lip"
+    },
+    {
+      "tip": "lip 不是 mouth",
+      "text": "嘴是 mouth。",
+      "wrong": "lip 指整张嘴",
+      "right": "lip 只指嘴唇"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lip",
+        "嘴唇",
+        "bite one’s lip"
+      ],
+      [
+        "mouth",
+        "嘴",
+        "open your mouth"
+      ],
+      [
+        "tongue",
+        "舌头",
+        "stick out the tongue"
+      ],
+      [
+        "tooth",
+        "牙齿",
+        "brush your teeth"
+      ],
+      [
+        "cheek",
+        "脸颊",
+        "a red cheek"
+      ]
+    ],
+    "chant": "唇 lip，嘴 mouth，舌 tongue，牙 tooth。"
+  },
+  "fills": [
+    {
+      "sentence": "She bit her ___ to keep from laughing.",
+      "answer": "lip",
+      "hint": "嘴唇"
+    },
+    {
+      "sentence": "The wind dried my ___s in ten minutes.",
+      "answer": "lip",
+      "hint": "嘴唇"
+    },
+    {
+      "sentence": "He pressed his ___s together and said nothing.",
+      "answer": "lip",
+      "hint": "嘴唇"
+    },
+    {
+      "sentence": "A little ___ balm will stop them cracking.",
+      "answer": "lip",
+      "hint": "嘴唇"
+    },
+    {
+      "sentence": "Her name was on everyone’s ___s that week.",
+      "answer": "lip",
+      "hint": "嘴边"
+    }
+  ],
+  "review": [
+    "复述手指按唇的画面",
+    "常说复数 lips",
+    "bite one’s lip 咬唇",
+    "lip 是唇，不是嘴"
+  ],
+  "writeSample": "She bit her {{w}} to keep from laughing."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "ocean",
+  "ipaUK": "ˈəʊʃn",
+  "ipaUS": "ˈoʊʃn",
+  "pos": "n.",
+  "gloss": "海洋 · 大洋",
+  "skin": {
+    "name": "海洋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ocean < 希腊 okeanos（环绕大地的大水）",
+    "origin": "连着天的那片水",
+    "sense": "比海还大"
+  },
+  "scene": {
+    "main": "海面一直铺到天边，一只白帆船在上面小得像片纸——比海更大、几大洋连起来的那片水，就是它",
+    "sub": "ocean 比 sea 大",
+    "template": "ocean",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ocean",
+      "p": "/ˈəʊʃn/",
+      "m": "海洋"
+    },
+    {
+      "pos": "n.",
+      "w": "sea",
+      "p": "/siː/",
+      "m": "海"
+    },
+    {
+      "pos": "n.",
+      "w": "wave",
+      "p": "/weɪv/",
+      "m": "浪"
+    },
+    {
+      "pos": "n.",
+      "w": "coast",
+      "p": "/kəʊst/",
+      "m": "海岸"
+    },
+    {
+      "pos": "adj.",
+      "w": "marine",
+      "p": "/məˈriːn/",
+      "m": "海洋的"
+    },
+    {
+      "pos": "n.",
+      "w": "tide",
+      "p": "/taɪd/",
+      "m": "潮"
+    },
+    {
+      "pos": "n.",
+      "w": "island",
+      "p": "/ˈaɪlənd/",
+      "m": "岛"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the Pacific Ocean",
+      "meaning": "太平洋"
+    },
+    {
+      "pattern": "ocean waves",
+      "meaning": "海浪"
+    },
+    {
+      "pattern": "across the ocean",
+      "meaning": "横渡大洋"
+    },
+    {
+      "pattern": "an ocean of",
+      "meaning": "极多的"
+    },
+    {
+      "pattern": "an ocean current",
+      "meaning": "洋流"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "They sailed across the {{w}} in a small boat.",
+      "cn": "他们乘小船横渡大洋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was calm that morning.",
+      "cn": "那天早上洋面很平静。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Plastic waste is a danger to {{w}} life.",
+      "cn": "塑料垃圾威胁海洋生物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has an {{w}} of patience.",
+      "cn": "他有极大的耐心。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ocean 比 sea 大",
+      "text": "四大洋用 ocean。",
+      "wrong": "ocean 等于 sea",
+      "right": "sea 更泛"
+    },
+    {
+      "tip": "大洋名前加 the",
+      "text": "the Atlantic Ocean。",
+      "wrong": "Atlantic Ocean 无 the（也可）",
+      "right": "the Atlantic Ocean"
+    },
+    {
+      "tip": "ocean 也可引申为\"极多\"",
+      "text": "an ocean of。",
+      "wrong": "ocean 只指海",
+      "right": "也能引申"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ocean",
+        "海洋",
+        "the Pacific Ocean"
+      ],
+      [
+        "sea",
+        "海",
+        "the deep sea"
+      ],
+      [
+        "wave",
+        "浪",
+        "big waves"
+      ],
+      [
+        "coast",
+        "海岸",
+        "along the coast"
+      ],
+      [
+        "tide",
+        "潮",
+        "the rising tide"
+      ]
+    ],
+    "chant": "大洋 ocean，海 sea，浪 wave，海岸 coast。"
+  },
+  "fills": [
+    {
+      "sentence": "They sailed across the ___ in a small boat.",
+      "answer": "ocean",
+      "hint": "大洋"
+    },
+    {
+      "sentence": "The ___ was calm that morning.",
+      "answer": "ocean",
+      "hint": "洋面"
+    },
+    {
+      "sentence": "Plastic waste is a danger to ___ life.",
+      "answer": "ocean",
+      "hint": "海洋"
+    },
+    {
+      "sentence": "He has an ___ of patience.",
+      "answer": "ocean",
+      "hint": "极多"
+    },
+    {
+      "sentence": "The ___ covers most of the earth.",
+      "answer": "ocean",
+      "hint": "海洋"
+    }
+  ],
+  "review": [
+    "复述白帆船的画面",
+    "ocean 比 sea 大",
+    "名前加 the",
+    "an ocean of 极多"
+  ],
+  "writeSample": "They sailed across the {{w}} in a small boat."
+}

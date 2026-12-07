@@ -1,0 +1,210 @@
+{
+  "word": "ordinary",
+  "ipaUK": "ˈɔːdnri",
+  "ipaUS": "ˈɔːrdneri",
+  "pos": "adj.",
+  "gloss": "普通的 · 平常的",
+  "skin": {
+    "name": "普通的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "ordinary < 拉丁 ordinarius（按常规）",
+    "origin": "照常规那一档",
+    "sense": "扔人堆里不扎眼"
+  },
+  "scene": {
+    "main": "台面上一个纸箱、一篮水果、两只杯子，没什么特别——扔在人堆里不扎眼、天天见的，就说它",
+    "sub": "反义 extraordinary",
+    "template": "ordinary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "ordinary",
+      "p": "/ˈɔːdnri/",
+      "m": "普通的"
+    },
+    {
+      "pos": "adj.",
+      "w": "extraordinary",
+      "p": "/ɪkˈstrɔːdnri/",
+      "m": "非凡的"
+    },
+    {
+      "pos": "adj.",
+      "w": "common",
+      "p": "/ˈkɒmən/",
+      "m": "常见的"
+    },
+    {
+      "pos": "adj.",
+      "w": "usual",
+      "p": "/ˈjuːʒuəl/",
+      "m": "通常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "normal",
+      "p": "/ˈnɔːml/",
+      "m": "正常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "special",
+      "p": "/ˈspeʃl/",
+      "m": "特别的"
+    },
+    {
+      "pos": "adj.",
+      "w": "plain",
+      "p": "/pleɪn/",
+      "m": "朴素的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an ordinary day",
+      "meaning": "平常的一天"
+    },
+    {
+      "pattern": "ordinary people",
+      "meaning": "普通人"
+    },
+    {
+      "pattern": "out of the ordinary",
+      "meaning": "不寻常"
+    },
+    {
+      "pattern": "ordinary life",
+      "meaning": "日常生活"
+    },
+    {
+      "pattern": "nothing ordinary",
+      "meaning": "没什么特别"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It was just an {{w}} Tuesday, nothing special.",
+      "cn": "那只是个普通的周二。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} people do extraordinary things every day.",
+      "cn": "普通人每天都在做不平凡的事。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Nothing out of the {{w}} happened that night.",
+      "cn": "那晚没发生什么异常。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The food was plain but {{w}}.",
+      "cn": "吃的简单但平常。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ordinary 反义 extraordinary",
+      "text": "比 special 更贴。",
+      "wrong": "ordinary 反义 special",
+      "right": "extraordinary"
+    },
+    {
+      "tip": "\"不寻常\"是 out of the ordinary",
+      "text": "固定说法。",
+      "wrong": "out of ordinary",
+      "right": "out of the ordinary"
+    },
+    {
+      "tip": "比较级用 more ordinary",
+      "text": "不说 ordinarier。",
+      "wrong": "ordinarier",
+      "right": "more ordinary"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ordinary",
+        "普通的",
+        "an ordinary man"
+      ],
+      [
+        "common",
+        "常见的",
+        "a common mistake"
+      ],
+      [
+        "usual",
+        "通常的",
+        "as usual"
+      ],
+      [
+        "special",
+        "特别的",
+        "a special day"
+      ],
+      [
+        "extraordinary",
+        "非凡的",
+        "extraordinary courage"
+      ]
+    ],
+    "chant": "普通 ordinary，常见 common，通常 usual，特别 special。"
+  },
+  "fills": [
+    {
+      "sentence": "It was just an ___ Tuesday, nothing special.",
+      "answer": "ordinary",
+      "hint": "普通"
+    },
+    {
+      "sentence": "___ people do extraordinary things every day.",
+      "answer": "Ordinary",
+      "hint": "普通"
+    },
+    {
+      "sentence": "Nothing out of the ___ happened that night.",
+      "answer": "ordinary",
+      "hint": "寻常"
+    },
+    {
+      "sentence": "The food was plain but ___.",
+      "answer": "ordinary",
+      "hint": "平常"
+    },
+    {
+      "sentence": "He is an ___ man with a quiet life.",
+      "answer": "ordinary",
+      "hint": "普通"
+    }
+  ],
+  "review": [
+    "复述台面平常物件",
+    "反义 extraordinary",
+    "out of the ordinary",
+    "more ordinary"
+  ],
+  "writeSample": "It was just an {{w}} Tuesday, nothing special."
+}

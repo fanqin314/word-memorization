@@ -1,0 +1,210 @@
+{
+  "word": "memory",
+  "ipaUK": "ˈmeməri",
+  "ipaUS": "ˈmeməri",
+  "pos": "n.",
+  "gloss": "记忆 · 记性",
+  "skin": {
+    "name": "记忆",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "memory < 拉丁 memor（记得）",
+    "origin": "留在脑子里的东西",
+    "sense": "过去的事还能翻出来"
+  },
+  "scene": {
+    "main": "桌上摊着一堆彩色小块，她一块块试着往格子里摆——过去的事留在脑子里、还能翻出来的，就是它",
+    "sub": "in memory of 是纪念",
+    "template": "memory",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "memory",
+      "p": "/ˈmeməri/",
+      "m": "记忆；记性"
+    },
+    {
+      "pos": "v.",
+      "w": "memorize",
+      "p": "/ˈmeməraɪz/",
+      "m": "记住"
+    },
+    {
+      "pos": "adj.",
+      "w": "memorable",
+      "p": "/ˈmemərəbl/",
+      "m": "难忘的"
+    },
+    {
+      "pos": "v.",
+      "w": "remember",
+      "p": "/rɪˈmembə/",
+      "m": "记得"
+    },
+    {
+      "pos": "v.",
+      "w": "forget",
+      "p": "/fəˈɡet/",
+      "m": "忘记"
+    },
+    {
+      "pos": "v.",
+      "w": "recall",
+      "p": "/rɪˈkɔːl/",
+      "m": "回想"
+    },
+    {
+      "pos": "n.",
+      "w": "mind",
+      "p": "/maɪnd/",
+      "m": "头脑"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in memory of",
+      "meaning": "为纪念"
+    },
+    {
+      "pattern": "from memory",
+      "meaning": "凭记忆"
+    },
+    {
+      "pattern": "a good memory",
+      "meaning": "好记性"
+    },
+    {
+      "pattern": "short of memory",
+      "meaning": "记性差"
+    },
+    {
+      "pattern": "memory loss",
+      "meaning": "失忆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has a very good {{w}} for names.",
+      "cn": "她对名字记性很好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The statue was built in {{w}} of the soldiers.",
+      "cn": "这座雕像是为纪念士兵而建的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He recited the whole poem from {{w}}.",
+      "cn": "他凭记忆背下了整首诗。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "My {{w}} of that night is still clear.",
+      "cn": "我对那晚的记忆还很清晰。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "memory 是名词，memorize 是动词",
+      "text": "别混。",
+      "wrong": "I memory it.",
+      "right": "I memorize it."
+    },
+    {
+      "tip": "\"纪念\"用 in memory of",
+      "text": "不接 for。",
+      "wrong": "in memory for",
+      "right": "in memory of"
+    },
+    {
+      "tip": "\"凭记忆\"是 from memory",
+      "text": "不加 the。",
+      "wrong": "from the memory",
+      "right": "from memory"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "memory",
+        "记忆",
+        "a good memory"
+      ],
+      [
+        "memorize",
+        "记住",
+        "memorize the rules"
+      ],
+      [
+        "remember",
+        "记得",
+        "remember the name"
+      ],
+      [
+        "recall",
+        "回想",
+        "recall the day"
+      ],
+      [
+        "forget",
+        "忘记",
+        "forget the key"
+      ]
+    ],
+    "chant": "记忆 memory，记住 memorize，记得 remember，回想 recall。"
+  },
+  "fills": [
+    {
+      "sentence": "She has a very good ___ for names.",
+      "answer": "memory",
+      "hint": "记性"
+    },
+    {
+      "sentence": "The statue was built in ___ of the soldiers.",
+      "answer": "memory",
+      "hint": "纪念"
+    },
+    {
+      "sentence": "He recited the whole poem from ___.",
+      "answer": "memory",
+      "hint": "记忆"
+    },
+    {
+      "sentence": "My ___ of that night is still clear.",
+      "answer": "memory",
+      "hint": "记忆"
+    },
+    {
+      "sentence": "This song brings back a happy ___.",
+      "answer": "memory",
+      "hint": "回忆"
+    }
+  ],
+  "review": [
+    "复述摆积木块的画面",
+    "in memory of 纪念",
+    "from memory 凭记忆",
+    "memorize 是动词"
+  ],
+  "writeSample": "She has a very good {{w}} for names."
+}

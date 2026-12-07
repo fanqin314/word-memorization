@@ -1,0 +1,210 @@
+{
+  "word": "musician",
+  "ipaUK": "mjuˈzɪʃn",
+  "ipaUS": "mjuˈzɪʃn",
+  "pos": "n.",
+  "gloss": "音乐家 · 乐手",
+  "skin": {
+    "name": "音乐家",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "musician < music（音乐）+ -ian（人）",
+    "origin": "摆弄乐器的那个人",
+    "sense": "靠这个吃饭"
+  },
+  "scene": {
+    "main": "台上她一个人拉琴，台下黑压压坐着一片，谁都不出声——靠摆弄乐器吃饭的那位，就是它",
+    "sub": "-ian 表人，跟 music 同源",
+    "template": "musician",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "musician",
+      "p": "/mjuˈzɪʃn/",
+      "m": "音乐家"
+    },
+    {
+      "pos": "n.",
+      "w": "music",
+      "p": "/ˈmjuːzɪk/",
+      "m": "音乐"
+    },
+    {
+      "pos": "adj.",
+      "w": "musical",
+      "p": "/ˈmjuːzɪkl/",
+      "m": "音乐的"
+    },
+    {
+      "pos": "n.",
+      "w": "singer",
+      "p": "/ˈsɪŋə/",
+      "m": "歌手"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "演奏者"
+    },
+    {
+      "pos": "n.",
+      "w": "band",
+      "p": "/bænd/",
+      "m": "乐队"
+    },
+    {
+      "pos": "v.",
+      "w": "perform",
+      "p": "/pəˈfɔːm/",
+      "m": "演出"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a street musician",
+      "meaning": "街头艺人"
+    },
+    {
+      "pattern": "a jazz musician",
+      "meaning": "爵士乐手"
+    },
+    {
+      "pattern": "a talented musician",
+      "meaning": "有才华的乐手"
+    },
+    {
+      "pattern": "the musicians played",
+      "meaning": "乐手们演奏"
+    },
+    {
+      "pattern": "a folk musician",
+      "meaning": "民谣乐手"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} played for three hours without a break.",
+      "cn": "这位乐手连演了三个小时没歇。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wants to be a {{w}} when she grows up.",
+      "cn": "她长大后想当音乐家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Street {{w}}s often play near the station.",
+      "cn": "街头艺人常在车站附近演奏。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The band has four {{w}}s and a singer.",
+      "cn": "这个乐队有四名乐手和一名主唱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "musician 是\"人\"",
+      "text": "music 是\"音乐\"。",
+      "wrong": "musician 表音乐",
+      "right": "music 表人"
+    },
+    {
+      "tip": "加 -ian 表人",
+      "text": "不是 musicer。",
+      "wrong": "musicer",
+      "right": "musician"
+    },
+    {
+      "tip": "singer 是歌手",
+      "text": "不一定演奏乐器。",
+      "wrong": "singer 等于 musician",
+      "right": "两者不同"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "musician",
+        "音乐家",
+        "a street musician"
+      ],
+      [
+        "music",
+        "音乐",
+        "a piece of music"
+      ],
+      [
+        "singer",
+        "歌手",
+        "a pop singer"
+      ],
+      [
+        "player",
+        "演奏者",
+        "a piano player"
+      ],
+      [
+        "band",
+        "乐队",
+        "a rock band"
+      ]
+    ],
+    "chant": "音乐家 musician，音乐 music，歌手 singer，乐队 band。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ played for three hours without a break.",
+      "answer": "musician",
+      "hint": "乐手"
+    },
+    {
+      "sentence": "She wants to be a ___ when she grows up.",
+      "answer": "musician",
+      "hint": "音乐家"
+    },
+    {
+      "sentence": "Street ___s often play near the station.",
+      "answer": "musician",
+      "hint": "艺人"
+    },
+    {
+      "sentence": "The band has four ___s and a singer.",
+      "answer": "musician",
+      "hint": "乐手"
+    },
+    {
+      "sentence": "He is a fine ___ who plays three instruments.",
+      "answer": "musician",
+      "hint": "乐手"
+    }
+  ],
+  "review": [
+    "复述台上拉琴的画面",
+    "-ian 表人",
+    "不等于 singer",
+    "复数 musicians"
+  ],
+  "writeSample": "The {{w}} played for three hours without a break."
+}

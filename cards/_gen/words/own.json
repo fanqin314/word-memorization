@@ -1,0 +1,210 @@
+{
+  "word": "own",
+  "ipaUK": "əʊn",
+  "ipaUS": "oʊn",
+  "pos": "adj. · v.",
+  "gloss": "自己的 · 拥有",
+  "skin": {
+    "name": "自己的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "own < 古英语 agen（自己的）",
+    "origin": "归到自己名下",
+    "sense": "别人动不得"
+  },
+  "scene": {
+    "main": "孩子站在那间房门口，里头的小床、圆地毯、玩具全是他的——归到自己名下、别人动不得的，就是它",
+    "sub": "on one’s own 是独自",
+    "template": "own",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "own",
+      "p": "/əʊn/",
+      "m": "自己的"
+    },
+    {
+      "pos": "v.",
+      "w": "own",
+      "p": "/əʊn/",
+      "m": "拥有"
+    },
+    {
+      "pos": "n.",
+      "w": "owner",
+      "p": "/ˈəʊnə/",
+      "m": "主人"
+    },
+    {
+      "pos": "n.",
+      "w": "ownership",
+      "p": "/ˈəʊnəʃɪp/",
+      "m": "所有权"
+    },
+    {
+      "pos": "v.",
+      "w": "possess",
+      "p": "/pəˈzes/",
+      "m": "拥有"
+    },
+    {
+      "pos": "v.",
+      "w": "belong",
+      "p": "/bɪˈlɒŋ/",
+      "m": "属于"
+    },
+    {
+      "pos": "adj.",
+      "w": "personal",
+      "p": "/ˈpɜːsənl/",
+      "m": "个人的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "on one’s own",
+      "meaning": "独自"
+    },
+    {
+      "pattern": "of one’s own",
+      "meaning": "自己的"
+    },
+    {
+      "pattern": "own a car",
+      "meaning": "有辆车"
+    },
+    {
+      "pattern": "with one’s own eyes",
+      "meaning": "亲眼"
+    },
+    {
+      "pattern": "my own room",
+      "meaning": "我自己的房间"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has her {{w}} room on the second floor.",
+      "cn": "她在二楼有自己的房间。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s two small shops in town.",
+      "cn": "他在镇上拥有两家小店。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I saw it with my {{w}} eyes.",
+      "cn": "我亲眼看见的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He lives on his {{w}} now.",
+      "cn": "他现在一个人住。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "own 作形容词前要加物主代词",
+      "text": "my own room。",
+      "wrong": "the own room",
+      "right": "my own room"
+    },
+    {
+      "tip": "on one’s own 是\"独自\"",
+      "text": "of one’s own 是\"自己的\"。",
+      "wrong": "两者混用",
+      "right": "两者不同"
+    },
+    {
+      "tip": "own 作动词不用进行时",
+      "text": "I own a bike。",
+      "wrong": "I am owning",
+      "right": "I own"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "own",
+        "自己的",
+        "my own room"
+      ],
+      [
+        "owner",
+        "主人",
+        "the car owner"
+      ],
+      [
+        "possess",
+        "拥有",
+        "possess a licence"
+      ],
+      [
+        "belong",
+        "属于",
+        "it belongs to me"
+      ],
+      [
+        "personal",
+        "个人的",
+        "personal things"
+      ]
+    ],
+    "chant": "自己的 own，主人 owner，拥有 possess，属于 belong。"
+  },
+  "fills": [
+    {
+      "sentence": "She has her ___ room on the second floor.",
+      "answer": "own",
+      "hint": "自己的"
+    },
+    {
+      "sentence": "He ___s two small shops in town.",
+      "answer": "own",
+      "hint": "拥有"
+    },
+    {
+      "sentence": "I saw it with my ___ eyes.",
+      "answer": "own",
+      "hint": "自己的"
+    },
+    {
+      "sentence": "He lives on his ___ now.",
+      "answer": "own",
+      "hint": "独自"
+    },
+    {
+      "sentence": "The boy has a desk of his ___.",
+      "answer": "own",
+      "hint": "自己的"
+    }
+  ],
+  "review": [
+    "复述孩子站房门口的画面",
+    "物主代词 + own",
+    "on one’s own 独自",
+    "不作进行时"
+  ],
+  "writeSample": "She has her {{w}} room on the second floor."
+}

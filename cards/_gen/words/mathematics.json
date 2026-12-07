@@ -1,0 +1,210 @@
+{
+  "word": "mathematics",
+  "ipaUK": "ˌmæθəˈmætɪks",
+  "ipaUS": "ˌmæθəˈmætɪks",
+  "pos": "n.",
+  "gloss": "数学",
+  "skin": {
+    "name": "数学",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "mathematics < 希腊 mathema（学问）",
+    "origin": "要学的那门学问",
+    "sense": "跟数、形、算打交道"
+  },
+  "scene": {
+    "main": "她握着圆规在纸上画圆，桌上摊着三角尺和一小堆彩色珠子——跟数、形、算打交道的那门学问，就是它",
+    "sub": "口语缩成 maths 或 math",
+    "template": "mathematics",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "mathematics",
+      "p": "/ˌmæθəˈmætɪks/",
+      "m": "数学"
+    },
+    {
+      "pos": "n.",
+      "w": "maths",
+      "p": "/mæθs/",
+      "m": "数学（英口语）"
+    },
+    {
+      "pos": "n.",
+      "w": "math",
+      "p": "/mæθ/",
+      "m": "数学（美口语）"
+    },
+    {
+      "pos": "adj.",
+      "w": "mathematical",
+      "p": "/ˌmæθəˈmætɪkl/",
+      "m": "数学的"
+    },
+    {
+      "pos": "n.",
+      "w": "mathematician",
+      "p": "/ˌmæθəməˈtɪʃn/",
+      "m": "数学家"
+    },
+    {
+      "pos": "n.",
+      "w": "arithmetic",
+      "p": "/əˈrɪθmətɪk/",
+      "m": "算术"
+    },
+    {
+      "pos": "n.",
+      "w": "geometry",
+      "p": "/dʒiˈɒmətri/",
+      "m": "几何"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "applied mathematics",
+      "meaning": "应用数学"
+    },
+    {
+      "pattern": "a mathematics teacher",
+      "meaning": "数学老师"
+    },
+    {
+      "pattern": "study mathematics",
+      "meaning": "学数学"
+    },
+    {
+      "pattern": "a mathematics exam",
+      "meaning": "数学考试"
+    },
+    {
+      "pattern": "pure mathematics",
+      "meaning": "纯数学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She teaches {{w}} at a middle school.",
+      "cn": "她在一所中学教数学。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is good at {{w}} but weak in English.",
+      "cn": "他数学好，英语弱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Applied {{w}} is used to solve real problems.",
+      "cn": "应用数学用来解决实际问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} paper was harder than last year.",
+      "cn": "今年的数学卷比去年难。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "mathematics 形式是复数",
+      "text": "但谓语用单数。",
+      "wrong": "Mathematics are hard.",
+      "right": "Mathematics is hard."
+    },
+    {
+      "tip": "口语缩成 maths 或 math",
+      "text": "正式文书用全称。",
+      "wrong": "mathematic",
+      "right": "mathematics"
+    },
+    {
+      "tip": "学科名前不加 the",
+      "text": "study mathematics。",
+      "wrong": "study the mathematics",
+      "right": "study mathematics"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "mathematics",
+        "数学",
+        "applied mathematics"
+      ],
+      [
+        "maths",
+        "数学（英口语）",
+        "maths class"
+      ],
+      [
+        "arithmetic",
+        "算术",
+        "mental arithmetic"
+      ],
+      [
+        "algebra",
+        "代数",
+        "linear algebra"
+      ],
+      [
+        "geometry",
+        "几何",
+        "plane geometry"
+      ]
+    ],
+    "chant": "数学 mathematics，口语 maths，算术 arithmetic，代数是 algebra。"
+  },
+  "fills": [
+    {
+      "sentence": "She teaches ___ at a middle school.",
+      "answer": "mathematics",
+      "hint": "数学"
+    },
+    {
+      "sentence": "He is good at ___ but weak in English.",
+      "answer": "mathematics",
+      "hint": "数学"
+    },
+    {
+      "sentence": "Applied ___ is used to solve real problems.",
+      "answer": "mathematics",
+      "hint": "数学"
+    },
+    {
+      "sentence": "The ___ paper was harder than last year.",
+      "answer": "mathematics",
+      "hint": "数学"
+    },
+    {
+      "sentence": "He studies ___ at university.",
+      "answer": "mathematics",
+      "hint": "数学"
+    }
+  ],
+  "review": [
+    "复述圆规画图的画面",
+    "形式复数，谓语单数",
+    "口语 maths / math",
+    "学科前不加 the"
+  ],
+  "writeSample": "She teaches {{w}} at a middle school."
+}

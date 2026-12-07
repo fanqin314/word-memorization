@@ -1,0 +1,210 @@
+{
+  "word": "moon",
+  "ipaUK": "muːn",
+  "ipaUS": "muːn",
+  "pos": "n.",
+  "gloss": "月亮 · 月球",
+  "skin": {
+    "name": "月亮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "moon < 古英语 mona（月）",
+    "origin": "夜里那轮亮的",
+    "sense": "绕地球转的那颗"
+  },
+  "scene": {
+    "main": "深蓝夜空里挂着一轮圆满的月亮，湖面又把它照了一份——夜里天上最亮、绕地球转的那颗，就是它",
+    "sub": "earth, sun, moon 一起记",
+    "template": "moon",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "moon",
+      "p": "/muːn/",
+      "m": "月亮"
+    },
+    {
+      "pos": "n.",
+      "w": "moonlight",
+      "p": "/ˈmuːnlaɪt/",
+      "m": "月光"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    },
+    {
+      "pos": "n.",
+      "w": "star",
+      "p": "/stɑː/",
+      "m": "星星"
+    },
+    {
+      "pos": "n.",
+      "w": "earth",
+      "p": "/ɜːθ/",
+      "m": "地球"
+    },
+    {
+      "pos": "adj.",
+      "w": "lunar",
+      "p": "/ˈluːnə/",
+      "m": "月球的"
+    },
+    {
+      "pos": "n.",
+      "w": "planet",
+      "p": "/ˈplænɪt/",
+      "m": "行星"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the full moon",
+      "meaning": "满月"
+    },
+    {
+      "pattern": "moonlight",
+      "meaning": "月光"
+    },
+    {
+      "pattern": "a moon landing",
+      "meaning": "登月"
+    },
+    {
+      "pattern": "once in a blue moon",
+      "meaning": "极难得"
+    },
+    {
+      "pattern": "the moon rises",
+      "meaning": "月亮升起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} was full and bright last night.",
+      "cn": "昨晚月亮又圆又亮。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked home by {{w}}light.",
+      "cn": "他们借着月光走回家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} landing was a great achievement.",
+      "cn": "登月是一项伟大成就。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He only calls once in a blue {{w}}.",
+      "cn": "他难得才打一次电话。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "moon 前加 the",
+      "text": "the moon。",
+      "wrong": "moon 单独用",
+      "right": "the moon"
+    },
+    {
+      "tip": "earth, sun, moon 都加 the",
+      "text": "三件套一起记。",
+      "wrong": "Moon 大写才算对",
+      "right": "都加 the"
+    },
+    {
+      "tip": "\"月光\"是一个词 moonlight",
+      "text": "不分开写。",
+      "wrong": "moon light",
+      "right": "moonlight"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "moon",
+        "月亮",
+        "the full moon"
+      ],
+      [
+        "sun",
+        "太阳",
+        "the rising sun"
+      ],
+      [
+        "star",
+        "星星",
+        "a bright star"
+      ],
+      [
+        "earth",
+        "地球",
+        "the earth"
+      ],
+      [
+        "planet",
+        "行星",
+        "a distant planet"
+      ]
+    ],
+    "chant": "月亮 moon，太阳 sun，星星 star，地球 earth。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ was full and bright last night.",
+      "answer": "moon",
+      "hint": "月亮"
+    },
+    {
+      "sentence": "They walked home by ___light.",
+      "answer": "moon",
+      "hint": "月光"
+    },
+    {
+      "sentence": "A ___ landing was a great achievement.",
+      "answer": "moon",
+      "hint": "月球"
+    },
+    {
+      "sentence": "He only calls once in a blue ___.",
+      "answer": "moon",
+      "hint": "月亮"
+    },
+    {
+      "sentence": "The ___ rose slowly above the lake.",
+      "answer": "moon",
+      "hint": "月亮"
+    }
+  ],
+  "review": [
+    "复述湖面倒映月亮的画面",
+    "moon 前加 the",
+    "moonlight 一个词",
+    "once in a blue moon"
+  ],
+  "writeSample": "The {{w}} was full and bright last night."
+}

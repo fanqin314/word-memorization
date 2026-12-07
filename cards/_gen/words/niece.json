@@ -1,0 +1,210 @@
+{
+  "word": "niece",
+  "ipaUK": "niːs",
+  "ipaUS": "niːs",
+  "pos": "n.",
+  "gloss": "侄女 · 外甥女",
+  "skin": {
+    "name": "侄女 · 外甥女",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "niece < 拉丁 neptis（孙女、侄女）",
+    "origin": "兄弟姐妹家的女孩",
+    "sense": "隔着辈的女亲"
+  },
+  "scene": {
+    "main": "她把穿蓝裙的小女孩一把举起来，旁边站着的人都在笑——兄弟姐妹家里的那个女孩，就是它",
+    "sub": "配 nephew，一女一男",
+    "template": "niece",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "niece",
+      "p": "/niːs/",
+      "m": "侄女；外甥女"
+    },
+    {
+      "pos": "n.",
+      "w": "nephew",
+      "p": "/ˈnefjuː/",
+      "m": "侄子；外甥"
+    },
+    {
+      "pos": "n.",
+      "w": "uncle",
+      "p": "/ˈʌŋkl/",
+      "m": "叔叔；舅舅"
+    },
+    {
+      "pos": "n.",
+      "w": "aunt",
+      "p": "/ɑːnt/",
+      "m": "姑姨；舅妈"
+    },
+    {
+      "pos": "n.",
+      "w": "cousin",
+      "p": "/ˈkʌzn/",
+      "m": "表亲"
+    },
+    {
+      "pos": "n.",
+      "w": "relative",
+      "p": "/ˈrelətɪv/",
+      "m": "亲戚"
+    },
+    {
+      "pos": "n.",
+      "w": "daughter",
+      "p": "/ˈdɔːtə/",
+      "m": "女儿"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "my niece",
+      "meaning": "我侄女"
+    },
+    {
+      "pattern": "a niece of mine",
+      "meaning": "我的一位侄女"
+    },
+    {
+      "pattern": "nephew and niece",
+      "meaning": "侄甥"
+    },
+    {
+      "pattern": "a young niece",
+      "meaning": "小侄女"
+    },
+    {
+      "pattern": "his little niece",
+      "meaning": "他的小侄女"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "My {{w}} is learning to swim this summer.",
+      "cn": "我侄女今年夏天在学游泳。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She bought a doll for her {{w}}.",
+      "cn": "她给侄女买了个娃娃。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He has one {{w}} and two nephews.",
+      "cn": "他有一个侄女两个侄子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The girl in the blue dress is my {{w}}.",
+      "cn": "穿蓝裙的女孩是我外甥女。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "niece 是女，nephew 是男",
+      "text": "别混。",
+      "wrong": "niece 表侄子",
+      "right": "nephew"
+    },
+    {
+      "tip": "读音是 /niːs/",
+      "text": "不按拼写读。",
+      "wrong": "读成 /naɪs/",
+      "right": "读 /niːs/"
+    },
+    {
+      "tip": "中文\"侄女/外甥女\"都译 niece",
+      "text": "英文不区分。",
+      "wrong": "niece 只表侄女",
+      "right": "两种都算"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "niece",
+        "侄女；外甥女",
+        "my little niece"
+      ],
+      [
+        "nephew",
+        "侄子；外甥",
+        "my young nephew"
+      ],
+      [
+        "uncle",
+        "叔伯",
+        "my uncle"
+      ],
+      [
+        "aunt",
+        "姑姨",
+        "my aunt"
+      ],
+      [
+        "cousin",
+        "表亲",
+        "a cousin of mine"
+      ]
+    ],
+    "chant": "侄女外甥女 niece，侄子外甥 nephew，姑姨 aunt。"
+  },
+  "fills": [
+    {
+      "sentence": "My ___ is learning to swim this summer.",
+      "answer": "niece",
+      "hint": "侄女"
+    },
+    {
+      "sentence": "She bought a doll for her ___.",
+      "answer": "niece",
+      "hint": "侄女"
+    },
+    {
+      "sentence": "He has one ___ and two nephews.",
+      "answer": "niece",
+      "hint": "侄女"
+    },
+    {
+      "sentence": "The girl in the blue dress is my ___.",
+      "answer": "niece",
+      "hint": "外甥女"
+    },
+    {
+      "sentence": "Her ___ stays with them every summer.",
+      "answer": "niece",
+      "hint": "侄女"
+    }
+  ],
+  "review": [
+    "复述举小女孩的画面",
+    "女 niece 男 nephew",
+    "读 /niːs/",
+    "中文两种都译 niece"
+  ],
+  "writeSample": "My {{w}} is learning to swim this summer."
+}

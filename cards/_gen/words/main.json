@@ -1,0 +1,210 @@
+{
+  "word": "main",
+  "ipaUK": "meɪn",
+  "ipaUS": "meɪn",
+  "pos": "adj.",
+  "gloss": "主要的 · 首要的",
+  "skin": {
+    "name": "主要的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "main < 古英语 mægen（力量）",
+    "origin": "最有力那一条",
+    "sense": "最大最当道"
+  },
+  "scene": {
+    "main": "人流全往那道大拱门里走，旁边的侧门空着——最大最当道、别的都通到它这儿的，就是它",
+    "sub": "main 前一般加 the",
+    "template": "main",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "main",
+      "p": "/meɪn/",
+      "m": "主要的"
+    },
+    {
+      "pos": "adv.",
+      "w": "mainly",
+      "p": "/ˈmeɪnli/",
+      "m": "主要地"
+    },
+    {
+      "pos": "adj.",
+      "w": "major",
+      "p": "/ˈmeɪdʒə/",
+      "m": "重大的"
+    },
+    {
+      "pos": "adj.",
+      "w": "chief",
+      "p": "/tʃiːf/",
+      "m": "首要的"
+    },
+    {
+      "pos": "adj.",
+      "w": "primary",
+      "p": "/ˈpraɪməri/",
+      "m": "最初的"
+    },
+    {
+      "pos": "adj.",
+      "w": "minor",
+      "p": "/ˈmaɪnə/",
+      "m": "次要的"
+    },
+    {
+      "pos": "n.",
+      "w": "reason",
+      "p": "/ˈriːzn/",
+      "m": "原因"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "the main road",
+      "meaning": "主路"
+    },
+    {
+      "pattern": "the main idea",
+      "meaning": "主要意思"
+    },
+    {
+      "pattern": "the main course",
+      "meaning": "主菜"
+    },
+    {
+      "pattern": "in the main",
+      "meaning": "大体上"
+    },
+    {
+      "pattern": "the main reason",
+      "meaning": "主要原因"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} road through the village is always busy.",
+      "cn": "穿过村子的主路总是很堵。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Please write down the {{w}} idea of each paragraph.",
+      "cn": "请写下每段的主要意思。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} reason for the delay was the weather.",
+      "cn": "延误的主要原因是天气。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had soup, then the {{w}} course.",
+      "cn": "我们先喝汤，然后是主菜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "main 前一般加 the",
+      "text": "the main road。",
+      "wrong": "main road 单独用",
+      "right": "the main road"
+    },
+    {
+      "tip": "mainly 是\"主要地\"",
+      "text": "不是 main 的复数。",
+      "wrong": "main 作副词",
+      "right": "mainly"
+    },
+    {
+      "tip": "main 没有比较级",
+      "text": "不说 mainer。",
+      "wrong": "more main",
+      "right": "the main one"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "main",
+        "主要的",
+        "the main road"
+      ],
+      [
+        "mainly",
+        "主要地",
+        "mainly because"
+      ],
+      [
+        "major",
+        "重大的",
+        "a major change"
+      ],
+      [
+        "chief",
+        "首要的",
+        "the chief reason"
+      ],
+      [
+        "minor",
+        "次要的",
+        "a minor problem"
+      ]
+    ],
+    "chant": "主要的是 main，主要地 mainly，重大的 major，次要的 minor。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ road through the village is always busy.",
+      "answer": "main",
+      "hint": "主"
+    },
+    {
+      "sentence": "Please write down the ___ idea of each paragraph.",
+      "answer": "main",
+      "hint": "主要"
+    },
+    {
+      "sentence": "The ___ reason for the delay was the weather.",
+      "answer": "main",
+      "hint": "主要"
+    },
+    {
+      "sentence": "We had soup, then the ___ course.",
+      "answer": "main",
+      "hint": "主"
+    },
+    {
+      "sentence": "The ___ entrance is round the corner.",
+      "answer": "main",
+      "hint": "主"
+    }
+  ],
+  "review": [
+    "复述人流进拱门的画面",
+    "the main road 要 the",
+    "mainly 是副词",
+    "没有比较级"
+  ],
+  "writeSample": "The {{w}} road through the village is always busy."
+}

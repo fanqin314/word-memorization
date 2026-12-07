@@ -1,0 +1,210 @@
+{
+  "word": "lazy",
+  "ipaUK": "ˈleɪzi",
+  "ipaUS": "ˈleɪzi",
+  "pos": "adj.",
+  "gloss": "懒惰的 · 慵懒的",
+  "skin": {
+    "name": "懒的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "lazy < 低地德语 lasich（松垮）",
+    "origin": "身子松下来不想动",
+    "sense": "该动却一点不想动"
+  },
+  "scene": {
+    "main": "整个人摊在沙发上，腿一伸，散了一地的东西也不起身——该动却一点不想动的，就说他这样",
+    "sub": "说人懒，带贬义",
+    "template": "lazy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "lazy",
+      "p": "/ˈleɪzi/",
+      "m": "懒的"
+    },
+    {
+      "pos": "adv.",
+      "w": "lazily",
+      "p": "/ˈleɪzɪli/",
+      "m": "懒洋洋地"
+    },
+    {
+      "pos": "n.",
+      "w": "laziness",
+      "p": "/ˈleɪzinəs/",
+      "m": "懒惰"
+    },
+    {
+      "pos": "adj.",
+      "w": "idle",
+      "p": "/ˈaɪdl/",
+      "m": "闲着的"
+    },
+    {
+      "pos": "adj.",
+      "w": "diligent",
+      "p": "/ˈdɪlɪdʒənt/",
+      "m": "勤快的"
+    },
+    {
+      "pos": "adj.",
+      "w": "hardworking",
+      "p": "/ˌhɑːdˈwɜːkɪŋ/",
+      "m": "努力的"
+    },
+    {
+      "pos": "adj.",
+      "w": "relaxed",
+      "p": "/rɪˈlækst/",
+      "m": "放松的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a lazy afternoon",
+      "meaning": "慵懒的下午"
+    },
+    {
+      "pattern": "lazy about",
+      "meaning": "在…上偷懒"
+    },
+    {
+      "pattern": "too lazy to",
+      "meaning": "懒得去"
+    },
+    {
+      "pattern": "a lazy student",
+      "meaning": "懒惰的学生"
+    },
+    {
+      "pattern": "lazy summer days",
+      "meaning": "慵懒的夏日"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is too {{w}} to cook and orders food every night.",
+      "cn": "他懒得做饭，每晚点外卖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We spent a {{w}} afternoon by the river.",
+      "cn": "我们在河边过了一个懒散的下午。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not be {{w}} about your homework.",
+      "cn": "别在作业上偷懒。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} afternoon is the best part of a holiday.",
+      "cn": "慵懒的下午是假期里最好的部分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lazy 指人，不指物",
+      "text": "说东西省事用 easy。",
+      "wrong": "a lazy chair 表省事的椅子",
+      "right": "an easy chair 表安乐椅"
+    },
+    {
+      "tip": "too lazy to do",
+      "text": "to 后接动词原形。",
+      "wrong": "too lazy to doing",
+      "right": "too lazy to do"
+    },
+    {
+      "tip": "lazy 是贬义",
+      "text": "夸人悠闲用 relaxed。",
+      "wrong": "relaxed 表懒",
+      "right": "relaxed 是褒义"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lazy",
+        "懒惰（贬义）",
+        "a lazy boy"
+      ],
+      [
+        "idle",
+        "闲着的",
+        "idle machines"
+      ],
+      [
+        "relaxed",
+        "放松的",
+        "a relaxed evening"
+      ],
+      [
+        "slow",
+        "慢的",
+        "a slow walker"
+      ],
+      [
+        "diligent",
+        "勤快的",
+        "a diligent student"
+      ]
+    ],
+    "chant": "贬义说 lazy，中性说 idle，褒义说 relaxed。"
+  },
+  "fills": [
+    {
+      "sentence": "He is too ___ to cook and orders food every night.",
+      "answer": "lazy",
+      "hint": "懒"
+    },
+    {
+      "sentence": "We spent a ___ afternoon by the river.",
+      "answer": "lazy",
+      "hint": "慵懒"
+    },
+    {
+      "sentence": "Do not be ___ about your homework.",
+      "answer": "lazy",
+      "hint": "偷懒"
+    },
+    {
+      "sentence": "A ___ afternoon is the best part of a holiday.",
+      "answer": "lazy",
+      "hint": "慵懒"
+    },
+    {
+      "sentence": "He felt ___ and stayed in bed all morning.",
+      "answer": "lazy",
+      "hint": "懒散"
+    }
+  ],
+  "review": [
+    "复述瘫在沙发上的画面",
+    "lazy 指人，带贬义",
+    "too lazy to do",
+    "副词是 lazily"
+  ],
+  "writeSample": "He is too {{w}} to cook and orders food every night."
+}

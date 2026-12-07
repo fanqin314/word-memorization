@@ -1,0 +1,210 @@
+{
+  "word": "kilometer",
+  "ipaUK": "ˈkɪləmiːtə",
+  "ipaUS": "kɪˈlɑːmɪtər",
+  "pos": "n.",
+  "gloss": "公里 · 千米",
+  "skin": {
+    "name": "公里",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "kilometer < kilo-（千）+ meter（米）",
+    "origin": "一千米",
+    "sense": "一整段长路才够一格"
+  },
+  "scene": {
+    "main": "一条笔直的公路从脚下一直插到天边，路上的人和车小成一点——这么长的一大段，才够一公里",
+    "sub": "一千米，走起来十几分钟",
+    "template": "kilometer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "kilometer",
+      "p": "/ˈkɪləmiːtə/",
+      "m": "公里"
+    },
+    {
+      "pos": "n.",
+      "w": "meter",
+      "p": "/ˈmiːtə/",
+      "m": "米"
+    },
+    {
+      "pos": "n.",
+      "w": "centimeter",
+      "p": "/ˈsentɪmiːtə/",
+      "m": "厘米"
+    },
+    {
+      "pos": "n.",
+      "w": "mile",
+      "p": "/maɪl/",
+      "m": "英里"
+    },
+    {
+      "pos": "n.",
+      "w": "distance",
+      "p": "/ˈdɪstəns/",
+      "m": "距离"
+    },
+    {
+      "pos": "n.",
+      "w": "length",
+      "p": "/leŋθ/",
+      "m": "长度"
+    },
+    {
+      "pos": "n.",
+      "w": "speed",
+      "p": "/spiːd/",
+      "m": "速度"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a few kilometers",
+      "meaning": "几公里"
+    },
+    {
+      "pattern": "square kilometers",
+      "meaning": "平方公里"
+    },
+    {
+      "pattern": "kilometers per hour",
+      "meaning": "每小时公里"
+    },
+    {
+      "pattern": "walk two kilometers",
+      "meaning": "走两公里"
+    },
+    {
+      "pattern": "a kilometer away",
+      "meaning": "一公里外"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The village is three {{w}}s from the town.",
+      "cn": "村子离镇上三公里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He runs five {{w}}s every morning before work.",
+      "cn": "他每天上班前跑五公里。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The speed limit here is eighty {{w}}s per hour.",
+      "cn": "这里限速每小时八十公里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The forest covers forty square {{w}}s.",
+      "cn": "这片森林占地四十平方公里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "美式拼 kilometer，英式拼 kilometre",
+      "text": "意思完全一样。",
+      "wrong": "英式里写 kilometer",
+      "right": "kilometre"
+    },
+    {
+      "tip": "缩写 km 后面不加点",
+      "text": "写 5 km。",
+      "wrong": "5 km. 带点",
+      "right": "5 km"
+    },
+    {
+      "tip": "\"每小时\"用 per hour",
+      "text": "不用 in hour。",
+      "wrong": "kilometers in hour",
+      "right": "kilometers per hour"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "kilometer",
+        "公里",
+        "ten kilometers"
+      ],
+      [
+        "meter",
+        "米",
+        "two meters"
+      ],
+      [
+        "mile",
+        "英里",
+        "a mile away"
+      ],
+      [
+        "centimeter",
+        "厘米",
+        "ten centimeters"
+      ],
+      [
+        "distance",
+        "距离",
+        "a long distance"
+      ]
+    ],
+    "chant": "公里 kilometer，米 meter，厘米 centimeter，英里 mile。"
+  },
+  "fills": [
+    {
+      "sentence": "The village is three ___s from the town.",
+      "answer": "kilometer",
+      "hint": "公里"
+    },
+    {
+      "sentence": "He runs five ___s every morning before work.",
+      "answer": "kilometer",
+      "hint": "公里"
+    },
+    {
+      "sentence": "The speed limit here is eighty ___s per hour.",
+      "answer": "kilometer",
+      "hint": "公里"
+    },
+    {
+      "sentence": "The forest covers forty square ___s.",
+      "answer": "kilometer",
+      "hint": "平方公里"
+    },
+    {
+      "sentence": "The lake is two ___s wide at this point.",
+      "answer": "kilometer",
+      "hint": "公里"
+    }
+  ],
+  "review": [
+    "复述公路插到天边的画面",
+    "kilo=千，meter=米",
+    "缩写 km 不带点",
+    "区分 mile 英里"
+  ],
+  "writeSample": "The village is three {{w}}s from the town."
+}

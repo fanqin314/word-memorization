@@ -1,0 +1,210 @@
+{
+  "word": "lend",
+  "ipaUK": "lend",
+  "ipaUS": "lend",
+  "pos": "v.",
+  "gloss": "借出 · 借给",
+  "skin": {
+    "name": "借出",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "lend < 古英语 lænan（贷出）",
+    "origin": "把自己的先给出去",
+    "sense": "给出去用一阵，还要还"
+  },
+  "scene": {
+    "main": "院子边她把手里那件工具往前一递，对面的人伸手接过去——把自己的先给别人用一阵，就是它",
+    "sub": "借出去 lend，借进来 borrow",
+    "template": "lend",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "lend",
+      "p": "/lend/",
+      "m": "借出"
+    },
+    {
+      "pos": "v.",
+      "w": "borrow",
+      "p": "/ˈbɒrəʊ/",
+      "m": "借入"
+    },
+    {
+      "pos": "n.",
+      "w": "loan",
+      "p": "/ləʊn/",
+      "m": "贷款"
+    },
+    {
+      "pos": "v.",
+      "w": "loan",
+      "p": "/ləʊn/",
+      "m": "出借"
+    },
+    {
+      "pos": "v.",
+      "w": "give",
+      "p": "/ɡɪv/",
+      "m": "给"
+    },
+    {
+      "pos": "n.",
+      "w": "lender",
+      "p": "/ˈlendə/",
+      "m": "出借人"
+    },
+    {
+      "pos": "n.",
+      "w": "borrower",
+      "p": "/ˈbɒrəʊə/",
+      "m": "借款人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "lend somebody something",
+      "meaning": "借给某人某物"
+    },
+    {
+      "pattern": "lend a hand",
+      "meaning": "帮一把"
+    },
+    {
+      "pattern": "lend money to",
+      "meaning": "借钱给"
+    },
+    {
+      "pattern": "lend out",
+      "meaning": "外借"
+    },
+    {
+      "pattern": "lend an ear",
+      "meaning": "听人倾诉"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Could you {{w}} me your bike for the weekend?",
+      "cn": "能把自行车借我周末用吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The library {{w}}s books for three weeks.",
+      "cn": "图书馆借书期限是三周。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}t his car to a friend last month.",
+      "cn": "他上个月把车借给了朋友。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}t a hand with the heavy boxes.",
+      "cn": "她帮着搬了那些重箱子。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "lend 是借出，borrow 是借入",
+      "text": "方向正好相反。",
+      "wrong": "lend a book from him 表借入",
+      "right": "borrow a book from him"
+    },
+    {
+      "tip": "lend sb sth 双宾语",
+      "text": "也可说 lend sth to sb。",
+      "wrong": "lend to me your bike",
+      "right": "lend me your bike"
+    },
+    {
+      "tip": "过去式是 lent",
+      "text": "不是 lended。",
+      "wrong": "lended",
+      "right": "lent"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "lend",
+        "借出",
+        "lend me a pen"
+      ],
+      [
+        "borrow",
+        "借入",
+        "borrow a pen"
+      ],
+      [
+        "loan",
+        "贷款；出借",
+        "a bank loan"
+      ],
+      [
+        "give",
+        "给（不用还）",
+        "give a gift"
+      ],
+      [
+        "rent",
+        "租",
+        "rent a flat"
+      ]
+    ],
+    "chant": "借出去 lend，借进来 borrow，钱上的借是 loan。"
+  },
+  "fills": [
+    {
+      "sentence": "Could you ___ me your bike for the weekend?",
+      "answer": "lend",
+      "hint": "借给"
+    },
+    {
+      "sentence": "The library ___s books for three weeks.",
+      "answer": "lend",
+      "hint": "外借"
+    },
+    {
+      "sentence": "He ___t his car to a friend last month.",
+      "answer": "lend",
+      "hint": "借给"
+    },
+    {
+      "sentence": "She ___t a hand with the heavy boxes.",
+      "answer": "lend",
+      "hint": "帮"
+    },
+    {
+      "sentence": "Never ___ money to a stranger.",
+      "answer": "lend",
+      "hint": "借出"
+    }
+  ],
+  "review": [
+    "复述递工具的画面",
+    "lend 借出，borrow 借入",
+    "过去式 lent",
+    "lend a hand 是帮忙"
+  ],
+  "writeSample": "Could you {{w}} me your bike for the weekend?"
+}

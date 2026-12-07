@@ -1,0 +1,210 @@
+{
+  "word": "magic",
+  "ipaUK": "ˈmædʒɪk",
+  "ipaUS": "ˈmædʒɪk",
+  "pos": "n. · adj.",
+  "gloss": "魔法 · 魔术",
+  "skin": {
+    "name": "魔法 · 魔术",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "magic < 希腊 magos（术士）",
+    "origin": "术士做的那一套",
+    "sense": "看着不可能却成了"
+  },
+  "scene": {
+    "main": "他掀开帽子，一只白兔从里头蹦出来，台下孩子看直了眼——看着不可能、偏又成真的那套本事，就是它",
+    "sub": "魔术、魔法都叫 magic",
+    "template": "magic",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "magic",
+      "p": "/ˈmædʒɪk/",
+      "m": "魔法；魔术"
+    },
+    {
+      "pos": "adj.",
+      "w": "magical",
+      "p": "/ˈmædʒɪkl/",
+      "m": "神奇的"
+    },
+    {
+      "pos": "n.",
+      "w": "magician",
+      "p": "/məˈdʒɪʃn/",
+      "m": "魔术师"
+    },
+    {
+      "pos": "n.",
+      "w": "trick",
+      "p": "/trɪk/",
+      "m": "戏法"
+    },
+    {
+      "pos": "n.",
+      "w": "spell",
+      "p": "/spel/",
+      "m": "咒语"
+    },
+    {
+      "pos": "n.",
+      "w": "illusion",
+      "p": "/ɪˈluːʒn/",
+      "m": "幻象"
+    },
+    {
+      "pos": "n.",
+      "w": "wonder",
+      "p": "/ˈwʌndə/",
+      "m": "惊奇"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a magic trick",
+      "meaning": "魔术"
+    },
+    {
+      "pattern": "a magic show",
+      "meaning": "魔术表演"
+    },
+    {
+      "pattern": "as if by magic",
+      "meaning": "像变魔术一样"
+    },
+    {
+      "pattern": "a magic wand",
+      "meaning": "魔术棒"
+    },
+    {
+      "pattern": "black magic",
+      "meaning": "巫术"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}}ian pulled a rabbit out of his hat.",
+      "cn": "魔术师从帽子里掏出一只兔子。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lights came on as if by {{w}}.",
+      "cn": "灯像变魔术一样亮了起来。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children love watching {{w}} shows.",
+      "cn": "孩子们爱看魔术表演。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There is no {{w}} in real life; it takes work.",
+      "cn": "现实里没有魔法，全靠下功夫。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "magic 可作定语，magical 表\"神奇的\"",
+      "text": "a magic trick 是魔术。",
+      "wrong": "a magic evening 表神奇的夜晚",
+      "right": "a magical evening 更常"
+    },
+    {
+      "tip": "变魔术的人是 magician",
+      "text": "不是 magicer。",
+      "wrong": "magicer",
+      "right": "magician"
+    },
+    {
+      "tip": "\"像变魔术一样\"是 as if by magic",
+      "text": "固定说法。",
+      "wrong": "like magic 表同样意思",
+      "right": "as if by magic"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "magic",
+        "魔法；魔术",
+        "a magic show"
+      ],
+      [
+        "magical",
+        "神奇的",
+        "a magical evening"
+      ],
+      [
+        "magician",
+        "魔术师",
+        "a street magician"
+      ],
+      [
+        "trick",
+        "戏法",
+        "a card trick"
+      ],
+      [
+        "spell",
+        "咒语",
+        "cast a spell"
+      ]
+    ],
+    "chant": "魔法 magic，神奇 magical，变戏法的 magician。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ian pulled a rabbit out of his hat.",
+      "answer": "magic",
+      "hint": "魔术"
+    },
+    {
+      "sentence": "The lights came on as if by ___.",
+      "answer": "magic",
+      "hint": "魔术"
+    },
+    {
+      "sentence": "Children love watching ___ shows.",
+      "answer": "magic",
+      "hint": "魔术"
+    },
+    {
+      "sentence": "There is no ___ in real life; it takes work.",
+      "answer": "magic",
+      "hint": "魔法"
+    },
+    {
+      "sentence": "She waved the ___ wand over the empty box.",
+      "answer": "magic",
+      "hint": "魔法"
+    }
+  ],
+  "review": [
+    "复述帽子变兔的画面",
+    "magic 定语，magical 表神奇",
+    "魔术师 magician",
+    "as if by magic"
+  ],
+  "writeSample": "The {{w}}ian pulled a rabbit out of his hat."
+}

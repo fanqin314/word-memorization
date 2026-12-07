@@ -1,0 +1,210 @@
+{
+  "word": "manager",
+  "ipaUK": "ˈmænɪdʒə",
+  "ipaUS": "ˈmænɪdʒər",
+  "pos": "n.",
+  "gloss": "经理 · 负责人",
+  "skin": {
+    "name": "经理",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "manager < manage（管理）+ -er（人）",
+    "origin": "管这一摊的人",
+    "sense": "交代事、盯着人干活"
+  },
+  "scene": {
+    "main": "店里他站在货架边跟人交代事情，旁边的员工一边听一边理货——管着这一摊人和事的那位，就是它",
+    "sub": "-er 后缀，管事的那个",
+    "template": "manager",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "manager",
+      "p": "/ˈmænɪdʒə/",
+      "m": "经理"
+    },
+    {
+      "pos": "v.",
+      "w": "manage",
+      "p": "/ˈmænɪdʒ/",
+      "m": "管理"
+    },
+    {
+      "pos": "n.",
+      "w": "management",
+      "p": "/ˈmænɪdʒmənt/",
+      "m": "管理层"
+    },
+    {
+      "pos": "n.",
+      "w": "boss",
+      "p": "/bɒs/",
+      "m": "老板"
+    },
+    {
+      "pos": "n.",
+      "w": "director",
+      "p": "/dəˈrektə/",
+      "m": "董事"
+    },
+    {
+      "pos": "n.",
+      "w": "supervisor",
+      "p": "/ˈsuːpəvaɪzə/",
+      "m": "主管"
+    },
+    {
+      "pos": "n.",
+      "w": "staff",
+      "p": "/stɑːf/",
+      "m": "员工"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a shop manager",
+      "meaning": "店长"
+    },
+    {
+      "pattern": "the sales manager",
+      "meaning": "销售经理"
+    },
+    {
+      "pattern": "talk to the manager",
+      "meaning": "找经理"
+    },
+    {
+      "pattern": "a team manager",
+      "meaning": "队长"
+    },
+    {
+      "pattern": "senior manager",
+      "meaning": "高管"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} asked us to finish before Friday.",
+      "cn": "经理让我们周五前完成。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She was promoted to {{w}} last spring.",
+      "cn": "她去年春天升为经理。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Ask the {{w}} if you want a refund.",
+      "cn": "要退款就去问经理。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} of the hotel greeted every guest.",
+      "cn": "酒店经理迎接每一位客人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "manager 是\"人\"，management 是\"管理层\"",
+      "text": "别混。",
+      "wrong": "the manager 表管理层",
+      "right": "the management"
+    },
+    {
+      "tip": "manager 泛指一摊负责人",
+      "text": "不一定是老板。",
+      "wrong": "manager 等于老板",
+      "right": "boss 才是老板"
+    },
+    {
+      "tip": "复数是 managers",
+      "text": "直接加 s。",
+      "wrong": "manageres",
+      "right": "managers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "manager",
+        "经理",
+        "a shop manager"
+      ],
+      [
+        "boss",
+        "老板",
+        "my boss"
+      ],
+      [
+        "director",
+        "董事",
+        "a board director"
+      ],
+      [
+        "supervisor",
+        "主管",
+        "a shift supervisor"
+      ],
+      [
+        "staff",
+        "员工",
+        "the whole staff"
+      ]
+    ],
+    "chant": "经理 manager，老板 boss，董事 director，主管 supervisor。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ asked us to finish before Friday.",
+      "answer": "manager",
+      "hint": "经理"
+    },
+    {
+      "sentence": "She was promoted to ___ last spring.",
+      "answer": "manager",
+      "hint": "经理"
+    },
+    {
+      "sentence": "Ask the ___ if you want a refund.",
+      "answer": "manager",
+      "hint": "经理"
+    },
+    {
+      "sentence": "The ___ of the hotel greeted every guest.",
+      "answer": "manager",
+      "hint": "经理"
+    },
+    {
+      "sentence": "Our new ___ starts work on Monday.",
+      "answer": "manager",
+      "hint": "经理"
+    }
+  ],
+  "review": [
+    "复述货架边交代事情的画面",
+    "manager 是人，management 是层",
+    "不等于 boss",
+    "复数 managers"
+  ],
+  "writeSample": "The {{w}} asked us to finish before Friday."
+}
