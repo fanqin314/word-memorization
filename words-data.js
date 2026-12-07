@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 15:47:57",
+    "generated":  "2026-12-07 16:43:52",
     "words":  [
                   {
                       "word":  "abandon",
@@ -10767,7 +10767,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "chess \u003c esches（棋盘格）（一格一格的方格盘） → \"画面里两个孩子隔盘对坐\" → 国际象棋",
-                      "scene":  "chess = 窗边小桌前两个孩子对坐下棋，黑白格子棋盘摆在中间，窗台一排绿植，桌下蜷着一只猫。",
+                      "scene":  "chess = 两个孩子隔着小桌盯一块黑白格盘，你一步我一步地挪子——这种轮流走子、不掷骰子全靠算的棋就是它。",
                       "q":  [
                                 {
                                     "q":  "He taught me to play \u003cspan class=\"first-letter\"\u003ec\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on rainy afternoons.",
@@ -19075,7 +19075,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "electric（电的）+ -ity（性质）（那股能点灯的东西） → \"画面里手一插插头灯就亮了\" → 电",
-                      "scene":  "electricity = 一只手把插头插进墙上的插座，旁边的台灯随即亮起，暖光照在木柜上。",
+                      "scene":  "electricity = 插头一插进墙，旁边台灯立刻亮起来——那股看不见、却能点灯带动机器的东西就是它，按度交钱。",
                       "q":  [
                                 {
                                     "q":  "The village had no \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e until last year.",
@@ -20596,7 +20596,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "except \u003c ex-（出）+ capere（拿）（把它拿出去，不算在内） → \"画面里那孩子独自站在圈外\" → 除…之外",
-                      "scene":  "except = 一群孩子手拉手围成一圈站在草地上，最左边一个短发女孩独自站在圈外低头看地，四周是浅米色背景和几丛草。",
+                      "scene":  "except = 一圈孩子手拉手，只有一个女孩被留在圈外低头站着——它就是\"圈里这些之外的那一个\"，不算进数。",
                       "q":  [
                                 {
                                     "q":  "Everyone was invited \u003cspan class=\"first-letter\"\u003ee\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e Tom.",
@@ -30219,7 +30219,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "jazz 美式俚语，20 世纪初出现，确切来源不明（让人坐不住想跟着晃的调子） → \"画面里乐队在舞台吹萨克斯\" → 爵士乐",
-                      "scene":  "jazz = 昏暗的俱乐部里一支乐队在舞台上演奏，前景一名乐手吹着萨克斯，后面有贝斯和鼓，台下观众坐着听，灯光偏暖。",
+                      "scene":  "jazz = 昏黄小馆里萨克斯一开口，台下人的脚尖就自己打拍子——这种没写死谱、乐手当场互相接话的调子就是它。",
                       "q":  [
                                 {
                                     "q":  "The bar plays \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e every Friday night.",
@@ -30609,7 +30609,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "kettle \u003c 古诺斯 ketill（壶、锅）（烧水用的那个圆肚） → \"画面里深蓝水壶正冒热气\" → 水壶",
-                      "scene":  "kettle = 厨房台面上放着一只深蓝色搪瓷水壶，壶嘴正冒出白色热气，旁边有两只杯子和一盘水果，背景是浅色墙。",
+                      "scene":  "kettle = 那只深蓝搪瓷壶肚子鼓、嘴往上翘，水一滚就从嘴里喷白汽——专管烧开水的就它，有盖有把手，不装别的。",
                       "q":  [
                                 {
                                     "q":  "Could you put the \u003cspan class=\"first-letter\"\u003ek\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on for tea?",
