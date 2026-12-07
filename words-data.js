@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 16:45:55",
+    "generated":  "2026-12-07 16:47:05",
     "words":  [
                   {
                       "word":  "abandon",
@@ -28347,7 +28347,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "however \u003c how（如何）+ ever（无论）（不管怎么走，路还在那儿） → \"画面里他站在山脊一边阳光一边乌云\" → 然而",
-                      "scene":  "however = 山坡上一个人拄着登山杖站在山脊，左边一束阳光照在他身上，右边压着厚厚的乌云和雨幕，草色枯黄。",
+                      "scene":  "however = 他站在山脊上，左边一片阳光、右边一片雨幕压下来——同一件事偏有两种说法，转折就用它。",
                       "q":  [
                                 {
                                     "q":  "The plan was cheap; \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e, it failed.",
@@ -28386,7 +28386,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "huge \u003c 古法语 ahuge（巨大）（大到占满一整片） → \"画面里一只很大的狗趴着睡\" → 巨大的",
-                      "scene":  "huge = 室内地板上趴着一只体型很大的长毛狗正在睡觉，旁边一只小猫也蜷着睡，阳光洒在花纹地毯上。",
+                      "scene":  "huge = 那只长毛狗摊在地毯上，比旁边蜷着的猫大出一整圈——个头占地方到这份上，就用这个词说。",
                       "q":  [
                                 {
                                     "q":  "A \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e crowd gathered outside the stadium.",
@@ -28425,7 +28425,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "human \u003c 拉丁 humanus \u003c homo（人）（与泥土同源的那个物种） → \"画面里人手与机械手并排放\" → 人类的",
-                      "scene":  "human = 一只真人的手与一只金属机械手并排放在浅色台面上，指尖几乎相触，背景有叶形图案和蓝绿色块。",
+                      "scene":  "human = 一只真手和一只机械手并排搁着，指尖几乎碰上——能想、会说话的这一类，用它跟机器分开。",
                       "q":  [
                                 {
                                     "q":  "Every \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e being needs clean water and air.",
@@ -28503,7 +28503,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hurry 中古英语 horien，拟匆忙的脚步声（脚底下赶起来） → \"画面里有人背着包跑向公交\" → 赶快",
-                      "scene":  "hurry = 街道上一辆公交车停靠在站台，一个人背着包快步跑向车门，路面泛着光，远处是建筑和树。",
+                      "scene":  "hurry = 车门眼看要关，他背着包快步往那边冲——心里急、脚下不由得加快，这个状态就是它。",
                       "q":  [
                                 {
                                     "q":  "\u003cspan class=\"first-letter\"\u003eH\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e up, or we will miss the train.",
@@ -28542,7 +28542,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "hurt 古法语 hurter（撞击），拟撞上去那下（撞到之后一直疼） → \"画面里她蹲下看男孩膝盖的伤\" → 使受伤",
-                      "scene":  "hurt = 公园长椅旁，一位女子蹲下来查看坐在椅上的男孩的膝盖，男孩膝盖上有一处擦伤，旁边有树影和草地。",
+                      "scene":  "hurt = 男孩膝盖擦破一块，她蹲下来轻轻查看——身上哪儿疼、哪儿伤了，都用它说。",
                       "q":  [
                                 {
                                     "q":  "He \u003cspan class=\"first-letter\"\u003eh\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e his knee playing football.",
@@ -28737,7 +28737,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "ill \u003c 古诺斯 illr（坏的）（身上哪儿都不对劲） → \"画面里病人躺床上盖着被子\" → 生病的",
-                      "scene":  "ill = 卧室床上一个人躺着，脸侧向一边，身上盖着被子，床头柜上放着碗，一只猫趴在被子旁边，窗外透进光。",
+                      "scene":  "ill = 他侧着脸躺在床上，碗搁在床头柜上没动——身子不舒服、起不来的那种状态，就是它。",
                       "q":  [
                                 {
                                     "q":  "She was \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and stayed in bed all day.",
@@ -28776,7 +28776,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "illness \u003c ill（病的）+ -ness（状态）（身上不对劲的那段日子） → \"画面里病人卧床另一人站着照看\" → 疾病",
-                      "scene":  "illness = 卧室里一个人躺在床上盖着被子，另一个人站在床边照看，地板上趴着一只猫，窗边有挂画和台灯。",
+                      "scene":  "illness = 床上的人一直没起，另一个人守在床边——不是一时不舒服，是拖上几天的那种病，就是它。",
                       "q":  [
                                 {
                                     "q":  "She missed two months of school because of \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -28893,7 +28893,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "imagine \u003c 拉丁 imago（影像）（在心里先画出一幅画） → \"画面里他躺着想象飞越雪山\" → 想象",
-                      "scene":  "imagine = 室内一个人躺在沙发上闭着眼，头顶浮出一幅画面：一个人张开双臂飞越雪山与云海，脚边有一只狗趴在地毯上。",
+                      "scene":  "imagine = 他闭着眼躺在沙发上，头顶已经飘出自己飞过雪山的样子——脑子里把没发生的事演出来，就是它。",
                       "q":  [
                                 {
                                     "q":  "Can you \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e living without a phone for a week?",
@@ -28932,7 +28932,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "immediately \u003c immediate（无间隔的）+ -ly；im-（不）+ mediatus（在中间）（中间一点空档都不留） → \"画面里她匆匆走过孩子身边\" → 立刻",
-                      "scene":  "immediately = 室内一位女子快步从桌边走过，孩子坐在桌旁抬头看她，地上有只小狗，窗边挂着帘子和绿植。",
+                      "scene":  "immediately = 她话没落音就起身快步走过桌边，孩子抬头时人已经过去了——一点不耽搁、马上，就是它。",
                       "q":  [
                                 {
                                     "q":  "She recognised him \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and smiled.",
@@ -29049,7 +29049,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "impossible \u003c im-（不）+ possible（可能的）（这条路根本走不通） → \"画面里两人抬沙发卡在门口\" → 不可能的",
-                      "scene":  "impossible = 客厅里两名工人抬着一只巨大的沙发想穿过门框，沙发卡在门口进不去，两人侧着身子使力，地板是木色的。",
+                      "scene":  "impossible = 沙发横着竖着都塞不进那道门框，两个人急得直换角度——怎么使劲都办不到的，就用它。",
                       "q":  [
                                 {
                                     "q":  "It is \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to please everyone at once.",
@@ -29205,7 +29205,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "increase \u003c in-（向）+ crescere（生长）（一点点往上长） → \"画面里她在揉面的台前用电子秤\" → 增加",
-                      "scene":  "increase = 厨房里一位女子站着揉面团，桌上摆着一台电子秤和一篮面包，架上有陶罐和绿植，光线从窗外进来。",
+                      "scene":  "increase = 面团在盆里发起来，篮里的面包比上回多出一倍——数目往上走、变得更多，就是它。",
                       "q":  [
                                 {
                                     "q":  "The number of students has \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003ed by ten percent.",
@@ -29400,7 +29400,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "insect \u003c 拉丁 in-（入）+ secare（切）（身体被切成几节的小东西） → \"画面里女孩凑近看叶子上的虫\" → 昆虫",
-                      "scene":  "insect = 一个女孩俯身凑近一片宽大的树叶，叶面上停着一只带斑点的甲虫，她睁大眼睛看着，背景是水边和芦苇。",
+                      "scene":  "insect = 她凑到叶子边上盯一只带斑点的甲虫，眼睛都睁圆了——分头胸腹、六条腿的小东西，就是它。",
                       "q":  [
                                 {
                                     "q":  "Bees and ants are \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es that live in groups.",
@@ -29556,7 +29556,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "instruction \u003c in-（向）+ struere（堆建）（一层层搭起来的说明） → \"画面里母女照着做一起揉面\" → 说明",
-                      "scene":  "instruction = 厨房里一位母亲和女儿并排站在桌前一起揉面团，两人动作一致，桌上摆着面粉和搅拌碗，架上有陶罐和绿植。",
+                      "scene":  "instruction = 母亲怎么做，女儿就照着同一个动作跟——一步步告诉你该怎么弄的那些话，就是它。",
                       "q":  [
                                 {
                                     "q":  "Read the \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003es before you use the machine.",
@@ -29595,7 +29595,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "interest \u003c inter-（之间）+ esse（在）（心落在两样东西之间） → \"画面里女孩用放大镜看蝴蝶\" → 兴趣",
-                      "scene":  "interest = 一个女孩趴在草丛边俯身用放大镜看花上的一只蝴蝶，周围开着大朵黄花和白花，阳光照在她脸上。",
+                      "scene":  "interest = 她趴在草丛里举着放大镜追一只蝴蝶，别的都顾不上了——心里被什么勾住、想一直看下去，就是它。",
                       "q":  [
                                 {
                                     "q":  "She has a strong \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e in plants and insects.",
@@ -29673,7 +29673,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "international \u003c inter-（之间）+ nation（国家）+ -al（国家与国家之间那条线） → \"画面里一圈人围着大地球仪\" → 国际的",
-                      "scene":  "international = 一间大厅里一圈穿着不同服饰的人围坐在一张大桌旁，桌子中央立着一个巨大的地球仪，墙面是浅色。",
+                      "scene":  "international = 一桌人穿的衣服各不相同，桌子中间立着一整个地球——跨过国界、好几个国家一起的，就用它。",
                       "q":  [
                                 {
                                     "q":  "The city hosts an \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e film festival every year.",
@@ -29790,7 +29790,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "introduce \u003c intro-（向内）+ ducere（引导）（把人引到彼此面前） → \"画面里一人伸手为另两人介绍\" → 介绍",
-                      "scene":  "introduce = 室内三个男人站着，中间一人侧身伸手向另一人作介绍，三人都穿正装，背景是浅色墙和绿植。",
+                      "scene":  "introduce = 中间那个人侧过身，手掌摊向旁边那位——让两个不认识的人接上头，这个动作就是它。",
                       "q":  [
                                 {
                                     "q":  "Let me \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you to my colleague.",
@@ -29829,7 +29829,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "invent \u003c in-（向）+ venire（来）（想到的办法来到眼前） → \"画面里他举长杆打树上的果子\" → 发明",
-                      "scene":  "invent = 果园里一个男人举着一根长杆向上敲打枝头的果子，地上放着一只篮子，几颗果子已经落下，远处是山影。",
+                      "scene":  "invent = 他举着一根长杆去够高处的果子，那杆子是自己绑的——原本没有、头一个想出来做成的，就是它。",
                       "q":  [
                                 {
                                     "q":  "The telephone was \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed in the nineteenth century.",
@@ -29907,7 +29907,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "invitation \u003c in-（向）+ vocare（叫）（把你叫过来的那句话） → \"画面里她把请柬递给对方\" → 邀请",
-                      "scene":  "invitation = 花园里一位穿橙色长裙的女子站着，把一张卡片递给面前的男人，两人之间隔着一小段距离，背后是花丛和柏树。",
+                      "scene":  "invitation = 她把一张卡片递过去，人却没有往前走——请对方来一趟的那张纸、那句话，就是它。",
                       "q":  [
                                 {
                                     "q":  "She accepted the \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e without hesitation.",
@@ -30024,7 +30024,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "island \u003c iegland（水中的地），s 是误加的（四面都是水的那块地） → \"画面里海上小岛旁一只小船\" → 岛屿",
-                      "scene":  "island = 碧蓝海面上一座小岛长着几棵棕榈和绿丛，岛边浮着一只小船，远处海天相接，云朵低垂。",
+                      "scene":  "island = 四面全是水，中间才鼓起来一小块长着棕榈的地，船就停在边上——不跟大陆连着的这块，就是它。",
                       "q":  [
                                 {
                                     "q":  "They spent a week on a small \u003cspan class=\"first-letter\"\u003ei\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
@@ -30180,7 +30180,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "jam 拟声，果肉挤烂那一下；动词\"卡住\"同源（把果子压成稠糊） → \"画面里一只手把果酱抹在吐司上\" → 果酱",
-                      "scene":  "jam = 桌上放着一只玻璃罐装的红色果酱，旁边有几颗草莓，一只手拿刀正把果酱抹在一片吐司上，背景是浅色窗帘。",
+                      "scene":  "jam = 刀挑出一坨红的抹在吐司上，罐里还剩大半——水果加糖熬得稠稠的，抹面包就靠它。",
                       "q":  [
                                 {
                                     "q":  "She spread \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e on a slice of toast.",
@@ -30375,7 +30375,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "joke \u003c 拉丁 jocus（玩笑、打趣）（说一句故意不认真的话） → \"画面里几个人围桌大笑\" → 笑话",
-                      "scene":  "joke = 餐厅里几个人围桌坐着大笑，桌上有饭菜和杯子，一个孩子也在笑，桌下趴着一只小狗，灯光温暖。",
+                      "scene":  "joke = 饭桌上一个人刚说完，满桌人都笑出了声——故意讲来逗人笑的那一段，就是它。",
                       "q":  [
                                 {
                                     "q":  "He told a funny \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e and everyone laughed.",
@@ -30414,7 +30414,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "journey \u003c 古法语 journee（一日的行程）（从天亮走到天黑那一段） → \"画面里她坐火车窗边看雪山\" → 旅程",
-                      "scene":  "journey = 火车车厢里一位女子坐在窗边望着窗外，窗外是雪山、湖水和林带，小桌板上放着包，车厢内光线柔和。",
+                      "scene":  "journey = 她坐在车窗边，雪山和湖水一片片往后走，包搁在小桌板上——从这儿到那儿的一整段路，就是它。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e from London to Edinburgh takes five hours.",
@@ -30531,7 +30531,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "jump 拟声，落地那一下的\"嘭\"（把脚从地面弹起来） → \"画面里女孩跳过河边的石头\" → 跳",
-                      "scene":  "jump = 河边草地上一名女孩双脚离地跳起来，头发扬起，一只小狗在她旁边跟着跳，背景是树丛和流水。",
+                      "scene":  "jump = 她双脚同时蹬离地面，头发都扬了起来，小狗也跟着——靠腿一使劲整个人往上去，就是它。",
                       "q":  [
                                 {
                                     "q":  "The boy \u003cspan class=\"first-letter\"\u003ej\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003eed over the fence and ran off.",
