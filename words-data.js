@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 18:10:27",
+    "generated":  "2026-12-07 18:14:22",
     "words":  [
                   {
                       "word":  "abandon",
@@ -57304,7 +57304,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "textbook = text（文字）+ book（书）（一整本印满字的册子） → \"课堂上照着学的就是它\" → 教科书",
-                      "scene":  "textbook = 桌上摊着一本厚书，翻开的每页都印着植物插图，放大镜压在上面——上课要照着它一课课学的。",
+                      "scene":  "textbook = 桌上摊着一本厚书，翻开的每页都印着植物插图，旁边立着一台显微镜——上课要照着它一课课学的。",
                       "q":  [
                                 {
                                     "q":  "Please open your \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e to page twenty.",
@@ -59059,7 +59059,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "traffic \u003c 意大利语 traffico（买卖）（路上跑着的那些车和人） → \"车流、人流、网络流量\" → 交通",
-                      "scene":  "traffic = 窄街被车塞满，黄出租车、红巴士、蓝轿车一辆贴一辆排在路口——路上同时在动的那一片车。",
+                      "scene":  "traffic = 窄街被车塞满，黄轿车、红巴士、蓝轿车一辆贴一辆排在路口——路上同时在动的那一片车。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003et\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e is terrible at this hour.",
@@ -62492,7 +62492,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "weight = weigh（称）+ t（拎起来手上感到的沉） → \"分量，也指重要性\" → 重量",
-                      "scene":  "weight = 她把那只鼓鼓的大包整个挎在臂上，肩膀往一边坠，走一步身子歪一下——拎起来手上感到的那股沉。",
+                      "scene":  "weight = 她两手拎着那只鼓鼓的大旅行箱，身子往一边使劲歪，脚都快站不稳——拎起来手上感到的那股沉。",
                       "q":  [
                                 {
                                     "q":  "What is the \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e of this box?",
@@ -63038,7 +63038,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "winner = win（赢）+ er（人）（比到最后站着的那个） → \"赢的人、赢的东西都算\" → 获胜者",
-                      "scene":  "winner = 三个女孩在草坪上抱成一团，中间那个被架起来举着金杯，彩带从头顶落下来——比到最后赢下的那个。",
+                      "scene":  "winner = 三个女孩站在颁奖台上，中间那个站得最高、双手把金杯举过头顶，两边两个挂着奖牌鼓掌——赢下的那个。",
                       "q":  [
                                 {
                                     "q":  "The \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e will get a gold cup.",
@@ -63116,7 +63116,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "wish \u003c 古英语 wyscan（盼望）（心里盼着某件事成） → \"也用来祝人好运\" → 希望",
-                      "scene":  "wish = 她站在窗边两手合在胸前，抬眼望着外面的院子，嘴唇动了动没出声——心里盼着某件事成真的那一下。",
+                      "scene":  "wish = 她系着围裙站在厨房里，一只手托着下巴往上想，头顶飘出一个厨房的气泡——心里盼着某件事成真。",
                       "q":  [
                                 {
                                     "q":  "I \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e you good luck in the exam.",
@@ -63311,7 +63311,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "wooden = wood（木）+ en（质的）（用木头做成的） → \"引申为动作僵硬的\" → 木制的",
-                      "scene":  "wooden = 他坐在低凳上拿锤子往椅面上钉，木椅框架已经立起来，地上散着木屑——用木头做成的那一种。",
+                      "scene":  "wooden = 他坐在低凳上拿一块木料在椅面上来回磨，木椅框架已经立起来，地上散着木屑——用木头做成的那一种。",
                       "q":  [
                                 {
                                     "q":  "The room has a \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e floor.",
@@ -63350,7 +63350,7 @@ window.WORDS_DATA = {
                                     "other"
                                 ],
                       "morph":  "wool \u003c 古英语 wull（羊毛）（羊身上剪下来的那层） → \"毛线、毛料都从这来\" → 羊毛",
-                      "scene":  "wool = 白绵羊站在草坡上，脚边两只柳条筐，一筐是剪下的毛团，一筐是彩色的线球——羊身上剪下来能织的那层。",
+                      "scene":  "wool = 白绵羊站在草坡上，脚边一只柳条筐，里面堆着剪下的毛团和几团彩色线球——羊身上剪下来能织的那层。",
                       "q":  [
                                 {
                                     "q":  "This sweater is made of \u003cspan class=\"first-letter\"\u003ew\u003c/span\u003e\u003cspan class=\"qz-blank\"\u003e\u003c/span\u003e.",
