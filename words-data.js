@@ -1,6 +1,6 @@
 /* 本文件由「更新单词数据.ps1 / .bat」自动生成，请勿手工编辑。 */
 window.WORDS_DATA = {
-    "generated":  "2026-12-07 15:46:32",
+    "generated":  "2026-12-07 15:47:57",
     "words":  [
                   {
                       "word":  "abandon",
@@ -30023,7 +30023,7 @@ window.WORDS_DATA = {
                       "roots":  [
                                     "other"
                                 ],
-                      "morph":  "island \u003c 古英语 iegland（水中的地）；s 是被 isle 带进来的错拼（四面都是水的那块地） → \"画面里海上小岛旁一只小船\" → 岛屿",
+                      "morph":  "island \u003c iegland（水中的地），s 是误加的（四面都是水的那块地） → \"画面里海上小岛旁一只小船\" → 岛屿",
                       "scene":  "island = 碧蓝海面上一座小岛长着几棵棕榈和绿丛，岛边浮着一只小船，远处海天相接，云朵低垂。",
                       "q":  [
                                 {
@@ -30413,7 +30413,7 @@ window.WORDS_DATA = {
                       "roots":  [
                                     "other"
                                 ],
-                      "morph":  "journey \u003c 古法语 journee（一天的行程）\u003c jour（日）（从天亮走到天黑那一段） → \"画面里她坐火车窗边看雪山\" → 旅程",
+                      "morph":  "journey \u003c 古法语 journee（一日的行程）（从天亮走到天黑那一段） → \"画面里她坐火车窗边看雪山\" → 旅程",
                       "scene":  "journey = 火车车厢里一位女子坐在窗边望着窗外，窗外是雪山、湖水和林带，小桌板上放着包，车厢内光线柔和。",
                       "q":  [
                                 {
