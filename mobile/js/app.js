@@ -38,7 +38,7 @@ function openQuizLazy(){
 
 /* ============================================================
    刷词模式：卡片 / 看图选词 / 看图选中文 / 看词选图 / 混合练习。
-   长按底部「刷词」按钮切换，选择存本地
+   连点两下底部「刷词」按钮切换，选择存本地
    ============================================================ */
 const MODE_KEY = 'wc_mode_v1';
 const MODES = {
@@ -105,7 +105,7 @@ function renderDeckByMode(){
     if(mainEl){ mainEl.classList.add('pic-lock'); mainEl.scrollTop = 0; }
   });
 }
-/* ---- 长按弹出半圆扇形菜单：滑到哪一项就高亮哪一项，松手生效 ---- */
+/* ---- 弹层扇形菜单：点开后可滑到某一项高亮，松手生效 ---- */
 let modeFan = null;
 let modeHot = -1;
 
@@ -207,12 +207,14 @@ function fanMove(e){
     const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
     if(d < bestD){ bestD = d; best = i; }
   });
-  /* 手指还压在按钮附近时不算选中，避免长按一松手就误切 */
+  /* 手指还压在按钮附近时不算选中，避免刚打开就误切 */
   const g = fanGeo();
   if(Math.hypot(e.clientX - g.cx, e.clientY - g.cy) < 34) best = -1;
   fanHot(best);
 }
-function fanUp(){
+function fanUp(e){
+  /* 连点打开后直接点某个圆点：没有 pointermove 也要按落点选中 */
+  if(modeHot < 0 && e && e.type === 'pointerup') fanMove(e);
   const keys = Object.keys(MODES);
   const pick = modeHot;
   closeModeSheet(true);
@@ -317,29 +319,26 @@ function openExamTab(){
   });
 }
 
+/* 连续点击底部「刷词」切换到图片模式 / 卡片模式 */
+const DECK_TAP_GAP = 400;
+let lastDeckTap = 0;
+
 document.querySelectorAll('.tab').forEach(btn => {
   btn.addEventListener('click', () => {
-    /* 长按「刷词」已经弹过模式面板，抬手那一下的 click 不再切页 */
-    if(btn.dataset.tab === 'deck' && deckLongPress){ deckLongPress = false; return; }
+    /* 连点两下「刷词」打开模式扇：第一下照常切页，400ms 内的第二下开面板 */
+    if(btn.dataset.tab === 'deck'){
+      const now = Date.now();
+      if(now - lastDeckTap <= DECK_TAP_GAP){
+        lastDeckTap = 0;
+        openModeSheet();
+        return;
+      }
+      lastDeckTap = now;
+    } else {
+      lastDeckTap = 0;   /* 点了别的页，连点计数作废 */
+    }
     sfxPlay('tap');
     switchTab(btn.dataset.tab);
-  });
-});
-
-/* 长按底部「刷词」切换到图片模式 / 卡片模式 */
-let deckLongPress = false;
-let deckLpTimer = null;
-document.querySelectorAll('.tab[data-tab="deck"]').forEach(btn => {
-  btn.addEventListener('pointerdown', () => {
-    deckLongPress = false;
-    clearTimeout(deckLpTimer);
-    deckLpTimer = setTimeout(() => {
-      deckLongPress = true;
-      openModeSheet();
-    }, 520);
-  });
-  ['pointerup', 'pointercancel', 'pointerleave'].forEach(type => {
-    btn.addEventListener(type, () => clearTimeout(deckLpTimer));
   });
 });
 
