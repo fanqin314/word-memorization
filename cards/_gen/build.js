@@ -193,7 +193,7 @@ function render(data) {
   const dayLabel = ['今天', '三天后', '一周后', '半月后'];
   const reviewRows = ['d1', 'd3', 'd7', 'd15'].map((d, i) => `        <div class="review-day" data-day="${d}"><div class="day">${d.toUpperCase()}</div><div class="task">${dayLabel[i]}<br>${esc(review[i])}</div></div>`).join('\n');
 
-  const writeSample = data.writeSample || `I want to ${w} my habit of reading English every morning.`;
+  const writeSample = (data.writeSample || `I want to ${w} my habit of reading English every morning.`).replace(/\{\{w\}\}/g, w);
 
   return `<!DOCTYPE html>
 <html lang="zh-CN">
