@@ -1,0 +1,210 @@
+{
+  "word": "save",
+  "ipaUK": "seɪv",
+  "ipaUS": "seɪv",
+  "pos": "v.",
+  "gloss": "挽救 · 节省 · 保存",
+  "skin": {
+    "name": "救 · 节省 · 保存",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "save < 拉丁 salvare（使安全）",
+    "origin": "把人从危险里拉出来",
+    "sense": "救人、省钱、存盘都用它"
+  },
+  "scene": {
+    "main": "海边救生员探身抓住水里那只手，把孩子拖上橙色小船——把人从危险里拉回来",
+    "sub": "省下、存下、存盘，都是 save",
+    "template": "save",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "save",
+      "p": "/seɪv/",
+      "m": "救；节省；保存"
+    },
+    {
+      "pos": "n.",
+      "w": "savings",
+      "p": "/ˈseɪvɪŋz/",
+      "m": "存款"
+    },
+    {
+      "pos": "n.",
+      "w": "saver",
+      "p": "/ˈseɪvə/",
+      "m": "储蓄者"
+    },
+    {
+      "pos": "v.",
+      "w": "rescue",
+      "p": "/ˈreskjuː/",
+      "m": "营救"
+    },
+    {
+      "pos": "v.",
+      "w": "spend",
+      "p": "/spend/",
+      "m": "花费"
+    },
+    {
+      "pos": "n.",
+      "w": "safety",
+      "p": "/ˈseɪfti/",
+      "m": "安全"
+    },
+    {
+      "pos": "v.",
+      "w": "waste",
+      "p": "/weɪst/",
+      "m": "浪费"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "save a life",
+      "meaning": "挽救生命"
+    },
+    {
+      "pattern": "save money",
+      "meaning": "省钱；存钱"
+    },
+    {
+      "pattern": "save time",
+      "meaning": "节省时间"
+    },
+    {
+      "pattern": "save a file",
+      "meaning": "保存文件"
+    },
+    {
+      "pattern": "save up for",
+      "meaning": "为…攒钱"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The doctor {{w}}d the boy’s life.",
+      "cn": "医生救了那个男孩的命。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Walking to work {{w}}s me twenty yuan a day.",
+      "cn": "走路上班每天给我省二十块。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "I am {{w}}ing up for a new bike.",
+      "cn": "我在攒钱买新车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Remember to {{w}} the document before you close it.",
+      "cn": "关掉之前记得保存文件。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "save money 两种意思",
+      "text": "省钱或存钱，看语境。",
+      "wrong": "save money 只指存钱",
+      "right": "save money 省钱或存钱"
+    },
+    {
+      "tip": "save 后接双宾语",
+      "text": "save me a seat 给我留座。",
+      "wrong": "save a seat to me",
+      "right": "save me a seat"
+    },
+    {
+      "tip": "过去式 saved",
+      "text": "不是 savd。",
+      "wrong": "savd",
+      "right": "saved"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "save",
+        "救；省；存",
+        "save a life"
+      ],
+      [
+        "rescue",
+        "营救",
+        "rescue a climber"
+      ],
+      [
+        "spend",
+        "花费",
+        "spend money"
+      ],
+      [
+        "keep",
+        "保留",
+        "keep the receipt"
+      ],
+      [
+        "save up",
+        "攒钱",
+        "save up for a car"
+      ]
+    ],
+    "chant": "救人 save，省钱 save，存盘也是 save。"
+  },
+  "fills": [
+    {
+      "sentence": "The doctor ___d the boy’s life.",
+      "answer": "save",
+      "hint": "救"
+    },
+    {
+      "sentence": "Walking to work ___s me twenty yuan a day.",
+      "answer": "save",
+      "hint": "节省"
+    },
+    {
+      "sentence": "I am ___ing up for a new bike.",
+      "answer": "save",
+      "hint": "攒"
+    },
+    {
+      "sentence": "Remember to ___ the document before you close it.",
+      "answer": "save",
+      "hint": "保存"
+    },
+    {
+      "sentence": "He ___d a seat for me by the window.",
+      "answer": "save",
+      "hint": "留"
+    }
+  ],
+  "review": [
+    "复述救生员拉人的画面",
+    "save 的三层意思",
+    "save me a seat",
+    "save up for"
+  ],
+  "writeSample": "Walking to work {{w}}s me twenty yuan a day."
+}

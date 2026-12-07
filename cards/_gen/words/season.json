@@ -1,0 +1,210 @@
+{
+  "word": "season",
+  "ipaUK": "ˈsiːzn",
+  "ipaUS": "ˈsiːzn",
+  "pos": "n.",
+  "gloss": "季节 · 旺季 · 调味",
+  "skin": {
+    "name": "季节",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "season < 拉丁 satio（播种）",
+    "origin": "该下种的那段时间",
+    "sense": "一年里按气候分出的几段"
+  },
+  "scene": {
+    "main": "一家人沿着湖边小路往前走，头顶的树叶全黄了——一年里气候分出的那几段",
+    "sub": "动词义是「调味」，不是过节",
+    "template": "season",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "season",
+      "p": "/ˈsiːzn/",
+      "m": "季节"
+    },
+    {
+      "pos": "adj.",
+      "w": "seasonal",
+      "p": "/ˈsiːzənl/",
+      "m": "季节性的"
+    },
+    {
+      "pos": "n.",
+      "w": "seasoning",
+      "p": "/ˈsiːzənɪŋ/",
+      "m": "调味料"
+    },
+    {
+      "pos": "n.",
+      "w": "spring",
+      "p": "/sprɪŋ/",
+      "m": "春天"
+    },
+    {
+      "pos": "n.",
+      "w": "autumn",
+      "p": "/ˈɔːtəm/",
+      "m": "秋天"
+    },
+    {
+      "pos": "n.",
+      "w": "weather",
+      "p": "/ˈweðə/",
+      "m": "天气"
+    },
+    {
+      "pos": "n.",
+      "w": "period",
+      "p": "/ˈpɪəriəd/",
+      "m": "时期"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "rainy season",
+      "meaning": "雨季"
+    },
+    {
+      "pattern": "peak season",
+      "meaning": "旺季"
+    },
+    {
+      "pattern": "football season",
+      "meaning": "足球赛季"
+    },
+    {
+      "pattern": "season with salt",
+      "meaning": "用盐调味"
+    },
+    {
+      "pattern": "the dry season",
+      "meaning": "旱季"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Autumn is my favourite {{w}}.",
+      "cn": "秋天是我最喜欢的季节。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hotel prices double in the peak {{w}}.",
+      "cn": "旺季旅馆价格翻倍。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The rainy {{w}} lasts from June to August.",
+      "cn": "雨季从六月持续到八月。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} the soup with a little salt.",
+      "cn": "用少许盐给汤调味。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "season 作动词是调味",
+      "text": "season food with salt。",
+      "wrong": "season the soup 表换季",
+      "right": "season the soup 表调味"
+    },
+    {
+      "tip": "四季前要加 the",
+      "text": "in the dry season。",
+      "wrong": "in dry season",
+      "right": "in the dry season"
+    },
+    {
+      "tip": "seasonal 是形容词",
+      "text": "季节性的。",
+      "wrong": "season 当形容词",
+      "right": "seasonal"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "season",
+        "季节",
+        "the rainy season"
+      ],
+      [
+        "seasonal",
+        "季节性的",
+        "seasonal work"
+      ],
+      [
+        "period",
+        "时期",
+        "a short period"
+      ],
+      [
+        "weather",
+        "天气",
+        "cold weather"
+      ],
+      [
+        "seasoning",
+        "调味料",
+        "add seasoning"
+      ]
+    ],
+    "chant": "四季是 seasons，旺季也叫 season，撒盐调味还是 season。"
+  },
+  "fills": [
+    {
+      "sentence": "Autumn is my favourite ___.",
+      "answer": "season",
+      "hint": "季节"
+    },
+    {
+      "sentence": "Hotel prices double in the peak ___.",
+      "answer": "season",
+      "hint": "旺季"
+    },
+    {
+      "sentence": "The rainy ___ lasts from June to August.",
+      "answer": "season",
+      "hint": "季节"
+    },
+    {
+      "sentence": "___ the soup with a little salt.",
+      "answer": "Season",
+      "hint": "调味"
+    },
+    {
+      "sentence": "Tickets are cheaper out of ___.",
+      "answer": "season",
+      "hint": "旺季"
+    }
+  ],
+  "review": [
+    "复述秋日湖边的画面",
+    "season 的动词义",
+    "peak season",
+    "seasonal 形容词"
+  ],
+  "writeSample": "Autumn is my favourite {{w}}."
+}

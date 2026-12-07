@@ -1,0 +1,210 @@
+{
+  "word": "shampoo",
+  "ipaUK": "ʃæmˈpuː",
+  "ipaUS": "ʃæmˈpuː",
+  "pos": "n./v.",
+  "gloss": "洗发水 · 用洗发水洗头",
+  "skin": {
+    "name": "洗发水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "shampoo < 印地语 chāmpo（按摩）",
+    "origin": "先是在头上按揉这件动作",
+    "sense": "后来专指洗头那瓶"
+  },
+  "scene": {
+    "main": "淋浴的水从头顶浇下来，她仰头把瓶里那点稠液抹满头发——洗头专用的那瓶液体",
+    "sub": "不可数，一瓶要说 a bottle of shampoo",
+    "template": "shampoo",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shampoo",
+      "p": "/ʃæmˈpuː/",
+      "m": "洗发水"
+    },
+    {
+      "pos": "v.",
+      "w": "shampoo",
+      "p": "/ʃæmˈpuː/",
+      "m": "用洗发水洗"
+    },
+    {
+      "pos": "n.",
+      "w": "soap",
+      "p": "/səʊp/",
+      "m": "肥皂"
+    },
+    {
+      "pos": "n.",
+      "w": "conditioner",
+      "p": "/kənˈdɪʃənə/",
+      "m": "护发素"
+    },
+    {
+      "pos": "n.",
+      "w": "hair",
+      "p": "/heə/",
+      "m": "头发"
+    },
+    {
+      "pos": "n.",
+      "w": "bottle",
+      "p": "/ˈbɒtl/",
+      "m": "瓶子"
+    },
+    {
+      "pos": "n.",
+      "w": "shower",
+      "p": "/ˈʃaʊə/",
+      "m": "淋浴"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bottle of shampoo",
+      "meaning": "一瓶洗发水"
+    },
+    {
+      "pattern": "mild shampoo",
+      "meaning": "温和洗发水"
+    },
+    {
+      "pattern": "shampoo your hair",
+      "meaning": "用洗发水洗头"
+    },
+    {
+      "pattern": "dry shampoo",
+      "meaning": "免洗洗发剂"
+    },
+    {
+      "pattern": "baby shampoo",
+      "meaning": "婴儿洗发水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We have run out of {{w}}.",
+      "cn": "我们的洗发水用完了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Use a mild {{w}} if your skin is sensitive.",
+      "cn": "皮肤敏感就用温和的洗发水。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed her hair twice a week.",
+      "cn": "她一周洗两次头。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A bottle of {{w}} lasts about two months.",
+      "cn": "一瓶洗发水能用两个月。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shampoo 不可数",
+      "text": "一瓶说 a bottle of。",
+      "wrong": "a shampoo 也常错用",
+      "right": "a bottle of shampoo"
+    },
+    {
+      "tip": "shampoo 也作动词",
+      "text": "shampoo your hair。",
+      "wrong": "shampoo 只作名词",
+      "right": "shampoo your hair 是动词"
+    },
+    {
+      "tip": "重音在后",
+      "text": "/ʃæmˈpuː/。",
+      "wrong": "SHAM-poo",
+      "right": "sham-POO"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shampoo",
+        "洗发水",
+        "a bottle of shampoo"
+      ],
+      [
+        "soap",
+        "肥皂",
+        "a bar of soap"
+      ],
+      [
+        "conditioner",
+        "护发素",
+        "hair conditioner"
+      ],
+      [
+        "shower",
+        "淋浴",
+        "take a shower"
+      ],
+      [
+        "wash",
+        "洗",
+        "wash your hands"
+      ]
+    ],
+    "chant": "洗头用 shampoo，洗澡用 soap，洗完抹 conditioner。"
+  },
+  "fills": [
+    {
+      "sentence": "We have run out of ___.",
+      "answer": "shampoo",
+      "hint": "洗发水"
+    },
+    {
+      "sentence": "Use a mild ___ if your skin is sensitive.",
+      "answer": "shampoo",
+      "hint": "洗发水"
+    },
+    {
+      "sentence": "She ___ed her hair twice a week.",
+      "answer": "shampoo",
+      "hint": "洗"
+    },
+    {
+      "sentence": "A bottle of ___ lasts about two months.",
+      "answer": "shampoo",
+      "hint": "洗发水"
+    },
+    {
+      "sentence": "Buy some ___ at the shop.",
+      "answer": "shampoo",
+      "hint": "洗发水"
+    }
+  ],
+  "review": [
+    "复述淋浴抹洗发水的画面",
+    "不可数",
+    "a bottle of shampoo",
+    "重音在后"
+  ],
+  "writeSample": "We have run out of {{w}}."
+}

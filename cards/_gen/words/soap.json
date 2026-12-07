@@ -1,0 +1,210 @@
+{
+  "word": "soap",
+  "ipaUK": "səʊp",
+  "ipaUS": "soʊp",
+  "pos": "n.",
+  "gloss": "肥皂 · 肥皂剧",
+  "skin": {
+    "name": "肥皂",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "soap < 古英语 sape（皂）",
+    "origin": "沾水就起泡那块",
+    "sense": "洗东西全靠它"
+  },
+  "scene": {
+    "main": "两只手搓出一大团白沫，泡沫糊满指缝，手指快捏不住——沾水就起泡、专管洗净的那块",
+    "sub": "一块用 a bar of soap，液体皂是 liquid soap",
+    "template": "soap",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "soap",
+      "p": "/səʊp/",
+      "m": "肥皂"
+    },
+    {
+      "pos": "adj.",
+      "w": "soapy",
+      "p": "/ˈsəʊpi/",
+      "m": "多泡沫的"
+    },
+    {
+      "pos": "n.",
+      "w": "soap opera",
+      "p": "/—/",
+      "m": "肥皂剧"
+    },
+    {
+      "pos": "n.",
+      "w": "shampoo",
+      "p": "/ʃæmˈpuː/",
+      "m": "洗发水"
+    },
+    {
+      "pos": "n.",
+      "w": "foam",
+      "p": "/fəʊm/",
+      "m": "泡沫"
+    },
+    {
+      "pos": "v.",
+      "w": "wash",
+      "p": "/wɒʃ/",
+      "m": "洗"
+    },
+    {
+      "pos": "adj.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "干净的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a bar of soap",
+      "meaning": "一块肥皂"
+    },
+    {
+      "pattern": "liquid soap",
+      "meaning": "洗手液"
+    },
+    {
+      "pattern": "soap and water",
+      "meaning": "肥皂和水"
+    },
+    {
+      "pattern": "soap opera",
+      "meaning": "肥皂剧"
+    },
+    {
+      "pattern": "wash with soap",
+      "meaning": "用肥皂洗"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Wash your hands with {{w}} and water.",
+      "cn": "用肥皂和水洗手。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We have run out of {{w}} again.",
+      "cn": "我们的肥皂又用完了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Use a mild {{w}} for baby clothes.",
+      "cn": "洗婴儿衣物用温和的皂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She watches a {{w}} opera every evening.",
+      "cn": "她每晚看一部肥皂剧。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "不可数",
+      "text": "一块用 a bar of。",
+      "wrong": "a soap",
+      "right": "a bar of soap"
+    },
+    {
+      "tip": "液体皂说 liquid soap",
+      "text": "不是 soap water。",
+      "wrong": "soap water",
+      "right": "liquid soap"
+    },
+    {
+      "tip": "soap opera 不是歌剧",
+      "text": "是连续剧。",
+      "wrong": "soap opera 指歌剧",
+      "right": "soap opera 指连续剧"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soap",
+        "肥皂",
+        "a bar of soap"
+      ],
+      [
+        "shampoo",
+        "洗发水",
+        "a bottle of shampoo"
+      ],
+      [
+        "foam",
+        "泡沫",
+        "white foam"
+      ],
+      [
+        "detergent",
+        "洗涤剂",
+        "washing-up detergent"
+      ],
+      [
+        "soap opera",
+        "肥皂剧",
+        "watch a soap opera"
+      ]
+    ],
+    "chant": "一块肥皂 a bar of soap，泡沫多就是 soapy。"
+  },
+  "fills": [
+    {
+      "sentence": "Wash your hands with ___ and water.",
+      "answer": "soap",
+      "hint": "肥皂"
+    },
+    {
+      "sentence": "We have run out of ___ again.",
+      "answer": "soap",
+      "hint": "肥皂"
+    },
+    {
+      "sentence": "Use a mild ___ for baby clothes.",
+      "answer": "soap",
+      "hint": "皂"
+    },
+    {
+      "sentence": "She watches a ___ opera every evening.",
+      "answer": "soap",
+      "hint": "肥皂"
+    },
+    {
+      "sentence": "There is a bar of ___ by the sink.",
+      "answer": "soap",
+      "hint": "肥皂"
+    }
+  ],
+  "review": [
+    "复述搓手起泡的画面",
+    "不可数，a bar of",
+    "liquid soap",
+    "soap opera"
+  ],
+  "writeSample": "Wash your hands with {{w}} and water."
+}

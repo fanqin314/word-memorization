@@ -1,0 +1,210 @@
+{
+  "word": "tail",
+  "ipaUK": "teɪl",
+  "ipaUS": "teɪl",
+  "pos": "n./v.",
+  "gloss": "尾巴 · 尾部 · 尾随",
+  "skin": {
+    "name": "尾巴 · 尾随",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "tail < 古英语 tægl（尾）",
+    "origin": "拖在后头那一条",
+    "sense": "也跟着人走"
+  },
+  "scene": {
+    "main": "大狗站在门口，往上一跳，身子后头那根甩得飞快——长在屁股后头会摇的东西",
+    "sub": "tale 是故事，同音不同词",
+    "template": "tail",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tail",
+      "p": "/teɪl/",
+      "m": "尾巴"
+    },
+    {
+      "pos": "v.",
+      "w": "tail",
+      "p": "/teɪl/",
+      "m": "尾随"
+    },
+    {
+      "pos": "adj.",
+      "w": "tailless",
+      "p": "/ˈteɪlləs/",
+      "m": "无尾的"
+    },
+    {
+      "pos": "n.",
+      "w": "tale",
+      "p": "/teɪl/",
+      "m": "故事"
+    },
+    {
+      "pos": "n.",
+      "w": "head",
+      "p": "/hed/",
+      "m": "头"
+    },
+    {
+      "pos": "n.",
+      "w": "fur",
+      "p": "/fɜː/",
+      "m": "毛"
+    },
+    {
+      "pos": "n.",
+      "w": "paw",
+      "p": "/pɔː/",
+      "m": "爪"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wag its tail",
+      "meaning": "摇尾巴"
+    },
+    {
+      "pattern": "a bushy tail",
+      "meaning": "蓬松的尾巴"
+    },
+    {
+      "pattern": "the tail end",
+      "meaning": "末尾"
+    },
+    {
+      "pattern": "tail after someone",
+      "meaning": "尾随某人"
+    },
+    {
+      "pattern": "head to tail",
+      "meaning": "首尾相接"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The dog wagged its {{w}}.",
+      "cn": "狗摇了摇尾巴。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A fox has a long {{w}}.",
+      "cn": "狐狸尾巴很长。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We sat at the {{w}} end of the hall.",
+      "cn": "我们坐在大厅最末一排。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The car {{w}}ed us for two blocks.",
+      "cn": "那辆车尾随了我们两个街区。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tail 是尾巴",
+      "text": "tale 是故事。",
+      "wrong": "tell a tail",
+      "right": "tell a tale"
+    },
+    {
+      "tip": "摇尾巴 wag its tail",
+      "text": "不用 shake。",
+      "wrong": "shake its tail",
+      "right": "wag its tail"
+    },
+    {
+      "tip": "尾随用 tail 作动词",
+      "text": "不加 after 也可。",
+      "wrong": "tail after him 也对",
+      "right": "tail him 更简"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tail",
+        "尾巴",
+        "wag its tail"
+      ],
+      [
+        "tale",
+        "故事",
+        "a fairy tale"
+      ],
+      [
+        "paw",
+        "爪子",
+        "a dirty paw"
+      ],
+      [
+        "fur",
+        "毛",
+        "soft fur"
+      ],
+      [
+        "end",
+        "末端",
+        "the end of the line"
+      ]
+    ],
+    "chant": "尾巴 tail，故事 tale，同音不同字。"
+  },
+  "fills": [
+    {
+      "sentence": "The dog wagged its ___.",
+      "answer": "tail",
+      "hint": "尾巴"
+    },
+    {
+      "sentence": "A fox has a long ___.",
+      "answer": "tail",
+      "hint": "尾巴"
+    },
+    {
+      "sentence": "We sat at the ___ end of the hall.",
+      "answer": "tail",
+      "hint": "末尾"
+    },
+    {
+      "sentence": "The car ___ed us for two blocks.",
+      "answer": "tail",
+      "hint": "尾随"
+    },
+    {
+      "sentence": "The cat lifted its ___ and walked away.",
+      "answer": "tail",
+      "hint": "尾巴"
+    }
+  ],
+  "review": [
+    "复述门口摇尾巴的画面",
+    "tail 与 tale",
+    "wag its tail",
+    "动词义尾随"
+  ],
+  "writeSample": "The dog wagged its {{w}}."
+}

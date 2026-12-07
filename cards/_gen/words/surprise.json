@@ -1,0 +1,210 @@
+{
+  "word": "surprise",
+  "ipaUK": "səˈpraɪz",
+  "ipaUS": "sɚˈpraɪz",
+  "pos": "n./v.",
+  "gloss": "惊讶 · 意外之事 · 使惊讶",
+  "skin": {
+    "name": "惊讶 · 惊喜",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "surprise < 拉丁 super（突然）+ prendere（抓住）",
+    "origin": "突然被人从上面抓住",
+    "sense": "吓一跳、也指意外的礼物"
+  },
+  "scene": {
+    "main": "女孩蹲在纸箱前，一只彩色气球从箱口冲出来直往上飞——没想到会来这一下",
+    "sub": "人惊讶用 surprised，事惊人用 surprising",
+    "template": "surprise",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "surprise",
+      "p": "/səˈpraɪz/",
+      "m": "惊讶；惊喜"
+    },
+    {
+      "pos": "v.",
+      "w": "surprise",
+      "p": "/səˈpraɪz/",
+      "m": "使惊讶"
+    },
+    {
+      "pos": "adj.",
+      "w": "surprised",
+      "p": "/səˈpraɪzd/",
+      "m": "感到惊讶的"
+    },
+    {
+      "pos": "adj.",
+      "w": "surprising",
+      "p": "/səˈpraɪzɪŋ/",
+      "m": "令人惊讶的"
+    },
+    {
+      "pos": "adv.",
+      "w": "surprisingly",
+      "p": "/səˈpraɪzɪŋli/",
+      "m": "出乎意料地"
+    },
+    {
+      "pos": "n.",
+      "w": "shock",
+      "p": "/ʃɒk/",
+      "m": "震惊"
+    },
+    {
+      "pos": "n.",
+      "w": "gift",
+      "p": "/ɡɪft/",
+      "m": "礼物"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pleasant surprise",
+      "meaning": "惊喜"
+    },
+    {
+      "pattern": "to someone’s surprise",
+      "meaning": "令某人惊讶的是"
+    },
+    {
+      "pattern": "take someone by surprise",
+      "meaning": "使某人措手不及"
+    },
+    {
+      "pattern": "a surprise visit",
+      "meaning": "突然来访"
+    },
+    {
+      "pattern": "in surprise",
+      "meaning": "惊讶地"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What a pleasant {{w}}!",
+      "cn": "真是个惊喜！"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "To my {{w}}, the door was open.",
+      "cn": "让我惊讶的是，门开着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They gave her a {{w}} party.",
+      "cn": "他们给她办了个惊喜派对。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The question took me by {{w}}.",
+      "cn": "那个问题把我问住了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "to one’s surprise",
+      "text": "后接逗号，不接 to sb surprised。",
+      "wrong": "to my surprised",
+      "right": "to my surprise"
+    },
+    {
+      "tip": "surprise 可数",
+      "text": "a pleasant surprise。",
+      "wrong": "two surprise",
+      "right": "two surprises"
+    },
+    {
+      "tip": "人惊讶用 surprised",
+      "text": "the news is surprising。",
+      "wrong": "I am surprising",
+      "right": "I am surprised"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "surprise",
+        "惊讶；惊喜",
+        "a pleasant surprise"
+      ],
+      [
+        "surprised",
+        "感到惊讶的",
+        "I am surprised"
+      ],
+      [
+        "surprising",
+        "令人惊讶的",
+        "a surprising result"
+      ],
+      [
+        "shock",
+        "震惊",
+        "in shock"
+      ],
+      [
+        "amaze",
+        "使惊奇",
+        "amaze everyone"
+      ]
+    ],
+    "chant": "人 surprised，事 surprising，惊喜是 surprise。"
+  },
+  "fills": [
+    {
+      "sentence": "What a pleasant ___!",
+      "answer": "surprise",
+      "hint": "惊喜"
+    },
+    {
+      "sentence": "To my ___, the door was open.",
+      "answer": "surprise",
+      "hint": "惊讶"
+    },
+    {
+      "sentence": "They gave her a ___ party.",
+      "answer": "surprise",
+      "hint": "惊喜"
+    },
+    {
+      "sentence": "The question took me by ___.",
+      "answer": "surprise",
+      "hint": "措手不及"
+    },
+    {
+      "sentence": "She looked up in ___.",
+      "answer": "surprise",
+      "hint": "惊讶"
+    }
+  ],
+  "review": [
+    "复述气球冲天而降的画面",
+    "to my surprise",
+    "surprised / surprising",
+    "可数名词"
+  ],
+  "writeSample": "What a pleasant {{w}}!"
+}

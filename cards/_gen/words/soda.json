@@ -1,0 +1,210 @@
+{
+  "word": "soda",
+  "ipaUK": "ˈsəʊdə",
+  "ipaUS": "ˈsoʊdə",
+  "pos": "n.",
+  "gloss": "汽水 · 苏打水",
+  "skin": {
+    "name": "汽水 · 苏打水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "soda < 拉丁 soda（苏打）",
+    "origin": "带气的那种水",
+    "sense": "美国人多指甜汽水"
+  },
+  "scene": {
+    "main": "男孩把橙色汽水倒进玻璃杯，杯壁上爬满细小气泡——甜的、带气的瓶装饮料",
+    "sub": "小苏打是 baking soda，两回事",
+    "template": "soda",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "soda",
+      "p": "/ˈsəʊdə/",
+      "m": "汽水"
+    },
+    {
+      "pos": "n.",
+      "w": "water",
+      "p": "/ˈwɔːtə/",
+      "m": "水"
+    },
+    {
+      "pos": "n.",
+      "w": "juice",
+      "p": "/dʒuːs/",
+      "m": "果汁"
+    },
+    {
+      "pos": "n.",
+      "w": "drink",
+      "p": "/drɪŋk/",
+      "m": "饮料"
+    },
+    {
+      "pos": "n.",
+      "w": "bubble",
+      "p": "/ˈbʌbl/",
+      "m": "气泡"
+    },
+    {
+      "pos": "adj.",
+      "w": "fizzy",
+      "p": "/ˈfɪzi/",
+      "m": "有气的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sweet",
+      "p": "/swiːt/",
+      "m": "甜的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a can of soda",
+      "meaning": "一罐汽水"
+    },
+    {
+      "pattern": "soda water",
+      "meaning": "苏打水"
+    },
+    {
+      "pattern": "sugary soda",
+      "meaning": "含糖汽水"
+    },
+    {
+      "pattern": "a glass of soda",
+      "meaning": "一杯汽水"
+    },
+    {
+      "pattern": "baking soda",
+      "meaning": "小苏打"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Two glasses of {{w}}, please.",
+      "cn": "请来两杯汽水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He opened a can of {{w}} and drank half of it.",
+      "cn": "他开了一罐汽水，喝了一半。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Too much sugary {{w}} is bad for your teeth.",
+      "cn": "含糖汽水喝太多对牙不好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Add a spoon of baking {{w}} to the flour.",
+      "cn": "往面粉里加一勺小苏打。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "soda 在美式指甜汽水",
+      "text": "英式更常说 fizzy drink。",
+      "wrong": "soda 只指苏打水",
+      "right": "soda 美式指汽水"
+    },
+    {
+      "tip": "a can of soda",
+      "text": "量词用 can。",
+      "wrong": "a cup of soda",
+      "right": "a can of soda"
+    },
+    {
+      "tip": "小苏打是 baking soda",
+      "text": "不是 soda。",
+      "wrong": "soda 就是小苏打",
+      "right": "baking soda"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soda",
+        "汽水",
+        "a can of soda"
+      ],
+      [
+        "soda water",
+        "苏打水",
+        "a bottle of soda water"
+      ],
+      [
+        "juice",
+        "果汁",
+        "orange juice"
+      ],
+      [
+        "fizzy",
+        "有气的",
+        "a fizzy drink"
+      ],
+      [
+        "baking soda",
+        "小苏打",
+        "a spoon of baking soda"
+      ]
+    ],
+    "chant": "甜汽水叫 soda，小苏打是 baking soda。"
+  },
+  "fills": [
+    {
+      "sentence": "Two glasses of ___, please.",
+      "answer": "soda",
+      "hint": "汽水"
+    },
+    {
+      "sentence": "He opened a can of ___ and drank half of it.",
+      "answer": "soda",
+      "hint": "汽水"
+    },
+    {
+      "sentence": "Too much sugary ___ is bad for your teeth.",
+      "answer": "soda",
+      "hint": "汽水"
+    },
+    {
+      "sentence": "Add a spoon of baking ___ to the flour.",
+      "answer": "soda",
+      "hint": "小苏打"
+    },
+    {
+      "sentence": "I would like a cold ___ with ice.",
+      "answer": "soda",
+      "hint": "汽水"
+    }
+  ],
+  "review": [
+    "复述倒汽水的画面",
+    "美式指甜汽水",
+    "a can of soda",
+    "baking soda"
+  ],
+  "writeSample": "He opened a can of {{w}} and drank half of it."
+}

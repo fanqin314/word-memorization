@@ -1,0 +1,210 @@
+{
+  "word": "technology",
+  "ipaUK": "tekˈnɒlədʒi",
+  "ipaUS": "tekˈnɑːlədʒi",
+  "pos": "n.",
+  "gloss": "技术 · 科技",
+  "skin": {
+    "name": "技术 · 科技",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "technology < 希腊 tekhnē（技艺）+ logia（学问）",
+    "origin": "关于手艺的学问",
+    "sense": "把科学变成能用的东西"
+  },
+  "scene": {
+    "main": "她站在一条机械臂旁边，手里拿着平板在调参数——把科学变成能用的机器和办法",
+    "sub": "泛指科技不可数，多种技术用 technologies",
+    "template": "technology",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "technology",
+      "p": "/tekˈnɒlədʒi/",
+      "m": "技术"
+    },
+    {
+      "pos": "adj.",
+      "w": "technological",
+      "p": "/ˌteknəˈlɒdʒɪkl/",
+      "m": "技术的"
+    },
+    {
+      "pos": "adv.",
+      "w": "technologically",
+      "p": "/—/",
+      "m": "技术上"
+    },
+    {
+      "pos": "n.",
+      "w": "technologist",
+      "p": "/tekˈnɒlədʒɪst/",
+      "m": "技术专家"
+    },
+    {
+      "pos": "n.",
+      "w": "science",
+      "p": "/ˈsaɪəns/",
+      "m": "科学"
+    },
+    {
+      "pos": "n.",
+      "w": "machine",
+      "p": "/məˈʃiːn/",
+      "m": "机器"
+    },
+    {
+      "pos": "n.",
+      "w": "device",
+      "p": "/dɪˈvaɪs/",
+      "m": "装置"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "digital technology",
+      "meaning": "数字技术"
+    },
+    {
+      "pattern": "advanced technology",
+      "meaning": "先进技术"
+    },
+    {
+      "pattern": "information technology",
+      "meaning": "信息技术"
+    },
+    {
+      "pattern": "develop new technologies",
+      "meaning": "开发新技术"
+    },
+    {
+      "pattern": "modern technology",
+      "meaning": "现代科技"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} has changed how we work.",
+      "cn": "科技改变了我们的工作方式。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company invests in new {{w}}.",
+      "cn": "这家公司投资新技术。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Information {{w}} is now part of every job.",
+      "cn": "信息技术如今每行都离不开。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}}s are still too expensive.",
+      "cn": "这些技术还太贵。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "泛指科技不可数",
+      "text": "不说 a technology。",
+      "wrong": "a technology 是错的",
+      "right": "a technology 指一项技术"
+    },
+    {
+      "tip": "technological 是形容词",
+      "text": "技术上的。",
+      "wrong": "technology change",
+      "right": "technological change"
+    },
+    {
+      "tip": "复数 technologies",
+      "text": "指多项技术。",
+      "wrong": "technologys",
+      "right": "technologies"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "technology",
+        "技术",
+        "modern technology"
+      ],
+      [
+        "technique",
+        "技巧",
+        "a painting technique"
+      ],
+      [
+        "science",
+        "科学",
+        "basic science"
+      ],
+      [
+        "device",
+        "装置",
+        "a small device"
+      ],
+      [
+        "technological",
+        "技术的",
+        "technological progress"
+      ]
+    ],
+    "chant": "technology 是技术，technique 是技巧，两个别混。"
+  },
+  "fills": [
+    {
+      "sentence": "___ has changed how we work.",
+      "answer": "Technology",
+      "hint": "科技"
+    },
+    {
+      "sentence": "The company invests in new ___.",
+      "answer": "technology",
+      "hint": "技术"
+    },
+    {
+      "sentence": "Information ___ is now part of every job.",
+      "answer": "technology",
+      "hint": "技术"
+    },
+    {
+      "sentence": "These ___s are still too expensive.",
+      "answer": "technology",
+      "hint": "技术"
+    },
+    {
+      "sentence": "Modern ___ saves a lot of time.",
+      "answer": "technology",
+      "hint": "技术"
+    }
+  ],
+  "review": [
+    "复述机械臂调参的画面",
+    "不可数 / technologies",
+    "与 technique 区别",
+    "technological 形容词"
+  ],
+  "writeSample": "{{w}} has changed how we work."
+}

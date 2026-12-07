@@ -1,0 +1,210 @@
+{
+  "word": "safe",
+  "ipaUK": "seɪf",
+  "ipaUS": "seɪf",
+  "pos": "adj.",
+  "gloss": "安全的 · 稳妥的 · 保险箱",
+  "skin": {
+    "name": "安全的 · 保险箱",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "safe < 拉丁 salvus（未受伤）",
+    "origin": "身上一点事都没有",
+    "sense": "不出危险、也指保险箱"
+  },
+  "scene": {
+    "main": "妈妈走在边上，孩子戴着头盔骑小车，海面平平静静——没危险，不用提心吊胆",
+    "sub": "safe 是形容词，safety 才是名词",
+    "template": "safe",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "safe",
+      "p": "/seɪf/",
+      "m": "安全的"
+    },
+    {
+      "pos": "n.",
+      "w": "safety",
+      "p": "/ˈseɪfti/",
+      "m": "安全"
+    },
+    {
+      "pos": "adv.",
+      "w": "safely",
+      "p": "/ˈseɪfli/",
+      "m": "安全地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unsafe",
+      "p": "/ʌnˈseɪf/",
+      "m": "不安全的"
+    },
+    {
+      "pos": "n.",
+      "w": "danger",
+      "p": "/ˈdeɪndʒə/",
+      "m": "危险"
+    },
+    {
+      "pos": "adj.",
+      "w": "secure",
+      "p": "/sɪˈkjʊə/",
+      "m": "安全的；牢固的"
+    },
+    {
+      "pos": "v.",
+      "w": "protect",
+      "p": "/prəˈtekt/",
+      "m": "保护"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "safe and sound",
+      "meaning": "安然无恙"
+    },
+    {
+      "pattern": "safe drinking water",
+      "meaning": "安全饮用水"
+    },
+    {
+      "pattern": "a safe investment",
+      "meaning": "稳妥的投资"
+    },
+    {
+      "pattern": "keep someone safe",
+      "meaning": "保护某人安全"
+    },
+    {
+      "pattern": "a safe distance",
+      "meaning": "安全距离"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is it {{w}} to swim here?",
+      "cn": "在这儿游泳安全吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children arrived home {{w}} and sound.",
+      "cn": "孩子们安然无恙地到了家。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Keep your passport in a {{w}} place.",
+      "cn": "把护照放在安全的地方。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This is a {{w}} way to save money.",
+      "cn": "这是一种稳妥的存钱方式。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "safe 是形容词",
+      "text": "名词是 safety。",
+      "wrong": "safe 也作名词表「安全」",
+      "right": "safe 指保险箱"
+    },
+    {
+      "tip": "a safe place",
+      "text": "前面要冠词。",
+      "wrong": "safe place 直接连用",
+      "right": "a safe place"
+    },
+    {
+      "tip": "比较级 safer",
+      "text": "不是 more safe。",
+      "wrong": "more safe",
+      "right": "safer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "safe",
+        "安全的",
+        "a safe place"
+      ],
+      [
+        "safety",
+        "安全（名词）",
+        "road safety"
+      ],
+      [
+        "securely",
+        "牢固地",
+        "tie it securely"
+      ],
+      [
+        "unsafe",
+        "不安全的",
+        "an unsafe bridge"
+      ],
+      [
+        "a safe",
+        "保险箱",
+        "money in the safe"
+      ]
+    ],
+    "chant": "人安全是 safe，安全这件事是 safety，墙上那个铁箱也叫 safe。"
+  },
+  "fills": [
+    {
+      "sentence": "Is it ___ to swim here?",
+      "answer": "safe",
+      "hint": "安全的"
+    },
+    {
+      "sentence": "The children arrived home ___ and sound.",
+      "answer": "safe",
+      "hint": "安然无恙"
+    },
+    {
+      "sentence": "Keep your passport in a ___ place.",
+      "answer": "safe",
+      "hint": "安全的"
+    },
+    {
+      "sentence": "This is a ___ way to save money.",
+      "answer": "safe",
+      "hint": "稳妥的"
+    },
+    {
+      "sentence": "Put the money in the ___.",
+      "answer": "safe",
+      "hint": "保险箱"
+    }
+  ],
+  "review": [
+    "复述海边骑车的画面",
+    "safe / safety 词性",
+    "safe and sound",
+    "保险箱也叫 safe"
+  ],
+  "writeSample": "Is it {{w}} to swim here?"
+}

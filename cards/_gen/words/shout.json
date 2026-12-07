@@ -1,0 +1,210 @@
+{
+  "word": "shout",
+  "ipaUK": "ʃaʊt",
+  "ipaUS": "ʃaʊt",
+  "pos": "v./n.",
+  "gloss": "喊叫 · 喊声",
+  "skin": {
+    "name": "喊叫",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "shout < 古诺斯语 skuta（推出去）",
+    "origin": "把声音使劲甩出去",
+    "sense": "远的人也能听见"
+  },
+  "scene": {
+    "main": "他站在溪边的石头上，两只手拢在嘴边，朝远处的山谷大声喊——把声音使劲甩出去",
+    "sub": "shout at 带火气，shout to 只为让人听见",
+    "template": "shout",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "shout",
+      "p": "/ʃaʊt/",
+      "m": "喊叫"
+    },
+    {
+      "pos": "n.",
+      "w": "shout",
+      "p": "/ʃaʊt/",
+      "m": "喊声"
+    },
+    {
+      "pos": "v.",
+      "w": "yell",
+      "p": "/jel/",
+      "m": "大叫"
+    },
+    {
+      "pos": "v.",
+      "w": "whisper",
+      "p": "/ˈwɪspə/",
+      "m": "低语"
+    },
+    {
+      "pos": "v.",
+      "w": "call",
+      "p": "/kɔːl/",
+      "m": "呼唤"
+    },
+    {
+      "pos": "n.",
+      "w": "noise",
+      "p": "/nɔɪz/",
+      "m": "噪音"
+    },
+    {
+      "pos": "adj.",
+      "w": "loud",
+      "p": "/laʊd/",
+      "m": "大声的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "shout for help",
+      "meaning": "大声求助"
+    },
+    {
+      "pattern": "shout at someone",
+      "meaning": "冲某人大喊"
+    },
+    {
+      "pattern": "shout to someone",
+      "meaning": "向某人高声喊"
+    },
+    {
+      "pattern": "a shout of joy",
+      "meaning": "欢呼声"
+    },
+    {
+      "pattern": "shout out",
+      "meaning": "喊出来"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not {{w}} at me, I can hear you.",
+      "cn": "别冲我喊，我听得见。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed to us from the other side.",
+      "cn": "他在对面朝我们喊。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}}ed for help but nobody came.",
+      "cn": "她大声呼救但没人来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} of joy went up from the crowd.",
+      "cn": "人群中爆发出一片欢呼。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shout at 带火气",
+      "text": "shout to 只是让人听见。",
+      "wrong": "shout to 表生气",
+      "right": "shout at 才表生气"
+    },
+    {
+      "tip": "shout 后不接宾语也可",
+      "text": "He shouted loudly。",
+      "wrong": "He shouted loudly. 错",
+      "right": "He shouted loudly. 对"
+    },
+    {
+      "tip": "喊声也用 shout",
+      "text": "a shout for help。",
+      "wrong": "a shouting for help",
+      "right": "a shout for help"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shout",
+        "大声喊",
+        "shout for help"
+      ],
+      [
+        "yell",
+        "尖叫",
+        "yell at the dog"
+      ],
+      [
+        "whisper",
+        "低声说",
+        "whisper a secret"
+      ],
+      [
+        "call",
+        "呼唤",
+        "call my name"
+      ],
+      [
+        "cry",
+        "哭；叫喊",
+        "cry out in pain"
+      ]
+    ],
+    "chant": "喊人用 shout to，冲人发火用 shout at。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not ___ at me, I can hear you.",
+      "answer": "shout",
+      "hint": "喊"
+    },
+    {
+      "sentence": "He ___ed to us from the other side.",
+      "answer": "shout",
+      "hint": "喊"
+    },
+    {
+      "sentence": "She ___ed for help but nobody came.",
+      "answer": "shout",
+      "hint": "呼喊"
+    },
+    {
+      "sentence": "A ___ of joy went up from the crowd.",
+      "answer": "shout",
+      "hint": "欢呼"
+    },
+    {
+      "sentence": "Please ___ louder so they can hear.",
+      "answer": "shout",
+      "hint": "喊"
+    }
+  ],
+  "review": [
+    "复述溪边喊山的画面",
+    "shout at / to",
+    "名词也是 shout",
+    "与 whisper 相对"
+  ],
+  "writeSample": "She {{w}}ed for help but nobody came."
+}

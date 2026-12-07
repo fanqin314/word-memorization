@@ -1,0 +1,210 @@
+{
+  "word": "spider",
+  "ipaUK": "ˈspaɪdə",
+  "ipaUS": "ˈspaɪdər",
+  "pos": "n.",
+  "gloss": "蜘蛛",
+  "skin": {
+    "name": "蜘蛛",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "spider < 古英语 spinnan（纺）",
+    "origin": "会纺线的那种小东西",
+    "sense": "八条腿、结网"
+  },
+  "scene": {
+    "main": "一只大蜘蛛挂在蛛网中间，八条腿撑开，叶子在旁边——吐丝结网、八条腿的那种",
+    "sub": "八条腿，不算昆虫",
+    "template": "spider",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "spider",
+      "p": "/ˈspaɪdə/",
+      "m": "蜘蛛"
+    },
+    {
+      "pos": "n.",
+      "w": "web",
+      "p": "/web/",
+      "m": "网"
+    },
+    {
+      "pos": "n.",
+      "w": "insect",
+      "p": "/ˈɪnsekt/",
+      "m": "昆虫"
+    },
+    {
+      "pos": "n.",
+      "w": "leg",
+      "p": "/leɡ/",
+      "m": "腿"
+    },
+    {
+      "pos": "n.",
+      "w": "bite",
+      "p": "/baɪt/",
+      "m": "咬；咬伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "poisonous",
+      "p": "/ˈpɔɪzənəs/",
+      "m": "有毒的"
+    },
+    {
+      "pos": "n.",
+      "w": "silk",
+      "p": "/sɪlk/",
+      "m": "丝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a spider web",
+      "meaning": "蜘蛛网"
+    },
+    {
+      "pattern": "a spider bite",
+      "meaning": "蜘蛛咬伤"
+    },
+    {
+      "pattern": "a hairy spider",
+      "meaning": "毛茸茸的蜘蛛"
+    },
+    {
+      "pattern": "a spider’s web",
+      "meaning": "蜘蛛的网"
+    },
+    {
+      "pattern": "spiders and insects",
+      "meaning": "蜘蛛和昆虫"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "There is a {{w}} in the bath.",
+      "cn": "浴缸里有只蜘蛛。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A {{w}} was sitting in the middle of its web.",
+      "cn": "一只蜘蛛趴在网中央。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Most {{w}}s are harmless to people.",
+      "cn": "多数蜘蛛对人无害。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} has eight legs, not six.",
+      "cn": "蜘蛛有八条腿，不是六条。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "蜘蛛不是昆虫",
+      "text": "昆虫六条腿。",
+      "wrong": "spiders are insects",
+      "right": "spiders are not insects"
+    },
+    {
+      "tip": "复数 spiders",
+      "text": "不是 spideres。",
+      "wrong": "spideres",
+      "right": "spiders"
+    },
+    {
+      "tip": "网是 web",
+      "text": "不是 net（网兜）。",
+      "wrong": "spider net",
+      "right": "spider web"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "spider",
+        "蜘蛛",
+        "a black spider"
+      ],
+      [
+        "insect",
+        "昆虫",
+        "a small insect"
+      ],
+      [
+        "web",
+        "网",
+        "spin a web"
+      ],
+      [
+        "ant",
+        "蚂蚁",
+        "a line of ants"
+      ],
+      [
+        "worm",
+        "虫；蚯蚓",
+        "a fat worm"
+      ]
+    ],
+    "chant": "六条腿是昆虫，八条腿是蜘蛛。"
+  },
+  "fills": [
+    {
+      "sentence": "There is a ___ in the bath.",
+      "answer": "spider",
+      "hint": "蜘蛛"
+    },
+    {
+      "sentence": "A ___ was sitting in the middle of its web.",
+      "answer": "spider",
+      "hint": "蜘蛛"
+    },
+    {
+      "sentence": "Most ___s are harmless to people.",
+      "answer": "spider",
+      "hint": "蜘蛛"
+    },
+    {
+      "sentence": "The ___ has eight legs, not six.",
+      "answer": "spider",
+      "hint": "蜘蛛"
+    },
+    {
+      "sentence": "She is afraid of ___s.",
+      "answer": "spider",
+      "hint": "蜘蛛"
+    }
+  ],
+  "review": [
+    "复述蛛网上的画面",
+    "八条腿不是昆虫",
+    "spider web",
+    "复数 spiders"
+  ],
+  "writeSample": "A {{w}} was sitting in the middle of its web."
+}

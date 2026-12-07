@@ -1,0 +1,210 @@
+{
+  "word": "soft",
+  "ipaUK": "sɒft",
+  "ipaUS": "sɔːft",
+  "pos": "adj.",
+  "gloss": "柔软的 · 轻柔的 · 心软的",
+  "skin": {
+    "name": "软的 · 柔和的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "soft < 古英语 softe（温和）",
+    "origin": "一按就陷下去",
+    "sense": "声音、光、态度都能用"
+  },
+  "scene": {
+    "main": "一只手往那只绿色坐垫上按下去，指头整个陷进去，垫子没弹——压下去不顶手的东西",
+    "sub": "修饰动作要用 softly",
+    "template": "soft",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "soft",
+      "p": "/sɒft/",
+      "m": "软的"
+    },
+    {
+      "pos": "v.",
+      "w": "soften",
+      "p": "/ˈsɒfn/",
+      "m": "使变软"
+    },
+    {
+      "pos": "adv.",
+      "w": "softly",
+      "p": "/ˈsɒftli/",
+      "m": "轻柔地"
+    },
+    {
+      "pos": "n.",
+      "w": "softness",
+      "p": "/ˈsɒftnəs/",
+      "m": "柔软"
+    },
+    {
+      "pos": "adj.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "硬的"
+    },
+    {
+      "pos": "adj.",
+      "w": "gentle",
+      "p": "/ˈdʒentl/",
+      "m": "温和的"
+    },
+    {
+      "pos": "adj.",
+      "w": "smooth",
+      "p": "/smuːð/",
+      "m": "光滑的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "soft skin",
+      "meaning": "柔软的皮肤"
+    },
+    {
+      "pattern": "a soft voice",
+      "meaning": "轻柔的声音"
+    },
+    {
+      "pattern": "soft lighting",
+      "meaning": "柔和的灯光"
+    },
+    {
+      "pattern": "be soft on",
+      "meaning": "对……宽容"
+    },
+    {
+      "pattern": "a soft landing",
+      "meaning": "软着陆"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This pillow is too {{w}}.",
+      "cn": "这枕头太软了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She spoke in a {{w}} voice.",
+      "cn": "她用轻柔的声音说话。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The room was lit by {{w}} light.",
+      "cn": "房间被柔和的光照着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He is too {{w}} with his students.",
+      "cn": "他对学生太松了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "soft 是形容词",
+      "text": "修饰说话用 softly。",
+      "wrong": "speak soft",
+      "right": "speak softly"
+    },
+    {
+      "tip": "soft 不只指手感",
+      "text": "声音光线态度都行。",
+      "wrong": "a soft voice 表手感",
+      "right": "a soft voice 表声音轻"
+    },
+    {
+      "tip": "比较级 softer",
+      "text": "不是 more soft。",
+      "wrong": "more soft",
+      "right": "softer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soft",
+        "软的",
+        "a soft pillow"
+      ],
+      [
+        "softly",
+        "轻柔地",
+        "speak softly"
+      ],
+      [
+        "hard",
+        "硬的",
+        "a hard bed"
+      ],
+      [
+        "gentle",
+        "温和的",
+        "a gentle touch"
+      ],
+      [
+        "smooth",
+        "光滑的",
+        "smooth skin"
+      ]
+    ],
+    "chant": "东西软是 soft，说话轻是 softly，副词别忘了 -ly。"
+  },
+  "fills": [
+    {
+      "sentence": "This pillow is too ___.",
+      "answer": "soft",
+      "hint": "软"
+    },
+    {
+      "sentence": "She spoke in a ___ voice.",
+      "answer": "soft",
+      "hint": "轻柔的"
+    },
+    {
+      "sentence": "The room was lit by ___ light.",
+      "answer": "soft",
+      "hint": "柔和的"
+    },
+    {
+      "sentence": "He is too ___ with his students.",
+      "answer": "soft",
+      "hint": "心软的"
+    },
+    {
+      "sentence": "The bread was fresh and ___.",
+      "answer": "soft",
+      "hint": "软的"
+    }
+  ],
+  "review": [
+    "复述按坐垫的画面",
+    "soft / softly",
+    "可形容声音光线",
+    "与 hard 相对"
+  ],
+  "writeSample": "She spoke in a {{w}} voice."
+}

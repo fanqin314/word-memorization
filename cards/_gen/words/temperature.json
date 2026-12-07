@@ -1,0 +1,210 @@
+{
+  "word": "temperature",
+  "ipaUK": "ˈtemprətʃə",
+  "ipaUS": "ˈtemprətʃər",
+  "pos": "n.",
+  "gloss": "温度 · 气温 · 体温",
+  "skin": {
+    "name": "温度 · 体温",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "temperature < 拉丁 temperatura（适度混合）",
+    "origin": "冷热混到某个程度",
+    "sense": "体温发烧也用它"
+  },
+  "scene": {
+    "main": "桌上立着温度计，旁边一杯冒热气的饮品，还有几块冰——冷热到了什么程度",
+    "sub": "have a temperature 常指发烧",
+    "template": "temperature",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "temperature",
+      "p": "/ˈtemprətʃə/",
+      "m": "温度"
+    },
+    {
+      "pos": "n.",
+      "w": "degree",
+      "p": "/dɪˈɡriː/",
+      "m": "度"
+    },
+    {
+      "pos": "n.",
+      "w": "heat",
+      "p": "/hiːt/",
+      "m": "热"
+    },
+    {
+      "pos": "n.",
+      "w": "cold",
+      "p": "/kəʊld/",
+      "m": "冷"
+    },
+    {
+      "pos": "n.",
+      "w": "weather",
+      "p": "/ˈweðə/",
+      "m": "天气"
+    },
+    {
+      "pos": "n.",
+      "w": "thermometer",
+      "p": "/θəˈmɒmɪtə/",
+      "m": "温度计"
+    },
+    {
+      "pos": "n.",
+      "w": "fever",
+      "p": "/ˈfiːvə/",
+      "m": "发烧"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "room temperature",
+      "meaning": "室温"
+    },
+    {
+      "pattern": "body temperature",
+      "meaning": "体温"
+    },
+    {
+      "pattern": "take someone’s temperature",
+      "meaning": "测量某人的体温"
+    },
+    {
+      "pattern": "have a temperature",
+      "meaning": "发烧"
+    },
+    {
+      "pattern": "high temperature",
+      "meaning": "高温"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} dropped below zero last night.",
+      "cn": "昨晚气温降到零下。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Serve the cake at room {{w}}.",
+      "cn": "蛋糕室温下上桌。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The nurse took his {{w}}.",
+      "cn": "护士量了他的体温。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She has a {{w}} and should stay in bed.",
+      "cn": "她发烧了，该躺着。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "说温度用 at a temperature",
+      "text": "of 也可。",
+      "wrong": "in a temperature",
+      "right": "at a temperature"
+    },
+    {
+      "tip": "have a temperature 是发烧",
+      "text": "不是「有体温」。",
+      "wrong": "have a temperature 表有体温",
+      "right": "have a temperature 表发烧"
+    },
+    {
+      "tip": "度数 degree 用复数",
+      "text": "thirty degrees。",
+      "wrong": "thirty degree",
+      "right": "thirty degrees"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "temperature",
+        "温度",
+        "room temperature"
+      ],
+      [
+        "degree",
+        "度",
+        "thirty degrees"
+      ],
+      [
+        "fever",
+        "发烧",
+        "a high fever"
+      ],
+      [
+        "heat",
+        "热",
+        "the heat of summer"
+      ],
+      [
+        "weather",
+        "天气",
+        "cold weather"
+      ]
+    ],
+    "chant": "量体温 take the temperature，发烧 have a temperature。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ dropped below zero last night.",
+      "answer": "temperature",
+      "hint": "气温"
+    },
+    {
+      "sentence": "Serve the cake at room ___.",
+      "answer": "temperature",
+      "hint": "温度"
+    },
+    {
+      "sentence": "The nurse took his ___.",
+      "answer": "temperature",
+      "hint": "体温"
+    },
+    {
+      "sentence": "She has a ___ and should stay in bed.",
+      "answer": "temperature",
+      "hint": "发烧"
+    },
+    {
+      "sentence": "The ___ inside was comfortable.",
+      "answer": "temperature",
+      "hint": "温度"
+    }
+  ],
+  "review": [
+    "复述温度计冰块的画面",
+    "at a temperature",
+    "have a temperature",
+    "degrees 复数"
+  ],
+  "writeSample": "The {{w}} dropped below zero last night."
+}

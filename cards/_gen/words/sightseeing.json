@@ -1,0 +1,210 @@
+{
+  "word": "sightseeing",
+  "ipaUK": "ˈsaɪtsiːɪŋ",
+  "ipaUS": "ˈsaɪtsiːɪŋ",
+  "pos": "n.",
+  "gloss": "观光 · 游览",
+  "skin": {
+    "name": "观光",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "sightseeing < sight（景色）+ seeing（看）",
+    "origin": "专程去看景这件事",
+    "sense": "到陌生地方挨个看"
+  },
+  "scene": {
+    "main": "一车人坐在红色双层巴士顶层，仰头看老城的尖顶——到陌生地方把景点挨个看一遍",
+    "sub": "不可数，go sightseeing 不加 a",
+    "template": "sightseeing",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sightseeing",
+      "p": "/ˈsaɪtsiːɪŋ/",
+      "m": "观光"
+    },
+    {
+      "pos": "v.",
+      "w": "sightsee",
+      "p": "/ˈsaɪtsiː/",
+      "m": "观光"
+    },
+    {
+      "pos": "n.",
+      "w": "sightseer",
+      "p": "/ˈsaɪtsiːə/",
+      "m": "观光客"
+    },
+    {
+      "pos": "n.",
+      "w": "sight",
+      "p": "/saɪt/",
+      "m": "景色；视力"
+    },
+    {
+      "pos": "n.",
+      "w": "tourist",
+      "p": "/ˈtʊərɪst/",
+      "m": "游客"
+    },
+    {
+      "pos": "n.",
+      "w": "tour",
+      "p": "/tʊə/",
+      "m": "游览"
+    },
+    {
+      "pos": "n.",
+      "w": "guide",
+      "p": "/ɡaɪd/",
+      "m": "导游"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "go sightseeing",
+      "meaning": "去观光"
+    },
+    {
+      "pattern": "a sightseeing tour",
+      "meaning": "观光之旅"
+    },
+    {
+      "pattern": "a sightseeing bus",
+      "meaning": "观光巴士"
+    },
+    {
+      "pattern": "a sightseeing trip",
+      "meaning": "观光行程"
+    },
+    {
+      "pattern": "do some sightseeing",
+      "meaning": "逛几个景点"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We went {{w}} after breakfast.",
+      "cn": "早饭后我们去观光了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} bus stops at every old bridge.",
+      "cn": "观光巴士每座老桥都停。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "There is little time for {{w}}.",
+      "cn": "没多少时间观光。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Most visitors spend a day {{w}}.",
+      "cn": "多数游客花一天时间逛景点。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go sightseeing 不加 a",
+      "text": "sightseeing 不可数。",
+      "wrong": "go a sightseeing",
+      "right": "go sightseeing"
+    },
+    {
+      "tip": "sightseeing 是名词",
+      "text": "不说 We sightseeing。",
+      "wrong": "We sightseeing yesterday.",
+      "right": "We went sightseeing."
+    },
+    {
+      "tip": "sight 与 sightseeing 不同",
+      "text": "sight 是景色。",
+      "wrong": "sightseeing 指视力",
+      "right": "sight 才指视力"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sightseeing",
+        "观光",
+        "go sightseeing"
+      ],
+      [
+        "sight",
+        "景色",
+        "a beautiful sight"
+      ],
+      [
+        "tour",
+        "游览",
+        "a city tour"
+      ],
+      [
+        "tourist",
+        "游客",
+        "a foreign tourist"
+      ],
+      [
+        "guide",
+        "导游",
+        "a local guide"
+      ]
+    ],
+    "chant": "看景是 sightseeing，景色是 sight，看的人是 sightseer。"
+  },
+  "fills": [
+    {
+      "sentence": "We went ___ after breakfast.",
+      "answer": "sightseeing",
+      "hint": "观光"
+    },
+    {
+      "sentence": "The ___ bus stops at every old bridge.",
+      "answer": "sightseeing",
+      "hint": "观光"
+    },
+    {
+      "sentence": "There is little time for ___.",
+      "answer": "sightseeing",
+      "hint": "观光"
+    },
+    {
+      "sentence": "Most visitors spend a day ___.",
+      "answer": "sightseeing",
+      "hint": "逛景点"
+    },
+    {
+      "sentence": "They did some ___ in the old town.",
+      "answer": "sightseeing",
+      "hint": "观光"
+    }
+  ],
+  "review": [
+    "复述双层巴士的画面",
+    "不可数",
+    "go sightseeing",
+    "sight 与 sightseeing 分工"
+  ],
+  "writeSample": "We went {{w}} after breakfast."
+}

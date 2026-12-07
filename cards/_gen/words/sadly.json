@@ -1,0 +1,210 @@
+{
+  "word": "sadly",
+  "ipaUK": "ˈsædli",
+  "ipaUS": "ˈsædli",
+  "pos": "adv.",
+  "gloss": "悲伤地 · 遗憾的是",
+  "skin": {
+    "name": "悲伤地 · 遗憾的是",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sadly < sad（难过）+ -ly（地）",
+    "origin": "难受的那种样子",
+    "sense": "心里沉下去，脸上带出来"
+  },
+  "scene": {
+    "main": "站台上穿红外套的小女孩抬手挥着，火车已经开走——心里不好受又哭不出来，就是这个词",
+    "sub": "句首的 Sadly 常是「可惜」，不是哭",
+    "template": "sadly",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sad",
+      "p": "/sæd/",
+      "m": "难过的；令人难过的"
+    },
+    {
+      "pos": "adv.",
+      "w": "sadly",
+      "p": "/ˈsædli/",
+      "m": "悲伤地；遗憾的是"
+    },
+    {
+      "pos": "n.",
+      "w": "sadness",
+      "p": "/ˈsædnəs/",
+      "m": "悲伤"
+    },
+    {
+      "pos": "v.",
+      "w": "sadden",
+      "p": "/ˈsædn/",
+      "m": "使难过"
+    },
+    {
+      "pos": "adj.",
+      "w": "unhappy",
+      "p": "/ʌnˈhæpi/",
+      "m": "不高兴的"
+    },
+    {
+      "pos": "adv.",
+      "w": "unfortunately",
+      "p": "/ʌnˈfɔːtʃənətli/",
+      "m": "不幸地"
+    },
+    {
+      "pos": "adj.",
+      "w": "happy",
+      "p": "/ˈhæpi/",
+      "m": "高兴的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "smile sadly",
+      "meaning": "伤感地微笑"
+    },
+    {
+      "pattern": "sadly lacking",
+      "meaning": "严重不足"
+    },
+    {
+      "pattern": "sadly missed",
+      "meaning": "深受怀念的"
+    },
+    {
+      "pattern": "say sadly",
+      "meaning": "难过地说"
+    },
+    {
+      "pattern": "sadly, no",
+      "meaning": "很遗憾，不行"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She looked at the empty seat {{w}}.",
+      "cn": "她难过地望着那个空座位。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}, the old theatre was pulled down last year.",
+      "cn": "遗憾的是，那座老剧院去年被拆了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He shook his head {{w}} and walked away.",
+      "cn": "他难过地摇摇头走开了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}, few students came to the talk.",
+      "cn": "遗憾的是，来听讲座的学生很少。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "句首 sadly 是「遗憾的是」",
+      "text": "修饰整句，不是「悲伤地」。",
+      "wrong": "Sadly, he was late. 只说难过",
+      "right": "Sadly, he was late. 表可惜"
+    },
+    {
+      "tip": "sad 是形容词",
+      "text": "不能说 He looked sadly 的错，但 she is sadly 不对。",
+      "wrong": "She is sadly today.",
+      "right": "She is sad today."
+    },
+    {
+      "tip": "sadly 不能变比较级",
+      "text": "没有 more sadly 的常用写法。",
+      "wrong": "more sadly",
+      "right": "in a sadder way"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sadly",
+        "悲伤地；遗憾的是",
+        "He spoke sadly."
+      ],
+      [
+        "sad",
+        "难过的",
+        "He looks sad."
+      ],
+      [
+        "sadness",
+        "悲伤",
+        "a feeling of sadness"
+      ],
+      [
+        "unfortunately",
+        "不幸地",
+        "Unfortunately, it rained."
+      ],
+      [
+        "happily",
+        "高兴地",
+        "They left happily."
+      ]
+    ],
+    "chant": "形容词 sad，副词 sadly，名词 sadness，句首用就是「可惜」。"
+  },
+  "fills": [
+    {
+      "sentence": "She looked at the empty seat ___.",
+      "answer": "sadly",
+      "hint": "难过地"
+    },
+    {
+      "sentence": "___, the old theatre was pulled down last year.",
+      "answer": "Sadly",
+      "hint": "遗憾的是"
+    },
+    {
+      "sentence": "He shook his head ___ and walked away.",
+      "answer": "sadly",
+      "hint": "难过地"
+    },
+    {
+      "sentence": "___, few students came to the talk.",
+      "answer": "Sadly",
+      "hint": "遗憾的是"
+    },
+    {
+      "sentence": "\"I lost my key,\" she said ___.",
+      "answer": "sadly",
+      "hint": "难过地"
+    }
+  ],
+  "review": [
+    "复述站台挥手的画面",
+    "sadly 句首表「可惜」",
+    "sad / sadly / sadness",
+    "与 unfortunately 的区别"
+  ],
+  "writeSample": "___, the old theatre was pulled down last year."
+}

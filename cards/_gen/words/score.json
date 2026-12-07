@@ -1,0 +1,210 @@
+{
+  "word": "score",
+  "ipaUK": "skɔː",
+  "ipaUS": "skɔːr",
+  "pos": "n./v.",
+  "gloss": "得分 · 分数 · 配乐",
+  "skin": {
+    "name": "得分 · 分数",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "score < 古诺斯语 skor（刻痕）",
+    "origin": "古人在木头上刻道记数",
+    "sense": "比赛考试都拿它论高低"
+  },
+  "scene": {
+    "main": "两个人趴在棋盘上数格子，谁多谁少一眼看出来——比赛和考试都拿它论高低",
+    "sub": "动词也读同一个音，进球就是 score a goal",
+    "template": "score",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "score",
+      "p": "/skɔː/",
+      "m": "得分；分数"
+    },
+    {
+      "pos": "v.",
+      "w": "score",
+      "p": "/skɔː/",
+      "m": "得分"
+    },
+    {
+      "pos": "n.",
+      "w": "scorer",
+      "p": "/ˈskɔːrə/",
+      "m": "得分者"
+    },
+    {
+      "pos": "n.",
+      "w": "point",
+      "p": "/pɔɪnt/",
+      "m": "分数；点"
+    },
+    {
+      "pos": "n.",
+      "w": "mark",
+      "p": "/mɑːk/",
+      "m": "分数"
+    },
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "进球"
+    },
+    {
+      "pos": "adj.",
+      "w": "scoreless",
+      "p": "/ˈskɔːləs/",
+      "m": "零分的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a high score",
+      "meaning": "高分"
+    },
+    {
+      "pattern": "score a goal",
+      "meaning": "进球得分"
+    },
+    {
+      "pattern": "test scores",
+      "meaning": "考试分数"
+    },
+    {
+      "pattern": "a film score",
+      "meaning": "电影配乐"
+    },
+    {
+      "pattern": "keep score",
+      "meaning": "记分"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What was the final {{w}}?",
+      "cn": "最后比分是多少？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d twenty points in the last minute.",
+      "cn": "她在最后一分钟得了二十分。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His test {{w}}s improved a lot.",
+      "cn": "他的考试分数提高了很多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Who is keeping {{w}} tonight?",
+      "cn": "今晚谁记分？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "分数常用复数 scores",
+      "text": "某一次分数可说 a score。",
+      "wrong": "test score 只有一个",
+      "right": "test scores 常用复数"
+    },
+    {
+      "tip": "score 作动词是得分",
+      "text": "score a goal 就是进球。",
+      "wrong": "score a goal 表参加比赛",
+      "right": "score a goal 表进球"
+    },
+    {
+      "tip": "比较 the score was",
+      "text": "比分会用单数。",
+      "wrong": "the scores was",
+      "right": "the score was"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "score",
+        "得分；分数",
+        "a high score"
+      ],
+      [
+        "point",
+        "分（单位）",
+        "two points"
+      ],
+      [
+        "mark",
+        "分数（作业）",
+        "full marks"
+      ],
+      [
+        "goal",
+        "进球",
+        "score a goal"
+      ],
+      [
+        "grade",
+        "等级成绩",
+        "a good grade"
+      ]
+    ],
+    "chant": "刻痕记数就是 score，进球得分、考试打分全靠它。"
+  },
+  "fills": [
+    {
+      "sentence": "What was the final ___?",
+      "answer": "score",
+      "hint": "比分"
+    },
+    {
+      "sentence": "She ___d twenty points in the last minute.",
+      "answer": "score",
+      "hint": "得分"
+    },
+    {
+      "sentence": "His test ___s improved a lot.",
+      "answer": "score",
+      "hint": "分数"
+    },
+    {
+      "sentence": "Who is keeping ___ tonight?",
+      "answer": "score",
+      "hint": "记分"
+    },
+    {
+      "sentence": "He ___d the winning goal.",
+      "answer": "score",
+      "hint": "踢进"
+    }
+  ],
+  "review": [
+    "复述棋盘数分的画面",
+    "考试分数也用 scores",
+    "score a goal",
+    "keep score"
+  ],
+  "writeSample": "His test {{w}}s improved a lot."
+}

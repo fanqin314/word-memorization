@@ -1,0 +1,210 @@
+{
+  "word": "serve",
+  "ipaUK": "sɜːv",
+  "ipaUS": "sɜːrv",
+  "pos": "v.",
+  "gloss": "端上 · 服务 · 用作",
+  "skin": {
+    "name": "端上 · 服务",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "serve < 拉丁 servire（服侍）",
+    "origin": "站在人旁边听他使唤",
+    "sense": "把饭菜送到面前这件事"
+  },
+  "scene": {
+    "main": "她端着盘子走到桌边，把菜轻轻放在客人面前——把饭和菜送到人面前这件事",
+    "sub": "serve as 是「充当」，不是服务",
+    "template": "serve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "serve",
+      "p": "/sɜːv/",
+      "m": "端上；服务"
+    },
+    {
+      "pos": "n.",
+      "w": "service",
+      "p": "/ˈsɜːvɪs/",
+      "m": "服务"
+    },
+    {
+      "pos": "n.",
+      "w": "server",
+      "p": "/ˈsɜːvə/",
+      "m": "服务员；服务器"
+    },
+    {
+      "pos": "n.",
+      "w": "serving",
+      "p": "/ˈsɜːvɪŋ/",
+      "m": "一份（食物）"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "waiter",
+      "p": "/ˈweɪtə/",
+      "m": "男服务员"
+    },
+    {
+      "pos": "n.",
+      "w": "dish",
+      "p": "/dɪʃ/",
+      "m": "一道菜"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "serve a meal",
+      "meaning": "上餐"
+    },
+    {
+      "pattern": "serve customers",
+      "meaning": "接待顾客"
+    },
+    {
+      "pattern": "serve the community",
+      "meaning": "服务社区"
+    },
+    {
+      "pattern": "serve as",
+      "meaning": "用作；充当"
+    },
+    {
+      "pattern": "serve time",
+      "meaning": "服刑"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Breakfast is {{w}}d from seven to nine.",
+      "cn": "早餐七点到九点供应。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d us a bowl of hot soup.",
+      "cn": "她给我们端上一碗热汤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This room {{w}}s as a small office.",
+      "cn": "这间屋子当作小办公室用。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop {{w}}s customers until ten at night.",
+      "cn": "这家店接待顾客到晚上十点。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "serve 是及物动词",
+      "text": "serve us 直接接人。",
+      "wrong": "serve to us",
+      "right": "serve us"
+    },
+    {
+      "tip": "serve as 表充当",
+      "text": "as 不能省。",
+      "wrong": "serve a role of",
+      "right": "serve as a role"
+    },
+    {
+      "tip": "端上菜不说 give",
+      "text": "用 serve。",
+      "wrong": "give the soup",
+      "right": "serve the soup"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "serve",
+        "端上；服务",
+        "serve dinner"
+      ],
+      [
+        "service",
+        "服务（名词）",
+        "good service"
+      ],
+      [
+        "serve as",
+        "充当",
+        "serve as a guide"
+      ],
+      [
+        "offer",
+        "提供",
+        "offer help"
+      ],
+      [
+        "waiter",
+        "服务员",
+        "call the waiter"
+      ]
+    ],
+    "chant": "端菜是 serve，服务这件事是 service，人就是 waiter。"
+  },
+  "fills": [
+    {
+      "sentence": "Breakfast is ___d from seven to nine.",
+      "answer": "serve",
+      "hint": "供应"
+    },
+    {
+      "sentence": "She ___d us a bowl of hot soup.",
+      "answer": "serve",
+      "hint": "端上"
+    },
+    {
+      "sentence": "This room ___s as a small office.",
+      "answer": "serve",
+      "hint": "充当"
+    },
+    {
+      "sentence": "The shop ___s customers until ten at night.",
+      "answer": "serve",
+      "hint": "接待"
+    },
+    {
+      "sentence": "That box can ___ as a table.",
+      "answer": "serve",
+      "hint": "用作"
+    }
+  ],
+  "review": [
+    "复述端菜上桌的画面",
+    "serve 直接接人",
+    "serve as 表充当",
+    "service 是名词"
+  ],
+  "writeSample": "This room {{w}}s as a small office."
+}

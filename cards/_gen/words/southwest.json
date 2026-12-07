@@ -1,0 +1,210 @@
+{
+  "word": "southwest",
+  "ipaUK": "ˌsaʊθˈwest",
+  "ipaUS": "ˌsaʊθˈwest",
+  "pos": "n./adj./adv.",
+  "gloss": "西南 · 西南部",
+  "skin": {
+    "name": "西南",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "southwest < south（南）+ west（西）",
+    "origin": "南和西之间那一角",
+    "sense": "地图左下斜过去"
+  },
+  "scene": {
+    "main": "地图上一条虚线从山口拐向左边，旁边搁着一只指南针——南和西中间那个方位",
+    "sub": "英式也常写 south-west",
+    "template": "southwest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "southwest",
+      "p": "/ˌsaʊθˈwest/",
+      "m": "西南"
+    },
+    {
+      "pos": "adj.",
+      "w": "southwestern",
+      "p": "/ˌsaʊθˈwestən/",
+      "m": "西南部的"
+    },
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南"
+    },
+    {
+      "pos": "n.",
+      "w": "west",
+      "p": "/west/",
+      "m": "西"
+    },
+    {
+      "pos": "n.",
+      "w": "northeast",
+      "p": "/ˌnɔːθˈiːst/",
+      "m": "东北"
+    },
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向"
+    },
+    {
+      "pos": "n.",
+      "w": "region",
+      "p": "/ˈriːdʒən/",
+      "m": "地区"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the southwest",
+      "meaning": "在西南部"
+    },
+    {
+      "pattern": "southwest of",
+      "meaning": "在…西南方"
+    },
+    {
+      "pattern": "head southwest",
+      "meaning": "向西南行进"
+    },
+    {
+      "pattern": "the southwest coast",
+      "meaning": "西南海岸"
+    },
+    {
+      "pattern": "the southwest wind",
+      "meaning": "西南风"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Turn {{w}} at the next corner.",
+      "cn": "下个路口往西南拐。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The village is {{w}} of the lake.",
+      "cn": "村子在湖的西南方。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} part of the country is dry.",
+      "cn": "这个国家的西南部很干。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They walked {{w}} along the river.",
+      "cn": "他们沿河往西南走。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the southwest",
+      "text": "方位要加 the。",
+      "wrong": "in southwest",
+      "right": "in the southwest"
+    },
+    {
+      "tip": "副词不加介词",
+      "text": "head southwest。",
+      "wrong": "head to southwest",
+      "right": "head southwest"
+    },
+    {
+      "tip": "southwestern 是形容词",
+      "text": "西南部的。",
+      "wrong": "southwest part 也行",
+      "right": "southwestern"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "southwest",
+        "西南",
+        "southwest of the lake"
+      ],
+      [
+        "southeast",
+        "东南",
+        "the southeast coast"
+      ],
+      [
+        "northwest",
+        "西北",
+        "a northwest wind"
+      ],
+      [
+        "southwestern",
+        "西南部的",
+        "a southwestern town"
+      ],
+      [
+        "west",
+        "西",
+        "due west"
+      ]
+    ],
+    "chant": "南西是 southwest，南东是 southeast，说反就跑到对面。"
+  },
+  "fills": [
+    {
+      "sentence": "Turn ___ at the next corner.",
+      "answer": "southwest",
+      "hint": "往西南"
+    },
+    {
+      "sentence": "The village is ___ of the lake.",
+      "answer": "southwest",
+      "hint": "西南"
+    },
+    {
+      "sentence": "The ___ part of the country is dry.",
+      "answer": "southwest",
+      "hint": "西南"
+    },
+    {
+      "sentence": "They walked ___ along the river.",
+      "answer": "southwest",
+      "hint": "往西南"
+    },
+    {
+      "sentence": "The wind is from the ___.",
+      "answer": "southwest",
+      "hint": "西南"
+    }
+  ],
+  "review": [
+    "复述地图虚线的画面",
+    "in the southwest",
+    "head southwest",
+    "与 southeast 对应"
+  ],
+  "writeSample": "The village is {{w}} of the lake."
+}

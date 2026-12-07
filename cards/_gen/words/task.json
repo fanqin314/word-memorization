@@ -1,0 +1,210 @@
+{
+  "word": "task",
+  "ipaUK": "tɑːsk",
+  "ipaUS": "tæsk",
+  "pos": "n./v.",
+  "gloss": "任务 · 工作",
+  "skin": {
+    "name": "任务",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "task < 拉丁 taxare（评估）",
+    "origin": "派下来要交差的那件事",
+    "sense": "干完才算数"
+  },
+  "scene": {
+    "main": "他跪在地上拆自行车零件，工具箱摊开在旁边，猫蹲着看——分到手必须干完的那件活",
+    "sub": "task sb with doing 是派活",
+    "template": "task",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "task",
+      "p": "/tɑːsk/",
+      "m": "任务"
+    },
+    {
+      "pos": "v.",
+      "w": "task",
+      "p": "/tɑːsk/",
+      "m": "分派任务"
+    },
+    {
+      "pos": "n.",
+      "w": "job",
+      "p": "/dʒɒb/",
+      "m": "工作"
+    },
+    {
+      "pos": "n.",
+      "w": "duty",
+      "p": "/ˈdjuːti/",
+      "m": "职责"
+    },
+    {
+      "pos": "n.",
+      "w": "assignment",
+      "p": "/əˈsaɪnmənt/",
+      "m": "作业；任务"
+    },
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "目标"
+    },
+    {
+      "pos": "n.",
+      "w": "deadline",
+      "p": "/ˈdedlaɪn/",
+      "m": "截止期"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "complete a task",
+      "meaning": "完成任务"
+    },
+    {
+      "pattern": "a challenging task",
+      "meaning": "有挑战性的任务"
+    },
+    {
+      "pattern": "task someone with doing something",
+      "meaning": "指派某人做某事"
+    },
+    {
+      "pattern": "a difficult task",
+      "meaning": "难办的事"
+    },
+    {
+      "pattern": "on task",
+      "meaning": "在干正事"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} will take two hours.",
+      "cn": "这活儿要两小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She finished the {{w}} before lunch.",
+      "cn": "她午饭前就干完了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He was {{w}}ed with cleaning the hall.",
+      "cn": "他被派去打扫大厅。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Learning grammar is a slow {{w}}.",
+      "cn": "学语法是件慢活。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "task sb with doing",
+      "text": "用 with。",
+      "wrong": "task him to clean",
+      "right": "task him with cleaning"
+    },
+    {
+      "tip": "task 可数",
+      "text": "a hard task。",
+      "wrong": "two task",
+      "right": "two tasks"
+    },
+    {
+      "tip": "task 与 job",
+      "text": "task 指一件活，job 指职业。",
+      "wrong": "task 指职业",
+      "right": "job 才指职业"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "task",
+        "任务",
+        "a hard task"
+      ],
+      [
+        "job",
+        "工作；职业",
+        "a new job"
+      ],
+      [
+        "duty",
+        "职责",
+        "on duty"
+      ],
+      [
+        "assignment",
+        "作业",
+        "a writing assignment"
+      ],
+      [
+        "deadline",
+        "截止期",
+        "meet the deadline"
+      ]
+    ],
+    "chant": "一件活是 task，一份职业是 job，该干的是 duty。"
+  },
+  "fills": [
+    {
+      "sentence": "This ___ will take two hours.",
+      "answer": "task",
+      "hint": "活儿"
+    },
+    {
+      "sentence": "She finished the ___ before lunch.",
+      "answer": "task",
+      "hint": "任务"
+    },
+    {
+      "sentence": "He was ___ed with cleaning the hall.",
+      "answer": "task",
+      "hint": "派"
+    },
+    {
+      "sentence": "Learning grammar is a slow ___.",
+      "answer": "task",
+      "hint": "活"
+    },
+    {
+      "sentence": "The first ___ is to check the list.",
+      "answer": "task",
+      "hint": "任务"
+    }
+  ],
+  "review": [
+    "复述跪地修车的画面",
+    "task sb with doing",
+    "与 job 区别",
+    "可数"
+  ],
+  "writeSample": "This {{w}} will take two hours."
+}

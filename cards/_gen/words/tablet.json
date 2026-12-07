@@ -1,0 +1,210 @@
+{
+  "word": "tablet",
+  "ipaUK": "ˈtæblət",
+  "ipaUS": "ˈtæblət",
+  "pos": "n.",
+  "gloss": "平板电脑 · 药片 · 碑",
+  "skin": {
+    "name": "平板电脑 · 药片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "tablet < 拉丁 tabula（板）",
+    "origin": "一块平平的板子",
+    "sense": "后来药片也是这形状"
+  },
+  "scene": {
+    "main": "她靠沙发坐着，一只手托着一块薄板子，指头在上面一下下划——平板，也指药片",
+    "sub": "看语境定意思：电脑还是药",
+    "template": "tablet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tablet",
+      "p": "/ˈtæblət/",
+      "m": "平板电脑；药片"
+    },
+    {
+      "pos": "n.",
+      "w": "phone",
+      "p": "/fəʊn/",
+      "m": "手机"
+    },
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    },
+    {
+      "pos": "n.",
+      "w": "pill",
+      "p": "/pɪl/",
+      "m": "药丸"
+    },
+    {
+      "pos": "n.",
+      "w": "medicine",
+      "p": "/ˈmedsn/",
+      "m": "药"
+    },
+    {
+      "pos": "n.",
+      "w": "laptop",
+      "p": "/ˈlæptɒp/",
+      "m": "笔记本电脑"
+    },
+    {
+      "pos": "n.",
+      "w": "dose",
+      "p": "/dəʊs/",
+      "m": "一剂"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tablet computer",
+      "meaning": "平板电脑"
+    },
+    {
+      "pattern": "take a tablet",
+      "meaning": "服用药片"
+    },
+    {
+      "pattern": "vitamin tablet",
+      "meaning": "维生素片"
+    },
+    {
+      "pattern": "a tablet a day",
+      "meaning": "一天一片"
+    },
+    {
+      "pattern": "on the tablet",
+      "meaning": "在平板上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take one {{w}} after each meal.",
+      "cn": "每餐后服一片。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She reads the news on her {{w}}.",
+      "cn": "她在平板上看新闻。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The doctor gave him some {{w}}s for the pain.",
+      "cn": "医生给了他一些止痛药片。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "This {{w}} has a ten-inch screen.",
+      "cn": "这台平板是十寸屏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "tablet 两义看语境",
+      "text": "电脑或药片。",
+      "wrong": "tablet 只指药片",
+      "right": "a tablet 也指平板"
+    },
+    {
+      "tip": "吃药片说 take",
+      "text": "不用 eat。",
+      "wrong": "eat a tablet",
+      "right": "take a tablet"
+    },
+    {
+      "tip": "复数 tablets",
+      "text": "不是 tabletes。",
+      "wrong": "tabletes",
+      "right": "tablets"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tablet",
+        "平板；药片",
+        "take a tablet"
+      ],
+      [
+        "laptop",
+        "笔记本电脑",
+        "a new laptop"
+      ],
+      [
+        "pill",
+        "药丸",
+        "sleeping pills"
+      ],
+      [
+        "screen",
+        "屏幕",
+        "a touch screen"
+      ],
+      [
+        "medicine",
+        "药（总称）",
+        "take your medicine"
+      ]
+    ],
+    "chant": "一块薄板是 tablet，薄板形状的药片也叫 tablet。"
+  },
+  "fills": [
+    {
+      "sentence": "Take one ___ after each meal.",
+      "answer": "tablet",
+      "hint": "药片"
+    },
+    {
+      "sentence": "She reads the news on her ___.",
+      "answer": "tablet",
+      "hint": "平板"
+    },
+    {
+      "sentence": "The doctor gave him some ___s for the pain.",
+      "answer": "tablet",
+      "hint": "药片"
+    },
+    {
+      "sentence": "This ___ has a ten-inch screen.",
+      "answer": "tablet",
+      "hint": "平板"
+    },
+    {
+      "sentence": "He puts the ___ in his bag.",
+      "answer": "tablet",
+      "hint": "平板"
+    }
+  ],
+  "review": [
+    "复述沙发上划屏的画面",
+    "两义看语境",
+    "take a tablet",
+    "复数 tablets"
+  ],
+  "writeSample": "Take one {{w}} after each meal."
+}

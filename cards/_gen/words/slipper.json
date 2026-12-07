@@ -1,0 +1,210 @@
+{
+  "word": "slipper",
+  "ipaUK": "ˈslɪpə",
+  "ipaUS": "ˈslɪpɚ",
+  "pos": "n.",
+  "gloss": "拖鞋 · 室内便鞋",
+  "skin": {
+    "name": "拖鞋",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "slipper < slip（滑）+ -er（物）",
+    "origin": "脚一伸就滑进去的",
+    "sense": "家里穿的那种软鞋"
+  },
+  "scene": {
+    "main": "她把脚伸进沙发边那双橙色软鞋，脚后跟还露在外头——只在家里穿的那种鞋",
+    "sub": "通常用复数，人字拖是 flip-flops",
+    "template": "slipper",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "slipper",
+      "p": "/ˈslɪpə/",
+      "m": "拖鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "shoe",
+      "p": "/ʃuː/",
+      "m": "鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "sock",
+      "p": "/sɒk/",
+      "m": "袜子"
+    },
+    {
+      "pos": "n.",
+      "w": "boot",
+      "p": "/buːt/",
+      "m": "靴子"
+    },
+    {
+      "pos": "v.",
+      "w": "slip",
+      "p": "/slɪp/",
+      "m": "滑"
+    },
+    {
+      "pos": "adj.",
+      "w": "soft",
+      "p": "/sɒft/",
+      "m": "软的"
+    },
+    {
+      "pos": "n.",
+      "w": "flip-flop",
+      "p": "/ˈflɪpflɒp/",
+      "m": "人字拖"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of slippers",
+      "meaning": "一双拖鞋"
+    },
+    {
+      "pattern": "put on your slippers",
+      "meaning": "穿上拖鞋"
+    },
+    {
+      "pattern": "bedroom slippers",
+      "meaning": "卧室拖鞋"
+    },
+    {
+      "pattern": "hotel slippers",
+      "meaning": "酒店拖鞋"
+    },
+    {
+      "pattern": "wear slippers indoors",
+      "meaning": "在家穿拖鞋"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Take off your shoes and put on the {{w}}s.",
+      "cn": "脱鞋，换上拖鞋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He walked to the kitchen in his {{w}}s.",
+      "cn": "他穿着拖鞋走到厨房。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The hotel provides free {{w}}s.",
+      "cn": "旅馆免费提供拖鞋。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "One {{w}} was under the bed.",
+      "cn": "一只拖鞋在床底下。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一般用复数 slippers",
+      "text": "一双是 a pair of。",
+      "wrong": "a pair of slipper",
+      "right": "a pair of slippers"
+    },
+    {
+      "tip": "slipper 是家穿的",
+      "text": "出门穿 shoes。",
+      "wrong": "slippers 也能外穿",
+      "right": "slippers 指室内鞋"
+    },
+    {
+      "tip": "人字拖是 flip-flops",
+      "text": "不是 slippers。",
+      "wrong": "flip-flops 就是 slippers",
+      "right": "flip-flops 是人字拖"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "slipper",
+        "拖鞋",
+        "a pair of slippers"
+      ],
+      [
+        "shoe",
+        "鞋",
+        "a pair of shoes"
+      ],
+      [
+        "boot",
+        "靴子",
+        "winter boots"
+      ],
+      [
+        "sock",
+        "袜子",
+        "a pair of socks"
+      ],
+      [
+        "flip-flop",
+        "人字拖",
+        "beach flip-flops"
+      ]
+    ],
+    "chant": "拖鞋 slipper，皮鞋 shoe，靴子 boot，袜子 sock。"
+  },
+  "fills": [
+    {
+      "sentence": "Take off your shoes and put on the ___s.",
+      "answer": "slipper",
+      "hint": "拖鞋"
+    },
+    {
+      "sentence": "He walked to the kitchen in his ___s.",
+      "answer": "slipper",
+      "hint": "拖鞋"
+    },
+    {
+      "sentence": "The hotel provides free ___s.",
+      "answer": "slipper",
+      "hint": "拖鞋"
+    },
+    {
+      "sentence": "One ___ was under the bed.",
+      "answer": "slipper",
+      "hint": "拖鞋"
+    },
+    {
+      "sentence": "She bought a pair of warm ___s.",
+      "answer": "slipper",
+      "hint": "拖鞋"
+    }
+  ],
+  "review": [
+    "复述沙发边换鞋的画面",
+    "常用复数",
+    "a pair of slippers",
+    "与 flip-flops 区别"
+  ],
+  "writeSample": "Take off your shoes and put on the {{w}}s."
+}

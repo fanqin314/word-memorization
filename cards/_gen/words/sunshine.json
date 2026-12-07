@@ -1,0 +1,210 @@
+{
+  "word": "sunshine",
+  "ipaUK": "ˈsʌnʃaɪn",
+  "ipaUS": "ˈsʌnʃaɪn",
+  "pos": "n.",
+  "gloss": "阳光 · 欢乐",
+  "skin": {
+    "name": "阳光",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "sunshine < sun（太阳）+ shine（照）",
+    "origin": "太阳照下来那片亮",
+    "sense": "也指让人高兴的那个人"
+  },
+  "scene": {
+    "main": "她坐在树下的椅子上，头顶一团大太阳，脚边柠檬落了一地——从天上照下来的那片亮和暖",
+    "sub": "不可数，in the sunshine 要加 the",
+    "template": "sunshine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sunshine",
+      "p": "/ˈsʌnʃaɪn/",
+      "m": "阳光"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    },
+    {
+      "pos": "adj.",
+      "w": "sunny",
+      "p": "/ˈsʌni/",
+      "m": "晴朗的"
+    },
+    {
+      "pos": "n.",
+      "w": "sunlight",
+      "p": "/ˈsʌnlaɪt/",
+      "m": "日光"
+    },
+    {
+      "pos": "n.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "光"
+    },
+    {
+      "pos": "n.",
+      "w": "shade",
+      "p": "/ʃeɪd/",
+      "m": "阴凉处"
+    },
+    {
+      "pos": "adj.",
+      "w": "bright",
+      "p": "/braɪt/",
+      "m": "明亮的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bright sunshine",
+      "meaning": "明媚的阳光"
+    },
+    {
+      "pattern": "in the sunshine",
+      "meaning": "在阳光下"
+    },
+    {
+      "pattern": "hours of sunshine",
+      "meaning": "日照时长"
+    },
+    {
+      "pattern": "a ray of sunshine",
+      "meaning": "带来快乐的人或事"
+    },
+    {
+      "pattern": "enjoy the sunshine",
+      "meaning": "享受阳光"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The kitchen was full of {{w}}.",
+      "cn": "厨房里满是阳光。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We sat in the {{w}} and talked.",
+      "cn": "我们坐在阳光下聊天。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This coast gets six hours of {{w}} a day.",
+      "cn": "这海岸每天六小时日照。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Her little boy is a ray of {{w}}.",
+      "cn": "她的小儿子是个开心果。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the sunshine 加 the",
+      "text": "不用 in sunshine。",
+      "wrong": "in sunshine",
+      "right": "in the sunshine"
+    },
+    {
+      "tip": "sunshine 不可数",
+      "text": "不说 a sunshine。",
+      "wrong": "a sunshine",
+      "right": "bright sunshine"
+    },
+    {
+      "tip": "sunny 是形容词",
+      "text": "a sunny day。",
+      "wrong": "a sunshine day",
+      "right": "a sunny day"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sunshine",
+        "阳光",
+        "bright sunshine"
+      ],
+      [
+        "sunny",
+        "晴朗的",
+        "a sunny day"
+      ],
+      [
+        "sunlight",
+        "日光",
+        "direct sunlight"
+      ],
+      [
+        "shade",
+        "阴凉处",
+        "in the shade"
+      ],
+      [
+        "ray",
+        "光线",
+        "a ray of light"
+      ]
+    ],
+    "chant": "阳光 sunshine 不可数，晴天说 sunny day。"
+  },
+  "fills": [
+    {
+      "sentence": "The kitchen was full of ___.",
+      "answer": "sunshine",
+      "hint": "阳光"
+    },
+    {
+      "sentence": "We sat in the ___ and talked.",
+      "answer": "sunshine",
+      "hint": "阳光"
+    },
+    {
+      "sentence": "This coast gets six hours of ___ a day.",
+      "answer": "sunshine",
+      "hint": "日照"
+    },
+    {
+      "sentence": "Her little boy is a ray of ___.",
+      "answer": "sunshine",
+      "hint": "快乐"
+    },
+    {
+      "sentence": "The cat slept in the ___.",
+      "answer": "sunshine",
+      "hint": "阳光"
+    }
+  ],
+  "review": [
+    "复述树下晒太阳的画面",
+    "不可数",
+    "in the sunshine",
+    "sunny 形容词"
+  ],
+  "writeSample": "We sat in the {{w}} and talked."
+}

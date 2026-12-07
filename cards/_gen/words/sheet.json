@@ -1,0 +1,210 @@
+{
+  "word": "sheet",
+  "ipaUK": "ʃiːt",
+  "ipaUS": "ʃiːt",
+  "pos": "n.",
+  "gloss": "床单 · 一张（纸）",
+  "skin": {
+    "name": "床单 · 一张",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sheet < 古英语 scete（布）",
+    "origin": "一整幅摊开的布",
+    "sense": "铺在床上、也指薄薄一张"
+  },
+  "scene": {
+    "main": "床垫上那张大白布正被她拉开，两手各揪一个角往下压实——铺在身子下面的一整张",
+    "sub": "一张纸也是 a sheet",
+    "template": "sheet",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sheet",
+      "p": "/ʃiːt/",
+      "m": "床单；一张"
+    },
+    {
+      "pos": "n.",
+      "w": "bed",
+      "p": "/bed/",
+      "m": "床"
+    },
+    {
+      "pos": "n.",
+      "w": "pillow",
+      "p": "/ˈpɪləʊ/",
+      "m": "枕头"
+    },
+    {
+      "pos": "n.",
+      "w": "blanket",
+      "p": "/ˈblæŋkɪt/",
+      "m": "毯子"
+    },
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "纸"
+    },
+    {
+      "pos": "v.",
+      "w": "cover",
+      "p": "/ˈkʌvə/",
+      "m": "覆盖"
+    },
+    {
+      "pos": "adj.",
+      "w": "clean",
+      "p": "/kliːn/",
+      "m": "干净的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "bed sheet",
+      "meaning": "床单"
+    },
+    {
+      "pattern": "a sheet of paper",
+      "meaning": "一张纸"
+    },
+    {
+      "pattern": "a sheet of glass",
+      "meaning": "一块玻璃"
+    },
+    {
+      "pattern": "sheet metal",
+      "meaning": "金属薄板"
+    },
+    {
+      "pattern": "change the sheets",
+      "meaning": "换床单"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The hotel changes the {{w}}s every day.",
+      "cn": "这家旅馆每天换床单。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He wrote his name on a clean {{w}} of paper.",
+      "cn": "他把名字写在一张干净纸上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Please bring me an extra {{w}}.",
+      "cn": "请再给我一条床单。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}s were drying on the line.",
+      "cn": "晾衣绳上晾着两条床单。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a sheet of paper",
+      "text": "量词用 sheet，不用 piece。",
+      "wrong": "a piece of paper 也对",
+      "right": "但 sheet 更强调整张"
+    },
+    {
+      "tip": "sheet 可数",
+      "text": "换床单是 change the sheets。",
+      "wrong": "two sheet of paper",
+      "right": "two sheets of paper"
+    },
+    {
+      "tip": "sheet 不是被子",
+      "text": "被子是 quilt 或 blanket。",
+      "wrong": "sheet 指被子",
+      "right": "sheet 指床单"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sheet",
+        "床单；整张",
+        "a sheet of paper"
+      ],
+      [
+        "blanket",
+        "毯子",
+        "a wool blanket"
+      ],
+      [
+        "quilt",
+        "被子",
+        "a thick quilt"
+      ],
+      [
+        "pillow",
+        "枕头",
+        "a soft pillow"
+      ],
+      [
+        "piece",
+        "一块",
+        "a piece of cake"
+      ]
+    ],
+    "chant": "床单 sheet，毯子 blanket，被子 quilt，枕头 pillow。"
+  },
+  "fills": [
+    {
+      "sentence": "The hotel changes the ___s every day.",
+      "answer": "sheet",
+      "hint": "床单"
+    },
+    {
+      "sentence": "He wrote his name on a clean ___ of paper.",
+      "answer": "sheet",
+      "hint": "一张"
+    },
+    {
+      "sentence": "Please bring me an extra ___.",
+      "answer": "sheet",
+      "hint": "床单"
+    },
+    {
+      "sentence": "Two ___s were drying on the line.",
+      "answer": "sheet",
+      "hint": "床单"
+    },
+    {
+      "sentence": "Give me a ___ of paper, please.",
+      "answer": "sheet",
+      "hint": "一张"
+    }
+  ],
+  "review": [
+    "复述铺床单的画面",
+    "a sheet of paper",
+    "可数，换床单用复数",
+    "与 quilt 区别"
+  ],
+  "writeSample": "He wrote his name on a clean {{w}} of paper."
+}

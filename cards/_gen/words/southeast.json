@@ -1,0 +1,210 @@
+{
+  "word": "southeast",
+  "ipaUK": "ˌsaʊθˈiːst",
+  "ipaUS": "ˌsaʊθˈiːst",
+  "pos": "n./adj./adv.",
+  "gloss": "东南 · 东南部",
+  "skin": {
+    "name": "东南",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "southeast < south（南）+ east（东）",
+    "origin": "南和东之间那一角",
+    "sense": "地图右下斜过去"
+  },
+  "scene": {
+    "main": "地图上那片岛被一圈箭头圈着，箭头朝右下斜插过去——南和东中间那个方位",
+    "sub": "说方位加 the，行进方向不加",
+    "template": "southeast",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "southeast",
+      "p": "/ˌsaʊθˈiːst/",
+      "m": "东南"
+    },
+    {
+      "pos": "adj.",
+      "w": "southeastern",
+      "p": "/ˌsaʊθˈiːstən/",
+      "m": "东南部的"
+    },
+    {
+      "pos": "n.",
+      "w": "south",
+      "p": "/saʊθ/",
+      "m": "南"
+    },
+    {
+      "pos": "n.",
+      "w": "east",
+      "p": "/iːst/",
+      "m": "东"
+    },
+    {
+      "pos": "n.",
+      "w": "northwest",
+      "p": "/ˌnɔːθˈwest/",
+      "m": "西北"
+    },
+    {
+      "pos": "n.",
+      "w": "direction",
+      "p": "/dəˈrekʃn/",
+      "m": "方向"
+    },
+    {
+      "pos": "n.",
+      "w": "coast",
+      "p": "/kəʊst/",
+      "m": "海岸"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the southeast",
+      "meaning": "在东南部"
+    },
+    {
+      "pattern": "southeast of",
+      "meaning": "在…东南方"
+    },
+    {
+      "pattern": "head southeast",
+      "meaning": "向东南行进"
+    },
+    {
+      "pattern": "the southeast coast",
+      "meaning": "东南海岸"
+    },
+    {
+      "pattern": "the southeast corner",
+      "meaning": "东南角"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The town lies in the {{w}} of the country.",
+      "cn": "这座镇子在国家的东南部。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They drove {{w}} for three hours.",
+      "cn": "他们向东南开了三小时。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} coast is warmer in winter.",
+      "cn": "东南海岸冬天更暖。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The airport is {{w}} of the city centre.",
+      "cn": "机场在市中心东南方。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "说方位加 the",
+      "text": "in the southeast。",
+      "wrong": "in southeast",
+      "right": "in the southeast"
+    },
+    {
+      "tip": "作副词不加 the",
+      "text": "head southeast。",
+      "wrong": "head to the southeast 表行进",
+      "right": "head southeast"
+    },
+    {
+      "tip": "southeast of 表示位置",
+      "text": "不用 in。",
+      "wrong": "in the southeast of the city 也对",
+      "right": "但表方向用 of"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "southeast",
+        "东南",
+        "in the southeast"
+      ],
+      [
+        "southwest",
+        "西南",
+        "southwest of the town"
+      ],
+      [
+        "northeast",
+        "东北",
+        "the northeast wind"
+      ],
+      [
+        "southeastern",
+        "东南部的",
+        "a southeastern province"
+      ],
+      [
+        "direction",
+        "方向",
+        "in that direction"
+      ]
+    ],
+    "chant": "南 south 东 east，合起来 southeast；反着写 northeast。"
+  },
+  "fills": [
+    {
+      "sentence": "The town lies in the ___ of the country.",
+      "answer": "southeast",
+      "hint": "东南"
+    },
+    {
+      "sentence": "They drove ___ for three hours.",
+      "answer": "southeast",
+      "hint": "向东南"
+    },
+    {
+      "sentence": "The ___ coast is warmer in winter.",
+      "answer": "southeast",
+      "hint": "东南"
+    },
+    {
+      "sentence": "The airport is ___ of the city centre.",
+      "answer": "southeast",
+      "hint": "东南"
+    },
+    {
+      "sentence": "Our room faces ___.",
+      "answer": "southeast",
+      "hint": "东南"
+    }
+  ],
+  "review": [
+    "复述地图箭头的画面",
+    "in the southeast",
+    "head southeast",
+    "与 southwest 对应"
+  ],
+  "writeSample": "The town lies in the {{w}} of the country."
+}

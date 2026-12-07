@@ -1,0 +1,210 @@
+{
+  "word": "serious",
+  "ipaUK": "ˈsɪəriəs",
+  "ipaUS": "ˈsɪriəs",
+  "pos": "adj.",
+  "gloss": "严重的 · 认真的",
+  "skin": {
+    "name": "严重的 · 认真的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "serious < 拉丁 serius（重的）",
+    "origin": "压下来那种分量",
+    "sense": "事情严重，人也认真"
+  },
+  "scene": {
+    "main": "厨房地上汪着一大片水，她一只手扶住额头——事情到了笑不出来的那个份上",
+    "sub": "serious about 是认真对待",
+    "template": "serious",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "serious",
+      "p": "/ˈsɪəriəs/",
+      "m": "严重的；认真的"
+    },
+    {
+      "pos": "adv.",
+      "w": "seriously",
+      "p": "/ˈsɪəriəsli/",
+      "m": "严重地；认真地"
+    },
+    {
+      "pos": "n.",
+      "w": "seriousness",
+      "p": "/ˈsɪəriəsnəs/",
+      "m": "严重性"
+    },
+    {
+      "pos": "adj.",
+      "w": "severe",
+      "p": "/sɪˈvɪə/",
+      "m": "严重的"
+    },
+    {
+      "pos": "adj.",
+      "w": "slight",
+      "p": "/slaɪt/",
+      "m": "轻微的"
+    },
+    {
+      "pos": "v.",
+      "w": "joke",
+      "p": "/dʒəʊk/",
+      "m": "开玩笑"
+    },
+    {
+      "pos": "adj.",
+      "w": "careful",
+      "p": "/ˈkeəfl/",
+      "m": "仔细的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "serious damage",
+      "meaning": "严重损坏"
+    },
+    {
+      "pattern": "serious consequences",
+      "meaning": "严重后果"
+    },
+    {
+      "pattern": "serious about",
+      "meaning": "认真对待"
+    },
+    {
+      "pattern": "take something seriously",
+      "meaning": "认真对待某事"
+    },
+    {
+      "pattern": "a serious illness",
+      "meaning": "重病"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Is it anything {{w}}?",
+      "cn": "严重吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The storm caused {{w}} damage to the roof.",
+      "cn": "暴风雨给屋顶造成严重损坏。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He is {{w}} about learning Chinese.",
+      "cn": "他学中文是认真的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You should take this warning {{w}}ly.",
+      "cn": "你该认真对待这个警告。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "serious about 后接名词或动名词",
+      "text": "接 doing。",
+      "wrong": "serious to learn",
+      "right": "serious about learning"
+    },
+    {
+      "tip": "take … seriously",
+      "text": "用副词形式。",
+      "wrong": "take it serious",
+      "right": "take it seriously"
+    },
+    {
+      "tip": "serious 不只「严肃」",
+      "text": "也表「严重」。",
+      "wrong": "a serious illness 表严肃",
+      "right": "a serious illness 表严重"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "serious",
+        "严重的；认真的",
+        "a serious problem"
+      ],
+      [
+        "severe",
+        "严峻的",
+        "severe weather"
+      ],
+      [
+        "seriously",
+        "认真地",
+        "take it seriously"
+      ],
+      [
+        "slight",
+        "轻微的",
+        "a slight delay"
+      ],
+      [
+        "strict",
+        "严格的",
+        "a strict teacher"
+      ]
+    ],
+    "chant": "病情严重 serious，态度认真也是 serious，两个方向一个词。"
+  },
+  "fills": [
+    {
+      "sentence": "Is it anything ___?",
+      "answer": "serious",
+      "hint": "严重的"
+    },
+    {
+      "sentence": "The storm caused ___ damage to the roof.",
+      "answer": "serious",
+      "hint": "严重的"
+    },
+    {
+      "sentence": "He is ___ about learning Chinese.",
+      "answer": "serious",
+      "hint": "认真的"
+    },
+    {
+      "sentence": "You should take this warning ___ly.",
+      "answer": "serious",
+      "hint": "认真地"
+    },
+    {
+      "sentence": "This is a ___ matter, not a joke.",
+      "answer": "serious",
+      "hint": "严肃的"
+    }
+  ],
+  "review": [
+    "复述厨房满地水的画面",
+    "严重 / 认真两层",
+    "serious about doing",
+    "take it seriously"
+  ],
+  "writeSample": "He is {{w}} about learning Chinese."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "sale",
+  "ipaUK": "seɪl",
+  "ipaUS": "seɪl",
+  "pos": "n.",
+  "gloss": "出售 · 降价促销 · 销量",
+  "skin": {
+    "name": "出售 · 促销",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "sale < 古英语 sala（卖）",
+    "origin": "把东西换出去这件事",
+    "sense": "卖、促销、销量都是它"
+  },
+  "scene": {
+    "main": "条纹棚子下摊主把果子装进纸袋，顾客伸手递钱——东西换成钱，也指降价那一阵",
+    "sub": "for sale 是待售，on sale 是打折",
+    "template": "sale",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sale",
+      "p": "/seɪl/",
+      "m": "出售；促销"
+    },
+    {
+      "pos": "v.",
+      "w": "sell",
+      "p": "/sel/",
+      "m": "卖"
+    },
+    {
+      "pos": "n.",
+      "w": "seller",
+      "p": "/ˈselə/",
+      "m": "卖家"
+    },
+    {
+      "pos": "n.",
+      "w": "sales",
+      "p": "/seɪlz/",
+      "m": "销售额"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "n.",
+      "w": "bargain",
+      "p": "/ˈbɑːɡən/",
+      "m": "便宜货"
+    },
+    {
+      "pos": "n.",
+      "w": "discount",
+      "p": "/ˈdɪskaʊnt/",
+      "m": "折扣"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "for sale",
+      "meaning": "待售"
+    },
+    {
+      "pattern": "on sale",
+      "meaning": "出售中；降价"
+    },
+    {
+      "pattern": "sales figures",
+      "meaning": "销售数据"
+    },
+    {
+      "pattern": "a clearance sale",
+      "meaning": "清仓促销"
+    },
+    {
+      "pattern": "the summer sale",
+      "meaning": "夏季促销"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The house next door is for {{w}}.",
+      "cn": "隔壁那栋房子在出售。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These shoes are on {{w}} this week.",
+      "cn": "这些鞋这周打折。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}}s rose sharply in December.",
+      "cn": "十二月销量大幅上升。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop holds a {{w}} twice a year.",
+      "cn": "这家店一年搞两次促销。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "for sale 是待售",
+      "text": "on sale 常是打折。",
+      "wrong": "for sale 表打折",
+      "right": "for sale 表待售"
+    },
+    {
+      "tip": "销量用复数 sales",
+      "text": "不是 sale。",
+      "wrong": "sale figures 少用单数",
+      "right": "sales figures"
+    },
+    {
+      "tip": "sell 是动词",
+      "text": "sale 是名词。",
+      "wrong": "sale the car",
+      "right": "sell the car"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sale",
+        "出售；促销",
+        "on sale"
+      ],
+      [
+        "sell",
+        "卖（动词）",
+        "sell the car"
+      ],
+      [
+        "sales",
+        "销售额",
+        "sales figures"
+      ],
+      [
+        "discount",
+        "折扣",
+        "a 20% discount"
+      ],
+      [
+        "bargain",
+        "便宜货",
+        "a real bargain"
+      ]
+    ],
+    "chant": "东西待卖 for sale，打折促销 on sale，卖出多少看 sales。"
+  },
+  "fills": [
+    {
+      "sentence": "The house next door is for ___.",
+      "answer": "sale",
+      "hint": "出售"
+    },
+    {
+      "sentence": "These shoes are on ___ this week.",
+      "answer": "sale",
+      "hint": "打折"
+    },
+    {
+      "sentence": "___s rose sharply in December.",
+      "answer": "Sale",
+      "hint": "销量"
+    },
+    {
+      "sentence": "The shop holds a ___ twice a year.",
+      "answer": "sale",
+      "hint": "促销"
+    },
+    {
+      "sentence": "Our ___s doubled after the ad.",
+      "answer": "sale",
+      "hint": "销量"
+    }
+  ],
+  "review": [
+    "复述摊位收钱的画面",
+    "for sale / on sale",
+    "销量用 sales",
+    "sell 是动词"
+  ],
+  "writeSample": "These shoes are on {{w}} this week."
+}

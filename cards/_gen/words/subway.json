@@ -1,0 +1,210 @@
+{
+  "word": "subway",
+  "ipaUK": "ˈsʌbweɪ",
+  "ipaUS": "ˈsʌbweɪ",
+  "pos": "n.",
+  "gloss": "地铁（美式）· 地下通道（英式）",
+  "skin": {
+    "name": "地铁 · 地下通道",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "subway < sub（下）+ way（路）",
+    "origin": "从地底下穿过去的路",
+    "sense": "美式指地铁"
+  },
+  "scene": {
+    "main": "站台上人排成一线等车，列车正从黑乎乎的隧道里开进来——城市地底下跑的那条线",
+    "sub": "美式指地铁，英式常指地下人行道",
+    "template": "subway",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "subway",
+      "p": "/ˈsʌbweɪ/",
+      "m": "地铁"
+    },
+    {
+      "pos": "n.",
+      "w": "underground",
+      "p": "/ˈʌndəɡraʊnd/",
+      "m": "地铁（英式）"
+    },
+    {
+      "pos": "n.",
+      "w": "tube",
+      "p": "/tjuːb/",
+      "m": "伦敦地铁"
+    },
+    {
+      "pos": "n.",
+      "w": "station",
+      "p": "/ˈsteɪʃn/",
+      "m": "车站"
+    },
+    {
+      "pos": "n.",
+      "w": "train",
+      "p": "/treɪn/",
+      "m": "列车"
+    },
+    {
+      "pos": "n.",
+      "w": "platform",
+      "p": "/ˈplætfɔːm/",
+      "m": "站台"
+    },
+    {
+      "pos": "n.",
+      "w": "tunnel",
+      "p": "/ˈtʌnl/",
+      "m": "隧道"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take the subway",
+      "meaning": "乘地铁"
+    },
+    {
+      "pattern": "subway station",
+      "meaning": "地铁站"
+    },
+    {
+      "pattern": "subway line",
+      "meaning": "地铁线路"
+    },
+    {
+      "pattern": "pedestrian subway",
+      "meaning": "地下人行通道"
+    },
+    {
+      "pattern": "by subway",
+      "meaning": "乘地铁"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I take the {{w}} to work.",
+      "cn": "我坐地铁上班。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is faster than the bus.",
+      "cn": "地铁比公交快。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A new {{w}} line opened last year.",
+      "cn": "去年开了一条新地铁线。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Use the {{w}} to cross the road.",
+      "cn": "走地下通道过马路。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式地铁说 underground",
+      "text": "或 the tube。",
+      "wrong": "英式也说 subway 指地铁",
+      "right": "英式 underground 指地铁"
+    },
+    {
+      "tip": "乘地铁用 by subway",
+      "text": "不用 on subway。",
+      "wrong": "on subway",
+      "right": "by subway"
+    },
+    {
+      "tip": "subway 可数",
+      "text": "a subway line。",
+      "wrong": "two subway",
+      "right": "two subway lines"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "subway",
+        "地铁（美）",
+        "take the subway"
+      ],
+      [
+        "underground",
+        "地铁（英）",
+        "the London Underground"
+      ],
+      [
+        "tube",
+        "伦敦地铁",
+        "on the tube"
+      ],
+      [
+        "tunnel",
+        "隧道",
+        "a long tunnel"
+      ],
+      [
+        "platform",
+        "站台",
+        "wait on the platform"
+      ]
+    ],
+    "chant": "美国地下跑的叫 subway，英国叫 underground 或 tube。"
+  },
+  "fills": [
+    {
+      "sentence": "I take the ___ to work.",
+      "answer": "subway",
+      "hint": "地铁"
+    },
+    {
+      "sentence": "The ___ is faster than the bus.",
+      "answer": "subway",
+      "hint": "地铁"
+    },
+    {
+      "sentence": "A new ___ line opened last year.",
+      "answer": "subway",
+      "hint": "地铁"
+    },
+    {
+      "sentence": "Use the ___ to cross the road.",
+      "answer": "subway",
+      "hint": "地下通道"
+    },
+    {
+      "sentence": "The ___ station is two blocks away.",
+      "answer": "subway",
+      "hint": "地铁"
+    }
+  ],
+  "review": [
+    "复述站台等车的画面",
+    "美式地铁 / 英式通道",
+    "by subway",
+    "与 underground 区别"
+  ],
+  "writeSample": "I take the {{w}} to work."
+}

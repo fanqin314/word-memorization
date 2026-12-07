@@ -1,0 +1,210 @@
+{
+  "word": "snake",
+  "ipaUK": "sneɪk",
+  "ipaUS": "sneɪk",
+  "pos": "n.",
+  "gloss": "蛇 · 蜿蜒",
+  "skin": {
+    "name": "蛇",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "snake < 古英语 snaca（爬行）",
+    "origin": "贴地往前挪的东西",
+    "sense": "没有腿，身子盘着走"
+  },
+  "scene": {
+    "main": "一条绿蛇缠在树枝上，头探出来，身子还盘着——没腿、靠身子往前挪的那种",
+    "sub": "作动词指蜿蜒，常接 through",
+    "template": "snake",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "snake",
+      "p": "/sneɪk/",
+      "m": "蛇"
+    },
+    {
+      "pos": "v.",
+      "w": "snake",
+      "p": "/sneɪk/",
+      "m": "蜿蜒"
+    },
+    {
+      "pos": "adj.",
+      "w": "snakelike",
+      "p": "/ˈsneɪklaɪk/",
+      "m": "蛇形的"
+    },
+    {
+      "pos": "n.",
+      "w": "reptile",
+      "p": "/ˈreptaɪl/",
+      "m": "爬行动物"
+    },
+    {
+      "pos": "n.",
+      "w": "bite",
+      "p": "/baɪt/",
+      "m": "咬；咬伤"
+    },
+    {
+      "pos": "adj.",
+      "w": "poisonous",
+      "p": "/ˈpɔɪzənəs/",
+      "m": "有毒的"
+    },
+    {
+      "pos": "n.",
+      "w": "branch",
+      "p": "/brɑːntʃ/",
+      "m": "树枝"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a poisonous snake",
+      "meaning": "毒蛇"
+    },
+    {
+      "pattern": "a snake bite",
+      "meaning": "蛇咬伤"
+    },
+    {
+      "pattern": "snake through",
+      "meaning": "蜿蜒穿过"
+    },
+    {
+      "pattern": "a snake skin",
+      "meaning": "蛇皮"
+    },
+    {
+      "pattern": "a grass snake",
+      "meaning": "草蛇"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} was lying in the grass.",
+      "cn": "一条蛇躺在草丛里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The road {{w}}s through the valley.",
+      "cn": "这条路蜿蜒穿过山谷。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Most {{w}}s are afraid of people.",
+      "cn": "多数蛇怕人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was treated for a {{w}} bite.",
+      "cn": "他因蛇咬伤接受了治疗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "snake 可数",
+      "text": "一条 a snake。",
+      "wrong": "a snake 不加冠词",
+      "right": "要加 a"
+    },
+    {
+      "tip": "动词义是蜿蜒",
+      "text": "snake through。",
+      "wrong": "The road snaked 表爬行",
+      "right": "The road snaked 表蜿蜒"
+    },
+    {
+      "tip": "复数 snakes",
+      "text": "不是 snaks。",
+      "wrong": "snaks",
+      "right": "snakes"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "snake",
+        "蛇",
+        "a green snake"
+      ],
+      [
+        "reptile",
+        "爬行动物",
+        "cold-blooded reptiles"
+      ],
+      [
+        "earthworm",
+        "蚯蚓",
+        "a fat earthworm"
+      ],
+      [
+        "lizard",
+        "蜥蜴",
+        "a small lizard"
+      ],
+      [
+        "snake through",
+        "蜿蜒穿过",
+        "a path snaking through the woods"
+      ]
+    ],
+    "chant": "没腿能走的是 snake，有腿会爬的是 lizard。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ was lying in the grass.",
+      "answer": "snake",
+      "hint": "蛇"
+    },
+    {
+      "sentence": "The road ___s through the valley.",
+      "answer": "snake",
+      "hint": "蜿蜒"
+    },
+    {
+      "sentence": "Most ___s are afraid of people.",
+      "answer": "snake",
+      "hint": "蛇"
+    },
+    {
+      "sentence": "He was treated for a ___ bite.",
+      "answer": "snake",
+      "hint": "蛇"
+    },
+    {
+      "sentence": "A small ___ slid under the rock.",
+      "answer": "snake",
+      "hint": "蛇"
+    }
+  ],
+  "review": [
+    "复述树枝盘蛇的画面",
+    "可数名词",
+    "snake through",
+    "与 lizard 区别"
+  ],
+  "writeSample": "The road {{w}}s through the valley."
+}

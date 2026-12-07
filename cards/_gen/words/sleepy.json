@@ -1,0 +1,210 @@
+{
+  "word": "sleepy",
+  "ipaUK": "ˈsliːpi",
+  "ipaUS": "ˈsliːpi",
+  "pos": "adj.",
+  "gloss": "困倦的 · 冷清的",
+  "skin": {
+    "name": "困倦的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sleepy < sleep（睡）+ -y（…的）",
+    "origin": "睡意上来了那种",
+    "sense": "眼皮发沉还没睡着"
+  },
+  "scene": {
+    "main": "男孩穿着睡衣站在床边，抬手揉眼睛，还没醒透——眼皮发沉、只想倒回去睡",
+    "sub": "sleepy 是想睡，asleep 是已睡着",
+    "template": "sleepy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sleepy",
+      "p": "/ˈsliːpi/",
+      "m": "困倦的"
+    },
+    {
+      "pos": "n.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡眠"
+    },
+    {
+      "pos": "v.",
+      "w": "sleep",
+      "p": "/sliːp/",
+      "m": "睡"
+    },
+    {
+      "pos": "adv.",
+      "w": "sleepily",
+      "p": "/ˈsliːpɪli/",
+      "m": "困倦地"
+    },
+    {
+      "pos": "n.",
+      "w": "sleepiness",
+      "p": "/ˈsliːpinəs/",
+      "m": "困意"
+    },
+    {
+      "pos": "adj.",
+      "w": "asleep",
+      "p": "/əˈsliːp/",
+      "m": "睡着的"
+    },
+    {
+      "pos": "adj.",
+      "w": "awake",
+      "p": "/əˈweɪk/",
+      "m": "醒着的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel sleepy",
+      "meaning": "感到困倦"
+    },
+    {
+      "pattern": "sleepy village",
+      "meaning": "宁静的村庄"
+    },
+    {
+      "pattern": "sleepy eyes",
+      "meaning": "惺忪的睡眼"
+    },
+    {
+      "pattern": "a sleepy town",
+      "meaning": "冷清的小镇"
+    },
+    {
+      "pattern": "get sleepy",
+      "meaning": "犯困"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I feel {{w}} after lunch.",
+      "cn": "午饭后我犯困。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The medicine makes you {{w}}.",
+      "cn": "这药让人犯困。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He rubbed his {{w}} eyes and sat up.",
+      "cn": "他揉揉惺忪的眼睛坐起来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is a {{w}} little town by the river.",
+      "cn": "那是河边一个冷清的小镇。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sleepy 是想睡",
+      "text": "asleep 是睡着了。",
+      "wrong": "fall sleepy",
+      "right": "fall asleep"
+    },
+    {
+      "tip": "feel sleepy 不加 very much",
+      "text": "说 very sleepy。",
+      "wrong": "feel sleepily",
+      "right": "feel sleepy"
+    },
+    {
+      "tip": "sleepy 修饰人",
+      "text": "形容镇子也说 sleepy。",
+      "wrong": "a sleepy town 错",
+      "right": "a sleepy town 对"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sleepy",
+        "困的",
+        "I feel sleepy."
+      ],
+      [
+        "asleep",
+        "睡着的",
+        "He is asleep."
+      ],
+      [
+        "tired",
+        "累的",
+        "I am tired."
+      ],
+      [
+        "awake",
+        "醒着的",
+        "stay awake"
+      ],
+      [
+        "drowsy",
+        "昏昏欲睡的",
+        "drowsy after medicine"
+      ]
+    ],
+    "chant": "想睡是 sleepy，睡着是 asleep，醒着是 awake。"
+  },
+  "fills": [
+    {
+      "sentence": "I feel ___ after lunch.",
+      "answer": "sleepy",
+      "hint": "困"
+    },
+    {
+      "sentence": "The medicine makes you ___.",
+      "answer": "sleepy",
+      "hint": "犯困"
+    },
+    {
+      "sentence": "He rubbed his ___ eyes and sat up.",
+      "answer": "sleepy",
+      "hint": "惺忪的"
+    },
+    {
+      "sentence": "It is a ___ little town by the river.",
+      "answer": "sleepy",
+      "hint": "冷清的"
+    },
+    {
+      "sentence": "The children got ___ before bedtime.",
+      "answer": "sleepy",
+      "hint": "困"
+    }
+  ],
+  "review": [
+    "复述揉眼睛的画面",
+    "sleepy / asleep",
+    "feel sleepy",
+    "可形容冷清的地方"
+  ],
+  "writeSample": "I feel {{w}} after lunch."
+}

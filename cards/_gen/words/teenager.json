@@ -1,0 +1,210 @@
+{
+  "word": "teenager",
+  "ipaUK": "ˈtiːneɪdʒə",
+  "ipaUS": "ˈtiːneɪdʒər",
+  "pos": "n.",
+  "gloss": "十三至十九岁青少年",
+  "skin": {
+    "name": "青少年",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "teenager < teen（十几）+ age（岁）+ -er（人）",
+    "origin": "十三到十九那几年的人",
+    "sense": "teens 就是这段"
+  },
+  "scene": {
+    "main": "两个背书包的学生推着自行车站在校门口聊天，谁都不急着走——十三到十九岁那一段的人",
+    "sub": "专指 13~19 岁，不泛指孩子",
+    "template": "teenager",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "teenager",
+      "p": "/ˈtiːneɪdʒə/",
+      "m": "青少年"
+    },
+    {
+      "pos": "adj.",
+      "w": "teenage",
+      "p": "/ˈtiːneɪdʒ/",
+      "m": "青少年的"
+    },
+    {
+      "pos": "n.",
+      "w": "teen",
+      "p": "/tiːn/",
+      "m": "青少年"
+    },
+    {
+      "pos": "n.",
+      "w": "adult",
+      "p": "/ˈædʌlt/",
+      "m": "成年人"
+    },
+    {
+      "pos": "n.",
+      "w": "child",
+      "p": "/tʃaɪld/",
+      "m": "孩子"
+    },
+    {
+      "pos": "n.",
+      "w": "youth",
+      "p": "/juːθ/",
+      "m": "青年"
+    },
+    {
+      "pos": "n.",
+      "w": "school",
+      "p": "/skuːl/",
+      "m": "学校"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a young teenager",
+      "meaning": "十三四岁的青少年"
+    },
+    {
+      "pattern": "as a teenager",
+      "meaning": "在青少年时期"
+    },
+    {
+      "pattern": "teenagers’ needs",
+      "meaning": "青少年的需求"
+    },
+    {
+      "pattern": "a group of teenagers",
+      "meaning": "一群青少年"
+    },
+    {
+      "pattern": "typical teenager",
+      "meaning": "典型的青少年"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "As a {{w}}, he played a lot of football.",
+      "cn": "他少年时经常踢球。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s need more sleep than adults.",
+      "cn": "青少年比成年人需要更多睡眠。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The club is open to {{w}}s only.",
+      "cn": "这个俱乐部只对青少年开放。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Many {{w}}s work part-time in summer.",
+      "cn": "很多青少年暑假打零工。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "teenager 专指 13~19",
+      "text": "小孩是 child。",
+      "wrong": "teenager 指所有未成年人",
+      "right": "teenager 只指 13 to 19"
+    },
+    {
+      "tip": "复数 teenagers",
+      "text": "不是 teenages。",
+      "wrong": "teenages",
+      "right": "teenagers"
+    },
+    {
+      "tip": "形容词 teenage",
+      "text": "不用 teenager 作定语。",
+      "wrong": "teenager years",
+      "right": "teenage years"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "teenager",
+        "青少年",
+        "a group of teenagers"
+      ],
+      [
+        "teenage",
+        "青少年的（形）",
+        "teenage years"
+      ],
+      [
+        "adult",
+        "成年人",
+        "young adults"
+      ],
+      [
+        "child",
+        "孩子",
+        "a small child"
+      ],
+      [
+        "youth",
+        "青年",
+        "the youth of today"
+      ]
+    ],
+    "chant": "-teen 结尾的岁数就是 teenager：thirteen 到 nineteen。"
+  },
+  "fills": [
+    {
+      "sentence": "As a ___, he played a lot of football.",
+      "answer": "teenager",
+      "hint": "青少年"
+    },
+    {
+      "sentence": "___s need more sleep than adults.",
+      "answer": "Teenager",
+      "hint": "青少年"
+    },
+    {
+      "sentence": "The club is open to ___s only.",
+      "answer": "teenager",
+      "hint": "青少年"
+    },
+    {
+      "sentence": "Many ___s work part-time in summer.",
+      "answer": "teenager",
+      "hint": "青少年"
+    },
+    {
+      "sentence": "She was a quiet ___ at school.",
+      "answer": "teenager",
+      "hint": "少年"
+    }
+  ],
+  "review": [
+    "复述校门口聊天的画面",
+    "13~19 岁专指",
+    "形容词 teenage",
+    "复数 teenagers"
+  ],
+  "writeSample": "As a {{w}}, he played a lot of football."
+}

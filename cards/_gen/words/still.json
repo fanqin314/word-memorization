@@ -1,0 +1,210 @@
+{
+  "word": "still",
+  "ipaUK": "stɪl",
+  "ipaUS": "stɪl",
+  "pos": "adv./adj.",
+  "gloss": "仍然 · 静止的 · 尽管如此",
+  "skin": {
+    "name": "仍然 · 静止的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "still < 古英语 stille（不动）",
+    "origin": "停在那儿不动",
+    "sense": "时间上也「还」在那儿"
+  },
+  "scene": {
+    "main": "孩子裹着被子躺平不动，窗外月亮挂着，屋里一点声都没有——不动，也指时间上「还」",
+    "sub": "表「仍然」放实义动词前、be 动词后",
+    "template": "still",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "still",
+      "p": "/stɪl/",
+      "m": "仍然"
+    },
+    {
+      "pos": "adj.",
+      "w": "still",
+      "p": "/stɪl/",
+      "m": "静止的"
+    },
+    {
+      "pos": "n.",
+      "w": "stillness",
+      "p": "/ˈstɪlnəs/",
+      "m": "寂静"
+    },
+    {
+      "pos": "adv.",
+      "w": "yet",
+      "p": "/jet/",
+      "m": "还（疑问否定）"
+    },
+    {
+      "pos": "adv.",
+      "w": "already",
+      "p": "/ɔːlˈredi/",
+      "m": "已经"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    },
+    {
+      "pos": "adj.",
+      "w": "moving",
+      "p": "/ˈmuːvɪŋ/",
+      "m": "移动的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "still waiting",
+      "meaning": "仍在等待"
+    },
+    {
+      "pattern": "stand still",
+      "meaning": "站着不动"
+    },
+    {
+      "pattern": "keep still",
+      "meaning": "保持不动"
+    },
+    {
+      "pattern": "still water",
+      "meaning": "静止的水"
+    },
+    {
+      "pattern": "still not sure",
+      "meaning": "还不确定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is {{w}} asleep.",
+      "cn": "他还在睡。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Stand {{w}} while I take the photo.",
+      "cn": "我拍照时站着别动。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She {{w}} works in the same office.",
+      "cn": "她还在同一个办公室工作。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lake was {{w}} and clear that morning.",
+      "cn": "那天早上湖面静而清。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "still 放实义动词前",
+      "text": "She still works here。",
+      "wrong": "She works still here.",
+      "right": "She still works here."
+    },
+    {
+      "tip": "still 放 be 动词后",
+      "text": "He is still asleep。",
+      "wrong": "He still is asleep 少用",
+      "right": "He is still asleep."
+    },
+    {
+      "tip": "静止用 stand still",
+      "text": "不用 stillly。",
+      "wrong": "stand stillly",
+      "right": "stand still"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "still",
+        "仍然；静止",
+        "He is still here."
+      ],
+      [
+        "yet",
+        "还（否定疑问）",
+        "not yet"
+      ],
+      [
+        "already",
+        "已经",
+        "already done"
+      ],
+      [
+        "quiet",
+        "安静的",
+        "a quiet room"
+      ],
+      [
+        "motionless",
+        "一动不动的",
+        "stand motionless"
+      ]
+    ],
+    "chant": "still 在动词前、be 后；静止不动也是它。"
+  },
+  "fills": [
+    {
+      "sentence": "He is ___ asleep.",
+      "answer": "still",
+      "hint": "还"
+    },
+    {
+      "sentence": "Stand ___ while I take the photo.",
+      "answer": "still",
+      "hint": "不动"
+    },
+    {
+      "sentence": "She ___ works in the same office.",
+      "answer": "still",
+      "hint": "仍然"
+    },
+    {
+      "sentence": "The lake was ___ and clear that morning.",
+      "answer": "still",
+      "hint": "静止"
+    },
+    {
+      "sentence": "I ___ have not found my keys.",
+      "answer": "still",
+      "hint": "还"
+    }
+  ],
+  "review": [
+    "复述孩子睡着的画面",
+    "副词位置",
+    "stand still",
+    "与 yet / already 区别"
+  ],
+  "writeSample": "He is {{w}} asleep in the next room."
+}

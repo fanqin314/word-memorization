@@ -1,0 +1,210 @@
+{
+  "word": "sausage",
+  "ipaUK": "ˈsɒsɪdʒ",
+  "ipaUS": "ˈsɔːsɪdʒ",
+  "pos": "n.",
+  "gloss": "香肠",
+  "skin": {
+    "name": "香肠",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sausage < 拉丁 salsus（盐腌）",
+    "origin": "盐腌过的肉灌进肠衣",
+    "sense": "一根一根烤着吃"
+  },
+  "scene": {
+    "main": "男人站在烤架前翻着几根肠，油滴下去冒起白烟——碎肉灌进薄皮里，一根一根的",
+    "sub": "单根可数，肉馅不可数",
+    "template": "sausage",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sausage",
+      "p": "/ˈsɒsɪdʒ/",
+      "m": "香肠"
+    },
+    {
+      "pos": "n.",
+      "w": "meat",
+      "p": "/miːt/",
+      "m": "肉"
+    },
+    {
+      "pos": "n.",
+      "w": "ham",
+      "p": "/hæm/",
+      "m": "火腿"
+    },
+    {
+      "pos": "n.",
+      "w": "bacon",
+      "p": "/ˈbeɪkən/",
+      "m": "培根"
+    },
+    {
+      "pos": "n.",
+      "w": "sausage roll",
+      "p": "/—/",
+      "m": "香肠卷"
+    },
+    {
+      "pos": "v.",
+      "w": "grill",
+      "p": "/ɡrɪl/",
+      "m": "烧烤"
+    },
+    {
+      "pos": "n.",
+      "w": "barbecue",
+      "p": "/ˈbɑːbɪkjuː/",
+      "m": "烧烤"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "grilled sausages",
+      "meaning": "烤香肠"
+    },
+    {
+      "pattern": "vegetarian sausage",
+      "meaning": "素香肠"
+    },
+    {
+      "pattern": "sausage meat",
+      "meaning": "香肠肉馅"
+    },
+    {
+      "pattern": "a sausage roll",
+      "meaning": "香肠卷"
+    },
+    {
+      "pattern": "fried sausage",
+      "meaning": "煎香肠"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I would like two {{w}}s and some bread.",
+      "cn": "我要两根香肠和一些面包。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He put the {{w}}s on the grill.",
+      "cn": "他把香肠放到烤架上。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Breakfast here always includes {{w}}.",
+      "cn": "这里的早饭总有香肠。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} meat is mixed with herbs.",
+      "cn": "香肠肉馅里拌了香草。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "单根香肠可数",
+      "text": "说 two sausages。",
+      "wrong": "two sausage",
+      "right": "two sausages"
+    },
+    {
+      "tip": "sausage meat 不可数",
+      "text": "指肉馅。",
+      "wrong": "sausage meats",
+      "right": "sausage meat"
+    },
+    {
+      "tip": "不要和 saucy 混",
+      "text": "saucy 是调皮的。",
+      "wrong": "sausage 也表调皮",
+      "right": "saucy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sausage",
+        "香肠",
+        "grilled sausages"
+      ],
+      [
+        "ham",
+        "火腿",
+        "a slice of ham"
+      ],
+      [
+        "bacon",
+        "培根",
+        "bacon and eggs"
+      ],
+      [
+        "meatball",
+        "肉丸",
+        "beef meatballs"
+      ],
+      [
+        "sausage roll",
+        "香肠卷",
+        "a warm sausage roll"
+      ]
+    ],
+    "chant": "一根肠是 a sausage，几根就是 sausages。"
+  },
+  "fills": [
+    {
+      "sentence": "I would like two ___s and some bread.",
+      "answer": "sausage",
+      "hint": "香肠"
+    },
+    {
+      "sentence": "He put the ___s on the grill.",
+      "answer": "sausage",
+      "hint": "香肠"
+    },
+    {
+      "sentence": "Breakfast here always includes ___.",
+      "answer": "sausage",
+      "hint": "香肠"
+    },
+    {
+      "sentence": "The ___ meat is mixed with herbs.",
+      "answer": "sausage",
+      "hint": "香肠"
+    },
+    {
+      "sentence": "She fried a ___ for the child.",
+      "answer": "sausage",
+      "hint": "香肠"
+    }
+  ],
+  "review": [
+    "复述烤架翻肠的画面",
+    "单根可数",
+    "sausage meat 不可数",
+    "与 ham / bacon 区别"
+  ],
+  "writeSample": "I would like two {{w}}s and some bread."
+}

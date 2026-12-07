@@ -1,0 +1,210 @@
+{
+  "word": "steal",
+  "ipaUK": "stiːl",
+  "ipaUS": "stiːl",
+  "pos": "v.",
+  "gloss": "偷窃 · 偷走",
+  "skin": {
+    "name": "偷",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "steal < 古英语 stelan（偷）",
+    "origin": "趁人不注意拿走",
+    "sense": "东西不打招呼就归自己"
+  },
+  "scene": {
+    "main": "戴帽子的男人侧身凑近咖啡桌，手已经伸到那只包上——别人的东西不打招呼就成自己的",
+    "sub": "过去式 stole，过去分词 stolen",
+    "template": "steal",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "steal",
+      "p": "/stiːl/",
+      "m": "偷"
+    },
+    {
+      "pos": "adj.",
+      "w": "stolen",
+      "p": "/ˈstəʊlən/",
+      "m": "被偷的"
+    },
+    {
+      "pos": "n.",
+      "w": "thief",
+      "p": "/θiːf/",
+      "m": "小偷"
+    },
+    {
+      "pos": "n.",
+      "w": "theft",
+      "p": "/θeft/",
+      "m": "盗窃"
+    },
+    {
+      "pos": "v.",
+      "w": "rob",
+      "p": "/rɒb/",
+      "m": "抢劫"
+    },
+    {
+      "pos": "v.",
+      "w": "take",
+      "p": "/teɪk/",
+      "m": "拿"
+    },
+    {
+      "pos": "n.",
+      "w": "price",
+      "p": "/praɪs/",
+      "m": "价格"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "steal from someone",
+      "meaning": "偷某人的东西"
+    },
+    {
+      "pattern": "steal an idea",
+      "meaning": "盗用创意"
+    },
+    {
+      "pattern": "steal the show",
+      "meaning": "抢尽风头"
+    },
+    {
+      "pattern": "a stolen car",
+      "meaning": "被盗的车"
+    },
+    {
+      "pattern": "steal a glance",
+      "meaning": "偷看一眼"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Someone {{w}} my bike last night.",
+      "cn": "昨晚有人偷了我的车。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}s money from his own company.",
+      "cn": "他从自己公司偷钱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Three {{w}}en goods were found.",
+      "cn": "查获了三件赃物。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The young singer {{w}} the show.",
+      "cn": "那位年轻歌手抢尽了风头。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "steal 后接物",
+      "text": "rob 后接人。",
+      "wrong": "steal someone",
+      "right": "rob someone"
+    },
+    {
+      "tip": "过去式 stole",
+      "text": "不是 stealed。",
+      "wrong": "stealed",
+      "right": "stole"
+    },
+    {
+      "tip": "steal from 某处",
+      "text": "加 from。",
+      "wrong": "steal the shop",
+      "right": "steal from the shop"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "steal",
+        "偷（物）",
+        "steal a bike"
+      ],
+      [
+        "rob",
+        "抢（人/处）",
+        "rob a bank"
+      ],
+      [
+        "thief",
+        "小偷",
+        "catch the thief"
+      ],
+      [
+        "theft",
+        "盗窃（名词）",
+        "car theft"
+      ],
+      [
+        "borrow",
+        "借",
+        "borrow a book"
+      ]
+    ],
+    "chant": "偷东西 steal，抢人抢店 rob，人被偷用 rob 才对。"
+  },
+  "fills": [
+    {
+      "sentence": "Someone ___ my bike last night.",
+      "answer": "stole",
+      "hint": "偷"
+    },
+    {
+      "sentence": "He ___s money from his own company.",
+      "answer": "steal",
+      "hint": "偷"
+    },
+    {
+      "sentence": "Three ___en goods were found.",
+      "answer": "stolen",
+      "hint": "被偷的"
+    },
+    {
+      "sentence": "The young singer ___ the show.",
+      "answer": "stole",
+      "hint": "抢"
+    },
+    {
+      "sentence": "Do not ___ from the shop.",
+      "answer": "steal",
+      "hint": "偷"
+    }
+  ],
+  "review": [
+    "复述咖啡桌边伸手的画面",
+    "steal / rob 分工",
+    "过去式 stole",
+    "stolen 是形容词"
+  ],
+  "writeSample": "Someone {{w}} my bike last night."
+}

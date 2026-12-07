@@ -1,0 +1,210 @@
+{
+  "word": "stone",
+  "ipaUK": "stəʊn",
+  "ipaUS": "stoʊn",
+  "pos": "n.",
+  "gloss": "石头 · 石料 · 果核",
+  "skin": {
+    "name": "石头",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "stone < 古英语 stan（石）",
+    "origin": "地上硬得咬不动那块",
+    "sense": "也指果核、结石"
+  },
+  "scene": {
+    "main": "一只手从浅水里捞起一块被水磨圆的灰石头，指头刚好握住——地上那种硬块",
+    "sub": "石料不可数，一块石头可数",
+    "template": "stone",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stone",
+      "p": "/stəʊn/",
+      "m": "石头"
+    },
+    {
+      "pos": "adj.",
+      "w": "stony",
+      "p": "/ˈstəʊni/",
+      "m": "多石的"
+    },
+    {
+      "pos": "n.",
+      "w": "rock",
+      "p": "/rɒk/",
+      "m": "岩石"
+    },
+    {
+      "pos": "n.",
+      "w": "pebble",
+      "p": "/ˈpebl/",
+      "m": "小石子"
+    },
+    {
+      "pos": "n.",
+      "w": "wall",
+      "p": "/wɔːl/",
+      "m": "墙"
+    },
+    {
+      "pos": "adj.",
+      "w": "hard",
+      "p": "/hɑːd/",
+      "m": "硬的"
+    },
+    {
+      "pos": "n.",
+      "w": "brick",
+      "p": "/brɪk/",
+      "m": "砖"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "made of stone",
+      "meaning": "石制的"
+    },
+    {
+      "pattern": "precious stone",
+      "meaning": "宝石"
+    },
+    {
+      "pattern": "kidney stone",
+      "meaning": "肾结石"
+    },
+    {
+      "pattern": "a stone wall",
+      "meaning": "石墙"
+    },
+    {
+      "pattern": "a stone bridge",
+      "meaning": "石桥"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The bridge is made of {{w}}.",
+      "cn": "这桥是石头做的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He threw a {{w}} into the river.",
+      "cn": "他往河里扔了块石头。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The old {{w}} wall still stands.",
+      "cn": "那道老石墙还立着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not eat the {{w}} of the peach.",
+      "cn": "桃核别吃。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "石料不可数",
+      "text": "made of stone。",
+      "wrong": "made of stones 指一块块",
+      "right": "表材料用 stone"
+    },
+    {
+      "tip": "一块石头 a stone",
+      "text": "要冠词。",
+      "wrong": "stone 单用表一块",
+      "right": "a stone"
+    },
+    {
+      "tip": "stone 与 rock",
+      "text": "rock 是岩石、大石。",
+      "wrong": "rock 只指小石子",
+      "right": "rock 更大"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stone",
+        "石头",
+        "a stone bridge"
+      ],
+      [
+        "rock",
+        "岩石",
+        "a big rock"
+      ],
+      [
+        "pebble",
+        "小石子",
+        "a smooth pebble"
+      ],
+      [
+        "brick",
+        "砖",
+        "a brick wall"
+      ],
+      [
+        "stone (果核)",
+        "果核",
+        "a peach stone"
+      ]
+    ],
+    "chant": "材料是 stone，大石是 rock，小石子 pebble。"
+  },
+  "fills": [
+    {
+      "sentence": "The bridge is made of ___.",
+      "answer": "stone",
+      "hint": "石头"
+    },
+    {
+      "sentence": "He threw a ___ into the river.",
+      "answer": "stone",
+      "hint": "石头"
+    },
+    {
+      "sentence": "The old ___ wall still stands.",
+      "answer": "stone",
+      "hint": "石"
+    },
+    {
+      "sentence": "Do not eat the ___ of the peach.",
+      "answer": "stone",
+      "hint": "核"
+    },
+    {
+      "sentence": "The path is covered with small ___s.",
+      "answer": "stone",
+      "hint": "石子"
+    }
+  ],
+  "review": [
+    "复述水里捞石头的画面",
+    "材料不可数",
+    "一块 a stone",
+    "与 rock 区别"
+  ],
+  "writeSample": "He threw a {{w}} into the river."
+}

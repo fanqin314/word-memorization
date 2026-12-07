@@ -1,0 +1,210 @@
+{
+  "word": "speed",
+  "ipaUK": "spiːd",
+  "ipaUS": "spiːd",
+  "pos": "n./v.",
+  "gloss": "速度 · 疾驰 · 超速",
+  "skin": {
+    "name": "速度 · 加速",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "speed < 古英语 sped（成功、快）",
+    "origin": "跑起来那股快",
+    "sense": "数值上也用它"
+  },
+  "scene": {
+    "main": "骑车那人压着身子往前冲，围巾和衣角全被风扯到身后去——说的是跑起来有多快",
+    "sub": "speed up 是加快，不是超速",
+    "template": "speed",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "speed",
+      "p": "/spiːd/",
+      "m": "速度"
+    },
+    {
+      "pos": "v.",
+      "w": "speed",
+      "p": "/spiːd/",
+      "m": "疾驰；超速"
+    },
+    {
+      "pos": "adj.",
+      "w": "speedy",
+      "p": "/ˈspiːdi/",
+      "m": "快速的"
+    },
+    {
+      "pos": "adv.",
+      "w": "speedily",
+      "p": "/ˈspiːdɪli/",
+      "m": "迅速地"
+    },
+    {
+      "pos": "n.",
+      "w": "speeding",
+      "p": "/ˈspiːdɪŋ/",
+      "m": "超速行驶"
+    },
+    {
+      "pos": "n.",
+      "w": "pace",
+      "p": "/peɪs/",
+      "m": "步速"
+    },
+    {
+      "pos": "n.",
+      "w": "limit",
+      "p": "/ˈlɪmɪt/",
+      "m": "限度"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at high speed",
+      "meaning": "高速地"
+    },
+    {
+      "pattern": "a speed limit",
+      "meaning": "限速"
+    },
+    {
+      "pattern": "pick up speed",
+      "meaning": "加速"
+    },
+    {
+      "pattern": "speed up",
+      "meaning": "加快"
+    },
+    {
+      "pattern": "top speed",
+      "meaning": "最高速度"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What is the {{w}} limit here?",
+      "cn": "这里限速多少？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The train was moving at high {{w}}.",
+      "cn": "火车高速行驶。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We must {{w}} up the process.",
+      "cn": "我们必须加快进度。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was fined for {{w}}ing.",
+      "cn": "他因超速被罚款。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at high speed 用 at",
+      "text": "不用 in。",
+      "wrong": "in high speed",
+      "right": "at high speed"
+    },
+    {
+      "tip": "speed up 是加快",
+      "text": "不是减速。",
+      "wrong": "speed down",
+      "right": "slow down"
+    },
+    {
+      "tip": "过去式 sped",
+      "text": "也可 speeded。",
+      "wrong": "speeded up 常用",
+      "right": "sped up 更常见"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "speed",
+        "速度",
+        "at high speed"
+      ],
+      [
+        "pace",
+        "步速",
+        "a slow pace"
+      ],
+      [
+        "velocity",
+        "速度（物理）",
+        "the velocity of light"
+      ],
+      [
+        "speedy",
+        "快速的",
+        "a speedy reply"
+      ],
+      [
+        "limit",
+        "限度",
+        "speed limit"
+      ]
+    ],
+    "chant": "at high speed 高速，speed up 加快，slow down 减速。"
+  },
+  "fills": [
+    {
+      "sentence": "What is the ___ limit here?",
+      "answer": "speed",
+      "hint": "速度"
+    },
+    {
+      "sentence": "The train was moving at high ___.",
+      "answer": "speed",
+      "hint": "速度"
+    },
+    {
+      "sentence": "We must ___ up the process.",
+      "answer": "speed",
+      "hint": "加快"
+    },
+    {
+      "sentence": "He was fined for ___ing.",
+      "answer": "speed",
+      "hint": "超速"
+    },
+    {
+      "sentence": "The car picked up ___ on the hill.",
+      "answer": "speed",
+      "hint": "速度"
+    }
+  ],
+  "review": [
+    "复述骑车冲出去的画面",
+    "at high speed",
+    "speed up / slow down",
+    "过去式 sped"
+  ],
+  "writeSample": "The train was moving at high {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "step",
+  "ipaUK": "step",
+  "ipaUS": "step",
+  "pos": "n./v.",
+  "gloss": "一步 · 步骤 · 台阶",
+  "skin": {
+    "name": "一步 · 步骤 · 台阶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "step < 古英语 stæpe（迈步）",
+    "origin": "脚抬出去落下的那一下",
+    "sense": "台阶、步骤都从这来"
+  },
+  "scene": {
+    "main": "女孩抬起一只脚，踩到前头那块石板上——走路时脚挪出去的那一下，也指台阶",
+    "sub": "take steps to 是采取措施",
+    "template": "step",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "step",
+      "p": "/step/",
+      "m": "一步；台阶；步骤"
+    },
+    {
+      "pos": "v.",
+      "w": "step",
+      "p": "/step/",
+      "m": "迈步；踩"
+    },
+    {
+      "pos": "n.",
+      "w": "stair",
+      "p": "/steə/",
+      "m": "楼梯"
+    },
+    {
+      "pos": "n.",
+      "w": "stage",
+      "p": "/steɪdʒ/",
+      "m": "阶段"
+    },
+    {
+      "pos": "n.",
+      "w": "action",
+      "p": "/ˈækʃn/",
+      "m": "行动"
+    },
+    {
+      "pos": "n.",
+      "w": "foot",
+      "p": "/fʊt/",
+      "m": "脚"
+    },
+    {
+      "pos": "n.",
+      "w": "path",
+      "p": "/pɑːθ/",
+      "m": "小径"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "take a step",
+      "meaning": "迈一步；采取措施"
+    },
+    {
+      "pattern": "step by step",
+      "meaning": "逐步地"
+    },
+    {
+      "pattern": "take steps to",
+      "meaning": "采取措施以"
+    },
+    {
+      "pattern": "step on",
+      "meaning": "踩到"
+    },
+    {
+      "pattern": "a first step",
+      "meaning": "第一步"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Watch your {{w}}, the floor is wet.",
+      "cn": "小心脚下，地上有水。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The government took {{w}}s to cut waste.",
+      "cn": "政府采取措施减少浪费。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Learning a language is a {{w}}-by-{{w}} process.",
+      "cn": "学语言是逐步的过程。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ped back to let her pass.",
+      "cn": "他后退一步让她过去。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "take steps to do",
+      "text": "steps 用复数。",
+      "wrong": "take step to do",
+      "right": "take steps to do"
+    },
+    {
+      "tip": "step on 是踩到",
+      "text": "不是「走上」。",
+      "wrong": "step on the stairs 表上楼",
+      "right": "step on 指踩"
+    },
+    {
+      "tip": "过去式 stepped",
+      "text": "双写 p。",
+      "wrong": "steped",
+      "right": "stepped"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "step",
+        "一步；步骤",
+        "take a step"
+      ],
+      [
+        "stair",
+        "楼梯（一级）",
+        "sit on the stairs"
+      ],
+      [
+        "stage",
+        "阶段",
+        "the first stage"
+      ],
+      [
+        "pace",
+        "步子",
+        "a quick pace"
+      ],
+      [
+        "action",
+        "行动",
+        "take action"
+      ]
+    ],
+    "chant": "迈一步 step，上一级 stair，一个阶段 stage。"
+  },
+  "fills": [
+    {
+      "sentence": "Watch your ___, the floor is wet.",
+      "answer": "step",
+      "hint": "脚下"
+    },
+    {
+      "sentence": "The government took ___s to cut waste.",
+      "answer": "step",
+      "hint": "措施"
+    },
+    {
+      "sentence": "Learning a language is a ___-by-___ process.",
+      "answer": "step",
+      "hint": "步"
+    },
+    {
+      "sentence": "He ___ped back to let her pass.",
+      "answer": "step",
+      "hint": "退"
+    },
+    {
+      "sentence": "That is the first ___ towards change.",
+      "answer": "step",
+      "hint": "步"
+    }
+  ],
+  "review": [
+    "复述踩石板的画面",
+    "take steps to",
+    "step by step",
+    "过去式 stepped"
+  ],
+  "writeSample": "The government took {{w}}s to cut waste."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "sick",
+  "ipaUK": "sɪk",
+  "ipaUS": "sɪk",
+  "pos": "adj.",
+  "gloss": "生病的 · 想吐的 · 厌烦的",
+  "skin": {
+    "name": "生病的 · 恶心的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sick < 古英语 seoc（有病）",
+    "origin": "身上不对劲",
+    "sense": "生病、想吐、受够了都算"
+  },
+  "scene": {
+    "main": "床上的人裹着被子，另一个端着一碗汤站在床边——身体出了毛病，躺着起不来",
+    "sub": "英式 be sick 常指呕吐",
+    "template": "sick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "sick",
+      "p": "/sɪk/",
+      "m": "生病的"
+    },
+    {
+      "pos": "n.",
+      "w": "sickness",
+      "p": "/ˈsɪknəs/",
+      "m": "疾病"
+    },
+    {
+      "pos": "adj.",
+      "w": "sickly",
+      "p": "/ˈsɪkli/",
+      "m": "多病的"
+    },
+    {
+      "pos": "v.",
+      "w": "sicken",
+      "p": "/ˈsɪkən/",
+      "m": "使生病"
+    },
+    {
+      "pos": "adj.",
+      "w": "ill",
+      "p": "/ɪl/",
+      "m": "生病的"
+    },
+    {
+      "pos": "adj.",
+      "w": "healthy",
+      "p": "/ˈhelθi/",
+      "m": "健康的"
+    },
+    {
+      "pos": "n.",
+      "w": "illness",
+      "p": "/ˈɪlnəs/",
+      "m": "疾病"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "sick leave",
+      "meaning": "病假"
+    },
+    {
+      "pattern": "feel sick",
+      "meaning": "觉得恶心"
+    },
+    {
+      "pattern": "be sick of",
+      "meaning": "厌烦"
+    },
+    {
+      "pattern": "call in sick",
+      "meaning": "打电话请病假"
+    },
+    {
+      "pattern": "get sick",
+      "meaning": "生病"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He is off {{w}} today.",
+      "cn": "他今天病假。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I feel {{w}} after that long drive.",
+      "cn": "那么久的车坐下来我想吐。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has been {{w}} for three days.",
+      "cn": "她病了三天。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I am {{w}} of hearing the same excuse.",
+      "cn": "我听腻了同样的借口。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sick 作定语要前置",
+      "text": "a sick child。",
+      "wrong": "a child sick 单说",
+      "right": "a sick child"
+    },
+    {
+      "tip": "be sick of 是厌烦",
+      "text": "不是生病。",
+      "wrong": "be sick of 表想吐",
+      "right": "be sick of 表厌烦"
+    },
+    {
+      "tip": "英式 be sick 指呕吐",
+      "text": "feel sick 是想吐。",
+      "wrong": "be sick 只指生病",
+      "right": "be sick 也指呕吐"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sick",
+        "生病的（美式常用）",
+        "a sick child"
+      ],
+      [
+        "ill",
+        "生病的（英式常用）",
+        "fall ill"
+      ],
+      [
+        "unwell",
+        "不舒服的",
+        "feel unwell"
+      ],
+      [
+        "sickness",
+        "疾病",
+        "motion sickness"
+      ],
+      [
+        "healthy",
+        "健康的",
+        "a healthy diet"
+      ]
+    ],
+    "chant": "美国人说 sick，英国人说 ill，两个都是病。"
+  },
+  "fills": [
+    {
+      "sentence": "He is off ___ today.",
+      "answer": "sick",
+      "hint": "病假"
+    },
+    {
+      "sentence": "I feel ___ after that long drive.",
+      "answer": "sick",
+      "hint": "想吐"
+    },
+    {
+      "sentence": "She has been ___ for three days.",
+      "answer": "sick",
+      "hint": "生病"
+    },
+    {
+      "sentence": "I am ___ of hearing the same excuse.",
+      "answer": "sick",
+      "hint": "厌烦"
+    },
+    {
+      "sentence": "The ___ child stayed in bed.",
+      "answer": "sick",
+      "hint": "生病的"
+    }
+  ],
+  "review": [
+    "复述床边端汤的画面",
+    "sick leave",
+    "be sick of",
+    "与 ill 区别"
+  ],
+  "writeSample": "She has been {{w}} for three days."
+}

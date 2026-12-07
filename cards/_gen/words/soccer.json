@@ -1,0 +1,210 @@
+{
+  "word": "soccer",
+  "ipaUK": "ˈsɒkə",
+  "ipaUS": "ˈsɑːkər",
+  "pos": "n.",
+  "gloss": "足球运动",
+  "skin": {
+    "name": "足球（运动）",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "soccer < association football 的缩写",
+    "origin": "英国大学生把词尾砍出来的叫法",
+    "sense": "美国人才这么叫"
+  },
+  "scene": {
+    "main": "男孩抬脚把球射向球门，守门员朝侧面扑出去——两边各十一个人，只准用脚踢",
+    "sub": "英式说 football，美式说 soccer",
+    "template": "soccer",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "soccer",
+      "p": "/ˈsɒkə/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "football",
+      "p": "/ˈfʊtbɔːl/",
+      "m": "足球"
+    },
+    {
+      "pos": "n.",
+      "w": "goal",
+      "p": "/ɡəʊl/",
+      "m": "球门；进球"
+    },
+    {
+      "pos": "n.",
+      "w": "team",
+      "p": "/tiːm/",
+      "m": "队"
+    },
+    {
+      "pos": "n.",
+      "w": "ball",
+      "p": "/bɔːl/",
+      "m": "球"
+    },
+    {
+      "pos": "n.",
+      "w": "pitch",
+      "p": "/pɪtʃ/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "player",
+      "p": "/ˈpleɪə/",
+      "m": "球员"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "play soccer",
+      "meaning": "踢足球"
+    },
+    {
+      "pattern": "soccer team",
+      "meaning": "足球队"
+    },
+    {
+      "pattern": "soccer field",
+      "meaning": "足球场"
+    },
+    {
+      "pattern": "soccer match",
+      "meaning": "足球比赛"
+    },
+    {
+      "pattern": "a soccer ball",
+      "meaning": "一个足球"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He plays {{w}} every Saturday.",
+      "cn": "他每周六踢球。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Our {{w}} team won three games in a row.",
+      "cn": "我们足球队连赢三场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} is the most popular sport here.",
+      "cn": "足球是这里最受欢迎的运动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The children kicked a ball on the {{w}} field.",
+      "cn": "孩子们在足球场上踢球。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "英式用 football",
+      "text": "soccer 是美式说法。",
+      "wrong": "英式说 soccer",
+      "right": "英式说 football"
+    },
+    {
+      "tip": "soccer 不可数",
+      "text": "不说 a soccer。",
+      "wrong": "a soccer",
+      "right": "play soccer"
+    },
+    {
+      "tip": "踢球用 play",
+      "text": "不用 do。",
+      "wrong": "do soccer",
+      "right": "play soccer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soccer",
+        "足球（美式叫法）",
+        "play soccer"
+      ],
+      [
+        "football",
+        "足球（英式）",
+        "a football match"
+      ],
+      [
+        "basketball",
+        "篮球",
+        "play basketball"
+      ],
+      [
+        "goal",
+        "球门；进球",
+        "score a goal"
+      ],
+      [
+        "pitch",
+        "球场",
+        "on the pitch"
+      ]
+    ],
+    "chant": "英国人 football，美国人 soccer，指的是同一件事。"
+  },
+  "fills": [
+    {
+      "sentence": "He plays ___ every Saturday.",
+      "answer": "soccer",
+      "hint": "足球"
+    },
+    {
+      "sentence": "Our ___ team won three games in a row.",
+      "answer": "soccer",
+      "hint": "足球"
+    },
+    {
+      "sentence": "___ is the most popular sport here.",
+      "answer": "Soccer",
+      "hint": "足球"
+    },
+    {
+      "sentence": "The children kicked a ball on the ___ field.",
+      "answer": "soccer",
+      "hint": "足球"
+    },
+    {
+      "sentence": "She joined the school ___ club.",
+      "answer": "soccer",
+      "hint": "足球"
+    }
+  ],
+  "review": [
+    "复述射门扑救的画面",
+    "美式 soccer / 英式 football",
+    "不可数",
+    "play soccer"
+  ],
+  "writeSample": "He plays {{w}} every Saturday."
+}

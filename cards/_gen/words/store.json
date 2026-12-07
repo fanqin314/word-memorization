@@ -1,0 +1,210 @@
+{
+  "word": "store",
+  "ipaUK": "stɔː",
+  "ipaUS": "stɔːr",
+  "pos": "n./v.",
+  "gloss": "商店 · 储存 · 储备",
+  "skin": {
+    "name": "商店 · 储存",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "store < 拉丁 instaurare（重建、储备）",
+    "origin": "先存起来备着",
+    "sense": "卖东西的地方也叫它"
+  },
+  "scene": {
+    "main": "她站在一排排货架中间挑东西，柜台后的人正等着结账——卖东西的铺子，也指先存起来",
+    "sub": "美式 store，英式日常多说 shop",
+    "template": "store",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "store",
+      "p": "/stɔː/",
+      "m": "商店；储备"
+    },
+    {
+      "pos": "v.",
+      "w": "store",
+      "p": "/stɔː/",
+      "m": "储存"
+    },
+    {
+      "pos": "n.",
+      "w": "storage",
+      "p": "/ˈstɔːrɪdʒ/",
+      "m": "储藏；存储"
+    },
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "v.",
+      "w": "keep",
+      "p": "/kiːp/",
+      "m": "保存"
+    },
+    {
+      "pos": "n.",
+      "w": "data",
+      "p": "/ˈdeɪtə/",
+      "m": "数据"
+    },
+    {
+      "pos": "n.",
+      "w": "supply",
+      "p": "/səˈplaɪ/",
+      "m": "储备"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "department store",
+      "meaning": "百货商店"
+    },
+    {
+      "pattern": "store data",
+      "meaning": "存储数据"
+    },
+    {
+      "pattern": "store food",
+      "meaning": "储存食物"
+    },
+    {
+      "pattern": "a store of knowledge",
+      "meaning": "知识储备"
+    },
+    {
+      "pattern": "in store",
+      "meaning": "即将发生；储备着"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} closes at nine.",
+      "cn": "这家店九点关门。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We {{w}} extra paper in the cupboard.",
+      "cn": "我们在柜子里存了备用纸。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "This phone can {{w}} thousands of photos.",
+      "cn": "这手机能存几千张照片。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A department {{w}} opened last month.",
+      "cn": "上个月开了一家百货商店。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "store 是美式说法",
+      "text": "英式日常用 shop。",
+      "wrong": "英式也说 store 指商店",
+      "right": "但日常多用 shop"
+    },
+    {
+      "tip": "store data 是动词",
+      "text": "不加介词。",
+      "wrong": "store in data",
+      "right": "store data"
+    },
+    {
+      "tip": "in store 表即将发生",
+      "text": "不是「在店里」。",
+      "wrong": "in store 指在店里",
+      "right": "in store 表即将发生"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "store",
+        "商店（美）",
+        "a grocery store"
+      ],
+      [
+        "shop",
+        "商店（英）",
+        "a corner shop"
+      ],
+      [
+        "storage",
+        "存储",
+        "storage space"
+      ],
+      [
+        "keep",
+        "保存",
+        "keep the receipt"
+      ],
+      [
+        "supply",
+        "储备",
+        "a supply of water"
+      ]
+    ],
+    "chant": "美国人说 store，英国人说 shop，存东西也是 store。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ closes at nine.",
+      "answer": "store",
+      "hint": "商店"
+    },
+    {
+      "sentence": "We ___ extra paper in the cupboard.",
+      "answer": "store",
+      "hint": "储存"
+    },
+    {
+      "sentence": "This phone can ___ thousands of photos.",
+      "answer": "store",
+      "hint": "存"
+    },
+    {
+      "sentence": "A department ___ opened last month.",
+      "answer": "store",
+      "hint": "商店"
+    },
+    {
+      "sentence": "There is a surprise in ___ for you.",
+      "answer": "store",
+      "hint": "即将发生"
+    }
+  ],
+  "review": [
+    "复述货架挑东西的画面",
+    "美式 store / 英式 shop",
+    "store data",
+    "in store"
+  ],
+  "writeSample": "We {{w}} extra paper in the cupboard."
+}

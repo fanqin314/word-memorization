@@ -1,0 +1,210 @@
+{
+  "word": "ship",
+  "ipaUK": "ʃɪp",
+  "ipaUS": "ʃɪp",
+  "pos": "n./v.",
+  "gloss": "大船 · 运送",
+  "skin": {
+    "name": "大船 · 运送",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "ship < 古英语 scip（船）",
+    "origin": "能在海上跑的大家伙",
+    "sense": "运货也叫 ship"
+  },
+  "scene": {
+    "main": "港湾里那艘装满集装箱的大船正靠岸，旁边的小船被衬得很小——跑远洋运货的大船",
+    "sub": "动词义是运送，海陆空都算",
+    "template": "ship",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "ship",
+      "p": "/ʃɪp/",
+      "m": "大船"
+    },
+    {
+      "pos": "v.",
+      "w": "ship",
+      "p": "/ʃɪp/",
+      "m": "运送"
+    },
+    {
+      "pos": "n.",
+      "w": "shipping",
+      "p": "/ˈʃɪpɪŋ/",
+      "m": "航运；运费"
+    },
+    {
+      "pos": "n.",
+      "w": "shipment",
+      "p": "/ˈʃɪpmənt/",
+      "m": "一批货物"
+    },
+    {
+      "pos": "n.",
+      "w": "boat",
+      "p": "/bəʊt/",
+      "m": "小船"
+    },
+    {
+      "pos": "n.",
+      "w": "harbour",
+      "p": "/ˈhɑːbə/",
+      "m": "港口"
+    },
+    {
+      "pos": "n.",
+      "w": "crew",
+      "p": "/kruː/",
+      "m": "船员"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "cargo ship",
+      "meaning": "货船"
+    },
+    {
+      "pattern": "cruise ship",
+      "meaning": "游轮"
+    },
+    {
+      "pattern": "ship goods",
+      "meaning": "运送货物"
+    },
+    {
+      "pattern": "on board a ship",
+      "meaning": "在船上"
+    },
+    {
+      "pattern": "by ship",
+      "meaning": "用船运"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} leaves the port at six.",
+      "cn": "船六点离港。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A cargo {{w}} was waiting outside the harbour.",
+      "cn": "一艘货船在港口外等着。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We {{w}} the goods within two days.",
+      "cn": "我们两天内发货。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two hundred people were on board the {{w}}.",
+      "cn": "船上有两百人。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "ship 是大船",
+      "text": "小船用 boat。",
+      "wrong": "boat 也能指大船",
+      "right": "boat 一般指小船"
+    },
+    {
+      "tip": "ship 作动词是运送",
+      "text": "不限于海运。",
+      "wrong": "ship 只指海运",
+      "right": "ship goods 陆运也算"
+    },
+    {
+      "tip": "介词用 by ship",
+      "text": "不用 on ship。",
+      "wrong": "on ship",
+      "right": "by ship"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "ship",
+        "大船",
+        "a cargo ship"
+      ],
+      [
+        "boat",
+        "小船",
+        "a fishing boat"
+      ],
+      [
+        "ferry",
+        "渡轮",
+        "take the ferry"
+      ],
+      [
+        "shipping",
+        "航运",
+        "shipping costs"
+      ],
+      [
+        "shipment",
+        "一批货",
+        "a large shipment"
+      ]
+    ],
+    "chant": "小船 boat，大船 ship，渡轮 ferry，一趟货运叫 shipment。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ leaves the port at six.",
+      "answer": "ship",
+      "hint": "船"
+    },
+    {
+      "sentence": "A cargo ___ was waiting outside the harbour.",
+      "answer": "ship",
+      "hint": "货船"
+    },
+    {
+      "sentence": "We ___ the goods within two days.",
+      "answer": "ship",
+      "hint": "运送"
+    },
+    {
+      "sentence": "Two hundred people were on board the ___.",
+      "answer": "ship",
+      "hint": "船"
+    },
+    {
+      "sentence": "The books were sent by ___.",
+      "answer": "ship",
+      "hint": "船运"
+    }
+  ],
+  "review": [
+    "复述港湾货船的画面",
+    "ship 与 boat",
+    "动词义运送",
+    "by ship"
+  ],
+  "writeSample": "We {{w}} the goods within two days."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "shape",
+  "ipaUK": "ʃeɪp",
+  "ipaUS": "ʃeɪp",
+  "pos": "n./v.",
+  "gloss": "形状 · 塑造",
+  "skin": {
+    "name": "形状 · 塑造",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "shape < 古英语 sceppan（创造）",
+    "origin": "手把东西做出来那个样子",
+    "sense": "外形，也指塑造"
+  },
+  "scene": {
+    "main": "她两手把面团按成圆的，又切出花瓣那样的边——东西外头那个轮廓，也当动词",
+    "sub": "in shape 还可指身体状态好",
+    "template": "shape",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shape",
+      "p": "/ʃeɪp/",
+      "m": "形状"
+    },
+    {
+      "pos": "v.",
+      "w": "shape",
+      "p": "/ʃeɪp/",
+      "m": "塑造"
+    },
+    {
+      "pos": "adj.",
+      "w": "shaped",
+      "p": "/ʃeɪpt/",
+      "m": "…形状的"
+    },
+    {
+      "pos": "adj.",
+      "w": "shapeless",
+      "p": "/ˈʃeɪpləs/",
+      "m": "无形状的"
+    },
+    {
+      "pos": "n.",
+      "w": "form",
+      "p": "/fɔːm/",
+      "m": "形式"
+    },
+    {
+      "pos": "n.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "圆形"
+    },
+    {
+      "pos": "n.",
+      "w": "square",
+      "p": "/skweə/",
+      "m": "方形"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "in the shape of",
+      "meaning": "呈…形状"
+    },
+    {
+      "pattern": "take shape",
+      "meaning": "逐渐成形"
+    },
+    {
+      "pattern": "shape attitudes",
+      "meaning": "塑造态度"
+    },
+    {
+      "pattern": "stay in shape",
+      "meaning": "保持体形"
+    },
+    {
+      "pattern": "out of shape",
+      "meaning": "变形；走样"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "What {{w}} is it?",
+      "cn": "它是什么形状的？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The garden is in the {{w}} of a heart.",
+      "cn": "花园呈心形。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Early experiences {{w}} a child’s character.",
+      "cn": "早期经历塑造孩子的性格。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He runs every day to stay in {{w}}.",
+      "cn": "他每天跑步保持体形。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "in the shape of",
+      "text": "of 不能省。",
+      "wrong": "in the shape a heart",
+      "right": "in the shape of a heart"
+    },
+    {
+      "tip": "shape 可数",
+      "text": "不同形状用 shapes。",
+      "wrong": "two shape",
+      "right": "two shapes"
+    },
+    {
+      "tip": "动词是塑造",
+      "text": "不是自己成形。",
+      "wrong": "shape 只作名词",
+      "right": "shape attitudes 是动词"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shape",
+        "形状",
+        "a round shape"
+      ],
+      [
+        "form",
+        "形式",
+        "a form of art"
+      ],
+      [
+        "circle",
+        "圆",
+        "draw a circle"
+      ],
+      [
+        "square",
+        "正方形",
+        "a red square"
+      ],
+      [
+        "shaped",
+        "…形状的",
+        "heart-shaped"
+      ]
+    ],
+    "chant": "形状 shape，形式 form，圆是 circle，方是 square。"
+  },
+  "fills": [
+    {
+      "sentence": "What ___ is it?",
+      "answer": "shape",
+      "hint": "形状"
+    },
+    {
+      "sentence": "The garden is in the ___ of a heart.",
+      "answer": "shape",
+      "hint": "形状"
+    },
+    {
+      "sentence": "Early experiences ___ a child’s character.",
+      "answer": "shape",
+      "hint": "塑造"
+    },
+    {
+      "sentence": "He runs every day to stay in ___.",
+      "answer": "shape",
+      "hint": "体形"
+    },
+    {
+      "sentence": "The cloud had the ___ of a boat.",
+      "answer": "shape",
+      "hint": "形状"
+    }
+  ],
+  "review": [
+    "复述按面团切边的画面",
+    "in the shape of",
+    "take shape",
+    "塑造也用 shape"
+  ],
+  "writeSample": "The garden is in the {{w}} of a heart."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "suggestion",
+  "ipaUK": "səˈdʒestʃən",
+  "ipaUS": "səɡˈdʒestʃən",
+  "pos": "n.",
+  "gloss": "建议 · 提议 · 一丝",
+  "skin": {
+    "name": "建议",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "suggestion < suggest（提出）+ -ion（名词）",
+    "origin": "被递上来的那个主意",
+    "sense": "可数，一条一条的"
+  },
+  "scene": {
+    "main": "他抬手指着草地那头，旁边几个人顺着他的手看过去——被说出来的那条主意",
+    "sub": "可数，a suggestion；advice 不可数",
+    "template": "suggestion",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "suggestion",
+      "p": "/səˈdʒestʃən/",
+      "m": "建议"
+    },
+    {
+      "pos": "v.",
+      "w": "suggest",
+      "p": "/səˈdʒest/",
+      "m": "建议"
+    },
+    {
+      "pos": "adj.",
+      "w": "suggestive",
+      "p": "/səˈdʒestɪv/",
+      "m": "提示性的"
+    },
+    {
+      "pos": "n.",
+      "w": "advice",
+      "p": "/ədˈvaɪs/",
+      "m": "忠告"
+    },
+    {
+      "pos": "n.",
+      "w": "proposal",
+      "p": "/prəˈpəʊzl/",
+      "m": "提议"
+    },
+    {
+      "pos": "n.",
+      "w": "recommendation",
+      "p": "/ˌrekəmenˈdeɪʃn/",
+      "m": "推荐"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "make a suggestion",
+      "meaning": "提出建议"
+    },
+    {
+      "pattern": "a useful suggestion",
+      "meaning": "有用的建议"
+    },
+    {
+      "pattern": "a suggestion of",
+      "meaning": "一丝；些许"
+    },
+    {
+      "pattern": "at someone’s suggestion",
+      "meaning": "在某人的建议下"
+    },
+    {
+      "pattern": "take a suggestion",
+      "meaning": "采纳建议"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "May I make a {{w}}?",
+      "cn": "我可以提个建议吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "At his {{w}}, we started an hour earlier.",
+      "cn": "按他的建议，我们提前一小时开始。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Thank you for your useful {{w}}s.",
+      "cn": "谢谢你这些有用的建议。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "There was a {{w}} of rain in the air.",
+      "cn": "空气里有一丝雨意。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "suggestion 可数",
+      "text": "a useful suggestion。",
+      "wrong": "a useful advice",
+      "right": "a useful suggestion"
+    },
+    {
+      "tip": "at someone’s suggestion",
+      "text": "用 at 不用 on。",
+      "wrong": "on his suggestion",
+      "right": "at his suggestion"
+    },
+    {
+      "tip": "make a suggestion",
+      "text": "不用 do。",
+      "wrong": "do a suggestion",
+      "right": "make a suggestion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "suggestion",
+        "建议（可数）",
+        "a useful suggestion"
+      ],
+      [
+        "advice",
+        "忠告（不可数）",
+        "a piece of advice"
+      ],
+      [
+        "proposal",
+        "正式提议",
+        "a business proposal"
+      ],
+      [
+        "recommendation",
+        "推荐",
+        "a strong recommendation"
+      ],
+      [
+        "suggest",
+        "建议（动词）",
+        "suggest going"
+      ]
+    ],
+    "chant": "一条建议 a suggestion，一段忠告 advice 不可数。"
+  },
+  "fills": [
+    {
+      "sentence": "May I make a ___?",
+      "answer": "suggestion",
+      "hint": "建议"
+    },
+    {
+      "sentence": "At his ___, we started an hour earlier.",
+      "answer": "suggestion",
+      "hint": "建议"
+    },
+    {
+      "sentence": "Thank you for your useful ___s.",
+      "answer": "suggestion",
+      "hint": "建议"
+    },
+    {
+      "sentence": "There was a ___ of rain in the air.",
+      "answer": "suggestion",
+      "hint": "一丝"
+    },
+    {
+      "sentence": "She took my ___ and left early.",
+      "answer": "suggestion",
+      "hint": "建议"
+    }
+  ],
+  "review": [
+    "复述草地指点的画面",
+    "可数 vs advice",
+    "at his suggestion",
+    "make a suggestion"
+  ],
+  "writeSample": "May I make a {{w}} about the schedule?"
+}

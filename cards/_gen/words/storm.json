@@ -1,0 +1,210 @@
+{
+  "word": "storm",
+  "ipaUK": "stɔːm",
+  "ipaUS": "stɔːrm",
+  "pos": "n./v.",
+  "gloss": "暴风雨 · 风暴",
+  "skin": {
+    "name": "暴风雨",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "storm < 古英语 storm（扰动）",
+    "origin": "风把一切搅起来",
+    "sense": "天气、人也用它"
+  },
+  "scene": {
+    "main": "乌云压到屋顶上，草全被风按倒，窗户眼看要顶不住——风雨一起来的那一阵",
+    "sub": "storm out 是怒气冲冲走出去",
+    "template": "storm",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "storm",
+      "p": "/stɔːm/",
+      "m": "暴风雨"
+    },
+    {
+      "pos": "adj.",
+      "w": "stormy",
+      "p": "/ˈstɔːmi/",
+      "m": "有暴风雨的"
+    },
+    {
+      "pos": "n.",
+      "w": "thunder",
+      "p": "/ˈθʌndə/",
+      "m": "雷"
+    },
+    {
+      "pos": "n.",
+      "w": "lightning",
+      "p": "/ˈlaɪtnɪŋ/",
+      "m": "闪电"
+    },
+    {
+      "pos": "n.",
+      "w": "wind",
+      "p": "/wɪnd/",
+      "m": "风"
+    },
+    {
+      "pos": "n.",
+      "w": "flood",
+      "p": "/flʌd/",
+      "m": "洪水"
+    },
+    {
+      "pos": "adj.",
+      "w": "severe",
+      "p": "/sɪˈvɪə/",
+      "m": "强烈的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a severe storm",
+      "meaning": "强风暴"
+    },
+    {
+      "pattern": "a storm of protest",
+      "meaning": "抗议浪潮"
+    },
+    {
+      "pattern": "storm out of the room",
+      "meaning": "怒气冲冲地走出房间"
+    },
+    {
+      "pattern": "a thunder storm",
+      "meaning": "雷暴"
+    },
+    {
+      "pattern": "the storm broke",
+      "meaning": "暴风雨来了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} is coming tonight.",
+      "cn": "今晚有暴风雨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} blew down two trees.",
+      "cn": "暴风雨刮倒了两棵树。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}ed out without a word.",
+      "cn": "他一句话不说就冲了出去。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The fishing boats stayed in harbour during the {{w}}.",
+      "cn": "暴风雨期间渔船留在港里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stormy 是形容词",
+      "text": "暴风雨的。",
+      "wrong": "storm weather",
+      "right": "stormy weather"
+    },
+    {
+      "tip": "storm out 表愤然离开",
+      "text": "不是风暴外移。",
+      "wrong": "storm out 指暴风吹出",
+      "right": "storm out 指愤然离开"
+    },
+    {
+      "tip": "in a storm 用 in",
+      "text": "不用 on。",
+      "wrong": "on the storm",
+      "right": "in the storm"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "storm",
+        "暴风雨",
+        "a severe storm"
+      ],
+      [
+        "thunder",
+        "雷",
+        "thunder and lightning"
+      ],
+      [
+        "hurricane",
+        "飓风",
+        "a hurricane warning"
+      ],
+      [
+        "flood",
+        "洪水",
+        "a flash flood"
+      ],
+      [
+        "stormy",
+        "有风暴的",
+        "stormy weather"
+      ]
+    ],
+    "chant": "风大是 storm，雨大是 downpour，雷响是 thunder。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ is coming tonight.",
+      "answer": "storm",
+      "hint": "暴风雨"
+    },
+    {
+      "sentence": "The ___ blew down two trees.",
+      "answer": "storm",
+      "hint": "暴风"
+    },
+    {
+      "sentence": "He ___ed out without a word.",
+      "answer": "storm",
+      "hint": "冲"
+    },
+    {
+      "sentence": "The fishing boats stayed in harbour during the ___.",
+      "answer": "storm",
+      "hint": "暴风雨"
+    },
+    {
+      "sentence": "They lost power in the ___.",
+      "answer": "storm",
+      "hint": "暴风雨"
+    }
+  ],
+  "review": [
+    "复述乌云压屋顶的画面",
+    "stormy 形容词",
+    "storm out",
+    "与 hurricane 区别"
+  ],
+  "writeSample": "A {{w}} is coming tonight."
+}

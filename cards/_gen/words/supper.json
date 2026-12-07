@@ -1,0 +1,210 @@
+{
+  "word": "supper",
+  "ipaUK": "ˈsʌpə",
+  "ipaUS": "ˈsʌpər",
+  "pos": "n.",
+  "gloss": "晚饭 · 睡前便餐",
+  "skin": {
+    "name": "晚饭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "supper < 古法语 soper（喝汤）",
+    "origin": "晚上那顿热汤饭",
+    "sense": "比 dinner 随意些"
+  },
+  "scene": {
+    "main": "一家人围着桌子吃饭，窗外天已经黑透——一天里最后那顿饭，比 dinner 随意",
+    "sub": "常指家里的晚饭，也可指睡前小吃",
+    "template": "supper",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "supper",
+      "p": "/ˈsʌpə/",
+      "m": "晚饭"
+    },
+    {
+      "pos": "n.",
+      "w": "dinner",
+      "p": "/ˈdɪnə/",
+      "m": "正餐"
+    },
+    {
+      "pos": "n.",
+      "w": "breakfast",
+      "p": "/ˈbrekfəst/",
+      "m": "早饭"
+    },
+    {
+      "pos": "n.",
+      "w": "lunch",
+      "p": "/lʌntʃ/",
+      "m": "午饭"
+    },
+    {
+      "pos": "n.",
+      "w": "meal",
+      "p": "/miːl/",
+      "m": "一餐"
+    },
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "晚上"
+    },
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家人"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "have supper",
+      "meaning": "吃晚饭"
+    },
+    {
+      "pattern": "a light supper",
+      "meaning": "清淡的晚餐"
+    },
+    {
+      "pattern": "after supper",
+      "meaning": "晚饭后"
+    },
+    {
+      "pattern": "before supper",
+      "meaning": "晚饭前"
+    },
+    {
+      "pattern": "late supper",
+      "meaning": "很晚的晚饭"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Come and have {{w}} with us.",
+      "cn": "来跟我们一起吃晚饭。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We had a light {{w}} after the film.",
+      "cn": "看完电影我们吃了点清淡的晚饭。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "After {{w}} they walked by the river.",
+      "cn": "晚饭后他们在河边散步。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}} was ready at seven.",
+      "cn": "晚饭七点就好了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "supper 多指家里晚饭",
+      "text": "dinner 更正式、更丰盛。",
+      "wrong": "supper 比 dinner 正式",
+      "right": "supper 更随意"
+    },
+    {
+      "tip": "吃晚饭用 have",
+      "text": "不用 eat supper 也行，但 have 更常。",
+      "wrong": "take supper",
+      "right": "have supper"
+    },
+    {
+      "tip": "supper 不可数",
+      "text": "不说 a supper。",
+      "wrong": "a supper",
+      "right": "have supper"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "supper",
+        "晚饭（随意）",
+        "have supper"
+      ],
+      [
+        "dinner",
+        "正餐",
+        "dinner party"
+      ],
+      [
+        "lunch",
+        "午饭",
+        "have lunch"
+      ],
+      [
+        "meal",
+        "一餐",
+        "a hot meal"
+      ],
+      [
+        "breakfast",
+        "早饭",
+        "at breakfast"
+      ]
+    ],
+    "chant": "家里随便吃一顿 supper，请客吃正餐 dinner。"
+  },
+  "fills": [
+    {
+      "sentence": "Come and have ___ with us.",
+      "answer": "supper",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "We had a light ___ after the film.",
+      "answer": "supper",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "After ___ they walked by the river.",
+      "answer": "supper",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "___ was ready at seven.",
+      "answer": "Supper",
+      "hint": "晚饭"
+    },
+    {
+      "sentence": "She made soup for ___.",
+      "answer": "supper",
+      "hint": "晚饭"
+    }
+  ],
+  "review": [
+    "复述一家人吃饭的画面",
+    "supper 与 dinner",
+    "have supper",
+    "不可数"
+  ],
+  "writeSample": "Come and have {{w}} with us."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "sunset",
+  "ipaUK": "ˈsʌnset",
+  "ipaUS": "ˈsʌnset",
+  "pos": "n.",
+  "gloss": "日落 · 日落时分",
+  "skin": {
+    "name": "日落",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "sunset < sun（太阳）+ set（落下）",
+    "origin": "太阳沉下去那一刻",
+    "sense": "天边烧成一片"
+  },
+  "scene": {
+    "main": "两个人坐在沙滩上，太阳正一点点沉进海面，天边烧成橙红——一天里太阳落下去那阵",
+    "sub": "在日落时说 at sunset，不加冠词",
+    "template": "sunset",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sunset",
+      "p": "/ˈsʌnset/",
+      "m": "日落"
+    },
+    {
+      "pos": "n.",
+      "w": "sunrise",
+      "p": "/ˈsʌnraɪz/",
+      "m": "日出"
+    },
+    {
+      "pos": "n.",
+      "w": "sundown",
+      "p": "/ˈsʌndaʊn/",
+      "m": "日落（美式）"
+    },
+    {
+      "pos": "n.",
+      "w": "sun",
+      "p": "/sʌn/",
+      "m": "太阳"
+    },
+    {
+      "pos": "n.",
+      "w": "sky",
+      "p": "/skaɪ/",
+      "m": "天空"
+    },
+    {
+      "pos": "n.",
+      "w": "horizon",
+      "p": "/həˈraɪzn/",
+      "m": "地平线"
+    },
+    {
+      "pos": "n.",
+      "w": "evening",
+      "p": "/ˈiːvnɪŋ/",
+      "m": "傍晚"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "at sunset",
+      "meaning": "在日落时分"
+    },
+    {
+      "pattern": "watch the sunset",
+      "meaning": "看日落"
+    },
+    {
+      "pattern": "a spectacular sunset",
+      "meaning": "壮丽的落日景象"
+    },
+    {
+      "pattern": "before sunset",
+      "meaning": "日落前"
+    },
+    {
+      "pattern": "a sunset walk",
+      "meaning": "日落时的散步"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We watched the {{w}} from the beach.",
+      "cn": "我们在沙滩上看日落。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The birds return to the trees at {{w}}.",
+      "cn": "鸟儿日落时回林。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The sky turned red before {{w}}.",
+      "cn": "日落前天空变红。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We reached the village just before {{w}}.",
+      "cn": "我们赶在日落前到了村里。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "at sunset 不加冠词",
+      "text": "固定说法。",
+      "wrong": "at the sunset",
+      "right": "at sunset"
+    },
+    {
+      "tip": "sunset 与 sunrise",
+      "text": "一落一出。",
+      "wrong": "sunset 指日出",
+      "right": "日落在 sunset"
+    },
+    {
+      "tip": "sunset 可数",
+      "text": "a beautiful sunset。",
+      "wrong": "two sunset",
+      "right": "two sunsets"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sunset",
+        "日落",
+        "watch the sunset"
+      ],
+      [
+        "sunrise",
+        "日出",
+        "at sunrise"
+      ],
+      [
+        "sundown",
+        "日落（美式）",
+        "before sundown"
+      ],
+      [
+        "dusk",
+        "黄昏",
+        "at dusk"
+      ],
+      [
+        "horizon",
+        "地平线",
+        "on the horizon"
+      ]
+    ],
+    "chant": "太阳 set 是日落 sunset，太阳 rise 是日出 sunrise。"
+  },
+  "fills": [
+    {
+      "sentence": "We watched the ___ from the beach.",
+      "answer": "sunset",
+      "hint": "日落"
+    },
+    {
+      "sentence": "The birds return to the trees at ___.",
+      "answer": "sunset",
+      "hint": "日落"
+    },
+    {
+      "sentence": "The sky turned red before ___.",
+      "answer": "sunset",
+      "hint": "日落"
+    },
+    {
+      "sentence": "We reached the village just before ___.",
+      "answer": "sunset",
+      "hint": "日落"
+    },
+    {
+      "sentence": "They took photos of the ___.",
+      "answer": "sunset",
+      "hint": "落日"
+    }
+  ],
+  "review": [
+    "复述沙滩看日落的画面",
+    "at sunset",
+    "与 sunrise 相对",
+    "可数名词"
+  ],
+  "writeSample": "We watched the {{w}} from the beach."
+}

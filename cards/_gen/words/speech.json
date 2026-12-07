@@ -1,0 +1,210 @@
+{
+  "word": "speech",
+  "ipaUK": "spiːtʃ",
+  "ipaUS": "spiːtʃ",
+  "pos": "n.",
+  "gloss": "演讲 · 说话能力",
+  "skin": {
+    "name": "演讲 · 言语",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "speech < 古英语 spræc（说话）",
+    "origin": "当众说出来的那一整段",
+    "sense": "也指说话这个能力"
+  },
+  "scene": {
+    "main": "台上一人对着底下坐成一片的听众开口，一只手抬起来比划——站在人前讲一整段话",
+    "sub": "一次演讲可数，说话能力不可数",
+    "template": "speech",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "speech",
+      "p": "/spiːtʃ/",
+      "m": "演讲"
+    },
+    {
+      "pos": "v.",
+      "w": "speak",
+      "p": "/spiːk/",
+      "m": "说"
+    },
+    {
+      "pos": "n.",
+      "w": "speaker",
+      "p": "/ˈspiːkə/",
+      "m": "演讲者"
+    },
+    {
+      "pos": "adj.",
+      "w": "speechless",
+      "p": "/ˈspiːtʃləs/",
+      "m": "说不出话的"
+    },
+    {
+      "pos": "n.",
+      "w": "talk",
+      "p": "/tɔːk/",
+      "m": "讲话"
+    },
+    {
+      "pos": "n.",
+      "w": "audience",
+      "p": "/ˈɔːdiəns/",
+      "m": "听众"
+    },
+    {
+      "pos": "n.",
+      "w": "address",
+      "p": "/əˈdres/",
+      "m": "致辞"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "give a speech",
+      "meaning": "发表演讲"
+    },
+    {
+      "pattern": "freedom of speech",
+      "meaning": "言论自由"
+    },
+    {
+      "pattern": "speech therapy",
+      "meaning": "言语治疗"
+    },
+    {
+      "pattern": "opening speech",
+      "meaning": "开幕致辞"
+    },
+    {
+      "pattern": "a short speech",
+      "meaning": "简短的发言"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He gave a short {{w}} at the party.",
+      "cn": "他在聚会上做了简短发言。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Freedom of {{w}} is protected by law.",
+      "cn": "言论自由受法律保护。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her {{w}} moved everyone in the room.",
+      "cn": "她的演讲打动了在场所有人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The child needs {{w}} therapy.",
+      "cn": "这孩子需要言语治疗。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "发表演讲说 give",
+      "text": "不用 make a speech 也行。",
+      "wrong": "take a speech",
+      "right": "give a speech"
+    },
+    {
+      "tip": "一次演讲可数",
+      "text": "a speech。",
+      "wrong": "give speech",
+      "right": "give a speech"
+    },
+    {
+      "tip": "speechless 不是没演讲",
+      "text": "是「说不出话」。",
+      "wrong": "speechless 指没话说",
+      "right": "speechless 指说不出话"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "speech",
+        "演讲",
+        "give a speech"
+      ],
+      [
+        "talk",
+        "讲话",
+        "a short talk"
+      ],
+      [
+        "address",
+        "致辞",
+        "a formal address"
+      ],
+      [
+        "lecture",
+        "讲座",
+        "attend a lecture"
+      ],
+      [
+        "speaker",
+        "演讲者",
+        "the guest speaker"
+      ]
+    ],
+    "chant": "开口讲一段是 speech，讲的人是 speaker。"
+  },
+  "fills": [
+    {
+      "sentence": "He gave a short ___ at the party.",
+      "answer": "speech",
+      "hint": "发言"
+    },
+    {
+      "sentence": "Freedom of ___ is protected by law.",
+      "answer": "speech",
+      "hint": "言论"
+    },
+    {
+      "sentence": "Her ___ moved everyone in the room.",
+      "answer": "speech",
+      "hint": "演讲"
+    },
+    {
+      "sentence": "The child needs ___ therapy.",
+      "answer": "speech",
+      "hint": "言语"
+    },
+    {
+      "sentence": "She wrote the ___ the night before.",
+      "answer": "speech",
+      "hint": "演讲稿"
+    }
+  ],
+  "review": [
+    "复述台前开口的画面",
+    "give a speech",
+    "可数 / 不可数",
+    "speechless 含义"
+  ],
+  "writeSample": "He gave a short {{w}} at the party."
+}

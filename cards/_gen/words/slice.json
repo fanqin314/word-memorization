@@ -1,0 +1,210 @@
+{
+  "word": "slice",
+  "ipaUK": "slaɪs",
+  "ipaUS": "slaɪs",
+  "pos": "n./v.",
+  "gloss": "薄片 · 切成片",
+  "skin": {
+    "name": "薄片 · 切片",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "slice < 古法语 esclice（碎片）",
+    "origin": "从整块上削下来一片",
+    "sense": "薄而平的一刀"
+  },
+  "scene": {
+    "main": "面包被切成薄片摊在木板上，刀还斜搁在旁边——从整块上切下来的那一薄片",
+    "sub": "slice 强调切出的片，piece 泛指一块",
+    "template": "slice",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "薄片"
+    },
+    {
+      "pos": "v.",
+      "w": "slice",
+      "p": "/slaɪs/",
+      "m": "切成片"
+    },
+    {
+      "pos": "n.",
+      "w": "slicer",
+      "p": "/ˈslaɪsə/",
+      "m": "切片器"
+    },
+    {
+      "pos": "adj.",
+      "w": "sliced",
+      "p": "/slaɪst/",
+      "m": "切片的"
+    },
+    {
+      "pos": "n.",
+      "w": "piece",
+      "p": "/piːs/",
+      "m": "一块"
+    },
+    {
+      "pos": "v.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切"
+    },
+    {
+      "pos": "n.",
+      "w": "loaf",
+      "p": "/ləʊf/",
+      "m": "一条面包"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a slice of bread",
+      "meaning": "一片面包"
+    },
+    {
+      "pattern": "slice thinly",
+      "meaning": "切成薄片"
+    },
+    {
+      "pattern": "a slice of the market",
+      "meaning": "一部分市场份额"
+    },
+    {
+      "pattern": "a slice of cake",
+      "meaning": "一块蛋糕"
+    },
+    {
+      "pattern": "slice up",
+      "meaning": "切片"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I would like two {{w}}s of bread.",
+      "cn": "我要两片面包。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}d the tomatoes thinly.",
+      "cn": "她把番茄切得薄薄的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Cut me a {{w}} of that cake.",
+      "cn": "给我切一块那种蛋糕。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He took a large {{w}} of the profits.",
+      "cn": "他拿走了利润的一大部分。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "a slice of 后接不可数",
+      "text": "a slice of bread。",
+      "wrong": "a slice of breads",
+      "right": "a slice of bread"
+    },
+    {
+      "tip": "slice 作动词要加宾语",
+      "text": "slice the meat。",
+      "wrong": "slice 后面不用加宾语",
+      "right": "slice the meat 要加宾语"
+    },
+    {
+      "tip": "切片常用复数",
+      "text": "two slices。",
+      "wrong": "two slice",
+      "right": "two slices"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "slice",
+        "薄片",
+        "a slice of bread"
+      ],
+      [
+        "piece",
+        "一块",
+        "a piece of cake"
+      ],
+      [
+        "loaf",
+        "一条（面包）",
+        "a loaf of bread"
+      ],
+      [
+        "chop",
+        "剁",
+        "chop the onions"
+      ],
+      [
+        "cut",
+        "切",
+        "cut the cake"
+      ]
+    ],
+    "chant": "面包按片 slice，蛋糕按块 piece，整条叫 loaf。"
+  },
+  "fills": [
+    {
+      "sentence": "I would like two ___s of bread.",
+      "answer": "slice",
+      "hint": "片"
+    },
+    {
+      "sentence": "She ___d the tomatoes thinly.",
+      "answer": "slice",
+      "hint": "切"
+    },
+    {
+      "sentence": "Cut me a ___ of that cake.",
+      "answer": "slice",
+      "hint": "块"
+    },
+    {
+      "sentence": "He took a large ___ of the profits.",
+      "answer": "slice",
+      "hint": "份"
+    },
+    {
+      "sentence": "___ the meat into thin pieces.",
+      "answer": "Slice",
+      "hint": "切"
+    }
+  ],
+  "review": [
+    "复述切面包的画面",
+    "a slice of + 不可数",
+    "可数复 slices",
+    "与 piece 区别"
+  ],
+  "writeSample": "I would like two {{w}}s of bread."
+}

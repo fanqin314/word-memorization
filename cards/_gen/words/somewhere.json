@@ -1,0 +1,210 @@
+{
+  "word": "somewhere",
+  "ipaUK": "ˈsʌmweə",
+  "ipaUS": "ˈsʌmwer",
+  "pos": "adv.",
+  "gloss": "在某处 · 到某处",
+  "skin": {
+    "name": "在某处",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "somewhere < some（某个）+ where（地方）",
+    "origin": "说不上具体哪儿",
+    "sense": "反正就在某个地方"
+  },
+  "scene": {
+    "main": "她蹲在沙发边上，伸手往底下摸，摸出一只小东西——不确定在哪儿，反正就在某个地方",
+    "sub": "形容词要放在后面：somewhere quiet",
+    "template": "somewhere",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adv.",
+      "w": "somewhere",
+      "p": "/ˈsʌmweə/",
+      "m": "在某处"
+    },
+    {
+      "pos": "adv.",
+      "w": "anywhere",
+      "p": "/ˈeniweə/",
+      "m": "任何地方"
+    },
+    {
+      "pos": "adv.",
+      "w": "everywhere",
+      "p": "/ˈevriweə/",
+      "m": "到处"
+    },
+    {
+      "pos": "adv.",
+      "w": "nowhere",
+      "p": "/ˈnəʊweə/",
+      "m": "无处"
+    },
+    {
+      "pos": "adv.",
+      "w": "here",
+      "p": "/hɪə/",
+      "m": "这里"
+    },
+    {
+      "pos": "n.",
+      "w": "place",
+      "p": "/pleɪs/",
+      "m": "地方"
+    },
+    {
+      "pos": "adj.",
+      "w": "quiet",
+      "p": "/ˈkwaɪət/",
+      "m": "安静的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "somewhere else",
+      "meaning": "别处"
+    },
+    {
+      "pattern": "somewhere quiet",
+      "meaning": "某个安静的地方"
+    },
+    {
+      "pattern": "somewhere around",
+      "meaning": "大约"
+    },
+    {
+      "pattern": "somewhere between",
+      "meaning": "在…之间"
+    },
+    {
+      "pattern": "go somewhere",
+      "meaning": "去个地方"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I left my keys {{w}}.",
+      "cn": "我把钥匙丢在某个地方了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Let us go {{w}} quiet for the weekend.",
+      "cn": "我们周末找个安静的地方去吧。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The shop is {{w}} around the corner.",
+      "cn": "那家店就在拐角附近。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He grew up {{w}} in the north.",
+      "cn": "他在北方某处长大。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "形容词放后面",
+      "text": "somewhere quiet。",
+      "wrong": "a quiet somewhere",
+      "right": "somewhere quiet"
+    },
+    {
+      "tip": "去某处不加 to",
+      "text": "go somewhere。",
+      "wrong": "go to somewhere",
+      "right": "go somewhere"
+    },
+    {
+      "tip": "somewhere 不用于否定",
+      "text": "否定用 anywhere。",
+      "wrong": "I did not go somewhere.",
+      "right": "I did not go anywhere."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "somewhere",
+        "某处",
+        "somewhere quiet"
+      ],
+      [
+        "anywhere",
+        "任何地方",
+        "anywhere you like"
+      ],
+      [
+        "nowhere",
+        "无处",
+        "nowhere to go"
+      ],
+      [
+        "everywhere",
+        "到处",
+        "everywhere I look"
+      ],
+      [
+        "elsewhere",
+        "在别处",
+        "look elsewhere"
+      ]
+    ],
+    "chant": "肯定用 somewhere，否定疑问用 anywhere。"
+  },
+  "fills": [
+    {
+      "sentence": "I left my keys ___.",
+      "answer": "somewhere",
+      "hint": "在某处"
+    },
+    {
+      "sentence": "Let us go ___ quiet for the weekend.",
+      "answer": "somewhere",
+      "hint": "某个地方"
+    },
+    {
+      "sentence": "The shop is ___ around the corner.",
+      "answer": "somewhere",
+      "hint": "大约"
+    },
+    {
+      "sentence": "He grew up ___ in the north.",
+      "answer": "somewhere",
+      "hint": "某处"
+    },
+    {
+      "sentence": "She is ___ in the building.",
+      "answer": "somewhere",
+      "hint": "在某处"
+    }
+  ],
+  "review": [
+    "复述沙发底下摸东西的画面",
+    "形容词后置",
+    "不加 to",
+    "否定用 anywhere"
+  ],
+  "writeSample": "I left my keys {{w}}."
+}

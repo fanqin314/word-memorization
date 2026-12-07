@@ -1,0 +1,210 @@
+{
+  "word": "salesman",
+  "ipaUK": "ˈseɪlzmən",
+  "ipaUS": "ˈseɪlzmən",
+  "pos": "n.",
+  "gloss": "男销售员 · 推销员",
+  "skin": {
+    "name": "男销售员",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "salesman < sale（卖）+ s + man（人）",
+    "origin": "干卖东西这行的男人",
+    "sense": "跑前跑后的男销售"
+  },
+  "scene": {
+    "main": "他穿着围裙站在两辆自行车旁边，正跟路过的女人说话——靠一张嘴把货卖出去的人",
+    "sub": "不强调性别就说 salesperson",
+    "template": "salesman",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "salesman",
+      "p": "/ˈseɪlzmən/",
+      "m": "男销售员"
+    },
+    {
+      "pos": "n.",
+      "w": "saleswoman",
+      "p": "/ˈseɪlzwʊmən/",
+      "m": "女销售员"
+    },
+    {
+      "pos": "n.",
+      "w": "salesperson",
+      "p": "/ˈseɪlzpɜːsn/",
+      "m": "销售员"
+    },
+    {
+      "pos": "n.",
+      "w": "sales",
+      "p": "/seɪlz/",
+      "m": "销售额"
+    },
+    {
+      "pos": "n.",
+      "w": "shop",
+      "p": "/ʃɒp/",
+      "m": "商店"
+    },
+    {
+      "pos": "n.",
+      "w": "customer",
+      "p": "/ˈkʌstəmə/",
+      "m": "顾客"
+    },
+    {
+      "pos": "v.",
+      "w": "sell",
+      "p": "/sel/",
+      "m": "卖"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a car salesman",
+      "meaning": "汽车销售员"
+    },
+    {
+      "pattern": "a travelling salesman",
+      "meaning": "旅行推销员"
+    },
+    {
+      "pattern": "an experienced salesman",
+      "meaning": "经验丰富的销售员"
+    },
+    {
+      "pattern": "a good salesman",
+      "meaning": "好销售"
+    },
+    {
+      "pattern": "a door-to-door salesman",
+      "meaning": "上门推销员"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "A {{w}} showed us three different models.",
+      "cn": "一位销售员给我们看了三种不同型号。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He worked as a {{w}} for ten years.",
+      "cn": "他做了十年销售。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A good {{w}} listens more than he talks.",
+      "cn": "好的销售员听得多说得少。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} persuaded her to buy the larger one.",
+      "cn": "销售员说服她买了大的那台。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "salesman 明确是男性",
+      "text": "女性是 saleswoman。",
+      "wrong": "saleswoman 指男销售",
+      "right": "saleswoman 指女销售"
+    },
+    {
+      "tip": "复数 salesmen",
+      "text": "把 man 变 men。",
+      "wrong": "salesmans",
+      "right": "salesmen"
+    },
+    {
+      "tip": "不强调性别用 salesperson",
+      "text": "中性说法。",
+      "wrong": "salesman 是中性词",
+      "right": "salesperson"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "salesman",
+        "男销售员",
+        "a car salesman"
+      ],
+      [
+        "saleswoman",
+        "女销售员",
+        "the saleswoman at the desk"
+      ],
+      [
+        "salesperson",
+        "销售员（中性）",
+        "ask a salesperson"
+      ],
+      [
+        "assistant",
+        "店员",
+        "a shop assistant"
+      ],
+      [
+        "customer",
+        "顾客",
+        "a regular customer"
+      ]
+    ],
+    "chant": "man 变 men，salesman 的复数就是 salesmen。"
+  },
+  "fills": [
+    {
+      "sentence": "A ___ showed us three different models.",
+      "answer": "salesman",
+      "hint": "销售员"
+    },
+    {
+      "sentence": "He worked as a ___ for ten years.",
+      "answer": "salesman",
+      "hint": "销售员"
+    },
+    {
+      "sentence": "A good ___ listens more than he talks.",
+      "answer": "salesman",
+      "hint": "销售员"
+    },
+    {
+      "sentence": "The ___ persuaded her to buy the larger one.",
+      "answer": "salesman",
+      "hint": "销售员"
+    },
+    {
+      "sentence": "Two ___s were standing by the door.",
+      "answer": "salesman",
+      "hint": "销售员"
+    }
+  ],
+  "review": [
+    "复述车店推销的画面",
+    "复数是 salesmen",
+    "与 salesperson 区别",
+    "和 customer 相对"
+  ],
+  "writeSample": "A {{w}} showed us three different models."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "set",
+  "ipaUK": "set",
+  "ipaUS": "set",
+  "pos": "v./n.",
+  "gloss": "放置 · 设定 · 一套",
+  "skin": {
+    "name": "放置 · 设定 · 一套",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "set < 古英语 settan（使坐下）",
+    "origin": "把东西按位置放好",
+    "sense": "一整套、也指设定"
+  },
+  "scene": {
+    "main": "她把几只蓝碗一只只摆到布上，位置对得整齐——不是随手放，是按规矩摆好",
+    "sub": "过去式还是 set，不是 setted",
+    "template": "set",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "set",
+      "p": "/set/",
+      "m": "放置；设定"
+    },
+    {
+      "pos": "n.",
+      "w": "set",
+      "p": "/set/",
+      "m": "一套"
+    },
+    {
+      "pos": "n.",
+      "w": "setting",
+      "p": "/ˈsetɪŋ/",
+      "m": "环境；设置"
+    },
+    {
+      "pos": "v.",
+      "w": "put",
+      "p": "/pʊt/",
+      "m": "放"
+    },
+    {
+      "pos": "n.",
+      "w": "group",
+      "p": "/ɡruːp/",
+      "m": "一组"
+    },
+    {
+      "pos": "v.",
+      "w": "fix",
+      "p": "/fɪks/",
+      "m": "确定"
+    },
+    {
+      "pos": "n.",
+      "w": "collection",
+      "p": "/kəˈlekʃn/",
+      "m": "收藏；一套"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "set a goal",
+      "meaning": "设定目标"
+    },
+    {
+      "pattern": "set the table",
+      "meaning": "摆好餐具"
+    },
+    {
+      "pattern": "a set of tools",
+      "meaning": "一套工具"
+    },
+    {
+      "pattern": "set off",
+      "meaning": "出发"
+    },
+    {
+      "pattern": "set up",
+      "meaning": "建立；搭起"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} the table for four.",
+      "cn": "请摆四人的餐具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} a goal of running ten kilometres.",
+      "cn": "她定下跑十公里的目标。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He bought a {{w}} of kitchen knives.",
+      "cn": "他买了一套厨房刀具。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}} off at six in the morning.",
+      "cn": "他们早上六点出发。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "过去式仍是 set",
+      "text": "不是 setted。",
+      "wrong": "setted",
+      "right": "set"
+    },
+    {
+      "tip": "set the table 是摆餐具",
+      "text": "不是放桌子。",
+      "wrong": "set the table 表放下桌子",
+      "right": "set the table 表摆餐具"
+    },
+    {
+      "tip": "a set of 后面接复数",
+      "text": "a set of tools。",
+      "wrong": "a set of tool",
+      "right": "a set of tools"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "set",
+        "放置；设定",
+        "set a goal"
+      ],
+      [
+        "put",
+        "放",
+        "put it there"
+      ],
+      [
+        "fix",
+        "确定",
+        "fix a date"
+      ],
+      [
+        "a set",
+        "一套",
+        "a set of keys"
+      ],
+      [
+        "setting",
+        "环境",
+        "a quiet setting"
+      ]
+    ],
+    "chant": "set-set-set，三态一个样；一整套东西也是 set。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the table for four.",
+      "answer": "set",
+      "hint": "摆"
+    },
+    {
+      "sentence": "She ___ a goal of running ten kilometres.",
+      "answer": "set",
+      "hint": "设定"
+    },
+    {
+      "sentence": "He bought a ___ of kitchen knives.",
+      "answer": "set",
+      "hint": "一套"
+    },
+    {
+      "sentence": "They ___ off at six in the morning.",
+      "answer": "set",
+      "hint": "出发"
+    },
+    {
+      "sentence": "We need to ___ a date for the meeting.",
+      "answer": "set",
+      "hint": "确定"
+    }
+  ],
+  "review": [
+    "复述摆碗的画面",
+    "三态同形",
+    "set the table",
+    "a set of"
+  ],
+  "writeSample": "Please {{w}} the table for four."
+}

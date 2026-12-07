@@ -1,0 +1,210 @@
+{
+  "word": "share",
+  "ipaUK": "ʃeə",
+  "ipaUS": "ʃer",
+  "pos": "v./n.",
+  "gloss": "分享 · 共用 · 份额",
+  "skin": {
+    "name": "分享 · 一份",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "share < 古英语 scearu（一份）",
+    "origin": "把整体切开分给自己那一块",
+    "sense": "分出、共用、还有股份"
+  },
+  "scene": {
+    "main": "两个孩子各咬一根吸管，同一杯奶昔见了底——一份东西分给两个人，都算有份",
+    "sub": "share 后面接 with，不接 to",
+    "template": "share",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "share",
+      "p": "/ʃeə/",
+      "m": "分享"
+    },
+    {
+      "pos": "n.",
+      "w": "share",
+      "p": "/ʃeə/",
+      "m": "份额；股份"
+    },
+    {
+      "pos": "n.",
+      "w": "sharing",
+      "p": "/ˈʃeərɪŋ/",
+      "m": "分享"
+    },
+    {
+      "pos": "n.",
+      "w": "shareholder",
+      "p": "/ˈʃeəhəʊldə/",
+      "m": "股东"
+    },
+    {
+      "pos": "n.",
+      "w": "part",
+      "p": "/pɑːt/",
+      "m": "部分"
+    },
+    {
+      "pos": "v.",
+      "w": "divide",
+      "p": "/dɪˈvaɪd/",
+      "m": "分开；分"
+    },
+    {
+      "pos": "adj.",
+      "w": "common",
+      "p": "/ˈkɒmən/",
+      "m": "共同的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "share something with someone",
+      "meaning": "与某人分享某物"
+    },
+    {
+      "pattern": "share responsibility",
+      "meaning": "分担责任"
+    },
+    {
+      "pattern": "market share",
+      "meaning": "市场份额"
+    },
+    {
+      "pattern": "buy shares",
+      "meaning": "购买股份"
+    },
+    {
+      "pattern": "a fair share",
+      "meaning": "应得的一份"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Would you like to {{w}} the pizza?",
+      "cn": "要不要一起分这块披萨？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}s a flat with two friends.",
+      "cn": "她和两个朋友合租一套房。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We all {{w}} responsibility for the result.",
+      "cn": "我们都对这个结果负责。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company lost ten percent of its market {{w}}.",
+      "cn": "这家公司丢了百分之十的市场份额。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "share with 不接 to",
+      "text": "share it with me。",
+      "wrong": "share it to me",
+      "right": "share it with me"
+    },
+    {
+      "tip": "share 兼任动词名词",
+      "text": "buy shares 是买股份。",
+      "wrong": "share 只作动词",
+      "right": "a share 是名词"
+    },
+    {
+      "tip": "合租用 share a flat",
+      "text": "不用 borrow。",
+      "wrong": "borrow a flat",
+      "right": "share a flat"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "share",
+        "分享",
+        "share the cake"
+      ],
+      [
+        "divide",
+        "分成几份",
+        "divide it into four"
+      ],
+      [
+        "a share",
+        "一份；股份",
+        "own a share"
+      ],
+      [
+        "lend",
+        "借出",
+        "lend me a pen"
+      ],
+      [
+        "spare",
+        "分出；腾出",
+        "spare a moment"
+      ]
+    ],
+    "chant": "分享 share 后面跟 with，股份也叫 share。"
+  },
+  "fills": [
+    {
+      "sentence": "Would you like to ___ the pizza?",
+      "answer": "share",
+      "hint": "分享"
+    },
+    {
+      "sentence": "She ___s a flat with two friends.",
+      "answer": "share",
+      "hint": "合租"
+    },
+    {
+      "sentence": "We all ___ responsibility for the result.",
+      "answer": "share",
+      "hint": "分担"
+    },
+    {
+      "sentence": "The company lost ten percent of its market ___.",
+      "answer": "share",
+      "hint": "份额"
+    },
+    {
+      "sentence": "Please ___ the book with your sister.",
+      "answer": "share",
+      "hint": "分享"
+    }
+  ],
+  "review": [
+    "复述两人一杯的画面",
+    "share … with",
+    "股份义",
+    "合租 share a flat"
+  ],
+  "writeSample": "She {{w}}s a flat with two friends."
+}

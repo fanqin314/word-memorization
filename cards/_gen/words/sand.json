@@ -1,0 +1,210 @@
+{
+  "word": "sand",
+  "ipaUK": "sænd",
+  "ipaUS": "sænd",
+  "pos": "n.",
+  "gloss": "沙 · 沙子",
+  "skin": {
+    "name": "沙子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "sand < 古英语 sand（沙）",
+    "origin": "石头磨到最碎的样子",
+    "sense": "海边踩上去那种"
+  },
+  "scene": {
+    "main": "小女孩蹲在海边，把湿沙一捧一捧堆成一座塔——脚下那些细碎的颗粒就是它",
+    "sub": "不可数，一粒要说 a grain of sand",
+    "template": "sand",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sand",
+      "p": "/sænd/",
+      "m": "沙子"
+    },
+    {
+      "pos": "adj.",
+      "w": "sandy",
+      "p": "/ˈsændi/",
+      "m": "多沙的；沙色的"
+    },
+    {
+      "pos": "n.",
+      "w": "sandpaper",
+      "p": "/ˈsændpeɪpə/",
+      "m": "砂纸"
+    },
+    {
+      "pos": "n.",
+      "w": "beach",
+      "p": "/biːtʃ/",
+      "m": "海滩"
+    },
+    {
+      "pos": "n.",
+      "w": "desert",
+      "p": "/ˈdezət/",
+      "m": "沙漠"
+    },
+    {
+      "pos": "n.",
+      "w": "grain",
+      "p": "/ɡreɪn/",
+      "m": "颗粒"
+    },
+    {
+      "pos": "n.",
+      "w": "sandcastle",
+      "p": "/ˈsænkɑːsl/",
+      "m": "沙堡"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "fine sand",
+      "meaning": "细沙"
+    },
+    {
+      "pattern": "a grain of sand",
+      "meaning": "一粒沙"
+    },
+    {
+      "pattern": "sand dunes",
+      "meaning": "沙丘"
+    },
+    {
+      "pattern": "sand down",
+      "meaning": "打磨平整"
+    },
+    {
+      "pattern": "wet sand",
+      "meaning": "湿沙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The children played in the {{w}} all afternoon.",
+      "cn": "孩子们在沙子里玩了一下午。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A grain of {{w}} got into my eye.",
+      "cn": "一粒沙进了我眼睛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} on this beach is very fine.",
+      "cn": "这片海滩的沙很细。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed the table smooth before painting.",
+      "cn": "上漆前他把桌面打磨光滑。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sand 不可数",
+      "text": "一粒用 a grain of sand。",
+      "wrong": "a sand",
+      "right": "a grain of sand"
+    },
+    {
+      "tip": "作动词是打磨",
+      "text": "不是「撒沙」。",
+      "wrong": "sand the wall 表撒沙",
+      "right": "sand the table 表打磨"
+    },
+    {
+      "tip": "sandy 是形容词",
+      "text": "沙色的、多沙的。",
+      "wrong": "sand 直接当形容词",
+      "right": "sandy"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sand",
+        "沙子",
+        "wet sand"
+      ],
+      [
+        "sandy",
+        "多沙的",
+        "a sandy beach"
+      ],
+      [
+        "desert",
+        "沙漠",
+        "the Sahara Desert"
+      ],
+      [
+        "beach",
+        "海滩",
+        "on the beach"
+      ],
+      [
+        "grain",
+        "颗粒",
+        "a grain of rice"
+      ]
+    ],
+    "chant": "一把沙子说 sand，一粒沙子说 a grain of sand。"
+  },
+  "fills": [
+    {
+      "sentence": "The children played in the ___ all afternoon.",
+      "answer": "sand",
+      "hint": "沙子"
+    },
+    {
+      "sentence": "A grain of ___ got into my eye.",
+      "answer": "sand",
+      "hint": "沙"
+    },
+    {
+      "sentence": "The ___ on this beach is very fine.",
+      "answer": "sand",
+      "hint": "沙"
+    },
+    {
+      "sentence": "He ___ed the table smooth before painting.",
+      "answer": "sand",
+      "hint": "打磨"
+    },
+    {
+      "sentence": "They built a castle out of wet ___.",
+      "answer": "sand",
+      "hint": "沙"
+    }
+  ],
+  "review": [
+    "复述堆沙塔的画面",
+    "sand 不可数",
+    "a grain of sand",
+    "sandy 是形容词"
+  ],
+  "writeSample": "The children played in the {{w}} all afternoon."
+}

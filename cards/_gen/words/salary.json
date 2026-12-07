@@ -1,0 +1,210 @@
+{
+  "word": "salary",
+  "ipaUK": "ˈsæləri",
+  "ipaUS": "ˈsæləri",
+  "pos": "n.",
+  "gloss": "薪水 · 薪金",
+  "skin": {
+    "name": "薪水",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "salary < 拉丁 salarium（买盐的钱）",
+    "origin": "古罗马发给士兵买盐的补贴",
+    "sense": "按月固定发的那笔"
+  },
+  "scene": {
+    "main": "西装男人隔着桌子把一只信封推过去，对面的人伸手接住——按月固定发的那笔钱",
+    "sub": "按月算的叫 salary，按小时算的叫 wage",
+    "template": "salary",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "salary",
+      "p": "/ˈsæləri/",
+      "m": "薪水"
+    },
+    {
+      "pos": "adj.",
+      "w": "salaried",
+      "p": "/ˈsælərid/",
+      "m": "领薪水的"
+    },
+    {
+      "pos": "n.",
+      "w": "wage",
+      "p": "/weɪdʒ/",
+      "m": "工资（按时计）"
+    },
+    {
+      "pos": "n.",
+      "w": "income",
+      "p": "/ˈɪnkʌm/",
+      "m": "收入"
+    },
+    {
+      "pos": "n.",
+      "w": "bonus",
+      "p": "/ˈbəʊnəs/",
+      "m": "奖金"
+    },
+    {
+      "pos": "n.",
+      "w": "pay",
+      "p": "/peɪ/",
+      "m": "报酬"
+    },
+    {
+      "pos": "n.",
+      "w": "employer",
+      "p": "/ɪmˈplɔɪə/",
+      "m": "雇主"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "annual salary",
+      "meaning": "年薪"
+    },
+    {
+      "pattern": "starting salary",
+      "meaning": "起薪"
+    },
+    {
+      "pattern": "salary increase",
+      "meaning": "加薪"
+    },
+    {
+      "pattern": "a competitive salary",
+      "meaning": "有竞争力的薪酬"
+    },
+    {
+      "pattern": "a monthly salary",
+      "meaning": "月薪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She earns a good {{w}} as an engineer.",
+      "cn": "她做工程师薪水不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The company offers a starting {{w}} of five thousand.",
+      "cn": "这家公司起薪五千。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He asked for a higher {{w}}.",
+      "cn": "他要求加薪。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Half his {{w}} goes on rent.",
+      "cn": "他一半薪水花在房租上。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "salary 按年/月算",
+      "text": "按小时算用 wage。",
+      "wrong": "salary 按小时算",
+      "right": "salary 按月算"
+    },
+    {
+      "tip": "salary 可数",
+      "text": "要说 a good salary。",
+      "wrong": "earn good salary",
+      "right": "earn a good salary"
+    },
+    {
+      "tip": "复数 salaries",
+      "text": "不是 salarys。",
+      "wrong": "salarys",
+      "right": "salaries"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "salary",
+        "月薪；年薪",
+        "a monthly salary"
+      ],
+      [
+        "wage",
+        "时薪；周薪",
+        "an hourly wage"
+      ],
+      [
+        "income",
+        "收入",
+        "a low income"
+      ],
+      [
+        "bonus",
+        "奖金",
+        "a year-end bonus"
+      ],
+      [
+        "pay",
+        "报酬",
+        "equal pay"
+      ]
+    ],
+    "chant": "按月算的叫 salary，按小时算的叫 wage。"
+  },
+  "fills": [
+    {
+      "sentence": "She earns a good ___ as an engineer.",
+      "answer": "salary",
+      "hint": "薪水"
+    },
+    {
+      "sentence": "The company offers a starting ___ of five thousand.",
+      "answer": "salary",
+      "hint": "起薪"
+    },
+    {
+      "sentence": "He asked for a higher ___.",
+      "answer": "salary",
+      "hint": "薪水"
+    },
+    {
+      "sentence": "Half his ___ goes on rent.",
+      "answer": "salary",
+      "hint": "薪水"
+    },
+    {
+      "sentence": "They pay the same ___ for the same job.",
+      "answer": "salary",
+      "hint": "薪水"
+    }
+  ],
+  "review": [
+    "复述递信封的画面",
+    "salary 与 wage 区别",
+    "annual salary",
+    "复数 salaries"
+  ],
+  "writeSample": "The company offers a starting {{w}} of five thousand."
+}

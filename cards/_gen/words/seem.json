@@ -1,0 +1,210 @@
+{
+  "word": "seem",
+  "ipaUK": "siːm",
+  "ipaUS": "siːm",
+  "pos": "v.",
+  "gloss": "似乎 · 看来",
+  "skin": {
+    "name": "似乎 · 看来",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "seem < 古诺斯语 soma（合适）",
+    "origin": "看上去对得上",
+    "sense": "光看表面下的判断"
+  },
+  "scene": {
+    "main": "沙发上那人往前凑过去，眼睛盯着对方——光看样子下的判断，心里其实没有底",
+    "sub": "seem 是看着像，不是装",
+    "template": "seem",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "seem",
+      "p": "/siːm/",
+      "m": "似乎"
+    },
+    {
+      "pos": "adj.",
+      "w": "seeming",
+      "p": "/ˈsiːmɪŋ/",
+      "m": "表面上的"
+    },
+    {
+      "pos": "adv.",
+      "w": "seemingly",
+      "p": "/ˈsiːmɪŋli/",
+      "m": "看似"
+    },
+    {
+      "pos": "v.",
+      "w": "appear",
+      "p": "/əˈpɪə/",
+      "m": "显得"
+    },
+    {
+      "pos": "v.",
+      "w": "look",
+      "p": "/lʊk/",
+      "m": "看起来"
+    },
+    {
+      "pos": "adj.",
+      "w": "obvious",
+      "p": "/ˈɒbviəs/",
+      "m": "明显的"
+    },
+    {
+      "pos": "adv.",
+      "w": "apparently",
+      "p": "/əˈpærəntli/",
+      "m": "显然"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "seem likely",
+      "meaning": "似乎有可能"
+    },
+    {
+      "pattern": "seem to be",
+      "meaning": "似乎是"
+    },
+    {
+      "pattern": "it seems that",
+      "meaning": "看来"
+    },
+    {
+      "pattern": "seem tired",
+      "meaning": "显得累"
+    },
+    {
+      "pattern": "seem unable to",
+      "meaning": "似乎无法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "You {{w}} tired today.",
+      "cn": "你今天看起来很累。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It {{w}}s that nobody told him.",
+      "cn": "看来没人告诉他。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Prices {{w}} to be rising again.",
+      "cn": "价格似乎在再次上涨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed to know the answer.",
+      "cn": "她似乎知道答案。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "seem 后接形容词",
+      "text": "You seem tired，不加 to be 也行。",
+      "wrong": "You seem tiredly.",
+      "right": "You seem tired."
+    },
+    {
+      "tip": "seem to do 后接动词原形",
+      "text": "不用 doing。",
+      "wrong": "seem doing",
+      "right": "seem to do"
+    },
+    {
+      "tip": "seem 不表示装作",
+      "text": "「装」是 pretend。",
+      "wrong": "seem 表假装",
+      "right": "pretend"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "seem",
+        "似乎",
+        "She seems happy."
+      ],
+      [
+        "look",
+        "看起来",
+        "You look tired."
+      ],
+      [
+        "appear",
+        "显得",
+        "He appeared calm."
+      ],
+      [
+        "pretend",
+        "假装",
+        "pretend to sleep"
+      ],
+      [
+        "seemingly",
+        "看似",
+        "a seemingly easy task"
+      ]
+    ],
+    "chant": "看着像用 seem，装出来用 pretend，两回事。"
+  },
+  "fills": [
+    {
+      "sentence": "You ___ tired today.",
+      "answer": "seem",
+      "hint": "似乎"
+    },
+    {
+      "sentence": "It ___s that nobody told him.",
+      "answer": "seem",
+      "hint": "看来"
+    },
+    {
+      "sentence": "Prices ___ to be rising again.",
+      "answer": "seem",
+      "hint": "似乎"
+    },
+    {
+      "sentence": "She ___ed to know the answer.",
+      "answer": "seem",
+      "hint": "似乎"
+    },
+    {
+      "sentence": "Things ___ to be getting better.",
+      "answer": "seem",
+      "hint": "似乎"
+    }
+  ],
+  "review": [
+    "复述沙发上凑近的画面",
+    "seem + 形容词",
+    "seem to do",
+    "与 pretend 区别"
+  ],
+  "writeSample": "Prices {{w}} to be rising again."
+}

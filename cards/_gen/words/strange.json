@@ -1,0 +1,210 @@
+{
+  "word": "strange",
+  "ipaUK": "streɪndʒ",
+  "ipaUS": "streɪndʒ",
+  "pos": "adj.",
+  "gloss": "奇怪的 · 陌生的",
+  "skin": {
+    "name": "奇怪的 · 陌生的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "strange < 拉丁 extraneus（外来的）",
+    "origin": "外面来的、没见过",
+    "sense": "于是既奇怪又陌生"
+  },
+  "scene": {
+    "main": "她盯着桌上那只茶壶，眉头皱起，一只手停在半空——哪儿不对劲，一时说不上来",
+    "sub": "也可指「陌生」，stranger 是陌生人",
+    "template": "strange",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "strange",
+      "p": "/streɪndʒ/",
+      "m": "奇怪的；陌生的"
+    },
+    {
+      "pos": "adv.",
+      "w": "strangely",
+      "p": "/ˈstreɪndʒli/",
+      "m": "奇怪地"
+    },
+    {
+      "pos": "n.",
+      "w": "strangeness",
+      "p": "/ˈstreɪndʒnəs/",
+      "m": "奇特"
+    },
+    {
+      "pos": "n.",
+      "w": "stranger",
+      "p": "/ˈstreɪndʒə/",
+      "m": "陌生人"
+    },
+    {
+      "pos": "adj.",
+      "w": "odd",
+      "p": "/ɒd/",
+      "m": "古怪的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unusual",
+      "p": "/ʌnˈjuːʒuəl/",
+      "m": "不寻常的"
+    },
+    {
+      "pos": "adj.",
+      "w": "familiar",
+      "p": "/fəˈmɪliə/",
+      "m": "熟悉的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "strange behaviour",
+      "meaning": "奇怪的行为"
+    },
+    {
+      "pattern": "feel strange",
+      "meaning": "感觉不自在"
+    },
+    {
+      "pattern": "a strange place",
+      "meaning": "陌生的地方"
+    },
+    {
+      "pattern": "a strange noise",
+      "meaning": "奇怪的声音"
+    },
+    {
+      "pattern": "strange to say",
+      "meaning": "说来奇怪"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I heard a {{w}} noise last night.",
+      "cn": "昨晚我听到奇怪的声音。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It feels {{w}} to be back here.",
+      "cn": "回到这儿感觉怪怪的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} man asked me for directions.",
+      "cn": "一个陌生男人向我问路。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}ly, nobody mentioned the accident.",
+      "cn": "奇怪的是，没人提那场事故。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "strange 也指陌生",
+      "text": "不只奇怪。",
+      "wrong": "a strange place 表奇怪",
+      "right": "a strange place 表陌生"
+    },
+    {
+      "tip": "stranger 是陌生人",
+      "text": "不是「更奇怪」。",
+      "wrong": "stranger 是比较级",
+      "right": "stranger 指陌生人"
+    },
+    {
+      "tip": "feel strange 不加 -ly",
+      "text": "形容词作表语。",
+      "wrong": "feel strangely",
+      "right": "feel strange"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "strange",
+        "奇怪的；陌生的",
+        "a strange noise"
+      ],
+      [
+        "odd",
+        "古怪的",
+        "an odd habit"
+      ],
+      [
+        "unusual",
+        "不寻常的",
+        "an unusual name"
+      ],
+      [
+        "stranger",
+        "陌生人",
+        "talk to a stranger"
+      ],
+      [
+        "familiar",
+        "熟悉的",
+        "a familiar face"
+      ]
+    ],
+    "chant": "没见过所以 strange，那个人就是 stranger。"
+  },
+  "fills": [
+    {
+      "sentence": "I heard a ___ noise last night.",
+      "answer": "strange",
+      "hint": "奇怪的"
+    },
+    {
+      "sentence": "It feels ___ to be back here.",
+      "answer": "strange",
+      "hint": "怪"
+    },
+    {
+      "sentence": "A ___ man asked me for directions.",
+      "answer": "strange",
+      "hint": "陌生的"
+    },
+    {
+      "sentence": "___ly, nobody mentioned the accident.",
+      "answer": "Strange",
+      "hint": "奇怪"
+    },
+    {
+      "sentence": "The room smelled ___.",
+      "answer": "strange",
+      "hint": "怪"
+    }
+  ],
+  "review": [
+    "复述盯着茶壶的画面",
+    "奇怪 / 陌生两义",
+    "stranger 是名词",
+    "feel strange"
+  ],
+  "writeSample": "I heard a {{w}} noise last night."
+}

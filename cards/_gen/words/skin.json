@@ -1,0 +1,210 @@
+{
+  "word": "skin",
+  "ipaUK": "skɪn",
+  "ipaUS": "skɪn",
+  "pos": "n.",
+  "gloss": "皮肤 · 果皮",
+  "skin": {
+    "name": "皮肤 · 外皮",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "skin < 古诺斯语 skinn（皮）",
+    "origin": "包在外头那一层",
+    "sense": "人也用、果子也用"
+  },
+  "scene": {
+    "main": "洗完澡她往手臂上抹乳霜，从肩头一路抹到手腕——包在身体外面那层活的薄壳",
+    "sub": "人的皮肤不可数，一张兽皮可数",
+    "template": "skin",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "skin",
+      "p": "/skɪn/",
+      "m": "皮肤"
+    },
+    {
+      "pos": "n.",
+      "w": "skincare",
+      "p": "/ˈskɪnkeə/",
+      "m": "护肤"
+    },
+    {
+      "pos": "adj.",
+      "w": "skinless",
+      "p": "/ˈskɪnləs/",
+      "m": "去皮的"
+    },
+    {
+      "pos": "n.",
+      "w": "peel",
+      "p": "/piːl/",
+      "m": "果皮"
+    },
+    {
+      "pos": "n.",
+      "w": "surface",
+      "p": "/ˈsɜːfɪs/",
+      "m": "表面"
+    },
+    {
+      "pos": "v.",
+      "w": "protect",
+      "p": "/prəˈtekt/",
+      "m": "保护"
+    },
+    {
+      "pos": "adj.",
+      "w": "smooth",
+      "p": "/smuːð/",
+      "m": "光滑的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "dry skin",
+      "meaning": "干性皮肤"
+    },
+    {
+      "pattern": "sensitive skin",
+      "meaning": "敏感皮肤"
+    },
+    {
+      "pattern": "skin care",
+      "meaning": "皮肤护理"
+    },
+    {
+      "pattern": "potato skins",
+      "meaning": "土豆皮"
+    },
+    {
+      "pattern": "skin colour",
+      "meaning": "肤色"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This cream is good for dry {{w}}.",
+      "cn": "这霜对干性皮肤好。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Too much sun harms your {{w}}.",
+      "cn": "晒太多伤皮肤。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Wash the potatoes and leave the {{w}}s on.",
+      "cn": "土豆洗净，皮留着。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Babies have very soft {{w}}.",
+      "cn": "婴儿皮肤很软。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "人的皮肤不可数",
+      "text": "不说 a skin。",
+      "wrong": "a dry skin 指皮肤",
+      "right": "dry skin 指皮肤"
+    },
+    {
+      "tip": "果皮可用复数",
+      "text": "potato skins。",
+      "wrong": "potato skin 不能复数",
+      "right": "potato skins 可以"
+    },
+    {
+      "tip": "skin 不是 leather",
+      "text": "leather 是皮革。",
+      "wrong": "skin 指皮革",
+      "right": "leather 才是"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "skin",
+        "皮肤；果皮",
+        "dry skin"
+      ],
+      [
+        "peel",
+        "果皮（可剥的）",
+        "orange peel"
+      ],
+      [
+        "leather",
+        "皮革",
+        "a leather bag"
+      ],
+      [
+        "surface",
+        "表面",
+        "a smooth surface"
+      ],
+      [
+        "skincare",
+        "护肤",
+        "a skincare routine"
+      ]
+    ],
+    "chant": "人的皮是 skin，剥下来的皮是 peel，做包的皮是 leather。"
+  },
+  "fills": [
+    {
+      "sentence": "This cream is good for dry ___.",
+      "answer": "skin",
+      "hint": "皮肤"
+    },
+    {
+      "sentence": "Too much sun harms your ___.",
+      "answer": "skin",
+      "hint": "皮肤"
+    },
+    {
+      "sentence": "Wash the potatoes and leave the ___s on.",
+      "answer": "skin",
+      "hint": "皮"
+    },
+    {
+      "sentence": "Babies have very soft ___.",
+      "answer": "skin",
+      "hint": "皮肤"
+    },
+    {
+      "sentence": "She has sensitive ___ and cannot use soap.",
+      "answer": "skin",
+      "hint": "皮肤"
+    }
+  ],
+  "review": [
+    "复述抹乳霜的画面",
+    "皮肤不可数",
+    "potato skins",
+    "与 leather 区别"
+  ],
+  "writeSample": "This cream is good for dry {{w}}."
+}

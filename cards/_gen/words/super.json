@@ -1,0 +1,210 @@
+{
+  "word": "super",
+  "ipaUK": "ˈsuːpə",
+  "ipaUS": "ˈsuːpər",
+  "pos": "adj./adv.",
+  "gloss": "极好的 · 非常",
+  "skin": {
+    "name": "极好的 · 超级",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "super < 拉丁 super（在上面）",
+    "origin": "盖过别的",
+    "sense": "口语里就是「太棒了」"
+  },
+  "scene": {
+    "main": "男孩在山坡上放风筝，女孩在旁边跳着喊，线绷得笔直——口语里就是「太棒了」",
+    "sub": "正式写作改用 excellent 或 very",
+    "template": "super",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "super",
+      "p": "/ˈsuːpə/",
+      "m": "极好的"
+    },
+    {
+      "pos": "adv.",
+      "w": "super",
+      "p": "/ˈsuːpə/",
+      "m": "非常"
+    },
+    {
+      "pos": "adj.",
+      "w": "excellent",
+      "p": "/ˈeksələnt/",
+      "m": "优秀的"
+    },
+    {
+      "pos": "adj.",
+      "w": "great",
+      "p": "/ɡreɪt/",
+      "m": "很好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wonderful",
+      "p": "/ˈwʌndəfl/",
+      "m": "极好的"
+    },
+    {
+      "pos": "adj.",
+      "w": "terrible",
+      "p": "/ˈterəbl/",
+      "m": "糟糕的"
+    },
+    {
+      "pos": "pref.",
+      "w": "super-",
+      "p": "/—/",
+      "m": "超级…"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a super idea",
+      "meaning": "很棒的主意"
+    },
+    {
+      "pattern": "super helpful",
+      "meaning": "特别有帮助的"
+    },
+    {
+      "pattern": "super easy",
+      "meaning": "非常容易的"
+    },
+    {
+      "pattern": "super market",
+      "meaning": "超市"
+    },
+    {
+      "pattern": "feel super",
+      "meaning": "感觉特别好"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "That sounds {{w}}.",
+      "cn": "听着太棒了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The hotel was {{w}} and cheap.",
+      "cn": "那家旅馆又好又便宜。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She was {{w}} helpful with the forms.",
+      "cn": "她帮着填表，特别热心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is {{w}} easy to book online.",
+      "cn": "网上订特别容易。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "super 很口语",
+      "text": "正式写作改用 excellent。",
+      "wrong": "super 多用于正式文章",
+      "right": "excellent 更正式"
+    },
+    {
+      "tip": "super 作副词=very",
+      "text": "不是「超级地」的书面语。",
+      "wrong": "super good 用于正式文",
+      "right": "super easy 属口语"
+    },
+    {
+      "tip": "supermarket 连写",
+      "text": "中间不加空格。",
+      "wrong": "super market",
+      "right": "supermarket"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "super",
+        "极好的（口语）",
+        "a super idea"
+      ],
+      [
+        "excellent",
+        "优秀的",
+        "excellent work"
+      ],
+      [
+        "great",
+        "很好的",
+        "a great day"
+      ],
+      [
+        "very",
+        "非常",
+        "very easy"
+      ],
+      [
+        "wonderful",
+        "极好的",
+        "a wonderful time"
+      ]
+    ],
+    "chant": "口语夸一声 super，写作换成 excellent。"
+  },
+  "fills": [
+    {
+      "sentence": "That sounds ___.",
+      "answer": "super",
+      "hint": "太棒了"
+    },
+    {
+      "sentence": "The hotel was ___ and cheap.",
+      "answer": "super",
+      "hint": "极好的"
+    },
+    {
+      "sentence": "She was ___ helpful with the forms.",
+      "answer": "super",
+      "hint": "特别"
+    },
+    {
+      "sentence": "It is ___ easy to book online.",
+      "answer": "super",
+      "hint": "非常"
+    },
+    {
+      "sentence": "We had a ___ time at the beach.",
+      "answer": "super",
+      "hint": "极好的"
+    }
+  ],
+  "review": [
+    "复述山坡放风筝的画面",
+    "口语色彩",
+    "正式用 excellent",
+    "supermarket 连写"
+  ],
+  "writeSample": "That sounds {{w}} to me, let us try."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "teaching",
+  "ipaUK": "ˈtiːtʃɪŋ",
+  "ipaUS": "ˈtiːtʃɪŋ",
+  "pos": "n.",
+  "gloss": "教学 · 教师职业 · 教义",
+  "skin": {
+    "name": "教学 · 教义",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "teaching < teach（教）+ -ing",
+    "origin": "教这件事本身",
+    "sense": "也指教出来的那套道理"
+  },
+  "scene": {
+    "main": "老师坐在孩子中间，桌上一堆彩纸和剪刀，手把手教——把知识一样样交出去这行当",
+    "sub": "指教义时常用复数 teachings",
+    "template": "teaching",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "teaching",
+      "p": "/ˈtiːtʃɪŋ/",
+      "m": "教学"
+    },
+    {
+      "pos": "v.",
+      "w": "teach",
+      "p": "/tiːtʃ/",
+      "m": "教"
+    },
+    {
+      "pos": "n.",
+      "w": "teacher",
+      "p": "/ˈtiːtʃə/",
+      "m": "老师"
+    },
+    {
+      "pos": "n.",
+      "w": "lesson",
+      "p": "/ˈlesn/",
+      "m": "课"
+    },
+    {
+      "pos": "n.",
+      "w": "education",
+      "p": "/ˌedʒuˈkeɪʃn/",
+      "m": "教育"
+    },
+    {
+      "pos": "n.",
+      "w": "method",
+      "p": "/ˈmeθəd/",
+      "m": "方法"
+    },
+    {
+      "pos": "n.",
+      "w": "student",
+      "p": "/ˈstjuːdnt/",
+      "m": "学生"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "teaching methods",
+      "meaning": "教学方法"
+    },
+    {
+      "pattern": "teaching materials",
+      "meaning": "教学材料"
+    },
+    {
+      "pattern": "teaching experience",
+      "meaning": "教学经验"
+    },
+    {
+      "pattern": "a career in teaching",
+      "meaning": "教师职业生涯"
+    },
+    {
+      "pattern": "language teaching",
+      "meaning": "语言教学"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She has ten years of {{w}} experience.",
+      "cn": "她有十年教学经验。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Good {{w}} needs patience.",
+      "cn": "好的教学需要耐心。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He went into {{w}} after university.",
+      "cn": "他大学毕业后当了老师。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The book collects his {{w}}s on music.",
+      "cn": "这本书收了他关于音乐的论述。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "teaching 指教学不可数",
+      "text": "不加 a。",
+      "wrong": "a teaching 表一节课",
+      "right": "teaching 不可数"
+    },
+    {
+      "tip": "teach 是动词",
+      "text": "teaching 是名词。",
+      "wrong": "He teaching English.",
+      "right": "He teaches English."
+    },
+    {
+      "tip": "教义常用 teachings",
+      "text": "复数。",
+      "wrong": "teaching 不能指学说",
+      "right": "teachings 指学说"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "teaching",
+        "教学",
+        "teaching methods"
+      ],
+      [
+        "teach",
+        "教（动词）",
+        "teach English"
+      ],
+      [
+        "teacher",
+        "老师",
+        "a maths teacher"
+      ],
+      [
+        "education",
+        "教育",
+        "higher education"
+      ],
+      [
+        "lesson",
+        "一节课",
+        "a piano lesson"
+      ]
+    ],
+    "chant": "动词 teach，人 teacher，这行当 teaching。"
+  },
+  "fills": [
+    {
+      "sentence": "She has ten years of ___ experience.",
+      "answer": "teaching",
+      "hint": "教学"
+    },
+    {
+      "sentence": "Good ___ needs patience.",
+      "answer": "teaching",
+      "hint": "教学"
+    },
+    {
+      "sentence": "He went into ___ after university.",
+      "answer": "teaching",
+      "hint": "教师行业"
+    },
+    {
+      "sentence": "The book collects his ___s on music.",
+      "answer": "teaching",
+      "hint": "论述"
+    },
+    {
+      "sentence": "Her ___ style is very clear.",
+      "answer": "teaching",
+      "hint": "教学"
+    }
+  ],
+  "review": [
+    "复述手把手教的画面",
+    "不可数",
+    "teach / teacher / teaching",
+    "teachings 指学说"
+  ],
+  "writeSample": "She has ten years of {{w}} experience."
+}

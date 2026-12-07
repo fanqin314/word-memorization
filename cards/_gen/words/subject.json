@@ -1,0 +1,210 @@
+{
+  "word": "subject",
+  "ipaUK": "ˈsʌbdʒɪkt",
+  "ipaUS": "ˈsʌbdʒɪkt",
+  "pos": "n.",
+  "gloss": "科目 · 话题 · 主题",
+  "skin": {
+    "name": "科目 · 话题",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "subject < 拉丁 sub（下）+ jacere（放）",
+    "origin": "放在下面任人讨论的东西",
+    "sense": "科目、话题都是它"
+  },
+  "scene": {
+    "main": "三个学生围在桌边，拿放大镜对着叶子看，桌上摊着笔记——学校里一门一门要学的",
+    "sub": "作动词时重音跑到后面：subˈject",
+    "template": "subject",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "subject",
+      "p": "/ˈsʌbdʒɪkt/",
+      "m": "科目；话题"
+    },
+    {
+      "pos": "adj.",
+      "w": "subject to",
+      "p": "/—/",
+      "m": "取决于；须经"
+    },
+    {
+      "pos": "n.",
+      "w": "topic",
+      "p": "/ˈtɒpɪk/",
+      "m": "话题"
+    },
+    {
+      "pos": "n.",
+      "w": "course",
+      "p": "/kɔːs/",
+      "m": "课程"
+    },
+    {
+      "pos": "n.",
+      "w": "lesson",
+      "p": "/ˈlesn/",
+      "m": "课"
+    },
+    {
+      "pos": "n.",
+      "w": "exam",
+      "p": "/ɪɡˈzæm/",
+      "m": "考试"
+    },
+    {
+      "pos": "n.",
+      "w": "knowledge",
+      "p": "/ˈnɒlɪdʒ/",
+      "m": "知识"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "school subject",
+      "meaning": "学校科目"
+    },
+    {
+      "pattern": "change the subject",
+      "meaning": "转移话题"
+    },
+    {
+      "pattern": "subject to approval",
+      "meaning": "须经批准"
+    },
+    {
+      "pattern": "subject someone to stress",
+      "meaning": "使某人承受压力"
+    },
+    {
+      "pattern": "a favourite subject",
+      "meaning": "最喜欢的科目"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Which {{w}} do you like best?",
+      "cn": "你最喜欢哪门课？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He changed the {{w}} when I asked about money.",
+      "cn": "我问到钱他就换了话题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The plan is {{w}} to approval.",
+      "cn": "这计划须经批准。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Maths is a difficult {{w}} for many students.",
+      "cn": "数学对很多学生来说是难科。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "subject to 表取决于",
+      "text": "不是「subject 的」。",
+      "wrong": "subject to approval 表属于",
+      "right": "subject to approval 表取决于"
+    },
+    {
+      "tip": "作动词重音后移",
+      "text": "/səbˈdʒekt/。",
+      "wrong": "SUB-ject him to stress",
+      "right": "sub-JECT him to stress"
+    },
+    {
+      "tip": "科目用 school subject",
+      "text": "不用 subject of school。",
+      "wrong": "subject of school",
+      "right": "school subject"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "subject",
+        "科目；话题",
+        "a school subject"
+      ],
+      [
+        "topic",
+        "话题",
+        "the topic of the talk"
+      ],
+      [
+        "course",
+        "课程",
+        "a three-year course"
+      ],
+      [
+        "lesson",
+        "一节课",
+        "a maths lesson"
+      ],
+      [
+        "theme",
+        "主题",
+        "the main theme"
+      ]
+    ],
+    "chant": "要学的科目 subject，聊的话题也是 subject。"
+  },
+  "fills": [
+    {
+      "sentence": "Which ___ do you like best?",
+      "answer": "subject",
+      "hint": "科目"
+    },
+    {
+      "sentence": "He changed the ___ when I asked about money.",
+      "answer": "subject",
+      "hint": "话题"
+    },
+    {
+      "sentence": "The plan is ___ to approval.",
+      "answer": "subject",
+      "hint": "须经"
+    },
+    {
+      "sentence": "Maths is a difficult ___ for many students.",
+      "answer": "subject",
+      "hint": "科目"
+    },
+    {
+      "sentence": "History is my weakest ___.",
+      "answer": "subject",
+      "hint": "科目"
+    }
+  ],
+  "review": [
+    "复述放大镜看叶子的画面",
+    "subject to",
+    "动词重音后移",
+    "school subject"
+  ],
+  "writeSample": "Which {{w}} do you like best?"
+}

@@ -1,0 +1,210 @@
+{
+  "word": "stove",
+  "ipaUK": "stəʊv",
+  "ipaUS": "stoʊv",
+  "pos": "n.",
+  "gloss": "炉灶 · 火炉",
+  "skin": {
+    "name": "炉灶",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "stove < 中古荷兰语 stove（暖房）",
+    "origin": "先是取暖的炉子",
+    "sense": "后来也做饭"
+  },
+  "scene": {
+    "main": "她一手按住锅盖，灶眼上的蓝火苗正舔着锅底——做饭时架锅烧火的那台家伙",
+    "sub": "oven 专指烤箱",
+    "template": "stove",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stove",
+      "p": "/stəʊv/",
+      "m": "炉灶"
+    },
+    {
+      "pos": "n.",
+      "w": "oven",
+      "p": "/ˈʌvn/",
+      "m": "烤箱"
+    },
+    {
+      "pos": "n.",
+      "w": "pot",
+      "p": "/pɒt/",
+      "m": "锅"
+    },
+    {
+      "pos": "n.",
+      "w": "pan",
+      "p": "/pæn/",
+      "m": "平底锅"
+    },
+    {
+      "pos": "n.",
+      "w": "gas",
+      "p": "/ɡæs/",
+      "m": "燃气"
+    },
+    {
+      "pos": "n.",
+      "w": "flame",
+      "p": "/fleɪm/",
+      "m": "火苗"
+    },
+    {
+      "pos": "n.",
+      "w": "kitchen",
+      "p": "/ˈkɪtʃɪn/",
+      "m": "厨房"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "gas stove",
+      "meaning": "燃气灶"
+    },
+    {
+      "pattern": "electric stove",
+      "meaning": "电炉"
+    },
+    {
+      "pattern": "wood-burning stove",
+      "meaning": "烧木柴的火炉"
+    },
+    {
+      "pattern": "on the stove",
+      "meaning": "在炉灶上"
+    },
+    {
+      "pattern": "turn off the stove",
+      "meaning": "关掉炉子"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The soup is on the {{w}}.",
+      "cn": "汤在炉子上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She left a pot on the {{w}} all morning.",
+      "cn": "她把锅在炉子上搁了一上午。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Turn off the {{w}} before you leave.",
+      "cn": "走之前把炉子关掉。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Their new {{w}} uses less gas.",
+      "cn": "他们的新炉灶更省气。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stove 是灶，oven 是烤箱",
+      "text": "两件不同。",
+      "wrong": "in the stove 表在烤箱里",
+      "right": "in the oven 表在烤箱里"
+    },
+    {
+      "tip": "在炉上 on the stove",
+      "text": "不用 in。",
+      "wrong": "in the stove",
+      "right": "on the stove"
+    },
+    {
+      "tip": "关炉子 turn off",
+      "text": "不用 close。",
+      "wrong": "close the stove",
+      "right": "turn off the stove"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stove",
+        "炉灶",
+        "on the stove"
+      ],
+      [
+        "oven",
+        "烤箱",
+        "in the oven"
+      ],
+      [
+        "pot",
+        "深锅",
+        "a pot of soup"
+      ],
+      [
+        "pan",
+        "平底锅",
+        "a frying pan"
+      ],
+      [
+        "flame",
+        "火苗",
+        "a low flame"
+      ]
+    ],
+    "chant": "灶是 stove，烤箱是 oven，锅在灶上 on the stove。"
+  },
+  "fills": [
+    {
+      "sentence": "The soup is on the ___.",
+      "answer": "stove",
+      "hint": "炉子"
+    },
+    {
+      "sentence": "She left a pot on the ___ all morning.",
+      "answer": "stove",
+      "hint": "炉子"
+    },
+    {
+      "sentence": "Turn off the ___ before you leave.",
+      "answer": "stove",
+      "hint": "炉灶"
+    },
+    {
+      "sentence": "Their new ___ uses less gas.",
+      "answer": "stove",
+      "hint": "炉灶"
+    },
+    {
+      "sentence": "The cake is still in the ___.",
+      "answer": "oven",
+      "hint": "烤箱"
+    }
+  ],
+  "review": [
+    "复述按锅盖看火苗的画面",
+    "stove 与 oven",
+    "on the stove",
+    "turn off"
+  ],
+  "writeSample": "The soup is on the {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "surname",
+  "ipaUK": "ˈsɜːneɪm",
+  "ipaUS": "ˈsɝːneɪm",
+  "pos": "n.",
+  "gloss": "姓 · 姓氏",
+  "skin": {
+    "name": "姓",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "surname < sur（在上、额外）+ name（名字）",
+    "origin": "加在名字上面的那个",
+    "sense": "一家子共用的字"
+  },
+  "scene": {
+    "main": "一家几口站成一排，背后那棵树上挂着每个人的照片——一家子共用的那个字",
+    "sub": "英式 surname，美式也可说 last name",
+    "template": "surname",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "surname",
+      "p": "/ˈsɜːneɪm/",
+      "m": "姓"
+    },
+    {
+      "pos": "n.",
+      "w": "name",
+      "p": "/neɪm/",
+      "m": "名字"
+    },
+    {
+      "pos": "n.",
+      "w": "given name",
+      "p": "/—/",
+      "m": "名"
+    },
+    {
+      "pos": "n.",
+      "w": "family name",
+      "p": "/—/",
+      "m": "姓"
+    },
+    {
+      "pos": "n.",
+      "w": "initial",
+      "p": "/ɪˈnɪʃl/",
+      "m": "首字母"
+    },
+    {
+      "pos": "n.",
+      "w": "signature",
+      "p": "/ˈsɪɡnətʃə/",
+      "m": "签名"
+    },
+    {
+      "pos": "n.",
+      "w": "family",
+      "p": "/ˈfæməli/",
+      "m": "家庭"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "family surname",
+      "meaning": "家族姓氏"
+    },
+    {
+      "pattern": "common surname",
+      "meaning": "常见姓氏"
+    },
+    {
+      "pattern": "change your surname",
+      "meaning": "更改姓氏"
+    },
+    {
+      "pattern": "your surname and given name",
+      "meaning": "姓和名"
+    },
+    {
+      "pattern": "a rare surname",
+      "meaning": "少见的姓"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please write your {{w}} here.",
+      "cn": "请在这里写姓。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Li is one of the most common {{w}}s in China.",
+      "cn": "李是中国最常见的姓之一。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She kept her own {{w}} after marriage.",
+      "cn": "她婚后保留自己的姓。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Fill in your {{w}} in capital letters.",
+      "cn": "姓用大写字母填。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "surname 是姓",
+      "text": "given name 才是名。",
+      "wrong": "surname 指名",
+      "right": "given name 才指名"
+    },
+    {
+      "tip": "复数 surnames",
+      "text": "不是 surnamen。",
+      "wrong": "surnamen",
+      "right": "surnames"
+    },
+    {
+      "tip": "姓不一定在最后",
+      "text": "中文姓在前。",
+      "wrong": "surname 一定在最后",
+      "right": "Chinese surname comes first."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "surname",
+        "姓",
+        "write your surname"
+      ],
+      [
+        "given name",
+        "名",
+        "his given name is Wei"
+      ],
+      [
+        "family name",
+        "姓",
+        "a common family name"
+      ],
+      [
+        "nickname",
+        "绰号",
+        "a school nickname"
+      ],
+      [
+        "signature",
+        "签名",
+        "sign your signature"
+      ]
+    ],
+    "chant": "surname 是姓，given name 是名，别写反。"
+  },
+  "fills": [
+    {
+      "sentence": "Please write your ___ here.",
+      "answer": "surname",
+      "hint": "姓"
+    },
+    {
+      "sentence": "Li is one of the most common ___s in China.",
+      "answer": "surname",
+      "hint": "姓"
+    },
+    {
+      "sentence": "She kept her own ___ after marriage.",
+      "answer": "surname",
+      "hint": "姓"
+    },
+    {
+      "sentence": "Fill in your ___ in capital letters.",
+      "answer": "surname",
+      "hint": "姓"
+    },
+    {
+      "sentence": "His ___ is Wang, his given name is Lei.",
+      "answer": "surname",
+      "hint": "姓"
+    }
+  ],
+  "review": [
+    "复述家庭树合影的画面",
+    "surname 是姓",
+    "与 given name 相对",
+    "复数 surnames"
+  ],
+  "writeSample": "Please write your {{w}} here."
+}

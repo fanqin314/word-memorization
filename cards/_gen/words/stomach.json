@@ -1,0 +1,210 @@
+{
+  "word": "stomach",
+  "ipaUK": "ˈstʌmək",
+  "ipaUS": "ˈstʌmək",
+  "pos": "n./v.",
+  "gloss": "胃 · 腹部 · 忍受",
+  "skin": {
+    "name": "胃 · 腹部",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "stomach < 希腊 stomakhos（胃口）",
+    "origin": "吃下去存东西的那个袋子",
+    "sense": "也指肚子、忍着"
+  },
+  "scene": {
+    "main": "她把一只玻璃罐举在胸前，罐里泡着一个胃的模型——吃下去的东西都先到这里",
+    "sub": "can’t stomach 是受不了",
+    "template": "stomach",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stomach",
+      "p": "/ˈstʌmək/",
+      "m": "胃；腹部"
+    },
+    {
+      "pos": "v.",
+      "w": "stomach",
+      "p": "/ˈstʌmək/",
+      "m": "忍受"
+    },
+    {
+      "pos": "n.",
+      "w": "ache",
+      "p": "/eɪk/",
+      "m": "疼痛"
+    },
+    {
+      "pos": "n.",
+      "w": "digestion",
+      "p": "/daɪˈdʒestʃən/",
+      "m": "消化"
+    },
+    {
+      "pos": "n.",
+      "w": "belly",
+      "p": "/ˈbeli/",
+      "m": "肚子"
+    },
+    {
+      "pos": "n.",
+      "w": "food",
+      "p": "/fuːd/",
+      "m": "食物"
+    },
+    {
+      "pos": "adj.",
+      "w": "empty",
+      "p": "/ˈempti/",
+      "m": "空的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "an empty stomach",
+      "meaning": "空腹"
+    },
+    {
+      "pattern": "stomach ache",
+      "meaning": "胃痛；肚子痛"
+    },
+    {
+      "pattern": "stomach pain",
+      "meaning": "胃痛"
+    },
+    {
+      "pattern": "on an empty stomach",
+      "meaning": "空腹时"
+    },
+    {
+      "pattern": "cannot stomach",
+      "meaning": "受不了"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I have a {{w}} ache.",
+      "cn": "我胃疼。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Do not take it on an empty {{w}}.",
+      "cn": "别空腹吃这个。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His {{w}} was full after the big meal.",
+      "cn": "大吃一顿后他肚子很饱。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I cannot {{w}} that kind of talk.",
+      "cn": "那种话我受不了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "胃痛是 stomach ache",
+      "text": "不是 stomach pain 也行。",
+      "wrong": "stomach hurt 表胃痛",
+      "right": "stomach ache"
+    },
+    {
+      "tip": "空腹用 on an empty stomach",
+      "text": "不用 in。",
+      "wrong": "in an empty stomach",
+      "right": "on an empty stomach"
+    },
+    {
+      "tip": "复数 stomachs",
+      "text": "不是 stomaches。",
+      "wrong": "stomaches",
+      "right": "stomachs"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stomach",
+        "胃；肚子",
+        "stomach ache"
+      ],
+      [
+        "belly",
+        "肚子（口语）",
+        "a fat belly"
+      ],
+      [
+        "waist",
+        "腰",
+        "a narrow waist"
+      ],
+      [
+        "digestion",
+        "消化",
+        "good digestion"
+      ],
+      [
+        "ache",
+        "疼",
+        "a dull ache"
+      ]
+    ],
+    "chant": "胃是 stomach，肚子口语 belly，胃疼 stomach ache。"
+  },
+  "fills": [
+    {
+      "sentence": "I have a ___ ache.",
+      "answer": "stomach",
+      "hint": "胃"
+    },
+    {
+      "sentence": "Do not take it on an empty ___.",
+      "answer": "stomach",
+      "hint": "空腹"
+    },
+    {
+      "sentence": "His ___ was full after the big meal.",
+      "answer": "stomach",
+      "hint": "肚子"
+    },
+    {
+      "sentence": "I cannot ___ that kind of talk.",
+      "answer": "stomach",
+      "hint": "忍"
+    },
+    {
+      "sentence": "She held her ___ and laughed.",
+      "answer": "stomach",
+      "hint": "肚子"
+    }
+  ],
+  "review": [
+    "复述举玻璃罐的画面",
+    "stomach ache",
+    "on an empty stomach",
+    "复数 stomachs"
+  ],
+  "writeSample": "I have a {{w}} ache after lunch."
+}

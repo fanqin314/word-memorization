@@ -1,0 +1,210 @@
+{
+  "word": "suggest",
+  "ipaUK": "səˈdʒest",
+  "ipaUS": "səɡˈdʒest",
+  "pos": "v.",
+  "gloss": "建议 · 提议 · 暗示",
+  "skin": {
+    "name": "建议 · 暗示",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "suggest < 拉丁 suggerere（从下面带上来）",
+    "origin": "把主意从底下递上来",
+    "sense": "提建议，也指暗示"
+  },
+  "scene": {
+    "main": "湖边一群人坐着，一个人站起来往远处指，别的人都朝那边看——把主意摆到桌面上",
+    "sub": "suggest doing，不用 suggest to do",
+    "template": "suggest",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "suggest",
+      "p": "/səˈdʒest/",
+      "m": "建议"
+    },
+    {
+      "pos": "n.",
+      "w": "suggestion",
+      "p": "/səˈdʒestʃən/",
+      "m": "建议"
+    },
+    {
+      "pos": "adj.",
+      "w": "suggestive",
+      "p": "/səˈdʒestɪv/",
+      "m": "提示性的"
+    },
+    {
+      "pos": "v.",
+      "w": "propose",
+      "p": "/prəˈpəʊz/",
+      "m": "提议"
+    },
+    {
+      "pos": "v.",
+      "w": "recommend",
+      "p": "/ˌrekəˈmend/",
+      "m": "推荐"
+    },
+    {
+      "pos": "n.",
+      "w": "advice",
+      "p": "/ədˈvaɪs/",
+      "m": "忠告"
+    },
+    {
+      "pos": "n.",
+      "w": "idea",
+      "p": "/aɪˈdɪə/",
+      "m": "主意"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "suggest a solution",
+      "meaning": "提出解决方案"
+    },
+    {
+      "pattern": "suggest doing something",
+      "meaning": "建议做某事"
+    },
+    {
+      "pattern": "strongly suggest",
+      "meaning": "强烈暗示"
+    },
+    {
+      "pattern": "evidence suggests that",
+      "meaning": "证据表明"
+    },
+    {
+      "pattern": "suggest an idea",
+      "meaning": "提出一个想法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} we leave a little earlier.",
+      "cn": "我建议我们早点走。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed taking the train instead.",
+      "cn": "他建议改坐火车。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The data {{w}}s a steady rise.",
+      "cn": "数据表明在稳步上升。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Are you {{w}}ing that I lied?",
+      "cn": "你是在暗示我撒谎吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "suggest doing",
+      "text": "不用 suggest to do。",
+      "wrong": "suggest to go",
+      "right": "suggest going"
+    },
+    {
+      "tip": "suggest 后不加双宾语",
+      "text": "不说 suggest me a plan。",
+      "wrong": "suggest me a plan",
+      "right": "suggest a plan to me"
+    },
+    {
+      "tip": "advice 不可数",
+      "text": "suggestion 可数。",
+      "wrong": "a suggest",
+      "right": "a suggestion"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "suggest",
+        "建议；暗示",
+        "suggest going"
+      ],
+      [
+        "advise",
+        "劝告（动词）",
+        "advise him to wait"
+      ],
+      [
+        "recommend",
+        "推荐",
+        "recommend a book"
+      ],
+      [
+        "propose",
+        "提议",
+        "propose a plan"
+      ],
+      [
+        "suggestion",
+        "建议（名词）",
+        "a useful suggestion"
+      ]
+    ],
+    "chant": "建议动词 suggest，名词 suggestion，两个都别加 to do。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ we leave a little earlier.",
+      "answer": "suggest",
+      "hint": "建议"
+    },
+    {
+      "sentence": "He ___ed taking the train instead.",
+      "answer": "suggest",
+      "hint": "建议"
+    },
+    {
+      "sentence": "The data ___s a steady rise.",
+      "answer": "suggest",
+      "hint": "表明"
+    },
+    {
+      "sentence": "Are you ___ing that I lied?",
+      "answer": "suggest",
+      "hint": "暗示"
+    },
+    {
+      "sentence": "She ___ed a cheaper way to do it.",
+      "answer": "suggest",
+      "hint": "提出"
+    }
+  ],
+  "review": [
+    "复述湖边指路的画面",
+    "suggest doing",
+    "暗示义",
+    "与 advise 区别"
+  ],
+  "writeSample": "I {{w}} we leave a little earlier."
+}

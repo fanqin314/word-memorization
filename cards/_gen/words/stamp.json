@@ -1,0 +1,210 @@
+{
+  "word": "stamp",
+  "ipaUK": "stæmp",
+  "ipaUS": "stæmp",
+  "pos": "n./v.",
+  "gloss": "邮票 · 印章 · 跺脚",
+  "skin": {
+    "name": "邮票 · 印章",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "stamp < 中古英语 stampen（踩、压）",
+    "origin": "先是用脚一压",
+    "sense": "后来压出来的印、贴的票"
+  },
+  "scene": {
+    "main": "一只手捏着一张带齿孔的小方纸，往信封角上按——寄信前必须贴的那一小张",
+    "sub": "寄信贴邮票说 put a stamp on",
+    "template": "stamp",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stamp",
+      "p": "/stæmp/",
+      "m": "邮票；印章"
+    },
+    {
+      "pos": "v.",
+      "w": "stamp",
+      "p": "/stæmp/",
+      "m": "盖章；跺脚"
+    },
+    {
+      "pos": "n.",
+      "w": "postage",
+      "p": "/ˈpəʊstɪdʒ/",
+      "m": "邮资"
+    },
+    {
+      "pos": "n.",
+      "w": "envelope",
+      "p": "/ˈenvələʊp/",
+      "m": "信封"
+    },
+    {
+      "pos": "n.",
+      "w": "collection",
+      "p": "/kəˈlekʃn/",
+      "m": "收藏"
+    },
+    {
+      "pos": "n.",
+      "w": "mark",
+      "p": "/mɑːk/",
+      "m": "印记"
+    },
+    {
+      "pos": "n.",
+      "w": "passport",
+      "p": "/ˈpɑːspɔːt/",
+      "m": "护照"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "postage stamp",
+      "meaning": "邮票"
+    },
+    {
+      "pattern": "collect stamps",
+      "meaning": "集邮"
+    },
+    {
+      "pattern": "stamp a passport",
+      "meaning": "在护照上盖章"
+    },
+    {
+      "pattern": "stamp your feet",
+      "meaning": "跺脚"
+    },
+    {
+      "pattern": "put a stamp on",
+      "meaning": "在…上贴邮票"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I need two {{w}}s for this letter.",
+      "cn": "这封信我要两张邮票。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He has been collecting {{w}}s since childhood.",
+      "cn": "他从小就集邮。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}}ed my passport at the border.",
+      "cn": "他们在边境给我的护照盖了章。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}}ed her feet to keep warm.",
+      "cn": "她跺脚取暖。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "贴邮票用 put a stamp on",
+      "text": "不用 stick。",
+      "wrong": "stick a stamp 也见过",
+      "right": "put a stamp on 更常见"
+    },
+    {
+      "tip": "stamp 也是动词",
+      "text": "盖章、跺脚。",
+      "wrong": "stamp 只作名词",
+      "right": "stamp a passport 是动词"
+    },
+    {
+      "tip": "复数 stamps",
+      "text": "不是 stampes。",
+      "wrong": "stampes",
+      "right": "stamps"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stamp",
+        "邮票；印章",
+        "a postage stamp"
+      ],
+      [
+        "envelope",
+        "信封",
+        "address the envelope"
+      ],
+      [
+        "postage",
+        "邮资",
+        "postage paid"
+      ],
+      [
+        "seal",
+        "封条；密封",
+        "seal the letter"
+      ],
+      [
+        "mark",
+        "印记",
+        "a small mark"
+      ]
+    ],
+    "chant": "贴邮票 put a stamp on，盖章也用它，跺脚还是它。"
+  },
+  "fills": [
+    {
+      "sentence": "I need two ___s for this letter.",
+      "answer": "stamp",
+      "hint": "邮票"
+    },
+    {
+      "sentence": "He has been collecting ___s since childhood.",
+      "answer": "stamp",
+      "hint": "邮票"
+    },
+    {
+      "sentence": "They ___ed my passport at the border.",
+      "answer": "stamp",
+      "hint": "盖章"
+    },
+    {
+      "sentence": "She ___ed her feet to keep warm.",
+      "answer": "stamp",
+      "hint": "跺"
+    },
+    {
+      "sentence": "Put a ___ on the envelope first.",
+      "answer": "stamp",
+      "hint": "邮票"
+    }
+  ],
+  "review": [
+    "复述贴邮票的画面",
+    "put a stamp on",
+    "动词义盖章跺脚",
+    "复数 stamps"
+  ],
+  "writeSample": "I need two {{w}}s for this letter."
+}

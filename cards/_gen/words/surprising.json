@@ -1,0 +1,210 @@
+{
+  "word": "surprising",
+  "ipaUK": "səˈpraɪzɪŋ",
+  "ipaUS": "sɚˈpraɪzɪŋ",
+  "pos": "adj.",
+  "gloss": "令人惊讶的 · 出乎意料的",
+  "skin": {
+    "name": "令人惊讶的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "surprising < surprise（惊）+ -ing（令人…的）",
+    "origin": "让人吃一惊的那个",
+    "sense": "形容事情，不形容人"
+  },
+  "scene": {
+    "main": "男人从烤箱里端出烤好的那只大鸟，女人抬手往后退半步——让人没料到的那个",
+    "sub": "形容事情；人的感受用 surprised",
+    "template": "surprising",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "surprising",
+      "p": "/səˈpraɪzɪŋ/",
+      "m": "令人惊讶的"
+    },
+    {
+      "pos": "adj.",
+      "w": "surprised",
+      "p": "/səˈpraɪzd/",
+      "m": "感到惊讶的"
+    },
+    {
+      "pos": "n.",
+      "w": "surprise",
+      "p": "/səˈpraɪz/",
+      "m": "惊讶"
+    },
+    {
+      "pos": "v.",
+      "w": "surprise",
+      "p": "/səˈpraɪz/",
+      "m": "使惊讶"
+    },
+    {
+      "pos": "adv.",
+      "w": "surprisingly",
+      "p": "/səˈpraɪzɪŋli/",
+      "m": "出乎意料地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unexpected",
+      "p": "/ˌʌnɪkˈspektɪd/",
+      "m": "意外的"
+    },
+    {
+      "pos": "adj.",
+      "w": "predictable",
+      "p": "/prɪˈdɪktəbl/",
+      "m": "可预料的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "surprising results",
+      "meaning": "令人惊讶的结果"
+    },
+    {
+      "pattern": "a surprising number of",
+      "meaning": "数量出奇多的"
+    },
+    {
+      "pattern": "hardly surprising",
+      "meaning": "毫不奇怪的"
+    },
+    {
+      "pattern": "it is surprising that",
+      "meaning": "…令人惊讶"
+    },
+    {
+      "pattern": "a surprising decision",
+      "meaning": "出人意料的决定"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The result was {{w}}.",
+      "cn": "结果出人意料。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It is not {{w}} that he was tired.",
+      "cn": "他累并不奇怪。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A {{w}} number of people agreed.",
+      "cn": "同意的人出奇地多。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}ly, the old machine still works.",
+      "cn": "出乎意料，那台旧机器还能用。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "surprising 修饰事",
+      "text": "surprised 修饰人。",
+      "wrong": "I am surprising",
+      "right": "I am surprised"
+    },
+    {
+      "tip": "hardly surprising",
+      "text": "表「不奇怪」。",
+      "wrong": "hardly surprising 表奇怪",
+      "right": "hardly surprising 表不奇怪"
+    },
+    {
+      "tip": "It is surprising that",
+      "text": "从句用陈述语序。",
+      "wrong": "It is surprising that was he late.",
+      "right": "It is surprising that he was late."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "surprising",
+        "令人惊讶的",
+        "a surprising result"
+      ],
+      [
+        "surprised",
+        "感到惊讶的",
+        "a surprised look"
+      ],
+      [
+        "unexpected",
+        "意外的",
+        "an unexpected guest"
+      ],
+      [
+        "shocking",
+        "令人震惊的",
+        "shocking news"
+      ],
+      [
+        "surprisingly",
+        "出乎意料地",
+        "surprisingly cheap"
+      ]
+    ],
+    "chant": "-ing 形容事，-ed 形容人，这一条对全组词都成立。"
+  },
+  "fills": [
+    {
+      "sentence": "The result was ___.",
+      "answer": "surprising",
+      "hint": "令人惊讶"
+    },
+    {
+      "sentence": "It is not ___ that he was tired.",
+      "answer": "surprising",
+      "hint": "奇怪"
+    },
+    {
+      "sentence": "A ___ number of people agreed.",
+      "answer": "surprising",
+      "hint": "出奇"
+    },
+    {
+      "sentence": "___ly, the old machine still works.",
+      "answer": "Surprising",
+      "hint": "出乎意料"
+    },
+    {
+      "sentence": "That is a ___ piece of news.",
+      "answer": "surprising",
+      "hint": "令人惊讶的"
+    }
+  ],
+  "review": [
+    "复述端出烤鸟的画面",
+    "-ing / -ed 分工",
+    "hardly surprising",
+    "surprisingly 副词"
+  ],
+  "writeSample": "The result was {{w}}."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "square",
+  "ipaUK": "skweə",
+  "ipaUS": "skwer",
+  "pos": "n./adj.",
+  "gloss": "正方形 · 广场 · 平方的",
+  "skin": {
+    "name": "正方形 · 广场",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "square < 拉丁 exquadrare（做成四方）",
+    "origin": "四条边一样长的块",
+    "sense": "广场也是它"
+  },
+  "scene": {
+    "main": "她拿剪刀沿直边把红纸裁成四边一样长的块——四条边一样长、四个角都是直角",
+    "sub": "面积用 square metres",
+    "template": "square",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "square",
+      "p": "/skweə/",
+      "m": "正方形；广场"
+    },
+    {
+      "pos": "adj.",
+      "w": "square",
+      "p": "/skweə/",
+      "m": "正方形的；平方的"
+    },
+    {
+      "pos": "adv.",
+      "w": "squarely",
+      "p": "/ˈskweəli/",
+      "m": "正对着"
+    },
+    {
+      "pos": "adj.",
+      "w": "squared",
+      "p": "/skweəd/",
+      "m": "平方的"
+    },
+    {
+      "pos": "n.",
+      "w": "circle",
+      "p": "/ˈsɜːkl/",
+      "m": "圆形"
+    },
+    {
+      "pos": "n.",
+      "w": "triangle",
+      "p": "/ˈtraɪæŋɡl/",
+      "m": "三角形"
+    },
+    {
+      "pos": "n.",
+      "w": "area",
+      "p": "/ˈeəriə/",
+      "m": "面积"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "town square",
+      "meaning": "城镇广场"
+    },
+    {
+      "pattern": "square metre",
+      "meaning": "平方米"
+    },
+    {
+      "pattern": "square root",
+      "meaning": "平方根"
+    },
+    {
+      "pattern": "square table",
+      "meaning": "方桌"
+    },
+    {
+      "pattern": "a public square",
+      "meaning": "公共广场"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The room is twenty {{w}} metres.",
+      "cn": "这房间二十平方米。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They met in the town {{w}} at noon.",
+      "cn": "他们中午在城镇广场见面。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Draw a {{w}} with four equal sides.",
+      "cn": "画一个四边相等的正方形。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The market fills the {{w}} every Sunday.",
+      "cn": "每周日市集占满广场。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "面积用 square metres",
+      "text": "不是 metres square 才通。",
+      "wrong": "ten metres square 表十米见方",
+      "right": "square metres 表面积"
+    },
+    {
+      "tip": "square 两义",
+      "text": "正方形和广场。",
+      "wrong": "the town square 表方形",
+      "right": "the town square 表广场"
+    },
+    {
+      "tip": "the square root",
+      "text": "加 the。",
+      "wrong": "square root of four 缺 the",
+      "right": "the square root of four"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "square",
+        "正方形；广场",
+        "a square table"
+      ],
+      [
+        "circle",
+        "圆形",
+        "draw a circle"
+      ],
+      [
+        "triangle",
+        "三角形",
+        "a red triangle"
+      ],
+      [
+        "rectangle",
+        "长方形",
+        "a long rectangle"
+      ],
+      [
+        "plaza",
+        "广场",
+        "a shopping plaza"
+      ]
+    ],
+    "chant": "四条边一样长 square，三条边 triangle，圆的 circle。"
+  },
+  "fills": [
+    {
+      "sentence": "The room is twenty ___ metres.",
+      "answer": "square",
+      "hint": "平方"
+    },
+    {
+      "sentence": "They met in the town ___ at noon.",
+      "answer": "square",
+      "hint": "广场"
+    },
+    {
+      "sentence": "Draw a ___ with four equal sides.",
+      "answer": "square",
+      "hint": "正方形"
+    },
+    {
+      "sentence": "The market fills the ___ every Sunday.",
+      "answer": "square",
+      "hint": "广场"
+    },
+    {
+      "sentence": "Four is the ___ root of sixteen.",
+      "answer": "square",
+      "hint": "平方"
+    }
+  ],
+  "review": [
+    "复述裁红纸的画面",
+    "square 两义",
+    "square metres",
+    "square root"
+  ],
+  "writeSample": "The room is twenty {{w}} metres."
+}

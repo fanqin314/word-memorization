@@ -1,0 +1,210 @@
+{
+  "word": "skate",
+  "ipaUK": "skeɪt",
+  "ipaUS": "skeɪt",
+  "pos": "v./n.",
+  "gloss": "滑冰 · 冰鞋",
+  "skin": {
+    "name": "滑冰",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "skate < 荷兰语 schaats（冰鞋）",
+    "origin": "脚底一片薄刃",
+    "sense": "在冰上滑出去"
+  },
+  "scene": {
+    "main": "女孩张开两臂在结冰的湖面上滑出一道弧线，围巾飞起来——脚底带刃在冰上溜",
+    "sub": "鞋用复数 skates，去滑冰说 go skating",
+    "template": "skate",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "skate",
+      "p": "/skeɪt/",
+      "m": "滑冰"
+    },
+    {
+      "pos": "n.",
+      "w": "skate",
+      "p": "/skeɪt/",
+      "m": "冰鞋"
+    },
+    {
+      "pos": "n.",
+      "w": "skater",
+      "p": "/ˈskeɪtə/",
+      "m": "滑冰的人"
+    },
+    {
+      "pos": "n.",
+      "w": "skating",
+      "p": "/ˈskeɪtɪŋ/",
+      "m": "滑冰（运动）"
+    },
+    {
+      "pos": "n.",
+      "w": "ice",
+      "p": "/aɪs/",
+      "m": "冰"
+    },
+    {
+      "pos": "n.",
+      "w": "roller",
+      "p": "/ˈrəʊlə/",
+      "m": "轮子"
+    },
+    {
+      "pos": "n.",
+      "w": "blade",
+      "p": "/bleɪd/",
+      "m": "刀刃"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "ice skate",
+      "meaning": "滑冰"
+    },
+    {
+      "pattern": "roller skate",
+      "meaning": "滑旱冰"
+    },
+    {
+      "pattern": "a pair of skates",
+      "meaning": "一双溜冰鞋"
+    },
+    {
+      "pattern": "go skating",
+      "meaning": "去滑冰"
+    },
+    {
+      "pattern": "skate on thin ice",
+      "meaning": "如履薄冰"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can you {{w}}?",
+      "cn": "你会滑冰吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The lake freezes hard enough to {{w}} on.",
+      "cn": "湖冻得够厚，能上去滑。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We went {{w}}ing every winter.",
+      "cn": "我们每年冬天都去滑冰。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He bought a new pair of {{w}}s.",
+      "cn": "他买了一双新冰鞋。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "go skating 用 -ing",
+      "text": "不说 go skate。",
+      "wrong": "go skate",
+      "right": "go skating"
+    },
+    {
+      "tip": "冰鞋用复数",
+      "text": "a pair of skates。",
+      "wrong": "a pair of skate",
+      "right": "a pair of skates"
+    },
+    {
+      "tip": "skate 本身是动词",
+      "text": "不说 do skate。",
+      "wrong": "do skate",
+      "right": "skate"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "skate",
+        "滑冰",
+        "skate on the lake"
+      ],
+      [
+        "ski",
+        "滑雪",
+        "ski in the mountains"
+      ],
+      [
+        "skates",
+        "冰鞋",
+        "a pair of skates"
+      ],
+      [
+        "skater",
+        "滑冰的人",
+        "a young skater"
+      ],
+      [
+        "slide",
+        "滑行",
+        "slide on the floor"
+      ]
+    ],
+    "chant": "冰上滑是 skate，雪上滑是 ski，两个别混。"
+  },
+  "fills": [
+    {
+      "sentence": "Can you ___?",
+      "answer": "skate",
+      "hint": "滑冰"
+    },
+    {
+      "sentence": "The lake freezes hard enough to ___ on.",
+      "answer": "skate",
+      "hint": "滑冰"
+    },
+    {
+      "sentence": "We went ___ing every winter.",
+      "answer": "skate",
+      "hint": "滑冰"
+    },
+    {
+      "sentence": "He bought a new pair of ___s.",
+      "answer": "skate",
+      "hint": "冰鞋"
+    },
+    {
+      "sentence": "She ___d across the frozen pond.",
+      "answer": "skate",
+      "hint": "滑"
+    }
+  ],
+  "review": [
+    "复述冰湖滑行的画面",
+    "go skating",
+    "冰鞋用复数",
+    "与 ski 区别"
+  ],
+  "writeSample": "We went {{w}}ing every winter."
+}

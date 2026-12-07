@@ -1,0 +1,210 @@
+{
+  "word": "tent",
+  "ipaUK": "tent",
+  "ipaUS": "tent",
+  "pos": "n.",
+  "gloss": "帐篷",
+  "skin": {
+    "name": "帐篷",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "tent < 拉丁 tendere（张开）",
+    "origin": "把布张开撑起来",
+    "sense": "背在包里的那个家"
+  },
+  "scene": {
+    "main": "湖边支着一顶橘色帐篷，背后是山和松树，天快暗下来——背在包里带走的那个家",
+    "sub": "搭帐篷说 pitch 或 put up a tent",
+    "template": "tent",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "tent",
+      "p": "/tent/",
+      "m": "帐篷"
+    },
+    {
+      "pos": "n.",
+      "w": "camp",
+      "p": "/kæmp/",
+      "m": "营地"
+    },
+    {
+      "pos": "v.",
+      "w": "camp",
+      "p": "/kæmp/",
+      "m": "露营"
+    },
+    {
+      "pos": "n.",
+      "w": "pole",
+      "p": "/pəʊl/",
+      "m": "杆"
+    },
+    {
+      "pos": "n.",
+      "w": "rope",
+      "p": "/rəʊp/",
+      "m": "绳"
+    },
+    {
+      "pos": "n.",
+      "w": "sleeping bag",
+      "p": "/—/",
+      "m": "睡袋"
+    },
+    {
+      "pos": "n.",
+      "w": "camping",
+      "p": "/ˈkæmpɪŋ/",
+      "m": "露营"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pitch a tent",
+      "meaning": "搭帐篷"
+    },
+    {
+      "pattern": "put up a tent",
+      "meaning": "搭起帐篷"
+    },
+    {
+      "pattern": "take down a tent",
+      "meaning": "拆帐篷"
+    },
+    {
+      "pattern": "camping tent",
+      "meaning": "露营帐篷"
+    },
+    {
+      "pattern": "sleep in a tent",
+      "meaning": "睡帐篷"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "We put up the {{w}} by the lake.",
+      "cn": "我们在湖边搭起帐篷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} was too small for four people.",
+      "cn": "这帐篷四个人住太小。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They took down the {{w}} at dawn.",
+      "cn": "他们天亮时拆了帐篷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "A green {{w}} stood under the trees.",
+      "cn": "树下立着一顶绿帐篷。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "搭帐篷用 put up",
+      "text": "不是 build a tent。",
+      "wrong": "build a tent",
+      "right": "put up a tent"
+    },
+    {
+      "tip": "tent 可数",
+      "text": "a tent。",
+      "wrong": "two tent",
+      "right": "two tents"
+    },
+    {
+      "tip": "拆帐篷 take down",
+      "text": "不用 close。",
+      "wrong": "close the tent",
+      "right": "take down the tent"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "tent",
+        "帐篷",
+        "put up a tent"
+      ],
+      [
+        "camp",
+        "营地",
+        "a summer camp"
+      ],
+      [
+        "sleeping bag",
+        "睡袋",
+        "in a sleeping bag"
+      ],
+      [
+        "pole",
+        "杆",
+        "a tent pole"
+      ],
+      [
+        "shelter",
+        "遮蔽处",
+        "take shelter"
+      ]
+    ],
+    "chant": "搭帐篷 put up，拆帐篷 take down。"
+  },
+  "fills": [
+    {
+      "sentence": "We put up the ___ by the lake.",
+      "answer": "tent",
+      "hint": "帐篷"
+    },
+    {
+      "sentence": "The ___ was too small for four people.",
+      "answer": "tent",
+      "hint": "帐篷"
+    },
+    {
+      "sentence": "They took down the ___ at dawn.",
+      "answer": "tent",
+      "hint": "帐篷"
+    },
+    {
+      "sentence": "A green ___ stood under the trees.",
+      "answer": "tent",
+      "hint": "帐篷"
+    },
+    {
+      "sentence": "He slept in a ___ for three nights.",
+      "answer": "tent",
+      "hint": "帐篷"
+    }
+  ],
+  "review": [
+    "复述湖边橘色帐篷的画面",
+    "put up / take down",
+    "可数",
+    "与 camp 区别"
+  ],
+  "writeSample": "We put up the {{w}} by the lake."
+}

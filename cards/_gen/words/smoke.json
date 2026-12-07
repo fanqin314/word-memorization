@@ -1,0 +1,210 @@
+{
+  "word": "smoke",
+  "ipaUK": "sməʊk",
+  "ipaUS": "smoʊk",
+  "pos": "n./v.",
+  "gloss": "烟 · 吸烟 · 冒烟",
+  "skin": {
+    "name": "烟 · 吸烟",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "smoke < 古英语 smoca（烟）",
+    "origin": "火烧起来飘的那股",
+    "sense": "抽烟、冒烟都从这来"
+  },
+  "scene": {
+    "main": "烤面包机咣一声跳起来，一缕灰白的烟笔直往上飘——东西烧着时冒出的那股气",
+    "sub": "烟雾不可数，抽烟是可数动作",
+    "template": "smoke",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "smoke",
+      "p": "/sməʊk/",
+      "m": "烟"
+    },
+    {
+      "pos": "v.",
+      "w": "smoke",
+      "p": "/sməʊk/",
+      "m": "吸烟；冒烟"
+    },
+    {
+      "pos": "n.",
+      "w": "smoker",
+      "p": "/ˈsməʊkə/",
+      "m": "吸烟者"
+    },
+    {
+      "pos": "adj.",
+      "w": "smoky",
+      "p": "/ˈsməʊki/",
+      "m": "烟雾弥漫的"
+    },
+    {
+      "pos": "n.",
+      "w": "smoking",
+      "p": "/ˈsməʊkɪŋ/",
+      "m": "吸烟"
+    },
+    {
+      "pos": "n.",
+      "w": "fire",
+      "p": "/ˈfaɪə/",
+      "m": "火"
+    },
+    {
+      "pos": "n.",
+      "w": "ash",
+      "p": "/æʃ/",
+      "m": "灰"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "thick smoke",
+      "meaning": "浓烟"
+    },
+    {
+      "pattern": "smoke alarm",
+      "meaning": "烟雾报警器"
+    },
+    {
+      "pattern": "smoke cigarettes",
+      "meaning": "吸香烟"
+    },
+    {
+      "pattern": "give off smoke",
+      "meaning": "冒烟"
+    },
+    {
+      "pattern": "no smoking",
+      "meaning": "禁止吸烟"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "{{w}} was pouring out of the window.",
+      "cn": "烟从窗户里往外冒。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave up {{w}}ing five years ago.",
+      "cn": "他五年前戒了烟。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} alarm woke everyone up.",
+      "cn": "烟雾报警器把所有人叫醒了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The chimney was still {{w}}ing.",
+      "cn": "烟囱还在冒烟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "烟雾不可数",
+      "text": "不说 a smoke。",
+      "wrong": "a thick smoke",
+      "right": "thick smoke"
+    },
+    {
+      "tip": "no smoking 用 -ing",
+      "text": "不说 no smoke。",
+      "wrong": "no smoke",
+      "right": "no smoking"
+    },
+    {
+      "tip": "smoky 是形容词",
+      "text": "烟雾弥漫的。",
+      "wrong": "smoke room",
+      "right": "smoky room"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "smoke",
+        "烟",
+        "thick smoke"
+      ],
+      [
+        "smoky",
+        "烟雾弥漫的",
+        "a smoky kitchen"
+      ],
+      [
+        "smoker",
+        "吸烟者",
+        "a heavy smoker"
+      ],
+      [
+        "fire",
+        "火",
+        "a wood fire"
+      ],
+      [
+        "ash",
+        "灰",
+        "cigarette ash"
+      ]
+    ],
+    "chant": "烟是 smoke，抽烟也是 smoke，满天烟就是 smoky。"
+  },
+  "fills": [
+    {
+      "sentence": "___ was pouring out of the window.",
+      "answer": "Smoke",
+      "hint": "烟"
+    },
+    {
+      "sentence": "He gave up ___ing five years ago.",
+      "answer": "smoke",
+      "hint": "吸烟"
+    },
+    {
+      "sentence": "The ___ alarm woke everyone up.",
+      "answer": "smoke",
+      "hint": "烟雾"
+    },
+    {
+      "sentence": "The chimney was still ___ing.",
+      "answer": "smoke",
+      "hint": "冒烟"
+    },
+    {
+      "sentence": "Please do not ___ in the hall.",
+      "answer": "smoke",
+      "hint": "吸烟"
+    }
+  ],
+  "review": [
+    "复述烤面包机冒烟的画面",
+    "烟雾不可数",
+    "no smoking",
+    "smoky 形容词"
+  ],
+  "writeSample": "He gave up {{w}}ing five years ago."
+}

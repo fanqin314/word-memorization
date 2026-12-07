@@ -1,0 +1,210 @@
+{
+  "word": "text",
+  "ipaUK": "tekst",
+  "ipaUS": "tekst",
+  "pos": "n./v.",
+  "gloss": "文本 · 短信 · 发短信",
+  "skin": {
+    "name": "文本 · 短信",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "text < 拉丁 textus（编织）",
+    "origin": "字一个一个编起来",
+    "sense": "也指手机上那条短信"
+  },
+  "scene": {
+    "main": "她低头看一本摊开的书，书页上方浮出山和太阳——写在纸上的一串串字，也指短信",
+    "sub": "文字内容不可数，一条短信 a text",
+    "template": "text",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "text",
+      "p": "/tekst/",
+      "m": "文本；短信"
+    },
+    {
+      "pos": "v.",
+      "w": "text",
+      "p": "/tekst/",
+      "m": "发短信"
+    },
+    {
+      "pos": "adj.",
+      "w": "textual",
+      "p": "/ˈtekstʃuəl/",
+      "m": "文本的"
+    },
+    {
+      "pos": "n.",
+      "w": "texting",
+      "p": "/ˈtekstɪŋ/",
+      "m": "发短信"
+    },
+    {
+      "pos": "n.",
+      "w": "message",
+      "p": "/ˈmesɪdʒ/",
+      "m": "消息"
+    },
+    {
+      "pos": "n.",
+      "w": "book",
+      "p": "/bʊk/",
+      "m": "书"
+    },
+    {
+      "pos": "n.",
+      "w": "passage",
+      "p": "/ˈpæsɪdʒ/",
+      "m": "一段文字"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "text message",
+      "meaning": "短信"
+    },
+    {
+      "pattern": "plain text",
+      "meaning": "纯文本"
+    },
+    {
+      "pattern": "text someone",
+      "meaning": "给某人发短信"
+    },
+    {
+      "pattern": "read the text",
+      "meaning": "读课文"
+    },
+    {
+      "pattern": "send a text",
+      "meaning": "发一条短信"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed me the address.",
+      "cn": "她把地址发短信给我了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Read the {{w}} and answer the questions.",
+      "cn": "读课文并回答问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He sent a short {{w}} to say he was late.",
+      "cn": "他发了条短信说会晚到。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} is printed in two columns.",
+      "cn": "文本排成两栏。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "一条短信 a text",
+      "text": "或 a text message。",
+      "wrong": "a texting",
+      "right": "a text"
+    },
+    {
+      "tip": "text 作动词",
+      "text": "text me 直接接人。",
+      "wrong": "text to me",
+      "right": "text me"
+    },
+    {
+      "tip": "文字内容不可数",
+      "text": "the text of the letter。",
+      "wrong": "the texts of the letter",
+      "right": "the text of the letter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "text",
+        "文本；短信",
+        "send a text"
+      ],
+      [
+        "message",
+        "消息",
+        "leave a message"
+      ],
+      [
+        "passage",
+        "一段文字",
+        "read the passage"
+      ],
+      [
+        "email",
+        "电子邮件",
+        "send an email"
+      ],
+      [
+        "textbook",
+        "教科书",
+        "open your textbook"
+      ]
+    ],
+    "chant": "课文是 text，短信也是 text，发出去就是动词。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed me the address.",
+      "answer": "text",
+      "hint": "发短信"
+    },
+    {
+      "sentence": "Read the ___ and answer the questions.",
+      "answer": "text",
+      "hint": "课文"
+    },
+    {
+      "sentence": "He sent a short ___ to say he was late.",
+      "answer": "text",
+      "hint": "短信"
+    },
+    {
+      "sentence": "The ___ is printed in two columns.",
+      "answer": "text",
+      "hint": "文本"
+    },
+    {
+      "sentence": "I will ___ you when I arrive.",
+      "answer": "text",
+      "hint": "发短信"
+    }
+  ],
+  "review": [
+    "复述低头看书的画面",
+    "a text 是短信",
+    "text me",
+    "不可数 / 可数"
+  ],
+  "writeSample": "She {{w}}ed me the address."
+}

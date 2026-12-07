@@ -1,0 +1,210 @@
+{
+  "word": "solve",
+  "ipaUK": "sɒlv",
+  "ipaUS": "sɑːlv",
+  "pos": "v.",
+  "gloss": "解决 · 解答",
+  "skin": {
+    "name": "解决 · 解答",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "solve < 拉丁 solvere（松开）",
+    "origin": "把缠住的结松开",
+    "sense": "问题解开这件事"
+  },
+  "scene": {
+    "main": "两个人趴在桌上拼那幅风景拼图，最后几块咔一声卡进去——把卡住的问题一点点解开",
+    "sub": "「溶解」是 dissolve，别混",
+    "template": "solve",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "solve",
+      "p": "/sɒlv/",
+      "m": "解决"
+    },
+    {
+      "pos": "n.",
+      "w": "solution",
+      "p": "/səˈluːʃn/",
+      "m": "解决办法"
+    },
+    {
+      "pos": "adj.",
+      "w": "solvable",
+      "p": "/ˈsɒlvəbl/",
+      "m": "可解决的"
+    },
+    {
+      "pos": "adj.",
+      "w": "unsolved",
+      "p": "/ˌʌnˈsɒlvd/",
+      "m": "未解决的"
+    },
+    {
+      "pos": "v.",
+      "w": "resolve",
+      "p": "/rɪˈzɒlv/",
+      "m": "解决；决心"
+    },
+    {
+      "pos": "n.",
+      "w": "problem",
+      "p": "/ˈprɒbləm/",
+      "m": "问题"
+    },
+    {
+      "pos": "n.",
+      "w": "answer",
+      "p": "/ˈɑːnsə/",
+      "m": "答案"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "solve a problem",
+      "meaning": "解决问题"
+    },
+    {
+      "pattern": "solve a puzzle",
+      "meaning": "解开谜题"
+    },
+    {
+      "pattern": "solve an equation",
+      "meaning": "解方程"
+    },
+    {
+      "pattern": "solve a mystery",
+      "meaning": "解开谜团"
+    },
+    {
+      "pattern": "help solve",
+      "meaning": "协助解决"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Nobody could {{w}} the puzzle.",
+      "cn": "没人能解开这个谜。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "We need to {{w}} this problem together.",
+      "cn": "我们需要一起解决这个问题。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}}d the equation in two minutes.",
+      "cn": "他两分钟就解出了方程。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The case was never {{w}}d.",
+      "cn": "这案子一直没破。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "solve 是解决问题",
+      "text": "溶解用 dissolve。",
+      "wrong": "solve the sugar 表溶解",
+      "right": "dissolve the sugar"
+    },
+    {
+      "tip": "solution 是名词",
+      "text": "动词用 solve。",
+      "wrong": "solve a solution",
+      "right": "find a solution"
+    },
+    {
+      "tip": "solve 后直接接问题",
+      "text": "不加介词。",
+      "wrong": "solve for the problem 常用错",
+      "right": "solve the problem"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "solve",
+        "解决",
+        "solve a problem"
+      ],
+      [
+        "solution",
+        "解决办法",
+        "a simple solution"
+      ],
+      [
+        "resolve",
+        "解决；决意",
+        "resolve a conflict"
+      ],
+      [
+        "dissolve",
+        "溶解",
+        "dissolve in water"
+      ],
+      [
+        "answer",
+        "回答",
+        "answer a question"
+      ]
+    ],
+    "chant": "问题用 solve，谜题用 solve，糖化了用 dissolve。"
+  },
+  "fills": [
+    {
+      "sentence": "Nobody could ___ the puzzle.",
+      "answer": "solve",
+      "hint": "解开"
+    },
+    {
+      "sentence": "We need to ___ this problem together.",
+      "answer": "solve",
+      "hint": "解决"
+    },
+    {
+      "sentence": "He ___d the equation in two minutes.",
+      "answer": "solve",
+      "hint": "解出"
+    },
+    {
+      "sentence": "The case was never ___d.",
+      "answer": "solve",
+      "hint": "破"
+    },
+    {
+      "sentence": "Can you ___ this riddle?",
+      "answer": "solve",
+      "hint": "解"
+    }
+  ],
+  "review": [
+    "复述拼拼图的画面",
+    "solve 与 dissolve",
+    "solution 是名词",
+    "solve a problem"
+  ],
+  "writeSample": "We need to {{w}} this problem together."
+}

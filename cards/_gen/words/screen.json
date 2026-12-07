@@ -1,0 +1,210 @@
+{
+  "word": "screen",
+  "ipaUK": "skriːn",
+  "ipaUS": "skriːn",
+  "pos": "n./v.",
+  "gloss": "屏幕 · 筛查",
+  "skin": {
+    "name": "屏幕 · 筛查",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "screen < 古法语 escren（挡板）",
+    "origin": "先是一块挡风挡光的板",
+    "sense": "后来画面都从这块板上出来"
+  },
+  "scene": {
+    "main": "小孩盘腿坐在地板上，仰头盯着电视里游动的鱼——画面出来的那块面，就是它",
+    "sub": "动词义是「筛一遍」，不是放映",
+    "template": "screen",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "屏幕"
+    },
+    {
+      "pos": "v.",
+      "w": "screen",
+      "p": "/skriːn/",
+      "m": "筛查；放映"
+    },
+    {
+      "pos": "n.",
+      "w": "screening",
+      "p": "/ˈskriːnɪŋ/",
+      "m": "筛查；放映"
+    },
+    {
+      "pos": "n.",
+      "w": "monitor",
+      "p": "/ˈmɒnɪtə/",
+      "m": "显示器"
+    },
+    {
+      "pos": "n.",
+      "w": "display",
+      "p": "/dɪˈspleɪ/",
+      "m": "显示屏"
+    },
+    {
+      "pos": "adj.",
+      "w": "onscreen",
+      "p": "/ˌɒnˈskriːn/",
+      "m": "屏幕上的"
+    },
+    {
+      "pos": "n.",
+      "w": "touch screen",
+      "p": "/—/",
+      "m": "触摸屏"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "screen time",
+      "meaning": "屏幕使用时间"
+    },
+    {
+      "pattern": "touch screen",
+      "meaning": "触摸屏"
+    },
+    {
+      "pattern": "screen for disease",
+      "meaning": "筛查疾病"
+    },
+    {
+      "pattern": "screen a film",
+      "meaning": "放映电影"
+    },
+    {
+      "pattern": "a computer screen",
+      "meaning": "电脑屏幕"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Do not sit too close to the {{w}}.",
+      "cn": "别坐得离屏幕太近。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Too much {{w}} time hurts children’s eyes.",
+      "cn": "屏幕时间过长伤孩子眼睛。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The doctor {{w}}ed him for heart problems.",
+      "cn": "医生给他做了心脏筛查。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The film will be {{w}}ed on Friday.",
+      "cn": "这部电影周五放映。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "screen A for B",
+      "text": "筛查 A 有没有 B。",
+      "wrong": "screen B for A",
+      "right": "screen A for B"
+    },
+    {
+      "tip": "screen 是名词也是动词",
+      "text": "动词义是筛查。",
+      "wrong": "screen him for heart 表放映",
+      "right": "screen him for heart 表筛查"
+    },
+    {
+      "tip": "touch screen 不加 s",
+      "text": "作定语用单数。",
+      "wrong": "touches screen",
+      "right": "touch screen"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "screen",
+        "屏幕；筛查",
+        "a phone screen"
+      ],
+      [
+        "monitor",
+        "显示器",
+        "a computer monitor"
+      ],
+      [
+        "display",
+        "显示屏",
+        "a bright display"
+      ],
+      [
+        "check",
+        "检查",
+        "check your eyes"
+      ],
+      [
+        "show",
+        "放映；展示",
+        "show a film"
+      ]
+    ],
+    "chant": "看电影看 screen，查病也 screen，一块屏挡了光又放出画面。"
+  },
+  "fills": [
+    {
+      "sentence": "Do not sit too close to the ___.",
+      "answer": "screen",
+      "hint": "屏幕"
+    },
+    {
+      "sentence": "Too much ___ time hurts children’s eyes.",
+      "answer": "screen",
+      "hint": "屏幕"
+    },
+    {
+      "sentence": "The doctor ___ed him for heart problems.",
+      "answer": "screen",
+      "hint": "筛查"
+    },
+    {
+      "sentence": "The film will be ___ed on Friday.",
+      "answer": "screen",
+      "hint": "放映"
+    },
+    {
+      "sentence": "Wipe the ___ with a soft cloth.",
+      "answer": "screen",
+      "hint": "屏幕"
+    }
+  ],
+  "review": [
+    "复述孩子看电视的画面",
+    "screen time",
+    "screen A for B",
+    "动词义筛查"
+  ],
+  "writeSample": "Too much {{w}} time hurts children’s eyes."
+}

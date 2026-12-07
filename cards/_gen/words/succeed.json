@@ -1,0 +1,210 @@
+{
+  "word": "succeed",
+  "ipaUK": "səkˈsiːd",
+  "ipaUS": "səkˈsiːd",
+  "pos": "v.",
+  "gloss": "成功 · 接替",
+  "skin": {
+    "name": "成功 · 接替",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "succeed < 拉丁 succedere（接着来）",
+    "origin": "跟在后面接上去",
+    "sense": "事成了、位子也接上了"
+  },
+  "scene": {
+    "main": "两个人站上山顶，把两只手臂都举起来，脚下全是云和山脊——想做成的事终于成了",
+    "sub": "succeed in doing，不用 to do",
+    "template": "succeed",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "succeed",
+      "p": "/səkˈsiːd/",
+      "m": "成功"
+    },
+    {
+      "pos": "n.",
+      "w": "success",
+      "p": "/səkˈses/",
+      "m": "成功"
+    },
+    {
+      "pos": "adj.",
+      "w": "successful",
+      "p": "/səkˈsesfl/",
+      "m": "成功的"
+    },
+    {
+      "pos": "adv.",
+      "w": "successfully",
+      "p": "/səkˈsesfəli/",
+      "m": "成功地"
+    },
+    {
+      "pos": "n.",
+      "w": "successor",
+      "p": "/səkˈsesə/",
+      "m": "继任者"
+    },
+    {
+      "pos": "v.",
+      "w": "fail",
+      "p": "/feɪl/",
+      "m": "失败"
+    },
+    {
+      "pos": "n.",
+      "w": "achievement",
+      "p": "/əˈtʃiːvmənt/",
+      "m": "成就"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "succeed in doing something",
+      "meaning": "成功做成某事"
+    },
+    {
+      "pattern": "succeed as a manager",
+      "meaning": "作为经理取得成功"
+    },
+    {
+      "pattern": "succeed someone as chair",
+      "meaning": "接替某人担任主席"
+    },
+    {
+      "pattern": "succeed in life",
+      "meaning": "人生有成"
+    },
+    {
+      "pattern": "fail to succeed",
+      "meaning": "未能成功"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She {{w}}ed in passing the test.",
+      "cn": "她成功通过了考试。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}ed his father as head of the firm.",
+      "cn": "他接替父亲当上了公司负责人。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "You will {{w}} if you keep trying.",
+      "cn": "只要一直试你就会成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Few teams {{w}} at this level.",
+      "cn": "很少有队能在这个级别成功。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "succeed in doing",
+      "text": "不用 to do。",
+      "wrong": "succeed to pass",
+      "right": "succeed in passing"
+    },
+    {
+      "tip": "succeed 是动词",
+      "text": "名词是 success。",
+      "wrong": "He is succeed.",
+      "right": "He is successful."
+    },
+    {
+      "tip": "接替某人用 succeed sb",
+      "text": "不加 to。",
+      "wrong": "succeed to his father 表接替",
+      "right": "succeed his father"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "succeed",
+        "成功（动词）",
+        "succeed in doing"
+      ],
+      [
+        "success",
+        "成功（名词）",
+        "achieve success"
+      ],
+      [
+        "successful",
+        "成功的",
+        "a successful plan"
+      ],
+      [
+        "fail",
+        "失败",
+        "fail the test"
+      ],
+      [
+        "replace",
+        "替换",
+        "replace the old one"
+      ]
+    ],
+    "chant": "动词 succeed，名词 success，形容词 successful。"
+  },
+  "fills": [
+    {
+      "sentence": "She ___ed in passing the test.",
+      "answer": "succeed",
+      "hint": "成功"
+    },
+    {
+      "sentence": "He ___ed his father as head of the firm.",
+      "answer": "succeed",
+      "hint": "接替"
+    },
+    {
+      "sentence": "You will ___ if you keep trying.",
+      "answer": "succeed",
+      "hint": "成功"
+    },
+    {
+      "sentence": "Few teams ___ at this level.",
+      "answer": "succeed",
+      "hint": "成功"
+    },
+    {
+      "sentence": "Did he ___ in fixing the car?",
+      "answer": "succeed",
+      "hint": "成功"
+    }
+  ],
+  "review": [
+    "复述山顶举手的画面",
+    "succeed in doing",
+    "与 success 词性",
+    "接替义"
+  ],
+  "writeSample": "She {{w}}ed in passing the test."
+}

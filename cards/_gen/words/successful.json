@@ -1,0 +1,210 @@
+{
+  "word": "successful",
+  "ipaUK": "səkˈsesfl",
+  "ipaUS": "səkˈsesfl",
+  "pos": "adj.",
+  "gloss": "成功的 · 有成效的",
+  "skin": {
+    "name": "成功的",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 68,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "successful < success（成功）+ -ful（充满）",
+    "origin": "身上带着「成了」这个结果",
+    "sense": "事情办成、人也立业"
+  },
+  "scene": {
+    "main": "她在厨房里把一盘菜端出来，另一个人凑过来看，两人脸上都松弛——事情办成了的那个状态",
+    "sub": "be successful in doing",
+    "template": "successful",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "successful",
+      "p": "/səkˈsesfl/",
+      "m": "成功的"
+    },
+    {
+      "pos": "n.",
+      "w": "success",
+      "p": "/səkˈses/",
+      "m": "成功"
+    },
+    {
+      "pos": "v.",
+      "w": "succeed",
+      "p": "/səkˈsiːd/",
+      "m": "成功"
+    },
+    {
+      "pos": "adv.",
+      "w": "successfully",
+      "p": "/səkˈsesfəli/",
+      "m": "成功地"
+    },
+    {
+      "pos": "adj.",
+      "w": "unsuccessful",
+      "p": "/ˌʌnsəkˈsesfl/",
+      "m": "不成功的"
+    },
+    {
+      "pos": "adj.",
+      "w": "effective",
+      "p": "/ɪˈfektɪv/",
+      "m": "有效的"
+    },
+    {
+      "pos": "n.",
+      "w": "career",
+      "p": "/kəˈrɪə/",
+      "m": "职业生涯"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "successful career",
+      "meaning": "成功的职业生涯"
+    },
+    {
+      "pattern": "successful outcome",
+      "meaning": "圆满的结果"
+    },
+    {
+      "pattern": "highly successful",
+      "meaning": "非常成功"
+    },
+    {
+      "pattern": "successful in doing something",
+      "meaning": "成功做成某事"
+    },
+    {
+      "pattern": "a successful business",
+      "meaning": "兴旺的生意"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The project was highly {{w}}.",
+      "cn": "这个项目非常成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is {{w}} in teaching children to read.",
+      "cn": "她教孩子识字很成功。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He runs a {{w}} restaurant.",
+      "cn": "他经营着一家很火的餐馆。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The treatment proved {{w}}.",
+      "cn": "这种治疗被证明有效。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be successful in doing",
+      "text": "不用 to do。",
+      "wrong": "successful to pass",
+      "right": "successful in passing"
+    },
+    {
+      "tip": "successful 修饰事情",
+      "text": "修饰人指事业有成。",
+      "wrong": "successful 只修饰人",
+      "right": "a successful plan 也常用"
+    },
+    {
+      "tip": "副词 successfully",
+      "text": "不是 successfuly。",
+      "wrong": "successfuly",
+      "right": "successfully"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "successful",
+        "成功的",
+        "a successful plan"
+      ],
+      [
+        "success",
+        "成功",
+        "achieve success"
+      ],
+      [
+        "succeed",
+        "成功（动词）",
+        "succeed in doing"
+      ],
+      [
+        "effective",
+        "有效的",
+        "an effective method"
+      ],
+      [
+        "unsuccessful",
+        "不成功的",
+        "an unsuccessful try"
+      ]
+    ],
+    "chant": "形容词 successful，副词多两个 l，successfully。"
+  },
+  "fills": [
+    {
+      "sentence": "The project was highly ___.",
+      "answer": "successful",
+      "hint": "成功"
+    },
+    {
+      "sentence": "She is ___ in teaching children to read.",
+      "answer": "successful",
+      "hint": "成功"
+    },
+    {
+      "sentence": "He runs a ___ restaurant.",
+      "answer": "successful",
+      "hint": "红火的"
+    },
+    {
+      "sentence": "The treatment proved ___.",
+      "answer": "successful",
+      "hint": "有效"
+    },
+    {
+      "sentence": "They had a ___ year in business.",
+      "answer": "successful",
+      "hint": "成功的"
+    }
+  ],
+  "review": [
+    "复述端菜松口气的画面",
+    "be successful in doing",
+    "副词 successfully",
+    "与 effective 区别"
+  ],
+  "writeSample": "The project was highly {{w}}."
+}

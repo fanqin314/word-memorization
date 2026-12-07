@@ -1,0 +1,210 @@
+{
+  "word": "saw",
+  "ipaUK": "sɔː",
+  "ipaUS": "sɔː",
+  "pos": "n./v.",
+  "gloss": "锯 · 锯开",
+  "skin": {
+    "name": "锯 · 锯开",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "saw < 古英语 sagu（锯）",
+    "origin": "一排带齿的薄片",
+    "sense": "来回拉，把木头分开"
+  },
+  "scene": {
+    "main": "他一手按住木板，一手来回推那排细齿，木屑一片片往下掉——切硬东西靠这排牙",
+    "sub": "表「锯」过去式 sawed，表「看见」是 see 的过去式",
+    "template": "saw",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "saw",
+      "p": "/sɔː/",
+      "m": "锯；锯子"
+    },
+    {
+      "pos": "v.",
+      "w": "saw",
+      "p": "/sɔː/",
+      "m": "锯开"
+    },
+    {
+      "pos": "n.",
+      "w": "sawdust",
+      "p": "/ˈsɔːdʌst/",
+      "m": "锯末"
+    },
+    {
+      "pos": "n.",
+      "w": "tool",
+      "p": "/tuːl/",
+      "m": "工具"
+    },
+    {
+      "pos": "n.",
+      "w": "wood",
+      "p": "/wʊd/",
+      "m": "木头"
+    },
+    {
+      "pos": "v.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切"
+    },
+    {
+      "pos": "n.",
+      "w": "blade",
+      "p": "/bleɪd/",
+      "m": "刃；刀片"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a hand saw",
+      "meaning": "手锯"
+    },
+    {
+      "pattern": "saw through wood",
+      "meaning": "锯穿木头"
+    },
+    {
+      "pattern": "saw something in half",
+      "meaning": "把某物锯成两半"
+    },
+    {
+      "pattern": "a power saw",
+      "meaning": "电锯"
+    },
+    {
+      "pattern": "saw off a branch",
+      "meaning": "锯掉一根树枝"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He {{w}}ed the board in half.",
+      "cn": "他把木板锯成两半。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "I {{w}} her at the station yesterday.",
+      "cn": "我昨天在车站看见她了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} is too blunt to cut anything.",
+      "cn": "这锯太钝，什么都切不动。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They {{w}}ed off the dead branch.",
+      "cn": "他们把枯枝锯掉了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "saw 有两个身份",
+      "text": "「锯」和 see 的过去式。",
+      "wrong": "I saw the wood. 表锯",
+      "right": "I sawed the wood. 表锯"
+    },
+    {
+      "tip": "锯的过去式是 sawed",
+      "text": "不是 saw。",
+      "wrong": "He saw the wood.",
+      "right": "He sawed the wood."
+    },
+    {
+      "tip": "a saw 是名词",
+      "text": "要冠词。",
+      "wrong": "hand saw 直接连用",
+      "right": "a hand saw"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "saw",
+        "锯；锯开",
+        "saw the plank"
+      ],
+      [
+        "sawed",
+        "锯（过去式）",
+        "He sawed it in half."
+      ],
+      [
+        "cut",
+        "切；剪",
+        "cut the paper"
+      ],
+      [
+        "blade",
+        "刀刃",
+        "a sharp blade"
+      ],
+      [
+        "sawdust",
+        "锯末",
+        "sweep up the sawdust"
+      ]
+    ],
+    "chant": "see 的过去式是 saw，锯东西的过去式是 sawed。"
+  },
+  "fills": [
+    {
+      "sentence": "He ___ed the board in half.",
+      "answer": "saw",
+      "hint": "锯"
+    },
+    {
+      "sentence": "I ___ her at the station yesterday.",
+      "answer": "saw",
+      "hint": "看见"
+    },
+    {
+      "sentence": "The ___ is too blunt to cut anything.",
+      "answer": "saw",
+      "hint": "锯"
+    },
+    {
+      "sentence": "They ___ed off the dead branch.",
+      "answer": "saw",
+      "hint": "锯"
+    },
+    {
+      "sentence": "Pass me the ___ from the toolbox.",
+      "answer": "saw",
+      "hint": "锯子"
+    }
+  ],
+  "review": [
+    "复述锯木板的画面",
+    "saw 两个身份",
+    "过去式 sawed",
+    "与 cut 区别"
+  ],
+  "writeSample": "He {{w}}ed the board in half."
+}

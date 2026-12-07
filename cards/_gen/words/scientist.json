@@ -1,0 +1,210 @@
+{
+  "word": "scientist",
+  "ipaUK": "ˈsaɪəntɪst",
+  "ipaUS": "ˈsaɪəntɪst",
+  "pos": "n.",
+  "gloss": "科学家",
+  "skin": {
+    "name": "科学家",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "scientist < science（科学）+ -ist（人）",
+    "origin": "搞科学这门学问的人",
+    "sense": "做实验、找证据的那个"
+  },
+  "scene": {
+    "main": "她俯在显微镜上，旁边一排试管和绿植——靠做实验、找证据弄明白世界的人",
+    "sub": "science 是学问，scientist 是人",
+    "template": "scientist",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "scientist",
+      "p": "/ˈsaɪəntɪst/",
+      "m": "科学家"
+    },
+    {
+      "pos": "n.",
+      "w": "science",
+      "p": "/ˈsaɪəns/",
+      "m": "科学"
+    },
+    {
+      "pos": "adj.",
+      "w": "scientific",
+      "p": "/ˌsaɪənˈtɪfɪk/",
+      "m": "科学的"
+    },
+    {
+      "pos": "adv.",
+      "w": "scientifically",
+      "p": "/—/",
+      "m": "科学地"
+    },
+    {
+      "pos": "n.",
+      "w": "research",
+      "p": "/rɪˈsɜːtʃ/",
+      "m": "研究"
+    },
+    {
+      "pos": "n.",
+      "w": "experiment",
+      "p": "/ɪkˈsperɪmənt/",
+      "m": "实验"
+    },
+    {
+      "pos": "n.",
+      "w": "laboratory",
+      "p": "/ləˈbɒrətri/",
+      "m": "实验室"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a research scientist",
+      "meaning": "科研人员"
+    },
+    {
+      "pattern": "a leading scientist",
+      "meaning": "顶尖科学家"
+    },
+    {
+      "pattern": "an environmental scientist",
+      "meaning": "环境科学家"
+    },
+    {
+      "pattern": "a team of scientists",
+      "meaning": "科学家团队"
+    },
+    {
+      "pattern": "a young scientist",
+      "meaning": "年轻科学家"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} spent ten years on this problem.",
+      "cn": "这位科学家在这个问题上花了十年。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "{{w}}s still do not know why it happens.",
+      "cn": "科学家仍不知道为什么。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She wants to be a {{w}}.",
+      "cn": "她想当科学家。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} checked the result three times.",
+      "cn": "这位科学家核对了三次结果。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "scientist 是人",
+      "text": "science 是学问。",
+      "wrong": "scientist 指学问",
+      "right": "science 指学问"
+    },
+    {
+      "tip": "复数 scientists",
+      "text": "不是 scientistes。",
+      "wrong": "scientistes",
+      "right": "scientists"
+    },
+    {
+      "tip": "scientific 是形容词",
+      "text": "科学上的。",
+      "wrong": "scientist work",
+      "right": "scientific work"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "scientist",
+        "科学家",
+        "a young scientist"
+      ],
+      [
+        "science",
+        "科学",
+        "modern science"
+      ],
+      [
+        "scientific",
+        "科学的",
+        "scientific research"
+      ],
+      [
+        "researcher",
+        "研究者",
+        "a medical researcher"
+      ],
+      [
+        "experiment",
+        "实验",
+        "do an experiment"
+      ]
+    ],
+    "chant": "science 是学问，scientist 是人，scientific 是形容词。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ spent ten years on this problem.",
+      "answer": "scientist",
+      "hint": "科学家"
+    },
+    {
+      "sentence": "___s still do not know why it happens.",
+      "answer": "Scientist",
+      "hint": "科学家"
+    },
+    {
+      "sentence": "She wants to be a ___.",
+      "answer": "scientist",
+      "hint": "科学家"
+    },
+    {
+      "sentence": "The ___ checked the result three times.",
+      "answer": "scientist",
+      "hint": "科学家"
+    },
+    {
+      "sentence": "A team of ___s visited the lab.",
+      "answer": "scientist",
+      "hint": "科学家"
+    }
+  ],
+  "review": [
+    "复述显微镜前的画面",
+    "science / scientist",
+    "scientific 形容词",
+    "复数 scientists"
+  ],
+  "writeSample": "The {{w}} spent ten years on this problem."
+}

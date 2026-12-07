@@ -1,0 +1,210 @@
+{
+  "word": "shut",
+  "ipaUK": "ʃʌt",
+  "ipaUS": "ʃʌt",
+  "pos": "v./adj.",
+  "gloss": "关上 · 关闭的",
+  "skin": {
+    "name": "关闭",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "shut < 古英语 scyttan（闩上）",
+    "origin": "把门闩推过去卡住",
+    "sense": "关上、也指停业"
+  },
+  "scene": {
+    "main": "夜里她把窗扇往里一带，卡进框里，屋里的灯只照在桌上——关上，也带点不再开的意思",
+    "sub": "三态都是 shut，不是 shutted",
+    "template": "shut",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "shut",
+      "p": "/ʃʌt/",
+      "m": "关上"
+    },
+    {
+      "pos": "adj.",
+      "w": "shut",
+      "p": "/ʃʌt/",
+      "m": "关着的"
+    },
+    {
+      "pos": "n.",
+      "w": "shutdown",
+      "p": "/ˈʃʌtdaʊn/",
+      "m": "停工；关机"
+    },
+    {
+      "pos": "v.",
+      "w": "close",
+      "p": "/kləʊz/",
+      "m": "关闭"
+    },
+    {
+      "pos": "v.",
+      "w": "open",
+      "p": "/ˈəʊpən/",
+      "m": "打开"
+    },
+    {
+      "pos": "n.",
+      "w": "door",
+      "p": "/dɔː/",
+      "m": "门"
+    },
+    {
+      "pos": "n.",
+      "w": "window",
+      "p": "/ˈwɪndəʊ/",
+      "m": "窗户"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "shut the door",
+      "meaning": "关门"
+    },
+    {
+      "pattern": "shut your eyes",
+      "meaning": "闭上眼睛"
+    },
+    {
+      "pattern": "shut down a factory",
+      "meaning": "关闭工厂"
+    },
+    {
+      "pattern": "keep something shut",
+      "meaning": "让某物保持关闭"
+    },
+    {
+      "pattern": "shut up",
+      "meaning": "住嘴"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Please {{w}} the window, it is cold.",
+      "cn": "请把窗关上，冷。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The shop is {{w}} on Sundays.",
+      "cn": "这家店周日不营业。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They {{w}} down the old factory last year.",
+      "cn": "他们去年关掉了那家老厂。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She {{w}} her eyes and listened to the rain.",
+      "cn": "她闭上眼听雨。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "三态都是 shut",
+      "text": "不是 shutted。",
+      "wrong": "shutted",
+      "right": "shut"
+    },
+    {
+      "tip": "形容词也用 shut",
+      "text": "The shop is shut。",
+      "wrong": "The shop is shutted.",
+      "right": "The shop is shut."
+    },
+    {
+      "tip": "shut up 很不客气",
+      "text": "别随便对人说。",
+      "wrong": "shut up 是礼貌说法",
+      "right": "shut up 属粗鲁说法"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shut",
+        "关上",
+        "shut the door"
+      ],
+      [
+        "close",
+        "关闭",
+        "close the shop"
+      ],
+      [
+        "open",
+        "打开",
+        "open the box"
+      ],
+      [
+        "shutdown",
+        "停工",
+        "a factory shutdown"
+      ],
+      [
+        "lock",
+        "锁上",
+        "lock the door"
+      ]
+    ],
+    "chant": "shut-shut-shut，三态一个样，关门关店都能用。"
+  },
+  "fills": [
+    {
+      "sentence": "Please ___ the window, it is cold.",
+      "answer": "shut",
+      "hint": "关上"
+    },
+    {
+      "sentence": "The shop is ___ on Sundays.",
+      "answer": "shut",
+      "hint": "不营业"
+    },
+    {
+      "sentence": "They ___ down the old factory last year.",
+      "answer": "shut",
+      "hint": "关闭"
+    },
+    {
+      "sentence": "She ___ her eyes and listened to the rain.",
+      "answer": "shut",
+      "hint": "闭上"
+    },
+    {
+      "sentence": "Keep the gate ___ at night.",
+      "answer": "shut",
+      "hint": "关着"
+    }
+  ],
+  "review": [
+    "复述夜里关窗的画面",
+    "三态同形",
+    "形容词 shut",
+    "shut down 停业"
+  ],
+  "writeSample": "Please {{w}} the window, it is cold."
+}

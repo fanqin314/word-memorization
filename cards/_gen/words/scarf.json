@@ -1,0 +1,210 @@
+{
+  "word": "scarf",
+  "ipaUK": "skɑːf",
+  "ipaUS": "skɑːrf",
+  "pos": "n.",
+  "gloss": "围巾 · 头巾",
+  "skin": {
+    "name": "围巾",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "scarf < 古法语 escarpe（挂着的带子）",
+    "origin": "往脖子上一绕的那条",
+    "sense": "冷天围上就不透风"
+  },
+  "scene": {
+    "main": "雪地里她把橙红色的一圈布绕在脖子上，两头垂在胸前——冷天围上就不透风",
+    "sub": "复数是 scarves，scarfs 也能用",
+    "template": "scarf",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "scarf",
+      "p": "/skɑːf/",
+      "m": "围巾"
+    },
+    {
+      "pos": "n.",
+      "w": "hat",
+      "p": "/hæt/",
+      "m": "帽子"
+    },
+    {
+      "pos": "n.",
+      "w": "glove",
+      "p": "/ɡlʌv/",
+      "m": "手套"
+    },
+    {
+      "pos": "n.",
+      "w": "coat",
+      "p": "/kəʊt/",
+      "m": "外套"
+    },
+    {
+      "pos": "n.",
+      "w": "wool",
+      "p": "/wʊl/",
+      "m": "羊毛"
+    },
+    {
+      "pos": "v.",
+      "w": "wrap",
+      "p": "/ræp/",
+      "m": "裹；包"
+    },
+    {
+      "pos": "adj.",
+      "w": "warm",
+      "p": "/wɔːm/",
+      "m": "暖和的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "wear a scarf",
+      "meaning": "戴围巾"
+    },
+    {
+      "pattern": "a wool scarf",
+      "meaning": "羊毛围巾"
+    },
+    {
+      "pattern": "wrap a scarf around your neck",
+      "meaning": "在脖子上围围巾"
+    },
+    {
+      "pattern": "a silk scarf",
+      "meaning": "丝巾"
+    },
+    {
+      "pattern": "a long scarf",
+      "meaning": "长围巾"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put on a {{w}} before you go out.",
+      "cn": "出去前把围巾围上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She wrapped a red {{w}} around her neck.",
+      "cn": "她在脖子上围了条红围巾。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He lost his {{w}} on the bus.",
+      "cn": "他把围巾落在公交车上了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}s hung by the door.",
+      "cn": "门边挂着两条围巾。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数可用 scarves",
+      "text": "也可 scarfs，前者常见。",
+      "wrong": "scarfes",
+      "right": "scarves"
+    },
+    {
+      "tip": "围围巾用 wear 或 wrap",
+      "text": "不用 put。",
+      "wrong": "put a scarf",
+      "right": "wear a scarf"
+    },
+    {
+      "tip": "scarf 是围的",
+      "text": "不是穿的。",
+      "wrong": "scarf 当外套",
+      "right": "scarf 指围巾"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "scarf",
+        "围巾",
+        "a wool scarf"
+      ],
+      [
+        "hat",
+        "帽子",
+        "a warm hat"
+      ],
+      [
+        "glove",
+        "手套",
+        "a pair of gloves"
+      ],
+      [
+        "coat",
+        "外套",
+        "a winter coat"
+      ],
+      [
+        "wrap",
+        "裹",
+        "wrap the gift"
+      ]
+    ],
+    "chant": "帽子 hat，手套 glove，围巾 scarf，三条一起过冬。"
+  },
+  "fills": [
+    {
+      "sentence": "Put on a ___ before you go out.",
+      "answer": "scarf",
+      "hint": "围巾"
+    },
+    {
+      "sentence": "She wrapped a red ___ around her neck.",
+      "answer": "scarf",
+      "hint": "围巾"
+    },
+    {
+      "sentence": "He lost his ___ on the bus.",
+      "answer": "scarf",
+      "hint": "围巾"
+    },
+    {
+      "sentence": "Two ___s hung by the door.",
+      "answer": "scarf",
+      "hint": "围巾"
+    },
+    {
+      "sentence": "This ___ matches your coat.",
+      "answer": "scarf",
+      "hint": "围巾"
+    }
+  ],
+  "review": [
+    "复述雪地围巾的画面",
+    "复数 scarves",
+    "wear / wrap 搭配",
+    "与 hat / glove 并列"
+  ],
+  "writeSample": "She wrapped a red {{w}} around her neck."
+}

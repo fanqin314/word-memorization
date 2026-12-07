@@ -1,0 +1,210 @@
+{
+  "word": "success",
+  "ipaUK": "səkˈses",
+  "ipaUS": "səkˈses",
+  "pos": "n.",
+  "gloss": "成功 · 成功的人或事",
+  "skin": {
+    "name": "成功",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "success < 拉丁 successus（接着来的结果）",
+    "origin": "事情照着心愿走过去",
+    "sense": "做成了这件事、也指做成的人"
+  },
+  "scene": {
+    "main": "她把一摞书稳稳抱在怀里，身后是一座小小的桥——苦心做成那件事，也指做成的成果",
+    "sub": "泛指成功不可数，a success 指成功的人或事",
+    "template": "success",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "success",
+      "p": "/səkˈses/",
+      "m": "成功"
+    },
+    {
+      "pos": "v.",
+      "w": "succeed",
+      "p": "/səkˈsiːd/",
+      "m": "成功"
+    },
+    {
+      "pos": "adj.",
+      "w": "successful",
+      "p": "/səkˈsesfl/",
+      "m": "成功的"
+    },
+    {
+      "pos": "adv.",
+      "w": "successfully",
+      "p": "/səkˈsesfəli/",
+      "m": "成功地"
+    },
+    {
+      "pos": "n.",
+      "w": "failure",
+      "p": "/ˈfeɪljə/",
+      "m": "失败"
+    },
+    {
+      "pos": "n.",
+      "w": "achievement",
+      "p": "/əˈtʃiːvmənt/",
+      "m": "成就"
+    },
+    {
+      "pos": "n.",
+      "w": "effort",
+      "p": "/ˈefət/",
+      "m": "努力"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "achieve success",
+      "meaning": "取得成功"
+    },
+    {
+      "pattern": "a great success",
+      "meaning": "巨大的成功"
+    },
+    {
+      "pattern": "the key to success",
+      "meaning": "成功的关键"
+    },
+    {
+      "pattern": "success rate",
+      "meaning": "成功率"
+    },
+    {
+      "pattern": "without success",
+      "meaning": "没有成功"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The concert was a great {{w}}.",
+      "cn": "音乐会非常成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Hard work is the key to {{w}}.",
+      "cn": "努力是成功的关键。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "They tried again without {{w}}.",
+      "cn": "他们又试了一次，没成功。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} rate of the treatment is high.",
+      "cn": "这种治疗成功率很高。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "泛指成功不可数",
+      "text": "不说 a success 表泛指。",
+      "wrong": "a success in general",
+      "right": "success in general"
+    },
+    {
+      "tip": "a success 指人或事",
+      "text": "The play was a success。",
+      "wrong": "a success 只表成功本身",
+      "right": "The play was a success."
+    },
+    {
+      "tip": "key to success",
+      "text": "to 后用名词。",
+      "wrong": "key of success",
+      "right": "key to success"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "success",
+        "成功",
+        "achieve success"
+      ],
+      [
+        "succeed",
+        "成功（动词）",
+        "succeed in doing"
+      ],
+      [
+        "successful",
+        "成功的",
+        "a successful trial"
+      ],
+      [
+        "failure",
+        "失败",
+        "end in failure"
+      ],
+      [
+        "achievement",
+        "成就",
+        "a great achievement"
+      ]
+    ],
+    "chant": "做成这件事叫 success，做成的人也叫 a success。"
+  },
+  "fills": [
+    {
+      "sentence": "The concert was a great ___.",
+      "answer": "success",
+      "hint": "成功"
+    },
+    {
+      "sentence": "Hard work is the key to ___.",
+      "answer": "success",
+      "hint": "成功"
+    },
+    {
+      "sentence": "They tried again without ___.",
+      "answer": "success",
+      "hint": "成功"
+    },
+    {
+      "sentence": "The ___ rate of the treatment is high.",
+      "answer": "success",
+      "hint": "成功"
+    },
+    {
+      "sentence": "Her first book was a ___.",
+      "answer": "success",
+      "hint": "成功之作"
+    }
+  ],
+  "review": [
+    "复述抱书过桥的画面",
+    "不可数 / a success",
+    "key to success",
+    "与 failure 相对"
+  ],
+  "writeSample": "The concert was a great {{w}}."
+}

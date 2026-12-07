@@ -1,0 +1,210 @@
+{
+  "word": "shelf",
+  "ipaUK": "ʃelf",
+  "ipaUS": "ʃelf",
+  "pos": "n.",
+  "gloss": "搁板 · 架子 · 货架",
+  "skin": {
+    "name": "搁板 · 架子",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "shelf < 古英语 scylfe（横板）",
+    "origin": "钉在墙上那一条平木板",
+    "sense": "专摆东西的一层"
+  },
+  "scene": {
+    "main": "她踮脚伸手，把最上层那排罐子往里推一推——钉在墙上、专摆东西的那一条横板",
+    "sub": "复数是 shelves，f 变 v",
+    "template": "shelf",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "shelf",
+      "p": "/ʃelf/",
+      "m": "搁板"
+    },
+    {
+      "pos": "v.",
+      "w": "shelve",
+      "p": "/ʃelv/",
+      "m": "搁置；上架"
+    },
+    {
+      "pos": "n.",
+      "w": "shelving",
+      "p": "/ˈʃelvɪŋ/",
+      "m": "架子（总称）"
+    },
+    {
+      "pos": "n.",
+      "w": "bookcase",
+      "p": "/ˈbʊkkeɪs/",
+      "m": "书柜"
+    },
+    {
+      "pos": "n.",
+      "w": "cupboard",
+      "p": "/ˈkʌbəd/",
+      "m": "橱柜"
+    },
+    {
+      "pos": "n.",
+      "w": "rack",
+      "p": "/ræk/",
+      "m": "挂架"
+    },
+    {
+      "pos": "n.",
+      "w": "jar",
+      "p": "/dʒɑː/",
+      "m": "罐子"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "top shelf",
+      "meaning": "最上层搁板"
+    },
+    {
+      "pattern": "shelf space",
+      "meaning": "货架空间"
+    },
+    {
+      "pattern": "shelf life",
+      "meaning": "保质期"
+    },
+    {
+      "pattern": "continental shelf",
+      "meaning": "大陆架"
+    },
+    {
+      "pattern": "on the shelf",
+      "meaning": "在架子上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Put the jar back on the {{w}}.",
+      "cn": "把罐子放回架子上。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The top {{w}} is too high for children.",
+      "cn": "最上层架子对孩子来说太高。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Check the {{w}} life before you buy it.",
+      "cn": "买之前看看保质期。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}es of books stood against the wall.",
+      "cn": "靠墙立着两排书架。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数是 shelves",
+      "text": "f 变 v 再加 es。",
+      "wrong": "shelfs",
+      "right": "shelves"
+    },
+    {
+      "tip": "shelf life 是保质期",
+      "text": "不是「架子上的生活」。",
+      "wrong": "shelf life 表寿命",
+      "right": "shelf life 表保质期"
+    },
+    {
+      "tip": "在架上用 on",
+      "text": "on the shelf。",
+      "wrong": "in the shelf",
+      "right": "on the shelf"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shelf",
+        "搁板",
+        "the top shelf"
+      ],
+      [
+        "bookcase",
+        "书柜",
+        "a wooden bookcase"
+      ],
+      [
+        "cupboard",
+        "橱柜",
+        "in the cupboard"
+      ],
+      [
+        "rack",
+        "挂架",
+        "a shoe rack"
+      ],
+      [
+        "shelf life",
+        "保质期",
+        "a short shelf life"
+      ]
+    ],
+    "chant": "半块板是 shelf，两排就是 shelves，书柜叫 bookcase。"
+  },
+  "fills": [
+    {
+      "sentence": "Put the jar back on the ___.",
+      "answer": "shelf",
+      "hint": "架子"
+    },
+    {
+      "sentence": "The top ___ is too high for children.",
+      "answer": "shelf",
+      "hint": "架子"
+    },
+    {
+      "sentence": "Check the ___ life before you buy it.",
+      "answer": "shelf",
+      "hint": "保质期"
+    },
+    {
+      "sentence": "Two ___es of books stood against the wall.",
+      "answer": "shelf",
+      "hint": "书架"
+    },
+    {
+      "sentence": "There is no ___ space left in the kitchen.",
+      "answer": "shelf",
+      "hint": "架子"
+    }
+  ],
+  "review": [
+    "复述踮脚推罐子的画面",
+    "复数 shelves",
+    "shelf life",
+    "in / on 的区别"
+  ],
+  "writeSample": "Put the jar back on the {{w}}."
+}

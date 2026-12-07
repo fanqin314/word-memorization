@@ -1,0 +1,210 @@
+{
+  "word": "spelling",
+  "ipaUK": "ˈspelɪŋ",
+  "ipaUS": "ˈspelɪŋ",
+  "pos": "n.",
+  "gloss": "拼写 · 拼法",
+  "skin": {
+    "name": "拼写",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "spelling < spell（拼写）+ -ing",
+    "origin": "把字母一个个摆对",
+    "sense": "也指某个词怎么写"
+  },
+  "scene": {
+    "main": "妈妈指着桌上的卡片，男孩一个一个把字母念出来写在纸上——把词按字母顺序摆对",
+    "sub": "拼写能力不可数，某种拼法可数",
+    "template": "spelling",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "spelling",
+      "p": "/ˈspelɪŋ/",
+      "m": "拼写"
+    },
+    {
+      "pos": "v.",
+      "w": "spell",
+      "p": "/spel/",
+      "m": "拼写"
+    },
+    {
+      "pos": "v.",
+      "w": "misspell",
+      "p": "/ˌmɪsˈspel/",
+      "m": "拼错"
+    },
+    {
+      "pos": "n.",
+      "w": "misspelling",
+      "p": "/ˌmɪsˈspelɪŋ/",
+      "m": "拼写错误"
+    },
+    {
+      "pos": "n.",
+      "w": "letter",
+      "p": "/ˈletə/",
+      "m": "字母"
+    },
+    {
+      "pos": "n.",
+      "w": "word",
+      "p": "/wɜːd/",
+      "m": "单词"
+    },
+    {
+      "pos": "n.",
+      "w": "mistake",
+      "p": "/mɪˈsteɪk/",
+      "m": "错误"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "spelling mistake",
+      "meaning": "拼写错误"
+    },
+    {
+      "pattern": "check your spelling",
+      "meaning": "检查拼写"
+    },
+    {
+      "pattern": "correct spelling",
+      "meaning": "正确拼写"
+    },
+    {
+      "pattern": "spelling test",
+      "meaning": "拼写测验"
+    },
+    {
+      "pattern": "the spelling of a word",
+      "meaning": "一个词的拼法"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "There are three {{w}} mistakes here.",
+      "cn": "这里有三处拼写错误。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Check the {{w}} of every name.",
+      "cn": "每个名字的拼法都核对一下。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "We have a {{w}} test on Friday.",
+      "cn": "我们周五有拼写测验。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "His {{w}} has improved this term.",
+      "cn": "这学期他的拼写好了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "spelling mistake 不用 spell mistake",
+      "text": "名词形式。",
+      "wrong": "spell mistake",
+      "right": "spelling mistake"
+    },
+    {
+      "tip": "spell 是动词",
+      "text": "spelling 是名词。",
+      "wrong": "How do you spelling it?",
+      "right": "How do you spell it?"
+    },
+    {
+      "tip": "the spelling of",
+      "text": "of 不能省。",
+      "wrong": "the spelling a word",
+      "right": "the spelling of a word"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "spelling",
+        "拼写",
+        "a spelling mistake"
+      ],
+      [
+        "spell",
+        "拼写（动词）",
+        "spell your name"
+      ],
+      [
+        "pronunciation",
+        "发音",
+        "clear pronunciation"
+      ],
+      [
+        "letter",
+        "字母",
+        "the letter A"
+      ],
+      [
+        "misspelling",
+        "拼错",
+        "a common misspelling"
+      ]
+    ],
+    "chant": "动词 spell，名词 spelling，拼错是 misspell。"
+  },
+  "fills": [
+    {
+      "sentence": "There are three ___ mistakes here.",
+      "answer": "spelling",
+      "hint": "拼写"
+    },
+    {
+      "sentence": "Check the ___ of every name.",
+      "answer": "spelling",
+      "hint": "拼法"
+    },
+    {
+      "sentence": "We have a ___ test on Friday.",
+      "answer": "spelling",
+      "hint": "拼写"
+    },
+    {
+      "sentence": "His ___ has improved this term.",
+      "answer": "spelling",
+      "hint": "拼写"
+    },
+    {
+      "sentence": "How do you ___ your surname?",
+      "answer": "spell",
+      "hint": "拼"
+    }
+  ],
+  "review": [
+    "复述卡片拼字母的画面",
+    "动词 spell / 名词 spelling",
+    "check the spelling",
+    "misspell"
+  ],
+  "writeSample": "There are three {{w}} mistakes here."
+}

@@ -1,0 +1,210 @@
+{
+  "word": "straight",
+  "ipaUK": "streɪt",
+  "ipaUS": "streɪt",
+  "pos": "adj./adv.",
+  "gloss": "直的 · 径直 · 直率的",
+  "skin": {
+    "name": "直的 · 直接",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "straight < 古英语 streht（拉直）",
+    "origin": "把弯的拉直",
+    "sense": "也指说话直"
+  },
+  "scene": {
+    "main": "女孩一手按住尺子，笔尖贴着尺边一笔画到底，线不歪——不弯、不拐的那种",
+    "sub": "本身就是副词，不加 -ly",
+    "template": "straight",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "straight",
+      "p": "/streɪt/",
+      "m": "直的"
+    },
+    {
+      "pos": "adv.",
+      "w": "straight",
+      "p": "/streɪt/",
+      "m": "径直"
+    },
+    {
+      "pos": "v.",
+      "w": "straighten",
+      "p": "/ˈstreɪtn/",
+      "m": "弄直"
+    },
+    {
+      "pos": "adj.",
+      "w": "curved",
+      "p": "/kɜːvd/",
+      "m": "弯曲的"
+    },
+    {
+      "pos": "adj.",
+      "w": "direct",
+      "p": "/dəˈrekt/",
+      "m": "直接的"
+    },
+    {
+      "pos": "adj.",
+      "w": "honest",
+      "p": "/ˈɒnɪst/",
+      "m": "诚实的"
+    },
+    {
+      "pos": "n.",
+      "w": "line",
+      "p": "/laɪn/",
+      "m": "线"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a straight line",
+      "meaning": "直线"
+    },
+    {
+      "pattern": "go straight ahead",
+      "meaning": "一直往前走"
+    },
+    {
+      "pattern": "a straight answer",
+      "meaning": "直截了当的回答"
+    },
+    {
+      "pattern": "straight away",
+      "meaning": "立刻"
+    },
+    {
+      "pattern": "keep straight",
+      "meaning": "保持直"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Go {{w}} ahead for two blocks.",
+      "cn": "一直往前走两个街区。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Draw a {{w}} line from A to B.",
+      "cn": "从 A 到 B 画一条直线。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Give me a {{w}} answer, please.",
+      "cn": "请给我一个直接的答复。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He walked {{w}} home without stopping.",
+      "cn": "他一刻不停地直接走回家。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "straight 本身是副词",
+      "text": "不加 -ly。",
+      "wrong": "go straightly",
+      "right": "go straight"
+    },
+    {
+      "tip": "straight 与 strait",
+      "text": "strait 指海峡。",
+      "wrong": "the Strait of Dover 写成 straight",
+      "right": "strait"
+    },
+    {
+      "tip": "go straight ahead",
+      "text": "ahead 不省。",
+      "wrong": "go straight front",
+      "right": "go straight ahead"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "straight",
+        "直的",
+        "a straight line"
+      ],
+      [
+        "curved",
+        "弯的",
+        "a curved road"
+      ],
+      [
+        "direct",
+        "直接的",
+        "a direct flight"
+      ],
+      [
+        "honest",
+        "诚实的",
+        "an honest answer"
+      ],
+      [
+        "straighten",
+        "弄直",
+        "straighten your tie"
+      ]
+    ],
+    "chant": "直线 straight line，直说 straight answer，副词也是 straight。"
+  },
+  "fills": [
+    {
+      "sentence": "Go ___ ahead for two blocks.",
+      "answer": "straight",
+      "hint": "一直"
+    },
+    {
+      "sentence": "Draw a ___ line from A to B.",
+      "answer": "straight",
+      "hint": "直的"
+    },
+    {
+      "sentence": "Give me a ___ answer, please.",
+      "answer": "straight",
+      "hint": "直截了当的"
+    },
+    {
+      "sentence": "He walked ___ home without stopping.",
+      "answer": "straight",
+      "hint": "径直"
+    },
+    {
+      "sentence": "Sit up ___ and listen.",
+      "answer": "straight",
+      "hint": "直"
+    }
+  ],
+  "review": [
+    "复述用尺画直线的画面",
+    "副词不加 -ly",
+    "a straight answer",
+    "straighten 是动词"
+  ],
+  "writeSample": "Go {{w}} ahead for two blocks."
+}

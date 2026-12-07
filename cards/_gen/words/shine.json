@@ -1,0 +1,210 @@
+{
+  "word": "shine",
+  "ipaUK": "ʃaɪn",
+  "ipaUS": "ʃaɪn",
+  "pos": "v.",
+  "gloss": "发光 · 照耀 · 擦亮",
+  "skin": {
+    "name": "发光 · 照耀",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F0E2",
+      "paper2": "#DFD3B8",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231D19",
+      "deep": "#2A2118"
+    }
+  },
+  "root": {
+    "stem": "shine < 古英语 scinan（照）",
+    "origin": "光从东西上透出来",
+    "sense": "自己亮，也指擦亮"
+  },
+  "scene": {
+    "main": "猫在窗下那块光斑里摊平睡熟，木地板也亮了一层——光打上去又反射出来的亮",
+    "sub": "发光的过去式是 shone，擦亮是 shined",
+    "template": "shine",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "shine",
+      "p": "/ʃaɪn/",
+      "m": "发光；擦亮"
+    },
+    {
+      "pos": "adj.",
+      "w": "shiny",
+      "p": "/ˈʃaɪni/",
+      "m": "有光泽的"
+    },
+    {
+      "pos": "n.",
+      "w": "sunshine",
+      "p": "/ˈsʌnʃaɪn/",
+      "m": "阳光"
+    },
+    {
+      "pos": "n.",
+      "w": "light",
+      "p": "/laɪt/",
+      "m": "光"
+    },
+    {
+      "pos": "adj.",
+      "w": "bright",
+      "p": "/braɪt/",
+      "m": "明亮的"
+    },
+    {
+      "pos": "adj.",
+      "w": "dark",
+      "p": "/dɑːk/",
+      "m": "暗的"
+    },
+    {
+      "pos": "v.",
+      "w": "polish",
+      "p": "/ˈpɒlɪʃ/",
+      "m": "擦亮"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "shine brightly",
+      "meaning": "明亮地照耀"
+    },
+    {
+      "pattern": "shine a light on",
+      "meaning": "用灯照向"
+    },
+    {
+      "pattern": "shine your shoes",
+      "meaning": "擦亮鞋子"
+    },
+    {
+      "pattern": "a healthy shine",
+      "meaning": "健康的光泽"
+    },
+    {
+      "pattern": "the sun shines",
+      "meaning": "太阳照耀"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The sun is {{w}}ing through the window.",
+      "cn": "阳光正透过窗户照进来。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He {{w}}d his shoes before the interview.",
+      "cn": "面试前他把鞋擦亮了。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Her eyes {{w}}d with joy.",
+      "cn": "她眼里闪着喜悦。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The floor had a fresh {{w}} after cleaning.",
+      "cn": "打扫后地板泛着新亮。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "发光过去式 shone",
+      "text": "擦亮是 shined。",
+      "wrong": "The sun shined.",
+      "right": "The sun shone."
+    },
+    {
+      "tip": "shine 不及物也行",
+      "text": "The sun shines。",
+      "wrong": "The sun is shining 缺宾语",
+      "right": "The sun is shining. 对"
+    },
+    {
+      "tip": "shine 不是「晒」",
+      "text": "晒是 dry in the sun。",
+      "wrong": "shine clothes",
+      "right": "dry clothes in the sun"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shine",
+        "发光；擦亮",
+        "The sun shines."
+      ],
+      [
+        "shiny",
+        "有光泽的",
+        "shiny shoes"
+      ],
+      [
+        "sunshine",
+        "阳光",
+        "bright sunshine"
+      ],
+      [
+        "polish",
+        "打磨；擦亮",
+        "polish the silver"
+      ],
+      [
+        "bright",
+        "明亮的",
+        "a bright room"
+      ]
+    ],
+    "chant": "太阳 shone，皮鞋 shined，一个是自己亮，一个是擦亮。"
+  },
+  "fills": [
+    {
+      "sentence": "The sun is ___ing through the window.",
+      "answer": "shine",
+      "hint": "照耀"
+    },
+    {
+      "sentence": "He ___d his shoes before the interview.",
+      "answer": "shine",
+      "hint": "擦亮"
+    },
+    {
+      "sentence": "Her eyes ___d with joy.",
+      "answer": "shine",
+      "hint": "闪"
+    },
+    {
+      "sentence": "The floor had a fresh ___ after cleaning.",
+      "answer": "shine",
+      "hint": "光泽"
+    },
+    {
+      "sentence": "The sun ___ brightly all morning.",
+      "answer": "shone",
+      "hint": "照耀"
+    }
+  ],
+  "review": [
+    "复述猫在光斑里的画面",
+    "shone / shined 分工",
+    "shine a light on",
+    "sunshine 是名词"
+  ],
+  "writeSample": "The sun is {{w}}ing through the window."
+}

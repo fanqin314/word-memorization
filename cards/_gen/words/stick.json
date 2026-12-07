@@ -1,0 +1,210 @@
+{
+  "word": "stick",
+  "ipaUK": "stɪk",
+  "ipaUS": "stɪk",
+  "pos": "n./v.",
+  "gloss": "棍子 · 粘住 · 坚持",
+  "skin": {
+    "name": "棍子 · 粘住",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F5F1E5",
+      "paper2": "#DFD8C1",
+      "accent": "#4E6A62",
+      "accentSoft": "#DEE7E1",
+      "c2": "#7A4A3A",
+      "c2Soft": "#EBDCD2",
+      "c3": "#A8793C",
+      "c3Soft": "#EFE4CB",
+      "ink": "#1C1A17",
+      "deep": "#24211D"
+    }
+  },
+  "root": {
+    "stem": "stick < 古英语 sticca（枝条）",
+    "origin": "从树上折下来那一根",
+    "sense": "后来也指粘住"
+  },
+  "scene": {
+    "main": "人在草地上把一根树枝甩出去，狗扑着追，尾巴一甩一甩——从树上折下来的那根细长木头",
+    "sub": "三态是 stick-stuck-stuck",
+    "template": "stick",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stick",
+      "p": "/stɪk/",
+      "m": "棍子"
+    },
+    {
+      "pos": "v.",
+      "w": "stick",
+      "p": "/stɪk/",
+      "m": "粘住；插入"
+    },
+    {
+      "pos": "adj.",
+      "w": "sticky",
+      "p": "/ˈstɪki/",
+      "m": "黏的"
+    },
+    {
+      "pos": "n.",
+      "w": "sticker",
+      "p": "/ˈstɪkə/",
+      "m": "贴纸"
+    },
+    {
+      "pos": "n.",
+      "w": "branch",
+      "p": "/brɑːntʃ/",
+      "m": "树枝"
+    },
+    {
+      "pos": "v.",
+      "w": "glue",
+      "p": "/ɡluː/",
+      "m": "粘"
+    },
+    {
+      "pos": "n.",
+      "w": "cane",
+      "p": "/keɪn/",
+      "m": "手杖"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "walking stick",
+      "meaning": "手杖"
+    },
+    {
+      "pattern": "stick to a plan",
+      "meaning": "坚持计划"
+    },
+    {
+      "pattern": "stick a picture on",
+      "meaning": "把图片贴在…上"
+    },
+    {
+      "pattern": "stick together",
+      "meaning": "团结一致"
+    },
+    {
+      "pattern": "a wooden stick",
+      "meaning": "一根木棍"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The dog ran after the {{w}}.",
+      "cn": "狗追着那根棍子跑。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You should {{w}} to your plan and never give up.",
+      "cn": "坚持你的计划，别放弃。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "He {{w}} a note on the door.",
+      "cn": "他在门上贴了张便条。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The pages have {{w}} together.",
+      "cn": "书页粘在一起了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "三态 stick-stuck-stuck",
+      "text": "不是 sticked。",
+      "wrong": "sticked",
+      "right": "stuck"
+    },
+    {
+      "tip": "stick to 是坚持",
+      "text": "不是粘到。",
+      "wrong": "stick to a plan 表粘住",
+      "right": "stick to a plan 表坚持"
+    },
+    {
+      "tip": "手杖是 walking stick",
+      "text": "不是 stick 单独。",
+      "wrong": "a stick for walking 也通",
+      "right": "walking stick"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stick",
+        "棍子；粘",
+        "a wooden stick"
+      ],
+      [
+        "sticky",
+        "黏的",
+        "sticky fingers"
+      ],
+      [
+        "glue",
+        "胶水；粘",
+        "glue the pieces"
+      ],
+      [
+        "branch",
+        "树枝",
+        "a thin branch"
+      ],
+      [
+        "cane",
+        "手杖",
+        "walk with a cane"
+      ]
+    ],
+    "chant": "棍子是 stick，粘住也是 stick，黏手就是 sticky。"
+  },
+  "fills": [
+    {
+      "sentence": "The dog ran after the ___.",
+      "answer": "stick",
+      "hint": "棍子"
+    },
+    {
+      "sentence": "___ to your plan and do not give up.",
+      "answer": "Stick",
+      "hint": "坚持"
+    },
+    {
+      "sentence": "He ___ a note on the door.",
+      "answer": "stuck",
+      "hint": "贴"
+    },
+    {
+      "sentence": "The pages have ___ together.",
+      "answer": "stuck",
+      "hint": "粘"
+    },
+    {
+      "sentence": "She cut a ___ from the tree.",
+      "answer": "stick",
+      "hint": "枝条"
+    }
+  ],
+  "review": [
+    "复述扔棍子给狗的画面",
+    "三态 stuck",
+    "stick to 坚持",
+    "sticky 形容词"
+  ],
+  "writeSample": "The dog ran after the {{w}}."
+}

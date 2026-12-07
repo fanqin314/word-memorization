@@ -1,0 +1,210 @@
+{
+  "word": "shy",
+  "ipaUK": "ʃaɪ",
+  "ipaUS": "ʃaɪ",
+  "pos": "adj.",
+  "gloss": "害羞的 · 腼腆的",
+  "skin": {
+    "name": "害羞的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "shy < 古英语 sceoh（怕生）",
+    "origin": "见了人先躲",
+    "sense": "不敢往前站"
+  },
+  "scene": {
+    "main": "小女孩整个人躲在妈妈外套后面，只探出半张脸——见人不自在，往后缩的那种",
+    "sub": "shy away from 是回避，不是害羞",
+    "template": "shy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "shy",
+      "p": "/ʃaɪ/",
+      "m": "害羞的"
+    },
+    {
+      "pos": "adv.",
+      "w": "shyly",
+      "p": "/ˈʃaɪli/",
+      "m": "害羞地"
+    },
+    {
+      "pos": "n.",
+      "w": "shyness",
+      "p": "/ˈʃaɪnəs/",
+      "m": "羞怯"
+    },
+    {
+      "pos": "adj.",
+      "w": "bashful",
+      "p": "/ˈbæʃfl/",
+      "m": "羞怯的"
+    },
+    {
+      "pos": "adj.",
+      "w": "outgoing",
+      "p": "/ˈaʊtɡəʊɪŋ/",
+      "m": "外向的"
+    },
+    {
+      "pos": "adj.",
+      "w": "confident",
+      "p": "/ˈkɒnfɪdənt/",
+      "m": "自信的"
+    },
+    {
+      "pos": "adj.",
+      "w": "nervous",
+      "p": "/ˈnɜːvəs/",
+      "m": "紧张的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "feel shy",
+      "meaning": "感到害羞"
+    },
+    {
+      "pattern": "painfully shy",
+      "meaning": "极其腼腆"
+    },
+    {
+      "pattern": "shy away from",
+      "meaning": "回避"
+    },
+    {
+      "pattern": "a shy smile",
+      "meaning": "羞怯的一笑"
+    },
+    {
+      "pattern": "too shy to speak",
+      "meaning": "害羞得不敢说话"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She is too {{w}} to ask questions.",
+      "cn": "她害羞得不敢提问。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He gave me a {{w}} smile and looked away.",
+      "cn": "他羞怯地笑了笑，把目光移开。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Do not {{w}} away from hard questions.",
+      "cn": "别回避难问题。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "As a child he was rather {{w}}.",
+      "cn": "他小时候相当腼腆。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "shy 是形容词",
+      "text": "不能说 He shys。",
+      "wrong": "He shys in class.",
+      "right": "He is shy in class."
+    },
+    {
+      "tip": "shy away from 接动名词",
+      "text": "from asking。",
+      "wrong": "shy away to ask",
+      "right": "shy away from asking"
+    },
+    {
+      "tip": "比较级 shyer",
+      "text": "也可 shier。",
+      "wrong": "more shy",
+      "right": "shyer"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "shy",
+        "害羞的",
+        "a shy girl"
+      ],
+      [
+        "nervous",
+        "紧张的",
+        "nervous before a test"
+      ],
+      [
+        "outgoing",
+        "外向的",
+        "an outgoing person"
+      ],
+      [
+        "bashful",
+        "羞怯的",
+        "a bashful smile"
+      ],
+      [
+        "quiet",
+        "安静的",
+        "a quiet boy"
+      ]
+    ],
+    "chant": "害羞 shy，紧张 nervous，外向 outgoing，三个反着记。"
+  },
+  "fills": [
+    {
+      "sentence": "She is too ___ to ask questions.",
+      "answer": "shy",
+      "hint": "害羞"
+    },
+    {
+      "sentence": "He gave me a ___ smile and looked away.",
+      "answer": "shy",
+      "hint": "羞怯的"
+    },
+    {
+      "sentence": "Do not ___ away from hard questions.",
+      "answer": "shy",
+      "hint": "回避"
+    },
+    {
+      "sentence": "As a child he was rather ___.",
+      "answer": "shy",
+      "hint": "腼腆"
+    },
+    {
+      "sentence": "The ___ boy hid behind his mother.",
+      "answer": "shy",
+      "hint": "害羞的"
+    }
+  ],
+  "review": [
+    "复述躲在外套后的画面",
+    "shy 是形容词",
+    "shy away from",
+    "与 outgoing 相对"
+  ],
+  "writeSample": "She is too {{w}} to ask questions."
+}

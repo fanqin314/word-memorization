@@ -1,0 +1,210 @@
+{
+  "word": "taste",
+  "ipaUK": "teɪst",
+  "ipaUS": "teɪst",
+  "pos": "n./v.",
+  "gloss": "味道 · 品尝 · 品味",
+  "skin": {
+    "name": "味道 · 品尝",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "taste < 古法语 taster（尝）",
+    "origin": "用舌头试一下",
+    "sense": "味道和品味都是它"
+  },
+  "scene": {
+    "main": "男孩舀一勺汤送进嘴里，眼睛闭起来慢慢咽下去，嘴角还翘着——舌头尝出来的味道",
+    "sub": "taste 后接形容词，不接副词",
+    "template": "taste",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "taste",
+      "p": "/teɪst/",
+      "m": "味道；品味"
+    },
+    {
+      "pos": "v.",
+      "w": "taste",
+      "p": "/teɪst/",
+      "m": "品尝；尝起来"
+    },
+    {
+      "pos": "adj.",
+      "w": "tasty",
+      "p": "/ˈteɪsti/",
+      "m": "好吃的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tasteless",
+      "p": "/ˈteɪstləs/",
+      "m": "无味的"
+    },
+    {
+      "pos": "adj.",
+      "w": "tasteful",
+      "p": "/ˈteɪstfl/",
+      "m": "有品味的"
+    },
+    {
+      "pos": "n.",
+      "w": "flavour",
+      "p": "/ˈfleɪvə/",
+      "m": "口味"
+    },
+    {
+      "pos": "n.",
+      "w": "smell",
+      "p": "/smel/",
+      "m": "气味"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "taste delicious",
+      "meaning": "尝起来很美味"
+    },
+    {
+      "pattern": "a bitter taste",
+      "meaning": "苦味"
+    },
+    {
+      "pattern": "a taste for",
+      "meaning": "对…的喜好"
+    },
+    {
+      "pattern": "good taste",
+      "meaning": "好品味"
+    },
+    {
+      "pattern": "taste of",
+      "meaning": "尝起来有…味"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This soup {{w}}s a bit salty.",
+      "cn": "这汤尝起来有点咸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It has a strong {{w}} of garlic.",
+      "cn": "它有很重的大蒜味。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "She has good {{w}} in music.",
+      "cn": "她音乐品味不错。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Would you like to {{w}} the cake?",
+      "cn": "你想尝尝这蛋糕吗？"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "taste 后接形容词",
+      "text": "It tastes good。",
+      "wrong": "It tastes well.",
+      "right": "It tastes good."
+    },
+    {
+      "tip": "a taste for 表喜好",
+      "text": "不是「一点味道」。",
+      "wrong": "a taste for music 表味道",
+      "right": "a taste for music 表喜好"
+    },
+    {
+      "tip": "taste 是感官动词",
+      "text": "不用进行时表味道。",
+      "wrong": "It is tasting good.",
+      "right": "It tastes good."
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "taste",
+        "味道；品尝",
+        "taste good"
+      ],
+      [
+        "flavour",
+        "口味",
+        "vanilla flavour"
+      ],
+      [
+        "smell",
+        "气味",
+        "a strange smell"
+      ],
+      [
+        "tasty",
+        "好吃的",
+        "a tasty dish"
+      ],
+      [
+        "tasteful",
+        "有品味的",
+        "tasteful decoration"
+      ]
+    ],
+    "chant": "尝起来用 taste，好吃是 tasty，品味也是 taste。"
+  },
+  "fills": [
+    {
+      "sentence": "This soup ___s a bit salty.",
+      "answer": "taste",
+      "hint": "尝起来"
+    },
+    {
+      "sentence": "It has a strong ___ of garlic.",
+      "answer": "taste",
+      "hint": "味道"
+    },
+    {
+      "sentence": "She has good ___ in music.",
+      "answer": "taste",
+      "hint": "品味"
+    },
+    {
+      "sentence": "Would you like to ___ the cake?",
+      "answer": "taste",
+      "hint": "尝"
+    },
+    {
+      "sentence": "The milk ___s sour.",
+      "answer": "taste",
+      "hint": "尝起来"
+    }
+  ],
+  "review": [
+    "复述闭眼喝汤的画面",
+    "taste + 形容词",
+    "a taste for",
+    "tasty 形容词"
+  ],
+  "writeSample": "This soup {{w}}s a bit salty."
+}

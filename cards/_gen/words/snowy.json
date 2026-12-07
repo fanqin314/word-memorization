@@ -1,0 +1,210 @@
+{
+  "word": "snowy",
+  "ipaUK": "ˈsnəʊi",
+  "ipaUS": "ˈsnoʊi",
+  "pos": "adj.",
+  "gloss": "下雪的 · 被雪覆盖的",
+  "skin": {
+    "name": "下雪的 · 多雪的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F6F1E4",
+      "paper2": "#E2D6BE",
+      "accent": "#7A4A3A",
+      "accentSoft": "#EBDCD2",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#231C18",
+      "deep": "#2B211B"
+    }
+  },
+  "root": {
+    "stem": "snowy < snow（雪）+ -y（多…的）",
+    "origin": "雪下得多的那种天气",
+    "sense": "地上也白了一层"
+  },
+  "scene": {
+    "main": "孩子仰着脸站在雪里，雪花一片片压在帽子上，远处屋顶全白——天上一直往下落雪",
+    "sub": "既指下雪的天气，也指被雪盖住的",
+    "template": "snowy",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "snowy",
+      "p": "/ˈsnəʊi/",
+      "m": "多雪的"
+    },
+    {
+      "pos": "n.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "雪"
+    },
+    {
+      "pos": "v.",
+      "w": "snow",
+      "p": "/snəʊ/",
+      "m": "下雪"
+    },
+    {
+      "pos": "n.",
+      "w": "snowfall",
+      "p": "/ˈsnəʊfɔːl/",
+      "m": "降雪量"
+    },
+    {
+      "pos": "n.",
+      "w": "snowman",
+      "p": "/ˈsnəʊmæn/",
+      "m": "雪人"
+    },
+    {
+      "pos": "n.",
+      "w": "winter",
+      "p": "/ˈwɪntə/",
+      "m": "冬天"
+    },
+    {
+      "pos": "adj.",
+      "w": "rainy",
+      "p": "/ˈreɪni/",
+      "m": "下雨的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "snowy weather",
+      "meaning": "下雪的天气"
+    },
+    {
+      "pattern": "snowy mountains",
+      "meaning": "白雪覆盖的群山"
+    },
+    {
+      "pattern": "snowy winter",
+      "meaning": "多雪的冬季"
+    },
+    {
+      "pattern": "a snowy morning",
+      "meaning": "一个下雪的早晨"
+    },
+    {
+      "pattern": "snowy roof",
+      "meaning": "积雪的屋顶"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "It was a cold {{w}} morning.",
+      "cn": "那是个寒冷的下雪早晨。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "They climbed the {{w}} mountains in July.",
+      "cn": "他们七月爬了雪山。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}} winter kept us indoors.",
+      "cn": "多雪的冬天把我们困在屋里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The {{w}} road made driving dangerous.",
+      "cn": "积雪的路让开车很危险。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "snowy 是形容词",
+      "text": "snow 是名词。",
+      "wrong": "a snow day 已含形",
+      "right": "snowy day"
+    },
+    {
+      "tip": "snowy 不只表天气",
+      "text": "也指被雪盖住。",
+      "wrong": "snowy road 表下雪",
+      "right": "snowy road 表积雪"
+    },
+    {
+      "tip": "比较级 snowier",
+      "text": "不是 more snowy。",
+      "wrong": "more snowy",
+      "right": "snowier"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "snowy",
+        "多雪的",
+        "a snowy winter"
+      ],
+      [
+        "snow",
+        "雪",
+        "heavy snow"
+      ],
+      [
+        "rainy",
+        "下雨的",
+        "a rainy day"
+      ],
+      [
+        "windy",
+        "刮风的",
+        "a windy night"
+      ],
+      [
+        "icy",
+        "结冰的",
+        "an icy road"
+      ]
+    ],
+    "chant": "下雪是 snow，多雪是 snowy，结冰是 icy。"
+  },
+  "fills": [
+    {
+      "sentence": "It was a cold ___ morning.",
+      "answer": "snowy",
+      "hint": "下雪的"
+    },
+    {
+      "sentence": "They climbed the ___ mountains in July.",
+      "answer": "snowy",
+      "hint": "积雪的"
+    },
+    {
+      "sentence": "The ___ winter kept us indoors.",
+      "answer": "snowy",
+      "hint": "多雪的"
+    },
+    {
+      "sentence": "The ___ road made driving dangerous.",
+      "answer": "snowy",
+      "hint": "积雪的"
+    },
+    {
+      "sentence": "We had a ___ week last January.",
+      "answer": "snowy",
+      "hint": "下雪的"
+    }
+  ],
+  "review": [
+    "复述站雪里仰脸的画面",
+    "snow / snowy 词性",
+    "既指天气也指积雪",
+    "比较级 snowier"
+  ],
+  "writeSample": "They climbed the {{w}} mountains in July."
+}

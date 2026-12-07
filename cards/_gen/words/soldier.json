@@ -1,0 +1,210 @@
+{
+  "word": "soldier",
+  "ipaUK": "ˈsəʊldʒə",
+  "ipaUS": "ˈsoʊldʒɚ",
+  "pos": "n.",
+  "gloss": "士兵 · 军人",
+  "skin": {
+    "name": "士兵",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "soldier < 拉丁 solidus（金币）",
+    "origin": "领饷打仗的那个人",
+    "sense": "在军队里当兵"
+  },
+  "scene": {
+    "main": "他穿一身迷彩服，肩上扛着沙袋，从积水里一步步趟过去——军队里当兵的那种人",
+    "sub": "多指陆军的兵，水手飞行员另有说法",
+    "template": "soldier",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "soldier",
+      "p": "/ˈsəʊldʒə/",
+      "m": "士兵"
+    },
+    {
+      "pos": "n.",
+      "w": "army",
+      "p": "/ˈɑːmi/",
+      "m": "军队"
+    },
+    {
+      "pos": "n.",
+      "w": "officer",
+      "p": "/ˈɒfɪsə/",
+      "m": "军官"
+    },
+    {
+      "pos": "n.",
+      "w": "uniform",
+      "p": "/ˈjuːnɪfɔːm/",
+      "m": "制服"
+    },
+    {
+      "pos": "n.",
+      "w": "battle",
+      "p": "/ˈbætl/",
+      "m": "战斗"
+    },
+    {
+      "pos": "v.",
+      "w": "serve",
+      "p": "/sɜːv/",
+      "m": "服役"
+    },
+    {
+      "pos": "n.",
+      "w": "war",
+      "p": "/wɔː/",
+      "m": "战争"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "serve as a soldier",
+      "meaning": "当兵服役"
+    },
+    {
+      "pattern": "professional soldier",
+      "meaning": "职业军人"
+    },
+    {
+      "pattern": "train soldiers",
+      "meaning": "训练士兵"
+    },
+    {
+      "pattern": "a wounded soldier",
+      "meaning": "受伤的士兵"
+    },
+    {
+      "pattern": "a foot soldier",
+      "meaning": "步兵"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "He became a {{w}} at eighteen.",
+      "cn": "他十八岁当了兵。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Two {{w}}s stood at the gate.",
+      "cn": "门口站着两名士兵。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}}s carried food to the village.",
+      "cn": "士兵们把食物送到村里。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} never talked about the war.",
+      "cn": "那位老兵从不谈那场战争。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "soldier 多指陆军",
+      "text": "水手是 sailor。",
+      "wrong": "soldier 泛指所有军人",
+      "right": "sailor 才指水手"
+    },
+    {
+      "tip": "复数 soldiers",
+      "text": "不是 soldieres。",
+      "wrong": "soldieres",
+      "right": "soldiers"
+    },
+    {
+      "tip": "officer 是军官",
+      "text": "不是兵。",
+      "wrong": "officer 就是士兵",
+      "right": "officer 指军官"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "soldier",
+        "士兵",
+        "a young soldier"
+      ],
+      [
+        "officer",
+        "军官",
+        "an army officer"
+      ],
+      [
+        "sailor",
+        "水手",
+        "a navy sailor"
+      ],
+      [
+        "pilot",
+        "飞行员",
+        "a fighter pilot"
+      ],
+      [
+        "guard",
+        "卫兵",
+        "a security guard"
+      ]
+    ],
+    "chant": "soldier 兵，officer 官，sailor 水手，pilot 飞行员。"
+  },
+  "fills": [
+    {
+      "sentence": "He became a ___ at eighteen.",
+      "answer": "soldier",
+      "hint": "士兵"
+    },
+    {
+      "sentence": "Two ___s stood at the gate.",
+      "answer": "soldier",
+      "hint": "士兵"
+    },
+    {
+      "sentence": "The ___s carried food to the village.",
+      "answer": "soldier",
+      "hint": "士兵"
+    },
+    {
+      "sentence": "The old ___ never talked about the war.",
+      "answer": "soldier",
+      "hint": "老兵"
+    },
+    {
+      "sentence": "A ___ must follow orders.",
+      "answer": "soldier",
+      "hint": "士兵"
+    }
+  ],
+  "review": [
+    "复述扛沙袋的画面",
+    "soldier 与 officer",
+    "复数 soldiers",
+    "与水手飞行员区分"
+  ],
+  "writeSample": "Two {{w}}s stood at the gate."
+}

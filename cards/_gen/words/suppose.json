@@ -1,0 +1,210 @@
+{
+  "word": "suppose",
+  "ipaUK": "səˈpəʊz",
+  "ipaUS": "səˈpoʊz",
+  "pos": "v.",
+  "gloss": "认为 · 推测 · 假设",
+  "skin": {
+    "name": "认为 · 假设",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "suppose < 拉丁 supponere（放在下面）",
+    "origin": "先摆在底下当假设",
+    "sense": "猜、假定都用它"
+  },
+  "scene": {
+    "main": "她穿着外套站在大窗前，望着外面雨雾中的山，一只手扶着窗框——心里猜着，但没把握",
+    "sub": "be supposed to 是「本该」",
+    "template": "suppose",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "v.",
+      "w": "suppose",
+      "p": "/səˈpəʊz/",
+      "m": "认为；假设"
+    },
+    {
+      "pos": "n.",
+      "w": "supposition",
+      "p": "/ˌsʌpəˈzɪʃn/",
+      "m": "推测"
+    },
+    {
+      "pos": "adj.",
+      "w": "supposed",
+      "p": "/səˈpəʊzd/",
+      "m": "所谓的；本该的"
+    },
+    {
+      "pos": "adv.",
+      "w": "supposedly",
+      "p": "/səˈpəʊzɪdli/",
+      "m": "据称"
+    },
+    {
+      "pos": "v.",
+      "w": "assume",
+      "p": "/əˈsjuːm/",
+      "m": "假定"
+    },
+    {
+      "pos": "v.",
+      "w": "guess",
+      "p": "/ɡes/",
+      "m": "猜"
+    },
+    {
+      "pos": "v.",
+      "w": "believe",
+      "p": "/bɪˈliːv/",
+      "m": "相信"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "I suppose so",
+      "meaning": "我想是吧"
+    },
+    {
+      "pattern": "suppose that",
+      "meaning": "假设；认为"
+    },
+    {
+      "pattern": "be supposed to do",
+      "meaning": "应该做；按安排做"
+    },
+    {
+      "pattern": "suppose for a moment",
+      "meaning": "且假定"
+    },
+    {
+      "pattern": "it is supposed to be",
+      "meaning": "据说应该是"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "I {{w}} you are right.",
+      "cn": "我想你是对的。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "You are {{w}} to be at school by eight.",
+      "cn": "你应该八点前到校。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} you had one more day, what would you do?",
+      "cn": "假设再多一天，你会做什么？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He was {{w}}ly a doctor.",
+      "cn": "据说他是医生。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "be supposed to 表本该",
+      "text": "不是「被假设」。",
+      "wrong": "He is supposed to go. 表猜测",
+      "right": "He is supposed to go. 表该去"
+    },
+    {
+      "tip": "suppose 不加 to do",
+      "text": "I suppose you are right。",
+      "wrong": "I suppose you to be right",
+      "right": "I suppose you are right"
+    },
+    {
+      "tip": "I suppose so",
+      "text": "不用 I suppose it。",
+      "wrong": "I suppose yes",
+      "right": "I suppose so"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "suppose",
+        "推测；假设",
+        "I suppose so"
+      ],
+      [
+        "assume",
+        "假定（不问真假）",
+        "assume it is true"
+      ],
+      [
+        "guess",
+        "猜",
+        "guess the answer"
+      ],
+      [
+        "believe",
+        "相信",
+        "I believe you"
+      ],
+      [
+        "expect",
+        "预料",
+        "expect rain"
+      ]
+    ],
+    "chant": "猜一猜用 suppose，本该做 be supposed to。"
+  },
+  "fills": [
+    {
+      "sentence": "I ___ you are right.",
+      "answer": "suppose",
+      "hint": "想"
+    },
+    {
+      "sentence": "You are ___ to be at school by eight.",
+      "answer": "supposed",
+      "hint": "本该"
+    },
+    {
+      "sentence": "___ you had one more day, what would you do?",
+      "answer": "Suppose",
+      "hint": "假设"
+    },
+    {
+      "sentence": "He was ___ly a doctor.",
+      "answer": "suppose",
+      "hint": "据称"
+    },
+    {
+      "sentence": "I ___ so, but I am not sure.",
+      "answer": "suppose",
+      "hint": "认为"
+    }
+  ],
+  "review": [
+    "复述窗前望山的画面",
+    "be supposed to",
+    "I suppose so",
+    "与 assume 区别"
+  ],
+  "writeSample": "I {{w}} you are right."
+}

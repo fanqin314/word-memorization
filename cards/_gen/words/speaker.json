@@ -1,0 +1,210 @@
+{
+  "word": "speaker",
+  "ipaUK": "ˈspiːkə",
+  "ipaUS": "ˈspiːkər",
+  "pos": "n.",
+  "gloss": "演讲者 · 说话者 · 扬声器",
+  "skin": {
+    "name": "演讲者 · 扬声器",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "speaker < speak（说）+ -er（人/物）",
+    "origin": "当场开口的那位",
+    "sense": "也指出声的箱子"
+  },
+  "scene": {
+    "main": "她站在讲台后头，一手扶住麦克风，台下所有人的脸都朝着她——当场讲话的那个人",
+    "sub": "native speaker 是母语者",
+    "template": "speaker",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "speaker",
+      "p": "/ˈspiːkə/",
+      "m": "演讲者；扬声器"
+    },
+    {
+      "pos": "v.",
+      "w": "speak",
+      "p": "/spiːk/",
+      "m": "说"
+    },
+    {
+      "pos": "n.",
+      "w": "speech",
+      "p": "/spiːtʃ/",
+      "m": "演讲"
+    },
+    {
+      "pos": "adj.",
+      "w": "spoken",
+      "p": "/ˈspəʊkən/",
+      "m": "口头的"
+    },
+    {
+      "pos": "n.",
+      "w": "audience",
+      "p": "/ˈɔːdiəns/",
+      "m": "听众"
+    },
+    {
+      "pos": "n.",
+      "w": "microphone",
+      "p": "/ˈmaɪkrəfəʊn/",
+      "m": "麦克风"
+    },
+    {
+      "pos": "n.",
+      "w": "lecture",
+      "p": "/ˈlektʃə/",
+      "m": "讲座"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "guest speaker",
+      "meaning": "特邀演讲者"
+    },
+    {
+      "pattern": "native speaker",
+      "meaning": "母语使用者"
+    },
+    {
+      "pattern": "fluent speaker",
+      "meaning": "说话流利的人"
+    },
+    {
+      "pattern": "wireless speaker",
+      "meaning": "无线音箱"
+    },
+    {
+      "pattern": "the main speaker",
+      "meaning": "主讲人"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} talked for an hour.",
+      "cn": "演讲者讲了一小时。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She is a native {{w}} of English.",
+      "cn": "她是英语母语者。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "The {{w}}s arrived before the guests.",
+      "cn": "音箱在客人到之前就送来了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Every {{w}} got five minutes.",
+      "cn": "每位发言人有五分钟。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "speaker 是人也是物",
+      "text": "音箱也叫 speaker。",
+      "wrong": "speaker 只指人",
+      "right": "a wireless speaker 是音箱"
+    },
+    {
+      "tip": "母语者用 native speaker",
+      "text": "不用 mother speaker。",
+      "wrong": "mother speaker",
+      "right": "native speaker"
+    },
+    {
+      "tip": "复数 speakers",
+      "text": "不是 speakeres。",
+      "wrong": "speakeres",
+      "right": "speakers"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "speaker",
+        "演讲者；音箱",
+        "a guest speaker"
+      ],
+      [
+        "speech",
+        "演讲",
+        "give a speech"
+      ],
+      [
+        "audience",
+        "听众",
+        "a large audience"
+      ],
+      [
+        "lecturer",
+        "讲师",
+        "a university lecturer"
+      ],
+      [
+        "microphone",
+        "麦克风",
+        "speak into the microphone"
+      ]
+    ],
+    "chant": "开口的人是 speaker，出声的箱子也是 speaker。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ talked for an hour.",
+      "answer": "speaker",
+      "hint": "演讲者"
+    },
+    {
+      "sentence": "She is a native ___ of English.",
+      "answer": "speaker",
+      "hint": "使用者"
+    },
+    {
+      "sentence": "The ___s arrived before the guests.",
+      "answer": "speaker",
+      "hint": "音箱"
+    },
+    {
+      "sentence": "Every ___ got five minutes.",
+      "answer": "speaker",
+      "hint": "发言人"
+    },
+    {
+      "sentence": "Put the ___ on the desk.",
+      "answer": "speaker",
+      "hint": "音箱"
+    }
+  ],
+  "review": [
+    "复述讲台前的画面",
+    "人与物两义",
+    "native speaker",
+    "复数 speakers"
+  ],
+  "writeSample": "The {{w}} talked for an hour."
+}

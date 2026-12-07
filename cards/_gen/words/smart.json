@@ -1,0 +1,210 @@
+{
+  "word": "smart",
+  "ipaUK": "smɑːt",
+  "ipaUS": "smɑːrt",
+  "pos": "adj.",
+  "gloss": "聪明的 · 整洁时髦的 · 智能的",
+  "skin": {
+    "name": "聪明的 · 时髦的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "smart < 古英语 smeortan（刺痛）",
+    "origin": "原指疼得利索",
+    "sense": "后来专指脑子利索"
+  },
+  "scene": {
+    "main": "男孩趴在地板上，鼻子快贴到那个小机械玩具——脑子转得快、能想出招的那种人",
+    "sub": "英式还常说衣着 smart 是得体",
+    "template": "smart",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "smart",
+      "p": "/smɑːt/",
+      "m": "聪明的"
+    },
+    {
+      "pos": "adv.",
+      "w": "smartly",
+      "p": "/ˈsmɑːtli/",
+      "m": "利落地"
+    },
+    {
+      "pos": "n.",
+      "w": "smartness",
+      "p": "/ˈsmɑːtnəs/",
+      "m": "机灵"
+    },
+    {
+      "pos": "v.",
+      "w": "smarten",
+      "p": "/ˈsmɑːtn/",
+      "m": "使整洁"
+    },
+    {
+      "pos": "adj.",
+      "w": "clever",
+      "p": "/ˈklevə/",
+      "m": "聪明的"
+    },
+    {
+      "pos": "adj.",
+      "w": "intelligent",
+      "p": "/ɪnˈtelɪdʒənt/",
+      "m": "有智慧的"
+    },
+    {
+      "pos": "adj.",
+      "w": "foolish",
+      "p": "/ˈfuːlɪʃ/",
+      "m": "愚蠢的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a smart choice",
+      "meaning": "明智的选择"
+    },
+    {
+      "pattern": "smart clothes",
+      "meaning": "整洁时髦的衣服"
+    },
+    {
+      "pattern": "smart technology",
+      "meaning": "智能技术"
+    },
+    {
+      "pattern": "look smart",
+      "meaning": "看起来整洁得体"
+    },
+    {
+      "pattern": "a smart phone",
+      "meaning": "智能手机"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "That was a {{w}} answer.",
+      "cn": "那个回答很聪明。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She looked {{w}} in a dark blue suit.",
+      "cn": "她穿深蓝西装显得很利落。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "{{w}} phones have changed daily life.",
+      "cn": "智能手机改变了日常生活。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "It was {{w}} of you to book early.",
+      "cn": "你早早订票很明智。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "smart 不只聪明",
+      "text": "衣着整洁时髦也算。",
+      "wrong": "smart clothes 表聪明",
+      "right": "smart clothes 表得体"
+    },
+    {
+      "tip": "smart phone 两词可分",
+      "text": "也可 smartphone。",
+      "wrong": "smartphone 是错的",
+      "right": "smartphone 也通用"
+    },
+    {
+      "tip": "比较级 smarter",
+      "text": "不是 more smart。",
+      "wrong": "more smart",
+      "right": "smarter"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "smart",
+        "聪明的；时髦的",
+        "a smart choice"
+      ],
+      [
+        "clever",
+        "机灵的",
+        "a clever trick"
+      ],
+      [
+        "intelligent",
+        "有智慧的",
+        "an intelligent student"
+      ],
+      [
+        "wise",
+        "明智的",
+        "a wise decision"
+      ],
+      [
+        "stylish",
+        "时髦的",
+        "a stylish coat"
+      ]
+    ],
+    "chant": "脑子利索 smart，穿得利索也 smart，两个都夸。"
+  },
+  "fills": [
+    {
+      "sentence": "That was a ___ answer.",
+      "answer": "smart",
+      "hint": "聪明的"
+    },
+    {
+      "sentence": "She looked ___ in a dark blue suit.",
+      "answer": "smart",
+      "hint": "利落的"
+    },
+    {
+      "sentence": "___ phones have changed daily life.",
+      "answer": "Smart",
+      "hint": "智能"
+    },
+    {
+      "sentence": "It was ___ of you to book early.",
+      "answer": "smart",
+      "hint": "明智"
+    },
+    {
+      "sentence": "He is the ___est boy in the class.",
+      "answer": "smart",
+      "hint": "聪明的"
+    }
+  ],
+  "review": [
+    "复述趴地看玩具的画面",
+    "聪明 / 时髦两层",
+    "smart phone",
+    "比较级 smarter"
+  ],
+  "writeSample": "That was a {{w}} answer."
+}

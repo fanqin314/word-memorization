@@ -1,0 +1,210 @@
+{
+  "word": "scissors",
+  "ipaUK": "ˈsɪzəz",
+  "ipaUS": "ˈsɪzərz",
+  "pos": "n.",
+  "gloss": "剪刀",
+  "skin": {
+    "name": "剪刀",
+    "hero": "paper",
+    "font": "sans",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 76,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "scissors < 拉丁 scindere（切）",
+    "origin": "两片刀交叉着切",
+    "sense": "剪薄东西的那一对"
+  },
+  "scene": {
+    "main": "一只手捏着两片刀柄合下去，花纸顺着直线裂开——两片刀交叉，专剪薄东西",
+    "sub": "永远用复数，一把叫 a pair of scissors",
+    "template": "scissors",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "scissors",
+      "p": "/ˈsɪzəz/",
+      "m": "剪刀"
+    },
+    {
+      "pos": "n.",
+      "w": "knife",
+      "p": "/naɪf/",
+      "m": "刀"
+    },
+    {
+      "pos": "n.",
+      "w": "blade",
+      "p": "/bleɪd/",
+      "m": "刀片"
+    },
+    {
+      "pos": "n.",
+      "w": "cut",
+      "p": "/kʌt/",
+      "m": "切；剪"
+    },
+    {
+      "pos": "n.",
+      "w": "paper",
+      "p": "/ˈpeɪpə/",
+      "m": "纸"
+    },
+    {
+      "pos": "n.",
+      "w": "pair",
+      "p": "/peə/",
+      "m": "一对"
+    },
+    {
+      "pos": "adj.",
+      "w": "sharp",
+      "p": "/ʃɑːp/",
+      "m": "锋利的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a pair of scissors",
+      "meaning": "一把剪刀"
+    },
+    {
+      "pattern": "sharp scissors",
+      "meaning": "锋利的剪刀"
+    },
+    {
+      "pattern": "cut with scissors",
+      "meaning": "用剪刀剪"
+    },
+    {
+      "pattern": "a pair of nail scissors",
+      "meaning": "指甲剪"
+    },
+    {
+      "pattern": "scissors and glue",
+      "meaning": "剪刀和胶水"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "Can I borrow your {{w}}?",
+      "cn": "能借你的剪刀用一下吗？"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He cut the ribbon with a pair of {{w}}.",
+      "cn": "他用一把剪刀剪断丝带。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Children should use {{w}} with care.",
+      "cn": "孩子用剪刀要小心。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "These {{w}} are too blunt to cut cloth.",
+      "cn": "这剪刀太钝，剪不动布。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "scissors 永远复数",
+      "text": "一把用 a pair of。",
+      "wrong": "a scissors",
+      "right": "a pair of scissors"
+    },
+    {
+      "tip": "后面动词用复数",
+      "text": "The scissors are sharp。",
+      "wrong": "The scissors is sharp.",
+      "right": "The scissors are sharp."
+    },
+    {
+      "tip": "不用 scissor",
+      "text": "单数几乎不用。",
+      "wrong": "pass me a scissor",
+      "right": "pass me the scissors"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "scissors",
+        "剪刀",
+        "a pair of scissors"
+      ],
+      [
+        "knife",
+        "刀",
+        "a sharp knife"
+      ],
+      [
+        "blade",
+        "刀刃",
+        "a rusted blade"
+      ],
+      [
+        "shears",
+        "大剪刀",
+        "garden shears"
+      ],
+      [
+        "cut",
+        "剪；切",
+        "cut the string"
+      ]
+    ],
+    "chant": "裤子、剪刀、眼镜，英文里都成对，用 pair of。"
+  },
+  "fills": [
+    {
+      "sentence": "Can I borrow your ___?",
+      "answer": "scissors",
+      "hint": "剪刀"
+    },
+    {
+      "sentence": "He cut the ribbon with a pair of ___.",
+      "answer": "scissors",
+      "hint": "剪刀"
+    },
+    {
+      "sentence": "Children should use ___ with care.",
+      "answer": "scissors",
+      "hint": "剪刀"
+    },
+    {
+      "sentence": "These ___ are too blunt to cut cloth.",
+      "answer": "scissors",
+      "hint": "剪刀"
+    },
+    {
+      "sentence": "I need a pair of ___ for the paper.",
+      "answer": "scissors",
+      "hint": "剪刀"
+    }
+  ],
+  "review": [
+    "复述剪纸的画面",
+    "永远复数",
+    "a pair of scissors",
+    "动词也用复数"
+  ],
+  "writeSample": "He cut the ribbon with a pair of {{w}}."
+}

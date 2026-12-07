@@ -1,0 +1,210 @@
+{
+  "word": "stadium",
+  "ipaUK": "ˈsteɪdiəm",
+  "ipaUS": "ˈsteɪdiəm",
+  "pos": "n.",
+  "gloss": "体育场 · 露天运动场",
+  "skin": {
+    "name": "体育场",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F0E2",
+      "paper2": "#E5D8BF",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A16",
+      "deep": "#27201A"
+    }
+  },
+  "root": {
+    "stem": "stadium < 希腊 stadion（跑道长度）",
+    "origin": "原来指一段跑道",
+    "sense": "后来围起来的大场子"
+  },
+  "scene": {
+    "main": "夜里一圈看台围住草皮，灯全打开，人挤得满满——专为比赛围起来的大场子",
+    "sub": "复数是 stadiums，也可 stadia",
+    "template": "stadium",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "stadium",
+      "p": "/ˈsteɪdiəm/",
+      "m": "体育场"
+    },
+    {
+      "pos": "n.",
+      "w": "pitch",
+      "p": "/pɪtʃ/",
+      "m": "球场"
+    },
+    {
+      "pos": "n.",
+      "w": "stand",
+      "p": "/stænd/",
+      "m": "看台"
+    },
+    {
+      "pos": "n.",
+      "w": "crowd",
+      "p": "/kraʊd/",
+      "m": "人群"
+    },
+    {
+      "pos": "n.",
+      "w": "match",
+      "p": "/mætʃ/",
+      "m": "比赛"
+    },
+    {
+      "pos": "n.",
+      "w": "seat",
+      "p": "/siːt/",
+      "m": "座位"
+    },
+    {
+      "pos": "n.",
+      "w": "capacity",
+      "p": "/kəˈpæsəti/",
+      "m": "容量"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "football stadium",
+      "meaning": "足球场"
+    },
+    {
+      "pattern": "packed stadium",
+      "meaning": "座无虚席的体育场"
+    },
+    {
+      "pattern": "stadium capacity",
+      "meaning": "体育场容纳人数"
+    },
+    {
+      "pattern": "a new stadium",
+      "meaning": "新体育场"
+    },
+    {
+      "pattern": "inside the stadium",
+      "meaning": "在体育场内"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "The {{w}} holds sixty thousand people.",
+      "cn": "这座体育场能容纳六万人。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "Fans filled the {{w}} two hours early.",
+      "cn": "球迷提前两小时坐满体育场。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "A new {{w}} will open next year.",
+      "cn": "一座新体育场明年启用。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The old {{w}} was pulled down in 2019.",
+      "cn": "那座旧体育场 2019 年拆了。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "复数 stadiums 更常见",
+      "text": "stadia 也可。",
+      "wrong": "stadiumes",
+      "right": "stadiums"
+    },
+    {
+      "tip": "stadium 是整座场",
+      "text": "pitch 是草皮。",
+      "wrong": "stadium 只指草皮",
+      "right": "the pitch 才是草皮"
+    },
+    {
+      "tip": "in the stadium",
+      "text": "用 in 不用 on。",
+      "wrong": "on the stadium",
+      "right": "in the stadium"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stadium",
+        "体育场",
+        "a football stadium"
+      ],
+      [
+        "pitch",
+        "球场",
+        "on the pitch"
+      ],
+      [
+        "gym",
+        "体育馆",
+        "a school gym"
+      ],
+      [
+        "court",
+        "球场（网球篮球）",
+        "a tennis court"
+      ],
+      [
+        "stand",
+        "看台",
+        "the north stand"
+      ]
+    ],
+    "chant": "整座场是 stadium，脚下草皮是 pitch。"
+  },
+  "fills": [
+    {
+      "sentence": "The ___ holds sixty thousand people.",
+      "answer": "stadium",
+      "hint": "体育场"
+    },
+    {
+      "sentence": "Fans filled the ___ two hours early.",
+      "answer": "stadium",
+      "hint": "体育场"
+    },
+    {
+      "sentence": "A new ___ will open next year.",
+      "answer": "stadium",
+      "hint": "体育场"
+    },
+    {
+      "sentence": "The old ___ was pulled down in 2019.",
+      "answer": "stadium",
+      "hint": "体育场"
+    },
+    {
+      "sentence": "They walked into the ___ together.",
+      "answer": "stadium",
+      "hint": "体育场"
+    }
+  ],
+  "review": [
+    "复述夜里亮灯的看台",
+    "复数 stadiums",
+    "stadium 与 pitch",
+    "容纳人数说法"
+  ],
+  "writeSample": "The {{w}} holds sixty thousand people."
+}

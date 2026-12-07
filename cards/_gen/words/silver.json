@@ -1,0 +1,210 @@
+{
+  "word": "silver",
+  "ipaUK": "ˈsɪlvə",
+  "ipaUS": "ˈsɪlvər",
+  "pos": "n./adj.",
+  "gloss": "银 · 银色的 · 银牌",
+  "skin": {
+    "name": "银 · 银色的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F7F1E5",
+      "paper2": "#E6D9C3",
+      "accent": "#A8793C",
+      "accentSoft": "#EFE4CB",
+      "c2": "#4E6A62",
+      "c2Soft": "#DEE7E1",
+      "c3": "#7A4A3A",
+      "c3Soft": "#EBDCD2",
+      "ink": "#1F1B18",
+      "deep": "#27211D"
+    }
+  },
+  "root": {
+    "stem": "silver < 古英语 seolfor（银）",
+    "origin": "那种灰白发亮的金属",
+    "sense": "也指银牌、银色"
+  },
+  "scene": {
+    "main": "她捏着软布一根一根擦亮那套餐具，叉子在桌上排开——灰白色、擦一擦就亮的金属",
+    "sub": "金属义不可数，一枚银牌可数",
+    "template": "silver",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "silver",
+      "p": "/ˈsɪlvə/",
+      "m": "银"
+    },
+    {
+      "pos": "adj.",
+      "w": "silver",
+      "p": "/ˈsɪlvə/",
+      "m": "银色的"
+    },
+    {
+      "pos": "adj.",
+      "w": "silvery",
+      "p": "/ˈsɪlvəri/",
+      "m": "银白的"
+    },
+    {
+      "pos": "n.",
+      "w": "gold",
+      "p": "/ɡəʊld/",
+      "m": "金"
+    },
+    {
+      "pos": "n.",
+      "w": "metal",
+      "p": "/ˈmetl/",
+      "m": "金属"
+    },
+    {
+      "pos": "n.",
+      "w": "medal",
+      "p": "/ˈmedl/",
+      "m": "奖牌"
+    },
+    {
+      "pos": "adj.",
+      "w": "shiny",
+      "p": "/ˈʃaɪni/",
+      "m": "发亮的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "pure silver",
+      "meaning": "纯银"
+    },
+    {
+      "pattern": "a silver medal",
+      "meaning": "银牌"
+    },
+    {
+      "pattern": "silver jewellery",
+      "meaning": "银首饰"
+    },
+    {
+      "pattern": "silver hair",
+      "meaning": "银发"
+    },
+    {
+      "pattern": "a silver spoon",
+      "meaning": "银匙"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "She won a {{w}} medal in the race.",
+      "cn": "她在比赛中得了银牌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The box is made of {{w}}.",
+      "cn": "这盒子是银做的。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "His hair has turned {{w}}.",
+      "cn": "他的头发变银白了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She polished the {{w}} until it shone.",
+      "cn": "她把银器擦到发亮。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "银作为金属不可数",
+      "text": "不说 a silver。",
+      "wrong": "a silver 表金属",
+      "right": "a silver 指银牌"
+    },
+    {
+      "tip": "银牌说 a silver",
+      "text": "省略 medal。",
+      "wrong": "win silver medal",
+      "right": "win a silver medal"
+    },
+    {
+      "tip": "silver 是颜色也是材质",
+      "text": "看语境。",
+      "wrong": "silver hair 表材质",
+      "right": "silver hair 表颜色"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "silver",
+        "银；银色的",
+        "a silver ring"
+      ],
+      [
+        "gold",
+        "金",
+        "a gold medal"
+      ],
+      [
+        "metal",
+        "金属",
+        "a piece of metal"
+      ],
+      [
+        "shiny",
+        "发亮的",
+        "shiny shoes"
+      ],
+      [
+        "medal",
+        "奖牌",
+        "win a medal"
+      ]
+    ],
+    "chant": "金 gold，银 silver，铜 bronze，三块奖牌记一串。"
+  },
+  "fills": [
+    {
+      "sentence": "She won a ___ medal in the race.",
+      "answer": "silver",
+      "hint": "银"
+    },
+    {
+      "sentence": "The box is made of ___.",
+      "answer": "silver",
+      "hint": "银"
+    },
+    {
+      "sentence": "His hair has turned ___.",
+      "answer": "silver",
+      "hint": "银白"
+    },
+    {
+      "sentence": "She polished the ___ until it shone.",
+      "answer": "silver",
+      "hint": "银器"
+    },
+    {
+      "sentence": "He keeps his coins in a ___ box.",
+      "answer": "silver",
+      "hint": "银的"
+    }
+  ],
+  "review": [
+    "复述擦银器的画面",
+    "金属不可数",
+    "a silver 指银牌",
+    "银色也是 silver"
+  ],
+  "writeSample": "She won a {{w}} medal in the race."
+}

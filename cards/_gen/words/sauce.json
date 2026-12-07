@@ -1,0 +1,210 @@
+{
+  "word": "sauce",
+  "ipaUK": "sɔːs",
+  "ipaUS": "sɔːs",
+  "pos": "n.",
+  "gloss": "酱 · 调味汁",
+  "skin": {
+    "name": "酱汁",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 100,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "sauce < 拉丁 salsa（咸的）",
+    "origin": "加了盐的那点汤汁",
+    "sense": "浇在菜上添味的"
+  },
+  "scene": {
+    "main": "她舀起一勺红亮的汁浇在面上，锅边还堆着番茄——浇在菜上添味的那种稠液体",
+    "sub": "酱油是 soy sauce，不是 sauce",
+    "template": "sauce",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "n.",
+      "w": "sauce",
+      "p": "/sɔːs/",
+      "m": "酱汁"
+    },
+    {
+      "pos": "adj.",
+      "w": "saucy",
+      "p": "/ˈsɔːsi/",
+      "m": "调皮的；无礼的"
+    },
+    {
+      "pos": "n.",
+      "w": "saucepan",
+      "p": "/ˈsɔːspən/",
+      "m": "深平底锅"
+    },
+    {
+      "pos": "n.",
+      "w": "soup",
+      "p": "/suːp/",
+      "m": "汤"
+    },
+    {
+      "pos": "n.",
+      "w": "gravy",
+      "p": "/ˈɡreɪvi/",
+      "m": "肉汁"
+    },
+    {
+      "pos": "n.",
+      "w": "ketchup",
+      "p": "/ˈketʃəp/",
+      "m": "番茄酱"
+    },
+    {
+      "pos": "v.",
+      "w": "season",
+      "p": "/ˈsiːzn/",
+      "m": "调味"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "tomato sauce",
+      "meaning": "番茄酱汁"
+    },
+    {
+      "pattern": "soy sauce",
+      "meaning": "酱油"
+    },
+    {
+      "pattern": "pasta sauce",
+      "meaning": "意面酱"
+    },
+    {
+      "pattern": "a rich sauce",
+      "meaning": "浓郁的酱汁"
+    },
+    {
+      "pattern": "pour sauce over",
+      "meaning": "把酱汁浇在…上"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "This {{w}} tastes a little too salty.",
+      "cn": "这酱汁有点太咸。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She made a simple tomato {{w}} for the pasta.",
+      "cn": "她给意面做了简单的番茄酱。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "Add a little {{w}} and serve it hot.",
+      "cn": "加点酱汁趁热上桌。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "The chicken comes with a sweet {{w}}.",
+      "cn": "这道鸡配一种甜酱。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "sauce 是浇的酱",
+      "text": "soup 是喝的汤。",
+      "wrong": "sauce 指汤",
+      "right": "sauce 指酱"
+    },
+    {
+      "tip": "酱油说 soy sauce",
+      "text": "单独 sauce 不是酱油。",
+      "wrong": "sauce 就是酱油",
+      "right": "soy sauce"
+    },
+    {
+      "tip": "sauce 可数",
+      "text": "说 a rich sauce。",
+      "wrong": "a rich sauces",
+      "right": "a rich sauce"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "sauce",
+        "酱汁",
+        "tomato sauce"
+      ],
+      [
+        "soup",
+        "汤",
+        "hot soup"
+      ],
+      [
+        "gravy",
+        "肉汁",
+        "beef and gravy"
+      ],
+      [
+        "ketchup",
+        "番茄酱",
+        "a bottle of ketchup"
+      ],
+      [
+        "seasoning",
+        "调料",
+        "add seasoning"
+      ]
+    ],
+    "chant": "浇在菜上的是 sauce，端起来喝的是 soup。"
+  },
+  "fills": [
+    {
+      "sentence": "This ___ tastes a little too salty.",
+      "answer": "sauce",
+      "hint": "酱汁"
+    },
+    {
+      "sentence": "She made a simple tomato ___ for the pasta.",
+      "answer": "sauce",
+      "hint": "酱"
+    },
+    {
+      "sentence": "Add a little ___ and serve it hot.",
+      "answer": "sauce",
+      "hint": "酱汁"
+    },
+    {
+      "sentence": "The chicken comes with a sweet ___.",
+      "answer": "sauce",
+      "hint": "酱"
+    },
+    {
+      "sentence": "Put a drop of soy ___ on the rice.",
+      "answer": "sauce",
+      "hint": "酱汁"
+    }
+  ],
+  "review": [
+    "复述浇汁的画面",
+    "sauce 与 soup",
+    "soy sauce 是酱油",
+    "a rich sauce"
+  ],
+  "writeSample": "She made a simple tomato {{w}} for the pasta."
+}

@@ -5,6 +5,7 @@
 ## 卡片流水线
 - 两件套：`cards/_gen/words/<w>.json`（数据）+ `cards/_gen/heroes/<w>.js`（眉头，用 `hero-kit`）→ `node cards/_gen/build.js <w...> --force`。有 `mobile/img/atlas/<w>.webp` 就自动走插画，`scenes/<w>.js` 变死代码，不必写。
 - JSON 契约（强校验）：family 6~8、collocations 5、examples 4、pitfalls 3、compare.rows 5~6、fills 5、review 4。
+- **pitfalls 必须写成短语级对照**：`wrong` / `right` 两边都是英文短语（`much robot → many robots`）。写成"两词一样 → 有差别"这类概念判断不合规范（第 15 轮为此返工 167/300 条）。自查：`wrong`/`right` 里没有 `[A-Za-z]` 就是不合格。
 - 例句占位符**只有 `{{w}}`**；变形自己写后缀（y 结尾动词用 must/will/can + 原形）。写完必跑 `grep -rho '{{[a-z]*}}' cards/_gen/words/*.json | sort | uniq -c`。
 - **fills 的 5 句每条必须含 `___`**，漏一处 `build.js` 会报「填空题缺少 ___ 占位」并**中断整个 build**（后续词全部不生成）。批量写完先跑一遍检查脚本。
 - `writeSample` 必须 >20 字符，短句最容易翻车（'What is your {{w}}?' 只有 18）。句首大写的词（Let/Ask/Think）要把 `{{w}}` 挪进句中，否则没有占位符。
@@ -14,7 +15,7 @@
 ## 意象卡文案：借图说词，不是图注（2026-12-07 用户要求）
 - **`scene.main` 必须是"画面起头 → `——` → 落到词义"**，禁止清点物件（"旁边有两只杯子和一盘水果，背景是浅色墙"这种）。用户原话："不要是只对图片的描述，更多是借图片描述单词方便记忆"。
 - 标准句式：`<图里那个最典型的形态/动作>——<这词指什么/干什么用/和别的词差在哪>`。例：`那只深蓝搪瓷壶肚子鼓、嘴往上翘，水一滚就从嘴里喷白汽——专管烧开水的就它，有盖有把手，不装别的`。
-- 长度 **34~49 字**（中位 40）：`.ic-main` 22px 在 430 宽屏上正好 3 行；超 50 字会到 4 行，压扁首屏。`build.js` 渲染时自动补句号，文案末尾不写句号。
+- 长度 **34~49 字（49 是硬线）**，中位控制在 40~43：`.ic-main` 22px 在 430 宽屏上正好 3 行；超 50 字会到 4 行，压扁首屏。**写完必须跑一遍长度统计**——第 15 轮凭"写全画面"的直觉写，39/100 超限（最长 64），全部返工。`build.js` 渲染时自动补句号，文案末尾不写句号。
 - 抽象词/虚词照样这么写：抓图里的一个转折点落到词义——`however`="左边一片阳光、右边一片雨幕压下来——同一件事偏有两种说法"；`except`="只有一个女孩被留在圈外——它是圈里那些之外的那一个"。
 - `scene.sub`=一句更口语的锚点/辨析（"烧水的那只，不是泡茶的杯"/"先划一堆，再把它划出去"），**不复述 main**。
 - 中文引号用「」，不用 ASCII `"`。
@@ -53,7 +54,8 @@
 ## 发音与音频（2026-12-07 补）
 - `card-base.js` 早已实现**真人音频优先 + TTS 回落**：先请求 `mobile/audio/<word小写>.mp3`，404 或播放失败才走 `speechSynthesis`（en-US / rate .85），并置 `speechMiss` 下次直接 TTS。**卡片零改动即生效**——1176 张卡全引同一个 card-base.js，丢文件进目录即可，以后 build 的新卡自动继承。
 - **发音已全自动，不用额外一步**：`build.js` 收尾会自动调 `cards/_gen/audio.js`，只给本次 build 的词补 mp3（已有则跳过）。断网/超时 45s 上限后放弃、不阻塞 build。手动全库补：`node cards/_gen/audio.js`（1170 词约 3s，全是本地 stat 跳过）。源 `raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/us/<w>.mp3`，raw 直连**不需要 token**；只写 `mobile/audio/`，不碰卡片。
-- 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。1155/1170 词有真人音（98.7%），9.2 MB，平均 8.1 KB/词。
+- 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。全库 1460 词有真人音，15 MB，平均 8~10 KB/词。
+- **build 自动补音频会大面积失败，属常态**：一批 100 词通常只成功 20 来个、失败七八十个（raw 连续请求后限流）。把失败的词按 **24 个一组**再喂 `node cards/_gen/audio.js <w...>`，每组 1~2 个失败，再补最后一小组即可；不要指望 build 一次补完。
 - **15 个词 atlas 未收录**（anticipate/correlate/dilemma/emphasize/ephemeral/gregarious/judicious/kinetic/lucid/persist/reflect/suspend/sustain/ubiquitous/xenophobia），请求 404 自动回落 TTS，属正常行为，别去"修"。
 - `mobile/sw.js` 的 `cacheFirst` 只缓存 `ok`/`opaque` 响应，404 不进缓存，补音频后不用升 CACHE 版本号。
 - **atlas 的例句朗读 `audio/ex`、`ex2` 对本项目无用**：读的是 atlas 自己的例句，不是卡上自写的例句，用户已明确「例句不用管」。

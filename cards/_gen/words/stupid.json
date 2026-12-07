@@ -1,0 +1,210 @@
+{
+  "word": "stupid",
+  "ipaUK": "ˈstjuːpɪd",
+  "ipaUS": "ˈstuːpɪd",
+  "pos": "adj.",
+  "gloss": "愚蠢的 · 欠考虑的",
+  "skin": {
+    "name": "愚蠢的",
+    "hero": "paper",
+    "font": "serif",
+    "motif": "none",
+    "align": "center",
+    "wordSize": 88,
+    "palette": {
+      "paper": "#F8F2E7",
+      "paper2": "#E4D7C2",
+      "accent": "#7A4A5A",
+      "accentSoft": "#EBDDE3",
+      "c2": "#A8793C",
+      "c2Soft": "#EFE4CB",
+      "c3": "#4E6A62",
+      "c3Soft": "#DEE7E1",
+      "ink": "#1F1A1C",
+      "deep": "#281F22"
+    }
+  },
+  "root": {
+    "stem": "stupid < 拉丁 stupere（发愣）",
+    "origin": "愣在那儿不动脑",
+    "sense": "欠考虑的那种"
+  },
+  "scene": {
+    "main": "她提着篮子往前走，水从篮底一路漏在地上，她还往前走——明知不成还这么干",
+    "sub": "比 silly 重，当面说人很冲",
+    "template": "stupid",
+    "labels": []
+  },
+  "family": [
+    {
+      "pos": "adj.",
+      "w": "stupid",
+      "p": "/ˈstjuːpɪd/",
+      "m": "愚蠢的"
+    },
+    {
+      "pos": "n.",
+      "w": "stupidity",
+      "p": "/stjuːˈpɪdəti/",
+      "m": "愚蠢"
+    },
+    {
+      "pos": "adv.",
+      "w": "stupidly",
+      "p": "/ˈstjuːpɪdli/",
+      "m": "愚蠢地"
+    },
+    {
+      "pos": "adj.",
+      "w": "silly",
+      "p": "/ˈsɪli/",
+      "m": "傻的"
+    },
+    {
+      "pos": "adj.",
+      "w": "foolish",
+      "p": "/ˈfuːlɪʃ/",
+      "m": "愚蠢的"
+    },
+    {
+      "pos": "adj.",
+      "w": "sensible",
+      "p": "/ˈsensəbl/",
+      "m": "明智的"
+    },
+    {
+      "pos": "adj.",
+      "w": "wise",
+      "p": "/waɪz/",
+      "m": "明智的"
+    }
+  ],
+  "collocations": [
+    {
+      "pattern": "a stupid mistake",
+      "meaning": "愚蠢的错误"
+    },
+    {
+      "pattern": "a stupid idea",
+      "meaning": "愚蠢的主意"
+    },
+    {
+      "pattern": "feel stupid",
+      "meaning": "觉得自己很傻"
+    },
+    {
+      "pattern": "a stupid question",
+      "meaning": "傻问题"
+    },
+    {
+      "pattern": "it was stupid of me",
+      "meaning": "我真傻"
+    }
+  ],
+  "examples": [
+    {
+      "src": "四级 · 听力场景",
+      "en": "That was a {{w}} thing to do.",
+      "cn": "那么做太蠢了。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "He made a {{w}} mistake on the exam.",
+      "cn": "他在考试中犯了个低级错误。"
+    },
+    {
+      "src": "四级 · 写作模板",
+      "en": "It was {{w}} of me to leave the door open.",
+      "cn": "我真是蠢，门都没关。"
+    },
+    {
+      "src": "四级 · 阅读同源句",
+      "en": "She felt {{w}} when she saw the answer.",
+      "cn": "看到答案时她觉得自己很傻。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "tip": "stupid 比 silly 重",
+      "text": "当面说人带侮辱性。",
+      "wrong": "silly 比 stupid 重",
+      "right": "stupid 更重"
+    },
+    {
+      "tip": "It was stupid of me",
+      "text": "用 of 不用 for。",
+      "wrong": "stupid for me",
+      "right": "stupid of me"
+    },
+    {
+      "tip": "比较级 stupider",
+      "text": "也可 more stupid。",
+      "wrong": "more stupid 才对",
+      "right": "stupider 也可以"
+    }
+  ],
+  "compare": {
+    "rows": [
+      [
+        "stupid",
+        "愚蠢的（重）",
+        "a stupid mistake"
+      ],
+      [
+        "silly",
+        "傻的（轻）",
+        "a silly joke"
+      ],
+      [
+        "foolish",
+        "愚蠢的",
+        "a foolish decision"
+      ],
+      [
+        "sensible",
+        "明智的",
+        "a sensible choice"
+      ],
+      [
+        "wise",
+        "明智的",
+        "a wise man"
+      ]
+    ],
+    "chant": "silly 笑着说的傻，stupid 说出口就伤人。"
+  },
+  "fills": [
+    {
+      "sentence": "That was a ___ thing to do.",
+      "answer": "stupid",
+      "hint": "蠢"
+    },
+    {
+      "sentence": "He made a ___ mistake on the exam.",
+      "answer": "stupid",
+      "hint": "低级的"
+    },
+    {
+      "sentence": "It was ___ of me to leave the door open.",
+      "answer": "stupid",
+      "hint": "蠢"
+    },
+    {
+      "sentence": "She felt ___ when she saw the answer.",
+      "answer": "stupid",
+      "hint": "傻"
+    },
+    {
+      "sentence": "Do not call him ___, it hurts.",
+      "answer": "stupid",
+      "hint": "愚蠢"
+    }
+  ],
+  "review": [
+    "复述提篮漏水的画面",
+    "比 silly 重",
+    "It was stupid of me",
+    "当面用很冲"
+  ],
+  "writeSample": "He made a {{w}} mistake on the exam."
+}
