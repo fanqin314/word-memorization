@@ -39,6 +39,16 @@
 - 索引 7298 词 ≠ 有图数，实测约 83% 真有图。网络挂时用离线差集：`mobile/img/atlas/*.webp` 与 `cards/_gen/words/*.json`。
 - 只做四级考纲词；非四级旧卡（手绘 SVG 那批）不管。
 
+## 发音与音频（2026-12-07 补）
+- `card-base.js` 早已实现**真人音频优先 + TTS 回落**：先请求 `mobile/audio/<word小写>.mp3`，404 或播放失败才走 `speechSynthesis`（en-US / rate .85），并置 `speechMiss` 下次直接 TTS。**卡片零改动即生效**——1176 张卡全引同一个 card-base.js，丢文件进目录即可，以后 build 的新卡自动继承。
+- 批量补音频：`python .tmp/dl_audio.py [--acc us|uk] [--limit N]`。源 `https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/<acc>/<id>.mp3`，raw 直连**不需要 token**，8 并发 1100 个约 2 分钟；只写 `mobile/audio/`，不碰卡片。脚本会跳过已存在文件，要覆盖先手动删。
+- 现用**美音**（ElevenLabs Sarah），与 TTS 的 en-US 一致。1155/1170 词有真人音（98.7%），9.2 MB，平均 8.1 KB/词。
+- **15 个词 atlas 未收录**（anticipate/correlate/dilemma/emphasize/ephemeral/gregarious/judicious/kinetic/lucid/persist/reflect/suspend/sustain/ubiquitous/xenophobia），请求 404 自动回落 TTS，属正常行为，别去"修"。
+- `mobile/sw.js` 的 `cacheFirst` 只缓存 `ok`/`opaque` 响应，404 不进缓存，补音频后不用升 CACHE 版本号。
+- **atlas 的例句朗读 `audio/ex`、`ex2` 对本项目无用**：读的是 atlas 自己的例句，不是卡上自写的例句，用户已明确「例句不用管」。
+- atlas 公开数据里**没有 `scene`**（画面描述），编译时被剔除，只留作者本地 `.local/forge/`；且其文档自述例句/插画"没有逐条人工审校"。所以看图写文案这步永远省不掉。
+- atlas 还有没用的资源：`thumb/`（256px，10KB，列表页可省一半）、`public/sfx/`（correct/wrong/flip/tap/complete/streak + 7 环境音）、`senses`（1~3 义项）、`note`（拼写/俚语警告，1.3% 有）、`topic`（19 话题）。
+
 ## 移动端性能
 - 瓶颈是往返延迟（GitHub Pages TLS 0.9s / TTFB 2.2s），只认减少往返次数，压字节收益极小。
 - `mobile/sw.js` 必须保留；写缓存要挂 dispatch 同步阶段的 `event.waitUntil`；导航请求用 `c.put(req.url, res)`。
