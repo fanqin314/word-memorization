@@ -19,8 +19,10 @@ let quizJsPromise = null;
 function ensureQuizJs(){
   if(typeof openQuiz === 'function') return Promise.resolve(true);
   if(!quizJsPromise){
-    quizJsPromise = loadStyle('css/quiz.css')
-      .then(() => loadScript('js/quiz.js'))
+    /* WebView / 浏览器可能缓存旧样式；file:// 下不加查询串，避免个别环境找不到本地文件 */
+    const v = location.protocol === 'file:' ? '' : '?v=20261211';
+    quizJsPromise = loadStyle('css/quiz.css' + v)
+      .then(() => loadScript('js/quiz.js' + v))
       .then(ok => {
         if(!ok) quizJsPromise = null;   /* 失败清空，下次点击重试 */
         return ok;
@@ -862,6 +864,10 @@ document.getElementById('quizSheet').addEventListener('click', (e) => {
     if(hint) hint.hidden = false;
     const btn = e.target.closest('[data-hint]');
     if(btn) btn.style.display = 'none';
+    return;
+  }
+  if(e.target.closest('[data-quiz-retry]')){
+    if(typeof retryQuizLoad === 'function') retryQuizLoad();
     return;
   }
   if(e.target.closest('[data-quiz-again]')){ startQuiz(); return; }

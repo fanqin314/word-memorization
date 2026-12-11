@@ -32,14 +32,39 @@ function startQuiz(){
   renderQuizQuestion();
 }
 
-/* 题库分片没到位时的占位，避免抽屉空着像坏掉 */
+/* 题库分片没到位时先摆骨架，抽屉里不会只剩一条标题栏 */
+function quizLoadingHtml(){
+  return '<div class="quiz-loading" role="status" aria-live="polite">' +
+      '<div class="ql-top"><span>正在准备题目</span><span class="ql-more" aria-hidden="true"><i></i><i></i><i></i></span></div>' +
+      '<div class="ql-card">' +
+        '<i class="ql-pill"></i>' +
+        '<i class="ql-line w1"></i><i class="ql-line w2"></i>' +
+        '<i class="ql-input"></i>' +
+        '<div class="ql-foot"><i class="ql-line"></i><i class="ql-btn"></i></div>' +
+      '</div>' +
+    '</div>';
+}
 function showQuizLoading(){
   const wrap = document.getElementById('quizWrap');
+  const sheet = document.getElementById('quizSheet');
   if(!wrap) return;
-  if(!quizBuilt){ quizBuilt = true; wrap.innerHTML = quizHeadHtml(); }
-  const body = document.getElementById('quizBody');
-  if(body) body.innerHTML = '<div class="quiz-card"><span class="q-kicker">准备中</span>' +
-      '<p class="q-result-sub">正在加载题库…</p></div>';
+  quizBuilt = false;                 /* 真正的题目头等题库到位再建 */
+  if(sheet) sheet.classList.add('loading');
+  wrap.setAttribute('aria-busy', 'true');
+  wrap.innerHTML = quizLoadingHtml();
+}
+function showQuizError(){
+  const wrap = document.getElementById('quizWrap');
+  const sheet = document.getElementById('quizSheet');
+  if(!wrap) return;
+  quizBuilt = false;
+  if(sheet) sheet.classList.remove('loading');
+  wrap.removeAttribute('aria-busy');
+  wrap.innerHTML = '<div class="quiz-card">' +
+      '<span class="q-kicker">题库没加载下来</span>' +
+      '<p class="q-result-sub">检查网络后再试一次。</p>' +
+      '<div class="q-actions"><button class="q-btn" type="button" data-quiz-retry>重新加载</button></div>' +
+    '</div>';
 }
 
 function quizHeadHtml(){
@@ -50,6 +75,9 @@ function quizHeadHtml(){
 function renderQuiz(){
   const wrap = document.getElementById('quizWrap');
   if(!wrap) return;
+  const sheet = document.getElementById('quizSheet');
+  if(sheet) sheet.classList.remove('loading');
+  wrap.removeAttribute('aria-busy');
   if(!quizBuilt){
     quizBuilt = true;
     wrap.innerHTML = quizHeadHtml();
@@ -59,12 +87,22 @@ function renderQuiz(){
 
 /* 顶栏按钮把自测抽屉从上方拉下来；题库按需加载，到位后自动出题 */
 function openQuiz(){
-  if(!quizReady && !quiz.list.length) showQuizLoading();
+  if(quizReady){ openQuizSheet(); renderQuiz(); return; }
+  showQuizLoading();
   openQuizSheet();
-  ensureQuiz().then(() => {
+  loadQuizData();
+}
+function loadQuizData(){
+  ensureQuiz().then(ok => {
+    if(!quizOpen) return;
+    if(!ok){ showQuizError(); return; }
     quizReady = true;
-    if(quizOpen) renderQuiz();
+    renderQuiz();
   });
+}
+function retryQuizLoad(){
+  showQuizLoading();
+  loadQuizData();
 }
 
 function openQuizSheet(){

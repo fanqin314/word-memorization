@@ -20,7 +20,8 @@ function loadScript(src){
     const el = document.createElement('script');
     el.src = src;
     el.onload = () => resolve(true);
-    el.onerror = () => resolve(false);   /* 加载失败也 resolve，不能卡住界面 */
+    /* 失败也 resolve，不能卡住界面；同时清掉缓存，允许下次重试 */
+    el.onerror = () => { delete scriptCache[src]; resolve(false); };
     document.head.appendChild(el);
   }));
 }
@@ -33,7 +34,7 @@ function loadStyle(href){
     el.rel = 'stylesheet';
     el.href = href;
     el.onload = () => resolve(true);
-    el.onerror = () => resolve(false);
+    el.onerror = () => { delete styleCache[href]; resolve(false); };
     document.head.appendChild(el);
   }));
 }
@@ -143,6 +144,8 @@ function ensureQuiz(){
         const list = full[w.word];
         if(list && list.length) w.q = list;
       });
+    } else {
+      quizPromise = null;          /* 失败允许下次点击重新取 */
     }
     return ok;
   }));
