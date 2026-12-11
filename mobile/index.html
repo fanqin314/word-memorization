@@ -103,6 +103,14 @@
   if(!ok) return;
   /* 立刻注册：sw.js 只有 3 KB 且 install 阶段不预下载，不会抢首屏带宽；
      挂在 load 里反而要等插画下完才装，第一次访问就白慢了 */
+  /* 新版本接管后自动刷新一次；首次安装不刷新，避免白屏闪动 */
+  var hadController = !!navigator.serviceWorker.controller;
+  var refreshing = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function(){
+    if(!hadController || refreshing) return;
+    refreshing = true;
+    location.reload();
+  });
   navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).catch(function(){});
 })();
 </script>

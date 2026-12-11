@@ -11,7 +11,8 @@
      词表数据（data/）        network-first，2 秒内没回音先用缓存顶住
      页面与脚本样式           stale-while-revalidate，先给缓存再后台换新
 
-   不维护版本号：按 URL 缓存，构建改了内容会在下一次访问时被替换。
+   缓存按版本号整体失效：页面 / 脚本 / 样式有更新时，把下面的 CACHE 版本 +1，
+   新 SW 激活时会清掉旧缓存，避免用户一直看到旧界面。
 
    注意：每个 handler 都必须把「写缓存」的 promise 挂到 event.waitUntil，
    并且要在同步阶段挂——放进 await 之后再调用会抛 InvalidStateError，
@@ -19,7 +20,7 @@
    ========================================================================== */
 'use strict';
 
-const CACHE = 'wm-cache-v1';
+const CACHE = 'wm-cache-v2';
 const NET_TIMEOUT = 2000;
 
 self.addEventListener('install', () => self.skipWaiting());
