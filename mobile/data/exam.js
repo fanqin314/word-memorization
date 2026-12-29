@@ -491,7 +491,20 @@ const EXAM_MEMO = [
     { q:8, w:'conform==s== to', cue:'____ the will', zh:'**符合**意愿' }
   ] }
 ];
+/* 25级本科《大学英语AIII》A卷期末复习范围里的必考词条（40 题，按文档顺序）。
+   u3e:7 是双空题，实际会展开成 41 个空。 */
+const EXAM_MUST = [
+  'u1w:1','u1w:2','u1w:6','u1w:7','u1w:9',
+  'u1e:1','u1e:2','u1e:3',
+  'u2w:3','u2w:4','u2w:9','u2w:10',
+  'u2e:1','u2e:2','u2e:4','u2e:5','u2e:6','u2e:7','u2e:8',
+  'u3w:1','u3w:2','u3w:5','u3w:6','u3w:7','u3w:8',
+  'u3e:2','u3e:3','u3e:7','u3e:8','u3e:6',
+  'u4w:3','u4w:4','u4w:6','u4w:7','u4w:9','u4w:10',
+  'u4e:1','u4e:5','u4e:6','u4e:8'
+];
 window.EXAM_DATA = {
-  groups:EXAM_GROUPS, zh:EXAM_ZH, trans:EXAM_TRANS, transSeg:EXAM_TRANS_SEG, memo:EXAM_MEMO
+  groups:EXAM_GROUPS, zh:EXAM_ZH, trans:EXAM_TRANS, transSeg:EXAM_TRANS_SEG, memo:EXAM_MEMO,
+  must:EXAM_MUST
 };
 })();

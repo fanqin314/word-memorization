@@ -95,9 +95,11 @@ let examInRun = false;        /* 期末答题进行中：底部导航隐藏（�
 let examBundle = null;
 function ensureExam(){
   if(examBundle) return examBundle;
+  /* WebView / 浏览器可能缓存旧题库；file:// 下不加查询串 */
+  const v = location.protocol === 'file:' ? '' : '?v=20261230';
   return (examBundle = Promise.all([
-    loadStyle('css/exam.css'),
-    loadScript('js/exam.js')
+    loadStyle('css/exam.css' + v),
+    loadScript('js/exam.js' + v)
   ]).then(res => {
     if(!res[1]) return false;                    /* 逻辑没下来：数据也不用取了 */
     return ensureExamData();

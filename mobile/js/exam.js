@@ -21,6 +21,7 @@ let EXAM_ZH = null;
 let EXAM_TRANS = null;
 let EXAM_TRANS_SEG = null;
 let EXAM_MEMO = null;
+let EXAM_MUST = null;
 let examDataPromise = null;
 function examDataReady(){
   const d = window.EXAM_DATA;
@@ -30,12 +31,14 @@ function examDataReady(){
   EXAM_TRANS = d.trans || [];
   EXAM_TRANS_SEG = d.transSeg || [];
   EXAM_MEMO = d.memo || [];
+  EXAM_MUST = d.must || [];
   return true;
 }
 function ensureExamData(){
   if(EXAM_GROUPS) return Promise.resolve(true);
   if(examDataPromise) return examDataPromise;
-  return (examDataPromise = loadScript('data/exam.js').then(ok => {
+  const v = location.protocol === 'file:' ? '' : '?v=20261230';
+  return (examDataPromise = loadScript('data/exam.js' + v).then(ok => {
     if(ok && examDataReady()) return true;
     examDataPromise = null;      /* 加载失败允许下次重试，不把界面永久卡在空题库 */
     return false;
@@ -119,6 +122,23 @@ function examLeaveRun(){
 /* ---------------- 读写小工具 ---------------- */
 function examGroup(id){
   return EXAM_GROUPS.find(g => g.id === id) || null;
+}
+/* 复习范围必考清单：key 为 gid:q，双空题也只记一次 */
+function examIsMust(gid, q){
+  return (EXAM_MUST || []).indexOf(gid + ':' + q) >= 0;
+}
+/* 按复习范围文档顺序展开必考空，双空题会展开成两条 */
+function examMustItems(){
+  const out = [];
+  (EXAM_MUST || []).forEach(key => {
+    const parts = String(key).split(':');
+    const gid = parts[0];
+    const q = Number(parts[1]);
+    const g = examGroup(gid);
+    if(!g) return;
+    g.items.filter(it => it.q === q).forEach(it => out.push({ gid:gid, item:it }));
+  });
+  return out;
 }
 function examKey(item, gid){
   return gid + ':' + item.q + ':' + item.b;
@@ -385,12 +405,22 @@ function renderExam(){
   const qs = EXAM_GROUPS.reduce((n, g) => n + new Set(g.items.map(x => x.q)).size, 0);
   const wrongList = examWrongList();
   const memoTotal = examMemoCount();
+  const mustQs = (EXAM_MUST || []).length;
+  const mustBlanks = examMustItems().length;
 
   let html = '<div class="ex-wrap">' +
       '<div class="ex-head">' +
         '<span class="ex-kicker">新视野读写 3 · 期末题库</span>' +
         '<span class="ex-count">' + EXAM_GROUPS.length + ' 组 · ' + qs + ' 题 · ' + blanks + ' 空 · ' + EXAM_TRANS.length + ' 段翻译</span>' +
       '</div>' +
+      (mustQs ? '<button class="ex-must" type="button" data-ex-must>' +
+        '<span class="ex-must-k">必考</span>' +
+        '<span class="ex-must-main">' +
+          '<span class="ex-must-t">复习范围 · ' + mustQs + ' 题</span>' +
+          '<span class="ex-must-s">按清单顺序 · ' + mustBlanks + ' 空（含 1 道双空）</span>' +
+        '</span>' +
+        '<span class="ex-must-go">开始</span>' +
+      '</button>' : '') +
       '<div class="ex-picks">' +
         '<button class="ex-pick" type="button" data-ex-mix>全部混合</button>' +
         '<button class="ex-pick ghost" type="button" data-ex-wrong' + (wrongList.length ? '' : ' disabled') + '>只刷错题 ' + wrongList.length + '</button>' +
@@ -406,11 +436,12 @@ function renderExam(){
       const hasBest = info.best >= 0;
       const pct = hasBest ? Math.max(0, Math.min(100, info.best)) : 0;
       const isWord = g.kind === 'word';
+      const mustQN = new Set(g.items.filter(it => examIsMust(g.id, it.q)).map(it => it.q)).size;
       html += '<button class="ex-row" type="button" data-ex-group="' + g.id + '">' +
           '<span class="ex-row-tag' + (isWord ? '' : ' ghost') + '">' + (isWord ? 'W' : 'E') + '</span>' +
           '<span class="ex-row-main">' +
             '<span class="ex-row-t">' + (isWord ? 'Words in use · 单词填空' : 'Expressions in use · 短语填空') + '</span>' +
-            '<span class="ex-row-s">' + esc(g.ref) + '</span>' +
+            '<span class="ex-row-s">' + esc(g.ref) + (mustQN ? ' · 必考 ' + mustQN : '') + '</span>' +
           '</span>' +
           '<span class="ex-row-side">' +
             '<span class="ex-row-n">' + g.items.length + ' 空</span>' +
@@ -425,8 +456,8 @@ function renderExam(){
 
   /* 汉译英：单独一块，不进「全部混合」与「只刷错题」 */
   html += '<div class="ex-unit"><div class="ex-unit-head ex-tr-head">' +
-      '<span>SECTION C · TRANSLATION</span>' +
-      '<span class="ex-count">' + EXAM_TRANS.length + ' 段 · 汉译英</span>' +
+      '<span>SECTION C · TRANSLATION · 复习范围</span>' +
+      '<span class="ex-count">' + EXAM_TRANS.length + ' 段 · 必考 15 句</span>' +
     '</div>';
   EXAM_TRANS.forEach(t => {
     const info = examTransInfo(t.id);
@@ -602,8 +633,26 @@ function examStartGroup(gid){
   examRun.answers = {};
   renderExamRun();
 }
-function examStartMix(card){
-  /* 先出全部到期题，再从未到期的里随机补足到 20 空 */
+/* 只刷复习范围里的 40 题：按文档顺序，双空题展开成两空 */
+function examStartMust(){
+  const items = examMustItems();
+  if(!items.length){ toast('必考清单为空'); renderExam(); return; }
+  examEnterRun();
+  examRun.mode = 'must';
+  examRun.gid = '';
+  examRun.title = '必考 40 题';
+  examRun.items = items;
+  examRun.groupPool = items.slice();
+  examRun.combo = 0;
+  examRun.idx = 0;
+  examRun.right = 0;
+  examRun.wrong = [];
+  examRun.answers = {};
+  examRun.card = false;
+  examRun.flipped = false;
+  renderExamRun();
+}
+function examStartMix(card){  /* 先出全部到期题，再从未到期的里随机补足到 20 空 */
   examEnterRun();
   examRun.mode = 'mix';
   examRun.gid = '';
@@ -2069,6 +2118,7 @@ function renderExamRun(){
     (g ? 'Unit ' + g.unit + ' · ' + (g.kind === 'word' ? 'Words' : 'Expressions') + ' · ' : '');
   const meta = where + '第 ' + it.q + ' 题' + (blanks > 1 ? ' · 空 ' + it.b + '/' + blanks : '');
   const last = examRun.groupPool.length <= 1;
+  const must = examIsMust(cur.gid, it.q);
 
   /* 题号跟本轮位置走：跨组混合时 it.q 会重复，不能用它 */
   const no = ('0' + (examRun.idx + 1)).slice(-2);
@@ -2094,7 +2144,7 @@ function renderExamRun(){
       '<div class="ex-score-strip">' + strip + '</div>' +
       '<div class="ex-q-head">' +
         '<span class="ex-q-no">' + no + '</span>' +
-        '<p class="ex-q-meta">' + esc(meta) + '</p>' +
+        '<p class="ex-q-meta">' + (must ? '<span class="ex-must-badge">必考</span>' : '') + esc(meta) + '</p>' +
       '</div>' +
       '<p class="ex-q">' + examRunStem(it, cur.gid, !!ans) + '</p>' +
       '<div class="ex-opts">' + examOptsHtml(it, ans) + '</div>' +
@@ -2313,6 +2363,7 @@ function examRedoWrong(){
 function examAgain(){
   if(examRun.mode === 'group') examStartGroup(examRun.gid);
   else if(examRun.mode === 'wrong') examStartWrong();
+  else if(examRun.mode === 'must') examStartMust();
   else examStartMix();
 }
 
@@ -2345,6 +2396,12 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
     e.preventDefault(); e.stopPropagation();
     examLastEntry = '[data-ex-group="' + grp.dataset.exGroup + '"]';
     examStartGroup(grp.dataset.exGroup);
+    return;
+  }
+  if(t.closest('[data-ex-must]')){
+    e.preventDefault(); e.stopPropagation();
+    examLastEntry = '[data-ex-must]';
+    examStartMust();
     return;
   }
   if(t.closest('[data-ex-mix]')){

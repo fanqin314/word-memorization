@@ -28,6 +28,37 @@
 .ex-pick.ghost{background:var(--g-clear);color:var(--ink);border-color:var(--g-clear-bd);box-shadow:var(--g-sheen);}
 .ex-pick[disabled]{opacity:.38;cursor:default;}
 .ex-pick:active{transform:scale(.985);}
+/* 复习范围必考入口：整块石墨灰，压在单元列表之前 */
+.ex-must{
+  appearance:none;cursor:pointer;width:100%;position:relative;
+  display:flex;align-items:center;gap:.6rem;
+  padding:.7rem .8rem;border-radius:14px;
+  border:1px solid var(--ink-2);
+  background:var(--ink-2);color:#fff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),var(--sh-1);
+  font-family:var(--sans);text-align:left;
+}
+.ex-must:active{transform:scale(.99);}
+.ex-must-k{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  padding:.14rem .38rem;border-radius:5px;
+  background:rgba(255,255,255,.16);color:#fff;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.1em;
+}
+.ex-must-main{flex:1;min-width:0;display:block;}
+.ex-must-t{display:block;font-size:var(--fs-14);font-weight:900;line-height:1.25;}
+.ex-must-s{
+  display:block;margin-top:.16rem;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:700;letter-spacing:.03em;
+  color:rgba(255,255,255,.66);
+}
+.ex-must-go{flex:none;font-family:var(--mono);font-size:var(--fs-12);font-weight:900;letter-spacing:.06em;}
+.ex-must-badge{
+  display:inline-block;margin-right:.3rem;padding:.04rem .24rem;border-radius:4px;
+  background:var(--ink-2);color:#fff;
+  font-family:var(--mono);font-size:var(--fs-11);font-weight:900;letter-spacing:.04em;
+  vertical-align:1px;
+}
 .ex-unit{margin-top:.5rem;}
 /* 每个 Unit 用大号编号 + 一条发丝线隔开：以前是 2px 满墨粗线，
    五六条叠在一页上会显得很重，现在收成 1px 浅线，边界还认得出来 */
@@ -52,7 +83,7 @@
 .ex-row:active{background:color-mix(in srgb,var(--ink) 7%,transparent);}
 /* 从题里返回时，刚才点的那一项轻轻浮一下：一层淡色 + 一片柔和投影，
    不做硬边描边（描边会像选中框一样突然出现，看着刺眼） */
-.ex-row.flash::after,.ex-pick.flash::after{
+.ex-row.flash::after,.ex-pick.flash::after,.ex-must.flash::after{
   content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background:color-mix(in srgb,var(--ink) 5%,transparent);
   box-shadow:0 8px 22px -10px rgba(32,36,42,.38);
