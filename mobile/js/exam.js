@@ -63,7 +63,9 @@ const examRun = {
   /* group 内连对空数；剩余题目队列（初始 = 全部空，答错会追加到末尾） */
   combo:0, groupPool:[],
   /* 翻面卡片模式：card=true 时一屏一张卡，flipped 记录当前是否已翻到背面 */
-  card:false, flipped:false
+  card:false, flipped:false,
+  /* 从选题页带过来的自选清单：再来一轮时沿用同一批题 */
+  pick:null
 };
 
 /* 答题时收起底部导航，并压一条历史记录：
@@ -399,6 +401,7 @@ function renderExam(){
   if(!view) return;
   /* 回到题库首页就是离开答题态：底部导航回来 */
   examInRun = false;
+  examPickState = null;
   view.classList.remove('exam-card-on');
   examChrome(false);
   const blanks = EXAM_GROUPS.reduce((n, g) => n + g.items.length, 0);
@@ -417,13 +420,13 @@ function renderExam(){
         '<span class="ex-must-k">必考</span>' +
         '<span class="ex-must-main">' +
           '<span class="ex-must-t">复习范围 · ' + mustQs + ' 题</span>' +
-          '<span class="ex-must-s">按清单顺序 · ' + mustBlanks + ' 空（含 1 道双空）</span>' +
+          '<span class="ex-must-s">按单元分类 · ' + mustBlanks + ' 空</span>' +
         '</span>' +
         '<span class="ex-must-go">开始</span>' +
       '</button>' : '') +
       '<div class="ex-picks">' +
         '<button class="ex-pick" type="button" data-ex-mix>全部混合</button>' +
-        '<button class="ex-pick ghost" type="button" data-ex-wrong' + (wrongList.length ? '' : ' disabled') + '>只刷错题 ' + wrongList.length + '</button>' +
+        '<button class="ex-pick ghost" type="button" data-ex-wrong' + (wrongList.length ? '' : ' disabled') + '>错题练习 ' + wrongList.length + '</button>' +
       '</div>';
 
   [1, 2, 3, 4].forEach(u => {
@@ -610,6 +613,7 @@ function examStartGroup(gid){
   const g = examGroup(gid);
   if(!g) return;
   examEnterRun();
+  examRun.pick = null;
   examRun.mode = 'group';
   examRun.gid = gid;
   examRun.title = g.title;
@@ -638,6 +642,8 @@ function examStartMust(){
   const items = examMustItems();
   if(!items.length){ toast('必考清单为空'); renderExam(); return; }
   examEnterRun();
+  examPickState = null;
+  examRun.pick = null;
   examRun.mode = 'must';
   examRun.gid = '';
   examRun.title = '必考 40 题';
@@ -654,6 +660,8 @@ function examStartMust(){
 }
 function examStartMix(card){  /* 先出全部到期题，再从未到期的里随机补足到 20 空 */
   examEnterRun();
+  examPickState = null;
+  examRun.pick = null;
   examRun.mode = 'mix';
   examRun.gid = '';
   examRun.title = '全部混合';
@@ -685,6 +693,8 @@ function examStartWrong(){
   const list = examWrongList();
   if(!list.length){ toast('还没有错题'); renderExam(); return; }
   examEnterRun();
+  examPickState = null;
+  examRun.pick = null;
   examRun.mode = 'wrong';
   examRun.gid = '';
   examRun.title = '错题练习';
@@ -695,6 +705,129 @@ function examStartWrong(){
   examRun.right = 0;
   examRun.wrong = [];
   examRun.answers = {};
+  renderExamRun();
+}
+
+/* ---------------- 单元切换页：必考 / 错题按单元切换 ---------------- */
+let examPickState = null;      /* { kind:'must'|'wrong', unit:1..4 } */
+/* 题目清单：一个题号一行（双空题只列一行，开始时自动带上它的两空） */
+function examPickEntries(kind){
+  const out = [];
+  const seen = {};
+  const add = x => {
+    const k = x.gid + ':' + x.item.q;
+    if(seen[k]) return;
+    seen[k] = 1;
+    const g = examGroup(x.gid);
+    out.push({ gid:x.gid, item:x.item, key:k, unit:g ? g.unit : 1 });
+  };
+  if(kind === 'must'){
+    examMustItems().forEach(add);       /* 按复习范围文档顺序 */
+  } else {
+    examWrongList().forEach(add);
+    const gorder = {};
+    EXAM_GROUPS.forEach((g, i) => gorder[g.id] = i);
+    out.sort((a, b) => gorder[a.gid] - gorder[b.gid] || a.item.q - b.item.q);
+  }
+  return out;
+}
+function examOpenPick(kind){
+  const entries = examPickEntries(kind);
+  if(!entries.length){ toast(kind === 'must' ? '必考清单为空' : '还没有错题'); renderExam(); return; }
+  let unit = 1;
+  for(let u = 1; u <= 4; u++){
+    if(entries.some(e => e.unit === u)){ unit = u; break; }
+  }
+  examEnterRun();
+  examMemoOpen = {};                    /* 每次进来先全部遮住，点开才显示答案 */
+  examPickState = { kind:kind, unit:unit };
+  renderExamPick();
+}
+function renderExamPick(){
+  const view = document.getElementById('view-exam');
+  const st = examPickState;
+  if(!view || !st) return;
+  const kind = st.kind;
+  const entries = examPickEntries(kind);
+  if(!entries.length){ renderExam(); return; }
+  const units = [1, 2, 3, 4].filter(u => entries.some(e => e.unit === u));
+  if(units.indexOf(st.unit) < 0) st.unit = units[0];
+  const list = entries.filter(e => e.unit === st.unit);
+  const blanks = list.reduce((n, e) => {
+    const g = examGroup(e.gid);
+    return n + (g ? g.items.filter(x => x.q === e.item.q).length : 1);
+  }, 0);
+
+  let html = '<div class="ex-wrap ex-pickpage">' +
+      '<div class="ex-bar">' +
+        '<button class="ex-back" type="button" data-ex-back aria-label="返回题库" title="返回题库"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>' +
+        '<span class="ex-bar-mid">' + (kind === 'must' ? '必考 · 按单元' : '错题 · 按单元') + '</span>' +
+        '<span class="ex-bar-prog">' + entries.length + ' 题</span>' +
+      '</div>' +
+      '<div class="ex-pick-tabs" role="tablist" aria-label="切换单元">' +
+        units.map(u => {
+          const n = entries.filter(e => e.unit === u).length;
+          const on = u === st.unit;
+          return '<button class="ex-pick-tab' + (on ? ' on' : '') + '" type="button" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-ex-pick-tab="' + u + '">' +
+              '<b>Unit ' + u + '</b><i>' + n + ' 题</i></button>';
+        }).join('') +
+      '</div>' +
+      '<div class="ex-pick-unit-head">' +
+        '<i class="ex-unit-no">0' + st.unit + '</i>' +
+        '<span>UNIT ' + st.unit + ' · ' + esc(EXAM_UNITS[st.unit]) + '</span>' +
+      '</div>';
+
+  /* 每个单元下面直接复用记忆库的背诵行：默认遮住答案，点词条看词，点右侧图标看原句 */
+  const accent = ['var(--rose)', 'var(--amber)', 'var(--moss)', 'var(--ac)'][st.unit - 1] || 'var(--ink)';
+  html += '<p class="ex-pick-tip">点词条显示答案 · 点右侧图标看原句与译文</p>';
+  let curGid = '';
+  let gIdx = 0;
+  list.forEach(e => {
+    if(e.gid !== curGid){
+      curGid = e.gid;
+      gIdx = 0;
+      const gg = examGroup(e.gid);
+      html += '<div class="ex-mm-sec">' + (gg && gg.kind === 'word' ? '3 · Words in use' : '6 · Expressions in use') + '</div>';
+    }
+    const mg = EXAM_MEMO.find(x => x.id === e.gid) || { id:e.gid, unit:st.unit, kind:'word', items:[] };
+    const m = memoFor(e.gid, e.item.q) ||
+      { q:e.item.q, w:String(e.item.o[e.item.a] || ''), cue:'', zh:examSentZh(e.gid, e.item.q) || '' };
+    examMemoIndex[e.key] = { g:mg, m:m, i:gIdx++, accent:accent };
+    html += examMemoRowHtml(e.key);
+  });
+
+  html += '<div class="ex-pick-foot">' +
+      '<span class="ex-pick-sum">UNIT ' + st.unit + ' · ' + list.length + ' 题 · ' + blanks + ' 空</span>' +
+      '<button class="ex-btn" type="button" data-ex-pick-start>开始本单元</button>' +
+    '</div></div>';
+  view.innerHTML = html;
+}
+/* 按清单开刷；kind 决定从必考清单还是错题清单里取题 */
+function examStartPicked(kind, keys, unit){
+  const set = {};
+  (keys || []).forEach(k => set[k] = true);
+  let items = [];
+  if(kind === 'must'){
+    items = examMustItems().filter(x => set[x.gid + ':' + x.item.q]);
+  } else {
+    items = examWrongList().filter(x => set[x.gid + ':' + x.item.q]);
+  }
+  if(!items.length){ toast(kind === 'must' ? '没有可刷的必考题' : '没有可刷的错题'); renderExamPick(); return; }
+  examEnterRun();
+  examPickState = null;
+  examRun.pick = { kind:kind, keys:keys.slice(), unit:unit || 0 };
+  examRun.mode = kind;
+  examRun.gid = '';
+  examRun.title = (kind === 'must' ? '必考' : '错题') + (unit ? ' · Unit ' + unit : '') + ' · ' + items.length + ' 空';
+  examRun.items = items;
+  examRun.groupPool = items.slice();
+  examRun.combo = 0;
+  examRun.idx = 0;
+  examRun.right = 0;
+  examRun.wrong = [];
+  examRun.answers = {};
+  examRun.card = false;
+  examRun.flipped = false;
   renderExamRun();
 }
 
@@ -2348,6 +2481,7 @@ function examRedoWrong(){
     .map(k => examRun.items.find(x => examKey(x.item, x.gid) === k))
     .filter(Boolean);
   if(!items.length) return;
+  examRun.pick = null;
   examRun.mode = 'wrong';
   examRun.gid = '';
   examRun.title = '错题练习';
@@ -2361,6 +2495,7 @@ function examRedoWrong(){
   renderExamRun();
 }
 function examAgain(){
+  if(examRun.pick){ examStartPicked(examRun.pick.kind, examRun.pick.keys.slice(), examRun.pick.unit); return; }
   if(examRun.mode === 'group') examStartGroup(examRun.gid);
   else if(examRun.mode === 'wrong') examStartWrong();
   else if(examRun.mode === 'must') examStartMust();
@@ -2401,7 +2536,7 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
   if(t.closest('[data-ex-must]')){
     e.preventDefault(); e.stopPropagation();
     examLastEntry = '[data-ex-must]';
-    examStartMust();
+    examOpenPick('must');
     return;
   }
   if(t.closest('[data-ex-mix]')){
@@ -2415,8 +2550,32 @@ document.getElementById('view-exam').addEventListener('click', (e) => {
     e.preventDefault(); e.stopPropagation();
     if(!wb.disabled){
       examLastEntry = '[data-ex-wrong]';
-      examStartWrong();
+      examOpenPick('wrong');
     }
+    return;
+  }
+  /* 单元切换页：切单元 / 开始本单元 */
+  const pickTab = t.closest('[data-ex-pick-tab]');
+  if(pickTab){
+    e.preventDefault(); e.stopPropagation();
+    const st = examPickState;
+    if(!st) return;
+    const u = Number(pickTab.dataset.exPickTab);
+    if(u === st.unit) return;
+    st.unit = u;
+    examMemoOpen = {};
+    sfxPlay('tap');
+    renderExamPick();
+    const main = document.querySelector('.main');
+    if(main) main.scrollTop = 0;
+    return;
+  }
+  if(t.closest('[data-ex-pick-start]')){
+    e.preventDefault(); e.stopPropagation();
+    const st = examPickState;
+    if(!st) return;
+    const keys = examPickEntries(st.kind).filter(x => x.unit === st.unit).map(x => x.key);
+    if(keys.length) examStartPicked(st.kind, keys, st.unit);
     return;
   }
   const tr = t.closest('[data-ex-tr]');

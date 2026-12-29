@@ -96,7 +96,7 @@ let examBundle = null;
 function ensureExam(){
   if(examBundle) return examBundle;
   /* WebView / 浏览器可能缓存旧题库；file:// 下不加查询串 */
-  const v = location.protocol === 'file:' ? '' : '?v=20261230';
+  const v = location.protocol === 'file:' ? '' : '?v=20261230f';
   return (examBundle = Promise.all([
     loadStyle('css/exam.css' + v),
     loadScript('js/exam.js' + v)
