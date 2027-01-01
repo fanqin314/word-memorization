@@ -20,7 +20,7 @@
    ========================================================================== */
 'use strict';
 
-const CACHE = 'wm-cache-v4';
+const CACHE = 'wm-cache-v5';
 const NET_TIMEOUT = 2000;
 
 self.addEventListener('install', () => self.skipWaiting());

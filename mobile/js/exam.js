@@ -37,7 +37,7 @@ function examDataReady(){
 function ensureExamData(){
   if(EXAM_GROUPS) return Promise.resolve(true);
   if(examDataPromise) return examDataPromise;
-  const v = location.protocol === 'file:' ? '' : '?v=20261230';
+  const v = location.protocol === 'file:' ? '' : '?v=20261230g';
   return (examDataPromise = loadScript('data/exam.js' + v).then(ok => {
     if(ok && examDataReady()) return true;
     examDataPromise = null;      /* 加载失败允许下次重试，不把界面永久卡在空题库 */
